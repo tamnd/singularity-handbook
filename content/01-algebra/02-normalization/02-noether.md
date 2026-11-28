@@ -50,6 +50,8 @@ If $A$ is a domain, then the number $s$ is the transcendence degree of $\operato
 
 Mathlib states Theorem 2.2.1 as `exists_finite_inj_algHom_of_fg k A`. For a field `k` and a nonzero finitely generated `k`-algebra `A`, it gives a number `s` and an injective `k`-algebra map `g : MvPolynomial (Fin s) k →ₐ[k] A` such that `g` is finite. The proof in Mathlib uses the same substitution as the proof above, and the namespace `NoetherNormalization` has the steps.
 
+The project uses the theorem for the claim on dimension after the proof. For a field `k` and a finitely generated `k`-algebra `A` that is a domain, `Singularity.ringKrullDim_eq_toENat_trdeg` states that the Krull dimension of `A` is the transcendence degree of `A` over `k`. The proof follows the paragraph after the proof of Theorem 2.2.1. The integral extension `k[y_1, ..., y_s] → A` keeps the dimension, and the transcendence degree is additive in towers. For a nonzero `f ∈ A`, `Singularity.ringKrullDim_localization_away_eq` states that `A_f` has the dimension of `A`. For each nonempty open subset `U` of `Spec A`, `Singularity.krullDim_isOpen_eq` states that `U` has the dimension of `A`. These are the affine case of map node SG0000002Y.
+
 ### Notes and references
 
 Atiyah and Macdonald give the theorem for an infinite field $k$ as an exercise [AM69, Chapter 5, Exercise 16]. Over an infinite field, a linear substitution $x_i \mapsto x_i - \lambda_i x_n$ is sufficient. The substitution with powers of $x_n$ works over each field and is due to Nagata [Nag62]. Noether proved the theorem in 1926 for the study of the integral closure, and this is also its use in the next section.
