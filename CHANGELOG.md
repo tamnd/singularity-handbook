@@ -4,8 +4,11 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.5.1] - 2026-11-29
+
 ### Added
 
+- Volume 0, Section 5.1 describes edition 0.5.1.
 - Volume 9, Section 3.35 is a report on the open case with defect number one (tamnd/singularity-handbook#363). Definition 3.35.1 defines the defect number $n - r - d$, and Theorem 3.35.2 collects the known cases. Proposition 3.35.3 proves local uniformization for the value group $\mathbb{Z}$ with residue field $k$, Lemma 3.35.4 gives the Abhyankar base of Volume 5, Section 4.5, for a valuation of rank one with $r = n - 1$, $d = 0$ and a finitely generated value group, and Proposition 3.35.5 reduces local uniformization of a class of valuations that is closed under restriction to weak log monomialization along that class. A table sorts the valuations of transcendence degree 4, and it cites Volume 5, Sections 4.5 to 4.8, for the parts of the first open row that the book covers. Problem 3.35.6 (Problem W) and Conjectures 3.35.7 and 3.35.11 are open, and the section gives their evidence, test data and counterexamples, a list for an outside expert, and a list of what it does not prove. The introduction of Part 3 describes Section 3.35.
 - Volume 9, Section 3.36 treats the statement (D) in dimension 3. Theorem 3.36.3 is the main theorem of Cossart's thesis (Thèses d'Orsay 203, 1987), read in the thesis and cited, with its proof not checked. Lemma 3.36.4 shows that the ideal of the thesis is the log-Jacobian ideal at closed points, and Lemma 3.36.5 gives the center of a valuation of any rank. Theorem 3.36.6 proves (D) for each instance of dimension 3, given Theorem 3.36.3, with no condition on the multiplicity (Examples 3.36.8 and 3.36.9). Corollary 3.36.10 proves Proposition 3.33.9 without its hypotheses, with the boundary $E' \cup \operatorname{supp} \alpha$ in case (2). Lemma 3.36.11 (point blowups keep the residual ideal $(1)$), Example 3.36.12 (a curve center breaks it, and (D) fails on the new model) and Remark 3.36.13 give the obstruction to the foliation route of note 104. Proposition 3.36.14 reports the computations. The formal version over $k[[x_1, x_2, x_3]]$ is open.
 - Volume 9, Section 3.37 proves the statement (T) for surface valuations. Lemma 3.37.2 shows that the center of a valuation of rank one leaves every curve, also the exceptional ones, and Example 3.37.3 shows that this fails in rank 2. Lemmas 3.37.4 to 3.37.11 write the residual ideal of $\Theta$ as the singular ideal of the foliation $\ker dG$ for the boundary, and Proposition 3.37.13 makes it $(1)$ after a regular or multiplicative center. Theorem 3.37.14, Proposition 3.37.15 and Lemma 3.37.16 are the normal form theorem of Giraud (Bull. Soc. Math. France 111 (1983), 109 to 124) and its steps. Counterexample 3.37.17 ($p = 5$, $f = x^4 y^4 + x^5 y$) shows that formulas (6) and (7) of Giraud's 2.6 are false, Lemma 3.37.18 gives a corrected proof of the step that uses them, and Proposition 3.37.19 gives the well founded order for Giraud's Theorem 2.4. Theorem 3.37.21 proves (T) for each valuation of rank one, and Corollary 3.37.22, with Theorem 3.33.15(3) for rank 2, solves Problem 3.33.14 and gives (D) under (H2). Proposition 3.37.23 reports the computations.
@@ -26,6 +29,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 - Volume 9, Section 3.34: Remark 3.34.13, the text after Conjecture 3.34.12, open item 2 and the status cite Section 3.38. Open item 2 is settled.
 - Volume 9, Section 2.5: the open list of the track M2, the M2 row and the notes cite Section 3.38.
 - Volume 9, the introduction of Part 3 describes Section 3.38.
+- Volume 9, Section 3.37 lists the paper of Giraud (1983) in its sources, and EDITION pins the map commit 466d610.
 
 ## [0.5.0] - 2026-11-29
 
