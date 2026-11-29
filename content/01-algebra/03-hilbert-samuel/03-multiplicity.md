@@ -76,7 +76,7 @@ Let $S$ be the $R$-algebra of endomorphisms of $G = \operatorname{gr}_I(M)$ that
 
 When $(R, \mathfrak{m})$ is a Noetherian local ring and $I$ is $\mathfrak{m}$-primary, $M/IM$ has finite length by Theorem 3.1.5, so Theorem 3.3.6 applies. This is the theorem of Hilbert and Samuel [AM69, Proposition 11.4]. The degree of $P$ is at most $r$ for each set of $r$ generators of $I$. For $M = R$ the degree is the dimension of $R$ [AM69, Theorem 11.14], [Mat, Theorem 13.4]. We prove this equality in four steps.
 
-Lean: `Singularity.Algebra.exists_hilbertSamuel_polynomial_natDegree_eq_ringKrullDim`, `Singularity.Algebra.natDegree_eq_ringKrullDim_of_hilbertSamuel`, `Singularity.Algebra.isEventuallyPolynomial_hilbertSamuel_iff_ringKrullDim_le`
+Node: SG000000CY · Lean: `Singularity.Algebra.exists_hilbertSamuel_polynomial_natDegree_eq_ringKrullDim`, `Singularity.Algebra.natDegree_eq_ringKrullDim_of_hilbertSamuel`, `Singularity.Algebra.isEventuallyPolynomial_hilbertSamuel_iff_ringKrullDim_le`
 
 First, a comparison of functions. Let $f, g : \mathbb{N} \to \mathbb{Z}$ agree with polynomials for large $n$, and let $0 \le f(n) \le g(n)$ for large $n$. If the polynomial of $g$ has degree less than $e$, then the polynomial of $f$ has degree less than $e$. Indeed, let $k$ be the degree of the polynomial of $f$. Then $\Delta^k f$ is a positive constant for large $n$ by Lemma 3.3.4, so $f(n)$ grows like $c n^k$ with $c > 0$, and $f \le g$ gives $k < e$.
 
