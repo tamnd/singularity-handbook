@@ -6,6 +6,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ### Changed
 
+- Name the Lean proofs that the completion of the ring of Nagata is $k[[x]]$ and that the ring of Nagata is not a G-ring (Volume 1, Example 5.3.7).
+- Name the Lean proof of the uniqueness of the Cohen ring for a perfect field (Volume 1, Theorem 4.4.9).
 - Volume 1, Proposition 6.2.5 has new Lean lines for the general case with a given separating transcendence basis and for the full proposition. The proofs are in tamnd/singularity-lean#401 and #403.
 - Volume 1, Example 5.3.7, Proposition 5.3.8 and Example 5.3.9 have new Lean lines for the ring of Nagata. The proofs are in tamnd/singularity-lean#402.
 
