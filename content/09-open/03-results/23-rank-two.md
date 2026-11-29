@@ -97,7 +97,7 @@ The same method gives examples with $d = 2$. Take $w \in k[[z]]$ transcendental 
 
 Node: SG000000BD · Lean: none yet
 
-Conjecture 3.23.8 is true. The valuation $v_1$ has $\operatorname{trdeg}_k \kappa = d \ge 1$, so it has local uniformization by Section 3.42, Lemma 3.42.4, with no condition of finite generation on $\kappa$ (Corollary 3.42.12). We keep the statement and its number. The next paragraph is the discussion of the conjecture before that proof.
+Conjecture 3.23.8 is true. The valuation $v_1$ has $\operatorname{trdeg}_k \kappa = d \ge 1$, so it has local uniformization by Section 3.43, Lemma 3.43.4, with no condition of finite generation on $\kappa$ (Corollary 3.43.12). We keep the statement and its number. The next paragraph is the discussion of the conjecture before that proof.
 
 Here $v_1$ is a discrete valuation of rank 1 whose residue field is not a function field. It is not of KK type (the argument of Counterexample 3.23.7 applies to $v_1$ itself), so Theorem 3.23.2 does not apply. We know no proof. The example of Counterexample 3.23.7 is the first test.
 
@@ -354,7 +354,7 @@ By Proposition 3.23.24 it is enough that $\vartheta$ has the ball property over 
 
 ### What is open
 
-1. Conjecture 3.23.8 is no longer open. It is true by Corollary 3.42.12, so Problem V7 has no open part in rank 2. By Corollary 3.42.10, each valuation of rank at least 2 of a function field of transcendence degree 4 has local uniformization.
+1. Conjecture 3.23.8 is no longer open. It is true by Corollary 3.43.12, so Problem V7 has no open part in rank 2. By Corollary 3.43.10, each valuation of rank at least 2 of a function field of transcendence degree 4 has local uniformization.
 2. Conjecture 3.23.17: the existence of a projection with the ball property at each step. It implies Problem V7 in rank 1.
 3. Conjecture 3.23.25 (Question T1) for generic $(c_m)$. By Proposition 3.23.24 the inseparable shape of key polynomial reduces to the statement $\nu(\vartheta - B) < 0$ for each $B \in K_2(\psi)^h$.
 4. Local monomialization in rank 2 for $d = 3$. It needs weak embedded local uniformization of valuations of threefolds in characteristic $p$.
@@ -377,7 +377,7 @@ By Proposition 3.23.24 it is enough that $\vartheta$ has the ball property over 
 
 ### Status
 
-The results are the nodes SG000000AS to SG000000BD of the map. They come from research note 76, with the corrections of the referee report in note 80. Theorems 3.23.3 and 3.23.4 and Corollary 3.23.16 use the theorem of Knaf and Kuhlmann [KK09], Theorem 3.23.5 uses the proof of Novacoski and Spivakovsky [NS14] with the theorems of Abhyankar and of Cossart and Piltant, and Counterexample 3.23.7 uses the theorem of Kuhlmann [Kuh10c]. Lemma 3.23.13 and Proposition 3.23.24 use the theorem of Kaplansky [Kap42], and Lemma 3.23.10 uses the generalized stability theorem [Kuh10]. Conjectures 3.23.17 and 3.23.25 are open. Conjecture 3.23.8 is true by Section 3.42, Corollary 3.42.12. None of the nodes has a Lean proof yet. An outside expert has not yet read the result.
+The results are the nodes SG000000AS to SG000000BD of the map. They come from research note 76, with the corrections of the referee report in note 80. Theorems 3.23.3 and 3.23.4 and Corollary 3.23.16 use the theorem of Knaf and Kuhlmann [KK09], Theorem 3.23.5 uses the proof of Novacoski and Spivakovsky [NS14] with the theorems of Abhyankar and of Cossart and Piltant, and Counterexample 3.23.7 uses the theorem of Kuhlmann [Kuh10c]. Lemma 3.23.13 and Proposition 3.23.24 use the theorem of Kaplansky [Kap42], and Lemma 3.23.10 uses the generalized stability theorem [Kuh10]. Conjectures 3.23.17 and 3.23.25 are open. Conjecture 3.23.8 is true by Section 3.43, Corollary 3.43.12. None of the nodes has a Lean proof yet. An outside expert has not yet read the result.
 
 ### Notes and references
 
