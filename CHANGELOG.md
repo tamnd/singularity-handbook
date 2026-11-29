@@ -4,8 +4,11 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.6.2] - 2026-11-29
+
 ### Added
 
+- Volume 0, Section 5.1 describes edition 0.6.2.
 - Volume 9, Section 3.43 finds the open core of local uniformization in transcendence degree 4. Lemma 3.43.4 gives local uniformization of a valuation with a transcendental residue field from the lower transcendence degrees, Lemma 3.43.5 is a gluing lemma for local blowups, Proposition 3.43.8 treats rank at least 2, and Theorem 3.43.9 reduces local uniformization in each transcendence degree to rank one with an algebraic residue field. Lemma 3.43.3 writes the affine form of [CP19, Theorem 1.1]. Corollary 3.43.10 gives local uniformization of each valuation of rank at least 2 in transcendence degree 4, and Corollary 3.43.12 proves Conjecture 3.23.8. The case of rank one stays open.
 - Volume 5, Section 4.10 treats the purely inseparable step $z^p = f$ of degree $p$ over a field $F_0 \subseteq K_0(y)^h$ in the setting of Section 4.5, when the distance $\Lambda$ of $y$ from $K$ is finite. Lemma 4.10.5 and Lemma 4.10.6 show that the convergent series on small discs around $y$ form a henselian field $A$, Proposition 4.10.9 shows that $A$ contains $K_0(y)^h$, Lemmas 4.10.13 to 4.10.15 and Theorem 4.10.16 prove the stability, the dominant index and the cone theorem for the elements of $A$, Theorem 4.10.18 shows that the normalization $z' = z - \pi_c(f)$ at a center near $y$ makes the linear term dominant, and Theorem 4.10.20 shows that $F \subseteq K_0(z')^h$ with $z'$ in the henselization of $F$. Examples 4.10.21 and 4.10.22 and Remark 4.10.23 show the objects and the role of the hypotheses.
 
