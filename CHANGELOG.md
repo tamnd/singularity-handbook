@@ -7,6 +7,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 ### Added
 
 - Volume 9, Section 2.6 is a survey of the literature on henselian rationality and on valuations with transcendence defect one. It gives the exact statements of Kuhlmann, Knaf-Kuhlmann, Temkin and Cutkosky-Kuhlmann-Rzepka that apply to the setting of Volume 5, Section 4.5, shows where the Artin-Schreier step of Kuhlmann uses a separably tame base, quotes the open problems (HR) and (LU) of Kuhlmann, states the purely inseparable descent as Problem 2.6.21, reads the counterexample of Kuhlmann of 2001, and ends with a list of what is known and what is open. It proves no new theorem. The introduction of Part 2 describes Section 2.6.
+- Volume 5, Section 4.9 treats the Artin-Schreier step $\theta^p - \theta = f(x)$ over the roots of the base, the field $K_A = K(u_1^{1/q}, \dots, u_m^{1/q})$. Lemma 4.9.1 shows that $K_A$ is again a field of the setting of Section 4.5 and that the extension stays immediate over it, Lemma 4.9.2 gives the reduced form of $f$ at a center, with only exponents prime to $p$, Lemma 4.9.4 proves the identity $\Psi_1^{[q(n - 1)]} = n\Psi_n$ of the invariants, and Theorem 4.9.8 shows that the linear term of the reduced form is dominant at the level $L_1 = \Lambda + \frac{1}{q}\nu(\Psi_1(x))$, which gives a henselian generator over $K_A$ for each polynomial $f$. Examples 4.9.3 and 4.9.9 compute the reduced form and the levels. The section does not treat the descent from $K_A$ to $K$.
 
 ## [0.6.0] - 2026-11-29
 
