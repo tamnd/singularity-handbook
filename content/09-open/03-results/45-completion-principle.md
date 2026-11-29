@@ -269,7 +269,7 @@ The field $F$ has transcendence degree 2, rational rank 1 and residue field $k$,
 3. So $F/E$ is not separably generated: $\operatorname{trdeg} F/E = 0$ forces $s = 0$, and $F/E$ is not separable. Theorem 3.45.12 does not apply to the pair $E \subseteq F$.
 4. The step that fails is Lemma 3.45.11. The extension $E^h/E$ is separable algebraic (fact (a)). The element $w$ is purely inseparable over $E$ and $w \notin E$. An element that is separable and purely inseparable over $E$ lies in $E$. So no embedding of $F$ in $E^h$ over $E$ exists, and Lemma 3.45.8 cannot be applied. Lemma 3.45.9 and Proposition 3.45.10 are not involved.
 5. M($E$) holds, and M($F$) holds. Both follow from Theorem 3.45.12 with the smaller base $k(u)$, which has M by Example 3.45.13, part 3: $F = k(u)(w)$ and $E = k(u)(w^p)$ are dense and purely transcendental over $k(u)$, with $s = 1$. So the example does not show that M fails. It shows that the proof cannot go from M($E$) to M($F$) along a dense purely inseparable extension, and that another base can help.
-6. The field $E$ is not defectless: the extension $F/E$ is immediate by Lemma 3.45.5, part 2, of degree $p$, so it has defect $p$. This agrees with Remark 3.45.15 below.
+6. The field $E$ is not defectless. The extension $F/E$ is purely inseparable, so the valuation of $E$ has only one extension to $F$. The extension is immediate by Lemma 3.45.5, part 2, and it has degree $p$, so it has defect $p$. This agrees with Remark 3.45.15 below.
 
 ### Relation to the literature
 
