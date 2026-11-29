@@ -10,7 +10,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ### Changed
 
-- Volume 1, Section 3.3 (the blowup chart of $A_m$ and its type $A_{m-2}$), Proposition 5.3.8 (Steps 1 and 2, and the proposition in an abstract form), Example 5.3.9 (the last step), Theorem 4.4.9 (the Cohen ring of a perfect field, and the local homomorphism of part 2 for a perfect field) and Proposition 5.1.6 (the full statement) have new Lean lines. The proofs are in tamnd/singularity-lean#388, #389, #390, #393, #395, #396, #397 and #398.
+- Volume 1, Section 3.3 (the blowup chart of $A_m$ and its type $A_{m-2}$), Proposition 5.3.8 (Steps 1 and 2, and the proposition in an abstract form), Example 5.3.9 (the last step), Theorem 4.4.9 (the Cohen ring of a perfect field, and the local homomorphism of part 2 for a perfect field) Proposition 5.1.6 (the full statement) and Theorem 5.1.7 (parts 1 and 3 in part) have new Lean lines. The proofs are in tamnd/singularity-lean#388, #389, #390, #393, #395, #396, #397, #398 and #399.
 
 ## [0.8.0] - 2026-11-29
 
