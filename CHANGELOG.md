@@ -8,6 +8,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 - Volume 9, Section 3.45 proves the completion principle. Definitions 3.45.1 to 3.45.4 define valued function fields of rank one, states, monomials, later states, the property M and dense subfields, and Lemmas 3.45.5 and 3.45.6 give their elementary properties. Lemmas 3.45.7 and 3.45.8 show that M goes up to a finite extension inside the henselization, Lemma 3.45.9 and Proposition 3.45.10 show that M goes up along a dense purely transcendental extension, and Lemma 3.45.11 is the Krasner step. Theorem 3.45.12 gives M and local uniformization for a valued function field of rank one that is dense and separably generated over a subfield with M. Example 3.45.13 computes the steps for one polynomial, Example 3.45.14 is the example of F. K. Schmidt, Remark 3.45.15 treats a defectless base, and Question 3.45.16, the dense purely inseparable case, is open.
 
+### Changed
+
+- The edition pins the map commit 8491af0, which adds the node SG000000CY of Volume 1, Section 3.3.
+
 ## [0.7.0] - 2026-11-29
 
 ### Added
