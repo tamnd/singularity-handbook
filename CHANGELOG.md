@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Changed
+
+- Volume 1, Proposition 6.2.5 has new Lean lines for the general case with a given separating transcendence basis. The proofs are in tamnd/singularity-lean#401.
+
 ## [0.8.1] - 2026-11-29
 
 ### Added
