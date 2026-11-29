@@ -20,6 +20,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ### Changed
 
+- Volume 5, Section 4.6: Lemma 4.6.5 and Theorem 4.6.6 name the Lean statements for the case of constant type and for part 2 of the dichotomy (`Singularity.exists_valuation_eval_eq`, `Singularity.range_eq_of_not_exists`, `Singularity.exists_valuation_sub_lt_one_of_not_exists`), and the last part of the section says that only the claim $e(L/K) = p$ is not in Lean.
 - Volume 9, Section 3.31: the text on dimension 3 and the multiplicity, the status of Problem 3.31.21 and fix (8) of the status cite Section 3.36, and the claim that Cossart's theorem works only on the locus of multiplicity $p$ is corrected.
 - Volume 9, Section 3.33: the proof of Proposition 3.33.9(2) enlarges the boundary to $E' \cup \operatorname{supp} \alpha$, and the text after it, the text on the implicit locus, the consequences of a counterexample, open item 4 and the status cite Section 3.36.
 - Volume 9, Section 3.35: the remark on dimension 3 after Problem 3.35.6 and the reference to Cossart's theorem cite Section 3.36, and the claim that the theorem works only on the locus of multiplicity $p$ is corrected.
