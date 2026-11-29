@@ -4,8 +4,11 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.8.0] - 2026-11-29
+
 ### Added
 
+- Volume 0, Section 5.1 describes edition 0.8.0.
 - Volume 9, Section 3.50 proves that a good ring survives the ramified steps of prime degree. Definition 3.50.1 defines a good ring, Lemma 3.50.2 is the cone lemma for a general lattice, Lemma 3.50.3 is a count of dimensions for a chart, and Lemma 3.50.4 gives a basis of powers in a ramified step of prime degree. Proposition 3.50.5 and Lemma 3.50.6 show with Theorem 3.47.2 that a good ring exists if and only if M holds (Proposition 3.50.7). Lemma 3.50.8 treats a step inside the henselization, Lemma 3.50.9 is the Artin-Schreier chart, Lemma 3.50.10 and Corollary 3.50.11 treat the radical steps, Proposition 3.50.12 splits an Artin-Schreier step into the split, ramified and defect cases, Proposition 3.50.13 treats the ramified case, and Corollaries 3.50.14 and 3.50.15 give M and local uniformization for a tower of these steps. Examples 3.50.16 to 3.50.19 compute base fields and charts. The Artin-Schreier defect step (Problem 3.50.20) stays open.
 - Volume 9, Section 3.51 studies many rises of the residual slope and the limits of the W cycle. Definitions 3.51.1 and 3.51.2 define the W cycle, its groups, pieces, breakers, threshold, gap and phase, and the hypotheses (H) and (C). Lemma 3.51.3 gives the map of the cycle on exponents, Example 3.51.4 follows the monomials of $W$ through one cycle, Proposition 3.51.5 proves the return of the square for every odd $p$, Theorem 3.51.6 bounds a rise after a rise under (H), Corollary 3.51.7 says which rises can be followed at once by a rise for $p = 3$, and Corollary 3.51.8 shows that the window of Lemma 3.40.8 has no integer at the next rise from a start of the cycle. Lemma 3.51.9 and Proposition 3.51.10 show that a rise to $\frac73$ needs a breaker prepared by a factor $\Theta^k$, Example 3.51.11 finds the groups of $\Theta^2$ in $V$, Lemma 3.51.12 shows that extra initial monomials block a rise, Theorem 3.51.13 gives the germ $V$ with two rises [C], and Proposition 3.51.14 explains why $V$ has no third rise. Proposition 3.51.15 collects the computations, Question 3.51.16 states a candidate for a quantity that the rises use up, and Remark 3.51.17 keeps Remark 3.30.21 open.
 
