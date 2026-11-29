@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Section 2.6 is a survey of the literature on henselian rationality and on valuations with transcendence defect one. It gives the exact statements of Kuhlmann, Knaf-Kuhlmann, Temkin and Cutkosky-Kuhlmann-Rzepka that apply to the setting of Volume 5, Section 4.5, shows where the Artin-Schreier step of Kuhlmann uses a separably tame base, quotes the open problems (HR) and (LU) of Kuhlmann, states the purely inseparable descent as Problem 2.6.21, reads the counterexample of Kuhlmann of 2001, and ends with a list of what is known and what is open. It proves no new theorem. The introduction of Part 2 describes Section 2.6.
+
 ## [0.6.0] - 2026-11-29
 
 ### Added
