@@ -84,7 +84,7 @@ We now show that the field $K'$ of Example 5.3.7 gives such a ring. We keep the 
 
 **Proposition 5.3.8.** Let $R'$ be the integral closure of $R$ in $K'$. Then $R'$ is not a finite $R$-module.
 
-Lean: `Singularity.Algebra.tmul_sub_tmul_pow_eq_zero`, `Singularity.Algebra.tmul_eq_tmul_of_isReduced` (step 3 of the proof), `Singularity.Algebra.isDiscreteValuationRing_integralClosure_of_forall_pow` (step 1 of the proof, for each $n > 0$ with $y^n \in K$ for all $y \in K'$), `Singularity.Algebra.isDomain_tensorProduct_adicCompletion_of_isDiscreteValuationRing` (step 2 of the proof: $R' \otimes_R \hat{R}$ is the completion of $R'$, so it is a domain).
+Lean: `Singularity.Algebra.not_finite_integralClosure_of_tmul_pow` (the proposition in an abstract form: $R$ is a discrete valuation ring of characteristic $p$, $y^p \in K$ for all $y \in K'$, $f \notin K$, $f^p = c \in R$, and $c$ has a $p$-th root in $\hat{R}$). The steps are `Singularity.Algebra.tmul_sub_tmul_pow_eq_zero`, `Singularity.Algebra.tmul_eq_tmul_of_isReduced` (step 3 of the proof), `Singularity.Algebra.isDiscreteValuationRing_integralClosure_of_forall_pow` (step 1 of the proof, for each $n > 0$ with $y^n \in K$ for all $y \in K'$), `Singularity.Algebra.isDomain_tensorProduct_adicCompletion_of_isDiscreteValuationRing` (step 2 of the proof: $R' \otimes_R \hat{R}$ is the completion of $R'$, so it is a domain). The ring of Nagata of Example 5.3.7 is not in Lean, so Lean does not show that it satisfies these hypotheses.
 
 *Proof.* Assume that $R'$ is a finite $R$-module. We derive a contradiction in three steps.
 
@@ -100,7 +100,7 @@ The image of $z$ is the class of $T - f$. This class is not $0$, because the cla
 
 Thus $D$ is a Noetherian local domain of dimension $1$ whose normalization is not finite. It is finite over the discrete valuation ring $R$. For $X = \operatorname{Spec} D$, the proof of Theorem 2.5.6 fails at Proposition 2.5.4: the normalization of $X$ is not a finite morphism. This does not show that $X$ has no resolution, and we do not claim it. The example shows that the theorem of Noether (Theorem 2.4.7) needs a hypothesis such as finite type over a field.
 
-Lean: `Singularity.Algebra.not_finite_of_not_finite_of_finite` (the last step). The ring of Nagata is not in Lean yet.
+Lean: `Singularity.Algebra.not_finite_of_not_finite_of_finite`, `Singularity.Algebra.not_finite_integralClosure_adjoin_of_tmul_pow` (the last step, with the hypotheses of the abstract form of Proposition 5.3.8). The ring of Nagata is not in Lean yet, and the proof that $D$ is local of dimension $1$ is not in Lean yet.
 
 ### Notes and references
 
