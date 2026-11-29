@@ -59,7 +59,7 @@ An isomorphism of valued fields over $k$ maps states to states, monomials to mon
 
 **Definition 3.45.4 (dense subfield).** Let $(L, \nu)$ be a valued field and $E \subseteq L$ a subfield. Then $E$ is *dense* in $L$ if for each $z \in L$ and each $\gamma \in \nu(L^\times)$ there is $c \in E$ with $\nu(z - c) > \gamma$.
 
-This statement is not in Lean.
+Lean: `Singularity.DenseSubfield` (with a multiplicative valuation: for each $z \in L$ and each $y \in L^\times$ there is $c \in E$ with $v(z - c) < v(y)$)
 
 If $L$ has rank one, then $E$ is dense in $L$ if and only if $L$ lies in the completion $\hat E$ of $(E, \nu)$, inside the completion of $L$. This is the condition "$(L, \nu)$ lies in the completion of $(E, \nu)$" of [KK09]. The definition with $\ge$ in place of $>$ gives the same notion, because $\nu(L^\times)$ has no largest element.
 
@@ -70,7 +70,7 @@ If $L$ has rank one, then $E$ is dense in $L$ if and only if $L$ lies in the com
 3. If $E \subseteq E' \subseteq L$ is a field, then $E$ is dense in $E'$, and $E'$ is dense in $L$.
 4. If $(L, \nu)$ has rank one, then for each $z \in L$ and each real number $\Lambda$ there is $c \in E$ with $\nu(z - c) > \Lambda$.
 
-This statement is not in Lean.
+Lean: `Singularity.DenseSubfield.eq_top_of_valuation_eq_one` (part 1), `Singularity.DenseSubfield.exists_valuation_sub_lt` and `Singularity.DenseSubfield.image_eq_range` (the value group in part 2), `Singularity.DenseSubfield.exists_valuation_sub_lt_one` (the residue field in part 2, in this form: each $z \in L$ of value 0 has an element $c \in E$ with $\nu(z - c) > 0$), `Singularity.DenseSubfield.comap_subtype` and `Singularity.DenseSubfield.of_le` (part 3). Part 4 is not in Lean.
 
 *Proof.* 1. Let $\nu$ be trivial on $E$, and assume that there is $z \in L \setminus E$. For $c \ne c'$ in $E$ we have $\nu(c - c') = 0$. So at most one $c_0 \in E$ has $\nu(z - c_0) > 0$, because two such elements would give $\nu(c - c') > 0$. Density with $\gamma = 0 \in \nu(L^\times)$ gives an element $c_0 \in E$ with $\nu(z - c_0) > 0$. Now $z \ne c_0$, so $\gamma' = \nu(z - c_0)$ is in $\nu(L^\times)$. Density with $\gamma'$ gives $c \in E$ with $\nu(z - c) > \gamma' > 0$. So $c = c_0$ by the uniqueness, and $\nu(z - c_0) > \nu(z - c_0)$. This is a contradiction. So $L = E$.
 
@@ -304,7 +304,7 @@ In Example 3.45.14 the answer is yes, because another base exists. We do not kno
 - It does not treat the dense purely inseparable case. Question 3.45.16 is open.
 - It does not prove local uniformization or resolution of singularities in characteristic $p$ and transcendence degree 4 or more. Conjecture 2.3.1 is open.
 - It gives no new case of local uniformization. When M($E$) holds, local uniformization of $F$ also follows from [KK09, Propositions 3.11 and 3.5].
-- No statement of this section is in Lean.
+- Only Definition 3.45.4 and parts 1 to 3 of Lemma 3.45.5 are in Lean. No other statement of this section is in Lean.
 
 ### Exercises
 
@@ -318,7 +318,7 @@ In Example 3.45.14 the answer is yes, because another base exists. We do not kno
 - Lemma 3.45.11 is known. We give the proof, with Krasner's lemma (Volume 5, Lemma 4.10.1) as input.
 - Lemmas 3.45.7, 3.45.8 and 3.45.9, Proposition 3.45.10 and Theorem 3.45.12 are a result of this project. The proofs are new, and they are not yet in a journal. They are new only in the sense of the part "Relation to the literature": each step of the proof of Theorem 3.45.12 is in [KK09], and the statement with M($E$) for a general base was not found there. The proofs use the cited facts on henselizations. The proofs were read inside the project only. An outside expert has not yet read them.
 - Examples 3.45.13 and 3.45.14 are computed by hand. Remark 3.45.15 follows from [KK09, Lemma 3.12]. Question 3.45.16 is open.
-- No statement of this section is in Lean, and the map has no nodes for the new statements yet.
+- Only Definition 3.45.4 and parts 1 to 3 of Lemma 3.45.5 are in Lean, and the map has no nodes for the new statements yet.
 
 ### Notes and references
 
