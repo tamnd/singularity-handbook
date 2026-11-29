@@ -48,9 +48,9 @@ The scheme $X_g = \operatorname{Spec} A/(f)$ is affine and of finite type over $
 
 In particular, a proof of the open case $\mathrm{Res}(p, 4)$ gives P1 for $n = 4$. The converse is not known: a proof of P1 is a test of a method, not a proof of the open case.
 
-The statement with "smooth" in place of "regular" is false over an imperfect field (Section 2.4). The Lean proof of this third instance is planned.
+The statement with "smooth" in place of "regular" is false over an imperfect field (Section 2.4). Volume 1, Example 1.8.26 proves this third instance, and the library has its Lean proof.
 
-Node: SG0000000C · Lean: `Singularity.exists_regular_not_smooth` (planned, no Lean statement yet)
+Node: SG0000000C · Lean: `Singularity.exists_regular_not_smooth`
 
 The project is not the only place where the problem is stated in Lean. google-deepmind/formal-conjectures states it as `resolution_of_singularities`, with a different definition of a resolution: an integral scheme $Y$, smooth over $k$, with a proper morphism $Y \to X$ that is birational over $X$. That statement is for integral $X$ over a perfect field. If the two statements disagree where they meet, then one of them is wrong. The next proposition is the check.
 
