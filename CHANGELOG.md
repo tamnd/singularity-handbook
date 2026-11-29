@@ -4,15 +4,16 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Section 3.53 proves a swap criterion for an Artin-Schreier defect step over the henselization of $k(x, t)$, with $t$ immediate over a monomial base and a finite distance $\lambda$. Lemmas 3.53.1 to 3.53.3 give the analytic bound and the Taylor values near $t$, Theorem 3.53.5 shows that the dominant index $J(h)$ is a power of $p$, Theorem 3.53.12 and Corollary 3.53.13 show that a representative with $\nu(g - A - Bt) > \nu(B) + \lambda$, or with $J(h) = 1$, gives the property M, a good ring and local uniformization, Corollary 3.53.14 treats the representatives of degree less than $p$, Remark 3.53.15 relates the section to Kuhlmann and Vlahu, and Problem 3.53.20 asks whether each defect step has a representative with $J(h) = 1$.
+
 ### Changed
 
 - Name the Lean proofs that the completion of the ring of Nagata is $k[[x]]$ and that the ring of Nagata is not a G-ring (Volume 1, Example 5.3.7).
 - Name the Lean proof of the uniqueness of the Cohen ring for a perfect field (Volume 1, Theorem 4.4.9).
 - Volume 1, Proposition 6.2.5 has new Lean lines for the general case with a given separating transcendence basis and for the full proposition. The proofs are in tamnd/singularity-lean#401 and #403.
 - Volume 1, Example 5.3.7, Proposition 5.3.8 and Example 5.3.9 have new Lean lines for the ring of Nagata. The proofs are in tamnd/singularity-lean#402.
-### Added
-
-- Volume 9, Section 3.53 proves a swap criterion for an Artin-Schreier defect step over the henselization of $k(x, t)$, with $t$ immediate over a monomial base and a finite distance $\lambda$. Lemmas 3.53.1 to 3.53.3 give the analytic bound and the Taylor values near $t$, Theorem 3.53.5 shows that the dominant index $J(h)$ is a power of $p$, Theorem 3.53.12 and Corollary 3.53.13 show that a representative with $\nu(g - A - Bt) > \nu(B) + \lambda$, or with $J(h) = 1$, gives the property M, a good ring and local uniformization, Corollary 3.53.14 treats the representatives of degree less than $p$, Remark 3.53.15 relates the section to Kuhlmann and Vlahu, and Problem 3.53.20 asks whether each defect step has a representative with $J(h) = 1$.
 
 ## [0.8.1] - 2026-11-29
 
