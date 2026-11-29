@@ -16,6 +16,14 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 - Volume 9, Section 3.40: open items 3 and 6 and the status cite Section 3.42.
 - Volume 9, Section 2.5: the open list of the track M2, the M2 row and the notes cite Section 3.42.
 - Volume 9, the introduction of Part 3 describes Section 3.42.
+- Volume 9, Section 3.42 finds the open core of local uniformization in transcendence degree 4. Lemma 3.42.4 gives local uniformization of a valuation with a transcendental residue field from the lower transcendence degrees, Lemma 3.42.5 is a gluing lemma for local blowups, Proposition 3.42.8 treats rank at least 2, and Theorem 3.42.9 reduces local uniformization in each transcendence degree to rank one with an algebraic residue field. Lemma 3.42.3 writes the affine form of [CP19, Theorem 1.1]. Corollary 3.42.10 gives local uniformization of each valuation of rank at least 2 in transcendence degree 4, and Corollary 3.42.12 proves Conjecture 3.23.8. The case of rank one stays open.
+
+### Changed
+
+- Volume 9, Section 3.23: a paragraph after Conjecture 3.23.8, open item 1 and the status say that the conjecture is true, and cite Section 3.42.
+- Volume 9, Section 3.35: the remark after Theorem 3.35.2, Table 1, the paragraph after the table, the reference [Tem23] and the list of what the report does not prove cite Section 3.42; the rows of rank 2 or 3 are covered, and the open rows are of rank one.
+- Volume 9, Section 2.5: item 1 of the track VD, the open list and the VD row cite Section 3.42.
+- Volume 9, the introduction of Part 3 describes Section 3.42, and the paragraphs on Sections 3.23 and 3.35 cite it.
 
 ## [0.6.0] - 2026-11-29
 
