@@ -1,7 +1,7 @@
 ---
 title: The Cohen structure theorem
 nodes: [SG0000000P]
-sources: [Coh46, Mat, Eis95, AM69, EGA4-1]
+sources: [Coh46, Mat, Eis95, AM69, EGA4]
 status: drafted
 drafted_by: writer
 reviewed_by: []
@@ -110,4 +110,4 @@ We do not prove Theorem 4.4.9. Part 3 follows from part 2 by the arguments of Th
 
 ### Notes and references
 
-The structure theorem is due to Cohen [Coh46], who proved the existence of coefficient fields, of Cohen rings and of coefficient rings in all cases. Matsumura proves the existence of coefficient fields with formal smoothness, and treats the structure theorems in [Mat, Sections 28 and 29]. Lemma 4.4.3 is one form of the lemma of Hensel; see [Eis95, Chapter 7] for other forms and the proof by Newton's method. The construction of the Teichmüller lift for a perfect residue field is the classical one. When $\kappa$ is not perfect, one proof of Theorem 4.4.4 in characteristic $p$ chooses a $p$-basis of $\kappa$ (Section 6.2) and lifts it; the choice of the lifts is the source of the non-uniqueness. The proof above does not choose a $p$-basis. The claim in the proof says that each field of characteristic $p$ is formally smooth over $\mathbb{F}_p$, and the step from the claim to the coefficient field is the lifting theorem of Grothendieck [EGA4-1, Chapter 0, Theorem 19.6.1]. The choice in the lemma of Zorn and the choice of the lifts $\beta$ are again the source of the non-uniqueness. In Example 4.4.5 the two coefficient fields come from two lifts of the transcendental element $s$.
+The structure theorem is due to Cohen [Coh46], who proved the existence of coefficient fields, of Cohen rings and of coefficient rings in all cases. Matsumura proves the existence of coefficient fields with formal smoothness, and treats the structure theorems in [Mat, Sections 28 and 29]. Lemma 4.4.3 is one form of the lemma of Hensel; see [Eis95, Chapter 7] for other forms and the proof by Newton's method. The construction of the Teichmüller lift for a perfect residue field is the classical one. When $\kappa$ is not perfect, one proof of Theorem 4.4.4 in characteristic $p$ chooses a $p$-basis of $\kappa$ (Section 6.2) and lifts it; the choice of the lifts is the source of the non-uniqueness. The proof above does not choose a $p$-basis. The claim in the proof says that each field of characteristic $p$ is formally smooth over $\mathbb{F}_p$, and the step from the claim to the coefficient field is the lifting theorem of Grothendieck [EGA4, Chapter 0, Theorem 19.6.1]. The choice in the lemma of Zorn and the choice of the lifts $\beta$ are again the source of the non-uniqueness. In Example 4.4.5 the two coefficient fields come from two lifts of the transcendental element $s$.
