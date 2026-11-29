@@ -12,6 +12,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ### Changed
 
+- Volume 1, Proposition 5.2.6: the Lean line now names the proof for a complete Noetherian local ring with a perfect residue field, or with a residue field of characteristic $0$ (tamnd/singularity-lean#428). The case of a residue field that is not perfect stays a gap.
 - Volume 1, Theorem 5.2.5 and Theorem 5.2.8: the Lean lines now name the proof that a regular ring is universally catenary (tamnd/singularity-lean#426), and the proofs that a Dedekind domain is universally catenary and that a field is excellent (tamnd/singularity-lean#427). The statement for a Cohen-Macaulay ring that is not regular, and the J-2 property of a Dedekind domain, stay gaps.
 
 ## [0.8.2] - 2026-11-30
