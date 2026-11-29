@@ -11,6 +11,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ### Changed
 
+- Name the Lean proof of the formal part of Theorem 5.2.5 (Volume 1): a Noetherian ring whose local rings satisfy the formula for height and dimension is catenary. The proof is in tamnd/singularity-lean#419.
 - Name the Lean proof that the generic formal fibre of the ring of Nagata is $k((x))$ (Volume 1, Example 5.3.7). The proof is in tamnd/singularity-lean#418.
 - Name the Lean proofs that a quotient and a localization of an excellent or quasi-excellent ring are excellent or quasi-excellent (Volume 1, Theorem 5.2.8, part 2). The proofs are in tamnd/singularity-lean#412.
 - Name the Lean proof that a complete Noetherian local ring with a perfect residue field $\kappa$ is a quotient of $W(\kappa)[[X_1, \dots, X_n]]$ (Volume 1, Theorem 4.4.9, part 2). The proof is in tamnd/singularity-lean#411.
