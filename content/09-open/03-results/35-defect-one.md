@@ -41,7 +41,7 @@ We collect the known results that bear on the problem. They are all cited, and t
 
 The Lean library states item 1 in the form of [KK05], with a separable residue field, item 2 for $n = 3$, and item 4 as `Singularity.localUniformization_abhyankar`, `Singularity.localUniformization_three` and `Singularity.localUniformization_inseparable` (the statements only). The other items are not in Lean.
 
-Item 6 does not apply to the fields of this section: by Volume 5, Section 4.5, the bases $K_0$ there are not perfect and their value groups are not divisible by $p$, so they are not tame and not separably tame. Item 7 changes the rank, and we do not claim that it keeps $r$ and $d$. For $n = 4$ the case that stays open after items 1 and 3 is the case $d = 0$ and $r \le 3$, that is $\varepsilon = 4 - r \ge 1$. The value group is then of rational rank 1, 2 or 3, and the residue field is $k$, because $k$ is algebraically closed and $F\nu$ is algebraic over $k$.
+Item 6 does not apply to the fields of this section: by Volume 5, Section 4.5, the bases $K_0$ there are not perfect and their value groups are not divisible by $p$, so they are not tame and not separably tame. Item 7 changes the rank, and we do not claim that it keeps $r$ and $d$. For $n = 4$ each valuation of rank at least 2 has local uniformization by Section 3.43, Corollary 3.43.10, which does not use item 7. So the case that stays open after items 1 and 3 and Corollary 3.43.10 is the case of rank 1 with $d = 0$ and $r \le 3$, that is $\varepsilon = 4 - r \ge 1$. The value group is then of rational rank 1, 2 or 3, and the residue field is $k$, because $k$ is algebraically closed and $F\nu$ is algebraic over $k$.
 
 The book proves two more cases with $d = 0$. The first case is the value group $\mathbb{Z}$. Section 3.23 states it with reference to Theorem 3.23.2, and we give the proof here.
 
@@ -83,16 +83,17 @@ Table 1 sorts the valuations of a function field of transcendence degree 4 over 
 | $d \ge 1$, $r + d \le 3$ | $\ge 1$ | any | any | [CP08, CP09] over $k(y)$ | Theorem 3.35.2, item 3 | |
 | $(3, 0)$ | 1 | 1 | yes | none for the row | only for a base as in Lemma 3.35.4. Volume 5, Theorem 4.8.6: each $F$ that is purely inseparable of degree 1 or $p$ over $K_0(x)$ for one $x \in F$, that is, $F = K_0(x)$ or $F = K_0(x, z)$ with $z^p = g(x)/h(x)$, $g, h \in K_0[X]$; by Proposition 4.8.7 these are the $F$ for which $K_0F^p$ is a rational function field over $K_0$, and Corollary 4.8.8 is the hypersurface form. The fields of Theorem 4.5.16 and Corollary 4.5.17 are of this kind. Volume 5, Theorem 4.7.17 and Corollaries 4.7.18 and 4.7.19: $F = K_0(x, z)$ with $\wp(z) = f(x)$, $f \in K_0[X] \cap \mathcal{A}$. Also each $F \subseteq K_0(y)^h$ (Proposition 3.35.8, item 1) | each other $F$, for example the equation of Example 4.7.24 |
 | $(3, 0)$ | 1 | 1 | no | none | none | the whole row |
-| $(3, 0)$ | 1 | 2 or 3 | any | [Tem23] reduces to rank 1 in general | none | the whole row in this book |
+| $(3, 0)$ | 1 | 2 or 3 | any | [NS14, Tem23] reduce to rank 1 in general | Corollary 3.43.10: each valuation of the row | |
 | $(2, 0)$ | 2 | 1 | yes | none for the row | Theorem 3.23.15 and Corollary 3.23.16: $\Gamma \cong \mathbb{Z}^2$, a projection with the ball property at both steps | the other valuations (Conjecture 3.23.17) |
-| $(2, 0)$ | 2 | 2 | yes | none for the row | Theorem 3.23.5: $\Gamma \cong \mathbb{Z}^2$, the coarsening has a finitely generated residue field | the other valuations (Conjecture 3.23.8) |
-| $(2, 0)$ | 2 | 1 or 2 | no | none | none | the whole row |
+| $(2, 0)$ | 2 | 2 | yes | none for the row | Theorem 3.23.5: $\Gamma \cong \mathbb{Z}^2$, the coarsening has a finitely generated residue field. Corollary 3.43.10: each valuation of the row | |
+| $(2, 0)$ | 2 | 1 | no | none | none | the whole row |
+| $(2, 0)$ | 2 | 2 | no | none | Corollary 3.43.10: each valuation of the row | |
 | $(1, 0)$ | 3 | 1 | yes | [KK09, Theorem 1.5] | Proposition 3.35.3: $\Gamma = \mathbb{Z}$ | |
 | $(1, 0)$ | 3 | 1 | no | none | none | the whole row, for example $\Gamma = \mathbb{Z}[1/p]$ |
 
 Table 1. The valuations of a function field of transcendence degree 4 over $k$.
 
-The row $(3, 0)$ with rank 1 and a finitely generated group is the first open row. The book covers only the fields of one step over a base as in Lemma 3.35.4: a purely inseparable step of degree $p$ over $K_0(x)$, or an Artin-Schreier step $\wp(z) = f(x)$ with $f \in \mathcal{A}$, and the fields with $F \subseteq K_0(y)^h$. Nothing in the book says that each valuation of the row has such a presentation. For rank 2 or 3 with $r = 3$ the group can be finitely generated, for example $\mathbb{Z}^3$ with a lexicographic order; the book has no method for these rows, and we do not claim that the reduction of [Tem23] to rank 1 keeps the row. In the rows with $\varepsilon \ge 2$ the book has the exceptions of Proposition 3.35.3 and Section 3.23, and no general method.
+The row $(3, 0)$ with rank 1 and a finitely generated group is the first open row. The book covers only the fields of one step over a base as in Lemma 3.35.4: a purely inseparable step of degree $p$ over $K_0(x)$, or an Artin-Schreier step $\wp(z) = f(x)$ with $f \in \mathcal{A}$, and the fields with $F \subseteq K_0(y)^h$. Nothing in the book says that each valuation of the row has such a presentation. The rows of rank 2 or 3 are closed by Corollary 3.43.10, with no condition on the value group or on the residue field of the coarsening. So in transcendence degree 4 each valuation of rank at least 2 has local uniformization, and the open rows are of rank 1. In the rows of rank 1 with $\varepsilon \ge 2$ the book has the exceptions of Proposition 3.35.3 and Section 3.23, and no general method.
 
 ### Problem W
 
@@ -257,7 +258,7 @@ The cited theorems, where they are published, and the hypotheses that the book u
 - [Tem13] M. Temkin, Inseparable local uniformization, J. Algebra 373 (2013), arXiv 0804.1554. Used: Theorem 1.3.2 (Volume 5, Theorem 4.1.1), for a finitely generated extension $K/k$, through Volume 5, Proposition 4.1.2.
 - [CP08, CP09] V. Cossart and O. Piltant, Resolution of singularities of threefolds in positive characteristic I and II, J. Algebra 320 (2008), 1051-1082, and 321 (2009), 1836-1976. Used: local uniformization in transcendence degree 3 over each field of characteristic $p$ (Volume 3, Theorem 4.1.5), as a cited theorem.
 - [Cos87, Pos24] Cossart's theorem on a base of dimension 3, in the form of Section 3.36. Used only in the remark on dimension 3 after Problem 3.35.6.
-- [Tem23] M. Temkin, the reduction of local uniformization to height one, arXiv 2301.09160, and [NS14] J. Novacoski and M. Spivakovsky. Used only in Theorem 3.35.2, item 7. This report does not use them in a proof.
+- [Tem23] M. Temkin, the reduction of local uniformization to height one, arXiv 2301.09160, and [NS14] J. Novacoski and M. Spivakovsky. Used only in Theorem 3.35.2, item 7, and in the column "literature" of Table 1. This report does not use them in a proof.
 - F.-V. Kuhlmann, Elimination of ramification II: henselian rationality, Israel J. Math. 234 (2019), arXiv 1701.05508, Theorems 1.2 and 1.3. Used only in Theorem 3.35.2, item 6. The theorems need a tame or separably tame base, and the bases of this report are neither.
 - [Kuh-book] F.-V. Kuhlmann, the book on valuation theory. Used for Hölder's theorem in Lemma 3.35.4, for the finite index of the value groups in Proposition 3.35.5, and, through Volume 5, Section 4.5, for henselizations and Hahn fields.
 - [Kap42] I. Kaplansky, Maximal fields with valuations, Duke Math. J. 9 (1942). Used through Volume 5, Lemma 4.6.5 and Section 3.23, for pseudo Cauchy sequences.
@@ -267,7 +268,7 @@ The cited theorems, where they are published, and the hypotheses that the book u
 - It does not prove the open case. Conjecture (a), in both forms, and Conjecture (b) are open, and Problem W is open.
 - Local uniformization and resolution of singularities in characteristic $p$ and in dimension 4 or more are open (Volume 9, Conjecture 2.3.1). Nothing in this report changes that.
 - For the row $\varepsilon = 1$ the book has a method only for the fields of one step over a base as in Lemma 3.35.4 (Table 1): a purely inseparable step of degree $p$ over $K_0(x)$ (Volume 5, Theorem 4.8.6), an Artin-Schreier step $\wp(z) = f(x)$ with $f \in \mathcal{A}$ (Volume 5, Theorem 4.7.17), and the fields with $F \subseteq K_0(y)^h$. It does not prove that each such valuation has such a presentation. Volume 5, Section 4.8, does not treat a tower of steps or the separable step for a general polynomial.
-- For defect number 2 or more the book has no general method. It has three exceptions: the value group $\mathbb{Z}$ (Proposition 3.35.3), rank 1 with $\Gamma \cong \mathbb{Z}^2$ and the ball property at both steps of a projection (Theorem 3.23.15 and Corollary 3.23.16), and rank 2 with a finitely generated residue field of the coarsening (Theorem 3.23.5).
+- For defect number 2 or more and rank 1 the book has no general method. It has two exceptions: the value group $\mathbb{Z}$ (Proposition 3.35.3), and $\Gamma \cong \mathbb{Z}^2$ with the ball property at both steps of a projection (Theorem 3.23.15 and Corollary 3.23.16). Each valuation of rank at least 2 has local uniformization by Corollary 3.43.10.
 - It does not prove an implication between (a-W) and (a-H), and it does not prove that Conjecture (b) gives local uniformization.
 - It does not prove that the reduction to rank one [Tem23, NS14] keeps the numbers $r$ and $d$.
 
