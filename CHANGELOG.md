@@ -4,6 +4,15 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Section 3.39 treats Cossart's Problème I.B in dimension 4. Lemma 3.39.2 identifies the ideal of the thesis at a closed point in each dimension, with the local branches of a boundary with normal crossings. Proposition 3.39.5 shows that (D) is equivalent to the valuative form of the problem with a free boundary, Theorem 3.39.6 shows that each global form of the problem in dimension 4 gives (D) in dimension 4, and Corollary 3.39.7 gives $\mathrm{PILU}_4$ from it. Remark 3.39.8 gives the implications between the forms, and the form with the boundary of a modification is open. Proposition 3.39.10 identifies the cover of (D) with Posva's ring of invariants of a foliation. Lemma 3.39.12 puts the near points into the directrix at rational points in each dimension, and Proposition 3.39.14 shows that a permissible surface center in dimension 4 has at most one near point over each closed point. Examples 3.39.16 to 3.39.20 show that I.F.1 read literally, I.F.2, II.C.2.1, the first step of II.C.2.2 and II.B or C.0.1 of the thesis fail in dimension 4, Remark 3.39.22 lists what the termination in dimension 4 needs, and Proposition 3.39.23 reports the checks by computation.
+
+### Changed
+
+- Volume 9, Section 2.5: the status of Conjecture 2.5.3, the remark on the end case, the track FP, the open list, the FP row, the diagram, the critical path and the notes cite Section 3.39.
+- Volume 9, the introduction of Part 3 describes Section 3.39.
+
 ### Fixed
 
 - Volume 1, Section 4.4 cites EGA IV as the key EGA4 of the map, so the check finds the source.
