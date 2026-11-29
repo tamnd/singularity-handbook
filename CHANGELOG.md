@@ -12,6 +12,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 ### Changed
 
 - The edition pins the map commit 8491af0, which adds the node SG000000CY of Volume 1, Section 3.3.
+- Volume 9, Section 3.46 studies the key polynomials of a valuation of rank one with residue field $k$ on a rational function field over a monomial base (Setting RF, Definition 3.46.1). Lemma 3.46.13 shows that the MacLane-Vaquié chain has no limit augmentation, Proposition 3.46.11 describes the elementary chain, Theorem 3.46.15 gives the three cases V, (a) and (b), and Proposition 3.46.16 gives the stability on the plateau.
+- Volume 9, Section 3.47 proves local uniformization, in the form of the property M, for the fields of Setting RF (Theorem 3.47.2). Lemma 3.47.4 chooses a unimodular cone, Proposition 3.47.5 builds the toric chart, Propositions 3.47.7, 3.47.8 and 3.47.9 treat the cases (a), (b) and V, and Examples 3.47.10 and 3.47.11 compute two charts by hand.
 
 ## [0.7.0] - 2026-11-29
 
