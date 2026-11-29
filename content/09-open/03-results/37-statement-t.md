@@ -115,7 +115,7 @@ We say that $\mathcal{F}$ is *log regular for $E$* when $J = (1)$.
 **Definition 3.37.8 (regular, multiplicative and invariant).** Let $D$ be the saturated generator.
 
 1. $\mathcal{F}$ is *regular* at the closed point if $D$ does not vanish there, that is, $c_1$ or $c_2$ is a unit.
-2. $\mathcal{F}$ is *multiplicative* if in some regular system of parameters $(x, y)$ of $R$ a generator of $\mathcal{F}$ is $\alpha x \partial_x + \beta y \partial_y$ with $\alpha, \beta \in \mathbb{F}_p^\times$. It is *radial* if moreover $\alpha = \beta$.
+2. $\mathcal{F}$ is *multiplicative* if in some regular system of parameters $(x, y)$ of $R$ a generator of $\mathcal{F}$ is $\alpha x \partial_x + \beta y \partial_y$ with $\alpha, \beta \in \mathbb{F}_p^\times$. It is *radial* if also $\alpha = \beta$.
 3. A smooth curve $z = 0$ through the closed point is *invariant* if $z$ divides $D(z)$, and *transverse* if $D(z)$ is a unit.
 
 Lean: none yet
