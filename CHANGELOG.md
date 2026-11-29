@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Section 3.50 proves that a good ring survives the ramified steps of prime degree. Definition 3.50.1 defines a good ring, Lemma 3.50.2 is the cone lemma for a general lattice, Lemma 3.50.3 is a count of dimensions for a chart, and Lemma 3.50.4 gives a basis of powers in a ramified step of prime degree. Proposition 3.50.5 and Lemma 3.50.6 show with Theorem 3.47.2 that a good ring exists if and only if M holds (Proposition 3.50.7). Lemma 3.50.8 treats a step inside the henselization, Lemma 3.50.9 is the Artin-Schreier chart, Lemma 3.50.10 and Corollary 3.50.11 treat the radical steps, Proposition 3.50.12 splits an Artin-Schreier step into the split, ramified and defect cases, Proposition 3.50.13 treats the ramified case, and Corollaries 3.50.14 and 3.50.15 give M and local uniformization for a tower of these steps. Examples 3.50.16 to 3.50.19 compute base fields and charts. The Artin-Schreier defect step (Problem 3.50.20) stays open.
+
 ## [0.7.1] - 2026-11-29
 
 ### Added
