@@ -13,6 +13,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ### Changed
 
+- Volume 9, Section 3.45: Definition 3.45.4 and parts 1 to 3 of Lemma 3.45.5 now have Lean lines. They name the declarations of the module `Singularity.Valuation.DenseSubfield`. Part 4 of the lemma is not in Lean.
 - The edition pins the map commit 8491af0, which adds the node SG000000CY of Volume 1, Section 3.3.
 
 ## [0.7.0] - 2026-11-29
