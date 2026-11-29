@@ -102,7 +102,7 @@ The image of $z$ is the class of $T - f$. This class is not $0$, because the cla
 
 Thus $D$ is a Noetherian local domain of dimension $1$ whose normalization is not finite. It is finite over the discrete valuation ring $R$. For $X = \operatorname{Spec} D$, the proof of Theorem 2.5.6 fails at Proposition 2.5.4: the normalization of $X$ is not a finite morphism. This does not show that $X$ has no resolution, and we do not claim it. The example shows that the theorem of Noether (Theorem 2.4.7) needs a hypothesis such as finite type over a field.
 
-Lean: `Singularity.Algebra.not_finite_of_not_finite_of_finite`, `Singularity.Algebra.not_finite_integralClosure_adjoin_of_tmul_pow` (the last step, with the hypotheses of the abstract form of Proposition 5.3.8). `Singularity.Algebra.nagataRing_not_finite_integralClosure_adjoin` (the example for the ring of Nagata). The proof that $D$ is local of dimension $1$ is not in Lean yet.
+Lean: `Singularity.Algebra.not_finite_of_not_finite_of_finite`, `Singularity.Algebra.not_finite_integralClosure_adjoin_of_tmul_pow` (the last step, with the hypotheses of the abstract form of Proposition 5.3.8). `Singularity.Algebra.nagataRing_not_finite_integralClosure_adjoin` (the example for the ring of Nagata). `Singularity.Algebra.nagataRingAdjoin_isLocalRing_ringKrullDim` ($D$ is a Noetherian local domain of dimension $1$, and the integral closure of $D$ is not a finite $D$-module).
 
 ### Notes and references
 
