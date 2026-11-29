@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Section 3.35 is a report on the open case with defect number one (tamnd/singularity-handbook#363). Definition 3.35.1 defines the defect number $n - r - d$, and Theorem 3.35.2 collects the known cases. Proposition 3.35.3 proves local uniformization for the value group $\mathbb{Z}$ with residue field $k$, Lemma 3.35.4 gives the Abhyankar base of Volume 5, Section 4.5, for a valuation of rank one with $r = n - 1$, $d = 0$ and a finitely generated value group, and Proposition 3.35.5 reduces local uniformization of a class of valuations that is closed under restriction to weak log monomialization along that class. A table sorts the valuations of transcendence degree 4, and it cites Volume 5, Sections 4.5 to 4.8, for the parts of the first open row that the book covers. Problem 3.35.6 (Problem W) and Conjectures 3.35.7 and 3.35.11 are open, and the section gives their evidence, test data and counterexamples, a list for an outside expert, and a list of what it does not prove. The introduction of Part 3 describes Section 3.35.
+
 ## [0.5.0] - 2026-11-29
 
 ### Added
