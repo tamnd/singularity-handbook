@@ -1,7 +1,7 @@
 ---
 title: The statement (T) for surface valuations
 nodes: [SG000000BR, SG0000003E, SG0000003F]
-sources: [Spi90, Pos24, CJS20, Mat, Cos87]
+sources: [Gir83, Spi90, Pos24, CJS20, Mat, Cos87]
 status: drafted
 drafted_by: writer
 reviewed_by: []
