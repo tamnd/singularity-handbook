@@ -10,6 +10,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ### Changed
 
+- Name the Lean proofs that a quotient and a localization of an excellent or quasi-excellent ring are excellent or quasi-excellent (Volume 1, Theorem 5.2.8, part 2). The proofs are in tamnd/singularity-lean#412.
 - Name the Lean proof that a complete Noetherian local ring with a perfect residue field $\kappa$ is a quotient of $W(\kappa)[[X_1, \dots, X_n]]$ (Volume 1, Theorem 4.4.9, part 2). The proof is in tamnd/singularity-lean#411.
 - Name the Lean proof that a quotient of a Noetherian G-ring is a G-ring (Volume 1, Theorem 5.1.7, part 1). The proof is in tamnd/singularity-lean#409.
 - Name the Lean proof that the ring $D$ of Example 5.3.9 is a Noetherian local domain of dimension $1$ (Volume 1). The proof is in tamnd/singularity-lean#408.
