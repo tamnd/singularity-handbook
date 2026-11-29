@@ -1,6 +1,6 @@
 ---
 title: The rises of the residual slope along a branch
-nodes: [SG0000009K, SG0000009M, SG0000009R, SG0000009T, SG000000BG, SG000000CX]
+nodes: [SG0000009K, SG0000009M, SG0000009R, SG0000009T]
 sources: [Hir67, CP19]
 status: drafted
 drafted_by: writer
@@ -198,7 +198,7 @@ This conjecture is open. The evidence is Propositions 3.30.19, 3.34.2, 3.34.3 an
 
 ### Status
 
-The results are new in research note 102, which continues the task T3 of the review of the road in note 94 (tamnd/singularity#334). Before this section was written, research note 103a, Part 2, checked Lemmas 102.1 to 102.3, Proposition 102.4 and the files of note 102 from first principles. It found the lemmas correct, with these fixes. First, Proposition 102.4(1) said that $\delta'$ is the least slope $s_3$ over the monomials outside the $F$-part. Monomials with the same shadow can cancel, and the preparation can cancel monomials too, so this section states (1) under the hypothesis (N). Second, Proposition 102.4(2) said that the coefficient of a point with no shadow has the factor $(x_2 - \lambda x_0)^m$. Only one part of the coefficient has this factor, and this section states it so (Proposition 3.34.8(2)). Third, in the germ of Example 3.34.9 note 102 attributed the monomial $(8, 5, 0)$ to $G$; it is the image of $\gamma^4 a_2'$. Note 103a also checked the counts of Propositions 3.34.2, 3.34.3 and 3.34.11 against the output files. The computations have not been repeated by an independent program. Remark 3.34.4 corrects Proposition 3.30.20(3), and Section 3.30 is changed to agree. The map has nodes for Theorems 4.4.7, 4.4.8 and 4.4.13, Conjecture 4.4.6 and Propositions 4.5.14 and 4.5.30 of Volume 7, which this section uses, and no nodes yet for its new statements. None of the statements has a Lean proof. An outside expert has not yet read the result.
+The results are new in research note 102, which continues the task T3 of the review of the road in note 94 (tamnd/singularity#334). Before this section was written, research note 103a, Part 2, checked Lemmas 102.1 to 102.3, Proposition 102.4 and the files of note 102 from first principles. It found the lemmas correct, with these fixes. First, Proposition 102.4(1) said that $\delta'$ is the least slope $s_3$ over the monomials outside the $F$-part. Monomials with the same shadow can cancel, and the preparation can cancel monomials too, so this section states (1) under the hypothesis (N). Second, Proposition 102.4(2) said that the coefficient of a point with no shadow has the factor $(x_2 - \lambda x_0)^m$. Only one part of the coefficient has this factor, and this section states it so (Proposition 3.34.8(2)). Third, in the germ of Example 3.34.9 note 102 attributed the monomial $(8, 5, 0)$ to $G$; it is the image of $\gamma^4 a_2'$. Note 103a also checked the counts of Propositions 3.34.2, 3.34.3 and 3.34.11 against the output files. The computations have not been repeated by an independent program. Remark 3.34.4 corrects Proposition 3.30.20(3), and Section 3.30 is changed to agree. The map has nodes for Theorems 4.4.7, 4.4.8 and 4.4.13 and Conjecture 4.4.6 of Volume 7, which this section uses, and no nodes yet for its new statements. None of the statements has a Lean proof. An outside expert has not yet read the result.
 
 ### Notes and references
 

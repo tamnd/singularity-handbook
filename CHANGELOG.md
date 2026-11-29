@@ -7,6 +7,13 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 ### Added
 
 - Volume 5, Section 4.8 treats the full normalization for the purely inseparable step $z^p = f(x)$ over an Abhyankar base of rank one. Lemma 4.8.2 gives the coefficients of the normalization $N_cf = f - R_c^p$ at a center $c$, Theorem 4.8.3 shows that one change $z' = z - R_c(x)$ at a center near $x$ makes the linear term dominant for each polynomial $f$ with $f' \ne 0$, and Theorem 4.8.6 gives henselian rationality and local uniformization for each purely inseparable step of degree $p$ over $K_0(x)$. Examples 4.8.9 to 4.8.12 show that the center matters. The section does not treat a tower of steps or the separable step for a general $f$.
+- Volume 9, Section 3.34 continues the rises of the residual slope of Section 3.30. Proposition 3.34.2 gives the complete trees of Theorems 4.4.7 and 4.4.8 of Volume 7 for $p = 3, 5$, and Proposition 3.34.3 searches the 1200 germs of Proposition 3.30.20 again: 1090 trees are complete, and no branch has two rises. Lemmas 3.34.5 to 3.34.7 control a rise at a point blowup, Proposition 3.34.8 gives the two obstructions to a second rise after Theorem 4.4.8, Examples 3.34.9 and 3.34.10 are germs built by hand, and Conjecture 3.34.12 (at most one rise on a branch) is open.
+
+### Changed
+
+- Volume 9, Section 3.30: Proposition 3.30.20(3) no longer says that 524 of the 1200 trees are incomplete. The figure counted cut calls of the search, not germs (Remark 3.34.4). The text after Lemma 3.30.18 and after Proposition 3.30.19, Remark 3.30.21, open item 1 and the status cite Section 3.34.
+- Volume 9, Section 2.5: the open list of the track M2, the M2 row and the notes cite Section 3.34.
+- Volume 9, the introduction of Part 3 describes Section 3.34.
 
 ## [0.4.88] - 2026-11-29
 
