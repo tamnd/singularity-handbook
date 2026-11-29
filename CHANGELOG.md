@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Fixed
+
+- Volume 1, Section 4.4 cites EGA IV as the key EGA4 of the map, so the check finds the source.
+
 ## [0.5.1] - 2026-11-29
 
 ### Added
