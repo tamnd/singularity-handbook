@@ -84,7 +84,7 @@ We now show that the field $K'$ of Example 5.3.7 gives such a ring. We keep the 
 
 **Proposition 5.3.8.** Let $R'$ be the integral closure of $R$ in $K'$. Then $R'$ is not a finite $R$-module.
 
-Lean: `Singularity.Algebra.tmul_sub_tmul_pow_eq_zero`, `Singularity.Algebra.tmul_eq_tmul_of_isReduced` (step 3 of the proof), `Singularity.Algebra.isDiscreteValuationRing_integralClosure_of_forall_pow` (step 1 of the proof, for each $n > 0$ with $y^n \in K$ for all $y \in K'$)., `Singularity.Algebra.isDomain_tensorProduct_adicCompletion_of_isDiscreteValuationRing` (step 2 of the proof: $R' \otimes_R \hat{R}$ is the completion of $R'$, so it is a domain).
+Lean: `Singularity.Algebra.tmul_sub_tmul_pow_eq_zero`, `Singularity.Algebra.tmul_eq_tmul_of_isReduced` (step 3 of the proof), `Singularity.Algebra.isDiscreteValuationRing_integralClosure_of_forall_pow` (step 1 of the proof, for each $n > 0$ with $y^n \in K$ for all $y \in K'$), `Singularity.Algebra.isDomain_tensorProduct_adicCompletion_of_isDiscreteValuationRing` (step 2 of the proof: $R' \otimes_R \hat{R}$ is the completion of $R'$, so it is a domain).
 
 *Proof.* Assume that $R'$ is a finite $R$-module. We derive a contradiction in three steps.
 
