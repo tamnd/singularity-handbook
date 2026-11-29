@@ -46,11 +46,19 @@ If $A$ is a domain, then the number $s$ is the transcendence degree of $\operato
 
 **Example 2.2.2.** Let $A = k[x, y]/(xy - 1)$, the coordinate ring of a hyperbola. The element $x$ is not a good choice for $y_1$: the ring $A = k[x, x^{-1}]$ is not finite over $k[x]$, because $x^{-1}$ is not integral over $k[x]$. The substitution of the proof gives $z = x - y^{r}$ with $r = 2$. Then $y$ is a root of $T(z + T^2) - 1 = T^3 + zT - 1$, which is monic in $T$. Thus $A$ is finite over $k[z]$.
 
+**Theorem 2.2.3 (the dimension of a variety).** Let $k$ be a field and let $X$ be an integral scheme that is locally of finite type over $k$, with function field $k(X)$. Then $\dim X$ is the transcendence degree of $k(X)$ over $k$. Each nonempty open subset of $X$ has the same dimension.
+
+Node: SG0000002Y · Lean: `Singularity.topologicalKrullDim_eq_toENat_trdeg`, `Singularity.topologicalKrullDim_isOpen_eq`
+
+*Proof.* Let $V \subseteq X$ be a nonempty affine open set, and let $A = \mathcal{O}_X(V)$. Then $A$ is a domain of finite type over $k$, and $k(X)$ is the fraction field of $A$. By the paragraph after the proof of Theorem 2.2.1, $\dim V = \dim A$ is the transcendence degree of $k(X)$ over $k$. Let $d$ be this number. A point $x$ of $X$ has a coheight, which is the largest length of a chain of points $x = x_0, x_1, \dots, x_n$ such that $x_{i-1}$ is a proper specialization of $x_i$ for each $i$. Thus each $x_i$ is a generization of $x$. The dimension of an open set $U$ is the supremum of the coheights of the points of $U$, because each generization of $x$ is in each open set that contains $x$. Each nonempty open set $U$ is a union of nonempty affine open sets, and each of them has dimension $d$. Thus $\dim U = d$. For $U = X$ this gives $\dim X = d$. $\square$
+
+The theorem is also in [Har, Exercise II.3.20].
+
 ### The Lean proof
 
 Mathlib states Theorem 2.2.1 as `exists_finite_inj_algHom_of_fg k A`. For a field `k` and a nonzero finitely generated `k`-algebra `A`, it gives a number `s` and an injective `k`-algebra map `g : MvPolynomial (Fin s) k →ₐ[k] A` such that `g` is finite. The proof in Mathlib uses the same substitution as the proof above, and the namespace `NoetherNormalization` has the steps.
 
-The project uses the theorem for the claim on dimension after the proof. For a field `k` and a finitely generated `k`-algebra `A` that is a domain, `Singularity.ringKrullDim_eq_toENat_trdeg` states that the Krull dimension of `A` is the transcendence degree of `A` over `k`. The proof follows the paragraph after the proof of Theorem 2.2.1. The integral extension `k[y_1, ..., y_s] → A` keeps the dimension, and the transcendence degree is additive in towers. For a nonzero `f ∈ A`, `Singularity.ringKrullDim_localization_away_eq` states that `A_f` has the dimension of `A`. For each nonempty open subset `U` of `Spec A`, `Singularity.krullDim_isOpen_eq` states that `U` has the dimension of `A`. These are the affine case of map node SG0000002Y.
+The project uses the theorem for the claim on dimension after the proof. For a field `k` and a finitely generated `k`-algebra `A` that is a domain, `Singularity.ringKrullDim_eq_toENat_trdeg` states that the Krull dimension of `A` is the transcendence degree of `A` over `k`. The proof follows the paragraph after the proof of Theorem 2.2.1. The integral extension `k[y_1, ..., y_s] → A` keeps the dimension, and the transcendence degree is additive in towers. For a nonzero `f ∈ A`, `Singularity.ringKrullDim_localization_away_eq` states that `A_f` has the dimension of `A`. For each nonempty open subset `U` of `Spec A`, `Singularity.krullDim_isOpen_eq` states that `U` has the dimension of `A`. These are the affine case of map node SG0000002Y. Theorem 2.2.3 is in `Singularity/Scheme/Dimension.lean`. The function field is a $k$-algebra through the morphism to $\operatorname{Spec} k$ and the germ at the generic point, and this is `Singularity.functionFieldAlgebra`. The proof uses `Singularity.topologicalKrullDim_isOpen_eq_iSup` for the coheights and `Singularity.topologicalKrullDim_isOpen_eq_of_isTopologicalBasis` for the basis of affine open sets.
 
 ### Notes and references
 
