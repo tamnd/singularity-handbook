@@ -84,7 +84,7 @@ We now show that the field $K'$ of Example 5.3.7 gives such a ring. We keep the 
 
 **Proposition 5.3.8.** Let $R'$ be the integral closure of $R$ in $K'$. Then $R'$ is not a finite $R$-module.
 
-Lean: `Singularity.Algebra.tmul_sub_tmul_pow_eq_zero`, `Singularity.Algebra.tmul_eq_tmul_of_isReduced` (step 3 of the proof). Steps 1 and 2 are not in Lean yet.
+Lean: `Singularity.Algebra.tmul_sub_tmul_pow_eq_zero`, `Singularity.Algebra.tmul_eq_tmul_of_isReduced` (step 3 of the proof), `Singularity.Algebra.isDiscreteValuationRing_integralClosure_of_forall_pow` (step 1 of the proof, for each $n > 0$ with $y^n \in K$ for all $y \in K'$). Step 2 is not in Lean yet.
 
 *Proof.* Assume that $R'$ is a finite $R$-module. We derive a contradiction in three steps.
 
