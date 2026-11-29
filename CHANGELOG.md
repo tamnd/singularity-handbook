@@ -4,8 +4,11 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.8.1] - 2026-11-29
+
 ### Added
 
+- Volume 0, Section 5.1 describes edition 0.8.1.
 - Volume 9, Section 3.52 proves that analytically bounded generators of a henselization can be perturbed. Definition 3.52.3 defines an analytically bounded system with the Hasse derivatives of Lemma 3.52.2, Lemmas 3.52.4 and 3.52.5 give the substitution in the completion, and Theorem 3.52.6 shows that a system $\zeta'$ with $\nu(\zeta'_i - \zeta_i) > C_i$ generates the same henselization. Lemmas 3.52.9 to 3.52.12 give bounds, Theorem 3.52.13 and Corollary 3.52.14 give a good ring in the Setting of Section 3.50, Remark 3.52.15 compares with the literature, and Problem 3.52.19 is an open test case. The determinant step is in Lean. The defect step stays open.
 
 ### Changed
