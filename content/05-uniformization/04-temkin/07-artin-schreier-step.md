@@ -370,7 +370,7 @@ This statement is not in Lean.
 
 The results above are one case of one step. We list what stays open.
 
-- A general polynomial. Let $\wp(\theta) = f(x)$ with $f \in K[X]$ and $\Lambda < \infty$. Corollary 4.7.12 and Lemma 4.7.13 reduce the step to the case where $M_* \le 0$, the dominant index is $p^a$ with $a \ge 1$, and the leading term of $f_{p^a}(x)$ is a $p$-th power after each of an infinite number of peeling steps. The peeling step does not decrease $M_*$, and if $M_*$ becomes positive, the step ends by Corollary 4.7.9. We do not know if this always happens. We state the question.
+- A general polynomial. Let $\wp(\theta) = f(x)$ with $f \in K[X]$ and $\Lambda < \infty$. Corollary 4.7.12 and Lemma 4.7.13 reduce the step to the case where $M_* \le 0$, the dominant index is $p^a$ with $a \ge 1$, and the leading term of $f_{p^a}(x)$ is a $p$-th power after each of an infinite number of peeling steps. The peeling step does not decrease $M_*$, and if $M_*$ becomes positive, the step ends by Corollary 4.7.9. We do not know if this always happens. Section 4.9 gives a generator $\theta - r(x)$ for each polynomial $f$, but the polynomial $r$ has its coefficients in the field $K_A = K(u_1^{1/q}, \dots, u_m^{1/q})$ and the generator is over $K_A$, not over $K$ (Theorem 4.9.8). So the question below stays open. We state the question.
 
 **Question 4.7.25.** Let $F = K_0(x, \theta)$ be a valued field extension of $K_0$ that is immediate and of transcendence degree one over $K_0$, with $\wp(\theta) = f(x)$ and $f \in K_0[X]$. Is there $r \in K(x)$ such that $F \subseteq K(x)^h$ or $F \subseteq K(\theta - r)^h$?
 

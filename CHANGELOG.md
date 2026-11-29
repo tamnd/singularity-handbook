@@ -31,6 +31,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 ### Fixed
 
 - Volume 1, Section 4.4 cites EGA IV as the key EGA4 of the map, so the check finds the source.
+- Volume 5, Section 4.9 treats the Artin-Schreier step $\theta^p - \theta = f(x)$ over the roots of the base, the field $K_A = K(u_1^{1/q}, \dots, u_m^{1/q})$. Lemma 4.9.1 shows that $K_A$ is again a field of the setting of Section 4.5 and that the extension stays immediate over it, Lemma 4.9.2 gives the reduced form of $f$ at a center, with only exponents prime to $p$, Lemma 4.9.4 proves the identity $\Psi_1^{[q(n - 1)]} = n\Psi_n$ of the invariants, and Theorem 4.9.8 shows that the linear term of the reduced form is dominant at the level $L_1 = \Lambda + \frac{1}{q}\nu(\Psi_1(x))$, which gives a henselian generator over $K_A$ for each polynomial $f$. Examples 4.9.3 and 4.9.9 compute the reduced form and the levels. The section does not treat the descent from $K_A$ to $K$.
 
 ## [0.5.1] - 2026-11-29
 
