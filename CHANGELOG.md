@@ -10,6 +10,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ### Changed
 
+- Name the Lean proof that a quotient of a Noetherian G-ring is a G-ring (Volume 1, Theorem 5.1.7, part 1). The proof is in tamnd/singularity-lean#409.
 - Name the Lean proof that the ring $D$ of Example 5.3.9 is a Noetherian local domain of dimension $1$ (Volume 1). The proof is in tamnd/singularity-lean#408.
 - Name the Lean proofs that the completion of the ring of Nagata is $k[[x]]$ and that the ring of Nagata is not a G-ring (Volume 1, Example 5.3.7).
 - Name the Lean proof of the uniqueness of the Cohen ring for a perfect field (Volume 1, Theorem 4.4.9).
