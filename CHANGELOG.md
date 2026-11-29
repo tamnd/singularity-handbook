@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 5, Section 4.8 treats the full normalization for the purely inseparable step $z^p = f(x)$ over an Abhyankar base of rank one. Lemma 4.8.2 gives the coefficients of the normalization $N_cf = f - R_c^p$ at a center $c$, Theorem 4.8.3 shows that one change $z' = z - R_c(x)$ at a center near $x$ makes the linear term dominant for each polynomial $f$ with $f' \ne 0$, and Theorem 4.8.6 gives henselian rationality and local uniformization for each purely inseparable step of degree $p$ over $K_0(x)$. Examples 4.8.9 to 4.8.12 show that the center matters. The section does not treat a tower of steps or the separable step for a general $f$.
+
 ## [0.4.88] - 2026-11-29
 
 ### Added
