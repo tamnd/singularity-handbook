@@ -6,7 +6,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ### Changed
 
-- Volume 1, Proposition 6.2.5 has new Lean lines for the general case with a given separating transcendence basis. The proofs are in tamnd/singularity-lean#401.
+- Volume 1, Proposition 6.2.5 has new Lean lines for the general case with a given separating transcendence basis and for the full proposition. The proofs are in tamnd/singularity-lean#401 and #403.
 - Volume 1, Example 5.3.7, Proposition 5.3.8 and Example 5.3.9 have new Lean lines for the ring of Nagata. The proofs are in tamnd/singularity-lean#402.
 
 ## [0.8.1] - 2026-11-29
