@@ -13,6 +13,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ### Changed
 
+- Name the Lean proofs that a Dedekind domain whose field of fractions has characteristic $0$ is a G-ring and that a Dedekind domain is J-1 (Volume 1, Theorem 5.2.8, part 1). The proofs are in tamnd/singularity-lean#393 and tamnd/singularity-lean#423.
 - Name the Lean proof of part 3 of Theorem 4.4.9 for a perfect residue field (Volume 1). The proof is in tamnd/singularity-lean#421.
 - Name the Lean proof of the formal part of Theorem 5.2.5 (Volume 1): a Noetherian ring whose local rings satisfy the formula for height and dimension is catenary. The proof is in tamnd/singularity-lean#419.
 - Name the Lean proof that the generic formal fibre of the ring of Nagata is $k((x))$ (Volume 1, Example 5.3.7). The proof is in tamnd/singularity-lean#418.
