@@ -4,6 +4,17 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Section 3.43 finds the open core of local uniformization in transcendence degree 4. Lemma 3.43.4 gives local uniformization of a valuation with a transcendental residue field from the lower transcendence degrees, Lemma 3.43.5 is a gluing lemma for local blowups, Proposition 3.43.8 treats rank at least 2, and Theorem 3.43.9 reduces local uniformization in each transcendence degree to rank one with an algebraic residue field. Lemma 3.43.3 writes the affine form of [CP19, Theorem 1.1]. Corollary 3.43.10 gives local uniformization of each valuation of rank at least 2 in transcendence degree 4, and Corollary 3.43.12 proves Conjecture 3.23.8. The case of rank one stays open.
+
+### Changed
+
+- Volume 9, Section 3.23: a paragraph after Conjecture 3.23.8, open item 1 and the status say that the conjecture is true, and cite Section 3.43.
+- Volume 9, Section 3.35: the remark after Theorem 3.35.2, Table 1, the paragraph after the table, the reference [Tem23] and the list of what the report does not prove cite Section 3.43; the rows of rank 2 or 3 are covered, and the open rows are of rank one.
+- Volume 9, Section 2.5: item 1 of the track VD, the open list and the VD row cite Section 3.43.
+- Volume 9, the introduction of Part 3 describes Section 3.43, and the paragraphs on Sections 3.23 and 3.35 cite it.
+
 ## [0.6.1] - 2026-11-29
 
 ### Added
@@ -12,7 +23,6 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 - Volume 9, Section 2.6 is a survey of the literature on henselian rationality and on valuations with transcendence defect one. It gives the exact statements of Kuhlmann, Knaf-Kuhlmann, Temkin and Cutkosky-Kuhlmann-Rzepka that apply to the setting of Volume 5, Section 4.5, shows where the Artin-Schreier step of Kuhlmann uses a separably tame base, quotes the open problems (HR) and (LU) of Kuhlmann, states the purely inseparable descent as Problem 2.6.21, reads the counterexample of Kuhlmann of 2001, and ends with a list of what is known and what is open. It proves no new theorem. The introduction of Part 2 describes Section 2.6.
 - Volume 5, Section 4.9 treats the Artin-Schreier step $\theta^p - \theta = f(x)$ over the roots of the base, the field $K_A = K(u_1^{1/q}, \dots, u_m^{1/q})$. Lemma 4.9.1 shows that $K_A$ is again a field of the setting of Section 4.5 and that the extension stays immediate over it, Lemma 4.9.2 gives the reduced form of $f$ at a center, with only exponents prime to $p$, Lemma 4.9.4 proves the identity $\Psi_1^{[q(n - 1)]} = n\Psi_n$ of the invariants, and Theorem 4.9.8 shows that the linear term of the reduced form is dominant at the level $L_1 = \Lambda + \frac{1}{q}\nu(\Psi_1(x))$, which gives a henselian generator over $K_A$ for each polynomial $f$. Examples 4.9.3 and 4.9.9 compute the reduced form and the levels. The section does not treat the descent from $K_A$ to $K$.
 - Volume 9, Section 3.42 asks what the slope data $(\delta, \mu, \omega, E)$ prove about a second rise of the residual slope. Lemma 3.42.1 reads the multiplicity from $\delta$, and Lemma 3.42.2 is a lemma on cones. Lemma 3.42.3 computes a divisorial step exactly, with $\omega' = \omega - \mu_k$ at a free index, so a divisorial step never raises $\omega$. Theorem 3.42.4 shows that $\delta = 1$ is a trap at rational points, and Lemma 3.42.5 gives a trap criterion. Proposition 3.42.6 shows that the face at a point rise contains the exceptional variable, so an integer $\delta'$ after a rise satisfies $\delta' \le 2\delta - 2$. Corollary 3.42.7 shows that a point rise with $\delta' \le \delta$ is the last one, and Corollary 3.42.8 gives the shape of a branch with two rises. Example 3.42.9 computes the climb back in Example 3.34.10, three steps after the rise, to the slope data of the point of the rise, and Remark 3.42.10 explains why the slope data stop there. Proposition 3.42.11 reports the computations. The conjecture stays open.
-- Volume 9, Section 3.43 finds the open core of local uniformization in transcendence degree 4. Lemma 3.43.4 gives local uniformization of a valuation with a transcendental residue field from the lower transcendence degrees, Lemma 3.43.5 is a gluing lemma for local blowups, Proposition 3.43.8 treats rank at least 2, and Theorem 3.43.9 reduces local uniformization in each transcendence degree to rank one with an algebraic residue field. Lemma 3.43.3 writes the affine form of [CP19, Theorem 1.1]. Corollary 3.43.10 gives local uniformization of each valuation of rank at least 2 in transcendence degree 4, and Corollary 3.43.12 proves Conjecture 3.23.8. The case of rank one stays open.
 
 ### Changed
 
@@ -20,10 +30,6 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 - Volume 9, Section 3.40: open items 3 and 6 and the status cite Section 3.42.
 - Volume 9, Section 2.5: the open list of the track M2, the M2 row and the notes cite Section 3.42.
 - Volume 9, the introduction of Part 3 describes Section 3.42.
-- Volume 9, Section 3.23: a paragraph after Conjecture 3.23.8, open item 1 and the status say that the conjecture is true, and cite Section 3.43.
-- Volume 9, Section 3.35: the remark after Theorem 3.35.2, Table 1, the paragraph after the table, the reference [Tem23] and the list of what the report does not prove cite Section 3.43; the rows of rank 2 or 3 are covered, and the open rows are of rank one.
-- Volume 9, Section 2.5: item 1 of the track VD, the open list and the VD row cite Section 3.43.
-- Volume 9, the introduction of Part 3 describes Section 3.43, and the paragraphs on Sections 3.23 and 3.35 cite it.
 
 ## [0.6.0] - 2026-11-29
 
