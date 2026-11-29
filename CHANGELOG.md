@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Changed
+
+- Volume 1, Section 3.3 (the blowup chart of $A_m$), Proposition 5.3.8 (Step 1), Theorem 4.4.9 (the Cohen ring of a perfect field) and Proposition 5.1.6 (the full statement) have new Lean lines. The proofs are in tamnd/singularity-lean#388, #389, #390 and #393.
+
 ## [0.8.0] - 2026-11-29
 
 ### Added
