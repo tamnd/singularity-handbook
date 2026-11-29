@@ -82,7 +82,7 @@ where the sum over $n$ is over the $n$ with $p^an \le D$, and let $B_n(c) = \sum
 4. If $f \in K_0[X]$ and $c \in K_0$, then $r_c$ and $g^c$ lie in $K_{0,A}[X]$.
 5. Over each commutative ring $R$ of characteristic $p$, the map $h \mapsto \Psi_n(h)$ is additive, and $\Psi_n(r^p - r) = -r^{[qn]}$ for each $r \in R[X]$. So $\Psi_n(h - \wp(r)) = \Psi_n(h)$ if $\deg r < qn$.
 
-Lean: `Singularity.exists_artinSchreier_reducedForm` and `Singularity.exists_artinSchreier_reducedForm_fiberwise` (part 1 over a commutative ring $R$ of characteristic $p$, with a given family of roots $t_{k,i}$, $t_{k,i + 1}^p = t_{k,i}$, as a hypothesis; the second form collects the terms of equal exponent $n$ into one coefficient), `Singularity.artinSchreierCorrector` and `Singularity.artinSchreierCorrector_pow_char_sub` (the telescoping identity of the proof of part 1), `Singularity.artinSchreierInvariant`, `Singularity.artinSchreierInvariant_pow_char_sub_eq_zero` and `Singularity.artinSchreierInvariant_sub_pow_char_sub` (the polynomial $\Psi_n(h)$ and the last sentence of part 5), `Singularity.hasseDeriv_pow_mul_pow_char_pow` and `Singularity.hasseDeriv_pow_char_pow_of_not_dvd` (the rule (H3)). These are polynomial identities with no valuation. The existence of the roots in $K_A$ and parts 2 to 4 are not in Lean.
+Lean: `Singularity.exists_artinSchreier_reducedForm` and `Singularity.exists_artinSchreier_reducedForm_fiberwise` (part 1 over a commutative ring $R$ of characteristic $p$, with a given family of roots $t_{k,i}$, $t_{k,i + 1}^p = t_{k,i}$, as a hypothesis; the second form collects the terms of equal exponent $n$ into one coefficient), `Singularity.artinSchreierCorrector` and `Singularity.artinSchreierCorrector_pow_char_sub` (the telescoping identity of the proof of part 1), `Singularity.artinSchreierInvariant`, `Singularity.artinSchreierInvariant_pow_char_sub_eq_zero` and `Singularity.artinSchreierInvariant_sub_pow_char_sub` (the polynomial $\Psi_n(h)$ and the last sentence of part 5), `Singularity.hasseDeriv_pow_mul_pow_char_pow` and `Singularity.hasseDeriv_pow_char_pow_of_not_dvd` (the rule (H3)). Part 2 is in Lean in this form: `Singularity.eval_artinSchreierInvariant` (the value of $\Psi_n(h)$ at a point) and `Singularity.sum_pow_eq_eval_artinSchreierInvariant` (if $s_a^{p^a} = h_{p^an}(c)$ for each $a \le A$, then $(\sum_{a = 0}^As_a)^q = \Psi_n(h)(c)$). These are polynomial identities with no valuation. The existence of the roots in $K_A$ and parts 3 and 4 are not in Lean.
 
 *Proof.* The roots. We have $f_j \in K[X]$ and $c \in K$, so $f_j(c) \in K$. For $i \le a \le A$ its $p^i$-th root lies in $K^{1/p^i} \subseteq K^{1/q} = K_A$, by Lemma 4.9.1, part 1. So $r_c \in K_A[X]$ and $g^c \in K_A[X]$.
 
@@ -124,7 +124,7 @@ $$\Psi_1(h)^{[q(n - 1)]} = n\Psi_n(h).$$
 
 Status: a result of this project. The proof is new, and it is not yet in a journal.
 
-This statement is not in Lean.
+Lean: `Singularity.hasseDeriv_artinSchreierInvariant_one` (for $n \ge 1$, over a commutative ring of characteristic $p$).
 
 *Proof.* The lemma has no hypothesis on the degree of $h$. Let $0 \le a \le A$ and $b = A - a$. The summand of $\Psi_1(h)$ for $a$ is $(h^{[p^a]})^{p^b}$. The order $q(n - 1) = p^b \cdot p^a(n - 1)$ is divisible by $p^b$, so (H3) gives
 $$((h^{[p^a]})^{p^b})^{[q(n - 1)]} = ((h^{[p^a]})^{[p^a(n - 1)]})^{p^b}.$$
@@ -215,7 +215,7 @@ We state the status of the parts of this section in plain words.
 - Lemma 4.9.2 is known: the reduced form is in the proof of Lemma 4.2 of Kuhlmann's paper on henselian rationality cited after it. Lemmas 4.9.5 and 4.9.7 and part 5 of Lemma 4.9.2 are elementary. We prove them here in full. The algebra of Lemma 4.9.2 is in Lean.
 - Lemma 4.9.1, Lemma 4.9.4, Corollary 4.9.6 and Theorem 4.9.8 are a result of this project. The proofs are new, and they are not yet in a journal. A second reader has checked them. An outside expert has not yet read them.
 - The proofs use from Section 4.5 Lemma 4.5.2, Theorem 4.5.4, Lemma 4.5.5, Corollary 4.5.6, Lemmas 4.5.7 to 4.5.10 and the notion of the dominant index of Lemma 4.5.11; from Section 4.7 Lemma 4.7.1, Proposition 4.7.7, Corollary 4.7.9 and Proposition 4.7.10; and they refer to Question 4.7.25 and to Theorem 4.8.6.
-- No statement of this section other than the algebra of Lemma 4.9.2 is in Lean.
+- The algebra of Lemma 4.9.2 and Lemma 4.9.4 are in Lean. No other statement of this section is in Lean.
 
 ### References and remarks
 
