@@ -153,9 +153,33 @@ The derivation $\partial_t$ does not survive a base change. Let $k' = k(a)$ with
 
 Lean: `Singularity.Algebra.isRegularRing_example_1_8_19`, `Singularity.Algebra.derivation_example_1_8_19_mem`, `Singularity.Algebra.pderiv_zero_example_1_8_19`, `Singularity.Algebra.example_1_8_19_baseChange_mem` (the derivation steps). The maximality of $\mathfrak{n}$ and the failure of regularity after base change are not in Lean yet.
 
+### The Jacobian criterion for several equations
+
+Proposition 1.8.2 has a form for several equations. The derivations must be compatible with the earlier equations, so that they descend to the quotients.
+
+**Lemma 1.8.20.** Let $\partial$ be a derivation of $A$, and let $I$ be an ideal of $A$ with $\partial I \subseteq I$. Then there is a unique derivation $\bar\partial$ of $A/I$ with $\bar\partial \bar a = \overline{\partial a}$ for each $a \in A$. If $I = (S)$ for a set $S$, it is sufficient that $\partial s \in I$ for each $s \in S$.
+
+Lean: `Singularity.Algebra.quotientDerivation`, `Singularity.Algebra.derivation_mem_span_of_forall`
+
+*Proof.* If $a - b \in I$, then $\partial a - \partial b = \partial(a - b) \in I$. Thus $\bar\partial$ is well defined, and it is a derivation because $\partial$ is a derivation. For $I = (S)$, an element of $I$ is a sum $\sum r_j s_j$ with $r_j \in A$ and $s_j \in S$, and $\partial(r_j s_j) = r_j \, \partial s_j + s_j \, \partial r_j$ is in $I$. $\square$
+
+**Proposition 1.8.21.** Let $A$ be a Noetherian ring, let $\mathfrak{q}$ be a prime ideal of $A$ such that $A_\mathfrak{q}$ is regular, and let $F_1, \dots, F_r \in \mathfrak{q}$. Let $\partial_1, \dots, \partial_r$ be derivations of $A$ with $\partial_i F_j = 0$ for $j < i$ and $\partial_i F_i \notin \mathfrak{q}$. Then $A_\mathfrak{q}/(F_1, \dots, F_r) A_\mathfrak{q}$ is a regular local ring.
+
+Lean: `Singularity.Algebra.isRegularLocalRing_quotient_of_derivations`, `Singularity.Algebra.mem_regularLocus_quotient_of_derivations`
+
+*Proof.* We use induction on $r$. For $r = 0$ there is nothing to prove. Let $r \ge 1$ and let $B = A/(F_1)$, with the prime $\bar{\mathfrak{q}} = \mathfrak{q}/(F_1)$. By Proposition 1.8.2 and Lemma 1.7.6, the ring $B_{\bar{\mathfrak{q}}} \cong A_\mathfrak{q}/F_1 A_\mathfrak{q}$ is regular. For $i \ge 2$ we have $\partial_i F_1 = 0$, so $\partial_i$ descends to a derivation $\bar\partial_i$ of $B$ by Lemma 1.8.20. The elements $\bar F_2, \dots, \bar F_r$ and the derivations $\bar\partial_2, \dots, \bar\partial_r$ satisfy the hypotheses in $B$. By induction, $B_{\bar{\mathfrak{q}}}/(\bar F_2, \dots, \bar F_r)$ is regular. This ring is isomorphic to $A_\mathfrak{q}/(F_1, \dots, F_r) A_\mathfrak{q}$. $\square$
+
+**Corollary 1.8.22.** Let $k$ be a field, let $P = k[X_1, \dots, X_n]$, and let $F_1, \dots, F_r \in P$. Let $J$ be an $r \times r$ minor of the Jacobian matrix $(\partial F_i / \partial X_j)$. Then the open set $D(\bar J)$ of $\operatorname{Spec} P/(F_1, \dots, F_r)$ is in $\operatorname{Reg}(P/(F_1, \dots, F_r))$.
+
+Node: SG0000000G · Lean: `Singularity.Algebra.regularLocus_quotient_of_jacobian`
+
+*Proof.* Let $M$ be the $r \times r$ submatrix with $\det M = J$, with columns for the variables $X_{e(1)}, \dots, X_{e(r)}$. Let $\operatorname{adj} M$ be its adjugate, and let $\partial_i = \sum_l (\operatorname{adj} M)_{l i} \, \partial / \partial X_{e(l)}$. Then $\partial_i F_j$ is the entry $(j, i)$ of $M \operatorname{adj} M = J \cdot 1$. So $\partial_i F_j = 0$ for $j \ne i$ and $\partial_i F_i = J$. The ring $P$ is regular [Mat, Section 19]. Let $\mathfrak{q} \supseteq (F_1, \dots, F_r)$ be a prime of $P$ with $J \notin \mathfrak{q}$. Proposition 1.8.21 and Lemma 1.7.6 show that $\mathfrak{q}/(F_1, \dots, F_r)$ is in the regular locus. $\square$
+
+The corollary holds over each field, and the field need not be perfect. If $P/(F_1, \dots, F_r)$ is smooth of relative dimension $n - r$ over $k$, then each point has a minor $J$ that does not vanish at the point. Thus the corollary gives the regularity of a smooth algebra with a global presentation of this form. This is the affine case of node SG0000000F for a standard smooth presentation [Mat, Theorem 30.3].
+
 ### The Lean proof
 
-The results of this section are in `Singularity/Algebra/Jacobian.lean`, `Singularity/Algebra/GenericRegular.lean`, `Singularity/Algebra/GenericRegularPerfect.lean` and `Singularity/Scheme/RegularLocus.lean`. In Lean, $D$ is a ring with an algebra structure over $A$, and the condition $A \subseteq D$ is the class `FaithfulSMul A D`. The fraction fields are `FractionRing A` and `FractionRing D`, with the algebra structure `FractionRing.liftAlgebra`.
+The results of this section are in `Singularity/Algebra/Jacobian.lean`, `Singularity/Algebra/JacobianSeveral.lean`, `Singularity/Algebra/GenericRegular.lean`, `Singularity/Algebra/GenericRegularPerfect.lean` and `Singularity/Scheme/RegularLocus.lean`. In Lean, $D$ is a ring with an algebra structure over $A$, and the condition $A \subseteq D$ is the class `FaithfulSMul A D`. The fraction fields are `FractionRing A` and `FractionRing D`, with the algebra structure `FractionRing.liftAlgebra`.
 
 The proof of Theorem 1.8.8 uses these Mathlib results: `Field.exists_primitive_element` for the primitive element, `Ideal.under_ne_bot_of_algebraic_mem` for the element $a$ of Lemma 1.8.5, `IsLocalization.integerNormalization_spec` to clear the denominators in Lemma 1.8.6, `minpoly.isIntegrallyClosed_eq_field_fractions` for Lemma 1.8.7 and `minpoly.equivAdjoin` for the isomorphism $A[X]/(F) \cong A[z]$. Theorem 1.8.9 uses `exists_finite_inj_algHom_of_fg` for the normalization lemma and `MvPolynomial.isRegularRing_of_isRegularRing` for the regularity of $A$. The derivation $d/dX$ is `Polynomial.derivative'`. The proof of Theorem 1.8.16 uses `exists_isTranscendenceBasis_and_isSeparable_of_perfectField` of Mathlib for the separating transcendence basis. All the theorems of this section use only the three standard axioms of Lean.
 
