@@ -7,6 +7,15 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 ### Added
 
 - Volume 9, Section 3.35 is a report on the open case with defect number one (tamnd/singularity-handbook#363). Definition 3.35.1 defines the defect number $n - r - d$, and Theorem 3.35.2 collects the known cases. Proposition 3.35.3 proves local uniformization for the value group $\mathbb{Z}$ with residue field $k$, Lemma 3.35.4 gives the Abhyankar base of Volume 5, Section 4.5, for a valuation of rank one with $r = n - 1$, $d = 0$ and a finitely generated value group, and Proposition 3.35.5 reduces local uniformization of a class of valuations that is closed under restriction to weak log monomialization along that class. A table sorts the valuations of transcendence degree 4, and it cites Volume 5, Sections 4.5 to 4.8, for the parts of the first open row that the book covers. Problem 3.35.6 (Problem W) and Conjectures 3.35.7 and 3.35.11 are open, and the section gives their evidence, test data and counterexamples, a list for an outside expert, and a list of what it does not prove. The introduction of Part 3 describes Section 3.35.
+- Volume 9, Section 3.36 treats the statement (D) in dimension 3. Theorem 3.36.3 is the main theorem of Cossart's thesis (Thèses d'Orsay 203, 1987), read in the thesis and cited, with its proof not checked. Lemma 3.36.4 shows that the ideal of the thesis is the log-Jacobian ideal at closed points, and Lemma 3.36.5 gives the center of a valuation of any rank. Theorem 3.36.6 proves (D) for each instance of dimension 3, given Theorem 3.36.3, with no condition on the multiplicity (Examples 3.36.8 and 3.36.9). Corollary 3.36.10 proves Proposition 3.33.9 without its hypotheses, with the boundary $E' \cup \operatorname{supp} \alpha$ in case (2). Lemma 3.36.11 (point blowups keep the residual ideal $(1)$), Example 3.36.12 (a curve center breaks it, and (D) fails on the new model) and Remark 3.36.13 give the obstruction to the foliation route of note 104. Proposition 3.36.14 reports the computations. The formal version over $k[[x_1, x_2, x_3]]$ is open.
+
+### Changed
+
+- Volume 9, Section 3.31: the text on dimension 3 and the multiplicity, the status of Problem 3.31.21 and fix (8) of the status cite Section 3.36, and the claim that Cossart's theorem works only on the locus of multiplicity $p$ is corrected.
+- Volume 9, Section 3.33: the proof of Proposition 3.33.9(2) enlarges the boundary to $E' \cup \operatorname{supp} \alpha$, and the text after it, the text on the implicit locus, the consequences of a counterexample, open item 4 and the status cite Section 3.36.
+- Volume 9, Section 3.35: the remark on dimension 3 after Problem 3.35.6 and the reference to Cossart's theorem cite Section 3.36, and the claim that the theorem works only on the locus of multiplicity $p$ is corrected.
+- Volume 9, Section 2.5: the status of Conjecture 2.5.3, the remark on the end case, the route table, the track FP, the open list, the FP row, the diagram, the critical path and the notes cite Section 3.36.
+- Volume 9, the introduction of Part 3 describes Section 3.36.
 
 ## [0.5.0] - 2026-11-29
 
