@@ -9,6 +9,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 - Volume 9, Section 3.55 proves the complete case: a finite separable immediate extension of $k(x, t)$ with $t$ a limit of elements of $k(x)$ lies in the henselization of $k(x, t)$ and has M (a case of [KK09, Theorem 1.5]). It reduces a field of the Setting with a finitely generated value group to a finite separable immediate extension of a field $k(x, t)$, with $p$-bases from values (Lemma 3.55.4, in Lean), and it proves the complete case over a tame union of monomial fields with [Kuh10b, Proposition 2.8]. The case of a finite distance stays open.
 - Volume 9, Section 2.9 is about the patching statement $\mathrm{Patch}_4$: the forms of local uniformization (Definition 2.9.1), compactness with a complete proof (Proposition 2.9.2), the patching theorems in dimension at most 3 of Zariski, Cutkosky, Piltant and Cossart-Piltant (Theorems 2.9.3 to 2.9.6), the steps of these proofs that use the dimension, two forms of $\mathrm{Patch}_4$ and the statement $\mathrm{E}_4$ on two models (Conjectures 2.9.7 to 2.9.9), the bookkeeping Propositions 2.9.10 and 2.9.11, and a worked example in dimension 2. It proves no new case of resolution or local uniformization.
 
+### Changed
+
+- Volume 1, Theorem 5.2.5 and Theorem 5.2.8: the Lean lines now name the proof that a regular ring is universally catenary (tamnd/singularity-lean#426), and the proofs that a Dedekind domain is universally catenary and that a field is excellent (tamnd/singularity-lean#427). The statement for a Cohen-Macaulay ring that is not regular, and the J-2 property of a Dedekind domain, stay gaps.
+
 ## [0.8.2] - 2026-11-30
 
 ### Added
