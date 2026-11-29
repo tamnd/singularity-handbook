@@ -69,7 +69,7 @@ If $k$ is differentially finite over a perfect subfield, for example if $k$ is p
 
 Status: a result of this project. The proof is new, and it is not yet in a journal.
 
-This statement is not in Lean. The change of the ground field in the proof is Volume 5, Lemma 1.4.2, which is in Lean as `Singularity.HasLocalUniformization.of_intermediateField`.
+Lean: `Singularity.hasLocalUniformization_of_trdeg_le_trdeg_residueField_add` (the form with a number $d$: if $\mathrm{LU}(p, m)$ holds for each $m \le d$, then each valuation with $n \le t + d$ has local uniformization; the lemma is the case $d = n - 1$). The change of the ground field in the proof is Volume 5, Lemma 1.4.2, which is in Lean as `Singularity.HasLocalUniformization.of_intermediateField`.
 
 *Proof.* Since $t \le n$, the number $t$ is finite. Choose $y_1, \dots, y_t \in \mathcal{O}_\nu$ whose residues form a transcendence basis of $\kappa_\nu$ over $k$. The map $k \to \kappa_\nu$ is injective, and the residues are algebraically independent over $k$. So each nonzero polynomial $g \in k[y_1, \dots, y_t]$ has a nonzero residue, and $g$ is a unit of $\mathcal{O}_\nu$. Thus $y_1, \dots, y_t$ are algebraically independent over $k$, and the field $k' = k(y_1, \dots, y_t)$ lies in $\mathcal{O}_\nu$. The field $F$ is finitely generated over $k'$, and $\operatorname{trdeg}_{k'} F = n - t < n$. The field $k'$ has characteristic $p$, and $\nu$ is a valuation of $F/k'$. By $\mathrm{LU}(p, n - t)$, $\nu$ has local uniformization over $k'$. (Volume 5, Lemma 1.4.2, gives the same facts.)
 
@@ -162,7 +162,7 @@ The relation to Theorem 3.23.5 is as follows. Theorem 3.23.5 is the case $n = 4$
 
 Status: a result of this project. The proof is new, and it is not yet in a journal.
 
-This statement is not in Lean.
+Lean: `Singularity.localUniformizationInDim_iff_zeroDimensional` (a weaker form: the right side is local uniformization of each valuation with $t = 0$, of each rank). The step from rank at least 2 to rank one, Proposition 3.42.8, is not in Lean.
 
 *Proof.* $\mathrm{LU}(p, n)$ implies $\mathrm{Core}(p, n)$, because $\mathrm{Core}(p, n)$ is a special case. Conversely, assume $\mathrm{Core}(p, n)$, and let $\nu$ be a valuation of a function field $F/k$ of transcendence degree $n$ over a field $k$ of characteristic $p$. There are three cases.
 
@@ -174,7 +174,7 @@ So $\nu$ has local uniformization. $\square$
 
 **Corollary 3.42.10 (transcendence degree 4).** Let $k$ be a field of characteristic $p$, and let $F/k$ be a function field of transcendence degree 4. Each valuation $\nu$ of $F/k$ of rank at least 2, and each valuation with $t(\nu) \ge 1$, has local uniformization. So $\mathrm{LU}(p, 4)$ is equivalent to $\mathrm{Core}(p, 4)$.
 
-This statement is not in Lean.
+Lean: `Singularity.localUniformizationFour_iff_zeroDimensional` (the equivalence in the weaker form of the Lean line of Theorem 3.42.9, for all primes $p$ together, with local uniformization in transcendence degrees 2 and 3 as hypotheses). The statement on rank at least 2 is not in Lean.
 
 *Proof.* By Lemma 3.42.3, $\mathrm{LU}(p, m)$ holds for each $m \le 3$. Apply Proposition 3.42.8 and Lemma 3.42.4 with $n = 4$, and Theorem 3.42.9 with $n = 4$. $\square$
 
@@ -209,7 +209,7 @@ Theorem 3.35.2, item 3, has no hypothesis of finite generation on the residue fi
 - In transcendence degree $n \ge 5$ it proves local uniformization only for $t \ge n - 3$ (Exercise 3). Theorem 3.42.9 in degree $n$ needs $\mathrm{LU}(p, m)$ for each $m < n$, and $\mathrm{LU}(p, 4)$ is open.
 - It does not reduce the problem over a perfect field to the problem over its algebraic closure (Remark 3.42.13).
 - It does not give local monomialization or an embedded form of local uniformization.
-- It adds no Lean proof.
+- The gluing lemma and Proposition 3.42.8 are not in Lean. The Lean library has only the forms that the Lean lines of Lemma 3.42.4, Theorem 3.42.9 and Corollary 3.42.10 name.
 
 ### Exercises
 
@@ -220,11 +220,11 @@ Theorem 3.35.2, item 3, has no hypothesis of finite generation on the residue fi
 
 ### Status
 
-Lemmas 3.42.4 and 3.42.5, Proposition 3.42.8 and Theorem 3.42.9 are proved here, from the cited theorems and from the handbook. Corollaries 3.42.10 to 3.42.12 follow from them. Lemma 3.42.2 is the dimension theory of [Har], and Lemma 3.42.3 is the deduction of the affine form from [CP19, Theorem 1.1], which the handbook already states after Volume 3, Theorem 4.1.5; we write it in full. Examples 3.42.6 and 3.42.7 are computed by hand. Conjecture 3.23.8 is now proved (Corollary 3.42.12), and Section 3.23 says so. None of the new statements is in Lean, and the map has no nodes for them yet. An outside expert has not yet read the result.
+Lemmas 3.42.4 and 3.42.5, Proposition 3.42.8 and Theorem 3.42.9 are proved here, from the cited theorems and from the handbook. Corollaries 3.42.10 to 3.42.12 follow from them. Lemma 3.42.2 is the dimension theory of [Har], and Lemma 3.42.3 is the deduction of the affine form from [CP19, Theorem 1.1], which the handbook already states after Volume 3, Theorem 4.1.5; we write it in full. Examples 3.42.6 and 3.42.7 are computed by hand. Conjecture 3.23.8 is now proved (Corollary 3.42.12), and Section 3.23 says so. Lemma 3.42.4 is in Lean, and Theorem 3.42.9 and Corollary 3.42.10 are in Lean in a weaker form, without the condition of rank one. The other new statements are not in Lean, and the map has no nodes for the new statements yet. An outside expert has not yet read the result.
 
 ### Notes and references
 
-The reduction of local uniformization to valuations of rank one is due to Novacoski and Spivakovsky [NS14]. The statement in transcendence degree 4, Corollary 3.42.10, is possibly known to experts, but we found no published statement of it. The case $t \ge 1$ in transcendence degree 4 is the Remark after Volume 5, Corollary 3.1.3, and the change of the ground field is Volume 5, Lemma 1.4.2.
+The reduction of local uniformization to valuations of rank one is due to Novacoski and Spivakovsky [NS14]. The statement in transcendence degree 4, Corollary 3.42.10, is possibly known to experts, but we found no published statement of it. We do not claim that Proposition 3.42.8 is a new theorem: it is a form of the theorem of [NS14] for function fields. The status label on it refers to the direct proof. The case $t \ge 1$ in transcendence degree 4 is the Remark after Volume 5, Corollary 3.1.3, and the change of the ground field is Volume 5, Lemma 1.4.2.
 
 - [NS14] J. Novacoski and M. Spivakovsky, Reduction of local uniformization to the rank one case, arXiv 1204.4751. Used for the comparison with Theorem 3.23.5, which uses the proof of [NS14, Theorem 1.1]. No proof of this section uses it.
 - [Tem23] M. Temkin, the reduction of local uniformization to height one, arXiv 2301.09160. Used only for the comparison after Proposition 3.42.8 and Corollary 3.42.11.
