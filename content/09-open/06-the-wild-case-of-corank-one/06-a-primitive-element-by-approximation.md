@@ -8,7 +8,7 @@ reviewed_by: []
 ---
 ## A primitive element by approximation
 
-This section proves HR($F$) for each field $F$ of the Setting with $d = s$, where $[\hat F : \hat F^p] = p^d$ as in Lemma 6.1.3 and $s = \dim_{\mathbb{F}_p}\Gamma_F/p\Gamma_F$ (Theorem 6.6.7). The condition $d = s$ says that the purely inseparable extension $\hat F | \hat F^p$ has no defect. It holds when $\hat F$ is perfect, and it holds for each field of dense type (Lemma 6.5.4). Through Proposition 3.50.7 we then get M($F$) (Corollary 6.6.8), with the same dependence on Theorem 3.47.2 in case (a) as in Corollary 6.3.4. The tool is a primitive element theorem in which a compactness argument takes the place of the count of embeddings (Lemma 6.6.1 and Theorem 6.6.3). All statements of this section are claims with a written proof. This section does not solve Problem 6.1.2: the fields with $s < m$ and $d > s$ stay open, apart from those that Theorem 6.6.3 covers directly. It does not prove local uniformization in characteristic $p$ in dimension 4 or more.
+This section proves HR($F$) for each field $F$ of the Setting with $d = s$, where $[\hat F : \hat F^p] = p^d$ as in Lemma 6.1.3 and $s = \dim_{\mathbb{F}_p}\Gamma_F/p\Gamma_F$ (Theorem 6.6.7). The condition $d = s$ says that the purely inseparable extension $\hat F | \hat F^p$ has no defect. It holds when $\hat F$ is perfect, and it holds for each field of dense type (Lemma 6.5.4). Through Proposition 3.50.7 we then get M($F$) (Corollary 6.6.8), with the same dependence on Theorem 3.47.2 in case (a) as in Corollary 6.3.4. The tool is a primitive element theorem in which a compactness argument takes the place of the count of embeddings (Lemma 6.6.1 and Theorem 6.6.3). All statements of this section are claims with a written proof. This section does not solve Problem 6.1.2: it does not treat the fields with $s < m$ and $d > s$, apart from those that Theorem 6.6.3 covers directly. Section 6.8 treats the fields with $d \le m$, and the fields with $d = m + 1$ stay open. It does not prove local uniformization in characteristic $p$ in dimension 4 or more.
 
 ### The idea
 
@@ -147,6 +147,8 @@ This statement is not in Lean.
 
 *Proof.* Lemma 6.6.6 gives $x$ such that $B = \{x_1, \dots, x_s\}$ is a $p$-basis of $\hat F$. Proposition 6.6.5 gives $F \subseteq C_x$. Then Theorem 6.6.3 applies. If $\hat F$ is perfect, then $d = 0$, and each $\gamma = \nu(y) \in \Gamma_F$ with $y \in \hat F$ is $p\nu(y^{1/p})$, so $\Gamma_F = p\Gamma_F$ and $s = 0 = d$. $\square$
 
+Theorem 6.8.3 extends this theorem to each field with $d \le m$.
+
 **Corollary 6.6.8 (the property M).** In Theorem 6.6.3, and so in Theorem 6.6.7, M($F$) holds, $F$ has a good ring, and $\nu$ has local uniformization on $F$.
 
 Status: a claim with a written proof, with quoted input of the project: Proposition 3.50.7 and, through it, Theorem 3.47.2, part 3, and Lemma 3.45.8. When $\Gamma_F$ is not finitely generated, and so in each case with $s < m$, the proof uses Theorem 3.47.2 in case (a). The project knows no literature support for this case. It had one line by line check inside the project, and no outside reading.
@@ -221,9 +223,11 @@ After Theorem 6.6.3, the fields of the Setting that stay open are these: for eac
 
 **Question 6.6.13 (the closure and the defect).** Let $(F, \nu)$ be in the Setting, and let $x \in F^m$ have values that are linearly independent over $\mathbb{Q}$, with $F \subseteq C_x$. Does it follow that $d = s$? Does it follow that $d \le m$?
 
-Status: open.
+Status: the first part is open. Section 6.8 answers the second part.
 
 This statement is not in Lean.
+
+Answer: the second part has the answer yes, see Corollary 6.8.10.
 
 **Question 6.6.14 (a bound for $d$).** Let $(F, \nu)$ be in the Setting. Is $d \le s + 1$, also when $\hat F$ is finite over no base $P_{x,S}$? For the fields of dense type $d = s$ by Lemma 6.5.4.
 
@@ -233,11 +237,13 @@ This statement is not in Lean.
 
 **Question 6.6.15 (a $p$-independent $x$).** Let $(F, \nu)$ be in the Setting, and let $x \in F^m$ have values that are linearly independent over $\mathbb{Q}$, with $F \subseteq C_x$, but assume that $x$ is not $p$-independent in $F$. Is there $x' \in F^m$ with values that are linearly independent over $\mathbb{Q}$, $p$-independent in $F$, with $F \subseteq C_{x'}$?
 
-Status: open. Theorem 6.6.7 does not need it, but a positive answer would let Theorem 6.6.3 apply to each field with $F \subseteq C_x$.
+Status: answered in Section 6.8. Theorem 6.6.7 does not need it, but a positive answer would let Theorem 6.6.3 apply to each field with $F \subseteq C_x$.
 
 This statement is not in Lean.
 
-Questions 6.5.6 and 6.5.7 are answered in part by Corollary 6.6.9 and Theorem 6.6.7, as described after Corollary 6.6.9. Question 6.5.5 stays open for the fields with $d > s$.
+Answer: yes, see Corollary 6.8.10 and Theorem 6.8.3.
+
+Questions 6.5.6 and 6.5.7 are answered in part by Corollary 6.6.9 and Theorem 6.6.7, as described after Corollary 6.6.9. Question 6.5.5 stays open for the fields with $d = m + 1$ (Section 6.8).
 
 ### What this section does not prove
 
@@ -254,7 +260,7 @@ Questions 6.5.6 and 6.5.7 are answered in part by Corollary 6.6.9 and Theorem 6.
 - Corollaries 6.6.8 and 6.6.9 depend on Proposition 3.50.7, on Theorem 3.47.2 in case (a), and on Lemma 3.45.8. Corollary 6.6.9 also depends on Lemma 6.5.4, which had no check by a second person.
 - Lemma 6.6.2 gives standard facts. The quoted fact (F6) and the compactness of $G$ are standard, and we did not check where [Kuh-book] states (F6).
 - The parts of Examples 6.6.11 and 6.6.12 that are marked in their status lines had no check by a second person.
-- Questions 6.6.13, 6.6.14 and 6.6.15 are open.
+- Question 6.6.14 and the first part of Question 6.6.13 are open. Section 6.8 answers Question 6.6.15 and the second part of Question 6.6.13.
 - Nothing in this section is in Lean. The map has no nodes for these statements yet.
 
 ### Notes and references
