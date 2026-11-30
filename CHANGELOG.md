@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+
+### Changed
+
+- Volume 1, Section 6.4: the text now proves the converse of the theorem of Kunz in each dimension, with the method of Lech, and the Lean line of Theorem 6.4.7 gives the theorem in full.
 ## [0.8.6] - 2026-11-30
 
 ### Added
