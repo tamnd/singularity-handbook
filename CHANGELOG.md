@@ -4,8 +4,11 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.8.3] - 2026-11-30
+
 ### Added
 
+- Volume 0, Section 5.1 describes edition 0.8.3.
 - Volume 9, Section 3.58: the step of transcendental type. If M holds for $E$ and $t$ is a limit of a pseudo Cauchy sequence in $E$ of transcendental type, then M holds for $E(t)$ (Theorem 3.58.7, the form for M of [KK09, Lemma 3.9]), with Kaplansky's lemma and a complete proof (Lemma 3.58.3), the equality of the condition over $E$ and over $E^h$ (Lemma 3.58.5), a Taylor bound (Lemma 3.58.6), a worked example with a monomial base and three polynomials (Proposition 3.58.9, Example 3.58.11), a step of algebraic type over a base with M (Proposition 3.58.12), the other order of that tower (Proposition 3.58.13) and a corollary on towers (Corollary 3.58.14). The step of algebraic type is not solved, rank more than one is not treated, and the open problem of local uniformization in characteristic $p$ in dimension 4 or more is not solved.
 - Volume 9, Section 3.55 proves the complete case: a finite separable immediate extension of $k(x, t)$ with $t$ a limit of elements of $k(x)$ lies in the henselization of $k(x, t)$ and has M (a case of [KK09, Theorem 1.5]). It reduces a field of the Setting with a finitely generated value group to a finite separable immediate extension of a field $k(x, t)$, with $p$-bases from values (Lemma 3.55.4, in Lean), and it proves the complete case over a tame union of monomial fields with [Kuh10b, Proposition 2.8]. The case of a finite distance stays open.
 - Volume 9, Section 2.9 is about the patching statement $\mathrm{Patch}_4$: the forms of local uniformization (Definition 2.9.1), compactness with a complete proof (Proposition 2.9.2), the patching theorems in dimension at most 3 of Zariski, Cutkosky, Piltant and Cossart-Piltant (Theorems 2.9.3 to 2.9.6), the steps of these proofs that use the dimension, two forms of $\mathrm{Patch}_4$ and the statement $\mathrm{E}_4$ on two models (Conjectures 2.9.7 to 2.9.9), the bookkeeping Propositions 2.9.10 and 2.9.11, and a worked example in dimension 2. It proves no new case of resolution or local uniformization.
