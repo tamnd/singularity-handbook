@@ -580,7 +580,7 @@ Status: open.
 ### Status
 
 - The proofs of all the statements are in this section, with the cited handbook statements and the quoted published results.
-- Two readers of the project checked the statements and the proofs in a line by line check, and the corrections of that check are in this text.
+- A reader of the project who did not write this text checked the statements and the proofs in a line by line check, and found no false step. The research behind the section had its own line by line check, and the corrections of that check are in this text.
 - No outside reader has read this section, and it is not published.
 - Nothing in this section proves local uniformization in dimension 4 or more. The problem is open.
 - The map has no nodes for the new statements yet.
