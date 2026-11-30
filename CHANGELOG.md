@@ -8,6 +8,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 - Volume 9, Chapter 4 is repaired after a new line by line check: Corollary 4.3.2 is split in two parts, Lemma 4.3.5 has the correct hypothesis, six proofs get a missing line, Proposition 4.6.2 gets its credit to Kuhlmann and Vlahu, and two citation labels are corrected, also in Section 3.47.
 
+### Added
+
+- Volume 9, Section 3.59: the step of algebraic type. Over a base with M, an immediate transcendental step of algebraic type gives a defect extension of the henselization of degree $d = p^e$ (Propositions 3.59.4 and 3.59.5); two sufficient conditions give M for the step or for a finite extension inside the henselization (Theorems 3.59.13 and 3.59.14); the descent inside the henselization is Question 3.59.15, answered in transcendence degree 2 (Proposition 3.59.16); examples in characteristic 2 give a new case with M (Proposition 3.59.20) and the smallest open case (Question 3.59.23). The step is not solved, and the open problem is not solved.
+
 ## [0.8.4] - 2026-11-30
 
 ### Changed
