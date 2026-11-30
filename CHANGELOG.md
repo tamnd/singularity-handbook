@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Section 6.15: the sharp ball. Let $\mathbb{F}$ be a complete field of characteristic $p$ with a valuation of rank one, a finite $p$-basis and a perfect field $k$ on which the valuation is trivial, and let $d(s)$ be the distance of $s$ to $\mathbb{F}^p$. If $\nu(r) > d(s)$, then $s + r = \varphi(s) + c^p$ with an automorphism $\varphi$ of the valued field over $k$, and the two extensions by the $p$-th roots of $s$ and $s + r$ are isomorphic as valued fields (Theorem 6.15.3). So in a rational complete field of the analytic regime the set $\mathcal{S}$ is a union of classes of an equivalence relation with the radius $d(s)$ (Corollary 6.15.5). The section gives two criteria for $s \in \mathcal{S}$ (Corollaries 6.15.7 and 6.15.8), it shows that the derivations with a positive norm move $s$ exactly into its sharp ball (Proposition 6.15.10), and it states the boundary case $\nu(r) = d(s)$ as the open Problem 6.15.11.
+
 ## [0.8.8] - 2026-12-01
 
 ### Added
