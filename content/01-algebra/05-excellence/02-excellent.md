@@ -67,7 +67,7 @@ For the proof see [EGA4-7, Section 7.8] and [Mat, Section 32]. Part 1 combines T
 
 **Corollary 5.2.9.** Let $A$ be a ring of finite type over a field, over $\mathbb{Z}$ or over a complete Noetherian local ring, or a localization of such a ring. Then $A$ is excellent. In particular, the local ring of a variety at a point is excellent.
 
-Lean: `Singularity.Algebra.isJ2_of_finiteType_field` (the J-2 property). The G-ring property and universal catenarity are not in Lean yet.
+Lean: `Singularity.Algebra.isJ2_of_finiteType_field` (the J-2 property over a field), `Singularity.Algebra.isUniversallyCatenary_of_finiteType_field`, `Singularity.Algebra.isUniversallyCatenary_of_finiteType_int`, `Singularity.Algebra.isUniversallyCatenary_of_finiteType_complete` (universal catenarity over a field, over $\mathbb{Z}$, and over a complete Noetherian local ring with a perfect residue field), `Singularity.Algebra.isUniversallyCatenary_of_isLocalization_finiteType_field` (universal catenarity of a localization, over a field). The G-ring property, and the J-2 property over $\mathbb{Z}$ and over a complete local ring, are not in Lean yet.
 
 *Proof.* This follows from Theorem 5.2.8. $\square$
 
