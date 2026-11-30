@@ -1,0 +1,163 @@
+---
+title: Base changes and the Frobenius reduction
+nodes: []
+sources: [Kap42, Kuh10]
+status: drafted
+drafted_by: writer
+reviewed_by: []
+---
+## Base changes and the Frobenius reduction
+
+This section gives the two tools of Section 4.4 that change the base field. The first tool is the tame base change from $K$ to $K' = K(x^\lambda)$. It makes the distance $\lambda$ of the coordinate $t$ an element of the value group, and it keeps the defect step. The second tool is the radical base change from $K$ to $K_E = K(x^{1/p^E})$, and the Frobenius reduction over it. The Frobenius reduction removes, by a change of representative over $N_E = N(x^{1/p^E})$, each term of the representative whose degree is divisible by $p$. The grading of $N_E$ by the group $\Gamma_E/\Gamma$ then brings the result back to $N$. The setting and the notation are those of Section 4.2.
+
+### The base changes
+
+**Lemma 4.3.1 (a base change keeps the distance).** Let $u \in H$.
+
+1. Let $\lambda \in \mathbb{Q}\Gamma$, let $d \ge 1$ be the order of $\lambda$ modulo $\Gamma$, let $\Gamma' = \Gamma + \mathbb{Z}\lambda$, and let $K' = k(x^{\Gamma'})$. Then $\operatorname{dist}(u, K') = \operatorname{dist}(u, K)$, and one supremum is attained exactly when the other supremum is attained.
+2. The same holds for $K_E = k(y)$ with $y_i = x_i^{1/p^E}$ and $E \ge 1$.
+
+*Proof.* (1) The field $K'$ is $K(x^\lambda)$. We have $x^{d\lambda} \in K$, and the monomials $x^{i\lambda}$ with $0 \le i < d$ have values in distinct cosets of $\Gamma$. So $K' = \bigoplus_{i < d}x^{i\lambda}K$. Let $b = \sum_ix^{i\lambda}b_i$ with $b_i \in K$. The support of $x^{i\lambda}b_i$ lies in the coset $i\lambda + \Gamma$, and $\operatorname{supp}(u) \subseteq \Gamma$. Elements of the Hahn field $H'$ whose supports lie in distinct cosets have a sum whose value is the least of their values. So
+$$\nu(u - b) = \min\big(\nu(u - b_0), \min_{i \ge 1}\nu(x^{i\lambda}b_i)\big) \le \nu(u - b_0),$$
+with $b_0 \in K$. So each value $\nu(u - b)$ with $b \in K'$ is at most a value $\nu(u - b_0)$ with $b_0 \in K$. Since $K \subseteq K'$, this gives both claims. (2) The proof is the same, with $K_E = \bigoplus_{a \in \{0, \dots, p^E - 1\}^m}y^aK$ and the cosets $\sum_ia_i\nu(x_i)/p^E + \Gamma$. $\square$
+
+Status: elementary. We give the proof, and we do not claim that it is new.
+
+This statement is not in Lean.
+
+**Corollary 4.3.2 (the three bases).** Let $t$ be the coordinate of Section 4.2, let $\lambda \in \mathbb{Q}\Gamma$, and let $K'$ and $K_E$ be as in Lemma 4.3.1. Then $K'$ and $K_E$ are monomial bases. The pairs $(K, t)$, $(K', t)$ and $(K_E, t)$ are admissible, with the same distance $\lambda = \operatorname{dist}(t, K)$ and the same sequence $(a_r)$. For $h \in K^h[T]$, the numbers $\beta_j(h)$ and $\lambda_{h(t)}$ and the set $M(h)$ are the same over the three bases.
+
+*Proof.* The group $\Gamma'$ is free of rank $m$, because it contains $\Gamma$ with a finite index. Let $\gamma_1, \dots, \gamma_m$ be a basis of $\Gamma'$ with $\gamma_1 > 0$, which we get by a change of sign if needed. For a large integer $n$, replace $\gamma_i$ by $\gamma_i + n\gamma_1$ for $i \ge 2$. This gives a basis of positive elements, and $K' = k(x^{\gamma_1}, \dots, x^{\gamma_m})$. So $K'$ is a monomial base. The field $K_E = k(y_1, \dots, y_m)$ is a monomial base with the basis $\nu(y_i) = \nu(x_i)/p^E$ of $\Gamma_E$. Lemma 4.3.1 with $u = t$ gives the same distance, not attained, over the three bases. The sequence $(a_r)$ lies in $K$, so it lies in $K'$ and in $K_E$. The field $K^h$ lies in $K'^h$ and in $K_E^h$ by Theorem 4.2.11 (1). The number $\beta_j(h) = \nu(h^{[j]}(t))$ does not depend on the base. The element $h(t)$ lies in $N \subseteq H$, so Lemma 4.3.1 with $u = h(t)$ shows that $\lambda_{h(t)}$ does not depend on the base. The set $M(h)$ depends only on the numbers $\beta_j(h)$ and $\lambda$. $\square$
+
+Status: elementary. We give the proof, and we do not claim that it is new.
+
+This statement is not in Lean.
+
+**Lemma 4.3.3 (a tame index keeps $p$-divisibility).** If $\Gamma \subseteq \Gamma'$ with $(\Gamma' : \Gamma) = d$ and $\gcd(d, p) = 1$, then $p\Gamma' \cap \Gamma = p\Gamma$.
+
+*Proof.* Let $\gamma' \in \Gamma'$ with $p\gamma' \in \Gamma$. Also $d\gamma' \in \Gamma$, and $\gcd(d, p) = 1$, so $\gamma' \in \Gamma$. $\square$
+
+Status: elementary. We give the proof, and we do not claim that it is new.
+
+This statement is not in Lean.
+
+**Lemma 4.3.4 (the tame base change).** Let $\wp(\theta) = g$ be a defect step over $N$. Let $\lambda \in \mathbb{Q}\Gamma$, let $d$ be the order of $\lambda$ modulo $\Gamma$ with $\gcd(d, p) = 1$, and let $\Gamma'$ and $K'$ be as in Lemma 4.3.1. Put $N' = N(x^\lambda)$ and $F'^h = F^h(x^\lambda)$. Then $N' = K'(t)^h$, and $F'^h = N'(\theta)$ is a defect step over $N'$ with the value group $\Gamma'$.
+
+*Proof.* The field $N'$ is henselian by Theorem 4.2.11 (4), and it contains $K'(t)$. So it contains $K'(t)^h$. The field $K'(t)^h$ is henselian and contains $K(t)$, so it contains $N$, and it contains $x^\lambda$. So $N' = K'(t)^h$. By Lemma 4.2.12, $[F^h(x^\lambda) : F^h] \le d$. The value group of $F^h(x^\lambda)$ contains $\Gamma'$, and $F^h$ has the value group $\Gamma$, so Theorem 4.2.10 gives $[F^h(x^\lambda) : F^h] \ge d$. The same argument gives $[N' : N] = d$. So $[F'^h : N] = pd$ and $[F'^h : N'] = pd/d = p$. The value groups of $N'$ and $F'^h$ contain $\Gamma'$, and by Theorem 4.2.10 their index over $\Gamma$ is at most $d$. So both value groups are $\Gamma'$. Theorem 4.2.10 with $e = d$ also shows that both residue fields are $k$. So $F'^h/N'$ is immediate of degree $p$. The field $N'(\theta)$ contains $N(\theta)$ and $x^\lambda$, so $N'(\theta) = F'^h$. $\square$
+
+Status: elementary. We give the proof, and we do not claim that it is new.
+
+This statement is not in Lean.
+
+### The grading
+
+From here on, $E \ge 1$, $y = (y_1, \dots, y_m)$ with $y_i = x_i^{1/p^E}$, and $y^a = y_1^{a_1}\cdots y_m^{a_m}$.
+
+**Lemma 4.3.5 (the grading).** Let $F_0 \subseteq \Omega$ be a field with $K^h \subseteq F_0$, the value group $\Gamma$ and the residue field $k$.
+
+1. $F_0(y) = \bigoplus_{a \in \{0, \dots, p^E - 1\}^m}y^aF_0$, and $\nu(\sum_ay^aw_a) = \min_a\nu(y^aw_a)$. The value group of $F_0(y)$ is $\Gamma_E$, and its residue field is $k$.
+2. $K_E^h = K^h(y) = (K^h)^{1/p^E}$.
+3. For a polynomial $P = \sum_ay^aP_a$ with $P_a \in F_0[S]$, the Hasse derivatives keep the grading: $P^{[j]} = \sum_ay^aP_a^{[j]}$. For a polynomial $P$ over any field of characteristic $p$ and $j \ge 1$: $(P^p)^{[j]} = 0$ if $p \nmid j$, and $(P^p)^{[j]} = (P^{[j/p]})^p$ if $p \mid j$.
+
+*Proof.* (1) The value $\nu(y^aw_a)$ lies in the coset $\sum_ia_i\nu(x_i)/p^E + \Gamma$. These cosets are pairwise distinct for distinct $a$, because $\nu(x_1), \dots, \nu(x_m)$ is a basis of $\Gamma$. So the values of the nonzero terms are pairwise distinct. This gives the formula for $\nu$ and the linear independence of the $y^a$ over $F_0$. The field $F_0(y) = F_0[y]$ is spanned by the monomials $y^b$, and $y_i^{p^E} = x_i \in F_0$ reduces $b$ to $\{0, \dots, p^E - 1\}^m$. The formula for $\nu$ gives the value group $\Gamma_E$. If $\nu(w) = 0$, the minimum is attained only at $a = 0$, because $\sum_ia_i\nu(x_i)/p^E \notin \Gamma$ for $a \ne 0$. So $w - w_0$ has a positive value, and the residue of $w$ is the residue of $w_0$, which is in $k$. (2) The field $K^h(y)$ is henselian by Theorem 4.2.11 (4), and it is algebraic over $K_E$ and contains $K_E$. So $K_E^h \subseteq K^h(y)$. Also $K^h \subseteq K_E^h$, because $K_E^h$ is henselian and contains $K$, and $y \in K_E^h$. So $K_E^h = K^h(y)$. Next, $K^h(y) \subseteq (K^h)^{1/p^E}$. By (1) with $F_0 = K^h$, the degree $[K^h(y) : K^h]$ is $p^{Em}$. By Lemma 4.2.18, $[K^h : (K^h)^p] = p^m$, so $[(K^h)^{1/p} : K^h] = p^m$. By induction on $E$, $[(K^h)^{1/p^E} : K^h] = p^{Em}$. So the two fields are equal. (3) The first claim holds coefficient by coefficient. For the second claim write $P = \sum_nc_nS^n$. Then $P^p = \sum_nc_n^pS^{pn}$ and $(S^{pn})^{[j]} = \binom{pn}{j}S^{pn - j}$. By Lemma 4.2.13 (2), the coefficient is $0$ if $p \nmid j$. If $j = pl$, it is $\binom nl$, an element of $\mathbb{F}_p$. So $(P^p)^{[pl]} = \sum_nc_n^p\binom nlS^{p(n - l)} = (P^{[l]})^p$. $\square$
+
+Status: elementary. We give the proof, and we do not claim that it is new.
+
+This statement is not in Lean.
+
+**Definition 4.3.6 (components).** Let $F_0$ be as in Lemma 4.3.5. For $w \in F_0(y)$ write $w = \sum_ay^aw_a$ with $w_a \in F_0$. The element $[w]_a = y^aw_a$ is the *component of degree $a$* of $w$. The degrees form the group $G = \Gamma_E/\Gamma \cong (\mathbb{Z}/p^E)^m$: the degree of $y^a$ is the class of $\sum_ia_i\nu(x_i)/p^E$, and $y^ay^b$ has the degree $a + b$. For a polynomial $P \in F_0(y)[S]$, the component $[P]_a$ is taken coefficient by coefficient.
+
+This statement is not in Lean.
+
+**Lemma 4.3.7 (components keep the distance).** Let $F_0$ be as in Lemma 4.3.5, and let $w \in F_0(y)$. Then $\operatorname{dist}([w]_a, K_E) \ge \operatorname{dist}(w, K_E)$ for each $a$. Also $\operatorname{dist}(w^p, K_E) \ge p\operatorname{dist}(w, K_E)$.
+
+*Proof.* By Lemma 4.3.5 (1) with $F_0 = K$, each $b \in K_E$ is $b = \sum_ay^ab_a$ with $b_a \in K \subseteq F_0$. By Lemma 4.3.5 (1),
+$$\nu(w - b) = \min_a\nu(y^a(w_a - b_a)) \le \nu([w]_a - y^ab_a),$$
+and $y^ab_a \in K_E$. This gives the first claim. For the second claim, $\nu(w^p - b^p) = p\nu(w - b)$, and $b^p \in K_E$. $\square$
+
+Status: elementary. We give the proof, and we do not claim that it is new.
+
+This statement is not in Lean.
+
+### The Frobenius reduction
+
+Let $\wp(\theta) = g = f(t)$ be a defect step over $N$ with $f \in K^h[S]$. The polynomial $f$ is not constant by Lemma 4.2.30 (1). Let $D = \deg f$, and let $E$ be the largest integer with $p^E \le D$. If $E = 0$, then each $j$ with $1 \le j \le D$ is prime to $p$. So Lemma 4.2.27 gives $M(f) \subseteq \{1\}$, and $M(f)$ is not empty because $f$ is not constant. So $M(f) = \{1\}$, and there is nothing to do.
+
+Let $E \ge 1$, $K_E = k(y)$ and $N_E = N(y)$. By Lemma 4.3.5, $N_E = \bigoplus_ay^aN$ and $K_E^h = \bigoplus_ay^aK^h$. The field $N_E$ is henselian and contains $K_E(t)$, and the field $K_E(t)^h$ contains $N$ and $y$. So $N_E = K_E(t)^h$, as in Lemma 4.3.4.
+
+**Definition 4.3.8 (the data of the Frobenius reduction).** Fix $r$. Put $\rho = u_r = t - a_r$ and $d_j = f^{[j]}(a_r) \in K^h$ for $j \ge 0$. For $j \ge 1$ write $j = j'p^{e(j)}$ with $p \nmid j'$. Since $j \le D$, we have $e(j) \le E$, so $d_j^{1/p^i} \in K_E^h$ for $i \le e(j)$ (Lemma 4.3.5 (2)). Put
+$$c_r = \sum_{1 \le j \le D,\ e(j) \ge 1}\ \sum_{i = 1}^{e(j)}d_j^{1/p^i}(S - a_r)^{j/p^i} \in K_E^h[S],$$
+and, for $p \nmid j'$,
+$$b_{j'} = \sum_{e \ge 0,\ j'p^e \le D}d_{j'p^e}^{1/p^e}.$$
+These data depend on $r$, but we do not write $r$ in $d_j$ and $b_{j'}$.
+
+This statement is not in Lean.
+
+**Lemma 4.3.9 (the telescoping).**
+
+1. $f - \wp(c_r) = f^{(r)}$, where $f^{(r)} = d_0 + \sum_{p \nmid j'}b_{j'}(S - a_r)^{j'}$.
+2. $b_{j'}^{p^E} = G_{j'}(a_r)$, where $G_{j'} = \sum_e(f^{[j'p^e]})^{p^{E - e}} \in K^h[S]$.
+
+*Proof.* (1) The Taylor formula at $a_r$ gives $f = \sum_jd_j(S - a_r)^j$. For each $j$ with $e = e(j) \ge 1$, the sum over $i$ telescopes:
+$$\sum_{i = 1}^e\wp\big(d_j^{1/p^i}(S - a_r)^{j/p^i}\big) = d_j(S - a_r)^j - d_j^{1/p^e}(S - a_r)^{j'}.$$
+So $f - \wp(c_r) = d_0 + \sum_{j \ge 1}d_j^{1/p^{e(j)}}(S - a_r)^{j'}$, and we collect the terms with the same $j'$. (2) We raise $b_{j'}$ to the power $p^E$ term by term. Each term gives $d_{j'p^e}^{p^{E - e}} = (f^{[j'p^e]}(a_r))^{p^{E - e}}$, with $e \le E$ because $p^e \le D$. $\square$
+
+Status: elementary. We give the proof, and we do not claim that it is new.
+
+This statement is not in Lean.
+
+**Definition 4.3.10 (good indices).** Put $\tilde\beta_{j'} = \nu(G_{j'}(t))/p^E$. An index $r$ is *good* if, for each $j'$ with $G_{j'} \ne 0$, $\nu(b_{j'}) = \tilde\beta_{j'}$, and the numbers $v_{j'} = \tilde\beta_{j'} + j'\gamma_r$ for the $j'$ with $b_{j'} \ne 0$ are pairwise distinct. For a good $r$, $j_*$ is the index of the least $v_{j'}$. We put $T = \theta - c_r(t) \in N_E(\theta)$ and $\mu' = \operatorname{dist}(f^{(r)}(t), K_E)$.
+
+This statement is not in Lean.
+
+We explain these data. If $G_{j'}(t) = 0$, then $G_{j'} = 0$, because $t$ is transcendental over $K^h$ (Corollary 4.2.24), and so $b_{j'} = 0$ for each $r$. If $G_{j'} \ne 0$, Corollary 4.2.24 gives $\nu(G_{j'}(a_r)) = \nu(G_{j'}(t))$ for large $r$, so $\nu(b_{j'}) = \tilde\beta_{j'}$ for large $r$. The slopes $j'$ are distinct, and $\gamma_r$ increases strictly, so two of the affine functions $\tilde\beta_{j'} + j'\gamma$ agree at one value of $\gamma$ at most. So each large $r$ is good. Since $\wp$ is additive, $\wp(T) = f(t) - \wp(c_r(t)) = f^{(r)}(t)$ by Lemma 4.3.9 (1).
+
+**Corollary 4.3.11 (the Frobenius reduction).** Let $r$ be good.
+
+1. $[N_E(\theta) : N_E] = p$, and $N_E(\theta) = F^h(y)$ is immediate over $N_E$, with the value group $\Gamma_E$.
+2. Some $b_{j'}$ is not $0$.
+3. Over the admissible pair $(K_E, t)$, the polynomial $h = f^{(r)} - d_0$ has $M(h) = \{1\}$ and $\nu(h^{[1]}(t)) = v_{j_*} - \gamma_r$, and $\mu' = v_{j_*} + \lambda - \gamma_r$.
+4. $\mu' \le 0$.
+5. $\operatorname{dist}(T, K_E) \ge \mu'/p$.
+
+*Proof.* (1) The field $F^h$ contains $K^h$, and it has the value group $\Gamma$ and the residue field $k$, because it is immediate over $N \subseteq H$. By Lemma 4.3.5 (1) for $F_0 = F^h$ and for $F_0 = N$, $[F^h(y) : F^h] = p^{Em}$ and $[N(y) : N] = p^{Em}$. So $[F^h(y) : N] = p^{Em}\cdot p$. So $[F^h(y) : N(y)] = p$, and $F^h(y) = N(\theta)(y) = N_E(\theta)$. By Lemma 4.3.5 (1), both fields have the value group $\Gamma_E$ and the residue field $k$.
+
+(2) If all $b_{j'}$ are $0$, then $\wp(T) = d_0 \in K^h \subseteq K_E^h$. The field $K_E^h(T)$ lies in $N_E(\theta)$, so it is immediate over $K_E^h$, and its degree is $1$ or $p$ by Lemma 4.2.21 (1). Theorem 4.2.5 for the monomial base $K_E$ gives $T \in K_E^h$. Then $\theta = T + c_r(t) \in N_E$, which contradicts (1).
+
+(3) We have $h = \sum_{j'}b_{j'}(S - a_r)^{j'}$, so
+$$h^{[i]}(t) = \sum_{j'}\binom{j'}{i}b_{j'}\rho^{j' - i}.$$
+For $i = 1$ the coefficients $\binom{j'}{1} = j'$ are not $0$ in $k$, because $p \nmid j'$. The terms have the values $v_{j'} - \gamma_r$, and these are pairwise distinct because $r$ is good. So $\nu(h^{[1]}(t)) = v_{j_*} - \gamma_r$. For $i \ge 2$, each term has a value at least $v_{j_*} - i\gamma_r$, so
+$$\nu(h^{[i]}(t)) + i\lambda \ge v_{j_*} + i(\lambda - \gamma_r) > v_{j_*} + (\lambda - \gamma_r),$$
+because $\lambda > \gamma_r$. So $M(h) = \{1\}$. By (2), $h$ is not constant. Lemma 4.2.26 over $(K_E, t)$ gives $\operatorname{dist}(h(t), K_E) = v_{j_*} + \lambda - \gamma_r$. Since $d_0 \in K_E^h$, Lemma 4.2.15 (5) gives $\operatorname{dist}(d_0 + h(t), K_E) = \operatorname{dist}(h(t), K_E)$.
+
+(4) We apply Lemma 4.2.30 (2) to the monomial base $K_E$, to the pair $(K_E, t)$ with $t \in H \subseteq H_E$, to $N_E = K_E(t)^h$, and to the defect step of (1), with $c = c_r(t) \in N_E$. It gives $\mu' = \operatorname{dist}(g - \wp(c_r(t)), K_E) \le 0$.
+
+(5) By Lemma 4.2.26, the supremum $\mu'$ is not attained. Take $D_s \in K_E$ such that $\mu'_s = \nu(f^{(r)}(t) - D_s)$ increases strictly to $\mu'$. So $\mu'_s < \mu' \le 0$. Let $R$ be the reduction of Lemma 4.2.20 for $\Gamma_E$. Put $D_s^* = D_s - R(D_s)$, and take $e_s \in K_E^h$ with $\wp(e_s) = D_s^*$ (Lemma 4.2.20 (5) for $K_E$). Then
+$$\wp(T - e_s) = (f^{(r)}(t) - D_s) + R(D_s).$$
+Assume $\nu(R(D_s)) < \mu'_s$. Then this element has the value $\nu(R(D_s)) < 0$, which is not in $p\Gamma_E$ by Lemma 4.2.20 (2). By Lemma 4.2.21 (2), $\nu(T - e_s) = \nu(R(D_s))/p \notin \Gamma_E$. This contradicts (1). So $\nu(R(D_s)) \ge \mu'_s$, and $\nu(\wp(T - e_s)) \ge \mu'_s$. Lemma 4.2.21 (2) then gives $\nu(T - e_s) \ge \mu'_s/p$, in both cases $\nu(T - e_s) < 0$ and $\nu(T - e_s) \ge 0$, because $\mu'_s < 0$. By the density of $K_E$ in $K_E^h$ (Lemma 4.2.15 (5)) there is $d'_s \in K_E$ with $\nu(T - d'_s) \ge \mu'_s/p$. So $\operatorname{dist}(T, K_E) \ge \mu'/p$. The proof holds also for $\mu' = 0$. $\square$
+
+Part 5 uses the defect hypothesis through the value group $\Gamma_E$ of $N_E(\theta)$. Example 4.4.8 shows that part 5 can fail without it. Section 4.4 uses only the lower bound of part 5. We do not need an upper bound for $\operatorname{dist}(T, K_E)$.
+
+Status: a result of this project, with cited input [Kuh10, Theorem 1.1] and [Kap42, Theorem 3] through Theorems 4.2.5 and 4.2.6. The proof is new, and it is not yet in a journal.
+
+This statement is not in Lean.
+
+### What this section does not prove
+
+This section does not prove that a representative with the dominant index $1$ exists. It gives the representative $f^{(r)}$ over $N_E$, and Section 4.4 brings it back to $N$. The base changes of this section are of two kinds only: a tame extension of the value group, and the adjunction of the $p^E$-th roots of the variables. The setting is the one class of valuations of Section 4.2, and the results are about one Artin-Schreier defect step. This section does not prove local uniformization in any dimension. Local uniformization in characteristic $p$ in dimension 4 or more is open, and it is not proved here.
+
+### Status
+
+- Lemmas 4.3.1, 4.3.3, 4.3.4, 4.3.5, 4.3.7 and 4.3.9 and Corollary 4.3.2 are elementary, given the quoted results of Section 4.2. We give the proofs.
+- Corollary 4.3.11 is a result of this project, with cited input [Kuh10, Theorem 1.1] and [Kap42, Theorem 3]. The proof is new, and it is not yet in a journal.
+- Each proof of this section was read line by line by two readers of the project who did not write it. They found no false step. An outside expert has not read the proofs, and the new proofs are not in a journal.
+- The quoted results are those of Section 4.2. We compared Theorems 2.3 and 5.1 of Kuhlmann, The defect, and [Kuh10, Theorem 1.1] with the arXiv text. We checked [Kap42, Theorem 3] only through secondary sources. We did not compare the section numbers of Engler and Prestel with the book.
+- No statement of this section is in Lean. The map has no nodes for the statements of this section yet.
+
+### Notes and references
+
+The Frobenius reduction removes the terms of degree divisible by $p$ by the telescoping identity of Lemma 4.3.9. This is the classical way to reduce an Artin-Schreier equation, but here the roots $d_j^{1/p^i}$ of the coefficients are needed, so the reduction takes place over $N_E$. The grading of Lemma 4.3.5 is the tool that brings the information back to $N$. The quoted results are listed in Section 4.2.
+
+- [Kap42] I. Kaplansky, Maximal fields with valuations, Duke Math. J. 9 (1942), 303-321. Used: Theorem 3, through Theorem 4.2.6, in Corollary 4.3.11.
+- [Kuh10] F.-V. Kuhlmann, Elimination of ramification I: the generalized stability theorem, Trans. Amer. Math. Soc. 362 (2010), 5697-5727. Used: Theorem 1.1, through Theorem 4.2.5, in Corollary 4.3.11 (2) and (4).
+- A. J. Engler and A. Prestel, Valued Fields, Springer, 2005. Used: Section 3.3 for the fundamental inequality (Theorem 4.2.10) in Lemma 4.3.4, and Chapter 5 for the henselization (Theorem 4.2.11).
