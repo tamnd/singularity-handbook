@@ -278,7 +278,7 @@ This statement is not in Lean.
 
 **Proposition 3.59.16 (transcendence degree 2).** Let $(F, \nu)$ be a valued function field over $k$ of rank one with residue field $k$ and $\operatorname{trdeg}_k F = 2$. Then there are $y_1, y_2 \in F$, algebraically independent over $k$, with $F \subseteq k(y_1, y_2)^h$, and M($F$) holds. Setting S does not occur with such a field $F$.
 
-Status: a result of this project, with cited input: the theorem of Abhyankar on local uniformization of surfaces (Volume 3, Theorem 4.1.4, from [Abh56s]), Steps 1 to 4 and 6 of the proof of Proposition 3.50.5 with their cited input, Theorem 3.47.2, and the Abhyankar inequality (Volume 3, Theorem 2.1.5, and Corollary 2.2.4). The proof is new, and it is not yet in a journal.
+Status: a result of this project, with cited input: the theorem of Abhyankar on local uniformization of surfaces (Volume 3, Theorem 4.1.4, from [Abh56s]), Steps 1 to 4 and 6 of the proof of Proposition 3.50.5 with their cited input, Theorem 3.47.2, and the Abhyankar inequality (Volume 3, Theorem 2.1.5, and Corollary 2.2.4). The proof is new, and it is not yet in a journal. The claim M($F$) alone is also the case of transcendence degree 2 of Theorem 3.48.7, which has a different proof with the cited input [CP19] and [CJS20]. The inclusion $F \subseteq k(y_1, y_2)^h$ and the last sentence are not part of that theorem.
 
 This statement is not in Lean.
 
