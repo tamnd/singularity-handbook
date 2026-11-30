@@ -93,23 +93,23 @@ So in Lemma 6.1.3 the lower bound $d = s$ holds for the fields of dense type. Th
 
 **Question 6.5.5 (the fields that are not of dense type).** Let $(F, \nu)$ be in the Setting with $m \ge 3$ and $s < m$, and assume that $F$ is not of dense type: for no $x$ and $S$ with condition (a) is $\hat F$ finite over $P_{x,S}$. Does M($F$) hold? A sub-case is the *transcendental type*, where $\hat F$ is transcendental over each such $P_{x,S}$.
 
-Status: open. This chapter gives no method for it.
+Status: open in general. Theorem 6.6.7 gives HR($F$), and Corollary 6.6.8 gives M($F$), for the fields of this kind with $d = s$, where $[\hat F : \hat F^p] = p^d$. These are claims with a written proof. The fields with $d > s$ stay open (Section 6.6).
 
 This statement is not in Lean.
 
 **Question 6.5.6 (the dense type without the separable dense type).** Let $(F, \nu)$ be in the Setting with $m \ge 3$, of dense type and not of separable dense type. Does M($F$) hold? This contains two cases. In one case, $\hat F | P_{x,S}$ is inseparable for each choice of $x$ and $S$ with $\hat F | P_{x,S}$ finite. In the other case, $\hat F | P_{x,S}$ is separable for some choice, but for no such choice is $x$ $p$-independent in $F$.
 
-Status: open. Theorem 6.3.3 uses both the separability and the $p$-independence of $x$, so it does not apply.
+Status: Theorem 6.3.3 uses both the separability and the $p$-independence of $x$, so it does not apply. Corollary 6.6.9 gives a positive answer by another method, as a claim with a written proof, with the same dependence on Theorem 3.47.2 in case (a) as Corollary 6.3.4.
 
 This statement is not in Lean.
 
 **Question 6.5.7 (a perfect completion).** Let $(F, \nu)$ be in the Setting, and assume that $\hat F$ is perfect. Then $s = 0$ by Lemma 6.1.3. Is $\hat F$ finite over $P_{x,\{1, \dots, m\}}$ for some $x \in F^m$ with values that are linearly independent over $\mathbb{Q}$?
 
-Status: open. A positive answer would put each such field in the dense type. It would not give M($F$), because of Question 6.5.6.
+Status: open. A positive answer would put each such field in the dense type. The aim of the question, M($F$) for a field with a perfect completion, follows from Theorem 6.6.7 and Corollary 6.6.8, as a claim with a written proof.
 
 This statement is not in Lean.
 
-The dense type is a thin, structured part of the wild case. By Lemma 6.5.4 the value group has a finite index over $\Gamma_S$, and the completion is algebraic over a base that monomials and their $p$-power roots generate. The project does not know how large this part is for $m \ge 3$. Problem 6.1.2 stays open, and so does local uniformization in characteristic $p$ in dimension 4 or more.
+The dense type is a thin, structured part of the wild case. By Lemma 6.5.4 the value group has a finite index over $\Gamma_S$, and the completion is algebraic over a base that monomials and their $p$-power roots generate. The project does not know how large this part is for $m \ge 3$. Section 6.6 treats the larger class of the fields with $d = s$ by another method. Problem 6.1.2 stays open, and so does local uniformization in characteristic $p$ in dimension 4 or more.
 
 ### What was checked by a computer
 
@@ -132,7 +132,7 @@ A computation with truncated series does not prove a statement on limits. These 
 
 ### What this section does not prove
 
-- It does not solve Problem 6.1.2. Questions 6.5.5, 6.5.6 and 6.5.7 are open.
+- It does not solve Problem 6.1.2. It does not answer Questions 6.5.5, 6.5.6 and 6.5.7. Section 6.6 gives partial answers.
 - It does not prove local uniformization in characteristic $p$ in dimension 4 or more, and it does not prove $\mathrm{Res}(p, 4)$.
 - It does not show that the dense type is a large part of the wild case.
 
@@ -141,7 +141,7 @@ A computation with truncated series does not prove a statement on limits. These 
 - Proposition 6.5.1 is a claim with a written proof. It had one line by line check inside the project by a reader of the project who did not write it, and no outside reading. An earlier form of the condition on $\delta$ used $\max_j\gamma_j$ in place of $\max_j|\gamma_j|$, and Example 6.5.2 shows that this form is false.
 - Example 6.5.3 depends on Corollaries 6.3.4 and 6.3.7, so it depends on Proposition 3.50.7 and on Theorem 3.47.2 in case (a).
 - Lemma 6.5.4 is elementary.
-- Questions 6.5.5, 6.5.6 and 6.5.7 are open.
+- Question 6.5.5 is open for the fields with $d > s$, and Question 6.5.7 is open as it is posed. Section 6.6 gives a positive answer to Question 6.5.6 and the aim of Question 6.5.7, as claims with a written proof.
 - Nothing in this section is in Lean. The map has no nodes for these statements yet.
 
 ### Notes and references
