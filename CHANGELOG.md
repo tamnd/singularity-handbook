@@ -4,8 +4,11 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.8.8] - 2026-12-01
+
 ### Added
 
+- Volume 0, Section 5.1 describes edition 0.8.8.
 - Volume 9, Section 6.13: the case $m = 1$ by a derivation and the normal form of Giraud. For a regular local ring of dimension 2 along the valuation, the derivations that kill $s$ have a generator $E$ with coprime coefficients and $E^p = cE$ (Lemma 6.13.2). If $E$ is regular or its linear part is not nilpotent, $s$ gives a rational step with an explicit coordinate system (Theorem 6.13.3). With the normal form theorem of Giraud, quoted with stated readings, this gives a second proof of (UP) for $m = 1$ that does not use Theorem 3.48.7 (Theorem 6.13.9 and Corollary 6.13.10). The section states a question for $m \ge 3$ as the open Problem 6.13.15.
 - Volume 9, Section 6.14: a principal logarithmic gradient gives a rational step. If one entry of the gradient or of the logarithmic gradient of $s$ in a positive rational coordinate system divides the other entries in $k[[\zeta]]$, then new formal coordinates $\zeta'$ and a vector $v \notin p\mathbb{Z}^{m+1}$ give $\mathbb{F}^p(s) = \mathbb{F}^p(\zeta'^v)$, so $s \in \mathcal{S}$ (Theorem 6.14.6). The section shows that the test contains Proposition 6.12.9, part 1, and Proposition 6.12.7, shows how the test changes under two changes of coordinates, and states the existence of coordinates for the test as the open Problem 6.14.9.
 
