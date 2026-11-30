@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Changed
+
+- Volume 1, Corollary 5.2.9: the Lean line now names the proofs of universal catenarity over a field, over $\mathbb{Z}$ and over a complete local ring with a perfect residue field (tamnd/singularity-lean#434). The G-ring property stays a gap.
+
 ## [0.8.3] - 2026-11-30
 
 ### Added
