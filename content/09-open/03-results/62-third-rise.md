@@ -225,7 +225,7 @@ The section belongs to the track M2 of Section 2.5, as Sections 3.44, 3.51, 3.56
 
 ### What is open
 
-1. The question of Remark 3.30.21: a bound on the number of rises on a branch [O]. A germ with three rises is not known, for any $p$.
+1. The question of Remark 3.30.21: a bound on the number of rises on a branch [O]. A germ with three rises is not known, for any $p$. Section 3.63 proves a partial bound: under the cap $\delta \le 2$ a branch has at most one rise (Theorem 3.63.6).
 2. A second rise with $s'\pi = 0$ [O]. We have no proof that the second rise needs $s' \ne 0$ and $\pi \ne 0$. In all computed cases it does (Proposition 3.62.8). Such a germ would avoid the echo of Corollary 3.62.7. No zero of $s'$ or $\pi$ at a point that is not rational was computed.
 3. Branches where (H), (A) or (T) fails [O]. These hypotheses are computed on all branches with two rises that we found, but they are not proved to follow from two rises. A branch where one of them fails is not covered by Theorem 3.62.4 (2). If (A) fails, the three-term formula of Theorem 3.62.4 (1) still holds, and in the computed cases the first rise is lost (Propositions 3.62.6 (4) and 3.62.9). A first rise with $\delta(N_1) = \frac{13}6$, the other value of Section 3.51, changes the bounds of Lemma 3.62.2.
 4. A rise after $\xi_2$ that is not at $N_3$, or a rise at $N_3$ when the conditions of Proposition 3.51.14 (2) at $\xi_2$ fail [O]. Corollary 3.62.7 does not exclude them.
