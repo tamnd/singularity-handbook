@@ -314,7 +314,7 @@ The section belongs to the track M2 of Section 2.5. The main statement of the tr
 1. The question of Remark 3.30.21: a bound on the number of rises on a branch by a function of $\delta(\xi_0)$ and $|E(\xi_0)|$, or a germ with an unbounded number. A first step is a germ with three rises. On the route of this section it needs $\gamma = 0$ in Proposition 3.51.14 and a breaker at $R$ at the same time.
 2. Question 3.51.16.
 3. Theorem 3.51.6 and Corollary 3.51.7 without (H) and (C), and for branches that leave the W cycle.
-4. The case $p \ge 5$: a germ in which the rule takes the $p - 3$ extra chart origins of Proposition 3.51.5, and a germ with two rises.
+4. The case $p \ge 5$: a germ in which the rule takes the $p - 3$ extra chart origins of Proposition 3.51.5, and a germ with two rises. Section 3.61 gives a germ $W_5$ with two rises for $p = 5$, with one more chart origin in the place of the $p - 3 = 2$ extra ones (Propositions 3.61.1 and 3.61.3).
 5. Many trees of the searches are incomplete (the pairs, the perturbations, $V_t$ and $W_5'$), so their counts are lower bounds. The searches of Proposition 3.51.15 (6) and (7) have one method only.
 6. Other base coordinates, and points that are not rational. The rule depends on the free coordinate $x_1$ through the curves $V(z, x_0, x_1)$ and $V(z, x_1, x_2)$, and all branches and trees here use the chart coordinates.
 

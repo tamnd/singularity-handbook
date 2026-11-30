@@ -325,7 +325,7 @@ Item 1 is the only evidence that no branch of $W$ has three rises. It comes from
 ### What is open
 
 1. The question of Remark 3.30.21: a bound on the number of $(1,1,1)$ rises on a branch by a function of $\delta(\xi_0)$ and $|E(\xi_0)|$, or a germ with an unbounded number. Theorem 3.44.6 gives two rises. Find a germ with three, for example by the construction of Theorem 3.44.6 at a point after a climb back from $N_3$, or find an invariant that bounds the number.
-2. A germ with two rises for $p \ge 5$.
+2. A germ with two rises for $p \ge 5$. Section 3.61 gives one for $p = 5$ (Proposition 3.61.1).
 3. Whether the shadow test is sufficient for a rise when the restricted face is removed by a translation of order $\delta$. Example 3.40.10 shows that it is not sufficient in general.
 4. An independent computation of the complete tree of $W$, so that "no branch of $W$ has three rises" becomes a checked computation. Also the same tree for other conventions for the free coordinates, and for points that are not rational over $\mathbb F_3$.
 5. Curve rises. No curve rise is known, and the shadow of Definition 3.44.3 is defined here only for point steps.
