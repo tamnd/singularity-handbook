@@ -4,8 +4,11 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.8.6] - 2026-11-30
+
 ### Added
 
+- Volume 0, Section 5.1 describes edition 0.8.6.
 - Volume 9, Section 6.9: the property HR after a purely inseparable extension of the base. If $x \in F^m$ has values that are linearly independent over $\mathbb{Q}$ and $F$ is separably generated over $K = k(x)$, then HR($F(x^{1/p^n})$) and HR($K.F^{p^n}$) hold for all large $n$ (Theorem 6.9.9), with a first step when $F$ is not separably generated over $K$ (Corollary 6.9.10). The section also studies the descent to $F$ (Propositions 6.9.12 and 6.9.13) and gives a criterion for HR($F$) (Proposition 6.9.14). It quotes Theorem 3.2.6 of Temkin and Theorem 3.4 of Knaf and Kuhlmann. The open problem is not solved.
 - Volume 9, Section 6.10: examples of the p-degree of the completion. A field with $s = 0$ and $d = 2$ (Theorem 6.10.15) and for each $m$ a field with $s = m - 1$ and $d = m + 1$ (Corollary 6.10.17) answer Question 6.6.14 with no; an Artin-Schreier tower gives $s = 0$, $d = 1$ and $F \subseteq C_x$ (Theorem 6.10.20), so the first part of Question 6.6.13 has the answer no; for $m = 1$ each pair $(s, d)$ with $s \le d$ occurs. All these fields are rational, so they give no new case of HR($F$); the open problem is not solved.
 - Volume 9, Section 6.11: in the open case $d = m + 1$, HR($F$) depends only on the completion $\hat F$ (Theorem 6.11.8), by automorphisms of a complete field with a finite $p$-basis (Theorem 6.11.5). Theorem 6.11.10 reduces HR($F$) for all fields of the Setting to the step by a $p$-th root (UP), with one direction conditional on Theorem 6.9.9, and Problem 6.11.13 states (UP) as open.
