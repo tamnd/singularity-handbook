@@ -37,7 +37,7 @@ This statement is not in Lean.
 
 Status: elementary. We give the proof, and we do not claim it as a result of the project.
 
-Lean: `Singularity.mem_range_algebraMap_of_pow_expChar_eq` and `Singularity.mem_range_algebraMap_of_pow_pow_expChar_eq` in `Singularity/Algebra/PerfectOfFinite.lean`. These are part 3 for a perfect field $L$, where $B$ is empty. The other parts, and part 3 for a field $L$ that is not perfect, are not in Lean.
+Lean: `Singularity.mem_range_algebraMap_of_pow_expChar_eq` and `Singularity.mem_range_algebraMap_of_pow_pow_expChar_eq` in `Singularity/Algebra/PerfectOfFinite.lean`. These are part 3 for a perfect field $L$, where $B$ is empty. The module `Singularity.Algebra.SeparableOfFrobenius` has `Singularity.isSeparable_of_adjoin_pow_eq_top`: a finite extension $L | K$ with $K(L^p) = L$ is separable. It has the converse in `Singularity.isSeparable_iff_adjoin_pow_eq_top`, and `Singularity.mem_range_algebraMap_of_adjoin_pow_eq_top`: if $K(L^p) = L$ and $b \in L$ has $b^{p^n} \in K$, then $b \in K$. With $K = C$ these are the algebraic core of part 4 and of part 3, from $L = L^p(C)$. The step from the $p$-basis $B$ to $L = L^p(C)$ is not in Lean, and parts 1 and 2 are not in Lean.
 
 *Proof.* (1) The monomials in $B$ are linearly independent over $L^p$, and $C^p \subseteq L^p$, so they are linearly independent over $C^p$. By Lemma 6.2.1, $[C : C^p] = [L : L^p] = p^{|B|}$. So the $p^{|B|}$ monomials are a basis of $C$ over $C^p$.
 
@@ -120,7 +120,7 @@ The example uses the Frobenius formula $(\sum c_\gamma x^\gamma)^p = \sum c_\gam
 
 - Lemmas 6.2.1, 6.2.2 and 6.2.5 are standard. Lemmas 6.2.3 and 6.2.6 are elementary. Example 6.2.4 is elementary.
 - Lemmas 6.2.1, 6.2.3 (parts 1 to 3) and 6.2.6 had one line by line check inside the project by a reader of the project who did not write them, and no false step was found. The proof of part 4 of Lemma 6.2.3 is the proof of that reader. Example 6.2.7 had no check by a second person.
-- The perfect field case of Lemma 6.2.1 and of part 3 of Lemma 6.2.3 is in Lean (the declarations named there), and Lemma 6.2.5 is in Mathlib. The other statements are not in Lean, and the map has no nodes for them yet.
+- The perfect field case of Lemma 6.2.1 and of part 3 of Lemma 6.2.3 is in Lean (the declarations named there), and Lemma 6.2.5 is in Mathlib. The algebraic core of parts 3 and 4 of Lemma 6.2.3, from $L = L^p(C)$, is in Lean in the module `Singularity.Algebra.SeparableOfFrobenius` (the declarations named there). The step from the $p$-basis to $L = L^p(C)$ is not in Lean. The other statements are not in Lean, and the map has no nodes for them yet.
 
 ### Notes and references
 
