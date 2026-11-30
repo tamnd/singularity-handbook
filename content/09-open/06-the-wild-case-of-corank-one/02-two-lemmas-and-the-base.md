@@ -57,7 +57,7 @@ This statement is not in Lean.
 
 Status: standard. We give the proof.
 
-This statement is not in Lean.
+Lean: Mathlib has this statement as `Subspace.exists_eq_top_of_iUnion_eq_univ`, for a vector space over an infinite division ring. The project has no declaration of its own for it.
 
 *Proof.* Assume the contrary, and choose such a family with $r$ least. Then $r \ge 2$, because $V_1 \ne V$. By the choice of $r$ there is $v \in V_1$ that lies in no $V_j$ with $j \ge 2$. Choose $w \in V \setminus V_1$. For $\lambda \in K$, the element $w + \lambda v$ is not in $V_1$, because otherwise $w \in V_1$. So each $w + \lambda v$ lies in some $V_j$ with $j \ge 2$. The field $K$ is infinite, so there are $\lambda \ne \lambda'$ and $j \ge 2$ with $w + \lambda v, w + \lambda'v \in V_j$. Then $(\lambda - \lambda')v \in V_j$ and $v \in V_j$, a contradiction. $\square$
 
@@ -120,7 +120,7 @@ The example uses the Frobenius formula $(\sum c_\gamma x^\gamma)^p = \sum c_\gam
 
 - Lemmas 6.2.1, 6.2.2 and 6.2.5 are standard. Lemmas 6.2.3 and 6.2.6 are elementary. Example 6.2.4 is elementary.
 - Lemmas 6.2.1, 6.2.3 (parts 1 to 3) and 6.2.6 had one line by line check inside the project by a reader of the project who did not write them, and no false step was found. The proof of part 4 of Lemma 6.2.3 is the proof of that reader. Example 6.2.7 had no check by a second person.
-- Only the perfect field case of Lemma 6.2.1 and of part 3 of Lemma 6.2.3 is in Lean (the declarations named there). The other statements are not in Lean, and the map has no nodes for them yet.
+- The perfect field case of Lemma 6.2.1 and of part 3 of Lemma 6.2.3 is in Lean (the declarations named there), and Lemma 6.2.5 is in Mathlib. The other statements are not in Lean, and the map has no nodes for them yet.
 
 ### Notes and references
 
