@@ -309,7 +309,7 @@ have the values $\frac32$ and $\frac72$, because $2\lambda \ne 0$. Section 3.47 
 - It does not prove local uniformization or resolution of singularities in characteristic $p$ and transcendence degree 4 or more. These problems are open. Section 3.47 proves local uniformization only for the fields of Setting RF, a family of fields of transcendence defect at most one.
 - It treats only a rational function field $K_0(y)$ over a base $K_0 = k(u_1, \dots, u_m)$ with a monomial valuation, with rank one and residue field $k$. It says nothing on a field that is not of this form, on a valuation of rank at least two, or on a residue field larger than $k$.
 - It does not give the level $l$, the polynomials $Q_j$ or the numbers $\alpha_f$ of Proposition 3.46.16 by an algorithm. The numbers $\alpha_f$ come from the continuous family of Theorem 3.46.4, item 8, which is not explicit.
-- The examples have $m = 1$. In Example 3.46.18 the plateau is not bounded. A plateau with $\sup S(d) < \infty$ needs $m \ge 2$ (Exercise 4), and no example here has one.
+- The examples have $m = 1$. In Example 3.46.18 the plateau is not bounded. A plateau with $\sup S(d) < \infty$ needs $m \ge 2$ (Exercise 4), and no example here has one. Example 3.47.12 gives one at level 0.
 - Lemma 3.46.13 is not a new statement (see "Notes and references" below). No statement of this section is in Lean.
 
 ### Exercises
