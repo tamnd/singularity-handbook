@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.8.5] - 2026-11-30
+
 ### Changed
 
 - Volume 1, Section 6.4: the text now proves the converse of the theorem of Kunz in dimension at most 1, and the Lean line of Theorem 6.4.7 gives the Lean proof.
@@ -15,6 +17,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ### Added
 
+- Volume 0, Section 5.1 describes edition 0.8.5.
 - Volume 9, Section 6.8: the case of p-degree at most m. If $[\hat F : \hat F^p] \le p^m$, then HR($F$) and M($F$) hold (Theorem 6.8.3), and conversely $F \subseteq C_z$ for some $z \in F^m$ gives $[\hat F : \hat F^p] \le p^m$ (Corollary 6.8.10). So the open case is exactly the case where $\hat F$ is separable over $F$ (Corollary 6.8.14), and there HR($F$) depends only on $F^h$ (Corollary 6.8.13). The section states this case as Problem 6.8.16. The open problem is not solved.
 - Volume 9, Section 6.7: the purely inseparable step and a derivation, with a criterion for the descent of henselian rationality and an open question.
 - Volume 9, Section 3.60: the purely inseparable step at the second level. If one of the two distances of the tower is infinite, each dense step is henselian rational (Proposition 3.60.17); under a condition of transcendental type the steps of case (i) are henselian rational (Proposition 3.60.24) and case (ii) has no coordinate of the evident form (Proposition 3.60.28); for a countable $k$ immediate steps of case (ii) exist (Theorem 3.60.26), with a separable closure and no dense step over them (Proposition 3.60.29), and the $p$-degree of the closure is bounded by a field invariant (Proposition 3.60.20). The first open case is reduced to one membership question (Proposition 3.60.41), and five questions stay open.
