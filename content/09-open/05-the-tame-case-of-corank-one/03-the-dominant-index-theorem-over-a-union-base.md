@@ -57,7 +57,7 @@ Example 5.2.7 shows that the hypothesis on the orders in $G_0/\Gamma_0$ is neede
 
 **Proposition 5.3.3 (Section 4.2 over a union base).** Let $(G_0, \Gamma_0)$ be a union base pair, and let $\Omega_0$ be an algebraic closure of $H_{G_0}$, with the unique extension of $\nu$. Definitions 4.2.2 to 4.2.4 and Lemmas 4.2.12 to 4.2.32 hold when they are read over the union base $K_{G_0}$, inside $\Omega_0$. In Lemma 4.2.28, $L_1 \subseteq \Omega_0$ can be each henselian field that contains $K_{G_0}^h$, with the value group $G_0$ and the residue field $k$. For $G \subseteq G_0$ with $(G_0 : G)$ finite we can take $\Omega_0 = \Omega_H$.
 
-Status: the proofs are those of Section 4.2, with the changed lines below. The uses of a basis of the value group in Sections 4.2 to 4.4 were checked by sample only.
+Status: the proofs are those of Section 4.2, with the changed lines below. A reader of the project who did not write them compared each ported lemma line by line with Lemmas 4.2.12 to 4.2.32, and no false step was found.
 
 This statement is not in Lean.
 
@@ -139,7 +139,7 @@ This statement is not in Lean.
 
 **Theorem 5.3.7 (ties over a union base).** Let $f \in K_G^h[T]$ and $g = f(t)$, and assume that $1 \in M(f)$ and $J = J(f) > 1$. If $\wp(\theta) = g$ is a defect step over $N$, then $\beta_J \in pG$.
 
-Status: a result of this project, with cited input [Kap42, Theorem 3] and [Kuh10, Theorem 1.1] (through Theorem 5.2.6 and Proposition 5.3.3). The proof is the proof of Theorem 4.4.2 with the changed lines below. It is new, and it is not yet in a journal. The changed lines had no line by line check by a reader of the project who did not write them.
+Status: a result of this project, with cited input [Kap42, Theorem 3] and [Kuh10, Theorem 1.1] (through Theorem 5.2.6 and Proposition 5.3.3). The proof is the proof of Theorem 4.4.2 with the changed lines below. It is new, and it is not yet in a journal. The changed lines had one line by line check by a reader of the project who did not write them, and no false step was found.
 
 This statement is not in Lean.
 
@@ -160,7 +160,7 @@ The conclusion is $\beta_J \in pG$, and not $\beta_J \in p\Gamma$. Example 5.6.1
 
 **Theorem 5.3.8 (the dominant index theorem over a union base).** Let $\wp(\theta) = g$, with $g \in N$, be a defect step over $N = K_G(t)^h$. Then there are $c \in N$ and $f_1 \in K_G^h[T]$ with $g - \wp(c) = f_1(t)$ and $J(f_1) = 1$, that is $M(f_1) = \{1\}$. So $N(\theta) = K_G(\theta - c)^h$, and $\theta - c$ is transcendental and immediate over $K_G$, with a finite distance $\operatorname{dist}(\theta - c, K_G)$.
 
-Status: a result of this project, with cited input [Kap42, Theorem 3], [Kuh10, Theorem 1.1] (through Theorem 5.2.6), Krasner's lemma and the other quoted results of Section 4.2. The proof is the proof of Theorem 4.4.4 with the changed lines below. It is new, and it is not yet in a journal. The changed lines had no line by line check by a reader of the project who did not write them.
+Status: a result of this project, with cited input [Kap42, Theorem 3], [Kuh10, Theorem 1.1] (through Theorem 5.2.6), Krasner's lemma and the other quoted results of Section 4.2. The proof is the proof of Theorem 4.4.4 with the changed lines below. It is new, and it is not yet in a journal. The changed lines had one line by line check by a reader of the project who did not write them, and no false step was found.
 
 This statement is not in Lean.
 
@@ -196,7 +196,7 @@ The radical change (Lemma 5.3.5 and Proposition 5.3.6) and the rest of the proof
 
 - Lemmas 5.3.1, 5.3.2, 5.3.4 and 5.3.5 are elementary.
 - Propositions 5.3.3 and 5.3.6 and Theorems 5.3.7 and 5.3.8 are results of this project. Their proofs are the proofs of Chapter 4 with the listed changed lines. They are new, and they are not yet in a journal.
-- The uses of a basis of the value group in Sections 4.2 to 4.4 were checked by sample only. The changed lines of this section had no line by line check by a reader of the project who did not write them. No outside expert has read them.
+- The changed lines of this section had one line by line check by a reader of the project who did not write them, against Sections 4.2 to 4.4, and no false step was found. No outside expert has read them.
 - The section depends on Theorem 5.2.6, and through it on [Kuh10, Theorem 1.1], and on [Kap42, Theorem 3] through Lemma 4.2.23.
 - Nothing in this section is in Lean. The map has no nodes for these statements yet.
 

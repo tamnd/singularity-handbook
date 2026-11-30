@@ -65,9 +65,9 @@ The identity of Example 5.6.1, part 7, is a polynomial identity of degree at mos
 
 ### What was not checked
 
-- The examples had no line by line check by a reader of the project who did not write them.
+- A reader of the project who did not write them checked the group computations of the four examples by computer, and the identities of Example 5.6.1, parts 6 and 7, by hand. Parts 4 and 5 of Example 5.6.1 had no check by a second person.
 - The scripts check groups and identities with truncated data. They do not check that the fields are henselian, that the extensions are immediate, or the claims on distances. These claims rest on the lemmas cited in the examples.
-- The claim $\sigma \notin N$ of Example 5.6.1, part 5, uses Lemmas 4.2.26 and 4.2.29 read over a union base (Proposition 5.3.3). These ports were checked by sample only.
+- The claim $\sigma \notin N$ of Example 5.6.1, part 5, uses Lemmas 4.2.26 and 4.2.29 read over a union base (Proposition 5.3.3). These ports had one line by line check against Section 4.2, and the claim itself had no check by a second person.
 - The values of $P_1, P_2, P_3$ in Example 5.6.1, part 3, were computed with truncated series. The text does not give a proof by hand of these values. The proof of $\Gamma_F = G$ does not use them.
 - No example gives a new case of M($F$). In Examples 5.6.1 and 5.6.3, $F$ is itself the field $E'$, and in Example 5.6.2 the field $F$ is rational over $k$ in other coordinates. The project has no example where Theorem 5.1.1 gives M($F$) and no other result of the handbook gives it.
 
@@ -80,8 +80,8 @@ The identity of Example 5.6.1, part 7, is a polynomial identity of degree at mos
 ### Status
 
 - The examples are results of this project. They are elementary, given the cited lemmas.
-- The examples had no line by line check by a reader of the project who did not write them.
-- The scripts are /tmp/s9py/ch5/check_example.py, /tmp/s9py/n64/example.py, /tmp/s9py/n64/groups.py and /tmp/s9py/n64a/scripts/o1prime.py. They are not part of the repository. The first three end with "ALL CHECKS PASSED", and the fourth prints the expected values.
+- A reader of the project who did not write them checked the group computations of the four examples by computer, and the identities of Example 5.6.1, parts 6 and 7, by hand. Parts 4 and 5 of Example 5.6.1 had no check by a second person.
+- The four scripts are not published with this text. The first three end with "ALL CHECKS PASSED", and the fourth prints the expected values. Each check in the list above is an identity of rational numbers or of finitely many group elements, and a reader can repeat it by hand or with a short program.
 - Nothing in this section is in Lean. The map has no nodes for these statements yet.
 
 ### Notes and references

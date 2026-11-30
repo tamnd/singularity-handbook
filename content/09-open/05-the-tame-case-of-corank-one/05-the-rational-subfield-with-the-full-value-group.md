@@ -22,7 +22,7 @@ We use the setting of Section 5.4: $(F, \nu)$ is as in Theorem 5.1.1, $x_1, \dot
 2. The set $S(W) = \operatorname{supp}\iota(W) \cap (-\infty, \delta)$ is infinite, its points form a strictly increasing sequence $a_1 < a_2 < \cdots$ with the limit $\delta$, and it does not depend on $\iota$. Let $c_i \in k^\times$ be the coefficient of $\iota(W)$ at $a_i$, and let $W_{(n)} = \sum_{i \le n}c_ix^{a_i} \in K_G$. Then $\nu(W - W_{(n)}) = a_{n + 1}$ for each $n \ge 0$.
 3. Let $W' \in F^h$ with $\nu(W' - W) > \delta$. Then $W'$ is a coordinate of $F^h$ over $B$, $\operatorname{dist}(W', B) = \delta$, and $S(W') = S(W)$.
 
-Status: a result of this project, from Lemmas 5.4.2 and 5.4.3. We do not claim that it is new. The proof is new, and it is not yet in a journal. It had no line by line check by a reader of the project who did not write it.
+Status: a result of this project, from Lemmas 5.4.2 and 5.4.3. We do not claim that it is new. The proof is new, and it is not yet in a journal. It had one line by line check by a reader of the project who did not write it, and no false step was found.
 
 This statement is not in Lean.
 
@@ -68,7 +68,7 @@ This statement is not in Lean.
 2. The value group of $k(x, V'')$ is $G$, and $F^h = h(k(x, V''))$.
 3. $k(x, V'') \subseteq F \subseteq k(x, V'')^h$, in the sense of Section 3.50.
 
-Status: a result of this project, with cited input [KV, Theorem 10.7] (through Lemma 5.4.3) and the input of Lemma 5.5.2. The proof is new, and it is not yet in a journal. The proof had one line by line check by a reader of the project who did not write it, and no false step was found. A first form of the statement was false (Remark 5.5.4).
+Status: a result of this project, with cited input [KV, Theorem 10.7] (through Lemma 5.4.3) and the input of Lemma 5.5.2. The proof is new, and it is not yet in a journal. The proof had one line by line check by a reader of the project who did not write it, and no false step was found. Lemma 10.2 of [KV] and its input, which Theorem 10.7 of [KV] uses, were not read. A first form of the statement was false (Remark 5.5.4).
 
 This statement is not in Lean.
 
@@ -85,13 +85,13 @@ Step 4 (the field). By Lemma 5.5.2, parts 1 and 2, the value group of $k(x, V'')
 
 **Remark 5.5.4 (the first form of the statement is false).** Proposition 4.6.4 takes $V'' \in F$ close to $V$. One may expect that each $V'' \in F$ with $\nu(V'' - V) > \lambda_V$ has the value group $\Gamma_{k(x, V'')} = G$. This is false in general. By Lemma 5.5.1, part 3, and Lemma 5.5.2, part 2, such an element has $\Gamma_{k(x, V'')} = G_V$. So this form holds if and only if $G_V = G$. Example 5.6.2 has $p = 5$, $m = 1$, $G = \frac13\mathbb{Z}[1/2]$, $\Gamma = \mathbb{Z}$ and $G_V = \mathbb{Z}[1/2] \ne G$. Step 2 of the proof of Theorem 5.5.3 is the correction. It adds to $V$ the monomials $x^{g'_j}$ with values below $\lambda_V$, which change the support below the distance. A change with values above $\lambda_V$ does not change $S(V)$, by Lemma 5.5.1, part 3.
 
-**Remark 5.5.5 (a finitely generated value group).** Let $G$ be finitely generated. If the values of $x_1, \dots, x_m$ form a basis of $G$, then $\Gamma = G$, so $G_V = G$, Step 2 of the proof of Theorem 5.5.3 is empty, and $V'' = V'$. This is the situation of Chapter 4, with Lemma 5.4.3 in place of Lemma 3.52.12 and Theorem 3.52.6. If the classes of the values form a basis of $G/pG$ only, then $\Gamma$ can be a proper subgroup of $G$ of an index prime to $p$, and Step 2 can be needed.
+**Remark 5.5.5 (a finitely generated value group).** Let $G$ be finitely generated. If the values of $x_1, \dots, x_m$ form a basis of $G$, then $\Gamma = G$, so $G_V = G$, Step 2 of the proof of Theorem 5.5.3 is empty, and $V'' = V'$. This is the situation of Chapter 4, with Lemma 5.4.3 in place of Lemma 3.52.12 and Theorem 3.52.6. If the classes of the values form a basis of $G/pG$ only, then $\Gamma$ can be a proper subgroup of $G$ of an index prime to $p$. Then Step 2 can be needed, and Theorem 3.47.2 is used in case (b) at a level $l \ge 1$. Section 3.47 gives no literature support for that case. Step (i) of the proof of Theorem 5.1.1 avoids it.
 
 ### The proof of Theorem 5.1.1
 
 **Proof of Theorem 5.1.1.** Let $k$, $m$ and $(F, \nu)$ be as in Theorem 5.1.1, and let $G = \Gamma_F$.
 
-(i) The monomials. By Lemma 5.1.2 there are positive $\gamma_1, \dots, \gamma_m \in G$, linearly independent over $\mathbb{Q}$, whose classes form a basis of $G/pG$, and each element of $G/\Gamma$ has a finite order prime to $p$, where $\Gamma = \bigoplus_i\mathbb{Z}\gamma_i$. Choose $x_i \in F$ with $\nu(x_i) = \gamma_i$. The field $(F, \nu)$ is in the Setting of Section 3.50, with $s = \dim_{\mathbb{F}_p}G/pG = m$. So it is in the tame case of Section 3.55, with these $x_i$.
+(i) The monomials. By Lemma 5.1.2 there are positive $\gamma_1, \dots, \gamma_m \in G$, linearly independent over $\mathbb{Q}$, whose classes form a basis of $G/pG$, and each element of $G/\Gamma$ has a finite order prime to $p$, where $\Gamma = \bigoplus_i\mathbb{Z}\gamma_i$. If $G$ is finitely generated, then $G \cong \mathbb{Z}^m$ (Lemma 3.55.6, part 4). In this case we choose $\gamma_1, \dots, \gamma_m$ as a basis of $G$, with $\gamma_i > 0$. Their classes form a basis of $G/pG$, and $\Gamma = G$. Choose $x_i \in F$ with $\nu(x_i) = \gamma_i$. The field $(F, \nu)$ is in the Setting of Section 3.50, with $s = \dim_{\mathbb{F}_p}G/pG = m$. So it is in the tame case of Section 3.55, with these $x_i$.
 
 (ii) The element $t$. By Proposition 3.55.7, part 1, there is $t \in F$ such that $(x, t)$ is a $p$-basis of $F$. Then $x_1, \dots, x_m, t$ are algebraically independent over $k$, and $F | k(x, t)$ is finite and separable.
 
@@ -101,9 +101,9 @@ Step 4 (the field). By Lemma 5.5.2, parts 1 and 2, the value group of $k(x, V'')
 
 (v) Case $\lambda < \infty$. Proposition 5.4.10 gives $n_0$ and the chain, and Proposition 5.4.12 gives the coordinate $V$ of $F^h$ over $B$. Theorem 5.5.3 gives $V'' \in F$ with $k(x, V'') \subseteq F \subseteq k(x, V'')^h$. The values $\nu(x_1), \dots, \nu(x_m)$ are linearly independent over $\mathbb{Q}$. So statement 3 of Proposition 3.50.7 holds with $t = V''$, that is, HR($F$) holds. Proposition 3.50.7 gives M($F$) and local uniformization of $\nu$ on $F$.
 
-Inside the proof of Proposition 3.50.7, the field $E' = k(x, V'')$ is in Setting RF (Definition 3.46.1) with $u_i = x_i$ and $y = V''$, and its value group is $G$ by Theorem 5.5.3, part 2. Theorem 3.47.2, part 3, gives M($E'$). It is used in case (a) if $G$ is not finitely generated, and in case (b) if $G$ is finitely generated, since then $G \cong \mathbb{Z}^m$ (Lemma 3.55.6, part 4). Lemma 3.45.8, for the finite extension $F \subseteq E'^h$ of $E'$, gives M($F$), and Lemma 3.45.6 gives local uniformization. $\square$
+Inside the proof of Proposition 3.50.7, the field $E' = k(x, V'')$ is in Setting RF (Definition 3.46.1) with $u_i = x_i$ and $y = V''$, and its value group is $G$ by Theorem 5.5.3, part 2. Theorem 3.47.2, part 3, gives M($E'$). It is used in case (a) if $G$ is not finitely generated. If $G$ is finitely generated, then $\Gamma = G$ by the choice in step (i), so the value group of $E'$ is $\Gamma_0$, and Theorem 3.47.2 is used in case (b) at the level $0$, as in Chapter 4. Lemma 3.45.8, for the finite extension $F \subseteq E'^h$ of $E'$, gives M($F$), and Lemma 3.45.6 gives local uniformization. $\square$
 
-The case $\lambda = \infty$ does not use Sections 5.2 to 5.5. In the case $\lambda < \infty$, the result M($F$) is only as good as the proof of Theorem 3.47.2 in case (a) or (b). For case (a) the project knows no literature support (Section 5.1, the quoted input, item 7).
+The case $\lambda = \infty$ does not use Sections 5.2 to 5.5. It uses Theorem 3.47.2 through Proposition 3.55.19 and Proposition 3.50.7. In both cases, the result M($F$) is only as good as the proof of Theorem 3.47.2 in case (a) or (b). For case (a) the project knows no literature support (Section 5.1, the quoted input, item 7).
 
 ### What this section does not prove
 
@@ -114,7 +114,7 @@ The case $\lambda = \infty$ does not use Sections 5.2 to 5.5. In the case $\lamb
 
 ### Status
 
-- Lemma 5.5.1 is a result of this project. It had no line by line check by a reader of the project who did not write it.
+- Lemma 5.5.1 is a result of this project. It had one line by line check by a reader of the project who did not write it, and no false step was found.
 - Lemma 5.5.2, Theorem 5.5.3 and the proof of Theorem 5.1.1 are results of this project. They had one line by line check by a reader of the project who did not write them, and no false step was found. That reading found that the first form of Theorem 5.5.3 was false (Remark 5.5.4), and the text gives the corrected form.
 - No outside expert has read the section, and it is not in a journal.
 - The section depends on Sections 5.2 to 5.4, on Proposition 3.55.19, on Proposition 3.50.7 and through it on Theorem 3.47.2, part 3, on [Kap42, Theorem 3], on [Kuh10, Theorem 1.1] and on [KV, Theorem 10.7].
