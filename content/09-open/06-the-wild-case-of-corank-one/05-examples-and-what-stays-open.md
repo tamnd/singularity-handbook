@@ -56,7 +56,7 @@ is transcendental over $k(x)$, and $E = k(x, t)$ is dense in $P$. So $\operatorn
 
 $$\Gamma_E = \Gamma_S = \mathbb{Z}[1/p] + \mathbb{Z}[1/p]\sqrt2 + \mathbb{Z}[1/p]\sqrt3,$$
 
-and the residue field is $k$. So $E$ is in the Setting with $m = 3$. Since $\Gamma_E = p\Gamma_E$, we have $s = 0 < m$, so $E$ is in the wild case. Let $F | E$ be a finite separable extension with an extension of $\nu$. Corollary 6.3.7 gives HR($F$), and Corollary 6.3.4 gives M($F$). For $E$ itself, Theorem 3.47.2 and Proposition 3.50.7 give M($E$) directly, and so does each $F$ with $F \subseteq E^h$. The project knows no other proof of M($F$) for the fields $F$ with $F \not\subseteq E^h$, and this was not checked against the literature.
+and the residue field is $k$. So $E$ is in the Setting with $m = 3$. Since $\Gamma_E = p\Gamma_E$, we have $s = 0 < m$, so $E$ is in the wild case. Let $F | E$ be a finite separable extension with an extension of $\nu$. Corollary 6.3.7 gives HR($F$), and Corollary 6.3.4 gives M($F$). For $E$ itself, Theorem 3.47.2 gives M($E$) directly. For each $F$ with $E \subseteq F \subseteq E^h$, Proposition 3.50.7 gives M($F$), because $E = k(x, t)$. The project knows no other proof of M($F$) for the fields $F$ with $F \not\subseteq E^h$, and this was not checked against the literature.
 
 This statement is not in Lean.
 

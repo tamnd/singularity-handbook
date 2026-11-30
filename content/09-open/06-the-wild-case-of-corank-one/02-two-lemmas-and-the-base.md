@@ -1,7 +1,7 @@
 ---
 title: Two lemmas on the p-degree and the base
 nodes: []
-sources: [Mat, Kap42, Kuh10, Kuh-book]
+sources: [Mat, Kap42, Kuh-book]
 status: drafted
 drafted_by: writer
 reviewed_by: []
@@ -16,7 +16,7 @@ This section proves the algebra that Section 6.3 uses. Lemma 6.2.3 is the main t
 
 Status: standard [Mat, Section 26]. We give the proof.
 
-This statement is not in Lean.
+Lean: `Singularity.perfectRing_of_finiteDimensional` and `Singularity.perfectField_of_finiteDimensional` in `Singularity/Algebra/PerfectOfFinite.lean`. These are the last sentence in one direction: if $L | C$ is finite and $L$ is perfect, then $C$ is perfect. The equality of the $p$-degrees is not in Lean.
 
 *Proof.* The Frobenius map $a \mapsto a^p$ is an isomorphism of $L$ onto $L^p$, and it maps $C$ onto $C^p$. So $[L^p : C^p] = [L : C]$. The two towers $C^p \subseteq C \subseteq L$ and $C^p \subseteq L^p \subseteq L$ give $[L : C^p] = [L : C][C : C^p] = [L : L^p][L^p : C^p]$. If $[C : C^p]$ is infinite, then $[L : C^p]$ is infinite, and so is $[L : L^p]$, because $[L^p : C^p]$ is finite. Otherwise divide by $[L : C] = [L^p : C^p]$. A field is perfect if and only if its $p$-degree is $1$. $\square$
 
@@ -37,7 +37,7 @@ This statement is not in Lean.
 
 Status: elementary. We give the proof, and we do not claim it as a result of the project.
 
-This statement is not in Lean.
+Lean: `Singularity.mem_range_algebraMap_of_pow_expChar_eq` and `Singularity.mem_range_algebraMap_of_pow_pow_expChar_eq` in `Singularity/Algebra/PerfectOfFinite.lean`. These are part 3 for a perfect field $L$, where $B$ is empty. The other parts, and part 3 for a field $L$ that is not perfect, are not in Lean.
 
 *Proof.* (1) The monomials in $B$ are linearly independent over $L^p$, and $C^p \subseteq L^p$, so they are linearly independent over $C^p$. By Lemma 6.2.1, $[C : C^p] = [L : L^p] = p^{|B|}$. So the $p^{|B|}$ monomials are a basis of $C$ over $C^p$.
 
@@ -104,7 +104,7 @@ From now on, when the field $L$ is clear, $P_{x,S}$ is the closure in $L$ of $k(
 
 $$\tilde\theta = \sum_{i \ge 1}x_1^{-1/p^i}.$$
 
-The support $\{-\gamma_1/p^i\}$ increases to $0$, so it is well ordered, and $\tilde\theta \in H_S$. It has infinitely many terms below $0$, so $\tilde\theta \notin \Sigma_S$. As in Example 5.2.7, $\tilde\theta^p = \sum_{i \ge 1}x_1^{-1/p^{i-1}} = x_1^{-1} + \tilde\theta$, so $\wp(\tilde\theta) = x_1^{-1}$. The roots of $X^p - X - x_1^{-1}$ in $H_S$ are the $p$ elements $\tilde\theta + c$ with $c \in \mathbb{F}_p$, and none of them lies in $\Sigma_S$. An Artin-Schreier polynomial with no root in a field is irreducible over it. So $\Sigma_S(\tilde\theta) \subseteq H_S$ has the degree $p$ over $\Sigma_S$. It lies between two fields with the value group $\Gamma_S$ and the residue field $k$, so it is an immediate extension of degree $p$. So $\Sigma_S$ is not defectless. In particular it is not a tame field in the sense of [Kuh10], and the results on tame fields do not apply to the base.
+The support $\{-\gamma_1/p^i\}$ increases to $0$, so it is well ordered, and $\tilde\theta \in H_S$. It has infinitely many terms below $0$, so $\tilde\theta \notin \Sigma_S$. As in Example 5.2.7, $\tilde\theta^p = \sum_{i \ge 1}x_1^{-1/p^{i-1}} = x_1^{-1} + \tilde\theta$, so $\wp(\tilde\theta) = x_1^{-1}$. The roots of $X^p - X - x_1^{-1}$ in $H_S$ are the $p$ elements $\tilde\theta + c$ with $c \in \mathbb{F}_p$, and none of them lies in $\Sigma_S$. An Artin-Schreier polynomial with no root in a field is irreducible over it. So $\Sigma_S(\tilde\theta) \subseteq H_S$ has the degree $p$ over $\Sigma_S$. It lies between two fields with the value group $\Gamma_S$ and the residue field $k$, so it is an immediate extension of degree $p$. So $\Sigma_S$ is not defectless. In particular it is not a tame field (Definition 2.6.1), and the results on tame fields do not apply to the base.
 
 This statement is not in Lean.
 
@@ -120,7 +120,7 @@ The example uses the Frobenius formula $(\sum c_\gamma x^\gamma)^p = \sum c_\gam
 
 - Lemmas 6.2.1, 6.2.2 and 6.2.5 are standard. Lemmas 6.2.3 and 6.2.6 are elementary. Example 6.2.4 is elementary.
 - Lemmas 6.2.1, 6.2.3 (parts 1 to 3) and 6.2.6 had one line by line check inside the project by a reader of the project who did not write them, and no false step was found. The proof of part 4 of Lemma 6.2.3 is the proof of that reader. Example 6.2.7 had no check by a second person.
-- Nothing in this section is in Lean. The map has no nodes for these statements yet.
+- Only the perfect field case of Lemma 6.2.1 and of part 3 of Lemma 6.2.3 is in Lean (the declarations named there). The other statements are not in Lean, and the map has no nodes for them yet.
 
 ### Notes and references
 
@@ -128,5 +128,4 @@ Lemma 6.2.3 is a form of the theory of $p$-bases [Mat, Section 26]. The project 
 
 - [Mat] H. Matsumura, Commutative Ring Theory. Used: Section 26 ($p$-bases), for Lemmas 6.2.1 and 6.2.2.
 - [Kap42] I. Kaplansky, Maximal fields with valuations, Duke Math. J. 9 (1942), 303-321. Used: the fields of generalized power series, in Example 6.2.7, for the fact that the Hahn field is a field.
-- [Kuh10] F.-V. Kuhlmann, Elimination of ramification I: the generalized stability theorem, Trans. Amer. Math. Soc. 362 (2010), 5697-5727. Used: the notion of a tame field, in Example 6.2.7, for comparison only.
 - [Kuh-book] F.-V. Kuhlmann, Valuation Theory, book in preparation. Used: completions and the defect.
