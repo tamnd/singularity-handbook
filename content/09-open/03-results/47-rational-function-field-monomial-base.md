@@ -39,11 +39,11 @@ The exponents of a monomial can be negative. A monomial $vx^a$ of $(A, D)$ is in
 3. The property M($E$) holds.
 4. The valuation $\nu$ has local uniformization (Volume 3, Definition 4.1.1).
 
-Status: a result of this project, with cited input ([Kuh10, Theorem 1.1], [Nar21], [NN, Section 7]). The proof is new, and it is not yet in a journal.
+Status: a result of this project, with cited input ([Kuh10, Theorem 1.1], [Nar21], [NN, Section 7], [Ful93, Section 2.6], [Har, Chapter I, Theorem 1.8A]). The proof is new, and it is not yet in a journal.
 
 This statement is not in Lean.
 
-By (R4) the exponents of the elements of $Z$ are totally ordered in the product order, and $b(f) \ge 0$ if $\nu(f) \ge 0$. The cited input enters through Theorem 3.46.15 and Proposition 3.46.16. Part 2 in case (a) uses Theorem 3.46.15 only to identify case (a) with a group $\Gamma$ that is not finitely generated. If the chain is given, the construction of case (a) needs no cited input. The proof of Theorem 3.47.2 is in the subsection "The proof of Theorem RF" below.
+By (R4) the exponents of the elements of $Z$ are totally ordered in the product order, and $b(f) \ge 0$ if $\nu(f) \ge 0$. The cited input enters through Theorem 3.46.15 and Proposition 3.46.16. Part 2 in case (a) uses Theorem 3.46.15 only to identify case (a) with a group $\Gamma$ that is not finitely generated. If the chain is given, the construction of case (a) uses only the subdivision of a cone [Ful93, Section 2.6] and the dimension formula [Har, Chapter I, Theorem 1.8A]. The proof of Theorem 3.47.2 is in the subsection "The proof of Theorem RF" below.
 
 ### The lattice and the cone
 
