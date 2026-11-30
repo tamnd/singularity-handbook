@@ -4,8 +4,11 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.8.7] - 2026-12-01
+
 ### Added
 
+- Volume 0, Section 5.1 describes edition 0.8.7.
 - Volume 9, Section 6.12: formal coordinates of a rational complete field. A step by a $p$-th root keeps $\dim_{\mathbb{F}_p}\Gamma/p\Gamma$, so the open case of (UP) is the class with $\dim_{\mathbb{F}_p}\Gamma/p\Gamma < m$ (Proposition 6.12.1 and Corollary 6.12.2). A power series ring embeds in each rational complete field of the analytic regime (Lemma 6.12.3), and its coordinates give new elements with a rational step (Propositions 6.12.7, 6.12.9 and 6.12.10). The section reduces (UP) to polynomials (Proposition 6.12.11), gives an intermediate field form (Proposition 6.12.16), and states the reduced form as the open Problem 6.12.17.
 - Volume 9, Section 3.63: a bound on the rises under a cap on the slope. If the third index $m$ of a curve has $\mu_m \notin \mathbb Z$ and $\delta(\mathbb 1_S) = \delta - \mu_m$, then no lift has order $\delta$ and the $\delta$-face does not move (Lemma 3.63.1). So every curve rise has $\mu_m = 0$ (Corollary 3.63.4), a rise with $\delta(\xi') \le \delta(\xi)$ is the last one (Corollary 3.63.5), and every rise except the last one has $\delta(\xi') > \delta(\xi) \ge 2$; a branch at rational points with $\delta \le 2$ at the target of each rise has at most one rise, for any tie-break (Theorem 3.63.6). This closes the open case of Proposition 3.56.2 (3). Example 3.63.7 shows that $\mu_m \notin \mathbb Z$ is needed, and Propositions 3.63.8 and 3.63.9 give the computed checks [C]. The section applies the ten fixes of the referee check 119a. A bound without a cap stays open.
 
