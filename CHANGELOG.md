@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Section 6.10: examples of the p-degree of the completion. A field with $s = 0$ and $d = 2$ (Theorem 6.10.15) and for each $m$ a field with $s = m - 1$ and $d = m + 1$ (Corollary 6.10.17) answer Question 6.6.14 with no; an Artin-Schreier tower gives $s = 0$, $d = 1$ and $F \subseteq C_x$ (Theorem 6.10.20), so the first part of Question 6.6.13 has the answer no; for $m = 1$ each pair $(s, d)$ with $s \le d$ occurs. All these fields are rational, so they give no new case of HR($F$); the open problem is not solved.
+
 ### Changed
 
 - Volume 9, Section 3.52: Problem 3.52.19 is decided. Theorem 3.52.23 proves that the test case with $m = 1$ is analytically bounded, with $\Lambda_0 = 1$ and $\Lambda_1 \le 1 + 1/\ell_1$, and with equality when $p$ does not divide $\ell_1 - 1$. Lemmas 3.52.20 to 3.52.22 give the proof, Remark 3.52.24 says that this gives no new case of local uniformization, and Example 3.52.25 gives a series of the same kind that is not analytically bounded. The new statements are not in Lean.

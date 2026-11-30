@@ -286,7 +286,7 @@ This statement is not in Lean.
 
 - Question 6.6.13, second part: yes. If $F \subseteq C_x$ for some $x \in F^m$, then $d \le m$ (Corollary 6.8.10). The corollary does not need that the values of $x$ are linearly independent over $\mathbb{Q}$.
 - Question 6.6.15: yes. The condition $F \subseteq C_x$ gives $d \le m$ by Corollary 6.8.10, and then Theorem 6.8.3 gives $x' \in F^m$ with values that are linearly independent over $\mathbb{Q}$, $p$-independent in $F$, with $F \subseteq C_{x'}$.
-- Question 6.6.13, first part: by Theorem 6.8.3 the answer is no as soon as there is a field in the Setting with $s < d \le m$. For such a field Theorem 6.8.3 gives $x$ with $F \subseteq C_x$, and $d \ne s$. This handbook has no checked example of such a field, so this part stays open here.
+- Question 6.6.13, first part: by Theorem 6.8.3 the answer is no as soon as there is a field in the Setting with $s < d \le m$. For such a field Theorem 6.8.3 gives $x$ with $F \subseteq C_x$, and $d \ne s$. This section gives no such field. Theorem 6.10.20 gives one with $m = 1$, $s = 0$, $d = 1$ and $F \subseteq C_x$, so the answer is no.
 - Question 6.6.14: this section does not treat it.
 
 Theorem 6.8.3 also gives M($F$) for the fields of Question 6.5.5 with $d \le m$. So that question stays open only for the fields with $d = m + 1$.
@@ -306,7 +306,7 @@ Theorem 6.8.3 also gives M($F$) for the fields of Question 6.5.5 with $d \le m$.
 - These parts are new in this text and had no check by a second person: the line on the valuation of $K$ in the proof of Theorem 6.8.9, the first paragraph of the proof of Theorem 6.8.12, part 3 of Corollary 6.8.13, the proof of item 5 of Corollary 6.8.14 as written here, the first claim of Remark 6.8.15, and the three facts after Problem 6.8.16.
 - The quoted facts are the equivalence of norms on a vector space of finite dimension over a complete field of rank one, the fact that a relatively algebraically closed subfield of a henselian field is henselian, the restriction isomorphism of Galois groups, the trace of a finite separable extension, and the criterion of MacLane. Remark 6.8.17 is quoted and not checked.
 - M($F$) in Theorem 6.8.3 and in Corollary 6.8.13 depends on Proposition 3.50.7, on Theorem 3.47.2 in case (a), and on Lemma 3.45.8.
-- Problem 6.8.16, the first part of Question 6.6.13 and Question 6.6.14 are open.
+- Problem 6.8.16 is open. Section 6.10 answers the first part of Question 6.6.13 and Question 6.6.14.
 - Nothing in this section is in Lean. The map has no nodes for these statements yet.
 
 ### Notes and references
