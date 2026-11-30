@@ -4,8 +4,11 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.8.7] - 2026-12-01
+
 ### Added
 
+- Volume 0, Section 5.1 describes edition 0.8.7.
 - Volume 9, Section 6.12: formal coordinates of a rational complete field. A step by a $p$-th root keeps $\dim_{\mathbb{F}_p}\Gamma/p\Gamma$, so the open case of (UP) is the class with $\dim_{\mathbb{F}_p}\Gamma/p\Gamma < m$ (Proposition 6.12.1 and Corollary 6.12.2). A power series ring embeds in each rational complete field of the analytic regime (Lemma 6.12.3), and its coordinates give new elements with a rational step (Propositions 6.12.7, 6.12.9 and 6.12.10). The section reduces (UP) to polynomials (Proposition 6.12.11), gives an intermediate field form (Proposition 6.12.16), and states the reduced form as the open Problem 6.12.17.
 
 ### Changed
