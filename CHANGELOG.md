@@ -6,6 +6,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ### Changed
 
+- Volume 1, Section 6.4: the text now proves the converse of the theorem of Kunz in dimension at most 1, and the Lean line of Theorem 6.4.7 gives the Lean proof.
 - Volume 1, Theorem 5.2.5: the text now gives the proof that a Cohen-Macaulay ring is universally catenary in three steps, and the Lean line gives the Lean proof of the theorem in full.
 - Volume 1, Theorem 5.2.3: the text now proves that a Dedekind domain whose field of fractions has characteristic $0$ is J-2, and the Lean lines of Theorem 5.2.3, Corollary 5.2.9 and Theorem 5.3.3 give the Lean proof.
 - Volume 1, Theorem 4.4.9: the Lean line now gives the existence of a Cohen ring for each field of characteristic $p$, in `Singularity.Algebra.exists_isCohenRing_of_charP`.
