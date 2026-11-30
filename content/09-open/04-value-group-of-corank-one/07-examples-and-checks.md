@@ -52,13 +52,15 @@ The computation by hand stops at Theorem 3.47.2, as in Example 4.7.1. The fields
 
 This statement is not in Lean.
 
-In both examples $V$ lies in $F$. We know no computed example with $V \in F^h \setminus F$, where the density step of paragraph (5) of the proof of Proposition 4.6.4 is needed.
+In both examples $V$ lies in $F$. We know no computed example with $V \in F^h \setminus F$, where the density step of paragraph (5) of the proof of Proposition 4.6.4 is needed. This is the case in which the last paragraph of Remark 4.6.5 is needed, because the perturbed element $t'$ can then have a finite or an infinite distance to $k(x')$.
+
+None of Examples 4.7.1 to 4.7.3 tests Case 2 ($\mu' = 0$) of Theorem 4.4.4. In each of them the defect step is an Artin-Schreier step whose representative with the dominant index 1 is found directly, by one explicit element $c$, and Proposition 4.5.12 reads off the new coordinate from it. Section 4.4 has no certified example of Case 2 either.
 
 ### A test of the tame descent
 
 **Example 4.7.3 (the component can differ from the linear one).** Keep the data of Example 4.7.2. So $G = \mu_3^2$, and $W = y_1\varphi$ is a coordinate of $M = F^h(y)$ over $K'$ with $\mathrm{dist}(W, K') = -2/3$ and $\nu(W) = 2\sqrt 2 - 11/3$. Proposition 4.6.2 starts from the coordinate $T$ that Proposition 4.5.14 gives. We replace $W$ by two other coordinates $T$ of $M$, and we check the output of Proposition 4.6.2.
 
-Test 1. Let $T = W + y_2^2W^2 = y_1\varphi + y_1^2y_2^2\varphi^2$ and $P = X + y_2^2X^2$. Then $\beta_1(P) - 2/3 = -2/3$ and $\beta_2(P) - 4/3 = 2\sqrt 2/3 - 4/3 > -2/3$. Lemma 4.5.10 says that $T$ is a coordinate with $\lambda' = -2/3$. The components of $T$ are $T_{(1,0)} = y_1\varphi$ and $T_{(2,2)} = (y_1y_2\varphi)^2$. The second one is not a coordinate: it is a square, so $M$ is purely inseparable over $K'(T_{(2,2)})^h$ and not equal to it. So Proposition 4.6.2 must choose $a = (1, 0)$, and then $V = \varphi$ with $\mathrm{dist}(V, K) = -1$. This is consistent.
+Test 1. Let $T = W + y_2^2W^2 = y_1\varphi + y_1^2y_2^2\varphi^2$ and $P = X + y_2^2X^2$. Then $\beta_1(P) - 2/3 = -2/3$ and $\beta_2(P) - 4/3 = 2\sqrt 2/3 - 4/3 > -2/3$. Lemma 4.5.10 says that $T$ is a coordinate with $\lambda' = -2/3$. The components of $T$ are $T_{(1,0)} = y_1\varphi$ and $T_{(2,2)} = (y_1y_2\varphi)^2$. The second one is not a coordinate: it is a square, so $M$ is purely inseparable over $K'(T_{(2,2)})^h$ and not equal to it. Indeed, $y_2W \in M$ and $(y_2W)^2 = T_{(2,2)}$. The element $y_2W$ does not lie in $K'(T_{(2,2)})^h$, because it is purely inseparable of degree 2 over $K'(T_{(2,2)})$ and a henselization is a separable extension. So Proposition 4.6.2 must choose $a = (1, 0)$, and then $V = \varphi$ with $\mathrm{dist}(V, K) = -1$. This is consistent.
 
 Test 2. Let $T = W + cW^3$ with $c = y_1^2y_2^2$, so $T = y_1\varphi + y_1^5y_2^2\varphi^3$. Here $W^3 = x_1\varphi^3$ is fixed by $G$, so $cW^3$ has the class $(2, 2)$. We have $\nu(c) = (2 + 2\sqrt 2)/3$ and $\nu(cW^2) = (14\sqrt 2 - 20)/3 < 0$, because $392 < 400$. Let $P = X + cX^3$. In characteristic 2, $P^{[1]} = 1 + cX^2$, $P^{[2]} = cX$ and $P^{[3]} = c$. So $\beta_1(P) - 2/3 = (14\sqrt 2 - 22)/3 \approx -0.734$, $\beta_2(P) - 4/3 \approx -0.562$ and $\beta_3(P) - 2 \approx -0.391$. Lemma 4.5.10 says that $T$ is a coordinate with $\lambda' = (14\sqrt 2 - 22)/3$. The components of $T$ are $T_{(1,0)} = W$ and $T_{(2,2)} = cW^3$. The component $T_{(1,0)}$ is a coordinate, but its distance is $-2/3 \ne \lambda'$. So Proposition 4.6.2 cannot choose $a = (1, 0)$, and it must choose $a = (2, 2)$. Then $V = y^{-(2,2)}T_{(2,2)} = x_1\varphi^3$.
 
@@ -108,6 +110,7 @@ This statement is not in Lean.
 
 - No example computes a state or a good ring. In Examples 4.7.1 and 4.7.2 the computation stops at Theorem 3.47.2, part 3.
 - No computed example has $V \in F^h \setminus F$. So the density step of paragraph (5) of the proof of Proposition 4.6.4 has no worked example.
+- No example of this section tests Case 2 of Theorem 4.4.4.
 - No example has $m \ge 3$, or $p$ odd, or a chain with more than two steps.
 - In both examples the plateau of Theorem 3.47.2 is bounded, so no example tests the case that [KK09] covers.
 - The claims $F^h \ne N$ and $[F^h : N] = 4$ in the examples are proved by hand, and no computer check covers them. The computer check covers the identities in characteristic 2 and the values only.
@@ -127,8 +130,8 @@ This statement is not in Lean.
 
 - Examples 4.7.1 to 4.7.3 are computations of this project. The numbers and the identities in characteristic 2 were recomputed with exact arithmetic.
 - Remark 4.7.4 is a comparison by this project with the arXiv text of the preprint. Remark 4.7.5 is a search of the input of the proof.
-- Reading status: each step of the proof was read line by line by two readers of the project who did not write it; they found no false step; they found missing lines, and these lines are in this text; this text as one whole has not yet had a new reading; an outside expert has not read the proof; it is not in a journal. Until an outside reading, the reader must treat Theorem 4.1.1 as a claim with a written proof and not as an accepted theorem.
-- The last step of the case of a finite distance uses Theorem 3.47.2, part 3, for $E' = k(x', t')$ in case (b) at level 0, with a bounded plateau when $V \in F$, as in Examples 4.7.1 and 4.7.2. This case is not covered by [KK09, Theorem MTdens]. Theorem 3.58.7 gives a second proof of the property M in this case (Remark 3.58.10), and [KK09, Lemma 3.9] treats the step in another language. So the chapter depends on Theorem 3.47.2, and through it on Sections 3.45 and 3.46. These sections had one line by line check inside the project, with no gap found, and no outside reading.
+- Reading status: each step of the proof was read line by line by two readers of the project who did not write it; they found no false step; they found missing lines, and these lines are in this text; the text as one whole then had a new line by line check by two readers of the project, each on one half of the chapter; they found no false step; they found hypotheses that did not agree with their use, missing lines and one statement with too little credit to Kuhlmann and Vlahu, and these repairs are in this text; an outside expert has not read the proof; it is not in a journal. Until an outside reading, the reader must treat Theorem 4.1.1 as a claim with a written proof and not as an accepted theorem.
+- The last step of the case of a finite distance uses Theorem 3.47.2, part 3, for $E' = k(x', t')$ in case (b) at level 0, with a bounded plateau when $V \in F$, as in Examples 4.7.1 and 4.7.2. This case is not covered by [KK09, Theorem 1.5]. Theorem 3.58.7 gives a second proof of the property M in this case (Remark 3.58.10), and [KK09, Lemma 3.9] treats the step in another language. So the chapter depends on Theorem 3.47.2, and through it on Sections 3.45 and 3.46. These sections had one line by line check inside the project, with no gap found, and no outside reading.
 - Nothing in this section is in Lean. The map has no nodes for these statements yet.
 
 ### Notes and references
@@ -139,7 +142,7 @@ The examples use the solutions of $p_r^2 - 2q_r^2 = 1$ to get Hahn series with a
 - [CP09] V. Cossart and O. Piltant, Resolution of singularities of threefolds in positive characteristic II, J. Algebra 321 (2009), 1836-1976. As [CP08].
 - [KK09] H. Knaf and F.-V. Kuhlmann, Every place admits local uniformization in a finite extension of the function field, Adv. Math. 221 (2009), arXiv math/0702856. Theorem 1.5 is the known case of an infinite distance. Lemma 3.9 is used in Theorem 3.58.7.
 - [Ful93] W. Fulton, Introduction to Toric Varieties, and [Har] R. Hartshorne, Algebraic Geometry. Used only inside the proof of Theorem 3.47.2.
-- [KK05] H. Knaf and F.-V. Kuhlmann, Abhyankar places admit local uniformization in any characteristic, Ann. Sci. École Norm. Sup. (4) 38 (2005), 833-846. Theorem MT is the Abhyankar case. Not used in the proof.
+- [KK05] H. Knaf and F.-V. Kuhlmann, Abhyankar places admit local uniformization in any characteristic, Ann. Sci. École Norm. Sup. (4) 38 (2005), 833-846. Theorem 1.1 is the Abhyankar case. Not used in the proof.
 - [Kap42] I. Kaplansky, Maximal fields with valuations, Duke Math. J. 9 (1942), 303-321. Used through Volume 5, Corollary 4.5.6.
 - [Kuh10] F.-V. Kuhlmann, Elimination of ramification I: the generalized stability theorem, Trans. Amer. Math. Soc. 362 (2010), 5697-5727. Used through Volume 5, Corollary 4.5.6, and through Theorem 3.47.2.
 - A. Dutta and R. Ghosh, Relative approximation degrees and the henselian rationality problem over perfect fields, arXiv 2609.03451. Compared in Remark 4.7.4. Not used in the proof.

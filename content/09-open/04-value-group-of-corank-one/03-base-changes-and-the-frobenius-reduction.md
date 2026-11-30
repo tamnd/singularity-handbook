@@ -8,26 +8,29 @@ reviewed_by: []
 ---
 ## Base changes and the Frobenius reduction
 
-This section gives the two tools of Section 4.4 that change the base field. The first tool is the tame base change from $K$ to $K' = K(x^\lambda)$. It makes the distance $\lambda$ of the coordinate $t$ an element of the value group, and it keeps the defect step. The second tool is the radical base change from $K$ to $K_E = K(x^{1/p^E})$, and the Frobenius reduction over it. The Frobenius reduction removes, by a change of representative over $N_E = N(x^{1/p^E})$, each term of the representative whose degree is divisible by $p$. The grading of $N_E$ by the group $\Gamma_E/\Gamma$ then brings the result back to $N$. The setting and the notation are those of Section 4.2.
+This section gives the two tools of Section 4.4 that change the base field. The first tool is the tame base change from $K$ to $K' = K(x^\lambda)$. When $\lambda \in \mathbb{Q}\Gamma$, it makes the distance $\lambda$ of the coordinate $t$ an element of the value group, and it keeps the defect step. The second tool is the radical base change from $K$ to $K_E = K(x^{1/p^E})$, and the Frobenius reduction over it. The Frobenius reduction removes, by a change of representative over $N_E = N(x^{1/p^E})$, each term of the representative whose degree is divisible by $p$. The grading of $N_E$ by the group $\Gamma_E/\Gamma$ then brings the result back to $N$. The setting and the notation are those of Section 4.2.
 
 ### The base changes
 
 **Lemma 4.3.1 (a base change keeps the distance).** Let $u \in H$.
 
-1. Let $\lambda \in \mathbb{Q}\Gamma$, let $d \ge 1$ be the order of $\lambda$ modulo $\Gamma$, let $\Gamma' = \Gamma + \mathbb{Z}\lambda$, and let $K' = k(x^{\Gamma'})$. Then $\operatorname{dist}(u, K') = \operatorname{dist}(u, K)$, and one supremum is attained exactly when the other supremum is attained.
+1. Let $\varpi \in \mathbb{Q}\Gamma$, let $d \ge 1$ be the order of $\varpi$ modulo $\Gamma$, let $\Gamma' = \Gamma + \mathbb{Z}\varpi$, and let $K' = k(x^{\Gamma'})$. Then $\operatorname{dist}(u, K') = \operatorname{dist}(u, K)$, and one supremum is attained exactly when the other supremum is attained.
 2. The same holds for $K_E = k(y)$ with $y_i = x_i^{1/p^E}$ and $E \ge 1$.
 
-*Proof.* (1) The field $K'$ is $K(x^\lambda)$. We have $x^{d\lambda} \in K$, and the monomials $x^{i\lambda}$ with $0 \le i < d$ have values in distinct cosets of $\Gamma$. So $K' = \bigoplus_{i < d}x^{i\lambda}K$. Let $b = \sum_ix^{i\lambda}b_i$ with $b_i \in K$. The support of $x^{i\lambda}b_i$ lies in the coset $i\lambda + \Gamma$, and $\operatorname{supp}(u) \subseteq \Gamma$. Elements of the Hahn field $H'$ whose supports lie in distinct cosets have a sum whose value is the least of their values. So
-$$\nu(u - b) = \min\big(\nu(u - b_0), \min_{i \ge 1}\nu(x^{i\lambda}b_i)\big) \le \nu(u - b_0),$$
+*Proof.* (1) The field $K'$ is $K(x^\varpi)$. We have $x^{d\varpi} \in K$, and the monomials $x^{i\varpi}$ with $0 \le i < d$ have values in distinct cosets of $\Gamma$. So $K' = \bigoplus_{i < d}x^{i\varpi}K$. Let $b = \sum_ix^{i\varpi}b_i$ with $b_i \in K$. The support of $x^{i\varpi}b_i$ lies in the coset $i\varpi + \Gamma$, and $\operatorname{supp}(u) \subseteq \Gamma$. Elements of the Hahn field $H'$ whose supports lie in distinct cosets have a sum whose value is the least of their values. So
+$$\nu(u - b) = \min\big(\nu(u - b_0), \min_{i \ge 1}\nu(x^{i\varpi}b_i)\big) \le \nu(u - b_0),$$
 with $b_0 \in K$. So each value $\nu(u - b)$ with $b \in K'$ is at most a value $\nu(u - b_0)$ with $b_0 \in K$. Since $K \subseteq K'$, this gives both claims. (2) The proof is the same, with $K_E = \bigoplus_{a \in \{0, \dots, p^E - 1\}^m}y^aK$ and the cosets $\sum_ia_i\nu(x_i)/p^E + \Gamma$. $\square$
 
 Status: elementary. We give the proof, and we do not claim that it is new.
 
 This statement is not in Lean.
 
-**Corollary 4.3.2 (the three bases).** Let $t$ be the coordinate of Section 4.2, let $\lambda \in \mathbb{Q}\Gamma$, and let $K'$ and $K_E$ be as in Lemma 4.3.1. Then $K'$ and $K_E$ are monomial bases. The pairs $(K, t)$, $(K', t)$ and $(K_E, t)$ are admissible, with the same distance $\lambda = \operatorname{dist}(t, K)$ and the same sequence $(a_r)$. For $h \in K^h[T]$, the numbers $\beta_j(h)$ and $\lambda_{h(t)}$ and the set $M(h)$ are the same over the three bases.
+**Corollary 4.3.2 (the three bases).** Let $t$ be the coordinate of Section 4.2, with $\lambda = \operatorname{dist}(t, K)$ and the sequence $(a_r)$. The pair $(K, t)$ is admissible.
 
-*Proof.* The group $\Gamma'$ is free of rank $m$, because it contains $\Gamma$ with a finite index. Let $\gamma_1, \dots, \gamma_m$ be a basis of $\Gamma'$ with $\gamma_1 > 0$, which we get by a change of sign if needed. For a large integer $n$, replace $\gamma_i$ by $\gamma_i + n\gamma_1$ for $i \ge 2$. This gives a basis of positive elements, and $K' = k(x^{\gamma_1}, \dots, x^{\gamma_m})$. So $K'$ is a monomial base. The field $K_E = k(y_1, \dots, y_m)$ is a monomial base with the basis $\nu(y_i) = \nu(x_i)/p^E$ of $\Gamma_E$. Lemma 4.3.1 with $u = t$ gives the same distance, not attained, over the three bases. The sequence $(a_r)$ lies in $K$, so it lies in $K'$ and in $K_E$. The field $K^h$ lies in $K'^h$ and in $K_E^h$ by Theorem 4.2.11 (1). The number $\beta_j(h) = \nu(h^{[j]}(t))$ does not depend on the base. The element $h(t)$ lies in $N \subseteq H$, so Lemma 4.3.1 with $u = h(t)$ shows that $\lambda_{h(t)}$ does not depend on the base. The set $M(h)$ depends only on the numbers $\beta_j(h)$ and $\lambda$. $\square$
+1. Let $K_E$ be as in Lemma 4.3.1 (2). Then $K_E$ is a monomial base. The pair $(K_E, t)$ is admissible, with $\operatorname{dist}(t, K_E) = \lambda$ and the same sequence $(a_r)$. For $h \in K^h[T]$, the numbers $\beta_j(h)$ and $\lambda_{h(t)}$ and the set $M(h)$ are the same over $K$ and over $K_E$. This part has no hypothesis on $\lambda$.
+2. Assume that $\lambda \in \mathbb{Q}\Gamma$, and let $K' = k(x^{\Gamma'})$ with $\Gamma' = \Gamma + \mathbb{Z}\lambda$, that is, the field of Lemma 4.3.1 (1) for $\varpi = \lambda$. Then part 1 holds with $K'$ in the place of $K_E$.
+
+*Proof.* The pair $(K, t)$ is admissible by Lemma 4.2.15 (2) and the choice of $t$ in Section 4.2. (1) The field $K_E = k(y_1, \dots, y_m)$ is a monomial base with the basis $\nu(y_i) = \nu(x_i)/p^E$ of $\Gamma_E$. Lemma 4.3.1 (2) with $u = t$ gives $\operatorname{dist}(t, K_E) = \lambda$, not attained. The sequence $(a_r)$ lies in $K$, so it lies in $K_E$. The field $K^h$ lies in $K_E^h$ by Theorem 4.2.11 (1). The number $\beta_j(h) = \nu(h^{[j]}(t))$ does not depend on the base. The element $h(t)$ lies in $N \subseteq H$, so Lemma 4.3.1 (2) with $u = h(t)$ shows that $\lambda_{h(t)}$ is the same over $K$ and over $K_E$. The set $M(h)$ depends only on the numbers $\beta_j(h)$ and $\lambda$. No step of this proof uses a hypothesis on $\lambda$. (2) Since $\lambda \in \mathbb{Q}\Gamma$, the group $\Gamma'$ contains $\Gamma$ with a finite index, so it is free of rank $m$, and $\Gamma' \subseteq \mathbb{Q}\Gamma$. Let $\gamma_1, \dots, \gamma_m$ be a basis of $\Gamma'$ with $\gamma_1 > 0$, which we get by a change of sign if needed. For a large integer $n$, replace $\gamma_i$ by $\gamma_i + n\gamma_1$ for $i \ge 2$. This gives a basis of positive elements, and $K' = k(x^{\gamma_1}, \dots, x^{\gamma_m})$. So $K'$ is a monomial base. The rest is the proof of part 1, with Lemma 4.3.1 (1) for $\varpi = \lambda$ in the place of Lemma 4.3.1 (2). $\square$
 
 Status: elementary. We give the proof, and we do not claim that it is new.
 
@@ -41,9 +44,11 @@ Status: elementary. We give the proof, and we do not claim that it is new.
 
 This statement is not in Lean.
 
-**Lemma 4.3.4 (the tame base change).** Let $\wp(\theta) = g$ be a defect step over $N$. Let $\lambda \in \mathbb{Q}\Gamma$, let $d$ be the order of $\lambda$ modulo $\Gamma$ with $\gcd(d, p) = 1$, and let $\Gamma'$ and $K'$ be as in Lemma 4.3.1. Put $N' = N(x^\lambda)$ and $F'^h = F^h(x^\lambda)$. Then $N' = K'(t)^h$, and $F'^h = N'(\theta)$ is a defect step over $N'$ with the value group $\Gamma'$.
+**Lemma 4.3.4 (the tame base change).** Let $\wp(\theta) = g$ be a defect step over $N$. Let $\varpi \in \mathbb{Q}\Gamma$, let $d$ be the order of $\varpi$ modulo $\Gamma$ with $\gcd(d, p) = 1$, and let $\Gamma'$ and $K'$ be as in Lemma 4.3.1 (1). Put $N' = N(x^\varpi)$ and $F'^h = F^h(x^\varpi)$. Then $N' = K'(t)^h$, and $F'^h = N'(\theta)$ is a defect step over $N'$ with the value group $\Gamma'$.
 
-*Proof.* The field $N'$ is henselian by Theorem 4.2.11 (4), and it contains $K'(t)$. So it contains $K'(t)^h$. The field $K'(t)^h$ is henselian and contains $K(t)$, so it contains $N$, and it contains $x^\lambda$. So $N' = K'(t)^h$. By Lemma 4.2.12, $[F^h(x^\lambda) : F^h] \le d$. The value group of $F^h(x^\lambda)$ contains $\Gamma'$, and $F^h$ has the value group $\Gamma$, so Theorem 4.2.10 gives $[F^h(x^\lambda) : F^h] \ge d$. The same argument gives $[N' : N] = d$. So $[F'^h : N] = pd$ and $[F'^h : N'] = pd/d = p$. The value groups of $N'$ and $F'^h$ contain $\Gamma'$, and by Theorem 4.2.10 their index over $\Gamma$ is at most $d$. So both value groups are $\Gamma'$. Theorem 4.2.10 with $e = d$ also shows that both residue fields are $k$. So $F'^h/N'$ is immediate of degree $p$. The field $N'(\theta)$ contains $N(\theta)$ and $x^\lambda$, so $N'(\theta) = F'^h$. $\square$
+*Proof.* The field $N'$ is henselian by Theorem 4.2.11 (4), and it contains $K'(t)$. So it contains $K'(t)^h$. The field $K'(t)^h$ is henselian and contains $K(t)$, so it contains $N$, and it contains $x^\varpi$. So $N' = K'(t)^h$. By Lemma 4.2.12, $[F^h(x^\varpi) : F^h] \le d$. The value group of $F^h(x^\varpi)$ contains $\Gamma'$, and $F^h$ has the value group $\Gamma$, so Theorem 4.2.10 gives $[F^h(x^\varpi) : F^h] \ge d$. The same argument gives $[N' : N] = d$. So $[F'^h : N] = pd$ and $[F'^h : N'] = pd/d = p$. The value groups of $N'$ and $F'^h$ contain $\Gamma'$, and by Theorem 4.2.10 their index over $\Gamma$ is at most $d$. So both value groups are $\Gamma'$. Theorem 4.2.10 with $e = d$ also shows that both residue fields are $k$. So $F'^h/N'$ is immediate of degree $p$. The field $N'(\theta)$ contains $N(\theta)$ and $x^\varpi$, so $N'(\theta) = F'^h$. $\square$
+
+The proof does not use the condition $\gcd(d, p) = 1$. Theorem 4.4.2, Step 0, needs this condition for Lemma 4.3.3, and it proves it there.
 
 Status: elementary. We give the proof, and we do not claim that it is new.
 
@@ -53,13 +58,13 @@ This statement is not in Lean.
 
 From here on, $E \ge 1$, $y = (y_1, \dots, y_m)$ with $y_i = x_i^{1/p^E}$, and $y^a = y_1^{a_1}\cdots y_m^{a_m}$.
 
-**Lemma 4.3.5 (the grading).** Let $F_0 \subseteq \Omega$ be a field with $K^h \subseteq F_0$, the value group $\Gamma$ and the residue field $k$.
+**Lemma 4.3.5 (the grading).** Let $F_0 \subseteq \Omega$ be a field with $K \subseteq F_0$, the value group $\Gamma$ and the residue field $k$. We do not ask that $F_0$ contains $K^h$.
 
 1. $F_0(y) = \bigoplus_{a \in \{0, \dots, p^E - 1\}^m}y^aF_0$, and $\nu(\sum_ay^aw_a) = \min_a\nu(y^aw_a)$. The value group of $F_0(y)$ is $\Gamma_E$, and its residue field is $k$.
 2. $K_E^h = K^h(y) = (K^h)^{1/p^E}$.
 3. For a polynomial $P = \sum_ay^aP_a$ with $P_a \in F_0[S]$, the Hasse derivatives keep the grading: $P^{[j]} = \sum_ay^aP_a^{[j]}$. For a polynomial $P$ over any field of characteristic $p$ and $j \ge 1$: $(P^p)^{[j]} = 0$ if $p \nmid j$, and $(P^p)^{[j]} = (P^{[j/p]})^p$ if $p \mid j$.
 
-*Proof.* (1) The value $\nu(y^aw_a)$ lies in the coset $\sum_ia_i\nu(x_i)/p^E + \Gamma$. These cosets are pairwise distinct for distinct $a$, because $\nu(x_1), \dots, \nu(x_m)$ is a basis of $\Gamma$. So the values of the nonzero terms are pairwise distinct. This gives the formula for $\nu$ and the linear independence of the $y^a$ over $F_0$. The field $F_0(y) = F_0[y]$ is spanned by the monomials $y^b$, and $y_i^{p^E} = x_i \in F_0$ reduces $b$ to $\{0, \dots, p^E - 1\}^m$. The formula for $\nu$ gives the value group $\Gamma_E$. If $\nu(w) = 0$, the minimum is attained only at $a = 0$, because $\sum_ia_i\nu(x_i)/p^E \notin \Gamma$ for $a \ne 0$. So $w - w_0$ has a positive value, and the residue of $w$ is the residue of $w_0$, which is in $k$. (2) The field $K^h(y)$ is henselian by Theorem 4.2.11 (4), and it is algebraic over $K_E$ and contains $K_E$. So $K_E^h \subseteq K^h(y)$. Also $K^h \subseteq K_E^h$, because $K_E^h$ is henselian and contains $K$, and $y \in K_E^h$. So $K_E^h = K^h(y)$. Next, $K^h(y) \subseteq (K^h)^{1/p^E}$. By (1) with $F_0 = K^h$, the degree $[K^h(y) : K^h]$ is $p^{Em}$. By Lemma 4.2.18, $[K^h : (K^h)^p] = p^m$, so $[(K^h)^{1/p} : K^h] = p^m$. By induction on $E$, $[(K^h)^{1/p^E} : K^h] = p^{Em}$. So the two fields are equal. (3) The first claim holds coefficient by coefficient. For the second claim write $P = \sum_nc_nS^n$. Then $P^p = \sum_nc_n^pS^{pn}$ and $(S^{pn})^{[j]} = \binom{pn}{j}S^{pn - j}$. By Lemma 4.2.13 (2), the coefficient is $0$ if $p \nmid j$. If $j = pl$, it is $\binom nl$, an element of $\mathbb{F}_p$. So $(P^p)^{[pl]} = \sum_nc_n^p\binom nlS^{p(n - l)} = (P^{[l]})^p$. $\square$
+*Proof.* (1) The value $\nu(y^aw_a)$ lies in the coset $\sum_ia_i\nu(x_i)/p^E + \Gamma$. These cosets are pairwise distinct for distinct $a$, because $\nu(x_1), \dots, \nu(x_m)$ is a basis of $\Gamma$. So the values of the nonzero terms are pairwise distinct. This gives the formula for $\nu$ and the linear independence of the $y^a$ over $F_0$. The field $F_0(y) = F_0[y]$ is spanned by the monomials $y^b$, and $y_i^{p^E} = x_i \in F_0$ reduces $b$ to $\{0, \dots, p^E - 1\}^m$. So part 1 uses only the cosets, $x_i \in F_0$, and the residue field $k$ of $F_0$. The formula for $\nu$ gives the value group $\Gamma_E$. If $\nu(w) = 0$, the minimum is attained only at $a = 0$, because $\sum_ia_i\nu(x_i)/p^E \notin \Gamma$ for $a \ne 0$. So $w - w_0$ has a positive value, and the residue of $w$ is the residue of $w_0$, which is in $k$. (2) The field $K^h(y)$ is henselian by Theorem 4.2.11 (4), and it is algebraic over $K_E$ and contains $K_E$. So $K_E^h \subseteq K^h(y)$. Also $K^h \subseteq K_E^h$, because $K_E^h$ is henselian and contains $K$, and $y \in K_E^h$. So $K_E^h = K^h(y)$. Next, $K^h(y) \subseteq (K^h)^{1/p^E}$. By (1) with $F_0 = K^h$, the degree $[K^h(y) : K^h]$ is $p^{Em}$. By Lemma 4.2.18, $[K^h : (K^h)^p] = p^m$, so $[(K^h)^{1/p} : K^h] = p^m$. By induction on $E$, $[(K^h)^{1/p^E} : K^h] = p^{Em}$. So the two fields are equal. (3) The first claim holds coefficient by coefficient. For the second claim write $P = \sum_nc_nS^n$. Then $P^p = \sum_nc_n^pS^{pn}$ and $(S^{pn})^{[j]} = \binom{pn}{j}S^{pn - j}$. By Lemma 4.2.13 (2), the coefficient is $0$ if $p \nmid j$. If $j = pl$, it is $\binom nl$, an element of $\mathbb{F}_p$. So $(P^p)^{[pl]} = \sum_nc_n^p\binom nlS^{p(n - l)} = (P^{[l]})^p$. $\square$
 
 Status: elementary. We give the proof, and we do not claim that it is new.
 
@@ -71,7 +76,7 @@ This statement is not in Lean.
 
 **Lemma 4.3.7 (components keep the distance).** Let $F_0$ be as in Lemma 4.3.5, and let $w \in F_0(y)$. Then $\operatorname{dist}([w]_a, K_E) \ge \operatorname{dist}(w, K_E)$ for each $a$. Also $\operatorname{dist}(w^p, K_E) \ge p\operatorname{dist}(w, K_E)$.
 
-*Proof.* By Lemma 4.3.5 (1) with $F_0 = K$, each $b \in K_E$ is $b = \sum_ay^ab_a$ with $b_a \in K \subseteq F_0$. By Lemma 4.3.5 (1),
+*Proof.* By Lemma 4.3.5 (1) for the field $K$ in the place of $F_0$, each $b \in K_E$ is $b = \sum_ay^ab_a$ with $b_a \in K \subseteq F_0$. By Lemma 4.3.5 (1),
 $$\nu(w - b) = \min_a\nu(y^a(w_a - b_a)) \le \nu([w]_a - y^ab_a),$$
 and $y^ab_a \in K_E$. This gives the first claim. For the second claim, $\nu(w^p - b^p) = p\nu(w - b)$, and $b^p \in K_E$. $\square$
 
@@ -116,7 +121,7 @@ We explain these data. If $G_{j'}(t) = 0$, then $G_{j'} = 0$, because $t$ is tra
 
 1. $[N_E(\theta) : N_E] = p$, and $N_E(\theta) = F^h(y)$ is immediate over $N_E$, with the value group $\Gamma_E$.
 2. Some $b_{j'}$ is not $0$.
-3. Over the admissible pair $(K_E, t)$, the polynomial $h = f^{(r)} - d_0$ has $M(h) = \{1\}$ and $\nu(h^{[1]}(t)) = v_{j_*} - \gamma_r$, and $\mu' = v_{j_*} + \lambda - \gamma_r$.
+3. Over the admissible pair $(K_E, t)$ (Corollary 4.3.2 (1)), the polynomial $h = f^{(r)} - d_0$ has $M(h) = \{1\}$ and $\nu(h^{[1]}(t)) = v_{j_*} - \gamma_r$, and $\mu' = v_{j_*} + \lambda - \gamma_r$.
 4. $\mu' \le 0$.
 5. $\operatorname{dist}(T, K_E) \ge \mu'/p$.
 
@@ -150,7 +155,7 @@ This section does not prove that a representative with the dominant index $1$ ex
 
 - Lemmas 4.3.1, 4.3.3, 4.3.4, 4.3.5, 4.3.7 and 4.3.9 and Corollary 4.3.2 are elementary, given the quoted results of Section 4.2. We give the proofs.
 - Corollary 4.3.11 is a result of this project, with cited input [Kuh10, Theorem 1.1] and [Kap42, Theorem 3]. The proof is new, and it is not yet in a journal.
-- Each proof of this section was read line by line by two readers of the project who did not write it. They found no false step. An outside expert has not read the proofs, and the new proofs are not in a journal.
+- Each proof of this section was read line by line by two readers of the project who did not write it. They found no false step. The chapter as one whole then had a new line by line check by two readers of the project, each on one half. They found no false step. The repairs that came from this check are in this text. An outside expert has not read the proofs, and the new proofs are not in a journal.
 - The quoted results are those of Section 4.2. We compared Theorems 2.3 and 5.1 of Kuhlmann, The defect, and [Kuh10, Theorem 1.1] with the arXiv text. We checked [Kap42, Theorem 3] only through secondary sources. We did not compare the section numbers of Engler and Prestel with the book.
 - No statement of this section is in Lean. The map has no nodes for the statements of this section yet.
 
