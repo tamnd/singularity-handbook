@@ -283,7 +283,7 @@ These searches are bounded, and they use only rational points over $\mathbb F_3$
 ### What is open
 
 1. The question of Remark 3.30.21. Conjecture 3.34.12 is false (Theorem 3.44.6), and the germ of Theorem 3.44.6 has its second rise at the point that the climb reaches, as this section predicts. Find an invariant of the germ, and not of its slope data, that bounds the number of rises on a branch, or find a germ with three rises on a branch (Remark 3.44.15).
-2. Extend Corollary 3.42.7 to curve rises. Proposition 3.38.3 gives $\delta(\xi') \le 2\delta - 1 - \mu_j - \mu_m$ there. No curve rise is known.
+2. Extend Corollary 3.42.7 to curve rises. Proposition 3.38.3 gives $\delta(\xi') \le 2\delta - 1 - \mu_j - \mu_m$ there. No curve rise is known. Corollary 3.63.5 does this extension: the conclusion holds for curve rises too.
 3. For $\delta \ge 3$: is the bound $\delta' \le 2\delta - 2$ of Proposition 3.42.6 (2) attained? No rise from $\delta = 3$ with an integer $\delta' > 3$ is known.
 4. Points that are not rational. Theorem 3.42.4 (1) and Proposition 3.42.6 use $\lambda_k \in k$, and they use Theorems 3.38.4 and 3.40.6, which are proved for rational points. A base change to the residual field, as in the sketch of Remark 3.38.10, should give Theorem 3.42.4 (2) and (3), Proposition 3.42.6 and the corollaries for all closed points [S]. Lemma 3.42.3 already holds for all closed points.
 5. The searches follow only $\mathbb F_3$-rational points, and in the chart of $x_j$ only the points with $\lambda_k = 0$ for $k < j$. Other conventions for the free coordinates, and $p \ge 5$, are not searched for the climb back.

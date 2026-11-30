@@ -60,7 +60,7 @@ For a step to the chart of $x_j$ we use the notation of Section 3.40: the point 
 
 (3) Let $\xi \to \xi'$ be a rise on the branch that is not the last one. By Proposition 3.56.1, $\delta(\xi) \ge 2$, so $\delta(\xi) = 2$ by the cap. Also $\delta' \le 2 = \delta(\xi)$ by the cap. A point rise with $\delta' \le \delta(\xi)$ is the last rise by (F5). So the rise is a curve rise. By (F1), $K = \{l\}$ with $l \in E$, so $\lambda_l \ne 0$. If $m \notin E$, then by (1) no rise follows. This is a contradiction, so $m \in E$. If $\delta' \le 1$, then by (2) no rise follows. So $\delta' \in (1, 2]$. $\square$
 
-Part (3) is a partial bound for the cap $\delta \le 2$. The open case is a chain of curve rises with $l, m \in E$. No curve rise is known (Remark 3.42.12), and none occurs in the computed trees (Proposition 3.56.9 (2)).
+Part (3) is a partial bound for the cap $\delta \le 2$. The open case is a chain of curve rises with $l, m \in E$. No curve rise is known (Remark 3.42.12), and none occurs in the computed trees (Proposition 3.56.9 (2)). Section 3.63 closes this case: a curve rise has $\mu_m = 0$ (Corollary 3.63.4), a rise with $\delta(\xi') \le \delta(\xi)$ is the last one (Corollary 3.63.5), and so a branch with $\delta \le 2$ at each point has at most one rise (Theorem 3.63.6).
 
 **Proposition 3.56.3 (chart origins and the boundary).**
 
@@ -323,9 +323,9 @@ The section belongs to the track M2 of Section 2.5, as Section 3.51 does. The ma
 
 ### What is open
 
-1. A bound on the number of rises on a branch [O], also under the cap $\delta < 3$. Under this cap, Proposition 3.56.1 and (F10) give the shape of each climb, and Proposition 3.56.5 bounds one pair of rise starts. But the slope data do not exclude a chain with $\omega = \frac76$ at each start. So Remark 3.30.21 stays open.
+1. A bound on the number of rises on a branch [O], also under the cap $\delta < 3$. Under this cap, Proposition 3.56.1 and (F10) give the shape of each climb, and Proposition 3.56.5 bounds one pair of rise starts. But the slope data do not exclude a chain with $\omega = \frac76$ at each start. So Remark 3.30.21 stays open. Section 3.63 shows that every rise except the last one has $\delta(\xi') > \delta(\xi)$, and that under the cap $\delta \le 2$ a branch has at most one rise (Theorem 3.63.6).
 2. Question 3.51.16 in general [O]. It is [C] on the computed branches, and [P] only in the case of Proposition 3.56.5 with $\omega(\xi) \ge \frac54$.
-3. Under the cap $\delta \le 2$, a chain of curve rises with $l, m \in E$ (Proposition 3.56.2 (3)) [O]. No curve rise is known (Remark 3.42.12).
+3. Under the cap $\delta \le 2$, a chain of curve rises with $l, m \in E$ (Proposition 3.56.2 (3)) [O]. No curve rise is known (Remark 3.42.12). Section 3.63 closes this item (Corollaries 3.63.4 and 3.63.5).
 4. The hypotheses (H1) and (H2) of Proposition 3.56.5 are not proved [O]. A climb step can be a curve step: this occurs in the trees of $W_8$, $W_9$, $U$ and $W_{11}$, but not on a branch with two rises (Proposition 3.56.10). The second point step can also leave the boundary component of the first, as in the piece of $V$ without (H2). Then Lemma 3.56.4 gives less.
 5. The behaviour of $\kappa$ at the rises (Proposition 3.56.8 (2)) [O].
 6. Rise starts with $\delta \ge 3$. No computed tree has one, and Proposition 3.56.5 does not cover them.
