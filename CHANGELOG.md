@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Section 6.13: the case $m = 1$ by a derivation and the normal form of Giraud. For a regular local ring of dimension 2 along the valuation, the derivations that kill $s$ have a generator $E$ with coprime coefficients and $E^p = cE$ (Lemma 6.13.2). If $E$ is regular or its linear part is not nilpotent, $s$ gives a rational step with an explicit coordinate system (Theorem 6.13.3). With the normal form theorem of Giraud, quoted with stated readings, this gives a second proof of (UP) for $m = 1$ that does not use Theorem 3.48.7 (Theorem 6.13.9 and Corollary 6.13.10). The section states a question for $m \ge 3$ as the open Problem 6.13.15.
+
 ### Changed
 
 - Volume 0, Section 5.1: the paragraph on edition 0.8.7 now names Section 3.63 of Volume 9, which is part of that edition.
