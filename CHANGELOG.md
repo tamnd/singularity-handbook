@@ -10,7 +10,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ### Changed
 
-- Volume 9, Section 3.62: the summary, the remark after Corollary 3.62.7, the text after Proposition 3.62.8, the list on the extension fields and item 2 of the open list now say that a zero of $s'$ at a rational point removes the second rise [P] and that a zero of $\pi$ does not [C], with pointers to Section 3.64. Parts (1) to (3) of Proposition 3.62.8 are unchanged. The introduction of the chapter is corrected in the same way, and Sections 3.51 and 3.63 point to Section 3.64 in their open lists.
+- Volume 9, Section 3.62: the summary, the remark after Corollary 3.62.7, the text after Proposition 3.62.8, the list on the extension fields and item 2 of the open list now say that a zero of $s'$ at a rational point removes the second rise [P] and that a zero of $\pi$ does not [C], with pointers to Section 3.64. Parts (1) to (3) of Proposition 3.62.8 are unchanged. The introduction of the chapter is corrected in the same way, and Section 3.51 points to Section 3.64 in its open list.
 
 ## [0.8.9] - 2026-12-01
 
