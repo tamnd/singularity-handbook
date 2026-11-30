@@ -246,7 +246,7 @@ The code computes $\delta$ and $\mu$ by a preparation over the seven weights. So
 ### What is open
 
 1. The question of Remark 3.30.21: a bound on the number of rises along a branch. Conjecture 3.34.12 proposed the bound $1$, and it is false (Theorem 3.44.6). By Remark 3.38.12 this needs a quantity for the exceptional divisors that the steps add to $E$.
-2. Points that are not rational. A full proof of the two facts of Remark 3.38.10. The searches of research notes 98, 102, 106 and 106a use only rational points over $\mathbb F_p$.
+2. Points that are not rational. A full proof of the two facts of Remark 3.38.10. The searches of research notes 98, 102, 106 and 106a use only rational points over $\mathbb F_p$. Proposition 3.61.10 proves the two facts, and Corollary 3.61.11 extends the one-step results to all closed points.
 3. The runs on which $\omega$ is constant. Theorem 3.38.4 gives no information on their length, so the second half of Theorem 4.5.21 of Volume 7 is still known only in the toric model, and items 2 and 3 of the open list of Volume 7, Section 4.4, stay open.
 4. The cases of equality. Example 3.38.8 is a point blowup with $j \in E$. Whether the bound of Theorem 3.38.4 is reached at a rise after the blowup of an $\omega$-constant curve, or at a point blowup with $j \notin E$, was not checked.
 5. The same checks for $p \ge 7$.
