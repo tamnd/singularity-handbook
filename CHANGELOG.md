@@ -6,6 +6,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ### Changed
 
+- Volume 1, Theorem 4.4.9: the Lean line now gives the existence of a Cohen ring for each field of characteristic $p$, in `Singularity.Algebra.exists_isCohenRing_of_charP`.
 - Volume 9, Chapter 4 is repaired after a new line by line check: Corollary 4.3.2 is split in two parts, Lemma 4.3.5 has the correct hypothesis, six proofs get a missing line, Proposition 4.6.2 gets its credit to Kuhlmann and Vlahu, and two citation labels are corrected, also in Section 3.47.
 
 ### Added
