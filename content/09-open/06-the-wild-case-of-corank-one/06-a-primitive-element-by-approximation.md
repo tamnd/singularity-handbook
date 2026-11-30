@@ -223,17 +223,21 @@ After Theorem 6.6.3, the fields of the Setting that stay open are these: for eac
 
 **Question 6.6.13 (the closure and the defect).** Let $(F, \nu)$ be in the Setting, and let $x \in F^m$ have values that are linearly independent over $\mathbb{Q}$, with $F \subseteq C_x$. Does it follow that $d = s$? Does it follow that $d \le m$?
 
-Status: the first part is open. Section 6.8 answers the second part.
+Status: answered. Section 6.10 answers the first part, and Section 6.8 answers the second part.
 
 This statement is not in Lean.
+
+Answer: the first part has the answer no, see Theorem 6.10.20: there is a field with $m = 1$, $s = 0$, $d = 1$ and $F \subseteq C_x$. Section 6.10 gives no such field with $m \ge 2$ (Question 6.10.28).
 
 Answer: the second part has the answer yes, see Corollary 6.8.10.
 
 **Question 6.6.14 (a bound for $d$).** Let $(F, \nu)$ be in the Setting. Is $d \le s + 1$, also when $\hat F$ is finite over no base $P_{x,S}$? For the fields of dense type $d = s$ by Lemma 6.5.4.
 
-Status: open.
+Status: answered in Section 6.10.
 
 This statement is not in Lean.
+
+Answer: no, see Theorem 6.10.15 ($m = 1$, $s = 0$, $d = 2$) and Corollary 6.10.17 (each $m \ge 1$, $s = m - 1$, $d = m + 1$).
 
 **Question 6.6.15 (a $p$-independent $x$).** Let $(F, \nu)$ be in the Setting, and let $x \in F^m$ have values that are linearly independent over $\mathbb{Q}$, with $F \subseteq C_x$, but assume that $x$ is not $p$-independent in $F$. Is there $x' \in F^m$ with values that are linearly independent over $\mathbb{Q}$, $p$-independent in $F$, with $F \subseteq C_{x'}$?
 
@@ -260,7 +264,7 @@ Questions 6.5.6 and 6.5.7 are answered in part by Corollary 6.6.9 and Theorem 6.
 - Corollaries 6.6.8 and 6.6.9 depend on Proposition 3.50.7, on Theorem 3.47.2 in case (a), and on Lemma 3.45.8. Corollary 6.6.9 also depends on Lemma 6.5.4, which had no check by a second person.
 - Lemma 6.6.2 gives standard facts. The quoted fact (F6) and the compactness of $G$ are standard, and we did not check where [Kuh-book] states (F6).
 - The parts of Examples 6.6.11 and 6.6.12 that are marked in their status lines had no check by a second person.
-- Question 6.6.14 and the first part of Question 6.6.13 are open. Section 6.8 answers Question 6.6.15 and the second part of Question 6.6.13.
+- Section 6.10 answers Question 6.6.14 and the first part of Question 6.6.13, both with no. Section 6.8 answers Question 6.6.15 and the second part of Question 6.6.13.
 - Nothing in this section is in Lean. The map has no nodes for these statements yet.
 
 ### Notes and references
