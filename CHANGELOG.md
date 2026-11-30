@@ -4,6 +4,14 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Section 3.64: the zeros of the echo. If the transform of a simultaneously prepared coordinate is already prepared for the weight $(1,1,1)$ at a rational point, the step of the rule is not a rise, for a point step and for a curve step (Proposition 3.64.1). So a second rise at a rational $\lambda'$-point has $s' \ne 0$, and under the hypotheses of Corollary 3.62.7 a third rise needs $\pi = 0$ (Corollary 3.64.2). The second image $\rho = [a_5]_{850}(N_1)$ has support formulas (Proposition 3.64.4), a rise at $N_2$ needs $\delta(N_2) > \frac83 - \mu_2(\xi_1)$ (Lemma 3.64.5), and the monomials with $e_2 < \frac23 i$ whose piece $0$ survives are the images of $P$ and of $\rho$ (Lemma 3.64.6); in a sub-case with $\pi = 0$ this gives $\delta(N_2) \in \{\frac{13}6, \frac{11}5\}$ and no point rise from the next start under (C) (Corollary 3.64.7). The germs $W^\rho$, $V^\rho$ and $U^\rho$ have two rises with $\pi = 0$, exactly when $\lambda^{3a - 4} = 1$ for $W^\rho$ and $\lambda = 1$ for the others [C] (Proposition 3.64.8), and on them the route stops two steps after the second rise, with no third rise in the trees below the second start [C] (Proposition 3.64.9). The section applies the eight fixes of the referee check 120a. A third rise on a branch with $\pi = 0$ stays open.
+
+### Changed
+
+- Volume 9, Section 3.62: the summary, the remark after Corollary 3.62.7, the text after Proposition 3.62.8, the list on the extension fields and item 2 of the open list now say that a zero of $s'$ at a rational point removes the second rise [P] and that a zero of $\pi$ does not [C], with pointers to Section 3.64. Parts (1) to (3) of Proposition 3.62.8 are unchanged. The introduction of the chapter is corrected in the same way, and Section 3.51 points to Section 3.64 in its open list.
+
 ## [0.8.9] - 2026-12-01
 
 ### Added
