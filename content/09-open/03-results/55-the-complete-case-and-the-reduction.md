@@ -309,7 +309,7 @@ Step 4 (the bad values of $\epsilon$). Assume that $G(t_\epsilon) \ne G^*$. The 
 
 **Proposition 3.55.19 (the tame complete case).** In the tame case assume that some $t \in F$ such that $(x, t)$ is a $p$-basis of $F$ lies in $C$. Let $t'$ be as in Lemma 3.55.18. Then $F^h = h(k(x, t'))$. So $k(x, t') \subseteq F \subseteq k(x, t')^h$, and M($F$) holds, $F$ has a good ring, and $\nu$ has local uniformization on $F$.
 
-Status: a result of this project, with cited input [Kuh10b, Proposition 2.8] through Lemma 3.55.14. We did not search the literature for this statement, and we do not claim that it is new. The proof is new, and it is not yet in a journal.
+Status: a result of this project, with cited input [Kuh10b, Proposition 2.8] through Lemma 3.55.14, and with Proposition 3.50.7 and its input Theorem 3.47.2 for the last step. We did not search the literature for this statement, and we do not claim that it is new. The proof is new, and it is not yet in a journal.
 
 This statement is not in Lean.
 
