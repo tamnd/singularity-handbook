@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Section 3.60: the purely inseparable step at the second level. If one of the two distances of the tower is infinite, each dense step is henselian rational (Proposition 3.60.17); under a condition of transcendental type the steps of case (i) are henselian rational (Proposition 3.60.24) and case (ii) has no coordinate of the evident form (Proposition 3.60.28); for a countable $k$ immediate steps of case (ii) exist (Theorem 3.60.26), with a separable closure and no dense step over them (Proposition 3.60.29), and the $p$-degree of the closure is bounded by a field invariant (Proposition 3.60.20). The first open case is reduced to one membership question (Proposition 3.60.41), and five questions stay open.
+
 ### Changed
 
 - Volume 1, Theorem 5.2.5: the text now gives the proof that a Cohen-Macaulay ring is universally catenary in three steps, and the Lean line gives the Lean proof of the theorem in full.
