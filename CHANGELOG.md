@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Changed
+
+- Volume 0, Section 5.1: the paragraph on edition 0.8.7 now names Section 3.63 of Volume 9, which is part of that edition.
+
 ## [0.8.7] - 2026-12-01
 
 ### Added
