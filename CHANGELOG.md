@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Changed
+
+- Volume 9, Chapter 4 is repaired after a new line by line check: Corollary 4.3.2 is split in two parts, Lemma 4.3.5 has the correct hypothesis, six proofs get a missing line, Proposition 4.6.2 gets its credit to Kuhlmann and Vlahu, and two citation labels are corrected, also in Section 3.47.
+
 ## [0.8.4] - 2026-11-30
 
 ### Changed
