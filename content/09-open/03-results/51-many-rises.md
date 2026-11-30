@@ -286,6 +286,8 @@ The trees of (1) come from the tree program of note 114a, and the counts of rise
 
 **Question 3.51.16 (Direction B).** Along every branch of Rule 61.9', does the value of $\omega$ at the start of a rise decrease strictly from one rise to the next? [O]
 
+Section 3.56 gives partial results on this question: a proof of the decrease for one pair of rises under hypotheses on the climb, the bound under a positive answer, and the computed evidence.
+
 If the answer is yes, then for $p = 3$ the number of rises on a branch is at most $60\, \omega_1$, where $\omega_1$ is the value of $\omega$ at the start of the first rise. Indeed $\omega \in \frac1{60}\mathbb Z$ (Remark 4.4.3 of Volume 7), and no rise starts at $\omega = 0$ (Theorem 4.4.13 of Volume 7). A bound in terms of $\delta(\xi_0)$ would also need a bound on $\omega_1$. The data are few [C]. The computed branches with two rises are $12$ branches from the five germs $W_7$, $V$, $Q_1 + P z$, $S_3$ and $U$: two branches each in the first four, for the two values of $\lambda'$, and four in $U$. The values are $\frac{13}{10} \to \frac{16}{15}$ for $W_7$, $V$, $Q_1 + P z$ and $U$, and $\frac76 \to \frac{16}{15}$ for $S_3$. All of them come from the W cycle. At $R$ of $V$ the value is $\frac76 > \frac{16}{15}$, and no point over $R$ rises, so $V$ agrees with the question.
 
 The other candidates of Direction B fail on the same branches. The table gives the data on the branches of $W$, $V$ and $S_3$.
