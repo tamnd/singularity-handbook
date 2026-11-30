@@ -311,7 +311,7 @@ The section belongs to the track M2 of Section 2.5. The main statement of the tr
 
 ### What is open
 
-1. The question of Remark 3.30.21: a bound on the number of rises on a branch by a function of $\delta(\xi_0)$ and $|E(\xi_0)|$, or a germ with an unbounded number. A first step is a germ with three rises. On the route of this section it needs $\gamma = 0$ in Proposition 3.51.14 and a breaker at $R$ at the same time.
+1. The question of Remark 3.30.21: a bound on the number of rises on a branch by a function of $\delta(\xi_0)$ and $|E(\xi_0)|$, or a germ with an unbounded number. A first step is a germ with three rises. On the route of this section it needs $\gamma = 0$ in Proposition 3.51.14 and a breaker at $R$ at the same time. Section 3.62 shows that, under its hypotheses, $\gamma = s'\lambda'^3\pi$ at the second rise, so this needs $s'\pi = 0$ (Theorem 3.62.4 and Corollary 3.62.7).
 2. Question 3.51.16.
 3. Theorem 3.51.6 and Corollary 3.51.7 without (H) and (C), and for branches that leave the W cycle.
 4. The case $p \ge 5$: a germ in which the rule takes the $p - 3$ extra chart origins of Proposition 3.51.5, and a germ with two rises. Section 3.61 gives a germ $W_5$ with two rises for $p = 5$, with one more chart origin in the place of the $p - 3 = 2$ extra ones (Propositions 3.61.1 and 3.61.3).
