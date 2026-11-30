@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Changed
+
+- Volume 9, Section 3.52: Problem 3.52.19 is decided. Theorem 3.52.23 proves that the test case with $m = 1$ is analytically bounded, with $\Lambda_0 = 1$ and $\Lambda_1 \le 1 + 1/\ell_1$, and with equality when $p$ does not divide $\ell_1 - 1$. Lemmas 3.52.20 to 3.52.22 give the proof, Remark 3.52.24 says that this gives no new case of local uniformization, and Example 3.52.25 gives a series of the same kind that is not analytically bounded. The new statements are not in Lean.
+
 ## [0.8.5] - 2026-11-30
 
 ### Changed
