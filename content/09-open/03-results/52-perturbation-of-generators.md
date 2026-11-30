@@ -466,7 +466,7 @@ So $\nu(x - b) < 1 + 1/\ell_1$ for each $b \in \bar K_1$, and $\Lambda_1 \le 1 +
 
 4. Lemma 3.52.22, part 5, with $s_1 = 1$, gives $C'_1 \ge 1 + 1/\ell_1$ for each bound $C'$, and part 4 of that lemma gives $C'_0 \ge 1$. By part 3, $(\Lambda_0, \Lambda_1)$ is a bound, so $\Lambda_1 \ge 1 + 1/\ell_1$, and part 2 gives $\Lambda_1 = 1 + 1/\ell_1$. So $C$ is a bound, and $C_i \le C'_i$ for each bound $C'$ and each $i$. $\square$
 
-The proof of part 2 works in $\Omega$. It does not use the fact that $H$ is algebraically closed, and it does not need $b \in H$.
+The proof of part 2 works in $\Omega$. It does not need a statement on the algebraic closure of $H$, and it does not need $b \in H$.
 
 *An open point.* Let $p$ divide $\ell_1 - 1$, for example $p = 2$ and $\ell_1 = 3$, or $p = 3$ and $\ell_1 = 7$. Then the coefficient $q_1$ of $x^{-1/\ell_1}$ in $D(a_r)$ is $0$ in $k$, and the proof of Lemma 3.52.22, part 5, does not work with $s_1 = 1$. Let $c_1$ be the infimum of the numbers $C'_1$ over all bounds $C'$. By the remark after Definition 3.52.3 and by Theorem 3.52.23, we have $1 \le c_1 \le \Lambda_1 \le 1 + 1/\ell_1$. If there is an index $s_1$ as in Lemma 3.52.22, part 5, then also $c_1 \ge 1 + 1/\ell_{s_1}$, and here $1 + 1/\ell_{s_1} < 1 + 1/\ell_1$. In this case we do not know $c_1$ or $\Lambda_1$, and we do not know whether $c_1 = \Lambda_1$.
 
