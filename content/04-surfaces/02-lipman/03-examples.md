@@ -31,7 +31,7 @@ Let $X = V(F)$ with $F$ nonconstant. By the Jacobian criterion (Corollary 1.8.3 
 3. For $n \ge 4$, the scheme $X'$ is normal, and its only singular point is the origin $Q$ of the $z$-chart. Near $Q$ it is isomorphic to $X_{n-2}$ near the origin. For $n = 2$ and $n = 3$, the scheme $X'$ is regular.
 4. In the process of Theorem 2.2.1 for $X_n$, each normalization is the identity, and the process stops after $\lfloor n/2 \rfloor$ blowups.
 
-Lean: `Singularity.an_xChart`, `Singularity.an_yChart`, `Singularity.an_zChart`, `Singularity.an_not_X_dvd_xChart` (part 2, the chart equations)
+Lean: `Singularity.an_xChart`, `Singularity.an_yChart`, `Singularity.an_zChart`, `Singularity.an_not_X_dvd_xChart` (part 2, the chart equations), `Singularity.Algebra.isRegularLocalRing_anSurface_iff`, `Singularity.Algebra.isRegularLocalRing_anSurface_origin_iff` (part 1 at the rational points: $X_n$ is regular at a rational point $(a, b, c)$ if and only if $a \ne 0$, $b \ne 0$ or $n = 1$). The integrality, the normality, the closed points that are not rational, and parts 3 and 4 are not in Lean yet.
 
 *Proof.* 1. Let $F = xy - z^n$. As a polynomial in $x$ over $k[y, z]$, it has degree 1, and its coefficients $y$ and $-z^n$ have no common factor. Thus $F$ is irreducible, and $X_n$ is integral. The partial derivatives are $F_x = y$, $F_y = x$ and $F_z = -n z^{n-1}$. A point of $X_n$ with $x = y = 0$ has $z^n = 0$, so it is the origin. By the remark after Lemma 2.3.1, $X_n$ is regular outside the origin and $X_n$ is normal. At the origin, $xy \in \mathfrak{m}^2$, and $z^n \in \mathfrak{m}^2$ if and only if $n \ge 2$. Lemma 2.3.1 gives part 1.
 
