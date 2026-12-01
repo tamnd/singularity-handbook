@@ -143,7 +143,7 @@ because $\lambda > \gamma_r$. So $M(h) = \{1\}$. By (2), $h$ is not constant. Le
 $$\wp(T - e_s) = (f^{(r)}(t) - D_s) + R(D_s).$$
 Assume $\nu(R(D_s)) < \mu'_s$. Then this element has the value $\nu(R(D_s)) < 0$, which is not in $p\Gamma_E$ by Lemma 4.2.20 (2). By Lemma 4.2.21 (2), $\nu(T - e_s) = \nu(R(D_s))/p \notin \Gamma_E$. This contradicts (1). So $\nu(R(D_s)) \ge \mu'_s$, and $\nu(\wp(T - e_s)) \ge \mu'_s$. Lemma 4.2.21 (2) then gives $\nu(T - e_s) \ge \mu'_s/p$, in both cases $\nu(T - e_s) < 0$ and $\nu(T - e_s) \ge 0$, because $\mu'_s < 0$. By the density of $K_E$ in $K_E^h$ (Lemma 4.2.15 (5)) there is $d'_s \in K_E$ with $\nu(T - d'_s) \ge \mu'_s/p$. So $\operatorname{dist}(T, K_E) \ge \mu'/p$. The proof holds also for $\mu' = 0$. $\square$
 
-Part 5 uses the defect hypothesis through the value group $\Gamma_E$ of $N_E(\theta)$. Example 4.4.8 shows that part 5 can fail without it. Section 4.4 uses only the lower bound of part 5. We do not need an upper bound for $\operatorname{dist}(T, K_E)$. Corollary 4.3.12 gives the equality.
+Part 5 uses the defect hypothesis through the value group $\Gamma_E$ of $N_E(\theta)$. Example 4.4.8 shows that part 5 can fail without it. Section 4.4 uses only the lower bound of part 5. We do not need an upper bound for $\operatorname{dist}(T, K_E)$. Corollary 4.3.12 gives the equality without the map $R$, and Section 4.4 can take the lower bound from it.
 
 Status: a result of this project, with cited input [Kuh10, Theorem 1.1] and [Kap42, Theorem 3] through Theorems 4.2.5 and 4.2.6. The proof is new, and it is not yet in a journal.
 
