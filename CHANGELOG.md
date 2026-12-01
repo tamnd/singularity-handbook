@@ -6,10 +6,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ### Added
 
+- Volume 9, Section 3.67 studies the gluing of local patchings for $\mathrm{Fund}_4$ (Problem P2 of research notes 77 and 83). It defines admissible pairs of models (Definition 3.67.1) and shows that, as pure statements of existence, the good pairs are equivalent to $\mathrm{Fund}_4$ (Proposition 3.67.3). The condition (A$^{\rm w}$) of Proposition 3.24.21 holds if and only if there is no bad chain of components of the fundamental locus (Theorem 3.67.4, with the Lean proof `Singularity.weakPatching_iff_not_hasBadChain` of its topological form), and chains with more than one component are necessary (Example 3.67.6). The end of a bad chain at $L$ is rigid (Lemma 3.67.7). Conjecture 3.24.25, as it is stated, follows from $\mathrm{Princ}_4$ (Proposition 3.67.9). In Construction 3.24.19 each repair in the strong toric model must remove the face $F_{13}$, and a repair by stars contains the star at $F_{13}$ (Theorem 3.67.11). For finitely many divisorial valuations the problem is easy (Proposition 3.67.13), and two valuations already break the method (Remark 3.67.15). The gluing in the form that the method needs is Problem 3.67.16, which stays open.
 - Volume 9, Section 6.26 defines the essential rank of a rational complete field, which counts the coordinates that are not spectator coordinates (Definition 6.26.5 and Proposition 6.26.7), and the normal form condition (NF), which gives (UP) (Proposition 6.26.17). Under the readings (G1) to (G4) of Section 6.13 and (UP) for rational rank $2$, each field of essential rank one satisfies (UP) (Corollary 6.26.12). A mixed tie with two terms whose vectors differ by a primitive vector is decided over each base in which each element has the direction of a member of a system (Proposition 6.26.23). The section states five open problems, and it proves no case of (UP) for a general field of rational rank $m \ge 3$.
 
 ### Changed
 
+- Volume 9, Section 3.24: the open item on Conjecture 3.24.25 now points to Section 3.67.
 - Volume 1, Lemma 6.3.4: the Lean line now names `Singularity.Algebra.MvHasse.isDiffOp_hasseDeriv` and `Singularity.Algebra.isDiffOp_polynomial_hasseDeriv`, so the last claim on $\partial^{(\beta)}$ is in Lean.
 
 ## [0.8.14] - 2026-12-01
