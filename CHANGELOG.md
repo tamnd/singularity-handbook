@@ -4,8 +4,11 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.8.14] - 2026-12-01
+
 ### Added
 
+- Volume 0, Section 5.1 describes edition 0.8.14.
 - Volume 9, Section 6.24 proves, under the readings (G1) to (G4) of Section 6.13, that a base field of rational rank one whose distances meet two cosets of the value group has a rational coordinate system with its two distances in different cosets (Theorem 6.24.5). It decides the ties with two terms and the ties with three terms under a value condition, and it reduces the undecided elements of the fields $\mathbb{F}_0\langle z\rangle$ to the ties with three terms, independent vectors and no base index with the value condition (Corollary 6.24.18). The section proves no case of (UP) for a general field of rational rank $m \ge 3$.
 - Volume 9, Section 6.25 proves that, for a base field of rational rank one with a $p$-divisible value group and a rational coordinate system in either order with its two distances in different cosets, each tie with two terms and each tie with three terms whose vectors are linearly independent gives an element of $\mathcal{S}$ (Theorem 6.25.9). The proof replaces one coordinate of the base by a root of an order prime to $p$. Under the readings (G1) to (G4) of Section 6.13 and (UP) for rational rank $2$, all elements of the fields $\mathbb{F}_0\langle z\rangle$ are decided (Corollary 6.25.16). The section proves no case of (UP) for a general field of rational rank $m \ge 3$.
 - Volume 9, Section 6.10: the status of Question 6.10.27 now says that the answer is yes, by Proposition 6.22.16.
