@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Changed
+
+- Volume 9, Chapter 4 (milestone S10, Target T1): the repairs of the full reading of Part 4 (research notes, full-reading-1). Remark 4.7.4 (2) now treats the equations $a^p - a = cx^{-e}$ correctly: the trivial extension or a ramified extension of degree $p$, never an immediate one. The input list of Section 4.1 says that the main ends of Theorems 4.4.2 and 4.4.4 still use Lemmas 4.2.25 and 4.2.26 and Corollary 4.3.12. The status of Proposition 4.6.16 lists the input through (M1). Theorem 4.6.15 (1) no longer cites a paragraph that uses Lemma 3.52.12. Section 4.2 defines a defectless field, Lemma 4.2.21 (3) and Proposition 4.6.2, Step 1, have exact wordings, and the second proof of Lemma 4.5.3 says why Lemma 4.2.40 holds in $\Omega$. Examples 4.7.1, 4.7.2 and 4.7.7 give the reasons for the degrees, the citation for $d_0$ and the case split on $p \mid s$. Section 4.5 states that Lemma 4.5.7 is the lemma of this section, and the prefix "Volume 9" is gone. The status lines record the full reading as a second reading of the statements that it checked (#609).
+
 ## [0.8.19] - 2026-12-01
 
 ### Added
