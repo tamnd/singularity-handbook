@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Changed
+
+- Volume 9, Sections 3.51, 3.62, 3.64, 3.65 and 3.66 name the Lean declarations for Lemma 3.51.3 and for the algebra of the parts with the tag [P]: the echo identity, the support formulas, Lemma 3.66.2, Proposition 3.66.3 and the bounds with fractions. They are in `Singularity/Invariant/EchoIdentities.lean` of the Lean repository, with the steps as models on the coefficients and the support conditions as hypotheses. The parts with the tag [C], the rule and the values of the invariants are not in Lean.
+
 ## [0.8.20] - 2026-12-01
 
 ### Added

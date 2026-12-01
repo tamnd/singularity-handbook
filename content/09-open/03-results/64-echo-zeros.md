@@ -58,6 +58,8 @@ This explains the $130$ branches with $s' = 0$ of Proposition 3.62.8 (3), which 
 
 The claims are a direct computation: for $f = (8, 5, 0)$ and $i = 5$, $|f| - 2i = 3$ and $|f| + f_1 + f_2 - 3i = 3$, and for $f = (9, 6, 0)$ and $i = 6$ the same values are $3$ and $3$. In the same way $\pi$ is the coefficient of the image $(2, 6, 3)$ of $(6, 6, 0)$ (Lemma 3.62.2). The name says that $(3, 5, 3)$ is the second monomial of $a_5$ at $\xi_1$ with $e_2 / i = \frac35$ that can carry a second rise (Lemma 3.64.6).
 
+Lean, in part: `Singularity.EchoIdentities.cyc_850`, `Singularity.EchoIdentities.cyc_960`, `Singularity.EchoIdentities.cyc_660`, `Singularity.EchoIdentities.pieceZero_353` and `Singularity.EchoIdentities.pieceZero_363` in `Singularity/Invariant/EchoIdentities.lean` prove the computations of the exponents.
+
 **Proposition 3.64.4 (the support formulas).** Let $\lambda, \lambda' \in k^*$.
 
 1. (E1) Under (T) at $N_1$, with the $b_i$ at $N_1$:
@@ -72,6 +74,8 @@ $$\rho = \sum_A \lambda^{8 - A}[a_5]_{(A, 5, 8 - A)} + 2s\sum_A \lambda^{7 - A}[
 with $1 \le A \le 5$, $1 \le A \le 5$, $1 \le A \le 4$ and $1 \le A \le 3$ in the four sums. For $W$, $V$ and $U$ no such monomial occurs, so $\rho = 0$.
 
 [P]
+
+Lean, in part: `Singularity.EchoIdentities.echo_E1`, `Singularity.EchoIdentities.n2_650`, `Singularity.EchoIdentities.n2_660` and `Singularity.EchoIdentities.rho_formula` in `Singularity/Invariant/EchoIdentities.lean` prove parts 1 to 4, for a field of characteristic $3$. The $\lambda$-points, the translation and the map (3.51.1) are models of the steps there, on the coefficients, and (A), (H) and $\delta(N_1) \ge \frac73$ are hypotheses on the supports.
 
 *Proof.* A coefficient of $(m, B, 0)$ in $b_i$ at a $\lambda$-point is the sum of $\lambda^{e_2}[a_i]_e$ over the monomials $e$ with $|e| = m + i$ and $e_1 = B$. At $N_2$ these $e$ are monomials at $\xi_1$. By (S1) a monomial $e = (A, B, C)$ of $a_i$ at $\xi_1$ has the preimage $f = (2A - C + i, B, C - A - B + i)$ at $N_1$, with $|f| = A + 2i$, and $f$ must satisfy $f_2 \ge 0$, $f_0 \ge i$ and $|f| \ge \frac73 i$.
 
@@ -97,6 +101,8 @@ The formulas are tested on random germs, by method 1 and by method 3 on differen
 
 [P]
 
+Lean, in part: `Singularity.EchoIdentities.rise_bound_N2` and `Singularity.EchoIdentities.rise_ineq_iff` in `Singularity/Invariant/EchoIdentities.lean` prove the two inequalities, for rational numbers. The values of $\delta$ and $\mu$ as invariants are not in Lean.
+
 *Proof.* (1) By (S2), $\omega(\xi_1) = 2 - \frac13 - \mu_2(\xi_1) = \frac53 - \mu_2(\xi_1)$. By (S3), $\omega(N_2) \le \delta(N_2) - 1$. So a rise needs $\delta(N_2) - 1 > \frac53 - \mu_2(\xi_1)$. The second inequality is $\mu_2(\xi_1) \le \frac23$, from (S2). (2) If the coefficient of $(|e| - i, e_1, 0)$ in $a_i$ at $N_2$ is not $0$, then $\delta(N_2) \le (|e| - i + e_1) / i$. Also $\mu_2(\xi_1) \le e_2 / i$, since $\mu_2$ is a minimum over the monomials. So (1) gives $(|e| - i + e_1) / i > \frac83 - e_2 / i$, that is, $|e| + e_1 + e_2 > \frac{11}3 i$. (3) The monomial $(i, i, 0)$ has the slope $2$, and $\delta(N_2) > 2$. $\square$
 
 This is the bound of Theorem 3.51.6 (3), made sharper by the value of $\mu_2(\xi_1)$. For $W$ and $W^\rho$, $\mu_2(\xi_1) = \frac35$, so the rise needs $\delta(N_2) > \frac{31}{15}$, and $\delta(N_2) = \frac{13}6$ [C]. By (3) a rise needs $[a_6]_{660}(N_2) = 0$, so the sum (E3) must be $0$. The echo of $\rho$ has $|e| + e_1 + e_2 = 21 \le 22$, so by (2) its piece $0$ must be cancelled at a rise. In the same way the piece $0$ of a monomial $(2, 7, 3)$ of $a_6$ at $\xi_1$, for example the image of $G_1$ (Proposition 3.44.11 (2)), with $|e| + e_1 + e_2 = 22$, must be cancelled.
@@ -109,6 +115,8 @@ This is the bound of Theorem 3.51.6 (3), made sharper by the value of $\mu_2(\xi
 2. Assume that $\mu_2(\xi_1) < \frac23$ and that some monomial $x^e$ of $a_i$ at $\xi_1$ with $e_2 = i\,\mu_2(\xi_1)$ has a piece $0$ with a nonzero coefficient in $a_i$ at $N_2$. We call this the *main sub-case*. Then $\mu_2(\xi_1) = \frac35$, and $x^e$ is one of the two monomials of (1).
 
 [P]
+
+Lean, in part: `Singularity.EchoIdentities.small_e2_cases` in `Singularity/Invariant/EchoIdentities.lean` proves the list of the monomials of part 1, as a statement on integers.
 
 *Proof.* (1) Let $f$ be the monomial of $a_i$ at $N_1$ with the image $e$ (S1), and write $f_0 = i + d$, with $d \ge 0$ by (S1). Then $|f| = i + d + f_1 + f_2$, $e_2 = d + 2f_1 + 2f_2 - 2i$, and $|e| + e_1 + e_2 = (|f| - 2i) + 2f_1 + 2e_2 = 3d + 7f_1 + 5f_2 - 5i$. The conditions are:
 
@@ -137,6 +145,8 @@ The proof uses the condition on $e_2$ only through (b), so (1) holds for every m
 2. if the cycle from $\xi_1$ satisfies (H) and $\delta(\xi_2) = 2$, then every point rise $\xi_2 \to \eta$ to a $k$-rational point has $\delta(\eta) > \frac{12}5$; so if (C) holds at $\xi_2 \to \eta$, then no point step from $\xi_2$ rises.
 
 [P]
+
+Lean, in part: `Singularity.EchoIdentities.delta_pairs`, `Singularity.EchoIdentities.delta_N2_cases` and `Singularity.EchoIdentities.delta_eta_bound` in `Singularity/Invariant/EchoIdentities.lean` prove the computations with fractions of parts 1 and 2.
 
 *Proof.* (1) The monomial $(2, 6, 3)$ of $a_5$ at $\xi_1$ has the coefficient $\pi = 0$ (Lemma 3.62.2), so it is not a monomial of $a_5$ at $\xi_1$. So Lemma 3.64.6 (2) leaves only $(3, 5, 3)$, with the coefficient $\rho \ne 0$. By Lemma 3.64.5 (1) with $\mu_2(\xi_1) = \frac35$, and by Lemma 3.64.6 (1), $\frac{31}{15} < \delta(N_2) \le \frac{11}5$. Each value of $\delta$ is $\frac mi$ with integers $m$ and $1 \le i \le 6$ (proof of Corollary 3.51.7). The only such fractions in $(\frac{31}{15}, \frac{11}5]$ are $\frac{13}6$ and $\frac{11}5$. (2) The point $\xi_1$ is a start. Theorem 3.51.6 (3) at the start $\xi_1$, with $\delta' = \delta(N_2) \le \frac{11}5$, gives $\delta(\eta) > 9 - 3\delta(N_2) \ge 9 - \frac{33}5 = \frac{12}5 > \frac73$. At a rise, (C) says $\delta(\eta) \le \frac73$. $\square$
 
@@ -235,7 +245,7 @@ The results are new in research note 120, the task R1 of tamnd/singularity#362. 
 
 The check gave eight fixes, which this section applies. (1) Corollary 3.64.10 states the corrected reading with the full hypotheses: those of Corollary 3.62.7, rises at $\xi_0 \to N_1$ and $\xi_1 \to N_2$ at $k$-rational points, the main sub-case for part (2), and (C) at the point steps from $\xi_2$. The text after it, on what the theory explains, has the same hypotheses. (2) The text after Corollary 3.64.7 says that $N_2$ never has $\delta = \frac73$ only in the main sub-case with $\pi = 0$, and that this is not proved outside it. (3) Proposition 3.64.8 (1) gives $\mu_2(\xi_0) = \frac23$ and $\omega(\xi_0) = \frac{17}{15}$ for $a \le 5$, and $\mu_2(\xi_0) = \frac12$ and $\omega(\xi_0) = \frac{13}{10}$ for $a = 6$, and its proof computes $\mu_2$ for each $a$. (4) The text after the table of Proposition 3.64.8 lists the data that hold on every branch with two rises, and the exceptions: $\mu(\xi_0)$, $\omega(\xi_0)$ and $\mu(\xi_1)$ of $U^\rho$, $\omega(\xi_0)$ for $a = 6$, and $\omega = 1$ at the point $7$ for $\lambda' = 1$ on $V^\rho$ and $U^\rho$. (5) Proposition 3.64.9 (2) and (3) give the node counts with the stop at $\omega = 0$, $258$ and $756$, and the text after it says what the walks do below a node with $\omega = 0$ and why the counts $260$ and $294$ without the stop differ. (6) Proposition 3.64.1 covers point steps and curve steps, says in its statement that it is the contrapositive of Theorem 3.40.6 (4), and says that steps with $\nu \ne 0$ and divisorial steps do not rise. (7) The introduction and Proposition 3.64.8 (3) give the conditions: $\lambda = 1$ for $V^\rho$ and $U^\rho$, and $\lambda^{3a - 4} = 1$ for $W^\rho$. The introduction says that the reading of Proposition 3.62.8 that a zero of $\pi$ removes the second rise is false, and not that a half of Proposition 3.62.8 is false. (8) Lemma 3.64.6 (1) is the stronger form, for every monomial with $e_2 < \frac23 i$ and a surviving piece $0$, and Corollary 3.64.7 (1) says "the monomial of Lemma 3.64.6 (2)".
 
-Note 120a proposes to put Proposition 3.64.1 after Theorem 3.40.6 or after Corollary 3.62.7, and the rest after Proposition 3.62.8. The results are here in a section of their own. Following the list of what the handbook needs in note 120a, Section 3.62 is corrected: its summary, the remark after Corollary 3.62.7, the text after Proposition 3.62.8, the list on the extension fields and item 2 of its open list now say that a zero of $s'$ at a rational $N_2$ removes the second rise [P] and that a zero of $\pi$ does not [C]. Parts (1) to (3) of Proposition 3.62.8 are computed cases, and they stay as they are. Item 1 of the open lists of Sections 3.51 and 3.63 points to this section. None of the statements has a Lean proof. An outside expert has not yet read the result. Remark 3.30.21 stays open.
+Note 120a proposes to put Proposition 3.64.1 after Theorem 3.40.6 or after Corollary 3.62.7, and the rest after Proposition 3.62.8. The results are here in a section of their own. Following the list of what the handbook needs in note 120a, Section 3.62 is corrected: its summary, the remark after Corollary 3.62.7, the text after Proposition 3.62.8, the list on the extension fields and item 2 of its open list now say that a zero of $s'$ at a rational $N_2$ removes the second rise [P] and that a zero of $\pi$ does not [C]. Parts (1) to (3) of Proposition 3.62.8 are computed cases, and they stay as they are. Item 1 of the open lists of Sections 3.51 and 3.63 points to this section. The algebra of Definition 3.64.3, Proposition 3.64.4, Lemma 3.64.5, Lemma 3.64.6 (1) and Corollary 3.64.7 is in Lean, in `Singularity/Invariant/EchoIdentities.lean` (the declarations named there), with the steps as models on the coefficients and the support conditions as hypotheses. The parts with the tag [C], Proposition 3.64.1, Corollary 3.64.2 and the values of the invariants are not in Lean. An outside expert has not yet read the result. Remark 3.30.21 stays open.
 
 ### Notes and references
 

@@ -53,6 +53,8 @@ The computations are exact. They use three methods. Method 1 is the programs of 
 
 [P]
 
+Lean, in part: `Singularity.EchoIdentities.f4_order` and `Singularity.EchoIdentities.two_L_sub_one_eq` in `Singularity/Invariant/EchoIdentities.lean` prove the computation of part 2. Parts 1 and 3 and the bound on $\delta$ as an invariant are not in Lean.
+
 *Proof.* (1) A monomial with $e_2 = 0$ has $(e_0 + e_1)/i = |e|/i$. So the least value of $(e_0 + e_1)/i$ over these monomials is $L$, and $\delta_{01} = \min(L, K)$. The point $7$ has multiplicity $6$, so every monomial of $a_i$ has $|e| \ge i$, and $\delta \ge 1$. Also $\delta \le L$, since $L$ is a least value of $|e|/i$ over a part of the monomials. Always $\delta_{01} \le \delta$. If $L \le K$, then $\delta_{01} = L \ge \delta$, so $\delta_{01} = \delta$. If $K < L$, then each monomial with $e_2 = 0$ has $|e|/i \ge L > K$, and each monomial with $e_2 \ge 1$ has $|e| > e_0 + e_1 \ge Ki$. So $\delta > K = \delta_{01}$.
 
 (2) If $L = \infty$, there is nothing to prove. Otherwise take a monomial $y^e$ of $a_i$ at $7$ with $e_2 = 0$ and $|e| = Li$. By (F4) its image at $\xi_2$ has the order $2|e| - i = (2L - 1)i$, and it is not cancelled, since the map is injective. The preparation at $\xi_2$ is empty, so $\delta(\xi_2) \le (2L - 1)i/i = 2L - 1$.
@@ -72,6 +74,8 @@ On every base branch over $\mathbb F_3$ and $\mathbb F_9$ that reaches the point
 3. Assume also (A) and (H) at the points $2$ and $3$. If $s' \ne 0$ and $\delta(N_2) > 2$, then $\Phi(\xi_1) \le 1$.
 
 [P]
+
+Lean, in part: `Singularity.EchoIdentities.psi_piece`, `Singularity.EchoIdentities.psi_pure` and `Singularity.EchoIdentities.phi_bound` in `Singularity/Invariant/EchoIdentities.lean` prove the computations of parts 1 and 2, and `Singularity.EchoIdentities.a3_330`, `Singularity.EchoIdentities.b_110` and `Singularity.EchoIdentities.phi_witness` prove the algebra of part 3, for a field of characteristic $3$. The values $L$, $K$ and $\Phi$ as invariants are not in Lean.
 
 *Proof.* (1) By (F2) the piece is $y^g$ with $g = (|e| - i', e_1, r')$. The translation term moves it to $f = g + (r, r, 0)$ in $a_i$. Then $\psi_i(f)$ has $e_0 + e_1 = f_0 + 2f_1 + f_2 - 2i = (|e| - i' + r) + 2(e_1 + r) + r' - 2i' - 2r = |e| + 2e_1 - 3i' + r + r' = \varphi(e) + r + r'$, and $e_2 = f_2 = r'$. For the pure translation term, $f = (i, i, 0)$ and $\psi_i(f) = (0, i, 0)$.
 
@@ -95,6 +99,8 @@ $$[a_5]_{650}(N_2) = \lambda'^3\rho + \lambda'^4[a_5]_{552} + 2s'\lambda'^3[a_4]
 5. If the route reaches $\xi_2$ and the preparation at $\xi_2$ is empty, then $\delta(\xi_2) \le 2L - 1$. So $\delta(\xi_2) \le \frac75$ if $[a_5]_{650}(N_2) \ne 0$, and $\delta(\xi_2) \le \frac43$ if $[a_6]_{760}(N_2) \ne 0$.
 
 [P]
+
+Lean, in part: `Singularity.EchoIdentities.psi_650` and `Singularity.EchoIdentities.psi_760` in `Singularity/Invariant/EchoIdentities.lean` prove the exponents of part 1, `Singularity.EchoIdentities.echo_N2` proves part 2, `Singularity.EchoIdentities.echo_X` and `Singularity.EchoIdentities.n2_650_n1` prove part 3, and `Singularity.EchoIdentities.echo_rho` proves the first two equalities of part 4, for a field of characteristic $3$. The coefficient at the point $7$, the bounds on $L$ and part 5 are not in Lean.
 
 *Proof.* (1) By (F3), $\psi_5(6, 5, 0) = (1, 5, 0)$, with $|e|/5 = \frac65$, and $\psi_6(7, 6, 0) = (1, 6, 0)$, with $|e|/6 = \frac76$, with the same coefficients.
 
@@ -245,7 +251,7 @@ The results are new in research note 121, the task R1 of tamnd/singularity#362. 
 
 The check gave fifteen fixes, which this section applies. (1) The conditions after Proposition 3.65.6 are sufficient, not necessary, and an example shows it. (2) The filter on the monomial of Proposition 3.65.6 (3) is stated, with the counts $1597$ and $31701$, the values $m \le 4$ for the search and $m \le 3$ for the checks and the two-term family; it is a choice, it removes $14$ germs per base that reach $\xi_2$, and the counts of the search are counts of the filtered search. (3) Proposition 3.65.6 (2) and (4) assume no translation at $\xi_0$ for the base and for the new germ. (4) $L \ge 1$ holds at every point $7$ where the rule acts, so Lemma 3.65.2 (2) needs no condition at $\xi_2$ for it, Lemma 3.65.2 (3) tests only $L \le K$, and Theorem 3.65.5 has no alternative with $L < 1$. (5) Lemma 3.65.3 (3) assumes (A) and (H) on the first cycle, and so do the remarks that use it. (6) The text after Proposition 3.65.4 and Remark 3.65.10 (3) assume (A), (H) up to $\xi_2$ and (T). (7) Propositions 3.65.7 and 3.65.8 give the number of methods: method 2 covers $880$ germs, $830$ of them with two rises, and method 3 covers all $2416$. (8) The cancelled sub-case is $[a_5]_{650}(N_2) = [a_6]_{760}(N_2) = 0$, since $X \ne 0$ gives $L \le \frac76$. (9) With $x_0x_1x_2$ in $a_1$, $\delta(N_1) = \frac{13}6$, not $\frac94$. (10) Item 2 of What is open says that $\Phi(\xi_1) \ge 1$ is not enough alone. (11) The base branches satisfy the hypotheses of Theorem 3.65.5 except $L \le \frac76$ on one branch of $V$ and one of $U$. (12) The checks after Proposition 3.65.4 give the counts with and without the $14$ base germs. (13) Proposition 3.65.9 (4) says what each run covers, and the count $608$ for each first term comes from the check. (14) Proposition 3.65.9 (2) says how the sample of method 2 was chosen, that larger trees occur, and that no tree of the class $\delta(\xi_2) = \frac75$ was computed to the end. (15) The paragraph on $\mathbb F_9$ after Proposition 3.65.7 says that the number of children over $\mathbb F_9$ is the same only on the germs of method 1, and that germs with $4$ children over $\mathbb F_3$ have $10$ over $\mathbb F_9$.
 
-Following the list of what the handbook needs in note 121a, Section 3.64 points to this section in items 2, 4, 5 and 6 of its open list, in the text after Corollary 3.64.10 and in Remark 3.64.11, and item 1 of the open list of Section 3.51 points here too. None of the statements has a Lean proof. An outside expert has not yet read the result. Remark 3.30.21 stays open.
+Following the list of what the handbook needs in note 121a, Section 3.64 points to this section in items 2, 4, 5 and 6 of its open list, in the text after Corollary 3.64.10 and in Remark 3.64.11, and item 1 of the open list of Section 3.51 points here too. The algebra of Lemma 3.65.2 (2), Lemma 3.65.3 and Proposition 3.65.4 is in Lean, in `Singularity/Invariant/EchoIdentities.lean` (the declarations named there), with the steps as models on the coefficients and the support conditions as hypotheses. Theorem 3.65.5, Proposition 3.65.6, the parts with the tag [C] and the values of the invariants are not in Lean. An outside expert has not yet read the result. Remark 3.30.21 stays open.
 
 ### Notes and references
 
