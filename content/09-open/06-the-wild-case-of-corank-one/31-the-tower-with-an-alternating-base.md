@@ -314,7 +314,7 @@ Proposition 6.31.11 gives bounds. A possible route is an analog of Lemma 6.20.9:
 $$d(h) = \min\bigl(\nu(\bar D_th) + \delta, \nu(\bar D_1h) + d(x_1), \nu(\bar D_2h) + d(x_2)\bigr) \quad \text{for each } h \in \mathbb{F},$$
 with the derivations of Proposition 6.31.5, as in Corollary 6.20.16 for $m = 1$. Decide whether suitable images of $t$, $x_1$ and $x_2$ form an orthogonal family (Definition 6.22.4). Decide whether $\mathbb{F}$ has (DIR) (Definition 6.26.22).
 
-Status: open.
+Status: open in general, in particular for the dyadic data. For the one field $\mathbb{F}_2$ of the cyclic design of Section 6.32, which is a field of Theorem 6.31.10 (Remark 6.32.17, part 1), each answer is yes: the distance formula holds (Theorem 6.32.15, part 3), the differentials of $t$, $x_1$ and $x_2$ are orthogonal (Remark 6.32.16, part 1), and $\mathbb{F}_2$ has (DIR) (Theorem 6.32.15, part 4).
 
 This statement is not in Lean.
 
@@ -322,7 +322,7 @@ If $\mathbb{F}$ has (DIR), then Proposition 6.26.23 applies to $\mathbb{F}\langl
 
 **Problem 6.31.17 (unique presentation over the new base).** Let $\mathbb{F}$ be a field of Theorem 6.31.10. Prove or disprove (UP) for $\mathbb{F}$ without (U2), and prove or disprove (UP) for the field $\mathbb{F}\langle Y\rangle$ of Corollary 6.31.13. Decide the pure ties over $\mathbb{F}$, that is, Problem 6.16.15 with $m_0 = 2$ over this base. Also decide whether a variant of the construction gives a base of the kind of Problem 6.26.30 with $s = 1$, for example with the value group $\mathbb{Z}[1/p] \oplus \mathbb{Z}w_2$.
 
-Status: open.
+Status: open in general, in particular for the dyadic data, and open for the last question (a variant with $s = 1$). For the one field $\mathbb{F}_2$ of the cyclic design of Section 6.32 the first three questions are answered: (UP) holds without (U2) (Theorem 6.32.15, part 5), (UP) holds for $\mathbb{F}_2\langle Y\rangle$ of Corollary 6.31.13 (Example 6.32.23, part 4), and each pure tie in $\mathbb{F}_2\langle y\rangle$, with weights independent modulo $\Gamma \otimes \mathbb{Q}$, has two terms and satisfies (NF) (Corollary 6.32.22, part 1, with Theorem 6.32.21).
 
 This statement is not in Lean.
 
