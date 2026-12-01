@@ -114,7 +114,7 @@ Let $F$ be a finite extension of $K$ with $F \subseteq L$, with the restriction 
 4. $R' = S^h \cap F$, and $\mathfrak{m}_S R' = \mathfrak{m}_{R'}$;
 5. if $S$ is regular, then $R'$ is regular, and each regular system of parameters of $S$ is a regular system of parameters of $R'$.
 
-Status: a result of this project. The proof is new, and it is not yet in a journal. The facts on henselizations that it uses are known.
+Status: a result of this project. The proof is new, and it is not yet in a journal. The facts on henselizations that it uses are known. Reading status: a reading inside the project (research notes, full-reading-2-chapter3) checked the proof line by line, Steps 1 to 6, and found no false step. An outside expert has not read it.
 
 This statement is not in Lean.
 
@@ -132,7 +132,7 @@ Step 6: part 5. If $S$ is regular, then $S^h$ is regular by the first consequenc
 
 **Lemma 3.45.8 (M goes up inside the henselization).** Let $(K, \nu)$ be a valued function field over $k$, and let $F \subseteq K^h$ be a finite extension of $K$, with the restriction of the valuation of $K^h$. If M($K$) holds, then M($F$) holds.
 
-Status: a result of this project. The proof is new, and it is not yet in a journal.
+Status: a result of this project. The proof is new, and it is not yet in a journal. Reading status: a reading inside the project (research notes, full-reading-2-chapter3) checked the proof line by line, Steps 1 to 6, and found no false step. An outside expert has not read it.
 
 This statement is not in Lean.
 
@@ -166,7 +166,7 @@ in $E[Y, W]$, with $W = (W_1, \dots, W_s)$ and $W^\alpha = W_1^{\alpha_1} \cdots
 
 The elements $t_1, \dots, t_s$ are algebraically independent over $E$, and $E(t) = E(y)$.
 
-Status: a result of this project. The proof is new, and it is not yet in a journal. For $s = 1$ a lemma of this kind is [KK09, Lemma 2.18].
+Status: a result of this project. The proof is new, and it is not yet in a journal. For $s = 1$ a lemma of this kind is [KK09, Lemma 2.18]. Reading status: a reading inside the project (research notes, full-reading-2-chapter3) checked the proof line by line and found no false step. An outside expert has not read it.
 
 This statement is not in Lean.
 
@@ -182,7 +182,7 @@ Now part 1 holds, because $\nu(t_i) = \nu(y_i - c_i) - \nu(\mu) \ge \delta - \nu
 
 **Proposition 3.45.10 (M goes up along a dense purely transcendental extension).** Let $(F, \nu)$ be a valued function field over $k$ of rank one, let $E$ be a field with $k \subseteq E \subseteq F$, and let $y = (y_1, \dots, y_s) \in F^s$ be algebraically independent over $E$, with $E$ dense in $E(y)$. If M($E$) holds, then M($E(y)$) holds.
 
-Status: a result of this project. The proof is new, and it is not yet in a journal.
+Status: a result of this project. The proof is new, and it is not yet in a journal. Reading status: a reading inside the project (research notes, full-reading-2-chapter3) checked the proof line by line, Steps 1 to 5, and found no false step. An outside expert has not read it.
 
 This statement is not in Lean.
 
@@ -209,7 +209,7 @@ The products $ab'$ and $a'b$ in $Z$ are needed. Without them, two monomials of t
 
 **Lemma 3.45.11 (the Krasner step).** Let $(K, \nu)$ be a valued field of rank one, and let $F$ be a finite separable extension of $K$ with an extension of $\nu$ such that $K$ is dense in $F$. Then there is an embedding of $F$ in $K^h$ over $K$ that respects the valuations.
 
-This lemma is known: it is the statement that for rank one, $K^h$ is the set of the elements of $\hat K$ that are separable algebraic over $K$. The proof of [KK09, Proposition 3.11] uses it in this form. We give the proof.
+This lemma is known: it is the statement that for rank one, $K^h$ is the set of the elements of $\hat K$ that are separable algebraic over $K$. The proof of [KK09, Proposition 3.11] uses it in this form. We give the proof. Reading status: a reading inside the project (research notes, full-reading-2-chapter3) checked the proof line by line and found no false step. An outside expert has not read it.
 
 This statement is not in Lean.
 
@@ -298,6 +298,20 @@ Status: open.
 
 In Example 3.45.14 the answer is yes, because another base exists. We do not know an argument that works from $E$ alone.
 
+### The polynomial extension of a state
+
+Steps 2 and 4 of the proof of Proposition 3.45.10 use neither density nor the choice of $\mu$ and $c$. The next lemma states them for a general state, so that other proofs can cite them (Theorem 3.58.7).
+
+**Lemma 3.45.17 (the polynomial extension of a state).** Let $(F, \nu)$ be a valued function field over $k$, and let $E$ be a field with $k \subseteq E \subseteq F$. Let $(R_E, D_E)$ be a state of $E$, let $\mathfrak{m}$ be the maximal ideal of $R_E$, and let $t_1, \dots, t_s \in F$ be algebraically independent over $E$ with $\nu(t_i) > 0$. Then $R' = R_E[t]_{(\mathfrak{m}, t)}$ is a regular local ring of dimension $\dim R_E + s$, essentially of finite type over $k$, with fraction field $E(t)$, dominated by $\nu$, and $(R', D_E)$ is a state of $E(t)$. Each regular system of parameters of $R_E$, together with $t_1, \dots, t_s$, is a regular system of parameters of $R'$. Elements comparable for divisibility in $R_E$ stay comparable in $R'$, and $R_E^\times \subseteq R'^\times$.
+
+Status: elementary. It is Steps 2 and 4 of the proof of Proposition 3.45.10, written as a lemma. Reading status: this lemma was added after the reading inside the project (research notes, full-reading-2-chapter3), at the request of that reading. The reading checked Steps 2 and 4 of the proof of Proposition 3.45.10 line by line and found no false step. The proof below is the proof of Step 2 there, for elements $t_i$ of positive value in place of the elements of Lemma 3.45.9. An outside expert has not read it.
+
+This statement is not in Lean.
+
+*Proof.* By Definition 3.45.1, part 3, $(E(t), \nu)$ is a valued function field over $k$. The $t_i$ are algebraically independent over $E$, so $R_E[t]$ is a polynomial ring in $s$ variables over $R_E$. The ideal $(\mathfrak{m}, t)$ is maximal, with quotient the residue field $\kappa$ of $R_E$. Let $d = \dim R_E$ and let $x_1, \dots, x_d$ be a regular system of parameters of $R_E$. The maximal ideal of $R'$ is generated by the $d + s$ elements $x_1, \dots, x_d, t_1, \dots, t_s$. A chain of primes $\mathfrak{p}_0 \subsetneq \dots \subsetneq \mathfrak{p}_d$ of $R_E$ gives the chain
+$$\mathfrak{p}_0 R_E[t] \subsetneq \dots \subsetneq \mathfrak{p}_d R_E[t] = \mathfrak{m} R_E[t] \subsetneq (\mathfrak{m}, t_1) \subsetneq \dots \subsetneq (\mathfrak{m}, t_1, \dots, t_s)$$
+of primes of $R_E[t]$: the quotients are the domains $(R_E/\mathfrak{p}_i)[t]$ and $\kappa[t_{j+1}, \dots, t_s]$. So $\dim R' \ge d + s$, and $R'$ is a regular local ring of dimension $d + s$ with the regular system of parameters $x_1, \dots, x_d, t_1, \dots, t_s$. If the $x_j$ are chosen to contain $D_E$, then $D_E$ is a subset of a regular system of parameters of $R'$. Write $R_E = C_{\mathfrak{q}}$ with $C$ a finitely generated $k$-algebra. Then $R'$ is a localization of $C[t]$ at a prime ideal, so it is essentially of finite type over $k$. Its fraction field is $E(t)$. On $R_E[t]$ we have $\nu \ge 0$, because $R_E \subseteq \mathcal{O}_E$ and $\nu(t_i) > 0$. And $\nu > 0$ on $(\mathfrak{m}, t)$, because $\mathfrak{m} \subseteq \mathfrak{m}_E$. So $(\mathfrak{m}, t) \subseteq \mathfrak{m}_F \cap R_E[t]$, and the two ideals are equal, because $(\mathfrak{m}, t)$ is maximal and $1 \notin \mathfrak{m}_F$. The elements of $R_E[t] \setminus (\mathfrak{m}, t)$ have the value $0$, so $R' \subseteq \mathcal{O}_F$, and as in Step 3 of the proof of Lemma 3.45.7, $\nu$ dominates $R'$. So $(R', D_E)$ is a state of $E(t)$. Finally $R_E \subseteq R'$. If $a \mid b$ in $R_E$, then $b/a \in R_E \subseteq R'$, so $a \mid b$ in $R'$. A unit of $R_E$ is a unit of $R'$ by rule (D). $\square$
+
 ### What this section does not prove
 
 - It does not prove M($F$) for a field $F$ where no dense subfield $E$ with M($E$) and with $F/E$ separably generated is known. The theorem moves M from $E$ to $F$; it does not make M. In this section M is proved only for $k(u)$ with the $u$-adic valuation and for the fields that Theorem 3.45.12 gives from it, as in Examples 3.45.13 and 3.45.14.
@@ -318,6 +332,8 @@ In Example 3.45.14 the answer is yes, because another base exists. We do not kno
 - Lemma 3.45.11 is known. We give the proof, with Krasner's lemma (Volume 5, Lemma 4.10.1) as input.
 - Lemmas 3.45.7, 3.45.8 and 3.45.9, Proposition 3.45.10 and Theorem 3.45.12 are a result of this project. The proofs are new, and they are not yet in a journal. They are new only in the sense of the part "Relation to the literature": each step of the proof of Theorem 3.45.12 is in [KK09], and the statement with M($E$) for a general base was not found there. The proofs use the cited facts on henselizations. The proofs were read inside the project only. An outside expert has not yet read them.
 - Examples 3.45.13 and 3.45.14 are computed by hand. Remark 3.45.15 follows from [KK09, Lemma 3.12]. Question 3.45.16 is open.
+- Lemma 3.45.17 is elementary. It states Steps 2 and 4 of the proof of Proposition 3.45.10 as a lemma.
+- A reading inside the project (research notes, full-reading-2-chapter3) checked the facts (a) to (f) and their two consequences, Lemmas 3.45.5 to 3.45.9, Proposition 3.45.10 and Lemma 3.45.11 line by line. It found no false step. It did not compare the quoted facts with the sources. Lemma 3.45.17 was added after this reading, at its request. An outside expert has not read these proofs.
 - Only Definition 3.45.4 and parts 1 to 3 of Lemma 3.45.5 are in Lean, and the map has no nodes for the new statements yet.
 
 ### Notes and references

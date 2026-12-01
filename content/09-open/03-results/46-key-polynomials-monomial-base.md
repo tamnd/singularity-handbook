@@ -227,7 +227,7 @@ Quasi-finite depth $r$: (1) for $n < r$ gives the admissible sequence $Q_1, \dot
 
 There is no condition on $p$. We call (A) *case (a)* and (P) *case (b)*. The transcendence defect $m + 1 - \operatorname{rr}\Gamma$ of $(E/k, \nu)$ is 0 in case V and 1 in cases (a) and (b).
 
-Status: a result of this project, with cited input ([Kuh10, Theorem 1.1], [Nar21], [NN, Section 7]). The proof is new, and it is not yet in a journal.
+Status: a result of this project, with cited input ([Kuh10, Theorem 1.1], [Nar21], [NN, Section 7]). The proof is new, and it is not yet in a journal. Reading status: a reading inside the project (research notes, full-reading-2-chapter3) checked the proof line by line, with the index computation and the induction, given the quoted results, and found no false step. An outside expert has not read it.
 
 This statement is not in Lean.
 
@@ -246,7 +246,7 @@ $$\nu(f) = \min_j(\nu(b_j) + j\beta).$$
 2. If $\psi$ is as in (1) and $\psi' \in K_0[y]$ is monic of degree $d$ with $\nu(\psi' - \psi) \ge \beta$, then $\nu(f) = \min_j(\nu(b'_j) + j\beta)$ for the $\psi'$-expansion $f = \sum_j b'_j\psi'^j$.
 3. $S(d)$ contains elements $> \alpha_f$.
 
-Status: a result of this project, with cited input ([Kuh10, Theorem 1.1], [Nar21], [NN, Section 7]). The proof is new, and it is not yet in a journal.
+Status: a result of this project, with cited input ([Kuh10, Theorem 1.1], [Nar21], [NN, Section 7]). The proof is new, and it is not yet in a journal. Reading status: a reading inside the project (research notes, full-reading-2-chapter3) checked the proof line by line, properties (1) to (3) of $\alpha_f$, given the quoted results, and found no false step. An outside expert has not read it.
 
 This statement is not in Lean.
 
@@ -322,7 +322,7 @@ have the values $\frac32$ and $\frac72$, because $2\lambda \ne 0$. Section 3.47 
 
 ### Status
 
-The lemmas of the elementary chain (Lemmas 3.46.8 to 3.46.10, Proposition 3.46.11 and Lemma 3.46.12) are proved here with elementary arguments. Lemma 3.46.6 uses the generalized stability theorem of Kuhlmann. Lemma 3.46.13, Proposition 3.46.14, Theorem 3.46.15 and Proposition 3.46.16 use the structure theory of MacLane-Vaquié chains in the form of Nart [Nar21] (Theorem 3.46.4) and the lemma of Nart and Novacoski on the henselization (Theorem 3.46.5). We checked the statements that we quote against the arXiv versions of these papers, but not their proofs. The examples are computed by hand. An outside expert has not yet read the result.
+The lemmas of the elementary chain (Lemmas 3.46.8 to 3.46.10, Proposition 3.46.11 and Lemma 3.46.12) are proved here with elementary arguments. Lemma 3.46.6 uses the generalized stability theorem of Kuhlmann. Lemma 3.46.13, Proposition 3.46.14, Theorem 3.46.15 and Proposition 3.46.16 use the structure theory of MacLane-Vaquié chains in the form of Nart [Nar21] (Theorem 3.46.4) and the lemma of Nart and Novacoski on the henselization (Theorem 3.46.5). We checked the statements that we quote against the arXiv versions of these papers, but not their proofs. The examples are computed by hand. A reading inside the project (research notes, full-reading-2-chapter3) checked Definition 3.46.1, Lemma 3.46.2, the uses of the quoted Theorem 3.46.4, the property (P), Theorem 3.46.15 and Proposition 3.46.16 line by line, given the quoted results. It found no false step. It did not compare the quoted results with the sources. An outside expert has not yet read the result.
 
 ### Notes and references
 

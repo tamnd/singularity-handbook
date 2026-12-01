@@ -259,7 +259,7 @@ The proof uses only two properties of $\mu_r$: $\mu_r \le \nu$, and the inequali
 4. The sequence $(a_r)_{r \ge r_1}$ and $t$ satisfy the conditions (i), (ii) and (iii) of Lemma 3.52.11 for the restriction of $\nu$ to $k(x, t)$. So $((t, x), \nu)$ is analytically bounded, with the bound $C_0 = \lambda$ and $C_i = \nu(x_i) + \lambda - \nu(t)$, and part 2 of Lemma 3.52.11 holds.
 5. The extension $k(x, t)/k(x)$ is immediate: $\nu(k(x, t)^\times) = w(\mathbb{Z}^m)$, and the residue field of $k(x, t)$ is $k$.
 
-Status: a result of this project, with cited input ([Kap42, Theorem 3] and [Kuh10, Theorem 1.1], through Volume 5, Corollary 4.5.6). The proof is new, and it is not yet in a journal. Parts 1 and 3 are standard facts on pseudo Cauchy sequences [Kap42], and we prove them.
+Status: a result of this project, with cited input ([Kap42, Theorem 3] and [Kuh10, Theorem 1.1], through Volume 5, Corollary 4.5.6). The proof is new, and it is not yet in a journal. Parts 1 and 3 are standard facts on pseudo Cauchy sequences [Kap42], and we prove them. Reading status: a reading inside the project (research notes, full-reading-2-chapter3) checked the proof line by line, parts 1 to 5, with Lemmas 3.52.1, 3.52.8 and 3.52.11 and Theorem 3.52.6, and found no false step. An outside expert has not read it.
 
 This statement is not in Lean.
 
@@ -527,7 +527,7 @@ In Problem 3.52.19 the exponents $q_s$ of $t$ have the finite limit $1$, and $\L
 
 - Lemmas 3.52.1, 3.52.2 and 3.52.8 are known or elementary. We give the proofs.
 - Lemmas 3.52.4, 3.52.5, 3.52.9, 3.52.10 and 3.52.11 and Theorem 3.52.6 are a result of this project. The proofs are new, and they are not yet in a journal. They use the facts (a) and (b) of Section 3.45 and Lemma 3.45.11. In the one variable immediate case a statement of the kind of Theorem 3.52.6 follows from [KV] (Remark 3.52.15).
-- Lemma 3.52.12 is a result of this project, with cited input [Kap42, Theorem 3] and [Kuh10, Theorem 1.1] through Volume 5, Corollary 4.5.6.
+- Lemma 3.52.12 is a result of this project, with cited input [Kap42, Theorem 3] and [Kuh10, Theorem 1.1] through Volume 5, Corollary 4.5.6. A reading inside the project (research notes, full-reading-2-chapter3) checked it line by line, with Lemmas 3.52.1, 3.52.2, 3.52.4, 3.52.5, 3.52.8, 3.52.9, 3.52.10 and 3.52.11 and Theorems 3.52.6 and 3.52.13. It found no false step. An outside expert has not read these proofs.
 - Theorem 3.52.13 and Corollary 3.52.14 are a result of this project, with cited input through Propositions 3.50.5 and 3.50.7.
 - Examples 3.52.16 to 3.52.18 are computed by hand. The values $\delta(y^{(j)})$ of Example 3.52.17 were also checked by a short computation.
 - Problem 3.52.19 is decided. The answer is yes, by Theorem 3.52.23.
