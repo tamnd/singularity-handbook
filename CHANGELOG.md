@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Changed
+
+- Volume 9, Sections 6.16 and 6.20: the tie under automorphisms. Proposition 6.16.20 proves that a map of the field with a uniform gain of value keeps the distance to the $p$-th powers, the set of the tie and the kind of the tie, and that the automorphisms of Theorem 6.11.5 are such maps. Lemma 6.16.21 and Proposition 6.16.22 give the exact condition for an automorphism that adds a spectator coordinate to the first coordinate. Proposition 6.20.20 and Remark 6.20.21 apply this to the tower family: the translation $t \mapsto t + z$ is an automorphism that maps an element with no tie to an element with a mixed tie, so the tie depends on the series description. The text no longer says that the invariance under the automorphisms of Theorem 6.11.5 is not known.
+
 ## [0.8.12] - 2026-12-01
 
 ### Added
@@ -14,7 +18,6 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ### Changed
 
-- Volume 9, Sections 6.16 and 6.20: the tie under automorphisms. Proposition 6.16.20 proves that a map of the field with a uniform gain of value keeps the distance to the $p$-th powers, the set of the tie and the kind of the tie, and that the automorphisms of Theorem 6.11.5 are such maps. Lemma 6.16.21 and Proposition 6.16.22 give the exact condition for an automorphism that adds a spectator coordinate to the first coordinate. Proposition 6.20.20 and Remark 6.20.21 apply this to the tower family: the translation $t \mapsto t + z$ is an automorphism that maps an element with no tie to an element with a mixed tie, so the tie depends on the series description. The text no longer says that the invariance under the automorphisms of Theorem 6.11.5 is not known.
 - Volume 1, Theorem 4.4.9 now has a proof of part 2 and of the uniqueness in part 1 for each field of characteristic $p$, and the Lean line names all three parts for each such field. Proposition 5.2.6 is in Lean for each complete Noetherian local ring.
 - Volume 9, Section 3.64: items 2, 4, 5 and 6 of the open list point to Section 3.65. Item 2 says that the stop at the point $7$ is a property of the germs $W^\rho$, $V^\rho$ and $U^\rho$, item 4 states the cancelled sub-case with the coefficients at $N_2$, item 5 cites the proof under hypotheses of Theorem 3.65.5, and item 6 is now the third rise on the branches with $\pi \ne 0$ and $\rho \ne 0$, which exist. The text after Corollary 3.64.10 and Remark 3.64.11 point to Section 3.65. Section 3.51 points to Section 3.65 in its open list.
 - Volume 9, Section 6.19 names the Lean declarations for Lemma 6.19.4, for the linear algebra of Theorem 6.19.5, part 1, and for Lemma 6.19.6. They are in `Singularity/Valuation/NormCosets.lean` and `Singularity/Valuation/NormDimensionTwo.lean` of the Lean repository, for an ultrametric norm on a vector space over a field with a valuation. The norm of the differentials and the distances are not in Lean.
