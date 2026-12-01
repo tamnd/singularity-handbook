@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Changed
+
+- Volume 9, Sections 6.16 and 6.20: the tie under automorphisms. Proposition 6.16.20 proves that a map of the field with a uniform gain of value keeps the distance to the $p$-th powers, the set of the tie and the kind of the tie, and that the automorphisms of Theorem 6.11.5 are such maps. Lemma 6.16.21 and Proposition 6.16.22 give the exact condition for an automorphism that adds a spectator coordinate to the first coordinate. Proposition 6.20.20 and Remark 6.20.21 apply this to the tower family: the translation $t \mapsto t + z$ is an automorphism that maps an element with no tie to an element with a mixed tie, so the tie depends on the series description. The text no longer says that the invariance under the automorphisms of Theorem 6.11.5 is not known.
+
 ## [0.8.12] - 2026-12-01
 
 ### Added

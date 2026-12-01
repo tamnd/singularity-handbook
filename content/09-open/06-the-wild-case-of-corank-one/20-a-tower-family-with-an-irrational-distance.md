@@ -321,6 +321,43 @@ This statement is not in Lean.
 
 (3) We give no proof of these values. $\square$
 
+### The translation by the spectator coordinate
+
+**Proposition 6.20.20 (the translation $t \mapsto t + z$).** Let $g$ be as in Theorem 6.20.15, and let $\mathbb{F} = \mathbb{F}_0\langle z\rangle$ with $J = \{1\}$ and the weight $w = \alpha$, as in Proposition 6.20.17, part 1. Let $\delta_t$ be the number $\delta_T$ of Section 6.16, before Lemma 6.16.21, for the rational coordinate system $(T, X) = (t, x)$ of $\mathbb{F}_0$.
+
+1. $\delta_t = \alpha$.
+2. There is exactly one automorphism $\Psi$ of the valued field $\mathbb{F}$ over $k$ with $\Psi(t) = t + z$, $\Psi(x) = x$ and $\Psi(z) = z$.
+3. $A(t) = \{0\}$, so $t$ has no tie. $A(\Psi(t)) = A(t + z) = \{0, 1\}$, a mixed tie.
+4. There is no real number $\varepsilon > 0$ with $\nu(\Psi(h) - h) \ge \nu(h) + \varepsilon$ for each $h \in \mathbb{F}$. More exactly, for each $b \in \mathbb{F}_0$ the element $h = t - b^p$ has $\nu(\Psi(h) - h) \le \alpha$, and $\sup_{b \in \mathbb{F}_0}\nu(t - b^p) = \alpha$.
+5. $\Psi$ is not one of the automorphisms $\varphi_\delta$ of Theorem 6.11.5, for any finite $p$-basis of $\mathbb{F}$.
+6. Let $w'$ be a real number that is not rational, and let $\mathbb{F}_0\langle z\rangle$ have the weight $w'$. If $w' > \alpha$, then there is an automorphism of this valued field over $k$ that maps $t$ to $t + z$ and fixes $x$ and $z$. If $w' < \alpha$, then there is no such automorphism.
+
+Status: a result of this project; it has had one line by line check inside the project by a reader of the project who did not write it, and no false step was found after the repairs. The repairs are in the text: the isomorphism between the two algebraic closures in the proof of part 1, and the condition on $w'$ in part 6. No outside expert has read it, and it is not in a journal. It uses Theorem 6.20.15, Proposition 6.20.6, Theorem 6.20.10, Proposition 6.20.17, Lemma 6.10.1, part 5, Proposition 6.16.3 and Propositions 6.16.20 and 6.16.22, with their status.
+
+This statement is not in Lean.
+
+*Proof.* (1) The field $\mathbb{F}_0$ lies in $H$, and $\Omega_H$ is algebraically closed (Lemma 6.10.1, part 5). So the algebraic closure of $\mathbb{F}_0$ in $\Omega_H$ is an algebraic closure of $\mathbb{F}_0$ with an extension of the valuation. By the text before Lemma 6.16.21, the number $\delta_t$ can be computed in it. It contains $\widetilde{k(x)}$, the algebraic closure of $k(x)$ in $\Omega_H$, because $k(x) \subseteq \mathbb{F}_0$. So $\delta_t = \sup\{\nu(t - a) : a \in \widetilde{k(x)}\} = \operatorname{dist}(t, \widetilde{k(x)})$, and this is $\alpha$ by Proposition 6.20.6.
+
+(2) This is Proposition 6.16.22 with $w_0 = \alpha = \delta_t$.
+
+(3) The coefficients of $t$ in the series description are $c_0(t) = t$ and $c_a(t) = 0$ for $a \ne 0$. So $e_0(t) = d_0(t) = \alpha$ (Theorem 6.20.10), $e_a(t) = \infty$ for $a \ne 0$, and $A(t) = \{0\}$ by Lemma 6.16.7. The set $A(t + z)$ is $\{0, 1\}$ by Proposition 6.20.17, part 2.
+
+(4) Let $b \in \mathbb{F}_0$ and $h = t - b^p$. Then $\Psi(h) - h = z - (\Psi(b) - b)^p$. The coefficient of a $p$-th power at the index $1$ is $0$ (Proposition 6.16.3, part 4), and the coefficient maps are additive. So the coefficient of $\Psi(h) - h$ at the index $1$ is $1$, and $\nu(\Psi(h) - h) \le \nu(1) + w = \alpha$ by Proposition 6.16.3, part 3. By Theorem 6.20.10, $\sup_b\nu(t - b^p) = d_0(t) = \alpha$. So for each $\varepsilon > 0$ there is $b$ with $\nu(h) > \alpha - \varepsilon$, and then $\nu(\Psi(h) - h) \le \alpha < \nu(h) + \varepsilon$.
+
+(5) Each $\varphi_\delta$ satisfies the inequality of Theorem 6.11.5 with a real number $\varepsilon > 0$, and by part 4 the map $\Psi$ does not. This follows also from part 3 and Proposition 6.16.20, part 3.
+
+(6) The number $\delta_t = \alpha$ does not depend on the weight (the text before Lemma 6.16.21). So this is Proposition 6.16.22 for the weight $w'$. $\square$
+
+**Remark 6.20.21 (the tie depends on the series description).** Let $\mathbb{F}$ and $\Psi$ be as in Proposition 6.20.20.
+
+1. The field $\Psi(\mathbb{F}_0)$ is the closure of $k(t + z, x)$ in $\mathbb{F}$, and $\Psi$ carries the series description $\mathbb{F} = \mathbb{F}_0\langle z\rangle$ to a second series description of the same field, with the base field $\Psi(\mathbb{F}_0)$, the rational coordinate system $(t + z, x)$ of the base field, the same spectator coordinate $z$ and the same weight. In the second description the coefficient maps are $\Psi \circ c_a \circ \Psi^{-1}$, and the element $t + z = \Psi(t)$ has the one coefficient $t + z$ at the index $0$. So it has no tie there, as $t$ has no tie in the first description.
+2. Theorem 6.16.10 decides an element if the element has no tie in one series description of the field over a base field with (UP). Part 1 shows that the set of the elements with a tie depends on the series description. So for an element with a tie there is a question: does the same field have a series description, over a base field with (UP), in which the element has no tie? For $t + z$ the answer is yes. This gives a fourth proof of $t + z \in \mathcal{S}(\mathbb{F})$, after the proofs of Proposition 6.20.17, part 3: $t \in \mathcal{S}(\mathbb{F})$ by Proposition 6.11.11, part 4, for the rational coordinate system $(t, x, z)$, and $\Psi$ maps $\mathcal{S}(\mathbb{F})$ onto $\mathcal{S}(\mathbb{F})$ by Proposition 6.11.11, part 1.
+3. A series description that comes from the first one by a bijective map $\varphi$ with a number $\varepsilon$ as in Proposition 6.16.20 does not help: by parts 2 and 5 of that proposition, an element has a tie in the one if and only if it has a tie in the other.
+
+Status: elementary, with Propositions 6.20.20, 6.16.20 and 6.11.11. It is new in this text. It had one line by line check inside the project by a reader of the project who did not write it, and no false step was found. The first sentence of part 1 is new in the text and had no check by a second person.
+
+This statement is not in Lean.
+
 ### What this section does not prove
 
 - It does not prove (UP) for any $m \ge 3$. Problem 6.11.13 and Problem 6.1.2 stay open. It does not prove local uniformization or resolution of singularities in any new case. The fields $F = k(x, t)$ of this section have HR($F$) trivially, as the fields of Section 6.10.
@@ -340,6 +377,7 @@ This statement is not in Lean.
 - The positive answer to Problem 6.19.26 (Theorem 6.20.15) rests on the one check above. It uses Lemma 6.10.1, part 5, which had no check by a second person, and Lemmas 6.10.5, 6.10.6 and 6.10.7. It does not use Proposition 6.6.5, Corollary 6.8.10 or Section 6.19.
 - The check took these statements of other sections as given, with their status, and did not read their proofs again: Corollary 6.8.10, Proposition 6.11.11, part 4, Remark 6.11.14, part 2, Proposition 6.16.4, Lemma 6.16.7, Theorem 6.16.10, Remark 6.16.11, Proposition 6.16.19, part 2, Proposition 6.19.3, Lemma 6.19.6 and Lemma 6.19.27, part 3. It read Lemmas 6.10.5, 6.10.6 and 6.10.7 and Definition 6.11.7.
 - Example 6.20.19, part 3, gives values computed inside the project with exact arithmetic; they are not proved in this text.
+- Proposition 6.20.20 and Remark 6.20.21 are results of this project. They had one line by line check inside the project by a reader of the project who did not write them, and no false step was found after the repairs, which are in the text. This check was not the check of the other statements of this section. It took the statements of this section and of Sections 6.10, 6.11 and 6.16 that it uses as given, with their status.
 - No statement of this section is in Lean, and the map has no nodes for them.
 
 ### Notes and references
