@@ -28,7 +28,7 @@ For $g \in K[X]$ and $k \ge 0$ we write $g_k = g^{[k]}$ for the Hasse derivative
 2. The function $w(y) = v(y^p)/p$ is a valuation of $L$ that extends $v$, and it is the only valuation of $L$ that extends $v$. Its values lie in $\frac{1}{p}\Gamma \cup \{\infty\}$, so $w$ has rank one.
 3. For each $h \in K$ we have $p\,w(\theta - h) = v(f - h^p)$, and this number is finite.
 
-Lean: `Singularity.valuation_sub_algebraMap_pow` (part 3, in multiplicative notation: $w(\theta - h)^p = v(f - h^p)$ for each extension $w$ of $v$ with the same group of values). Parts 1 and 2 are not in Lean.
+Lean: `Singularity.finrank_adjoin_eq_of_pow` (part 1: $[K(\theta) : K] = p$ if $\theta \notin K$), `Singularity.exists_aeval_eq_of_mem_adjoin` and `Singularity.aeval_ne_zero_of_natDegree_lt` (part 1: each element of $K[\theta]$ is $g(\theta)$ with $\deg g < p$, and $g(\theta) \ne 0$ if $g \ne 0$), `Singularity.exists_pow_eq_algebraMap_of_mem_adjoin` (part 1: $y^p \in K$ for each $y \in K[\theta]$), `Singularity.valuation_eq_of_adjoin_eq_top` (part 2: if $L = K[\theta]$, two valuations of $L$ that extend $v$ are equal), `Singularity.exists_valuation_pow_eq_of_mem_adjoin` (part 2: for each extension $w$ of $v$ and each $y \in K[\theta]$, the value $p\,w(y)$ lies in $\Gamma$), `Singularity.valuation_sub_algebraMap_pow` (part 3, in multiplicative notation: $w(\theta - h)^p = v(f - h^p)$ for each extension $w$ of $v$ with the same group of values). The existence of the extension $w$ in part 2 is not in Lean. The Lean statements take $w$ as a hypothesis, because a group of values in multiplicative notation need not contain the $p$-th roots of its elements.
 
 *Proof.* 1. A monic factor of $X^p - f = (X - \theta)^p$ in $K[X]$ of degree $j$ with $0 < j < p$ is $(X - \theta)^j$. Its coefficient of $X^{j - 1}$ is $-j\theta$. If it lies in $K$, then $\theta \in K$, because $j$ is invertible in $K$, and then $f = \theta^p \in K^p$. This is false. So $X^p - f$ is irreducible, and $1, \theta, \dots, \theta^{p - 1}$ is a basis of $L$ over $K$. This gives the form $g(\theta)$, and $g(\theta) \ne 0$ for $g \ne 0$ of degree less than $p$, because $X^p - f$ is the minimal polynomial of $\theta$. For $y = \sum_ic_i\theta^i$ we have $y^p = \sum_ic_i^pf^i \in K$, because the map $y \mapsto y^p$ is additive in characteristic $p$.
 
@@ -65,7 +65,7 @@ The proof uses only that $\bar{u}$ is a $p$-th power. The rank one is not used h
 1. The residue field $Lw$ is $Kv$, so $f(L/K) = 1$.
 2. We have $\Gamma \subseteq \Gamma_w \subseteq \frac{1}{p}\Gamma$, and $e(L/K)$ is $1$ or $p$.
 
-This statement is not in Lean.
+Lean: `Singularity.exists_valuation_sub_lt_one_of_mem_adjoin` (part 1, in an elementary form: if $Kv$ is perfect, each $y \in K[\theta]$ with $w(y) \ge 0$ has $r \in K$ with $w(y - r) > 0$, for each extension $w$ of $v$; the form for one $y$ with $y^p \in K$ is `Singularity.exists_valuation_sub_lt_one_of_pow_eq`), `Singularity.exists_valuation_pow_eq_of_mem_adjoin` (part 2: $\Gamma_w \subseteq \frac{1}{p}\Gamma$, elementwise) and `Singularity.relIndex_valueGroup_eq_one_or_eq` (part 2: $e(L/K)$ is $1$ or $p$, under the hypotheses that $v$ has rank one, in the form `MulArchimedean`, that $L = K[\theta]$ and that $f$ is not a $p$-th power). The Lean statements use a multiplicative valuation. The index is the index of the value group of $v$ in the value group of the restriction of $w$ to $K[\theta]$. The map of residue fields is not constructed in Lean.
 
 *Proof.* 1. Let $y \in \mathcal{O}_w$, with residue $\bar{y} \in Lw$. By Lemma 4.6.1, $y^p \in K$ and $v(y^p) = pw(y) \ge 0$, so $y^p \in \mathcal{O}_v$, and the residue of $y^p$ is $\bar{y}^p$. So $\bar{y}^p$ lies in $Kv$. Since $Kv$ is perfect, $\bar{y}^p = b^p$ for some $b \in Kv$. Then $(\bar{y} - b)^p = 0$ in the field $Lw$, so $\bar{y} = b \in Kv$. Thus $Lw = Kv$.
 
@@ -157,7 +157,7 @@ The case $\Lambda = \infty$ has a second proof. Then $(h_\nu)$ is a Cauchy seque
 1. The supremum $\delta(f)$ is a maximum if and only if $L/K$ is not immediate. In this case $e(L/K) = p$ and $f(L/K) = 1$.
 2. Assume that $\delta(f)$ is not a maximum and that $(K, v)$ is henselian. Then the defect $d(L/K) = [L : K]/(e(L/K)f(L/K))$ of Volume 3, Definition 3.2.1, is $p$.
 
-This statement is not in Lean.
+Lean: `Singularity.relIndex_valueGroup_eq_iff_exists` (part 1: $e(L/K) = p$ if and only if $\delta(f)$ is a maximum, under the hypotheses of `Singularity.relIndex_valueGroup_eq_one_or_eq`), `Singularity.relIndex_valueGroup_eq_one_of_not_exists` (part 1: $e(L/K) = 1$ if $\delta(f)$ is not a maximum) and `Singularity.exists_valuation_sub_lt_one_of_mem_adjoin` (part 1: the residue field does not grow, so $f(L/K) = 1$ in an elementary form). Part 2 is not in Lean, because the defect of Volume 3, Definition 3.2.1, and henselian fields are not defined in the Lean project.
 
 *Proof.* 1. If $\delta(f)$ is a maximum, then $e(L/K) = p$ by Theorem 4.6.6, part 1, so $L/K$ is not immediate. If $\delta(f)$ is not a maximum, then $L/K$ is immediate by Theorem 4.6.6, part 2. The residue degree is $1$ by Lemma 4.6.4.
 
