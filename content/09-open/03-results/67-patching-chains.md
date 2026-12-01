@@ -66,7 +66,7 @@ As a pure statement of existence, each form of "find a good pair" is equivalent 
 
 For an admissible pair, with $X = V_2$, $U = U_2$, the $\Gamma_i$ the irreducible components of $\Phi$ and $A = \alpha^{-1}(U_1)$, statement 1 is (A$^{\rm w}$), and $A \setminus U = B$.
 
-Lean: `Singularity.weakPatching_iff_not_hasBadChain` (the topological form, with a finite index type; a chain is the reflexive transitive closure of the relation of links). Also `Singularity.not_hasBadChain_of_weakPatching` (1 gives 2), `Singularity.weakPatching_of_not_hasBadChain` (2 gives 1, for closed sets $\Gamma_i$ without generic points), `Singularity.weakPatching_of_subset` (Corollary 3.67.5 (1)) and `Singularity.not_weakPatching_of_meets` (Corollary 3.67.5 (3)). The geometric reading, with schemes and valuations, is not in Lean.
+Lean: `Singularity.weakPatching_iff_not_hasBadChain` (the topological form, with a finite index type; a chain is the reflexive transitive closure of the relation of links). Also `Singularity.not_hasBadChain_of_weakPatching` (1 gives 2), `Singularity.weakPatching_of_not_hasBadChain` (2 gives 1, for closed sets $\Gamma_i$ without generic points), `Singularity.weakPatching_of_subset` (Corollary 3.67.5 (1)) and `Singularity.not_weakPatching_of_meets` (Corollary 3.67.5 (4)). The geometric reading, with schemes and valuations, is not in Lean.
 
 *Proof.* We use this fact: if $p \in \overline{\{\eta\}}$ and $p$ is in an open set $O$, then $\eta \in O$.
 
