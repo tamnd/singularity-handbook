@@ -51,6 +51,8 @@ The computations are exact. They use three methods. Method 1 is the programs of 
 
 [P]
 
+Lean, in part: `Singularity.EchoIdentities.n1_220`, `Singularity.EchoIdentities.n1_221`, `Singularity.EchoIdentities.n1_441` and `Singularity.EchoIdentities.n1_552` in `Singularity/Invariant/EchoIdentities.lean` prove the four coefficients at $N_1$ of the proof, and `Singularity.EchoIdentities.xi0_121_eq_zero`, `Singularity.EchoIdentities.xi0_242_eq_zero`, `Singularity.EchoIdentities.n1_221_eq_zero` and `Singularity.EchoIdentities.n1_552_eq_zero` prove parts 1 and 2, for a field of characteristic $3$, with the bounds on the supports and $\delta(N_1) \ge \frac73$ as hypotheses.
+
 *Proof.* By (T) the $a_i$ at $N_1$ are the coefficients of a simultaneously prepared coordinate, so a monomial $y^f$ of $a_i$ at $N_1$ with $|f| < \frac73 i$ has the coefficient $0$. By (G1), $[b_i]_{(f_0, f_1, r)}$ is a sum over the monomials $m$ of $a_i$ at $\xi_0$ with $|m| = f_0 + i$ and $m_1 = f_1$, with the factor $\binom{m_2}{r}\lambda^{m_2 - r}$. By the hypothesis, each such $m$ has $m_0 \ge 1$ and $m_2 \ge \lceil \frac i2 \rceil$.
 
 Step 1: $[b_1]_{(1, 1, r)} = 0$ for each $r$. Here $|m| = 2$ and $m_1 = 1$, so $m_0 + m_2 = 1$. But $m_0 \ge 1$ and $m_2 \ge 1$.
@@ -75,6 +77,8 @@ The proof uses $p = 3$ in two places: the binomial coefficients of Step 4 and th
 $$M = \lambda'^3A_4 + s'^3\lambda'A_1, \qquad [a_5]_{650}(N_2) = \lambda'^3\rho + 2s'M.$$
 [P]
 
+Lean, in part: `Singularity.EchoIdentities.M_formula` and `Singularity.EchoIdentities.n2_650_eq_rho_M` in `Singularity/Invariant/EchoIdentities.lean` prove the two equalities, for a field of characteristic $3$. The steps are models on the coefficients, and the support conditions are hypotheses.
+
 *Proof.* By (G2) at $N_2$, $a_4 = b_4 + (s'y_0y_1)^3b_1$, and $(5, 4, 0) - (3, 3, 0) = (2, 1, 0)$. So $M = [b_4]_{540} + s'^3[b_1]_{210}$. By (G5), $[b_4]_{540} = \lambda'^3A_4$ and $[b_1]_{210} = \lambda'A_1$. This is the first formula. In (G5), $A_5 = A_2 = 0$ by Lemma 3.66.2, whose hypotheses are part of (A), and $2s'\lambda'^3A_4 + 2s'^4\lambda'A_1 = 2s'M$. This is the second formula. $\square$
 
 ### The bound at the point 7 and at xi_2
@@ -86,6 +90,8 @@ $$M = \lambda'^3A_4 + s'^3\lambda'A_1, \qquad [a_5]_{650}(N_2) = \lambda'^3\rho 
 3. If the route reaches $\xi_2$ and there is no translation at $\xi_2$, then $\delta(\xi_2) \le 2L - 1 \le \frac32$.
 
 [P]
+
+Lean, in part: `Singularity.EchoIdentities.cancelled_subcase` and `Singularity.EchoIdentities.cancelled_subcase_M` in `Singularity/Invariant/EchoIdentities.lean` prove the first two sentences of part 1, for a field of characteristic $3$. `Singularity.EchoIdentities.slope_witnesses`, `Singularity.EchoIdentities.delta_N2_bounds`, `Singularity.EchoIdentities.delta_N2_three_fifths`, `Singularity.EchoIdentities.psi_540` and `Singularity.EchoIdentities.two_L_sub_one_le` prove the computations with fractions of parts 1 to 3. The values of $\delta$, $\mu$ and $L$ as invariants are not in Lean.
 
 *Proof.* (1) If $[a_5]_{650}(N_2) = 0$, then $2s'M = -\lambda'^3\rho \ne 0$ by Proposition 3.66.3. So $s' \ne 0$, $M \ne 0$, and $M = -\lambda'^3\rho/(2s')$. Modulo $3$, $-\frac12 = 1$, so $M = \lambda'^3\rho/s'$. By (T) at $N_2$, the $a_i$ at $N_2$ are the coefficients of a simultaneously prepared coordinate, so $\delta(N_2) \le |f|/i$ for each monomial $y^f$ of $a_i$ there. The monomial $(5, 4, 0)$ of $a_4$ has $|f|/4 = \frac94$, and the monomial $(6, 5, 0)$ of $a_5$ has $|f|/5 = \frac{11}5$. One of them is there. This gives the bounds for $\delta(N_2)$. The step $N_2 \to 6$ of the route is the divisorial step, so $\delta(6) = \delta(N_2) - 1 \le \frac54$ by Lemma 3.42.3. If $\xi_1 \to N_2$ is a rise, then Lemma 3.64.5 (1) gives $\delta(N_2) > \frac83 - \mu_2(\xi_1) \ge 2$. Its hypotheses are part of ours: (H) on the first cycle, $\delta(N_1) = \frac73$, $\delta(\xi_1) = 2$, $E(\xi_1) = \{0, 2\}$, $\lambda' \in k^*$ and (T) at $N_2$. If $\mu_2(\xi_1) \le \frac23$, then $\frac83 - \mu_2(\xi_1) \ge 2$, and there is no integer in $(2, \frac94]$.
 
@@ -137,6 +143,8 @@ So the tests of the children of $\xi_2$ in Proposition 3.65.9 (1) and in Proposi
 5. if $n = 1$, then $2\delta(\xi) - 3 \ge \mu_j(\xi)$ for a point step in the chart of $x_j$, and $2\delta(\xi) - 3 \ge \mu_j(\xi) + \mu_m(\xi)$ for a curve step with third index $m$. In particular $\delta(\xi) \ge \frac32$, and if $\delta(\xi) = \frac32$, then $\delta(\zeta_1) = 2$ and these $\mu$ are $0$.
 
 [P]
+
+Lean, in part: `Singularity.EchoIdentities.climb_bound` in `Singularity/Invariant/EchoIdentities.lean` proves the bound $\delta(\zeta_n) - 1 \le 2^n(\delta(\xi) - 1)$ of part 3 from the bound for each step, `Singularity.EchoIdentities.climb_depth_three_halves`, `Singularity.EchoIdentities.climb_depth_four_thirds`, `Singularity.EchoIdentities.climb_depth_seven_fifths` and `Singularity.EchoIdentities.climb_depth_seven_sixths` prove the bounds on $n$ for $\delta(\xi) = \frac32$, $\frac43$, $\frac75$ and $\frac76$, and `Singularity.EchoIdentities.climb_one_step` proves the last sentence of part 5. Parts 1, 2 and 4 and the bound for each step are not in Lean.
 
 *Proof.* (1) The rise starts at a point with $\delta \ge 2$ by Proposition 3.56.1. So some point after $\xi$, up to $\xi^{(3)}$, has $\delta \ge 2$.
 
@@ -265,7 +273,7 @@ The results are new in research note 122. Before this section was written, resea
 
 The check gave eleven fixes, which this section applies. (1) Corollary 3.66.6, Lemma 3.66.8, Theorem 3.66.12 and Remark 3.66.13 (4) are stated for branches through $k$-rational points, since Proposition 3.56.1, Theorem 3.42.4, Lemma 3.42.5, Proposition 3.42.6 and the facts of Section 3.56 are stated there. (2) The text after Theorem 3.66.12 gives the hypothesis $\delta(\zeta_n) = 2$ of Proposition 3.56.5, and says that (H2) excludes $n = 1$. (3) Corollary 3.66.6 and Theorem 3.66.12 treat the case $\omega(\xi_2) = 0$. (4) Part (3) of Theorem 3.63.6 is applied only as a condition, since its hypothesis covers the target of a third rise. (5) Remark 3.66.13 (3) says that $\delta(N_2) = \frac94$ occurs outside the main sub-case, so that Corollary 3.64.7 (1) does not cover these germs. (6) Lemma 3.66.2 states only the hypotheses that its proof uses. (7) The bound $\delta(\xi_2) \le \frac32$ is stated with the condition that there is no translation at $\xi_2$. (8) The table of Proposition 3.66.10 says that its node counts are with the memo, and the text gives the counts without it. (9) The memo has a proof, Lemma 3.66.9, and the test of the check. (10) Theorem 3.66.4 (1) gives $\delta(N_2) \le \frac94$ on every branch with $\rho \ne 0$, so $\delta(6) \le \frac54$ replaces Proposition 3.42.6 in Corollary 3.66.6. With Lemma 3.64.5 it also gives $\delta(N_2) \notin \mathbb Z$ when $\mu_2(\xi_1) \le \frac23$, and Theorem 3.66.12 gives this argument next to (F10). (11) Proposition 3.66.11 says that $1055$ nodes are at depth $4$, that $442$ of them are not leaves of type Z, D1 or F4, and that only $28$ of the $52$ nodes at depth $4$ with $\delta \in \mathbb Z_{\ge 2}$ and $\omega > 0$ have their children computed, while the other $24$ and $2$ at depth $3$ are covered by Lemma 3.42.5.
 
-Following the list of what the handbook needs in note 122a, Sections 3.64 and 3.65 point to this section in their open lists, Remark 3.65.10 (3) points to Theorem 3.66.4, and Remark 3.63.10 (1) points to Theorem 3.66.12. The remark that note 122a asks for after Corollary 3.64.7, on the value $\delta(N_2) = \frac94$, is Remark 3.66.13 (3) here, and item 4 of the open list of Section 3.64 points to it. None of the statements has a Lean proof. An outside expert has not yet read the result. Remark 3.30.21 stays open.
+Following the list of what the handbook needs in note 122a, Sections 3.64 and 3.65 point to this section in their open lists, Remark 3.65.10 (3) points to Theorem 3.66.4, and Remark 3.63.10 (1) points to Theorem 3.66.12. The remark that note 122a asks for after Corollary 3.64.7, on the value $\delta(N_2) = \frac94$, is Remark 3.66.13 (3) here, and item 4 of the open list of Section 3.64 points to it. The algebra of Lemma 3.66.2, Proposition 3.66.3, Theorem 3.66.4 and Proposition 3.66.7 (3) and (5) is in Lean, in `Singularity/Invariant/EchoIdentities.lean` (the declarations named there), with the steps as models on the coefficients and the support conditions as hypotheses. Corollary 3.66.6, Lemmas 3.66.8 and 3.66.9, the parts with the tag [C] and the values of the invariants are not in Lean. An outside expert has not yet read the result. Remark 3.30.21 stays open.
 
 ### Notes and references
 
