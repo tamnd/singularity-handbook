@@ -60,7 +60,7 @@ The first fact is a standard lemma. It makes explicit a point that the proof of 
 
 Node: SG00000081 · Lean: none yet
 
-*Proof.* The ring $R$ is excellent, so $T$ is finite over $R$ and $T \otimes_R R^*$ is the product of the completions $T_{\mathfrak{n}}^*$ over the maximal ideals $\mathfrak{n}$ of $T$. Each $T_{\mathfrak{n}}^*$ is a normal domain, since $T_{\mathfrak{n}}$ is normal and excellent. Inverting the nonzero elements of $R$ gives $L \otimes_K K^* \cong \prod_{\mathfrak{n}} L_{\mathfrak{n}}^*$, a product of fields, and $L^*$ is one of them. Let $L_s$ be the separable closure of $K$ in $L$ and $p^a = [L : L_s]$. Then $L_s \otimes_K K^*$ is a product of fields $F_i$, and $L \otimes_K K^* \cong \prod_i L \otimes_{L_s} F_i$. Each $A_i = L \otimes_{L_s} F_i$ has dimension $p^a$ over $F_i$, and $x^{p^a} \in F_i$ for each $x \in A_i$, because $L^{p^a} \subseteq L_s$. So each element of $A_i$ is a unit or nilpotent, and $A_i$ is local. It is reduced, as a factor of a reduced ring, so it is a field of degree $p^a$ over $F_i$. Hence each field $L_{\mathfrak{n}}^*$ has degree divisible by $p^a$ over $K^*$, and $[L^* : K^*] < p$ gives $a = 0$. $\square$
+*Proof.* The ring $R$ is excellent, so $T$ is finite over $R$ and $T \otimes_R R^*$ is the product of the completions $T_{\mathfrak{n}}^*$ over the maximal ideals $\mathfrak{n}$ of $T$. Each $T_{\mathfrak{n}}^*$ is a normal domain, since $T_{\mathfrak{n}}$ is normal and excellent. Inverting the nonzero elements of $R^*$ gives $L \otimes_K K^* \cong \prod_{\mathfrak{n}} L_{\mathfrak{n}}^*$, a product of fields, and $L^*$ is one of them. Let $L_s$ be the separable closure of $K$ in $L$ and $p^a = [L : L_s]$. Then $L_s \otimes_K K^*$ is a product of fields $F_i$, and $L \otimes_K K^* \cong \prod_i L \otimes_{L_s} F_i$. Each $A_i = L \otimes_{L_s} F_i$ has dimension $p^a$ over $F_i$, and $x^{p^a} \in F_i$ for each $x \in A_i$, because $L^{p^a} \subseteq L_s$. So each element of $A_i$ is a unit or nilpotent, and $A_i$ is local. It is reduced, as a factor of a reduced ring, so it is a field of degree $p^a$ over $F_i$. Hence each field $L_{\mathfrak{n}}^*$ has degree divisible by $p^a$ over $K^*$, and $[L^* : K^*] < p$ gives $a = 0$. $\square$
 
 **Theorem 3.21.7.** Assume $\mathrm{Emb}(\mathbb{P}^4)$, and let $p > 24$. Let $L$ be a function field of transcendence degree 4 over $k$ and $V$ a valuation ring of $L$ that contains $k$. Then there is a regular local ring $A$, essentially of finite type over $k$, with fraction field $L$ and dominated by $V$.
 
@@ -184,11 +184,11 @@ So the algorithm, run on $(x, 1)$, blows up the curve $V(x, z' - \psi)$, which i
 
 ### What is open
 
-1. $\mathrm{Emb}(\mathbb{P}^4)$, for each $p$. Theorem 3.21.7 needs it only in the local form of Lemma 3.21.2.
+1. $\mathrm{Emb}(\mathbb{P}^4)$, for each $p$. Theorem 3.21.7 needs it only in the local form of Lemma 3.21.2. Section 3.69 proves Theorem 3.21.7 with each input named, and its proof needs only the local monomialization $\mathrm{LM}_4$ of Definition 3.69.1, which $\mathrm{Emb}(\mathbb{P}^4)$ implies.
 2. Conjecture 3.21.8, patching of local uniformizations without a finite set in dimension 4. No proof by patching is known, also in characteristic 0. With it and $\mathrm{Emb}(\mathbb{P}^4)$, Corollary 3.21.9 gives Target T.
 3. Whether (TP) in Theorem 3.21.11 can be replaced by tameness of $\pi$ along the branch divisor.
 4. An effective bound $N(4, d)$ in Theorem 3.21.12 for small $d$.
-5. A first genuine failure of maximal contact, in the sense of Narasimhan, for germs of order less than $p$ after blowups. Example 3.21.14 is not one.
+5. A first genuine failure of maximal contact, in the sense of Narasimhan, for germs of order less than $p$ after blowups. Example 3.21.14 is not one. Section 3.69 gives a lab test that someone else can run again. It finds no failure of maximal contact in the sense of Hironaka on its germs, but the runs after blowups are limited by the precision.
 
 ### Status
 
