@@ -6,6 +6,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ### Changed
 
+- Volume 4, Lemma 3.1.7 and Theorem 3.1.8: the Lean lines now name the declarations for part 4 of the lemma in a length form and for the algebra of Steps 3 and 4 of the proof of part 2 of the theorem. They are in `Singularity/Surface/BlowupCurveMultiplicity.lean` of the Lean repository. The decomposition over the points of $C'$, the geometric facts of the steps and the conclusion on simple normal crossings are not in Lean.
 - Volume 9, Sections 3.51, 3.62, 3.64, 3.65 and 3.66 name the Lean declarations for Lemma 3.51.3 and for the algebra of the parts with the tag [P]: the echo identity, the support formulas, Lemma 3.66.2, Proposition 3.66.3 and the bounds with fractions. They are in `Singularity/Invariant/EchoIdentities.lean` of the Lean repository, with the steps as models on the coefficients and the support conditions as hypotheses. The parts with the tag [C], the rule and the values of the invariants are not in Lean.
 
 ## [0.8.20] - 2026-12-01
