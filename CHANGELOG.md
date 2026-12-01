@@ -4,8 +4,14 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 5, Section 4.5 (milestone S10, Target T1): Lemmas 4.5.20 and 4.5.21, Theorem 4.5.22, Proposition 4.5.23, Theorem 4.5.24 and Remark 4.5.25. They give a second proof that the henselization $K$ of the monomial field is algebraically maximal and that each pseudo Cauchy sequence in $K$ with no limit is of transcendental type. The proof uses a normal form for Artin-Schreier equations, Hensel's lemma, the $p$-basis of Lemma 4.5.2, a Sylow subgroup and the theorem of Ostrowski, and it does not use [Kuh10, Theorem 1.1]. The claim that $K$ is defectless still rests on [Kuh10, Theorem 1.1]. An outside expert has not read the proof. The new statements are not in Lean.
+
 ### Changed
 
+- Volume 5, Section 4.5 (milestone S10, Target T1): the setting says that the second proof also uses that $k$ is algebraically closed. A paragraph after Corollary 4.5.6 points to Theorem 4.5.24 and says which claim still needs [Kuh10]. The status list and the references name the new items.
+- Volume 9, Chapter 4 (milestone S10, Target T1): Step 0 of the proof of Theorem 4.4.2 now says why $\beta_1$ and $\beta_J$ are finite elements of $\Gamma$, and why no separate case for $\lambda \notin \mathbb{Q}\Gamma$ is needed. Item 4 of the input list of Section 4.1 points to Volume 5, Theorem 4.5.24.
 - Volume 3, Theorem 3.1.2: the Lean line now names the fundamental inequality for several extensions in each rank when the valuation rings are pairwise independent, from `Singularity/Valuation/FundamentalInequalityIndependent.lean` of the Lean repository. The case of two rings with a common proper overring, which needs the reduction through the coarsening, is still not in Lean.
 - Volume 4, Lemma 1.1.3: the Lean line now names the algebraic form of part 1 from tamnd/singularity-lean#528, the cover of the blowup by the charts $D_+(f_i t)$.
 - Volume 4, Lemma 3.1.7 and Theorem 3.1.8: the Lean lines now name the declarations for part 4 of the lemma in a length form and for the algebra of Steps 3 and 4 of the proof of part 2 of the theorem. They are in `Singularity/Surface/BlowupCurveMultiplicity.lean` of the Lean repository. The decomposition over the points of $C'$, the geometric facts of the steps and the conclusion on simple normal crossings are not in Lean.
