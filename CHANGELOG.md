@@ -4,7 +4,21 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.8.19] - 2026-12-01
+
+### Added
+
+- Volume 0, Section 5.1 describes edition 0.8.19.
+- Volume 9, Section 4.2 (milestone S10, Target T1): Lemma 4.2.33 proves $\mathrm{dist}(u^p, K_0) = p\,\mathrm{dist}(u, K_0)$ over a monomial base in cut form, and Lemma 4.2.34 gives the exact Artin-Schreier distance $\mu/p$ for $\mu \le 0$. Lemmas 4.2.35 and 4.2.36 and Corollary 4.2.37 give the finite reduction and a ramified root from a finite truncation, with no infinite reduction and no hypothesis on the distance. Lemma 4.2.39 gives a uniform error bound from one fixed element. Lemma 4.2.40, Proposition 4.2.41 and Remark 4.2.42 give a route that does not use Kaplansky's Theorem 3 (tamnd/singularity-handbook#614).
+- Volume 9, Section 4.3: Corollary 4.3.12 gives the exact distance of $T$. Lemma 4.3.13 is the correct form of the base change claim, and Example 4.3.14 shows that the set of values $\nu(t - K')$ can change (#614).
+- Volume 9, Section 4.4: Lemma 4.4.11 proves that $K' = k(x^{\Gamma'})$ is a monomial base. Remark 4.4.12 explains the use of $t \in H$ in Sub-case 2b (#613).
+- Volume 9, Section 4.5: Lemma 4.5.16 proves the standard fact (St1) with the ramification character. Remark 4.5.17 uses $A_4$ with $p = 2$ to show why the chain is built after the base change. Lemma 4.5.18 is a second proof of the perturbation lemma without $m \ge 2$, Theorem 3.52.6 or Lemma 3.52.12 (#613).
+- Volume 9, Section 4.6: Lemmas 4.6.10 to 4.6.14, Theorem 4.6.15 and Proposition 4.6.16 give a second proof of the property M that does not use Theorem 3.47.2. Remark 4.6.18 says that the proof gives henselian rationality with a monomial basis. Example 4.7.6 computes a good ring by the second route (#615).
+
 ### Changed
+
+- Volume 9, Remark 4.6.3 (2) now says that the proof of [KV, Theorem 14.5] assumes a transcendental approximation type, and why this holds in Part 4.
+- Volume 9, Sections 4.5 to 4.7: the standard fact (St1) now points to Lemma 4.5.16, and Proposition 4.6.2 cites Lemma 4.5.18 in place of $m \ge 2$.
 
 - Volume 3, Lemma 3.1.5: the Lean line now names `Singularity.ValuationSubring.exists_one_lt_valuation_forall_lt_one_of_comap_eq`, `Singularity.ValuationSubring.exists_approx_one_of_comap_eq`, `Singularity.ValuationSubring.exists_one_lt_valuation_forall_lt_one` and `Singularity.ValuationSubring.exists_approx_one_of_not_le`. Part 1 is in Lean for each rank, and part 2 is in Lean with archimedean value groups, without a hypothesis on $x$.
 - Volume 3, Theorem 3.1.2: the Lean line now names `Singularity.ValuationSubring.exists_valuation_lt_one_forall_one_lt`, `Singularity.ValuationSubring.exists_valuation_sub_one_lt_one_forall_lt_one` and `Singularity.ValuationSubring.exists_approx_one_of_comap_eq`, the approximation step for incomparable valuation rings. The inequality for $g \ge 2$ is still not in Lean.
