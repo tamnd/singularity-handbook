@@ -104,7 +104,7 @@ Step 7. Theorem 3.47.2 (3) gives M($E'$). The field $F$ is a finite extension of
 
 **Lemma 3.50.6 (good rings from M).** Let $(F, \nu)$ be in the Setting, and assume M($F$). Let $A \subseteq F$ be a local ring, essentially of finite type over $k$ and dominated by $\nu$. The case $A = k$ is allowed. Let $Z \subset F^\times$ be a finite set. Then there is a good ring $R$ of $F$ with parameters $(x, t)$ such that $A \subseteq R$ and each $z \in Z$ is $z = x^{a(z)}u_z$ with $a(z) \in \mathbb{Z}^m$ and $u_z \in R^\times$. In addition $a(z) \in \mathbb{N}^m$ if $\nu(z) \ge 0$.
 
-Status: a result of this project, with cited input ([Ful93, Section 2.6]) through Lemma 3.50.2. The proof is new, and it is not yet in a journal.
+Status: a result of this project, with cited input ([Ful93, Section 2.6]) through Lemma 3.50.2. The proof is new, and it is not yet in a journal. Reading status: a reading inside the project (research notes, full-reading-2-chapter3) checked the proof line by line, Steps 1 to 6, with the dimension counts and the case $A = k$, $Z = \emptyset$, and found no false step. An outside expert has not read it.
 
 This statement is not in Lean.
 
@@ -132,7 +132,7 @@ Step 6 (the signs). By Steps 4 and 5 there is a good ring $R$ with parameters $(
 
 Each of them gives local uniformization of $\nu$.
 
-Status: a result of this project, with cited input (Theorem 3.47.2, with its cited input [Kuh10, Theorem 1.1], [Nar21], [NN, Section 7], and [Ful93, Section 2.6] through Lemma 3.50.2). The proof is new, and it is not yet in a journal.
+Status: a result of this project, with cited input (Theorem 3.47.2, with its cited input [Kuh10, Theorem 1.1], [Nar21], [NN, Section 7], and [Ful93, Section 2.6] through Lemma 3.50.2). The proof is new, and it is not yet in a journal. Reading status: a reading inside the project (research notes, full-reading-2-chapter3) checked the proof line by line and found no false step. An outside expert has not read it.
 
 This statement is not in Lean.
 
@@ -324,6 +324,7 @@ By Proposition 3.50.7 the problem is the same as: M($E$) gives M($F$) for an Art
 - Propositions 3.50.5, 3.50.7 and 3.50.13, Lemmas 3.50.8 and 3.50.10, and Corollaries 3.50.11, 3.50.14 and 3.50.15 are a result of this project, with Theorem 3.47.2 as input, and so with its cited input [Kuh10, Theorem 1.1], [Nar21] and [NN, Section 7]. The proofs are new, and they are not yet in a journal. Proposition 3.50.5 also uses standard facts on étale algebras [EGA4], [Stacks].
 - Examples 3.50.16 to 3.50.19 are computed by hand.
 - Problem 3.50.20 is open.
+- A reading inside the project (research notes, full-reading-2-chapter3) checked Lemmas 3.50.2, 3.50.3 and 3.50.6 and Propositions 3.50.5 and 3.50.7 line by line. It found no false step.
 - The proofs were read inside the project only. An outside expert has not yet read them. The map has no nodes for the new statements yet.
 
 ### Notes and references

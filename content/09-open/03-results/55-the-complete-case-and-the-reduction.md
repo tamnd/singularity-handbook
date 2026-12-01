@@ -64,7 +64,7 @@ This statement is not in Lean.
 3. $K_0$ is dense in $F$.
 4. M($F$) holds, $F$ has a good ring, and $\nu$ has local uniformization on $F$.
 
-The local uniformization in part 4 is known: it is a case of [KK09, Theorem 1.5] (see the remark below). We give a proof with the tools of the handbook.
+The local uniformization in part 4 is known: it is a case of [KK09, Theorem 1.5] (see the remark below). We give a proof with the tools of the handbook. Reading status: a reading inside the project (research notes, full-reading-2-chapter3) checked the proof line by line, parts 1 to 4, with Lemmas 3.55.1 and 3.55.2 and the facts (M1) and (M2), and found no false step. An outside expert has not read it.
 
 This statement is not in Lean.
 
@@ -363,7 +363,7 @@ This statement is not in Lean.
 
 - Lemmas 3.55.1, 3.55.4, 3.55.5, 3.55.6, 3.55.10 and 3.55.12 are known or elementary. We give the proofs. Lemma 3.55.5 is in [Mat, Section 26].
 - Lemma 3.55.2 is a standard argument (the continuity of roots and Krasner's lemma), as in the proof of Lemma 3.45.11.
-- Proposition 3.55.3 is known in substance: its local uniformization is a case of [KK09, Theorem 1.5]. We give a proof with the tools of the handbook.
+- Proposition 3.55.3 is known in substance: its local uniformization is a case of [KK09, Theorem 1.5]. We give a proof with the tools of the handbook. A reading inside the project (research notes, full-reading-2-chapter3) checked it line by line, with Lemmas 3.55.1 and 3.55.2 and the facts (M1) and (M2). It found no false step.
 - Proposition 3.55.7 and Lemma 3.55.9 are elementary consequences of the lemmas before them and of Volume 5, Corollary 4.5.6. We do not claim that they are new.
 - Theorem 3.55.13 is quoted from [Kuh10b, Proposition 2.8]. Its statement was checked in the paper. Its proof was not checked.
 - Corollary 3.55.8, Lemmas 3.55.11, 3.55.14, 3.55.15, 3.55.17 and 3.55.18, and Propositions 3.55.16 and 3.55.19 are results of this project, with cited input [Kuh10b, Proposition 2.8] (for Lemma 3.55.14 and the statements that use it), Volume 5, Lemma 4.5.1 and Corollary 4.5.6. We did not search the literature for these statements, and we do not claim that they are new. The proofs are new, and they are not yet in a journal.

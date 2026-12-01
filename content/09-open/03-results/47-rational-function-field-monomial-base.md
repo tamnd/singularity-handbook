@@ -39,7 +39,7 @@ The exponents of a monomial can be negative. A monomial $vx^a$ of $(A, D)$ is in
 3. The property M($E$) holds.
 4. The valuation $\nu$ has local uniformization (Volume 3, Definition 4.1.1).
 
-Status: a result of this project, with cited input ([Kuh10, Theorem 1.1], [Nar21], [NN, Section 7], [Ful93, Section 2.6], [Har, Chapter I, Theorem 1.8A]). The proof is new, and it is not yet in a journal.
+Status: a result of this project, with cited input ([Kuh10, Theorem 1.1], [Nar21], [NN, Section 7], [Ful93, Section 2.6], [Har, Chapter I, Theorem 1.8A]). The proof is new, and it is not yet in a journal. Reading status: a reading inside the project (research notes, full-reading-2-chapter3) checked parts 1 to 4 line by line, given Section 3.46 and the quoted results, and found no false step. An outside expert has not read it.
 
 This statement is not in Lean.
 
@@ -173,7 +173,7 @@ In case (b) the chain stops at a level $l$, and the next polynomial $\psi$ of de
 
 **Proposition 3.47.8 (case (b)).** Assume case (b) at level $l$, with all $Q_j$ in $L_0[y]$, put $d = d_{l+1}$, and let $Z \subset L_0[y] \setminus \{0\}$ be finite. Then there is a ring $R$ with the properties (R1) to (R4).
 
-Status: a result of this project, with cited input ([Kuh10, Theorem 1.1], [Nar21], [NN, Section 7]). The proof is new, and it is not yet in a journal.
+Status: a result of this project, with cited input ([Kuh10, Theorem 1.1], [Nar21], [NN, Section 7]). The proof is new, and it is not yet in a journal. Reading status: a reading inside the project (research notes, full-reading-2-chapter3) checked the proof line by line, Claims 1 to 4, for $l \ge 1$ and in full detail for $l = 0$, and found no false step. An outside expert has not read it. At $l = 0$ the proof uses only (P) at level 0, that is, that $S(1)$ has no maximum.
 
 This statement is not in Lean.
 
@@ -389,7 +389,7 @@ We found no published statement of Theorem 3.47.2. Our search was not systematic
 
 ### Status
 
-Theorem 3.47.2 and Propositions 3.47.5, 3.47.7, 3.47.8 and 3.47.9 are proved here. The charts of cases (a) and V are elementary, except for the subdivision of a cone [Ful93, Section 2.6] and the dimension formula [Har]. Case (b) uses Proposition 3.46.16, and so the structure theory of MacLane-Vaquié chains in the form of Nart [Nar21], the lemma of Nart and Novacoski [NN, Section 7] and the generalized stability theorem of Kuhlmann [Kuh10, Theorem 1.1], as Section 3.46 explains. Part 1 uses the same input through Theorem 3.46.15. The examples are computed by hand, and Example 3.47.12 is also checked by a script. An outside expert has not yet read the result.
+Theorem 3.47.2 and Propositions 3.47.5, 3.47.7, 3.47.8 and 3.47.9 are proved here. The charts of cases (a) and V are elementary, except for the subdivision of a cone [Ful93, Section 2.6] and the dimension formula [Har]. Case (b) uses Proposition 3.46.16, and so the structure theory of MacLane-Vaquié chains in the form of Nart [Nar21], the lemma of Nart and Novacoski [NN, Section 7] and the generalized stability theorem of Kuhlmann [Kuh10, Theorem 1.1], as Section 3.46 explains. Part 1 uses the same input through Theorem 3.46.15. The examples are computed by hand, and Example 3.47.12 is also checked by a script. A reading inside the project (research notes, full-reading-2-chapter3) checked Lemmas 3.47.4 and 3.47.6, Propositions 3.47.5, 3.47.7, 3.47.8 and 3.47.9, Theorem 3.47.2 and Example 3.47.12 line by line, given Section 3.46 and the quoted results. It found no false step. It did not compare the quoted results with the sources. An outside expert has not yet read the result.
 
 ### Notes and references
 
