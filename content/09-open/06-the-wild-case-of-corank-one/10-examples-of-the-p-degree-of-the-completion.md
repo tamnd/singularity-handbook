@@ -121,7 +121,7 @@ This statement is not in Lean.
 
 Status: elementary. We give the proof, and we do not claim it as a result of the project. It had one line by line check inside the project by a reader of the project who did not write it, and no false step was found.
 
-This statement is not in Lean.
+Lean, in part: `Singularity.valuation_eval_derivative_mul_le_of_splits` in `Singularity/Valuation/DerivativeValueBound.lean` proves the bound for a polynomial, in multiplicative notation. Let $L$ be a field with a valuation $v$, let $u \in L$, let $g \in L[X]$ be a product of a constant and of linear factors, and let $r$ be a value with $r \le v(u - \theta)$ for each root $\theta$ of $g$. Then $v(g'(u)) \cdot r \le v(g(u))$. A larger value $\nu$ of this text is a smaller value $v$ there, so this is the inequality $\nu(g'(u)) \ge \nu(g(u)) - \delta$ of the proof. `Singularity.valuation_eval_derivative_multiset_prod_mul_le` is the same bound for a product of factors $X - \theta_j$. The derivation $D$ of $K(u)$, the step from a polynomial to a quotient $g_1(u)/g_2(u)$ and the distance $\delta$ as a supremum are not in Lean.
 
 *Proof.* Let $g \in K[X]$ be nonconstant. In $\Omega$ we have $g = e\prod_j(X - \alpha_j)$ with $e \in K^\times$ and $\alpha_j \in \tilde K$. Then $g' = g\sum_j(X - \alpha_j)^{-1}$ as rational functions, and $g(u) \ne 0$, so $g'(u) = g(u)\sum_j(u - \alpha_j)^{-1}$. Each term has the value $-\nu(u - \alpha_j) \ge -\delta$. So $\nu(g'(u)) \ge \nu(g(u)) - \delta$. For a constant $g$ we have $g' = 0$. Now $D(g(u)) = g'(u)$. For $h = g_1(u)/g_2(u)$ we get $Dh = h\,(g_1'(u)/g_1(u) - g_2'(u)/g_2(u))$, and each of the two terms has a value at least $\nu(h) - \delta$. $\square$
 
@@ -509,7 +509,7 @@ This statement is not in Lean.
 - These parts are new in this text and had no check by a second person: Lemma 6.10.1, parts 4 and 5, and the proof of the last sentence of part 1; Lemma 6.10.2, part 3; Lemma 6.10.4; the proof in Lemma 6.10.3 that the map is a homomorphism of fields; Lemma 6.10.10, part 4; the proof of the equality $[E_n : K_n] = e$ in Lemma 6.10.23; the use of one constant for each derivation in Corollary 6.10.17. The proof of Proposition 6.10.16, part 1, was found in the line by line check, and it had no other check by a second person.
 - The quoted facts are the theorem of Hahn that a Hahn field is a field [Kap42], Krasner's lemma (Volume 5, Lemma 4.10.1, with a proof there), Hensel's lemma (fact (b) of Section 3.45) and the facts (F1), (F3), (F4), (F5) and (F6). The claims on separability and on the fields $C_z$ in Theorems 6.10.15, 6.10.20 and 6.10.25 and in Corollary 6.10.17 use Corollaries 6.8.10 and 6.8.14, with the status that Section 6.8 gives them.
 - Questions 6.10.26, 6.10.27 and 6.10.28 are open.
-- Nothing in this section is in Lean. The map has no nodes for these statements yet.
+- The bound for a polynomial in the proof of Lemma 6.10.7 is in Lean, in `Singularity/Valuation/DerivativeValueBound.lean` (the declarations named at the lemma). The derivations, the fields of the examples and each other statement of this section are not in Lean. The map has no nodes for these statements yet.
 
 ### Notes and references
 
