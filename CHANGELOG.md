@@ -4,6 +4,14 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Section 3.68 computes the full trees of Rule 61.9' from the root for germs where the hypotheses (H), (A) or (T) of Definition 3.62.1 fail, with an exact count of the rises under stated conditions (Lemma 3.68.1). On $461$ germs over $\mathbb F_3$ with the depth cut $14$, $349$ trees are complete, $138$ with two rises on a branch and none with three (Proposition 3.68.6), and the trees without a cut give the same (Proposition 3.68.7). Every second rise is a point rise from $\delta = 2$ to a $\delta$ in $(2, 3)$ that is not an integer (Proposition 3.68.12), and a third rise after it needs a climb of at least $\lceil \log_2 \frac1\epsilon \rceil$ steps (Proposition 3.68.13). For $p = 2$ the vertex test is Lemma 3.68.10. No germ with three rises is found, and the bound on the rises stays open.
+
+### Changed
+
+- Volume 9, Sections 3.62, 3.64 and 3.66: the open items on the branches where (H), (A) or (T) fails now point to Section 3.68.
+
 ## [0.8.16] - 2026-12-01
 
 ### Added
