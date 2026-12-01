@@ -190,7 +190,8 @@ This section does not prove that a representative with the dominant index $1$ ex
 - Corollaries 4.3.11 and 4.3.12 are a result of this project, with cited input [Kuh10, Theorem 1.1] and [Kap42, Theorem 3]. The proofs are new, and they are not yet in a journal.
 - Lemma 4.3.13 is elementary, given [Kuh10, Theorem 1.1] through Lemma 4.2.40. Example 4.3.14 is elementary.
 - Each proof of the statements up to Corollary 4.3.11 was read line by line by two readers of the project who did not write it. They found no false step. The chapter as one whole then had a new line by line check by two readers of the project, each on one half. They found no false step. The repairs that came from this check are in this text. An outside expert has not read the proofs, and the new proofs are not in a journal.
-- Corollary 4.3.12, Lemma 4.3.13 and Example 4.3.14 were added after these checks. Their proofs have not yet had a line by line check by a second reader.
+- Corollary 4.3.12, Lemma 4.3.13 and Example 4.3.14 were added after these checks. Then the full reading of Part 4 (research notes, full-reading-1), a second reader of the project who did not write them, checked their proofs line by line. The reader found no false step. An outside expert has not read these proofs.
+- The full reading of Part 4 also read again each proof of the statements up to Corollary 4.3.11 line by line. It found no false step, and it found nothing to repair in this section.
 - The quoted results are those of Section 4.2. We compared Theorems 2.3 and 5.1 of Kuhlmann, The defect, and [Kuh10, Theorem 1.1] with the arXiv text. We checked [Kap42, Theorem 3] only through secondary sources. We did not compare the section numbers of Engler and Prestel with the book.
 - No statement of this section is in Lean. The map has no nodes for the statements of this section yet.
 
