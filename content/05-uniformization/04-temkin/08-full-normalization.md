@@ -113,7 +113,7 @@ Case $\Lambda = \infty$. Let $R = 0$, so $z' = z$. Write $f = \sum_{i = 0}^d a_i
 
 **Lemma 4.8.5 (the case $f' = 0$).** Let $F$ be a valued field extension of $K_0$ with value group $\Gamma$, let $x, z \in F$, and let $f \in K_0[X]$ with $f' = 0$ and $z^p = f(x)$. Then $z \in K_0(x)$. More exactly, $z = g_0(x)$ with $g_0 \in K_0[X]$ as in the proof.
 
-This statement is not in Lean.
+Lean: `Singularity.eq_aeval_of_derivative_eq_zero` (the statement, with (P) for $K_0$ and (V) in $F$ as hypotheses; the family $u^e$ is a finite family $t_e$ in $K_0$ with $t_{e_0} = 1$), `Singularity.exists_expand_eq_sum_mul_pow` (the step $f = \sum_e u^eg_e^p$ of the proof) and `Singularity.eq_aeval_of_derivative_eq_zero_of_valuation` (the form where (V) comes from the values, by `Singularity.eq_zero_of_sum_mul_pow_eq_zero`). The proofs of (P) and (V) for $K_0$ and $F$ are not in Lean here.
 
 *Proof.* Write $f = \sum_i a_iX^i$. Then $f' = \sum_i ia_iX^{i - 1}$, so $f' = 0$ means that $a_i = 0$ for each $i$ with $p \nmid i$, and $f = \sum_i a_{pi}X^{pi}$. By (P) for $K_0$, write $a_{pi} = \sum_e u^ea_{i,e}^p$ with $a_{i,e} \in K_0$, and let $g_e = \sum_i a_{i,e}X^i \in K_0[X]$. Then $g_e^p = \sum_i a_{i,e}^pX^{pi}$, so $f = \sum_e u^eg_e^p$. In characteristic $p$ we have $-g_e(x)^p = (-g_e(x))^p$, so
 $$0 = z^p - f(x) = (z - g_0(x))^p + \sum_{e \ne 0}u^e(-g_e(x))^p.$$
