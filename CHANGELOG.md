@@ -6,6 +6,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ### Changed
 
+- Volume 3, Lemma 2.3.2: the Lean line now names `Singularity.ker_unitsMap_mapOfLE_coarsening` and `Singularity.nonempty_mulEquiv_valueGroup_coarsening` for the isomorphism $\Gamma_W \cong \Gamma_v/\Delta$ of part 1, from tamnd/singularity-lean#492. The line says that part 2 is not in Lean yet.
 - Volume 3, Proposition 3.2.3: the Lean line now names `exists_forall_valuation_sub_le_of_card_mul_finrank_eq`, which chooses the families $x_i$ and $y_j$ from $e$ and $f$, and `card_quotient_mul_finrank_residueField_lt_finrank_of_forall_exists` for the remark after the proof, from tamnd/singularity-lean#491.
 - Volume 5, Lemma 4.8.5: the Lean line now names `Singularity.eq_aeval_of_derivative_eq_zero`, `Singularity.exists_expand_eq_sum_mul_pow` and `Singularity.eq_aeval_of_derivative_eq_zero_of_valuation`, from tamnd/singularity-lean#489. Facts (P) and (V) are hypotheses in Lean.
 - Volume 5, Lemmas 4.5.2, 4.5.7, 4.5.9, 4.5.10 and 4.5.11: the Lean lines now name the proofs for the monomials $u^e$ (`Singularity.exists_valuation_sum_monomial_mul_pow_eq` and others), the leading terms in an immediate extension (`Singularity.exists_sub_lt_of_immediate` and others), the finite set $E_h$ (`Singularity.exists_finset_line_values_ne` and others) and the passage to the limit $\Lambda$ (`Singularity.exists_eq_pow_of_isMin_of_near` and others). The sentences on what is not in Lean are narrower.
