@@ -14,7 +14,7 @@ This section tests one construction of such a base. Over the toric base $M$ of r
 
 Two side results come out. A base of rational rank $2$ in the open class can have a distance outside $\Gamma \otimes \mathbb{Q}$ with $\operatorname{er} = 1$ (Proposition 6.28.12). A value group can force $\operatorname{er} = 2$ without being $p$-divisible (Proposition 6.28.14).
 
-The section does not do more than this. It does not find a base of the kind of Problem 6.26.30, and it does not prove that none exists. Problem 6.26.30 stays open. The case where $\rho_\infty$ equals the accumulation point is not decided (Problem 6.28.18 for the tower, and the list at the end of the section for $\omega$ and $T_{22}$). Problem 6.28.20 asks a related question for another element. The section proves no new case of (UP), Problem 6.11.13 stays open, and resolution of singularities in characteristic $p$ in dimension $4$ and higher is not solved.
+The section does not do more than this. It does not find a base of the kind of Problem 6.26.30. Section 6.31 answers Problem 6.26.30 by another construction (Theorem 6.31.10). The case where $\rho_\infty$ equals the accumulation point is not decided (Problem 6.28.18 for the tower, and the list at the end of the section for $\omega$ and $T_{22}$). Problem 6.28.20 asks a related question for another element. The section proves no new case of (UP), Problem 6.11.13 stays open, and resolution of singularities in characteristic $p$ in dimension $4$ and higher is not solved.
 
 ### The setting and the notation
 
@@ -242,15 +242,15 @@ By Proposition 6.26.8, part 2, a $p$-divisible value group forces $\operatorname
 
 Status: a summary of Theorem 6.28.4, Lemma 6.28.8, Propositions 6.28.9 to 6.28.11 and Remark 6.28.13, with their status. The general form for $W$ follows from Lemmas 6.28.2 and 6.28.8. The text of this remark was written again after the line by line check of the section, and in the new form it had no check by a second person. This statement is not in Lean.
 
-**Remark 6.28.16 (ties over a base of the wanted kind).** Let $\mathbb{F}_2$ be a base of the kind of Problem 6.26.30. No such base is known to exist. Let $g \in \mathbb{F}_2 \setminus \mathbb{F}_2^p$ with $d_2(g) \notin \Gamma_2 \otimes \mathbb{Q}$, and let $J = \{1\}$. For the weight $w = d_2(g)$ the element $g + y$ of $\mathbb{F}_2\langle y\rangle$ has a mixed tie (Proposition 6.16.19, part 2). So ties exist over such a base. If $\mathbb{F}_2$ has (DIR), then Proposition 6.26.23 decides the mixed ties with two terms whose difference of indices is primitive, that is, $\pm 1$ for $J = \{1\}$. We do not know whether a base of the wanted kind has (DIR).
+**Remark 6.28.16 (ties over a base of the wanted kind).** Let $\mathbb{F}_2$ be a base of the kind of Problem 6.26.30. Theorem 6.31.10 gives such a base. Let $g \in \mathbb{F}_2 \setminus \mathbb{F}_2^p$ with $d_2(g) \notin \Gamma_2 \otimes \mathbb{Q}$, and let $J = \{1\}$. For the weight $w = d_2(g)$ the element $g + y$ of $\mathbb{F}_2\langle y\rangle$ has a mixed tie (Proposition 6.16.19, part 2). So ties exist over such a base. If $\mathbb{F}_2$ has (DIR), then Proposition 6.26.23 decides the mixed ties with two terms whose difference of indices is primitive, that is, $\pm 1$ for $J = \{1\}$. This section does not decide whether a base of the wanted kind has (DIR).
 
 Status: a result of this project; it is new in this text. It had one line by line check inside the project by a reader of the project who did not write it, and no false step was found. No outside expert has read it, and it is not in a journal. It depends on Proposition 6.16.19, part 2, and Proposition 6.26.23, with their status. This statement is not in Lean.
 
 ### Problems
 
-**Problem 6.28.17 (Problem 6.26.30 again).** Decide whether there is a rational complete field $\mathbb{F}_2$ of rational rank $2$ of the analytic regime with $s_{\mathbb{F}_2} \le 1$, $\operatorname{er}(\mathbb{F}_2) = 2$ and an element $g \in \mathbb{F}_2 \setminus \mathbb{F}_2^p$ with $d_2(g) \notin \Gamma_2 \otimes \mathbb{Q}$. The fields of this section are not such fields. The fields of Theorem 6.28.4 and Proposition 6.28.12 have $\operatorname{er} = 1$. The field of Proposition 6.28.10, part 1, has its distances in its value group. The fields of Lemma 6.28.8 have $s = 2$. What remains are the cases $\rho_\infty = \delta_W$ of Remark 6.28.15, the case $\rho_\infty > \alpha$ for $W = t_{20}$ as long as (A20) is not proved, other constructions, or a proof that no such field exists.
+**Problem 6.28.17 (Problem 6.26.30 again).** Decide whether there is a rational complete field $\mathbb{F}_2$ of rational rank $2$ of the analytic regime with $s_{\mathbb{F}_2} \le 1$, $\operatorname{er}(\mathbb{F}_2) = 2$ and an element $g \in \mathbb{F}_2 \setminus \mathbb{F}_2^p$ with $d_2(g) \notin \Gamma_2 \otimes \mathbb{Q}$. The fields of this section are not such fields. The fields of Theorem 6.28.4 and Proposition 6.28.12 have $\operatorname{er} = 1$. The field of Proposition 6.28.10, part 1, has its distances in its value group. The fields of Lemma 6.28.8 have $s = 2$. Theorem 6.31.10 gives such a field by another construction, so the answer is yes. What remains open is whether the construction of this section gives such a field in the cases $\rho_\infty = \delta_W$ of Remark 6.28.15, and in the case $\rho_\infty > \alpha$ for $W = t_{20}$ as long as (A20) is not proved.
 
-Status: open. This statement is not in Lean.
+Status: the question of existence is answered by Theorem 6.31.10, with the status of that theorem. The question for the construction of this section is open. This statement is not in Lean.
 
 **Problem 6.28.18 (the tower at its accumulation point).** Let $g$ be as in Theorem 6.20.15, let $w_2 \notin \mathbb{Q} + \mathbb{Q}\alpha$, let $\tau$ have $\rho_\infty = \alpha$, which Corollary 6.23.10, part 3, allows, and put $T = t_{20} + \tau$. Decide whether the closure of $M(T)$ is a rational complete field of rational rank $2$ of the analytic regime in the open class with $\operatorname{er} = 2$ and a distance outside $\Gamma \otimes \mathbb{Q}$. One may expect $\operatorname{dist}(T, \tilde M) = \alpha$, not attained, and $\Gamma = \mathbb{Z}[1/p] \oplus \mathbb{Z}w_2$, but none of this is checked. These are the obstacles.
 
@@ -289,7 +289,7 @@ Status: open. This statement is not in Lean.
 
 ### What this section does not prove
 
-- It does not find a base of the kind of Problem 6.26.30, and it does not prove that no such base exists. Problem 6.26.30 stays open (Problem 6.28.17).
+- It does not find a base of the kind of Problem 6.26.30. Section 6.31 answers Problem 6.26.30 by another construction (Theorem 6.31.10).
 - It proves no new case of (UP). The fields for which it gives (UP) are isomorphic to fields of Sections 6.16, 6.19 and 6.22, or they are of the known class of Proposition 6.12.1, part 2.
 - It does not prove (UP) for $m \ge 3$, and Problem 6.11.13 stays open.
 - It does not prove local uniformization or resolution of singularities in characteristic $p$ in any new case. Resolution of singularities in dimension $4$ and higher is not solved.
