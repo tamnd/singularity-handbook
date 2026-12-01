@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Changed
+
+- Volume 1, Lemma 6.3.4: the Lean line now names `Singularity.Algebra.MvHasse.isDiffOp_hasseDeriv` and `Singularity.Algebra.isDiffOp_polynomial_hasseDeriv`, so the last claim on $\partial^{(\beta)}$ is in Lean.
+
 ## [0.8.14] - 2026-12-01
 
 ### Added
