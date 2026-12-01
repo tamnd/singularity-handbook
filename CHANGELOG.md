@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Section 6.26 defines the essential rank of a rational complete field, which counts the coordinates that are not spectator coordinates (Definition 6.26.5 and Proposition 6.26.7), and the normal form condition (NF), which gives (UP) (Proposition 6.26.17). Under the readings (G1) to (G4) of Section 6.13 and (UP) for rational rank $2$, each field of essential rank one satisfies (UP) (Corollary 6.26.12). A mixed tie with two terms whose vectors differ by a primitive vector is decided over each base in which each element has the direction of a member of a system (Proposition 6.26.23). The section states five open problems, and it proves no case of (UP) for a general field of rational rank $m \ge 3$.
+
 ### Changed
 
 - Volume 1, Lemma 6.3.4: the Lean line now names `Singularity.Algebra.MvHasse.isDiffOp_hasseDeriv` and `Singularity.Algebra.isDiffOp_polynomial_hasseDeriv`, so the last claim on $\partial^{(\beta)}$ is in Lean.
