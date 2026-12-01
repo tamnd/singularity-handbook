@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Changed
+
+- Volume 9, Section 6.19 names the Lean declarations for Lemma 6.19.4, for the linear algebra of Theorem 6.19.5, part 1, and for Lemma 6.19.6. They are in `Singularity/Valuation/NormCosets.lean` and `Singularity/Valuation/NormDimensionTwo.lean` of the Lean repository, for an ultrametric norm on a vector space over a field with a valuation. The norm of the differentials and the distances are not in Lean.
+
 ## [0.8.11] - 2026-12-01
 
 ### Added

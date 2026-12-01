@@ -103,7 +103,7 @@ So the function $d$ is the composition of the map $d \colon \mathbb{F} \to \Omeg
 
 Status: a result of this project; it has had one line by line check inside the project by a reader of the project who did not write it, and no false step was found after the repairs. No outside expert has read it, and it is not in a journal. It is a classical fact on ultrametric norms, and we do not claim it as new. The use of $|-v| = |v|$ and the induction in the proof are new in this text and had no check by a second person.
 
-This statement is not in Lean.
+Lean: `Singularity.norm_sum_smul_eq_sup'` and `Singularity.linearIndependent_of_norm_cosets` in `Singularity/Valuation/NormCosets.lean`. They are this lemma for a map `N` from a vector space over a field with a valuation to the linearly ordered group with zero of the valuation, with the structure `Singularity.ValuedNorm`. The notation there is multiplicative, so the minimum of this lemma is a largest value there, and the norm $\infty$ of the vector $0$ is the value $0$ there.
 
 *Proof.* First, if $|u| < |u'|$, then $|u + u'| = |u|$. Indeed, $|u + u'| \ge \min(|u|, |u'|) = |u|$. Also $u = (u + u') + (-u')$ and $|-u'| = |u'|$, so $|u| \ge \min(|u + u'|, |u'|)$. Since $|u| < |u'|$, this minimum is $|u + u'|$, so $|u| \ge |u + u'|$.
 
@@ -117,7 +117,7 @@ If all $f_i$ are $0$, both sides are $\infty$. Otherwise we use induction on the
 
 Status: a result of this project; it has had one line by line check inside the project by a reader of the project who did not write it, and no false step was found after the repairs. No outside expert has read it, and it is not in a journal. It has the dependences of Proposition 6.19.3. Statements of this kind are probably known, and we do not claim them as new. Part 1 for the distances is close to a result of Blaszczok and Kuhlmann (see Remark 6.19.7), which bounds the number of the classes of the distances modulo the value group with a proof without differentials. We did not find part 3 in the literature.
 
-This statement is not in Lean.
+Lean, in part: `Singularity.card_le_finrank_of_norm_cosets` in `Singularity/Valuation/NormCosets.lean` proves the linear algebra of part 1. A finite family of nonzero vectors of a space of finite dimension whose norms lie in pairwise different cosets of the value group has at most as many members as the dimension. The norm of the differentials, the distances and parts 2 and 3 are not in Lean.
 
 *Proof.* (1) Assume that there are $N + 1$ nonzero forms whose norms lie in pairwise different cosets. By Lemma 6.19.4 with $V = \Omega_{\mathbb{F}}$ and Proposition 6.19.3, parts 1 and 2, they are linearly independent. This is false, because $\dim\Omega_{\mathbb{F}} = N$ by (K1) and (K2). For $s \notin \mathbb{F}^p$ we have $ds \ne 0$ by (K3) and $d(s) = |ds|$ by Proposition 6.19.3, part 3.
 
@@ -132,7 +132,7 @@ This statement is not in Lean.
 
 Status: a result of this project; it has had one line by line check inside the project by a reader of the project who did not write it, and no false step was found after the repairs. No outside expert has read it, and it is not in a journal. It is an elementary fact on ultrametric norms, and we do not claim it as new.
 
-This statement is not in Lean.
+Lean: the file `Singularity/Valuation/NormDimensionTwo.lean`, in multiplicative notation. For part 1, `Singularity.exists_norm_smul_add_smul_eq_of_forall_exists_lt` shows that the norm of each combination $ae_1 + be_2$ with $a \ne 0$ or $b \ne 0$ is in the coset of the norm of $e_2$. For part 2, `Singularity.norm_smul_add_smul_eq_max` is the formula for $|ae_1' + be_2|$, and `Singularity.exists_norm_smul_add_smul_eq_of_forall_le` shows that the norm of each such combination is in the coset of the norm of $e_1'$ or of $e_2$. The file does not use the dimension of $V$ and does not need that $e_1, e_2$ is a basis. The number $\delta$ as a supremum is not in Lean; the two cases are stated as hypotheses on the norms on the line $e_1 + \mathbb{F}e_2$.
 
 *Proof.* As in the proof of Lemma 6.19.4, $|u| < |u'|$ gives $|u + u'| = |u|$ and $|u - u'| = |u|$.
 
@@ -605,7 +605,7 @@ What the family shows. A distance to the $p$-th powers can be each real number, 
 - Proposition 6.19.29 and Corollary 6.19.30 are results of this project. The inclusion $x^{r_i} \in \mathbb{F}_0$, part 6 of the proposition without the words "not attained", and parts 1 to 3 of the corollary had one line by line check inside the project, and no false step was found after the repairs. The other parts came from that check; the writer of the first derivation read them line by line and found no false step, and they had no other check. They depend on Proposition 6.19.28. Corollary 6.19.30, part 4, depends on Proposition 6.12.1, part 2, so on Theorem 5.1.1 and on Theorem 3.47.2 in case (a).
 - Facts (K1) to (K4) and (E4) of the setting are elementary. Their proofs are new in this text and had no check by a second person.
 - Problem 6.11.13 stays open for each $m \ge 3$.
-- Nothing in this section is in Lean. The map has no nodes for these statements yet.
+- Lemma 6.19.4, the linear algebra of Theorem 6.19.5, part 1, and Lemma 6.19.6 are in Lean in an abstract form, for an ultrametric norm on a vector space over a field with a valuation, in `Singularity/Valuation/NormCosets.lean` and `Singularity/Valuation/NormDimensionTwo.lean` (the declarations named there). The norm of the differentials of a complete field, the equality $|ds| = d(s)$, the fields of the examples and each statement on distances are not in Lean. The map has no nodes for these statements yet.
 
 ### Notes and references
 
