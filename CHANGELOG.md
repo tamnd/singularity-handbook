@@ -4,6 +4,11 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Changed
+
+- Volume 4, Lemma 2.3.1: the Lean line now names the proofs of the dimension and the regularity of $\mathcal{O}_{X,P}$, from tamnd/singularity-lean#482. The notes after Lemmas 2.3.1 and 2.3.4 say what is in Lean.
+- Volume 6, Definition 3.1.3: the Lean line now names `Singularity.exists_pos_isUniqueMinimizer_of_mem_extremePoints_projPolyhedron`, from tamnd/singularity-lean#481, so the existence of a weight for which a vertex is the only minimum point is in Lean.
+
 ## [0.8.15] - 2026-12-01
 
 ### Added
