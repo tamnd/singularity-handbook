@@ -10,6 +10,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ### Changed
 
+- Volume 6, Proposition 2.2.1: the Lean line now names the declarations for the equation $z^p + g$ after one blowup at the origin of a chart, with the bound $\operatorname{ord} g - p \le \operatorname{ord} g' \le 2 \operatorname{ord} g - p$ on the order. They are in `Singularity/Valuation/InseparableStepChart.lean` of the Lean repository. The other points of the exceptional divisor, Theorem 1.2.6 and the choice of $S$ are not in Lean.
 - Volume 5, Section 4.5 (milestone S10, Target T1): the setting says that the second proof also uses that $k$ is algebraically closed. A paragraph after Corollary 4.5.6 points to Theorem 4.5.24 and says which claim still needs [Kuh10]. The status list and the references name the new items.
 - Volume 9, Chapter 4 (milestone S10, Target T1): Step 0 of the proof of Theorem 4.4.2 now says why $\beta_1$ and $\beta_J$ are finite elements of $\Gamma$, and why no separate case for $\lambda \notin \mathbb{Q}\Gamma$ is needed. Item 4 of the input list of Section 4.1 points to Volume 5, Theorem 4.5.24.
 - Volume 3, Theorem 3.1.2: the Lean line now names the fundamental inequality for several extensions in each rank when the valuation rings are pairwise independent, from `Singularity/Valuation/FundamentalInequalityIndependent.lean` of the Lean repository. The case of two rings with a common proper overring, which needs the reduction through the coarsening, is still not in Lean.
