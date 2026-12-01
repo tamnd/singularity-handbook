@@ -16,7 +16,7 @@ Each statement of this section is proved from the quoted results, Theorems 4.2.5
 
 Let $p$ be a prime, and let $k$ be an algebraically closed field of characteristic $p$. Let $m \ge 1$ and $x = (x_1, \dots, x_m)$. We give the variables real values $\nu(x_1), \dots, \nu(x_m) > 0$ that are linearly independent over $\mathbb{Q}$, and we put $\Gamma = \bigoplus_i\mathbb{Z}\nu(x_i) \subset \mathbb{R}$. For $\gamma = \sum_ia_i\nu(x_i)$ with $a_i \in \mathbb{Q}$ we write $x^\gamma = x_1^{a_1}\cdots x_m^{a_m}$. The exponents $a_i$ are unique, because the values $\nu(x_i)$ are linearly independent over $\mathbb{Q}$. For $m = 1$ the group $\Gamma$ is discrete, so a well ordered subset of $\Gamma$ has finitely many points below each real number, and $\operatorname{acc}(w) = \infty$ for each $w \in H$. By Lemma 4.2.15 (2), no element of $H$ then has a finite distance to $K$. So the setting has content only for $m \ge 2$.
 
-**Definition 4.2.1 (monomial bases and their Hahn fields).** A *monomial base* is a field $K_0 = k(z_1, \dots, z_m)$ with $z_i = x^{\gamma_i}$, where $\gamma_1, \dots, \gamma_m$ are positive real numbers that form a basis of a group $\Gamma_0 \subseteq \mathbb{Q}\Gamma$ with $\Gamma \subseteq \Gamma_0$. Its *Hahn field* $H_0 = k((x^{\Gamma_0}))$ is the field of the formal sums $w = \sum_\delta w_\delta x^\delta$ with $w_\delta \in k$ and a well ordered support $\operatorname{supp}(w) \subseteq \Gamma_0$, with the valuation $\nu(w) = \min\operatorname{supp}(w)$. The field $K_0$ is a subfield of $H_0$, and on $K_0$ the valuation $\nu$ is the monomial valuation: distinct monomials in $z$ have distinct values. We use three monomial bases. The first is $K = k(x)$ with $\Gamma_0 = \Gamma$ and $H = k((x^\Gamma))$. The second is $K' = k(x^{\Gamma'})$ for the group $\Gamma' = \Gamma + \mathbb{Z}\lambda$, where $\lambda$ is the distance of the coordinate $t$ below. We use $K'$ only when $\lambda \in \mathbb{Q}\Gamma$. Then $\Gamma'$ contains $\Gamma$ with a finite index, and Corollary 4.3.2 (2) shows that $K'$ is a monomial base. The third is $K_E = k(y)$ with $y_i = x_i^{1/p^E}$ and $\Gamma_E = p^{-E}\Gamma$.
+**Definition 4.2.1 (monomial bases and their Hahn fields).** A *monomial base* is a field $K_0 = k(z_1, \dots, z_m)$ with $z_i = x^{\gamma_i}$, where $\gamma_1, \dots, \gamma_m$ are positive real numbers that form a basis of a group $\Gamma_0 \subseteq \mathbb{Q}\Gamma$ with $\Gamma \subseteq \Gamma_0$. Its *Hahn field* $H_0 = k((x^{\Gamma_0}))$ is the field of the formal sums $w = \sum_\delta w_\delta x^\delta$ with $w_\delta \in k$ and a well ordered support $\operatorname{supp}(w) \subseteq \Gamma_0$, with the valuation $\nu(w) = \min\operatorname{supp}(w)$. The field $K_0$ is a subfield of $H_0$, and on $K_0$ the valuation $\nu$ is the monomial valuation: distinct monomials in $z$ have distinct values. We use three monomial bases. The first is $K = k(x)$ with $\Gamma_0 = \Gamma$ and $H = k((x^\Gamma))$. The second is $K' = k(x^{\Gamma'})$ for the group $\Gamma' = \Gamma + \mathbb{Z}\lambda$, where $\lambda$ is the distance of the coordinate $t$ below. We use $K'$ only when $\lambda \in \mathbb{Q}\Gamma$. Then $\Gamma'$ contains $\Gamma$ with a finite index, and Corollary 4.3.2 (2) shows that $K'$ is a monomial base. Lemma 4.4.11 gives the same fact, and also $[K' : K] = d$ for the order $d$ of $\lambda$ modulo $\Gamma$ and $K'^h = K^h(x^\lambda)$. The third is $K_E = k(y)$ with $y_i = x_i^{1/p^E}$ and $\Gamma_E = p^{-E}\Gamma$.
 
 This statement is not in Lean.
 
@@ -58,7 +58,7 @@ This statement is not in Lean.
 
 **Theorem 4.2.6 (Kaplansky).** Let $L$ be a valued field, and let $(a_r)_{r \ge 0}$ be a pseudo Cauchy sequence in $L$: $\nu(a_{r''} - a_{r'}) > \nu(a_{r'} - a_r)$ for $r < r' < r''$. Assume that there is $P \in L[X]$ such that $\nu(P(a_r))$ is not eventually constant, and that $(a_r)$ has no limit in $L$. Then $L$ has a proper immediate algebraic extension.
 
-Here an element $b$ is a limit of $(a_r)$ if $\nu(b - a_r) = \nu(a_{r + 1} - a_r)$ for each large $r$. The form used is [Kap42, Theorem 3] together with the lemma of the same paper that $\nu(P(a_r))$ is eventually constant or eventually strictly increasing, for each pseudo Cauchy sequence and each polynomial $P$. Kaplansky calls the sequence of algebraic type if $\nu(P(a_r))$ is eventually increasing for some $P$. By the lemma, this is the same as our condition. The extension is proper. Kaplansky's Theorem 3 gives it as $L(a)$, where $a$ is a root of a polynomial $q$ of least degree such that $\nu(q(a_r))$ is not eventually constant. If $q$ had the degree 1, its root $b$ would lie in $L$, and $\nu(b - a_r)$ would not be eventually constant. Then $b$ would be a limit of $(a_r)$ in $L$, and the hypothesis excludes this. So $q$ has a degree at least 2, and $q$ is irreducible because its degree is least. So $a \notin L$. The sequences of [Kap42] are indexed by well ordered sets with no last element, so sequences indexed by $\mathbb{N}$ are included. We use the theorem in Lemma 4.2.23.
+Here an element $b$ is a limit of $(a_r)$ if $\nu(b - a_r) = \nu(a_{r + 1} - a_r)$ for each large $r$. The form used is [Kap42, Theorem 3] together with the lemma of the same paper that $\nu(P(a_r))$ is eventually constant or eventually strictly increasing, for each pseudo Cauchy sequence and each polynomial $P$. Kaplansky calls the sequence of algebraic type if $\nu(P(a_r))$ is eventually increasing for some $P$. By the lemma, this is the same as our condition. The extension is proper. Kaplansky's Theorem 3 gives it as $L(a)$, where $a$ is a root of a polynomial $q$ of least degree such that $\nu(q(a_r))$ is not eventually constant. If $q$ had the degree 1, its root $b$ would lie in $L$, and $\nu(b - a_r)$ would not be eventually constant. Then $b$ would be a limit of $(a_r)$ in $L$, and the hypothesis excludes this. So $q$ has a degree at least 2, and $q$ is irreducible because its degree is least. So $a \notin L$. The sequences of [Kap42] are indexed by well ordered sets with no last element, so sequences indexed by $\mathbb{N}$ are included. We use the theorem in Lemma 4.2.23. Proposition 4.2.41 gives the claim of Lemma 4.2.23 that we need without this theorem (Remark 4.2.42).
 
 Status: known ([Kap42, Theorem 3]). We do not reproduce the proof.
 
@@ -181,6 +181,8 @@ This statement is not in Lean.
 
 *Proof.* The field $k$ is perfect, so $K_0 = \bigoplus_az^aK_0^p$. The field $K_0L^p$ lies between $K_0$ and $L$. The field $L$ is purely inseparable over it, because $L^p \subseteq K_0L^p$, and separable over it, because $L/K_0$ is separable. So $L = K_0L^p = \sum_az^aL^p$. The value $\nu(z^aw^p)$ lies in $\sum_ia_i\gamma_i + p\Gamma_0$, and these classes are pairwise distinct, because $\gamma_1, \dots, \gamma_m$ is a basis of $\Gamma_0$. So the values of the nonzero terms are pairwise distinct, the value of the sum is the minimum, and the sum is direct. If $L \subseteq H_0$, the support of $z^aw_a^p$ lies in $\sum_ia_i\gamma_i + p\Gamma_0$, which does not meet $p\Gamma_0$ for $a \ne 0$. $\square$
 
+Lemma 4.2.33 uses this lemma for $L = K_0$ to show that the Frobenius map keeps the distance to $K_0$.
+
 Status: elementary. We give the proof, and we do not claim that it is new.
 
 This statement is not in Lean.
@@ -205,7 +207,7 @@ $$R(w) = \sum_{\delta \in \Gamma_0,\ \delta < 0,\ \delta \notin p\Gamma_0}\Big(\
 
 *Proof.* (1) For a fixed $\delta < 0$, $p^n\delta \to -\infty$, and $\operatorname{supp}(w)$ has a least element, so the inner sum is finite. A point of $\operatorname{supp}(R(w))$ lies in $p^{-n}(\operatorname{supp}(w) \cap (-\infty, 0))$ for some $n$, and this set lies in $[\nu(w)/p^n, 0)$. A strictly decreasing sequence in $\operatorname{supp}(R(w))$ lies below its first term $\delta_1 < 0$, so it meets only the finitely many sets with $\nu(w)/p^n \le \delta_1$, and each of them is well ordered. So the support is well ordered. The map is additive because $u \mapsto u^{1/p^n}$ is additive on $k$. (2) If $\delta < \nu(w)$ and $\delta < 0$, then $p^n\delta \le \delta < \nu(w)$, so all the coefficients vanish. (3) For odd $w$ and $n \ge 1$, the point $p^n\delta \in p\Gamma_0$ is not in the support. (4) Only the finitely many $\delta = \epsilon/p^n$ with $\epsilon$ in the finite negative support can occur. (5) By Theorem 4.2.11 (3) take $a' \in K_0$ with $\nu(a - a') > 0$. Then $R(a) = R(a') + R(a - a') = R(a')$ by (1) and (2), and $R(a')$ has a finite support by Lemma 4.2.14 and (4). Write $a'_{<0} = \sum_{\epsilon \in S}c_\epsilon x^\epsilon$ with $S$ finite. It lies in $K_0$. Each $\epsilon \in S$ is $\epsilon = p^n\delta$ with $n \ge 0$ and $\delta \in \Gamma_0 \setminus p\Gamma_0$ ($n$ and $\delta$ are unique because $\Gamma_0$ is free of finite rank). A telescoping sum gives $c_\epsilon x^\epsilon - c_\epsilon^{1/p^n}x^\delta = \sum_{i = 1}^n\wp(c_\epsilon^{1/p^i}x^{\epsilon/p^i})$, with $x^{\epsilon/p^i} \in K_0$. We add these equations over $\epsilon \in S$ and get $a'_{<0} - R(a') \in \wp(K_0)$. The element $a - a'_{<0}$ has a value at least $0$, so it lies in $\wp(K_0^h)$ by Lemma 4.2.19. $\square$
 
-This is Lemma 3.54.7 in another form.
+This is Lemma 3.54.7 in another form. Lemma 4.2.35 gives part 5 for a finite sum, with no Hensel step, and Remark 4.2.38 shows where it can replace the map $R$.
 
 Status: elementary. We give the proof, and we do not claim that it is new.
 
@@ -313,7 +315,7 @@ This statement is not in Lean.
 
 *Proof.* Put $\delta = \nu(R(w))$. By Lemma 4.2.20 (2), $\delta < 0$ and $\delta \in \Gamma_0 \setminus p\Gamma_0$. Take $a \in K_0$ with $\nu(w - a) > \delta$. Then $\nu(R(w) - R(a)) = \nu(R(w - a)) \ge \nu(w - a) > \delta$, so $\nu(R(a)) = \delta$. By Lemma 4.2.20 (5), take $e \in K_0^h$ with $\wp(e) = a - R(a)$. Then $\wp(\vartheta - e) = (w - a) + R(a)$ has the value $\delta < 0$. By Lemma 4.2.21 (2), $\nu(\vartheta - e) = \delta/p$, and $\delta/p \notin \Gamma_0$ because $\delta \notin p\Gamma_0$. $\square$
 
-The lemma needs no transcendence of $w$ and no coordinate. It holds for each element $w$ of the Hahn field.
+The lemma needs no transcendence of $w$ and no coordinate. It holds for each element $w$ of the Hahn field. Lemma 4.2.36 and Corollary 4.2.37 give a form with a finite truncation and with no hypothesis on the distance.
 
 Status: a result of this project. The proof is new, and it is not yet in a journal.
 
@@ -329,24 +331,158 @@ Status: a result of this project, with cited input [Kap42, Theorem 3], [Kuh10, T
 
 This statement is not in Lean.
 
+### Exact distances and finite reductions
+
+The statements of this subsection sharpen Lemmas 4.2.20 and 4.2.31 and Corollary 4.3.11 (5). They use no infinite reduction and no hypothesis on the distance of the right side of an Artin-Schreier equation.
+
+**Lemma 4.2.33 (the Frobenius map keeps the distance).** Let $K_0$ be a monomial base, and let $u \in \Omega$ be such that $K_0(u)$ has the value group $\Gamma_0$.
+
+1. Let $r \in \mathbb{R}$. There is $c \in K_0$ with $\nu(u^p - c) > pr$ if and only if there is $b \in K_0$ with $\nu(u - b) > r$. The same holds with $\ge$ in the place of $>$.
+2. $\operatorname{dist}(u^p, K_0) = p\operatorname{dist}(u, K_0)$, and one supremum is attained exactly when the other supremum is attained.
+
+*Proof.* (1) If $\nu(u - b) > r$ with $b \in K_0$, then $c = b^p \in K_0$ and $\nu(u^p - c) = p\nu(u - b) > pr$. Conversely, let $c \in K_0$. Lemma 4.2.18 for $L = K_0$ gives $c = w_0^p + \sum_{a \ne 0}z^aw_a^p$ with $w_a \in K_0$. Then
+$$u^p - c = (u - w_0)^p - \sum_{a \ne 0}z^aw_a^p.$$
+The element $u - w_0$ lies in $K_0(u)$. So if it is not $0$, its value lies in $\Gamma_0$, and the value of $(u - w_0)^p$ lies in $p\Gamma_0$. For $a \ne 0$, the value of a nonzero term $z^aw_a^p$ lies in the class $\sum_ia_i\gamma_i + p\Gamma_0$, and this class is not $p\Gamma_0$. These classes are pairwise distinct, because $\gamma_1, \dots, \gamma_m$ is a basis of $\Gamma_0$. So the nonzero terms have pairwise distinct values, and
+$$\nu(u^p - c) = \min\big(p\nu(u - w_0), \min_{a \ne 0}\nu(z^aw_a^p)\big) \le p\nu(u - w_0).$$
+So $\nu(u^p - c) > pr$ gives $\nu(u - w_0) > r$, and $\nu(u^p - c) \ge pr$ gives $\nu(u - w_0) \ge r$, with $w_0 \in K_0$. (2) By (1) with $>$, a real number $r$ is less than $\operatorname{dist}(u, K_0)$ if and only if $pr$ is less than $\operatorname{dist}(u^p, K_0)$. This gives the equality. If $\nu(u - b) = \operatorname{dist}(u, K_0)$ with $b \in K_0$, then $\nu(u^p - b^p) = \operatorname{dist}(u^p, K_0)$. If $\nu(u^p - c) = \operatorname{dist}(u^p, K_0)$ with $c \in K_0$, then the element $w_0$ of the proof of (1) has $\nu(u - w_0) \ge \operatorname{dist}(u, K_0)$. This also holds if the distances are $\infty$: then $u^p = c$, the displayed formula gives $u = w_0$, and $u \in K_0$. $\square$
+
+Lemma 4.3.7 gives the inequality $\operatorname{dist}(w^p, K_E) \ge p\operatorname{dist}(w, K_E)$ for each $w$. The equality needs the hypothesis on the value group. For example, let $K_0 = K$ and $u = x_1^{1/p}$. For $b \in K$ the values of $u$ and $b$ lie in distinct classes modulo $\Gamma$, so $\nu(u - b) \le \nu(u)$, and $\operatorname{dist}(u, K) = \nu(x_1)/p$. But $u^p = x_1 \in K$, so $\operatorname{dist}(u^p, K) = \infty$.
+
+Status: elementary. We give the proof, and we do not claim that it is new.
+
+This statement is not in Lean.
+
+**Lemma 4.2.34 (the exact Artin-Schreier distance).** Let $K_0$ be a monomial base, and let $\vartheta \in \Omega$ be such that $K_0(\vartheta)$ has the value group $\Gamma_0$. Put $w = \wp(\vartheta)$ and $\mu = \operatorname{dist}(w, K_0)$, and assume that $\mu \le 0$. Then $\operatorname{dist}(\vartheta, K_0) = \mu/p$. If $\mu < 0$, then one supremum is attained exactly when the other supremum is attained.
+
+*Proof.* Put $d = \operatorname{dist}(\vartheta, K_0)$. By Lemma 4.2.33 (2), $\operatorname{dist}(\vartheta^p, K_0) = pd$. Also $\operatorname{dist}(-\vartheta, K_0) = d$. If $d > 0$, which includes $d = \infty$, then Lemma 4.2.15 (4) gives $\mu \ge \min(pd, d) > 0$. This is false, so $d \le 0$. If $d < 0$, then $pd < d$, and the equality case of Lemma 4.2.15 (4) gives $\mu = pd$. If $d = 0$, then Lemma 4.2.15 (4) gives $\mu \ge 0$, so $\mu = 0 = pd$. In each case $d = \mu/p$.
+
+Now let $\mu < 0$. Then $d = \mu/p$, so $\mu < d < 0$. If $\nu(\vartheta - b) = d$ with $b \in K_0$, then Lemma 4.2.21 (2) gives $\nu(w - \wp(b)) = \nu(\wp(\vartheta - b)) = pd = \mu$, and $\wp(b) \in K_0$. Conversely, assume that the supremum $d$ is not attained. By Lemma 4.2.33 (2), the supremum $\operatorname{dist}(\vartheta^p, K_0) = \mu$ is not attained. Let $c \in K_0$. Since $d > \mu$, there is $b \in K_0$ with $\nu(\vartheta - b) > \mu$. Then
+$$w - c = \big(\vartheta^p - (c + b)\big) - (\vartheta - b),$$
+where the first term has a value less than $\mu$ and the second term has a value larger than $\mu$. So $\nu(w - c) < \mu$, and the supremum $\mu$ is not attained. $\square$
+
+Lemma 4.2.30 (2) gives the hypothesis $\mu \le 0$ for each representative of a defect step. Corollary 4.3.12 uses the lemma for the Frobenius reduction.
+
+Status: elementary. We give the proof, and we do not claim that it is new.
+
+This statement is not in Lean.
+
+**Lemma 4.2.35 (the finite reduction).** Let $K_0$ be a monomial base. Each $\epsilon \in \Gamma_0$ with $\epsilon \ne 0$ has exactly one form $\epsilon = p^{n(\epsilon)}\rho(\epsilon)$ with an integer $n(\epsilon) \ge 0$ and $\rho(\epsilon) \in \Gamma_0 \setminus p\Gamma_0$. Let $S \subset \Gamma_0$ be a finite set of negative numbers, let $c_\epsilon \in k$ for $\epsilon \in S$, and put $c_\epsilon = 0$ for $\epsilon \in \Gamma_0 \setminus S$. Let
+$$b = \sum_{\epsilon \in S}c_\epsilon x^\epsilon, \qquad R_{\mathrm{fin}}(b) = \sum_{\epsilon \in S}c_\epsilon^{1/p^{n(\epsilon)}}x^{\rho(\epsilon)}, \qquad e_0 = \sum_{\epsilon \in S}\sum_{i = 1}^{n(\epsilon)}c_\epsilon^{1/p^i}x^{\epsilon/p^i}.$$
+Then $b$, $R_{\mathrm{fin}}(b)$ and $e_0$ lie in $K_0$, and $b - R_{\mathrm{fin}}(b) = \wp(e_0)$. The support of $R_{\mathrm{fin}}(b)$ lies in $(-\infty, 0) \setminus p\Gamma_0$. For $\rho \in \Gamma_0 \setminus p\Gamma_0$ with $\rho < 0$, the coefficient of $x^\rho$ in $R_{\mathrm{fin}}(b)$ is the finite sum $\sum_{n \ge 0}c_{p^n\rho}^{1/p^n}$.
+
+*Proof.* Write $\epsilon = \sum_ia_i\gamma_i$ with $a_i \in \mathbb{Z}$. Since $\epsilon \ne 0$, some $a_i$ is not $0$, and $p^n$ divides it for finitely many $n$ only. So there is a largest $n$ with $\epsilon \in p^n\Gamma_0$. Call it $n(\epsilon)$, and put $\rho(\epsilon) = \epsilon/p^{n(\epsilon)}$. Then $\rho(\epsilon) \notin p\Gamma_0$. If $\epsilon = p^n\rho$ with $\rho \in \Gamma_0 \setminus p\Gamma_0$, then $\epsilon \in p^n\Gamma_0$, and $\epsilon \notin p^{n + 1}\Gamma_0$, because $\rho = p\rho'$ with $\rho' \in \Gamma_0$ would follow. So $n = n(\epsilon)$ and $\rho = \rho(\epsilon)$. For $\epsilon \in \Gamma_0$ the monomial $x^\epsilon$ is a Laurent monomial in $z$, so it lies in $K_0$. Also $\epsilon/p^i \in \Gamma_0$ for $i \le n(\epsilon)$, and $k$ is perfect. So $b$, $R_{\mathrm{fin}}(b)$ and $e_0$ lie in $K_0$. For $c \in k$ and $i \ge 1$,
+$$\wp\big(c^{1/p^i}x^{\epsilon/p^i}\big) = c^{1/p^{i - 1}}x^{\epsilon/p^{i - 1}} - c^{1/p^i}x^{\epsilon/p^i}.$$
+The sum over $1 \le i \le n(\epsilon)$ telescopes to $cx^\epsilon - c^{1/p^{n(\epsilon)}}x^{\rho(\epsilon)}$. The sum over $\epsilon \in S$ gives $\wp(e_0) = b - R_{\mathrm{fin}}(b)$, because $\wp$ is additive. Each $\rho(\epsilon)$ is negative and not in $p\Gamma_0$. Let $\rho < 0$ with $\rho \notin p\Gamma_0$. The $\epsilon \in S$ with $\rho(\epsilon) = \rho$ are the $\epsilon = p^n\rho \in S$ with $n \ge 0$, and for them $n(\epsilon) = n$. This gives the coefficient. The sum is finite because $S$ is finite. $\square$
+
+The finite set $S$ and the uniqueness of $n(\epsilon)$ need that $\Gamma_0$ is free of finite rank, so that $\bigcap_np^n\Gamma_0 = 0$. For such a sum $b$, $R_{\mathrm{fin}}(b)$ is the element $R(b)$ of Lemma 4.2.20. The lemma needs no infinite sum and no Hensel step.
+
+Status: elementary. We give the proof, and we do not claim that it is new.
+
+This statement is not in Lean.
+
+**Lemma 4.2.36 (a ramified root from a finite truncation).** Let $K_0$ be a monomial base, and let $w \in H_0$. Let $\rho \in \Gamma_0 \setminus p\Gamma_0$ with $\rho < 0$. Assume that $\operatorname{supp}(w) \cap (-\infty, \rho]$ is finite and that $\sigma = \sum_{n \ge 0}w_{p^n\rho}^{1/p^n} \ne 0$. Put $b = \sum_{\epsilon \le \rho}w_\epsilon x^\epsilon$ and $\delta = \nu(R_{\mathrm{fin}}(b))$, with $R_{\mathrm{fin}}$ as in Lemma 4.2.35. Then $\delta \le \rho$ and $\delta \in \Gamma_0 \setminus p\Gamma_0$, and for each root $\vartheta \in \Omega$ of $\wp(X) = w$ there is $e \in K_0$ with $\nu(\vartheta - e) = \delta/p \notin \Gamma_0$.
+
+*Proof.* The sum $\sigma$ is finite, because $p^n\rho$ tends to $-\infty$ and $\operatorname{supp}(w)$ has a least element. The element $b$ is a finite sum of monomials with negative exponents, so Lemma 4.2.35 applies to it. The points $p^n\rho$ with $n \ge 0$ are at most $\rho$, so the coefficient of $x^\rho$ in $R_{\mathrm{fin}}(b)$ is $\sigma \ne 0$ (Lemma 4.2.35). So $R_{\mathrm{fin}}(b) \ne 0$, and $\delta \le \rho$. The number $\delta$ is a point of the support of $R_{\mathrm{fin}}(b)$, so $\delta \notin p\Gamma_0$ by Lemma 4.2.35. The support of $w - b$ lies in $(\rho, \infty)$, and it is well ordered, so $\nu(w - b) > \rho \ge \delta$. Take $e_0 \in K_0$ with $\wp(e_0) = b - R_{\mathrm{fin}}(b)$ (Lemma 4.2.35). Then
+$$\wp(\vartheta - e_0) = (w - b) + R_{\mathrm{fin}}(b),$$
+and this element has the value $\delta < 0$. By Lemma 4.2.21 (2), $\nu(\vartheta - e_0) < 0$, because a value at least $0$ would give $\nu(\wp(\vartheta - e_0)) \ge 0$. Then Lemma 4.2.21 (2) gives $\nu(\vartheta - e_0) = \delta/p$, and $\delta/p \notin \Gamma_0$ because $\delta \notin p\Gamma_0$. Put $e = e_0$. $\square$
+
+The lemma needs no hypothesis on $\operatorname{dist}(w, K_0)$, and it does not use the map $R$ of Lemma 4.2.20 or Lemma 4.2.19.
+
+Status: elementary. We give the proof, and we do not claim that it is new.
+
+This statement is not in Lean.
+
+**Corollary 4.2.37 (an odd part with the accumulation point 0).** Let $K_0$ be a monomial base, and let $w = O + z$ with $O, z \in H_0$. Assume that $O$ is odd, $\operatorname{acc}(O) = 0$ and $\operatorname{acc}(z) > 0$. Then there is $\rho$ as in Lemma 4.2.36, with $\sigma = O_\rho$. So for each root $\vartheta \in \Omega$ of $\wp(X) = w$ there is $e \in K_0$ with $\nu(\vartheta - e) \notin \Gamma_0$. In particular, no field that contains $K_0$ and has the value group $\Gamma_0$ contains a root of $\wp(X) = w$.
+
+*Proof.* By Lemma 4.2.16, $\operatorname{supp}(z) \cap (-\infty, 0]$ is finite. So the set $Z = \{\rho(\epsilon) : \epsilon \in \operatorname{supp}(z),\ \epsilon < 0\}$ is finite, with $\rho(\epsilon)$ as in Lemma 4.2.35. Since $\operatorname{acc}(O) = 0$, Lemma 4.2.15 (1) shows that $\operatorname{supp}(O) \cap (-1, 0)$ is infinite. Choose a point $\rho$ of this set with $\rho \notin Z$. Then $\rho < 0$, and $\rho \notin p\Gamma_0$, because $O$ is odd. The set $\operatorname{supp}(w) \cap (-\infty, \rho]$ lies in the union of $\operatorname{supp}(O) \cap (-\infty, \rho]$ and $\operatorname{supp}(z) \cap (-\infty, 0]$. The first set is finite by Lemma 4.2.15 (1), because $\rho < \operatorname{acc}(O)$. So the union is finite. We compute $\sigma = \sum_{n \ge 0}w_{p^n\rho}^{1/p^n}$. For $n \ge 1$, $p^n\rho \in p\Gamma_0$, so $O_{p^n\rho} = 0$, because $O$ is odd. For $n \ge 0$, if $z_{p^n\rho} \ne 0$, then $p^n\rho$ is a negative point of $\operatorname{supp}(z)$ with $\rho(p^n\rho) = \rho$, so $\rho \in Z$. This is false. So $\sigma = O_\rho \ne 0$. Lemma 4.2.36 gives the element $e$. If a field $L_1$ contains $K_0$ and $\vartheta$, then $\vartheta - e \in L_1$ has a value outside $\Gamma_0$, so the value group of $L_1$ is not $\Gamma_0$. $\square$
+
+Status: elementary. We give the proof, and we do not claim that it is new.
+
+This statement is not in Lean.
+
+**Remark 4.2.38 (where the finite truncation can replace the reduction).** Corollary 4.2.37 can replace the map $R$ and Lemma 4.2.31 in the two places where Section 4.4 uses them.
+
+1. Theorem 4.4.2, Steps 3 and 4. There the base is $K'$, and $w = \iota(g^*) = \kappa\xi^p - \kappa\xi - \kappa A \in H'$. Put $O = \kappa\xi^p$ and $z = -\kappa\xi - \kappa A$. Step 3 shows that $O$ is odd with $\operatorname{acc}(O) = 0$ and that $\operatorname{acc}(\kappa\xi) = -\lambda_g + \lambda_g/p > 0$. The element $\kappa A$ lies in $K'^h \cap H'$, so $\operatorname{acc}(\kappa A) = \infty$ by Lemma 4.2.15 (5). Lemma 4.2.15 (2) and (4) give $\operatorname{acc}(z) > 0$. Corollary 4.2.37 over $K'$ gives $e' \in K'$ with $\nu(\vartheta - e') \notin \Gamma'$, and Step 4 ends as before. This route does not need $\operatorname{dist}(\iota(g^*), K') = 0$.
+2. Theorem 4.4.4, Sub-case 2b. There the base is $K$, and $w = \tilde g = A_r + C'_0u_r + O_r \in H$. The proof shows that $O_r$ is odd with $\operatorname{acc}(O_r) = 0$ and that $\operatorname{acc}(C'_0u_r) = \mu'_0 > 0$ if $C'_0 \ne 0$. The element $A_r$ lies in $K^h \cap H$, so $\operatorname{acc}(A_r) = \infty$. Corollary 4.2.37 with $O = O_r$ and $z = A_r + C'_0u_r$ shows that $F^h$, which contains $K$ and has the value group $\Gamma$, contains no root of $\wp(X) = \tilde g$. This is the contradiction of the sub-case.
+3. Corollary 4.3.11 (5) uses $R$ and Lemma 4.2.20 (5). Corollary 4.3.12 gives the equality $\operatorname{dist}(T, K_E) = \mu'/p$ from Lemma 4.2.34, with neither of them.
+
+With these three changes, Sections 4.3 and 4.4 need neither the map $R$ of Lemma 4.2.20 nor Lemma 4.2.31. The other statements of Sections 4.2 to 4.4 do not use them. This remark does not change the proofs of Sections 4.3 and 4.4.
+
+**Lemma 4.2.39 (a uniform gain).** Let $(K_0, s)$ be admissible, and let $h \in K_0^h[X]$ be not constant, with $D = \deg h$. For $1 \le j \le D$ let $c_j \in \Omega^\times$ with $\nu(c_j) + \beta_j(h) \ge 0$. Put $\epsilon_j = c_jh^{[j]}(s)$ and $\epsilon_{j, r} = c_jh^{[j]}(a_r)$. Let $\bar e_j \in k$ be the residue of $\epsilon_j$, that is, the element of $k$ with $\nu(\epsilon_j - \bar e_j) > 0$. Then there are $r_0$ and $\eta > 0$ such that $\nu(\epsilon_{j, r} - \bar e_j) \ge \eta$ for each $j \le D$ and each $r \ge r_0$. In particular the residue of $\epsilon_{j, r}$ is $\bar e_j$ for each $r \ge r_0$.
+
+*Proof.* The residue field of $\Omega$ is algebraic over the residue field $k$ of $H$, so it is $k$. We have $\nu(\epsilon_j) = \nu(c_j) + \beta_j(h) \ge 0$, so $\bar e_j$ exists, and it is unique. If $h^{[j]} = 0$, then $\epsilon_{j, r} = 0 = \bar e_j$ for each $r$. Let $h^{[j]} \ne 0$. The number $\eta_j = \nu(\epsilon_j - \bar e_j) > 0$ does not depend on $r$. Put $\psi_j(r) = \nu(h^{[j]}(s) - h^{[j]}(a_r))$. By Lemma 4.2.25 there is $r_0$ such that, for each such $j$, $\psi_j(r) \ge \psi_j(r_0) > \beta_j(h)$ for each $r \ge r_0$. Then for $r \ge r_0$
+$$\nu(\epsilon_{j, r} - \epsilon_j) = \nu(c_j) + \psi_j(r) \ge \nu(c_j) + \psi_j(r_0) > \nu(c_j) + \beta_j(h) \ge 0.$$
+Let $\eta$ be the least of the finitely many positive numbers $\eta_j$ and $\nu(c_j) + \psi_j(r_0)$, or $\eta = 1$ if all of them are $\infty$. Then $\nu(\epsilon_{j, r} - \bar e_j) \ge \min(\nu(\epsilon_{j, r} - \epsilon_j), \eta_j) \ge \eta$. $\square$
+
+The bound comes from one fixed element: $\epsilon_j$ does not depend on $r$, and $\psi_j(r)$ does not decrease. A positive bound for each $r$ alone is not sufficient for Lemma 4.4.1, where the bound must be larger than $D(\lambda - \gamma_r)$ for large $r$. Lemma 4.4.1 proves the same bound in its proof, for $h = f$ and $c_j = x^{j\lambda}/\pi$. It compares with the fixed element $\epsilon_j^{(r_0)} \in K_0^h$ in the place of $\epsilon_j$.
+
+Status: elementary, given Lemma 4.2.25. We give the proof, and we do not claim that it is new. Through Lemma 4.2.25 it has the cited input of that lemma.
+
+This statement is not in Lean.
+
+### Best approximation without Kaplansky's theorem
+
+**Lemma 4.2.40 (best approximation in a finite extension).** Let $K_0$ be a monomial base, and let $M \subseteq \Omega$ be a finite extension of $K_0^h$, with the value group $\Gamma_M$.
+
+1. $[M : K_0^h] = (\Gamma_M : \Gamma_0)$, and the residue field of $M$ is $k$. Let $e = (\Gamma_M : \Gamma_0)$, and let $u_0 = 1, u_1, \dots, u_{e - 1} \in M$ have values in the $e$ distinct classes of $\Gamma_M$ modulo $\Gamma_0$. Then $M = \bigoplus_iK_0^hu_i$, and $\nu(\sum_ib_iu_i) = \min_i\nu(b_iu_i)$ for $b_i \in K_0^h$.
+2. Let $\alpha \in M \setminus K_0^h$, and write $\alpha = \sum_ia_iu_i$ with $a_i \in K_0^h$. Then the set $\{\nu(\alpha - b) : b \in K_0\}$ has a largest element, namely $\min_{i \ge 1}\nu(a_iu_i)$. The same holds with $K_0^h$ in the place of $K_0$.
+
+*Proof.* (1) The argument after Theorem 4.2.5 shows that $K_0^h$ is defectless. So $[M : K_0^h] = ef$, where $f$ is the degree of the residue field of $M$ over $k$. That residue field is algebraic over $k$, which is algebraically closed, so $f = 1$. The values $\nu(b_iu_i)$ of the nonzero terms lie in pairwise distinct classes modulo $\Gamma_0$, so they are pairwise distinct. This gives the formula for $\nu$, and it shows that $u_0, \dots, u_{e - 1}$ are linearly independent over $K_0^h$. There are $e = [M : K_0^h]$ of them, so they are a basis. (2) Since $\alpha \notin K_0^h$, some $a_i$ with $i \ge 1$ is not $0$, so $m_\alpha = \min_{i \ge 1}\nu(a_iu_i)$ is finite. For $b \in K_0^h$, part 1 gives $\nu(\alpha - b) = \min(\nu(a_0 - b), m_\alpha) \le m_\alpha$, with equality for $b = a_0$. By Lemma 4.2.15 (5) there is $b \in K_0$ with $\nu(a_0 - b) > m_\alpha$, and then $\nu(\alpha - b) = m_\alpha$. $\square$
+
+The extension $M/K_0^h$ need not be separable. For example, $M = K_0^h(z_1^{1/p})$ has the degree $p$ and $e = p$.
+
+Status: elementary, given the cited input [Kuh10, Theorem 1.1] and Theorem 2.3 of Kuhlmann, The defect, through the argument after Theorem 4.2.5. We give the proof, and we do not claim that it is new.
+
+This statement is not in Lean.
+
+**Proposition 4.2.41 (no algebraic element at the distance).** Let $(K_0, s)$ be admissible with $\delta = \operatorname{dist}(s, K_0)$, and let $(a_r)$ be any sequence in $K_0$ such that $\gamma_r = \nu(s - a_r)$ increases strictly to $\delta$. Let $A \subseteq \Omega$ be the algebraic closure of $K_0$ in $\Omega$.
+
+1. $\nu(s - \alpha) < \delta$ for each $\alpha \in A$. In particular $s \notin A$.
+2. For each nonzero $P \in A[X]$ there is $r_1$ with $\nu(P(a_r)) = \nu(P(s)) < \infty$ for each $r \ge r_1$.
+
+So the last claim of Lemma 4.2.23 and Corollary 4.2.24 hold, with Lemma 4.2.40 in the place of Theorems 4.2.5 and 4.2.6.
+
+*Proof.* (1) Let $\alpha \in A$, and assume that $\nu(s - \alpha) \ge \delta$. Suppose first that $\alpha \in K_0^h$. By Lemma 4.2.15 (5) there is $b \in K_0$ with $\nu(\alpha - b) > \delta$, so $\nu(s - b) \ge \delta$. Then the supremum $\delta$ is attained, which is false. Suppose now that $\alpha \notin K_0^h$, and put $M = K_0^h(\alpha)$, a finite extension of $K_0^h$. For $b \in K_0$ we have $\nu(s - b) < \delta \le \nu(s - \alpha)$, so $\nu(\alpha - b) = \nu(s - b)$. As $b$ runs through $K_0$, the left side has a largest value by Lemma 4.2.40 (2). The right side has no largest value, because the supremum $\delta$ is not attained. This is a contradiction. So $\nu(s - \alpha) < \delta$. For $\alpha = s$ the value would be $\infty$, so $s \notin A$. (2) If $P$ is constant, there is nothing to prove. Otherwise write $P = c\prod_j(X - \alpha_j)$ with $c \in A^\times$ and $\alpha_j \in \Omega$. The field $A$ is algebraically closed, because $\Omega$ is algebraically closed, so $\alpha_j \in A$. By (1), $\epsilon_j = \nu(s - \alpha_j) < \delta$, and $\epsilon_j$ is finite. Choose $r_1$ with $\gamma_{r_1} > \max_j\epsilon_j$. For $r \ge r_1$ we have $\nu(s - a_r) = \gamma_r > \epsilon_j$, so $\nu(a_r - \alpha_j) = \epsilon_j$ for each $j$. So $\nu(P(a_r)) = \nu(c) + \sum_j\epsilon_j = \nu(P(s))$, and this is finite. $\square$
+
+Status: elementary, given the cited input [Kuh10, Theorem 1.1] and Theorem 2.3 of Kuhlmann, The defect, through Lemma 4.2.40. It does not use [Kap42, Theorem 3]. The method is the classical method for immediate extensions. We give the proof, and we do not claim that it is new.
+
+This statement is not in Lean.
+
+**Remark 4.2.42 (a route without Theorem 4.2.6).** The first part of the proof of Lemma 4.2.23 shows that $(a_r)$ is pseudo Cauchy with no limit in $K_0^h$, and it uses only the density. Proposition 4.2.41 (2) gives the last claim of Lemma 4.2.23 for each nonzero $P \in K_0^h[X]$, and also for each nonzero $P$ over a finite extension of $K_0^h$. It also gives Corollary 4.2.24, with no use of Lemma 4.2.22. So Lemma 4.2.23, Corollary 4.2.24 and the statements that use them, Lemmas 4.2.25 to 4.2.29 and 4.2.32, hold with Lemma 4.2.40 in the place of Theorems 4.2.5 and 4.2.6 in the proof of Lemma 4.2.23. Theorem 4.2.6 is used only in Lemma 4.2.23. So on this route no statement of Sections 4.2 to 4.4 uses [Kap42, Theorem 3]. The cited input [Kuh10, Theorem 1.1] stays. We keep the proof of Lemma 4.2.23 as it is.
+
+### Elementary proofs on $p$-bases
+
+**Remark 4.2.43 (elementary proofs on $p$-bases and henselizations).** The handbook already contains the facts on $p$-bases and henselizations that the reduction to a monomial base uses: Lemmas 3.55.4 and 3.55.5, Proposition 3.55.7, Corollary 3.55.8 and Lemma 3.52.1. Volume 5, Corollary 4.5.6, gives a defectless henselian monomial field in its own setting. The proof of Lemma 3.55.5 uses differentials and [Har, Chapter II, Theorem 8.6A]. The three facts below give parts 1 and 2 of Lemma 3.55.5 with no differentials. Let $k$ be a perfect field of characteristic $p$, and let $F/k$ be finitely generated with $n = \operatorname{trdeg}_kF$.
+
+1. $[F : F^p] = p^n$. Let $z_1, \dots, z_n$ be any transcendence basis, and $E = k(z)$. Then $E^p = k(z^p)$, because $k$ is perfect. The monomials $z^a$ with $a \in \{0, \dots, p - 1\}^n$ span $E$ over $E^p$, and they are linearly independent over $E^p$, because the monomials $z^{a + pc}$ are pairwise distinct and the $z_i$ are algebraically independent. So $[E : E^p] = p^n$. The Frobenius map is an isomorphism $F \to F^p$ that maps $E$ onto $E^p$, so $[F^p : E^p] = [F : E] < \infty$. The tower $E^p \subseteq E \subseteq F$ and the tower $E^p \subseteq F^p \subseteq F$ give $[F : E]p^n = [F : F^p][F : E]$. This proof does not use a separating transcendence basis.
+2. If $u_1, \dots, u_r \in F$ are $p$-independent, then they are algebraically independent over $k$. Let $P \ne 0$ be a polynomial over $k$ of least total degree with $P(u) = 0$. Then $\deg P \ge 1$. Since $k$ is perfect, $P = \sum_{a \in \{0, \dots, p - 1\}^r}U^aQ_a(U)^p$ with polynomials $Q_a$ over $k$, and some $Q_a$ is not $0$. The monomials $u^a$ are linearly independent over $F^p$, so $Q_a(u)^p = 0$ and $Q_a(u) = 0$ for each $a$. A nonzero $Q_a$ has a degree at most $\deg P/p < \deg P$. This contradicts the choice of $P$.
+3. If $E \subseteq F$ with $F/E$ finite and $F = EF^p$, then $F/E$ is separable. Let $S$ be the separable closure of $E$ in $F$. Then $F/S$ is purely inseparable and finite, so $F^{p^N} \subseteq S$ for some $N$. From $F = SF^p$ we get $F^p = S^pF^{p^2}$, so $F = SF^{p^2}$, and by induction $F = SF^{p^N} = S$.
+
+For part 2 of Lemma 3.55.5, let $F = F^p(z_1, \dots, z_n)$. By item 1 the $p^n$ monomials $z^a$ are a basis of $F$ over $F^p$, so $z$ is $p$-independent. Item 2 shows that $z$ is a transcendence basis, and item 3 with $E = k(z)$ shows that $F/E$ is finite and separable. The two facts on henselizations, $F^h = F.E^h$ for a finite extension $F/E$ and $K_0(t)^h = (K_0^h(t))^h$, hold inside $\Omega$ by Theorem 4.2.11 (1) and (4): each side is henselian and contains the other generators. Lemma 3.52.1 gives them in general, the handbook uses them in Proposition 3.55.3 (2) and Corollary 3.55.8 (2), and Lemma 4.3.4 uses the same argument. We add nothing to them.
+
 ### What this section does not prove
 
-This section proves the lemmas that Sections 4.3 and 4.4 use. It proves no statement about all defect steps. Lemmas 4.2.30 and 4.2.31 are about one Artin-Schreier step, and they say nothing about towers of steps or about steps of a degree other than $p$. The setting is one class of valuations: rank one, rational rank $m$, an algebraically closed residue field $k$, a finitely generated value group with a monomial base, and a coordinate $t$ at a finite distance. This section does not prove local uniformization in any dimension. Local uniformization in characteristic $p$ in dimension 4 or more is open, and it is not proved here.
+This section proves the lemmas that Sections 4.3 and 4.4 use. It proves no statement about all defect steps. Lemmas 4.2.30, 4.2.31 and 4.2.34 to 4.2.37 are about one Artin-Schreier step, and they say nothing about towers of steps or about steps of a degree other than $p$. The setting is one class of valuations: rank one, rational rank $m$, an algebraically closed residue field $k$, a finitely generated value group with a monomial base, and a coordinate $t$ at a finite distance. This section does not prove local uniformization in any dimension. Local uniformization in characteristic $p$ in dimension 4 or more is open, and it is not proved here.
 
 ### Status
 
 - Theorems 4.2.5 to 4.2.11 are quoted. We compared Theorems 2.3 and 5.1 of Kuhlmann, The defect, and [Kuh10, Theorem 1.1] with the arXiv text. We checked [Kap42, Theorem 3] only through secondary sources. We did not compare the section numbers of Engler and Prestel with the book, and we did not check the reference to Krull.
 - Lemmas 4.2.12 to 4.2.22 are known or elementary. We give the proofs.
 - Lemmas 4.2.23, 4.2.25 to 4.2.32 and Corollary 4.2.24 are a result of this project, with cited input [Kap42, Theorem 3] and [Kuh10, Theorem 1.1] through Theorems 4.2.5 and 4.2.6, and Krasner's lemma in Lemma 4.2.32. The proofs are new in this form, and they are not yet in a journal.
-- Each proof of this section was read line by line by two readers of the project who did not write it. They found no false step. The chapter as one whole then had a new line by line check by two readers of the project, each on one half. They found no false step. The repairs that came from this check are in this text. An outside expert has not read the proofs, and the new proofs are not in a journal.
+- Lemmas 4.2.33 to 4.2.36 and Corollary 4.2.37 are elementary, given the earlier lemmas of this section. They do not use the map $R$, Lemma 4.2.31, or a quoted theorem other than Theorem 4.2.11. Lemma 4.2.39 is elementary, given Lemma 4.2.25, and it has the cited input of that lemma.
+- Lemma 4.2.40 and Proposition 4.2.41 are elementary, given [Kuh10, Theorem 1.1] through the argument after Theorem 4.2.5. They do not use [Kap42, Theorem 3]. Remarks 4.2.38, 4.2.42 and 4.2.43 change no proof of this chapter.
+- Each proof of the statements up to Lemma 4.2.32 was read line by line by two readers of the project who did not write it. They found no false step. The chapter as one whole then had a new line by line check by two readers of the project, each on one half. They found no false step. The repairs that came from this check are in this text. An outside expert has not read the proofs, and the new proofs are not in a journal.
+- The statements from Lemma 4.2.33 to Remark 4.2.43 were added after these checks. Their proofs have not yet had a line by line check by a second reader.
 - No statement of this section is in Lean. The map has no nodes for the statements of this section yet.
 
 ### Notes and references
 
 The method is the Taylor method at the limit of a pseudo Cauchy sequence of transcendental type, as in Sections 3.53 and 3.54. Here the base is a monomial base, so that the same lemmas hold over $K$, over a tame extension $K'$ of $K$, and over the radical extension $K_E$. Lemma 4.2.28 gives the form of [Kap42, Theorem 2] that we need, and we prove it from Theorem 4.2.6.
 
-- [Kap42] I. Kaplansky, Maximal fields with valuations, Duke Math. J. 9 (1942), 303-321. Used: Theorem 3, with the lemma of the same paper on the values $\nu(P(a_r))$, in Theorem 4.2.6. Theorem 2 is not used as a quoted result.
-- [Kuh10] F.-V. Kuhlmann, Elimination of ramification I: the generalized stability theorem, Trans. Amer. Math. Soc. 362 (2010), 5697-5727. Used: Theorem 1.1, in Theorem 4.2.5.
-- F.-V. Kuhlmann, The defect, in Commutative Algebra, Springer, 2011, 277-318, arXiv 1004.2135. Used: Theorem 2.3 and Theorem 5.1, and the definition of an algebraically maximal field, in Theorem 4.2.5.
+Lemmas 4.2.33 to 4.2.37 give the classical reduction of an Artin-Schreier equation in a form that keeps the exact distance and that uses only finite sums. Lemma 4.2.40 and Proposition 4.2.41 give the usual argument that a henselian defectless field has best approximations in its finite extensions. On this route the proof of Lemma 4.2.23 does not need [Kap42, Theorem 3] (Remark 4.2.42).
+
+- [Kap42] I. Kaplansky, Maximal fields with valuations, Duke Math. J. 9 (1942), 303-321. Used: Theorem 3, with the lemma of the same paper on the values $\nu(P(a_r))$, in Theorem 4.2.6. Remark 4.2.42 gives a route without it. Theorem 2 is not used as a quoted result.
+- [Kuh10] F.-V. Kuhlmann, Elimination of ramification I: the generalized stability theorem, Trans. Amer. Math. Soc. 362 (2010), 5697-5727. Used: Theorem 1.1, in Theorem 4.2.5 and in Lemma 4.2.40.
+- F.-V. Kuhlmann, The defect, in Commutative Algebra, Springer, 2011, 277-318, arXiv 1004.2135. Used: Theorem 2.3 and Theorem 5.1, and the definition of an algebraically maximal field, in Theorem 4.2.5 and in Lemma 4.2.40.
 - W. Krull, Allgemeine Bewertungstheorie, J. reine angew. Math. 167 (1932), 160-196. Used: the maximality of the Hahn field, in Theorem 4.2.7.
 - A. J. Engler and A. Prestel, Valued Fields, Springer, 2005. Used: Section 4.1 for Theorem 4.2.9, Section 3.3 for Theorem 4.2.10, Chapter 5 and Section 2.4 for Theorem 4.2.11.

@@ -8,7 +8,7 @@ reviewed_by: []
 ---
 ## Base changes and the Frobenius reduction
 
-This section gives the two tools of Section 4.4 that change the base field. The first tool is the tame base change from $K$ to $K' = K(x^\lambda)$. When $\lambda \in \mathbb{Q}\Gamma$, it makes the distance $\lambda$ of the coordinate $t$ an element of the value group, and it keeps the defect step. The second tool is the radical base change from $K$ to $K_E = K(x^{1/p^E})$, and the Frobenius reduction over it. The Frobenius reduction removes, by a change of representative over $N_E = N(x^{1/p^E})$, each term of the representative whose degree is divisible by $p$. The grading of $N_E$ by the group $\Gamma_E/\Gamma$ then brings the result back to $N$. The setting and the notation are those of Section 4.2.
+This section gives the two tools of Section 4.4 that change the base field. The first tool is the tame base change from $K$ to $K' = K(x^\lambda)$. When $\lambda \in \mathbb{Q}\Gamma$, it makes the distance $\lambda$ of the coordinate $t$ an element of the value group, and it keeps the defect step. The second tool is the radical base change from $K$ to $K_E = K(x^{1/p^E})$, and the Frobenius reduction over it. The Frobenius reduction removes, by a change of representative over $N_E = N(x^{1/p^E})$, each term of the representative whose degree is divisible by $p$. The grading of $N_E$ by the group $\Gamma_E/\Gamma$ then brings the result back to $N$. The last part gives the exact distance of the reduced root, and it shows how a finite extension of $K_0^h$ changes the values $\nu(u - b)$. The setting and the notation are those of Section 4.2.
 
 ### The base changes
 
@@ -31,6 +31,8 @@ This statement is not in Lean.
 2. Assume that $\lambda \in \mathbb{Q}\Gamma$, and let $K' = k(x^{\Gamma'})$ with $\Gamma' = \Gamma + \mathbb{Z}\lambda$, that is, the field of Lemma 4.3.1 (1) for $\varpi = \lambda$. Then part 1 holds with $K'$ in the place of $K_E$.
 
 *Proof.* The pair $(K, t)$ is admissible by Lemma 4.2.15 (2) and the choice of $t$ in Section 4.2. (1) The field $K_E = k(y_1, \dots, y_m)$ is a monomial base with the basis $\nu(y_i) = \nu(x_i)/p^E$ of $\Gamma_E$. Lemma 4.3.1 (2) with $u = t$ gives $\operatorname{dist}(t, K_E) = \lambda$, not attained. The sequence $(a_r)$ lies in $K$, so it lies in $K_E$. The field $K^h$ lies in $K_E^h$ by Theorem 4.2.11 (1). The number $\beta_j(h) = \nu(h^{[j]}(t))$ does not depend on the base. The element $h(t)$ lies in $N \subseteq H$, so Lemma 4.3.1 (2) with $u = h(t)$ shows that $\lambda_{h(t)}$ is the same over $K$ and over $K_E$. The set $M(h)$ depends only on the numbers $\beta_j(h)$ and $\lambda$. No step of this proof uses a hypothesis on $\lambda$. (2) Since $\lambda \in \mathbb{Q}\Gamma$, the group $\Gamma'$ contains $\Gamma$ with a finite index, so it is free of rank $m$, and $\Gamma' \subseteq \mathbb{Q}\Gamma$. Let $\gamma_1, \dots, \gamma_m$ be a basis of $\Gamma'$ with $\gamma_1 > 0$, which we get by a change of sign if needed. For a large integer $n$, replace $\gamma_i$ by $\gamma_i + n\gamma_1$ for $i \ge 2$. This gives a basis of positive elements, and $K' = k(x^{\gamma_1}, \dots, x^{\gamma_m})$. So $K'$ is a monomial base. The rest is the proof of part 1, with Lemma 4.3.1 (1) for $\varpi = \lambda$ in the place of Lemma 4.3.1 (2). $\square$
+
+Lemma 4.4.11 gives the facts on $K'$ in part 2 with a second proof: $K'$ is a monomial base with the value group $\Gamma'$ and the residue field $k$, $[K' : K] = d$, and $K'^h = K^h(x^\lambda)$.
 
 Status: elementary. We give the proof, and we do not claim that it is new.
 
@@ -141,28 +143,61 @@ because $\lambda > \gamma_r$. So $M(h) = \{1\}$. By (2), $h$ is not constant. Le
 $$\wp(T - e_s) = (f^{(r)}(t) - D_s) + R(D_s).$$
 Assume $\nu(R(D_s)) < \mu'_s$. Then this element has the value $\nu(R(D_s)) < 0$, which is not in $p\Gamma_E$ by Lemma 4.2.20 (2). By Lemma 4.2.21 (2), $\nu(T - e_s) = \nu(R(D_s))/p \notin \Gamma_E$. This contradicts (1). So $\nu(R(D_s)) \ge \mu'_s$, and $\nu(\wp(T - e_s)) \ge \mu'_s$. Lemma 4.2.21 (2) then gives $\nu(T - e_s) \ge \mu'_s/p$, in both cases $\nu(T - e_s) < 0$ and $\nu(T - e_s) \ge 0$, because $\mu'_s < 0$. By the density of $K_E$ in $K_E^h$ (Lemma 4.2.15 (5)) there is $d'_s \in K_E$ with $\nu(T - d'_s) \ge \mu'_s/p$. So $\operatorname{dist}(T, K_E) \ge \mu'/p$. The proof holds also for $\mu' = 0$. $\square$
 
-Part 5 uses the defect hypothesis through the value group $\Gamma_E$ of $N_E(\theta)$. Example 4.4.8 shows that part 5 can fail without it. Section 4.4 uses only the lower bound of part 5. We do not need an upper bound for $\operatorname{dist}(T, K_E)$.
+Part 5 uses the defect hypothesis through the value group $\Gamma_E$ of $N_E(\theta)$. Example 4.4.8 shows that part 5 can fail without it. Section 4.4 uses only the lower bound of part 5. We do not need an upper bound for $\operatorname{dist}(T, K_E)$. Corollary 4.3.12 gives the equality.
 
 Status: a result of this project, with cited input [Kuh10, Theorem 1.1] and [Kap42, Theorem 3] through Theorems 4.2.5 and 4.2.6. The proof is new, and it is not yet in a journal.
 
 This statement is not in Lean.
 
+### Exact distances and finite base changes
+
+**Corollary 4.3.12 (the exact distance of $T$).** Let $r$ be good. Then $\operatorname{dist}(T, K_E) = \mu'/p$. If $\mu' < 0$, then the supremum $\operatorname{dist}(T, K_E)$ is not attained.
+
+*Proof.* The field $K_E(T)$ lies in $N_E(\theta)$, which has the value group $\Gamma_E$ by Corollary 4.3.11 (1). So $K_E(T)$ has the value group $\Gamma_E$. We have $\wp(T) = f^{(r)}(t)$, and $\mu' = \operatorname{dist}(f^{(r)}(t), K_E) \le 0$ by Corollary 4.3.11 (4). Lemma 4.2.34 with $K_0 = K_E$, $\vartheta = T$ and $w = f^{(r)}(t)$ gives $\operatorname{dist}(T, K_E) = \mu'/p$. Let $\mu' < 0$. The supremum $\mu'$ is not attained. To see this, put $h = f^{(r)} - d_0$ as in Corollary 4.3.11 (3). If $\nu(f^{(r)}(t) - D) = \mu'$ with $D \in K_E$, take $d' \in K_E$ with $\nu(d_0 - d') > \mu'$ (Lemma 4.2.15 (5)). Then $\nu(h(t) - (D - d')) = \mu' = \operatorname{dist}(h(t), K_E)$, and this contradicts Lemma 4.2.26 for $h$ over $(K_E, t)$. So Lemma 4.2.34 shows that the supremum $\operatorname{dist}(T, K_E)$ is not attained. $\square$
+
+This is a second proof of Corollary 4.3.11 (5), with the equality. It does not use the map $R$ of Lemma 4.2.20.
+
+Status: a result of this project, with cited input [Kuh10, Theorem 1.1] and [Kap42, Theorem 3] through Corollary 4.3.11 and Lemma 4.2.26. The proof is new, and it is not yet in a journal.
+
+This statement is not in Lean.
+
+**Lemma 4.3.13 (a finite base change keeps the distance).** Let $K_0$ be a monomial base, let $M \subseteq \Omega$ be a finite extension of $K_0^h$ with the value group $\Gamma_M$, and let $u_0 = 1, u_1, \dots, u_{e - 1}$ be a basis of $M$ over $K_0^h$ as in Lemma 4.2.40 (1). Let $u \in \Omega$ be such that $K_0(u)$ has the value group $\Gamma_0$.
+
+1. For $b = \sum_ib_iu_i$ with $b_i \in K_0^h$, $\nu(u - b) = \min\big(\nu(u - b_0), \min_{i \ge 1}\nu(b_iu_i)\big)$.
+2. $\operatorname{dist}(u, M) = \operatorname{dist}(u, K_0)$. If this number is finite, then the supremum over $M$ is attained exactly when the supremum over $K_0$ is attained.
+3. For $\gamma \in \Gamma_0$, there is $b \in M$ with $\nu(u - b) = \gamma$ if and only if there is $b' \in K_0$ with $\nu(u - b') = \gamma$. So the finite values $\nu(u - b')$ with $b' \in K_0$ are the values $\nu(u - b)$ with $b \in M$ that lie in $\Gamma_0$.
+4. Let $L_1 \subseteq \Omega$ be a field that contains $K_0^h$, with the value group $\Gamma_0$ and the residue field $k$. Then $u_0, \dots, u_{e - 1}$ is a basis of $L_1M$ over $L_1$, and $\nu(\sum_ic_iu_i) = \min_i\nu(c_iu_i)$ for $c_i \in L_1$. The field $L_1M$ has the value group $\Gamma_M$ and the residue field $k$. For each field $N_1$ with $K_0^h \subseteq N_1 \subseteq L_1$ and $[L_1 : N_1] < \infty$, $[L_1M : N_1M] = [L_1 : N_1]$.
+
+*Proof.* (1) If $u \in K_0^h$, then $u - b_0 \in K_0^h$, and Lemma 4.2.40 (1) gives the formula. Let $u \notin K_0^h$. Then $u - b_0 \ne 0$. By Lemma 4.2.15 (5) there is $b' \in K_0$ with $\nu(b_0 - b') > \nu(u - b_0)$, so $\nu(u - b_0) = \nu(u - b')$. The element $u - b'$ is a nonzero element of $K_0(u)$, so its value lies in $\Gamma_0$. For $i \ge 1$ and $b_i \ne 0$, the value $\nu(b_iu_i)$ lies in the class $\nu(u_i) + \Gamma_0$, and these classes are pairwise distinct and not $\Gamma_0$. So the nonzero terms of $u - b = (u - b_0) - \sum_{i \ge 1}b_iu_i$ have pairwise distinct values, and the value of the sum is the least of them. (2) By (1), $\nu(u - b) \le \nu(u - b_0)$ with $b_0 \in K_0^h$. So $\operatorname{dist}(u, M) \le \operatorname{dist}(u, K_0^h) = \operatorname{dist}(u, K_0)$ (Lemma 4.2.15 (5)). The other inequality holds because $K_0 \subseteq M$. Let $\delta$ be the finite distance. If $\nu(u - b) = \delta$ with $b \in M$, then $\nu(u - b_0) \ge \delta$, and a $b' \in K_0$ with $\nu(b_0 - b') > \delta$ gives $\nu(u - b') \ge \delta$, so $\nu(u - b') = \delta$. The converse holds because $K_0 \subseteq M$. (3) If $b' \in K_0$, then $b' \in M$. Conversely, let $\nu(u - b) = \gamma \in \Gamma_0$ with $b \in M$. By (1), $\gamma$ is the value of one of the nonzero terms. The terms of index $i \ge 1$ have values outside $\Gamma_0$, so $\gamma = \nu(u - b_0)$. As in (2), there is $b' \in K_0$ with $\nu(u - b') = \gamma$. The finite values $\nu(u - b')$ with $b' \in K_0$ lie in $\Gamma_0$, because $K_0(u)$ has the value group $\Gamma_0$. (4) The field $L_1M$ is $L_1[M]$, because $M$ is algebraic over $K_0^h \subseteq L_1$. Since $M = \sum_iK_0^hu_i$, the elements $u_i$ span $L_1M$ over $L_1$. For $c_i \in L_1$ the values of the nonzero terms $c_iu_i$ lie in the pairwise distinct classes $\nu(u_i) + \Gamma_0$, because $L_1$ has the value group $\Gamma_0$. This gives the formula for $\nu$ and the linear independence. So the value group of $L_1M$ is the union of the classes $\nu(u_i) + \Gamma_0$, and this union is $\Gamma_M$. If $\nu(\sum_ic_iu_i) = 0$, then the minimum is attained only at $i = 0$. So the residue of the sum is the residue of $c_0 \in L_1$, which lies in $k$. The field $N_1$ also contains $K_0^h$ and has the value group $\Gamma_0$ and the residue field $k$. So $[N_1M : N_1] = e = [L_1M : L_1]$, and $[L_1M : N_1M] = [L_1M : L_1][L_1 : N_1]/[N_1M : N_1] = [L_1 : N_1]$. $\square$
+
+The lemma needs no separability of $M/K_0^h$, and it does not need that $u$ is transcendental. Part 3 is the correct form of the statement that the set of values $\nu(u - b)$ does not change under the base change. The full set of values can change, by Example 4.3.14. Part 4 with $L_1 = F^h$ and $N_1 = N$ shows that a finite base change $M$ of this kind keeps the degree $p$ of a defect step $F^h/N$, and that $F^hM/NM$ is immediate.
+
+Status: elementary, given the cited input [Kuh10, Theorem 1.1] through Lemma 4.2.40. We give the proof, and we do not claim that it is new.
+
+This statement is not in Lean.
+
+**Example 4.3.14 (the set of values can change).** Let $M = K^h(x_1^{1/p})$. By Lemma 4.2.12 and Theorem 4.2.10, $[M : K^h] = p$ and $\Gamma_M = \Gamma + \mathbb{Z}\nu(x_1)/p$. Let $u = t$, the coordinate of Section 4.2. Then $K(t) \subseteq H$ has the value group $\Gamma$, and $\lambda = \operatorname{dist}(t, K) < \infty$. Choose an integer $n$ with $\eta = \nu(x_1)/p - n\nu(x_1) < \lambda$, and choose $a \in K$ with $\nu(t - a) > \eta$. Put $b = a + x_1^{1/p - n} \in M$. The element $x_1^{1/p - n}$ has the value $\eta$, so $\nu(t - b) = \eta$. But $\eta \notin \Gamma$, and each finite value $\nu(t - b')$ with $b' \in K$ lies in $\Gamma$. So the set of the values $\nu(t - b)$ with $b \in M$ is strictly larger than the set of the values $\nu(t - b')$ with $b' \in K$. Only the parts in $\Gamma$ are equal, as Lemma 4.3.13 (3) says. The distances are equal, by Lemma 4.3.13 (2).
+
+This statement is not in Lean.
+
 ### What this section does not prove
 
-This section does not prove that a representative with the dominant index $1$ exists. It gives the representative $f^{(r)}$ over $N_E$, and Section 4.4 brings it back to $N$. The base changes of this section are of two kinds only: a tame extension of the value group, and the adjunction of the $p^E$-th roots of the variables. The setting is the one class of valuations of Section 4.2, and the results are about one Artin-Schreier defect step. This section does not prove local uniformization in any dimension. Local uniformization in characteristic $p$ in dimension 4 or more is open, and it is not proved here.
+This section does not prove that a representative with the dominant index $1$ exists. It gives the representative $f^{(r)}$ over $N_E$, and Section 4.4 brings it back to $N$. Lemma 4.3.13 is about finite extensions of $K_0^h$ only. The other base changes of this section are of two kinds only: a tame extension of the value group, and the adjunction of the $p^E$-th roots of the variables. The setting is the one class of valuations of Section 4.2, and the results are about one Artin-Schreier defect step. This section does not prove local uniformization in any dimension. Local uniformization in characteristic $p$ in dimension 4 or more is open, and it is not proved here.
 
 ### Status
 
 - Lemmas 4.3.1, 4.3.3, 4.3.4, 4.3.5, 4.3.7 and 4.3.9 and Corollary 4.3.2 are elementary, given the quoted results of Section 4.2. We give the proofs.
-- Corollary 4.3.11 is a result of this project, with cited input [Kuh10, Theorem 1.1] and [Kap42, Theorem 3]. The proof is new, and it is not yet in a journal.
-- Each proof of this section was read line by line by two readers of the project who did not write it. They found no false step. The chapter as one whole then had a new line by line check by two readers of the project, each on one half. They found no false step. The repairs that came from this check are in this text. An outside expert has not read the proofs, and the new proofs are not in a journal.
+- Corollaries 4.3.11 and 4.3.12 are a result of this project, with cited input [Kuh10, Theorem 1.1] and [Kap42, Theorem 3]. The proofs are new, and they are not yet in a journal.
+- Lemma 4.3.13 is elementary, given [Kuh10, Theorem 1.1] through Lemma 4.2.40. Example 4.3.14 is elementary.
+- Each proof of the statements up to Corollary 4.3.11 was read line by line by two readers of the project who did not write it. They found no false step. The chapter as one whole then had a new line by line check by two readers of the project, each on one half. They found no false step. The repairs that came from this check are in this text. An outside expert has not read the proofs, and the new proofs are not in a journal.
+- Corollary 4.3.12, Lemma 4.3.13 and Example 4.3.14 were added after these checks. Their proofs have not yet had a line by line check by a second reader.
 - The quoted results are those of Section 4.2. We compared Theorems 2.3 and 5.1 of Kuhlmann, The defect, and [Kuh10, Theorem 1.1] with the arXiv text. We checked [Kap42, Theorem 3] only through secondary sources. We did not compare the section numbers of Engler and Prestel with the book.
 - No statement of this section is in Lean. The map has no nodes for the statements of this section yet.
 
 ### Notes and references
 
-The Frobenius reduction removes the terms of degree divisible by $p$ by the telescoping identity of Lemma 4.3.9. This is the classical way to reduce an Artin-Schreier equation, but here the roots $d_j^{1/p^i}$ of the coefficients are needed, so the reduction takes place over $N_E$. The grading of Lemma 4.3.5 is the tool that brings the information back to $N$. The quoted results are listed in Section 4.2.
+The Frobenius reduction removes the terms of degree divisible by $p$ by the telescoping identity of Lemma 4.3.9. This is the classical way to reduce an Artin-Schreier equation, but here the roots $d_j^{1/p^i}$ of the coefficients are needed, so the reduction takes place over $N_E$. The grading of Lemma 4.3.5 is the tool that brings the information back to $N$. Lemma 4.3.13 (3) is the correct form of the claim that a finite base change keeps the set of the values $\nu(u - b)$: only the part of this set in $\Gamma_0$ stays the same, and Example 4.3.14 shows that the full set can change. The quoted results are listed in Section 4.2.
 
-- [Kap42] I. Kaplansky, Maximal fields with valuations, Duke Math. J. 9 (1942), 303-321. Used: Theorem 3, through Theorem 4.2.6, in Corollary 4.3.11.
-- [Kuh10] F.-V. Kuhlmann, Elimination of ramification I: the generalized stability theorem, Trans. Amer. Math. Soc. 362 (2010), 5697-5727. Used: Theorem 1.1, through Theorem 4.2.5, in Corollary 4.3.11 (2) and (4).
+- [Kap42] I. Kaplansky, Maximal fields with valuations, Duke Math. J. 9 (1942), 303-321. Used: Theorem 3, through Theorem 4.2.6, in Corollaries 4.3.11 and 4.3.12.
+- [Kuh10] F.-V. Kuhlmann, Elimination of ramification I: the generalized stability theorem, Trans. Amer. Math. Soc. 362 (2010), 5697-5727. Used: Theorem 1.1, through Theorem 4.2.5, in Corollary 4.3.11 (2) and (4), and through Lemma 4.2.40 in Lemma 4.3.13.
 - A. J. Engler and A. Prestel, Valued Fields, Springer, 2005. Used: Section 3.3 for the fundamental inequality (Theorem 4.2.10) in Lemma 4.3.4, and Chapter 5 for the henselization (Theorem 4.2.11).
