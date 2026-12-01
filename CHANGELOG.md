@@ -4,8 +4,13 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Section 3.65: the curve test at the point 7. At the point $7$ of the route for $p = 3$, two steps after the second rise, the rule takes the curve $V(z, y_0, y_1)$ if and only if $L \le K$, where $L$ is the least slope of a monomial with $e_2 = 0$ and $K$ is the least value of $(e_0 + e_1)/i$ over the monomials with $e_2 \ge 1$, and $L \ge 1$ always holds there (Lemma 3.65.2). The data at $\xi_1$ give $K \ge \min(\Phi, 1) + \frac16$ (Lemma 3.65.3), and the pieces of $\rho$ give $L \le \frac65$ or $L \le \frac76$ outside the cancelled sub-case $[a_5]_{650}(N_2) = [a_6]_{760}(N_2) = 0$, and $\delta(\xi_2) \le 2L - 1$ (Proposition 3.65.4). So under (A), (H), (T), local conditions at the point $7$, $\Phi(\xi_1) \ge 1$ and $L \le \frac76$, the rule takes the curve at $7$ (Theorem 3.65.5). A term with the factor $Q^m$ keeps $L$ and can lower $K$ (Proposition 3.65.6). In a filtered search, $2216$ germs with $\rho \ne 0$ keep two rises and reach $\xi_2$, $1208$ with $\pi = 0$ and $1008$ with $\pi \ne 0$ [C] (Propositions 3.65.7 and 3.65.8). No rational child of $\xi_2$ rises on these germs or on $7296$ germs with two added terms, which reach $\delta(\xi_2) = \frac75$; the trees below $\xi_2$ of this class were not computed to the end (Proposition 3.65.9). The section applies the fifteen fixes of the referee check 121a. A third rise stays open.
+
 ### Changed
 
+- Volume 9, Section 3.64: items 2, 4, 5 and 6 of the open list point to Section 3.65. Item 2 says that the stop at the point $7$ is a property of the germs $W^\rho$, $V^\rho$ and $U^\rho$, item 4 states the cancelled sub-case with the coefficients at $N_2$, item 5 cites the proof under hypotheses of Theorem 3.65.5, and item 6 is now the third rise on the branches with $\pi \ne 0$ and $\rho \ne 0$, which exist. The text after Corollary 3.64.10 and Remark 3.64.11 point to Section 3.65. Section 3.51 points to Section 3.65 in its open list.
 - Volume 9, Section 6.19 names the Lean declarations for Lemma 6.19.4, for the linear algebra of Theorem 6.19.5, part 1, and for Lemma 6.19.6. They are in `Singularity/Valuation/NormCosets.lean` and `Singularity/Valuation/NormDimensionTwo.lean` of the Lean repository, for an ultrametric norm on a vector space over a field with a valuation. The norm of the differentials and the distances are not in Lean.
 - Volume 9, Lemma 6.10.7 and Proposition 6.19.29 name the Lean declarations for the bound for the value of a derivative of a polynomial. They are in `Singularity/Valuation/DerivativeValueBound.lean` of the Lean repository, for a field with a valuation. The derivations of the fields and the distances are not in Lean.
 
