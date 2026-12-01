@@ -4,8 +4,11 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.8.18] - 2026-12-01
+
 ### Added
 
+- Volume 0, Section 5.1 describes edition 0.8.18.
 - Volume 9, Section 6.32 gives the cyclic towers. For each $m \ge 2$ the field $\mathbb{F}_m$ is the closure of $k(x_1, \dots, x_m, t)$ in a Hahn field, where the base variable of the tower $t$ runs through $x_1, \dots, x_m$ in a cyclic order. It is a rational complete field of rational rank $m$ of the analytic regime in the open class with $\Gamma = p\Gamma$ and essential rank $m$. Its $m + 1$ coordinate distances lie in pairwise different cosets of $\Gamma$ (Theorem 6.32.14), so the hypotheses of Theorem 6.21.13 hold, and the distance formula, (DIR), (NF) and (UP) hold (Theorem 6.32.15). Over a base with $\Gamma_0 = p\Gamma_0$ and a system whose distances lie in pairwise different cosets, each pure tie with two terms satisfies (NF) for any vector (Theorem 6.32.20; for a base of rational rank one this follows from Theorem 6.25.9). The text of Remark 6.21.14, of the end of Section 6.21, of the paragraph after Theorem 6.30.13, and of the status of Problems 6.29.22, 6.29.24, 6.31.16 and 6.31.17 now refers to the section. The section proves no case of (UP) for a general field of rational rank $m \ge 3$.
 
 ## [0.8.17] - 2026-12-01
