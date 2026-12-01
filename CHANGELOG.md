@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Section 6.29 treats the elements of Problem 6.27.14 in the (NF) form. Roots of order prime to $p$ of monomials in the members of a system give a new system with the same first member (Lemmas 6.29.1 to 6.29.3). An element with a mixed tie with two terms satisfies (NF) when its coefficient in $p\mathbb{Z}^J$ does, for each vector of the tie (Theorem 6.29.7), and a pure tie satisfies (NF) when its coefficients have the directions of distinct members of one system and its vectors are part of a basis (Theorem 6.29.13). Proposition 6.29.16 sorts the proofs of Sections 6.21, 6.24 and 6.25 into the proofs that give (NF) and the proofs that give only $\mathcal{S}$. The theorems are reductions to (NF) for the base, the section states seven open problems, and it proves no new case of (UP) for rational rank $3$ or more.
+
 ### Changed
 
 - Volume 5, Lemma 4.8.5: the Lean line now names `Singularity.eq_aeval_of_derivative_eq_zero`, `Singularity.exists_expand_eq_sum_mul_pow` and `Singularity.eq_aeval_of_derivative_eq_zero_of_valuation`, from tamnd/singularity-lean#489. Facts (P) and (V) are hypotheses in Lean.
