@@ -22,7 +22,7 @@ The Lean statement is for each algebraic extension $L/K$, and for two valuation 
 $$\sum_{i=1}^g e_if_i \le n.$$
 In particular $v$ has at most $n$ extensions to $L$.
 
-Lean: `Singularity.sum_ramificationIdx_mul_inertiaDeg_le_finrank`, `Singularity.sum_ramificationIdx_mul_inertiaDeg_le_finrank_of_isDedekindDomain`, `Singularity.ncard_primesOver_le_finrank_of_isDedekindDomain` (primes of a finite flat extension, and the Dedekind case, which includes discrete valuation rings). The case of a general valuation is not in Lean yet.
+Lean: `Singularity.card_quotient_mul_finrank_residueField_le_finrank` (the case $g = 1$, for a general valuation), `Singularity.sum_ramificationIdx_mul_inertiaDeg_le_finrank`, `Singularity.sum_ramificationIdx_mul_inertiaDeg_le_finrank_of_isDedekindDomain`, `Singularity.ncard_primesOver_le_finrank_of_isDedekindDomain` (primes of a finite flat extension, and the Dedekind case, which includes discrete valuation rings). The case $g \ge 2$ for a general valuation is not in Lean yet.
 
 For $g = 1$ this is Corollary 2.1.3. For $g \ge 2$ one combines the elements of Lemma 2.1.2 for the different $w_i$ with the approximation theorem for incomparable valuation rings. Lemma 3.1.1 shows that the rings $\mathcal{O}_{w_i}$ are incomparable. We prove the theorem when $v$ has rank 1 at the end of this section, with a simple form of the approximation theorem (Lemma 3.1.5). This case contains the discrete valuations of rank 1 and all the examples of this chapter. For $v$ of higher rank we do not prove the approximation theorem, and we cite the inequality from [ZS2, Chapter VI]. The approximation theorem is also in [ZS2, Chapter VI].
 
