@@ -48,7 +48,7 @@ An operator of order at most $0$ is the multiplication by $D(1)$. A $k$-derivati
 
 **Lemma 6.3.4.** Let $D \in \mathcal{D}^m_{A/k}$ and $E \in \mathcal{D}^n_{A/k}$, and let $c \in A$. Then $D + E \in \mathcal{D}^{\max(m, n)}_{A/k}$, $cD \in \mathcal{D}^m_{A/k}$ and $D \circ E \in \mathcal{D}^{m+n}_{A/k}$. If $(D_n)$ is a Hasse-Schmidt derivation of $A$ over $k$, then $D_n \in \mathcal{D}^n_{A/k}$ for each $n$. In particular, $\partial^{(\beta)} \in \mathcal{D}^{|\beta|}_{A/k}$ for $A = k[x_1, \dots, x_n]$.
 
-Lean: `Singularity.Algebra.IsDiffOp.add_max`, `Singularity.Algebra.IsDiffOp.mulLeft_mul`, `Singularity.Algebra.IsDiffOp.mul` and `Singularity.Algebra.IsDiffOp.of_hasseSchmidt` (the last claim on $\partial^{(\beta)}$ is not in Lean)
+Lean: `Singularity.Algebra.IsDiffOp.add_max`, `Singularity.Algebra.IsDiffOp.mulLeft_mul`, `Singularity.Algebra.IsDiffOp.mul` and `Singularity.Algebra.IsDiffOp.of_hasseSchmidt`, `Singularity.Algebra.MvHasse.isDiffOp_hasseDeriv` (the last claim on $\partial^{(\beta)}$, for each set of variables) and `Singularity.Algebra.isDiffOp_polynomial_hasseDeriv` (one variable)
 
 *Proof.* The first two statements follow by induction on the order from $[D + E, a] = [D, a] + [E, a]$ and $[cD, a] = c[D, a]$. The third follows by induction on $m + n$ from $[D \circ E, a] = D \circ [E, a] + [D, a] \circ E$. For a Hasse-Schmidt derivation and $a, b \in A$,
 $$[D_n, a](b) = D_n(ab) - a D_n(b) = \sum_{i=1}^{n} D_i(a) D_{n-i}(b).$$
