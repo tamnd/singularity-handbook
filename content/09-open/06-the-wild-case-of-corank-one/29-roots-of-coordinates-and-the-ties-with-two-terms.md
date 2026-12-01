@@ -357,7 +357,7 @@ This statement is not in Lean.
 
 **Problem 6.29.22 (pure ties when $\Gamma_0 = p\Gamma_0$).** Assume $\Gamma_0 = p\Gamma_0$, which is (B1) of Section 6.21. Let $J = \{1\}$, and let $s = g + g'y^p$ have the pure tie $A(s) = \{0, p\}$. Decide whether both $d_0(g)$ and $d_0(g')$ lie outside $\Gamma_0 \otimes \mathbb{Q}$. Under this assumption no $x$ with $\nu(x) \notin p\Gamma_0$ exists, so the construction of Proposition 6.29.11, part 2, does not apply.
 
-Status: open.
+Status: open in general. Over the bases $\mathbb{F}_m$ of Section 6.32, which satisfy $\Gamma = p\Gamma$, exactly one of the two distances lies outside $\Gamma \otimes \mathbb{Q}$ for each such tie, so the answer there is: not both (Example 6.32.23, part 3).
 
 This statement is not in Lean.
 
@@ -369,7 +369,7 @@ This statement is not in Lean.
 
 **Problem 6.29.24 (pure ties whose vectors are not part of a basis).** Let $s \in \mathbb{F} \setminus \mathbb{F}^p$ have a pure tie that satisfies condition (b) of Theorem 6.29.13 but not condition (a). For example let $J = \{1\}$ and $A(s) = \{pb, pb'\}$ with $|b' - b| \ge 2$. Decide whether (NF) holds for $s$.
 
-Status: open.
+Status: open in general. Over a base with $\Gamma_0 = p\Gamma_0$ and a system whose distances lie in pairwise different cosets of $\Gamma_0$, Theorem 6.32.20 gives (NF) for each pure tie with two terms, for any vector (for $m_0 = 1$ this was known by Theorem 6.25.9, part 2). Example 6.32.23, part 2, gives such ties with $J = \{1\}$ and $|b' - b| \ge 2$ over the fields $\mathbb{F}_m$ of Section 6.32. Pure ties with three or more terms that satisfy (b) and not (a) stay open.
 
 This statement is not in Lean.
 

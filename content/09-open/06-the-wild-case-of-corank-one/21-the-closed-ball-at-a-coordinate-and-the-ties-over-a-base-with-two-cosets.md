@@ -216,7 +216,7 @@ This statement is not in Lean.
 **Remark 6.21.14 (the number of cosets).** By Theorem 6.19.5, part 2, the distances of a rational complete field of rational rank $m$ of the analytic regime lie in at most $m + 1$ cosets of $\Gamma$. Theorem 6.21.13 treats the extreme case: $\Gamma = p\Gamma$, and a rational coordinate system whose $m + 1$ distances lie in $m + 1$ different cosets.
 
 1. For $m = 1$, (UP) is known (Remark 6.11.14, part 2; Corollary 6.13.10 under the readings (G1) to (G4)). Theorem 6.21.13 gives another proof for these fields. It uses neither Theorem 3.48.7 nor Corollary 6.13.10. It uses Proposition 6.19.3, Lemma 6.19.4 and Corollary 6.15.5.
-2. For $m \ge 2$ we know no field that satisfies the hypotheses of Theorem 6.21.13, and we do not know that no such field exists.
+2. For each $m \ge 2$ the field $\mathbb{F}_m$ of the cyclic design of Section 6.32 satisfies the hypotheses of Theorem 6.21.13 (Theorem 6.32.15). The sections before Section 6.32 give no such field with $m \ge 2$.
 
 Status: a result of this project. It had one line by line check inside the project by a reader of the project who did not write it, and no false step was found. No outside expert has read it, and it is not in a journal.
 
@@ -390,7 +390,7 @@ This statement is not in Lean.
 - It does not prove local uniformization or resolution of singularities in characteristic $p$ in any new case, and in particular not in dimension $4$ or more.
 - It does not compute $d_0(x)$ for the sequence $g_0 = 1$, $g_l = 1 + v_2(l)$. It gives only $1 + 1/p + 1/p^3 \le d_0(x) \le p\alpha$ (Example 6.21.11). So Remark 6.21.22 stays conditional.
 - It does not prove the values of Example 6.20.19, part 3.
-- It does not decide the ties of three terms on one line with $\Lambda \notin \mathbb{Z}\nu(\xi_0) \cup \mathbb{Z}\nu(\xi_1)$ (Remark 6.21.19), and it does not decide whether such ties occur. It does not decide whether Theorem 6.21.13 has an example with $m \ge 2$ (Remark 6.21.14).
+- It does not decide the ties of three terms on one line with $\Lambda \notin \mathbb{Z}\nu(\xi_0) \cup \mathbb{Z}\nu(\xi_1)$ (Remark 6.21.19), and it does not decide whether such ties occur. It gives no example of Theorem 6.21.13 with $m \ge 2$; Section 6.32 gives one for each $m \ge 2$ (Remark 6.21.14, part 2).
 
 ### Status
 
