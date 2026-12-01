@@ -4,6 +4,11 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Changed
+
+- Volume 4, Lemma 3.1.7: the Lean line now names `Singularity.blowupCurve_length_eq_choose_add`, the length form of part 5. Theorem 3.1.8 now names `Singularity.blowupCurve_delta_step`, `Singularity.blowups_le_length` and `Singularity.blowups_le_length_toNat`, which prove the hypothesis of `Singularity.blowups_le_delta` for lengths. Corollary 3.1.9 now names `Singularity.length_quotient_eq_sum_choose_add` and `Singularity.length_quotient_eq_sum_of_blowups`. The chart facts and the statements on schemes are still not in Lean.
+- Volume 4, Lemma 2.3.9: the Lean line now names `Singularity.IsPOneTransition.mul`, `Singularity.IsPOneTransition.one`, `Singularity.isPOneTransition_principal`, `Singularity.IsPOneTransition.add_principal` and `Singularity.IsPOneTransition.eq_zero_of_principal`, parts 1 and 3 in the model by transition functions.
+
 ## [0.8.18] - 2026-12-01
 
 ### Added
