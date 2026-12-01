@@ -364,7 +364,7 @@ This statement is not in Lean.
 
 **Problem 6.26.29 ((NF) for the fields with equal distances).** Decide whether the fields of Theorem 6.22.18 satisfy (NF). They satisfy (NF$\parallel$) by Propositions 6.26.24 and 6.26.25.
 
-Status: open.
+Status: this section does not decide it. Corollary 6.27.2, part 4, gives a positive answer, with the status of Theorem 6.22.18.
 
 This statement is not in Lean.
 
@@ -384,7 +384,7 @@ This statement is not in Lean.
 
 - It does not prove (UP) for any general field of rational rank $m \ge 3$, and Problem 6.11.13 stays open. The fields for which it gives (UP) are special fields.
 - It does not prove local uniformization or resolution of singularities in characteristic $p$ in any new case, and in particular not in dimension $4$ or more.
-- It does not decide whether (UP) gives (NF) for any $m \ge 2$, and it does not prove (NF) for $m = 2$ or for the fields of Theorem 6.22.18 (Problems 6.26.27 to 6.26.29). The proof of (NF) for $m = 1$ depends on (G).
+- It does not decide whether (UP) gives (NF) for any $m \ge 2$, and it does not prove (NF) for $m = 2$ or for the fields of Theorem 6.22.18 (Problems 6.26.27 to 6.26.29). Section 6.27 answers Problem 6.26.29. The proof of (NF) for $m = 1$ depends on (G).
 - It does not compute the essential rank of the fields of Section 6.23 with $m \ge 3$. It proves only $\operatorname{er}(\mathbb{F}) \ge 2$ for them.
 - It does not describe the essential rank by the norm of Section 6.19 or by the distances, and it gives no method to compute it from one system.
 - It does not decide Problems 6.26.30 and 6.26.31. For $m = 3$ and $\operatorname{er}(\mathbb{F}) = 2$ it does not decide the ties over a base with a distance outside the rational span of its value group, except the mixed ties of Proposition 6.26.23 under (DIR).
