@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Changed
+
+- Volume 6, Proposition 2.2.1: the Lean line now names `Singularity.exists_finite_inj_algHom_of_ringKrullDim_eq`, `Singularity.adjoin_algebraMap_eq_top_of_adjoin_eq_top`, `Singularity.natDegree_minpoly_eq_finrank_of_adjoin_eq_top`, `Singularity.exists_monic_algEquiv_adjoinRoot` and `Singularity.exists_monic_algEquiv_adjoinRoot_mvPolynomial` (tamnd/singularity-lean#594), the algebraic form of the choice of $S$ by Noether normalization over a field and the hypersurface form $A \cong R[X]/(F)$ with $F$ monic of degree $[\operatorname{Frac} A : K]$. The Noether normalization of a complete local ring, the existence of a generator $z$ and the comparison of $S$ with its completion $k[[x, y, w]]$ are still not in Lean.
+
 ## [0.8.24] - 2026-12-02
 
 ### Added
