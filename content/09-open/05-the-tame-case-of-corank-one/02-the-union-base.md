@@ -8,7 +8,7 @@ reviewed_by: []
 ---
 ## The union base
 
-Chapter 4 works over a monomial base $k(z_1, \dots, z_m)$, whose value group is finitely generated. When the value group $G$ of $F$ is not finitely generated, the field $K_\infty$ of Section 3.55 takes this place. It is the henselization of a union of monomial bases. This section defines these unions, proves the facts on their value groups that the chapter uses (Lemma 5.2.2), and proves that their henselizations are algebraically maximal (Theorem 5.2.6). Example 5.2.7 shows that the hypothesis on the orders in $G_0/\Gamma_0$ is needed.
+Chapter 4 works over a monomial base $k(z_1, \dots, z_m)$, whose value group is finitely generated. When the value group $G$ of $F$ is not finitely generated, the field $K_\infty$ of Section 3.55 takes this place. It is the henselization of a union of monomial bases. This section defines these unions, proves the facts on their value groups that the chapter uses (Lemma 5.2.2), and proves that their henselizations are defectless, and so algebraically maximal (Theorem 5.2.6). Example 5.2.7 shows that the hypothesis on the orders in $G_0/\Gamma_0$ is needed.
 
 We use the Setting and notation of Section 5.1. In this section all fields lie in a henselian field $L$ that the context fixes, and the henselizations are taken inside $L$. In Section 5.3, $L$ is $H_{G_0}$ or $\Omega_H$, and in Sections 5.4 and 5.5, $L$ is $\Omega$.
 
@@ -86,7 +86,7 @@ This statement is not in Lean.
 
 (4) An element $w \in H_{G_1'}$ splits as $w = \sum_cw_c$, where $w_c$ is the part of $w$ with the support in $\tilde c + G_0$. Its support is well ordered, so $x^{-\tilde c}w_c \in H_{G_0}$. The sum is direct, because the supports of the parts are disjoint. So $[H_{G_1'} : H_{G_0}] = (G_1' : G_0)$. A finite extension of $H_G$ embeds into the algebraic closure $\Omega_H$ over $H_G$. The valuation of $H_{G_1'}$ extends that of $H_G$, so it agrees with the unique extension (Theorem 4.2.11, part 4). $\square$
 
-### Algebraic maximality
+### Defectless and algebraically maximal
 
 **Lemma 5.2.5 (the levels are defectless).** Let $K_1$ be a monomial base in the sense of Definition 4.2.1, and let $L$ be a henselian field that contains $K_1$. Then $K_1^h = h_L(K_1)$ is defectless: each finite extension $L'$ of $K_1^h$ has $[L' : K_1^h] = e(L' | K_1^h)f(L' | K_1^h)$.
 
@@ -96,25 +96,43 @@ This statement is not in Lean.
 
 *Proof.* This is the derivation that follows Theorem 4.2.5. The field $K_1 = k(z_1, \dots, z_m)$ is a valued function field over $k$ without transcendence defect: its transcendence degree $m$ is the rational rank of its value group, and its residue field is $k$. The trivially valued field $k$ is defectless. So [Kuh10, Theorem 1.1] gives that $K_1$ is a defectless field, and Theorem 2.3 of The defect gives that its henselization is defectless. By fact (a) of Section 3.45 and Lemma 3.52.1, part 3, $h_L(K_1)$ is isomorphic to this henselization as a valued field. $\square$
 
-**Theorem 5.2.6 (algebraic maximality of a union base).** Let $(G_0, \Gamma_0)$ be a union base pair, and let $L$ be a henselian field that contains $K_{G_0}$. Then $K_{G_0}^h = h_L(K_{G_0})$ is algebraically maximal: it has no proper immediate algebraic extension.
+**Theorem 5.2.6 (a union base is defectless).** Let $(G_0, \Gamma_0)$ be a union base pair, let $L$ be a henselian field that contains $K_{G_0}$, and put $B = K_{G_0}^h = h_L(K_{G_0})$. Let $(G_i)_{i \ge 1}$ be a chain of levels as in Lemma 5.2.2, part 6, and put $B_i = K_{G_i}^h = h_L(K_{G_i})$. Let $\bar L$ be an algebraic closure of $L$, with the unique extension of $\nu$ (Theorem 4.2.11, part 4). All the extensions below lie in $\bar L$.
 
-Status: a result of this project, with cited input [Kuh10, Theorem 1.1] (Lemma 5.2.5). For the pair $(\Gamma_F, \Gamma)$ of the tame case the statement is also Lemma 3.55.14, part 3, through [Kuh10b, Proposition 2.8]. The proof is new, and it is not yet in a journal.
+1. $B$ is defectless. Each finite extension $E$ of $B$ has the residue field $k$ and $[E : B] = (\Gamma_E : G_0)$.
+2. $B$ is algebraically maximal: it has no proper immediate algebraic extension.
+3. Let $i \ge 1$, let $L'$ be a finite extension of $B_i$, and put $A = \Gamma_{L'} \cap G_0$. Then $L' \cap B = B_i(x^A)$, the field generated over $B_i$ by the monomials $x^a$ with $a \in A$, and $[L'B : B] = [L' : L' \cap B] = (\Gamma_{L'} : A)$.
+
+Status: a result of this project, with cited input [Kuh10, Theorem 1.1] (Lemma 5.2.5). For the pair $(\Gamma_F, \Gamma)$ of the tame case, part 2 is also Lemma 3.55.14, part 3, through [Kuh10b, Proposition 2.8]. The proof is new, and it is not yet in a journal. Reading status: an earlier proof of part 2 alone had one line by line check by a reader of the project who did not write it, and no false step was found. Parts 1 and 3, and the proof of part 2 from part 1, follow the degree chain of the research notes. A referee audit inside the project read that degree chain and found it correct. The text here had no check by a reader of the project who did not write it.
 
 This statement is not in Lean.
 
-*Proof.* Let $L'$ be an immediate algebraic extension of $K_{G_0}^h$, inside an algebraic closure of $L$ with the unique extension of $\nu$, and let $\alpha \in L'$. We show that $\alpha \in K_{G_0}^h$. The field $K_{G_0}^h(\alpha)$ lies in $L'$, so it is a finite extension of $K_{G_0}^h$ with the value group $G_0$ and the residue field $k$. The coefficients of the minimal polynomial of $\alpha$ over $K_{G_0}^h$ lie in some $K_{G_i}^h$, by Lemma 5.2.4, part 3. Put $L_i = K_{G_i}^h(\alpha)$. It is a finite extension of $K_{G_i}^h$, so it is henselian (Theorem 4.2.11, part 4). Its residue field lies between $k$ and the residue field $k$ of $L'$, so it is $k$. Its value group $\Gamma_{L_i}$ lies in $G_0$ and contains $G_i$.
+*Proof.* We first prove a claim. Let $i \ge 1$, let $L'$ be a finite extension of $B_i$, and put $A = \Gamma_{L'} \cap G_0$ and $D = B_i(x^A)$. Then
+$$[L'B : B] \le [L' : L' \cap B] \le [L' : D] \le (\Gamma_{L'} : A) \le (\Gamma_{L'B} : G_0) \le [L'B : B],$$
+so all these numbers are equal, and $D = L' \cap B$.
 
-The degree. By Lemma 5.2.5 for the monomial base $K_{G_i}$ (Lemma 5.2.4, part 1), $[L_i : K_{G_i}^h] = (\Gamma_{L_i} : G_i)$, because the residue degree is $1$. Each element of $\Gamma_{L_i}/G_i$ has an order prime to $p$, because $\Gamma_{L_i} \subseteq G_0$ and $\Gamma_0 \subseteq G_i$.
+The fields. By Lemma 5.2.4, part 3, $B_i \subseteq B$, so $L'B$ is a finite extension of $B$. The fields $B_i$ and $B$ have the residue field $k$ (Lemma 5.2.4, part 2, and Theorem 4.2.11, part 2). The residue field of a finite extension of $B_i$ or of $B$ is algebraic over $k$, so it is $k$, because $k$ is algebraically closed. The field $L'$ is henselian, because it is algebraic over the henselian field $B_i$ (Theorem 4.2.11, part 4). The value group of $B_i$ is $G_i$, and the value group of $B$ is $G_0$, by the same two results. By the fundamental inequality (Theorem 4.2.10), $(\Gamma_{L'} : G_i) \le [L' : B_i]$ is finite. Also $G_i \subseteq A \subseteq \Gamma_{L'}$.
 
-The monomials. Let $\gamma \in \Gamma_{L_i}$. Take $d$ prime to $p$ with $d\gamma \in G_i$, and $a \in L_i$ with $\nu(a) = \gamma$. Then $x^\gamma \in K_{G_0} \subseteq L$, $(x^\gamma)^d = x^{d\gamma} \in K_{G_i} \subseteq L_i$, and $\nu(x^\gamma) = \nu(a)$. Lemma 3.55.10, part 3, with $N = L_i$, $y = x^\gamma$ and $z = a$ gives $x^\gamma \in L_i$. So $K_{G_i}^h(x^{\Gamma_{L_i}}) \subseteq L_i$.
+The monomials. Let $a \in A$. By part 2 of Definition 5.2.1 there is $d \ge 1$ prime to $p$ with $da \in \Gamma_0$, and $\Gamma_0 \subseteq G_i$. So $(x^a)^d = x^{da} \in K_{G_i} \subseteq L'$. Since $a \in \Gamma_{L'}$, there is $z \in L'$ with $\nu(z) = a = \nu(x^a)$. Lemma 3.55.10, part 3, with $N = L'$, $y = x^a$ and $z$, gives $x^a \in L'$. Also $x^a \in K_{G_0} \subseteq B$, because $a \in G_0$. So $D \subseteq L' \cap B$.
 
-The end. The field $K_{G_i}^h(x^{\Gamma_{L_i}})$ has a value group that contains $\Gamma_{L_i}$. By the fundamental inequality (Theorem 4.2.10), its degree over $K_{G_i}^h$ is at least $(\Gamma_{L_i} : G_i) = [L_i : K_{G_i}^h]$. So $L_i = K_{G_i}^h(x^{\Gamma_{L_i}})$. The monomials $x^\gamma$ with $\gamma \in \Gamma_{L_i} \subseteq G_0$ lie in $K_{G_0}$, and $K_{G_i}^h \subseteq K_{G_0}^h$. So $\alpha \in L_i \subseteq K_{G_0}^h$. $\square$
+The value group of $D$. It contains each $a = \nu(x^a)$ with $a \in A$. It lies in $\Gamma_{L'}$, because $D \subseteq L'$, and in $G_0$, because $D \subseteq B$. So $\Gamma_D = A$, and the fundamental inequality gives $[D : B_i] \ge (A : G_i)$.
+
+The chain. The first inequality: let $v_1, \dots, v_n$ be a basis of $L'$ over $L' \cap B$. The ring $B[L']$ is the $B$-span of $v_1, \dots, v_n$, because $L' \cap B \subseteq B$. So $B[L']$ is a domain of finite dimension over $B$, hence a field, and it is $L'B$. So $[L'B : B] \le n$. The second inequality holds because $D \subseteq L' \cap B$. The third: Lemma 5.2.5 for the monomial base $K_{G_i}$ (Lemma 5.2.4, part 1) gives $[L' : B_i] = (\Gamma_{L'} : G_i)$, because the residue degree is $1$. So
+$$[L' : D] = \frac{[L' : B_i]}{[D : B_i]} \le \frac{(\Gamma_{L'} : G_i)}{(A : G_i)} = (\Gamma_{L'} : A).$$
+The fourth: the inclusion $\Gamma_{L'} \subseteq \Gamma_{L'B}$ induces a map $\Gamma_{L'}/A \to \Gamma_{L'B}/G_0$. Its kernel is $(\Gamma_{L'} \cap G_0)/A = 0$, so it is injective. The fifth is the fundamental inequality for $L'B$ over $B$, with the residue degree $1$. So all the numbers are equal. In particular $[L' : L' \cap B] = [L' : D]$, and with $D \subseteq L' \cap B$ this gives $D = L' \cap B$. This proves the claim.
+
+(1) Let $E$ be a finite extension of $B$, say $E = B(\alpha_1, \dots, \alpha_r)$. The minimal polynomials of the $\alpha_j$ over $B$ have finitely many coefficients. By Lemma 5.2.4, part 3, $B = \bigcup_iB_i$, and the $B_i$ form a chain, so these coefficients lie in one field $B_i$. Put $L' = B_i(\alpha_1, \dots, \alpha_r)$. It is a finite extension of $B_i$, and $E = L'B$. The claim gives $[E : B] = (\Gamma_E : G_0)$, and the residue field of $E$ is $k$. So $[E : B] = e(E | B)f(E | B)$, and $B$ is defectless.
+
+(2) Let $E$ be an immediate algebraic extension of $B$, and let $\alpha \in E$. The field $B(\alpha)$ is finite over $B$. Its value group lies between $G_0$ and $\Gamma_E = G_0$. Part 1 gives $[B(\alpha) : B] = (G_0 : G_0) = 1$. So $\alpha \in B$, and $E = B$.
+
+(3) This is the claim. $\square$
+
+Part 3 says that a finite extension of a level meets the union base in the field of the monomials whose values it already has. Part 1 is the form of Lemma 5.2.5 over a union base. Part 2 is the form of Theorem 4.2.5 over a union base.
 
 **Example 5.2.7 (the hypothesis on the orders is needed).** Let $m = 1$, $\nu(x_1) = 1$, $\Gamma_0 = \mathbb{Z}$ and $G_0 = \mathbb{Z}[1/p]$. This is not a union base pair, because $1/p$ has the order $p$ modulo $\mathbb{Z}$, and $\dim_{\mathbb{F}_p}G_0/pG_0 = 0$. Put
 $$\tilde\theta = \sum_{i \ge 1}x_1^{-1/p^i} \in H_{G_0}.$$
 The support $\{-1/p, -1/p^2, \dots\}$ increases to $0$, so it is well ordered. Then
 $$\wp(\tilde\theta) = \sum_{i \ge 1}x_1^{-1/p^{i-1}} - \sum_{i \ge 1}x_1^{-1/p^i} = x_1^{-1}.$$
-So $\tilde\theta$ is a root of $X^p - X - x_1^{-1}$ over $K_{G_0}$. Let $G_i = p^{-i}\mathbb{Z}$, and put $\theta_i = \tilde\theta - \sum_{j \le i}x_1^{-1/p^j}$. Then $\wp(\theta_i) = x_1^{-1/p^i}$, and Lemma 4.2.21, part 2, gives $\nu(\theta_i) = -1/p^{i+1} \notin G_i$. So $K_{G_i}^h(\tilde\theta) | K_{G_i}^h$ has the ramification index $p$, and $\tilde\theta \notin K_{G_i}^h$ for each $i$. So $\tilde\theta \notin K_{G_0}^h = \bigcup_iK_{G_i}^h$ (Lemma 5.2.4, part 3, whose proof does not use part 2 of Definition 5.2.1). The roots of the polynomial are $\tilde\theta + c$ with $c \in \mathbb{F}_p$, so it has no root in $K_{G_0}^h$, and it is irreducible. So $K_{G_0}^h(\tilde\theta)$ is an extension of degree $p$ inside $H_{G_0}$, and it is immediate, because $K_{G_0}^h$ and $H_{G_0}$ both have the value group $G_0$ and the residue field $k$. So $K_{G_0}^h$ is not algebraically maximal. In the proof of Theorem 5.2.6 the step "the monomials" fails at the level $G_i$: the index $(\Gamma_{L_i} : G_i) = p$ is not prime to $p$. Also $G_0 = pG_0$, so the reduction $R$ of Lemma 5.3.2 is $0$ on $H_{G_0}$.
+So $\tilde\theta$ is a root of $X^p - X - x_1^{-1}$ over $K_{G_0}$. Let $G_i = p^{-i}\mathbb{Z}$, and put $\theta_i = \tilde\theta - \sum_{j \le i}x_1^{-1/p^j}$. Then $\wp(\theta_i) = x_1^{-1/p^i}$, and Lemma 4.2.21, part 2, gives $\nu(\theta_i) = -1/p^{i+1} \notin G_i$. So $K_{G_i}^h(\tilde\theta) | K_{G_i}^h$ has the ramification index $p$, and $\tilde\theta \notin K_{G_i}^h$ for each $i$. So $\tilde\theta \notin K_{G_0}^h = \bigcup_iK_{G_i}^h$ (Lemma 5.2.4, part 3, whose proof does not use part 2 of Definition 5.2.1). The roots of the polynomial are $\tilde\theta + c$ with $c \in \mathbb{F}_p$, so it has no root in $K_{G_0}^h$, and it is irreducible. So $K_{G_0}^h(\tilde\theta)$ is an extension of degree $p$ inside $H_{G_0}$, and it is immediate, because $K_{G_0}^h$ and $H_{G_0}$ both have the value group $G_0$ and the residue field $k$. So $K_{G_0}^h$ is not algebraically maximal. In the proof of Theorem 5.2.6 the step "the monomials" fails: the value $-1/p^{i+1}$ of $\theta_i$ lies in $G_0$, but no multiple of it by an integer prime to $p$ lies in $\Gamma_0$. Also $G_0 = pG_0$, so the reduction $R$ of Lemma 5.3.2 is $0$ on $H_{G_0}$.
 
 This statement is not in Lean.
 
@@ -127,13 +145,13 @@ This statement is not in Lean.
 ### Status
 
 - Lemmas 5.2.2, 5.2.3 and 5.2.4 are elementary. Lemma 5.2.5 is known.
-- Theorem 5.2.6 is a result of this project. The proof is new, and it is not yet in a journal. It had one line by line check by a reader of the project who did not write it, and no false step was found. No outside expert has read it.
+- Theorem 5.2.6 is a result of this project. The proof is new, and it is not yet in a journal. An earlier proof of part 2 alone had one line by line check by a reader of the project who did not write it, and no false step was found. The present proof goes through part 1 (defectless) and the degree chain of the research notes. A referee audit inside the project found that degree chain correct. The present text had no check by a second reader. No outside expert has read it.
 - Example 5.2.7 is elementary. We give the computation in full.
 - Nothing in this section is in Lean. The map has no nodes for these statements yet.
 
 ### Notes and references
 
-The field $K_\infty$ and the tame case are from Section 3.55. There Lemma 3.55.14 proves the algebraic maximality of $K_\infty$ with Theorem 3.55.13. Theorem 5.2.6 gives it again, from the stability theorem at each level, for each union base pair. The chapter needs the other pairs of Lemma 5.2.3.
+The field $K_\infty$ and the tame case are from Section 3.55. There Lemma 3.55.14 proves the algebraic maximality of $K_\infty$ with Theorem 3.55.13. Theorem 5.2.6 gives it again, from the stability theorem at each level, for each union base pair. It also gives the stronger fact that the union base is defectless, and it computes $L' \cap B$ for a finite extension $L'$ of a level. The chapter needs the other pairs of Lemma 5.2.3.
 
 - [Kuh10] F.-V. Kuhlmann, Elimination of ramification I: the generalized stability theorem, Trans. Amer. Math. Soc. 362 (2010), 5697-5727. Used: Theorem 1.1, in Lemma 5.2.5, with Theorems 2.3 and 5.1 of F.-V. Kuhlmann, The defect, in Commutative Algebra, Springer, 2011, 277-318, arXiv 1004.2135. Compared with the source, as stated in Section 4.1.
 - [Kuh10b] F.-V. Kuhlmann, A classification of Artin-Schreier defect extensions and characterizations of defectless fields, Illinois J. Math. 54 (2010), arXiv 1003.5639. Used: Proposition 2.8 (Theorem 3.55.13), for the comparison with Lemma 3.55.14 only. Theorem 5.2.6 does not use it.
