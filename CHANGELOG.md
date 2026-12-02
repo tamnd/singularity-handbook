@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Section 5.7: a second proof of Step 2 of Theorem 5.7.9, after the Lean proof of tamnd/singularity-lean#616. It uses finite sums of monomials and no Hahn field, no embedding $\iota$ and no map $R$. New statements: Lemma 5.7.12 (finite sums of monomials), Lemma 5.7.13 (the odd reduction, for each commutative group of exponents), Lemma 5.7.14 (the key step), Theorem 5.7.15 (the distance of the odd part and the end of Step 2 without best approximation) and Remark 5.7.16 (comparison with the first proof). Remark 5.7.16 checks the Lean claim on the map $R$: $R$ needs Lemma 5.2.2, part 5, and $R = 0$ for $G_0 = \mathbb{Z}[1/p]$, but the first proof uses $R$ only for the union base pair $(G_\lambda, \Gamma)$, so this is not a gap in it. The Lean lines of Theorem 5.7.9 and of the Status now say that Step 2 is in Lean over the union base, and that Step 0, `hroot`, `hbest` and `hres` are still not proved in Lean.
+
 ## [0.8.25] - 2026-12-02
 
 ### Added
