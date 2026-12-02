@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.8.25] - 2026-12-02
+
 ### Added
 
 - Volume 5, Theorem 4.3.14: a remark after the proof on the Lean status of the monomial step. Lean proves the monomial step from the regularity of $T_Q$ in the toric step (Lemma 4.3.12), with Steps 1 to 3, the claim $U_j \in \mathcal{O}_w$ of Step 4, and Step 9 proved (`Singularity.exists_toric_chart_valuationSubring`, `Singularity.hasRegularCenter_of_centerSubring_closure`). The regularity of $T_Q$ (the rest of Step 4 and Steps 5 to 8) is the hypothesis `Singularity.ToricChartRegular`. The Lean lines of Lemma 4.3.7, Lemma 4.3.12 and Theorem 4.3.14, and the status list at the end of Section 4.3, now name these results.
