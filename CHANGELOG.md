@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.8.21] - 2026-12-02
+
 ### Added
 
 - Volume 5, Section 4.5 (milestone S10, Target T1): Lemmas 4.5.20 and 4.5.21, Theorem 4.5.22, Proposition 4.5.23, Theorem 4.5.24 and Remark 4.5.25. They give a second proof that the henselization $K$ of the monomial field is algebraically maximal and that each pseudo Cauchy sequence in $K$ with no limit is of transcendental type. The proof uses a normal form for Artin-Schreier equations, Hensel's lemma, the $p$-basis of Lemma 4.5.2, a Sylow subgroup and the theorem of Ostrowski, and it does not use [Kuh10, Theorem 1.1]. The claim that $K$ is defectless still rests on [Kuh10, Theorem 1.1]. An outside expert has not read the proof. The new statements are not in Lean.
