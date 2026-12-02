@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Changed
+
+- Volume 9, Chapter 5 (referee audit, tamnd/singularity-handbook#645): Section 5.5 gets Lemma 5.5.6, Lemma 5.5.7 and Proposition 5.5.8. They build the infinite chain of case (a) from the support of $t'$ or $V''$ and give the field $M$ from it, so the case $\lambda = \infty$ of Theorem 5.5.3 no longer cites [Kuh10], [Nar21], [NN] or Theorem 3.46.15, and [Ful93] only enters in case (b) when $G$ is finitely generated. The property $\mathrm{HR}(F)$ for $\lambda = \infty$ does not use Theorem 3.47.2; only $M(F)$ does, and the toric chart of Propositions 3.47.5 and 3.47.7 still has no literature support. Lemma 5.4.3 now ports Lemma 4.5.18 in place of [KV], and [KV] is gone from Chapter 5. Theorem 5.2.6 now says that a union base is defectless, keeps algebraic maximality as part 2 and adds $L' \cap B = B_i(x^A)$ as part 3. The converse in Lemma 5.1.2 has a Bezout proof. The status lines of Theorem 5.1.1, Section 5.5 and the chapter introduction follow. The new texts had no check by a reader who did not write them.
+
 ## [0.8.22] - 2026-12-02
 
 ### Added
