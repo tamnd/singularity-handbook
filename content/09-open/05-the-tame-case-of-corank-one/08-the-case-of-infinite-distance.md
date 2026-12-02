@@ -159,7 +159,7 @@ In case (a) the formula explains Remark 5.5.4. Let $V$ be as in Theorem 5.5.3, a
 
 **Corollary 5.8.8 (the $p$-basis in the finite case).** Assume $\lambda < \infty$, and let $V''$ be as in Theorem 5.5.3. Then $F | k(x, V'')$ is finite, separable and immediate, and $(x, V'')$ is a $p$-basis of $F$. Also $\operatorname{dist}(V'', B) < \infty$, in agreement with Theorem 5.8.6.
 
-Status: elementary given Theorem 5.5.3. The proof is new in this text and had no check by a second person. The research notes state the $p$-basis property without a proof. The proof of Theorem 5.1.1 does not use it, because statement 3 of Proposition 3.50.7 asks only for $k(x, V'') \subseteq F \subseteq k(x, V'')^h$.
+Status: elementary given Theorem 5.5.3. The proof is new in this text and had no check by a second person. The research notes state the $p$-basis property without a proof. The proof of Theorem 5.1.1 does not use it, because step (vi) of that proof, like statement 3 of Proposition 3.50.7, asks only for $k(x, V'') \subseteq F \subseteq k(x, V'')^h$.
 
 This statement is not in Lean.
 
@@ -190,7 +190,7 @@ This statement is not in Lean.
 ### What this section does not prove
 
 - It fills no gap in the proof of Theorem 5.1.1. Step (iv) of that proof already treats the case $\lambda = \infty$ through Proposition 3.55.19. This section gives a second account of that case and new facts on $\hat F$. It gives no new case of M($F$) or of local uniformization.
-- It does not prove M($F$) in the case $\lambda = \infty$ by a new route. M($F$) still comes from Proposition 3.55.19, and through it from Proposition 3.50.7 and Theorem 3.47.2. The second route through Corollary 6.8.14 and Theorem 6.8.3 has the input listed in Section 6.8.
+- It does not prove M($F$) in the case $\lambda = \infty$ by a new route. In Section 5.5, M($F$) comes from step (vi) of the proof of Theorem 5.1.1, with $W = t'$ from the proof of Proposition 3.55.19 up to its last sentence, and with Corollary 5.14.6 or Theorem 5.13.11. An earlier text took it from the last sentence of Proposition 3.55.19, so from Proposition 3.50.7 and Theorem 3.47.2. The second route through Corollary 6.8.14 and Theorem 6.8.3 has the input listed in Section 6.8.
 - It does not give a new proof of Lemma 3.55.18. The research notes give another proof of that lemma, with one change of $t$ by a combination of several $p$-th powers and a degree bound by the theorem of Cayley and Hamilton. We checked its outline and found no false step, but we do not write it here.
 - It does not prove that $(x, u'')$ stays a $p$-basis of $F$ for each $u'' \in F$ close to $t$ when $\lambda < \infty$. Remark 5.8.9 shows that this fails when $\lambda = \infty$.
 - It does not treat the wild case $\dim_{\mathbb{F}_p}G/pG < m$. There $s \le d \le m + 1$ can hold with $d - s \ge 2$ (Theorem 6.10.15), and the union base of this chapter is not defined.
