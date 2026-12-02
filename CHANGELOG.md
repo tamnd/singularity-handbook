@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Section 5.11 (The union base without the stability theorem): Lemmas 5.11.1 and 5.11.2, Theorem 5.11.3 (the union base is algebraically maximal, and each pseudo Cauchy sequence in it with no limit is of transcendental type, from Volume 5, Theorem 4.5.24, without [Kuh10]), Proposition 5.11.4 (Volume 5, Lemmas 4.5.20 to 4.5.23, over the union base), Remark 5.11.5 (the steps of Volume 5, Theorem 4.5.24, over the union base; Step 3 fails as written when $G_0$ is not finitely generated, with a replacement), Proposition 5.11.6, Lemma 5.11.7 (a criterion for defectlessness), Theorem 5.11.8 (Lemma 5.2.5 and Theorem 5.2.6 without [Kuh10]), Proposition 5.11.9 (the separation of Proposition 5.7.2, item 8, from algebraic maximality, without [Kap42]) and Remark 5.11.10 (the uses of Theorem 5.2.6, part 1, in Chapter 5). [Kuh10] still enters through Section 3.46 and Theorem 3.47.2. From the research notes, with the corrections listed in the section (tamnd/singularity-handbook#645).
+
 ## [0.8.23] - 2026-12-02
 
 ### Added
