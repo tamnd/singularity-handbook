@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.8.24] - 2026-12-02
+
 ### Added
 
 - Volume 9, Section 5.14 (The full value group at the level zero): Lemma 5.14.1 (the immediate extension), Lemma 5.14.2 (the transcendental type, from Lemma 5.11.1), Theorem 5.14.3 (a chart at the level zero by one Taylor expansion), Theorem 5.14.4 (M in case (b) at the level 0), Corollaries 5.14.5 and 5.14.6 and Remarks 5.14.7 and 5.14.8. Step (vi) of the proof of Theorem 5.1.1 in Section 5.5 now takes M from Theorem 5.13.11 (case (a)) and Corollary 5.14.6 (finitely generated case), so the proof no longer uses Section 3.47, Proposition 3.50.7, [Nar21], [NN], [Ful93] or [Har I 1.8A]; Sections 5.1, 5.4, 5.8, 5.9, 5.10, 5.12 and 5.13 and the chapter introduction updated (tamnd/singularity-handbook#645).
