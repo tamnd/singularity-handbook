@@ -82,6 +82,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 - Volume 7, Theorem 3.2.3: the Lean line now also names `Singularity.map_logJacobian_eq_map_pointChart_prime`, the law at each point of the exceptional divisor of the chart with no translation, also at the points that are not $K$-rational.
 - Volume 7, Section 3.1: the Lean lines now name the bound $d^{\max} \in \{\rho, \rho + 1\}$ over the adapted changes of $K[x]$ (`Singularity.residualOrderMax_eq_or`) and over the polynomial regular systems of parameters adapted to $E$ (`Singularity.residualOrderMaxParams_eq_or`).
 - Volume 7, Section 3.1: the Lean line on the unit factor $u^p$ now names the power series results of `Singularity/Invariant/LogJacobianPowerSeries.lean`, so it no longer says that the units of $K[[x]]$ that are not polynomials are not in Lean.
+- Volume 5, Proposition 3.1.2: a new remark after the proposition says which valuations of a function field of transcendence degree 2 need the theorem of Lipman. These are the valuations of rational rank 1 with an algebraic residue field, and, over an imperfect field only, the Abhyankar valuations with a residue field that is not separable. The Lean line also names `Singularity.hasLocalUniformization_of_trdeg_eq_two`, and the remark names the weaker hypothesis `Singularity.LocalUniformizationTrdegTwoHard` of the Lean repository. The hard rest is not proved in Lean.
 
 ## [0.8.20] - 2026-12-01
 
