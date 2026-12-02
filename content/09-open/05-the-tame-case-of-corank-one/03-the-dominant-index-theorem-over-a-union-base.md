@@ -1,7 +1,7 @@
 ---
 title: The dominant index theorem over a union base
 nodes: []
-sources: [Kuh10, Kap42, Kuh-book]
+sources: [Kap42, Kuh-book, Kuh10]
 status: drafted
 drafted_by: writer
 reviewed_by: []
@@ -18,7 +18,7 @@ Let $(G_0, \Gamma_0)$ be a union base pair. In this section a statement of Secti
 
 - The monomial base $K_0$ with its group $\Gamma_0$ becomes the union base $K_{G_0}$ with the group $G_0$, and $H_0$ becomes $H_{G_0}$. The fields $K, K', K_E$ become $K_G, K_{G_\lambda}, K_{G,E}$, the groups $\Gamma, \Gamma', \Gamma_E$ become $G, G_\lambda, p^{-E}G$, and the Hahn fields $H, H', H_E$ become $H_G, H_{G_\lambda}, H_{p^{-E}G}$. The ambient field $\Omega$ becomes $\Omega_H$.
 - The word odd and the map $R$ refer to $G_0$: odd means $\operatorname{supp}(w) \cap pG_0 = \emptyset$, and $R$ is the map of Lemma 5.3.2.
-- Theorem 4.2.5 becomes Theorem 5.2.6. Theorem 4.2.7 becomes Lemma 5.2.4, part 3. Lemma 4.2.18 becomes Lemma 5.3.1. Lemma 4.2.20 becomes Lemma 5.3.2. Lemmas 4.3.1 to 4.3.4 become Lemma 5.3.4. Lemma 4.3.5 becomes Lemma 5.3.5. Theorem 4.4.2 becomes Theorem 5.3.7.
+- Theorem 4.2.5 becomes Theorem 5.11.3 (first written as Theorem 5.2.6, part 2; see Remark 5.11.10, item 1). Theorem 4.2.7 becomes Lemma 5.2.4, part 3. Lemma 4.2.18 becomes Lemma 5.3.1. Lemma 4.2.20 becomes Lemma 5.3.2. Lemmas 4.3.1 to 4.3.4 become Lemma 5.3.4. Lemma 4.3.5 becomes Lemma 5.3.5. Theorem 4.4.2 becomes Theorem 5.3.7.
 - The field $F^h = N(\theta)$ of Definition 4.2.4 is written $N(\theta)$. The group of degrees, which Definition 4.3.6 calls $G = \Gamma_E/\Gamma$, is $D_E = p^{-E}G/G$. The polynomials that Lemma 4.3.9 calls $G_{j'}$ are written $Q_{j'}$.
 
 By Lemma 5.2.4, part 1, a union base $K_{G_0}$ with a finitely generated $G_0$ is a monomial base, and then the replacements change nothing. Let $\gamma_1, \dots, \gamma_m$ be the basis of $\Gamma_0$ of Definition 5.2.1, and put $z_i = x^{\gamma_i}$. The values $\nu(z_i) = \gamma_i$ are positive and linearly independent over $\mathbb{Q}$, and $(G_0, \Gamma_0)$ is the pair $(G, \Gamma)$ of Section 5.1 for the elements $z_1, \dots, z_m$ in place of $x_1, \dots, x_m$, because $k((x^{G_0})) = k((z^{G_0}))$. So each result of this section that is stated for $(G, \Gamma)$ holds for each union base pair. Section 5.4 uses this for the pair $(n_0^{-1}G, n_0^{-1}\Gamma)$.
@@ -67,10 +67,10 @@ This statement is not in Lean.
 2. Lemma 4.2.14. Let $b \in K_{G_0}$. By Lemma 5.2.4, part 1, $b$ lies in $K_{G_i}$ for a level $G_i$, which is a monomial base, and Lemma 4.2.14 for $K_{G_i}$ gives the claim, because the support of $b$ in $H_{G_i}$ is its support in $H_{G_0}$.
 3. Lemma 4.2.15. Part 1 is about well ordered sets. In part 2, $w_{<c}$ is a finite sum of monomials $x^g$ with $g \in G_0$, so it lies in $K_{G_0}$, and the contradiction comes from Lemma 4.2.14 as in item 2. Part 3 holds for $\gamma \in G_0$. Part 4 is general. Part 5 uses Theorem 4.2.11, part 3, which holds because $\nu$ has rank one. Lemma 4.2.16 follows from part 1 as before.
 4. Lemma 4.2.18 is Lemma 5.3.1, and Lemma 4.2.20 is Lemma 5.3.2.
-5. Lemma 4.2.23. The proof uses the density (item 3) and the algebraic maximality of $K_{G_0}^h$. Theorem 5.2.6 with $L = \Omega_0$ gives this maximality in place of Theorem 4.2.5. Corollary 4.2.24 and Lemmas 4.2.25, 4.2.26 and 4.2.27 use only Lemmas 4.2.13, 4.2.15, 4.2.22 and 4.2.23, and their proofs hold as they are.
+5. Lemma 4.2.23. The proof uses the density (item 3) and the algebraic maximality of $K_{G_0}^h$. Theorem 5.11.3, part 1, with $L = \Omega_0$ gives this maximality in place of Theorem 4.2.5. Corollary 4.2.24 and Lemmas 4.2.25, 4.2.26 and 4.2.27 use only Lemmas 4.2.13, 4.2.15, 4.2.22 and 4.2.23, and their proofs hold as they are.
 6. Lemma 4.2.28. The proof uses that $L_1 | K_{G_0}^h$ is immediate, Lemma 4.2.21, part 3, the density, Lemma 4.2.17 in $H_{G_0}$, Lemmas 4.2.22 and 4.2.23, and Theorem 4.2.11, part 1. It uses no other property of $L_1$. A henselian field $L_1 \supseteq K_{G_0}^h$ with the value group $G_0$ and the residue field $k$ is immediate over $K_{G_0}^h$, because $K_{G_0}^h$ has the value group $G_0$ and the residue field $k$ (Lemma 5.2.4, part 2, and Theorem 4.2.11, part 2).
 7. Lemma 4.2.29 uses Theorem 4.2.11, part 3, and Lemmas 4.2.25 and 4.2.26. Its proof holds as it is.
-8. Lemma 4.2.30. The proof uses $N_0 \subseteq H_{G_0}$, which holds because $H_{G_0}$ is henselian, Lemmas 4.2.19 and 4.2.21, and Theorem 5.2.6 in place of Theorem 4.2.5.
+8. Lemma 4.2.30. The proof uses $N_0 \subseteq H_{G_0}$, which holds because $H_{G_0}$ is henselian, Lemmas 4.2.19 and 4.2.21, and Theorem 5.11.3 in place of Theorem 4.2.5.
 9. Lemma 4.2.31. The proof uses Lemma 5.3.2, parts 2 and 5, in place of Lemma 4.2.20, and Lemma 4.2.21, part 2. It gives $\nu(\vartheta - e) = \delta/p$ with $\delta \in G_0 \setminus pG_0$, so $\delta/p \notin G_0$.
 10. Lemma 4.2.32 uses Lemmas 4.2.26 and 4.2.29, Krasner's lemma (Theorem 4.2.9) and Theorem 4.2.11. Its proof holds as it is. $\square$
 
@@ -131,7 +131,7 @@ This statement is not in Lean.
 5. Lemma 4.3.9. The proof does not use the base. The polynomials $Q_{j'} = \sum_e(f^{[j'p^e]})^{p^{E - e}}$ lie in $K_G^h[S]$.
 6. Definition 4.3.10 and the paragraph after it. Corollary 4.2.24, read over $K_G$ (Proposition 5.3.3), gives that $t$ is transcendental over $K_G^h$ and that $\nu(Q_{j'}(a_r)) = \nu(Q_{j'}(t))$ for large $r$. So each large $r$ is good.
 7. Corollary 4.3.11, part 1. The fields $N(\theta)$ and $N$ contain the $x_i$, and they have the value group $G$ and the residue field $k$, because $N(\theta) | N$ is immediate and $N \subseteq H_G$. Lemma 5.3.5, part 1, for these two fields gives the degrees $p^{Em}$ and the value group $p^{-E}G$.
-8. Corollary 4.3.11, part 2. Theorem 5.2.6 for the pair $(p^{-E}G, p^{-E}\Gamma)$ (Lemma 5.2.3, part 3) is used in place of Theorem 4.2.5 for $K_E$.
+8. Corollary 4.3.11, part 2. Theorem 5.11.3 for the pair $(p^{-E}G, p^{-E}\Gamma)$ (Lemma 5.2.3, part 3) is used in place of Theorem 4.2.5 for $K_E$.
 9. Corollary 4.3.11, parts 3 and 4. Lemmas 4.2.26 and 4.2.30, part 2, are read over the union base $K_{G,E}$ (Proposition 5.3.3), with $t \in H_G \subseteq H_{p^{-E}G}$.
 10. Corollary 4.3.11, part 5. The map $R$ is the map of Lemma 5.3.2 for the pair $(p^{-E}G, p^{-E}\Gamma)$. Lemma 5.3.2, part 2, gives $\nu(R(D_s)) \notin p(p^{-E}G)$, so Lemma 4.2.21, part 2, gives $\nu(T - e_s) \notin p^{-E}G$, which contradicts item 7. The density of $K_{G,E}$ in $K_{G,E}^h$ is Lemma 4.2.15, part 5, read over $K_{G,E}$. $\square$
 
@@ -139,7 +139,7 @@ This statement is not in Lean.
 
 **Theorem 5.3.7 (ties over a union base).** Let $f \in K_G^h[T]$ and $g = f(t)$, and assume that $1 \in M(f)$ and $J = J(f) > 1$. If $\wp(\theta) = g$ is a defect step over $N$, then $\beta_J \in pG$.
 
-Status: a result of this project, with cited input [Kap42, Theorem 3] and [Kuh10, Theorem 1.1] (through Theorem 5.2.6 and Proposition 5.3.3). The proof is the proof of Theorem 4.4.2 with the changed lines below. It is new, and it is not yet in a journal. The changed lines had one line by line check by a reader of the project who did not write them, and no false step was found.
+Status: a result of this project, with cited input [Kap42, Theorem 3] (through Proposition 5.3.3). The algebraic maximality of the union base comes from Theorem 5.11.3, so the proof does not use [Kuh10, Theorem 1.1] (Remark 5.12.6, route 1). The proof is the proof of Theorem 4.4.2 with the changed lines below. It is new, and it is not yet in a journal. The changed lines had one line by line check by a reader of the project who did not write them, and no false step was found.
 
 This statement is not in Lean.
 
@@ -160,7 +160,7 @@ The conclusion is $\beta_J \in pG$, and not $\beta_J \in p\Gamma$. Example 5.6.1
 
 **Theorem 5.3.8 (the dominant index theorem over a union base).** Let $\wp(\theta) = g$, with $g \in N$, be a defect step over $N = K_G(t)^h$. Then there are $c \in N$ and $f_1 \in K_G^h[T]$ with $g - \wp(c) = f_1(t)$ and $J(f_1) = 1$, that is $M(f_1) = \{1\}$. So $N(\theta) = K_G(\theta - c)^h$, and $\theta - c$ is transcendental and immediate over $K_G$, with a finite distance $\operatorname{dist}(\theta - c, K_G)$.
 
-Status: a result of this project, with cited input [Kap42, Theorem 3], [Kuh10, Theorem 1.1] (through Theorem 5.2.6), Krasner's lemma and the other quoted results of Section 4.2. The proof is the proof of Theorem 4.4.4 with the changed lines below. It is new, and it is not yet in a journal. The changed lines had one line by line check by a reader of the project who did not write them, and no false step was found.
+Status: a result of this project, with cited input [Kap42, Theorem 3], Krasner's lemma and the other quoted results of Section 4.2. Theorem 5.11.3 replaces Theorem 4.2.5 here, so the proof does not use [Kuh10, Theorem 1.1] (Remark 5.12.6, route 1). The proof is the proof of Theorem 4.4.4 with the changed lines below. It is new, and it is not yet in a journal. The changed lines had one line by line check by a reader of the project who did not write them, and no false step was found.
 
 This statement is not in Lean.
 
@@ -179,7 +179,7 @@ This statement is not in Lean.
 
 **Remark 5.3.9 (where the proof uses $\lambda \in \mathbb{Q}G$).** Over a monomial base, Chapter 4 uses $\lambda \in \mathbb{Q}\Gamma$ to form the tame base $K'$ of Corollary 4.3.2. The radical base $K_E$ needs no hypothesis on $\lambda$. Over the union base $K_G$ the proof uses $\lambda \in \mathbb{Q}G$ in two places only.
 
-1. Theorem 5.3.7, Step 0. There $(J - 1)\lambda \in G$ gives $\lambda \in \mathbb{Q}G$ and the order $d \mid J - 1$, which is prime to $p$. So $(G_\lambda, \Gamma)$ is a union base pair. If the order of $\lambda$ modulo $G$ were divisible by $p$, the group $G_\lambda$ would not give a union base pair, and Theorem 5.2.6 would not apply to $K_{G_\lambda}$. In Step 0 this does not occur.
+1. Theorem 5.3.7, Step 0. There $(J - 1)\lambda \in G$ gives $\lambda \in \mathbb{Q}G$ and the order $d \mid J - 1$, which is prime to $p$. So $(G_\lambda, \Gamma)$ is a union base pair. If the order of $\lambda$ modulo $G$ were divisible by $p$, the group $G_\lambda$ would not give a union base pair, and Theorem 5.11.3 would not apply to $K_{G_\lambda}$. In Step 0 this does not occur.
 2. Lemma 4.4.1, in Step 2 of Theorem 5.3.7. It needs $\lambda \in G_0$ for its base $K_0$, so that $x^{j\lambda} \in K_0$. Step 0 gives $\lambda \in G_\lambda$.
 
 The radical change (Lemma 5.3.5 and Proposition 5.3.6) and the rest of the proof of Theorem 5.3.8 do not use $\lambda \in \mathbb{Q}G$. Sub-case 2b of Theorem 5.3.8 uses $\lambda \notin G$, and it shows this from $\beta_J \notin pG$.
@@ -197,13 +197,13 @@ The radical change (Lemma 5.3.5 and Proposition 5.3.6) and the rest of the proof
 - Lemmas 5.3.1, 5.3.2, 5.3.4 and 5.3.5 are elementary.
 - Propositions 5.3.3 and 5.3.6 and Theorems 5.3.7 and 5.3.8 are results of this project. Their proofs are the proofs of Chapter 4 with the listed changed lines. They are new, and they are not yet in a journal.
 - The changed lines of this section had one line by line check by a reader of the project who did not write them, against Sections 4.2 to 4.4, and no false step was found. No outside expert has read them.
-- The section depends on Theorem 5.2.6, and through it on [Kuh10, Theorem 1.1], and on [Kap42, Theorem 3] through Lemma 4.2.23.
+- The section depends on Theorem 5.11.3, which does not use [Kuh10, Theorem 1.1], and on [Kap42, Theorem 3] through Lemma 4.2.23. An earlier text used Theorem 5.2.6 and, through it, [Kuh10, Theorem 1.1].
 - Nothing in this section is in Lean. The map has no nodes for these statements yet.
 
 ### Notes and references
 
-The proof of Chapter 4 uses a basis of the value group in three ways: in the $p$-basis (Lemma 4.2.18), in the uniqueness of the form $p^n\delta$ in the reduction (Lemma 4.2.20, part 5), and in the classes of the grading (Lemma 4.3.5 and the proof of Theorem 4.4.4). Over a union base, Lemma 5.2.2 replaces each of these uses. The algebraic maximality of Theorem 4.2.5 is replaced by Theorem 5.2.6. The conclusion of the ties changes from $p\Gamma$ to $pG$.
+The proof of Chapter 4 uses a basis of the value group in three ways: in the $p$-basis (Lemma 4.2.18), in the uniqueness of the form $p^n\delta$ in the reduction (Lemma 4.2.20, part 5), and in the classes of the grading (Lemma 4.3.5 and the proof of Theorem 4.4.4). Over a union base, Lemma 5.2.2 replaces each of these uses. The algebraic maximality of Theorem 4.2.5 is replaced by Theorem 5.11.3, which Section 5.11 proves without [Kuh10, Theorem 1.1]. The conclusion of the ties changes from $p\Gamma$ to $pG$.
 
-- [Kuh10] F.-V. Kuhlmann, Elimination of ramification I: the generalized stability theorem, Trans. Amer. Math. Soc. 362 (2010), 5697-5727. Used: Theorem 1.1, through Theorem 5.2.6 and Lemma 5.2.5.
+- [Kuh10] F.-V. Kuhlmann, Elimination of ramification I: the generalized stability theorem, Trans. Amer. Math. Soc. 362 (2010), 5697-5727. Not used in the proofs of this section since Section 5.11. Named because the earlier text used Theorem 1.1 through Theorem 5.2.6 and Lemma 5.2.5, and because Chapter 4 uses it for Theorem 4.2.5.
 - [Kap42] I. Kaplansky, Maximal fields with valuations, Duke Math. J. 9 (1942), 303-321. Used: Theorem 3, in the form of Theorem 4.2.6, through Lemma 4.2.23 read over a union base. Not compared with the source.
 - [Kuh-book] F.-V. Kuhlmann, Valuation Theory, book in preparation. Used: henselizations (Theorem 4.2.11), Hensel's lemma, Krasner's lemma and the fundamental inequality, in the form of Section 4.2. The section numbers were not compared.

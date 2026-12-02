@@ -1,7 +1,7 @@
 ---
 title: The étale transfer and local uniformization
 nodes: []
-sources: [Kuh-book, Mat, Stacks, Kuh10, Kuh10b, Kap42, Har]
+sources: [Kuh-book, Mat, Stacks, Kap42, Har, Kuh10, Kuh10b]
 status: drafted
 drafted_by: writer
 reviewed_by: []
@@ -86,7 +86,7 @@ This statement is not in Lean.
 
 **Corollary 5.10.5 (Theorem 5.1.1 through Sections 5.9 and 5.10).** Let $k$, $m$, $(F, \nu)$ and $G$ be as in Theorem 5.1.1. Then M($F$) holds, and $\nu$ has local uniformization on $F$. The proof below does not cite Lemma 3.45.8, Proposition 3.50.7 or Theorem 3.47.2. If $G$ is finitely generated, it does not use Section 3.47. If $G$ is not finitely generated, it uses Proposition 5.5.8, so it rests on the toric chart of Propositions 3.47.5 and 3.47.7, as the proof in Section 5.5 does.
 
-Status: a result of this project, with the cited input of Sections 5.2 to 5.5 and 3.55 (among it [Kuh10, Theorem 1.1], [Kap42, Theorem 3] and [Kuh10b, Proposition 2.8]), of Section 5.9 (among it Lemma 3.48.5), and of facts (a) and (b) of Section 3.45. When $G$ is not finitely generated, it rests on the toric chart of Propositions 3.47.5 and 3.47.7, with [Har, Chapter I, Theorem 1.8A], through Proposition 5.5.8. Theorem 5.9.1 is a second written form of this chart and not an independent check. The project knows no literature support for this chart. So in this case the dependence of Theorem 5.1.1 on the chart stays as it is. The corollary is not a solution of the problem of local uniformization in positive characteristic: it treats only the tame case of corank one of Theorem 5.1.1. The proof is not yet in a journal, and no outside expert has read it.
+Status: a result of this project, with the cited input of Sections 5.2 to 5.5 and 3.55 (among it [Kap42, Theorem 3]; since Sections 5.11 and 5.12 it does not contain [Kuh10, Theorem 1.1] or [Kuh10b, Proposition 2.8], by Remark 5.12.6), of Section 5.9 (among it Lemma 3.48.5), and of facts (a) and (b) of Section 3.45. When $G$ is not finitely generated, it rests on the toric chart of Propositions 3.47.5 and 3.47.7, with [Har, Chapter I, Theorem 1.8A], through Proposition 5.5.8. Theorem 5.9.1 is a second written form of this chart and not an independent check. The project knows no literature support for this chart. So in this case the dependence of Theorem 5.1.1 on the chart stays as it is. The corollary is not a solution of the problem of local uniformization in positive characteristic: it treats only the tame case of corank one of Theorem 5.1.1. The proof is not yet in a journal, and no outside expert has read it.
 
 This statement is not in Lean.
 
@@ -98,14 +98,14 @@ Case $\lambda = \infty$. As in step (iv), $t$ lies in the closure $C$ of $K_\inf
 
 In both cases Corollary 5.9.4, part 2, gives M($E'$): through Proposition 5.9.2 and Lemma 5.9.3 if $G$ is finitely generated, and through Proposition 5.5.8 if not. The field $(E', \nu)$ is a valued function field over $k$ of rank one, and $F \subseteq E'^h$ is a finite extension of $E'$ with the restricted valuation. Corollary 5.10.4 gives M($F$), and Lemma 3.45.6 gives local uniformization of $\nu$ on $F$. $\square$
 
-Compared with the proof in Section 5.5, the corollary changes two inputs. When $G$ is finitely generated, Proposition 5.9.2 replaces Theorem 3.47.2 in case (b) at the level $0$. So this case no longer uses Section 3.47, Theorem 3.46.15 or Proposition 3.46.16, and it uses [Kuh10, Theorem 1.1] through Theorem 4.2.5. In both cases Corollary 5.10.4 replaces Lemma 3.45.8. When $G$ is not finitely generated, M($E'$) comes from Proposition 5.5.8, as in Section 5.5. So the corollary does not change the weak point of the proof in this case: the toric chart of Propositions 3.47.5 and 3.47.7 for an infinite chain. The project knows no literature support for this chart. It had one line by line check inside the project, and no outside expert has read it. Theorem 5.9.1 writes the chart out once more for the chain of Lemma 5.5.6, and this adds no independent check. The input [Kuh10, Theorem 1.1] stays in both cases.
+Compared with the proof in Section 5.5, the corollary changes two inputs. When $G$ is finitely generated, Proposition 5.9.2 replaces Theorem 3.47.2 in case (b) at the level $0$. So this case no longer uses Section 3.47, Theorem 3.46.15 or Proposition 3.46.16, and it uses Theorem 4.2.5, in the form of Lemma 5.11.1, part 3, which does not use [Kuh10, Theorem 1.1]. In both cases Corollary 5.10.4 replaces Lemma 3.45.8. When $G$ is not finitely generated, M($E'$) comes from Proposition 5.5.8, as in Section 5.5. So the corollary does not change the weak point of the proof in this case: the toric chart of Propositions 3.47.5 and 3.47.7 for an infinite chain. The project knows no literature support for this chart. It had one line by line check inside the project, and no outside expert has read it. Theorem 5.9.1 writes the chart out once more for the chain of Lemma 5.5.6, and this adds no independent check. In both cases the input [Kuh10, Theorem 1.1] is replaced by Sections 5.11 and 5.12 (Remark 5.12.6).
 
 ### What this section does not prove
 
 - It does not prove Lemma 3.45.8 for valuations of rank greater than one. Theorem 5.10.3 and Corollary 5.10.4 need rank one, for the real bounds in Steps 2 and 3.
 - It does not prove that $A$ and $R$ in Lemma 5.10.1 have the same henselization, as the research notes state. Remark 5.10.2 says that the map is étale, and no proof uses it.
 - It does not treat inseparable extensions. Example 3.45.14 shows that a dense purely inseparable extension needs a different method.
-- Corollary 5.10.5 does not remove [Kuh10, Theorem 1.1], [Kap42] or [Kuh10b] from Theorem 5.1.1, and it does not check again Sections 5.2 to 5.5 or Section 3.55.
+- Corollary 5.10.5 does not remove [Kap42] from Theorem 5.1.1. By itself it does not remove [Kuh10, Theorem 1.1] or [Kuh10b]; Sections 5.11 and 5.12 do (Remark 5.12.6). It does not check again Sections 5.2 to 5.5 or Section 3.55.
 - It does not give an independent check of the toric chart of Propositions 3.47.5 and 3.47.7, which Proposition 5.5.8 uses and Theorem 5.9.1 writes out again. The status of Theorem 5.1.1 for a group $G$ that is not finitely generated still depends on that chart, for which the project knows no literature support. Corollary 5.10.5 does not remove this dependence.
 - It says nothing on the wild case $\dim_{\mathbb{F}_p}G/pG < m$, or on transcendence degree $4$ or more in general.
 
@@ -124,7 +124,7 @@ The section comes from the research notes on the étale transfer. We changed the
 - [Mat] H. Matsumura, Commutative Ring Theory. Used: Theorem 14.2 (quotients by a part of a regular system of parameters), Theorem 15.1 (the dimension of a flat local extension) and Theorem 20.3 (a regular local ring is a unique factorization domain), in Lemma 5.10.1.
 - [Stacks] The Stacks Project. Used: standard étale ring maps, in Remark 5.10.2 only.
 - [Kuh-book] F.-V. Kuhlmann, Valuation Theory, book in preparation. Used: facts (a) and (b) of Section 3.45 on the henselization and on complete fields of rank one, in Corollary 5.10.4.
-- [Kuh10] F.-V. Kuhlmann, Elimination of ramification I: the generalized stability theorem, Trans. Amer. Math. Soc. 362 (2010), 5697-5727. Used: Theorem 1.1, only through Sections 5.2 to 5.5 and Proposition 5.9.2, in Corollary 5.10.5.
-- [Kuh10b] F.-V. Kuhlmann, A classification of Artin-Schreier defect extensions and characterizations of defectless fields, Illinois J. Math. 54 (2010), arXiv 1003.5639. Used: Proposition 2.8, only through Section 3.55 in the case $\lambda = \infty$ of Corollary 5.10.5.
+- [Kuh10] F.-V. Kuhlmann, Elimination of ramification I: the generalized stability theorem, Trans. Amer. Math. Soc. 362 (2010), 5697-5727. Not used in the proofs of this section since Sections 5.11 and 5.12. An earlier text used Theorem 1.1 through Sections 5.2 to 5.5 and Proposition 5.9.2, in Corollary 5.10.5.
+- [Kuh10b] F.-V. Kuhlmann, A classification of Artin-Schreier defect extensions and characterizations of defectless fields, Illinois J. Math. 54 (2010), arXiv 1003.5639. Not used in the proofs of this section since Section 5.12. An earlier text used Proposition 2.8 through Section 3.55 in the case $\lambda = \infty$ of Corollary 5.10.5; Proposition 5.12.5 replaces this use.
 - [Kap42] I. Kaplansky, Maximal fields with valuations, Duke Math. J. 9 (1942), 303-321. Used: Theorem 3, only through Sections 5.2 to 5.5 and Proposition 5.9.2, in Corollary 5.10.5.
 - [Har] R. Hartshorne, Algebraic Geometry. Used: Chapter I, Theorem 1.8A, only through Proposition 5.5.8 (and so Proposition 3.47.5) when $G$ is not finitely generated, in Corollary 5.10.5.
