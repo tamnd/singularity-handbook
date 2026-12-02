@@ -99,7 +99,7 @@ Lean: `Singularity.isAlgebraicallyMaximalIn_henselization_of_isT1Setting` and it
 
 (4) Let $\beta \in \Omega$ with $k(z)^h(\beta) | k(z)^h$ immediate. Extend $\Phi^{-1}$ on $k(z)^h$ to a field embedding $\psi$ of $k(z)^h(\beta)$ into $\Omega_0$. The valuation of $\Omega_0$ pulled back by $\psi$ extends the valuation of the henselian field $k(z)^h$, so it is the valuation of $k(z)^h(\beta)$. So $\psi$ is valued, and $H_0(\psi(\beta)) | H_0$ is immediate. So $\psi(\beta) \in H_0$, and $\beta \in k(z)^h$. $\square$
 
-Section 3.55 describes this proof in "The Lean proof of (M1)". Its step 3 and the Lean documentation cite Volume 5, Theorem 4.5.24 for the conjugacy in step (2). That theorem is a second proof of algebraic maximality, not the conjugacy theorem. The conjugacy is a standard fact of valuation theory [Kuh-book].
+Section 3.55 describes this proof in "The Lean proof of (M1)". The conjugacy in step (2) is a standard fact of valuation theory [Kuh-book]. Volume 5 does not prove it: Volume 5, Theorem 4.5.24 is a second proof of algebraic maximality, not the conjugacy theorem. Section 3.55 and the Lean documentation also cite [Kuh-book] for this step.
 
 **Lemma 4.8.9 (a point nearer than the roots).** Let $B$ be a henselian monomial base and let $\theta$ be a coordinate of $L$ over $B$.
 
@@ -310,8 +310,8 @@ Lean: `Singularity.T1Assembly.localUniformizationDefectOneFinitelyGenerated_of_o
 
 - The Lean statements, names, modules and pull requests in this section were read from tamnd/singularity-lean at commit aec867c of `main`, and from the open pull request #593. The Lean proofs were not run for this section.
 - The proofs of Propositions 4.8.7, 4.8.8, 4.8.11, 4.8.13, 4.8.14, 4.8.16, 4.8.18 and 4.8.19 are the Lean proofs, written in the language of this chapter. Their author checked them against the Lean files. No second reader has checked this section.
-- Section 3.55, "The Lean proof of (M1)", step 3, cites Volume 5, Theorem 4.5.24 for the conjugacy of valuations. This citation is wrong: Theorem 4.5.24 is a second proof of algebraic maximality. The conjugacy is a standard fact [Kuh-book]. Section 3.55 and the Lean documentation of `T1MonomialAlgMax` still have the old citation.
-- Some older texts of Sections 3.55 and 4.5 call #570 to #579 open. These pull requests are now merged into `main`.
+- Section 3.55, "The Lean proof of (M1)", step 3, and the Lean documentation of `T1MonomialAlgMax` cited Volume 5, Theorem 4.5.24 for the conjugacy of valuations. This citation was wrong: Theorem 4.5.24 is a second proof of algebraic maximality. Both now cite [Kuh-book] for the conjugacy.
+- Older texts of Sections 3.55, 4.4 and 4.5 called #570 to #579 open. These pull requests are merged into `main`, and these sections now say so.
 
 ### Notes and references
 
