@@ -1,7 +1,7 @@
 ---
 title: The local form
 nodes: []
-sources: [Abh56, Har]
+sources: [Abh56, Har, AM69, Mat]
 status: drafted
 drafted_by: writer
 reviewed_by: []
@@ -9,6 +9,10 @@ reviewed_by: []
 ## The local form
 
 Abhyankar stated his inequality for a valuation that dominates a Noetherian local domain [Abh56]. The dimension of the ring replaces the transcendence degree. In this section we prove this local form with the Hilbert-Samuel function of Volume 1, Chapter 3, and an induction on the dimension. Then we compare it with the field form of Section 2.1.
+
+*Why a local form.* The field form of Section 2.1 needs a field $k$ on which the valuation is trivial, and it compares $v$ with $\operatorname{trdeg}(K/k)$. Many valuations have no such field. The $p$-adic valuation is not trivial on $\mathbb{Q}$, and a valuation that dominates a local ring of mixed characteristic, such as $\mathbb{Z}[x]_{(p, x)}$, is not trivial on any subfield (Example 2.3.7). The local form replaces the field $k$ by a Noetherian local domain $R$ that $v$ dominates. The residue field $\kappa$ of $R$ replaces $k$, and $\dim R$ replaces the transcendence degree. In geometry, $R$ is the local ring of the center of $v$ on a model, so the local form measures $v$ at its center. Corollary 2.3.4 shows that for varieties the two forms give the same number $\operatorname{trdeg}(K/k) - \operatorname{rr} \Gamma_v - \operatorname{trdeg}(Kv/k)$ at each center. Abhyankar used this form in his work on surfaces [Abh56], and it is the form that applies to arithmetic surfaces and to the local rings of excellent schemes. It has the same shape as the dimension inequality for an extension of Noetherian domains [Mat, Theorem 15.5], and the proof uses the lengths $\ell(R/\mathfrak{m}^N)$ of Volume 1.
+
+*Why composite valuations.* A valuation of rank 2 measures a function first by its order along a subvariety and then by a finer order on it (Example 1.1.11). Lemma 2.3.2 makes this precise. A convex subgroup $\Delta$ splits $v$ into a coarser valuation $v_W$ with value group $\Gamma_v/\Delta$, and a valuation $\bar{v}$ of the residue field of $W$ with value group $\Delta$ and residue field $Kv$. The rational rank is additive, and the residue field of $v$ is the residue field of $\bar{v}$. So an inequality for each of the two pieces gives the inequality for $v$. This is the induction step of the proof of Theorem 2.3.3, and Example 2.3.6 computes a composite in full.
 
 In this section $(R, \mathfrak{m}, \kappa)$ is a Noetherian local domain with field of fractions $K$, and $v$ is a valuation of $K$ that dominates $R$. So $R \subseteq \mathcal{O}_v$ and $\mathfrak{m}_v \cap R = \mathfrak{m}$, and $\kappa$ is a subfield of $Kv$. For $\gamma \in \Gamma_v$ we put
 $$P_\gamma = \{x \in R : v(x) \ge \gamma\}, \qquad P_\gamma^+ = \{x \in R : v(x) > \gamma\}.$$
@@ -35,7 +39,7 @@ Lean: `Singularity.le_coarsening`, `Singularity.mem_coarsening_and_inv_mem_iff`,
 
 *Proof.* Since $\Delta$ is convex, an element $x$ is in $W$ if and only if $v(x) \in \Delta$ or $v(x) > \Delta$. This set is closed under sums and products, it contains $\mathcal{O}_v$, and for $x \ne 0$ it contains $x$ or $x^{-1}$. So $W$ is a valuation ring. The element $x \in W$ is a unit of $W$ if and only if $x^{-1} \in W$, that is, if and only if $v(x) \in \Delta$. So the maximal ideal of $W$ is $\{x : v(x) > \Delta\} = \mathfrak{p}$, and $v$ induces an isomorphism $K^\times/W^\times \cong \Gamma_v/\Delta$.
 
-For part 2, note that $\mathfrak{p} \subseteq \mathcal{O}_v \subseteq W$. Let $z \in W/\mathfrak{p}$ be nonzero, with a lift $\hat{z} \in W \setminus \mathfrak{p}$. Then $\hat{z}$ is a unit of $W$, and $\hat{z} \in \mathcal{O}_v$ or $\hat{z}^{-1} \in \mathcal{O}_v$. So $z$ or $z^{-1}$ is in $\mathcal{O}_v/\mathfrak{p}$. The units of $W/\mathfrak{p}$ are the classes of the units of $W$, so $\bar{v}(z) = v(\hat{z})$ defines the valuation, and its value group is $\Delta$. Its maximal ideal is $\mathfrak{m}_v/\mathfrak{p}$, so its residue field is $\mathcal{O}_v/\mathfrak{m}_v = Kv$. $\square$
+For part 2, note that $\mathfrak{p} \subseteq \mathcal{O}_v \subseteq W$. Let $z \in W/\mathfrak{p}$ be nonzero, with a lift $\hat{z} \in W \setminus \mathfrak{p}$. Then $\hat{z}$ is a unit of $W$, and $\hat{z} \in \mathcal{O}_v$ or $\hat{z}^{-1} \in \mathcal{O}_v$. So $z$ or $z^{-1}$ is in $\mathcal{O}_v/\mathfrak{p}$. The units of $W/\mathfrak{p}$ are the classes of the units of $W$. Put $\bar{v}(z) = v(\hat{z})$ for $z \ne 0$. This is well defined: two lifts of $z$ differ by an element $q \in \mathfrak{p}$, and $v(q) > \Delta$ while $v(\hat{z}) \in \Delta$, so $v(\hat{z} + q) = v(\hat{z})$ by Lemma 1.1.3. The product $\hat{z}\hat{z}'$ is a lift of $zz'$, so $\bar{v}(zz') = \bar{v}(z) + \bar{v}(z')$. If $z + z' \ne 0$, then $\hat{z} + \hat{z}'$ is a lift of $z + z'$, so $\bar{v}(z + z') \ge \min(\bar{v}(z), \bar{v}(z'))$. So $\bar{v}$ is a valuation of $W/\mathfrak{p}$ with values in $\Delta$. Each $\delta \in \Delta$ is the value of a unit of $W$, so its value group is $\Delta$. Since $\mathfrak{p} \subseteq \mathcal{O}_v$, a class $z$ lies in $\mathcal{O}_v/\mathfrak{p}$ if and only if each lift lies in $\mathcal{O}_v$, that is, if and only if $\bar{v}(z) \ge 0$. So the ring of $\bar{v}$ is $\mathcal{O}_v/\mathfrak{p}$. In the same way its maximal ideal is $\mathfrak{m}_v/\mathfrak{p}$, so its residue field is $(\mathcal{O}_v/\mathfrak{p})/(\mathfrak{m}_v/\mathfrak{p}) = \mathcal{O}_v/\mathfrak{m}_v = Kv$. $\square$
 
 ### The theorem
 
@@ -70,7 +74,7 @@ The domain $R/\mathfrak{q}$ is a subring of $L$, and its field of fractions is $
 $$\operatorname{rr} \Delta' + \operatorname{trdeg}(\kappa'/\kappa) \le \dim R/\mathfrak{q}.$$
 Theorem 2.1.4 for the extension $(L/\kappa(\mathfrak{q}), \bar{v})$ gives
 $$\operatorname{rr}(\Delta/\Delta') + \operatorname{trdeg}(Kv/\kappa') \le \operatorname{trdeg}(L/\kappa(\mathfrak{q})).$$
-The rational rank is additive in short exact sequences, because $- \otimes \mathbb{Q}$ is exact. So $\operatorname{rr} \Gamma_v = \operatorname{rr}(\Gamma_v/\Delta) + \operatorname{rr}(\Delta/\Delta') + \operatorname{rr} \Delta'$. The transcendence degree is additive in the tower $\kappa \subseteq \kappa' \subseteq Kv$. We add the three inequalities and get
+The rational rank is additive in short exact sequences, because $- \otimes \mathbb{Q}$ is exact: $\mathbb{Q} \otimes_\mathbb{Z} M$ is the localization of $M$ at $\mathbb{Z} \setminus \{0\}$, and localization is exact [AM69, Propositions 3.3 and 3.5]. So $\operatorname{rr} \Gamma_v = \operatorname{rr}(\Gamma_v/\Delta) + \operatorname{rr}(\Delta/\Delta') + \operatorname{rr} \Delta'$. The transcendence degree is additive in the tower $\kappa \subseteq \kappa' \subseteq Kv$. We add the three inequalities and get
 $$\operatorname{rr} \Gamma_v + \operatorname{trdeg}(Kv/\kappa) \le \operatorname{ht} \mathfrak{q} + \dim R/\mathfrak{q} \le d. \qquad \square$$
 
 In Case A with $r = 0$ or $s = 0$, the corresponding binomial coefficient is 1, and the proof works without change.
@@ -88,3 +92,62 @@ Lean: `Singularity.trdeg_sub_eq_dim_sub`, `Singularity.add_trdeg_eq_dim_iff` (wi
 *Proof.* Let $\operatorname{Spec} B$ be an affine open set that contains $x$, and let $\mathfrak{p} \subseteq B$ be the prime of $x$. Then $B$ is a domain of finite type over $k$ with field of fractions $K$, and $R = B_\mathfrak{p}$. By [Har, Chapter I, Theorem 1.8A], $\dim B = \operatorname{trdeg}(K/k)$ and $\operatorname{ht} \mathfrak{p} + \dim B/\mathfrak{p} = \dim B$. Also $\dim B/\mathfrak{p} = \operatorname{trdeg}(\kappa/k)$ by the same theorem applied to $B/\mathfrak{p}$. So $\dim R + \operatorname{trdeg}(\kappa/k) = \operatorname{trdeg}(K/k)$. Since $k \subseteq \kappa \subseteq Kv$, transcendence degrees add: $\operatorname{trdeg}(Kv/k) = \operatorname{trdeg}(Kv/\kappa) + \operatorname{trdeg}(\kappa/k)$. Subtract the two equations. $\square$
 
 By Proposition 1.4.4 each valuation of $K/k$ has a center on a projective model, so Theorem 2.3.3 implies Theorem 2.1.5 for function fields. The proof of Section 2.1 is shorter, and it needs no model.
+
+Theorem 2.3.3 is [Abh56, Theorem 1].
+
+### Worked examples
+
+The first example follows the proof of Theorem 2.3.3 for the divisorial valuation of Example 2.1.9, where all the numbers are exact. The second example computes a composite valuation with Lemma 2.3.2. The third example is in mixed characteristic, where Theorem 2.1.5 does not apply.
+
+**Example 2.3.5 (the proof of Theorem 2.3.3 for the exceptional curve).** Let $R = k[x, y]_{(x, y)}$, with $\mathfrak{m} = (x, y)$, $\kappa = k$ and $\dim R = 2$. Let $v = \operatorname{ord}_E$ be the valuation of Example 2.1.9, so $v(f)$ is the order of $f$ at the origin. It dominates $R$, since its center on $\mathbb{A}^2_k$ is the origin.
+
+*Case A.* The generators $x, y$ have value 1, so $\mu = 1$. The group $\Gamma_v = \mathbb{Z}$ is archimedean, so $\Delta = \Gamma_v$, $\mathfrak{q} = 0$, and we are in Case A. Take $r = s = 1$, $x_1 = x$ with $\gamma_1 = 1$, and $u_1 = y/x$ with $f_1 = y$, $g = x$ and $\beta = 1$. Then $k_0 = 1$.
+
+*The ideals $P_n$.* An element of $R$ has the form $f/g$ with polynomials $f, g$ and $g(0, 0) \ne 0$, and $v(f/g) = v(f)$. So $P_n = \mathfrak{m}^n$ and $P_n^+ = P_{n+1} = \mathfrak{m}^{n+1}$ for $n \ge 0$. The quotient $P_n/P_n^+ = \mathfrak{m}^n/\mathfrak{m}^{n+1}$ has the basis $x^n, x^{n-1}y, \dots, y^n$, so its dimension is $n + 1$.
+
+*Step 2.* For $D = n$ the elements of Step 2 are $h_b = y^bx^{n-b}$ for $0 \le b \le n$. Their quotients by $x^n$ are $u^b$, with residues $t^b$, where $t = \bar{u}$. These residues are linearly independent over $k$, so Lemma 2.3.1 gives $n + 1$ independent classes in $P_n/P_n^+$. In this example they form a basis.
+
+*Step 3.* The chain of Step 3 is $R \supseteq \mathfrak{m} \supseteq \mathfrak{m}^2 \supseteq \dots \supseteq \mathfrak{m}^N$, and it gives
+$$\ell(R/\mathfrak{m}^N) = \sum_{n=0}^{N-1} (n + 1) = \frac{N(N + 1)}{2}$$
+exactly. This grows like $N^2/2$, so $r + s = 2$ is the largest number the method allows, and Theorem 2.3.3 gives $1 + 1 \le 2$, an equality. Corollary 2.3.4 with $X = \mathbb{A}^2_k$ and the origin agrees: $\operatorname{trdeg}(K/k) - 1 - 1 = 0 = \dim R - 1 - 1$.
+
+**Example 2.3.6 (a composite of two valuations).** Let $K = k(x, y)$, let $w = \operatorname{ord}_E$ be the valuation of Example 2.1.9, with ring $W = k[x, u]_{(x)}$, $u = y/x$, and residue field $Kw = k(t)$, $t = \bar{u}$. Let $\nu = \operatorname{ord}_t$ be the valuation of $k(t)$ at $t = 0$, with ring $k[t]_{(t)}$ (Example 1.1.10). Put
+$$\mathcal{O} = \{h \in W : \bar{h} \in k[t]_{(t)}\},$$
+where $\bar{h}$ is the residue of $h$ in $k(t)$.
+
+*It is a valuation ring.* Let $h \in K^\times$. If $h \notin W$, then $h^{-1} \in \mathfrak{m}_W$, and $h^{-1} \in \mathcal{O}$ since its residue is 0. If $h \in \mathfrak{m}_W$, then $h \in \mathcal{O}$. If $h$ is a unit of $W$, then $\bar{h} \ne 0$, and $\bar{h}$ or $\bar{h}^{-1}$ lies in $k[t]_{(t)}$, so $h$ or $h^{-1}$ lies in $\mathcal{O}$.
+
+*The valuation.* Each $h \in K^\times$ is $x^nh_0$ with $n = w(h)$ and $h_0$ a unit of $W$. Put
+$$v(h) = (n, \nu(\bar{h}_0)) \in \mathbb{Z}^2,$$
+with the lexicographic order. The map $v$ is a homomorphism $K^\times \to \mathbb{Z}^2$, since the residue map is multiplicative on the units of $W$. We have $v(h) \ge 0$ if and only if $n > 0$, or $n = 0$ and $\nu(\bar{h}) \ge 0$, that is, if and only if $h \in \mathcal{O}$. For the inequality for sums, let $v(h) \le v(h')$. Then $h'/h \in \mathcal{O}$, so $1 + h'/h \in \mathcal{O}$, and $v(h + h') = v(h) + v(1 + h'/h) \ge v(h)$. So $v$ is a valuation of $K/k$ with ring $\mathcal{O} = \mathcal{O}_v$.
+
+*Numbers.* $v(x) = (1, 0)$, $v(u) = (0, 1)$ and $v(y) = v(xu) = (1, 1)$. For a nonzero polynomial $f$ with lowest homogeneous part $f_{d_0}$, Example 2.1.9 gives $f = x^{d_0}h_0$ with $\bar{h}_0 = f_{d_0}(1, t)$, so
+$$v(f) = (d_0, \operatorname{ord}_t f_{d_0}(1, t)).$$
+For example $v(y^2 - x^3) = (2, 2)$, $v(y - x^2) = (1, 1)$ and $v(x + y) = (1, 0)$. So $v$ separates $y$ from $x + y$, which $w$ does not: $w(y) = w(x + y) = 1$.
+
+*The invariants.* $\Gamma_v = \mathbb{Z}^2$ with the lexicographic order, so $v$ has rank 2 and rational rank 2. The residue field is the residue field of $k[t]_{(t)}$, which is $k$. So $2 + 0 = 2$, and $v$ is an Abhyankar valuation that is not divisorial. In the coordinates $x, u$ it is the valuation $v'$ of Exercise 3 of Section 1.6.
+
+*The data of Lemma 2.3.2.* The convex subgroups of $\mathbb{Z}^2$ are $0$, $\Delta = 0 \times \mathbb{Z}$ and $\mathbb{Z}^2$ (Example 1.2.7). For $\Delta$, the ring of Lemma 2.3.2 is the set of $h$ with $n \ge 0$, which is $W$. Its maximal ideal is $\mathfrak{p} = xW$, and $\Gamma_v/\Delta \cong \mathbb{Z}$ is the value group of $w$. The field $W/\mathfrak{p}$ is $k(t)$, the ring $\mathcal{O}_v/\mathfrak{p}$ is $k[t]_{(t)}$, and $\bar{v} = \nu$, with value group $\Delta \cong \mathbb{Z}$ and residue field $k = Kv$. The invariants add up:
+$$\operatorname{rr} \Gamma_v = \operatorname{rr}(\Gamma_v/\Delta) + \operatorname{rr} \Delta = 1 + 1, \qquad \operatorname{trdeg}(Kv/k) = \operatorname{trdeg}(k(t)\nu/k) = 0.$$
+The coarsening $w$ has $1 + 1 = 2$, and $\nu$ has $1 + 0 = 1$ for $k(t)/k$. The transcendental residue of $w$ became a value of $v$.
+
+*The centers.* On $\mathbb{A}^2_k$ the center of $v$ is the origin. On the chart $\operatorname{Spec} k[x, u]$ both $x$ and $u$ have positive value, so the center of $v$ is the closed point $x = u = 0$ of $E$, and the center of $w$ is the generic point of $E$. The two centers form a flag, as in Example 1.6.8.
+
+**Example 2.3.7 (a valuation in mixed characteristic).** Let $p$ be a prime, $R = \mathbb{Z}[x]_{(p, x)}$ and $K = \mathbb{Q}(x)$. The ideal $(p)$ is prime in $\mathbb{Z}[x]$, since $\mathbb{Z}[x]/(p) = \mathbb{F}_p[x]$ is a domain, and $\mathbb{Z}[x]/(p, x) = \mathbb{F}_p$. So $R$ is a local domain with residue field $\kappa = \mathbb{F}_p$, and the chain $0 \subsetneq pR \subsetneq \mathfrak{m}$ gives $\dim R \ge 2$. The maximal ideal $\mathfrak{m} = (p, x)$ has two generators, so $\dim R \le 2$ by [AM69, Theorem 11.14]. Thus $\dim R = 2$.
+
+*The valuation.* For a nonzero $f = \sum_i a_ix^i \in \mathbb{Q}[x]$ put
+$$v(f) = \min_i\big(v_p(a_i) + i\sqrt{2}\big) \in \mathbb{R},$$
+and $v(f/g) = v(f) - v(g)$. The numbers $v_p(a_i) + i\sqrt{2}$ for distinct $i$ are distinct, since $\sqrt{2}$ is irrational. So the minimum is attained at one index $i_0$, the *leading index* of $f$. Let $g = \sum_j b_jx^j$ have the leading index $j_0$. A term $a_ib_jx^{i+j}$ of $fg$ has $v_p(a_ib_j) + (i + j)\sqrt{2} \ge v(f) + v(g)$, with equality only for $(i, j) = (i_0, j_0)$. So in the coefficient of $x^{i_0 + j_0}$ in $fg$ the term $a_{i_0}b_{j_0}$ has the strictly least $p$-adic value, and $v(fg) = v(f) + v(g)$. The inequality for sums is clear for polynomials, and it follows for fractions as in Lemma 1.6.1. So $v$ is a valuation of $K$. It extends $v_p$, and it is the Gauss extension of Exercise 4 of Section 1.1 with the weight $\sqrt{2}$ given to $x$.
+
+*The invariants.* $v(p) = 1$ and $v(x) = \sqrt{2}$, so $\Gamma_v = \mathbb{Z} + \mathbb{Z}\sqrt{2}$, and $\operatorname{rr} \Gamma_v = 2$. Let $f/g$ have value 0, with leading terms $a_{i_0}x^{i_0}$ and $b_{j_0}x^{j_0}$. Then $v_p(a_{i_0}) + i_0\sqrt{2} = v_p(b_{j_0}) + j_0\sqrt{2}$, so $i_0 = j_0$ and $v_p(a_{i_0}) = v_p(b_{j_0})$. As in the residue formula of Section 1.6, the residue of $f/g$ is the residue of $a_{i_0}/b_{j_0}$, which is in $\mathbb{F}_p$. So $Kv = \mathbb{F}_p$.
+
+*The local inequality.* The elements of $\mathbb{Z}[x]$ have value $\ge 0$. A polynomial $f \in \mathbb{Z}[x] \setminus (p, x)$ has a constant term prime to $p$, so $v(f) = 0$. Thus $R \subseteq \mathcal{O}_v$, and since $v(p), v(x) > 0$, we get $\mathfrak{m}_v \cap R = \mathfrak{m}$. So $v$ dominates $R$, and Theorem 2.3.3 gives
+$$\operatorname{rr} \Gamma_v + \operatorname{trdeg}(Kv/\kappa) = 2 + 0 \le 2 = \dim R,$$
+an equality. Theorem 2.1.5 does not apply to $v$, because $v$ is not trivial on $\mathbb{Q}$, the prime field of $K$. The relative form for $(\mathbb{Q}(x)/\mathbb{Q}, v)$ gives $1 + 0 \le 1$, also an equality.
+
+### Exercises
+
+1. Let $v$ be a valuation of a function field $K/k$, let $\Delta$ be a convex subgroup of $\Gamma_v$, and let $W$, $\mathfrak{p}$ and $\bar{v}$ be as in Lemma 2.3.2, with $w = v_W$. Show that $v$ is an Abhyankar valuation of $K/k$ if and only if $w$ is an Abhyankar valuation of $K/k$ and $\bar{v}$ is an Abhyankar valuation of $(W/\mathfrak{p})/k$. Hint: $\operatorname{rr} \Gamma_v = \operatorname{rr}(\Gamma_v/\Delta) + \operatorname{rr} \Delta$ and $Kv$ is the residue field of $\bar{v}$. Apply Theorem 2.1.5 to $w$ and to $\bar{v}$, and add. If $v$ is an Abhyankar valuation, both inequalities are equalities. Corollary 2.2.4 for $w$ shows that $W/\mathfrak{p}$ is a function field over $k$.
+2. In Example 2.3.6, replace $\nu$ by the valuation $\nu_\infty(g) = -\deg g$ of $k(t)$ at infinity. Show that the composite $v$ has $v(x) = (1, 0)$, $v(u) = (0, -1)$, $v(y) = (1, -1)$ and $v(s) = (0, 1)$ for $s = x/y$. Show that its center on $\mathbb{A}^2_k$ is the origin, that it has no center on the chart $\operatorname{Spec} k[x, u]$, and that its center on the other chart $\operatorname{Spec} k[s, y]$ of the blowup is the point $s = y = 0$. Hint: $v(f) = (d_0, -\deg f_{d_0}(1, t))$ for a polynomial $f$. Lemma 1.4.2 gives the criterion for a center on a chart.
+3. Let $v = v_\varphi$ be the valuation of Example 2.1.10, and let $R = k[x, y]_{(x, y)}$. Show that $\dim_k P_n/P_n^+ = 1$ for each $n \ge 0$, so the chain of Step 3 gives only $\ell(R/\mathfrak{m}^N) \ge N$, while $\ell(R/\mathfrak{m}^N) = N(N + 1)/2$. Explain how this matches the strict inequality $1 + 0 < 2$. Hint: map $h \in P_n$ to the coefficient of $t^n$ in $h(t, \varphi(t))$. This is a $k$-linear map $P_n \to k$ with kernel $P_n^+$, and $x^n$ maps to 1.
+4. Let $0 \to \Delta \to \Gamma \to \Gamma/\Delta \to 0$ be an exact sequence of abelian groups. Show that $\operatorname{rr} \Gamma = \operatorname{rr} \Delta + \operatorname{rr}(\Gamma/\Delta)$. Check the formula in Example 2.3.6 and in the second part of Example 2.4.5. Hint: $\mathbb{Q} \otimes_\mathbb{Z} -$ is the localization at $\mathbb{Z} \setminus \{0\}$, so it is exact [AM69, Propositions 3.3 and 3.5], and the dimension of $\mathbb{Q}$-vector spaces is additive in exact sequences.
