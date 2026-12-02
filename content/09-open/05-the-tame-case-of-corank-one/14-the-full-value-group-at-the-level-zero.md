@@ -69,7 +69,7 @@ Lean: not in Lean (tamnd/singularity-lean#580)
 
 Status: a result of this project, from the research notes. Its inputs are Lemmas 5.14.1 and 5.14.2 and the lattice lemma, Lemma 3.48.5, which is Volume 5, Lemma 2.1.4. The second proof of that lemma in Volume 5 is elementary, and it is in Lean as `Singularity.latticeLemma`. The theorem does not use Section 3.47, Section 3.46 beyond Definition 3.46.1, [Nar21], [NN], [Ful93], [Har], [Kuh10] or [Kap42]. We do not claim that the statement is new. The proof is new, and it is not yet in a journal. No outside expert has read it.
 
-Lean: not in Lean (tamnd/singularity-lean#580)
+Lean: `Singularity.T2FiniteChainM.exists_monomialForm` (the main step, the monomial form of $P(y)$ in Step 4) and `Singularity.T2FiniteChainM.exists_isState_of_injective` (the ring of Step 3), in tamnd/singularity-lean#610, merged, on `main`. The Lean form is for $y$ with a support, as in Proposition 5.9.2. It takes as a hypothesis that the roots of each nonzero polynomial over $k[x]$ are far from $y$, and fact (M1) of Section 3.55 gives this hypothesis (`Singularity.T2FiniteChainM.exists_lt_of_mem_roots`) in place of Lemma 5.14.2 and Lemma 5.11.1. The theorem for each field in Setting RF is not in Lean (tamnd/singularity-lean#580).
 
 *Proof.* The proof follows Steps 3 to 5 of the proof of Proposition 5.9.2. There the sequence comes from the support of a coordinate. Here it comes from Lemma 5.14.1.
 
@@ -187,7 +187,7 @@ With Lemma 5.14.1, part 2, a field in Setting RF is in case (b) at the level $0$
 - Their inputs are Lemma 5.11.1, part 2 (so Volume 5, Theorem 4.5.24, and Lemma 6.23.3), Lemma 4.2.22, Lemma 3.48.5 (known, Volume 5, Lemma 2.1.4), Lemma 5.9.3, Lemma 3.45.6, Corollary 5.10.4, and facts (a) and (b) of Section 3.45. Corollary 5.14.6 also uses steps (i) to (v) of the proof of Theorem 5.1.1 up to HR($F$).
 - Remarks 5.14.7 and 5.14.8 are readings inside the project with no second reader.
 - With this section the proof of Theorem 5.1.1 no longer uses Theorem 3.47.2, Proposition 3.50.7, [Nar21], [NN, Section 7], [Ful93, Section 2.6] or [Har, Chapter I, Theorem 1.8A]. Section 5.5 now cites Corollary 5.14.6 in step (vi) of the proof.
-- Nothing in this section is in Lean. The map has no nodes for these statements yet.
+- Parts of Theorem 5.14.3 are in Lean, for $y$ with a support as in Proposition 5.9.2: the monomial form (`Singularity.T2FiniteChainM.exists_monomialForm`) and the ring of the chart (`Singularity.T2FiniteChainM.exists_isState_of_injective`), from tamnd/singularity-lean#610, merged. The Lean proof uses fact (M1) of Section 3.55 in place of Lemma 5.14.2. The other statements of this section are not in Lean. The map has no nodes for these statements yet.
 
 ### Notes and references
 

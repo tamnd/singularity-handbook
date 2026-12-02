@@ -145,7 +145,7 @@ The last sentence. Let $c \in N$ with $g - \wp(c) = f_1(t)$. Lemma 4.2.32 with $
 
 Status: a result of this project, with cited input [Kap42, Theorem 3], [Kuh10, Theorem 1.1], Krasner's lemma and the other quoted results of Section 4.2. The proof is new, and it is not yet in a journal. Corollary 3.54.17 (1) gives the conclusion for representatives of the form $A + CT + BT^p$.
 
-This statement is not in Lean.
+Lean: parts of the proof, in the form of Section 4.8 over a henselian monomial base $B$ (Definition 4.8.15). For a distance that is the value of no element of $B$, Case 2 with the induction of Sub-case 2a is `Singularity.T1DominanceOffCases.caseTwoOffValue_of_subCaseTwoB` (tamnd/singularity-lean#613, merged, on `main`), from the named hypothesis `Singularity.T1DominanceOffCases.SubCaseTwoB`, which is Sub-case 2b. Sub-case 2b, and the reduction with Case 1 (`Singularity.T1DominanceOffValue.CaseOneDichotomy`), are open in Lean. Section 4.8 (Propositions 4.8.17 and 4.8.18, Definition 4.8.20) gives the full status.
 
 ### Worked examples
 
@@ -263,7 +263,7 @@ This statement is not in Lean.
 - The main ends of Steps 3 and 4 of Theorem 4.4.2 and of Sub-case 2b of Theorem 4.4.4, with Corollary 4.2.37, were added after the two line by line checks of the chapter. So were the use of Corollary 4.3.12 and the reference to Lemma 4.2.39 in Lemma 4.4.1, and the new form of Remark 4.4.13. Their author checked them line by line. Then the full reading of Part 4 (research notes, full-reading-1), a second reader of the project who did not write them, checked them line by line. The reader found no false step. The alternative ends with the map $R$ and Lemma 4.2.31 are the ends that the two earlier checks read, and the full reading of Part 4 read both ends.
 - The numbers of Examples 4.4.6 to 4.4.10 were computed by hand and checked again with exact arithmetic: the exponents of $s$ in $\mathbb{Q} + \mathbb{Q}\sqrt2$, the Hasse derivatives, the data of the Frobenius reduction, and the additive polynomials over $\mathbb{F}_4$, $\mathbb{F}_8$ and $\mathbb{F}_9$.
 - Example 4.4.14 was added after the checks above. Its author computed its numbers by hand and checked them line by line. No second reader of the project has checked it yet.
-- No statement of this section is in Lean. The map has no nodes for the statements of this section yet.
+- Parts of the proof of Theorem 4.4.4 are in Lean, in the form of Section 4.8 over a henselian monomial base. Case 2 with Sub-case 2a, for a distance that is the value of no element of the base, is `Singularity.T1DominanceOffCases.caseTwoOffValue_of_subCaseTwoB` (tamnd/singularity-lean#613, merged), from the named hypothesis `Singularity.T1DominanceOffCases.SubCaseTwoB` (Sub-case 2b). Sub-case 2b and Case 1 (`Singularity.T1DominanceOffValue.CaseOneDichotomy`) are open in Lean. Lemma 4.4.1 is `Singularity.tie_value_mem_pGroup` (tamnd/singularity-lean#595, merged). Section 4.8 gives the full status. The map has no nodes for the statements of this section yet.
 
 ### Notes and references
 
