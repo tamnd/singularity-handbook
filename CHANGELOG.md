@@ -15,6 +15,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 ### Changed
 
 - Volume 9, Sections 3.55, 4.4, 4.5 and 4.8: the Lean status lines now say that tamnd/singularity-lean#569 to #579 are merged and that their statements are on `main`, from named hypotheses where the Lean result has them. Step 3 of the Lean proof of (M1) in Section 3.55 now cites [Kuh-book] for the conjugacy of the extensions of a valuation, in place of Volume 5, Theorem 4.5.24, which is a second proof of algebraic maximality. Refers to #609.
+- Volume 9, Sections 5.11 and 5.13, after a referee reading inside the project: Lemma 5.11.2, part 3, now proves that $B_A$ has the value group $A$ and the residue field $k$, from Lemma 5.11.1, part 1, and fact (a) of Section 3.45. Lemma 5.11.7, part 2, now covers each finite extension of $N$ through an embedding in $\bar N$. The references of Section 5.13 cite [Mat, Theorem 17.8] in place of Section 17, and the Matsumura numbers are confirmed. Refers to #645.
 
 ## [0.8.23] - 2026-12-02
 
