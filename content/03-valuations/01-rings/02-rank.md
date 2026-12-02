@@ -1,7 +1,7 @@
 ---
 title: Rank and rational rank
 nodes: []
-sources: [ZS2]
+sources: [ZS2, AM69]
 status: drafted
 drafted_by: writer
 reviewed_by: []
@@ -67,3 +67,12 @@ The argument for subgroups of $\mathbb{R}$ above is the case of this lemma for a
 **Example 1.2.7 (the lexicographic group $\mathbb{Z}^n$).** Order $\mathbb{Z}^n$ lexicographically: $(a_1, \dots, a_n) > 0$ if the first nonzero entry is positive. For $0 \le j \le n$ let $\Delta_j = 0^{n-j} \times \mathbb{Z}^j$, the set of vectors whose first $n - j$ entries are 0. Each $\Delta_j$ is convex. Indeed, let $0 \le \gamma \le \delta$ with $\delta \in \Delta_j$, and let $a_i$ be the first nonzero entry of $\gamma$. If $i \le n - j$, then $a_i > 0$ and $\delta - \gamma$ has first nonzero entry $-a_i < 0$ at place $i$, so $\delta < \gamma$, which is false. We show that these are all the convex subgroups. Let $\Delta \ne 0$ be convex, and let $j$ be the largest index such that $\Delta$ contains a vector $\delta > 0$ whose first nonzero entry is at place $n - j + 1$. Then $\Delta \subseteq \Delta_j$, because a vector of $\Delta$ with an earlier nonzero entry would give a larger $j$. Each $\gamma \in \Delta_j$ with $\gamma \ge 0$ satisfies $0 \le \gamma \le N\delta$ for a large integer $N$, since the first entry of $\delta$ in the block $\Delta_j$ is positive. So $\Delta = \Delta_j$. The case $\Delta = 0$ is $\Delta_0$. Thus $\mathbb{Z}^n$ with the lexicographic order has the $n + 1$ convex subgroups $\Delta_0 \subsetneq \dots \subsetneq \Delta_n$. Its rank is $n$, and its rational rank is $n$. This is the case of equality in Proposition 1.2.5.
 
 Lean: `Singularity.LexZn.isConvexSubgroup_iff`, `Singularity.LexZn.natCard_convexSubgroup` (the convex subgroups, not the rational rank)
+
+For the classical results of this section, Proposition 1.2.3 is [AM69, Chapter 5, Exercise 32], and the convex subgroups appear there as isolated subgroups. Dependent valuations and convex subgroups are the subject of Engler and Prestel, Valued Fields, Section 2.3. The rank and the rational rank are in [ZS2, Chapter VI].
+
+### Exercises
+
+1. Let $\Gamma_1$ and $\Gamma_2$ be ordered groups of rank 1, and order $\Gamma_1 \times \Gamma_2$ lexicographically. Show that its convex subgroups are $0$, $0 \times \Gamma_2$ and $\Gamma_1 \times \Gamma_2$, so it has rank 2. Use this to find the rank and the rational rank of $(\mathbb{Z} + \mathbb{Z}\sqrt{2}) \times \mathbb{Z}$. Hint: follow Example 1.2.7. A convex subgroup that contains an element $(a, b)$ with $a > 0$ contains each $(c, d)$ with $|c| < na$ for some $n$, by Lemma 1.2.6 applied to $\Gamma_1$.
+2. Let $V$ be a valuation ring of $K$ with valuation $v$ and value group $\Gamma$, let $\mathfrak{p}$ be a prime of $V$, and let $\Delta = \Delta_\mathfrak{p}$ be its convex subgroup. Show that $V_\mathfrak{p}$ is a valuation ring of $K$ with value group $\Gamma/\Delta$, and that $V/\mathfrak{p}$ is a valuation ring of the residue field of $V_\mathfrak{p}$ with value group $\Delta$. Hint: the units of $V_\mathfrak{p}$ are the $x$ with $v(x) \in \Delta$. For the second claim, the residue field of $V_\mathfrak{p}$ is $V_\mathfrak{p}/\mathfrak{p}V_\mathfrak{p}$, and $\mathfrak{p}V_\mathfrak{p} = \mathfrak{p}$. Compare with the coarsening in Example 1.1.11, where $\Delta = 0 \times \mathbb{Z}$.
+3. In Example 1.1.11, compute $\Delta_\mathfrak{p}$ of Proposition 1.2.3 for the three primes $0$, $yW$ and $\mathfrak{m}_v$, and check that $\mathfrak{p}_\Delta$ gives the primes back. Hint: the elements of $\mathcal{O}_v \setminus yW$ have values $(0, b)$ with $b \ge 0$.
+4. Show that a valuation ring $V \ne K$ of $K$ has rank 1 if and only if there is no ring strictly between $V$ and $K$. Hint: by [AM69, Chapter 5, Exercise 29] the rings between $V$ and $K$ are the localizations $V_\mathfrak{p}$ at the primes of $V$. Then use Corollary 1.2.4, or Proposition 1.2.3 for a rank that is not finite.
