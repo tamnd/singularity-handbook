@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.8.23] - 2026-12-02
+
 ### Added
 
 - Volume 9, Section 5.7 (The exact distance of an Artin-Schreier generator): Remark 5.7.1 (Theorem 5.2.6, part 1, inside an algebraically closed field), Propositions 5.7.2 to 5.7.4 (Lemmas 4.2.33 to 4.2.41, the route of Remark 4.2.42 and the embedding of Lemma 5.4.2 over a union base, without [Kap42]), Theorem 5.7.5 (the exact distance $\operatorname{dist}(\theta, K_{G_0}) = \frac1p\operatorname{dist}(\wp(\theta), K_{G_0}) \le 0$ for a defect step), Example 5.7.6 (the formula fails without algebraic maximality), Corollary 5.7.8 (the exact distance of $T$) and Theorem 5.7.9 (a second proof of the conclusion of Theorem 5.3.7 that does not extend the embedding to the auxiliary root), with Remarks 5.7.7, 5.7.10 and 5.7.11. The Lean lines of Proposition 5.7.2 and Theorem 5.7.5 name `Singularity/Valuation/T2DistanceKernel.lean` of the open Lean PR tamnd/singularity-lean#588, which assumes best approximation over the base. From the research notes, with the corrections listed in the section (tamnd/singularity-handbook#645).
@@ -13,6 +15,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ### Changed
 
+- Volume 9, Section 3.43: two remarks after Corollary 3.43.10 on the Lean main reduction. The first says that a valuation of the outside hypothesis `hout` (tamnd/singularity-lean#554) does not have rank one, so Proposition 3.43.8 and Corollary 3.43.10 cover it at the level of local uniformization. The second says that tamnd/singularity-lean#583 replaces `hout` with the named hypothesis `RankOneReductionOverField`, which is [NS14, Theorem 1.1]. The line of [NS14] names the remark (#651).
 - Volume 9, Chapter 5 (referee audit, tamnd/singularity-handbook#645): Section 5.5 gets Lemma 5.5.6, Lemma 5.5.7 and Proposition 5.5.8. They build the infinite chain of case (a) from the support of $t'$ or $V''$ and give the field $M$ from it, so the case $\lambda = \infty$ of Theorem 5.5.3 no longer cites [Kuh10], [Nar21], [NN] or Theorem 3.46.15, and [Ful93] only enters in case (b) when $G$ is finitely generated. The property $\mathrm{HR}(F)$ for $\lambda = \infty$ does not use Theorem 3.47.2; only $M(F)$ does, and the toric chart of Propositions 3.47.5 and 3.47.7 still has no literature support. Lemma 5.4.3 now ports Lemma 4.5.18 in place of [KV], and [KV] is gone from Chapter 5. Theorem 5.2.6 now says that a union base is defectless, keeps algebraic maximality as part 2 and adds $L' \cap B = B_i(x^A)$ as part 3. The converse in Lemma 5.1.2 has a Bezout proof. The status lines of Theorem 5.1.1, Section 5.5 and the chapter introduction follow. The new texts had no check by a reader who did not write them.
 
 ## [0.8.22] - 2026-12-02
