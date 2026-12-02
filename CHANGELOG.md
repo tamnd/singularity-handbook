@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Section 5.15: the formal proof and its shorter routes, after tamnd/singularity-lean#580. Remark 5.15.1 maps B0 to B14 of the Lean proof to the handbook and gives the state of each in main. New full proofs of four shorter routes: Lemma 5.5.2, part 3, for $p$ prime from best approximations over $B$ (Lemmas 5.15.2 and 5.15.3, Theorem 5.15.4, #631); Lemma 3.55.18 for $p$ prime by strong induction on the index, with no Hahn field and no count of subgroups (Lemmas 5.15.5 to 5.15.7, Theorem 5.15.8, #642); the dominance at a value and Case 2 off the values over the union base of $G'$ (Proposition 5.15.9, Lemmas 5.15.10, 5.15.11, 5.15.13 and 5.15.14, Theorems 5.15.12 and 5.15.15, #641 and #635); and the tame descent with coset representatives from two named open statements (Lemmas 5.15.17 and 5.15.18, Proposition 5.15.19, #632). The section says that Theorem 5.1.1 has no complete formal proof and lists what is open. The Lean line of Lemma 5.5.2 now cites the Lean proof of part 3. Section 5.15 is added to the chapter introduction.
+
 ### Changed
 
 - Volume 8, Chapter 1: each section and subsection opens with a motivation, and the chapter introduction names the prerequisites from [AM69] and [Har]. New worked examples with full computations: Examples 1.2.6 to 1.2.9 (the cone with a regular projective compactification, two crossing lines, the cusp and the node, a ramified base for Theorem 1.2.5) and Examples 1.3.10 to 1.3.13 (the trace for the cone, Proposition 1.3.4 on the cone and the plane, the squaring map of $\mathbb{P}^1$ on $H^1$, the Kummer covers of $\mathbb{G}_m$). Sections 1.2 and 1.3 end with four exercises with hints each. The proofs of Lemma 1.1.11, Corollary 1.2.2, Proposition 1.2.3 (with Chow's lemma), Lemma 1.3.1, Proposition 1.3.2 and Example 1.3.5 now fill their gaps. The citations now give Stacks tags, theorem numbers in [AM69] and [Har], and chapters of [Liu]. No item is renumbered and no Lean line is changed. Step A2 of tamnd/singularity#9.
