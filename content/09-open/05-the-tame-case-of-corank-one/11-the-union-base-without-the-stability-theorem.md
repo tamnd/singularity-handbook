@@ -194,15 +194,15 @@ Status: a reading of Chapter 5 inside the project. The list in item 1 may miss a
 
 Lean: not in Lean (tamnd/singularity-lean#580, K1)
 
-[Kuh10, Theorem 1.1] still enters Chapter 5 in other places. Lemma 3.46.6, part 1, cites it through Theorem 3.46.3, for the field $K_0 = k(u_1, \dots, u_m)$ of Setting RF, and Section 3.47 uses Section 3.46. The proof of Theorem 5.1.1 in Section 5.5 uses Theorem 3.47.2 when $G$ is finitely generated (Section 5.1, the quoted input, item 7). Theorem 5.11.8, part 1, gives that $K_0^h$ is defectless. Lemma 3.46.6, part 1, asks that $K_0$ itself is defectless, and the step from $K_0^h$ to $K_0$ needs Theorem 2.3 of Kuhlmann, The defect, or a proof of it. Chapter 4 also cites Theorem 4.2.5 and Lemma 4.2.40 with the proof through [Kuh10]. Lemma 5.11.1, part 3, and Theorem 5.11.8, part 1, give these two results without [Kuh10]. We do not edit Sections 3.46, 4.2 and 5.2 to 5.10 here, and we did not trace each use of [Kuh10] in the proof of Theorem 5.1.1.
+Before Section 5.12, [Kuh10, Theorem 1.1] also entered Chapter 5 in other places. Lemma 3.46.6, part 1, cites it through Theorem 3.46.3, for the field $K_0 = k(u_1, \dots, u_m)$ of Setting RF, and Section 3.47 uses Section 3.46. The proof of Theorem 5.1.1 in Section 5.5 uses Theorem 3.47.2 when $G$ is finitely generated (Section 5.1, the quoted input, item 7). Theorem 5.11.8, part 1, gives that $K_0^h$ is defectless. Lemma 3.46.6, part 1, asks that $K_0$ itself is defectless. Theorem 5.12.3 proves the step from $K_0^h$ to $K_0$, and Corollary 5.12.4 gives Lemma 3.46.6, part 1, without [Kuh10]. Chapter 4 also cites Theorem 4.2.5 and Lemma 4.2.40 with the proof through [Kuh10]. Lemma 5.11.1, part 3, and Theorem 5.11.8, part 1, give these two results without [Kuh10]. We do not edit Sections 3.46 and 4.2. Section 5.12 traces each use of [Kuh10] in the proof of Theorem 5.1.1 (Remark 5.12.6), and Sections 5.2 to 5.10 now cite Theorems 5.11.3 and 5.11.8.
 
 ### What this section does not prove
 
 - It does not give a proof that an outside expert has read. The proofs rest on Volume 5, Theorem 4.5.24, which is a second proof written in this project, and on Lemma 6.23.3, which had one check inside the project. No reader other than the writer has checked the text of this section.
-- It does not remove [Kuh10, Theorem 1.1] from Section 3.46 or from Theorem 3.47.2, and it does not show that the proof of Theorem 5.1.1 is free of [Kuh10]. It does not prove that $K_0$ is defectless in Lemma 3.46.6, part 1; it proves this for $K_0^h$.
-- It does not edit Sections 5.2 to 5.10. The texts of Lemma 5.2.5, Theorem 5.2.6 and Remark 5.7.1 still cite [Kuh10, Theorem 1.1].
+- By itself it does not remove [Kuh10, Theorem 1.1] from Section 3.46 or from Theorem 3.47.2, and it does not show that the proof of Theorem 5.1.1 is free of [Kuh10]. It proves that $K_0^h$ is defectless in Setting RF. The step to $K_0$ and the trace are in Section 5.12 (Theorem 5.12.3, Corollary 5.12.4 and Remark 5.12.6).
+- It does not edit Sections 5.2 to 5.10. That edit came with Section 5.12: Lemma 5.2.5, Theorem 5.2.6 and Remark 5.7.1 now cite Theorem 5.11.8, and name [Kuh10, Theorem 1.1] only as the first proof.
 - It covers no pair without the hypothesis on the orders in $G_0/\Gamma_0$. Example 5.2.7 and the paragraph after Lemma 5.11.2 show that the conclusions and the proof fail there.
-- It does not remove [Kuh10b, Proposition 2.8] or the toric chart of Propositions 3.47.5 and 3.47.7 from the proof of Theorem 5.1.1.
+- It does not remove the toric chart of Propositions 3.47.5 and 3.47.7 from the proof of Theorem 5.1.1. By itself it does not remove [Kuh10b, Proposition 2.8]; Proposition 5.12.5 does this with Theorem 5.11.3.
 - It does not solve the problem of local uniformization in positive characteristic, and it says nothing on the wild case.
 
 ### Status

@@ -77,6 +77,8 @@ The lemma of [NN] states more: "If $\mathrm{KP}(\mu) \ne \emptyset$, then $\math
 
 Status: a result of this project, with cited input ([Kuh10, Theorem 1.1]). The proof is new, and it is not yet in a journal.
 
+Pointer: Corollary 5.12.4, part 1, gives part 1 without [Kuh10, Theorem 1.1].
+
 This statement is not in Lean.
 
 *Proof.* (1) The field $K_0$ is a function field over $k$ of transcendence degree $m$. Its value group $\Gamma_0$ has rational rank $m$ (Lemma 3.46.2), and its residue field is $k$. So $m = \operatorname{rr}(\Gamma_0/0) + \operatorname{trdeg}(k/k)$, and $(K_0/k, v)$ is without transcendence defect. The field $k$ with the trivial valuation is defectless: $k$ is algebraically closed, so it has no finite extension except $k$. Theorem 3.46.3 gives (1).

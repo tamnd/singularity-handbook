@@ -1,7 +1,7 @@
 ---
 title: The chain and the tame descent
 nodes: []
-sources: [Kuh10, Kap42, Kuh-book]
+sources: [Kap42, Kuh-book, Kuh10]
 status: drafted
 drafted_by: writer
 reviewed_by: []
@@ -22,10 +22,10 @@ In this section and in Section 5.5, the Hahn field of a group $G_0 \subseteq \ma
 
 1. There is a homomorphism $\varphi' \colon G' \to \Omega^\times$ that extends $\varphi$, and each such $\varphi'$ has $\nu(\varphi'(g')) = g'$ for each $g' \in G'$.
 2. Let $(G_0, \Gamma_0)$ be a union base pair with $G_0 \subseteq G'$. Then $\nu(\sum_gc_gx^g) = \min\{g : c_g \ne 0\}$ for each finite sum with $c_g \in k$, $K_{G_0}$ has the value group $G_0$ and the residue field $k$, and the map $x^g \mapsto X^g$ extends to a valued isomorphism $K_{G_0} \to k(X^{G_0})$. This map extends in exactly one way to a valued isomorphism $\iota_0 \colon K_{G_0}^h = h_\Omega(K_{G_0}) \to h_{H_{G_0}}(k(X^{G_0}))$.
-3. Lemma 5.2.4, parts 1 and 3, and Theorem 5.2.6 hold for $K_{G_0} \subseteq \Omega$. In particular $K_{G_0}^h$ is defectless and algebraically maximal, and $K_{G_0}^h = \bigcup_iK_{G_i}^h$ for a chain of levels $(G_i)$ of the pair. For $G_0 = G$ we get $B = K_\infty$, the field of Section 3.55.
+3. Lemma 5.2.4, parts 1 and 3, and Theorems 5.2.6, 5.11.3 and 5.11.8 hold for $K_{G_0} \subseteq \Omega$. In particular $K_{G_0}^h$ is defectless and algebraically maximal, and $K_{G_0}^h = \bigcup_iK_{G_i}^h$ for a chain of levels $(G_i)$ of the pair. For $G_0 = G$ we get $B = K_\infty$, the field of Section 3.55.
 4. Lemmas 4.5.1 and 4.5.2 hold with the base $B$ of Section 4.5 replaced by $B_0 = K_{G_0}^h$.
 
-Status: elementary, with cited input Theorem 5.2.6. We give the proof, and we do not claim that it is new. This statement had no check by a reader of the project who did not write it.
+Status: elementary, with cited input Theorems 5.11.3 and 5.11.8, which give Theorem 5.2.6 without [Kuh10, Theorem 1.1]. We give the proof, and we do not claim that it is new. This statement had no check by a reader of the project who did not write it.
 
 This statement is not in Lean.
 
@@ -33,7 +33,7 @@ This statement is not in Lean.
 
 (2) The map $\varphi'$ is a homomorphism, so the $k$-span $R$ of the elements $x^g$ with $g \in G_0$ is a ring, and $K_{G_0}$ is its field of fractions. In a finite sum $\sum_gc_gx^g$ the nonzero terms have the pairwise distinct values $g$, by part 1. So the value of the sum is the least of them, and the elements $x^g$ are linearly independent over $k$. The same holds for the monomials $X^g$ in $H_{G_0}$. So $\sum_gc_gx^g \mapsto \sum_gc_gX^g$ is a ring isomorphism $R \to k[X^{G_0}]$ that keeps $\nu$. It extends to the fields of fractions, and it keeps $\nu$ there. The formula for $\nu$ gives the value group $G_0$ and the residue field $k$: an element of value $0$ is a quotient of two sums with the same least exponent, and its residue is the quotient of the two coefficients there. By Theorem 4.2.11, part 1, the valued isomorphism extends in exactly one way to the henselizations. The henselization of $k(X^{G_0})$ is taken in the henselian field $H_{G_0}$ (Lemma 5.2.4, part 3).
 
-(3) Let $(G_i)$ be a chain of levels as in Lemma 5.2.2, part 6. The map $\iota_0$ sends $K_{G_i}$ onto $k(X^{G_i})$, and its restriction to $h_\Omega(K_{G_i})$ is the unique valued extension of this map (Theorem 4.2.11, part 1). So $\iota_0(h_\Omega(K_{G_i})) = h_{H_{G_0}}(k(X^{G_i}))$. Lemma 5.2.4, parts 1 and 3, for $k(X^{G_0})$ and $L = H_{G_0}$, and the map $\iota_0^{-1}$, give $K_{G_0} = \bigcup_iK_{G_i}$, $K_{G_0}^h = \bigcup_iK_{G_i}^h$, and the bases of the levels. Theorem 5.2.6, parts 1 and 2, for $k(X^{G_0})$ and $L = H_{G_0}$ says that $h_{H_{G_0}}(k(X^{G_0}))$ is defectless and algebraically maximal. A valued isomorphism extends to the algebraic closures, and the extended map keeps the valuation, because the extension of the valuation is unique (Theorem 4.2.11, part 4). So it keeps these two properties, and $K_{G_0}^h$ is defectless and algebraically maximal. For $G_0 = G$: each field $L_i = h(k(x^{\Gamma_i}))$ of Section 3.55 lies in $B$, because $k(x^{\Gamma_i}) \subseteq K_G$. Conversely each level $G_j$ is finitely generated, so it lies in some $\Gamma_i$, and $K_{G_j}^h \subseteq L_i$. So $B = \bigcup_jK_{G_j}^h = \bigcup_iL_i = K_\infty$.
+(3) Let $(G_i)$ be a chain of levels as in Lemma 5.2.2, part 6. The map $\iota_0$ sends $K_{G_i}$ onto $k(X^{G_i})$, and its restriction to $h_\Omega(K_{G_i})$ is the unique valued extension of this map (Theorem 4.2.11, part 1). So $\iota_0(h_\Omega(K_{G_i})) = h_{H_{G_0}}(k(X^{G_i}))$. Lemma 5.2.4, parts 1 and 3, for $k(X^{G_0})$ and $L = H_{G_0}$, and the map $\iota_0^{-1}$, give $K_{G_0} = \bigcup_iK_{G_i}$, $K_{G_0}^h = \bigcup_iK_{G_i}^h$, and the bases of the levels. Theorem 5.2.6, parts 1 and 2, for $k(X^{G_0})$ and $L = H_{G_0}$ says that $h_{H_{G_0}}(k(X^{G_0}))$ is defectless and algebraically maximal. Theorem 5.11.3, part 1, and Theorem 5.11.8, part 2, for $k(X^{G_0})$ and $L = H_{G_0}$ give these two properties without [Kuh10, Theorem 1.1], and they also apply directly with $L = \Omega$, by part 1. A valued isomorphism extends to the algebraic closures, and the extended map keeps the valuation, because the extension of the valuation is unique (Theorem 4.2.11, part 4). So it keeps these two properties, and $K_{G_0}^h$ is defectless and algebraically maximal. For $G_0 = G$: each field $L_i = h(k(x^{\Gamma_i}))$ of Section 3.55 lies in $B$, because $k(x^{\Gamma_i}) \subseteq K_G$. Conversely each level $G_j$ is finitely generated, so it lies in some $\Gamma_i$, and $K_{G_j}^h \subseteq L_i$. So $B = \bigcup_jK_{G_j}^h = \bigcup_iL_i = K_\infty$.
 
 (4) The proof of Lemma 4.5.1 does not use the base. The proof of Lemma 4.5.2 uses only that $L' | B$ is immediate. $\square$
 
@@ -47,7 +47,7 @@ In the next three statements $(G_0, \Gamma_0)$ is a union base pair with $G_0 \s
 2. There are $y \in H_{G_0}$ and a valued isomorphism $\iota \colon L \to h_{H_{G_0}}(k(X^{G_0})(y))$ that extends $\iota_0$ and has $\iota(W) = y$. Also $\operatorname{dist}(\iota(u), k(X^{G_0})) = \operatorname{dist}(u, K_{G_0})$ for each $u \in L$, and $\operatorname{dist}(y, k(X^{G_0})) = \delta = \operatorname{acc}(y)$.
 3. Let $c < \delta$. Then $y_{<c} = \iota_0(e_c)$ for an element $e_c \in K_{G_0}$, and $\nu(W - e_c) \ge c$. Let $\iota' \colon K_{G_0}(W) \to H_{G_0}$ be a valued embedding with $\iota'(x^g) = X^g$ for each $g \in G_0$. Then $\iota'(W)$ and $y$ have the same coefficient at each exponent $g < \delta$.
 
-Status: a result of this project, with cited input [Kap42, Theorem 3] (Theorem 4.2.6) and [Kuh10, Theorem 1.1] (through Theorem 5.2.6). Part 1 is the proof of Lemmas 4.5.3 and 4.2.23, and part 2 is the proof of Lemma 4.2.28, with the changed lines named below. We do not claim that the statement is new. The proof is new, and it is not yet in a journal. Parts 2 and 3 had no check by a reader of the project who did not write them.
+Status: a result of this project, with cited input [Kap42, Theorem 3] (Theorem 4.2.6). It uses the algebraic maximality of the union base from Lemma 5.4.1, part 3, and so from Theorem 5.11.3, without [Kuh10, Theorem 1.1]. Part 1 is the proof of Lemmas 4.5.3 and 4.2.23, and part 2 is the proof of Lemma 4.2.28, with the changed lines named below. We do not claim that the statement is new. The proof is new, and it is not yet in a journal. Parts 2 and 3 had no check by a reader of the project who did not write them.
 
 This statement is not in Lean.
 
@@ -61,7 +61,7 @@ So the coefficients of $\iota(W)$ below $\delta$ do not depend on the embedding:
 
 **Lemma 5.4.3 (perturbation over a union base).** Let $W' \in L$ with $\nu(W' - W) > \delta$. Then $W'$ is a coordinate of $L$ over $B_0$, and $\operatorname{dist}(W', B_0) = \delta$.
 
-Status: a result of this project, with cited input Theorem 5.2.6 and, through Proposition 5.4.8 and Lemma 4.5.18, [Kap42, Theorem 3] (Theorem 4.2.6), Lemma 3.52.1 and facts (a), (b) and (c) of Section 3.45 (fact (c) is Krasner's lemma). We do not claim that it is new. The proof is new, and it is not yet in a journal. Parts (i) and (ii) had one line by line check by a reader of the project who did not write them, and no false step was found. Part (iii) is the port of Lemma 4.5.18 that a referee audit inside the project proposed. Lemma 4.5.18 itself had two line by line checks by readers of the project. The port had no check by a reader of the project who did not write it.
+Status: a result of this project, with cited input Theorem 5.11.3 (through Lemma 5.4.1, part 3) and, through Proposition 5.4.8 and Lemma 4.5.18, [Kap42, Theorem 3] (Theorem 4.2.6), Lemma 3.52.1 and facts (a), (b) and (c) of Section 3.45 (fact (c) is Krasner's lemma). We do not claim that it is new. The proof is new, and it is not yet in a journal. Parts (i) and (ii) had one line by line check by a reader of the project who did not write them, and no false step was found. Part (iii) is the port of Lemma 4.5.18 that a referee audit inside the project proposed. Lemma 4.5.18 itself had two line by line checks by readers of the project. The port had no check by a reader of the project who did not write it.
 
 This statement is not in Lean.
 
@@ -129,7 +129,7 @@ This statement is not in Lean.
 
 **Proposition 5.4.8 (Section 4.5 over a union base).** Let $(G_0, \Gamma_0)$ be a union base pair with $G_0 \subseteq G'$, let $B_0 = K_{G_0}^h$, and let $W$ be a coordinate of a field $L \subseteq \Omega$ over $B_0$. Lemmas 4.5.6, 4.5.7, 4.5.8, 4.5.10 and 4.5.11 hold with the base $B$ of Section 4.5 replaced by $B_0$.
 
-Status: a result of this project, with cited input [Kap42, Theorem 3] and [Kuh10, Theorem 1.1] (through Lemma 5.4.2) and Krasner's lemma. The proofs are those of Section 4.5 with the changed lines below. We do not claim that the statements are new. The ports had no check by a reader of the project who did not write them.
+Status: a result of this project, with cited input [Kap42, Theorem 3] (through Lemma 5.4.2) and Krasner's lemma. Lemma 5.4.2 takes the algebraic maximality of the union base from Theorem 5.11.3, so these proofs do not use [Kuh10, Theorem 1.1]. The proofs are those of Section 4.5 with the changed lines below. We do not claim that the statements are new. The ports had no check by a reader of the project who did not write them.
 
 This statement is not in Lean.
 
@@ -237,13 +237,13 @@ So $V$ is transcendental over $B$, $F^h = B(V)^h$, $F^h | B$ is immediate, and $
 - These parts had one line by line check by a reader of the project who did not write them, and no false step was found: parts (i) and (ii) of the proof of Lemma 5.4.3, Lemma 5.4.5, Lemma 5.4.7, the changed lines of Propositions 5.4.10 and 5.4.12, and Example 5.4.6, part 1.
 - These parts had no such check: Lemma 5.4.1, Lemma 5.4.2, part (iii) of the proof of Lemma 5.4.3 (the port of Lemma 4.5.18), the ports of Proposition 5.4.8, and the changed lines of Proposition 5.4.9.
 - No outside expert has read the section.
-- The section depends on Theorem 5.3.8, on Theorem 5.2.6 (and through it on [Kuh10, Theorem 1.1]), on [Kap42, Theorem 3], on Lemma 4.5.18 (for Lemma 5.4.3), and on Lemmas 3.55.11 and 3.55.14 and Proposition 3.55.7.
+- The section depends on Theorem 5.3.8, on Theorems 5.11.3 and 5.11.8 through Lemma 5.4.1, part 3 (and so not on [Kuh10, Theorem 1.1]), on [Kap42, Theorem 3], on Lemma 4.5.18 (for Lemma 5.4.3), on Lemma 3.55.11, on Lemma 3.55.14, part 1, whose proof is elementary, and on Proposition 3.55.7.
 - Nothing in this section is in Lean. The map has no nodes for these statements yet.
 
 ### Notes and references
 
 The structure of the section is the structure of Sections 4.5 and 4.6. Three things change. The embedding into a Hahn field works over a union base, because the valuation is monomial at each level and the henselization is unique (Lemma 5.4.1). The Kummer extension of the base has the degree $|G/n_0G|$ and not $n_0^m$ (Lemma 5.4.5). The perturbation (Lemma 5.4.3) is the proof of Lemma 4.5.18 over the union base, in place of the analytic bound of Section 3.52. An earlier version of Lemma 5.4.3 used Theorem 10.7 of F.-V. Kuhlmann and I. Vlahu, The relative approximation degree in valued function fields, Math. Z. 276 (2014), arXiv 1304.0200. The present proof does not use that paper. The referee audit of the research notes pointed out that Lemma 4.5.18 already avoids the condition $m \ge 2$.
 
-- [Kuh10] F.-V. Kuhlmann, Elimination of ramification I: the generalized stability theorem, Trans. Amer. Math. Soc. 362 (2010), 5697-5727. Used: Theorem 1.1, through Theorem 5.2.6 and Lemma 5.4.1, part 3.
+- [Kuh10] F.-V. Kuhlmann, Elimination of ramification I: the generalized stability theorem, Trans. Amer. Math. Soc. 362 (2010), 5697-5727. Not used in the proofs of this section since Sections 5.11 and 5.12. Named because an earlier text used Theorem 1.1 through Theorem 5.2.6 and Lemma 5.4.1, part 3.
 - [Kap42] I. Kaplansky, Maximal fields with valuations, Duke Math. J. 9 (1942), 303-321. Used: Theorem 3, in the form of Theorem 4.2.6, in Lemma 5.4.2, part 1. Not compared with the source.
 - [Kuh-book] F.-V. Kuhlmann, Valuation Theory, book in preparation. Used: henselizations (Theorem 4.2.11), Hensel's lemma, Krasner's lemma, Kummer theory and the fundamental inequality, in the form of Sections 4.2 and 4.5. The section numbers were not compared.

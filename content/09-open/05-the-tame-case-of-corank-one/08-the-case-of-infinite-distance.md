@@ -55,7 +55,7 @@ For the existence, let $u \in C$, and write $\iota(u) = \sum_\gamma u_\gamma X^\
 3. The family $x$ is a $p$-basis of $\hat F$. So $d = m$, and $t \in \hat F^p(x)$.
 4. $F \subseteq C_x$, where $C_x$ is the closure of $\widetilde{k(x)}$ in the field $\Omega$ of Section 6.8. So conditions 1 to 5 of Corollary 6.8.14 hold. In particular $\hat F$ is not separable over $F$.
 
-Status: a result of this project, with a written proof, with cited input Proposition 3.55.16 and, through it, [Kuh10b, Proposition 2.8]. The proof is new in this text and had no check by a second person. No outside expert has read it, and it is not in a journal.
+Status: a result of this project, with a written proof, with cited input Proposition 3.55.16. Section 3.55 proves it through [Kuh10b, Proposition 2.8]; with Proposition 5.12.5 it needs neither that source nor [Kuh10, Theorem 1.1]. The proof is new in this text and had no check by a second person. No outside expert has read it, and it is not in a journal.
 
 This statement is not in Lean.
 
@@ -77,13 +77,13 @@ Part 1 is the first step of the proof of Proposition 3.55.19. That proposition t
 2. Let $(a_r)_{r \ge 0}$ be a sequence in $B$ such that $\gamma_r = \nu(t - a_r)$ increases strictly to $\lambda$. Such a sequence exists. It is a pseudo Cauchy sequence in $B$ with no limit in $B$, and for each nonzero $P \in B[X]$ the value $\nu(P(a_r))$ is eventually constant.
 3. Each $\alpha \in \Omega_1$ that is algebraic over $B$ has $\nu(t - \alpha) < \lambda$. So $\operatorname{dist}(t, \widetilde{k(x)}) = \operatorname{dist}(t, \tilde B) \le \lambda$.
 
-Status: a result of this project, with a written proof, with cited input Theorem 4.2.6 [Kap42, Theorem 3] and Theorem 5.2.6. The method is the method of Kaplansky [Kap42], and we do not claim that the statement is new. The proof is new in this text and had no check by a second person. No outside expert has read it, and it is not in a journal.
+Status: a result of this project, with a written proof, with cited input Theorem 4.2.6 [Kap42, Theorem 3] and the algebraic maximality of $B$ (Theorem 5.11.3, so without [Kuh10, Theorem 1.1]). The method is the method of Kaplansky [Kap42], and we do not claim that the statement is new. The proof is new in this text and had no check by a second person. No outside expert has read it, and it is not in a journal.
 
 This statement is not in Lean.
 
 *Proof.* (1) The element $t$ is transcendental over $B$, so $t \notin B$. Assume that $\nu(t - b_0) = \lambda$ for some $b_0 \in B$. The extension $F^h | B$ is immediate (Lemma 3.55.14, part 1), so $\lambda \in G = \Gamma_B$. Take $c \in B$ with $\nu(c) = \lambda$. Then $(t - b_0)/c \in F^h$ has the value $0$. The residue field of $F^h$ is the residue field $k$ of $B$, so there is $e \in B$ with $\nu((t - b_0)/c - e) > 0$. Then $b_0 + ce \in B$ and $\nu(t - b_0 - ce) > \lambda$. This contradicts the definition of $\lambda$.
 
-(2) By part 1 and $\lambda < \infty$, we can choose $a_{r+1} \in B$ with $\nu(t - a_{r+1}) > \max(\nu(t - a_r), \lambda - 1/(r + 1))$ for each $r$. This gives a sequence as in the statement. Let $(a_r)$ be any such sequence. For $r < r'$ we have $\nu(t - a_{r'}) = \gamma_{r'} > \gamma_r$, so $\nu(a_{r'} - a_r) = \gamma_r$. So for $r < r' < r''$ we get $\nu(a_{r''} - a_{r'}) = \gamma_{r'} > \gamma_r = \nu(a_{r'} - a_r)$, and the sequence is pseudo Cauchy. Let $b \in B$ be a limit, that is, $\nu(b - a_r) = \nu(a_{r+1} - a_r) = \gamma_r$ for each large $r$. Then $\nu(t - b) \ge \min(\nu(t - a_r), \nu(a_r - b)) = \gamma_r$ for each large $r$, so $\nu(t - b) \ge \lambda$. This contradicts part 1. So the sequence has no limit in $B$. The field $B$ is algebraically maximal (Theorem 5.2.6 through Lemma 5.4.1, part 3; also Lemma 3.55.14, part 3). If some $P \in B[X]$ had a value $\nu(P(a_r))$ that is not eventually constant, then Theorem 4.2.6 would give a proper immediate algebraic extension of $B$. So $\nu(P(a_r))$ is eventually constant for each $P \in B[X]$.
+(2) By part 1 and $\lambda < \infty$, we can choose $a_{r+1} \in B$ with $\nu(t - a_{r+1}) > \max(\nu(t - a_r), \lambda - 1/(r + 1))$ for each $r$. This gives a sequence as in the statement. Let $(a_r)$ be any such sequence. For $r < r'$ we have $\nu(t - a_{r'}) = \gamma_{r'} > \gamma_r$, so $\nu(a_{r'} - a_r) = \gamma_r$. So for $r < r' < r''$ we get $\nu(a_{r''} - a_{r'}) = \gamma_{r'} > \gamma_r = \nu(a_{r'} - a_r)$, and the sequence is pseudo Cauchy. Let $b \in B$ be a limit, that is, $\nu(b - a_r) = \nu(a_{r+1} - a_r) = \gamma_r$ for each large $r$. Then $\nu(t - b) \ge \min(\nu(t - a_r), \nu(a_r - b)) = \gamma_r$ for each large $r$, so $\nu(t - b) \ge \lambda$. This contradicts part 1. So the sequence has no limit in $B$. The field $B$ is algebraically maximal (Theorem 5.11.3 through Lemma 5.4.1, part 3; also Lemma 3.55.14, part 3, and Proposition 5.12.5). If some $P \in B[X]$ had a value $\nu(P(a_r))$ that is not eventually constant, then Theorem 4.2.6 would give a proper immediate algebraic extension of $B$. So $\nu(P(a_r))$ is eventually constant for each $P \in B[X]$.
 
 (3) Let $\alpha \in \Omega_1$ be algebraic over $B$, and assume $\nu(t - \alpha) \ge \lambda$. For each $r$ we have $\nu(t - a_r) = \gamma_r < \lambda \le \nu(t - \alpha)$, so $\nu(\alpha - a_r) = \gamma_r$, and this value increases strictly. By part 2, Lemma 4.2.22 applies with $L = B$ and $z = \alpha$. It gives $P(\alpha) \ne 0$ for each nonzero $P \in B[X]$. So $\alpha$ is transcendental over $B$, which is false. So $\nu(t - \alpha) < \lambda$ for each such $\alpha$, and $\operatorname{dist}(t, \tilde B) \le \lambda$. The equality $\tilde B = \widetilde{k(x)}$ holds because $B$ is algebraic over $k(x)$. $\square$
 
@@ -94,7 +94,7 @@ This statement is not in Lean.
 3. The field $\hat F$ is finite and separable over $D_0$, and $d = m + 1$. The family $(x, t)$ is a $p$-basis of $\hat F$, so $t \notin \hat F^p(x)$.
 4. $\hat F$ is separable over $F$, and no $z \in F^m$ has $F \subseteq C_z$. In particular $F \not\subseteq C$, and $C \ne \hat F$.
 
-Status: a result of this project, with a written proof, with cited input Theorem 4.2.6 [Kap42, Theorem 3] and Theorem 5.2.6 through Lemma 5.8.4. The proof is new in this text and had no check by a second person. No outside expert has read it, and it is not in a journal.
+Status: a result of this project, with a written proof, with cited input Theorem 4.2.6 [Kap42, Theorem 3] and Theorem 5.11.3 through Lemma 5.8.4. The proof is new in this text and had no check by a second person. No outside expert has read it, and it is not in a journal.
 
 This statement is not in Lean.
 
@@ -122,7 +122,7 @@ The proof of part 1 uses Lemma 5.8.4 only through the bound $\operatorname{dist}
 
 If they fail, then $d = m + 1$. Let $x'$, $\varphi'$, $B'$ and $t'$ be another choice of the data of the setting: $x' \in F^m$ with positive values whose classes form a basis of $G/pG$, the homomorphism $\varphi'$ of Lemma 3.55.11 for $x'$, the union base $B' = h(k(x'^G))$ that $\varphi'$ defines, and $t' \in F$ such that $(x', t')$ is a $p$-basis of $F$. Then $\operatorname{dist}(t', B') = \infty$ if and only if $\lambda = \infty$.
 
-Status: a result of this project, with a written proof, with cited input [Kuh10b, Proposition 2.8] through Theorem 5.8.3, Theorem 4.2.6 [Kap42, Theorem 3] and Theorem 5.2.6 through Theorem 5.8.5, and Corollary 6.8.14. The proof is new in this text and had no check by a second person. No outside expert has read it, and it is not in a journal.
+Status: a result of this project, with a written proof, with cited input Proposition 3.55.16 through Theorem 5.8.3 (with Proposition 5.12.5 in place of [Kuh10b, Proposition 2.8]), Theorem 4.2.6 [Kap42, Theorem 3] and Theorem 5.11.3 through Theorem 5.8.5, and Corollary 6.8.14. The proof is new in this text and had no check by a second person. No outside expert has read it, and it is not in a journal.
 
 This statement is not in Lean.
 
@@ -143,7 +143,7 @@ In the case $\lambda = \infty$ the choice of $t'$ in Lemma 3.55.18 asks for $G(t
 
 Put $E_w = h(k(x, w))$. Then the index $(G : G_w)$ is finite and prime to $p$, and $F^h = E_w(x^g : g \in G)$. Let $R \subseteq G$ be a set of representatives of $G/G_w$. Then the elements $x^r$ with $r \in R$ form a basis of $F^h$ over $E_w$. In particular $[F^h : E_w] = (G : G_w)$, the residue degree of $F^h | E_w$ is $1$, the extension $F^h | E_w$ is defectless, and $F^h = h(k(x, w))$ holds if and only if $G_w = G$.
 
-Status: a result of this project, with a written proof, with cited input [Kap42, Theorem 3] and Theorem 5.2.6 through Lemma 5.5.2 in case (a), and [Kuh10b, Proposition 2.8] through Proposition 3.55.16 in case (b). The proof is new in this text and had no check by a second person. No outside expert has read it, and it is not in a journal.
+Status: a result of this project, with a written proof, with cited input [Kap42, Theorem 3] and Theorem 5.11.3 through Lemma 5.5.2 in case (a), and Proposition 3.55.16 in case (b), with Proposition 5.12.5 in place of [Kuh10b, Proposition 2.8]. The proof is new in this text and had no check by a second person. No outside expert has read it, and it is not in a journal.
 
 This statement is not in Lean.
 
@@ -202,7 +202,7 @@ This statement is not in Lean.
 
 - Lemma 5.8.1, Proposition 5.8.2, Theorems 5.8.3, 5.8.5 and 5.8.6, Lemma 5.8.4 and Proposition 5.8.7 are results of this project with a written proof. They had no check by a second person. No outside expert has read them, and they are not in a journal. The open problem is not solved by this section.
 - Corollary 5.8.8, Remark 5.8.9 and Example 5.8.10 are elementary given the cited statements. They had no check by a second person.
-- Theorem 5.8.3, Theorem 5.8.6 and Proposition 5.8.7, case (b), depend on Proposition 3.55.16, and through it on [Kuh10b, Proposition 2.8] (Theorem 3.55.13). Proposition 5.8.7, case (a), and Corollary 5.8.8 depend on Lemma 5.5.2 and Theorem 5.5.3, with the input listed in the Status of Section 5.5. Lemma 5.8.4 and Theorem 5.8.5 depend on Theorem 4.2.6 [Kap42, Theorem 3], which is quoted, and on the algebraic maximality of $B$ (Theorem 5.2.6, which uses [Kuh10, Theorem 1.1]). Theorems 5.8.3 and 5.8.6 also use Corollary 6.8.14, which had one check inside the project.
+- Theorem 5.8.3, Theorem 5.8.6 and Proposition 5.8.7, case (b), depend on Proposition 3.55.16. Section 3.55 proves it through [Kuh10b, Proposition 2.8] (Theorem 3.55.13), and Proposition 5.12.5 removes that source. Proposition 5.8.7, case (a), and Corollary 5.8.8 depend on Lemma 5.5.2 and Theorem 5.5.3, with the input listed in the Status of Section 5.5. Lemma 5.8.4 and Theorem 5.8.5 depend on Theorem 4.2.6 [Kap42, Theorem 3], which is quoted, and on the algebraic maximality of $B$ (Theorem 5.11.3, which does not use [Kuh10, Theorem 1.1]). Theorems 5.8.3 and 5.8.6 also use Corollary 6.8.14, which had one check inside the project.
 - Nothing in this section is in Lean. The map has no nodes for these statements yet.
 
 ### Notes and references
@@ -210,7 +210,7 @@ This statement is not in Lean.
 The section follows the research notes on the complete case of the tame case of corank one, their part on the rational subfield (for Proposition 5.8.7, case (a)), and their later audit of the criterion for an infinite distance. An audit of the notes inside the project found the criterion correct, and found it new relative to this handbook. We did not search the literature for it. We checked each step of the notes that we use, and the changes are listed in the section "What this section does not prove". The derivation test (Lemma 6.10.6) and the distance bound (Lemma 6.10.7) are the tools of Section 6.10. Theorem 5.8.5 applies them with the base $B$ in place of $k(x)$, and the closure of $B(t)$ in place of the completion of $k(x, t)$. Kaplansky's lemma (Lemma 4.2.22) gives the finite distance to the algebraic closure.
 
 - [Kap42] I. Kaplansky, Maximal fields with valuations, Duke Math. J. 9 (1942), 303-321. Used: Theorem 3, in the form of Theorem 4.2.6, and the method of Lemma 4.2.22, in Lemma 5.8.4. Not compared with the source.
-- [Kuh10] F.-V. Kuhlmann, Elimination of ramification I: the generalized stability theorem, Trans. Amer. Math. Soc. 362 (2010), 5697-5727. Used: Theorem 1.1, through Theorem 5.2.6 in Lemma 5.8.4.
-- [Kuh10b] F.-V. Kuhlmann, A classification of Artin-Schreier defect extensions and characterizations of defectless fields, Illinois J. Math. 54 (2010), arXiv 1003.5639. Used: Proposition 2.8 (Theorem 3.55.13), through Proposition 3.55.16 in Theorem 5.8.3 and Proposition 5.8.7, case (b).
+- [Kuh10] F.-V. Kuhlmann, Elimination of ramification I: the generalized stability theorem, Trans. Amer. Math. Soc. 362 (2010), 5697-5727. Not used in the proofs of this section since Section 5.11. An earlier text used Theorem 1.1 through Theorem 5.2.6 in Lemma 5.8.4.
+- [Kuh10b] F.-V. Kuhlmann, A classification of Artin-Schreier defect extensions and characterizations of defectless fields, Illinois J. Math. 54 (2010), arXiv 1003.5639. Not used in the proofs of this section since Section 5.12. Section 3.55 uses Proposition 2.8 (Theorem 3.55.13) for Proposition 3.55.16, which Theorem 5.8.3 and Proposition 5.8.7, case (b), use; Proposition 5.12.5 gives Proposition 3.55.16 without it.
 - [Kuh-book] F.-V. Kuhlmann, Valuation Theory, book in preparation. Used: completions, henselizations, Hahn fields and the fundamental inequality, through (F1), (F4), facts (a) and (b) of Section 3.45 and Section 3.55. The section numbers were not compared.
 - [Mat] H. Matsumura, Commutative Ring Theory. Used: Section 26 ($p$-bases), through Lemma 3.55.5, Lemma 6.2.1 and Corollary 6.8.14.
