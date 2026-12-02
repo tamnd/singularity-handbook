@@ -186,7 +186,7 @@ A program of research note 125 checks part 1 on $2000$ random weights, and part 
 
 ### The place on the map
 
-The section belongs to the route R2 of Section 3.24 and continues Sections 3.24, 3.25 and 3.26. The main statement is $\mathrm{Fund}_4$, Conjecture 3.24.3, which is open. The section gives an exact form of the condition (A$^{\rm w}$) of Proposition 3.24.21 (node SG000000C6) [P], and it shows that the literal Conjecture 3.24.25 (node SG000000C9) follows from $\mathrm{Princ}_4$ for curves that are components of the fundamental locus [P], so that the open part of the conjecture is Problem 3.67.16. Section 3.70 shows that the bad curve of Construction 3.24.19 is not such a component. It does not change the status of $\mathrm{Fund}_4$, of $\mathrm{Princ}_4$ or of $\mathrm{RSF}_3$. The new statements of this section have no nodes yet.
+The section belongs to the route R2 of Section 3.24 and continues Sections 3.24, 3.25 and 3.26. The main statement is $\mathrm{Fund}_4$, Conjecture 3.24.3, which is open. The section gives an exact form of the condition (A$^{\rm w}$) of Proposition 3.24.21 (node SG000000C6) [P], and it shows that the literal Conjecture 3.24.25 (node SG000000C9) follows from $\mathrm{Princ}_4$ for curves that are components of the fundamental locus [P], so that the open part of the conjecture is Problem 3.67.16. Section 3.70 shows that the bad curve of Construction 3.24.19 is not such a component. The section does not change the status of $\mathrm{Fund}_4$, of $\mathrm{Princ}_4$ or of $\mathrm{RSF}_3$. The new statements of this section have no nodes yet.
 
 ### What is open
 
