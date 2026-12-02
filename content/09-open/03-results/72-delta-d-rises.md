@@ -34,7 +34,7 @@ We use the vertex criterion and the invariance of Remark 4.4.2 (1) and (3), the 
 
 1. $\delta(\xi) = d$, and $\omega(\xi) \le d - \sum_{k \in E} \delta_z(e_k)$.
 2. Let $\lambda \in k^*$ and let $\xi'$ be the point $x_1/x_0 = 0$, $x_2/x_0 = \lambda$, $z/x_0 = 0$ of the blowup of $\xi$. Then $\xi'$ has multiplicity $2p$, $\delta(\xi') = 2d - 2 + \frac1p$, $\mu(\xi') = (d - 1, 0, 0)$, $E(\xi') = \{0\} \cup (E \cap \{1\})$ and $\omega(\xi') = d - 1 + \frac1p$, and the vertex of $z/x_0$ for $(1,1,1)$ at $\xi'$ is solvable.
-3. So if Rule 61.9' blows up the point $\xi$, the step $\xi \to \xi'$ is a rise if and only if $\omega(\xi) < d - 1 + \frac1p$, and it is a $(1,1,1)$ rise if moreover $z$ is simultaneously prepared.
+3. So if Rule 61.9' blows up the point $\xi$, the step $\xi \to \xi'$ is a rise if and only if $\omega(\xi) < d - 1 + \frac1p$, and it is a $(1,1,1)$ rise if in addition $z$ is simultaneously prepared.
 
 [P]
 
