@@ -11,6 +11,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 ### Changed
 
 - Volume 7, Sections 3.1 and 3.2: the Lean notes now name `Singularity/Invariant/LogJacobianCompletion.lean`. Theorem 3.2.3 is in $K[[x]]$ for power series at each $K$-rational point (`Singularity.span_X_pow_mul_logJacobianSeries_eq_map`). The changes of coordinates and the regular systems of parameters of $K[[x]]$ adapted to $E$ with power series units are in Lean (`Singularity.IsAdaptedParamsSeries`, `Singularity.residualOrderMaxParamsSeries_eq_or`), for a new equation that is a polynomial.
+- Volume 4, Chapter 1: each section opens with a motivation and its use for the theorem of Lipman in Chapter 2. New worked examples with full computations: Example 1.1.13 (the blowup of the plane at a point, with the strict transforms of the cusp and the node), Example 1.1.14 (the blowup of the cone $z^2 = xy$ at its vertex, where the exceptional curve is a smooth conic and the blowup is regular) and Example 1.2.8 (the cusp surface, with its normalization, conductor and singular locus). Sections 1.1 and 1.2 end with exercises with hints, and the citations now give the theorem, section or Stacks tag. Step A2 of tamnd/singularity#5.
 
 ## [0.8.25] - 2026-12-02
 
