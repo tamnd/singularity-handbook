@@ -4,6 +4,14 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Section 4.4: a second proof of Sub-case 2b of Theorem 4.4.4 without the Hahn field, after the Lean proof of tamnd/singularity-lean#623. It works with the Laurent polynomials in $x$, Lemmas 5.7.12 and 5.7.13, Theorem 4.2.11 (3) and Lemma 4.2.21 (2), and it does not use Lemma 4.4.3, Corollary 4.2.37, best approximation or the minimality of $J$. The proof is an unnumbered block inside the proof of Theorem 4.4.4, so no item is renumbered. Refers to #609.
+
+### Changed
+
+- Volume 9, Sections 4.4 and 4.8: the Lean status of Target T1 after tamnd/singularity-lean#616, #618, #620 and #623 (main at commit 93f2e9e). `TieValue`, `OddPartObstruction`, `DominanceAtValue`, `SubCaseTwoB` and `CaseTwoOffValue` are now proved in Lean with no hypothesis. `CaseOneDichotomy` is split into `CaseOneIrrational` and `CaseOneRational`, and these two statements are still open in Lean. Target T1 is not proved in Lean, and `T1Assembly` still takes the six statements as hypotheses. Refers to #609.
+
 ## [0.8.27] - 2026-12-03
 
 ### Changed
