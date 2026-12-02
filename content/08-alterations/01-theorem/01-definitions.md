@@ -1,16 +1,20 @@
 ---
 title: Alterations
 nodes: [SG0000000V, SG00000004, SG00000002]
-sources: [dJ96, Har, Mat, Stacks]
+sources: [dJ96, Har, Mat, Stacks, AM69]
 status: drafted
 drafted_by: writer
 reviewed_by: []
 ---
 ## Alterations
 
+*Why alterations.* The problem of this handbook asks for a resolution: a proper morphism $Y \to X$ with $Y$ regular that is an isomorphism over the regular locus of $X$. In characteristic $p$ this is open in dimension at least 4. De Jong found that the problem becomes much easier if one allows the morphism to be generically finite instead of birational. Such a morphism is an alteration. This section gives the definitions that the statement of the theorem of de Jong needs: alterations and their degree, divisors with strict normal crossings, and the semistable schemes over a trait. It also shows, in Lemma 1.1.15 and Example 1.1.16, how far an alteration is from a resolution. We use only the commutative algebra of [AM69] and the language of schemes of [Har, Chapter II].
+
 In this volume a *variety* over a field $k$ is an integral scheme that is separated and of finite type over $k$. This is the convention of [dJ96, 2.9]. Volume 0, Definition 2.1.4 asks only that a variety is reduced, and there a variety can have several irreducible components. We say *integral variety* when we want to stress the difference. For an integral scheme $X$ we write $k(X)$ for its function field and $\eta_X$ for its generic point.
 
 ### Alterations and their degree
+
+*Why the degree.* An alteration is a resolution up to a finite extension of the function field. The degree of this extension measures how far the alteration is from a modification. Section 1.3 shows that a degree prime to $p$ is much better than a degree divisible by $p$.
 
 **Definition 1.1.1 (alteration).** Let $X$ be a Noetherian integral scheme. An *alteration* of $X$ is an integral scheme $X'$ with a morphism $\varphi \colon X' \to X$ that is proper and dominant, such that there is a nonempty open subset $U \subseteq X$ over which $\varphi^{-1}(U) \to U$ is finite. A *modification* of $X$ is an alteration $\varphi$ that is birational, that is, an isomorphism over a nonempty open subset of $X$.
 
@@ -42,7 +46,7 @@ This is the remark in [dJ96, 2.20] that the finiteness condition is equivalent t
 
 Lean: `Singularity.discr_ne_zero_of_isSeparable`, `Singularity.isEtaleAt_bot_iff_isSeparable`, `Singularity.exists_etale_away_algebraMap_iff_isSeparable` (the affine form, for $B$ finite and finitely presented over $A$). The proof in Lean uses that the étale locus is open, and not the discriminant. Lean does not prove the step from schemes to rings.
 
-*Proof.* Keep the notation of the proof of Lemma 1.1.2, with $K = k(X)$ and $L = k(X') = B \otimes_A K$. If $\varphi$ is étale over a nonempty open subset, then the generic fibre $\operatorname{Spec} L \to \operatorname{Spec} K$ is étale, and so $L$ is separable over $K$. Conversely, assume that $L/K$ is separable. Choose $e_1, \dots, e_n \in B$ that form a basis of $L$ over $K$. Each element of a finite set of generators of the $A$-module $B$ is a $K$-linear combination of the $e_j$, so after we invert one nonzero element of $A$, the module $B$ is free with basis $e_1, \dots, e_n$. Let $\delta = \det(\operatorname{Tr}_{L/K}(e_i e_j))$ be the discriminant. Since $L/K$ is separable, the trace form is nondegenerate and $\delta \neq 0$. Over $A_\delta$, the algebra $B_\delta$ is finite free with a unit discriminant, so it is étale over $A_\delta$ [Stacks]. $\square$
+*Proof.* Keep the notation of the proof of Lemma 1.1.2, with $K = k(X)$ and $L = k(X') = B \otimes_A K$. If $\varphi$ is étale over a nonempty open subset, then the generic fibre $\operatorname{Spec} L \to \operatorname{Spec} K$ is étale, and so $L$ is separable over $K$. Conversely, assume that $L/K$ is separable. Choose $e_1, \dots, e_n \in B$ that form a basis of $L$ over $K$. Each element of a finite set of generators of the $A$-module $B$ is a $K$-linear combination of the $e_j$, so after we invert one nonzero element of $A$, the module $B$ is free with basis $e_1, \dots, e_n$. Let $\delta = \det(\operatorname{Tr}_{L/K}(e_i e_j))$ be the discriminant. Since $L/K$ is separable, the trace form is nondegenerate and $\delta \neq 0$. Over $A_\delta$, the algebra $B_\delta$ is finite free with a unit discriminant, so it is étale over $A_\delta$ [Stacks, Tag 0BJF]. The trace form of a finite separable extension is nondegenerate by [Stacks, Tag 0BIL]. $\square$
 
 This is the last remark of [dJ96, 2.20]. If $k$ has characteristic 0, then every alteration is generically étale.
 
@@ -53,6 +57,8 @@ Lean: `Singularity.IsAlteration.comp` (the composite is an alteration; the degre
 *Proof.* The composition is proper and dominant. Let $U \subseteq X$ be a nonempty open subset over which $\psi$ is finite, and let $U' \subseteq X'$ be a nonempty open subset over which $\varphi$ is finite. The set $\psi(X' \setminus U')$ is closed, since $\psi$ is proper. It does not contain $\eta_X$, since by Lemma 1.1.2 the only point of $X'$ over $\eta_X$ is $\eta_{X'}$, and $\eta_{X'} \in U'$. Let $U_1 = U \setminus \psi(X' \setminus U')$. Then $\psi^{-1}(U_1) \subseteq U'$, so $\varphi$ is finite over $\psi^{-1}(U_1)$, and $\psi \circ \varphi$ is finite over $U_1$. The formula for the degree is the tower law for $k(X) \subseteq k(X') \subseteq k(X'')$. The last claim follows from Lemma 1.1.5, because a separable extension of a separable extension is separable. $\square$
 
 ### Examples
+
+*Why these examples.* The two basic ways to make an alteration are the normalization in a finite extension of the function field (Lemma 1.1.7) and the quotient maps of a regular scheme (Example 1.1.9). The Frobenius (Example 1.1.8) shows the worst case: an alteration of degree a power of $p$ that sees nothing of the singularities.
 
 **Lemma 1.1.7.** Let $X$ be an integral variety over a field $k$ with function field $K$, and let $L$ be a finite extension of $K$. Let $X_L \to X$ be the normalization of $X$ in $L$. Then $X_L \to X$ is a finite alteration of degree $[L : K]$, and $X_L$ is normal. It is generically étale if and only if $L/K$ is separable.
 
@@ -66,6 +72,8 @@ Lean: `Singularity.isIntegrallyClosed_and_isFractionRing_integralClosure`, `Sing
 
 ### Divisors with simple normal crossings
 
+*Why normal crossings.* The theorem of de Jong does not only make $X$ regular. It also makes the inverse image of a given closed subset $Z$ into a divisor whose components meet like coordinate hyperplanes. This is what the applications to cohomology need, and it is also what the induction of Chapter 2 needs: the closed subset $Z$ carries the singular fibres of a fibration.
+
 We use the divisors with simple normal crossings of Volume 4, Definition 3.1.2: on a regular Noetherian scheme $Y$, an effective Cartier divisor $D = \sum_i D_i$ with regular components $D_i$ such that, at each point, the components through the point have local equations that are part of a regular system of parameters. De Jong uses the following form [dJ96, 2.4]. We often identify $D$ with its support, as de Jong does.
 
 **Definition 1.1.10 (strict normal crossings).** Let $Y$ be a regular Noetherian scheme. A closed subset $D \subseteq Y$, with irreducible components $D_i$ for $i \in I$, is a *divisor with strict normal crossings* if each $D_i$ is a divisor on $Y$ and, for each nonempty subset $J \subseteq I$, the scheme theoretic intersection $D_J = \bigcap_{j \in J} D_j$ is a regular scheme of codimension $\# J$ in $Y$ at each of its points (or is empty).
@@ -76,11 +84,13 @@ Node: SG0000000V · Lean: `Singularity.IsSncDivisor`
 
 Lean: `Singularity.Algebra.exists_span_union_iff_isRegularLocalRing_quotient`
 
-*Proof.* If the $t_i$ are part of a regular system of parameters, apply Volume 1, Proposition 1.2.6 $r$ times. Each time the image of the next $t_i$ is part of a regular system of parameters of the quotient, so it is not in the square of its maximal ideal. Conversely, let $\bar R = R/(t_1, \dots, t_r)$ with maximal ideal $\bar{\mathfrak{m}}$. Then $\bar{\mathfrak{m}}/\bar{\mathfrak{m}}^2 = \mathfrak{m}/(\mathfrak{m}^2 + (t_1, \dots, t_r))$. The left side has dimension $d - r$ over $R/\mathfrak{m}$ because $\bar R$ is regular of dimension $d - r$, and $\mathfrak{m}/\mathfrak{m}^2$ has dimension $d$. So the images of $t_1, \dots, t_r$ in $\mathfrak{m}/\mathfrak{m}^2$ span a space of dimension $r$, and they are linearly independent. Elements of $\mathfrak{m}$ whose images in $\mathfrak{m}/\mathfrak{m}^2$ are linearly independent can be completed to a regular system of parameters, by Nakayama's lemma. $\square$
+*Proof.* If the $t_i$ are part of a regular system of parameters, apply Volume 1, Proposition 1.2.6 $r$ times. Each time the image of the next $t_i$ is part of a regular system of parameters of the quotient, so it is not in the square of its maximal ideal. Conversely, let $\bar R = R/(t_1, \dots, t_r)$ with maximal ideal $\bar{\mathfrak{m}}$. Then $\bar{\mathfrak{m}}/\bar{\mathfrak{m}}^2 = \mathfrak{m}/(\mathfrak{m}^2 + (t_1, \dots, t_r))$. The left side has dimension $d - r$ over $R/\mathfrak{m}$ because $\bar R$ is regular of dimension $d - r$, and $\mathfrak{m}/\mathfrak{m}^2$ has dimension $d$. So the images of $t_1, \dots, t_r$ in $\mathfrak{m}/\mathfrak{m}^2$ span a space of dimension $r$, and they are linearly independent. Complete the images of $t_1, \dots, t_r$ to a basis of $\mathfrak{m}/\mathfrak{m}^2$ by the images of elements $t_{r+1}, \dots, t_d$ of $\mathfrak{m}$. By Nakayama's lemma in the form [AM69, Proposition 2.8], the elements $t_1, \dots, t_d$ generate $\mathfrak{m}$. They are $d = \dim R$ elements, so they form a regular system of parameters. $\square$
 
 Apply the lemma at each point of $Y$ to the local equations of the components through the point. It shows that, for the reduced divisor with components $D_i$, Definition 1.1.10 and Volume 4, Definition 3.1.2 agree. A finite set of closed points on a regular curve is a divisor with strict normal crossings, since a closed point of a regular curve is a regular scheme of codimension 1.
 
 ### Semistable schemes over a trait
+
+*Why traits.* Over a discrete valuation ring the best one can hope for is not a smooth model but a model whose special fibre is a divisor with strict normal crossings with reduced components. This is the semistable reduction of curves, and de Jong proves it up to alteration in each relative dimension (Theorem 1.2.5).
 
 A *trait* is the spectrum $S$ of a complete discrete valuation ring $R$ [dJ96, 2.12], with generic point $\eta$, closed point $s$ and a uniformizer $\pi$. An $S$-variety is an integral separated scheme of finite type and flat over $S$ [dJ96, 2.15]. Its special fibre $X_s = V(\pi)$ is a principal divisor on $X$.
 
@@ -96,6 +106,8 @@ This is [dJ96, 6.3]. By [dJ96, 6.4], the complete local ring at a point of $X_s$
 
 ### Resolutions are alterations of degree 1
 
+*Why this comparison.* The theorem of de Jong is often called a weak form of resolution. The next lemma makes the relation precise: each resolution is an alteration of degree 1, and an alteration of degree greater than 1 is never a resolution.
+
 The resolutions of Volume 0, Definition 2.1.5 are the Lean definition `Singularity.IsResolution` of node SG00000004.
 
 **Lemma 1.1.15.** Let $X$ be an integral variety over a field $k$.
@@ -105,7 +117,7 @@ The resolutions of Volume 0, Definition 2.1.5 are the Lean definition `Singulari
 
 Lean: `Singularity.IsResolution.isIntegral`, `Singularity.IsResolution.isAlteration` (part 1 without the degree; part 2 is not in Lean yet)
 
-*Proof.* The regular locus $\operatorname{Reg}(X)$ is open, because a finitely generated algebra over a field is excellent [Mat]. It contains $\eta_X$, because the local ring there is a field. So $\operatorname{Reg}(X)$ is a nonempty open subset of $X$, and it is irreducible. (1) The morphism $\pi$ is an isomorphism over $\operatorname{Reg}(X)$, so $\pi^{-1}(\operatorname{Reg}(X))$ is irreducible, and it is dense in $Y$. So $Y$ is irreducible. A regular scheme is reduced, so $Y$ is integral. The morphism $\pi$ is proper and an isomorphism over a dense open subset, so it is a modification. (2) A resolution is an isomorphism over the nonempty open set $\operatorname{Reg}(X)$, so it induces an isomorphism of function fields and has degree 1. $\square$
+*Proof.* The regular locus $\operatorname{Reg}(X)$ is open, because a finitely generated algebra over a field is excellent and the regular locus of an excellent ring is open [Mat, Section 32]. It contains $\eta_X$, because the local ring there is a field. So $\operatorname{Reg}(X)$ is a nonempty open subset of $X$, and it is irreducible. (1) The morphism $\pi$ is an isomorphism over $\operatorname{Reg}(X)$, so $\pi^{-1}(\operatorname{Reg}(X))$ is irreducible, and it is dense in $Y$. So $Y$ is irreducible. A regular scheme is reduced, so $Y$ is integral. The morphism $\pi$ is proper and an isomorphism over a dense open subset, so it is a modification. (2) A resolution is an isomorphism over the nonempty open set $\operatorname{Reg}(X)$, so it induces an isomorphism of function fields and has degree 1. $\square$
 
 The converse of (1) is false. The blowup of a closed point of $\mathbb{A}^2_k$ is a modification with a regular source, but it is not an isomorphism over $\operatorname{Reg}(\mathbb{A}^2_k) = \mathbb{A}^2_k$. So a regular alteration of degree 1 is only a *weak resolution*. Volume 0, Proposition 2.5.2 shows that the definition of a resolution in the project excludes the maps of degree 2 that look like resolutions. The present lemma says the same for all alterations.
 
