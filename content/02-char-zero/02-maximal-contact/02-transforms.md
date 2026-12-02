@@ -10,6 +10,8 @@ reviewed_by: []
 
 The algorithm blows up smooth centers inside the locus of high order, and it replaces the ideal by its birational transform. This section fixes the definitions and proves the main technical fact of the chapter: the birational transform of the derivative ideal is contained in the derivative ideal of the birational transform.
 
+The mark is the new ingredient. After a blowup with center $Z$ in the locus of order at least $m$, the pullback of $I$ is divisible by the $m$th power of the equation of the exceptional divisor. We divide by this power and keep the mark $m$. Then the order of the transform at a point of the exceptional divisor measures how much of the problem is left, and the process has reached its goal when no point has order at least $m$. Different marks for the same ideal give different problems: the mark $\operatorname{max\text{-}ord} I$ is order reduction, and the mark 1 is principalization (Section 3.3). Theorem 2.2.7 is used in Chapter 3 to show that the hypersurfaces of maximal contact and the coefficient ideals of Section 3.2 behave well under the blowups of the algorithm.
+
 ### Divisors and centers
 
 **Definition 2.2.1 (divisors with ordered index set).** A *divisor with simple normal crossings and ordered index set* on $X$ is a finite sequence $E = (E^1, \dots, E^s)$ of smooth divisors, possibly reducible or empty, such that $E^1 + \dots + E^s$ is reduced and has simple normal crossings (Definition 1.1.2). A smooth closed subvariety $Z \subseteq X$ *has simple normal crossings with $E$* if near each closed point $x \in Z$ there are local coordinates $x_1, \dots, x_n$ such that each $E^i$ through $x$ is a coordinate hyperplane $(x_{l} = 0)$ and $Z$ is a coordinate subspace $(x_{l_1} = \dots = x_{l_c} = 0)$.
@@ -113,6 +115,30 @@ Now blow up $p_1$. In the chart with $y_1 = y_2 x$ the pullback of $y_1^2 - x^3$
 
 *Example (Theorem 2.2.7 for $(x^2, y^3)$).* Let $I = (x^2, y^3)$ on $\mathbb{A}^2$ with $m = 2$. By the example at the end of Section 2.1, $D(I) = (x, y^2)$ and $D^2(I) = \mathcal{O}$. Blow up the origin. In the chart $x = x_1 y$ the transform of $(I, 2)$ is $I_1 = y^{-2} (x_1^2 y^2, y^3) = (x_1^2, y)$, and the transform of $(D(I), 1)$ is $J^{(1)}_1 = y^{-1} (x_1 y, y^2) = (x_1, y)$. The derivative ideal of $I_1$ contains $\partial_y (y) = 1$, so $D(I_1) = \mathcal{O}$, and $J^{(1)}_1 \subseteq D(I_1)$ holds. The inclusion is strict. The ideal $I_1$ has order 1 at $P = (x_1 = y = 0)$, and so the maximal order dropped from 2 to 1 after one blowup. In the chart $y = y_1 x$ the transform is $x^{-2}(x^2, x^3 y_1^3) = \mathcal{O}$. So the single blowup of the origin is an order reduction for $(I, 2)$. The marked ideal $(I, 1)$ is a different problem, with a different answer: Section 1.3 needs three blowups to principalize $I$.
 
+### The first blowup of $x^2 + y^3 + z^5$
+
+**Example 2.2.10.** Let $I = (f)$ with $f = x^2 + y^3 + z^5$ on $X_0 = \mathbb{A}^3$, as in Example 2.1.9, with the mark $m = 2$ and $E = \emptyset$. The origin is $\operatorname{cosupp}(I, 2)$, and its blowup has order 2. Let $F$ be the exceptional divisor. The three charts of Lemma 2.2.2 give:
+
+- In the chart $y = y_1 x$, $z = z_1 x$: $f = x^2 (1 + x y_1^3 + x^3 z_1^5)$, and the transform $1 + x y_1^3 + x^3 z_1^5$ is a unit at each point of $F = (x = 0)$.
+- In the chart $x = x_1 y$, $z = z_1 y$: $f = y^2 (x_1^2 + y + y^3 z_1^5)$. The derivative of the transform in $y$ is $1 + 3 y^2 z_1^5$, which is 1 on $F = (y = 0)$. So the transform has order at most 1 at each point of $F$ in this chart.
+- In the chart $x = x_2 z$, $y = y_2 z$: $f = z^2 g$ with
+$$g = x_2^2 + z y_2^3 + z^3,$$
+and $I_1 = (g)$ in this chart, with $F = (z = 0)$.
+
+Outside $F$ the transform is $I$, which has order at most 1 there. So $\operatorname{cosupp}(I_1, 2)$ lies in the last chart. The partial derivatives of $g$ are $2x_2$, $3 z y_2^2$ and $y_2^3 + 3z^2$. Since $3z^3 = z (y_2^3 + 3z^2) - y_2 \cdot z y_2^2$, the function $z^3$ lies in the ideal of the partial derivatives, and so does $g = x_2 \cdot x_2 + y_2 \cdot z y_2^2 + z^3$. Hence
+$$D(I_1) = (x_2, \; z y_2^2, \; y_2^3 + 3z^2).$$
+Its zero set is the origin of the chart: $z y_2^2 = 0$ forces $z = 0$ or $y_2 = 0$, and then $y_2^3 + 3z^2 = 0$ forces the other one to vanish. So $\operatorname{cosupp}(I_1, 2)$ is one point $p_1$, and $\operatorname{ord}_{p_1} I_1 = 2$ because of the term $x_2^2$. The maximal order is still 2, as Corollary 2.2.8 allows. At a point $(0, b, 0)$ of $F$ with $b \ne 0$, put $y_2 = b + t$. Then $g$ has the linear term $b^3 z$, so the order is 1. After the exchange of $y_2$ and $z$, the function $g$ is $x^2 + y^3 + y z^3$, the normal form of the singularity $E_7$. So the blowup has made the singularity better, but it has not lowered the maximal order.
+
+Now we check Theorem 2.2.7 with $j = 1$. The transform of $(D(I), 1) = ((x, y^2, z^4), 1)$ in the last chart is
+$$J^{(1)}_1 = z^{-1} \cdot (x_2 z, \; y_2^2 z^2, \; z^4) = (x_2, \; y_2^2 z, \; z^3).$$
+Each generator lies in $D(I_1)$, by the formula for $3z^3$ above. The inclusion is strict: if $y_2^3 + 3z^2$ were in $J^{(1)}_1$ near $p_1$, then its restriction $3z^2$ to the line $x_2 = y_2 = 0$ would lie in the restriction $(z^3)$, which is false. Unlike Example 2.2.9, the zero sets differ too: $V(J^{(1)}_1)$ is the line $x_2 = z = 0$ in $F$, while $V(D(I_1))$ is the point $p_1$. So $J^{(1)}_1$ alone does not find the locus of order 2 of $I_1$. Theorem 2.2.7 gives only an inclusion.
+
+### Exercises
+
+1. (The mark 1.) In Example 2.2.10, compute the transform of $(I, 1)$ in the chart $x = x_2 z$, $y = y_2 z$, and find its order at $p_1$. Hint: it is $z \cdot g$, of order 3, and $F = (z = 0)$ is part of its zero set.
+2. (Two blowups with the mark 1.) In Example 2.2.9, show that the transform of $(I, 1)$ after the two blowups is $\mathcal{O}(-E_1 - 2E_2) \cdot I_2$, where $E_1$ is the birational transform of the first exceptional curve, $E_2$ is the second one and $I_2$ is the transform of $(I, 2)$. Hint: in the chart $y_1 = y_2 x$ the transform of $x (y_1^2 - x^3)$ is $x^2 (y_2^2 - x)$, and in the chart $x = x_3 y_1$ it is $x_3 y_1^2 (1 - x_3^3 y_1)$. Use Lemma 2.2.4 (3).
+3. (A center of dimension 1.) Let $I = (x^2 - y^2 z)$ on $\mathbb{A}^3$, the Whitney umbrella of Example 1.3.3, with the mark 2, and let $Z$ be the line $x = y = 0$. Show that $Z \subseteq \operatorname{cosupp}(I, 2)$ and that the transform of $(I, 2)$ under the blowup of $Z$ has maximal order 1. So one blowup is an order reduction for $(I, 2)$. Hint: Example 1.3.3 (1) and (3). The transforms are $x_1^2 - z$ and $1 - y_1^2 z$.
+
 ### Notes and references
 
-Definition 2.2.3 and Theorem 2.2.7 are from [Kol07, Chapter 3], Sections "Birational transforms and marked ideals" and "Birational transform of derivatives". Marked ideals are called basic objects by Encinas-Villamayor [EV98] and are related to the presentations of Bierstone-Milman [BM97]. The formulas of Lemma 2.2.6 are the computation behind all of them.
+Definition 2.2.3 and Theorem 2.2.7 are from [Kol07, Chapter 3], Sections "Birational transforms and marked ideals" and "Birational transform of derivatives". In the preprint arXiv:math/0508332, marked ideals and their transforms are Definitions 59 and 60, Lemma 61 there is the case of one blowup of Corollary 2.2.8, with a proof by monomials, the birational transform of derivatives is item 75, and Theorem 2.2.7 is Theorem 76 and Corollary 77. Marked ideals are called basic objects by Encinas-Villamayor [EV98] and are related to the presentations of Bierstone-Milman [BM97]. The formulas of Lemma 2.2.6 are the computation behind all of them.

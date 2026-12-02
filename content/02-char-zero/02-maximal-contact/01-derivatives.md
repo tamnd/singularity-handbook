@@ -93,6 +93,20 @@ So $\operatorname{max\text{-}ord} f = 2$, and $\operatorname{cosupp}(f, 2) = V(z
 $$D(I) = (x^2, y^3, 2x, 3y^2) = (x, y^2), \qquad D^2(I) = (x, y^2, 1, 2y) = \mathcal{O}.$$
 By Corollary 2.1.5, $\operatorname{max\text{-}ord} I = 2$, and $\operatorname{cosupp}(I, 2) = V(x, y^2)$ is the origin. The maximal contact ideal of Section 2.3 is $MC(I) = D(I) = (x, y^2)$, and it contains $x$, so the line $(x = 0)$ is a hypersurface of maximal contact. Its restriction $I|_{(x = 0)} = (y^3)$ has order 3, more than the order 2 of $I$. Section 3.3 uses this line.
 
+### A surface in three-space
+
+**Example 2.1.9 (the order of $x^2 + y^3 + z^5$).** Let $f = x^2 + y^3 + z^5$ on $\mathbb{A}^3$ and $I = (f)$. The partial derivatives are $2x$, $3y^2$ and $5z^4$. Since $f = \tfrac12 x \cdot 2x + \tfrac13 y \cdot 3y^2 + \tfrac15 z \cdot 5z^4$, the function $f$ lies in the ideal of its partial derivatives, and
+$$D(I) = (x, \; y^2, \; z^4), \qquad D^2(I) \ni \partial_x(x) = 1, \quad D^2(I) = \mathcal{O}.$$
+By Corollary 2.1.5, $\operatorname{max\text{-}ord} I = 2$, and $\operatorname{cosupp}(I, 2) = V(x, y^2, z^4)$ is the origin. At the origin the homogeneous part of degree 2 of $f$ is $x^2$, so $\operatorname{ord}_0 f = 2$, and the tangent cone is the double plane $x^2 = 0$. At every other point of the surface $V(f)$ the order is 1, and outside $V(f)$ it is 0. By Lemma 2.1.4, $\operatorname{ord}_0 D(I) = 1$, and indeed $x \in D(I)$. The ideals $D(I)$ and $D^2(I)$ have the zero sets $\{0\}$ and $\emptyset$, as Corollary 2.1.5 (1) and (2) say with $m = 2$.
+
+The restriction of $f$ to the plane $H = (x = 0)$ is $y^3 + z^5$, of order 3 at the origin. So $f$ has order 2 at the origin, but its restriction to $H$ has a larger order. Sections 2.2, 2.3, 3.1 and 3.2 follow this example: Example 2.2.10 computes its first blowup, and Examples 3.1.6 and 3.2.13 compute the restriction and the coefficient ideal on $H$.
+
+### Exercises
+
+1. (Three planes.) Let $f = xyz$ on $\mathbb{A}^3$. Compute $D(f)$, $D^2(f)$ and $D^3(f)$, and deduce from Corollary 2.1.5 that $\operatorname{cosupp}(f, 2)$ is the union of the three coordinate axes and that $\operatorname{cosupp}(f, 3)$ is the origin. Hint: $D(f) = (yz, xz, xy)$ and $D^2(f) = (x, y, z)$.
+2. (Products.) Let $I$ and $J$ be ideal sheaves. Show that $D(IJ) \subseteq D(I) \cdot J + I \cdot D(J)$ and that $D(I^r) \subseteq I^{r-1} D(I)$ for $r \ge 1$. Hint: use the Leibniz rule $\partial(fg) = \partial(f) g + f \partial(g)$ and $I \subseteq D(I)$.
+3. (Where Lemma 2.1.4 fails.) Let $f = x^2 + y^3 + z^5$ over a field of characteristic $p$, for $p = 2, 3, 5$. Compute $D(f)$ in each case, and show that $\operatorname{ord}_0 D(f) = 1$ for $p = 3$ and $p = 5$, and $\operatorname{ord}_0 D(f) = 2$ for $p = 2$. Hint: for $p = 2$ the partial derivatives are $0$, $y^2$ and $z^4$, and $D(f) = (x^2, y^2, z^4)$. The proof of Lemma 2.1.4 divides by $r = \operatorname{ord}_0 f = 2$, and only $p = 2$ divides 2.
+
 ### Notes and references
 
-Derivatives of the equations appear in resolution since Hironaka [Hir64]. The presentation with derivative ideals follows [Kol07, Chapter 3]. In every characteristic the statement of Proposition 2.1.7 follows from the theorem of Zariski-Nagata, but the proof above needs $\beta! \ne 0$. The fact that the completion of a Noetherian local ring is faithfully flat is in [Mat] and [AM69, Chapter 10].
+Derivatives of the equations appear in resolution since Hironaka [Hir64]. The presentation with derivative ideals follows [Kol07, Chapter 3]. In the preprint arXiv:math/0508332, the order is Definition 47, the derivative ideal is Definition 73, and part 3 of Lemma 74 there says that $\operatorname{cosupp}(I, m) = \operatorname{cosupp}(D^r(I), m - r)$ for $r < m$, in characteristic 0 only. This is the content of Lemma 2.1.4 and Corollary 2.1.5 (1). Part 2 of the same lemma is the product rule of Exercise 2. In every characteristic the statement of Proposition 2.1.7 follows from the theorem of Zariski-Nagata, but the proof above needs $\beta! \ne 0$. The fact that the completion of a Noetherian local ring is faithfully flat is in [Mat] and [AM69, Chapter 10].
