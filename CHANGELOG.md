@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Section 5.7 (The exact distance of an Artin-Schreier generator): Theorem 5.7.1 (the henselization of a union base is defectless, from [Kuh10]), Propositions 5.7.2 to 5.7.4 (Lemmas 4.2.33 to 4.2.41, the route of Remark 4.2.42 and the embedding of Lemma 5.4.2 over a union base, without [Kap42]), Theorem 5.7.5 (the exact distance $\operatorname{dist}(\theta, K_{G_0}) = \frac1p\operatorname{dist}(\wp(\theta), K_{G_0}) \le 0$ for a defect step), Example 5.7.6 (the formula fails without algebraic maximality), Corollary 5.7.8 (the exact distance of $T$) and Theorem 5.7.9 (a second proof of the conclusion of Theorem 5.3.7 that does not extend the embedding to the auxiliary root), with Remarks 5.7.7, 5.7.10 and 5.7.11. From the research notes, with the corrections listed in the section (tamnd/singularity-handbook#645).
+
 ## [0.8.22] - 2026-12-02
 
 ### Added
