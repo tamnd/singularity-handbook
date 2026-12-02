@@ -8,11 +8,11 @@ reviewed_by: []
 ---
 ## The formal proof
 
-This section describes the Lean proof of Theorem 4.1.1 in the project tamnd/singularity-lean (tracking issue tamnd/singularity-lean#509). The formal proof is not complete. Six statements are still open in Lean, and the handbook proves each of them on paper. Theorem 4.8.1 states Target T1, the Lean form of Theorem 4.1.1. Definition 4.8.2 and Proposition 4.8.3 reduce it to a descent statement. Definition 4.8.4 lists the eight statements B1 to B8, and Theorem 4.8.5 gets the descent statement from them. Propositions 4.8.7 to 4.8.14 and Lemma 4.8.9 prove B1, the fact (M1) of Section 3.55, B2, B3, B4, B7 and B8, with the Lean proofs in full where they are short. Propositions 4.8.16 to 4.8.19 reduce B5 and B6 to six open statements. Definition 4.8.20 states these six statements and gives the place where the handbook proves each. Theorem 4.8.22 is the assembly. A table at the end lists each handbook result with its Lean name, its module and its status.
+This section describes the Lean proof of Theorem 4.1.1 in the project tamnd/singularity-lean (tracking issue tamnd/singularity-lean#509). The formal proof is not complete. Three statements are still open in Lean, and the handbook proves each of them on paper. Theorem 4.8.1 states Target T1, the Lean form of Theorem 4.1.1. Definition 4.8.2 and Proposition 4.8.3 reduce it to a descent statement. Definition 4.8.4 lists the eight statements B1 to B8, and Theorem 4.8.5 gets the descent statement from them. Propositions 4.8.7 to 4.8.14 and Lemma 4.8.9 prove B1, the fact (M1) of Section 3.55, B2, B3, B4, B7 and B8, with the Lean proofs in full where they are short. Propositions 4.8.16 to 4.8.19 reduce B5 and B6 to six statements. Definition 4.8.20 states these six statements and gives the place where the handbook proves each. Three of them are now proved in Lean, and a fourth is reduced to a smaller statement. Theorem 4.8.22 is the assembly. A table at the end lists each handbook result with its Lean name, its module and its status.
 
 ### Conventions
 
-Lean writes valuations multiplicatively, and a smaller value means a nearer point. We translate each Lean statement into the additive valuation $\nu$ of this chapter. So the Lean inequality $w(a) < w(b)$ is $\nu(a) > \nu(b)$ here, and a greatest lower bound in Lean is a supremum here. Each module is the file `Singularity/Valuation/<Module>.lean` of tamnd/singularity-lean. A number like #578 is a pull request of that project. "In main" means that the statement and its proof are in the branch `main` at commit aec867c (after #595).
+Lean writes valuations multiplicatively, and a smaller value means a nearer point. We translate each Lean statement into the additive valuation $\nu$ of this chapter. So the Lean inequality $w(a) < w(b)$ is $\nu(a) > \nu(b)$ here, and a greatest lower bound in Lean is a supremum here. Each module is the file `Singularity/Valuation/<Module>.lean` of tamnd/singularity-lean. A number like #578 is a pull request of that project. "In main" means that the statement and its proof are in the branch `main` at commit d035093 (release 0.4.109, after #613).
 
 In Lean, the function field is called $K$, and $k(x)$ is the field of the monomials. This is the field $F$ of Theorem 4.1.2, with $K = k(x)$ there. In this section we keep the Lean names: $K$ is the function field, $\Omega$ is an algebraic closure of $K$, $W$ is the valuation of $\Omega$ that extends the valuation of $K$, and $E^h = h_\Omega(E)$ for a subfield $E \subseteq \Omega$. A henselian monomial base is $B = k(z)^h$, where $z = (z_1, \dots, z_r) \in \Omega^r$ is algebraically independent over $k$ and has free values, that is, $\nu(z_1), \dots, \nu(z_r)$ are linearly independent over $\mathbb{Z}$ (Lean: `HasFreeValues`).
 
@@ -24,7 +24,7 @@ A *coordinate of $L$ over $B$* in Lean (`Singularity.T1DescentAssembly.IsCoordin
 
 Status: this is Theorem 4.1.1 with $n = r + 1$, for local uniformization only. A finitely generated torsion free abelian group of rational rank $r$ is $\mathbb{Z}^r$. The Lean statement does not include the property M of Theorem 4.1.1. Theorem 4.8.1 is not proved in Lean.
 
-Lean: the statement is `Singularity.LocalUniformizationDefectOneFinitelyGenerated p r` in the module `DefectOneFinitelyGenerated`, with the conclusion `HasLocalUniformization k V`. Theorem 4.8.22 proves it from six open statements.
+Lean: the statement is `Singularity.LocalUniformizationDefectOneFinitelyGenerated p r` in the module `DefectOneFinitelyGenerated`, with the conclusion `HasLocalUniformization k V`. Theorem 4.8.22 proves it from the six statements of Definition 4.8.20. Three of them are still open in Lean (Remark 4.8.23).
 
 **Definition 4.8.2 (the descent statement).** `T1Descent p r` says: in the setting of Theorem 4.8.1 there are a subfield $E \subseteq K$ and elements $x_1, \dots, x_r, t \in E$ such that $K | E$ is finite and separable, $E$ is dense in $K$, and $(x, t)$ is rational chart data for $V \cap E$. Rational chart data (`IsRationalChartData`) means: the $x_i$ are not zero, their values are linearly independent over $\mathbb{Z}$, each value of $E$ is the value of a Laurent monomial in $x$, $E = k(x, t)$, $t$ is transcendental over $k(x)$, and $t$ has Taylor points over $k(x)$. The element $t$ has *Taylor points over $k(x)$* (`HasTaylorPoints`) if for each finite set $S$ of nonzero polynomials in $k(x)[X]$ there is $c \in k(x)$ with $\nu(P^{[j]}(c)(t - c)^j) > \nu(P(t))$ for each $P \in S$ and each $j \ge 1$.
 
@@ -63,7 +63,7 @@ Lean: `Singularity.T1DescentAssembly.t1Descent_of_hypotheses` (#565).
 
 In both cases $s \in K$, $s$ has Taylor points over $k(x)$, and $K \subseteq k(x, s)^h$. Put $E = k(x, s)$ (`exists_chart_of_le_henselization`). Then $K$ lies in $E^h$, which is separable and algebraic over $E$, and $K$ is finitely generated over $k$, so $K | E$ is finite and separable. By B1, $E$ is dense in $E^h$, so $E$ is dense in $K$. Each value of $E$ is a value of $K$, so it is the value of a Laurent monomial in $x$. The element $s$ is transcendental over $k(x)$, because $\operatorname{trdeg}_kE = \operatorname{trdeg}_kK = r + 1$. So $(x, s)$ is rational chart data for $V \cap E$. $\square$
 
-**Remark 4.8.6 (the dependence between B1 to B8).** B1 uses only the rank one. B2 uses only the values. B3, B4, B7 and B8 use B1, and B3, B7 and B8 also use the fact (M1) of Section 3.55 (Proposition 4.8.8). B5 is reduced to the two statements of Definition 4.8.15. B6 uses B1 and B7, and two open statements. So in Lean, B1, B2, B3, B4, B7 and B8 hold for $p$ prime with no hypothesis (for B7 and B8 with the one step `monomialBaseMaximal_holds` of #593), and B5 and B6 are open. The order of the proof of Theorem 4.8.5 is B2, then B3 or the chain B4, B5, B6, then B1, B7 and B8.
+**Remark 4.8.6 (the dependence between B1 to B8).** B1 uses only the rank one. B2 uses only the values. B3, B4, B7 and B8 use B1, and B3, B7 and B8 also use the fact (M1) of Section 3.55 (Proposition 4.8.8). B5 is reduced to the two statements of Definition 4.8.15. B6 uses B1 and B7, and two statements that are proved in Lean (#611). So in Lean, B1, B2, B3, B4, B6, B7 and B8 hold for $p$ prime with no hypothesis (for B7 and B8 with the one step `monomialBaseMaximal_holds` of #593), and B5 is open. The order of the proof of Theorem 4.8.5 is B2, then B3 or the chain B4, B5, B6, then B1, B7 and B8.
 
 ### The proved statements
 
@@ -142,7 +142,7 @@ Lean: `Singularity.T1ChainTower.chainExists_of_henselizationDense` (#579), from 
 
 **Proposition 4.8.13 (B7, perturbation).** Let $\theta$ be a coordinate of $L$ over a henselian monomial base $B$, let $\theta' \in L$, and let $y_0 \in \Omega^\times$ with $\varepsilon = \nu(y_0) \ge \nu(\theta - b)$ for each $b \in B$ and $\kappa = \nu(\theta' - \theta) > \varepsilon$. Then $\theta'$ is a coordinate of $L$ over $B$, and $\nu(\theta' - b) = \nu(\theta - b)$ for each $b \in B$.
 
-Status: the Lean form of Lemma 4.5.18, with $\varepsilon$ in place of $\delta$. Proved in main from B1 and `MonomialBaseMaximal` (Proposition 4.8.8 for the base $B$). The one line that gets `MonomialBaseMaximal` from #575 is `monomialBaseMaximal_holds` in the open pull request #593.
+Status: the Lean form of Lemma 4.5.18, with $\varepsilon$ in place of $\delta$. Proved in main from B1 and `MonomialBaseMaximal` (Proposition 4.8.8 for the base $B$). The one line that gets `MonomialBaseMaximal` from #575 is `monomialBaseMaximal_holds` (#593, in main).
 
 Lean: `Singularity.T1PerturbationSeparable.perturbation_of_two` (#576), which joins `Singularity.T1PerturbationSeparable.perturbationSeparable_holds` (parts (ii') and (iii') below) and `Singularity.T1Perturbation.perturbation_holds` (#573, part (iv') below).
 
@@ -202,7 +202,7 @@ Lean: `Singularity.T1DominanceInputs.dominanceAtValue_of_tieValue` (#586), throu
 
 Status: proved in main.
 
-Lean: `Singularity.T1DominanceOffValue.dominanceOffValue_of_cases` (#587), with `exists_dominant_of_not_isGLB`.
+Lean: `Singularity.T1DominanceOffValue.dominanceOffValue_of_cases` (#587), with `exists_dominant_of_not_isGLB`. The module `T1DominanceOffCases` (#613) proves `BaseAlgebraicallyMaximal` and reduces `CaseTwoOffValue` to `SubCaseTwoB` (Definition 4.8.20). So `Singularity.T1DominanceOffCases.dominanceOffValue_of_caseOne_of_subCaseTwoB` gets `DominanceOffValue` from `CaseOneDichotomy` and `SubCaseTwoB`.
 
 *Proof.* Let $\delta$ be the value of no element of $B^\times$. `CaseOneDichotomy` gives $c \in L$ and $g \in B[X]$ with $g(\theta_0) = \wp(\theta - c)$, and either the point form (case (i)) or case (ii). In case (i) we are done. We show that case (ii) is impossible. In case (ii), for each $\gamma < 0$ there is $a \in B$ with $\beta_j + j\nu(\theta_0 - a) > \gamma$ for $1 \le j \le \deg g$. Since $\nu(\theta_0 - a) \le \delta$, we get $\beta_j + j\delta \ge 0$ for each $j \ge 1$.
 
@@ -218,7 +218,7 @@ Lean: `Singularity.T1DominanceOffValue.dominanceOffValue_of_cases` (#587), with 
 
 Status: the Lean form of Proposition 4.6.2 with Proposition 4.6.4, parts 1 and 2. Proved in main.
 
-Lean: `Singularity.T1TameComponent.tameDescent_holds` (#585), which is `Singularity.T1ChainTameDescent.tameDescent_of_tameComponent` (#574) applied to `Singularity.T1TameComponent.tameComponent_holds`.
+Lean: `Singularity.T1TameComponent.tameDescent_holds` (#585), which is `Singularity.T1ChainTameDescent.tameDescent_of_tameComponent` (#574) applied to `Singularity.T1TameComponent.tameComponent_holds`. The module `T1ConjugateSwap` (#611) proves `ConjugateApproximation` and `SwapCoordinate` for $p$ prime. So `Singularity.T1ConjugateSwap.tameComponent_of_prime` and `Singularity.T1ConjugateSwap.tameDescent_of_prime` give `TameComponent` and B6 for $p$ prime with no hypothesis.
 
 *Proof.* Let $M = K^h(y)$, $K' = k(y)^h$, and let $\theta$ be a coordinate of $M$ over $K'$. `TameComponent` is the statement: there are $a \in \{0, \dots, n_0 - 1\}^r$ and $s \in K^h$ such that $y^as$ is a coordinate of $M$ over $K'$. Given it, $s$ is a coordinate of $K^h$ over $k(x)^h$ (`isCoordinate_of_component`, Steps 4 and 5 of Proposition 4.6.2 and Proposition 4.6.4, parts 1 and 2): the field $k(x, s)^h$ is $K^h$, because $M$ is the sum of the cosets $y^bK^h$. We prove `TameComponent`. This is Steps 1 to 3 of Proposition 4.6.2 in a form that does not divide by $|G|$.
 
@@ -236,34 +236,34 @@ and this has the value $0$, because $p$ does not divide $n_0$. So some $a$ has $
 
 (5) For this $a$, `SwapCoordinate` says that $P_{(a)}(\theta)$ is a coordinate of $M$ over $K'$, and that $\nu(y_0) \ge \nu(P_{(a)}(\theta) - b')$ for each $b' \in K'$. B7 for $P_{(a)}(\theta)$, $T_a$ and $y_0$ says that $T_a = y^as_a$ is a coordinate of $M$ over $K'$. $\square$
 
-### The six open statements
+### The six statements
 
-**Definition 4.8.20 (the six open statements).** In each item, $B$ is a henselian monomial base, $\theta_0$ is a coordinate of $L$ over $B$ with $\delta = \sup\nu(\theta_0 - B)$, and $L(\theta) | L$ is a defect step, unless the item says otherwise.
+**Definition 4.8.20 (the six statements).** In each item, $B$ is a henselian monomial base, $\theta_0$ is a coordinate of $L$ over $B$ with $\delta = \sup\nu(\theta_0 - B)$, and $L(\theta) | L$ is a defect step, unless the item says otherwise.
 
 1. `TieValue` (module `T1DominanceAtValue`, #584). Let $\delta = \nu(y_0)$ with $y_0 \in B^\times$, let $s \in L$, and let $g \in B[X]$ with $g(\theta_0) = \wp(\theta) - \wp(s)$. Let $J \ge 2$. If $\beta_j + j\delta \ge \beta_1 + \delta$ for each $j \ge 1$ and $\beta_J + J\delta = \beta_1 + \delta$, then $\beta_J = p\nu(b)$ for some $b \in B$. The handbook proves this as Theorem 4.4.2 (with Lemma 4.4.1 for Step 2), in the field of Hahn series of Section 4.2.
 2. `CaseOneDichotomy` (module `T1DominanceOffValue`, #587). Let $\delta$ be the value of no element of $B^\times$. Then there are $c \in L$ and $g \in B[X]$ with $g(\theta_0) = \wp(\theta - c)$ such that (i) the point form of Definition 4.8.15 holds, or (ii) for each $\gamma < 0$ there is $a \in B$ with $\beta_j + j\nu(\theta_0 - a) > \gamma$ for $1 \le j \le \deg g$. The handbook proves this in the proof of Theorem 4.4.4: the reduction to a representative (Lemmas 4.2.29 and 4.2.19), the Frobenius reduction of Section 4.3, the components (a) and (b), and Case 1 with Theorem 4.4.2.
-3. `CaseTwoOffValue` (module `T1DominanceOffValue`, #587). Let $\delta$ be the value of no element of $B^\times$, and let $\delta = \nu(\varpi)$ with $\varpi \in \Omega^\times$. Then no $c \in L$ and $g \in B[X]$ with $g(\theta_0) = \wp(\theta - c)$ have $\beta_j + j\delta \ge 0$ for each $j \ge 1$, $\beta_1 + \delta > 0$, and $\beta_j + j\delta = 0$ for some $j \ge 2$. The handbook proves this in Case 2 of the proof of Theorem 4.4.4: Sub-case 2a lowers $J$ with $\wp(bX^{J/p})$, and Sub-case 2b uses Lemma 4.4.3 and Corollary 4.2.37.
-4. `BaseAlgebraicallyMaximal` (module `T1DominanceOffValue`, #587). For $p$ prime, in the setting of Theorem 4.8.1, and $z$ algebraically independent with free values, $k(z)^h$ is algebraically maximal in $\Omega$. This is Proposition 4.8.8, and so (M1) of Section 3.55 and Volume 5, Corollary 4.5.6.
-5. `ConjugateApproximation` (module `T1TameComponent`, #585). Let $\theta$ and $\theta'$ be coordinates of the same field $L$ over $B$ with the same distance bounds: for each $c \in \Omega$, $\nu(c) \ge \nu(\theta - b)$ for all $b \in B$ if and only if $\nu(c) \ge \nu(\theta' - b)$ for all $b \in B$. Then there are $P \in B[X]$, $y_0 \in \Omega^\times$ and $b \in B$ with $\nu(y_0) \ge \nu(\theta - b')$ for each $b' \in B$, $\nu(\theta' - P(\theta)) > \nu(y_0)$, $\nu(P^{[1]}(\theta)) = 0$, and $\beta_i(P) + (i - 1)\nu(\theta - b) > 0$ for each $i \ge 2$. The handbook proves this as Step 1 of Proposition 4.6.2, from Lemmas 4.5.8 and 4.5.11.
-6. `SwapCoordinate` (module `T1TameComponent`, #585). Let $\theta$ be a coordinate of $L$ over $B$, and let $P \in B[X]$ and $b \in B$ with $\nu(P^{[1]}(\theta)) = 0$ and $\beta_i(P) + (i - 1)\nu(\theta - b) > 0$ for each $i \ge 2$. Then $P(\theta)$ is a coordinate of $L$ over $B$, and each bound of the distance of $\theta$ is a bound of the distance of $P(\theta)$. The handbook proves this as Lemma 4.5.10 with $\beta_1 = 0$. Its proof uses Krasner's lemma.
+3. `CaseTwoOffValue` (module `T1DominanceOffValue`, #587). Let $\delta$ be the value of no element of $B^\times$, and let $\delta = \nu(\varpi)$ with $\varpi \in \Omega^\times$. Then no $c \in L$ and $g \in B[X]$ with $g(\theta_0) = \wp(\theta - c)$ have $\beta_j + j\delta \ge 0$ for each $j \ge 1$, $\beta_1 + \delta > 0$, and $\beta_j + j\delta = 0$ for some $j \ge 2$. The handbook proves this in Case 2 of the proof of Theorem 4.4.4: Sub-case 2a lowers $J$ with $\wp(bX^{J/p})$, and Sub-case 2b uses Lemma 4.4.3 and Corollary 4.2.37. In Lean, `Singularity.T1DominanceOffCases.caseTwoOffValue_of_subCaseTwoB` (#613) proves it from the smaller statement `SubCaseTwoB`, with kernel 12, `Singularity.exists_isLinearlyDominant_of_zeroDistance`, for the induction of Sub-case 2a. `SubCaseTwoB` says: let $\delta = \nu(\varpi)$, let $c \in L$ and $g \in B[X]$ with $g(\theta_0) = \wp(\theta - c)$, let $\beta_j + j\delta \ge 0$ for each $j \ge 1$, and let $J = p^{e + 1} \ge 2$ with $\beta_J + J\delta = 0$ and $\beta_j + j\delta > 0$ for each $j > J$. Then $\beta_J = p\nu(b)$ for some $b \in B$. This is Sub-case 2b. `SubCaseTwoB` is open in Lean.
+4. `BaseAlgebraicallyMaximal` (module `T1DominanceOffValue`, #587). For $p$ prime, in the setting of Theorem 4.8.1, and $z$ algebraically independent with free values, $k(z)^h$ is algebraically maximal in $\Omega$. This is Proposition 4.8.8, and so (M1) of Section 3.55 and Volume 5, Corollary 4.5.6. Proved in Lean: `Singularity.T1DominanceOffCases.baseAlgebraicallyMaximal_holds` (#613).
+5. `ConjugateApproximation` (module `T1TameComponent`, #585). Let $\theta$ and $\theta'$ be coordinates of the same field $L$ over $B$ with the same distance bounds: for each $c \in \Omega$, $\nu(c) \ge \nu(\theta - b)$ for all $b \in B$ if and only if $\nu(c) \ge \nu(\theta' - b)$ for all $b \in B$. Then there are $P \in B[X]$, $y_0 \in \Omega^\times$ and $b \in B$ with $\nu(y_0) \ge \nu(\theta - b')$ for each $b' \in B$, $\nu(\theta' - P(\theta)) > \nu(y_0)$, $\nu(P^{[1]}(\theta)) = 0$, and $\beta_i(P) + (i - 1)\nu(\theta - b) > 0$ for each $i \ge 2$. The handbook proves this as Step 1 of Proposition 4.6.2, from Lemmas 4.5.8 and 4.5.11. Proved in Lean for $p$ prime: `Singularity.T1ConjugateSwap.conjugateApproximation_holds` (#611), from `exists_conjugate_approx`.
+6. `SwapCoordinate` (module `T1TameComponent`, #585). Let $\theta$ be a coordinate of $L$ over $B$, and let $P \in B[X]$ and $b \in B$ with $\nu(P^{[1]}(\theta)) = 0$ and $\beta_i(P) + (i - 1)\nu(\theta - b) > 0$ for each $i \ge 2$. Then $P(\theta)$ is a coordinate of $L$ over $B$, and each bound of the distance of $\theta$ is a bound of the distance of $P(\theta)$. The handbook proves this as Lemma 4.5.10 with $\beta_1 = 0$. Its proof uses Krasner's lemma. Proved in Lean for $p$ prime: `Singularity.T1ConjugateSwap.swapCoordinate_holds` (#611), from `isCoordinate_eval`.
 
 Statements 1, 2 and 3 are in the abstract field $\Omega$. The handbook proves Theorem 4.4.4 in the field of Hahn series of Section 4.2, and it moves the result to each henselian monomial base in the proof of Proposition 4.5.12 (Remark 4.4.12). This move (item B5.3 of tamnd/singularity-lean#509) is part of the handbook proof of statements 1 to 3, and it is not in Lean.
 
-Statement 4 is not a mathematical gap. Its content is `Singularity.isAlgebraicallyMaximalIn_henselization_of_isT1Setting` (#575, in main). The open pull request #593 still has it as a hypothesis of Theorem 4.8.22.
+Statement 4 was not a mathematical gap. Its content is `Singularity.isAlgebraicallyMaximalIn_henselization_of_isT1Setting` (#575, in main), and #613 connects it. Theorem 4.8.22 in main (#593) still has it as a hypothesis.
 
 Statement 1 asks more than Theorem 4.4.2 in one respect. Theorem 4.4.2 is for the index $J = J(g) = \max M(g)$ (Definition 4.2.3). `TieValue` asks the conclusion for each index $J \ge 2$ in $M(g)$. So the handbook proves `TieValue` only for $J = J(g)$. We have not checked whether the reduction of Proposition 4.8.17 needs the other indices.
 
-**Remark 4.8.21 (TieValue from TieRootObstruction).** The pull request #595 (in main) proves `TieValue` from a further statement `TieRootObstruction` (H4a): `Singularity.T1TieValue.tieValue_holds`, and `Singularity.T1TieValue.dominanceAtValue_of_tieRootObstruction`. In the setting of `TieValue`, let $\beta_j + j\delta \ge \beta_1 + \delta$ for each $j \ge 1$, let $\beta_1 + \delta = \nu(z^\mu)$ for a Laurent monomial $z^\mu$, and let $\nu(z^\mu) \ne p\nu(u)$ for each $u \in L$. Then `TieRootObstruction` says: for each $c \in k^\times$ and $A \in B$ there is no $X \in L$ with $X^p - X = (cz^\mu)^{-1}(g(\theta_0) - A)$. This is Steps 1, 3 and 4 of Theorem 4.4.2 (Lemmas 4.2.26 and 4.2.28, Corollary 4.2.37). Step 2 (Lemma 4.4.1) is proved in Lean as `Singularity.tie_value_mem_pGroup`. So `TieValue` may be replaced by `TieRootObstruction`. The number of open statements stays six.
+**Remark 4.8.21 (TieValue from TieRootObstruction).** The pull request #595 (in main) proves `TieValue` from a further statement `TieRootObstruction` (H4a): `Singularity.T1TieValue.tieValue_holds`, and `Singularity.T1TieValue.dominanceAtValue_of_tieRootObstruction`. In the setting of `TieValue`, let $\beta_j + j\delta \ge \beta_1 + \delta$ for each $j \ge 1$, let $\beta_1 + \delta = \nu(z^\mu)$ for a Laurent monomial $z^\mu$, and let $\nu(z^\mu) \ne p\nu(u)$ for each $u \in L$. Then `TieRootObstruction` says: for each $c \in k^\times$ and $A \in B$ there is no $X \in L$ with $X^p - X = (cz^\mu)^{-1}(g(\theta_0) - A)$. This is Steps 1, 3 and 4 of Theorem 4.4.2 (Lemmas 4.2.26 and 4.2.28, Corollary 4.2.37). Step 2 (Lemma 4.4.1) is proved in Lean as `Singularity.tie_value_mem_pGroup`. So `TieValue` may be replaced by `TieRootObstruction`. The pull request #599 (in main) proves `TieRootObstruction` from a smaller statement `OddPartObstruction` (module `T1TieRootObstruction`): `Singularity.T1TieRootObstruction.tieRootObstruction_of_oddPartObstruction`, `tieValue_of_oddPartObstruction` and `dominanceAtValue_of_oddPartObstruction`. `OddPartObstruction` is Step 2 of Theorem 5.7.9 over $B = k(z)^h$ with $N' = L$. It is open in Lean.
 
 **Theorem 4.8.22 (Target T1 from the six statements).** Let $p$ be a prime. The six statements of Definition 4.8.20 imply Theorem 4.8.1.
 
-Status: this is not a proof of Theorem 4.8.1. It is the assembly of the Lean proof, with all proved parts in place. It is in an open pull request.
+Status: this is not a proof of Theorem 4.8.1. It is the assembly of the Lean proof, with all proved parts in place. It is in main (#593).
 
-Lean: `Singularity.T1Assembly.localUniformizationDefectOneFinitelyGenerated_of_open [Fact p.Prime] (hT : TieValue) (h₁ : CaseOneDichotomy) (h₂ : CaseTwoOffValue) (hM : BaseAlgebraicallyMaximal) (hA : ConjugateApproximation) (hW : SwapCoordinate)` in the module `T1Assembly` (#593, open, not yet merged). The pull request also has the structure `T1Remaining` with the four fields `atValue`, `offValue`, `conjugate` and `swap`, and `descentHypotheses_of_remaining`.
+Lean: `Singularity.T1Assembly.localUniformizationDefectOneFinitelyGenerated_of_open [Fact p.Prime] (hO : OddPartObstruction) (h₁ : CaseOneDichotomy) (h₂ : CaseTwoOffValue) (hM : BaseAlgebraicallyMaximal) (hA : ConjugateApproximation) (hW : SwapCoordinate)` in the module `T1Assembly` (#593, merged). Here `OddPartObstruction` (Remark 4.8.21) takes the place of `TieValue`. The module also has the structure `T1Remaining` with the four fields `atValue`, `offValue`, `conjugate` and `swap`, and `descentHypotheses_of_remaining`.
 
 *Proof.* The fields of `DescentHypotheses` are: B1 by Proposition 4.8.7; B2 by Proposition 4.8.10; B3 by Proposition 4.8.11; B4 by Proposition 4.8.12; B5 by Propositions 4.8.16, 4.8.17 and 4.8.18; B6 by Proposition 4.8.19; B7 by Proposition 4.8.13; B8 by Proposition 4.8.14. Theorem 4.8.5 and Proposition 4.8.3 give Theorem 4.8.1. $\square$
 
-**Remark 4.8.23 (what is left).** The formal proof of Theorem 4.1.1 is not complete. Six statements are open in Lean, and the handbook proves each of them (Definition 4.8.20). One of them, `BaseAlgebraicallyMaximal`, is proved in Lean in another form, and only the connection is missing. Two of them, `ConjugateApproximation` and `SwapCoordinate`, are Lemmas 4.5.8, 4.5.10 and 4.5.11 over a henselian monomial base. Three of them, `TieValue`, `CaseOneDichotomy` and `CaseTwoOffValue`, are the content of Sections 4.2 to 4.4 and Theorem 4.4.4, with the move to an abstract base. The property M of Theorem 4.1.1 is not a Lean target.
+**Remark 4.8.23 (what is left).** The formal proof of Theorem 4.1.1 is not complete. Of the six statements of Definition 4.8.20, three are proved in Lean: `BaseAlgebraicallyMaximal` (#613), and `ConjugateApproximation` and `SwapCoordinate` for $p$ prime (#611). `CaseTwoOffValue` is reduced to `SubCaseTwoB` (#613). So three statements are open in Lean: `TieValue` (or the smaller `OddPartObstruction` of Remark 4.8.21), `CaseOneDichotomy` and `SubCaseTwoB`. They are the content of Sections 4.2 to 4.4 and Theorem 4.4.4, with the move to an abstract base, and the handbook proves each of them. Theorem 4.8.22 in main still takes all six statements as hypotheses. No Lean theorem in main puts the proved statements into it, because `T1Assembly` does not import `T1ConjugateSwap` or `T1DominanceOffCases`. The property M of Theorem 4.1.1 is not a Lean target.
 
 ### The table
 
@@ -282,36 +282,46 @@ Lean: `Singularity.T1Assembly.localUniformizationDefectOneFinitelyGenerated_of_o
 | Proposition 4.5.14, part 4 | `exists_coordinate_of_chain` | `T1DescentAssembly` (#565) | proved in main from B5 |
 | Lemma 4.5.18, B7 (Proposition 4.8.13) | `perturbation_of_two` | `T1PerturbationSeparable` (#576) | proved in main from B1 and `MonomialBaseMaximal` |
 | Lemma 4.6.12, B8 (Proposition 4.8.14) | `taylorPoints_holds` | `T1Perturbation` (#573) | proved in main from B1 and `MonomialBaseMaximal` |
-| `MonomialBaseMaximal` from (M1) | `monomialBaseMaximal_holds` | `T1Assembly` (#593) | open pull request |
+| `MonomialBaseMaximal` from (M1) | `monomialBaseMaximal_holds` | `T1Assembly` (#593) | proved in main |
 | Proposition 4.5.12, B5 (Proposition 4.8.16) | `defectStep_of_dominance` | `T1DefectStep` (#570) | proved in main from the two forms of dominance |
 | Proposition 4.5.12, part 2 | `isCoordinate_sup_of_dominant` | `T1DefectStep` (#570) | proved in main |
 | Theorem 4.4.4, $\delta \in \Gamma_B$ (Proposition 4.8.17) | `dominanceAtValue_of_tieValue` | `T1DominanceInputs` (#586) | proved in main from `TieValue` |
 | Theorem 4.4.2, Steps 1, 3 and 4 (Remark 4.8.21) | `tieValue_holds` | `T1TieValue` (#595) | proved in main from `TieRootObstruction` |
+| `TieRootObstruction` (Remark 4.8.21) | `tieRootObstruction_of_oddPartObstruction` | `T1TieRootObstruction` (#599) | proved in main from `OddPartObstruction` |
 | Lemma 4.4.1 | `tie_value_mem_pGroup` | `T1TieValue` (#595) | proved in main |
 | Theorem 4.4.4, $\delta \notin \Gamma_B$ (Proposition 4.8.18) | `dominanceOffValue_of_cases` | `T1DominanceOffValue` (#587) | proved in main from three statements |
+| Theorem 4.4.4, $\delta \notin \Gamma_B$ (Proposition 4.8.18) | `dominanceOffValue_of_caseOne_of_subCaseTwoB` | `T1DominanceOffCases` (#613) | proved in main from `CaseOneDichotomy` and `SubCaseTwoB` |
 | Proposition 4.6.2, Proposition 4.6.4, B6 (Proposition 4.8.19) | `tameDescent_holds` | `T1TameComponent` (#585) | proved in main from two statements, B1 and B7 |
+| Proposition 4.6.2, Proposition 4.6.4, B6 (Proposition 4.8.19) | `tameComponent_of_prime`, `tameDescent_of_prime` | `T1ConjugateSwap` (#611) | proved in main for $p$ prime |
+| Lemma 4.5.7, part 1 | `exists_dominant` | `T1ConjugateSwap` (#611) | proved in main |
+| Lemma 4.5.8 | `exists_approx` | `T1ConjugateSwap` (#611) | proved in main, with the density and an archimedean value group as hypotheses |
+| Lemma 4.5.10 with $\beta_1 = 0$ | `isCoordinate_eval` | `T1ConjugateSwap` (#611) | proved in main, with (M1) for $B$ as a hypothesis |
+| Lemmas 4.5.8 and 4.5.11 | `exists_conjugate_approx` | `T1ConjugateSwap` (#611) | proved in main, with (M1) for $B$, the density and an archimedean value group as hypotheses |
 | Proposition 4.6.2, Steps 4 and 5 | `isCoordinate_of_component`, `tameDescent_of_tameComponent` | `T1ChainTameDescent` (#574) | proved in main |
 | Theorem 4.4.2 | `TieValue` | `T1DominanceAtValue` (#584) | open hypothesis |
+| Theorem 5.7.9, Step 2, over $k(z)^h$ | `OddPartObstruction` | `T1TieRootObstruction` (#599) | open hypothesis |
 | Theorem 4.4.4, Case 1 and the reduction | `CaseOneDichotomy` | `T1DominanceOffValue` (#587) | open hypothesis |
-| Theorem 4.4.4, Case 2 | `CaseTwoOffValue` | `T1DominanceOffValue` (#587) | open hypothesis |
-| (M1) for the base | `BaseAlgebraicallyMaximal` | `T1DominanceOffValue` (#587) | open hypothesis, content proved in #575 |
-| Lemmas 4.5.8 and 4.5.11, Step 1 of Proposition 4.6.2 | `ConjugateApproximation` | `T1TameComponent` (#585) | open hypothesis |
-| Lemma 4.5.10 with $\beta_1 = 0$ | `SwapCoordinate` | `T1TameComponent` (#585) | open hypothesis |
-| Assembly (Theorem 4.8.22) | `localUniformizationDefectOneFinitelyGenerated_of_open` | `T1Assembly` (#593) | open pull request |
+| Theorem 4.4.4, Case 2 | `CaseTwoOffValue` | `T1DominanceOffValue` (#587) | proved in main from `SubCaseTwoB` (`caseTwoOffValue_of_subCaseTwoB`, #613) |
+| Theorem 4.4.4, Sub-case 2b | `SubCaseTwoB` | `T1DominanceOffCases` (#613) | open hypothesis |
+| (M1) for the base | `BaseAlgebraicallyMaximal` | `T1DominanceOffValue` (#587) | proved in main (`baseAlgebraicallyMaximal_holds`, #613) |
+| Lemmas 4.5.8 and 4.5.11, Step 1 of Proposition 4.6.2 | `ConjugateApproximation` | `T1TameComponent` (#585) | proved in main for $p$ prime (`conjugateApproximation_holds`, #611) |
+| Lemma 4.5.10 with $\beta_1 = 0$ | `SwapCoordinate` | `T1TameComponent` (#585) | proved in main for $p$ prime (`swapCoordinate_holds`, #611) |
+| Assembly (Theorem 4.8.22) | `localUniformizationDefectOneFinitelyGenerated_of_open` | `T1Assembly` (#593) | in main, from the six statements |
 
 ### What this section does not prove
 
-- Target T1 is not proved in Lean. Theorem 4.8.22 proves it from six open statements, and Theorem 4.8.22 itself is in an open pull request.
-- This section does not give new proofs of the six open statements. It gives the places where the handbook proves them.
+- Target T1 is not proved in Lean. Theorem 4.8.22 proves it from the six statements of Definition 4.8.20, and three of them are still open in Lean (Remark 4.8.23).
+- This section does not give new proofs of the six statements. It gives the places where the handbook proves them.
 - The property M of Theorem 4.1.1 is not in Lean.
 - Local uniformization in characteristic $p$ in dimension 4 or more is open in general. This section does not prove it.
 
 ### Status
 
-- The Lean statements, names, modules and pull requests in this section were read from tamnd/singularity-lean at commit aec867c of `main`, and from the open pull request #593. The Lean proofs were not run for this section.
+- The Lean statements, names, modules and pull requests in this section were read from tamnd/singularity-lean at commit d035093 of `main` (release 0.4.109). The Lean proofs were not run for this section.
 - The proofs of Propositions 4.8.7, 4.8.8, 4.8.11, 4.8.13, 4.8.14, 4.8.16, 4.8.18 and 4.8.19 are the Lean proofs, written in the language of this chapter. Their author checked them against the Lean files. No second reader has checked this section.
 - Section 3.55, "The Lean proof of (M1)", step 3, and the Lean documentation of `T1MonomialAlgMax` cited Volume 5, Theorem 4.5.24 for the conjugacy of valuations. This citation was wrong: Theorem 4.5.24 is a second proof of algebraic maximality. Both now cite [Kuh-book] for the conjugacy.
 - Older texts of Sections 3.55, 4.4 and 4.5 called #570 to #579 open. These pull requests are merged into `main`, and these sections now say so.
+- An older text of this section called #593 an open pull request, and called `BaseAlgebraicallyMaximal`, `ConjugateApproximation`, `SwapCoordinate` and `CaseTwoOffValue` open hypotheses. The pull requests #593, #599, #611 and #613 are merged into `main`, and this section now says so.
 
 ### Notes and references
 
