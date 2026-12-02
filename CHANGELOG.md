@@ -13,6 +13,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ### Changed
 
+- Volume 6, Proposition 2.2.1: the Lean line now names `Singularity.exists_coeff_seriesPointTransform_not_dvd`, `Singularity.order_seriesCleanPart_seriesPointTransform_le`, `Singularity.exists_isSeriesClean_seriesPointTransform_add_pow` and `Singularity.exists_taylor_seriesPointTransform_isSeriesClean` (tamnd/singularity-lean#572). One cleaning step makes $g'$ clean at the $k$-rational points away from the origins of the charts, over a perfect field, with the bound $2m - q$ on the order. The sentence on what is not in Lean is narrowed to imperfect fields.
 - Volume 9, Section 3.67: the literal Conjecture 3.24.25 follows from $\mathrm{Princ}_4$ by Proposition 3.67.9 only for curves that are components of the fundamental locus. In Construction 3.24.19 the bad curve is not a component (Corollary 3.70.6 (1)), so the example of Remark 1 after Proposition 3.67.9 is corrected, and Remark 3.67.12, the place on the map and the open list point to Section 3.70. Section 3.24 and the introduction of Chapter 3 say the same.
 
 ## [0.8.21] - 2026-12-02
