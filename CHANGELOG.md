@@ -6,7 +6,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ### Added
 
-- Volume 9, Sections 5.9 and 5.10 (the geometric bridge, and the étale transfer and local uniformization): Definition 5.9.1, Lemmas 5.9.2 to 5.9.6, Theorem 5.9.7, Proposition 5.9.8, Theorem 5.9.9, Corollary 5.9.10 and Remark 5.9.11; Lemma 5.10.1, Remark 5.10.2, Theorem 5.10.3 and Corollaries 5.10.4 and 5.10.5. M($k(x, w)$) in the proof of Theorem 5.1.1 without Theorem 3.47.2, with the chain built from the support of $w$; the chart repeats the chart of Section 3.47. An elementary proof of Lemma 3.45.8 in rank one. Refers to #645.
+- Volume 9, Sections 5.9 and 5.10 (the geometric bridge, and the étale transfer and local uniformization): Theorem 5.9.1, Proposition 5.9.2, Lemma 5.9.3, Corollary 5.9.4 and Remark 5.9.5; Lemma 5.10.1, Remark 5.10.2, Theorem 5.10.3 and Corollaries 5.10.4 and 5.10.5. Theorem 5.9.1 writes out the toric chart of Propositions 3.47.5 and 3.47.7 for the chain of Lemma 5.5.6, with Lemma 3.48.5; it is a second written form of that chart and not an independent check. Proposition 5.9.2 gives M($k(x, W)$) for $G = \Gamma$ without Section 3.47. An elementary proof of Lemma 3.45.8 in rank one. When $G$ is not finitely generated, Theorem 5.1.1 still rests on the chart of Section 3.47. Refers to #645.
 
 - Volume 9, Section 4.6: Lean lines for Lemma 4.6.10, Proposition 4.6.13, Lemma 4.6.14 and Theorem 4.6.15. A second proof of the local uniformization part of Lemma 4.6.14 with the generator $1/(Z - 1)$, which does not use that regular local rings are factorial or the lemma of Gauss. A short proof of part 1 of Lemma 4.6.12 from part 2. A note in (B7) on the citation of Proposition 4.6.4, part 2, in Theorem 4.6.15.
 
