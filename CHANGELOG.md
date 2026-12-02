@@ -21,6 +21,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 - Volume 9, Sections 5.11 and 5.13, after a referee reading inside the project: Lemma 5.11.2, part 3, now proves that $B_A$ has the value group $A$ and the residue field $k$, from Lemma 5.11.1, part 1, and fact (a) of Section 3.45. Lemma 5.11.7, part 2, now covers each finite extension of $N$ through an embedding in $\bar N$. The references of Section 5.13 cite [Mat, Theorem 17.8] in place of Section 17, and the Matsumura numbers are confirmed. Refers to #645.
 - Volume 9, Sections 5.1, 5.5 and 5.14, after a referee reading inside the project: Lemma 5.14.9 proves that case (b) at the level $0$ gives $\Gamma = \Gamma_0$ without Theorem 3.46.15, so the closing sentence of Theorem 5.14.4 now has a proof. Corollary 5.14.5 and step (vi) of the proof of Theorem 5.1.1 now cite Corollary 5.10.4 in place of Lemma 3.45.8, and the input lists name facts (a) and (b) of Section 3.45 in place of facts (a) to (d). Minor corrections in Lemma 5.14.2, Theorem 5.14.4, Remark 5.14.7 and steps (v) and (vi). Refers to #645.
 
+### Changed
+
+- Volume V, Item 1.3.3: the Lean line now names `Singularity.exists_etaleGenerator_of_le_inertiaField` and `Singularity.hasLocalUniformization_of_le_inertiaField`, the second part with several extensions in its Galois form. The notes of Sections 1.3 and 2.2 now say that only the passage from the hypotheses $e = d = 1$ to the Galois form is not in Lean.
+
 ## [0.8.23] - 2026-12-02
 
 ### Added
