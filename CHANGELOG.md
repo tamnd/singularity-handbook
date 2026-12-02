@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Changed
+
+- Volume 8, Chapter 1: each section and subsection opens with a motivation, and the chapter introduction names the prerequisites from [AM69] and [Har]. New worked examples with full computations: Examples 1.2.6 to 1.2.9 (the cone with a regular projective compactification, two crossing lines, the cusp and the node, a ramified base for Theorem 1.2.5) and Examples 1.3.10 to 1.3.13 (the trace for the cone, Proposition 1.3.4 on the cone and the plane, the squaring map of $\mathbb{P}^1$ on $H^1$, the Kummer covers of $\mathbb{G}_m$). Sections 1.2 and 1.3 end with four exercises with hints each. The proofs of Lemma 1.1.11, Corollary 1.2.2, Proposition 1.2.3 (with Chow's lemma), Lemma 1.3.1, Proposition 1.3.2 and Example 1.3.5 now fill their gaps. The citations now give Stacks tags, theorem numbers in [AM69] and [Har], and chapters of [Liu]. No item is renumbered and no Lean line is changed. Step A2 of tamnd/singularity#9.
+
 ## [0.8.26] - 2026-12-02
 
 ### Added
