@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 5, Theorem 4.3.14: a remark after the proof on the Lean status of the monomial step. Lean proves the monomial step from the regularity of $T_Q$ in the toric step (Lemma 4.3.12), with Steps 1 to 3, the claim $U_j \in \mathcal{O}_w$ of Step 4, and Step 9 proved (`Singularity.exists_toric_chart_valuationSubring`, `Singularity.hasRegularCenter_of_centerSubring_closure`). The regularity of $T_Q$ (the rest of Step 4 and Steps 5 to 8) is the hypothesis `Singularity.ToricChartRegular`. The Lean lines of Lemma 4.3.7, Lemma 4.3.12 and Theorem 4.3.14, and the status list at the end of Section 4.3, now name these results.
+
 ### Changed
 
 - Volume 6, Proposition 2.2.1: the Lean line now names `Singularity.exists_finite_inj_algHom_of_ringKrullDim_eq`, `Singularity.adjoin_algebraMap_eq_top_of_adjoin_eq_top`, `Singularity.natDegree_minpoly_eq_finrank_of_adjoin_eq_top`, `Singularity.exists_monic_algEquiv_adjoinRoot` and `Singularity.exists_monic_algEquiv_adjoinRoot_mvPolynomial` (tamnd/singularity-lean#594), the algebraic form of the choice of $S$ by Noether normalization over a field and the hypersurface form $A \cong R[X]/(F)$ with $F$ monic of degree $[\operatorname{Frac} A : K]$. The Noether normalization of a complete local ring, the existence of a generator $z$ and the comparison of $S$ with its completion $k[[x, y, w]]$ are still not in Lean.
