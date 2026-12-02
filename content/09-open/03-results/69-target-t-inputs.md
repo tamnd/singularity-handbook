@@ -51,7 +51,7 @@ By Lemma 3.21.2, $\mathrm{Emb}(\mathbb P^4)$ implies $\mathrm{LM}_4$, since a se
 
 **Lemma 3.69.2 ([Cut09, Lemma 14.3] in dimension $d$).** Let $R$ be a regular local ring of dimension $d$, essentially of finite type over $k$, with fraction field $K$, and let $V$ be a valuation ring of $K$ that dominates $R$ and has residue field $k$. Let $y_1, \dots, y_d$ be a regular system of parameters of $R$, $a \in \mathbb N^d$ and $e \ge 1$. Then there are a finite sequence of local blowups $R \to R'$ along $V$, a regular system of parameters $z_1, \dots, z_d$ of $R'$, a unit $\epsilon$ of $R'$ and $m, b \in \mathbb N^d$ such that $$y_1^{a_1} \cdots y_d^{a_d} = \epsilon\,(z_1^{m_1} \cdots z_d^{m_d})^e\, z_1^{b_1} \cdots z_d^{b_d}, \qquad b_1 + \dots + b_d < e.$$ [P]
 
-The lemma has no node yet. The Lean theorems `Singularity.TargetT.exists_minimal_subset`, `Singularity.TargetT.prod_pow_blowup` and `Singularity.TargetT.remainder_sum_lt` prove its combinatorial part.
+The lemma has no node yet. The Lean theorems `Singularity.TargetT.exists_minimal_subset`, `Singularity.TargetT.prod_pow_blowup` and `Singularity.TargetT.remainder_sum_lt` prove its combinatorial part. The Lean theorem `Singularity.TargetT.exists_remainderSum_lt_of_step` proves the induction on $s(a)$, with the step after one blowup as a hypothesis, and `Singularity.TargetT.prod_pow_eq_pow_mul_prod_pow_mod` proves the final form $y^a = (y^m)^e y^b$.
 
 *Proof.* Let $\bar a_i$ be the remainder of $a_i$ modulo $e$ and $s(a) = \sum_i \bar a_i$. We use induction on $s(a)$. If $s(a) < e$, take $R' = R$, $z = y$, $m_i = \lfloor a_i/e \rfloor$, $b_i = \bar a_i$ and $\epsilon = 1$.
 
@@ -79,7 +79,7 @@ Since $\mu_N \subseteq k$, Kummer theory applies. Let $\Delta_0 \subseteq K^\tim
 
 **Theorem 3.69.5.** Let $p > 24$. Assume Hypothesis 3.21.3 and Hypothesis 3.21.4 in dimension 4, and $\mathrm{LM}_4$ (Definition 3.69.1). Let $L$ be a function field of transcendence degree 4 over $k$ and $V$ a valuation ring of $L$ that contains $k$. Then there is a regular local ring $A$, essentially of finite type over $k$, with fraction field $L$ and dominated by $V$. [P]
 
-Node: SG00000082 · Lean: `Singularity.TargetT.JungLocalUniformizationFour` (the statement)
+Node: SG00000082 · Lean: `Singularity.TargetT.JungLocalUniformizationFour` (the statement), `Singularity.TargetT.jungLocalUniformizationFour_of_descent` (the proof from (A13), the theorem of Nagata and Steps 1 to 5 as named hypotheses)
 
 The proof uses (A3) to (A10), (A13) and (A16) to (A18) of the Setting, Lemma 3.21.6, Lemma 3.69.2, Lemma 3.69.4 and [Cut09, Theorem 4.1]: a noetherian local ring of dimension $d$ with an infinite residue field has a system of parameters $x_1, \dots, x_d$ with $e((x)) = e(\mathfrak m)$ [ZS2, VIII.10, Theorem 22]. By Lemma 3.21.2, Theorem 3.69.5 contains Theorem 3.21.7.
 
@@ -166,6 +166,8 @@ The file `Singularity/Valuation/TargetT.lean` of the Lean library has the namesp
 
 The hypotheses are the inputs that Section 3.21 names as hypotheses (3.21.3 and 3.21.4), [Cut09, Theorem 4.1] and the local monomialization. Some of them are theorems, but their proofs are long and not in Mathlib, so they are named. The facts (A3) to (A10), (A13) and (A16) to (A18) are standard facts of commutative algebra. They are not stated in Lean, and the docstring of the file lists them.
 
+The file `Singularity/Valuation/TargetTProof.lean` proves the frame of the proof of Theorem 3.69.5. The theorem `jungLocalUniformizationFour_of_descent` gives `JungLocalUniformizationFour` from three further named statements of type `Prop`: `ResidueFieldRefinementInDim` is (A13), `MultiplicityOneRegularInDim` is (A4) and (A5) (the theorem of Nagata) for the center of a valuation with residue field $k$, and `JungDescentStepFour` is Steps 1 to 5 (a normal center with $1 < e(S) < p$ has a normal affine model whose center has a smaller multiplicity). The first two are published theorems. The library does not prove `JungDescentStepFour`. The file proves the reduction (`hasRegularCenter_of_le`, with the theorem of Serre `Singularity.Algebra.isRegularLocalRing_localization`), the closed point of Step 0 (`isMaximal_valuationCenter_of_hasResidueFieldBase`), Step 0 with the bound of Albanese (`exists_center_multiplicity_le_of_albanese`), the induction on $e(S)$ (`hasRegularCenter_of_descent` and `weakLocalUniformizationInDim_four_of_descent`), Step 2 (`exists_monomial_of_localMonomialization`), the field theory of Steps 3 and 5 (`finrank_adjoin_simple_le_of_isScalarTower` and `irreducible_X_pow_sub_C_iff_not_mem`), the inequality of Step 5 (`step5_multiplicity_lt`) and the induction of Lemma 3.69.2. The results for Steps 2, 3 and 5 are not used by the main theorem, and they do not make `JungDescentStepFour` smaller.
+
 The theorems `resolution_of_jung_four` (Corollary 3.21.9) and `regularModification_of_jung_four` (with Theorem 3.24.4) apply these hypotheses, and `resolutionAlgClosedInDim_of_resolutionInDim` passes from all fields to algebraically closed fields. The library proves Lemma 3.21.13 for one form over a domain of characteristic $p$, for polynomials and not for power series (`exists_linear_coeff_ne_zero_iff` and `exists_linear_coeff_ne_zero_of_not_dvd`), the identities of Examples 3.21.10 and 3.21.14 (`hermitian_pow_identity`, `hermitian_sum_identity` and `example_3_21_14_identity`), and the combinatorial part of Lemma 3.69.2 (`exists_minimal_subset`, `prod_pow_blowup` and `remainder_sum_lt`). The file does not prove Theorem 3.69.5, and the regular system of parameters in Lemma 3.69.2 is not in Lean.
 
 ### The place on the map
@@ -176,7 +178,7 @@ The section belongs to the track TT of Target T, as Section 3.21 does. It does n
 
 1. $\mathrm{LM}_4$ of Definition 3.69.1, and $\mathrm{Emb}(\mathbb P^4)$, for each $p$ [O].
 2. Conjecture 3.21.8, patching without a finite set [O]. No proof by patching is known, also in characteristic 0.
-3. A Lean proof of Theorem 3.69.5 from its hypotheses [O]. It needs the theory of multiplicities (A3, A4, A18), completions of excellent rings (A5, A6, A7, A10, A16) and ramification (A8, A9), and most of it is not in Mathlib.
+3. A Lean proof of Theorem 3.69.5 from its hypotheses [O]. The theorem `Singularity.TargetT.jungLocalUniformizationFour_of_descent` reduces it to `ResidueFieldRefinementInDim`, `MultiplicityOneRegularInDim` and `JungDescentStepFour` (Steps 1 to 5). The open part is `JungDescentStepFour`. It needs the theory of multiplicities (A3, A4, A18), completions of excellent rings (A5, A6, A7, A10, A16) and ramification (A8, A9), and most of it is not in Mathlib.
 4. Problem 9.9 in its literal form [O]. The test of Proposition 3.69.10 finds no failure of maximal contact in the sense of Hironaka. It is limited to small $p$, to $\Theta = 16$, and to point blowups that the programs choose at random, not to the centers of the algorithm.
 
 ### Status
