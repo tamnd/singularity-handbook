@@ -220,7 +220,7 @@ So $V$ is transcendental over $B$, $F^h = B(V)^h$, $F^h | B$ is immediate, and $
 - (B4) holds: the Hahn field $H_G$ with Lemma 4.2.17 and the embedding of Lemma 5.4.2, part 2.
 - (B5) fails: $G$ need not be free. Lemma 5.4.5 replaces Lemma 4.5.4, with the degree $|G/n_0G|$, Lemma 5.4.7 uses the cosets $\tilde a + G$, and step (c) of Proposition 5.4.10 uses the elements $x^{g/n_0}$.
 - (B6) holds.
-- (B7) is not needed. Theorem 5.3.8 has instances for $m = 1$ (Remark 5.3.10). Lemma 5.4.3 replaces Lemma 4.5.9: it is the port of Lemma 4.5.18, which needs no $m \ge 2$ and no Lemma 3.52.12. Also Section 5.5 uses Proposition 3.50.7 in place of Lemma 3.52.12 and Theorem 3.52.13.
+- (B7) is not needed. Theorem 5.3.8 has instances for $m = 1$ (Remark 5.3.10). Lemma 5.4.3 replaces Lemma 4.5.9: it is the port of Lemma 4.5.18, which needs no $m \ge 2$ and no Lemma 3.52.12. Also Section 5.5 uses HR($F$), with Corollary 5.14.6 or Theorem 5.13.11 in step (vi) of the proof of Theorem 5.1.1, in place of Lemma 3.52.12 and Theorem 3.52.13. An earlier text used Proposition 3.50.7 there.
 - (B8) holds: $F^h | B$ is immediate (Lemma 3.55.14, part 1).
 
 ### What this section does not prove
