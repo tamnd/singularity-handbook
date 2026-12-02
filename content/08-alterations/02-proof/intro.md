@@ -2,7 +2,7 @@
 
 This chapter explains the proof of Theorem 1.2.1. The proof is an induction on the dimension. A variety of dimension $d$ is fibred, after a modification, over a variety of dimension $d - 1$ with fibres of dimension 1. The family of curves is made stable over a dense open subset of the base. The moduli of stable pointed curves then extend the family to a stable curve over an alteration of the base. The induction hypothesis makes the base regular and the discriminant a divisor with strict normal crossings. At the end, the total space is a semistable curve over a regular base, and explicit blowups make it regular.
 
-Section 2.1 studies semistable curves and proves the local computations of the blowups. Section 2.2 states the theorems on stable curves and their moduli that the proof uses, and it proves the extension of a family of curves after an alteration of the base from a named hypothesis on the moduli. Section 2.3 gives the reductions and the fibration in curves. Section 2.4 gives the extension of the family, the induction, and the last blowups. We follow [dJ96, Sections 3 and 4] and use its numbering in the references.
+Section 2.1 studies semistable curves and proves the local computations of the blowups. Section 2.2 states the theorems on stable curves and their moduli that the proof uses, and it proves the extension of a family of curves after an alteration of the base from a named hypothesis on the moduli. Section 2.3 gives the reductions and the fibration in curves. Section 2.4 gives the extension of the family, the induction, and the last blowups. We follow [dJ96, Sections 3 and 4] and use its numbering in the references. Example 2.3.6 runs the whole induction for one family of plane cubics over a curve, with equations. Each section ends with exercises with hints. The reader needs the commutative algebra of [AM69] and the schemes of [Har, Chapter II], and the chapter cites the other standard results with their tags in the Stacks project [Stacks].
 
 ### The structure of the proof
 
@@ -11,7 +11,7 @@ The table lists the steps of the proof in order. The column "Here" says whether 
 | Step | Content | Here |
 |---|---|---|
 | 1 | An alteration of $X$ is enough: Lemma 2.3.1, and $Z$ may be enlarged: Lemma 2.3.2 | Proved: Lemmas 2.3.1 and 2.3.2 |
-| 2 | Reductions: $k$ algebraically closed, $X$ projective, $Z$ a divisor, $X$ normal | Proved: Steps 1 to 4 of Section 2.3, with the limit theorems of [EGA4] and Chow's lemma |
+| 2 | Reductions: $k$ algebraically closed, $X$ projective, $Z$ a divisor, $X$ normal | Proved: Steps 1 to 4 of Section 2.3, with the limit theorems of [EGA4, Section 8] and Chow's lemma |
 | 3 | A fibration $X \to \mathbb{P}^{d-1}_k$ in curves after a blowup of points | Proved modulo the general position facts (A) and (B): Lemma 2.3.3, from [dJ96, Lemma 4.11] |
 | 4 | Connected fibres by the Stein factorization | Proved: Section 2.3, which de Jong cites in [dJ96, 4.12] |
 | 5 | Three marked smooth points on each component of each fibre | Cited: Lemma 2.3.4, from [dJ96, Lemma 4.13] |

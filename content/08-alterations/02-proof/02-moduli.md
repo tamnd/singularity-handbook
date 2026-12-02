@@ -1,16 +1,20 @@
 ---
 title: Stable curves and their moduli
 nodes: [SG0000001K, SG0000004G, SG0000004H, SG0000004J]
-sources: [dJ96, DM69, Knu83, Lan02]
+sources: [dJ96, DM69, Knu83, Lan02, Stacks, Har]
 status: drafted
 drafted_by: writer
 reviewed_by: []
 ---
 ## Stable curves and their moduli
 
+*Why moduli.* Section 2.3 produces a family of smooth curves with marked points over a dense open subset $U$ of a base $Y$. The fibres over the points of $Y \setminus U$ can be bad: cusps, multiple components, or no fibre at all. To finish the proof we need a family over all of $Y$ whose fibres are nodal curves. The moduli space of stable curves is the tool for this: a family over $U$ is a map from $U$ to the moduli space, and a proper moduli space lets us extend the map. Example 2.2.7 shows the price: the map extends only after an alteration of $Y$.
+
 The proof of de Jong uses one deep input from outside resolution theory: the moduli of stable pointed curves. This section states what is used. We do not prove these theorems. Instead we isolate the part that the proof needs as a named hypothesis, Hypothesis 2.2.5, and we prove the step of [dJ96, 4.17] from it. So the proof of Theorem 1.2.1 in this volume is a proof modulo Hypothesis 2.2.5 and the other cited results, and the hypothesis is the single place where the moduli enter.
 
 ### Stable pointed curves
+
+*Why stability.* A family of smooth curves over a punctured disc has many nodal limits, because one can always blow up a point of a special fibre and get a new limit. Stability is the condition that picks one limit: it forbids the components that a blowup creates, the projective lines with too few special points. With this condition the limit is unique, and this uniqueness is what Example 2.2.7 and Section 2.4 use.
 
 Let $\bar k$ be an algebraically closed field. A *nodal curve* over $\bar k$ is a connected proper curve over $\bar k$ whose singular points are ordinary double points. Its genus is the arithmetic genus $\dim H^1(C, \mathcal{O}_C)$.
 
@@ -22,13 +26,15 @@ The condition says that each component has enough special points to have only fi
 
 Node: SG0000004G · Lean: none yet
 
-For $n = 0$ and $g \ge 2$ this is [DM69]. For pointed curves it is [Knu83]. The properness of $\overline{\mathcal{M}}_{g,n}$ contains the stable reduction theorem: over a discrete valuation ring $R$ with fraction field $K$, a smooth $n$-pointed curve of genus $g$ over $K$ extends, after a finite extension of $K$ and the base change to a localization of the integral closure of $R$, to a stable $n$-pointed curve, and the extension is unique up to a unique isomorphism. For $g \ge 2$ and $n = 0$ this is the stable reduction theorem of [DM69].
+For $n = 0$ and $g \ge 2$ this is [DM69], and a complete proof is in [Stacks, Tag 0E9C]. For pointed curves it is [Knu83]. The properness of $\overline{\mathcal{M}}_{g,n}$ contains the stable reduction theorem: over a discrete valuation ring $R$ with fraction field $K$, a smooth $n$-pointed curve of genus $g$ over $K$ extends, after a finite extension of $K$ and the base change to a localization of the integral closure of $R$, to a stable $n$-pointed curve, and the extension is unique up to a unique isomorphism. For $g \ge 2$ and $n = 0$ this is the stable reduction theorem [DM69, Corollary 2.7], and the uniqueness is [Stacks, Tag 0E97]. A proof of the existence is in [Stacks, Tag 0E98].
 
 **Example 2.2.3 (four points on a line).** Let $g = 0$ and $n = 4$. Over $U = \mathbb{P}^1_k \setminus \{0, 1, \infty\}$, with coordinate $\lambda$, take the curve $\mathbb{P}^1_U = U \times \mathbb{P}^1$ with coordinate $x$ on the second factor, and the four sections $x = 0$, $x = 1$, $x = \infty$ and $x = \lambda$. This is a smooth $4$-pointed curve of genus 0 over $U$. The trivial extension $\mathbb{P}^1 \times \mathbb{P}^1 \to \mathbb{P}^1_\lambda$ is not stable over $\lambda = 0$: there the sections $x = 0$ and $x = \lambda$ meet at the point $(0, 0)$. Let $X$ be the blowup of $\mathbb{P}^1 \times \mathbb{P}^1$ at the three points $(0, 0)$, $(1, 1)$ and $(\infty, \infty)$, with coordinates $(\lambda, x)$. Near $(0, 0)$ the two sections are the smooth curves $x = 0$ and $x = \lambda$, with different tangent lines, so their strict transforms meet the exceptional curve at two different points. The function $\lambda$ vanishes to order 1 at $(0, 0)$, so the fibre of $X$ over $\lambda = 0$ is the strict transform of the line $\lambda = 0$ plus the exceptional curve. These are two projective lines that meet transversally at one point. The first one carries the points $x = 1$ and $x = \infty$, the second one carries the points $x = 0$ and $x = \lambda$, and each of them has three special points. The points $\lambda = 1$ and $\lambda = \infty$ are the same after a change of coordinates. So $X \to \mathbb{P}^1_\lambda$ is a stable $4$-pointed curve of genus 0 over $\mathbb{P}^1_\lambda$ that extends the family over $U$. It is flat, because $X$ is an integral regular surface and $\mathbb{P}^1_\lambda$ is a regular curve. In this example the base needs no alteration; the total space needs a modification.
 
 The example shows one feature of the general case. To extend a family of curves, one must change the total space and not only the base. In the general case one must also alter the base, because the extension exists only after a finite extension of the function field. The level structures below make the moduli a scheme, and then the extension comes from the closure of a graph.
 
 ### Level structures and the moduli scheme
+
+*Why level structures.* The stack $\overline{\mathcal{M}}_{g,n}$ is not a scheme, because some curves have automorphisms. Example 2.2.7 shows such an automorphism, of order 6. A level structure is extra data that no nontrivial automorphism preserves. With it the moduli problem has a fine moduli scheme, and the closure of a graph in a projective scheme gives the extension. The cost is a finite cover of the base, and this cover is the alteration of the base.
 
 Let $\ell$ be a prime number and let $T$ be a scheme over $\mathbb{Z}[1/\ell]$. Let $C \to T$ be a smooth proper curve with geometrically connected fibres of genus $g$. A *level-$\ell$ structure* on $C/T$ is an isomorphism of group schemes over $T$ from the constant group $(\mathbb{Z}/\ell)^{2g}_T$ to the $\ell$-torsion $\operatorname{Pic}^0_{C/T}[\ell]$ of the Jacobian. For $g = 0$ there is exactly one level-$\ell$ structure.
 
@@ -97,6 +103,8 @@ The automorphism $b$ of the special fibre in this example has order 6. Automorph
 
 ### The Galois group of the level cover
 
+*Why the Galois group.* Chapter 3 needs alterations that are Galois, that is, quotients by a finite group. The next lemma shows that the alteration of Proposition 2.2.6 is Galois, and it bounds its degree by the order of a finite linear group. This bound is the only control of the degree that the proof gives.
+
 The alteration of Proposition 2.2.6 has a natural group of symmetries. Let $G = \operatorname{GL}_{2g}(\mathbb{F}_\ell)$, the automorphism group of $(\mathbb{Z}/\ell)^{2g}$. It acts on the level-$\ell$ structures by composition: for $g_0 \in G$ and a level structure $\lambda$, the composite $\lambda \circ g_0$ is again a level structure. This gives an action of $G$ on $L = L(C/U)$ over $U$.
 
 **Lemma 2.2.9.** In the proof of Proposition 2.2.6, let $W$ be a connected component of $L = L(C/U)$, and let $H$ be the subgroup of the elements of $G$ that map $W$ to itself. Then $k(W)$ is a Galois extension of $k(U)$ with group $H$, and $Y'' \to Y$ is a finite separable Galois alteration with group $H$ in the sense of Definition 3.1.3.
@@ -113,7 +121,7 @@ The order of $H$ divides $|\operatorname{GL}_{2g}(\mathbb{F}_\ell)| = \prod_{i=0
 
 ### Semistable reduction in an example
 
-The next example carries out the two steps of the proof for a family of curves over a curve: first an alteration of the base gives a stable model, and then blowups as in Example 2.1.6 make the total space regular.
+*Why this example.* The proof of Proposition 2.2.6 is abstract, and here each object has an equation. The next example carries out the two steps of the proof for a family of curves over a curve: first an alteration of the base gives a stable model, and then blowups as in Example 2.1.6 make the total space regular.
 
 **Example 2.2.10 (the Legendre family and its twist).** Let $k$ be an algebraically closed field of characteristic different from 2. Let $Y = \mathbb{A}^1_k = \operatorname{Spec} k[t]$, let $R = k[t]_{(t)}$ and let $K = k(t)$.
 
@@ -137,6 +145,13 @@ For claim (a), we use the argument of Example 2.2.7 with $\zeta = -1$. Assume th
 
 *The degree.* The alteration of the base is $Y' = \operatorname{Spec} k[s] \to Y$, $t = s^2$. It has degree 2, and it is generically étale because the characteristic is not 2. Its degree is prime to the characteristic. The map $[x : y' : z] \mapsto [sx : y' : sz]$ from $W$ to the closure of $C$ in $\mathbb{P}^2_Y$ is only a rational map. It is not defined at the point $x = z$, $y' = 0$ of the closed fibre, because there all three coordinates vanish. On the regular model it becomes a morphism after blowups of points, since the model is a regular surface. The result is an alteration of the closure of $C$ of degree $[K' : K] = 2$. So in this example the alteration of the proof of Theorem 1.2.1 has degree 2. In general the degree of the base alteration comes from the level structure of Hypothesis 2.2.4, as in Lemma 2.2.9, and it need not be prime to the characteristic.
 
+### Exercises
+
+1. (Count the special points.) Let $\bar k$ be algebraically closed. Decide which of the following are stable pointed curves in the sense of Definition 2.2.1: (a) $\mathbb{P}^1$ with the three points $0, 1, \infty$; (b) two projective lines that meet in one ordinary double point, with two marked points on the first line and one on the second; (c) the nodal cubic $y^2 = x^2(x + 1)$ of Example 1.2.8 with the marked point $[0 : 1 : 0]$; (d) the same cubic with no marked point. Hint: count the special points on the normalization of each component. In (b) the second line has only 2 special points. In (c) the normalization is $\mathbb{P}^1$ with the two points over the node and the marked point. In (d) we have $2g - 2 + n = 0$.
+2. (Stable curves of genus 0 with four points.) Let $\bar k$ be algebraically closed. Show that a stable 4-pointed curve of genus 0 over $\bar k$ is either $\mathbb{P}^1$ with four distinct points, or two projective lines that meet in one node, with two marked points on each line. Show that there are three curves of the second kind up to isomorphism, one for each way to split $\{1, 2, 3, 4\}$ into two pairs, and match them with the fibres of Example 2.2.3 over $\lambda = 0, 1, \infty$. Hint: the arithmetic genus of a nodal curve is the sum of the genera of the normalizations of its components plus the first Betti number of its dual graph. So the components are projective lines and the dual graph is a tree. A component that is a leaf of the tree has one node, so it needs at least two marked points.
+3. (A quartic twist.) Let $k$ be algebraically closed with $\operatorname{char} k \ne 2$. Over $U = \mathbb{A}^1_k \setminus \{0\}$ let $C$ be the curve $y^2 z = x^3 - t x z^2$ with the section $[0 : 1 : 0]$. Show that $C$ is a smooth 1-pointed curve of genus 1 over $U$, that it has a smooth model after the base change $t = s^4$, and that it has no stable model over $k[t]_{(t)}$. Hint: follow Example 2.2.7. The substitution $x = s^2 x'$, $y = s^3 y'$ gives $y'^2 z = x'^3 - x' z^2$. Use a primitive fourth root of unity $\zeta$. The automorphism $b$ restricts on the closed fibre to $(x', y') \mapsto (-x', \zeta y')$, which has order 4.
+4. (Why $\ell \ge 3$.) Let $k$ be algebraically closed with $\operatorname{char} k \ne 2$, let $\lambda \in k \setminus \{0, 1\}$, and let $E$ be the curve $y^2 = x(x - 1)(x - \lambda)$ with the origin $o = [0 : 1 : 0]$. Show that the points of order 2 of $E$ are $(0, 0)$, $(1, 0)$ and $(\lambda, 0)$, and that the automorphism $\iota \colon (x, y) \mapsto (x, -y)$ fixes $o$ and each point of order 2. Deduce that $\iota$ preserves each level-2 structure on $(E, o)$, so that a moduli problem of 1-pointed curves of genus 1 with a level-2 structure has no universal object with unique isomorphisms as in part 2 of Hypothesis 2.2.4. Hint: in the group law with origin $o$ the inverse of $(x, y)$ is $(x, -y)$, because the vertical line through $(x, y)$ meets $E$ at $o$ [Har, Section IV.4]. A point $P \ne o$ has order 2 exactly when $P = -P$. For the last part, compose the isomorphism of part 2 with $\iota$.
+
 ### Notes and references
 
-The stable reduction theorem and the irreducibility of the moduli of curves are the main results of [DM69]. The stacks of stable pointed curves are constructed in [Knu83]. De Jong summarizes what he uses in [dJ96, 2.24]. Hypothesis 2.2.5 is the form that a Lean formalization of Theorem 1.2.1 would assume; Chapter 4 discusses this. Nothing of this section is in Lean.
+The stable reduction theorem and the irreducibility of the moduli of curves are the main results of [DM69]. The Stacks project proves the stable reduction theorem and the properness of $\overline{\mathcal{M}}_g$ for $g \ge 2$ [Stacks, Tag 0E8C and Tag 0E9C]. The stacks of stable pointed curves are constructed in [Knu83]. De Jong summarizes what he uses in [dJ96, 2.24]. Hypothesis 2.2.5 is the form that a Lean formalization of Theorem 1.2.1 would assume; Chapter 4 discusses this. Nothing of this section is in Lean.
