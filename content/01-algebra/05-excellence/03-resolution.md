@@ -1,7 +1,7 @@
 ---
 title: Excellence and resolution
 nodes: [SG0000000K, SG0000001V]
-sources: [EGA4-7, Nag62, Tem08, Lip78, CP19, Mat]
+sources: [EGA4-7, Nag62, Tem08, Lip78, CP19, Mat, Stacks]
 status: drafted
 drafted_by: writer
 reviewed_by: []
@@ -9,6 +9,8 @@ reviewed_by: []
 ## Excellence and resolution
 
 This section relates excellence to resolution of singularities. Openness of the regular locus is a necessary condition for resolution, and it holds for quasi-excellent schemes (Theorem 5.3.3). Grothendieck proved that resolution for all integral schemes of finite type over a Noetherian scheme $X$ implies that $X$ is quasi-excellent (Theorem 5.3.6). The example of Nagata at the end of the section is a discrete valuation ring that is not quasi-excellent.
+
+*Why this section.* The later volumes state resolution for quasi-excellent or excellent schemes. Volume 4 proves the theorem of Lipman for excellent surfaces (Volume 4, Chapter 2), Volume 6 states the theorems on threefolds for quasi-excellent schemes (Volume 6, Section 1.1), and Volume 3 uses the openness of the regular locus, Theorem 5.3.3, in the proof of local uniformization (Volume 3, Section 4.1). This section explains why these hypotheses are the right ones. The openness of the regular locus holds for quasi-excellent schemes, and resolution forces it (Corollary 5.3.5). The theorem of Grothendieck says more: resolution forces quasi-excellence (Theorem 5.3.6). The examples of Nagata show the failures outside this class: a local domain $D$ whose normalization is not finite (Example 5.3.9) and whose completion is not reduced (Example 5.3.10). For comparison, Example 5.3.11 shows the normalization of an excellent curve, which is finite and is a resolution.
 
 ### Quasi-excellent schemes
 
@@ -54,7 +56,7 @@ The proofs do not use that $\pi$ is proper. Grothendieck proved that resolution 
 
 Lean: none yet
 
-This is in [EGA4-7, Section 7.9], where Grothendieck states it with a weaker hypothesis: it is sufficient to ask for the resolution of the integral schemes $X'$ that are finite over $X$. We state the theorem in the form above, which follows from the statement of Grothendieck. The proof of the J-2 property is Corollary 5.3.5. The proof of the G-ring property is longer.
+This is [EGA4-7, (7.9.5)], where Grothendieck states it with a weaker hypothesis: it is sufficient to ask for the resolution of the integral schemes $X'$ that are finite over $X$. We state the theorem in the form above, which follows from the statement of Grothendieck. The proof of the J-2 property is Corollary 5.3.5. The proof of the G-ring property is longer.
 
 By Theorem 5.3.6, the quasi-excellent schemes form the largest class of locally Noetherian schemes, stable under morphisms of finite type, in which each integral scheme has a resolution. Grothendieck suggested that each quasi-excellent scheme has a resolution [EGA4-7, Section 7.9]. This is known in these cases:
 
@@ -76,7 +78,7 @@ Let $a \in R$ be nonzero, and take $L$ with $a \in L[[x]]$. Then $a = x^n u$ wit
 
 Let $K = R[1/x]$ be the field of fractions of $R$. Since $[k : k^p] = \infty$, we can choose $b_1, b_2, \dots \in k$ such that $b_{i+1} \notin k^p(b_1, \dots, b_i)$ for each $i$. Let $f = \sum_i b_i x^i \in k[[x]]$. Each element of $K$ lies in $L((x))$ for some finite extension $L$ of $k^p$, and then its coefficients lie in $L$. The degrees $[k^p(b_1, \dots, b_i) : k^p]$ have no bound, so no finite extension $L$ contains all the $b_i$. Thus $f \notin K$. But $f^p = \sum_i b_i^p x^{ip}$ lies in $B \subseteq R$.
 
-Let $c = f^p \in K$. Since $f \notin K$, the polynomial $T^p - c$ has no root in $K$, so it is irreducible over $K$, and $K' = K[T]/(T^p - c)$ is a finite field extension of $K$. The generic formal fibre of $R$ is $F = \hat{R} \otimes_R K = k[[x]][1/x] = k((x))$. Then
+Let $c = f^p \in K$. The polynomial $T^p - c$ is irreducible over $K$. Indeed, over $F$ it is $(T - f)^p$. So a monic factor over $K$ of degree $j$ with $0 < j < p$ is $(T - f)^j$, by unique factorization in $F[T]$, and its constant term $\pm f^j$ is in $K$. Since $f^p = c \in K$ and $j$ is prime to $p$, we can write $1 = uj + vp$ with integers $u, v$, and $f = (f^j)^u (f^p)^v \in K$. This is false, because $f \notin K$. Thus $K' = K[T]/(T^p - c)$ is a finite field extension of $K$. The generic formal fibre of $R$ is $F = \hat{R} \otimes_R K = k[[x]][1/x] = k((x))$. Then
 $$F \otimes_K K' = F[T]/(T^p - c) = F[T]/((T - f)^p),$$
 because $f \in F$ and $\operatorname{char} F = p$. The element $T - f$ is nilpotent and not $0$. So $F \otimes_K K'$ is not reduced, and it is not a regular ring. Thus $F$ is not geometrically regular over $K$. $\square$
 
@@ -100,10 +102,35 @@ The image of $z$ is the class of $T - f$. This class is not $0$, because the cla
 
 **Example 5.3.9 (a normalization that is not finite).** Let $D = R[f] \subseteq K'$. Since $f$ is integral over $R$, the ring $D$ is a finite $R$-module, so $D$ is a Noetherian domain, and $\dim D = 1$ [AM69, Theorem 5.11]. Each $y \in D$ has $y^p \in R$, so the argument of Step 1 shows that $D$ is local. The field of fractions of $D$ is $K'$. An element of $K'$ is integral over $D$ if and only if it is integral over $R$, because $D$ is integral over $R$ [AM69, Corollary 5.4]. So the normalization of $D$ is $R'$. If $R'$ were a finite $D$-module, then it would be a finite $R$-module, since $D$ is a finite $R$-module. By Proposition 5.3.8, this is not the case.
 
-Thus $D$ is a Noetherian local domain of dimension $1$ whose normalization is not finite. It is finite over the discrete valuation ring $R$. For $X = \operatorname{Spec} D$, the proof of Theorem 2.5.6 fails at Proposition 2.5.4: the normalization of $X$ is not a finite morphism. This does not show that $X$ has no resolution, and we do not claim it. The example shows that the theorem of Noether (Theorem 2.4.7) needs a hypothesis such as finite type over a field.
+Thus $D$ is a Noetherian local domain of dimension $1$ whose normalization is not finite. It is finite over the discrete valuation ring $R$. For $X = \operatorname{Spec} D$, the proof of Theorem 2.5.6 fails at Proposition 2.5.4: the normalization of $X$ is not a finite morphism. This alone does not show that $X$ has no resolution. Exercise 4 shows that no finite birational morphism from a regular scheme resolves $X$. The example shows that the theorem of Noether (Theorem 2.4.7) needs a hypothesis such as finite type over a field.
 
 Lean: `Singularity.Algebra.not_finite_of_not_finite_of_finite`, `Singularity.Algebra.not_finite_integralClosure_adjoin_of_tmul_pow` (the last step, with the hypotheses of the abstract form of Proposition 5.3.8). `Singularity.Algebra.nagataRing_not_finite_integralClosure_adjoin` (the example for the ring of Nagata). `Singularity.Algebra.nagataRingAdjoin_isLocalRing_ringKrullDim` ($D$ is a Noetherian local domain of dimension $1$, and the integral closure of $D$ is not a finite $D$-module).
 
+### Worked examples
+
+**Example 5.3.10 (a local domain whose completion is not reduced).** We keep the notation of Example 5.3.9: $D = R[f]$, with $c = f^p \in R$ and $\hat{R} = k[[x]]$.
+
+*The ring $D$.* The map $R[T]/(T^p - c) \to D$ with $T \mapsto f$ is surjective. The ring $R[T]/(T^p - c)$ is a free $R$-module with basis $1, T, \dots, T^{p-1}$, so it is a subring of $K[T]/(T^p - c)$, and the map $K[T]/(T^p - c) \to K'$ is an isomorphism by Example 5.3.7. Thus $D \cong R[T]/(T^p - c)$, and $D$ is a free $R$-module of rank $p$.
+
+*The topology.* Let $\mathfrak{m}_D$ be the maximal ideal of $D$. The ring $D/xD$ is a local $k$-algebra of dimension $p$, so its maximal ideal is nilpotent, and $\mathfrak{m}_D^N \subseteq xD$ for some $N$. Also $xD \subseteq \mathfrak{m}_D$. So $\mathfrak{m}_D^{Nn} \subseteq x^n D \subseteq \mathfrak{m}_D^n$ for each $n$, and the $\mathfrak{m}_D$-adic completion of $D$ is $\varprojlim D/x^n D$, as in Step 2 of the proof of Proposition 5.3.8.
+
+*The completion.* By Theorem 4.2.6, applied to the finite $R$-module $D$,
+$$\hat{D} = \hat{R} \otimes_R D = k[[x]][T]/(T^p - c) = k[[x]][T]/((T - f)^p),$$
+because $f \in k[[x]]$ and $\operatorname{char} k = p$. This ring is a free $k[[x]]$-module with basis $1, T, \dots, T^{p-1}$. So the class of $T - f$ is not $0$, but its $p$-th power is $0$. Thus $\hat{D}$ is not reduced, although $D$ is a domain. In the language of Nagata, $D$ is analytically ramified.
+
+*Consequence.* By Theorem 5.1.7, part 3, a reduced local G-ring has a reduced completion. So $D$ is not a G-ring, and $D$ is not quasi-excellent.
+
+**Example 5.3.11 (the normalization of the node is a resolution).** Let $k$ be a field with $\operatorname{char} k \ne 2$, and let $A = k[x, y]/(y^2 - x^2 - x^3)$. The ring $A$ is of finite type over $k$, so it is excellent by Corollary 5.2.9. Let $t = y/x$ in the field of fractions of $A$. Then $t^2 = y^2/x^2 = 1 + x$, so $t$ is integral over $A$, and
+$$x = t^2 - 1, \qquad y = tx = t^3 - t.$$
+So $A \subseteq A[t] = k[t]$, and $k[t]$ is a finite $A$-module generated by $1$ and $t$. The ring $k[t]$ is integrally closed, so it is the normalization of $A$. Over the open set $D(x)$ the map is an isomorphism, because $t = y/x \in A[1/x]$ gives $A[1/x] = k[t][1/(t^2 - 1)]$. The fibre over the origin is $k[t]/(x, y) = k[t]/(t^2 - 1)$, which has the two points $t = 1$ and $t = -1$. They are the two branches of Example 4.3.5: near $t = 1$ we have $t = \sqrt{1 + x} = u$, so $y = xu$. Thus $\operatorname{Spec} k[t] \to \operatorname{Spec} A$ is finite, birational, and $k[t]$ is regular. It is a resolution of the node. For Nagata's ring $D$ the same construction fails, because the normalization is not finite.
+
 ### Notes and references
 
-Theorem 5.3.3 for excellent rings is in [EGA4-7, Section 7.8], and the discussion of resolution and excellence is [EGA4-7, Section 7.9]. The example of Nagata is in [Nag62, Appendix]. Matsumura gives the excellent rings and examples of this kind in [Mat, Section 32]. The results of Temkin, Lipman, and Cossart and Piltant are the cases of the conjecture of Grothendieck that Volume 0 lists. The openness of the regular locus of a variety over any field is in the Lean library of the project (Theorem 1.9.5), so the node SG0000000K is proved. Its case of characteristic $0$ is Theorem 1.8.12.
+Theorem 5.3.3 for excellent rings is in [EGA4-7, Section 7.8], and the discussion of resolution and excellence is [EGA4-7, Section 7.9]. The example of Nagata is [Nag62, Appendix, Example 3], a local domain of dimension $1$ whose normalization is not finite. The Stacks project gives the rings $R$ and $D$ of Examples 5.3.7 and 5.3.9 with $[k : k^p] = \infty$: the completion of $D$ is not reduced [Stacks, Tag 00PB], and $R$ is not N-2 [Stacks, Tag 09E1]. Quasi-excellent rings are Nagata rings [Stacks, Tag 07QV]. Matsumura gives the excellent rings and examples of this kind in [Mat, Section 32]. The results of Temkin, Lipman, and Cossart and Piltant are the cases of the conjecture of Grothendieck that Volume 0 lists. The openness of the regular locus of a variety over any field is in the Lean library of the project (Theorem 1.9.5), so the node SG0000000K is proved. Its case of characteristic $0$ is Theorem 1.8.12.
+
+### Exercises
+
+1. Let $k = \mathbb{F}_p(t_1, t_2, \dots)$. Show that $b_i = t_i$ satisfies the condition $b_{i+1} \notin k^p(b_1, \dots, b_i)$ of Example 5.3.7. Hint: $k^p = \mathbb{F}_p(t_1^p, t_2^p, \dots)$, so $k^p(t_1, \dots, t_i) = \mathbb{F}_p(t_1, \dots, t_i, t_{i+1}^p, t_{i+2}^p, \dots)$. The set $\{t_1, t_2, \dots\}$ is a $p$-basis of $k$ (Section 6.2), so $t_{i+1}$ is not in the field that the other elements of the $p$-basis generate over $k^p$.
+2. Let $k$ be a field of characteristic $p$ with $[k : k^p] < \infty$. Show that the ring $R$ of Example 5.3.7 is $k[[x]]$, so it is complete and a G-ring. Hint: $k$ itself is a finite extension $L$ of $k^p$, so $R = L[[x]]$ by the first paragraph of the proof. Use Theorem 5.1.7, part 4.
+3. Let $A = k[x, y]/(y^2 - x^3)$ and $s = y/x$. Show that $k[s]$ is the normalization of $A$, with $x = s^2$ and $y = s^3$, and that $\operatorname{Spec} k[s] \to \operatorname{Spec} A$ is an isomorphism over $D(x)$. Show that the fibre over the origin is $k[s]/(s^2)$, one point with a non-reduced fibre. Hint: follow Example 5.3.11, and compare with Example 4.3.6, where $x = t^2$ and $y = t^3$.
+4. Let $D$ be the ring of Example 5.3.9 and $K'$ its field of fractions. Show that there is no finite birational morphism $Y \to \operatorname{Spec} D$ with $Y$ regular and integral. Hint: then $Y = \operatorname{Spec} B$ with $B$ a finite $D$-algebra, and $D \subseteq B \subseteq K'$. A regular local ring is a normal domain, so $B$ is integrally closed in $K'$, and it contains the normalization $R'$ of $D$. Since $B$ is integral over $D$, also $B \subseteq R'$. So $B = R'$ is finite over $D$, which contradicts Example 5.3.9.

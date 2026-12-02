@@ -1,7 +1,7 @@
 ---
 title: Excellent rings
 nodes: [SG0000002T, SG00000030]
-sources: [EGA4, EGA4-7, Mat, Nag62]
+sources: [EGA4, EGA4-7, Mat, Nag62, Stacks]
 status: drafted
 drafted_by: writer
 reviewed_by: []
@@ -9,6 +9,8 @@ reviewed_by: []
 ## Excellent rings
 
 An excellent ring has three properties. Its formal fibres are geometrically regular (Section 5.1). The regular locus of each algebra of finite type over it is open. Its chains of prime ideals behave as for a ring of finite type over a field. This section defines the second and the third property, and then the excellent rings.
+
+*Why resolution needs excellence.* A resolution of a scheme $X$ is a proper birational morphism $Y \to X$ with $Y$ regular. For the question to be reasonable, three things must hold. First, the regular locus of $X$ must be open, so that the singular locus is a closed set that we can blow up or use as a center. This is the J-2 property. Second, the methods of resolution compute in the completions of the local rings, so the passage to the completion must keep the properties that matter, such as being reduced or normal. This is the G-ring property of Section 5.1. Third, the dimension theory must behave as for varieties, so that the dimension of a stratum is well defined and drops along the process. This is the catenary property. Grothendieck proved that the first two properties are necessary: if each integral scheme finite over $X$ has a resolution, then $X$ is quasi-excellent (Theorem 5.3.6). Nagata's local domain $D$ of Section 5.3 shows what goes wrong without excellence. It is a Noetherian local domain of dimension $1$ whose normalization is not finite (Example 5.3.9) and whose completion is not reduced (Example 5.3.10). Nagata gave a ring of this kind in [Nag62, Appendix, Example 3], and the Stacks project gives the same ring in [Stacks, Tag 00PB]. The normalization is the first step of the resolution of a curve, so this step fails for $D$. The excellent rings contain the rings of geometry (Corollary 5.2.9). Volume 4 states resolution of surfaces for excellent schemes, and Volume 6 states resolution of threefolds for quasi-excellent schemes.
 
 ### The J-2 property
 
@@ -48,7 +50,7 @@ Lean: `Singularity.Algebra.isUniversallyCatenary_of_perfectField_residueField` (
 
 *Proof.* Let $(R, \mathfrak{m}, \kappa)$ be a complete Noetherian local ring. If $R$ contains a field, then $R$ is a quotient of $\kappa[[X_1, \dots, X_e]]$ by Corollary 4.4.8. Otherwise $R$ is a quotient of $C[[X_1, \dots, X_n]]$, where $C$ is a Cohen ring, by Theorem 4.4.9. In both cases $R$ is a quotient of a regular local ring $S$: the ring $\kappa[[X_1, \dots, X_e]]$ is regular by Corollary 4.3.4, and $C[[X_1, \dots, X_n]]$ is regular because its maximal ideal $(p, X_1, \dots, X_n)$ has $n + 1$ generators and its dimension is $n + 1$. By Theorem 5.2.5, $S$ is universally catenary, so its quotient $R$ is universally catenary. $\square$
 
-A Noetherian local ring need not be catenary. Nagata constructed Noetherian local domains that are not catenary, and Noetherian local domains that are catenary but not universally catenary [Nag62, Appendix]. Such a ring is not a quotient of a regular local ring, by Theorem 5.2.5.
+A Noetherian local ring need not be catenary. Nagata constructed Noetherian local domains that are not catenary, and Noetherian local domains that are catenary but not universally catenary [Nag62, Appendix]. The Noetherian local domain that is not catenary is [Nag62, Appendix, Example 2], and the Stacks project gives it as [Stacks, Tag 02JE]. Such a ring is not a quotient of a regular local ring, by Theorem 5.2.5.
 
 ### Excellent rings
 
@@ -75,6 +77,29 @@ Lean: `Singularity.Algebra.isJ2_of_finiteType_field` (the J-2 property over a fi
 
 The part of Corollary 5.2.9 that this volume proves is the following. Let $k$ be a field and let $A$ be of finite type over $k$. Then $A$ is J-2 by Theorem 1.9.5, because a finitely generated $A$-algebra is of finite type over $k$. If $k$ has characteristic $0$, then the formal fibres of the local rings of $A$ are geometrically regular as soon as they are regular, by Proposition 5.1.2. The regularity of these formal fibres is the content of Theorem 5.1.7, part 2, and we do not prove it.
 
+### Worked examples
+
+**Example 5.2.10 (the regular locus of $\mathbb{Z}[\sqrt{-3}]$).** Let $A = \mathbb{Z}[x]/(f)$ with $f = x^2 + 3$, so $A \cong \mathbb{Z}[\sqrt{-3}]$. By Theorem 5.2.3 and Corollary 5.2.9 the set $\operatorname{Reg}(A)$ is open. We compute it. The ring $A$ is a domain of dimension $1$, and $A_{(0)} = \mathbb{Q}(\sqrt{-3})$ is a field, so the generic point is regular. A maximal ideal $\mathfrak{m}$ of $A$ is the image of a maximal ideal $\mathfrak{n} = (p, h)$ of $\mathbb{Z}[x]$, where $p$ is a prime number and $h$ is a monic polynomial whose image in $\mathbb{F}_p[x]$ is an irreducible factor of $\bar{f}$. The local ring $\mathbb{Z}[x]_\mathfrak{n}$ is regular of dimension $2$, with maximal ideal generated by $p$ and $h$. By Proposition 1.2.6, $A_\mathfrak{m} = \mathbb{Z}[x]_\mathfrak{n}/(f)$ is regular if $f \notin \mathfrak{n}^2$. If $f \in \mathfrak{n}^2$, then $\operatorname{edim} A_\mathfrak{m} = 2 > 1 = \dim A_\mathfrak{m}$, and $A_\mathfrak{m}$ is not regular.
+
+*The prime $p = 2$.* Here $\bar{f} = x^2 + 1 = (x - 1)^2$ in $\mathbb{F}_2[x]$, so $\mathfrak{n} = (2, x - 1)$. With $X = x - 1$ we get $f = X^2 + 2X + 4$, and each term is in $\mathfrak{n}^2 = (4, 2X, X^2)$. So $A$ is not regular at $(2, x - 1)$.
+
+*The prime $p = 3$.* Here $\bar{f} = x^2$, so $\mathfrak{n} = (3, x)$. The constant term of each element of $\mathfrak{n}^2 = (9, 3x, x^2)$ is divisible by $9$, and the constant term of $f$ is $3$. So $f \notin \mathfrak{n}^2$, and $A$ is regular at $(3, x)$.
+
+*The primes $p \ne 2, 3$.* The discriminant of $f$ is $-12$, which is not $0$ modulo $p$. So $\bar{f}$ has no repeated factor, and $\bar{h}$ divides $\bar{f}$ exactly once. If $f \in \mathfrak{n}^2$, then its image in $\mathbb{F}_p[x]_{(\bar{h})}$ is in $(\bar{h}^2)$, which is false. So $A$ is regular at $\mathfrak{n}$.
+
+Thus $\operatorname{Reg}(A) = \operatorname{Spec} A \setminus \{(2, x - 1)\}$, the complement of one closed point. The singular point is the point where $A$ is not integrally closed: the element $(1 + \sqrt{-3})/2$ is a root of $T^2 - T + 1$, so it is integral over $A$, but it is not in $A$. Its normalization $\mathbb{Z}[(1 + \sqrt{-3})/2]$ is a finite $A$-module, generated by $1$ and $(1 + \sqrt{-3})/2$. This finiteness holds for each excellent domain, because an excellent ring is a Nagata ring [Stacks, Tag 07QV]. It fails for Nagata's ring $D$ of Example 5.3.9.
+
+**Example 5.2.11 (catenary, but the dimension formula fails).** Let $k$ be a field and let $A = k[x, y, z]_{(x, y, z)}/(xz, yz)$, the local ring at the origin of the union of the plane $z = 0$ and the line $x = y = 0$. The ring $A$ is a quotient of the regular local ring $k[x, y, z]_{(x, y, z)}$, so it is catenary by Theorem 5.2.5. Its minimal primes are $(z)$ and $(x, y)$, with $\dim A/(z) = 2$ and $\dim A/(x, y) = 1$. So $\dim A = 2$. For $\mathfrak{p} = (x, y)$ we get
+$$\operatorname{ht} \mathfrak{p} + \dim A/\mathfrak{p} = 0 + 1 = 1 \ne 2 = \dim A.$$
+So the formula of the first step in the proof of Theorem 5.2.5 fails, and $A$ is not Cohen-Macaulay. The ring is catenary because each maximal chain from a given prime to the maximal ideal has the same length. The formula fails because $A$ has two components of different dimensions. The chains $(x, y) \subsetneq \mathfrak{m}$ and $(z) \subsetneq (y, z) \subsetneq \mathfrak{m}$ are both maximal chains of primes of $A$, but they start at different minimal primes.
+
 ### Notes and references
 
-Excellent rings are due to Grothendieck [EGA4-7, Section 7.8], who called them "anneaux excellents". Matsumura gives an account in [Mat, Section 32]. The J-2 property is the name of Matsumura; Grothendieck states it in the form that the regular locus is open for each finitely generated algebra. Nagata studied the same class of rings under another name, and he gave the examples of bad Noetherian rings in [Nag62, Appendix]. Matsumura treats the chain conditions on prime ideals, with the theorems of Ratliff on universally catenary rings, in [Mat, Section 31].
+Excellent rings are due to Grothendieck [EGA4-7, Section 7.8], with the definition [EGA4-7, (7.8.2)] and the first examples [EGA4-7, (7.8.3)]. Grothendieck called them "anneaux excellents". Matsumura gives an account in [Mat, Section 32]. The J-2 property is the name of Matsumura; Grothendieck states it in the form that the regular locus is open for each finitely generated algebra. Nagata studied the same class of rings under another name, and he gave the examples of bad Noetherian rings in [Nag62, Appendix]. Matsumura treats the chain conditions on prime ideals, with the theorems of Ratliff on universally catenary rings, in [Mat, Section 31]. In the Stacks project, the properties J-0, J-1 and J-2 are [Stacks, Tag 07P7], excellent rings are [Stacks, Tag 07QT], the examples of Theorem 5.2.3 are [Stacks, Tag 07QW], universally catenary rings are [Stacks, Tag 00NL], and a Noetherian Cohen-Macaulay ring is universally catenary by [Stacks, Tag 00NM].
+
+### Exercises
+
+1. Let $A = \mathbb{Z}[\sqrt{5}] = \mathbb{Z}[x]/(x^2 - 5)$. Show that $\operatorname{Reg}(A)$ is the complement of the closed point $(2, x - 1)$. Hint: follow Example 5.2.10. Modulo $2$ we get $x^2 - 5 = (x - 1)^2$, and with $X = x - 1$ we get $x^2 - 5 = X^2 + 2X - 4$. For $p = 5$ the constant term of $x^2 - 5$ is $-5$. The discriminant is $20$.
+2. Show that a Noetherian ring of dimension at most $1$ is catenary. Hint: between two primes $\mathfrak{p} \subsetneq \mathfrak{q}$ of a ring of dimension at most $1$ there is no third prime, so each maximal chain from $\mathfrak{p}$ to $\mathfrak{q}$ has length $1$.
+3. Show that a field is excellent, with the results of this volume only. Hint: a field is a G-ring by the remark after Definition 5.1.5. It is J-2 by Theorem 5.2.3, and it is universally catenary by Theorem 5.2.5, since it is regular.
+4. Let $B = k[x, y, z]/(xz, yz)$. Show that $B$ is catenary, and find a maximal ideal $\mathfrak{n}$ of $B$ such that $B_\mathfrak{n}$ is Cohen-Macaulay of dimension $1$. Hint: $B$ is of finite type over $k$, so it is catenary by Theorem 5.2.5. Take $\mathfrak{n} = (x, y, z - 1)$. Then $z$ is a unit in $B_\mathfrak{n}$, so $x = y = 0$ in $B_\mathfrak{n}$, and $B_\mathfrak{n} \cong k[z]_{(z - 1)}$ is regular.

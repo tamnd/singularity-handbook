@@ -1,7 +1,7 @@
 ---
 title: Completion
 nodes: []
-sources: [AM69, Mat]
+sources: [AM69, Mat, Stacks]
 status: drafted
 drafted_by: writer
 reviewed_by: []
@@ -9,6 +9,8 @@ reviewed_by: []
 ## Completion
 
 In this section $R$ is a ring and $I$ is an ideal of $R$. The completion of $R$ with respect to $I$ is the ring of the compatible systems of residues modulo the powers of $I$. For $R = k[x]$ and $I = (x)$ it is the ring $k[[x]]$ of formal power series, and for $R = \mathbb{Z}$ and $I = (p)$ it is the ring $\mathbb{Z}_p$ of $p$-adic integers. The main results are that, for a Noetherian ring, completion is exact on finitely generated modules (Proposition 4.2.5), the completion is flat (Theorem 4.2.7), and the completion is Noetherian (Theorem 4.2.9).
+
+*Why completion.* A singular point of a variety has a local ring, and the completion of this ring is a ring of formal power series modulo the equations of the variety (Section 4.3). In the completion we can do the computations of analysis without any question of convergence. We can take the square root of a unit, solve an implicit equation by the lemma of Hensel (Section 4.4) and change the coordinates by power series. So the completion shows the formal branches of a singularity, which the local ring does not show (Example 4.3.5). The structure theorem of Cohen (Section 4.4) says that a complete regular local ring that contains a field is a ring of power series. The methods of resolution use this form to write the equations of a singularity in coordinates. This section gives the general construction and the three properties of completion that make this passage possible: it is exact, it is flat and it keeps the Noetherian property.
 
 ### Inverse limits
 
@@ -84,6 +86,33 @@ Lean: `Singularity.Algebra.exists_surjective_mvPowerSeries_adicCompletion`, `Sin
 
 *Proof.* Let $S = R[X_1, \dots, X_r]$, let $J = (X_1, \dots, X_r)$, and let $\psi : S \to R$ be the map of $R$-algebras with $\psi(X_i) = a_i$. Then $\psi(J^n) = I^n$. So $\psi$ gives surjective maps $S/J^n \to R/I^n$, and the kernel of $S/J^n \to R/I^n$ is $\psi^{-1}(I^n)/J^n$. Since $\psi(J^n) = I^n$, we have $\psi^{-1}(I^n) = \ker \psi + J^n$. Thus the kernel is $K_n = (\ker \psi + J^n)/J^n$, and the map $K_{n+1} \to K_n$ is surjective, because the image of $\ker \psi$ in $K_n$ is all of $K_n$. By Lemma 4.2.3, the map $\hat{S} \to \hat{R}$ is surjective. By Example 4.2.2, $\hat{S} = R[[X_1, \dots, X_r]]$. This ring is Noetherian by the basis theorem of Hilbert for power series [Mat, Section 3]. Thus $\hat{R}$ is Noetherian. $\square$
 
+### Worked examples
+
+**Example 4.2.10 ($p$-adic expansions).** By Example 4.2.2, an element of $\mathbb{Z}_3 = \varprojlim \mathbb{Z}/3^n$ is a compatible system of residues. Each residue modulo $3^n$ has a unique representative $a_0 + a_1 3 + \dots + a_{n-1}3^{n-1}$ with digits $a_i \in \{0, 1, 2\}$, and compatibility says that the digits do not change with $n$. So an element of $\mathbb{Z}_3$ is a series $\sum_{i \ge 0} a_i 3^i$.
+
+*The inverse of $2$.* The residue $2$ is a unit modulo $3^n$, since $2$ is prime to $3$. Its inverses modulo $3, 9, 27, 81$ are $2, 5, 14, 41$: indeed $2 \cdot 2 = 1 + 3$, $2 \cdot 5 = 1 + 9$, $2 \cdot 14 = 1 + 27$ and $2 \cdot 41 = 1 + 81$. In general the inverse modulo $3^n$ is $(3^n + 1)/2 = 2 + 3 + 3^2 + \dots + 3^{n-1}$. Thus
+$$\frac{1}{2} = 2 + 3 + 3^2 + 3^3 + \dots \quad \text{in } \mathbb{Z}_3.$$
+*The element $-1$.* Since $3^n - 1 = 2(1 + 3 + \dots + 3^{n-1})$, we get $-1 = \sum_{i \ge 0} 2 \cdot 3^i$. The map $\mathbb{Z} \to \mathbb{Z}_3$ is injective by Corollary 4.1.9, but $\mathbb{Z}_3$ is much larger than $\mathbb{Z}$: it is uncountable, because the digits are arbitrary.
+
+**Example 4.2.11 (completion kills the part away from $I$).** Let $k$ be a field, let $R = k[x]$, let $I = (x)$ and let $M = k[x]/(x^2(x - 1))$.
+
+*Directly.* For $n \ge 2$ the greatest common divisor of $x^2(x - 1)$ and $x^n$ is $x^2$, so $M/I^n M = k[x]/(x^2(x - 1), x^n) = k[x]/(x^2)$. The maps of the inverse system are the identity for $n \ge 2$. Thus $\hat{M} = k[x]/(x^2)$, a vector space of dimension $2$, while $\dim_k M = 3$.
+
+*By Theorem 4.2.6.* We have $\hat{R} = k[[x]]$ and $\hat{M} = k[[x]] \otimes_R M = k[[x]]/(x^2(x - 1))$. In $k[[x]]$ the element $x - 1$ is a unit, with inverse $-(1 + x + x^2 + \dots)$. So $\hat{M} = k[[x]]/(x^2) = k[x]/(x^2)$, as before.
+
+*By Proposition 4.2.5.* The sequence $0 \to N \to M \to k[x]/(x^2) \to 0$ with $N = (x^2)/(x^2(x - 1)) \cong k[x]/(x - 1)$ is exact. By Example 4.1.13, $I^n N = N$ for each $n$, so $\hat{N} = 0$. The exact sequence of completions is $0 \to 0 \to \hat{M} \to k[x]/(x^2) \to 0$. Geometrically, $M$ lives on the two points $x = 0$ and $x = 1$ of the line, and the completion at $(x)$ keeps only the part at $x = 0$.
+
+**Example 4.2.12 (a flat completion that is not faithfully flat).** Let $R = k[x]$ and $I = (x)$. By Theorem 4.2.7, $\hat{R} = k[[x]]$ is flat over $R$. But $k[[x]] \otimes_R k[x]/(x - 1) = k[[x]]/(x - 1) = 0$, since $x - 1$ is a unit of $k[[x]]$. So $k[[x]]$ is not faithfully flat over $k[x]$. Proposition 4.3.2 shows that this cannot happen for the completion of a local ring at its maximal ideal.
+
+**Example 4.2.13 (the generators of $I$ in Theorem 4.2.9).** Let $R = k[x]$ and $I = (x^2)$, with the generator $a_1 = x^2$. The ideal $I^n = (x^{2n})$, so an element of $\hat{R} = \varprojlim k[x]/(x^{2n})$ is a sequence of polynomials $f_n$ of degree less than $2n$, such that $f_{n+1}$ and $f_n$ have the same terms of degree less than $2n$. As in Example 4.2.2 this is a power series, and $\hat{R} = k[[x]]$. The map of Theorem 4.2.9 is the map $k[x][[X]] \to k[[x]]$ with $X \mapsto x^2$, that is, $\sum_j f_j(x) X^j \mapsto \sum_j f_j(x) x^{2j}$. It is surjective, as the theorem says: for $g = \sum_i c_i x^i$ the series $\sum_j (c_{2j} + c_{2j+1}x) X^j$ maps to $g$. Its kernel contains $X - x^2$.
+
 ### Notes and references
 
-Our treatment follows [AM69, Chapter 10]. Lemma 4.2.3 is [AM69, Proposition 10.2], Proposition 4.2.5 is [AM69, Proposition 10.12], Theorem 4.2.6 is [AM69, Proposition 10.13], Theorem 4.2.7 is [AM69, Proposition 10.14], and Proposition 4.2.8 is part of [AM69, Proposition 10.15]. Atiyah and Macdonald prove Theorem 4.2.9 with the associated graded ring [AM69, Theorem 10.26]. Matsumura gives the proof with power series in [Mat, Section 8]. The completion of a ring that is not Noetherian need not be complete, and completion need not be exact for modules that are not finitely generated. We use the results only for Noetherian rings and finitely generated modules.
+Our treatment follows [AM69, Chapter 10]. Lemma 4.2.3 is [AM69, Proposition 10.2], Proposition 4.2.5 is [AM69, Proposition 10.12], Theorem 4.2.6 is [AM69, Proposition 10.13], Theorem 4.2.7 is [AM69, Proposition 10.14], and Proposition 4.2.8 is part of [AM69, Proposition 10.15]. Atiyah and Macdonald prove Theorem 4.2.9 with the associated graded ring [AM69, Theorem 10.26]. Matsumura gives the proof with power series in [Mat, Section 8]. In the Stacks project, the exactness of completion on finitely generated modules and the formula $\hat{M} = M \otimes_R \hat{R}$ are [Stacks, Tag 00MA], the flatness of $\hat{R}$ is [Stacks, Tag 00MB], and the Noetherian property of $\hat{R}$ is [Stacks, Tag 0316]. The ring $R[[x_1, \dots, x_n]]$ is Noetherian when $R$ is [Stacks, Tag 0306]. The completion of a ring that is not Noetherian need not be complete, and completion need not be exact for modules that are not finitely generated. We use the results only for Noetherian rings and finitely generated modules.
+
+### Exercises
+
+1. Show that the $(6)$-adic completion of $\mathbb{Z}$ is $\mathbb{Z}_2 \times \mathbb{Z}_3$. Deduce that the completion of a domain need not be a domain. Hint: by the Chinese remainder theorem, $\mathbb{Z}/6^n \cong \mathbb{Z}/2^n \times \mathbb{Z}/3^n$, and these isomorphisms are compatible with the maps of the inverse systems.
+2. Show that an element $\sum_i a_i p^i$ of $\mathbb{Z}_p$ is a unit if and only if $a_0 \ne 0$. Show that $1/2 = 3 + 2 \cdot 5 + 2 \cdot 5^2 + 2 \cdot 5^3 + \dots$ in $\mathbb{Z}_5$. Hint: for the first claim use part 3 of Proposition 4.2.8 and [AM69, Proposition 1.9]. For the second claim check that $2(3 + 2 \cdot 5 + \dots + 2 \cdot 5^{n-1}) = 5^n + 1$, as in Example 4.2.10.
+3. Let $(M_n)$ be a descending chain of submodules of $M$, and let $n_1 < n_2 < \dots$ be integers. Show that the natural map $\varprojlim M/M_n \to \varprojlim_j M/M_{n_j}$ is bijective. Deduce that the $I$-adic completion of a Noetherian ring depends only on the radical of $I$. Hint: for the first claim, an element of the second limit determines the class modulo $M_n$ for $n \le n_j$. For the second claim, a Noetherian ring has $(\sqrt{I})^m \subseteq I$ for some $m$, so $(\sqrt{I})^{mn} \subseteq I^n \subseteq (\sqrt{I})^n$.
+4. Let $R = k[x, y]$ and $I = (x)$. Show that $\hat{R} = k[y][[x]]$, and that $\hat{R}$ is not a local ring. Hint: apply Example 4.2.2 with $k[y]$ in place of $R$. The ideals $(x, y)$ and $(x, y - 1)$ of $\hat{R}$ are distinct, and the quotient of $\hat{R}$ by each of them is $k$.
