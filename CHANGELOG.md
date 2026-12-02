@@ -4,6 +4,14 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Section 3.70 (the gluing with control, track FP): Definition 3.70.1, Theorem 3.70.2, Corollary 3.70.3, Lemma 3.70.4, Theorem 3.70.5, Corollary 3.70.6 and Remark 3.70.7, from research notes 132 and 132a. The local ring of $V_0$ at the generic point of the surface $V(F_{13})$ of Construction 3.24.19 dominates no monoidal transform with a regular center, and a point of this kind stays in the fundamental locus of each strong pair that does not change the model near it. So each strong pair, toric or not, must change $V_0$ along $V(F_{13})$ to remove the bad curve, and (A$^{\rm w}$) fails if it does not change $V_0$ at $z$. The Lean lines name `Singularity/Scheme/PatchingPermanence.lean` (tamnd/singularity-lean#561).
+
+### Changed
+
+- Volume 9, Section 3.67: the literal Conjecture 3.24.25 follows from $\mathrm{Princ}_4$ by Proposition 3.67.9 only for curves that are components of the fundamental locus. In Construction 3.24.19 the bad curve is not a component (Corollary 3.70.6 (1)), so the example of Remark 1 after Proposition 3.67.9 is corrected, and Remark 3.67.12, the place on the map and the open list point to Section 3.70. Section 3.24 and the introduction of Chapter 3 say the same.
+
 ## [0.8.21] - 2026-12-02
 
 ### Added
