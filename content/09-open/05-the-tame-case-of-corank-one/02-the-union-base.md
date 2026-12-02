@@ -8,7 +8,7 @@ reviewed_by: []
 ---
 ## The union base
 
-Chapter 4 works over a monomial base $k(z_1, \dots, z_m)$, whose value group is finitely generated. When the value group $G$ of $F$ is not finitely generated, the field $K_\infty$ of Section 3.55 takes this place. It is the henselization of a union of monomial bases. This section defines these unions, proves the facts on their value groups that the chapter uses (Lemma 5.2.2), and proves that their henselizations are defectless, and so algebraically maximal (Theorem 5.2.6). Example 5.2.7 shows that the hypothesis on the orders in $G_0/\Gamma_0$ is needed.
+Chapter 4 works over a monomial base $k(z_1, \dots, z_m)$, whose value group is finitely generated. When the value group $G$ of $F$ is not finitely generated, the field $K_\infty$ of Section 3.55 takes this place. It is the henselization of a union of monomial bases. This section defines these unions, proves the facts on their value groups that the chapter uses (Lemma 5.2.2), and proves that their henselizations are defectless, and so algebraically maximal (Theorem 5.2.6). The proof here quotes [Kuh10, Theorem 1.1] at each level (Lemma 5.2.5). Theorems 5.11.3 and 5.11.8 give second proofs that do not use it, and the rest of the chapter cites those theorems. Example 5.2.7 shows that the hypothesis on the orders in $G_0/\Gamma_0$ is needed.
 
 We use the Setting and notation of Section 5.1. In this section all fields lie in a henselian field $L$ that the context fixes, and the henselizations are taken inside $L$. In Section 5.3, $L$ is $H_{G_0}$ or $\Omega_H$, and in Sections 5.4 and 5.5, $L$ is $\Omega$.
 
@@ -90,7 +90,7 @@ This statement is not in Lean.
 
 **Lemma 5.2.5 (the levels are defectless).** Let $K_1$ be a monomial base in the sense of Definition 4.2.1, and let $L$ be a henselian field that contains $K_1$. Then $K_1^h = h_L(K_1)$ is defectless: each finite extension $L'$ of $K_1^h$ has $[L' : K_1^h] = e(L' | K_1^h)f(L' | K_1^h)$.
 
-Status: known ([Kuh10, Theorem 1.1] with Theorem 2.3 of The defect, as in the derivation of Theorem 4.2.5). We do not reproduce the proofs.
+Status: known ([Kuh10, Theorem 1.1] with Theorem 2.3 of The defect, as in the derivation of Theorem 4.2.5). The proof below quotes these results, and we do not reproduce their proofs. Theorem 5.11.8, part 1, gives a second proof, written in this project, that uses neither of them. The chapter uses that second proof (Remark 5.12.6).
 
 This statement is not in Lean.
 
@@ -102,7 +102,7 @@ This statement is not in Lean.
 2. $B$ is algebraically maximal: it has no proper immediate algebraic extension.
 3. Let $i \ge 1$, let $L'$ be a finite extension of $B_i$, and put $A = \Gamma_{L'} \cap G_0$. Then $L' \cap B = B_i(x^A)$, the field generated over $B_i$ by the monomials $x^a$ with $a \in A$, and $[L'B : B] = [L' : L' \cap B] = (\Gamma_{L'} : A)$.
 
-Status: a result of this project, with cited input [Kuh10, Theorem 1.1] (Lemma 5.2.5). For the pair $(\Gamma_F, \Gamma)$ of the tame case, part 2 is also Lemma 3.55.14, part 3, through [Kuh10b, Proposition 2.8]. The proof is new, and it is not yet in a journal. Reading status: an earlier proof of part 2 alone had one line by line check by a reader of the project who did not write it, and no false step was found. Parts 1 and 3, and the proof of part 2 from part 1, follow the degree chain of the research notes. A referee audit inside the project read that degree chain and found it correct. The text here had no check by a reader of the project who did not write it.
+Status: a result of this project. The proof below uses Lemma 5.2.5 only. With Theorem 5.11.8, part 1, in place of the quoted proof of Lemma 5.2.5, it has no input from [Kuh10] (Theorem 5.11.8, part 2). Theorem 5.11.3 gives part 2 by a second proof that does not use Lemma 5.2.5. For the pair $(\Gamma_F, \Gamma)$ of the tame case, part 2 is also Lemma 3.55.14, part 3, which Section 3.55 proves through [Kuh10b, Proposition 2.8]; Proposition 5.12.5 gives it from Theorems 5.11.3 and 5.11.8. The proof is new, and it is not yet in a journal. Reading status: an earlier proof of part 2 alone had one line by line check by a reader of the project who did not write it, and no false step was found. Parts 1 and 3, and the proof of part 2 from part 1, follow the degree chain of the research notes. A referee audit inside the project read that degree chain and found it correct. The text here had no check by a reader of the project who did not write it.
 
 This statement is not in Lean.
 
@@ -139,20 +139,20 @@ This statement is not in Lean.
 ### What this section does not prove
 
 - The section does not treat groups $G_0$ with $\dim_{\mathbb{F}_p}G_0/pG_0 < m$. Example 5.2.7 shows that Theorem 5.2.6 fails for some of them.
-- It does not prove [Kuh10, Theorem 1.1] or Theorem 2.3 of The defect. It quotes them in Lemma 5.2.5.
+- It does not prove [Kuh10, Theorem 1.1] or Theorem 2.3 of The defect. It quotes them in the proof of Lemma 5.2.5. Theorem 5.11.8 gives Lemma 5.2.5 and Theorem 5.2.6 without them, and Theorem 5.12.3 proves one direction of Theorem 2.3 of The defect.
 - It does not prove that the Hahn field is maximal. It uses only that the Hahn field is henselian.
 
 ### Status
 
-- Lemmas 5.2.2, 5.2.3 and 5.2.4 are elementary. Lemma 5.2.5 is known.
-- Theorem 5.2.6 is a result of this project. The proof is new, and it is not yet in a journal. An earlier proof of part 2 alone had one line by line check by a reader of the project who did not write it, and no false step was found. The present proof goes through part 1 (defectless) and the degree chain of the research notes. A referee audit inside the project found that degree chain correct. The present text had no check by a second reader. No outside expert has read it.
+- Lemmas 5.2.2, 5.2.3 and 5.2.4 are elementary. Lemma 5.2.5 is known. Its proof here quotes [Kuh10, Theorem 1.1], and Theorem 5.11.8, part 1, is a second proof without it.
+- Theorem 5.2.6 is a result of this project. The proof is new, and it is not yet in a journal. An earlier proof of part 2 alone had one line by line check by a reader of the project who did not write it, and no false step was found. The present proof goes through part 1 (defectless) and the degree chain of the research notes. A referee audit inside the project found that degree chain correct. The present text had no check by a second reader. No outside expert has read it. With Theorem 5.11.8, the proof does not need [Kuh10, Theorem 1.1].
 - Example 5.2.7 is elementary. We give the computation in full.
 - Nothing in this section is in Lean. The map has no nodes for these statements yet.
 
 ### Notes and references
 
-The field $K_\infty$ and the tame case are from Section 3.55. There Lemma 3.55.14 proves the algebraic maximality of $K_\infty$ with Theorem 3.55.13. Theorem 5.2.6 gives it again, from the stability theorem at each level, for each union base pair. It also gives the stronger fact that the union base is defectless, and it computes $L' \cap B$ for a finite extension $L'$ of a level. The chapter needs the other pairs of Lemma 5.2.3.
+The field $K_\infty$ and the tame case are from Section 3.55. There Lemma 3.55.14 proves the algebraic maximality of $K_\infty$ with Theorem 3.55.13. Theorem 5.2.6 gives it again, from the stability theorem at each level, for each union base pair. Section 5.11 replaces the stability theorem at each level by Volume 5, Theorem 4.5.24, and Proposition 5.12.5 gives Lemma 3.55.14, part 3, from Section 5.11. It also gives the stronger fact that the union base is defectless, and it computes $L' \cap B$ for a finite extension $L'$ of a level. The chapter needs the other pairs of Lemma 5.2.3.
 
-- [Kuh10] F.-V. Kuhlmann, Elimination of ramification I: the generalized stability theorem, Trans. Amer. Math. Soc. 362 (2010), 5697-5727. Used: Theorem 1.1, in Lemma 5.2.5, with Theorems 2.3 and 5.1 of F.-V. Kuhlmann, The defect, in Commutative Algebra, Springer, 2011, 277-318, arXiv 1004.2135. Compared with the source, as stated in Section 4.1.
+- [Kuh10] F.-V. Kuhlmann, Elimination of ramification I: the generalized stability theorem, Trans. Amer. Math. Soc. 362 (2010), 5697-5727. Used: Theorem 1.1, in the quoted proof of Lemma 5.2.5, with Theorems 2.3 and 5.1 of F.-V. Kuhlmann, The defect, in Commutative Algebra, Springer, 2011, 277-318, arXiv 1004.2135. Compared with the source, as stated in Section 4.1. The rest of the chapter uses Theorem 5.11.8 in place of this proof.
 - [Kuh10b] F.-V. Kuhlmann, A classification of Artin-Schreier defect extensions and characterizations of defectless fields, Illinois J. Math. 54 (2010), arXiv 1003.5639. Used: Proposition 2.8 (Theorem 3.55.13), for the comparison with Lemma 3.55.14 only. Theorem 5.2.6 does not use it.
 - [Kuh-book] F.-V. Kuhlmann, Valuation Theory, book in preparation. Used: henselizations, the defect and the fundamental inequality, through Sections 3.45 and 3.55.
