@@ -8,7 +8,7 @@ reviewed_by: []
 ---
 ## The property M across the step
 
-Target T7 asks that local uniformization goes up along one step $K \subseteq K(a^{1/p})$. Chapter 3 works with a stronger property than local uniformization, the property M of Definition 3.45.3. For the pairs with the transcendence defect $s = 1$, Proposition 3.50.7 says that M is the same as a good ring, and that it gives local uniformization. So it is natural to ask that the property M goes up along one step. This section states this form of Target T7 and collects what Section 2.8, Section 3.50 and Chapter 4 prove on it. Case R keeps a good ring. The Frobenius map moves a good ring between $L$ and $K_0$. One step of case D over a rational base keeps a good ring. The general step of case D is Problem 2.8.19, and we show that the form M of Target T7 is equivalent to it. In the cell 3, and for $n \le 3$, the form M holds. In the other cases it is open, and Section 11.9 states the smallest open cases.
+Target T7 asks that local uniformization goes up along one step $K \subseteq K(a^{1/p})$. Chapter 3 works with a stronger property than local uniformization, the property M of Definition 3.45.3. For the pairs with the transcendence defect $s = 1$, Proposition 3.50.7 says that M is the same as a good ring, and that it gives local uniformization. So it is natural to ask that the property M goes up along one step. This section states this form of Target T7 and collects what Section 2.8, Section 3.50 and Chapter 4 prove on it. Case R keeps a good ring. The Frobenius map moves a good ring between $L$ and $K_0$. One step of case D over a rational base keeps a good ring. The general step of case D is Problem 2.8.19, and we show that the form M of Target T7 is equivalent to it. In the cell 3, and for $n \le 3$, the form M holds. Section 11.12 proves it for the tame fields from Theorem 5.1.1, which is a claim by its Status. In the other cases it is open, and Section 11.9 states the smallest open cases.
 
 ### The setting
 
@@ -112,7 +112,7 @@ This statement is not in Lean.
 
 Status: a result of this project, with the cited input of Proposition 11.8.3. The proof is new, and it is not yet in a journal. It is short once Proposition 11.8.3 is given.
 
-*Proof.* (1) gives (2), because (2) is a case of (1) by Lemma 11.8.1, part 1. (2) gives (1): let $(K, \nu)$, $a$ and $K'$ be as in Definition 11.8.2, with M($K$). If the step is in case R, then $K$ has a good ring by Proposition 3.50.7, and Proposition 11.8.3 gives M($K'$). If the step is in case D, then (2) gives M($K'$).
+*Proof.* (1) gives (2), because (2) is a case of (1) by Lemma 11.8.1, part 1. (2) gives (1): let $(K, \nu)$, $a$ and $K'$ be as in Definition 11.8.2, with M($K$). If the step is in case R, then $K$ has a good ring by Lemma 3.50.6 with $A = k$ and $Z = \emptyset$, and Proposition 11.8.3 gives M($K'$). If the step is in case D, then (2) gives M($K'$).
 
 (2) and (3) are the same statement. In Problem 2.8.19 the field $E$ is in the Setting with a good ring, which is M($E$) by Proposition 3.50.7. The extension $F = E(a^{1/p})$ is immediate, which is case D by Theorem 11.3.6, part 3. The conclusion asks a good ring of $F$, which is M($F$) by Proposition 3.50.7.
 
@@ -145,15 +145,15 @@ Part 3 says that in the cell 3 the open arrow "a good ring of $K_0$" of Section 
 1. If $E$ is tame, then Theorem 5.1.1 gives M($E$) and M($E'$). So, given Theorem 5.1.1, T7$^{\mathrm{M}}$ and Problem 2.8.19 hold for the tame fields of the Setting.
 2. If $d(E') \le m$, then Theorem 7.1.3, parts 1 and 3, give M($E'$).
 
-This statement is not in Lean. The M form of Theorem 5.1.1 is stated in Lean as `Singularity.PropertyMTameCorankOne p r`. It is stated and not proved.
+This statement is not in Lean. The M form of Theorem 5.1.1 is stated in Lean as `Singularity.PropertyMTameCorankOne p r`. The theorem `Singularity.T2Assembly.propertyMTameCorankOne_of_hypotheses` derives it from the structure `Singularity.T2Assembly.T2Hypotheses p r`, and each field of this structure has a Lean proof on the main branch for a prime $p$ (Remark 11.12.5). No theorem on the main branch puts them together, so the M form of Theorem 5.1.1 is not proved in Lean.
 
-Status: a claim with a written proof. Part 1 depends on Theorem 5.1.1, and part 2 on Theorem 7.3.12 through Theorem 7.1.3, part 1. Both are results of this project that no outside expert has read, and the reader must treat them as claims. We do not count this corollary as proved.
+Status: part 1 is now Theorem 11.12.2, parts 1 and 2. It is proved in this handbook from Theorem 5.1.1, which is a claim by its Status: a result of this project with a complete written proof that no outside expert has read. So part 1 has the standing of Theorem 5.1.1. The proof of Theorem 11.12.2 does not use Theorem 11.8.7 or Proposition 3.50.7. Part 2 is a claim with a written proof. It depends on Theorem 7.3.12 through Theorem 7.1.3, part 1, a result of this project that no outside expert has read, and the reader must treat it as a claim (Remark 11.12.6). We do not count part 2 as proved.
 
 *Proof.* Part 1. By Lemma 11.8.1, part 4, $E'$ is in the Setting with $\dim_{\mathbb{F}_p}\Gamma_{E'}/p\Gamma_{E'} = \dim_{\mathbb{F}_p}\Gamma_E/p\Gamma_E = m$. So $E'$ is tame, and Theorem 5.1.1 applies to $E$ and to $E'$. Theorem 11.8.7 for the set of the tame fields, which is closed under steps, gives the rest.
 
 Part 2. By Lemma 11.8.1, part 4, $E'$ is in the Setting. Theorem 7.1.3, part 1, gives HR($E'$), and part 3 gives M($E'$). $\square$
 
-**Remark 11.8.10 (what stays open in the form M).** By Theorem 11.8.8, the form M of Target T7 is proved for $m \le 2$ and for the fields with a finitely generated value group. If we accept the claims Theorem 5.1.1 and Theorem 7.1.3, Corollary 11.8.9 adds the tame fields and the steps with $d(E(a^{1/p})) \le m$. What is left is the steps of case D over a wild field $E$ of the Setting with $m \ge 3$ and $d(E(a^{1/p})) = m + 1$. Without these claims, the form M is open for each field of the cell 4. Two general tools of Chapter 3 do not reach these steps.
+**Remark 11.8.10 (what stays open in the form M).** By Theorem 11.8.8, the form M of Target T7 is proved for $m \le 2$ and for the fields with a finitely generated value group. Theorem 11.12.2 adds the tame fields, with the standing of Theorem 5.1.1, which is a claim by its Status. If we accept the claim Theorem 7.1.3, Corollary 11.8.9, part 2, adds the steps with $d(E(a^{1/p})) \le m$. What is left is the steps of case D over a wild field $E$ of the Setting with $m \ge 3$ and $d(E(a^{1/p})) = m + 1$. Without the claims Theorem 5.1.1 and Theorem 7.1.3, the form M is open for each field of the cell 4. Two general tools of Chapter 3 do not reach these steps.
 
 1. Lemma 3.45.8 moves M from $E$ to a finite extension inside the henselization $E^h$. In case D the element $\theta$ is purely inseparable over $E$ and not in $E$, while $E^h/E$ is separable. So $\theta \notin E^h$ (Corollary 3.50.11, part 2), and the lemma does not apply.
 2. Theorem 3.45.12 moves M from a dense subfield $E$ to $F$ if $F$ is separably generated over $E$. Here $E'/E$ is algebraic, so a separating family over $E$ is empty, and $E'$ would have to be separable over $E$. It is purely inseparable of degree $p$. So the theorem does not apply (Exercise 4).
@@ -179,7 +179,7 @@ Chapter 7 reduces the wild case to the step by a $p$-th root (UP$_m$) of Definit
 - It does not solve Problem 2.8.19. The step of case D with a good ring below is open for the wild fields of the Setting with $m \ge 3$.
 - It does not prove that local uniformization of a pair of the Setting gives M or a good ring. So it does not derive T7 from T7$^{\mathrm{M}}$, or the converse.
 - It does not give a good ring of $K_0$ outside the cell 3 and the cases $m \le 2$. Problem 11.9.6 states this.
-- It does not prove Theorem 5.1.1 or Theorem 7.1.3. Corollary 11.8.9 depends on them, and we do not count it as proved.
+- It does not prove Theorem 5.1.1 or Theorem 7.1.3. Part 1 of Corollary 11.8.9 is now Theorem 11.12.2, which is proved from Theorem 5.1.1, a claim by its Status. Part 2 depends on Theorem 7.1.3, and we do not count it as proved.
 - It does not treat the Artin-Schreier defect step of Problem 3.50.20. The steps of this chapter are purely inseparable.
 
 ### Status
@@ -191,7 +191,7 @@ Chapter 7 reduces the wild case to the step by a $p$-th root (UP$_m$) of Definit
 - Proposition 11.8.6 is a consequence of Volume 5, Theorem 4.8.6, and Proposition 3.50.7. It is Proposition 2.8.18.
 - Theorem 11.8.7 is a result of this project with the cited input of Proposition 11.8.3.
 - Theorem 11.8.8 rests on Theorem 4.1.3 (part 1) and on Theorem 3.48.7 (part 2), results of this project that no outside expert has read.
-- Corollary 11.8.9 is a claim. It rests on Theorem 5.1.1 and Theorem 7.1.3.
+- Corollary 11.8.9, part 1, is now Theorem 11.12.2. It is proved from Theorem 5.1.1, which is a claim by its Status. Part 2 is a claim. It rests on Theorem 7.1.3.
 - Remark 11.8.10 reports what is open. It is not a theorem.
 - Nothing in this section is in Lean. The property M and the step from M to local uniformization are in Lean.
 

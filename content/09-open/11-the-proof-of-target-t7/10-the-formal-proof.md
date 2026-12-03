@@ -8,7 +8,7 @@ reviewed_by: []
 ---
 ## The formal proof
 
-This section is for students who want to read the Lean side of this chapter. The project tamnd/singularity-lean states Target T7 in Lean, and its milestone issue tamnd/singularity-lean#685 plans the formal proof. Target T7 is stated in Lean and is not proved there. Proposition 11.10.1 shows that the Lean statement `Singularity.LocalUniformizationPthRootStep p n` says the same as Definition 11.1.2. Proposition 11.10.2 reads the case split of the Lean file. A table lists each numbered statement of Sections 11.1 to 11.9 with its Lean name, or says that the statement is not in Lean. Then we describe the plan of #685 level by level, the check of the axioms, and the way the project states an open step as a hypothesis. Example 11.10.3 reads a short Lean proof line by line next to the proof of Theorem 11.3.6, part 1. Remark 11.10.4 gives the state of the formal proof.
+This section is for students who want to read the Lean side of this chapter. The project tamnd/singularity-lean states Target T7 in Lean, and its milestone issue tamnd/singularity-lean#685 plans the formal proof. Target T7 is stated in Lean and is not proved there. Proposition 11.10.1 shows that the Lean statement `Singularity.LocalUniformizationPthRootStep p n` says the same as Definition 11.1.2. Proposition 11.10.2 reads the case split of the Lean file. A table lists each numbered statement of Sections 11.1 to 11.9 and 11.12 with its Lean name, or says that the statement is not in Lean. Then we describe the plan of #685 level by level, the check of the axioms, and the way the project states an open step as a hypothesis. Example 11.10.3 reads a short Lean proof line by line next to the proof of Theorem 11.3.6, part 1. Remark 11.10.4 gives the state of the formal proof.
 
 ### Conventions
 
@@ -103,7 +103,7 @@ The first line takes all the data. Each name stands for one item of the list abo
 
 ### The table
 
-The table gives each numbered statement of Sections 11.1 to 11.9 and its Lean name on main. "Not in Lean" means that no Lean declaration states it. A "Prop" is a definition of a statement. It is a hypothesis of the theorems that use it, and it has no proof in Lean. The column "Remark" names the Lean form when it differs from the text. The Lean line of each statement in its section gives the details.
+The table gives each numbered statement of Sections 11.1 to 11.9 and 11.12 and its Lean name on main. "Not in Lean" means that no Lean declaration states it. A "Prop" is a definition of a statement. It is a hypothesis of the theorems that use it, and it has no proof in Lean. The column "Remark" names the Lean form when it differs from the text. The Lean line of each statement in its section gives the details.
 
 | Statement | Lean name on main | Remark |
 |---|---|---|
@@ -156,11 +156,15 @@ The table gives each numbered statement of Sections 11.1 to 11.9 and its Lean na
 | 11.7.6 to 11.7.9 | not in Lean | |
 | 11.8.1, 11.8.3 to 11.8.8, 11.8.10 to 11.8.12 | not in Lean | |
 | 11.8.2 | not in Lean | The property M is `Singularity.HasPropertyM`, and `Singularity.hasLocalUniformization_of_hasPropertyM` gives local uniformization from it. |
-| 11.8.9 | not in Lean | The M form of Theorem 5.1.1 is the Prop `Singularity.PropertyMTameCorankOne`. |
+| 11.8.9 | not in Lean | Part 1 is now Theorem 11.12.2. The M form of Theorem 5.1.1 is the Prop `Singularity.PropertyMTameCorankOne`. |
 | 11.9.1, 11.9.2, 11.9.6 to 11.9.11 | not in Lean | Problem 11.9.6 names the Props `Singularity.PropertyMSecondLevel` (T5-R) and `Singularity.PropertyMPseudoLimitStep` (T9). |
 | 11.9.3 | not in Lean | Target T7 for $n = 4$ is the Prop `Singularity.LocalUniformizationPthRootStepFour`. |
-| 11.9.4 | not in Lean | The Props `Singularity.LocalUniformizationTameCorankOne` and `Singularity.PropertyMTameCorankOne`. |
+| 11.9.4 | not in Lean | Replaced by Corollary 11.12.3. The Props `Singularity.LocalUniformizationTameCorankOne` and `Singularity.PropertyMTameCorankOne`. |
 | 11.9.5 | not in Lean | Its part on local uniformization is the Prop `Singularity.LocalUniformizationWildCorankOne` with $r = 3$, and (UP$_m$) is the Prop `Singularity.StepByPthRootProblem`. |
+| 11.12.1, 11.12.4 to 11.12.7, 11.12.9, 11.12.10 | not in Lean | |
+| 11.12.2 | not in Lean | The two forms of Theorem 5.1.1 that its proof uses are the Props `Singularity.LocalUniformizationTameCorankOne` and `Singularity.PropertyMTameCorankOne`. `Singularity.T2Assembly.localUniformizationTameCorankOne_of_hypotheses` and `Singularity.T2Assembly.propertyMTameCorankOne_of_hypotheses` derive them from inputs with Lean proofs on main for a prime $p$, and no theorem on main states them as proved (Remark 11.12.5). |
+| 11.12.3 | not in Lean | The restriction of `Singularity.LocalUniformizationPthRootStep` to the tame part of the cell 4 is not stated. |
+| 11.12.8 | not in Lean in this form | It is the restriction of the Prop `Singularity.LocalUniformizationPthRootStepRamified` to the wild part of the cell 4. |
 
 ### The plan of the Lean proof
 
@@ -322,7 +326,7 @@ This statement is not in Lean.
 - Proposition 11.10.2 is proved in Lean on main. It proves no case of Target T7.
 - Example 11.10.3 reads Lean proofs that are on main. Part 1 of Theorem 11.3.6 is proved in Lean, with the value group on the subalgebra $K[\theta]$.
 - Remark 11.10.4 reports the state of the formal proof at the commit 749fba0. Target T7 has no Lean proof for any $n \ge 1$. For $n = 4$ it is open.
-- Each Lean name of this section was checked against the declarations on main at the commit 749fba0. The Lean proofs were not built for this section, and `#print axioms` was not run. The last build of main that the workflow `build.yml` completed, at the commit 4f611fe, passed the check of the axioms. The builds of the later commits were cancelled or are still running.
+- Each Lean name of this section was checked against the declarations on main at the commit 749fba0. The names in the rows of Section 11.12 and of the statements 11.8.9 and 11.9.4 were checked again at the commit 7f209ca. The Lean proofs were not built for this section, and `#print axioms` was not run. The last build of main that the workflow `build.yml` completed, at the commit 4f611fe, passed the check of the axioms. The builds of the later commits were cancelled or are still running.
 
 ### Notes and references
 
