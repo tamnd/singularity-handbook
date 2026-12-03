@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.8.28] - 2026-12-03
+
 ### Added
 
 - Volume 9, Section 4.4: an unnumbered block after the proof of Theorem 4.4.4 that proves Case 1 for $\lambda \notin \mathbb{Q}\Gamma$ in the cut form of the Lean proof (tamnd/singularity-lean#633 to #653). It gives the cut form, the facts (F1) no ties and (F2) a negative dominant value, the constant values near $t$, the Taylor bound over $K_E$ by $p^E$-th powers, the Frobenius reduction at a good centre, the passage to $f^0$ and Lemma X in the cut form. It ends with a warning and an example ($p \ge 3$) that a descent at a fixed dominant index $J = p^\ell$ need not stop.
