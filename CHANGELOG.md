@@ -8,6 +8,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 - Volume 9, Sections 10.8 to 10.10: a second referee reading (tamnd/singularity-handbook#722). Section 10.10 now gives complete solutions of the 8 exercises of Section 10.9, including the Newton iterates of Exercise 10.9.3 checked in exact arithmetic. The proof of Proposition 10.9.4 now gives the right reason why the null sequences form an ideal. The hint of Exercise 10.9.1 no longer needs rank one. The solution of Exercise 10.2.3 applies Volume 3, Lemma 3.3.2, twice, and it says that the products $ab'$ and $a'b$ in $Z$ are a sufficient condition for the comparability, not a necessary one. Every Lean name, module and pull request number of Section 10.8 agrees with tamnd/singularity-lean main, and Section 10.8 is unchanged. No outside expert has read these sections.
 
+### Changed
+
+- Volume 3, Section 3.4 and Volume 5, Lemma 1.3.3: new Proposition 3.4.14 proves that the henselization of an algebraic extension $L/K$ is the compositum $K^hL$, and that $[K^hL : K^h] = efd$ for a finite extension, with a full proof, Example 3.4.15 over $\mathbb{Q}(i)$ for $p = 2, 3, 5$ and a new exercise. The Lean lines now name `Singularity.restrictScalars_henselizationOver_eq_sup`, `Singularity.ramificationIndex_mul_residueDegree_mul_henselizationDefect` and `Singularity.exists_etaleGenerator_of_ramificationIndex_eq_one_of_henselizationDefect_eq_one` (tamnd/singularity-lean#674), which prove the second part of Lemma 1.3.3 from $e = 1$, $d = 1$ and a separable residue extension. The equality $K^h = K_0^hK$ is no longer listed as not in Lean. The degree formula $[L : L^Z] = efd$ and Theorem 3.1.4 of Volume 3 are still not in Lean. Step B4.1c of tamnd/singularity#6.
+
 ## [0.9.10] - 2026-12-03
 
 ### Added
