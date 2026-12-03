@@ -4,6 +4,14 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Section 7.5 (Henselian rationality gives local uniformization): part 3 of Theorem 7.1.3 with complete proofs for students. It restates the property M (Definition 7.5.1), Lemma 3.45.6 (Lemma 7.5.3), Lemma 3.45.7 (Lemma 7.5.4), Lemma 3.45.8 (Lemma 7.5.5), the Krasner step (Lemma 7.5.6), the key polynomial machinery of Section 3.46 (Definitions 7.5.9 and 7.5.15 to Lemma 7.5.21), Theorem 3.47.2 in case (a) (Proposition 7.5.29 and Theorem 7.5.30) and Proposition 3.50.7 (Theorem 7.5.36). The quoted results of Kuhlmann, Nart and Nart-Novacoski are Theorems 7.5.11 to 7.5.13. New: a short proof that a value group that is not finitely generated gives an infinite chain (Proposition 7.5.22), the base field of a wild field (Corollary 7.5.23), the criterion for $F \subseteq K^h$ (Lemma 7.5.7), the étale lift (Corollary 7.5.8), and a direct route from HR to local uniformization without M (Lemma 7.5.37, Proposition 7.5.38, Corollary 7.5.39, Remark 7.5.40). Remark 7.5.42 is item C7 of tamnd/singularity-handbook#715: it lists each step of the proof of Theorem 3.47.2 in case (a) that was checked, and seven gaps with their repairs. No false step was found. The new claims had no check by a second person.
+
+### Changed
+
+- Volume 9, Section 7.1 and the introduction of Chapter 7: the plan and the proof of part 3 of Theorem 7.1.3 now point to Section 7.5, and the introduction has a paragraph on Section 7.5.
+
 ## [0.9.5] - 2026-12-03
 
 ### Added
