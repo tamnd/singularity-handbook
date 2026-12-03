@@ -33,7 +33,7 @@ $$\nu(\sigma_y(c) - c) > \nu(c) + \varepsilon \quad \text{and} \quad \nu(\sigma_
 
 Status: a result of this project, from Theorem 8.6.7. The proof is new in this text. We do not claim that it is new.
 
-This statement is not in Lean.
+Lean: the estimate is in Lean in a form for $\Omega = F$ and $t = t_1 \in F$ (tamnd/singularity-lean#724). For $f \in K_0[X]$ and $y \in F$ it is `Singularity.T4Perturbation.valuation_aeval_sub_aeval_mul_lt`, for a quotient $f/g$ it is `Singularity.T4Perturbation.valuation_div_sub_div_mul_lt`, and for $c \in K_0(t_1)$ it is `Singularity.T4Perturbation.exists_mem_valuation_sub_mul_lt`. The map $\sigma_y$ is not a Lean definition. Lean uses only its values $f(y)/g(y)$. The transcendence of $y$ is not in Lean.
 
 *Proof.* By Theorem 8.6.7, part 2, $y$ is transcendental over $K_0$, and so is $t$. So $K_0(t)$ and $K_0(y)$ are fields of rational functions in one variable over $K_0$, and $\sigma_y$ exists, is unique, and is an isomorphism. Let $c = f(t)/g(t)$ with $f, g \in K_0[X]$, $f \ne 0$ and $g \ne 0$. Theorem 8.6.7, part 2, gives
 $$\nu(f(y) - f(t)) > \nu(f(t)) + \varepsilon, \qquad \nu(g(y) - g(t)) > \nu(g(t)) + \varepsilon, \qquad \nu(g(y)) = \nu(g(t)).$$
@@ -47,7 +47,7 @@ Both terms of the numerator have a value greater than $\nu(f(t)) + \nu(g(t)) + \
 
 Status: a result of this project, from Lemma 8.7.1. The proof is new in this text. We do not claim that it is new.
 
-This statement is not in Lean.
+Lean: the Newton step is a part of the proof of `Singularity.T4Perturbation.exists_valuation_sub_lt_of_near` (tamnd/singularity-lean#724). It is not a separate statement in Lean.
 
 *Proof.* Put $d = y - t$, so $\nu(d) = \lambda + \varepsilon$. The field $K_0(t)$ is dense in $\Omega$, so there is $c \in K_0(t)$ with $\nu(c - d) > \lambda + 2\varepsilon$. Then $\nu(c - d) > \nu(d)$, so $c \ne 0$ and $\nu(c) = \nu(d) = \lambda + \varepsilon$. Lemma 8.7.1 applies to $y$ with this $\varepsilon$, and it gives
 $$\nu(\sigma_y(c) - c) > \nu(c) + \varepsilon = \lambda + 2\varepsilon.$$
@@ -61,7 +61,7 @@ The element $c$ is an approximation of the error $d = y - t$ by a rational funct
 
 Status: a result of this project. It is Lemma 3.57.4 for the system $\zeta = (t, x_1, \dots, x_m)$ and $\zeta' = (z, x_1, \dots, x_m)$, with a new proof that follows the plan of the Lean proof (tamnd/singularity-lean#676). We did not search the literature for this statement, and we do not claim that it is new. The proof is not in a journal, and no second person has checked it.
 
-Lean: the density part is the named statement `Singularity.T4Assembly.PerturbationInClosure` (tamnd/singularity-lean#689). It has no proof on main. Its proof is in progress (tamnd/singularity-lean#676, box E5).
+Lean: the density part for $\Omega = F$ and $t = t_1 \in F$ is proved (tamnd/singularity-lean#724, box E5). The approximation of $t_1$ by elements of $K_0(z)$ is `Singularity.T4Perturbation.exists_valuation_sub_lt_of_near`, the density of $k(x, z)$ in $F$ is `Singularity.T4Perturbation.denseSubfield_adjoin_of_near`, and the named statement `Singularity.T4Assembly.PerturbationInClosure` (tamnd/singularity-lean#689) is proved by `Singularity.T4Perturbation.perturbationInClosure_holds`. The transcendence of $z$ and the case of a general complete field $\Omega$ are not in Lean.
 
 *Proof.* The element $z$ is transcendental over $K_0$ by Theorem 8.6.7, part 2, with $\varepsilon = 0$. Let $C$ be the closure of $K_0(z)$ in $\Omega$. It is a closed subfield of $\Omega$ that contains $K_0$ and $z$ (Lemma 8.2.5, part 1). We show that $t \in C$.
 
@@ -80,7 +80,7 @@ The real values enter twice: in the density with real bounds (Lemma 8.2.2, part 
 3. For $w \in \hat L^{m + 1}$ with $\nu(w_i) > C_i$, Lemma 3.52.5 defines the substitution $\sigma_w(y) = \sum_\alpha\hat\partial^{[\alpha]}(y)w^\alpha$, a convergent series in $m + 1$ variables. It is a homomorphism of fields $\hat L \to \hat L$ that keeps the values, with $\sigma_w(\zeta_i) = \zeta_i + w_i$, $\nu(\sigma_w(y) - y) \ge \nu(y) + \varepsilon$, and $\sigma_w(L) = h_{\hat L}(k(\zeta + w))$.
 4. The Newton step takes $w = y - \zeta$ for $y$ in the closure $\bar M$ of $M = k(\zeta')$, and puts $y^+ = y - \sigma_w(w)$. It shows $\sigma_w(\hat L) \subseteq \bar M$ by continuity, because $\sigma_w(L)$ lies in the henselian field $\bar M$.
 
-That route proves more: it moves all the coordinates of $\zeta$ at once, and it gives the full analytic bound. Here we need to move only $t$, and only into the closure. The route of Theorem 8.7.3 replaces steps 1 to 3 by Theorem 8.6.7 and Lemma 8.7.1. These need only the Hasse derivatives of polynomials in one variable, the substitution $t \mapsto y$ on rational functions, and density. In Mathlib these are `Polynomial.hasseDeriv`, `Polynomial.taylor`, and the universal property of the field of rational functions. The route of Section 3.52 would need in Lean the extension of derivations to a henselization and to a completion, and convergent power series in several variables over a complete field. None of these is in Mathlib. This is why the Lean plan (tamnd/singularity-lean#676, box E5) uses the Newton iteration of Lemma 8.7.2. The route of Theorem 8.7.3 also avoids [Kuh10, Theorem 1.1] when Lemma 8.6.5 is taken from Lemma 5.11.1.
+That route proves more: it moves all the coordinates of $\zeta$ at once, and it gives the full analytic bound. Here we need to move only $t$, and only into the closure. The route of Theorem 8.7.3 replaces steps 1 to 3 by Theorem 8.6.7 and Lemma 8.7.1. These need only the Hasse derivatives of polynomials in one variable, the substitution $t \mapsto y$ on rational functions, and density. In Mathlib these are `Polynomial.hasseDeriv`, `Polynomial.taylor`, and the universal property of the field of rational functions. The route of Section 3.52 would need in Lean the extension of derivations to a henselization and to a completion, and convergent power series in several variables over a complete field. None of these is in Mathlib. This is why the Lean proof (tamnd/singularity-lean#724, box E5) uses the Newton iteration of Lemma 8.7.2. The route of Theorem 8.7.3 also avoids [Kuh10, Theorem 1.1] when Lemma 8.6.5 is taken from Lemma 5.11.1.
 
 The analytic bound of step 1 has one more consequence, which we do not use. The field $E_1 = K_0(t)$ has transcendence degree $m + 1$, the value group $\Gamma \cong \mathbb{Z}^m$ and the residue field $k$, so it is in the Setting of Definition 7.1.1. Theorem 7.2.15 then says that the completion of $E_1$ has the $p$-degree $p^{m + 1}$. Corollary 7.2.16 is a perturbation theorem for elements of the henselization in that case. Theorem 8.7.3 is a perturbation theorem for elements of the completion, and its proof does not use the $p$-degree.
 
@@ -98,7 +98,7 @@ Proposition 8.5.4 already gives an element $z \in F$ near $t_1$ with $z \notin F
 
 Status: a result of this project. Parts 1 and 3 are Theorem 3.57.5, part 3, without the Krasner step, with Theorem 8.7.3 in place of Lemma 3.57.4. We do not claim that it is new.
 
-Lean: `Singularity.T4PBasis.exists_dense_not_mem_adjoin` (tamnd/singularity-lean#689) proves that some $z \notin F^p(x)$ with $k(x, z)$ dense in $F$ exists. It takes the named statement `Singularity.T4Assembly.PerturbationInClosure` as a hypothesis, so it is proved from a named statement and not unconditionally. Part 2 is not in Lean.
+Lean: `Singularity.T4PBasis.exists_dense_not_mem_adjoin` (tamnd/singularity-lean#689) proves that some $z \notin F^p(x)$ with $k(x, z)$ dense in $F$ exists. It takes the named statement `Singularity.T4Assembly.PerturbationInClosure` as a hypothesis, and `Singularity.T4Perturbation.perturbationInClosure_holds` (tamnd/singularity-lean#724) proves this statement. So the existence form is proved with no hypothesis (box E6). Part 2 is not in Lean.
 
 *Proof.* (1) By Theorem 8.5.3, part 1, $\hat F = \bar E_1$, so $K_0(t_1)$ is dense in $\hat F$. So Theorem 8.7.3 applies with $\Omega = \hat F$ and $t = t_1$. It shows that $z$ is transcendental over $K_0$ and that $K_0(z) = k(x, z)$ is dense in $\hat F$. We have $k(x, z) \subseteq F \subseteq \hat F$, so $k(x, z)$ is dense in $F$ by Lemma 8.2.2, part 3.
 
@@ -112,7 +112,7 @@ In the proof of Theorem 8.1.2 we take $z$ as in part 3. Proposition 8.5.4 allows
 
 Status: elementary, given Theorem 8.5.3. It is Step 4 of the proof of Theorem 3.57.5, without the Krasner step.
 
-This statement is not in Lean.
+Lean: for $t_1 \in F$, the density of $K_0$ in $F$ when $\lambda = \infty$ is `Singularity.T4Perturbation.denseSubfield_monomial_of_infinite_distance` (tamnd/singularity-lean#724). The case $\lambda = \infty$ of `Singularity.T4PBasis.exists_dense_not_mem_adjoin` gives an element $z \notin F^p(x)$ with $k(x, z)$ dense in $F$. The other claims are not in Lean in this form.
 
 *Proof.* By Lemma 8.2.7, part 3, $t_1 \in \bar K_0$. So $K_0 \subseteq E_1 \subseteq \bar K_0$, and $\bar E_1 = \bar K_0$ by Lemma 8.2.5, part 2. By Theorem 8.5.3, part 1, $\hat F = \bar E_1 = \bar K_0$, and $F \subseteq \hat F$. By Theorem 8.5.3, part 4, the family $x$ is a part of a $p$-basis $(x, b_1, \dots, b_s)$ of $F$, and each $p$-basis is a transcendence basis of $F/k$. So $b_1$ is transcendental over $K_0$. The field $k(x, b_1)$ contains $K_0$, and $K_0$ is dense in $\hat F$ by Lemma 8.2.5, part 5. So $k(x, b_1)$ is dense in $\hat F$, and in $F$ by Lemma 8.2.2, part 3. $\square$
 
@@ -168,11 +168,11 @@ So the condition on $z$ in Theorem 8.7.3 is exactly $\nu(z - t) \ge \lambda$: by
 
 ### Status
 
-- Lemmas 8.7.1 and 8.7.2 and Theorem 8.7.3 are results of this project. The proofs are new in this text and follow the Lean plan of tamnd/singularity-lean#676 (box E5). We did not search the literature for these statements, and we do not claim that they are new. No second person has checked them, and no outside expert has read them.
+- Lemmas 8.7.1 and 8.7.2 and Theorem 8.7.3 are results of this project. The proofs are new in this text and follow the plan of the Lean proof in tamnd/singularity-lean#676 (box E5). We did not search the literature for these statements, and we do not claim that they are new. No second person has checked them, and no outside expert has read them.
 - Proposition 8.7.9 is a result of this project, with an elementary proof from Theorem 8.7.3. It shows that the case $\nu(z - t) = \lambda$ is allowed. We do not claim that it is new.
 - Corollary 8.7.5 and Proposition 8.7.6 are Theorem 3.57.5, parts 3 and 2, without the Krasner step. They depend on Theorem 8.5.3 and Proposition 8.5.4 (Theorem 3.57.5, part 1, and Lemma 3.57.2), and on Lemmas 8.2.2, 8.2.5 and 8.2.7.
 - A reading of Part 8 inside the project (research notes, full-reading-1-chapter8) checked each proof of this section as a referee and as a student, and it found no false step. It replaced the second proof of the choice of $z$ by a citation of Proposition 8.5.4, and the second proof that a closure is a field by a citation of Lemma 8.2.5, part 1. It proves $\Lambda(z) = \lambda$ once, in Corollary 8.7.5, part 2.
-- The density part of Theorem 8.7.3 is the named statement `Singularity.T4Assembly.PerturbationInClosure`, and its Lean proof is in progress (tamnd/singularity-lean#676, box E5). Corollary 8.7.5 is in Lean in an existence form, proved from this named statement (box E6). The other statements of this section are not in Lean.
+- The density part of Theorem 8.7.3, for $\Omega = F$ and $t = t_1 \in F$, is the named statement `Singularity.T4Assembly.PerturbationInClosure`, and it is proved in Lean (tamnd/singularity-lean#724, box E5). The estimates of Lemma 8.7.1 are in Lean, and the Newton step of Lemma 8.7.2 is a part of this proof. Corollary 8.7.5 is in Lean in an existence form (box E6), and Proposition 8.7.6 is in Lean in a form for $t_1 \in F$. The transcendence of $z$, the general complete field $\Omega$, Proposition 8.7.9 and the examples are not in Lean.
 
 ### Notes and references
 

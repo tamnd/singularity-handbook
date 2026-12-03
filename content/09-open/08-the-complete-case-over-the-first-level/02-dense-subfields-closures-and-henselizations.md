@@ -101,7 +101,7 @@ In the rest of this section $(\Omega, \nu)$ is a complete valued field with real
 
 Status: known. Parts 1 to 4 are Lemma 3.57.1, parts 1 to 3, and Lemma 3.52.1, parts 1 and 2. We give the proof.
 
-This statement is not in Lean.
+Lean: part 1 without the completeness is in Lean in a form (tamnd/singularity-lean#578, box E1 of tamnd/singularity-lean#676). The closure of a subfield $A$ of a valued field $\Omega$ is `Singularity.valuationClosure`. It is henselian when $\Omega$ is algebraically closed with an archimedean value group (`Singularity.henselianLocalRing_valuationClosure`), and it contains the henselization of $A$ in $\Omega$ (`Singularity.henselizationOver_le_valuationClosure`). The completeness of $\bar A$ and parts 2 to 5 are not in Lean.
 
 *Proof.* (1) Let $a, b \in \bar A$, with $a = \lim a_r$ and $b = \lim b_r$ for sequences in $A$. Then $a - b = \lim(a_r - b_r)$ and $ab = \lim a_rb_r$, because $\nu(ab - a_rb_r) \ge \min(\nu(a) + \nu(b - b_r), \nu(b_r) + \nu(a - a_r))$ and $\nu(b_r) = \nu(b)$ for large $r$ when $b \ne 0$. Let $a \ne 0$. For large $r$ we have $a_r \ne 0$ and $\nu(a_r) = \nu(a)$, and $\nu(a^{-1} - a_r^{-1}) = \nu(a_r - a) - 2\nu(a)$, so $a^{-1} = \lim a_r^{-1}$. So $\bar A$ is a subfield. It is closed in the complete space $\Omega$, so it is complete. Lemma 8.2.4, part 1, shows that it is henselian. Lemma 8.2.3 gives an embedding $A^h \to \bar A$ over $A$ that respects the valuations. With the inclusion $\bar A \subseteq \Omega$ it is an embedding $A^h \to \Omega$ of the same kind. By the uniqueness in Lemma 8.2.3 it is the embedding with the image $h(A)$. So $h(A) \subseteq \bar A$.
 
@@ -190,7 +190,7 @@ This statement is not in Lean.
 ### Status
 
 - All the statements of this section are known. The proofs are written for this chapter from the decomposition theory of Volume 3, Section 3.4, with the theorem on natural irrationalities [Lan02].
-- Definition 8.2.1 and parts 1 to 3 of Lemma 8.2.2 are in Lean (Volume 9, Section 3.45). The other statements are not in Lean in the form of this section.
+- Definition 8.2.1 and parts 1 to 3 of Lemma 8.2.2 are in Lean (Volume 9, Section 3.45). Lemma 8.2.5, part 1, without the completeness, is in Lean in a form (tamnd/singularity-lean#578). The other statements are not in Lean in the form of this section.
 - A reading of Part 8 inside the project (research notes, full-reading-1-chapter8) checked each proof of this section as a referee and as a student, and it found no false step. The later sections of Part 8 now cite the parts of Lemmas 8.2.2 to 8.2.7 in place of new proofs of the same facts. No outside expert has read this section.
 
 ### Notes and references

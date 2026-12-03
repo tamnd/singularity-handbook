@@ -69,7 +69,7 @@ This statement is not in Lean.
 
 Status: elementary, given Section 8.2. It is Lemma 3.57.3, parts 1 and 2. Part 1 is Lemma 8.2.7, part 3, and the proof cites it. We give the proof of the other parts, and we do not claim that it is new.
 
-This statement is not in Lean.
+Lean: the first claim of part 2 is `Singularity.T4TaylorBound.exists_valuation_sub_lt_of_isImmediateOver` (tamnd/singularity-lean#724), for $t = t_1 \in F$: for each $a \in K_0$ with $a \ne t_1$ there is $a' \in K_0$ with $\nu(t_1 - a') > \nu(t_1 - a)$. The other claims are not in Lean in this form.
 
 *Proof.* (1) This is Lemma 8.2.7, part 3.
 
@@ -109,7 +109,7 @@ First proof. We apply Lemma 5.11.1 with $N = \Omega$ and $w_i = x_i$. The field 
 
 Second proof. The field $L = h(K_0)$ is algebraically maximal: it has no proper immediate algebraic extension. This is Lemma 5.11.1, part 2, again. For a monomial base inside a Hahn field it is also Theorem 4.2.5, which quotes [Kuh10, Theorem 1.1] (see also Lemma 5.11.1, part 3). Assume that some $P \in L[X]$ has a value $\nu(P(a_r))$ that is not eventually constant. The sequence $(a_r)$ is pseudo Cauchy in $L$ with no limit in $L$. So Theorem 4.2.6, applied to the sequence $(a_{r + 1})_{r \ge 0}$, gives a proper immediate algebraic extension of $L$. This contradicts the algebraic maximality. In place of Theorem 4.2.6 one can use Lemma 6.23.3, which has a written proof: $L$ is henselian with real values, and a sequence of algebraic type with no limit in $L$ gives an element $\alpha \notin L$ with $L(\alpha)/L$ immediate. $\square$
 
-In Lean the algebraic maximality of the henselization of a field with free values is `Singularity.isAlgebraicallyMaximalIn_henselization_of_hasFreeValues`, for an algebraically closed ambient field. The step from algebraic maximality to the transcendental type is not in Lean.
+In Lean the algebraic maximality of the henselization of a field with free values is `Singularity.isAlgebraicallyMaximalIn_henselization_of_hasFreeValues`, for an algebraically closed ambient field. The Lean proof of the Taylor bound (tamnd/singularity-lean#724) does not state Lemma 8.6.5. It uses the filter of the approximations of $t_1$ (`Singularity.approxFilter`) in place of the sequence $(a_r)$, and Lemma 5 of Kaplansky (`Singularity.exists_eventually_valuation_eval_eq`) gives the constant values near $t_1$ for each polynomial over $K_0$.
 
 **Lemma 8.6.6 (the values at the limit).** Let $t$, $\lambda$ and $(a_r)$ be as in Lemma 8.6.5, and let $P \in h(K_0)[X]$ be nonzero. Then $P(t) \ne 0$. There is $r_0$ such that for each $r \ge r_0$:
 
@@ -141,7 +141,7 @@ So $\nu(f(y)) = \nu(f(t))$ and $f(y) \ne 0$. In particular $y$ is transcendental
 
 Status: a result of this project. The proof is new in this text, and it follows the plan of the Lean proof (tamnd/singularity-lean#676). We did not search the literature for this statement, and we do not claim that it is new. The proof is not in a journal, and no second person has checked it.
 
-This statement is not in Lean.
+Lean: part 1 for $f \in K_0[X]$ and $t = t_1 \in F$ is `Singularity.T4TaylorBound.taylorBound` (tamnd/singularity-lean#724, box E4). It has an element $e \ne 0$ with $\nu(e) \ge \lambda$ in the place of $\lambda$: $\nu(f^{[i]}(t_1)) + i\nu(e) > \nu(f(t_1))$. This follows from part 1, because $i\nu(e) \ge i\lambda$, and it is the form that the Newton iteration of Section 8.7 needs. The abstract form is `Singularity.T4TaylorBound.taylor_of_isAlgebraicallyMaximalIn`. Part 2, with $\nu(e)$ in the place of $\lambda$ and $y \in F$, is `Singularity.T4Perturbation.valuation_aeval_sub_aeval_mul_lt`. The form with $f \in h(K_0)[X]$ is not in Lean.
 
 *Proof.* (1) Let $(a_r)$ be a sequence as in Lemma 8.6.3, part 3. Lemma 8.6.6 gives $f(t) \ne 0$ and $r_0$ such that $\nu(f^{[i]}(t)) + i\gamma_{r_0} > \nu(f(t))$ for each $i \ge 1$. We have $\gamma_{r_0} < \lambda$, because $(\gamma_r)$ is strictly increasing with the limit $\lambda$. So for $i \ge 1$,
 $$\nu(f^{[i]}(t)) + i\lambda > \nu(f^{[i]}(t)) + i\gamma_{r_0} > \nu(f(t)).$$
@@ -157,7 +157,7 @@ Part 2 with $y = t$ and $\varepsilon = 0$ is the transcendence of $t$. Part 2 wi
 
 Status: a result of this project, with the status of Theorem 8.6.7. For a monomial base inside a Hahn field it is also Proposition 4.2.41, part 1, which uses [Kuh10, Theorem 1.1] in place of Lemma 8.6.5.
 
-This statement is not in Lean.
+Lean: an abstract form is `Singularity.T4TaylorBound.exists_valuation_le_of_aeval_eq_zero` (tamnd/singularity-lean#724, box E3). Let $K$ be dense in a field $H$ that is algebraically maximal in an algebraically closed field, let $\alpha$ have a finite distance to $K$ and no best approximation in $K$, and let $\gamma$ be a root of a nonzero polynomial over $K$. Then some $a \in K$ has $\nu(\alpha - a) \ge \nu(\gamma - \alpha)$. For $K = K_0$, $H = h(K_0)$ and $\alpha = t$, the element $a$ is not a best approximation, so $\nu(t - \gamma) \le \nu(t - a) < \lambda$. This is the claim of the corollary.
 
 *Proof.* Let $\beta$ be algebraic over $K_0$, and assume that $\nu(\beta - t) \ge \lambda$. Let $q \in K_0[X]$ be the minimal polynomial of $\beta$ over $K_0$. Theorem 8.6.7, part 2, with $y = \beta$ and $\varepsilon = 0$, gives $q(\beta) \ne 0$. This is false. $\square$
 
@@ -165,7 +165,7 @@ A second proof does not use Theorem 8.6.7. It uses only Lemma 8.6.5 and Lemma 8.
 
 **Remark 8.6.9 (the route through the roots).** The second proof of Corollary 8.6.8 gives a second proof of Theorem 8.6.7, part 1. Let $f \in h(K_0)[X]$ be nonzero of degree $d \ge 1$, with leading coefficient $c$, and write $f = c\prod_{j = 1}^d(X - \beta_j)$ in $\Omega^{\mathrm{alg}}[X]$. Each $\beta_j$ is algebraic over $h(K_0)$, so it is algebraic over $K_0$, and $\nu(t - \beta_j) < \lambda$ by Corollary 8.6.8. In particular $f(t) \ne 0$. The Taylor formula and the product give
 $$\sum_{i \ge 0}f^{[i]}(t)Y^i = f(t + Y) = c\prod_j(t - \beta_j + Y) = f(t)\prod_j\Big(1 + \frac{Y}{t - \beta_j}\Big).$$
-So $f^{[i]}(t) = f(t)\,e_i\big((t - \beta_1)^{-1}, \dots, (t - \beta_d)^{-1}\big)$, where $e_i$ is the elementary symmetric polynomial of degree $i$. Each monomial of $e_i$ is a product of $i$ factors $(t - \beta_j)^{-1}$ with distinct $j$, and it has a value greater than $-i\lambda$. So $\nu(f^{[i]}(t)) - \nu(f(t)) > -i\lambda$. This is the order of the Lean plan in tamnd/singularity-lean#676: box E3 is Corollary 8.6.8, and box E4 is Theorem 8.6.7, part 1, proved from E3 by the roots.
+So $f^{[i]}(t) = f(t)\,e_i\big((t - \beta_1)^{-1}, \dots, (t - \beta_d)^{-1}\big)$, where $e_i$ is the elementary symmetric polynomial of degree $i$. Each monomial of $e_i$ is a product of $i$ factors $(t - \beta_j)^{-1}$ with distinct $j$, and it has a value greater than $-i\lambda$. So $\nu(f^{[i]}(t)) - \nu(f(t)) > -i\lambda$. In tamnd/singularity-lean#676 box E3 is Corollary 8.6.8, and box E4 is Theorem 8.6.7, part 1. The merged Lean proof (tamnd/singularity-lean#724) goes from E3 to E4 in another way: with Lemmas 5 and 8 of Kaplansky, and not with the roots of $f$ (Section 8.10, Remark 8.10.8).
 
 **Remark 8.6.10 (relation to Sections 3.52, 3.57, 4.2 and 5.14).** Let $L$ be the henselization of $K_0(t)$ in $\Omega$, and let $\partial^{[\alpha]}$ be the Hasse derivatives of Lemma 3.52.2 for $\zeta = (t, x_1, \dots, x_m)$. For $g = f(t)$ with $f \in K_0[X]$ and $\alpha = (i, 0, \dots, 0)$ we have $\partial^{[\alpha]}(g) = f^{[i]}(t)$. So Theorem 8.6.7, part 1, is the inequality of Definition 3.52.3 with $C_0 = \lambda$, for these $\alpha$ and $g$, and in a strict form. Lemma 3.57.3, part 3, gives the inequality for all $\alpha \in \mathbb{N}^{m + 1}$ and all $g \in L$, through Lemma 3.52.12, part 4. Section 8.7 does not need this. For a monomial base inside a Hahn field, Lemmas 4.2.22 and 4.2.23 and Corollary 4.2.24 contain Lemmas 8.6.5 and 8.6.6. The inequality $(\mathrm{T}_r)$ of Lemma 5.14.2, part 3, is the analogue of Lemma 8.6.6, part 2, at the points $b_r$ in place of the limit.
 
@@ -211,7 +211,7 @@ In this example, Lemma 8.6.6 says that $t$ is transcendental over $K_0$. The pro
 - Lemmas 8.6.2 and 8.6.4 are elementary, with proofs. Lemma 8.6.3 is Lemma 3.57.3, parts 1 and 2, with a proof.
 - Lemma 8.6.5 rests on the algebraic maximality of $h(K_0)$. In the first proof this is Lemma 5.11.1, part 2, which has a written proof in Part 5 and does not use [Kuh10, Theorem 1.1]. Lemma 5.11.1 is not in Lean (tamnd/singularity-lean#580).
 - Lemma 8.6.6, Theorem 8.6.7 and Corollary 8.6.8 are results of this project. The proofs are new in this text. We did not search the literature for these statements, and we do not claim that they are new. No second person has checked them, and no outside expert has read them.
-- In Lean there are the definitions of Definition 8.6.1 and a general form of Lemma 8.6.6 (tamnd/singularity-lean#694). The other statements of this section are not in Lean. The Lean proof of Theorem 8.6.7 and Corollary 8.6.8 is in progress (tamnd/singularity-lean#676, boxes E3 and E4).
+- In Lean there are the definitions of Definition 8.6.1 and a general form of Lemma 8.6.6 (tamnd/singularity-lean#694). Theorem 8.6.7 for $f \in K_0[X]$, with an element $e$ with $\nu(e) \ge \lambda$ in the place of $\lambda$, Corollary 8.6.8 in an abstract form, and the first claim of Lemma 8.6.3, part 2, are proved in Lean (tamnd/singularity-lean#724, boxes E2 to E4). The Lean proof uses filters in place of pseudo Cauchy sequences. So Lemmas 8.6.2, 8.6.4 and 8.6.5 and the other parts of Lemma 8.6.3 are not in Lean in the form of this section.
 - A reading of Part 8 inside the project (research notes, full-reading-1-chapter8) checked each proof of this section as a referee and as a student. It replaced the second proof of Lemma 8.6.3, part 1, by a citation of Lemma 8.2.7, part 3, and it made the setting cite the parts of Section 8.2 that it uses. It found no false step. No outside expert has read this section.
 
 ### Notes and references
