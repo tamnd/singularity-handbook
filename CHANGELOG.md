@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Changed
+
+- Volume 8, Proposition 2.4.3: the Lean line now names the declarations of step B2.2 in `Singularity/Alteration/NodeBlowup/Family.lean` (the node of a family is free over the base, the charts $t_1$ and $t_2$ are the node of a family over a new base, the charts $u$ and $v$ are smooth, the blowup is flat over the base, the exceptional locus and the inverse image of $Z$ in each chart). Section 2.4 has a new part on the blowup over the base, with a proof, an example and Exercises 5 and 6. Volume 8, Section 4.1: the paragraph of step B2.2 gives the new state.
+
 ## [0.11.2] - 2026-12-04
 
 ### Added
