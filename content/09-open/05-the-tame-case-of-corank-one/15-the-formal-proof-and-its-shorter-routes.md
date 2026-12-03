@@ -38,7 +38,7 @@ An element $w \in \Omega$ has the *support* $(a_n, c_n)_{n \ge 1}$ (`T2Assembly.
 | B9 | `Perturbation` | Lemma 5.4.3 | proved for $p$ prime | `T2UnionPerturbation.perturbation_holds` (#615, with #606) |
 | B10 | `MonomialChange` | Theorem 5.5.3, step 2, with Lemma 5.5.2, part 3 | proved for $p$ prime | `T2SupportFiniteIndex.monomialChange_holds` and `T2SupportFiniteIndex.supportFiniteIndex_holds` (#631) |
 | B11 | `RationalSubfield` | Lemma 5.5.2, parts 1 and 2 in the form used, Theorem 5.5.3, step 4 | proved | `T2RationalSubfield.rationalSubfield_holds` (#612) |
-| B12 | `ChainM` | Lemma 5.5.6, Proposition 5.5.8 | proved | `T2MonomialTransform.chainM_holds` (#675, Section 5.17), which is `T2ChartStep.chainM_of_monomialTransform` (#664) applied to `T2MonomialTransform.monomialTransform` (Theorem 5.17.6, the statement `MonomialTransform` of Lemma 5.13.7); `chainM_of_monomialTransform` is `T2ChainCharts.chainM_of_chartStep` (#647) with `T2ChartStep.chartStep_of_monomialTransform`; also `T2ChainCharts.hasFullCharts_zero` for level $0$ and `T2KeyChain.keyChain_holds` (#643) |
+| B12 | `ChainM` | Lemma 5.5.6, Proposition 5.5.8 | proved | `T2MonomialTransform.chainM_holds` (#675, Section 5.17), which is `T2ChartStep.chainM_of_monomialTransform` (#664) applied to `T2MonomialTransform.monomialTransform` (Theorem 5.17.6, the statement `MonomialTransform`, that is Lemma 5.13.7 with a valuation as in part 2); `chainM_of_monomialTransform` is `T2ChainCharts.chainM_of_chartStep` (#647) with `T2ChartStep.chartStep_of_monomialTransform`; also `T2ChainCharts.hasFullCharts_zero` for level $0$ and `T2KeyChain.keyChain_holds` (#643) |
 | B13 | `FiniteChainM` | Proposition 5.9.2, Lemma 5.9.3 | proved for each prime $p$ | `T2FiniteChainM.finiteChainM_holds_of_prime` (#610) |
 | B14 | `Transfer` | Theorem 5.10.3 | proved | `T2Transfer.transfer_holds` (#602) |
 
@@ -172,7 +172,7 @@ Status: part 2 is Lemma 5.4.1, part 3, for $G_0 = G'$ (with Lemma 5.4.5, part 3)
 
 Status: elementary, with cited input Lemma 5.15.10. We give the proof, and we do not claim that it is new.
 
-*Proof.* (1) $K'_q$ is henselian and contains $x^{g'} = (x^{g'/q})^q$, so it contains $K'$. The field $K'(z)$ is algebraic over the henselian field $K'$, so it is henselian. It contains each $x^{g'/q}$, because $g'/q = \sum_id_ig_i/(n_0q) + v$ with $v \in G'$ (the classes of $g_i/n_0$ generate $G'/\Gamma'$ with $\Gamma' = n_0^{-1}\Gamma$, and $q^{-1}\Gamma' = \sum\mathbb{Z}g_i/(n_0q)$ modulo $\Gamma'$). So $K'_q \subseteq K'(z)$.
+*Proof.* (1) $K'_q$ is henselian and contains $x^{g'} = (x^{g'/q})^q$, so it contains $K'$. The field $K'(z)$ is algebraic over the henselian field $K'$, so it is henselian. It contains each $x^{g'/q}$ with $g' \in G'$. Indeed, put $\Gamma' = n_0^{-1}\Gamma$. The group $G'/\Gamma' \cong G/\Gamma$ is a torsion group in which each order is prime to $p$ (Section 3.55). So $Ng' \in \Gamma'$ for some $N$ prime to $p$. Write $1 = \alpha N + \beta q$ with integers $\alpha$ and $\beta$. Then $g'/q = \alpha Ng'/q + \beta g'$. Here $\alpha Ng'/q \in q^{-1}\Gamma' = \sum_i\mathbb{Z}g_i/(n_0q)$, so $\alpha Ng'/q = \sum_id_ig_i/(n_0q)$ with $d_i \in \mathbb{Z}$, and $\beta g' \in G'$. So $x^{g'/q} = z^dx^{\beta g'} \in K'(z)$. So $K'_q \subseteq K'(z)$.
 
 (2) Lemma 5.15.10, parts 2 and 3, for the map $g'' \mapsto x^{g''}$ on $q^{-1}G'$ with the basis $g_i/(n_0q)$.
 
@@ -286,7 +286,7 @@ With Lemma 5.15.18 this gives B7: a coordinate $\theta$ of $M$ over $K'$ gives a
 ### What this section does not prove
 
 - The Lean theorems of Remark 5.15.1 take B1 to B14 and the statement of Target T1 (B0) as hypotheses. Each of them is now proved in Lean for $p$ prime (#667, Section 4.8, Section 5.16 and Section 5.17), and Remark 5.17.9 gives the consequence for Theorem 5.1.1. The final theorems without hypotheses are planned in the module T2Proof, which is not in main.
-- `MonomialTransform`, the regularity of a monomial transform of a regular local ring (Lemma 5.13.7), is proved in Lean by the dimension formula (`T2MonomialTransform.monomialTransform`, #675, Theorem 5.17.6), and this gives B12. Lean does not prove the flatness statements of the first proof of Lemma 5.13.7 in Section 5.13.
+- `MonomialTransform`, the regularity of a monomial transform of a regular local ring (Lemma 5.13.7 with a valuation as in part 2), is proved in Lean by the dimension formula (`T2MonomialTransform.monomialTransform`, #675, Theorem 5.17.6), and this gives B12. Lean does not prove the flatness statements of the first proof of Lemma 5.13.7 in Section 5.13. Lean does not prove part 1 of Lemma 5.13.7 without such a valuation. Theorem 5.13.10 uses only the form with the valuation.
 - The union base is not proved defectless in Lean (Theorem 5.11.8). The Lean proof of B6 does not use this.
 - Several Lean theorems assume that $p$ is prime. B13 in the characteristic $0$ needs `T1CompleteCase.MonomialAlgebraicallyMaximal 0 r`, which is not proved.
 - Lean does not prove the value group equality of Lemma 5.5.2, part 2, nor the residue statement there, nor the distance formula of Proposition 5.4.12.
