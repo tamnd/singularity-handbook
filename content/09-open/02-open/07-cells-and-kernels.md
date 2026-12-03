@@ -101,7 +101,7 @@ So for $\Gamma \cong \mathbb{Z}^r$ the cell splits into the complete case and th
 |---|---|---|
 | $(4, 0)$ | $\mathbb{Z}^4$ | known: Theorem 2.7.6 [KK05, Theorem 1.1] |
 | $(3, 1)$ | $\mathbb{Z}^3$, complete case | known: Theorem 2.7.7 [KK09, Theorem 1.5] |
-| $(3, 1)$ | $\mathbb{Z}^3$, finite distance | open: kernel K1, Conjecture 2.7.10 |
+| $(3, 1)$ | $\mathbb{Z}^3$, finite distance | proved over an algebraically closed field (Target T1): Theorem 4.1.1, with no outside reading; this is kernel K1, Conjecture 2.7.10 |
 | $(3, 1)$ | not finitely generated | open: kernel K2, Conjecture 2.7.11 |
 | $(2, 2)$ | $\mathbb{Z}^2$, complete case | known: Theorem 2.7.7 |
 | $(2, 2)$ | $\mathbb{Z}^2$ with a finite distance, or not finitely generated | open: kernel K3, Conjecture 2.7.12 |
@@ -128,7 +128,7 @@ In Conjectures 2.7.10 to 2.7.12, $F/k$ is a function field of transcendence degr
 
 **Conjecture 2.7.10 (kernel K1).** Assume that $\Gamma \cong \mathbb{Z}^3$ and that $(F, \nu)$ is not in the complete case. Then $\nu$ has local uniformization.
 
-Status: open. This statement is not in Lean.
+Status: proved over an algebraically closed field (Target T1). It is the case $n = 4$ of Theorem 4.1.1, a result of this project with a written proof in Chapter 4. Its Lean form is proved as `Singularity.T1Proof.localUniformizationDefectOneFinitelyGenerated_holds`. The written proof is not in a journal, and an outside expert has not read it or the Lean proof. The statement keeps the name Conjecture 2.7.10 until an outside reading. Chapter 13 uses it as Theorem 4.1.1.
 
 By Proposition 2.7.8, K1 splits into the property M for these fields and local uniformization of rational function fields $k(y)$ with the same invariants and value group. Sections 3.50 to 3.54 work with valuations of this type, with the base $K_0 = k(x_1, x_2, x_3)$ of Proposition 2.7.9. Section 3.50 states the property M as a good ring (Proposition 3.50.7), keeps a good ring under several kinds of steps (Lemmas 3.50.8 and 3.50.10, Corollary 3.50.11), and leaves the Artin-Schreier defect step (Problem 3.50.20) and the immediate purely inseparable step open. Sections 3.52, 3.53 and 3.54 treat cases of the Artin-Schreier defect step (Theorem 3.52.13, Corollary 3.53.13, Corollary 3.54.17), and Problem 3.50.20 stays open. Section 3.51 is on another question, the rises of Remark 3.30.21. Volume 5, Sections 4.5, 4.7 and 4.8, treat some fields of the cell $(3, 1)$ that are given by one equation (Section 3.35). These are partial results toward K1. Sections 3.50 to 3.54 give no result toward K2, K3 or the patching statement.
 
@@ -158,7 +158,7 @@ This statement is not in Lean.
 
 *Proof.* The trivial valuation has its center at the generic point, which is regular. By Theorem 2.7.5 we can assume that $\nu$ has rank one and $d = 0$, so $F\nu = k$ and $1 \le r \le 4$. The table lists each case for each $r$: the group is $\mathbb{Z}^r$ or not finitely generated, and for $\mathbb{Z}^r$ the field is in the complete case or not. The known cases are Theorems 2.7.6 and 2.7.7 with Proposition 2.7.9, and the other cases are the three conjectures. $\square$
 
-Proposition 2.7.14 does not make the problem smaller. Each kernel is open, and $\mathrm{Res}_4$ needs Conjecture 2.7.13 in addition. The proposition is for an algebraically closed field. The text does not prove that the case of a perfect field reduces to it.
+Proposition 2.7.14 does not make the problem smaller. The kernels K2 and K3 are open, and $\mathrm{Res}_4$ needs Conjecture 2.7.13 in addition. Kernel K1 is Theorem 4.1.1 over an algebraically closed field, with no outside reading. So the hypothesis of Proposition 2.7.14 reduces to Conjectures 2.7.11 and 2.7.12. Chapter 13 states this form as Theorem 13.1.7. Section 13.4 writes the case $d \ge 1$ of Theorem 2.7.5 in full (arrow (b), the change of the ground field), and Section 13.5 will write the case of rank at least 2 (arrow (a)). The proposition is for an algebraically closed field. The text does not prove that the case of a perfect field reduces to it.
 
 ### The second decomposition
 
@@ -194,11 +194,11 @@ The exercises check the bookkeeping of the cells. They do not touch the kernels.
 
 ### What this section does not prove
 
-This section does not prove local uniformization or resolution of singularities in positive characteristic and dimension 4 or more. It does not prove Conjectures 2.7.10 to 2.7.13. It does not prove a new case of a cell of dimension 4. It does not prove the reduction from a perfect field to an algebraically closed field. It does not prove a form of Theorem 2.7.4 with a bound on the dimension. Remark 2.7.17 is a sketch.
+This section does not prove local uniformization or resolution of singularities in positive characteristic and dimension 4 or more. It does not prove Conjectures 2.7.10 to 2.7.13. Conjecture 2.7.10 is the case $n = 4$ of Theorem 4.1.1 (Chapter 4), not a result of this section. It does not prove a new case of a cell of dimension 4. It does not prove the reduction from a perfect field to an algebraically closed field. It does not prove a form of Theorem 2.7.4 with a bound on the dimension. Remark 2.7.17 is a sketch.
 
 ### Status
 
-This section is a survey with two small statements. Theorems 2.7.4, 2.7.6, 2.7.7 and 2.7.15 and part 2 of Proposition 2.7.8 are cited from the literature. Proposition 2.7.3 and Theorems 2.7.5 and 2.7.16 are proved in Volumes 3, 5 and 9. Part 1 of Proposition 2.7.8 rests on Theorem 3.23.11. Propositions 2.7.9 and 2.7.14 are elementary and proved here. Conjectures 2.7.10 to 2.7.13 are open.
+This section is a survey with two small statements. Theorems 2.7.4, 2.7.6, 2.7.7 and 2.7.15 and part 2 of Proposition 2.7.8 are cited from the literature. Proposition 2.7.3 and Theorems 2.7.5 and 2.7.16 are proved in Volumes 3, 5 and 9. Part 1 of Proposition 2.7.8 rests on Theorem 3.23.11. Propositions 2.7.9 and 2.7.14 are elementary and proved here. Conjectures 2.7.11 to 2.7.13 are open. Conjecture 2.7.10 is proved over an algebraically closed field by Theorem 4.1.1 (Target T1), with no outside reading.
 
 ### Notes and references
 

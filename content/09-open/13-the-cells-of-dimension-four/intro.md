@@ -1,0 +1,27 @@
+# The cells of dimension four
+
+This chapter treats Target T6, the table of the cells of dimension four, as one text for students. Let $k$ be an algebraically closed field of characteristic $p > 0$, and let $F/k$ be a function field of transcendence degree 4. The main theorem of the chapter is Theorem 13.1.7: if the kernels K2 and K3 of Section 2.7 hold for $k$, then each valuation of $F/k$ has local uniformization. It is Proposition 2.7.14 with kernel K1 replaced by Theorem 4.1.1 (Target T1).
+
+The proof has two reductions and a table. Arrow (a) reduces a valuation of rank at least 2 to valuations of lower transcendence degree, through the coarsening. Arrow (b) reduces a valuation with a transcendental residue field to a valuation over a larger ground field and in lower transcendence degree. After the two arrows, only the valuations of rank one with residue field $k$ are left. They fall into the cells $(r, s)$ of Section 2.7, and the table gives the status of each cell. Sections 3.35 and 3.43 contain the two arrows as research results. This chapter writes them again from the start, with each step of the proof.
+
+### What the chapter proves, and what it does not prove
+
+The chapter does not prove local uniformization in transcendence degree 4, and it does not prove resolution of singularities in characteristic $p$ in dimension 4 or more. Theorem 13.1.7 assumes Conjectures 2.7.11 and 2.7.12, the kernels K2 and K3, and these are open. Theorem 13.1.7 is also only over an algebraically closed field. The step from an algebraically closed field to an arbitrary field of characteristic $p$ is open (Remark 13.1.11).
+
+Sections 13.1 to 13.4 prove these steps in full. Section 13.2 proves the dimension formulas (D1) and (D2) of Lemma 3.43.2 from the Noether normalization, and the finiteness of the rank. Section 13.3 proves the facts on convex subgroups, the coarsening and the residue valuation that arrow (a) uses. Section 13.4 proves arrow (b): the change of the ground field, which is Volume 5, Lemma 1.4.2, and Lemma 3.43.4. The chapter cites local uniformization in transcendence degree at most 3 over each field of characteristic $p$ (Lemma 3.43.3, with [Lip78] and [CP19]), the theorems of Knaf and Kuhlmann [KK05] and [KK09], and Theorem 4.1.1. Theorem 4.1.1 and the results of Section 3.43 are results of this project with written proofs. An outside expert has not read them.
+
+Lean: the statements of Section 13.4 are proved in Lean, with local uniformization in lower transcendence degree as a hypothesis. Many facts of Sections 13.2 and 13.3 are proved in Lean, and each statement names them. The Lean form of Theorem 13.1.7, `Singularity.localUniformizationAlgClosedFour_of_cellTable`, and the Lean files for the dimension formulas and the reduction to rank one are in progress (tamnd/singularity-lean#687). Remark 13.1.8 gives the planned Lean statement and its hypotheses.
+
+### The sections
+
+Section 13.1 states Theorem 13.1.7, local uniformization $\mathrm{LU}(p, n)$ over each field of characteristic $p$, the invariants of a valuation and the cells. It proves that a rational function field is not perfect (Lemma 13.1.9), and it explains why the ground field of $\mathrm{LU}(p, n)$ is each field of characteristic $p$ and not only an algebraically closed field. It gives the table of the cells and the plan of the chapter.
+
+Section 13.2 proves the dimension theory of domains of finite type over a field: the Noether normalization, the transcendence degree of the quotients, and the formulas (D1) and (D2) for the height and the dimension (Lemma 13.2.8). It proves that the convex subgroups of a value group form a chain and that the rank of a valuation of a function field is finite.
+
+Section 13.3 proves that a value group of finite rank has a smallest nonzero convex subgroup $\Delta$, and that $\Delta$ is archimedean. It builds the coarsening $\nu_1$ with respect to $\Delta$ and the residue valuation $\bar\nu$ on the residue field of $\nu_1$. It proves that the rank and the rational rank split along $\nu_1$ and $\bar\nu$, and that $\nu_1$ has a transcendental residue field (Theorem 13.3.9).
+
+Section 13.4 proves arrow (b). It lifts a transcendence basis of the residue field (Lemma 13.4.1), changes the ground field (Lemma 13.4.2 and Lemma 13.4.3, which is Volume 5, Lemma 1.4.2), computes the invariants over the new field (Proposition 13.4.4), and proves Lemma 3.43.4 (Corollary 13.4.6). It ends with the case of transcendence degree 4 (Corollary 13.4.7) and three examples.
+
+Sections 13.5 to 13.12 are not written yet. Their titles and their content can change. The plan in Section 13.1 lists them: arrow (a) and the gluing lemma, the transcendence degrees 0 to 3, the Abhyankar cell, the complete case, the cell $(3, 1)$, the table with the proof of Theorem 13.1.7, the open part, and the formal proof.
+
+Each section has examples and exercises with hints. Each section ends with a list of what it does not prove, its status and its references.
