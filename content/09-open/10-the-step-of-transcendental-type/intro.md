@@ -32,4 +32,6 @@ Section 10.8 is for the reader who wants to read the Lean proof. It states the L
 
 Section 10.9 is an appendix on the henselization of a valued field of rank one. It defines the henselization $E^h$ inside a henselian field (Definition 10.9.1) and proves its universal property (Proposition 10.9.2). It proves the lemma of Hensel in a complete field of rank one (Lemma 10.9.3), constructs the completion (Proposition 10.9.4), and deduces that $E$ is dense in $E^h$ (Theorem 10.9.5). It then shows that a pCs in $E$ has the same limits and the same type over $E$ and over $E^h$ (Corollaries 10.9.6 and 10.9.7). These are the inputs of Lemma 10.3.11 and of Proposition 10.7.4, part 3.
 
-Sections 10.2 to 10.7 have exercises with hints. Each section ends with a list of what it does not prove, its status and its references.
+Section 10.10 gives complete solutions of the exercises of Sections 10.2 to 10.7. It checks the numbers of Test 1 and Test 2 again with exact arithmetic, and it shows by examples why Step 5 puts the products $ab'$ and $a'b$ into $Z$ (Exercises 10.6.2 and 10.6.4) and why the identity $g(t_2) = z^2 + z$ of Test 2 gives no state of $E(t_2)$ (Exercise 10.7.5).
+
+Sections 10.2 to 10.7 have exercises with hints, and Section 10.10 solves them. Each section ends with a list of what it does not prove, its status and its references.
