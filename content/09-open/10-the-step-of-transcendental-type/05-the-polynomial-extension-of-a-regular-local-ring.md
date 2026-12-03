@@ -141,7 +141,7 @@ Part 8 is the form in which Step 3 of the proof of Theorem 10.1.1 uses the ring:
 2. Essentially of finite type. The proof of Lemma 3.45.17 says that $R'$ is a localization of $C[t]$ at a prime ideal. It does not name the prime ideal, and it does not prove the two inclusions. Part 3 of Lemma 10.5.4 does this for $s = 1$, with $Q = (\mathfrak{m}, t') \cap C[t']$. It also replaces the algebra $B$ by its image in $R_E$, which the proof of Lemma 3.45.17 does tacitly.
 3. Domination. The proof of Lemma 3.45.17 refers to "Step 3 of the proof of Lemma 3.45.7" for the last step. Part 5 of Lemma 10.5.4 gives the argument directly, with fact 3.
 
-The hypothesis $\nu(t') > 0$ is used only in part 5. It cannot be dropped. If $\nu(t') < 0$, then $t' \in R'$ but $t' \notin \mathcal{O}_F$, so $\nu$ does not dominate $R'$. If $\nu(t') = 0$, then $R' \subseteq \mathcal{O}_F$, but $t'$ lies in the maximal ideal of $R'$ and not in $\mathfrak{m}_F$, so again $\nu$ does not dominate $R'$ (Exercise 4). This is why the Taylor bound must give a new variable of positive value (Remark 10.4.2).
+The hypothesis $\nu(t') > 0$ is used only in part 5. It cannot be dropped. If $\nu(t') < 0$, then $t' \in R'$ but $t' \notin \mathcal{O}_F$, so $\nu$ does not dominate $R'$. If $\nu(t') = 0$, then $R_E[t'] \subseteq \mathcal{O}_F$, but $t'$ lies in the maximal ideal of $R'$ and not in $\mathfrak{m}_F$, so again $\nu$ does not dominate $R'$. In this case $R'$ need not lie in $\mathcal{O}_F$: if the residue of $t'$ is $1$, then $1 - t'$ is a unit of $R'$ with a positive value, so $1/(1 - t') \notin \mathcal{O}_F$. In Exercise 4 the residue of $t'$ is transcendental over $k$, and there $R' \subseteq \mathcal{O}_F$. This is why the Taylor bound must give a new variable of positive value (Remark 10.4.2).
 
 Status: a comparison with the proof of Lemma 3.45.17. The proof of Lemma 10.5.4 is elementary. None of the three points is a gap in the truth of Lemma 3.45.17: each is a standard fact that the proof does not write out.
 
@@ -172,7 +172,7 @@ Status: elementary.
 ### Status
 
 - Definition 10.5.1, the quoted facts, Lemma 10.5.3 and Theorem 10.5.2 are standard ([Mat], [AM69], [Eis95]). We give complete proofs of Lemma 10.5.3 and Theorem 10.5.2 from the quoted facts.
-- Lemma 10.5.4 is Lemma 3.45.17 for $s = 1$. It is elementary. The proof fills in the three points of Remark 10.5.5. It was read by its writer only.
+- Lemma 10.5.4 is Lemma 3.45.17 for $s = 1$. It is elementary. The proof fills in the three points of Remark 10.5.5. A reading inside the project (research notes, full-reading-1-chapter10) checked it line by line and found no false step.
 - Example 10.5.6 is elementary. No statement of this section is in Lean.
 
 ### Notes and references

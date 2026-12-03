@@ -20,7 +20,7 @@ In this chapter $k$ is a field. We do not fix its characteristic, and we do not 
 
 This is Theorem 3.58.7.
 
-Status: a result of this project. It is the form, for the property M, of a known step: [KK09, Lemma 3.9] treats immediate transcendental steps of transcendental approximation type in the language of smooth uniformization. The proof is new in this form, and it is not yet in a journal. The proof does not use [KK09, Lemma 3.9]. The proof of Theorem 3.58.7 was read line by line inside the project, and the reading found no false step. An outside expert has not read it.
+Status: a result of this project. It is the form, for the property M, of a known step: [KK09, Lemma 3.9] treats immediate transcendental steps of transcendental approximation type in the language of smooth uniformization. The proof is new in this form, and it is not yet in a journal. The proof does not use [KK09, Lemma 3.9]. The proof of Theorem 3.58.7 was read line by line inside the project (research notes, full-reading-2-chapter3), and the reading found no false step. The proof in this chapter was read line by line inside the project (research notes, full-reading-1-chapter10). That reading found no mathematical gap, and it corrected local errors in the remarks and exercises. An outside expert has not read it.
 
 Lean: the statement is `Singularity.PropertyMPseudoLimitStep` in the module `Singularity.Valuation.PropertyM` of tamnd/singularity-lean (issue tamnd/singularity-lean#677). It is stated, and it is not proved in Lean.
 
@@ -92,7 +92,7 @@ The proof does not use these hypotheses.
 
 ### Status
 
-- Theorem 10.1.1 is Theorem 3.58.7. It is a result of this project. The proof is new in this form, and it is not yet in a journal. It was read inside the project only.
+- Theorem 10.1.1 is Theorem 3.58.7. It is a result of this project. The proof is new in this form, and it is not yet in a journal. It was read inside the project only (research notes, full-reading-2-chapter3 and full-reading-1-chapter10).
 - Remark 10.1.2 compares the handbook form with the Lean form. The Lean statement `Singularity.PropertyMPseudoLimitStep` is stated, and it is not proved.
 
 ### Notes and references
