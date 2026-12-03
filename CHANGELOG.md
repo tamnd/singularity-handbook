@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.11.2] - 2026-12-04
+
 ### Added
 
 - Volume 9, Chapter 9 (The proof of Target T5): Section 9.15 (Key polynomials and the reduction of the discontinuous part to FIN). The Gauss valuation of a disc, truncation and the fact that $I(Q)$ consists of powers of $p$ give the basic tools (Lemmas 9.15.1 to 9.15.5). Key polynomials of one degree form plateaus (Lemma 9.15.6, Corollary 9.15.7). A key polynomial with $1 \in I(Q)$ gives a Krasner approximant, so no Artin-Schreier equality tower occurs when $t$ is not Krasner approximable and $L(t)/L$ is immediate (Corollaries 9.15.9 and 9.15.10). Remark 9.15.11 records what this adds to Section 9.14, which is not changed. The derivation $D$ is bounded with the constant $C$ if and only if $\sigma(Q) \le C$ for each key polynomial $Q$ (Proposition 9.15.12, Corollary 9.15.13), and $\sigma$ grows along one degree and across record degrees (Proposition 9.15.14, Remark 9.15.15, Example 9.15.16). Through the Kähler seminorm, $D$ is not bounded if and only if the separable algebraic elements are dense (Theorem 9.15.17, relative to [KT18, Lemma 2.4]). So the discontinuous part of (O) lies where FIN fails (Corollary 9.15.18, relative to [KT18] and [Du]). Remarks 9.15.19 and 9.15.20 treat separable approximants and an example of Temkin, and Question 9.15.21 states FIN on (O1) as the next target. Nothing is in Lean.
