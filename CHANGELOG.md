@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Chapter 9 (The proof of Target T5): Section 9.12 (The $p$-degree sorting of the class (O) and the obstruction to towers). A discontinuous derivation forces closure (Proposition 9.12.1), $\tau(F) = 2$ forces the $p$-degree $p^{m+2}$ (Theorem 9.12.2), the three open classes of cell 4 are sorted by $p$-degree (Corollary 9.12.3), and towers of additive equations are obstructed in fields with value group $\mathbb{Z}^m$ (Theorem 9.12.7), with a tower in a Hahn field as a worked example and the next target as an open question. Nothing is in Lean.
+
 ### Changed
 
 - Volume 9, Chapter 7 (The proof of Target T3): the Lean lines now read `main` of tamnd/singularity-lean at commit 363d9b0, where the assembly of Target T3 from four named hypotheses is merged (tamnd/singularity-lean#720, refers to #715). Each name of `Singularity.T3Assembly` and the new names `PropertyMWildCorankOne` and `propertyM_of_tame_of_wild` of `TameCorankOne` are now on `main` and not in progress. Lemmas 7.2.2, 7.2.3 and 7.2.7, Proposition 7.4.28, parts 2 and 6, and Lemma 7.4.29, part 1, now name their partial Lean forms in `Singularity.T3CompletionDegree` (tamnd/singularity-lean#709), and Section 7.9 has a new part on that module. The four fields of `T3Hypotheses` are still not proved in Lean, (UP$_m$) is still open for $m \ge 3$, and Target T3 is not proved.
