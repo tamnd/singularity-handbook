@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.11.5] - 2026-12-04
+
 ### Added
 
 - Volume 9, Section 7.11 (The second attack on the step by a p-th root): the refereed results of a third research round on (UP$_m$), from the notes A1 to A9 and their referee reports. (J$_m$) is the same as $\mathcal{A}_m$, and it is enough to treat polynomial lines in one chart. Straightening of $p$-closed lines gives (J$_1$) under (G1) to (G4). Good rings along $\nu$, Perron steps and adapted chains give the valuative monomial form for $m = 1$ under (G1) to (G4). The norm view separates orthogonal bases from orthogonal $p$-bases and refutes the first form of the slot conjecture. The split by value group reduces (UP$_m$) to (T$_m$) and two cases. The named tie elements of Chapter 6 are members of systems, and the mixed tie of Corollary 6.31.13 is good for every field of Theorem 6.31.10. The section studies the uncovered set of one test field, and gives a sufficient condition for (J$_m$) by principal log minors. Nothing proves (UP$_m$) for $m \ge 3$, and nothing is in Lean (Statements 7.11.1 to 7.11.105).
