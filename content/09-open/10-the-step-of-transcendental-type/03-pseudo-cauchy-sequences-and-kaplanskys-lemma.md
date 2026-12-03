@@ -218,9 +218,9 @@ So Theorem 10.1.1 contains Proposition 3.45.10 for $s = 1$. A dense step in seve
 
 ### The henselization
 
-The last claim of Theorem 10.1.1 compares the type over $E$ with the type over the henselization $E^h$. The proof of M($E(t)$) does not use it. We use one fact that we do not prove: a valued field of rank one is dense in its henselization, because the henselization lies in the completion [Kuh-book].
+The last claim of Theorem 10.1.1 compares the type over $E$ with the type over the henselization $E^h$. The proof of M($E(t)$) does not use it. We use one fact from Section 10.9: a valued field of rank one is dense in its henselization (Theorem 10.9.5). Section 10.9 proves it through the completion.
 
-**Lemma 10.3.11 (over $E$ and over $E^h$).** Let $(L, \nu)$ be a valued field of rank one, let $E \subseteq L$ be a subfield, let $t \in L$, and let $E^h$ be the henselization of $E$ inside a henselization $L^h$ of $L$. Then:
+**Lemma 10.3.11 (over $E$ and over $E^h$).** Let $(L, \nu)$ be a valued field of rank one, let $E \subseteq L$ be a subfield, let $t \in L$, and let $E^h$ be the henselization of $E$ inside a henselization $L^h$ of $L$ (Definition 10.9.1 with $\Omega = L^h$). Then:
 
 1. If $t \notin E^h$, then $\nu(t - E) = \nu(t - E^h)$.
 2. The approximation type of $t$ over $E$ is transcendental if and only if the approximation type of $t$ over $E^h$ is transcendental.
@@ -232,7 +232,7 @@ Status: a result of this project. We did not search the literature for it, and w
 
 This statement is not yet in Lean.
 
-*Proof.* (1) The inclusion $\nu(t - E) \subseteq \nu(t - E^h)$ is clear. Let $b \in E^h$. Since $t \ne b$, the value $\nu(t - b)$ is finite. By density take $c \in E$ with $\nu(b - c) > \nu(t - b)$. Then $\nu(t - c) = \nu((t - b) + (b - c)) = \nu(t - b)$.
+*Proof.* (1) The inclusion $\nu(t - E) \subseteq \nu(t - E^h)$ is clear. Let $b \in E^h$. Since $t \ne b$, the value $\nu(t - b)$ is finite. By density (Theorem 10.9.5) take $c \in E$ with $\nu(b - c) > \nu(t - b)$. Then $\nu(t - c) = \nu((t - b) + (b - c)) = \nu(t - b)$.
 
 (2) "If". By Lemma 10.3.8, part 3, over the base $E^h$, the element $t$ is transcendental over $E^h$. So $t \notin E^h$, and part 1 gives $\nu(t - E) = \nu(t - E^h)$. This set has no largest element. Let $f \in E[X]$. Its value is fixed on a ball $\{c \in E^h : \nu(t - c) \ge \gamma\}$ with $\gamma \in \nu(t - E^h) = \nu(t - E)$. The ball of $\gamma$ over $E$ is a subset of it, so the value is fixed over $E$ too.
 
@@ -244,7 +244,7 @@ $$\nu(g(t) - g(c)) = \beta_h + h\,\nu(t - c) \quad \text{for each } c \in E^h \t
 Step (b): the value at the center is too small. The value $\nu(g(t))$ is finite, because $t$ is transcendental over $E^h$. If $\beta_h + h\gamma' > \nu(g(t))$ for one $\gamma' \ge \gamma_1$ in $S$, then $\nu(g(c)) = \nu(g(t))$ for each $c$ in the ball of $\gamma'$, and the value of $g$ is fixed. This is false. So $\beta_h + h\gamma \le \nu(g(t))$ for all $\gamma \ge \gamma_1$ in $S$. The left side is strictly increasing in $\gamma$, and $S$ has no largest element, so the inequality is strict. Hence
 $$\nu(g(c)) = \beta_h + h\,\nu(t - c) < \nu(g(t)) \quad \text{for each } c \in E^h \text{ with } \nu(t - c) \ge \gamma_1.$$
 
-Step (c): from $E^h$ to $E$. For such $c$ we have $\nu(c) \ge \min(\nu(t), \gamma_1) =: \kappa$. Write $g = \sum_{j \le n}a_jX^j$. By density choose $a'_j \in E$ with $\nu(a_j - a'_j) > \nu(g(t)) + j\max(0, -\kappa)$, and put $g' = \sum_ja'_jX^j \in E[X]$. For each $c$ as above,
+Step (c): from $E^h$ to $E$. For such $c$ we have $\nu(c) \ge \min(\nu(t), \gamma_1) =: \kappa$. Write $g = \sum_{j \le n}a_jX^j$. By density (Theorem 10.9.5) choose $a'_j \in E$ with $\nu(a_j - a'_j) > \nu(g(t)) + j\max(0, -\kappa)$, and put $g' = \sum_ja'_jX^j \in E[X]$. For each $c$ as above,
 $$\nu((g - g')(c)) \ge \min_j\big(\nu(a_j - a'_j) + j\nu(c)\big) > \nu(g(t)) + \min_j j\big(\max(0, -\kappa) + \kappa\big) \ge \nu(g(t)).$$
 So for each $c \in E$ with $\nu(t - c) \ge \gamma_1$ we get $\nu(g'(c)) = \nu(g(c)) = \beta_h + h\,\nu(t - c)$. In particular $g' \ne 0$. Let $\gamma \in \nu(t - E)$. Since $\nu(t - E) = S$ has no largest element, there are $c_1, c_2 \in E$ with $\max(\gamma, \gamma_1) \le \nu(t - c_1) < \nu(t - c_2)$. Since $h \ge 1$, $\nu(g'(c_1)) < \nu(g'(c_2))$. So the value of $g'$ is not constant on the ball of $\gamma$ over $E$, and the approximation type of $t$ over $E$ does not fix the value of $g' \in E[X]$. This is a contradiction.
 
@@ -263,7 +263,7 @@ So in rank one, "transcendental type over $E$" and "transcendental type over $E^
 
 ### What this section does not prove
 
-- It does not prove that a valued field of rank one is dense in its henselization. Lemma 10.3.11 quotes this fact from [Kuh-book].
+- It does not prove that a valued field of rank one is dense in its henselization. Section 10.9 proves this (Theorem 10.9.5), and Lemma 10.3.11 uses it from there.
 - It does not prove that the approximation type of an element of algebraic type has a degree that is a power of $p$ over a henselian field ([KV, Proposition 6.5]). The step of algebraic type is not treated in this chapter.
 - In the general case of part 2 of Lemma 10.3.8 it uses the axiom of choice. In rank one countable choice is enough. The proof of M($E(t)$) in Theorem 10.1.1 does not use part 2. The claim on the henselization uses part 2 only through the proof of Lemma 10.3.11, part 2, direction "only if", for the transcendence of $t$ over $E$. When Lemma 10.3.11, part 3, calls part 2, a pCs of transcendental type with the limit $t$ is given, and Lemma 10.3.7, part 3, gives this transcendence directly.
 
@@ -271,7 +271,7 @@ So in rank one, "transcendental type over $E$" and "transcendental type over $E^
 
 - Definitions 10.3.1, 10.3.3, 10.3.5 and 10.3.6 are standard ([Kap42], [KV, Section 5]).
 - Lemmas 10.3.2 and 10.3.4 and Remark 10.3.10 are elementary. Lemma 10.3.7 is known ([Kap42]). Lemmas 10.3.8 and 10.3.9 are known in substance ([Kap42], [KV]). We prove them in full.
-- Lemma 10.3.11 is a result of this project (Lemma 3.58.5). It uses the density of a field of rank one in its henselization as cited input.
+- Lemma 10.3.11 is a result of this project (Lemma 3.58.5). It uses the density of a field of rank one in its henselization, which Theorem 10.9.5 proves.
 - The notion of a pCs of transcendental type is in Lean for sequences indexed by $\mathbb{N}$ (`Singularity.IsTranscendentalType`). Lemma 10.3.2, part 3, and Lemma 10.3.7 are proved in Lean for a pCs indexed by $\mathbb{N}$ (PR #694). Section 10.8 describes the Lean proof. The other lemmas of this section are not in Lean.
 
 ### Notes and references
@@ -281,4 +281,4 @@ The pseudo Cauchy sequences go back to Ostrowski, and Kaplansky [Kap42] used the
 - [Kap42] I. Kaplansky, Maximal fields with valuations, Duke Math. J. 9 (1942), pages 303 to 321. Used: pseudo Cauchy sequences, their type, Lemma 10.3.7 and Lemma 10.3.8, part 3. We did not read [Kap42]. We follow the account in [KV].
 - [KV] F.-V. Kuhlmann and I. Vlahu, The relative approximation degree in valued function fields, Math. Z. 276 (2014), arXiv 1304.0200. Used: Section 5 for the approximation types, Lemmas 5.1 and 5.2, Theorem 6.1 and Corollary 6.2 for comparison.
 - [KK09] H. Knaf and F.-V. Kuhlmann, Every place admits local uniformization in a finite extension of the function field, Adv. Math. 221 (2009), arXiv math/0702856. Used: Lemma 2.17, for comparison in Remark 10.3.10.
-- [Kuh-book] F.-V. Kuhlmann, Valuation Theory, book in preparation. Used: the henselization, and the density of a field of rank one in its henselization.
+- [Kuh-book] F.-V. Kuhlmann, Valuation Theory, book in preparation. Used: the henselization, and the density of a field of rank one in its henselization. Section 10.9 proves the density.
