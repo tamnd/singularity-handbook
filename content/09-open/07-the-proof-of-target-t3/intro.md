@@ -17,6 +17,8 @@ So for each $m$, Target T3 follows from (UP) and from the results that the chapt
 
 (UP) is open for each $m \ge 3$ (Problem 6.11.13). So Target T3 is open for each $m \ge 3$. This chapter does not prove it. For $m \le 2$ the field $F$ has the transcendence degree at most 3, and M($F$) follows from Theorem 3.48.7, which rests on the work of Cossart and Piltant and of Cossart, Jannsen and Saito. Target T3 is not new for these $m$. The chapter does not prove local uniformization in characteristic $p$ in dimension 4 or more, and it does not prove the open problem $\mathrm{Res}(p, 4)$ of this volume.
 
+Section 7.7 treats the small cases. For $m = 1$ it proves (UP$_1$) again in full, by a derivation that kills $c$ and the normal form of Giraud for functions on surfaces, and it gets T3(1) with a list of all inputs. For $m = 2$ it gets (UP$_2$) and T3(2) from Theorem 3.48.7, which quotes Cossart and Piltant and Cossart, Jannsen and Saito. It shows that (UP$_m$) is HR on the hypersurfaces $W^p = c$ of dimension $m + 1$, and it explains why the handbook has no elementary proof for $m = 2$.
+
 Section 7.9 describes the Lean form of Target T3. The statement of Target T3 and the statement of (UP) are on `main`, and so is a part of the criterion of the step (tamnd/singularity-lean#690). The assembly of Theorem 7.1.3 from four named hypotheses is in progress (tamnd/singularity-lean#673) and not merged. One hypothesis is (UP), which is open for $m \ge 3$. The other three have written proofs in this volume but no Lean proof. So Target T3 is not proved in Lean.
 
 ### The sections
