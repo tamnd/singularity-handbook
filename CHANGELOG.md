@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.9.11] - 2026-12-03
+
+### Fixed
+
+- `EDITION` now pins the map at commit 25de226 of tamnd/singularity (release v0.4.99). Editions 0.9.6 to 0.9.10 pinned commit 51e8315, which is not in tamnd/singularity. The job "volumes 0 to 9" could not check out the map, so the tag builds of these editions made no PDF and no EPUB, and the same job failed on each pull request.
+
 ### Added
 
 - Volume 9, Section 4.8: the proof of Theorem 4.8.24, the Lean proof of the property M of Target T1 (tamnd/singularity-lean#712, refers to #609), in the language of the chapter. The proof now has five steps. Lemma 4.8.25 identifies the union base with $k(x)^h$ and proves a transcendence fact, Proposition 4.8.26 gets an element with a support from the descent of Target T1, and Remark 4.8.27 explains why the proof needs no defect step over a union base. The Conventions now say that the Lean form of a coordinate asks for a finite distance. Sections 11.7, 11.10, 13.9 and 13.10 no longer say that only the local uniformization part of Theorem 4.1.1 is in Lean.
