@@ -192,7 +192,7 @@ Status: result of this project, not in a journal. No outside referee has read th
 
 The field. Each generator of $F$ has a power in $M$, so $F/M$ is algebraic and finitely generated, and it is finite. So $\operatorname{trdeg}_kM = r + s$, and the $r + s$ generators $x', z'$ of $M$ are algebraically independent. The embedding of $F$ into the fraction field of $k[[X]]$ with $x \mapsto X$ and $z \mapsto \varphi$ (Proposition 11.14.14) maps $x'_i$ to $\rho(X'_i)$ and $z'_l$ to $\rho(\varphi'_l)$. The map $\rho$ extends to the fraction fields, with $\nu_\gamma \circ \rho = \nu_{\gamma'}$. So for $g \in k(X', Z)$
 $$\nu(g(x', z')) = \nu_\gamma(\rho(g(X', \varphi'))) = \nu_{\gamma'}(g(X', \varphi')).$$
-The map $g(x', z') \mapsto g(X', \varphi')$ is injective, so $\varphi'_1, \dots, \varphi'_s$ are algebraically independent over $k(X')$. So $(M, \nu)$ is the rational arc pair with the values $\gamma'$ and the arc $\varphi'$. Proposition 11.14.14 gives the arc chart $k[x', z']_{(x', z')}$ and $\mathrm{MJ}$ for $M$. For $M = F^q$ take $q_i = q'_l = q$. Since $k$ is perfect, $F^q = k(x^q, z^q)$. $\square$
+The map $g(x', z') \mapsto g(X', \varphi')$ is injective, so $\varphi'_1, \dots, \varphi'_s$ are algebraically independent over $k(X')$. So $(M, \nu)$ is the rational arc pair with the values $\gamma'$ and the arc $\varphi'$. Proposition 11.14.14 gives the arc chart $k[x', z']_{(x', z')}$ of $(M, \nu)$. Corollary 11.14.11, part 1, applied to $(F, \nu)$ and the subfield $M$, gives $\mathrm{MJ}(F, \nu)$ for $M$, each $A$ and each $f$. For $M = F^q$ take $q_i = q'_l = q$. Since $k$ is perfect, $F^q = k(x^q, z^q)$. $\square$
 
 The condition $q_i \le q'_l$ is needed for this proof. For $M = k(x_1^p, x_2, \dots, x_r, z)$ the series $\varphi_l$ is not a series in $X_1^p, X_2, \dots, X_r$ in general. We do not know an arc chart for such $M$. So Problem 11.14.16 stays open.
 
@@ -248,9 +248,10 @@ This statement is not in Lean.
 
 - It does not decide whether a pair in the complete case with $s \ge 1$ and $\Gamma \cong \mathbb{Z}^r$, $r \ge 2$, has an arc chart (Problem 11.15.10).
 - It does not prove $\mathrm{MJ}(F, \nu)$ for the pairs of Theorem 11.15.7 (Problem 11.15.11). It does not show that $\mathrm{MJ}$ fails for any pair. It shows only that the method of Section 11.14 does not reach these pairs.
-- It does not prove $\mathrm{MJ}(3, k)$. The pairs of $\mathcal{C}(3, k)$ with $s = 1$ stay open (Problem 11.13.13), and Corollary 11.15.8 shows that arc charts do not cover them.
+- It does not prove $\mathrm{MJ}(3, k)$. The pairs of $\mathcal{C}(3, k)$ with $s = 1$ stay open (Problem 11.13.13), and Corollary 11.15.8 shows that arc charts do not cover all of them.
 - It does not prove $\mathrm{MJ}(F, \nu)$ for a rational arc pair with $r \ge 2$ and $s \ge 1$. It proves $\mathrm{MJ}$ only for the subfields of Proposition 11.15.9. Problem 11.14.16 stays open.
 - It builds pairs without an arc chart only with $s = 1$. Each pair of $\mathcal{C}(n', k)$ that contains a pair of Theorem 11.15.7 has no arc chart, but we do not construct such pairs with $s \ge 2$ here.
+- It shows that a pair $(F, \nu)$ of Theorem 11.15.7 and its subfields $F^q$ have no arc chart (Theorem 11.15.7, part 3, and Exercise 3). It does not decide this for the other subfields of finite index of $F$. Corollary 11.15.8 does not need them, because part 2 of Corollary 11.14.11 asks for an arc chart on each subfield of finite index, $M = F$ included.
 - It gives no new case of local uniformization or of Target T7.
 - It does not prove the theorem of Kaplansky [Kap42], the generalized stability theorem [Kuh10], the facts of [Kuh-book] on completions and henselizations, the structure theorem of Cohen or the intersection theorem of Krull. It uses them.
 
@@ -262,6 +263,7 @@ This statement is not in Lean.
 - Corollary 11.15.8 shows that the statement of Problem 11.14.15 is false. Problem 11.15.10 is its corrected form.
 - Problems 11.15.10 and 11.15.11 are open in this handbook.
 - Examples 11.15.12 and 11.15.13 are elementary computations, checked by hand.
+- A referee check of this section read each proof, both examples and the solutions of the exercises again. It checked that the pair of Theorem 11.15.7 has the value group $\bigoplus_i\mathbb{Z}\gamma_i$ and no larger group, because $K(z)/K$ is immediate, and that "no arc chart" holds for each model and each choice of parameters, because each arc chart gives a valued embedding (Corollary 11.15.4). It found no error in the statements. It made two small changes: the proof of Proposition 11.15.9 now cites Corollary 11.14.11, part 1, for $\mathrm{MJ}$ on the subfield $M$, and the solution to Exercise 4 no longer calls Proposition 2.7.9, part 3, a consequence of Theorem 11.14.12, because the proof of Theorem 11.14.12 uses that statement through Proposition 11.9.2. This check is part of this project. It is not an outside referee.
 - Nothing in this section is in Lean. Definition 3.45.4 of a dense subfield is in Lean as `Singularity.DenseSubfield`.
 
 ### Notes and references
