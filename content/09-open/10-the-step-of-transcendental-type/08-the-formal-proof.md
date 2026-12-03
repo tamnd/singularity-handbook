@@ -366,7 +366,7 @@ What PR #770 does not prove. The example of Test 2 (Proposition 10.7.4) is not i
 
 ### The axioms
 
-The pull request #717 reports that `#print axioms Singularity.T9Assembly.propertyMPseudoLimitStep_holds` gives only `propext`, `Classical.choice` and `Quot.sound`. The pull requests #694, #700 and #729 report the same for their main theorems. The pull request #730 reports the same for the 25 theorems of `T9Immediate`, `T9Henselization`, `T9Subfield` and `T9Tower`, and for `T9Assembly.hasPropertyM_of_isPseudoLimit`. These are the standard axioms of Lean and Mathlib. There is no `sorry` and no new axiom. This section does not record the axioms of the theorems of `T9Family` (PR #770). The module contains no `sorry` and no `axiom`. The named propositions `TaylorBound` and `PolynomialStateExists` of Theorem 10.8.11 are definitions of type `Prop`, not axioms, and `taylorBound_holds` and `polynomialStateExists_holds` prove them.
+The pull request #717 reports that `#print axioms Singularity.T9Assembly.propertyMPseudoLimitStep_holds` gives only `propext`, `Classical.choice` and `Quot.sound`. The pull requests #694, #700 and #729 report the same for their main theorems. The pull request #730 reports the same for the 25 theorems of `T9Immediate`, `T9Henselization`, `T9Subfield` and `T9Tower`, and for `T9Assembly.hasPropertyM_of_isPseudoLimit`. These are the standard axioms of Lean and Mathlib. There is no `sorry` and no new axiom. The pull request #770 reports the same for `T9Family.propertyMPseudoLimitStepFamily_holds`, `T9Family.stepOfTranscendentalType`, `T9Family.isTranscendentalTypeFamily_henselization_iff`, `T9Family.tower`, `T9Family.tower_le_henselization`, `T9Family.tower_hypothesis_henselization_iff` and `T9Family.tower_hypothesis_not_of_base`. The named propositions `TaylorBound` and `PolynomialStateExists` of Theorem 10.8.11 are definitions of type `Prop`, not axioms, and `taylorBound_holds` and `polynomialStateExists_holds` prove them.
 
 ### The table
 
@@ -423,7 +423,7 @@ The pull request #717 reports that `#print axioms Singularity.T9Assembly.propert
 ### Status
 
 - The Lean statements, names, modules and pull requests were read from `main` of tamnd/singularity-lean after #717 (merge commit deceab0), which adds the modules `T9Rules`, `T9Steps` and `T9Assembly` and proves Theorem 10.8.1. Propositions 10.8.13 to 10.8.16 were read from the branch `t9-level6` of #730 (commit 9467e00, merged as 04c65ec), which adds the modules `T9Immediate`, `T9Henselization`, `T9Subfield` and `T9Tower` and the general form in `T9Assembly`. Propositions 10.8.17 to 10.8.25 were read from the file `Singularity/Valuation/T9Family.lean` on the branch `t9-family` of PR #770 (release 0.7.4 of singularity-lean). The earlier parts are #694 (Kaplansky's lemma and the Taylor bound) and #700 (the polynomial state for Target T4). The issue tamnd/singularity-lean#677 lists the name `T9Proof.propertyMPseudoLimitStep_holds` for the final theorem. The name on `main` is `T9Assembly.propertyMPseudoLimitStep_holds`.
-- The Lean proofs were not run for this section. The list of axioms is the one that #694, #700, #717, #729 and #730 report. The axioms of the theorems of #770 are not recorded here.
+- The Lean proofs were not run for this section. The list of axioms is the one that #694, #700, #717, #729, #730 and #770 report.
 - Remark 10.1.2 and the introduction of the chapter now point to this section. No second reader has checked this section.
 
 ### Notes and references
