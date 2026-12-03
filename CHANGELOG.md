@@ -4,6 +4,14 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Section 7.6 (What is known on the step by a $p$-th root): the state of (UP$_m$) for $m \ge 3$, item C6 of tamnd/singularity-handbook#715. It states the open core exactly: only the immediate elements can fail to be good (Definition 7.6.1, Proposition 7.6.2). New, from research notes A, B and C, each checked again with a full proof: the graded pieces and directions for each value group (Theorem 7.6.7), a finite reduction (Corollary 7.6.8), the attained directions (Proposition 7.6.9), the slot and Hensel lemmas (Lemmas 7.6.10 and 7.6.11), a monomial correction for each value group (Theorem 7.6.12, Corollary 7.6.13), the mixed tie $t + Y$ (Example 7.6.16), a toric criterion (Theorem 7.6.20) with the binomials (Corollary 7.6.21), the example of three squares (Example 7.6.22) and a polynomial form of the finite reduction (Corollary 7.6.23), the derivation module for $m = 2$ (Proposition 7.6.24), the conjecture R$_m$ (Conjecture 7.6.25, Proposition 7.6.26), the ramification budget (Proposition 7.6.28), the link to dependent defect through [KR23] (Proposition 7.6.29), and the step as a hypersurface $W^p = s$ (Proposition 7.6.30). It ranks the known partial results of Sections 6.12 to 6.32 by method, explains why the case $m = 3$ needs local uniformization in dimension $4$, and states six open problems with three lines of attack (Problems 7.6.32 to 7.6.37). Remark 7.6.38 lists the gaps that it found and repaired in the research notes, and the four results of research-B that it dropped. It corrects Section 6.31, which leaves $t + Y$ undecided. It does not prove (UP$_m$) or Target T3 for any $m \ge 3$. The new claims had no check by a second person.
+
+### Changed
+
+- Volume 9, Section 7.1 and the introduction of Chapter 7: the plan now points to Section 7.6 for the open point, and the introduction has a paragraph on Section 7.6.
+
 ## [0.9.14] - 2026-12-03
 
 ### Added
