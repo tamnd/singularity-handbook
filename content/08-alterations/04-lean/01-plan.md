@@ -35,7 +35,7 @@ The node SG0000001K uses SG00000002, SG0000000V and SG0000004J, and its note rec
 
 Q-08 asks for a first form of the theorem of de Jong that takes the moduli of stable curves as a hypothesis. Chapter 2 gives two candidates.
 
-1. Hypothesis 2.2.4 states the existence and the projectivity of the fine moduli scheme of stable $n$-pointed curves with level-$\ell$ structure. This is the input that [dJ96, 2.24] takes from [DM69] and [Knu83]. A Lean form would need the definitions of a stable curve, of a level structure, and of the functor that the moduli scheme represents.
+1. Hypothesis 2.2.4 states the existence and the projectivity of the fine moduli scheme of stable $n$-pointed curves with level-$\ell$ structure. This is the input that [dJ96, 2.24] takes from [DM69] and [Knu83, Theorem 2.7]. A Lean form would need the definitions of a stable curve, of a level structure, and of the functor that the moduli scheme represents.
 2. Hypothesis 2.2.5 states only the consequence that the proof uses: a smooth proper pointed curve over a dense open subset extends, after a projective generically étale alteration of the base, to a stable pointed curve over the whole base. Proposition 2.2.6 deduces it from Hypothesis 2.2.4.
 
 We propose Hypothesis 2.2.5 as the named hypothesis of the first Lean statement. It needs the definitions of a family of semistable and of stable pointed curves, but no moduli functor, no level structure and no representability. It is also the exact point where Chapter 2 uses the moduli, in Step 6 of Section 2.3. The statement with Hypothesis 2.2.4 can come later, together with a Lean proof of Proposition 2.2.6. A formalization of [DM69] itself is a large separate project.

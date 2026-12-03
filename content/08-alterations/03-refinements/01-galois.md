@@ -117,4 +117,4 @@ Lean: `Singularity.wildSigma_wildSigma`, `Singularity.wildSigma_eq_self_iff`, `S
 
 ### Notes and references
 
-The definitions of this section are from [dJ96, Section 7] and [ILO14, Exposé X, Remark 3.3.2]. The separable distillation is the field theory part of [Tem17, 1.3.1]. The Lean library has the fixed field lemma of Volume 1, Lemma 2.4.5, and so the field theory of Proposition 3.1.1. It has no Galois alterations.
+The definitions of this section are from [dJ96, Section 7] and [ILO14, Exposé X, Remark 3.3.2]. The separable distillation is the field theory part of [Tem17, 1.3.1]. The Lean library has the fixed field lemma of Volume 1, Lemma 2.4.5, and so the field theory of Proposition 3.1.1. It has no Galois alterations. We checked [Lan02, Chapter VI, Theorem 1.8] only against secondary sources (number not checked against the printed edition). The numbers of [ILO14] come from the preprint arXiv:1207.3648v1.

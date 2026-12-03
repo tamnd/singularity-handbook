@@ -128,4 +128,4 @@ If $\operatorname{char} k = 2$, then $\varphi$ is purely inseparable and Proposi
 
 ### Notes and references
 
-The introduction of [Tem17] explains that alterations of degree prime to $\ell$ extend the applications of de Jong's theorem to étale cohomology with coefficients in $\mathbb{Z}/\ell$ and $\mathbb{Z}_\ell$. A trace map as in Proposition 1.3.2 is the basic tool there. Nothing of this section is in Lean.
+The introduction of [Tem17] explains that alterations of degree prime to $\ell$ extend the applications of de Jong's theorem to étale cohomology with coefficients in $\mathbb{Z}/\ell$ and $\mathbb{Z}_\ell$. A trace map as in Proposition 1.3.2 is the basic tool there. We cite [ILO14] and [Kel17] at the end of the discussion of the degree as full works, with no theorem or section number. Nothing of this section is in Lean.
