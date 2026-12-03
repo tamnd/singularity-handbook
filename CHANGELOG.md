@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.9.16] - 2026-12-03
+
 
 - Volume 9, Chapter 11, Solutions to the exercises: full solutions to the exercises of Sections 11.1 to 11.9, with a corrected form of Exercise 11.3.4.
 ### Added
