@@ -84,7 +84,7 @@ The next lemma connects M with local uniformization in the affine form of Volume
 
 **Lemma 3.45.6 (M gives local uniformization).** Let $(F, \nu)$ be a valued function field over $k$ with M($F$). Then $\nu$ has local uniformization: for each finite set $Z \subseteq \mathcal{O}_F$ there is an affine model $B'$ of $F/k$ with $Z \subseteq B' \subseteq \mathcal{O}_F$ such that the local ring $B'_{\mathfrak{m}_F \cap B'}$ is regular.
 
-This statement is not in Lean.
+Lean: `Singularity.hasLocalUniformization_of_hasPropertyM` in `Singularity/Valuation/PropertyMLocalUniformization.lean` (tamnd/singularity-lean#683), with a valuation subring $V$ of $F$ in place of $\nu$. The conclusion is `Singularity.HasLocalUniformization`, the affine form of Volume 3, Proposition 4.1.6. The proof uses only the standard axioms. It is Level 1 of the Lean milestone for Target T4 (tamnd/singularity-lean#676).
 
 *Proof.* Let $Z \subseteq \mathcal{O}_F$ be finite, and let $\Sigma = \{1\} \cup (Z \setminus \{0\})$. By M($F$) there is a state $(A_0, D_0)$ of $F$, and there is a later state $(A, D)$ in which $\Sigma$ is totally ordered by divisibility. Each $z \in Z \setminus \{0\}$ has $\nu(z) \ge 0$ and is comparable with $1$, so $z \in A$ by rule (C). Write $A = B_{\mathfrak{q}}$ with $B$ a finitely generated $k$-algebra. The kernel $I$ of the map $B \to B_{\mathfrak{q}} = A$ lies in $\mathfrak{q}$, and $A = (B/I)_{\mathfrak{q}/I}$. So we can replace $B$ by its image $B/I$ in $A$, and we take $B \subseteq A$. Then $\mathfrak{q} = \mathfrak{m}_A \cap B = \mathfrak{m}_F \cap B$. Let $B' = B[Z]$. Then $B'$ is a finitely generated $k$-algebra, $B \subseteq B' \subseteq A \subseteq \mathcal{O}_F$, and the fraction field of $B'$ is $F$. Let $\mathfrak{q}' = \mathfrak{m}_F \cap B'$. The elements of $B \setminus \mathfrak{q}$ lie in $B' \setminus \mathfrak{q}'$, so $A = B_{\mathfrak{q}} \subseteq B'_{\mathfrak{q}'}$. An element of $B' \setminus \mathfrak{q}'$ lies in $A$ and has the value $0$, so it is a unit of $A$ by rule (U), and $B'_{\mathfrak{q}'} \subseteq A$. So $B'_{\mathfrak{q}'} = A$, and this ring is regular. $\square$
 
@@ -334,7 +334,7 @@ of primes of $R_E[t]$: the quotients are the domains $(R_E/\mathfrak{p}_i)[t]$ a
 - Examples 3.45.13 and 3.45.14 are computed by hand. Remark 3.45.15 follows from [KK09, Lemma 3.12]. Question 3.45.16 is open.
 - Lemma 3.45.17 is elementary. It states Steps 2 and 4 of the proof of Proposition 3.45.10 as a lemma.
 - A reading inside the project (research notes, full-reading-2-chapter3) checked the facts (a) to (f) and their two consequences, Lemmas 3.45.5 to 3.45.9, Proposition 3.45.10 and Lemma 3.45.11 line by line. It found no false step. It did not compare the quoted facts with the sources. Lemma 3.45.17 was added after this reading, at its request. An outside expert has not read these proofs.
-- Only Definition 3.45.4 and parts 1 to 3 of Lemma 3.45.5 are in Lean, and the map has no nodes for the new statements yet.
+- Definition 3.45.4, parts 1 to 3 of Lemma 3.45.5, and Lemma 3.45.6 (tamnd/singularity-lean#683) are in Lean. The other statements are not in Lean, and the map has no nodes for the new statements yet. The Lean proof of Theorem 3.45.12 is a part of the Lean milestone for Target T4 (tamnd/singularity-lean#676), and it is in progress.
 
 ### Notes and references
 

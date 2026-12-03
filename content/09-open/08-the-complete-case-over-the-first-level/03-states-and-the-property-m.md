@@ -79,7 +79,7 @@ The next lemma is the last step of the proof of Theorem 8.1.2. An *affine model*
 
 Status: elementary. It is Lemma 3.45.6. We give the proof. The Lean proof is complete.
 
-Lean: `Singularity.T2ChainM.hasLocalUniformization_of_hasPropertyM` (the conclusion is `Singularity.HasLocalUniformization`, the affine form of Volume 3, Proposition 4.1.6)
+Lean: `Singularity.hasLocalUniformization_of_hasPropertyM` (the conclusion is `Singularity.HasLocalUniformization`, the affine form of Volume 3, Proposition 4.1.6)
 
 *Proof.* Let $Z \subseteq \mathcal{O}_F$ be finite, and let $\Sigma = \{1\} \cup \{z \in Z : z \ne 0\}$. This is a finite subset of $F^\times$. By M($F$) the field $F$ has a state $(A_0, D_0)$, and there is a later state $(A, D)$ such that $\Sigma$ is totally ordered by divisibility in $A$.
 
@@ -128,8 +128,9 @@ This statement is not in Lean.
 ### Status
 
 - Definitions 8.3.1, 8.3.3 and 8.3.5 are the definitions of Section 3.45. Definitions 8.3.3 and 8.3.5 are in Lean.
-- Lemma 8.3.6 is Lemma 3.45.6. It is proved in Lean as `Singularity.T2ChainM.hasLocalUniformization_of_hasPropertyM`, with no `sorry`. The docstring of `Singularity.LocalUniformizationCompleteFirstLevel` and a note in `PropertyM.lean` still say that the library has no proof of this step. Those notes are older than the proof.
-- Lemmas 8.3.2 and 8.3.4 and the examples are elementary. This text had no check by a second person.
+- Lemma 8.3.6 is Lemma 3.45.6. It is proved in Lean as `Singularity.hasLocalUniformization_of_hasPropertyM` in `Singularity/Valuation/PropertyMLocalUniformization.lean` (tamnd/singularity-lean#683), with only the standard axioms `propext`, `Classical.choice` and `Quot.sound`. This is Level 1 of the Lean milestone for Target T4 (tamnd/singularity-lean#676). The other levels are in progress. The docstring of `Singularity.LocalUniformizationCompleteFirstLevel` still says that the library has no proof of this step. That docstring is older than #683.
+- Lemmas 8.3.2 and 8.3.4 and the examples are elementary.
+- A reading of Part 8 inside the project (research notes, full-reading-1-chapter8) checked each proof of this section and found no false step. It replaced an old Lean name of Lemma 8.3.6 by the name of tamnd/singularity-lean#683. No outside expert has read this section.
 
 ### Notes and references
 
