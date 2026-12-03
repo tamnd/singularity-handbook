@@ -279,13 +279,13 @@ A rational arc pair with $r = 1$ has $\Gamma_F \cong \mathbb{Z}$, so Theorem 11.
 
 **Problem 11.14.15 (arc charts for $s \ge 1$).** Let $(M, \nu) \in \mathcal{C}(n, k)$ with $s \ge 1$ and a finitely generated value group. Show that $(M, \nu)$ has an arc chart.
 
-Status: false in general. Theorem 11.15.7 and Corollary 11.15.8 give, for each $n \ge 3$, a pair with $s = 1$ and $\Gamma \cong \mathbb{Z}^{n-1}$ that has no arc chart. By Corollary 11.15.4 a pair with an arc chart is in the complete case. Problem 11.15.10 asks the question for the pairs in the complete case, and it is open. This statement is not in Lean.
+Status: false in general. Theorem 11.15.7 and Corollary 11.15.8 give, for each $n \ge 3$, a pair with $s = 1$ and $\Gamma \cong \mathbb{Z}^{n-1}$ that has no arc chart. By Corollary 11.15.4 a pair with an arc chart is in the complete case. Problem 11.15.10 asks the question for the pairs in the complete case, and Theorem 11.16.10 answers it in the negative. This statement is not in Lean.
 
 By Corollary 11.14.11, a positive answer would give $\mathrm{MJ}(F, \nu)$ for each pair with $s \ge 1$ and a finitely generated value group. For $n = 3$ it would give $\mathrm{MJ}$ for the pairs with $s = 1$ and $\Gamma \cong \mathbb{Z}^2$, and for $n \ge 4$ it would give $\mathrm{MJ}$ in the cell 3. Section 11.15 shows that this route is closed for the pairs outside the complete case. If $\Gamma_M$ is not finitely generated, then $(M, \nu)$ has no arc chart by Lemma 11.14.3, part 2. So the method of this section does not reach the cell 4, the pairs of $\mathcal{C}(3, k)$ with $s = 1$ and a value group that is not finitely generated, or the pairs with $s = 2$ and a value group that is not discrete. For these Problems 11.13.12 and 11.13.13 stay open.
 
 **Problem 11.14.16 (MJ for rational arc pairs).** Let $(F, \nu)$ be a rational arc pair with $r \ge 2$ and $s \ge 1$. Prove $\mathrm{MJ}(F, \nu)$, that is, $\mathrm{MJ}$ for each subfield $M$ of finite index.
 
-Status: open in this handbook. Proposition 11.14.14 proves the case $M = F$, and Proposition 11.15.9 proves the case of the subfields $k(x_1^{q_1}, \dots, x_r^{q_r}, z_1^{q'_1}, \dots, z_s^{q'_s})$ with $q_i \le q'_l$, for example $M = F^q$. This statement is not in Lean.
+Status: open in this handbook. Proposition 11.14.14 proves the case $M = F$, and Proposition 11.15.9 proves the case of the subfields $k(x_1^{q_1}, \dots, x_r^{q_r}, z_1^{q'_1}, \dots, z_s^{q'_s})$ with $q_i \le q'_l$, for example $M = F^q$. Corollary 11.16.8 proves the case of the subfields with $\Gamma_M = \Gamma_F$. Problem 11.16.12 asks for the rest. This statement is not in Lean.
 
 ### Worked examples
 
@@ -343,7 +343,7 @@ This statement is not in Lean.
 - Lemmas 11.14.1, 11.14.3 and 11.14.4 are proved here in full. They are elementary, and we do not claim that they are new.
 - Lemmas 11.14.6, 11.14.7 and 11.14.8, Theorem 11.14.9, Proposition 11.14.10, Corollary 11.14.11, Theorem 11.14.12, Corollary 11.14.13 and Proposition 11.14.14 are results of this project, proved here in full. Result of this project, not in a journal. No outside referee has read this proof. Theorem 11.14.12 rests on [KK09, Theorem 1.5] through Proposition 11.9.2, part 2.
 - Theorem 11.14.12 proves Problem 11.6.5 for the pairs with $\Gamma \cong \mathbb{Z}$, in each dimension. Corollary 11.14.13 proves a part of Problem 11.13.13.
-- Problem 11.14.16 is open in this handbook. Problem 11.14.15 is false in general, by Corollary 11.15.8, and its corrected form is Problem 11.15.10.
+- Problem 11.14.16 is open in this handbook. Problem 11.14.15 is false in general, by Corollary 11.15.8, and its corrected form is Problem 11.15.10, which Theorem 11.16.10 answers in the negative.
 - Examples 11.14.17 and 11.14.18 are elementary computations, checked by hand.
 - A referee check of this section read each proof, both examples and the solutions of the exercises again. It found no mathematical error. It made three small additions to the examples: the term $pt^pv = 0$ in Example 11.14.17, the transcendence of $\varphi$ in Example 11.14.18, and the remark that no monomial chart alone makes $J(f)$ principal there. This check is part of this project. It is not an outside referee.
 - Nothing in this section is in Lean. The lattice lemma is in Lean as `Singularity.latticeLemma`.
