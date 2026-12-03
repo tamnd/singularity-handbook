@@ -32,7 +32,7 @@ The section uses Definition 8.1.1, Definitions 8.3.1 and 8.3.5, Lemma 8.3.6, The
 
 Status: elementary, given Theorem 8.5.3. We give the proof.
 
-This statement is not in Lean.
+Lean: `Singularity.T4RationalField.hypotheses_of_rationalField` (tamnd/singularity-lean#696). It proves parts 1 to 3 in the form of the six hypotheses of Target T1, with the hypothesis that $k(x, z)$ is immediate over $K_0$ in place of Theorem 8.5.3.
 
 *Proof.* (1) Let $P = \sum_nc_nx^n$ be a nonzero polynomial in $x$ over $k$. Distinct monomials $x^n$ have distinct values, because the values $\nu(x_i)$ are linearly independent over $\mathbb{Q}$. So $\nu(P) = \min\{w(n) : c_n \ne 0\}$ is finite, and $P \ne 0$. So $x_1, \dots, x_m$ are algebraically independent over $k$. The element $z$ is transcendental over $K_0$ by the setting. So $x_1, \dots, x_m, z$ are algebraically independent, and $\operatorname{trdeg}_kE' = m + 1$. The field $E'$ is finitely generated over $k$, and $\nu$ is trivial on $k$, because it is trivial on $k$ as a valuation of $F$. So $(E', \nu)$ is a valued function field over $k$.
 
@@ -52,7 +52,7 @@ In Definition 3.46.1 the letter $\Gamma$ stands for $\nu(E^\times)$. Here this g
 
 Status: a result of this project, through Theorem 5.14.4, part 2. The inputs of Theorem 5.14.4 are Theorem 5.14.3, Lemma 5.9.3 and Lemma 3.45.6 (Lemma 8.3.6). The proof does not use Section 3.47, Proposition 3.50.7 or the cited input of Section 3.47. We do not claim that it is new. No outside expert has read it.
 
-This statement is not in Lean.
+Lean: the named statement `Singularity.T4Assembly.RationalFieldM` (tamnd/singularity-lean#689), for $k(x, z)$ immediate over $K_0$. `Singularity.T4RationalField.rationalFieldM_of_propertyM` (tamnd/singularity-lean#696) reduces it to the M form of Target T1, which is not on main. So the statement is not proved in Lean (box F2 of tamnd/singularity-lean#676).
 
 *Proof.* We apply Theorem 5.14.4, part 2, to $E = E'$. The theorem has one hypothesis: $E$ is in Setting RF with $\Gamma = \Gamma_0$. We check the items one by one, with the reference to Proposition 8.8.1.
 
@@ -66,6 +66,8 @@ This statement is not in Lean.
 - $\nu(u_1), \dots, \nu(u_m)$ are linearly independent over $\mathbb{Q}$: by the setting of Target T4.
 - $\Gamma = \Gamma_0$, that is, $\nu(E'^\times) = \bigoplus_i\mathbb{Z}\nu(x_i)$: part 2.
 
+Setting RF and Theorem 5.14.4 have no separate condition that the value group is finitely generated or of rational rank $m$. Both follow from $\Gamma = \Gamma_0$: the group $\Gamma_0$ is free with the basis $\nu(x_1), \dots, \nu(x_m)$ (part 2). Theorem 4.1.3 asks for these two conditions explicitly (Remark 8.8.3, item 2).
+
 So Theorem 5.14.4, part 2, gives M($E'$) and local uniformization of $\nu$ on $E'$. The second claim is also Lemma 8.3.6 (Lemma 3.45.6), applied to M($E'$). $\square$
 
 The theorem does not use the density of $E'$ in $F$, and it does not use the choice of $z$ beyond the transcendence of $z$ over $K_0$. Each field $k(x, z)$ with $z \in F$ transcendental over $K_0$ has M. The choice of $z$ in Proposition 8.5.4 and Corollary 8.7.5 matters for the next step: the completion principle needs a dense subfield $E'$ over which $F$ is separably generated.
@@ -77,7 +79,7 @@ The theorem does not use the density of $E'$ in $F$, and it does not use the cho
 3. Theorem 5.1.1. Its hypotheses are: $\operatorname{trdeg}_kE' = m + 1$, rank one, residue field $k$, a value group $G$ of rational rank $m$ with $\dim_{\mathbb{F}_p}G/pG = m$. Proposition 8.8.1, parts 1 to 3, checks them. For a finitely generated $G$ its proof ends in Corollary 5.14.6, so in Theorem 5.14.4 again, after steps (i) to (v) of Section 5.5 that rebuild a field of the form $k(x, W)$. For $E'$ these steps are not needed.
 4. Corollaries 5.14.5 and 5.14.6. Corollary 5.14.5 with $F = E'$ and $t = z$ is Theorem 8.8.2 with one more step (Corollary 5.10.4) that is empty here.
 
-In the Lean project, Target T1 is proved only in the form of local uniformization (Theorem 4.8.1, Lean `Singularity.LocalUniformizationDefectOneFinitelyGenerated`, with the proof `Singularity.T1Proof.localUniformizationDefectOneFinitelyGenerated_holds`, tamnd/singularity-lean#667). The property M is not formalized. The completion principle (Theorem 8.4.9) needs M($E'$), and not only local uniformization of $E'$: its Step 1 (Proposition 8.4.7) moves M along the purely transcendental extension $E'(s_2, \dots, s_s)/E'$. So the Lean plan for Target T4 has a separate box for M($E'$) (tamnd/singularity-lean#676, box F2).
+In the Lean project, Target T1 is proved only in the form of local uniformization (Theorem 4.8.1, Lean `Singularity.LocalUniformizationDefectOneFinitelyGenerated`, with the proof `Singularity.T1Proof.localUniformizationDefectOneFinitelyGenerated_holds`, tamnd/singularity-lean#667). The property M is defined in Lean (`Singularity.HasPropertyM`), but the M form of Target T1 (Theorem 4.1.3) is not in Lean. The completion principle (Theorem 8.4.9) needs M($E'$), and not only local uniformization of $E'$: its Step 1 (Proposition 8.4.7) moves M along the purely transcendental extension $E'(s_2, \dots, s_s)/E'$. So the Lean plan for Target T4 has a separate box for M($E'$) (tamnd/singularity-lean#676, box F2).
 
 ### A second proof through Taylor points
 
@@ -124,7 +126,7 @@ If $\lambda = \infty$, then $z$ lies in the closure of $K_0$, because $\hat F = 
 
 ### Examples
 
-**Example 8.8.6 (the field $E'$ of Example 8.7.7).** Let $H$, $x_1 = x^1$, $x_2 = x^{\sqrt{2}}$ and $t$ be as in Example 8.6.13, and let $z = t + x_1^2t^p$ as in Example 8.7.7. Let $E' = k(x_1, x_2, z)$ with the valuation of $H$. Then $z$ is transcendental over $K_0$, the value group of $E'$ lies in $\Gamma_H = \mathbb{Z} + \mathbb{Z}\sqrt{2} = \Gamma$ and contains it, and the residue field is $k$, because $E' \subseteq H$. So $E'$ is in Setting RF with $\Gamma = \Gamma_0$, and Theorem 5.14.4, part 2, gives M($E'$). For the set $\mathcal{P} = \{X\}$ and $\Sigma = \{z\}$, Proposition 8.8.4 asks for $c \in K_0$ with $\nu(z - c) < 1$, $\nu(c) = \nu(z)$ and $\nu(c) + \nu(z - c) > \nu(z)$. The element $c = a_1 = x^{n_1} = x_1^2x_2^{-1}$ works: $\nu(z) = \nu(t) = 2 - \sqrt{2} = \nu(c)$, and $\nu(z - c) = \min(\nu(t - a_1), \nu(x_1^2t^p)) = 2\sqrt{2} - 2 < 1$. Then $b = x^{n_2} = x_1^{-2}x_2^2$, $c_0 = 1$ and $w = (z - c)/b - 1$, with $\nu(w) > 0$.
+**Example 8.8.6 (the field $E'$ of Example 8.7.7).** Let $H$, $x_1 = x^1$, $x_2 = x^{\sqrt{2}}$ and $t$ be as in Example 8.6.13, and let $z = t + x_1^2t^p$ as in Example 8.7.7. Let $E' = k(x_1, x_2, z)$ with the valuation of $H$. Then $z$ is transcendental over $K_0$, the value group of $E'$ lies in $\Gamma_H = \mathbb{Z} + \mathbb{Z}\sqrt{2} = \Gamma$ and contains it, and the residue field is $k$, because $E' \subseteq H$. So $E'$ is in Setting RF with $\Gamma = \Gamma_0$, and Theorem 5.14.4, part 2, gives M($E'$). For the set $\mathcal{P} = \{X\}$ and $\Sigma = \{z\}$, Here $\lambda = 1$, $P(c) = c$, and the only nonzero Hasse derivative of positive order is $P^{[1]} = 1$. So Proposition 8.8.4 asks for $c \in K_0$ with $\nu(z - c) < 1$, $\nu(c) = \nu(z)$ (part 1) and $0 + \nu(z - c) > \nu(z)$ (part 2 with $j = 1$). The element $c = a_1 = x^{n_1} = x_1^2x_2^{-1}$ works: $\nu(z) = \nu(t) = 2 - \sqrt{2} = \nu(c)$, and $\nu(z - c) = \min(\nu(t - a_1), \nu(x_1^2t^p)) = 2\sqrt{2} - 2$. This value is about $0.83$, so it is less than $1$ and larger than $\nu(z) \approx 0.59$. Then $b = x^{n_2} = x_1^{-2}x_2^2$, $c_0 = 1$ and $w = (z - c)/b - 1$, with $\nu(w) > 0$.
 
 This statement is not in Lean.
 
@@ -147,9 +149,9 @@ This statement is not in Lean.
 
 - Proposition 8.8.1 is elementary, given Theorem 8.5.3.
 - A reading of Part 8 inside the project (research notes, full-reading-1-chapter8) checked each hypothesis of Theorem 5.14.4, part 2, in the proof of Theorem 8.8.2. It made the setting of this section ask only for the transcendence of $z$, and it added the condition $\nu(z - t_1) > \lambda$ to Proposition 8.8.4 and Theorem 8.8.5, which use it.
-- Theorem 8.8.2 is Theorem 5.14.4, part 2, with its hypotheses checked. Theorem 5.14.4 is a result of this project with a written proof in Part 5, and it is not in Lean (tamnd/singularity-lean#580).
+- Theorem 8.8.2 is Theorem 5.14.4, part 2, with its hypotheses checked. Theorem 5.14.4 is a result of this project with a written proof in Part 5, and it is not in Lean (tamnd/singularity-lean#580). The Lean plan proves Theorem 8.8.2 from the M form of Target T1 instead (Section 8.10).
 - Proposition 8.8.4 and Theorem 8.8.5 are results of this project. We did not search the literature for them, and we do not claim that they are new. No second person has checked them, and no outside expert has read them.
-- Nothing in this section is in Lean, except the rational chart for local uniformization in Theorem 8.8.5 (`Singularity.T1RationalChart.hasLocalUniformization`). M($E'$) is box F2 of tamnd/singularity-lean#676.
+- Proposition 8.8.1 is in Lean (`Singularity.T4RationalField.hypotheses_of_rationalField`, tamnd/singularity-lean#696). Theorem 8.8.2 is the named statement `Singularity.T4Assembly.RationalFieldM`, with no proof on main. The rational chart for local uniformization in Theorem 8.8.5 is `Singularity.T1RationalChart.hasLocalUniformization`. M($E'$) is box F2 of tamnd/singularity-lean#676.
 
 ### Notes and references
 

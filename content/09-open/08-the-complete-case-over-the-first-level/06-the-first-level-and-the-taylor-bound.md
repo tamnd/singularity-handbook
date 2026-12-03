@@ -120,7 +120,7 @@ In particular $t$ is transcendental over $h(K_0)$, and so over $K_0$.
 
 Status: a result of this project, from Lemma 8.6.5 by the method of [Kap42]. We do not claim that it is new.
 
-This statement is not in Lean.
+Lean: `Singularity.T9Kaplansky.exists_valuation_eval_eq_aeval` and `Singularity.T9Kaplansky.exists_valuation_aeval_hasseDeriv_mul_lt` (tamnd/singularity-lean#694) prove a general form, for a pseudo Cauchy sequence of transcendental type over any field. The form of this lemma, with $h(K_0)$ and the limit $t$, is not in Lean.
 
 *Proof.* Let $d = \deg P$, and put $\beta_i = \nu(P^{[i]}(t))$ for $0 \le i \le d$, with $\beta_i = \infty$ if $P^{[i]}(t) = 0$. The value $\beta_d$ is the value of the leading coefficient of $P$, so it is finite. The Taylor formula with $X = t$ and $Y = a_r - t$ gives
 $$P(a_r) = \sum_{i = 0}^dP^{[i]}(t)(a_r - t)^i.$$
@@ -211,7 +211,7 @@ In this example, Lemma 8.6.6 says that $t$ is transcendental over $K_0$. The pro
 - Lemmas 8.6.2 and 8.6.4 are elementary, with proofs. Lemma 8.6.3 is Lemma 3.57.3, parts 1 and 2, with a proof.
 - Lemma 8.6.5 rests on the algebraic maximality of $h(K_0)$. In the first proof this is Lemma 5.11.1, part 2, which has a written proof in Part 5 and does not use [Kuh10, Theorem 1.1]. Lemma 5.11.1 is not in Lean (tamnd/singularity-lean#580).
 - Lemma 8.6.6, Theorem 8.6.7 and Corollary 8.6.8 are results of this project. The proofs are new in this text. We did not search the literature for these statements, and we do not claim that they are new. No second person has checked them, and no outside expert has read them.
-- Nothing in this section is in Lean, except the definitions of Definition 8.6.1. The Lean proof of Theorem 8.6.7 and Corollary 8.6.8 is in progress (tamnd/singularity-lean#676, boxes E3 and E4).
+- In Lean there are the definitions of Definition 8.6.1 and a general form of Lemma 8.6.6 (tamnd/singularity-lean#694). The other statements of this section are not in Lean. The Lean proof of Theorem 8.6.7 and Corollary 8.6.8 is in progress (tamnd/singularity-lean#676, boxes E3 and E4).
 - A reading of Part 8 inside the project (research notes, full-reading-1-chapter8) checked each proof of this section as a referee and as a student. It replaced the second proof of Lemma 8.6.3, part 1, by a citation of Lemma 8.2.7, part 3, and it made the setting cite the parts of Section 8.2 that it uses. It found no false step. No outside expert has read this section.
 
 ### Notes and references

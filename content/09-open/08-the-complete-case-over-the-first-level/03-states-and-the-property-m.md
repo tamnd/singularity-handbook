@@ -57,7 +57,7 @@ A product and a quotient of two monomials of $(A, D)$ are monomials of $(A, D)$,
 
 Status: elementary. We give the proof.
 
-This statement is not in Lean.
+Lean: `Singularity.IsState.isUnit_of_valuation_eq_one` (rule (U)) and `Singularity.IsState.mem_of_dividesIn` (rule (C) in the special case $b = 1$), in `Singularity/Valuation/PropertyMLocalUniformization.lean` (tamnd/singularity-lean#683). The general rule (C) and rule (D) are not in Lean.
 
 *Proof.* (U) We have $a \notin \mathfrak{m}_F$, because $\nu(a) = 0$. So $a \notin \mathfrak{m}_F \cap A = \mathfrak{m}_A$, and $a$ is a unit of the local ring $A$.
 
@@ -128,8 +128,8 @@ This statement is not in Lean.
 ### Status
 
 - Definitions 8.3.1, 8.3.3 and 8.3.5 are the definitions of Section 3.45. Definitions 8.3.3 and 8.3.5 are in Lean.
-- Lemma 8.3.6 is Lemma 3.45.6. It is proved in Lean as `Singularity.hasLocalUniformization_of_hasPropertyM` in `Singularity/Valuation/PropertyMLocalUniformization.lean` (tamnd/singularity-lean#683), with only the standard axioms `propext`, `Classical.choice` and `Quot.sound`. This is Level 1 of the Lean milestone for Target T4 (tamnd/singularity-lean#676). The other levels are in progress. The docstring of `Singularity.LocalUniformizationCompleteFirstLevel` still says that the library has no proof of this step. That docstring is older than #683.
-- Lemmas 8.3.2 and 8.3.4 and the examples are elementary.
+- Lemma 8.3.6 is Lemma 3.45.6. It is proved in Lean as `Singularity.hasLocalUniformization_of_hasPropertyM` in `Singularity/Valuation/PropertyMLocalUniformization.lean` (tamnd/singularity-lean#683), with only the standard axioms `propext`, `Classical.choice` and `Quot.sound`. This is Level 1 of the Lean milestone for Target T4 (tamnd/singularity-lean#676). Section 8.10 gives the state of the other levels. The docstring of `Singularity.LocalUniformizationCompleteFirstLevel` still says that the library has no proof of this step. That docstring is older than #683.
+- Lemmas 8.3.2 and 8.3.4 and the examples are elementary. Part 1 of Lemma 8.3.4 and part 2 in the special case $b = 1$ are in Lean (tamnd/singularity-lean#683).
 - A reading of Part 8 inside the project (research notes, full-reading-1-chapter8) checked each proof of this section and found no false step. It replaced an old Lean name of Lemma 8.3.6 by the name of tamnd/singularity-lean#683. No outside expert has read this section.
 
 ### Notes and references

@@ -48,7 +48,7 @@ This statement is not in Lean.
 
 Status: a result of this project, with the same status as Theorem 8.1.2. Its Lean proof is in progress (tamnd/singularity-lean#676).
 
-Lean: `Singularity.PropertyMCompleteFirstLevel` (the conclusion M) and `Singularity.LocalUniformizationCompleteFirstLevel` (the conclusion local uniformization), with the hypotheses in `Singularity.IsCompleteOverFirstLevel`. Both are statements and not theorems: they have no Lean proof.
+Lean: `Singularity.PropertyMCompleteFirstLevel` (the conclusion M) and `Singularity.LocalUniformizationCompleteFirstLevel` (the conclusion local uniformization), with the hypotheses in `Singularity.IsCompleteOverFirstLevel`. On main they are proved from the two named statements `Singularity.T4Assembly.PerturbationInClosure` and `Singularity.T4Assembly.RationalFieldM`, which have no proof (Proposition 8.10.4). The henselian rationality is the named statement `Singularity.T4Assembly.HenselianRationalCompleteFirstLevel`, which has no proof.
 
 *Proof.* The element $t_1$ lies in $F \subseteq \hat F$, and it is immediate over $K_0$. The field $E_1 = k(x, t_1)$ is dense in $F$. So for each $a \in F$ and each real number $\gamma$ there is $c \in E_1$ with $\nu(a - c) > \gamma$ (Lemma 8.2.2, part 4). So $a$ is a limit of elements of $E_1$, and $F \subseteq \bar E_1$. Thus $(F, x, t_1)$ is in the setting of Target T4, and parts 3 and 4 of Theorem 8.1.2 give the claims. $\square$
 
@@ -153,7 +153,7 @@ The table lists the input that this chapter does not prove again. "Proved in thi
 ### Status
 
 - Theorem 8.1.2 and Corollary 8.1.3 are a result of this project, with a written proof in Section 3.57 and in this chapter. Section 3.57 had a line by line check inside the project. No outside expert has read the proof, and it is not in a journal.
-- Corollary 8.1.3 is stated in Lean as `Singularity.PropertyMCompleteFirstLevel` and `Singularity.LocalUniformizationCompleteFirstLevel`. Their Lean proof is in progress (tamnd/singularity-lean#676). Theorem 8.1.2 is not in Lean.
+- Corollary 8.1.3 is stated in Lean as `Singularity.PropertyMCompleteFirstLevel` and `Singularity.LocalUniformizationCompleteFirstLevel`. On main they are proved from two named statements that have no proof (Proposition 8.10.4), so their Lean proof is not complete (tamnd/singularity-lean#676). Theorem 8.1.2 is not in Lean. Section 8.10 gives the state of each statement of the chapter.
 - Remarks 8.1.4 to 8.1.6 are consequences of the results they name. Example 8.1.7 uses the computations of Example 3.57.12.
 - A reading of Part 8 inside the project (research notes, full-reading-1-chapter8) checked that the plan of this section matches Sections 8.2 to 8.9, and that each hypothesis of Theorem 8.1.2 is used in the proof of Section 8.9 (Remark 8.9.3). It changed the plan, the table and the list of sections to name the statements that the proof uses. No outside expert has read the chapter.
 

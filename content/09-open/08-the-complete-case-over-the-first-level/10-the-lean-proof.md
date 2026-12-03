@@ -176,7 +176,7 @@ The remarks and the examples of Sections 8.1 to 8.9 are not in Lean, and the tab
 - The Lean statements, names, modules and pull requests of this section were read from main of tamnd/singularity-lean at commit 21693eb, after #683, #689, #696 and #700. The Lean proofs were not run for this section. The axiom lists are those that the pull requests report.
 - The work on boxes E3, E4, E5 and F2 of #676 is not merged. The section does not claim that it is proved, and it does not give its Lean names.
 - The docstrings of `CompletionPrinciple` and `PurelyTranscendentalStep` in the module `T4Assembly` still say that these statements are open in Lean. They were written before #700, which proves both.
-- Some lines in Sections 8.4 and 8.5 say that a statement is not in Lean, for example Theorem 8.4.9 and Lemma 8.5.2. They were written before #689 and #700. The table of this section gives the state on main. Section 5.10 also says that Theorem 5.10.3 is not in Lean. Lean proves it as `T2Transfer.transfer_holds`.
+- The Lean lines of Sections 8.1 and 8.3 to 8.9, and the Lean line of Theorem 5.10.3, were written before #689 and #700. A review of Part 8 made them agree with the table of this section.
 - The translation of each Lean statement into the language of this chapter is ours, and it had no independent check. No second reader has checked this section.
 
 ### Notes and references
