@@ -299,7 +299,7 @@ So an element of $F$ that lies in $\operatorname{cl}(\emptyset)$ is a limit of e
 **Example 9.11.16 (the field $F_*$).** Take the field $F_*$ of Theorem 9.8.15, with $p = 2$, $m = 2$, $\lambda_1 = -2$, $\lambda_2 = -1$ and $\tau(F_*) = 2$.
 
 1. (C) fails, $t_1$ is transcendental over $L_{t_2}$, $t_2$ is transcendental over $L_{t_1}$, and both extensions of Corollary 9.11.6 are of Type I.
-2. Put $B = k(x, t_2)$. Then $F_* \subseteq B(\vartheta')$, M($B(\vartheta')$) holds, and $\operatorname{dist}(\vartheta', B^{ac}) < \infty$ by Lemma 9.11.8 and $\tau(F_*) = 2$ alone. So $(B, \vartheta')$ is a datum of Theorem 9.4.6, and $F_*$ is not in (O), whether or not it lies in cell 4.
+2. Put $B = k(x, t_2)$. Then $F_* \subseteq B(\vartheta')$, M($B(\vartheta')$) holds, and $\operatorname{dist}(\vartheta', B^{ac}) < \infty$ by Lemma 9.11.8 and $\tau(F_*) = 2$ alone. So $(B, \vartheta')$ is a datum of Theorem 9.4.6, and $F_*$ is not in (O). By Corollary 9.18.2 it lies in cell 3, so it is not in cell 4 either.
 3. $\vartheta'$ is a root of condition H2 on side 1. Since $\tau(F_*) = 2$, Theorem 9.11.10, part 4, also shows that $F_*$ is not in (O).
 
 Status: a direct consequence of Theorem 9.8.15, Proposition 9.8.8, Corollary 9.11.6, Lemma 9.11.8 and Theorem 9.11.10, with the cited input of the proof of Corollary 9.4.9.

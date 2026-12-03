@@ -10,7 +10,7 @@ reviewed_by: []
 
 Sections 9.5 and 9.7 list the cases of cell 4 that the chapter can prove (Theorems 9.5.22 and 9.7.2). Three of them use a single element and the closure of the field it generates over $K_0$: condition (C), $F \subseteq \overline{K_0(V)}$; condition (D), the finite gap; and criterion (F) of Theorem 9.5.16, which asks that $F$ be separable algebraic over the closure of $h(k(x, u))$. This section asks how far such conditions can reach. The answer is an invariant $\tau(F) \in \{0, 1, 2\}$, the topological transcendence degree of $F$ over $K_0$. It counts how many elements one needs to recover $F$ by algebraic operations and limits. The field $F$ has the transcendence degree $2$ over $K_0$, so $\tau(F) \le 2$, but the limits can make the count smaller.
 
-The section proves five things. First, $\tau(F) \ne 0$ in T5-R (Proposition 9.8.6). Second, if $\tau(F) = 2$, then every criterion with one element fails: (C), (D) and (F) (Proposition 9.8.8). Third, if $\tau(F) = 2$, the distance hypothesis of Theorem 9.4.6 holds with no further work, so the descents from the field of condition H2 of Proposition 9.5.8 always apply (Theorem 9.8.9 and Corollary 9.8.10). In the smallest open case, the two conditions of (Q-a) are equivalent, and (Q-a) forces $\tau(F) = 1$ (Corollary 9.8.11). Fourth, there is an explicit field $F_*$ with $m = 2$ and $p = 2$ in Setting S, with a defect extension of degree $2$ and with $\tau(F_*) = 2$, and M($F_*$) holds (Theorem 9.8.15). We do not know whether $F_*$ lies in cell 4 (Question 9.8.17). Fifth, we treat the case where $F$ is algebraic and inseparable over the closure of $k(x, u)$ (Propositions 9.8.20 to 9.8.23), and we state the exchange question that is left (Question 9.8.24). No statement of this section is in Lean.
+The section proves five things. First, $\tau(F) \ne 0$ in T5-R (Proposition 9.8.6). Second, if $\tau(F) = 2$, then every criterion with one element fails: (C), (D) and (F) (Proposition 9.8.8). Third, if $\tau(F) = 2$, the distance hypothesis of Theorem 9.4.6 holds with no further work, so the descents from the field of condition H2 of Proposition 9.5.8 always apply (Theorem 9.8.9 and Corollary 9.8.10). In the smallest open case, the two conditions of (Q-a) are equivalent, and (Q-a) forces $\tau(F) = 1$ (Corollary 9.8.11). Fourth, there is an explicit field $F_*$ with $m = 2$ and $p = 2$ in Setting S, with a defect extension of degree $2$ and with $\tau(F_*) = 2$, and M($F_*$) holds (Theorem 9.8.15). Section 9.18 shows that $F_*$ lies in cell 3 (Corollary 9.18.2), so it is not in cell 4 (Question 9.8.17). Fifth, we treat the case where $F$ is algebraic and inseparable over the closure of $k(x, u)$ (Propositions 9.8.20 to 9.8.23), and we state the exchange question that is left (Question 9.8.24). No statement of this section is in Lean.
 
 ### Setting
 
@@ -267,10 +267,10 @@ This statement is not in Lean.
 2. $\tau(F_*) = 2$.
 3. For each $u \in \mathbb{M}$, $F_*$ is not algebraic over $L_u$. Criterion (F) of Theorem 9.5.16, (C) and (D) hold at no element, and the gap occurs at no element.
 4. $\vartheta' \notin \operatorname{cl}(t_2)$. So $\vartheta'$ is not in the closure of $K_0(t_2)$, and $\operatorname{dist}(\vartheta', K_0(t_2)^{ac}) < \infty$.
-5. There is no pair $(y_1, y_2)$ of elements of $F_*^h$ with $F_* \subseteq h(k(x, y_1, y_2))$ and $y_2$ in the closure of $k(x, y_1)$. Whether $F_*$ has a good pair of transcendental type is open (Question 9.8.17).
+5. There is no pair $(y_1, y_2)$ of elements of $F_*^h$ with $F_* \subseteq h(k(x, y_1, y_2))$ and $y_2$ in the closure of $k(x, y_1)$. The field $F_*$ has the good pair $(t_2, t_1)$ of transcendental type, so it lies in cell 3 (Corollary 9.18.2).
 6. M($F_*$) holds, and $\nu$ has local uniformization on $F_*$.
 
-Status: parts 1 to 4, part 6 and the first sentence of part 5 are a result of this project, with the cited input of Propositions 3.23.20, 3.58.9 and 3.58.12, Theorem 3.59.14, Corollary 9.4.9 (through Theorem 9.4.6) and Lemma 9.8.14. The proof in this section has not had an outside reading. The second sentence of part 5 is open.
+Status: parts 1 to 4, part 6 and the first sentence of part 5 are a result of this project, with the cited input of Propositions 3.23.20, 3.58.9 and 3.58.12, Theorem 3.59.14, Corollary 9.4.9 (through Theorem 9.4.6) and Lemma 9.8.14. The proof in this section has not had an outside reading. The second sentence of part 5 is Corollary 9.18.2, which rests on Theorem 9.18.1.
 
 This statement is not in Lean.
 
@@ -288,13 +288,13 @@ Setting S: part 1 of Definition 3.59.1 is M($E$), and part 2 holds since $t_2$ i
 
 (4) If $\vartheta' \in \operatorname{cl}(t_2)$, then $t_1 \in \operatorname{cl}(t_2)$ and $F_* \subseteq \operatorname{cl}(t_2)$, against part 2. The rest follows from Lemma 9.8.2, parts 3 and 4.
 
-(5) This is Proposition 9.8.8, part 4.
+(5) The first sentence is Proposition 9.8.8, part 4. The second sentence is Corollary 9.18.2.
 
 (6) We apply Corollary 9.4.9 with $\eta = \vartheta'$ and $B = k(x, t_2)$. Its hypotheses hold. The main case holds with $g = P(X) - t_1$ and the monic $P = X^2 + X \in k(x)[X]$ (characteristic $2$). The polynomial $g$ is separable, because $g' = 1$. Condition (K) holds, because $\nu(\vartheta' - (\vartheta' + 1)) = 0 < \nu(z)$. The element $z = t_2 - \vartheta'$ is of transcendental type over $k(x, \vartheta') = K_0(\vartheta')$ (Lemma 9.8.14, part 3). And $\operatorname{dist}(\vartheta', B^{ac}) < \infty$ by part 4. So M($F_*$) holds. Corollary 9.8.10, part 1, gives the same, with $\tau(F_*) = 2$. Lemma 3.45.6 gives local uniformization. $\square$
 
 The chain behind part 6 is this. Theorem 3.59.14, part 1, puts $\vartheta'$ into $F_*^h$. M($K_0(\vartheta')$) holds by Theorem 3.47.2, and Theorem 3.58.7 with the pCs $(z_N)$ gives M($K_0(\vartheta', z)$). Then $K_0(\vartheta', z) = K_0(t_2)(\vartheta') \supseteq F_*$, and Theorem 9.4.6 with $B = K_0(t_2)$ and $\eta = \vartheta'$ applies, by part 4. So $F_*$ is covered by cases (B) and (E) of Theorem 9.5.22, and by none of cases (C), (D) and (F).
 
-Remarks on $F_*$. Example 3.59.21, part (a), says that for no explicit $z$ we can prove that $\vartheta$ is not in the closure of $K_0(t_2)$. For the variant data of $F_*$, with $\vartheta' = \vartheta + y$ in place of $\vartheta$ and with a larger field $k$, part 4 gives such an element, and even $\vartheta' \notin \operatorname{cl}(t_2)$. The variant is needed for Lemma 9.8.14, part 2: with $k = \overline{\mathbb{F}}_2$, as in Question 3.59.23, Lemma 9.8.13 says nothing. The field $F_*$ is not covered by Propositions 3.58.13 and 3.59.20, because $z$ is not in the closure of $K_0(\vartheta')$. It is not known to be covered by Proposition 3.59.22, which needs $\vartheta'$ of transcendental type over $K_0(z)$; density is excluded by Lemma 9.8.14, part 2. It is not known to be covered by H1, which needs $\zeta = z^2 + z$ of transcendental type over $K_0(t_2)$; density is excluded by part 2. If one of these two type conditions holds, $F_*$ has a good pair of transcendental type and lies in cell 3.
+Remarks on $F_*$. Example 3.59.21, part (a), says that for no explicit $z$ we can prove that $\vartheta$ is not in the closure of $K_0(t_2)$. For the variant data of $F_*$, with $\vartheta' = \vartheta + y$ in place of $\vartheta$ and with a larger field $k$, part 4 gives such an element, and even $\vartheta' \notin \operatorname{cl}(t_2)$. The variant is needed for Lemma 9.8.14, part 2: with $k = \overline{\mathbb{F}}_2$, as in Question 3.59.23, Lemma 9.8.13 says nothing. The field $F_*$ is not covered by Propositions 3.58.13 and 3.59.20, because $z$ is not in the closure of $K_0(\vartheta')$. It is not known to be covered by Proposition 3.59.22, which needs $\vartheta'$ of transcendental type over $K_0(z)$; density is excluded by Lemma 9.8.14, part 2. It is not known to be covered by H1, which needs $\zeta = z^2 + z$ of transcendental type over $K_0(t_2)$; density is excluded by part 2. If one of these two type conditions holds, $F_*$ has a good pair of transcendental type and lies in cell 3. Section 9.18 proves H1 (Theorem 9.18.1 and Corollary 9.18.2), so $F_*$ lies in cell 3. The condition of Proposition 3.59.22 is still open. M($F_*$) was already known by part 6.
 
 **Example 9.8.16 (the numbers of $F_*$).** With $s_1 = 2 - \sqrt2 \approx 0.5858$ and $s_2 = 2\sqrt2 - 2 \approx 0.8284$ we get:
 
@@ -312,11 +312,11 @@ This statement is not in Lean.
 
 **Question 9.8.17 ($F_*$ and cell 4).** Does $F_*$ have a good pair $(u, v)$ of transcendental type, that is $u, v \in F_*$ with $F_* = k(x, u, v)$, or $F_* \subseteq h(k(x, u, v))$, and $v$ of transcendental type over $k(x, u)$? Equivalently, is $F_*$ in cell 3?
 
-Status: open.
+Status: answered. The answer is yes: $(t_2, t_1)$ is a good pair of transcendental type (Corollary 9.18.2), with the status of that result.
 
 This statement is not in Lean.
 
-By Theorem 9.8.15, part 5, a good pair cannot have $v$ dense over $k(x, u)$. If the answer is no, then $F_*$ lies in cell 4, and cell 4 contains a field on which (C), (D) and (F) fail for every element. M($F_*$) holds in both cases.
+By Theorem 9.8.15, part 5, a good pair cannot have $v$ dense over $k(x, u)$. A negative answer would have put $F_*$ in cell 4. By Corollary 9.18.2 the answer is yes, so $F_*$ lies in cell 3. M($F_*$) holds by Theorem 9.8.15, part 6, and again by Corollary 3.59.11.
 
 ### The inseparable case
 
@@ -426,7 +426,7 @@ Status: open.
 
 This statement is not in Lean.
 
-If every field with $\tau = 2$ has a good pair of transcendental type, then cell 4 lies in the class $\tau = 1$, and Proposition 9.8.25, part 2, describes it. If not, cell 4 contains fields on which (C), (D) and (F) fail for every element, and for those Theorem 9.8.9 with Theorem 9.4.6 is the available route. The field $F_*$ is the first test (Question 9.8.17).
+If every field with $\tau = 2$ has a good pair of transcendental type, then cell 4 lies in the class $\tau = 1$, and Proposition 9.8.25, part 2, describes it. If not, cell 4 contains fields on which (C), (D) and (F) fail for every element, and for those Theorem 9.8.9 with Theorem 9.4.6 is the available route. The field $F_*$ is no test for this, because it lies in cell 3 (Corollary 9.18.2).
 
 ### Exercises
 
@@ -439,7 +439,7 @@ If every field with $\tau = 2$ has a good pair of transcendental type, then cell
 
 ### What this section does not prove
 
-- It does not prove T5-R in cell 4, and it does not decide whether any field with $\tau = 2$ lies in cell 4 (Question 9.8.26). It does not decide whether $F_*$ lies in cell 4 (Question 9.8.17).
+- It does not prove T5-R in cell 4, and it does not decide whether any field with $\tau = 2$ lies in cell 4 (Question 9.8.26). It does not decide whether $F_*$ lies in cell 4 (Question 9.8.17); Section 9.18 shows that it lies in cell 3.
 - It does not prove M($F$) in the remaining case of Corollary 9.8.10, part 4: $\eta \in \operatorname{cl}(t_2)$, and $\eta$ transcendental or inseparable algebraic over $L_{t_2}$. This case has $\tau(F) = 1$.
 - For $\tau(F) = 1$ it does not treat the case where $F \subseteq \operatorname{cl}(t_i)$ and $t_{3-i}$ is transcendental over $L_{t_i}$.
 - It does not decide whether the inseparable case of Proposition 9.8.22 occurs, and it does not answer the exchange question (Question 9.8.24).
@@ -452,7 +452,7 @@ If every field with $\tau = 2$ has a good pair of transcendental type, then cell
 - Definition 9.8.1 is a definition of this project. It is the topgebraic closure and the topological transcendence degree of [Te], in the setting of Target T5.
 - Lemma 9.8.2, Lemma 9.8.19 and Proposition 9.8.20 are elementary. Lemma 9.8.3, Theorem 9.8.4 and Lemma 9.8.18 are known; Lemma 9.8.3 and Theorem 9.8.4 are cases of [Te, Lemma 3.1.6 and Theorem 3.2.1].
 - Lemma 9.8.5, Proposition 9.8.6, Example 9.8.7, Proposition 9.8.8, Theorem 9.8.9, Corollaries 9.8.10 and 9.8.11, Lemmas 9.8.13 and 9.8.14, Theorem 9.8.15, Example 9.8.16, Propositions 9.8.21 to 9.8.23 and Proposition 9.8.25 are results of this project. Theorem 9.8.9, Corollary 9.8.10 and Theorem 9.8.15, part 6, use Theorem 9.4.6 (through Corollary 9.4.9 and Proposition 9.5.8) as an input. Corollary 9.8.10, parts 2 and 3, restate Corollary 9.4.9 and Theorem 9.5.16.
-- Corollary 9.8.10, part 4, the second sentence of Theorem 9.8.15, part 5, and Questions 9.8.17, 9.8.24 and 9.8.26 are open.
+- Corollary 9.8.10, part 4, and Questions 9.8.24 and 9.8.26 are open. Question 9.8.17 and the second sentence of Theorem 9.8.15, part 5, are answered in Section 9.18.
 - A reading inside the project (research notes, round 4, with a referee report on it) checked the proofs of Lemma 9.8.3, Theorem 9.8.4, Lemma 9.8.5, Proposition 9.8.8, Theorem 9.8.9, Corollaries 9.8.10 and 9.8.11, Lemmas 9.8.13 and 9.8.14, Theorem 9.8.15 and Propositions 9.8.20 to 9.8.23, and found no false step. Its repairs are in this text. Proposition 9.8.6 comes from the fifth round of research notes. The referee report on that round found its proof correct, and asked for the form with $y \in \hat F$ that we state here. Criterion (F) is Theorem 9.5.16, and this section does not prove it again. No outside expert has read this section.
 - None of these statements is in Lean.
 

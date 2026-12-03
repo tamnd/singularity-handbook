@@ -259,9 +259,9 @@ $$E = K_0(t_1), \qquad F_* = E(t_2), \qquad g = X^2 + X + t_1.$$
 4. $\nu(\xi - a) < 2$ for each $a \in K_0(\vartheta')^a$, and $\nu(\vartheta' - a) < 1$ for each $a \in K_0(\xi)^a$. So $\xi \notin \operatorname{cl}(\vartheta')$ and $\vartheta' \notin \operatorname{cl}(\xi)$.
 5. $\tau(F_*) = 2$, and $\vartheta' \notin \operatorname{cl}(t_2)$.
 6. M($F_*$) holds, and $\nu$ has local uniformization on $F_*$.
-7. Whether $F_*$ lies in cell 4 is open.
+7. $F_*$ lies in cell 3: $(t_2, t_1)$ is a good pair of transcendental type (Corollary 9.18.2).
 
-Status: a result of this project; the proof in this section has not had an outside reading. It has the cited input of Propositions 3.58.9 and 3.58.12, Theorems 3.58.7 and 3.59.14, Theorem 9.8.4, Theorem 9.4.6 and Corollary 9.4.9. Part 7 is open. The numbers are a direct computation, checked twice by hand.
+Status: a result of this project; the proof in this section has not had an outside reading. It has the cited input of Propositions 3.58.9 and 3.58.12, Theorems 3.58.7 and 3.59.14, Theorem 9.8.4, Theorem 9.4.6 and Corollary 9.4.9. Part 7 is Corollary 9.18.2, which rests on Theorem 9.18.1. The numbers are a direct computation, checked twice by hand.
 
 This statement is not in Lean.
 
@@ -285,7 +285,7 @@ This statement is not in Lean.
 
 Steps 1 to 5 are the proof of Corollary 9.4.9, written out for $F_*$. Indeed, $g = P(X) - t_1$ with $P = X^2 + X$ is the main case of Setting S, $g$ is separable, (K) holds by part 3, and $z = \xi$ is of transcendental type over $k(x, \vartheta')$ by Step 3. So Corollary 9.4.9 with $B = K_0(t_2)$ gives M($F_*$) in one step, and so does Proposition 9.5.8, part 3, with $r = t_2$. The proofs of Propositions 9.5.6 and 9.5.7 apply with $\vartheta'$ and $\xi$ in the place of $\vartheta$ and $z$, because both distances in part 4 are finite. So $F_*$ is in case (E) of Theorem 9.5.22 too. Lemma 3.45.6 gives local uniformization.
 
-(7) Cell 4 asks that no good pair generates $F_*$. A good pair $(u, v)$ with $v$ dense over $k(x, u)$ would give $F_* = k(x, u, v) \subseteq \operatorname{cl}(u)$, against $\tau(F_*) = 2$. So only good pairs with $v$ of transcendental type over $k(x, u)$ remain. We do not know whether $F_*$ has one. $\square$
+(7) Cell 4 asks that no good pair generates $F_*$. A good pair $(u, v)$ with $v$ dense over $k(x, u)$ would give $F_* = k(x, u, v) \subseteq \operatorname{cl}(u)$, against $\tau(F_*) = 2$. So only good pairs with $v$ of transcendental type over $k(x, u)$ remain. Corollary 9.18.2 shows that $(t_2, t_1)$ is such a pair, so $F_*$ is not in cell 4, and it lies in cell 3. $\square$
 
 Why the known criteria do not reach $F_*$. We go through the list of Section 9.7.
 
@@ -293,11 +293,11 @@ Why the known criteria do not reach $F_*$. We go through the list of Section 9.7
 - Proposition 3.58.13 needs $z$ in the closure of $K_0$. Here $\nu(\xi - c) < 2$ for each $c \in K_0$, by part 4.
 - Proposition 3.59.20 and Lemma 3.59.12 need $z$ in the closure of $K_0(\eta)$: condition (i) of the lemma asks $\nu(z - \Phi_n(\eta)) \to \infty$ with $\Phi_n \in K_0[Y]$. Here $\xi \notin \operatorname{cl}(\vartheta')$ by part 4. The conclusion of the lemma would also put $\vartheta'$ into $\operatorname{cl}(t_2)$, against part 5.
 - Proposition 3.59.22 in its first case needs $\vartheta'$ in the closure of $K_0(\xi)$, which fails by part 4. Its second case needs the transcendental type of $\vartheta'$ over $K_0(\xi)$. We do not know whether this holds.
-- Condition H1 (Theorem 3.59.13) with $E_0 = K_0$ and $b = t_1$ in the form of the closure needs $t_1$ in the closure of $K_0(t_2)$. By Proposition 3.59.10, parts 1 and 4, this is equivalent to $\xi$ in the closure of $K_0(t_2)$, and then $\vartheta' = t_2 - \xi$ would lie in $\operatorname{cl}(t_2)$, against part 5. H1 in the form of the type needs $\zeta_* = \xi^2 + \xi$ of transcendental type over $K_0(t_2)$. We do not know whether this holds.
+- Condition H1 (Theorem 3.59.13) with $E_0 = K_0$ and $b = t_1$ in the form of the closure needs $t_1$ in the closure of $K_0(t_2)$. By Proposition 3.59.10, parts 1 and 4, this is equivalent to $\xi$ in the closure of $K_0(t_2)$, and then $\vartheta' = t_2 - \xi$ would lie in $\operatorname{cl}(t_2)$, against part 5. H1 in the form of the type needs $\zeta_* = \xi^2 + \xi$ of transcendental type over $K_0(t_2)$. This holds by Corollary 9.18.2, since $\zeta_* = t_1 - (t_2^2 + t_2)$.
 - Target T4 (Theorem 3.57.5 and Corollary 3.57.6, case 6 of Theorem 9.7.2) needs $F_* \subseteq \overline{K_0(V)}$ for some $V$, and then $F_* \subseteq \operatorname{cl}(V)$, against $\tau(F_*) = 2$.
 - Condition H2 (Theorem 3.59.14) gives M($F'$) for $F' = F_*(\vartheta') = K_0(\vartheta', \xi)$, by Steps 2 and 3 above. In general the step from $F'$ down to $F_*$ is Question 3.59.15. For $F_*$ Theorem 9.4.6 closes this gap, because the distance in Step 5 is finite.
 
-So among the results of Chapter 3, none proves M($F_*$). The descent of Section 9.4 proves it (Theorem 9.4.6 and Corollary 9.4.9), and so do Propositions 9.5.6 to 9.5.8 in the form above. If $\vartheta'$ has the transcendental type over $K_0(\xi)$, or $\zeta_*$ has it over $K_0(t_2)$, then $F_*$ has a good pair of transcendental type and lies in cell 3. If both fail and no other good pair exists, $F_*$ lies in cell 4. We cannot decide this.
+So among the results of Chapter 3, none proves M($F_*$). The descent of Section 9.4 proves it (Theorem 9.4.6 and Corollary 9.4.9), and so do Propositions 9.5.6 to 9.5.8 in the form above. If $\vartheta'$ has the transcendental type over $K_0(\xi)$, or $\zeta_*$ has it over $K_0(t_2)$, then $F_*$ has a good pair of transcendental type and lies in cell 3. Section 9.18 proves the second condition (Corollary 9.18.2), so $F_*$ lies in cell 3. The first condition is still open.
 
 ### The test bed of Cossart and Piltant
 
@@ -336,7 +336,7 @@ The test bed of issue #416 also has fields with a value group of rational rank o
 | 9.9.8, Test 2 with $z = \sum\varepsilon_iy^i$ | cell 3, pair $(t_2, t_1)$ with $t_1$ dense | Proposition 3.59.20 (Theorem 3.59.13) |
 | 9.9.9, part 2 | cell 3, pair $(\zeta, t_2)$ of transcendental type | Proposition 3.59.22, second case (Corollary 3.59.11) |
 | 9.9.9, part 3 | cell 3, pair $(\zeta, t_2)$ with $t_2$ dense | Proposition 3.59.22, first case |
-| 9.9.10, $F_*$ | Setting S, $\tau = 2$; cell 3 or cell 4 is open | Theorem 9.4.6 and Corollary 9.4.9 (cases (B) and (E) of Theorem 9.5.22) |
+| 9.9.10, $F_*$ | Setting S, $\tau = 2$; cell 3, pair $(t_2, t_1)$ of transcendental type, Corollary 3.59.11 | Theorem 9.4.6 and Corollary 9.4.9 (cases (B) and (E) of Theorem 9.5.22) |
 | 9.9.11, Cossart and Piltant | cells 1 and 2; $\lambda_2 = \infty$, T5-R empty | Theorem 9.2.4 ([KK09, Theorem 1.5]) |
 
 No example of this section lies in cell 4 by a proof. We know no field of the data of Target T5 that lies in cell 4 (Section 9.1).
@@ -355,7 +355,7 @@ No example of this section lies in cell 4 by a proof. We know no field of the da
 
 ### What this section does not prove
 
-- It does not prove T5-R in cell 4, and it gives no field that lies in cell 4. Example 9.9.10 gives a field in Setting S with $\tau = 2$, for which M holds and the cell is open.
+- It does not prove T5-R in cell 4, and it gives no field that lies in cell 4. Example 9.9.10 gives a field in Setting S with $\tau = 2$, for which M holds. It lies in cell 3 by Corollary 9.18.2.
 - It does not answer Question 3.59.23. Its fields with $z$ outside the closure of $K_0(\vartheta)$ use the larger field of constants $k_*$ and the element $\vartheta'$ in place of $\vartheta$. Over $k_0 = \overline{\mathbb{F}}_2$, Lemma 9.9.1 says nothing.
 - It does not prove T5-HR for any of its fields with $\lambda_2 < \infty$.
 - It does not prove local uniformization in characteristic $p$ in dimension 4 or more.
