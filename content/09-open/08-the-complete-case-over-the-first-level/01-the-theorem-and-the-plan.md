@@ -111,7 +111,7 @@ The chapter has ten sections.
 - Section 8.7, "Perturbation inside the completion", proves the density of $k(x, z)$ by a Newton iteration in the closure of $K_0(z)$ (Theorem 8.7.3, Corollary 8.7.5), and it treats the case $\lambda = \infty$ (Proposition 8.7.6). Remark 8.7.4 gives the route of Section 3.52.
 - Section 8.8, "The property M for the rational field", proves M($k(x, z)$) from Part 5 (Theorem 8.8.2).
 - Section 8.9, "The main theorem and an example", proves the Krasner step for a $p$-basis (Lemma 8.9.1) and the assembly (Theorem 8.9.2), and it puts the steps together into the proof of Theorem 8.1.2. It ends with an example in dimension 4.
-- Section 8.10 will give the map from the statements of Part 8 to the Lean names, and the status of each box of the Lean milestone. It waits for the Lean names.
+- Section 8.10, "The Lean proof", gives the map from the statements of Part 8 to the Lean names, with the status of each statement on main, and it explains the design of the Lean proof.
 
 ### The dependence of the parts
 
