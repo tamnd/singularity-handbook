@@ -433,4 +433,4 @@ The section comes from three rounds of research notes on Target T5 and from two 
 - [Kuh-book] F.-V. Kuhlmann, Valuation Theory, book in preparation. Used: henselizations and their uniqueness, through fact (a) of Section 3.45, in Proposition 9.5.13 and Theorem 9.5.16.
 - [KV14] F.-V. Kuhlmann and I. Vlahu, The relative approximation degree in valued function fields, Math. Z. 276 (2014), arXiv 1304.0200. Used: through Theorem 9.4.10 and Proposition 9.4.14.
 - [Du] A. Dutta, Extensions of valuations to rational function fields over completions, arXiv 2203.04801. Used: Theorem 4.2 (Type I and Type II), Proposition 1.5 and Proposition 9.3, for comparison after Corollary 9.5.18.
-- [DG] A. Dutta and D. Ghosh, Relative approximation degrees and the henselian rationality problem over perfect fields, arXiv 2609.03451. Used: Problem 9.2, for comparison after Corollary 9.5.18.
+- [DG] A. Dutta and R. Ghosh, Relative approximation degrees and the henselian rationality problem over perfect fields, arXiv 2609.03451. Used: Problem 9.2, for comparison after Corollary 9.5.18.
