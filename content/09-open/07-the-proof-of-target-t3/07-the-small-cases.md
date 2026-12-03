@@ -322,7 +322,7 @@ Theorem 7.7.8 with (G1) and (G2) gives a chain $X_N \to \dots \to X_0$ such that
 
 This is Corollary 6.13.10.
 
-Status: a claim with a written proof that depends on the quoted Theorem 7.7.8 and Proposition 7.7.9, on the corrections of Section 3.37 to the proof of [Gir83, Lemma 2.3], and on (G1) to (G4). It has the status of Corollary 6.13.10. The statement (UP$_1$) is not new: it also follows from Theorem 3.48.7 (Corollary 7.7.20 below). The proof below is written again for this section, with no check by a second person.
+Status: a claim with a written proof that depends on the quoted Theorem 7.7.8 and Proposition 7.7.9, on the corrections of Section 3.37 to the proof of [Gir83, Lemma 2.3], and on (G1) to (G4). It has the status of Corollary 6.13.10. The statement (UP$_1$) is not new: it also follows from Theorem 3.48.7 (Corollary 7.7.21 below). The proof below is written again for this section, with no check by a second person.
 
 This statement is not in Lean.
 
@@ -401,3 +401,76 @@ The idea. All fields of the Setting with $m \le 2$ have transcendence degree $m 
 (2) By part 1, HR($L$) holds for each $(L, \nu)$ in the Setting with the rational rank $m$. Theorem 7.1.3, part 4, which is Theorem 7.4.27, part 3 (Theorem 6.11.10, part 3), gives (UP$_m$). $\square$
 
 So for $m = 2$ the order of the argument is the reverse of the order for $m = 1$. For $m = 1$ we prove (UP$_1$) first and deduce HR, M and T3($1$). For $m = 2$ we get M first from the literature, and then HR, T3($2$) and finally (UP$_2$). This route does not use Theorem 7.4.19, Theorem 7.4.27, part 4, or Theorem 7.5.36. It uses Theorem 7.7.18 (hence [CP19] and [CJS20]), Lemma 7.5.3, Lemma 7.5.35, Proposition 7.5.34, and Theorem 7.4.27, part 3.
+
+### Why there is no elementary proof for m = 2
+
+We first put (UP$_m$) in a geometric form. It says that local uniformization, in the strong form HR, holds on a special class of hypersurfaces of dimension $m + 1$.
+
+**Proposition 7.7.22 (the hypersurface form of (UP$_m$)).** Let $m \ge 1$. Let $R = k(y_1, \dots, y_m, T)$ be as in Definition 7.4.26, part 2, and let $c \in k[y, T] \setminus k[y^p, T^p]$. Then $W^p - c$ is irreducible in $k[y, T, W]$. Let $H_c \subseteq \mathbb{A}^{m+2}_k$ be the hypersurface $W^p = c$, of dimension $m + 1$, and let $L_c = k(H_c) = R(c^{1/p})$, with the unique extension of $\nu$.
+
+1. (UP$_m$) holds if and only if HR($L_c$) holds for every such $R$ and every such polynomial $c$.
+2. If M($L_c$) holds for every such $R$ and $c$, then (UP$_m$) holds.
+3. If (UP$_m$) holds, then for every such $R$ and $c$ the valuation $\nu$ has local uniformization on $L_c$; and M($L_c$) holds, with the inputs of Theorem 7.5.36.
+
+Status: a claim with a written proof, no check by a second person.
+
+This statement is not in Lean.
+
+The idea. An element of $R \setminus R^p$ and a polynomial multiple of it by a $p$-th power give the same extension. So we may take $c$ to be a polynomial, and then $R(c^{1/p})$ is the function field of an explicit hypersurface.
+
+*Proof.* The ring $k[y, T]$ is factorial and integrally closed, so $k[y, T] \cap R^p = k[y, T]^p = k[y^p, T^p]$, using that $k$ is perfect. So $c \notin R^p$, and $W^p - c$, which has the only root $c^{1/p}$, is irreducible over $R$. It is primitive in $W$, so it is irreducible in $k[y, T, W]$ by the lemma of Gauss. So $H_c$ is integral of dimension $m + 1$, with the function field $R(c^{1/p})$. The extension of $\nu$ is unique because the extension is purely inseparable. Its value group lies in $p^{-1}\Gamma_R$ and its residue field is purely inseparable over $k$, so it is $k$, and $L_c$ is in the Setting.
+
+Conversely, let $c_0 = P/Q \in R \setminus R^p$ with $P, Q \in k[y, T]$. Put $c = PQ^{p-1} = c_0Q^p$. Then $R(c^{1/p}) = R(c_0^{1/p})$ and $c \notin R^p$, so $c \in k[y, T] \setminus k[y^p, T^p]$. Hence (UP-rat$_m$) is the statement that HR($L_c$) holds for all $R$ and all polynomials $c$ as in the claim, and part 1 is Theorem 7.4.27, part 1. Part 2 follows, because M($L_c$) gives a good ring (Lemma 7.5.35) and then HR($L_c$) (Proposition 7.5.34). For part 3, part 1 gives HR($L_c$), and Theorem 7.5.36 gives M($L_c$) and local uniformization. When $\Gamma_{L_c}$ is not finitely generated, Corollary 7.5.39 gives local uniformization directly. $\square$
+
+So a proof of (UP$_m$) needs, in substance, local uniformization of the valuations of the Setting on the hypersurfaces $W^p = c$ of dimension $m + 1$, in the strong form HR or M. These are purely inseparable covers of degree $p$ of the affine space $\mathbb{A}^{m+1}$. For $m = 1$ they are surfaces, and Section 6.13 gets around the surface by working on the base plane with the derivations that kill $c$. For $m = 2$ they are threefolds.
+
+**Remark 7.7.23 (why the handbook has no elementary proof of (UP$_2$)).**
+
+1. The geometric problem. By Proposition 7.7.22, (UP$_2$) asks for HR on the function fields of the threefolds $W^p = c$ in $\mathbb{A}^4_k$. This is local uniformization in dimension 3 in characteristic $p$, for a special class of threefolds. The only proof that the handbook knows is through Theorem 7.7.18, and so through the resolution of threefolds [CP19] and the embedded resolution of surfaces [CJS20]. The earlier papers [CP08] and [CP09] of Cossart and Piltant treat the purely inseparable and Artin-Schreier coverings of degree $p$ of regular threefolds, which is the shape of $H_c$. We did not read them for this section, and we make no claim on what they give for $H_c$.
+2. The method of Section 6.13. For $m = 2$ the derivations of $\mathbb{F}$ that kill $c$ form a space $\mathfrak{D}_c$ of dimension 2 over $\mathbb{F}$, the kernel of $dc$ on a space of dimension 3. There is no single generator. The three requirements that Problem 6.13.15 lists for $m \ge 3$ apply already to $m = 2$: (a) a basis $D_1, D_2$ of $\mathfrak{D}_c$ of commuting derivations with $D_i^p = D_i$ and a common basis of eigenvectors on $\mathfrak{m}/\mathfrak{m}^2$, or another normal form that does the work of case (R); (b) eigencoordinates whose last two values are linearly independent over $\mathbb{Q}$, so that they form a rational coordinate system; (c) a choice of the centers on threefolds and a proof that the normal form is reached, in place of Theorem 7.7.8 and Lemma 7.7.12. Problem 6.13.15 is posed for $m \ge 3$ only because $m = 2$ is known by Theorem 7.7.18, not because the method works for $m = 2$. Example 7.7.28 shows that (b) is a real condition: there (a) holds, and (b) fails for the natural eigencoordinates.
+3. What is missing. The handbook has no normal form theorem of the type of Giraud for a function on a regular threefold, with point and curve centers, along a valuation of rational rank 2. It also has no stability statement like Lemma 7.7.12 for the module $\mathfrak{D}_c$. We do not claim that the method of Section 6.13 extends to $m = 2$, and we do not claim that it does not.
+
+Status: a remark. Part 2 restates Problem 6.13.15 for $m = 2$. Part 3 reports what the handbook contains.
+
+This statement is not in Lean.
+
+### Worked examples
+
+In Examples 7.7.24 to 7.7.27, $m = 1$, $(\xi, \eta)$ is a positive rational coordinate system of $\mathbb{F}$, and all generators are computed in $R_0$ or on the blowups of Lemma 7.7.5. We write $c_\xi, c_\eta$ for the partial derivatives.
+
+**Example 7.7.24 (a monomial: case (N) at once).** Let $c = \xi\eta^{p-1}$. Then $c_\xi = \eta^{p-1}$ and $c_\eta = (p - 1)\xi\eta^{p-2} = -\xi\eta^{p-2}$. A greatest common divisor is $g = \eta^{p-2}$, so $a = c_\eta/g = -\xi$, $b = -c_\xi/g = -\eta$, and $E = -(\xi\partial_\xi + \eta\partial_\eta)$. Its coefficients lie in $\mathfrak{m}_0$, and $L = -\mathrm{id}$. Case (N). Since $(\xi\partial_\xi)^p = \xi\partial_\xi$ and the two terms commute, $E^p = (-1)^pE^{(1)}$ with $E^{(1)} = \xi\partial_\xi + \eta\partial_\eta$, so $E^p = E$ and $\kappa = 1$. Take $\gamma = 1$. The eigencoordinates are $y_1 = \xi$, $y_2 = \eta$ with $\lambda_1 = \lambda_2 = -1$. So $n_1 \equiv \lambda_2 = -1$, $n_1 = p - 1$, and $n_2 \equiv -\lambda_1 = 1$, $n_2 = 1$. Then $M = \xi^{p-1}\eta$, and $E(M) = -(p - 1 + 1)M = 0$. Indeed $cM = (\xi\eta)^p$, so $M = (\xi\eta)^pc^{-1}$ and $\mathbb{F}^p(M) = \mathbb{F}^p(c)$ directly. Of course $c$ is good by Lemma 6.12.6 too. The example shows the bookkeeping of the exponents: the formula gives $M$, not $c$, and the two generate the same field.
+
+**Example 7.7.25 (a circle: eigencoordinates with equal values).** Let $p$ be odd, $c = \xi^2 + \eta^2$, and $i \in k$ with $i^2 = -1$. Then $c_\xi = 2\xi$, $c_\eta = 2\eta$, $g = 1$, and $E = 2\eta\partial_\xi - 2\xi\partial_\eta$. The linear map $L$ sends $\bar\xi \mapsto 2\bar\eta$ and $\bar\eta \mapsto -2\bar\xi$, so $L^2 = -4\,\mathrm{id}$, and $L$ is not nilpotent. Case (N). Put $y_1 = \xi + i\eta$ and $y_2 = \xi - i\eta$. Then $E(y_1) = 2\eta - 2i\xi = -2iy_1$ and $E(y_2) = 2\eta + 2i\xi = 2iy_2$. So $E = -2iy_1\partial_{y_1} + 2iy_2\partial_{y_2}$ exactly, $E^p = (2i)^{p-1}E$, $\kappa = (2i)^{p-1}$, and we take $\gamma = (2i)^{-1}$. Then $\gamma E = -y_1\partial_{y_1} + y_2\partial_{y_2}$, $\lambda = (-1, 1)$, $n_1 = n_2 = 1$, and $M = y_1y_2 = c$. The pair $(y_1, y_2)$ is a regular system of parameters of $k[[\xi, \eta]]$, so it is a positive rational coordinate system (Lemma 7.7.6, part 1), although $\nu(y_1) = \nu(y_2) = \min(\nu(\xi), \nu(\eta))$ when $\nu(\xi) \ne \nu(\eta)$. For $m = 1$ equal values do no harm, because only one value must be nonzero. Example 7.7.28 shows that for $m = 2$ the same situation is a real obstacle.
+
+**Example 7.7.26 (a cusp: two blowups to case (R)).** Let $p \ge 5$, $c = \eta^2 + \xi^3$, and assume $\nu(\eta) > 2\nu(\xi)$.
+
+On $R_0$: $c_\xi = 3\xi^2$, $c_\eta = 2\eta$, $g = 1$, $E = 2\eta\partial_\xi - 3\xi^2\partial_\eta$. The coefficients lie in $\mathfrak{m}_0$, and $L$ sends $\bar\xi \mapsto 2\bar\eta$ and $\bar\eta \mapsto 0$. So $L \ne 0$ and $L^2 = 0$. Neither case.
+
+On $R_1$: $\nu(\eta) > \nu(\xi)$, so $\mu = 0$, and $\eta_1 = \eta/\xi$. The chart formula of Lemma 7.7.12 with $\alpha = 2\eta = 2\xi\eta_1$ and $\beta = -3\xi^2$ gives $E(\eta_1) = (\beta - \eta_1\alpha)/\xi = -(2\eta_1^2 + 3\xi)$, so $E = 2\xi\eta_1\partial_\xi - (2\eta_1^2 + 3\xi)\partial_{\eta_1}$. A common prime factor would be $\xi$ or $\eta_1$, and neither divides both coefficients, so this is the generator. As a check, $c = \xi^2(\eta_1^2 + \xi)$ gives $c_\xi = \xi(2\eta_1^2 + 3\xi)$ and $c_{\eta_1} = 2\xi^2\eta_1$, with $g = \xi$. Here $L$ sends $\bar\xi \mapsto 0$ and $\bar\eta_1 \mapsto -3\bar\xi$. Nilpotent again. Neither case.
+
+On $R_2$: $\nu(\eta_1) = \nu(\eta) - \nu(\xi) > \nu(\xi)$, so again $\mu = 0$, and $\eta_2 = \eta_1/\xi = \eta/\xi^2$. With $\alpha = 2\xi\eta_1 = 2\xi^2\eta_2$ and $\beta = -(2\xi^2\eta_2^2 + 3\xi)$ we get $E(\eta_2) = (\beta - \eta_2\alpha)/\xi = -(3 + 4\xi\eta_2^2)$. So $E = 2\xi^2\eta_2\partial_\xi - (3 + 4\xi\eta_2^2)\partial_{\eta_2}$, and the second coefficient is a unit since $3 \ne 0$ in $k$. Case (R), with $n_0 = 2$.
+
+The normal form. Now $c = \xi^3u$ with $u = 1 + \xi\eta_2^2$. Since $3 \ne 0$ in $k$, the unit $u$ has a cube root in $A_2 = k[[\xi, \eta_2]]$, by the binomial series. Put $y = \xi u^{1/3}$. Then $y^3 = c$, so $3y^2E(y) = E(c) = 0$ and $E(y) = 0$. Also $y \equiv \xi$ modulo $\mathfrak{m}^2$, so $(\eta_2, y)$ is a regular system of parameters of $A_2$, and $E = E(\eta_2)\partial_{\eta_2}$ in it. This is the normal form of Theorem 7.7.7, part 1, on $A_2$; the theorem itself finds such a $y$ in $R_2$ by the Taylor formula. Since $\gcd(3, p) = 1$, write $3r + ps = 1$; then $y = c^ry^{ps}$, so $\mathbb{F}^p(y) = \mathbb{F}^p(c)$. The element $y$ is a coordinate of the positive rational coordinate system $(y, \eta_2)$, so $c$ is good. Proposition 6.12.7 with $v = (3, 0)$ gives the same at once.
+
+**Example 7.7.27 (three lines: case (N) after one blowup).** Let $c = \xi\eta(\xi + \eta)$.
+
+Let $p \ge 5$. Then $c_\xi = \eta(2\xi + \eta)$ and $c_\eta = \xi(\xi + 2\eta)$, $g = 1$, and $E = \xi(\xi + 2\eta)\partial_\xi - \eta(2\xi + \eta)\partial_\eta$. Both coefficients lie in $\mathfrak{m}_0^2$, so $L = 0$. Neither case. We blow up once.
+
+- If $\nu(\xi) < \nu(\eta)$: $\mu = 0$, $y_1 = \eta/\xi$, and $c = \xi^3y_1(1 + y_1)$. Then $c_\xi = 3\xi^2y_1(1 + y_1)$ and $c_{y_1} = \xi^3(1 + 2y_1)$, $g = \xi^2$, and $E = \xi(1 + 2y_1)\partial_\xi - 3y_1(1 + y_1)\partial_{y_1}$. Here $L = \operatorname{diag}(1, -3)$, not nilpotent. Case (N).
+- If $\nu(\eta) < \nu(\xi)$: the same in chart 2, with $\xi$ and $\eta$ exchanged.
+- If $\nu(\xi) = \nu(\eta)$ and $\mu \ne -1$, where $\mu \ne 0$ is the residue of $\eta/\xi$: $c = \xi^3u$ with the unit $u = (y_1 + \mu)(y_1 + 1 + \mu)$. Then $c_\xi = 3\xi^2u$, $c_{y_1} = \xi^3u'$ with $u' = 2y_1 + 1 + 2\mu$, $g = \xi^2$, and $E = \xi u'\partial_\xi - 3u\partial_{y_1}$. The second coefficient is a unit. Case (R).
+- If $\mu = -1$, that is, $\nu(\xi + \eta) > \nu(\xi) = \nu(\eta)$: $y_1 = \eta/\xi + 1$ and $c = \xi^3y_1(y_1 - 1)$. Then $g = \xi^2$ and $E = \xi(2y_1 - 1)\partial_\xi - 3y_1(y_1 - 1)\partial_{y_1}$. Here $L = \operatorname{diag}(-1, 3)$. Case (N).
+
+In each case $c$ is a monomial times a unit in a positive rational coordinate system of $R_1$, with an exponent not in $p\mathbb{Z}^2$, so $c$ is good by Proposition 6.12.7. The example shows that one blowup can be needed, and that all three cases of Lemma 7.7.13 occur, depending on $\nu$.
+
+Let $p = 3$. Then $2 = -1$, $c_\xi = \eta(\eta - \xi)$ and $c_\eta = \xi(\xi - \eta)$, so $g = \xi - \eta$ and $E = \xi\partial_\xi + \eta\partial_\eta$. Case (N) on $R_0$, with $L = \mathrm{id}$, $\kappa = 1$, $\gamma = 1$, $\lambda = (1, 1)$, $n_1 = 1$, $n_2 = 2$ and $M = \xi\eta^2$. Indeed $c = \xi^2\eta + \xi\eta^2 = M^2\eta^{-3} + M \in \mathbb{F}^3(M)$. So for $p = 3$ no blowup is needed.
+
+**Example 7.7.28 (m = 2: the normal form exists but gives no coordinates).** Let $m = 2$. Take Corollary 6.10.17 with $\gamma_2 = \sqrt 2$ and let $\mathbb{F} = \hat F$ be the completion of $F = k(x_1, x_2, t)$, with $\nu(x_1) = 1$, $\nu(x_2) = \sqrt 2$ and $\nu(t) = -1/p$ (the leading term of $t$ is $c_1x_1^{-1/p}$ with $c_1 = D_1(c) \ne 0$ by (G)). Since $d = 3$, $\mathbb{F}$ is a rational complete field of rational rank 2 of the analytic regime, with $\Gamma = \mathbb{Z}[1/p] \oplus \mathbb{Z}\sqrt 2$ and $s = 1$. Put $T = t^{-1}$. Then $\zeta = (T, x_1, x_2)$ is a positive rational coordinate system with values $(1/p, 1, \sqrt 2)$. Let $p$ be odd, and let $c = x_1^2 + x_2^2$. By Proposition 6.12.11, part 1, $c \notin \mathbb{F}^p$.
+
+Put $y_\pm = x_1 \pm ix_2$. Then $(T, y_+, y_-)$ is a $p$-basis, and the derivations $D_1 = T\partial_T$ and $D_2 = y_+\partial_{y_+} - y_-\partial_{y_-}$ of this $p$-basis commute, satisfy $D_i^p = D_i$, and kill $c = y_+y_-$. They span $\mathfrak{D}_c$, and $(T, y_+, y_-)$ is a common basis of eigenvectors. So requirement (a) of Remark 7.7.23 holds at the origin, with no blowup. The natural candidate is the monomial $y_+y_- = c$. But $\nu(y_+) = \nu(y_-) = 1$, and $\nu(T) = 1/p$. In every order of $(T, y_+, y_-)$ the last two values are linearly dependent over $\mathbb{Q}$. So no order is a rational coordinate system, Lemma 6.12.6 does not apply, and requirement (b) fails.
+
+The element is good all the same. Put $x_2' = x_2/x_1$, of value $\sqrt 2 - 1$. Then $k(T, x_1, x_2') = k(\zeta)$, and the values $1$ and $\sqrt 2 - 1$ are linearly independent over $\mathbb{Q}$, so $\zeta' = (T, x_1, x_2')$ is a positive rational coordinate system (Remark 6.12.5, part 2). Now $c = x_1^2(1 + x_2'^2)$, with a unit of $k[[\zeta']]$ and the exponent $(0, 2, 0) \notin p\mathbb{Z}^3$, so $c$ is good by Proposition 6.12.7. The repair used a blowup with a center chosen by the values, which separated the two equal values. For a general $c$ no such recipe is known.
+
+Status of Examples 7.7.24 to 7.7.28: examples, computed by hand. Examples 7.7.27 and 7.7.28 are new here. A claim with a written proof, no check by a second person.
+
+This statement is not in Lean.
