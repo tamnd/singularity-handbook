@@ -124,7 +124,7 @@ We take the preimage and not an intersection, because the map $\mathcal{O}_V \to
 
 **Lemma 12.7.8 (the graph near a point of definition).** Let $Y$ be a model, $X$ a proper model of the same function field, and $\Gamma'$ the normalization of the join $\Gamma$ of $Y$ and $X$ (Definition 12.2.18), with the projections $q_Y \colon \Gamma' \to Y$ and $q_X \colon \Gamma' \to X$. Let $O \subseteq Y$ be a normal open set on which the birational map $Y \dashrightarrow X$ is a morphism. Then $q_Y$ is an isomorphism over $O$. If $\nu$ is a valuation with center $y \in O$ on $Y$, then its center on $\Gamma'$ has the local ring $\mathcal{O}_{Y,y}$. The same holds with the roles of $Y$ and $X$ exchanged, if $Y$ is also proper.
 
-Lean: none yet
+Lean: `Singularity.T8FundamentalRoute.hasRegularCenterOn_join_left` and `Singularity.T8FundamentalRoute.hasRegularCenterOn_join_right` (box E5), proved, for the models of Zariski. They give the claim on centers for the join of Definition 12.2.18 without the normalization: if $\nu$ has a regular center on $Y$ at which $Y \dashrightarrow X$ is defined, then $\nu$ has a regular center on the join, with the same local ring. The claim that $q_Y$ is an isomorphism over $O$ is not in Lean.
 
 Status: proved here. This lemma has no number in Part 3. Part 3 uses it inside the proofs of Theorem 3.24.13 and Proposition 3.24.21.
 
@@ -166,6 +166,8 @@ Step 4. Let $L \subseteq V_2$ be the set of the centers $c_{V_2}(\nu)$ of the $\
 
 Node: SG000000C1 · Lean: none yet
 
+The construction is not in Lean. The structure `Singularity.T8FundamentalRoute.IsCutkoskyData` lists the properties of $V_2$ and $V_3$ that the proof of Theorem 12.7.13 uses, and the Lean form of K2 asks for models with these properties.
+
 The construction has three properties.
 
 1. $L \subseteq U_2$. Let $\nu \in N$ with $c_{V_1}(\nu)$ singular. By the definition of $N$, the center $c_{V_0}(\nu)$ is regular, so it lies in $U_0$. Its center on $V_2$ maps to it by $\pi$ (Proposition 12.2.13), so it lies in $\pi^{-1}(U_0) \cong W_0$, which is regular.
@@ -176,7 +178,7 @@ The construction has three properties.
 $$\overline{\Phi \cap \tilde U_2} \cap A \subseteq \tilde U_2.$$
 For a finite set $N_0 \subseteq N$ put $L_0 = \{c_{V_2}(\nu) : \nu \in N_0,\ c_{V_1}(\nu) \in \mathrm{Sing}\, V_1\}$ and $A_0 = \{c_{V_2}(\nu) : \nu \in N_0,\ c_{V_1}(\nu) \in U_1\}$. The condition (A$^{\rm w}$)$(N_0)$ is: there is an open set $\tilde U_2$ with $L_0 \subseteq \tilde U_2 \subseteq U_2$ and $\overline{\Phi \cap \tilde U_2} \cap A_0 \subseteq \tilde U_2$.
 
-Node: SG000000C9 · Lean: none yet
+Node: SG000000C9 · Lean: `Singularity.T8FundamentalRoute.WeakPatchingCondition` (a definition, the condition (A$^{\rm w}$)$(N_0)$ for the models of Zariski, for each set $N_0$)
 
 The closure is taken in $V_2$. The condition depends on the choices of $W_0$ and $W_1$ in the construction. The kernel K2 (Conjecture 12.1.10) asks that these choices can be made so that (A$^{\rm w}$) holds. It is open. The set $\Phi \cap \tilde U_2$ is the part of the fundamental locus that the next step will remove by a blowup over $\tilde U_2$. The condition says that the closure of this part does not reach a point over $\mathrm{Reg}\, V_1$ outside $\tilde U_2$, where the blowup would be uncontrolled.
 
@@ -189,7 +191,9 @@ The closure is taken in $V_2$. The condition depends on the choices of $W_0$ and
 
 In particular, $\mathrm{Princ}_4^{\rm w}(k)$ and the kernel K2 for each triple over $k$ give $\mathrm{Fund}_4(k)$, and so does $\mathrm{Princ}_4(k)$ with K2.
 
-Node: SG000000C6 · Lean: none yet
+Node: SG000000C6 · Lean: `Singularity.T8FundamentalRoute.fundamentalOn_of_weakPatchingCondition` (box E5)
+
+The Lean theorems are box E5 of tamnd/singularity-lean#686 (pull request #733), for the models of Zariski, with complete normal models in place of projective ones. Part 2 is `Singularity.T8FundamentalRoute.fundamentalOn_of_weakPatchingCondition`, for each set $N_0$, finite or not. Part 1 is `Singularity.T8FundamentalRoute.fundamentalOn_univ_of_weakPatchingCondition`. The last sentence is `Singularity.T8FundamentalRoute.fundamentalTheoremInDim_of_kernelTwo`. All three are proved. They take `Singularity.T8Reductions.CompleteNormalCompletion` and Step 5 below as hypotheses. In Lean, Step 5 is the named Prop `Singularity.T8FundamentalRoute.RemovalStep`, and `Singularity.T8FundamentalRoute.PrincipalizationGivesRemoval` says that K1 gives it. The proof of Step 5 below is not in Lean, so Step 5 is open in Lean. The construction of $V_2$ and $V_3$ is not in Lean either: the Lean theorem takes models with the properties of `Singularity.T8FundamentalRoute.IsCutkoskyData` as input. Step 6 and its three cases are in Lean, with `CompleteNormalCompletion` for the normalization of the join.
 
 Status: proved here, as an implication. Its hypotheses are open. Part 1 is Proposition 12.1.12, which Section 12.1 proves by reference to Part 3. Here is the full proof.
 
@@ -266,7 +270,7 @@ The next proposition is the simplest case of the fundamental theorem for finite 
 
 **Proposition 12.7.18 (divisorial valuations, rewrites Proposition 3.67.13).** Let $(V_0, V_1, N)$ be a triple as in $\mathrm{Fund}_n$ for some $n \ge 1$, over a field $k$ as in Definition 12.6.1, and let $N_0 \subseteq N$ be a finite set of divisorial valuations. Then $\mathrm{Fund}_n(N_0)$ holds. More precisely, there is a normal projective model $W$ that dominates $V_0$ and $V_1$ such that $\mathcal{O}_{W, c_W(\nu)} = \mathcal{O}_\nu$ for each $\nu \in N_0$.
 
-Lean: none yet
+Lean: `Singularity.T8FundamentalRoute.exists_divisorial_centers` and `Singularity.T8FundamentalRoute.fundamentalOn_of_divisorial` (box E7 of tamnd/singularity-lean#686, pull request #733), for the models of Zariski, with complete normal models in place of projective ones. Both are proved, with `Singularity.T8Reductions.CompleteNormalCompletion` as a hypothesis. The first gives the model $W$ with $\mathcal{O}_{W, c_W(\nu)} = \mathcal{O}_\nu$ for each $\nu \in N_0$. The second gives $\mathrm{Fund}_n(N_0)$. In Lean, a divisorial valuation is one whose residue field has transcendence degree $n - 1$ over $k$ (`Singularity.T8FundamentalRoute.IsDivisorialValuation`).
 
 Status: proved here. It does not use $\mathrm{Princ}_4$ or any open statement.
 
@@ -395,6 +399,8 @@ If we merged $D_k$ and $D_l$ directly, Lemma 12.7.26 would blow up components of
 
 Lean: `Singularity.weakPrincipalization_of_embeddedResolution` (the statement only, for infinite perfect fields, with the Lean forms of the two statements)
 
+Lean does not prove this theorem. Box E6 only applies it: `Singularity.T8FundamentalRoute.weakPrincipalizationFour_of_embeddedResolution_of_isAlgClosed` takes the named Prop `Singularity.weakPrincipalization_of_embeddedResolution` as a hypothesis and specializes it to an algebraically closed field. So Theorem 3.29.11 enters the Lean route as a named hypothesis.
+
 Status: proved here, given its hypothesis, which is open in characteristic $p$. Two steps are cited: the embedded resolution of surfaces of [CJS20] in Lemma 12.7.22, and the theorem of Bertini in Lemma 12.7.23, in the form that the proof of [Har, Chapter II, Theorem 8.18] gives. Part 3 proves the theorem over each infinite field over which each regular $4$-fold is smooth. Over an algebraically closed field this condition holds.
 
 *Proof.* Step 1 (snc cosupport). By Lemma 12.7.21 we may assume $\mathrm{Emb}_3^{\rm bd,iso}(k)$. Replace $I$ by $I'$, and let $X = V(I')_{\rm red}$. Lemma 12.7.22 gives $\rho \colon U_1 \to U$ with centers over $X$, the snc divisor $E = \rho^{-1}(X)_{\rm red}$, and $R$ with $\mathcal{O}(-R) \subseteq I_1$.
@@ -417,7 +423,7 @@ Put $\sigma = \rho \circ \pi \circ \psi$. Then $I \mathcal{O}_W = \mathcal{O}_W(
 2. Target T8 holds for each $4$-fold over $k$;
 3. if in addition $\mathrm{LU}_4^-(k)$ holds, then $\mathrm{Reg}_4(k)$ and $\mathrm{Res}_4^{\rm pr}(k)$ hold.
 
-Lean: none yet
+Lean: `Singularity.T8FundamentalRoute.fundamentalTheoremInDim_of_embeddedResolution` (part 1, for $\mathrm{Fund}_4$) and `Singularity.T8FundamentalRoute.patchFourAlgClosed_of_embeddedResolution` (part 2), for the models of Zariski, over all algebraically closed fields of characteristic $p$ at once. Both are proved with named hypotheses: Theorem 3.29.11 in the form `Singularity.weakPrincipalization_of_embeddedResolution`, $\mathrm{Emb}_3^{\rm bd,iso}$, Step 5 of the proof of Theorem 12.7.13, K2 and `CompleteNormalCompletion`. Part 2 also takes `ModelRestriction`. Lean does not prove Theorem 3.29.11. Part 3 is not in Lean.
 
 Status: proved here, as an implication. Its hypotheses are open. It does not give $\mathrm{Res}_4^{\rm iso}(k)$ (Remark 12.7.5).
 
@@ -451,17 +457,17 @@ Status: proved here, as an implication. Its hypotheses are open. It does not giv
 - Proposition 12.7.4 is proved here, with Proposition 1.3.3 of Volume 9 and the theorem of Cossart and Piltant (Theorem 2.1.4 of Volume 9), which is cited. The statement `Singularity.StrongResolutionOfRegularModificationFour` itself is open (Remark 12.7.5).
 - Lemmas 12.7.6, 12.7.7, 12.7.8 and 12.7.9 are proved here.
 - Definition 12.7.10 states K1, which is open.
-- Construction 12.7.11 and Theorem 12.7.13 are proved here, given $\mathrm{Princ}_4^{\rm w}(k)$ and (A$^{\rm w}$). Theorem 12.7.13 is Proposition 12.1.12 with a full proof. It is a result of this project, not yet in a journal. It is not in Lean: box E5 of tamnd/singularity-lean#686 is open.
+- Construction 12.7.11 and Theorem 12.7.13 are proved here, given $\mathrm{Princ}_4^{\rm w}(k)$ and (A$^{\rm w}$). Theorem 12.7.13 is Proposition 12.1.12 with a full proof. It is a result of this project, not yet in a journal. In Lean it is box E5 of tamnd/singularity-lean#686, proved for the models of Zariski with `CompleteNormalCompletion` and Step 5 as named hypotheses. Step 5 is open in Lean, and the construction is not in Lean.
 - Definition 12.7.12 states the condition of K2, which is open.
 - Theorem 12.7.15 and Corollary 12.7.16 are proved here and in Lean.
 - Example 12.7.17 is proved here.
-- Proposition 12.7.18 is proved here, with no open hypothesis.
+- Proposition 12.7.18 is proved here, with no open hypothesis. In Lean it is box E7, proved for the models of Zariski with `CompleteNormalCompletion` as a hypothesis, which is a known theorem.
 - Remark 12.7.19 cites computations of Part 3.
 - Definition 12.7.20 states the forms of $\mathrm{Emb}_3$, which are open.
 - Lemma 12.7.21 is proved here. Lemma 12.7.22 is proved here, given [CJS20]. Lemma 12.7.23 is proved here, given the theorem of Bertini. Lemma 12.7.24 is proved here, given $\mathrm{Emb}_3^{\rm bd,iso}$. Lemma 12.7.26 and Corollary 12.7.28 are proved here, in each characteristic.
 - Examples 12.7.25 and 12.7.27 are proved here.
-- Theorem 12.7.29 is proved here, given $\mathrm{Emb}_3^{\rm bd,iso}(k)$, with the two cited steps above. Its Lean form is a statement only.
-- Corollary 12.7.31 is proved here, as an implication between open statements.
+- Theorem 12.7.29 is proved here, given $\mathrm{Emb}_3^{\rm bd,iso}(k)$, with the two cited steps above. Its Lean form is a statement only. Box E6 applies it in Lean as a named hypothesis, and it does not prove it.
+- Corollary 12.7.31 is proved here, as an implication between open statements. Parts 1 and 2 are in Lean for the models of Zariski, with Theorem 3.29.11, $\mathrm{Emb}_3^{\rm bd,iso}$, Step 5, K2 and the two known statements of box E9 as named hypotheses.
 
 ### Notes and references
 
