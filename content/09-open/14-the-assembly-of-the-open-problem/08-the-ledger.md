@@ -18,7 +18,7 @@ This section collects in one table every statement that the proof of Target T0 i
 2. *Statement*: the statement in short form, with its number in the handbook.
 3. *Source*: the paper, or the part of this volume, that proves it.
 4. *State on paper*: one of *elementary*, *cited* (a theorem of the literature), *result of this project* (a written proof in the handbook that no outside expert has read), *claim* (a written proof with a gap or with no outside reading, as stated in its section), *definition*, or *open*.
-5. *State in Lean*: the declaration on main of tamnd/singularity-lean, with one of *proved*, *statement only* (a definition of a proposition, not proved), *named hypothesis* (it enters a proved theorem as a hypothesis), *planned* (not on main), or *not in Lean*. An issue number `#N` is an issue of tamnd/singularity-lean. For the targets T3 to T5, T7 and T8 the column gives the milestone only, and the milestone records the Lean state.
+5. *State in Lean*: the declaration on main of tamnd/singularity-lean, with one of *proved*, *statement only* (a definition of a proposition, not proved), *named hypothesis* (it enters a proved theorem as a hypothesis), *planned* (not on main), or *not in Lean*. An issue number `#N` is an issue of tamnd/singularity-lean. For the targets T3, T5, T7 and T8 the column gives the milestone only, and the milestone records the Lean state.
 6. *Target*: the target of this volume to which the row belongs, or which open row it serves. The rows of the assembly itself have the target T0.
 
 Status: a definition.
@@ -57,7 +57,7 @@ Table 14.8.1. The ledger of Target T0.
 | T1 | Theorem 4.1.1 | Part 4 | result of this project | `Singularity.T1Proof.localUniformizationDefectOneFinitelyGenerated_holds`, proved; #509, #667. The property M: `Singularity.T1PropertyM.propertyMDefectOneFinitelyGenerated_holds`, proved; #712 | T1; it is (R3) |
 | T2 | Theorem 5.1.1 | Part 5 | a claim of this project, no outside reading | `Singularity.T2Proof.localUniformizationTameCorankOne_holds` and `Singularity.T2Proof.propertyMTameCorankOne_holds`, proved for a prime $p$; #580, #698. The case $p = 0$: open | T2; serves (K2), the tame part |
 | T3 | Theorem 7.1.3 | Parts 6 and 7 | proved under the hypothesis (UP$_3$), which is open | milestone #673 | T3; serves (K2), the wild part |
-| T4 | Theorem 8.1.2 | Part 8 | result of this project; it names no case of K3 | milestone #676 | T4; serves (K3) |
+| T4 | Theorem 8.1.2 | Part 8 | result of this project; it names no case of K3 | the form with $t_1 \in F$ (Corollary 8.1.3): `Singularity.T4Final.propertyMCompleteFirstLevel_holds`, `Singularity.T4Final.localUniformizationCompleteFirstLevel_holds` and `Singularity.T4Final.henselianRationalCompleteFirstLevel_holds`, proved; #676, #PRNUM. The completion form: planned, box A4 of #676 | T4; serves (K3) |
 | T5 | Definitions 9.1.4 and 9.1.5 | Part 9 | T5-R proved in cells 1 to 3 of Chapter 9 and open in cell 4; T5-HR open | milestone #678 | T5; serves (K3) |
 | T6 | Theorem 13.1.7 | Part 13 | result of this project with cited input | `Singularity.localUniformizationFour_of_cellTable_of_arrows`, proved with named hypotheses; #687 | T6; Layer I over an algebraically closed field |
 | T7 | Theorem 11.9.3 | Part 11 | open for $n = 4$; as hard as (K2) and (K3) | milestone #685 | T7; serves (K2) and (K3) |

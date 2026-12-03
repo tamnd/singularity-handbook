@@ -26,7 +26,7 @@ We keep the setting of Section 9.1 and the data of Target T5 (Definition 9.1.1),
 
 Status: a result of this project; the proof in this section has not had an outside reading. It has the cited input of Theorem 3.47.2, part 3, through part 3. The proof of part 4 does not use Target T4.
 
-Lean: `Singularity.PropertyMCompleteFirstLevel` (statement only). It is Target T4, the input of the second proof in part 5. Parts 1 to 4 are not in Lean.
+Lean: `Singularity.PropertyMCompleteFirstLevel`, proved for each prime $p$ by `Singularity.T4Final.propertyMCompleteFirstLevel_holds` (tamnd/singularity-lean#PRNUM). It is Target T4 in the form with the element of the first level in $F$, and it is the input of the second proof in part 5. Parts 1 to 4 are not in Lean.
 
 *Proof.* (1) By Lemma 3.57.1, part 4, $\lambda_1 = \infty$ gives $t_1 \in \bar K_0$. The closure $C$ of $K_0(t_2)$ is a subfield of $\hat F$ (Lemma 3.57.1, part 1). It contains $K_0$, so it contains $\bar K_0$ and $t_1$. It contains $t_2$. So it contains $F = K_0(t_1, t_2)$. So for each $y \in F$ and each real number $\gamma$ there is $c \in K_0(t_2)$ with $\nu(y - c) > \gamma$, and $K_0(t_2)$ is dense in $F$ (Definition 3.45.4).
 
@@ -157,7 +157,7 @@ Section 9.3 comes back to this field (Example 9.3.8). There we see that $t_2 = w
 - Proposition 9.2.1 is a result of this project with the cited input of Theorem 3.47.2. Its second proof uses Target T4, which is Theorem 3.57.5 and Corollary 3.57.6 of the chapter on the complete case over the first level.
 - Lemma 9.2.2, Proposition 9.2.3, Theorem 9.2.4 and Examples 9.2.6 and 9.2.7 are results of this project. Their proofs in this section have not had an outside reading.
 - Remark 9.2.5 has the cited input [KK09, Theorem 1.5] and Theorem 3.48.7.
-- Target T4 is the Lean proposition `Singularity.PropertyMCompleteFirstLevel`, stated without proof. No statement of this section is proved in Lean.
+- Target T4 is the Lean proposition `Singularity.PropertyMCompleteFirstLevel`. It is proved in Lean for each prime $p$, in the form with the element of the first level in $F$ (`Singularity.T4Final.propertyMCompleteFirstLevel_holds`, tamnd/singularity-lean#PRNUM, Section 8.10). No statement of this section is proved in Lean.
 - No outside expert has read this section.
 
 ### Notes and references
