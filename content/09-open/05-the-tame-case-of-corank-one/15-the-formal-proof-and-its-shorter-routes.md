@@ -8,7 +8,7 @@ reviewed_by: []
 ---
 ## The formal proof and its shorter routes
 
-This section describes the Lean proof of Theorem 5.1.1 in the project tamnd/singularity-lean (tracking issue tamnd/singularity-lean#580). The formal proof is not complete. Lean reduces Theorem 5.1.1 to the statement of Target T1 and to fourteen named statements B1 to B14. Some of them are proved in Lean, and some are still open. Remark 5.15.1 gives the map. Four of the Lean proofs take a shorter route than the handbook. Each of them avoids an input of the handbook proof, for example the Hahn field or a count of subgroups. We give these four proofs in mathematical language: (a) Lemma 5.5.2, part 3; (b) Lemma 3.55.18; (c) the dominance at a value and Case 2 off the values in Proposition 5.4.9; (d) the tame descent of Proposition 5.4.12. The last part says what this section does not prove.
+This section describes the Lean proof of Theorem 5.1.1 in the project tamnd/singularity-lean (tracking issue tamnd/singularity-lean#580). The formal proof is not complete. Lean reduces Theorem 5.1.1 to the statement of Target T1 and to fourteen named statements B1 to B14. Target T1 is now proved in Lean for $p$ prime (Section 4.8). Some of them are proved in Lean, and some are still open. Remark 5.15.1 gives the map. Four of the Lean proofs take a shorter route than the handbook. Each of them avoids an input of the handbook proof, for example the Hahn field or a count of subgroups. We give these four proofs in mathematical language: (a) Lemma 5.5.2, part 3; (b) Lemma 3.55.18; (c) the dominance at a value and Case 2 off the values in Proposition 5.4.9; (d) the tame descent of Proposition 5.4.12. The last part says what this section does not prove.
 
 ### Conventions
 
@@ -26,7 +26,7 @@ An element $w \in \Omega$ has the *support* $(a_n, c_n)_{n \ge 1}$ (`T2Assembly.
 
 | Item | Lean statement | Handbook statement | State in main | Lean proof |
 |---|---|---|---|---|
-| B0 | `LocalUniformizationDefectOneFinitelyGenerated` | Target T1 (Theorem 4.8.1) | open | reduced to `DescentHypotheses` by `T1DescentAssembly.localUniformizationDefectOneFinitelyGenerated_of_hypotheses` |
+| B0 | `LocalUniformizationDefectOneFinitelyGenerated` | Target T1 (Theorem 4.8.1) | proved for $p$ prime | `T1Proof.localUniformizationDefectOneFinitelyGenerated_holds` (#667), through `DescentHypotheses` and `T1DescentAssembly.localUniformizationDefectOneFinitelyGenerated_of_hypotheses` |
 | B1 | `PBasisExists` | Proposition 3.55.7, part 1 | proved | `T2PBasis.pBasisExists_holds` (#617) |
 | B2 | `MonomialSection` | Lemma 3.55.11 | proved | `T2MonomialSection.monomialSection_holds` (#617) |
 | B3 | `CompleteChoice` | Lemma 3.55.18, the first part of the proof of Proposition 3.55.19, Theorem 5.8.3, part 1 | proved for $p$ prime | `T2SupportChoice.completeChoice_holds` (#642), from `T2SupportChoice.supportChoice_holds` (#642) and `T2CompleteChoice.completeChoice_of_supportChoice` with `T2CompleteChoice.le_henselization_of_closure_eq_top` (#629) |
@@ -285,8 +285,8 @@ With Lemma 5.15.18 this gives B7: a coordinate $\theta$ of $M$ over $K'$ gives a
 
 ### What this section does not prove
 
-- Theorem 5.1.1 has no complete formal proof. The Lean theorems of Remark 5.15.1 are conditional: they assume the statement of Target T1 and the statements that are still open.
-- Target T1 (B0) is open in Lean. Section 4.8 reduces it to `DescentHypotheses`, and some of those are open.
+- Theorem 5.1.1 has no complete formal proof. The Lean theorems of Remark 5.15.1 are conditional: they assume the statements that are still open. They also assume the statement of Target T1, which is now proved in Lean for $p$ prime (#667).
+- Target T1 (B0) is proved in Lean for $p$ prime (#667, Section 4.8). The theorems of Remark 5.15.1 still take it as a hypothesis.
 - `CaseOneDichotomy` (Theorem 5.3.8, Case 1, off the values) is open in Lean. So B6 is not proved in Lean.
 - `ChartStep`, the step from level $n$ to level $n + 1$ in the proof of Theorem 5.13.10, is open in Lean. So B12 is not proved in Lean. Step (d) of that proof uses Lemma 5.13.7, the regularity of a monomial transform of a regular local ring, and its inputs from [Mat] are not in the project.
 - The union base is not proved defectless in Lean (Theorem 5.11.8).
@@ -297,7 +297,7 @@ With Lemma 5.15.18 this gives B7: a coordinate $\theta$ of $M$ over $K'$ gives a
 
 ### Status
 
-Remark 5.15.1 reports the state of the Lean project in main at commit 1bc3628 (release 0.4.112). The proofs of routes (a) to (d) are results of this project, with the cited inputs named in each statement. They had no check by a reader of the project who did not write them. They follow the Lean proofs, and the Lean proofs check the formal statements named in the final remark of each proof. The translation of each Lean statement into the language of this section is ours, and it had no independent check.
+Remark 5.15.1 reports the state of the Lean project in main at commit 1bc3628 (release 0.4.112), except the row B0, which reports the state after #667. The proofs of routes (a) to (d) are results of this project, with the cited inputs named in each statement. They had no check by a reader of the project who did not write them. They follow the Lean proofs, and the Lean proofs check the formal statements named in the final remark of each proof. The translation of each Lean statement into the language of this section is ours, and it had no independent check.
 
 ### Notes and references
 
