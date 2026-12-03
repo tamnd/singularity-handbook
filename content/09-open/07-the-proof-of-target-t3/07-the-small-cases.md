@@ -194,3 +194,121 @@ Now $E_1(M) = (n_1\lambda_1 + n_2\lambda_2)M = (\lambda_2\lambda_1 - \lambda_1\l
 For $p = 2$ the formulas are short: in part 1, $y = y_0 - xE'(y_0)$; in part 2, $\gamma = \kappa^{-1}$, $\lambda_1 = \lambda_2 = 1$, $P_1(Z) = Z$, $y_r = E_1(f_r)$ and $M = y_1y_2$.
 
 This theorem uses only parts 3 and 4 of Proposition 7.4.28, Lemma 6.12.6, and Lemmas 6.12.3 and 6.12.15 with what they use. None of these uses Proposition 3.50.7 or Theorem 3.47.2.
+
+### The normal form of Giraud
+
+Theorem 7.7.7 decides $c$ as soon as its generator is in case (R) or in case (N) on one ring $R_n$. Neither case need hold on $R_0$. We need an outside input that says that the cases are reached after finitely many blowups. This input is the normal form theorem of Giraud [Gir83] for a function on a regular surface. We quote it in French, and we give an English version. We use Giraud's condition $(\ast\ast)$ of [Gir83, Définition 1.2] only through the two statements below, so we do not need its definition.
+
+Giraud works with a regular scheme $X$ of characteristic $p$ such that the module $\Omega_X$ of differentials over $\mathbb{F}_p$ is locally free of finite rank. He calls a sequence $(x_1, \dots, x_r)$ of functions "différentiellement libre" if the submodule $\sum\mathcal{O}_Xdx_i$ is locally a direct factor of $\Omega_X$ [Gir83, 1.1]. In the quotations, $\xi$ is a point of $X$, as in Giraud's text.
+
+**Theorem 7.7.8 (Giraud, [Gir83, Théorème 2.4, p. 117]; Theorem 6.13.4).** "Soit $X$ un schéma régulier de caractéristique $p > 0$ et de dimension $2$ tel que $\Omega_X$ soit de rang fini et soit $f \in \mathcal{O}_X(X)$ qui n'est pas une puissance $p$-ième. Il existe un morphisme $u \colon X' \to X$, obtenu par une suite d'éclatements de points fermés, tel que $f \circ u$ satisfasse $(\ast\ast)$ en tout point de $X'$."
+
+In English: let $X$ be a regular scheme of characteristic $p > 0$ and of dimension 2 with $\Omega_X$ of finite rank, and let $f$ be a global function on $X$ that is not a $p$-th power. Then a finite sequence of blowups of closed points gives $u \colon X' \to X$ such that $f \circ u$ satisfies $(\ast\ast)$ at every point of $X'$.
+
+Status: quoted from [Gir83]. We did not check its proof. Section 3.37 states it as Theorem 3.37.14. Counterexample 3.37.17 shows that two formulas in the proof of [Gir83, Lemma 2.3] are false. Lemma 3.37.18 gives a corrected proof of that step, and Proposition 3.37.19 deduces the theorem, with the status that Section 3.37 gives.
+
+This statement is not in Lean.
+
+**Proposition 7.7.9 (Giraud, [Gir83, Proposition 1.5, p. 112]; Proposition 6.13.5).** "Soit $f \in \mathcal{O}_X(X)$ et soit $\xi \in X$. Les conditions suivantes sont équivalentes : (i) il existe un voisinage ouvert $X'$ de $\xi$ tel que la restriction de $f$ à $X'$ satisfasse $(\ast\ast)$ ; (ii) il existe un voisinage ouvert affine $X' = \operatorname{Spec}(R)$ du point $\xi$, des éléments $g, x_1, \dots, x_r, u$ de $R$ et des entiers naturels $a(1), \dots, a(r)$ tels que, dans $R$, on ait $f = g^p + x^au$ avec les conditions supplémentaires suivantes : (a) $x_1, \dots, x_r$ est une partie d'un système régulier de paramètres au point $\xi$ ; (b) $a(i) \ge 2$ pour $1 \le i \le r$ ; (c) au moins une des deux conditions suivantes est satisfaite : (c-1) $a \not\equiv 0 \bmod p$ et $u$ est une unité ; (c-2) $x_1, \dots, x_r, u$ sont différentiellement libres."
+
+In English: for a global function $f$ and a point $\xi$, these are equivalent. (i) $f$ satisfies $(\ast\ast)$ on some open neighbourhood of $\xi$. (ii) On some affine open neighbourhood $\operatorname{Spec}(R)$ of $\xi$ we can write $f = g^p + x_1^{a(1)}\cdots x_r^{a(r)}u$ with $g, x_i, u \in R$ and natural numbers $a(i)$, such that (a) the $x_i$ are part of a regular system of parameters at $\xi$, (b) each $a(i)$ is at least 2, and (c) either (c-1) $a \not\equiv 0$ modulo $p$ and $u$ is a unit, or (c-2) $x_1, \dots, x_r, u$ are differentially free.
+
+Status: quoted from [Gir83]. We did not check its proof. Section 3.37 states it as Proposition 3.37.15.
+
+This statement is not in Lean.
+
+**Remark 7.7.10 (how we read Giraud).** We use Theorem 7.7.8 and Proposition 7.7.9 with the readings (G1) to (G4) of Section 6.13. We say them again, and we explain why the last two are forced on us.
+
+- (G1) "Une suite d'éclatements de points fermés" is a chain $X_N \to \dots \to X_0 = X$ in which each map blows up a finite set of closed points with the reduced structure.
+- (G2) "Satisfasse $(\ast\ast)$ en tout point" means condition (i) of Proposition 7.7.9 at each point.
+- (G3) For $r \ge 1$, "$a \not\equiv 0 \bmod p$" means that $p$ does not divide some $a(i)$. For $r = 0$ the empty vector counts as $\equiv 0$, so (c-1) cannot hold when $r = 0$.
+- (G4) At a closed point with residue field $k$ and maximal ideal $\mathfrak{m}$, (c-2) means that the classes of $x_1, \dots, x_r$ and $u - u(0)$ in $\mathfrak{m}/\mathfrak{m}^2$ are linearly independent over $k$.
+
+The other readings of (G3) and (G4) do not give what we need. Suppose that for $r = 0$ the empty vector counted as $\not\equiv 0$. Then (ii) would hold at each point where $f$ is a unit, with $g = 0$ and $u = f$. For $p \ge 5$, the function $f = 1 + \eta^2 + \xi^3$ is a unit at the origin, and its generator $2\eta\partial_\xi - 3\xi^2\partial_\eta$ is in neither case. Suppose next that (c-2) were read as the literal sentence of [Gir83, 1.1]. For $r = 2$ the forms $dx_1, dx_2$ already generate $\Omega_X$ near $\xi$, so with $du$ added the module is all of $\Omega_X$, a direct factor, for every $u$. Then for $p \ge 5$ the function $f = \xi^p\eta^p(1 + \eta^2 + \xi^3)$ would satisfy (ii) at the origin with $a = (p, p)$. Since $\xi^p\eta^p \in \mathbb{F}^p$, its generator equals the generator of $1 + \eta^2 + \xi^3$, which is in neither case. So under either other reading Lemma 7.7.11 below is false. The word "libre" points to (G4), and Proposition 3.37.15 states (c-2) in the form (G4). We did not compare (G4) with Giraud's definition line by line, and the route to (UP$_1$) depends on it.
+
+Status: a remark. The two examples are new here. Status: a claim with a written proof, no check by a second person.
+
+This statement is not in Lean.
+
+### The cases on the blowups
+
+We now show three things. A point in Giraud's normal form is a point of case (R) or of case (N). The two cases persist under the blowup at the center of $\nu$. The rings $R_n$ occur as local rings on every chain of point blowups. Together with Giraud's theorem this gives Theorem 7.7.14.
+
+**Lemma 7.7.11 (Giraud's form gives a case; Lemma 6.13.6).** Let $c \in R_n \setminus \mathbb{F}^p$, with maximal ideal $\mathfrak{m}_n$. Assume $c = g^p + x_1^{e_1}\cdots x_r^{e_r}u$ with $g, x_i, u \in R_n$, where (a) $x_1, \dots, x_r$ is part of a regular system of parameters of $R_n$, (b) each $e_i \ge 2$, and (c) either (c-1) $p \nmid e_i$ for some $i$ and $u$ is a unit, or (c-2) the classes of $x_1, \dots, x_r, u - u(0)$ in $\mathfrak{m}_n/\mathfrak{m}_n^2$ are linearly independent. Then the generator of $c$ on $R_n$ is in case (R) or in case (N).
+
+Status: a claim with a written proof. This is Lemma 6.13.6, with the status given there. The step on regular systems for $r \le 1$ is added here (Remark 7.7.29). The proof below is written again for this section, with no check by a second person.
+
+This statement is not in Lean.
+
+The idea. A derivation kills $g^p$, so the generator of $c$ is the generator of the monomial part $t = x^eu$. For a monomial times a unit, or a monomial times a new coordinate, we can write the generator down. It has a unit coefficient, or it has the shape $\alpha x\partial_x + \beta y\partial_y$ plus higher terms with $(\alpha, \beta) \ne (0, 0)$.
+
+*Proof.* Put $t = x_1^{e_1}\cdots x_r^{e_r}u$. Each derivation of $\mathbb{F}$ kills $g^p$, so $c_x = t_x$ and $c_y = t_y$ for each regular system of parameters $(x, y)$. Hence $c$ and $t$ have the same generator. Since $\dim\mathfrak{m}_n/\mathfrak{m}_n^2 = 2$, (a) gives $r \le 2$. Put $u_0 = u(0)$. We use one fact from commutative algebra. In a regular local ring of dimension 2, two elements whose classes form a basis of $\mathfrak{m}/\mathfrak{m}^2$ generate $\mathfrak{m}$ by Nakayama's lemma, so they form a regular system of parameters. In particular an element whose class is not $0$ is part of a regular system of parameters.
+
+$r = 0$. Here $t = u$. By (G3) the condition (c-1) fails, so (c-2) holds, and the class of $y = u - u_0$ is not $0$. By the fact above there is $x$ such that $(x, y)$ is a regular system of parameters. Then $t_x = 0$ and $t_y = 1$, so $g = 1$ and $E = \partial_x$, with the unit coefficient $1$. Case (R).
+
+$r = 1$. Write $x = x_1$ and $e = e_1$.
+
+Under (c-1), $p \nmid e$ and $u$ is a unit. Complete $x$ to a regular system of parameters $(x, y)$. Then $t_x = x^{e-1}(eu + xu_x)$ and $t_y = x^eu_y$. The factor $eu + xu_x$ is a unit since $e \ne 0$ in $k$. So $x^{e-1}$ is a greatest common divisor, and $E = xu_y\partial_x - (eu + xu_x)\partial_y$. The coefficient of $\partial_y$ is a unit. Case (R).
+
+Under (c-2), the classes of $x$ and $y = u - u_0$ are a basis of $\mathfrak{m}_n/\mathfrak{m}_n^2$, so $(x, y)$ is a regular system of parameters by the fact above. Now $t = x^e(y + u_0)$, $t_x = ex^{e-1}(y + u_0)$ and $t_y = x^e$. If $p \mid e$, then $t_x = 0$, $E = \partial_x$, and we are in case (R). Let $p \nmid e$. Then $x^{e-1}$ is a greatest common divisor, since $x$ is prime and does not divide $y + u_0$, and $E = x\partial_x - e(y + u_0)\partial_y$. If $u_0 \ne 0$, the second coefficient is a unit, and we are in case (R). If $u_0 = 0$, then $E = x\partial_x - ey\partial_y$, its coefficients lie in $\mathfrak{m}_n$, and $L = \operatorname{diag}(1, -e)$ in the basis $(\bar x, \bar y)$. This is not nilpotent. Case (N).
+
+$r = 2$. Write $x = x_1$ and $y = x_2$. They form a regular system of parameters, so three independent classes cannot exist in $\mathfrak{m}_n/\mathfrak{m}_n^2$, and (c-2) fails under (G4). So (c-1) holds: $u$ is a unit, and $p$ does not divide both $e_1$ and $e_2$. Put $U_1 = e_1u + xu_x$ and $U_2 = e_2u + yu_y$. Then $t_x = x^{e_1-1}y^{e_2}U_1$ and $t_y = x^{e_1}y^{e_2-1}U_2$.
+
+If $p \nmid e_1e_2$, then $U_1, U_2$ are units, $x^{e_1-1}y^{e_2-1}$ is a greatest common divisor, and $E = xU_2\partial_x - yU_1\partial_y$. Its coefficients lie in $\mathfrak{m}_n$, and $L = u_0\operatorname{diag}(e_2, -e_1)$ with $u_0 \ne 0$. Case (N).
+
+If $p \mid e_1$, then $p \nmid e_2$, $U_1 = xu_x$, and $U_2$ is a unit. So $t_x = x^{e_1}y^{e_2}u_x$ and $t_y = x^{e_1}y^{e_2-1}U_2$. A greatest common divisor is $x^{e_1}y^{e_2-1}$, and $E = U_2\partial_x - yu_x\partial_y$. Case (R). The case $p \mid e_2$ is symmetric. $\square$
+
+**Lemma 7.7.12 (the cases persist; Lemma 6.13.7).** Let $c \in R_n \setminus \mathbb{F}^p$. If the generator of $c$ on $R_n$ is in case (R) or in case (N), then so is the generator of $c$ on $R_{n+1}$. Case (R) on $R_n$ leads to case (N) on $R_{n+1}$ only when the new point is the origin of chart 1 (defined in the proof), and then $L = \operatorname{diag}(1, -1)$.
+
+Status: a claim with a written proof. This is Lemma 6.13.7, with the status given there. The proof below is written again for this section, with no check by a second person.
+
+This statement is not in Lean.
+
+The idea. We transport a good representative of the line $\mathfrak{D}_c$ to the new chart with the chain rule, and we read off the new coefficients. Case (R) normalizes to $\partial_x$, which becomes $x\partial_x - (y_1 + \mu)\partial_{y_1}$ or $\partial_{x_1}$ up to a unit. Case (N) normalizes to a derivation with diagonal linear part. On the blowup the diagonal $(\lambda_1, \lambda_2)$ becomes triangular with the diagonal $(\lambda_1, \lambda_2 - \lambda_1)$, which is again not nilpotent.
+
+*Proof.* We have $c \in R_n \subseteq R_{n+1}$ (Lemma 7.7.5, part 2), and the line $\mathfrak{D}_c$ does not depend on the ring. So by Lemma 7.7.6, part 2, it is enough to find $D \in \mathfrak{D}_c \cap \mathcal{D}(R_{n+1})$ with coprime coefficients in some regular system of parameters of $R_{n+1}$, and to decide the case of $D$. We use that each element of a regular system of parameters of a regular local ring of dimension 2 is prime, since the quotient is a regular local ring of dimension 1, and that two elements of one system are not associates.
+
+Let $(x, y)$ be a regular system of parameters of $R_n$. If $\nu(x) \le \nu(y)$, let $\mu$ be the residue of $y/x$ and $y_1 = y/x - \mu$; by Lemma 7.7.5, part 3, $(x, y_1)$ is a regular system of parameters of $R_{n+1}$. We call this chart 1. If $\nu(y) < \nu(x)$, put $x_1 = x/y$; the residue of $x/y$ is $0$, and $(x_1, y)$ is a regular system of parameters of $R_{n+1}$. We call this chart 2. Write $\partial'_x, \partial'_{y_1}$ and $\partial''_{x_1}, \partial''_y$ for the derivations of the two $p$-bases. For a derivation $D$ with $D(x) = \alpha$ and $D(y) = \beta$ the quotient rule gives $D(y_1) = (\beta - (y_1 + \mu)\alpha)/x$ and $D(x_1) = (\alpha - x_1\beta)/y$. So
+$$D = \alpha\partial'_x + \frac{\beta - (y_1 + \mu)\alpha}{x}\partial'_{y_1} = \frac{\alpha - x_1\beta}{y}\partial''_{x_1} + \beta\partial''_y.$$
+
+Case (R). By Theorem 7.7.7, part 1, choose $(x, y)$ with $E = E(x)\partial_x$, so $\partial_x \in \mathfrak{D}_c$. In chart 1, $x\partial_x = x\partial'_x - (y_1 + \mu)\partial'_{y_1}$. If $\mu \ne 0$, the second coefficient is a unit, and the case is (R). If $\mu = 0$, the coefficients $x$ and $-y_1$ are two non-associate primes, so they are coprime; they lie in the maximal ideal, and $L = \operatorname{diag}(1, -1)$. The case is (N). In chart 2, $y\partial_x = \partial''_{x_1}$, and the case is (R).
+
+Case (N). By Lemma 7.7.6, part 7, choose $(x, y)$ whose classes are eigenvectors of $L$, with eigenvalues $\lambda_1, \lambda_2$. They are not $0$ by Theorem 7.7.7, part 3. So $E(x) = \lambda_1x + q_1$ and $E(y) = \lambda_2y + q_2$ with $q_1, q_2 \in \mathfrak{m}_n^2$. In chart 1, $\mathfrak{m}_nR_{n+1} = xR_{n+1}$, so $q_i = x^2\varphi_i$ with $\varphi_i \in R_{n+1}$. Insert $y = x(y_1 + \mu)$ in the formula:
+$$E = x(\lambda_1 + x\varphi_1)\partial'_x + h\,\partial'_{y_1}, \qquad h = (\lambda_2 - \lambda_1)(y_1 + \mu) + x\varphi', \qquad \varphi' = \varphi_2 - (y_1 + \mu)\varphi_1.$$
+Here $\lambda_1 + x\varphi_1$ is a unit.
+
+- If $\lambda_1 = \lambda_2$, then $h = x\varphi'$, and $x^{-1}E = (\lambda_1 + x\varphi_1)\partial'_x + \varphi'\partial'_{y_1}$ lies in $\mathfrak{D}_c \cap \mathcal{D}(R_{n+1})$ and has a unit coefficient. Case (R).
+- If $\lambda_1 \ne \lambda_2$ and $\mu \ne 0$, then $h(0) = (\lambda_2 - \lambda_1)\mu \ne 0$, so $h$ is a unit. Case (R).
+- If $\lambda_1 \ne \lambda_2$ and $\mu = 0$, a common prime factor of the two coefficients would divide $x$, so it would be an associate of $x$, and then $x$ would divide $h - x\varphi' = (\lambda_2 - \lambda_1)y_1$, so $x$ would divide $y_1$. This is false. So $E$ has coprime coefficients in the maximal ideal. Modulo the square of the maximal ideal, $E(x) \equiv \lambda_1x$ and $E(y_1) \equiv (\lambda_2 - \lambda_1)y_1 + \varphi'(0)x$. So $L$ is triangular with the diagonal $(\lambda_1, \lambda_2 - \lambda_1)$, and it is not nilpotent since $\lambda_1 \ne 0$. Case (N).
+
+Chart 2 is chart 1 with $x$ and $y$ exchanged, $\lambda_1$ and $\lambda_2$ exchanged, and $\mu = 0$. It gives case (R) if $\lambda_1 = \lambda_2$, and case (N) with the diagonal $(\lambda_2, \lambda_1 - \lambda_2)$ otherwise. $\square$
+
+The eigenvalues in case (N) behave like the Euclidean algorithm: one step replaces $(\lambda_1, \lambda_2)$ by $(\lambda_1, \lambda_2 - \lambda_1)$ or $(\lambda_2, \lambda_1 - \lambda_2)$, up to the order. Case (R) is reached when the two eigenvalues become equal. Over $\mathbb{F}_p$ they need not become equal: for $p = 5$ and $(1, 2)$, chart 2 gives $(2, -1) = (2, 4) = 2\cdot(1, 2)$, the same pair up to a factor (Remark 6.13.14). This is why the proof of (UP$_1$) does not try to reach case (R), and why Theorem 7.7.7 has a part for case (N).
+
+**Lemma 7.7.13 (the rings $R_n$ on the blowups; Lemma 6.13.8).** Let $(\xi, \eta)$ be a positive rational coordinate system, let $R_n$ be as in Lemma 7.7.5, and put $X_0 = \operatorname{Spec}k[\xi, \eta]$. Let $X_N \to \dots \to X_0$ be a chain as in (G1). View each $X_i$ as an integral scheme of finite type over $k$ with the function field $k(\xi, \eta)$, and its local rings as subrings of this field. Then there are $Q \in X_N$ and $n \le N$ with $\mathcal{O}_{X_N, Q} = R_n$. The point $Q$ is closed, and its residue field is $k$.
+
+Status: a claim with a written proof. This is Lemma 6.13.8, with the status given there. The last sentence is added here; Section 6.13 uses it without saying it (Remark 7.7.29). The proof below is written again for this section, with no check by a second person.
+
+This statement is not in Lean.
+
+The idea. The center of $\nu$ on $X_i$ is the point whose local ring is dominated by $\nu$. Either the blowup does not touch it, or it is blown up, and then the new center is the local ring of the blowup that $\nu$ picks, which is $R_{n+1}$ by Lemma 7.7.5, part 2.
+
+*Proof.* We find by induction points $Q_i \in X_i$ and $n_i \le i$ with $\mathcal{O}_{X_i, Q_i} = R_{n_i}$. Take for $Q_0$ the origin, with $n_0 = 0$. Let $Q = Q_{i-1}$ and $n = n_{i-1}$. If $Q$ is not in the blown up set $S_i$, the blowup is an isomorphism near $Q$, and the point above $Q$ has the same local ring.
+
+Let $Q \in S_i$. Choose an affine open $\operatorname{Spec}B \subseteq X_{i-1}$ that contains $Q$ and no other point of $S_i$; this is possible since a finite set of closed points is closed. Let $\mathfrak{n} = (f_1, \dots, f_l)$ be the maximal ideal of $B$ at $Q$, with all $f_j \ne 0$. Over $\operatorname{Spec}B$ the blowup is covered by the charts $\operatorname{Spec}B[\mathfrak{n}/f_j]$. Since $B_\mathfrak{n} = R_n$, we have $\nu \ge 0$ on $B$, $\mathfrak{n} = B \cap \mathfrak{m}_n$, and $\mathfrak{n}R_n = \mathfrak{m}_n$. Choose $j$ with $\nu(f_j)$ least among the $\nu(f_{j'})$. Each element of $\mathfrak{m}_n$ is an $R_n$-combination of the $f_{j'}$, so $\nu(f_j)$ is the least value on $\mathfrak{m}_n$. On $C = B[\mathfrak{n}/f_j]$ the values are at least $0$, so the elements of positive value form a prime $P$. Let $Q_i$ be this point of the chart. The elements of $B \setminus \mathfrak{n}$ have value $0$, so they are units in $C_P$, and $R_n \subseteq C_P$. Hence $C \subseteq R_n[\mathfrak{m}_n/f_j] \subseteq C_P$. In both rings the elements of positive value form a prime, and localizing there inverts exactly the elements of value $0$. So $C_P$ is the localization of $R_n[\mathfrak{m}_n/f_j]$ at its elements of positive value, which is $R_{n+1}$ by Lemma 7.7.5, part 2. Put $n_i = n + 1$.
+
+For the last sentence: $\mathcal{O}_{X_N, Q} = R_n$ has dimension 2, which is the dimension of the integral scheme $X_N$ of finite type over $k$. So the closure of $Q$ has dimension $0$, and $Q$ is closed. Its residue field is the residue field of $R_n$, which is $k$. $\square$
+
+**Theorem 7.7.14 (the cases are reached; Theorem 6.13.9).** Assume (G1) to (G4). Let $(\xi, \eta)$ be a positive rational coordinate system of $\mathbb{F}$, and let $c \in k[\xi, \eta] \setminus k[\xi^p, \eta^p]$. Then $c \notin \mathbb{F}^p$, and there is $n_0$ such that the generator of $c$ on $R_n$ is in case (R) or in case (N) for every $n \ge n_0$.
+
+Status: a claim with a written proof that depends on the quoted Theorem 7.7.8 and Proposition 7.7.9 and on (G1) to (G4). This is Theorem 6.13.9, with the status given there. The check of Giraud's hypothesis on $X_N$ and the remark on units are added here (Remark 7.7.29). The proof below is written again for this section, with no check by a second person.
+
+This statement is not in Lean.
+
+The idea. Apply Giraud's theorem on the plane $\operatorname{Spec}k[\xi, \eta]$. On the final surface the center of $\nu$ is some $R_{n_0}$, where Giraud's normal form holds. Lemma 7.7.11 turns the normal form into a case, and Lemma 7.7.12 keeps the case along the rest of the sequence.
+
+*Proof.* By Proposition 6.12.11, part 1, $k[\xi, \eta] \cap \mathbb{F}^p = k[\xi^p, \eta^p]$, so $c \notin \mathbb{F}^p$. Since $k$ is perfect, the $p$-th powers in $k[\xi, \eta]$ are the elements of $k[\xi^p, \eta^p]$, so $c$ is not a $p$-th power in $k[\xi, \eta]$.
+
+We check Giraud's hypothesis on every surface we use. Let $Y$ be a regular integral scheme of finite type over $k$ of dimension 2. A derivation of a $k$-algebra into a module over $\mathbb{F}_p$ kills $k = k^p$, so $\Omega_{Y/\mathbb{F}_p} = \Omega_{Y/k}$. Since $k$ is perfect, $Y$ is smooth over $k$, and $\Omega_{Y/k}$ is locally free of rank 2. This applies to $X_0 = \operatorname{Spec}k[\xi, \eta]$ and to each $X_i$ of a chain as in (G1), since the blowup of a regular surface at a closed point is regular. So we do not need the sentence of [Gir83, 1.1] on the stability of the hypothesis.
+
+Theorem 7.7.8 with (G1) and (G2) gives a chain $X_N \to \dots \to X_0$ such that condition (i) of Proposition 7.7.9 holds for $c$ at every point of $X_N$. By Lemma 7.7.13 there is a closed point $Q \in X_N$ with residue field $k$ and $\mathcal{O}_{X_N, Q} = R_{n_0}$ for some $n_0 \le N$. Proposition 7.7.9, applied on $X_N$ at $Q$, gives an affine open $\operatorname{Spec}R \ni Q$ and $g, x_i, u \in R$ with $c = g^p + x^au$ and (a), (b), (c) at $Q$. The ring $R_{n_0}$ is a localization of $R$, so these elements lie in $R_{n_0}$. If "unité" means a unit of $R$, it is a unit of $R_{n_0}$; if it means a unit at $Q$, it is a unit of $R_{n_0}$ by definition. So both readings give a unit of $R_{n_0}$. By (G3) and (G4), which apply because $Q$ is closed with residue field $k$, we get the hypotheses of Lemma 7.7.11 with $e_i = a(i)$. So the generator of $c$ on $R_{n_0}$ is in case (R) or in case (N). Lemma 7.7.12 and induction on $n$ give the same for each $n \ge n_0$. $\square$
