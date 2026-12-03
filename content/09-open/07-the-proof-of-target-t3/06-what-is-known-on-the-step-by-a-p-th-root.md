@@ -624,12 +624,118 @@ This statement is not in Lean.
 
 ### Open problems and lines of attack
 
+We rank the problems by one rule. A problem comes first if a positive answer gives (UP$_m$) for more fields with fewer further steps. Within that rule, the easier problem comes first. Problem 7.6.32 is the open core itself. Problems 7.6.33 and 7.6.34 would each settle a large part of it. Problems 7.6.35 and 7.6.36 ask whether the toric method can work at all. Problem 7.6.37 is a test case.
+
+**Problem 7.6.32 (the immediate elements).** Let $m \ge 3$, and let $\mathbb{F}$ be a rational complete field of rational rank $m$ of the analytic regime. Show that each immediate element of $\mathbb{F}$ is good.
+
+Status: open.
+
+This statement is not in Lean.
+
+By Proposition 7.6.2, part 5, this problem is equivalent to (UP$_m$) for $\mathbb{F}$, so it is Problem 6.11.13 in the words of Definition 7.6.1. By Proposition 7.4.30 and Corollary 7.4.31 it would close the case $d = m + 1$ of Target T3. By Proposition 7.6.9 the immediate elements fill all directions except $p^{s_{\mathbb{F}}} - 1$ of them. By Proposition 7.6.28, part 3, all links of the tower are immediate when $\Gamma = p\Gamma$. So no ramification argument can avoid this problem.
+
+**Problem 7.6.33 (orthogonal systems for each value group).** Let $m \ge 3$, and let $\mathbb{F}$ be as in Problem 7.6.32. Is there an orthogonal system $\zeta$ of $\mathbb{F}$ with $\delta_i = \delta_j$ whenever $\delta_i - \delta_j \in \Gamma$?
+
+Status: open.
+
+This statement is not in Lean.
+
+For $\Gamma = p\Gamma$ this is the second question of Problem 6.22.23. For $\Gamma \ne p\Gamma$ it is a precise form of Problem 6.22.25. A positive answer gives the hypothesis of Theorem 7.6.12 and Corollary 7.6.13. Then each $c$ with $\nu_c \in p\Gamma$ is good, and for the other elements Corollary 7.6.13, part 2, gives an invariant of $\mathbb{F}^p(c)$. So a positive answer would reduce Problem 7.6.32 to the elements with $\nu_c \notin p\Gamma$, and it would control them by the class of $\nu_c$ modulo $p\Gamma$. Problem 6.22.24 and Problem 6.32.26 ask for fields with $\delta_i - \delta_j \in \Gamma \setminus \{0\}$. A field of this kind shows that the hypothesis can fail for a given system. It does not show that it fails for each system.
+
+**Problem 7.6.34 (the projective families).** Let $C$, $\gamma_C$, $r_C$ and $c_{C,1}, \dots, c_{C,r_C}$ be as in Corollary 7.6.8. Let $G_C$ be the set of the $\lambda \in k^{r_C}$ such that $\lambda = 0$ or $\sum_l\lambda_lc_{C,l}$ is good. Is $G_C$ closed in the Zariski topology of $k^{r_C}$?
+
+Status: open.
+
+This statement is not in Lean.
+
+The set $G_C$ is a union of lines through $0$ (Exercise 6). By Corollary 7.6.8, (UP$_m$) holds for $\mathbb{F}$ if and only if $G_C = k^{r_C}$ for each of the finitely many cosets $C$. Corollary 7.6.23, part 2, gives the nonempty open set $\{\lambda : \sum_l\lambda_la_l \ne 0\}$ inside $G_C$ when $\mu_* \notin p\Gamma_\zeta$ and some $a_l \ne 0$. An open set that is not empty is dense in $k^{r_C}$. So a positive answer would give $G_C = k^{r_C}$ in this case. We have no heuristic for either answer. Goodness is a property of the completion, and it is not clear that it varies in an algebraic way with $\lambda$.
+
+**Problem 7.6.35 (the conjecture R$_m$ in low rank).** Prove R$_2$ (Conjecture 7.6.25 for $m = 2$) without Theorem 3.48.7. Then prove or disprove R$_3$.
+
+Status: open.
+
+This statement is not in Lean.
+
+R$_2$ is not a consequence of (UP$_2$) in any way that we know. A proof of R$_2$ by moves would give a second proof of (UP$_2$) through Proposition 7.6.26, and this proof would not use [CP19] or [CJS20]. It would test whether the moves E1, E2 and E3 together with Theorem 7.6.20 can replace resolution in dimension three. R$_3$ gives (UP$_3$) by Proposition 7.6.26. The case $m = 1$ should follow from Section 6.13, as the status of Conjecture 7.6.25 says. A written proof for $m = 1$ is the first step.
+
+**Problem 7.6.36 (an invariant for Algorithm N).** Find an invariant of the pairs $(\zeta, s)$ with values in a well ordered set that decreases strictly at each pass through step 4 of Remark 7.6.27, after a suitable choice of the charts of Lemma 7.6.19. Or find a field of Theorem 6.20.15 or Theorem 6.31.10, a system $\zeta$ and an element $s$ for which Algorithm N does not stop for any choice of the charts.
+
+Status: open.
+
+This statement is not in Lean.
+
+Remark 7.6.27 shows that the value $\mu$ alone is not such an invariant, because the groups $\Gamma_{\zeta_n}$ grow. An invariant would prove R$_m$, and with it (UP$_m$). A field on which Algorithm N does not stop would not disprove (UP$_m$). It would show that the moves of R$_m$ must include steps of another kind. The fields of Theorems 6.20.15 and 6.31.10 are explicit, and one can compute their values. So a computer search is possible.
+
+**Problem 7.6.37 (one coordinate over an Abhyankar base).** Let $m \ge 3$, let $s_{\mathbb{F}} < m$, and let $\operatorname{er}(\mathbb{F}) = m$. Let $\zeta$ be a system, and let $1 \le l \le m$. Is each element of $K_l[\zeta_l] \setminus \mathbb{F}^p$ good?
+
+Status: open.
+
+This statement is not in Lean.
+
+By Remark 7.6.31, point 4, the base $K_l$ is an Abhyankar valued field of rational rank $m$. So Lemma 7.6.10, case (ii), applies to each slot $l \ge 1$, and it decides the elements $a\zeta_l + b$ with $a, b \in K_l$, $a \ne 0$ and $a\zeta_l + b \notin \mathbb{F}^p$. The problem asks for the elements of higher degree in $\zeta_l$. It contains Problem 6.12.17 for these fields, since $k[\zeta] \subseteq K_l[\zeta_l]$. Problem 6.26.31 asks whether such a field exists for $m = 3$. If no such field exists, the problem is empty for $m = 3$, and this answer is also of interest.
+
+The three lines of attack below match the three groups of new results. We do not claim that any of them leads to a proof.
+
+1. Orthogonal systems for $\Gamma \ne p\Gamma$. Start from Section 6.22 and look for a system with the property of Problem 7.6.33. The tools are the slot lemma and the Hensel move (Lemmas 7.6.10 and 7.6.11). Each of them changes one coordinate and keeps a system, and the new coordinate is good. Proposition 7.6.9 handles the directions of the attained elements, so only the classes in $p\Gamma$ need new work. One would try to separate two distances $\delta_i \ne \delta_j$ with $\delta_i - \delta_j \in \Gamma$ by a Hensel move in the slot $i$ or $j$. The fields of Section 6.32 are the natural test cases, because their distances are known.
+2. R$_m$ and Algorithm N. Run Algorithm N by computer on the fields of Sections 6.20 and 6.31, and record the groups $\Gamma_{\zeta_n}$ and the values $\mu$. If the runs stop, look in them for an invariant for Problem 7.6.36. The invariants of Cossart and Piltant for the characteristic polyhedron in dimension three [CP19] are one possible model. We do not claim that they adapt to dimension four.
+3. A relative method over an Abhyankar base. When $\operatorname{er}(\mathbb{F}) = m$, the base $K_l$ has local uniformization by [KK05], and it has the full rational rank. One would monomialize the base first, and then treat $s$ as a polynomial in the one variable $\zeta_l$ by the key polynomials of Section 3.46. This is heuristic. The extension $K_l(\zeta_l) | K_l$ adds no rational rank and no residue transcendence, since $\Gamma_{K_l(\zeta_l)} \otimes \mathbb{Q} = \Gamma_{K_l} \otimes \mathbb{Q}$ and both residue fields are $k$. This is the case in which key polynomials can have limits. The first test is Problem 7.6.37.
+
 ### Gaps found and repaired
+
+**Remark 7.6.38 (gaps in the research notes, and the results that we dropped).** We checked each result of research-A, research-B and research-C that this section uses. Items 1 and 2 are gaps: a step of a proof was missing, or a dependence was not stated. Items 3 to 10 are changes of form or of scope, or additions.
+
+1. Research-A, Theorem C, deduced $\zeta^eg \notin \mathbb{F}^p$ from $\operatorname{dist}(g) < \infty$ and from the fact that $\zeta^e$ does not involve the slots of $I$. This does not exclude that the product is a $p$-th power. The proof of Theorem 7.6.12 uses $D_i(\zeta^eg) = \zeta^e\lambda_i \ne 0$ for $i \in I$ instead.
+2. Research-A, Proposition A', is part 3 of Proposition 7.6.2. It depends on Proposition 7.4.28, part 5, and so on Section 3.50. The note did not say so. The status lines of Propositions 7.6.2 and 7.6.9 and of Corollary 7.6.13 now say so.
+3. Research-B, Proposition 3, took the splitting $A_p = D \oplus R$ from the structure theorem for artinian abelian groups. The proof of Proposition 7.6.28 proves the splitting directly, by the descending chain condition and the fact that a divisible subgroup is a direct summand. It also writes out why the index of each link is $1$ or $p$: the index is at most $p$ by (F4), and $\Gamma_{E_{j-1}}/\Gamma_{E_j}$ is killed by $p$.
+4. Research-B proved that the distance of an immediate step is not attained. Proposition 7.6.2, part 2, adds the converse. Its proof of the step from (c) to (b), by a valuation basis, is new in this text. The note itself observes that an immediate element can be good, and Example 7.6.3 shows this for $T$. So immediate never means not good in this section.
+5. Research-C, Theorem 3, case (c), assumes $L_1 \cap \mathbb{Q}\kappa = 0$. We state this as $\kappa \notin L_1 \otimes \mathbb{Q}$, which is the same condition. The proof of Theorem 7.6.20 treats the case $L_1 = 0$ apart, because there the lattice lemma has no content.
+6. The proof of Theorem 7.6.20 uses Proposition 6.12.7 for exponents with negative entries. Remark 6.14.7, part 2, allows this, and we checked it.
+7. Research-C, Proposition 4, also gives a criterion for freeness and a remark on the theorem of Hilbert and Burch. Proposition 7.6.24 keeps only the case in which $\mathcal{D}_s$ is not free, which is all that we use.
+8. Research-B cited [KR23] by an equation number and by Proposition 3.9 for the definition of a dependent defect. We cite only Proposition 1.14, part 2, Theorem 1.10, and the definition in the introduction before Remark 1.9. We checked these three places in the text of [KR23].
+9. Section 6.31 says twice that it does not decide $t + Y$. Example 7.6.16, from research-A, Remark D, decides it, and also $t + \lambda Y$.
+10. In the example of three squares we replaced the argument of the note by the sum of the coordinates, which is shorter. The note left the sub-case $\theta^2 = -1$ open, and so do we. Exercise 1 moves it one step.
+
+We dropped four items of research-B. Its Proposition 4 is on HR systems and says nothing about goodness. Its Proposition 7 rests on two theorems of a preprint on elimination of ramification that we could not check. Its Observation 8 restates Problem 7.6.32. Its Theorem 1 is Proposition 7.4.30, and its Corollary 5 is Corollary 6.15.5 with Proposition 7.4.30, part 1. So these two items are not new, and we cite the older statements.
+
+Status: a list of editorial findings, new in this text. No check by a second person.
+
+This statement is not in Lean.
 
 ### Exercises
 
+1. In Example 7.6.22, let $\tau_0 = w_i < w_j$, and let the residue $\theta$ of $T/X_i$ satisfy $\theta^2 = -1$. Put $T'' = T - \theta X_i$ and $\zeta'' = (T'', X_1, X_2)$. Show that $\zeta''$ is a positive system with $\tau''_0 > w_i$, and that $s = T''^2 + 2\theta T''X_i + X_j^2$. Show that $s$ is good unless $\tau''_0 = 2w_j - w_i$ and the residue of $T''X_i/X_j^2$ is $-1/(2\theta)$. Hint: the exponents are $2e_0$, $e_0 + e_i$ and $2e_j$, and the sum of the coordinates of each of them is $2$. If $2e_0 = pa + j\kappa''$ or a similar relation holds with $\kappa''$ in the plane $H$, the coordinate sums give $2 \equiv 0$ modulo $p$. The tie $\tau''_0 = w_j$ is harmless, since then $\tau''_0 + w_i < 2w_j$. In the remaining tie $\kappa'' = e_0 + e_i - 2e_j$, $\gamma_0 = 2e_j$ and $P(z) = 1 + 2\theta z$.
+2. Prove Corollary 7.6.21 for $s = X_1 + T^2$ and $p$ odd straight from Theorem 7.6.20. Hint: $L_1 = \mathbb{Z}(2e_0 - e_1)$. If $w_1 \ne 2\tau_0$, then $\kappa \notin L_1 \otimes \mathbb{Q}$, and case (c) applies. If $w_1 = 2\tau_0$, then $\kappa = 2e_0 - e_1$, and case (b) applies. For $p = 2$, $s_1 = X_1$.
+3. Let $m = 1$, let $\zeta = (T, X)$ with $\tau_0 = \frac{3}{2}w_1$, and let $f_0 = (1, -1)$ and $f_1 = (-1, 2)$. Show with Lemma 7.6.18 that $\zeta' = (T/X, T^{-1}X^2)$ is a positive system. Write $s = T^2 + X^3$ in $\zeta'$, and show that case (b) of Theorem 7.6.20 applies in both systems. Hint: $T = \zeta_0'^2\zeta_1'$, $X = \zeta_0'\zeta_1'$, and $\kappa = 2e_0 - 3e_1 = f_0 - f_1$.
+4. In Proposition 7.6.28, compute $A_p$, $D$, $R$ and $c$ for $m = 2$, $\Gamma_x = \mathbb{Z} \oplus \mathbb{Z}w$ with $w \notin \mathbb{Q}$, and for each of the groups $\Gamma_F = \mathbb{Z}[1/p] \oplus \mathbb{Z}w$ and $\Gamma_F = p^{-2}\mathbb{Z} \oplus \mathbb{Z}w$. Hint: the first quotient is the divisible group $\mathbb{Z}[1/p]/\mathbb{Z}$, so $c = 0$. The second quotient is cyclic of order $p^2$, so $c = 2$, and at most two links are ramified.
+5. State and prove Proposition 7.6.24, part 1, for $m = 1$. Then show that $\mathcal{D}_s$ is free of rank one. Hint: $A = k[[T, X]]$ is a unique factorization domain, and $\omega_0$, $\omega_1$ have no common factor. If $a\omega_0 + b\omega_1 = 0$, then $\omega_1$ divides $a$.
+6. Show that the set $G_C$ of Problem 7.6.34 is stable under the multiplication by $k^\times$. Conclude that $G_C \in \{\{0\}, k\}$ when $r_C = 1$. Hint: $k$ is perfect, so $\lambda = a^p$ with $a \in k$, and $\mathbb{F}((\lambda c)^{1/p}) = \mathbb{F}(c^{1/p})$.
+7. Let $m = 2$, and assume $\Gamma = \mathbb{Z}w_1 \oplus \mathbb{Z}w_2$. Show that the attained elements form exactly $p^2 - 1$ directions, and that the monomials $X_1^aX_2^b$ with $0 \le a, b < p$ and $(a, b) \ne (0, 0)$ lie in pairwise different ones. Hint: Proposition 7.6.9, part 3, with $s_{\mathbb{F}} = 2$. The values $aw_1 + bw_2$ meet each coset of $p\Gamma$ other than $p\Gamma$ once.
+
 ### What this section does not prove
+
+- It does not prove (UP$_m$) for any field of rational rank $m \ge 3$ in the open class. It does not prove Target T3 in the case $d = m + 1$ for $m \ge 3$.
+- It does not prove R$_m$ for any $m$, and it does not prove that Algorithm N stops.
+- It does not decide the sub-case $\theta^2 = -1$ of Example 7.6.22. Exercise 1 moves it one step and leaves one tie.
+- It does not prove that an orthogonal system with the property of Theorem 7.6.12 exists for any field outside Section 6.22.
+- It does not give a new proof of (UP$_2$). Part 3 of Proposition 7.6.30 uses Theorem 3.48.7, as Remark 6.11.14 does.
+- It does not check the quoted results of [KR23], [KK05], [Tem13], [CP19], [CJS20] and [Eis95] line by line.
 
 ### Status
 
+- Definition 7.6.1 is a definition. Conjecture 7.6.25 and Problems 7.6.32 to 7.6.37 are open. Remarks 7.6.27 and 7.6.31 are heuristic, except for the fact in Remark 7.6.31, point 4.
+- The restated results from Chapter 6 and Section 7.4 keep the status of their sources. This text proves some of them again, with no check by a second person.
+- The new results from research-A, research-B and research-C are claims with a written proof, with no check by a second person. Each of them was checked again for this section, and Remark 7.6.38 lists the repairs.
+- Propositions 7.6.2, part 3, and 7.6.9, and Corollary 7.6.13, part 2, depend on Section 3.50 through Proposition 7.4.28, part 5.
+- No outside expert has read this section. No statement of this section is in Lean.
+
 ### Notes and references
+
+The open core in the form of Proposition 7.6.2 comes from research-A. The toric criterion and the conjecture R$_m$ come from research-C. The ramification budget and the link to the defect come from research-B. The distances and the directions are those of Sections 6.19 and 6.22. The lattice lemma is Lemma 2.1.4. The defect of a purely inseparable immediate extension is the standard one; see [Kuh-book].
+
+- [KR23] F.-V. Kuhlmann and A. Rzepka, The valuation theory of deeply ramified fields and its connection with defect extensions, Trans. Amer. Math. Soc. 376 (2023), arXiv 1811.04396. Used: Proposition 1.14, part 2, Theorem 1.10, and the definition of an independent defect field in the introduction before Remark 1.9, in Proposition 7.6.29.
+- [CP19] V. Cossart and O. Piltant, Resolution of singularities of arithmetical threefolds, J. Algebra 529 (2019), 268-535, arXiv 1412.0868. Used: Theorem 1.1, through Theorem 3.48.7, in Proposition 7.6.30, part 3. Named as a model in the second line of attack.
+- [CJS20] V. Cossart, U. Jannsen and S. Saito, Desingularization: invariants and strategy, Lecture Notes in Math. 2270, Springer, 2020. Used: Corollary 0.4, through Theorem 3.48.7, in Proposition 7.6.30, part 3.
+- [KK05] H. Knaf and F.-V. Kuhlmann, Abhyankar places admit local uniformization in any characteristic, Ann. Sci. École Norm. Sup. (4) 38 (2005), 833-846, arXiv math/0304159. Used: Theorem 1.1, for the comparison in Remark 7.6.31 and the third line of attack. No proof here depends on it.
+- [Tem13] M. Temkin, Inseparable local uniformization, J. Algebra 373 (2013), 65-119, arXiv 0804.1554. Used: Theorem 1.3.2, through Theorem 7.4.19, for the comparison in Remark 7.6.31. No proof here depends on it.
+- [Kuh-book] F.-V. Kuhlmann, Valuation Theory, book in preparation. Used: completions, the fundamental equality and the defect, through (F4), in Propositions 7.6.28 and 7.6.29.
+- [Eis95] D. Eisenbud, Commutative Algebra with a View Toward Algebraic Geometry, Springer, 1995. Used: Theorem 19.9, the formula of Auslander and Buchsbaum, in Proposition 7.6.24.
