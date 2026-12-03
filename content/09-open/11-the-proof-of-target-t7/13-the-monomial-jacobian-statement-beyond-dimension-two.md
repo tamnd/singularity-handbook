@@ -198,7 +198,7 @@ The cell 3, where $s = 1$ and the value group is finitely generated, is a part o
 
 **Problem 11.13.13 (the rest of $\mathrm{MJ}(3, k)$).** Prove $\mathrm{MJ}(F, \nu)$ for each pair $(F, \nu) \in \mathcal{C}(3, k)$ with $s \in \{1, 2\}$.
 
-Status: open in this handbook. We do not know a proof. Corollary 11.14.13 proves the case $s = 2$ with $\Gamma_F \cong \mathbb{Z}$. The case $s = 1$, and the case $s = 2$ with a value group that is not finitely generated, stay open. This statement is not in Lean.
+Status: open in this handbook. We do not know a proof. Corollary 11.14.13 proves the case $s = 2$ with $\Gamma_F \cong \mathbb{Z}$. The case $s = 1$, and the case $s = 2$ with a value group that is not finitely generated, stay open. Section 11.17 treats the second case: Theorem 11.17.5 gives the data of $\mathrm{MJ}$ along a curve of high contact, and Problem 11.17.8 states what stays open. This statement is not in Lean.
 
 A pair of $\mathcal{C}(3, k)$ has $\operatorname{rr}\Gamma \ge 1$, so $s \le 2$. By Theorem 11.13.8, a solution of Problem 11.13.13 gives $\mathrm{MJ}(3, k)$, the case $n = 3$ of Problem 11.6.5. A solution of Problem 11.11.14 gives $\mathrm{MJ}(3, k)$ too, and so it solves Problem 11.13.13. We do not know whether the monomial charts of this section arise by the permitted blow-ups of Proposition 11.11.12, so we do not claim that Theorem 11.13.8 gives parts 1 and 2 of that proposition for $s = 0$.
 
