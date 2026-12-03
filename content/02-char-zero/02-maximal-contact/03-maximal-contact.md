@@ -89,6 +89,26 @@ Blow up the origin again. In the chart $y_1 = x y_2$ the pullback is $x^2 \big( 
 
 The example refines Example 2.3.5. There the line $(y = x)$ was transversal to the curve of maximal contact, and it lost the point after one blowup. Here $H$ has contact of order 2 with $H'$, and it loses the point after two blowups. In general a smooth curve with contact of order $e$ with $H'$ at the origin follows the points of order 2 for $e$ blowups and then loses them, as long as the points of order 2 last that long. The maximal contact ideal is the algebraic form of the condition that a hypersurface has enough contact for all the blowups at once.
 
+### The cusp
+
+**Example 2.3.7 (maximal contact for the cusp).** Let $f = y^2 - x^3$ on $\mathbb{A}^2$ and $I = (f)$. The partial derivatives are $\partial_x f = -3x^2$ and $\partial_y f = 2y$, and $f = \tfrac12 y \cdot 2y + \tfrac13 x \cdot (-3x^2)$. So
+$$MC(I) = D(I) = (y, \; x^2), \qquad D^2(I) = \mathcal{O},$$
+the maximal order is $m = 2$, and $\operatorname{cosupp}(I, 2)$ is the origin. The line $H = (y = 0)$ is a curve of maximal contact.
+
+*All curves of maximal contact.* Let $H'$ be a curve of maximal contact near the origin, with local equation $h$. Then $h \in (y, x^2)$ and $h \notin \mathfrak{m}^2$, so $h = a y + b x^2$ with $a$ a unit at the origin. In $k[[x, y]]$ the equation $y + (b/a) x^2 = 0$ has a unique solution $y = \psi(x)$ by the implicit function theorem for power series, and $\psi$ has order at least 2. Conversely, $y - \psi(x) \in (y, x^2)$ for each $\psi$ of order at least 2. So, formally, the curves of maximal contact are the curves $y = \psi(x)$ with $\operatorname{ord} \psi \ge 2$, that is, the smooth curves through the origin that are tangent to $H$. Compare this with the curve $y^2 = x^5$ of Example 2.3.5, where they are the curves $y = \psi(x)$ with $\operatorname{ord} \psi \ge 4$, and with the example after Remark 2.3.6, where tangency is not enough.
+
+*The coefficient ideal.* For $m = 2$, the coefficient ideal of Section 3.2 is $C_H(I) = (I + D(I)^2)|_H$, with the mark $2! = 2$, as in Example 2.3.4. We use $x$ as the coordinate on $H$. Then
+$$I|_H = (x^3), \qquad D(I)|_H = (x^2), \qquad C_H(I) = (x^3) + (x^4) = (x^3).$$
+So the coefficient ideal has order 3 and mark 2. Its order divided by its mark is $3/2$. This is the number $\lambda$ of the remark after Example 3.2.7: here $f = z^2 + a_2$ with $z = y$ and $a_2 = -x^3$, so $\lambda = \operatorname{ord} a_2 / 2 = 3/2$. The number does not depend on the choice of the curve: on $H' = (y = \psi(x))$ with the coordinate $x$ we get $I|_{H'} = (\psi^2 - x^3) = (x^3)$, since $\psi^2$ has order at least 4, and $D(I)|_{H'} = (\psi, x^2) = (x^2)$, so again $C_{H'}(I) = (x^3)$.
+
+Now blow up the origin. By Example 2.2.5 the transform of $(I, 2)$ is $(y_1^2 - x)$, of order 1, so one blowup is an order reduction for $(I, 2)$. On the curve $H$ the blowup of a point is the identity, and the transform of $(C_H(I), 2)$ is $x^{-2} (x^3) = (x)$, of order $1 < 2$. Its cosupport is empty, as Corollary 3.2.5 says. On a curve, the blowup of a point lowers the order of a marked ideal by its mark, so the ratio of the order to the mark went from $3/2$ to $1/2$.
+
+### Exercises
+
+1. (Curves of maximal contact for $y^2 = x^5$.) Show that, formally, the curves of maximal contact of $y^2 - x^5$ at the origin are the curves $y = \psi(x)$ with $\operatorname{ord} \psi \ge 4$, and compute the coefficient ideal on each of them. Hint: $MC = (y, x^4)$ by Example 2.1.8. The coefficient ideal is $(x^5)$ with the mark 2 on each of them.
+2. (Maximal contact for $x^2 + y^3 + z^5$.) Let $I = (x^2 + y^3 + z^5)$ as in Example 2.1.9. Show that $H = (x = 0)$ is a hypersurface of maximal contact. In the notation of Example 2.2.10, show that the transform of $H$ is $H_1 = (x_2 = 0)$ in the last chart, that it contains $\operatorname{cosupp}(I_1, 2)$, and that $\mathcal{O}(-H_1) \subseteq J^{(1)}_1 \subseteq MC(I_1)$, as Theorem 2.3.3 (1) says. Hint: $MC(I) = D(I) = (x, y^2, z^4)$. In the chart $x = x_2 z$ we have $\pi^* x = z x_2$, and $J^{(1)}_1 = (x_2, y_2^2 z, z^3)$.
+3. (Order 3.) Let $f = z^3 + x^4 + y^5$ on $\mathbb{A}^3$. Compute $MC(f)$, show that $(z = 0)$ is a hypersurface of maximal contact, and show that $(z = x)$ is not one. Hint: $D(f) = (z^2, x^3, y^4)$ and $D^2(f) = (z, x^2, y^3)$. If $z - x$ lay in $(z, x^2, y^3)$, then $x$ would lie in it too.
+
 ### Notes and references
 
-Maximal contact goes back to Hironaka [Hir64], and Kollár attributes the theory of maximal contact to Hironaka and Giraud [Kol07, Chapter 3]. Giraud studies what remains of it in positive characteristic in [Gir75]. Theorem 2.3.3 is in [Kol07, Chapter 3], Section "Maximal contact and going down"; see also [EH02] and [Hau03] for the same theorem in the language of their invariants.
+Maximal contact goes back to Hironaka [Hir64], and Kollár attributes the theory of maximal contact to Hironaka and Giraud [Kol07, Chapter 3]. Giraud studies what remains of it in positive characteristic in [Gir75]. Theorem 2.3.3 is in [Kol07, Chapter 3], Section "Maximal contact and going down"; see also [EH02] and [Hau03] for the same theorem in the language of their invariants. In the preprint arXiv:math/0508332, the hypersurface of maximal contact is Definition 78, the ideal $MC(I) = D^{m-1}(I)$ is Definition 79, Theorem 2.3.3 is Theorem 80, and Example 2.3.4 is Example 82; the same ideal appears in the introductory Example 52.2.

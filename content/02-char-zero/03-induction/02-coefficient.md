@@ -10,6 +10,8 @@ reviewed_by: []
 
 Theorem 3.1.3 describes the points of order at least $m$ on $S_i$ by $m$ marked ideals with different marks. We now pack them into one marked ideal on $S$. Then we prove the going-down and going-up theorem, and we discuss the dependence on the choice of the hypersurface. In the blowup sequences of this section we take $E = \emptyset$, as in Section 3.1. Section 3.3 checks the conditions on $E$ separately.
 
+Why do we need one ideal? The induction of Section 3.3 assumes order reduction for marked ideals in dimension $n - 1$, the statement (M$_{n-1}$). It applies to one marked ideal $(B, c)$ on $S$, and it gives blowups that make $\operatorname{cosupp}(B_r, c)$ empty. Theorem 3.1.3 gives $m$ marked ideals with the marks $m, m - 1, \dots, 1$, and we need blowups that are of order at least $m - j$ for the $j$th of them at the same time. Lemma 3.2.2 shows that a sum of suitable powers does this: the powers bring all the marks to the common mark $m!$, and the cosupport of the sum is the intersection of the cosupports. So (M$_{n-1}$) for the one ideal $C_S(I)$ does the work for all $m$ ideals.
+
 ### Definition and first properties
 
 **Definition 3.2.1 (coefficient ideal).** Let $(I, m)$ be a marked ideal with $m \ge 1$. The *coefficient ideal* of $(I, m)$ is the marked ideal $(C(I), m!)$ with
@@ -169,6 +171,29 @@ The zero ideal has every point in its cosupport for every mark, so the problem o
 
 *Remark (positive characteristic).* Definition 3.2.1 makes sense in every characteristic. Theorem 3.2.4 uses Theorem 3.1.3, which divides by $k!$, and Corollary 3.2.5 uses hypersurfaces of maximal contact. These are the steps that fail in characteristic $p$. The coefficient ideal itself survives in several approaches to positive characteristic, for example in the work of Villamayor and his coauthors [Vil07], [Vil08], [BV10], and in the work of Hauser [Hau08], [Hau10], [Hau14].
 
+### The induction on one example
+
+**Example 3.2.13 (the coefficient ideal of $x^2 + y^3 + z^5$).** Let $I = (f)$ with $f = x^2 + y^3 + z^5$ on $X = \mathbb{A}^3$, with $m = \operatorname{max\text{-}ord} I = 2$, and let $H = (x = 0)$, with the coordinates $y, z$. By Example 2.1.9, $D(I) = (x, y^2, z^4)$, so $H$ is a hypersurface of maximal contact. Here $m! = 2$, and the exponents of Definition 3.2.1 are $2/2 = 1$ and $2/1 = 2$. So $C(I) = I + D(I)^2$, and
+$$C_H(I) = (y^3 + z^5) + (y^2, z^4)^2 = (y^3 + z^5, \; y^4, \; y^2 z^4, \; z^8),$$
+with the mark 2. The generators have the orders 3, 4, 6 and 8 at the origin, so $\operatorname{ord}_0 C_H(I) = 3$. This agrees with the remark after Example 3.2.7: $f$ has the form of that example with $x$ in the role of $z$ and $a_2 = y^3 + z^5$, so $\lambda(0) = 3/2$ and $2! \cdot \lambda(0) = 3$. Away from the origin the curve $y^3 + z^5 = 0$ is smooth, so $\operatorname{cosupp}(C_H(I), 2) = \{0\} = \operatorname{cosupp}(I, 2)$, as Corollary 3.2.5 says.
+
+This is the place where the induction on the dimension starts. By Corollary 3.2.5, an order reduction for $(I, 2)$ on the threefold $X$ is the same as a blowup sequence on the surface $H$ that makes the cosupport of the transform of $(C_H(I), 2)$ empty. That is a problem of the form (M$_2$). Its first center is the cosupport, the origin. We blow up the origin of $H$, and the origin of $X$ with it, as in Example 2.2.10. By Lemma 3.2.2 (2) the transform of $(C_H(I), 2)$ is the sum of the transform of $(y^3 + z^5, 2)$ and the square of the transform of $((y^2, z^4), 1)$. These were computed in Example 3.1.6.
+
+- In the chart $z = z_1 y$ of $H_1$ the transform contains $y^{-2}(y^3 + y^5 z_1^5) = y (1 + y^2 z_1^5)$, which has order at most 1. So this chart has no point of the new cosupport.
+- In the chart $y = y_2 z$ of $H_1$ the transform is
+$$C_{H, 1} = \big( z (y_2^3 + z^2) \big) + (y_2^2 z, \; z^3)^2 = \big( z (y_2^3 + z^2), \; y_2^4 z^2, \; y_2^2 z^4, \; z^6 \big).$$
+The generators have the orders 3, 6, 6 and 6 at the origin $p_1$, so $\operatorname{ord}_{p_1} C_{H, 1} = 3$. At a point $(b, 0)$ with $b \ne 0$ the first generator has order 1. Off the curve $z = 0$ the first generator is a unit times the equation of a curve that is smooth there. So $\operatorname{cosupp}(C_{H, 1}, 2) = \{p_1\}$, which is $\operatorname{cosupp}(I_1, 2)$ by Example 2.2.10.
+
+So after one blowup the problem on $H$ has not become simpler in its order: the order is 3 and the mark is 2, as before. But the ideal has changed its form. Each generator of $C_{H, 1}$ is divisible by $z$, the equation of the exceptional curve $F \cap H_1$, and
+$$C_{H, 1} = (z) \cdot \big( y_2^3 + z^2, \; y_2^4 z, \; y_2^2 z^3, \; z^5 \big).$$
+In the notation of Lemma 3.3.7, with the divisor $F \cap H_1$, the monomial part is $(z)$ and the nonmonomial part has order 2 at $p_1$, from the term $z^2$. The induction in dimension 2 continues with these two parts, by Theorem 3.3.10 and Theorem 3.3.8. This is the reason why the induction must treat marked ideals with a monomial part and not only ideals: the transforms of a coefficient ideal acquire factors along the exceptional divisors.
+
+### Exercises
+
+1. (A coefficient ideal with $\lambda = 1$.) Let $f = z^3 + x^2 z + y^4$ on $\mathbb{A}^3$ and $H = (z = 0)$. Compute $C_H(I)$ from Definition 3.2.1 and show that its order at the origin is 6, equal to its mark. Compare with the remark after Example 3.2.7. Hint: $I|_H = (y^4)$, $D(I)|_H = (x^2, y^3)$ and $D^2(I)|_H = (x, y^2)$, so $C_H(I) = (y^8) + (x^2, y^3)^3 + (x, y^2)^6$. Here $\lambda = \min(2/2, 4/3) = 1$.
+2. (The coefficient ideal of the transform.) In Example 3.2.13, compute the coefficient ideal $C_{H_1}(I_1)$ of the transform $I_1 = (g)$, with $g = x_2^2 + z y_2^3 + z^3$ and $H_1 = (x_2 = 0)$. Show that it is not equal to $C_{H, 1}$, but that it has the same order 3 at $p_1$ and the same cosupport with the mark 2. Hint: by Example 2.2.10, $C_{H_1}(I_1) = (z y_2^3 + z^3) + (z y_2^2, \; y_2^3 + 3z^2)^2$. It contains $(y_2^3 + 3z^2)^2$, which is not divisible by $z$. Use Corollary 3.2.5 for $I_1$ and $H_1$.
+3. (A hypersurface that is not of maximal contact.) In Example 3.2.13, replace $H$ by $S = (y = 0)$, with the coordinates $x, z$. Compute $C_S(I)$ and its order at the origin, and compare with $C_H(I)$. Hint: $C_S(I) = (x^2 + z^5) + (x, z^4)^2 = (x^2, \; x z^4, \; z^5)$, of order 2. The ratio of the order to the mark is 1, not $3/2$. So the order of the coefficient ideal depends on the hypersurface, and only a hypersurface of maximal contact gives the invariant of the remark after Example 3.2.7.
+
 ### Notes and references
 
-The coefficient ideal $C(I)$ is the one of Villamayor [Vil89] and Encinas-Hauser [EH02]. Kollár discusses it in [Kol07, Chapter 3] and prefers the ideals $W_s(I)$, which are both D-balanced and MC-invariant. Theorem 3.2.4 replaces his going-up theorem for D-balanced ideals. Proposition 3.2.10 and Corollary 3.2.11 are the formal part of his uniqueness theorem, whose idea he attributes to Włodarczyk [Wlo05].
+The coefficient ideal $C(I)$ is the one of Villamayor [Vil89] and Encinas-Hauser [EH02]. Kollár discusses it in [Kol07, Chapter 3] and prefers the ideals $W_s(I)$, which are both D-balanced and MC-invariant. Theorem 3.2.4 replaces his going-up theorem for D-balanced ideals. Proposition 3.2.10 and Corollary 3.2.11 are the formal part of his uniqueness theorem, whose idea he attributes to Włodarczyk [Wlo05]. In the preprint arXiv:math/0508332, the ideals $W_s(I)$ are Definition 98 and their properties are Proposition 99, the two tuning results are Theorem 100 and Corollary 101, formal equivalence of hypersurfaces of maximal contact is Definition 91, the uniqueness of maximal contact is Theorem 92, the relation between automorphisms and derivations behind Proposition 3.2.10 is Proposition 94, and the equality of étale equivalent blowup sequences is Theorem 97.

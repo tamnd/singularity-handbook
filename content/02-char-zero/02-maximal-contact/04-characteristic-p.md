@@ -8,6 +8,8 @@ reviewed_by: []
 ---
 ## Where characteristic zero is used
 
+The project of this handbook is about characteristic $p$, and the proof of this volume is the model that each method in characteristic $p$ is compared with. So we must know exactly which steps of Chapter 2 need characteristic 0. Kollár marks the key step: part 3 of his Lemma 74, $\operatorname{cosupp}(I, m) = \operatorname{cosupp}(D^r(I), m - r)$, holds in characteristic 0 only, and in the aside 74.6 he names the lack of a good replacement for higher derivatives as one of the main difficulties in positive characteristic [Kol07, Chapter 3; arXiv 74]. This section finds the places where the proofs use the characteristic, shows that the method survives at points of order less than $p$, and gives examples where it fails.
+
 The proofs of Sections 2.1 to 2.3 use the characteristic in three places.
 
 1. Lemma 2.1.4 divides by the order $r$ in Euler's identity. This gives $\operatorname{ord}_x D(I) = \operatorname{ord}_x I - 1$, hence the description $\operatorname{cosupp}(I, m) = V(D^{m-1}(I))$ and the existence of an element of order 1 in $MC(I)$ at each point of maximal order.
@@ -70,6 +72,24 @@ Giraud studies what remains of maximal contact in positive characteristic in [Gi
 
 *Remark (Hasse-Schmidt derivatives).* In characteristic $p$ one can replace the derivations by the Hasse-Schmidt derivatives, the operators $\partial^{(\alpha)}$ with $\partial^{(\alpha)} x^\gamma = \binom{\gamma}{\alpha} x^{\gamma - \alpha}$ [HSDer]. Over a perfect field, a function has order at least $m$ at a closed point if and only if all $\partial^{(\alpha)} f$ with $|\alpha| < m$ vanish there, so the locus of order $m$ is again the zero set of one ideal. This repairs Corollary 2.1.5, but not Lemma 2.1.4, and so not maximal contact. For $f = x^p + y^{p+1}$ of Example 2.4.2 the operators with $|\alpha| \le p - 1$ give the functions $x^p$, $\binom{p}{a} x^{p-a} = 0$ for $0 < a < p$, and $\binom{p+1}{b} y^{p+1-b}$ for $b \le p - 1$. All of them have order at least 2 at the origin. So the Hasse-Schmidt form of $MC(f)$ has no element of order 1 either. The difficulty is in the function, not in the operators: the term $x^p$ is a $p$th power, and a $p$th power has order $p$ while every operator of order less than $p$ sends it to a multiple of itself or to zero. Volume 7 treats the equations $z^{p^e} + F(x)$, where this phenomenon is the main problem.
 
+### The cusp in small characteristic
+
+**Example 2.4.4 (the cusp in characteristic 3 and 2).** Let $f = y^2 - x^3$ on $\mathbb{A}^2$ over a field $k$ of characteristic $p$, and compare with Example 2.3.7.
+
+Let $p = 3$. Then $\partial_x f = -3x^2 = 0$ and $\partial_y f = 2y$. So
+$$D(f) = (y^2 - x^3, \; y) = (y, \; x^3), \qquad D^2(f) = \mathcal{O}.$$
+This is not the ideal $(y, x^2)$ of characteristic 0, but it still has order $1 = 2 - 1$ at the origin, as Proposition 2.4.1 says for $r = 2 < 3$. The line $H = (y = 0)$ is a curve of maximal contact, and the coefficient ideal $(I + D(I)^2)|_H = (x^3) + (x^6) = (x^3)$ with the mark 2 is the same as in characteristic 0.
+
+Let $p = 2$. Then $\partial_x f = -3x^2 = x^2$ and $\partial_y f = 2y = 0$. So
+$$D(f) = (y^2 - x^3, \; x^2) = (y^2, \; x^2),$$
+since $x^3 = x \cdot x^2$. Each element of $D(f)$ has order at least 2 at the origin, and so does each element of $D^j(f)$ for every $j$, because $\partial_x (x^2) = 0$ and $\partial_y (y^2) = 0$. This is Example 2.4.2 for $p = 2$, with $x$ and $y$ exchanged. The derivative ideals give no curve of maximal contact. But the line $y = 0$ still has the highest order of contact with $f$. On a smooth curve $y = \psi(x)$ the restriction $\psi^2 - x^3$ has order 2 if $\operatorname{ord} \psi = 1$ and order 3 if $\operatorname{ord} \psi \ge 2$, and on a smooth curve $x = \varphi(y)$ the restriction $y^2 - \varphi^3$ has order 2. So the curves of highest contact are the same as in characteristic 0. The geometry is still there; what fails is the algebra that finds it. Example 2.4.3 shows that for some equations the geometry fails as well.
+
+### Exercises
+
+1. (Order less than $p$.) Let $f = x^2 + y^3 + z^5$ as in Example 2.1.9, over a field of characteristic $p \ge 5$. Compute $D(f)$ for $p = 5$ and for $p \ge 7$, and check that it has order 1 at the origin in both cases. Hint: for $p = 5$ the derivative in $z$ is 0, and $D(f) = (x, y^2, z^5)$. For $p \ge 7$ it is $(x, y^2, z^4)$, as in characteristic 0.
+2. (Order $p$.) Let $f = z^3 + x^4 + y^5$ over a field of characteristic 3. Show that $D(f) = (z^3, x^3, y^4)$ and $D^2(f) = (z^3, x^3, y^3)$, so that $MC(f)$ has order 3 at the origin. Compare with Exercise 3 of Section 2.3. Hint: $\partial_z f = 3z^2 = 0$, $\partial_x f = x^3$ and $\partial_y f = 2y^4$.
+3. (The Tschirnhausen transformation and the derivative ideal are different tests.) Let $f = z^2 + xz + y^3$ over a field of characteristic 2. Show that no substitution $z \mapsto z + g(x, y)$ removes the term $xz$. Show that nevertheless $D(f) = (x, z, y^2)$, so that $(z = 0)$ is a hypersurface of maximal contact in the sense of Definition 2.3.1. Hint: $(z + g)^2 + x(z + g) = z^2 + xz + g^2 + xg$, since $2gz = 0$. The partial derivatives are $\partial_z f = x$, $\partial_x f = z$ and $\partial_y f = y^2$.
+
 ### Notes and references
 
-The example of Narasimhan is [Nar83]; we use the form of [Abr25]. The role of the characteristic in the derivative ideals is explained in [Kol07, Chapter 3] and in [Hau03].
+The example of Narasimhan is [Nar83]; we use the form of [Abr25]. The role of the characteristic in the derivative ideals is explained in [Kol07, Chapter 3], Lemma 74 (3) and the aside 74.6 of the preprint arXiv:math/0508332, and in [Hau03].
