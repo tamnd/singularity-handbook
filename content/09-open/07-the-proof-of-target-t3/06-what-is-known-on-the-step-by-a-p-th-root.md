@@ -495,9 +495,132 @@ This statement is not in Lean.
 
 ### The ramification budget and the defect
 
+Proposition 7.4.30 splits the links of a tower into two kinds. A ramified link moves HR up for free (part 4). An immediate link is an instance of the open core. The next result shows that only finitely many links of a tower can be ramified, with a bound that depends on $F$ and $x$ only. So for a long tower most links are immediate, and the open core cannot be avoided by a clever choice of the tower length.
+
+Let $(F, \nu)$ be in the Setting with $d = m + 1$, and let $x$ be admissible for $F$ (Section 7.4), with the tower $E_j = k(x).F^{p^j}$. Each link $E_j \subseteq E_{j-1}$ has the degree $p$ (Lemma 7.4.21). We call it *ramified* if $[\Gamma_{E_{j-1}} : \Gamma_{E_j}] = p$, and *immediate* if the two value groups are equal. Since $E_{j-1}^p \subseteq E_j$, the group $\Gamma_{E_{j-1}}/\Gamma_{E_j}$ is killed by $p$, and by (F4) its order is at most $p$. So there is no other case.
+
+**Proposition 7.6.28 (the ramification budget; research-B).** Put $\Gamma_x = \bigoplus_i\mathbb{Z}\nu(x_i)$ and $A = \Gamma_F/\Gamma_x$. Let $A_p$ be the $p$-primary part of $A$.
+
+1. $A$ embeds into $(\mathbb{Q}/\mathbb{Z})^m$, and $A_p = D \oplus R$ with $D$ divisible and $R$ finite. Put $p^c = |R|$.
+2. For each $n \ge 0$ we have $[\Gamma_F : \Gamma_{E_n}] \le p^c$. So at most $c$ links of the tower are ramified, for each tower length.
+3. If $\Gamma_F = p\Gamma_F$, then $c = 0$, and each link is immediate.
+
+Status: a claim with a written proof, no check by a second person. From research-B, with a proof of the splitting $A_p = D \oplus R$ written out here. Part 3 is also in Remark 6.9.15. No outside expert has read it.
+
+This statement is not in Lean.
+
+*Proof.* (1) The group $\Gamma_F$ has rational rank $m$, and $\Gamma_x$ is free of rank $m$. So each $\gamma \in \Gamma_F$ has a multiple in $\Gamma_x$, and $\Gamma_F \subseteq \Gamma_x \otimes \mathbb{Q} \cong \mathbb{Q}^m$ with $\Gamma_x$ mapped onto $\mathbb{Z}^m$. This gives the embedding, and $A_p \subseteq (\mathbb{Z}[1/p]/\mathbb{Z})^m$. The group $\mathbb{Z}[1/p]/\mathbb{Z}$ satisfies the descending chain condition on subgroups, so the same holds for $(\mathbb{Z}[1/p]/\mathbb{Z})^m$ and for $A_p$. So the chain $p^nA_p$ is constant from some $n_1$ on. Let $D = p^{n_1}A_p$. Then $pD = D$, so $D$ is divisible, and a divisible subgroup is a direct summand. So $A_p = D \oplus R$. Now $p^{n_1}R \subseteq p^{n_1}A_p \cap R = D \cap R = 0$, so $R$ lies in the elements of order dividing $p^{n_1}$ of $(\mathbb{Z}[1/p]/\mathbb{Z})^m$, a group of order $p^{mn_1}$. So $R$ is finite.
+
+(2) We have $F^{p^n} \subseteq E_n$ and $x \in E_n^m$. So $\Gamma_{E_n} \supseteq p^n\Gamma_F + \Gamma_x$, and
+$$[\Gamma_F : \Gamma_{E_n}] \le [\Gamma_F : p^n\Gamma_F + \Gamma_x] = |A/p^nA| = |A_p/p^nA_p| = |R/p^nR| \le p^c.$$
+The second equality holds because multiplication by $p$ is bijective on the $\ell$-primary parts for $\ell \ne p$, and the third because $D$ is divisible. The index $[\Gamma_F : \Gamma_{E_n}]$ is the product of the indices of the links $E_j \subseteq E_{j-1}$ for $j = 1, \dots, n$, and each of them is $1$ or $p$. So at most $c$ of them are $p$.
+
+(3) If $\Gamma_F = p\Gamma_F$, then $A = pA$, so $R/pR = A_p/pA_p = 0$. A finite $p$-group with $R = pR$ is $0$. $\square$
+
+So in the tower of Proposition 7.4.30, part 2, of length $n_0$, at least $n_0 - c$ links are immediate. The number $n_0$ comes from Theorem 7.4.19, through Temkin's theorem [Tem13], and it is not effective. Example 7.4.33 shows the case $c = 0$ with $m = 1$.
+
+The immediate links are defect extensions of degree $p$. The theory of the defect gives words for them, but not a method. Kuhlmann and Rzepka [KR23] split the Galois defect extensions of degree $p$, which in characteristic $p$ are Artin-Schreier extensions, into those with independent defect and those with dependent defect. A field of characteristic $p$ is an *independent defect field* if all its Galois defect extensions of degree $p$ have independent defect [KR23, introduction, before Remark 1.9]. A purely inseparable extension is not Galois, so a link of the tower has no type of its own. The next result says what the theory does give.
+
+**Proposition 7.6.29 (open links and the defect; research-B).** Let $L$ be in the Setting with $d(L) = m + 1$ and HR($L$). Let $g \in L \setminus L^p$, put $\theta = g^{1/p}$ and $L' = L(\theta)$, and assume that $\Gamma_{L'} = \Gamma_L$.
+
+1. $L' | L$ is an immediate purely inseparable extension of degree $p$. So its defect is $p$.
+2. None of the fields $L$, $L^h$ and $\hat L$ is an independent defect field in the sense of [KR23]. So each of them has a Galois defect extension of degree $p$ with dependent defect.
+
+Status: a claim with a written proof, no check by a second person. From research-B, with the citation corrected. It depends on [KR23, Proposition 1.14, part 2], a published result that we did not check line by line. No outside expert has read this text.
+
+This statement is not in Lean.
+
+*Proof.* (1) The degree is $p$ by Proposition 7.4.30, part 1, since $g \notin L^p$. The residue fields are $k$, and the value groups are equal by hypothesis. So $e = f = 1$, and the defect is $[L' : L]/(ef) = p$.
+
+(2) We use [KR23, Proposition 1.14, part 2]: "A valued field (K, v) of equal positive characteristic is an independent defect field if and only if every immediate purely inseparable extension of (K, v) lies in its completion." By Proposition 7.4.30, part 1, $g \notin \hat L^p$, so $\theta \notin \hat L$, and $\hat L(\theta) = \hat L'$. Its value group is $\Gamma_{L'} = \Gamma_L$, since a field and its completion have the same value group. So $\hat L(\theta) | \hat L$ is immediate and purely inseparable, and it does not lie in the completion $\hat L$. For $L$ the same holds with $L(\theta) = L'$, since $\theta \notin \hat L$. The valuation has rank $1$, so $L^h \subseteq \hat L$, and $\hat L$ is also the completion of $L^h$. The extension $L^h(\theta) | L^h$ has a value group between $\Gamma_L$ and $\Gamma_{\hat L(\theta)} = \Gamma_L$ and the residue field $k$, so it is immediate, and $\theta \notin \hat L$. The last claim of part 2 is the definition of an independent defect field. $\square$
+
+So an open link forces dependent Artin-Schreier defect over the same field. By [KR23, Theorem 1.10], deeply ramified fields are independent defect fields, so no open link occurs over a deeply ramified field. Our fields are far from that case: $\hat L$ has the finite $p$-degree $p^{m+1}$. A plan that sorts the links by the type of their defect and treats the independent ones first does not apply as it stands. Also, the coordinate $T$ of a system is good although its link can be immediate (Example 7.6.3). So no invariant of the link alone (immediate, attained, the coset of the distance) decides goodness.
+
 ### The known partial results
 
+This list sorts the partial results of Sections 6.12 to 6.32 and of this section by method. Inside each group the entries are ranked by how much of the open core they reach for $m \ge 3$, the widest first. The groups are ranked in the same way. Unless an entry says otherwise, the status of a result of Chapter 6 is: a claim with a written proof, one line by line check inside the project by a reader who did not write it, no outside expert. We write (G) if the result uses the readings (G1) to (G4) of Giraud's theorem in Section 6.13, and (U2) if it uses (UP$_2$) in the form of Remark 6.11.14, part 2, and so Theorem 3.48.7 with [CP19] and [CJS20]. The results of this section have the status "no check by a second person".
+
+Group 1. Whole fields.
+
+1. Remark 6.11.14, part 1: HR($F$) holds for each $F$ in the Setting with $s_F = m$, or with $d \le m$. So the open fields have $s_F < m$ and $d = m + 1$. Status: through Theorem 5.1.1, Proposition 3.50.7 and Theorem 6.8.3, with their status.
+2. Theorem 6.21.13: (UP$_m$) holds if $\Gamma = p\Gamma$ and some system has distances $\delta_i$ in pairwise different cosets of $\Gamma$.
+3. Theorem 6.22.11: (UP$_m$) holds if $\Gamma = p\Gamma$ and some system satisfies the conditions of Lemma 6.22.10 with $\delta_i = \delta_j$ whenever $\delta_i - \delta_j \in \Gamma$.
+4. Theorem 6.22.18 and Theorem 6.32.15: (UP$_m$) holds for the explicit fields of Section 6.22 with (G$_T$), $m \ge 2$, and for the fields $\mathbb{F}_m$ of the cyclic design, $m \ge 2$, which have $\Gamma = p\Gamma$, $s_{\mathbb{F}} = 0$ and essential rank $m$.
+5. Corollary 6.26.12: (UP$_m$) holds if $\operatorname{er}(\mathbb{F}) = 1$. Hypotheses: (G), (U2).
+6. Corollary 6.25.16: (UP) holds for $\mathbb{F}_0\langle z\rangle$ with $\mathbb{F}_0$ of rational rank $1$ and $J$ finite. Hypotheses: (G), (U2).
+7. Conditional criteria. Proposition 6.18.14: (SUP) gives (TAME), and (TAME) gives (UP$_m$). Proposition 6.26.17: (NF) gives (UP$_m$). Proposition 7.6.26: R$_m$ gives (UP$_m$). None of (SUP), (TAME), (NF), R$_m$ is known for $m \ge 3$ in general.
+8. Reductions. Corollary 6.22.7 ($\Gamma = p\Gamma$) and Corollary 7.6.8 (each $\Gamma$) reduce (UP$_m$) to at most $Np^{s_{\mathbb{F}}}$ families, each parametrized by $\mathbb{P}^{r-1}(k)$ with $r \le N$. Corollary 7.6.23 makes the families polynomial.
+
+Group 2. The norm and the distances.
+
+1. Theorem 7.6.7 and Proposition 7.6.9: the directions with distances in one coset of $p\Gamma$ form a projective space, and the attained elements form exactly $p^{s_{\mathbb{F}}} - 1$ directions, all good. Each $\Gamma$. New here.
+2. Theorem 6.22.5 to Corollary 6.22.8: the distance basis and the directions, under (A) of Section 6.22, with $\Gamma = p\Gamma$.
+3. Theorem 7.6.12, Corollaries 7.6.13 and 7.6.14: for an orthogonal system with equal distances in each coset, each $c$ with $\nu_c \in p\Gamma$ is good, and some monomial corrections of a coordinate are good. New here. This extends Theorem 6.22.11, part 2, to each $\Gamma$, and it is a partial answer to Problem 6.22.24.
+4. Corollary 6.15.5: goodness is constant on the balls $\{s + r : \operatorname{dist}(r) > \operatorname{dist}(s)\}$.
+5. Proposition 6.19.3 to Theorem 6.19.5: the norm on $\Omega_{\mathbb{F}}$, and the distances lie in at most $m + 1$ cosets of $\Gamma$.
+
+Group 3. Coordinates and monomials.
+
+1. Theorem 7.6.20 and Corollary 7.6.21: the toric criterion and the binomials. Each system. New here.
+2. Proposition 6.12.7 and Lemma 6.12.6: a monomial with an exponent outside $p\mathbb{Z}^N$, times a unit of $k[[\zeta]]$, is good. Positive system for 6.12.7.
+3. Proposition 6.12.10: each element of the closure of $k(X)$ outside $\mathbb{F}^p$ is good.
+4. Proposition 6.12.9: an element of $k[[T, X]]$ with a nonzero coefficient of $T$, or of $X_i$ with $q_i \ne 0$, is good.
+5. Proposition 7.4.28, part 5 (= 6.11.11, part 5), and Lemma 6.12.15, part 2: a value outside $p\Gamma$, or a logarithmic form $ds \in \mathbb{F}\sum_iv_i\zeta_i^{-1}d\zeta_i$ with $v \notin p\mathbb{Z}^N$, gives a good element.
+6. Proposition 6.12.11 and Proposition 6.12.4: polynomials in one system are enough, and formal changes of coordinates give systems.
+
+Group 4. Derivations.
+
+1. Theorem 6.14.6: (A) or (B) for a positive system gives a good element. Remark 6.14.8 says how the modules change under the moves E2 and E3.
+2. Corollary 6.13.10: (UP$_1$). Hypothesis: (G).
+3. Proposition 7.6.24: for $m = 2$ the module of the derivations that kill $s$ need not be free. New here. It is a negative result for the method.
+
+Group 5. Tame projections.
+
+1. Theorem 6.18.1: goodness transfers from $\mathbb{F}'$ to $\mathbb{F}$ along a degree prime to $p$.
+2. Theorem 6.18.16 and Theorem 6.17.9: $s$ is good if its order in $T$ is less than $p$, or if $s$ has degree less than $p$ in $T$ over the closure of $k(X)$.
+
+Group 6. Spectators and ties.
+
+1. Theorem 6.16.10 and Corollary 6.29.6: an element of $\mathbb{F}_0\langle y\rangle$ with no tie is good, if (UP) holds for $\mathbb{F}_0$, or (NF) for $\mathbb{F}_0$.
+2. Theorem 6.29.17 and Theorem 6.29.7: mixed ties with two terms, under (NF) for the base.
+3. Theorems 6.30.9, 6.30.12 and 6.30.20: pure ties reduce to members, (Q) gives (NF), and (NF) ascends along a degree prime to $p$.
+4. Proposition 6.20.17 and Example 7.6.16: some mixed ties, such as $t + z$ and $t + \lambda Y$, are good.
+5. Proposition 6.26.21: (NF) for $m = 1$. Hypothesis: (G).
+
+Group 7. Test fields. These give no positive result for a class, but each new method must pass them. Theorems 6.10.15 and 6.10.17 and Theorem 6.10.25 give fields of the Setting with prescribed $s$ and $d = m + 1$. Theorem 6.20.15 gives a field of rational rank $1$ with $\Gamma_0 = \mathbb{Z}[1/p]$ and a coordinate distance that is not attained and lies outside $\Gamma_0 \otimes \mathbb{Q}$. Theorem 6.31.10 gives a base of rational rank $2$ in the open class with a distance outside $\Gamma \otimes \mathbb{Q}$, and Corollary 6.31.13 a field of rational rank $3$ and essential rank $2$ with a mixed tie.
+
 ### Why the problem is hard
+
+The step by a $p$-th root is a statement on one hypersurface at a time. The next proposition makes this exact. It shows that (UP$_m$) is local uniformization of the hypersurfaces $W^p = f$, which have dimension $m + 1$. For $m \le 2$ this is dimension at most $3$, where Cossart and Piltant proved local uniformization. For $m = 3$ it is dimension $4$, where the question is open.
+
+**Proposition 7.6.30 (the step as a hypersurface).** Let $\zeta = (T, X)$ be a system of $\mathbb{F}$, and put $R = k(\zeta)$. For $f \in k[\zeta]$ with $f \notin k[\zeta^p]$ let $R_f = R(f^{1/p})$, the function field of the hypersurface $W^p = f$ over $k$, with the unique extension of $\nu$.
+
+1. $R_f$ is in the Setting with $d(R_f) = m + 1$, and HR($R_f$) holds if and only if $f$ is good.
+2. (UP$_m$) holds for $\mathbb{F}$ if and only if $R_f$ has a good ring for each such $f$, that is, if and only if M($R_f$) holds for each such $f$.
+3. If $m \le 2$, then M($R_f$) holds for each such $f$, and so (UP$_m$) holds for $\mathbb{F}$.
+
+Status: a claim with a written proof, no check by a second person. It combines Proposition 7.4.30, part 1, Theorem 7.5.36 and Proposition 6.12.11, part 2, with their status. Part 3 depends on Theorem 3.48.7, which quotes [CP19] and [CJS20]. No outside expert has read it.
+
+This statement is not in Lean.
+
+*Proof.* (1) By Lemma 7.4.10, part 1, $R$ is in the Setting with $\hat R = \mathbb{F}$ and $d(R) = m + 1$. HR($R$) holds, because $R = k(X, T)$ lies in its own henselization. By Proposition 6.12.11, part 1, $k[\zeta] \cap \mathbb{F}^p = k[\zeta^p]$, so $f \notin \mathbb{F}^p$, and $f \notin R^p$. Proposition 7.4.30, part 1, with $L = R$ and $g = f$, gives the claim.
+
+(2) By Proposition 6.12.11, part 2, (UP$_m$) holds for $\mathbb{F}$ if and only if each such $f$ is good. By part 1 this means HR($R_f$) for each $f$, and Theorem 7.5.36 says that HR($R_f$), M($R_f$) and the existence of a good ring of $R_f$ are equivalent.
+
+(3) The field $R_f$ has the transcendence degree $m + 1 \le 3$ over $k$. Theorem 3.48.7 gives M($R_f$). Part 2 gives the claim. $\square$
+
+Part 3 is a second route to the known case $m \le 2$, beside Remark 6.11.14, part 2. Both routes use Theorem 3.48.7. Research-C asked whether the case $m = 2$ has a proof without it, and found none.
+
+**Remark 7.6.31 (dimension four; heuristic).** This remark is heuristic, except for the fact in point 4, which we prove.
+
+1. For $m = 3$ the field $R_f$ has the transcendence degree $4$. Local uniformization of valuations of function fields of transcendence degree $4$ in characteristic $p$ is open in general. Theorem 3.48.7 stops at $3$.
+2. The valuation $\nu$ on $R_f$ has the rational rank $m$, the residue field $k$ and the transcendence degree $m + 1$. So its transcendence defect is $1$, and it is not an Abhyankar valuation. Knaf and Kuhlmann proved local uniformization for Abhyankar valuations in each characteristic [KK05]. Their result does not apply to $R_f$.
+3. Temkin's inseparable local uniformization [Tem13] gives HR after a purely inseparable extension of the base. This is Theorem 7.4.19. The open core is exactly the descent from that extension, so [Tem13] cannot close it by itself.
+4. Two inductions on $m$ suggest themselves, and neither lowers the rank. The spectator route of Sections 6.16 and 6.26 reduces (UP) for $\mathbb{F}_0\langle y\rangle$ to the elements with ties, and to fields of essential rank $m$. If one fixes a coordinate instead, the base does not shrink. The fact: let $m \ge 2$, let $\operatorname{er}(\mathbb{F}) = m$, let $\zeta$ be a system, and let $1 \le l \le m$. Then $\nu$ on $K_l = k(\zeta_j : j \ne l)$ has the rational rank $m$, so it is an Abhyankar valuation of $K_l$. Proof: the set $I = \{1, \dots, m\} \setminus \{l\}$ has $|I| = m - 1 < m = \operatorname{er}(\mathbb{F})$, so $I$ is not essential for $\zeta$ (Definition 6.26.5). So the rational rank of $\Gamma_{K_l}$ is at least $|I| + 1 = m$. It is at most $\operatorname{trdeg}_kK_l = m$. The residue field is $k$. $\square$ So the base $K_l$ has local uniformization by [KK05], but it has the full rational rank $m$, and $\mathbb{F}$ is not of smaller rational rank over it. What remains is a transcendence degree one extension of an Abhyankar base, with a wild inseparable step on top.
+
+Status: a heuristic remark, new in this text, from research-C. The fact in point 4 is a claim with a written proof, no check by a second person.
+
+This statement is not in Lean.
 
 ### Open problems and lines of attack
 
