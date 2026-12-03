@@ -67,7 +67,7 @@ This is Definition 3.58.1, parts 1 and 2.
 
 Status: standard definitions, due to Ostrowski and Kaplansky [Kap42].
 
-Lean: for $\Lambda = \mathbb{N}$, the notions are `Singularity.IsPseudoCauchySeq` and `Singularity.IsPseudoLimit` in the module `Singularity.Valuation.PropertyM`. The Lean limit asks $\nu(t - c_\rho) = \nu(c_\sigma - c_\rho)$ for all $\rho < \sigma$ (Section 10.8, Remark 10.8.2, item 6).
+Lean: for $\Lambda = \mathbb{N}$, the notions are `Singularity.IsPseudoCauchySeq` and `Singularity.IsPseudoLimit` in the module `Singularity.Valuation.PropertyM`. The Lean limit asks $\nu(t - c_\rho) = \nu(c_\sigma - c_\rho)$ for all $\rho < \sigma$ (Section 10.8, Remark 10.8.2, item 6). For each totally ordered set $\Lambda$, the notions are `Singularity.IsPseudoCauchyFamily` and `Singularity.IsPseudoLimitFamily` in the module `Singularity.Valuation.T9Family` (PR #770), with the same form of the limit. For $\Lambda = \mathbb{N}$ they agree with the first two (Section 10.8, the subsection on `T9Family`).
 
 If finitely many statements each hold eventually, then they hold together eventually: take the largest of the finitely many indices. We use this many times.
 
@@ -83,7 +83,7 @@ This is the paragraph after Definition 3.58.1, with parts 3 to 5 added.
 
 Status: elementary.
 
-This statement is not yet in Lean.
+Lean: for $\Lambda = \mathbb{N}$, part 1 is `Singularity.T9Kaplansky.valuation_sub_eq`, and part 2 is `Singularity.IsPseudoCauchySeq.strictAnti` and `Singularity.IsPseudoLimit.strictAnti` (PR #694). For each $\Lambda$, part 2 at a limit is `Singularity.T9Family.strictAnti_valuation_sub`, and part 4 for a strictly increasing map $e : \mathbb{N} \to \Lambda$ is `Singularity.T9Family.isPseudoCauchySeq_comp` and `Singularity.T9Family.isPseudoLimit_comp` (PR #770, Section 10.8, Propositions 10.8.17 and 10.8.19). Parts 3 and 5 are not in Lean.
 
 *Proof.* (1) We have $c_\tau - c_\rho = (c_\tau - c_\sigma) + (c_\sigma - c_\rho)$. The first summand has the larger value by the definition. So the value of the sum is the value of the second summand.
 
@@ -105,7 +105,7 @@ This is Definition 3.58.1, part 3.
 
 Status: the definition of Kaplansky [Kap42].
 
-Lean: the notion is `Singularity.IsTranscendentalType` in the module `Singularity.Valuation.PropertyM`, for a pCs indexed by $\mathbb{N}$.
+Lean: the notion is `Singularity.IsTranscendentalType` in the module `Singularity.Valuation.PropertyM`, for a pCs indexed by $\mathbb{N}$. For a pCs indexed by any totally ordered set $\Lambda$ it is `Singularity.IsTranscendentalTypeFamily` in the module `Singularity.Valuation.T9Family` (PR #770). The remark below on a limit in $E$ is `Singularity.T9Family.not_isTranscendentalTypeFamily_of_mem` (Section 10.8, Proposition 10.8.22).
 
 The value can be eventually $\infty$: this happens for $f = 0$. For $f \ne 0$ it does not happen (Lemma 10.3.7, part 1). Each pCs whose limit lies in $E$ is of algebraic type: if $b \in E$ is a limit, then $\nu(c_\rho - b) = \gamma_\rho$ is strictly increasing, so the value of $f = X - b$ is not eventually constant.
 
@@ -170,7 +170,7 @@ This is Lemma 3.58.4, with the last sentence of part 2 added.
 
 Status: known in substance. Part 3 is Theorem 2 of Kaplansky [Kap42], in the form of [KV, Theorem 6.1 and Corollary 6.2]. We give a complete proof.
 
-Lean: part 3 is proved in Lean in the situation of part 1, for a pCs indexed by $\mathbb{N}$. The transcendence of $t$ is `Singularity.IsTranscendentalPseudoLimit.transcendental` (PR #517). The claim that $E(t)|E$ is immediate is `Singularity.T9Immediate.isImmediateWithin_adjoin` (PR #730). The Lean proof uses Lemma 10.4.1 in place of part 1 (Section 10.8, Proposition 10.8.13). Parts 1 and 2, and part 3 in the situation of part 2, are not in Lean.
+Lean: part 3 is proved in Lean in the situation of part 1, for a pCs indexed by $\mathbb{N}$. The transcendence of $t$ is `Singularity.IsTranscendentalPseudoLimit.transcendental` (PR #517). The claim that $E(t)|E$ is immediate is `Singularity.T9Immediate.isImmediateWithin_adjoin` (PR #730). The Lean proof uses Lemma 10.4.1 in place of part 1 (Section 10.8, Proposition 10.8.13). For a pCs indexed by any $\Lambda$ with no largest element, part 3 in the situation of part 1 is `Singularity.T9Family.transcendental` and `Singularity.T9Family.isImmediateWithin_adjoin` in rank one (PR #770). Two claims of part 1 are in Lean (PR #770). The ball claim, for a pCs indexed by $\mathbb{N}$, is `Singularity.T9Family.exists_valuation_eval_eq_of_le`: there is $N$ such that each $c \in E$ with $\nu(t - c) \ge \gamma_N$ has $\nu(f(c)) = \nu(f(t))$ (Proposition 10.8.20). The claim that no $b \in E$ is a limit is `Singularity.T9Family.not_isTranscendentalTypeFamily_of_mem` (Proposition 10.8.22). The last sentence of part 2, for a pCs with a limit, is `Singularity.T9Family.exists_cofinal_nat`: in rank one, a pCs indexed by $\Lambda$ with a limit has a strictly increasing cofinal map $e : \mathbb{N} \to \Lambda$ (Proposition 10.8.18). The other claims of parts 1 and 2, on the approximation type, and part 3 in the situation of part 2, are not in Lean.
 
 *Proof.* (1) Let $b \in E$, and assume that $\nu(t - b) \ge \gamma_\rho$ for all $\rho$. Let $\rho \in \Lambda$, and take $\rho' > \rho$. Then $\nu(t - c_\rho) = \gamma_\rho < \gamma_{\rho'} \le \nu(t - b)$, so $\nu(c_\rho - b) = \nu((c_\rho - t) + (t - b)) = \gamma_\rho$. So for $f = X - b$ the value $\nu(f(c_\rho)) = \gamma_\rho$ is strictly increasing, and it is not eventually constant. This contradicts the transcendental type. So for each $b \in E$ there is $\rho$ with $\nu(t - b) < \gamma_\rho$. Since $\gamma_\rho = \nu(t - c_\rho) \in \nu(t - E)$, the family $(\gamma_\rho)$ is cofinal in $\nu(t - E)$, and $\nu(t - E)$ has no largest element. A limit $b \in E$ of $(c_\rho)$ would have $\nu(b - c_\rho) = \gamma_\rho$, so $\nu(t - b) \ge \min(\nu(t - c_\rho), \nu(c_\rho - b)) = \gamma_\rho$ for all $\rho$. We have just excluded this.
 
@@ -230,7 +230,7 @@ This is Lemma 3.58.5.
 
 Status: a result of this project. We did not search the literature for it, and we do not claim that it is new. The proof is not yet in a journal.
 
-Lean: part 3, for a pCs indexed by $\mathbb{N}$, is `Singularity.T9Henselization.isTranscendentalType_henselization_iff` (PR #730). In the Lean form, $\Omega$ is an algebraically closed field that is algebraic over a subfield of rank one, and $E^h$ is `Singularity.henselizationOver` inside $\Omega$. For this lemma, the subfield is $L$ and $\Omega$ is an algebraic closure of $L^h$. The Lean proof does not use parts 1 and 2 (Section 10.8, Proposition 10.8.14). Parts 1 and 2 are not in Lean.
+Lean: part 3, for a pCs indexed by $\mathbb{N}$, is `Singularity.T9Henselization.isTranscendentalType_henselization_iff` (PR #730). In the Lean form, $\Omega$ is an algebraically closed field that is algebraic over a subfield of rank one, and $E^h$ is `Singularity.henselizationOver` inside $\Omega$. For this lemma, the subfield is $L$ and $\Omega$ is an algebraic closure of $L^h$. The Lean proof does not use parts 1 and 2 (Section 10.8, Proposition 10.8.14). Part 3 for a pCs indexed by any $\Lambda$ with no largest element is `Singularity.T9Family.isTranscendentalTypeFamily_henselization_iff` (PR #770, Proposition 10.8.24). Parts 1 and 2 are not in Lean.
 
 *Proof.* (1) The inclusion $\nu(t - E) \subseteq \nu(t - E^h)$ is clear. Let $b \in E^h$. Since $t \ne b$, the value $\nu(t - b)$ is finite. By density (Theorem 10.9.5) take $c \in E$ with $\nu(b - c) > \nu(t - b)$. Then $\nu(t - c) = \nu((t - b) + (b - c)) = \nu(t - b)$.
 
@@ -272,7 +272,7 @@ So in rank one, "transcendental type over $E$" and "transcendental type over $E^
 - Definitions 10.3.1, 10.3.3, 10.3.5 and 10.3.6 are standard ([Kap42], [KV, Section 5]).
 - Lemmas 10.3.2 and 10.3.4 and Remark 10.3.10 are elementary. Lemma 10.3.7 is known ([Kap42]). Lemmas 10.3.8 and 10.3.9 are known in substance ([Kap42], [KV]). We prove them in full.
 - Lemma 10.3.11 is a result of this project (Lemma 3.58.5). It uses the density of a field of rank one in its henselization, which Theorem 10.9.5 proves.
-- The notions of a pCs, of a limit and of a pCs of transcendental type are in Lean for sequences indexed by $\mathbb{N}$ (`Singularity.IsPseudoCauchySeq`, `Singularity.IsPseudoLimit`, `Singularity.IsTranscendentalType`). Lemma 10.3.2, part 3, and Lemma 10.3.7 are proved in Lean for a pCs indexed by $\mathbb{N}$ (PR #694). Lemma 10.3.8, part 3, in the situation of part 1, and Lemma 10.3.11, part 3, are proved in Lean for a pCs indexed by $\mathbb{N}$ (PR #730). Section 10.8 describes the Lean proofs. The other lemmas of this section, and the other parts of Lemmas 10.3.8 and 10.3.11, are not in Lean.
+- The notions of a pCs, of a limit and of a pCs of transcendental type are in Lean for sequences indexed by $\mathbb{N}$ (`Singularity.IsPseudoCauchySeq`, `Singularity.IsPseudoLimit`, `Singularity.IsTranscendentalType`), and for families indexed by any totally ordered set $\Lambda$ (`Singularity.IsPseudoCauchyFamily`, `Singularity.IsPseudoLimitFamily`, `Singularity.IsTranscendentalTypeFamily`, PR #770). Lemma 10.3.2, part 3, and Lemma 10.3.7 are proved in Lean for a pCs indexed by $\mathbb{N}$ (PR #694). Lemma 10.3.8, part 3, in the situation of part 1, and Lemma 10.3.11, part 3, are proved in Lean for a pCs indexed by $\mathbb{N}$ (PR #730), and for a pCs indexed by any $\Lambda$ in rank one (PR #770). Lemma 10.3.4, parts 2 and 4 in the forms of Section 10.8, the ball claim and the claim on a limit in $E$ of Lemma 10.3.8, part 1, and the last sentence of Lemma 10.3.8, part 2, for a pCs with a limit, are proved in Lean (PR #770). Section 10.8 describes the Lean proofs. The other lemmas of this section, and the other parts of Lemmas 10.3.4, 10.3.8 and 10.3.11, are not in Lean.
 
 ### Notes and references
 

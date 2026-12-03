@@ -118,7 +118,7 @@ of primes of $R_E[t']$, because the quotients $(R_E/\mathfrak{p}_i)[t']$ and $\k
 
 Status: a result of this project; the proof in this section has not had an outside reading. It is Theorem 3.58.7, whose proof had a line by line check inside the project and no outside reading.
 
-Lean: `Singularity.PropertyMPseudoLimitStep`, proved with no hypothesis as `Singularity.T9Assembly.propertyMPseudoLimitStep_holds` (tamnd/singularity-lean#717). The Lean statement has $F = E(t)$, a valuation ring of Krull dimension $1$, a pCs indexed by $\mathbb{N}$ of transcendental type with the limit $t$, and M of $E$ as hypotheses.
+Lean: `Singularity.PropertyMPseudoLimitStep`, proved with no hypothesis as `Singularity.T9Assembly.propertyMPseudoLimitStep_holds` (tamnd/singularity-lean#717). The Lean statement has $F = E(t)$, a valuation ring of Krull dimension $1$, a pCs indexed by $\mathbb{N}$ of transcendental type with the limit $t$, and M of $E$ as hypotheses. The form for a pCs indexed by any totally ordered set with no largest element is `Singularity.PropertyMPseudoLimitStepFamily`, proved as `Singularity.T9Family.propertyMPseudoLimitStepFamily_holds` (tamnd/singularity-lean#770).
 
 *Proof.* The valuation is not trivial on $E$, because the values $\gamma_n$ of elements of $E^\times$ are pairwise distinct. By Definition 3.45.1, part 3, $E$ and $E(t)$ are valued function fields over $k$, and they have rank one. By Lemma 9.3.4, part 2, $t$ is transcendental over $E$.
 

@@ -62,7 +62,7 @@ Table 14.8.1. The ledger of Target T0.
 | T6 | Theorem 13.1.7 | Part 13 | result of this project with cited input | `Singularity.localUniformizationFour_of_cellTable_of_arrows`, proved with named hypotheses; #687 | T6; Layer I over an algebraically closed field |
 | T7 | Theorem 11.9.3 | Part 11 | open for $n = 4$; as hard as (K2) and (K3) | milestone #685 | T7; serves (K2) and (K3) |
 | T8 | Conjecture 12.1.1 | Part 12 | open | milestone #686 | T8; serves (P) |
-| T9 | Theorem 10.1.1 | Part 10 | result of this project | `Singularity.T9Assembly.propertyMPseudoLimitStep_holds`, proved; #677, #717 | T9; serves (K3) |
+| T9 | Theorem 10.1.1 | Part 10 | result of this project | `Singularity.T9Assembly.propertyMPseudoLimitStep_holds`, proved; #677, #717; for each index set `Singularity.T9Family.propertyMPseudoLimitStepFamily_holds`, proved; #770 | T9; serves (K3) |
 
 The rows K2, K3, G and P are the four open hypotheses of Theorem 14.6.2. The rows $\mathrm{G}^{\mathrm{perf} \to \mathrm{all}}_4$, $\mathrm{G}^{\mathrm{ac} \to \mathrm{perf}}_4$ and $\mathrm{D}^{\mathrm{c}}_4$ are forms of G (Proposition 14.5.4 and Proposition 14.5.14). The row $\mathrm{P}^{\mathrm{ac}}$ is the form of P over algebraically closed fields (Theorem 14.6.10). The rows with an index $m$ or $n$ are those of Section 14.7.
 

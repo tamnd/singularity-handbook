@@ -164,7 +164,7 @@ This is Lemma 10.3.11 with its density input made explicit.
 
 Status: part 1 is elementary. Parts 2 and 3 are Lemma 10.3.11, parts 2 and 3, a result of this project (Lemma 3.58.5), with the density now proved in Theorem 10.9.5.
 
-Lean: the first claim of part 2, for a pCs indexed by $\mathbb{N}$, is `Singularity.T9Henselization.isTranscendentalType_henselization_iff` (PR #730). The Lean field $\Omega$ is the algebraic closure $\bar\Omega$ of Definition 10.9.1, and the field of rank one in the Lean statement is $\Omega$. Then `Singularity.henselizationOver` is $E^h_\Omega$. The density input is `Singularity.henselizationOver_le_valuationClosure`. The other claims of part 2, and parts 1 and 3, are not in Lean.
+Lean: the first claim of part 2, for a pCs indexed by $\mathbb{N}$, is `Singularity.T9Henselization.isTranscendentalType_henselization_iff` (PR #730). The Lean field $\Omega$ is the algebraic closure $\bar\Omega$ of Definition 10.9.1, and the field of rank one in the Lean statement is $\Omega$. Then `Singularity.henselizationOver` is $E^h_\Omega$. The density input is `Singularity.henselizationOver_le_valuationClosure`. For a pCs indexed by any totally ordered set with no largest element, the first claim of part 2 is `Singularity.T9Family.isTranscendentalTypeFamily_henselization_iff` (PR #770, Section 10.8, Proposition 10.8.24). The other claims of part 2, and parts 1 and 3, are not in Lean.
 
 *Proof.* (1) The numbers $\gamma_\rho = \nu(c_\sigma - c_\rho)$ and the condition $\nu(t - c_\rho) = \gamma_\rho$ for a limit $t$ (Definition 10.3.3) do not refer to the base field. Let $(\gamma_\rho)$ be bounded above by a real number $\beta$, and let $b \in E^h$ be a limit. By Theorem 10.9.5 take $c \in E$ with $\nu(b - c) > \beta$. For each $\rho$ we have $\gamma_\rho \le \beta < \nu(b - c)$, so $\nu(c - c_\rho) = \nu((b - c_\rho) - (b - c)) = \nu(b - c_\rho) = \gamma_\rho$. So $c \in E$ is a limit. The converse holds because $E \subseteq E^h$.
 
@@ -226,7 +226,7 @@ In Example 10.9.9 let $c_n \in k[x]$ be the truncation in degree $n$ of the bino
 - Proposition 10.9.2, Lemma 10.9.3, Proposition 10.9.4 and Theorem 10.9.5 are standard ([Kuh-book]; Engler and Prestel, Valued Fields). We prove them in full from Volume 3, Section 3.4, Volume 5, Lemma 4.10.1, and the facts (G1) to (G3) of [Lan02].
 - Corollary 10.9.6 is elementary. Corollary 10.9.7 restates Lemma 10.3.11, a result of this project (Lemma 3.58.5), and adds part 1.
 - Examples 10.9.8 and 10.9.9 are standard examples, with complete proofs.
-- The first claim of Corollary 10.9.7, part 2, is proved in Lean for a pCs indexed by $\mathbb{N}$ (PR #730). The other statements of this section are not in Lean. Volume 3, Section 3.4 lists the Lean names for the henselization as a decomposition field, for the immediacy, for Hensel's lemma in the henselization, and for the minimality `Singularity.henselizationOver_le`.
+- The first claim of Corollary 10.9.7, part 2, is proved in Lean for a pCs indexed by $\mathbb{N}$ (PR #730), and for a pCs indexed by any totally ordered set with no largest element (PR #770). The other statements of this section are not in Lean. Volume 3, Section 3.4 lists the Lean names for the henselization as a decomposition field, for the immediacy, for Hensel's lemma in the henselization, and for the minimality `Singularity.henselizationOver_le`.
 
 ### Notes and references
 
