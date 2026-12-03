@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.9.2] - 2026-12-03
+
 ### Added
 
 - Volume 9, Chapter 10 (The step of transcendental type): a new chapter that writes Theorem 3.58.7 and its proof for students. Section 10.1 states Theorem 10.1.1 (M goes up along a step of transcendental type) and compares it with `Singularity.PropertyMPseudoLimitStep`, which is stated and not proved in Lean. Section 10.2 gives states, monomials and M with the rules (U), (C) and (D). Section 10.3 proves the Taylor formula for Hasse derivatives, the lemma of Kaplansky in the Hasse form and the facts on approximation types. Section 10.4 proves the Taylor bound (Lemma 10.4.1) and a variant with a free choice of the center and the scale. Section 10.5 proves that $R[X]_{(\mathfrak{m}, X)}$ is regular of dimension $d + 1$ and all the properties of the state of Lemma 3.45.17 for $s = 1$, and it fills in the parts of the proof of Lemma 3.45.17 that were left out. Section 10.6 gives the proof, with the place where each hypothesis is used. Section 10.7 checks Test 1, Example 3.58.11, Test 2 with the line where the proof stops, the other order and the towers, with all the numbers. Sections 10.2 to 10.7 have exercises with hints. The step of algebraic type stays open. These are results of this project with no outside reader.
