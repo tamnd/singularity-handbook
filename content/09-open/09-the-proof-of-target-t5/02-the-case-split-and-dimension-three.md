@@ -157,7 +157,7 @@ Section 9.3 comes back to this field (Example 9.3.8). There we see that $t_2 = w
 - Proposition 9.2.1 is a result of this project with the cited input of Theorem 3.47.2. Its second proof uses Target T4, which is Theorem 3.57.5 and Corollary 3.57.6 of the chapter on the complete case over the first level.
 - Lemma 9.2.2, Proposition 9.2.3, Theorem 9.2.4 and Examples 9.2.6 and 9.2.7 are results of this project. Their proofs in this section have not had an outside reading.
 - Remark 9.2.5 has the cited input [KK09, Theorem 1.5] and Theorem 3.48.7.
-- Target T4 is the Lean proposition `Singularity.PropertyMCompleteFirstLevel`. It is proved in Lean for each prime $p$, in the form with the element of the first level in $F$ (`Singularity.T4Final.propertyMCompleteFirstLevel_holds`, tamnd/singularity-lean#PRNUM, Section 8.10). No statement of this section is proved in Lean.
+- Target T4 is the Lean proposition `Singularity.PropertyMCompleteFirstLevel`. It is proved in Lean for each prime $p$, in the form with the element of the first level in $F$ (`Singularity.T4Final.propertyMCompleteFirstLevel_holds`, tamnd/singularity-lean#PRNUM, Section 8.10) and in the closure form, with this element in a valued field over $F$ (`Singularity.T4Final.propertyMCompleteFirstLevelClosure_holds`, tamnd/singularity-lean#768 and tamnd/singularity-lean#PRNUM). No statement of this section is proved in Lean.
 - No outside expert has read this section.
 
 ### Notes and references
