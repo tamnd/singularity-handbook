@@ -232,7 +232,7 @@ The condition (*) says that the support of $\sigma(z)$ comes close to the hyperp
 
 This statement is not in Lean.
 
-Status: result of this project, not in a journal. No outside referee has read this proof. It uses no cited input beyond the text of this chapter, Example 11.2.11 and the proof of Theorem 11.15.7.
+Status: result of this project, not in a journal. No outside referee has read this proof. It does not use Proposition 11.15.6, so it does not rest on [Kuh10] or [Kap42]. It uses Volume 5, Lemma 4.5.1, through Lemma 11.15.3, the density of $\mathbb{Z}\gamma_1 + \mathbb{Z}\gamma_2$ from the proof of Theorem 11.15.7, the fact quoted in Example 11.2.11 that $k((t))$ has infinite transcendence degree over $k(t)$, and, through Theorem 11.16.9, the facts of [Mat] that Lemma 11.14.3, Lemma 11.14.6 and Proposition 11.14.10 use.
 
 *Proof.* Part 1. The numbers $m_j$ exist, because only finitely many $\beta \in \mathbb{N}^r$ have $\beta \cdot \gamma \le j + 1$. The group $\mathbb{Z}\gamma_1 + \mathbb{Z}\gamma_2$ is dense in $\mathbb{R}$, by the proof of Theorem 11.15.7. So the interval $(j, j + 1)$ contains infinitely many values $\beta \cdot \gamma$ with $\beta \in \mathbb{Z}^r$, and each value comes from one $\beta$, because the $\gamma_i$ are linearly independent. Only finitely many $\beta \in \mathbb{Z}^r$ have $|\beta| < N_j$. So we can choose $\beta_j$ by induction on $j$. Each $\beta \in \mathbb{N}^r$ with $\beta \cdot \gamma \le j + 1$ has $|\beta| \le m_j < N_j$, so $\beta_j \notin \mathbb{N}^r$.
 
@@ -309,9 +309,10 @@ This statement is not in Lean.
 
 - Lemma 11.16.2, Proposition 11.16.3 and Lemma 11.16.7 are proved here in full. They are elementary, and we do not claim that they are new.
 - Lemma 11.16.4, Theorem 11.16.5, Theorem 11.16.6, Corollary 11.16.8, Theorem 11.16.9 and Theorem 11.16.10 are results of this project, proved here in full. Result of this project, not in a journal. No outside referee has read this proof.
-- Corollary 11.16.8, part 1, rests on Proposition 11.15.6, and so on [Kuh10, Theorem 1.1], [Kap42, Theorem 3] and [Kuh-book]. The other statements do not use these inputs. Theorem 11.16.10 uses no cited input beyond the chapter.
+- Corollary 11.16.8, part 1, rests on Proposition 11.15.6, and so on [Kuh10, Theorem 1.1], [Kap42, Theorem 3] and [Kuh-book]. The other statements do not use these inputs. Theorem 11.16.9 and Theorem 11.16.10 use [Mat] through Lemma 11.14.3, Lemma 11.14.6 and Proposition 11.14.10, and Theorem 11.16.10 uses the fact quoted in Example 11.2.11 for the existence of $\phi$.
 - Theorem 11.16.10 answers Problem 11.15.10 in the negative. Theorem 11.16.6 replaces it by an exact criterion.
 - Problems 11.16.11 and 11.16.12 are open in this handbook.
+- A referee check of this section read each proof, both examples and the solutions of the exercises again. It checked that the pair of Theorem 11.16.10 is in $\mathcal{C}(r + 1, k)$ with $s = 1$, that its value group is $\bigoplus_i\mathbb{Z}\gamma_i$ and no larger group, that it is in the complete case, and that "no arc chart" holds for each model and each choice of parameters, because Theorem 11.16.9 starts from an arbitrary arc chart. It checked that Theorem 11.16.10 agrees with Corollary 11.15.4, which gives only the converse direction, and with Proposition 11.15.6. It found no error in the numbered statements. It corrected the list of minimal elements in the solution to Exercise 11.16.2, and it made the standing of Theorem 11.16.10 precise: it rests on [Mat] and on the fact of Example 11.2.11. This check is part of this project. It is not an outside referee.
 - Examples 11.16.13 and 11.16.14 are elementary computations, checked by hand.
 - Nothing in this section is in Lean. Definition 3.45.4 of a dense subfield, which Lemma 11.16.4 and Theorem 11.16.5 use, is in Lean as `Singularity.DenseSubfield`. The lattice lemma, which Lemma 11.16.2, part 4, uses, is in Lean as `Singularity.latticeLemma`.
 
@@ -319,9 +320,9 @@ This statement is not in Lean.
 
 - [Kap42] I. Kaplansky, Maximal fields with valuations, Duke Math. J. 9 (1942), 303-321. Used: Theorem 3, through Proposition 11.15.6, in Corollary 11.16.8, part 1.
 - [Kuh10] F.-V. Kuhlmann, Elimination of ramification I: the generalized stability theorem, Trans. Amer. Math. Soc. 362 (2010), 5697-5727. Used: Theorem 1.1, through Proposition 11.15.6, in Corollary 11.16.8, part 1.
-- [Kuh-book] F.-V. Kuhlmann, Valuation Theory, book in preparation. Used: through Proposition 11.15.6, in Corollary 11.16.8, part 1.
+- [Kuh-book] F.-V. Kuhlmann, Valuation Theory, book in preparation. Used: through Proposition 11.15.6, in Corollary 11.16.8, part 1. Used: the transcendence degree of $k((t))$ over $k(t)$, through Example 11.2.11, in Theorem 11.16.10, part 2.
 - [KK09] H. Knaf and F.-V. Kuhlmann, Every place admits local uniformization in a finite extension of the function field, Adv. Math. 221 (2009). Mentioned: Theorem 1.5, the complete case, through Theorem 2.7.7. The pairs of Theorem 11.16.10 are in the complete case.
-- [Mat] H. Matsumura, Commutative Ring Theory, Cambridge University Press, 1986. Used: Section 14, regular local rings, in Theorem 11.16.5. Sections 25 and 26, the exact sequence of differentials, $p$-bases and the criterion of separability by differentials, in Lemma 11.16.4 and Theorem 11.16.6.
+- [Mat] H. Matsumura, Commutative Ring Theory, Cambridge University Press, 1986. Used: Section 14, regular local rings, in Theorem 11.16.5. Sections 25 and 26, the exact sequence of differentials, $p$-bases and the criterion of separability by differentials, in Lemma 11.16.4 and Theorem 11.16.6. Sections 7, 8, 14 and 29, through Lemma 11.14.3, Lemma 11.14.6 and Proposition 11.14.10, in Theorem 11.16.9 and Theorem 11.16.10.
 - [CP08] V. Cossart and O. Piltant, Resolution of singularities of threefolds in positive characteristic I, J. Algebra 320 (2008). Mentioned: local uniformization holds for the pairs of Theorem 11.16.10 with $r = 2$.
 - [CP09] V. Cossart and O. Piltant, Resolution of singularities of threefolds in positive characteristic II, J. Algebra 321 (2009). Mentioned with [CP08].
 - Series with support in a translate of a rational cone of positive values are a standard tool for power series in several variables. We do not cite a source for Proposition 11.16.3, and we do not claim that it is new.

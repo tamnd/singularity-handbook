@@ -343,7 +343,7 @@ This statement is not in Lean.
 - Lemmas 11.14.1, 11.14.3 and 11.14.4 are proved here in full. They are elementary, and we do not claim that they are new.
 - Lemmas 11.14.6, 11.14.7 and 11.14.8, Theorem 11.14.9, Proposition 11.14.10, Corollary 11.14.11, Theorem 11.14.12, Corollary 11.14.13 and Proposition 11.14.14 are results of this project, proved here in full. Result of this project, not in a journal. No outside referee has read this proof. Theorem 11.14.12 rests on [KK09, Theorem 1.5] through Proposition 11.9.2, part 2.
 - Theorem 11.14.12 proves Problem 11.6.5 for the pairs with $\Gamma \cong \mathbb{Z}$, in each dimension. Corollary 11.14.13 proves a part of Problem 11.13.13.
-- Problem 11.14.16 is open in this handbook. Problem 11.14.15 is false in general, by Corollary 11.15.8, and its corrected form is Problem 11.15.10.
+- Problem 11.14.16 is open in this handbook. Problem 11.14.15 is false in general, by Corollary 11.15.8, and its corrected form is Problem 11.15.10, which Theorem 11.16.10 answers in the negative.
 - Examples 11.14.17 and 11.14.18 are elementary computations, checked by hand.
 - A referee check of this section read each proof, both examples and the solutions of the exercises again. It found no mathematical error. It made three small additions to the examples: the term $pt^pv = 0$ in Example 11.14.17, the transcendence of $\varphi$ in Example 11.14.18, and the remark that no monomial chart alone makes $J(f)$ principal there. This check is part of this project. It is not an outside referee.
 - Nothing in this section is in Lean. The lattice lemma is in Lean as `Singularity.latticeLemma`.
