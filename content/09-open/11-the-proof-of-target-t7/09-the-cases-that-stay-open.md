@@ -10,7 +10,7 @@ reviewed_by: []
 
 Sections 11.7 and 11.8 prove Target T7 in the cells 1, 2 and 3, and the form M of Target T7 in the cell 3 and for $n \le 3$. This section treats what is left: the cells 4 and 5, the monomial Jacobian statement $\mathrm{MJ}(n, k)$, a good ring of the field $K_0$ of the tower, and Problem 2.8.19 outside the cell 3. For each of them we say what is missing, what is known, and what the smallest open statement is. We prove two small positive results. The pairs with a discrete value group satisfy Target T7 in each dimension. For $n = 4$, Target T7$^{\mathrm{rc}}$ in the cells 4 and 5 is equivalent to the kernels K2 and K3 of Section 2.7. A table at the end lists the cells and what this chapter proves in each.
 
-We say it plainly: Target T7 for $n = 4$ in the cells 4 and 5 is open. This holds apart from the tame part of the cell 4, where it rests on a claim, and apart from the pairs with a discrete value group. This section does not change that.
+We say it plainly: Target T7 for $n = 4$ in the cells 4 and 5 is open. This holds apart from the tame part of the cell 4, where Corollary 11.12.3 proves it from Theorem 5.1.1, which is a claim by its Status, and apart from the pairs with a discrete value group. This section does not change that.
 
 ### The setting
 
@@ -77,13 +77,13 @@ So Target T7$^{\mathrm{rc}}$ for $n = 4$ is as hard as K2 and K3 together. By Th
 
 **Proposition 11.9.4 (the tame part of the cell 4, from Theorem 5.1.1).** Let $n \ge 4$. Assume Theorem 5.1.1. Then each pair of the tame part of the cell 4 has local uniformization and the property M. T7, T7$^{\mathrm{rc}}$ and T7$^{\mathrm{M}}$ hold in the tame part of the cell 4.
 
-This statement is not in Lean. The two forms of Theorem 5.1.1 are the propositions `Singularity.LocalUniformizationTameCorankOne p r` and `Singularity.PropertyMTameCorankOne p r`. Both are stated and not proved in Lean.
+This statement is not in Lean. The two forms of Theorem 5.1.1 are the propositions `Singularity.LocalUniformizationTameCorankOne p r` and `Singularity.PropertyMTameCorankOne p r`. Both are stated in Lean. The theorems `Singularity.T2Assembly.localUniformizationTameCorankOne_of_hypotheses` and `Singularity.T2Assembly.propertyMTameCorankOne_of_hypotheses` derive them from inputs that have Lean proofs on the main branch for a prime $p$ (Remark 11.12.5). No theorem on the main branch states them as proved.
 
-Status: a conditional statement. Its proof is short. Its hypothesis, Theorem 5.1.1, is a result of this project with a written proof that no outside expert has read, and the reader must treat it as a claim. So we do not count T7 in the tame part of the cell 4 as proved.
+Status: a conditional statement. Its proof is short. Its hypothesis, Theorem 5.1.1, is a result of this project with a written proof that no outside expert has read, and the reader must treat it as a claim. Corollary 11.12.3 replaces this proposition. It has no hypothesis, and it uses Theorem 5.1.1 as a cited result. So T7 in the tame part of the cell 4 is proved from Theorem 5.1.1, which is a claim by its Status, and it has the standing of Theorem 5.1.1.
 
-*Proof.* A pair of the tame part of the cell 4 is in the Setting with $m = n - 1$ and $\dim_{\mathbb{F}_p}\Gamma/p\Gamma = m$ (Lemma 11.8.1). Theorem 5.1.1 gives M and local uniformization. Theorem 11.1.8, part 2, for the tame part gives T7 and T7$^{\mathrm{rc}}$. Corollary 11.8.9, part 1, gives T7$^{\mathrm{M}}$. $\square$
+*Proof.* A pair of the tame part of the cell 4 is in the Setting with $m = n - 1$ and $\dim_{\mathbb{F}_p}\Gamma/p\Gamma = m$ (Lemma 11.8.1). Theorem 5.1.1 gives M and local uniformization. Theorem 11.1.8, part 2, for the tame part gives T7 and T7$^{\mathrm{rc}}$. Theorem 11.12.2, part 2, which replaces Corollary 11.8.9, part 1, gives T7$^{\mathrm{M}}$. $\square$
 
-What is missing in the tame part is an outside reading of Theorem 5.1.1, not a new idea. The written proof does not use Section 3.47 or Proposition 3.50.7 (the status of Theorem 5.1.1).
+Corollary 11.12.3 gives the same conclusion with no hypothesis, and adds a good ring on each pair. What is missing in the tame part is an outside reading of Theorem 5.1.1, not a new idea. The written proof does not use Section 3.47 or Proposition 3.50.7 (the status of Theorem 5.1.1).
 
 ### The wild part of the cell 4
 
@@ -125,7 +125,7 @@ The smallest open statement. T5-R in the cell 4 of Chapter 9 with $m = 2$: the p
 
 ### The monomial Jacobian statement
 
-**Remark 11.9.7 (MJ in the open cells).** Problem 11.6.5, $\mathrm{MJ}(n, k)$, is open for $n \ge 4$, and the handbook does not check it for $n = 2$ and $n = 3$. By Corollary 11.6.4, part 2, MJ in a cell gives local uniformization and Target T7 in the cell. In the cells 2 and 3 these conclusions are known by Theorems 11.7.4 and 11.7.5, so MJ there gives nothing new. In the tame part of the cell 4, MJ would give a proof that does not rest on Theorem 5.1.1. The smallest case where MJ would give a new result is the wild part of the cell 4 with $n = 4$: by Theorem 11.9.3, part 2, it would give the half of T3($3$) on local uniformization. Section 11.6 shows the obstacles: the equality $J_{D'}(f) = J_D(f)R_1$ of Lemma 11.6.6 holds for blow-ups of strata, and for other centers the inclusion can be strict, a blow-up of another center can make a principal ideal not principal (Example 11.6.7), and in case D no decomposition of $f$ is a best approximation by $p$-th powers (Lemma 11.6.8).
+**Remark 11.9.7 (MJ in the open cells).** Problem 11.6.5, $\mathrm{MJ}(n, k)$, is open for $n \ge 4$, and the handbook does not check it for $n = 2$ and $n = 3$. By Corollary 11.6.4, part 2, MJ in a cell gives local uniformization and Target T7 in the cell. In the cells 2 and 3 these conclusions are known by Theorems 11.7.4 and 11.7.5, so MJ there gives nothing new. In the tame part of the cell 4, Corollary 11.12.3 proves these conclusions from Theorem 5.1.1, which is a claim by its Status, and MJ would give a proof that does not rest on Theorem 5.1.1. The smallest case where MJ would give a new result is the wild part of the cell 4 with $n = 4$: by Theorem 11.9.3, part 2, it would give the half of T3($3$) on local uniformization. Section 11.6 shows the obstacles: the equality $J_{D'}(f) = J_D(f)R_1$ of Lemma 11.6.6 holds for blow-ups of strata, and for other centers the inclusion can be strict, a blow-up of another center can make a principal ideal not principal (Example 11.6.7), and in case D no decomposition of $f$ is a best approximation by $p$-th powers (Lemma 11.6.8).
 
 This statement is not in Lean.
 
@@ -137,7 +137,7 @@ Status: open. This statement is not in Lean.
 
 What is missing. Theorem 11.1.5 gives a regular center of $w$ on an affine model of $L$, and so a regular center of $\nu$ on $K_0$ (Proposition 11.1.6, part 2). A good ring needs more: parameters $x_1, \dots, x_m$ whose values are linearly independent over $\mathbb{Q}$. We do not know how to get them from a regular center. By Proposition 11.8.4, part 2, the problem is the same as M($L$), and $L$ is a wild field of the Setting (Propositions 11.2.6 and 11.8.4, part 1). So the problem is a case of T3($m$), the half on M.
 
-What is known. A good ring of $K_0$ exists when $\Gamma_F$ is finitely generated or $m \le 2$ (Theorem 11.8.8, part 3), and, given Theorem 5.1.1, when $F$ is tame. With a good ring of $K_0$ and T7$^{\mathrm{M}}$ along the tower, Proposition 11.8.5, part 3, gives M($F$).
+What is known. A good ring of $K_0$ exists when $\Gamma_F$ is finitely generated or $m \le 2$ (Theorem 11.8.8, part 3). It exists when $F$ is tame, with the standing of Theorem 5.1.1, which is a claim by its Status: then $K_0$ is in the Setting by Proposition 11.8.4, part 1, and it is tame by Lemma 11.8.1, part 4, along the tower $K_0 = M_0 \subsetneq \dots \subsetneq M_r = F$, and Theorem 11.12.2, part 1, gives a good ring of $K_0$. With a good ring of $K_0$ and T7$^{\mathrm{M}}$ along the tower, Proposition 11.8.5, part 3, gives M($F$).
 
 The smallest open statement. M($L$) for one wild field $L$ of the Setting with $m = 3$ and $d(L) = 4$, as in Problem 11.9.5.
 
@@ -151,7 +151,7 @@ This is Problem 2.8.19 for the fields where Section 11.8 does not solve it. By T
 
 What is missing. A tool that moves the property M across a purely inseparable immediate step. Lemma 3.45.8 and Theorem 3.45.12 do not apply (Remark 11.8.10).
 
-What is known. Problem 2.8.19 holds when $\Gamma_E$ is finitely generated (Theorem 11.8.8, part 1), when $m \le 2$ (Theorem 11.8.8, part 2), over a rational base with $\Gamma = \bigoplus_i\mathbb{Z}\nu(u_i)$ (Proposition 11.8.6), and, given the claims of Corollary 11.8.9, when $E$ is tame or $d(E') \le m$.
+What is known. Problem 2.8.19 holds when $\Gamma_E$ is finitely generated (Theorem 11.8.8, part 1), when $m \le 2$ (Theorem 11.8.8, part 2), over a rational base with $\Gamma = \bigoplus_i\mathbb{Z}\nu(u_i)$ (Proposition 11.8.6), when $E$ is tame, by Theorem 11.12.2, part 2, with the standing of Theorem 5.1.1, which is a claim by its Status, and, given the claim of Corollary 11.8.9, part 2, when $d(E') \le m$.
 
 The smallest open statement. Problem 11.9.9 with $m = 3$ and $d(E') = 4$. Note that $d(E') = d(E)$, because the completion of $E'$ is a finite extension of the completion of $E$, and a finite extension keeps the $p$-degree (Exercise 3).
 
@@ -165,12 +165,12 @@ The table lists the cells of Definition 11.1.4 and what this chapter proves in e
 | 1 | $n \in \{2, 3\}$ | known [Abh56s], [CP08], [CP09] | known, with Theorem 11.1.8 | proved for $s = 1$ from Theorem 3.48.7 | Theorem 11.7.3, Theorem 11.8.8 |
 | 2 | $n \ge 4$, $s = 0$ | known [KK05] | known, each step in case R | (not defined) | Theorem 11.7.4 |
 | 3 | $n \ge 4$, $s = 1$, $\Gamma$ finitely generated | proved from Theorem 4.1.3, also in Lean | proved from Theorem 4.1.3 | proved from Theorem 4.1.3 | Theorem 11.7.5, Theorem 11.8.8 |
-| 4, tame | $s = 1$, $\Gamma$ not finitely generated, $\dim\Gamma/p\Gamma = n - 1$ | claim (Theorem 5.1.1) | claim | claim | Proposition 11.9.4, Corollary 11.8.9 |
+| 4, tame | $s = 1$, $\Gamma$ not finitely generated, $\dim\Gamma/p\Gamma = n - 1$ | claim (Theorem 5.1.1) | claim | claim | Corollary 11.12.3, Theorem 11.12.2 |
 | 4, wild | $s = 1$, $\dim\Gamma/p\Gamma < n - 1$ | open (T3) | open; for $n = 4$, T7$^{\mathrm{rc}}$ is equivalent to the half of T3($3$) on local uniformization | open (Problem 11.9.9) | Theorem 11.9.3, Problem 11.9.5 |
 | 5 | $s \ge 2$, $\Gamma \cong \mathbb{Z}$ | known [KK09] | known, with Proposition 11.9.2 | (not defined) | Proposition 11.9.2 |
 | 5 | $s \ge 2$, other $\Gamma$ | open (K3 for $n = 4$); parts are known or claims | open; for $n = 4$, T7$^{\mathrm{rc}}$ is equivalent to K3 | (not defined) | Theorem 11.9.3, Problem 11.9.6 |
 
-In the cells 2, 3 and 5 with $\Gamma \cong \mathbb{Z}$ the proofs of Target T7 do not use its hypothesis: they prove local uniformization above the step directly. In no cell does this chapter prove a step from local uniformization below to local uniformization above that uses the hypothesis below. In the cell 4 for $n = 4$, apart from the tame part as a claim, and in the cell 5 for $n = 4$, apart from $\Gamma \cong \mathbb{Z}$, Target T7 is open.
+In the cells 2, 3 and 5 with $\Gamma \cong \mathbb{Z}$ the proofs of Target T7 do not use its hypothesis: they prove local uniformization above the step directly. In no cell does this chapter prove a step from local uniformization below to local uniformization above that uses the hypothesis below. In the cell 4 for $n = 4$, apart from the tame part, where Corollary 11.12.3 proves it from Theorem 5.1.1, which is a claim by its Status, and in the cell 5 for $n = 4$, apart from $\Gamma \cong \mathbb{Z}$, Target T7 is open.
 
 ### Worked examples
 
@@ -189,7 +189,7 @@ In the cells 2, 3 and 5 with $\Gamma \cong \mathbb{Z}$ the proofs of Target T7 d
 ### What this section does not prove
 
 - It does not prove Target T7 in the wild part of the cell 4 or in the cell 5 for $n = 4$, apart from the pairs with $\Gamma \cong \mathbb{Z}$. Theorem 11.9.3 shows that T7$^{\mathrm{rc}}$ in these cases is equivalent to the half of T3($3$) on local uniformization (the wild part) and to the open kernel K3.
-- It does not prove Theorem 5.1.1, so T7 in the tame part of the cell 4 is a claim.
+- It does not prove Theorem 5.1.1. Corollary 11.12.3 proves T7 in the tame part of the cell 4 from Theorem 5.1.1, so T7 there has the standing of Theorem 5.1.1, a claim by its Status.
 - It does not prove $\mathrm{MJ}(n, k)$ for any $n \ge 2$.
 - It does not prove that the complete case is closed under steps.
 - It does not give a good ring of $K_0$ for the wild fields, and it does not solve Problem 2.8.19 for them.
@@ -200,11 +200,11 @@ In the cells 2, 3 and 5 with $\Gamma \cong \mathbb{Z}$ the proofs of Target T7 d
 - Lemma 11.9.1 is proved in this handbook.
 - Proposition 11.9.2 is proved in this handbook from [KK09, Theorem 1.5].
 - Theorem 11.9.3 is proved in this handbook as bookkeeping. Its part 4 uses Theorem 4.1.3. Its right sides, K2 and K3, are open, so it proves no case of Target T7.
-- Proposition 11.9.4 is conditional on Theorem 5.1.1, a claim.
+- Proposition 11.9.4 is conditional on Theorem 5.1.1, a claim. Corollary 11.12.3 replaces it, with the standing of Theorem 5.1.1.
 - Problems 11.9.5, 11.9.6, 11.9.8 and 11.9.9 are open.
 - Remark 11.9.7 reports the status of Problem 11.6.5, which is open for $n \ge 4$.
 - Example 11.9.11 uses Corollary 6.10.17, a claim.
-- Nothing in this section is in Lean. Target T7 for $n = 4$, the wild part of the cell 4, the tame part of the cell 4, (UP$_m$), T5-R and T9 are stated in Lean as propositions, and none of them has a proof there.
+- Nothing in this section is in Lean. Target T7 for $n = 4$, the wild part of the cell 4, (UP$_m$), T5-R and T9 are stated in Lean as propositions, and none of them has a proof there. The two Lean forms of Theorem 5.1.1, which give the tame part of the cell 4, are stated too. Each of their inputs has a Lean proof on the main branch for a prime $p$, and no theorem on the main branch states them as proved (Remark 11.12.5).
 
 ### Notes and references
 
