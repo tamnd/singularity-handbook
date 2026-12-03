@@ -149,7 +149,7 @@ Status: an assembly of Proposition 11.7.2 and Theorems 11.7.3, 11.7.4 and 11.7.5
 - Proposition 11.7.2 is proved in full from quoted standard facts. Part 2 is in Lean for each valuation of a function field of transcendence degree at most 1.
 - Theorem 11.7.3 is a theorem of the literature, with the step of Theorem 11.1.8, part 2.
 - Theorem 11.7.4 is a theorem of the literature [KK05, Theorem 1.1], with the steps of Lemma 11.7.1 and Theorem 11.1.8, part 2.
-- Theorem 11.7.5 is proved here from Theorem 4.1.3, a result of this project that no outside expert has read. Its local uniformization part is in Lean.
+- Theorem 11.7.5 is proved here from Theorem 4.1.3, a result of this project that no outside expert has read. Its parts on local uniformization and on the property M of a pair with $s = 1$ and a finitely generated value group are in Lean (Theorems 4.8.1 and 4.8.24).
 - Corollary 11.7.6 is an assembly with the status of its parts.
 - Examples 11.7.7 to 11.7.9 are computed by hand.
 

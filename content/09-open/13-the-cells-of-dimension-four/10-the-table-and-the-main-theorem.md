@@ -145,7 +145,7 @@ Lean: this statement is not in Lean as one theorem. In the Lean proof of Theorem
 2. Proposition 13.5.5 (arrow (a), Proposition 3.43.8) and Lemma 3.43.4 (arrow (b)). Both are results of this project. Section 13.4 proves arrow (b) in full, and Section 13.5 proves arrow (a), with the gluing lemma, Lemma 13.5.2 (Lemma 3.43.5), and Theorem 13.5.6 (Theorem 3.43.9).
 3. Theorem 13.7.5, or [KK05, Theorem 1.1], for the cell $(4, 0)$.
 4. [KK09, Theorem 1.5] for the complete case, with Proposition 13.8.3.
-5. Theorem 4.1.1 for the finitely generated part of the cell $(3, 1)$. It is a claim of this project with a written proof and no outside reading. Its part on local uniformization is proved in Lean.
+5. Theorem 4.1.1 for the finitely generated part of the cell $(3, 1)$. It is a claim of this project with a written proof and no outside reading. Its parts on local uniformization and on the property M are proved in Lean.
 6. [Zar40] for $p = 0$.
 7. Conjectures 2.7.11 and 2.7.12, which are open.
 
