@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.13.0] - 2026-12-04
+
 ### Added
 
 - Volume 9, Chapter 11 (The proof of Target T7): Section 11.18 (The contact under blow-ups). If $f$ lies in the $N$-th power of the maximal ideal, then $\min(\lceil\beta_0/2\rceil, \beta_1) \ge \lceil N/2\rceil$ for each regular system of parameters (Proposition 11.18.1), so Problem 11.17.7 for all $f$ above $A$ needs an unbounded contact above $A$ (Corollary 11.18.2). A valuation of $k(x, y)$ with the value group $\mathbb{Z}[1/2]$, $\nu(y) = 2$ and $\nu(x) = 5$, built from an explicit sequence of quadratic transforms, has contact at most $5/2$ on every regular model above $k[x, y]$ (Theorem 11.18.7), so the statement of Problem 11.17.7 is false for $f = xy^4$ (Corollary 11.18.8). The obstruction is to the method, not to $\mathrm{MJ}$, which Theorem 11.11.9 gives for this pair. Problem 11.18.9 asks when the contact is unbounded. Exercises with solutions in Section 11.20, and updated status lists in Sections 11.9, 11.10, 11.17 and the introduction of Chapter 11. Result of this project, not in a journal. No outside referee has read this proof.
