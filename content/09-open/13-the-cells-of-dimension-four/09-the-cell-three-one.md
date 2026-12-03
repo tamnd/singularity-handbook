@@ -72,7 +72,7 @@ The first part of the cell is the case $n = 4$ of Target T1. We state Theorem 4.
 
 Status: a result of this project with cited input, listed in the Status line of Theorem 4.1.1. The proof is in Chapter 4. It is not in a journal, and no outside expert has read it. Until an outside reading, the reader must treat it as a claim with a written proof and not as an accepted theorem (Status line of Theorem 4.1.1). Its part on local uniformization is proved in Lean (below).
 
-Lean: the part on local uniformization, for each $n = r + 1$ and each prime $p$, is the statement `Singularity.LocalUniformizationDefectOneFinitelyGenerated p r`. It is proved as `Singularity.T1Proof.localUniformizationDefectOneFinitelyGenerated_holds`. The Lean statement asks for a finitely generated group of rational rank $r$ instead of $\mathbb{Z}^{n-1}$. The two forms agree by Lemma 13.9.1, part 2. The property M is not part of this Lean statement.
+Lean: the part on local uniformization, for each $n = r + 1$ and each prime $p$, is the statement `Singularity.LocalUniformizationDefectOneFinitelyGenerated p r`. It is proved as `Singularity.T1Proof.localUniformizationDefectOneFinitelyGenerated_holds`. The Lean statement asks for a finitely generated group of rational rank $r$ instead of $\mathbb{Z}^{n-1}$. The two forms agree by Lemma 13.9.1, part 2. The property M is not part of this Lean statement. It is the separate statement `Singularity.PropertyMDefectOneFinitelyGenerated p r`, proved for each prime $p$ as `Singularity.T1PropertyM.propertyMDefectOneFinitelyGenerated_holds` (tamnd/singularity-lean#712, Theorem 4.8.24).
 
 *Proof.* This is Theorem 4.1.1. Lemma 4.1.4 reduces it to Theorem 4.1.3 with $m = n - 1$, and Chapter 4 proves Theorem 4.1.3. $\square$
 
@@ -80,7 +80,7 @@ Lean: the part on local uniformization, for each $n = r + 1$ and each prime $p$,
 
 Status: a consequence of Theorem 4.1.1, with its status.
 
-Lean: `Singularity.T1Proof.localUniformizationDefectOneFinitelyGeneratedFour_holds`, the case $r = 3$, for local uniformization. It is proved.
+Lean: `Singularity.T1Proof.localUniformizationDefectOneFinitelyGeneratedFour_holds`, the case $r = 3$, for local uniformization. It is proved. The property M for $r = 3$ is `Singularity.T1PropertyM.propertyMDefectOneFinitelyGeneratedFour_holds` (tamnd/singularity-lean#712). It is proved.
 
 *Proof.* By Lemma 13.9.3, part 1, $\Gamma \cong \mathbb{Z}^3$. By Lemma 13.9.2, $\kappa_\nu = k$, and $\nu$ has rank one. So $\nu$ satisfies the hypotheses of Theorem 13.9.4 with $n = 4$, since $\mathbb{Z}^3 = \mathbb{Z}^{n-1}$. Theorem 13.9.4 gives the property M and local uniformization. $\square$
 
@@ -196,7 +196,7 @@ Lean: this example is not in Lean.
 ### Status
 
 - Lemmas 13.9.1, 13.9.2 and 13.9.3 are elementary and proved here.
-- Theorem 13.9.4 is Theorem 4.1.1, a result of this project with cited input and no outside reading. Until an outside reading it is a claim with a written proof. Its part on local uniformization is proved in Lean.
+- Theorem 13.9.4 is Theorem 4.1.1, a result of this project with cited input and no outside reading. Until an outside reading it is a claim with a written proof. Its part on local uniformization and its part on the property M are proved in Lean for each prime $p$ (tamnd/singularity-lean#667 and #712).
 - Corollary 13.9.5 follows from Theorem 4.1.1. Its Lean form is proved.
 - Conjecture 13.9.6 (kernel K2) is open.
 - Theorems 13.9.7 and 13.9.8 are claims of this project with written proofs and no outside reading. Part 2 of Theorem 13.9.8 assumes the open statement (UP$_3$), and it rests on [Tem13, Theorem 3.2.6] and [KK05, Theorem 3.4] through Theorem 7.4.19.

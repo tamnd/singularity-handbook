@@ -14,7 +14,7 @@ This section will change when the Lean boxes of tamnd/singularity-lean#687 land.
 
 ### Conventions
 
-The state that this section describes is the commit `21693eb` of the branch `main` of tamnd/singularity-lean, of 2026-12-03, after the pull requests #691 (boxes B2 and B3), #693 (box B1) and #703 (boxes B0 and B10). The later commits up to the release 0.5.2 (#707) do not change the files of Target T6. A number like #703 is a pull request of tamnd/singularity-lean. A file `Valuation/T6Statements.lean` is the file `Singularity/Valuation/T6Statements.lean` of that project. Each Lean name is written with its full namespace.
+The state that this section describes is the commit `21693eb` of the branch `main` of tamnd/singularity-lean, of 2026-12-03, after the pull requests #691 (boxes B2 and B3), #693 (box B1) and #703 (boxes B0 and B10). The later commits up to the release 0.5.2 (#707) do not change the files of Target T6. The two rows on the property M of Target T1 were read from main after #712 (release 0.5.3), which adds `Valuation/T1PropertyM.lean`. A number like #703 is a pull request of tamnd/singularity-lean. A file `Valuation/T6Statements.lean` is the file `Singularity/Valuation/T6Statements.lean` of that project. Each Lean name is written with its full namespace.
 
 Each Lean statement in this section has one of four states.
 
@@ -238,7 +238,9 @@ The table lists each numbered statement of Sections 13.1 to 13.11 that has a Lea
 | 13.9.1, parts 2 and 3 | `Singularity.nonempty_valueGroup_linearEquiv_fin`, `Singularity.isIndependentModP_of_linearEquiv` | `Valuation/DefectOneFinitelyGenerated.lean`, `Valuation/TameCorankOne.lean` | proved on main |
 | 13.9.2, one step | `Singularity.residueTrdeg_eq_zero_of_surjective` | `Valuation/DefectOneFinitelyGenerated.lean` | proved on main |
 | 13.9.4 | `Singularity.T1Proof.localUniformizationDefectOneFinitelyGenerated_holds` | `Valuation/T1Proof.lean` | proved on main |
+| 13.9.4, the property M | `Singularity.T1PropertyM.propertyMDefectOneFinitelyGenerated_holds` | `Valuation/T1PropertyM.lean` | proved on main (tamnd/singularity-lean#712) |
 | 13.9.5 | `Singularity.T1Proof.localUniformizationDefectOneFinitelyGeneratedFour_holds` | `Valuation/T1Proof.lean` | proved on main |
+| 13.9.5, the property M | `Singularity.T1PropertyM.propertyMDefectOneFinitelyGeneratedFour_holds` | `Valuation/T1PropertyM.lean` | proved on main (tamnd/singularity-lean#712) |
 | 13.9.6 | `Singularity.LocalUniformizationDefectOneNotFinitelyGenerated` (kernel K2) | `Valuation/T6Statements.lean` | open hypothesis |
 | 13.9.7 | `Singularity.LocalUniformizationTameCorankOne` | `Valuation/TameCorankOne.lean` | open hypothesis; `Singularity.T2Assembly.localUniformizationTameCorankOne_of_hypotheses` proves it on main from `Singularity.T2Assembly.T2Hypotheses` and Target T1 |
 | 13.9.8 | `Singularity.LocalUniformizationWildCorankOne`, `Singularity.StepByPthRootProblem` | `Valuation/TameCorankOne.lean`, `Valuation/StepByPthRoot.lean` | open hypotheses |

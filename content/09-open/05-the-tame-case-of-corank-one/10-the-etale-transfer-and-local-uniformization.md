@@ -45,7 +45,7 @@ This statement is not in Lean.
 
 Status: a result of this project, from the research notes, with the known input of Definition 3.45.2 and Lemma 3.45.5, and with Lemma 5.9.3. We do not claim that the statement is new: it follows from Lemmas 3.45.11 and 3.45.8. The proof is elementary and new, and it is not yet in a journal. No outside expert has read it.
 
-Lean: `Singularity.T2Transfer.transfer_holds`, which proves the named statement `Singularity.T2Assembly.Transfer`. The Lean statement asks also that the residue field is $k$.
+Lean: `Singularity.T2Transfer.transfer_holds`, which proves the named statement `Singularity.T2Assembly.Transfer`. The Lean statement asks also that the residue field is $k$. The Lean proof of the property M of Target T1, `Singularity.T1PropertyM.propertyMDefectOneFinitelyGenerated_holds` (tamnd/singularity-lean#712, Theorem 4.8.24), uses it for the last step from $k(x, w)$ to $F$.
 
 *Proof.* The field $F$ is finite over $E$, so $(F, \nu)$ is a valued function field over $k$. By Lemma 3.45.5, part 2, $\nu(F^\times) = \nu(E^\times)$, so $F$ has rank one, and its values are real numbers.
 
