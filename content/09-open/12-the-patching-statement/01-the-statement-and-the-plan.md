@@ -192,7 +192,7 @@ Over an algebraically closed field $k$ of characteristic $p > 0$, the route from
 
 Over a field that is not algebraically closed, step 5 has no named substitute for one variety. For the global form there is K4, and it is open.
 
-Section 12.4 does the bookkeeping of the forms in each dimension $n$. It proves that under $\mathrm{LU}_n(k)$ the problem on two models, Form 1 of the patching statement, the global form and $\mathrm{Res}_n(k)$ are equivalent, and that Form 1 gives Form 2. Section 12.5 proves every form in dimension 2 over each field. It rests on the theorem of Lipman, which it cites, and it adds the factorization of birational morphisms of regular surfaces into blowups of points. Later sections are planned on the patching in dimension 3, the route through $\mathrm{Fund}_4$ in full, the kernels (Section 12.8), and a table of the Lean statements. This section does not depend on them.
+Section 12.4 does the bookkeeping of the forms in each dimension $n$. It proves that under $\mathrm{LU}_n(k)$ the problem on two models, Form 1 of the patching statement, the global form and $\mathrm{Res}_n(k)$ are equivalent, and that Form 1 gives Form 2. Section 12.5 proves every form in dimension 2 over each field. It rests on the theorem of Lipman, which it cites, and it adds the factorization of birational morphisms of regular surfaces into blowups of points. Sections 12.6 to 12.8 treat the patching in dimension 3, the route through $\mathrm{Fund}_4$ in full and the kernels, and Section 12.9 gives a table of the Lean statements. This section does not depend on them.
 
 ### Exercises
 
