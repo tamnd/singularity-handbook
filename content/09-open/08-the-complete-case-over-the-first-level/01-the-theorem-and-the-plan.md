@@ -100,7 +100,7 @@ The property HR($F$) needs one more step, the Krasner step for a $p$-basis (Lemm
 | 6. M gives local uniformization | Lemma 8.3.6 (Lemma 3.45.6) | 8.3 |
 | HR by Krasner | Lemma 8.9.1, through Lemma 8.4.8 (Lemma 3.45.11) | 8.4, 8.9 |
 
-The chapter has ten sections.
+The chapter has eleven sections.
 
 - Section 8.1, "The theorem and the plan", is this section.
 - Section 8.2, "Dense subfields, closures and henselizations", proves the facts on dense subfields and on closures in $\hat F$ that each later section uses.
@@ -112,6 +112,7 @@ The chapter has ten sections.
 - Section 8.8, "The property M for the rational field", proves M($k(x, z)$) from Part 5 (Theorem 8.8.2).
 - Section 8.9, "The main theorem and an example", proves the Krasner step for a $p$-basis (Lemma 8.9.1) and the assembly (Theorem 8.9.2), and it puts the steps together into the proof of Theorem 8.1.2. It ends with an example in dimension 4.
 - Section 8.10, "The Lean proof", gives the map from the statements of Part 8 to the Lean names, with the status of each statement on main, and it explains the design of the Lean proof.
+- Section 8.11, "Hints and solutions", gives a full solution of each exercise of Sections 8.1 to 8.9, with a hint first for the hard ones.
 
 ### The dependence of the parts
 
