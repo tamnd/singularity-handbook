@@ -51,9 +51,9 @@ is regular. Also $\dim R' = \dim R$, and $R'_{\mathfrak{p}'} = R_\mathfrak{p}$ f
 
 This is Lemma 3.43.5.
 
-Status: a result of this project. The proof is new, and it is not yet in a journal. An outside expert has not read it.
+Status: a result of this project. The proof is new, and it is not yet in a journal. An outside expert has not read it. It is proved in Lean (tamnd/singularity-lean#710, box B4), in the affine form of the Lean line.
 
-Lean: `Singularity.Algebra.isRegularLocalRing_of_gluing` and `Singularity.Algebra.isRegularLocalRing_of_gluing_span` prove Steps 2 to 4 in a form with no valuation. Let $\varphi \colon R \to S$ be a ring homomorphism to a Noetherian local ring $S$, and let $J$ be an ideal in $\mathfrak{m}_S$ with at most $r$ generators. If $R/\mathfrak{p}$ is regular, $\varphi(\mathfrak{p}) \subseteq J$, the map $R \to S/J$ is onto and $\dim R/\mathfrak{p} + r \le \dim S$, then $\varphi^{-1}(J) = \mathfrak{p}$, $S$ is regular and $\dim S = \dim R/\mathfrak{p} + r$. The formulas (D1) and (D2) of Step 3 are `Singularity.Algebra.ringKrullDim_add_trdeg_residueField` and `Singularity.Algebra.hasHeightDimFormula_of_essFiniteType`. The full lemma, with the construction of $R'$, is box B4 of tamnd/singularity-lean#687, in progress.
+Lean: `Singularity.T6Gluing.exists_isRegularLocalRing_of_gluing` in `Singularity/Valuation/T6Gluing.lean`, in the affine form. Let $A \subseteq \mathcal{O}_\nu$ be an affine model of $F/k$, and let $R = A_\mathfrak{q}$ with $\mathfrak{q} = \mathfrak{m}_\nu \cap A$. Each ring $R$ of the lemma has this form. If $R_\mathfrak{p}$ and $R/\mathfrak{p}$ are regular, then there is an affine model $A'$ with $A \subseteq A' \subseteq \mathcal{O}_\nu$ such that the local ring of $A'$ at the center of $\nu$ is regular, and the local ring of $A'$ at the center of $\nu_1$ is isomorphic to $R_\mathfrak{p}$. The model is the chart $A' = A[y_1/a, \dots, y_r/a]$, `Singularity.T6Gluing.chart`. The Lean statement does not state the equality $\dim R' = \dim R$. Its proof uses it. The steps of the proof are in Lean: the choice of $y$ and $a$ is `Singularity.T6Gluing.exists_mul_mem_span_of_isRegularLocalRing`, Step 1 is `Singularity.T6Gluing.valuation_div_lt_one`, Steps 2 to 4 are `Singularity.Algebra.isRegularLocalRing_of_gluing_span`, with `Singularity.Algebra.isRegularLocalRing_of_gluing`, and Step 5 is `Singularity.T6Gluing.bijective_localRingHom_of_forall_exists`. The formulas (D1) and (D2) of Step 3 are `Singularity.Algebra.ringKrullDim_add_trdeg_residueField` and `Singularity.Algebra.hasHeightDimFormula_of_essFiniteType`. The form that Step (iii) of Proposition 13.5.5 uses is `Singularity.T6Gluing.hasRegularCenter_of_gluing`.
 
 *Proof.* Since $R \subseteq \mathcal{O}_\nu \subseteq \mathcal{O}_{\nu_1}$, the set $\mathfrak{p}$ is a prime ideal of $R$, and $\mathfrak{p} \subseteq \mathfrak{m}_\nu \cap R = \mathfrak{m}_R$ by Lemma 13.5.1, part 1. Let $r = \operatorname{ht} \mathfrak{p} = \dim R_\mathfrak{p}$. If $r = 0$, then $\mathfrak{p} = 0$, and $R = R/\mathfrak{p}$ is regular. Then the lemma holds with no $y_i$, with $a = 1$, $B = R$ and $R' = R$, and $R'_{\mathfrak{p}'} = R_{(0)} = F = R_\mathfrak{p}$. From now on let $r \ge 1$.
 
@@ -246,13 +246,13 @@ Lean: this example is not in Lean.
 - It does not prove the cited input $\mathrm{LU}(p, m)$ for $m = 2, 3$. Section 13.6 states it with its sources.
 - It does not give local monomialization or an embedded form of local uniformization. The ring $R'$ of Lemma 13.5.2 is regular, but the proof gives no normal crossings.
 - It does not prove the theorems of [NS14] and [Tem23] in their general form. Proposition 13.5.5 is only for function fields.
-- The gluing lemma and Proposition 13.5.5 are not yet proved in Lean. Their Lean proofs are boxes B4 and B5 of tamnd/singularity-lean#687, in progress.
+- Proposition 13.5.5 is not yet proved in Lean. Its Lean proof is box B5 of tamnd/singularity-lean#687, in progress. The gluing lemma is proved in Lean (box B4, tamnd/singularity-lean#710).
 
 ### Status
 
 - Lemma 13.5.1 is elementary.
 - Lemma 13.5.2, Proposition 13.5.5, Theorem 13.5.6 and Corollaries 13.5.7 and 13.5.8 are Lemma 3.43.5, Proposition 3.43.8, Theorem 3.43.9 and Corollaries 3.43.10 and 3.43.11. They are results of this project with complete written proofs. They are not yet in a journal, and an outside expert has not read them. Corollary 13.5.7 also uses the cited Theorems 13.6.5 and 13.6.6.
-- In Lean: Steps 2 to 4 of Lemma 13.5.2, the formulas (D1) and (D2), and the preparation of Proposition 13.5.5 are proved. The full Lemma 13.5.2 and Proposition 13.5.5 are in progress (tamnd/singularity-lean#687). Theorem 13.5.6 and Corollary 13.5.7 are in Lean only in the weaker form of their Lean lines.
+- In Lean: Lemma 13.5.2 is proved in the affine form of its Lean line (tamnd/singularity-lean#710). The formulas (D1) and (D2) and the preparation of Proposition 13.5.5 are proved. The full Proposition 13.5.5 is in progress (tamnd/singularity-lean#687). Theorem 13.5.6 and Corollary 13.5.7 are in Lean only in the weaker form of their Lean lines.
 - Examples 13.5.3, 13.5.4, 13.5.10 and 13.5.11 are elementary.
 
 ### Notes and references

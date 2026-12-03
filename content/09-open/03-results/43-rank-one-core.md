@@ -87,9 +87,9 @@ A valuation $\nu_1$ is a *coarsening* of $\nu$ if $\mathcal{O}_\nu \subseteq \ma
 $$R' = B_{\mathfrak{m}_\nu \cap B}, \qquad B = R[y_1/a, \dots, y_r/a],$$
 is regular. Also $R'_{\mathfrak{p}'} = R_\mathfrak{p}$ for $\mathfrak{p}' = \mathfrak{m}_{\nu_1} \cap R'$.
 
-Status: a result of this project. The proof is new, and it is not yet in a journal.
+Status: a result of this project. The proof is new, and it is not yet in a journal. It is proved in Lean (tamnd/singularity-lean#710), in the affine form of the Lean line.
 
-Lean: `Singularity.Algebra.isRegularLocalRing_of_gluing` (a weaker form: the commutative algebra of Steps 2 to 4 of the proof. Let $R \to S$ be a ring homomorphism to a Noetherian local ring $S$, and let $J$ be an ideal of $S$ in the maximal ideal with at most $r$ generators. If $R/\mathfrak{p}$ is regular, $\mathfrak{p}S \subset J$, the map $R \to S/J$ is surjective, and $\dim R/\mathfrak{p} + r \le \dim S$, then $J \cap R = \mathfrak{p}$, the ring $S$ is regular, and $\dim S = \dim R/\mathfrak{p} + r$). The construction of the ring $R'$, Step 1, the equality $\dim R' = \dim R$ of Step 3 and Step 5 are not in Lean.
+Lean: `Singularity.T6Gluing.exists_isRegularLocalRing_of_gluing` in `Singularity/Valuation/T6Gluing.lean`. It states the lemma in the affine form: $R = A_\mathfrak{q}$ for an affine model $A \subseteq \mathcal{O}_\nu$ of $F/k$ with $\mathfrak{q} = \mathfrak{m}_\nu \cap A$, and the conclusion is an affine model $A'$ with $A \subseteq A' \subseteq \mathcal{O}_\nu$. The local ring of $A'$ at the center of $\nu$ is regular, and the local ring of $A'$ at the center of $\nu_1$ is isomorphic to $R_\mathfrak{p}$. Each local domain essentially of finite type over $k$ with fraction field $F$ has this form. The Lean statement does not state the equality $\dim R' = \dim R$, which its proof uses. The steps are `Singularity.T6Gluing.exists_mul_mem_span_of_isRegularLocalRing` (the choice of $y$ and $a$), `Singularity.T6Gluing.valuation_div_lt_one` (Step 1), `Singularity.T6Gluing.chart` (the ring $B$), `Singularity.Algebra.isRegularLocalRing_of_gluing_span` (Steps 2 to 4) and `Singularity.T6Gluing.bijective_localRingHom_of_forall_exists` (Step 5). The form for Step (iii) of Proposition 3.43.8 is `Singularity.T6Gluing.hasRegularCenter_of_gluing`.
 
 *Proof.* Since $R \subseteq \mathcal{O}_\nu \subseteq \mathcal{O}_{\nu_1}$, the set $\mathfrak{p}$ is a prime ideal of $R$. Let $r = \operatorname{ht} \mathfrak{p}$. If $r = 0$, then $\mathfrak{p} = 0$ and $R = R/\mathfrak{p}$ is regular, and the lemma holds with no $y_i$, with $a = 1$ and $R' = R$. Let $r \ge 1$. The ring $R_\mathfrak{p}$ is regular of dimension $r$, so its maximal ideal has $r$ generators. After multiplication by units we can take them in $\mathfrak{p}$. Call them $y_1, \dots, y_r$. Let $z_1, \dots, z_m$ generate the ideal $\mathfrak{p}$ of $R$. For each $j$ there are $c_{ji} \in R$ and $d_j \in R \setminus \mathfrak{p}$ with
 $$d_j z_j = \sum_{i=1}^r c_{ji} y_i.$$
@@ -215,7 +215,7 @@ Theorem 3.35.2, item 3, has no hypothesis of finite generation on the residue fi
 - In transcendence degree $n \ge 5$ it proves local uniformization only for $t \ge n - 3$ (Exercise 3). Theorem 3.43.9 in degree $n$ needs $\mathrm{LU}(p, m)$ for each $m < n$, and $\mathrm{LU}(p, 4)$ is open.
 - It does not reduce the problem over a perfect field to the problem over its algebraic closure (Remark 3.43.13).
 - It does not give local monomialization or an embedded form of local uniformization.
-- Proposition 3.43.8 is not in Lean, and the gluing lemma is in Lean only in the form of its Lean line, without the valuation. The Lean library has only the forms that the Lean lines of Lemmas 3.43.4 and 3.43.5, Theorem 3.43.9 and Corollary 3.43.10 name.
+- Proposition 3.43.8 is not in Lean. The gluing lemma, Lemma 3.43.5, is proved in Lean (tamnd/singularity-lean#710), in the affine form of its Lean line. The Lean proof of Proposition 3.43.8 is box B5 of tamnd/singularity-lean#687, in progress.
 
 ### Exercises
 
@@ -226,7 +226,7 @@ Theorem 3.35.2, item 3, has no hypothesis of finite generation on the residue fi
 
 ### Status
 
-Lemmas 3.43.4 and 3.43.5, Proposition 3.43.8 and Theorem 3.43.9 are proved here, from the cited theorems and from the handbook. Corollaries 3.43.10 to 3.43.12 follow from them. Lemma 3.43.2 is the dimension theory of [Har], and Lemma 3.43.3 is the deduction of the affine form from [CP19, Theorem 1.1], which the handbook already states after Volume 3, Theorem 4.1.5; we write it in full. Examples 3.43.6 and 3.43.7 are computed by hand. Conjecture 3.23.8 is now proved (Corollary 3.43.12), and Section 3.23 says so. Lemma 3.43.4 is in Lean, the commutative algebra of Lemma 3.43.5 is in Lean, and Theorem 3.43.9 and Corollary 3.43.10 are in Lean in a weaker form, without the condition of rank one. The other new statements are not in Lean, and the map has no nodes for the new statements yet. An outside expert has not yet read the result.
+Lemmas 3.43.4 and 3.43.5, Proposition 3.43.8 and Theorem 3.43.9 are proved here, from the cited theorems and from the handbook. Corollaries 3.43.10 to 3.43.12 follow from them. Lemma 3.43.2 is the dimension theory of [Har], and Lemma 3.43.3 is the deduction of the affine form from [CP19, Theorem 1.1], which the handbook already states after Volume 3, Theorem 4.1.5; we write it in full. Examples 3.43.6 and 3.43.7 are computed by hand. Conjecture 3.23.8 is now proved (Corollary 3.43.12), and Section 3.23 says so. Lemma 3.43.4 is in Lean, Lemma 3.43.5 is proved in Lean in the affine form of its Lean line (tamnd/singularity-lean#710), and Theorem 3.43.9 and Corollary 3.43.10 are in Lean in a weaker form, without the condition of rank one. The other new statements are not in Lean, and the map has no nodes for the new statements yet. An outside expert has not yet read the result.
 
 ### Notes and references
 

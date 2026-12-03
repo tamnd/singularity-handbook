@@ -89,9 +89,9 @@ Let $F/k$ have transcendence degree $n$, and let $\nu$ have rank one with $F\nu 
 2. Assume $\Gamma \cong \mathbb{Z}^r$. Choose $x_1, \dots, x_r \in F$ whose values are a basis of $\Gamma$, and let $K_0 = k(x)$. Then $\nu$ is an Abhyankar valuation on $K_0$, and $F/K_0$ is immediate. If $(F, \nu)$ is not in the complete case, then some $y \in F$ has a finite distance $\Lambda(y) = \sup_{a \in K_0}\nu(y - a)$ to $K_0$.
 3. If $r = 1$ and $\Gamma \cong \mathbb{Z}$, then $(F, \nu)$ is in the complete case.
 
-Status: a result of this project. The proof is new, and it is not yet in a journal. The statement is elementary, and we do not claim that it is new.
+Status: a result of this project. The proof is new, and it is not yet in a journal. The statement is elementary, and we do not claim that it is new. Parts 1 and 3 are proved in Lean (tamnd/singularity-lean#716), part 3 over an algebraically closed field. Part 2 is not in Lean.
 
-This statement is not in Lean.
+Lean: in `Singularity/Valuation/T6CompleteCase.lean`. Part 1 is `Singularity.IsCompleteCase.finite_free` and `Singularity.IsCompleteCase.exists_valueGroup_linearEquiv`, over each field $k$. Part 3 is `Singularity.T6CompleteCase.exists_denseSubfield_adjoin` and `Singularity.T6CompleteCase.isCompleteCase_of_rationalRank_eq_one_of_finite`, for $k$ algebraically closed. `Singularity.T6CompleteCase.isCompleteCase_iff_finite_of_rationalRank_eq_one` joins parts 1 and 3 for $r = 1$. Section 13.8 proves this statement again as Proposition 13.8.3 and gives the details.
 
 *Proof.* 1. The completion of $(F_0, \nu)$ has the value group $\nu F_0$ [Kuh-book]. So $\nu F_0 \subseteq \Gamma \subseteq \nu F_0$. By Volume 3, Corollary 2.2.4, $\nu F_0$ is finitely generated, so $\Gamma \cong \mathbb{Z}^r$. 2. By Volume 3, Theorem 2.1.4, the $x_i$ are algebraically independent, so $\operatorname{trdeg} K_0 = r$. The value group of $K_0$ contains the basis of $\Gamma$, so it is $\Gamma$, and the residue field is $k$. So $\nu$ is an Abhyankar valuation on $K_0$, and $F/K_0$ is immediate. If $\Lambda(y) = \infty$, there are $a_j \in K_0$ with $\nu(y - a_j) \to \infty$, so $y$ lies in the completion of $K_0$. If this holds for each $y \in F$, then $F$ lies in the completion of $K_0$, and $(F, \nu)$ is in the complete case. 3. This is the proof of Proposition 3.35.3: for $\nu(t) = 1$, $F$ lies in the completion of $k(t)$. $\square$
 
@@ -202,7 +202,7 @@ This section does not prove local uniformization or resolution of singularities 
 
 ### Status
 
-This section is a survey with two small statements. Theorems 2.7.4, 2.7.6, 2.7.7 and 2.7.15 and part 2 of Proposition 2.7.8 are cited from the literature. Proposition 2.7.3 and Theorems 2.7.5 and 2.7.16 are proved in Volumes 3, 5 and 9. Part 1 of Proposition 2.7.8 rests on Theorem 3.23.11. Propositions 2.7.9 and 2.7.14 are elementary and proved here. Conjectures 2.7.11 to 2.7.13 are open. Conjecture 2.7.10 is proved over an algebraically closed field by Theorem 4.1.1 (Target T1), with no outside reading.
+This section is a survey with two small statements. Theorems 2.7.4, 2.7.6, 2.7.7 and 2.7.15 and part 2 of Proposition 2.7.8 are cited from the literature. Proposition 2.7.3 and Theorems 2.7.5 and 2.7.16 are proved in Volumes 3, 5 and 9. Part 1 of Proposition 2.7.8 rests on Theorem 3.23.11. Propositions 2.7.9 and 2.7.14 are elementary and proved here. Parts 1 and 3 of Proposition 2.7.9 are proved in Lean (tamnd/singularity-lean#716). Conjectures 2.7.11 to 2.7.13 are open. Conjecture 2.7.10 is proved over an algebraically closed field by Theorem 4.1.1 (Target T1), with no outside reading.
 
 ### Notes and references
 
