@@ -4,8 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.9.14] - 2026-12-03
+
 ### Added
 
+- Volume 9, Section 12.10 (The cases of Target T8 that are proved). Target T8 holds for each variety with a regular modification (Proposition 12.10.2), and this class contains the toric 4-folds, the 4-folds smooth over a variety of dimension at most 3, some products and the cones over regular 3-folds. Each 4-fold has a proper birational model that is regular over the complement of a finite set of closed points (Theorem 12.10.11). Patching the Abhyankar valuations alone is as hard as Target T8 (Proposition 12.10.16). Nothing new is in Lean.
+- Volume 9, Section 12.11 (Worked examples in dimension four). Nine examples compute by hand the join of two blowups along planes, its fundamental locus, a finite cover of the Zariski-Riemann space, a weak principalization, a check of (A$^{\rm w}$) along a fundamental curve, the toric pair of Example 12.8.14, and two examples where the characteristic matters. Nothing new is in Lean.
 - Volume 9, Chapter 9 (The proof of Target T5): Section 9.12 (The $p$-degree sorting of the class (O) and the obstruction to towers). A discontinuous derivation forces closure (Proposition 9.12.1), $\tau(F) = 2$ forces the $p$-degree $p^{m+2}$ (Theorem 9.12.2), the three open classes of cell 4 are sorted by $p$-degree (Corollary 9.12.3), and towers of additive equations are obstructed in fields with value group $\mathbb{Z}^m$ (Theorem 9.12.7), with a tower in a Hahn field as a worked example and the next target as an open question. Nothing is in Lean.
 
 ### Changed
