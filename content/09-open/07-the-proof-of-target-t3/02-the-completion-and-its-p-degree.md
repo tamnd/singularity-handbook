@@ -48,7 +48,7 @@ The first lemma explains why the wild case is hard. The proofs of Chapters 4 and
 
 Status: elementary. The proof is written out here, and the project does not claim the result as its own. The argument for part 2 avoids Lemma 5.1.2. That argument is new in this text, and no second person has checked it.
 
-Lean: part 1 is `Singularity.T3Assembly.not_finite_of_wild` (in progress, tamnd/singularity-lean#673, not merged). Its proof uses `Singularity.isIndependentModP_of_linearEquiv` (on `main`): a basis of $\mathbb{Z}^m$ is independent modulo $p$. Part 2 is not in Lean.
+Lean: part 1 is `Singularity.T3Assembly.not_finite_of_wild` (on `main`, tamnd/singularity-lean#720). Its proof uses `Singularity.isIndependentModP_of_linearEquiv` (on `main`): a basis of $\mathbb{Z}^m$ is independent modulo $p$. Part 2 is not in Lean.
 
 The idea. If no element of $\Gamma_F/\Gamma_0$ has an order divisible by $p$, then multiplication by $p$ is a bijection of $\Gamma_F/\Gamma_0$. Then $\Gamma_F/p\Gamma_F$ is the same as $\Gamma_0/p\Gamma_0$, which has the dimension $m$.
 
@@ -76,7 +76,7 @@ We collect three facts on $p$-th powers. They are used many times below.
 
 Status: elementary. The proof is written out here, and the project does not claim the result as its own. Part 2 is Lemma 6.10.5. No second person has checked this text of the proof.
 
-This statement is not in Lean.
+Lean: in the module `T3CompletionDegree` (tamnd/singularity-lean#709, on `main`), for a valued field with values in the nonnegative real numbers and a valuation that is not trivial. Part 1 is `Singularity.T3CompletionDegree.isClosed_pthPowers` and `Singularity.T3CompletionDegree.completeSpace_pthPowers`. Part 2 is `Singularity.T3CompletionDegree.span_image_eq_top`, in the form of a span: if a finite set spans $E$ over $E^p$, then its image spans $N$ over $N^p$. Part 3 is not in this module.
 
 *Proof.* (1) The Frobenius map $\varphi(a) = a^p$ is an injective ring map of $N$ onto $N^p$, and $\nu(\varphi(a)) = p\nu(a)$. Let $(a_n^p)$ be a Cauchy sequence in $N^p$. Then $\nu(a_n - a_{n'}) = \nu(a_n^p - a_{n'}^p)/p$, so $(a_n)$ is a Cauchy sequence in $N$. It has a limit $a$, and $a_n^p \to a^p \in N^p$. So $N^p$ is complete. Let $y \in N$ be a limit of a sequence in $N^p$. This sequence is a Cauchy sequence, so it has a limit in $N^p$, and limits in $N$ are unique. So $y \in N^p$, and $N^p$ is closed.
 
@@ -94,7 +94,7 @@ This statement is not in Lean.
 
 Status: elementary. The proof is written out here, and the project does not claim the result as its own. Part 2 holds what was the first paragraph of the earlier proof of Lemma 6.8.1 in Chapter 6.
 
-This statement is not in Lean.
+Lean: only the bound of parts 1 and 2, for the completion `UniformSpace.Completion F` of Mathlib: if $[F : F^p]$ is finite, then $[\hat F : \hat F^p]$ is finite and $[\hat F : \hat F^p] \le [F : F^p]$ (`Singularity.T3CompletionDegree.pDegree_completion_le`). For $[F : F^p] = p^{m+1}$ this is the bound $d \le m + 1$ (`Singularity.T3CompletionDegree.pDegree_completion_le_of_isAnalyticRegime`). Both are on `main` (tamnd/singularity-lean#709). The number of elements of $z$, the claim on the maximal $p$-independent subfamilies, and part 3 are not in Lean.
 
 The idea. The $p$-basis of $F$ still generates $\hat F$ over $\hat F^p$, because the field that it generates is closed. So $d \le m + 1$. Some of the monomials may become dependent over the larger field $\hat F^p$, so $d$ can be smaller. On the other side, the values of $\hat F$ modulo the values of $\hat F^p$ give a lower bound.
 
@@ -146,7 +146,7 @@ $$\nu(c - y^p) \le \operatorname{dist}(c, M^p) + C.$$
 
 Status: a claim with a written proof. The equivalence of norms is a quoted fact. In its form in Chapter 6 the proof was read line by line by one reader of the project, not its writer, who found no false step. No outside expert has read it.
 
-This statement is not in Lean.
+Lean: `Singularity.T3CompletionDegree.exists_valuation_sub_pow_le` (tamnd/singularity-lean#709, on `main`), in multiplicative form, for the family $w$ of the monomials $b^\alpha$ with exponents less than $p$, which is linearly independent over $N^p$ and contains $1$. The equivalence of norms in the proof is `Singularity.T3CompletionDegree.exists_valuation_coeff_le`.
 
 *Proof.* By Lemma 7.2.2, part 1, $N^p$ is complete, and its valuation is not trivial. Let $V = N^p(b)$. By the hypothesis the $p^e$ monomials $b^\alpha$, $\alpha \in \{0, \dots, p - 1\}^e$, are a basis of the $N^p$-vector space $V$. Fix a real number $\rho > 1$, and give $N^p$ the absolute value $|a| = \rho^{-\nu(a)}$. Then $v \mapsto \rho^{-\nu(v)}$ is a norm on $V$, and so is $\sum_\alpha n_\alpha b^\alpha \mapsto \max_\alpha\rho^{-\nu(n_\alpha)}$. Two norms on a vector space of finite dimension over a complete field with a nontrivial absolute value are equivalent (quoted: N. Bourbaki, Topological Vector Spaces, Chapter I, Section 2, Theorem 2; S. Bosch, U. Güntzer and R. Remmert, Non-Archimedean Analysis, Section 2.3.3). So there is a real number $C_1$ with
 
@@ -442,7 +442,7 @@ This statement is not in Lean.
 - These parts are new in this text and had no check by a second person: the proof of Lemma 7.2.1, part 2, without Lemma 5.1.2; Lemma 7.2.2 in this form; the closed image in Step 1 of the proof of Proposition 7.2.11; the direct proof of HR($F$) in Corollary 7.2.16, part 1, and Remark 7.2.17; the corrected proof of item 5 of Corollary 7.2.18 and Remark 7.2.19; the formula of Example 7.2.5; the claim on $\Lambda_0$ and $\Lambda_1$ in Example 7.2.22; the exercises.
 - This section closes three gaps of the earlier proofs in Chapter 6. The earlier proof of item 5 of Corollary 6.8.14 applied the Frobenius map of $\hat F$ to $F^{1/p}$, which is not inside $\hat F$ (Remark 7.2.19). The earlier proof of HR($F$) in Corollary 6.8.13, part 1, went through M($F$), and so through Theorem 3.47.2, with no need (Remark 7.2.17). Step 1 of the earlier proof of Proposition 6.8.8 used the restriction isomorphism for a Galois extension that may be infinite, but did not show that the image is closed (proof of Proposition 7.2.11). No statement of Chapter 6 changes because of them.
 - M($F$) in Corollaries 7.2.16 and 7.2.18 depends on Proposition 3.50.7, Theorem 3.47.2 in case (a) and Lemma 3.45.8.
-- No outside expert has read this section. Only part 1 of Lemma 7.2.1 has a Lean form, and that form is in progress (tamnd/singularity-lean#673, not merged). Section 7.9 describes it.
+- No outside expert has read this section. Part 1 of Lemma 7.2.1 is in Lean (tamnd/singularity-lean#720). Parts 1 and 2 of Lemma 7.2.2, the bound of Lemma 7.2.3 and Lemma 7.2.7 are in Lean in the module `T3CompletionDegree` (tamnd/singularity-lean#709). All are on `main`. Section 7.9 describes them.
 
 ### Notes and references
 
