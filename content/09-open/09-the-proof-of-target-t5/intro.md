@@ -13,7 +13,7 @@ Write $\lambda_1$ for the distance of $t_1$ to $K_0$ and $\lambda_2$ for the dis
 | 1 | $\lambda_1 = \infty$ | proved (Proposition 9.2.1), with no use of Target T4 |
 | 2 | the approximation type of $t_2$ over $E$ is transcendental | proved (Theorem 9.3.3), for each $\lambda_1$ |
 | 3 | the type is algebraic, and one pair of generators of $F$ over $K_0$ is good in the sense of Corollary 3.59.11 | proved in Section 3.59 (Corollary 3.59.11, Theorem 3.59.13); Section 9.5 will write it again |
-| 4 | Setting S (Definition 3.59.1) with no good pair inside $F$ | open; it needs $m \ge 2$ |
+| 4 | Setting S (Definition 3.59.1) with no good pair inside $F$ | open in general, and some cases are proved in Section 9.7 (Proposition 9.7.1, Theorem 9.7.2); it needs $m \ge 2$ |
 
 The cells overlap. Cell 1 with $\lambda_2 < \infty$ lies in cell 2 (Exercise 1 of Section 9.3). For $m = 1$ the hypothesis $\lambda_2 < \infty$ of T5-R never holds, so T5-R is empty in this case (Theorem 9.2.4).
 
@@ -27,7 +27,7 @@ The first three sections prove these results. Each one is a result of this proje
 4. M($E$) holds for each value of $\lambda_1$ (Proposition 9.3.2).
 5. In cell 2, M($F$) holds (Theorem 9.3.3). The proof uses Theorem 3.58.7, which Section 9.3 writes again for sequences indexed by $\mathbb{N}$ (Theorem 9.3.7).
 
-The chapter does not prove T5-R in cell 4, and it does not prove T5-HR in any case with $\lambda_2 < \infty$. The step of algebraic type over a base with M is open in general (Section 3.59). The descent inside the henselization is open (Question 3.59.15), and so is the smallest open case of Test 2 (Question 3.59.23). The dimension 4 case of T5-R, that is $m = 2$, is open exactly in cell 4. The chapter does not prove local uniformization in characteristic $p$ in dimension 4 or more, and it does not prove the open problem $\mathrm{Res}(p, 4)$ of this volume.
+The chapter does not prove T5-R in cell 4 in general, and it does not prove T5-HR in any case with $\lambda_2 < \infty$. The step of algebraic type over a base with M is open in general (Section 3.59). The descent inside the henselization is open (Question 3.59.15), and so is the smallest open case of Test 2 (Question 3.59.23). The dimension 4 case of T5-R, that is $m = 2$, is open exactly in cell 4. The chapter does not prove local uniformization in characteristic $p$ in dimension 4 or more, and it does not prove the open problem $\mathrm{Res}(p, 4)$ of this volume.
 
 In tamnd/singularity-lean the statement T5-R is the proposition `Singularity.PropertyMSecondLevel`. Its two cases are `Singularity.PropertyMSecondLevelAlgebraic` and `Singularity.PropertyMSecondLevelTranscendental`, and `Singularity.propertyMSecondLevel_iff_cases` proves that T5-R is the conjunction of the two cases. The step of transcendental type (Target T9) is the proposition `Singularity.PropertyMPseudoLimitStep`, and Target T4 is the proposition `Singularity.PropertyMCompleteFirstLevel`. These propositions are stated in Lean, and none of them has a proof there. The Lean work for this chapter is tamnd/singularity-lean#678. The milestone is tamnd/singularity-handbook#724.
 
@@ -40,7 +40,7 @@ In tamnd/singularity-lean the statement T5-R is the proposition `Singularity.Pro
 | 9.3 | The step of transcendental type at the second level | M($E$), cell 2, a proof of Theorem 3.58.7 for students | `Singularity.PropertyMSecondLevelTranscendental`, `Singularity.PropertyMPseudoLimitStep` |
 | 9.4 | Descent by perturbation | planned: the property M goes down from a field $B(\eta)$ to $F$ when one generator is perturbed | none yet |
 | 9.5 | The step of algebraic type and the exchange | planned: cell 3, the exchange of a root, the open statement of the second level exchange | none yet |
-| 9.6 | Henselian rationality at the second level | planned: T5-HR from the tools of Chapter 4, and the open step | none yet |
-| 9.7 | The cases that stay open | planned: the list of the open statements and their relations | none yet |
+| 9.6 | Henselian rationality at the second level | T5-HR: which parts of the proof of Chapter 4 go through over the base $N_1$, the repair by Hasse derivatives, and the obstructions | none |
+| 9.7 | The cases that stay open | the proved part of T5-R, the open questions of cell 4 and of T5-HR, and their relations | none |
 
-Sections 9.4 to 9.7 are not written yet. Their titles and their content can change.
+Sections 9.4 and 9.5 are not written yet. Their titles and their content can change.
