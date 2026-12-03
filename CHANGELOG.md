@@ -8,6 +8,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 - Volume 9, Part 12 (The patching statement): Section 12.14 (From varieties to models), the bridge S5b of tamnd/singularity-lean#686. It proves that the scheme form of the kernel K1 gives its model form `WeakPrincipalizationFourModel` over an algebraically closed field, for each function field of transcendence degree 4 (Theorem 12.14.14). It glues a Zariski model to a variety (Proposition 12.14.3), proves the dictionary between the two languages (Proposition 12.14.5), twists a finite set of rational functions into an ideal sheaf by its polar divisor (Lemma 12.14.6), gets a generator from the set by Nakayama's lemma (Lemma 12.14.8 and Corollary 12.14.9), and extends the morphism of K1 to a complete model by gluing and the relative compactification theorem of Nagata (Proposition 12.14.11). Examples in dimension 2 and 3 show when the compactification is needed, and Remark 12.14.15 says that the proof uses no projective morphism. The section has seven exercises. Section 12.12 now gives their hints and solutions, Section 12.7 points to the new section in its Lean paragraph on box S5b and in its paragraph on a proper $W_2$, and the introduction of Part 12 lists the new section.
 
+### Changed
+
+- Volume 5, Item 2.2.9: the Lean line now names `Singularity.finrank_residueField_eq_finrank` and the other declarations of `Singularity/Valuation/Extension/DegreeEquality.lean` (step B4.2 of tamnd/singularity#6). Section 2.2 has a new subsection on the degree equality $[Kv : K_0v_0] = [K : K_0]$: Proposition 2.2.9 with a full proof, Example 2.2.10, two new exercises, and a remark on its role in the proof of Theorem 2.2.1. The degree equality holds if and only if $e = 1$, $d = 1$ and $[K^h : K_0^h] = [K : K_0]$, and then $v$ is the only extension of $v_0$. The Lean theorem takes $d = 1$ as an explicit hypothesis, because the stability theorem is not in Lean, and part 4 (a unique extension gives $[K^h : K_0^h] = [K : K_0]$) is not in Lean. The Lean line of Proposition 2.2.7 now points to it.
+
 ## [0.12.0] - 2026-12-04
 
 ### Added
