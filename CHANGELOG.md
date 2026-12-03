@@ -7,6 +7,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 ### Changed
 
 - Volume 9, Chapter 7 (The proof of Target T3): the Lean lines now read `main` of tamnd/singularity-lean at commit 363d9b0, where the assembly of Target T3 from four named hypotheses is merged (tamnd/singularity-lean#720, refers to #715). Each name of `Singularity.T3Assembly` and the new names `PropertyMWildCorankOne` and `propertyM_of_tame_of_wild` of `TameCorankOne` are now on `main` and not in progress. Lemmas 7.2.2, 7.2.3 and 7.2.7, Proposition 7.4.28, parts 2 and 6, and Lemma 7.4.29, part 1, now name their partial Lean forms in `Singularity.T3CompletionDegree` (tamnd/singularity-lean#709), and Section 7.9 has a new part on that module. The four fields of `T3Hypotheses` are still not proved in Lean, (UP$_m$) is still open for $m \ge 3$, and Target T3 is not proved.
+- Volume 9, Sections 12.10 to 12.12: a referee reading. Theorem 12.10.11, Corollaries 12.10.12 and 12.10.13, the computations of Section 12.11 and the solutions of Section 12.12 were checked. Remark 12.10.18, part 1, now compactifies $X$ before it uses Chow's lemma. Remark 12.10.21 no longer says that the greatest common divisor of the degrees of the regular alterations is 1: it is a power of $p$. Remark 12.10.20, part 3, now says that the Frobenius has a source that is not regular. The text after Theorem 12.10.11 no longer says that $Z$ is not projective in general.
 
 ## [0.9.13] - 2026-12-03
 
