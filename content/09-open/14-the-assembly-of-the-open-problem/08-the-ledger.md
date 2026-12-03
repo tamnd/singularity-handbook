@@ -36,8 +36,8 @@ Table 14.8.1. The ledger of Target T0.
 | C2 | $\mathrm{LU}(p, m)$ for $m \le 3$, Theorem 13.6.6 | [CP08, CP09, CP19] | cited | `Singularity.localUniformization_three`, statement only (SG0000001F); field `three` | T6 |
 | C3 | $\mathrm{LU}_{\mathrm{cell}}(p, n, 0)$, Theorem 13.7.8 | [KK05, Theorem 1.1], [Cut20, Theorem 1.1] | cited | `Singularity.localUniformization_abhyankar` (SG0000001E) and `Singularity.LocalUniformizationAbhyankarInseparable`, statements only | T6 |
 | C4 | the complete case over an algebraically closed field, Theorem 13.8.2 | [KK09, Theorem 1.5] | cited | `Singularity.LocalUniformizationCompleteCase p`, statement only; field `complete` | T6 |
-| C5 | the reduction to rank one | [NS14, Theorem 1.1], [Tem23, Theorem 2.3.1] | cited; the handbook proof of the step is (R1) | `Singularity.RankOneReductionInDim p n` and `Singularity.RankOneReductionOverField k n`, named hypotheses | T6 |
-| R1 | arrow (a), Proposition 13.5.5 (Proposition 3.43.8) | this volume | result of this project | not in Lean; the proofs use (C5) in its place | T6 |
+| C5 | the reduction to rank one | [NS14, Theorem 1.1], [Tem23, Theorem 2.3.1] | cited; the handbook proof of the step is (R1) | `Singularity.RankOneReductionInDim p n`, proved (`Singularity.T6RankReduction.rankOneReductionInDim_holds`, #735); `Singularity.RankOneReductionOverField k n`, a named hypothesis of the case split until box A7 (#687) | T6 |
+| R1 | arrow (a), Proposition 13.5.5 (Proposition 3.43.8) | this volume | result of this project | `Singularity.T6RankReduction.hasLocalUniformization_of_two_le_ringKrullDim`, proved (#735); the case split on main uses (C5) in its place | T6 |
 | R2 | arrow (b), Corollary 13.4.6 (Lemma 3.43.4) | this volume | result of this project | `Singularity.hasLocalUniformization_of_residueTrdeg_ne_zero`, proved | T6 |
 | R3 | the finitely generated part of the cell $(n - 1, 1)$, Theorem 4.1.1 and Theorem 14.4.2 | Part 4 | result of this project | `Singularity.T1Proof.localUniformizationDefectOneFinitelyGenerated_holds p r`, proved; #509, #667. The property M: `Singularity.T1PropertyM.propertyMDefectOneFinitelyGenerated_holds p r`, proved; #712 | T1 |
 | K2 | the cell $(3, 1)$ with $\Gamma$ not finitely generated, Conjecture 14.4.3 (Conjecture 13.11.2) | Section 2.7 | open for each prime $p$ | `Singularity.LocalUniformizationDefectOneNotFinitelyGenerated p 3`, statement only; field `k2`; #687 | T0; served by T2, T3, T7 |
@@ -109,7 +109,7 @@ Node: SG00000007 · Lean: `Singularity.ResolutionDimFourCharP` (the statement on
 
 Node: SG0000001H · Lean: `Singularity.LocalUniformizationFour` (the statement only)
 
-Status: elementary, given the declarations named in the proof. The composite is not checked by Lean: it is the planned theorem of tamnd/singularity-lean#702. Hypotheses 1 to 4 have the open parts K2, K3, G and P, so the proposition does not prove `Singularity.ResolutionDimFourCharP`.
+Status: elementary, given the declarations named in the proof. The composite is not checked by Lean: it is the planned theorem of tamnd/singularity-lean#702. Hypotheses 1 to 4 have the open parts K2, K3, G and P, so the proposition does not prove `Singularity.ResolutionDimFourCharP`. Hypothesis 2 is not open: it follows from the fields `two` and `three` of hypothesis 1 by `Singularity.T6RankReduction.hasLocalUniformization_of_ringKrullDim_eq_one_imp` (tamnd/singularity-lean#735), and box A7 of tamnd/singularity-lean#687 is to drop it.
 
 Lean: the planned `Singularity.T0Assembly.resolutionDimFourCharP_of_kernels` (tamnd/singularity-lean#702). Each declaration of the proof is on main.
 
@@ -134,6 +134,7 @@ The parts on main are these.
 - The statements of the problem and of the two layers: `Singularity.ResolutionDimFourCharP`, `Singularity.ResolutionInDim`, `Singularity.LocalUniformizationInDim`, `Singularity.LocalUniformizationFour` and `Singularity.resolution_of_localUniformization_four`.
 - The cells and the kernels: `Singularity.LocalUniformizationCell`, `Singularity.LocalUniformizationCellAlgClosed`, `Singularity.LocalUniformizationDefectOneNotFinitelyGenerated`, `Singularity.LocalUniformizationNotCompleteCell`, `Singularity.LocalUniformizationCompleteCase` and the structure `Singularity.T6CellTableFour` (#687).
 - The ground field: `Singularity.LocalUniformizationOfAlgClosedFour` and `Singularity.LocalUniformizationOfPerfectFour`.
+- The reduction to rank one: `Singularity.T6RankReduction.hasLocalUniformization_of_two_le_ringKrullDim` (R1) and `Singularity.T6RankReduction.rankOneReductionInDim_holds`, proved (#735).
 - Target T1: `Singularity.T1Proof.localUniformizationDefectOneFinitelyGenerated_holds`, proved (#667). The property M of Target T1: the statements `Singularity.PropertyMDefectOneFinitelyGenerated` and `Singularity.PropertyMDefectOneFinitelyGeneratedFour`, with the proofs `Singularity.T1PropertyM.propertyMDefectOneFinitelyGenerated_holds` and `Singularity.T1PropertyM.propertyMDefectOneFinitelyGeneratedFour_holds`, for each prime $p$ (#712). The proof of Theorem 14.6.2 does not use the property M.
 - The case split: `Singularity.localUniformizationAlgClosedInDim_of_cells`, `Singularity.localUniformizationCellAlgClosed_four_of_cellTable`, `Singularity.localUniformizationAlgClosedFour_of_cellTable_of_arrows` and `Singularity.localUniformizationFour_of_cellTable_of_arrows`, proved with named hypotheses.
 - The consequences: `Singularity.purelyInseparableHypersurfaceResolution_four`, `Singularity.purelyInseparableHypersurfaceResolution_of_resolutionInDim` and `Singularity.regularAlterationInDim_of_resolutionInDim`, proved from the statement of resolution.
@@ -150,7 +151,7 @@ When #702 is merged, the planned declarations become rows of the table with the 
 
 Status: elementary.
 
-**Example 14.8.6 (a row with different states on paper and in Lean).** The row R1 is a result of this project on paper, and it is not in Lean. The Lean proofs use the cited statement (C5) in its place, as a named hypothesis. So the Lean proof of Proposition 14.8.4 has hypothesis 2, and the paper proof of Theorem 14.6.2 does not. The two proofs have the same open rows.
+**Example 14.8.6 (a row with different states on paper and in Lean).** The row R1 is a result of this project on paper, and it is proved in Lean (tamnd/singularity-lean#735). But the case split on main uses the cited statement (C5) over one field in its place, as a named hypothesis. So the Lean proof of Proposition 14.8.4 has hypothesis 2, and the paper proof of Theorem 14.6.2 does not. Hypothesis 2 follows from hypothesis 1 and row R1 in Lean, and box A7 of tamnd/singularity-lean#687 is to drop it. The two proofs have the same open rows.
 
 Status: elementary.
 

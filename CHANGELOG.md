@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Changed
+
+- Volume 9, Chapters 13 and 14, Section 2.7 and Section 3.43: the Status and Lean lines now follow tamnd/singularity-lean#735 (boxes B5 and A1 of Target T6). Proposition 3.43.8 (Proposition 13.5.5), Theorem 3.43.9 (Theorem 13.5.6), Corollaries 3.43.10 and 3.43.11 (Corollaries 13.5.7 and 13.5.8) and Theorem 2.7.5 are proved in Lean, and so is arrow (a) over all fields of characteristic $p$ (`rankOneReductionInDim_holds`). Section 13.12 moves boxes B5 and A1 to the main branch, adds rows for the new names, and adds Exercise 8 on the form over one field. The hypothesis `hred` stays in the theorems of `Valuation/T6Statements.lean` until box A7, which is to drop it. The mathematics does not change.
+
 ### Added
 
 - Volume 9, Section 11.13 and Section 11.20: a referee check of Section 11.13 and full solutions to its five exercises. The check found no gap in the proof of Theorem 11.13.8. It completes the proof of Proposition 11.13.11, part 1, replaces an unproved claim after it, completes the direct checks of Examples 11.13.14 and 11.13.16, and adds the missing hypothesis $u_1 \in A_1$ to Exercise 11.13.2.
