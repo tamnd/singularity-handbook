@@ -33,7 +33,7 @@ A valuation $\nu_1$ of $F/k$ is a *coarsening* of $\nu$ if $\mathcal{O}_\nu \sub
 
 Status: elementary. Part 1 is the fact before Lemma 3.43.5. Part 3 is the argument of Lemma 13.3.10, part 3, in a general form.
 
-Lean: this statement is not in Lean in this form. Part 3 for the ring $A_1[1/w]$ is part of the planned proof of Lemma 13.3.10.
+Lean: this statement is not in Lean in this form. Lemma 13.3.10, part 3, which uses part 3 for the ring $A_1[1/w]$, is in Lean in the form of Step (i) of Proposition 13.5.5 (tamnd/singularity-lean#735).
 
 *Proof.* 1. Let $x \in \mathfrak{m}_{\nu_1}$. If $x \notin \mathcal{O}_\nu$, then $x^{-1} \in \mathfrak{m}_\nu \subseteq \mathcal{O}_{\nu_1}$, and $1 = x \cdot x^{-1} \in \mathfrak{m}_{\nu_1}$. This is false. If $x$ is a unit of $\mathcal{O}_\nu$, then $x^{-1} \in \mathcal{O}_\nu \subseteq \mathcal{O}_{\nu_1}$, so $x$ is a unit of $\mathcal{O}_{\nu_1}$. This is also false. So $x \in \mathfrak{m}_\nu$.
 
@@ -124,9 +124,9 @@ Lean: this example is not in Lean.
 
 This is Proposition 3.43.8.
 
-Status: a result of this project. The proof is new, and it is not yet in a journal. An outside expert has not read it. The statement is a form of [NS14, Theorem 1.1] for function fields (Remark 13.5.9).
+Status: a result of this project. The proof is new, and it is not yet in a journal. An outside expert has not read it. The statement is a form of [NS14, Theorem 1.1] for function fields (Remark 13.5.9). It is proved in Lean (tamnd/singularity-lean#735).
 
-Lean: the preparation is in the module `T6Coarsening`: `Singularity.T6Coarsening.exists_isSmallestNontrivialConvexSubgroup_of_two_le_ringKrullDim` (the group $\Delta$ exists, $\Delta \ne \Gamma$, and $\Delta$ is archimedean), `Singularity.T6Coarsening.residueTrdeg_coarsening_ne_zero` ($d(\nu_1) \ge 1$) and `Singularity.T6Coarsening.hasLocalUniformization_coarsening` (local uniformization of $\nu_1$). The step with $w^N$ in Step (i) is `Singularity.T6Coarsening.exists_pow_mul_mem`. The full proposition is box B5 of tamnd/singularity-lean#687, in progress.
+Lean: the preparation is in the module `T6Coarsening`: `Singularity.T6Coarsening.exists_isSmallestNontrivialConvexSubgroup_of_two_le_ringKrullDim` (the group $\Delta$ exists, $\Delta \ne \Gamma$, and $\Delta$ is archimedean), `Singularity.T6Coarsening.residueTrdeg_coarsening_ne_zero` ($d(\nu_1) \ge 1$) and `Singularity.T6Coarsening.hasLocalUniformization_coarsening` (local uniformization of $\nu_1$). The step with $w^N$ in Step (i) is `Singularity.T6Coarsening.exists_pow_mul_mem`. The full proposition is `Singularity.T6RankReduction.hasLocalUniformization_of_two_le_ringKrullDim` (box B5, tamnd/singularity-lean#735), with $\mathrm{LU}(p, m)$ for $m < n$ as the hypothesis `hlow` and the rank as `2 ≤ ringKrullDim V`. Its three steps are `Singularity.T6RankReduction.exists_isRegularLocalRing_center_coarsening` (Step (i)), `Singularity.T6RankReduction.exists_regular_quotient` (Step (ii)) and `Singularity.T6Gluing.hasRegularCenter_of_gluing` (Step (iii), Lemma 13.5.2).
 
 *Proof.* The preparation. By Theorem 13.2.13 the rank $\rho$ of $\nu$ is finite. By Lemma 13.3.2, $\Gamma = \Gamma_\nu$ has a smallest nonzero convex subgroup $\Delta$, and $\Delta$ is archimedean. Since $\rho \ge 2$, $\Delta \ne \Gamma$. Let $\nu_1$ be the coarsening of $\nu$ along $\Delta$ (Definition 13.3.5), with valuation ring $\mathcal{O}_{\nu_1}$, maximal ideal $\mathfrak{m}_{\nu_1}$ and residue field $\kappa_1$. Write $x \mapsto \bar x$ for the residue map $\mathcal{O}_{\nu_1} \to \kappa_1$. Let $\bar\nu$ be the residue valuation of $\kappa_1$ (Proposition 13.3.7). It has value group $\Delta$ and is trivial on $k$. For $x \in \mathcal{O}_{\nu_1}$ we have $x \in \mathcal{O}_\nu$ if and only if $\bar x \in \mathcal{O}_{\bar\nu}$, and $x \in \mathfrak{m}_\nu$ if and only if $\bar x \in \mathfrak{m}_{\bar\nu}$ (Proposition 13.3.7, part 1). By Theorem 13.3.9, part 4, $d(\nu_1) \ge 1$. By Corollary 13.4.6, with the hypothesis $\mathrm{LU}(p, m)$ for $m < n$, the coarsening $\nu_1$ has local uniformization over $k$.
 
@@ -164,9 +164,9 @@ Example 13.5.10 below follows the proof for the valuation of Example 13.5.3.
 
 This is Theorem 3.43.9.
 
-Status: a result of this project. The proof is new, and it is not yet in a journal. An outside expert has not read it.
+Status: a result of this project. The proof is new, and it is not yet in a journal. An outside expert has not read it. It is proved in Lean (tamnd/singularity-lean#735).
 
-Lean: `Singularity.localUniformizationInDim_iff_zeroDimensional`, a weaker form in which the right side is local uniformization of each valuation with $d = 0$, of each rank. The step from rank at least 2 to rank one is Proposition 13.5.5, in progress (tamnd/singularity-lean#687). The Lean library states the reduction of [NS14] as the named hypothesis `Singularity.RankOneReductionInDim`, a definition of type `Prop` and not an axiom. Its Lean proof from Proposition 13.5.5 is also in progress (tamnd/singularity-lean#687).
+Lean: `Singularity.T6RankReduction.localUniformizationInDim_iff_rankOneAlgebraic`, with $\mathrm{LU}(p, m)$ for $m < n$ as the hypothesis `hlow` (tamnd/singularity-lean#735). Its right side is `Singularity.LocalUniformizationRankOneAlgebraicInDim p n`, the statement $\mathrm{Core}(p, n)$. The older form `Singularity.localUniformizationInDim_iff_zeroDimensional` is weaker: its right side is local uniformization of each valuation with $d = 0$, of each rank. The Lean library states the reduction of [NS14] as `Singularity.RankOneReductionInDim`, a definition of type `Prop` and not an axiom, and `Singularity.T6RankReduction.rankOneReductionInDim_holds` proves it from Proposition 13.5.5.
 
 *Proof.* $\mathrm{Core}(p, n)$ is a special case of $\mathrm{LU}(p, n)$. Conversely, assume $\mathrm{Core}(p, n)$. Let $k$ be a field of characteristic $p$, let $F/k$ be a function field of transcendence degree $n$, and let $\nu$ be a valuation of $F/k$. There are three cases.
 
@@ -180,9 +180,9 @@ A valuation of rank 0 is trivial, so it is in case 2. So each valuation is in on
 
 This is Corollary 3.43.10.
 
-Status: a result of this project, from Proposition 13.5.5, Corollary 13.4.6, Lemma 13.6.1, Proposition 13.6.2 and the cited Theorems 13.6.5 and 13.6.6. Theorem 13.6.5 is the case $m = 2$, from the theorem of Lipman (Volume 4, Theorem 2.2.1). Theorem 13.6.6 is the case $m = 3$, from [CP19, Theorem 1.1] (Lemma 3.43.3). It is not yet in a journal. It does not prove $\mathrm{LU}(p, 4)$, because $\mathrm{Core}(p, 4)$ is open.
+Status: a result of this project, from Proposition 13.5.5, Corollary 13.4.6, Lemma 13.6.1, Proposition 13.6.2 and the cited Theorems 13.6.5 and 13.6.6. Theorem 13.6.5 is the case $m = 2$, from the theorem of Lipman (Volume 4, Theorem 2.2.1). Theorem 13.6.6 is the case $m = 3$, from [CP19, Theorem 1.1] (Lemma 3.43.3). It is not yet in a journal. It does not prove $\mathrm{LU}(p, 4)$, because $\mathrm{Core}(p, 4)$ is open. It is proved in Lean for $p$ prime, with the cited Theorems 13.6.5 and 13.6.6 as hypotheses (tamnd/singularity-lean#735).
 
-Lean: `Singularity.localUniformizationFour_iff_zeroDimensional`, the equivalence in the weaker form of the Lean line of Theorem 13.5.6, for all primes $p$ together, with `Singularity.LocalUniformizationTrdegTwo` and `Singularity.localUniformization_three` as hypotheses. The claim for rank at least 2 is in progress (tamnd/singularity-lean#687).
+Lean: `Singularity.T6RankReduction.hasLocalUniformization_of_two_le_ringKrullDim_four` (the claim for rank at least 2) and `Singularity.T6RankReduction.localUniformizationInDim_four_iff` (the equivalence), for $p$ prime, with `Singularity.LocalUniformizationTrdegTwo` and `Singularity.localUniformization_three` as hypotheses (tamnd/singularity-lean#735). The claim for $d \ge 1$ is `Singularity.hasLocalUniformization_of_residueTrdeg_ne_zero` with `Singularity.localUniformizationInDim_lt_four`. The older form `Singularity.localUniformizationFour_iff_zeroDimensional` is the equivalence in the weaker form, for all primes $p$ together.
 
 *Proof.* $\mathrm{LU}(p, 0)$ is Lemma 13.6.1, $\mathrm{LU}(p, 1)$ is Proposition 13.6.2, $\mathrm{LU}(p, 2)$ is Theorem 13.6.5, and $\mathrm{LU}(p, 3)$ is Theorem 13.6.6. Each of them is a statement over each field of characteristic $p$, and this is the form that the two arrows need: Corollary 13.4.6 uses it over the fields $k(y_1, \dots, y_d)$, and Step (ii) of Proposition 13.5.5 uses it over $k$ (Proposition 13.6.8). So the hypothesis "$\mathrm{LU}(p, m)$ for each $m < 4$" of Proposition 13.5.5, Corollary 13.4.6 and Theorem 13.5.6 holds. Apply Proposition 13.5.5 and Corollary 13.4.6 with $n = 4$ for the first claim, and Theorem 13.5.6 with $n = 4$ for the second. $\square$
 
@@ -192,9 +192,9 @@ The open part of $\mathrm{LU}(p, 4)$ is $\mathrm{Core}(p, 4)$: the valuations of
 
 This is Corollary 3.43.11.
 
-Status: a result of this project, from Theorem 13.5.6. It is not yet in a journal.
+Status: a result of this project, from Theorem 13.5.6. It is not yet in a journal. It is proved in Lean (tamnd/singularity-lean#735).
 
-Lean: this statement is not in Lean. The Lean statement `Singularity.RankOneReductionInDim` is a close form (Exercise 4).
+Lean: `Singularity.T6RankReduction.forall_localUniformizationInDim_iff`, with no hypothesis (tamnd/singularity-lean#735). The Lean statement `Singularity.RankOneReductionInDim` is a close form (Exercise 4), and `Singularity.T6RankReduction.rankOneReductionInDim_holds` proves it for each $p$ and $n$.
 
 *Proof.* Assume $\mathrm{LU}(p, n)$ for all $n \ge 0$. Each valuation that $\mathrm{Core}(p, n)$ is about is a valuation of a function field of transcendence degree $n$ over a field of characteristic $p$, so $\mathrm{LU}(p, n)$ gives it local uniformization. So $\mathrm{Core}(p, n)$ holds for all $n \ge 1$. Conversely, assume $\mathrm{Core}(p, n)$ for all $n \ge 1$. We prove $\mathrm{LU}(p, n)$ by induction on $n$. The case $n = 0$ is Lemma 13.6.1. Let $n \ge 1$, and assume $\mathrm{LU}(p, m)$ for each $m < n$. Then Theorem 13.5.6 and $\mathrm{Core}(p, n)$ give $\mathrm{LU}(p, n)$. $\square$
 
@@ -205,11 +205,11 @@ Lean: this statement is not in Lean. The Lean statement `Singularity.RankOneRedu
 3. The method. The proof of [NS14] treats the rank one step through local blowups, as Lemma 13.5.2 does. Proposition 13.5.5 makes one step from $\nu$ to $\nu_1$ and $\bar\nu$, and it gets local uniformization of $\nu_1$ from arrow (b) for each rank of $\nu_1$. So it needs no induction on the rank. It uses the dimension formulas (D1) and (D2), so it works only for rings essentially of finite type over a field. Example 13.2.10 shows that (D1) can fail for other rings.
 4. The status. [NS14] and [Tem23] are published papers. Proposition 13.5.5 and Theorem 13.5.6 have a written proof in this handbook, and an outside expert has not read it.
 
-No proof in this chapter uses [NS14] or [Tem23]. The Lean library uses the statement of [NS14] as the named hypothesis `Singularity.RankOneReductionInDim`, and Proposition 13.5.5 is planned to remove it (tamnd/singularity-lean#687).
+No proof in this chapter uses [NS14] or [Tem23]. The Lean library states [NS14] for function fields in two forms: `Singularity.RankOneReductionInDim`, over all fields of characteristic $p$, and `Singularity.RankOneReductionOverField k n`, over one field $k$. Proposition 13.5.5 proves the first form in Lean (`Singularity.T6RankReduction.rankOneReductionInDim_holds`, tamnd/singularity-lean#735). The main theorems of Section 13.12 still take the second form as the hypothesis `hred`. The step of the Lean proof works over one field (Definition 13.12.5), and box A7 is to drop `hred` (in progress, tamnd/singularity-lean#687).
 
 Status: a remark.
 
-Lean: this remark is not in Lean. The definition `Singularity.RankOneReductionInDim` that it names is on the main branch.
+Lean: this remark is not in Lean. The definition `Singularity.RankOneReductionInDim` that it names is on the main branch, and `Singularity.T6RankReduction.rankOneReductionInDim_holds` proves it.
 
 ### Examples
 
@@ -236,7 +236,7 @@ Lean: this example is not in Lean.
 1. Let $R$ be the Whitney umbrella $(k[x, y, z]/(z^2 - x^2 y))_{(x, y, z)}$, and let $\mathfrak{p} = (x, z)$. Show that $\mathfrak{p}$ is prime, that $R/\mathfrak{p} = k[y]_{(y)}$ is regular, and that $R_\mathfrak{p}$ is not regular. So the hypothesis on $R_\mathfrak{p}$ in Lemma 13.5.2 does not follow from the hypothesis on $R/\mathfrak{p}$. Hint: in $R_\mathfrak{p}$ the element $y$ is a unit and $(z/x)^2 = y$, so $z/x$ is integral over $R_\mathfrak{p}$. Show that $z/x \notin R_\mathfrak{p}$, and use that a regular local ring is normal.
 2. Let $R = (k[x, y, z, w]/(xy - zw))_{(x, y, z, w)}$ and $\mathfrak{p} = (x, z)$. Show that $R/\mathfrak{p} = k[y, w]_{(y, w)}$, that $R_\mathfrak{p}$ is a discrete valuation ring with parameter $z$, and that $\operatorname{ht} \mathfrak{p} = 1$. Let $\nu$ be the monomial valuation of $k(y, z, w)$ with values in $\mathbb{Z} \times (\mathbb{Z} + \mathbb{Z}\sqrt 2)$ with the lexicographic order, and with $\nu(z) = (1, 0)$, $\nu(y) = (0, 1)$ and $\nu(w) = (0, \sqrt 2)$. Show that the center of the first coordinate on $R$ is $\mathfrak{p}$. Follow the proof of Lemma 13.5.2 with $a = y$, and show that $R' = k[y, w, z']_{(y, w, z')}$ with $z' = z/y$. Hint: $y \cdot x = w \cdot z$, so $d_1 = y$.
 3. In Lemma 13.5.2, show that $R \subseteq R' \subseteq R_\mathfrak{p}$. Then let $R = k[y, w]_{(y, w)}$, with the valuation of Example 13.5.3 and $\nu_1$ its first coordinate. Show that $\mathfrak{p} = (w)$, that the proof gives $a = 1$, and that $R' = R$. Hint: for the first part, $\mathfrak{m}_{\nu_1} \cap B \subseteq \mathfrak{m}_\nu \cap B$. For the second part, $\mathfrak{p}$ has the single generator $w$, so $m = 1$ and $d_1 = 1$.
-4. Let $n \ge 0$. Assume that for each $m \le n$ and each field $k$ of characteristic $p$, each valuation of rank one of each function field of transcendence degree $m$ over $k$ has local uniformization. Show that $\mathrm{LU}(p, n)$ holds. This is the statement `Singularity.RankOneReductionInDim`. Hint: induction on $m$, with Lemma 13.6.1 and Theorem 13.5.6.
+4. Let $n \ge 0$. Assume that for each $m \le n$ and each field $k$ of characteristic $p$, each valuation of rank one of each function field of transcendence degree $m$ over $k$ has local uniformization. Show that $\mathrm{LU}(p, n)$ holds. This is the statement `Singularity.RankOneReductionInDim`. Hint: induction on $m$, with Lemma 13.6.1 and Theorem 13.5.6. The Lean proof, `Singularity.T6RankReduction.rankOneReductionInDim_holds`, is a strong induction on $n$ with Proposition 13.5.5.
 5. Let $F/k$ have transcendence degree 2, and let $\nu$ be a valuation of rank 2. Show that the proof of Proposition 13.5.5 uses only $\mathrm{LU}(p, 0)$ and $\mathrm{LU}(p, 1)$, and say where it uses each of them. Hint: by Theorem 13.3.9, part 4, $d(\nu_1) = 1$, so Corollary 13.4.6 uses $\mathrm{LU}(p, 1)$ over $k(y_1)$. In Step (ii), $m \le 1$.
 6. In Example 13.5.10, let $Z = \{x, y, w, w^3/y^2\}$. Show that $Z \subseteq \mathcal{O}_\nu$, and follow the three steps of the proof of Proposition 13.5.5. Hint: $w^3/y^2 = y w'^3$ lies in $k[y, w']$.
 
@@ -246,18 +246,18 @@ Lean: this example is not in Lean.
 - It does not prove the cited input $\mathrm{LU}(p, m)$ for $m = 2, 3$. Section 13.6 states it with its sources.
 - It does not give local monomialization or an embedded form of local uniformization. The ring $R'$ of Lemma 13.5.2 is regular, but the proof gives no normal crossings.
 - It does not prove the theorems of [NS14] and [Tem23] in their general form. Proposition 13.5.5 is only for function fields.
-- Proposition 13.5.5 is not yet proved in Lean. Its Lean proof is box B5 of tamnd/singularity-lean#687, in progress. The gluing lemma is proved in Lean (box B4, tamnd/singularity-lean#710).
+- It does not give the Lean form of arrow (a) over one field, `Singularity.RankOneReductionOverField k 4`, which is the hypothesis `hred` of Section 13.12. Proposition 13.5.5 and the gluing lemma are proved in Lean (boxes B5 and B4, tamnd/singularity-lean#735 and #710), and this form follows from them with the cited Theorems 13.6.5 and 13.6.6. Box A7 is to state it, in progress (tamnd/singularity-lean#687).
 
 ### Status
 
 - Lemma 13.5.1 is elementary.
 - Lemma 13.5.2, Proposition 13.5.5, Theorem 13.5.6 and Corollaries 13.5.7 and 13.5.8 are Lemma 3.43.5, Proposition 3.43.8, Theorem 3.43.9 and Corollaries 3.43.10 and 3.43.11. They are results of this project with complete written proofs. They are not yet in a journal, and an outside expert has not read them. Corollary 13.5.7 also uses the cited Theorems 13.6.5 and 13.6.6.
-- In Lean: Lemma 13.5.2 is proved in the affine form of its Lean line (tamnd/singularity-lean#710). The formulas (D1) and (D2) and the preparation of Proposition 13.5.5 are proved. The full Proposition 13.5.5 is in progress (tamnd/singularity-lean#687). Theorem 13.5.6 and Corollary 13.5.7 are in Lean only in the weaker form of their Lean lines.
+- In Lean: Lemma 13.5.2 is proved in the affine form of its Lean line (tamnd/singularity-lean#710). The formulas (D1) and (D2) are proved. Proposition 13.5.5, Theorem 13.5.6 and Corollaries 13.5.7 and 13.5.8 are proved, with the hypotheses of their Lean lines (tamnd/singularity-lean#735).
 - Examples 13.5.3, 13.5.4, 13.5.10 and 13.5.11 are elementary.
 
 ### Notes and references
 
-- [NS14] J. Novacoski and M. Spivakovsky, Reduction of local uniformization to the rank one case, in Valuation Theory in Interaction, EMS, 2014, arXiv 1204.4751. Used: Theorem 1.1, for the comparison in Remark 13.5.9 and as the Lean hypothesis `Singularity.RankOneReductionInDim`. No proof of this section uses it.
+- [NS14] J. Novacoski and M. Spivakovsky, Reduction of local uniformization to the rank one case, in Valuation Theory in Interaction, EMS, 2014, arXiv 1204.4751. Used: Theorem 1.1, for the comparison in Remark 13.5.9 and as the Lean statements `Singularity.RankOneReductionInDim` and `Singularity.RankOneReductionOverField`. No proof of this section uses it.
 - [Tem23] M. Temkin, the reduction of local uniformization to height one, arXiv 2301.09160. Used: Theorem 2.3.1, only for the comparison in Remark 13.5.9.
 - [CP19] V. Cossart and O. Piltant, Resolution of singularities of arithmetical threefolds, J. Algebra 529 (2019). Used: Theorem 1.1, through Theorem 13.6.6, in Corollary 13.5.7.
 - [CP08] V. Cossart and O. Piltant, Resolution of singularities of threefolds in positive characteristic I, J. Algebra 320 (2008). With its sequel, enough in place of [CP19] in Corollary 13.5.7 when $k$ is perfect (Proposition 13.6.8).

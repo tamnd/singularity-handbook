@@ -178,7 +178,7 @@ The next lemma is Step (i) of the proof of Proposition 3.43.8. It is the only pl
 
 Status: a result of this project. It is Step (i) of the proof of Proposition 3.43.8, and it is not yet in a journal.
 
-Lean: `Singularity.T6Coarsening.exists_valuation_eq_lt_one` (part 1, in the multiplicative notation of Mathlib, where $\nu(w) > 0$ becomes $v(w) < 1$) and `Singularity.T6Coarsening.exists_pow_mul_mem` (part 2). Part 3 is not in Lean.
+Lean: `Singularity.T6Coarsening.exists_valuation_eq_lt_one` (part 1, in the multiplicative notation of Mathlib, where $\nu(w) > 0$ becomes $v(w) < 1$) and `Singularity.T6Coarsening.exists_pow_mul_mem` (part 2). Part 3 is in Lean in the form that Step (i) of Proposition 13.5.5 uses, in `Singularity/Valuation/T6RankReductionSteps.lean` (tamnd/singularity-lean#735). The theorem `Singularity.T6RankReduction.isRegularLocalRing_center_iff_of_le` says: if each element of $A$ has the form $c/w^n$ with $c \in A_1$, then the local ring of $A$ at $\mathfrak{q}$ is regular if and only if the local ring of $A_1$ at $\mathfrak{q}_1$ is regular. The theorem `Singularity.T6RankReduction.exists_isRegularLocalRing_center_coarsening` is Step (i). The equality $(A_1)_{\mathfrak{q}_1} = A_\mathfrak{q}$ is not in the statement.
 
 *Proof.* 1. The group $\Delta \ne 0$ has an element $\delta > 0$, and $\delta = \nu(w)$ for some $w \in F$. Then $w \in \mathfrak{m}_\nu$ and $\nu_1(w) = \pi(\delta) = 0$, so $w \notin \mathfrak{m}_{\nu_1}$.
 
@@ -226,7 +226,7 @@ Lean: this example is not in Lean.
 ### Status
 
 - Lemmas 13.3.1, 13.3.2 and 13.3.8 and Propositions 13.3.6 and 13.3.7 are standard, with complete proofs here. Propositions 13.3.6 and 13.3.7 are in Lean, except parts 3 and 4 of Proposition 13.3.6. Lemma 13.3.8 and parts 1 and 2 of Lemma 13.3.2 are in Lean, and so is $\Delta_1 \ne \Gamma$ in part 3. The rank formulas of Lemma 13.3.1, part 4, and Lemma 13.3.2, part 3, are not in Lean.
-- Theorem 13.3.9 and Lemma 13.3.10 are the preparation and Step (i) of Proposition 3.43.8. They are results of this project, not yet in a journal. In Lean, `Singularity/Valuation/T6Coarsening.lean` proves the bound $d(\nu_1) \ge 1$ of Theorem 13.3.9 and parts 1 and 2 of Lemma 13.3.10, with no `sorry`. The other parts are not in Lean.
+- Theorem 13.3.9 and Lemma 13.3.10 are the preparation and Step (i) of Proposition 3.43.8. They are results of this project, not yet in a journal. In Lean, `Singularity/Valuation/T6Coarsening.lean` proves the bound $d(\nu_1) \ge 1$ of Theorem 13.3.9 and parts 1 and 2 of Lemma 13.3.10, with no `sorry`, and `Singularity/Valuation/T6RankReductionSteps.lean` proves part 3 of Lemma 13.3.10 in the form of Step (i) (tamnd/singularity-lean#735). The other parts are not in Lean.
 - Examples 13.3.3, 13.3.4 and 13.3.11 to 13.3.13 are elementary.
 
 ### Notes and references

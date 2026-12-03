@@ -52,7 +52,7 @@ Mark: a theorem of the literature. Temkin proves the same reduction for a class 
 
 **Theorem 2.7.5 (rank at least 2, or $d \ge 1$, in transcendence degree 4).** Let $F/k$ be a function field of transcendence degree 4. Each valuation of $F/k$ of rank at least 2, and each valuation with $d \ge 1$, has local uniformization.
 
-Lean: `Singularity.localUniformizationFour_iff_zeroDimensional` (a weaker form of the equivalence in Corollary 3.43.10, Section 3.43)
+Lean: `Singularity.T6RankReduction.hasLocalUniformization_of_two_le_ringKrullDim_four` (rank at least 2) and `Singularity.T6RankReduction.localUniformizationInDim_four_iff` (the equivalence in Corollary 3.43.10), for $p$ prime, with local uniformization in transcendence degrees 2 and 3 as hypotheses (tamnd/singularity-lean#735). The case $d \ge 1$ is `Singularity.hasLocalUniformization_of_residueTrdeg_ne_zero`.
 
 Mark: a reduction proved in this handbook. It is Volume 9, Corollary 3.43.10, with Lemma 3.43.4 for $d \ge 1$ and Proposition 3.43.8 for rank at least 2. The proof is direct, for function fields, and it does not use Theorem 2.7.4. Its input is local uniformization in transcendence degree at most 3 over fields that are not perfect, such as $k(y)$ for a transcendental $y$. This input is Lemma 3.43.3, which rests on Cossart and Piltant [CP19, Theorem 1.1] (Theorem 2.1.4). So the open part of $\mathrm{LU}_4$ is rank one with $d = 0$. Then $F\nu = k$, because $F\nu$ is algebraic over $k$ and $k$ is algebraically closed. Temkin writes that "already uniformizability of valuations on fourfolds over a perfect fields is wide open" [Tem23, Remark 2.1.11].
 
@@ -162,7 +162,7 @@ This statement is not in Lean.
 
 *Proof.* The trivial valuation has its center at the generic point, which is regular. By Theorem 2.7.5 we can assume that $\nu$ has rank one and $d = 0$, so $F\nu = k$ and $1 \le r \le 4$. The table lists each case for each $r$: the group is $\mathbb{Z}^r$ or not finitely generated, and for $\mathbb{Z}^r$ the field is in the complete case or not. The known cases are Theorems 2.7.6 and 2.7.7 with Proposition 2.7.9, and the other cases are the three conjectures. $\square$
 
-Proposition 2.7.14 does not make the problem smaller. The kernels K2 and K3 are open, and $\mathrm{Res}_4$ needs Conjecture 2.7.13 in addition. Kernel K1 is Theorem 4.1.1 over an algebraically closed field, with no outside reading. So the hypothesis of Proposition 2.7.14 reduces to Conjectures 2.7.11 and 2.7.12. Chapter 13 states this form as Theorem 13.1.7. Section 13.4 writes the case $d \ge 1$ of Theorem 2.7.5 in full (arrow (b), the change of the ground field), and Section 13.5 will write the case of rank at least 2 (arrow (a)). The proposition is for an algebraically closed field. The text does not prove that the case of a perfect field reduces to it.
+Proposition 2.7.14 does not make the problem smaller. The kernels K2 and K3 are open, and $\mathrm{Res}_4$ needs Conjecture 2.7.13 in addition. Kernel K1 is Theorem 4.1.1 over an algebraically closed field, with no outside reading. So the hypothesis of Proposition 2.7.14 reduces to Conjectures 2.7.11 and 2.7.12. Chapter 13 states this form as Theorem 13.1.7. Section 13.4 writes the case $d \ge 1$ of Theorem 2.7.5 in full (arrow (b), the change of the ground field), and Section 13.5 writes the case of rank at least 2 (arrow (a)). Lean proves both cases (tamnd/singularity-lean#735). The proposition is for an algebraically closed field. The text does not prove that the case of a perfect field reduces to it.
 
 ### The second decomposition
 
@@ -202,7 +202,7 @@ This section does not prove local uniformization or resolution of singularities 
 
 ### Status
 
-This section is a survey with two small statements. Theorems 2.7.4, 2.7.6, 2.7.7 and 2.7.15 and part 2 of Proposition 2.7.8 are cited from the literature. Proposition 2.7.3 and Theorems 2.7.5 and 2.7.16 are proved in Volumes 3, 5 and 9. Part 1 of Proposition 2.7.8 rests on Theorem 3.23.11. Propositions 2.7.9 and 2.7.14 are elementary and proved here. Parts 1 and 3 of Proposition 2.7.9 are proved in Lean (tamnd/singularity-lean#716). Conjectures 2.7.11 to 2.7.13 are open. Conjecture 2.7.10 is proved over an algebraically closed field by Theorem 4.1.1 (Target T1), with no outside reading.
+This section is a survey with two small statements. Theorems 2.7.4, 2.7.6, 2.7.7 and 2.7.15 and part 2 of Proposition 2.7.8 are cited from the literature. Proposition 2.7.3 and Theorems 2.7.5 and 2.7.16 are proved in Volumes 3, 5 and 9. Part 1 of Proposition 2.7.8 rests on Theorem 3.23.11. Propositions 2.7.9 and 2.7.14 are elementary and proved here. Parts 1 and 3 of Proposition 2.7.9 are proved in Lean (tamnd/singularity-lean#716), and so is Theorem 2.7.5, with the cited theorems in transcendence degrees 2 and 3 as hypotheses (tamnd/singularity-lean#735). Conjectures 2.7.11 to 2.7.13 are open. Conjecture 2.7.10 is proved over an algebraically closed field by Theorem 4.1.1 (Target T1), with no outside reading.
 
 ### Notes and references
 
