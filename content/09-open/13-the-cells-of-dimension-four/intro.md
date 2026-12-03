@@ -22,6 +22,10 @@ Section 13.3 proves that a value group of finite rank has a smallest nonzero con
 
 Section 13.4 proves arrow (b). It lifts a transcendence basis of the residue field (Lemma 13.4.1), changes the ground field (Lemma 13.4.2 and Lemma 13.4.3, which is Volume 5, Lemma 1.4.2), computes the invariants over the new field (Proposition 13.4.4), and proves Lemma 3.43.4 (Corollary 13.4.6). It ends with the case of transcendence degree 4 (Corollary 13.4.7) and three examples.
 
-Sections 13.5 to 13.12 are not written yet. Their titles and their content can change. The plan in Section 13.1 lists them: arrow (a) and the gluing lemma, the transcendence degrees 0 to 3, the Abhyankar cell, the complete case, the cell $(3, 1)$, the table with the proof of Theorem 13.1.7, the open part, and the formal proof.
+Section 13.7 proves the Abhyankar cell $(n, 0)$ over an algebraically closed field: $F$ lies in the henselization of a monomial subfield $k(x)$. It cites [KK05] and [Cut20] over other fields.
+
+Section 13.8 proves Proposition 2.7.9, states [KK09, Theorem 1.5], and settles the complete parts of the cells $(2, 2)$ and $(1, 3)$.
+
+Sections 13.5, 13.6 and 13.9 to 13.12 are not written yet. Their titles and their content can change. The plan in Section 13.1 lists them: arrow (a) and the gluing lemma, the transcendence degrees 0 to 3, the cell $(3, 1)$, the table with the proof of Theorem 13.1.7, the open part, and the formal proof.
 
 Each section has examples and exercises with hints. Each section ends with a list of what it does not prove, its status and its references.
