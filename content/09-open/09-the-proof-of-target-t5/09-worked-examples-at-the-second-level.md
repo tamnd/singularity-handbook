@@ -8,7 +8,7 @@ reviewed_by: []
 ---
 ## Worked examples at the second level
 
-This section takes explicit fields through the case split of Target T5-R. Each field is a subfield $F = k(x, t_1, t_2)$ of a field of Hahn series. So each element has a series, and each value is the least exponent of a series. We compute every value and every pseudo Cauchy sequence (pCs) that an argument uses, and we checked each number twice by hand. The cells are those of Section 9.1: cell 1 ($\lambda_1 = \infty$), cell 2 (the approximation type of $t_2$ over $E$ is transcendental), cell 3 (the type is algebraic, and a good pair of Corollary 3.59.11 generates $F$) and cell 4 (Setting S with no good pair). The examples are Test 1 and Test 2 of Section 3.58 (Examples 9.9.3 and 9.9.4), one field for each decided cell (Examples 9.9.5 to 9.9.9), the field $F_*$ of Section 9.8 (Example 9.9.10) and the test bed of Cossart and Piltant (Example 9.9.11). A table at the end gives the cell of each example and the result that closes it.
+This section takes explicit fields through the case split of Target T5-R. Each field is a subfield $F = k(x, t_1, t_2)$ of a field of Hahn series. So each element has a series, and each value is the least exponent of a series. We compute every value and every pseudo Cauchy sequence (pCs) that an argument uses, and we checked each number twice by hand. The cells are those of Section 9.1: cell 1 ($\lambda_1 = \infty$), cell 2 (the approximation type of $t_2$ over $E$ is transcendental), cell 3 (the type is algebraic, and a good pair of Corollary 3.59.11 generates $F$) and cell 4 (Setting S with no good pair). The examples are Test 1 and Test 2 of Section 3.58 (Examples 9.9.3 and 9.9.4), one field for each decided cell (Examples 9.9.5 to 9.9.9), the field $F_*$ of Theorem 9.8.15 (Example 9.9.10) and the test bed of Cossart and Piltant (Example 9.9.11). A table at the end gives the cell of each example and the result that closes it.
 
 Sections 3.58 and 3.59 choose the transcendental elements of their examples by a count. Here we choose them explicitly, over a larger field of constants, so that each value can be computed. Two lemmas make this work. Lemma 9.9.1 reads distances off the coefficients of a series, and Lemma 9.9.2 turns a bound on distances into the transcendental type. The section proves no new case of T5-R. Example 9.9.6, a field in cell 2 and not in cell 1, is new.
 
@@ -24,7 +24,7 @@ The data of Test 2 add $\vartheta = u_1^{-2}w$, $t_1 = \vartheta^2 + \vartheta$,
 
 Two fields of constants. Let $k_0 = \overline{\mathbb{F}}_2$, the field of Sections 3.58 and 3.59. Let $k_*$ be the algebraic closure of $\mathbb{F}_2(\sigma_n, r_n : n \ge 1)$, where the $\sigma_n$ and $r_n$ are algebraically independent over $\mathbb{F}_2$. Both fields are countable. The proofs of Propositions 3.58.9, 3.58.12, 3.58.13 and 3.59.20 use only that $k$ is algebraically closed of characteristic 2 and countable. The countability serves only to choose $z$. So these results hold for $k = k_*$, and we use them for both fields.
 
-Closures. For a set $S \subseteq \mathbb{M}$ let $\operatorname{cl}(S)$ be the closure in $\mathbb{M}$ of $K_0(S)^a$. It is a complete and algebraically closed field [Kuh-book]. Section 9.8 defines the invariant $\tau(F)$ with these closures: $\tau(F) = 0$ if $F \subseteq \operatorname{cl}(\emptyset)$, $\tau(F) = 1$ if $\tau(F) \ne 0$ and $F \subseteq \operatorname{cl}(u)$ for some $u \in \mathbb{M}$, and $\tau(F) = 2$ in the other cases. We use the exchange theorem of Section 9.8: if $s_1 \notin \operatorname{cl}(s_2)$ and $s_2 \notin \operatorname{cl}(s_1)$, then no $u \in \mathbb{M}$ has $s_1, s_2 \in \operatorname{cl}(u)$.
+Closures. For a set $S \subseteq \mathbb{M}$ let $\operatorname{cl}(S)$ be the closure in $\mathbb{M}$ of $K_0(S)^a$. It is a complete and algebraically closed field [Kuh-book]. Definition 9.8.1 defines the invariant $\tau(F)$ with these closures: $\tau(F) = 0$ if $F \subseteq \operatorname{cl}(\emptyset)$, $\tau(F) = 1$ if $\tau(F) \ne 0$ and $F \subseteq \operatorname{cl}(u)$ for some $u \in \mathbb{M}$, and $\tau(F) = 2$ in the other cases. We use Theorem 9.8.4: if $s_1 \notin \operatorname{cl}(s_2)$ and $s_2 \notin \operatorname{cl}(s_1)$, then no $u \in \mathbb{M}$ has $s_1, s_2 \in \operatorname{cl}(u)$.
 
 Good pairs. As in Section 9.7, a pair $(u, v)$ of elements of $F$ is good if $v$ is transcendental over $k(x, u)$, and $v$ lies in the closure of $k(x, u)$ or is of transcendental type over $k(x, u)$. We say that $v$ is dense over $k(x, u)$ in the first case.
 
@@ -261,7 +261,7 @@ $$E = K_0(t_1), \qquad F_* = E(t_2), \qquad g = X^2 + X + t_1.$$
 6. M($F_*$) holds, and $\nu$ has local uniformization on $F_*$.
 7. Whether $F_*$ lies in cell 4 is open.
 
-Status: a result of this project; the proof in this section has not had an outside reading. It has the cited input of Propositions 3.58.9 and 3.58.12, Theorems 3.58.7 and 3.59.14, the exchange theorem of Section 9.8, Theorem 9.4.6 and Corollary 9.4.9. Part 7 is open. The numbers are a direct computation, checked twice by hand.
+Status: a result of this project; the proof in this section has not had an outside reading. It has the cited input of Propositions 3.58.9 and 3.58.12, Theorems 3.58.7 and 3.59.14, Theorem 9.8.4, Theorem 9.4.6 and Corollary 9.4.9. Part 7 is open. The numbers are a direct computation, checked twice by hand.
 
 This statement is not in Lean.
 
@@ -273,7 +273,7 @@ This statement is not in Lean.
 
 (4) Lemma 9.9.1, part 3, twice. First take $S = \{\vartheta'\}$. Then $k_S$ is the algebraic closure of $\mathbb{F}_2(\sigma_n : n \ge 1)$. The coefficients $r_n$ of $\xi$ at $1 + s_n \to 2$ are algebraically independent over $k_S$. So $\nu(\xi - a) < 2$ for $a \in K_0(\vartheta')^a$. Next take $S = \{\xi\}$. Then $k_S$ is the algebraic closure of $\mathbb{F}_2(r_n : n \ge 1)$. The coefficients $\sigma_n$ of $\vartheta'$ at $s_n \to 1$ are algebraically independent over $k_S$. So $\nu(\vartheta' - a) < 1$ for $a \in K_0(\xi)^a$.
 
-(5) The element $\vartheta'$ is a root of $g \in F_*[X]$, and $\xi = t_2 - \vartheta'$. Assume that $F_* \subseteq \operatorname{cl}(u)$ for some $u \in \mathbb{M}$. The field $\operatorname{cl}(u)$ is algebraically closed, so $\vartheta' \in \operatorname{cl}(u)$ and $\xi \in \operatorname{cl}(u)$. By part 4 and the exchange theorem of Section 9.8 this is impossible. So $\tau(F_*) = 2$. If $\vartheta' \in \operatorname{cl}(t_2)$, then $\xi = t_2 - \vartheta' \in \operatorname{cl}(t_2)$ too, and the exchange theorem gives the same contradiction.
+(5) The element $\vartheta'$ is a root of $g \in F_*[X]$, and $\xi = t_2 - \vartheta'$. Assume that $F_* \subseteq \operatorname{cl}(u)$ for some $u \in \mathbb{M}$. The field $\operatorname{cl}(u)$ is algebraically closed, so $\vartheta' \in \operatorname{cl}(u)$ and $\xi \in \operatorname{cl}(u)$. By part 4 and Theorem 9.8.4 this is impossible. So $\tau(F_*) = 2$. If $\vartheta' \in \operatorname{cl}(t_2)$, then $\xi = t_2 - \vartheta' \in \operatorname{cl}(t_2)$ too, and the exchange theorem gives the same contradiction.
 
 (6) We follow the chain of five steps.
 
@@ -363,7 +363,7 @@ No example of this section lies in cell 4 by a proof. We know no field of the da
 ### Status
 
 - Lemma 9.9.1 is a result of this project, with the cited input [Kap42] for part 1. Lemma 9.9.2 is a classical argument of Kaplansky.
-- Examples 9.9.3 to 9.9.11 are results of this project. Their numbers are a direct computation, checked twice by hand. They rest on the results of Sections 3.58, 3.59, 9.2 and 9.3 that each status line names. Example 9.9.10 also rests on the exchange theorem of Section 9.8, on Theorem 9.4.6 and Corollary 9.4.9, and on Propositions 9.5.6 to 9.5.8.
+- Examples 9.9.3 to 9.9.11 are results of this project. Their numbers are a direct computation, checked twice by hand. They rest on the results of Sections 3.58, 3.59, 9.2 and 9.3 that each status line names. Example 9.9.10 also rests on Theorem 9.8.4, on Theorem 9.4.6 and Corollary 9.4.9, and on Propositions 9.5.6 to 9.5.8.
 - Example 9.9.6 is new. The explicit choices $z_0$, $\xi$ and the constants $a_n, b_n$ are new. The other examples write known results of Sections 3.58, 3.59, 9.1 and 9.2 again with all values computed.
 - We found no error in the computations of Sections 3.58 and 3.59 that this section uses. Example 9.9.9, part 1, gives a second proof of Step 2 of the proof of Proposition 3.59.22 that does not use Krasner's lemma.
 - No statement of this section is in Lean.
