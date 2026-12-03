@@ -175,6 +175,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ### Changed
 
+- Volume 8, Section 2.2: a new subsection "The named hypothesis in Lean" states Hypothesis 2.2.11 (the moduli of stable curves, Lean form), explains each of its parts and why the proof needs it, proves that the stable curves satisfy it (Proposition 2.2.12) and its first consequences (Corollary 2.2.13), checks it on Example 2.2.3 (Example 2.2.14), and adds Exercises 5 and 6. The Lean line of Hypothesis 2.2.5 now names `Singularity.StableCurveModuli` (step B3.1 of tamnd/singularity#9, tamnd/singularity-lean#699). Volume 8, Chapter 4: step B3.1 and the row of SG0000004J now name the structure.
 - Volume 9, Section 7.1 and the introduction of Chapter 7: the plan and the proof of part 3 of Theorem 7.1.3 now point to Section 7.5, and the introduction has a paragraph on Section 7.5.
 
 ## [0.9.5] - 2026-12-03
