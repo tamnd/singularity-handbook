@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.9.3] - 2026-12-03
+
 ### Added
 
 - Volume 9, Chapter 9 (The proof of Target T5): a new chapter that starts the proof of Target T5 for students. Section 9.1 gives the data of Target T5 (Definition 9.1.1), the field $F$ (Lemma 9.1.2), the exclusion of $m = 0$ (Lemma 9.1.3), T5-R and T5-HR in exact form (Definitions 9.1.4 and 9.1.5), the form in Lean (Remark 9.1.7), the four cells and the plan. Section 9.2 proves cell 1 with no use of Target T4 (Proposition 9.2.1), shows that a discrete value group forces an infinite distance (Lemma 9.2.2) and that an infinite distance gives the transcendental type (Proposition 9.2.3), and proves M and local uniformization for $m = 1$ with an elementary argument (Theorem 9.2.4). Section 9.3 proves M of the first level for each distance (Proposition 9.3.2) and cell 2 (Theorem 9.3.3), and writes the step of transcendental type again for sequences indexed by $\mathbb{N}$ (Lemmas 9.3.4 to 9.3.6 and Theorem 9.3.7), with Test 1 and Test 2 of Section 3.58 as examples. Each section has exercises with hints. Cell 4 and T5-HR stay open. It follows tamnd/singularity-lean#678. These are results of this project with no outside reader.
