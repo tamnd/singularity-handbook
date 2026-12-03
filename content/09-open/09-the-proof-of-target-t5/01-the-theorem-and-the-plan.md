@@ -161,7 +161,7 @@ Section 9.2 treats cell 1 and the case $m = 1$. The key fact for cell 1 is that 
 
 Section 9.3 treats cell 2. It proves M($E$) for each $\lambda_1$, by Theorem 3.47.2 in case (b). Then Theorem 3.58.7 gives M($F$). The section writes the proof of Theorem 3.58.7 again for sequences indexed by $\mathbb{N}$, in the form that the Lean statement uses.
 
-Sections 9.4 and 9.5 are not written yet. Section 9.4 will treat a descent by perturbation of one generator, which answers Question 3.59.15 in a family of cases. Section 9.5 will treat cell 3 and the exchange of a root. Section 9.6 studies T5-HR: it shows which parts of the proof of Chapter 4 go through over the base $N_1$, and where each part stops. Section 9.7 collects what the chapter proves on cell 4 (Proposition 9.7.1 and Theorem 9.7.2), and it states the open parts as questions. Sections 9.6 and 9.7 also cite results of the research notes that Sections 9.4 and 9.5 will write.
+Section 9.4 treats a descent by perturbation of one coordinate, which answers Question 3.59.15 when the perturbed element has a finite distance to the algebraic closure of the base (Theorem 9.4.6). Section 9.5 extends cell 3 (Theorem 9.5.10), studies the exchange of a root and the relative degrees, and proves M($F$) in a list of cases of cell 4 (Theorem 9.5.22). Section 9.6 studies T5-HR: it shows which parts of the proof of Chapter 4 go through over the base $N_1$, and where each part stops. Section 9.7 collects what the chapter proves on cell 4 (Proposition 9.7.1 and Theorem 9.7.2), and it states the open parts as questions.
 
 ### Exercises
 

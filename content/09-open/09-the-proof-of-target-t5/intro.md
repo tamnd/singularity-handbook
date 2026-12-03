@@ -12,20 +12,22 @@ Write $\lambda_1$ for the distance of $t_1$ to $K_0$ and $\lambda_2$ for the dis
 |---|---|---|
 | 1 | $\lambda_1 = \infty$ | proved (Proposition 9.2.1), with no use of Target T4 |
 | 2 | the approximation type of $t_2$ over $E$ is transcendental | proved (Theorem 9.3.3), for each $\lambda_1$ |
-| 3 | the type is algebraic, and one pair of generators of $F$ over $K_0$ is good in the sense of Corollary 3.59.11 | proved in Section 3.59 (Corollary 3.59.11, Theorem 3.59.13); Section 9.5 will write it again |
-| 4 | Setting S (Definition 3.59.1) with no good pair inside $F$ | open in general, and some cases are proved in Section 9.7 (Proposition 9.7.1, Theorem 9.7.2); it needs $m \ge 2$ |
+| 3 | the type is algebraic, and one pair of generators of $F$ over $K_0$ is good in the sense of Corollary 3.59.11 | proved in Section 3.59 (Corollary 3.59.11, Theorem 3.59.13); Section 9.5 extends it to a good pair $(u, v)$ in $F$ with $F \subseteq h(k(x, u, v))$, and to one element $v$ in $F^h$ (Theorem 9.5.10) |
+| 4 | Setting S (Definition 3.59.1) with no good pair inside $F$ | open in general, and some cases are proved in Sections 9.5 and 9.7 (Theorem 9.5.22, Proposition 9.7.1, Theorem 9.7.2); it needs $m \ge 2$ |
 
 The cells overlap. Cell 1 with $\lambda_2 < \infty$ lies in cell 2 (Exercise 1 of Section 9.3). For $m = 1$ the hypothesis $\lambda_2 < \infty$ of T5-R never holds, so T5-R is empty in this case (Theorem 9.2.4).
 
 ### What the chapter proves, and what it does not prove
 
-The first three sections prove these results. Each one is a result of this project. The proofs in this chapter have not had an outside reading.
+The first five sections prove these results. Each one is a result of this project. The proofs in this chapter have not had an outside reading.
 
 1. The data of Target T5 force $m \ge 1$ (Lemma 9.1.3), and $F$ is a valued function field of rank one over $k$ with the transcendence degree $m + 2$ (Lemma 9.1.2).
 2. For $m = 1$ both distances are infinite, $F$ lies in the closure of $k(x_1)$, and M($F$) and local uniformization hold (Theorem 9.2.4). The proof uses only Proposition 3.45.10 and an elementary argument for $k(x_1)$. It does not use Target T4, Target T9 or Theorem 3.47.2. So T5-R in dimension 3 is not an open problem: its hypothesis is never met.
 3. In cell 1, M($F$) holds (Proposition 9.2.1). The proof uses Theorem 3.47.2, part 3, and Proposition 3.45.10. Target T4 gives a second proof.
 4. M($E$) holds for each value of $\lambda_1$ (Proposition 9.3.2).
 5. In cell 2, M($F$) holds (Theorem 9.3.3). The proof uses Theorem 3.58.7, which Section 9.3 writes again for sequences indexed by $\mathbb{N}$ (Theorem 9.3.7).
+6. M goes down from a field $B(\eta)$ to $F$ when $F \subseteq h(B(\eta))$ and $\eta$ has a finite distance to the algebraic closure of $B$ (Theorem 9.4.6). The henselization keeps the type of an element (Theorem 9.4.10), and an element of $F^h$ of transcendental type over $B$ can be replaced by one in $F$ (Proposition 9.4.14). The analogue of Theorem 9.4.10 for the algebraic type is false (Example 9.4.18).
+7. In cell 4, Section 9.5 proves M($F$) in a list of cases (Theorem 9.5.22): a good pair in $F$ with $F \subseteq h(k(x, u, v))$ (Theorem 9.5.10), a family of descents from the field of condition H2 (Propositions 9.5.8 and 9.5.9), two new cases of Question 3.59.23 (Propositions 9.5.6 and 9.5.7), and an intrinsic test for the harmless form of the gap (Theorem 9.5.16). It shows that the Krasner condition (K) is used only to put a root into $F^h$ (Lemma 9.5.3), and that the relative degree $[A(E) : N(E)]$ is infinite if $h(E)$ has an infinite chain of immediate extensions (Proposition 9.5.11, which is conditional).
 
 The chapter does not prove T5-R in cell 4 in general, and it does not prove T5-HR in any case with $\lambda_2 < \infty$. The step of algebraic type over a base with M is open in general (Section 3.59). The descent inside the henselization is open (Question 3.59.15), and so is the smallest open case of Test 2 (Question 3.59.23). The dimension 4 case of T5-R, that is $m = 2$, is open exactly in cell 4. The chapter does not prove local uniformization in characteristic $p$ in dimension 4 or more, and it does not prove the open problem $\mathrm{Res}(p, 4)$ of this volume.
 
@@ -38,9 +40,7 @@ In tamnd/singularity-lean the statement T5-R is the proposition `Singularity.Pro
 | 9.1 | The theorem and the plan | the data of Target T5, T5-R and T5-HR in exact form, the four cells, the plan | `Singularity.PropertyMSecondLevel` and its two cases |
 | 9.2 | The case split and dimension three | cell 1, the discrete value group, the case $m = 1$ | `Singularity.PropertyMCompleteFirstLevel` (a second proof of cell 1) |
 | 9.3 | The step of transcendental type at the second level | M($E$), cell 2, a proof of Theorem 3.58.7 for students | `Singularity.PropertyMSecondLevelTranscendental`, `Singularity.PropertyMPseudoLimitStep` |
-| 9.4 | Descent by perturbation | planned: the property M goes down from a field $B(\eta)$ to $F$ when one generator is perturbed | none yet |
-| 9.5 | The step of algebraic type and the exchange | planned: cell 3, the exchange of a root, the open statement of the second level exchange | none yet |
+| 9.4 | The descent by perturbation of one coordinate | the property M goes down from $B(\eta)$ to $F$ at a finite distance to $B^{ac}$ (Theorem 9.4.6), the henselization keeps the type, the dehenselization, and a counterexample for the algebraic type | none |
+| 9.5 | The step of algebraic type and the exchange | the generator and (K), a root in $F^h$, descents in Test 2 and a family, SLE equivalent to SLE$_F$, the relative degrees, the gap and criterion (F), the proved part in cell 4 (Theorem 9.5.22) | none |
 | 9.6 | Henselian rationality at the second level | T5-HR: which parts of the proof of Chapter 4 go through over the base $N_1$, the repair by Hasse derivatives, and the obstructions | none |
 | 9.7 | The cases that stay open | the proved part of T5-R, the open questions of cell 4 and of T5-HR, and their relations | none |
-
-Sections 9.4 and 9.5 are not written yet. Their titles and their content can change.
