@@ -234,8 +234,8 @@ This statement is not in Lean.
 
 ### What this section does not prove
 
-- It does not prove $\mathrm{MJ}(3, k)$. It proves $\mathrm{MJ}(F, \nu)$ for the pairs of $\mathcal{C}(3, k)$ with $s = 0$. The pairs with $s \in \{1, 2\}$ stay open in this handbook (Problem 11.13.13).
-- It does not prove $\mathrm{MJ}(n, k)$ for any $n \ge 4$. It proves $\mathrm{MJ}$ in the cell 2. In the cells 3, 4 and 5 $\mathrm{MJ}$ stays open (Problems 11.13.12 and 11.6.5). In particular it does not prove $\mathrm{MJ}$ for the pairs of rank one with a finitely generated value group and $s \ge 1$. Proposition 11.13.11 shows why the method fails there.
+- It does not prove $\mathrm{MJ}(3, k)$. It proves $\mathrm{MJ}(F, \nu)$ for the pairs of $\mathcal{C}(3, k)$ with $s = 0$. It does not prove the pairs with $s \in \{1, 2\}$ (Problem 11.13.13). Theorem 11.14.12 proves the pairs with $\Gamma \cong \mathbb{Z}$, and these have $s = 2$.
+- It does not prove $\mathrm{MJ}(n, k)$ for any $n \ge 4$. It proves $\mathrm{MJ}$ in the cell 2. It does not prove $\mathrm{MJ}$ in the cells 3, 4 and 5 (Problems 11.13.12 and 11.6.5). Theorem 11.14.12 proves it in the part of the cell 5 with $\Gamma \cong \mathbb{Z}$. In particular it does not prove $\mathrm{MJ}$ for the pairs of rank one with a finitely generated value group and $s \ge 1$. Proposition 11.13.11 shows why the method fails there.
 - It gives no new case of local uniformization or of Target T7. Corollary 11.13.9, part 3, reproves Theorem 11.7.4.
 - It does not show that the models of Theorem 11.13.8 arise by blow-ups in regular centers, or by the permitted blow-ups of Proposition 11.11.12. It does not solve Problem 11.11.14.
 - It does not prove Proposition 13.7.4, Volume 5, Lemmas 1.3.3 and 2.1.4, Volume 5, Theorem 2.1.5, or [Kuh10, Theorem 1.1]. It uses them.

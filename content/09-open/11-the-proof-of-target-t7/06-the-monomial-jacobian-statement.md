@@ -158,7 +158,7 @@ We do not know a choice of centers and divisors that makes $J_D(f)$ a monomial a
 
 - Definition 11.6.1 is Definition 2.8.12. It is not in Lean.
 - Proposition 11.6.2, Proposition 11.6.3 and Corollary 11.6.4 are Propositions 2.8.13 and 2.8.14 and Corollary 2.8.15, with part 2 of the corollary restated cell by cell. They are results of this project, proved here in full from Theorem 11.1.5 and the sections before. They are not in Lean.
-- Problem 11.6.5 is open for $n \ge 4$. For $n = 2$ it is Theorem 11.11.9, a result of this project that no outside referee has read. For the pairs with $s = 0$, in each dimension, it is Theorem 11.13.8, a result of this project that no outside referee has read. For $n = 3$ and $s \ge 1$ this handbook does not prove it.
+- Problem 11.6.5 is open for $n \ge 4$. For $n = 2$ it is Theorem 11.11.9, a result of this project that no outside referee has read. For the pairs with $s = 0$, in each dimension, it is Theorem 11.13.8, a result of this project that no outside referee has read. For the pairs with $\Gamma \cong \mathbb{Z}$, in each dimension, it is Theorem 11.14.12, a result of this project that no outside referee has read. For $n = 3$ this handbook does not prove it for the pairs with $s = 1$, or for the pairs with $s = 2$ whose value group is not finitely generated.
 - Lemma 11.6.6 is proved from Volume 5, Corollary 4.4.19, and a quoted standard fact. It is in Lean in the charts of the polynomial model. Lemma 11.6.8 is proved in full. It is not in Lean.
 - Examples 11.6.7, 11.6.9 and 11.6.10 are elementary. Example 11.6.7 is in Lean in the polynomial ring of the chart.
 

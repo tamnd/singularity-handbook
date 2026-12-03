@@ -290,8 +290,8 @@ Status: open in this handbook. Proposition 11.14.14 proves the case $M = F$. Thi
 ### Worked examples
 
 **Example 11.14.17 (a discrete value group, $n = 3$, $s = 2$).** Let $p$ be odd. As in Example 11.9.10, choose $u, v \in t^pk[[t^p]]$ that are algebraically independent over $k(t)$. If we add $t^p$ to $u$, they stay independent, so we can assume $u = \sum_{i \ge 1}c_it^{pi}$ with $c_1 \ne 0$. Write $v = \sum_{i \ge 1}d_it^{pi}$. Let $F = k(t, u, v) \subseteq k((t))$ with the $t$-adic valuation. Then $\Gamma_F = \mathbb{Z}$ and $F\nu = k$, so $(F, \nu) \in \mathcal{C}(3, k)$ with $r = 1$ and $s = 2$. Let $A = k[t, u, v]$, $R = k[t, u, v]_{(t, u, v)}$, $D = \{t\}$ and $f = u^2 + t^pv$. The elements $t, u, v$ are a transcendence basis of $F$, and $df = 2u\,du + t^p\,dv \ne 0$, so $f \notin F^p$. By Lemma 11.4.3, part 2,
-$$J_D(f) = (t\partial_tf, \partial_uf, \partial_vf) = (pt^pv, 2u, t^p) = (u, t^p)R.$$
-The elements $u$ and $t^p$ have no common prime factor in the factorial ring $R$, and the ideal is proper, so it is not principal.
+$$J_D(f) = (t\partial_tf, \partial_uf, \partial_vf) = (pt^pv, 2u, t^p) = (u, t^p)R,$$
+because $pt^pv = 0$ and $2$ is a unit. The elements $u$ and $t^p$ have no common prime factor in the factorial ring $R$, and the ideal is proper, so it is not principal.
 
 The ring $R$ is an arc chart with $x_1 = t$, $y = (u, v)$, and $\iota$ the inclusion into $k[[t]] = k[[X]]$. The arc is $\varphi = (u(X), v(X))$. We have $f_0 = u(X)^2 + X^pv(X) \in k[[X^p]]$, so $\delta_1f_0 = 0$, and we are in Case 2 of the proof of Theorem 11.14.9. The coefficients $f_{e_1} = 2u(X)$ and $f_{e_2} = X^p$ have the leading exponent $p$, so $\beta_1 = p$. For $r = 1$ the only chart datum is $b_1 = 1$, so $\sigma$ is the identity and $c = p$. The terms of value at most $p$ give $\Phi_1 = c_1X^p$ and $\Phi_2 = d_1X^p$, and $u - c_1X^p \in X^{2p}k[[X]]$. The standard transformation is
 $$y'_1 = \frac{u - c_1t^p}{t^p}, \qquad y'_2 = \frac{v - d_1t^p}{t^p}, \qquad A'' = k[t, y'_1, y'_2],$$
@@ -303,7 +303,7 @@ This statement is not in Lean.
 
 **Example 11.14.18 (a rational arc pair, $n = 3$, $s = 1$).** Let $p \ge 5$. Choose $g \in k[[X]]$ with $g(0) = 1$ that is transcendental over $k(X)$. It exists, because $k((X))$ has an infinite transcendence degree over $k(X)$ (Example 11.2.11). We use two variables $X, Y$, with $\gamma = (1, \sqrt{2})$, and the arc
 $$\varphi = Y^2 + X^3 + X^6g(X) \in k[[X, Y]].$$
-It is transcendental over $k(X, Y)$. Indeed, in the field $k((X))((Y))$ the element $Y$ is transcendental over $k((X))$, so $k(X, g, Y)$ has the transcendence degree 3 over $k$, and $g$ is transcendental over $k(X, Y)$. Let $F = k(x, y, z)$ with $\nu(h) = \nu_\gamma(h(X, Y, \varphi))$. By Proposition 11.14.14, $(F, \nu) \in \mathcal{C}(3, k)$ with $s = 1$ and $\Gamma_F = \mathbb{Z} + \mathbb{Z}\sqrt{2}$, and $R = k[x, y, z]_{(x, y, z)}$ is an arc chart. The values are $\nu(z) = 2\sqrt{2}$, $\nu(z - y^2) = 3$ and $\nu(z - y^2 - x^3) = 6$.
+It is transcendental over $k(X, Y)$. Indeed, in the field $k((X))((Y))$ the element $Y$ is transcendental over $k((X))$, so $k(X, g, Y)$ has the transcendence degree 3 over $k$, and $g$ is transcendental over $k(X, Y)$. Then $\varphi$ is transcendental over $k(X, Y)$, because $g = (\varphi - Y^2 - X^3)/X^6$. Let $F = k(x, y, z)$ with $\nu(h) = \nu_\gamma(h(X, Y, \varphi))$. By Proposition 11.14.14, $(F, \nu) \in \mathcal{C}(3, k)$ with $s = 1$ and $\Gamma_F = \mathbb{Z} + \mathbb{Z}\sqrt{2}$, and $R = k[x, y, z]_{(x, y, z)}$ is an arc chart. The values are $\nu(z) = 2\sqrt{2}$, $\nu(z - y^2) = 3$ and $\nu(z - y^2 - x^3) = 6$.
 
 Let $A = k[x, y, z]$, $D = \{x, y\}$ and $f = z^2 - y^4$. Then $\partial_zf = 2z \ne 0$, so $f \notin F^p$. By Lemma 11.4.3, part 2, $J_D(f) = (x\partial_xf, y\partial_yf, \partial_zf) = (0, -4y^4, 2z) = (y^4, z)R$. It is not principal, as in Example 11.14.17.
 
@@ -317,7 +317,7 @@ The condition of Definition 11.14.5 holds: $\sigma(X^{6+i}) = X'^{(6+i, 12+2i)}$
 $$f = x^3y^2\,(1 + y^2y')\,(2 + x'_1 + x^3y').$$
 Let $U = (1 + y^2y')(2 + x'_1 + x^3y')$. It is a unit with the residue $2$. The log derivation $\varepsilon_2 = x'_2\partial_{x'_2}$ gives $\varepsilon_2f = x'^c(12U + \varepsilon_2U)$, and $\varepsilon_2U \in \mathfrak{m}''$, because $y^2$ and $x^3$ are monomials in $x'_1, x'_2$. Since $p \ge 5$, $12U + \varepsilon_2U$ is a unit. The other generators $\varepsilon_1f = x'^c(5U + \varepsilon_1U)$ and $\partial_{y'}f = x'^c\partial_{y'}U$ lie in $x'^cR''$. So
 $$J_{D''}(f) = x^3y^2R'' = x'^5_1x'^{12}_2R'',$$
-with $\alpha = c = (5, 12)$, as the proof predicts. Without the translation by $\Phi$, the monomial chart $R'$ of $k[x'_1, x'_2, z]$ with $D' = \{x'_1, x'_2\}$ gives $J_{D'}(f) = J_D(f)R' = (x'^4_1x'^{12}_2, z)R'$ by Lemma 11.13.6. It is not principal, because $z$ is a parameter of $R'$ and does not divide $x'^4_1x'^{12}_2$.
+with $\alpha = c = (5, 12)$, as the proof predicts. Without the translation by $\Phi$, the monomial chart $R'$ of $k[x'_1, x'_2, z]$ with $D' = \{x'_1, x'_2\}$ gives $J_{D'}(f) = J_D(f)R' = (x'^4_1x'^{12}_2, z)R'$ by Lemma 11.13.6. It is not principal, because $z$ is a parameter of $R'$ and does not divide $x'^4_1x'^{12}_2$. The same is true for each chart datum: $y^4$ is a monomial in $x'_1, x'_2$, and $z$ is a parameter of each monomial chart.
 
 This statement is not in Lean.
 
@@ -345,6 +345,7 @@ This statement is not in Lean.
 - Theorem 11.14.12 proves Problem 11.6.5 for the pairs with $\Gamma \cong \mathbb{Z}$, in each dimension. Corollary 11.14.13 proves a part of Problem 11.13.13.
 - Problems 11.14.15 and 11.14.16 are open in this handbook.
 - Examples 11.14.17 and 11.14.18 are elementary computations, checked by hand.
+- A referee check of this section read each proof, both examples and the solutions of the exercises again. It found no mathematical error. It made three small additions to the examples: the term $pt^pv = 0$ in Example 11.14.17, the transcendence of $\varphi$ in Example 11.14.18, and the remark that no monomial chart alone makes $J(f)$ principal there. This check is part of this project. It is not an outside referee.
 - Nothing in this section is in Lean. The lattice lemma is in Lean as `Singularity.latticeLemma`.
 
 ### Notes and references
