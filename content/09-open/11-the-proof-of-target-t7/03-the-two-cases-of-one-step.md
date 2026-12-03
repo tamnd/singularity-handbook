@@ -125,7 +125,7 @@ We call $i_g$ the *dominant index* of $g$ along $(h_j)$. The polynomial $g$ is *
 
 Lean: `Singularity.valuation_sub_pow_ne_of_isLeast` and `Singularity.relIndex_valueGroup_eq_of_isLeast` (part 1)
 
-For parts 2, 3 and 4: this statement is not in Lean. The Lean library has statements close to parts 2 and 3 in an elementary form, with the hypothesis of rank one in the form `MulArchimedean`: `Singularity.range_eq_of_not_exists` and `Singularity.exists_valuation_sub_lt_one_of_not_exists` for part 2, and `Singularity.relIndex_valueGroup_eq_iff_exists` and `Singularity.relIndex_valueGroup_eq_one_of_not_exists` for part 3. They are not linked to this theorem yet. Part 4 needs henselian fields and the defect, which the Lean project does not define.
+For parts 2, 3 and 4: this statement is not in Lean. The Lean library has statements close to parts 2 and 3 in an elementary form, with the hypothesis of rank one in the form `MulArchimedean`: `Singularity.range_eq_of_not_exists` and `Singularity.exists_valuation_sub_lt_one_of_not_exists` for part 2, and `Singularity.relIndex_valueGroup_eq_iff_exists` and `Singularity.relIndex_valueGroup_eq_one_of_not_exists` for part 3. They are not linked to this theorem yet. Part 4 needs henselian fields and the defect. The Lean project defines the defect (`Singularity.Valuation.defect`), but part 4 is not stated with it.
 
 Status: classical. It is Theorem 2.8.6, that is, Volume 5, Theorem 4.6.6, and Corollary 4.6.7. It follows from the theory of pseudo Cauchy sequences of Kaplansky [Kap42] and the theory of defect extensions of Kuhlmann [Kuh-book], [Kuh10b]. We give a complete proof, and we do not claim that it is new.
 
