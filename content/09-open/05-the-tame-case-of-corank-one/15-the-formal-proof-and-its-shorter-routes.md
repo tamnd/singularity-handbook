@@ -31,14 +31,14 @@ An element $w \in \Omega$ has the *support* $(a_n, c_n)_{n \ge 1}$ (`T2Assembly.
 | B2 | `MonomialSection` | Lemma 3.55.11 | proved | `T2MonomialSection.monomialSection_holds` (#617) |
 | B3 | `CompleteChoice` | Lemma 3.55.18, the first part of the proof of Proposition 3.55.19, Theorem 5.8.3, part 1 | proved for $p$ prime | `T2SupportChoice.completeChoice_holds` (#642), from `T2SupportChoice.supportChoice_holds` (#642) and `T2CompleteChoice.completeChoice_of_supportChoice` with `T2CompleteChoice.le_henselization_of_closure_eq_top` (#629) |
 | B4 | `CompleteSupport` | Lemma 3.55.15, part 4 | proved | `T2SupportSequence.completeSupport_holds` (#607) |
-| B5 | `ChainExists` | Proposition 5.4.10 | open | the choice of $n_0$ and $\psi$ and the tower of defect steps are open; the induction of step (f) is `T2Assembly.exists_coordinate_of_chain` |
+| B5 | `ChainExists` | Proposition 5.4.10 | proved for $p$ prime | `T2ChainExists.chainExists_holds` (#645), with `exists_root_hom` for the root monomials $\psi$ and `exists_sum_of_mem_sup` and `exists_max` for the coset decomposition of Lemma 5.4.5; the induction of step (f) is `T2Assembly.exists_coordinate_of_chain` |
 | B6 | `DefectStep` | Proposition 5.4.9 | reduced to `CaseOneDichotomy` | `T2DominanceAtValue.defectStep_of_caseOne`, with `T2DefectStep.defectStep_of_cases` (#625), `T2Dominance.caseTwoOffValue_holds` (#635) and `T2DominanceAtValue.dominanceAtValue_holds` (#641) |
-| B7 | `TameDescent` | Proposition 5.4.12 with Lemma 5.4.11 | reduced for $p$ prime to `ConjugateApproximation` and `SwapCoordinate` | `T2TameDescent.tameDescent_of_prime` (#632) |
+| B7 | `TameDescent` | Proposition 5.4.12 with Lemma 5.4.11 | proved for $p$ prime | `T2ConjugateSwap.tameDescent_holds` (#637), from `T2TameDescent.tameDescent_of_prime` (#632), `T2ConjugateSwap.conjugateApproximation_holds` and `T2ConjugateSwap.swapCoordinate_holds` |
 | B8 | `SupportSequence` | Lemma 5.5.1, part 2 | proved | `T2SupportSequence.supportSequence_holds` (#607) |
 | B9 | `Perturbation` | Lemma 5.4.3 | proved for $p$ prime | `T2UnionPerturbation.perturbation_holds` (#615, with #606) |
 | B10 | `MonomialChange` | Theorem 5.5.3, step 2, with Lemma 5.5.2, part 3 | proved for $p$ prime | `T2SupportFiniteIndex.monomialChange_holds` and `T2SupportFiniteIndex.supportFiniteIndex_holds` (#631) |
 | B11 | `RationalSubfield` | Lemma 5.5.2, parts 1 and 2 in the form used, Theorem 5.5.3, step 4 | proved | `T2RationalSubfield.rationalSubfield_holds` (#612) |
-| B12 | `ChainM` | Lemma 5.5.6, Proposition 5.5.8 | reduced to `ChainCharts` (Theorem 5.13.10) | `T2KeyChain.chainM_of_chainCharts` (#643), with `T2KeyChain.keyChain_holds` (#643); also `T2KeyChain.chainM_of_chainStates` |
+| B12 | `ChainM` | Lemma 5.5.6, Proposition 5.5.8 | reduced to `ChartStep` (Theorem 5.13.10, the step from level $n$ to level $n + 1$) | `T2ChainCharts.chainM_of_chartStep` (#647), with `T2ChainCharts.hasFullCharts_zero` for level $0$ and `T2KeyChain.keyChain_holds` (#643); also `T2KeyChain.chainM_of_chainStates` |
 | B13 | `FiniteChainM` | Proposition 5.9.2, Lemma 5.9.3 | proved for each prime $p$ | `T2FiniteChainM.finiteChainM_holds_of_prime` (#610) |
 | B14 | `Transfer` | Theorem 5.10.3 | proved | `T2Transfer.transfer_holds` (#602) |
 
@@ -279,7 +279,7 @@ Let $b$ be the $b_\sigma$ with the largest $\nu(\theta - b_\sigma)$. For $i \ge 
 
 With Lemma 5.15.18 this gives B7: a coordinate $\theta$ of $M$ over $K'$ gives a coordinate $s$ of $F^h$ over $B$.
 
-*Lean.* `T2TameDescent.tameComponent_of_powerBaseMaximal` (#632), with `isCoordinateOver_apply` and the perturbation `T2Perturbation.IsCoordinateOver.of_perturbation`. (CA) is `T2TameDescent.ConjugateApproximation` and (SW) is `T2TameDescent.SwapCoordinate`. Both are open in Lean. The algebraic maximality is `T2TameDescent.powerBaseMaximal_of_prime`, which is `T2DefectStep.rootBaseMaximal_holds`. So `T2TameDescent.tameDescent_of_prime` gets B7 from (CA) and (SW), with the hypothesis that $p$ is prime.
+*Lean.* `T2TameDescent.tameComponent_of_powerBaseMaximal` (#632), with `isCoordinateOver_apply` and the perturbation `T2Perturbation.IsCoordinateOver.of_perturbation`. (CA) is `T2TameDescent.ConjugateApproximation` and (SW) is `T2TameDescent.SwapCoordinate`. Both are proved in Lean in #637, as `T2ConjugateSwap.conjugateApproximation_holds` and `T2ConjugateSwap.swapCoordinate_holds`. The algebraic maximality is `T2TameDescent.powerBaseMaximal_of_prime`, which is `T2DefectStep.rootBaseMaximal_holds`. So `T2TameDescent.tameDescent_of_prime` gets B7 from (CA) and (SW), with the hypothesis that $p$ is prime, and `T2ConjugateSwap.tameDescent_holds` is B7 for $p$ prime.
 
 **Remark 5.15.20 (comparison with Proposition 5.4.12).** The handbook proof averages over the full group $\Pi = \operatorname{Gal}(M | F^h)$ with $|\Pi| = |A|$, and it uses a degree count in Step 4 to find a good $a$. The proof above averages over the finite group $\Pi'$ of a finite part $M'$ of $M$, and it finds a good $a$ from the identity for $\sum_a\chi_a$. It gets $F^h = B(s)^h$ from Lemma 5.15.17, without the finiteness of $G'/G$.
 
@@ -287,10 +287,8 @@ With Lemma 5.15.18 this gives B7: a coordinate $\theta$ of $M$ over $K'$ gives a
 
 - Theorem 5.1.1 has no complete formal proof. The Lean theorems of Remark 5.15.1 are conditional: they assume the statement of Target T1 and the statements that are still open.
 - Target T1 (B0) is open in Lean. Section 4.8 reduces it to `DescentHypotheses`, and some of those are open.
-- B5 (Proposition 5.4.10) is open in Lean: the choice of $n_0$ and $\varphi'$ (Lemma 5.4.5, part 3) and the tower of defect steps.
 - `CaseOneDichotomy` (Theorem 5.3.8, Case 1, off the values) is open in Lean. So B6 is not proved in Lean.
-- `ConjugateApproximation` and `SwapCoordinate` over an algebraically maximal base are open in Lean. So B7 is not proved in Lean.
-- `ChainCharts` (Theorem 5.13.10) is open in Lean. So B12 is not proved in Lean.
+- `ChartStep`, the step from level $n$ to level $n + 1$ in the proof of Theorem 5.13.10, is open in Lean. So B12 is not proved in Lean. Step (d) of that proof uses Lemma 5.13.7, the regularity of a monomial transform of a regular local ring, and its inputs from [Mat] are not in the project.
 - The union base is not proved defectless in Lean (Theorem 5.11.8).
 - Several Lean theorems assume that $p$ is prime. B13 in the characteristic $0$ needs `T1CompleteCase.MonomialAlgebraicallyMaximal 0 r`, which is not proved.
 - Lean does not prove the value group equality of Lemma 5.5.2, part 2, nor the residue statement there, nor the distance formula of Proposition 5.4.12.
@@ -299,10 +297,11 @@ With Lemma 5.15.18 this gives B7: a coordinate $\theta$ of $M$ over $K'$ gives a
 
 ### Status
 
-Remark 5.15.1 reports the state of the Lean project in main at commit 4ba8297. The proofs of routes (a) to (d) are results of this project, with the cited inputs named in each statement. They had no check by a reader of the project who did not write them. They follow the Lean proofs, and the Lean proofs check the formal statements named in the final remark of each proof. The translation of each Lean statement into the language of this section is ours, and it had no independent check.
+Remark 5.15.1 reports the state of the Lean project in main at commit 1bc3628 (release 0.4.112). The proofs of routes (a) to (d) are results of this project, with the cited inputs named in each statement. They had no check by a reader of the project who did not write them. They follow the Lean proofs, and the Lean proofs check the formal statements named in the final remark of each proof. The translation of each Lean statement into the language of this section is ours, and it had no independent check.
 
 ### Notes and references
 
 - [Kap42] I. Kaplansky, Maximal fields with valuations, Duke Math. J. 9 (1942), 303-321. Theorem 3 gives the limit of a pseudo Cauchy sequence of transcendental type, and the best approximation of an algebraic element over an algebraically maximal field (Theorem 4.2.6).
 - [Kuh-book] F.-V. Kuhlmann, Valuation Theory, book in preparation. The fundamental inequality, henselizations and immediate extensions.
-- The formal proof: tamnd/singularity-lean, issue #580, with the pull requests #602, #606, #607, #610, #612, #615, #617, #625, #629, #631, #632, #635, #641, #642 and #643.
+- [Mat] H. Matsumura, Commutative Ring Theory, Cambridge University Press, 1986. Theorems 14.4, 15.1, 17.8, 23.1 and 23.7 give the flatness and regularity facts that Lemma 5.13.7 uses.
+- The formal proof: tamnd/singularity-lean, issue #580, with the pull requests #602, #606, #607, #610, #612, #615, #617, #625, #629, #631, #632, #635, #641, #642, #643, #645 and #647, and #637 for B7.
