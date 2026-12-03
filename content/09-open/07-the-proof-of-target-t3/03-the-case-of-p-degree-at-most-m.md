@@ -310,7 +310,7 @@ We do not compute the finite set $\Lambda_1$ of this example. Lemma 7.3.1 says o
 
 Status: a claim with a written proof. This is Theorem 6.8.3, without the claim on M($F$), which is Corollary 7.3.14 here. The proof of Theorem 6.8.3 had one line by line check inside the project by a reader of the project who did not write it, and no false step was found. This text had no check by a second person. HR($F$) here does not depend on Theorem 3.47.2. No outside expert has read it.
 
-Lean: for the wild fields, the named hypothesis `Singularity.T3Assembly.HRSmall p r` (in progress, tamnd/singularity-lean#673, not merged). Lean states $d \le m$ as the negation of `Singularity.T3Assembly.IsAnalyticCompletion p r V`. The statement is not proved in Lean.
+Lean: for the wild fields, the named hypothesis `Singularity.T3Assembly.HRSmall p r` (on `main`, tamnd/singularity-lean#720). Lean states $d \le m$ as the negation of `Singularity.T3Assembly.IsAnalyticCompletion p r V`. The statement is not proved in Lean.
 
 This theorem is part 1 of Theorem 7.1.3. It holds in the tame case $s = m$ too.
 
@@ -330,7 +330,7 @@ This statement is not in Lean.
 
 Status: a claim with a written proof, with quoted input of the project: Proposition 3.50.7 and, through it, Theorem 3.47.2, part 3, and Lemma 3.45.8. This is Corollary 6.6.8. When $\Gamma_F$ is not finitely generated, and so in each case with $s < m$, the proof uses Theorem 3.47.2 in case (a), for which the project knows no literature support. The proof had one line by line check inside the project, in its form in Section 6.6, and no outside reading.
 
-Lean: for the wild fields with $d \le m$, `Singularity.T3Assembly.localUniformization_of_pDegree_le` (in progress, tamnd/singularity-lean#673, not merged) gives M($F$) and local uniformization from the named hypotheses `Singularity.T3Assembly.RationalM p r` and `Singularity.T3Assembly.HRSmall p r`. The good ring is not in Lean.
+Lean: for the wild fields with $d \le m$, `Singularity.T3Assembly.localUniformization_of_pDegree_le` (on `main`, tamnd/singularity-lean#720) gives M($F$) and local uniformization from the named hypotheses `Singularity.T3Assembly.RationalM p r` and `Singularity.T3Assembly.HRSmall p r`. The good ring is not in Lean.
 
 *Proof.* HR($F$) is statement 3 of Proposition 3.50.7, and that proposition gives M($F$) and a good ring. Lemma 3.45.6 gives local uniformization. The field $k(x, t')$ is dense in $F$, so it has the value group $\Gamma_F$ (Lemma 3.45.5, part 2). If $\Gamma_F$ is not finitely generated, the proof of Proposition 3.50.7 is in case (a) of Theorem 3.47.2, part 1. This happens when $s < m$. Indeed, if $\Gamma_F$ were finitely generated, then $\Gamma_F \cong \mathbb{Z}^m$ by Lemma 3.55.6, part 4, and $\Gamma_F/p\Gamma_F \cong \mathbb{F}_p^m$, so $s = m$. $\square$
 
@@ -392,7 +392,7 @@ This statement is not in Lean.
 - The text of this section, Examples 7.3.2, 7.3.5, 7.3.8 and 7.3.11, Remark 7.3.16 and the exercises are new and had no check by a second person.
 - We found no false step in the proofs of Chapter 6 that this section restates. Remark 7.3.16 lists the points where this text adds steps or separates dependences.
 - M($F$) in Corollary 7.3.14 depends on Proposition 3.50.7, Theorem 3.47.2 in case (a) and Lemma 3.45.8.
-- No outside expert has read this section. Lean proves only the step in the value group of Lemma 7.3.9 (on `main`). In the work in progress of tamnd/singularity-lean#673, Theorem 7.3.12 is a named hypothesis, and Corollary 7.3.14 is proved from named hypotheses. Section 7.9 describes it.
+- No outside expert has read this section. Lean proves only the step in the value group of Lemma 7.3.9 (on `main`). In the Lean assembly on `main` (tamnd/singularity-lean#720), Theorem 7.3.12 is a named hypothesis, and Corollary 7.3.14 is proved from named hypotheses. Section 7.9 describes it.
 
 ### Notes and references
 
