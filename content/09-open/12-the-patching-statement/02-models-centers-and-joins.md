@@ -139,7 +139,7 @@ Lean: `Singularity.T8Models.centerLocalRing_eq_of_isModel`, for the models `Sing
 4. $X$ is normal if and only if $M$ is normal.
 5. A valuation has a regular center on $X$ if and only if it has a regular center on $M$.
 
-Lean: the complete normal form is `Singularity.IsCompleteNormalModel`, and part 5 is `Singularity.HasRegularCenterOn`. This statement is not in Lean.
+Lean: the complete normal form is `Singularity.IsCompleteNormalModel`, and part 5 is `Singularity.HasRegularCenterOn`. The file `Singularity/Valuation/T8SchemeCharts.lean` (pull request #833) proves the parts that the bridge of Section 12.14 needs. There $X$ is an integral scheme over $k$, with its function field identified with $F$. Part 1 is `Singularity.T8SchemeCharts.isModel_schemeModel_of_isFiniteAffineCover`, for $X$ separated and locally of finite type over $k$. For part 2, `localRings_schemeModel` says that the points of $M$ are the local rings of $X$, and `stalkSubalgebra_injective` says that two distinct points of $X$ have distinct local rings. For part 3, `isCompleteModel_schemeModel_of_isProper` says that $M$ is complete if $X$ is proper over $k$. For part 4, `isNormalModel_schemeModel` says that $M$ is normal if $X$ is normal. For part 5, `isRegularModel_schemeModel` says that $M$ is regular if $X$ is regular. The other directions and the first claim of part 3 are not in Lean.
 
 Status: proved here, except that part 3 uses Theorem 12.2.10, part 2, which is cited, for the direction from complete to proper.
 
