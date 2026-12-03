@@ -93,7 +93,116 @@ Part 3 and Proposition 7.5.34 give HR($E$) with the coordinates $(\xi, t)$. This
 
 ### Wild fields of rational rank one, two and three
 
-(to be written)
+Section 6.10 gives fields with $m = 1$ for all five possible pairs $(s, d)$, and Corollary 6.10.17 gives fields with $(s, d) = (m - 1, m + 1)$ for each $m$. Section 7.2 gives no field with $m \ge 2$ and $s < d \le m$. We now make wild fields with $m = 2$ and $m = 3$ from fields with $m = 1$, by adding spectators. The only tool is a computation of values in a Hahn field.
+
+**Lemma 7.8.3 (spectators in a Hahn field).** Let $m \ge 2$, and let $1, \tau_2, \dots, \tau_m$ be real numbers that are linearly independent over $\mathbb{Q}$. Let $G = \mathbb{Q} + \mathbb{Q}\tau_2 + \dots + \mathbb{Q}\tau_m$, put $x_1 = y$ and $x_j = y^{\tau_j}$ in $H_G$ for $j \ge 2$, and write $x' = (x_2, \dots, x_m)$ and $x'^a = x_2^{a_2} \cdots x_m^{a_m}$ for $a \in \mathbb{Z}^{m-1}$. Let $F_0 \subseteq H_{\mathbb{Q}}$ be a field in the Setting with $m = 1$ and $x_1 \in F_0$, let $\hat F_0$ be its closure in $H_{\mathbb{Q}}$, and let $F = F_0(x')$, with the closure $\hat F$ in $H_G$.
+
+1. For $f_a \in H_{\mathbb{Q}}$, with only finitely many $f_a \ne 0$, we have $\nu(\sum_af_ax'^a) = \min_a(\nu(f_a) + a \cdot \tau)$, where $a \cdot \tau = \sum_ja_j\tau_j$. So $x_2, \dots, x_m$ are algebraically independent over $H_{\mathbb{Q}}$.
+2. $F$ is in the Setting with this $m$, $\Gamma_F = \Gamma_{F_0} \oplus \bigoplus_{j \ge 2}\mathbb{Z}\tau_j$, and $s(F) = s(F_0) + m - 1$.
+3. $\hat F_0 \subseteq \hat F$, and the field $\hat F_0(x')$ is dense in $\hat F$.
+4. $d(F) \le d(F_0) + m - 1$. For each $j \ge 2$ we have $x_j \notin \hat F^p(\hat F_0, x_i : i \ne j)$.
+5. If $\hat F_0$ is perfect, then $x'$ is a $p$-basis of $\hat F$, and $(s(F), d(F)) = (m - 1, m - 1)$.
+6. Assume that $\{b\}$ is a $p$-basis of $\hat F_0$, and that there are a dense subfield $E_0 \subseteq \hat F_0$ with $b \in E_0$, a real number $C_0$ and a derivation $\delta_0 \colon E_0 \to \hat F_0$ with $\delta_0b = 1$ and $\nu(\delta_0h) \ge \nu(h) - C_0$ for each $h \in E_0^\times$. Then $(b, x_2, \dots, x_m)$ is a $p$-basis of $\hat F$, and $d(F) = m$.
+
+Status: a claim with a written proof, no check by a second person. New in this text.
+
+This statement is not in Lean.
+
+The idea. The supports of $f_ax'^a$ lie in the cosets $\mathbb{Q} + a \cdot \tau$ of $\mathbb{Q}$ in $G$, and these cosets are pairwise disjoint. So the spectators do not interact with $F_0$. The partial derivatives in the spectators, and the derivation of $F_0$ extended by $0$ on them, have bounded loss of value, and Lemma 6.10.6 turns them into the $p$-independence that we need.
+
+*Proof.* (1) The support of $f_ax'^a$ lies in $\mathbb{Q} + a \cdot \tau$. Two such cosets for $a \ne a'$ are disjoint, because $1, \tau_2, \dots, \tau_m$ are linearly independent over $\mathbb{Q}$. So the supports of the nonzero terms are pairwise disjoint, and the least exponent of the sum is the least of the least exponents of the terms. If the sum is $0$, each $f_a$ is $0$. This holds for Laurent polynomials in $x'$, so in particular for polynomials.
+
+(2) The valuation of $F$ is the restriction of the valuation of $H_G$. So it is trivial on $k$, of rank one, and its residue field lies between $k$ and the residue field $k$ of $H_G$. By part 1, $x'$ is algebraically independent over $F_0 \subseteq H_{\mathbb{Q}}$, so $\operatorname{trdeg}_kF = 2 + (m - 1) = m + 1$. Each element of $F$ is a quotient of two elements $\sum_af_ax'^a$ with $f_a \in F_0$. By part 1 their values lie in $\Gamma_{F_0} + \sum_j\mathbb{Z}\tau_j$, and the values $\tau_j = \nu(x_j)$ occur. The sum is direct, because $\Gamma_{F_0} \subseteq \mathbb{Q}$. So $\Gamma_F$ has the rational rank $1 + (m - 1) = m$, and $\Gamma_F/p\Gamma_F \cong \Gamma_{F_0}/p\Gamma_{F_0} \oplus \mathbb{F}_p^{m-1}$.
+
+(3) The field $H_{\mathbb{Q}}$ is the subfield of $H_G$ of the series with support in $\mathbb{Q}$. A limit of such series has its support in $\mathbb{Q}$, so $H_{\mathbb{Q}}$ is closed in $H_G$, and $\hat F_0$ is also the closure of $F_0$ in $H_G$. So $\hat F_0 \subseteq \hat F$, and $F \subseteq \hat F_0(x') \subseteq \hat F$. So $\hat F_0(x')$ is dense in $\hat F$.
+
+(4) Let $B_0$ be a $p$-basis of $\hat F_0$, with $d(F_0)$ elements. Put $E = \hat F_0(x')$. Then $\hat F_0 = \hat F_0^p(B_0) \subseteq E^p(B_0)$, so $E = E^p(B_0, x')$. By part 3 and Lemma 7.2.2, part 2, $\hat F = \hat F^p(B_0, x')$, and $d(F) \le d(F_0) + m - 1$.
+
+For the second claim, fix $j \ge 2$. By part 1, $E$ is a rational function field over $\hat F_0$ in $x'$. Let $D_j = \partial/\partial x_j$ be the $\hat F_0$-linear derivation of $E$ with $D_jx_i = 1$ for $i = j$ and $0$ otherwise. For a Laurent polynomial $g = \sum_af_ax'^a$ with $f_a \in \hat F_0$, part 1 gives
+
+$$\nu(D_jg) = \nu\Bigl(\sum_aa_jf_ax'^{a - \varepsilon_j}\Bigr) = \min_{a_j \ne 0 \text{ in } k}(\nu(f_a) + a \cdot \tau) - \tau_j \ge \nu(g) - \tau_j,$$
+
+where $\varepsilon_j$ is the unit vector. For $h = g_1/g_2$ the quotient rule gives $\nu(D_jh) \ge \nu(g_1) + \nu(g_2) - \tau_j - 2\nu(g_2) = \nu(h) - \tau_j$. So Lemma 6.10.6 applies with $N = \hat F$, the dense subfield $E$ and $C = \tau_j$. The extension $\bar D_j$ is $0$ on $\hat F^p$, on $\hat F_0$ and on $x_i$ for $i \ne j$, and $\bar D_jx_j = 1$. By Lemma 6.10.6, part 3, $x_j \notin \hat F^p(\hat F_0, x_i : i \ne j)$.
+
+(5) Here $B_0 = \emptyset$, so $\hat F = \hat F^p(x')$ by part 4. By the second claim of part 4, each step of the tower $\hat F^p \subseteq \hat F^p(x_2) \subseteq \dots \subseteq \hat F^p(x')$ has the degree $p$. So $x'$ is $p$-independent, it is a $p$-basis, and $d(F) = m - 1$. Lemma 7.2.3 gives $s(F_0) \le d(F_0) = 0$, so $s(F) = m - 1$ by part 2.
+
+(6) Let $E' = E_0(x')$. Extend $\delta_0$ to a derivation $\delta \colon E' \to \hat F$ by $\delta(\sum_af_ax'^a) = \sum_a\delta_0(f_a)x'^a$ for $f_a \in E_0$ and by the quotient rule. This is well defined, because $x'$ is algebraically independent over $E_0$ (part 1), and $\delta x_j = 0$. Since $\delta_0(f_a) \in \hat F_0 \subseteq H_{\mathbb{Q}}$, part 1 gives
+
+$$\nu(\delta g) = \min_a(\nu(\delta_0f_a) + a \cdot \tau) \ge \min_a(\nu(f_a) + a \cdot \tau) - C_0 = \nu(g) - C_0$$
+
+for a Laurent polynomial $g$, and the quotient rule gives the same bound for each $h \in E'^\times$. The field $E'$ is dense in $\hat F$. Indeed, approximate the coefficients $f_a \in \hat F_0$ of an element of $\hat F_0[x'^{\pm 1}]$ by elements of $E_0$. Part 1 shows that the error tends to $0$. Quotients follow by the continuity of division, and part 3 does the rest. By Lemma 6.10.6 with $N = \hat F$, the derivation $\delta$ extends to $\bar\delta$, which is $0$ on $\hat F^p$ and on $x'$, with $\bar\delta b = 1$. So $b \notin \hat F^p(x')$. With part 4, each step of the tower $\hat F^p \subseteq \hat F^p(x_2) \subseteq \dots \subseteq \hat F^p(x') \subseteq \hat F^p(x', b)$ has the degree $p$. Part 4 with $B_0 = \{b\}$ gives $\hat F = \hat F^p(b, x')$. So $(b, x')$ is a $p$-basis, and $d(F) = m$. $\square$
+
+**Example 7.8.4 (the pairs (0, 0), (1, 1) and (2, 2)).** Let $F_0 = k(x_1, u)$ with $u = \sum_{i \ge 1}x_1^{i - p^{-i}}$, the field of Example 7.2.6, and let $F = F_0(x_2, \dots, x_m)$ as in Lemma 7.8.3. For $m = 1$ put $F = F_0$.
+
+1. $F = k(x_1, \dots, x_m, u)$ is a rational function field over $k$, in the Setting, with $\Gamma_F = \mathbb{Z}[1/p] \oplus \bigoplus_{j \ge 2}\mathbb{Z}\tau_j$.
+2. $(s, d) = (m - 1, m - 1)$. This is $(0, 0)$, $(1, 1)$ and $(2, 2)$ for $m = 1, 2, 3$. So $F$ is wild.
+3. $\{x_2, \dots, x_m\}$ is a $p$-basis of $\hat F$, and $\hat F \subseteq C_x$ for $x = (x_1, \dots, x_m)$.
+4. $\hat F | F$ is not separable: $x_1^{1/p} \in \hat F$.
+
+This illustrates Proposition 7.3.7 with $B = \{x_2, \dots, x_m\}$, Corollary 7.3.13 ($d = s$ gives HR) and Corollary 7.2.18, item 5.
+
+Status: elementary, from Example 7.2.6 and Lemma 7.8.3. New in this text, with no check by a second person.
+
+This statement is not in Lean.
+
+*Proof.* By Example 7.2.6, $F_0$ is in the Setting, $\Gamma_{F_0} = \mathbb{Z}[1/p]$ and $\hat F_0 = P$ is perfect. Lemma 7.8.3, parts 1, 2 and 5, gives parts 1 and 2 and the $p$-basis. The values $1, \tau_2, \dots, \tau_m$ of $x$ are linearly independent over $\mathbb{Q}$, and the subset $\{x_2, \dots, x_m\}$ of $x$ is a $p$-basis of $\hat F$. So Proposition 7.3.7 gives $\hat F \subseteq C_x$. For part 4, $x_1^{1/p} \in P \subseteq \hat F$, and $x_1^{1/p} \notin F$, because $x_1 \notin F^p$ in the rational function field $F$. An extension that contains a $p$-th root of an element outside $F^p$ is not separable. $\square$
+
+HR($F$) is trivial here, because $F$ is rational. Corollary 7.3.13 still gives a nontrivial family: $x$ with the classes of $\nu(x_2), \dots, \nu(x_m)$ a basis of $\Gamma_F/p\Gamma_F$. Section 7.3 then moves $u$ to a new $t'$. Example 7.8.9 shows this step on a field that is not rational.
+
+**Example 7.8.5 (the pairs (1, 2) and (2, 3): a field with s < d ≤ m for each m ≥ 2).** Let $F_0 = k(x_1, t)$ with $t = \sum_{i \ge 1}x_1^i\theta_i$, the field of Theorem 6.10.20, where $\theta_i$ are the elements of Lemma 6.10.18 with $x_1$ in place of $x$. Let $F = F_0(x_2, \dots, x_m)$ as in Lemma 7.8.3.
+
+1. $F = k(x_1, \dots, x_m, t)$ is a rational function field, in the Setting, with $\Gamma_F = \mathbb{Z}[1/p] \oplus \bigoplus_{j \ge 2}\mathbb{Z}\tau_j$ and $s = m - 1$.
+2. $x = (x_1, \dots, x_m)$ is a $p$-basis of $\hat F$, so $d = m$. For $m = 2$ the pair is $(1, 2)$, and for $m = 3$ it is $(2, 3)$.
+3. $\hat F \subseteq C_x$, and $\hat F | F$ is not separable.
+4. $x_1^{1/p} \notin \hat F$.
+
+So for each $m \ge 2$ there is a field in the Setting with $s < d \le m$, and for $m \ge 3$ it is wild. This answers Question 6.10.28 with yes. By part 3 it also answers the first part of Question 6.6.13 with no for each $m \ge 2$: the family $x$ has values that are linearly independent over $\mathbb{Q}$, $F \subseteq C_x$, and $d = m \ne m - 1 = s$.
+
+Status: a claim with a written proof, no check by a second person. New in this text. It rests on Theorem 6.10.20 and Lemma 6.10.19, with their status, and on Lemma 7.8.3.
+
+This statement is not in Lean.
+
+*Proof.* By Theorem 6.10.20, $F_0 \subseteq H$ is in the Setting with $m = 1$, $\Gamma_{F_0} = \mathbb{Z}[1/p]$, $s(F_0) = 0$, $\hat F_0 = \hat L$, and $\{x_1\}$ is a $p$-basis of $\hat F_0$. Lemma 7.8.3, parts 1 and 2, gives part 1. For part 2 we apply Lemma 7.8.3, part 6, with $b = x_1$, $E_0 = L$, $C_0 = 2$ and $\delta_0 = D$, the derivation of Lemma 6.10.19, part 3. It extends $d/dx_1$, so $Dx_1 = 1$, and $\nu(Dw) > \nu(w) - 2$ for $w \in L^\times$. The field $L$ is dense in $\hat L = \hat F_0$ by definition. So $(x_1, x_2, \dots, x_m)$ is a $p$-basis of $\hat F$, and $d = m$.
+
+(3) The whole family $x$ is a $p$-basis of $\hat F$, and its values are linearly independent over $\mathbb{Q}$. Proposition 7.3.7 with $B = x$ gives $\hat F \subseteq C_x$. Corollary 7.2.18, item 5, gives that $\hat F | F$ is not separable, since $d \le m$.
+
+(4) If $x_1^{1/p} \in \hat F$, then $x_1 \in \hat F^p$, which contradicts part 2. $\square$
+
+Compare Examples 7.8.4 and 7.8.5. Both fields are rational, both have $s = m - 1$, and both have $\hat F \subseteq C_x$. In the first, $\hat F$ contains all $p$-power roots of $x_1$, and $x_1$ drops out of the $p$-basis. In the second, the derivation $D$ survives in the completion and keeps $x_1$ in the $p$-basis. So the value group and the inclusion $\hat F \subseteq C_x$ do not decide $d$. Already for $m = 1$ the extension $\hat F_0 | F_0$ is not separable (Theorem 6.10.20, part 3). We do not compute an explicit element of $\hat F$ that shows it.
+
+**Example 7.8.6 (the pairs (1, 3) and (2, 4)).** Let $F = k(x_1, \dots, x_m, t)$ be the field of Corollary 6.10.17 with $m = 2$ or $m = 3$, with $\gamma_j = \tau_j$ for $j \ge 2$.
+
+1. $\Gamma_F = \mathbb{Z}[1/p] \oplus \bigoplus_{j \ge 2}\mathbb{Z}\tau_j$, so $s = m - 1$, and $d = m + 1$. The pairs are $(1, 3)$ for $m = 2$ and $(2, 4)$ for $m = 3$.
+2. $\hat F$ is a rational complete field of rational rank $m$ of the analytic regime, with the rational coordinate system $(t, x_1, \dots, x_m)$.
+3. No $z \in F^m$ has $F \subseteq C_z$, and $\hat F | F$ is separable.
+4. HR($F$) holds, and it is trivial.
+
+This illustrates Corollary 7.3.15, Corollary 7.2.18 and Theorem 7.4.9, part 1. It shows that $d = m + 1$ does not prevent HR. It only takes away the method of Section 7.3.
+
+Status: elementary, from Corollary 6.10.17, with its status. New in this text, with no check by a second person.
+
+This statement is not in Lean.
+
+*Proof.* Part 1 is Corollary 6.10.17. The field $F$ is a rational function field in $t, x_1, \dots, x_m$, and it is dense in $\hat F$. The values $\nu(x_j)$ are linearly independent over $\mathbb{Q}$. So $(t, x)$ is a rational coordinate system (Definition 7.4.8), and the regime is analytic because $d = m + 1$. This is part 2. Part 3 is Corollary 7.3.15 and Corollary 7.2.18, items 1, 3 and 5. HR($F$) holds with $(x, t)$ itself. $\square$
+
+**Remark 7.8.7 (the wild pairs that we know for m = 2 and m = 3).** For $m = 1$ all five pairs $(s, d)$ allowed by Lemma 7.2.3 occur (Section 6.10). For $m = 2$ the wild pairs allowed by Lemma 7.2.3 have $s \in \{0, 1\}$ and $s \le d \le 3$. For $m = 3$ they have $s \in \{0, 1, 2\}$ and $s \le d \le 4$. This table lists what we know.
+
+| $m$ | pair $(s, d)$ | field | source |
+| --- | --- | --- | --- |
+| 2 | $(1, 1)$ | $k(x_1, x_2, u)$, $u$ of Example 7.2.6 | Example 7.8.4 |
+| 2 | $(1, 2)$ | $k(x_1, x_2, t)$, $t$ of Theorem 6.10.20 | Example 7.8.5 |
+| 2 | $(1, 3)$ | $k(x_1, x_2, t)$, $t$ of Corollary 6.10.17 | Example 7.8.6 |
+| 2 | $(0, 3)$ | $k(x_1, x_2, T)$ of Section 6.22 | Proposition 6.22.16 |
+| 3 | $(2, 2)$ | $k(x_1, x_2, x_3, u)$ | Example 7.8.4 |
+| 3 | $(2, 3)$ | $k(x_1, x_2, x_3, t)$ | Example 7.8.5 |
+| 3 | $(2, 4)$ | $k(x_1, x_2, x_3, t)$ | Example 7.8.6 |
+| 3 | $(0, 4)$ | $k(x_1, x_2, x_3, T)$ of Section 6.22 | Proposition 6.22.16 |
+
+For the field of Section 6.22, Proposition 6.22.16, parts 2, 4 and 5, gives $\Gamma_F = p\Gamma_F$ and $d = m + 1$ for the closure, and the rational field $k(x, T)$ is dense in it. So the rational field has $(s, d) = (0, m + 1)$. All fields in the table are rational, so HR holds for each of them. For $m = 2$ we give no field with the pairs $(0, 0)$, $(0, 1)$ or $(0, 2)$. For $m = 3$ we give none with $(0, d)$ for $d \le 3$ or with $(1, d)$ for any $d$. Exercise 2 gives the tame pair $(m, m)$.
+
+Status: a summary of Examples 7.8.4 to 7.8.6 and of Proposition 6.22.16, with their status.
+
+This statement is not in Lean.
 
 ### A field that is not rational, with d at most m
 
