@@ -43,7 +43,7 @@ This is the regularity part of Lemma 3.45.17 for $s = 1$.
 
 Status: standard ([Mat, Section 19]; [Eis95, Chapter 10]). We give a complete proof from facts 1 to 3.
 
-This statement is not yet in Lean.
+Lean: the regularity, with a part of a regular system of parameters, is `Singularity.isPart_polynomial_of_isRegularSystemOfParameters` (PR #332). The Lean proof of the full theorem with the dimension is in progress (tamnd/singularity-lean#677). Section 10.8 describes both.
 
 We first prove a lemma on extended prime ideals. It gives the chain of prime ideals for the lower bound in part 3.
 
@@ -105,7 +105,7 @@ This is Lemma 3.45.17 for $s = 1$ and $t_1 = t'$.
 
 Status: elementary. The proof below fills in three points that the proof of Lemma 3.45.17 leaves short (Remark 10.5.5).
 
-This statement is not yet in Lean.
+Lean: the state $(R', D_E \cup \{t'\})$ with $R_E \subseteq R'$ is `Singularity.PolynomialState.exists_isState_polynomial`. It is proved in Lean (PR #700), without the dimension formula and part 8. The Lean proof of the full lemma is in progress (tamnd/singularity-lean#677). Section 10.8 describes both.
 
 *Proof.* (1) Let $\varphi \colon R_E[X] \to R_E[t']$ be the substitution $X \mapsto t'$. It is surjective. If $\varphi(f) = 0$ for some nonzero $f$, then $f$ is a nonzero polynomial over $E$ with the root $t'$, because $R_E \subseteq E$. This is not possible, because $t'$ is transcendental over $E$. So $\varphi$ is an isomorphism. It maps the ideal $(\mathfrak{m}, X)$ to $(\mathfrak{m}, t')$. By Theorem 10.5.2, part 1, this ideal is maximal, and $R_E[t']/(\mathfrak{m}, t')$ is the residue field of $R_E$.
 
@@ -173,7 +173,7 @@ Status: elementary.
 
 - Definition 10.5.1, the quoted facts, Lemma 10.5.3 and Theorem 10.5.2 are standard ([Mat], [AM69], [Eis95]). We give complete proofs of Lemma 10.5.3 and Theorem 10.5.2 from the quoted facts.
 - Lemma 10.5.4 is Lemma 3.45.17 for $s = 1$. It is elementary. The proof fills in the three points of Remark 10.5.5. A reading inside the project (research notes, full-reading-1-chapter10) checked it line by line and found no false step.
-- Example 10.5.6 is elementary. No statement of this section is in Lean.
+- Example 10.5.6 is elementary. Section 10.8 gives the state in Lean of Theorem 10.5.2 and Lemma 10.5.4. The other statements of this section are not in Lean.
 
 ### Notes and references
 

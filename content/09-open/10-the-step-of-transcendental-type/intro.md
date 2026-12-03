@@ -10,7 +10,7 @@ The chapter proves Theorem 10.1.1. It is a result of this project with a written
 
 The chapter does not cross the steps of algebraic type. An immediate transcendental step is either a limit of a pCs of transcendental type, or its approximation type is algebraic (Lemma 10.3.9). Section 10.7 gives an explicit step of the second kind over a base with M, and it shows the line where the proof stops (Proposition 10.7.4 and Remark 10.7.5). This step is the defect case, and it is open. The chapter does not prove local uniformization or resolution of singularities in characteristic $p$ in dimension 4 or more, and it does not prove the open problem $\mathrm{Res}(p, 4)$ of this volume.
 
-Nothing in this chapter is in Lean. The Lean statement of Theorem 10.1.1 is the proposition `Singularity.PropertyMPseudoLimitStep` (tamnd/singularity-lean#677). It is stated, and it is not proved. Remark 10.1.2 compares it with Theorem 10.1.1. A formal proof is future work.
+The Lean statement of Theorem 10.1.1 is the proposition `Singularity.PropertyMPseudoLimitStep` (tamnd/singularity-lean#677). Remark 10.1.2 compares it with Theorem 10.1.1. Kaplansky's lemma (Lemma 10.3.7) and the Taylor bound (Lemma 10.4.1) are proved in Lean (PR #694). The Lean proof of Theorem 10.1.1 is in progress (tamnd/singularity-lean#677). Section 10.8 describes the Lean proof and gives the status of each part.
 
 ### The sections
 
@@ -27,5 +27,7 @@ Section 10.5 proves that $R[X]_{(\mathfrak{m}, X)}$ is a regular local ring of d
 Section 10.6 puts the parts together. It proves Steps 1 to 4 as Lemma 10.6.1, then Step 5 and Theorem 10.1.1. Remark 10.6.2 says where each hypothesis is used, and Remark 10.6.3 notes that the proof of M does not use the rank.
 
 Section 10.7 checks each step on explicit examples in characteristic $2$, with all the numbers: Test 1, three polynomials at once, Test 2 with the line where the proof stops, the other order of the tower, and towers of steps of transcendental type (Corollary 10.7.7).
+
+Section 10.8 is for the reader who wants to read the Lean proof. It states the Lean target `Singularity.PropertyMPseudoLimitStep`, compares each hypothesis with Theorem 10.1.1, and names the hypotheses that the Lean proof does not use: the function field, the rank one and $k \subseteq W$. It compares the Lean definitions with Section 10.2, and it takes the Lean modules one at a time. Two differences from the text stand out: Lean proves part 1 of Kaplansky's lemma from part 3, and a general lemma on finite sets replaces Step 5. A table gives each statement of the chapter with its Lean name, its module and its status.
 
 Sections 10.2 to 10.7 have exercises with hints. Each section ends with a list of what it does not prove, its status and its references.

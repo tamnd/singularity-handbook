@@ -117,7 +117,7 @@ This statement is not yet in Lean.
 
 - It does not prove M($E(t)$) when the approximation type of $t$ over $E$ is algebraic. Section 10.7 shows where the proof stops in that case (Remark 10.7.5).
 - It does not prove local uniformization in characteristic $p$ in dimension 4 or more. That problem is open.
-- It does not give a formal proof. The Lean statement `Singularity.PropertyMPseudoLimitStep` is stated, and it is not proved.
+- It does not give a formal proof. Section 10.8 describes the Lean proof of `Singularity.PropertyMPseudoLimitStep` and its status.
 
 ### Status
 
