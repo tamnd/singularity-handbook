@@ -288,7 +288,9 @@ This statement is not in Lean.
 - The proofs use Sections 3.45, 3.46, 3.47 and 3.52 as inputs: Lemma 3.45.11, Theorem 3.45.12, Setting RF (Definition 3.46.1), Theorem 3.47.2, Lemma 3.52.1, Lemma 3.52.5, Remark 3.52.7 and Lemma 3.52.12. These inputs are results of this project that no referee has read yet. The proofs also use Section 3.55, which is a result of this project too.
 - An outside expert has not read the proof of this section. The proofs were read inside the project only.
 - Examples 3.57.12 to 3.57.14 are computed by hand.
-- Nothing in this section is in Lean. Of the inputs, only Lemma 3.55.4 is in Lean (the declarations named in Section 3.55). The map has no nodes for the new statements yet.
+- Nothing in this section is in Lean. Of the inputs, Lemma 3.55.4 is in Lean (the declarations named in Section 3.55), and Lemma 3.45.6 is in Lean as `Singularity.hasLocalUniformization_of_hasPropertyM` (tamnd/singularity-lean#683). The map has no nodes for the new statements yet.
+- The Lean proof of Target T4 is the Lean milestone tamnd/singularity-lean#676. Level 1 of the milestone, Lemma 3.45.6, is done (#683). The other levels are in progress. Corollary 3.57.6 is stated in Lean, for a dense $k(x, t_1)$, as the propositions `Singularity.PropertyMCompleteFirstLevel` and `Singularity.LocalUniformizationCompleteFirstLevel`. They have no Lean proof, so Target T4 has no Lean proof yet.
+- Volume 9, Part 8 writes Theorem 3.57.5 and Corollary 3.57.6 again as Theorem 8.1.2, with each step in full. A reading of Part 8 inside the project (research notes, full-reading-1-chapter8) found no false step in this section. It found two places where this section leaves a step implicit: Step 2 of the proof of Theorem 3.57.5 uses that the map $w$ is injective, and part 1 does not say that the $p$-basis has $m + s$ elements. Theorem 8.5.3, parts 3 and 4, writes both out.
 
 ### Notes and references
 

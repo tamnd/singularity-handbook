@@ -8,7 +8,7 @@ reviewed_by: []
 ---
 ## The theorem and the plan
 
-This section states the main theorem of the chapter, Theorem 8.1.2, which is Target T4 of the project. It fixes the setting and the notation of the chapter, it gives the plan of the proof in six steps, and it lists the input that the chapter uses. It also places the theorem in the table of Section 2.7. Theorem 8.1.2 has the same content as Theorem 3.57.5 and Corollary 3.57.6. Section 3.57 is a research report. This chapter writes the proof again as one text, with each step in full. The section proves no new mathematics. Its only proofs are the short proofs of Corollary 8.1.3 and of the remarks.
+This section states the main theorem of the chapter, Theorem 8.1.2, which is Target T4 of the project. It fixes the setting and the notation of the chapter, it gives the plan of the proof in six steps, and it lists the input that the chapter uses. A reader who wants to see the theorem at work first can read Example 8.1.7 and then Example 8.9.5. It also places the theorem in the table of Section 2.7. Theorem 8.1.2 has the same content as Theorem 3.57.5 and Corollary 3.57.6. Section 3.57 is a research report. This chapter writes the proof again as one text, with each step in full. The section proves no new mathematics. Its only proofs are the short proofs of Corollary 8.1.3 and of the remarks.
 
 ### Setting and notation
 
@@ -42,7 +42,7 @@ Status: a result of this project. It is Theorem 3.57.5 and Corollary 3.57.6 in o
 
 This statement is not in Lean.
 
-*Proof.* The proof takes the whole chapter, and Section 8.9 puts the steps together. Part 1 is Theorem 8.5.3. In part 2 the element $z$ comes from Proposition 8.5.4, with the distance $\lambda$ of Section 8.6. The density of $k(x, z)$ is the perturbation lemma of Section 8.7 when $\lambda < \infty$, and it follows from $\bar K_0 = \hat F$ when $\lambda = \infty$ (Lemma 8.2.7). The equality $F^h = h(k(y))$ is the Krasner step, Lemma 8.4.8, applied over $h(k(y))$ in Section 8.9. Part 3 follows from part 2, because $h(k(y))$ is a henselization of $k(y)$. In part 4, Section 8.8 gives M($k(x, z)$), the completion principle (Theorem 8.4.9) carries M up to $F$, and Lemma 8.3.6 gives local uniformization. $\square$
+*Proof.* The proof takes the whole chapter. Section 8.9, "The proof of Theorem 8.1.2", puts the steps together. Part 1 is Theorem 8.5.3. In part 2 with $\lambda < \infty$, Proposition 8.5.4 with $B = \lambda$ gives the element $z$ and the $p$-basis $y$, and Corollary 8.7.5 gives the density of $k(x, z)$ in $F$. Corollary 8.7.5 rests on the perturbation theorem, Theorem 8.7.3, which rests on the Taylor bound, Theorem 8.6.7. In part 2 with $\lambda = \infty$, Proposition 8.7.6 gives the claims. In both cases the equality $F^h = h(k(y))$ is the Krasner step for a $p$-basis, Lemma 8.9.1, which rests on Lemma 8.4.8. Parts 3 and 4 are Theorem 8.9.2, parts 2 and 3. There Theorem 8.8.2 gives M($k(x, z)$), the completion principle (Theorem 8.4.9) carries M up to $F$, and Lemma 8.3.6 gives local uniformization. $\square$
 
 **Corollary 8.1.3 (Target T4, the form with $t_1 \in F$).** Let $k$, $m$, $s$, $(F, \nu)$ and $x$ be as in Definition 8.1.1, with $\operatorname{trdeg}_kF = m + s$. Let $t_1 \in F$ be such that $k(x, t_1)$ is immediate over $K_0$ and dense in $F$. Then $F$ is henselian rational over $k$, M($F$) holds, and $\nu$ has local uniformization on $F$.
 
@@ -54,16 +54,16 @@ Lean: `Singularity.PropertyMCompleteFirstLevel` (the conclusion M) and `Singular
 
 The Lean statements have the hypotheses of Corollary 8.1.3: $p$ is prime, $k$ is algebraically closed of characteristic $p$, $F$ is a function field over $k$, the valuation ring contains $k$ and has Krull dimension $1$, $0 < m$, $1 \le s$, $\operatorname{trdeg}_kF = m + s$, and `Singularity.IsCompleteOverFirstLevel` holds. The last condition says three things: the values of $x$ are linearly independent over $\mathbb{Q}$, $k(x, t_1)$ is immediate over $k(x)$, and $k(x, t_1)$ is dense in $F$ (Definition 8.2.1, Lean `Singularity.DenseSubfield`).
 
-**Remark 8.1.4 (the two forms are equivalent).** Corollary 8.1.3 is a special case of Theorem 8.1.2. Conversely, Theorem 8.1.2 follows from Corollary 8.1.3 and part 2 of Theorem 8.1.2. Indeed, let $(F, x, t_1)$ be in the setting of Target T4, and let $z$ be as in part 2. Then $k(x, z)$ is dense in $F$. By part 1, $F/K_0$ is immediate, and $K_0 \subseteq k(x, z) \subseteq F$. So $\Gamma \subseteq \Gamma_{k(x, z)} \subseteq \Gamma_F = \Gamma$, and in the same way the residue field of $k(x, z)$ is $k$. So $k(x, z)$ is immediate over $K_0$, and Corollary 8.1.3 applies with $z$ in place of $t_1$. Part 2 uses the perturbation lemma of Section 8.7. So the Lean form, with $t_1 \in F$, loses nothing, but the step from one form to the other is not trivial.
+**Remark 8.1.4 (the two forms are equivalent).** Corollary 8.1.3 is a special case of Theorem 8.1.2. Conversely, Theorem 8.1.2 follows from Corollary 8.1.3 and part 2 of Theorem 8.1.2. Indeed, let $(F, x, t_1)$ be in the setting of Target T4, and let $z$ be as in part 2. Then $k(x, z)$ is dense in $F$. By part 1, $F/K_0$ is immediate, and $K_0 \subseteq k(x, z) \subseteq F$. So $\Gamma \subseteq \Gamma_{k(x, z)} \subseteq \Gamma_F = \Gamma$, and in the same way the residue field of $k(x, z)$ is $k$. So $k(x, z)$ is immediate over $K_0$, and Corollary 8.1.3 applies with $z$ in place of $t_1$. Part 2 uses Corollary 8.7.5, which rests on the perturbation theorem, Theorem 8.7.3. So the Lean form, with $t_1 \in F$, loses nothing, but the step from one form to the other is not trivial.
 
 This statement is not in Lean.
 
 **Remark 8.1.5 (the cases that were known before).** Let $(F, x, t_1)$ be in the setting of Target T4.
 
 1. Let $s = 1$. Then $\operatorname{trdeg}_kF = m + 1$, $\Gamma_F = \Gamma \cong \mathbb{Z}^m$ is finitely generated of rational rank $m$, and the residue field is $k$ (Theorem 8.1.2, part 1). So Theorem 4.1.3 gives M($F$) and local uniformization. For $s = 1$, Theorem 8.1.2 adds parts 2 and 3 only.
-2. Let $\lambda = \infty$. Then $F \subseteq \bar K_0$ (Section 8.9), and $\nu$ is an Abhyankar valuation on $K_0$. So $(F, \nu)$ is in the complete case of Section 2.7, and [KK09, Theorem 1.5] (Theorem 2.7.7) gives local uniformization.
+2. Let $\lambda = \infty$. Then $F \subseteq \bar K_0$ (Proposition 8.7.6), and $\nu$ is an Abhyankar valuation on $K_0$. So $(F, \nu)$ is in the complete case of Section 2.7, and [KK09, Theorem 1.5] (Theorem 2.7.7) gives local uniformization.
 3. Let $m + s \le 3$. Then M($F$) is Theorem 3.48.7.
-4. Let $\lambda < \infty$. Then $m \ge 2$ (Section 8.6, and Lemma 3.57.3, part 2).
+4. Let $\lambda < \infty$. Then $m \ge 2$ (Lemma 8.6.3, part 2, which is Lemma 3.57.3, part 2).
 
 So the theorem adds to the handbook exactly the fields with $s \ge 2$, $m \ge 2$ and $\lambda < \infty$. They have $\operatorname{trdeg}_kF \ge 4$. In transcendence degree 4 the only case is $m = s = 2$.
 
@@ -73,7 +73,7 @@ This statement is not in Lean.
 
 This statement is not in Lean.
 
-**Example 8.1.7 (a field of the theorem with a finite distance).** Let $p$ be a prime, let $k = \bar{\mathbb{F}}_p$, let $m = 2$, and let $E_2 = k(x_1, x_2, t_1, t_2)$ be the field of Example 3.57.12, inside the field $H$ of Hahn series with exponents in $\mathbb{Z} + \mathbb{Z}\sqrt2$. There $\nu(x_1) = 1$, $\nu(x_2) = \sqrt2$, the element $t_1$ is immediate over $K_0$ with $\lambda = 1$, and $t_2 \in \bar E_1$. Then $E_2 \subseteq \bar E_1$, because $\bar E_1$ is a field that contains $x$, $t_1$ and $t_2$ (Lemma 8.2.5, part 1). So $(E_2, x, t_1)$ is in the setting of Target T4 with $s = 2$, and $\operatorname{trdeg}_kE_2 = 4$. The family $(x_1, x_2, t_1, t_2)$ is a transcendence basis of the rational function field $E_2$, so it is a $p$-basis, and $t_1 \notin E_2^p(x)$. So $z = t_1$ is allowed in part 2. Theorem 8.1.2 gives M($E_2$) and local uniformization. Part 3 is clear here, with $T = (x, t_1, t_2)$. Example 3.57.13 gives a field $F = E_2(w)$ of degree $p$ over $E_2$, defined by an Artin and Schreier equation, for which part 3 is not clear from the definition. Section 8.9 gives an example in dimension 4 with all the computations.
+**Example 8.1.7 (a field of the theorem with a finite distance).** Let $p$ be a prime, let $k = \bar{\mathbb{F}}_p$, let $m = 2$, and let $E_2 = k(x_1, x_2, t_1, t_2)$ be the field of Example 3.57.12, inside the field $H$ of Hahn series with exponents in $\mathbb{Z} + \mathbb{Z}\sqrt2$. There $\nu(x_1) = 1$, $\nu(x_2) = \sqrt2$, the element $t_1$ is immediate over $K_0$ with $\lambda = 1$, and $t_2 \in \bar E_1$. Then $E_2 \subseteq \bar E_1$, because $\bar E_1$ is a field that contains $x$, $t_1$ and $t_2$ (Lemma 8.2.5, part 1). So $(E_2, x, t_1)$ is in the setting of Target T4 with $s = 2$, and $\operatorname{trdeg}_kE_2 = 4$. The family $(x_1, x_2, t_1, t_2)$ is a transcendence basis of the rational function field $E_2$, so it is a $p$-basis, and $t_1 \notin E_2^p(x)$. So $z = t_1$ is allowed in part 2. Theorem 8.1.2 gives M($E_2$) and local uniformization. Part 3 is clear here, with $T = (x, t_1, t_2)$. Example 3.57.13 gives a field $F = E_2(w)$ of degree $p$ over $E_2$, defined by an Artin and Schreier equation, for which part 3 is not clear from the definition. Example 8.9.5 is an example in dimension 4 with all the computations.
 
 This statement is not in Lean.
 
@@ -82,23 +82,23 @@ This statement is not in Lean.
 The proof has six steps. The table after the list gives the section of each step.
 
 1. The value group and a $p$-basis. The field $E_1$ is dense in $\hat F$, so $F/K_0$ is immediate. The values of $x$ are a basis of $\Gamma_F = \Gamma$, so $x$ is $p$-independent in $F$ and extends to a $p$-basis.
-2. The choice of $z$. Choose $z \in F$ near $t_1$, closer than the distance $\lambda$, and outside $F^p(x)$. Then $(x, z)$ extends to a $p$-basis $y$ of $F$, and $y$ is a separating transcendence basis.
-3. The density of $k(x, z)$. If $\lambda < \infty$, the system $(t_1, x)$ is analytically bounded, and a Newton iteration in the closure of $k(x, z)$ shows that $t_1$ lies in this closure. So $k(x, z)$ is dense in $F$. If $\lambda = \infty$, then $K_0$ is already dense in $F$.
-4. The property M for $k(x, z)$. The field $k(x, z)$ has transcendence degree $m + 1$, a value group $\Gamma \cong \mathbb{Z}^m$ and the residue field $k$. So Theorem 4.1.3 (Target T1) gives M($k(x, z)$). Theorem 3.47.2, part 3, gives it too.
-5. The completion principle. The base $E = k(x, z)$ is dense in $F$, and $F$ is a finite separable extension of $E(s_2, \dots, s_s)$. Theorem 8.4.9 carries M from $E$ to $F$.
+2. The choice of $z$. Let $\lambda < \infty$. Choose $z \in F$ with $\nu(z - t_1) > \lambda$ and $z \notin F^p(x)$. Then $(x, z)$ extends to a $p$-basis $y$ of $F$, and $y$ is a separating transcendence basis (Proposition 8.5.4). The distance $\lambda$ is not attained in $K_0$ and $m \ge 2$ (Lemma 8.6.3).
+3. The density of $k(x, z)$. Let $\lambda < \infty$. The Taylor bound (Theorem 8.6.7) bounds the Hasse derivatives in $t_1$ of the polynomials over $h(K_0)$. With it, a Newton iteration in the closure of $k(x, z)$ shows that $t_1$ lies in this closure (Theorem 8.7.3). So $k(x, z)$ is dense in $F$ (Corollary 8.7.5). If $\lambda = \infty$, then $K_0$ is already dense in $F$, and each $p$-basis $(x, b_1, \dots, b_s)$ gives $z = b_1$ (Proposition 8.7.6).
+4. The property M for $k(x, z)$. The field $k(x, z)$ has transcendence degree $m + 1$, a value group $\Gamma \cong \mathbb{Z}^m$ and the residue field $k$ (Proposition 8.8.1). Theorem 5.14.4, part 2, gives M($k(x, z)$) (Theorem 8.8.2). Theorem 4.1.3 (Target T1) and Theorem 3.47.2, part 3, give it too (Remark 8.8.3).
+5. The completion principle. The base $E = k(x, z)$ is dense in $F$, the elements $s_2, \dots, s_s$ are algebraically independent over $E$, and $F$ is a finite separable extension of $E(s_2, \dots, s_s)$. Theorem 8.4.9 carries M from $E$ to $F$ (Theorem 8.9.2, part 3).
 6. M gives local uniformization (Lemma 8.3.6).
 
-The property HR($F$) needs one more step, the Krasner step. The field $N = h(k(y))$ is dense in $F^h$, and $F^h/N$ is finite and separable. Lemma 8.4.8 puts $F^h$ inside the henselization of the henselian field $N$, so $F^h = N$.
+The property HR($F$) needs one more step, the Krasner step for a $p$-basis (Lemma 8.9.1). The field $N = h(k(y))$ is dense in $F^h$, and $F^h/N$ is finite and separable. Lemma 8.4.8 puts $F^h$ inside the henselization of the henselian field $N$, so $F^h = N$.
 
 | Step | Statements | Section |
 |---|---|---|
 | 1. Value group and $p$-basis | Theorem 8.5.3 (Theorem 3.57.5, part 1) | 8.5 |
-| 2. The choice of $z$ | Proposition 8.5.4 (Lemma 3.57.2), with the distance of Lemma 3.57.3 | 8.5, 8.6 |
-| 3. Density of $k(x, z)$ | Lemma 3.57.4 | 8.7 |
-| 4. M($k(x, z)$) | Theorem 4.1.3, Theorem 3.47.2, part 3 | 8.8 |
-| 5. The completion principle | Theorem 8.4.9 (Theorem 3.45.12) | 8.4 |
+| 2. The choice of $z$ | Proposition 8.5.4 (Lemma 3.57.2), Lemma 8.6.3 (Lemma 3.57.3, parts 1 and 2) | 8.5, 8.6 |
+| 3. Density of $k(x, z)$ | Theorem 8.6.7, Theorem 8.7.3 (Lemma 3.57.4), Corollary 8.7.5, Proposition 8.7.6 | 8.6, 8.7 |
+| 4. M($k(x, z)$) | Theorem 8.8.2 (Theorem 5.14.4, part 2) | 8.8 |
+| 5. The completion principle | Theorem 8.4.9 (Theorem 3.45.12), Theorem 8.9.2 | 8.4, 8.9 |
 | 6. M gives local uniformization | Lemma 8.3.6 (Lemma 3.45.6) | 8.3 |
-| HR by Krasner | Lemma 8.4.8 (Lemma 3.45.11) | 8.4, 8.9 |
+| HR by Krasner | Lemma 8.9.1, through Lemma 8.4.8 (Lemma 3.45.11) | 8.4, 8.9 |
 
 The chapter has ten sections.
 
@@ -107,15 +107,15 @@ The chapter has ten sections.
 - Section 8.3, "States and the property M", defines states and the property M, and it proves that M gives local uniformization.
 - Section 8.4, "The completion principle", proves that M goes up from a dense subfield $E$ to $F$ when $F$ is separably generated over $E$.
 - Section 8.5, "$p$-bases and the value group", proves part 1 of Theorem 8.1.2 and gives the choice of $z$.
-- Section 8.6, "The first level: the distance, pseudo Cauchy sequences of transcendental type over $h(K_0)$, and the Taylor bound (Lemma 3.57.3)".
-- Section 8.7, "Perturbation inside the completion (Lemma 3.57.4), with the proof by the Newton iteration in the closure of $K_0(z)$ that the Lean proof uses, and the proof of Section 3.52 as a remark".
-- Section 8.8, "The property M for the rational field $k(x, z)$ (Theorem 3.47.2, part 3), from Parts 4 and 5 (Target T1)".
-- Section 8.9, "The main theorem and its corollary, with an explicit example in dimension 4".
-- Section 8.10, "The formal proof: the map from the statements of Part 8 to the Lean names, and the status of each box of the Lean milestone".
+- Section 8.6, "The first level and the Taylor bound", studies the distance $\lambda$, the pseudo Cauchy sequences of transcendental type over $h(K_0)$, and the Taylor bound (Lemma 3.57.3, parts 1 and 2, and Theorem 8.6.7).
+- Section 8.7, "Perturbation inside the completion", proves the density of $k(x, z)$ by a Newton iteration in the closure of $K_0(z)$ (Theorem 8.7.3, Corollary 8.7.5), and it treats the case $\lambda = \infty$ (Proposition 8.7.6). Remark 8.7.4 gives the route of Section 3.52.
+- Section 8.8, "The property M for the rational field", proves M($k(x, z)$) from Part 5 (Theorem 8.8.2).
+- Section 8.9, "The main theorem and an example", proves the Krasner step for a $p$-basis (Lemma 8.9.1) and the assembly (Theorem 8.9.2), and it puts the steps together into the proof of Theorem 8.1.2. It ends with an example in dimension 4.
+- Section 8.10 will give the map from the statements of Part 8 to the Lean names, and the status of each box of the Lean milestone. It waits for the Lean names.
 
 ### The dependence of the parts
 
-Section 8.2 uses only the quoted facts on completions and henselizations. Section 8.3 uses no other section of the chapter. Section 8.4 uses Sections 8.2 and 8.3. Section 8.5 uses Section 8.2 and the facts on $p$-bases of Volume 1, Section 6.2, and of Section 7.2. Sections 8.6 and 8.7 use Section 8.2 and Section 3.52. Section 8.8 uses Parts 4 and 5, or Section 3.47. Section 8.9 uses all of these.
+Section 8.2 uses only the quoted facts on completions and henselizations. Section 8.3 uses no other section of the chapter. Section 8.4 uses Sections 8.2 and 8.3. Section 8.5 uses Section 8.2 and the facts on $p$-bases of Volume 1, Section 6.2, and of Section 7.2. Section 8.6 uses Section 8.2 and Lemma 5.11.1. Section 8.7 uses Sections 8.2, 8.5 and 8.6. Section 8.8 uses Sections 8.3, 8.5, 8.6 and 8.7, Theorem 5.14.4 of Part 5, and, for the second proof (Theorem 8.8.5), Section 4.6 of Part 4. Section 8.9 uses all of these. Section 3.52 appears only in Remark 8.7.4, and no proof of the chapter uses it.
 
 ### The quoted input of the chapter
 
@@ -125,15 +125,15 @@ The table lists the input that this chapter does not prove again. "Proved in thi
 |---|---|---|---|
 | Henselizations: universal property, separable algebraic and immediate; a complete field of rank one is henselian; a finite extension of a henselian field is henselian | Section 3.45, facts (a) and (b); fact (F2) of Section 7.2 | Sections 8.2, 8.4 | proved in Section 8.2 from Volume 3, Section 3.4 (known) |
 | The fundamental inequality; the algebraic closure of a field of rank one | facts (F4) and (F6) of Section 7.2 | Sections 8.2, 8.5 | quoted [Kuh-book] |
-| Henselizations inside a henselian field | Lemma 3.52.1 | Sections 8.2, 8.9 | proved in this volume (known) |
+| Henselizations inside a henselian field | Lemma 3.52.1 | Sections 8.2, 8.9 | proved as Lemma 8.2.5, part 3 (known) |
 | Krasner's lemma | Volume 5, Lemma 4.10.1 | Section 8.4 | proved in Volume 5 (known) |
 | Henselization of local rings, colimits, the valuation ring of $K^h$ | Section 3.45, facts (d) to (f); facts (Q1) to (Q3) of Section 8.4 | Section 8.4 | quoted [Stacks], [EGA4], [Kuh-book] |
 | Faithfully flat maps; Krull's bound; dimension of a flat local extension; regular rings are factorial; finiteness of the integral closure; étale algebras over a field (fact (Q4) of Section 8.4) | [Mat, Theorems 7.5, 13.4, 15.1 and 20.3], [Eis95, Corollary 13.13] | Section 8.4 | quoted |
 | $p$-bases of function fields | Lemma 3.55.5, fact (F3) of Section 7.2; Volume 1, Section 6.2 | Section 8.5 | proved in this volume, from [Mat, Section 26] and [Har, Chapter II, Theorem 8.6A] |
 | Complete fields and $p$-th powers | Lemma 7.2.2 | Section 8.5 | proved in this volume (elementary) |
-| The first level: pseudo Cauchy sequences of transcendental type | Lemma 3.52.12, through Volume 5, Corollary 4.5.6 | Section 8.6 | proved in this volume, with cited input [Kap42] and [Kuh10] |
-| Perturbation of generators | Section 3.52 | Section 8.7 | proved in this volume |
-| M for the rational field $k(x, z)$ | Theorem 4.1.3 (Target T1), Theorem 3.47.2, part 3 | Section 8.8 | proved in this volume, with the cited input listed in Sections 4.1 and 3.47 |
+| The first level: the algebraic maximality of $h(K_0)$ | Lemma 5.11.1, part 2 | Section 8.6 | proved in Part 5, with no use of [Kuh10, Theorem 1.1]; the second proof of Lemma 8.6.5 uses Theorem 4.2.6 [Kap42] or Lemma 6.23.3 |
+| Perturbation of generators | Section 3.52 | Remark 8.7.4 only | proved in this volume |
+| M for the rational field $k(x, z)$ | Theorem 5.14.4, part 2; also Theorem 4.1.3 (Target T1) and Theorem 3.47.2, part 3 (Remark 8.8.3) | Section 8.8 | proved in Part 5; the cited input of the alternatives is listed in Sections 4.1 and 3.47 |
 | The complete case | [KK09, Theorem 1.5] (Theorem 2.7.7) | Remark 8.1.5 only | quoted |
 
 ### Exercises
@@ -141,7 +141,7 @@ The table lists the input that this chapter does not prove again. "Proved in thi
 1. Let $(F, x, t_1)$ be in the setting of Target T4. Show that $\nu(x_1) \ne 0$, so that $\Gamma_F \ne 0$. Hint: a value $0$ is linearly dependent over $\mathbb{Q}$.
 2. Let $t \in \hat F$. Show that $\Lambda(t) = \infty$ if and only if $t \in \bar K_0$. Hint: $t \in \bar K_0$ means that for each real $\gamma$ there is $a \in K_0$ with $\nu(t - a) > \gamma$. This is Lemma 8.2.7, part 3.
 3. In Example 8.1.7, show that $(x_1, x_2, t_1^p + x_1, t_2)$ is not a $p$-basis of $E_2$. Hint: $t_1^p + x_1 \in E_2^p(x)$.
-4. Let $m = 1$. Show that $\lambda = \infty$ in each triple of the setting of Target T4. Hint: Section 8.6, or the proof of Lemma 3.57.3, part 2: the value group $\mathbb{Z}\nu(x_1)$ is discrete.
+4. Let $m = 1$. Show that $\lambda = \infty$ in each triple of the setting of Target T4. Hint: Lemma 8.6.3, part 2. The value group $\mathbb{Z}\nu(x_1)$ is discrete, so a strictly increasing bounded sequence of values in it is eventually constant.
 
 ### What this section does not prove
 
@@ -155,7 +155,7 @@ The table lists the input that this chapter does not prove again. "Proved in thi
 - Theorem 8.1.2 and Corollary 8.1.3 are a result of this project, with a written proof in Section 3.57 and in this chapter. Section 3.57 had a line by line check inside the project. No outside expert has read the proof, and it is not in a journal.
 - Corollary 8.1.3 is stated in Lean as `Singularity.PropertyMCompleteFirstLevel` and `Singularity.LocalUniformizationCompleteFirstLevel`. Their Lean proof is in progress (tamnd/singularity-lean#676). Theorem 8.1.2 is not in Lean.
 - Remarks 8.1.4 to 8.1.6 are consequences of the results they name. Example 8.1.7 uses the computations of Example 3.57.12.
-- This text had no check by a second person.
+- A reading of Part 8 inside the project (research notes, full-reading-1-chapter8) checked that the plan of this section matches Sections 8.2 to 8.9, and that each hypothesis of Theorem 8.1.2 is used in the proof of Section 8.9 (Remark 8.9.3). It changed the plan, the table and the list of sections to name the statements that the proof uses. No outside expert has read the chapter.
 
 ### Notes and references
 

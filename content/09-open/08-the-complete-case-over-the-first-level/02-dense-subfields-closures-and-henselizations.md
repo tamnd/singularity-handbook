@@ -191,7 +191,7 @@ This statement is not in Lean.
 
 - All the statements of this section are known. The proofs are written for this chapter from the decomposition theory of Volume 3, Section 3.4, with the theorem on natural irrationalities [Lan02].
 - Definition 8.2.1 and parts 1 to 3 of Lemma 8.2.2 are in Lean (Volume 9, Section 3.45). The other statements are not in Lean in the form of this section.
-- This text had no check by a second person.
+- A reading of Part 8 inside the project (research notes, full-reading-1-chapter8) checked each proof of this section as a referee and as a student, and it found no false step. The later sections of Part 8 now cite the parts of Lemmas 8.2.2 to 8.2.7 in place of new proofs of the same facts. No outside expert has read this section.
 
 ### Notes and references
 
