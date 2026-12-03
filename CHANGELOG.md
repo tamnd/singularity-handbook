@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Part 12 (The patching statement): Section 12.13 (Fields that are not algebraically closed), on the kernel K5 of tamnd/singularity-lean#686. It states K5 as Conjecture 12.13.2 and explains why the case of $\bar k$ does not transfer to $k$ (Remark 12.13.3). It reduces to a field that is algebraically closed in the function field (Lemma 12.13.4), proves that local uniformization ascends along each separable algebraic extension (Theorem 12.13.6, Corollary 12.13.7), and shows that a regular modification over $\bar k$ comes from a finite extension (Lemma 12.13.8). Proposition 12.13.9 builds a model over $k$ from a regular blowup over a finite Galois extension. Example 12.13.10 shows that this model can be singular in dimension 4, and Example 12.13.11 gives a threefold whose two small resolutions do not descend while the invariant blowup is regular. Remark 12.13.12 treats imperfect fields and Temkin. Theorem 12.13.14 proves K5 from two open steps, K5.1 (Galois descent) and K5.2 (separably closed fields), and over a perfect field from K5.1 alone. The intro of Part 12 and Section 12.9 point to the new section. Nothing is in Lean.
+
 ## [0.11.3] - 2026-12-04
 
 ### Fixed
