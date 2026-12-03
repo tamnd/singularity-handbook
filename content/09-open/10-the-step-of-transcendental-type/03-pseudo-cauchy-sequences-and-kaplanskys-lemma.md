@@ -40,7 +40,7 @@ This is the paragraph after Definition 3.58.1.
 
 Status: standard.
 
-This statement is not yet in Lean.
+Lean: part 3 for $f$ over a field $E$ and $a, b$ in an extension field is `Singularity.T9Kaplansky.aeval_eq_sum_hasseDeriv`. It is proved in Lean (PR #694). Section 10.8 describes it.
 
 *Proof.* (1) The ring $R[X, Y]$ is the polynomial ring in $Y$ over $R[X]$. So each element of $R[X, Y]$ has unique coefficients in $R[X]$ with respect to the powers of $Y$. This gives the uniqueness. By the binomial theorem, $(X + Y)^j = \sum_{i=0}^j\binom{j}{i}X^{j - i}Y^i$. So
 $$f(X + Y) = \sum_ja_j\sum_{i \le j}\binom{j}{i}X^{j - i}Y^i = \sum_i\Big(\sum_{j \ge i}\binom{j}{i}a_jX^{j - i}\Big)Y^i,$$
@@ -133,7 +133,7 @@ This is Lemma 3.58.3.
 
 Status: known ([Kap42]). [KV, Lemmas 5.1 and 5.2] state it for approximation types. We give a complete proof.
 
-This statement is not yet in Lean.
+Lean: for a pCs indexed by $\mathbb{N}$, parts 1 to 4 are `exists_valuation_eval_ne_zero`, `exists_dominant_index`, `exists_valuation_eval_eq_aeval` and `exists_valuation_eval_hasseDeriv_mul_lt` in the namespace `Singularity.T9Kaplansky`. They are proved in Lean (PR #694). Lean proves part 1 from part 3 (Section 10.8, Proposition 10.8.4).
 
 *Proof.* The number $\beta_i$ exists because the pCs is of transcendental type and $f^{[i]} \in E[X]$.
 
@@ -272,7 +272,7 @@ So in rank one, "transcendental type over $E$" and "transcendental type over $E^
 - Definitions 10.3.1, 10.3.3, 10.3.5 and 10.3.6 are standard ([Kap42], [KV, Section 5]).
 - Lemmas 10.3.2 and 10.3.4 and Remark 10.3.10 are elementary. Lemma 10.3.7 is known ([Kap42]). Lemmas 10.3.8 and 10.3.9 are known in substance ([Kap42], [KV]). We prove them in full.
 - Lemma 10.3.11 is a result of this project (Lemma 3.58.5). It uses the density of a field of rank one in its henselization as cited input.
-- The notion of a pCs of transcendental type is in Lean for sequences indexed by $\mathbb{N}$ (`Singularity.IsTranscendentalType`). No lemma of this section is in Lean yet.
+- The notion of a pCs of transcendental type is in Lean for sequences indexed by $\mathbb{N}$ (`Singularity.IsTranscendentalType`). Lemma 10.3.2, part 3, and Lemma 10.3.7 are proved in Lean for a pCs indexed by $\mathbb{N}$ (PR #694). Section 10.8 describes the Lean proof. The other lemmas of this section are not in Lean.
 
 ### Notes and references
 

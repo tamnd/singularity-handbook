@@ -28,7 +28,7 @@ This is Lemma 3.58.6, with the last sentence added.
 
 Status: a result of this project. It is a form of [KK09, Lemma 2.18], with the normalization $\nu(t') > 0$ and the least value at the constant term. The proof is new in this form, and it is not yet in a journal.
 
-This statement is not yet in Lean.
+Lean: for a pCs indexed by $\mathbb{N}$ and $\mu = c_\sigma - c_\rho$, this is `Singularity.T9TaylorBound.exists_taylorBound`. It is proved in Lean (PR #694). Section 10.8 describes it.
 
 *Proof.* Let $\rho_0$ be the largest of the finitely many indices $\rho_2(g)$, $g \in Z$. Let $\rho_0 \le \rho < \sigma$, and let $c$, $\mu$ and $t'$ be as in the statement. An element $\mu$ with $\nu(\mu) = \gamma_\rho$ exists: $\mu = c_\sigma - c_\rho$ is one, by the definition of $\gamma_\rho$.
 
@@ -96,7 +96,7 @@ This statement is not yet in Lean.
 
 - Lemma 10.4.1 is Lemma 3.58.6. It is a result of this project, a form of [KK09, Lemma 2.18]. The proof is new in this form, and it is not yet in a journal.
 - Lemma 10.4.3 is a variant of Lemma 3.58.6 that Section 3.58 does not state. It is proved here, and a reading inside the project (research notes, full-reading-1-chapter10) checked it. The proof of Theorem 10.1.1 does not use it.
-- Remarks 10.4.2 and 10.4.4 are comparisons. No statement of this section is in Lean.
+- Remarks 10.4.2 and 10.4.4 are comparisons. Lemma 10.4.1 is proved in Lean for a pCs indexed by $\mathbb{N}$ (PR #694, Section 10.8). The other statements of this section are not in Lean.
 
 ### Notes and references
 
