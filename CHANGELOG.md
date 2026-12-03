@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.9.9] - 2026-12-03
+
+### Added
+
+- Volume 9, Part 8 (Target T4, tamnd/singularity-handbook#717). Section 8.10 (The Lean proof) maps each statement of Part 8 to its Lean name in tamnd/singularity-lean, with the status of each statement on main: the Lean assembly (Theorem 8.10.2), the Lean completion principle (Theorem 8.10.3) and the rational field $k(x, z)$ in the setting of Target T1 (Proposition 8.10.5). Section 8.11 (Hints and solutions) gives a full solution of each of the 51 exercises of Sections 8.1 to 8.9. A second full reading of Part 8 as a referee corrected Example 8.8.6 and proved the case $\nu(z - t) = \lambda$ of the perturbation (Proposition 8.7.9). The Lean status lines of Part 8 and of Section 5.10 agree with tamnd/singularity-lean main. Target T4 is not yet proved in Lean, and the open case is not proved.
+
 ## [0.9.8] - 2026-12-03
 
 ### Added
