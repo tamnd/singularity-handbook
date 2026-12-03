@@ -17,6 +17,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 - Volume 9, Sections 9.1 to 9.3, after a careful reading: a good pair is now defined as in Section 9.7, with the proof that the two forms agree, and Section 9.1 shows that the algebraic type puts the data in Setting S. Lemma 9.3.4 fixes $n_0 = 1$ for constant polynomials, which Theorem 9.3.7 uses. Example 9.3.9 no longer says that the obstruction in its third case is only to the method, because M($F$) is open there, and it names the good pair $(\zeta, t_2)$ in the cases of Proposition 3.59.22. Section 9.1 and the introduction of Chapter 9 no longer say that Sections 9.6 and 9.7 are planned. No statement is renumbered.
 
+### Changed
+
+- Target T0 (tamnd/singularity-handbook#755): the status page of Volume 0 states Target T0 with its status. Theorem 14.1.3 is conditional on the open statements K2, K3, $\mathrm{G}(p)$ and $\mathrm{P}(p)$, and its Lean form is in progress (tamnd/singularity-lean#702). Volume 9, Sections 2.5 and 2.7 point to Chapter 14 and Theorem 14.1.3.
+
 ## [0.9.7] - 2026-12-03
 
 ### Added
