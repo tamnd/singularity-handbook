@@ -166,7 +166,7 @@ Part 3. If $c_0 < \infty$ and $c_0\nu(w) < \eta$, take $c = c_0$. Conversely, if
 $$\nu_1 = \min\{\nu(f_l) : f_l \ne 0\}.$$
 If $\nu_1 < \eta$, then for each normal crossings divisor $D_0$ of $S$ there is a good stage $m$ with $D_m = \{w\}$. For each such stage, with $a$ and $b$ as in Corollary 11.19.8, we have $b\nu(w) = \nu_1$, the integer $c = b$ satisfies $c\nu(w) < \eta$ and $c \ge c_0$, and
 $$J_{\{w\}}(f) = w^{\min(a, 2b)}R''.$$
-If moreover $f \in A \setminus M^p$ for an affine model $A \subseteq A_1$ as in Definition 11.6.1, these are data of $\mathrm{MJ}$ for $M$, $A$ and $f$.
+If also $f \in A \setminus M^p$ for an affine model $A \subseteq A_1$ as in Definition 11.6.1, these are data of $\mathrm{MJ}$ for $M$, $A$ and $f$.
 
 This statement is not in Lean.
 
