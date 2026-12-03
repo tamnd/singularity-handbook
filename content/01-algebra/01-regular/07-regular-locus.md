@@ -1,7 +1,7 @@
 ---
 title: The regular locus and the criterion of Nagata
 nodes: [SG0000002N, SG0000002P, SG0000002Q, SG0000000K]
-sources: [Mat, Nag62, EGA4-7, Mathlib]
+sources: [Mat, Nag62, EGA4-7, Stacks, Mathlib]
 status: drafted
 drafted_by: writer
 reviewed_by: []
@@ -9,6 +9,8 @@ reviewed_by: []
 ## The regular locus and the criterion of Nagata
 
 A resolution of singularities changes a variety only along its singular points. Thus we must know that the singular points form a closed set, and that the regular points form an open set. In this section we prove the criterion of Nagata. It reduces the openness of the regular locus of a Noetherian ring $A$ to a weaker property of the quotients $A/\mathfrak{p}$: each one must have a nonempty open set of regular points.
+
+*Why the regular locus.* The definition of a resolution in Volume 0, Definition 2.1.5, asks that the regular locus of $X$ is open and that the resolution is an isomorphism over it. So the statement of resolution needs the openness of the regular locus. The proof of the theorem of Lipman for surfaces uses this openness in its Step 2 (Volume 4, Section 2.2). With the closed singular locus, a normal surface has only finitely many singular points, and the process can blow them up. The passage from local uniformization to a finite set of models uses it in Volume 3, Proposition 4.1.2. Section 1.8 and Section 1.9 apply the criterion of this section to the algebras of finite type over a field.
 
 Throughout the section, $A$ is a Noetherian ring. For a prime ideal $\mathfrak{p}$ of $A$ we write $V(\mathfrak{p})$ for the set of the primes that contain $\mathfrak{p}$, and for $f \in A$ we write $D(f)$ for the set of the primes that do not contain $f$. The sets $D(f)$ are a basis of the topology of $\operatorname{Spec} A$.
 
@@ -90,11 +92,20 @@ Let $\mathfrak{q} \in D(fg) \cap V(\mathfrak{p})$. Then $\bar{g} \notin \mathfra
 
 **Example 1.7.8.** Let $k$ be a field and let $A = k[x, y]/(y^2 - x^3)$, the ring of the cuspidal cubic. We compute $\operatorname{Reg}(A)$. In $A$ we have $y^2 = x^3$. Let $t = y/x$ in the fraction field. Then $t^2 = x$ and $t^3 = y$, so $A[1/x] = k[t, 1/t]$. This ring is a localization of the principal ideal domain $k[t]$, so each of its local rings is regular. Thus $D(x) \subseteq \operatorname{Reg}(A)$. If a prime $\mathfrak{q}$ contains $x$, then it contains $y^2 = x^3$, so $\mathfrak{q} = (x, y)$. The maximal ideal of $A_{(x, y)}$ needs two generators, because $y^2 - x^3 \in (x, y)^2$ in $k[x, y]$. But $\dim A_{(x, y)} = 1$, so $(x, y) \notin \operatorname{Reg}(A)$. Thus $\operatorname{Reg}(A) = D(x)$, and this set is open.
 
+**Example 1.7.9 (the Whitney umbrella).** Let $k$ be a field of any characteristic, let $S = k[x, y, z]$, let $F = x^2 - y^2z$ and let $A = S/(F)$. In Example 1.7.8 the singular locus is one closed point. Here it is a line. We compute $\operatorname{Reg}(A)$ in four steps.
+
+1. The ring $A$ is a domain. As a polynomial in $z$ over $k[x, y]$, $F$ has degree $1$, and the gcd of its coefficients $-y^2$ and $x^2$ is $1$. So $F$ is irreducible in the factorial ring $S$.
+2. We show $D(y) \subseteq \operatorname{Reg}(A)$. In $A[1/y]$ we have $z = x^2/y^2$. So the map $k[x, y, 1/y] \to A[1/y]$ is surjective, and it is an isomorphism, because its inverse sends $z$ to $x^2/y^2$. The ring $k[x, y]$ is a regular ring [Stacks, Tag 00OQ], so each local ring of its localization $k[x, y, 1/y]$ is regular.
+3. Let $\mathfrak{q}$ be a prime of $A$ with $y \in \mathfrak{q}$. Then $x^2 = y^2z \in \mathfrak{q}$, so $x \in \mathfrak{q}$. Let $Q$ be the inverse image of $\mathfrak{q}$ in $S$. Then $(x, y) \subseteq Q$, so $F \in (x, y)^2 \subseteq Q^2$. The local ring $S_Q$ is regular, and $A_\mathfrak{q} = S_Q/(F)$ with $F \ne 0$ in $Q^2S_Q$. By Proposition 1.2.10, $A_\mathfrak{q}$ is not regular.
+4. Thus $\operatorname{Reg}(A) = D(y)$, and the singular locus is $V(y) = V(x, y)$. This is the $z$-axis. It contains the closed points $(x, y, z - c)$ for $c \in k$ and also its generic point $(x, y)$.
+
+The prime $(x, y)$ of $A$ has height $1$, so $A$ is not regular in codimension $1$, and $A$ is not normal. Volume 4, Example 1.2.7 and Volume 4, Example 2.2.4 return to this surface.
+
 ### The regular locus of a variety
 
 Let $A$ be a finitely generated algebra over a field $k$. Then each quotient $A/\mathfrak{p}$ is also finitely generated over $k$. Thus, by Theorem 1.7.7, the regular locus of $A$ is open if each domain $D$ of finite type over $k$ has a nonempty open regular locus. The generic point of $\operatorname{Spec} D$ is regular, because $D_{(0)}$ is a field. The problem is to find an open neighbourhood of it.
 
-If $k$ is perfect, then the fraction field of $D$ is separable over $k$, and $D$ is smooth over $k$ on a nonempty open set. A smooth algebra over a field is regular, by the Jacobian criterion. Over an imperfect field, $D$ can fail to be smooth at every point, and the proof needs other tools, for example $p$-bases or the theory of excellent rings [EGA4-7]. The openness of the regular locus of a variety is the node SG0000000K. With Theorem 1.7.7, the node now needs only the existence of a nonempty open regular set for a domain of finite type over a field. Section 1.8 proves this existence when $k$ has characteristic $0$ (Theorem 1.8.9) and when $k$ is perfect (Theorem 1.8.16). Section 1.9 proves it for an arbitrary field (Theorem 1.9.4).
+If $k$ is perfect, then the fraction field of $D$ is separable over $k$, and $D$ is smooth over $k$ on a nonempty open set. A smooth algebra over a field is regular, by the Jacobian criterion. Over an imperfect field, $D$ can fail to be smooth at every point, and the proof needs other tools, for example $p$-bases or the theory of excellent rings [EGA4-7, Section 7.8], [Stacks, Tag 07QS]. The openness of the regular locus of a variety is the node SG0000000K. With Theorem 1.7.7, the node now needs only the existence of a nonempty open regular set for a domain of finite type over a field. Section 1.8 proves this existence when $k$ has characteristic $0$ (Theorem 1.8.9) and when $k$ is perfect (Theorem 1.8.16). Section 1.9 proves it for an arbitrary field (Theorem 1.9.4).
 
 ### The Lean proof
 
@@ -106,4 +117,10 @@ Lemma 1.7.3 uses the Mathlib lemmas `PrimeSpectrum.zeroLocus_vanishingIdeal_eq_c
 
 ### Notes and references
 
-The criterion is due to Nagata [Nag62], and our proof follows [Mat, Section 24]. Matsumura proves Lemma 1.7.3 in [Mat, Section 24] and then uses it for several loci: the regular locus, the normal locus and the Cohen-Macaulay locus. A Noetherian ring $A$ in which $\operatorname{Reg}(B)$ is open for each finitely generated $A$-algebra $B$ is called J-2. An excellent ring is J-2 by definition (Definition 5.2.7), and Grothendieck proved that each ring of finite type over a field is excellent [EGA4-7], so such a ring is J-2. The Lean proof of the openness of the regular locus of a variety is complete over each field, perfect or not (Theorem 1.9.5, `Singularity.regularLocus_isOpen_of_field`).
+The criterion is due to Nagata [Nag62], and our proof follows [Mat, Section 24]. Matsumura proves Lemma 1.7.3 in [Mat, Section 24] and then uses it for several loci: the regular locus, the normal locus and the Cohen-Macaulay locus. A Noetherian ring $A$ in which $\operatorname{Reg}(B)$ is open for each finitely generated $A$-algebra $B$ is called J-2. An excellent ring is J-2 by definition (Definition 5.2.7), and Grothendieck proved that each ring of finite type over a field is excellent [EGA4-7, Section 7.8], so such a ring is J-2. The Stacks project proves directly that each ring of finite type over a field is J-2 [Stacks, Tag 07PJ], and it treats excellent rings in [Stacks, Tag 07QS]. The Lean proof of the openness of the regular locus of a variety is complete over each field, perfect or not (Theorem 1.9.5, `Singularity.regularLocus_isOpen_of_field`).
+
+### Exercises
+
+1. Let $k$ be a field and let $A = k[x, y]/(xy)$. Show that $\operatorname{Reg}(A)$ is the complement of the point $(x, y)$. Hint: in $A[1/x]$ we have $y = 0$, so $A[1/x] \cong k[x, 1/x]$, and in the same way $A[1/y] \cong k[y, 1/y]$. The only prime that contains $x$ and $y$ is $(x, y)$, and there $xy \in (x, y)^2$, so Proposition 1.2.10 applies.
+2. Let $k$ be a field and let $A = k[x, y, z]/(xy - z^2)$, the ring of the cone. Show that $\operatorname{Reg}(A)$ is the complement of the vertex $(x, y, z)$. Hint: follow Example 1.7.9. In $A[1/x]$ we have $y = z^2/x$, so $A[1/x] \cong k[x, 1/x, z]$. Use $D(y)$ in the same way. A prime that contains $x$ and $y$ contains $z^2$, and $xy - z^2 \in (x, y, z)^2$.
+3. Show that the hypothesis of generization in Lemma 1.7.3 is necessary. Let $A = \mathbb{Z}$, let $p$ be a prime number and let $U = \{(p)\}$. Show that $f = 1$ satisfies the second hypothesis at $(p)$, but that $U$ is not open. Hint: $V((p)) = \{(p)\}$. Each nonempty open subset of $\operatorname{Spec} \mathbb{Z}$ contains the point $(0)$.

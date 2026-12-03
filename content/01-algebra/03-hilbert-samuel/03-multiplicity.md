@@ -1,7 +1,7 @@
 ---
 title: The Hilbert-Samuel polynomial and the multiplicity
 nodes: [SG00000031, SG00000032, SG00000033, SG00000034, SG00000037]
-sources: [AM69, Mat, Mathlib]
+sources: [AM69, Mat, Stacks, Mathlib]
 status: drafted
 drafted_by: writer
 reviewed_by: []
@@ -9,6 +9,8 @@ reviewed_by: []
 ## The Hilbert-Samuel polynomial and the multiplicity
 
 In this section $R$ is a commutative ring, $I$ is an ideal of $R$ and $M$ is an $R$-module. We prove that the Hilbert-Samuel function $\chi_{I,M}$ of Section 3.1 is a polynomial in $n$ for large $n$, when $R$ is Noetherian, $M$ is finitely generated and $M/IM$ has finite length. Then we define the multiplicity and prove its first laws. The main tool is the theorem of Hilbert and Serre on graded modules. We follow [AM69, Chapter 11] and [Mat, Section 13].
+
+*Why the multiplicity.* The multiplicity $e(R)$ is the first number that a resolution makes smaller. It is a positive integer, and $e(R) = 1$ for a regular local ring (Theorem 3.3.13). For a hypersurface the converse holds, and $e(R)$ is the order of the equation (Proposition 3.3.15). So a point of a hypersurface is singular if and only if its multiplicity is at least $2$. The classical proof of resolution in characteristic 0 blows up the locus of maximal multiplicity, or of maximal order, and shows that the maximum goes down after finitely many steps (Volume 2, Chapters 2 and 3). Volume 7, Section 1.1 starts from the order and the multiplicity and refines them. This section proves that the multiplicity exists and gives its first laws.
 
 ### Functions that are eventually polynomial
 
@@ -200,4 +202,28 @@ The proof of Theorem 3.3.5 does not use graded rings. A grading of $N$ is a fami
 
 ### Notes and references
 
-The theorem of Hilbert and Serre on the Poincaré series is [AM69, Theorem 11.1] and [Mat, Section 13]. Hilbert proved the polynomial nature of the Hilbert function of a graded module over a polynomial ring, and Serre gave the form for modules over graded Noetherian rings. Samuel introduced the polynomial $\chi_{I,M}$ and the multiplicity for local rings. The proof with the kernel and the cokernel is the proof in [AM69]. The definition of the multiplicity by the forward difference is equivalent to the usual one with the leading coefficient, by Lemma 3.3.4. Matsumura treats the multiplicity in [Mat, Section 14], with the formula $e(R) = 1$ for a regular local ring. The usual proof of Theorem 3.3.13 shows that $\operatorname{gr}_\mathfrak{m}(R)$ is a polynomial ring over the residue field [AM69, Theorem 11.22]. Our proof uses only the colon ideal of Lemma 3.3.12, which is a form of the quasi-regularity of a regular sequence [Mat, Section 16].
+The theorem of Hilbert and Serre on the Poincaré series is [AM69, Theorem 11.1] and [Mat, Section 13]. Hilbert proved the polynomial nature of the Hilbert function of a graded module over a polynomial ring, and Serre gave the form for modules over graded Noetherian rings. Samuel introduced the polynomial $\chi_{I,M}$ and the multiplicity for local rings. The proof with the kernel and the cokernel is the proof of [AM69, Theorem 11.1]. For a Noetherian local ring and an ideal of definition, the polynomial form of $\chi_{I,M}$ is also [Stacks, Tag 00K8]. The definition of the multiplicity by the forward difference is equivalent to the usual one with the leading coefficient, by Lemma 3.3.4. Matsumura treats the multiplicity in [Mat, Section 14], with the formula $e(R) = 1$ for a regular local ring. The usual proof of Theorem 3.3.13 shows that $\operatorname{gr}_\mathfrak{m}(R)$ is a polynomial ring over the residue field [AM69, Theorem 11.22] and [Stacks, Tag 00NO]. Our proof uses only the colon ideal of Lemma 3.3.12, which is a form of the quasi-regularity of a regular sequence [Mat, Section 16]. That a regular sequence is quasi-regular is [Stacks, Tag 00LN].
+
+### Worked examples
+
+**Example 3.3.17 (the proof of Theorem 3.3.5 on two lines).** Let $k$ be a field and let $N = k[x, y]/(xy)$, graded by degree, as a module over $S = k[x, y]$ with $R = k$, $r = 2$, $x_1 = x$ and $x_2 = y$. The piece $N_0$ is $k$, and for $n \ge 1$ the piece $N_n$ has the basis $x^n, y^n$, because each other monomial of degree $n$ is a multiple of $xy$. So $\ell(N_0) = 1$ and $\ell(N_n) = 2$ for $n \ge 1$.
+
+The proof uses multiplication by $x_r = y$. It sends $1 \mapsto y$, $x^n \mapsto 0$ and $y^n \mapsto y^{n+1}$ for $n \ge 1$. Thus
+$$K_0 = 0, \quad K_n = k x^n \ (n \ge 1), \qquad C_0 = k, \quad C_{n+1} = N_{n+1}/y N_n = k x^{n+1} \ (n \ge 0).$$
+The formula $\ell(N_{n+1}) - \ell(N_n) = \ell(C_{n+1}) - \ell(K_n)$ reads $2 - 1 = 1 - 0$ for $n = 0$ and $2 - 2 = 1 - 1$ for $n \ge 1$. The modules $K$ and $C$ are modules over $k[x]$, as in the proof, and their lengths are eventually the constant $1$, a polynomial of degree less than $r - 1 = 1$. So $\ell(N_n)$ is eventually polynomial of degree less than $2$. Here it is even constant. The Poincaré series is
+$$\sum_n \ell(N_n) t^n = 1 + \frac{2t}{1 - t} = \frac{1 + t}{1 - t} = \frac{1 - t^2}{(1 - t)^2},$$
+of the form $f(t)/(1 - t)^r$ with $f = 1 - t^2$ [AM69, Theorem 11.1].
+
+Now let $R' = k[x, y]_{(x, y)}/(xy)$, with maximal ideal $\mathfrak{m}$. As in the computation after Example 3.1.6, $R'/\mathfrak{m}^n = k[x, y]/((x, y)^n + (xy))$. The ideal $(x, y)^n + (xy)$ is spanned by monomials, so $\ell(\mathfrak{m}^j/\mathfrak{m}^{j+1}) = \ell(N_j)$. Thus
+$$\chi_{R'}(n) = \sum_{j=0}^{n-1} \ell(N_j) = 1 + 2(n - 1) = 2n - 1 \quad (n \ge 1).$$
+So $\Delta \chi_{R'} = 2$, and $e(R') = e_1(\mathfrak{m}, R') = 2$. This agrees with Proposition 3.3.15 for $f = xy$, of order $d = 2$. It is the same function as for the cusp (Example 3.1.8).
+
+**Example 3.3.18 (the multiplicity of a smaller ideal).** Let $S = k[x, y]_{(x, y)}$ with maximal ideal $\mathfrak{m}$, and let $I = (x^2, y)$. Then $\mathfrak{m}^2 \subseteq I \subseteq \mathfrak{m}$, so $I$ is $\mathfrak{m}$-primary. We compute $\chi_I$. The ideal $(x^2, y)^n$ of $k[x, y]$ contains $(x, y)^{2n}$, so its elements of $k[x, y] \setminus (x, y)$ act as units on the quotient, and $S/I^n = k[x, y]/(x^2, y)^n$, as in the computation after Example 3.1.6. The ideal $(x^2, y)^n$ is spanned by the monomials $x^i y^j$ with $\lfloor i/2 \rfloor + j \ge n$, because it is generated by the monomials $x^{2a} y^b$ with $a + b = n$. So the monomials $x^i y^j$ with $\lfloor i/2 \rfloor + j < n$ are a basis of $S/I^n$. For a fixed $j < n$, these are the $i$ with $i < 2(n - j)$, and there are $2(n - j)$ of them. Thus
+$$\chi_I(n) = \sum_{j=0}^{n-1} 2(n - j) = n(n + 1).$$
+Then $\Delta \chi_I(n) = 2n + 2$ and $\Delta^2 \chi_I = 2$. So $e_2(I, S) = 2$, while $e_2(\mathfrak{m}, S) = 1$ by Theorem 3.3.13. Both ideals have $2$ generators and $I \subseteq \mathfrak{m}$, so Proposition 3.3.8, part 3, predicts $e_2(\mathfrak{m}, S) \le e_2(I, S)$, and indeed $1 \le 2$. The value $2$ is also the length of $S/I$, with basis $1, x$. The equality $e(I) = \ell(S/I)$ holds for each ideal that is generated by a system of parameters of a Cohen-Macaulay local ring. This edition does not prove that theorem.
+
+### Exercises
+
+1. Let $R$ be the local ring at the origin of the three coordinate axes, $R = k[x, y, z]_{(x, y, z)}/(xy, yz, zx)$. Show that $\chi_R(n) = 3n - 2$ for $n \ge 1$, so $\dim R = 1$ and $e(R) = 3$. Hint: the ideal $(xy, yz, zx)$ is spanned by monomials, and the monomials outside it are $1$ and the powers $x^i, y^i, z^i$ with $i \ge 1$. Compare with Example 3.3.17, which has two lines and $e = 2$.
+2. Let $S = k[x, y]_{(x, y)}$ and let $I = (x^a, y^b)$ with $a, b \ge 1$. Show that $\chi_I(n) = ab \cdot n(n + 1)/2$ and $e_2(I, S) = ab$. Hint: as in Example 3.3.18, $x^i y^j \notin I^n$ if and only if $\lfloor i/a \rfloor + \lfloor j/b \rfloor < n$. Each pair $(p, q)$ with $p + q < n$ gives $ab$ such monomials.
+3. Let $R = k[x, y]_{(x, y)}/(x^2, xy)$, the ring of Remark 3.3.14. Use Exercise 1 of Section 3.1 to show that $\dim R = 1$ and $e(R) = 1$. Explain why this does not contradict Proposition 3.3.15. Hint: $\chi_R(n) = n + 1$ for $n \ge 2$, so $\Delta \chi_R = 1$. If $R = S/(f)$ with $S$ regular, then Proposition 3.3.15 gives $f \notin \mathfrak{m}^2$, and $R$ is regular by Proposition 1.2.10. But $R$ is not regular (Example 1.5.2).

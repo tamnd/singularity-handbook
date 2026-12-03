@@ -1,7 +1,7 @@
 ---
 title: The normalization lemma of Noether
 nodes: []
-sources: [AM69, Nag62, Har, Mathlib]
+sources: [AM69, Nag62, Har, Stacks, Mathlib]
 status: drafted
 drafted_by: writer
 reviewed_by: []
@@ -9,6 +9,8 @@ reviewed_by: []
 ## The normalization lemma of Noether
 
 A finitely generated algebra over a field is finite over a polynomial ring. This is the normalization lemma of E. Noether. It reduces many questions about finitely generated algebras to questions about polynomial rings, which are regular and are unique factorization domains. In Section 2.3 we use it to reduce the finiteness of the integral closure to the case of an integrally closed base.
+
+*Why Noether normalization.* A variety is given by equations, and these equations can be complicated. Noether normalization presents each affine variety of dimension $s$ as a finite cover of the affine space $\mathbb{A}^s$. Thus questions about the variety become questions about a polynomial ring and a finite module over it. We use this in three places. Sections 2.3 and 2.4 prove that the normalization is finite with this reduction, and Volume 8 needs this finiteness for alterations. Theorem 2.2.3 computes the dimension of a variety as a transcendence degree. Volume 3, Section 4.1 uses the theorem to bound the dimension of a model of a valuation.
 
 Let $k$ be a field and let $A$ be a $k$-algebra. Elements $y_1, \dots, y_s \in A$ are *algebraically independent* over $k$ if the map $k[Y_1, \dots, Y_s] \to A$ with $Y_i \mapsto y_i$ is injective. Then the subring $k[y_1, \dots, y_s] \subseteq A$ is a polynomial ring.
 
@@ -54,6 +56,14 @@ Node: SG0000002Y · Lean: `Singularity.topologicalKrullDim_eq_toENat_trdeg`, `Si
 
 The theorem is also in [Har, Exercise II.3.20].
 
+**Example 2.2.4 (the two axes).** Let $A = k[x, y]/(xy)$, the union of the two coordinate axes in the plane. The relation is $f = XY$, with the exponents $a = (1, 1)$, so we take $r = 2$. The proof sets $z = x - y^2$, so $x = z + y^2$. Then
+$$0 = xy = (z + y^2) y = y^3 + zy.$$
+Thus $y$ is a root of the monic polynomial $T^3 + zT$ over $k[z]$, and $x = z + y^2$ is in $k[z][y]$. So $A = k[z] + k[z] y + k[z] y^2$ is a finite $k[z]$-module. The element $z$ is algebraically independent over $k$. Indeed, the map $A \to k[x] \times k[y]$ that sends a class to its restrictions to the two axes is a ring map, and it sends $z$ to $(x, -y^2)$. A nonzero polynomial $g$ with $g(z) = 0$ would give $g(x) = 0$ in $k[x]$, which is false. Thus $s = 1$. The ring $A$ is not a domain, so the paragraph after the proof does not apply as stated, but $\dim A = \dim k[z] = 1$ holds by Section 2.1, because $A$ is integral over $k[z]$ and $k[z] \to A$ is injective. The linear choice $z = x - y$ also works here: $x = z + y$ gives $y^2 + zy = 0$. Each choice $z = x - \lambda y$ with $\lambda \in k$ and $\lambda \ne 0$ works, because $xy = \lambda y^2 + zy$, but $z = x$ does not, because $y$ is not integral over $k[x]$: the ring $A/(x) = k[y]$ is not finite over $k = k[x]/(x)$.
+
+**Example 2.2.5 (the quadric cone).** Let $A = k[x, y, z]/(xy - z^2)$ and $X = \operatorname{Spec} A$. Here no substitution is necessary. The relation $z^2 - xy = 0$ is monic in $z$, so $A = k[x, y] + k[x, y] z$ is a finite $k[x, y]$-module. The map $k[x, y] \to A$ is injective, because each element of $k[x, y][z]$ has a unique form $g + hz$ modulo $z^2 - xy$ with $g, h \in k[x, y]$. Thus $s = 2$. The ring $A$ is a domain, because $z^2 - xy$ is irreducible in $k[x, y][z]$: it has no root in $k(x, y)$, since $xy$ is not a square there. By the paragraph after the proof, $\dim A = 2$, and $k(X) = \operatorname{Frac} A$ has transcendence degree $2$ over $k$.
+
+We check Theorem 2.2.3 on the open set $D(x)$. In $A_x$ we have $y = z^2/x$, so $A_x = k[x, x^{-1}, z]$. This is a localization of the polynomial ring $k[x, z]$, so $\operatorname{Frac} A = k(x, z)$, which has transcendence degree $2$, and $\dim A_x = 2$. The closed subset $V(x)$ is $\operatorname{Spec} k[y, z]/(z^2)$, which has dimension $1$. So the open set $D(x)$ has the dimension of $X$, as Theorem 2.2.3 says, while the closed set $V(x)$ is smaller.
+
 ### The Lean proof
 
 Mathlib states Theorem 2.2.1 as `exists_finite_inj_algHom_of_fg k A`. For a field `k` and a nonzero finitely generated `k`-algebra `A`, it gives a number `s` and an injective `k`-algebra map `g : MvPolynomial (Fin s) k →ₐ[k] A` such that `g` is finite. The proof in Mathlib uses the same substitution as the proof above, and the namespace `NoetherNormalization` has the steps.
@@ -62,4 +72,10 @@ The project uses the theorem for the claim on dimension after the proof. For a f
 
 ### Notes and references
 
-Atiyah and Macdonald give the theorem for an infinite field $k$ as an exercise [AM69, Chapter 5, Exercise 16]. Over an infinite field, a linear substitution $x_i \mapsto x_i - \lambda_i x_n$ is sufficient. The substitution with powers of $x_n$ works over each field and is due to Nagata [Nag62]. Noether proved the theorem in 1926 for the study of the integral closure, and this is also its use in the next section.
+Atiyah and Macdonald give the theorem for an infinite field $k$ as an exercise [AM69, Chapter 5, Exercise 16]. Theorem 2.2.1 over each field is [Stacks, Tag 00OY]. The equality of the dimension and the transcendence degree is [Har, Chapter I, Theorem 1.8A] for a domain of finite type over a field. Over an infinite field, a linear substitution $x_i \mapsto x_i - \lambda_i x_n$ is sufficient. The substitution with powers of $x_n$ works over each field and is due to Nagata [Nag62]. Noether proved the theorem in 1926 for the study of the integral closure, and this is also its use in the next section.
+
+### Exercises
+
+1. Find a Noether normalization of $A = k[x, y]/(x^2 y - 1)$. Hint: the method of the proof with $r = 3$ gives $z = x - y^3$, and $y$ is a root of $(z + T^3)^2 T - 1$, which is monic of degree $7$ in $T$. Over an infinite field a linear change is enough: with $z = x + y$, the element $y$ is a root of $(z - T)^2 T - 1 = T^3 - 2zT^2 + z^2 T - 1$.
+2. Let $A = k[x, x^{-1}]$. Show that $A$ is not a finite $k[x]$-module, and that it is a finite $k[w]$-module for $w = x + x^{-1}$. Hint: $x^2 - wx + 1 = 0$, so $A = k[w] + k[w] x$. For the first claim, a finite $k[x]$-module in $k(x)$ has a common denominator.
+3. (The lemma of Zariski.) Let $K$ be a field that is a finitely generated algebra over a field $k$. Show that $K$ is a finite extension of $k$. Hint: by Theorem 2.2.1, $K$ is a finite module over a polynomial ring $P = k[y_1, \dots, y_s]$. By [AM69, Proposition 5.7], $P$ is a field. A polynomial ring in $s \ge 1$ variables is not a field, so $s = 0$.

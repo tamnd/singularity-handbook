@@ -10,6 +10,8 @@ reviewed_by: []
 
 In this section we prove that a regular local ring is a domain. The proof is by induction on the dimension, with Proposition 1.2.6 as the inductive step. To use Proposition 1.2.6 we need an element $x \in \mathfrak{m} \setminus \mathfrak{m}^2$, and for the induction to work, $x$ must also avoid the minimal prime ideals of $R$. The tool that finds such an element is prime avoidance. The last part of the section uses the same induction to prove that a regular local ring is integrally closed.
 
+*Why the domain property.* A resolution of a variety is built from resolutions of its irreducible components, and at a regular point only one component passes (Corollary 1.3.4, used in Volume 9, Section 1.3). The local ring of a regular point has a field of fractions, so rational functions, birational maps and valuations make sense there. Volume 3 needs this to speak of the center of a valuation on a regular scheme. The second theorem of the section says that a regular local ring is integrally closed. So the normalization of Chapter 2 does not change a regular scheme, and the singular locus of a variety contains its non-normal locus. Volume 5 uses the special form Corollary 1.3.13 to take $p$-th roots inside a regular local ring.
+
 ### Prime avoidance
 
 The usual form of prime avoidance says that an ideal contained in a finite union of prime ideals is contained in one of them [AM69, Proposition 1.11]. We need a slightly stronger form, because the ideal $\mathfrak{m}^2$ is not prime.
@@ -157,7 +159,7 @@ Since $x \nmid b^n$, Lemma 1.3.7 gives $b^n \mid c t'^n$. This proves the claim 
 
 *Step 3: the intersection theorem.* Let $M = R/(b)$. It is a finitely generated $R$-module. Let $\bar{a}$ be the class of $a$ in $M$. By the claim, $a = br + x^N t$ for some $r$ and $t$, so $\bar{a} = x^N \bar{t}$ is in $\mathfrak{m}^N M$, for each $N \ge 0$. The ring $R$ is a Noetherian local ring, so the intersection theorem of Krull gives
 $$\bigcap_{N \ge 0} \mathfrak{m}^N M = 0$$
-(Corollary 4.1.8 and [AM69, Corollary 10.20]). So $\bar{a} = 0$, that is, $a \in (b)$. In terms of ideals of $R$, we have used that the intersection of the ideals $(b) + \mathfrak{m}^N$ is $(b)$. $\square$
+(Corollary 4.1.8, [AM69, Theorem 10.17] and [Stacks, Tag 00IP]). So $\bar{a} = 0$, that is, $a \in (b)$. In terms of ideals of $R$, we have used that the intersection of the ideals $(b) + \mathfrak{m}^N$ is $(b)$. $\square$
 
 The induction in Step 2 is a form of division with remainder. Property (D) of $R/(x)$ divides $t$ by $b$ modulo $x$, and the remainder $x t'$ has one more factor $x$. Step 3 says that the remainders go to $0$ in the topology of $\mathfrak{m}$.
 
@@ -189,6 +191,22 @@ But $b \nmid a$ in $R$. If $b \mid a$, then $t = a/b$ is in $R$. Then $t = f/h$ 
 
 The element $g = t$ of the fraction field satisfies $g^2 = t^2 \in R$ and $g \notin R$. So $R$ is not integrally closed, and Corollary 1.3.13 fails for $R$. By Theorem 1.3.12, this is a second proof that the cusp is not regular.
 
+**Example 1.3.15 (a direct proof in dimension at most 1).** The induction of Theorem 1.3.3 hides a simple reason in low dimension. We show directly that a regular local ring $(R, \mathfrak{m})$ of dimension at most 1 is a domain. If $\dim R = 0$, then $\mu(\mathfrak{m}) = 0$, so $\mathfrak{m} = 0$ and $R$ is a field. Let $\dim R = 1$. Then $\mathfrak{m} = (t)$ for one element $t$.
+
+*Each nonzero element is a unit times a power of $t$.* Let $a \in R$ with $a \ne 0$. By the intersection theorem of Krull (Corollary 4.1.8), $\bigcap_n (t^n) = \bigcap_n \mathfrak{m}^n = 0$, so there is a largest $e \ge 0$ with $a \in (t^e)$. Write $a = t^e u$. If $u \in \mathfrak{m}$, then $u = t u'$ and $a \in (t^{e+1})$, which contradicts the choice of $e$. Thus $u$ is a unit.
+
+*The product of two nonzero elements is not zero.* Let $a = t^e u$ and $b = t^f v$ with units $u, v$, and assume $ab = 0$. Then $t^{e+f} uv = 0$, so $t^{e+f} = 0$. Thus $t$ is nilpotent. Each prime ideal $\mathfrak{p}$ contains the nilpotent element $t$, so $\mathfrak{p} \supseteq (t) = \mathfrak{m}$ and $\mathfrak{p} = \mathfrak{m}$. Then $\mathfrak{m}$ is the only prime ideal and $\dim R = 0$. This contradicts $\dim R = 1$. So $R$ is a domain.
+
+In dimension 1 the argument is short because each nonzero element is a unit times a power of $t$. A zero divisor then forces the generator $t$ of $\mathfrak{m}$ to be nilpotent, and a nilpotent generator of $\mathfrak{m}$ gives $\dim R = 0 < 1 = \operatorname{edim} R$. When $\mathfrak{m}$ needs more than one generator, a zero divisor need not give a nilpotent element, as the two axes of Example 1.3.16 below show, and Theorem 1.3.3 needs its induction.
+
+**Example 1.3.16 (two local rings that are not domains).** Theorem 1.3.3 says that a regular local ring that is not a domain does not exist. We check this for two rings that are not domains, by a direct computation of the two numbers of Section 1.1. Let $k$ be a field.
+
+*The fat point.* Let $R_1 = k[x]_{(x)}/(x^2)$. It is not a domain, because $x \cdot x = 0$ and $x \ne 0$. Its maximal ideal is $\mathfrak{m}_1 = (x)$, and $\mathfrak{m}_1^2 = (x^2) = 0$. So $\mathfrak{m}_1/\mathfrak{m}_1^2 = \mathfrak{m}_1 = kx$, and $\operatorname{edim} R_1 = 1$. Each prime ideal contains the nilpotent element $x$, so $\mathfrak{m}_1$ is the only prime ideal and $\dim R_1 = 0$. Thus $\dim R_1 = 0 < 1 = \operatorname{edim} R_1$.
+
+*The two axes.* Let $R_2 = k[x, y]_{(x, y)}/(xy)$. It is not a domain, because $xy = 0$, and $x \ne 0$, $y \ne 0$ in $R_2$. Example 1.1.7 computes $\dim R_2 = 1$ and $\operatorname{edim} R_2 = 2$.
+
+*Where the proof of Theorem 1.3.3 fails for $R_2$.* The minimal prime ideals of $R_2$ are $(x)$ and $(y)$. The element $z = x + y$ is in $\mathfrak{m}_2 \setminus \mathfrak{m}_2^2$ and in neither minimal prime, as in Lemma 1.3.2. The proof of Theorem 1.3.3 next needs $R_2/(z)$ to be a domain. But Example 1.1.7 gives $R_2/(z) \cong k[x]_{(x)}/(x^2) = R_1$, which is not a domain. So the induction breaks at the first step, and it breaks because $R_2/(z)$ is not regular: $\operatorname{edim} R_2/(z) = 1$ and $\dim R_2/(z) = 0$. If we use $x$ in place of $z$, then $R_2/(x) \cong k[y]_{(y)}$ is a domain, but $x$ lies in the minimal prime $(x)$, and the step $\mathfrak{p} = x\mathfrak{p}$ fails for $\mathfrak{p} = (x)$: the element $x$ is in $\mathfrak{p}$ but not in $x\mathfrak{p} = (x^2)$, because $x^2 \in \mathfrak{m}_2^2$ and $x \notin \mathfrak{m}_2^2$.
+
 Property (D) is stronger than integral closure in general. For example, a valuation ring of rank 2 is integrally closed, but it does not have property (D). For a Noetherian domain, the two properties are equivalent. We do not need this, and we do not prove it.
 
 ### What this section does not prove
@@ -212,6 +230,13 @@ The proof of Theorem 1.3.12 is in the file `Singularity/Algebra/RegularIntegrall
 
 ### Notes and references
 
-Theorem 1.3.3 is [Mat, Theorem 14.3] and [Stacks, Tag 00NP]. Atiyah and Macdonald prove it in [AM69, Lemma 11.23] with the associated graded ring: for a regular local ring $R$, the graded ring $\bigoplus_n \mathfrak{m}^n/\mathfrak{m}^{n+1}$ is a polynomial ring over $\kappa$, and so it is a domain, and this implies that $R$ is a domain. The proof here is shorter, but the graded ring is useful for multiplicity theory, and Section 1.10 and Chapter 3 of this volume use it.
+Theorem 1.3.3 is [Mat, Theorem 14.3] and [Stacks, Tag 00NP]. Atiyah and Macdonald prove it in [AM69, Lemma 11.23] with the associated graded ring: for a regular local ring $R$, the graded ring $\bigoplus_n \mathfrak{m}^n/\mathfrak{m}^{n+1}$ is a polynomial ring over $\kappa$, and so it is a domain, and this implies that $R$ is a domain. The Stacks project computes the graded ring in [Stacks, Tag 00NO]. The proof here is shorter, but the graded ring is useful for multiplicity theory, and Section 1.10 and Chapter 3 of this volume use it.
 
-The standard reference for the fact that a regular local ring is integrally closed is [Mat, Theorem 19.4]. One standard proof uses the criterion of Serre [Mat, Theorem 23.8]: a regular local ring is a Cohen-Macaulay ring whose localizations at the prime ideals of height 1 are regular, and so it is normal. A second standard proof uses the theorem of Auslander-Buchsbaum [Mat, Theorem 20.3]. The proof of Theorem 1.3.12 uses only Theorem 1.3.3, Proposition 1.2.6 and the intersection theorem of Krull. We do not claim that this proof is new. Property (D) is the condition that the ring is completely integrally closed, and the proof gives this stronger condition for a regular local ring.
+The standard reference for the fact that a regular local ring is integrally closed is [Mat, Theorem 19.4], and the Stacks project has it as [Stacks, Tag 0567], a regular ring is normal. One standard proof uses the criterion of Serre [Mat, Theorem 23.8]: a regular local ring is a Cohen-Macaulay ring whose localizations at the prime ideals of height 1 are regular, and so it is normal. A second standard proof uses the theorem of Auslander-Buchsbaum [Mat, Theorem 20.3]. The proof of Theorem 1.3.12 uses only Theorem 1.3.3, Proposition 1.2.6 and the intersection theorem of Krull. We do not claim that this proof is new. Property (D) is the condition that the ring is completely integrally closed, and the proof gives this stronger condition for a regular local ring.
+
+### Exercises
+
+1. Let $k$ be a field and let $R = k[x, y]_{(x, y)}/(x^2, xy)$. Show that $R$ is not a domain, that $\dim R = 1$ and that $\operatorname{edim} R = 2$. Hint: $x$ is nilpotent, so each prime ideal contains $x$, and $R/(x) \cong k[y]_{(y)}$. The ideal $(x^2, xy)$ is in the square of the maximal ideal, so Lemma 1.1.5 applies twice.
+2. Let $(R, \mathfrak{m})$ be a Noetherian local ring, and let $x \in \mathfrak{m}$ be in no minimal prime ideal of $R$. Assume that $R/(x)$ is a domain. Show that $R$ is a domain. Hint: this is the second half of the proof of Theorem 1.3.3. Take a minimal prime $\mathfrak{p} \subseteq (x)$, show $\mathfrak{p} = x\mathfrak{p}$, and use Nakayama's lemma.
+3. Let $A = \mathbb{F}_2[x, y]/(x, y)^2$ and $I = (x, y)A$. Show that $I = (x) \cup (y) \cup (x + y)$, and that $I$ is contained in none of the three ideals. Explain why this does not contradict Lemma 1.3.1. Hint: $I$ has exactly four elements $0, x, y, x + y$, and each of the three ideals has two elements. None of the three ideals is prime.
+4. Let $k$ be a field and let $R$ be the local ring of $k[x, y, z]/(z^2 - xy)$ at $(x, y, z)$. Example 1.4.6 shows that $R$ is integrally closed. Show that $R$ is not a unique factorization domain, so the theorem of Auslander-Buchsbaum fails for $R$, as it must, because $R$ is not regular. Hint: $z \cdot z = x \cdot y$. The elements $x$, $y$, $z$ are not products of two elements of $\mathfrak{m}$, because they are not in $\mathfrak{m}^2$, so they are irreducible. Their classes in $\mathfrak{m}/\mathfrak{m}^2$ are linearly independent, so no two of them are associates.

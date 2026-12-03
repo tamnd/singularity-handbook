@@ -1,7 +1,7 @@
 ---
 title: The Hilbert-Samuel function
 nodes: [SG0000000Q, SG0000002D]
-sources: [AM69, Nag62, Mathlib]
+sources: [AM69, Nag62, Stacks, Mathlib]
 status: drafted
 drafted_by: writer
 reviewed_by: []
@@ -11,6 +11,8 @@ reviewed_by: []
 In this section $R$ is a commutative ring, $I$ is an ideal of $R$ and $M$ is an $R$-module. We write $\ell(M) = \ell_R(M)$ for the length of $M$. It is the supremum of the lengths $n$ of the chains $0 = M_0 \subsetneq M_1 \subsetneq \dots \subsetneq M_n = M$ of submodules, so it is an element of $\mathbb{N} \cup \{\infty\}$. We use two facts about length. First, for each exact sequence $0 \to N \to M \to P \to 0$ we have $\ell(M) = \ell(N) + \ell(P)$, with the rule $a + \infty = \infty$ [AM69, Proposition 6.9]. Second, a vector space over a field has length equal to its dimension [AM69, Proposition 6.10].
 
 Lean: `Module.length` (in Mathlib)
+
+*Why the Hilbert-Samuel function.* A resolution must make a singular point better, and so we need a number that says how bad a point is. The Hilbert-Samuel function of a local ring $(R, \mathfrak{m})$ counts the length of $R/\mathfrak{m}^n$. For a regular local ring of dimension $d$ it is the number $\binom{n + d - 1}{d}$ of monomials of degree less than $n$ in $d$ variables (Theorem 3.3.13). A singular point has a larger function: for the cusp it is $2n - 1$ in place of $n$ (Example 3.1.8). The leading coefficient of the function gives the multiplicity of Section 3.3. Volume 2 and Volume 7 use the order and the multiplicity of a hypersurface, which are read off from this function (Proposition 3.3.15). This section gives the definition and proves that the values are finite.
 
 ### The definition
 
@@ -75,3 +77,34 @@ Lean: `Singularity.Algebra.isRegularLocalRing_affineOriginRing`, `Singularity.Al
 **Remark 3.1.7 (the multiplicity).** Let $(R, \mathfrak{m})$ be a Noetherian local ring of dimension $d$, let $I$ be an $\mathfrak{m}$-primary ideal and let $M$ be a finitely generated $R$-module. By the theorem of Hilbert and Samuel, there is a polynomial $P$ with rational coefficients such that $\chi_{I,M}(n) = P(n)$ for large $n$. Section 3.3 proves this result (Theorem 3.3.6). The degree of $P$ is at most $d$, and for $M = R$ it is exactly $d$ [AM69, Theorem 11.14]. The *multiplicity* $e(I, M)$ is $d!$ times the coefficient of $n^d$ in $P$, and $e(R) = e(\mathfrak{m}, R)$. Section 3.3 defines it, proves its first laws and proves that $e(R) = 1$ for each regular local ring (Theorem 3.3.13). Example 3.1.6 gives $e(R) = 1$ for the local ring of affine space at the origin. A theorem of Nagata says that an unmixed local ring $R$ is regular if and only if $e(R) = 1$ [Nag62, Section 40]. Section 3.3 proves the equality of the degree with the dimension. This edition does not prove the theorem of Nagata.
 
 Lean: `Singularity.Algebra.exists_primary_isEventuallyPolynomial_hilbertSamuel` (for one primary ideal with $\dim R$ generators), `Singularity.Algebra.isEventuallyPolynomial_hilbertSamuel_iff_of_pow_le` (the bound for each primary ideal), `Singularity.Algebra.natDegree_eq_ringKrullDim_of_hilbertSamuel` (the degree is the dimension).
+
+### Worked examples
+
+**Example 3.1.8 (the cusp).** Let $k$ be a field, let $S = k[[x, y]]$ with maximal ideal $\mathfrak{n} = (x, y)$, let $f = y^2 - x^3$ and let $R = S/(f)$, with maximal ideal $\mathfrak{m} = \mathfrak{n}R$. The ring $S$ is a Noetherian local ring [Stacks, Tag 0306], so $R$ is one too. We show that
+$$\chi_R(n) = \ell(R/\mathfrak{m}^n) = 2n - 1 \quad \text{for each } n \ge 1.$$
+
+*Reduction to a computation in $S$.* We have $R/\mathfrak{m}^n = S/(\mathfrak{n}^n + fS)$. The exact sequence
+$$0 \to (\mathfrak{n}^n + fS)/\mathfrak{n}^n \to S/\mathfrak{n}^n \to S/(\mathfrak{n}^n + fS) \to 0$$
+and the additivity of length give $\chi_R(n) = \ell(S/\mathfrak{n}^n) - \ell((\mathfrak{n}^n + fS)/\mathfrak{n}^n)$.
+
+*The first term.* A power series is in $\mathfrak{n}^n$ if and only if each of its monomials has degree at least $n$. So the monomials $x^i y^j$ with $i + j < n$ are a basis of $S/\mathfrak{n}^n$ over $k$, and $\ell(S/\mathfrak{n}^n) = \binom{n+1}{2}$ by Lemma 3.1.4 and Proposition 3.1.3.
+
+*The second term.* The module $(\mathfrak{n}^n + fS)/\mathfrak{n}^n$ is the image of the map $S \to S/\mathfrak{n}^n$, $g \mapsto fg$. We claim that its kernel is $\mathfrak{n}^{n-2}$ for $n \ge 2$. If $g \in \mathfrak{n}^{n-2}$, then $fg \in \mathfrak{n}^n$, because $f \in \mathfrak{n}^2$. Conversely, let $g \ne 0$ and let $g_i$ be its homogeneous part of lowest degree $i$. Then the homogeneous part of lowest degree of $fg$ is $y^2 g_i$, of degree $i + 2$, and it is not $0$ because $k[x, y]$ is a domain. So $fg \in \mathfrak{n}^n$ implies $i + 2 \ge n$, that is, $g \in \mathfrak{n}^{n-2}$. Thus the image is isomorphic to $S/\mathfrak{n}^{n-2}$, of length $\binom{n-1}{2}$.
+
+*The result.* For $n \ge 2$,
+$$\chi_R(n) = \binom{n+1}{2} - \binom{n-1}{2} = \frac{(n+1)n - (n-1)(n-2)}{2} = \frac{4n - 2}{2} = 2n - 1.$$
+For $n = 1$ we have $\chi_R(1) = 1 = 2 \cdot 1 - 1$ by Example 3.1.6. We can also see a basis: in $R/\mathfrak{m}^n$ the relation $y^2 = x^3$ replaces each monomial $x^i y^j$ with $j \ge 2$ by $x^{i+3} y^{j-2}$, of larger degree. So the classes of the monomials $x^i$ with $i < n$ and $x^i y$ with $i < n - 1$ span $R/\mathfrak{m}^n$. There are $n + (n - 1) = 2n - 1$ of them, so they are a basis.
+
+The function $2n - 1$ is a polynomial of degree $1 = \dim R$ in $n$, and $\chi_R(n+1) - \chi_R(n) = 2$. So the multiplicity of the cusp is $e(R) = 2$ (Definition 3.3.7), while a regular local ring of dimension $1$ has $\chi(n) = n$ and multiplicity $1$ (Example 3.3.10). The same count holds for the local ring $k[x, y]_{(x, y)}/(f)$, because it has the same quotients $k[x, y]/((x, y)^n + (f))$ (see the computation after Example 3.1.6). Proposition 3.3.15 gives the formula for each plane curve.
+
+**Example 3.1.9 (a fat point).** Let $R = k[x]/(x^3)$, with $\mathfrak{m} = (x)$. Then $\mathfrak{m}^n = (x^n)$ for $n \le 3$ and $\mathfrak{m}^n = 0$ for $n \ge 3$. The classes of $1, x, \dots, x^{\min(n, 3) - 1}$ are a basis of $R/\mathfrak{m}^n$, so
+$$\chi_R(n) = \min(n, 3).$$
+The function is eventually the constant $3$, a polynomial of degree $0 = \dim R$. The constant is the length of $R$, and it is the multiplicity of $R$ in Definition 3.3.7. A field has the constant $1$ (Example 3.3.9). So the number $3$ measures how far $R$ is from regular.
+
+The results of this section are classical. The additivity of length is [AM69, Proposition 6.9] and [Stacks, Tag 00IV]. Theorem 3.1.5 is part of [AM69, Proposition 11.4], and the polynomial form of $\chi_{I,M}$ in a Noetherian local ring is [Stacks, Tag 00K8].
+
+### Exercises
+
+1. Let $R = k[x, y]_{(x, y)}/(x^2, xy)$, the ring of Example 1.5.2. Show that $\chi_R(n) = n + 1$ for $n \ge 2$. Hint: $R/\mathfrak{m}^n = k[x, y]/(x^2, xy, (x, y)^n)$, and the monomials that survive are $1$, $x$ and $y^j$ for $1 \le j < n$.
+2. Let $R = k[x, y]_{(x, y)}$ and $I = \mathfrak{m}^2$. Show that $\chi_I(n) = n(2n + 1)$ for each $n$. Hint: $(\mathfrak{m}^2)^n = \mathfrak{m}^{2n}$, and the computation after Example 3.1.6 gives $\chi_\mathfrak{m}(j) = \binom{j+1}{2}$. Example 3.3.18 treats the ideal $(x^2, y)$, which lies between $\mathfrak{m}^2$ and $\mathfrak{m}$.
+3. Let $R = k[x, y]_{(x, y)}$ and $I = (x)$. Show that $\chi_I(1) = \infty$. Thus the hypothesis of Theorem 3.1.5 that $I$ contains a power of $\mathfrak{m}$ is needed. Hint: $R/xR$ is the local ring $k[y]_{(y)}$, and the ideals $(y^j)$ make an infinite chain.

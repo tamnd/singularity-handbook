@@ -10,6 +10,8 @@ reviewed_by: []
 
 Let $A$ be a domain. The normalization $\tilde{A}$ is a subring of $\operatorname{Frac} A$ that contains $A$, but in general it need not be a finite $A$-module. Nagata found a Noetherian local domain of dimension 1 whose normalization is not finite [Nag62, Appendix]. Example 5.3.9 constructs a ring of this kind and proves this property. For a finitely generated domain over a field, E. Noether proved that $\tilde{A}$ is always finite. In this section we prove her theorem when a field extension is separable, and in particular in characteristic 0. The tool is the trace form of a separable field extension.
 
+*Why finiteness.* A resolution must be a proper morphism. The normalization of a variety is a candidate for the first step of a resolution, but it is a variety and a proper morphism only if the normalization of each affine coordinate ring is a finite module. Then the normalization morphism is finite, and a finite morphism is proper (Proposition 2.5.4). Without finiteness the method of Section 2.5 fails, and Nagata's examples show that this is a real problem for general Noetherian rings. The finiteness theorem of this section and of Section 2.4 is used each time a later volume takes a normalization: in Section 2.5 for curves, in Volume 4, Section 1.2 for surfaces, and in Volume 8 for alterations.
+
 Throughout the section, $P$ is an integrally closed domain, $K = \operatorname{Frac} P$, $L$ is a finite field extension of $K$, and $B$ is the integral closure of $P$ in $L$.
 
 ### Integral elements and the trace
@@ -34,7 +36,7 @@ Lean: `minpoly.isIntegrallyClosed_eq_field_fractions`, `Algebra.isIntegral_trace
 
 Let $m = [L : K(b)]$. With a basis of $L$ over $K(b)$, the matrix of multiplication by $b$ on $L$ is a block matrix with $m$ copies of the matrix of multiplication by $b$ on $K(b)$. The trace of the second matrix is $-c_1$, where $c_1$ is the second coefficient of $F$. Thus $\operatorname{Tr}_{L/K}(b) = -m c_1 \in P$. $\square$
 
-This is [AM69, Proposition 5.15]. The next fact is from field theory. If $L$ is separable over $K$, then the *trace form* $(u, v) \mapsto \operatorname{Tr}_{L/K}(uv)$ is a nondegenerate $K$-bilinear form on $L$ [Lan02, Chapter VI, Section 5] and the proof of [AM69, Proposition 5.17]. Thus for each basis $v_1, \dots, v_n$ of $L$ over $K$ there is a *dual basis* $w_1, \dots, w_n$ with
+This is [AM69, Proposition 5.15]. The next fact is from field theory. If $L$ is separable over $K$, then the *trace form* $(u, v) \mapsto \operatorname{Tr}_{L/K}(uv)$ is a nondegenerate $K$-bilinear form on $L$. This is in [Lan02, Chapter VI, Section 5] and [Stacks, Tag 0BIL], and it is the key step of the proof of [AM69, Proposition 5.17]. Thus for each basis $v_1, \dots, v_n$ of $L$ over $K$ there is a *dual basis* $w_1, \dots, w_n$ with
 $$\operatorname{Tr}_{L/K}(v_i w_j) = \begin{cases} 1 & \text{if } i = j, \\ 0 & \text{if } i \ne j. \end{cases}$$
 The trace form of an inseparable extension is zero. For example, if $K = \mathbb{F}_p(t)$ and $L = K(t^{1/p})$, then $\operatorname{Tr}_{L/K}$ is the zero map. This is the reason why the separable case is easier.
 
@@ -76,7 +78,7 @@ When $k$ is perfect, one can choose the $y_i$ such that $\operatorname{Frac} A$ 
 
 ### The general case
 
-E. Noether proved Corollary 2.3.5 over each field $k$. The statement is [Har, Chapter I, Theorem 3.9A]. A proof is in [Eis95, Corollary 13.13], and the statement also follows from [Stacks], which says that each finitely generated algebra over a field is a Nagata ring. When $\operatorname{Frac} A$ is not separable over $\operatorname{Frac} P$, the trace form can be zero, and Theorem 2.3.3 does not apply. Section 2.4 proves the general case with the $q$-th roots of the coefficients and with the normal closure. It also proves Corollary 2.3.6 over each field.
+E. Noether proved Corollary 2.3.5 over each field $k$. The statement is [Har, Chapter I, Theorem 3.9A]. A proof is in [Eis95, Corollary 13.13], and the statement also follows from [Stacks, Tag 0335], which says that each finitely generated algebra over a field is a Nagata ring. When $\operatorname{Frac} A$ is not separable over $\operatorname{Frac} P$, the trace form can be zero, and Theorem 2.3.3 does not apply. Section 2.4 proves the general case with the $q$-th roots of the coefficients and with the normal closure. It also proves Corollary 2.3.6 over each field.
 
 ### Application to curves
 
@@ -104,4 +106,25 @@ The Lean proof of Corollary 2.3.6 is `Singularity.Curves.isDedekindDomain_integr
 
 ### Notes and references
 
-The finiteness of the normalization for finitely generated algebras is due to E. Noether. A domain $A$ is a *Japanese ring* in the sense of Nagata [Nag62] if, for each finite extension $L$ of $\operatorname{Frac} A$, the integral closure of $A$ in $L$ is a finite $A$-module, and a Noetherian ring with this property for all its quotient domains is a *Nagata ring*. Fields, $\mathbb{Z}$, complete Noetherian local rings and the finitely generated algebras over them are Nagata rings [Stacks]. These rings are the right setting for the theory of excellent rings, which a later chapter of this volume treats.
+The finiteness of the normalization for finitely generated algebras is due to E. Noether. A domain $A$ is a *Japanese ring* in the sense of Nagata [Nag62] if, for each finite extension $L$ of $\operatorname{Frac} A$, the integral closure of $A$ in $L$ is a finite $A$-module, and a Noetherian ring with this property for all its quotient domains is a *Nagata ring*. Fields, $\mathbb{Z}$, complete Noetherian local rings and the finitely generated algebras over them are Nagata rings [Stacks, Tag 0335]. The definitions are [Stacks, Tag 032F] for Japanese rings and [Stacks, Tag 032R] for Nagata rings. Theorem 2.3.3 is [Stacks, Tag 032L] and [AM69, Proposition 5.17]. Lemma 2.3.2 is [AM69, Proposition 5.15], and the formula for the trace with the minimal polynomial is [Stacks, Tag 0BIH]. These rings are the right setting for the theory of excellent rings, which a later chapter of this volume treats.
+
+### A worked example
+
+**Example 2.3.7 (the trace form of the node).** Let $k$ be a field of characteristic different from $2$, let $P = k[x]$, $K = k(x)$, and let $L = K(y)$ with $y^2 = x^2(x + 1)$. The polynomial $T^2 - x^2(x + 1)$ is irreducible over $K$, because $x + 1$ is not a square in $k(x)$. It is separable, because its derivative $2T$ is prime to it. So $L$ is a separable extension of degree $2$ of $K$. It is the function field of the node $A = k[x, y]/(y^2 - x^2 - x^3)$ of Example 2.5.9, and the integral closure $B$ of $P$ in $L$ is $\tilde{A}$, by Lemma 2.1.2, since $A$ is integral over $P$. We follow the proof of Theorem 2.3.3.
+
+*The basis and the traces.* Take $v_1 = 1$ and $v_2 = y$. Both are in $B$, so no $a_i$ is needed. On the basis $1, y$ of $L$ over $K$, the multiplication by $1$ has the identity matrix, and the multiplication by $y$ has the matrix with rows $(0, x^2(x+1))$ and $(1, 0)$. Thus
+$$\operatorname{Tr}(1) = 2, \qquad \operatorname{Tr}(y) = 0, \qquad \operatorname{Tr}(y^2) = \operatorname{Tr}(x^2(x+1)) = 2x^2(x+1).$$
+The matrix of the trace form is diagonal with the entries $2$ and $2x^2(x+1)$. Its determinant $4x^2(x+1)$ is not $0$, as the theory says.
+
+*The dual basis.* Put $w_1 = 1/2$ and $w_2 = y/(2x^2(x+1))$. Then $\operatorname{Tr}(v_1 w_1) = 1$, $\operatorname{Tr}(v_2 w_2) = \operatorname{Tr}(1/2) = 1$, and $\operatorname{Tr}(v_1 w_2) = \operatorname{Tr}(v_2 w_1) = 0$. Since $2$ is a unit of $P$, the proof gives
+$$P + P y \subseteq B \subseteq P + P \frac{y}{x^2(x+1)}.$$
+
+*The true value.* Let $t = y/x$. Then $t^2 = x + 1$, so $t \in B$, and $t = x(x + 1) \cdot y/(x^2(x+1))$ is in the right side. We have $x = t^2 - 1$, so $P[t] = k[t]$, and $k[t] = P + Pt$ because each polynomial in $t$ is a sum $g(t^2) + t h(t^2)$. The ring $k[t]$ is integrally closed (Example 2.1.5) with fraction field $L$, and it contains $A$. Thus $B = P + P t$. In the coordinates of the dual basis, an element $c_1 + c_2 y$ of $L$ is in $B$ if and only if $c_1 \in P$ and $c_2 \in x^{-1} P$. As $k$-vector spaces, the three modules have the indices
+$$\dim_k B/(P + Py) = \dim_k P/xP = 1, \qquad \dim_k \Big(P + P \frac{y}{x^2(x+1)}\Big)\Big/B = \dim_k P/(x(x+1))P = 2.$$
+The first number is the $\delta$-invariant of the node of Example 2.5.9. The bound of Theorem 2.3.3 is not sharp, but it is finite, and this is all that the proof needs.
+
+### Exercises
+
+1. Let $P = \mathbb{Z}$, $K = \mathbb{Q}$ and $L = \mathbb{Q}(\sqrt{-3})$. Compute the trace form on the basis $1, \sqrt{-3}$ and its dual basis, and show that $\mathbb{Z} + \mathbb{Z}\sqrt{-3} \subseteq B \subseteq \frac{1}{2}\mathbb{Z} + \frac{1}{6}\mathbb{Z}\sqrt{-3}$ for the integral closure $B$ of $\mathbb{Z}$ in $L$. Then find $B$. Hint: $\operatorname{Tr}(1) = 2$, $\operatorname{Tr}(\sqrt{-3}) = 0$ and $\operatorname{Tr}(-3) = -6$, so the dual basis is $1/2, -\sqrt{-3}/6$. Exercise 2 of Section 2.1 gives $B = \mathbb{Z}[(-1 + \sqrt{-3})/2]$.
+2. Let $K$ be a field of characteristic $p > 0$, let $c \in K$ not be a $p$-th power, and let $L = K(b)$ with $b^p = c$. Show that $\operatorname{Tr}_{L/K}$ is the zero map. Hint: for $x \in L \setminus K$, the minimal polynomial of $x$ is $T^p - x^p = (T - x)^p$, whose coefficient of $T^{p-1}$ is $-px = 0$. Use the formula $\operatorname{Tr}_{L/K}(x) = -m c_1$ of the proof of Lemma 2.3.2, and $\operatorname{Tr}_{L/K}(1) = p = 0$ for $x \in K$.
+3. Let $k$ be a field of characteristic different from $2$, and let $A = k[x, y]/(y^2 - x^3)$, the cusp. Follow Example 2.3.7 with $P = k[x]$ and the basis $1, y$. Show that the dual basis is $1/2, y/(2x^3)$, and that $\tilde{A} = P + P (y/x)$. Hint: $t = y/x$ satisfies $t^2 = x$. Compare with Example 2.1.6.

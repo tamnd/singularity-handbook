@@ -10,6 +10,8 @@ reviewed_by: []
 
 In this section we prove that each integral curve over a field has a resolution, in each characteristic. The resolution is the normalization. Section 2.4 gave the affine part of the proof: the normalization of an affine curve is finite and regular. Two steps remain. We must glue the affine pieces, and we must show that the normalization is an isomorphism exactly over the regular locus. For the second step we prove that the regular locus of a curve is open, with an argument that uses the conductor.
 
+*Why curves first.* Curves are the first case of the problem of resolution, and the only case that one tool settles in each characteristic. The tool is the normalization. The proof here is the model for the later volumes. Volume 4 resolves surfaces with normalizations and blowups, and it starts from the curves of this section. Volume 9, Section 1.6 reports the statement $\mathrm{Res}(p, 1)$ of Corollary 2.5.7 as a proved result of the project, and Volume 3, Section 4.1 uses the proof of Theorem 2.5.6 for local uniformization in dimension 1. The section also shows the two facts that fail in higher dimension. A normal curve is regular, but a normal surface can be singular. The normalization of a curve changes only finitely many points, and the conductor finds them.
+
 Throughout the section, $k$ is a field and $X$ is an integral variety over $k$ with $\dim X \le 1$. We write $\eta$ for the generic point of $X$ and $K = \mathcal{O}_{X,\eta}$ for the function field of $X$.
 
 ### The normalization of a curve
@@ -138,4 +140,24 @@ The main theorem is `isResolution_normalizationHom`. The statement `integralReso
 
 The resolution of curves by normalization is classical. For curves over an algebraically closed field it is in [Har, Chapter I, Section 6], where the nonsingular model of a function field of dimension 1 is built from its discrete valuation rings. The proof in this section is the proof by normalization of [Har, Chapter II, Exercise 3.8]. It works over each field, because the theorem of Noether holds over each field. Over a Noetherian domain that is not of finite type over a field, the normalization can fail to be finite (see the notes to Section 2.4 and Example 5.3.9), and then the proof fails at Proposition 2.5.4.
 
-The conductor argument of Lemma 2.5.1 is the simplest case of the criterion of Nagata for the openness of the normal locus [Mat, Section 24]. In higher dimension, normal and regular are different conditions. The normalization of a surface is normal, but it can be singular at finitely many points. Thus for surfaces the normalization is only the first step, and Volume 4 continues with blowups.
+The conductor argument of Lemma 2.5.1 is the simplest case of the criterion of Nagata for the openness of the normal locus [Mat, Section 24]. The commutation of integral closure with localization is also [Stacks, Tag 0307], and the equality of regular and normal for a Noetherian local domain of dimension 1 is [Stacks, Tag 00PD] and [AM69, Proposition 9.2]. In higher dimension, normal and regular are different conditions. The normalization of a surface is normal, but it can be singular at finitely many points. Thus for surfaces the normalization is only the first step, and Volume 4 continues with blowups.
+
+### A projective example
+
+**Example 2.5.11 (the cuspidal cubic).** Let $k$ be a field and let $X \subseteq \mathbb{P}^2_k$ be the curve $y^2 z = x^3$. It is integral, because $y^2 z - x^3$ is irreducible: on the chart $z = 1$ it is the cusp $y^2 = x^3$, whose ring $k[t^2, t^3]$ is a domain, and the polynomial is not divisible by $z$. We show that the normalization of $X$ is the morphism
+$$\pi : \mathbb{P}^1_k \to X, \qquad [s : t] \mapsto [s^2 t : s^3 : t^3].$$
+This is well defined, because the three coordinates vanish together only for $s = t = 0$, and its image is in $X$, because $(s^3)^2 t^3 = (s^2 t)^3$.
+
+*The chart $z \ne 0$.* Here $t \ne 0$. Put $u = s/t$. Then $x/z = u^2$ and $y/z = u^3$. So over $U_z = \operatorname{Spec} k[x/z, y/z]/((y/z)^2 - (x/z)^3)$ the map is $\operatorname{Spec} k[u] \to U_z$, which is the normalization of the cusp by Example 2.5.8.
+
+*The chart $y \ne 0$.* Here $s \ne 0$. Put $a = x/y$ and $c = z/y$. The equation divided by $y^3$ is $c = a^3$. So $U_y = \operatorname{Spec} k[a, c]/(c - a^3) \cong \operatorname{Spec} k[a]$ is a line, and its ring is integrally closed. With $v = t/s$ we get $a = s^2 t/s^3 = v$ and $c = t^3/s^3 = v^3$. So over $U_y$ the map is the isomorphism $\operatorname{Spec} k[v] \to U_y$ with $a \mapsto v$, as Proposition 2.5.4 says.
+
+*The chart $x \ne 0$.* A point of $X$ with $x \ne 0$ has $y \ne 0$ and $z \ne 0$, because $y^2 z = x^3$. So $U_x \subseteq U_y$, and the two charts above cover $X$.
+
+The two charts of $\mathbb{P}^1$ glue by $v = u^{-1}$, and these are the two affine pieces of Section 2.5 glued together. So $Y = \mathbb{P}^1_k$. The map $\pi$ is a bijection on closed points over an algebraically closed field: the cusp point $[0 : 0 : 1]$ has the single preimage $[0 : 1]$. But $\pi$ is not an isomorphism, because $X$ is singular at $[0 : 0 : 1]$ and $\mathbb{P}^1$ is regular. The regular locus of $X$ is $X \setminus \{[0 : 0 : 1]\}$, and $\pi$ is an isomorphism over it.
+
+### Exercises
+
+1. Let $A = k[x, y]/(y^2 - x^5)$. Show that $\tilde{A} = k[t]$ with $t = y/x^2$, that $A = k[t^2, t^5]$, that the conductor is $t^4 k[t]$, and that $\dim_k \tilde{A}/A = 2$. Hint: $t^2 = x$. The ring $A$ is spanned by the monomials $t^i$ with $i$ in the semigroup generated by $2$ and $5$, which is $\{0, 2, 4, 5, 6, 7, \dots\}$. The gaps are $1$ and $3$. The ideal $t^i k[t]$ is in $A$ if and only if $i \ge 4$.
+2. Let $k$ be a field of characteristic different from $2$, and let $X \subseteq \mathbb{P}^2_k$ be the nodal cubic $y^2 z = x^2 z + x^3$. Show that $[s : t] \mapsto [(s^2 - t^2) t : (s^2 - t^2) s : t^3]$ is the normalization of $X$, and that two points of $\mathbb{P}^1$ map to the node $[0 : 0 : 1]$. Hint: follow Example 2.5.11. On the chart $t \ne 0$ with $u = s/t$ you get $x/z = u^2 - 1$ and $y/z = u^3 - u$, which is Example 2.5.9. The preimages of the node are $[1 : 1]$ and $[1 : -1]$.
+3. Let $A = k[x, y]/(xy)$. This ring is reduced but not a domain, so Theorem 2.5.6 does not apply to it. Show that the map $A \to k[x] \times k[y]$ is injective, that $e = (1, 0)$ is integral over $A$, and that $k[x] \times k[y]$ is the integral closure of $A$ in its total ring of fractions $k(x) \times k(y)$. Hint: $(x) \cap (y) = (xy)$ in $k[x, y]$. The element $e$ is a root of $T^2 - T$, and $e = x/(x + y)$ in the total ring of fractions. Volume 9, Section 1.3 reduces the resolution of such curves to the integral case.

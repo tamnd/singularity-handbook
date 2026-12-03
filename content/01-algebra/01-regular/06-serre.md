@@ -1,7 +1,7 @@
 ---
 title: The theorem of Serre and localization
 nodes: [SG0000002J, SG0000002K, SG0000002M, SG0000000H]
-sources: [Mat, Ser55, Mathlib]
+sources: [Mat, Ser55, Stacks, AM69, Mathlib]
 status: drafted
 drafted_by: writer
 reviewed_by: []
@@ -9,6 +9,8 @@ reviewed_by: []
 ## The theorem of Serre and localization
 
 In this section we complete the theorem of Serre: a Noetherian local ring is regular if and only if its residue field has finite projective dimension. Then we use the theorem to prove that a localization of a regular local ring at a prime ideal is regular. The condition "regular" is a condition on the number of generators of one ideal, and it is not clear that it passes from $R$ to $R_\mathfrak{p}$. The condition "the residue field has finite projective dimension" is homological, and localization respects it. This is the reason for the homological detour.
+
+*Why localization.* A scheme is regular when the local ring at each of its points is regular, and not only at its closed points. In practice we check regularity at the closed points, where we can count the generators of the maximal ideal. On a Noetherian scheme each point has a closed point in its closure, and the local ring at the point is a localization of the local ring at the closed point. So Corollary 1.6.9 shows that the check at the closed points is sufficient. Volume 4 uses this step to prove that the blowup of a regular surface at a closed point is regular (Volume 4, Theorem 1.1.7). Section 1.7 uses it as the first step to the openness of the regular locus, and Section 1.9 uses the theorem of Serre for the flat descent of regularity (Theorem 1.9.1).
 
 Throughout the section, $(R, \mathfrak{m}, \kappa)$ is a Noetherian local ring and all modules are modules over $R$. For a finitely generated module $M$ we use a *presentation*: an exact sequence $0 \to K \to F \to M \to 0$ with $F$ free of finite rank. Since $R$ is Noetherian, $K$ is finitely generated.
 
@@ -76,7 +78,7 @@ The proof of [Mat, Theorem 19.2] uses a minimal free resolution of $\kappa$ at t
 
 Lean: `Singularity.Algebra.exists_mem_maximalIdeal_notMem_sq_mem_nonZeroDivisors`
 
-*Proof.* The set of zero divisors of the Noetherian ring $R$ is the union of the finitely many associated primes $\mathfrak{p}_1, \dots, \mathfrak{p}_k$ of $R$ [Mat, Theorem 6.1]. Each $\mathfrak{p}_i$ has the form $\operatorname{Ann}(s_i)$ with $s_i \ne 0$. If $\mathfrak{p}_i = \mathfrak{m}$, then $\mathfrak{m} s_i = 0$, which is false. Thus $\mathfrak{m} \not\subseteq \mathfrak{p}_i$ for each $i$. Also $\mathfrak{m}^2 \ne \mathfrak{m}$, by Nakayama's lemma, because $\mathfrak{m} \ne 0$. By Lemma 1.3.1, with $I_1 = \mathfrak{m}^2$, $\mathfrak{m}$ is not a subset of $\mathfrak{m}^2 \cup \mathfrak{p}_1 \cup \dots \cup \mathfrak{p}_k$. An element $x$ of $\mathfrak{m}$ outside this union is the required element. $\square$
+*Proof.* The set of zero divisors of the Noetherian ring $R$ is the union of the finitely many associated primes $\mathfrak{p}_1, \dots, \mathfrak{p}_k$ of $R$ [Mat, Theorem 6.1]. Each $\mathfrak{p}_i$ has the form $\operatorname{Ann}(s_i)$ with $s_i \ne 0$. If $\mathfrak{p}_i = \mathfrak{m}$, then $\mathfrak{m} s_i = 0$, which is false. Thus $\mathfrak{m} \not\subseteq \mathfrak{p}_i$ for each $i$. Also $\mathfrak{m}^2 \ne \mathfrak{m}$, by Nakayama's lemma [Stacks, Tag 00DV], because $\mathfrak{m} \ne 0$. By Lemma 1.3.1, with $I_1 = \mathfrak{m}^2$, $\mathfrak{m}$ is not a subset of $\mathfrak{m}^2 \cup \mathfrak{p}_1 \cup \dots \cup \mathfrak{p}_k$. An element $x$ of $\mathfrak{m}$ outside this union is the required element. $\square$
 
 The next lemma is a change of rings in the other direction from Lemma 1.6.2.
 
@@ -122,6 +124,20 @@ The module $(R/\mathfrak{p})_\mathfrak{p}$ is the residue field $\kappa(\mathfra
 
 For a scheme, Corollary 1.6.9 says that the regular points are closed under generization: if $x$ is a regular point of a locally Noetherian scheme $X$ and $y$ is a point with $x$ in the closure of $y$, then $y$ is a regular point. The reason is that $\mathcal{O}_{X,y}$ is a localization of $\mathcal{O}_{X,x}$ at a prime ideal. This is the first step to the openness of the regular locus, which is the subject of Section 1.7 and of the node SG0000000K.
 
+### Worked examples
+
+**Example 1.6.11 (the Koszul resolution in dimension 2).** Let $k$ be a field and let $R = k[x, y]_{(x, y)}$, with $\mathfrak{m} = (x, y)$ and $\kappa = k$. This ring is regular of dimension $2$ [Stacks, Tag 00OQ]. Consider the sequence
+$$0 \to R \xrightarrow{\alpha} R^2 \xrightarrow{\beta} R \xrightarrow{\varepsilon} k \to 0,$$
+with $\alpha(a) = (-ya, xa)$, $\beta(a, b) = ax + by$, and $\varepsilon$ the quotient map. We check that it is exact. The image of $\beta$ is $(x, y) = \mathfrak{m}$, which is the kernel of $\varepsilon$. Also $\beta(\alpha(a)) = -yax + xay = 0$. Let $(a, b) \in \ker \beta$, so $ax = -by$. The ring $R$ is a localization of the factorial ring $k[x, y]$, so it is factorial, and $x$ and $y$ are prime elements of $R$ that are not associate. Since $x$ divides $by$, it divides $b$. Write $b = xc$. Then $ax = -xyc$, and $a = -yc$, because $R$ is a domain. Thus $(a, b) = \alpha(c)$. Finally $\alpha$ is injective, because $R$ is a domain. So the sequence is a free resolution of $k$ of length $2$, and $\operatorname{pd}_R k \le 2$.
+
+We compute $\operatorname{Ext}^i_R(k, k)$ with this resolution. The functor $\operatorname{Hom}_R(-, k)$ gives the complex
+$$0 \to k \to k^2 \to k \to 0.$$
+Each entry of the matrices of $\alpha$ and $\beta$ is in $\mathfrak{m}$, and $\mathfrak{m}$ acts as $0$ on $k$. So both maps of this complex are $0$. Thus $\operatorname{Ext}^0_R(k, k) = k$, $\operatorname{Ext}^1_R(k, k) = k^2$ and $\operatorname{Ext}^2_R(k, k) = k$. Since $\operatorname{Ext}^2_R(k, k) \ne 0$, Lemma 1.6.1 gives $\operatorname{pd}_R k > 1$. So $\operatorname{pd}_R k = 2 = \dim R$, as Theorem 1.6.3 and Theorem 1.5.6 say. For the module $M = R/(x)$, the sequence $0 \to R \xrightarrow{x} R \to M \to 0$ is a free resolution. The module $M$ is not free, because $xM = 0$ and $M \ne 0$. So $\operatorname{pd}_R M = 1$, which is less than the bound $2$ of Theorem 1.6.3.
+
+**Example 1.6.12 (a ring that is not regular).** Let $k$ be a field and let $R = k[x]/(x^2)$. It is a local ring with $\mathfrak{m} = (x)$ and $\kappa = k$. Also $\dim R = 0$ and $\mathfrak{m} \ne 0$, so $R$ is not regular. We verify Theorem 1.6.8 directly. The kernel of the multiplication by $x$ on $R$ is $(x)$, and its image is also $(x)$. So the sequence
+$$\cdots \xrightarrow{x} R \xrightarrow{x} R \xrightarrow{x} R \to k \to 0$$
+is exact, and it is a free resolution of $k$ that never stops. Each map has its entry $x$ in $\mathfrak{m}$. So, as in Example 1.6.11, all the maps of the complex $\operatorname{Hom}_R(-, k)$ are $0$, and $\operatorname{Ext}^n_R(k, k) \cong k$ for each $n \ge 0$. By Lemma 1.6.1, $\operatorname{pd}_R k > n$ for each $n$, so $\operatorname{pd}_R k = \infty$. Lemma 1.6.4 gives the same result in one step. The element $s = x$ is not $0$, and $\mathfrak{m} s = 0$. If $\operatorname{pd}_R k$ were finite, then $\mathfrak{m} = 0$, which is false.
+
 ### The Lean proof
 
 The Ext criterion is in `Singularity/Algebra/ExtCriterion.lean`. The extension of the maps $K \to \kappa$ comes from the Mathlib lemma `Ext.contravariant_sequence_exact₁`, and the injectivity of $\kappa \otimes K \to \kappa \otimes F$ is the theorem `Singularity.Algebra.lTensor_residueField_injective_of_forall_extend`.
@@ -135,3 +151,11 @@ The two directions of Theorem 1.6.8 together are the theorem `Singularity.Algebr
 ### Notes and references
 
 The theorem of Serre is [Ser55] and [Mat, Theorem 19.2], and Corollary 1.6.9 is [Mat, Theorem 19.3]. Auslander and Buchsbaum proved the same characterization at the same time. Before this theorem, the localization of a regular local ring was known only in special cases, for example for the local rings of a variety over a perfect field, where the Jacobian criterion applies. The proof of Lemma 1.6.4 with an embedding $\kappa \to R$ follows the idea of the proof of [Mat, Theorem 19.2] but avoids minimal resolutions. Corollary 1.6.9 is not sufficient to prove that the regular locus is open. For an excellent scheme, for example a scheme of finite type over a field, the openness is a further theorem, and it is the subject of the node SG0000000K.
+
+The theorem of Serre and the localization of a regular local ring are also [Stacks, Tag 0AFS]. The bound of Theorem 1.6.3 is part of [Stacks, Tag 00OE], which says that a Noetherian ring has finite global dimension $n$ if and only if it is a regular ring of dimension $n$.
+
+### Exercises
+
+1. Let $k$ be a field and let $R = k[x, y, z]_{(x, y, z)}$. Let $e_1, e_2, e_3$ be a basis of $R^3$ and let $e_{12}, e_{13}, e_{23}$ be a basis of a second copy of $R^3$. Define $d_1(e_1) = x$, $d_1(e_2) = y$ and $d_1(e_3) = z$, then $d_2(e_{12}) = xe_2 - ye_1$, $d_2(e_{13}) = xe_3 - ze_1$ and $d_2(e_{23}) = ye_3 - ze_2$, and $d_3(1) = xe_{23} - ye_{13} + ze_{12}$. Show that $d_1 \circ d_2 = 0$ and $d_2 \circ d_3 = 0$. Assume that the complex $0 \to R \xrightarrow{d_3} R^3 \xrightarrow{d_2} R^3 \xrightarrow{d_1} R \to k \to 0$ is exact. Show that $\dim_k \operatorname{Ext}^i_R(k, k)$ is $1, 3, 3, 1$ for $i = 0, 1, 2, 3$, and deduce that $\operatorname{pd}_R k = 3$. Hint: all the entries of the matrices of $d_1$, $d_2$ and $d_3$ are in $\mathfrak{m}$, so $\operatorname{Hom}_R(-, k)$ sends each map to $0$, as in Example 1.6.11.
+2. Let $k$ be a field, let $R = k[x, y]_{(x, y)}/(xy)$ and let $\mathfrak{p}$ be the prime ideal of $R$ generated by the class of $x$. Show that $R$ is not regular, but that $R_\mathfrak{p}$ is a field. Conclude that the converse of Corollary 1.6.9 is false. Hint: $\dim R = 1$ and $xy \in (x, y)^2$, so Proposition 1.2.10 applies. In $R_\mathfrak{p}$ the element $y$ is a unit, so $x = 0$, and $R_\mathfrak{p} \cong k(y)$.
+3. Let $R$ be a regular local ring and let $\mathfrak{p}$ be a prime ideal of $R$ of height $1$. Show that $R_\mathfrak{p}$ is a discrete valuation ring. Hint: by Corollary 1.6.9, $R_\mathfrak{p}$ is a regular local ring of dimension $1$, so its maximal ideal is principal, and it is a domain by Theorem 1.3.3. Then use [AM69, Proposition 9.2] or [Stacks, Tag 00PD].
