@@ -23,7 +23,7 @@ We first fix the objects of the chapter. A *valued function field* over $k$ is a
 
 The triple $(F, x, t_1)$ is *in the setting of Target T4* if $\operatorname{trdeg}_kF = m + s$ and $F \subseteq \bar E_1$.
 
-This statement is not in Lean.
+Lean: `Singularity.T4ClosureForm.IsCompleteOverFirstLevelIn` (tamnd/singularity-lean#768), for $t_1$ in a valued field $\Omega$ over $F$ in the place of $\hat F$, with the condition that $t_1$ lies in the closure of $F$. For $\Omega = \hat F$ this condition always holds. The transcendence degree and the rank are separate hypotheses of the Lean statements. The form with $t_1 \in F$ is `Singularity.IsCompleteOverFirstLevel` (Corollary 8.1.3).
 
 The monomials $x^n$ have pairwise distinct values, because the values $\nu(x_i)$ are linearly independent over $\mathbb{Q}$. So the $x_i$ are algebraically independent over $k$, and the valuation of $K_0$ is the monomial valuation, with the value group $\Gamma \cong \mathbb{Z}^m$ and the residue field $k$ (Section 3.55, Setting, and Volume 5, Section 4.5). The condition $F \subseteq \bar E_1$ says that each element of $F$ is a limit of elements of $k(x, t_1)$. In the language of Knaf and Kuhlmann [KK09], $(F, \nu)$ lies in the completion of $(E_1, \nu)$.
 
@@ -40,15 +40,15 @@ We use three properties of a valued function field. HR($F$) means that $F$ is *h
 
 Status: a result of this project. It is Theorem 3.57.5 and Corollary 3.57.6 in one statement. The proof has a written form in Section 3.57 and in this chapter, with a line by line check inside the project and no outside reading. It is not in a journal. We did not search the literature for this statement, and we do not claim that it is new. In the case $\lambda = \infty$ the local uniformization is known in substance, by [KK09, Theorem 1.5] (Remark 8.1.5).
 
-This statement is not in Lean.
+Lean: parts 3 and 4 are proved in Lean in the closure form, with $t_1$ in a valued field $\Omega$ over $F$ such that $F$ lies in the closure of $k(x, t_1)$ and $t_1$ lies in the closure of $F$. The case $\Omega = \hat F$ is this theorem. The data are `Singularity.T4ClosureForm.IsCompleteOverFirstLevelIn`, the statements are `Singularity.T4ClosureForm.PropertyMCompleteFirstLevelClosure`, `Singularity.T4ClosureForm.LocalUniformizationCompleteFirstLevelClosure` and `Singularity.T4ClosureForm.HenselianRationalCompleteFirstLevelClosure` (tamnd/singularity-lean#768, box A4 of tamnd/singularity-lean#676), and `Singularity.T4Final.propertyMCompleteFirstLevelClosure_holds`, `Singularity.T4Final.localUniformizationCompleteFirstLevelClosure_holds` and `Singularity.T4Final.henselianRationalCompleteFirstLevelClosure_holds` prove them for each prime $p$ with no hypothesis (Theorem 8.10.4, tamnd/singularity-lean#777). Part 3 is in the form of Definition 8.10.1, item 6: some $p$-basis $B$ of $F$ has $F$ in the henselization of $k(B)$. Parts 1 and 2 are not in Lean in this form, and the Lean proof does not need them. The form of the theorem with $t_1 \in F$ is Corollary 8.1.3, which is proved in Lean too.
 
 *Proof.* The proof takes the whole chapter. Section 8.9, "The proof of Theorem 8.1.2", puts the steps together. Part 1 is Theorem 8.5.3. In part 2 with $\lambda < \infty$, Proposition 8.5.4 with $B = \lambda$ gives the element $z$ and the $p$-basis $y$, and Corollary 8.7.5 gives the density of $k(x, z)$ in $F$. Corollary 8.7.5 rests on the perturbation theorem, Theorem 8.7.3, which rests on the Taylor bound, Theorem 8.6.7. In part 2 with $\lambda = \infty$, Proposition 8.7.6 gives the claims. In both cases the equality $F^h = h(k(y))$ is the Krasner step for a $p$-basis, Lemma 8.9.1, which rests on Lemma 8.4.8. Parts 3 and 4 are Theorem 8.9.2, parts 2 and 3. There Theorem 8.8.2 gives M($k(x, z)$), the completion principle (Theorem 8.4.9) carries M up to $F$, and Lemma 8.3.6 gives local uniformization. $\square$
 
 **Corollary 8.1.3 (Target T4, the form with $t_1 \in F$).** Let $k$, $m$, $s$, $(F, \nu)$ and $x$ be as in Definition 8.1.1, with $\operatorname{trdeg}_kF = m + s$. Let $t_1 \in F$ be such that $k(x, t_1)$ is immediate over $K_0$ and dense in $F$. Then $F$ is henselian rational over $k$, M($F$) holds, and $\nu$ has local uniformization on $F$.
 
-Status: a result of this project, with the same status as Theorem 8.1.2. Its Lean proof is in progress (tamnd/singularity-lean#676).
+Status: a result of this project, with the same status as Theorem 8.1.2. It is proved in Lean for each prime $p$, with no hypothesis other than its own (Theorem 8.10.4, tamnd/singularity-lean#777).
 
-Lean: `Singularity.PropertyMCompleteFirstLevel` (the conclusion M) and `Singularity.LocalUniformizationCompleteFirstLevel` (the conclusion local uniformization), with the hypotheses in `Singularity.IsCompleteOverFirstLevel`. On main they are proved from the two named statements `Singularity.T4Assembly.PerturbationInClosure` and `Singularity.T4Assembly.RationalFieldM`, which have no proof (Proposition 8.10.4). The henselian rationality is the named statement `Singularity.T4Assembly.HenselianRationalCompleteFirstLevel`, which has no proof.
+Lean: `Singularity.PropertyMCompleteFirstLevel` (the conclusion M) and `Singularity.LocalUniformizationCompleteFirstLevel` (the conclusion local uniformization), with the hypotheses in `Singularity.IsCompleteOverFirstLevel`. On main they are proved by `Singularity.T4Final.propertyMCompleteFirstLevel_holds` and `Singularity.T4Final.localUniformizationCompleteFirstLevel_holds` (Theorem 8.10.4, tamnd/singularity-lean#777). The henselian rationality is the statement `Singularity.T4Assembly.HenselianRationalCompleteFirstLevel`, and `Singularity.T4Final.henselianRationalCompleteFirstLevel_holds` proves it. The case $\operatorname{trdeg}_kF = 4$ is `Singularity.T4Final.propertyM_dimFour` and `Singularity.T4Final.localUniformization_dimFour` (Corollary 8.10.5).
 
 *Proof.* The element $t_1$ lies in $F \subseteq \hat F$, and it is immediate over $K_0$. The field $E_1 = k(x, t_1)$ is dense in $F$. So for each $a \in F$ and each real number $\gamma$ there is $c \in E_1$ with $\nu(a - c) > \gamma$ (Lemma 8.2.2, part 4). So $a$ is a limit of elements of $E_1$, and $F \subseteq \bar E_1$. Thus $(F, x, t_1)$ is in the setting of Target T4, and parts 3 and 4 of Theorem 8.1.2 give the claims. $\square$
 
@@ -56,7 +56,7 @@ The Lean statements have the hypotheses of Corollary 8.1.3: $p$ is prime, $k$ is
 
 **Remark 8.1.4 (the two forms are equivalent).** Corollary 8.1.3 is a special case of Theorem 8.1.2. Conversely, Theorem 8.1.2 follows from Corollary 8.1.3 and part 2 of Theorem 8.1.2. Indeed, let $(F, x, t_1)$ be in the setting of Target T4, and let $z$ be as in part 2. Then $k(x, z)$ is dense in $F$. By part 1, $F/K_0$ is immediate, and $K_0 \subseteq k(x, z) \subseteq F$. So $\Gamma \subseteq \Gamma_{k(x, z)} \subseteq \Gamma_F = \Gamma$, and in the same way the residue field of $k(x, z)$ is $k$. So $k(x, z)$ is immediate over $K_0$, and Corollary 8.1.3 applies with $z$ in place of $t_1$. Part 2 uses Corollary 8.7.5, which rests on the perturbation theorem, Theorem 8.7.3. So the Lean form, with $t_1 \in F$, loses nothing, but the step from one form to the other is not trivial.
 
-This statement is not in Lean.
+Lean: `Singularity.T4ClosureForm.exists_isCompleteOverFirstLevel` (tamnd/singularity-lean#768). It gives an element $a \in F$ such that $k(x, a)$ is immediate over $K_0$ and dense in $F$, with $t_1$ in a valued field $\Omega$ over $F$. The element $a$ takes the place of $z$, and Lean does not ask $a \notin F^p(x)$. The equivalence of the two forms is `Singularity.T4ClosureForm.propertyMCompleteFirstLevelClosure_iff`, `Singularity.T4ClosureForm.localUniformizationCompleteFirstLevelClosure_iff` and `Singularity.T4ClosureForm.henselianRationalCompleteFirstLevelClosure_iff`. Section 8.10, after the proof of Theorem 8.10.4, explains the Lean proof.
 
 **Remark 8.1.5 (the cases that were known before).** Let $(F, x, t_1)$ be in the setting of Target T4.
 
@@ -65,7 +65,7 @@ This statement is not in Lean.
 3. Let $m + s \le 3$. Then M($F$) is Theorem 3.48.7.
 4. Let $\lambda < \infty$. Then $m \ge 2$ (Lemma 8.6.3, part 2, which is Lemma 3.57.3, part 2).
 
-So the theorem adds to the handbook exactly the fields with $s \ge 2$, $m \ge 2$ and $\lambda < \infty$. They have $\operatorname{trdeg}_kF \ge 4$. In transcendence degree 4 the only case is $m = s = 2$.
+So the theorem adds to the handbook exactly the fields with $s \ge 2$, $m \ge 2$ and $\lambda < \infty$. They have $\operatorname{trdeg}_kF \ge 4$. In transcendence degree 4 the only case is $m = s = 2$. Corollary 8.10.5 states the fields of Target T4 of transcendence degree 4 in Lean, for the three pairs $(1, 3)$, $(2, 2)$ and $(3, 1)$.
 
 This statement is not in Lean.
 
@@ -111,7 +111,7 @@ The chapter has eleven sections.
 - Section 8.7, "Perturbation inside the completion", proves the density of $k(x, z)$ by a Newton iteration in the closure of $K_0(z)$ (Theorem 8.7.3, Corollary 8.7.5), and it treats the case $\lambda = \infty$ (Proposition 8.7.6). Remark 8.7.4 gives the route of Section 3.52.
 - Section 8.8, "The property M for the rational field", proves M($k(x, z)$) from Part 5 (Theorem 8.8.2).
 - Section 8.9, "The main theorem and an example", proves the Krasner step for a $p$-basis (Lemma 8.9.1) and the assembly (Theorem 8.9.2), and it puts the steps together into the proof of Theorem 8.1.2. It ends with an example in dimension 4.
-- Section 8.10, "The Lean proof", gives the map from the statements of Part 8 to the Lean names, with the status of each statement on main, and it explains the design of the Lean proof.
+- Section 8.10, "The Lean proof", states Target T4 in Lean with no hypothesis, in the form with $t_1 \in F$ and in the closure form (Theorem 8.10.4), and its case in dimension four (Corollary 8.10.5). It explains how Lean reduces the closure form to the form with $t_1 \in F$. It gives the map from the statements of Part 8 to the Lean names, with the status of each statement on main, and it explains the design of the Lean proof.
 - Section 8.11, "Hints and solutions", gives a full solution of each exercise of Sections 8.1 to 8.9, with a hint first for the hard ones.
 
 ### The dependence of the parts
@@ -154,7 +154,7 @@ The table lists the input that this chapter does not prove again. "Proved in thi
 ### Status
 
 - Theorem 8.1.2 and Corollary 8.1.3 are a result of this project, with a written proof in Section 3.57 and in this chapter. Section 3.57 had a line by line check inside the project. No outside expert has read the proof, and it is not in a journal.
-- Corollary 8.1.3 is stated in Lean as `Singularity.PropertyMCompleteFirstLevel` and `Singularity.LocalUniformizationCompleteFirstLevel`. On main they are proved from two named statements that have no proof (Proposition 8.10.4), so their Lean proof is not complete (tamnd/singularity-lean#676). Theorem 8.1.2 is not in Lean. Section 8.10 gives the state of each statement of the chapter.
+- Corollary 8.1.3 is stated in Lean as `Singularity.PropertyMCompleteFirstLevel` and `Singularity.LocalUniformizationCompleteFirstLevel`. On main they are proved for each prime $p$ with no hypothesis, and so is the henselian rationality (Theorem 8.10.4, tamnd/singularity-lean#777). Theorem 8.1.2, parts 3 and 4, is proved in Lean in the closure form, which contains the completion form (tamnd/singularity-lean#768 and tamnd/singularity-lean#777, box A4 of tamnd/singularity-lean#676). So Target T4 is proved in Lean in both forms. Section 8.10 gives the state of each statement of the chapter.
 - Remarks 8.1.4 to 8.1.6 are consequences of the results they name. Example 8.1.7 uses the computations of Example 3.57.12.
 - A reading of Part 8 inside the project (research notes, full-reading-1-chapter8) checked that the plan of this section matches Sections 8.2 to 8.9, and that each hypothesis of Theorem 8.1.2 is used in the proof of Section 8.9 (Remark 8.9.3). It changed the plan, the table and the list of sections to name the statements that the proof uses. No outside expert has read the chapter.
 

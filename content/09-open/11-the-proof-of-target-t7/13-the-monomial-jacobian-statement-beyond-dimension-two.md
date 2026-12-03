@@ -192,13 +192,13 @@ So for $s \ge 1$ the leading term of an element of $R$ is not defined by its val
 
 **Problem 11.13.12 (MJ for $s \ge 1$).** Let $n \ge 3$, and let $(F, \nu) \in \mathcal{C}(n, k)$ with $s \ge 1$. Prove $\mathrm{MJ}(F, \nu)$. By Proposition 11.13.10 it is enough to find, for each $M$, $A$ and $f$ of Definition 11.6.1, a model $A_1$, parameters $u$ and $r \le n - s$ with the properties 1 and 2 of Proposition 11.13.10.
 
-Status: open for $n \ge 4$, as a part of Problem 11.6.5. For $n = 3$ this handbook does not prove it, and we do not know a proof. For $n = 2$ the statement holds by Theorem 11.11.9. This statement is not in Lean.
+Status: open for $n \ge 4$, as a part of Problem 11.6.5. For $n = 3$ this handbook does not prove it, and we do not know a proof. For $n = 2$ the statement holds by Theorem 11.11.9. Theorem 11.14.12 proves it for each pair with $\Gamma_F \cong \mathbb{Z}$, and Corollary 11.14.11 reduces it to the existence of arc charts (Problem 11.14.15). This statement is not in Lean.
 
 The cell 3, where $s = 1$ and the value group is finitely generated, is a part of Problem 11.13.12. Local uniformization and Target T7 are known there (Theorem 11.7.5), but $\mathrm{MJ}$ is not known to us. Proposition 11.13.11 applies to it, because $s = 1$.
 
 **Problem 11.13.13 (the rest of $\mathrm{MJ}(3, k)$).** Prove $\mathrm{MJ}(F, \nu)$ for each pair $(F, \nu) \in \mathcal{C}(3, k)$ with $s \in \{1, 2\}$.
 
-Status: open in this handbook. We do not know a proof. This statement is not in Lean.
+Status: open in this handbook. We do not know a proof. Corollary 11.14.13 proves the case $s = 2$ with $\Gamma_F \cong \mathbb{Z}$. The case $s = 1$, and the case $s = 2$ with a value group that is not finitely generated, stay open. This statement is not in Lean.
 
 A pair of $\mathcal{C}(3, k)$ has $\operatorname{rr}\Gamma \ge 1$, so $s \le 2$. By Theorem 11.13.8, a solution of Problem 11.13.13 gives $\mathrm{MJ}(3, k)$, the case $n = 3$ of Problem 11.6.5. A solution of Problem 11.11.14 gives $\mathrm{MJ}(3, k)$ too, and so it solves Problem 11.13.13. We do not know whether the monomial charts of this section arise by the permitted blow-ups of Proposition 11.11.12, so we do not claim that Theorem 11.13.8 gives parts 1 and 2 of that proposition for $s = 0$.
 
@@ -234,8 +234,8 @@ This statement is not in Lean.
 
 ### What this section does not prove
 
-- It does not prove $\mathrm{MJ}(3, k)$. It proves $\mathrm{MJ}(F, \nu)$ for the pairs of $\mathcal{C}(3, k)$ with $s = 0$. The pairs with $s \in \{1, 2\}$ stay open in this handbook (Problem 11.13.13).
-- It does not prove $\mathrm{MJ}(n, k)$ for any $n \ge 4$. It proves $\mathrm{MJ}$ in the cell 2. In the cells 3, 4 and 5 $\mathrm{MJ}$ stays open (Problems 11.13.12 and 11.6.5). In particular it does not prove $\mathrm{MJ}$ for the pairs of rank one with a finitely generated value group and $s \ge 1$. Proposition 11.13.11 shows why the method fails there.
+- It does not prove $\mathrm{MJ}(3, k)$. It proves $\mathrm{MJ}(F, \nu)$ for the pairs of $\mathcal{C}(3, k)$ with $s = 0$. It does not prove the pairs with $s \in \{1, 2\}$ (Problem 11.13.13). Theorem 11.14.12 proves the pairs with $\Gamma \cong \mathbb{Z}$, and these have $s = 2$.
+- It does not prove $\mathrm{MJ}(n, k)$ for any $n \ge 4$. It proves $\mathrm{MJ}$ in the cell 2. It does not prove $\mathrm{MJ}$ in the cells 3, 4 and 5 (Problems 11.13.12 and 11.6.5). Theorem 11.14.12 proves it in the part of the cell 5 with $\Gamma \cong \mathbb{Z}$. In particular it does not prove $\mathrm{MJ}$ for the pairs of rank one with a finitely generated value group and $s \ge 1$. Proposition 11.13.11 shows why the method fails there.
 - It gives no new case of local uniformization or of Target T7. Corollary 11.13.9, part 3, reproves Theorem 11.7.4.
 - It does not show that the models of Theorem 11.13.8 arise by blow-ups in regular centers, or by the permitted blow-ups of Proposition 11.11.12. It does not solve Problem 11.11.14.
 - It does not prove Proposition 13.7.4, Volume 5, Lemmas 1.3.3 and 2.1.4, Volume 5, Theorem 2.1.5, or [Kuh10, Theorem 1.1]. It uses them.
