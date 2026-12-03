@@ -182,7 +182,7 @@ This section is a survey with three small statements. Theorems 2.9.3, 2.9.4, 2.9
 
 ### Notes and references
 
-The list of steps follows the proofs of [Cut09] and [CP19], the statement of [CRS] and the remarks of [Tem13], [Tem23] and [CM17]. Section 2.7 places the patching statement in the map of the open problem, and Volume 3, Section 4.1, gives the plain form and the compactness for proper models.
+The list of steps follows the proofs of [Cut09] and [CP19], the statement of [CRS] and the remarks of [Tem13], [Tem23] and [CM17]. Section 2.7 places the patching statement in the map of the open problem, and Volume 3, Section 4.1, gives the plain form and the compactness for proper models. Chapter 12 writes the global layer again for students, with full proofs of Proposition 2.9.2 and of the facts on centers and joins that this section uses.
 
 - [Zar40, Zar44] O. Zariski, Ann. of Math. 41 (1940) and 45 (1944). Cited only as described in [Tem23], [Tem13] and [CP19].
 - [Cut09] S. D. Cutkosky, Resolution of singularities for 3-folds in positive characteristic, Amer. J. Math. 131 (2009), arXiv math/0606530. Used: the five steps, Theorems 1.2, 1.3, 9.1 and 10.1, Corollary 9.2, and the quoted sentences, with the numbers of arXiv v3.
