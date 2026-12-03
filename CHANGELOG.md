@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.10.0] - 2026-12-03
+
 ### Changed
 
 - Volume 6, Section 2.3: a new subsection on the cleaning over an imperfect field, for step B3.6 of tamnd/singularity#7. It defines a Frobenius projection and the cleanness for it (Definition 2.3.6), gives the projection of a $p$-basis and the existence of a projection over each field, and proves Theorem 2.3.7 in full: the cleaning exists, the clean form is unique, and its order is the largest order of a series $g + h^q$. Example 2.3.8 computes the cleaning over $\mathbb{F}_2(t)$ with the $p$-basis $\{t\}$ and compares it with the perfect closure, and two exercises with hints follow. Volume 6, Proposition 2.2.1: the Lean line now names `Singularity.exists_isSeriesPClean_seriesPointTransform_add_pow`, `Singularity.exists_taylor_X_pow_add_C_eq_seriesPCleanPart` and `Singularity.isGreatest_order_add_pow`, and the sentence on what is not in Lean now names only the bound $2m - q$ for a series that is clean only in the sense of Definition 2.3.6.
