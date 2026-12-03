@@ -27,6 +27,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 - Volume 9, Sections 7.1 to 7.5: 22 statements with a Lean counterpart now have a Lean line in place of "This statement is not in Lean.", and the Status part of each section says what is in Lean. No statement changed.
 - Volume 9, Sections 13.9 to 13.11: referee pass. The proof of Theorem 13.10.2 now names the ground field and the cited form of each input for arrows (a) and (b), says that each nontrivial valuation has $r \ge 1$, and checks the exact hypotheses of Target T1 and of [KK09, Theorem 1.5] in each cell. Proposition 13.11.1 now states that its direction from K2, K3 and $\mathrm{G}(p)$ to $\mathrm{LU}(p, 4)$ assumes the inputs of Theorem 13.10.2. The proof of Proposition 13.11.9 no longer uses one symbol for two fields. The Status lines of Theorems 13.9.4 and 13.9.8 give the reading status of their sources. The Lean lines use the names of `T6Statements.lean` on the main branch. Examples have Status and Lean lines, and exercises have hints.
 
+### Changed
+
+- Target T0 (tamnd/singularity-handbook#755): the status page of Volume 0 states Target T0 with its status. Theorem 14.1.3 is conditional on the open statements K2, K3, $\mathrm{G}(p)$ and $\mathrm{P}(p)$, and its Lean form is in progress (tamnd/singularity-lean#702). Volume 9, Sections 2.5 and 2.7 point to Chapter 14 and Theorem 14.1.3.
+
 ## [0.9.7] - 2026-12-03
 
 ### Added

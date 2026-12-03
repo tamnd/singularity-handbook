@@ -147,6 +147,12 @@ class TestNumber(Tmp):
         self.assertEqual(len(changed), 3)
         self.assertIn("**Theorem (identity).**", read(changed[0]))
 
+    def test_problems_count(self):
+        # a problem, a question, a construction and a convention take a number in the same sequence as a lemma
+        text = ("## A\n\n**Lemma 1.1.1.** x\n\n**Problem 1.1.2 (a name).** y\n\n**Question 1.1.3.** z\n\n"
+                "**Construction 1.1.4.** u\n\n**Convention 1.1.5.** v\n\n**Lemma 1.1.6.** w")
+        self.assertEqual(number.stamp(text, 1, 0), (text, 1))
+
 
 class TestCheck(Tmp):
     def faults(self):

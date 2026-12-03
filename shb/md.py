@@ -13,7 +13,8 @@ import re
 from .content import anchor
 from .map import SITE, Map, node_url
 
-KINDS = "Definition|Theorem|Proposition|Lemma|Corollary|Example|Counterexample|Remark|Conjecture|Hypothesis"
+KINDS = ("Definition|Theorem|Proposition|Lemma|Corollary|Example|Counterexample|Remark|Conjecture|Hypothesis"
+         "|Problem|Question|Construction|Convention")
 
 _FENCE = re.compile(r"^(`{3,}|~{3,})")
 _MATH = re.compile(r"\$\$.*?\$\$|(?<![\\$])\$[^$\n]+\$", re.S)

@@ -101,6 +101,8 @@ The following table is the map of the routes. The last column gives the open hyp
 | A | $\mathrm{AO}_4 \wedge \mathrm{FQ}_4 \Rightarrow \mathrm{Res}_4$; $\mathrm{PIRes}_4 \Rightarrow \mathrm{FQ}_4$ | cited, note 02, Theorem 2.9; note 73, Proposition 5.1 | $\mathrm{AO}_4$, and $\mathrm{FQ}_4$ or $\mathrm{PIRes}_4$ |
 | Cutkosky | $\mathrm{Princ}_4 \wedge \mathrm{Fac}_3^L \Rightarrow \mathrm{Fund}_4$ | proved, Theorem 3.24.13; $\mathrm{Fac}_3$ false (Corollary 3.24.18), $\mathrm{Fac}_3^L$ false (Theorem 3.24.20) | a replacement for $\mathrm{Fac}_3^L$, Conjecture 3.24.25 with $\mathrm{RSF}_3$ (Definition 3.25.8) as local input, $\mathrm{Emb}_3^{\rm bd,iso}$ (gives $\mathrm{Princ}_4^{\rm w}$, Theorem 3.29.11) |
 
+Chapter 14 (Target T0) assembles the local half, through the cells and kernels of Section 2.7, and the global step of patching into one statement. Its main theorem, Theorem 14.1.3, gives $\mathrm{Res}(p, 4)$ from four open statements: kernels K2 and K3, the step $\mathrm{G}(p)$ from algebraically closed fields to each field, and the patching statement $\mathrm{P}(p)$. So it does not prove $\mathrm{Res}(p, 4)$.
+
 ### The tracks
 
 The project works on eight tracks at the same time. Each one attacks one piece of the problem. The names are the names of the issues of the project. For each track we give the main statement, what is proved, what is false, and what is open.

@@ -110,6 +110,8 @@ So for $\Gamma \cong \mathbb{Z}^r$ the cell splits into the complete case and th
 
 Section 13.10 gives this table again, with the source of each row and a proof of Theorem 13.1.7 from the table. Section 13.11 states the open rows and the open steps around them precisely.
 
+Chapter 14 (Target T0) assembles the cells, the kernels and the patching into $\mathrm{Res}(p, 4)$. Its main theorem, Theorem 14.1.3, gives $\mathrm{Res}(p, 4)$ from four open statements: kernels K2 and K3, the step $\mathrm{G}(p)$ from algebraically closed fields to each field, and the patching statement $\mathrm{P}(p)$, which is Conjecture 2.7.13.
+
 The cell $(4, 0)$ has only the group $\mathbb{Z}^4$, by Volume 3, Corollary 2.2.4. For $r = 1$ a finitely generated group is $\mathbb{Z}$, and Proposition 2.7.9, part 3, leaves no case of a finite distance.
 
 The same table for $n = 2$ and $n = 3$ is a test bed. There each cell is known: by Abhyankar for $n = 2$ (Volume 3, Theorem 4.1.4) and by Cossart and Piltant for $n = 3$ (Volume 3, Theorem 4.1.5; Theorem 2.1.5). We use these cells only as tests. A method for a kernel in dimension 4 that works in each dimension must also give the cell of the same shape in dimension 2 or 3, where the answer is known.
