@@ -14,6 +14,8 @@ The results are of three kinds, all proved [P]. First, a criterion for first cen
 
 The results come from research note 132 and from its referee check, research note 132a. Section 3.67 points to this section.
 
+Chapter 12 cites the results of this section as limits of the repairs for kernel K2, and it does not prove them again. Example 12.8.14 is Construction 3.24.19. Theorem 12.8.23 collects Corollary 3.70.6, parts 1 to 3, as its parts 1 to 3, and Theorem 3.70.5, part 2, as its part 4. The discussion after Theorem 12.8.18 uses Corollary 3.70.3, Theorem 3.70.5, part 1, and Corollary 3.70.6, part 4. The proofs are in this section.
+
 ### Motivation
 
 Theorem 3.67.11 shows, in the strong toric model, that every repair of the bad curve $\Gamma$ of Construction 3.24.19 must change $V_2$ along the surface $V(F_{13})$. Its proof uses the toric description of the fundamental locus (Lemma 3.26.2) and the reachability game, so it says nothing about repairs that are not toric. But Problem 3.67.16 allows all blowups along regular centers. The question is whether a center that is not invariant under the torus can do what toric centers cannot. Theorem 3.24.17 is a statement of this kind for the local ring of $\Gamma$. This section proves the statement that the surface $V(F_{13})$ needs, and it turns statements of this kind into statements on all strong pairs.
