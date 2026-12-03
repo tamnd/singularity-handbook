@@ -28,7 +28,7 @@ Status: a result of this project. It is the part of the proof of Theorem 3.58.7 
 
 This statement is not yet in Lean.
 
-*Proof.* Step 1: the choice of $c$, $\mu$ and $(R_E, D_E)$. Lemma 10.4.1 for $Z$ gives an index $\rho_0$. Take indices $\rho_0 \le \rho < \sigma$, put $c = c_\sigma$ and $\mu = c_\sigma - c_\rho$, so that $\nu(\mu) = \gamma_\rho$ and $\mu \ne 0$, and put $t' = (t - c)/\mu$. Let
+*Proof.* Step 1: the choice of $c$, $\mu$ and $(R_E, D_E)$. Let $\rho_0$ be the largest of the indices $\rho_2(g)$, $g \in Z$. By the last sentence of Lemma 10.4.1, this index has the property of Lemma 10.4.1 for $Z$. Take indices $\rho_0 \le \rho < \sigma$, put $c = c_\sigma$ and $\mu = c_\sigma - c_\rho$, so that $\nu(\mu) = \gamma_\rho$ and $\mu \ne 0$, and put $t' = (t - c)/\mu$. Let
 $$\Sigma_E = \{\mu\} \cup \{g^{[i]}(c)\mu^i : g \in Z,\ i \ge 0,\ g^{[i]} \ne 0\}.$$
 This is a finite subset of $E$. Its elements are nonzero. Indeed, $\mu \ne 0$. Let $g \in Z$ and $i \ge 0$ with $g^{[i]} \ne 0$. Since $\sigma > \rho_0 \ge \rho_2(g)$, Lemma 10.3.7, part 4, gives $\nu(g^{[i]}(c_\sigma)) = \beta_i(g)$, and this is finite by Lemma 10.3.7, part 1. So $g^{[i]}(c) \ne 0$. By M($E$) (Definition 10.2.5), $E$ has a state $(A, D_A)$. Apply M($E$) to this state and to $\Sigma_E$. It gives a state $(R_E, D_E)$ of $E$, later than $(A, D_A)$, such that each element of $\Sigma_E$ is a monomial of $(R_E, D_E)$ and $\Sigma_E$ is totally ordered by divisibility in $R_E$. Let $\mathfrak{m}$ be the maximal ideal of $R_E$, and put $R' = R_E[t']_{(\mathfrak{m}, t')}$.
 
@@ -46,7 +46,7 @@ Three remarks on the proof.
 
 - The nonzero coefficients. Section 3.58 puts into $\Sigma_E$ "the nonzero elements $g^{[i]}(c)\mu^i$". Step 1 shows that $g^{[i]}(c)\mu^i$ is nonzero whenever $g^{[i]}$ is a nonzero polynomial. So the word "nonzero" only removes the indices $i$ with $g^{[i]} = 0$. Without this remark, Step 3 would have to treat a nonzero $g^{[i]}$ with $g^{[i]}(c) = 0$. That term is $0$, so it would do no harm, but the remark makes the bookkeeping exact.
 - The element $\mu$. Section 3.58 puts $\mu$ into $\Sigma_E$. The proof never uses that $\mu$ is a monomial of $(R_E, D_E)$. Steps 3 and 4 use only the elements $g^{[i]}(c)\mu^i$. So $\mu$ can be removed from $\Sigma_E$. It does no harm.
-- The weak inequality. Step 3 uses $\nu(b_i) > \nu(a)$ only through rule (C), which needs only $\nu(b_i) \ge \nu(a)$. So Step 3 works with the weak inequality. Lemma 10.4.1 needs the strict inequality only for its own proof that $\nu(g(t)) = \nu(g(c))$. With the weak inequality, Step 3 itself gives this equality, because the bracket is a unit and a unit has the value $0$ (Remark 10.4.4, part 2).
+- The weak inequality. Step 3 uses $\nu(b_i) > \nu(a)$ only through rule (C), which needs only $\nu(b_i) \ge \nu(a)$. So Step 3 works with the weak inequality. In Lemma 10.4.1 the equality $\nu(g(t)) = \nu(g(c))$ comes from Lemma 10.3.7, part 3, and not from the strict inequality. With only the weak inequality and $g(c) \ne 0$, Step 3 itself gives this equality, because the bracket is a unit and a unit has the value $0$ (Remark 10.4.4, part 2). So the proof of Theorem 10.1.1 does not need the strict form of Lemma 10.4.1, part 3.
 
 ### The proof of Theorem 10.1.1
 
@@ -88,20 +88,20 @@ Part (h) is the reason for the products $ab'$ and $a'b$ in $Z$. The elements $a(
 
 1. M($E$) is used once, in Step 1 of the proof of Lemma 10.6.1. Step 5 applies Lemma 10.6.1 once, so M($E$) is used once for each pair $(A_0, D_0)$, $\Sigma$, and once more for the existence of a state. It is applied to the state $(A, D_A)$ of $E$ that M($E$) itself provides, and the proof does not need the state $(R_E, D_E)$ to be later than a given state of $E$.
 2. The transcendental type is used only through Lemma 10.4.1, that is, through Lemma 10.3.7, part 4. It gives the center $c$, the scale $\mu$ and the three facts $\nu(t') > 0$, $\nu(g(c)) = \nu(g(t))$ and $\nu(g^{[i]}(c)\mu^i) > \nu(g(c))$. It is also used in Step 0, for the transcendence of $t$ and for the immediate extension.
-3. The condition $\nu(t') > 0$ is used only in Lemma 10.5.4, part 5, for the domination, and through it in part 8, for the units $1 + t'R'$.
+3. The condition $\nu(t') > 0$ is used only in Lemma 10.5.4, part 5, to show that $\nu$ dominates $R'$. The domination is part of the claim that $(R', D_E)$ is a state, and it is then used through $R' \subseteq \mathcal{O}_F$ in Step 4 of the proof of Lemma 10.6.1, and through rule (U) for the state $(R', D_E)$ in Step 5 (f). Part 8 of Lemma 10.5.4, for the units $1 + t'R'$, does not use it: $t'$ lies in the maximal ideal of $R'$ by the choice of the localization.
 4. The transcendence of $t$ over $E$ is used in Lemma 10.5.4, part 1, for the polynomial ring $R_E[t']$, and in Step 5 (c), to write each element of $E(t)^\times$ as $a(t)/b(t)$.
 5. That $F$ is a valued function field over $k$ is used to make $E$ and $E(t)$ valued function fields (Lemma 10.2.2). That $F$ has rank one is used only in Step 0, for the claim on the henselization (Lemma 10.3.11) and for the rank of $E$ and $E(t)$.
 6. Krull's height theorem is used in Theorem 10.5.2, for the upper bound of the dimension, and in Step 5 (b), to see that the elements of $D_0$ are nonzero.
 7. The proof does not use that $k$ is algebraically closed or perfect, and it does not use the characteristic of $k$. It has no condition of separability and no $p$-basis: the extension $E(t)|E$ is purely transcendental. Separability enters only when one passes from $E(t)$ to a finite extension, through Lemma 3.45.8 or Lemma 3.45.11, as in Corollary 10.7.7.
-8. The proof does not use density, and it does not use Lemma 10.3.8, part 2. So it does not use the axiom of choice beyond the choices of finitely many elements.
+8. The proof of M($E(t)$) does not use density, and it does not use Lemma 10.3.8, part 2. So it does not use the axiom of choice beyond the choices of finitely many elements. The claim on the henselization in Step 0 uses the density of $E$ in $E^h$ (Lemma 10.3.11, part 1). It uses Lemma 10.3.8, part 2, only for the transcendence of $t$ in the proof of Lemma 10.3.11, part 2, and Lemma 10.3.7, part 3, gives this transcendence directly, as the end of Section 10.3 notes.
 
-Status: a reading of the proof. Points 1 to 5 and 7 are in the text after the proof of Theorem 3.58.7. Points 6 and 8 are added here.
+Status: a reading of the proof. Points 1, 2, 5 and 7 are in the text after the proof of Theorem 3.58.7. Points 3, 4, 6 and 8 are added here.
 
 This statement is not yet in Lean.
 
 **Remark 10.6.3 (the rank is not used in the proof of M).** The proof of M($E(t)$) in Step 5 uses Lemma 10.6.1, the rules of Lemma 10.2.4, and Krull's height theorem. Lemma 10.6.1 uses Lemma 10.4.1, Lemma 10.3.7 and Lemma 10.5.4. None of these results assumes that the rank is one. The rules and the notions of state and of M in Section 10.2 make sense for a valued function field of any rank (Definitions 10.2.1, 10.2.3 and 10.2.5). So the proof gives the following statement: let $(F, \nu)$ be a valued function field over $k$ of any rank, let $k \subseteq E \subseteq F$, and let $t \in F$ be a limit of a pCs in $E$ of transcendental type. If M($E$) holds, then M($E(t)$) holds. Rank one is used only in Lemma 10.3.11, that is, for the claim on the henselization, and in the setting of Section 3.45, where M is studied for valued function fields of rank one.
 
-Status: a result of this project, by a reading of the proof above. It is not stated in Section 3.58. It was read by its writer only. We do not claim that it gives a new case of local uniformization: Lemma 3.45.6, which passes from M to local uniformization, is stated in Section 3.45 for rank one.
+Status: a result of this project, by a reading of the proof above. It is not stated in Section 3.58. A reading inside the project (research notes, full-reading-1-chapter10) checked that no step of the proof of M($E(t)$) uses the rank. An outside expert has not read it. We do not claim that it gives a new case of local uniformization: Lemma 3.45.6, which passes from M to local uniformization, is stated in Section 3.45 for rank one.
 
 This statement is not yet in Lean.
 
@@ -121,8 +121,8 @@ This statement is not yet in Lean.
 
 ### Status
 
-- Lemma 10.6.1 is Steps 1 to 4 of the proof of Theorem 3.58.7, stated as a lemma. The proof of Theorem 10.1.1 is the proof of Theorem 3.58.7, with the details of Steps 1 to 5 written out. It is a result of this project, new in this form, and not yet in a journal. It was read inside the project only. An outside expert has not read it.
-- Remark 10.6.2 restates the text after the proof of Theorem 3.58.7, with two points added. Remark 10.6.3 is a reading of the proof; it was read by its writer only.
+- Lemma 10.6.1 is Steps 1 to 4 of the proof of Theorem 3.58.7, stated as a lemma. The proof of Theorem 10.1.1 is the proof of Theorem 3.58.7, with the details of Steps 1 to 5 written out. It is a result of this project, new in this form, and not yet in a journal. It was read inside the project only: the reading of Section 3.58 (research notes, full-reading-2-chapter3) and the reading of this chapter (research notes, full-reading-1-chapter10). Neither found a false step. An outside expert has not read it.
+- Remark 10.6.2 restates the text after the proof of Theorem 3.58.7, with four points added. Remark 10.6.3 is a reading of the proof, and the reading of this chapter checked it.
 - No statement of this section is in Lean.
 
 ### Notes and references

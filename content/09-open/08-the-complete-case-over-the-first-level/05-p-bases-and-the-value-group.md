@@ -128,7 +128,7 @@ The element $c = x^n$ is a product of integer powers of the $x_i$, so $c \in F^p
 
 (3) We have $\nu(t_1 - t_1) = \infty > B$. $\square$
 
-**Remark 8.5.5 (why $z \notin F^p(x)$, and the choice of the completion).** Let $z \in F^p(x)$. Then $F^p(x, z) = F^p(x)$, so $[F^p(x, z) : F^p] = p^m < p^{m+1}$, and by Lemma 7.2.2, part 3, the family $(x, z)$ is not $p$-independent (Setting). So it is not a part of a $p$-basis. The condition $z \notin F^p(x)$ is thus necessary and sufficient for part 2 of Proposition 8.5.4. The condition does not tell which completion $(x, z, s_2, \dots, s_s)$ to take. If $z \in F^p(x, b)$ for an element $b$ of a given $p$-basis $(x, b_1, \dots, b_s)$, then a completion that contains this $b$ is not a $p$-basis. Example 8.5.9 shows such an element $z$. Proposition 3.57.10 and Example 3.57.14 show that the naive choice $z = t_1^p + a$, with $a$ near $t_1 - t_1^p$ and $a \in k(x, t_2)$, can give such elements. Proposition 8.5.4 allows each completion of $(x, z)$ to a $p$-basis, so a bad completion does no harm: we only need one completion. The density of $k(x, z)$ in $F$ is a different question. Section 8.7 answers it for $B = \lambda$.
+**Remark 8.5.5 (why $z \notin F^p(x)$, and the choice of the completion).** Let $z \in F^p(x)$. Then $F^p(x, z) = F^p(x)$, so $[F^p(x, z) : F^p] = p^m < p^{m+1}$, and by Lemma 7.2.2, part 3, the family $(x, z)$ is not $p$-independent (Setting). So it is not a part of a $p$-basis. The condition $z \notin F^p(x)$ is thus necessary and sufficient for part 2 of Proposition 8.5.4. The condition does not tell which completion $(x, z, s_2, \dots, s_s)$ to take. If $z \in F^p(x, b)$ for an element $b$ of a given $p$-basis $(x, b_1, \dots, b_s)$, then a completion that contains this $b$ is not a $p$-basis. Example 8.5.9 shows such an element $z$. Proposition 3.57.10 and Example 3.57.14 show that the naive choice $z = t_1^p + a$, with $a$ near $t_1 - t_1^p$ and $a \in k(x, t_2)$, can give such elements. Proposition 8.5.4 allows each completion of $(x, z)$ to a $p$-basis, so a bad completion does no harm: we only need one completion. The density of $k(x, z)$ in $F$ is a different question. Theorem 8.7.3 and Corollary 8.7.5 answer it for $B = \lambda$.
 
 ### Examples
 
@@ -166,8 +166,8 @@ This statement is not in Lean.
 $$q_0 = \frac{t_2}{x_1}, \qquad z = t_1^p + q_0 - q_0^p \in F.$$
 This is the element $V'$ of Example 3.57.14. We check the claims of Remark 8.5.5 for it.
 
-1. $z$ is near $t_1$. By Example 3.57.12, $t_1 = \psi_c(t_2)/x_1$ for a power series $\psi_c(T) = T + (\text{terms of degree at least } 2)$ with coefficients in $\mathbb{F}_p$. Let $q = t_1 - q_0 = (\psi_c(t_2) - t_2)/x_1$. Then $\nu(q) \ge 2\nu(t_2) - \nu(x_1) = 2(3 - \sqrt2) - 1 = 5 - 2\sqrt2 > 2$. We have $t_1 - z = (t_1 - q_0) - (t_1 - q_0)^p = q - q^p$, so $\nu(t_1 - z) \ge \nu(q) > 2 > \lambda = 1$.
-2. $z \notin F^p(x)$. We have $z - q_0 = t_1^p - q_0^p \in F^p$. If $z \in F^p(x)$, then $q_0 \in F^p(x)$, and $t_2 = x_1q_0 \in F^p(x)$. This is false. Indeed, $(x, t_2)$ is a subfamily of the $p$-basis $y$ of Example 8.5.8, so it is $p$-independent, and $t_2 \notin F^p(x)$ by the consequences of the definitions in the Setting. So $z$ satisfies part 1 of Proposition 8.5.4 for $B = 2$.
+1. $z$ is near $t_1$. By Example 3.57.12, $t_2 = \sum_{j \ge 1}c_ju^j$ with $u = x_1t_1$, $\nu(u) = 3 - \sqrt2$, $c_1 = 1$ and $c_j \in \{0, 1\}$. So $q_0 = t_2/x_1 = t_1 + \sum_{j \ge 2}c_ju^j/x_1$. Let $q = t_1 - q_0 = -\sum_{j \ge 2}c_ju^j/x_1$. Each term has a value at least $2\nu(u) - \nu(x_1) = 2(3 - \sqrt2) - 1 = 5 - 2\sqrt2 \approx 2.1716$, so $\nu(q) \ge 5 - 2\sqrt2 > 2$. We have $t_1 - z = (t_1 - q_0) - (t_1^p - q_0^p) = q - q^p$. Since $\nu(q) > 0$, $\nu(q^p) = p\nu(q) \ge \nu(q)$, so $\nu(t_1 - z) \ge \nu(q) > 2 > \lambda = 1$.
+2. $z \notin F^p(x)$. We have $z - q_0 = t_1^p - q_0^p \in F^p$. If $z \in F^p(x)$, then $q_0 \in F^p(x)$, and $t_2 = x_1q_0 \in F^p(x)$. This is false. Indeed, $(x, t_2)$ is a subfamily of the $p$-basis $y$ of Example 8.5.8, so it is $p$-independent, and $t_2 \notin F^p(x)$ by the consequences of the definitions in the Setting. So $z$ satisfies part 1 of Proposition 8.5.4 for $B = 2$, and in particular for $B = \lambda = 1$. Corollary 8.7.5 then shows that $k(x, z)$ is dense in $F$.
 3. A bad completion. We have $q_0 = t_2x_1^{-1} \in F^p(x, t_2)$, so $z \in F^p(x, t_2)$. So $F^p(x, z, t_2) = F^p(x, t_2)$ has the degree $p^3$ over $F^p$ by Lemma 7.2.2, part 3, and $(x, z, t_2)$ is not a $p$-basis of $F$.
 4. A good completion. The field $F^p(x, z, t_1)$ contains $q_0 = z - t_1^p + q_0^p$, so it contains $t_2 = x_1q_0$. So it contains $F^p(y) = F$, and $(x, z, t_1)$ is a $p$-basis of $F$.
 
@@ -184,8 +184,8 @@ This statement is not in Lean.
 
 ### What this section does not prove
 
-- It does not prove the density of $k(x, z)$ in $F$. Section 8.7 proves it for $\nu(z - t_1) > \lambda$ when $\lambda < \infty$, and Lemma 8.2.7 gives it when $\lambda = \infty$.
-- It does not prove that $F^h = h(k(y))$ for the $p$-basis $y$ of Proposition 8.5.4. Section 8.9 proves it with Lemma 8.4.8.
+- It does not prove the density of $k(x, z)$ in $F$. Theorem 8.7.3 and Corollary 8.7.5 prove it for $\nu(z - t_1) > \lambda$ when $\lambda < \infty$, and Proposition 8.7.6 proves it when $\lambda = \infty$.
+- It does not prove that $F^h = h(k(y))$ for the $p$-basis $y$ of Proposition 8.5.4. Lemma 8.9.1 proves it with Lemma 8.4.8.
 - It does not prove the facts (F3) and Lemma 7.2.2. It cites them from Sections 3.55 and 7.2.
 - It does not prove local uniformization or resolution of singularities in characteristic $p$ and dimension $4$ or more. $\mathrm{Res}(p, 4)$ stays open.
 
@@ -194,6 +194,7 @@ This statement is not in Lean.
 - Lemmas 8.5.1 and 8.5.2 and Proposition 8.5.4 are elementary, and we do not claim that they are new. Lemma 8.5.1 is in Lean.
 - Theorem 8.5.3 is part 1 of Theorem 3.57.5, a result of this project. The proof of this part is elementary. Parts 3 and 4 write out two points that Section 3.57 leaves implicit (the remark after the proof). A reading inside the project checked the proof of Section 3.57. This text had no check by a second person, and an outside expert has not read it.
 - Examples 8.5.6 to 8.5.9 are computed by hand in this project.
+- A reading of Part 8 inside the project (research notes, full-reading-1-chapter8) checked each proof of this section. It replaced the estimate through the inverse series $\psi_c$ in Example 8.5.9, part 1, by a direct estimate from the series of $t_2$.
 
 ### Notes and references
 

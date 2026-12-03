@@ -1,0 +1,46 @@
+# The proof of Target T5
+
+This chapter starts the proof of Target T5, the closure of the second level, as one text for students. Let $k$ be an algebraically closed field of characteristic $p > 0$, and let $\nu$ be a valuation of rank one that is trivial on $k$. Let $x_1, \dots, x_m$ have values that are linearly independent over $\mathbb{Q}$, and put $K_0 = k(x)$. Let $t_1$ be transcendental and immediate over $K_0$, put $E = k(x, t_1)$, let $t_2$ be transcendental over $E$, and put $F = E(t_2) = k(x, t_1, t_2)$. Assume that $F$ is immediate over $E$. Then $F$ has the transcendence degree $m + 2$ over $k$, and its transcendence defect is $2$. Target T5 has two parts. Part T5-R asks for the property M of $F$ (Definition 3.45.3) when $t_2$ has a finite distance $\lambda_2$ to $E$. Part T5-HR asks that each finite immediate extension of the henselization of $F$ is again the henselization of a field $k(x, t'_1, t'_2)$.
+
+The earlier chapters of this volume treat fields of transcendence defect one: the value group $\mathbb{Z}^{n-1}$ (Chapter 4, Target T1), the tame case of corank one (Chapter 5) and the wild case of corank one (Chapter 7, Target T3). The chapter on the complete case over the first level treats the case where the whole field lies in the closure of a field of transcendence defect one of the form $k(x, t_1)$ (Target T4, Theorem 3.57.5 and Corollary 3.57.6). Target T5 is the first target with two immediate transcendental steps on top of each other, and neither step need lie in the closure of the field below it. Chapter 3 has the main tools: the step of transcendental type (Section 3.58), the step of algebraic type (Section 3.59) and the closures of Section 3.57. This chapter puts them in one order, proves the cases that they reach, and states the cases that stay open.
+
+### The four cells
+
+Write $\lambda_1$ for the distance of $t_1$ to $K_0$ and $\lambda_2$ for the distance of $t_2$ to $E$. The proof of T5-R splits into four cells.
+
+| Cell | Condition | Status in this chapter |
+|---|---|---|
+| 1 | $\lambda_1 = \infty$ | proved (Proposition 9.2.1), with no use of Target T4 |
+| 2 | the approximation type of $t_2$ over $E$ is transcendental | proved (Theorem 9.3.3), for each $\lambda_1$ |
+| 3 | the type is algebraic, and one pair of generators of $F$ over $K_0$ is good in the sense of Corollary 3.59.11 | proved in Section 3.59 (Corollary 3.59.11, Theorem 3.59.13); Section 9.5 will write it again |
+| 4 | Setting S (Definition 3.59.1) with no good pair inside $F$ | open; it needs $m \ge 2$ |
+
+The cells overlap. Cell 1 with $\lambda_2 < \infty$ lies in cell 2 (Exercise 1 of Section 9.3). For $m = 1$ the hypothesis $\lambda_2 < \infty$ of T5-R never holds, so T5-R is empty in this case (Theorem 9.2.4).
+
+### What the chapter proves, and what it does not prove
+
+The first three sections prove these results. Each one is a result of this project. The proofs in this chapter have not had an outside reading.
+
+1. The data of Target T5 force $m \ge 1$ (Lemma 9.1.3), and $F$ is a valued function field of rank one over $k$ with the transcendence degree $m + 2$ (Lemma 9.1.2).
+2. For $m = 1$ both distances are infinite, $F$ lies in the closure of $k(x_1)$, and M($F$) and local uniformization hold (Theorem 9.2.4). The proof uses only Proposition 3.45.10 and an elementary argument for $k(x_1)$. It does not use Target T4, Target T9 or Theorem 3.47.2. So T5-R in dimension 3 is not an open problem: its hypothesis is never met.
+3. In cell 1, M($F$) holds (Proposition 9.2.1). The proof uses Theorem 3.47.2, part 3, and Proposition 3.45.10. Target T4 gives a second proof.
+4. M($E$) holds for each value of $\lambda_1$ (Proposition 9.3.2).
+5. In cell 2, M($F$) holds (Theorem 9.3.3). The proof uses Theorem 3.58.7, which Section 9.3 writes again for sequences indexed by $\mathbb{N}$ (Theorem 9.3.7).
+
+The chapter does not prove T5-R in cell 4, and it does not prove T5-HR in any case with $\lambda_2 < \infty$. The step of algebraic type over a base with M is open in general (Section 3.59). The descent inside the henselization is open (Question 3.59.15), and so is the smallest open case of Test 2 (Question 3.59.23). The dimension 4 case of T5-R, that is $m = 2$, is open exactly in cell 4. The chapter does not prove local uniformization in characteristic $p$ in dimension 4 or more, and it does not prove the open problem $\mathrm{Res}(p, 4)$ of this volume.
+
+In tamnd/singularity-lean the statement T5-R is the proposition `Singularity.PropertyMSecondLevel`. Its two cases are `Singularity.PropertyMSecondLevelAlgebraic` and `Singularity.PropertyMSecondLevelTranscendental`, and `Singularity.propertyMSecondLevel_iff_cases` proves that T5-R is the conjunction of the two cases. The step of transcendental type (Target T9) is the proposition `Singularity.PropertyMPseudoLimitStep`, and Target T4 is the proposition `Singularity.PropertyMCompleteFirstLevel`. These propositions are stated in Lean, and none of them has a proof there. The Lean work for this chapter is tamnd/singularity-lean#678. The milestone is tamnd/singularity-handbook#724.
+
+### The sections
+
+| Section | Title | Content | Lean |
+|---|---|---|---|
+| 9.1 | The theorem and the plan | the data of Target T5, T5-R and T5-HR in exact form, the four cells, the plan | `Singularity.PropertyMSecondLevel` and its two cases |
+| 9.2 | The case split and dimension three | cell 1, the discrete value group, the case $m = 1$ | `Singularity.PropertyMCompleteFirstLevel` (a second proof of cell 1) |
+| 9.3 | The step of transcendental type at the second level | M($E$), cell 2, a proof of Theorem 3.58.7 for students | `Singularity.PropertyMSecondLevelTranscendental`, `Singularity.PropertyMPseudoLimitStep` |
+| 9.4 | Descent by perturbation | planned: the property M goes down from a field $B(\eta)$ to $F$ when one generator is perturbed | none yet |
+| 9.5 | The step of algebraic type and the exchange | planned: cell 3, the exchange of a root, the open statement of the second level exchange | none yet |
+| 9.6 | Henselian rationality at the second level | planned: T5-HR from the tools of Chapter 4, and the open step | none yet |
+| 9.7 | The cases that stay open | planned: the list of the open statements and their relations | none yet |
+
+Sections 9.4 to 9.7 are not written yet. Their titles and their content can change.

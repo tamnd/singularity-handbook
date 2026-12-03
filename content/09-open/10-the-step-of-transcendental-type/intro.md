@@ -6,7 +6,7 @@ Section 3.58 is a research record, and its proof cites steps of other proofs, ma
 
 ### What the chapter proves, and what it does not prove
 
-The chapter proves Theorem 10.1.1. It is a result of this project with a written proof. It is the form, for the property M, of a step of Knaf and Kuhlmann [KK09, Lemma 3.9], and the proof is new in this form. An outside expert has not read it.
+The chapter proves Theorem 10.1.1. It is a result of this project with a written proof. It is the form, for the property M, of a step of Knaf and Kuhlmann [KK09, Lemma 3.9], and the proof is new in this form. A reading inside the project (research notes, full-reading-1-chapter10) checked the chapter line by line and found no mathematical gap. An outside expert has not read it.
 
 The chapter does not cross the steps of algebraic type. An immediate transcendental step is either a limit of a pCs of transcendental type, or its approximation type is algebraic (Lemma 10.3.9). Section 10.7 gives an explicit step of the second kind over a base with M, and it shows the line where the proof stops (Proposition 10.7.4 and Remark 10.7.5). This step is the defect case, and it is open. The chapter does not prove local uniformization or resolution of singularities in characteristic $p$ in dimension 4 or more, and it does not prove the open problem $\mathrm{Res}(p, 4)$ of this volume.
 

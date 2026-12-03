@@ -22,9 +22,9 @@ In this section $(L, \nu)$ is a valued field, $E \subseteq L$ is a subfield, and
 2. $g(t) = \sum_{i \ge 0}g^{[i]}(c)\,\mu^i\,t'^i$ for each $g \in Z$;
 3. for each $g \in Z$: $g(c) \ne 0$, $\nu(g(c)) = \nu(g(t))$, and $\nu(g^{[i]}(c)\mu^i) > \nu(g(c))$ for each $i \ge 1$ with $g^{[i]} \ne 0$.
 
-The element $t'$ is transcendental over $E$, and $E(t') = E(t)$.
+The element $t'$ is transcendental over $E$, and $E(t') = E(t)$. The largest of the indices $\rho_2(g)$, $g \in Z$, is an index $\rho_0$ with this property.
 
-This is Lemma 3.58.6.
+This is Lemma 3.58.6, with the last sentence added.
 
 Status: a result of this project. It is a form of [KK09, Lemma 2.18], with the normalization $\nu(t') > 0$ and the least value at the constant term. The proof is new in this form, and it is not yet in a journal.
 
@@ -47,7 +47,7 @@ Section 3.58 takes, for $\rho_0$, the largest of the indices $\rho_2(g)$ and of 
 
 ### The choice of the center and of the scale
 
-**Remark 10.4.2 (why two indices).** The lemma takes the center at the index $\sigma$ and the scale at the earlier index $\rho$. The two simpler choices do not work. With the center $c_\rho$ and a scale $\mu$ with $\nu(\mu) = \gamma_\rho$, the new variable $(t - c_\rho)/\mu$ has the value $0$. With the center $c_\sigma$ and a scale of the value $\gamma_\sigma$, it has the value $0$ again. A variable of the value $0$ does not lie in the maximal ideal of a ring dominated by $\nu$. So the ring $R_E[t']_{(\mathfrak{m}, t')}$ of Step 2 of the proof of Theorem 10.1.1 would not be dominated by $\nu$ (Remark 10.5.5). The value of the scale must be strictly below the distance of the center, and at least $\gamma_{\rho_0}$. Lemma 10.4.3 makes this precise.
+**Remark 10.4.2 (why two indices).** The lemma takes the center at the index $\sigma$ and the scale at the earlier index $\rho$. The two simpler choices do not work. With the center $c_\rho$ and a scale $\mu$ with $\nu(\mu) = \gamma_\rho$, the new variable $(t - c_\rho)/\mu$ has the value $0$. With the center $c_\sigma$ and a scale of the value $\gamma_\sigma$, it has the value $0$ again. A variable of the value $0$ does not lie in the maximal ideal of a ring dominated by $\nu$. So the ring $R_E[t']_{(\mathfrak{m}, t')}$ of Step 2 of the proof of Theorem 10.1.1 would not be dominated by $\nu$ (Remark 10.5.5). The value of the scale must be strictly below the value $\nu(t - c)$, because $\nu(t') = \nu(t - c) - \nu(\mu)$. It is enough that it is also at least $\gamma_{\rho^*}$ for the index $\rho^*$ of Lemma 10.4.3. That lemma makes this precise.
 
 The value of the scale need not be positive. Lemma 3.45.9, in the dense case, asks $\nu(\mu) > 0$. Here $\nu(\mu) = \gamma_\rho$ can be negative, and in Proposition 10.7.4 all the values $\gamma_\rho$ are negative. Steps 2 to 5 of the proof of Theorem 10.1.1 use only $\nu(t') > 0$.
 
@@ -59,7 +59,7 @@ This statement is not yet in Lean.
 
 This is a variant of Lemma 3.58.6. Section 3.58 does not state it.
 
-Status: a result of this project, proved here. It has not been read by a second reader.
+Status: a result of this project, proved here. A reading inside the project (research notes, full-reading-1-chapter10) checked the proof line by line and found no false step. An outside expert has not read it.
 
 This statement is not yet in Lean.
 
@@ -84,7 +84,7 @@ This statement is not yet in Lean.
 
 1. Let $b \in E$ and $Z = \{X - b\}$. Show that $\beta_0 = \nu(t - b)$, and that each index $\rho_0$ with $\gamma_{\rho_0} > \nu(t - b)$ works in Lemma 10.4.1. Hint: Lemma 10.3.8, part 1, says that $\nu(t - b) < \gamma_\rho$ for some $\rho$.
 2. Let $\rho < \sigma$ and $\mu = c_\sigma - c_\rho$. Show that $T = (t - c_\rho)/\mu$ has the value $0$ and the residue $1$, and that $T - 1 = (t - c_\sigma)/\mu$ is the variable $t'$ of Lemma 10.4.1. This is the shift from $\psi$ to $\psi''$ in the proof of Proposition 3.47.8.
-3. In the setting of Lemma 10.4.1, let $Z = \{g\}$ and assume that $\rho$ is an index with $\nu(g^{[i]}(c_\sigma)\mu^i) < \nu(g(c_\sigma))$ for some $i \ge 1$ and some $\sigma > \rho$. Show that $g(t)$ is not $g(c_\sigma)$ times a unit of $R' = R_E[t']_{(\mathfrak{m}, t')}$ for any state $(R_E, D_E)$ of $E$ in which $g^{[i]}(c_\sigma)\mu^i$ and $g(c_\sigma)$ are monomials. Hint: compare $\nu(g(t))$ and $\nu(g(c_\sigma))$, and use rule (D).
+3. In the setting of Lemma 10.4.1, let $Z = \{g\}$ and assume that $\rho$ is an index with $\nu(g^{[i]}(c_\sigma)\mu^i) < \nu(g(c_\sigma))$ for some $i \ge 1$ and some $\sigma > \rho$. Show that $g(t)$ is not $g(c_\sigma)$ times a unit of $R' = R_E[t']_{(\mathfrak{m}, t')}$ for any state $(R_E, D_E)$ of $E$ in which $g^{[i]}(c_\sigma)\mu^i$ and $g(c_\sigma)$ are monomials. Hint: for large $\sigma$ the values $\nu(g(t))$ and $\nu(g(c_\sigma))$ are equal, so the values alone do not decide. Use the Gauss valuation $w(\sum_je_jt'^j) = \min_j\nu(e_j)$ on $E(t')$ (Volume 3, Lemma 3.3.2). Show that $w \ge 0$ on $R'$, and that $w$ is negative on the bracket $g(t)/g(c_\sigma)$.
 4. Prove Lemma 10.4.1 for $Z = \{g\}$ with $g$ of degree 1 without Lemma 10.3.7.
 
 ### What this section does not prove
@@ -95,7 +95,7 @@ This statement is not yet in Lean.
 ### Status
 
 - Lemma 10.4.1 is Lemma 3.58.6. It is a result of this project, a form of [KK09, Lemma 2.18]. The proof is new in this form, and it is not yet in a journal.
-- Lemma 10.4.3 is a variant of Lemma 3.58.6 that Section 3.58 does not state. It is proved here, and it was read by its writer only. The proof of Theorem 10.1.1 does not use it.
+- Lemma 10.4.3 is a variant of Lemma 3.58.6 that Section 3.58 does not state. It is proved here, and a reading inside the project (research notes, full-reading-1-chapter10) checked it. The proof of Theorem 10.1.1 does not use it.
 - Remarks 10.4.2 and 10.4.4 are comparisons. No statement of this section is in Lean.
 
 ### Notes and references
