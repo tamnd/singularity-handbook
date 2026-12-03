@@ -7,6 +7,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 ### Changed
 
 - Volume 5, Lemma 1.3.3: the Lean line now names `exists_etaleGenerator_of_finrank_adjoin_henselizationOver_le` and the related results of tamnd/singularity-lean step B3.4, which prove the second part from the henselization with the hypothesis $[K_0^hK : K_0^h] \le f$. A second proof through the inertia field and an example over $\mathbb{Q}(i)$ follow the proof. Only the identification $K^h = K_0^hK$ is still not in Lean.
+- Volume 8, Chapter 4: the Lean plan now follows Part B of the milestone S8. Section 4.1 gives the steps B2.1, B2.2, B3.1 to B3.4, B4.1 and B4.2 in order, names the Lean declarations of singularity-lean main for each step, and gives the state of each step (proved, open, or a named hypothesis). A short motivation, a summary of the done steps B1, the node SG0000004W, the count of the proved nodes of tiers T1 to T7 at map v0.4.96 (106 of 369, 28.7 percent) and two exercises with hints are new. The chapter introduction no longer says that no theorem of the volume has a Lean proof. Step A4 of tamnd/singularity#9.
 
 ## [0.8.28] - 2026-12-03
 
