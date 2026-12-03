@@ -38,9 +38,11 @@ Section 12.10 (the cases that are proved) collects the special cases of Target T
 
 Section 12.11 computes the objects of the route by hand on explicit examples in dimension 4. It gives two regular models with a singular join and their fundamental locus, a finite cover of the Zariski-Riemann space by the open sets of the compactness theorem, a weak principalization by three blowups, a fundamental curve with a check of (A$^{\rm w}$), the toric pair where the naive choice fails, and two examples where the characteristic matters. It proves no new theorem.
 
-Section 12.12 gives hints and complete solutions to the exercises of Sections 12.1 to 12.8. It does not treat the exercises of Sections 12.9 to 12.11 and 12.13.
+Section 12.12 gives hints and complete solutions to the exercises of Sections 12.1 to 12.8 and 12.14. It does not treat the exercises of Sections 12.9 to 12.11 and 12.13.
 
 Section 12.13 (fields that are not algebraically closed) studies the kernel K5: Target T8 over a field $k$ from Target T8 over an algebraic closure of $k$. It reduces to a field that is algebraically closed in the function field, it proves that local uniformization ascends along each separable algebraic extension (Theorem 12.13.6), and it shows that a regular modification over $\bar k$ comes from a finite extension (Lemma 12.13.8). It constructs a model over $k$ from a regular blowup over a finite Galois extension (Proposition 12.13.9), with an example in dimension 4 where this model is singular and an example in dimension 3 where it is regular. It reduces K5 to two open steps, K5.1 and K5.2 (Theorem 12.13.14). Over a perfect field only the Galois descent K5.1 is left.
+
+Section 12.14 (from varieties to models) proves the bridge S5b of tamnd/singularity-lean#686: the scheme form of the kernel K1 gives its form for the models of Zariski in dimension 4 (Theorem 12.14.14). It glues a Zariski model to a variety and gives the dictionary between the two languages (Propositions 12.14.3 and 12.14.5). It turns a finite set of rational functions into an ideal sheaf by the polar divisor (Lemma 12.14.6), it gets a generator from the set by Nakayama's lemma (Lemma 12.14.8), and it extends the morphism of K1 to a complete model by gluing and the relative compactification theorem of Nagata (Proposition 12.14.11). Examples in dimensions 2 and 3 show when the compactification is needed. The proof uses no projective morphism.
 
 Each section has exercises with hints. Each section ends with a list of what it does not prove, its status and its references.
 
