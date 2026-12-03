@@ -123,12 +123,12 @@ The table lists the input that this chapter does not prove again. "Proved in thi
 
 | Input | Where | Used in | Status |
 |---|---|---|---|
-| Henselizations: universal property, separable algebraic and immediate; a complete field of rank one is henselian; a finite extension of a henselian field is henselian | Section 3.45, facts (a) and (b); facts (F1) and (F2) of Section 7.2 | Sections 8.2, 8.4 | quoted [Kuh-book] |
+| Henselizations: universal property, separable algebraic and immediate; a complete field of rank one is henselian; a finite extension of a henselian field is henselian | Section 3.45, facts (a) and (b); fact (F2) of Section 7.2 | Sections 8.2, 8.4 | proved in Section 8.2 from Volume 3, Section 3.4 (known) |
 | The fundamental inequality; the algebraic closure of a field of rank one | facts (F4) and (F6) of Section 7.2 | Sections 8.2, 8.5 | quoted [Kuh-book] |
 | Henselizations inside a henselian field | Lemma 3.52.1 | Sections 8.2, 8.9 | proved in this volume (known) |
 | Krasner's lemma | Volume 5, Lemma 4.10.1 | Section 8.4 | proved in Volume 5 (known) |
-| Henselization of local rings, colimits, the valuation ring of $K^h$ | Section 3.45, facts (d) to (f) | Section 8.4 | quoted [Stacks], [EGA4], [Kuh-book] |
-| Dimension of a flat local extension; Krull's bound; regular rings are factorial; finiteness of the integral closure | [Mat, Theorems 13.4, 15.1 and 20.3], [Eis95, Corollary 13.13] | Section 8.4 | quoted |
+| Henselization of local rings, colimits, the valuation ring of $K^h$ | Section 3.45, facts (d) to (f); facts (Q1) to (Q3) of Section 8.4 | Section 8.4 | quoted [Stacks], [EGA4], [Kuh-book] |
+| Faithfully flat maps; Krull's bound; dimension of a flat local extension; regular rings are factorial; finiteness of the integral closure; étale algebras over a field (fact (Q4) of Section 8.4) | [Mat, Theorems 7.5, 13.4, 15.1 and 20.3], [Eis95, Corollary 13.13] | Section 8.4 | quoted |
 | $p$-bases of function fields | Lemma 3.55.5, fact (F3) of Section 7.2; Volume 1, Section 6.2 | Section 8.5 | proved in this volume, from [Mat, Section 26] and [Har, Chapter II, Theorem 8.6A] |
 | Complete fields and $p$-th powers | Lemma 7.2.2 | Section 8.5 | proved in this volume (elementary) |
 | The first level: pseudo Cauchy sequences of transcendental type | Lemma 3.52.12, through Volume 5, Corollary 4.5.6 | Section 8.6 | proved in this volume, with cited input [Kap42] and [Kuh10] |
@@ -165,5 +165,5 @@ The method is the method of Knaf and Kuhlmann [KK09]: a field in the completion 
 - [Kap42] I. Kaplansky, Maximal fields with valuations, Duke Math. J. 9 (1942). Used: through Lemma 3.52.12 in Section 8.6.
 - [Kuh10] F.-V. Kuhlmann, Elimination of ramification I: the generalized stability theorem, Trans. Amer. Math. Soc. 362 (2010). Used: through Volume 5, Corollary 4.5.6, and Lemma 3.52.12 in Section 8.6.
 - [Kuh-book] F.-V. Kuhlmann, Valuation Theory, book in preparation. Used: completions and henselizations, through facts (a), (b), (f) of Section 3.45 and (F1) to (F6) of Section 7.2.
-- [Mat] H. Matsumura, Commutative Ring Theory, Cambridge University Press, 1986. Used: Theorems 13.4, 15.1 and 20.3 in Section 8.4, and Section 26 through Lemma 3.55.5.
+- [Mat] H. Matsumura, Commutative Ring Theory, Cambridge University Press, 1986. Used: Theorems 7.5, 13.4, 15.1 and 20.3 in Section 8.4, and Section 26 through Lemma 3.55.5.
 - [Har] R. Hartshorne, Algebraic Geometry, Springer, 1977. Used: Chapter II, Theorem 8.6A, through Lemma 3.55.5.
