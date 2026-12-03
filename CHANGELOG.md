@@ -4,8 +4,13 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Section 5.16 (Case 1 of the dominant index theorem over the union base): a full proof of Theorem 5.3.8, Case 1, over the union base $K'$ when the distance is off the values, which gives the input B6 of the formal proof. It has the term of the trivial coset (Lemma 5.16.1), the tame root change (Proposition 5.16.2), the tie off the values with a Bezout argument (Theorem 5.16.4), the component distance over a value grading without the Hahn field (Lemma 5.16.5), the field of roots as a graded field (Lemma 5.16.6), values near the cut and the Taylor bound (Lemma 5.16.7), the Frobenius reduction at a good centre (Proposition 5.16.8), a remark on why the constant descent can fail (Remark 5.16.9), Case 1 off the values (Theorem 5.16.10) and B6 (Theorem 5.16.12). It follows tamnd/singularity-lean#654, #656, #662 and #672. These are results of this project with no outside reader.
+
 ### Changed
 
+- Volume 9, Section 5.15: B6 is now proved in Lean (`T2CaseOneIrrational.defectStep_holds`, tamnd/singularity-lean#672), and B12 is reduced to `MonomialTransform` (Lemma 5.13.7, `T2ChartStep.chainM_of_monomialTransform`, tamnd/singularity-lean#664). Remark 5.15.16, the Lean line of Proposition 5.15.9, the list of what the section does not prove, the status (commit 8b96021) and the list of pull requests change to match.
 - Volume 4: each Lean line now names declarations that are on the main branch of singularity-lean. The Node line of Definition 1.1.1 says that `Singularity.IsBlowUpAlong`, the Lean name of SG0000000S in the map, is not in Lean yet, and a separate Lean line names the affine results. The Node lines of Theorem 1.1.7 and of Volume 1, Theorem 1.10.6 name only `Singularity.Algebra.isRegularRing_blowupChart`, the Lean name of SG0000003C, and separate Lean lines name the other results. The citations of EGA IV now give 7.8.3 (vi) and (vii), checked against the text on numdam, and the notes of Section 2.2 say that [Art86] is cited as a full work. Step A5 of tamnd/singularity#5.
 - Volume 3, Definition 3.2.1 and Volume 5, Sections 1.3, 2.2, 3.2 and 4.2: the defect is now in Lean, after tamnd/singularity-lean#668. The Lean lines name `Singularity.Valuation.defect`, `Singularity.Valuation.ramificationIndex`, `Singularity.Valuation.residueDegree` and the formula $n = efd$. Theorem 3.1.4 of Volume 3, the equality $K^h = K \cdot K_0^h$ and Theorem 2.2.2 of Volume 5 are not in Lean yet. Volume 6, Sections 2.1 and 2.2 now name the Lean definition. Volume 3, the introduction, says that the defect is in Lean.
 
