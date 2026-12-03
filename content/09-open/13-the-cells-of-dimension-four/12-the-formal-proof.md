@@ -25,7 +25,7 @@ Each Lean statement in this section has one of four states.
 
 Lean writes valuations multiplicatively. The value group of a valuation ring `V` is the group of units `V.ValueGroupˣ`, the trivial subgroup $0$ of this chapter is `⊥`, and a smaller value means a nearer point. The rank of $\nu$ is the Krull dimension `ringKrullDim V` of its valuation ring. The rational rank and the residue transcendence degree are cardinals in Lean. The statements are universe polymorphic: the fields `k` and `K` are in a fixed universe `Type u`, and a name with `.{u}` is the statement for that universe.
 
-The referee passes tamnd/singularity-handbook#772, #773 and #775 brought the Lean lines of Sections 13.2 to 13.11 up to the state of this section. Some Lean lines of Section 13.1 were written before #703, and they are now out of date. Remark 13.12.9 lists them. Where a Lean line of Sections 13.1 to 13.11 differs from this section, this section gives the state on the main branch.
+The referee passes tamnd/singularity-handbook#772, #773 and #775 brought the Lean lines of Sections 13.2 to 13.11 up to the state of this section. The Lean lines of Section 13.1 are also up to date. Remark 13.12.9 gives the one difference between the plan of Section 13.1 and the main branch. Where a Lean line of Sections 13.1 to 13.11 differs from this section, this section gives the state on the main branch.
 
 ### The definitions
 
@@ -258,14 +258,9 @@ The table lists each numbered statement of Sections 13.1 to 13.11 that has a Lea
 | 13.11.8, part 2 | `Singularity.localUniformizationAbhyankarCell_of_abhyankarInseparable` | `Valuation/T6Statements.lean` | proved on main, with the cited hypothesis `LocalUniformizationAbhyankarInseparable` |
 | 13.11.11 | `Singularity.resolution_of_localUniformization_four` | `Statements/LocalUniformization.lean` | open hypothesis; the split `Singularity.resolution_of_localUniformization_four_iff` is proved on main |
 
-**Remark 13.12.9 (Lean lines of Section 13.1 that are out of date).** These Lean lines were right when they were written, and the pull request #703 has since changed the state. The referee passes of Sections 13.1 to 13.11 (tamnd/singularity-handbook#772, #773 and #775) have brought the other Lean lines up to date. The table above gives the state on the main branch.
+**Remark 13.12.9 (the cell $(4, 0)$ in the plan and on the main branch).** Remark 13.1.8 describes the planned final form, in which the cell $(4, 0)$ has no cited input. On the main branch, the cell $(4, 0)$ comes from the cited field `complete` (Proposition 13.12.11, and Remark 13.10.7, item 4). Box A3 is to prove the cell with no cited input, and it is in progress (tamnd/singularity-lean#687).
 
-1. The Lean line of Definition 13.1.4 says that `Singularity.LocalUniformizationCellAlgClosed` is in progress. It is on the main branch (#703).
-2. The Lean line of Remark 13.1.8 says that each name of the remark that is not in the earlier Lean lines is in progress, except three. The names `Singularity.T6CellTableFour`, `Singularity.LocalUniformizationCompleteCase`, `Singularity.LocalUniformizationDefectOneNotFinitelyGenerated`, `Singularity.LocalUniformizationNotCompleteCell`, `Singularity.LocalUniformizationAlgClosedInDim` and `Singularity.LocalUniformizationOfAlgClosedFour` are also on the main branch (#703). Only the two final forms `Singularity.localUniformizationAlgClosedFour_of_cellTable` and `Singularity.localUniformizationFour_of_cellTable` are in progress (tamnd/singularity-lean#687). The form of Theorem 13.1.7 with two named hypotheses is proved on main (Theorem 13.12.12).
-3. The Lean line of Remark 13.1.11, part 2, says that `Singularity.LocalUniformizationOfAlgClosedFour` is in progress. It is on the main branch as an open hypothesis (#703).
-4. Remark 13.1.8 describes the planned final form, in which the cell $(4, 0)$ has no cited input. On the main branch, the cell $(4, 0)$ comes from the cited field `complete` (Proposition 13.12.11, and Remark 13.10.7, item 4). Box A3 is to prove the cell with no cited input, and it is in progress (tamnd/singularity-lean#687).
-
-Status: a list of corrections to earlier Lean lines.
+Status: a remark on the state of the Lean proof.
 
 Lean: this remark states no theorem. Its names are in the table.
 
