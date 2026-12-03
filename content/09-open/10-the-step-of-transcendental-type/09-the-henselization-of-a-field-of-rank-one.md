@@ -44,7 +44,7 @@ The definition uses $\bar\Omega$, but Proposition 10.9.2, part 4, shows that $E^
 
 This is the universal property that Volume 3 quotes after Theorem 3.4.11 from [Kuh-book], in the form that this chapter uses.
 
-Status: standard ([Kuh-book]; A. J. Engler and A. Prestel, Valued Fields, Section 5.2). We give a complete proof from Volume 3, Section 3.4, and from Galois theory [Lan02].
+Status: standard ([Kuh-book]; A. J. Engler and A. Prestel, Valued Fields). We give a complete proof from Volume 3, Section 3.4, and from Galois theory [Lan02].
 
 This statement is not yet in Lean. In Lean the minimality is `Singularity.henselizationOver_le` (Volume 3, after Theorem 3.4.11).
 
@@ -76,7 +76,7 @@ A sequence $(a_n)_{n \in \mathbb{N}}$ in a valued field $(F, \nu)$ of rank one i
 
 **Lemma 10.9.3 (Hensel's lemma in a complete field of rank one).** Let $(F, \nu)$ be a complete valued field of rank one, let $f \in \mathcal{O}_F[X]$, and let $a_0 \in \mathcal{O}_F$ with $\nu(f(a_0)) > 0$ and $\nu(f'(a_0)) = 0$. Then $f$ has a root $a \in \mathcal{O}_F$ with $\nu(a - a_0) \ge \nu(f(a_0))$. In particular $\mathcal{O}_F$ satisfies Hensel's lemma in the sense of Volume 3, Section 3.4, and $(F, \nu)$ is henselian.
 
-Status: standard ([Kuh-book]; Engler and Prestel, Valued Fields, Section 4.1). Volume 3, after Definition 3.1.3, quotes the conclusion "complete of rank one implies henselian" from [Kuh-book]. Volume 1, Lemma 4.4.3 is the case of a complete Noetherian local ring, which covers only discrete valuations.
+Status: standard ([Kuh-book]; Engler and Prestel, Valued Fields). Volume 3, after Definition 3.1.3, quotes the conclusion "complete of rank one implies henselian" from [Kuh-book]. Volume 1, Lemma 4.4.3 is the case of a complete Noetherian local ring, which covers only discrete valuations.
 
 This statement is not yet in Lean.
 
@@ -94,7 +94,7 @@ Now let $f \in \mathcal{O}_F[X]$ be monic, and let $\alpha$ be a simple root of 
 
 **Proposition 10.9.4 (the completion).** Let $(E, \nu)$ be a valued field of rank one. There is a valued field extension $(\hat E, \hat\nu)$ of $(E, \nu)$ such that $\hat E$ is complete, $E$ is dense in $\hat E$, and $\hat\nu(\hat E^\times) = \nu(E^\times)$. The field $(\hat E, \hat\nu)$ is henselian.
 
-Status: standard ([Kuh-book]; Engler and Prestel, Valued Fields, Section 2.4). We give the construction, since the proof of Theorem 10.9.5 rests on it.
+Status: standard ([Kuh-book]; Engler and Prestel, Valued Fields). We give the construction, since the proof of Theorem 10.9.5 rests on it.
 
 This statement is not yet in Lean.
 
@@ -121,7 +121,7 @@ Finally, $\hat E$ is complete of rank one, so it is henselian by Lemma 10.9.3. $
 
 This is the fact that Lemma 10.3.11 uses, and that Section 3.23 (before Proposition 3.23.20) and Section 3.45 state for rank one.
 
-Status: standard ([Kuh-book]; Engler and Prestel, Valued Fields, Sections 2.4 and 5.2). The proof below uses only Propositions 10.9.2 and 10.9.4 and, for part 2, the lemma of Krasner, which Volume 5, Lemma 4.10.1 proves.
+Status: standard ([Kuh-book]; Engler and Prestel, Valued Fields). The proof below uses only Propositions 10.9.2 and 10.9.4 and, for part 2, the lemma of Krasner, which Volume 5, Lemma 4.10.1 proves.
 
 This statement is not yet in Lean.
 
@@ -234,6 +234,6 @@ The henselization goes back to Hensel's lemma for the $p$-adic numbers and to th
 
 - [Kuh-book] F.-V. Kuhlmann, Valuation Theory, book in preparation. Used: Hölder's theorem, the henselian property of complete fields of rank one and of the fields of Hahn series. The universal property of the henselization and the density in rank one are also there. This section proves them.
 - [Lan02] S. Lang, Algebra, revised third edition, Graduate Texts in Mathematics 211, Springer, 2002. Used: Chapter V, Theorem 2.8 (extension of embeddings into an algebraically closed field), Chapter VI, Theorem 1.12 (natural irrationalities), and Chapter VI, Section 1 (Galois extensions and intermediate fields).
-- A. J. Engler and A. Prestel, Valued Fields, Springer Monographs in Mathematics, Springer, 2005. Used for comparison: Section 2.4 (completions), Section 4.1 (henselian fields and Hensel's lemma), Section 5.2 (the henselization and its universal property). We did not check the section numbers against the book.
+- A. J. Engler and A. Prestel, Valued Fields, Springer Monographs in Mathematics, Springer, 2005. Used for comparison, for completions, henselian fields and the henselization.
 - Volume 3, Section 3.4. Used: Definition 3.4.9, Theorems 3.4.4, 3.4.11 and 3.4.12.
 - Volume 5, Lemma 4.10.1 (the lemma of Krasner). Used: in Theorem 10.9.5, part 2.
