@@ -74,7 +74,7 @@ The proof uses these results.
 - The lemma of Kaplansky (Lemma 10.3.7). We prove it in full.
 - The Taylor formula for the Hasse derivatives (Lemma 10.3.2). We prove it in full.
 - Krull's height theorem, in the form "the dimension of a Noetherian local ring is at most the number of generators of its maximal ideal", and the Hilbert basis theorem. We quote them from [Mat] and [AM69] in Section 10.5.
-- For the claim on the henselization only: a valued field of rank one is dense in its henselization [Kuh-book].
+- For the claim on the henselization only: a valued field of rank one is dense in its henselization. Section 10.9 proves this (Theorem 10.9.5).
 
 The proof does not use these hypotheses.
 
