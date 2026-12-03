@@ -34,6 +34,12 @@ Section 12.8 studies the open kernels K1, K2, K3 and K4. For each kernel it give
 
 Section 12.9 (the formal proof) is a guide to the Lean work on Target T8. For each statement of Sections 12.1 to 12.8 it gives the Lean name, the file and the status, and it lists what is still open in Lean.
 
+Section 12.10 gives the cases of Target T8 that are proved.
+
+Section 12.11 gives worked examples in dimension four.
+
+Section 12.12 gives hints and complete solutions to the exercises of Sections 12.1 to 12.8. It does not treat the exercises of Sections 12.9 to 12.11.
+
 Each section has exercises with hints. Each section ends with a list of what it does not prove, its status and its references.
 
 ### The proof of Target T8 at a glance
