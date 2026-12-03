@@ -67,7 +67,7 @@ The dictionary does not use that $X$ is separated.
 2. Let $f \colon X' \to X$ be a birational morphism of models. If $x'$ is a center of $\nu$ on $X'$, then $f(x')$ is the center of $\nu$ on $X$. So $\operatorname{ZR}_{X'} \subseteq \operatorname{ZR}_X$.
 3. If in part 2 the morphism $f$ is proper, then $\operatorname{ZR}_{X'} = \operatorname{ZR}_X$.
 
-Lean: part 1 is `Singularity.Scheme.existsUnique_isCenter`.
+Lean: part 1 is `Singularity.Scheme.existsUnique_isCenter`. Part 2, for the Zariski models of Definition 12.2.14, is `Singularity.T8Models.centerLocalRing_subset_of_modelDominates` and `Singularity.T8Models.hasCenterOn_of_modelDominates`.
 
 *Proof.* Part 1. The valuation ring $\mathcal{O}_\nu$ contains $k$, so there is a morphism $v \colon \operatorname{Spec} \mathcal{O}_\nu \to \operatorname{Spec} k$, and $g \colon \operatorname{Spec} F \to X$ gives a commutative square for $X \to \operatorname{Spec} k$. The scheme $X$ is Noetherian and $X \to \operatorname{Spec} k$ is proper, so by Theorem 12.2.7 there is a morphism $h \colon \operatorname{Spec} \mathcal{O}_\nu \to X$ over $k$ with $h \circ j = g$. By the dictionary, $\nu$ has a center on $X$. It is unique by Proposition 12.2.5.
 
@@ -128,6 +128,8 @@ For an affine model $A$ and a valuation $\nu$ with $A \subseteq \mathcal{O}_\nu$
 **Definition 12.2.14 (Zariski models).** A *Zariski model* of $F/k$ is a finite set $M$ of affine models of $F/k$ with this *separation condition*: if $A, A' \in M$ and $\nu$ is a valuation of $F/k$ with $A \subseteq \mathcal{O}_\nu$ and $A' \subseteq \mathcal{O}_\nu$, then $A \subseteq A'_\nu$. The *points* of $M$ are the local rings $A_P$ with $A \in M$ and $P$ a prime of $A$. A valuation $\nu$ has a *center* on $M$ if $\mathcal{O}_\nu$ contains some $A \in M$. The model $M$ is *complete* if each valuation of $F/k$ has a center on $M$, and *normal* if each $A \in M$ is integrally closed. A valuation $\nu$ has a *regular center* on $M$ if $A_\nu$ is a regular local ring for some $A \in M$ with $A \subseteq \mathcal{O}_\nu$.
 
 Under the separation condition, the ring $A_\nu$ does not depend on the chart: if $A, A' \in M$ both lie in $\mathcal{O}_\nu$, then $A_\nu = A'_\nu$. Indeed, $A \subseteq A'_\nu$. An element $s \in A \setminus \mathfrak{m}_\nu$ lies in $A'_\nu$ and not in $\mathfrak{m}_\nu \cap A'_\nu$, which is the maximal ideal of $A'_\nu$ (Lemma 12.2.3). So $s$ is a unit of $A'_\nu$, and $A_\nu \subseteq A'_\nu$. By symmetry the two rings are equal.
+
+Lean: `Singularity.T8Models.centerLocalRing_eq_of_isModel`, for the models `Singularity.T8Statements.IsModel`, which are also asked to be nonempty.
 
 **Proposition 12.2.15 (models and Zariski models).** Let $X$ be a model of $F/k$, let $U_i = \operatorname{Spec} A_i$, for $i = 1, \dots, m$, be nonempty affine open sets that cover $X$, and let $M = \{A_1, \dots, A_m\}$.
 
@@ -238,7 +240,7 @@ The proof uses only that the local rings of $Y$ of dimension 1 are discrete valu
 
 - Lemmas 12.2.3, 12.2.4, 12.2.11, 12.2.12, 12.2.20 and 12.2.23, Propositions 12.2.5, 12.2.8, 12.2.13, 12.2.15 and 12.2.19, and Theorem 12.2.24 are proved here, with Proposition 12.2.15, part 3, depending on the cited Theorem 12.2.10, part 2. These are classical facts, and we do not claim that they are new.
 - Theorem 12.2.7 and Theorem 12.2.10, part 2, are cited.
-- The Lean names on the Lean lines are statements of the Lean work. We did not check in this section which of them are proved in Lean.
+- The Lean names on the Lean lines are statements of the Lean work. Section 12.9 (the formal proof) records which of them are proved on the branch `main` of the Lean work.
 
 ### Notes and references
 

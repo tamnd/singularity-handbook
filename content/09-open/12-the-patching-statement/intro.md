@@ -32,6 +32,6 @@ Section 12.7 writes the route through the fundamental theorem in dimension 4 in 
 
 Section 12.8 studies the open kernels K1, K2, K3 and K4. For each kernel it gives the precise statement, the known cases, and the place where each known method stops. It proves that the factorization statement $\mathrm{Fac}_3$ is false (Corollary 12.8.13), which is the reason why K2 is the condition (A$^{\rm w}$) and not a factorization statement. The kernels stay open.
 
-Section 12.9 (the formal proof) is being written.
+Section 12.9 (the formal proof) is a guide to the Lean work on Target T8. For each statement of Sections 12.1 to 12.8 it gives the Lean name, the file and the status, and it lists what is still open in Lean.
 
 Each section has exercises with hints. Each section ends with a list of what it does not prove, its status and its references.

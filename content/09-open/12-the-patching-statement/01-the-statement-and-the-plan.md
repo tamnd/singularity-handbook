@@ -20,7 +20,9 @@ A *model* of $F/k$ is an integral separated scheme of finite type over $k$ toget
 
 **Conjecture 12.1.1 (Target T8).** Let $p$ be a prime, let $k$ be a field of characteristic $p$, and let $X$ be an integral variety of dimension 4 over $k$. Assume that each valuation of $k(X)/k$ with a center on $X$ has local uniformization (Definition 12.1.3, part 1). Then there is a proper birational morphism $X' \to X$ with $X'$ regular.
 
-Node: SG0000001J · Lean: this form is not in Lean. The global form, Conjecture 2.7.13, is `Singularity.resolution_of_localUniformization_four` (the statement only).
+Node: SG0000001J · Lean: `Singularity.T8Statements.PatchFour`, with the Zariski models of Definition 12.2.14 in place of varieties. It is stated and open.
+
+The Lean statement is in the file `Singularity/Valuation/T8Statements.lean`. The global form, Conjecture 2.7.13, is `Singularity.resolution_of_localUniformization_four`, which is stated and not proved.
 
 Status: open for each prime $p$. This is Conjecture 2.9.7, $\mathrm{Patch}_4$ in Form 1.
 
@@ -59,7 +61,7 @@ The embedded form is part 3 of Definition 2.9.1. It is the form of Novacoski and
 3. The plain form and the affine form are equivalent.
 4. If $F$ has transcendence degree $n$ over $k$ and $\mathrm{Res}_n(k)$ holds, then $\nu$ has the plain form.
 
-Lean: the plain form of one valuation is `Singularity.HasLocalUniformization`. This lemma is not in Lean.
+Lean: the plain form of one valuation, in the affine form of part 3, is `Singularity.HasLocalUniformization`. Part 1, the embedded form gives the plain form, is `Singularity.T8Statements.hasLocalUniformization_of_hasEmbeddedLocalUniformization` for the affine forms of Lean, and it is proved. The other parts are not in Lean.
 
 *Proof.* Part 1. Take $q = 1$ and $f_1 = 1$ in the embedded form. Then the conclusion says that the center of $\nu$ on $X'$ is regular, which is the plain form. For the second claim we need one model on which $\nu$ has a center. Let $t_1, \dots, t_n$ generate $F$ over $k$. Replace $t_i$ by $t_i^{-1}$ if $t_i \notin \mathcal{O}_\nu$. Then $B = k[t_1, \dots, t_n]$ is an affine model with $B \subseteq \mathcal{O}_\nu$, so $\nu$ has a center on $\operatorname{Spec} B$ (Lemma 12.2.3). The plain form gives $X' \to \operatorname{Spec} B$ such that the center of $\nu$ on $X'$ is regular.
 
