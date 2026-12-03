@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.9.13] - 2026-12-03
+
 ### Added
 
 - Volume 9, Chapter 9 (The proof of Target T5): Section 9.11 (The Type I case and the open class of cell 4). Condition (C) is tested on the two generators (Theorem 9.11.3), its failure is the Type I case of Dutta at both generators (Corollary 9.11.6), cell 4 and the class (O) are symmetric in $t_1$ and $t_2$ (Theorem 9.11.10), and the open part of cell 4 is stated as three classes (Theorem 9.11.17) with four open questions. Nothing is in Lean.
