@@ -10,6 +10,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ### Changed
 
+- Volume 9, Part 12: the Lean lines of Section 12.14 (From varieties to models) name tamnd/singularity-lean#815 and #816. A domination of models gives a morphism of their schemes, which is an open immersion if the local rings are kept (Proposition 12.14.5, parts 3 and 4, one direction each). Steps 1 to 3 of the proof of Theorem 12.14.14 are formal with the trace ideal: K1 applies on the scheme of a regular model, and its output is integral with function field $K$.
 - Volume 9, Theorem 3.47.2, Corollary 3.59.11 and Chapter 9 name the Lean proofs of Target T4 and of the transcendental case of Target T5 (tamnd/singularity-lean#805). Section 7.11 uses the citation keys HP19a and HP19b of the map (#884).
 
 ## [0.12.6] - 2026-12-04
