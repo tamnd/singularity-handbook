@@ -4,6 +4,17 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.12.4] - 2026-12-04
+
+### Added
+
+- Volume 9, Chapter 10 (The step of transcendental type): a new subsection of Section 10.8 on the passage from a pseudo Cauchy sequence indexed by any totally ordered set $\Lambda$ with no largest element to one indexed by $\mathbb{N}$ (Propositions 10.8.17 to 10.8.22, Theorem 10.8.23, and Propositions 10.8.24 and 10.8.25). Each item has a proof for students and its Lean name in tamnd/singularity-lean#770. Theorem 10.1.1 and Corollary 10.7.7 are now proved in Lean for each $\Lambda$ (#874, refers to #846). The text arrived in edition 0.12.3, but the notes of 0.12.3 do not list it.
+
+### Changed
+
+- Corollary 10.7.7 and Corollary 3.58.14 prove part 3 with the witness $t_2 = t_1$: a pseudo Cauchy sequence with a limit in the field is not of transcendental type. The example of Test 2 stays as a stronger example, and it is not in Lean.
+- The Lean lines and the status lines of Sections 10.1, 10.3, 10.7, 10.8 and 3.58 of Volume 9 name the module `T9Family` and record its axioms.
+
 ## [0.12.3] - 2026-12-04
 
 ### Added
