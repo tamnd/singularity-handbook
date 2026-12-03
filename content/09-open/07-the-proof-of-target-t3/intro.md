@@ -21,7 +21,7 @@ Section 7.7 treats the small cases. For $m = 1$ it proves (UP$_1$) again in full
 
 Section 7.8 computes the notions of Sections 7.1 to 7.5 by hand on explicit fields: key polynomials, the invariants $s$ and $d$, and a $p$-basis for $m = 1, 2, 3$. It treats a field that is not rational, with $d \le m$, from its HR coordinates to M and local uniformization. It decides steps by a $p$-th root for explicit elements, among them a proof that $X_1 + T^2$ is good in every coordinate system without Theorem 3.47.2, and it gives fields where one hypothesis fails. It answers Question 6.10.28 for each $m \ge 2$. It does not prove (UP$_m$) or Target T3 for any $m \ge 3$.
 
-Section 7.9 describes the Lean form of Target T3. The statement of Target T3 and the statement of (UP) are on `main`, and so is a part of the criterion of the step (tamnd/singularity-lean#690). The assembly of Theorem 7.1.3 from four named hypotheses is in progress (tamnd/singularity-lean#673) and not merged. One hypothesis is (UP), which is open for $m \ge 3$. The other three have written proofs in this volume but no Lean proof. So Target T3 is not proved in Lean.
+Section 7.9 describes the Lean form of Target T3. The statement of Target T3 and the statement of (UP) are on `main`, and so is a part of the criterion of the step (tamnd/singularity-lean#690). The first facts on the completion are on `main` (tamnd/singularity-lean#709), and so is the assembly of Theorem 7.1.3 from four named hypotheses (tamnd/singularity-lean#720). One hypothesis is (UP), which is open for $m \ge 3$. The other three have written proofs in this volume but no Lean proof. So Target T3 is not proved in Lean.
 
 ### The sections
 
