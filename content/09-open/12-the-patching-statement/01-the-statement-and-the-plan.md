@@ -20,7 +20,9 @@ A *model* of $F/k$ is an integral separated scheme of finite type over $k$ toget
 
 **Conjecture 12.1.1 (Target T8).** Let $p$ be a prime, let $k$ be a field of characteristic $p$, and let $X$ be an integral variety of dimension 4 over $k$. Assume that each valuation of $k(X)/k$ with a center on $X$ has local uniformization (Definition 12.1.3, part 1). Then there is a proper birational morphism $X' \to X$ with $X'$ regular.
 
-Node: SG0000001J · Lean: this form is not in Lean. The global form, Conjecture 2.7.13, is `Singularity.resolution_of_localUniformization_four` (the statement only).
+Node: SG0000001J · Lean: `Singularity.T8Statements.PatchFour`, with the Zariski models of Definition 12.2.14 in place of varieties. It is stated and open.
+
+The Lean statement is in the file `Singularity/Valuation/T8Statements.lean`. The global form, Conjecture 2.7.13, is `Singularity.resolution_of_localUniformization_four`, which is stated and not proved.
 
 Status: open for each prime $p$. This is Conjecture 2.9.7, $\mathrm{Patch}_4$ in Form 1.
 
@@ -59,7 +61,7 @@ The embedded form is part 3 of Definition 2.9.1. It is the form of Novacoski and
 3. The plain form and the affine form are equivalent.
 4. If $F$ has transcendence degree $n$ over $k$ and $\mathrm{Res}_n(k)$ holds, then $\nu$ has the plain form.
 
-Lean: the plain form of one valuation is `Singularity.HasLocalUniformization`. This lemma is not in Lean.
+Lean: the affine form of one valuation (Definition 12.1.3, part 2) is `Singularity.HasLocalUniformization`. By part 3 it is equivalent to the plain form. The first claim of part 1, for the affine forms, is `Singularity.T8Statements.hasLocalUniformization_of_hasEmbeddedLocalUniformization`, and it is proved. The other claims are not in Lean.
 
 *Proof.* Part 1. Take $q = 1$ and $f_1 = 1$ in the embedded form. Then the conclusion says that the center of $\nu$ on $X'$ is regular, which is the plain form. For the second claim we need one model on which $\nu$ has a center. Let $t_1, \dots, t_n$ generate $F$ over $k$. Replace $t_i$ by $t_i^{-1}$ if $t_i \notin \mathcal{O}_\nu$. Then $B = k[t_1, \dots, t_n]$ is an affine model with $B \subseteq \mathcal{O}_\nu$, so $\nu$ has a center on $\operatorname{Spec} B$ (Lemma 12.2.3). The plain form gives $X' \to \operatorname{Spec} B$ such that the center of $\nu$ on $X'$ is regular.
 
@@ -224,7 +226,7 @@ Section 12.4 does the bookkeeping of the forms in each dimension $n$. It proves 
 The two layers are the layers of Section 2.7. The route through $\mathrm{Fund}_4$ is the route of Zariski [Zar44] and of Cutkosky [Cut09]. The kernels and their Lean names come from the Lean module `Singularity/Valuation/OpenCasePatchFund4.lean` and from Sections 3.24, 3.25 and 3.29.
 
 - [Zar44] O. Zariski, Reduction of the singularities of algebraic three dimensional varieties, Ann. of Math. 45 (1944). Cited only for the history.
-- [Cut09] S. D. Cutkosky, Resolution of singularities for 3-folds in positive characteristic, Amer. J. Math. 131 (2009), arXiv math/0606530. Used: Theorems 9.1, 16.1 and 16.2, and Corollary 9.2.
+- [Cut09] S. D. Cutkosky, Resolution of singularities for 3-folds in positive characteristic, Amer. J. Math. 131 (2009), arXiv math/0606530. Used: Theorem 9.1 and Corollary 9.2 in the numbering of arXiv version 3 (Theorem 15.1 and Corollary 15.2 of the journal version), and Theorems 16.1 and 16.2 in the numbering of the journal version (Theorems 10.1 and 10.2 of arXiv version 3). Section 12.6 explains the two numberings.
 - [CP19] V. Cossart and O. Piltant, Resolution of singularities of arithmetical threefolds, J. Algebra 529 (2019). Used: through Section 2.9, for the patching in dimension 3.
 - [Tem13] M. Temkin, Inseparable local uniformization, J. Algebra 373 (2013). Used: the quoted sentence of Section 1.2(ii).
 - [NS14] J. Novacoski and M. Spivakovsky, Reduction of local uniformization to the rank one case, arXiv 1204.4751, and the survey arXiv 1509.06350. Used: Definition 2.22 and the report on the equivalence of the embedded forms.

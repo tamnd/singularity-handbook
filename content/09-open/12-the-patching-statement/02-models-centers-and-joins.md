@@ -67,7 +67,7 @@ The dictionary does not use that $X$ is separated.
 2. Let $f \colon X' \to X$ be a birational morphism of models. If $x'$ is a center of $\nu$ on $X'$, then $f(x')$ is the center of $\nu$ on $X$. So $\operatorname{ZR}_{X'} \subseteq \operatorname{ZR}_X$.
 3. If in part 2 the morphism $f$ is proper, then $\operatorname{ZR}_{X'} = \operatorname{ZR}_X$.
 
-Lean: part 1 is `Singularity.Scheme.existsUnique_isCenter`.
+Lean: part 1 is `Singularity.Scheme.existsUnique_isCenter`. Part 2, for the Zariski models of Definition 12.2.14, is `Singularity.T8Models.centerLocalRing_subset_of_modelDominates` and `Singularity.T8Models.hasCenterOn_of_modelDominates`.
 
 *Proof.* Part 1. The valuation ring $\mathcal{O}_\nu$ contains $k$, so there is a morphism $v \colon \operatorname{Spec} \mathcal{O}_\nu \to \operatorname{Spec} k$, and $g \colon \operatorname{Spec} F \to X$ gives a commutative square for $X \to \operatorname{Spec} k$. The scheme $X$ is Noetherian and $X \to \operatorname{Spec} k$ is proper, so by Theorem 12.2.7 there is a morphism $h \colon \operatorname{Spec} \mathcal{O}_\nu \to X$ over $k$ with $h \circ j = g$. By the dictionary, $\nu$ has a center on $X$. It is unique by Proposition 12.2.5.
 
@@ -84,7 +84,7 @@ Part 3. Let $x$ be the center of $\nu$ on $X$, and let $h \colon \operatorname{S
 
 Lean: this statement is not in Lean.
 
-Status: part 1 is proved here. Part 2 is cited: [Har, Chapter II, Exercise 4.5(c)], an exercise that Hartshorne marks as harder. We did not write out its proof, and we use part 2 only in Proposition 12.2.15, part 3.
+Status: part 1 is proved here. Part 2 is cited: [Har, Chapter II, Exercise 4.5(c)], an exercise in Hartshorne. We did not write out its proof, and we use part 2 only in Proposition 12.2.15, part 3.
 
 *Proof of part 1.* This is Proposition 12.2.5 and Proposition 12.2.8, part 1. $\square$
 
@@ -121,13 +121,15 @@ Part 2. The uniqueness of $f$ is Lemma 12.2.11. The first claim on $f(y)$ was pr
 
 ### Zariski models
 
-Zariski defined a model of a function field as a set of local rings [Zar40], [ZS2, Chapter VI, Section 17]. The Lean work uses a form of his definition by finite sets of affine charts, in the file `Singularity/Statements/Fundamental.lean`. We compare it with Definition 12.2.1.
+Zariski defined a model of a function field as a set of local rings [Zar40], [ZS2, Chapter VI, Section 17]. The Lean work uses a form of his definition by finite sets of affine charts, in the files `Singularity/Statements/Fundamental.lean` and `Singularity/Valuation/T8Statements.lean`. We compare it with Definition 12.2.1.
 
 For an affine model $A$ and a valuation $\nu$ with $A \subseteq \mathcal{O}_\nu$, we write $A_\nu = A_{\mathfrak{m}_\nu \cap A}$, the local ring of the center of $\nu$ on $\operatorname{Spec} A$ (Lemma 12.2.3). The Lean name of this ring is `Singularity.centerLocalRing`.
 
 **Definition 12.2.14 (Zariski models).** A *Zariski model* of $F/k$ is a finite set $M$ of affine models of $F/k$ with this *separation condition*: if $A, A' \in M$ and $\nu$ is a valuation of $F/k$ with $A \subseteq \mathcal{O}_\nu$ and $A' \subseteq \mathcal{O}_\nu$, then $A \subseteq A'_\nu$. The *points* of $M$ are the local rings $A_P$ with $A \in M$ and $P$ a prime of $A$. A valuation $\nu$ has a *center* on $M$ if $\mathcal{O}_\nu$ contains some $A \in M$. The model $M$ is *complete* if each valuation of $F/k$ has a center on $M$, and *normal* if each $A \in M$ is integrally closed. A valuation $\nu$ has a *regular center* on $M$ if $A_\nu$ is a regular local ring for some $A \in M$ with $A \subseteq \mathcal{O}_\nu$.
 
 Under the separation condition, the ring $A_\nu$ does not depend on the chart: if $A, A' \in M$ both lie in $\mathcal{O}_\nu$, then $A_\nu = A'_\nu$. Indeed, $A \subseteq A'_\nu$. An element $s \in A \setminus \mathfrak{m}_\nu$ lies in $A'_\nu$ and not in $\mathfrak{m}_\nu \cap A'_\nu$, which is the maximal ideal of $A'_\nu$ (Lemma 12.2.3). So $s$ is a unit of $A'_\nu$, and $A_\nu \subseteq A'_\nu$. By symmetry the two rings are equal.
+
+Lean: `Singularity.T8Models.centerLocalRing_eq_of_isModel`, for the models `Singularity.T8Statements.IsModel`, which are also asked to be nonempty.
 
 **Proposition 12.2.15 (models and Zariski models).** Let $X$ be a model of $F/k$, let $U_i = \operatorname{Spec} A_i$, for $i = 1, \dots, m$, be nonempty affine open sets that cover $X$, and let $M = \{A_1, \dots, A_m\}$.
 
@@ -216,7 +218,7 @@ The proof uses only that the local rings of $Y$ of dimension 1 are discrete valu
 
 (2) Normality. Let $Y = \operatorname{Spec} k[t^2, t^3]$, the cuspidal cubic, with function field $k(t)$, and let $X = \mathbb{P}^1_k$, which is proper. Let $O$ be the origin of $Y$, with the local ring $R = k[t^2, t^3]_{(t^2, t^3)}$. Suppose that $R$ dominates $\mathcal{O}_{X,x}$. Then $x$ is not the generic point, because $R \ne F$. So $\mathcal{O}_{X,x}$ is a discrete valuation ring, a valuation ring of $F$. A local ring that dominates a valuation ring $V$ is equal to $V$: if $a \in R \setminus V$, then $a^{-1} \in \mathfrak{m}_V \subseteq \mathfrak{m}_R$, and $1 = a \cdot a^{-1} \in \mathfrak{m}_R$, which is false. (This is the maximality of valuation rings in Volume 3, Theorem 1.3.2.) So $R = \mathcal{O}_{X,x}$ is integrally closed. But $t = t^3/t^2$ lies in the fraction field of $R$, and it is a root of the monic polynomial $T^2 - t^2$ with coefficients in $R$. Also $t \notin R$: if $t = a/s$ with $a, s \in k[t^2, t^3]$ and $s(0) \ne 0$, then $a = ts$ has the coefficient $s(0) \ne 0$ at $t$, while each element of $k[t^2, t^3]$ has the coefficient $0$ at $t$. This is a contradiction. So $O \in \Phi$, a point of codimension 1.
 
-**Example 12.2.26 (the bound is attained).** Let $Y = \mathbb{A}^4_k = \operatorname{Spec} k[x, y, z, w]$, let $L = V(x, y)$, a plane, and let $X = \operatorname{Bl}_L Y$. Take $S = Y$, with $X \to S$ the blowup, which is projective and birational. The blowup is an isomorphism over $Y \setminus L$, so $Y \setminus L \subseteq \operatorname{dom}(\varphi)$. Let $y \in L$, with prime $Q \supseteq (x, y)$, and suppose that $R = \mathcal{O}_{Y,y}$ dominates $\mathcal{O}_{X,x'}$. The ideal $(x, y)\mathcal{O}_X$ is invertible on the blowup, so $(x, y)\mathcal{O}_{X,x'} = g \mathcal{O}_{X,x'}$ for some $g$, and then $(x, y) R = g R$. The element $g$ lies in $(x, y) R \subseteq \mathfrak{m}_R$. The ring $R$ is regular, so it is factorial [Mat, Theorem 20.3]. The elements $x$ and $y$ are prime in $k[x, y, z, w]$ and lie in $Q$, so they are prime in $R$. They are not associate in $R$: if $x = u y$ with $u$ a unit, then $x s = y a$ with $a \in k[x,y,z,w]$ and $s \notin Q$, so $y \mid s$ and $s \in Q$, which is false. A prime factor of $g$ divides $x$ and $y$, so it is associate to both. This is a contradiction. So $\Phi = L$, which has dimension 2 and codimension 2.
+**Example 12.2.26 (the bound is attained).** Let $Y = \mathbb{A}^4_k = \operatorname{Spec} k[x, y, z, w]$, let $L = V(x, y)$, a plane, and let $X = \operatorname{Bl}_L Y$. Take $S = Y$, with $X \to S$ the blowup, which is projective and birational. The blowup is an isomorphism over $Y \setminus L$, so $Y \setminus L \subseteq \operatorname{dom}(\varphi)$. Let $q \in L$ be a point, with prime $Q \supseteq (x, y)$ of $k[x, y, z, w]$, and suppose that $R = \mathcal{O}_{Y,q}$ dominates $\mathcal{O}_{X,x'}$. The ideal $(x, y)\mathcal{O}_X$ is invertible on the blowup, so $(x, y)\mathcal{O}_{X,x'} = g \mathcal{O}_{X,x'}$ for some $g$, and then $(x, y) R = g R$. The element $g$ lies in $(x, y) R \subseteq \mathfrak{m}_R$. The ring $R$ is regular, so it is factorial [Mat, Theorem 20.3]. The elements $x$ and $y$ are prime in $k[x, y, z, w]$ and lie in $Q$, so they are prime in $R$. They are not associate in $R$: if $x = u y$ with $u$ a unit, then $x s = y a$ with $a \in k[x,y,z,w]$ and $s \notin Q$, so $y \mid s$ and $s \in Q$, which is false. A prime factor of $g$ divides $x$ and $y$, so it is associate to both. This is a contradiction. So $\Phi = L$, which has dimension 2 and codimension 2.
 
 ### Exercises
 
@@ -238,13 +240,13 @@ The proof uses only that the local rings of $Y$ of dimension 1 are discrete valu
 
 - Lemmas 12.2.3, 12.2.4, 12.2.11, 12.2.12, 12.2.20 and 12.2.23, Propositions 12.2.5, 12.2.8, 12.2.13, 12.2.15 and 12.2.19, and Theorem 12.2.24 are proved here, with Proposition 12.2.15, part 3, depending on the cited Theorem 12.2.10, part 2. These are classical facts, and we do not claim that they are new.
 - Theorem 12.2.7 and Theorem 12.2.10, part 2, are cited.
-- The Lean names on the Lean lines are statements of the Lean work. We did not check in this section which of them are proved in Lean.
+- The Lean names on the Lean lines are statements of the Lean work. Section 12.9 (the formal proof) records which of them are proved on the branch `main` of the Lean work.
 
 ### Notes and references
 
 The language of models and centers is that of Zariski [Zar40] and of Zariski and Samuel [ZS2, Chapter VI]. The scheme language follows [Har, Chapter II, Section 4].
 
-- [Har] R. Hartshorne, Algebraic Geometry, Springer 1977. Used: Chapter II, Theorems 4.3 and 4.7 (the valuative criteria), Exercise 4.5(c) (the converse, a harder exercise), and Exercise 3.20 (the dimension formula).
+- [Har] R. Hartshorne, Algebraic Geometry, Springer 1977. Used: Chapter II, Theorems 4.3 and 4.7 (the valuative criteria), Exercise 4.5(c) (the converse), and Exercise 3.20 (the dimension formula).
 - [ZS2] O. Zariski and P. Samuel, Commutative Algebra, Volume II, Van Nostrand 1960. Used: Chapter VI, Section 17, for models as sets of local rings and the gluing of a Zariski model. We did not check the section number against the book; the Lean file cites the same place.
 - [Zar40] O. Zariski, Local uniformization on algebraic varieties, Ann. of Math. 41 (1940). Cited only for the history.
 - [Mat] H. Matsumura, Commutative Ring Theory, Cambridge 1986. Used: Theorem 20.3, a regular local ring is factorial.
