@@ -61,7 +61,7 @@ The embedded form is part 3 of Definition 2.9.1. It is the form of Novacoski and
 3. The plain form and the affine form are equivalent.
 4. If $F$ has transcendence degree $n$ over $k$ and $\mathrm{Res}_n(k)$ holds, then $\nu$ has the plain form.
 
-Lean: the plain form of one valuation, in the affine form of part 3, is `Singularity.HasLocalUniformization`. Part 1, the embedded form gives the plain form, is `Singularity.T8Statements.hasLocalUniformization_of_hasEmbeddedLocalUniformization` for the affine forms of Lean, and it is proved. The other parts are not in Lean.
+Lean: the affine form of one valuation (Definition 12.1.3, part 2) is `Singularity.HasLocalUniformization`. By part 3 it is equivalent to the plain form. The first claim of part 1, for the affine forms, is `Singularity.T8Statements.hasLocalUniformization_of_hasEmbeddedLocalUniformization`, and it is proved. The other claims are not in Lean.
 
 *Proof.* Part 1. Take $q = 1$ and $f_1 = 1$ in the embedded form. Then the conclusion says that the center of $\nu$ on $X'$ is regular, which is the plain form. For the second claim we need one model on which $\nu$ has a center. Let $t_1, \dots, t_n$ generate $F$ over $k$. Replace $t_i$ by $t_i^{-1}$ if $t_i \notin \mathcal{O}_\nu$. Then $B = k[t_1, \dots, t_n]$ is an affine model with $B \subseteq \mathcal{O}_\nu$, so $\nu$ has a center on $\operatorname{Spec} B$ (Lemma 12.2.3). The plain form gives $X' \to \operatorname{Spec} B$ such that the center of $\nu$ on $X'$ is regular.
 

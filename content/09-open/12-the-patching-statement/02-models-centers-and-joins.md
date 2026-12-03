@@ -121,7 +121,7 @@ Part 2. The uniqueness of $f$ is Lemma 12.2.11. The first claim on $f(y)$ was pr
 
 ### Zariski models
 
-Zariski defined a model of a function field as a set of local rings [Zar40], [ZS2, Chapter VI, Section 17]. The Lean work uses a form of his definition by finite sets of affine charts, in the file `Singularity/Statements/Fundamental.lean`. We compare it with Definition 12.2.1.
+Zariski defined a model of a function field as a set of local rings [Zar40], [ZS2, Chapter VI, Section 17]. The Lean work uses a form of his definition by finite sets of affine charts, in the files `Singularity/Statements/Fundamental.lean` and `Singularity/Valuation/T8Statements.lean`. We compare it with Definition 12.2.1.
 
 For an affine model $A$ and a valuation $\nu$ with $A \subseteq \mathcal{O}_\nu$, we write $A_\nu = A_{\mathfrak{m}_\nu \cap A}$, the local ring of the center of $\nu$ on $\operatorname{Spec} A$ (Lemma 12.2.3). The Lean name of this ring is `Singularity.centerLocalRing`.
 

@@ -12,7 +12,7 @@ The chapter proves these steps in full. Section 12.2 proves the uniqueness of th
 
 The open part is named by three kernels: K1, weak principalization on a regular 4-fold in characteristic $p$; K2, the condition (A$^{\rm w}$) along the fundamental curves; and K4, the change of the base field. K1 and K2 give $\mathrm{Fund}_4$, which the Lean work calls K3 (Proposition 12.1.12). These kernels are not the cell kernels K1, K2 and K3 of Section 2.7 (Remark 12.1.14). Over a field that is not algebraically closed, the chapter gives no route to Target T8 for one variety.
 
-Lean: Target T8 in Form 1 is not in Lean. The global form, Conjecture 2.7.13, is the statement `Singularity.resolution_of_localUniformization_four`, which is not proved. Section 12.2 compares the models of this chapter with the models of Zariski in the Lean file `Singularity/Statements/Fundamental.lean`.
+Lean: Target T8 in Form 1 is the statement `Singularity.T8Statements.PatchFour`, with the models of Zariski in place of varieties, and it is not proved. The global form, Conjecture 2.7.13, is the statement `Singularity.resolution_of_localUniformization_four`, which is not proved. Section 12.2 compares the models of this chapter with the models of Zariski in the Lean files `Singularity/Statements/Fundamental.lean` and `Singularity/Valuation/T8Statements.lean`, and Section 12.9 (the formal proof) gives the Lean names of all the statements.
 
 ### The sections
 

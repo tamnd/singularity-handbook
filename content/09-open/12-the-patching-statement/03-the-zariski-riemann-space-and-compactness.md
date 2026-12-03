@@ -14,6 +14,8 @@ In this section $k$ is a field and $F/k$ is a function field. We use the notatio
 
 ### The space
 
+Local uniformization gives one model for each valuation, and there are infinitely many valuations. To make the list finite, we put all the valuations into one space, and we show that this space is quasi-compact. If a valuation has a regular center on a model $X$, then the valuations near it also have regular centers on $X$, because the regular locus of $X$ is open (Corollary 12.3.7). So each valuation has an open neighborhood that one model serves, and finitely many of these neighborhoods cover the space. For example, if $F = k(t)$, the space $\operatorname{ZR}(F/k)$ is the trivial valuation together with one valuation for each closed point of $\mathbb{P}^1_k$, and the two charts $k[t]$ and $k[t^{-1}]$ already give a center to each of them.
+
 **Definition 12.3.1 (the Zariski-Riemann space).** Let $A \subseteq F$ be a subring. The *Zariski-Riemann space* $\operatorname{ZR}(F/A)$ is the set of the valuation rings $\mathcal{O}$ of $F$ with $A \subseteq \mathcal{O}$. For a finite set $S \subseteq F$ put
 $$U(S) = \{\mathcal{O} \in \operatorname{ZR}(F/A) : S \subseteq \mathcal{O}\}.$$
 The *Zariski topology* on $\operatorname{ZR}(F/A)$ is the topology with the sets $U(S)$ as a basis of open sets. For a subring $B \subseteq F$ the *center map* $c_B \colon \operatorname{ZR}(F/B) \to \operatorname{Spec} B$ is $c_B(\mathcal{O}) = \mathfrak{m}_{\mathcal{O}} \cap B$.
