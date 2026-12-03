@@ -168,7 +168,7 @@ The elements $t_1, \dots, t_s$ are algebraically independent over $E$, and $E(t)
 
 Status: a result of this project. The proof is new, and it is not yet in a journal. For $s = 1$ a lemma of this kind is [KK09, Lemma 2.18]. Reading status: a reading inside the project (research notes, full-reading-2-chapter3) checked the proof line by line and found no false step. An outside expert has not read it.
 
-This statement is not in Lean.
+Lean: `Singularity.CompletionPrinciple.exists_taylor_center` (tamnd/singularity-lean#700), in the case $s = 1$. The case $s \ge 2$ is not in Lean, because the Lean proof of Proposition 3.45.10 adds one variable at a time.
 
 *Proof.* The valuation is not trivial on $E(y)$, so by Lemma 3.45.5, part 1, it is not trivial on $E$. So $\nu(E^\times)$ is a nonzero subgroup of $\mathbb{R}$, and it has elements of arbitrarily large value. The elements $y_i$ are algebraically independent over $E$, so $h(y) \ne 0$ for each nonzero $h \in E[Y]$, and $\nu(h(y))$ is a real number. Let $P$ be the finite set of the nonzero Hasse derivatives $g^{[\alpha]}$ with $g \in Z$. Choose $\mu \in E^\times$ with $\nu(\mu) > 0$ and
 $$|\alpha|\,\nu(\mu) \ge \nu(g(y)) - \nu(g^{[\alpha]}(y))$$
@@ -184,7 +184,7 @@ Now part 1 holds, because $\nu(t_i) = \nu(y_i - c_i) - \nu(\mu) \ge \delta - \nu
 
 Status: a result of this project. The proof is new, and it is not yet in a journal. Reading status: a reading inside the project (research notes, full-reading-2-chapter3) checked the proof line by line, Steps 1 to 5, and found no false step. An outside expert has not read it.
 
-This statement is not in Lean.
+Lean: `Singularity.CompletionPrinciple.hasPropertyM_of_transcendental` (one variable), `Singularity.hasPropertyM_adjoin_of_algebraicIndependent` (a finite family) and `Singularity.T4CompletionPrinciple.purelyTranscendentalStep_holds` (tamnd/singularity-lean#700). The last theorem proves the named statement `Singularity.T4Assembly.PurelyTranscendentalStep`. That statement asks also that $k$ is algebraically closed and that the residue field is $k$, but the Lean proof does not use these hypotheses (Theorem 8.10.3).
 
 *Proof.* By Definition 3.45.1, part 3, $E$ and $E(y)$ are valued function fields over $k$. If $s = 0$, then $E(y) = E$, and there is nothing to prove. Let $s \ge 1$. Then $E(y) \ne E$, so by Lemma 3.45.5, part 1, the valuation is not trivial on $E$. So the value group of $E(y)$ is a nonzero subgroup of $\Gamma_F \subseteq \mathbb{R}$, and $(E(y), \nu)$ has rank one.
 
@@ -227,7 +227,7 @@ Then M($E(y)$) holds, there is an embedding of $F$ in $E(y)^h$ over $E(y)$ that 
 
 Status: a result of this project. The proof is new, and it is not yet in a journal. It is new only in this sense: each step of the proof is in [KK09], and we did not find there the statement with M($E$) for a general base $E$. See the part "Relation to the literature" below.
 
-This statement is not in Lean.
+Lean: `Singularity.T4CompletionPrinciple.completionPrinciple_holds` (tamnd/singularity-lean#700), through `Singularity.T4Assembly.completionPrinciple_of_purelyTranscendentalStep` and `Singularity.T2Transfer.transfer_holds`. The Lean statement `Singularity.T4Assembly.CompletionPrinciple` asks also that $k$ is algebraically closed and that the residue field is $k$, and it gives M($F$) but not the embedding of $F$ in $E(y)^h$. Local uniformization then comes from `Singularity.hasLocalUniformization_of_hasPropertyM` (Lemma 3.45.6). The Lean proof of Target T4 uses this theorem, and it is complete in the form with $t_1 \in F$ (Theorem 8.10.4, tamnd/singularity-lean#777).
 
 *Proof.* By Definition 3.45.1, part 3, $E$ and $E(y)$ are valued function fields over $k$. By Lemma 3.45.5, part 3, $E$ is dense in $E(y)$, and $E(y)$ is dense in $F$. The valuation is not trivial on $F$, so it is not trivial on $E$ (Lemma 3.45.5, part 1), and $E(y)$ has rank one, because its value group is a nonzero subgroup of $\Gamma_F$.
 
@@ -318,7 +318,7 @@ of primes of $R_E[t]$: the quotients are the domains $(R_E/\mathfrak{p}_i)[t]$ a
 - It does not treat the dense purely inseparable case. Question 3.45.16 is open.
 - It does not prove local uniformization or resolution of singularities in characteristic $p$ and transcendence degree 4 or more. Conjecture 2.3.1 is open.
 - It gives no new case of local uniformization. When M($E$) holds, local uniformization of $F$ also follows from [KK09, Propositions 3.11 and 3.5].
-- Only Definition 3.45.4, parts 1 to 3 of Lemma 3.45.5, Lemma 3.45.6 and the case $s = 1$ of Lemma 3.45.17 are in Lean. No other statement of this section is in Lean.
+- Only Definition 3.45.4, parts 1 to 3 of Lemma 3.45.5, Lemma 3.45.6, the case $s = 1$ of Lemma 3.45.9, Proposition 3.45.10, Theorem 3.45.12 for the conclusion M($F$), and the case $s = 1$ of Lemma 3.45.17 without the dimension formula are in Lean. No other statement of this section is in Lean.
 
 ### Exercises
 
@@ -334,7 +334,7 @@ of primes of $R_E[t]$: the quotients are the domains $(R_E/\mathfrak{p}_i)[t]$ a
 - Examples 3.45.13 and 3.45.14 are computed by hand. Remark 3.45.15 follows from [KK09, Lemma 3.12]. Question 3.45.16 is open.
 - Lemma 3.45.17 is elementary. It states Steps 2 and 4 of the proof of Proposition 3.45.10 as a lemma.
 - A reading inside the project (research notes, full-reading-2-chapter3) checked the facts (a) to (f) and their two consequences, Lemmas 3.45.5 to 3.45.9, Proposition 3.45.10 and Lemma 3.45.11 line by line. It found no false step. It did not compare the quoted facts with the sources. Lemma 3.45.17 was added after this reading, at its request. An outside expert has not read these proofs.
-- Definition 3.45.4, parts 1 to 3 of Lemma 3.45.5, and Lemma 3.45.6 (tamnd/singularity-lean#683) are in Lean. The case $s = 1$ of Lemma 3.45.17 without the dimension formula is in Lean (tamnd/singularity-lean#700), and the Lean proof of Theorem 3.58.7 uses it (tamnd/singularity-lean#717). The case $s = 1$ with the dimension formula is `Singularity.T9PolynomialState.exists_isState_polynomial_regular` (tamnd/singularity-lean#729). The other statements are not in Lean, and the map has no nodes for the new statements yet. The Lean proof of Theorem 3.45.12 is a part of the Lean milestone for Target T4 (tamnd/singularity-lean#676), and it is in progress.
+- Definition 3.45.4, parts 1 to 3 of Lemma 3.45.5, and Lemma 3.45.6 (tamnd/singularity-lean#683) are in Lean. The case $s = 1$ of Lemma 3.45.17, without the dimension formula, is in Lean (tamnd/singularity-lean#700), and the Lean proof of Theorem 3.58.7 uses it (tamnd/singularity-lean#717). Lemma 3.45.9 for $s = 1$, Proposition 3.45.10 and Theorem 3.45.12 for the conclusion M($F$) are in Lean (tamnd/singularity-lean#700). The Lean proof of Theorem 3.45.12 is a part of the Lean milestone for Target T4 (tamnd/singularity-lean#676), and the Lean proof of Target T4 in the form with $t_1 \in F$ is complete (Theorem 8.10.4, tamnd/singularity-lean#777). The other statements are not in Lean, and the map has no nodes for the new statements yet.
 
 ### Notes and references
 

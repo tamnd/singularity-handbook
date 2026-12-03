@@ -67,7 +67,7 @@ The choice of $z$ needs three more facts. The second claim of part 1 is a part o
 
 Status: elementary. We give the proof, and we do not claim that it is new.
 
-Lean: `Singularity.T4PBasis.exists_not_mem_adjoin`, `Singularity.T4PBasis.algebraicIndependent_of_isPBasis` and `Singularity.T4PBasis.exists_completion_data` (tamnd/singularity-lean#689), in the cases that the Lean assembly (Theorem 8.10.2) uses. The full statement is not in Lean.
+Lean: `Singularity.T4PBasis.exists_not_mem_adjoin`, `Singularity.T4PBasis.algebraicIndependent_of_isPBasis` and `Singularity.T4PBasis.exists_completion_data` (tamnd/singularity-lean#689), and `Singularity.T4HenselianRational.exists_isPBasis_insert` (tamnd/singularity-lean#714), in the cases that the Lean proof of Target T4 (Theorems 8.10.2 and 8.10.4) uses. The full statement is not in Lean.
 
 *Proof.* (1) By (F3), part 1, $[F : F^p] = p^n$. By Lemma 7.2.2, part 3, $[F^p(y) : F^p] = p^j$, and $p^j < p^n$. So $F^p(y) \ne F$, and there is $b \in F$ with $b \notin F^p(y)$. For each such $b$, Lemma 7.2.2, part 3, shows that $(y, b)$ is $p$-independent.
 
@@ -116,7 +116,7 @@ In the proof of Theorem 8.1.2 we take $B = \lambda$ when $\lambda < \infty$.
 
 Status: elementary. It is the first part of Step 5 of the proof of Theorem 3.57.5, for a real bound $B$ in place of $\lambda$. We give the proof, and we do not claim that it is new.
 
-Lean: `Singularity.T4PBasis.exists_small_not_mem_adjoin` gives the element $z = z_0 + x^nb$ of the proof of part 1, and `Singularity.T4PBasis.exists_dense_not_mem_adjoin` gives part 1 together with the density of Corollary 8.7.5, from the named statement `Singularity.T4Assembly.PerturbationInClosure` (tamnd/singularity-lean#689). Parts 2 and 3 are not in Lean in this form.
+Lean: `Singularity.T4PBasis.exists_small_not_mem_adjoin` gives the element $z = z_0 + x^nb$ of the proof of part 1, and `Singularity.T4PBasis.exists_dense_not_mem_adjoin` gives part 1 together with the density of Corollary 8.7.5, from the named statement `Singularity.T4Assembly.PerturbationInClosure` (tamnd/singularity-lean#689). That named statement is proved by `Singularity.T4Perturbation.perturbationInClosure_holds` (tamnd/singularity-lean#724), so part 1 with the density is proved in Lean. Parts 2 and 3 are not in Lean in this form.
 
 *Proof.* (1) The field $F$ is dense in $\hat F$, and $\hat F$ has rank one. Lemma 8.2.2, part 4, with $L = \hat F$ and $E = F$ gives $z_0 \in F$ with $\nu(z_0 - t_1) > B$. If $z_0 \notin F^p(x)$, let $z = z_0$.
 
@@ -191,7 +191,7 @@ This statement is not in Lean.
 
 ### Status
 
-- Lemmas 8.5.1 and 8.5.2 and Proposition 8.5.4 are elementary, and we do not claim that they are new. Lemma 8.5.1 and parts 2 and 3 of Theorem 8.5.3 are in Lean. Lemma 8.5.2 is in Lean in the cases that the Lean assembly uses. Proposition 8.5.4, part 1, is in Lean with the density of Corollary 8.7.5, from the named statement `Singularity.T4Assembly.PerturbationInClosure` (tamnd/singularity-lean#689, Section 8.10).
+- Lemmas 8.5.1 and 8.5.2 and Proposition 8.5.4 are elementary, and we do not claim that they are new. Lemma 8.5.1 and parts 2 and 3 of Theorem 8.5.3 are in Lean. Lemma 8.5.2 is in Lean in the cases that the Lean assembly uses. Proposition 8.5.4, part 1, is in Lean with the density of Corollary 8.7.5, from the named statement `Singularity.T4Assembly.PerturbationInClosure` (tamnd/singularity-lean#689). That named statement is proved in Lean (tamnd/singularity-lean#724, Section 8.10).
 - Theorem 8.5.3 is part 1 of Theorem 3.57.5, a result of this project. The proof of this part is elementary. Parts 3 and 4 write out two points that Section 3.57 leaves implicit (the remark after the proof). A reading inside the project checked the proof of Section 3.57. This text had no check by a second person, and an outside expert has not read it.
 - Examples 8.5.6 to 8.5.9 are computed by hand in this project.
 - A reading of Part 8 inside the project (research notes, full-reading-1-chapter8) checked each proof of this section. It replaced the estimate through the inverse series $\psi_c$ in Example 8.5.9, part 1, by a direct estimate from the series of $t_2$.
