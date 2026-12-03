@@ -98,7 +98,7 @@ Status: standard ([Kuh-book]; Engler and Prestel, Valued Fields). We give the co
 
 This statement is not yet in Lean.
 
-*Proof.* Let $C$ be the set of Cauchy sequences in $E$, and let $Z \subseteq C$ be the set of sequences with $\nu(a_n) \to \infty$. A Cauchy sequence $(a_n)$ is bounded below in value: take $N$ with $\nu(a_n - a_N) > 0$ for $n \ge N$, so $\nu(a_n) \ge \min(\nu(a_N), 0)$ for $n \ge N$. So $C$ is a ring for the termwise operations: $a_nb_n - a_mb_m = a_n(b_n - b_m) + b_m(a_n - a_m)$. The set $Z$ is an ideal of $C$, by the same identity.
+*Proof.* Let $C$ be the set of Cauchy sequences in $E$, and let $Z \subseteq C$ be the set of sequences with $\nu(a_n) \to \infty$. A Cauchy sequence $(a_n)$ is bounded below in value: take $N$ with $\nu(a_n - a_N) > 0$ for $n \ge N$, so $\nu(a_n) \ge \min(\nu(a_N), 0)$ for $n \ge N$. So $C$ is a ring for the termwise operations: $a_nb_n - a_mb_m = a_n(b_n - b_m) + b_m(a_n - a_m)$. The set $Z$ is an ideal of $C$. It is closed under sums, because $\nu(z_n + z'_n) \ge \min(\nu(z_n), \nu(z'_n))$. If $(a_n) \in C$ and $(z_n) \in Z$, then $\nu(a_nz_n) = \nu(a_n) + \nu(z_n) \to \infty$, because the values $\nu(a_n)$ are bounded below.
 
 Step 1: a sequence in $C \setminus Z$ has an eventually constant value. Let $(a_n) \in C \setminus Z$. There is a real number $\gamma$ with $\nu(a_n) < \gamma$ for infinitely many $n$. Take $N$ with $\nu(a_n - a_m) > \gamma$ for $n, m \ge N$, and fix $m \ge N$ with $\nu(a_m) < \gamma$. For each $n \ge N$ we get $\nu(a_n) = \nu(a_m + (a_n - a_m)) = \nu(a_m)$.
 
@@ -202,7 +202,7 @@ In Example 10.9.9 let $c_n \in k[x]$ be the truncation in degree $n$ of the bino
 
 ### Exercises
 
-1. Show that a valued field $(F, \nu)$ is henselian if and only if it is equal to its henselization in the sense of Volume 3, Definition 3.4.9. Hint: Proposition 10.9.2, part 5, with $\Omega = F$, and Volume 3, Theorem 3.4.11, part 3.
+1. Show that a valued field $(F, \nu)$ is henselian if and only if it is equal to its henselization in the sense of Volume 3, Definition 3.4.9. Hint: the argument of the proof of Proposition 10.9.2, part 5, which does not use the rank, and Volume 3, Theorem 3.4.11, part 3.
 2. Let $E \subseteq E_1 \subseteq \Omega$, with $\Omega$ henselian of rank one. Show that $E^h_\Omega \subseteq (E_1)^h_\Omega$. Hint: apply Proposition 10.9.2, parts 1 and 4, with $\Omega$ replaced by the henselian field $(E_1)^h_\Omega$.
 3. Let $\operatorname{char}k \ne 2$ and $f = X^2 - (1 + u)$ over $k((u))$. Compute the first three Newton iterates $a_1, a_2, a_3$ of Lemma 10.9.3 from $a_0 = 1$, and check that $\nu(f(a_n)) \ge 2^n$. Compare $a_3$ with the binomial series of $\sqrt{1 + u}$. Hint: $a_1 = 1 + u/2$ and $f(a_1) = u^2/4$.
 4. Let $k$ be countable. Show that $k(u)^h$ is countable and that $k((u))$ is not. Deduce that $k((u))$ contains elements that are transcendental over $k(u)$, and that $k(u)^h \ne k((u))$. Hint: a countable field has countably many polynomials over it, and $k((u))$ contains the series with coefficients in $\{0, 1\}$.
