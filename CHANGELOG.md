@@ -4,6 +4,9 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Changed
+
+- Volume 9, Section 11.11: a referee reading. Every step of Lemmas 11.11.3 to 11.11.8, Theorem 11.11.9, Corollary 11.11.10, Proposition 11.11.12, the examples and the exercises was checked. The proof of Lemma 11.11.1, part 3, no longer says that the parameters of Definition 11.11.2 lie in the affine rings. Example 11.11.15 and Exercise 4 now write $t = x/u$, because $x_2$ is already $u$. Example 11.11.17 no longer gives the name $t$ to $u - c_0$. Theorem 11.11.9 is now cited, as a result of this project that no outside referee has read, in Problem 11.6.5, Problem 2.8.16 and its table row, Remark 11.9.7, the table of Section 11.10 and the introduction of Chapter 11.
 ## [0.9.12] - 2026-12-03
 
 ### Added
