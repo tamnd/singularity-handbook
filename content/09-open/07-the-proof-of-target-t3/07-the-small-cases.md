@@ -226,7 +226,7 @@ This statement is not in Lean.
 
 The other readings of (G3) and (G4) do not give what we need. Suppose that for $r = 0$ the empty vector counted as $\not\equiv 0$. Then (ii) would hold at each point where $f$ is a unit, with $g = 0$ and $u = f$. For $p \ge 5$, the function $f = 1 + \eta^2 + \xi^3$ is a unit at the origin, and its generator $2\eta\partial_\xi - 3\xi^2\partial_\eta$ is in neither case. Suppose next that (c-2) were read as the literal sentence of [Gir83, 1.1]. For $r = 2$ the forms $dx_1, dx_2$ already generate $\Omega_X$ near $\xi$, so with $du$ added the module is all of $\Omega_X$, a direct factor, for every $u$. Then for $p \ge 5$ the function $f = \xi^p\eta^p(1 + \eta^2 + \xi^3)$ would satisfy (ii) at the origin with $a = (p, p)$. Since $\xi^p\eta^p \in \mathbb{F}^p$, its generator equals the generator of $1 + \eta^2 + \xi^3$, which is in neither case. So under either other reading Lemma 7.7.11 below is false. The word "libre" points to (G4), and Proposition 3.37.15 states (c-2) in the form (G4). We did not compare (G4) with Giraud's definition line by line, and the route to (UP$_1$) depends on it.
 
-Status: a remark. The two examples are new here. Status: a claim with a written proof, no check by a second person.
+Status: a remark. The readings are those of Section 6.13. The two examples that force (G3) and (G4) are new here, a claim with a written proof, no check by a second person.
 
 This statement is not in Lean.
 
@@ -312,3 +312,92 @@ The idea. Apply Giraud's theorem on the plane $\operatorname{Spec}k[\xi, \eta]$.
 We check Giraud's hypothesis on every surface we use. Let $Y$ be a regular integral scheme of finite type over $k$ of dimension 2. A derivation of a $k$-algebra into a module over $\mathbb{F}_p$ kills $k = k^p$, so $\Omega_{Y/\mathbb{F}_p} = \Omega_{Y/k}$. Since $k$ is perfect, $Y$ is smooth over $k$, and $\Omega_{Y/k}$ is locally free of rank 2. This applies to $X_0 = \operatorname{Spec}k[\xi, \eta]$ and to each $X_i$ of a chain as in (G1), since the blowup of a regular surface at a closed point is regular. So we do not need the sentence of [Gir83, 1.1] on the stability of the hypothesis.
 
 Theorem 7.7.8 with (G1) and (G2) gives a chain $X_N \to \dots \to X_0$ such that condition (i) of Proposition 7.7.9 holds for $c$ at every point of $X_N$. By Lemma 7.7.13 there is a closed point $Q \in X_N$ with residue field $k$ and $\mathcal{O}_{X_N, Q} = R_{n_0}$ for some $n_0 \le N$. Proposition 7.7.9, applied on $X_N$ at $Q$, gives an affine open $\operatorname{Spec}R \ni Q$ and $g, x_i, u \in R$ with $c = g^p + x^au$ and (a), (b), (c) at $Q$. The ring $R_{n_0}$ is a localization of $R$, so these elements lie in $R_{n_0}$. If "unité" means a unit of $R$, it is a unit of $R_{n_0}$; if it means a unit at $Q$, it is a unit of $R_{n_0}$ by definition. So both readings give a unit of $R_{n_0}$. By (G3) and (G4), which apply because $Q$ is closed with residue field $k$, we get the hypotheses of Lemma 7.7.11 with $e_i = a(i)$. So the generator of $c$ on $R_{n_0}$ is in case (R) or in case (N). Lemma 7.7.12 and induction on $n$ give the same for each $n \ge n_0$. $\square$
+
+### The step for m = 1 and Target T3 for m = 1
+
+**Theorem 7.7.15 ((UP$_1$)).** Assume (G1) to (G4). Let $\mathbb{F}$ be a rational complete field of rational rank 1 of the analytic regime. Then $\mathcal{G}(\mathbb{F}) = \mathbb{F} \setminus \mathbb{F}^p$, so (UP$_1$) holds. More precisely, let $(\xi, \eta)$ be a positive rational coordinate system and $c \in k[\xi, \eta] \setminus k[\xi^p, \eta^p]$. Then for some $n$ one of these holds.
+
+1. There is a regular system of parameters $(x, y)$ of $R_n$ such that $(y, x)$ is a positive rational coordinate system and $\mathbb{F}^p(c) = \mathbb{F}^p(y)$.
+2. There are a regular system of parameters $(y_1, y_2)$ of $A_n = k[[\xi_n, \eta_n]]$, which is a positive rational coordinate system, and $n_1, n_2 \in \{1, \dots, p - 1\}$ with $\mathbb{F}^p(c) = \mathbb{F}^p(y_1^{n_1}y_2^{n_2})$.
+
+This is Corollary 6.13.10.
+
+Status: a claim with a written proof that depends on the quoted Theorem 7.7.8 and Proposition 7.7.9, on the corrections of Section 3.37 to the proof of [Gir83, Lemma 2.3], and on (G1) to (G4). It has the status of Corollary 6.13.10. The statement (UP$_1$) is not new: it also follows from Theorem 3.48.7 (Corollary 7.7.20 below). The proof below is written again for this section, with no check by a second person.
+
+This statement is not in Lean.
+
+The idea. Reduce to polynomials. For a polynomial, Giraud's theorem and Lemma 7.7.12 give a ring $R_n$ where the generator is in case (R) or in case (N). Theorem 7.7.7 then writes down a good element that generates the same field $\mathbb{F}^p(c)$.
+
+*Proof.* Let $(T, X)$ be a rational coordinate system of $\mathbb{F}$, and let $(\xi, \eta)$ be the positive one with $k(\xi, \eta) = k(T, X)$ (Section 6.12). By Proposition 6.12.11, part 2, it is enough to show that each $c \in k[\xi, \eta] \setminus k[\xi^p, \eta^p]$ is good. Fix such a $c$. Theorem 7.7.14 gives $n$ such that the generator of $c$ on $R_n$ is in case (R) or in case (N), and $c \in R_0 \subseteq R_n$. In case (R), Theorem 7.7.7, part 1, gives part 1 of the claim, and $c \in \mathcal{G}(\mathbb{F})$. In case (N), Lemma 7.7.6, part 8, shows that the generator of $c$ on $A_n$ is in case (N), and Theorem 7.7.7, part 2, for $R = A_n$ gives part 2 of the claim, and $c \in \mathcal{G}(\mathbb{F})$. The positivity of the systems comes from Lemma 7.7.6, part 1. $\square$
+
+The proof is effective in one direction only. Given $c$, we can compute the generators on $R_0, R_1, \dots$ and stop at the first ring where the case is (R) or (N). Giraud's theorem says that we stop, but it gives no bound for $n$. Example 7.7.24 stops at $n = 2$. Lemma 7.7.12 says that we never need to look back.
+
+Now we deduce Target T3 for $m = 1$. The deduction is an assembly of results of this volume, and we want to list exactly what it uses.
+
+**Corollary 7.7.16 (T3($1$) by the route of Giraud).** Assume (G1) to (G4). Let $(F, \nu)$ be in the Setting with the rational rank 1 and $s = 0$. Then HR($F$) and M($F$) hold, and $\nu$ has local uniformization on $F$. So T3($1$) holds.
+
+Status: an assembly of results of this project, with their status. The list of inputs below is new here; Remark 7.1.4 does not give it. A claim with a written proof, no check by a second person.
+
+This statement is not in Lean.
+
+The idea. HR($F$) is the central property (Theorem 7.1.3). For $d \le 1$ it holds without any step. For $d = 2$ it follows from (UP$_1$) by the tower of Theorem 7.4.27, part 4. Then HR gives M and local uniformization, and the wild condition makes the value group not finitely generated, which is the case of Section 7.5 where all steps are written out.
+
+*Proof.* Step 1: HR($F$). We have $d \le m + 1 = 2$ (Lemma 7.2.3). If $d \le 1$, Theorem 7.1.3, part 1, which is Theorem 7.3.12, gives HR($F$). If $d = 2$, Theorem 7.7.15 gives (UP$_1$), and Theorem 7.1.3, part 2, which is Theorem 7.4.27, part 4, gives HR($F$).
+
+Step 2: M($F$) and local uniformization. By Lemma 7.7.1, $\Gamma_F = p\Gamma_F$ is not finitely generated. So Theorem 7.5.36, from 3 to 1, gives M($F$), and its proof in this case uses only Theorems 7.5.11, 7.5.12 and 7.5.13 and the facts (H1) to (H6), not Theorem 3.47.2. Lemma 7.5.3 gives local uniformization. Corollary 7.5.39 gives local uniformization also without M.
+
+By Definition 7.1.2, part 1, this is T3($1$). $\square$
+
+**Remark 7.7.17 (the inputs of T3($1$) by the route of Giraud).** We list each input with its source. Step 1 for $d = 2$ uses:
+
+- (UP$_1$), Theorem 7.7.15. It quotes [Gir83, Théorème 2.4 and Proposition 1.5], with (G1) to (G4) and with the corrections of Section 3.37 to the proof of [Gir83, Lemma 2.3]. Inside the handbook it uses Lemma 6.12.3 (with [Mat, Theorem 29.4]), Proposition 6.12.4 (with [Mat, Theorem 8.4]), Lemma 6.12.6, Proposition 6.12.11, Lemma 6.12.15, Proposition 7.4.28, parts 3 and 4, Lemma 7.4.10, part 1, and [Mat, Theorem 20.3].
+- Theorem 7.4.27, part 4. It uses Theorem 7.4.19, which quotes [Tem13, Theorem 3.2.6] and [KK05, Theorem 3.4] and uses the facts (A1) to (A6) of Section 7.4.
+
+Step 1 for $d \le 1$ uses Theorem 7.3.12 and nothing quoted from outside the volume beyond what Section 7.3 lists. Step 2 uses Theorem 7.5.36 for a group that is not finitely generated: Theorem 7.5.11 ([Kuh10]), Theorem 7.5.12 ([Nar21]), Theorem 7.5.13 ([NN]), and (H1) to (H6). The route does not use [CP19], [CJS20], Theorem 3.48.7, Theorem 3.47.2 or Theorem 5.1.1. Corollary 7.1.5 is not needed for T3($1$); it adds the converse, and the converse uses Theorem 5.1.1.
+
+Status: a remark. It reads the dependencies off the proofs named.
+
+This statement is not in Lean.
+
+### The case m = 2
+
+For $m = 2$ there is no proof by hand in the handbook. Both (UP$_2$) and T3($2$) come from a monomialization theorem of Chapter 3, which in turn rests on two resolution theorems from the literature. We state the three results exactly.
+
+**Theorem 7.7.18 (monomialization in transcendence degree at most 3; Theorem 3.48.7).** "Let $k$ be a field, and let $(E, \nu)$ be a valued function field over $k$ with $\operatorname{trdeg}_kE \le 3$. The valuation $\nu$ can have each rank. Then M($E$) holds. In addition, for each state $(A_0, D_0)$ of $E$ and each finite set $\Sigma \subseteq E^\times$, the later state $(A, D)$ of M can be chosen such that $\sigma/\tau \in A^\times$ for all $\sigma, \tau \in \Sigma$ with $\nu(\sigma) = \nu(\tau)$."
+
+Status: a result of this project that depends on [CP19, Theorem 1.1] and [CJS20, Corollary 0.4], as Section 3.48 states. No outside expert has read its proof.
+
+This statement is not in Lean.
+
+**Theorem 7.7.19 (Cossart and Piltant, [CP19, Theorem 1.1]).** "Let $\mathcal{X}$ be a reduced and separated Noetherian scheme which is quasi-excellent and of dimension at most three. There exists a proper birational morphism $\pi \colon \mathcal{X}' \to \mathcal{X}$ with the following properties: (i) $\mathcal{X}'$ is everywhere regular; (ii) $\pi$ induces an isomorphism $\pi^{-1}(\operatorname{Reg}\mathcal{X}) \simeq \operatorname{Reg}\mathcal{X}$; (iii) $\pi^{-1}(\operatorname{Sing}\mathcal{X})$ is a strict normal crossings divisor on $\mathcal{X}'$."
+
+Status: quoted from [CP19], as Section 3.48 quotes it. We did not check its proof.
+
+This statement is not in Lean.
+
+**Theorem 7.7.20 (Cossart, Jannsen and Saito, [CJS20, Corollary 0.4]).** "Let $Z$ be a regular excellent scheme (of any dimension), and let $X \subset Z$ be a reduced closed subscheme of dimension at most two. Then there exists a projective surjective morphism $\pi \colon Z' \to Z$ which is an isomorphism over $Z - X$, such that $\pi^{-1}(X)$, with the reduced subscheme structure, is a simple normal crossings divisor on $Z'$."
+
+Status: quoted from [CJS20], as Section 3.48 quotes it. We did not check its proof.
+
+This statement is not in Lean.
+
+Section 3.48 uses the first theorem to resolve a model of $E$, and the second to make a divisor on the resolved threefold simple normal crossings. Then it runs the combinatorial part of the proof of M. We do not repeat this.
+
+**Corollary 7.7.21 ((UP$_2$) and T3($2$)).** Let $m \le 2$.
+
+1. For each $(F, \nu)$ in the Setting with the rational rank $m$, M($F$) and HR($F$) hold, and $\nu$ has local uniformization on $F$. So T3($m$) holds, and HR holds also in the tame case.
+2. (UP$_m$) holds.
+
+For $m = 1$ this gives a second proof of Theorem 7.7.15 and Corollary 7.7.16, without (G1) to (G4).
+
+Status: a claim with a written proof from Theorem 7.7.18, with its status. It is Remark 7.1.4, part 1, with the route made exact, and Theorem 6.11.10, part 3, which is Theorem 7.4.27, part 3. Written again here, no check by a second person.
+
+This statement is not in Lean.
+
+The idea. All fields of the Setting with $m \le 2$ have transcendence degree $m + 1 \le 3$. So Theorem 7.7.18 gives M for all of them at once. M gives local uniformization and HR. HR for all fields of the Setting is exactly what the converse direction of Theorem 7.4.27 needs to give (UP$_m$).
+
+*Proof.* (1) A field $(F, \nu)$ in the Setting with the rational rank $m$ has $\operatorname{trdeg}_kF = m + 1 \le 3$ (Definition 7.1.1). Theorem 7.7.18 gives M($F$), and Lemma 7.5.3 gives local uniformization. This is T3($m$) for the wild fields. Lemma 7.5.35 gives a good ring of $F$, and Proposition 7.5.34 gives HR($F$). These two steps do not use Theorem 3.47.2.
+
+(2) By part 1, HR($L$) holds for each $(L, \nu)$ in the Setting with the rational rank $m$. Theorem 7.1.3, part 4, which is Theorem 7.4.27, part 3 (Theorem 6.11.10, part 3), gives (UP$_m$). $\square$
+
+So for $m = 2$ the order of the argument is the reverse of the order for $m = 1$. For $m = 1$ we prove (UP$_1$) first and deduce HR, M and T3($1$). For $m = 2$ we get M first from the literature, and then HR, T3($2$) and finally (UP$_2$). This route does not use Theorem 7.4.19, Theorem 7.4.27, part 4, or Theorem 7.5.36. It uses Theorem 7.7.18 (hence [CP19] and [CJS20]), Lemma 7.5.3, Lemma 7.5.35, Proposition 7.5.34, and Theorem 7.4.27, part 3.
