@@ -48,7 +48,7 @@ The first lemma explains why the wild case is hard. The proofs of Chapters 4 and
 
 Status: elementary. The proof is written out here, and the project does not claim the result as its own. The argument for part 2 avoids Lemma 5.1.2. That argument is new in this text, and no second person has checked it.
 
-This statement is not in Lean.
+Lean: part 1 is `Singularity.T3Assembly.not_finite_of_wild` (in progress, tamnd/singularity-lean#673, not merged). Its proof uses `Singularity.isIndependentModP_of_linearEquiv` (on `main`): a basis of $\mathbb{Z}^m$ is independent modulo $p$. Part 2 is not in Lean.
 
 The idea. If no element of $\Gamma_F/\Gamma_0$ has an order divisible by $p$, then multiplication by $p$ is a bijection of $\Gamma_F/\Gamma_0$. Then $\Gamma_F/p\Gamma_F$ is the same as $\Gamma_0/p\Gamma_0$, which has the dimension $m$.
 

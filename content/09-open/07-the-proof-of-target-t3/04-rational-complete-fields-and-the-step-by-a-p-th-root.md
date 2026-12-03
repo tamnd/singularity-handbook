@@ -207,7 +207,7 @@ Let $z \in \hat F$ and $\gamma \in \mathbb{R}$. Write $z = \varphi(w)$, and take
 
 **Definition 7.4.8 (rational coordinate system; Definition 6.11.7).** Let $(\mathbb{F}, \nu)$ be a rational complete field of rational rank $m$ (Definition 7.1.2, part 2). A family $(T, X_1, \dots, X_m)$ of elements of $\mathbb{F}$, algebraically independent over $k$, with $\nu(X_1), \dots, \nu(X_m)$ linearly independent over $\mathbb{Q}$ and $k(T, X)$ dense in $\mathbb{F}$, is a *rational coordinate system* of $\mathbb{F}$. When we use the family as a $p$-basis, we write $\zeta = (\zeta_0, \zeta_1, \dots, \zeta_m) = (T, X_1, \dots, X_m)$.
 
-This statement is not in Lean.
+Lean: `Singularity.IsRationalCoordinateSystem k v E ζ` (on `main`), for a subfield $E$, with $\zeta_0 = T$ and $\zeta_i = X_i$. The case of this definition is $E = \mathbb{F}$. Lean asks that the values of $X_1, \dots, X_m$ are multiplicatively independent over $\mathbb{Z}$, which is the linear independence over $\mathbb{Q}$ of the additive values. The transport in the next paragraph, for an integer $\lambda \ge 1$, is `Singularity.T3StepCriterion.isRationalCoordinateSystem_map_iff` (tamnd/singularity-lean#690, on `main`).
 
 So a rational complete field is the completion of a rational function field $k(T, X)$ with a valuation of the Setting. An isomorphism of valued fields over $k$ maps a rational coordinate system to a rational coordinate system. More generally, if $\sigma \colon \mathbb{F} \to \mathbb{F}'$ is an isomorphism of fields over $k$ with $\nu' \circ \sigma = \lambda\nu$ for a real number $\lambda > 0$, then $\sigma$ maps a rational coordinate system of $\mathbb{F}$ to one of $\mathbb{F}'$: algebraic independence is a property of fields over $k$, the values are multiplied by $\lambda$, and $\nu'(\sigma(z) - \sigma(e)) = \lambda\nu(z - e)$ carries density over.
 
@@ -610,7 +610,7 @@ We now come to the reduction. We recall (UP$_m$) and give a second form of it, f
 
 Here $c^{1/p}$ lies in an algebraic closure, with the unique extension of $\nu$ of (R1).
 
-This statement is not in Lean.
+Lean: part 1 is `Singularity.StepByPthRootProblem p m` (on `main`), with the field $\mathbb{F}^p(c)$ in place of $\mathbb{F}(c^{1/p})$. `Singularity.T3StepCriterion.stepByPthRootStatement_iff` (tamnd/singularity-lean#690, on `main`) proves that it is (UP$_m$). Part 2 is not in Lean.
 
 In (UP$_m$) the field $\mathbb{F}(c^{1/p})$ is already complete, by (F1). By (R1), each value of $\mathbb{F}(c^{1/p})$ is $1/p$ times a value of $\mathbb{F}$, so the value group lies in $p^{-1}\Gamma_{\mathbb{F}}$ and has the rational rank $m$. The residue field is finite over $k$ by (F4), so it is $k$. So the only content of (UP$_m$) is the existence of a rational coordinate system of $\mathbb{F}(c^{1/p})$.
 
@@ -623,7 +623,7 @@ In (UP$_m$) the field $\mathbb{F}(c^{1/p})$ is already complete, by (F1). By (R1
 
 Status: a claim with a written proof. This is Theorem 6.11.10. Part 4 depends on Theorem 7.4.19, and so on the quoted Theorems 7.4.13 and 7.4.14 and on the facts (A1) to (A6). Parts 1 to 3 do not depend on it. The proof of Theorem 6.11.10 had one line by line check inside the project by a reader of the project who did not write it, and the repairs of that check, made in Chapter 6, are kept in the proof below. The proof of part 4 through Lemma 7.4.21, part 2, is new in this text (Remark 7.4.34). This text had no check by a second person. No outside expert has read it.
 
-This statement is not in Lean.
+Lean: part 4, for the wild fields with $d = m + 1$, is the named hypothesis `Singularity.T3Assembly.HRLargeOfStep p r` (in progress, tamnd/singularity-lean#673, not merged). With the named hypothesis `Singularity.T3Assembly.HRSmall p r` for $d \le m$, it gives HR for each wild field (`Singularity.T3Assembly.hrWild_of_hrSmall_of_hrLarge`). Parts 1 to 3 are not in Lean.
 
 The idea. By Theorem 7.4.9, HR for a field with $d = m + 1$ is the same as the rationality of its completion. So a step $L \subseteq L(w)$ in the Setting is the step $\hat L \subseteq \hat L(w)$ of complete fields, and this is (UP$_m$). For part 1, Lemma 7.4.10 moves any instance of (UP$_m$) to a rational function field. For part 4, we climb the tower of Lemma 7.4.21 from the field $E_{n_0}$ of Theorem 7.4.19, one link at a time.
 
@@ -664,7 +664,7 @@ For the estimates we fix a rational coordinate system $\zeta = (T, X_1, \dots, X
 
 Status: a claim with a written proof. This is Proposition 6.11.11. Part 5 depends on Proposition 3.50.7 and Lemma 3.50.10, and so on Theorem 3.47.2 with its cited input. When $\Gamma$ is not finitely generated, the step from HR to a good ring in Proposition 3.50.7 uses Theorem 3.47.2 in case (a), and this case has no support in the literature that the project knows. The other parts do not use Section 3.50. The proof of Proposition 6.11.11 had one line by line check inside the project by a reader of the project who did not write it, and the repair of that check, made in Chapter 6, is kept in the proof below. This text had no check by a second person. No outside expert has read it.
 
-This statement is not in Lean.
+Lean: in the form with $\mathbb{F}^p(c)$: `Singularity.IsGoodElement k v p m c` says that $c$ is good, by `Singularity.T3StepCriterion.isGoodElement_iff`. Part 1 is `Singularity.T3StepCriterion.isGoodElement_algEquiv_iff`. Part 3 is `Singularity.T3StepCriterion.adjoin_eq_adjoin_iff` (the equality of the fields), `Singularity.isGoodElement_iff_of_pthPowerAdjoin_eq` and `Singularity.isGoodElement_pow_mul_add_pow_iff`. Part 4 is `Singularity.T3StepCriterion.isGoodElement_coordinate`, with the hypothesis that the coordinate is not a $p$-th power. All are on `main` (tamnd/singularity-lean#690 for the module `T3StepCriterion`). Parts 2, 5 and 6 are not in Lean.
 
 The idea. Goodness is a property of the valued field $\mathbb{F}(c^{1/p})$ over $k$. So it is kept by automorphisms of $\mathbb{F}$ (part 1), and it depends only on the field $\mathbb{F}^p(c)$ (part 3). By Lemma 7.4.10 the automorphisms move $c$ to every point of a small ball, so goodness is locally constant (part 2). A coordinate is good because its $p$-th root gives a new coordinate (part 4). A value outside $p\Gamma$ makes the step ramified, and then Section 3.50 applies (part 5). Part 6 is the Taylor bound of Lemma 7.4.4 applied to the first derivative along $c$.
 
@@ -691,7 +691,7 @@ The distance of $c$ to the closed set $\mathbb{F}^p$ is $\operatorname{dist}(c, 
 
 Status: a claim with a written proof. This is Lemma 6.11.12. Part 2 depends on Proposition 7.4.28, part 5, and has its status. The proof of Lemma 6.11.12 had one line by line check inside the project by a reader of the project who did not write it, and no false step was found. This text had no check by a second person. No outside expert has read it.
 
-This statement is not in Lean.
+Lean: `Singularity.T3StepCriterion.valuation_sub_pow_le` (part 2 without the claim that $c$ is good), `Singularity.T3StepCriterion.exists_valuation_sub_pow_lt` (part 3) and `Singularity.T3StepCriterion.forall_valuation_sub_pow_le_iff` (the supremum is attained at $b$ if and only if $\nu(c - b^p) \notin p\Gamma$), tamnd/singularity-lean#690, on `main`. The Lean statements use a multiplicative valuation, so each inequality is reversed there. Part 1, part 4 and the claim of part 2 that $c$ is good are not in Lean.
 
 The idea. Two values, one in $p\Gamma$ and one outside it, are different, so the smaller one wins. This gives part 2. If the value is in $p\Gamma$, the leading term of $c - b^p$ is a $p$-th power times a constant, and the constant is a $p$-th power in $k$. Subtracting it improves $b$. This gives part 3.
 
@@ -721,7 +721,7 @@ $$\text{HR}(L') \iff g \in \mathcal{G}(\hat L).$$
 
 Status: a claim with a written proof, no check by a second person. New in this text. Parts 1 and 2 sharpen the proof of Theorem 7.4.27, part 2, to an equivalence. Part 3 is new. The ramified case of part 4 depends on Proposition 3.50.7 and Lemma 3.50.10, and so on Theorem 3.47.2 with its cited input. Parts 1 to 3 and the immediate case of part 4 do not depend on Section 3.50. No outside expert has read it.
 
-This statement is not in Lean.
+Lean: only the first claim of part 4, that $[\Gamma_{L'} : \Gamma_L]$ is $1$ or $p$, in the general form of Volume 5, Lemma 4.6.4, part 2: `Singularity.relIndex_valueGroup_eq_one_or_eq` (on `main`). The rest is not in Lean.
 
 The idea. Part 1 is Theorem 7.4.9 applied to both $L$ and $L'$: HR is the rationality of the completion, and the completion of $L'$ is $\hat L(g^{1/p})$. Part 2 applies part 1 to the links of Lemma 7.4.21, part 2. For part 3 we build a field $F'$ from $c$ by Lemma 7.4.10, part 4. We choose the coordinates such that $c$ is not in $\mathbb{F}^p(X)$, and we choose the approximation $g_0$ of $c$ so close that $g_0$ is not in $\mathbb{F}^p(X)$ either. Then $X$ together with $g_0$ is a $p$-basis, and the first level of the tower of $F' = R(g_0^{1/p})$ is $R$ itself. Part 4 splits by the value group: a new value gives the ramified radical step of Section 3.50, and no new value gives the immediate case of Lemma 7.4.29.
 
