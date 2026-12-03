@@ -54,7 +54,7 @@ This has a value at least $\eta - D(\lambda - \gamma_r)$, which is positive for 
 
 Status: a result of this project, with cited input [Kap42, Theorem 3] and [Kuh10, Theorem 1.1] through Lemmas 4.2.25 to 4.2.27. The proof is new, and it is not yet in a journal.
 
-This statement is not in Lean.
+In Lean: `Singularity.exists_auxiliary_root_of_tie` (`Singularity/Valuation/T1TieTheorem.lean`, #516). It states the root $X$ over a henselian base with a section $\iota$ of the residue map, in the normalized form $X^p - X = (m\,\iota(c))^{-1}(f(t) - f(a))$, where $m$ has the value $\beta_1 + \lambda$. The Lean statement does not restrict the base to $K$ or $K'$.
 
 ### Ties that contain the index 1
 

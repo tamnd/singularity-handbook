@@ -300,7 +300,8 @@ So, for $p$ prime, Target T1 depends in Lean on two named hypotheses, and on not
 | Theorem 4.4.2 (Remark 4.8.21) | `tieRootObstruction_holds`, `tieValue_holds` | `T1OddPart` (#620) | proved in main |
 | $B = k(z)^h$ is the union base of the Laurent monomials | `unionBase_monomialHom`, `injective_valuation_monomialHom` | `T1OddPart` (#620) | proved in main |
 | Theorem 5.7.15, part 1, with Lemmas 5.7.12 to 5.7.14 | `exists_one_lt_le_valuation`, `tieOddDistance_unionBase` | `T2TieOddDistance` (#616) | proved in main |
-| Lemma 4.4.1 | `tie_value_mem_pGroup` | `T1TieValue` (#595) | proved in main |
+| Lemma 4.4.1 | `exists_auxiliary_root_of_tie` | `T1TieTheorem` (#516) | proved in main |
+| Theorem 4.4.2 from Lemma 4.4.1 and Steps 5 and 6 | `tie_value_mem_pGroup` | `T1TieTheorem` (#516), `T1TieLink` | proved in main from `TieObstruction` |
 | Theorem 4.4.4, $\delta \notin \Gamma_B$ (Proposition 4.8.18) | `dominanceOffValue_of_cases` | `T1DominanceOffValue` (#587) | proved in main from three statements |
 | Theorem 4.4.4, $\delta \notin \Gamma_B$ (Proposition 4.8.18) | `dominanceOffValue_of_caseOne_of_subCaseTwoB` | `T1DominanceOffCases` (#613) | proved in main from `CaseOneDichotomy` and `SubCaseTwoB` |
 | Theorem 4.4.4, $\delta \notin \Gamma_B$ (Proposition 4.8.18) | `dominanceOffValue_of_caseOne` | `T1SubCaseTwoB` (#623) | proved in main from `CaseOneDichotomy` |
