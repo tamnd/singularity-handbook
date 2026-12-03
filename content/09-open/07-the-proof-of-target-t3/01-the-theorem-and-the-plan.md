@@ -1,0 +1,173 @@
+---
+title: The theorem and the plan
+nodes: []
+sources: [Tem13, KK05, CP19, CJS20, Kuh10, Ful93, Kuh-book, Mat, Har, Lan02, Gir83]
+status: drafted
+drafted_by: writer
+reviewed_by: []
+---
+## The theorem and the plan
+
+This section states Target T3 and the main conditional theorem of the chapter, Theorem 7.1.3. It lists each input of the proof with its source and its status, and it gives the plan of the proof. The section proves no new mathematics. Its proofs put together results of Chapters 3, 5 and 6 and of Section 7.2.
+
+### Why a conditional theorem
+
+Chapters 4 and 5 prove local uniformization for two classes of fields of corank one. Both proofs need monomials $x_1, \dots, x_m$ in $F$ whose values generate a subgroup $\Gamma_0$ of $\Gamma_F$ such that each element of $\Gamma_F/\Gamma_0$ has an order prime to $p$. In the wild case no such monomials exist (Lemma 7.2.1). So the value group alone does not give a good base field, and Chapter 6 uses the completion $\hat F$ instead. The main invariant is the $p$-degree $[\hat F : \hat F^p] = p^d$.
+
+When $d \le m$, the completion is "small", and Chapter 6 proves HR($F$) without any open hypothesis (Theorem 6.8.3). When $d = m + 1$, the completion is as large as it can be, and the proof needs one more statement, the step by a $p$-th root (UP). Chapter 6 proves that (UP) is not only sufficient but also necessary (Theorem 6.11.10, part 3). So (UP) is the exact open point of Target T3, and this chapter states Target T3 in the form "(UP) gives Target T3". We do not know a proof of (UP) for $m \ge 3$.
+
+### Setting and notation
+
+**Definition 7.1.1 (the Setting, HR, M and the invariants).** Let $k$ be an algebraically closed field of characteristic $p > 0$, and let $m \ge 1$. A valued field $(F, \nu)$ is *in the Setting* (Section 3.50) if $F$ is a function field over $k$ with $\operatorname{trdeg}_kF = m + 1$, the valuation $\nu$ is trivial on $k$ and has rank one, so that its values are real numbers, the value group $\Gamma_F$ has the rational rank $m$, and the residue field is $k$. For such a field we use this notation.
+
+1. $\hat F$ is the completion of $F$, and $F^h$ is a henselization of $F$. We take $F^h$ inside $\hat F$, which is possible because $\hat F$ is henselian (Section 3.45, fact (b)).
+2. $s = \dim_{\mathbb{F}_p}\Gamma_F/p\Gamma_F$. The field is *tame* if $s = m$ and *wild* if $s < m$.
+3. $d$ is the integer with $[\hat F : \hat F^p] = p^d$. Lemma 7.2.3 shows that $d$ exists and that $s \le d \le m + 1$. We write $d(F)$ when we need to name the field.
+4. HR($F$) is statement 3 of Proposition 3.50.7: there are $x_1, \dots, x_m, t \in F$ such that $\nu(x_1), \dots, \nu(x_m)$ are linearly independent over $\mathbb{Q}$ and $k(x, t) \subseteq F \subseteq k(x, t)^h$. The second inclusion means that there is an embedding of $F$ in $k(x, t)^h$ over $k(x, t)$ that respects the valuations.
+5. M($F$) is the property of Definition 3.45.3: from each state of $F$ we can reach, by the moves of Section 3.45, a state in which a given finite set of elements is totally ordered by divisibility.
+
+This statement is not in Lean.
+
+The letters HR stand for "henselian rational": the henselization of $F$ is the henselization of a rational function field $k(x, t)$ whose first $m$ generators carry the full rational rank. The property M is the form of local uniformization that Chapter 3 uses. By Lemma 3.45.6, M($F$) gives local uniformization of $\nu$ on $F$.
+
+The tame case is Theorem 5.1.1. The wild case is the case of this chapter. The invariant $d$ does not depend on choices, because the completion is unique up to a unique isomorphism of valued fields over $F$.
+
+**Definition 7.1.2 (Target T3 and the step by a $p$-th root).** Let $m \ge 1$.
+
+1. *Target T3 for $m$*, written T3($m$), is this statement: for each $(F, \nu)$ in the Setting with the rational rank $m$ and $s < m$, M($F$) holds, and $\nu$ has local uniformization on $F$. Problem 6.1.2 is T3($m$) for $m \ge 3$.
+2. A *rational complete field of rational rank $m$* (Definition 6.11.7) is a complete valued field $(\mathbb{F}, \nu)$ that contains $k$, with a valuation of rank one that is trivial on $k$, with the residue field $k$ and a value group of rational rank $m$, such that there are $T, X_1, \dots, X_m \in \mathbb{F}$, algebraically independent over $k$, with $\nu(X_1), \dots, \nu(X_m)$ linearly independent over $\mathbb{Q}$ and $k(T, X)$ dense in $\mathbb{F}$. It is *of the analytic regime* if $[\mathbb{F} : \mathbb{F}^p] = p^{m+1}$.
+3. *The step by a $p$-th root for $m$*, written (UP$_m$), is this statement: for each rational complete field $\mathbb{F}$ of rational rank $m$ of the analytic regime and each $c \in \mathbb{F}$ with $c \notin \mathbb{F}^p$, the field $\mathbb{F}(c^{1/p})$ is a rational complete field of rational rank $m$.
+
+This statement is not in Lean.
+
+Section 6.11 writes (UP) for (UP$_m$), and it uses the letter $s$ for the element $c$. Here $s$ is the invariant of the value group, so we write $c$.
+
+We explain (UP$_m$) in words. A rational complete field is the completion of a rational function field $k(T, X)$ with a valuation of the Setting. The step asks that a purely inseparable extension of degree $p$ of such a completion is again such a completion. The field $\mathbb{F}(c^{1/p})$ is complete, and its valuation, value group and residue field behave well (Lemma 6.11.1). The hard part is to find new coordinates $T', X'$ in $\mathbb{F}(c^{1/p})$ that generate a dense subfield. The old field $\mathbb{F}$ is closed in $\mathbb{F}(c^{1/p})$ and not dense in it, so the old coordinates do not help.
+
+### The theorem
+
+**Theorem 7.1.3 (Target T3 from the step by a $p$-th root).** Let $m \ge 1$, and let $(F, \nu)$ be in the Setting with the rational rank $m$.
+
+1. If $d \le m$, then HR($F$) holds.
+2. Assume (UP$_m$). Then HR($F$) holds.
+3. If HR($F$) holds, then M($F$) holds, and $\nu$ has local uniformization on $F$.
+4. If HR($L$) holds for each $(L, \nu)$ in the Setting with the rational rank $m$, then (UP$_m$) holds.
+
+In particular, (UP$_m$) gives T3($m$).
+
+Status: an assembly of results of this project. It adds no new step. Part 1 is Theorem 6.8.3, a claim with a written proof. Part 2 is Theorem 6.11.10, part 4, a claim with a written proof, and it depends on Theorem 6.9.9, which quotes [Tem13, Theorem 3.2.6] and [KK05, Theorem 3.4]. Part 3 is Proposition 3.50.7 with Lemma 3.45.6, a result of this project with cited input (Theorem 3.47.2, with [Kuh10, Theorem 1.1], [Nar21], [NN, Section 7], [Ful93, Section 2.6] and [Har, Chapter I, Theorem 1.8A]); when $\Gamma_F$ is not finitely generated, case (a) of Theorem 3.47.2 has no literature support known to the project. Part 4 is Theorem 6.11.10, part 3. No outside expert has read these proofs. The hypothesis (UP$_m$) is open for each $m \ge 3$ (Problem 6.11.13), so the last line does not prove T3($m$) for any $m \ge 3$.
+
+This statement is not in Lean.
+
+The idea. HR($F$) is the central property. It says that the henselization of $F$ is the henselization of a rational function field. Part 3 turns HR into M by the results of Chapter 3. So it is enough to prove HR($F$). The proof splits by $d$. If $d \le m$, Chapter 6 proves HR directly. If $d = m + 1$, we go down from $F$ to a subfield $L_0$ for which HR is known, and then up again from $L_0$ to $F$ by steps of degree $p$. Each step up needs (UP$_m$).
+
+*Proof.* (1) This is Theorem 6.8.3. It gives $x \in F^m$ with values that are linearly independent over $\mathbb{Q}$ and $t' \in F$ such that $F$ embeds in $k(x, t')^h$ over $k(x, t')$, respecting the valuations. This is HR($F$).
+
+(2) This is Theorem 6.11.10, part 4. Its proof uses Theorem 6.9.9 only through its statement, and it uses part 1 when $d \le m$. We recall the three steps when $d = m + 1$. Step 1: Let $z$ be a $p$-basis of $F$ (fact (F3) of Section 7.2). Multiply $z_1, \dots, z_m$ by suitable $p$-th powers of elements of $F$. This gives a $p$-basis $(x, t)$ of $F$ such that the values of $x_1, \dots, x_m$ are linearly independent over $\mathbb{Q}$. Then $F | k(x)$ is separable. Step 2: Theorem 6.9.9 gives $n_0 \ge 0$ such that HR($L_0$) holds for the subfield $L_0 = k(x).F^{p^{n_0}}$ that $x$ and $F^{p^{n_0}}$ generate. Step 3: There is a tower $L_0 = M_0 \subseteq M_1 \subseteq \dots \subseteq M_q = F$ with $M_l = M_{l-1}(u_l)$ and $u_l^p \in M_{l-1}$, so each step has the degree $1$ or $p$. Each $M_l$ is in the Setting, and $F$ is finite over it, so $d(M_l) = d(F) = m + 1$ (Lemma 6.11.1). Theorem 6.11.10, part 2, which uses (UP$_m$), moves HR from $M_{l-1}$ to $M_l$. After $q$ steps we get HR($F$).
+
+(3) HR($F$) is statement 3 of Proposition 3.50.7. That proposition gives statement 1, which is M($F$). Lemma 3.45.6 gives local uniformization.
+
+(4) This is Theorem 6.11.10, part 3. The idea: by Theorem 6.11.10, part 1, (UP$_m$) is equivalent to the same statement for rational function fields $R = k(y, T)$ with $d(R) = m + 1$, and that statement asks HR for the fields $R(c^{1/p})$, which are in the Setting.
+
+The last claim: let $(F, \nu)$ be in the Setting with $s < m$. Part 2 gives HR($F$), and part 3 gives M($F$) and local uniformization. $\square$
+
+Part 1 is the only part without an open hypothesis or a converse. It covers the fields with $d \le m$, among them all fields with $F \subseteq C_z$ for some $z \in F^m$ (Corollary 7.2.18). Theorem 6.8.3 does not ask $s < m$, so part 1 holds in the tame case too.
+
+**Remark 7.1.4 (the known cases of (UP$_m$)).**
+
+1. Let $m \le 2$. Then $\operatorname{trdeg}_kF \le 3$, and Theorem 3.48.7 gives M($F$) for each field of the Setting. Proposition 3.50.7 gives HR($F$), and Theorem 7.1.3, part 4, gives (UP$_m$). So T3($m$) and (UP$_m$) hold for $m = 1$ and $m = 2$, with the status of Theorem 3.48.7: a result of this project that depends on [CP19, Theorem 1.1] and [CJS20, Corollary 0.4].
+2. For $m = 1$ there is a second route. Section 6.13 proves (UP$_1$) by a derivation and the normal form of Giraud (Corollary 6.13.10). That proof uses the readings (G1) to (G4) of [Gir83] that Section 6.13 states.
+3. For $m \ge 3$, (UP$_m$) is open (Problem 6.11.13), and so is T3($m$). Sections 6.11 to 6.32 prove (UP$_m$) for many special elements $c$ and give equivalent forms of it. They do not prove it in general.
+4. By Theorem 7.1.3, part 1, and Theorem 5.1.1, HR($F$) is open only for the fields with $s < m$ and $d = m + 1$ (Remark 6.11.14, part 1). Such fields exist for each $m$: Corollary 6.10.17 gives a field with $s = m - 1$ and $d = m + 1$. That field is a rational function field, so HR holds for it trivially. Chapter 6 gives no field with $s < m$ and $d = m + 1$ for which HR fails.
+
+Status: a consequence of the results it names, with their status. Part 4, last sentence, reports what the project knows, and it is not a theorem.
+
+This statement is not in Lean.
+
+**Corollary 7.1.5 (Target T3 is equivalent to the step by a $p$-th root).** Let $m \ge 1$. Then T3($m$) holds if and only if (UP$_m$) holds.
+
+Status: a claim with a written proof, from Theorem 7.1.3, Theorem 5.1.1 and Proposition 3.50.7, with their status. The direction from (UP$_m$) to T3($m$) depends on Theorem 6.9.9. The other direction depends on Theorem 5.1.1, the tame case, which is a claim of the project that no outside expert has read. Both directions are open for $m \ge 3$, because neither side is known.
+
+This statement is not in Lean.
+
+*Proof.* If (UP$_m$) holds, then Theorem 7.1.3 gives T3($m$).
+
+Conversely, assume T3($m$). Let $(L, \nu)$ be in the Setting with the rational rank $m$. If $L$ is wild, then T3($m$) gives M($L$). If $L$ is tame, then Theorem 5.1.1 gives M($L$). In both cases Proposition 3.50.7 gives HR($L$). Here we use only the steps from statement 1 to statement 2 and from statement 2 to statement 3 of that proposition (Lemma 3.50.6 and Proposition 3.50.5), and not Theorem 3.47.2. So HR($L$) holds for each field of the Setting with the rational rank $m$, and Theorem 7.1.3, part 4, gives (UP$_m$). $\square$
+
+So the step by a $p$-th root is not a technical device of one proof. Each proof of Target T3 for a given $m$ gives (UP$_m$).
+
+**Remark 7.1.6 (the form in Lean).** In tamnd/singularity-lean the statement T3 is the proposition `Singularity.LocalUniformizationWildCorankOne`, and (UP) is the proposition `Singularity.StepByPthRootProblem`. Both are stated and open, and neither has a proof. The Lean form of Theorem 7.1.3, with the inputs of the table below as named hypotheses, is the work of tamnd/singularity-lean#673. It is not done.
+
+Status: a report on the Lean project at the time of writing.
+
+This statement is not in Lean.
+
+### The inputs and their status
+
+The table lists each input of Theorem 7.1.3 and of Section 7.2. The column "status" has three values. "Proved in this volume" means a written proof in this volume, which is a claim of the project and has had no outside reader unless the statement says otherwise. "Quoted" means a result of the literature that we cite and do not prove; the source is given. "Open" means that no proof is known.
+
+| Input | Where | Used in | Status |
+|---|---|---|---|
+| M gives local uniformization | Lemma 3.45.6 | Theorem 7.1.3, part 3 | proved in this volume |
+| M, good ring and HR are equivalent | Proposition 3.50.7 | Theorem 7.1.3, part 3; Corollary 7.1.5 | proved in this volume, with cited input through Theorem 3.47.2 (below) |
+| M for the rational subfield $k(x, t)$ | Theorem 3.47.2, part 3 | Proposition 3.50.7, step from 3 to 1 | proved in this volume, with cited input [Kuh10, Theorem 1.1], [Nar21], [NN, Section 7], [Ful93, Section 2.6], [Har, Chapter I, Theorem 1.8A]; case (a) has no literature support known to the project |
+| M goes up inside the henselization | Lemma 3.45.8 | Proposition 3.50.7, step from 3 to 1 | proved in this volume |
+| Henselizations inside a henselian field | Lemma 3.52.1 | Section 7.2 | proved in this volume (known) |
+| Perturbation of generators | Theorem 3.52.6, Lemmas 3.52.9 and 3.52.10 | Section 7.2 | proved in this volume |
+| The case $d \le m$ | Theorem 6.8.3, with Lemma 6.8.2, Proposition 6.6.5 and Theorem 6.6.3 | Theorem 7.1.3, part 1 | proved in this volume |
+| Bounds $s \le d \le m + 1$ | Lemma 7.2.3 (Lemma 6.1.3) | the whole chapter | proved in this chapter |
+| The analytic bound and $d$ | Theorem 7.2.15 (Theorem 6.8.12) | Corollaries 7.2.16 and 7.2.18 | proved in this chapter |
+| The closure bounds $d$ | Theorem 7.2.12, Corollary 7.2.13 (Theorem 6.8.9, Corollary 6.8.10) | Theorem 7.2.15, Corollary 7.2.18 | proved in this chapter |
+| HR after a purely inseparable extension of the base | Theorem 6.9.9 | Theorem 7.1.3, part 2 | proved in this volume, with quoted input [Tem13, Theorem 3.2.6] and [KK05, Theorem 3.4] (Theorems 6.9.2 and 6.9.4) and the standard facts (A1) to (A6) of Section 6.9 |
+| The completion decides HR | Theorem 6.11.8 | Theorem 6.11.10 | proved in this volume |
+| (UP) and HR | Theorem 6.11.10, parts 1 to 4 | Theorem 7.1.3, parts 2 and 4 | proved in this volume; part 4 depends on Theorem 6.9.9 |
+| The tame case | Theorem 5.1.1 | Corollary 7.1.5; Remark 7.1.4 | proved in this volume |
+| Monomialization in transcendence degree at most 3 | Theorem 3.48.7 | Remark 7.1.4, part 1 | proved in this volume, with quoted input [CP19, Theorem 1.1] and [CJS20, Corollary 0.4] |
+| (UP$_1$) by the normal form of Giraud | Corollary 6.13.10 | Remark 7.1.4, part 2 | proved in this volume, under the readings (G1) to (G4) of [Gir83] |
+| (UP$_m$) for $m \ge 3$ | Problem 6.11.13 | Theorem 7.1.3, part 2 | open |
+| Completions, henselizations, the fundamental inequality, algebraic closures | facts (F1) to (F6) of Section 7.2 | Section 7.2 | quoted [Kuh-book] |
+| $p$-bases of function fields | Lemma 3.55.5 | Section 7.2 | proved in this volume, from [Mat, Section 26] and [Har, Chapter II, Theorem 8.6A] |
+| The criterion of MacLane | [Mat, Section 26] | Corollary 7.2.18 | quoted |
+| Equivalence of norms over a complete field | Bourbaki, Topological Vector Spaces, Chapter I, Section 2, Theorem 2 | Lemma 7.2.7 | quoted |
+| The trace, the restriction of Galois groups, linear disjointness | [Lan02, Chapters VI and VIII] | Lemma 7.2.10, Proposition 7.2.11, Corollary 7.2.18 | quoted |
+
+### The plan
+
+The proof of Target T3 that this chapter writes has three layers.
+
+1. From HR to local uniformization. HR($F$) gives M($F$) by Proposition 3.50.7, and M($F$) gives local uniformization by Lemma 3.45.6. This layer is in Chapter 3. This chapter does not write it again.
+2. The completion. The invariant $d$ splits the fields of the Setting into two classes. Section 7.2 proves $s \le d \le m + 1$, and it gives five equivalent forms of $d \le m$: for instance, $d \le m$ exactly when $\hat F$ is not separable over $F$, and exactly when $F$ lies in the closure of the algebraic closure of a subfield $k(z)$ with $m$ generators. When $d = m + 1$ it gives a tool: each transcendence basis of $F^h$ over $k$ is analytically bounded, so it can be moved a little without a change of the henselization (Theorem 7.2.15 and Corollary 7.2.16).
+3. The two cases. When $d \le m$, Theorem 6.8.3 proves HR($F$). When $d = m + 1$, Theorem 6.9.9 proves HR for the subfield $L_0 = k(x).F^{p^{n_0}}$, and the tower $L_0 = M_0 \subseteq \dots \subseteq M_q = F$ of steps of degree $p$ carries HR up to $F$. Each step uses Theorem 6.11.8: when $d = m + 1$, HR($M$) holds exactly when $\hat M$ is a rational complete field. So a step from $M_{l-1}$ to $M_l$ is exactly an instance of (UP$_m$) for $\mathbb{F} = \hat M_{l-1}$. This is the open point.
+
+The dependence is this. Section 7.2 uses only Chapter 3 and the quoted facts. Layer 3 uses Section 7.2, Theorem 6.8.3, Theorem 6.9.9 and Section 6.11.
+
+### What this section does not prove
+
+- It does not prove (UP$_m$) for any $m \ge 3$. Problem 6.11.13 is open.
+- It does not prove Target T3 for any $m \ge 3$. Theorem 7.1.3 and Corollary 7.1.5 are conditional on (UP$_m$).
+- It does not prove local uniformization in characteristic $p$ in dimension 4 or more, and it does not prove $\mathrm{Res}(p, 4)$. A proof of T3($3$) would cover only the wild part of the cell $(3, 1)$ of the table of Section 2.7. The kernel K3 (Conjecture 2.7.12) and the patching statement of Section 2.9 would stay open.
+- It does not remove the cited input of Proposition 3.50.7. M($F$) in Theorem 7.1.3, part 3, depends on Theorem 3.47.2, and in case (a) that theorem has no literature support known to the project.
+- It does not check Theorem 6.9.9 or its quoted input again.
+
+### Status
+
+- Theorem 7.1.3 and Corollary 7.1.5 are assemblies of results of this project. They add no new step. Remark 7.1.4 is a consequence of the results it names. Remark 7.1.6 is a report.
+- These statements are new in this text and had no check by a second person. No outside expert has read them.
+- Nothing in this section is in Lean.
+
+### Notes and references
+
+Theorem 7.1.3 collects Theorem 6.8.3, Theorem 6.11.10 and Proposition 3.50.7. The idea to reduce henselian rationality to a statement on completions, and to treat purely inseparable steps one at a time, is close to the work of Kuhlmann on henselian rationality and of Temkin on inseparable local uniformization. We did not compare the reduction with their proofs line by line.
+
+- [Tem13] M. Temkin, Inseparable local uniformization, J. Algebra 373 (2013), 65-119. Used: Theorem 3.2.6, through Theorem 6.9.2 in Theorem 6.9.9.
+- [KK05] H. Knaf and F.-V. Kuhlmann, Abhyankar places admit local uniformization in any characteristic, Ann. Sci. École Norm. Sup. (4) 38 (2005), 833-846. Used: Theorem 3.4, through Theorem 6.9.4 in Theorem 6.9.9.
+- [CP19] V. Cossart and O. Piltant, Resolution of singularities of arithmetical threefolds, J. Algebra 529 (2019), 268-535. Used: Theorem 1.1, through Theorem 3.48.7 in Remark 7.1.4.
+- [CJS20] V. Cossart, U. Jannsen and S. Saito, Desingularization: invariants and strategy, Lecture Notes in Math. 2270, Springer, 2020. Used: Corollary 0.4, through Theorem 3.48.7 in Remark 7.1.4.
+- [Kuh10] F.-V. Kuhlmann, Elimination of ramification I: the generalized stability theorem, Trans. Amer. Math. Soc. 362 (2010), 5697-5727. Used: Theorem 1.1, through Theorem 3.47.2 and Proposition 3.50.7.
+- [Ful93] W. Fulton, Introduction to toric varieties, Annals of Mathematics Studies 131, Princeton University Press, 1993. Used: Section 2.6, through Theorem 3.47.2.
+- [Har] R. Hartshorne, Algebraic Geometry, Springer, 1977. Used: Chapter I, Theorem 1.8A, through Theorem 3.47.2, and Chapter II, Theorem 8.6A, through Lemma 3.55.5.
+- [Gir83] J. Giraud, Condition de Jung pour les revêtements radiciels de hauteur un, in: Algebraic Geometry (Tokyo/Kyoto 1982), Lecture Notes in Math. 1016, Springer, 1983, 313-333. Used: through the readings (G1) to (G4) of Section 6.13, in Remark 7.1.4, part 2.
+- [Kuh-book] F.-V. Kuhlmann, Valuation Theory, book in preparation. Used: the facts (F1) to (F6).
+- [Mat] H. Matsumura, Commutative Ring Theory, Cambridge University Press, 1986. Used: Section 26 ($p$-bases and the criterion of MacLane).
+- [Lan02] S. Lang, Algebra, revised third edition, Springer, 2002. Used: Chapter VI (Galois theory and the trace) and Chapter VIII (linear disjointness).
+- The papers [Nar21] and [NN] are cited through Theorem 3.47.2, as Section 3.47 cites them.
