@@ -1,7 +1,7 @@
 ---
 title: Solutions to the exercises
 nodes: []
-sources: [AM69, Mat, Kuh-book]
+sources: [AM69, Mat, Kuh-book, Kap42]
 status: drafted
 drafted_by: writer
 reviewed_by: []
@@ -488,9 +488,21 @@ Its value is $pi_1 > pi_0$. Both terms of $P$ have the value $pi_0$, as Proposit
 
 **Solution to Exercise 11.14.4.** Let $(F, \nu)$ be a rational arc pair with $r = 1$. By Proposition 11.14.14, $\Gamma_F = \mathbb{Z}\gamma_1 \cong \mathbb{Z}$. So Theorem 11.14.12 gives $\mathrm{MJ}(F, \nu)$, that is, $\mathrm{MJ}$ for each field $M$ with $k \subseteq M \subseteq F$ and $[F : M] < \infty$. Proposition 11.14.14 gives the arc chart $k[x, z]_{(x, z)}$ of $F$, and so $\mathrm{MJ}$ only for $M = F$. For a subfield $M \ne F$ the value group $\Gamma_M$ is $\mathbb{Z}\gamma'$ for some $\gamma' > 0$, by Proposition 11.2.5, part 2. The proof of Theorem 11.14.12 builds an arc chart of $M$ from an element $t \in M$ with $\nu(t) = \gamma'$ and the $t$-adic expansion. It does not need an arc chart of $F$. $\square$
 
+### Exercises of Section 11.15
+
+**Solution to Exercise 11.15.1.** The map $a + b\sqrt{2} \mapsto a - b\sqrt{2}$ with $a, b \in \mathbb{Q}$ is a field automorphism of $\mathbb{Q}(\sqrt{2})$. It maps $(1 + \sqrt{2})^j = P_j + Q_j\sqrt{2}$ to $(1 - \sqrt{2})^j = P_j - Q_j\sqrt{2}$. So $(\sqrt{2} - 1)^j = (-1)^j(1 - \sqrt{2})^j = (-1)^j(P_j - Q_j\sqrt{2})$. With $\alpha_j = (1 - (-1)^jP_j, (-1)^jQ_j)$ and $\gamma = (1, \sqrt{2})$,
+$$\alpha_j \cdot \gamma = 1 - (-1)^jP_j + (-1)^jQ_j\sqrt{2} = 1 - (-1)^j(P_j - Q_j\sqrt{2}) = 1 - (\sqrt{2} - 1)^j.$$
+From $(1 + \sqrt{2})^{j+1} = (P_j + Q_j\sqrt{2})(1 + \sqrt{2})$ we get $P_{j+1} = P_j + 2Q_j$ and $Q_{j+1} = P_j + Q_j$, with $(P_1, Q_1) = (1, 1)$. This gives $(3, 2)$, $(7, 5)$ and $(17, 12)$. So $\alpha_1 = (2, -1)$, $\alpha_2 = (-2, 2)$, $\alpha_3 = (8, -5)$ and $\alpha_4 = (-16, 12)$. The powers are $\sqrt{2} - 1$, $3 - 2\sqrt{2}$, $5\sqrt{2} - 7$ and $17 - 12\sqrt{2}$, so $w_1 = 2 - \sqrt{2}$, $w_2 = 2\sqrt{2} - 2$, $w_3 = 8 - 5\sqrt{2}$ and $w_4 = 12\sqrt{2} - 16$. With $\sqrt{2} \approx 1.414214$ the approximate values are $0.58579$, $0.82843$, $0.92893$ and $0.97056$. Since $0 < \sqrt{2} - 1 < 1$, the powers $(\sqrt{2} - 1)^j$ decrease strictly to $0$, so the $w_j$ increase strictly to $1$. $\square$
+
+**Solution to Exercise 11.15.2.** We have $x^{\alpha_2} = x_1^{-2}x_2^2$ and $\psi_1 = x_1^2/x_2$, so $a = (z - \psi_1)/x^{\alpha_2}$. Since $z - \psi_1 = x^{\alpha_2} + (z - \psi_2)$, we get $a - 1 = (z - \psi_2)/x^{\alpha_2}$. By Theorem 11.15.7, part 1, $\nu(z - \psi_2) = w_3 = 8 - 5\sqrt{2}$, and $\nu(x^{\alpha_2}) = w_2 = 2\sqrt{2} - 2$. So $\nu(a - 1) = 8 - 5\sqrt{2} - 2\sqrt{2} + 2 = 10 - 7\sqrt{2}$. Since $7\sqrt{2} < 10$ (because $98 < 100$), this value is positive, about $0.1005$. So $\nu(a) = \nu(1) = 0$, and the residue of $a$ is $1$. $\square$
+
+**Solution to Exercise 11.15.3.** The field $k$ is perfect, so $F^q = k(x_1^q, \dots, x_r^q, z^q)$. Each generator of $F$ has its $q$-th power in $F^q$, so $F/F^q$ is algebraic and finitely generated, and it is finite. By Proposition 11.2.5, part 1, $(F^q, \nu) \in \mathcal{C}(r + 1, k)$ with the same $s = 1$. In $L = F^q$ take the elements $x_i^q$ and the same vectors $\alpha_j$. Then $\nu((x^q)^{\alpha_j}) = qw_j$, and these values increase strictly to $q\Lambda < \infty$. The map $h \mapsto h^q$ is additive in characteristic $p$, so $\sum_{j \le N}(x^q)^{\alpha_j} = \psi_N^q$, and $\nu(z^q - \psi_N^q) = \nu((z - \psi_N)^q) = qw_{N+1} > qw_N$. So Lemma 11.15.5 applies to $L = F^q$ with $z^q$ in place of $z$, and $F^q$ has no valued embedding into any $S_{\gamma'}$. By Corollary 11.15.4, part 1, it has no arc chart. $\square$
+
+**Solution to Exercise 11.15.4.** Assume that $x_i$, $\alpha_j$ and $z$ satisfy the hypotheses of Lemma 11.15.5 in $L$. The values $w_j$ lie in $\mathbb{Z}\gamma_1$, they are distinct, and they lie in the interval $[w_1, \Lambda]$. This interval has a finite length, so it contains only finitely many multiples of $\gamma_1$. This contradicts the infinitely many distinct $w_j$. So the hypotheses never hold, and Lemma 11.15.5 gives no obstruction when $\Gamma \cong \mathbb{Z}$. This agrees with Theorem 11.14.12, which builds an arc chart on each subfield of finite index when $\Gamma \cong \mathbb{Z}$, and with Proposition 2.7.9, part 3, which puts each pair with $\Gamma \cong \mathbb{Z}$ in the complete case. Corollary 11.15.4, part 2, shows that an arc chart puts a pair in the complete case, so Proposition 2.7.9, part 3, is also a consequence of Theorem 11.14.12 for the pairs of $\mathcal{C}(n, k)$ with $\Gamma \cong \mathbb{Z}$. $\square$
+
 ### What this section does not prove
 
-- It does not prove any new numbered statement. It solves the exercises from the statements of Sections 11.1 to 11.14 and from the cited statements of other chapters and volumes.
+- It does not prove any new numbered statement. It solves the exercises from the statements of Sections 11.1 to 11.15 and from the cited statements of other chapters and volumes.
 - It does not prove Target T7 in any cell where the chapter does not prove it. The solution to Exercise 11.8.2 assumes T7$^{\mathrm{M}}$($m + 1, k$), which is not proved in general.
 - It does not remove the dependence on claims. The solution to Exercise 11.7.4 uses Theorem 11.7.5, which rests on Theorem 4.1.3, except for the good ring of $M_1'$ by hand. The solution to Exercise 11.9.5 uses Corollary 6.10.17, a claim, and Theorem 7.1.3, part 3.
 - It does not prove that the complete case is closed under steps, and it does not prove that it is not closed (Exercise 11.9.1).
@@ -498,6 +510,7 @@ Its value is $pi_1 > pi_0$. Both terms of $P$ have the value $pi_0$, as Proposit
 - It does not prove Theorem 5.1.1 or Theorem 5.8.6. The solutions to Exercises 11.12.4 and 11.12.5 only read their proofs and use their statements.
 - It does not prove Lemma 11.13.2. The solution to Exercise 11.13.4 uses it.
 - It does not prove Theorem 11.14.12 or Proposition 11.14.14. The solution to Exercise 11.14.4 uses them.
+- It does not prove Theorem 11.15.7 or Lemma 11.15.5. The solutions to Exercises 11.15.2 and 11.15.3 use them.
 - It does not prove the standard facts that it quotes: the equality $[F : F^p] = p^n$, the facts on integral extensions, the regularity of polynomial rings over a field, the criterion for the regularity of $B/fB$, and the completeness of a finite extension of a complete field of rank one.
 
 ### Status
@@ -510,7 +523,8 @@ Its value is $pi_1 > pi_0$. Both terms of $P$ have the value $pi_0$, as Proposit
 - The solution to Exercise 11.13.4 has the standing of Lemma 11.13.2, a result of this project that no outside referee has read. The solutions to Exercises 11.13.1, 11.13.2, 11.13.3 and 11.13.5 are elementary computations.
 - Exercise 11.13.2 needed a correction. As first stated, it named no affine model $A_1$ that contains $u_1$, and without $u_1 \in A_1$ $A_1[u_1, u_2/u_1]$ can be larger than $A_1[u_2/u_1]$. The exercise now assumes $u_1 \in A_1$.
 - The solution to Exercise 11.14.4 has the standing of Theorem 11.14.12 and Proposition 11.14.14, results of this project that no outside referee has read. The solutions to Exercises 11.14.1, 11.14.2 and 11.14.3 are elementary computations.
-- No exercise of Sections 11.10 to 11.12 or of Section 11.14 needed a correction. The solution to Exercise 11.10.3 adds an example that shows that the instance `IsScalarTower k K L` cannot be dropped.
+- The solutions to Exercises 11.15.2 and 11.15.3 have the standing of Theorem 11.15.7 and Lemma 11.15.5, results of this project that no outside referee has read. Theorem 11.15.7 rests on [Kap42, Theorem 2] and on Volume 5, Corollary 4.5.6. The solutions to Exercises 11.15.1 and 11.15.4 are elementary computations.
+- No exercise of Sections 11.10 to 11.12 or of Sections 11.14 and 11.15 needed a correction. The solution to Exercise 11.10.3 adds an example that shows that the instance `IsScalarTower k K L` cannot be dropped.
 - The solutions are not in Lean. Related Lean statements are `Singularity.hasLocalUniformization_of_trdeg_le_one` (local uniformization in transcendence degree at most one, used in Exercises 11.1.1 and 11.6.2 through Volume 3, Proposition 4.1.7), `Singularity.existsUnique_valuationSubring_comap_eq` (the unique extension of a valuation ring to a purely inseparable extension, as in Exercise 11.1.5) and `Singularity.exists_valuation_eq_mul_pow_of_mem_adjoin` (a weaker form of Exercise 11.3.5). The solutions to the exercises of Section 11.10 read `Singularity.finrank_adjoin_eq_of_pow`, `Singularity.valuation_eq_of_adjoin_eq_top`, `Singularity.localUniformizationPthRootStep_iff_cases` and `Singularity.localUniformizationPthRootStep_of_cases` on main.
 
 ### Notes and references
@@ -518,3 +532,4 @@ Its value is $pi_1 > pi_0$. Both terms of $P$ have the value $pi_0$, as Proposit
 - [AM69] M. F. Atiyah and I. G. Macdonald, Introduction to Commutative Algebra, Addison-Wesley, 1969. Used: Chapter 5 (lying over, going up and incomparability for integral extensions), in Exercise 11.5.1.
 - [Mat] H. Matsumura, Commutative Ring Theory, Cambridge University Press, 1986. Used: Section 14 (a quotient $B/fB$ of a regular local ring $(B, \mathfrak{n})$ by $0 \ne f \in \mathfrak{n}$ is regular if $f \notin \mathfrak{n}^2$), in Exercise 11.12.3, Section 19 (the regularity of polynomial rings over a field), in Exercises 11.1.3, 11.7.4 and 11.12.3, and Section 26 ($[K' : K'^p] = p^n$), in Exercises 11.3.1 and 11.10.3.
 - [Kuh-book] F.-V. Kuhlmann, Valuation Theory, book in preparation. Used: a finite extension of a complete field of rank one is complete, in Exercise 11.9.3.
+- [Kap42] I. Kaplansky, Maximal fields with valuations, Duke Math. J. 9 (1942), 303-321. Mentioned: Theorem 2, through Theorem 11.15.7, in the status of the solutions to Exercises 11.15.2 and 11.15.3.
