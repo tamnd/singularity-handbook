@@ -60,7 +60,7 @@ Mark: a reduction proved in this handbook. It is Volume 9, Corollary 3.43.10, wi
 
 Node: SG0000001E · Lean: `Singularity.localUniformization_abhyankar` (the statement only)
 
-Mark: a theorem of the literature (Theorem 2.3.3). The theorem of [KK05] asks that $F\nu/k$ be separable. Here $k$ is perfect and $F\nu$ is finitely generated, so this holds. Cutkosky removes the condition [Cut20].
+Mark: a theorem of the literature (Theorem 2.3.3). The theorem of [KK05] asks that $F\nu/k$ be separable. Here $k$ is perfect and $F\nu$ is finitely generated, so this holds. Cutkosky removes the condition [Cut20]. In Lean the step from [KK05] to the cell $(n, 0)$ over a perfect field is proved: `Singularity.isSeparablyGenerated_residueField_of_residueTrdeg_eq_zero` shows that the residue field is separably generated, and `Singularity.localUniformizationCellPerfect_abhyankar_of_localUniformization_abhyankar` gives the cell with `Singularity.localUniformization_abhyankar` as the hypothesis (tamnd/singularity-lean#738). The theorem of [KK05] itself is not proved in Lean.
 
 **Theorem 2.7.7 (the complete case, Knaf and Kuhlmann [KK09, Theorem 1.5]).** Let $\nu$ be a valuation of $F/k$. Assume that $F$ lies in the completion of a subfunction field $F_0$ on which $\nu$ is an Abhyankar valuation. Then $\nu$ has local uniformization.
 
@@ -132,19 +132,23 @@ In Conjectures 2.7.10 to 2.7.12, $F/k$ is a function field of transcendence degr
 
 **Conjecture 2.7.10 (kernel K1).** Assume that $\Gamma \cong \mathbb{Z}^3$ and that $(F, \nu)$ is not in the complete case. Then $\nu$ has local uniformization.
 
-Status: proved over an algebraically closed field (Target T1). It is the case $n = 4$ of Theorem 4.1.1, a result of this project with a written proof in Chapter 4. Its Lean form is proved as `Singularity.T1Proof.localUniformizationDefectOneFinitelyGenerated_holds`. The written proof is not in a journal, and an outside expert has not read it or the Lean proof. The statement keeps the name Conjecture 2.7.10 until an outside reading. Chapter 13 uses it as Theorem 4.1.1.
+Status: proved over an algebraically closed field (Target T1). It is the case $n = 4$ of Theorem 4.1.1, a result of this project with a written proof in Chapter 4. Its Lean form is proved as `Singularity.T1Proof.localUniformizationDefectOneFinitelyGenerated_holds`. The form for the cell $(3, 1)$ with a finitely generated value group is `Singularity.T6DefectOneCell.hasLocalUniformization_defectOne_of_finite`, proved for each prime $p$ (tamnd/singularity-lean#810). The written proof is not in a journal, and an outside expert has not read it or the Lean proof. The statement keeps the name Conjecture 2.7.10 until an outside reading. Chapter 13 uses it as Theorem 4.1.1.
 
 By Proposition 2.7.8, K1 splits into the property M for these fields and local uniformization of rational function fields $k(y)$ with the same invariants and value group. Sections 3.50 to 3.54 work with valuations of this type, with the base $K_0 = k(x_1, x_2, x_3)$ of Proposition 2.7.9. Section 3.50 states the property M as a good ring (Proposition 3.50.7), keeps a good ring under several kinds of steps (Lemmas 3.50.8 and 3.50.10, Corollary 3.50.11), and leaves the Artin-Schreier defect step (Problem 3.50.20) and the immediate purely inseparable step open. Sections 3.52, 3.53 and 3.54 treat cases of the Artin-Schreier defect step (Theorem 3.52.13, Corollary 3.53.13, Corollary 3.54.17), and Problem 3.50.20 stays open. Section 3.51 is on another question, the rises of Remark 3.30.21. Volume 5, Sections 4.5, 4.7 and 4.8, treat some fields of the cell $(3, 1)$ that are given by one equation (Section 3.35). These are partial results toward K1. Sections 3.50 to 3.54 give no result toward K2, K3 or the patching statement.
 
 **Conjecture 2.7.11 (kernel K2).** Assume that $r = 3$ and that $\Gamma$ is not finitely generated. Then $\nu$ has local uniformization.
 
-Status: open. This statement is not in Lean.
+Status: open.
+
+Lean: the statement `Singularity.LocalUniformizationDefectOneNotFinitelyGenerated p 3`, a definition of type `Prop` with no proof. The theorem `Singularity.T6DefectOneCell.localUniformizationDefectOneNotFinitelyGenerated_of_wild` is proved: for a prime $p$, Target T3 (`Singularity.LocalUniformizationWildCorankOne p 3`) gives K2, because the Lean form of Target T2 is proved (tamnd/singularity-lean#810). Target T3 is open, so K2 stays open.
 
 The test beds of K2 are the cell $(1, 1)$ of surfaces with a value group that is not discrete, and the cell $(2, 1)$ of threefolds with a group that is not finitely generated.
 
 **Conjecture 2.7.12 (kernel K3).** Assume that $r \le 2$ and that $(F, \nu)$ is not in the complete case. Then $\nu$ has local uniformization.
 
-Status: open. This statement is not in Lean.
+Status: open.
+
+Lean: the statement `Singularity.LocalUniformizationNotCompleteCell p r s` with $r + s = 4$ and $r \le 2$, a definition of type `Prop` with no proof.
 
 The first case with a finitely generated group is $\Gamma \cong \mathbb{Z}^2$. Section 3.23 proves the cases where a projection has the ball property at each step (Theorem 3.23.15 and Corollary 3.23.16). These are partial results, and they do not cover the cell. The test bed is the cell $(1, 2)$ of threefolds with a value group that is not discrete.
 
@@ -158,7 +162,7 @@ Status: open for each prime $p$. The text does not say which form of local unifo
 
 Status: a result of this project. The proof is new, and it is not yet in a journal. It is bookkeeping of the cited results.
 
-This statement is not in Lean.
+Lean: the form with Conjecture 2.7.10 replaced by Target T1 is `Singularity.T6Proof.localUniformizationAlgClosedFour_of_cellTable`, proved with the structure `Singularity.T6CellTableFour` as its hypothesis (tamnd/singularity-lean#808). Its fields are the cited theorems of Lipman, of Cossart and Piltant and [KK09], and the open Conjectures 2.7.11 and 2.7.12. So Lean does not prove Layer I.
 
 *Proof.* The trivial valuation has its center at the generic point, which is regular. By Theorem 2.7.5 we can assume that $\nu$ has rank one and $d = 0$, so $F\nu = k$ and $1 \le r \le 4$. The table lists each case for each $r$: the group is $\mathbb{Z}^r$ or not finitely generated, and for $\mathbb{Z}^r$ the field is in the complete case or not. The known cases are Theorems 2.7.6 and 2.7.7 with Proposition 2.7.9, and the other cases are the three conjectures. $\square$
 

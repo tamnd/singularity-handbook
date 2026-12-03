@@ -54,7 +54,7 @@ Node: SG00000007 · Lean: `Singularity.ResolutionDimFourCharP` (the statement on
 
 Status: a result of this project with cited input, as Theorem 14.1.3. The cited input is (C1) to (C4). The results of this project that it uses are (R1), (R2) and (R3). The four hypotheses are open for each prime $p$. So the theorem does not prove $\mathrm{Res}(p, 4)$ for any prime $p$.
 
-Lean: `Singularity.T0Assembly.resolutionDimFourCharP_of_kernels`, proved (tamnd/singularity-lean#702), with the structure `Singularity.T0Statements.T0KernelsFour` as its only hypothesis (see the Lean line of Theorem 14.1.3). The sharp form is `Singularity.T0GroundField.resolutionDimFourCharP_of_sharpKernels` (Theorem 14.1.9). Also on main, Steps 1 to 3 below are `Singularity.localUniformizationFour_of_cellTable_of_arrows`, proved, with the structure `Singularity.T6CellTableFour`, the reduction to rank one (C5) and Target T1 in dimension 4 as named hypotheses. The hypothesis on Target T1 is discharged by `Singularity.T1Proof.localUniformizationDefectOneFinitelyGeneratedFour_holds`, which is proved. The hypothesis (C5) follows from the fields `two` and `three` by `Singularity.T6RankReduction.hasLocalUniformization_of_ringKrullDim_eq_one_imp`, which is proved (tamnd/singularity-lean#735). For $n = 4$ this is `Singularity.T0GroundField.rankOneReductionOverField_four`. Step 4 is the application of `Singularity.resolution_of_localUniformization_four`, the statement only.
+Lean: `Singularity.T0Assembly.resolutionDimFourCharP_of_kernels`, proved (tamnd/singularity-lean#702), with the structure `Singularity.T0Statements.T0KernelsFour` as its only hypothesis (see the Lean line of Theorem 14.1.3). The sharp form is `Singularity.T0GroundField.resolutionDimFourCharP_of_sharpKernels` (Theorem 14.1.9). Also on main, Steps 1 to 3 below are `Singularity.localUniformizationFour_of_cellTable_of_arrows`, proved, with the structure `Singularity.T6CellTableFour`, the reduction to rank one (C5) and Target T1 in dimension 4 as named hypotheses. The hypothesis on Target T1 is discharged by `Singularity.T1Proof.localUniformizationDefectOneFinitelyGeneratedFour_holds`, which is proved. The hypothesis (C5) follows from the fields `two` and `three` by `Singularity.T6RankReduction.hasLocalUniformization_of_ringKrullDim_eq_one_imp`, which is proved (tamnd/singularity-lean#735). For $n = 4$ this is `Singularity.T0GroundField.rankOneReductionOverField_four`. The form `Singularity.T6Proof.localUniformizationFour_of_cellTable` of Steps 1 to 3 takes only `Singularity.T6CellTableFour` and the ground field statement, and it is proved (box A7, tamnd/singularity-lean#808). Step 4 is the application of `Singularity.resolution_of_localUniformization_four`, the statement only.
 
 *Proof.* Fix the prime $p$ and assume (K2), (K3), (G) and (P).
 
@@ -154,7 +154,7 @@ The corollary shows the direction of the reduction of Chapter 1: P1 is a special
 
 Status: parts 1 to 3 are steps of the proof of Theorem 14.6.2. Part 4 is Corollary 13.10.3 with Theorem 14.4.2, and Proposition 13.11.8, with their status.
 
-Lean: part 1 is `Singularity.localUniformizationAlgClosedFour_of_cellTable_of_arrows`, and parts 1 and 2 in dimension 4 are `Singularity.localUniformizationFour_of_cellTable_of_arrows`. Both are proved with named hypotheses. Part 3 is the statement `Singularity.resolution_of_localUniformization_four` with `Singularity.localUniformizationInDim_lt_four`. Part 4 is not in Lean as one statement.
+Lean: part 1 is `Singularity.localUniformizationAlgClosedFour_of_cellTable_of_arrows`, and parts 1 and 2 in dimension 4 are `Singularity.localUniformizationFour_of_cellTable_of_arrows`. Both are proved with named hypotheses. The forms `Singularity.T6Proof.localUniformizationAlgClosedFour_of_cellTable` and `Singularity.T6Proof.localUniformizationFour_of_cellTable` have only the table and, for the second, the ground field statement as hypotheses (tamnd/singularity-lean#808). Part 3 is the statement `Singularity.resolution_of_localUniformization_four` with `Singularity.localUniformizationInDim_lt_four`. Part 4 is not in Lean as one statement.
 
 *Proof.* 1. This is Step 2 of the proof of Theorem 14.6.2. It uses Step 1, which needs no hypothesis.
 
@@ -176,7 +176,7 @@ Lean: $\mathrm{P}^{\mathrm{ac}}(p)$ is not in Lean. The nearest statement on mai
 
 Status: a result of this project with cited input, as Theorem 14.6.2 without (G). The three hypotheses are open. So the theorem does not prove $\mathrm{Res}^{\mathrm{ac}}(p, 4)$ for any prime $p$.
 
-Lean: this statement is not in Lean. Its step for Layer I is `Singularity.localUniformizationAlgClosedFour_of_cellTable_of_arrows`, proved with named hypotheses.
+Lean: this statement is not in Lean. Its step for Layer I is `Singularity.localUniformizationAlgClosedFour_of_cellTable_of_arrows`, proved with named hypotheses, or `Singularity.T6Proof.localUniformizationAlgClosedFour_of_cellTable`, proved with the table as its only hypothesis (tamnd/singularity-lean#808).
 
 *Proof.* Let $m \le 3$. Step 1 of the proof of Theorem 14.6.2 gives $\mathrm{LU}(p, m)$, and Lemma 14.5.3 gives $\mathrm{LU}^{\mathrm{ac}}(p, m)$. Proposition 14.6.8, part 1, gives $\mathrm{LU}^{\mathrm{ac}}(p, 4)$. So $\mathrm{LU}^{\mathrm{ac}}(p, m)$ holds for each $m \le 4$, and $\mathrm{P}^{\mathrm{ac}}(p)$ gives $\mathrm{Res}^{\mathrm{ac}}(p, 4)$. $\square$
 
