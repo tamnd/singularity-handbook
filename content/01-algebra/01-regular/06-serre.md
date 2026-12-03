@@ -50,9 +50,9 @@ Node: SG0000002K · Lean: `Singularity.Algebra.projectiveDimension_le_ringKrullD
 
 *Proof.* We use induction on $d$. If $d = 0$, then $\mathfrak{m} = 0$ and $R$ is a field. Each module over a field is free, so $\operatorname{pd}_R M \le 0$.
 
-Let $d \ge 1$. Lemma 1.3.2 gives $x \in \mathfrak{m} \setminus \mathfrak{m}^2$. By Proposition 1.2.6, $\bar{R} = R/(x)$ is a regular local ring of dimension $d - 1$. By Theorem 1.3.3, $R$ is a domain, so $x$ is a nonzerodivisor. Take a presentation $0 \to K \to F \to M \to 0$. Then $K$ is a submodule of the free module $F$, so $x$ is a nonzerodivisor on $K$, and the sequence $0 \to K \xrightarrow{x} K \to K/xK \to 0$ is exact. By the induction hypothesis, $\operatorname{pd}_{\bar{R}} K/xK \le d - 1$. By Lemma 1.6.2, $\operatorname{pd}_R K/xK \le d$. By Lemma 1.5.5, $\operatorname{pd}_R K/xK = \operatorname{pd}_R K + 1$, so $\operatorname{pd}_R K \le d - 1$. The presentation then gives $\operatorname{pd}_R M \le d$. $\square$
+Let $d \ge 1$. Lemma 1.3.2 gives $x \in \mathfrak{m} \setminus \mathfrak{m}^2$. By Proposition 1.2.6, $\bar{R} = R/(x)$ is a regular local ring of dimension $d - 1$. By Theorem 1.3.3, $R$ is a domain, so $x$ is a nonzerodivisor. Take a presentation $0 \to K \to F \to M \to 0$. Then $K$ is a submodule of the free module $F$, so $x$ is a nonzerodivisor on $K$, and the sequence $0 \to K \xrightarrow{x} K \to K/xK \to 0$ is exact. By the induction hypothesis, $\operatorname{pd}_{\bar{R}} K/xK \le d - 1$. By Lemma 1.6.2, $\operatorname{pd}_R K/xK \le d$. By Lemma 1.5.6, $\operatorname{pd}_R K/xK = \operatorname{pd}_R K + 1$, so $\operatorname{pd}_R K \le d - 1$. The presentation then gives $\operatorname{pd}_R M \le d$. $\square$
 
-With Theorem 1.5.6, the bound is sharp: $\operatorname{pd}_R \kappa = d$. Thus the global dimension of $R$ is $d$. This is the first half of the theorem of Serre.
+With Theorem 1.5.7, the bound is sharp: $\operatorname{pd}_R \kappa = d$. Thus the global dimension of $R$ is $d$. This is the first half of the theorem of Serre.
 
 ### The converse
 
@@ -102,7 +102,7 @@ Let $i \colon \kappa \to \mathfrak{m}/x\mathfrak{m}$ be the map $\bar{a} \mapsto
 
 Node: SG0000002M · Lean: `Singularity.Algebra.isRegularLocalRing_of_hasProjectiveDimensionLT`
 
-*Proof.* If $R$ is regular, then $\operatorname{pd}_R \kappa = \dim R$ by Theorem 1.5.6. We prove the converse by induction on $e = \operatorname{edim} R = \mu(\mathfrak{m})$.
+*Proof.* If $R$ is regular, then $\operatorname{pd}_R \kappa = \dim R$ by Theorem 1.5.7. We prove the converse by induction on $e = \operatorname{edim} R = \mu(\mathfrak{m})$.
 
 If $\mathfrak{m} = 0$, then $R$ is a field, and a field is regular. Assume that $\mathfrak{m} \ne 0$. By Lemma 1.6.4, no $s \ne 0$ has $\mathfrak{m} s = 0$. Lemma 1.6.5 gives a nonzerodivisor $x \in \mathfrak{m} \setminus \mathfrak{m}^2$. Let $\bar{R} = R/(x)$.
 
@@ -132,7 +132,7 @@ with $\alpha(a) = (-ya, xa)$, $\beta(a, b) = ax + by$, and $\varepsilon$ the quo
 
 We compute $\operatorname{Ext}^i_R(k, k)$ with this resolution. The functor $\operatorname{Hom}_R(-, k)$ gives the complex
 $$0 \to k \to k^2 \to k \to 0.$$
-Each entry of the matrices of $\alpha$ and $\beta$ is in $\mathfrak{m}$, and $\mathfrak{m}$ acts as $0$ on $k$. So both maps of this complex are $0$. Thus $\operatorname{Ext}^0_R(k, k) = k$, $\operatorname{Ext}^1_R(k, k) = k^2$ and $\operatorname{Ext}^2_R(k, k) = k$. Since $\operatorname{Ext}^2_R(k, k) \ne 0$, Lemma 1.6.1 gives $\operatorname{pd}_R k > 1$. So $\operatorname{pd}_R k = 2 = \dim R$, as Theorem 1.6.3 and Theorem 1.5.6 say. For the module $M = R/(x)$, the sequence $0 \to R \xrightarrow{x} R \to M \to 0$ is a free resolution. The module $M$ is not free, because $xM = 0$ and $M \ne 0$. So $\operatorname{pd}_R M = 1$, which is less than the bound $2$ of Theorem 1.6.3.
+Each entry of the matrices of $\alpha$ and $\beta$ is in $\mathfrak{m}$, and $\mathfrak{m}$ acts as $0$ on $k$. So both maps of this complex are $0$. Thus $\operatorname{Ext}^0_R(k, k) = k$, $\operatorname{Ext}^1_R(k, k) = k^2$ and $\operatorname{Ext}^2_R(k, k) = k$. Since $\operatorname{Ext}^2_R(k, k) \ne 0$, Lemma 1.6.1 gives $\operatorname{pd}_R k > 1$. So $\operatorname{pd}_R k = 2 = \dim R$, as Theorem 1.6.3 and Theorem 1.5.7 say. For the module $M = R/(x)$, the sequence $0 \to R \xrightarrow{x} R \to M \to 0$ is a free resolution. The module $M$ is not free, because $xM = 0$ and $M \ne 0$. So $\operatorname{pd}_R M = 1$, which is less than the bound $2$ of Theorem 1.6.3.
 
 **Example 1.6.12 (a ring that is not regular).** Let $k$ be a field and let $R = k[x]/(x^2)$. It is a local ring with $\mathfrak{m} = (x)$ and $\kappa = k$. Also $\dim R = 0$ and $\mathfrak{m} \ne 0$, so $R$ is not regular. We verify Theorem 1.6.8 directly. The kernel of the multiplication by $x$ on $R$ is $(x)$, and its image is also $(x)$. So the sequence
 $$\cdots \xrightarrow{x} R \xrightarrow{x} R \xrightarrow{x} R \to k \to 0$$
