@@ -22,9 +22,9 @@ An *affine model* of $F/k$ is a finitely generated $k$-algebra $A \subseteq F$ w
 
 **Definition 11.1.1 (the class $\mathcal{C}(n, k)$ and the transcendence defect).** Let $n \ge 1$. The class $\mathcal{C}(n, k)$ is the class of the pairs $(F, \nu)$, where $F/k$ is a function field of transcendence degree $n$ and $\nu$ is a valuation of $F/k$ of rank one with $F\nu = k$. For such a pair let $r = \operatorname{rr}\Gamma_F$. The *transcendence defect* of $(F, \nu)$ is $s = n - r$.
 
-This statement is not in Lean.
+Lean: `Singularity.IsInT7Class k n V` (tamnd/singularity-lean#827). The Lean class does not ask that $k$ is algebraically closed. Each theorem on Target T7 assumes this separately.
 
-This is Definition 2.8.1 with $k$ algebraically closed. The Abhyankar inequality (Volume 3, Theorem 2.1.5) gives $r + \operatorname{trdeg}_k F\nu \le n$. Here $F\nu = k$, so $r \le n$. The group $\Gamma_F$ is not zero, so $r \ge 1$. Thus $0 \le s \le n - 1$. In Lean the class appears through its hypotheses: `IsFunctionField k K`, `Algebra.trdeg k K = n`, `ringKrullDim V = 1` and the surjectivity of `algebraMap k (ResidueField V)`. A valuation ring has Krull dimension one if and only if its valuation has rank one (Volume 3, Section 1.2).
+This is Definition 2.8.1 with $k$ algebraically closed. The Abhyankar inequality (Volume 3, Theorem 2.1.5) gives $r + \operatorname{trdeg}_k F\nu \le n$. Here $F\nu = k$, so $r \le n$. The group $\Gamma_F$ is not zero, so $r \ge 1$. Thus $0 \le s \le n - 1$. The four fields of `Singularity.IsInT7Class` are these conditions: `IsFunctionField k K`, `Algebra.trdeg k K = n`, `ringKrullDim V = 1` and the surjectivity of `algebraMap k (ResidueField V)`. A valuation ring has Krull dimension one if and only if its valuation has rank one (Volume 3, Section 1.2).
 
 Since $k$ is algebraically closed, the condition $F\nu = k$ is the condition that $F\nu$ is algebraic over $k$. If $k$ is algebraically closed and $n = 4$, the valuations of $F/k$ that Theorem 2.7.5 does not treat are exactly the pairs of $\mathcal{C}(4, k)$ (Section 2.8).
 
@@ -32,7 +32,7 @@ Since $k$ is algebraically closed, the condition $F\nu = k$ is the condition tha
 
 Lean: `Singularity.LocalUniformizationPthRootStep p n`
 
-The Lean statement is a proposition, not an axiom. It asks T7($n, k$) for each algebraically closed field $k$ of characteristic $p$. It does not build the field $K(\theta)$. It takes any field $L$ over $K$ and $k$ with an element $z$ such that $z^p = a$ and $K[z] = L$, and any valuation subring $W$ of $L$ with $W \cap K = \mathcal{O}_\nu$. Such a $W$ is unique (`Singularity.existsUnique_valuationSubring_comap_eq`, and Exercise 5 below). The Lean file also states the two halves of T7 in case R and in case D of Section 11.3 (`Singularity.LocalUniformizationPthRootStepRamified` and `Singularity.LocalUniformizationPthRootStepDefect`), and it proves that T7 is equivalent to the two halves together (`Singularity.localUniformizationPthRootStep_iff_cases`). That is only the case split. It proves no case.
+The Lean statement is a proposition, not an axiom. It asks T7($n, k$) for each algebraically closed field $k$ of characteristic $p$. It does not build the field $K(\theta)$. It takes any field $L$ over $K$ and $k$ with an element $z$ such that $z^p = a$ and $K[z] = L$, and any valuation subring $W$ of $L$ with $W \cap K = \mathcal{O}_\nu$. Such a $W$ is unique (`Singularity.existsUnique_valuationSubring_comap_eq`, and Exercise 5 below). The Lean file also states the two halves of T7 in case R and in case D of Section 11.3 (`Singularity.LocalUniformizationPthRootStepRamified` and `Singularity.LocalUniformizationPthRootStepDefect`), and it proves that T7 is equivalent to the two halves together (`Singularity.localUniformizationPthRootStep_iff_cases`). That is only the case split. It proves no case. The module `Singularity.Valuation.T7Assembly` states T7 in each of the five cells of Definition 11.1.4, and `Singularity.T7Assembly.localUniformizationPthRootStep_iff_cells` proves that T7 is equivalent to the five cell statements together (tamnd/singularity-lean#831). For $n = 1$ Lean proves T7 with no hypothesis (`Singularity.localUniformizationPthRootStep_one`, #851).
 
 The extension $w$ exists and is unique. Section 11.3 proves this with the formula $w(y) = \nu(y^p)/p$ (Lemma 11.3.1). For $n \le 3$ the statement T7($n, k$) holds, because local uniformization is known in these dimensions (the cell 1 below). For $n \ge 4$ it is open.
 
@@ -40,7 +40,7 @@ The proof of the reduction below needs a second form of the step. It has a weake
 
 **Definition 11.1.3 (Target T7 with a regular center).** Let $n \ge 1$. *Target T7$^{\mathrm{rc}}$ for $n$ over $k$*, written T7$^{\mathrm{rc}}$($n, k$), is this statement. Let $(K, \nu) \in \mathcal{C}(n, k)$, let $a \in K \setminus K^p$, let $K' = K(\theta)$ with $\theta^p = a$, and let $w$ be the extension of $\nu$ to $K'$. Let $S \subseteq K$ be finite. If $\nu$ has a regular center on an affine model of $K/k$ that contains $S$, then $w$ has a regular center on an affine model of $K'/k$ that contains $S$.
 
-This statement is not in Lean in this form. The form for all fields of transcendence degree $n$ and all valuations is `Singularity.RegularCenterInseparableStep`, which is Volume 5, Definition 4.3.1.
+Lean: `Singularity.RegularCenterPthRootStep p n` (tamnd/singularity-lean#838). It is a proposition, not an axiom. It asks T7$^{\mathrm{rc}}$($n, k$) for each algebraically closed field $k$ of characteristic $p$, with the field $L$ and the ring $W$ as in Definition 11.1.2. The form for all fields of transcendence degree $n$ and all valuations is `Singularity.RegularCenterInseparableStep`, which is Volume 5, Definition 4.3.1.
 
 T7$^{\mathrm{rc}}$($n, k$) is Volume 5, Definition 4.3.1, restricted to the class $\mathcal{C}(n, k)$. A purely inseparable extension of degree $p$ is always of the form $K(\theta)$ with $\theta^p \in K \setminus K^p$ (Volume 5, Lemma 4.3.3), so the two forms of the extension agree.
 
@@ -56,7 +56,7 @@ Let $c$ be a set of pairs of $\mathcal{C}(n, k)$. We say that T7 *holds in $c$* 
 
 A pair of the cell 4 is *tame* if $\dim_{\mathbb{F}_p}\Gamma_F/p\Gamma_F = n - 1$, and *wild* otherwise.
 
-This statement is not in Lean. The Lean library states local uniformization in cells of the form (rational rank, transcendence defect) in the module `Singularity.Valuation.LocalUniformizationCells`.
+Lean: the cell statements `Singularity.LocalUniformizationPthRootStepCellOne` to `Singularity.LocalUniformizationPthRootStepCellFive` for T7 (tamnd/singularity-lean#831), and `Singularity.RegularCenterPthRootStepCellOne` to `Singularity.RegularCenterPthRootStepCellFive` for T7$^{\mathrm{rc}}$ (#844). Lean gives each cell by the rational rank $r$ of $\nu$: $n \le 3$; $n \ge 4$ and $r = n$; $n \ge 4$, $r + 1 = n$ and $\Gamma_F$ finitely generated; $n \ge 4$, $r + 1 = n$ and $\Gamma_F$ not finitely generated; $n \ge 4$ and $r + 2 \le n$. `Singularity.T7Proof.cell_cases` proves that each pair lies in one of the five cells. The tame part and the wild part of the cell 4 are not in Lean. The Lean library also states local uniformization in cells of the form (rational rank, transcendence defect) in the module `Singularity.Valuation.LocalUniformizationCells`.
 
 Each pair lies in exactly one cell. Lemma 11.2.3 shows that $\dim_{\mathbb{F}_p}\Gamma_F/p\Gamma_F \le r$, so in the cell 4 the pair is tame or wild. A value group is torsion-free, and a finitely generated torsion-free group of rational rank $n - 1$ is $\mathbb{Z}^{n-1}$, and then the dimension is $n - 1$. So a pair of the cell 3 would be tame in the same sense. Chapter 7 writes $s$ for $\dim_{\mathbb{F}_p}\Gamma_F/p\Gamma_F$. In this chapter $s$ is always the transcendence defect.
 
@@ -71,7 +71,7 @@ The table gives what is known about local uniformization for the pairs of each c
 | 4, wild | $n \ge 4$, $s = 1$, $\Gamma_F$ not finitely generated, $\dim_{\mathbb{F}_p}\Gamma_F/p\Gamma_F < n - 1$ | open | Target T3, Chapter 7 |
 | 5 | $n \ge 4$, $s \ge 2$ | open | Targets T4, T5 and T9 treat parts of $s = 2$ (Chapters 8, 9 and 10) |
 
-We comment on the table. In the cell 2 the valuation is an Abhyankar valuation, and Knaf and Kuhlmann proved local uniformization for these in each characteristic. The cell 3 is the case $m = n - 1$ of Theorem 4.1.3. Its Lean statement is `Singularity.LocalUniformizationDefectOneFinitelyGenerated p (n - 1)`, and it has a proof in Lean. The proof on paper has been read inside the project, and no outside expert has read it. The tame part of the cell 4 is Theorem 5.1.1 with $m = n - 1$. Its proof is written, and no outside expert has read it. Its Lean statement `Singularity.LocalUniformizationTameCorankOne p (n - 1)` is proved in Lean for each prime $p$, as a result of this project (tamnd/singularity-lean#698, Section 5.18). The case $p = 0$ of the Lean statement is proved in Lean too, as a result of this project (tamnd/singularity-lean#744, Section 5.19). The wild part of the cell 4 is Target T3. Theorem 7.1.3, parts 1 and 3, give local uniformization when the completion $\hat F$ has $[\hat F : \hat F^p] \le p^{n-1}$, and the rest is open for $n \ge 4$. The cell 5 is open. Chapters 8, 9 and 10 treat some fields with $s = 2$, and they do not cover the cell.
+We comment on the table. In the cell 2 the valuation is an Abhyankar valuation, and Knaf and Kuhlmann proved local uniformization for these in each characteristic. Lean proves the cell 2 with no hypothesis through Theorem 13.7.5 (`Singularity.localUniformizationCellAlgClosed_abhyankar_holds`). That proof is a result of this project, and an outside expert has not read it. The cell 3 is the case $m = n - 1$ of Theorem 4.1.3. Its Lean statement is `Singularity.LocalUniformizationDefectOneFinitelyGenerated p (n - 1)`, and it has a proof in Lean. The proof on paper has been read inside the project, and no outside expert has read it. The tame part of the cell 4 is Theorem 5.1.1 with $m = n - 1$. Its proof is written, and no outside expert has read it. Its Lean statement `Singularity.LocalUniformizationTameCorankOne p (n - 1)` is proved in Lean for each prime $p$, as a result of this project (tamnd/singularity-lean#698, Section 5.18). The case $p = 0$ of the Lean statement is proved in Lean too, as a result of this project (tamnd/singularity-lean#744, Section 5.19). The wild part of the cell 4 is Target T3. Theorem 7.1.3, parts 1 and 3, give local uniformization when the completion $\hat F$ has $[\hat F : \hat F^p] \le p^{n-1}$, and the rest is open for $n \ge 4$. The cell 5 is open. Chapters 8, 9 and 10 treat some fields with $s = 2$, and they do not cover the cell.
 
 ### The theorem of Temkin, the descent and the tower
 
@@ -92,7 +92,7 @@ The next proposition is the part of the proof of Volume 5, Theorem 4.3.2, that d
 3. For $1 \le i \le r$ there is $b_i \in M_i$ with $M_i = M_{i-1}(b_i)$ and $a_i = b_i^p \in M_{i-1} \setminus M_{i-1}^p$. So $[M_i : M_{i-1}] = p$, and $[F : K_0] = p^r$.
 4. Each $M_i$ is a function field over $k$ of transcendence degree $n$.
 
-Lean: `Singularity.exists_intermediateField_hasRegularCenter_of_isPurelyInseparable` (the descent, parts 1 and 2, in the form of the proof of Volume 5, Theorem 4.3.2). The tower of part 3 is built inside the proof of `Singularity.hasRegularCenter_of_isPurelyInseparable`.
+Lean: `Singularity.IsInT7Class.exists_pthRoot_tower` (tamnd/singularity-lean#838), for the pairs of the class, with the theorem of Temkin as the hypothesis `Singularity.localUniformization_inseparable`. It gives $q$ and the field $K_0$ with $F^q \subseteq K_0$ and $F/K_0$ finite and purely inseparable, a regular center of $\nu$ on an affine model of $K_0/k$ that contains $S^q$ (part 2), and a tower of steps of degree $p$ from $K_0$ to $F$ (part 3, with `Singularity.IsInseparableStep`). It also puts each field between $K_0$ and $F$ in the class, and this gives part 4. The map $\varphi$ of part 1 is `Singularity.T7ClassClosure.descent`. The descent in the form of the proof of Volume 5, Theorem 4.3.2, is `Singularity.exists_intermediateField_hasRegularCenter_of_isPurelyInseparable`.
 
 Status: proved in this handbook. The proof is the proof of Volume 5, Theorem 4.3.2, parts "The Frobenius descent" and "The tower", which we write again. It needs only that $k$ is perfect.
 
@@ -126,7 +126,7 @@ Let $\mathfrak{p}' = \mathfrak{m}_\nu \cap A'$. We show $A'_{\mathfrak{p}'} = R$
 2. If each pair in $c$ has local uniformization, then T7$^{\mathrm{rc}}$ and T7 hold in $c$.
 3. So T7$^{\mathrm{rc}}$ holds in $c$ if and only if each pair in $c$ has local uniformization, and then T7 holds in $c$. In particular T7$^{\mathrm{rc}}$($n, k$) holds if and only if each pair of $\mathcal{C}(n, k)$ has local uniformization, and then T7($n, k$) holds.
 
-This statement is not in Lean in this form. Volume 5, Theorem 4.3.2, for all valuations of all function fields of transcendence degree $n$, is `Singularity.hasLocalUniformization_of_regularCenterInseparableStep`, with the theorem of Temkin as the hypothesis `Singularity.localUniformization_inseparable`.
+Lean: part 1 for the whole class is `Singularity.hasLocalUniformization_of_regularCenterPthRootStep` (tamnd/singularity-lean#838). Its hypotheses are the theorem of Temkin (`Singularity.localUniformization_inseparable`) and T7$^{\mathrm{rc}}$($n, k$) (`Singularity.RegularCenterPthRootStep p n`). Part 2 for one pair is `Singularity.T7Proof.hasRegularCenter_image_of_hasLocalUniformization` for T7$^{\mathrm{rc}}$ (#844) and `Singularity.T7Assembly.hasLocalUniformization_of_step` for T7 (#831). The end theorems of Section 11.10 use part 1 with T7$^{\mathrm{rc}}$ in the cells 4 and 5 as inputs and the cells 1, 2 and 3 proved (#844). Part 1 for one cell alone, and part 3, are not in Lean in this form. Volume 5, Theorem 4.3.2, for all valuations of all function fields of transcendence degree $n$, is `Singularity.hasLocalUniformization_of_regularCenterInseparableStep`.
 
 Status: proved in this handbook, from a theorem of the literature (Theorem 11.1.5). The proof is new in this form, cell by cell, and it is not yet in a journal. The statement is elementary once Theorem 11.1.5 is given, and we do not claim that it is new. Its parts 1 and 2 are the content of Volume 5, Theorem 4.3.2, and of Theorem 2.8.3, part 4, restricted to one cell.
 
@@ -148,7 +148,7 @@ With the table of Definition 11.1.4, Theorem 11.1.8 gives T7 and T7$^{\mathrm{rc
 
 Status: an explanation of the gap. It proves only the equivalence of Exercise 4, which is elementary.
 
-This statement is not in Lean.
+This statement is not in Lean. `Singularity.IsInT7Class.hasLocalUniformization_of_localUniformizationPthRootStep` (tamnd/singularity-lean#838) shows the gap in Lean. It moves local uniformization with T7 up a finite purely inseparable tower inside the class. But it needs local uniformization of $\nu$ on the bottom field $K_0$ as a hypothesis. For this reason the end theorems of Lean go through T7$^{\mathrm{rc}}$ (Section 11.10).
 
 ### A worked example
 
@@ -163,7 +163,7 @@ Each step has the ramification index $p$. Section 11.3 calls such a step case R 
 ### Exercises
 
 1. Let $(F, \nu) \in \mathcal{C}(1, k)$. Show that $s = 0$, that $\Gamma_F \cong \mathbb{Z}$, and that T7($1, k$) and T7$^{\mathrm{rc}}$($1, k$) hold. Hint: $1 \le r \le n = 1$. Use Volume 3, Corollary 2.2.4 for the group, and Volume 3, Proposition 4.1.7 with Theorem 11.1.8, part 2, for the step.
-2. Prove directly that T7$^{\mathrm{rc}}$ in a cell $c$ gives T7 in $c$. Hint: let $S' \subseteq \mathcal{O}_w$ be finite. Then $S = \{s^p : s \in S'\}$ lies in $\mathcal{O}_\nu$, because $s^p \in K$. Apply local uniformization of $\nu$ to $S$, then T7$^{\mathrm{rc}}$, then Lemma 11.1.7 with $m = p$.
+2. Prove directly that T7$^{\mathrm{rc}}$ in a cell $c$ gives T7 in $c$. Hint: let $S' \subseteq \mathcal{O}_w$ be finite. Then $S = \{s^p : s \in S'\}$ lies in $\mathcal{O}_\nu$, because $s^p \in K$. Apply local uniformization of $\nu$ to $S$, then T7$^{\mathrm{rc}}$, then Lemma 11.1.7 with $m = p$. In Lean this is `Singularity.localUniformizationPthRootStep_of_regularCenterPthRootStep` (tamnd/singularity-lean#838).
 3. In Example 11.1.10, show that $A_1 = k[x, u^p]$ is an affine model of $M_1/k$ with $S^p \subseteq A_1 \subseteq \mathcal{O}_\nu$ and a regular local ring at the center of $\nu$. Then show that $B$ is such a model for $F$ that contains $S^p$ and $S$. Check that $A_1 \subseteq B$.
 4. Let $L$, $w$, $q$, $\varphi$ and $K_0$ be as in Proposition 11.1.6. Show that $w$ has local uniformization on $L/k$ if and only if $\nu$ has local uniformization on $K_0/k$. Hint: $\varphi$ and $\varphi^{-1}$ map affine models to affine models, because $\varphi(k) = k$. A finite set $T \subseteq \mathcal{O}_\nu \cap K_0$ is $\varphi(T')$ for a finite set $T' \subseteq \mathcal{O}_w$.
 5. Let $L/F$ be a purely inseparable extension with $y^q \in F$ for each $y \in L$, and let $\nu$ be a valuation of $F$. Show that $w(y) = \nu(y^q)/q$ defines a valuation of $L$ that extends $\nu$, with values in $\frac{1}{q}\Gamma_F$, and that it is the only one. Hint: follow the proof of Lemma 11.3.1, part 2. The map $y \mapsto y^q$ is additive.
@@ -177,10 +177,10 @@ Each step has the ramification index $p$. Section 11.3 calls such a step case R 
 
 ### Status
 
-- Definitions 11.1.1 to 11.1.4 are definitions. Definition 11.1.2 is in Lean as a proposition that is stated and not proved. Definition 11.1.3 is in Lean only in the general form of Volume 5, Definition 4.3.1.
+- Definitions 11.1.1 to 11.1.4 are definitions. Definition 11.1.1 is the structure `Singularity.IsInT7Class` in Lean (tamnd/singularity-lean#827). Definitions 11.1.2 and 11.1.3 are in Lean as propositions that are stated and not proved, and so are their forms in the five cells of Definition 11.1.4 (#831, #838, #844). Lean proves Definition 11.1.2 for $n = 1$ (#851), and it proves both statements in the cells 2 and 3 (Section 11.7). The tame part and the wild part of the cell 4 are not in Lean.
 - Theorem 11.1.5 is a theorem of the literature that we cite.
-- Proposition 11.1.6 and Lemma 11.1.7 are proved in full. They are the proof of Volume 5, Theorem 4.3.2, written again. The Lean proof of Volume 5, Theorem 4.3.2, contains them in a general form.
-- Theorem 11.1.8 is proved here from Theorem 11.1.5 and Section 11.2. It is a result of this project in this form. It is not in Lean in this form.
+- Proposition 11.1.6 and Lemma 11.1.7 are proved in full. They are the proof of Volume 5, Theorem 4.3.2, written again. The Lean proof of Volume 5, Theorem 4.3.2, contains them in a general form. Proposition 11.1.6 is in Lean for the pairs of the class, with the theorem of Temkin as a hypothesis (#838).
+- Theorem 11.1.8 is proved here from Theorem 11.1.5 and Section 11.2. It is a result of this project in this form. Part 1 for the whole class and part 2 for one pair are in Lean (#838, #831, #844). Part 1 for one cell alone and part 3 are not.
 - Remark 11.1.9 and Example 11.1.10 are elementary.
 
 ### Notes and references

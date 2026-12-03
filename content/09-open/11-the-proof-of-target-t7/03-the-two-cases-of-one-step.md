@@ -193,7 +193,7 @@ Step 4 (the defect). By (H1) the field $(E^h, v^h)$ has the value group $\Gamma$
 
 **Corollary 11.3.8 (the cases along the tower).** Let $(F, \nu) \in \mathcal{C}(n, k)$, and let $K_0 = M_0 \subsetneq \dots \subsetneq M_r = F$ be a tower of Proposition 11.1.6, with $M_i = M_{i-1}(b_i)$ and $a_i = b_i^p$. For each $i$, the step $M_i/M_{i-1}$ is in case R if and only if $e_i = (\Gamma_{M_i} : \Gamma_{M_{i-1}}) = p$, and it is in case D if and only if $e_i = 1$. The number of the steps in case R is $\log_p(\Gamma_F : \Gamma_{K_0})$, and the number of the steps in case D is $\log_p[F : K_0] - \log_p(\Gamma_F : \Gamma_{K_0})$. Over the henselization of $M_{i-1}$, each step in case D has the defect $p$.
 
-This statement is not in Lean. Its claims on one step are in Lean with the hypotheses of the Lean forms of Theorem 11.3.6 and Lemma 11.3.7: `Singularity.hasBestPthPowerApproximation_iff_ramificationIndex_adjoin_eq` for the case of the step, and `Singularity.defect_henselization_adjoin_eq` for the defect over the henselization. The tower and the count of the steps are not in Lean.
+This statement is not in Lean. Its claims on one step are in Lean with the hypotheses of the Lean forms of Theorem 11.3.6 and Lemma 11.3.7: `Singularity.hasBestPthPowerApproximation_iff_ramificationIndex_adjoin_eq` for the case of the step, and `Singularity.defect_henselization_adjoin_eq` for the defect over the henselization. The tower of Proposition 11.1.6 is in Lean for the pairs of the class, with the theorem of Temkin as a hypothesis (`Singularity.IsInT7Class.exists_pthRoot_tower`, tamnd/singularity-lean#838). The case of each step of that tower and the count of the steps are not in Lean.
 
 Status: proved in this handbook. It is the last sentence of the part "The two cases of one step" of Section 2.8.
 
@@ -225,14 +225,14 @@ Let $a = u$. The field $K = k(t, u, x_2, x_3)$ is a rational function field in f
 ### What this section does not prove
 
 - It does not prove the existence of the completion and of the henselization of a valued field, the fact that a complete field of rank one is henselian, or the universal property of the henselization. We quote them from [Kuh-book] and Section 3.45.
-- It does not prove Target T7 in case R or in case D. The split of this section is the split of the two Lean statements `Singularity.LocalUniformizationPthRootStepRamified` and `Singularity.LocalUniformizationPthRootStepDefect`. Both are open for $n \ge 4$ outside the cells where local uniformization is known.
+- It does not prove Target T7 in case R or in case D. The split of this section is the split of the two Lean statements `Singularity.LocalUniformizationPthRootStepRamified` and `Singularity.LocalUniformizationPthRootStepDefect`. Both are open for $n \ge 4$ outside the cells where local uniformization is known. The cell split of Lean (`Singularity.Valuation.T7Assembly`, tamnd/singularity-lean#831) does not use this split. It uses the cells of Definition 11.1.4.
 - It does not treat valuations of rank greater than one, or residue fields that are not perfect.
 - It does not classify the defect extensions. Kuhlmann divides the Artin-Schreier defect extensions into dependent and independent ones [Kuh10b]. We do not treat the purely inseparable analogue.
 
 ### Status
 
 - Lemmas 11.3.1, 11.3.3, 11.3.4 and 11.3.5 and Theorem 11.3.6 are classical, and we prove them in full. They are Volume 5, Lemmas 4.6.1 to 4.6.5, Theorem 4.6.6 and Corollary 4.6.7. Theorem 11.3.6 is in Lean in all four parts (tamnd/singularity-lean#748), for subfields of a field $\Omega$ whose valuation has an archimedean value group. Part 4 is in Lean with no hypothesis that $E$ is henselian. Lemma 11.3.1, part 1, and Lemma 11.3.4 are in Lean in the same frame.
-- Lemma 11.3.7 is Lemma 2.8.7, and Corollary 11.3.8 is the last sentence of the part on the two cases of Section 2.8. Both are proved in full from the quoted facts on the henselization. Lemma 11.3.7 is in Lean for a field inside an algebraically closed field $\Omega$ whose valuation has an archimedean value group, with the henselization built inside $\Omega$ (#748). Corollary 11.3.8 is not in Lean.
+- Lemma 11.3.7 is Lemma 2.8.7, and Corollary 11.3.8 is the last sentence of the part on the two cases of Section 2.8. Both are proved in full from the quoted facts on the henselization. Lemma 11.3.7 is in Lean for a field inside an algebraically closed field $\Omega$ whose valuation has an archimedean value group, with the henselization built inside $\Omega$ (#748). Corollary 11.3.8 is not in Lean. The tower that it uses is in Lean (#838).
 - Definition 11.3.2 is a definition. Case R is `Singularity.HasBestPthPowerApproximation` in Lean.
 - Examples 11.3.9 and 11.3.10 are elementary. Example 11.3.10 uses Theorem 11.2.10.
 

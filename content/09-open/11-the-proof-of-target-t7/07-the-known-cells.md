@@ -44,7 +44,7 @@ The degrees multiply too, so $[F : F'^p] = [F' : F'^p]/[F' : F] = p^{n-1}$. By L
 2. $\nu$ has local uniformization.
 3. T7($1, k$) and T7$^{\mathrm{rc}}$($1, k$) hold, and each step $F(a^{1/p})/F$ with $a \in F \setminus F^p$ is in case R.
 
-Lean: `Singularity.hasLocalUniformization_of_trdeg_le_one` (part 2, for each valuation of a function field of transcendence degree at most 1 over any field). Parts 1 and 3 are not in Lean in this form.
+Lean: `Singularity.hasLocalUniformization_of_trdeg_le_one` (part 2, for each valuation of a function field of transcendence degree at most 1 over any field) and `Singularity.localUniformizationPthRootStep_one` (T7($1, k$) in part 3, with no hypothesis, tamnd/singularity-lean#851). T7$^{\mathrm{rc}}$($1, k$) is in Lean only through the theorem for the cell 1, `Singularity.T7Proof.regularCenterPthRootStepCellOne_of_cited` (#844), which takes the cited theorems for $n = 2$ and $n = 3$ as hypotheses. Part 1 and the case R of part 3 are not in Lean.
 
 Status: proved in this handbook. Part 2 is known (Volume 3, Proposition 4.1.7), and we give a full proof from quoted standard facts. Part 3 is Exercise 1 of Section 11.1 together with Lemma 11.7.1. We do not claim that it is new.
 
@@ -64,7 +64,7 @@ There is a second proof of part 2 inside this chapter: Proposition 11.6.3 gives 
 
 **Theorem 11.7.3 (the cell 1 for $n = 2$ and $n = 3$).** Let $n \in \{2, 3\}$. Each pair of $\mathcal{C}(n, k)$ has local uniformization, and T7($n, k$) and T7$^{\mathrm{rc}}$($n, k$) hold.
 
-This statement is not in Lean. The cited theorems are stated in Lean as the propositions `Singularity.LocalUniformizationTrdegTwo` (for $n = 2$) and `Singularity.localUniformization_three` (for $n = 3$). Both are stated, and neither is proved.
+Lean: `Singularity.T7Assembly.localUniformizationPthRootStepCellOne_of_cited` (T7 in the cell 1, tamnd/singularity-lean#831) and `Singularity.T7Proof.regularCenterPthRootStepCellOne_of_cited` (T7$^{\mathrm{rc}}$ in the cell 1, #844), with the cited theorems as hypotheses. Local uniformization of each pair for $n \le 3$ is `Singularity.T7Proof.hasLocalUniformization_of_le_three` (#844), with the same hypotheses. The cited theorems are stated in Lean as the propositions `Singularity.LocalUniformizationTrdegTwo` (for $n = 2$) and `Singularity.localUniformization_three` (for $n = 3$). Both are stated, and neither is proved.
 
 Status: a theorem of the literature with an elementary step. Local uniformization for $n = 2$ is the theorem of Abhyankar [Abh56s] (Volume 3, Theorem 4.1.4). For $n = 3$ it is the theorem of Cossart and Piltant [CP08], [CP09] (Volume 3, Theorem 4.1.5). We cite both, and we do not prove them. The step to Target T7 is Theorem 11.1.8, part 2.
 
@@ -76,7 +76,7 @@ In the cell 1 both cases of Section 11.3 occur for $n \ge 2$. Example 11.2.11 gi
 
 **Theorem 11.7.4 (the cell 2).** Let $n \ge 1$, and let $(K, \nu) \in \mathcal{C}(n, k)$ with $s = 0$. Then $\nu$ has local uniformization. For each $a \in K \setminus K^p$ the step $K'/K$ is in case R, and $w$ has local uniformization. In particular T7 and T7$^{\mathrm{rc}}$ hold in the cell 2 for each $n \ge 4$.
 
-This statement is not in Lean. The theorem of Knaf and Kuhlmann is the proposition `Singularity.localUniformization_abhyankar` (the statement only). From it as a hypothesis, `Singularity.hasLocalUniformization_of_isAbhyankarValuation_of_perfectField` gives local uniformization of each Abhyankar valuation over a perfect field. The special case $K = k(x_1, \dots, x_n)$, where the values $\nu(x_1), \dots, \nu(x_n)$ are linearly independent over $\mathbb{Z}$, is proved in Lean with no hypothesis: it is a case of `Singularity.hasLocalUniformization_of_isAbhyankarValuation_of_finrank_residueField_eq`, with $K_0 = K$.
+Lean: `Singularity.T7Assembly.localUniformizationPthRootStepCellTwo_holds` (T7 in the cell 2, tamnd/singularity-lean#831) and `Singularity.T7Proof.regularCenterPthRootStepCellTwo_holds` (T7$^{\mathrm{rc}}$ in the cell 2, #844), for each prime $p$ with no hypothesis. Their proofs use Theorem 13.7.5 (`Singularity.localUniformizationCellAlgClosed_abhyankar_holds`) in place of the theorem of Knaf and Kuhlmann. Theorem 13.7.5 is a result of this project, and an outside expert has not read it. It also gives the first claim of the theorem. The form with the theorem of Knaf and Kuhlmann as a hypothesis is `Singularity.T7Assembly.localUniformizationPthRootStepCellTwo_of_localUniformization_abhyankar`. That theorem is the proposition `Singularity.localUniformization_abhyankar` (the statement only). The case R of the step is not in Lean.
 
 Status: a theorem of the literature with steps proved here. Local uniformization is [KK05, Theorem 1.1] (Theorem 2.7.6). We cite it, and we do not prove it. Lemma 11.7.1 and the step to Target T7 are proved here. A second proof of local uniformization is Theorem 13.7.5, a result of this project that an outside expert has not read.
 
@@ -95,7 +95,7 @@ In the cell 3 the input is Target T1 in the form of Theorem 4.1.3. This form giv
 3. Let $S \subseteq \mathcal{O}_\nu$ be finite, and let $L$, $w$, $q$ and the tower $K_0 = M_0 \subsetneq \dots \subsetneq M_r = K$ be as in Proposition 11.1.6, for $(K, \nu)$ in the place of $(F, \nu)$. Then $L$, $K_0$ and each $M_i$ satisfy M and have a good ring.
 4. T7 and T7$^{\mathrm{rc}}$ hold in the cell 3 for each $n \ge 4$.
 
-This statement is not in Lean. Local uniformization of the pairs with $s = 1$ and a finitely generated value group is proved in Lean: the statement `Singularity.LocalUniformizationDefectOneFinitelyGenerated p r` has the proof `Singularity.T1Proof.localUniformizationDefectOneFinitelyGenerated_holds`. The property M of Theorem 4.1.3 is proved in Lean for each prime $p$: the statement `Singularity.PropertyMDefectOneFinitelyGenerated p r` has the proof `Singularity.T1PropertyM.propertyMDefectOneFinitelyGenerated_holds` (tamnd/singularity-lean#712). Part 2 for the property M is `Singularity.T7PropertyMStep.propertyM_pthRootStep_finitelyGenerated` (tamnd/singularity-lean#787), and part 4 for T7 is `Singularity.T7ClassClosure.localUniformizationPthRootStepFinitelyGenerated_holds` (Theorem 11.2.10, tamnd/singularity-lean#783). Both have no open Prop. The closure of Proposition 11.2.6 is in Lean in part. The good rings, part 3 and T7$^{\mathrm{rc}}$ are not in Lean.
+This statement is not in Lean. Local uniformization of the pairs with $s = 1$ and a finitely generated value group is proved in Lean: the statement `Singularity.LocalUniformizationDefectOneFinitelyGenerated p r` has the proof `Singularity.T1Proof.localUniformizationDefectOneFinitelyGenerated_holds`. The property M of Theorem 4.1.3 is proved in Lean for each prime $p$: the statement `Singularity.PropertyMDefectOneFinitelyGenerated p r` has the proof `Singularity.T1PropertyM.propertyMDefectOneFinitelyGenerated_holds` (tamnd/singularity-lean#712). Part 2 for the property M is `Singularity.T7PropertyMStep.propertyM_pthRootStep_finitelyGenerated` (tamnd/singularity-lean#787), and part 4 for T7 is `Singularity.T7ClassClosure.localUniformizationPthRootStepFinitelyGenerated_holds` (Theorem 11.2.10, tamnd/singularity-lean#783). Both have no open Prop. The closure of Proposition 11.2.6 is in Lean, except its part 3 (tamnd/singularity-lean#827). For part 4, T7 in the cell 3 is `Singularity.T7Assembly.localUniformizationPthRootStepCellThree_holds` (#831), and T7$^{\mathrm{rc}}$ in the cell 3 is `Singularity.T7Proof.regularCenterPthRootStepCellThree_holds` (#844). Both have no open Prop. Good rings are defined in Lean (`Singularity.IsGoodRing`, #830), but the good rings of parts 1 to 3 are not in Lean. Part 3 is not in Lean.
 
 Status: proved in this handbook from Theorem 4.1.3 (Target T1). The status of the result is the status of Theorem 4.1.3: a result of this project with a written proof, read inside the project, that no outside expert has read. The steps from Theorem 4.1.3 to this theorem are elementary.
 
@@ -113,7 +113,7 @@ For $n = 2$ and $n = 3$ the pairs of Theorem 11.7.5 lie in the cell 1. For them 
 
 **Corollary 11.7.6 (Target T7 in the known cells).** Let $n \ge 1$, and let $c$ be the cell 1, the cell 2 or the cell 3 for this $n$. Then each pair in $c$ has local uniformization, and T7 and T7$^{\mathrm{rc}}$ hold in $c$. In particular, for $n = 4$, the conclusion of Target T7 holds for each pair of $\mathcal{C}(4, k)$ with $s = 0$, and for each pair with $s = 1$ and a finitely generated value group.
 
-This statement is not in Lean.
+Lean: for $n \le 3$, `Singularity.T7Assembly.localUniformizationPthRootStep_of_le_three` (T7, tamnd/singularity-lean#831), `Singularity.T7Proof.regularCenterPthRootStep_of_le_three` (T7$^{\mathrm{rc}}$, #844) and `Singularity.T7Proof.hasLocalUniformization_of_le_three` (local uniformization, #844), with the cited theorems for $n = 2$ and $n = 3$ as hypotheses. For $n = 1$, T7 is `Singularity.localUniformizationPthRootStep_one`, with no hypothesis (#851). For the cells 2 and 3, the theorems of the Lean lines of Theorems 11.7.4 and 11.7.5 give T7 and T7$^{\mathrm{rc}}$ with no open Prop.
 
 Status: an assembly of Proposition 11.7.2 and Theorems 11.7.3, 11.7.4 and 11.7.5, with their status. For $n = 1$ it is proved in this handbook. For $n = 2$ and $n = 3$ it rests on [Abh56s] and [CP08], [CP09]. In the cell 2 it rests on [KK05, Theorem 1.1]. In the cell 3 it rests on Theorem 4.1.3, a result of this project that no outside expert has read.
 
@@ -146,11 +146,11 @@ Status: an assembly of Proposition 11.7.2 and Theorems 11.7.3, 11.7.4 and 11.7.5
 ### Status
 
 - Lemma 11.7.1 is proved in full from Volume 3, Corollary 2.2.4, and a quoted standard fact. Part 1 is in Lean.
-- Proposition 11.7.2 is proved in full from quoted standard facts. Part 2 is in Lean for each valuation of a function field of transcendence degree at most 1.
-- Theorem 11.7.3 is a theorem of the literature, with the step of Theorem 11.1.8, part 2.
-- Theorem 11.7.4 is a theorem of the literature [KK05, Theorem 1.1], with the steps of Lemma 11.7.1 and Theorem 11.1.8, part 2.
-- Theorem 11.7.5 is proved here from Theorem 4.1.3, a result of this project that no outside expert has read. Its parts on local uniformization and on the property M of a pair with $s = 1$ and a finitely generated value group are in Lean (Theorems 4.8.1 and 4.8.24). Part 2 for the property M and part 4 for T7 are in Lean with no open Prop (tamnd/singularity-lean#783 and #787).
-- Corollary 11.7.6 is an assembly with the status of its parts.
+- Proposition 11.7.2 is proved in full from quoted standard facts. Part 2 is in Lean for each valuation of a function field of transcendence degree at most 1. T7($1, k$) of part 3 is in Lean with no hypothesis (tamnd/singularity-lean#851).
+- Theorem 11.7.3 is a theorem of the literature, with the step of Theorem 11.1.8, part 2. Its step to T7 and T7$^{\mathrm{rc}}$ is in Lean, with the cited theorems as hypotheses (#831, #844).
+- Theorem 11.7.4 is a theorem of the literature [KK05, Theorem 1.1], with the steps of Lemma 11.7.1 and Theorem 11.1.8, part 2. T7 and T7$^{\mathrm{rc}}$ in the cell 2 are in Lean with no hypothesis, through Theorem 13.7.5 (#831, #844).
+- Theorem 11.7.5 is proved here from Theorem 4.1.3, a result of this project that no outside expert has read. Its parts on local uniformization and on the property M of a pair with $s = 1$ and a finitely generated value group are in Lean (Theorems 4.8.1 and 4.8.24). Part 2 for the property M and part 4 for T7 are in Lean with no open Prop (tamnd/singularity-lean#783 and #787). T7 and T7$^{\mathrm{rc}}$ in the cell 3 are in Lean with no open Prop (#831, #844). The good rings of the theorem are not in Lean.
+- Corollary 11.7.6 is an assembly with the status of its parts. It is in Lean, with the cited theorems for $n = 2$ and $n = 3$ as hypotheses in the cell 1 (#831, #844, #851).
 - Examples 11.7.7 to 11.7.9 are computed by hand.
 
 ### Notes and references

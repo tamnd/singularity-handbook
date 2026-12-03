@@ -18,7 +18,7 @@ In this section $k$ is an algebraically closed field of characteristic $p > 0$. 
 
 **Lemma 11.9.1 (sets closed under steps).** Let $c$ be a set of pairs of $\mathcal{C}(n, k)$ that is closed under steps. If each pair in $c$ has local uniformization, then T7 and T7$^{\mathrm{rc}}$ hold in $c$.
 
-This statement is not in Lean.
+This statement is not in Lean in this form. For one pair, `Singularity.T7Proof.hasRegularCenter_image_of_hasLocalUniformization` (tamnd/singularity-lean#844) gives the regular center of T7$^{\mathrm{rc}}$ from local uniformization of $w$. `Singularity.T7Assembly.hasLocalUniformization_of_step` (#831) gives local uniformization of $w$ when each pair with the data of the cell of $(K, \nu)$ has local uniformization. The Lean proofs of T7 and T7$^{\mathrm{rc}}$ in the cells 2 and 3 follow this lemma.
 
 Status: proved in this handbook. It is the proof of Theorem 11.1.8, part 2, for any set closed under steps.
 
@@ -57,7 +57,7 @@ The complete case is larger than the case $\Gamma \cong \mathbb{Z}$. We do not c
 3. T7$^{\mathrm{rc}}$ holds in the cell 5 if and only if Conjecture 2.7.12 (kernel K3) holds for $k$.
 4. T7$^{\mathrm{rc}}$($4, k$) holds if and only if K2 and K3 hold for $k$. In each case of parts 1 to 4, T7 holds in the same set of pairs.
 
-This statement is not in Lean. Target T7 for $n = 4$ is the proposition `Singularity.LocalUniformizationPthRootStepFour p`. It is stated and open.
+This statement is not in Lean in this form. The "if" directions of parts 1, 3 and 4 are in Lean for each $n \ge 4$, parts 3 and 4 with a stronger hypothesis in place of K3. `Singularity.T7Proof.regularCenterPthRootStepCellFour_of_notFinitelyGenerated` (tamnd/singularity-lean#844) gives T7$^{\mathrm{rc}}$ in the cell 4 from kernel K2 (`Singularity.LocalUniformizationDefectOneNotFinitelyGenerated p (n - 1)`). `Singularity.T7Proof.regularCenterPthRootStepCellFive_of_cells` gives T7$^{\mathrm{rc}}$ in the cell 5 from local uniformization in each cell $(r, s)$ with $r + s = n$ and $s \ge 2$ (`Singularity.LocalUniformizationCellAlgClosed p r s`). This hypothesis asks more than K3, because it includes the complete case. `Singularity.T7Proof.regularCenterPthRootStep_of_four_le` gives T7$^{\mathrm{rc}}$($n, k$) from T7$^{\mathrm{rc}}$ in the cells 4 and 5. The forms for T7 are `Singularity.T7Assembly.localUniformizationPthRootStepCellFour_of_notFinitelyGenerated`, `Singularity.T7Assembly.localUniformizationPthRootStepCellFive_of_cells` and `Singularity.T7Assembly.localUniformizationPthRootStep_of_four_le` (#831). The "only if" directions and part 2 are not in Lean. Target T7 for $n = 4$ is also the proposition `Singularity.LocalUniformizationPthRootStepFour p`. It is stated and open. The end theorem `Singularity.T7Proof.hasLocalUniformization_of_four_le` takes T7$^{\mathrm{rc}}$ in the cells 4 and 5 as its open inputs (Section 11.10).
 
 Status: parts 1 to 3 are proved in this handbook from Theorem 11.1.8 and, in part 3, from [KK09, Theorem 1.5]. Part 4 uses also Theorem 11.7.4 [KK05, Theorem 1.1] and Theorem 11.7.5, which rests on Theorem 4.1.3, a result of this project that no outside expert has read. The proof is new in this form, and it is not yet in a journal. It is bookkeeping, and the kernels on the right side are open. So this theorem proves no case of Target T7.
 
@@ -161,10 +161,10 @@ The table lists the cells of Definition 11.1.4 and what this chapter proves in e
 
 | Cell | Condition | Local uniformization | T7 and T7$^{\mathrm{rc}}$ | M across the step | This chapter |
 |---|---|---|---|---|---|
-| 1 | $n = 1$ | proved, also in Lean (Proposition 11.7.2) | proved, each step in case R | (not defined, $s = 0$) | Proposition 11.7.2 |
-| 1 | $n \in \{2, 3\}$ | known [Abh56s], [CP08], [CP09] | known, with Theorem 11.1.8 | proved for $s = 1$ from Theorem 3.48.7 | Theorem 11.7.3, Theorem 11.8.8 |
-| 2 | $n \ge 4$, $s = 0$ | known [KK05] | known, each step in case R | (not defined) | Theorem 11.7.4 |
-| 3 | $n \ge 4$, $s = 1$, $\Gamma$ finitely generated | proved from Theorem 4.1.3, also in Lean | proved from Theorem 4.1.3, T7 also in Lean | proved from Theorem 4.1.3, also in Lean | Theorem 11.7.5, Theorem 11.8.8 |
+| 1 | $n = 1$ | proved, also in Lean (Proposition 11.7.2) | proved, each step in case R; T7 also in Lean | (not defined, $s = 0$) | Proposition 11.7.2 |
+| 1 | $n \in \{2, 3\}$ | known [Abh56s], [CP08], [CP09] | known, with Theorem 11.1.8; in Lean from the cited theorems | proved for $s = 1$ from Theorem 3.48.7 | Theorem 11.7.3, Theorem 11.8.8 |
+| 2 | $n \ge 4$, $s = 0$ | known [KK05]; in Lean through Theorem 13.7.5 | known, each step in case R; in Lean through Theorem 13.7.5 | (not defined) | Theorem 11.7.4 |
+| 3 | $n \ge 4$, $s = 1$, $\Gamma$ finitely generated | proved from Theorem 4.1.3, also in Lean | proved from Theorem 4.1.3, T7 and T7$^{\mathrm{rc}}$ also in Lean | proved from Theorem 4.1.3, also in Lean | Theorem 11.7.5, Theorem 11.8.8 |
 | 4, tame | $s = 1$, $\Gamma$ not finitely generated, $\dim\Gamma/p\Gamma = n - 1$ | claim (Theorem 5.1.1) | claim | claim | Corollary 11.12.3, Theorem 11.12.2 |
 | 4, wild | $s = 1$, $\dim\Gamma/p\Gamma < n - 1$ | open (T3) | open; for $n = 4$, T7$^{\mathrm{rc}}$ is equivalent to the half of T3($3$) on local uniformization | open (Problem 11.9.9) | Theorem 11.9.3, Problem 11.9.5 |
 | 5 | $s \ge 2$, $\Gamma \cong \mathbb{Z}$ | known [KK09] | known, with Proposition 11.9.2 | (not defined) | Proposition 11.9.2; MJ by Theorem 11.14.12 |
@@ -204,7 +204,7 @@ In the cells 2, 3 and 5 with $\Gamma \cong \mathbb{Z}$ the proofs of Target T7 d
 - Problems 11.9.5, 11.9.6, 11.9.8 and 11.9.9 are open.
 - Remark 11.9.7 reports the status of Problem 11.6.5, which is open for $n \ge 4$.
 - Example 11.9.11 uses Corollary 6.10.17, a claim.
-- Nothing in this section is in Lean. Target T7 for $n = 4$, the wild part of the cell 4, (UP$_m$) and T5-R are stated in Lean as propositions, and none of them has a proof there. T9 is stated in Lean and proved there (tamnd/singularity-lean#717). The two Lean forms of Theorem 5.1.1, which give the tame part of the cell 4, are stated too. For each prime $p$ both are proved in Lean, as a result of this project (tamnd/singularity-lean#698, Remark 11.12.5). The case $p = 0$ is proved in Lean too, as a result of this project (tamnd/singularity-lean#744, Volume 9, Section 5.19).
+- Theorem 11.9.3 is in Lean in part: the "if" directions of parts 1, 3 and 4 hold for each $n \ge 4$, parts 3 and 4 with a stronger hypothesis in place of K3 (tamnd/singularity-lean#831, #844). The other statements of this section are not in Lean. Target T7 for $n = 4$, the wild part of the cell 4, (UP$_m$) and T5-R are stated in Lean as propositions, and none of them has a proof there. T9 is stated in Lean and proved there (tamnd/singularity-lean#717). The two Lean forms of Theorem 5.1.1, which give the tame part of the cell 4, are stated too. For each prime $p$ both are proved in Lean, as a result of this project (tamnd/singularity-lean#698, Remark 11.12.5). The case $p = 0$ is proved in Lean too, as a result of this project (tamnd/singularity-lean#744, Volume 9, Section 5.19).
 
 ### Notes and references
 

@@ -21,7 +21,7 @@ We keep the setting of Section 11.1. So $k$ is algebraically closed of character
 1. Let $M$ be a field with $k \subseteq M \subseteq F$ and $[F : M] < \infty$. Then $M/k$ is a function field of transcendence degree $n$.
 2. Let $L/F$ be a finite extension. Then $L/k$ is a function field of transcendence degree $n$.
 
-Lean: `Singularity.T7ClassClosure.isFunctionField_of_finiteDimensional` and `Singularity.trdeg_eq_of_finiteDimensional` (part 2), with no open Prop. `Singularity.trdeg_eq_of_finiteDimensional` also gives the transcendence degree $n$ in part 1. The finite generation of $M/k$ in part 1 is not in Lean.
+Lean: `Singularity.T7ClassGeneral.isFunctionField_of_isScalarTower` (part 1, for each field between $k$ and $F$, tamnd/singularity-lean#827), and `Singularity.T7ClassClosure.isFunctionField_of_finiteDimensional` and `Singularity.trdeg_eq_of_finiteDimensional` (part 2), with no open Prop. `Singularity.trdeg_eq_of_finiteDimensional` also gives the transcendence degree $n$ in part 1.
 
 Status: elementary. We give the proof.
 
@@ -74,7 +74,7 @@ Part 4 fails without the finite index. The group $G = \mathbb{Z}[1/p]$ has $G = 
 1. Let $M$ be a field with $k \subseteq M \subseteq F$. Then $M\nu = k$.
 2. Let $(L, w)/(F, \nu)$ be an extension of valued fields with $[L : F]$ finite. Then $Lw = k$.
 
-Lean: `Singularity.T7ClassClosure.surjective_algebraMap_residueField_of_pow_mem` (part 2, when $L^{p^e} \subseteq F$ for some $e$), with no open Prop. Part 1, and part 2 for a general finite extension, are not in Lean.
+Lean: `Singularity.T7ClassGeneral.surjective_algebraMap_residueField_comap` (part 1) and `Singularity.T7ClassGeneral.surjective_algebraMap_residueField_of_finiteDimensional` (part 2, for an algebraically closed field $k$, as in this chapter), with no open Prop (tamnd/singularity-lean#827). The form of part 2 when $L^{p^e} \subseteq F$ for some $e$ is `Singularity.T7ClassClosure.surjective_algebraMap_residueField_of_pow_mem`.
 
 Status: elementary. We give the proof.
 
@@ -95,7 +95,7 @@ The next proposition is Lemma 2.8.2, with the $p$-rank added and with full proof
 3. $\dim_{\mathbb{F}_p}\Gamma_M/p\Gamma_M = \dim_{\mathbb{F}_p}\Gamma_F/p\Gamma_F$.
 4. Let $R \subseteq M$ be a local domain that is essentially of finite type over $k$, with fraction field $M$, dominated by $\nu$. Then the residue field of $R$ is $k$, and $\dim R = n$.
 
-Lean: in part, with no open Prop. Let $F^{p^e} \subseteq M$ for some $e$. Then `Singularity.T7ClassClosure.ringKrullDim_eq_of_pow_mem` gives that $\nu$ has rank one on $M$, and `Singularity.T7ClassClosure.rationalRank_eq_of_pow_mem` gives the equal rational ranks (part 1). For part 2, `Singularity.T7ClassClosure.module_finite_valueGroup_comap` gives that $\Gamma_M$ is finitely generated if $\Gamma_F$ is finitely generated, for each subfield $M$, and `Singularity.T7ClassClosure.module_finite_valueGroup_of_pow_mem` gives the converse when $F^{p^e} \subseteq M$. The transcendence degree $n$ of $M$ is `Singularity.trdeg_eq_of_finiteDimensional`. The rest is not in Lean: part 1 for a general subfield of finite index, the claim that $M/k$ is a function field, the residue field of $M$, the bound $(\Gamma_F : \Gamma_M) \le [F : M]$, the isomorphism $\Gamma_M \cong \mathbb{Z}^r$, part 3 and part 4.
+Lean: parts 1, 2 and 4, with no open Prop (tamnd/singularity-lean#827). `Singularity.IsInT7Class.comap_of_finiteDimensional` gives $(M, \nu) \in \mathcal{C}(n, k)$. `Singularity.IsInT7Class.rationalRank_eq_and_index_le` gives the bound $(\Gamma_F : \Gamma_M) \le [F : M]$, the equal rational ranks, and part 2 for finite generation. `Singularity.IsInT7Class.localDomain` is part 4. In part 4 Lean does not ask that $\nu$ dominates $R$. It asks only that $R$ maps into $\mathcal{O}_\nu$. The isomorphism $\Gamma_M \cong \mathbb{Z}^r$ is not stated in Lean, and part 3 is not in Lean. The earlier forms for $F^{p^e} \subseteq M$ are in the module `Singularity.Valuation.T7ClassClosure` (#783).
 
 Status: a result of this project. Parts 1, 2 and 4 are Lemma 2.8.2. Part 3 is new in this handbook. The statement is elementary, and we do not claim that it is new.
 
@@ -113,7 +113,7 @@ Part 4 says that a regular local ring of a model of $M$ at the center of $\nu$ h
 2. $\Gamma_K$ is finitely generated if and only if $\Gamma_{K'}$ is finitely generated.
 3. $\dim_{\mathbb{F}_p}\Gamma_{K'}/p\Gamma_{K'} = \dim_{\mathbb{F}_p}\Gamma_K/p\Gamma_K$.
 
-Lean: in part, with no open Prop. Let $K'^{p^e} \subseteq K$ for some $e$. Then `Singularity.T7ClassClosure.isFunctionField_of_finiteDimensional`, `Singularity.trdeg_eq_of_finiteDimensional`, `Singularity.T7ClassClosure.ringKrullDim_eq_of_pow_mem`, `Singularity.T7ClassClosure.surjective_algebraMap_residueField_of_pow_mem` and `Singularity.T7ClassClosure.rationalRank_eq_of_pow_mem` give $(K', w) \in \mathcal{C}(n, k)$ with the rational rank of $\Gamma_K$ (part 1). For part 2, `Singularity.T7ClassClosure.module_finite_valueGroup_of_pow_mem` goes up from $\Gamma_K$ to $\Gamma_{K'}$, and `Singularity.T7ClassClosure.module_finite_valueGroup_comap` goes down for each extension. The first two names hold for each finite extension. The step $K' = K(a^{1/p})$ has $K'^p \subseteq K$ (`Singularity.T7ClassClosure.pow_mem_fieldRange_of_adjoin_eq_top`), and it is finite (`Singularity.T7ClassClosure.finiteDimensional_of_adjoin_eq_top`). The proposition for a general finite extension, the bound $(\Gamma_{K'} : \Gamma_K) \le [K' : K]$ and part 3 are not in Lean.
+Lean: parts 1 and 2, with no open Prop (tamnd/singularity-lean#827). `Singularity.IsInT7Class.of_finiteDimensional` gives $(K', w) \in \mathcal{C}(n, k)$ for an algebraically closed field $k$. `Singularity.IsInT7Class.rationalRank_eq_and_index_le` gives the bound $(\Gamma_{K'} : \Gamma_K) \le [K' : K]$, the equal rational ranks, and part 2. The step $K' = K(a^{1/p})$ is finite (`Singularity.T7ClassClosure.finiteDimensional_of_adjoin_eq_top`). Part 3 is not in Lean. The earlier forms for $K'^{p^e} \subseteq K$ are in the module `Singularity.Valuation.T7ClassClosure` (#783).
 
 Status: elementary. We give the proof.
 
@@ -127,7 +127,7 @@ The rank one of $w$ needs the finite index: Lemma 11.2.3, part 5, goes up from $
 2. Let $M$ be a field with $k \subseteq M \subseteq K$ and $[K : M]$ finite. Then $(M, \nu)$ lies in the same cell as $(K, \nu)$, and in the same tame or wild part.
 3. In particular, let $a \in K \setminus K^p$, and let $K' = K(a^{1/p})$ with the extension $w$ of $\nu$. Then $(K', w)$ lies in the same cell as $(K, \nu)$. Each cell, and each part of the cell 4, is closed under the step $K \to K(a^{1/p})$.
 
-This statement is not in Lean. For the step of part 3, the names of Proposition 11.2.6 give that $(K', w)$ lies in $\mathcal{C}(n, k)$ with the rational rank of $\Gamma_K$, and that $\Gamma_{K'}$ is finitely generated if and only if $\Gamma_K$ is finitely generated.
+This statement is not in Lean in this form. For parts 1 and 2 the names of Propositions 11.2.5 and 11.2.6 give the class, the rational rank and the finite generation of the value group, and these data fix the cell. `Singularity.T7Assembly.hasLocalUniformization_of_step` (tamnd/singularity-lean#831) uses part 3: if each pair with the data of the cell of $(K, \nu)$ has local uniformization, then $w$ has local uniformization. The parts of the cell 4 are not in Lean.
 
 Status: elementary. It follows from Propositions 11.2.5 and 11.2.6.
 
@@ -147,7 +147,7 @@ The next proposition is Proposition 2.8.4, with the cells added and with full pr
 2. $(L, w)$ lies in $\mathcal{C}(n, k)$, in the same cell as $(F, \nu)$. We have $\Gamma_L = \frac{1}{q}\Gamma_{K_0}$, that is, $\Gamma_{K_0} = q\Gamma_L$.
 3. For each $i$, the ramification index $e_i = (\Gamma_{M_i} : \Gamma_{M_{i-1}})$ is $1$ or $p$, and the residue degree is $1$. The number of the indices $i$ with $e_i = p$ is $\log_p(\Gamma_F : \Gamma_{K_0})$, and the number of the indices with $e_i = 1$ is $\log_p[F : K_0] - \log_p(\Gamma_F : \Gamma_{K_0})$. These numbers depend only on $K_0$, not on the choice of the tower.
 
-Lean: in part, with no open Prop, by the names of Proposition 2.8.4. Lean treats an extension $E_2/E_1$ with $E_2^{p^e} \subseteq E_1$, and this covers $L/F$, $L/K_0$ and $F/M_i$. The map $\varphi$ is `Singularity.T7ClassClosure.descent`. For $M_i$, Lean gives the rank one, the rational rank of $\Gamma_F$, and a finitely generated value group when $\Gamma_F$ is finitely generated (`Singularity.T7ClassClosure.ringKrullDim_eq_of_pow_mem`, `Singularity.T7ClassClosure.rationalRank_eq_of_pow_mem` and `Singularity.T7ClassClosure.module_finite_valueGroup_comap`). For $L$, Lean gives the function field, the transcendence degree $n$, the rank one and the residue field $k$ (`Singularity.T7ClassClosure.isFunctionField_of_finiteDimensional`, `Singularity.trdeg_eq_of_finiteDimensional`, `Singularity.T7ClassClosure.ringKrullDim_eq_of_pow_mem` and `Singularity.T7ClassClosure.surjective_algebraMap_residueField_of_pow_mem`). The tower, the function field and the residue field of $M_i$, the parts of the cell 4, the equation $\Gamma_{K_0} = q\Gamma_L$ and part 3 are not in Lean.
+Lean: parts 1 and 2, with no open Prop except the theorem of Temkin for the tower. `Singularity.IsInT7Class.exists_pthRoot_tower` (tamnd/singularity-lean#838) puts each field between $K_0$ and $F$ in the class, and `Singularity.IsInT7Class.rationalRank_eq_and_index_le` gives the rational rank of $\Gamma_F$ and the finite generation on each $M_i$ (#827). So each $M_i$ lies in the cell of $F$. For part 2, `Singularity.IsInT7Class.of_finiteDimensional` puts $(L, w)$ in the class, `Singularity.IsInT7Class.frobenius` puts $L^q$ with the restriction of $w$ in the class, and `Singularity.T7ClassGeneral.valueSubgroup_frobeniusField` gives $\Gamma_{L^q} = q\Gamma_L$ (#827). The map $\varphi$ is `Singularity.T7ClassClosure.descent`. The parts of the cell 4 and part 3 are not in Lean.
 
 Status: a result of this project. It is Proposition 2.8.4 with the cells added. The proof is new, and it is not yet in a journal. The statement is elementary, and we do not claim that it is new.
 
@@ -163,7 +163,7 @@ In the cell 3 local uniformization is known from Target T1. Corollary 11.2.7 the
 
 **Theorem 11.2.10 (Target T7 in the cell $s = 1$ with a finitely generated value group).** Let $n \ge 2$, and let $(K, \nu) \in \mathcal{C}(n, k)$ with the transcendence defect $s = 1$ and a finitely generated value group. Let $a \in K \setminus K^p$, let $K' = K(\theta)$ with $\theta^p = a$, and let $w$ be the extension of $\nu$ to $K'$. Then $w$ has local uniformization. In particular, T7 and T7$^{\mathrm{rc}}$ hold in the cell 3 for each $n \ge 4$.
 
-Lean: `Singularity.T7ClassClosure.localUniformizationPthRootStepFinitelyGenerated_holds` and `Singularity.T7ClassClosure.localUniformizationPthRootStep_finitelyGeneratedCorankOne`, with no open Prop (tamnd/singularity-lean#783). They prove the Prop `Singularity.LocalUniformizationPthRootStepFinitelyGenerated p r`: $k$ is algebraically closed, the transcendence degree is $r + 1$, the valuation has rank one and residue field $k$, and the value group is finitely generated of rational rank $r$. The Prop keeps the hypothesis of T7 that $\nu$ has local uniformization, and the proof does not use it. The last sentence of the theorem and T7$^{\mathrm{rc}}$ are not in Lean.
+Lean: `Singularity.T7ClassClosure.localUniformizationPthRootStepFinitelyGenerated_holds` and `Singularity.T7ClassClosure.localUniformizationPthRootStep_finitelyGeneratedCorankOne`, with no open Prop (tamnd/singularity-lean#783). They prove the Prop `Singularity.LocalUniformizationPthRootStepFinitelyGenerated p r`: $k$ is algebraically closed, the transcendence degree is $r + 1$, the valuation has rank one and residue field $k$, and the value group is finitely generated of rational rank $r$. The Prop keeps the hypothesis of T7 that $\nu$ has local uniformization, and the proof does not use it. For the last sentence of the theorem, T7 in the cell 3 is `Singularity.T7Assembly.localUniformizationPthRootStepCellThree_holds` (#831), and T7$^{\mathrm{rc}}$ in the cell 3 is `Singularity.T7Proof.regularCenterPthRootStepCellThree_holds` (#844). Both hold for each prime $p$ with no open Prop.
 
 Status: proved in this handbook from Theorem 4.1.3 (Target T1). The status of the result is the status of Theorem 4.1.3: a result of this project with a written proof, read inside the project, that no outside expert has read. The step from Theorem 4.1.3 to Theorem 11.2.10 is elementary.
 
@@ -184,7 +184,7 @@ The other tower $K_0 \subsetneq M_1' = k(t^p, u) \subsetneq F$ has the steps in 
 1. Let $G = \mathbb{Z} + \mathbb{Z}\sqrt{2}$ and $H = \mathbb{Z} + p\mathbb{Z}\sqrt{2}$. Compute $(G : H)$, $\dim_{\mathbb{F}_p}G/pG$ and $\dim_{\mathbb{F}_p}H/pH$, and check Lemma 11.2.3, part 4. Then let $G' = \mathbb{Z}[1/p] + \mathbb{Z}\sqrt{2}$. Compute $\dim_{\mathbb{F}_p}G'/pG'$ and compare it with $\operatorname{rr}G'$.
 2. Show that a nonzero subgroup of $\mathbb{R}$ of finite rational rank $r$ with $\dim_{\mathbb{F}_p}G/pG = r$ need not be finitely generated. Hint: take $G = \mathbb{Z}[1/\ell]$ for a prime $\ell \ne p$, and compute $G/pG$.
 3. Let $F = k(x, y)$ with the weights $(1, \sqrt{2})$ of Example 11.1.10, and take $q = p^2$ in Proposition 11.1.6. Show that $[F : K_0] = p^4$ and $(\Gamma_F : \Gamma_{K_0}) = p^4$. Conclude that each of the four steps of each tower has $e_i = p$.
-4. Let $F/k$ be a function field of transcendence degree $n$, and let $E$ be any field with $k \subseteq E \subseteq F$. Show that $E/k$ is finitely generated, also when $[F : E]$ is infinite. Hint: choose a transcendence basis $t$ of $E/k$, and extend it by $u$ to one of $F/k$. Show that $[E(u) : k(t, u)]$ is finite and equal to $[E : k(t)]$. Compare with Lemma 10.2.2.
+4. Let $F/k$ be a function field of transcendence degree $n$, and let $E$ be any field with $k \subseteq E \subseteq F$. Show that $E/k$ is finitely generated, also when $[F : E]$ is infinite. In Lean this is `Singularity.T7ClassGeneral.isFunctionField_of_isScalarTower` (tamnd/singularity-lean#827). Hint: choose a transcendence basis $t$ of $E/k$, and extend it by $u$ to one of $F/k$. Show that $[E(u) : k(t, u)]$ is finite and equal to $[E : k(t)]$. Compare with Lemma 10.2.2.
 5. Let $k_0 = \mathbb{F}_p$, which is perfect and not algebraically closed. Let $F = k_0(t)$ with the $t$-adic valuation, and let $L = \mathbb{F}_{p^2}(t)$ with the $t$-adic valuation. Show that $L/F$ is finite and separable, that $F\nu = \mathbb{F}_p$, and that $Lw = \mathbb{F}_{p^2}$. Which part of Lemma 11.2.4 fails, and why does it not fail over an algebraically closed field?
 
 ### What this section does not prove
@@ -195,9 +195,9 @@ The other tower $K_0 \subsetneq M_1' = k(t^p, u) \subsetneq F$ has the steps in 
 
 ### Status
 
-- Lemmas 11.2.1, 11.2.2, 11.2.3 and 11.2.4, Propositions 11.2.5 and 11.2.6 and Corollary 11.2.7 are elementary, and we prove them in full. Lemma 11.2.2 is Volume 3, Corollary 2.1.3, and it is in Lean. Lemma 11.2.1, part 2, is in Lean. Lemma 11.2.4, part 2, and Propositions 11.2.5 and 11.2.6 are in Lean in part, for the extensions $E_2/E_1$ with $E_2^{p^e} \subseteq E_1$ (tamnd/singularity-lean#783). Lemma 11.2.3 and Corollary 11.2.7 are not in Lean.
-- Proposition 11.2.9 is Proposition 2.8.4 with the cells added. It is proved in full. It is in Lean in part (#783).
-- Theorem 11.2.10 is proved from Theorem 4.1.3. Its input, Target T1, is proved in Lean. Theorem 11.2.10 is in Lean with no open Prop (`Singularity.T7ClassClosure.localUniformizationPthRootStepFinitelyGenerated_holds`, #783). T7$^{\mathrm{rc}}$ is not in Lean.
+- Lemmas 11.2.1, 11.2.2, 11.2.3 and 11.2.4, Propositions 11.2.5 and 11.2.6 and Corollary 11.2.7 are elementary, and we prove them in full. Lemma 11.2.2 is Volume 3, Corollary 2.1.3, and it is in Lean. Lemmas 11.2.1 and 11.2.4 are in Lean (tamnd/singularity-lean#827). Propositions 11.2.5 and 11.2.6 are in Lean except their part 3 (#827). Lemma 11.2.3 is not in Lean. Corollary 11.2.7 is not in Lean in this form, and Lean uses its part 3 (#831).
+- Proposition 11.2.9 is Proposition 2.8.4 with the cells added. It is proved in full. Its parts 1 and 2 are in Lean, with the theorem of Temkin as a hypothesis for the tower (#827, #838). Part 3 is not in Lean.
+- Theorem 11.2.10 is proved from Theorem 4.1.3. Its input, Target T1, is proved in Lean. Theorem 11.2.10 is in Lean with no open Prop (`Singularity.T7ClassClosure.localUniformizationPthRootStepFinitelyGenerated_holds`, #783). T7 and T7$^{\mathrm{rc}}$ in the cell 3 are in Lean with no open Prop (#831, #844).
 - Examples 11.2.8 and 11.2.11 are elementary.
 
 ### Notes and references

@@ -8,6 +8,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 - Volume 9, Chapter 9 (The proof of Target T5): Section 9.21 (Algebraic maximality of the base of the Test 2 family). The field $L = h(k(u_1, u_2, w))$ has no proper immediate purely inseparable extension, because the even and odd parts of $w$ have distances to $L$ in different cosets of the value group (Theorem 9.21.9). So every Artin-Schreier defect extension of $L$ and of its tame extensions of odd degree is independent, with roots in a Hahn field (Propositions 9.21.13 and 9.21.14), and $L$ is algebraically maximal if and only if it is relatively algebraically closed in $k((u^{\Gamma_0}))$, if and only if regime (A) is empty for $\vartheta^\circ = \vartheta$ (Theorem 9.21.16). Elements of degree one in $w$ give no immediate Artin-Schreier extension (Proposition 9.21.19), and the even and odd parts of $w$ are algebraically independent over $k(u_1, u_2)$ by an additive Ostrowski lemma (Theorem 9.21.26). Question 9.21.28 asks whether $L$ is relatively algebraically closed in $k((u^{\Gamma_0}))$. Section 9.20 now proves Proposition 9.20.24 for every algebraically closed field $k$ of characteristic $2$, and Question 9.20.33 is marked as reduced.
 
+### Changed
+
+- Volume 9, Section 2.8, Section 3.50 and Chapter 11 (The proof of Target T7): the Lean lines and the Status lines state what is now proved in Lean for Target T7 (tamnd/singularity-lean#827, #830, #831, #838, #844 and #851): the class `Singularity.IsInT7Class`, the closure of the class, the cells of T7 and T7$^{\mathrm{rc}}$, the tower, $\mathrm{MJ}(1, k)$, the reduction for good rings, and the end theorem `Singularity.T7Proof.hasLocalUniformization_of_four_le` with its open inputs, T7$^{\mathrm{rc}}$ in the cells 4 and 5. Section 11.10 describes the Lean assembly as it now is, and it explains why the end theorem goes through T7$^{\mathrm{rc}}$ and not through T7 (Remark 11.1.9). Lean proves T7 for $n = 1$, for $n \le 3$ from the cited theorems, and in the cells 2 and 3. It does not prove T7 for $n \ge 4$.
+
 ## [0.13.0] - 2026-12-04
 
 ### Added
