@@ -8,7 +8,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ### Fixed
 
-- `EDITION` now pins the map at commit 25de226 of tamnd/singularity (release v0.4.99). Edition 0.9.16 pinned commit f180d7b, which is a commit of tamnd/singularity-lean and not of tamnd/singularity. The job "volumes 0 to 9" could not check out the map, so it failed on each pull request, and a tag build of 0.9.16 cannot make a PDF or an EPUB.
+- `EDITION` now pins the map at commit 459f55d of tamnd/singularity (release v0.4.100). Edition 0.9.16 pinned commit f180d7b, which is a commit of tamnd/singularity-lean and not of tamnd/singularity. The job "volumes 0 to 9" could not check out the map, so it failed on each pull request, and a tag build of 0.9.16 cannot make a PDF or an EPUB.
 
 ### Changed
 
@@ -74,7 +74,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ### Fixed
 
-- `EDITION` now pins the map at commit 25de226 of tamnd/singularity (release v0.4.99). Editions 0.9.6 to 0.9.10 pinned commit 51e8315, which is not in tamnd/singularity. The job "volumes 0 to 9" could not check out the map, so the tag builds of these editions made no PDF and no EPUB, and the same job failed on each pull request.
+- `EDITION` now pins the map at commit 459f55d of tamnd/singularity (release v0.4.100). Editions 0.9.6 to 0.9.10 pinned commit 51e8315, which is not in tamnd/singularity. The job "volumes 0 to 9" could not check out the map, so the tag builds of these editions made no PDF and no EPUB, and the same job failed on each pull request.
 
 ### Added
 
