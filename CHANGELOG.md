@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Chapter 11 (The proof of Target T7): Section 11.15 (Arc charts when the value group has rational rank at least two). For each $r \ge 2$ there is a pair of $\mathcal{C}(r + 1, k)$ with $s = 1$ and $\Gamma \cong \mathbb{Z}^r$ that has no arc chart and is not in the complete case, so Problem 11.14.15 is false (Theorem 11.15.7, Corollary 11.15.8). An arc chart exists only in the complete case (Corollary 11.15.4), and the section proves $\mathrm{MJ}$ for the Frobenius subfields of rational arc pairs (Proposition 11.15.9). The statuses of Problems 2.8.16, 11.13.12, 11.14.15 and 11.14.16, the introduction of Chapter 11 and the table of Section 11.10 are updated. A referee check of the section found no error in the statements. It cites Corollary 11.14.11 in the proof of Proposition 11.15.9, removes a circular remark from the solution to Exercise 11.15.4, and states that the other subfields of finite index of the new pairs are not treated.
+
 ## [0.12.1] - 2026-12-04
 
 ### Added

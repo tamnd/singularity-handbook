@@ -192,7 +192,7 @@ So for $s \ge 1$ the leading term of an element of $R$ is not defined by its val
 
 **Problem 11.13.12 (MJ for $s \ge 1$).** Let $n \ge 3$, and let $(F, \nu) \in \mathcal{C}(n, k)$ with $s \ge 1$. Prove $\mathrm{MJ}(F, \nu)$. By Proposition 11.13.10 it is enough to find, for each $M$, $A$ and $f$ of Definition 11.6.1, a model $A_1$, parameters $u$ and $r \le n - s$ with the properties 1 and 2 of Proposition 11.13.10.
 
-Status: open for $n \ge 4$, as a part of Problem 11.6.5. For $n = 3$ this handbook does not prove it, and we do not know a proof. For $n = 2$ the statement holds by Theorem 11.11.9. Theorem 11.14.12 proves it for each pair with $\Gamma_F \cong \mathbb{Z}$, and Corollary 11.14.11 reduces it to the existence of arc charts (Problem 11.14.15). This statement is not in Lean.
+Status: open for $n \ge 4$, as a part of Problem 11.6.5. For $n = 3$ this handbook does not prove it, and we do not know a proof. For $n = 2$ the statement holds by Theorem 11.11.9. Theorem 11.14.12 proves it for each pair with $\Gamma_F \cong \mathbb{Z}$, and Corollary 11.14.11 reduces it to the existence of arc charts (Problem 11.14.15). Corollary 11.15.8 shows that arc charts do not exist for some pairs with $s = 1$ and a finitely generated value group, so this reduction does not cover all such pairs. This statement is not in Lean.
 
 The cell 3, where $s = 1$ and the value group is finitely generated, is a part of Problem 11.13.12. Local uniformization and Target T7 are known there (Theorem 11.7.5), but $\mathrm{MJ}$ is not known to us. Proposition 11.13.11 applies to it, because $s = 1$.
 
