@@ -1,7 +1,7 @@
 ---
 title: The equations z^p + g(x, y, w)
 nodes: [SG00000009, SG0000001X, SG0000001D, SG00000018]
-sources: [CP19, Jac, Hau10, HP19a, Nar83]
+sources: [CP19, CP08, CP09, Mat, Jac, Hau10, HP19a, Nar83]
 status: drafted
 drafted_by: writer
 reviewed_by: []
@@ -76,6 +76,66 @@ We compute the invariants of Section 3.2 at the origin for $E = \operatorname{di
 
 The two examples show the two faces of the equations $z^p + g$. The first one has a divisor $E$ that controls everything, and Chapter 3 shows that its invariant is small. The second one has no hypersurface of maximal contact. In the second case there is still the characteristic polyhedron, and this is the subject of Chapter 3.
 
+### The cleaning over an imperfect field
+
+*Motivation.* Let $S = k[[x_1, \dots, x_n]]$, and write $g = \sum_d g_d x^d$ for $g \in S$, with $d \in \mathbb{N}^n$. In the reduction of Section 2.2 the equation $z^p + g$ is first made *clean*: a translation $z \mapsto z + \varphi$ changes $g$ into $g + \varphi^p$, and over a perfect field one can choose $\varphi$ so that $g + \varphi^p$ has no monomial with exponent in $p \mathbb{N}^n$ (Volume 7, Definition 1.3.1 and Lemma 1.3.2). The order of the clean series is the order that the invariants of Chapter 3 use. Over an imperfect field this fails. Let $k = \mathbb{F}_p(t)$ and $g = t x_1^p$. The coefficient of $x_1^p$ in $g + \varphi^p$ is $t + c^p$, where $c$ is the coefficient of $x_1$ in $\varphi$, and $t + c^p \ne 0$ because $t \notin k^p$. So no translation removes the monomial $t x_1^p$. The first papers of Cossart and Piltant work over fields with $[k : k^p] < \infty$ (the Theorem on page 1839 of [CP09]), that is, over fields with a finite $p$-basis. With a $p$-basis of $k$ one sees which part of $g$ can be removed: only the part that lies in $k^p[[x_1^p, \dots, x_n^p]]$. In this subsection we make this precise with a projection of $k$ onto $k^q$, and we prove that the cleaning exists, that the clean form is unique, and that its order is the largest order that a translation can reach.
+
+Let $k$ be a field of characteristic $p > 0$, let $e \ge 1$ and let $q = p^e$. Then $k^q = \{ c^q : c \in k \}$ is a subfield of $k$, because the map $c \mapsto c^q$ is a ring map.
+
+**Definition 2.3.6.** A *Frobenius projection* of $k$ for $q$ is a map $\pi : k \to k$ such that $\pi(a + b) = \pi(a) + \pi(b)$ for all $a, b \in k$, $\pi(c^q) = c^q$ for each $c \in k$, and $\pi(k) \subseteq k^q$. Let $\pi$ be a Frobenius projection. A series $g \in S$ is *clean for $\pi$* if $\pi(g_d) = 0$ for each $d \in q \mathbb{N}^n$. The *clean part* $g^{\pi}$ of $g$ is the series with the coefficient $g_d - \pi(g_d)$ for $d \in q \mathbb{N}^n$ and the coefficient $g_d$ for $d \notin q \mathbb{N}^n$.
+
+Lean: `Singularity.FrobeniusProjection`, `Singularity.IsSeriesPClean`, `Singularity.seriesPCleanPart`
+
+Each value of $\pi$ is a $q$-th power $b^q$, and $\pi(b^q) = b^q$. So $\pi(\pi(c)) = \pi(c)$ for each $c \in k$. Also $\pi(-c) = -\pi(c)$, since $\pi$ is additive.
+
+*The projection of a $p$-basis.* Let $k_0 \subseteq k$ be a perfect subfield, and let $B = \{ b_1, \dots, b_r \}$ be a finite $p$-basis of $k$ over $k_0$ (Volume 1, Definition 6.2.1). Since $k_0 = k_0^p \subseteq k^p$, the ring $L = k_0 k^p$ of Volume 1 is $k^p$. So the $p$-monomials $b^\alpha = b_1^{\alpha_1} \cdots b_r^{\alpha_r}$ with $0 \le \alpha_i \le p - 1$ form a basis of $k$ over $k^p$, and $[k : k^p] = p^r$ (Volume 1, Corollary 6.2.4). Each $c \in k$ has a unique expansion
+$$c = \sum_{\alpha} c_\alpha b^\alpha, \qquad c_\alpha \in k^p.$$
+Let $\pi_B(c) = c_0$ be the coordinate of $c$ on the monomial $1 = b^0$. Then $\pi_B$ is additive and takes values in $k^p$. For $c = a^p$ the expansion is $a^p \cdot b^0$, so $\pi_B(a^p) = a^p$. So $\pi_B$ is a Frobenius projection for $q = p$. A series $g$ is clean for $\pi_B$ if and only if, for each $d \in p \mathbb{N}^n$, the coefficient $g_d$ has no component on the monomial $1$, that is, $g_d \in \sum_{\alpha \ne 0} k^p b^\alpha$. If $k$ is perfect, then $B = \emptyset$, $\pi_B$ is the identity, and the cleanness for $\pi_B$ is the cleanness of Volume 7, Definition 1.3.1.
+
+*Each field has a Frobenius projection.* The field $k$ is a vector space over the subfield $k^q$, and $k^q$ is a subspace. Choose a complement $W$, so that $k = k^q \oplus W$ as vector spaces over $k^q$, and let $\pi$ be the projection onto $k^q$ along $W$. Then $\pi$ is a Frobenius projection for $q$. For an infinite $p$-basis this is the only construction that we give. It uses the axiom of choice through the choice of $W$.
+
+**Theorem 2.3.7 (the cleaning over an imperfect field).** Let $k$ be a field of characteristic $p$, let $q = p^e$ with $e \ge 1$, let $\pi$ be a Frobenius projection of $k$ for $q$, and let $g \in S$.
+
+1. There is a series $\varphi \in S$ with $g + \varphi^q = g^{\pi}$. In particular $g + \varphi^q$ is clean for $\pi$. There is also a series $\psi \in S$ with $g - \psi^q = g^{\pi}$.
+2. If $g$ and $g + h^q$ are both clean for $\pi$, then $h = 0$. So if $g + h^q$ and $g + h'^q$ are both clean for $\pi$, then $h = h'$, and the clean form of $g$ is unique.
+3. If $g$ is clean for $\pi$, then $\operatorname{ord}(g + h^q) \le \operatorname{ord} g$ for each $h \in S$. So
+$$\operatorname{ord} g^{\pi} = \max \{ \operatorname{ord}(g + h^q) : h \in S \}.$$
+In particular $\operatorname{ord} g^{\pi}$ does not depend on the choice of $\varphi$ in part 1, and it does not depend on $\pi$.
+4. Let $q = p$, and let $\varphi$ be as in part 1. Then the translation $z \mapsto z + \varphi$ sends $z^p + g$ to $z^p + g^{\pi}$.
+
+Lean: `Singularity.exists_add_pow_eq_seriesPCleanPart`, `Singularity.exists_sub_pow_eq_seriesPCleanPart`, `Singularity.exists_isSeriesPClean_add_pow` (part 1, for a commutative ring $k$ of characteristic exponent $p$), `Singularity.pow_eq_zero_of_isSeriesPClean`, `Singularity.add_pow_eq_of_isSeriesPClean`, `Singularity.eq_zero_of_isSeriesPClean_of_eq_pow` (part 2, in the form $h^q = 0$ and $g + h^q = g + h'^q$), `Singularity.order_add_pow_le_of_isSeriesPClean`, `Singularity.order_add_pow_le_order_seriesPCleanPart`, `Singularity.isGreatest_order_add_pow` (part 3), `Singularity.exists_taylor_X_pow_add_C_eq_seriesPCleanPart` (part 4), `Singularity.FrobeniusProjection.ofPBasis`, `Singularity.isSeriesPClean_ofPBasis_iff`, `Singularity.exists_isSeriesPClean_ofPBasis_add_pow` (the projection $\pi_B$ of a finite $p$-basis of $k$ over a subfield whose elements are $p$-th powers in $k$), `Singularity.FrobeniusProjection.nonempty`, `Singularity.exists_frobeniusProjection_isSeriesPClean_add_pow` (each field has a Frobenius projection), `Singularity.isSeriesPClean_ofPerfect_iff`, `Singularity.seriesPCleanPart_ofPerfect` (the perfect case). Lean does not state that the order of $g^{\pi}$ is the same for two projections, but this follows at once from `Singularity.isGreatest_order_add_pow`.
+
+*Proof.* We first compute the coefficients of a $q$-th power. Let $\varphi = \sum_a \varphi_a x^a \in S$. We claim that the coefficient of $x^d$ in $\varphi^q$ is $\varphi_a^q$ if $d = q a$, and $0$ if $d \notin q \mathbb{N}^n$. For a polynomial this holds because $(u + v)^q = u^q + v^q$ in characteristic $p$, so $\bigl(\sum_a \varphi_a x^a\bigr)^q = \sum_a \varphi_a^q x^{q a}$. For a series, fix $N$ and write $\varphi = P + R$ with $P$ the sum of the monomials of degree at most $N$, so $\operatorname{ord} R > N$. Then $\varphi^q = P^q + R^q$ and $\operatorname{ord} R^q > q N \ge N$. So the coefficients of degree at most $N$ of $\varphi^q$ are those of $P^q$, and the claim follows since $N$ is arbitrary.
+
+Part 1. For each $a \in \mathbb{N}^n$ the element $\pi(-g_{q a}) = -\pi(g_{q a})$ lies in $k^q$. Choose $\varphi_a \in k$ with $\varphi_a^q = -\pi(g_{q a})$, and let $\varphi = \sum_a \varphi_a x^a$. By the claim, the coefficient of $g + \varphi^q$ at $d = q a$ is $g_d - \pi(g_d)$, and at $d \notin q \mathbb{N}^n$ it is $g_d$. So $g + \varphi^q = g^{\pi}$. The series $g^{\pi}$ is clean for $\pi$, because for $d \in q \mathbb{N}^n$ we have $\pi(g_d - \pi(g_d)) = \pi(g_d) - \pi(\pi(g_d)) = 0$. For $\psi$, choose $\psi_a$ with $\psi_a^q = \pi(g_{q a})$ in the same way.
+
+Part 2. Let $a \in \mathbb{N}^n$ and $d = q a$. By the claim, the coefficient of $g + h^q$ at $d$ is $g_d + h_a^q$. Since $g + h^q$ is clean, $0 = \pi(g_d + h_a^q) = \pi(g_d) + h_a^q = h_a^q$, because $g$ is clean. So $h_a = 0$ for each $a$, and $h = 0$. For the second claim, $g + h'^q = (g + h^q) + (h' - h)^q$, because $u \mapsto u^q$ is additive on $S$. Apply the first claim to the clean series $g + h^q$. Then $h' - h = 0$.
+
+Part 3. If $g = 0$, then $\operatorname{ord} g = \infty$, and there is nothing to prove. Let $g \ne 0$ and $m = \operatorname{ord} g$, and choose $d$ with $|d| = m$ and $g_d \ne 0$. If $d \notin q \mathbb{N}^n$, the coefficient of $g + h^q$ at $d$ is $g_d \ne 0$ by the claim. If $d = q a$, the coefficient is $g_d + h_a^q$. Assume that it is $0$. Then $0 = \pi(g_d + h_a^q) = h_a^q$ as in part 2, so $g_d = 0$, which is false. In both cases $g + h^q$ has a nonzero coefficient of degree $m$, so $\operatorname{ord}(g + h^q) \le m$. For the formula, let $\varphi$ be as in part 1 and let $h \in S$. Then $g + h^q = g^{\pi} + (h - \varphi)^q$, and $g^{\pi}$ is clean. So $\operatorname{ord}(g + h^q) \le \operatorname{ord} g^{\pi}$, and $h = \varphi$ gives equality. The right side of the formula does not mention $\varphi$ or $\pi$.
+
+Part 4. In characteristic $p$ we have $(z + \varphi)^p + g = z^p + \varphi^p + g = z^p + g^{\pi}$. $\square$
+
+Part 3 says that the cleaning over an imperfect field gives the right order: no translation can do better. The clean part $g^{\pi}$ itself depends on $\pi$, but its order does not (Exercise 1 below). Over a perfect field, $\pi$ is the identity, and Theorem 2.3.7 gives the cleaning of Volume 7, Lemma 1.3.2. For the reduction this is the first step at each point: the equation $z^p + g$ is replaced by $z^p + g^{\pi}$, and the order of $g^{\pi}$ is the order that Chapter 3 uses.
+
+**Example 2.3.8 (the cleaning over $\mathbb{F}_p(t)$).** Let $k = \mathbb{F}_p(t)$ and $B = \{ t \}$. This is a $p$-basis of $k$ over $\mathbb{F}_p$: by Exercise 1 of Section 2.1, $1, t, \dots, t^{p-1}$ is a basis of $k$ over $k^p = \mathbb{F}_p(t^p)$. We first compute $\pi_B$. For a polynomial $c = \sum_j a_j t^j$ with $a_j \in \mathbb{F}_p$, group the exponents by their residue modulo $p$: the part with $j \equiv i \pmod p$ is $\bigl(\sum_{j \equiv i} a_j t^{j - i}\bigr) t^i$, and $\sum_{j \equiv i} a_j t^{j - i}$ is a polynomial in $t^p$, so it lies in $k^p$. So $\pi_B(c) = \sum_{p \mid j} a_j t^j$, the part of $c$ with exponents divisible by $p$. For a quotient $c = f / u$ of polynomials, $c = f u^{p-1} / u^p$ and $u^{-p} \in k^p$, so $\pi_B(c) = \pi_B(f u^{p-1}) / u^p$.
+
+Now let $p = 2$ and $S = k[[x, y]]$, and let
+$$g = (1 + t^3) x^2 + t y^2 + x y^3 + (t^2 + t) x^2 y^2.$$
+The exponents in $2 \mathbb{N}^2$ are $(2, 0)$, $(0, 2)$ and $(2, 2)$. By the formula, $\pi_B(1 + t^3) = 1$, $\pi_B(t) = 0$ and $\pi_B(t^2 + t) = t^2$. The proof of part 1 asks for $\varphi_a$ with $\varphi_a^2 = -\pi_B(g_{2a}) = \pi_B(g_{2a})$, since $-1 = 1$ in characteristic 2. So $\varphi_{(1,0)} = 1$, $\varphi_{(0,1)} = 0$ and $\varphi_{(1,1)} = t$, and
+$$\varphi = x + t x y, \qquad \varphi^2 = x^2 + t^2 x^2 y^2.$$
+Then
+$$g^{\pi_B} = g + \varphi^2 = t^3 x^2 + t y^2 + x y^3 + t x^2 y^2.$$
+We check that it is clean: $t^3 = (t)^2 \cdot t$ and $t = 1^2 \cdot t$ have coordinate $0$ on the monomial $1$. The translation $z \mapsto z + x + t x y$ sends $z^2 + g$ to $z^2 + g^{\pi_B}$. By part 3, $\operatorname{ord}(g + h^2) \le 2$ for each $h \in S$. We can also see this directly: the coefficient of $y^2$ in $g + h^2$ is $t + h_{(0,1)}^2$, and it is not $0$, since $t$ is not a square in $k$.
+
+Compare this with the perfect closure $k' = \mathbb{F}_2(t^{1/2^\infty})$ of $k$. Over $k'$ every element is a square, and the usual clean part of $g$ is $x y^3$, of order 4. It comes from the translation by $\varphi' = (1 + t^{3/2}) x + t^{1/2} y + (t + t^{1/2}) x y$, which has coefficients outside $k$. So the order of the clean part depends on the field of coefficients: it is 2 over $k$ and 4 over $k'$. This is why the invariants of Cossart and Piltant over an imperfect field must use the cleaning of Theorem 2.3.7 and not the cleaning over the perfect closure.
+
+Lean: `Singularity.FrobeniusProjection.ofPBasis` with `Singularity.Algebra.isPBasis_ratFunc_X` gives the projection $\pi_B$ for $k = \mathbb{F}_p(t)$. Lean does not do the computation of this example.
+
+*Exercises.*
+
+1. (The clean part depends on the $p$-basis.) Let $k = \mathbb{F}_p(t)$ and $s = t + 1$. (a) Show that $\{ s \}$ is also a $p$-basis of $k$ over $\mathbb{F}_p$. (b) Show that $\pi_{\{t\}}(1 + t) = 1$ and $\pi_{\{s\}}(1 + t) = 0$. (c) Let $g = (1 + t) x^p \in k[[x]]$. Show that $g$ is clean for $\pi_{\{s\}}$ and not clean for $\pi_{\{t\}}$, and compute its clean part for $\pi_{\{t\}}$. Check that the two clean parts have the same order, as part 3 of Theorem 2.3.7 says. *Hint.* $k^p = \mathbb{F}_p(t^p) = \mathbb{F}_p(s^p)$, since $s^p = t^p + 1$. The clean part for $\pi_{\{t\}}$ is $t x^p$.
+2. (A clean series is not a $p$-th power.) Let $q = p$, let $\pi$ be a Frobenius projection and let $g \in S$ be clean for $\pi$ with $g \ne 0$. (a) Show that $g \notin S^p$. (b) Show that $z^p + g$ is irreducible in $S[z]$. *Hint.* For (a), if $g = h^p$, apply part 2 of Theorem 2.3.7 to the clean series $0$ and $0 + h^p$. For (b), note that $-g$ is also clean, and follow the proof of Lemma 2.3.1, with the fact that $S$ is a unique factorization domain [Mat, Theorem 20.3].
+
 ### Notes and references
 
-Hauser explains why the equations $z^p + g$ are the core of the problem in characteristic $p$ [Hau10]. Hauser and Perlega study them in all dimensions with the residual order [HP19a], and Volume 7 follows their approach. Lemma 2.3.3 is an elementary sufficient condition for condition (E). It is not taken from [CP19].
+Hauser explains why the equations $z^p + g$ are the core of the problem in characteristic $p$ [Hau10]. Hauser and Perlega study them in all dimensions with the residual order [HP19a], and Volume 7 follows their approach. Lemma 2.3.3 is an elementary sufficient condition for condition (E). It is not taken from [CP19]. Definition 2.3.6, Theorem 2.3.7 and Example 2.3.8 are written for this book. The papers [CP08, CP09] work with a $p$-basis of $k$, but we did not take the form with a projection from a numbered statement of these papers. The theory of $p$-bases is in [Mat, Section 26] and in Volume 1, Section 6.2. We checked the computations of Example 2.3.8 by hand.
