@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Changed
+
+- Volume 9, Chapters 6 and 7: Chapter 7 is now the only place with the full proofs of the statements that it restates from Sections 6.1, 6.6, 6.8, 6.9 and 6.11. In Chapter 6 each of these statements keeps its number and its status line, and its proof is now a pointer to the Chapter 7 proof. The pointer names the repair when Chapter 7 has one (Remarks 7.2.17, 7.2.19, 7.3.16 and 7.4.34, Lemma 7.4.12, part 2, and Exercise 6 of Section 7.2). Remark 6.8.15 points to Remark 7.2.20 and Example 7.2.21. The references to steps of the removed proofs in Sections 6.6 to 6.30 now go to the Chapter 7 proofs. The status lists of Chapter 6 and its introduction say that Chapter 7 gives these proofs. Section 7.2 is written again in new words, with the same statements and the same mathematics, so that it does not copy the sentences of Chapter 6. No statement changes, and no status claims more than before.
+
 ## [0.9.4] - 2026-12-03
 
 ### Changed

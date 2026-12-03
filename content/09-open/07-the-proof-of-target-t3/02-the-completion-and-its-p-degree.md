@@ -10,32 +10,32 @@ reviewed_by: []
 
 This section studies the completion $\hat F$ of a field $F$ of the Setting and its $p$-degree $[\hat F : \hat F^p] = p^d$. The integer $d$ decides which case of Theorem 7.1.3 applies to $F$. We prove the bounds $s \le d \le m + 1$ (Lemma 7.2.3). We prove that $d \le m$ when $F$ lies in the closure of the algebraic closure of a subfield $k(z)$ with $m$ generators (Corollary 7.2.13). We prove that $d = m + 1$ exactly when the generators of $F^h$ are analytically bounded (Theorem 7.2.15), and we give five equivalent forms of $d \le m$ (Corollary 7.2.18). We compute $s$ and $d$ for examples with $m = 1$.
 
-The statements are those of Sections 6.1 and 6.8. Each statement names its original. We give each proof in full, with more detail than Chapter 6. Remarks 7.2.17 and 7.2.19 and the proof of Proposition 7.2.11 close three gaps in the proofs of Chapter 6.
+The numbered statements come from Sections 6.1 and 6.8, and each one names the statement that it restates. Every proof is written out here in full, in more steps than the first version in Chapter 6 had. This section is now the only home of these proofs, and Chapter 6 points here. Three gaps of the earlier proofs in Chapter 6 are closed by Remarks 7.2.17 and 7.2.19 and by the proof of Proposition 7.2.11.
 
 ### Setting and notation
 
-We use the Setting of Definition 7.1.1: $k$ is algebraically closed of characteristic $p$, and $(F, \nu)$ is a valued function field over $k$ with $\operatorname{trdeg}_kF = m + 1$, a valuation of rank one, a value group $\Gamma_F$ of rational rank $m$ and the residue field $k$. We put $s = \dim_{\mathbb{F}_p}\Gamma_F/p\Gamma_F$.
+The Setting is that of Definition 7.1.1. So $k$ is an algebraically closed field of characteristic $p$, and $(F, \nu)$ is a valued function field over $k$. Its transcendence degree over $k$ is $m + 1$, the valuation has rank one, the value group $\Gamma_F$ has rational rank $m$, and the residue field is $k$. Let $s$ denote $\dim_{\mathbb{F}_p}\Gamma_F/p\Gamma_F$.
 
 Some statements hold in more generality. Then they say so. A *valued field of rank one* in this section has a valuation $\nu$ with real values that is not trivial, unless the statement says otherwise.
 
-For a field $L$ of characteristic $p$ we write $L^p = \{a^p : a \in L\}$. It is a subfield, because $(a + b)^p = a^p + b^p$. The *$p$-degree* of $L$ is $[L : L^p]$. A finite family $c = (c_1, \dots, c_e)$ in $L$ is *$p$-independent* in $L$ if the $p^e$ monomials $c^\alpha = \prod_ic_i^{\alpha_i}$ with $\alpha \in \{0, \dots, p - 1\}^e$ are linearly independent over $L^p$. It is a *$p$-basis* of $L$ if these monomials are a basis of $L$ over $L^p$. For a subset $A$ of a valued field and an element $c$ we put $\operatorname{dist}(c, A) = \sup_{a \in A}\nu(c - a)$, in $\mathbb{R} \cup \{\infty\}$.
+Let $L$ be a field of characteristic $p$. The set $L^p = \{a^p : a \in L\}$ is a subfield of $L$, since $(a + b)^p = a^p + b^p$. We call $[L : L^p]$ the *$p$-degree* of $L$. Let $c = (c_1, \dots, c_e)$ be a finite family in $L$, and look at the $p^e$ monomials $c^\alpha = \prod_ic_i^{\alpha_i}$ with exponents $\alpha \in \{0, \dots, p - 1\}^e$. The family $c$ is *$p$-independent* in $L$ when these monomials are linearly independent over $L^p$, and it is a *$p$-basis* of $L$ when they form a basis of $L$ over $L^p$. If $A$ is a subset of a valued field and $c$ is an element of that field, then $\operatorname{dist}(c, A) = \sup_{a \in A}\nu(c - a)$, a value in $\mathbb{R} \cup \{\infty\}$.
 
-Let $\Omega$ be the completion of an algebraic closure of $\hat F$, with the extension of $\nu$. For a subfield $L \subseteq \Omega$ we write $\tilde L$ for the algebraic closure of $L$ in $\Omega$. Closures are taken in $\Omega$. For $z \in F^m$ we write $C_z$ for the closure of $\widetilde{k(z)}$. For a henselian field $H$ and a subfield $E \subseteq H$ we write $h_H(E)$ for the henselization of $E$ inside $H$ (Lemma 3.52.1). We put $F^h = h_\Omega(F)$.
+Fix an algebraic closure of $\hat F$ with the extension of $\nu$, and let $\Omega$ be its completion. All closures are closures in $\Omega$. For a subfield $L$ of $\Omega$, $\tilde L$ denotes the algebraic closure of $L$ in $\Omega$. For $z \in F^m$, $C_z$ denotes the closure of $\widetilde{k(z)}$. If $H$ is a henselian field and $E$ is a subfield of $H$, then $h_H(E)$ is the henselization of $E$ inside $H$ (Lemma 3.52.1). Finally $F^h = h_\Omega(F)$.
 
 ### The quoted facts
 
 We use these facts. We do not prove them.
 
-- (F1) A finite extension of a complete valued field of rank one is complete, and the valuation has exactly one extension to it [Kuh-book]. So a subfield of a complete field $N$ that is finite over a complete subfield of $N$ is complete, and it is closed in $N$.
+- (F1) Let $N$ be a complete valued field of rank one. Each finite extension of $N$ is complete, and $\nu$ extends to it in exactly one way [Kuh-book]. It follows that a subfield of a complete field $N$ that is finite over a complete subfield of $N$ is complete and closed in $N$.
 - (F2) A complete valued field of rank one is henselian. A henselization of a valued field $K$ exists, it is unique up to a unique isomorphism over $K$, and it is separable algebraic and immediate over $K$ (Section 3.45, facts (a) and (b), [Kuh-book]).
 - (F3) Lemma 3.55.5: let $F$ be finitely generated over $k$ with $\operatorname{trdeg}_kF = n$. Then $[F : F^p] = p^n$. If $F = F^p(z_1, \dots, z_n)$, then $z$ is a $p$-basis and a separating transcendence basis of $F$. Each $p$-independent family of $F$ is a part of a $p$-basis (part 3). The proof there quotes [Mat, Section 26] and [Har, Chapter II, Theorem 8.6A].
-- (F4) The fundamental inequality: if $L | K$ is a finite extension of valued fields, then $[L : K] \ge e(L | K)f(L | K)$ [Kuh-book]. A dense subfield has the same value group and the same residue field (Lemma 3.45.5, part 2).
+- (F4) For a finite extension $L | K$ of valued fields, $[L : K] \ge e(L | K)f(L | K)$. This is the fundamental inequality [Kuh-book]. A dense subfield and the whole field have equal value groups and equal residue fields (Lemma 3.45.5, part 2).
 - (F5) Lemma 3.45.5, part 4: if $E$ is dense in a valued field $L$ of rank one, then for each $z \in L$ and each real number $B$ there is $c \in E$ with $\nu(z - c) > B$.
-- (F6) Let $L$ be a valued field of rank one, and let $\bar L$ be an algebraic closure of $L$ with an extension of $\nu$. Then the value group of $\bar L$ is $\mathbb{Q}\Gamma_L$, and its residue field is an algebraic closure of the residue field of $L$. The completion of an algebraically closed valued field of rank one is algebraically closed [Kuh-book].
+- (F6) Take a valued field $L$ of rank one and an algebraic closure $\bar L$ with an extension of $\nu$. The value group of $\bar L$ is $\mathbb{Q}\Gamma_L$, and the residue field of $\bar L$ is an algebraic closure of that of $L$. If a valued field of rank one is algebraically closed, then so is its completion [Kuh-book].
 
 By (F6) the field $\Omega$ is algebraically closed, and each $C_z$ is algebraically closed: it is the closure of the algebraically closed field $\widetilde{k(z)}$, so it is a completion of it. The field $\hat F$ is complete, so it is closed in $\Omega$, and it is the closure of $F$. By (F2) the field $\hat F$ is henselian, so $F^h \subseteq \hat F$ by Lemma 3.52.1, part 1. So $F$ is dense in $F^h$.
 
-We also use Lemma 6.2.1: if $L | C$ is a finite extension of fields of characteristic $p$, then $[L : L^p] = [C : C^p]$.
+One more input is Lemma 6.2.1. It says that two fields $C \subseteq L$ of characteristic $p$ with $[L : C] < \infty$ have the same $p$-degree.
 
 ### The wild case and the monomials
 
@@ -44,9 +44,9 @@ The first lemma explains why the wild case is hard. The proofs of Chapters 4 and
 **Lemma 7.2.1 (the wild case and the monomials; Lemma 6.1.1).** Let $(F, \nu)$ be in the Setting with $s < m$.
 
 1. The group $\Gamma_F$ is not finitely generated.
-2. Let $x_1, \dots, x_m \in F^\times$ have values that are linearly independent over $\mathbb{Q}$, and let $\Gamma_0 = \sum_i\mathbb{Z}\nu(x_i)$. Then $\Gamma_F/\Gamma_0$ is a torsion group, and it has an element of order $p$.
+2. Take $x_1, \dots, x_m \in F^\times$ whose values are linearly independent over $\mathbb{Q}$, and put $\Gamma_0 = \sum_i\mathbb{Z}\nu(x_i)$. Each element of $\Gamma_F/\Gamma_0$ has finite order, and some element has order $p$.
 
-Status: elementary. We give the proof, and we do not claim it as a result of the project. The proof of part 2 here does not use Lemma 5.1.2. It is new in this text and had no check by a second person.
+Status: elementary. The proof is written out here, and the project does not claim the result as its own. The argument for part 2 avoids Lemma 5.1.2. That argument is new in this text, and no second person has checked it.
 
 This statement is not in Lean.
 
@@ -74,7 +74,7 @@ We collect three facts on $p$-th powers. They are used many times below.
 2. Let $N$ be as in part 1, let $E \subseteq N$ be a dense subfield, and let $B$ be a finite family in $E$ with $E = E^p(B)$. Then $N = N^p(B)$.
 3. Let $L$ be a field of characteristic $p$, and let $c$ be a finite family in $L$. Then $[L^p(c) : L^p] \le p^{|c|}$, with equality if and only if $c$ is $p$-independent in $L$. If $c$ is $p$-independent and $y \in L \setminus L^p(c)$, then the family $(c, y)$ is $p$-independent. If $L = L^p(b)$ for a finite family $b$, then each maximal $p$-independent subfamily of $b$ is a $p$-basis of $L$.
 
-Status: elementary. We give the proof, and we do not claim it as a result of the project. Part 2 is Lemma 6.10.5. This text of the proof had no check by a second person.
+Status: elementary. The proof is written out here, and the project does not claim the result as its own. Part 2 is Lemma 6.10.5. No second person has checked this text of the proof.
 
 This statement is not in Lean.
 
@@ -92,7 +92,7 @@ This statement is not in Lean.
 2. Each maximal subfamily of $z$ that is $p$-independent in $\hat F$ is a $p$-basis of $\hat F$. So $[\hat F : \hat F^p] = p^d$ with $d \le m + 1$, and $d = m + 1$ if and only if $z$ is $p$-independent in $\hat F$.
 3. $s \le d$.
 
-Status: elementary. We give the proof, and we do not claim it as a result of the project. Part 2 collects the first paragraph of the proof of Lemma 6.8.1.
+Status: elementary. The proof is written out here, and the project does not claim the result as its own. Part 2 holds what was the first paragraph of the earlier proof of Lemma 6.8.1 in Chapter 6.
 
 This statement is not in Lean.
 
@@ -140,11 +140,11 @@ We now prove that a complete field between $M$ and the completion of the perfect
 
 The idea. If a family $b$ is $p$-independent in a complete field $N$, then the equivalence of norms on the finite dimensional space $N^p(b)$ shows that the coordinates in the basis $b^\alpha$ depend continuously on the vector. Lemma 7.2.7 turns this into an inequality. Lemma 7.2.8 shows that an element of the completed perfect closure that is not in any $M^{1/p^n}$ breaks this inequality.
 
-**Lemma 7.2.7 (the distances to the $p$-th powers are comparable; Lemma 6.8.4).** Let $M \subseteq N$ be valued fields, with $N$ complete, and let $b = (b_1, \dots, b_e)$ be a finite family in $M$ with $M = M^p(b)$. Assume that $b$ is $p$-independent in $N$. Then there is a real number $C$ such that for each $c \in M$ and each $y \in N$
+**Lemma 7.2.7 (the distances to the $p$-th powers are comparable; Lemma 6.8.4).** Let $M \subseteq N$ be an extension of valued fields, where $N$ is complete. Let $b = (b_1, \dots, b_e)$ be a finite family in $M$ such that $M = M^p(b)$ and $b$ is $p$-independent in $N$. Then some real number $C$ has this property: for all $c \in M$ and $y \in N$,
 
 $$\nu(c - y^p) \le \operatorname{dist}(c, M^p) + C.$$
 
-Status: a claim with a written proof. The equivalence of norms is quoted. It had one line by line check inside the project by a reader of the project who did not write it, and no false step was found. No outside expert has read it.
+Status: a claim with a written proof. The equivalence of norms is a quoted fact. In its form in Chapter 6 the proof was read line by line by one reader of the project, not its writer, who found no false step. No outside expert has read it.
 
 This statement is not in Lean.
 
@@ -158,9 +158,9 @@ $$\nu(c - m_0^p) = \nu\Bigl(\sum_{\alpha \ne 0}m_\alpha^pb^\alpha\Bigr) \ge \nu(
 
 Since $m_0^p \in M^p$, we get $\operatorname{dist}(c, M^p) \ge \nu(c - y^p) - C_1 - C_2$. So $C = C_1 + C_2$ has the property. $\square$
 
-**Lemma 7.2.8 (an element of the completed perfect closure; Lemma 6.8.5).** Let $M$ be a complete valued field with $M = M^p(b)$ for a finite family $b$. Let $M^{1/p^\infty}$ be the perfect closure of $M$, with the unique extension of the valuation, and let $P$ be its completion. Let $u \in P$ with $u \notin M^{1/p^n}$ for each $n \ge 0$. Let $N$ be a complete field with $M(u) \subseteq N \subseteq P$. Then $b$ is not $p$-independent in $N$.
+**Lemma 7.2.8 (an element of the completed perfect closure; Lemma 6.8.5).** Let $M$ be a complete valued field, and let $b$ be a finite family in $M$ with $M = M^p(b)$. Give the perfect closure $M^{1/p^\infty}$ of $M$ the unique extension of the valuation, and let $P$ be the completion of $M^{1/p^\infty}$. Take $u \in P$ that lies in none of the fields $M^{1/p^n}$, $n \ge 0$, and take a complete field $N$ with $M(u) \subseteq N \subseteq P$. Then the family $b$ is not $p$-independent in $N$.
 
-Status: a claim with a written proof. It had one line by line check inside the project by a reader of the project who did not write it, and no false step was found. No outside expert has read it.
+Status: a claim with a written proof. In its form in Chapter 6 the proof was read line by line by one reader of the project, not its writer, who found no false step. No outside expert has read it.
 
 This statement is not in Lean.
 
@@ -176,9 +176,9 @@ $$\nu(c - y^p) - \operatorname{dist}(c, M^p) > p^{j+1}\eta > B.$$
 
 So for each $B$ there are $c \in M$ and $y \in N$ with this property. If $b$ were $p$-independent in $N$, then Lemma 7.2.7 would give a constant $C$, and the case $B = C$ would contradict it. $\square$
 
-**Theorem 7.2.9 (the $p$-degree in the completed perfect closure; Theorem 6.8.6).** Let $M$ be a complete valued field of characteristic $p$ and rank one with $[M : M^p] = p^e < \infty$. Let $P$ be the completion of the perfect closure $M^{1/p^\infty}$, and let $N$ be a complete field with $M \subseteq N \subseteq P$. Then $[N : N^p] \le p^e$.
+**Theorem 7.2.9 (the $p$-degree in the completed perfect closure; Theorem 6.8.6).** Let $M$ be a complete valued field of rank one and characteristic $p$, with finite $p$-degree $[M : M^p] = p^e$. Write $P$ for the completion of the perfect closure $M^{1/p^\infty}$. Each complete field $N$ with $M \subseteq N \subseteq P$ satisfies $[N : N^p] \le p^e$.
 
-Status: a claim with a written proof. It had one line by line check inside the project by a reader of the project who did not write it, and no false step was found. No outside expert has read it.
+Status: a claim with a written proof. In its form in Chapter 6 the proof was read line by line by one reader of the project, not its writer, who found no false step. No outside expert has read it.
 
 This statement is not in Lean.
 
@@ -202,9 +202,9 @@ For $M = k((x))$ the theorem says that each complete field between $k((x))$ and 
 
 The next result is a form in characteristic $p$ of the theorem of Ax, Sen and Tate. Let $H$ be henselian, and let $K \subseteq H$. If each element of $H$ is a limit of elements algebraic over $K$, then each element of $H$ is a limit of elements of the perfect closure of $\tilde K \cap H$. So limits of algebraic elements can be taken inside $H$, up to $p$-power roots. The tool is an "almost trace".
 
-**Lemma 7.2.10 (the almost trace; Lemma 6.8.7).** Let $M'$ be a perfect henselian valued field of rank one and characteristic $p$, and let $\bar M$ be an algebraic closure of $M'$ with the extension of $\nu$. Let $\alpha \in \bar M$, and let $\Delta = \min_\sigma\nu(\sigma\alpha - \alpha)$, the minimum over $\sigma \in \operatorname{Aut}(\bar M | M')$. Then for each $\varepsilon > 0$ there is $a \in M'$ with $\nu(\alpha - a) \ge \Delta - \varepsilon$.
+**Lemma 7.2.10 (the almost trace; Lemma 6.8.7).** Let $M'$ be a perfect henselian valued field of characteristic $p$ and rank one. Fix an algebraic closure $\bar M$ of $M'$ with the extension of $\nu$. For $\alpha \in \bar M$ put $\Delta = \min_\sigma\nu(\sigma\alpha - \alpha)$, where $\sigma$ runs over $\operatorname{Aut}(\bar M | M')$. Then for every $\varepsilon > 0$ some $a \in M'$ satisfies $\nu(\alpha - a) \ge \Delta - \varepsilon$.
 
-Status: a known fact. We give the proof. It had one line by line check inside the project by a reader of the project who did not write it, and no false step was found.
+Status: a known fact, with a proof here. In its form in Chapter 6 the proof was read line by line by one reader of the project, not its writer, who found no false step.
 
 This statement is not in Lean.
 
@@ -216,9 +216,9 @@ $$a - \alpha = \sum_\sigma\sigma(c)\,\sigma(\alpha) - \alpha\sum_\sigma\sigma(c)
 
 Each embedding $\sigma$ is the restriction of an element of $\operatorname{Aut}(\bar M | M')$. The field $M'$ is henselian, so the valuation has exactly one extension to $\bar M$, and $\nu \circ \sigma = \nu$. So $\nu(\sigma c) = \nu(c) \ge -\varepsilon$ and $\nu(\sigma\alpha - \alpha) \ge \Delta$. So $\nu(a - \alpha) \ge \Delta - \varepsilon$. $\square$
 
-**Proposition 7.2.11 (the invariants of the closure; Proposition 6.8.8).** Let $(H, \nu)$ be a henselian valued field of rank one and characteristic $p$. Let $\bar H$ be an algebraic closure of $H$, and let $\Omega_H$ be the completion of $\bar H$. Let $K \subseteq H$ be a subfield, let $\tilde K$ be the algebraic closure of $K$ in $\Omega_H$, and let $C$ be the closure of $\tilde K$ in $\Omega_H$. Put $M = \tilde K \cap H$. If $H \subseteq C$, then $H$ lies in the closure of the perfect closure $M^{1/p^\infty} \subseteq \tilde K$ of $M$.
+**Proposition 7.2.11 (the invariants of the closure; Proposition 6.8.8).** Let $(H, \nu)$ be a henselian valued field of characteristic $p$ and rank one. Fix an algebraic closure $\bar H$ of $H$, and write $\Omega_H$ for its completion. For a subfield $K$ of $H$, write $\tilde K$ for the algebraic closure of $K$ in $\Omega_H$ and $C$ for the closure of $\tilde K$ in $\Omega_H$, and put $M = \tilde K \cap H$. Assume that $H \subseteq C$. Then $H$ is contained in the closure of $M^{1/p^\infty}$, the perfect closure of $M$ inside $\tilde K$.
 
-Status: a claim with a written proof. It is a form in characteristic $p$ of the theorem of Ax, Sen and Tate. It had one line by line check inside the project by a reader of the project who did not write it, and no false step was found. The argument for the closed image in Step 1 is new in this text and had no check by a second person. No outside expert has read it.
+Status: a claim with a written proof. It is a version of the theorem of Ax, Sen and Tate for characteristic $p$. In its form in Chapter 6 the proof was read line by line by one reader of the project, not its writer, who found no false step. Step 1 now shows that the image is closed. That argument is new in this text, and no second person has checked it. No outside expert has read it.
 
 This statement is not in Lean.
 
@@ -230,13 +230,13 @@ Step 1: $\hat\sigma$ fixes $H$ pointwise. Let $M^s$ be the separable closure of 
 
 Step 2. Let $u \in H$, and let $B$ be a real number. Take $\alpha \in \tilde K$ with $\nu(u - \alpha) > B$. For $\sigma \in G_M$ we have $\sigma\alpha - \alpha = \hat\sigma(\alpha - u) + (u - \alpha)$ by Step 1. Both terms have a value greater than $B$, because $\hat\sigma$ is an isometry. So $\Delta > B$ in Lemma 7.2.10, for the field $M'$, its algebraic closure $\tilde K$ and the element $\alpha$. The lemma with $\varepsilon = 1$ gives $a \in M'$ with $\nu(\alpha - a) > B - 1$. So $\nu(u - a) > B - 1$. This holds for each $B$, so $u$ lies in the closure of $M'$. $\square$
 
-Chapter 6 cites the restriction isomorphism from [Lan02, Chapter VI, Section 1]. For an infinite Galois extension the surjectivity needs that the image is closed. The argument with the compact image above supplies this step. It is a small point, and it does not change the statement.
+The earlier proof in Chapter 6 took the restriction isomorphism from [Lan02, Chapter VI, Section 1]. When the Galois extension is infinite, the map is onto only if its image is closed. The compactness argument in Step 1 gives this. The point is small, and the statement stays the same.
 
-**Theorem 7.2.12 (the closure bounds the $p$-degree; Theorem 6.8.9).** Let $k$ be a perfect field of characteristic $p$, let $(H, \nu)$ be a henselian valued field of rank one that contains $k$, with $\nu$ trivial on $k$, and let $z_1, \dots, z_m \in H$. Use the notation of Proposition 7.2.11 for $K = k(z)$, and assume that $H \subseteq C$. Let $\hat H$ and $\hat M$ be the closures of $H$ and of $M$ in $\Omega_H$, and let $P$ be the closure of $M^{1/p^\infty}$ in $\Omega_H$. Then $\hat M \subseteq \hat H \subseteq P$, and
+**Theorem 7.2.12 (the closure bounds the $p$-degree; Theorem 6.8.9).** Let $k$ be a perfect field of characteristic $p$. Let $(H, \nu)$ be a henselian valued field of rank one with $k \subseteq H$ and $\nu$ trivial on $k$, and take $z_1, \dots, z_m \in H$. Put $K = k(z)$, use the notation of Proposition 7.2.11 for this $K$, and assume that $H \subseteq C$. Write $\hat H$, $\hat M$ and $P$ for the closures in $\Omega_H$ of $H$, of $M$ and of $M^{1/p^\infty}$. Then $\hat M \subseteq \hat H \subseteq P$, and
 
 $$[\hat H : \hat H^p] \le [\hat M : \hat M^p] \le [M : M^p] \le p^m.$$
 
-Status: a claim with a written proof. It had one line by line check inside the project by a reader of the project who did not write it, and no false step was found. One line of the proof, on the valuation of $K$, had no check by a second person. No outside expert has read it.
+Status: a claim with a written proof. In its form in Chapter 6 the proof was read line by line by one reader of the project, not its writer, who found no false step. The line that shows that $\nu$ is not trivial on $K$ was not part of that check, and no second person has checked it. No outside expert has read it.
 
 This statement is not in Lean.
 
@@ -246,9 +246,9 @@ The field $M$ is algebraic over $K$. Let $u_0, \dots, u_m \in M$. Let $z'$ be a 
 
 By Proposition 7.2.11, $H \subseteq P$, so $\hat H \subseteq P$. Also $M \subseteq H$ gives $\hat M \subseteq \hat H$. The field $\Omega_H$ is algebraically closed by (F6), so it is perfect. The inverse of its Frobenius map multiplies the values by $1/p$, so it is continuous. It maps $M^{1/p^\infty}$ onto itself, so it maps $P$ into $P$, and $P$ is perfect. The field $P$ is perfect and closed, and it contains $\hat M$, so it contains $\hat M^{1/p^\infty}$. So $M^{1/p^\infty} \subseteq \hat M^{1/p^\infty} \subseteq P$, and $P$ is the completion of $\hat M^{1/p^\infty}$. Theorem 7.2.9 for $\hat M \subseteq \hat H \subseteq P$ gives $[\hat H : \hat H^p] \le [\hat M : \hat M^p]$. $\square$
 
-**Corollary 7.2.13 (the closure and the $p$-degree; Corollary 6.8.10).** Let $(F, \nu)$ be in the Setting, and let $z \in F^m$ with $F \subseteq C_z$. Then $d \le m$.
+**Corollary 7.2.13 (the closure and the $p$-degree; Corollary 6.8.10).** Let $(F, \nu)$ be in the Setting. If $F \subseteq C_z$ for some $z \in F^m$, then $d \le m$.
 
-Status: a claim with a written proof. It had one line by line check inside the project by a reader of the project who did not write it, and the repair of that check is in the text. No outside expert has read it.
+Status: a claim with a written proof. In its form in Chapter 6 the proof was read line by line by one reader of the project, not its writer, and the repair from that reading is kept here. No outside expert has read it.
 
 This statement is not in Lean.
 
@@ -264,9 +264,9 @@ Two results of Section 3.52 are the tools. Theorem 3.52.6 (perturbation of gener
 
 So a bound exists when no $\zeta_i$ is a limit of elements algebraic over the field of the other variables. Theorem 7.2.15 shows that in the Setting this happens exactly when $d = m + 1$.
 
-**Proposition 7.2.14 (bounded generators are $p$-independent in the completion; Proposition 6.8.11).** Let $k$ be a perfect field of characteristic $p$, let $\zeta = (\zeta_0, \dots, \zeta_n)$ be algebraically independent over $k$, let $E = k(\zeta)$, and let $\nu$ be a valuation of rank one of $E$, trivial on $k$, such that $(\zeta, \nu)$ is analytically bounded. Then $\zeta$ is $p$-independent in the completion $\hat E$, and $[\hat E : \hat E^p] = p^{n+1}$.
+**Proposition 7.2.14 (bounded generators are $p$-independent in the completion; Proposition 6.8.11).** Let $k$ be a perfect field of characteristic $p$, and let $E = k(\zeta)$, where $\zeta = (\zeta_0, \dots, \zeta_n)$ is algebraically independent over $k$. Let $\nu$ be a valuation of $E$ of rank one that is trivial on $k$, and assume that $(\zeta, \nu)$ is analytically bounded. Then $\zeta$ is $p$-independent in the completion $\hat E$ of $E$, and $\hat E$ has the $p$-degree $p^{n+1}$.
 
-Status: a claim with a written proof, from Theorem 3.52.6. It had one line by line check inside the project by a reader of the project who did not write it, and no false step was found. No outside expert has read it.
+Status: a claim with a written proof, from Theorem 3.52.6. In its form in Chapter 6 the proof was read line by line by one reader of the project, not its writer, who found no false step. No outside expert has read it.
 
 This statement is not in Lean.
 
@@ -276,9 +276,9 @@ The idea. If $\zeta_0$ were in $\hat E^p(\zeta_1, \dots, \zeta_n)$, we could app
 
 Assume that $\zeta$ is not $p$-independent in $\hat E$. Then some $\zeta_i$ lies in $\hat E^p(\zeta_j : j \ne i)$, by Lemma 7.2.2, part 3, applied to a maximal $p$-independent subfamily. Definition 3.52.3 does not change when we renumber the $\zeta_j$, so we can take $i = 0$. Write $\zeta'' = (\zeta_1, \dots, \zeta_n)$ and $\zeta_0 = \sum_\beta b_\beta^p\,\zeta''^\beta$ with $b_\beta \in \hat E$, the sum over $\beta \in \{0, \dots, p - 1\}^n$. Let $C$ be a bound. The field $E$ is dense in $\hat E$, so by (F5) there are $a_\beta \in E$ with $\nu((a_\beta^p - b_\beta^p)\zeta''^\beta) > C_0$ for each $\beta$. Let $\zeta'_0 = \sum_\beta a_\beta^p\,\zeta''^\beta$. Then $\nu(\zeta'_0 - \zeta_0) > C_0$, and $\zeta'_0$ lies in $E_1 = E^p(\zeta'') = k(\zeta_0^p, \zeta_1, \dots, \zeta_n)$. Theorem 3.52.6 applies to $\zeta' = (\zeta'_0, \zeta_1, \dots, \zeta_n) \in L^{n+1}$ and gives $h_L(k(\zeta')) = L$. We have $k(\zeta') \subseteq E_1 \subseteq L$, so $h_L(E_1) = L$ by Lemma 3.52.1, part 2. So $L$ is a henselization of $E_1$, and it is separable algebraic over $E_1$ by (F2). So $\zeta_0$ is separable over $E_1$. But $\zeta_0^p \in E_1$ and $\zeta_0 \notin E_1$, because $E_1$ is a rational function field in $\zeta_0^p, \zeta_1, \dots, \zeta_n$. So $\zeta_0$ is purely inseparable of degree $p$ over $E_1$. This is a contradiction. $\square$
 
-**Theorem 7.2.15 (the analytic bound and the $p$-degree; Theorem 6.8.12).** Let $(F, \nu)$ be in the Setting, and let $\zeta = (\zeta_0, \dots, \zeta_m) \in (F^h)^{m+1}$ be algebraically independent over $k$. Give $E = k(\zeta)$ the restriction of $\nu$. Then $(\zeta, \nu)$ is analytically bounded if and only if $d = m + 1$. If $d = m + 1$, then the distances $\Lambda_i = \sup_{a \in \tilde K_i}\nu(\zeta_i - a)$, with $K_i = k(\zeta_j : j \ne i)$, are finite, and $\Lambda = (\Lambda_0, \dots, \Lambda_m)$ is a bound.
+**Theorem 7.2.15 (the analytic bound and the $p$-degree; Theorem 6.8.12).** Let $(F, \nu)$ be in the Setting. Let $\zeta = (\zeta_0, \dots, \zeta_m)$ be a family in $F^h$ that is algebraically independent over $k$, and give $E = k(\zeta)$ the restricted valuation. The pair $(\zeta, \nu)$ is analytically bounded exactly when $d = m + 1$. Assume $d = m + 1$, and for each $i$ put $K_i = k(\zeta_j : j \ne i)$ and $\Lambda_i = \sup_{a \in \tilde K_i}\nu(\zeta_i - a)$. Then each $\Lambda_i$ is finite, and $\Lambda = (\Lambda_0, \dots, \Lambda_m)$ is a bound.
 
-Status: a claim with a written proof, from Theorem 7.2.12, Lemma 3.52.10 and Proposition 7.2.14. It had one line by line check inside the project by a reader of the project who did not write it, and the repair of that check is in the text. The first paragraph of the proof had no check by a second person. No outside expert has read it.
+Status: a claim with a written proof, from Theorem 7.2.12, Lemma 3.52.10 and Proposition 7.2.14. In its form in Chapter 6 the proof was read line by line by one reader of the project, not its writer, and the repair from that reading is kept here. No second person has checked the first paragraph of the proof. No outside expert has read it.
 
 This statement is not in Lean.
 
@@ -296,11 +296,11 @@ So in the open case $d = m + 1$ we have a strong tool: each transcendence basis 
 
 **Corollary 7.2.16 (the perturbation theorem when $d = m + 1$; Corollary 6.8.13).** Let $(F, \nu)$ be in the Setting with $d = m + 1$.
 
-1. Assume that there is $\zeta \in (F^h)^{m+1}$, algebraically independent over $k$, with $h_{F^h}(k(\zeta)) = F^h$, such that $\nu(\zeta_1), \dots, \nu(\zeta_m)$ are linearly independent over $\mathbb{Q}$. Then HR($F$) holds, and M($F$) holds.
-2. Let $F'$ be a field with $F \subseteq F' \subseteq F^h$ and $[F' : F] < \infty$, and assume that HR($F'$) holds. Then HR($F$) holds.
-3. HR($F$) holds if and only if there is $\zeta$ as in part 1.
+1. Suppose that some $\zeta \in (F^h)^{m+1}$ is algebraically independent over $k$, satisfies $h_{F^h}(k(\zeta)) = F^h$, and has values $\nu(\zeta_1), \dots, \nu(\zeta_m)$ that are linearly independent over $\mathbb{Q}$. Then both HR($F$) and M($F$) hold.
+2. If HR($F'$) holds for a field $F'$ with $F \subseteq F' \subseteq F^h$ that is finite over $F$, then HR($F$) holds.
+3. HR($F$) is equivalent to the existence of a family $\zeta$ as in part 1.
 
-Status: a claim with a written proof. Parts 1 and 2 had one line by line check inside the project by a reader of the project who did not write them. The direct proof of HR($F$) in part 1 is new in this text (Remark 7.2.17) and had no check by a second person, and so had part 3. The part on M($F$) has the quoted input of Proposition 3.50.7. No outside expert has read it.
+Status: a claim with a written proof. In their form in Chapter 6, parts 1 and 2 were read line by line by one reader of the project, not their writer. The proof of HR($F$) in part 1 is direct here (Remark 7.2.17). That proof and part 3 are new in this text, and no second person has checked them. The claim M($F$) rests on the quoted Proposition 3.50.7. No outside expert has read it.
 
 This statement is not in Lean.
 
@@ -312,7 +312,7 @@ This statement is not in Lean.
 
 So when $d = m + 1$, HR($F$) depends only on the henselian valued field $F^h$ over $k$. Section 7.4 proves more: it depends only on $\hat F$ (Theorem 7.4.9).
 
-**Remark 7.2.17 (HR without Theorem 3.47.2).** Chapter 6 proves part 1 of Corollary 7.2.16 in another order. It applies Theorem 3.52.13, which gives M($F$), and then it gets HR($F$) from M($F$) by Proposition 3.50.7. The step from M to HR in Proposition 3.50.7 does not use Theorem 3.47.2, but Theorem 3.52.13 gets M($F$) from HR($F$) through the step from statement 3 to statement 1 of Proposition 3.50.7, which does use Theorem 3.47.2, part 3, and Lemma 3.45.8. So in Chapter 6, HR($F$) in Corollary 6.8.13 depends on Theorem 3.47.2, and in case (a) that theorem has no literature support known to the project. The proof above takes the first half of the proof of Theorem 3.52.13, which reaches HR($F$) directly. So HR($F$) in Corollary 7.2.16, parts 1 to 3, uses only Section 3.52 and Theorem 7.2.15. Only M($F$) needs Proposition 3.50.7. This is not a false step in Chapter 6. It is a dependence that was not needed, and it matters because Theorem 7.1.3 is stated with HR as the central property.
+**Remark 7.2.17 (HR without Theorem 3.47.2).** The earlier proof in Chapter 6 reached part 1 of Corollary 7.2.16 in the other order. It first got M($F$) from Theorem 3.52.13 and then HR($F$) from M($F$) by Proposition 3.50.7. That last step of Proposition 3.50.7 is free of Theorem 3.47.2. But Theorem 3.52.13 itself derives M($F$) from HR($F$) by the step from statement 3 to statement 1 of Proposition 3.50.7, and that step needs Theorem 3.47.2, part 3, and Lemma 3.45.8. So the earlier proof made HR($F$) in Corollary 6.8.13 depend on Theorem 3.47.2. In case (a) the project knows no literature support for that theorem. The proof above uses only the first half of the proof of Theorem 3.52.13, which gives HR($F$) at once. Thus HR($F$) in parts 1 to 3 of Corollary 7.2.16 needs only Section 3.52 and Theorem 7.2.15, and Proposition 3.50.7 enters only for M($F$). The earlier proof had no false step. It had a dependence that it did not need, and this matters because Theorem 7.1.3 puts HR at the center.
 
 Status: a remark on the proofs. New in this text, with no check by a second person.
 
@@ -323,14 +323,14 @@ This statement is not in Lean.
 **Corollary 7.2.18 (the case $d \le m$; Corollary 6.8.14).** Let $(F, \nu)$ be in the Setting. These conditions are equivalent.
 
 1. $d \le m$.
-2. There is $x \in F^m$ with values that are linearly independent over $\mathbb{Q}$ and $F \subseteq C_x$.
-3. There is $z \in F^m$ with $F \subseteq C_z$.
-4. For some transcendence basis $\zeta$ of $F^h$ over $k$, $(\zeta, \nu)$ is not analytically bounded. Equivalently, this holds for each transcendence basis.
-5. The completion $\hat F$ is not separable over $F$.
+2. Some $x \in F^m$ has values that are linearly independent over $\mathbb{Q}$ and satisfies $F \subseteq C_x$.
+3. Some $z \in F^m$ satisfies $F \subseteq C_z$.
+4. There is a transcendence basis $\zeta$ of $F^h$ over $k$ for which $(\zeta, \nu)$ is not analytically bounded. This is the same as saying that $(\zeta, \nu)$ is analytically bounded for no transcendence basis $\zeta$ of $F^h$ over $k$.
+5. The extension $\hat F | F$ is not separable.
 
-If they hold, then HR($F$) and M($F$) hold.
+Under these conditions both HR($F$) and M($F$) hold.
 
-Status: a claim with a written proof. It had one line by line check inside the project by a reader of the project who did not write it, and items 1 to 4 were found correct. The proof of item 5 is corrected here (Remark 7.2.19). The corrected proof had no check by a second person. The implication from item 1 to item 2 and the last claim are Theorem 7.3.12 (Theorem 6.8.3), which Section 7.3 proves. No outside expert has read it.
+Status: a claim with a written proof. In its form in Chapter 6 the proof was read line by line by one reader of the project, not its writer, who found items 1 to 4 correct. The proof of item 5 is corrected here (Remark 7.2.19), and no second person has checked the corrected proof. The step from item 1 to item 2 and the last claim are Theorem 7.3.12 (Theorem 6.8.3), and Section 7.3 proves them. No outside expert has read it.
 
 This statement is not in Lean.
 
@@ -342,7 +342,7 @@ Items 1 and 5. Let $z$ be a $p$-basis of $F$. By Lemma 7.2.3, $d = m + 1$ if and
 
 The last claim is Theorem 7.3.12. $\square$
 
-**Remark 7.2.19 (a gap in the proof of item 5 in Chapter 6).** The proof of Corollary 6.8.14 in Section 6.8 says that "the Frobenius map is an isomorphism of $\hat F$ onto $\hat F^p$, and it maps $F^{1/p}$ onto $F$". This is not correct as written. The field $F^{1/p}$ is not a subfield of $\hat F$: for instance, $x_1^{1/p} \notin \hat F$ when $\nu(x_1) \notin p\Gamma_F$. So the Frobenius map of $\hat F$ is not defined on $F^{1/p}$. The repair is the one above: use the Frobenius automorphism of the perfect field $\Omega$, which contains $\hat F$ and $F^{1/p}$, and apply its inverse. The statement of Corollary 6.8.14 does not change.
+**Remark 7.2.19 (a gap in the earlier proof of item 5 in Chapter 6).** The earlier proof of Corollary 6.8.14 in Section 6.8 said that "the Frobenius map is an isomorphism of $\hat F$ onto $\hat F^p$, and it maps $F^{1/p}$ onto $F$". As written, this was wrong. The field $\hat F$ does not contain $F^{1/p}$. For example, $x_1^{1/p}$ is not in $\hat F$ if $\nu(x_1) \notin p\Gamma_F$. So the Frobenius map of $\hat F$ cannot act on $F^{1/p}$. The proof above repairs this: it works in the perfect field $\Omega$, which contains both $\hat F$ and $F^{1/p}$, and it uses the inverse of the Frobenius automorphism of $\Omega$. Corollary 6.8.14 keeps its statement.
 
 Status: a remark on the proofs. New in this text, with no check by a second person.
 
@@ -360,7 +360,7 @@ The converse is false. A field with $d \le m$ can have $F \cap \hat F^p = F^p$. 
 
 **Example 7.2.21 (a field with $d = m$ and $F \cap \hat F^p = F^p$; Remark 6.8.15).** Let $p = 2$ and $m = 1$. Let $e_0, e_1 \in k[[x]]$ be such that $x, e_0, e_1$ are algebraically independent over $k$. Put $t = e_0^2 + xe_1^2$ and $F = k(x, t) \subseteq k((x))$, with the valuation of $k((x))$. Then $F$ is in the Setting with $m = 1$, $d = 1 = m$, and $F \cap \hat F^2 = F^2$.
 
-Status: a claim with a written proof. The example was found in the line by line check of Section 6.8. Its computation was repeated once by the writer of Chapter 6, and it had no other check by a second person.
+Status: a claim with a written proof. The reader who checked Section 6.8 line by line found this example. The writer of Chapter 6 did the computation once more, and no other second person has checked it.
 
 This statement is not in Lean.
 
@@ -380,7 +380,7 @@ The last example shows the other side of Theorem 7.2.15: a field with $d = m + 1
 
 **Example 7.2.22 (the pair (1, 2); Theorem 6.10.25).** Let $\ell \ne p$ be a prime, let $u = \sum_{i \ge 1}x^{1 - \ell^{-i}} \in H$, and let $F = k(x, u)$. Then $F$ is in the Setting with $m = 1$, $s = 1$ and $d = 2$, and $F \not\subseteq C_x$. For $\zeta = (u, x)$ we have $\Lambda_0 = 1$, with $\Lambda_0$ computed in the completion $\Omega_H$ of an algebraic closure of $H$, and $\Lambda_1$ is finite.
 
-Status: a claim with a written proof, from Lemma 6.10.24, which rests on Lemma 6.10.23. The proof of $d = 2$ had one line by line check inside the project by a reader of the project who did not write it, and no false step was found. The claim on $\Lambda_0$ and $\Lambda_1$ is new in this text and had no check by a second person. No outside expert has read it.
+Status: a claim with a written proof, from Lemma 6.10.24, which rests on Lemma 6.10.23. In Chapter 6 the proof of $d = 2$ was read line by line by one reader of the project, not its writer, who found no false step. The claim on $\Lambda_0$ and $\Lambda_1$ is new in this text, and no second person has checked it. No outside expert has read it.
 
 This statement is not in Lean.
 
@@ -440,13 +440,13 @@ This statement is not in Lean.
 - Lemmas 7.2.1 to 7.2.3 and Remark 7.2.20 are elementary, with proofs. Lemma 7.2.10 is a known fact with a proof. The other statements are claims of this project with written proofs, taken from Sections 6.1, 6.8 and 6.10.
 - The proofs of Lemmas 7.2.7, 7.2.8 and 7.2.10, Theorems 7.2.9, 7.2.12 and 7.2.15, Propositions 7.2.11 and 7.2.14, Corollary 7.2.13, parts 1 and 2 of Corollary 7.2.16 and items 1 to 4 of Corollary 7.2.18 had one line by line check inside the project, in their form in Section 6.8, by a reader who did not write them.
 - These parts are new in this text and had no check by a second person: the proof of Lemma 7.2.1, part 2, without Lemma 5.1.2; Lemma 7.2.2 in this form; the closed image in Step 1 of the proof of Proposition 7.2.11; the direct proof of HR($F$) in Corollary 7.2.16, part 1, and Remark 7.2.17; the corrected proof of item 5 of Corollary 7.2.18 and Remark 7.2.19; the formula of Example 7.2.5; the claim on $\Lambda_0$ and $\Lambda_1$ in Example 7.2.22; the exercises.
-- Three gaps in Chapter 6 are closed here. The proof of item 5 of Corollary 6.8.14 applies the Frobenius map of $\hat F$ to $F^{1/p}$, which does not lie in $\hat F$ (Remark 7.2.19). The proof of HR($F$) in Corollary 6.8.13, part 1, goes through M($F$) and so through Theorem 3.47.2 without need (Remark 7.2.17). Step 1 of the proof of Proposition 6.8.8 uses the restriction isomorphism for a possibly infinite Galois extension without the closedness of the image (proof of Proposition 7.2.11). None of them changes a statement of Chapter 6.
+- This section closes three gaps of the earlier proofs in Chapter 6. The earlier proof of item 5 of Corollary 6.8.14 applied the Frobenius map of $\hat F$ to $F^{1/p}$, which is not inside $\hat F$ (Remark 7.2.19). The earlier proof of HR($F$) in Corollary 6.8.13, part 1, went through M($F$), and so through Theorem 3.47.2, with no need (Remark 7.2.17). Step 1 of the earlier proof of Proposition 6.8.8 used the restriction isomorphism for a Galois extension that may be infinite, but did not show that the image is closed (proof of Proposition 7.2.11). No statement of Chapter 6 changes because of them.
 - M($F$) in Corollaries 7.2.16 and 7.2.18 depends on Proposition 3.50.7, Theorem 3.47.2 in case (a) and Lemma 3.45.8.
 - No outside expert has read this section. Nothing in this section is in Lean.
 
 ### Notes and references
 
-Proposition 7.2.11 is a form in characteristic $p$ of the theorem of Ax, Sen and Tate on the invariants of the Galois group in the completion of an algebraic closure. Ax proves the theorem in J. Ax, Zeros of polynomials over local fields: the Galois action, J. Algebra 15 (1970), 417-428. The proof here with an almost trace works because a perfect field of characteristic $p$ has elements of trace $1$ with a value near $0$. We did not compare the proof with the paper. We know no source for Theorems 7.2.9, 7.2.12 and 7.2.15 in this form. This was not checked against the literature in full, and it does not show that they are new.
+Proposition 7.2.11 is a version for characteristic $p$ of the theorem of Ax, Sen and Tate, which describes the Galois invariants in the completion of an algebraic closure. Ax gives a proof in J. Ax, Zeros of polynomials over local fields: the Galois action, J. Algebra 15 (1970), 417-428. Our proof uses an almost trace. It works since a perfect field of characteristic $p$ contains elements of trace $1$ whose values are close to $0$. We have not compared our proof with that of Ax. For Theorems 7.2.9, 7.2.12 and 7.2.15 in this form we know no source. We did not search the literature in full, so this does not show that they are new.
 
 - N. Bourbaki, Topological Vector Spaces, Chapter I, Section 2, Theorem 2. Used: the equivalence of norms in Lemma 7.2.7.
 - S. Bosch, U. Güntzer and R. Remmert, Non-Archimedean Analysis, Springer, 1984, Section 2.3.3. Used: the equivalence of norms in Lemma 7.2.7, as a second source.

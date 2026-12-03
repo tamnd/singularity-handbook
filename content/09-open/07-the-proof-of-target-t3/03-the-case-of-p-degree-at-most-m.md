@@ -127,7 +127,7 @@ The middle term is $\tau(vy_0) - \tau y_0 = 0$. The first term has the value $\n
 
 So HR($F$) holds with $x$ and $t'$.
 
-Status: a claim with a written proof. This is Theorem 6.6.3. The proof of Theorem 6.6.3 had one line by line check inside the project by a reader of the project who did not write it, and the repairs of that check are in Chapter 6. The proof below adds steps, and this text had no check by a second person. No outside expert has read it. We know no source for the theorem, and this does not show that it is new.
+Status: a claim with a written proof. This is Theorem 6.6.3. The proof of Theorem 6.6.3 had one line by line check inside the project by a reader of the project who did not write it, and the repairs of that check, made in Chapter 6, are kept in the proof below. The proof below adds steps, and this text had no check by a second person. No outside expert has read it. We know no source for the theorem, and this does not show that it is new.
 
 This statement is not in Lean.
 
@@ -350,9 +350,9 @@ So with Corollary 7.2.18, all five conditions of that corollary give HR($F$), an
 
 **Remark 7.3.16 (what this section changes in the proofs of Chapter 6).** We read the proofs of Lemmas 6.6.1, 6.6.2, 6.6.4, 6.6.6, 6.8.1 and 6.8.2, Theorem 6.6.3 and Proposition 6.6.5 again line by line while we wrote this section. We found no false step. We changed these points.
 
-1. Theorem 6.6.3 asserts the automorphism $\tau$ of $\tilde D$ and the equality $\hat\sigma = \tau$ on $\tilde D$ in one sentence each. Steps B to E of the proof of Theorem 7.3.4 write them out: the extension of the isomorphism $D(a') \to D(a'')$, the fact that $\tau$ maps $\tilde K$ onto $\tilde K$, and the limit argument for $\hat\sigma = \tau$.
-2. Proposition 6.6.5 uses the word "limit" in two senses: for approximation by a set in Step 1, and for the limit of a pCs in Step 3. Here the first sense is called "approximated by". In Step 1 we use the Frobenius map of $\Omega$, which is a bijection, in place of the map from $\hat F$ to $\hat F^p$; this makes the identification of $D^p$ with the closure of $k(x^p, u^p)$ immediate.
-3. Lemma 6.6.2 calls the compactness of $G$ standard. We give the reduction to the Galois group of $K^s | K^h$ and a source.
+1. The earlier proof of Theorem 6.6.3 asserted the automorphism $\tau$ of $\tilde D$ and the equality $\hat\sigma = \tau$ on $\tilde D$ in one sentence each. Steps B to E of the proof of Theorem 7.3.4 write them out: the extension of the isomorphism $D(a') \to D(a'')$, the fact that $\tau$ maps $\tilde K$ onto $\tilde K$, and the limit argument for $\hat\sigma = \tau$.
+2. The earlier proof of Proposition 6.6.5 used the word "limit" in two senses: for approximation by a set in Step 1, and for the limit of a pCs in Step 3. Here the first sense is called "approximated by". In Step 1 we use the Frobenius map of $\Omega$, which is a bijection, in place of the map from $\hat F$ to $\hat F^p$; this makes the identification of $D^p$ with the closure of $k(x^p, u^p)$ immediate.
+3. The earlier proof of Lemma 6.6.2 called the compactness of $G$ standard. We give the reduction to the Galois group of $K^s | K^h$ and a source.
 4. Lemma 6.6.6 is now part 2 of Lemma 7.3.10, so the argument with differentials is written once.
 5. Theorem 6.8.3 states HR($F$) and M($F$) together. Here HR($F$) is Theorem 7.3.12, which does not use Theorem 3.47.2, and M($F$) is Corollary 7.3.14, which does. This is the same separation as in Remark 7.2.17.
 6. Example 7.3.5 shows that part 1 of Theorem 7.3.4 is needed: a dense subfield over which $F$ is inseparable does not give HR.
