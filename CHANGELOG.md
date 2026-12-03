@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.12.9] - 2026-12-04
+
 ### Changed
 
 - Volume 9, Sections 6.12, 7.4, 7.9 and 7.12, and the introduction of Chapter 7: Proposition 6.12.1, part 2, and (UP$_m$) are proved in Lean for every $m$ when the value group is finitely generated, by `Singularity.T3StepFiniteGeneration.stepByPthRootProblemFinite_holds` (tamnd/singularity-lean#834), with no named hypothesis and only the axioms `propext`, `Classical.choice` and `Quot.sound`. The proof applies Target T1 to the dense function field $k(\zeta^p, g_0)$, in the place of Theorem 5.1.1. So in this case Proposition 6.12.1, part 2, does not depend on Theorem 5.1.1. Section 7.12 has a new subsection with the Lean theorem and a sketch of its proof. Theorem 7.12.7 now assumes H1 to H5 only, and they are needed only when the value group is not finitely generated. H6 and the route through Chapter 4 stay as a second route on paper. Remark 7.12.24 names the Lean plan for the open class, the boxes D1 to D12 of tamnd/singularity-lean#673, with D1 done in #829. The statement is vacuous for $m = 0$ and $m = 1$. The class with a value group that is not finitely generated (Corollary 6.12.2, part 2) stays open for $m \ge 3$.
