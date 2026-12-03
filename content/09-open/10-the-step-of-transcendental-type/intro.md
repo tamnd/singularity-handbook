@@ -1,0 +1,31 @@
+# The step of transcendental type
+
+This chapter gives one theorem, with its proof, as one text for students. Let $(F, \nu)$ be a valued function field over a field $k$, of rank one, let $E$ be a field with $k \subseteq E \subseteq F$, and let $t \in F$ be a limit of a pseudo Cauchy sequence (pCs) in $E$ of transcendental type. Theorem 10.1.1 says: if $E$ has the property M of Section 3.45, then $E(t)$ has the property M. In addition, $t$ is transcendental over $E$ and $E(t)|E$ is immediate. This is Theorem 3.58.7, the statement of Target T9.
+
+Section 3.58 is a research record, and its proof cites steps of other proofs, mainly the proof of Proposition 3.45.10. This chapter writes each step in full. It proves the lemma of Kaplansky in the form with Hasse derivatives, the Taylor bound, and the regularity of the polynomial extension $R[X]_{(\mathfrak{m}, X)}$ of a regular local ring. It quotes only Krull's height theorem, the Hilbert basis theorem and the primes of a localization from [AM69] and [Mat], and the density of a field of rank one in its henselization from [Kuh-book]. Where the proofs of Sections 3.45 and 3.58 are short, the chapter fills them in and says so in a remark.
+
+### What the chapter proves, and what it does not prove
+
+The chapter proves Theorem 10.1.1. It is a result of this project with a written proof. It is the form, for the property M, of a step of Knaf and Kuhlmann [KK09, Lemma 3.9], and the proof is new in this form. A reading inside the project (research notes, full-reading-1-chapter10) checked the chapter line by line and found no mathematical gap. An outside expert has not read it.
+
+The chapter does not cross the steps of algebraic type. An immediate transcendental step is either a limit of a pCs of transcendental type, or its approximation type is algebraic (Lemma 10.3.9). Section 10.7 gives an explicit step of the second kind over a base with M, and it shows the line where the proof stops (Proposition 10.7.4 and Remark 10.7.5). This step is the defect case, and it is open. The chapter does not prove local uniformization or resolution of singularities in characteristic $p$ in dimension 4 or more, and it does not prove the open problem $\mathrm{Res}(p, 4)$ of this volume.
+
+Nothing in this chapter is in Lean. The Lean statement of Theorem 10.1.1 is the proposition `Singularity.PropertyMPseudoLimitStep` (tamnd/singularity-lean#677). It is stated, and it is not proved. Remark 10.1.2 compares it with Theorem 10.1.1. A formal proof is future work.
+
+### The sections
+
+Section 10.1 states Theorem 10.1.1 and its form in Lean. It explains why steps of transcendental type matter for an induction on the transcendence defect, and it gives the idea and the five steps of the proof.
+
+Section 10.2 recalls valued function fields, states, monomials, later states and the property M. It proves the rules (U), (C) and (D) for monomials (Lemma 10.2.4), with exercises.
+
+Section 10.3 treats pseudo Cauchy sequences. It proves the Taylor formula for the Hasse derivatives (Lemma 10.3.2), the lemma of Kaplansky in the Hasse form (Lemma 10.3.7), the link between pCs and approximation types (Lemma 10.3.8), the two kinds of immediate transcendental steps (Lemma 10.3.9), and the comparison with the henselization (Lemma 10.3.11).
+
+Section 10.4 proves the Taylor bound (Lemma 10.4.1). For a finite set of polynomials it gives a center $c$ and a scale $\mu$ such that the constant term of each Taylor expansion has the least value. It explains the choice of two indices, and it gives a variant with a free choice of the center and the scale (Lemma 10.4.3).
+
+Section 10.5 proves that $R[X]_{(\mathfrak{m}, X)}$ is a regular local ring of dimension $d + 1$ with the regular system of parameters $(x, X)$, when $R$ is regular of dimension $d$ with the regular system of parameters $x$ (Theorem 10.5.2). The lower bound comes from a chain of extended primes, and the upper bound from Krull's height theorem. It then proves all the properties of the state $R' = R_E[t']_{(\mathfrak{m}, t')}$ (Lemma 10.5.4).
+
+Section 10.6 puts the parts together. It proves Steps 1 to 4 as Lemma 10.6.1, then Step 5 and Theorem 10.1.1. Remark 10.6.2 says where each hypothesis is used, and Remark 10.6.3 notes that the proof of M does not use the rank.
+
+Section 10.7 checks each step on explicit examples in characteristic $2$, with all the numbers: Test 1, three polynomials at once, Test 2 with the line where the proof stops, the other order of the tower, and towers of steps of transcendental type (Corollary 10.7.7).
+
+Sections 10.2 to 10.7 have exercises with hints. Each section ends with a list of what it does not prove, its status and its references.
