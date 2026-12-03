@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Changed
+
+- Volume 9, Sections 12.2, 12.9 and 12.14, Sections 12.1 and 12.7, and the introduction of Chapter 12: the bridge S5b (Theorem 12.14.14) is proved in Lean, given the theorem of Nagata `Singularity.T8Bridge.NagataCompactificationFour` (tamnd/singularity-lean#833 and #837). The Lean lines of Propositions 12.2.15, 12.14.3 and 12.14.11, Theorem 12.14.14 and Remark 12.14.15, part 2, name the new Lean results. The paragraph on the formal proof in Section 12.14 is rewritten, and the tables of Section 12.9 describe main at a9a6ce2, with a row for `patchFourAlgClosed_of_kernelsProj_of_nagata`. Over an algebraically closed field, Target T8 for one model in Lean now needs K1, K2 in the projective form and the theorem of Nagata. The theorem of Nagata is again a hypothesis of the assembly, now through S5b. K1 and K2 stay open.
+
 ## [0.12.9] - 2026-12-04
 
 ### Changed
