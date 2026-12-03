@@ -150,7 +150,9 @@ Status: open for each prime $p$. This is $\mathrm{Princ}_4^{\rm w}$ of Definitio
 
 **Conjecture 12.1.10 (kernel K2, the condition (A$^{\rm w}$)).** Let $k$ be an algebraically closed field of characteristic $p > 0$, and assume K1 over $k$. Let $(V_0, V_1, N)$ be as in $\mathrm{Fund}_4$. Then the principalizations in Steps 2 and 3 of the proof of Theorem 3.24.13 can be chosen such that the condition (A$^{\rm w}$) of Proposition 3.24.21 holds: with $U_i = \operatorname{Reg}(V_i)$, the morphism $\alpha \colon V_2 \to V_1$, the set $L \subseteq U_2$ of Step 4 and the fundamental locus $\Phi$ of $V_2 \dashrightarrow V_3$, there is an open set $\tilde U_2$ with $L \subseteq \tilde U_2 \subseteq U_2$ and $\overline{\Phi \cap \tilde U_2} \cap \alpha^{-1}(U_1) \subseteq \tilde U_2$.
 
-Node: SG000000C9 · Lean: none yet
+Node: SG000000C9 · Lean: `Singularity.T8FundamentalRoute.KernelTwoFour` (a named Prop, for the models of Zariski, with complete normal models in place of projective ones)
+
+The Lean form asks for models $V_2$ and $V_3$ with the properties of Construction 12.7.11 (`Singularity.T8FundamentalRoute.IsCutkoskyData`) that satisfy (A$^{\rm w}$) (`Singularity.T8FundamentalRoute.WeakPatchingCondition`). So the Lean form of K2 also contains the existence of the models of Construction 12.7.11, which the handbook builds from K1. It is open.
 
 Status: open for each prime $p$. Four facts bound it. First, the stronger Claim A of the proof of Theorem 3.24.13 follows from the factorization statement $\mathrm{Fac}_3^L$, and $\mathrm{Fac}_3$ is false over each field (Corollary 3.24.18). Second, (A$^{\rm w}$) fails for the toric pair of Construction 3.24.19 with the choice $J = \mathcal{O}$ in Step 2 (Theorem 3.24.20, part 2). For the other choices this is open. Third, Conjecture 3.24.25, patching along curves, is a local form of K2 at one curve of $\Phi$. Fourth, Theorem 3.67.4 restates (A$^{\rm w}$) as the absence of a bad chain of components of $\Phi$.
 
@@ -162,7 +164,9 @@ Status: open, as far as we know. For a field that is not algebraically closed, K
 
 **Proposition 12.1.12 (K1 and K2 give $\mathrm{Fund}_4$).** Let $k$ be an algebraically closed field of characteristic $p > 0$. Assume K1 over $k$, and let $(V_0, V_1, N)$ be a triple as in $\mathrm{Fund}_4$ for which K2 holds. Then the conclusion of $\mathrm{Fund}_4$ holds for $(V_0, V_1, N)$. In particular, K1 and K2 over $k$ give $\mathrm{Fund}_4$ over $k$.
 
-Node: SG000000C6 · Lean: none yet
+Node: SG000000C6 · Lean: `Singularity.T8FundamentalRoute.fundamentalTheoremInDim_of_kernelTwo` (box E5)
+
+The Lean theorem is box E5 of tamnd/singularity-lean#686 (pull request #733), for the models of Zariski, with complete normal models in place of projective ones. Its conclusion is `Singularity.FundamentalTheoremInDim p 4`. It is proved with four hypotheses: K1 over each algebraically closed field of characteristic $p$; the named Prop `Singularity.T8FundamentalRoute.PrincipalizationGivesRemoval`, which is Step 5 of the proof of Theorem 12.7.13; K2 in the form `Singularity.T8FundamentalRoute.KernelTwoFour`; and `Singularity.T8Reductions.CompleteNormalCompletion`. The handbook proves Step 5 from K1, but this proof is not in Lean. So Lean takes Step 5 as a hypothesis.
 
 Status: a result of this project, proved in Part 3. It is not yet in a journal.
 
@@ -172,7 +176,7 @@ Section 12.7 writes this proof again in full (Theorem 12.7.13).
 
 **Corollary 12.1.13 (K1 and K2 give Target T8 over an algebraically closed field).** Let $k$ be an algebraically closed field of characteristic $p > 0$. Assume K1 over $k$, and K2 for each triple $(V_0, V_1, N)$ over $k$. Then Target T8 holds for each integral variety of dimension 4 over $k$.
 
-Lean: this statement is not in Lean. It is the planned theorem `T8Assembly.patchFourAlgClosed_of_kernels` of box A1. It needs box E5 (Proposition 12.1.12), which is open, and box E8, which is proved with two named Props as hypotheses (Proposition 12.1.7).
+Lean: `Singularity.T8Assembly.patchFourAlgClosed_of_kernels` (box A1 of tamnd/singularity-lean#686, pull request #752), in the file `Singularity/Valuation/T8Assembly.lean`, for the models of Zariski. Its conclusion is `Singularity.T8Reductions.PatchFourAlgClosed`. The proof is box E5 (Proposition 12.1.12) followed by box E8 (Proposition 12.1.7). It is proved with five named hypotheses: K1, Step 5 of the proof of Theorem 12.7.13, K2, `CompleteNormalCompletion` and `ModelRestriction`. The companion `Singularity.T8Assembly.twoModelsFourAlgClosed_of_kernels` gives the problem on two models over an algebraically closed field from the same five hypotheses. The only axioms are `propext`, `Classical.choice` and `Quot.sound`. This is a conditional assembly. It does not prove Target T8, because K1, Step 5 and K2 are open in Lean. Section 12.9 lists the five hypotheses.
 
 Status: a conditional result of this project. K1 and K2 are open.
 
@@ -221,7 +225,7 @@ Section 12.4 does the bookkeeping of the forms in each dimension $n$. It proves 
 - Proposition 12.1.8 is a step of logic, and it is proved in Lean.
 - Conjectures 12.1.9, 12.1.10 and 12.1.11 are open.
 - Proposition 12.1.12 is Proposition 3.24.21 with Lemma 3.25.3, results of this project. Corollary 12.1.13 is conditional on K1 and K2.
-- Lean: Proposition 12.1.7 is proved on `main` for the models of Zariski, with the two known statements `CompleteNormalCompletion` and `ModelRestriction` as hypotheses (box E8). Part 3 of Proposition 12.1.6 is proved on `main` for the models of Zariski (box C4). Proposition 12.1.12 (box E5), Corollary 12.1.13 (box A1) and the Lean proofs of the two known statements (box E9) are open. K1, K2 and K4 are open, and so is the kernel K5 of the Lean plan: Target T8 for one variety over a field that is not algebraically closed (Remark 12.1.15). Section 12.9 gives the names.
+- Lean: Proposition 12.1.7 is proved on `main` for the models of Zariski, with the two known statements `CompleteNormalCompletion` and `ModelRestriction` as hypotheses (box E8). Part 3 of Proposition 12.1.6 is proved on `main` for the models of Zariski (box C4). Proposition 12.1.12 is proved on `main` for the models of Zariski, with K1, Step 5, K2 and `CompleteNormalCompletion` as hypotheses (box E5). Corollary 12.1.13 is proved on `main` for the models of Zariski, with K1, Step 5, K2 and the two known statements as hypotheses (box A1). These are conditional results. The Lean proofs of the two known statements (box E9) are open. K1, K2 and K4 are open, and so is the kernel K5 of the Lean plan: Target T8 for one variety over a field that is not algebraically closed (Remark 12.1.15). Section 12.9 gives the names.
 
 ### Notes and references
 

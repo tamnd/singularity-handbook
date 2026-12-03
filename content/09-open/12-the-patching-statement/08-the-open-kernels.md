@@ -250,9 +250,9 @@ Section 3.70 adds a sharper limit. In Example 12.8.14 the curve $\Gamma$ is not 
 
 **Conjecture 12.8.19 (K2, Conjecture 12.1.10).** Let $k$ be an algebraically closed field of characteristic $p > 0$, and assume K1 over $k$. Let $(V_0, V_1, N)$ be as in $\mathrm{Fund}_4$. Then the principalizations in Steps 2 and 3 of the proof of Theorem 3.24.13 (Construction 12.7.11) can be chosen such that the admissible pair $(V_2, V_3)$ that they give satisfies (A$^{\rm w}$) of Definition 12.8.3.
 
-Node: SG000000C9 · Lean: none yet
+Node: SG000000C9 · Lean: `Singularity.T8FundamentalRoute.KernelTwoFour` (a named Prop, for the models of Zariski, with complete normal models in place of projective ones)
 
-Status: open for each prime $p$.
+Status: open for each prime $p$. The Lean form also asks for the existence of the models $V_2$ and $V_3$ of Construction 12.7.11, which the handbook builds from K1 (Conjecture 12.1.10).
 
 In K2, Step 3 may use any regular $W_1$, projective and birational over $U_1$, that dominates $\alpha^{-1}(U_1)$, because this is all that the later steps use (Proposition 12.8.5, part 1). We call this the *weak reading* of Step 3. The *strong reading* asks that $W_1 \to U_1$ be a composite of blowups along regular centers, which makes $(V_2, V_3)$ a strong admissible pair. Several results below hold for one reading only, and we say which.
 
@@ -309,7 +309,7 @@ The local form of K2 at one curve is Conjecture 3.24.25 (Node SG000000C9): given
 
 Node: SG000000BQ · Lean: `Singularity.FundamentalTheoremFour` (the statement only, with complete models in place of projective models)
 
-Status: open for each prime $p$. It follows from K1 and K2 (Proposition 12.1.12), and it gives Target T8 over $k$ (Proposition 12.1.7).
+Status: open for each prime $p$. It follows from K1 and K2 (Proposition 12.1.12), and it gives Target T8 over $k$ (Proposition 12.1.7). In Lean, both arrows are proved for the models of Zariski with named hypotheses (boxes E5 and E8). Section 12.9 lists them.
 
 The deduction of K3 from K1 and K2 is Proposition 3.24.21 together with Lemma 3.25.3, and Section 12.7 writes it in full (Theorem 12.7.13). We do not repeat it. Here are the known cases of K3 itself.
 
@@ -321,7 +321,7 @@ The deduction of K3 from K1 and K2 is Proposition 3.24.21 together with Lemma 3.
 4. Over each field, if $V_0$ and $V_1$ are projective toric 4-folds with the same torus, then the conclusion of $\mathrm{Fund}_4$ holds, with a regular toric $W$.
 5. If $N_0 \subseteq N$ is a finite set of divisorial valuations, then the conclusion of $\mathrm{Fund}_4$ holds for $N_0$ in place of $N$ (Proposition 3.67.13, which is Proposition 12.7.18).
 
-Lean: none yet
+Lean: part 5 is `Singularity.T8FundamentalRoute.fundamentalOn_of_divisorial` (box E7), proved for the models of Zariski with `Singularity.T8Reductions.CompleteNormalCompletion` as a hypothesis. The other parts are not in Lean.
 
 *Proof.* (1) Theorem 12.4.9 gives resolution over $k$ in characteristic 0, and resolution of the normalized graph of $V_0 \dashrightarrow V_1$ by a projective morphism gives a regular projective $W$ that dominates both models. This is the converse half of Theorem 3.24.4. Each valuation has a regular center on a regular $W$. (2) This is Corollary 12.6.7 and Theorem 12.5.8. For $n = 1$ the two normal projective models are equal and regular, so $W = V_0$ works.
 

@@ -112,7 +112,7 @@ The first form takes the plain form as input. The second form takes the embedded
 
 Node: SG0000001J · Lean: the global form, Conjecture 2.7.13, is `Singularity.resolution_of_localUniformization_four` (the statement only).
 
-Status: open for each prime $p$. Form 1 asks local uniformization only for the valuations with a center on $X$. So Form 1, for all integral $X$, gives Conjecture 2.7.13 for integral varieties. In Lean, Form 1 is `Singularity.T8Statements.PatchFour`, with the models of Zariski in place of varieties. It is a statement, and it is not proved.
+Status: open for each prime $p$. Form 1 asks local uniformization only for the valuations with a center on $X$. So Form 1, for all integral $X$, gives Conjecture 2.7.13 for integral varieties. In Lean, Form 1 is `Singularity.T8Statements.PatchFour`, with the models of Zariski in place of varieties. It is a statement, and it is not proved. Over an algebraically closed field, `Singularity.T8Assembly.patchFourAlgClosed_of_kernels` (box A1 of tamnd/singularity-lean#686, pull request #752) proves Form 1, `Singularity.T8Reductions.PatchFourAlgClosed`, from five named hypotheses. Three of them are open: K1, Step 5 of the proof of Theorem 12.7.13, and K2. The other two are known theorems that Lean does not prove yet: `CompleteNormalCompletion` and `ModelRestriction`. So this is a conditional assembly, and Form 1 stays open (Section 12.9).
 
 **Conjecture 2.9.8 ($\mathrm{Patch}_4$, Form 2).** Let $p$, $k$ and $X$ be as in Conjecture 2.9.7. Assume that each valuation of $k(X)/k$ with a center on $X$ has embedded local uniformization (Definition 2.9.1, part 3). Then there is a proper birational morphism $X' \to X$ with $X'$ regular.
 
@@ -122,7 +122,7 @@ The embedded form implies the plain form, so Form 1 implies Form 2. We do not kn
 
 **Conjecture 2.9.9 ($\mathrm{E}_4$, the problem on two models).** Let $p$ be a prime, let $k$ be a field of characteristic $p$, and let $S$ be an integral variety of dimension 4 over $k$. Let $X_1 \to S$ and $X_2 \to S$ be proper birational morphisms of models. Then there are a model $Y$, a proper birational morphism $Y \to S$, and morphisms $\pi_i \colon Y \to X_i$ over $S$ such that $\pi_1^{-1}(\operatorname{Reg}X_1) \cup \pi_2^{-1}(\operatorname{Reg}X_2) \subseteq \operatorname{Reg}Y$.
 
-Status: open for each prime $p$. In Lean it is `Singularity.T8Statements.TwoModelsFour`, with the models of Zariski in place of varieties. It is a statement, and it is not proved.
+Status: open for each prime $p$. In Lean it is `Singularity.T8Statements.TwoModelsFour`, with the models of Zariski in place of varieties. It is a statement, and it is not proved. Over an algebraically closed field, `Singularity.T8Assembly.twoModelsFourAlgClosed_of_kernels` (box A1) proves it, `Singularity.T8Reductions.TwoModelsFourAlgClosed`, from the same five named hypotheses as Conjecture 2.9.7. Three of them are open, so the conjecture stays open.
 
 This is the problem of [CP19, proof of Proposition 4.6, Step 3] for a variety of dimension 4, with proper morphisms in place of projective morphisms. If $X_1$ and $X_2$ are regular, it asks for a regular model $Y$ over $S$ that dominates both.
 
@@ -180,7 +180,7 @@ This section does not prove local uniformization or resolution of singularities 
 
 ### Status
 
-This section is a survey with three small statements. Theorems 2.9.3, 2.9.4, 2.9.5 and 2.9.6 are cited from the literature, and Theorem 2.9.5 only as reported in [CRS]. Propositions 2.9.2, 2.9.10 and 2.9.11 are elementary and proved here. Conjectures 2.9.7, 2.9.8 and 2.9.9 are open. Example 2.9.13 is computed in full. In Lean, for the models of Zariski, part 1 of Proposition 2.9.2 and Propositions 2.9.10 and 2.9.11 are proved, Remark 2.9.12 is proved with the named Prop `ModelResolutionBridge` as a hypothesis, and Conjectures 2.9.7 to 2.9.9 are stated and open. Section 12.9 gives the details.
+This section is a survey with three small statements. Theorems 2.9.3, 2.9.4, 2.9.5 and 2.9.6 are cited from the literature, and Theorem 2.9.5 only as reported in [CRS]. Propositions 2.9.2, 2.9.10 and 2.9.11 are elementary and proved here. Conjectures 2.9.7, 2.9.8 and 2.9.9 are open. Example 2.9.13 is computed in full. In Lean, for the models of Zariski, part 1 of Proposition 2.9.2 and Propositions 2.9.10 and 2.9.11 are proved, Remark 2.9.12 is proved with the named Prop `ModelResolutionBridge` as a hypothesis, and Conjectures 2.9.7 to 2.9.9 are stated and open. Over an algebraically closed field, Lean proves Conjectures 2.9.7 and 2.9.9 from five named hypotheses (box A1). Three of these hypotheses are open: K1, Step 5 and K2. So the two conjectures stay open in Lean. Section 12.9 gives the details.
 
 ### Notes and references
 
