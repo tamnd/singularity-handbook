@@ -164,7 +164,7 @@ The table lists the cells of Definition 11.1.4 and what this chapter proves in e
 | 1 | $n = 1$ | proved, also in Lean (Proposition 11.7.2) | proved, each step in case R | (not defined, $s = 0$) | Proposition 11.7.2 |
 | 1 | $n \in \{2, 3\}$ | known [Abh56s], [CP08], [CP09] | known, with Theorem 11.1.8 | proved for $s = 1$ from Theorem 3.48.7 | Theorem 11.7.3, Theorem 11.8.8 |
 | 2 | $n \ge 4$, $s = 0$ | known [KK05] | known, each step in case R | (not defined) | Theorem 11.7.4 |
-| 3 | $n \ge 4$, $s = 1$, $\Gamma$ finitely generated | proved from Theorem 4.1.3, also in Lean | proved from Theorem 4.1.3 | proved from Theorem 4.1.3 | Theorem 11.7.5, Theorem 11.8.8 |
+| 3 | $n \ge 4$, $s = 1$, $\Gamma$ finitely generated | proved from Theorem 4.1.3, also in Lean | proved from Theorem 4.1.3, T7 also in Lean | proved from Theorem 4.1.3, also in Lean | Theorem 11.7.5, Theorem 11.8.8 |
 | 4, tame | $s = 1$, $\Gamma$ not finitely generated, $\dim\Gamma/p\Gamma = n - 1$ | claim (Theorem 5.1.1) | claim | claim | Corollary 11.12.3, Theorem 11.12.2 |
 | 4, wild | $s = 1$, $\dim\Gamma/p\Gamma < n - 1$ | open (T3) | open; for $n = 4$, T7$^{\mathrm{rc}}$ is equivalent to the half of T3($3$) on local uniformization | open (Problem 11.9.9) | Theorem 11.9.3, Problem 11.9.5 |
 | 5 | $s \ge 2$, $\Gamma \cong \mathbb{Z}$ | known [KK09] | known, with Proposition 11.9.2 | (not defined) | Proposition 11.9.2; MJ by Theorem 11.14.12 |

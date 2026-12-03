@@ -188,7 +188,7 @@ Status: proved in this handbook. It is Volume 5, Theorem 4.3.14. We give the pro
 
 **Corollary 11.5.10 (the step from a monomial log Jacobian ideal).** In the setting, let $k$ be perfect, and assume that $\kappa = k$. Let $\theta \in E' \setminus E$ with $f = \theta^p \in R$. Assume that $J_D(f) = x^\alpha R$ for a normal crossings divisor $D = \{x_1, \dots, x_r\}$ of $R$ and some $\alpha \in \mathbb{N}^r$. Then $w$ has a regular center on an affine model of $E'/k$ that contains $A$.
 
-This statement is not in Lean. The monomial step is `Singularity.monomialInseparableStep_of_prime`, and case (B) with $\rho = 0$ is `Singularity.hasRegularCenter_of_eq_add_parameter`.
+Lean: `Singularity.hasRegularCenter_of_derivLogJacobian_eq_span_of_isRegularSystemOfParameters`, with no open Prop (tamnd/singularity-lean#755 and #813). It takes $[E' : E] = p$, the residue field $k$ of $R$ and a regular system of parameters $z$ of $R$. It gives derivations with which $z$ is a family of coordinates. Then for each $\theta \notin E$ with $\theta^p = f \in R$ and $J_D(f) = z^\alpha R$, computed with these derivations for a set $D$ of the $z_i$, it gives a regular center of $w$ on an affine model of $E'/k$ that contains $A$. Lean derives that $E'/E$ is purely inseparable (`Singularity.isPurelyInseparable_of_finrank_eq_prime`). The form for a given family of coordinates is `Singularity.hasRegularCenter_of_derivLogJacobian_eq_span`, and the form for the model $k[x]$ and a valuation centered at the origin is `Singularity.hasRegularCenter_of_derivLogJacobian_eq_span_mvPolynomial`. The monomial step is `Singularity.monomialInseparableStep_of_prime`, and case (B) with $\rho = 0$ is `Singularity.hasRegularCenter_of_eq_add_parameter`.
 
 Status: a result of this project. It is Corollary 2.8.11. The proof is new, and it is not yet in a journal. It puts Proposition 11.4.7 together with Theorem 11.5.9.
 
@@ -232,7 +232,7 @@ The local ring. Both values $w(U_1), w(U_2)$ are positive, so $J = \{1, 2\}$. Th
 
 - Lemmas 11.5.2, 11.5.3 and 11.5.4 and Proposition 11.5.5 are classical, and we prove them in full. They are Volume 5, Lemmas 4.3.3 and 4.3.7, Theorems 4.3.8 and 4.3.10, Corollary 4.3.9 and Proposition 4.3.11. They are in Lean, except parts 3 and 4 of Lemma 11.5.2, which are not in Lean in this form.
 - Lemma 11.5.6, Proposition 11.5.7 and Theorems 11.5.8 and 11.5.9 are proved here in full. They are Volume 5, Lemma 4.3.12 and Theorem 4.3.14. Lemma 11.5.6 is in Lean. The conclusion of Proposition 11.5.7 is in Lean for each prime $p$ (`Singularity.toricChartRegular_of_prime`, tamnd/singularity-lean#739). So Theorems 11.5.8 and 11.5.9 are in Lean for each prime $p$, with no hypothesis (`Singularity.toricInseparableStep_of_prime`, `Singularity.monomialInseparableStep_of_prime`).
-- Corollary 11.5.10 is Corollary 2.8.11. It is a result of this project, proved here in full. It is not in Lean.
+- Corollary 11.5.10 is Corollary 2.8.11. It is a result of this project, proved here in full. It is in Lean with no open Prop (`Singularity.hasRegularCenter_of_derivLogJacobian_eq_span_of_isRegularSystemOfParameters`, tamnd/singularity-lean#755 and #813).
 - Definition 11.5.1 is a definition, and it is in Lean. Examples 11.5.11 and 11.5.12 are elementary.
 
 ### Notes and references
