@@ -34,7 +34,7 @@ These extensions behave as follows [CP19, Section 4.2]. The extensions $F^i/F$ a
 
 For the Galois steps of degree $p$ of Step 4, the proof needs Theorem 1.2.6 only for the steps that are immediate for the valuation, that is, the steps with defect $p$ (Section 2.1). For the Galois steps that are not immediate there is a much simpler proof [CP19, Remark 4.11]. Step 3 uses Theorem 1.2.6 for each purely inseparable step.
 
-Node: SG00000010 · Lean: `Singularity.Valuation.defect` (planned, no Lean statement yet)
+Node: SG00000010 · Lean: `Singularity.Valuation.defect` (the definition of the defect, not the statement above)
 
 ### The induction on the degree in Lean
 
