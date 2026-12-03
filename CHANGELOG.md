@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.9.16] - 2026-12-03
+
 ### Added
 
 - Volume 9, Chapter 5 (the tame case of corank one): Section 5.18 (The proof of Theorem 5.1.1 for a prime p). It states each input B0 to B14 of Remark 5.15.1 in mathematical language and names the section that proves it, proves the rational subfield from B1 to B11 (Lemma 5.18.1) and the property M from B1 to B14 (Proposition 5.18.2), shows that Lemma 3.45.6 gives local uniformization without Target T1 (Remark 5.18.3) and that the statement is empty for $p \ne 0$ not prime (Remark 5.18.4), and gives a reading guide. Lean: the module `T2Proof` of tamnd/singularity-lean#698. These are results of this project; a reader outside the project has not checked them. The characteristic $0$ and Target T3 stay open.
