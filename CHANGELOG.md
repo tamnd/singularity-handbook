@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Sections 10.8 to 10.10: a second referee reading (tamnd/singularity-handbook#722). Section 10.10 now gives complete solutions of the 8 exercises of Section 10.9, including the Newton iterates of Exercise 10.9.3 checked in exact arithmetic. The proof of Proposition 10.9.4 now gives the right reason why the null sequences form an ideal. The hint of Exercise 10.9.1 no longer needs rank one. The solution of Exercise 10.2.3 applies Volume 3, Lemma 3.3.2, twice, and it says that the products $ab'$ and $a'b$ in $Z$ are a sufficient condition for the comparability, not a necessary one. Every Lean name, module and pull request number of Section 10.8 agrees with tamnd/singularity-lean main, and Section 10.8 is unchanged. No outside expert has read these sections.
+
 ## [0.9.10] - 2026-12-03
 
 ### Added
