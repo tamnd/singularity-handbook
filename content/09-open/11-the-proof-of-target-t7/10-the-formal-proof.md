@@ -152,7 +152,7 @@ The table gives each numbered statement of Sections 11.1 to 11.9 and 11.12 and i
 | 11.7.2 | `Singularity.hasLocalUniformization_of_trdeg_le_one` | Part 2. |
 | 11.7.3 | not in Lean | The cited theorems are the Props `Singularity.LocalUniformizationTrdegTwo` and `Singularity.localUniformization_three`. |
 | 11.7.4 | not in Lean | The cited theorem is the Prop `Singularity.localUniformization_abhyankar`. `Singularity.hasLocalUniformization_of_isAbhyankarValuation_of_perfectField` uses it. |
-| 11.7.5 | not in Lean | Local uniformization of the cell is `Singularity.T1Proof.localUniformizationDefectOneFinitelyGenerated_holds`. |
+| 11.7.5 | not in Lean | Local uniformization of the cell is `Singularity.T1Proof.localUniformizationDefectOneFinitelyGenerated_holds`. The property M of the cell is `Singularity.T1PropertyM.propertyMDefectOneFinitelyGenerated_holds` (#712). |
 | 11.7.6 to 11.7.9 | not in Lean | |
 | 11.8.1, 11.8.3 to 11.8.8, 11.8.10 to 11.8.12 | not in Lean | |
 | 11.8.2 | not in Lean | The property M is `Singularity.HasPropertyM`, and `Singularity.hasLocalUniformization_of_hasPropertyM` gives local uniformization from it. |
@@ -301,7 +301,7 @@ The last sentence of the text proof is `Singularity.relIndex_valueGroup_eq_of_is
 
 ### Remark on the state of the formal proof
 
-**Remark 11.10.4 (the state of the formal proof).** On main, Target T7 is a Prop with no Lean proof for any $n \ge 1$ and any prime $p$. On paper it holds for $n \le 3$ (Section 11.7). The Lean library proves the case split (Proposition 11.10.2), part 1 of Theorem 11.3.6, the tower with the theorem of Temkin as a hypothesis, local uniformization for $n \le 1$, and Target T1. It proves the monomial step from the Prop `Singularity.ToricChartRegular`. It does not yet prove Target T7 in any cell from these results. The levels in progress are the class (Level 1), the normal form (Level 3), the regularity of the toric chart (Level 4, #655), and the property M across the step (Level 7). Level 7 uses the property M of Target T1, which is proved on main for each prime $p$ (#712). The plan gets Target T7 in the cell 3, with no hypothesis, from Level 1 and Target T1. Target T7 for $n = 4$ in all cells will stay a Prop, because it is as hard as local uniformization in dimension 4 for these valuations, and that is open.
+**Remark 11.10.4 (the state of the formal proof).** On main, Target T7 is a Prop with no Lean proof for any $n \ge 1$ and any prime $p$. On paper it holds for $n \le 3$ (Section 11.7). The Lean library proves the case split (Proposition 11.10.2), part 1 of Theorem 11.3.6, the tower with the theorem of Temkin as a hypothesis, local uniformization for $n \le 1$, Target T1, and the property M of Target T1 (#712). It proves the monomial step from the Prop `Singularity.ToricChartRegular`. It does not yet prove Target T7 in any cell from these results. The levels in progress are the class (Level 1), the normal form (Level 3), the regularity of the toric chart (Level 4, #655), and the property M across the step (Level 7). Level 7 uses the property M of Target T1, which is proved on main for each prime $p$ (#712). The plan gets Target T7 in the cell 3, with no hypothesis, from Level 1 and Target T1. Target T7 for $n = 4$ in all cells will stay a Prop, because it is as hard as local uniformization in dimension 4 for these valuations, and that is open.
 
 This statement is not in Lean.
 
