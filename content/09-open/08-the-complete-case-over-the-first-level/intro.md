@@ -14,7 +14,7 @@ The chapter does not solve the open problem $\mathrm{Res}(p, 4)$. It does not pr
 
 Section 8.1 fixes the setting, states Theorem 8.1.2 and Corollary 8.1.3, and gives the plan of the proof in six steps and a seventh step for HR. It lists the input of the chapter with its status, and it places Target T4 in the table of Section 2.7.
 
-Section 8.2 proves the facts on dense subfields, closures and henselizations inside a complete field of rank one that the chapter uses: a dense subfield has the same value group and residue field and approximates each element (Lemma 8.2.2), closures are complete and henselian (Lemma 8.2.3), a field is dense in its henselization (Lemma 8.2.4), and the distance to $K_0$ is infinite exactly on the closure of $K_0$ (Lemma 8.2.5).
+Section 8.2 proves the facts on dense subfields, closures and henselizations inside a complete field of rank one that the chapter uses: a dense subfield has the same value group and residue field and approximates each element (Lemma 8.2.2), the henselization has its universal property (Lemma 8.2.3), a complete field is henselian (Lemma 8.2.4), closures are complete and henselian (Lemma 8.2.5), a field is dense in its henselization (Lemma 8.2.6), and the distance to $K_0$ is infinite exactly on the closure of $K_0$ (Lemma 8.2.7).
 
 Section 8.3 defines states, later states and the property M, and it proves that M gives local uniformization (Lemma 8.3.6). This lemma is proved in Lean.
 
