@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Section 11.13 (The monomial Jacobian statement beyond dimension 2): proves the monomial Jacobian statement for each pair with transcendence defect 0, in each dimension, so in the cell 2 and for these pairs in dimension 3, through monomial rings and charts of the lattice lemma. It reduces the case of positive transcendence defect to one model, shows why the method fails there, and states the open cases as problems.
+
 ## [0.10.1] - 2026-12-03
 
 ### Added

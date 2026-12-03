@@ -223,7 +223,7 @@ Status: a result of this project. The proof is new, and it is not yet in a journ
 
 **Problem 2.8.16 (the monomial Jacobian statement in dimension $n$).** Prove $\mathrm{MJ}(n, k)$.
 
-Status: open for $n \ge 4$. Proposition 2.8.14 proves it for $n = 1$. Theorem 11.11.9 proves it for $n = 2$. That theorem is a result of this project, and no outside referee has read its proof. For $n = 3$ the text does not check this. This statement is not in Lean.
+Status: open for $n \ge 4$. Proposition 2.8.14 proves it for $n = 1$. Theorem 11.11.9 proves it for $n = 2$. That theorem is a result of this project, and no outside referee has read its proof. Theorem 11.13.8 proves $\mathrm{MJ}(F, \nu)$ for each pair with $s = 0$, in each dimension. It is also a result of this project, and no outside referee has read its proof. For $n = 3$ and $s \ge 1$ the text does not prove this. This statement is not in Lean.
 
 Local uniformization is known for $n \le 3$ (Theorem 2.1.4 and Volume 3), but local uniformization does not give $\mathrm{MJ}(n, k)$ in a direct way. One obstacle is the transformation law: Volume 5, Corollary 4.4.19, keeps $J_D(f)$ only for blow-ups of strata of $D$, and a blow-up of a center that is not a stratum can make a principal ideal not principal (Volume 5, Example 4.4.22). Volume 5, Section 4.4, says that the existence of a principal $J_D(f)$ is open for $n \ge 4$, and that it is not known if $J_D(f)$ becomes principal on some model along a valuation with a defect. These two statements apply to $\mathrm{MJ}(n, k)$ also, because a monomial ideal is principal.
 
@@ -283,8 +283,9 @@ The table lists the arrows from the theorem of Temkin to local uniformization of
 | $\mathrm{MJ}(F, \nu)$ gives local uniformization of $\nu$ | Proposition 2.8.13 | proved in this section |
 | $\mathrm{MJ}(1, k)$ | Proposition 2.8.14 | proved in this section |
 | $\mathrm{MJ}(2, k)$ | Theorem 11.11.9 | a result of this project; no outside referee has read the proof |
-| $\mathrm{MJ}(3, k)$ | Problem 2.8.16 | the text does not check this |
-| $\mathrm{MJ}(n, k)$ for $n \ge 4$ | Problem 2.8.16 | open |
+| $\mathrm{MJ}(F, \nu)$ for $s = 0$, each $n$ (the cell 2, and $n = 3$ with $s = 0$) | Theorem 11.13.8 | a result of this project; no outside referee has read the proof |
+| $\mathrm{MJ}(3, k)$ for $s \ge 1$ | Problem 2.8.16, Problem 11.13.13 | the text does not prove this |
+| $\mathrm{MJ}(n, k)$ for $n \ge 4$ and $s \ge 1$ | Problem 2.8.16 | open |
 | $\mathrm{MJ}(4, k)$ gives $\mathrm{LU}_4$ ($k$ algebraically closed) | Corollary 2.8.15 | proved in this section |
 | a good ring of $K_0$ | Proposition 2.8.17, part 2 | open |
 | case R keeps a good ring | Proposition 2.8.17, part 3 (Lemma 3.50.10) | proved in this handbook |
@@ -319,7 +320,7 @@ Step 7 (a regular center upstairs). Let $z = \theta/x$. Then $z^2 = xv$, and $R_
 
 ### What this section does not prove
 
-This section does not prove local uniformization or resolution of singularities in positive characteristic and dimension 4 or more. These problems are open. It does not prove $\mathrm{MJ}(n, k)$ for $n \ge 4$ (Problem 2.8.16), and the text does not check $\mathrm{MJ}(3, k)$. Theorem 11.11.9 proves $\mathrm{MJ}(2, k)$. It does not prove that the field $K_0$ of Theorem 2.8.3 has a good ring. It does not solve Problem 2.8.19, the immediate purely inseparable step, and it does not solve Problem 3.50.20. It does not prove a statement on the normalization of $R[z]/(z^p - a)$. It does not prove the conjectures of Section 2.7. It does not change Section 2.7, and Remark 2.7.17 stays a sketch there; the exact statements are in this section. It does not prove the theorem of Temkin, which it cites.
+This section does not prove local uniformization or resolution of singularities in positive characteristic and dimension 4 or more. These problems are open. It does not prove $\mathrm{MJ}(n, k)$ for $n \ge 4$ (Problem 2.8.16), and the text does not prove $\mathrm{MJ}(3, k)$. Theorem 11.11.9 proves $\mathrm{MJ}(2, k)$, and Theorem 11.13.8 proves $\mathrm{MJ}(F, \nu)$ for the pairs with $s = 0$. It does not prove that the field $K_0$ of Theorem 2.8.3 has a good ring. It does not solve Problem 2.8.19, the immediate purely inseparable step, and it does not solve Problem 3.50.20. It does not prove a statement on the normalization of $R[z]/(z^p - a)$. It does not prove the conjectures of Section 2.7. It does not change Section 2.7, and Remark 2.7.17 stays a sketch there; the exact statements are in this section. It does not prove the theorem of Temkin, which it cites.
 
 ### Status
 
