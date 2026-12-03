@@ -10,7 +10,7 @@ reviewed_by: []
 
 The two arrows of Target T6 reduce $\mathrm{LU}(p, 4)$ to the statements $\mathrm{LU}(p, m)$ with $m \le 3$ and to $\mathrm{Core}(p, 4)$ (Corollary 13.5.7). This section collects the statements $\mathrm{LU}(p, m)$ for $m \le 3$. For $m = 0$ and $m = 1$ we prove them in full. For $m = 2$ we deduce them from the theorem of Lipman on the resolution of excellent surfaces [Lip78], and for $m = 3$ from the theorem of Cossart and Piltant on the resolution of quasi-excellent threefolds [CP19]. Both deductions go through one lemma: a resolution of each affine model gives local uniformization (Lemma 13.6.4).
 
-The ground field matters here. Arrow (b) changes the ground field from $k$ to a purely transcendental extension $k(y_1, \dots, y_t)$, and this field is not perfect, even if $k$ is algebraically closed (Lemma 13.1.9). So $\mathrm{LU}(p, m)$ is a statement over each field of characteristic $p$, as in Definition 13.1.1. The older theorems for an algebraically closed field are not enough. The end of the section says which form of each input the proof of Corollary 13.5.7 needs (Proposition 13.6.7).
+The ground field matters here. Arrow (b) changes the ground field from $k$ to a purely transcendental extension $k(y_1, \dots, y_t)$, and this field is not perfect, even if $k$ is algebraically closed (Lemma 13.1.9). So $\mathrm{LU}(p, m)$ is a statement over each field of characteristic $p$, as in Definition 13.1.1. The older theorems for an algebraically closed field are not enough. The end of the section says which form of each input the proof of Corollary 13.5.7 needs (Proposition 13.6.8).
 
 ### Setting
 
@@ -38,7 +38,7 @@ Lean: `Singularity.localUniformizationInDim_one` and `Singularity.hasLocalUnifor
 
 *Proof.* Let $\nu$ be a valuation of $F/k$, and let $Z \subseteq \mathcal{O}_\nu$ be finite. Choose an affine model $C$ with $Z \subseteq C \subseteq \mathcal{O}_\nu$, as in the setting. By Theorem 13.2.7, $\dim C = 1$. Let $A$ be the integral closure of $C$ in $F$. By the finiteness of the normalization (Volume 1, Theorem 2.4.7), $A$ is a finite $C$-module, so $A$ is a finitely generated $k$-algebra, and $A$ is an affine model of $F/k$. A valuation ring is integrally closed, and $C \subseteq \mathcal{O}_\nu$, so $A \subseteq \mathcal{O}_\nu$. Also $Z \subseteq C \subseteq A$.
 
-Let $P = \mathfrak{m}_\nu \cap A$. If $P = 0$, then $A_P = F$ is a field, and it is regular. Let $P \ne 0$. The ring $A$ is integral over $C$, so $\dim A = \dim C = 1$ (Theorem 13.2.2). So $A_P$ is a local domain of dimension 1. It is integrally closed, because a localization of an integrally closed domain is integrally closed. A Noetherian integrally closed local domain of dimension 1 is a discrete valuation ring (Volume 1, Theorem 1.4.2). So $A_P$ is regular. $\square$
+Let $P = \mathfrak{m}_\nu \cap A$. If $P = 0$, then $A_P = F$ is a field, and it is regular. Let $P \ne 0$. The ring $A$ is a $k$-domain of finite type with fraction field $F$, so $\operatorname{tr}(A) = 1$, and $\dim A = 1$ by Theorem 13.2.7, part 2. The ring $A$ is Noetherian, because it is a finitely generated $k$-algebra. The prime $P$ is not 0, so $\operatorname{ht} P \ge 1$, and $\operatorname{ht} P \le \dim A = 1$. So $A_P$ is a Noetherian local domain of dimension $\operatorname{ht} P = 1$. It is integrally closed, because a localization of an integrally closed domain is integrally closed. A Noetherian integrally closed local domain of dimension 1 is a discrete valuation ring (Volume 1, Theorem 1.4.2). So $A_P$ is regular. $\square$
 
 The proof works over each field $k$, perfect or not. It uses no resolution and no case analysis on the valuation. A regular local ring of dimension 1 need not be smooth over $k$, as the next example shows. This is the reason why the chapter asks for regular centers and not for smooth centers (Example 13.1.10 and Remark 13.4.8).
 
@@ -49,6 +49,8 @@ The polynomial $x^p - t$ is irreducible over $k$, and its degree $p$ is odd, so 
 The point $\mathfrak{m}$ is not smooth over $k$. The partial derivatives of $y^2 - x^p + t$ are $-p x^{p-1} = 0$ and $2y$, and both lie in $\mathfrak{m}$. So the Jacobian matrix has rank 0 at $\mathfrak{m}$, and the Jacobian criterion for a curve in the plane asks for rank 1. So the center is regular but not smooth.
 
 Status: elementary.
+
+Lean: this example is not in Lean.
 
 ### From a resolution to local uniformization
 
@@ -92,7 +94,13 @@ Status: cited. It follows from the theorem of Cossart and Piltant [CP19, Theorem
 
 Lean: `Singularity.localUniformization_three`, the statement for $m = 3$ only, for each prime $p$. It is a definition of type `Prop` and not an axiom. The cases $m \le 1$ are proved, as in Lemma 13.6.1 and Proposition 13.6.2.
 
-*Proof.* For $m \le 1$ use Lemma 13.6.1 and Proposition 13.6.2, and for $m = 2$ use Theorem 13.6.5. Let $m = 3$, and let $C$ be an affine model of $F/k$. The scheme $X = \operatorname{Spec} C$ is integral, affine and so separated, Noetherian, and of finite type over a field, so it is quasi-excellent. By Theorem 13.2.7, $\dim X = 3$. The theorem of Cossart and Piltant [CP19, Theorem 1.1] (Volume 6, Theorem 1.1.3) says that a reduced, separated, quasi-excellent Noetherian scheme $X$ of dimension at most 3 has a proper birational morphism $\pi \colon X' \to X$ with $X'$ regular that induces an isomorphism $\pi^{-1}(\operatorname{Reg} X) \to \operatorname{Reg} X$. As in the proof of Theorem 13.6.5, $X'$ is integral with function field $F$. Lemma 13.6.4 gives the claim. $\square$
+*Proof.* For $m \le 1$ use Lemma 13.6.1 and Proposition 13.6.2, and for $m = 2$ use Theorem 13.6.5. Let $m = 3$, and let $C$ be an affine model of $F/k$. The scheme $X = \operatorname{Spec} C$ is integral, affine and so separated, Noetherian, and of finite type over a field, so it is quasi-excellent. By Theorem 13.2.7, $\dim X = 3$. The theorem of Cossart and Piltant [CP19, Theorem 1.1] (Volume 6, Theorem 1.1.3) says that a reduced, separated, quasi-excellent Noetherian scheme $X$ of dimension at most 3 has a proper birational morphism $\pi \colon X' \to X$ with $X'$ regular that induces an isomorphism $\pi^{-1}(\operatorname{Reg} X) \to \operatorname{Reg} X$.
+
+This statement does not say that $\pi^{-1}(\operatorname{Reg} X)$ is dense in $X'$, so the argument of Theorem 13.6.5 does not apply as it stands. We replace $X'$ by one of its components, as in Step 1 of the proof of Lemma 3.43.3. The set $\operatorname{Reg} X$ contains the generic point of $X$, because $C_{(0)} = F$ is a field. The scheme $X$ is excellent, so $\operatorname{Reg} X$ is open. So $\operatorname{Reg} X$ is a nonempty open subset of the irreducible space $X$, and it is irreducible. So $U' = \pi^{-1}(\operatorname{Reg} X) \cong \operatorname{Reg} X$ is nonempty and irreducible, and in particular connected. Let $X'_0$ be the connected component of $X'$ that contains $U'$. The scheme $X'$ is Noetherian, so it has finitely many connected components, and $X'_0$ is open and closed in $X'$.
+
+The scheme $X'_0$ is integral. Its local rings are regular, so they are domains, and $X'_0$ is reduced. Let $Y_1$ and $Y_2$ be two irreducible components of $X'_0$ with a common point $\xi$. The generic points of $Y_1$ and $Y_2$ give two minimal primes of $\mathcal{O}_{X'_0, \xi}$. A domain has only one minimal prime, the prime 0. So $Y_1 = Y_2$. So the irreducible components of $X'_0$ are pairwise disjoint. There are finitely many of them, and each is closed, so each is also open. The space $X'_0$ is connected, so it has only one irreducible component, and $X'_0$ is irreducible.
+
+The set $U'$ is a nonempty open subset of the irreducible space $X'_0$, so it contains the generic point $\eta'$ of $X'_0$, and $U'$ is dense in $X'_0$. The isomorphism $U' \to \operatorname{Reg} X$ maps $\eta'$ to the generic point of $X$, so it identifies the function field of $X'_0$ with $F$, compatibly with $C \subseteq F$. So the restriction $\pi_0 \colon X'_0 \to X$ is birational. It is proper, because the closed immersion $X'_0 \to X'$ is proper and $\pi$ is proper. The scheme $X'_0$ is regular, because it is open in $X'$. So $\pi_0$ is a proper birational morphism from a regular integral scheme. This holds for each affine model $C$, and Lemma 13.6.4 gives the claim. $\square$
 
 In characteristic 0 the theorem of Zariski (Volume 3, Theorem 4.1.3) gives $\mathrm{LU}(0, n)$ for each $n$. The chapter is about characteristic $p > 0$.
 
@@ -149,6 +157,8 @@ So $\nu$ has rank one, rational rank 2 and $d = 0$. It is an Abhyankar valuation
 
 Status: elementary, given the fundamental inequality.
 
+Lean: this example is not in Lean.
+
 **Example 13.6.10 (a valuation of rank 2 in transcendence degree 4).** Let $F = k(w, x, y, z)$, and let $\nu$ be the monomial valuation with values in $\mathbb{Z} \times \mathbb{R}$ with the lexicographic order and
 $$\nu(w) = (1, 0), \qquad \nu(x) = (0, 1), \qquad \nu(y) = (0, \sqrt 2), \qquad \nu(z) = (0, \sqrt 3).$$
 The values of the monomials are distinct, so $\nu$ is a valuation of rank 2 with $\Gamma = \mathbb{Z} \times (\mathbb{Z} + \mathbb{Z}\sqrt 2 + \mathbb{Z}\sqrt 3)$. Here $\Delta = 0 \times (\mathbb{Z} + \mathbb{Z}\sqrt 2 + \mathbb{Z}\sqrt 3)$, and the coarsening $\nu_1$ is the order of vanishing along $w = 0$, the valuation of $k(x, y, z)[w]_{(w)}$. Its residue field is $\kappa_1 = k(\bar x, \bar y, \bar z)$, so $d(\nu_1) = 3$. The residue valuation $\bar\nu$ is the monomial valuation of $\kappa_1$ with values $1, \sqrt 2, \sqrt 3$, and it has rank one and $d = 0$.
@@ -159,6 +169,8 @@ The values of the monomials are distinct, so $\nu$ is a valuation of rank 2 with
 In this example the model $k[w, x, y, z]$ is already regular at the center of $\nu$, and the proof is not needed. The example shows which inputs the proof calls.
 
 Status: elementary.
+
+Lean: this example is not in Lean.
 
 ### Exercises
 

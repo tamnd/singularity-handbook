@@ -12,6 +12,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ### Changed
 
+- Volume 9, Sections 13.5 to 13.8, referee review (tamnd/singularity-handbook#737). Section 13.5 fixes the class of rings in Remark 13.5.9 (local domains are not closed under quotients), completes the proof that $R_{\mathfrak{p}} = \mathcal{O}_{\nu_1}$ in the cone example, and lists the inputs of Corollary 13.5.7. Section 13.6 fixes a cross reference, cites the dimension of the rings of Proposition 13.6.2 correctly, and proves that the model of Cossart and Piltant can be made integral in Theorem 13.6.6. Section 13.7 applies (M2) to the right field in Proposition 13.7.4, completes the irreducibility in Example 13.7.11, expands the monomial example in $\mathbb{Z}^4$ (Example 13.7.10) and adds an exercise. Section 13.8 proves that a smooth model gives the affine form of local uniformization, corrects the table of the cell $(2, 2)$ and expands the discrete example in the cell $(1, 3)$ (Example 13.8.8). The Status and Lean lines of the four sections now match the Lean names on the main branch.
 - Volume 9, Chapter 10: Remark 10.1.2 and the introduction of the chapter point to Section 10.8. The Lean lines of Theorem 10.1.1, Lemmas 10.3.2, 10.3.7 and 10.4.1, Theorem 10.5.2 and Lemma 10.5.4 give their state in Lean.
 
 ### Changed
