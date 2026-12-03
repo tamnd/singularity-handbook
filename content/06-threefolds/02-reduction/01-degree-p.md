@@ -77,7 +77,7 @@ Let $(K, v)$ be a henselian valued field whose residue field has characteristic 
 
 *Remark (the hypothesis henselian).* If $K$ is not henselian, $v$ can have several extensions $w_1, \dots, w_g$ to $L$, and the equation $p = e f d$ does not hold for each of them. One then replaces $K$ by a henselization $K^h$ of $(K, v)$. This does not change the value group or the residue field, so the invariants $e$, $f$ and $d$ of an extension of $v$ are computed over $K^h$. Section 2.2 works with the ramification theory of [ZS2] instead, which does not need a henselian field.
 
-Node: SG00000010 · Lean: `Singularity.Valuation.defect` (planned, no Lean statement yet)
+Node: SG00000010 · Lean: `Singularity.Valuation.defect` (the definition of the defect, not the statement above)
 
 For the Galois steps of degree $p$, Cossart and Piltant need their deep Theorem 1.2.6 only for the immediate steps. For the Galois steps that are not immediate there is a much simpler proof [CP19, Remark 4.11], given in the case of equal characteristic in [CP08]. Kuhlmann studies the immediate extensions of degree $p$, the defect extensions, in [Kuh-book].
 

@@ -16,7 +16,7 @@ The defect measures how far a finite extension of a henselian field is from the 
 $$d(L/K) = \frac{n}{ef}.$$
 The extension is *defectless* if $d(L/K) = 1$, and it is *immediate* if $e = f = 1$.
 
-Node: SG00000010 · Lean: `Singularity.Valuation.defect` (planned, no Lean statement yet)
+Node: SG00000010 · Lean: `Singularity.Valuation.defect`, `Singularity.Valuation.ramificationIndex` and `Singularity.Valuation.residueDegree` (for subfields $K \le L$ of a valued field, with $d$ a rational number), `Singularity.Valuation.ramificationIndex_mul_residueDegree_le` ($ef \le n$), `Singularity.Valuation.ramificationIndex_mul_residueDegree_mul_defect` ($n = efd$), `Singularity.Valuation.one_le_defect`, `Singularity.Valuation.defect_eq_one_iff` and `Singularity.Valuation.defect_mul_defect` (the tower law). The Lean definition uses the restriction of one valuation, so it does not need a henselian $K$. That $d$ is a power of $p$ (Theorem 3.1.4 and Corollary 3.2.2) is not in Lean yet.
 
 **Corollary 3.2.2.** In Definition 3.2.1, $d(L/K)$ is a power of the characteristic exponent $p$ of $Kv$. In particular $d(L/K) = 1$ if $\operatorname{char} Kv = 0$, or if $n$ is prime to $p$.
 
