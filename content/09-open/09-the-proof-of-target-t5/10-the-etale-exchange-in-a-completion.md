@@ -272,7 +272,7 @@ The hypotheses of Proposition 9.5.8 can fail in two ways. First, no root of $g$ 
 
 **Example 9.10.14 (the part (Q-a) of Question 3.59.23).** Keep the data before Corollary 9.8.11: $p = 2$, $t_1 = \vartheta^2 + \vartheta$, $z$ transcendental over $K_0(\vartheta)$ with $\nu(z) > 0$ and not in the closure of $K_0(\vartheta)$, and $t_2 = \vartheta + z$. Here $\lambda_2 = -1$ (Example 9.1.8), so these are data of T5-R. Assume (Q-a): $z$ is of transcendental type over $K_0(\vartheta)$, and $\operatorname{dist}(\vartheta, K_0(t_2)^{ac}) = \infty$. The element $\vartheta \in F^h$ is a root of $g = X^2 + X - t_1 = P(X) - t_1$ with $P = X^2 + X \in K_0[X]$ (Example 3.59.21, part (b)). So the hypotheses of Proposition 9.5.8 hold with $\eta = \vartheta$. By Corollary 9.8.11, $\vartheta \in \operatorname{cl}(t_2)$ and $\tau(F) = 1$. Theorem 9.10.13 gives: M($F$) holds if $\vartheta$ is algebraic over $L_{t_2}$, separable or not, equivalently if $t_1$ is algebraic over $L_{t_2}$ (Lemma 9.10.12, part 4). Before this section, only the separable case was known (Corollary 9.8.10, part 3). So the open part of (Q-a) is: $\vartheta$ is transcendental over $L_{t_2}$, and (C) fails. That is pure Type I at $t_2$. Without (Q-a), that is with $\operatorname{dist}(\vartheta, K_0(t_2)^{ac}) < \infty$, Case 1 of the proof of Theorem 9.10.13 is Proposition 9.5.6.
 
-Status: a result of this project, with the cited input of Corollary 9.8.11, Example 3.59.21 and Theorem 9.10.13.
+Status: a result of this project, with the cited input of Corollary 9.8.11, Example 3.59.21 and Theorem 9.10.13. Section 9.20 shows that (Q-a) never holds (Corollary 9.20.20). So this example has no instance, and its open part, pure Type I at $t_2$, does not occur in the data of Question 3.59.23.
 
 This statement is not in Lean.
 
@@ -297,7 +297,7 @@ This statement is not in Lean.
 5. Let $F$ be in (O) with $\tau(F) = 2$, let $B$ be a field with $k \subseteq B \subseteq F$ and $\operatorname{trdeg}(K_0(B)/K_0) \le 1$, and let $\eta \in F^h$ with $F \subseteq h(B(\eta))$. Then $\operatorname{dist}(\eta, B^{ac}) < \infty$, and M($B(\eta)$) does not hold.
 6. Let $F$ be in (O), and let $g = P(X) - t_1$ have a root $\eta \in F^h$ such that $z = t_2 - \eta$ is dense or of transcendental type over $K_0(\eta)$. Then $\eta \in \operatorname{cl}(t_2)$, $\eta$ is transcendental over $L_{t_2}$, and $\tau(F) = 1$.
 
-Status: a result of this project, with the cited input of Theorems 9.4.6, 9.5.22 and 9.7.2, Theorems 3.47.2, 3.57.5 and 3.58.7, Lemma 9.6.1, Propositions 9.8.6 and 9.8.8, and Theorems 9.10.9 and 9.10.13. Part 1 is a reduction. It does not prove M on (O). The proof in this section has not had an outside reading.
+Status: a result of this project, with the cited input of Theorems 9.4.6, 9.5.22 and 9.7.2, Theorems 3.47.2, 3.57.5 and 3.58.7, Lemma 9.6.1, Propositions 9.8.6 and 9.8.8, and Theorems 9.10.9 and 9.10.13. Part 1 is a reduction. It does not prove M on (O). For the fields of Test 2 type of Section 9.20 with $P = X^2 + X$ and $\eta = \vartheta^\circ$, part 6 is vacuous: such a field lies in cell 3 (Corollary 9.20.18), and (O) is part of cell 4. The proof in this section has not had an outside reading.
 
 This statement is not in Lean.
 

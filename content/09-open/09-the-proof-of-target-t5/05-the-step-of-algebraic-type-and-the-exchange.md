@@ -306,7 +306,7 @@ The element $z$ is not dense over $K_0(\vartheta)$ by the hypothesis of Question
 2. The elements $\vartheta$, $z$, $t_1$, $t_2$ and $\zeta$ lie in the closure of $K_0(t_2)^{ac}$ and in the closure of $K_0(z)^{ac}$, in the completion of $\tilde\Omega$.
 3. For each $\varphi$ as in Proposition 9.5.9, $\vartheta$ is in the total gap over $K_0(r_\varphi)$. The same holds over $K_0(\zeta)$.
 
-Status: a result of this project; the proof in this section has not had an outside reading.
+Status: a result of this project; the proof in this section has not had an outside reading. Section 9.20 shows that (Q-a) never holds (Corollary 9.20.20), so the hypothesis of this proposition is never satisfied. The statement stays as a record of the method.
 
 This statement is not in Lean.
 
@@ -318,13 +318,13 @@ This statement is not in Lean.
 2. $\vartheta$ lies in the closure of $K_0(z)$.
 3. For some $u \in \{t_2\} \cup \{r_\varphi : \bar\varphi_1 \ne 1, \operatorname{dist}(r_\varphi, K_0) < \infty\}$, the element $t_1$ is separable algebraic over the closure of $h(K_0(u))$. This holds if and only if $\vartheta$ is separable algebraic over the closure of $h(K_0(u))$.
 
-Status: a result of this project; the proof in this section has not had an outside reading. Part 3 is Corollary 4.1 of the third round of the research notes.
+Status: a result of this project; the proof in this section has not had an outside reading. Part 3 is Corollary 4.1 of the third round of the research notes. Section 9.20 shows that (Q-a) never holds (Corollary 9.20.20), so the hypothesis of this theorem is never satisfied. The statement stays as a record of the method.
 
 This statement is not in Lean.
 
 *Proof.* (1) Propositions 9.5.8, part 3, and 9.5.9. (2) Proposition 3.59.22. (3) Each $u$ in the list lies in $F$, it is transcendental over $K_0$, and $\operatorname{dist}(u, K_0) < \infty$. For $u = t_2$ this holds because $K_0 \subseteq E$, so $\operatorname{dist}(t_2, K_0) \le \lambda_2 = -1$ (Example 9.1.8, part 2). Let $\hat N$ be the closure of $h(K_0(u))$. If $u = t_2$, then $F = K_0(t_2)(t_1)$, so (ii) of Theorem 9.5.16 says exactly that $t_1$ is separable algebraic over $\hat N$. If $u = r_\varphi$, then $F \subseteq h(K_0(r_\varphi)(\vartheta))$, by Propositions 9.5.9 and 9.5.8, part 2, and the last claim of Theorem 9.5.16 with $\eta = \vartheta$ shows that (ii) holds if and only if $\vartheta$ is separable algebraic over $\hat N$. Theorem 9.5.16 gives M($F$) in both cases. For the equivalence: the polynomial $X^2 + X - t_1$ is separable, so $\vartheta$ is separable over $\hat N(t_1)$. Conversely, $t_1 = \vartheta^2 + \vartheta \in \hat N(\vartheta)$. $\square$
 
-At $t_2$ and at $\zeta$ the descents of Propositions 9.5.6 and 9.5.7 are excluded by the definition of (Q-a), and the dense cases are in Corollary 9.4.8, part 2, and Proposition 3.59.22. So the open part of (Q-a) lies in the case where, at every member of the family, $t_1$ is transcendental or inseparable algebraic over the closure of $h(K_0(u))$. Section 9.7 states the open part as Question 9.7.7.
+At $t_2$ and at $\zeta$ the descents of Propositions 9.5.6 and 9.5.7 are excluded by the definition of (Q-a), and the dense cases are in Corollary 9.4.8, part 2, and Proposition 3.59.22. So the open part of (Q-a) lies in the case where, at every member of the family, $t_1$ is transcendental or inseparable algebraic over the closure of $h(K_0(u))$. Section 9.7 states the open part as Question 9.7.7. Section 9.20 shows that this open part is empty: (Q-a) never holds (Corollary 9.20.20).
 
 **Proposition 9.5.21 (the structure of (Q-b)).** Assume (Q-b), and put $E' = K_0(\vartheta)$.
 

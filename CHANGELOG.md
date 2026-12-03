@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Chapter 9 (The proof of Target T5): Section 9.20 (The Test 2 family and the good pairs of transcendental type). For a field of Test 2 type, with $t_1 = \vartheta^{\circ2} + \vartheta^\circ$ and $t_2 = \vartheta^\circ + z$, the pair $(t_2, t_1)$ is good and the field lies in cell 3 whenever $z$ is not of algebraic type over $K_0(\vartheta^\circ)$ (Theorem 9.20.17, Corollary 9.20.18), over every algebraically closed $k$ of characteristic $2$, including $\overline{\mathbb{F}}_2$. The proof uses a contraction lemma and one perturbation that fixes $t_2$. Consequences: (Q-a) of Question 3.59.23 is empty, and its open part lies in case (c) of Example 3.59.21. The remaining regime is equivalent, for countable $k$, to a defect of $h(K_0(\vartheta^\circ))$ outside its completion (Proposition 9.20.24). Also: cell 4 depends only on $(k, x, F)$, bounds for $\tau$ by the topological transcendence degree, changes of coordinates, and Question 9.20.33. Status notes in Sections 3.59, 9.1, 9.5, 9.7, 9.10 and 9.18, and the cell 4 row of Section 9.1 and of the chapter introduction now reads "no good pair $(u, v)$ with $F = k(x, u, v)$".
+
 ## [0.12.10] - 2026-12-04
 
 ### Changed
