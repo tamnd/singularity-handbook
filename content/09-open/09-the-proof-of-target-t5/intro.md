@@ -45,5 +45,8 @@ In tamnd/singularity-lean the statement T5-R is the proposition `Singularity.Pro
 | 9.6 | Henselian rationality at the second level | T5-HR: which parts of the proof of Chapter 4 go through over the base $N_1$, the repair by Hasse derivatives, and the obstructions | none |
 | 9.7 | The cases that stay open | the proved part of T5-R, the open questions of cell 4 and of T5-HR, and their relations | none |
 | 9.8 | The topological transcendence degree and the field $F_*$ | the invariant $\tau(F)$, the theorem of two against one, the reach of criteria with one element, the descent when $\tau = 2$, the field $F_*$ and the inseparable case | none |
+| 9.9 | Worked examples at the second level | Test 1 and Test 2 in full, one field for each decided cell, the field $F_*$, the test bed of Cossart and Piltant | none |
 
 Section 9.8 defines the topological transcendence degree $\tau(F) \in \{0, 1, 2\}$ of $F$ over $K_0$ and shows that $\tau(F) \ne 0$ in T5-R. If $\tau(F) = 2$, the criteria (C), (D) and (F) of Theorem 9.5.22 fail, but the distance hypothesis of Theorem 9.4.6 holds with no further work, so the descents of Proposition 9.5.8 apply. The part (Q-a) of Question 3.59.23 forces $\tau(F) = 1$. An explicit field $F_*$ with $m = 2$, $p = 2$ and $\tau(F_*) = 2$ satisfies M. Whether $F_*$ lies in cell 4 is open.
+
+Section 9.9 takes explicit fields through the case split. It computes every value and every pseudo Cauchy sequence that the arguments use, and it gives one field for each of the cells 1, 2 and 3. Its field in cell 2 is not in cell 1. The field $F_*$ of Section 9.8 lies in Setting S and has M by Theorem 9.4.6, and whether it lies in cell 4 is open.
