@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.9.8] - 2026-12-03
+
 ### Added
 
 - Volume 9, Sections 9.4 and 9.5 (The proof of Target T5): Section 9.4 (The descent by perturbation of one coordinate) proves that M goes down from $B(\eta)$ to $F$ at a finite distance to $B^{ac}$ (Theorem 9.4.6), that the henselization keeps the type (Theorem 9.4.10), and the dehenselization (Proposition 9.4.14), and it shows that the analogue of Theorem 9.4.10 for the algebraic type is false (Example 9.4.18). Section 9.5 (The step of algebraic type and the exchange) proves that (K) only puts a root into $F^h$ (Lemma 9.5.3), the descents of Propositions 9.5.6 to 9.5.9, SLE equivalent to SLE$_F$ (Theorem 9.5.10), the conditional infinite relative degree (Proposition 9.5.11), the intrinsic test (F) for the gap (Theorem 9.5.16), and the proved part in cell 4 (Theorem 9.5.22). No outside expert has read them.
