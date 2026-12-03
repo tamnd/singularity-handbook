@@ -93,11 +93,13 @@ The values of the monomials $y^i w^j$ are $(j, i)$, and they are distinct, so $\
 2. The generators of $\mathfrak{p}$ are $z_1 = x$ and $z_2 = w$, with $y \cdot x = w \cdot w$ and $1 \cdot w = 1 \cdot w$. So $d_1 = y$, $d_2 = 1$ and $a = y$. Step 1 holds: $\nu(w/y) = (1, -1) > 0$.
 3. Let $w' = w/y$. Then $w = yw'$ and $x = w^2/y = yw'^2$. So $B = R[w']$ is a localization of the polynomial ring $k[y, w']$.
 4. In the variables $y, w'$ the monomials $y^i w'^j$ have the values $(j, i - j)$, and they are distinct. So $\nu$ is monomial in $y$ and $w'$, both values are positive, and the center of $\nu$ is $(y, w')$. So $R' = k[y, w']_{(y, w')}$. It is regular of dimension 2, with the regular system of parameters $(w', y)$, as in Step 4: $y'_1 = w'$ and $w_1 = y$.
-5. $R'/(w') = k[y]_{(y)} = R/\mathfrak{p}$, as Step 3 says. The center of $\nu_1$ on $R'$ is $\mathfrak{p}' = (w')$, because $\nu_1(w') = 1$ and $\nu_1(y) = 0$. The ring $R'_{(w')}$ is the discrete valuation ring of $\nu_1$ on $k(y, w')$, and so is $R_\mathfrak{p}$. So $R'_{\mathfrak{p}'} = R_\mathfrak{p}$, as Step 5 says.
+5. $R'/(w') = k[y]_{(y)} = R/\mathfrak{p}$, as Step 3 says. The center of $\nu_1$ on $R'$ is $\mathfrak{p}' = (w')$, because $\nu_1(w') = 1$ and $\nu_1(y) = 0$. On $k[y, w']$ the value $\nu_1(g)$ is the smallest power of $w'$ in $g$, so $\nu_1$ is the order of vanishing along $w' = 0$, and $\mathcal{O}_{\nu_1} = k[y, w']_{(w')} = R'_{\mathfrak{p}'}$. The ring $R_\mathfrak{p}$ is a discrete valuation ring, so it is a valuation ring of $F$. It lies in $\mathcal{O}_{\nu_1}$, and $\mathfrak{m}_{\nu_1} \cap R_\mathfrak{p} = \mathfrak{p} R_\mathfrak{p}$ by Lemma 13.5.1, part 2. So $\mathcal{O}_{\nu_1}$ dominates the valuation ring $R_\mathfrak{p}$, and then the two rings are equal. Indeed, let $f \in \mathcal{O}_{\nu_1}$ with $f \notin R_\mathfrak{p}$. Then $f^{-1} \in \mathfrak{p} R_\mathfrak{p} \subseteq \mathfrak{m}_{\nu_1}$, and $1 = f f^{-1} \in \mathfrak{m}_{\nu_1}$, which is false. So $R'_{\mathfrak{p}'} = R_\mathfrak{p}$, as Step 5 says.
 
 This is Example 3.43.6.
 
 Status: elementary.
+
+Lean: this example is not in Lean.
 
 **Example 13.5.4 (dimension 3, with $r = 2$).** Let $R = (k[x, y, z, w]/(xy - zw))_{(x, y, z, w)}$. This ring has dimension 3 by Lemma 13.2.3 and (D1). The element $xy - zw$ lies in the square of the maximal ideal, so the maximal ideal needs 4 generators, and $R$ is not regular. Its fraction field is $F = k(y, z, w)$, with $x = zw/y$. Let $\mathfrak{p} = (x, z, w)$.
 
@@ -113,6 +115,8 @@ This is the valuation of Example 13.3.12. The monomials $y^i z^j w^l$ have the v
 This is Example 3.43.7.
 
 Status: elementary.
+
+Lean: this example is not in Lean.
 
 ### Rank at least two
 
@@ -176,11 +180,11 @@ A valuation of rank 0 is trivial, so it is in case 2. So each valuation is in on
 
 This is Corollary 3.43.10.
 
-Status: a result of this project, from Proposition 13.5.5, Corollary 13.4.6 and the cited Theorem 13.6.6 (Lemma 3.43.3, from [CP19, Theorem 1.1]). It is not yet in a journal. It does not prove $\mathrm{LU}(p, 4)$, because $\mathrm{Core}(p, 4)$ is open.
+Status: a result of this project, from Proposition 13.5.5, Corollary 13.4.6, Lemma 13.6.1, Proposition 13.6.2 and the cited Theorems 13.6.5 and 13.6.6. Theorem 13.6.5 is the case $m = 2$, from the theorem of Lipman (Volume 4, Theorem 2.2.1). Theorem 13.6.6 is the case $m = 3$, from [CP19, Theorem 1.1] (Lemma 3.43.3). It is not yet in a journal. It does not prove $\mathrm{LU}(p, 4)$, because $\mathrm{Core}(p, 4)$ is open.
 
 Lean: `Singularity.localUniformizationFour_iff_zeroDimensional`, the equivalence in the weaker form of the Lean line of Theorem 13.5.6, for all primes $p$ together, with `Singularity.LocalUniformizationTrdegTwo` and `Singularity.localUniformization_three` as hypotheses. The claim for rank at least 2 is in progress (tamnd/singularity-lean#687).
 
-*Proof.* By Lemma 13.6.1, Proposition 13.6.2 and Theorem 13.6.6, $\mathrm{LU}(p, m)$ holds for each $m \le 3$. Apply Proposition 13.5.5 and Corollary 13.4.6 with $n = 4$ for the first claim, and Theorem 13.5.6 with $n = 4$ for the second. $\square$
+*Proof.* $\mathrm{LU}(p, 0)$ is Lemma 13.6.1, $\mathrm{LU}(p, 1)$ is Proposition 13.6.2, $\mathrm{LU}(p, 2)$ is Theorem 13.6.5, and $\mathrm{LU}(p, 3)$ is Theorem 13.6.6. Each of them is a statement over each field of characteristic $p$, and this is the form that the two arrows need: Corollary 13.4.6 uses it over the fields $k(y_1, \dots, y_d)$, and Step (ii) of Proposition 13.5.5 uses it over $k$ (Proposition 13.6.8). So the hypothesis "$\mathrm{LU}(p, m)$ for each $m < 4$" of Proposition 13.5.5, Corollary 13.4.6 and Theorem 13.5.6 holds. Apply Proposition 13.5.5 and Corollary 13.4.6 with $n = 4$ for the first claim, and Theorem 13.5.6 with $n = 4$ for the second. $\square$
 
 The open part of $\mathrm{LU}(p, 4)$ is $\mathrm{Core}(p, 4)$: the valuations of rank one with an algebraic residue field. Over an algebraically closed field these are the valuations of the cells, and Sections 13.7 to 13.11 treat them.
 
@@ -192,11 +196,11 @@ Status: a result of this project, from Theorem 13.5.6. It is not yet in a journa
 
 Lean: this statement is not in Lean. The Lean statement `Singularity.RankOneReductionInDim` is a close form (Exercise 4).
 
-*Proof.* One direction is clear. Conversely, assume $\mathrm{Core}(p, n)$ for all $n \ge 1$. We prove $\mathrm{LU}(p, n)$ by induction on $n$. The case $n = 0$ is Lemma 13.6.1. Let $n \ge 1$, and assume $\mathrm{LU}(p, m)$ for each $m < n$. Then Theorem 13.5.6 and $\mathrm{Core}(p, n)$ give $\mathrm{LU}(p, n)$. $\square$
+*Proof.* Assume $\mathrm{LU}(p, n)$ for all $n \ge 0$. Each valuation that $\mathrm{Core}(p, n)$ is about is a valuation of a function field of transcendence degree $n$ over a field of characteristic $p$, so $\mathrm{LU}(p, n)$ gives it local uniformization. So $\mathrm{Core}(p, n)$ holds for all $n \ge 1$. Conversely, assume $\mathrm{Core}(p, n)$ for all $n \ge 1$. We prove $\mathrm{LU}(p, n)$ by induction on $n$. The case $n = 0$ is Lemma 13.6.1. Let $n \ge 1$, and assume $\mathrm{LU}(p, m)$ for each $m < n$. Then Theorem 13.5.6 and $\mathrm{Core}(p, n)$ give $\mathrm{LU}(p, n)$. $\square$
 
 **Remark 13.5.9 (comparison with [NS14] and [Tem23]).** Novacoski and Spivakovsky prove the reduction to rank one for a class $\mathcal{M}$ of Noetherian local rings that is closed under homomorphic images, finitely generated birational extensions and localizations [NS14, Theorem 1.1]. This is Theorem 2.7.4. If each valuation of rank one centered in a ring of $\mathcal{M}$ has local uniformization, then each valuation centered in a ring of $\mathcal{M}$ has it. Temkin proves the same reduction for a class of quasi-excellent schemes that is closed under modifications and closed immersions [Tem23, Theorem 2.3.1]. The two forms differ from Theorem 13.5.6 in these ways.
 
-1. The class. The local domains essentially of finite type over the fields of characteristic $p$ form a class as in [NS14]. A homomorphic image of such a ring is a ring of the same kind over the same field. So [NS14] applied to this class needs local uniformization of the valuations of rank one in each lower dimension, over the same field. Theorem 13.5.6 needs $\mathrm{LU}(p, m)$ for $m < n$, for all valuations, over each field of characteristic $p$. By Corollary 13.5.8 both reduce to the valuations of rank one in all transcendence degrees.
+1. The class. The local rings essentially of finite type over a fixed field $k$ of characteristic $p$ form a class as in [NS14]. A homomorphic image of such a ring and a localization of it at a prime are rings of the same kind over $k$, and so is a local ring of a finitely generated extension of it. The local domains alone do not form such a class, because a homomorphic image of a domain need not be a domain: $k[x]_{(x)}/(x^2)$ is an image of $k[x]_{(x)}$. So [NS14] applied to this class needs local uniformization of the valuations of rank one in each lower dimension, over the same field. Theorem 13.5.6 needs $\mathrm{LU}(p, m)$ for $m < n$, for all valuations, over each field of characteristic $p$. By Corollary 13.5.8 both reduce to the valuations of rank one in all transcendence degrees.
 2. The ground field. Proposition 13.5.5 uses $\mathrm{LU}(p, m)$ over the fields $k(y_1, \dots, y_t)$, through arrow (b). The proof of [NS14] stays over $k$.
 3. The method. The proof of [NS14] treats the rank one step through local blowups, as Lemma 13.5.2 does. Proposition 13.5.5 makes one step from $\nu$ to $\nu_1$ and $\bar\nu$, and it gets local uniformization of $\nu_1$ from arrow (b) for each rank of $\nu_1$. So it needs no induction on the rank. It uses the dimension formulas (D1) and (D2), so it works only for rings essentially of finite type over a field. Example 13.2.10 shows that (D1) can fail for other rings.
 4. The status. [NS14] and [Tem23] are published papers. Proposition 13.5.5 and Theorem 13.5.6 have a written proof in this handbook, and an outside expert has not read it.
@@ -204,6 +208,8 @@ Lean: this statement is not in Lean. The Lean statement `Singularity.RankOneRedu
 No proof in this chapter uses [NS14] or [Tem23]. The Lean library uses the statement of [NS14] as the named hypothesis `Singularity.RankOneReductionInDim`, and Proposition 13.5.5 is planned to remove it (tamnd/singularity-lean#687).
 
 Status: a remark.
+
+Lean: this remark is not in Lean. The definition `Singularity.RankOneReductionInDim` that it names is on the main branch.
 
 ### Examples
 
@@ -217,9 +223,13 @@ So the proof replaces the singular model of the cone by the chart $k[y, w']$ of 
 
 Status: elementary.
 
+Lean: this example is not in Lean.
+
 **Example 13.5.11 (where the hypothesis is used for $n = 3$).** Let $\nu$ be the valuation of Example 13.5.4 on $F = k(y, z, w)$, of rank 2. By Example 13.3.12, $\kappa_1 = k(\bar y)$ and $d(\nu_1) = 1$. Corollary 13.4.6 for $\nu_1$ changes the ground field to $k(y)$, and over $k(y)$ the field $F$ has transcendence degree 2. So it uses $\mathrm{LU}(p, 2)$ over $k(y)$. In fact $\nu_1$ restricted to $k(y)(z, w)$ is the monomial valuation with $\nu_1(z) = 1$ and $\nu_1(w) = \sqrt 2$, an Abhyankar valuation over $k(y)$, and the model $k(y)[z, w]$ is regular at its center. Step (ii) uses a function field $L \subseteq \kappa_1 = k(\bar y)$ of transcendence degree at most 1 over $k$, so it uses $\mathrm{LU}(p, 1)$ or $\mathrm{LU}(p, 0)$ over $k$. Step (iii) is the gluing of Example 13.5.4.
 
 Status: elementary.
+
+Lean: this example is not in Lean.
 
 ### Exercises
 
@@ -241,7 +251,7 @@ Status: elementary.
 ### Status
 
 - Lemma 13.5.1 is elementary.
-- Lemma 13.5.2, Proposition 13.5.5, Theorem 13.5.6 and Corollaries 13.5.7 and 13.5.8 are Lemma 3.43.5, Proposition 3.43.8, Theorem 3.43.9 and Corollaries 3.43.10 and 3.43.11. They are results of this project with complete written proofs. They are not yet in a journal, and an outside expert has not read them. Corollary 13.5.7 also uses the cited Theorem 13.6.6.
+- Lemma 13.5.2, Proposition 13.5.5, Theorem 13.5.6 and Corollaries 13.5.7 and 13.5.8 are Lemma 3.43.5, Proposition 3.43.8, Theorem 3.43.9 and Corollaries 3.43.10 and 3.43.11. They are results of this project with complete written proofs. They are not yet in a journal, and an outside expert has not read them. Corollary 13.5.7 also uses the cited Theorems 13.6.5 and 13.6.6.
 - In Lean: Steps 2 to 4 of Lemma 13.5.2, the formulas (D1) and (D2), and the preparation of Proposition 13.5.5 are proved. The full Lemma 13.5.2 and Proposition 13.5.5 are in progress (tamnd/singularity-lean#687). Theorem 13.5.6 and Corollary 13.5.7 are in Lean only in the weaker form of their Lean lines.
 - Examples 13.5.3, 13.5.4, 13.5.10 and 13.5.11 are elementary.
 
