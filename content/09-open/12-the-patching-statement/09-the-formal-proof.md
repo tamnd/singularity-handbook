@@ -10,7 +10,7 @@ reviewed_by: []
 
 This section is a guide for a student who wants to read the Lean proof of Target T8. The Lean work is in the repository tamnd/singularity-lean, and its plan is the milestone tamnd/singularity-lean#686. For each statement of Sections 12.1 to 12.8, a table gives the Lean name, the file and the status. Then we read one Lean statement line by line, we describe the order of the Lean work, and we list what is still open.
 
-The tables describe the branch `main` of tamnd/singularity-lean at commit 95e985a (3 December 2026). Work in a pull request that is not merged is not on `main`. For such work we give the box of #686 and no Lean name, because the names can still change. A name that is planned and not on `main` is marked as planned.
+The tables describe the branch `main` of tamnd/singularity-lean at commit 8d1c346 (3 December 2026). Work in a pull request that is not merged is not on `main`. For such work we give the box of #686 and no Lean name, because the names can still change. A name that is planned and not on `main` is marked as planned.
 
 ### The models in Lean
 
@@ -52,13 +52,16 @@ All four names are named Props. The theorem is proved, but it says only this: if
 
 The names of the kernels of Section 12.8 are named Props: `Singularity.WeakPrincipalizationFour` for K1, `Singularity.FundamentalTheoremFour` for K3 and `Singularity.ResolutionBaseChangeFour` for K4. The kernel K2 has no Lean name on `main`.
 
+Some named Props on `main` are known theorems that the Lean files do not prove yet. In `Singularity/Valuation/T8Reductions.lean`, `Singularity.T8Reductions.CompleteNormalCompletion` says that each model has a normal completion. This is the theorem of Nagata on compactification, with the finiteness of the normalization. `Singularity.T8Reductions.ModelRestriction` says that the part of a model where a rational map to a second model is a morphism is again a model. This is the openness of the domain of definition of a rational map, as in Lemma 12.2.23 (EGA I, Proposition 7.2.1). Box E9 of #686 asks for Lean proofs of both. In `Singularity/Valuation/T8Bookkeeping.lean`, `Singularity.T8Bookkeeping.ModelResolutionBridge` says that resolution for schemes gives resolution for the models of Zariski. It is the link of Proposition 12.2.15, and the Lean files do not prove it. A theorem with these hypotheses is proved, but it is not yet a theorem with no hypotheses.
+
 ### The status values
 
 The column Status of each table has one of these values.
 
 - *proved on main*: a theorem on `main` proves the statement, or the part of it that the row names.
+- *proved on main, with named hypotheses*: a theorem on `main` proves the statement, but it takes one or more named Props as hypotheses. The column Lean name gives these named Props. The row is not a proof with no hypotheses.
 - *stated and open*: a named Prop on `main` states the statement, and no file proves it.
-- *in progress (#686, box X)*: the work is in box X of #686 and is not on `main`.
+- *open in #686, box X*: box X of #686 asks for this statement. The box is not done, and its work is not on `main`.
 - *not formalized*: there is no Lean statement on `main`, and no box of #686 works on it now.
 - *defined on main*: a definition of the handbook has a Lean definition on `main`. A definition has nothing to prove, so we use this value for definitions only.
 
@@ -69,6 +72,7 @@ The column Lean name gives full names. If a name is only related to the statemen
 | Statement | Lean name | File | Status |
 |---|---|---|---|
 | Conjecture 12.1.1 (Target T8) | `Singularity.T8Statements.PatchFour` | `Singularity/Valuation/T8Statements.lean` | stated and open |
+| Conjecture 12.1.1 over an algebraically closed field | `Singularity.T8Reductions.PatchFourAlgClosed` | `Singularity/Valuation/T8Reductions.lean` | stated and open |
 | Definition 12.1.2, parts 1 and 2 | `Singularity.LocalUniformizationInDim`, `Singularity.ResolutionInDim`, over all fields of characteristic $p$ at once | `Singularity/Statements/LocalUniformization.lean`, `Singularity/Statements/Main.lean` | defined on main |
 | Definition 12.1.2, part 3, for $n = 4$ and all fields of characteristic $p$ | `Singularity.resolution_of_localUniformization_four` | `Singularity/Statements/LocalUniformization.lean` | stated and open |
 | Definition 12.1.3, part 2 (affine form) | `Singularity.HasLocalUniformization` | `Singularity/Statements/LocalUniformization.lean` | defined on main |
@@ -78,14 +82,14 @@ The column Lean name gives full names. If a name is only related to the statemen
 | Lemma 12.1.4, part 1, first claim (for the affine forms) | `Singularity.T8Statements.hasLocalUniformization_of_hasEmbeddedLocalUniformization` | `Singularity/Valuation/T8Statements.lean` | proved on main |
 | Lemma 12.1.4, the other claims | none | none | not formalized |
 | Proposition 12.1.6, parts 1 and 2 | none | none | not formalized |
-| Proposition 12.1.6, part 3 | none on main | none | in progress (#686, box C4) |
-| Proposition 12.1.7 | none; the nearest theorem is `Singularity.patchingAlgClosedFour_of_fundamental`, which is proved | `Singularity/Valuation/OpenCasePatchFund4.lean` | not formalized |
+| Proposition 12.1.6, part 3, for models of Zariski | `Singularity.T8Bookkeeping.modelResolutionFour_iff_twoModelsFour`, `Singularity.T8Bookkeeping.patchFour_of_modelResolutionFour`, `Singularity.T8Bookkeeping.modelResolutionFour_of_patchFour` (box C4) | `Singularity/Valuation/T8Bookkeeping.lean` | proved on main |
+| Proposition 12.1.7, for models of Zariski | `Singularity.T8Reductions.patchFourAlgClosed_of_fundamentalTheoremInDim` (box E8), with `Singularity.T8Reductions.CompleteNormalCompletion` and `Singularity.T8Reductions.ModelRestriction` as hypotheses | `Singularity/Valuation/T8Reductions.lean` | proved on main, with named hypotheses |
 | Proposition 12.1.8 | `Singularity.resolution_of_localUniformization_four_iff` | `Singularity/Valuation/OpenCasePatchFund4.lean` | proved on main |
 | Conjecture 12.1.9 (K1) | `Singularity.WeakPrincipalizationFour` | `Singularity/Statements/Principalization.lean` | stated and open |
 | Conjecture 12.1.10 (K2) | none | none | not formalized |
 | Conjecture 12.1.11 (K4) | `Singularity.ResolutionBaseChangeFour` | `Singularity/Valuation/OpenCasePatchFund4.lean` | stated and open |
-| Proposition 12.1.12 | none on main | none | in progress (#686, box E5) |
-| Corollary 12.1.13 | planned: `T8Assembly.patchFour_of_kernels` (box A1) | planned: `T8Assembly.lean` | not formalized |
+| Proposition 12.1.12 | none on main | none | open in #686, box E5 |
+| Corollary 12.1.13 | planned: `T8Assembly.patchFourAlgClosed_of_kernels` (box A1) | planned: `T8Assembly.lean` | open in #686, box A1 |
 
 The Lean form of Target T8 is for one model at a time, as in Conjecture 12.1.1. The docstrings of `T8Statements.lean` use the numbers of Section 2.9: `PatchFour` is Conjecture 2.9.7, `PatchFourEmbedded` is Conjecture 2.9.8 and `TwoModelsFour` is Conjecture 2.9.9.
 
@@ -107,8 +111,9 @@ The Lean form of Target T8 is for one model at a time, as in Conjecture 12.1.1. 
 | Definition 12.2.14 | `Singularity.T8Statements.IsModel` (it also asks that $M$ is nonempty), `Singularity.IsCompleteNormalModel` | `Singularity/Valuation/T8Statements.lean`, `Singularity/Statements/Fundamental.lean` | defined on main |
 | The claim after Definition 12.2.14 that $A_\nu = A'_\nu$ | `Singularity.T8Models.centerLocalRing_eq_of_isModel` | `Singularity/Valuation/T8Models.lean` | proved on main |
 | Proposition 12.2.15 | none; the docstrings argue it in prose | none | not formalized |
-| Definition 12.2.18 and Proposition 12.2.19 (the join) | none on main | none | in progress (#686, box B4) |
+| Definition 12.2.18 and Proposition 12.2.19 (the join), for models of Zariski, with proper in place of projective in part 3 | `Singularity.T8Join.join`, `Singularity.T8Join.isModel_join`, `Singularity.T8Join.modelDominates_join_left`, `Singularity.T8Join.modelDominates_join_right`, `Singularity.T8Join.isProperBirational_join_left`, `Singularity.T8Join.isProperBirational_join_right`, `Singularity.T8Join.hasCenterOn_join_iff` (box B4) | `Singularity/Valuation/T8Join.lean` | proved on main |
 | Lemmas 12.2.20 and 12.2.23 | none | none | not formalized |
+| Lemma 12.2.23, a related form for models of Zariski | `Singularity.T8Reductions.ModelRestriction` (box E9) | `Singularity/Valuation/T8Reductions.lean` | stated and open |
 | Theorem 12.2.24 | none; this is box D1 of #686, and it is open | none | not formalized |
 
 The theorems `Singularity.T8Models.modelDominates_trans` and `Singularity.T8Models.isProperBirational_trans` prove that a composite of morphisms of models is a morphism, and that a composite of proper morphisms is proper. The handbook uses these facts without a number.
@@ -122,13 +127,14 @@ The theorems `Singularity.T8Models.modelDominates_trans` and `Singularity.T8Mode
 | Proposition 12.3.3 | `Singularity.ZariskiRiemann.continuous_and_surjective_centerMap` | `Singularity/Valuation/CenterMap.lean` | proved on main |
 | Lemma 12.3.5 | none | none | not formalized |
 | Theorem 12.3.6 | `Singularity.Algebra.isOpen_regularLocus_of_field`, `Singularity.regularLocus_isOpen_of_field` | `Singularity/Algebra/RegularLocusField.lean`, `Singularity/Scheme/RegularLocus.lean` | proved on main |
-| Theorem 12.3.6, used for the charts of a model of Zariski | none on main | none | in progress (#686, box B6) |
-| Corollary 12.3.7 | `Singularity.isOpen_setOf_regularCenter`, with the openness of the regular locus as a hypothesis | `Singularity/Valuation/OstrowskiCases.lean` | proved on main |
+| Theorem 12.3.6, used for the charts of a model of Zariski | `Singularity.T8RegularLocus.isOpen_regularLocus_of_isAffineModel`, `Singularity.T8RegularLocus.isOpen_regularLocus_of_isModel` (box B6) | `Singularity/Valuation/T8RegularLocus.lean` | proved on main |
+| Corollary 12.3.7 | `Singularity.isOpen_setOf_regularCenter`, with the openness of the regular locus as a hypothesis; with no such hypothesis, `Singularity.T8RegularLocus.isOpen_regularCenterSet` and `Singularity.T8RegularLocus.isOpen_setOf_hasRegularCenterOn_of_isModel` | `Singularity/Valuation/OstrowskiCases.lean`, `Singularity/Valuation/T8RegularLocus.lean` | proved on main |
 | Lemma 12.3.8 | none | none | not formalized |
-| Theorem 12.3.9, parts 1 and 2 | none on main | none | in progress (#686, boxes C1 and C2) |
+| Theorem 12.3.9, part 1, for models of Zariski, with proper in place of projective | `Singularity.T8Compactness.exists_finset_regularCenter_of_isModel`, `Singularity.T8Compactness.exists_finset_isProperBirational_hasRegularCenterOn` (box C1) | `Singularity/Valuation/T8Compactness.lean` | proved on main |
+| Theorem 12.3.9, part 2 | none on main | none | open in #686, box C2 |
 | Corollary 12.3.10 | none | none | not formalized |
 
-Two theorems on `main` are steps of Theorem 12.3.9. The theorem `Singularity.ZariskiRiemann.exists_finset_forall_exists_centerMap_mem` in `Singularity/Valuation/ZariskiRiemannCover.lean` says that finitely many affine charts cover the Zariski-Riemann space. The theorem `Singularity.exists_finset_affineModel_regularCenter` in `Singularity/Valuation/OstrowskiCases.lean` is part 1 for all of $\operatorname{ZR}(K/k)$, with two hypotheses: local uniformization for each valuation, and the openness of the regular locus of each affine model. Box B6 removes the second hypothesis.
+Two theorems on `main` are steps of Theorem 12.3.9. The theorem `Singularity.ZariskiRiemann.exists_finset_forall_exists_centerMap_mem` in `Singularity/Valuation/ZariskiRiemannCover.lean` says that finitely many affine charts cover the Zariski-Riemann space. The theorem `Singularity.exists_finset_affineModel_regularCenter` in `Singularity/Valuation/OstrowskiCases.lean` is part 1 for all of $\operatorname{ZR}(K/k)$, with two hypotheses: local uniformization for each valuation, and the openness of the regular locus of each affine model. Box B6 removes the second hypothesis: `Singularity.T8RegularLocus.exists_finset_affineModel_regularCenter_of_hasLocalUniformization` has only the first one. Box C1 then gives part 1 for the valuations with a center on one model $X$. Its only hypothesis is local uniformization for these valuations.
 
 ### Section 12.4
 
@@ -136,11 +142,11 @@ Two theorems on `main` are steps of Theorem 12.3.9. The theorem `Singularity.Zar
 |---|---|---|---|
 | Definition 12.4.1, regular modification | `Singularity.IsRegularModification`, `Singularity.RegularModificationInDim` | `Singularity/Statements/Fundamental.lean` | defined on main |
 | Definition 12.4.1, parts 1 to 3, for $n = 4$ | `Singularity.T8Statements.TwoModelsFour`, `Singularity.T8Statements.PatchFour`, `Singularity.T8Statements.PatchFourEmbedded` | `Singularity/Valuation/T8Statements.lean` | stated and open |
-| Theorem 12.4.3 | none on main | none | in progress (#686, box C3) |
-| Theorem 12.4.4 | none on main | none | in progress (#686, box C4) |
+| Theorem 12.4.3, for models of Zariski | `Singularity.T8Bookkeeping.exists_isRegularModel_of_twoModels` (each dimension), `Singularity.T8Bookkeeping.patchFour_of_twoModelsFour` (box C3, $n = 4$) | `Singularity/Valuation/T8Bookkeeping.lean` | proved on main |
+| Theorem 12.4.4, for $n = 4$ and models of Zariski | `Singularity.T8Bookkeeping.twoModelsFour_of_modelResolutionFour`, `Singularity.T8Bookkeeping.modelResolutionFour_iff_twoModelsFour` (box C4) | `Singularity/Valuation/T8Bookkeeping.lean` | proved on main |
 | Corollary 12.4.5 | none | none | not formalized |
 | Proposition 12.4.7, for $n = 4$ | `Singularity.T8Statements.patchFourEmbedded_of_patchFour` | `Singularity/Valuation/T8Statements.lean` | proved on main |
-| Theorem 12.4.9 | none on main; it will use `Singularity.resolutionInDim_charZero` | `base/SingularityBase/CharZero.lean` | in progress (#686, box C6) |
+| Theorem 12.4.9, for $n = 4$ and models of Zariski | `Singularity.T8Bookkeeping.charZero_of_resolutionInDim` (box C6), with `Singularity.ResolutionInDim 0 4` and `Singularity.T8Bookkeeping.ModelResolutionBridge` as hypotheses | `Singularity/Valuation/T8Bookkeeping.lean` | proved on main, with named hypotheses |
 | Lemma 12.4.11, part 1 | `Singularity.Fidelity.hasLocalUniformization_top` | `Singularity/Fidelity/LocalUniformization.lean` | proved on main |
 | Lemma 12.4.11, parts 2 and 3 | none | none | not formalized |
 | Proposition 12.4.12 | none; a related reduction is `Singularity.localUniformizationFour_iff_zeroDimensional` | `Singularity/Valuation/ResidueTranscendenceReduction.lean` | not formalized |
@@ -180,24 +186,24 @@ Box D2 of #686 was merged into `main` in pull request #706. The Lean proof of Th
 |---|---|---|---|
 | Definition 12.7.1, parts 1 and 4 | `Singularity.RegularModificationInDim`, `Singularity.WeakLocalUniformizationInDim` | `Singularity/Statements/Fundamental.lean` | defined on main |
 | Theorem 12.7.2, the statement | `Singularity.regularModification_of_weakLocalUniformization_fundamental_four` | `Singularity/Valuation/OpenCasePatchFund4.lean` | stated and open |
-| Theorem 12.7.2, the proof | none on main | none | in progress (#686, box E3) |
+| Theorem 12.7.2, part 1, with complete normal models | `Singularity.T8Reductions.exists_regular_of_weakLocalUniformization_fundamental` (box E3), with `Singularity.T8Reductions.CompleteNormalCompletion` as a hypothesis | `Singularity/Valuation/T8Reductions.lean` | proved on main, with named hypotheses |
 | Proposition 12.7.4 | none; the equivalence of its two statements is not in Lean | none | not formalized |
 | The passage of Proposition 12.7.4, open by Remark 12.7.5 | `Singularity.StrongResolutionOfRegularModificationFour` (box E4) | `Singularity/Valuation/OpenCasePatchFund4.lean` | stated and open |
 | Lemmas 12.7.6 to 12.7.9 | none | none | not formalized |
 | Definition 12.7.10, part 1 | `Singularity.WeakPrincipalizationFour` | `Singularity/Statements/Principalization.lean` | defined on main |
 | Construction 12.7.11 | none | none | not formalized |
 | Definition 12.7.12, in topological form | `Singularity.WeakPatching` | `Singularity/Scheme/PatchingChains.lean` | defined on main |
-| Theorem 12.7.13 | none on main | none | in progress (#686, box E5) |
+| Theorem 12.7.13 | none on main | none | open in #686, box E5 |
 | Theorem 12.7.15, in topological form | `Singularity.weakPatching_iff_not_hasBadChain` | `Singularity/Scheme/PatchingChains.lean` | proved on main |
 | Corollary 12.7.16, parts 1 and 4 | `Singularity.weakPatching_of_subset`, `Singularity.not_weakPatching_of_meets` | `Singularity/Scheme/PatchingChains.lean` | proved on main |
 | Corollary 12.7.16, parts 2 and 3 | none | none | not formalized |
-| Proposition 12.7.18 | none on main | none | in progress (#686, box E7) |
+| Proposition 12.7.18 | none on main | none | open in #686, box E7 |
 | Definition 12.7.20, part 2 | `Singularity.EmbeddedResolutionThreefoldBoundaryIso` | `Singularity/Statements/Principalization.lean` | defined on main |
 | Lemmas 12.7.21 to 12.7.26 and Corollary 12.7.28 | none | none | not formalized |
 | Theorem 12.7.29 | `Singularity.weakPrincipalization_of_embeddedResolution` (box E6), for infinite perfect fields | `Singularity/Statements/Principalization.lean` | stated and open |
 | Corollary 12.7.31 | none | none | not formalized |
 
-The statement of Theorem 12.7.2 is a named Prop, so its status is "stated and open", although Theorem 12.7.2 is a theorem of the handbook. The Lean proof of the named Prop is the work of box E3. The same holds for Theorem 12.7.29 (box E6, not started). The named Prop of box E4 is different: it is the passage from a regular modification to a resolution, and it is open in the handbook too (Remark 12.7.5). The handbook route to Target T8 does not need it.
+The statement of Theorem 12.7.2 is a named Prop, so its status is "stated and open", although Theorem 12.7.2 is a theorem of the handbook. Box E3 of #686 is done, but it does not prove this named Prop. It proves part 1 of Theorem 12.7.2 in the form with complete normal models: `Singularity.T8Reductions.exists_regular_of_weakLocalUniformization_fundamental` says that $\mathrm{LU}_4^-$ and $\mathrm{Fund}_4$ give a regular complete normal model that dominates a given complete normal model. It takes `Singularity.T8Reductions.CompleteNormalCompletion` as a hypothesis. The named Prop is about schemes, and the T8 files work with models of Zariski. A Lean proof of the named Prop needs the link of Proposition 12.2.15, which is not in Lean. The same holds for Theorem 12.7.29 (box E6, not started): its statement is a named Prop, and no file proves it. The named Prop of box E4 is different: it is the passage from a regular modification to a resolution, and it is open in the handbook too (Remark 12.7.5). The handbook route to Target T8 does not need it.
 
 ### Section 12.8
 
@@ -254,11 +260,11 @@ The plan of #686 has seven levels. Each level uses only the levels before it.
 | Level | Content | Boxes | State on main |
 |---|---|---|---|
 | 0 | The statements: `PatchFour`, `PatchFourEmbedded`, `TwoModelsFour`, `HasEmbeddedLocalUniformization`, with fidelity lemmas | B1, B2, B3 | done (pull request #701) |
-| 1 | The models: the join, the center and its uniqueness, centers map to centers, the openness of the regular locus, the compactness of the Zariski-Riemann space | B4, B5, B6, B7 | B5 and B7 done; B4 and B6 in progress |
-| 2 | Compactness, Theorem 12.3.9 | C1, C2 | in progress |
-| 3 | The bookkeeping: Theorems 12.4.3, 12.4.4 and 12.4.9, Proposition 12.4.7 | C3, C4, C5, C6 | C5 done; C3, C4 and C6 in progress |
+| 1 | The models: the join, the center and its uniqueness, centers map to centers, the openness of the regular locus, the compactness of the Zariski-Riemann space | B4, B5, B6, B7 | done (pull requests #701 and #711) |
+| 2 | Compactness, Theorem 12.3.9 | C1, C2 | C1 done (pull request #722); C2 open |
+| 3 | The bookkeeping: Theorems 12.4.3, 12.4.4 and 12.4.9, Proposition 12.4.7 | C3, C4, C5, C6 | done (pull requests #701 and #725); C6 has the named Prop `ModelResolutionBridge` as a hypothesis |
 | 4 | Dimension 2: Theorems 12.2.24, 12.5.4 and 12.5.8, Example 12.5.10 | D1, D2, D3, D4 | D2 done; D1, D3 and D4 open |
-| 5 | The reductions of Part 3: Theorems 12.7.2, 12.7.13 and 12.7.29, Propositions 12.7.4 and 12.7.18, and the arrows of E1 and E2 | E1 to E7 | E1 and E2 done; E3, E5 and E7 in progress; E4 and E6 open |
+| 5 | The reductions of Part 3: Theorems 12.7.2, 12.7.13 and 12.7.29, Propositions 12.1.7, 12.7.4 and 12.7.18, the arrows of E1 and E2, and the two known statements of box E9 | E1 to E9 | E1, E2, E3 and E8 done (pull request #727 for E3 and E8); E8 has both named Props of E9 as hypotheses, and E3 has `CompleteNormalCompletion`; E4, E5, E6, E7 and E9 open |
 | 6 | The assembly in `T8Assembly.lean` | A1, A2, A3 | planned |
 
 The kernels sit above the levels. They are the open problem, and no known method proves them in characteristic $p$.
@@ -267,8 +273,9 @@ The kernels sit above the levels. They are the open problem, and no known method
 - K2 is the condition (A$^{\rm w}$) along the fundamental curves. It has no Lean name on `main`.
 - K3 is `Singularity.FundamentalTheoremFour`. By box E5, K1 and K2 give K3.
 - K4 is `Singularity.ResolutionBaseChangeFour`.
+- K5 is Target T8 for one variety over a field that is not algebraically closed, from the case of the algebraic closure. It has no Lean name on `main`. K4 does not give it (Remark 12.1.15).
 
-The planned theorem `T8Assembly.patchFour_of_kernels` (box A1) is not on `main`. The plan of #686 says that it will prove Target T8 for one model from the named Props K1, K2 and K4 and the theorems of the boxes B to E. Compare this plan with the handbook. Over an algebraically closed field the handbook route is K1 and K2, then K3 by E5 (Theorem 12.7.13), then Target T8 by Proposition 12.1.7, which has no box yet. The plan of #686 names E3 and E4 for the last step, through the proved theorem `Singularity.patchingAlgClosedFour_of_fundamental`. That theorem has the global form over algebraically closed fields as its conclusion, so it needs E4, which is open (Remark 12.7.5). The route of Proposition 12.1.7 needs neither E3 nor E4. Over other fields the plan uses K4, through `Singularity.resolution_of_localUniformization_four_iff`. The premise of K4 is local uniformization for all function fields, and the hypothesis of `PatchFour` gives it only for the valuations with a center on $M$. So K4 does not give `PatchFour` over a field that is not algebraically closed, and the handbook knows no route there (Remark 12.1.15). The statement `PatchFour` is over each field of characteristic $p$, so box A1 as planned has a gap at this point. A second route is box C3, from $\mathrm{E}_4$. Box A2 is Target T8 with no hypothesis. The plan says that it can be ticked only when K1, K2 and K4 are proved, and by the gap above these three are not enough for the fields that are not algebraically closed. Box A3 is the global form `Singularity.resolution_of_localUniformization_four`.
+The planned theorem `T8Assembly.patchFourAlgClosed_of_kernels` (box A1) is not on `main`. It is Target T8 for one model over an algebraically closed field, from the named Props K1 and K2. Its conclusion is `Singularity.T8Reductions.PatchFourAlgClosed`. The route is the route of the handbook: K1 and K2 give K3 by box E5 (Theorem 12.7.13), and K3 gives Target T8 by box E8 (Proposition 12.1.7). Box E8 is done. It is `Singularity.T8Reductions.patchFourAlgClosed_of_fundamentalTheoremInDim`, and it takes `CompleteNormalCompletion` and `ModelRestriction` as hypotheses. So A1 needs the open box E5, and it needs box E9 or these two hypotheses. The route needs neither E3 nor E4. The older theorem `Singularity.patchingAlgClosedFour_of_fundamental` has the global form over algebraically closed fields as its conclusion, so it needs E4, which is open (Remark 12.7.5). A second route is box C3, from $\mathrm{E}_4$. Over a field that is not algebraically closed, Target T8 for one variety is the kernel K5. K4 does not give it: the premise of K4 is local uniformization for all function fields, and the hypothesis of `PatchFour` gives it only for the valuations with a center on $M$ (Remark 12.1.15). Box A2 is Target T8 with no hypothesis. The plan says that it can be ticked only when K1, K2 and K4 are ticked. Over a field that is not algebraically closed it also needs K5. Box A3 is the global form `Singularity.resolution_of_localUniformization_four`.
 
 ### Exercises
 
@@ -278,7 +285,7 @@ The planned theorem `T8Assembly.patchFour_of_kernels` (box A1) is not on `main`.
 4. The theorem `Singularity.isOpen_setOf_regularCenter` has the hypothesis `hopen`: the regular locus of $\operatorname{Spec} A$ is open. Explain why the proof needs it. Then explain why `Singularity.Algebra.isOpen_regularLocus_of_field` gives this hypothesis for each finitely generated $k$-algebra $A$, and say which box of #686 does this for the charts of a model.
 5. The theorem `Singularity.weakPatching_iff_not_hasBadChain` asks that the index type of the components is finite. Read the proof of `Singularity.weakPatching_of_not_hasBadChain`, and find the step that uses this. Hint: a union of finitely many closed sets is closed.
 6. In the worked example, replace the hypothesis `hM : IsModel k M` by the weaker hypothesis that $M$ is a finite set of affine models. Show that the conclusion can then fail. Hint: take $A = k[x, y]$ and $A' = k[x, y/x]$ in $k(x, y)$, and a valuation with $x$ and $y/x$ in $\mathfrak{m}_\nu$. Which condition of `IsModel` fails for $\{A, A'\}$?
-7. Explain why the status of Theorem 12.7.2 in the table is "stated and open", although the handbook proves it. What must a pull request contain to change the status to "proved on main"?
+7. Box E3 is done, but the status of the named Prop of Theorem 12.7.2 in the table is still "stated and open", although the handbook proves the theorem. Explain why. What must a pull request contain to change the status to "proved on main"?
 
 ### What this section does not prove
 
@@ -286,7 +293,7 @@ This section proves nothing new. It is a map from the handbook to the Lean files
 
 ### Status
 
-This section records the state of tamnd/singularity-lean at commit 95e985a on `main`. The tables will change as the boxes of #686 are merged. In the T8 work on `main`, the boxes B1, B2, B3, B5, B7, C5, D2, E1 and E2 are done. The boxes B4, B6, C1, C2, C3, C4, C6, E3, E5 and E7 are in progress. The kernels K1 to K4 and the boxes A1 to A3 are open. No outside expert has checked the tables.
+This section records the state of tamnd/singularity-lean at commit 8d1c346 on `main`. The tables will change as the boxes of #686 are merged. In the T8 work on `main`, the boxes B1 to B7, C1, C3, C4, C5, C6, D2, E1, E2, E3 and E8 are done. Box C6 has the named Prop `ModelResolutionBridge` as a hypothesis. Box E8 holds with the two known statements `CompleteNormalCompletion` and `ModelRestriction` as hypotheses, and box E3 has the first of them as a hypothesis. Box E9, which asks for Lean proofs of these two statements, is open. The boxes C2, D1, D3, D4, E4, E5, E6 and E7 are open. The kernels K1 to K5 and the boxes A1 to A3 are open. So over an algebraically closed field, Target T8 for one model in Lean now needs K1, K2, E5 and E9. No outside expert has checked the tables.
 
 ### Notes and references
 

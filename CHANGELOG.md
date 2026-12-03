@@ -21,6 +21,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 ### Changed
 
 - Volume 9, Chapters 5, 7, 11, 13 and 14 and the introduction of Volume 9: the Lean lines and status rows of Target T2 now say that for a prime $p$ the Lean statements of Target T2 are proved in Lean (tamnd/singularity-lean#698) as a result of this project, and that the characteristic $0$ is open. The ledger of Section 14.8 now records the Lean state of Target T2. The status of kernel K2 and of the open problem does not change.
+- Volume 9, Sections 2.9, 12.1 to 12.4, 12.7 and 12.9 and the introduction of Chapter 12: the Lean lines and status rows of Target T8 now record boxes C1, C3, C4, C6, E3 and E8 of tamnd/singularity-lean#686 on `main` at commit 8d1c346. Proposition 12.1.7 is proved in Lean with the two known statements `CompleteNormalCompletion` and `ModelRestriction` as hypotheses (box E9). Section 12.9 now states box A1 over algebraically closed fields and the new kernel K5 for the other fields. K1, K2, E5 and E9 stay open, and Target T8 stays open.
 
 ### Fixed
 

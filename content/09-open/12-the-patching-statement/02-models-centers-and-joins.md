@@ -170,7 +170,7 @@ Each Zariski model arises in this way from a model, unique up to a unique isomor
 3. If $X_2 \to S$ is proper, then $p_1$ is proper. If $X_2 \to S$ is projective, then $p_1$ is projective.
 4. $\operatorname{ZR}_J = \operatorname{ZR}_{X_1} \cap \operatorname{ZR}_{X_2}$. For $\nu \in \operatorname{ZR}_J$ the center of $\nu$ on $J$ maps to the center of $\nu$ on $X_i$ by $p_i$.
 
-Lean: this statement is not in Lean.
+Lean: for the models of Zariski, the join is `Singularity.T8Join.join`. Its charts are the rings $A_1 A_2$ of part 2. Part 1 is `Singularity.T8Join.isModel_join`, `Singularity.T8Join.modelDominates_join_left` and `Singularity.T8Join.modelDominates_join_right`. Part 3 for proper morphisms is `Singularity.T8Join.isProperBirational_join_left` and `Singularity.T8Join.isProperBirational_join_right`. The first claim of part 4 is `Singularity.T8Join.hasCenterOn_join_iff`. These are proved (box B4 of tamnd/singularity-lean#686). The projective case of part 3 is not in Lean.
 
 *Proof.* Part 2. The morphism $U_1 \times_S U_2 \to U_1 \times_k U_2$ is a base change of the diagonal $S \to S \times_k S$, which is a closed immersion because $S$ is separated. (If $S = \operatorname{Spec} k$, it is the identity.) So $U_1 \times_S U_2 = \operatorname{Spec} R$ with $R$ a quotient of $A_1 \otimes_k A_2$. The point $\eta$ lies in this open set, and it corresponds to the map $R \to F$ induced by $a_1 \otimes a_2 \mapsto a_1 a_2$. Its kernel $\mathfrak{q}$ is the prime of $\eta$, and its image is $A_1 A_2$. The closure of $\eta$ in $\operatorname{Spec} R$ with the reduced structure is $\operatorname{Spec}(R/\mathfrak{q}) = \operatorname{Spec}(A_1 A_2)$. The closure of a point, intersected with an open set that contains the point, is the closure in that open set, and the reduced structure is compatible with restriction to open sets. This gives part 2.
 
@@ -196,7 +196,7 @@ Let $Y$ and $X$ be models of $F/k$. The identity of $F$ is a birational map $\va
 
 **Lemma 12.2.23 (the domain of definition).** The set $\operatorname{dom}(\varphi)$ is open in $Y$ and contains the generic point. There is a unique birational morphism $\operatorname{dom}(\varphi) \to X$. If $V \subseteq Y$ is a nonempty open set with a birational morphism $V \to X$, then $V \subseteq \operatorname{dom}(\varphi)$. So $\Phi$ is the complement of the largest open set on which $\varphi$ is a morphism, as in Definition 3.24.10.
 
-Lean: this statement is not in Lean.
+Lean: this statement is not in Lean. A related form for the models of Zariski is the named Prop `Singularity.T8Reductions.ModelRestriction`. Box E8 takes it as a hypothesis, and box E9 asks for its proof.
 
 *Proof.* The local ring of $Y$ at the generic point is $F$, and it dominates $F = \mathcal{O}_{X,\xi}$, where $\xi$ is the generic point of $X$. Let $y \in \operatorname{dom}(\varphi)$, with $\mathcal{O}_{Y,y}$ dominating $\mathcal{O}_{X,x}$. As in the proof of Proposition 12.2.13, Lemma 12.2.12 gives an open neighborhood $D(s)$ of $y$ and a birational morphism $D(s) \to X$. For $y' \in D(s)$ the ring $\mathcal{O}_{Y,y'}$ dominates the local ring of $X$ at the image of $y'$ (Definition 12.2.1). So $D(s) \subseteq \operatorname{dom}(\varphi)$, and $\operatorname{dom}(\varphi)$ is open. It is a model, and each of its local rings dominates a local ring of $X$, so Proposition 12.2.13 gives the unique birational morphism. If $V$ has a birational morphism to $X$, each local ring of $V$ dominates a local ring of $X$ by Definition 12.2.1, so $V \subseteq \operatorname{dom}(\varphi)$. $\square$
 
