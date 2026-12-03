@@ -310,7 +310,7 @@ This statement is not in Lean.
 
 (3) If $\zeta$ exists, part 1 gives HR($F$). Conversely, HR($F$) is the hypothesis of part 2 with $F' = F$, and the proof of part 2 gives $\zeta = (t, x)$ as in part 1. $\square$
 
-So when $d = m + 1$, HR($F$) depends only on the henselian valued field $F^h$ over $k$. Section 6.11 proves more: it depends only on $\hat F$ (Theorem 6.11.8).
+So when $d = m + 1$, HR($F$) depends only on the henselian valued field $F^h$ over $k$. Section 7.4 proves more: it depends only on $\hat F$ (Theorem 7.4.9).
 
 **Remark 7.2.17 (HR without Theorem 3.47.2).** Chapter 6 proves part 1 of Corollary 7.2.16 in another order. It applies Theorem 3.52.13, which gives M($F$), and then it gets HR($F$) from M($F$) by Proposition 3.50.7. The step from M to HR in Proposition 3.50.7 does not use Theorem 3.47.2, but Theorem 3.52.13 gets M($F$) from HR($F$) through the step from statement 3 to statement 1 of Proposition 3.50.7, which does use Theorem 3.47.2, part 3, and Lemma 3.45.8. So in Chapter 6, HR($F$) in Corollary 6.8.13 depends on Theorem 3.47.2, and in case (a) that theorem has no literature support known to the project. The proof above takes the first half of the proof of Theorem 3.52.13, which reaches HR($F$) directly. So HR($F$) in Corollary 7.2.16, parts 1 to 3, uses only Section 3.52 and Theorem 7.2.15. Only M($F$) needs Proposition 3.50.7. This is not a false step in Chapter 6. It is a dependence that was not needed, and it matters because Theorem 7.1.3 is stated with HR as the central property.
 
@@ -330,17 +330,17 @@ This statement is not in Lean.
 
 If they hold, then HR($F$) and M($F$) hold.
 
-Status: a claim with a written proof. It had one line by line check inside the project by a reader of the project who did not write it, and items 1 to 4 were found correct. The proof of item 5 is corrected here (Remark 7.2.19). The corrected proof had no check by a second person. The implication from item 1 to item 2 and the last claim are Theorem 6.8.3, which this chapter does not write again. No outside expert has read it.
+Status: a claim with a written proof. It had one line by line check inside the project by a reader of the project who did not write it, and items 1 to 4 were found correct. The proof of item 5 is corrected here (Remark 7.2.19). The corrected proof had no check by a second person. The implication from item 1 to item 2 and the last claim are Theorem 7.3.12 (Theorem 6.8.3), which Section 7.3 proves. No outside expert has read it.
 
 This statement is not in Lean.
 
 Here "separable" is meant in the sense of MacLane for extensions that need not be algebraic: $\hat F | F$ is separable if $\hat F$ and $F^{1/p}$ are linearly disjoint over $F$ inside a common field. The criterion of MacLane says that this is the same as the separability of each finitely generated subextension [Mat, Section 26].
 
-*Proof.* Item 1 gives item 2 by Theorem 6.8.3. Item 2 gives item 3. Item 3 gives item 1 by Corollary 7.2.13. A transcendence basis of $F^h$ over $k$ has $m + 1$ elements, so items 1 and 4, in both forms, are equivalent by Theorem 7.2.15.
+*Proof.* Item 1 gives item 2 by Theorem 7.3.12. Item 2 gives item 3. Item 3 gives item 1 by Corollary 7.2.13. A transcendence basis of $F^h$ over $k$ has $m + 1$ elements, so items 1 and 4, in both forms, are equivalent by Theorem 7.2.15.
 
 Items 1 and 5. Let $z$ be a $p$-basis of $F$. By Lemma 7.2.3, $d = m + 1$ if and only if $z$ is $p$-independent in $\hat F$. The monomials $z^\alpha$ with exponents less than $p$ are a basis of $F$ over $F^p$. So $z$ is $p$-independent in $\hat F$ if and only if this basis stays linearly independent over $\hat F^p$, that is, if and only if $F$ and $\hat F^p$ are linearly disjoint over $F^p$ [Lan02, Chapter VIII, Section 3]. All these fields lie in $\Omega$. The field $\Omega$ is algebraically closed by (F6), so it is perfect, and its Frobenius map $\varphi(a) = a^p$ is an automorphism of $\Omega$. Its inverse $\varphi^{-1}$ maps $F^p$ onto $F$, $F$ onto $F^{1/p} = \{a \in \Omega : a^p \in F\}$, and $\hat F^p$ onto $\hat F$. A field automorphism keeps linear disjointness. So $F$ and $\hat F^p$ are linearly disjoint over $F^p$ if and only if $F^{1/p}$ and $\hat F$ are linearly disjoint over $F$. By the criterion of MacLane [Mat, Section 26], this holds if and only if $\hat F$ is separable over $F$. So $d = m + 1$ if and only if $\hat F | F$ is separable. This is the equivalence of items 1 and 5.
 
-The last claim is Theorem 6.8.3. $\square$
+The last claim is Theorem 7.3.12. $\square$
 
 **Remark 7.2.19 (a gap in the proof of item 5 in Chapter 6).** The proof of Corollary 6.8.14 in Section 6.8 says that "the Frobenius map is an isomorphism of $\hat F$ onto $\hat F^p$, and it maps $F^{1/p}$ onto $F$". This is not correct as written. The field $F^{1/p}$ is not a subfield of $\hat F$: for instance, $x_1^{1/p} \notin \hat F$ when $\nu(x_1) \notin p\Gamma_F$. So the Frobenius map of $\hat F$ is not defined on $F^{1/p}$. The repair is the one above: use the Frobenius automorphism of the perfect field $\Omega$, which contains $\hat F$ and $F^{1/p}$, and apply its inverse. The statement of Corollary 6.8.14 does not change.
 
@@ -420,7 +420,7 @@ This statement is not in Lean.
 3. Without Lemma 7.2.3, show that $s = 1$ and $d = 0$ cannot both hold. Hint: an element of $\hat F$ whose value is not in $p\Gamma_F$ is not a $p$-th power.
 4. In Example 7.2.5, show that $u \notin F^p(x)$ but $u \in \hat F^p(x)$. Write down an element $w \in k((x))$ with $u - \sum_{n < p}x^{n!} = w^p$. Hint: $(x, u)$ is a $p$-basis of $F$ by (F3).
 5. Let $(L, \nu)$ be a valued field, and let $K \subseteq L$ be a subfield with $\nu$ trivial on $K$. (a) Show that $\nu$ is trivial on each element of $L$ that is algebraic over $K$. (b) Show that $K$ is closed in $L$ when $\nu$ is trivial on $K$ and has real values. Hint: (a) if $\nu(a) < 0$ and $a^n + c_{n-1}a^{n-1} + \dots + c_0 = 0$ with $c_j \in K$, then the term $a^n$ has the smallest value; for $\nu(a) > 0$ use $1/a$. (b) A Cauchy sequence in $K$ is constant from some index on.
-6. Show that part 2 of Corollary 7.2.16 also holds when $d \le m$. Hint: Theorem 6.8.3.
+6. Show that part 2 of Corollary 7.2.16 also holds when $d \le m$. Hint: Theorem 7.3.12.
 7. Let $C$ be a bound for $(\zeta, \nu)$. Show that $C_i \ge \nu(\zeta_i)$, and that $\nu(\zeta'_i - \zeta_i) > C_i$ gives $\nu(\zeta'_i) = \nu(\zeta_i)$. Hint: $g = \zeta_i$ and $\alpha = e_i$ in Definition 3.52.3.
 8. In Example 7.2.22, show directly that $x \notin \hat F^p$. Hint: $\Gamma_{\hat F} = \Gamma_F \subseteq \mathbb{Z}[1/\ell]$.
 9. Let $F$ be in the Setting with $d = m + 1$, and let $z$ be a $p$-basis of $F$. Show that $z$ is a $p$-basis of $\hat F$, and that an element of $F$ lies in $\hat F^p$ only if it lies in $F^p$. Hint: Lemma 7.2.3, and the uniqueness of the coordinates in the basis $z^\alpha$. Compare with Remark 7.2.20.
@@ -430,7 +430,7 @@ This statement is not in Lean.
 
 - It does not prove HR($F$) when $d = m + 1$. That is the open case of Theorem 7.1.3, and it needs (UP$_m$), which is open for $m \ge 3$.
 - It does not prove Target T3, local uniformization in characteristic $p$ in dimension 4 or more, or $\mathrm{Res}(p, 4)$.
-- It does not write again the proof of Theorem 6.8.3, which gives the implication from item 1 to item 2 of Corollary 7.2.18 and HR($F$) when $d \le m$.
+- It does not prove Theorem 7.3.12 (Theorem 6.8.3), which gives the implication from item 1 to item 2 of Corollary 7.2.18 and HR($F$) when $d \le m$. Section 7.3 proves it.
 - It does not remove the cited input of Proposition 3.50.7 from M($F$) in Corollaries 7.2.16 and 7.2.18. Remark 7.2.17 removes it only from HR($F$).
 - It does not compute $d$ for a given field in general. It gives no field in the Setting with $m \ge 2$ and $s < d \le m$.
 - It does not check the quoted facts (F1) to (F6), the equivalence of norms, the criterion of MacLane, or the results of Section 3.52 again.
