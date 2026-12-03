@@ -49,7 +49,7 @@ We keep the data of $F_*$ from Section 9.8: $p = 2$, $\Gamma_0 = \mathbb{Z} + \m
 3. $A(U) = N(U)$.
 4. $t_1$ has transcendental type over $K^*$.
 
-Status: a result of this project. It comes from the round 13 research notes, and the referee report on them checked it. The short proof of part 2 that the supremum is not attained is the one of the referee report. The theorem holds for the Hahn data of $F_*$ only. It does not reach the field of Test 2 over $\overline{\mathbb{F}}_2$, where Lemma 9.8.13 says nothing. The proof in this section has not had an outside reading.
+Status: a result of this project. It comes from the round 13 research notes, and the referee report on them checked it. The short proof of part 2 that the supremum is not attained is the one of the referee report. The theorem holds for the Hahn data of $F_*$ only. It does not reach the field of Test 2 over $\overline{\mathbb{F}}_2$, where Lemma 9.8.13 says nothing. Section 9.20 removes this limitation for the Test 2 family: Theorems 9.20.15 and 9.20.17 hold over every algebraically closed field $k$ of characteristic $2$, in particular over $\overline{\mathbb{F}}_2$, whenever $z$ is of transcendental type over $K_0(\vartheta^\circ)$ and not dense. For $F_*$ they give a second proof of part 1 and of the equality $\delta^{ac} = 2$ in part 2 (Example 9.20.21). They do not give the claims on $\delta^*$ and on $A(U) = N(U)$. The proof in this section has not had an outside reading.
 
 This statement is not in Lean.
 
@@ -80,7 +80,7 @@ For $J = 1$ the perturbation has the exponents $\ell_n = 2 + s_n$, with $\ell_1 
 
 **Corollary 9.18.2 (the field $F_*$ lies in cell 3).** In $F_*$ put $b_N = t_2^2 + t_2 + z_N^2 + z_N \in U$. Then $(b_N)$ is a pCs in $U$ of transcendental type with the limit $t_1$, and $\nu(t_1 - b_N) = 1 + s_{N+1}$. The element $t_1$ has transcendental type over $U = k(x, t_2)$, and $\operatorname{dist}(t_1, U) = 2$. So $(t_2, t_1)$ is a good pair with $F_* = k(x, t_2, t_1)$, and $F_*$ lies in cell 3. Corollary 3.59.11 gives M($F_*$) again. This answers Question 9.8.17: yes.
 
-Status: a result of this project, relative to Theorem 9.18.1. It comes from the round 13 research notes, and the referee report on them checked it. It is condition H1 of the remarks after Theorem 9.8.15. M($F_*$) was already known (Theorem 9.8.15, part 6), so only the cell of $F_*$ changes. The proof in this section has not had an outside reading.
+Status: a result of this project, relative to Theorem 9.18.1. It comes from the round 13 research notes, and the referee report on them checked it. It is condition H1 of the remarks after Theorem 9.8.15. M($F_*$) was already known (Theorem 9.8.15, part 6), so only the cell of $F_*$ changes. Section 9.20 gives a second proof, with no use of the constants of $k_*$ in the upper bound (Theorem 9.20.17 and Example 9.20.21). The proof in this section has not had an outside reading.
 
 This statement is not in Lean.
 
@@ -382,7 +382,7 @@ We update the map of Section 9.17. The conventions are those of Section 9.17. Th
 |---|---|---|
 | (O2) | $\partial_1$ and $\partial_2$ continuous | $\delta^* = \lim_lp^{-l}\operatorname{dist}(t_1^{p^l}, U)$, nondecreasing, and $A(U) = N(U)$ if and only if this limit is $\delta^{ac}$ (Proposition 9.18.7). A gap gives an Artin-Schreier step of degree $p$ over a finite extension $N''$ of $N(U)$ that is not separable (Proposition 9.18.4). $t_1$ has algebraic type over each finite $N$ with $N(U) \subseteq N \subseteq A(U)$, and $N = h(K_0(V))$ (Lemma 9.18.10). With FIN, the type of $t_1$ changes only in the perfect hull of $A(U) \cdot U^r$ (Corollary 9.18.11), and a change of the generator $t_2$ removes the gap at the base (Remark 9.18.13, with unchecked clauses; checked in Proposition 9.19.3). The mechanism of $F_*$ (a cell 3 field) and of Test 2 does not give a gap. FIN is open. |
 | (O1-W, cont) | $\partial_1$ continuous | As in Section 9.17. The finiteness of the orbit of $t_1$ under $G_{K^*}$ is still open. |
-| Test fields | | $F_*$ lies in cell 3 (Corollary 9.18.2), so it is no test for cell 4. Whether the field of Test 2 lies in cell 4 is open, and Theorem 9.18.1 does not reach it. Question 9.8.26 is open. |
+| Test fields | | $F_*$ lies in cell 3 (Corollary 9.18.2), so it is no test for cell 4. Whether the field of Test 2 lies in cell 4 is open, and Theorem 9.18.1 does not reach it. Question 9.8.26 is open. Section 9.20: the field of Test 2 lies in cell 3 whenever $z$ is not of algebraic type over $K_0(\vartheta)$ (Corollary 9.20.19), over $\overline{\mathbb{F}}_2$ too; the rest is regime (A) (Question 9.20.33). |
 | Towers for (IT') | | Monomial twisted towers with $\mu_n < 0$ for all large $n$ need $\Lambda_n < \infty$ (Theorem 9.18.17). This excludes $\inf\beta_n > 0$ and $\beta_n$ of order $n^{-a}$ with $0 < a \le 1$ (Corollary 9.18.18). The cases with $\Lambda_n < \infty$ are open (Remark 9.18.20). |
 
 On (O2) we propose FIN at $U$ as the next target, in place of the equality $\delta^* = \delta^{ac}$ for the given generator $t_2$. By Remark 9.18.12 the equality for a fixed $t_2$ runs into the Frobenius level and the purely inseparable step. By Remark 9.18.13, FIN at $U$ is the statement that some generator has no gap at the base, and it is a question about the separable extension $A(U)/N(U)$ only. FIN is tied to (IT') through Proposition 9.16.24, so the two targets meet. We do not know whether FIN on (O2) leads to a contradiction with Definition 9.10.15.
@@ -394,7 +394,7 @@ On (O2) we propose FIN at $U$ as the next target, in place of the equality $\del
 3. Does the field of Test 2 over $\overline{\mathbb{F}}_2$ lie in cell 4? Can the method of Theorem 9.18.1 be carried over to it?
 4. Let $F$ lie in (O1-W, cont). Is the orbit of $t_1$ under $G_{K^*}$ finite?
 
-Status: open.
+Status: open. Section 9.20 answers part 3 for every $z$ that is not of algebraic type over $K_0(\vartheta)$: the field then lies in cell 3 (Corollary 9.20.19), and the method of Theorem 9.18.1 carries over in the form of Theorem 9.20.15. The rest of part 3 is regime (A) of Section 9.20, and Question 9.20.33 is its reduced form.
 
 This statement is not in Lean.
 
@@ -423,7 +423,7 @@ This statement is not in Lean.
 - It does not decide whether $\delta^* = \delta^{ac}$ on (O2), that is whether the Frobenius limit of Proposition 9.18.7 reaches $\delta^{ac}$.
 - It does not decide whether the case of Proposition 9.18.9 occurs on (O2). The referee report on the round 13 research notes claims that it does not, and we could not verify that claim.
 - It does not check that the field $F_V$ of Remark 9.18.13 meets Definition 9.1.1 and the main case of Setting S (Proposition 9.19.3 does this).
-- It does not decide whether the field of Test 2 lies in cell 4. Theorem 9.18.1 needs the Hahn data of $F_*$ with fresh coefficients, and Lemma 9.8.13 says nothing over $\overline{\mathbb{F}}_2$.
+- It does not decide whether the field of Test 2 lies in cell 4. Theorem 9.18.1 needs the Hahn data of $F_*$ with fresh coefficients, and Lemma 9.8.13 says nothing over $\overline{\mathbb{F}}_2$. Section 9.20 decides it, with the answer cell 3, whenever $z$ is not of algebraic type over $K_0(\vartheta)$ (Corollary 9.20.19).
 - It does not decide whether $\vartheta'$ has transcendental type over $K_0(z)$ in $F_*$.
 - It does not prove (IT') for any $h(k(x, u))$ with value group $\mathbb{Z}^m$. It does not exclude twisted towers with $\Lambda_n < \infty$ for each $n$, or with $\mu_n \ge 0$ for infinitely many $n$.
 - It does not identify the gap with a dependent defect in the sense of [Kuh10b].

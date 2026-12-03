@@ -373,7 +373,7 @@ So Proposition 3.59.20 extends Proposition 3.58.13, where $z$ lies in the closur
 - (b) For H2: $g$ is separable, and (K) holds, because $\nu(\vartheta - (\vartheta + 1)) = 0 < \nu(z)$. The field $E(\vartheta) = K_0(\vartheta) = K_0(w)$ has M by Proposition 3.58.9, part 4. If $z$ is a limit of a pCs in $K_0(\vartheta)$ of transcendental type, then Theorem 3.59.14 gives M($F'$) for $F' = F(\vartheta) = K_0(\vartheta, z)$. The step from M($F'$) to M($F$) is Question 3.59.15.
 - (c) If $z$ has algebraic type over $K_0(\vartheta)$, then H2 does not apply, and H1 is not known to apply. The problem repeats one level up.
 
-Status: the claims in (a) and (b) are proved by the results named in them. The question whether M($F$) holds for such $z$ is open (Question 3.59.23).
+Status: the claims in (a) and (b) are proved by the results named in them. The question whether M($F$) holds for such $z$ is open (Question 3.59.23). Section 9.20 adds the following. In (a), the lower bound $\operatorname{dist}(z, K_0(t_2)) \ge \operatorname{dist}(z, K_0(\vartheta))$ holds without the closure hypothesis (Proposition 9.20.12). Case (b) is settled directly, without Question 3.59.15: M($F$) holds, and $F$ lies in cell 3 (Theorem 9.20.17 and Corollary 9.20.19, part 3). Example 9.20.22 is an analogue of (b) over $k_*$. So the open part of Question 3.59.23 is contained in case (c) (Corollary 9.20.19).
 
 This statement is not in Lean.
 
@@ -397,7 +397,7 @@ This does not settle Question 3.59.23. We do not know an explicit $z$ outside th
 
 Here $F = E(\vartheta + z) = k(u_1, u_2, t_2, \zeta)$ is a rational function field of transcendence degree 4 over $k$. The valuation has rank one, rational rank 2 and residue field $k$, and $F$ is immediate over $K_0$. M($E$) holds, and $t_2$ has algebraic type over $E$, with $d = 2$ and $\delta = -1$ (Example 3.59.18).
 
-Status: open. The answer is yes when $\vartheta$ lies in the closure of $K_0(z)$ or has a transcendental approximation type over $K_0(z)$ (Proposition 3.59.22). A positive answer for all such $z$ would not prove local uniformization in dimension 4. It would remove one explicit family of obstructions.
+Status: open. The answer is yes when $\vartheta$ lies in the closure of $K_0(z)$ or has a transcendental approximation type over $K_0(z)$ (Proposition 3.59.22). Section 9.20 shows that the answer is yes whenever $z$ is of transcendental type over $K_0(\vartheta)$ (Corollary 9.20.19). So the question is open only in a part of case (c) of Example 3.59.21. The answer is yes for all $z$ if $h(K_0(\vartheta))$ has no immediate algebraic extension outside its completion (Proposition 9.20.24 and Question 9.20.33). A positive answer for all such $z$ would not prove local uniformization in dimension 4. It would remove one explicit family of obstructions.
 
 This statement is not in Lean.
 

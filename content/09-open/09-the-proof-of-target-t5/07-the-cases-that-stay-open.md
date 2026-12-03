@@ -115,7 +115,7 @@ Let $\mathcal{O}$ be the valuation ring of $K_0$. For $\varphi = \sum_i\varphi_i
 
 **Question 9.7.7 (Q-a in the simultaneous total gap).** Is there $z$ as in (Q-a) such that $\vartheta$ is in the total gap at $\zeta$ and at each $r_\varphi$, and case 7 of Theorem 9.7.2 applies to none of $t_2$ and the $r_\varphi$? For such $z$, does M($F$) hold?
 
-Status: open.
+Status: open in this section. Section 9.20 answers it: (Q-a) never holds (Corollary 9.20.20), so no such $z$ exists, and the question is vacuous.
 
 This statement is not in Lean.
 
@@ -204,7 +204,7 @@ The first open dimension is $\operatorname{trdeg}_kF = 4$, that is $m = 2$. For 
 | cell 4, descent with a finite distance to $B^{ac}$ | proved | Theorem P (Theorem 9.4.6) |
 | cell 4, inside the closure of one $K_0(V)$ | proved | Theorem 3.57.5, Corollary 3.57.6 |
 | cell 4, the finite gap; the descents from the H2 field | proved | Sections 9.4 and 9.5 |
-| Question 3.59.23 | proved in the cases of Proposition 3.59.22 and two cases of Section 9.5; open in (Q-a) and (Q-b) | Questions 9.7.7, 9.7.8 |
+| Question 3.59.23 | proved in the cases of Proposition 3.59.22 and two cases of Section 9.5, and whenever $z$ is of transcendental type over $K_0(\vartheta)$ (Corollary 9.20.19); (Q-a) is empty (Corollary 9.20.20); open only in part of (Q-b) | Questions 9.7.7, 9.7.8, 9.20.33 |
 | cell 4, $F$ algebraic over the closure $L_u$ of one $K_0(u)$, separable or not | proved | Theorem 9.10.9 |
 | cell 4 outside the class (O) | proved; M on (O) is open | Theorem 9.10.16, Question 9.10.17 |
 | cell 4 with an exchange pair | proved; in Lean too | Corollary 9.4.23 |
