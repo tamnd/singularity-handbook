@@ -10,7 +10,7 @@ reviewed_by: []
 
 This section is a guide for a student who wants to read the Lean proof of Target T8. The Lean work is in the repository tamnd/singularity-lean, and its plan is the milestone tamnd/singularity-lean#686. For each statement of Sections 12.1 to 12.8, a table gives the Lean name, the file and the status. Then we read one Lean statement line by line, we describe the order of the Lean work, and we list what is still open.
 
-The tables describe the branch `main` of tamnd/singularity-lean at commit d26e394 (4 December 2026), after the pull requests #733 (boxes E5 and E7), #752 (box A1), #756 (box D1), #758 (box D3), #761 (box E9), #762 (box C2), #765 (box A1n) and #792 (box S5a). The pull requests #776, #781, #784, #788, #790 and #795 prove parts of box S5b (Section 12.14). Work in a pull request that is not merged is not on `main`. For such work we give the box of #686 and no Lean name, because the names can still change. A name that is planned and not on `main` is marked as planned.
+The tables describe the branch `main` of tamnd/singularity-lean at commit d26e394 (4 December 2026), after the pull requests #733 (boxes E5 and E7), #752 (box A1), #756 (box D1), #758 (box D3), #761 (box E9), #762 (box C2), #765 (box A1n) and #792 (box S5a). The pull requests #776, #781, #784, #788, #790, #795 and #801 prove parts of box S5b (Section 12.14). Work in a pull request that is not merged is not on `main`. For such work we give the box of #686 and no Lean name, because the names can still change. A name that is planned and not on `main` is marked as planned.
 
 ### The models in Lean
 

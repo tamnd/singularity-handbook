@@ -12,6 +12,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 - Volume 4, Theorem 1.2.2, Lemma 1.2.3 and Theorem 1.2.4: the Lean lines now name `Singularity.isFinite_normalization_of_locallyOfFiniteType` (part 1 of Theorem 1.2.2 for an integral scheme), `Singularity.finite_isClosed_of_ringKrullDim_stalk_eq_two` and `Singularity.finite_isClosed_compl_regularLocus` (for Noetherian schemes, from tamnd/singularity-lean#745). The section now describes the normalization as a relative normalization, gives the full proof of part 1 of Theorem 1.2.2, explains why Lemma 1.2.3 needs no bound on $\dim X$, and adds a worked example and Exercises 5 and 6. Part 2 of Theorem 1.2.2 and the openness of $\operatorname{Reg}(X)$ for excellent surfaces are still not in Lean.
 - Volume 9, Part 12: Section 12.14 and the table of Section 12.9 name the Lean proof that the scheme of a Zariski model is a separated integral variety with function field $K$ (tamnd/singularity-lean#795, part of box S5b). Part 2 of Proposition 12.14.3 is now formal for finitely generated charts.
+- Volume 9, Part 12: Section 12.14 and the table of Section 12.9 name the Lean proof that the scheme of a Zariski model is proper over $k$ if and only if the model is complete (tamnd/singularity-lean#801, part of box S5b).
 
 ## [0.12.2] - 2026-12-04
 
