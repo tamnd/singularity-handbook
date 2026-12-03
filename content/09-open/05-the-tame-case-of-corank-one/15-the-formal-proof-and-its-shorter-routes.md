@@ -12,7 +12,7 @@ This section describes the Lean proof of Theorem 5.1.1 in the project tamnd/sing
 
 ### Conventions
 
-Lean writes valuations multiplicatively, and a smaller value means a nearer point. We translate each Lean statement into the additive valuation $\nu$ of this chapter. So a greatest lower bound in Lean is a supremum here. Each module is the file `Singularity/Valuation/<Module>.lean` of tamnd/singularity-lean, and we write a Lean name without the prefix `Singularity.`. A number like #631 is a pull request of tamnd/singularity-lean. "In main" means the commit 4ba8297 of the branch main (after #644). The last change to the modules of Target T2 before this commit is #643. In Lean the function field is called $K$ and the number of monomials is called $r$. In this section they are the field $F$ and the number $m$ of Theorem 5.1.1.
+Lean writes valuations multiplicatively, and a smaller value means a nearer point. We translate each Lean statement into the additive valuation $\nu$ of this chapter. So a greatest lower bound in Lean is a supremum here. Each module is the file `Singularity/Valuation/<Module>.lean` of tamnd/singularity-lean, and we write a Lean name without the prefix `Singularity.`. A number like #631 is a pull request of tamnd/singularity-lean. "In main" means the commit 8b96021 of the branch main (after #672). In Lean the function field is called $K$ and the number of monomials is called $r$. In this section they are the field $F$ and the number $m$ of Theorem 5.1.1.
 
 We use the setting of Section 5.4. So $G = \Gamma_F$, the values $g_i = \nu(x_i)$ form a basis of $G/pG$ over $\mathbb{F}_p$, $\Gamma = \bigoplus_i\mathbb{Z}g_i$, $\varphi \colon G \to (F^h)^\times$ is the map of Lemma 3.55.11 with $x^g = \varphi(g)$, and $B = K_G^h$. Let $n_0 \ge 1$ be prime to $p$, let $G' = n_0^{-1}G$, and let $\varphi'$ extend $\varphi$ to $G'$ as in Lemma 5.4.1. We write $x^{g'} = \varphi'(g')$ for $g' \in G'$, $K' = K_{G'}^h$ and $M = F^h(x^{G'})$. Lean writes $\psi(u) = x^{u/n_0}$ for $u \in G$. So $\psi(u)^{n_0} = \varphi(u)$, and the field $K'$ is `unionBase k W ψ` in Lean. The map $g' \mapsto \nu(x^{g'}) = g'$ is injective. So a finite sum $\sum_gc_gx^g$ with $c_g \in k$ and pairwise distinct $g \in G'$ has the value $\min\{g : c_g \ne 0\}$ (Lemma 5.4.1, part 2, and Lemma 5.7.12, part 1). We call this fact (V). Let $\Lambda = k[x^{G'}]$ be the ring of these finite sums. A sum is *odd* if none of its exponents lies in $pG'$ (Section 5.7).
 
@@ -32,13 +32,13 @@ An element $w \in \Omega$ has the *support* $(a_n, c_n)_{n \ge 1}$ (`T2Assembly.
 | B3 | `CompleteChoice` | Lemma 3.55.18, the first part of the proof of Proposition 3.55.19, Theorem 5.8.3, part 1 | proved for $p$ prime | `T2SupportChoice.completeChoice_holds` (#642), from `T2SupportChoice.supportChoice_holds` (#642) and `T2CompleteChoice.completeChoice_of_supportChoice` with `T2CompleteChoice.le_henselization_of_closure_eq_top` (#629) |
 | B4 | `CompleteSupport` | Lemma 3.55.15, part 4 | proved | `T2SupportSequence.completeSupport_holds` (#607) |
 | B5 | `ChainExists` | Proposition 5.4.10 | proved for $p$ prime | `T2ChainExists.chainExists_holds` (#645), with `exists_root_hom` for the root monomials $\psi$ and `exists_sum_of_mem_sup` and `exists_max` for the coset decomposition of Lemma 5.4.5; the induction of step (f) is `T2Assembly.exists_coordinate_of_chain` |
-| B6 | `DefectStep` | Proposition 5.4.9 | reduced to `CaseOneDichotomy` | `T2DominanceAtValue.defectStep_of_caseOne`, with `T2DefectStep.defectStep_of_cases` (#625), `T2Dominance.caseTwoOffValue_holds` (#635) and `T2DominanceAtValue.dominanceAtValue_holds` (#641) |
+| B6 | `DefectStep` | Proposition 5.4.9 | proved | `T2CaseOneIrrational.defectStep_holds` (#672), from `T2CaseOneIrrational.caseOneDichotomy_holds` (Theorem 5.16.10) and `T2DominanceAtValue.defectStep_of_caseOne`, with `T2DefectStep.defectStep_of_cases` (#625), `T2Dominance.caseTwoOffValue_holds` (#635) and `T2DominanceAtValue.dominanceAtValue_holds` (#641) |
 | B7 | `TameDescent` | Proposition 5.4.12 with Lemma 5.4.11 | proved for $p$ prime | `T2ConjugateSwap.tameDescent_holds` (#637), from `T2TameDescent.tameDescent_of_prime` (#632), `T2ConjugateSwap.conjugateApproximation_holds` and `T2ConjugateSwap.swapCoordinate_holds` |
 | B8 | `SupportSequence` | Lemma 5.5.1, part 2 | proved | `T2SupportSequence.supportSequence_holds` (#607) |
 | B9 | `Perturbation` | Lemma 5.4.3 | proved for $p$ prime | `T2UnionPerturbation.perturbation_holds` (#615, with #606) |
 | B10 | `MonomialChange` | Theorem 5.5.3, step 2, with Lemma 5.5.2, part 3 | proved for $p$ prime | `T2SupportFiniteIndex.monomialChange_holds` and `T2SupportFiniteIndex.supportFiniteIndex_holds` (#631) |
 | B11 | `RationalSubfield` | Lemma 5.5.2, parts 1 and 2 in the form used, Theorem 5.5.3, step 4 | proved | `T2RationalSubfield.rationalSubfield_holds` (#612) |
-| B12 | `ChainM` | Lemma 5.5.6, Proposition 5.5.8 | reduced to `ChartStep` (Theorem 5.13.10, the step from level $n$ to level $n + 1$) | `T2ChainCharts.chainM_of_chartStep` (#647), with `T2ChainCharts.hasFullCharts_zero` for level $0$ and `T2KeyChain.keyChain_holds` (#643); also `T2KeyChain.chainM_of_chainStates` |
+| B12 | `ChainM` | Lemma 5.5.6, Proposition 5.5.8 | reduced to `MonomialTransform` (Lemma 5.13.7) | `T2ChartStep.chainM_of_monomialTransform` (#664), which is `T2ChainCharts.chainM_of_chartStep` (#647) with `T2ChartStep.chartStep_of_monomialTransform`; also `T2ChainCharts.hasFullCharts_zero` for level $0$ and `T2KeyChain.keyChain_holds` (#643) |
 | B13 | `FiniteChainM` | Proposition 5.9.2, Lemma 5.9.3 | proved for each prime $p$ | `T2FiniteChainM.finiteChainM_holds_of_prime` (#610) |
 | B14 | `Transfer` | Theorem 5.10.3 | proved | `T2Transfer.transfer_holds` (#602) |
 
@@ -145,7 +145,7 @@ Status: the proofs of Propositions 4.8.16 and 4.8.18, word for word, with $K'$ i
 
 *Proof.* Propositions 4.8.16 and 4.8.18 use of the base only these facts: it is algebraically maximal, $L | K'$ is immediate, and $L$ is henselian. For $K'$ the first fact is Lemma 5.15.10, part 2. If $\delta$ is not a value of $\Omega$, then part (2) of the proof of Proposition 4.8.18 gives a contradiction in the case (ii) of the dichotomy, and (iii) is not used. $\square$
 
-*Lean.* `T2DefectStep.defectStep_of_cases` (#625). With (i) and (iii) proved, `T2DominanceAtValue.defectStep_of_caseOne` gets B6 from `CaseOneDichotomy` alone.
+*Lean.* `T2DefectStep.defectStep_of_cases` (#625). With (i) and (iii) proved, `T2DominanceAtValue.defectStep_of_caseOne` gets B6 from `CaseOneDichotomy` alone. Section 5.16 proves `CaseOneDichotomy` (Theorem 5.16.10), and `T2CaseOneIrrational.defectStep_holds` (#672) then proves B6.
 
 **Lemma 5.15.10 (the union base of $G'$).**
 
@@ -240,7 +240,7 @@ The case $J \ge 2$. By Lemma 4.2.27 (read over $K'$ by Proposition 5.3.3), $J$ i
 
 *Lean.* `T2Dominance.caseTwoOffValue_holds` (#635), which is `false_of_le_one` (kernel 12). The Lean statement `CaseTwoOffValue` asks in addition that $\beta_1 + \delta > 0$ and that some $j \ge 2$ has $\beta_j + j\delta = 0$. So it is weaker than Theorem 5.15.15.
 
-**Remark 5.15.16 (what stays open in route (c)).** The dichotomy of Case 1 off the values (`T2DefectStep.CaseOneDichotomy`) is not proved in Lean. Theorem 5.15.12 uses $\delta \in G'$ to keep the base $K'$ in the tie theorem. Off the values $\delta \notin G'$, and Step 0 of Theorem 5.7.9 would change the base. So the proof of Theorem 5.15.12 does not give Case 1 off the values.
+**Remark 5.15.16 (Case 1 off the values in route (c)).** Theorem 5.15.12 uses $\delta \in G'$ to keep the base $K'$ in the tie theorem. Off the values $\delta \notin G'$, and Step 0 of Theorem 5.7.9 would change the base. So the proof of Theorem 5.15.12 does not give Case 1 off the values. Section 5.16 proves this case. A tame root change moves the base to a union base $K''$ that has $\delta$ as a value (Proposition 5.16.2), and a Bezout argument brings the tie values back to $K'$ (Theorem 5.16.4). The dichotomy `T2DefectStep.CaseOneDichotomy` is then Theorem 5.16.10, proved in Lean as `T2CaseOneIrrational.caseOneDichotomy_holds` (#672).
 
 ### Route (d): the tame descent with coset representatives
 
@@ -285,11 +285,9 @@ With Lemma 5.15.18 this gives B7: a coordinate $\theta$ of $M$ over $K'$ gives a
 
 ### What this section does not prove
 
-- Theorem 5.1.1 has no complete formal proof. The Lean theorems of Remark 5.15.1 are conditional: they assume the statements that are still open. They also assume the statement of Target T1, which is now proved in Lean for $p$ prime (#667).
-- Target T1 (B0) is proved in Lean for $p$ prime (#667, Section 4.8). The theorems of Remark 5.15.1 still take it as a hypothesis.
-- `CaseOneDichotomy` (Theorem 5.3.8, Case 1, off the values) is open in Lean. So B6 is not proved in Lean.
-- `ChartStep`, the step from level $n$ to level $n + 1$ in the proof of Theorem 5.13.10, is open in Lean. So B12 is not proved in Lean. Step (d) of that proof uses Lemma 5.13.7, the regularity of a monomial transform of a regular local ring, and its inputs from [Mat] are not in the project.
-- The union base is not proved defectless in Lean (Theorem 5.11.8).
+- Theorem 5.1.1 has no complete formal proof. The Lean theorems of Remark 5.15.1 are conditional: they assume the statements that are still open. They also take the statement of Target T1 (B0) as a hypothesis, and Target T1 is now proved in Lean for $p$ prime (#667, Section 4.8).
+- `MonomialTransform`, the regularity of a monomial transform of a regular local ring (Lemma 5.13.7), is open in Lean. So B12 is not proved in Lean: `T2ChartStep.chainM_of_monomialTransform` (#664) reduces it to this statement. The handbook proof of Lemma 5.13.7 uses inputs from [Mat] that are not in the project.
+- The union base is not proved defectless in Lean (Theorem 5.11.8). The Lean proof of B6 does not use this.
 - Several Lean theorems assume that $p$ is prime. B13 in the characteristic $0$ needs `T1CompleteCase.MonomialAlgebraicallyMaximal 0 r`, which is not proved.
 - Lean does not prove the value group equality of Lemma 5.5.2, part 2, nor the residue statement there, nor the distance formula of Proposition 5.4.12.
 - Theorem 5.15.12 does not repeat the argument of Theorem 4.4.4 at a value. It gives its inputs over $K'$ and refers to that proof.
@@ -297,11 +295,11 @@ With Lemma 5.15.18 this gives B7: a coordinate $\theta$ of $M$ over $K'$ gives a
 
 ### Status
 
-Remark 5.15.1 reports the state of the Lean project in main at commit 1bc3628 (release 0.4.112), except the row B0, which reports the state after #667. The proofs of routes (a) to (d) are results of this project, with the cited inputs named in each statement. They had no check by a reader of the project who did not write them. They follow the Lean proofs, and the Lean proofs check the formal statements named in the final remark of each proof. The translation of each Lean statement into the language of this section is ours, and it had no independent check.
+Remark 5.15.1 reports the state of the Lean project in main at commit 8b96021 (after #672). The proofs of routes (a) to (d) are results of this project, with the cited inputs named in each statement. They had no check by a reader of the project who did not write them. They follow the Lean proofs, and the Lean proofs check the formal statements named in the final remark of each proof. The translation of each Lean statement into the language of this section is ours, and it had no independent check.
 
 ### Notes and references
 
 - [Kap42] I. Kaplansky, Maximal fields with valuations, Duke Math. J. 9 (1942), 303-321. Theorem 3 gives the limit of a pseudo Cauchy sequence of transcendental type, and the best approximation of an algebraic element over an algebraically maximal field (Theorem 4.2.6).
 - [Kuh-book] F.-V. Kuhlmann, Valuation Theory, book in preparation. The fundamental inequality, henselizations and immediate extensions.
 - [Mat] H. Matsumura, Commutative Ring Theory, Cambridge University Press, 1986. Theorems 14.4, 15.1, 17.8, 23.1 and 23.7 give the flatness and regularity facts that Lemma 5.13.7 uses.
-- The formal proof: tamnd/singularity-lean, issue #580, with the pull requests #602, #606, #607, #610, #612, #615, #617, #625, #629, #631, #632, #635, #641, #642, #643, #645 and #647, and #637 for B7.
+- The formal proof: tamnd/singularity-lean, issue #580, with the pull requests #602, #606, #607, #610, #612, #615, #617, #625, #629, #631, #632, #635, #636, #638, #640, #641, #642, #643, #644, #645, #647, #653, #654, #656, #662, #664, #667 and #672, and #637 for B7. Section 5.16 describes #654, #656, #662 and #672.
