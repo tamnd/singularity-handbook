@@ -8,7 +8,7 @@ reviewed_by: []
 ---
 ## The step of algebraic type and the exchange
 
-This section studies cell 4 of Section 9.1: Setting S of Definition 3.59.1, where $t_2$ is of algebraic type over $E = k(x, t_1)$. It does not prove Target T5-R in cell 4. It proves a list of partial results, and it states each part that stays open with its exact gap. First we show that the choice of the generator $t$ of $F$ over $E$ does not matter (Proposition 9.5.1), and we give an Artin-Schreier criterion for the Krasner condition (K) of Theorem 3.59.14 (Proposition 9.5.2). Next we show that (K) is used only to put a root of $g$ into $F^h$ (Lemma 9.5.3), and we describe when such a root exists (Proposition 9.5.5). Then we give two new descents in the smallest open case, Question 3.59.23 (Propositions 9.5.6 and 9.5.7), and a family of descents from the field of condition H2 (Propositions 9.5.8 and 9.5.9). Theorem 9.5.10 shows that the form of cell 3 with one element in $F^h$ (the statement SLE of the research notes) is equivalent to its form inside $F$. The middle part of the section studies the tower of Section 3.59, which exchanges the two sides. The relative degrees $[A(U) : N(U)]$ of Section 9.7 control it, and they can be infinite if a base field has an infinite chain of immediate extensions (Proposition 9.5.11). The last part studies the gap $\operatorname{dist}(\eta, B) < \operatorname{dist}(\eta, B^{ac}) = \infty$, where Theorem 9.4.6 does not apply. Theorem 9.5.16 gives an intrinsic test for the harmless form of the gap, and Corollary 9.5.18 describes what remains. Theorem 9.5.22 collects the proved part.
+This section studies cell 4 of Section 9.1: Setting S of Definition 3.59.1, where $t_2$ is of algebraic type over $E = k(x, t_1)$. It does not prove Target T5-R in cell 4. It proves a list of partial results, and it states each part that stays open with its exact gap. First we show that the choice of the generator $t$ of $F$ over $E$ does not matter (Proposition 9.5.1), and we give an Artin-Schreier criterion for the Krasner condition (K) of Theorem 3.59.14 (Proposition 9.5.2). Next we show that (K) is used only to put a root of $g$ into $F^h$ (Lemma 9.5.3), and we describe when such a root exists (Proposition 9.5.5). Then we give two new descents in the smallest open case, Question 3.59.23 (Propositions 9.5.6 and 9.5.7), and a family of descents from the field of condition H2 (Propositions 9.5.8 and 9.5.9). Theorem 9.5.10 shows that the form of cell 3 with one element in $F^h$ (the statement SLE of the research notes) is equivalent to its form inside $F$. The middle part of the section studies the tower of Section 3.59, which exchanges the two sides. The relative degrees $[A(U) : N(U)]$ of Section 9.7 control it, and they can be infinite if a base field has an infinite chain of immediate extensions (Proposition 9.5.11). The last part studies the gap $\operatorname{dist}(\eta, B) < \operatorname{dist}(\eta, B^{ac}) = \infty$, where Theorem 9.4.6 does not apply. Theorem 9.5.16 gives an intrinsic test for the harmless form of the gap, and Corollary 9.5.18 describes what remains. Theorem 9.5.22 collects the proved part. Corollary 9.5.26 shows that T5-R follows from one statement, the weak form (SLE$_w$) of SLE in the Lean plan. This reduction is proved in Lean, and (SLE$_w$) is open.
 
 ### Setting
 
@@ -397,6 +397,32 @@ Status: elementary. We give the proof, and we do not claim that it is new.
 
 This statement is not in Lean.
 
+### T5-R from the second level exchange
+
+The Lean plan of Target T5 uses a weak form of the statement SLE. We write it (SLE$_w$). It is a statement on the data of Target T5: if $\lambda_1 < \infty$ and $t_2$ is of algebraic type over $E$, then an exchange pair $(u, v)$ exists (Definition 9.4.19). A pair of (SLE) of Theorem 9.5.10 is an exchange pair of case (a) (the remark after Definition 9.4.19). So (SLE) implies (SLE$_w$) for each field of the data of Target T5. The converse is not known. (SLE$_w$) allows case (b) of Definition 9.4.19, and it is asked only when $\lambda_1 < \infty$ and $t_2$ is of algebraic type. The next corollary shows that (SLE$_w$) is the only part of T5-R that is open.
+
+**Corollary 9.5.26 (T5-R depends only on the second level exchange).** Assume that (SLE$_w$) holds for each field of the data of Target T5. Then T5-R holds: for each field $F$ of the data of Target T5, M($F$) holds, and $\nu$ has local uniformization on $F$.
+
+Status: a result of this project; the proof in this section has not had an outside reading. It has the cited input of Proposition 9.2.1, Lemma 9.2.8, Theorem 9.3.3 and Corollary 9.4.23. It is conditional on (SLE$_w$), which is open. So it does not prove T5-R.
+
+Lean: `Singularity.T5Descent.propertyMSecondLevel_of_secondLevelExchange` and `Singularity.T5Descent.propertyMSecondLevelAlgebraic_of_secondLevelExchange`, with (SLE$_w$) as `Singularity.T5Assembly.SecondLevelExchange` (box G8 of the plan), tamnd/singularity-lean#823. The only hypothesis is (SLE$_w$). The other hypotheses of the descent are proved: `Singularity.T5Descent.t5DescentHypotheses_holds` collects box C1 (Lemma 9.2.8) and Corollaries P' and P'' of the plan (Corollaries 9.4.21 and 9.4.22). (SLE$_w$) is not proved in Lean.
+
+*Proof.* Let $F$ be a field of the data of Target T5. As $\lambda_2 < \infty$, the element $t_2$ is not dense over $E$. So the approximation type of $t_2$ over $E$ is transcendental or algebraic (Setting).
+
+Case 1: $\lambda_1 = \infty$. Proposition 9.2.1 gives M($F$). Its proof uses the exchange of the levels, Lemma 9.2.8.
+
+Case 2: $\lambda_1 < \infty$, and $t_2$ is of transcendental type over $E$. Theorem 9.3.3 gives M($F$).
+
+Case 3: $\lambda_1 < \infty$, and $t_2$ is of algebraic type over $E$. By (SLE$_w$) there is an exchange pair, and Corollary 9.4.23 gives M($F$).
+
+In each case, M($F$) gives local uniformization of $\nu$ on $F$, as in Theorem 9.3.3. $\square$
+
+The Lean proof has the same three cases. The case of algebraic type in Lean covers Cases 1 and 3, and `Singularity.T5Transcendental.propertyMSecondLevelTranscendental_holds` (tamnd/singularity-lean#678) gives Case 2. The case split is `Singularity.propertyMSecondLevel_of_cases`.
+
+The plan also has a weaker form of (SLE$_w$) for one class of fields (box G7). In this class the first exchange of a root stops at an element $\eta \in \tilde\Omega$. That is, $\eta$ is a root of a separable polynomial $g$ over $E$, the condition (K) holds for $t_2$, $g$ and $\eta$, we have $t_1 \in K_0(\eta)$, and the pair $(t_2, \eta)$ satisfies conditions 1, 3 and 4 of Definition 9.4.19. Then $F \subseteq k(x, t_2, \eta)$, which gives condition 2. The plan expects that Krasner's lemma puts $\eta$ into $F^h$ (Theorem 3.59.14, part 1), so that $(t_2, \eta)$ is an exchange pair. The Lean theorem `Singularity.T5Descent.hasPropertyM_of_oneStepCase` (tamnd/singularity-lean#823) gives M($F$) in this class from the weak form `Singularity.T5Assembly.SecondLevelExchangeOneStep`. The weak form is not proved either.
+
+So the open part of T5-R is now one statement, (SLE$_w$), with the Krasner steps G1 to G6 of the plan below it. T5-HR (boxes H1 to H8 of the plan) is a separate open part of Target T5 (Section 9.6). Target T5 is not proved.
+
 ### Exercises
 
 1. Let $g = X^p - X - b$ with $b$ in a field of characteristic $p$, and let $\eta$ be a root of $g$. Show that the roots of $g$ are $\eta + i$ with $i \in \mathbb{F}_p$. Hint: $\wp(X) = X^p - X$ is additive, and $\wp(i) = 0$ for $i \in \mathbb{F}_p$.
@@ -408,6 +434,7 @@ This statement is not in Lean.
 ### What this section does not prove
 
 - It does not prove Target T5-R in cell 4. Theorem 9.5.22 lists the cases that are proved.
+- It does not prove (SLE$_w$). Corollary 9.5.26 reduces T5-R to (SLE$_w$), and it does not prove T5-R.
 - It does not show that a polynomial of Setting S with a root in $F^h$ exists (Question 9.7.6), and it does not decide whether a root in $F^h$ is weaker than (K).
 - It does not prove (FIN) or (NAM) (Question 9.7.4). Proposition 9.5.11 is conditional on (IT'), and it does not claim that its field lies in cell 4.
 - It does not exclude the gap of Type I or of inseparable Type II (Question 9.7.5).
@@ -420,7 +447,8 @@ This statement is not in Lean.
 - Proposition 9.5.2, Lemma 9.5.3, Propositions 9.5.5 to 9.5.9, Theorem 9.5.10, Proposition 9.5.12, Lemma 9.5.14, Proposition 9.5.15, Theorem 9.5.16, Corollaries 9.5.17 and 9.5.18, Proposition 9.5.19, Theorem 9.5.20, Proposition 9.5.21 and Examples 9.5.23 and 9.5.24 are results of this project. Their proofs in this section have not had an outside reading. They rest on cited results of Sections 3.45, 3.47, 3.52, 3.57, 3.58, 3.59 and of Chapter 4 of Part 9, which are results of this project with a written proof.
 - Proposition 9.5.11 is conditional on (IT'), and Proposition 9.5.13 is conditional on (NAM).
 - Theorem 9.5.22 is a summary.
-- No statement of this section is in Lean.
+- Corollary 9.5.26 is a result of this project. It is conditional on (SLE$_w$), which is open.
+- Corollary 9.5.26 is in Lean, in the form `Singularity.T5Descent.propertyMSecondLevel_of_secondLevelExchange` (tamnd/singularity-lean#823). No other statement of this section is in Lean.
 - No outside expert has read this section.
 
 ### Notes and references

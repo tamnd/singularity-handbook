@@ -9,6 +9,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 ### Added
 
 - Volume 9, Chapter 14 (The proof of Target T0): Theorem 14.1.9, the sharp main theorem. The wild part of kernel K2 (Target T3), K3, G(p) and P(p) give $\mathrm{Res}(p, 4)$. Theorem 14.4.16, Proposition 14.4.17, Corollary 14.5.23 and Example 14.8.8 are new, and the ledger of Section 14.8 records the fields of `T0KernelsFourSharp` (tamnd/singularity-lean#804) with their states (#884).
+- Volume 9, Chapter 9 (The proof of Target T5): the proofs of box C1 and of Corollaries P' and P'' of the Lean plan. Lemma 9.2.8 (the exchange of the levels) is box C1. Definition 9.4.19 (an exchange pair), Lemma 9.4.20 (the exchange of a transcendence basis), Corollaries 9.4.21 and 9.4.22 (P' and P'') and Corollary 9.4.23 (an exchange pair gives M($F$)) write the descent of the Lean plan for graduate students. Corollaries 9.5.26 and 9.7.12 show that T5-R depends only on the second level exchange SLE, which is open (tamnd/singularity-lean#819, #823).
 
 ### Changed
 
@@ -17,6 +18,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 - Volume 9, Theorem 3.47.2, Corollary 3.59.11 and Chapter 9 name the Lean proofs of Target T4 and of the transcendental case of Target T5 (tamnd/singularity-lean#805). Section 7.11 uses the citation keys HP19a and HP19b of the map (#884).
 - Volume 9, Chapters 13 and 14, and Sections 2.7 and 3.43: the Lean lines follow the boxes B7, A4, A7, B9 and A6 of Target T6 (tamnd/singularity-lean#738, #808, #810). The cell $(n, 0)$ over a perfect field follows from the cited theorem [KK05] in Lean. The finitely generated part of the cell $(3, 1)$ is Target T1, and Target T3 alone gives K2 in Lean. The final forms `T6Proof.localUniformizationAlgClosedFour_of_cellTable` and `T6Proof.localUniformizationFour_of_cellTable` have no hypotheses `hred` and `hT1`, and arrow (a) over one field is `T6Proof.rankOneReductionOverField_four`. Section 13.12 updates its box list, its table, Remark 13.12.14, Exercises 1 and 8 and its Status. K2, K3 and the ground field step stay open, so local uniformization in characteristic $p$ in dimension 4 is not proved.
 - Volume 9, Sections 2.8 and 11.2, 11.4 to 11.10, and the introduction of Chapter 11: the Lean lines and the Lean status now follow tamnd/singularity-lean#755, #757, #783, #787 and #813. The mathematics does not change.
+- Volume 9, Chapter 9 and Sections 14.1 and 14.8: the Lean lines and the Lean status of Target T5 follow tamnd/singularity-lean#819 and #823. Proposition 9.2.1 names `T5ExchangeOfLevels.hasPropertyM_of_not_hasFiniteDistance`, Lemma 9.4.5 names `T5Perturb.hasPropertyM_of_algEquiv`, and Remark 9.1.7 and the introduction of Chapter 9 say that T5-R follows from SLE alone in Lean. SLE and T5-HR stay open, and Target T5 is not proved. The status page of Volume 0 records the same state.
 
 ## [0.12.6] - 2026-12-04
 

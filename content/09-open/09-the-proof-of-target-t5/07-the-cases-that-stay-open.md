@@ -8,9 +8,9 @@ reviewed_by: []
 ---
 ## The cases that stay open
 
-This section ends the chapter. It collects what Sections 9.2 to 9.6 prove about Target T5, and it states each open part exactly. For T5-R the open part is a part of cell 4, the step of algebraic type with no good pair of generators. Sections 9.4 and 9.5 reduce it to a short list of questions: the finiteness of certain relative algebraic closures and the non-maximality statement (NAM), the infinite form of the gap, the existence of a polynomial of Setting S with a root in the henselization, the two remaining parts of the smallest open case, and the compositum of the two first level fields. For T5-HR the open part is the dominant index theorem at the second level, the obstructions of Section 9.6, and the purely inseparable step of Section 3.60. We relate these questions to the open problems of Kuhlmann in Section 2.6, and we end with an exact account of dimension four.
+This section ends the chapter. It collects what Sections 9.2 to 9.6 prove about Target T5, and it states each open part exactly. For T5-R the open part is a part of cell 4, the step of algebraic type with no good pair of generators. Sections 9.4 and 9.5 reduce it to a short list of questions: the finiteness of certain relative algebraic closures and the non-maximality statement (NAM), the infinite form of the gap, the existence of a polynomial of Setting S with a root in the henselization, the two remaining parts of the smallest open case, and the compositum of the two first level fields. For T5-HR the open part is the dominant index theorem at the second level, the obstructions of Section 9.6, and the purely inseparable step of Section 3.60. We relate these questions to the open problems of Kuhlmann in Section 2.6. In Lean, T5-R depends only on (SLE$_w$) (Corollary 9.7.12), and T5-HR stays open. We end with an exact account of dimension four.
 
-The section proves one new statement, Proposition 9.7.1, and one elementary lemma, Lemma 9.7.3. The other statements are questions, or summaries of results that are proved in other sections. No statement of this section is in Lean.
+The section proves one new statement, Proposition 9.7.1, and one elementary lemma, Lemma 9.7.3. The other statements are questions, or summaries of results that are proved in other sections. Corollary 9.7.12 records the state of T5-R in Lean: T5-R follows from the weak form (SLE$_w$) of the statement SLE alone, and (SLE$_w$) is open. Corollary 9.7.12 is the only statement of this section that is in Lean.
 
 ### Setting
 
@@ -177,6 +177,20 @@ Section 9.6 proves T5-HR for two kinds of defect steps over $N_2$ (Proposition 9
 
 This statement is not in Lean.
 
+### The open part of T5-R in Lean
+
+The Lean work on Target T5 reduces T5-R to one statement. Box C1 (Lemma 9.2.8), Corollaries P' and P'' of the plan (Corollaries 9.4.21 and 9.4.22) and the descent of Corollary 9.4.23 are proved in Lean. What remains is the weak form (SLE$_w$) of the statement SLE (Section 9.5): in the data of Target T5 with $\lambda_1 < \infty$ and $t_2$ of algebraic type over $E$, an exchange pair exists (Definition 9.4.19).
+
+**Corollary 9.7.12 (the open part of T5-R is one statement).** If (SLE$_w$) holds for each field of the data of Target T5, then T5-R holds. In each field $F$ of cell 4 with no exchange pair, M($F$) is open.
+
+Status: a result of this project, with the cited input of Corollaries 9.4.23 and 9.5.26. It is conditional on (SLE$_w$), which is open. So it does not prove T5-R.
+
+Lean: `Singularity.T5Descent.propertyMSecondLevel_of_secondLevelExchange`, tamnd/singularity-lean#823. The hypothesis is `Singularity.T5Assembly.SecondLevelExchange` (box G8 of the plan), and it is not proved.
+
+*Proof.* The first sentence is Corollary 9.5.26. For the second sentence, let $F$ be a field of cell 4. Cell 4 needs $\lambda_1 < \infty$ (Section 9.1), and $t_2$ is of algebraic type over $E$. If an exchange pair exists for $F$, then Corollary 9.4.23 gives M($F$). If no exchange pair exists, no result of this chapter gives M($F$) in general, and Questions 9.7.4 to 9.7.10 describe what is missing. $\square$
+
+So the questions of this section on T5-R are now questions on (SLE$_w$). Each of them asks for an exchange pair, or for a descent where no exchange pair is known. In the Lean plan (SLE$_w$) is box G8, and the Krasner steps G1 to G6 lie below it. The weak form of box G7 (Section 9.5) is also open. T5-HR (boxes H1 to H8 of the plan) does not depend on (SLE$_w$), and it stays open. So Target T5 is not proved, and $\mathrm{Res}(p, 4)$ stays open.
+
 ### Dimension four
 
 The first open dimension is $\operatorname{trdeg}_kF = 4$, that is $m = 2$. For $m = 1$ the data force $\lambda_1 = \lambda_2 = \infty$, and T5-R is empty (Theorem 9.2.4). For $m = 2$ the account is this.
@@ -193,7 +207,8 @@ The first open dimension is $\operatorname{trdeg}_kF = 4$, that is $m = 2$. For 
 | Question 3.59.23 | proved in the cases of Proposition 3.59.22 and two cases of Section 9.5; open in (Q-a) and (Q-b) | Questions 9.7.7, 9.7.8 |
 | cell 4, $F$ algebraic over the closure $L_u$ of one $K_0(u)$, separable or not | proved | Theorem 9.10.9 |
 | cell 4 outside the class (O) | proved; M on (O) is open | Theorem 9.10.16, Question 9.10.17 |
-| cell 4 in general | open | Questions 9.7.4 to 9.7.10 |
+| cell 4 with an exchange pair | proved; in Lean too | Corollary 9.4.23 |
+| cell 4 in general | open; T5-R follows from (SLE$_w$) alone, in Lean too | Questions 9.7.4 to 9.7.10, Corollary 9.7.12 |
 | T5-HR | proved for the steps of Proposition 9.6.10, for Example 9.6.19, and for the steps of Propositions 3.60.17 and 3.60.24; open in general | Section 9.6 |
 
 The chapter does not prove T5-R for $m = 2$, and it does not prove T5-HR for $m = 2$. It does not prove local uniformization in characteristic $p$ in dimension 4 or more, and it does not prove the open problem $\mathrm{Res}(p, 4)$ of this volume.
@@ -210,6 +225,7 @@ The chapter does not prove T5-R for $m = 2$, and it does not prove T5-HR for $m 
 ### What this section does not prove
 
 - It does not prove T5-R in cell 4, and it does not prove any of Questions 9.7.4 to 9.7.10.
+- It does not prove (SLE$_w$). Corollary 9.7.12 is conditional on it.
 - It does not prove T5-HR in any cell beyond the cases of Section 9.6 and Section 3.60.
 - It does not prove (FIN) or (NAM), and it does not construct data in cell 4 with an infinite relative degree.
 - It does not decide whether the gap can be infinite (Question 9.7.5).
@@ -223,7 +239,8 @@ The chapter does not prove T5-R for $m = 2$, and it does not prove T5-HR for $m 
 - Lemma 9.7.3, parts 1 to 3, is elementary. Part 4 rests on the result of Sections 9.4 and 9.5 on the henselization.
 - Questions 9.7.4 to 9.7.10 are open.
 - Remark 9.7.11 compares this chapter with the problems of Section 2.6. It proves no new theorem.
-- None of these statements is in Lean.
+- Corollary 9.7.12 is conditional on (SLE$_w$), which is open. It is in Lean as `Singularity.T5Descent.propertyMSecondLevel_of_secondLevelExchange` (tamnd/singularity-lean#823).
+- No other statement of this section is in Lean.
 - No outside expert has read this section.
 
 ### Notes and references

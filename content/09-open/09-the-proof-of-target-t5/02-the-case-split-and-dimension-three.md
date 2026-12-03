@@ -8,7 +8,7 @@ reviewed_by: []
 ---
 ## The case split and dimension three
 
-This section proves Target T5-R in cell 1 and treats the case $m = 1$. In cell 1 the element $t_1$ lies in the closure of $K_0$. Then the smaller field $K_0(t_2)$ is dense in $F$, and the property M goes up from $K_0(t_2)$ to $F$ by Proposition 3.45.10 (Proposition 9.2.1). Target T4 is not needed for this, and it gives a second proof. Then we show a simple fact on immediate extensions: the set of distances has no largest element, and over a discrete value group the distance is infinite (Lemma 9.2.2). An infinite distance gives a transcendental approximation type (Proposition 9.2.3). For $m = 1$ these facts show that both distances are infinite. So the hypothesis $\lambda_2 < \infty$ of T5-R is never met for $m = 1$, and M($F$) holds by an elementary argument (Theorem 9.2.4). Two examples in characteristic 3 and 2 show the computations.
+This section proves Target T5-R in cell 1 and treats the case $m = 1$. In cell 1 the element $t_1$ lies in the closure of $K_0$. Then the smaller field $K_0(t_2)$ is dense in $F$, and the property M goes up from $K_0(t_2)$ to $F$ by Proposition 3.45.10 (Proposition 9.2.1). Target T4 is not needed for this, and it gives a second proof. Then we show a simple fact on immediate extensions: the set of distances has no largest element, and over a discrete value group the distance is infinite (Lemma 9.2.2). An infinite distance gives a transcendental approximation type (Proposition 9.2.3). For $m = 1$ these facts show that both distances are infinite. So the hypothesis $\lambda_2 < \infty$ of T5-R is never met for $m = 1$, and M($F$) holds by an elementary argument (Theorem 9.2.4). Two examples in characteristic 3 and 2 show the computations. The last part gives a complete elementary proof of the step that makes $K_0(t_2)$ dense in $F$, the exchange of the levels (Lemma 9.2.8). This step is proved in Lean.
 
 ### Setting
 
@@ -26,7 +26,7 @@ We keep the setting of Section 9.1 and the data of Target T5 (Definition 9.1.1),
 
 Status: a result of this project; the proof in this section has not had an outside reading. It has the cited input of Theorem 3.47.2, part 3, through part 3. The proof of part 4 does not use Target T4.
 
-Lean: `Singularity.PropertyMCompleteFirstLevel`, proved for each prime $p$ by `Singularity.T4Final.propertyMCompleteFirstLevel_holds` (tamnd/singularity-lean#777). It is Target T4 in the form with the element of the first level in $F$, and it is the input of the second proof in part 5. Parts 1 to 4 are not in Lean.
+Lean: `Singularity.PropertyMCompleteFirstLevel`, proved for each prime $p$ by `Singularity.T4Final.propertyMCompleteFirstLevel_holds` (tamnd/singularity-lean#777). It is Target T4 in the form with the element of the first level in $F$, and it is the input of the second proof in part 5. Part 1 and the data of Target T4 in part 5 are box C1, proved by `Singularity.T5ExchangeOfLevels.exchangeOfLevels_holds` (tamnd/singularity-lean#819, Lemma 9.2.8). The conclusion M($F$) of part 4 is `Singularity.T5ExchangeOfLevels.hasPropertyM_of_not_hasFiniteDistance` (tamnd/singularity-lean#819), in the data of T5-R, that is with $\lambda_2 < \infty$. Its proof follows the first proof of part 4, through Theorem 3.47.2 and Proposition 3.45.10, and it does not use Target T4. Parts 2 and 3 are not in Lean as separate statements.
 
 *Proof.* (1) By Lemma 3.57.1, part 4, $\lambda_1 = \infty$ gives $t_1 \in \bar K_0$. The closure $C$ of $K_0(t_2)$ is a subfield of $\hat F$ (Lemma 3.57.1, part 1). It contains $K_0$, so it contains $\bar K_0$ and $t_1$. It contains $t_2$. So it contains $F = K_0(t_1, t_2)$. So for each $y \in F$ and each real number $\gamma$ there is $c \in K_0(t_2)$ with $\nu(y - c) > \gamma$, and $K_0(t_2)$ is dense in $F$ (Definition 3.45.4).
 
@@ -137,6 +137,51 @@ This statement is not in Lean.
 
 Section 9.3 comes back to this field (Example 9.3.8). There we see that $t_2 = w$ has a transcendental approximation type over $E$, so the field lies in cell 2 too.
 
+### The exchange of the levels
+
+The proof of Proposition 9.2.1, part 1, cites Lemma 3.57.1 for the closure. The research plan of the target calls this step the exchange of the levels (box C1): when $\lambda_1 = \infty$, the element $t_2$ of the second level takes the role of the element of the first level, and the data of Target T4 hold for $(x, t_2)$. The next lemma gives a complete proof of this step. It uses only the definitions and the strict triangle inequality, and it works inside $F$, with no completion. This is also the form of the Lean proof.
+
+For a subfield $L$ of $F$ we write $\operatorname{cl}(L)$ for the set of the $y \in F$ with this property: for each real number $\gamma$ there is $c \in L$ with $\nu(y - c) > \gamma$. So $\operatorname{cl}(L) = \bar L \cap F$. For $t \in F$ we write $\operatorname{dist}(t, L) = \sup_{c \in L}\nu(t - c)$, in $\mathbb{R} \cup \{\infty\}$, as in the Setting. So $\lambda_1 = \operatorname{dist}(t_1, K_0)$.
+
+**Lemma 9.2.8 (the exchange of the levels).** Assume the data of Target T5.
+
+1. For each subfield $L$ of $F$ the set $\operatorname{cl}(L)$ is a subfield of $F$ that contains $L$. If $L \subseteq L'$, then $\operatorname{cl}(L) \subseteq \operatorname{cl}(L')$.
+2. Let $L$ be a subfield of $F$, and let $t \in F$. Then $\operatorname{dist}(t, L) = \infty$ if and only if $t \in \operatorname{cl}(L)$. In this case $L(t) \subseteq \operatorname{cl}(L)$.
+3. Each field $L$ with $K_0 \subseteq L \subseteq F$ is immediate over $K_0$. In detail: for each $z \in F^\times$ there is $c \in K_0$ with $\nu(c) = \nu(z)$, and for each $z \in F$ with $\nu(z) = 0$ there is $c \in K_0$ with $\nu(z - c) > 0$.
+4. If $\lambda_1 = \infty$, then $E = K_0(t_1) \subseteq \operatorname{cl}(K_0)$.
+5. If $\lambda_1 = \infty$, then $\operatorname{cl}(K_0(t_2)) = F$. So $K_0(t_2)$ is dense in $F$.
+6. If $\lambda_1 = \infty$, then the hypotheses of Corollary 8.1.3 hold with $s = 2$ and with $t_2$ in the role of $t_1$. So the data of Target T4 hold for $(x, t_2)$, and Corollary 8.1.3 gives M($F$).
+
+Status: elementary. Parts 1 and 2 are Lemma 3.57.1, parts 1 and 4, for the elements of $F$, and part 3 is Lemma 9.1.2, part 4. We give the proof, and we do not claim that it is new. The proof in this section has not had an outside reading.
+
+Lean: parts 4 to 6 are the named statement `Singularity.T5Assembly.ExchangeOfLevels`, proved for each $p$ with no hypothesis by `Singularity.T5ExchangeOfLevels.exchangeOfLevels_holds` (tamnd/singularity-lean#819, box C1). Its conclusion is `Singularity.IsCompleteOverFirstLevel` for $(x, t_2)$, which is the hypothesis of Corollary 8.1.3. The closure of part 1 is `Singularity.T1CompleteCase.limits`, with `Singularity.T5ExchangeOfLevels.limits_mono`. Part 2 is `Singularity.T5ExchangeOfLevels.not_hasFiniteDistance_iff` and `Singularity.T5ExchangeOfLevels.adjoin_insert_le_limits`. Part 3 is `Singularity.T5ExchangeOfLevels.isImmediateOver_trans` and `Singularity.T5ExchangeOfLevels.isImmediateOver_mono`. Part 5 and part 6 are `Singularity.T5ExchangeOfLevels.isCompleteOverFirstLevel_of_not_hasFiniteDistance`. The Lean statement asks the data of T5-R, so also $\lambda_2 < \infty$. The Lean proof does not use $\lambda_2 < \infty$, the transcendence of $t_1$ and $t_2$, the rank one, that $p$ is prime or that $k$ is algebraically closed.
+
+*Proof.* (1) The set $\operatorname{cl}(L)$ contains $L$: for $y \in L$ take $c = y$, and then $\nu(y - c) = \infty$. Let $y, y' \in \operatorname{cl}(L)$, and let $\gamma$ be a real number.
+
+Sums. Take $c, c' \in L$ with $\nu(y - c) > \gamma$ and $\nu(y' - c') > \gamma$. Then $\nu((y \pm y') - (c \pm c')) \ge \min(\nu(y - c), \nu(y' - c')) > \gamma$, and $c \pm c' \in L$. So $y \pm y' \in \operatorname{cl}(L)$.
+
+Products. If $y = 0$ or $y' = 0$, then $yy' = 0 \in L$. Let $y, y' \ne 0$. Take $c' \in L$ with $\nu(y' - c') > \max(\nu(y'), \gamma - \nu(y))$. Then $\nu(c') = \nu(y')$, by the strict triangle inequality. Take $c \in L$ with $\nu(y - c) > \gamma - \nu(y')$. Then
+$$yy' - cc' = y(y' - c') + c'(y - c).$$
+The first term has the value $\nu(y) + \nu(y' - c') > \gamma$. The second term has the value $\nu(y') + \nu(y - c) > \gamma$. So $\nu(yy' - cc') > \gamma$, and $cc' \in L$. So $yy' \in \operatorname{cl}(L)$.
+
+Inverses. Let $y \ne 0$. Take $c \in L$ with $\nu(y - c) > \max(\nu(y), \gamma + 2\nu(y))$. Then $\nu(c) = \nu(y)$, so $c \ne 0$ and $1/c \in L$. Also
+$$\frac1y - \frac1c = \frac{c - y}{yc},$$
+and this has the value $\nu(y - c) - 2\nu(y) > \gamma$. So $1/y \in \operatorname{cl}(L)$.
+
+So $\operatorname{cl}(L)$ is a subfield of $F$. If $L \subseteq L'$, then each $c \in L$ that the definition asks for lies in $L'$. So $\operatorname{cl}(L) \subseteq \operatorname{cl}(L')$.
+
+(2) The supremum of a set of real numbers and $\infty$ is $\infty$ exactly when the set has an element larger than each real number $\gamma$. For the set $\nu(t - L)$ this is the definition of $t \in \operatorname{cl}(L)$. If $t \in \operatorname{cl}(L)$, then $\operatorname{cl}(L)$ is a field that contains $L$ and $t$, by part 1. So it contains $L(t)$.
+
+(3) Let $z \in F^\times$. The extension $F/E$ is immediate (Definition 9.1.1, part 4), so there is $c_1 \in E$ with $\nu(c_1) = \nu(z)$. The extension $E/K_0$ is immediate (part 3 of the definition), so there is $c \in K_0$ with $\nu(c) = \nu(c_1) = \nu(z)$. Now let $\nu(z) = 0$. There is $c_1 \in E$ with $\nu(z - c_1) > 0$, because $F$ and $E$ have the same residue field. Then $\nu(c_1) = 0$, so there is $c \in K_0$ with $\nu(c_1 - c) > 0$. So $\nu(z - c) \ge \min(\nu(z - c_1), \nu(c_1 - c)) > 0$. Thus $F$ and $K_0$ have the same value group and the same residue field. Let $K_0 \subseteq L \subseteq F$. The value group of $L$ lies between those of $K_0$ and $F$, and so does its residue field. So $L/K_0$ is immediate.
+
+(4) By part 2 with $L = K_0$ and $t = t_1$, $\lambda_1 = \infty$ gives $t_1 \in \operatorname{cl}(K_0)$ and $E = K_0(t_1) \subseteq \operatorname{cl}(K_0)$.
+
+(5) Put $L = K_0(t_2)$. By part 1, $\operatorname{cl}(L)$ is a field, and it contains $\operatorname{cl}(K_0)$, because $K_0 \subseteq L$. By part 4 it contains $t_1$. It contains $x_1, \dots, x_m$ and $t_2$, because they lie in $L$. So it contains $k(x, t_1, t_2) = F$. Thus for each $y \in F$ and each real number $\gamma$ there is $c \in K_0(t_2)$ with $\nu(y - c) > \gamma$. This says that $K_0(t_2)$ is dense in $F$ (Definition 3.45.4).
+
+(6) We check the hypotheses of Corollary 8.1.3. The field $k$ is algebraically closed of characteristic $p$, and $m \ge 1$ (Lemma 9.1.3). The field $(F, \nu)$ is a valued function field over $k$ of rank one with $\operatorname{trdeg}_kF = m + 2$ (Lemma 9.1.2, part 3). So $s = 2 \ge 1$. The values of $x$ are linearly independent over $\mathbb{Q}$. The element $t_2$ lies in $F$, the field $K_0(t_2)$ is immediate over $K_0$ by part 3, and it is dense in $F$ by part 5. These are the hypotheses of Corollary 8.1.3 for $(F, x, t_2)$. $\square$
+
+The exchange of the levels turns cell 1 into a case of Target T4. This is the second proof of M($F$) in Proposition 9.2.1, part 5. The first proof of part 4 of that proposition needs only part 5 of Lemma 9.2.8, Theorem 3.47.2 and Proposition 3.45.10. The Lean proof of cell 1 takes this first route. The theorem `Singularity.T5ExchangeOfLevels.hasPropertyM_of_not_hasFiniteDistance` (tamnd/singularity-lean#819) gives M($F$) in the data of T5-R with $\lambda_1 = \infty$. It applies `Singularity.T4Final.rationalFieldM_holds` (Theorem 3.47.2, part 3) to $K_0(t_2)$, and then `Singularity.T4CompletionPrinciple.purelyTranscendentalStep_holds` (Proposition 3.45.10) to the dense step from $K_0(t_2)$ to $K_0(t_2)(t_1) = F$. The second route, through Target T4, is `Singularity.T5Assembly.hasPropertyM_of_not_hasFiniteDistance_of_completeFirstLevel`. It takes Target T4 and box C1 as hypotheses, and both are proved (`Singularity.T4Final.propertyMCompleteFirstLevel_holds` and `Singularity.T5ExchangeOfLevels.exchangeOfLevels_holds`).
+
 ### Exercises
 
 1. In Example 9.2.7, show directly that $\nu(w - c) < 1$ for each $c \in E$. Hint: for $c \in E$ take $a \in K_0$ with $\nu(c - a) > \nu(w - c)$, which exists because $z \in \bar K_0$, and use Proposition 3.58.9, part 1.
@@ -155,9 +200,10 @@ Section 9.3 comes back to this field (Example 9.3.8). There we see that $t_2 = w
 ### Status
 
 - Proposition 9.2.1 is a result of this project with the cited input of Theorem 3.47.2. Its second proof uses Target T4, which is Theorem 3.57.5 and Corollary 3.57.6 of the chapter on the complete case over the first level.
+- Lemma 9.2.8 is elementary. It gives the full proof of Proposition 9.2.1, part 1, and of the data of Target T4 in part 5.
 - Lemma 9.2.2, Proposition 9.2.3, Theorem 9.2.4 and Examples 9.2.6 and 9.2.7 are results of this project. Their proofs in this section have not had an outside reading.
 - Remark 9.2.5 has the cited input [KK09, Theorem 1.5] and Theorem 3.48.7.
-- Target T4 is the Lean proposition `Singularity.PropertyMCompleteFirstLevel`. It is proved in Lean for each prime $p$, in the form with the element of the first level in $F$ (`Singularity.T4Final.propertyMCompleteFirstLevel_holds`, tamnd/singularity-lean#777, Section 8.10) and in the closure form, with this element in a valued field over $F$ (`Singularity.T4Final.propertyMCompleteFirstLevelClosure_holds`, tamnd/singularity-lean#768 and tamnd/singularity-lean#777). No statement of this section is proved in Lean.
+- Target T4 is the Lean proposition `Singularity.PropertyMCompleteFirstLevel`. It is proved in Lean for each prime $p$, in the form with the element of the first level in $F$ (`Singularity.T4Final.propertyMCompleteFirstLevel_holds`, tamnd/singularity-lean#777, Section 8.10) and in the closure form, with this element in a valued field over $F$ (`Singularity.T4Final.propertyMCompleteFirstLevelClosure_holds`, tamnd/singularity-lean#768 and tamnd/singularity-lean#777). Lemma 9.2.8, parts 4 to 6, is box C1 of the plan. It is proved in Lean for each prime $p$ with no hypothesis (`Singularity.T5ExchangeOfLevels.exchangeOfLevels_holds`, tamnd/singularity-lean#819). The conclusion M($F$) of Proposition 9.2.1 is proved in Lean in the data of T5-R with $\lambda_1 = \infty$ (`Singularity.T5ExchangeOfLevels.hasPropertyM_of_not_hasFiniteDistance`, tamnd/singularity-lean#819), with no use of Target T4. No other statement of this section is proved in Lean.
 - No outside expert has read this section.
 
 ### Notes and references
