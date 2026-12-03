@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.11.0] - 2026-12-03
+
 ### Changed
 
 - Volume 9, Sections 11.3, 11.4, 11.10 and 11.12 and the introduction of Chapter 11: the Lean lines and the Lean status now follow tamnd/singularity-lean#748 and #741. Theorem 11.3.6 is in Lean in all four parts, and Lemma 11.3.7 is in Lean inside an algebraically closed field with the henselization built in it. Corollary 11.3.8 is not in Lean. Lemma 11.4.5 and Propositions 11.4.6 and 11.4.7 are in Lean for each ring with a family of coordinates, and so for k[x] and its localizations. For a general regular local ring the p-basis is the open Prop `Singularity.RegularParametersArePBasis`. The mathematics does not change.
