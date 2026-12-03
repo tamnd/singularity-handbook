@@ -12,6 +12,8 @@ This section gives the fifty-eighth research result. Let $E \subseteq F$ be valu
 
 Why this step matters. The transcendence defect of a valued function field $F/k$ is $\operatorname{trdeg}_k F - \operatorname{rr}\Gamma_F - \operatorname{trdeg}_k \kappa_F$. A finite step does not change it. An immediate transcendental step raises it by one. So an induction on the transcendence defect has to cross immediate transcendental steps, and each such step is of transcendental type or of algebraic type. This section crosses the steps of the first kind. It does not cross the steps of the second kind. Test 2 (Proposition 3.58.12) is a step of algebraic type over a base with M, and it shows the line where the method stops. The step of transcendental type is known in another language ([KK09, Lemma 3.9]). The section does not prove local uniformization in characteristic $p$ in dimension 4 or more. That problem stays open.
 
+Chapter 10 writes Theorem 3.58.7 and its proof again for students, as Theorem 10.1.1. It proves Lemmas 3.58.3 and 3.58.6 and the regularity of the ring $R_E[t']_{(\mathfrak{m}, t')}$ in full, and it checks the steps on Tests 1 and 2. This section stays as the research record.
+
 ### The idea
 
 Proposition 3.45.10 lifts M from $E$ to $E(y)$ when $E$ is dense in $E(y)$. Density is used at one place only. In the Taylor bound, Lemma 3.45.9, it gives a center $c \in E$ so near to $y$ that $\nu(g(c)) = \nu(g(y))$ for the finitely many polynomials $g$ of the proof. The lemma of Kaplansky gives such a center when $y$ is a limit of a pCs of transcendental type (Lemma 3.58.3). Far out in the sequence, the constant term of the Taylor expansion at the center has the strictly smallest value. Then the rest of the proof of Proposition 3.45.10 works with no change. The new parameter is $t' = (t - c_\sigma)/\mu$, where $\nu(\mu) = \nu(t - c_\rho)$ for two indices $\rho < \sigma$ far out in the sequence.
@@ -364,6 +366,7 @@ What Corollary 3.58.14 gives and what it does not give. It gives local uniformiz
 - Remark 3.58.8 is elementary. Proposition 3.58.9, Remark 3.58.10, Propositions 3.58.12 and 3.58.13 and Corollary 3.58.14 are results of this project, with cited input Volume 5, Corollary 4.5.6 (through [Kap42] and [Kuh10, Theorem 1.1]), Proposition 3.23.20, and Theorems 3.46.15 and 3.47.2. The proofs are new, and they are not yet in a journal.
 - Example 3.58.11 and the numbers of Propositions 3.58.9 and 3.58.12 are computed by hand. Part 7 of Proposition 3.58.9 holds under the proviso stated after its proof.
 - A reading inside the project (research notes, full-reading-2-chapter3) checked Lemmas 3.58.3 to 3.58.6, Theorem 3.58.7, Remark 3.58.8, part 4 of Proposition 3.58.9 and Remark 3.58.10 line by line. It found no false step. It found that Remark 3.58.10 did not say where M($K_0$) comes from, and that Theorem 3.58.7 cited steps of another proof. These repairs are in this text.
+- Chapter 10 writes Theorem 3.58.7 again as Theorem 10.1.1. A full reading of that chapter (research notes, full-reading-1-chapter10) found no mathematical gap. Its corrections are in Chapter 10. This section is not changed by them.
 - The proofs were read inside the project only. An outside expert has not yet read them. No statement is in Lean, and the map has no nodes for the new statements yet.
 
 ### Notes and references

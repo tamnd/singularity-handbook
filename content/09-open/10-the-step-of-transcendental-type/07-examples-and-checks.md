@@ -190,7 +190,7 @@ This statement is not yet in Lean.
 
 (3) $t_1 - d_n = \zeta - \zeta_n$, and $\zeta \in u_1k[[u_1]]$ has $\nu(\zeta - \zeta_n) \ge n$. Also $\zeta \ne \zeta_n$, because $\zeta$ is transcendental over $K_0$. So the values are finite and tend to $\infty$, and there is a subsequence along which they are strictly increasing. As in Remark 10.3.10, this subsequence is a pCs with the limit $t_1$. Let $G \in K_0(t_2)[X]$ be nonzero. Then $G(t_1) \ne 0$ by part 2. The Taylor formula at $t_1$ has coefficients that do not depend on $n$, so $\nu(G(d_n) - G(t_1)) \to \infty$, and $\nu(G(d_n)) = \nu(G(t_1))$ for large $n$. So the pCs is of transcendental type.
 
-(4) M($K_0(t_2)$) holds by Proposition 10.7.4, part 5. The field $F \subseteq H$ is a valued function field over $k$ of rank one. Theorem 10.1.1 for $K_0(t_2) \subseteq F$ and $t = t_1$ gives M($F$). Proposition 3.45.10 for $s = 1$ gives the same, because $K_0(t_2)$ is dense in $F$ by part 3 and Remark 10.3.10. Lemma 3.45.6 gives local uniformization. $\square$
+(4) M($K_0(t_2)$) holds by Proposition 10.7.4, part 5. The field $F \subseteq H$ is a valued function field over $k$ of rank one. Theorem 10.1.1 for $K_0(t_2) \subseteq F$ and $t = t_1$ gives M($F$). Proposition 3.45.10 for $s = 1$ gives the same, because $K_0(t_2)$ is dense in $F$. Indeed, by part 3 the element $t_1$ lies in the completion of $K_0(t_2)$. This completion is a field, so it contains $F = K_0(t_2)(t_1)$, and in rank one this is density (the text after Definition 3.45.4). Lemma 3.45.6 gives local uniformization. $\square$
 
 So for this $z$ the step $E \subseteq E(t_2)$ has algebraic type, the defect extension $E^h(\vartheta)|E^h$ is present, and yet M($E(t_2)$) holds. For $z$ outside the closure of $K_0$ in $H$ we know nothing: we do not know whether M($E(t_2)$) holds, and we do not know an order of the tower with only steps of transcendental type.
 
@@ -231,7 +231,7 @@ What Corollary 10.7.7 gives and what it does not give. It gives local uniformiza
 
 - Proposition 10.7.1, Proposition 10.7.4, Proposition 10.7.6 and Corollary 10.7.7 are Proposition 3.58.9 (parts 1 to 6), Proposition 3.58.12, Proposition 3.58.13 and Corollary 3.58.14. They are results of this project, with cited input: Volume 5, Corollary 4.5.6 (through [Kap42] and [Kuh10, Theorem 1.1]), Proposition 3.23.20, Theorem 3.47.2, and Lemmas 3.45.6 and 3.45.8. The proofs are new, and they are not yet in a journal.
 - Remark 10.7.2 is Proposition 3.58.9, part 7. It holds under the proviso stated after its proof.
-- Example 10.7.3 and the numbers of Propositions 10.7.1 and 10.7.4 are computed by hand. They were checked again for this chapter.
+- Example 10.7.3 and the numbers of Propositions 10.7.1 and 10.7.4 are computed by hand. They were checked again for this chapter, and the reading inside the project (research notes, full-reading-1-chapter10) checked each of them by an exact computation in $\mathbb{Z}[\sqrt2]$ and in characteristic $2$.
 - Remark 10.7.5 is an analysis of the proof, followed by the description of an open problem.
 - No statement of this section is in Lean.
 

@@ -12,7 +12,7 @@ This section gives the theory of pseudo Cauchy sequences that the proof of Theor
 
 ### Setting
 
-In this section $(E, \nu)$ is a valued field, and $\Gamma$ is an ordered abelian group that contains the values of $E$ and of the extensions that we use. Except in Lemma 10.3.11 and Remark 10.3.10, we do not assume that the rank is one. We use two facts on ordered abelian groups. If $n \ge 1$ is an integer and $\gamma < \gamma'$, then $n\gamma < n\gamma'$. So an ordered abelian group has no torsion. For an element $t$ of a valued field extension of $E$ we write
+In this section $(E, \nu)$ is a valued field, and $\Gamma$ is an ordered abelian group that contains the values of $E$ and of the extensions that we use. Except in Lemma 10.3.11 and Remark 10.3.10, we do not assume that the rank is one. We use one fact on ordered abelian groups and its consequence. If $n \ge 1$ is an integer and $\gamma < \gamma'$, then $n\gamma < n\gamma'$. So an ordered abelian group has no torsion. For an element $t$ of a valued field extension of $E$ we write
 $$\nu(t - E) = \{\nu(t - c) : c \in E\},$$
 and for $\gamma \in \nu(t - E)$ the *ball* of $\gamma$ is $\{c \in E : \nu(t - c) \ge \gamma\}$. The balls are nested: if $\gamma \le \gamma'$, then the ball of $\gamma'$ lies in the ball of $\gamma$.
 
@@ -152,9 +152,9 @@ $$\nu(f(t) - f(c_\rho)) \ge \min(\nu(f(t)), \nu(f(c_\rho))) = \beta_0.$$
 By part 2 the left side is $\beta_h + h\gamma_\rho$, and it is strictly increasing in $\rho$. So it equals $\beta_0$ for at most one $\rho$, and eventually $\beta_h + h\gamma_\rho > \beta_0$. Let $\rho_2 \ge \rho_1$ be an index from which this holds, together with $\nu(f^{[i]}(c_\rho)) = \beta_i$ for all $i$. Let $\rho \ge \rho_2$ and $i \ge 1$. If $f^{[i]} = 0$, the right side of the claim is $\infty$, and the claim holds because $\nu(f(c_\rho)) = \beta_0$ is finite. If $f^{[i]} \ne 0$, then $i \in I$, and by the choice of $h$,
 $$\nu(f^{[i]}(c_\rho)) + i\gamma_\rho = \beta_i + i\gamma_\rho \ge \beta_h + h\gamma_\rho > \beta_0 = \nu(f(c_\rho)). \qquad \square$$
 
-The lemma has a simple picture. Each term of the Taylor expansion at $c_\rho$ has a value $\beta_i + i\gamma_\rho$ that is a line in the variable $\gamma_\rho$, with the slope $i$. The constant term has the slope $0$. As $\gamma_\rho$ grows, the lines with a positive slope rise. Part 3 says that the constant line is eventually the lowest. If one of the rising lines stayed below the constant line, the value of $f(c_\rho)$ would not be eventually constant, or $\nu(f(t))$ would not be $\beta_0$. Part 4 is the strict form: eventually the constant line lies strictly below all the others.
+The lemma has a simple picture. Each term of the Taylor expansion at $c_\rho$ has a value $\beta_i + i\gamma_\rho$ that is a line in the variable $\gamma_\rho$, with the slope $i$. The constant term has the slope $0$. As $\gamma_\rho$ grows, the lines with a positive slope rise. Part 4 says that eventually the constant line lies strictly below all the others. The reason is parts 2 and 3. Eventually $f(t)$ and $f(c_\rho)$ both have the value $\beta_0$. So the lowest rising line, which gives the value of $f(t) - f(c_\rho)$ by part 2, is eventually at least $\beta_0$. It is strictly increasing, so it meets the constant line at most once.
 
-Part 4 is the strict inequality. The weak inequality $\nu(f(c_\rho)) \le \nu(f^{[i]}(c_\rho)) + i\gamma_\rho$ can be an equality at one index. Proposition 10.7.1, part 5, shows such an equality and the strict inequality after it.
+Part 4 is the strict inequality. In the proof of part 4 the inequality $\beta_0 \le \beta_h + h\gamma_\rho$ between the eventual values can be an equality at one index. Proposition 10.7.1, part 5, shows such an equality at $N = 2$ for $i = 1$, and the strict inequality after it. At that index $\nu(f(c_2)) = 4\sqrt2 - 4$ is not yet the eventual value $\beta_0 = 10 - 6\sqrt2$, and $\nu(f(c_2))$ is larger than $\beta_1 + \gamma_2 = \beta_0$. So before $\rho_2(f)$ even the weak form of the inequality of part 4 can fail.
 
 ### Transcendental type and immediate extensions
 
@@ -257,7 +257,7 @@ So in rank one, "transcendental type over $E$" and "transcendental type over $E^
 1. Show that $(f^{[i]})^{[j]} = \binom{i + j}{i}f^{[i + j]}$ and $(fg)^{[i]} = \sum_{j + l = i}f^{[j]}g^{[l]}$. Hint: expand $f(X + Y + Z)$ in two ways, and expand $(fg)(X + Y)$.
 2. Let $p$ be a prime and $f = X^{p^2} + X^p$ over $\mathbb{F}_p$. Compute all Hasse derivatives of $f$. Which of them vanish? Compare with the usual derivatives.
 3. Let $K = k(u)$ with the $u$-adic valuation, and $c_n = \sum_{j=0}^nu^j$. Show that $(c_n)$ is a pCs with the limit $1/(1 - u) \in K$, and that it is of algebraic type. Which polynomial has a value that is not eventually constant?
-4. Let $K = k(u)$ with the $u$-adic valuation, and let $y \in k((u))$ be transcendental over $K$. Show that the truncations of $y$ form a pCs in $K$ of transcendental type with the limit $y$. Hint: Remark 10.3.10, and $K$ is dense in $k((u))$.
+4. Let $K = k(u)$ with the $u$-adic valuation, and let $y \in k((u))$ be transcendental over $K$. Show that the distinct truncations of $y$ form a pCs in $K$ of transcendental type with the limit $y$. Hint: Remark 10.3.10, and $K$ is dense in $k((u))$.
 5. In Lemma 10.3.7, show by an example that the index $h$ of part 2 need not be $n$. Hint: in characteristic $2$ take $f = X^2 + aX$ with a suitable $a$, as in Proposition 10.7.1.
 6. Show that the strict inequality of Lemma 10.3.7, part 4, implies the equality $\nu(f(t)) = \nu(f(c_\rho))$ for $\rho \ge \rho_2(f)$ directly from the Taylor formula at $c_\rho$, without part 3.
 
@@ -265,7 +265,7 @@ So in rank one, "transcendental type over $E$" and "transcendental type over $E^
 
 - It does not prove that a valued field of rank one is dense in its henselization. Lemma 10.3.11 quotes this fact from [Kuh-book].
 - It does not prove that the approximation type of an element of algebraic type has a degree that is a power of $p$ over a henselian field ([KV, Proposition 6.5]). The step of algebraic type is not treated in this chapter.
-- In the general case of part 2 of Lemma 10.3.8 it uses the axiom of choice. The proof of Theorem 10.1.1 does not use part 2.
+- In the general case of part 2 of Lemma 10.3.8 it uses the axiom of choice. In rank one countable choice is enough. The proof of M($E(t)$) in Theorem 10.1.1 does not use part 2. The claim on the henselization uses part 2 only through the proof of Lemma 10.3.11, part 2, direction "only if", for the transcendence of $t$ over $E$. When Lemma 10.3.11, part 3, calls part 2, a pCs of transcendental type with the limit $t$ is given, and Lemma 10.3.7, part 3, gives this transcendence directly.
 
 ### Status
 
