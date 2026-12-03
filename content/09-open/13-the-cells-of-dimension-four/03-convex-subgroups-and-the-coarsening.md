@@ -25,7 +25,7 @@ Let $k$ be a field, let $F/k$ be a function field of transcendence degree $n$, a
 
 Status: elementary [ZS2, Chapter VI, Section 10], [EP05, Section 2.1].
 
-This statement is not in Lean in this form. The group isomorphism $\Gamma_{\nu_1} \cong \Gamma/\Delta$ for the coarsening is in Lean (Proposition 13.3.6).
+Lean: this statement is not in Lean in this form. The group isomorphism $\Gamma_{\nu_1} \cong \Gamma/\Delta$ for the coarsening is in Lean (Proposition 13.3.6).
 
 *Proof.* 1. The three cases exclude each other. If $\gamma > \Delta$ held for some $\gamma \in \Delta$, then $\gamma > \gamma$, which is false, and the same holds for $\gamma < \Delta$. Since $0 \in \Delta$, $\gamma > \Delta$ gives $\gamma > 0$, and $\gamma < \Delta$ gives $\gamma < 0$. Let $\gamma \notin \Delta$, and let $\delta \in \Delta$. If $|\gamma| \le |\delta|$, then $\gamma \in \Delta$ by convexity (see the text before Lemma 13.2.11). So $|\delta| < |\gamma|$. If $\gamma > 0$, then $\delta \le |\delta| < \gamma$ for each $\delta \in \Delta$, so $\gamma > \Delta$. If $\gamma < 0$, the same argument for $-\gamma$ gives $\gamma < \Delta$.
 
@@ -33,7 +33,7 @@ This statement is not in Lean in this form. The group isomorphism $\Gamma_{\nu_1
 
 3. Let $\Delta' \supseteq \Delta$ be convex in $\Gamma$. Let $0 \le \pi(\gamma) \le \pi(\delta')$ with $\delta' \in \Delta'$. If $\pi(\gamma) = 0$, then $\gamma \in \Delta \subseteq \Delta'$. Otherwise $\gamma > \Delta$ by part 2, so $\gamma > 0$. Also $\pi(\delta' - \gamma) \ge 0$, so $\delta' - \gamma \in \Delta \subseteq \Delta'$, which gives $\gamma \in \Delta'$, or $\delta' - \gamma > \Delta$, which gives $0 < \gamma < \delta'$ and $\gamma \in \Delta'$. So $\pi(\Delta')$ is convex. Conversely, let $\bar E$ be a convex subgroup of $\Gamma/\Delta$, and let $E = \pi^{-1}(\bar E)$. It is a subgroup that contains $\Delta$. If $0 \le \gamma \le \varepsilon$ with $\varepsilon \in E$, then $0 \le \pi(\gamma) \le \pi(\varepsilon)$, so $\pi(\gamma) \in \bar E$ and $\gamma \in E$. So $E$ is convex. The two maps are inverse to each other: $\pi^{-1}(\pi(\Delta')) = \Delta' + \Delta = \Delta'$, and $\pi(\pi^{-1}(\bar E)) = \bar E$ because $\pi$ is surjective. Both maps keep the inclusions.
 
-4. Let $\Delta'' \subseteq \Delta$ be convex in $\Delta$, and let $0 \le \gamma \le \delta''$ with $\gamma \in \Gamma$ and $\delta'' \in \Delta''$. Then $\gamma \in \Delta$ by the convexity of $\Delta$, and $\gamma \in \Delta''$ by the convexity of $\Delta''$ in $\Delta$. So $\Delta''$ is convex in $\Gamma$. The converse is clear. By Lemma 13.2.11 each convex subgroup of $\Gamma$ lies in $\Delta$ or contains $\Delta$, and only $\Delta$ does both. Count the convex subgroups with parts 3 and 4: the number of convex subgroups of $\Gamma$ is the number for $\Delta$ plus the number for $\Gamma/\Delta$ minus 1. The rank is this number minus 1, so the ranks add. $\square$
+4. Let $\Delta'' \subseteq \Delta$ be convex in $\Delta$, and let $0 \le \gamma \le \delta''$ with $\gamma \in \Gamma$ and $\delta'' \in \Delta''$. Then $\gamma \in \Delta$ by the convexity of $\Delta$, and $\gamma \in \Delta''$ by the convexity of $\Delta''$ in $\Delta$. So $\Delta''$ is convex in $\Gamma$. Conversely, let $\Delta'' \subseteq \Delta$ be convex in $\Gamma$, and let $0 \le \gamma \le \delta''$ with $\gamma \in \Delta$ and $\delta'' \in \Delta''$. Then $\gamma \in \Delta''$ by the convexity of $\Delta''$ in $\Gamma$. So $\Delta''$ is convex in $\Delta$. By Lemma 13.2.11 each convex subgroup of $\Gamma$ lies in $\Delta$ or contains $\Delta$, and only $\Delta$ does both. Count the convex subgroups with parts 3 and 4: the number of convex subgroups of $\Gamma$ is the number for $\Delta$ plus the number for $\Gamma/\Delta$ minus 1. The rank is this number minus 1, so the ranks add. $\square$
 
 ### The smallest nonzero convex subgroup
 
@@ -47,7 +47,7 @@ A subgroup $\Delta$ of an ordered group is *archimedean* if for all $\delta, \va
 
 Status: elementary. Part 2 is Volume 3, Lemma 1.2.6, for the group $\Delta_1$.
 
-Lean: `Singularity.isConvexSubgroup_boundedSubgroup` and `Singularity.rankOne_iff_mulArchimedean` (part 2, for a group of rank 1). Part 1 is planned in the module `Singularity/Valuation/T6RankReduction.lean`, in progress (tamnd/singularity-lean#687).
+Lean: `Singularity.T6Coarsening.exists_isSmallestNontrivialConvexSubgroup_le` (part 1, for a group with finitely many convex subgroups), `Singularity.T6Coarsening.IsSmallestNontrivialConvexSubgroup.mulArchimedean` ($\Delta_1$ is archimedean, part 2), `Singularity.T6Coarsening.exists_isSmallestNontrivialConvexSubgroup_of_one_le` and `Singularity.T6Coarsening.exists_isSmallestNontrivialConvexSubgroup_of_finite` (parts 1 and 2, and $\Delta_1 \ne \Gamma$ of part 3, for the value group of a valuation ring of rank at least 1 and at least 2), `Singularity.isConvexSubgroup_boundedSubgroup` and `Singularity.rankOne_iff_mulArchimedean` (part 2, for a group of rank 1). The rank of $\Gamma/\Delta_1$ in part 3 is not in Lean.
 
 *Proof.* 1. By Lemma 13.2.11 the convex subgroups form a chain. There are $\rho + 1$ of them, so the chain is $0 = \Delta_0 \subsetneq \Delta_1 \subsetneq \dots \subsetneq \Delta_\rho = \Gamma$, and $\rho \ge 1$ because $\Gamma \ne 0$. Each nonzero convex subgroup contains $\Delta_1$.
 
@@ -59,15 +59,21 @@ Lean: `Singularity.isConvexSubgroup_boundedSubgroup` and `Singularity.rankOne_if
 
 Status: elementary.
 
+Lean: this example is not in Lean.
+
 **Example 13.3.4 (infinite rank).** The hypothesis of finite rank in Lemma 13.3.2 is needed. Let $\Gamma = \bigoplus_{i \in \mathbb{N}} \mathbb{Z}$, and let $\gamma > 0$ if the first nonzero coordinate of $\gamma$ is positive. For $j \in \mathbb{N}$ let $\Gamma_j$ be the set of the $\gamma$ with $\gamma_i = 0$ for each $i < j$. Each $\Gamma_j$ is a nonzero convex subgroup, and $\bigcap_j \Gamma_j = 0$. Each nonzero convex subgroup $\Delta$ contains some $\Gamma_j$: if $0 \ne \gamma \in \Delta$ has its first nonzero coordinate at $i$, then each $\gamma'' \in \Gamma_{i+1}$ has $|\gamma''| < |\gamma|$, so $\gamma'' \in \Delta$. Then $\Gamma_{i+2}$ is a nonzero convex subgroup with $\Gamma_{i+2} \subsetneq \Gamma_{i+1} \subseteq \Delta$, so $\Delta$ is not the smallest one. So $\Gamma$ has no smallest nonzero convex subgroup. By Theorem 13.2.13, such a group is not the value group of a valuation of a function field. Exercise 1 asks for the convexity of $\Gamma_j$.
 
 Status: elementary.
+
+Lean: this example is not in Lean.
 
 ### The coarsening
 
 **Definition 13.3.5 (the coarsening).** Let $\Delta$ be a convex subgroup of $\Gamma$, and let $\pi \colon \Gamma \to \Gamma/\Delta$ be the projection, with the order of Lemma 13.3.1. The *coarsening of $\nu$ along $\Delta$* is the map $\nu_\Delta = \pi \circ \nu \colon F^\times \to \Gamma/\Delta$, with the ring
 $$W_\Delta = \{x \in F : x = 0, \text{ or } \nu(x) \ge \delta \text{ for some } \delta \in \Delta\}.$$
 We write $\mathfrak{p}_\Delta = \{x \in F : x = 0, \text{ or } \nu(x) > \Delta\}$.
+
+Status: a definition. Proposition 13.3.6 shows that $\nu_\Delta$ is a valuation with valuation ring $W_\Delta$ and maximal ideal $\mathfrak{p}_\Delta$.
 
 Lean: `Singularity.coarsening`.
 
@@ -88,7 +94,7 @@ Lean: `Singularity.le_coarsening` ($\mathcal{O}_\nu \subseteq W$), `Singularity.
 
 2. The element $x \ne 0$ is a unit of $W$ if and only if $\nu_\Delta(x) = 0$, that is, $\nu(x) \in \Delta$. The maximal ideal of $W$ is the set of the $x$ with $x = 0$ or $\nu_\Delta(x) > 0$, and by Lemma 13.3.1, part 2, this is $\mathfrak{p}_\Delta$. If $\nu(x) > \Delta$, then $\nu(x) > 0$, because $0 \in \Delta$. So $\mathfrak{p}_\Delta \subseteq \mathfrak{m}_\nu$. The ideal $\mathfrak{p}_\Delta = \mathfrak{p}_\Delta \cap \mathcal{O}_\nu$ is the inverse image of a prime ideal of $W$ in $\mathcal{O}_\nu$, so it is prime.
 
-3. The elements of $\mathcal{O}_\nu \setminus \mathfrak{p}_\Delta$ lie in $W$ and not in its maximal ideal, so they are units of $W$. So $(\mathcal{O}_\nu)_{\mathfrak{p}_\Delta} \subseteq W$. Conversely, let $0 \ne x \in W$. If $\nu(x) \ge 0$, then $x \in \mathcal{O}_\nu$. Otherwise $\nu(x) < 0$, so $\nu(x)$ is not $> \Delta$, and $\nu(x) \in \Delta$ by part 1. Let $u = x^{-1}$. Then $\nu(u) = -\nu(x) > 0$ and $\nu(u) \in \Delta$, so $u \in \mathcal{O}_\nu \setminus \mathfrak{p}_\Delta$, and $x = 1/u \in (\mathcal{O}_\nu)_{\mathfrak{p}_\Delta}$.
+3. The elements of $\mathcal{O}_\nu \setminus \mathfrak{p}_\Delta$ lie in $W$ and not in its maximal ideal, so they are units of $W$. So $(\mathcal{O}_\nu)_{\mathfrak{p}_\Delta} \subseteq W$. Conversely, let $0 \ne x \in W$. If $\nu(x) \ge 0$, then $x \in \mathcal{O}_\nu$. Otherwise $\nu(x) < 0$. Then $\nu(x)$ is not $> \Delta$, because $0 \in \Delta$. Since $x \in W$, there is $\delta \in \Delta$ with $\nu(x) \ge \delta$, so $\nu(x)$ is not $< \Delta$ either. By Lemma 13.3.1, part 1, $\nu(x) \in \Delta$. Let $u = x^{-1}$. Then $\nu(u) = -\nu(x) > 0$ and $\nu(u) \in \Delta$, so $u \in \mathcal{O}_\nu \setminus \mathfrak{p}_\Delta$, and $x = 1/u \in (\mathcal{O}_\nu)_{\mathfrak{p}_\Delta}$.
 
 4. $W = F$ if and only if $\nu_\Delta$ is trivial, that is, $\Gamma/\Delta = 0$. If $\Delta = 0$, then $\pi$ is the identity, and $W = \mathcal{O}_\nu$. If $\Delta \ne 0$, choose $\delta \in \Delta$ with $\delta < 0$ and $x \in F$ with $\nu(x) = \delta$. Then $x \in W \setminus \mathcal{O}_\nu$. $\square$
 
@@ -113,7 +119,7 @@ Lean: `Singularity.ValuationSubring.reductionOfLE` (the ring $\bar{\mathcal{O}}$
 
 *Proof.* We use $\mathfrak{p}_\Delta \subseteq \mathfrak{m}_\nu \subseteq \mathcal{O}_\nu$ (Proposition 13.3.6, part 2).
 
-1. Let $x \in W$ with $\bar x = \bar y$ for some $y \in \mathcal{O}_\nu$. Then $x - y \in \mathfrak{p}_\Delta \subseteq \mathfrak{m}_\nu$, so $x \in \mathcal{O}_\nu$, and $x \in \mathfrak{m}_\nu$ if and only if $y \in \mathfrak{m}_\nu$. The other directions are clear.
+1. Let $x \in W$ with $\bar x = \bar y$ for some $y \in \mathcal{O}_\nu$. Then $x - y \in \mathfrak{p}_\Delta \subseteq \mathfrak{m}_\nu$, so $x \in \mathcal{O}_\nu$, and $x \in \mathfrak{m}_\nu$ if and only if $y \in \mathfrak{m}_\nu$. So $\bar x \in \bar{\mathcal{O}}$ gives $x \in \mathcal{O}_\nu$, and $\bar x \in \bar{\mathfrak{m}}$, that is, $\bar x = \bar y$ with $y \in \mathfrak{m}_\nu$, gives $x \in \mathfrak{m}_\nu$. Conversely, $x \in \mathcal{O}_\nu$ gives $\bar x \in \bar{\mathcal{O}}$, and $x \in \mathfrak{m}_\nu$ gives $\bar x \in \bar{\mathfrak{m}}$, by the definition of the images.
 
 2. The ring $W$ is local, so each nonzero element of $\kappa_W$ is $\bar x$ for some $x \in W^\times$, and $\nu(x) \in \Delta$ by Proposition 13.3.6, part 2. The rule is well defined. Let $x, y \in W^\times$ with $\bar x = \bar y$. Then $q = x - y \in \mathfrak{p}_\Delta$. If $q \ne 0$, then $\nu(q) > \Delta$, while $\nu(y) \in \Delta$, so $\nu(q) > \nu(y)$ and $\nu(x) = \nu(y + q) = \nu(y)$. The rule is multiplicative, because $\bar x \bar y = \overline{xy}$. If $\bar x + \bar y \ne 0$, then $x + y \in W^\times$ and $\bar\nu(\bar x + \bar y) = \nu(x + y) \ge \min(\nu(x), \nu(y))$. So $\bar\nu$ is a valuation. Each $\delta \in \Delta$ is $\nu(x)$ for some $x \in F^\times$, and $x \in W^\times$. So the value group is $\Delta$. A nonzero $\bar x$, with $x \in W^\times$, has $\bar\nu(\bar x) \ge 0$ if and only if $x \in \mathcal{O}_\nu$, and $\bar\nu(\bar x) > 0$ if and only if $x \in \mathfrak{m}_\nu$. By part 1 these are the conditions $\bar x \in \bar{\mathcal{O}}$ and $\bar x \in \bar{\mathfrak{m}}$.
 
@@ -129,7 +135,7 @@ By part 1, $\mathcal{O}_\nu$ is the inverse image of $\bar{\mathcal{O}}$ under $
 
 Status: elementary.
 
-This statement is not in Lean.
+Lean: `Singularity.T6Coarsening.mem_of_isAlgebraic` (a valuation ring of $L$ that contains $k$ contains each element that is algebraic over $k$; apply it to $a$ and $a^{-1}$) and `Singularity.T6Coarsening.eq_top_of_isAlgebraic` (the last claim).
 
 *Proof.* Let $a \in L^\times$ be algebraic over $k$. Then $a^{-1}$ is also algebraic over $k$. So it is enough to show $\mu(a) \ge 0$. Let $a^m + c_{m-1} a^{m-1} + \dots + c_0 = 0$ with $c_i \in k$ and $m \ge 1$. Assume $\mu(a) < 0$. For each $i < m$ with $c_i \ne 0$, $\mu(c_i a^i) = i\mu(a) > m\mu(a) = \mu(a^m)$. So the term $a^m$ has the strictly smallest value in the sum, and the sum has the value $m\mu(a)$. But the sum is 0. This is a contradiction. $\square$
 
@@ -146,7 +152,7 @@ From now on, let $\nu$ have rank $\rho \ge 2$. Let $\Delta = \Delta_1$ be the sm
 
 Status: a result of this project, from Volume 3, Lemma 2.3.2, and the Abhyankar inequality. It is the preparation in the proof of Proposition 3.43.8. It is not yet in a journal.
 
-Lean: planned in the module `Singularity/Valuation/T6RankReduction.lean`, in progress (tamnd/singularity-lean#687). The value groups of parts 1 and 2 are in Lean (Propositions 13.3.6 and 13.3.7).
+Lean: `Singularity.T6Coarsening.exists_isSmallestNontrivialConvexSubgroup_of_two_le_ringKrullDim` (the subgroup $\Delta$, with $\Delta \ne \Gamma$ and $\Delta$ archimedean), `Singularity.T6Coarsening.reductionOfLE_coarsening_ne_top` ($\bar\nu$ is not trivial), `Singularity.T6Coarsening.algebraMap_mem_reductionOfLE_coarsening` ($\bar\nu$ is trivial on $k$), `Singularity.T6Coarsening.residueTrdeg_coarsening_ne_zero` (the bound $d(\nu_1) \ge 1$ of part 4, by the argument after the proof). The value groups of parts 1 and 2 are in Lean (Propositions 13.3.6 and 13.3.7). Part 3, the rank in part 1 and the inequalities $\operatorname{rr} \Delta + d(\nu) \le d(\nu_1) \le n - 1$ of part 4 are not in Lean.
 
 *Proof.* 1. By Proposition 13.3.6, $\nu_1$ is a valuation of $F/k$ with value group $\Gamma/\Delta$. By Lemma 13.3.2, part 3, its rank is $\rho - 1$. Since $\Delta \ne 0$ and $\Delta \ne \Gamma$, Proposition 13.3.6, part 4, gives $\mathcal{O}_\nu \ne \mathcal{O}_{\nu_1} \ne F$.
 
@@ -172,11 +178,11 @@ The next lemma is Step (i) of the proof of Proposition 3.43.8. It is the only pl
 
 Status: a result of this project. It is Step (i) of the proof of Proposition 3.43.8, and it is not yet in a journal.
 
-Lean: planned in the module `Singularity/Valuation/T6RankReduction.lean`, in progress (tamnd/singularity-lean#687).
+Lean: `Singularity.T6Coarsening.exists_valuation_eq_lt_one` (part 1, in the multiplicative notation of Mathlib, where $\nu(w) > 0$ becomes $v(w) < 1$) and `Singularity.T6Coarsening.exists_pow_mul_mem` (part 2). Part 3 is not in Lean.
 
 *Proof.* 1. The group $\Delta \ne 0$ has an element $\delta > 0$, and $\delta = \nu(w)$ for some $w \in F$. Then $w \in \mathfrak{m}_\nu$ and $\nu_1(w) = \pi(\delta) = 0$, so $w \notin \mathfrak{m}_{\nu_1}$.
 
-2. Let $c = c_i$. If $\nu_1(c) > 0$, then $c \in \mathfrak{m}_{\nu_1} \subseteq \mathcal{O}_\nu$, and $c w^N \in \mathcal{O}_\nu$ for each $N \ge 0$. If $c \ne 0$ and $\nu_1(c) = 0$, then $\nu(c) \in \Delta$. Since $\Delta$ is archimedean and $\nu(w) > 0$, there is $N_i \ge 1$ with $N_i \nu(w) > -\nu(c)$. Then $\nu(c w^N) = \nu(c) + N\nu(w) > 0$ for each $N \ge N_i$. Let $N$ be the largest of the $N_i$.
+2. For each $i$ we find $N_i \ge 0$ with $c_i w^N \in \mathcal{O}_\nu$ for each $N \ge N_i$. Let $c = c_i$. Since $c \in \mathcal{O}_{\nu_1}$, there are three cases. If $c = 0$, put $N_i = 0$: then $c w^N = 0 \in \mathcal{O}_\nu$. If $c \ne 0$ and $\nu_1(c) > 0$, put $N_i = 0$: then $c \in \mathfrak{m}_{\nu_1} \subseteq \mathcal{O}_\nu$ (Proposition 13.3.6, part 2), and $c w^N \in \mathcal{O}_\nu$ for each $N \ge 0$, because $w \in \mathcal{O}_\nu$. If $c \ne 0$ and $\nu_1(c) = 0$, then $\nu(c) \in \Delta$. Since $\Delta$ is archimedean, $\nu(w) \in \Delta$ and $\nu(w) > 0$, there is $N_i \ge 1$ with $N_i \nu(w) > -\nu(c)$. Then $\nu(c w^N) = \nu(c) + N\nu(w) \ge \nu(c) + N_i \nu(w) > 0$ for each $N \ge N_i$. Now let $N$ be the largest of $N_1, \dots, N_l$, and $N = 0$ if $l = 0$. Then $N \ge N_i$ for each $i$, so $c_i w^N \in \mathcal{O}_\nu$ for each $i$.
 
 3. The generators of $A_1$ lie in $\mathcal{O}_\nu$, so $A_1 \subseteq \mathcal{O}_\nu$. Since $w \in s_0$, each $c_i w^N$ lies in $A$, so $A_1 \subseteq A$, and $c_i = (c_i w^N)/w^N \in A_1[1/w]$. We have $A_1 \subseteq \mathcal{O}_\nu \subseteq \mathcal{O}_{\nu_1}$, and each element of $A_1 \setminus \mathfrak{q}_1$ has $\nu_1$-value 0, so it is a unit of $\mathcal{O}_{\nu_1}$. So $(A_1)_{\mathfrak{q}_1} \subseteq \mathcal{O}_{\nu_1}$. Its maximal ideal is $\mathfrak{m}_{\nu_1} \cap (A_1)_{\mathfrak{q}_1}$: an element $x = b/u$ with $b \in A_1$ and $u \in A_1 \setminus \mathfrak{q}_1$ has $\nu_1(x) = \nu_1(b)$, and $\nu_1(b) > 0$ if and only if $b \in \mathfrak{q}_1$. By part 1, $w \notin \mathfrak{q}_1$, so $A \subseteq A_1[1/w] \subseteq (A_1)_{\mathfrak{q}_1}$. An element of $A \setminus \mathfrak{q}$ has $\nu_1$-value 0, so it is not in the maximal ideal of $(A_1)_{\mathfrak{q}_1}$, and it is a unit there. So $A_\mathfrak{q} \subseteq (A_1)_{\mathfrak{q}_1}$. Conversely, $A_1 \subseteq A$ and $\mathfrak{q} \cap A_1 = \mathfrak{q}_1$, so $A_1 \setminus \mathfrak{q}_1 \subseteq A \setminus \mathfrak{q}$ and $(A_1)_{\mathfrak{q}_1} \subseteq A_\mathfrak{q}$. $\square$
 
@@ -188,18 +194,24 @@ Part 2 fails for a convex subgroup that is not archimedean. Exercise 5 gives an 
 
 Status: elementary.
 
-**Example 13.3.12 (Example 3.43.7 again).** Let $F = k(y, z, w)$ and let $\nu$ be the monomial valuation with values in $G = (\mathbb{Z} + \mathbb{Z}\sqrt 2) \times \mathbb{Z}$ with the lexicographic order, $\nu(z) = (1, 0)$, $\nu(w) = (\sqrt 2, 0)$ and $\nu(y) = (0, 1)$. By Example 13.3.3, $\Delta_1 = 0 \times \mathbb{Z}$, and $\nu_1$ is the first coordinate of $\nu$. It is trivial on $k(y)$. A polynomial $f = \sum_{j, l} a_{jl}(y) z^j w^l$ with $a_{jl} \in k(y)$ has $\nu_1(f) = \min\{j + l\sqrt 2 : a_{jl} \ne 0\}$, and this minimum is attained at exactly one pair $(j_0, l_0)$, because $1$ and $\sqrt 2$ are linearly independent over $\mathbb{Q}$. So the residue in $\kappa_1$ of $f/(z^{j_0} w^{l_0})$ is $a_{j_0 l_0}(y)$. Each element of $\mathcal{O}_{\nu_1}$ of value 0 is a quotient $f/g$ of such polynomials with $\nu_1(f) = \nu_1(g)$, so its residue is a quotient of two elements of $k(y)$. So $\kappa_1 = k(y)$, and $\bar\nu = \operatorname{ord}_y$. Here $n = 3$, $\rho = 2$, $\operatorname{rr} \Delta_1 = 1$, $d(\nu) = 0$ and $d(\nu_1) = 1$. The bounds read $1 \le 1 \le 1 \le 2$. The rational ranks are $3 = 1 + 2$.
+Lean: this example is not in Lean.
+
+**Example 13.3.12 (Example 3.43.7 again).** Let $F = k(y, z, w)$ and let $\nu$ be the monomial valuation with values in $G = (\mathbb{Z} + \mathbb{Z}\sqrt 2) \times \mathbb{Z}$ with the lexicographic order, $\nu(z) = (1, 0)$, $\nu(w) = (\sqrt 2, 0)$ and $\nu(y) = (0, 1)$. By Example 13.3.3, $\Delta_1 = 0 \times \mathbb{Z}$, and $\nu_1$ is the first coordinate of $\nu$. It is trivial on $k(y)$. A polynomial $f = \sum_{j, l} a_{jl}(y) z^j w^l$ with $a_{jl} \in k(y)$ has $\nu_1(f) = \min\{j + l\sqrt 2 : a_{jl} \ne 0\}$, and this minimum is attained at exactly one pair $(j_0, l_0)$, because $1$ and $\sqrt 2$ are linearly independent over $\mathbb{Q}$. So the residue in $\kappa_1$ of $f/(z^{j_0} w^{l_0})$ is $a_{j_0 l_0}(y)$. Indeed $f/(z^{j_0} w^{l_0}) = a_{j_0 l_0}(y) + h$, where each term of $h$ has a positive $\nu_1$-value, so $h \in \mathfrak{m}_{\nu_1}$. Each element of $\mathcal{O}_{\nu_1}$ of value 0 is a quotient $f/g$ of such polynomials with $\nu_1(f) = \nu_1(g)$. The number $j + l\sqrt 2$ determines the pair $(j, l)$, so $f$ and $g$ have the same minimizing pair $(j_0, l_0)$. Then $f/g = (f/(z^{j_0} w^{l_0}))/(g/(z^{j_0} w^{l_0}))$, and its residue is $a_{j_0 l_0}(y)/b_{j_0 l_0}(y)$, where $b_{jl}$ are the coefficients of $g$. The residue map is injective on the field $k(y) \subseteq \mathcal{O}_{\nu_1}$, and each residue lies in its image. So $\kappa_1 = k(y)$. For $a \in k(y)^\times$ we get $\bar\nu(\bar a) = \nu(a) = (0, \operatorname{ord}_y a)$, because $\nu$ is the monomial valuation and $\nu(y) = (0, 1)$. With $\Delta_1 = 0 \times \mathbb{Z} \cong \mathbb{Z}$, this says $\bar\nu = \operatorname{ord}_y$. Here $n = 3$, $\rho = 2$, $\operatorname{rr} \Delta_1 = 1$, $d(\nu) = 0$ and $d(\nu_1) = 1$. The bounds read $1 \le 1 \le 1 \le 2$. The rational ranks are $3 = 1 + 2$.
 
 Status: elementary.
+
+Lean: this example is not in Lean.
 
 **Example 13.3.13 (rank 3).** Let $F = k(x, y, z)$, and let $\nu$ be the monomial valuation with values in $\mathbb{Z}^3$ with the lexicographic order and $\nu(z) = (1, 0, 0)$, $\nu(y) = (0, 1, 0)$, $\nu(x) = (0, 0, 1)$. The monomials have distinct values, so $\nu$ is a valuation of rank 3. Here $\Delta_1 = 0 \times 0 \times \mathbb{Z}$, and $\nu_1$ has the value group $\mathbb{Z}^2$ with the lexicographic order, with $\nu_1(z) = (1, 0)$, $\nu_1(y) = (0, 1)$ and $\nu_1(x) = 0$. As in Example 13.3.12, $\kappa_1 = k(x)$ and $\bar\nu = \operatorname{ord}_x$. So $d(\nu_1) = 1 < n - 1 = 2$. The valuation $\nu_1$ has rank 2, and Theorem 13.3.9 applies to it again, with the coarsening $\operatorname{ord}_z$ and residue field $k(x, y)$.
 
 Status: elementary.
 
+Lean: this example is not in Lean.
+
 ### Exercises
 
 1. In Example 13.3.4, show that each $\Gamma_j$ is a convex subgroup. Hint: if $0 \le \gamma \le \gamma'$ with $\gamma' \in \Gamma_j$, and the first nonzero coordinate of $\gamma$ is at $i < j$, then the first nonzero coordinate of $\gamma' - \gamma$ is at $i$ and it is negative.
-2. Let $\Gamma = \mathbb{Z}^2$ with the lexicographic order. Show that $\mathbb{Z} \times 0$ is not convex. Show that the order of $\mathbb{Z}^2$ does not induce an order on $\mathbb{Z}^2/(\mathbb{Z} \times 0)$ for which the projection is order preserving. Hint: $(0, 1) < (1, -5)$ but the images are $1$ and $-5$.
+2. Let $\Gamma = \mathbb{Z}^2$ with the lexicographic order. Show that $\mathbb{Z} \times 0$ is not convex. Show that the order of $\mathbb{Z}^2$ does not induce an order on $\mathbb{Z}^2/(\mathbb{Z} \times 0)$ for which the projection is order preserving. Hint: identify $\mathbb{Z}^2/(\mathbb{Z} \times 0)$ with $\mathbb{Z}$ by the second coordinate. From $(0, 1) < (1, 0)$ and $(0, -1) < (1, 0)$, an order $\le'$ with $\pi$ order preserving would give $1 \le' 0$ and $-1 \le' 0$. Add $-1$ to the first inequality: $0 \le' -1$. So $-1 = 0$, which is false. One inequality alone, such as $(0, 1) < (1, -5)$, is not enough, because it holds for the reversed order of $\mathbb{Z}$.
 3. In Example 13.3.11, show directly that $\mathcal{O}_{\nu_1} = (\mathcal{O}_\nu)_{\mathfrak{p}}$ with $\mathfrak{p} = y\mathcal{O}_{\nu_1}$, as Proposition 13.3.6, part 3, says. Hint: Volume 3, the text after Example 1.1.11.
 4. Let $W'$ be a valuation ring of $F$ with $\mathcal{O}_\nu \subseteq W'$, and let $\Delta = \nu(W'^\times)$. Show that $\Delta$ is a convex subgroup of $\Gamma$ and that $W' = W_\Delta$. Hint: if $0 \le \nu(x) \le \nu(u)$ with $u \in W'^\times$, then $x \in \mathcal{O}_\nu \subseteq W'$ and $u/x \in \mathcal{O}_\nu \subseteq W'$.
 5. In Example 13.3.13, let $\Delta = 0 \times \mathbb{Z}^2$. It is convex, but it is not the smallest nonzero convex subgroup, and it is not archimedean. Show that $c = 1/y$ lies in $W_\Delta$, that $w = x$ satisfies part 1 of Lemma 13.3.10 for $\Delta$, and that $c w^N \notin \mathcal{O}_\nu$ for each $N$. Hint: $\nu(c x^N) = (0, -1, N) < 0$.
@@ -213,8 +225,8 @@ Status: elementary.
 
 ### Status
 
-- Lemmas 13.3.1, 13.3.2 and 13.3.8 and Propositions 13.3.6 and 13.3.7 are standard, with complete proofs here. Propositions 13.3.6 and 13.3.7 are in Lean, except parts 3 and 4 of Proposition 13.3.6. Part 2 of Lemma 13.3.2 is in Lean for groups of rank 1.
-- Theorem 13.3.9 and Lemma 13.3.10 are the preparation and Step (i) of Proposition 3.43.8. They are results of this project, not yet in a journal. Their Lean forms are in progress (tamnd/singularity-lean#687).
+- Lemmas 13.3.1, 13.3.2 and 13.3.8 and Propositions 13.3.6 and 13.3.7 are standard, with complete proofs here. Propositions 13.3.6 and 13.3.7 are in Lean, except parts 3 and 4 of Proposition 13.3.6. Lemma 13.3.8 and parts 1 and 2 of Lemma 13.3.2 are in Lean, and so is $\Delta_1 \ne \Gamma$ in part 3. The rank formulas of Lemma 13.3.1, part 4, and Lemma 13.3.2, part 3, are not in Lean.
+- Theorem 13.3.9 and Lemma 13.3.10 are the preparation and Step (i) of Proposition 3.43.8. They are results of this project, not yet in a journal. In Lean, `Singularity/Valuation/T6Coarsening.lean` proves the bound $d(\nu_1) \ge 1$ of Theorem 13.3.9 and parts 1 and 2 of Lemma 13.3.10, with no `sorry`. The other parts are not in Lean.
 - Examples 13.3.3, 13.3.4 and 13.3.11 to 13.3.13 are elementary.
 
 ### Notes and references

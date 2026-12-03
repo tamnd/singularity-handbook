@@ -22,6 +22,8 @@ An *affine model* of $F/k$ is a finitely generated $k$-subalgebra $A \subseteq F
 
 This is Definition 3.43.1.
 
+Status: a definition. The statements $\mathrm{LU}(p, n)$ for $n \le 3$ hold by Lemma 3.43.3, which cites [CP19]. The statement $\mathrm{LU}(p, 4)$ is open.
+
 Lean: `Singularity.LocalUniformizationInDim` (the statement $\mathrm{LU}(p, n)$). The statement $\mathrm{Core}(p, n)$ is `Singularity.LocalUniformizationRankOneAlgebraicInDim`, where rank one is the condition that the Krull dimension of $\mathcal{O}_\nu$ is 1.
 
 The field $k$ in $\mathrm{LU}(p, n)$ is each field of characteristic $p$. It need not be perfect, and it need not be algebraically closed. The last part of this section explains why. Conjecture 2.3.1 of this volume is $\mathrm{LU}(p, 4)$ for each prime $p$, in the Lean form `Singularity.LocalUniformizationFour`. It is open.
@@ -33,7 +35,9 @@ The field $k$ in $\mathrm{LU}(p, n)$ is each field of characteristic $p$. It nee
 3. The *residue transcendence degree* is $d = \operatorname{trdeg}_k \kappa_\nu$.
 4. The *transcendence defect* is $s = n - r - d$.
 
-This is Definition 2.7.2. Section 3.43 writes $t(\nu)$ for $d$. We write $d(\nu)$, $r(\nu)$ and $s(\nu)$ when we must name the valuation.
+This is Definition 2.7.2. Section 3.43 writes $t(\nu)$ for $d$. We write $d(\nu)$, $r(\nu)$ and $s(\nu)$ when we must name the valuation. The rank is a number only when $\Gamma$ has finitely many convex subgroups. For a valuation of a function field this is always true (Theorem 13.2.13), and Proposition 13.1.3 shows that $r$, $d$ and $s$ are finite.
+
+Status: a definition.
 
 Lean: `Singularity.rationalRank` (the number $r$) and `Singularity.residueTrdeg` (the number $d$). In Lean the rank is the Krull dimension `ringKrullDim` of the valuation ring. The two agree by Volume 3, Corollary 1.2.4.
 
@@ -52,6 +56,8 @@ So the rank, $r$ and $d$ are at most $n$, and the rank is finite. A valuation wi
 The theorem of Novacoski and Spivakovsky [NS14] and the height reduction of Temkin [Tem23] reduce local uniformization to valuations of rank one. Section 3.43 gives a direct proof for function fields (Proposition 3.43.8), and Section 13.5 will write it again. Lemma 3.43.4 reduces it further to valuations with $d = 0$. So the valuations that matter are the valuations of rank one with $d = 0$. For them $r + s = n$, and the pair $(r, s)$ sorts them.
 
 **Definition 13.1.4 (the cells).** Let $r, s \ge 0$. The *cell* $(r, s)$ is the class of the valuations $\nu$ of function fields $F/k$ with $\operatorname{trdeg}_k F = r + s$, rank one, $d = 0$ and rational rank $r$. The statement $\mathrm{LU}_{\mathrm{cell}}(p, r, s)$ says: for each field $k$ of characteristic $p$, each valuation in the cell $(r, s)$ has local uniformization.
+
+Status: a definition. Example 13.1.12 places some valuations in their cells.
 
 Lean: `Singularity.LocalUniformizationCell` (the statement $\mathrm{LU}_{\mathrm{cell}}(p, r, s)$), `Singularity.LocalUniformizationAbhyankarCell` (the cell $(n, 0)$), `Singularity.LocalUniformizationDefectOneCell` (the cell $(r, 1)$). The form over algebraically closed fields is `Singularity.LocalUniformizationCellAlgClosed`, in progress (tamnd/singularity-lean#687).
 
@@ -109,19 +115,21 @@ Arrow (b) of Target T6 changes the ground field. If $d \ge 1$, choose $y_1, \dot
 
 Status: elementary.
 
-This statement is not in Lean.
+Lean: this statement is not in Lean.
 
 *Proof.* Assume $y = (g/h)^p$ with $g, h \in L[y]$ and $h \ne 0$. Then $y h^p = g^p$ in $L[y]$, and $g \ne 0$. Compare the degrees in $y$: $1 + p \deg h = p \deg g$. The left side is $1$ modulo $p$, and the right side is $0$ modulo $p$. This is a contradiction. So $y$ is not a $p$-th power.
 
-Let $\alpha$ be a root of $X^p - y$ in an algebraic closure of $L(y)$. Then $X^p - y = X^p - \alpha^p = (X - \alpha)^p$, because the characteristic is $p$. A monic factor of $X^p - y$ in $L(y)[X]$ of degree $j$ with $0 < j < p$ is $(X - \alpha)^j$. Its coefficient of $X^{j-1}$ is $-j\alpha$, and it lies in $L(y)$. Since $j$ is invertible in $L$, $\alpha \in L(y)$, and $y = \alpha^p$ is a $p$-th power. This is false, so $X^p - y$ is irreducible.
+Let $\alpha$ be a root of $X^p - y$ in an algebraic closure of $L(y)$. Then $X^p - y = X^p - \alpha^p = (X - \alpha)^p$, because the characteristic is $p$. A monic factor of $X^p - y$ in $L(y)[X]$ of degree $j$ with $0 < j < p$ is $(X - \alpha)^j$. Indeed $L(y)[X] \subseteq \bar L[X]$ for an algebraic closure $\bar L$ of $L(y)$, the ring $\bar L[X]$ is a unique factorization domain, and the only monic factors of $(X - \alpha)^p$ in it are the powers $(X - \alpha)^j$. Its coefficient of $X^{j-1}$ is $-j\alpha$, and it lies in $L(y)$. Since $j$ is invertible in $L$, $\alpha \in L(y)$, and $y = \alpha^p$ is a $p$-th power. This is false, so $X^p - y$ is irreducible.
 
 For the last claim, put $L = k(y_2, \dots, y_t)$. The element $y_1$ is transcendental over $L$, because $y_1, \dots, y_t$ are algebraically independent, and $k(y_1, \dots, y_t) = L(y_1)$. $\square$
 
 Over a field that is not perfect, a regular ring need not be smooth. The next example shows this in the simplest case.
 
-**Example 13.1.10 (regular but not smooth).** Let $k$ be any field of characteristic $p$, let $k' = k(y)$ with $y$ transcendental, and let $A = k'[z]/(z^p - y)$. By Lemma 13.1.9 the polynomial $z^p - y$ is irreducible, so $A$ is a field, namely $k'(y^{1/p})$. A field is a regular local ring of dimension 0. But $A$ is not smooth over $k'$. Let $\alpha = y^{1/p}$ in an algebraic closure. In $A \otimes_{k'} k'(\alpha) = k'(\alpha)[z]/(z^p - y)$ the element $z - \alpha$ is not 0, and $(z - \alpha)^p = z^p - y = 0$. So $A$ is not geometrically reduced over $k'$, and a smooth algebra is geometrically reduced. The derivative of $z^p - y$ with respect to $z$ is $p z^{p-1} = 0$, so the Jacobian criterion fails as well. The same happens for $A[x] = k'[x, z]/(z^p - y)$, a polynomial ring in $x$ over the field $A$: it is regular of dimension 1 and not smooth over $k'$ (Volume 5, the Remark after Lemma 1.4.2).
+**Example 13.1.10 (regular but not smooth).** Let $k$ be any field of characteristic $p$, let $k' = k(y)$ with $y$ transcendental, and let $A = k'[z]/(z^p - y)$. By Lemma 13.1.9 the polynomial $z^p - y$ is irreducible, so $A$ is a field, namely $k'(y^{1/p})$. A field is a regular local ring of dimension 0. But $A$ is not smooth over $k'$. Let $\alpha = y^{1/p}$ in an algebraic closure. In $A \otimes_{k'} k'(\alpha) = k'(\alpha)[z]/(z^p - y)$ the element $z - \alpha$ is not 0, and $(z - \alpha)^p = z^p - y = 0$. So $A$ is not geometrically reduced over $k'$, and a smooth algebra is geometrically reduced. The derivative of $z^p - y$ with respect to $z$ is $p z^{p-1} = 0$, so the Jacobian criterion fails as well. The same happens for $A[x] = k'[x, z]/(z^p - y)$, a polynomial ring in $x$ over the field $A$: it is regular of dimension 1 and not smooth over $k'$ (Volume 5, the Remark after Lemma 1.4.2). Indeed $A[x] \otimes_{k'} k'(\alpha) = (A \otimes_{k'} k'(\alpha))[x]$ contains the nonzero nilpotent element $z - \alpha$, and $A[x]$ is a polynomial ring in one variable over a field, so it is a regular domain of dimension 1.
 
 Status: elementary.
+
+Lean: this example is not in Lean.
 
 **Remark 13.1.11 (the ground field quantifier).** The quantifier "for each field $k$ of characteristic $p$" in $\mathrm{LU}(p, n)$ has two roles in this chapter.
 
@@ -129,6 +137,8 @@ Status: elementary.
 2. Upward. Theorem 13.1.7 gives local uniformization only over algebraically closed fields. To pass to $\mathrm{LU}(p, 4)$, one needs the statement: if each valuation of each function field of transcendence degree 4 over each algebraically closed field of characteristic $p$ has local uniformization, then $\mathrm{LU}(p, 4)$ holds. In Lean this is `Singularity.LocalUniformizationOfAlgClosedFour`, in progress (tamnd/singularity-lean#687). It is open. A finite extension of the constants gives a finite extension of $F$, and no known argument moves local uniformization down along a finite extension of $F$ (Remark 3.43.13). Such a descent would prove local uniformization in general, because local uniformization holds after a finite extension of $F$ [KK09].
 
 Status: the first part is a consequence of Lemma 13.1.9 and Lemma 3.43.3. The statement of the second part is open.
+
+Lean: the statement of part 2 is `Singularity.LocalUniformizationOfAlgClosedFour`, in progress (tamnd/singularity-lean#687). Part 1 is not in Lean.
 
 ### The cells of dimension four
 
@@ -161,13 +171,28 @@ The chapter has twelve sections. Sections 13.2 and 13.3 give the tools. Sections
 6. Sections 13.7, 13.8 and 13.9 will treat the Abhyankar cell, the complete case and the cell $(3, 1)$.
 7. Section 13.10 will give the table and the proof of Theorem 13.1.7 with the table, Section 13.11 will state what stays open, and Section 13.12 will describe the formal proof.
 
+### Worked examples
+
+**Example 13.1.12 (the invariants and the cells of four valuations).** Let $k$ be a field.
+
+1. Let $F = k(x, y, z, w)$, and let $\nu = \operatorname{ord}_x$ be the valuation of the discrete valuation ring $k[x, y, z, w]_{(x)}$. Its value group is $\mathbb{Z}$, so the rank is 1 and $r = 1$. Its residue field is $k[x, y, z, w]_{(x)}/(x) = k(y, z, w)$, so $d = 3$ and $s = 4 - 1 - 3 = 0$. Since $d \ne 0$, $\nu$ is in no cell. Arrow (b) moves it into the cell $(1, 0)$ over the field $k(y, z, w)$ (Example 13.4.9).
+2. Let $F = k(x, y, z, w)$, and let $\nu$ be the monomial valuation of Volume 3, Lemma 1.6.1, over the field $k(z, w)$, on $k(z, w)(x, y)$ with values in $\mathbb{R}$, $\nu(x) = 1$ and $\nu(y) = \sqrt 2$. By Volume 3, Example 1.6.3, over the field $k(z, w)$, distinct monomials $x^i y^j$ have distinct values, the value group is $\mathbb{Z} + \mathbb{Z}\sqrt 2$, and the residue field is $k(z, w)$. So the rank is 1, $r = 2$, $d = 2$ and $s = 0$. Again $\nu$ is in no cell. Over $k(z, w)$ it is in the cell $(2, 0)$ (Proposition 13.4.4).
+3. Let $F = k(x, y, z, w)$, and let $\nu$ be the monomial valuation over the field $k(z, w)$ on $k(z, w)(x, y)$ with values in $\mathbb{Z}^2$ with the lexicographic order, $\nu(x) = (0, 1)$ and $\nu(y) = (1, 0)$. By Volume 3, Example 1.6.4, over the field $k(z, w)$, the value group is $\mathbb{Z}^2$, the rank is 2 and the residue field is $k(z, w)$. So $r = 2$, $d = 2$ and $s = 0$. The rank is 2, so $\nu$ is in no cell, and arrow (a) treats it (Section 13.5).
+4. Let $F = k(x, y)$, let $\varphi = \sum_{i \ge 1} t^{i!} \in k[[t]]$, and let $\nu$ be the valuation of the arc $(t, \varphi(t))$ of Volume 3, Section 1.6. The series $\varphi$ is transcendental over $k(t)$ (Volume 3, Lemma 1.6.5), so $\nu(f) = \operatorname{ord}_t f(t, \varphi(t))$ is a valuation of $F/k$. Its value group is a subgroup of $\mathbb{Z}$ that contains $\nu(x) = 1$, so it is $\mathbb{Z}$, the rank is 1 and $r = 1$. Its residue field is a subfield of the residue field $k$ of $k((t))$ that contains $k$, so it is $k$ and $d = 0$. So $s = 2 - 1 - 0 = 1$, and $\nu$ lies in the cell $(1, 1)$, as Lemma 13.1.5 says. It is not an Abhyankar valuation.
+
+In items 1 to 3 the inequality of Proposition 13.1.3 is an equality, $r + d = 4$. In item 4 it is strict, $r + d = 1 < 2$.
+
+Status: elementary.
+
+Lean: this example is not in Lean.
+
 ### Exercises
 
 1. Find the rank, $r$, $d$ and $s$ of each valuation. (a) The order of vanishing along $x = 0$ on $k(x, y, z, w)$. (b) The monomial valuation of $k(x_1, x_2, x_3, x_4)$ with values in $\mathbb{Z}^4$ with the lexicographic order and $\nu(x_i) = e_i$, the $i$-th unit vector. (c) The valuation of Example 3.43.7 on $k(y, z, w)$. Hint: in (b) the values of the monomials are distinct, so the value group is $\mathbb{Z}^4$, and the convex subgroups are $0^{4-j} \times \mathbb{Z}^j$ (Volume 3, Example 1.2.7). In (c) the value group is $(\mathbb{Z} + \mathbb{Z}\sqrt 2) \times \mathbb{Z}$.
 2. Let $L$ be a perfect field of characteristic $p$, and let $y$ be transcendental over $L$. Show that $L(y)^p = L(y^p)$ and that $[L(y) : L(y)^p] = p$. Hint: $y$ is a root of $X^p - y^p$, and Lemma 13.1.9 over the field $L(y^p)$ gives its irreducibility.
 3. Show that a valuation of rank 0 is the trivial valuation, and that it has $d = n$ and $r = 0$. Deduce that the trivial valuation is in no cell. Hint: rank 0 means $\Gamma = 0$, so each nonzero element is a unit of $\mathcal{O}_\nu$.
 4. Show that $\mathrm{Core}(p, n)$ holds if and only if $\mathrm{LU}_{\mathrm{cell}}(p, r, n - r)$ holds for each $r$ with $1 \le r \le n$. Hint: use Lemma 13.1.5.
-5. Let $k = \mathbb{F}_p(t)$ with $t$ transcendental over $\mathbb{F}_p$, let $F = k(x)$, and let $\nu$ be the order of vanishing at the prime element $x^p - t$ of $k[x]$. Show that $\nu$ lies in the cell $(1, 0)$ and that $\kappa_\nu = k(t^{1/p})$ is purely inseparable of degree $p$ over $k$. Hint: Lemma 13.1.9 over $L = \mathbb{F}_p$ shows that $x^p - t$ is irreducible.
+5. Let $k = \mathbb{F}_p(t)$ with $t$ transcendental over $\mathbb{F}_p$, let $F = k(x)$, and let $\nu$ be the order of vanishing at the prime element $x^p - t$ of $k[x]$. Show that $\nu$ lies in the cell $(1, 0)$ and that $\kappa_\nu = k(t^{1/p})$ is purely inseparable of degree $p$ over $k$. Hint: Lemma 13.1.9 over $L = \mathbb{F}_p$, with $t$ in place of $y$, shows that $X^p - t$ is irreducible over $k$. The valuation ring is $k[x]_{(x^p - t)}$, its residue field is $k[x]/(x^p - t)$, and the residue of $x$ is a $p$-th root of $t$.
 
 ### What this section does not prove
 
@@ -180,7 +205,7 @@ The chapter has twelve sections. Sections 13.2 and 13.3 give the tools. Sections
 
 - Definitions 13.1.1, 13.1.2 and 13.1.4 are the definitions of Sections 2.7 and 3.43.
 - Proposition 13.1.3 is a theorem of the literature [Abh56], proved in Volume 3.
-- Lemma 13.1.5, Remark 13.1.6, Lemma 13.1.9 and Example 13.1.10 are elementary.
+- Lemma 13.1.5, Remark 13.1.6, Lemma 13.1.9 and Examples 13.1.10 and 13.1.12 are elementary.
 - Theorem 13.1.7 is a result of this project with cited input. It is not in a journal, and an outside expert has not read it. Its Lean form is in progress (tamnd/singularity-lean#687).
 - The second part of Remark 13.1.11 is open.
 
