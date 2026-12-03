@@ -79,7 +79,7 @@ The targets of this volume serve the list as follows. Target T1 is (R3), and it 
 | T2 | 5 | Theorem 5.1.1 | (K2), the tame part | a claim of this project, no outside reading | #580, proved in Lean for a prime $p$ in #698 and for the characteristic $0$ in #744 |
 | T3 | 6, 7 | Theorem 7.1.3 | (K2), the wild part | proved under the hypothesis (UP$_3$), which is open | #673 |
 | T4 | 8 | Theorem 8.1.2 | (K3), fields in the completion of the first level | result of this project; it names no case of K3 | #676, the form with $t_1 \in F$ proved in #777; the closure form, which contains the completion form, proved in tamnd/singularity-lean#768 and #777 |
-| T5 | 9 | Definitions 9.1.4 and 9.1.5 | (K3), the closure of the second level | T5-R proved in cells 1 to 3 of Chapter 9 and open in cell 4; T5-HR open | #678; T5-R in the case of transcendental type and Theorem 9.4.6 proved |
+| T5 | 9 | Definitions 9.1.4 and 9.1.5 | (K3), the closure of the second level | T5-R proved in cells 1 to 3 of Chapter 9 and open in cell 4; T5-HR open | #678; T5-R in the case of transcendental type, Theorem 9.4.6, box C1 (#819) and Corollaries P' and P'' (#823) proved; T5-R follows from SLE alone (#823), and SLE is open |
 | T6 | 13 | Theorem 13.1.7 | Layer I over an algebraically closed field, from (K2) and (K3) | result of this project with cited input | #687 |
 | T7 | 11 | Theorem 11.9.3 | (K2) and (K3), one step of degree $p$ | open for $n = 4$; as hard as (K2) and (K3) | #685 |
 | T8 | 12 | Conjecture 12.1.1 | (P), one integral variety | open | #686 |

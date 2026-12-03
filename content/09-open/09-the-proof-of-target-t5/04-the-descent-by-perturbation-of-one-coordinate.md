@@ -8,7 +8,7 @@ reviewed_by: []
 ---
 ## The descent by perturbation of one coordinate
 
-This section proves a descent inside the henselization. Question 3.59.15 asks: if $F \subseteq F' \subseteq F^h$ with $F'/F$ finite and M($F'$) holds, does M($F$) hold? We answer it in a family of cases. Let $B$ be a subfield of $F$ and $\eta \in F^h$ with $F \subseteq h(B(\eta))$. If M($B(\eta)$) holds and $\eta$ has a finite distance to the algebraic closure of $B$, then M($F$) holds (Theorem 9.4.6). The tool is the perturbation theorem of Section 3.52 in one variable over the base field $B$. We move $\eta$ to an element $\eta'$ of $F$ that is close to $\eta$. The Taylor map in the direction $\eta$ gives a valued isomorphism $B(\eta) \to B(\eta')$ (Lemma 9.4.3), and the relative form of Theorem 3.52.6 gives $h(B(\eta')) = h(B(\eta))$ (Lemma 9.4.4). So M passes to $B(\eta')$, and it goes up to $F$ by Lemma 3.45.8. Two corollaries follow (Corollaries 9.4.8 and 9.4.9). The second half of the section shows that the henselization keeps the transcendental type (Theorem 9.4.10). This answers the question that the research notes call Q$^h$. It also shows where Theorem 9.4.6 is new: over a base $B$ with M($B$), only when $\eta$ is not of transcendental type over $B$ (Propositions 9.4.13 and 9.4.14).
+This section proves a descent inside the henselization. Question 3.59.15 asks: if $F \subseteq F' \subseteq F^h$ with $F'/F$ finite and M($F'$) holds, does M($F$) hold? We answer it in a family of cases. Let $B$ be a subfield of $F$ and $\eta \in F^h$ with $F \subseteq h(B(\eta))$. If M($B(\eta)$) holds and $\eta$ has a finite distance to the algebraic closure of $B$, then M($F$) holds (Theorem 9.4.6). The tool is the perturbation theorem of Section 3.52 in one variable over the base field $B$. We move $\eta$ to an element $\eta'$ of $F$ that is close to $\eta$. The Taylor map in the direction $\eta$ gives a valued isomorphism $B(\eta) \to B(\eta')$ (Lemma 9.4.3), and the relative form of Theorem 3.52.6 gives $h(B(\eta')) = h(B(\eta))$ (Lemma 9.4.4). So M passes to $B(\eta')$, and it goes up to $F$ by Lemma 3.45.8. Two corollaries follow (Corollaries 9.4.8 and 9.4.9). The second half of the section shows that the henselization keeps the transcendental type (Theorem 9.4.10). This answers the question that the research notes call Q$^h$. It also shows where Theorem 9.4.6 is new: over a base $B$ with M($B$), only when $\eta$ is not of transcendental type over $B$ (Propositions 9.4.13 and 9.4.14). The last part treats the exchange pairs of the Lean plan of Target T5 (Definition 9.4.19). A pair $(u, v)$ with $u \in F$ and $v \in F^h$ replaces the transcendence basis $(x, t_1, t_2)$ by $(x, u, v)$ (Lemma 9.4.20). The field $k(x, u, v)$ has M (Corollaries 9.4.21 and 9.4.22, which the plan calls P' and P''), and then M($F$) follows from Lemma 3.45.8 or from Theorem 9.4.6 (Corollary 9.4.23). These steps are proved in Lean.
 
 ### Setting
 
@@ -88,7 +88,7 @@ The hypothesis $\Lambda < \infty$ is used in Step 2, and Remark 3.52.7 shows tha
 
 Status: elementary. We give the proof, and we do not claim that it is new. It is the remark after Definition 3.45.3.
 
-This statement is not in Lean.
+Lean: `Singularity.T5Perturb.hasPropertyM_of_algEquiv` (tamnd/singularity-lean#746, box E6), for a $k$-isomorphism that maps the valuation ring onto the valuation ring.
 
 *Proof.* The map $\varphi$ sends the valuation ring of $L$ onto that of $L'$, and the maximal ideal onto the maximal ideal. It sends a local ring $C_{\mathfrak q}$, with $C$ a finitely generated $k$-algebra, to $\varphi(C)_{\varphi(\mathfrak q)}$, which is again essentially of finite type over $k$. Regularity, regular systems of parameters, the fraction field and the domination by the valuation are kept. So $\varphi$ sends states to states (Definition 3.45.2, part 2), units to units, monomials to monomials (part 3), divisibility in a ring $A$ to divisibility in $\varphi(A)$ (part 4), and later states to later states (part 5). Let a state $(A'_0, D'_0)$ of $L'$ and a finite set $\Sigma' \subseteq L'^\times$ be given. Apply M($L$) to $(\varphi^{-1}(A'_0), \varphi^{-1}(D'_0))$ and $\varphi^{-1}(\Sigma')$, and apply $\varphi$ to the result. A state of $L'$ exists, because a state of $L$ exists. $\square$
 
@@ -131,7 +131,7 @@ Write $N(c_n) = \sum_{i \ge 1}D_i(c_n - \eta)^i$ with $D_i = N^{[i]}(\eta)$, the
 1. Let $(F, \nu)$ be a valued function field over $k$ of rank one, and let $k \subseteq B \subseteq F$ with M($B$). Let $\eta \in F^h$ be of transcendental type over $B$ and not dense, with $F \subseteq h(B(\eta))$. Then M($F$) holds.
 2. Assume the data of Target T5, and put $B = k(x, t_2)$. Let $\eta \in F^h$ with $F \subseteq h(B(\eta))$, and let $\eta$ be dense or of transcendental type over $B$. Then M($F$) holds.
 
-Status: a result of this project; the proof in this section has not had an outside reading. It has the cited input of Theorems 3.47.2 and 3.58.7 and Corollary 3.59.11. The research notes call it Corollary P'. Proposition 9.4.13 shows that part 2 gives nothing beyond Corollary 3.59.11, and Proposition 9.4.14 shows that part 1 also follows from Proposition 3.59.25.
+Status: a result of this project; the proof in this section has not had an outside reading. It has the cited input of Theorems 3.47.2 and 3.58.7 and Corollary 3.59.11. The research notes call it Corollary P'. The Lean plan of Target T5 uses this name for another statement, Corollary 9.4.21. Proposition 9.4.13 shows that part 2 gives nothing beyond Corollary 3.59.11, and Proposition 9.4.14 shows that part 1 also follows from Proposition 3.59.25.
 
 This statement is not in Lean.
 
@@ -143,7 +143,7 @@ The research plan of the target proves the dense case of part 2 with Target T4. 
 
 **Corollary 9.4.9 (the descent from the field of condition H2).** Assume the data of Target T5 and Setting S in its main case: $E = k(x, t_1)$, $t = t_2$, and $g = P(X) - t_1$ with a monic $P \in k(x)[X]$, so that Theorem 3.59.14, part 4, applies. Assume that $g$ is separable, that the Krasner condition (K) of Theorem 3.59.14 holds, and that $z = t - \eta$ is dense or of transcendental type over $k(x, \eta)$. Put $B = k(x, t)$. If $\operatorname{dist}(\eta, B^{ac}) < \infty$, then M($F$) holds.
 
-Status: a result of this project; the proof in this section has not had an outside reading. It has the cited input of Theorem 3.59.14. The research notes call it Corollary P''.
+Status: a result of this project; the proof in this section has not had an outside reading. It has the cited input of Theorem 3.59.14. The research notes call it Corollary P''. The Lean plan of Target T5 uses this name for another statement, Corollary 9.4.22.
 
 This statement is not in Lean.
 
@@ -266,6 +266,91 @@ This statement is not in Lean.
 
 By Theorem 9.4.10, parts A4 and B, a root of $g$ in $F^h \setminus E^h$ is possible only if $t$ is neither dense nor of transcendental type over $E$. In Setting S the element $t$ is of algebraic type by hypothesis, so this is consistent.
 
+### The property M of an exchange pair
+
+The Lean plan of Target T5 (tamnd/singularity-lean#678) reduces the case of algebraic type with $\lambda_1 < \infty$ to one statement, the second level exchange of Section 9.5. That statement asks for a pair $(u, v)$, with $u \in F$ and $v \in F^h$, that takes the place of $(t_1, t_2)$. This part defines such pairs and shows that each of them gives M($F$). The plan calls the two steps on the field $k(x, u, v)$ Corollaries P' and P''. They are not Corollaries 9.4.8 and 9.4.9, which the research notes give the same names. To keep the two apart, we write "P' of the plan" and "P'' of the plan" for the Lean statements, which are Corollaries 9.4.21 and 9.4.22 below.
+
+In this part we assume the data of Target T5. Let $L$ be a subfield of $\tilde\Omega$, and let $y \in \tilde\Omega$ be transcendental over $L$. We say that $y$ is *good* over $L$ if $y$ is dense or of transcendental type over $L$. This is the word of Sections 9.1 and 9.7.
+
+**Definition 9.4.19 (an exchange pair).** An *exchange pair* is a pair $(u, v)$ with $u \in F$ and $v \in F^h$ such that:
+
+1. $v$ is transcendental over $k(x, u)$;
+2. $F \subseteq h(k(x, u, v))$;
+3. $v$ is good over $k(x, u)$ (case (a)), or $u - v$ is transcendental over $k(x, v)$ and good over $k(x, v)$ (case (b));
+4. if $v \notin F$, then $\operatorname{dist}(v, k(x, u)^{ac}) < \infty$.
+
+Status: a definition of the Lean plan of Target T5 (Section 3.5 of the plan, tamnd/singularity-lean#678).
+
+Lean: `Singularity.T5Assembly.IsExchangePair`. The Lean form takes the henselization of $F$ inside an algebraic closure $\Omega$ of $F$, with a valuation ring of $\Omega$ over the valuation ring of $F$. It writes "good" as `Singularity.IsGoodOver`: the distance is not finite, or the approximation type is transcendental. It asks condition 1, but not the transcendence of $u - v$ in case (b). Lemma 9.4.20 shows that both follow from condition 2.
+
+A pair $(u, v)$ of the statement (SLE) of Theorem 9.5.10 is an exchange pair of case (a). Indeed, $F$ is algebraic over $k(x, u, v)$, so $x, u, v$ are algebraically independent, and this gives condition 1. Conditions 2, 3 and 4 are the conditions of (SLE).
+
+**Lemma 9.4.20 (the exchange of a transcendence basis).** Let $u \in F$ and $v \in F^h$, put $K = k(x, u, v)$, and assume that $F \subseteq h(K)$. Then:
+
+1. $t_1$ and $t_2$ are algebraic over $K$.
+2. The elements $x_1, \dots, x_m, u, v$ are algebraically independent over $k$. So they form a transcendence basis of $K$ over $k$, and $\operatorname{trdeg}_kK = m + 2$. In particular $u$ is transcendental over $K_0$, and $v$ is transcendental over $k(x, u)$.
+3. The element $v$ is transcendental over $K_0$, the element $u - v$ is transcendental over $k(x, v)$, and $K = k(x, v)(u - v)$.
+
+Status: elementary. We give the proof, and we do not claim that it is new.
+
+Lean: `Singularity.T5ExchangeBase.isAlgebraic_of_mem_henselization` (part 1), `Singularity.T5ExchangeBase.transcendental_of_isAlgebraic` ($u$ is transcendental over $K_0$) and `Singularity.T5ExchangeBase.algebraicIndependent_exchange` (part 2, with condition 1 of Definition 9.4.19 as a hypothesis), tamnd/singularity-lean#823.
+
+*Proof.* (1) The field $h(K)$ is a henselization of $K$, so it is algebraic over $K$ (fact (a) of Section 3.45). It contains $F$, so it contains $t_1$ and $t_2$.
+
+(2) The field $F = k(x, t_1, t_2)$ has the transcendence degree $m + 2$ over $k$ (Lemma 9.1.2, part 3), and it is generated by the $m + 2$ elements $x, t_1, t_2$. So these elements are algebraically independent over $k$. The field $K(t_1, t_2)$ contains them, so $\operatorname{trdeg}_kK(t_1, t_2) \ge m + 2$. By part 1, $K(t_1, t_2)$ is algebraic over $K$, so $\operatorname{trdeg}_kK = \operatorname{trdeg}_kK(t_1, t_2) \ge m + 2$. The $m + 2$ elements $x, u, v$ generate $K$ over $k$, so some of them form a transcendence basis of $K$ over $k$. This basis has at least $m + 2$ elements. So it contains all of $x, u, v$, and these elements are algebraically independent.
+
+(3) By part 2, $x, v, u$ are algebraically independent. So $v$ is transcendental over $K_0$, and $u$ is transcendental over $k(x, v)$. Since $v \in k(x, v)$, we have $k(x, v)(u - v) = k(x, v)(u) = K$, and $u - v$ is transcendental over $k(x, v)$, because $u$ is. $\square$
+
+Part 2 is an exchange in the sense of Steinitz: the transcendence basis $(x, t_1, t_2)$ of $F$ is replaced by $(x, u, v)$, and $F$ stays algebraic over the new field $K$. The Lean proof makes the exchange one element at a time. Assume that $u$ is algebraic over $K_0$. The element $t_1$ is algebraic over $K_0(u, v)$, so it is algebraic over $K_0(v)$. The element $t_1$ is transcendental over $K_0$. So $v$ is algebraic over $K_0(t_1)$: otherwise $v$ and $t_1$ are algebraically independent over $K_0$, and $t_1$ is transcendental over $K_0(v)$. Now $t_2$ is algebraic over $K_0(u, v)$, and $u$ and $v$ are algebraic over $K_0(t_1) = E$. So $t_2$ is algebraic over $E$, against Definition 9.1.1, part 4. Thus $u$ is transcendental over $K_0$, and condition 1 of Definition 9.4.19 then gives part 2.
+
+**Corollary 9.4.21 (the property M of the exchange field; P' of the plan).** Let $(u, v)$ be an exchange pair, and put $K = k(x, u, v) \subseteq F^h$. Then $(K, \nu)$ is a valued function field over $k$ of rank one with $\operatorname{trdeg}_kK = m + 2$, it is immediate over $K_0$, and M($K$) holds.
+
+Status: a result of this project; the proof in this section has not had an outside reading. It has the cited input of Theorem 3.47.2, Proposition 3.45.10 and Theorem 3.58.7.
+
+Lean: `Singularity.T5ExchangeBase.hasPropertyM_baseIn_sup` (tamnd/singularity-lean#823), with the field $k(x, u) \sqcup k(v)$ inside $\Omega$. Steps 2 to 5 below are `Singularity.T5ExchangeBase.hasPropertyM_of_exchange` and `Singularity.T5ExchangeBase.hasPropertyM_of_isGoodOver`. Step 1 uses `Singularity.T5ExchangeBase.isImmediateOver_of_forall_approx` and `Singularity.T5ExchangeBase.ringKrullDim_comap_eq_one`. The Lean statement asks the data of T5-R, but the proof does not use $\lambda_2 < \infty$.
+
+*Proof.* Step 1: the field $K$. The field $K$ is finitely generated over $k$, and $K_0 \subseteq K \subseteq F^h$. The extension $F^h/F$ is immediate (fact (a) of Section 3.45), and $F/K_0$ is immediate (Lemma 9.1.2, part 2). So $F^h$ has the value group $\Gamma$ and the residue field $k$, as $K_0$ has. The value group and the residue field of $K$ lie between those of $K_0$ and $F^h$. So $K/K_0$ is immediate, $K$ has the value group $\Gamma \ne 0$ in $\mathbb{R}$, and $K$ has rank one. The valuation is trivial on $k$. By Lemma 9.4.20, part 2, $\operatorname{trdeg}_kK = m + 2$.
+
+Step 2: the good element. In case (a) put $g = u$ and $h = v$. In case (b) put $g = v$ and $h = u - v$. Put $E' = K_0(g)$. By Lemma 9.4.20, parts 2 and 3, $g$ is transcendental over $K_0$, $h$ is transcendental over $E'$, and $K = E'(h)$. By condition 3 of Definition 9.4.19, $h$ is good over $E'$.
+
+Step 3: M($E'$). We check Definition 3.46.1 for $E' = K_0(g)$, with $u = x$ and $y = g$. The field $k$ is algebraically closed of characteristic $p$, and $m \ge 1$ (Lemma 9.1.3). The element $g$ is transcendental over $K_0$. The field $E'$ lies between $K_0$ and $K$, so it is immediate over $K_0$ by Step 1. So $\nu$ has rank one on $E'$, its residue field is $k$, and the values of $x$ are linearly independent over $\mathbb{Q}$. Thus $E'$ is in Setting RF. Its value group $\Gamma$ is free of rank $m$, which is case (b) of Theorem 3.47.2, part 1. Theorem 3.47.2, part 3, gives M($E'$).
+
+Step 4: $h$ is dense over $E'$. Then $h$ lies in the closure of $E'$ in $\hat F$. This closure is a field (Lemma 3.57.1, part 1), so it contains $E'(h) = K$. So $E'$ is dense in $K$. We apply Proposition 3.45.10 to the valued function field $K$ of rank one (Step 1), the field $E'$, $s = 1$ and $y = h$. It gives M($K$).
+
+Step 5: $h$ is of transcendental type over $E'$ and not dense. By Lemma 3.58.4, part 2, there is a pCs in $E'$ of transcendental type with the limit $h$. We apply Theorem 3.58.7 to the valued function field $K$ of rank one in the place of $F$, the field $E'$ and $t = h$. It gives M($E'(h)$) = M($K$). $\square$
+
+The exchange of Lemma 9.4.20 is needed for Steps 2 and 3. Theorem 3.47.2 gives M($K_0(g)$) only when $g$ is transcendental over $K_0$, and Steps 4 and 5 need $K = K_0(g)(h)$. Condition 3 of Definition 9.4.19 speaks only of the element $h$. In case (a) it says nothing about $u$ over $K_0$, and in case (b) it says nothing about $v$ over $K_0$. These facts come from the condition $F \subseteq h(K)$ and from the transcendence degree of $F$. This is the only place in the proof where the old basis $(x, t_1, t_2)$ is used.
+
+The two kinds of a good element give M for two reasons. If $h$ is dense, the step from $E'$ to $K$ keeps the closure, and M goes up by the completion principle (Proposition 3.45.10). If $h$ is of transcendental type and not dense, each polynomial over $E'$ has a fixed value on a ball around $h$ (Definition 3.58.2), and M goes up by Theorem 3.58.7. By Remark 3.58.8, Theorem 3.58.7 covers the dense case too, so Step 4 is a short cut. The Lean proof takes another route in the dense case. There $E'$ is dense in $K$ and $K/K_0$ is immediate, and these are the data of Target T4 for $(x, g)$ with $s = 2$. So Corollary 8.1.3 (`Singularity.T4Final.propertyMCompleteFirstLevel_holds`) gives M($K$). In the case of transcendental type the Lean proof uses Target T9 (`Singularity.T9Assembly.propertyMPseudoLimitStep_holds`), which is Theorem 3.58.7.
+
+The distance of $h$ to $E'$ and the approximation type of $h$ over $E'$ depend only on the values of the elements of $K$. So they are the same in $K$, in $F^h$ and in $\tilde\Omega$. The Lean proof moves them from $\Omega$ to $K$ with `Singularity.T5ExchangeBase.isGoodOver_of_map`. The proof uses neither condition 4 of Definition 9.4.19 nor $\lambda_1 < \infty$ nor $\lambda_2 < \infty$.
+
+**Corollary 9.4.22 (the exchange field inside $F$; P'' of the plan).** Let $(u, v)$ be an exchange pair with $v \in F$. Then $K = k(x, u, v)$ is a subfield of $F$, and M($K$) holds for $K$ with the restriction of the valuation of $F$.
+
+Status: elementary, given Corollary 9.4.21 and Lemma 9.4.5.
+
+Lean: the named statement `Singularity.T5Assembly.ExchangeBasePropertyM` is Corollaries 9.4.21 and 9.4.22 together. It is proved for each $p$ with no hypothesis by `Singularity.T5ExchangeBase.exchangeBasePropertyM_holds` (tamnd/singularity-lean#823). The Lean statement asks the data of T5-R with $\lambda_1 < \infty$. In Lean, $F$ and $\Omega$ are different fields, and $v = \iota(v_0)$ with $v_0 \in F$, where $\iota \colon F \to \Omega$ is the embedding. The image of $k(x, u, v_0)$ under $\iota$ is $k(x, u)(v)$ (`Singularity.T5Assembly.baseIn_sup_eq_map`), and the transfer of M is `Singularity.T5Perturb.hasPropertyM_of_algEquiv` (Lemma 9.4.5, box E6).
+
+*Proof.* The elements $x, u, v$ lie in $F$, so $K \subseteq F$. The valuation of $F^h$ extends the valuation of $F$, so the two restrictions to $K$ agree. Corollary 9.4.21 gives M($K$). $\square$
+
+In this section $F$ is a subfield of $F^h$, so Corollary 9.4.22 is Corollary 9.4.21 read inside $F$. If one takes $F^h$ as a separate field with an embedding $\iota \colon F \to F^h$ that keeps $\nu$, as the Lean proof does, then $\iota$ gives a $k$-isomorphism from $k(x, u, v_0)$ onto $K$ that keeps $\nu$, and Lemma 9.4.5 moves M from $K$ to $k(x, u, v_0)$. This is the content of P'' of the plan.
+
+**Corollary 9.4.23 (an exchange pair gives M($F$)).** If an exchange pair exists, then M($F$) holds, and $\nu$ has local uniformization on $F$.
+
+Status: a result of this project; the proof in this section has not had an outside reading. It has the cited input of Lemma 3.45.8, Theorem 9.4.6 and the inputs of Corollary 9.4.21.
+
+Lean: `Singularity.T5Assembly.hasPropertyM_of_isExchangePair`, with its hypotheses proved by `Singularity.T5Descent.t5DescentHypotheses_holds` (tamnd/singularity-lean#823). The Lean statement asks the data of T5-R with $\lambda_1 < \infty$. In the case $v \in F$ it uses `Singularity.T2Assembly.finite_separable_dense_of_le_henselization` and `Singularity.T2Transfer.hasPropertyM_of_denseSubfield`, a form of Lemma 3.45.8 for a finite separable extension with a dense subfield.
+
+*Proof.* Let $(u, v)$ be an exchange pair, and put $K = k(x, u, v)$.
+
+Case $v \in F$. By Corollary 9.4.22, $K \subseteq F$ and M($K$) holds. The field $F$ lies in $h(K)$, which is a henselization of $K$. So $F$ is algebraic over $K$. It is finitely generated over $k$, hence over $K$. So $F/K$ is finite, and $F \subseteq K^h$ with the restricted valuation. Lemma 3.45.8 gives M($F$).
+
+Case $v \notin F$. Put $B = k(x, u)$ and $\eta = v$. Then $k \subseteq B \subseteq F$, $\eta \in F^h$ and $F \subseteq h(B(\eta))$ by condition 2. M($B(\eta)$) = M($K$) holds by Corollary 9.4.21, and $\operatorname{dist}(\eta, B^{ac}) < \infty$ by condition 4. Theorem 9.4.6 gives M($F$).
+
+In both cases Lemma 3.45.6 gives local uniformization. $\square$
+
+So the descent of this section closes each case in which an exchange pair exists. A pair of (SLE) in Theorem 9.5.10 is of case (a), and Theorem 9.5.10 already gives M($F$) for it. Corollary 9.4.23 also covers case (b). Section 9.5 uses Corollary 9.4.23 to show that T5-R follows from the second level exchange alone (Corollary 9.5.26). The second level exchange is open, so Corollary 9.4.23 does not prove T5-R.
+
 ### Exercises
 
 1. Show that Lemma 9.4.1 fails for an element of algebraic type. In Test 2, show that $\operatorname{dist}(t_2, E) = -1$, but $\nu(t_2 - \vartheta) = \nu(z) > 0$ with $\vartheta \in E^{ac}$. Hint: Example 9.1.8, part 3, and Proposition 3.58.12, part 2.
@@ -284,17 +369,18 @@ By Theorem 9.4.10, parts A4 and B, a root of $g$ in $F^h \setminus E^h$ is possi
 
 ### Status
 
-- Lemmas 9.4.1 and 9.4.5 are elementary. Section 9.6 states Lemma 9.4.1 again with its converse.
+- Lemmas 9.4.1, 9.4.5 and 9.4.20 and Corollary 9.4.22 are elementary. Definition 9.4.19 is a definition of the Lean plan of Target T5. Section 9.6 states Lemma 9.4.1 again with its converse.
 - Lemmas 9.4.2, 9.4.3 and 9.4.4 are the case $n = 0$ of Lemma 3.52.9, Lemma 3.52.5 and Theorem 3.52.6 over a base field on which $\nu$ may be nontrivial. They are results of this project, and the proofs in this section have not had an outside reading.
 - Theorem 9.4.6, Lemma 9.4.7, Corollaries 9.4.8, 9.4.9, 9.4.11 and 9.4.12, Propositions 9.4.13 and 9.4.15, and Examples 9.4.16 to 9.4.18 are results of this project. Their proofs in this section have not had an outside reading. They rest on cited results of Sections 3.45, 3.47, 3.52, 3.57, 3.58 and 3.59, which are results of this project with a written proof and no outside reading.
 - In Theorem 9.4.10, part A3 for $w$ transcendental over $B$ is due to Kuhlmann and Vlahu [KV14]. The rest is a result of this project.
 - In Proposition 9.4.14, the existence of $\eta'$ is [KV14, Theorem 11.1].
-- Lemma 9.4.4 and Theorem 9.4.6 are proved in Lean (`Singularity.T5PerturbSeparable.relativePerturbation_holds` and `Singularity.T5PerturbSeparable.descentByPerturbation_holds`, tamnd/singularity-lean#678). No other statement of this section is in Lean.
+- Corollaries 9.4.21 and 9.4.23 are results of this project. Their proofs in this section have not had an outside reading.
+- Lemma 9.4.4 and Theorem 9.4.6 are proved in Lean (`Singularity.T5PerturbSeparable.relativePerturbation_holds` and `Singularity.T5PerturbSeparable.descentByPerturbation_holds`, tamnd/singularity-lean#678). Lemma 9.4.5 is proved in Lean (`Singularity.T5Perturb.hasPropertyM_of_algEquiv`, tamnd/singularity-lean#746). Lemma 9.4.20 and Corollaries 9.4.21 and 9.4.22 are proved in Lean for each prime $p$ with no hypothesis (`Singularity.T5ExchangeBase.exchangeBasePropertyM_holds`, tamnd/singularity-lean#823), and Corollary 9.4.23 is proved in Lean in the data of T5-R with $\lambda_1 < \infty$ (`Singularity.T5Assembly.hasPropertyM_of_isExchangePair` with `Singularity.T5Descent.t5DescentHypotheses_holds`, tamnd/singularity-lean#823). No other statement of this section is in Lean.
 - No outside expert has read this section.
 
 ### Notes and references
 
-The section comes from two rounds of research notes on Target T5. The first round proved Lemmas 9.4.1 to 9.4.5 (P1 to P5 there), Theorem 9.4.6 (Theorem P), Lemma 9.4.7 (Lemma Q) and Corollaries 9.4.8 and 9.4.9 (P' and P''), and it asked the question Q$^h$. The second round answered Q$^h$ (Theorem 9.4.10) and drew the consequences of Propositions 9.4.13 to 9.4.15. A referee report on the second round corrected the status lines and added the hypothesis of immediacy in Corollary 9.4.12, part 3. Three statements of the research plan of the target needed a repair: the plan states Lemma 9.4.1 with a weak inequality, it states Lemma 9.4.4 without the hypothesis $\eta' \in L$, and it proves the dense case of Corollary 9.4.8, part 2, with Target T4. Pseudo Cauchy sequences are due to Kaplansky [Kap42]. The relative approximation degree and the dehenselization in transcendence degree one are due to Kuhlmann and Vlahu (F.-V. Kuhlmann and I. Vlahu, cited below as [KV14]); Remark 3.52.15 compares Theorem 3.52.6 with their Theorems 10.7 and 11.1. Theorem 9.4.10 extends their Lemmas 10.2 and 10.6 to the algebraic elements of the henselization. The Krasner step, Lemma 3.45.11, is the form of [KK09, Proposition 3.11] that Section 3.45 uses.
+The section comes from two rounds of research notes on Target T5. The first round proved Lemmas 9.4.1 to 9.4.5 (P1 to P5 there), Theorem 9.4.6 (Theorem P), Lemma 9.4.7 (Lemma Q) and Corollaries 9.4.8 and 9.4.9 (P' and P''), and it asked the question Q$^h$. The second round answered Q$^h$ (Theorem 9.4.10) and drew the consequences of Propositions 9.4.13 to 9.4.15. A referee report on the second round corrected the status lines and added the hypothesis of immediacy in Corollary 9.4.12, part 3. The Lean plan of Target T5 (tamnd/singularity-lean#678) uses the names Corollary P' and Corollary P'' for other statements: the property M of the field $k(x, u, v)$ of an exchange pair, inside $F^h$ and inside $F$. These are Corollaries 9.4.21 and 9.4.22. Three statements of the research plan of the target needed a repair: the plan states Lemma 9.4.1 with a weak inequality, it states Lemma 9.4.4 without the hypothesis $\eta' \in L$, and it proves the dense case of Corollary 9.4.8, part 2, with Target T4. Pseudo Cauchy sequences are due to Kaplansky [Kap42]. The relative approximation degree and the dehenselization in transcendence degree one are due to Kuhlmann and Vlahu (F.-V. Kuhlmann and I. Vlahu, cited below as [KV14]); Remark 3.52.15 compares Theorem 3.52.6 with their Theorems 10.7 and 11.1. Theorem 9.4.10 extends their Lemmas 10.2 and 10.6 to the algebraic elements of the henselization. The Krasner step, Lemma 3.45.11, is the form of [KK09, Proposition 3.11] that Section 3.45 uses.
 
 - [Kap42] I. Kaplansky, Maximal fields with valuations, Duke Math. J. 9 (1942), 303-321. Used: pseudo Cauchy sequences and their types, through Lemmas 3.58.3 and 3.58.4.
 - [KK09] H. Knaf and F.-V. Kuhlmann, Every place admits local uniformization in a finite extension of the function field, Adv. Math. 221 (2009), arXiv math/0702856. Used: the Krasner step, through Lemma 3.45.11.
