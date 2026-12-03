@@ -194,19 +194,19 @@ The field. Each generator of $F$ has a power in $M$, so $F/M$ is algebraic and f
 $$\nu(g(x', z')) = \nu_\gamma(\rho(g(X', \varphi'))) = \nu_{\gamma'}(g(X', \varphi')).$$
 The map $g(x', z') \mapsto g(X', \varphi')$ is injective, so $\varphi'_1, \dots, \varphi'_s$ are algebraically independent over $k(X')$. So $(M, \nu)$ is the rational arc pair with the values $\gamma'$ and the arc $\varphi'$. Proposition 11.14.14 gives the arc chart $k[x', z']_{(x', z')}$ of $(M, \nu)$. Corollary 11.14.11, part 1, applied to $(F, \nu)$ and the subfield $M$, gives $\mathrm{MJ}(F, \nu)$ for $M$, each $A$ and each $f$. For $M = F^q$ take $q_i = q'_l = q$. Since $k$ is perfect, $F^q = k(x^q, z^q)$. $\square$
 
-The condition $q_i \le q'_l$ is needed for this proof. For $M = k(x_1^p, x_2, \dots, x_r, z)$ the series $\varphi_l$ is not a series in $X_1^p, X_2, \dots, X_r$ in general. We do not know an arc chart for such $M$. So Problem 11.14.16 stays open.
+The condition $q_i \le q'_l$ is needed for this proof. For $M = k(x_1^p, x_2, \dots, x_r, z)$ the series $\varphi_l$ is not a series in $X_1^p, X_2, \dots, X_r$ in general. Corollary 11.16.8 gives an arc chart for such $M$ when $\Gamma_M = \Gamma_F$, for example when $\varphi_1$ has the leading exponent $e_1$ (Example 11.16.14). We do not know an arc chart for the other such $M$. So Problem 11.14.16 stays open.
 
 ### The open questions
 
 **Problem 11.15.10 (arc charts in the complete case).** Let $(M, \nu) \in \mathcal{C}(n, k)$ with $s \ge 1$, and let $(M, \nu)$ be in the complete case. Show that $(M, \nu)$ has an arc chart, or give a counterexample.
 
-Status: open in this handbook. Corollary 11.15.4 shows that the complete case is necessary. This statement is not in Lean.
+Status: answered in the negative in this handbook by Theorem 11.16.10. Corollary 11.15.4 shows that the complete case is necessary, and Theorem 11.16.6 gives a criterion for an arc chart in the complete case. Result of this project, not in a journal. No outside referee has read this proof. This statement is not in Lean.
 
-This is the corrected form of Problem 11.14.15. By Proposition 11.15.6, $M$ has a valued embedding into $S_\gamma$. An arc chart asks for more: by Corollary 11.15.4, the images of the parameters $y_l$ must be power series in the images of the $x_i$. The support of an admissible series can come close to the hyperplane $\beta \cdot \gamma = 0$ along a sequence of points that does not lie in any translate of a rational cone in the half space $\beta \cdot \gamma > 0$. We do not know if a choice of other parameters avoids this. A positive answer gives $\mathrm{MJ}(F, \nu)$ for each pair whose subfields of finite index are all in the complete case.
+This is the corrected form of Problem 11.14.15. By Proposition 11.15.6, $M$ has a valued embedding into $S_\gamma$. An arc chart asks for more: by Corollary 11.15.4, the images of the parameters $y_l$ must be power series in the images of the $x_i$. The support of an admissible series can come close to the hyperplane $\beta \cdot \gamma = 0$ along a sequence of points that does not lie in any translate of a rational cone in the half space $\beta \cdot \gamma > 0$. We do not know if a choice of other parameters avoids this. A positive answer gives $\mathrm{MJ}(F, \nu)$ for each pair whose subfields of finite index are all in the complete case. Section 11.16 shows that other parameters do not always avoid this: Theorem 11.16.10 builds a pair in the complete case with $s = 1$ and no arc chart.
 
 **Problem 11.15.11 (MJ for the pairs of Theorem 11.15.7).** Let $(F, \nu)$ be a pair of Theorem 11.15.7. Prove $\mathrm{MJ}(F, \nu)$, or show that it fails.
 
-Status: open in this handbook. We do not know a proof. This statement is not in Lean.
+Status: open in this handbook. We do not know a proof. Problem 11.16.11 asks the same question for the pairs of Theorem 11.16.10, which are in the complete case. This statement is not in Lean.
 
 The method of Section 11.14 does not apply, by Theorem 11.15.7, part 3. For $r = 2$ the pair lies in $\mathcal{C}(3, k)$, so a solution decides $\mathrm{MJ}$ for a part of the pairs of $\mathcal{C}(3, k)$ with $s = 1$ (Problem 11.13.13).
 

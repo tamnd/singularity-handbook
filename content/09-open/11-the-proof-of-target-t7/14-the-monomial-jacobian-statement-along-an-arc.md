@@ -279,13 +279,13 @@ A rational arc pair with $r = 1$ has $\Gamma_F \cong \mathbb{Z}$, so Theorem 11.
 
 **Problem 11.14.15 (arc charts for $s \ge 1$).** Let $(M, \nu) \in \mathcal{C}(n, k)$ with $s \ge 1$ and a finitely generated value group. Show that $(M, \nu)$ has an arc chart.
 
-Status: false in general. Theorem 11.15.7 and Corollary 11.15.8 give, for each $n \ge 3$, a pair with $s = 1$ and $\Gamma \cong \mathbb{Z}^{n-1}$ that has no arc chart. By Corollary 11.15.4 a pair with an arc chart is in the complete case. Problem 11.15.10 asks the question for the pairs in the complete case, and it is open. This statement is not in Lean.
+Status: false in general. Theorem 11.15.7 and Corollary 11.15.8 give, for each $n \ge 3$, a pair with $s = 1$ and $\Gamma \cong \mathbb{Z}^{n-1}$ that has no arc chart. By Corollary 11.15.4 a pair with an arc chart is in the complete case. Problem 11.15.10 asks the question for the pairs in the complete case, and Theorem 11.16.10 answers it in the negative. This statement is not in Lean.
 
 By Corollary 11.14.11, a positive answer would give $\mathrm{MJ}(F, \nu)$ for each pair with $s \ge 1$ and a finitely generated value group. For $n = 3$ it would give $\mathrm{MJ}$ for the pairs with $s = 1$ and $\Gamma \cong \mathbb{Z}^2$, and for $n \ge 4$ it would give $\mathrm{MJ}$ in the cell 3. Section 11.15 shows that this route is closed for the pairs outside the complete case. If $\Gamma_M$ is not finitely generated, then $(M, \nu)$ has no arc chart by Lemma 11.14.3, part 2. So the method of this section does not reach the cell 4, the pairs of $\mathcal{C}(3, k)$ with $s = 1$ and a value group that is not finitely generated, or the pairs with $s = 2$ and a value group that is not discrete. For these Problems 11.13.12 and 11.13.13 stay open.
 
 **Problem 11.14.16 (MJ for rational arc pairs).** Let $(F, \nu)$ be a rational arc pair with $r \ge 2$ and $s \ge 1$. Prove $\mathrm{MJ}(F, \nu)$, that is, $\mathrm{MJ}$ for each subfield $M$ of finite index.
 
-Status: open in this handbook. Proposition 11.14.14 proves the case $M = F$, and Proposition 11.15.9 proves the case of the subfields $k(x_1^{q_1}, \dots, x_r^{q_r}, z_1^{q'_1}, \dots, z_s^{q'_s})$ with $q_i \le q'_l$, for example $M = F^q$. This statement is not in Lean.
+Status: open in this handbook. Proposition 11.14.14 proves the case $M = F$, and Proposition 11.15.9 proves the case of the subfields $k(x_1^{q_1}, \dots, x_r^{q_r}, z_1^{q'_1}, \dots, z_s^{q'_s})$ with $q_i \le q'_l$, for example $M = F^q$. Corollary 11.16.8 proves the case of the subfields with $\Gamma_M = \Gamma_F$. Problem 11.16.12 asks for the rest. This statement is not in Lean.
 
 ### Worked examples
 

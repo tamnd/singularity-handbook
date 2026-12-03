@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Chapter 11 (The proof of Target T7): Section 11.16 (Arc charts in the complete case). Problem 11.15.10 has the answer no: for each $r \ge 2$ there is a pair of $\mathcal{C}(r + 1, k)$ with $s = 1$ and $\Gamma \cong \mathbb{Z}^r$ that is in the complete case and has no arc chart (Theorem 11.16.10), by an angle obstruction (Theorem 11.16.9). A pair has an arc chart if and only if some separating transcendence basis over the field of the first parameters goes to conical admissible series (Theorem 11.16.6), through a lift of arc charts along dense finite separable extensions (Theorem 11.16.5). Each subfield of finite index with the same value group of a pair with a conical embedding, for example of a rational arc pair, has an arc chart and satisfies $\mathrm{MJ}$ (Corollary 11.16.8). Problems 11.16.11 and 11.16.12 are open. The statuses of Problems 2.8.16, 11.14.15, 11.14.16, 11.15.10 and 11.15.11, the table of Section 2.8, the introduction of Chapter 11, the table of Section 11.10 and the solutions are updated.
+
 ### Changed
 
 - Volume 9, Part 12: Section 12.14 (From varieties to models) gets a subsection on the trace ideal. For a finite set $F$ of rational functions over a domain $A$, the ideal $F \cdot (A : FA)$ commutes with localization, and it is invertible only where $F$ is principal, also after a pull back to a larger local ring (Proposition 12.14.16). On a model it gives a coherent ideal with invertible locus $U \setminus N$ (Corollary 12.14.17), so Steps 2 and 6 of the proof of Theorem 12.14.14 need no divisor and no factoriality. Remark 12.14.18 compares it with the twist by the polar divisor, and Exercise 12.14.8, with its solution in Section 12.12, computes an example where the two differ. The Lean lines of Section 12.14 also name tamnd/singularity-lean#803: the scheme of a model is normal if and only if the model is normal, and Corollary 12.14.9 holds for a set with a common denominator.
