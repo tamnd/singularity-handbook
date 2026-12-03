@@ -1,0 +1,436 @@
+---
+title: The step of algebraic type and the exchange
+nodes: []
+sources: [Kap42, KK09, Kuh10, Kuh-book]
+status: drafted
+drafted_by: writer
+reviewed_by: []
+---
+## The step of algebraic type and the exchange
+
+This section studies cell 4 of Section 9.1: Setting S of Definition 3.59.1, where $t_2$ is of algebraic type over $E = k(x, t_1)$. It does not prove Target T5-R in cell 4. It proves a list of partial results, and it states each part that stays open with its exact gap. First we show that the choice of the generator $t$ of $F$ over $E$ does not matter (Proposition 9.5.1), and we give an Artin-Schreier criterion for the Krasner condition (K) of Theorem 3.59.14 (Proposition 9.5.2). Next we show that (K) is used only to put a root of $g$ into $F^h$ (Lemma 9.5.3), and we describe when such a root exists (Proposition 9.5.5). Then we give two new descents in the smallest open case, Question 3.59.23 (Propositions 9.5.6 and 9.5.7), and a family of descents from the field of condition H2 (Propositions 9.5.8 and 9.5.9). Theorem 9.5.10 shows that the form of cell 3 with one element in $F^h$ (the statement SLE of the research notes) is equivalent to its form inside $F$. The middle part of the section studies the tower of Section 3.59, which exchanges the two sides. The relative degrees $[A(U) : N(U)]$ of Section 9.7 control it, and they can be infinite if a base field has an infinite chain of immediate extensions (Proposition 9.5.11). The last part studies the gap $\operatorname{dist}(\eta, B) < \operatorname{dist}(\eta, B^{ac}) = \infty$, where Theorem 9.4.6 does not apply. Theorem 9.5.16 gives an intrinsic test for the harmless form of the gap, and Corollary 9.5.18 describes what remains. Theorem 9.5.22 collects the proved part.
+
+### Setting
+
+We keep the data of Target T5 (Definition 9.1.1) and the notation of the Setting of Section 9.4: the completion $\hat F$, the henselization $F^h$ inside $\hat F$, the algebraic closure $\tilde\Omega$ of $\hat F$, the henselization $h(A)$ inside $F^h$, the algebraic closure $L^{ac}$ and the separable closure $L^{sep}$ in $\tilde\Omega$, the closure $\bar L$ in $\hat F$, and the words "dense", "of transcendental type" and "not dense". We write $N_1 = h(E)$, as in Definition 9.1.1. When we use Setting S, we take $F^h$ inside $\hat F$, so that $E^h = h(E) = N_1$ and the roots $\eta_1, \dots, \eta_d$ of $g$ lie in $\tilde\Omega$. We write $\delta = \operatorname{dist}(t, E)$ and $z = t - \eta$ for a root $\eta$ of $g$, as in Proposition 3.59.4 and Theorem 3.59.14. In the main case of Setting S we have $E = k(x, t_1)$, $t = t_2$ and $g = P(X) - t_1$ with a monic $P \in k(x)[X]$. For a subfield $L \subseteq \hat F$ that contains $K_0$ and an element $y \in \hat F$ that is transcendental over $L$, the three cases "dense", "of transcendental type and not dense" and "of algebraic type" are exclusive, and they cover all cases (Setting of Section 9.4). We say that $y$ is in the *total gap* over $L$ if $y$ is of algebraic type over $L$ and $\operatorname{dist}(y, L^{ac}) = \infty$. For a subfield $U \subseteq F^h$ that is finitely generated of transcendence degree one over $K_0$, we use the fields $N(U) = h(U)$ and $A(U)$, the states, the moves and the states good on side 1 of Section 9.7, and we write $A_1 = A(E)$. A pair $(u, v)$ of elements of $F^h$ is *good* if $v$ is transcendental over $k(x, u)$, and dense or of transcendental type over $k(x, u)$ (Section 9.7).
+
+### The generator and the polynomial
+
+**Proposition 9.5.1 (the generator does not matter).** In Setting S, let $t' \in F$ with $F = E(t')$. Then $t'$ is again in Setting S over $E$, with the same degree $d$. Write $t' = \mu(t)$ with $\mu(X) = (aX + b)/(cX + e)$, where $a, b, c, e \in E$ and $ae - bc \ne 0$. For each polynomial $g$ of Setting S for $t$ there is a polynomial $g'$ of Setting S for $t'$ whose roots are the elements $\mu(\eta_j)$. The condition (K) holds for $t$, $g$ and the root $\eta$ if and only if it holds for $t'$, $g'$ and the root $\mu(\eta)$.
+
+Status: elementary. We give the proof, and we do not claim that it is new. The research notes call it Proposition N.
+
+This statement is not in Lean.
+
+*Proof.* The generators of $E(t)$ over $E$ are the elements $\mu(t)$ with $\mu$ as above (the theorem of Lüroth for one variable). If $c = 0$, then $\mu$ is affine. If $c \ne 0$, then $\mu(X) = a/c + (bc - ae)/(c(cX + e))$. So $\mu$ is a composition of affine maps $X \mapsto aX + b$ with $a \ne 0$ and of the inversion $X \mapsto 1/X$, and it is enough to treat these two cases. Let $(c_\rho)$ be the pCs of Setting S, with $\gamma_\rho = \nu(t - c_\rho)$. This pCs is cofinal in $\nu(t - E)$: otherwise there is $c \in E$ with $\nu(t - c) > \gamma_\rho$ for all $\rho$, and then $\nu(c - c_\rho) = \gamma_\rho$, so $c$ is a limit of $(c_\rho)$ in $E$, against Setting S. So $\gamma_\rho$ increases to $\delta$.
+
+Affine case. Put $t' = at + b$. The sequence $(ac_\rho + b)$ is a pCs in $E$ with the limit $t'$ and the values $\gamma_\rho + \nu(a)$. An element $y$ of $E$ is a limit of it if and only if $(y - b)/a$ is a limit of $(c_\rho)$. So it has no limit in $E$. For $f \in E[X]$, the polynomial $f(aX + b)$ has the degree of $f$, and its value at $c_\rho$ is the value of $f$ at $ac_\rho + b$. So the least degree of a polynomial whose value is not eventually constant is again $d$. The polynomial $g'(X) = a^dg((X - b)/a)$ is monic of degree $d$, its value at $ac_\rho + b$ is $d\nu(a) + \nu(g(c_\rho))$, and its roots are $a\eta_j + b$. With $\eta' = a\eta + b$ we get $z' = t' - \eta' = az$ and $\eta' - \eta'_j = a(\eta - \eta_j)$. Both values move by $\nu(a)$, so (K) is kept.
+
+Inversion. Put $t' = 1/t$. By Proposition 3.59.4, part 4, with $c = 0$, we have $\nu(\eta_j) = \nu(t) < \delta$ for each $j$. As $\gamma_\rho \to \delta$, for large $\rho$ we have $\gamma_\rho > \nu(t)$, so $\nu(c_\rho) = \nu(t)$ and
+$$\nu(1/c_\rho - 1/t) = \gamma_\rho - 2\nu(t).$$
+So a tail of $(1/c_\rho)$ is a pCs with the limit $t'$. Let $y \in E$ be a limit of it. Then $\nu(y - 1/c_\rho) = \gamma_\rho - 2\nu(t) > -\nu(t)$ for large $\rho$, so $\nu(y) = -\nu(t)$, and $1/y - c_\rho = c_\rho(1/c_\rho - y)/y$ has the value $\gamma_\rho$. So $1/y \in E$ is a limit of $(c_\rho)$, a contradiction. Let $f \in E[X]$ be nonzero of degree $e < d$. Then $f(1/X) = X^{-e}f^*(X)$, where $f^*$ is the reversed polynomial, nonzero of degree at most $e$. The value $\nu(f(1/c_\rho)) = -e\nu(t) + \nu(f^*(c_\rho))$ is eventually constant, by the choice of $d$. The polynomial $g$ is irreducible over $E^h$ of degree $d \ge 2$ (Proposition 3.59.4, part 3), so $g(0) \ne 0$. Put $g'(X) = X^dg(1/X)/g(0)$. It is monic of degree $d$, and $g' = \prod_j(X - 1/\eta_j)$. Its value at $1/c_\rho$ is $-d\nu(t) + \nu(g(c_\rho)) - \nu(g(0))$, which is not eventually constant. So the least degree for $t'$ is $d$, and $g'$ is a polynomial of Setting S for $t'$. With $\eta' = 1/\eta$ we get $\nu(z') = \nu((\eta - t)/(t\eta)) = \nu(z) - 2\nu(t)$ and $\nu(1/\eta - 1/\eta_j) = \nu(\eta - \eta_j) - 2\nu(t)$. Both values move by $-2\nu(t)$, so (K) is kept. $\square$
+
+So a change of the generator of $F$ over $E$ cannot create (K). A map such as $t \mapsto t^p - t$ gives a proper subfield $E(t^p - t)$ of $F$, and it is not a change of the generator.
+
+**Proposition 9.5.2 (an Artin-Schreier criterion for (K)).** In Setting S, let $\wp(X) = X^p - X$.
+
+1. Let $d = p$, and let the polynomial $g$ of Setting S be $X^p - X - b$ with $b \in E$. Then $\nu(t - c) \le 0$ for each $c \in E^h$, so $\delta \le 0$. The roots of $g$ are $\eta + i$ with $i \in \mathbb{F}_p$, and (K) holds if and only if $\nu(z) > 0$. So (K) fails if and only if $\delta \le \nu(z) \le 0$.
+2. Let $d = p$, and let $b_1 \in E$ be such that $g_1 = X^p - X - b_1$ has no root in $E^h$. Then $g_1$ is a polynomial of Setting S for $t$ that satisfies (K) for one of its roots if and only if $\nu(\wp(t) - b_1) > 0$.
+
+Status: a result of this project; the proof in this section has not had an outside reading. The research notes call it Proposition AS. We do not know whether each case with $d = p$ has an element $b_1$ as in part 2.
+
+This statement is not in Lean.
+
+*Proof.* (1) The map $\wp$ is additive, and $\wp(i) = 0$ for $i \in \mathbb{F}_p$. So the roots of $g$ are $\eta + i$, and $\eta - (\eta + i) = -i$ has the value $0$ for $i \ne 0$. Thus (K) says $\nu(z) > 0$. Let $c \in E^h$ with $\nu(\eta - c) > 0$. Then $b - \wp(c) = \wp(\eta - c)$ has a positive value. The polynomial $X^p - X - (b - \wp(c))$ has the reduction $X^p - X$, which has $p$ simple roots in $\mathbb{F}_p$. Hensel's lemma over $E^h$ gives $p$ roots in $E^h$, and the roots of $g$ are $c$ plus these roots. So $g$ splits over $E^h$, against Proposition 3.59.4, part 3. Hence $\nu(\eta - c) \le 0$ for each $c \in E^h$. By Proposition 3.59.4, part 4, $\nu(t - c) = \nu(\eta - c) \le 0$, so $\delta \le 0$. By the same part, $\nu(z) \ge \delta$. So (K) fails if and only if $\delta \le \nu(z) \le 0$.
+
+(2) Let $s$ be a root of $g_1$. The roots of $g_1$ are $s + i$ with $i \in \mathbb{F}_p$, and
+$$\wp(t) - b_1 = \wp(t - s) = \prod_{i \in \mathbb{F}_p}(t - s - i).$$
+Two factors differ by a nonzero element of $\mathbb{F}_p$, which has the value $0$. So at most one factor has a positive value. Assume that $\nu(\wp(t) - b_1) > 0$. Then exactly one factor has a positive value, and we choose $s$ so that $\nu(t - s) > 0$. The other factors have the value $0$, so $\nu(t - s) = \nu(\wp(t) - b_1)$. As in part 1, $\nu(s - c) \le 0$ for each $c \in E^h$, because $g_1$ has no root in $E^h$. We have $\nu(t - s) \ge \delta$: otherwise there is $c \in E$ with $\nu(t - c) > \nu(t - s)$, and then $\nu(s - c) = \nu(t - s) > 0$. So $\gamma_\rho < \delta \le \nu(t - s)$, and $\nu(c_\rho - s) = \gamma_\rho$. Thus $\gamma_\rho \le 0$, and as $\gamma_\rho$ increases strictly, $\gamma_\rho < 0$. Then $\nu(c_\rho - s - i) = \min(\gamma_\rho, 0) = \gamma_\rho$ for each $i$, and $\nu(g_1(c_\rho)) = p\gamma_\rho$, which increases strictly. So $g_1$ is a monic polynomial of degree $d = p$ whose value is not eventually constant, that is, a polynomial of Setting S for $t$. The root $s$ satisfies (K), because $\nu(t - s) > 0 = \nu(s - (s + i))$ for $i \ne 0$. Conversely, if $g_1$ is a polynomial of Setting S with (K) for the root $s$, then $\nu(t - s) > 0$, the other factors have the value $0$, and $\nu(\wp(t) - b_1) = \nu(t - s) > 0$. $\square$
+
+The research notes write the value of $g_1(c_\rho)$ as $\gamma_\rho + (p - 1)\min(\gamma_\rho, 0)$. This is equal to $p\gamma_\rho$, because $\gamma_\rho < 0$.
+
+### A root in the henselization
+
+**Lemma 9.5.3 (the Krasner condition only puts a root in $F^h$).** In Setting S, let $\eta$ be a root of $g$ with $\eta \in F^h$, and put $z = t - \eta$ and $F' = F(\eta)$. Then:
+
+1. $g$ is separable, and $g$ is the minimal polynomial of $\eta$ over $F$.
+2. $F \subseteq F' \subseteq F^h$ and $[F' : F] = d$.
+3. Parts 2, 3 and 4 of Theorem 3.59.14 hold for this $\eta$.
+
+So in Theorem 3.59.14 the hypotheses "$g$ separable and (K)" can be replaced by "some root of $g$ lies in $F^h$".
+
+Status: a result of this project; the proof in this section has not had an outside reading. The research notes call it Lemma K'. We do not know whether the condition "a root of $g$ lies in $F^h$" is strictly weaker than (K).
+
+This statement is not in Lean.
+
+*Proof.* (1) The extension $F^h/F$ is separable algebraic, so $\eta$ is separable over $F$. Let $f$ be its minimal polynomial over $F$. Then $f$ divides $g$, so its coefficients are algebraic over $E$, and they lie in $F = E(t)$. The field $E$ is algebraically closed in $E(t)$ (proof of Theorem 3.59.14, part 3), so $f \in E[X]$. The polynomial $g$ is irreducible over $E^h$ (Proposition 3.59.4, part 3), hence over $E$, so $f = g$. Thus $g$ is separable. (2) follows from part 1. (3) The proofs of parts 2, 3 and 4 of Theorem 3.59.14 use (K) only through part 1 of that theorem, that is, through $\eta \in F^h$. Part 2 is Theorem 3.58.7 over $E(\eta)$, part 3 is the algebraic closedness of $E$ in $E(t)$, and part 4 uses $t_1 = P(\eta)$ and $E(\eta) \subseteq F' \subseteq F^h$. $\square$
+
+**Lemma 9.5.4 (separable elements of the completion).** Let $(K, \nu)$ be a henselian valued field of rank one, with completion $\hat K$. If $b \in \hat K$ is separable algebraic over $K$, then $b \in K$.
+
+Status: elementary. We give the proof, and we do not claim that it is new. The separability is needed (Example 9.5.25).
+
+This statement is not in Lean.
+
+*Proof.* The field $K$ is henselian, so $\nu$ has a unique extension to $K(b)$, and it is the one of $\hat K$. Let $b' \ne b$ run over the finitely many conjugates of $b$ over $K$. The field $K$ is dense in $\hat K$, so there is $c \in K$ with $\nu(b - c) > \nu(b - b')$ for each $b'$. Krasner's lemma (Theorem 4.2.9) over $K$, with $\alpha = b$, gives $b \in K$. $\square$
+
+**Proposition 9.5.5 (a root of $g$ in the henselization).** In Setting S, let $g$ be separable.
+
+1. Some root $\eta_j$ lies in $F^h$ if and only if some root $\eta_j$ lies in $\hat F$, that is, $\operatorname{dist}(\eta_j, F) = \infty$.
+2. $E^h(\eta)/E^h$ is a proper immediate separable extension of degree $d = p^e \ge p$. So $E^h$ is not algebraically maximal. This holds also when no root of $g$ lies in $F^h$.
+3. Assume the main case. If some root $\eta_j$ lies in $F^h$, then $[A_1 : N_1] \ge d$, and no good pair $(u, v)$ with $F \subseteq h(k(x, u, v))$ has $u \in E$.
+
+Status: a result of this project; the proof in this section has not had an outside reading. Part 2 is Proposition 3.59.4, parts 3, 5 and 6. Whether a polynomial of Setting S with a root in $F^h$ always exists in cell 4 is open (Question 9.7.6).
+
+This statement is not in Lean.
+
+*Proof.* (1) We have $F^h \subseteq \hat F$, and $\hat F$ is the completion of $F^h$. Conversely, let $\eta_j \in \hat F$. It is separable algebraic over $E^h \subseteq F^h$, so Lemma 9.5.4 with $K = F^h$ gives $\eta_j \in F^h$. (2) By Proposition 3.59.4, parts 3, 5 and 6, $g$ is irreducible over $E^h$ of degree $d = p^e$ with $e \ge 1$, and $E^h(\eta)/E^h$ is immediate. The root $\eta$ is separable over $E^h$, because $g$ is separable. (3) The field $E^h(\eta_j)$ lies in $F^h$, it is algebraic over $E$, and it has the degree $d$ over $E^h = N_1$. So $[A_1 : N_1] \ge d$. Let $(u, v)$ be a good pair with $F \subseteq h(k(x, u, v))$ and $u \in E$. Then $h(k(x, u, v)) = F^h$, and $F^h$ is algebraic over $k(x, u, v)$, so $x, u, v$ are algebraically independent. So $u \in E \setminus K_0$, and $E$ is algebraic over $k(x, u)$, by the transcendence degree. Thus $A(k(x, u)) = A_1$ contains $\eta_j$. Theorem 9.4.10, part A4 or part B, with $H = F^h$, $B = k(x, u)$ and $\eta = v$, shows that $h(k(x, u))$ is relatively algebraically closed in $F^h$. So $A(k(x, u)) = h(k(x, u)) \subseteq h(E) = N_1$, and $\eta_j \in N_1$. This contradicts part 2. $\square$
+
+By Proposition 3.59.4, part 4, $\nu(t - \eta_j) \ge \delta$ for each $j$, while $\operatorname{dist}(t, E) = \delta$. So the question of part 1 is this. The root $\eta_j$ is at least as close to $t$ as each element of $E$. Can elements of $F = E(t)$ approximate it as well as we like? With part 2: does the immediate extension $E^h(\eta)$, which always exists, lie inside $F^h$?
+
+### Two descents in the smallest open case and a family
+
+The next two statements use the data of Question 3.59.23: $p = 2$, $t_1 = \vartheta^2 + \vartheta$, $z \in H$ transcendental over $K_0(\vartheta)$ with $\nu(z) > 0$ and not in the closure of $K_0(\vartheta)$, $t_2 = \vartheta + z$ and $\zeta = z^2 + z$. In characteristic $2$ we have $\zeta = t_1 + t_2^2 + t_2$, so $\zeta \in F$. The polynomial $g = X^2 + X + t_1$ is separable, because $g' = 1$. Its roots are $\vartheta$ and $\vartheta + 1$, and $\nu(z) > 0 = \nu(1)$, so (K) holds, and $\vartheta \in F^h$ by Theorem 3.59.14, part 1. In characteristic $2$, $g = P(X) - t_1$ with $P = X^2 + X$, so the main case holds.
+
+**Proposition 9.5.6 (the descent over $K_0(t_2)$).** Keep the data of Question 3.59.23, and assume that $z$ is of transcendental type over $K_0(\vartheta)$. If $\operatorname{dist}(\vartheta, K_0(t_2)^{ac}) < \infty$, then M($F$) holds.
+
+Status: a result of this project; the proof in this section has not had an outside reading. It has the cited input of Corollary 9.4.9. The research notes call it Proposition (iii).
+
+This statement is not in Lean.
+
+*Proof.* By the remarks above, $g$ is separable, (K) holds and the main case holds. The element $z = t_2 - \vartheta$ is of transcendental type over $k(x, \vartheta) = K_0(\vartheta)$. Corollary 9.4.9 with $B = K_0(t_2)$ and $\eta = \vartheta$ gives M($F$). $\square$
+
+Proposition 9.5.6 adds a new case only when $\vartheta$ is of algebraic type over $K_0(t_2)$. Indeed, if $\vartheta$ is dense or of transcendental type over $K_0(t_2)$, then Corollary 9.4.8, part 2, applies, because $t_1 = \vartheta^2 + \vartheta$ gives $F \subseteq K_0(t_2)(\vartheta)$, and by Proposition 9.4.13 this case is already in Corollary 3.59.11.
+
+**Proposition 9.5.7 (the descent over $K_0(\zeta)$).** Keep the data of Question 3.59.23, and assume that $z$ is of transcendental type over $K_0(\vartheta)$. If $\operatorname{dist}(\vartheta, K_0(z)^{ac}) < \infty$, then M($F$) holds.
+
+Status: a result of this project; the proof in this section has not had an outside reading. It has the cited input of Proposition 3.59.22 (Step 2) and Theorem 3.47.2. The research notes call it Proposition (iv).
+
+This statement is not in Lean.
+
+*Proof.* Put $B = K_0(\zeta) \subseteq F$ and $\eta = \vartheta \in F^h$. The element $z$ is a root of $X^2 + X - \zeta$, whose other root is $z + 1$, and $\nu(z - 0) > 0 = \nu(z - (z + 1))$. Krasner's lemma over $h(B)$ with the element $0$ gives $z \in h(B)$ (Step 2 of the proof of Proposition 3.59.22). So $t_2 = \vartheta + z$ and $t_1 = \vartheta^2 + \vartheta$ lie in $h(B(\vartheta))$, and $F \subseteq h(B(\vartheta))$. The field $K_0(\vartheta) \subseteq F^h$ is immediate over $K_0$, and $\vartheta$ is transcendental over $K_0$. So M($K_0(\vartheta)$) holds by Theorem 3.47.2, part 3, as in Proposition 9.3.2 with $\vartheta$ in the place of $t_1$. The element $\zeta = R(z)$ with $R = X^2 + X$ is of transcendental type over $K_0(\vartheta)$, by Lemma 9.4.7. By Lemma 3.58.4, part 2, it is a limit of a pCs in $K_0(\vartheta)$ of transcendental type, and Theorem 3.58.7 in the valued function field $K_0(\vartheta, \zeta) = B(\vartheta)$ gives M($B(\vartheta)$). The element $z$ is algebraic over $B$, and $\zeta \in K_0(z)$, so $B^{ac} = K_0(z)^{ac}$, and $\operatorname{dist}(\vartheta, B^{ac}) < \infty$. Theorem 9.4.6 gives M($F$). $\square$
+
+Proposition 9.5.7 adds a new case only when $\vartheta$ is of algebraic type over $K_0(z)$. If $\vartheta$ is dense or of transcendental type over $K_0(z)$, then Proposition 3.59.22 applies. That case is Proposition 9.4.15, that is, Corollary 3.59.11 with the pair $(\zeta, t_2)$. When $\vartheta$ is of transcendental type and not dense over $K_0(z)$, it is also Corollary 9.4.8, part 1, with $B = K_0(\zeta)$, because the type over $K_0(z)$ is the type over $K_0(\zeta)$ (proof of Proposition 9.4.15).
+
+**Proposition 9.5.8 (descents from the field of condition H2).** Assume the data of Target T5 and Setting S in the main case. Let $\eta \in F^h$ be a root of $g = P(X) - t_1$, put $z = t_2 - \eta$, and assume that $z$ is dense or of transcendental type over $K_0(\eta)$.
+
+1. $F^h = h(K_0(\eta, z))$. Each $r \in F \setminus E$ is transcendental over $K_0(\eta)$ and of transcendental type over $K_0(\eta)$, and it is dense over $K_0(\eta)$ if and only if $z$ is. M($K_0(\eta, r)$) holds.
+2. For $r \in F \setminus E$ the following are equivalent: $z \in h(K_0(\eta, r))$; $F \subseteq h(K_0(\eta, r))$; $h(K_0(\eta, r)) = F^h$.
+3. Let $r \in F \setminus E$ satisfy part 2. If $\operatorname{dist}(\eta, K_0(r)^{ac}) < \infty$, or $\eta$ lies in the closure of $K_0(r)$, then M($F$) holds.
+4. Let $r$ be as in part 3. If $\eta$ is dense or of transcendental type over $K_0(r)$, then part 3 applies. So the only case left for such an $r$ is the total gap: $\eta$ of algebraic type over $K_0(r)$ with $\operatorname{dist}(\eta, K_0(r)^{ac}) = \infty$.
+
+Status: a result of this project; the proof in this section has not had an outside reading. It has the cited input of Theorems 3.57.5, 3.58.7 and 3.59.14. The research notes call it Proposition R.
+
+This statement is not in Lean.
+
+*Proof.* By Lemma 9.5.3, $g$ is separable, and Theorem 3.59.14, parts 2 to 4, hold for $\eta$. Part 4 gives $E(\eta) = K_0(\eta)$ and M($K_0(\eta)$).
+
+(1) The field $F' = E(\eta)(t_2) = K_0(\eta, z)$ satisfies $F \subseteq F' \subseteq F^h$, so $h(F') = F^h$ (Lemma 3.52.1, part 2). Let $r \in F \setminus E$. The field $E$ is algebraically closed in $F$, so $r$ is transcendental over $E$, hence over $K_0(\eta)$, which is algebraic over $E$. So $r \notin h(K_0(\eta))$. Theorem 9.4.10 with $H = F^h$, $B = K_0(\eta)$, the element $z$ in the place of $\eta$, and $w = r$ gives the type of $r$. Theorem 3.58.7, with Remark 3.58.8 in the dense case, applied in the valued function field $K_0(\eta, r)$, gives M($K_0(\eta, r)$).
+
+(2) If $z \in h(K_0(\eta, r))$, then $t_2 = \eta + z$ and $t_1 = P(\eta)$ lie in it, so $F$ does. If $F \subseteq h(K_0(\eta, r)) \subseteq F^h$, then $F^h = h(F) \subseteq h(K_0(\eta, r))$. If $h(K_0(\eta, r)) = F^h$, then $z \in F^h$ lies in it.
+
+(3) Put $B = K_0(r) \subseteq F$. Then $\eta \in F^h$, $F \subseteq h(B(\eta))$ by part 2, and M($B(\eta)$) holds by part 1. If $\operatorname{dist}(\eta, B^{ac}) < \infty$, Theorem 9.4.6 gives M($F$). If $\eta \in \bar B$, then $\bar B$ is complete and henselian and contains $B(\eta)$, so it contains $h(B(\eta)) \supseteq F$ (Lemma 3.57.1, parts 1 and 3). The element $r \in F$ is transcendental over $K_0$, and $K_0(r)/K_0$ is immediate (Lemma 9.1.2, part 4). Theorem 3.57.5 with $t_1 := r$ and $s = 2$, and Corollary 3.57.6, give M($F$).
+
+(4) The field $K_0(\eta, r)$ has the transcendence degree $m + 2$, because it contains $t_1 = P(\eta)$ and $r$ is transcendental over $K_0(\eta)$. So $\eta$ is transcendental over $B = K_0(r)$. If $\eta$ is of transcendental type and not dense over $B$, then $\operatorname{dist}(\eta, B^{ac}) = \operatorname{dist}(\eta, B) < \infty$ by Lemma 9.4.1. If $\eta$ is dense, it lies in $\bar B$. As $K_0 \subseteq B$ and $\eta \in F^h$, the only other case is the algebraic type, and there part 3 applies unless $\operatorname{dist}(\eta, B^{ac}) = \infty$. $\square$
+
+Two members of the family are known. The element $r = t_2$ always satisfies part 2, because $z = t_2 - \eta$. For it, part 3 is Corollary 9.4.9, and in Test 2 it is Proposition 9.5.6. In Test 2 the element $r = \zeta$ satisfies part 2 by Krasner (proof of Proposition 9.5.7). For it, part 3 is Proposition 9.5.7 together with Proposition 3.59.22. The next statement gives a family of further members in Test 2.
+
+**Proposition 9.5.9 (the family $r_\varphi$).** Keep the data of Question 3.59.23. Let $\mathcal{O}$ be the valuation ring of $K_0$, and let $\varphi = \sum_i\varphi_iX^i \in \mathcal{O}[X]$ with $\bar\varphi_1 \ne 1$, where $\bar\varphi_1$ is the residue of $\varphi_1$. Put $r_\varphi = t_2 + \varphi(\zeta) \in F$. Then $r_\varphi$ is transcendental over $K_0(\vartheta)$, so $r_\varphi \in F \setminus E$, and $z \in h(K_0(\vartheta, r_\varphi))$. So if $z$ is dense or of transcendental type over $K_0(\vartheta)$, then Proposition 9.5.8, part 3, applies to $r = r_\varphi$.
+
+Status: a result of this project; the proof in this section has not had an outside reading. The proof does not use the type of $z$. For $\varphi = 0$ we get $r_0 = t_2$. The hypothesis $\bar\varphi_1 \ne 1$ is needed (Example 9.5.24).
+
+This statement is not in Lean.
+
+*Proof.* Put $M = h(K_0(\vartheta, r_\varphi)) \subseteq F^h$ and $c_0 = r_\varphi - \vartheta - \varphi_0 \in K_0(\vartheta, r_\varphi)$. As $t_2 = \vartheta + z$ and $\zeta = z^2 + z$,
+$$c_0 = z + \sum_{i \ge 1}\varphi_i\zeta^i.$$
+We have $\nu(z) > 0$, so $\nu(\zeta) = \nu(z) > 0$, and $\nu(\varphi_i) \ge 0$. So $\nu(c_0) > 0$. Put
+$$N(Z) = Z + \sum_{i \ge 1}\varphi_i(Z^2 + Z)^i - c_0 \in \mathcal{O}_M[Z].$$
+Then $N(z) = 0$. The constant term $-c_0$ has a positive value. The coefficient of $Z$ is $1 + \varphi_1$, and it has the value $0$, because $\bar\varphi_1 \ne 1$ in characteristic $2$. All coefficients have a value at least $0$. The reduction of $N$ has the simple root $0$, so Hensel's lemma in the henselian field $M$ gives a root $z^* \in M$ with $\nu(z^*) > 0$. The Newton polygon of $N$ has the vertices $(0, \nu(c_0))$ and $(1, 0)$, and every other point lies on or above the horizontal axis. So it has exactly one segment of negative slope, of length one, and $N$ has exactly one root of positive value in $\tilde\Omega$, counted with multiplicity. Both $z$ and $z^*$ are such roots, so $z = z^* \in M$. Finally $z$ is algebraic over $K_0(\vartheta, r_\varphi)$ and transcendental over $K_0(\vartheta)$. So $r_\varphi$ is transcendental over $K_0(\vartheta)$, which contains $E$, and $r_\varphi \notin E$. $\square$
+
+### Cell 3 and the statement SLE
+
+**Theorem 9.5.10 (SLE is equivalent to SLE$_F$).** Assume the data of Target T5. The following are equivalent.
+
+- (SLE) There are $u \in F$ and $v \in F^h$ with $F \subseteq h(k(x, u, v))$, with $v$ dense or of transcendental type over $k(x, u)$, and with $\operatorname{dist}(v, k(x, u)^{ac}) < \infty$ if $v \notin F$.
+- (SLE$_F$) There are $u, v \in F$ with $F \subseteq h(k(x, u, v))$ and $v$ dense or of transcendental type over $k(x, u)$.
+
+In (SLE) the distance condition holds automatically when $v$ is not dense, by Lemma 9.4.1. Each of the two statements gives M($F$), and each contains cell 3.
+
+Status: a result of this project; the proof in this section has not had an outside reading. It has the cited input of Proposition 9.4.14, Theorem 3.47.2 and Proposition 3.59.25. Statement (SLE$_F$) is the hypothesis of Proposition 9.7.1.
+
+This statement is not in Lean.
+
+*Proof.* (SLE$_F$) gives (SLE) with the same $u$ and $v$. Assume (SLE) with $v \notin F$, and put $B = k(x, u) \subseteq F$. The field $F$ is algebraic over $k(x, u, v)$, so $x, u, v$ are algebraically independent. If $v$ were dense over $B$, then $\operatorname{dist}(v, B^{ac}) \ge \operatorname{dist}(v, B) = \infty$, against the distance condition. So $v$ is of transcendental type and not dense over $B$. Proposition 9.4.14 with $\eta = v$ gives $v' \in F$ with the approximation type of $v$ over $B$ and with $h(B(v')) = h(B(v)) \supseteq F$. This part of Proposition 9.4.14 does not use M($B$). So $(u, v')$ satisfies (SLE$_F$).
+
+Now assume (SLE$_F$). The element $u$ is transcendental over $K_0$, and $K_0(u)/K_0$ is immediate (Lemma 9.1.2, part 4). So M($k(x, u)$) holds by Theorem 3.47.2, part 3, as in Proposition 9.3.2. If $v$ is not dense over $k(x, u)$, Lemma 3.58.4, part 2, gives a pCs in $k(x, u)$ of transcendental type with the limit $v$. Proposition 3.59.25 with $L = k(x, u)$ and $y = v$ gives M($F$). This is the proof of Proposition 9.7.1. Cell 3 is the case $F = k(x, u, v)$ with $u, v \in F$, and it lies in (SLE$_F$). $\square$
+
+(SLE$_F$) is a priori larger than cell 3: it does not ask that $u$ and $v$ generate $F$ over $K_0$, only that $F \subseteq h(k(x, u, v))$.
+
+### The tower and the relative degrees
+
+In cell 4, the proof of Section 3.59 exchanges the two sides: Theorem 3.59.14 moves the base from $E$ to $E(\eta)$, and if the type of the new generator is again algebraic, one starts again from the other side. Lemma 9.7.3 states the facts on this tower that we use. A move on side 1 keeps $A(U)$, and $N(U(\eta)) = N(U)(\eta)$ is a proper immediate extension of $N(U)$ of degree a power of $p$. A tower stops if the degrees $[A(U_0) : N(U_0)]$ and $[A(V_0) : N(V_0)]$ are finite. A state good on side 1 has $A(U) = N(U)$. A good state needs the literal form $U = k(x, u)$ and $V = k(x, v)$. So the statements below say nothing on a descent whose base is not of this form.
+
+**Proposition 9.5.11 (the relative degree can be infinite).** Let $x$, $t_1$ and the valuation of $E = k(x, t_1)$ be as in Definition 9.1.1, parts 1 to 3, with $\lambda_1 < \infty$, and let $N_1$ be a henselization of $E$. Assume (IT'): $N_1$ has an infinite strictly increasing chain $N_1 = K^{(0)} \subsetneq K^{(1)} \subsetneq \cdots$ of finite separable immediate extensions inside an algebraic closure of $N_1$. Then there is an element $t$ of the completion of this algebraic closure such that, for $F = E(t)$ with the restricted valuation:
+
+1. $t$ is transcendental over $E$, the data $x$, $t_1$, $t_2 := t$ are data of Target T5 with $\lambda_2 < \infty$, $t$ is of algebraic type over $E$, so Setting S holds, and $\operatorname{dist}(t, K_0) < \infty$.
+2. $A_1 \supseteq \bigcup_nK^{(n)}$, so $[A_1 : N_1] = \infty$.
+3. No state $(U, V)$ with $U$ algebraic over $E$ is good on side 1.
+
+Status: conditional on (IT'). The proof is a result of this project; the proof in this section has not had an outside reading. No hypothesis on the cardinality of $k$ is needed. We do not claim that this field $F$ lies in cell 4: we did not exclude a good pair inside $F$.
+
+This statement is not in Lean.
+
+*Proof.* Put $K = N_1$, a henselian field, and give its algebraic closure and the completion $C$ of this closure the unique extension of $\nu$. The field $C$ is complete, hence henselian, and henselizations inside $C$ agree with those inside each henselian subfield (Lemma 3.52.1, part 1, and Lemma 3.57.1, part 3). For $a$ separable algebraic over $K$, let $\kappa(a)$ be the largest value $\nu(a - a')$ over the conjugates $a' \ne a$ of $a$ over $K$, and put $\kappa(a) = -\infty$ if $a \in K$. By Krasner's lemma (Theorem 4.2.9), $\nu(a - c) \le \kappa(a)$ for each $c \in K$ when $a \notin K$.
+
+Construction. Choose $y \in \{x_1, x_1^{-1}\}$ with $\nu(y) > 0$. Take $a_1$ with $K(a_1) = K^{(1)}$. Given $a_n$ with $K(a_n) = K^{(n)}$, take $b_n$ with $K^{(n + 1)} = K^{(n)}(b_n)$. For all $c \in K$ outside a finite set, $K(a_n + cb_n) = K(a_n, b_n) = K^{(n + 1)}$, by the proof of the primitive element theorem for separable extensions. The set $\{\alpha y^N : \alpha \in k^\times\}$ is infinite for each $N$, because $k$ is algebraically closed. So we can choose $c_n = \alpha y^N$ outside the finite set, with $N$ so large that
+$$\nu(c_nb_n) > \max\big(n, \kappa(a_1), \dots, \kappa(a_n), \nu(c_{n - 1}b_{n - 1})\big).$$
+Put $a_{n + 1} = a_n + c_nb_n$. The values $\nu(a_{n + 1} - a_n)$ increase strictly to $\infty$. So $(a_n)$ has a limit $t \in C$, and $\nu(t - a_n) = \nu(a_{n + 1} - a_n) > \kappa(a_n)$ for each $n$.
+
+Transcendence. Assume that $t$ is algebraic over $K$. Then $K(t)$ is finite over $K$, so it is henselian. Fix $n$. The element $a_n$ is separable over $K(t)$, and its conjugates over $K(t)$ are among its conjugates over $K$. So $\nu(t - a_n) > \kappa(a_n) \ge \nu(a_n - a')$ for each conjugate $a' \ne a_n$ over $K(t)$. Krasner's lemma over $K(t)$ with the element $t$ of $K(t)$ gives $a_n \in K(t)$. So $K^{(n)} \subseteq K(t)$ for each $n$, and $[K(t) : K] = \infty$, a contradiction. So $t$ is transcendental over $K$, hence over $E$.
+
+(1) The field $F = k(x, t_1, t)$ lies in the completion of $K^{(\infty)} = \bigcup_nK^{(n)}$, which is immediate over $K$, hence over $K_0$. So $F/K_0$ and $F/E$ are immediate, and these are data of Target T5. For $c \in K$ we have $\nu(a_1 - c) \le \kappa(a_1) < \nu(t - a_1)$, so $\nu(t - c) = \nu(a_1 - c)$. So $t$ has the approximation type of $a_1$ over $K$ (Definition 3.58.2), and $\operatorname{dist}(t, K_0) \le \operatorname{dist}(t, E) \le \kappa(a_1) < \infty$. The element $a_1$ is not in $K$, and $K(a_1)/K$ is immediate, so $\nu(a_1 - K)$ has no largest element (Setting of Section 9.4). Let $(c_\rho)$ be a pCs in $K$ with the limit $a_1$, cofinal in $\nu(a_1 - K)$, and let $f$ be the minimal polynomial of $a_1$ over $K$. Then $\nu(f(c_\rho)) = \sum_{a'}\nu(c_\rho - a')$ over the roots $a'$ of $f$. Each term is eventually nondecreasing, and the term for $a' = a_1$ increases strictly. So the type of $a_1$, hence of $t$, over $K = E^h$ is algebraic, and by Lemma 3.58.5, parts 1 and 2, it is algebraic over $E$, with $\nu(t - E) = \nu(t - K)$ without a largest element. A cofinal pCs in $E$ with the limit $t$ has no limit in $E$, and Setting S holds.
+
+(2) The field $F^h$ contains $K$ and $t$, so it contains $H = h(K(t))$. The conjugates of $a_n$ over $H$ are among its conjugates over $K$, and $\nu(t - a_n) > \kappa(a_n)$. Krasner's lemma over $H$ gives $a_n \in H$. So $K^{(n)} = K(a_n) \subseteq F^h$, and these elements are algebraic over $E$. Thus $\bigcup_nK^{(n)} \subseteq A_1$.
+
+(3) Let $U \subseteq F^h$ be finitely generated over $K_0$ and algebraic over $E$. Then $A(U) = A_1$ (Lemma 9.7.3, part 1). The field $U$ need not contain $E$, so $N(U)$ need not contain $N_1$. But the field $N_1(U)$ is finite over $N_1$, so it is henselian, and it contains $U$. So $N(U)N_1 \subseteq N_1(U)$, which is finite over $N_1$. If $A(U) = N(U)$, then $A_1 = N(U) \subseteq N_1(U)$ is finite over $N_1$, against part 2. So $A(U) \ne N(U)$, and Lemma 9.7.3, part 4, shows that no state $(U, V)$ is good on side 1. $\square$
+
+**Proposition 9.5.12 (the finiteness is a property of the base).** Let $U \subseteq F^h$ be finitely generated of transcendence degree one over $K_0$.
+
+1. If $[A(U) : N(U)] = \infty$, then $N(U)$ has an infinite immediate algebraic extension, namely $A(U)$.
+2. Let $U = k(x, u)$, with $u$ transcendental over $K_0$, $K_0(u)/K_0$ immediate and $\operatorname{dist}(u, K_0) < \infty$. If $N(U)$ has an infinite strictly increasing chain of finite separable immediate extensions, then there are data $F' = k(x, u, t)$ of Target T5 in Setting S over $k(x, u)$ with $[A(U) : N(U)] = \infty$, computed in $F'^h$.
+
+Status: a result of this project; the proof in this section has not had an outside reading.
+
+This statement is not in Lean.
+
+*Proof.* (1) $A(U)$ lies in $F^h$, which is immediate over $K_0 \subseteq N(U)$. So $A(U)/N(U)$ is immediate and algebraic. (2) This is Proposition 9.5.11 with $u$ in the place of $t_1$. $\square$
+
+So the finiteness question (FIN) of Question 9.7.4 cannot fail for reasons outside the base field. When $F^h = h(B(\eta))$ for a base $B$ and an element $\eta$ transcendental over $B$, the field $A(B)$ is the implicit constant field of $B(\eta)/B$ in the sense of [Du].
+
+**Proposition 9.5.13 (the non-maximality statement gives (IT')).** Let $x$, $t_1$ and $E$ be as in Proposition 9.5.11, with $\lambda_1 < \infty$. Assume (NAM): for each $V$ transcendental over $K_0$ with $K_0(V)/K_0$ immediate and $\operatorname{dist}(V, K_0) < \infty$, the field $h(k(x, V))$ has a proper finite separable immediate extension. Then (IT') holds for $N_1$.
+
+Status: conditional on (NAM), which is open (Question 9.7.4, part 2). The proof is a result of this project with the cited input of Theorem 4.1.2; the proof in this section has not had an outside reading. The first step of the chain holds in every Setting S with $g$ separable, by Proposition 9.5.5, part 2.
+
+This statement is not in Lean.
+
+*Proof.* By Lemma 3.57.3, part 2, $m \ge 2$. Work in an algebraic closure of $N_1$ with the unique extension of $\nu$. Put $K^{(0)} = N_1$. Let $K^{(n)}$ be a finite separable immediate extension of $N_1$, and write $K^{(n)} = N_1(a)$ with $a$ separable. Put $F_n = E(a)$. It is a finite separable extension of $E = k(x, t_1)$, and it is immediate over $E$. The field $N_1(a)$ is henselian, it contains $F_n$, and it lies in the henselization of $F_n$. So $K^{(n)} = h(F_n)$. Theorem 4.1.2 with $t := t_1$ and $F := F_n$ gives $V$ in a henselization $F_n^h$, transcendental over $k(x)$, with $F_n^h = k(x, V)^h$ and $\operatorname{dist}(V, k(x)) < \infty$. Let $\varphi \colon F_n^h \to K^{(n)}$ be the unique valued $F_n$-isomorphism (uniqueness of the henselization, fact (a) of Section 3.45), and put $V' = \varphi(V)$. By Lemma 3.52.1, part 3, $K^{(n)} = h(k(x, V'))$. The map $\varphi$ keeps $\nu$ and fixes $k(x)$, so $\operatorname{dist}(V', K_0) < \infty$, and $V'$ is transcendental over $K_0$. The field $K_0(V')$ lies in $K^{(n)}$, so it is immediate over $K_0$. (NAM) gives a proper finite separable immediate extension of $K^{(n)}$. It embeds over $K^{(n)}$ into the algebraic closure, and we call its image $K^{(n + 1)}$. It is finite separable immediate over $N_1$. By induction we get the chain of (IT'). $\square$
+
+### The gap
+
+Let $B \subseteq F$ be a base, and let $\eta \in F^h$ with $F \subseteq h(B(\eta))$. Theorem 9.4.6 needs $\operatorname{dist}(\eta, B^{ac}) < \infty$. The *gap* is the case $\operatorname{dist}(\eta, B) < \operatorname{dist}(\eta, B^{ac}) = \infty$.
+
+**Lemma 9.5.14 (the gap is separable).** Let $B$ be a field with a valuation of rank one that is nontrivial on $B$, and let $\eta$ be transcendental over $B$ in a valued field extension, with an extension of $\nu$ to $B^{ac}(\eta)$. Then $\operatorname{dist}(\eta, B^{ac}) = \operatorname{dist}(\eta, B^{sep})$.
+
+Status: a result of this project; the proof in this section has not had an outside reading. The research notes call it Lemma G. The hypothesis that $\nu$ is nontrivial on $B$ is needed (see below).
+
+This statement is not in Lean.
+
+*Proof.* The inequality $\ge$ holds because $B^{sep} \subseteq B^{ac}$. Let $a \in B^{ac}$ with $a \ne 0$, and let $q = p^e$ with $a^q \in B^{sep}$. The valuation is nontrivial on $B$, so there are $c \in B$ with $\nu(c) > (q - 1)\nu(a)$ and with $\nu(c)$ as large as we like. Put $Q(X) = X^q - cX - a^q \in B^{sep}[X]$. Then $Q' = -c \ne 0$, so $Q$ is separable, and its roots lie in $B^{sep}$. The Newton polygon of $Q$ has the vertices $(0, q\nu(a))$ and $(q, 0)$, and the point $(1, \nu(c))$ lies above the segment between them, because $\nu(c) > (q - 1)\nu(a)$. So each root $r$ has $\nu(r) = \nu(a)$. From $(r - a)^q = r^q - a^q = cr$ we get $\nu(r - a) = (\nu(c) + \nu(a))/q$, and this is as large as we like. The element $\eta$ is transcendental, so $\nu(\eta - a) < \infty$. Choose $c$ with $\nu(r - a) > \nu(\eta - a)$. Then $\nu(\eta - r) \ge \nu(\eta - a)$. $\square$
+
+The hypothesis is needed. Let $B = k(s)$ with the trivial valuation, let $y$ be transcendental over $B^{ac}$, and give $B^{ac}(y)$ the $y$-adic valuation that is trivial on $B^{ac}$, with $\nu(y) = 1$. Put $\eta = s^{1/p} + y$. Then $\nu(\eta - s^{1/p}) = 1$. For $r \in B^{sep}$ we have $r \ne s^{1/p}$, so $\nu(r - s^{1/p}) = 0$ and $\nu(\eta - r) = 0$. So $\operatorname{dist}(\eta, B^{ac}) = 1 > 0 = \operatorname{dist}(\eta, B^{sep})$.
+
+What the gap means. Let $B$ contain $K_0$, let $\eta \in F^h$ be transcendental over $B$, and let $\lambda = \operatorname{dist}(\eta, B) < \operatorname{dist}(\eta, B^{ac})$. By Lemma 3.58.5, part 1, $\nu(\eta - h(B)) = \nu(\eta - B)$, so $\operatorname{dist}(\eta, h(B)) = \lambda$. By Lemma 9.5.14 there is $a \in B^{sep}$ with $\nu(\eta - a) > \lambda$. Then $\nu(a - c) = \nu(\eta - c)$ for each $c \in h(B)$. So $a \notin h(B)$, and $\nu(a - h(B))$ has no largest element, because $\nu(\eta - B)$ has none. A pCs in $h(B)$ with the limit $a$, cofinal in $\nu(a - h(B))$, has no limit in $h(B)$, and it is of algebraic type, by the argument of part 1 of the proof of Proposition 9.5.11. By the theorem of Kaplansky [Kap42], $h(B)$ has a proper immediate algebraic extension. So the gap needs a base $h(B)$ that is not algebraically maximal. This gives no contradiction: by Proposition 9.5.5, part 2, the base $E^h$ of each Setting S with $g$ separable is not algebraically maximal.
+
+**Proposition 9.5.15 (approximation data do not exclude the gap).** In Setting S, assume that $\hat E$ contains an element $y$ that is transcendental over $E$. Put $\eta' = \eta + y \in \tilde\Omega$. Then:
+
+1. $E(\eta')/E$ is immediate, and $\eta'$ is transcendental over $E$.
+2. $\nu(\eta' - E) = \nu(t - E)$. So $\operatorname{dist}(\eta', E) = \delta < \infty$, and the set has no largest element.
+3. $\eta'$ is of algebraic type over $E$.
+4. $\operatorname{dist}(\eta', E^{ac}) = \infty$.
+
+Status: a result of this project; the proof in this section has not had an outside reading. The research notes call it Proposition GE. In Test 2 such an element $y$ exists in $k[[u_1]]$, because $k((u_1))$ lies in the closure of $K_0$ and has an infinite transcendence degree over $k(u_1)$.
+
+This statement is not in Lean.
+
+*Proof.* (1) The element $\eta'$ lies in the closure of $E^h(\eta)$ in the completion of $\tilde\Omega$, which is immediate over $E^h(\eta)$, hence over $E$ (Proposition 3.59.4, part 5). The element $\eta$ is algebraic and $y$ is transcendental over $E$, so $\eta'$ is transcendental over $E$. (2) Take $y_n \in E$ with $\nu(y - y_n) \to \infty$. Let $c \in E$, and let $n$ be so large that $\nu(y - y_n) > \delta$. Then $\eta' - c = (\eta - (c - y_n)) + (y - y_n)$, and $\nu(\eta - (c - y_n)) = \nu(t - (c - y_n)) < \delta$ by Proposition 3.59.4, part 4. So $\nu(\eta' - c) = \nu(t - (c - y_n))$. As $c$ runs over $E$, so does $c - y_n$. (3) Fix $n$ with $\nu(y - y_n) > \delta$. The sequence $(c_\rho + y_n)$ is a pCs in $E$ with the limit $\eta'$ and the values $\gamma_\rho$, by part 2. The polynomial $g(X - y_n) \in E[X]$ has the value $\nu(g(c_\rho)) = d\gamma_\rho$ at $c_\rho + y_n$, and this is not eventually constant. (4) The element $\eta + y_n$ lies in $E^{ac}$, and $\nu(\eta' - \eta - y_n) = \nu(y - y_n) \to \infty$. $\square$
+
+So elements at a finite distance from $E$, of algebraic type and in the closure of $E^{ac}$ exist. The data "type and distance over the base" cannot exclude the gap. A proof that excludes it must use the condition $F \subseteq h(B(\eta))$ or the special form of $F$.
+
+**Theorem 9.5.16 (an intrinsic test for the harmless gap).** Assume the data of Target T5. Let $u \in F^h$ be transcendental over $K_0$ with $\operatorname{dist}(u, K_0) < \infty$, so that $m \ge 2$ (Lemma 3.57.3, part 2). Put $B = k(x, u)$ and $N = h(B)$, and let $\hat N$ be the closure of $N$ in $\hat F$. The following are equivalent.
+
+- (i) There is $a \in F^h$, separable algebraic over $B$, such that $F$ lies in the closure of $h(B(a))$.
+- (ii) $F$ is separable algebraic over $\hat N$: each element of $F$ is separable algebraic over $\hat N$.
+
+If they hold, then M($F$) holds. If $\eta \in F^h$ and $F \subseteq h(B(\eta))$, then (ii) holds if and only if $\eta$ is separable algebraic over $\hat N$.
+
+Status: a result of this project; the proof in this section has not had an outside reading. It has the cited input of Theorems 4.1.2 and 3.57.5, Corollary 3.57.6 and Theorem 4.2.9. The research notes call it Theorem 2.1 of the third round, stated there for $u \in F$. The proof uses only $u \in F^h$.
+
+This statement is not in Lean.
+
+*Proof.* All fields here lie in $\hat F$, so the compositum $\hat N(F)$ is defined. A finite extension of the complete field $\hat N$ of rank one is complete. So for $a \in F^h$ algebraic over $N$, the field $\hat N(a)$ is complete, hence closed in $\hat F$. It contains $N(a)$ as a dense subfield, because $N$ is dense in $\hat N$. So the closure of $N(a)$ is $\hat N(a)$.
+
+(i) implies (ii). The field $N(a)$ is finite over the henselian field $N$, so it is henselian, and it contains $B(a)$. It lies in $h(B(a))$, because $h(B(a))$ contains $N$ and $a$. So $h(B(a)) = N(a)$, and its closure is $\hat N(a)$. The element $a$ is separable over $N$, hence over $\hat N$. So $\hat N(a)$ is separable algebraic over $\hat N$, and it contains $F$.
+
+(ii) implies (i). The field $F$ is generated over $K_0$ by $t_1$ and $t_2$, so $\hat N(F) = \hat N(t_1, t_2)$ is a finite separable extension of $\hat N$. By the primitive element theorem, $\xi = t_1 + ct_2$ is a primitive element for all $c \in K_0$ outside a finite set. The field $K_0$ is infinite, so we can take $\xi \in F$. Let $Q \in \hat N[X]$ be the minimal polynomial of $\xi$, of degree $n$, and let $\Delta$ be the largest value $\nu(\xi - \xi')$ over the roots $\xi' \ne \xi$ of $Q$, with $\Delta = -\infty$ if $n = 1$. The field $N$ is dense in $\hat N$. So there is a monic $Q' \in N[X]$ of degree $n$ whose coefficients are so close to those of $Q$ that $\nu(Q'(\xi)) = \nu((Q' - Q)(\xi)) > n\Delta$. Write $Q' = \prod_j(X - b_j)$ in $\tilde\Omega$. As $\sum_j\nu(\xi - b_j) = \nu(Q'(\xi))$, some root $b = b_j$ has $\nu(\xi - b) > \Delta$. The field $\hat N(b)$ is finite over $\hat N$, so it is complete, hence henselian (Lemma 3.57.1, part 1). The conjugates of $\xi$ over $\hat N(b)$ are among the roots of $Q$, and $\xi$ is separable over $\hat N(b)$. Krasner's lemma (Theorem 4.2.9) gives $\xi \in \hat N(b)$. Then $n = [\hat N(\xi) : \hat N] \le [\hat N(b) : \hat N] \le n$. So $\hat N(b) = \hat N(\xi) = \hat N(F)$, and $Q'$ is the minimal polynomial of $b$ over $\hat N$. As $b \in \hat N(\xi)$, it is separable over $\hat N$. So $Q'$ is separable and irreducible over $\hat N$, hence over $N$, and $b$ is separable algebraic over $N$, hence over $B$. Also $b \in \hat N(\xi) \subseteq \hat F$, and $b$ is separable algebraic over $F^h$. Lemma 9.5.4 with $K = F^h$ gives $b \in F^h$. Put $a = b$. Then the closure of $h(B(a))$ is $\hat N(a) = \hat N(F)$, and it contains $F$.
+
+M($F$). Put $F_2 = B(a) \subseteq F^h$. It is a finite separable extension of $k(x, u)$, and it is immediate over $k(x, u)$, because $F^h$ is immediate over $K_0$. The hypotheses of Theorem 4.1.2 with $t := u$ and $F := F_2$ hold: $u$ is transcendental over $k(x)$, $k(x, u)/k(x)$ is immediate, and $\operatorname{dist}(u, k(x)) < \infty$ (remark after Theorem 4.1.2). So there is $V$ in a henselization $F_2^h$ of $F_2$, transcendental over $k(x)$, with $F_2^h = k(x, V)^h$ and $\operatorname{dist}(V, k(x)) < \infty$. Let $\varphi \colon F_2^h \to h(F_2)$ be the unique valued $F_2$-isomorphism onto the henselization of $F_2$ inside $F^h$ (fact (a) of Section 3.45), and put $V' = \varphi(V) \in F^h$. By Lemma 3.52.1, part 3, $h(k(x, V')) = \varphi(k(x, V)^h) = h(F_2)$. The map $\varphi$ keeps $\nu$ and fixes $k(x)$, so $\operatorname{dist}(V', K_0) = \operatorname{dist}(V, K_0) < \infty$. The field $K_0(V')$ lies in $F^h$, so it is immediate over $K_0$. A field of rank one is dense in its henselization (Theorem 4.2.11, part 3). So the closure of $K_0(V')$ is the closure of $h(F_2)$, which contains $F$ by (i). Theorem 3.57.5 with $t_1 := V'$ and $s = 2$, and Corollary 3.57.6, give M($F$).
+
+The last claim. Let $\eta \in F^h$ with $F \subseteq h(B(\eta))$. Assume that $\eta$ is separable algebraic over $\hat N$. The field $h(B(\eta))$ is separable algebraic over $B(\eta) \subseteq \hat N(\eta)$, so it is separable algebraic over $\hat N$, and (ii) holds. Conversely, assume (ii). The element $\eta \in F^h$ is separable algebraic over $F$, hence over $\hat N(F)$, hence over $\hat N$. $\square$
+
+The finite form of the gap of Section 9.7 (case 7 of Theorem 9.7.2) asks for $u \in F$ and for $\eta$ in the closure of $h(B(a))$. It implies (i). Indeed, the closure $\hat N(a)$ of $h(B(a))$ is complete, hence henselian (Lemma 3.57.1, part 1). It contains $B$ and $\eta$, so it contains $h(B(\eta)) \supseteq F$. Conversely, let (i) hold, and let $\eta \in F^h$ with $F \subseteq h(B(\eta))$. The field $\hat N(a)$ contains $F$, so it contains $h(F) = F^h$ (Lemma 3.52.1, part 1, and Lemma 3.57.1, part 3), and in particular $\eta$. So for $u \in F$ the two conditions agree whenever such an $\eta$ exists. Such an $\eta$ need not exist. If $u$ is a $p$-th power in $F$, then $F/B(\eta)$ is not separable for any $\eta$, but (ii) can still hold.
+
+**Corollary 9.5.17 (Krasner approximants).** In Theorem 9.5.16, let $\eta \in F^h$ with $F \subseteq h(B(\eta))$, and assume the gap $\operatorname{dist}(\eta, B) < \infty = \operatorname{dist}(\eta, B^{ac})$. Let $A^s(B)$ be the set of the elements of $F^h$ that are separable algebraic over $B$. Assume:
+
+- (KA) there are $a_n \in B^{sep}$ with $\nu(\eta - a_n) \to \infty$ and $\nu(\eta - a_n) > \nu(a_n - a')$ for each conjugate $a' \ne a_n$ of $a_n$ over $L = h(B(\eta))$;
+- (FIN$_s$) $[A^s(B) : N] < \infty$.
+
+Then $\eta$ is separable algebraic over $\hat N$, and M($F$) holds. If (KA) holds and $\eta$ is not separable algebraic over $\hat N$, then $[A^s(B) : N] = \infty$.
+
+Status: a result of this project; the proof in this section has not had an outside reading. Lemma 9.5.14 gives approximants $a_n$ in $B^{sep}$, but we do not know whether they can be chosen as in (KA), or whether (FIN$_s$) holds.
+
+This statement is not in Lean.
+
+*Proof.* Krasner's lemma over the henselian field $L$, with the element $\eta \in L$, gives $a_n \in L \subseteq F^h$. So $a_n \in A^s(B)$. By (FIN$_s$) and the primitive element theorem, $A^s(B) = N(a)$ for one separable $a$. So $\eta = \lim a_n$ lies in the closure $\hat N(a)$ of $N(a)$, which is separable algebraic over $\hat N$. Theorem 9.5.16 gives M($F$). For the last claim, if $A^s(B)$ were finite over $N$, we would be in the first case. $\square$
+
+**Corollary 9.5.18 (the gap that remains).** In Theorem 9.5.16, let $\eta \in F^h$ with $F \subseteq h(B(\eta))$. If $\eta$ is separable algebraic over $\hat N$, then M($F$) holds. So the gap stays open only when $\eta$ is transcendental over $\hat N$, or algebraic and inseparable over $\hat N$. For a fixed $u$, this condition does not depend on $\eta$: it holds if and only if $F$ is not separable algebraic over $\hat N$.
+
+Status: a result of this project; the proof in this section has not had an outside reading. It is a reformulation of Theorem 9.5.16. Whether the remaining case occurs is open (Question 9.7.5).
+
+This statement is not in Lean.
+
+*Proof.* This is the last claim of Theorem 9.5.16. $\square$
+
+Dutta [Du, Theorem 4.2] splits an extension $K(X)/K$ with approximants $(a_\nu)$ of $X$ in the algebraic closure of $K$ into two types. It is of Type II if the pCs $(a_\nu)$ has a limit in the algebraic closure of the completion $\hat K$, and of Type I if it is of transcendental type there. With $X = \eta$ and $K = B$, the completion of $B$ is $\hat N$. So Type II means that $\eta$ is algebraic over $\hat N$, separable or not, and Type I means that $\eta$ is transcendental over $\hat N$. Theorem 9.5.16 shows that separable Type II gaps are harmless. The remaining gap is Type I or inseparable Type II. For Type I, [Du, Proposition 1.5] describes the implicit constant field of $\hat K(X)/\hat K$ as the compositum of $\hat K^h$ and the implicit constant field of $K(X)/K$. This compares the implicit constant fields over $K$ and over $\hat K$. It does not give a finiteness statement, and it does not give M($F$). The hard case in [Du] is Type II (the text before Proposition 9.3 there), and Proposition 9.3 there settles Type II when $K^h$ is separably tame. Dutta and Ghosh [DG, Problem 9.2] leave the Type I descent open over a perfect base. Over a perfect base of rank one the inseparable Type II cannot occur, because the completion of a perfect field of rank one is perfect. Our bases $k(x, u)$ are not perfect, and Example 9.5.25 shows that the completion of a henselian field of rank one can contain inseparable elements over it.
+
+### The smallest open case
+
+We return to the data of Question 3.59.23, as before Proposition 9.5.6. The research notes split the open part into two cases.
+
+- (Q-a) $z$ is of transcendental type over $K_0(\vartheta)$, and $\operatorname{dist}(\vartheta, K_0(t_2)^{ac}) = \operatorname{dist}(\vartheta, K_0(z)^{ac}) = \infty$.
+- (Q-b) $z$ is of algebraic type over $K_0(\vartheta)$.
+
+The element $z$ is not dense over $K_0(\vartheta)$ by the hypothesis of Question 3.59.23, and $K_0 \subseteq K_0(\vartheta)$, so each $z$ is of transcendental type or of algebraic type over $K_0(\vartheta)$. In the first case, Propositions 9.5.6 and 9.5.7 give M($F$) unless both distances are infinite. So (Q-a) and (Q-b) cover the open part.
+
+**Proposition 9.5.19 (the structure of (Q-a)).** Assume (Q-a), and assume that none of Proposition 3.59.22, Corollary 9.4.8, part 2, and Proposition 9.5.8, part 3, gives M($F$). Then:
+
+1. $\vartheta$ is in the total gap over each of $K_0(t_2)$, $K_0(z)$ and $K_0(\zeta)$, with a finite distance to each of these fields.
+2. The elements $\vartheta$, $z$, $t_1$, $t_2$ and $\zeta$ lie in the closure of $K_0(t_2)^{ac}$ and in the closure of $K_0(z)^{ac}$, in the completion of $\tilde\Omega$.
+3. For each $\varphi$ as in Proposition 9.5.9, $\vartheta$ is in the total gap over $K_0(r_\varphi)$. The same holds over $K_0(\zeta)$.
+
+Status: a result of this project; the proof in this section has not had an outside reading.
+
+This statement is not in Lean.
+
+*Proof.* (1) The element $\vartheta$ is transcendental over each of the three fields, by the transcendence degree, and each field contains $K_0$. Over $K_0(t_2)$: if $\vartheta$ were dense or of transcendental type, Corollary 9.4.8, part 2, would give M($F$), because $F \subseteq K_0(t_2)(\vartheta)$. Over $K_0(z)$: Proposition 3.59.22 excludes the dense case and the transcendental type. Over $K_0(\zeta)$: the closures and the types over $K_0(z)$ and over $K_0(\zeta)$ agree (proof of Proposition 9.4.15), and the two fields have the same algebraic closure. So $\vartheta$ is of algebraic type over each field, and it is not dense, so the distance is finite. The distances to the algebraic closures are infinite by (Q-a). (2) The element $\vartheta$ lies in both closures, because its distances to the two algebraic closures are infinite. Then $z = t_2 - \vartheta$, $t_2 = \vartheta + z$, $t_1 = \vartheta^2 + \vartheta$ and $\zeta = z^2 + z$ lie in them too, because a closure of a field is a field. (3) The element $z$ is of transcendental type over $K_0(\vartheta)$, and $r_\varphi$ and $\zeta$ satisfy part 2 of Proposition 9.5.8 (Proposition 9.5.9, and the proof of Proposition 9.5.7). If $\vartheta$ were not in the total gap over $K_0(r)$ for one of them, part 4 of Proposition 9.5.8 would show that part 3 applies, and it would give M($F$). $\square$
+
+**Theorem 9.5.20 (closing criteria for (Q-a)).** Assume (Q-a). Then M($F$) holds in each of the following cases.
+
+1. For some $\varphi \in \mathcal{O}[X]$ with $\bar\varphi_1 \ne 1$, $\operatorname{dist}(\vartheta, K_0(r_\varphi)^{ac}) < \infty$, or $\vartheta$ lies in the closure of $K_0(r_\varphi)$.
+2. $\vartheta$ lies in the closure of $K_0(z)$.
+3. For some $u \in \{t_2\} \cup \{r_\varphi : \bar\varphi_1 \ne 1, \operatorname{dist}(r_\varphi, K_0) < \infty\}$, the element $t_1$ is separable algebraic over the closure of $h(K_0(u))$. This holds if and only if $\vartheta$ is separable algebraic over the closure of $h(K_0(u))$.
+
+Status: a result of this project; the proof in this section has not had an outside reading. Part 3 is Corollary 4.1 of the third round of the research notes.
+
+This statement is not in Lean.
+
+*Proof.* (1) Propositions 9.5.8, part 3, and 9.5.9. (2) Proposition 3.59.22. (3) Each $u$ in the list lies in $F$, it is transcendental over $K_0$, and $\operatorname{dist}(u, K_0) < \infty$. For $u = t_2$ this holds because $K_0 \subseteq E$, so $\operatorname{dist}(t_2, K_0) \le \lambda_2 = -1$ (Example 9.1.8, part 2). Let $\hat N$ be the closure of $h(K_0(u))$. If $u = t_2$, then $F = K_0(t_2)(t_1)$, so (ii) of Theorem 9.5.16 says exactly that $t_1$ is separable algebraic over $\hat N$. If $u = r_\varphi$, then $F \subseteq h(K_0(r_\varphi)(\vartheta))$, by Propositions 9.5.9 and 9.5.8, part 2, and the last claim of Theorem 9.5.16 with $\eta = \vartheta$ shows that (ii) holds if and only if $\vartheta$ is separable algebraic over $\hat N$. Theorem 9.5.16 gives M($F$) in both cases. For the equivalence: the polynomial $X^2 + X - t_1$ is separable, so $\vartheta$ is separable over $\hat N(t_1)$. Conversely, $t_1 = \vartheta^2 + \vartheta \in \hat N(\vartheta)$. $\square$
+
+At $t_2$ and at $\zeta$ the descents of Propositions 9.5.6 and 9.5.7 are excluded by the definition of (Q-a), and the dense cases are in Corollary 9.4.8, part 2, and Proposition 3.59.22. So the open part of (Q-a) lies in the case where, at every member of the family, $t_1$ is transcendental or inseparable algebraic over the closure of $h(K_0(u))$. Section 9.7 states the open part as Question 9.7.7.
+
+**Proposition 9.5.21 (the structure of (Q-b)).** Assume (Q-b), and put $E' = K_0(\vartheta)$.
+
+1. $E'$ and $t_2$ are in Setting S, in the main case, with $\vartheta$ in the role of $t_1$, and $h(E'(t_2)) = F^h$.
+2. Each $w \in F^h$ that is transcendental over $E'$ and has $h(E'(w)) = F^h$ is of algebraic type over $E'$. This applies to $w = t_2$, $z$, $\zeta$, and to each $r_\varphi$ of Proposition 9.5.9.
+3. No good pair $(u, v)$ with $F \subseteq h(k(x, u, v))$ has $h(k(x, u)) = h(E')$.
+4. If neither Corollary 9.4.8, part 2, nor Proposition 3.59.22 gives M($F$), then $\vartheta$ is of algebraic type over $K_0(t_2)$ and over $K_0(z)$.
+5. If $t_2$ is separable algebraic over the closure of $h(E')$, then M($F$) holds.
+
+Status: a result of this project; the proof in this section has not had an outside reading. Whether M($F$) holds in (Q-b) is open (Question 9.7.8).
+
+This statement is not in Lean.
+
+*Proof.* (1) The field $E' \subseteq F^h$ is immediate over $K_0$, and $\vartheta$ is transcendental over $K_0$. So M($E'$) holds by Theorem 3.47.2, part 3, as in Proposition 9.3.2. The field $E'(t_2) = K_0(\vartheta, z)$ lies between $F$ and $F^h$, so it is immediate over $E'$, and its henselization is $F^h$. The element $z$ is not in $E'$ and not in the closure of $E'$, and $K_0 \subseteq E'$, so $\nu(z - E')$ is bounded and has no largest element. Lemma 3.58.4, part 2, gives a pCs in $E'$ with the limit $z$, cofinal in $\nu(z - E')$. It has no limit in $E'$, and it is of algebraic type by (Q-b). The translation by $\vartheta \in E'$ gives the same for $t_2 = \vartheta + z$.
+
+(2) Corollary 9.4.12, part 3, with $H = F^h$, $B = E'$ and $\eta = z$. Its hypothesis holds, because $K_0 \subseteq E'$ and $F^h/K_0$ is immediate. For $\zeta$: $z \in h(K_0(\zeta))$ (proof of Proposition 9.5.7), so $h(E'(\zeta)) = F^h$, and $\zeta$ is transcendental over $E'$, because $z$ is. For $r_\varphi$: Proposition 9.5.9, whose proof does not use the type of $z$.
+
+(3) Let $(u, v)$ be a good pair with $F \subseteq h(k(x, u, v))$ and $h(k(x, u)) = h(E')$. Then $h(k(x, u, v)) = F^h$, and $h(k(x, u, v)) = h(E'(v))$, because each side is the least henselian subfield of $F^h$ that contains $h(k(x, u))$ and $v$. The element $v$ is transcendental over $k(x, u)$, hence not in $h(k(x, u)) = h(E')$, and it is transcendental over $E'$. The element $v$ is dense or of transcendental type over $k(x, u)$. By Lemma 3.58.5, parts 1 and 2, the same holds over $h(k(x, u)) = h(E')$, and then over $E'$ by the same lemma with $E'$ in the place of $k(x, u)$. So $v$ is dense or of transcendental type over $E'$, against part 2.
+
+(4) Over $K_0(t_2)$, Corollary 9.4.8, part 2, covers the dense case and the transcendental type. Over $K_0(z)$, Proposition 3.59.22 covers them. Both fields contain $K_0$, so the remaining case is the algebraic type.
+
+(5) By Proposition 3.58.12, part 3, $\nu(\vartheta - c) < -1$ for each $c \in E \supseteq K_0$, so $\operatorname{dist}(\vartheta, K_0) \le -1 < \infty$. Theorem 9.5.16 applies with $u = \vartheta \in F^h$. As $t_1 \in E'$ and $F = K_0(t_1, t_2)$, condition (ii) there says that $t_2$ is separable algebraic over the closure of $h(E')$. $\square$
+
+By part 3 the base must change in (Q-b). By Lemma 9.7.3, part 4, a tower can end in a state good on side 1 only at the full relative algebraic closure.
+
+### The proved part
+
+**Theorem 9.5.22 (the proved part in cell 4).** Assume the data of Target T5, with $t_2$ of algebraic type over $E$. Then M($F$) holds, and $\nu$ has local uniformization on $F$, in each of the following cases.
+
+- (A) (SLE$_F$): there are $u, v \in F$ with $F \subseteq h(k(x, u, v))$ and $v$ dense or of transcendental type over $k(x, u)$ (Theorem 9.5.10).
+- (B) There are $B \subseteq F$ and $\eta \in F^h$ with $F \subseteq h(B(\eta))$, M($B(\eta)$) and $\operatorname{dist}(\eta, B^{ac}) < \infty$ (Theorem 9.4.6). If M($B$) holds and $\eta$ is of transcendental type and not dense, Proposition 9.4.14 gives $\eta' \in F$ and condition H0 (Proposition 3.59.25); if in addition $B = k(x, u)$ with $u \in F$, this is a case of (A).
+- (C) There is $V \in \hat F$ with $K_0(V)/K_0$ immediate and $F \subseteq \overline{K_0(V)}$ (Theorem 3.57.5 and Corollary 3.57.6).
+- (D) There are $u \in F$ with $\operatorname{dist}(u, K_0) < \infty$ and $\eta \in F^h$ with $F \subseteq h(k(x, u)(\eta))$, such that $\eta$ lies in the closure of $h(k(x, u, a))$ for some $a \in F^h$ that is separable algebraic over $k(x, u)$ (Theorem 9.5.16 and the remark after it).
+- (E) A polynomial $g = P(X) - t_1$ of Setting S has a root $\eta \in F^h$, $z = t_2 - \eta$ is dense or of transcendental type over $K_0(\eta)$, and some $r \in F \setminus E$ with $z \in h(K_0(\eta, r))$ is not in the total gap (Proposition 9.5.8). In Test 2 this covers $r = t_2$, $r = \zeta$ and each $r_\varphi$ (Propositions 9.5.6, 9.5.7 and 9.5.9).
+- (F) There is $u \in F^h$, transcendental over $K_0$, with $\operatorname{dist}(u, K_0) < \infty$, such that $F$ is separable algebraic over the closure of $h(k(x, u))$ in $\hat F$ (Theorem 9.5.16).
+
+A special case of (F) is easy to test: $t_1$ is separable algebraic over the closure of $h(k(x, t_2))$. Here $\operatorname{dist}(t_2, K_0) \le \lambda_2 < \infty$ holds in all data of T5-R, because $K_0 \subseteq E$. The same holds with $t_1$ and $t_2$ exchanged when $\lambda_1 < \infty$.
+
+Status: a summary. Each case is proved in the place that is cited, and each proof there is a result of this project that has not had an outside reading. Local uniformization follows from M($F$) by Lemma 3.45.6. Cases (A) to (E) are cases 4 to 8 of Theorem 9.7.2.
+
+This statement is not in Lean.
+
+(D) implies (F), and (F) implies (C), so the class of fields covered is that of (A) to (E). (F) is equivalent to (D) for a given $u \in F$ whenever some $\eta \in F^h$ has $F \subseteq h(k(x, u)(\eta))$. What is new is an intrinsic test, with no $\eta$, no $a$ and no Krasner condition, and an exact description of its failure (Corollary 9.5.18). Indeed, (D) implies (i) of Theorem 9.5.16 by the remark after it, and (i) gives $F \subseteq \overline{K_0(V')}$ with $V' \in F^h$ immediate over $K_0$, which is (C). Cases (D) and (E) are special cases of (B) and (C), but they are the forms that one can check on examples.
+
+### Why SLE stays open
+
+For M($F$) to stay open in cell 4, all of (A) to (F) must fail. Then for each $u \in F^h$ with $\operatorname{dist}(u, K_0) < \infty$ some element of $F$ is transcendental or inseparable algebraic over the closure of $h(k(x, u))$ (Type I or inseparable Type II, Corollary 9.5.18). And either no polynomial of Setting S has a root in $F^h$ (Proposition 9.5.5 and Question 9.7.6), or the tower does not reach a good state. By Lemma 9.7.3 and Proposition 9.5.12, the second alternative needs an infinite immediate algebraic extension of a base inside $F^h$, or a tower that stops at a state from which neither side can move.
+
+We found no invariant that decreases along the tower. The degree $d$ does not drop under a recentering or a rescaling over $E^h$ (Proposition 3.59.7, part 4). The values $\nu(t - \eta_j)$ are bounded below by $\delta$ (Proposition 3.59.4, part 4), but nothing forces them to grow. Proposition 3.60.19 bounds the $p$-degree of the closure of $h(k(x, y))$, and we found no move of the tower that lowers it. A direct computation of M($F$) in Question 3.59.23 stops at the defect of degree $2$ of $E^h(\vartheta)/E^h$ (Proposition 3.59.4, part 6). The local uniformization of Knaf and Kuhlmann [KK09] holds in a finite extension of $F$, and it does not give a descent inside $F^h$. We found no descent inside $F^h$ in the work of Temkin on inseparable local uniformization or in the work on henselian rationality [Du, DG]. The two first level fields $E_1 = k(x, t_1)$ and $E_2 = k(x, t_2)$ have M, and $F = E_1E_2$, but we found no way to get M($F$) from them (Question 9.7.9).
+
+### Examples
+
+**Example 9.5.23 (the polynomial data of Test 2).** In Test 2 (Example 9.1.8), $d = 2$ and $g = X^2 + X + t_1 = X^2 - X - t_1$. So Proposition 9.5.2, part 2, applies with $b_1 = t_1$: the polynomial $X^2 - X - t_1$ has no root in $E^h$, because its roots are $\vartheta$ and $\vartheta + 1$ and $\vartheta \notin E^h$ (Proposition 3.58.12, part 3), and
+$$\wp(t_2) - t_1 = t_2^2 + t_2 + t_1 = \zeta,$$
+with $\nu(\zeta) = \nu(z) > 0$. So $g$ is a polynomial of Setting S with (K) for the root $\vartheta$. Part 1 gives $\delta \le 0$. Indeed $\delta = \lambda_2 = -1$, and $\operatorname{dist}(t_2, K_0) \le -1$.
+
+Status: a result of this project; the computation is direct. It has the cited input of Example 9.1.8 and Proposition 3.59.4.
+
+This statement is not in Lean.
+
+**Example 9.5.24 (the hypothesis $\bar\varphi_1 \ne 1$ in Proposition 9.5.9).** Keep the data of Question 3.59.23, and take $\varphi = X$. Then $r_\varphi = t_2 + \zeta = t_2 + t_1 + t_2^2 + t_2 = t_1 + t_2^2$. As $t_1 \in K_0(\vartheta)$, we get $K_0(\vartheta, r_\varphi) = K_0(\vartheta, t_2^2)$. The element $t_2$ is transcendental over $K_0(\vartheta)$, so $t_2 \notin K_0(\vartheta, t_2^2)$, and $t_2$ is purely inseparable of degree $2$ over this field. The henselization is separable over $K_0(\vartheta, t_2^2)$, so $t_2 \notin h(K_0(\vartheta, r_\varphi))$, and $z = t_2 - \vartheta$ is not in it either. So the conclusion of Proposition 9.5.9 fails for $\varphi = X$. The choices $\varphi = \alpha X$ with $\alpha \in k \setminus \{1\}$, and $\varphi = X^2$, satisfy $\bar\varphi_1 \ne 1$.
+
+Status: a result of this project; the computation is direct.
+
+This statement is not in Lean.
+
+**Example 9.5.25 (an inseparable element of the completion).** Let $s \in \mathbb{F}_p((\tau))$ be transcendental over $\mathbb{F}_p(\tau)$, and give $K_1 = \mathbb{F}_p(\tau, s^p)$ the $\tau$-adic valuation of $\mathbb{F}_p((\tau))$. Let $K$ be the henselization of $K_1$ inside $\mathbb{F}_p((\tau))$. Then $K$ is henselian of rank one, and its completion is $\mathbb{F}_p((\tau))$, which contains $s$. The element $s$ is purely inseparable of degree $p$ over $K_1$, because $s^p \in K_1$ and $s$ is transcendental over $\mathbb{F}_p(\tau)$. The extension $K/K_1$ is separable, so $s \notin K$. So Lemma 9.5.4 fails for inseparable elements.
+
+Status: elementary. We give the proof, and we do not claim that it is new.
+
+This statement is not in Lean.
+
+### Exercises
+
+1. Let $g = X^p - X - b$ with $b$ in a field of characteristic $p$, and let $\eta$ be a root of $g$. Show that the roots of $g$ are $\eta + i$ with $i \in \mathbb{F}_p$. Hint: $\wp(X) = X^p - X$ is additive, and $\wp(i) = 0$ for $i \in \mathbb{F}_p$.
+2. Let $a, b, c, e$ be elements of a field with $c \ne 0$ and $ae - bc \ne 0$. Show that $(aX + b)/(cX + e) = a/c + (bc - ae)/(c(cX + e))$. Hint: put the right side over the common denominator $c(cX + e)$.
+3. In the data of Target T5, show that $\operatorname{dist}(t_2, K_0) \le \lambda_2$. Hint: $K_0 \subseteq E$, and a supremum over a smaller set is not larger.
+4. Let $B \subseteq F^h$, and let $\eta \in F^h$ be transcendental over $B$ with $F^h = h(B(\eta))$. Show that each element of $A(B)$ is separable over $B$. Hint: an element of $A(B)$ is separable over $B(\eta)$, and $B$ is algebraically closed in $B(\eta)$ (Exercise 5 of Section 9.4), so its minimal polynomial over $B(\eta)$ has coefficients in $B$.
+5. Show that Lemma 9.5.4 fails without the hypothesis "henselian". Take $K = \mathbb{F}_p(\tau)$ with the $\tau$-adic valuation, and show that $X^2 - X - \tau$ has a root in $\mathbb{F}_p[[\tau]]$ that is not in $K$. Hint: Hensel's lemma in $\mathbb{F}_p[[\tau]]$ at the simple root $0$ of $X^2 - X$; a root in $K$ lies in $\mathbb{F}_p[\tau]$, and $b^2 - b$ has an even degree for $b \in \mathbb{F}_p[\tau] \setminus \mathbb{F}_p$.
+
+### What this section does not prove
+
+- It does not prove Target T5-R in cell 4. Theorem 9.5.22 lists the cases that are proved.
+- It does not show that a polynomial of Setting S with a root in $F^h$ exists (Question 9.7.6), and it does not decide whether a root in $F^h$ is weaker than (K).
+- It does not prove (FIN) or (NAM) (Question 9.7.4). Proposition 9.5.11 is conditional on (IT'), and it does not claim that its field lies in cell 4.
+- It does not exclude the gap of Type I or of inseparable Type II (Question 9.7.5).
+- It does not settle (Q-a) or (Q-b) (Questions 9.7.7 and 9.7.8).
+- It does not prove local uniformization in characteristic $p$ in dimension 4 or more.
+
+### Status
+
+- Proposition 9.5.1, Lemma 9.5.4 and Example 9.5.25 are elementary.
+- Proposition 9.5.2, Lemma 9.5.3, Propositions 9.5.5 to 9.5.9, Theorem 9.5.10, Proposition 9.5.12, Lemma 9.5.14, Proposition 9.5.15, Theorem 9.5.16, Corollaries 9.5.17 and 9.5.18, Proposition 9.5.19, Theorem 9.5.20, Proposition 9.5.21 and Examples 9.5.23 and 9.5.24 are results of this project. Their proofs in this section have not had an outside reading. They rest on cited results of Sections 3.45, 3.47, 3.52, 3.57, 3.58, 3.59 and of Chapter 4 of Part 9, which are results of this project with a written proof.
+- Proposition 9.5.11 is conditional on (IT'), and Proposition 9.5.13 is conditional on (NAM).
+- Theorem 9.5.22 is a summary.
+- No statement of this section is in Lean.
+- No outside expert has read this section.
+
+### Notes and references
+
+The section comes from three rounds of research notes on Target T5 and from two referee reports. The first round proved Propositions 9.5.1, 9.5.2, 9.5.6 and 9.5.7, Lemma 9.5.14 and Proposition 9.5.15 (N, AS, (iii), (iv), G and GE there). The second round proved Lemma 9.5.3, Propositions 9.5.8, 9.5.9, 9.5.19 and 9.5.21 and Theorem 9.5.10, and it stated the relative degrees of Section 9.7. The third round removed the countability of $k$ from Proposition 9.5.11, proved Proposition 9.5.12 and Theorem 9.5.16, and extended the first step of (NAM) to every Setting S with $g$ separable. The referee reports corrected several points: the placement of $V$ in Theorem 9.5.16 through the unique isomorphism of henselizations; the proof of Lemma 9.5.4 by Krasner's lemma; the statement that the gap that remains is of Type I or of inseparable Type II, with the attribution of the hard case of [Du] to Type II; the statement that criterion (F) adds an intrinsic test but no new fields; and the wording of part 3 of Proposition 9.5.11. A remark of the first round on the meaning of the gap cited an example that does not support it. We do not use it. Pseudo Cauchy sequences and the theorem that a pCs of algebraic type without a limit gives an immediate algebraic extension are due to Kaplansky [Kap42]. The theorem of Ostrowski on the degree of a defect extension is used through Proposition 3.59.4.
+
+- [Kap42] I. Kaplansky, Maximal fields with valuations, Duke Math. J. 9 (1942), 303-321. Used: pseudo Cauchy sequences and their types, and the immediate algebraic extension after Lemma 9.5.14.
+- [KK09] H. Knaf and F.-V. Kuhlmann, Every place admits local uniformization in a finite extension of the function field, Adv. Math. 221 (2009), arXiv math/0702856. Used: for comparison in the paragraph on why SLE stays open.
+- [Kuh10] F.-V. Kuhlmann, Elimination of ramification I: the generalized stability theorem, Trans. Amer. Math. Soc. 362 (2010), 5697-5727. Used: through Theorem 3.47.2, in Propositions 9.5.7 and 9.5.21 and in Theorem 9.5.10.
+- [Kuh-book] F.-V. Kuhlmann, Valuation Theory, book in preparation. Used: henselizations and their uniqueness, through fact (a) of Section 3.45, in Proposition 9.5.13 and Theorem 9.5.16.
+- [KV14] F.-V. Kuhlmann and I. Vlahu, The relative approximation degree in valued function fields, Math. Z. 276 (2014), arXiv 1304.0200. Used: through Theorem 9.4.10 and Proposition 9.4.14.
+- [Du] A. Dutta, Extensions of valuations to rational function fields over completions, arXiv 2203.04801. Used: Theorem 4.2 (Type I and Type II), Proposition 1.5 and Proposition 9.3, for comparison after Corollary 9.5.18.
+- [DG] A. Dutta and D. Ghosh, Relative approximation degrees and the henselian rationality problem over perfect fields, arXiv 2609.03451. Used: Problem 9.2, for comparison after Corollary 9.5.18.
