@@ -77,7 +77,7 @@ So Target T7$^{\mathrm{rc}}$ for $n = 4$ is as hard as K2 and K3 together. By Th
 
 **Proposition 11.9.4 (the tame part of the cell 4, from Theorem 5.1.1).** Let $n \ge 4$. Assume Theorem 5.1.1. Then each pair of the tame part of the cell 4 has local uniformization and the property M. T7, T7$^{\mathrm{rc}}$ and T7$^{\mathrm{M}}$ hold in the tame part of the cell 4.
 
-This statement is not in Lean. The two forms of Theorem 5.1.1 are the propositions `Singularity.LocalUniformizationTameCorankOne p r` and `Singularity.PropertyMTameCorankOne p r`. Both are stated in Lean. The theorems `Singularity.T2Assembly.localUniformizationTameCorankOne_of_hypotheses` and `Singularity.T2Assembly.propertyMTameCorankOne_of_hypotheses` derive them from inputs that have Lean proofs on the main branch for a prime $p$ (Remark 11.12.5). No theorem on the main branch states them as proved.
+This statement is not in Lean. The two forms of Theorem 5.1.1 are the propositions `Singularity.LocalUniformizationTameCorankOne p r` and `Singularity.PropertyMTameCorankOne p r`. Both are stated in Lean. The theorems `Singularity.T2Assembly.localUniformizationTameCorankOne_of_hypotheses` and `Singularity.T2Assembly.propertyMTameCorankOne_of_hypotheses` derive them from inputs that have Lean proofs on the main branch for a prime $p$ (Remark 11.12.5). The module `Singularity.T2Proof` (tamnd/singularity-lean#698, Volume 9, Section 5.18) proves both for each prime $p$, as a result of this project. The case $p = 0$ is open in Lean.
 
 Status: a conditional statement. Its proof is short. Its hypothesis, Theorem 5.1.1, is a result of this project with a written proof that no outside expert has read, and the reader must treat it as a claim. Corollary 11.12.3 replaces this proposition. It has no hypothesis, and it uses Theorem 5.1.1 as a cited result. So T7 in the tame part of the cell 4 is proved from Theorem 5.1.1, which is a claim by its Status, and it has the standing of Theorem 5.1.1.
 
@@ -204,7 +204,7 @@ In the cells 2, 3 and 5 with $\Gamma \cong \mathbb{Z}$ the proofs of Target T7 d
 - Problems 11.9.5, 11.9.6, 11.9.8 and 11.9.9 are open.
 - Remark 11.9.7 reports the status of Problem 11.6.5, which is open for $n \ge 4$.
 - Example 11.9.11 uses Corollary 6.10.17, a claim.
-- Nothing in this section is in Lean. Target T7 for $n = 4$, the wild part of the cell 4, (UP$_m$) and T5-R are stated in Lean as propositions, and none of them has a proof there. T9 is stated in Lean and proved there (tamnd/singularity-lean#717). The two Lean forms of Theorem 5.1.1, which give the tame part of the cell 4, are stated too. Each of their inputs has a Lean proof on the main branch for a prime $p$, and no theorem on the main branch states them as proved (Remark 11.12.5).
+- Nothing in this section is in Lean. Target T7 for $n = 4$, the wild part of the cell 4, (UP$_m$) and T5-R are stated in Lean as propositions, and none of them has a proof there. T9 is stated in Lean and proved there (tamnd/singularity-lean#717). The two Lean forms of Theorem 5.1.1, which give the tame part of the cell 4, are stated too. For each prime $p$ both are proved in Lean, as a result of this project (tamnd/singularity-lean#698, Remark 11.12.5). The case $p = 0$ is open in Lean.
 
 ### Notes and references
 

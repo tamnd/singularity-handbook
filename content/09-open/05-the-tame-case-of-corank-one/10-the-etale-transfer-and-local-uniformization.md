@@ -88,7 +88,7 @@ This statement is not in Lean.
 
 Status: a result of this project, with the cited input of Sections 5.2 to 5.5 and 3.55 (among it [Kap42, Theorem 3]; since Sections 5.11 and 5.12 it does not contain [Kuh10, Theorem 1.1] or [Kuh10b, Proposition 2.8], by Remark 5.12.6), of Section 5.9 (among it Lemma 3.48.5), and of facts (a) and (b) of Section 3.45. When $G$ is not finitely generated, it rests on Theorem 5.13.11, with [Mat, Theorems 14.4, 15.1, 17.8, 23.1 and 23.7] through Lemma 5.13.7. It does not rest on the toric chart of Propositions 3.47.5 and 3.47.7 or on [Har, Chapter I, Theorem 1.8A]. The corollary is not a solution of the problem of local uniformization in positive characteristic: it treats only the tame case of corank one of Theorem 5.1.1. The proof is not yet in a journal, and no outside expert has read it.
 
-This statement is not in Lean.
+Lean: for each prime $p$, `Singularity.T2Proof.propertyMTameCorankOne_holds` and `Singularity.T2Proof.localUniformizationTameCorankOne_holds` (tamnd/singularity-lean#698), with the proof of Section 5.18, which follows this corollary. No reader outside the project has checked them.
 
 *Proof.* Take steps (i) to (iii) of the proof of Theorem 5.1.1 in Section 5.5. The field $F$ has rank one, because $G$ is a nonzero subgroup of $\mathbb{R}$.
 

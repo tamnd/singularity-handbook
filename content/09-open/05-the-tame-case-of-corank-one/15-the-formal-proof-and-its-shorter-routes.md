@@ -8,7 +8,7 @@ reviewed_by: []
 ---
 ## The formal proof and its shorter routes
 
-This section describes the Lean proof of Theorem 5.1.1 in the project tamnd/singularity-lean (tracking issue tamnd/singularity-lean#580). The formal proof is not complete. Lean reduces Theorem 5.1.1 to the statement of Target T1 and to fourteen named statements B1 to B14. Target T1 is now proved in Lean for $p$ prime (Section 4.8). Its property M is also proved in Lean for $p$ prime (Theorem 4.8.24, `T1PropertyM.propertyMDefectOneFinitelyGenerated_holds`, #712), from the descent of Target T1 with B13 and B14. That proof does not use B6. Each of B1 to B14 is now proved in Lean, some of them only for $p$ prime (Section 5.17 gives B12). Remark 5.15.1 gives the map. Four of the Lean proofs take a shorter route than the handbook. Each of them avoids an input of the handbook proof, for example the Hahn field or a count of subgroups. We give these four proofs in mathematical language: (a) Lemma 5.5.2, part 3; (b) Lemma 3.55.18; (c) the dominance at a value and Case 2 off the values in Proposition 5.4.9; (d) the tame descent of Proposition 5.4.12. The last part says what this section does not prove.
+This section describes the Lean proof of Theorem 5.1.1 in the project tamnd/singularity-lean (tracking issue tamnd/singularity-lean#580). When this section was written, the formal proof was not complete. Section 5.18 gives the complete formal proof for a prime $p$ (the module `T2Proof`, #698). Lean reduces Theorem 5.1.1 to the statement of Target T1 and to fourteen named statements B1 to B14. Target T1 is now proved in Lean for $p$ prime (Section 4.8). Its property M is also proved in Lean for $p$ prime (Theorem 4.8.24, `T1PropertyM.propertyMDefectOneFinitelyGenerated_holds`, #712), from the descent of Target T1 with B13 and B14. That proof does not use B6. Each of B1 to B14 is now proved in Lean, some of them only for $p$ prime (Section 5.17 gives B12). Remark 5.15.1 gives the map. Four of the Lean proofs take a shorter route than the handbook. Each of them avoids an input of the handbook proof, for example the Hahn field or a count of subgroups. We give these four proofs in mathematical language: (a) Lemma 5.5.2, part 3; (b) Lemma 3.55.18; (c) the dominance at a value and Case 2 off the values in Proposition 5.4.9; (d) the tame descent of Proposition 5.4.12. The last part says what this section does not prove.
 
 ### Conventions
 
@@ -285,13 +285,13 @@ With Lemma 5.15.18 this gives B7: a coordinate $\theta$ of $M$ over $K'$ gives a
 
 ### What this section does not prove
 
-- The Lean theorems of Remark 5.15.1 take B1 to B14 and the statement of Target T1 (B0) as hypotheses. Each of them is now proved in Lean for $p$ prime (#667, Section 4.8, Section 5.16 and Section 5.17), and Remark 5.17.9 gives the consequence for Theorem 5.1.1. The final theorems without hypotheses are planned in the module T2Proof, which is not in main.
+- The Lean theorems of Remark 5.15.1 take B1 to B14 and the statement of Target T1 (B0) as hypotheses. Each of them is now proved in Lean for $p$ prime (#667, Section 4.8, Section 5.16 and Section 5.17), and Remark 5.17.9 gives the consequence for Theorem 5.1.1. When this section was written, the final theorems without hypotheses were planned in the module T2Proof. They are now `T2Proof.localUniformizationTameCorankOne_holds` and `T2Proof.propertyMTameCorankOne_holds` (#698), for a prime $p$ (Section 5.18).
 - `MonomialTransform`, the regularity of a monomial transform of a regular local ring (Lemma 5.13.7), is proved in Lean by the dimension formula (`T2MonomialTransform.monomialTransform`, #675, Theorem 5.17.6), and this gives B12. Lean does not prove the flatness statements of the first proof of Lemma 5.13.7 in Section 5.13.
 - The union base is not proved defectless in Lean (Theorem 5.11.8). The Lean proof of B6 does not use this.
 - Several Lean theorems assume that $p$ is prime. B13 in the characteristic $0$ needs `T1CompleteCase.MonomialAlgebraicallyMaximal 0 r`, which is not proved.
 - Lean does not prove the value group equality of Lemma 5.5.2, part 2, nor the residue statement there, nor the distance formula of Proposition 5.4.12.
 - Theorem 5.15.12 does not repeat the argument of Theorem 4.4.4 at a value. It gives its inputs over $K'$ and refers to that proof.
-- Target T2 is not solved. No outside expert has read this section, and its results are not in a journal.
+- For a prime $p$ the Lean statements of Target T2 are proved in Lean as a result of this project (Section 5.18, #698). The characteristic $0$ is open, and Target T2 as a whole is not solved. No outside expert has read this section, and its results are not in a journal.
 
 ### Status
 

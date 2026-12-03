@@ -12,7 +12,7 @@ Section 11.8 states the tame case of the form M of Target T7 as a claim (Corolla
 
 The word "tame" has two meanings near Target T7. A pair of the cell 4 is tame if $\dim_{\mathbb{F}_p}\Gamma/p\Gamma = n - 1$ (Definition 11.1.4). A step $K \subseteq K(a^{1/p})$ has a trivial defect if it is in case R (Lemma 11.12.1, part 3). We treat both. For a tame pair, each step gives local uniformization above, in case R and in case D (Corollary 11.12.3). For a wild pair, a step of case R is open when only local uniformization is known below (Problem 11.12.8). It follows from the property M below (Proposition 11.12.7).
 
-The section also says what Lean proves. Each input of the Lean form of Theorem 5.1.1 has a Lean proof on the main branch for a prime $p$, and Target T1 has one too. The theorem that puts them together is not on the main branch, and the statements of this section are not in Lean.
+The section also says what Lean proves. Each input of the Lean form of Theorem 5.1.1 has a Lean proof on the main branch for a prime $p$, and Target T1 has one too. The module `Singularity.T2Proof` (tamnd/singularity-lean#698) puts them together, so for each prime $p$ the Lean forms of Theorem 5.1.1 are proved in Lean, as a result of this project. The case $p = 0$ is open in Lean. The statements of this section are not in Lean.
 
 ### The setting
 
@@ -126,7 +126,7 @@ In Lean, on the main branch, Theorem 5.1.1 has the two forms `Singularity.LocalU
 13. B13, `finiteChainM`: `Singularity.T2FiniteChainM.finiteChainM_holds_of_prime`, for $p$ prime.
 14. B14, `transfer`: `Singularity.T2Transfer.transfer_holds`.
 
-Target T1 is `Singularity.T1Proof.localUniformizationDefectOneFinitelyGenerated_holds`, for $p$ prime. So the two assembly theorems, applied to these proofs, give the two Lean forms of Theorem 5.1.1 for each prime $p$. This is Remark 5.17.9. No theorem on the main branch states the result of this application. The open pull request tamnd/singularity-lean#698 adds it in a module T2Proof; it is not merged. We do not count this as a Lean proof of Theorem 11.12.2. The Lean forms of Theorem 5.1.1 are about one field. The step to $E'$, the closure of $\mathcal{T}_n$ under steps, the good rings and the forms of Target T7 in this section are not in Lean. The agreement between the Lean statements and Theorem 5.1.1 is Section 5.15, and it is a reading by the project.
+Target T1 is `Singularity.T1Proof.localUniformizationDefectOneFinitelyGenerated_holds`, for $p$ prime. So the two assembly theorems, applied to these proofs, give the two Lean forms of Theorem 5.1.1 for each prime $p$. This is Remark 5.17.9. The theorems `Singularity.T2Proof.localUniformizationTameCorankOne_holds` and `Singularity.T2Proof.propertyMTameCorankOne_holds` of tamnd/singularity-lean#698 state the result of this application (Volume 9, Section 5.18). The second one uses no Target T1, and Lemma 3.45.6 gives local uniformization from it (`Singularity.T2Proof.localUniformizationTameCorankOne_of_propertyMTameCorankOne`). The case $p = 0$ is open in Lean. This is not a Lean proof of Theorem 11.12.2. The Lean forms of Theorem 5.1.1 are about one field. The step to $E'$, the closure of $\mathcal{T}_n$ under steps, the good rings and the forms of Target T7 in this section are not in Lean. The agreement between the Lean statements and Theorem 5.1.1 is Section 5.15, and it is a reading by the project.
 
 This statement is not in Lean.
 
@@ -215,7 +215,7 @@ The lesson. Here the monomial form $a = x_2^2u$ came from one blow-up that we fo
 - It does not prove Target T7 in the wild part of the cell 4, not even for the steps of case R (Problem 11.12.8).
 - It does not prove that local uniformization of a pair of the Setting gives the property M.
 - It does not use the hypothesis of Target T7. In the tame part of the cell 4 it proves local uniformization above the step directly, so it gives no method that moves local uniformization along a step.
-- It does not state its results in Lean. The Lean forms of Theorem 5.1.1 follow on the main branch from proved theorems, and no theorem on the main branch states them as proved.
+- It does not state its results in Lean. The Lean forms of Theorem 5.1.1 are proved in Lean for each prime $p$ (tamnd/singularity-lean#698), and the case $p = 0$ is open in Lean.
 
 ### Status
 
@@ -228,7 +228,7 @@ The lesson. Here the monomial form $a = x_2^2u$ came from one blow-up that we fo
 - Proposition 11.12.7 is a result of this project with cited input. Part 1 rests on Lemma 3.50.6 and Lemmas 3.50.2 and 3.50.3. Part 2 adds Proposition 3.50.7, and for a wild field it is a claim.
 - Problem 11.12.8 is open.
 - Example 11.12.10 uses Corollary 6.10.17, a claim with a written proof.
-- Nothing in this section is in Lean. The two Lean forms of Theorem 5.1.1, their fourteen inputs, Target T1 and Lemma 3.45.6 are in Lean.
+- Nothing in this section is in Lean. The two Lean forms of Theorem 5.1.1, their fourteen inputs, Target T1 and Lemma 3.45.6 are in Lean, and the two forms are proved for each prime $p$ (tamnd/singularity-lean#698).
 
 ### Notes and references
 

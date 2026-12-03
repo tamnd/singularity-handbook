@@ -164,7 +164,7 @@ The table gives each numbered statement of Sections 11.1 to 11.9, 11.11 and 11.1
 | 11.11.1 to 11.11.8, 11.11.10 to 11.11.17 | not in Lean | |
 | 11.11.9 | not in Lean | It is $\mathrm{MJ}(2, k)$, the case $n = 2$ of Problem 11.6.5. No Lean declaration states $\mathrm{MJ}(n, k)$. |
 | 11.12.1, 11.12.4 to 11.12.7, 11.12.9, 11.12.10 | not in Lean | |
-| 11.12.2 | not in Lean | The two forms of Theorem 5.1.1 that its proof uses are the Props `Singularity.LocalUniformizationTameCorankOne` and `Singularity.PropertyMTameCorankOne`. `Singularity.T2Assembly.localUniformizationTameCorankOne_of_hypotheses` and `Singularity.T2Assembly.propertyMTameCorankOne_of_hypotheses` derive them from inputs with Lean proofs on main for a prime $p$, and no theorem on main states them as proved (Remark 11.12.5). |
+| 11.12.2 | not in Lean | The two forms of Theorem 5.1.1 that its proof uses are the Props `Singularity.LocalUniformizationTameCorankOne` and `Singularity.PropertyMTameCorankOne`. `Singularity.T2Assembly.localUniformizationTameCorankOne_of_hypotheses` and `Singularity.T2Assembly.propertyMTameCorankOne_of_hypotheses` derive them from inputs with Lean proofs on main for a prime $p$. `Singularity.T2Proof.localUniformizationTameCorankOne_holds` and `Singularity.T2Proof.propertyMTameCorankOne_holds` (#698) prove them for each prime $p$; the case $p = 0$ is open (Remark 11.12.5). |
 | 11.12.3 | not in Lean | The restriction of `Singularity.LocalUniformizationPthRootStep` to the tame part of the cell 4 is not stated. |
 | 11.12.8 | not in Lean in this form | It is the restriction of the Prop `Singularity.LocalUniformizationPthRootStepRamified` to the wild part of the cell 4. |
 
@@ -193,7 +193,7 @@ Level 8, the assembly. One module will state the main theorems, print their axio
 These statements stay named Props, because they are open or cited.
 
 1. Target T7 in the cell 5 for $n \ge 4$ (Problem 11.9.6).
-2. Target T7 in the cell 4, until Targets T2 and T3 are proved in Lean. In the wild part of the cell 4 it is open (Problem 11.9.5).
+2. Target T7 in the cell 4. For a prime $p$ the Lean statements of Target T2 are proved in Lean (tamnd/singularity-lean#698), but the steps of Section 11.12 that give Target T7 from them are not in Lean. Target T3 is open, and in the wild part of the cell 4 Target T7 is open (Problem 11.9.5).
 3. MJ($n, k$) for $n \ge 2$ (Problem 11.6.5).
 4. A good ring of $K_0$ and Problem 2.8.19 outside the cells 3 and 4 (Problems 11.9.8 and 11.9.9).
 5. The theorem of Temkin, which is cited and is not proved in Lean (`Singularity.localUniformization_inseparable`), and the cited theorems of the cells 1 and 2.
