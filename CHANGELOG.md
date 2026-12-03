@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.11.3] - 2026-12-04
+
+### Fixed
+
+- `EDITION` again holds the two lines `version` and `singularity`. Release 0.11.2 (#848) left the file empty, so the tag build of 0.11.2 failed, and the release 0.11.2 has no PDF and no EPUB. Edition 0.11.3 pins the map at commit a7e94e8 of tamnd/singularity (release v0.4.102), and it has the text of 0.11.2.
+
 ### Changed
 
 - Volume 4, Theorem 3.1.8: Steps 3 and 4 of the proof are now also written as one induction on local rings, for step B5.2b of tamnd/singularity#5. A new part defines a curve germ, its total transform and the invariant $\mu$, proves that the exceptional curve meets each strict transform through a point of $E$ transversally and that the contact of two strict transforms goes down by 1 (Lemma 1), proves that $\mu$ goes down strictly (Lemma 2), and gives simple normal crossings after at most $\mu$ blowups by well-founded induction (Proposition 3). A worked example runs the cusp $y^2 - x^3$ to normal crossings in three blowups with the invariant at each step, and Exercise 9 shows that the bound $\mu$ is attained for two curves with contact $n$. The citations [Lip78], [Kol07, Chapter 1] and [Cut04, Chapter 3] are added. The Lean line names the module `SNCInduction` of tamnd/singularity-lean.
