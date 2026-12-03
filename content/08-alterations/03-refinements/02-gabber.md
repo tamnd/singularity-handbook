@@ -12,7 +12,7 @@ Let $k$ be a field of characteristic exponent $p$ and let $\ell \ne p$ be a prim
 
 ### Definitions
 
-The next definition allows non-integral schemes, as in [ILO14]. A *maximal point* of a scheme is a generic point of an irreducible component. A morphism is *maximally dominating* if it maps each maximal point to a maximal point.
+The next definition allows non-integral schemes, as in [ILO14, Exposé II, 1.1.1 and Definition 1.1.2]. A *maximal point* of a scheme is a generic point of an irreducible component. A morphism is *maximally dominating* if it maps each maximal point to a maximal point.
 
 **Definition 3.2.1 ($\ell'$-alteration).** Let $X$ be a Noetherian scheme and let $\ell$ be a prime. A morphism $h \colon X' \to X$ is an *$\ell'$-alteration* if $h$ is proper, surjective, generically finite and maximally dominating, and for each maximal point $x'$ of $X'$, with image $x = h(x')$, the degree $[k(x') : k(x)]$ is prime to $\ell$.
 
@@ -115,4 +115,4 @@ So, with the theorem of Temkin (Section 3.3), the theorem of Gabber reduces the 
 
 ### Notes and references
 
-The theorem of Gabber is written in [ILO14], in particular in Exposé X by Illusie-Temkin. The earlier result of de Jong on Galois alterations [dJ97] gives the Galois alteration of Step 2 over a field. The map has node SG0000001M for Corollary 3.2.5 in the form of the statement for a variety. Nothing in this section is in the Lean library.
+The theorem of Gabber is written in [ILO14], in particular in Exposé X by Illusie-Temkin. The earlier result of de Jong on Galois alterations [dJ97] gives the Galois alteration of Step 2 over a field. The map has node SG0000001M for Corollary 3.2.5 in the form of the statement for a variety. The numbers of [ILO14] in this section come from the preprint arXiv:1207.3648v1, and we did not check them against the printed edition. We cite [Kel17] as a full work, with no theorem or section number, because we did not check its numbering against the text. Nothing in this section is in the Lean library.
