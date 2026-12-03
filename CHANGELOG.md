@@ -8,6 +8,29 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 - Volume 9, Sections 5.13 and 5.15 to 5.17: a referee reading of Sections 5.16 and 5.17 and of the table and open list of Section 5.15. Lemma 5.16.5 now gets the term of index $0$ from (b) correctly and no longer assumes that the distance is finite. Theorem 5.16.4 now assumes that a second index of least weight exists. Lemma 5.15.11, part 1, has a complete argument for $x^{g'/q} \in K'(z)$. Proposition 5.17.3 cites [Mat, Section 5] with the statement in place of a doubtful theorem number, and the proof of Theorem 5.17.6 gets the residue field before it uses Proposition 5.17.3. Section 5.17 and the introduction now say that flatness is used for the polynomial extension of Lemma 5.17.1. Each citation of `MonomialTransform` now says that it is Lemma 5.13.7 with a valuation as in part 2, and Section 5.13 now says which of its statements are in Lean.
 
+## [0.9.15] - 2026-12-03
+
+### Added
+
+- Volume 9, Section 7.6 (What is known on the step by a $p$-th root): the state of (UP$_m$) for $m \ge 3$, item C6 of tamnd/singularity-handbook#715. It states the open core exactly: only the immediate elements can fail to be good (Definition 7.6.1, Proposition 7.6.2). New, from research notes A, B and C, each checked again with a full proof: the graded pieces and directions for each value group (Theorem 7.6.7), a finite reduction (Corollary 7.6.8), the attained directions (Proposition 7.6.9), the slot and Hensel lemmas (Lemmas 7.6.10 and 7.6.11), a monomial correction for each value group (Theorem 7.6.12, Corollary 7.6.13), the mixed tie $t + Y$ (Example 7.6.16), a toric criterion (Theorem 7.6.20) with the binomials (Corollary 7.6.21), the example of three squares (Example 7.6.22) and a polynomial form of the finite reduction (Corollary 7.6.23), the derivation module for $m = 2$ (Proposition 7.6.24), the conjecture R$_m$ (Conjecture 7.6.25, Proposition 7.6.26), the ramification budget (Proposition 7.6.28), the link to dependent defect through [KR23] (Proposition 7.6.29), and the step as a hypersurface $W^p = s$ (Proposition 7.6.30). It ranks the known partial results of Sections 6.12 to 6.32 by method, explains why the case $m = 3$ needs local uniformization in dimension $4$, and states six open problems with three lines of attack (Problems 7.6.32 to 7.6.37). Remark 7.6.38 lists the gaps that it found and repaired in the research notes, and the four results of research-B that it dropped. It corrects Section 6.31, which leaves $t + Y$ undecided. It does not prove (UP$_m$) or Target T3 for any $m \ge 3$. The new claims had no check by a second person.
+
+### Changed
+
+- Volume 9, Section 7.1 and the introduction of Chapter 7: the plan now points to Section 7.6 for the open point, and the introduction has a paragraph on Section 7.6.
+
+## [0.9.14] - 2026-12-03
+
+### Added
+
+- Volume 9, Section 12.10 (The cases of Target T8 that are proved). Target T8 holds for each variety with a regular modification (Proposition 12.10.2), and this class contains the toric 4-folds, the 4-folds smooth over a variety of dimension at most 3, some products and the cones over regular 3-folds. Each 4-fold has a proper birational model that is regular over the complement of a finite set of closed points (Theorem 12.10.11). Patching the Abhyankar valuations alone is as hard as Target T8 (Proposition 12.10.16). Nothing new is in Lean.
+- Volume 9, Section 12.11 (Worked examples in dimension four). Nine examples compute by hand the join of two blowups along planes, its fundamental locus, a finite cover of the Zariski-Riemann space, a weak principalization, a check of (A$^{\rm w}$) along a fundamental curve, the toric pair of Example 12.8.14, and two examples where the characteristic matters. Nothing new is in Lean.
+- Volume 9, Chapter 9 (The proof of Target T5): Section 9.12 (The $p$-degree sorting of the class (O) and the obstruction to towers). A discontinuous derivation forces closure (Proposition 9.12.1), $\tau(F) = 2$ forces the $p$-degree $p^{m+2}$ (Theorem 9.12.2), the three open classes of cell 4 are sorted by $p$-degree (Corollary 9.12.3), and towers of additive equations are obstructed in fields with value group $\mathbb{Z}^m$ (Theorem 9.12.7), with a tower in a Hahn field as a worked example and the next target as an open question. Nothing is in Lean.
+
+### Changed
+
+- Volume 9, Chapter 7 (The proof of Target T3): the Lean lines now read `main` of tamnd/singularity-lean at commit 363d9b0, where the assembly of Target T3 from four named hypotheses is merged (tamnd/singularity-lean#720, refers to #715). Each name of `Singularity.T3Assembly` and the new names `PropertyMWildCorankOne` and `propertyM_of_tame_of_wild` of `TameCorankOne` are now on `main` and not in progress. Lemmas 7.2.2, 7.2.3 and 7.2.7, Proposition 7.4.28, parts 2 and 6, and Lemma 7.4.29, part 1, now name their partial Lean forms in `Singularity.T3CompletionDegree` (tamnd/singularity-lean#709), and Section 7.9 has a new part on that module. The four fields of `T3Hypotheses` are still not proved in Lean, (UP$_m$) is still open for $m \ge 3$, and Target T3 is not proved.
+- Volume 9, Sections 12.10 to 12.12: a referee reading. Theorem 12.10.11, Corollaries 12.10.12 and 12.10.13, the computations of Section 12.11 and the solutions of Section 12.12 were checked. Remark 12.10.18, part 1, now compactifies $X$ before it uses Chow's lemma. Remark 12.10.21 no longer says that the greatest common divisor of the degrees of the regular alterations is 1: it is a power of $p$. Remark 12.10.20, part 3, now says that the Frobenius has a source that is not regular. The text after Theorem 12.10.11 no longer says that $Z$ is not projective in general.
+
 ## [0.9.13] - 2026-12-03
 
 ### Added
