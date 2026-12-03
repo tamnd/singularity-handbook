@@ -16,6 +16,11 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 ### Changed
 
 - Volume 9, Sections 9.1 to 9.3, after a careful reading: a good pair is now defined as in Section 9.7, with the proof that the two forms agree, and Section 9.1 shows that the algebraic type puts the data in Setting S. Lemma 9.3.4 fixes $n_0 = 1$ for constant polynomials, which Theorem 9.3.7 uses. Example 9.3.9 no longer says that the obstruction in its third case is only to the method, because M($F$) is open there, and it names the good pair $(\zeta, t_2)$ in the cases of Proposition 3.59.22. Section 9.1 and the introduction of Chapter 9 no longer say that Sections 9.6 and 9.7 are planned. No statement is renumbered.
+- Volume 9, Section 7.9 (The formal proof), item C8 of tamnd/singularity-handbook#715. It reads the Lean statement of Target T3 line by line against Problem 6.1.2 and Definitions 7.1.1 and 7.1.2 (Definition 7.9.1), states (UP$_m$) in Lean and proves that its two forms agree (Definition 7.9.2 and Proposition 7.9.3, tamnd/singularity-lean#690), gives the named hypotheses and the structure `T3Hypotheses` with the handbook number and the source of each field (Definitions 7.9.4 to 7.9.6), and writes the proofs of the draft assembly (Lemma 7.9.7 to Corollary 7.9.12). The draft is in progress (tamnd/singularity-lean#673) and not merged. A table gives the Lean name and the status of each numbered statement of Sections 7.1 to 7.5 that has a Lean counterpart, and a part explains how to check the axioms with `#print axioms`. Target T3 is not proved in Lean, and (UP$_m$) stays open for $m \ge 3$.
+
+### Changed
+
+- Volume 9, Sections 7.1 to 7.5: 22 statements with a Lean counterpart now have a Lean line in place of "This statement is not in Lean.", and the Status part of each section says what is in Lean. No statement changed.
 
 ## [0.9.7] - 2026-12-03
 

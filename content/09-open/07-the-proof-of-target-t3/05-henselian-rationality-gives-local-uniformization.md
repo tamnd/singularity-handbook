@@ -44,7 +44,7 @@ A local ring $A$ is *essentially of finite type* over $k$ if $A = B_{\mathfrak{q
 
 This is Definitions 3.45.2 and 3.45.3.
 
-This statement is not in Lean.
+Lean: part 5 is `Singularity.HasPropertyM k V` (on `main`), with parts 1 to 4 as `Singularity.IsState`, `Singularity.IsMonomial`, `Singularity.DividesIn`, `Singularity.IsTotallyOrderedByDivisibility` and `Singularity.IsLaterState`.
 
 Products and quotients of monomials of $(A, D)$ are monomials of $(A, D)$. Three rules are used again and again. Let $(A, D)$ be a state.
 
@@ -122,7 +122,7 @@ Step 6 (part 5). If $S$ is regular, then $S^h$ is regular by the first consequen
 
 Status: a claim with a written proof. This is Lemma 3.45.8. Its proof in Section 3.45 had a line by line reading inside the project. This text checked it again for item C7 and had no check by a second person. No outside expert has read it.
 
-This statement is not in Lean.
+Lean: `Singularity.T2Transfer.hasPropertyM_of_denseSubfield` (on `main`; Theorem 5.10.3, for a finite separable extension in which the smaller field is dense) with `Singularity.T2Assembly.finite_separable_dense_of_le_henselization` (on `main`; a finite extension inside the henselization has these properties, with the density of Lemma 4.5.1 as a hypothesis). In the setting of Target T3 with the smaller field $k(x, t)$, the two steps are joined in `Singularity.T3Assembly.hasPropertyM_of_le_henselization` (in progress, tamnd/singularity-lean#673, not merged).
 
 The idea. Each $s \in F$ is a unit $v_s$ times an element $s_0$ of $K$, because $K^h/K$ is immediate. Use M($K$) on the elements $s_0$. The regular ring $S$ that M($K$) gives can be taken so large that the elements $v_s^{\pm 1}$ and the generators of $F$ lie in $S^h$. Then the ring $R'$ of Lemma 7.5.4 has the same parameters as $S$, and it contains the $v_s^{\pm 1}$. So the monomials of $S$ become monomials of $R'$.
 
@@ -152,7 +152,7 @@ The idea. In the completion, an element close to a separable element $a$ generat
 
 Status: a claim with a written proof, no check by a second person. It puts together (H1), (H2) and Lemma 7.5.6, and it is surely known.
 
-This statement is not in Lean.
+Lean: the direction from left to right only: `Singularity.T2Assembly.finite_separable_dense_of_le_henselization` (on `main`), with $F$ inside an algebraic closure and the density of $K$ in $K^h$ (Lemma 4.5.1) as a hypothesis. The converse is not in Lean.
 
 *Proof.* If $F/K$ is separable and $K$ is dense in $F$, Lemma 7.5.6 gives the embedding. Conversely, let $F \subseteq K^h$, respecting the valuations. Then $F/K$ is separable by (H1). The completion $\hat K$ has rank one, so it is henselian (H2), and (H1) gives an embedding of $K^h$ in $\hat K$ over $K$ that respects the valuations. So $K \subseteq F \subseteq \hat K$ as valued fields. The field $K$ is dense in $\hat K$, so it is dense in $F$ by Lemma 3.45.5, part 3. $\square$
 
@@ -371,7 +371,7 @@ The last claim follows from Lemma 7.5.20 and Proposition 7.5.19. $\square$
 
 Status: a claim with a written proof, no check by a second person. Part 2 makes explicit a step that the proof of Proposition 3.50.7 leaves implicit.
 
-This statement is not in Lean.
+Lean: part 1 is `Singularity.T3Assembly.not_finite_of_wild` (in progress, tamnd/singularity-lean#673, not merged). Part 2 is not in Lean.
 
 *Proof.* (1) A finitely generated subgroup of $\mathbb{R}$ of rational rank $m$ is free of rank $m$, and then $\Gamma_F/p\Gamma_F$ has dimension $m$ over $\mathbb{F}_p$, so $s = m$. (2) Distinct monomials $x^a$ have distinct values, so a nonzero polynomial in $x$ has a finite value, and $x_1, \dots, x_m$ are algebraically independent. The field $E'^h$ is algebraic over $E'$ (H1), so $F$ is algebraic over $E'$, and $\operatorname{trdeg}_kE' = m + 1$. So $t$ is transcendental over $k(x)$. The valuation of $E'$ is trivial on $k$, of rank one, and its residue field lies between $k$ and $\kappa_F = k$. So $E'$ is in Setting RF. The henselization is immediate (H1), so $\nu(E'^\times) \subseteq \Gamma_F \subseteq \nu(E'^{h\times}) = \nu(E'^\times)$. The last claim is Proposition 7.5.22. $\square$
 
@@ -488,7 +488,7 @@ The uniqueness argument by values replaces the argument by unique factorization 
 
 Status: a claim with a written proof. This is Theorem 3.47.2, parts 2 to 4, in case (a). It uses Theorems 7.5.11, 7.5.12 and 7.5.13 through Proposition 7.5.22, and [Har, Chapter I, Theorem 1.8A]. The project knows no literature source for these charts in case (a).
 
-This statement is not in Lean.
+Lean: the claim M($E$) is the named hypothesis `Singularity.T3Assembly.RationalM p r` (in progress, tamnd/singularity-lean#673, not merged), in this form: $F$ is in the Setting, $\Gamma_F$ is not finitely generated, $x_1, \dots, x_m, t \in F$, the values of the $x_i$ are linearly independent, and $F$ is finite over $E = k(x, t)$. It is not proved in Lean. The charts of Proposition 7.5.29 are not in Lean.
 
 The idea. Write each element as a quotient of two polynomials. Put all numerators, denominators and cross products into one set $Z$. Then (R3) makes every element a monomial, and (R4) turns the order of the values into divisibility.
 
@@ -584,7 +584,7 @@ Each of them gives local uniformization of $\nu$. In particular, part 3 of Theor
 
 Status: a claim with a written proof. This is Proposition 3.50.7 with Lemma 3.45.6. When $\Gamma_F$ is not finitely generated, all steps are written in this section, and the quoted inputs are Theorems 7.5.11, 7.5.12, 7.5.13 and the facts (H1) to (H6). When $\Gamma_F$ is finitely generated, the step from 3 to 1 uses Theorem 3.47.2, part 3, in case (b), which this section does not write again.
 
-This statement is not in Lean.
+Lean: the step from part 3 to part 1, when $\Gamma_F$ is not finitely generated, is `Singularity.T3Assembly.hasPropertyM_of_hasRationalHenselianSubfield`, proved from the named hypothesis `Singularity.T3Assembly.RationalM p r`, and the local uniformization is `Singularity.T3Assembly.hasLocalUniformization_of_hasRationalHenselianSubfield` (in progress, tamnd/singularity-lean#673, not merged). The other steps are not in Lean.
 
 *Proof.* 1 gives 2: Lemma 7.5.35 with $A = k$ and $Z = \emptyset$. 2 gives 3: Proposition 7.5.34. 3 gives 1: by Corollary 7.5.23, $E' = k(x, t)$ is in Setting RF with $\nu(E'^\times) = \Gamma_F$, of rational rank $m$. So case (V) of Proposition 7.5.19 does not occur. If $\Gamma_F$ is not finitely generated, Theorem 7.5.30 gives M($E'$). If $\Gamma_F$ is finitely generated, it is free of rank $m$, $E'$ is in case (b), and Theorem 3.47.2, part 3, gives M($E'$). Since $F$ is finite over $E'$ inside $E'^h$, Lemma 7.5.5 gives M($F$). Lemma 7.5.3 gives LU($F$), and Volume 3, Proposition 4.1.6, gives local uniformization. $\square$
 
@@ -598,7 +598,7 @@ Target T3 asks for M($F$). For local uniformization alone there is a shorter rou
 
 Status: a claim with a written proof, no check by a second person. It uses Lemma 7.5.4, parts 1, 2, 4 and 5, and the facts (H1), (H4) and (H5).
 
-This statement is not in Lean.
+Lean: `Singularity.T1EtaleLift.hasLocalUniformization_of_denseSubfield` (on `main`; for a finite separable extension in which the smaller field is dense) with `Singularity.T2Assembly.finite_separable_dense_of_le_henselization` (on `main`). The Lean proof uses an etale generator and not Lemma 7.5.4. In the setting of Target T3 with the smaller field $k(x, t)$, the two steps are joined in `Singularity.T3Assembly.hasLocalUniformization_of_le_henselization` (in progress, tamnd/singularity-lean#673, not merged).
 
 The idea. Choose a chart $S$ of $K$ so large that the given elements of $F$ come from $S^h$. Then the ring $R' = S^h \cap F$ of Lemma 7.5.4 is a regular chart of $F$ that contains them.
 
@@ -620,7 +620,7 @@ This statement is not in Lean.
 
 Status: a claim with a written proof, no check by a second person. It gives the conclusion of Theorem 7.5.36 on local uniformization without M.
 
-This statement is not in Lean.
+Lean: `Singularity.T3Assembly.hasLocalUniformization_of_hasRationalHenselianSubfield` (in progress, tamnd/singularity-lean#673, not merged), by the route through M and the named hypothesis `Singularity.T3Assembly.RationalM p r`, and not by the direct route. Proposition 7.5.38 is not in Lean.
 
 *Proof.* By Corollary 7.5.23, $E' = k(x, t)$ is in Setting RF, and its value group $\Gamma_F$ is not finitely generated. Proposition 7.5.38 gives LU($E'$). By HR($F$), $F$ is a finite extension of $E'$ inside $E'^h$. (Equivalently, by Lemma 7.5.7: $F/E'$ is finite separable and $E'$ is dense in $F$.) Lemma 7.5.37 gives LU($F$), and Volume 3, Proposition 4.1.6, gives local uniformization. $\square$
 
@@ -699,7 +699,7 @@ The direct route of Corollary 7.5.39 is new. It is not a repair, because the rou
 - The restated statements are claims of this project with written proofs, from Sections 3.45, 3.46, 3.47, 3.50 and 5.5. In their form in Chapter 3, Lemmas 3.45.7 and 3.45.8 had a line by line reading inside the project. This text checked all of them again for item C7, with no check by a second person.
 - Corollaries 7.5.8, 7.5.23 and 7.5.39, Proposition 7.5.22 in this form, Lemma 7.5.37, Proposition 7.5.38 and Example 7.5.41 are new. They are claims with a written proof, with no check by a second person.
 - Theorem 7.5.36 rests on Theorem 3.47.2 in case (b) when $\Gamma_F$ is finitely generated. For a wild field it rests only on this section and the quoted results.
-- No outside expert has read this section. Only Lemma 7.5.3 is in Lean.
+- No outside expert has read this section. Lemma 7.5.3 is in Lean. Lean proves parts of Lemmas 7.5.5, 7.5.7 and 7.5.37 on `main`. The work in progress of tamnd/singularity-lean#673 proves the step from HR to M and local uniformization (Theorem 7.5.36 and Corollary 7.5.39) from the named hypothesis `RationalM`, which is Theorem 7.5.30. Theorem 7.5.30 is not proved in Lean. Section 7.9 describes it.
 
 ### Notes and references
 

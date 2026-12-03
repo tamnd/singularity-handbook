@@ -1,0 +1,341 @@
+---
+title: The formal proof
+nodes: []
+sources: [Kuh10, Tem13, KK05, CP19, CJS20]
+status: drafted
+drafted_by: writer
+reviewed_by: []
+---
+## The formal proof
+
+This section describes the Lean form of Target T3 in the project tamnd/singularity-lean. The milestone is tamnd/singularity-lean#673. Target T3 is not proved in Lean, and (UP$_m$) is open for each $m \ge 3$. Lean has the statement of Target T3 on `main`, the statement of (UP$_m$) on `main`, and a part of the criterion of the step on `main` (tamnd/singularity-lean#690). The assembly of Theorem 7.1.3 from four named hypotheses is a draft. It is in progress, issue #673, and it is not merged. We describe the draft because it shows exactly which inputs of this chapter are still missing in Lean. Definition 7.9.1 gives the Lean statement of Target T3, and the text after it compares each line with Problem 6.1.2 and Definitions 7.1.1 and 7.1.2. Definitions 7.9.3 to 7.9.6 give the named hypotheses and the structure `T3Hypotheses`. Lemma 7.9.7 to Corollary 7.9.12 give the steps that the draft proves. A table lists each numbered statement of Sections 7.1 to 7.5 that has a Lean counterpart, with its status. The last parts say what Lean does not prove and how a reader checks the axioms.
+
+### Why a formal proof of a conditional theorem
+
+Theorem 7.1.3 has a long chain of inputs. Some are quoted from the literature, some have a written proof in this volume, and one, (UP$_m$), is open. In a chain of this length a reader can easily lose one hypothesis. For example, part 3 of Theorem 7.1.3 uses Theorem 3.47.2 in case (a), and a reader can forget that this case has no literature support known to the project.
+
+A formal proof from named hypotheses removes this risk for the assembly. Each input that is not proved becomes a field of one Lean structure. The Lean kernel then checks that the fields, and nothing else, give Target T3. If a step of the assembly used a fact that is not in the list, the kernel would reject the proof. So the list of fields is the exact list of the open or unformalized inputs. This is the main use of the draft: it does not prove Target T3, but it states precisely what a proof of Target T3 in Lean still needs.
+
+### Conventions
+
+Lean writes valuations multiplicatively, with values in a linearly ordered group with zero, and a smaller value means a nearer point. The additive valuation $\nu$ of this chapter has the opposite order. So the Lean inequality $v(a) < v(b)$ is $\nu(a) > \nu(b)$ here. The Lean letter $r$ is the rational rank $m$ of this chapter. The Lean field $K$ is the field $F$ of Definition 7.1.1, and $V$ is its valuation ring $\mathcal{O}_F$. The field $\Omega$ is an algebraic closure of $K$, and $W$ is a valuation ring of $\Omega$ with $W \cap K = V$.
+
+A module name such as `T3StepCriterion` is the file `Singularity/Valuation/T3StepCriterion.lean` of tamnd/singularity-lean. "On `main`" means that the statement and its proof are in the branch `main` at commit 21693eb. The modules that have no pull request number in this section came to `main` before #673 started. "In progress" means that the statement is in the draft file `Singularity/Valuation/T3Assembly.lean` of issue #673, or in the change to `TameCorankOne` of that draft. The draft is not merged, and it can change. All names start with `Singularity.`, and we often omit this prefix.
+
+### The statement in Lean
+
+**Definition 7.9.1 (Target T3 in Lean; Problem 6.1.2).** Let $p$ and $r$ be natural numbers. The Lean statement of Target T3 for local uniformization is the proposition `LocalUniformizationWildCorankOne p r`:
+
+```lean
+def LocalUniformizationWildCorankOne (p r : ℕ) : Prop :=
+  ∀ (k K : Type u) [Field k] [IsAlgClosed k] [CharP k p] [Field K] [Algebra k K],
+    IsFunctionField k K → Algebra.trdeg k K = (r + 1 : ℕ) →
+      ∀ (V : ValuationSubring K) [Algebra k V] [IsScalarTower k V K],
+        ringKrullDim V = 1 → Function.Surjective (algebraMap k (ResidueField V)) →
+          rationalRank V = r →
+            (¬ ∃ g : Fin r → Additive V.ValueGroupˣ, IsIndependentModP p g) →
+              HasLocalUniformization k V
+```
+
+The proposition `PropertyMWildCorankOne p r` has the same hypotheses and the conclusion `HasPropertyM k V`.
+
+Lean: `Singularity.LocalUniformizationWildCorankOne` in the module `TameCorankOne` (on `main`, a statement with no proof). `Singularity.PropertyMWildCorankOne` (in progress, tamnd/singularity-lean#673, not merged).
+
+We read the statement line by line, and we compare each line with Problem 6.1.2 and with Definitions 7.1.1 and 7.1.2.
+
+1. `(p r : ℕ)`. The prime $p$ and the rational rank $m = r$. Problem 6.1.2 asks $m \ge 3$. The Lean statement is for each $r$. For $r \le 2$ it is T3($r$) of Definition 7.1.2, part 1, which the handbook gets from Theorem 3.48.7 (Remark 7.1.4, part 1). Lean does not have that proof.
+2. `[IsAlgClosed k] [CharP k p]`. The field $k$ is algebraically closed of characteristic $p$, as in Definition 7.1.1. Lean does not ask that $p$ is a prime. A field has characteristic $0$ or a prime, and in characteristic $0$ the wild condition in line 8 is false (Lemma 7.9.7). So the Lean statement says nothing new for $p$ that is not a prime.
+3. `IsFunctionField k K`. The field $K$ is finitely generated over $k$. This is "$F$ is a function field over $k$" in Definition 7.1.1.
+4. `Algebra.trdeg k K = (r + 1 : ℕ)`. The transcendence degree is $m + 1$.
+5. `∀ (V : ValuationSubring K) [Algebra k V]`. The valuation ring $\mathcal{O}_F$ contains $k$. This is the condition that $\nu$ is trivial on $k$: if $c$ and $c^{-1}$ are in $\mathcal{O}_F$, then $\nu(c) = 0$.
+6. `ringKrullDim V = 1`. The valuation has rank one. The values are then real numbers, as Definition 7.1.1 says.
+7. `Function.Surjective (algebraMap k (ResidueField V))` and `rationalRank V = r`. The residue field is $k$, and the value group $\Gamma_F$ has the rational rank $m$.
+8. The negation of `∃ g : Fin r → Additive V.ValueGroupˣ, IsIndependentModP p g`. Here `V.ValueGroupˣ` is the value group $\Gamma_F$ in multiplicative form, and `Additive` writes it additively. A family $g_1, \dots, g_m$ is independent modulo $p$ (`IsIndependentModP`) if each relation $\sum_i c_ig_i = ph$ with $c_i \in \mathbb{Z}$ and $h \in \Gamma_F$ has $p \mid c_i$ for each $i$. This says that the classes of the $g_i$ in $\Gamma_F/p\Gamma_F$ are linearly independent over $\mathbb{F}_p$. So the line says that $\Gamma_F/p\Gamma_F$ has no $m$ independent classes, that is $s < m$ in Definition 7.1.1, part 2. The field is wild.
+9. `HasLocalUniformization k V`. The valuation has local uniformization on $K$. For `PropertyMWildCorankOne` the conclusion is M($F$) of Definition 7.1.1, part 5.
+
+So `LocalUniformizationWildCorankOne p m` together with `PropertyMWildCorankOne p m` is T3($m$) of Definition 7.1.2, part 1. Problem 6.1.2 asks M($F$). By Lemma 3.45.6, M($F$) gives local uniformization, and in Lean this is `hasLocalUniformization_of_hasPropertyM` (Lemma 7.5.3). So `PropertyMWildCorankOne p r` gives `LocalUniformizationWildCorankOne p r` in Lean.
+
+Lean does not ask for the invariant $d$ of Definition 7.1.1, part 3, or for HR($F$). They enter only through the hypotheses of the draft.
+
+**Definition 7.9.2 (the step by a $p$-th root in Lean; Definition 6.11.7 and Problem 6.11.13).** Let $\mathbb{F}$ be a field over $k$ with a valuation $v$ with values in the nonnegative real numbers.
+
+1. A *rational coordinate system* of a subfield $E$ (`IsRationalCoordinateSystem k v E ζ`) is a family $\zeta = (T, X_1, \dots, X_m)$ such that $k(\zeta) \subseteq E$, $\zeta$ is algebraically independent over $k$, the values $v(X_i)$ are not zero and are multiplicatively independent, and $k(\zeta)$ is dense in $E$.
+2. `IsRationalCompleteField k v m` says: $v$ is trivial on $k$ and not trivial on $\mathbb{F}$, each Cauchy sequence has a limit, the residue field is $k$, $\mathbb{F}$ has a rational coordinate system $\zeta$, and each nonzero value has a positive power in the group that $v(X_1), \dots, v(X_m)$ generate.
+3. `IsAnalyticRegime F p m` says $[\mathbb{F} : \mathbb{F}^p] = p^{m+1}$.
+4. `IsGoodElement k v p m c` says: $c$ is not a $p$-th power, and the field $\mathbb{F}^p(c)$ has a rational coordinate system with $m + 1$ entries.
+5. `StepByPthRootStatement k p v m` says: if $\mathbb{F}$ is a rational complete field of rational rank $m$ of the analytic regime, then each $c$ that is not a $p$-th power is good. `StepByPthRootProblem p m` says this for each prime $p$, each $k$ and each $(\mathbb{F}, v)$.
+
+Lean: `Singularity.IsRationalCoordinateSystem`, `Singularity.IsRationalCompleteField`, `Singularity.IsAnalyticRegime`, `Singularity.IsGoodElement`, `Singularity.StepByPthRootStatement` and `Singularity.StepByPthRootProblem` in the module `StepByPthRoot` (on `main`). `StepByPthRootProblem` is a statement with no proof.
+
+Part 2 is Definition 7.1.2, part 2, which is Definition 6.11.7. The last condition of part 2 is the rational rank $m$ of the value group. Part 1 for $E = \mathbb{F}$ is Definition 7.4.8. Part 5 is (UP$_m$) of Definition 7.1.2, part 3, but with $\mathbb{F}^p(c)$ in place of $\mathbb{F}(c^{1/p})$. The map $u \mapsto u^p$ is an isomorphism from $\mathbb{F}(c^{1/p})$ onto $\mathbb{F}^p(c)$, and it multiplies the additive values by $p$. Proposition 7.9.3 proves in Lean that the two forms agree.
+
+**Proposition 7.9.3 (the two forms of the step agree; Section 6.11).** Let $k$ be perfect of characteristic $p$, let $c \in \mathbb{F}$, let $L = \mathbb{F}(y)$ with $y^p = c$, and let $w$ be a valuation of $L$ that extends $v$.
+
+1. $c$ is good if and only if $c$ is not a $p$-th power and $L$ has a rational coordinate system with $m + 1$ entries for $w$.
+2. `StepByPthRootStatement k p v m` holds if and only if (UP$_m$) holds for $(\mathbb{F}, v)$ in the form of Definition 7.1.2, part 3: for each $c$ that is not a $p$-th power, each field $L = \mathbb{F}(y)$ with $y^p = c$ has a rational coordinate system for each valuation $w$ that extends $v$.
+
+Status: proved in Lean on `main`. This is the form in Lean of the remark after Definition 7.1.2 and of Definition 7.4.26, part 1.
+
+Lean: `Singularity.T3StepCriterion.isGoodElement_iff` (part 1) and `Singularity.T3StepCriterion.stepByPthRootStatement_iff` (part 2), tamnd/singularity-lean#690, on `main`.
+
+*Proof.* (1) The map $\phi(u) = u^p$ is a field isomorphism from $L$ onto $\mathbb{F}^p(c)$, because $L = \mathbb{F}(y)$ and $\phi(y) = c$. It satisfies $v(\phi(u)) = w(u)^p$. The transport lemma `isRationalCoordinateSystem_map_iff` says: if $v(\phi(u)) = w(u)^n$ with $n \ge 1$, then $\zeta$ is a rational coordinate system of $L$ if and only if $\phi(\zeta)$ is a rational coordinate system of $\phi(L)$. Algebraic independence is kept, because $k$ is perfect and so $\phi(k(\zeta)) = k(\phi(\zeta))$. The values $w(X_i)^p$ are multiplicatively independent if and only if the values $w(X_i)$ are, because the value group has no torsion. Density is kept, because $w(u) < \varepsilon$ if and only if $v(\phi(u)) < \varepsilon^p$. (2) By `eq_extensionValuation` there is exactly one valuation $w$ of $L$ that extends $v$, because $L | \mathbb{F}$ is purely inseparable. So part 1 applies to each $L$ and each $w$ of part 2. $\square$
+
+### The named hypotheses
+
+The draft states two conditions and five statements. Each statement is a Lean proposition. It is not an axiom: a theorem that uses it must take it as a hypothesis.
+
+**Definition 7.9.4 (HR and the analytic case in Lean; Proposition 3.50.7 and Lemma 6.1.3).** Let $(k, K, V)$ be as in Definition 7.9.1, and let $\Omega$ and $W$ be as in the conventions.
+
+1. `HasRationalHenselianSubfield r k K V W` says: there are $x_1, \dots, x_r, t \in K$ such that each $x_i \ne 0$, the values of the $x_i$ are linearly independent over $\mathbb{Z}$, and the image of $K$ in $\Omega$ lies in the henselization of $k(x, t)$ for $W$. This is HR($F$) of Definition 7.1.1, part 4, which is statement 3 of Proposition 3.50.7.
+2. `IsAnalyticCompletion p r V` says: there are a field $L$ over $K$ and a valuation $w$ of $L$ with values in the nonnegative real numbers such that the restriction of $w$ to $K$ is equivalent to the valuation of $V$, each Cauchy sequence of $L$ has a limit, $K$ is dense in $L$, and $[L : L^p] = p^{r+1}$. This is the condition $d = m + 1$ of Definition 7.1.1, part 3.
+
+Lean: `Singularity.T3Assembly.HasRationalHenselianSubfield` and `Singularity.T3Assembly.IsAnalyticCompletion` (in progress, tamnd/singularity-lean#673, not merged).
+
+In an ordered group, linear independence over $\mathbb{Z}$ is linear independence over $\mathbb{Q}$, so part 1 has the condition of Definition 7.1.1. HR asks an embedding of $K$ in $k(x, t)^h$, and Lean takes the henselization inside $\Omega$. The two forms agree, because two extensions of $V$ to $\Omega$ are conjugate over $K$. A field $L$ as in part 2 is a completion of $K$. The completion is unique up to an isomorphism of valued fields over $K$, so part 2 holds if and only if $d = m + 1$. By Lemma 7.2.3 (Lemma 6.1.3), $d \le m + 1$, so the negation of part 2 is $d \le m$. These facts on the completion are not proved in Lean. The draft uses part 2 only to split HR into two cases, and the split is valid for each proposition (Proposition 7.9.8).
+
+**Definition 7.9.5 (the five statements).** Let $p$ and $r$ be natural numbers.
+
+1. `RationalM p r` (Theorem 7.5.30, which is Theorem 3.47.2, part 3, in case (a)). Let $p$ be a prime, let $(k, K, V)$ be as in Definition 7.9.1 without the wild condition, and let $\Gamma_F$ be not finitely generated. Let $x_1, \dots, x_r, t \in K$ with $x_i \ne 0$ and linearly independent values, and let $K$ be finite over $E = k(x, t)$. Then $E$ has the property M for the restriction of $V$.
+2. `HRSmall p r` (Theorem 7.3.12, which is Theorem 6.8.3, with Lemma 6.1.3). For each wild $(k, K, V)$ with $\Omega$ and $W$, if `IsAnalyticCompletion p r V` is false, then HR($K$) holds.
+3. `HRLarge p r`. For each wild $(k, K, V)$ with $\Omega$ and $W$, if `IsAnalyticCompletion p r V` holds, then HR($K$) holds. This is the open case of Target T3 (Remark 6.11.14, part 1).
+4. `HRLargeOfStep p r` (Theorem 7.4.27, part 4, which is Theorem 6.11.10, part 4). `StepByPthRootProblem p r` implies `HRLarge p r`.
+5. `HRWild p r` (Problem 6.1.2 in the form of Proposition 3.50.7). For each wild $(k, K, V)$ with $\Omega$ and $W$, HR($K$) holds.
+
+Lean: `Singularity.T3Assembly.RationalM`, `Singularity.T3Assembly.HRSmall`, `Singularity.T3Assembly.HRLarge`, `Singularity.T3Assembly.HRLargeOfStep` and `Singularity.T3Assembly.HRWild` (in progress, tamnd/singularity-lean#673, not merged).
+
+`RationalM` has the premise "$p$ is a prime", because Section 7.5 works in characteristic $p > 0$. It asks M only for $E = k(x, t)$ with $K | E$ finite and $\Gamma_F$ not finitely generated. Then $E$ is in Setting RF in case (a) (Definition 7.5.9, Corollary 7.5.23). The hypotheses `ChainM` and `FiniteChainM` of Target T2 in Lean do not give `RationalM`. They ask that the values of $x$ are independent modulo $p$, and in the wild case this is false.
+
+**Definition 7.9.6 (the hypotheses of Target T3).** `T3Hypotheses p r` is the structure with these four fields:
+
+```lean
+structure T3Hypotheses (p r : ℕ) : Prop where
+  rationalM : RationalM.{u} p r
+  hrSmall : HRSmall.{u} p r
+  stepByPthRoot : StepByPthRootProblem.{u} p r
+  hrLarge : HRLargeOfStep.{u} p r
+```
+
+| Field | Statement | Handbook | Source | Status |
+|---|---|---|---|---|
+| `rationalM` | M of $k(x, t)$ in case (a) | Theorem 7.5.30 (Theorem 3.47.2, part 3, case (a)) | written proof in this volume, with the quoted Theorems 7.5.11 to 7.5.13, among them [Kuh10, Theorem 1.1], and [Har, Chapter I, Theorem 1.8A]; case (a) has no literature support known to the project | named hypothesis, not in Lean |
+| `hrSmall` | HR when $d \le m$ | Theorem 7.3.12 (Theorem 6.8.3) with Lemma 7.2.3 (Lemma 6.1.3) | written proof in this volume, with no open step | named hypothesis, not in Lean |
+| `stepByPthRoot` | (UP$_m$) | Definition 7.1.2, part 3; Problem 6.11.13 | open for $m \ge 3$; for $m \le 2$ through Theorem 3.48.7, which quotes [CP19, Theorem 1.1] and [CJS20, Corollary 0.4] (Remark 7.1.4) | open, statement on `main` |
+| `hrLarge` | (UP$_m$) gives HR when $d = m + 1$ | Theorem 7.4.27, part 4 (Theorem 6.11.10, part 4), with Theorem 7.4.19 (Theorem 6.9.9) | written proof in this volume, with quoted input [Tem13, Theorem 3.2.6] and [KK05, Theorem 3.4] | named hypothesis, not in Lean |
+
+Lean: `Singularity.T3Assembly.T3Hypotheses` (in progress, tamnd/singularity-lean#673, not merged).
+
+The field `stepByPthRoot` is open for $m \ge 3$. The other three fields have written proofs in this volume, but none is proved in Lean. So `T3Hypotheses p r` is not proved in Lean for any $r \ge 1$. Even for $r = 1$ and $r = 2$, where the handbook knows (UP$_r$) on paper, the Lean field `stepByPthRoot` is not proved.
+
+### The proved steps
+
+The steps of this part are proved in the draft, from the named hypotheses where the statement says so. In the language of the docstring of the draft, these are steps 1, 3, 5 and 6 of the proof. Steps 2 and 4 are the named hypotheses.
+
+**Lemma 7.9.7 (the wild value group; Lemma 7.2.1, part 1, and Corollary 7.5.23, part 1).** Let $V$ be a valuation ring of $K$ with rational rank $r$, and let no $r$ elements of $\Gamma_F$ be independent modulo $p$.
+
+1. $\Gamma_F$ is not finitely generated.
+2. If $k \subseteq K$ has the characteristic $p$, then $p$ is a prime.
+
+Status: proved in Lean, in progress.
+
+Lean: `Singularity.T3Assembly.not_finite_of_wild` (part 1) and `Singularity.T3Assembly.prime_of_wild` (part 2), with `Singularity.T3Assembly.exists_isIndependentModP_zero` (in progress, tamnd/singularity-lean#673, not merged). Part 1 uses `Singularity.isIndependentModP_of_linearEquiv` in the module `TameCorankOne` (on `main`).
+
+*Proof.* (1) Assume that $\Gamma_F$ is finitely generated. It has no torsion and the rational rank $r$, so there is an isomorphism $e : \Gamma_F \to \mathbb{Z}^r$. Let $g_i = e^{-1}(\epsilon_i)$, where $\epsilon_i$ is the $i$-th standard basis vector. If $\sum_i c_ig_i = ph$, then $e$ gives $(c_1, \dots, c_r) = p\,e(h)$, so $p \mid c_i$ for each $i$. So $g_1, \dots, g_r$ are independent modulo $p$, which contradicts the hypothesis. (2) The characteristic of a field is $0$ or a prime. Let it be $0$. The rational rank is $r$, so there are $g_1, \dots, g_r \in \Gamma_F$ that are linearly independent over $\mathbb{Z}$. Independence modulo $0$ asks: each relation $\sum_i c_ig_i = 0 \cdot h = 0$ has $0 \mid c_i$, that is $c_i = 0$. This is linear independence. So the $g_i$ are independent modulo $0$, which contradicts the hypothesis. $\square$
+
+**Proposition 7.9.8 (HR in the wild case from the two cases of $d$; Theorem 6.11.10, part 4, the case split).**
+
+1. `HRSmall p r` and `HRLarge p r` give `HRWild p r`.
+2. `T3Hypotheses p r` gives `HRWild p r`.
+
+Status: proved in Lean from the named hypotheses, in progress.
+
+Lean: `Singularity.T3Assembly.hrWild_of_hrSmall_of_hrLarge` (part 1) and `Singularity.T3Assembly.hrWild_of_hypotheses` (part 2) (in progress, tamnd/singularity-lean#673, not merged).
+
+*Proof.* (1) Let $(k, K, V)$ be wild with $\Omega$ and $W$. Either `IsAnalyticCompletion p r V` holds or it does not. In the first case `HRLarge` gives HR($K$), and in the second case `HRSmall` gives HR($K$). (2) The field `hrLarge` applied to the field `stepByPthRoot` gives `HRLarge p r`. Part 1 with the field `hrSmall` gives `HRWild p r`. $\square$
+
+The case split in part 1 uses the law of the excluded middle. So the proof uses the axiom `Classical.choice` of Lean. This is standard in Mathlib, and it is the reason why `Classical.choice` appears in the axiom check below.
+
+**Proposition 7.9.9 (M and local uniformization go up inside the henselization; Lemmas 3.45.8, 7.5.5 and 7.5.37).** Let $(k, K, V)$ be as in Definition 7.9.1 without the wild condition, with $\Omega$ and $W$. Let $x_1, \dots, x_r, t \in K$, let $E = k(x, t)$, and let $K \subseteq E^h$ in $\Omega$.
+
+1. If $E$ has the property M for the restriction of $V$, then $K$ has the property M for $V$.
+2. If the restriction of $V$ to $E$ has local uniformization, then $V$ has local uniformization.
+
+Status: proved in Lean, in progress. The two steps that it joins are on `main`.
+
+Lean: `Singularity.T3Assembly.hasPropertyM_of_le_henselization` (part 1) and `Singularity.T3Assembly.hasLocalUniformization_of_le_henselization` (part 2) (in progress, tamnd/singularity-lean#673, not merged). The steps are `Singularity.T2Assembly.finite_separable_dense_of_le_henselization`, `Singularity.T2Assembly.exists_valuation_sub_lt`, `Singularity.T2Transfer.hasPropertyM_of_denseSubfield` and `Singularity.T1EtaleLift.hasLocalUniformization_of_denseSubfield` (on `main`).
+
+*Proof.* The field $E$ is dense in $E^h$ (Lemma 4.5.1; in Lean `exists_valuation_sub_lt`). The theorem `finite_separable_dense_of_le_henselization` uses this and $K \subseteq E^h$ to prove three facts: $K | E$ is finite, $K | E$ is separable, and $E$ is dense in $K$. This is the direction from left to right of Lemma 7.5.7. (1) The transfer `hasPropertyM_of_denseSubfield` (Theorem 5.10.3, which is Lemma 3.45.8 in this case) moves M from $E$ to $K$ along a finite separable extension in which $E$ is dense. (2) The étale lift `hasLocalUniformization_of_denseSubfield` moves local uniformization from $E$ to $K$ under the same conditions. It uses an étale generator of $K$ over $E$, and not Lemma 7.5.4. $\square$
+
+**Proposition 7.9.10 (HR gives M and local uniformization; Proposition 3.50.7 and Lemma 3.45.6).** Let $p$ be a prime, and assume `RationalM p r`. Let $(k, K, V)$ be as in Definition 7.9.1 without the wild condition, with $\Omega$ and $W$. Let $\Gamma_F$ be not finitely generated, and let HR($K$) hold. Then $K$ has the property M for $V$, and $V$ has local uniformization.
+
+Status: proved in Lean from the named hypothesis `RationalM`, in progress. This is the step from statement 3 to statement 1 of Theorem 7.5.36 (Proposition 3.50.7), with Lemma 7.5.3.
+
+Lean: `Singularity.T3Assembly.hasPropertyM_of_hasRationalHenselianSubfield` and `Singularity.T3Assembly.hasLocalUniformization_of_hasRationalHenselianSubfield` (in progress, tamnd/singularity-lean#673, not merged).
+
+*Proof.* HR($K$) gives $x$ and $t$ with $K \subseteq E^h$ for $E = k(x, t)$. As in the proof of Proposition 7.9.9, $K | E$ is finite. `RationalM` gives M($E$). Proposition 7.9.9, part 1, gives M($K$). Lemma 7.5.3 (`hasLocalUniformization_of_hasPropertyM`, tamnd/singularity-lean#683, on `main`) gives local uniformization. $\square$
+
+The Lean proof of local uniformization goes through M. It does not use the direct route of Corollary 7.5.39, which needs Proposition 7.5.38, and Proposition 7.5.38 is not in Lean.
+
+**Theorem 7.9.11 (Target T3 from the four named hypotheses; Problem 6.1.2 and Theorem 7.1.3).** Let $p$ and $r$ be natural numbers. Then `T3Hypotheses p r` gives `PropertyMWildCorankOne p r` and `LocalUniformizationWildCorankOne p r`.
+
+Status: proved in Lean from the named hypotheses, in progress. This is not a proof of Target T3. The hypotheses are not proved, and the field `stepByPthRoot` is (UP$_m$), which is open for $m \ge 3$.
+
+Lean: `Singularity.T3Assembly.propertyMWildCorankOne_of_hypotheses` and `Singularity.T3Assembly.localUniformizationWildCorankOne_of_hypotheses` (in progress, tamnd/singularity-lean#673, not merged), through `Singularity.T3Assembly.propertyMWildCorankOne_of_hrWild` and `Singularity.T3Assembly.localUniformizationWildCorankOne_of_hrWild`.
+
+*Proof.* Let $(k, K, V)$ satisfy the hypotheses of Definition 7.9.1. Let $\Omega$ be the algebraic closure of $K$ that Mathlib constructs (`AlgebraicClosure K`). There is a valuation ring $W$ of $\Omega$ with $W \cap K = V$ (`ValuationSubring.exists_comap_eq`). So the data are in the setting `IsT2Setting r k K Ω V W` of Target T2.
+
+Step 1, the value group. Lemma 7.9.7 shows that $p$ is a prime and that $\Gamma_F$ is not finitely generated.
+
+Step 2, HR. Proposition 7.9.8, part 2, gives `HRWild p r`, so HR($K$) holds for $\Omega$ and $W$. This step uses the fields `hrSmall`, `stepByPthRoot` and `hrLarge`.
+
+Steps 3 to 6, from HR to M and local uniformization. Proposition 7.9.10 with the field `rationalM` gives M($K$) and local uniformization. $\square$
+
+Compare this proof with the proof of Theorem 7.1.3. Part 1 of Theorem 7.1.3 is the field `hrSmall`. Part 2 is the field `hrLarge` applied to `stepByPthRoot`. Part 3 is Proposition 7.9.10, for the case where $\Gamma_F$ is not finitely generated. This case covers each wild field, by Lemma 7.9.7. Part 4 of Theorem 7.1.3, the converse, is not in Lean. So Lean has the direction from (UP$_m$) to T3($m$) of Corollary 7.1.5, and only together with the other three fields.
+
+**Corollary 7.9.12 (the case $d \le m$ and the class of all valuations; Corollary 7.3.14 and Theorem 7.3.12).**
+
+1. Assume `RationalM p r` and `HRSmall p r`. Let $(k, K, V)$ be wild, and let `IsAnalyticCompletion p r V` be false. Then $K$ has the property M for $V$, and $V$ has local uniformization. This part does not use (UP$_m$).
+2. The statement of Target T2 for local uniformization and `T3Hypotheses p r` give local uniformization for each $(k, K, V)$ of Definition 7.9.1 without the wild condition.
+3. The statement of Target T1, the hypotheses `T2Hypotheses p r` of Target T2 and `T3Hypotheses p r` give local uniformization and the property M for each $(k, K, V)$ of Definition 7.9.1 without the wild condition.
+
+Status: proved in Lean from the named hypotheses, in progress. No part is a proof of Target T2 or Target T3.
+
+Lean: `Singularity.T3Assembly.localUniformization_of_pDegree_le` (part 1), `Singularity.T3Assembly.localUniformization_of_tame_of_hypotheses` (part 2), `Singularity.T3Assembly.localUniformization_of_t2Hypotheses_of_t3Hypotheses` and `Singularity.T3Assembly.propertyM_of_t2Hypotheses_of_t3Hypotheses` (part 3) (in progress, tamnd/singularity-lean#673, not merged).
+
+*Proof.* (1) As in the proof of Theorem 7.9.11, with `HRSmall` in place of Proposition 7.9.8. (2) Split on the wild condition. If it is false, the field is tame, and Target T2 applies. If it is true, Theorem 7.9.11 applies. In Lean this split is `localUniformization_of_tame_of_wild` in the module `TameCorankOne` (on `main`). (3) The statement of Target T1 and `T2Hypotheses p r` give the statement of Target T2 (`localUniformizationTameCorankOne_of_hypotheses` and `propertyMTameCorankOne_of_hypotheses` in the module `T2Assembly`, on `main`). Then part 2 applies, and for M the same split with `propertyM_of_tame_of_wild` (in progress). $\square$
+
+Part 1 is the Lean form of Theorem 7.1.3, part 1, followed by part 3, for the wild fields. Corollary 7.3.14 also gives a good ring, and Lean does not. The draft takes the statement of Target T1 as a hypothesis in part 3. For a prime $p$ it is the theorem `Singularity.T1Proof.localUniformizationDefectOneFinitelyGenerated_holds` on `main` (Section 4.8). The draft does not import it, to keep the file small.
+
+### The criterion of the step on main
+
+The module `T3StepCriterion` (tamnd/singularity-lean#690, on `main`) proves a part of Section 7.4 that does not depend on (UP$_m$). Besides Proposition 7.9.3 it proves these statements. In each, $k$ is perfect of characteristic $p$, and $p$ is a prime.
+
+- Proposition 7.4.28, part 1: if $\sigma$ is an automorphism of $\mathbb{F}$ over $k$ that keeps $v$, then $\sigma(c)$ is good if and only if $c$ is good (`isGoodElement_algEquiv_iff`, a case of `isGoodElement_map_iff`).
+- Proposition 7.4.28, part 3: if $c$ and $c'$ are not $p$-th powers, then $\mathbb{F}^p(c) = \mathbb{F}^p(c')$ if and only if $\mathbb{F}(c^{1/p}) = \mathbb{F}(c'^{1/p})$ (`adjoin_eq_adjoin_iff`). Goodness depends only on this field (`isGoodElement_iff_of_pthPowerAdjoin_eq` in `StepByPthRoot`), and $a^pc + b^p$ is good if and only if $c$ is good, for $a \ne 0$ (`isGoodElement_pow_mul_add_pow_iff` in `StepByPthRoot`).
+- Proposition 7.4.28, part 4: an entry $\zeta_j$ of a rational coordinate system that is not a $p$-th power is good (`isGoodElement_coordinate`). The handbook gets "not a $p$-th power" from completeness. Lean takes it as a hypothesis.
+- Lemma 7.4.29, parts 2 and 3, without the claim that $c$ is good: `valuation_sub_pow_le`, `exists_valuation_sub_pow_lt` and the dichotomy `forall_valuation_sub_pow_le_iff`. The last says that $b$ gives the largest value $\nu(c - b^p)$ if and only if $\nu(c - b^p) \notin p\Gamma$.
+- Proposition 6.12.1, part 1: after a purely inseparable step $L | \mathbb{F}$ with a finite index of value groups, $[\Gamma : p\Gamma] = [\Gamma' : p\Gamma']$ (`relIndex_valueGroup_eq`).
+
+The module does not prove parts 2, 5 and 6 of Proposition 7.4.28, part 1 of Lemma 7.4.29, part 2 of Proposition 6.12.1, Theorem 7.4.27 or (UP$_m$).
+
+### The table
+
+The table lists each numbered statement of Sections 7.1 to 7.5 that has a Lean counterpart. "Defined on `main`" and "proved on `main`" refer to commit 21693eb. "In progress" means the draft of tamnd/singularity-lean#673, which is not merged. "Named hypothesis" means a field or a premise of the draft, with no Lean proof. "Not in Lean" means that the part has no Lean counterpart.
+
+| Handbook statement | Lean name | Status |
+|---|---|---|
+| Definition 7.1.1, the Setting, $s < m$, M($F$) | `T2Assembly.IsT2Data`, `IsIndependentModP`, `HasPropertyM` | defined on `main` |
+| Definition 7.1.1, HR($F$), $d = m + 1$ | `T3Assembly.HasRationalHenselianSubfield`, `T3Assembly.IsAnalyticCompletion` | in progress; $s$ and $d$ as numbers not in Lean |
+| Definition 7.1.2, part 1, T3($m$) | `LocalUniformizationWildCorankOne` (on `main`), `PropertyMWildCorankOne` (in progress) | stated; open |
+| Definition 7.1.2, parts 2 and 3 | `IsRationalCompleteField`, `IsAnalyticRegime`, `StepByPthRootProblem` | defined on `main`; (UP$_m$) open for $m \ge 3$ |
+| Theorem 7.1.3, part 1 | `T3Assembly.HRSmall` | named hypothesis |
+| Theorem 7.1.3, part 2 | `T3Assembly.HRLargeOfStep` | named hypothesis |
+| Theorem 7.1.3, part 3, $\Gamma_F$ not finitely generated | `T3Assembly.hasPropertyM_of_hasRationalHenselianSubfield`, `T3Assembly.hasLocalUniformization_of_hasRationalHenselianSubfield` | in progress, proved from the named hypothesis `RationalM` |
+| Theorem 7.1.3, part 4 | none | not in Lean |
+| Theorem 7.1.3, last claim | `T3Assembly.localUniformizationWildCorankOne_of_hypotheses`, `T3Assembly.propertyMWildCorankOne_of_hypotheses` | in progress, proved from `T3Hypotheses` |
+| Corollary 7.1.5, (UP$_m$) gives T3($m$) | the same two theorems | in progress, with three more named hypotheses; the converse not in Lean |
+| Lemma 7.2.1, part 1 | `T3Assembly.not_finite_of_wild` | in progress; part 2 not in Lean |
+| Lemma 7.3.9, the step in the value group | `exists_linearIndependent_add_nsmul_real` | proved on `main`; the step in the field not in Lean |
+| Theorem 7.3.12 | `T3Assembly.HRSmall` | named hypothesis |
+| Corollary 7.3.14, wild fields | `T3Assembly.localUniformization_of_pDegree_le` | in progress, from `RationalM` and `HRSmall`; the good ring not in Lean |
+| Definition 7.4.8 | `IsRationalCoordinateSystem`; `T3StepCriterion.isRationalCoordinateSystem_map_iff` | defined on `main`; transport proved on `main` (#690) |
+| Definition 7.4.26, part 1 | `StepByPthRootStatement`; `T3StepCriterion.stepByPthRootStatement_iff` | defined on `main`; the equivalence proved on `main` (#690); part 2 not in Lean |
+| Theorem 7.4.27, part 4 | `T3Assembly.HRLargeOfStep`; `T3Assembly.hrWild_of_hrSmall_of_hrLarge` | named hypothesis; the case split in progress; parts 1 to 3 not in Lean |
+| Proposition 7.4.28, parts 1, 3 and 4 | `T3StepCriterion.isGoodElement_iff`, `isGoodElement_algEquiv_iff`, `adjoin_eq_adjoin_iff`, `isGoodElement_iff_of_pthPowerAdjoin_eq`, `isGoodElement_pow_mul_add_pow_iff`, `isGoodElement_coordinate` | proved on `main` (#690); parts 2, 5 and 6 not in Lean |
+| Lemma 7.4.29, parts 2 and 3 | `T3StepCriterion.valuation_sub_pow_le`, `exists_valuation_sub_pow_lt`, `forall_valuation_sub_pow_le_iff` | proved on `main` (#690), without "$c$ is good"; parts 1 and 4 not in Lean |
+| Proposition 7.4.30, part 4, first claim | `relIndex_valueGroup_eq_one_or_eq` (Volume 5, Lemma 4.6.4, part 2) | proved on `main`; the rest not in Lean |
+| Definition 7.5.1 | `IsState`, `IsMonomial`, `DividesIn`, `IsTotallyOrderedByDivisibility`, `IsLaterState`, `HasPropertyM` | defined on `main` |
+| Lemma 7.5.3 | `hasLocalUniformization_of_hasPropertyM` | proved on `main` (#683) |
+| Lemma 7.5.5 | `T2Transfer.hasPropertyM_of_denseSubfield` with `T2Assembly.finite_separable_dense_of_le_henselization`; `T3Assembly.hasPropertyM_of_le_henselization` | proved on `main`; the joined form in progress |
+| Lemma 7.5.7, from left to right | `T2Assembly.finite_separable_dense_of_le_henselization` | proved on `main`; the converse not in Lean |
+| Corollary 7.5.23, part 1 | `T3Assembly.not_finite_of_wild` | in progress; part 2 not in Lean |
+| Theorem 7.5.30 | `T3Assembly.RationalM` | named hypothesis; Proposition 7.5.29 not in Lean |
+| Theorem 7.5.36, step from 3 to 1 | `T3Assembly.hasPropertyM_of_hasRationalHenselianSubfield` | in progress, from `RationalM`; the other steps not in Lean |
+| Lemma 7.5.37 | `T1EtaleLift.hasLocalUniformization_of_denseSubfield` with `T2Assembly.finite_separable_dense_of_le_henselization`; `T3Assembly.hasLocalUniformization_of_le_henselization` | proved on `main`; the joined form in progress |
+| Corollary 7.5.39 | `T3Assembly.hasLocalUniformization_of_hasRationalHenselianSubfield` | in progress, through M and `RationalM`, not by the direct route |
+
+These statements of Sections 7.1 to 7.5 have no Lean counterpart: Remark 7.1.4, Lemma 7.2.3 and the other results of Section 7.2 after Lemma 7.2.1, the results of Section 7.3 other than Lemma 7.3.9, Theorem 7.3.12 and Corollary 7.3.14, Theorem 7.4.9, Theorem 7.4.19, Corollary 7.4.31, and in Section 7.5 Lemmas 7.5.4 and 7.5.6, Corollary 7.5.8, the key polynomial machinery, Proposition 7.5.29 and Proposition 7.5.38.
+
+### What Lean does not prove
+
+We say this plainly. Target T3 is not proved in Lean, and it is not proved in this volume for any $m \ge 3$.
+
+- (UP$_m$) for $m \ge 3$ is open. In Lean it is the proposition `StepByPthRootProblem p m`, with no proof. Theorem 7.9.11 takes it as the field `stepByPthRoot`.
+- (UP$_1$) and (UP$_2$) are not in Lean. The handbook gets them through Theorem 3.48.7, which quotes [CP19] and [CJS20], or for $m = 1$ through Section 6.13. Neither route is formalized.
+- The fields `rationalM`, `hrSmall` and `hrLarge` are not proved in Lean. They have written proofs in this volume, with quoted input. So even with (UP$_m$) the Lean form of Target T3 would still need three formal proofs.
+- The facts on the completion that make `IsAnalyticCompletion` equal to $d = m + 1$ are not proved in Lean. They matter only for the comparison with the handbook. The Lean proofs do not use them.
+- Part 4 of Theorem 7.1.3 and the converse in Corollary 7.1.5 are not in Lean.
+- The draft of tamnd/singularity-lean#673 is not merged. Its names can change before it is merged.
+- Local uniformization in characteristic $p$ in transcendence degree $4$ or more is open. Lean does not prove it.
+
+### How to check the axioms
+
+A Lean theorem can depend on axioms. Lean and Mathlib use three standard axioms: `propext` (equal propositions are equal), `Quot.sound` (the quotient rule, which gives function extensionality) and `Classical.choice`. A proof with a gap uses the axiom `sorryAx`. The command `#print axioms X` lists each axiom that the declaration `X` uses, through all the lemmas that it calls.
+
+On `main`, a reader can check the criterion of the step. In a clone of tamnd/singularity-lean, get the Mathlib cache with `lake exe cache get`, and write a file with these lines:
+
+```lean
+import Singularity.Valuation.T3StepCriterion
+
+#print axioms Singularity.T3StepCriterion.isGoodElement_iff
+#print axioms Singularity.T3StepCriterion.stepByPthRootStatement_iff
+#print axioms Singularity.T3StepCriterion.isGoodElement_coordinate
+```
+
+Then run `lake env lean` on the file. The answer for each name should list at most `propext`, `Classical.choice` and `Quot.sound`. If `sorryAx` or any other axiom appears, the proof is not complete. We did not run Lean for this section, so we do not report the output here. The module documentation of `T1Proof` reports the same three axioms for the main theorems of Target T1.
+
+When the draft of #673 is merged, the same check applies to the assembly:
+
+```lean
+import Singularity.Valuation.T3Assembly
+
+#print axioms Singularity.T3Assembly.localUniformizationWildCorankOne_of_hypotheses
+#check @Singularity.T3Assembly.localUniformizationWildCorankOne_of_hypotheses
+#print Singularity.T3Assembly.T3Hypotheses
+```
+
+The second and third lines are as important as the first. The four named hypotheses are not axioms. They are the argument `h : T3Hypotheses p r` of the theorem, so `#print axioms` does not show them. The command `#check` shows the hypothesis in the type of the theorem, and `#print` shows the four fields. A reader who checks only the axioms and not the type would miss the fact that the theorem is conditional. To be sure that the project declares no axiom of its own, the reader can also search the sources for a line that starts with `axiom`. At commit 21693eb the folder `Singularity` has no such line.
+
+### Examples
+
+**Example 7.9.13 (the rank $r = 0$).** Let $r = 0$. The family $g$ is then the empty family, and the empty family is independent modulo $p$: the condition "for each $i$" has no $i$. So the wild condition of Definition 7.9.1 is false, and `LocalUniformizationWildCorankOne p 0` holds for a trivial reason. This agrees with the handbook. A valuation of rank one with rational rank $0$ has a trivial value group, and this is not possible for rank one, so the case $m = 0$ is empty. The case $m = 0$ is excluded in Definition 7.1.1 by $m \ge 1$.
+
+**Example 7.9.14 (a wild value group).** Let $\Gamma = \mathbb{Z}[1/p] \subseteq \mathbb{R}$. Each element of $\Gamma$ is $p$ times an element of $\Gamma$, so $\Gamma/p\Gamma = 0$ and $s = 0$. The theorem `not_isIndependentModP_of_divisible` in the module `TameCorankOne` (on `main`) proves the general form: for $p \ge 2$, a group in which each element is $p$ times an element has no nonempty family that is independent modulo $p$. So a field of the Setting with $m = 1$ and $\Gamma_F = \mathbb{Z}[1/p]$ is wild. Lemma 7.9.7, part 1, agrees: $\mathbb{Z}[1/p]$ is not finitely generated. For $m = 1$ the handbook proves T3($1$) on paper (Remark 7.1.4), but Lean does not.
+
+**Example 7.9.15 (characteristic $0$).** Let $p = 0$. Then `LocalUniformizationWildCorankOne 0 r` holds for a trivial reason. The value group has $r$ elements that are linearly independent over $\mathbb{Z}$, and these are independent modulo $0$ (`exists_isIndependentModP_zero`). So no field of characteristic $0$ is wild. This is why `HRSmall` and `HRLarge` need no premise "$p$ is a prime": for $p = 0$ they hold, because their wild condition is false.
+
+### Exercises
+
+1. Prove in words that `IsIndependentModP p g` for $g_1, \dots, g_m \in \Gamma$ holds if and only if the classes of the $g_i$ in $\Gamma/p\Gamma$ are linearly independent over $\mathbb{F}_p$, for $p$ a prime. Hint: a relation $\sum_i \bar c_i \bar g_i = 0$ in $\Gamma/p\Gamma$ lifts to $\sum_i c_ig_i = ph$.
+2. Show that `PropertyMWildCorankOne p r` implies `LocalUniformizationWildCorankOne p r`. Hint: Lemma 7.5.3 and `hasLocalUniformization_of_hasPropertyM`.
+3. Write in words a Lean statement for the converse in Corollary 7.1.5: T3($m$) gives (UP$_m$). List the named hypotheses that it would need. Hint: the proof of Corollary 7.1.5 uses Theorem 5.1.1, the steps from statement 1 to statement 3 of Proposition 3.50.7, and Theorem 7.4.27, part 3.
+4. Explain why `#print axioms` of `localUniformizationWildCorankOne_of_hypotheses` does not show the field `stepByPthRoot`, and how a reader still sees that the theorem depends on (UP$_m$). Hint: compare an axiom with an argument of a theorem.
+5. Show that the case split of Proposition 7.9.8 is valid even if `IsAnalyticCompletion p r V` is not the condition $d = m + 1$. Hint: the split uses only that a proposition is true or false.
+6. Explain why the hypothesis `ChainM` of Target T2 does not give `RationalM`. Hint: `IsMonomialData` asks that the values of $x$ are independent modulo $p$. Use Lemma 7.9.7.
+7. In Proposition 7.9.3, check that $u \mapsto u^p$ maps $\mathbb{F}(c^{1/p})$ onto $\mathbb{F}^p(c)$. Hint: the image of $\mathbb{F}$ is $\mathbb{F}^p$, and the image of $c^{1/p}$ is $c$.
+
+### What this section does not prove
+
+- It does not prove Target T3 for any $m \ge 3$, in Lean or on paper. Theorem 7.9.11 is conditional on four named hypotheses.
+- It does not prove (UP$_m$) for any $m$ in Lean. (UP$_m$) is open for $m \ge 3$ (Problem 6.11.13).
+- It does not prove the fields `rationalM`, `hrSmall` and `hrLarge` in Lean.
+- It does not prove the facts on the completion that relate `IsAnalyticCompletion` to the invariant $d$.
+- It does not report the output of `#print axioms`. No Lean was run for this section.
+- It does not describe a merged state of tamnd/singularity-lean#673. The draft is in progress and can change.
+- It does not prove local uniformization in characteristic $p$ in dimension $4$ or more.
+
+### Status
+
+- The Lean statements and names of this section were read from `main` of tamnd/singularity-lean at commit 21693eb, and from the draft file `Singularity/Valuation/T3Assembly.lean` of tamnd/singularity-lean#673, which is in progress and not merged. No Lean was run for this section.
+- Lemma 7.9.7 to Corollary 7.9.12 are the proofs of the draft, written in the language of this chapter. Proposition 7.9.3 is the proof of #690 in short form. Their author checked them against the Lean files. No second reader has checked this section.
+- The fields of `T3Hypotheses` have the status of Theorems 7.5.30, 7.3.12 and 7.4.27 and of Problem 6.11.13, which Section 7.1 lists.
+
+### Notes and references
+
+The form of this section follows Section 4.8, which describes the Lean proof of Target T1. There the named hypotheses are all proved. Here one of them, (UP$_m$), is open for $m \ge 3$, and the other three have no Lean proof.
+
+- [Kuh10] F.-V. Kuhlmann, Elimination of ramification I: the generalized stability theorem, Trans. Amer. Math. Soc. 362 (2010), 5697-5727. Used through Theorem 7.5.30, which is the field `rationalM`.
+- [Tem13] M. Temkin, Inseparable local uniformization, J. Algebra 373 (2013), 65-119. Used through Theorem 7.4.19 in Theorem 7.4.27, part 4, which is the field `hrLarge`.
+- [KK05] H. Knaf and F.-V. Kuhlmann, Abhyankar places admit local uniformization in any characteristic, Ann. Sci. École Norm. Sup. (4) 38 (2005), 833-846. Used through Theorem 7.4.19, as for [Tem13].
+- [CP19] V. Cossart and O. Piltant, Resolution of singularities of arithmetical threefolds, J. Algebra 529 (2019), 268-535. Used through Theorem 3.48.7 for (UP$_m$) with $m \le 2$, which is not in Lean.
+- [CJS20] V. Cossart, U. Jannsen and S. Saito, Desingularization: invariants and strategy, Lecture Notes in Math. 2270, Springer, 2020. Used as [CP19].
+- The milestone of the Lean work on Target T3 is tamnd/singularity-lean#673. The criterion of the step is tamnd/singularity-lean#690, and Lemma 7.5.3 in Lean is tamnd/singularity-lean#683.

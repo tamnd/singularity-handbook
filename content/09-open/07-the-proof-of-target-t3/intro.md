@@ -17,7 +17,7 @@ So for each $m$, Target T3 follows from (UP) and from the results that the chapt
 
 (UP) is open for each $m \ge 3$ (Problem 6.11.13). So Target T3 is open for each $m \ge 3$. This chapter does not prove it. For $m \le 2$ the field $F$ has the transcendence degree at most 3, and M($F$) follows from Theorem 3.48.7, which rests on the work of Cossart and Piltant and of Cossart, Jannsen and Saito. Target T3 is not new for these $m$. The chapter does not prove local uniformization in characteristic $p$ in dimension 4 or more, and it does not prove the open problem $\mathrm{Res}(p, 4)$ of this volume.
 
-Nothing in this chapter is in Lean. The Lean statement of Target T3 is the open proposition `Singularity.LocalUniformizationWildCorankOne`, and the Lean statement of (UP) is the open proposition `Singularity.StepByPthRootProblem`. Neither has a proof. The Lean work for this chapter is tamnd/singularity-lean#673.
+Section 7.9 describes the Lean form of Target T3. The statement of Target T3 and the statement of (UP) are on `main`, and so is a part of the criterion of the step (tamnd/singularity-lean#690). The assembly of Theorem 7.1.3 from four named hypotheses is in progress (tamnd/singularity-lean#673) and not merged. One hypothesis is (UP), which is open for $m \ge 3$. The other three have written proofs in this volume but no Lean proof. So Target T3 is not proved in Lean.
 
 ### The sections
 
