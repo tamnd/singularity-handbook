@@ -8,7 +8,7 @@ reviewed_by: []
 ---
 ## The cells of dimension four and the targets
 
-By Corollary 14.3.9, local uniformization in transcendence degree 4 over an algebraically closed field $k$ is equivalent to the four cells $(4, 0)$, $(3, 1)$, $(2, 2)$ and $(1, 3)$ over $k$. This section treats the four cells one at a time. The cell $(4, 0)$ is a theorem of the literature. The cell $(3, 1)$ splits by the value group: the finitely generated part is Target T1, and the other part is kernel K2. The cells $(2, 2)$ and $(1, 3)$ split by the complete case: the complete part is a theorem of Knaf and Kuhlmann, and the other part is kernel K3. For each kernel the section says which targets of this volume are routes toward it. Theorem 14.4.8 and Proposition 14.4.9 prove that Layer I over an algebraically closed field is equivalent to K2 and K3. Lemma 14.4.10 builds one explicit valuation in each cell, and the examples check local uniformization on it.
+By Corollary 14.3.9, local uniformization in transcendence degree 4 over an algebraically closed field $k$ is equivalent to the four cells $(4, 0)$, $(3, 1)$, $(2, 2)$ and $(1, 3)$ over $k$. This section treats the four cells one at a time. The cell $(4, 0)$ is a theorem of the literature. The cell $(3, 1)$ splits by the value group: the finitely generated part is Target T1, and the other part is kernel K2. The cells $(2, 2)$ and $(1, 3)$ split by the complete case: the complete part is a theorem of Knaf and Kuhlmann, and the other part is kernel K3. For each kernel the section says which targets of this volume are routes toward it. Theorem 14.4.8 and Proposition 14.4.9 prove that Layer I over an algebraically closed field is equivalent to K2 and K3. Lemma 14.4.10 builds one explicit valuation in each cell, and the examples check local uniformization on it. Theorem 14.4.16 and Proposition 14.4.17 give the sharp form: given Theorem 13.9.7, the only open part of the cell $(3, 1)$ is the wild part of K2.
 
 ### Setting
 
@@ -22,7 +22,7 @@ Node: SG0000001E · Lean: `Singularity.localUniformization_abhyankar` (the state
 
 Status: a theorem of the literature. Over a field $k$ with $\kappa_\nu/k$ separable, for example over an algebraically closed field, it is [KK05, Theorem 1.1] (Corollary 13.7.7). Over each field it is [Cut20, Theorem 1.1] (Theorem 13.7.8). Over an algebraically closed field, Theorem 13.7.5 gives a proof of this project, which an outside expert has not read. This is (C3) of the list.
 
-Lean: over the algebraically closed fields, `Singularity.localUniformizationCellAlgClosed_abhyankar_of_localUniformization_abhyankar` derives the cell from the statement of Knaf and Kuhlmann, and `Singularity.localUniformizationCellAlgClosed_abhyankar_of_completeCase` derives it from the complete case. Over each field, `Singularity.localUniformizationAbhyankarCell_of_abhyankarInseparable` derives it from the statement `Singularity.LocalUniformizationAbhyankarInseparable` of [Cut20]. All three are proved, and the cited statements are hypotheses.
+Lean: over the algebraically closed fields, `Singularity.localUniformizationCellAlgClosed_abhyankar_of_localUniformization_abhyankar` derives the cell from the statement of Knaf and Kuhlmann, and `Singularity.localUniformizationCellAlgClosed_abhyankar_of_completeCase` derives it from the complete case. Over each field, `Singularity.localUniformizationAbhyankarCell_of_abhyankarInseparable` derives it from the statement `Singularity.LocalUniformizationAbhyankarInseparable` of [Cut20]. All three are proved, and the cited statements are hypotheses. Theorem 13.7.5, the proof of this project over an algebraically closed field, is `Singularity.localUniformizationCellAlgClosed_abhyankar_holds`. It is proved for each prime $p$ with no hypothesis (tamnd/singularity-lean#728). So in Lean the cell $(4, 0)$ over the algebraically closed fields needs no cited statement.
 
 *Proof.* A valuation in the cell $(4, 0)$ has $r + d = 4 + 0 = 4 = \operatorname{trdeg}_k F$, so it is an Abhyankar valuation. Theorem 13.7.8, part 2, gives local uniformization over each field. Over an algebraically closed field, there is a second proof from (C4): an Abhyankar valuation is in the complete case with $F_0 = F$, since each field is dense in itself. $\square$
 
@@ -50,7 +50,7 @@ The targets of this volume that serve kernel K2 are these. By Lemma 13.9.3, K2 h
 
 Status: a step of logic, given Theorem 14.4.2.
 
-Lean: `Singularity.localUniformizationCellAlgClosed_defectOne` (Target T1 and K2 give the cell) and `Singularity.LocalUniformizationDefectOneNotFinitelyGenerated.of_cellAlgClosed` (the cell gives K2). Both are proved, over all algebraically closed fields of characteristic $p$ at the same time.
+Lean: `Singularity.localUniformizationCellAlgClosed_defectOne` (Target T1 and K2 give the cell) and `Singularity.LocalUniformizationDefectOneNotFinitelyGenerated.of_cellAlgClosed` (the cell gives K2). Both are proved, over all algebraically closed fields of characteristic $p$ at the same time. The equivalence itself is `Singularity.T0DefectOne.localUniformizationCellAlgClosed_defectOne_iff`, proved for each prime $p$ with no hypothesis, since Target T1 is proved in Lean (`Singularity.T0DefectOne.hasLocalUniformization_of_finite`).
 
 *Proof.* A valuation of Conjecture 14.4.3 has rank one, $\kappa_\nu = k$, so $d = 0$, and $r = 3$, in transcendence degree 4. So it lies in the cell $(3, 1)$, and the cell gives the conjecture. Conversely, assume Conjecture 14.4.3 for $k$, and let $\nu$ be in the cell $(3, 1)$ of a function field $F/k$. Then $\kappa_\nu = k$ (Remark 13.1.6). If $\Gamma$ is not finitely generated, Conjecture 14.4.3 applies. If $\Gamma$ is finitely generated, then $\Gamma$ is torsion free, because it is an ordered group, so $\Gamma \cong \mathbb{Z}^q$ for some $q$. The rational rank of $\mathbb{Z}^q$ is $q$, so $q = r = 3 = 4 - 1$. Theorem 14.4.2 with $n = 4$ applies. $\square$
 
@@ -76,7 +76,7 @@ Status: open for each prime $p$.
 
 Lean: `Singularity.LocalUniformizationNotCompleteCell p r s` for $(r, s) = (2, 2)$ and $(1, 3)$ (the statement only). It is the field `k3` of `Singularity.T6CellTableFour`.
 
-By Proposition 13.11.5, K3 has three parts: $r = 1$ with $\Gamma$ not finitely generated; $r = 2$ with $\Gamma$ not finitely generated; and $r = 2$, $\Gamma \cong \mathbb{Z}^2$, with an element at a finite distance from each subfield $k(x_1, x_2)$ whose values give a basis of $\Gamma$. The targets of this volume that serve K3 are these. Target T4 (Theorem 8.1.2) describes the fields in the completion of the first level, and it names no case of K3. Target T5 (Definitions 9.1.4 and 9.1.5) treats the closure of the second level: T5-R is proved in cells 1 to 3 of Chapter 9 and open in cell 4, and T5-HR is open. Target T9 (Theorem 10.1.1) proves that the property M goes up along a step of transcendental type, which is one kind of step inside K3. Target T7 for $n = 4$ in the cell 5 is equivalent to K3 (Theorem 11.9.3, part 3). Remark 13.11.6 lists where each method for K3 stops.
+By Proposition 13.11.5, K3 has three parts: $r = 1$ with $\Gamma$ not finitely generated; $r = 2$ with $\Gamma$ not finitely generated; and $r = 2$, $\Gamma \cong \mathbb{Z}^2$, with an element at a finite distance from each subfield $k(x_1, x_2)$ whose values give a basis of $\Gamma$. The targets of this volume that serve K3 are these. Target T4 (Theorem 8.1.2) describes the fields in the completion of the first level, and it names no case of K3. Target T5 (Definitions 9.1.4 and 9.1.5) treats the closure of the second level: T5-R is proved in cells 1 to 3 of Chapter 9 and open in cell 4, and T5-HR is open. Target T9 (Theorem 10.1.1) proves that the property M goes up along a step of transcendental type, which is one kind of step inside K3. Target T7 for $n = 4$ in the cell 5 is equivalent to K3 (Theorem 11.9.3, part 3). Remark 13.11.6 lists where each method for K3 stops. In Lean, case (b) of Theorem 3.47.2 for an immediate extension is proved (`Singularity.T4Final.rationalFieldM_holds`), and T5-R in the case of transcendental type is proved (`Singularity.T5Transcendental.propertyMSecondLevelTranscendental_holds`). Neither result proves a case of K3.
 
 **Proposition 14.4.7 (the cells $(2, 2)$ and $(1, 3)$ and kernel K3).** Let $k$ be an algebraically closed field of characteristic $p$. Then each valuation in the cells $(2, 2)$ and $(1, 3)$ of each function field over $k$ has local uniformization if and only if Conjecture 14.4.6 holds for $k$.
 
@@ -174,6 +174,26 @@ Status: elementary, given [KK09, Theorem 1.5] for local uniformization.
 
 Status: see the cited examples.
 
+### The sharp form of the kernels
+
+Theorem 14.4.8 takes all of K2 as a hypothesis. By Lemma 13.9.3, K2 has a tame part and a wild part, and Theorem 13.9.7 claims the tame part. So, given Theorem 13.9.7, only the wild part of K2 is a hypothesis. This subsection states this sharp form. The wild part of K2 for $k$ is this statement: each valuation $\nu$ in the cell $(3, 1)$ of a function field over $k$ with $\Gamma$ not finitely generated and $e(\Gamma) \le 2$ has local uniformization. This is the part of T3($3$) of Definition 7.1.2 on local uniformization, by Lemma 13.9.2.
+
+**Theorem 14.4.16 (the sharp kernels give Layer I over an algebraically closed field).** Let $p$ be a prime and let $k$ be an algebraically closed field of characteristic $p$. Assume the wild part of K2 for $k$ and Conjecture 14.4.6 (K3) for $k$. Then each valuation of each function field of transcendence degree 4 over $k$ has local uniformization.
+
+Status: a result of this project with cited input. The cited input is that of Theorem 14.4.8. The theorem also uses Theorem 13.9.7, a claim of this project that no outside expert has read. The two hypotheses are open. So the theorem does not prove local uniformization in transcendence degree 4 over any field.
+
+Lean: `Singularity.T0GroundField.localUniformizationAlgClosedInDim_four_of_kernels`, for all algebraically closed fields of characteristic $p$ at the same time. It is proved, with the theorems of Lipman and of Cossart and Piltant, the wild part `Singularity.LocalUniformizationWildCorankOne p 3`, and the cells `Singularity.LocalUniformizationCellAlgClosed p 2 2` and `p 1 3` as named hypotheses. The Lean statement of the wild part asks that $\dim_{\mathbb{F}_p} \Gamma/p\Gamma < 3$. This is $e(\Gamma) \le 2$, and it forces $\Gamma$ to be not finitely generated, by Lemma 13.9.1, parts 2 and 3. The Lean form differs from the theorem in two points. First, Lean has no proof of (C4), so the cells $(2, 2)$ and $(1, 3)$ are hypotheses in place of K3. Second, the reduction to rank one is not a hypothesis: `Singularity.T0GroundField.rankOneReductionOverField_four` proves it over each field of characteristic $p$ in transcendence degree 4 from (C1), (C2) and Proposition 14.3.3. The cell $(4, 0)$ is Theorem 13.7.5 in Lean, and the tame part is `Singularity.T2Proof.localUniformizationTameCorankOne_holds` (tamnd/singularity-lean#698). The cell step is `Singularity.T0GroundField.localUniformizationCellAlgClosed_four_of_kernels`.
+
+*Proof.* We prove that each valuation in the cell $(3, 1)$ of a function field over $k$ has local uniformization. Let $\nu$ be such a valuation. By Lemma 13.9.3, $\Gamma \cong \mathbb{Z}^3$, or $\nu$ is in the tame part of K2, or $\nu$ is in the wild part of K2. In the first case Theorem 14.4.2 applies. In the second case Theorem 13.9.7 applies. In the third case the hypothesis applies. So Conjecture 14.4.3 holds for $k$ (Proposition 14.4.4, or Proposition 13.9.9, part 1). Theorem 14.4.8 with K2 and K3 gives the claim. $\square$
+
+**Proposition 14.4.17 (kernel K2 is its wild part).** Let $p$ be a prime and let $k$ be an algebraically closed field of characteristic $p$. Then Conjecture 14.4.3 holds for $k$ if and only if the wild part of K2 holds for $k$.
+
+Status: a step of logic, given Theorem 13.9.7. It does not prove K2. By Corollary 7.1.5 the wild part is equivalent to (UP$_3$), which is open.
+
+Lean: `Singularity.T0DefectOne.localUniformizationDefectOneNotFinitelyGenerated_iff_wild`, over all algebraically closed fields of characteristic $p$ at the same time. It is proved for each prime $p$ with no hypothesis. The two directions are `Singularity.T0DefectOne.localUniformizationWildCorankOne_of_notFinitelyGenerated` and `Singularity.T0DefectOne.localUniformizationCellAlgClosed_defectOne_of_wild`. The second one uses the Lean proof of Theorem 13.9.7. The cell $(3, 1)$ is also equivalent to the wild part (`Singularity.T0DefectOne.localUniformizationCellAlgClosed_defectOne_iff_wild`).
+
+*Proof.* A valuation in the wild part of K2 is a valuation of Conjecture 14.4.3. So K2 gives the wild part. Conversely, assume the wild part, and let $\nu$ be a valuation of Conjecture 14.4.3. By Lemma 13.9.2, $\nu$ is in the cell $(3, 1)$, and $\Gamma$ is not finitely generated. By Lemma 13.9.3, $\nu$ is in the tame part or in the wild part. Theorem 13.9.7 or the hypothesis gives local uniformization. $\square$
+
 ### Exercises
 
 1. Show that a finitely generated subgroup of $\mathbb{R}$ of rational rank $q$ is isomorphic to $\mathbb{Z}^q$. Use it to complete the proof of Proposition 14.4.4.
@@ -187,7 +207,8 @@ Status: see the cited examples.
 - It does not prove kernel K2 or kernel K3, or any new case of them.
 - It does not prove Targets T2, T3, T4, T5, T7 or T9 again, and it does not use them as hypotheses.
 - It does not prove the theorems of Knaf and Kuhlmann [KK05, KK09] or of Cutkosky [Cut20]. Chapter 13 contains the proofs of this project for some cases, with their status.
-- It works over an algebraically closed field. The step to each field is $\mathrm{G}(p)$, and Section 14.5 will treat it.
+- It works over an algebraically closed field. The step to each field is $\mathrm{G}(p)$, and Section 14.5 treats it.
+- Theorem 14.4.16 and Proposition 14.4.17 do not prove the wild part of K2. They show that, given Theorem 13.9.7, it is the only open part of K2.
 
 ### Status
 
@@ -199,6 +220,8 @@ Status: see the cited examples.
 - Theorem 14.4.8 is a result of this project with cited input. It is proved in Lean with named hypotheses. It does not prove local uniformization in transcendence degree 4.
 - Proposition 14.4.9 is elementary.
 - Lemma 14.4.10 is elementary, given Section 13.8, Exercise 1, and the cited theorems for part 6. Examples 14.4.11 to 14.4.14 are elementary, given the cited theorems.
+- Theorem 14.4.16 is a result of this project with cited input, given Theorem 13.9.7, a claim that no outside expert has read. It is proved in Lean with named hypotheses. Its hypotheses are open, so it does not prove local uniformization in transcendence degree 4.
+- Proposition 14.4.17 is a step of logic, given Theorem 13.9.7. It is proved in Lean.
 
 ### Notes and references
 

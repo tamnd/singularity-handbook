@@ -66,7 +66,7 @@ The numerator has the value at least $\nu(A(\eta)) + \nu(C(\eta)) + \varepsilon$
 
 Status: a result of this project; the proof in this section has not had an outside reading. It is Theorem 3.52.6 with $n = 0$, the field $B$ in the place of $k$, $\zeta_0 = \eta$ and the bound $C_0 = \Lambda$ of Lemmas 3.52.9 and 3.52.10. Remark 3.52.15 states this case. The proof below replaces the Newton iteration of Step 1 of Theorem 3.52.6 by a linear iteration. The hypothesis $\eta' \in L$ is needed (Example 9.4.16).
 
-This statement is not in Lean.
+Lean: `Singularity.T5Perturb.RelativePerturbation`, proved with no hypothesis by `Singularity.T5PerturbSeparable.relativePerturbation_holds` (tamnd/singularity-lean#678, box E5). The Lean form takes the henselizations inside an algebraically closed field with an archimedean value group, and it replaces $\Lambda$ by the value of an element $y \ne 0$ with $\nu(\eta - a) \ge \nu(y)$ for each $a$ algebraic over $B$. The Lean proof of Step 2 does not use the derivation $D$ on $L$. It uses the bound of Lemma 9.4.2 for one derivative on polynomials, the Krasner step for $\eta'^p$ over $B(\eta^p)$ and a count of degrees over $B(\eta^p, \eta'^p)$ (the named statement `Singularity.T5Perturb.PerturbationSeparable`, proved by `Singularity.T5PerturbSeparable.perturbationSeparable_holds`).
 
 *Proof.* Put $M = h_H(B(\eta'))$ and $\varepsilon = \nu(\eta' - \eta) - \Lambda > 0$.
 
@@ -98,7 +98,7 @@ This statement is not in Lean.
 
 Status: a result of this project; the proof in this section has not had an outside reading. It has the cited input of Lemma 3.45.8, Lemma 3.45.11 and Theorem 4.2.11. The research notes call it Theorem P.
 
-This statement is not in Lean.
+Lean: `Singularity.T5Perturb.DescentByPerturbation`, proved with no hypothesis by `Singularity.T5PerturbSeparable.descentByPerturbation_holds` (tamnd/singularity-lean#678, box E7). The form `Singularity.T5Assembly.DescentByPerturbation p` that the assembly of Target T5 uses is proved by `Singularity.T5PerturbSeparable.assembly_descentByPerturbation_holds`.
 
 *Proof.* Step 1. The element $\eta$ is transcendental over $B$, because $\Lambda < \infty$. The field $B(\eta) \subseteq F^h$ is finitely generated over $k$, so it is a valued function field. The value group of $h(B(\eta))$ is that of $B(\eta)$, and it contains the value group of $F$, which is not zero. So $\nu$ is nontrivial on $B(\eta)$, and $B(\eta)$ has rank one.
 
@@ -289,7 +289,7 @@ By Theorem 9.4.10, parts A4 and B, a root of $g$ in $F^h \setminus E^h$ is possi
 - Theorem 9.4.6, Lemma 9.4.7, Corollaries 9.4.8, 9.4.9, 9.4.11 and 9.4.12, Propositions 9.4.13 and 9.4.15, and Examples 9.4.16 to 9.4.18 are results of this project. Their proofs in this section have not had an outside reading. They rest on cited results of Sections 3.45, 3.47, 3.52, 3.57, 3.58 and 3.59, which are results of this project with a written proof and no outside reading.
 - In Theorem 9.4.10, part A3 for $w$ transcendental over $B$ is due to Kuhlmann and Vlahu [KV14]. The rest is a result of this project.
 - In Proposition 9.4.14, the existence of $\eta'$ is [KV14, Theorem 11.1].
-- No statement of this section is in Lean.
+- Lemma 9.4.4 and Theorem 9.4.6 are proved in Lean (`Singularity.T5PerturbSeparable.relativePerturbation_holds` and `Singularity.T5PerturbSeparable.descentByPerturbation_holds`, tamnd/singularity-lean#678). No other statement of this section is in Lean.
 - No outside expert has read this section.
 
 ### Notes and references

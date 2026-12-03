@@ -40,7 +40,7 @@ This is Proposition 13.5.5, which is Proposition 3.43.8. It is (R1) of the list 
 
 Status: a result of this project. The proof is new, it is not yet in a journal, and an outside expert has not read it. The statement is a form of [NS14, Theorem 1.1] for function fields (Remark 13.5.9). Temkin proves another form [Tem23, Theorem 2.3.1].
 
-Lean: `Singularity.T6RankReduction.hasLocalUniformization_of_two_le_ringKrullDim`, proved, with $\mathrm{LU}(p, m)$ for $m < n$ as the hypothesis (tamnd/singularity-lean#735). It gives the reduction to rank one over all fields of characteristic $p$, `Singularity.RankOneReductionInDim p n`, for each $p$ and $n$ with no hypothesis (`Singularity.T6RankReduction.rankOneReductionInDim_holds`). The theorems of the case split over the algebraically closed fields still take the reduction over one field $k$, `Singularity.RankOneReductionOverField k n`, as a named hypothesis. This is (C5) of the list. The step of the Lean proof works over one field (`Singularity.T6RankReduction.hasLocalUniformization_of_ringKrullDim_eq_one_imp`), and box A7 of tamnd/singularity-lean#687 is to drop this hypothesis for $n = 4$.
+Lean: `Singularity.T6RankReduction.hasLocalUniformization_of_two_le_ringKrullDim`, proved, with $\mathrm{LU}(p, m)$ for $m < n$ as the hypothesis (tamnd/singularity-lean#735). It gives the reduction to rank one over all fields of characteristic $p$, `Singularity.RankOneReductionInDim p n`, for each $p$ and $n$ with no hypothesis (`Singularity.T6RankReduction.rankOneReductionInDim_holds`). The theorems of the case split over the algebraically closed fields still take the reduction over one field $k$, `Singularity.RankOneReductionOverField k n`, as a named hypothesis. This is (C5) of the list. The step of the Lean proof works over one field (`Singularity.T6RankReduction.hasLocalUniformization_of_ringKrullDim_eq_one_imp`), and for $n = 4$ `Singularity.T0GroundField.rankOneReductionOverField_four` uses it to prove this hypothesis over each field of characteristic $p$ from (C1) and (C2) (tamnd/singularity-lean#702).
 
 **Proposition 14.3.4 (arrow (b), the residue fields that are not algebraic).** Let $n \ge 1$, and assume $\mathrm{LU}(p, m)$ for each $m < n$. Let $k$ be a field of characteristic $p$, let $F/k$ be a function field of transcendence degree $n$, and let $\nu$ be a valuation of $F/k$ with $d \ge 1$. Then $\nu$ has local uniformization.
 
@@ -60,7 +60,7 @@ Node: SG0000001F · Lean: `Singularity.localUniformization_three` (the statement
 
 Status: cited for $m = 2$ and $m = 3$. The case $m = 3$ rests on the theorem of Cossart and Piltant [CP08, CP09, CP19], and the case $m = 2$ on the theorem of Lipman [Lip78]. The cases $m = 0$ and $m = 1$ are elementary.
 
-Lean: `Singularity.localUniformizationInDim_lt_four` proves the statement from `Singularity.LocalUniformizationTrdegTwo` and `Singularity.localUniformization_three`, which are statements only. The planned form for each $n$, `Singularity.localUniformizationInDim_le_three`, is not on main: the Lean form is in progress (tamnd/singularity-lean#702).
+Lean: `Singularity.localUniformizationInDim_lt_four` proves the statement from `Singularity.LocalUniformizationTrdegTwo` and `Singularity.localUniformization_three`, which are statements only. The form for each $m \le 3$ is `Singularity.T0Induction.localUniformizationInDim_le_three`, proved from the same two statements (tamnd/singularity-lean#702).
 
 *Proof.* For $m = 0$ this is Lemma 13.6.1, and for $m = 1$ it is Proposition 13.6.2. For $m = 2$ it is Theorem 13.6.5, and for $m = 3$ it is Theorem 13.6.6. Theorems 13.6.5 and 13.6.6 deduce local uniformization from the resolution theorems of Lipman and of Cossart and Piltant by Lemma 13.6.4, which is also the last step of Proposition 14.2.4. $\square$
 
@@ -92,7 +92,7 @@ Case 1 needs no hypothesis. In the Lean proof it is part of the reduction to ran
 
 Status: a result of this project, given Propositions 14.3.3 and 14.3.4. The induction itself is elementary. This is Corollary 13.5.8 cut off at $n$, with the cells in place of $\mathrm{Core}$.
 
-Lean: the planned theorem `Singularity.localUniformizationInDim_le_of_cells` is not on main: the Lean form is in progress (tamnd/singularity-lean#702). Its step for one $n$ is `Singularity.localUniformizationInDim_of_cells`.
+Lean: the direction from the cells is `Singularity.T0Induction.localUniformizationInDim_le_of_cells`, proved (tamnd/singularity-lean#702), with arrow (a) in each transcendence degree $m \le n$, `Singularity.RankOneReductionInDim p m`, as a named hypothesis. `Singularity.T6RankReduction.rankOneReductionInDim_holds` proves that hypothesis. Its step for one $n$ is `Singularity.localUniformizationInDim_of_cells`. The other direction is `Singularity.localUniformizationCell_of_localUniformizationInDim` for each cell.
 
 *Proof.* First assume $\mathrm{LU}(p, m)$ for each $m \le n$. Let $r \ge 1$ and $s \ge 0$ with $r + s \le n$. A valuation in the cell $(r, s)$ is a valuation of a function field of transcendence degree $r + s \le n$, so it has local uniformization by $\mathrm{LU}(p, r + s)$. So $\mathrm{Cells}(p, n)$ holds.
 
@@ -125,7 +125,7 @@ So, given the inputs, $\mathrm{LU}(p, 4)$ asks for exactly three cells over each
 
 Status: a result of this project with cited input, as Corollary 14.3.8, without [Cut20].
 
-Lean: `Singularity.localUniformizationAlgClosedInDim_of_cells` with $n = 4$, over all algebraically closed fields of characteristic $p$ at the same time. It is proved, with the reduction to rank one over each algebraically closed field as the named hypothesis. Box A7 of tamnd/singularity-lean#687 is to drop it for $n = 4$ (Proposition 14.3.3).
+Lean: `Singularity.localUniformizationAlgClosedInDim_of_cells` with $n = 4$, over all algebraically closed fields of characteristic $p$ at the same time. It is proved, with the reduction to rank one over each algebraically closed field as the named hypothesis. For $n = 4$, `Singularity.T0GroundField.rankOneReductionOverField_four` proves this hypothesis from (C1), (C2) and the Lean proof of Proposition 14.3.3, and `Singularity.T0GroundField.localUniformizationAlgClosedInDim_four_of_kernels` (Theorem 14.4.16) uses it.
 
 *Proof.* By Proposition 14.3.5, $\mathrm{LU}(p, m)$ holds for each $m < 4$, over each field of characteristic $p$. Theorem 14.3.6 with $n = 4$ applies to the field $k$. $\square$
 
@@ -135,7 +135,7 @@ The hypothesis of Corollary 14.3.9 is on the field $k$ only. Its proof uses $\ma
 
 1. Arrow (b) passes from $k$ to $k(y_1, \dots, y_d)$, and this field is not perfect, even if $k$ is algebraically closed (Lemma 13.1.9). So Proposition 14.3.5 must hold over each field. The theorems of Cossart and Piltant [CP19] and of Lipman [Lip78] hold over each field, and the older forms for a perfect field are not enough for $m = 2$ (Proposition 13.6.8).
 2. The kernels K2 and K3 are stated over algebraically closed fields. So Section 14.4 reaches only $\mathrm{LU}^{\mathrm{ac}}(p, 4)$, and the step $\mathrm{G}(p)$ is needed to reach $\mathrm{LU}(p, 4)$. Proposition 13.11.8 shows that over each field the valuations with $\rho \ge 2$ or $d \ge 1$ and the cell $(4, 0)$ need no extra step.
-3. For $n \ge 5$, the step for $m = 5$ over an algebraically closed field uses $\mathrm{LU}(p, 4)$ over fields $k(y_1, \dots, y_e)$. So $\mathrm{G}(p)$, or a stronger form of the kernels, enters again at the next dimension. Section 14.7 will treat this.
+3. For $n \ge 5$, the step for $m = 5$ over an algebraically closed field uses $\mathrm{LU}(p, 4)$ over fields $k(y_1, \dots, y_e)$. So $\mathrm{G}(p)$, or a stronger form of the kernels, enters again at the next dimension. Section 14.7 treats this.
 
 ### Examples
 
@@ -180,7 +180,7 @@ Status: elementary.
 - Lemma 14.3.2 is elementary and proved in Lean.
 - Propositions 14.3.3 and 14.3.4 are results of this project (Chapter 13). Both are proved in Lean, Proposition 14.3.3 by tamnd/singularity-lean#735.
 - Proposition 14.3.5 is cited for $m = 2$ and $m = 3$.
-- Theorem 14.3.6 and Theorem 14.3.7 are results of this project, given the arrows. The case split and the induction are proved here in full. Theorem 14.3.6 is proved in Lean with arrow (a) as a hypothesis, and arrow (a) over all fields of characteristic $p$ is proved (tamnd/singularity-lean#735); the Lean form of Theorem 14.3.7 is in progress (tamnd/singularity-lean#702).
+- Theorem 14.3.6 and Theorem 14.3.7 are results of this project, given the arrows. The case split and the induction are proved here in full. Theorem 14.3.6 is proved in Lean with arrow (a) as a hypothesis, and arrow (a) over all fields of characteristic $p$ is proved (tamnd/singularity-lean#735); the direction of Theorem 14.3.7 from the cells is proved in Lean with arrow (a) as a hypothesis (tamnd/singularity-lean#702).
 - Corollaries 14.3.8 and 14.3.9 are results of this project with cited input, and they are proved in Lean with named hypotheses. They do not prove $\mathrm{LU}(p, 4)$.
 
 ### Notes and references

@@ -88,7 +88,7 @@ Then $\mathrm{Res}(p, n)$ holds: each variety of dimension at most $n$ over each
 
 Status: a result of this project with cited input. The cited input is (C1) to (C5) of Section 14.1, for each $m \le n$. The results of this project that it uses are (R1), (R2) and (R3). The hypotheses are open for each prime $p$ and each $n \ge 4$. So the theorem does not prove $\mathrm{Res}(p, n)$ for any $n \ge 4$.
 
-Lean: the Lean form is in progress (tamnd/singularity-lean#702), with the planned name `Singularity.resolutionInDim_of_kernels` and the planned statement `Singularity.PatchInDim p n` for $\mathrm{Patch}(p, n)$. On main, the step for one $m$ over the algebraically closed fields is `Singularity.localUniformizationAlgClosedInDim_of_cells`, proved, with the reduction to rank one (C5) as a named hypothesis.
+Lean: `Singularity.T0Assembly.resolutionInDim_of_kernels`, proved (tamnd/singularity-lean#702), with the structure `Singularity.T0Statements.T0KernelsInDim p n` as its only hypothesis. $\mathrm{Patch}(p, n)$ is `Singularity.T0Statements.PatchInDim p n`. The fields of the structure are $\mathrm{LU}(p, 2)$, $\mathrm{LU}(p, 3)$, the reduction to rank one and the cells $(r, m - r)$ with $r \ge 1$ over each field of characteristic $p$ for $4 \le m \le n$, and $\mathrm{Patch}(p, n)$. So the cells over each field replace $\mathrm{K2}_m(p)$, $\mathrm{K3}_m(p)$ and $\mathrm{G}_m(p)$, as in Exercise 5. Its Layer I is `Singularity.T0Induction.localUniformizationInDim_le_of_kernels`. Also on main, the step for one $m$ over the algebraically closed fields is `Singularity.localUniformizationAlgClosedInDim_of_cells`, proved, with the reduction to rank one (C5) as a named hypothesis.
 
 *Proof.* We prove $\mathrm{LU}(p, m)$ for each $m \le n$ by strong induction on $m$.
 
@@ -144,7 +144,7 @@ So dimension $n$ has $3(n - 3) + 1$ open statements in this form. The finitely g
 
 Status: a consequence of Theorem 14.7.5 and Proposition 14.7.6. It adds no claim.
 
-Lean: this statement is not in Lean. The planned `Singularity.resolutionInDim_of_kernels` is to take the list as its hypotheses (tamnd/singularity-lean#702).
+Lean: this statement is not in Lean. `Singularity.T0Assembly.resolutionInDim_of_kernels` takes the cells over each field as its hypotheses, not this list (tamnd/singularity-lean#702).
 
 **Remark 14.7.10 (patching in the top dimension only).** $\mathrm{Patch}(p, n)$ does not imply $\mathrm{Patch}(p, n - 1)$ by a formal argument. If $\mathrm{Patch}(p, n)$ and Layer I in dimension $n$ hold, then $\mathrm{Res}(p, n)$ holds, and $\mathrm{Res}(p, n)$ contains $\mathrm{Res}(p, n - 1)$. But the premise of $\mathrm{Patch}(p, n - 1)$ is Layer I in dimension $n - 1$ only, and $\mathrm{Patch}(p, n)$ says nothing without Layer I in dimension $n$. So Theorem 14.7.5 asks for patching in the top dimension only, and it obtains the lower dimensions from the conclusion.
 
@@ -193,7 +193,7 @@ Status: elementary.
 1. Let $k$ be algebraically closed, and let $\nu$ be a valuation of rank one of $k(x, y)/k$ with $\Gamma \cong \mathbb{Z}$ and $\kappa_\nu = k$. Show that $\nu$ is not divisorial, so arrow (b) does not apply to it, and that Proposition 14.7.3, parts 2 and 4, both give local uniformization for it.
 2. In Example 14.7.13, prove that $\nu'$ is a valuation with the stated value group and residue field. Hint: the values $\nu(a_i) + i\beta$ with $a_i \ne 0$ are distinct, since $\beta \notin \mathbb{Q}\Gamma$.
 3. Show that the number of cells $(r, s)$ with $r \ge 1$ and $r + s = m$ is $m$, and that exactly $m - 2$ of them have $s \ge 2$. Deduce the count $3(n - 3) + 1$ of Remark 14.7.9.
-4. Write out the hypotheses of the planned Lean statement `Singularity.resolutionInDim_of_kernels` for $n = 5$ in the notation of the existing Lean definitions of Definition 14.7.1.
+4. Write out the hypotheses of the Lean statement `Singularity.T0Assembly.resolutionInDim_of_kernels` for $n = 5$. Compare them with the list of Remark 14.7.9 in the notation of the Lean definitions of Definition 14.7.1.
 5. Show that Theorem 14.7.5 remains true if, for each $m$ with $4 \le m \le n$, the three statements $\mathrm{K2}_m(p)$, $\mathrm{K3}_m(p)$ and $\mathrm{G}_m(p)$ are replaced by the statements $\mathrm{LU}_{\mathrm{cell}}(p, r, m - r)$ over each field, for $1 \le r \le m - 1$. Hint: use Theorem 14.3.6 over each field $k$ and Proposition 14.7.3, part 1.
 6. Let $m \ge 4$. Show that $\mathrm{D}^{\mathrm{c}}_m(p)$, $\mathrm{K2}_m(p)$ and $\mathrm{K3}_m(p)$, together with $\mathrm{LU}(p, j)$ for $j < m$, give $\mathrm{LU}(p, m)$. Hint: use Proposition 14.7.4, Theorem 14.3.6 and Proposition 14.5.14, part 1.
 
@@ -208,7 +208,7 @@ Status: elementary.
 - Definition 14.7.1 is a definition. The kernels are open for $m \ge 4$.
 - Lemma 14.7.2 and Proposition 14.7.6 are elementary.
 - Propositions 14.7.3 and 14.7.4 are results with cited input. Part 2 of Proposition 14.7.3 is Target T1, a result of this project that no outside expert has read.
-- Theorem 14.7.5 and Corollary 14.7.7 are results of this project with cited input. Their hypotheses are open.
+- Theorem 14.7.5 and Corollary 14.7.7 are results of this project with cited input. Their hypotheses are open. A form of Theorem 14.7.5 with the cells over each field as hypotheses is proved in Lean.
 - Remarks 14.7.8 to 14.7.11 and Examples 14.7.12 to 14.7.14 add no claim beyond the cited results.
 
 ### Notes and references

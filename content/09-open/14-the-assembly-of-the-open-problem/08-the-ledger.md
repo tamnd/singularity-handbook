@@ -8,7 +8,7 @@ reviewed_by: []
 ---
 ## The ledger
 
-This section collects in one table every statement that the proof of Target T0 in this chapter uses or names. For each statement the table gives its place in the handbook, its source, its state on paper, its state in Lean with the declaration and the issue, and the target of this volume to which it belongs. Proposition 14.8.2 proves that the table is complete for the proof of Theorem 14.6.2: each input of that proof is a row. Proposition 14.8.3 writes the same proof as a composite of declarations on main of tamnd/singularity-lean, with the open statements as hypotheses. The last subsection describes the Lean form that is in progress. The table records four open statements in dimension 4, and Target T0 stays open for each prime $p$.
+This section collects in one table every statement that the proof of Target T0 in this chapter uses or names. For each statement the table gives its place in the handbook, its source, its state on paper, its state in Lean with the declaration and the issue, and the target of this volume to which it belongs. Proposition 14.8.2 proves that the table is complete for the proof of Theorem 14.6.2: each input of that proof is a row. Proposition 14.8.3 writes the same proof as a composite of declarations on main of tamnd/singularity-lean, with the open statements as hypotheses. The last subsection describes the Lean form on main, with the sharp form of Theorem 14.1.9. The table records four open statements in dimension 4, and Target T0 stays open for each prime $p$.
 
 ### The table
 
@@ -18,7 +18,7 @@ This section collects in one table every statement that the proof of Target T0 i
 2. *Statement*: the statement in short form, with its number in the handbook.
 3. *Source*: the paper, or the part of this volume, that proves it.
 4. *State on paper*: one of *elementary*, *cited* (a theorem of the literature), *result of this project* (a written proof in the handbook that no outside expert has read), *claim* (a written proof with a gap or with no outside reading, as stated in its section), *definition*, or *open*.
-5. *State in Lean*: the declaration on main of tamnd/singularity-lean, with one of *proved*, *statement only* (a definition of a proposition, not proved), *named hypothesis* (it enters a proved theorem as a hypothesis), *planned* (not on main), or *not in Lean*. An issue number `#N` is an issue of tamnd/singularity-lean. For the targets T3, T5, T7 and T8 the column gives the milestone only, and the milestone records the Lean state.
+5. *State in Lean*: the declaration on main of tamnd/singularity-lean, with one of *proved*, *statement only* (a definition of a proposition, not proved), *named hypothesis* (it enters a proved theorem as a hypothesis), *planned* (not on main), or *not in Lean*. An issue number `#N` is an issue of tamnd/singularity-lean. For the targets T3, T7 and T8 the column gives the milestone only, and the milestone records the Lean state. For Target T5 it gives the milestone and the parts that are proved.
 6. *Target*: the target of this volume to which the row belongs, or which open row it serves. The rows of the assembly itself have the target T0.
 
 Status: a definition.
@@ -34,13 +34,14 @@ Table 14.8.1. The ledger of Target T0.
 | E | $\mathrm{LU}(p, 0)$ and $\mathrm{LU}(p, 1)$, Lemma 13.6.1 and Proposition 13.6.2 | this volume | elementary | `Singularity.localUniformizationInDim_zero`, `Singularity.localUniformizationInDim_one`, proved | T6 |
 | C1 | $\mathrm{LU}(p, 2)$, Theorem 13.6.5 | [Lip78] | cited | `Singularity.LocalUniformizationTrdegTwo`, statement only; field `two` of `Singularity.T6CellTableFour` | T6 |
 | C2 | $\mathrm{LU}(p, m)$ for $m \le 3$, Theorem 13.6.6 | [CP08, CP09, CP19] | cited | `Singularity.localUniformization_three`, statement only (SG0000001F); field `three` | T6 |
-| C3 | $\mathrm{LU}_{\mathrm{cell}}(p, n, 0)$, Theorem 13.7.8 | [KK05, Theorem 1.1], [Cut20, Theorem 1.1] | cited | `Singularity.localUniformization_abhyankar` (SG0000001E) and `Singularity.LocalUniformizationAbhyankarInseparable`, statements only | T6 |
+| C3 | $\mathrm{LU}_{\mathrm{cell}}(p, n, 0)$, Theorem 13.7.8 | [KK05, Theorem 1.1], [Cut20, Theorem 1.1] | cited | `Singularity.localUniformization_abhyankar` (SG0000001E) and `Singularity.LocalUniformizationAbhyankarInseparable`, statements only. Over the algebraically closed fields, Theorem 13.7.5: `Singularity.localUniformizationCellAlgClosed_abhyankar_holds`, proved with no hypothesis; #728 | T6 |
 | C4 | the complete case over an algebraically closed field, Theorem 13.8.2 | [KK09, Theorem 1.5] | cited | `Singularity.LocalUniformizationCompleteCase p`, statement only; field `complete` | T6 |
-| C5 | the reduction to rank one | [NS14, Theorem 1.1], [Tem23, Theorem 2.3.1] | cited; the handbook proof of the step is (R1) | `Singularity.RankOneReductionInDim p n`, proved (`Singularity.T6RankReduction.rankOneReductionInDim_holds`, #735); `Singularity.RankOneReductionOverField k n`, a named hypothesis of the case split until box A7 (#687) | T6 |
+| C5 | the reduction to rank one | [NS14, Theorem 1.1], [Tem23, Theorem 2.3.1] | cited; the handbook proof of the step is (R1) | `Singularity.RankOneReductionInDim p n`, proved (`Singularity.T6RankReduction.rankOneReductionInDim_holds`, #735); `Singularity.RankOneReductionOverField k n`, a named hypothesis of the case split; for $n = 4$ proved from C1, C2 and R1 (`Singularity.T0GroundField.rankOneReductionOverField_four`, #702) | T6 |
 | R1 | arrow (a), Proposition 13.5.5 (Proposition 3.43.8) | this volume | result of this project | `Singularity.T6RankReduction.hasLocalUniformization_of_two_le_ringKrullDim`, proved (#735); the case split on main uses (C5) in its place | T6 |
 | R2 | arrow (b), Corollary 13.4.6 (Lemma 3.43.4) | this volume | result of this project | `Singularity.hasLocalUniformization_of_residueTrdeg_ne_zero`, proved | T6 |
 | R3 | the finitely generated part of the cell $(n - 1, 1)$, Theorem 4.1.1 and Theorem 14.4.2 | Part 4 | result of this project | `Singularity.T1Proof.localUniformizationDefectOneFinitelyGenerated_holds p r`, proved; #509, #667. The property M: `Singularity.T1PropertyM.propertyMDefectOneFinitelyGenerated_holds p r`, proved; #712 | T1 |
-| K2 | the cell $(3, 1)$ with $\Gamma$ not finitely generated, Conjecture 14.4.3 (Conjecture 13.11.2) | Section 2.7 | open for each prime $p$ | `Singularity.LocalUniformizationDefectOneNotFinitelyGenerated p 3`, statement only; field `k2`; #687 | T0; served by T2, T3, T7 |
+| K2 | the cell $(3, 1)$ with $\Gamma$ not finitely generated, Conjecture 14.4.3 (Conjecture 13.11.2) | Section 2.7 | open for each prime $p$ | `Singularity.LocalUniformizationDefectOneNotFinitelyGenerated p 3`, statement only; field `k2`; #687. Equivalent to K2$^{\mathrm{w}}$ (Proposition 14.4.17): `Singularity.T0DefectOne.localUniformizationDefectOneNotFinitelyGenerated_iff_wild`, proved; #702 | T0; served by T2, T3, T7 |
+| K2$^{\mathrm{w}}$ | the wild part of K2: the cell $(3, 1)$ with $\Gamma$ not finitely generated and $e(\Gamma) \le 2$, Lemma 13.9.3, part 3 | Section 13.9 | open for each prime $p$; equivalent to (UP$_3$) by Corollary 7.1.5, a claim | `Singularity.LocalUniformizationWildCorankOne p 3`, statement only; field `k2` of `Singularity.T0GroundField.T0KernelsFourSharp`; #673, #702 | T0; served by T3 |
 | K3 | the cells $(2, 2)$ and $(1, 3)$ outside the complete case, Conjecture 14.4.6 (Conjecture 13.11.4) | Section 2.7 | open for each prime $p$ | `Singularity.LocalUniformizationNotCompleteCell p r s`, statement only; field `k3`; #687 | T0; served by T4, T5, T7, T9 |
 | G | $\mathrm{G}(p) = \mathrm{G}_4(p)$, Definition 14.5.2 (Conjecture 13.11.7) | Remark 3.43.13 | open for each prime $p$ | `Singularity.LocalUniformizationOfAlgClosedFour`, statement only | T0 |
 | $\mathrm{G}^{\mathrm{perf} \to \mathrm{all}}_4$ | the second layer of G, Definition 14.5.2 | Section 14.5 | open | `Singularity.LocalUniformizationOfPerfectFour`, statement only | T0 |
@@ -51,20 +52,21 @@ Table 14.8.1. The ledger of Target T0.
 | $\mathrm{K2}_m$ | the cell $(m - 1, 1)$ with $\Gamma$ not finitely generated, Definition 14.7.1 | Section 14.7 | open for $m \ge 4$ | `Singularity.LocalUniformizationDefectOneNotFinitelyGenerated p (m - 1)`, statement only | T0 |
 | $\mathrm{K3}_m$ | the cells $(r, m - r)$ with $1 \le r \le m - 2$ outside the complete case, Definition 14.7.1 | Section 14.7 | open for $m \ge 4$ | `Singularity.LocalUniformizationNotCompleteCell p r (m - r)`, statement only | T0 |
 | $\mathrm{G}_m$ | the step from algebraically closed fields in dimension $m$, Definition 14.5.2 | Section 14.5 | holds for $m \le 3$; open for $m \ge 4$ | not in Lean for $m \ne 4$ | T0 |
-| $\mathrm{Patch}(p, n)$ | patching in dimension $n$, Definition 14.1.2 | Section 14.1 | open for $n \ge 4$ | planned `Singularity.PatchInDim p n`; #702 | T0 |
-| Thm 14.6.2 | (K2), (K3), (G) and (P) give $\mathrm{Res}(p, 4)$ | Section 14.6 | result of this project with cited input | planned `Singularity.T0Assembly.resolutionDimFourCharP_of_kernels`; #702. Steps 1 to 3: `Singularity.localUniformizationFour_of_cellTable_of_arrows`, proved with named hypotheses | T0 |
-| Thm 14.7.5 | the kernels in each dimension $m \le n$ and $\mathrm{Patch}(p, n)$ give $\mathrm{Res}(p, n)$ | Section 14.7 | result of this project with cited input | planned `Singularity.resolutionInDim_of_kernels`; #702. One step: `Singularity.localUniformizationAlgClosedInDim_of_cells`, proved with named hypotheses | T0 |
+| $\mathrm{Patch}(p, n)$ | patching in dimension $n$, Definition 14.1.2 | Section 14.1 | open for $n \ge 4$ | `Singularity.T0Statements.PatchInDim p n`, statement only; #702 | T0 |
+| Thm 14.6.2 | (K2), (K3), (G) and (P) give $\mathrm{Res}(p, 4)$ | Section 14.6 | result of this project with cited input | `Singularity.T0Assembly.resolutionDimFourCharP_of_kernels`, proved with `Singularity.T0Statements.T0KernelsFour` as named hypothesis; #702. Steps 1 to 3: `Singularity.localUniformizationFour_of_cellTable_of_arrows`, proved with named hypotheses | T0 |
+| Thm 14.1.9 | K2$^{\mathrm{w}}$, (K3), (G) and (P) give $\mathrm{Res}(p, 4)$ | Section 14.1 | result of this project with cited input, given Theorem 13.9.7 | `Singularity.T0GroundField.resolutionDimFourCharP_of_sharpKernels`, proved with `Singularity.T0GroundField.T0KernelsFourSharp` as named hypothesis; #702 | T0 |
+| Thm 14.7.5 | the kernels in each dimension $m \le n$ and $\mathrm{Patch}(p, n)$ give $\mathrm{Res}(p, n)$ | Section 14.7 | result of this project with cited input | `Singularity.T0Assembly.resolutionInDim_of_kernels`, proved with `Singularity.T0Statements.T0KernelsInDim p n` as named hypothesis, whose fields are the cells over each field in place of the kernels; #702. One step: `Singularity.localUniformizationAlgClosedInDim_of_cells`, proved with named hypotheses | T0 |
 | T1 | Theorem 4.1.1 | Part 4 | result of this project | `Singularity.T1Proof.localUniformizationDefectOneFinitelyGenerated_holds`, proved; #509, #667. The property M: `Singularity.T1PropertyM.propertyMDefectOneFinitelyGenerated_holds`, proved; #712 | T1; it is (R3) |
 | T2 | Theorem 5.1.1 | Part 5 | a claim of this project, no outside reading | `Singularity.T2Proof.localUniformizationTameCorankOne_holds` and `Singularity.T2Proof.propertyMTameCorankOne_holds`, proved for a prime $p$; #580, #698. The case $p = 0$: `Singularity.T2CharZero.localUniformizationTameCorankOne_zero` and `Singularity.T2CharZero.propertyMTameCorankOne_zero`, #737, #743, #744 | T2; serves (K2), the tame part |
 | T3 | Theorem 7.1.3 | Parts 6 and 7 | proved under the hypothesis (UP$_3$), which is open | milestone #673 | T3; serves (K2), the wild part |
-| T4 | Theorem 8.1.2 | Part 8 | result of this project; it names no case of K3 | the form with $t_1 \in F$ (Corollary 8.1.3): `Singularity.T4Final.propertyMCompleteFirstLevel_holds`, `Singularity.T4Final.localUniformizationCompleteFirstLevel_holds` and `Singularity.T4Final.henselianRationalCompleteFirstLevel_holds`, proved; #676, #777. The closure form, which contains the completion form (Theorem 8.1.2, parts 3 and 4): `Singularity.T4Final.propertyMCompleteFirstLevelClosure_holds`, `Singularity.T4Final.localUniformizationCompleteFirstLevelClosure_holds` and `Singularity.T4Final.henselianRationalCompleteFirstLevelClosure_holds`, proved; box A4 of #676, tamnd/singularity-lean#768, #777 | T4; serves (K3) |
-| T5 | Definitions 9.1.4 and 9.1.5 | Part 9 | T5-R proved in cells 1 to 3 of Chapter 9 and open in cell 4; T5-HR open | milestone #678 | T5; serves (K3) |
+| T4 | Theorem 8.1.2 | Part 8 | result of this project; it names no case of K3 | the form with $t_1 \in F$ (Corollary 8.1.3): `Singularity.T4Final.propertyMCompleteFirstLevel_holds`, `Singularity.T4Final.localUniformizationCompleteFirstLevel_holds` and `Singularity.T4Final.henselianRationalCompleteFirstLevel_holds`, proved; #676, #777. The closure form, which contains the completion form (Theorem 8.1.2, parts 3 and 4): `Singularity.T4Final.propertyMCompleteFirstLevelClosure_holds`, `Singularity.T4Final.localUniformizationCompleteFirstLevelClosure_holds` and `Singularity.T4Final.henselianRationalCompleteFirstLevelClosure_holds`, proved; box A4 of #676, tamnd/singularity-lean#768, #777. Theorem 3.47.2, part 3, for an immediate extension: `Singularity.T4Final.rationalFieldM_holds`, proved; #777 | T4; serves (K3) |
+| T5 | Definitions 9.1.4 and 9.1.5 | Part 9 | T5-R proved in cells 1 to 3 of Chapter 9 and open in cell 4; T5-HR open | milestone #678. T5-R in the case of transcendental type (Corollary 3.59.11, Theorem 9.3.3): `Singularity.T5Transcendental.propertyMSecondLevelTranscendental_holds`, proved. Theorem 9.4.6: `Singularity.T5PerturbSeparable.descentByPerturbation_holds`, proved. T5-R and T5-HR: not proved | T5; serves (K3) |
 | T6 | Theorem 13.1.7 | Part 13 | result of this project with cited input | `Singularity.localUniformizationFour_of_cellTable_of_arrows`, proved with named hypotheses; #687 | T6; Layer I over an algebraically closed field |
 | T7 | Theorem 11.9.3 | Part 11 | open for $n = 4$; as hard as (K2) and (K3) | milestone #685 | T7; serves (K2) and (K3) |
 | T8 | Conjecture 12.1.1 | Part 12 | open | milestone #686 | T8; serves (P) |
 | T9 | Theorem 10.1.1 | Part 10 | result of this project | `Singularity.T9Assembly.propertyMPseudoLimitStep_holds`, proved; #677, #717; for each index set `Singularity.T9Family.propertyMPseudoLimitStepFamily_holds`, proved; #770 | T9; serves (K3) |
 
-The rows K2, K3, G and P are the four open hypotheses of Theorem 14.6.2. The rows $\mathrm{G}^{\mathrm{perf} \to \mathrm{all}}_4$, $\mathrm{G}^{\mathrm{ac} \to \mathrm{perf}}_4$ and $\mathrm{D}^{\mathrm{c}}_4$ are forms of G (Proposition 14.5.4 and Proposition 14.5.14). The row $\mathrm{P}^{\mathrm{ac}}$ is the form of P over algebraically closed fields (Theorem 14.6.10). The rows with an index $m$ or $n$ are those of Section 14.7.
+The rows K2, K3, G and P are the four open hypotheses of Theorem 14.6.2. The rows K2$^{\mathrm{w}}$, K3, G and P are the four open hypotheses of Theorem 14.1.9. The rows $\mathrm{G}^{\mathrm{perf} \to \mathrm{all}}_4$, $\mathrm{G}^{\mathrm{ac} \to \mathrm{perf}}_4$ and $\mathrm{D}^{\mathrm{c}}_4$ are forms of G (Proposition 14.5.4 and Proposition 14.5.14). The row $\mathrm{P}^{\mathrm{ac}}$ is the form of P over algebraically closed fields (Theorem 14.6.10). The rows with an index $m$ or $n$ are those of Section 14.7.
 
 ### Completeness of the ledger
 
@@ -109,9 +111,9 @@ Node: SG00000007 · Lean: `Singularity.ResolutionDimFourCharP` (the statement on
 
 Node: SG0000001H · Lean: `Singularity.LocalUniformizationFour` (the statement only)
 
-Status: elementary, given the declarations named in the proof. The composite is not checked by Lean: it is the planned theorem of tamnd/singularity-lean#702. Hypotheses 1 to 4 have the open parts K2, K3, G and P, so the proposition does not prove `Singularity.ResolutionDimFourCharP`. Hypothesis 2 is not open: it follows from the fields `two` and `three` of hypothesis 1 by `Singularity.T6RankReduction.hasLocalUniformization_of_ringKrullDim_eq_one_imp` (tamnd/singularity-lean#735), and box A7 of tamnd/singularity-lean#687 is to drop it.
+Status: elementary, given the declarations named in the proof. Hypotheses 1 to 4 have the open parts K2, K3, G and P, so the proposition does not prove `Singularity.ResolutionDimFourCharP`. Hypothesis 2 is not open: it follows from the fields `two` and `three` of hypothesis 1 by `Singularity.T0GroundField.rankOneReductionOverField_four` (tamnd/singularity-lean#702), which uses `Singularity.T6RankReduction.hasLocalUniformization_of_ringKrullDim_eq_one_imp` (tamnd/singularity-lean#735).
 
-Lean: the planned `Singularity.T0Assembly.resolutionDimFourCharP_of_kernels` (tamnd/singularity-lean#702). Each declaration of the proof is on main.
+Lean: each declaration of the proof is on main. The proposition without hypothesis 2 is the composite of two proved declarations: `Singularity.T0GroundField.T0KernelsFourSharp.of_cellTable` takes hypotheses 1, 3 and 4 and gives `Singularity.T0GroundField.T0KernelsFourSharp`, and `Singularity.T0GroundField.resolutionDimFourCharP_of_sharpKernels` gives `Singularity.ResolutionDimFourCharP` (tamnd/singularity-lean#702). This composite is not one named theorem.
 
 *Proof.* Let $h$ be hypothesis 1, $h_{\mathrm{red}}$ hypothesis 2, $h_G$ hypothesis 3 and $h_P$ hypothesis 4.
 
@@ -123,16 +125,39 @@ Patching. Let $p$ be a prime. For $m \le 4$, either $m < 4$, and `Singularity.lo
 
 ### The Lean form
 
-The Lean form of the main theorem of this chapter is in progress in tamnd/singularity-lean#702. The planned declarations are these. None of them is on main.
+The Lean form of the main theorem of this chapter is on main (tamnd/singularity-lean#702). The declarations of the assembly are these. Each theorem is proved, with the structure that it names as its only hypothesis. No field of a structure with an open state is proved, so no theorem of this list proves `Singularity.ResolutionDimFourCharP`.
 
-- `Singularity.T0KernelsFour`: a structure that collects the open statements of dimension 4, the rows K2, K3, G and P, as its fields. Its exact fields are fixed in #702.
-- `Singularity.T0Assembly.resolutionDimFourCharP_of_kernels`: from `Singularity.T0KernelsFour` and the cited statements, `Singularity.ResolutionDimFourCharP`. It is Theorem 14.6.2 for each prime, and Proposition 14.8.4 is its proof on paper.
-- `Singularity.resolutionInDim_of_kernels`: Theorem 14.7.5, from the rows $\mathrm{K2}_m$, $\mathrm{K3}_m$ and $\mathrm{G}_m$ for $4 \le m \le n$ and $\mathrm{Patch}(p, n)$, the conclusion `Singularity.ResolutionInDim p n`. It needs the planned statement `Singularity.PatchInDim p n` and the form of $\mathrm{G}_m$ for each $m$.
+- `Singularity.T0Statements.PatchInDim p n`: $\mathrm{Patch}(p, n)$, the statement only. `Singularity.T0Statements.resolution_of_localUniformization_four_iff` proves that P for each prime is $\mathrm{Patch}(p, 4)$ for each prime $p$.
+- `Singularity.T0Statements.T0KernelsFour`: a structure with the fields `twoDim` (C1), `threeDim` (C2), `rankOne` (the reduction to rank one in transcendence degree 4), `cell40`, `cell31`, `cell22` and `cell13` (the four cells of dimension 4 over each field), and `patch` (P). Each field of a cell contains the step G for that cell. `Singularity.T0Statements.t0KernelsFour_iff` proves that the structure is equivalent to C1, C2, $\mathrm{LU}(p, 4)$ for each prime $p$ and P, and `Singularity.T0Statements.T0KernelsFour.of_layers` is Proposition 14.1.4 from $\mathrm{LU}(p, 4)$.
+- `Singularity.T0Assembly.resolutionDimFourCharP_of_kernels`: Theorem 14.6.2 for each prime, from `Singularity.T0Statements.T0KernelsFour`.
+- `Singularity.T0Statements.T0KernelsInDim p n` and `Singularity.T0Assembly.resolutionInDim_of_kernels`: Theorem 14.7.5 in the form with the cells over each field (Section 14.7, Exercise 5). The induction of Theorem 14.3.7 is `Singularity.T0Induction.localUniformizationInDim_le_of_cells`.
+- The consequences: `Singularity.T0Assembly.regularAlterationInDimFour_of_kernels` (Corollary 14.6.5) and `Singularity.T0Assembly.purelyInseparableHypersurfaceResolution_four_of_kernels` (Corollary 14.6.7).
 
-The parts on main are these.
+The sharp form of Theorem 14.1.9 is in the module `T0GroundField`. Its structure `Singularity.T0GroundField.T0KernelsFourSharp` has the fields below.
+
+| Field | Statement | Row | State |
+|---|---|---|---|
+| `twoDim` | `Singularity.LocalUniformizationTrdegTwo` | C1 | cited |
+| `threeDim` | `Singularity.localUniformization_three` | C2 | cited |
+| `k2` | `Singularity.LocalUniformizationWildCorankOne p 3` for each prime $p$ | K2$^{\mathrm{w}}$ | open |
+| `cell22` | `Singularity.LocalUniformizationCellAlgClosed p 2 2` for each prime $p$ | C4 and K3 | open |
+| `cell13` | `Singularity.LocalUniformizationCellAlgClosed p 1 3` for each prime $p$ | C4 and K3 | open |
+| `ground` | `Singularity.LocalUniformizationOfAlgClosedFour` | G | open |
+| `patch` | `Singularity.resolution_of_localUniformization_four` | P | open |
+
+The structure has no field for the rows C3, C5, R1, R3 or for the tame part of K2, because Lean proves them: `Singularity.localUniformizationCellAlgClosed_abhyankar_holds` (Theorem 13.7.5), `Singularity.T0GroundField.rankOneReductionOverField_four`, `Singularity.T0DefectOne.hasLocalUniformization_of_finite` (Target T1) and `Singularity.T2Proof.localUniformizationTameCorankOne_holds` (Theorem 13.9.7). It has fields for the cells $(2, 2)$ and $(1, 3)$ in place of K3, because Lean has no proof of row C4. The declarations of the sharp form are these, each proved with the hypotheses that it names.
+
+- `Singularity.T0GroundField.resolutionDimFourCharP_of_sharpKernels`: Theorem 14.1.9 for each prime.
+- `Singularity.T0GroundField.t0KernelsFourSharp_iff`: the two structures are equivalent. The two directions are `Singularity.T0GroundField.T0KernelsFourSharp.toKernelsFour` and `Singularity.T0GroundField.T0KernelsFourSharp.of_kernelsFour`. `Singularity.T0GroundField.T0KernelsFourSharp.of_cellTable` derives the structure from `Singularity.T6CellTableFour`, G and P.
+- `Singularity.T0GroundField.localUniformizationAlgClosedInDim_four_of_kernels`: Theorem 14.4.16. Its cell step is `Singularity.T0GroundField.localUniformizationCellAlgClosed_four_of_kernels`.
+- `Singularity.T0GroundField.localUniformizationInDim_iff_algClosed_and_ground`: Proposition 14.5.4, part 1.
+- `Singularity.T0GroundField.localUniformizationCell_of_algClosedInDim_of_ground` and `Singularity.T0GroundField.localUniformizationCell_four_of_kernels`: Corollary 14.5.23.
+- In the module `T0DefectOne`: `Singularity.T0DefectOne.localUniformizationCellAlgClosed_defectOne_iff` (Proposition 14.4.4), `Singularity.T0DefectOne.localUniformizationDefectOneNotFinitelyGenerated_iff_wild` (Proposition 14.4.17) and `Singularity.T0DefectOne.localUniformizationCellAlgClosed_defectOne_iff_wild` (the cell $(3, 1)$ is equivalent to K2$^{\mathrm{w}}$).
+
+The parts on main that the assembly uses are these.
 
 - The statements of the problem and of the two layers: `Singularity.ResolutionDimFourCharP`, `Singularity.ResolutionInDim`, `Singularity.LocalUniformizationInDim`, `Singularity.LocalUniformizationFour` and `Singularity.resolution_of_localUniformization_four`.
-- The cells and the kernels: `Singularity.LocalUniformizationCell`, `Singularity.LocalUniformizationCellAlgClosed`, `Singularity.LocalUniformizationDefectOneNotFinitelyGenerated`, `Singularity.LocalUniformizationNotCompleteCell`, `Singularity.LocalUniformizationCompleteCase` and the structure `Singularity.T6CellTableFour` (#687).
+- The cells and the kernels: `Singularity.LocalUniformizationCell`, `Singularity.LocalUniformizationCellAlgClosed`, `Singularity.LocalUniformizationDefectOneNotFinitelyGenerated`, `Singularity.LocalUniformizationWildCorankOne`, `Singularity.LocalUniformizationNotCompleteCell`, `Singularity.LocalUniformizationCompleteCase` and the structure `Singularity.T6CellTableFour` (#687).
 - The ground field: `Singularity.LocalUniformizationOfAlgClosedFour` and `Singularity.LocalUniformizationOfPerfectFour`.
 - The reduction to rank one: `Singularity.T6RankReduction.hasLocalUniformization_of_two_le_ringKrullDim` (R1) and `Singularity.T6RankReduction.rankOneReductionInDim_holds`, proved (#735).
 - Target T1: `Singularity.T1Proof.localUniformizationDefectOneFinitelyGenerated_holds`, proved (#667). The property M of Target T1: the statements `Singularity.PropertyMDefectOneFinitelyGenerated` and `Singularity.PropertyMDefectOneFinitelyGeneratedFour`, with the proofs `Singularity.T1PropertyM.propertyMDefectOneFinitelyGenerated_holds` and `Singularity.T1PropertyM.propertyMDefectOneFinitelyGeneratedFour_holds`, for each prime $p$ (#712). The proof of Theorem 14.6.2 does not use the property M.
@@ -143,7 +168,7 @@ Node: SG00000006 · Lean: `Singularity.ResolutionInDim` (the statement only)
 
 Node: SG0000001J · Lean: `Singularity.resolution_of_localUniformization_four` (the statement only)
 
-When #702 is merged, the planned declarations become rows of the table with the state *proved with named hypotheses*. The four open rows keep the state *statement only* until a proof of them exists.
+The open rows keep the state *statement only* until a proof of them exists. In Lean, the fields `k2`, `cell22`, `cell13`, `ground` and `patch` of the sharp structure are the open part of Target T0.
 
 ### Examples
 
@@ -151,13 +176,17 @@ When #702 is merged, the planned declarations become rows of the table with the 
 
 Status: elementary.
 
-**Example 14.8.6 (a row with different states on paper and in Lean).** The row R1 is a result of this project on paper, and it is proved in Lean (tamnd/singularity-lean#735). But the case split on main uses the cited statement (C5) over one field in its place, as a named hypothesis. So the Lean proof of Proposition 14.8.4 has hypothesis 2, and the paper proof of Theorem 14.6.2 does not. Hypothesis 2 follows from hypothesis 1 and row R1 in Lean, and box A7 of tamnd/singularity-lean#687 is to drop it. The two proofs have the same open rows.
+**Example 14.8.6 (a row with different states on paper and in Lean).** The row R1 is a result of this project on paper, and it is proved in Lean (tamnd/singularity-lean#735). But the case split on main uses the cited statement (C5) over one field in its place, as a named hypothesis. So Proposition 14.8.4 has hypothesis 2, and the paper proof of Theorem 14.6.2 does not. Hypothesis 2 follows from hypothesis 1 and row R1 in Lean (`Singularity.T0GroundField.rankOneReductionOverField_four`), and the sharp structure of Theorem 14.1.9 has no field for it. The two proofs have the same open rows.
 
 Status: elementary.
 
 **Example 14.8.7 (the rows of dimension 5).** For $n = 5$, Theorem 14.7.5 uses the rows $\mathrm{K2}_4 = $ K2, $\mathrm{K3}_4 = $ K3, $\mathrm{G}_4 = $ G, $\mathrm{K2}_5$, $\mathrm{K3}_5$, $\mathrm{G}_5$ and $\mathrm{Patch}(p, 5)$, and not the row P. In Lean, $\mathrm{K2}_5$ is `Singularity.LocalUniformizationDefectOneNotFinitelyGenerated p 4` and $\mathrm{K3}_5$ is `Singularity.LocalUniformizationNotCompleteCell p r (5 - r)` for $r = 1, 2, 3$, statements only. $\mathrm{G}_5$ and $\mathrm{Patch}(p, 5)$ are not in Lean.
 
 Status: elementary.
+
+**Example 14.8.8 (reading the row K2$^{\mathrm{w}}$).** The row K2$^{\mathrm{w}}$ says: the statement is the wild part of K2 of Lemma 13.9.3, part 3; it is open for each prime $p$; in Lean it is `Singularity.LocalUniformizationWildCorankOne p 3`, a definition of a proposition, and the field `k2` of `Singularity.T0GroundField.T0KernelsFourSharp`; Target T3 serves it. Example 13.9.12 gives a field in the wild part for which local uniformization holds, so the row is not empty and has no known counterexample. By Proposition 14.4.17 the row K2 holds if and only if the row K2$^{\mathrm{w}}$ holds, given Theorem 13.9.7. So a proof of K2$^{\mathrm{w}}$ is what remains of K2, and by Corollary 7.1.5 it is equivalent to (UP$_3$).
+
+Status: elementary, given Proposition 14.4.17 and Corollary 7.1.5 with their status.
 
 ### Exercises
 
@@ -172,14 +201,15 @@ Status: elementary.
 
 - It does not prove any of the open rows of Table 14.8.1, and it does not prove $\mathrm{Res}(p, 4)$ or $\mathrm{Res}(p, n)$ for $n \ge 4$ and any prime $p$.
 - It does not check the Lean states by running Lean. The states are those recorded in the declarations on main and in the issues.
-- It does not record the Lean state of Targets T3 to T5, T7 and T8 beyond their milestones. For Target T2 it records the Lean theorems of #698 for a prime $p$ and of #744 for $p = 0$.
+- It does not record the Lean state of Targets T3, T7 and T8 beyond their milestones, or of Target T5 beyond its proved parts. For Target T2 it records the Lean theorems of #698 for a prime $p$ and of #744 for $p = 0$.
 
 ### Status
 
 - Definition 14.8.1 is a definition. Table 14.8.1 records the states of the other sections, and it adds no claim.
 - Proposition 14.8.2 and Corollary 14.8.3 are elementary.
-- Proposition 14.8.4 is elementary on paper. Its Lean form is planned in tamnd/singularity-lean#702.
-- Examples 14.8.5 to 14.8.7 add no claim.
+- Proposition 14.8.4 is elementary on paper. Without hypothesis 2 it is a composite of two declarations proved in Lean (tamnd/singularity-lean#702).
+- Examples 14.8.5 to 14.8.8 add no claim.
+- The rows K2$^{\mathrm{w}}$ and Thm 14.1.9 and the table of the fields of `Singularity.T0GroundField.T0KernelsFourSharp` record tamnd/singularity-lean#702 (release 0.8.4). They do not change the open rows: Target T0 has four open hypotheses in each form.
 - Rows R3 and T1 record the Lean proof of the property M of Target T1 (tamnd/singularity-lean#712, release 0.5.3). No reader outside the project has checked it.
 - Target T0 is open for each prime $p$.
 

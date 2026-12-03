@@ -63,7 +63,7 @@ Lean: `Singularity.LocalUniformizationAlgClosedInDim.of_localUniformizationInDim
 
 Status: elementary, given Theorem 13.6.6 for part 3.
 
-Lean: part 1 for $n = 4$ is the composite of `Singularity.LocalUniformizationAlgClosedInDim.of_localUniformizationInDim` with the application of `Singularity.LocalUniformizationOfAlgClosedFour`. The proposition itself is not in Lean.
+Lean: part 1 is `Singularity.T0GroundField.localUniformizationInDim_iff_algClosed_and_ground`, for each $n$, with $\mathrm{G}_n(p)$ written out as an implication. It is proved. Parts 2 and 3 are not in Lean.
 
 *Proof.* 1. Assume $\mathrm{LU}(p, n)$. Lemma 14.5.3 gives $\mathrm{LU}^{\mathrm{ac}}(p, n)$. The conclusion of $\mathrm{G}_n(p)$ holds, so $\mathrm{G}_n(p)$ holds. Conversely, $\mathrm{G}_n(p)$ applied to $\mathrm{LU}^{\mathrm{ac}}(p, n)$ gives $\mathrm{LU}(p, n)$.
 
@@ -253,6 +253,16 @@ Status: elementary.
 
 Status: elementary.
 
+### The cells over each field
+
+**Corollary 14.5.23 (each cell over each field from the algebraically closed case and G).** Let $p$ be a prime, let $r \ge 1$ and $s \ge 0$, and let $n = r + s$. If $\mathrm{LU}^{\mathrm{ac}}(p, n)$ and $\mathrm{G}_n(p)$ hold, then $\mathrm{LU}_{\mathrm{cell}}(p, r, s)$ holds.
+
+Status: elementary. For $n = 4$ the two hypotheses are open: by Theorem 14.4.16, $\mathrm{LU}^{\mathrm{ac}}(p, 4)$ follows from the wild part of K2 and from K3, and $\mathrm{G}(p)$ is open.
+
+Lean: `Singularity.T0GroundField.localUniformizationCell_of_algClosedInDim_of_ground`, proved. For $n = 4$, `Singularity.T0GroundField.localUniformizationCell_four_of_kernels` puts it together with Theorem 14.4.16: the hypotheses of Theorem 14.4.16 in Lean and $\mathrm{G}(p)$ give each cell $(r, 4 - r)$ over each field of characteristic $p$.
+
+*Proof.* By Proposition 14.5.4, part 1, $\mathrm{LU}(p, n)$ holds. By Lemma 14.5.3, part 2, $\mathrm{LU}(p, r + s)$ gives $\mathrm{LU}_{\mathrm{cell}}(p, r, s)$. $\square$
+
 ### Exercises
 
 1. Let $F'/F$ be algebraic and let $\nu'$ extend $\nu$. Show that $\Delta' \mapsto \Delta' \cap \Gamma$ is a bijection from the convex subgroups of $\Gamma'$ to those of $\Gamma$. Deduce that $\nu$ and $\nu'$ have the same rank, and compare with Lemma 14.5.9, part 4.
@@ -275,6 +285,7 @@ Status: elementary.
 - Lemmas 14.5.3, 14.5.7, 14.5.9, 14.5.11 and 14.5.15, Corollaries 14.5.8 and 14.5.10, and Propositions 14.5.4, 14.5.12, 14.5.14 and 14.5.16 are elementary, given the classical results they cite. They are proved here in full. We do not claim them as new.
 - Proposition 14.5.18 is a consequence of Proposition 13.11.8, with the status of its cited input.
 - Remarks 14.5.5, 14.5.6 and 14.5.17 and Examples 14.5.19 to 14.5.22 add no claim beyond the cited results.
+- Corollary 14.5.23 is elementary. It is proved in Lean. For $n = 4$ its hypotheses are open.
 
 ### Notes and references
 

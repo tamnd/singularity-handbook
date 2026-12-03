@@ -57,7 +57,7 @@ The morphism $\pi$ is proper, so it is separated and of finite type. The variety
 
 Status: elementary, given Lemma 13.6.4 (Volume 5, Proposition 1.4.5) and Theorem 13.2.7. Definition 2.7.1 states the idea in one sentence. We give the full proof.
 
-Lean: the last step is `Singularity.hasLocalUniformization_of_affineResolution` (Lemma 13.6.4). The whole statement is part of the planned lemma of Proposition 14.1.4, and the Lean form is in progress (tamnd/singularity-lean#702).
+Lean: the last step is `Singularity.hasLocalUniformization_of_affineResolution` (Lemma 13.6.4). The whole statement is not in Lean. The Lean form of Proposition 14.1.4, `Singularity.T0Statements.T0KernelsFour.of_layers`, starts from $\mathrm{LU}(p, 4)$, so it does not need this statement.
 
 *Proof.* Let $m \le n$, let $k$ be a field of characteristic $p$, and let $F/k$ be a function field of transcendence degree $m$. We check the hypothesis of Lemma 13.6.4: for each affine model $C$ of $F/k$ there is a regular integral scheme $X'$ with a proper birational morphism $X' \to \operatorname{Spec} C$.
 
@@ -71,7 +71,7 @@ We recall why Lemma 13.6.4 holds, since it is the step that turns a resolution i
 
 Status: a step of logic, given Proposition 14.2.4.
 
-Lean: for $n = 4$ the direction from the two layers to $\mathrm{Res}(p, 4)$ is the application of `Singularity.resolution_of_localUniformization_four` to its premise. The form for each $n$, with the planned statement `Singularity.PatchInDim p n`, is not on main: the Lean form is in progress (tamnd/singularity-lean#702).
+Lean: for $n = 4$ the direction from the two layers to $\mathrm{Res}(p, 4)$ is the application of `Singularity.resolution_of_localUniformization_four` to its premise. For each $n$, $\mathrm{Patch}(p, n)$ is `Singularity.T0Statements.PatchInDim p n`, the statement only, and `Singularity.T0Assembly.resolutionInDim_of_kernels` applies it to its premise (tamnd/singularity-lean#702). The converse direction is not in Lean, because Proposition 14.2.4 is not in Lean.
 
 *Proof.* Assume Layer I in dimension $n$ and $\mathrm{Patch}(p, n)$. Layer I is the premise of $\mathrm{Patch}(p, n)$, so $\mathrm{Res}(p, n)$ holds. Conversely, assume $\mathrm{Res}(p, n)$. By Proposition 14.2.4, $\mathrm{LU}(p, m)$ holds for each $m \le n$, which is Layer I. The conclusion of $\mathrm{Patch}(p, n)$ is $\mathrm{Res}(p, n)$, which holds, so $\mathrm{Patch}(p, n)$ holds. $\square$
 
@@ -150,7 +150,7 @@ Status: elementary.
 
 - Definition 14.2.1 restates Definitions 12.2.1, 12.2.2, 12.2.14 and 12.4.1.
 - Proposition 14.2.2 is Theorem 1.3.1. It is proved in the handbook and in Lean.
-- Lemma 14.2.3, Proposition 14.2.4 and Proposition 14.2.5 are elementary, and the section proves them in full. Lemma 14.2.3 is not in Lean. The Lean forms of Propositions 14.2.4 and 14.2.5 are in progress (tamnd/singularity-lean#702).
+- Lemma 14.2.3, Proposition 14.2.4 and Proposition 14.2.5 are elementary, and the section proves them in full. Lemma 14.2.3 is not in Lean. Proposition 14.2.4 is not in Lean. The direction of Proposition 14.2.5 from the two layers to $\mathrm{Res}(p, n)$ is in Lean, and the converse is not.
 - Proposition 14.2.6 is cited for $n = 2$ and $n = 3$.
 - Proposition 14.2.7 is elementary, given Lemma 14.2.3 and Theorem 2.1.4.
 - Remark 14.2.8 adds no claim. The steps it lists are open.

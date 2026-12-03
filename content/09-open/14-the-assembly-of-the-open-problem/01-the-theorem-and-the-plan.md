@@ -40,7 +40,7 @@ Node: SG0000001H · Lean: `Singularity.LocalUniformizationFour` (the statement o
 
 Node: SG0000001J · Lean: `Singularity.resolution_of_localUniformization_four` (the statement only)
 
-Lean: `Singularity.LocalUniformizationFour` is $\mathrm{LU}(p, 4)$ for each prime $p$, and `Singularity.resolution_of_localUniformization_four` is $\mathrm{P}(p)$ for each prime $p$. The form $\mathrm{Patch}(p, n)$ for each $n$, with the planned name `Singularity.PatchInDim p n`, is not on main: the Lean form is in progress (tamnd/singularity-lean#702).
+Lean: `Singularity.LocalUniformizationFour` is $\mathrm{LU}(p, 4)$ for each prime $p$, and `Singularity.resolution_of_localUniformization_four` is $\mathrm{P}(p)$ for each prime $p$. The form $\mathrm{Patch}(p, n)$ for each $n$ is `Singularity.T0Statements.PatchInDim p n`, the statement only (tamnd/singularity-lean#702). `Singularity.T0Statements.resolution_of_localUniformization_four_iff` proves that `Singularity.resolution_of_localUniformization_four` is $\mathrm{Patch}(p, 4)$ for each prime $p$.
 
 Layer I in dimension $n$ is a statement on valuations, one at a time. Layer II is the step from the local statement to one global model. Definition 2.7.1 and Definition 12.1.2 give the same two layers over one field, with a regular modification in place of a resolution in Layer II. Proposition 14.2.5 proves that $\mathrm{Res}(p, n)$ is equivalent to the two layers together. So the split into layers does not make the problem smaller. It names the two halves of the problem.
 
@@ -54,9 +54,9 @@ The cited theorems are these.
 
 - (C1) The theorem of Lipman: $\mathrm{LU}(p, 2)$ holds (Theorem 13.6.5, from [Lip78] through Lemma 13.6.4). Lean: `Singularity.LocalUniformizationTrdegTwo`, the statement only.
 - (C2) The theorem of Cossart and Piltant: $\mathrm{LU}(p, m)$ holds for each $m \le 3$ (Theorem 13.6.6, from [CP08, CP09, CP19]). Lean: `Singularity.localUniformization_three`, the statement only (node SG0000001F). The cases $m = 0$ and $m = 1$ are elementary (Lemma 13.6.1 and Proposition 13.6.2), and they are proved in Lean.
-- (C3) The theorem of Knaf and Kuhlmann on Abhyankar valuations: $\mathrm{LU}_{\mathrm{cell}}(p, n, 0)$ holds for each $n \ge 1$ ([KK05, Theorem 1.1] over a perfect field, Corollary 13.7.7; [Cut20, Theorem 1.1] over each field, Theorem 13.7.8). Over an algebraically closed field, Theorem 13.7.5 gives a proof of this project. Lean: `Singularity.localUniformization_abhyankar`, the statement only (node SG0000001E).
+- (C3) The theorem of Knaf and Kuhlmann on Abhyankar valuations: $\mathrm{LU}_{\mathrm{cell}}(p, n, 0)$ holds for each $n \ge 1$ ([KK05, Theorem 1.1] over a perfect field, Corollary 13.7.7; [Cut20, Theorem 1.1] over each field, Theorem 13.7.8). Over an algebraically closed field, Theorem 13.7.5 gives a proof of this project. Lean: `Singularity.localUniformization_abhyankar`, the statement only (node SG0000001E). Theorem 13.7.5 is `Singularity.localUniformizationCellAlgClosed_abhyankar_holds`, proved for each prime $p$ with no hypothesis (tamnd/singularity-lean#728).
 - (C4) The theorem of Knaf and Kuhlmann on the complete case: over an algebraically closed field, a valuation in the complete case has local uniformization ([KK09, Theorem 1.5], Theorem 13.8.2 and Theorem 13.8.5). Lean: `Singularity.LocalUniformizationCompleteCase p`, the statement only.
-- (C5) The reduction to rank one of Novacoski and Spivakovsky [NS14, Theorem 1.1]. It is a variant of (R1). Its Lean statements are `Singularity.RankOneReductionInDim p n`, over all fields of characteristic $p$, and `Singularity.RankOneReductionOverField k n`, over one field $k$. Lean proves the first for each $p$ and $n$ (tamnd/singularity-lean#735). The theorems of the case split over the algebraically closed fields take the second as a named hypothesis, until box A7 of tamnd/singularity-lean#687. The handbook proof of the same step is (R1). Temkin gives another form [Tem23, Theorem 2.3.1].
+- (C5) The reduction to rank one of Novacoski and Spivakovsky [NS14, Theorem 1.1]. It is a variant of (R1). Its Lean statements are `Singularity.RankOneReductionInDim p n`, over all fields of characteristic $p$, and `Singularity.RankOneReductionOverField k n`, over one field $k$. Lean proves the first for each $p$ and $n$ (tamnd/singularity-lean#735). The theorems of the case split over the algebraically closed fields take the second as a named hypothesis. For $n = 4$, `Singularity.T0GroundField.rankOneReductionOverField_four` proves the second over each field of characteristic $p$ from (C1), (C2) and the Lean proof of (R1). So the Lean form of Theorem 14.1.9 has no hypothesis for this step. The handbook proof of the same step is (R1). Temkin gives another form [Tem23, Theorem 2.3.1].
 
 The results of this project are these. Each has a written proof in the handbook. None is in a journal, and no outside expert has read them.
 
@@ -66,7 +66,7 @@ The results of this project are these. Each has a written proof in the handbook.
 
 The open statements are these. Each is open for each prime $p$.
 
-- (K2) Kernel K2: Conjecture 13.11.2 (Conjecture 2.7.11) for each algebraically closed field of characteristic $p$. It is the part of the cell $(3, 1)$ with a value group that is not finitely generated. Lean: `Singularity.LocalUniformizationDefectOneNotFinitelyGenerated p 3`, the statement only.
+- (K2) Kernel K2: Conjecture 13.11.2 (Conjecture 2.7.11) for each algebraically closed field of characteristic $p$. It is the part of the cell $(3, 1)$ with a value group that is not finitely generated. Lean: `Singularity.LocalUniformizationDefectOneNotFinitelyGenerated p 3`, the statement only. Given Theorem 13.9.7, (K2) is equivalent to its wild part (Proposition 14.4.17), and Theorem 14.1.9 takes only the wild part as a hypothesis.
 - (K3) Kernel K3: Conjecture 13.11.4 (Conjecture 2.7.12) for each algebraically closed field of characteristic $p$. It is the part of the cells $(2, 2)$ and $(1, 3)$ outside the complete case. Lean: `Singularity.LocalUniformizationNotCompleteCell p r s` for $(r, s) = (2, 2)$ and $(1, 3)$, the statement only.
 - (G) The step from algebraically closed fields, $\mathrm{G}(p)$: Conjecture 13.11.7 (Definition 13.10.5). If each valuation of each function field of transcendence degree 4 over each algebraically closed field of characteristic $p$ has local uniformization, then $\mathrm{LU}(p, 4)$ holds. Lean: `Singularity.LocalUniformizationOfAlgClosedFour`, the statement only, for each prime at the same time.
 - (P) The patching statement $\mathrm{P}(p)$ of Definition 14.1.2: Conjecture 13.11.11 (Conjecture 2.7.13). Lean: `Singularity.resolution_of_localUniformization_four`, the statement only, for each prime at the same time.
@@ -79,7 +79,7 @@ The targets of this volume serve the list as follows. Target T1 is (R3), and it 
 | T2 | 5 | Theorem 5.1.1 | (K2), the tame part | a claim of this project, no outside reading | #580, proved in Lean for a prime $p$ in #698 and for the characteristic $0$ in #744 |
 | T3 | 6, 7 | Theorem 7.1.3 | (K2), the wild part | proved under the hypothesis (UP$_3$), which is open | #673 |
 | T4 | 8 | Theorem 8.1.2 | (K3), fields in the completion of the first level | result of this project; it names no case of K3 | #676, the form with $t_1 \in F$ proved in #777; the closure form, which contains the completion form, proved in tamnd/singularity-lean#768 and #777 |
-| T5 | 9 | Definitions 9.1.4 and 9.1.5 | (K3), the closure of the second level | T5-R proved in cells 1 to 3 of Chapter 9 and open in cell 4; T5-HR open | #678 |
+| T5 | 9 | Definitions 9.1.4 and 9.1.5 | (K3), the closure of the second level | T5-R proved in cells 1 to 3 of Chapter 9 and open in cell 4; T5-HR open | #678; T5-R in the case of transcendental type and Theorem 9.4.6 proved |
 | T6 | 13 | Theorem 13.1.7 | Layer I over an algebraically closed field, from (K2) and (K3) | result of this project with cited input | #687 |
 | T7 | 11 | Theorem 11.9.3 | (K2) and (K3), one step of degree $p$ | open for $n = 4$; as hard as (K2) and (K3) | #685 |
 | T8 | 12 | Conjecture 12.1.1 | (P), one integral variety | open | #686 |
@@ -93,7 +93,7 @@ The Lean milestones are in the repository tamnd/singularity-lean. Section 14.4 g
 
 Status: a result of this project with cited input. The cited input is (C1) to (C4). The results of this project that it uses are (R1), (R2) and (R3). They have written proofs, they are not in a journal, and no outside expert has read them. The four hypotheses are open for each prime $p$. So the theorem does not prove $\mathrm{Res}(p, 4)$ for any prime $p$.
 
-Lean: the Lean form is in progress (tamnd/singularity-lean#702). Its planned name is `Singularity.T0Assembly.resolutionDimFourCharP_of_kernels`, with the structure `Singularity.T0KernelsFour` of the named statements as its only hypothesis. On main, Step 2 of the proof below is `Singularity.localUniformizationAlgClosedFour_of_cellTable_of_arrows`, and Steps 2 and 3 together are `Singularity.localUniformizationFour_of_cellTable_of_arrows`. Both are proved, with (K2), (K3), (G) and the reduction to rank one as named hypotheses.
+Lean: `Singularity.T0Assembly.resolutionDimFourCharP_of_kernels`, for all primes at the same time. It is proved (tamnd/singularity-lean#702), with the structure `Singularity.T0Statements.T0KernelsFour` as its only hypothesis. The fields of this structure do not follow the list term by term. They are (C1), (C2), the reduction to rank one in transcendence degree 4, the four cells of dimension 4 over each field of characteristic $p$, and (P). So each field of a cell contains the cited part of the cell, its kernel and the step G for that cell. `Singularity.T0Statements.t0KernelsFour_iff` proves that the structure is equivalent to (C1), (C2), $\mathrm{LU}(p, 4)$ for each prime $p$, and (P). The Lean form of Theorem 14.1.9 has one field for each open statement. Also on main, Step 2 of the proof below is `Singularity.localUniformizationAlgClosedFour_of_cellTable_of_arrows`, and Steps 2 and 3 together are `Singularity.localUniformizationFour_of_cellTable_of_arrows`. Both are proved, with (K2), (K3), (G) and the reduction to rank one as named hypotheses.
 
 *Proof.* Step 1. By (C1) and (C2), $\mathrm{LU}(p, m)$ holds for each $m \le 3$ (Proposition 14.3.5).
 
@@ -103,13 +103,13 @@ Step 3. Step 2 holds for each algebraically closed field $k$ of characteristic $
 
 Step 4. Steps 1 and 3 give $\mathrm{LU}(p, m)$ for each $m \le 4$. This is the premise of $\mathrm{P}(p)$. So $\mathrm{P}(p)$ gives $\mathrm{Res}(p, 4)$. $\square$
 
-The proof is short, because the hard parts are in the hypotheses and in the cited statements. Sections 14.2 to 14.4 prove the steps between them in full. Section 14.6 will collect the proof with all its references, and it will derive the consequences. If the hypotheses hold for each prime $p$, then Theorem 14.1.3 gives Conjecture 14.1.1 for each prime $p$, which is `Singularity.ResolutionDimFourCharP`.
+The proof is short, because the hard parts are in the hypotheses and in the cited statements. Sections 14.2 to 14.4 prove the steps between them in full. Section 14.6 collects the proof with all its references, and it derives the consequences. If the hypotheses hold for each prime $p$, then Theorem 14.1.3 gives Conjecture 14.1.1 for each prime $p$, which is `Singularity.ResolutionDimFourCharP`.
 
 **Proposition 14.1.4 (the list is not stronger than Target T0).** Let $p$ be a prime, and assume $\mathrm{Res}(p, 4)$. Then (K2) and (K3) hold for each algebraically closed field of characteristic $p$, and $\mathrm{G}(p)$ and $\mathrm{P}(p)$ hold.
 
 Status: elementary, given Proposition 14.2.4. We do not claim it as new.
 
-Lean: the Lean form is in progress (tamnd/singularity-lean#702). It is the planned lemma that the structure `Singularity.T0KernelsFour` follows from `Singularity.LocalUniformizationFour` and `Singularity.resolution_of_localUniformization_four`.
+Lean: `Singularity.T0Statements.T0KernelsFour.of_layers`, proved (tamnd/singularity-lean#702). It derives the structure `Singularity.T0Statements.T0KernelsFour` from (C1), (C2), `Singularity.LocalUniformizationFour` and `Singularity.resolution_of_localUniformization_four`. The form of the structure in Lean is not the list term by term (see the Lean line of Theorem 14.1.3). The step from $\mathrm{Res}(p, 4)$ to $\mathrm{LU}(p, 4)$, Proposition 14.2.4, is not in Lean, so the Lean form starts from $\mathrm{LU}(p, 4)$.
 
 *Proof.* By Proposition 14.2.4, $\mathrm{Res}(p, 4)$ gives $\mathrm{LU}(p, m)$ for each $m \le 4$. The conclusions of (K2) and (K3) for an algebraically closed field $k$ of characteristic $p$ say that certain valuations of function fields of transcendence degree 4 over $k$ have local uniformization. These are cases of $\mathrm{LU}(p, 4)$. So (K2) and (K3) hold. The statement $\mathrm{G}(p)$ is an implication with the conclusion $\mathrm{LU}(p, 4)$, and this conclusion is true. So $\mathrm{G}(p)$ holds. The statement $\mathrm{P}(p)$ is an implication with the conclusion $\mathrm{Res}(p, 4)$, and this conclusion is true by hypothesis. So $\mathrm{P}(p)$ holds. $\square$
 
@@ -130,12 +130,10 @@ So, given the inputs (C1) to (C4) and (R1) to (R3), $\mathrm{Res}(p, 4)$ holds i
 2. Section 14.2 proves the reductions from varieties to local uniformization and patching.
 3. Section 14.3 proves local uniformization in each dimension $m \le n$ from the cells, by strong induction on $m$.
 4. Section 14.4 treats the four cells of dimension 4 and the targets inside them.
-5. Section 14.5 will treat the ground field and the step $\mathrm{G}(p)$ (Remark 3.43.13).
-6. Section 14.6 will give the proof of Theorem 14.1.3 with all references, and its consequences: the regular alterations in dimension 4 and the core problem P1 (Conjecture 1.5.1).
-7. Section 14.7 will treat dimension $n \ge 5$.
-8. Section 14.8 will give the ledger of the open statements.
-
-Sections 14.5 to 14.8 are not written yet, and their content can change.
+5. Section 14.5 treats the ground field and the step $\mathrm{G}(p)$ (Remark 3.43.13).
+6. Section 14.6 gives the proof of Theorem 14.1.3 with all references, and its consequences: the regular alterations in dimension 4 and the core problem P1 (Conjecture 1.5.1).
+7. Section 14.7 treats dimension $n \ge 5$.
+8. Section 14.8 gives the ledger of the open statements.
 
 ### Examples
 
@@ -152,6 +150,20 @@ Status: elementary.
 
 Status: elementary, given Lemma 14.4.10 for part 2.
 
+### The sharp form of the main theorem
+
+Theorem 14.1.3 takes all of (K2) as a hypothesis. Given Theorem 13.9.7, the tame part of (K2) is not needed as a hypothesis. The *wild part of (K2)* for an algebraically closed field $k$ of characteristic $p$ is this statement: each valuation in the cell $(3, 1)$ of a function field over $k$, with a value group $\Gamma$ that is not finitely generated and with $e(\Gamma) \le 2$, has local uniformization (Lemma 13.9.3, part 3). It is the part of T3($3$) of Definition 7.1.2 on local uniformization.
+
+**Theorem 14.1.9 (Target T0 from the sharp list).** Let $p$ be a prime. Assume the wild part of (K2) and (K3) for each algebraically closed field of characteristic $p$, and assume $\mathrm{G}(p)$ and $\mathrm{P}(p)$. Then $\mathrm{Res}(p, 4)$ holds.
+
+Status: a result of this project with cited input. The input is that of Theorem 14.1.3, together with Theorem 13.9.7. Theorem 13.9.7 is a claim of this project that no outside expert has read, and it is proved in Lean (tamnd/singularity-lean#698). The four hypotheses are open for each prime $p$. By Corollary 7.1.5, the wild part of (K2) is equivalent to (UP$_3$), which is open. So the theorem does not prove $\mathrm{Res}(p, 4)$ for any prime $p$. Given Theorem 13.9.7, its hypotheses are equivalent to those of Theorem 14.1.3 (Proposition 14.4.17).
+
+Lean: `Singularity.T0GroundField.resolutionDimFourCharP_of_sharpKernels`, for all primes at the same time. It is proved (tamnd/singularity-lean#702), with the structure `Singularity.T0GroundField.T0KernelsFourSharp` as its only hypothesis. The structure has seven fields: `twoDim` and `threeDim` are (C1) and (C2), cited; `k2` is the wild part of (K2), `Singularity.LocalUniformizationWildCorankOne p 3`; `cell22` and `cell13` are the cells $(2, 2)$ and $(1, 3)$ over the algebraically closed fields, that is (C4) and (K3) together; `ground` is $\mathrm{G}(p)$, `Singularity.LocalUniformizationOfAlgClosedFour`; and `patch` is $\mathrm{P}(p)$. The fields `k2`, `cell22`, `cell13`, `ground` and `patch` are open. There is no field for (C3), (C5), (R1), (R3) or the tame part of (K2), because Lean proves them (Theorem 13.7.5, `Singularity.T0GroundField.rankOneReductionOverField_four`, Target T1 and Theorem 13.9.7). There is a field for (C4), because Lean has no proof of it. `Singularity.T0GroundField.t0KernelsFourSharp_iff` proves that the structure is equivalent to `Singularity.T0Statements.T0KernelsFour`.
+
+*Proof.* Let $k$ be an algebraically closed field of characteristic $p$. By Proposition 14.4.17, the wild part of (K2) for $k$ gives (K2) for $k$. So the hypotheses of Theorem 14.1.3 hold, and Theorem 14.1.3 gives $\mathrm{Res}(p, 4)$. $\square$
+
+The proof of Proposition 14.4.17 uses Theorem 13.9.7 for the tame part. In the steps of the proof of Theorem 14.1.3, only Step 2 changes: Theorem 14.4.16 replaces Theorem 14.4.8. Section 14.8 records the state of each hypothesis in Lean.
+
 ### Exercises
 
 1. Show that $\mathrm{Res}(p, 4)$ holds if and only if each variety of dimension 4 over each field of characteristic $p$ has a resolution. Hint: a variety of dimension at most 4 has dimension 4 or dimension at most 3, and Theorem 2.1.4 gives $\mathrm{Res}(p, 3)$.
@@ -162,7 +174,7 @@ Status: elementary, given Lemma 14.4.10 for part 2.
 
 ### What this section does not prove
 
-- It does not prove Target T0 for any prime $p$. Theorem 14.1.3 assumes four open statements.
+- It does not prove Target T0 for any prime $p$. Theorem 14.1.3 and Theorem 14.1.9 each assume four open statements.
 - It does not prove any of the open statements (K2), (K3), $\mathrm{G}(p)$ and $\mathrm{P}(p)$, or any new case of them.
 - It does not prove the cited theorems (C1) to (C5), and it does not prove (R1) to (R3) again. Chapters 4 and 13 contain their proofs, or the references.
 - It does not decide whether Target T8 gives $\mathrm{P}(p)$. Proposition 14.2.7 and Remark 14.2.8 state what we know.
@@ -171,8 +183,9 @@ Status: elementary, given Lemma 14.4.10 for part 2.
 
 - Conjecture 14.1.1 is open for each prime $p$.
 - Definition 14.1.2 restates Definitions 2.5.1, 2.7.1 and 13.1.1 and Conjecture 13.11.11.
-- Theorem 14.1.3 is a result of this project with cited input. It is not in a journal, and an outside expert has not read it. Its Lean form is in progress (tamnd/singularity-lean#702).
-- Proposition 14.1.4 is elementary, given Proposition 14.2.4. Its Lean form is in progress (tamnd/singularity-lean#702).
+- Theorem 14.1.3 is a result of this project with cited input. It is not in a journal, and an outside expert has not read it. It is proved in Lean with named hypotheses (tamnd/singularity-lean#702).
+- Proposition 14.1.4 is elementary, given Proposition 14.2.4. It is proved in Lean.
+- Theorem 14.1.9 is a result of this project with cited input, given Theorem 13.9.7. It is proved in Lean with named hypotheses. Its four hypotheses are open, so it does not prove $\mathrm{Res}(p, 4)$.
 - Remarks 14.1.5 and 14.1.6 and Examples 14.1.7 and 14.1.8 add no claim beyond the cited results.
 
 ### Notes and references
