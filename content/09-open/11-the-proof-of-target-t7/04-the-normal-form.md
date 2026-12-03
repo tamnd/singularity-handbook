@@ -31,7 +31,9 @@ For one element $x \in K$, the family $\{x\}$ is $p$-independent if and only if 
 3. The derivations of the basis commute, and the $p$-th power of each of them is $0$.
 4. Each $\delta \in \operatorname{Der}_k(R)$ extends in a unique way to a $k$-derivation of $E$. The space $\operatorname{Der}_k(E)$ has the same basis over $E$, and $\Omega_{E/k} = \Omega_{R/k} \otimes_RE$ has the basis of part 1 over $E$.
 
-Lean: `Singularity.derivation_eq_sum_pderiv` and `Singularity.lie_pderiv_pderiv` (parts 2 and 3 in the polynomial model $k[x]$; the regular local ring and the $p$-th power are not in Lean)
+Lean: `Singularity.derivation_eq_sum_pderiv` and `Singularity.lie_pderiv_pderiv` (parts 2 and 3 in the polynomial model $k[x]$); `Singularity.isCoordinateFamily_mvPolynomial`, `Singularity.isCoordinateFamily_localization_mvPolynomial` and `Singularity.isCoordinateFamily_atPrime_mvPolynomial` (the duality of part 2 and part 3, with the $p$-th powers, for $k[x_1, \dots, x_n]$, for each of its localizations and for its local ring $k[x]_P$ at each prime $P$, with the derivations $\partial/\partial x_i$ and the elements $x_i - a_i$, $a \in k^n$)
+
+The Lean form is narrower than the lemma. It is the structure `Singularity.IsCoordinateFamily` of tamnd/singularity-lean#741: the derivations are dual to the elements, they commute, their $p$-th powers are $0$, and each element that they all kill is a $p$-th power. Lean proves it only for the localizations of $k[x]$ and the family $x_i - a_i$. When $P$ is the ideal of the point $a$, these elements are a regular system of parameters of $k[x]_P$, and $\tau = 0$. Lean does not prove the lemma for a general regular local ring $R$ essentially of finite type over $k$. Part 1 is not in Lean. For part 4, `Singularity.localizationDerivation` extends a derivation of a ring to each of its localizations.
 
 Status: classical. It is Volume 5, Lemma 4.4.1. We give the proof.
 
@@ -113,7 +115,9 @@ Since $0 \le c_{x_i} \le p - 1$ and $\alpha_i \ge 0$, we have $\beta(c)_i \ge 0$
 1. $R$ is a free module over the subring $R^p$ with the basis $z^c$, $c \in Q$. So each $f \in R$ is $f = \sum_{c \in Q}g_c^pz^c$ with unique elements $g_c \in R$.
 2. Let $\alpha \in \mathbb{N}^r$, and let $f = \sum_cg_c^pz^c$. Then $f \in x^\alpha R$ if and only if $g_c \in x^{\beta(c)}R$ for each $c \in Q$.
 
-This statement is not in Lean. Lemma 11.4.4 is `Singularity.taylorBasis`.
+Lean: `Singularity.IsCoordinateFamily.existsUnique_eq_sum_pow_mul` (part 1) and `Singularity.IsCoordinateFamily.mem_span_prod_pow_iff` (part 2), for a reduced ring with a family of coordinates in the form of the structure `Singularity.IsCoordinateFamily`; `Singularity.IsCoordinateFamily.isRingPBasis` and `Singularity.isCoordinateFamily_iff` (a family of coordinates is a $p$-basis of the ring, `Singularity.IsRingPBasis`); `Singularity.isRingPBasis_atPrime_mvPolynomial`, `Singularity.isRingPBasis_originCoord` and `Singularity.existsUnique_eq_sum_pow_mul_originLocalRing` (part 1 for $k[x]_P$ at each prime $P$ and for $k[x]_{(x)}$, with no hypothesis); `Singularity.RegularParametersArePBasis` (part 1 for a general $R$, a Prop with no proof)
+
+So the basis of part 1 is in Lean for $k[x_1, \dots, x_n]$ and its localizations (tamnd/singularity-lean#741), and part 2 is in Lean for each ring with a family of coordinates (tamnd/singularity-lean#708). For a general $R$ the lemma is not in Lean. The Prop `Singularity.RegularParametersArePBasis` states part 1 for each regular local ring $R$ essentially of finite type over $k$ with $\kappa = k$ and each regular system of parameters. It is open in Lean: its usual proof uses the theorem of Kunz, which is not in Mathlib. For a general $R$ with $\kappa \ne k$, with the units $w_j$ among the coordinates, part 1 is not stated in Lean.
 
 Status: a result of this project. It is Lemma 2.8.8. The proof is new, and it is not yet in a journal. The statement is elementary, and we do not claim that it is new.
 
@@ -134,7 +138,9 @@ The map $c \mapsto c'$ is a bijection of $Q$, because for each $i$ the map $c_{x
 3. $J_D(f) = x^\alpha R$ if and only if $f = B^p + x^\alpha v$ with $B, v \in R$ and $I_\alpha(v) = R$. In this case $I_\alpha(v) = R$ holds for each such decomposition of $f$.
 4. $I_\alpha(v) = R$ if and only if (i) $v$ is a unit and $p \nmid \alpha_i$ for some $i$, or (ii) $\partial_{y_j}v$ is a unit for some $j$.
 
-This statement is not in Lean in this form. Part 2 with $B = 0$ in the polynomial model $k[x]$ is `Singularity.logJacobian_monomial_mul`, with $I_\alpha(v)$ as `Singularity.residualLogJacobian`; the term $B^p$ is removed by `Singularity.logJacobian_add_pow`.
+Lean: `Singularity.IsCoordinateFamily.derivLogJacobian_le_span_iff` (part 1, for a reduced ring), `Singularity.derivLogJacobian_pow_add_prod_mul` (part 2), `Singularity.IsCoordinateFamily.derivLogJacobian_eq_span_iff` (part 3, for a domain) and `Singularity.residualDerivLogJacobian_eq_top_iff` (part 4, for a local ring), with $J_D(f)$ as `Singularity.derivLogJacobian` and $I_\alpha(v)$ as `Singularity.residualDerivLogJacobian`; `Singularity.derivLogJacobian_le_span_iff_originLocalRing` and `Singularity.derivLogJacobian_eq_span_iff_originLocalRing` (parts 1 and 3 for $k[x]_{(x)}$, with no hypothesis). Part 2 with $B = 0$ in the polynomial model $k[x]$ is also `Singularity.logJacobian_monomial_mul`, with $I_\alpha(v)$ as `Singularity.residualLogJacobian`.
+
+The Lean form assumes a family of coordinates in the form of the structure `Singularity.IsCoordinateFamily` (see Lemma 11.4.1). Lean proves this structure for the localizations of $k[x]$ (tamnd/singularity-lean#741), so the proposition holds in Lean for these rings. For a general $R$ the structure is not proved in Lean.
 
 Status: a result of this project. It is Proposition 2.8.9. The proof is new, and it is not yet in a journal.
 
@@ -166,7 +172,9 @@ The next proposition assumes that $\kappa = k$. Then $\tau = 0$, and each coordi
 
 In both cases $f$ is monomial modulo $p$-th powers in $R$, of the ramified type.
 
-This statement is not in Lean.
+Lean: `Singularity.IsCoordinateFamily.normalForm` (the forms (A) and (B), for a local domain with a family of coordinates in the maximal ideal, when each residue class is a $p$-th power) and `Singularity.IsCoordinateFamily.isMonomialModPow_of_derivLogJacobian_eq_span` (the last claim, when the coordinates are a regular system of parameters); `Singularity.normalForm_localization_mvPolynomial` (the forms (A) and (B) for each localization of $k[x]$ that is a local domain with the $x_i - a_i$ in the maximal ideal), `Singularity.normalForm_originLocalRing` and `Singularity.isMonomialModPow_originLocalRing` (for $k[x]_{(x)}$, with no hypothesis); `Singularity.RegularParametersArePBasis.isMonomialModPow` (the last claim for a general $R$, from the open Prop `Singularity.RegularParametersArePBasis`)
+
+The Lean form of (B) says that $t \in \mathfrak{m}$ and that $\partial_{y_j}t$ is a unit for some $j$. The regular system of parameters with $t$ appears in the last claim. So the forms (A) and (B) are in Lean for the local ring of $k[x]$ at each point of $k^n$, and the last claim is in Lean for $k[x]_{(x)}$. For a general $R$ the last claim is in Lean only under the open Prop `Singularity.RegularParametersArePBasis`.
 
 Status: a result of this project. It is Proposition 2.8.10. The proof is new, and it is not yet in a journal.
 
@@ -234,8 +242,8 @@ Step 4 (the normal form). Let $c \ne 0$ and $D' = \{x\}$, so $\alpha = 3$ and $f
 
 ### Status
 
-- Lemmas 11.4.1, 11.4.3 and 11.4.4 are classical, and we prove them in full from the quoted facts. They are Volume 5, Lemmas 4.4.1, 4.4.3, 4.4.4 and 4.4.13. Lemma 11.4.4 is in Lean. Lemmas 11.4.1 and 11.4.3 are in Lean only in the polynomial model $k[x]$, and only in part.
-- Lemma 11.4.5 and Propositions 11.4.6 and 11.4.7 are Lemma 2.8.8 and Propositions 2.8.9 and 2.8.10. They are results of this project, proved here in full. They are not in Lean, except part 2 of Proposition 11.4.6 in the polynomial model.
+- Lemmas 11.4.1, 11.4.3 and 11.4.4 are classical, and we prove them in full from the quoted facts. They are Volume 5, Lemmas 4.4.1, 4.4.3, 4.4.4 and 4.4.13. Lemma 11.4.4 is in Lean. Lemma 11.4.3 is in Lean only in the polynomial model $k[x]$, and only in part. Parts 2 and 3 of Lemma 11.4.1 are in Lean for $k[x]$ and its localizations, as the structure `Singularity.IsCoordinateFamily` (tamnd/singularity-lean#741). Lemma 11.4.1 for a general $R$ is not in Lean.
+- Lemma 11.4.5 and Propositions 11.4.6 and 11.4.7 are Lemma 2.8.8 and Propositions 2.8.9 and 2.8.10. They are results of this project, proved here in full. They are in Lean for each ring with a family of coordinates (tamnd/singularity-lean#708), and so for the localizations of $k[x]$ (#741). For a general $R$ they are not in Lean: the basis of Lemma 11.4.5, part 1, for a regular system of parameters is the open Prop `Singularity.RegularParametersArePBasis`, and the last claim of Proposition 11.4.7 follows from it in Lean.
 - Corollary 11.4.8 is proved here in full. It is not in Lean.
 - Definition 11.4.2 is a definition. Examples 11.4.9 and 11.4.10 are elementary.
 
@@ -243,4 +251,4 @@ Step 4 (the normal form). Let $c \ne 0$ and $D' = \{x\}$, so $\alpha = 3$ and $f
 
 - [Mat] H. Matsumura, Commutative Ring Theory, Cambridge University Press, 1986. Used: the dimension formula (Section 15), the exact sequence of differentials (Section 25), $p$-bases and the facts (F1) to (F3) (Section 26).
 - The log Jacobian ideal and the module $T_D$ are those of Volume 5, Section 4.4. The module $T_D$ is the module of the derivations of the log structure of $D$ in the sense of K. Kato, Logarithmic structures of Fontaine-Illusie (1989). We do not use log structures.
-- The polynomial model of the Lean library is the ring $k[x_1, \dots, x_n]$ with the divisor of the coordinates in a finite set $\Delta$. There the ideal $J_D(f)$ is `Singularity.logJacobian`. The local ring of a regular model is not in Lean in this form.
+- The polynomial model of the Lean library is the ring $k[x_1, \dots, x_n]$ with the divisor of the coordinates in a finite set $\Delta$. There the ideal $J_D(f)$ is `Singularity.logJacobian`. The Lean proofs of Lemma 11.4.5 and Propositions 11.4.6 and 11.4.7 work in a ring with a family of coordinates, with $J_D(f)$ as `Singularity.derivLogJacobian`, in the module `Singularity.Valuation.T7NormalForm`. The families of coordinates of $k[x]$ and of its localizations are in the module `Singularity.Valuation.T7Coordinates`, and the $p$-basis of a ring is in the module `Singularity.Algebra.PBasisRing` (tamnd/singularity-lean#741). The local ring of a general regular model is not in Lean in this form.
