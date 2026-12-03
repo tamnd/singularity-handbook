@@ -77,7 +77,7 @@ This is the list of rules after Definition 3.45.2.
 
 Status: elementary.
 
-This statement is not yet in Lean.
+Lean: parts of Lemma 10.2.4 are in Lean. Part 1 is `Singularity.IsState.isUnit_of_valuation_eq_one` (PR #683). Part 2 is `Singularity.T9Rules.isState_dividesIn_of_valuation_le`, and its second claim is `Singularity.IsState.mem_of_dividesIn` (PRs #683 and #717). Part 3 is in Lean for a ring map $E \to F$: `Singularity.T9Rules.inv_mem_map` and `Singularity.IsMonomial.map` (PR #717). Part 4 is `Singularity.IsMonomial.mul` and `Singularity.IsMonomial.div`, when the elements of $D$ are nonzero (PR #717). The second claim of part 6 is `Singularity.IsState.mem` (PR #683). Part 5 and the first claim of part 6 are not in Lean as separate statements.
 
 *Proof.* (6) An element $x \in A$ lies in $\mathcal{O}_F$, so $\nu(x) \ge 0$. If $x \in A^\times$, then also $x^{-1} \in A \subseteq \mathcal{O}_F$, so $\nu(x^{-1}) = -\nu(x) \ge 0$, and $\nu(x) = 0$.
 
@@ -136,7 +136,7 @@ The example uses one special feature: the valuation ring itself is a state. For 
 ### Status
 
 - Definitions 10.2.1, 10.2.3 and 10.2.5 are the definitions of Section 3.45. Lemmas 10.2.2 and 10.2.4 and Example 10.2.6 are elementary, and we prove them in full.
-- The property M and the states are in Lean as definitions (`Singularity.HasPropertyM`, `Singularity.IsState`). The lemmas of this section are not yet in Lean.
+- The property M and the states are in Lean as definitions (`Singularity.HasPropertyM`, `Singularity.IsState`). Most parts of Lemma 10.2.4 are in Lean (PRs #683 and #717), as the Lean line after it says. Lemma 10.2.2 and Example 10.2.6 are not in Lean.
 
 ### Notes and references
 

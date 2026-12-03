@@ -67,7 +67,7 @@ This is Definition 3.58.1, parts 1 and 2.
 
 Status: standard definitions, due to Ostrowski and Kaplansky [Kap42].
 
-This statement is not yet in Lean.
+Lean: for $\Lambda = \mathbb{N}$, the notions are `Singularity.IsPseudoCauchySeq` and `Singularity.IsPseudoLimit` in the module `Singularity.Valuation.PropertyM`. The Lean limit asks $\nu(t - c_\rho) = \nu(c_\sigma - c_\rho)$ for all $\rho < \sigma$ (Section 10.8, Remark 10.8.2, item 6).
 
 If finitely many statements each hold eventually, then they hold together eventually: take the largest of the finitely many indices. We use this many times.
 
@@ -272,7 +272,7 @@ So in rank one, "transcendental type over $E$" and "transcendental type over $E^
 - Definitions 10.3.1, 10.3.3, 10.3.5 and 10.3.6 are standard ([Kap42], [KV, Section 5]).
 - Lemmas 10.3.2 and 10.3.4 and Remark 10.3.10 are elementary. Lemma 10.3.7 is known ([Kap42]). Lemmas 10.3.8 and 10.3.9 are known in substance ([Kap42], [KV]). We prove them in full.
 - Lemma 10.3.11 is a result of this project (Lemma 3.58.5). It uses the density of a field of rank one in its henselization, which Theorem 10.9.5 proves.
-- The notion of a pCs of transcendental type is in Lean for sequences indexed by $\mathbb{N}$ (`Singularity.IsTranscendentalType`). Lemma 10.3.2, part 3, and Lemma 10.3.7 are proved in Lean for a pCs indexed by $\mathbb{N}$ (PR #694). Section 10.8 describes the Lean proof. The other lemmas of this section are not in Lean.
+- The notions of a pCs, of a limit and of a pCs of transcendental type are in Lean for sequences indexed by $\mathbb{N}$ (`Singularity.IsPseudoCauchySeq`, `Singularity.IsPseudoLimit`, `Singularity.IsTranscendentalType`). Lemma 10.3.2, part 3, and Lemma 10.3.7 are proved in Lean for a pCs indexed by $\mathbb{N}$ (PR #694). Section 10.8 describes the Lean proof. The other lemmas of this section are not in Lean.
 
 ### Notes and references
 

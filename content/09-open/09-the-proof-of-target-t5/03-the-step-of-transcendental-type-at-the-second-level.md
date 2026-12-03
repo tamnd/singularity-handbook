@@ -118,7 +118,7 @@ of primes of $R_E[t']$, because the quotients $(R_E/\mathfrak{p}_i)[t']$ and $\k
 
 Status: a result of this project; the proof in this section has not had an outside reading. It is Theorem 3.58.7, whose proof had a line by line check inside the project and no outside reading.
 
-Lean: `Singularity.PropertyMPseudoLimitStep` (statement only). The Lean statement has $F = E(t)$, a valuation ring of Krull dimension $1$, a pCs indexed by $\mathbb{N}$ of transcendental type with the limit $t$, and M of $E$ as hypotheses.
+Lean: `Singularity.PropertyMPseudoLimitStep`, proved with no hypothesis as `Singularity.T9Assembly.propertyMPseudoLimitStep_holds` (tamnd/singularity-lean#717). The Lean statement has $F = E(t)$, a valuation ring of Krull dimension $1$, a pCs indexed by $\mathbb{N}$ of transcendental type with the limit $t$, and M of $E$ as hypotheses.
 
 *Proof.* The valuation is not trivial on $E$, because the values $\gamma_n$ of elements of $E^\times$ are pairwise distinct. By Definition 3.45.1, part 3, $E$ and $E(t)$ are valued function fields over $k$, and they have rank one. By Lemma 9.3.4, part 2, $t$ is transcendental over $E$.
 
@@ -203,7 +203,7 @@ In cases 1 and 2 the obstruction is to the method and not to the property M: M($
 - Lemma 9.3.1, Proposition 9.3.2, Theorem 9.3.3, Lemma 9.3.5, Theorem 9.3.7 and Examples 9.3.8 and 9.3.9 are results of this project or summaries of them. Their proofs in this section have not had an outside reading. Proposition 9.3.2 and Theorem 9.3.3 have the cited input of Theorem 3.47.2.
 - Lemma 9.3.4 is known [Kap42], and Lemma 9.3.6 is elementary.
 - Theorem 9.3.7 is Theorem 3.58.7 for sequences indexed by $\mathbb{N}$. The proof of Theorem 3.58.7 had a line by line check inside the project and no outside reading.
-- In Lean, `Singularity.PropertyMSecondLevelTranscendental` and `Singularity.PropertyMPseudoLimitStep` are stated, and neither has a proof. The bridge B2 (Lemma 9.3.1) is not in Lean.
+- In Lean, `Singularity.PropertyMSecondLevelTranscendental` and `Singularity.PropertyMPseudoLimitStep` are stated. `Singularity.PropertyMPseudoLimitStep` is proved with no hypothesis (`Singularity.T9Assembly.propertyMPseudoLimitStep_holds`, tamnd/singularity-lean#717). `Singularity.PropertyMSecondLevelTranscendental` has no proof. The bridge B2 (Lemma 9.3.1) is not in Lean.
 - No outside expert has read this section.
 
 ### Notes and references

@@ -26,7 +26,7 @@ This is Steps 1 to 4 of the proof of Theorem 3.58.7.
 
 Status: a result of this project. It is the part of the proof of Theorem 3.58.7 before Step 5, stated as a lemma. The proof is new in this form, and it is not yet in a journal.
 
-This statement is not yet in Lean.
+Lean: Lemma 10.6.1 is not one statement in Lean. For $F = E(t)$ and a pCs indexed by $\mathbb{N}$, Steps 1 and 2 are inside the proof of `Singularity.T9Assembly.propertyMPseudoLimitStep_of_hypotheses`, and parts 2 and 3 for fixed $c$, $\mu$ and states are `Singularity.T9Steps.div_mem_of_taylor`, `Singularity.T9Steps.inv_div_mem_of_taylor`, `Singularity.T9Steps.isMonomial_aeval` and `Singularity.T9Steps.dividesIn_aeval` (PR #717). Lean uses the state $(R', D_E \cup \{t'\})$ in place of $(R', D_E)$. The equivalence with $\nu(g(t)) \le \nu(h(t))$ in part 3 is not in Lean. Section 10.8 describes this (Proposition 10.8.10 and Theorem 10.8.11).
 
 *Proof.* Step 1: the choice of $c$, $\mu$ and $(R_E, D_E)$. Let $\rho_0$ be the largest of the indices $\rho_2(g)$, $g \in Z$. By the last sentence of Lemma 10.4.1, this index has the property of Lemma 10.4.1 for $Z$. Take indices $\rho_0 \le \rho < \sigma$, put $c = c_\sigma$ and $\mu = c_\sigma - c_\rho$, so that $\nu(\mu) = \gamma_\rho$ and $\mu \ne 0$, and put $t' = (t - c)/\mu$. Let
 $$\Sigma_E = \{\mu\} \cup \{g^{[i]}(c)\mu^i : g \in Z,\ i \ge 0,\ g^{[i]} \ne 0\}.$$
@@ -117,13 +117,13 @@ This statement is not yet in Lean.
 
 - It does not prove M($E(t)$) when the approximation type of $t$ over $E$ is algebraic. Section 10.7 shows where the proof stops in that case (Remark 10.7.5).
 - It does not prove local uniformization in characteristic $p$ in dimension 4 or more. That problem is open.
-- It does not give a formal proof. Section 10.8 describes the Lean proof of `Singularity.PropertyMPseudoLimitStep` and its status.
+- It does not give a formal proof. Section 10.8 describes the Lean proof `Singularity.T9Assembly.propertyMPseudoLimitStep_holds` of `Singularity.PropertyMPseudoLimitStep` (PR #717). That proof follows Steps 1 to 4, and it replaces Step 5 by the finite set form of M and `Singularity.T2Transfer.hasPropertyM_of_forall_finset`.
 
 ### Status
 
 - Lemma 10.6.1 is Steps 1 to 4 of the proof of Theorem 3.58.7, stated as a lemma. The proof of Theorem 10.1.1 is the proof of Theorem 3.58.7, with the details of Steps 1 to 5 written out. It is a result of this project, new in this form, and not yet in a journal. It was read inside the project only: the reading of Section 3.58 (research notes, full-reading-2-chapter3) and the reading of this chapter (research notes, full-reading-1-chapter10). Neither found a false step. An outside expert has not read it.
 - Remark 10.6.2 restates the text after the proof of Theorem 3.58.7, with four points added. Remark 10.6.3 is a reading of the proof, and the reading of this chapter checked it.
-- No statement of this section is in Lean.
+- Parts 2 and 3 of Lemma 10.6.1 are in Lean for fixed data, without the equivalence with the values in part 3, and Steps 1 and 2 are inside the Lean proof of Theorem 10.1.1 (PR #717). The proof of Theorem 10.1.1 in this section is not in Lean in this form: the Lean proof replaces Step 5 (Section 10.8, Theorem 10.8.11). The remarks of this section are not in Lean.
 
 ### Notes and references
 

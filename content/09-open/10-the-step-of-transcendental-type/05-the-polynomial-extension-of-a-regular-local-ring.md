@@ -43,7 +43,7 @@ This is the regularity part of Lemma 3.45.17 for $s = 1$.
 
 Status: standard ([Mat, Section 19]; [Eis95, Chapter 10]). We give a complete proof from facts 1 to 3.
 
-Lean: the regularity, with a part of a regular system of parameters, is `Singularity.isPart_polynomial_of_isRegularSystemOfParameters` (PR #332). The Lean proof of the full theorem with the dimension is in progress (tamnd/singularity-lean#677). Section 10.8 describes both.
+Lean: the regularity, with a part of a regular system of parameters, is `Singularity.isPart_polynomial_of_isRegularSystemOfParameters` (PR #332). The dimension formula of part 3 and the full regular system of parameters of part 4 are not in Lean. The Lean proof of Theorem 10.1.1 does not need them. Section 10.8 describes both (Propositions 10.8.7 and 10.8.8).
 
 We first prove a lemma on extended prime ideals. It gives the chain of prime ideals for the lower bound in part 3.
 
@@ -105,7 +105,7 @@ This is Lemma 3.45.17 for $s = 1$ and $t_1 = t'$.
 
 Status: elementary. The proof below fills in three points that the proof of Lemma 3.45.17 leaves short (Remark 10.5.5).
 
-Lean: the state $(R', D_E \cup \{t'\})$ with $R_E \subseteq R'$ is `Singularity.PolynomialState.exists_isState_polynomial`. It is proved in Lean (PR #700), without the dimension formula and part 8. The Lean proof of the full lemma is in progress (tamnd/singularity-lean#677). Section 10.8 describes both.
+Lean: the state $(R', D_E \cup \{t'\})$ with $R_E \subseteq R'$ is `Singularity.PolynomialState.exists_isState_polynomial`. It is proved in Lean (PR #700), without the dimension formula and part 8. The state $(R', D_E)$ of part 6 follows by `Singularity.IsState.mono`, and the rest of part 7 is `Singularity.T9Rules.inv_mem_map`, `Singularity.DividesIn.map` and `Singularity.IsMonomial.map` (PR #717). The dimension formula of part 2 and part 8 are not in Lean, and the Lean proof of Theorem 10.1.1 does not need them. Section 10.8 describes both (Propositions 10.8.7 and 10.8.8).
 
 *Proof.* (1) Let $\varphi \colon R_E[X] \to R_E[t']$ be the substitution $X \mapsto t'$. It is surjective. If $\varphi(f) = 0$ for some nonzero $f$, then $f$ is a nonzero polynomial over $E$ with the root $t'$, because $R_E \subseteq E$. This is not possible, because $t'$ is transcendental over $E$. So $\varphi$ is an isomorphism. It maps the ideal $(\mathfrak{m}, X)$ to $(\mathfrak{m}, t')$. By Theorem 10.5.2, part 1, this ideal is maximal, and $R_E[t']/(\mathfrak{m}, t')$ is the residue field of $R_E$.
 

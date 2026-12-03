@@ -33,7 +33,7 @@ In this section $k$ is a field. Valued function fields over $k$, rank one, state
 
 Status: standard definitions. Part 3 is the definition of Kaplansky [Kap42], in the form of [KV, Sections 4 and 5].
 
-This statement is not in Lean.
+Lean: for $\Lambda = \mathbb{N}$, parts 1 to 3 are `Singularity.IsPseudoCauchySeq`, `Singularity.IsPseudoLimit` and `Singularity.IsTranscendentalType` in the module `Singularity.Valuation.PropertyM`. Part 4 is `Polynomial.hasseDeriv` of Mathlib. Chapter 10, Section 10.8, compares these definitions with the text.
 
 The number $\gamma_\rho$ does not depend on $\sigma$. Indeed, for $\rho < \sigma < \tau$ we have $c_\tau - c_\rho = (c_\tau - c_\sigma) + (c_\sigma - c_\rho)$, and the first summand has the larger value, so $\nu(c_\tau - c_\rho) = \nu(c_\sigma - c_\rho)$. The family $(\gamma_\rho)$ is strictly increasing, because $\gamma_\sigma = \nu(c_\tau - c_\sigma) > \nu(c_\sigma - c_\rho) = \gamma_\rho$. Each $\gamma_\rho$ is finite, because it is smaller than $\gamma_\sigma$. So the $c_\rho$ are pairwise distinct. For the Hasse derivatives, $f^{[0]} = f$, $f^{[n]}$ is the coefficient of $X^n$ if $\deg f = n$, and $f^{[i]} = 0$ for $i > n$. In characteristic $p$ some $f^{[i]}$ with $0 < i < n$ can be $0$. For elements $a, b$ of an extension field the identity gives the Taylor formula $f(b) = \sum_{i \ge 0} f^{[i]}(a)(b - a)^i$.
 
@@ -57,7 +57,7 @@ $$\nu(f(c_\rho)) < \nu(f^{[i]}(c_\rho)) + i\gamma_\rho \quad \text{for each } i 
 
 Status: known ([Kap42]). [KV, Lemmas 5.1 and 5.2] state it for approximation types, and [KV] calls Lemma 5.1 a reformulation of Lemma 4 of Kaplansky. We give a complete proof in the form that we need.
 
-This statement is not in Lean.
+Lean: for a pCs indexed by $\mathbb{N}$, parts 1 to 4 are `exists_valuation_eval_ne_zero`, `exists_dominant_index`, `exists_valuation_eval_eq_aeval` and `exists_valuation_eval_hasseDeriv_mul_lt` in the namespace `Singularity.T9Kaplansky`. They are proved in Lean (tamnd/singularity-lean#694). Chapter 10, Lemma 10.3.7, is the same lemma.
 
 *Proof.* (1) If $f^{[i]} \ne 0$ had the eventual value $\infty$, then $f^{[i]}(c_\rho) = 0$ for all $\rho \ge \rho'$, for some $\rho'$. The set $\{\rho : \rho \ge \rho'\}$ is infinite, because $\Lambda$ has no largest element, and the $c_\rho$ are pairwise distinct. A nonzero polynomial has only finitely many roots. This is a contradiction.
 
@@ -133,7 +133,7 @@ The element $t'$ is transcendental over $E$, and $E(t') = E(t)$.
 
 Status: a result of this project. It is a form of [KK09, Lemma 2.18], with the normalization $\nu(t') > 0$ and the least value at the constant term. The proof is new in this form, and it is not yet in a journal.
 
-This statement is not in Lean.
+Lean: for a pCs indexed by $\mathbb{N}$ and $\mu = c_\sigma - c_\rho$, this is `Singularity.T9TaylorBound.exists_taylorBound`. It is proved in Lean (tamnd/singularity-lean#694). Chapter 10, Lemma 10.4.1, is the same lemma.
 
 *Proof.* For each $g \in Z$, Lemma 3.58.3 applied to $g$ gives an index $\rho_2(g)$ as in its part 4, and applied to each nonzero $g^{[i]}$ it gives an index after which $\nu(g^{[i]}(c_\rho))$ is constant. Let $\rho_0$ be the largest of these finitely many indices. Let $\rho_0 \le \rho < \sigma$.
 
@@ -153,7 +153,7 @@ Two remarks on the choice of $\mu$. First, $\nu(\mu)$ need not be positive. In T
 
 Status: a result of this project. It is the form, for the property M, of a known step: [KK09, Lemma 3.9] treats immediate transcendental steps of transcendental approximation type in the language of smooth uniformization. The proof is new in this form, and it is not yet in a journal. Its proof does not use [KK09, Lemma 3.9]. It uses Lemma 3.45.17, which states Steps 2 and 4 of the proof of Proposition 3.45.10 as a lemma. Reading status: a reading inside the project (research notes, full-reading-2-chapter3) checked the proof line by line, Steps 1 to 5, with Lemmas 3.58.3 to 3.58.6, and found no false step. An outside expert has not read it.
 
-This statement is not in Lean.
+Lean: the statement is `Singularity.PropertyMPseudoLimitStep` (tamnd/singularity-lean#677). For $F = E(t)$ and a pCs indexed by $\mathbb{N}$, the claim M($E(t)$) is proved in Lean with no hypothesis, as `Singularity.T9Assembly.propertyMPseudoLimitStep_holds` (tamnd/singularity-lean#717). The transcendence of $t$ is `Singularity.IsTranscendentalPseudoLimit.transcendental`. The claim that $E(t)|E$ is immediate and the claim on $E^h$ are not in Lean. The Lean proof does not follow Step 5 of the proof below: it uses `Singularity.T2Transfer.hasPropertyM_of_forall_finset`. Chapter 10, Section 10.8, describes the Lean proof.
 
 *Proof.* By Lemma 3.58.3, part 3, $t$ is transcendental over $E$. By Lemma 3.58.4, part 3, $E(t)|E$ is immediate. Lemma 3.58.5, part 3, with $L = F$, gives the last claim. The valuation is not trivial on $E$, because the values $\gamma_\rho = \nu(c_\sigma - c_\rho)$ form a strictly increasing family in $\nu(E^\times)$. By Definition 3.45.1, part 3, $E$ and $E(t)$ are valued function fields over $k$, and they have rank one. We follow the proof of Proposition 3.45.10 for $s = 1$ and $y = t$, with Lemma 3.58.6 in place of Lemma 3.45.9. Steps 1, 3 and 5 change, and we write them in full.
 
@@ -355,7 +355,7 @@ What Corollary 3.58.14 gives and what it does not give. It gives local uniformiz
 - It does not treat valuations of rank more than one.
 - It does not prove local uniformization or resolution of singularities in characteristic $p$ in dimension 4 or more. That problem is open.
 - It gives no new case of local uniformization. Theorem 3.58.7 removes only the steps of transcendental type, and these steps are handled in another language in [KK09].
-- No statement of this section is in Lean.
+- In Lean, the claim M($E(t)$) of Theorem 3.58.7 is proved for $F = E(t)$ and a pCs indexed by $\mathbb{N}$ (tamnd/singularity-lean#717). The other claims of Theorem 3.58.7 and the statements after it are not in Lean.
 
 ### Status
 
@@ -367,7 +367,7 @@ What Corollary 3.58.14 gives and what it does not give. It gives local uniformiz
 - Example 3.58.11 and the numbers of Propositions 3.58.9 and 3.58.12 are computed by hand. Part 7 of Proposition 3.58.9 holds under the proviso stated after its proof.
 - A reading inside the project (research notes, full-reading-2-chapter3) checked Lemmas 3.58.3 to 3.58.6, Theorem 3.58.7, Remark 3.58.8, part 4 of Proposition 3.58.9 and Remark 3.58.10 line by line. It found no false step. It found that Remark 3.58.10 did not say where M($K_0$) comes from, and that Theorem 3.58.7 cited steps of another proof. These repairs are in this text.
 - Chapter 10 writes Theorem 3.58.7 again as Theorem 10.1.1. A full reading of that chapter (research notes, full-reading-1-chapter10) found no mathematical gap. Its corrections are in Chapter 10. This section is not changed by them.
-- The proofs were read inside the project only. An outside expert has not yet read them. No statement is in Lean, and the map has no nodes for the new statements yet.
+- The proofs were read inside the project only. An outside expert has not yet read them. In Lean, Definition 3.58.1 (parts 1 to 3), Lemma 3.58.3 and Lemma 3.58.6 are proved for pCs indexed by $\mathbb{N}$ (tamnd/singularity-lean#694), and the claim M($E(t)$) of Theorem 3.58.7 is proved for $F = E(t)$ (tamnd/singularity-lean#717). The other statements are not in Lean, and the map has no nodes for the new statements yet.
 
 ### Notes and references
 
