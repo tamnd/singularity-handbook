@@ -42,9 +42,9 @@ For a subfield $K_0 \subseteq F$ and $y \in F$, the *distance* of $y$ to $K_0$ i
 2. Assume that $\Gamma \cong \mathbb{Z}^r$ and $\kappa_\nu = k$. Let $x_1, \dots, x_r \in F$ have values that are a basis of $\Gamma$, and let $K_0 = k(x)$. Then $\nu|_{K_0}$ is a monomial valuation and an Abhyankar valuation of $K_0/k$, and $F/K_0$ is immediate. For each $y \in F \setminus K_0$ the set $\{\nu(y - a) : a \in K_0\}$ has no largest element. If $\Lambda(y) = \infty$ for each $y \in F$, then $(F, \nu)$ is in the complete case, with $F_0 = K_0$. If $(F, \nu)$ is not in the complete case, then some $y \in F$ has $\Lambda(y) < \infty$.
 3. Assume that $r = 1$, $\Gamma \cong \mathbb{Z}$ and $\kappa_\nu = k$. Let $t \in F$ with $\nu(t)$ the positive generator of $\Gamma$. Then $k(t)$ is dense in $F$. So $(F, \nu)$ is in the complete case, with $F_0 = k(t)$.
 
-Status: a result of this project. The proof is new, and it is not yet in a journal. The statement is elementary, and we do not claim that it is new.
+Status: a result of this project. The proof is new, and it is not yet in a journal. The statement is elementary, and we do not claim that it is new. Parts 1 and 3 are proved in Lean (tamnd/singularity-lean#716, box B8): in part 1 the claim $\Gamma \cong \mathbb{Z}^r$, and part 3 over an algebraically closed field. Part 2 is not in Lean.
 
-Lean: `Singularity.isCompleteCase_of_rationalRank_eq_one_of_finite` (part 3, over an algebraically closed field) in the module `T6CompleteCase`, in progress (tamnd/singularity-lean#687). This name is not yet on the main branch. Parts 1 and 2 are not in Lean.
+Lean: in `Singularity/Valuation/T6CompleteCase.lean`. Part 1: `Singularity.IsCompleteCase.finite_free` ($\Gamma$ is finitely generated and free) and `Singularity.IsCompleteCase.exists_valueGroup_linearEquiv` ($\Gamma \cong \mathbb{Z}^r$, with $r$ the rational rank). These two theorems hold over each field $k$, and they do not ask for rank one. The steps $\nu(F_0^\times) = \Gamma$ and the bound for the residue field are `Singularity.T6CompleteCase.valueGroupComap_surjective_of_dense` and `Singularity.T6CompleteCase.residueTrdeg_le_comap`. Part 3, for $k$ algebraically closed: `Singularity.T6CompleteCase.exists_denseSubfield_adjoin` ($k(t)$ is dense in $F$) and `Singularity.T6CompleteCase.isCompleteCase_of_rationalRank_eq_one_of_finite` (the complete case with $F_0 = k(t)$). The Lean hypothesis on the value group is "finitely generated of rational rank 1", which is $\Gamma \cong \mathbb{Z}$. `Singularity.T6CompleteCase.isCompleteCase_iff_finite_of_rationalRank_eq_one` joins parts 1 and 3: for $r = 1$ and $k$ algebraically closed, $(F, \nu)$ is in the complete case if and only if $\Gamma$ is finitely generated. Part 2 is not in Lean.
 
 *Proof.* 1. The field $F_0$ is dense in $F$. By Lemma 3.45.5, part 2, $F/F_0$ is immediate: $\nu(F_0^\times) = \Gamma$, and the residue field of $F_0$ is $\kappa_\nu$. We recall the argument. Let $a \in F^\times$, and choose $b \in F_0$ with $\nu(a - b) > \nu(a)$. Then $\nu(b) = \nu(a)$. If $\nu(a) = 0$, choose $b \in F_0$ with $\nu(a - b) > 0$. Then $a$ and $b$ have the same residue. So the rational rank of $\nu(F_0^\times)$ is $r$, and $\operatorname{trdeg}_k$ of the residue field of $F_0$ is $d = 0$. The valuation $\nu|_{F_0}$ is an Abhyankar valuation of $F_0/k$, so $\operatorname{trdeg}_k F_0 = r + 0 = r$. By Volume 3, Corollary 2.2.4, applied to $F_0$, $\Gamma = \nu(F_0^\times) \cong \mathbb{Z}^r$.
 
@@ -95,9 +95,9 @@ For $s = 0$ the complete case always holds, with $F_0 = F$, and Theorem 13.8.5 i
 2. If $\nu$ is in the cell $(2, 2)$, $\Gamma \cong \mathbb{Z}^2$ and $(F, \nu)$ is in the complete case, then $\nu$ has local uniformization.
 3. If $\nu$ is in the cell $(2, 2)$ or $(1, 3)$ and $\Gamma$ is not finitely generated, then $(F, \nu)$ is not in the complete case.
 
-Status: a consequence of Proposition 13.8.3 and [KK09, Theorem 1.5]. This is case 4 of the proof of Theorem 13.1.7.
+Status: a consequence of Proposition 13.8.3 and [KK09, Theorem 1.5]. This is case 4 of the proof of Theorem 13.1.7. Parts 1 and 2 are proved in Lean with the cited theorem [KK09, Theorem 1.5] as a hypothesis, and part 3 is proved in Lean with no hypothesis (tamnd/singularity-lean#716, box A5).
 
-Lean: the cited theorem is `Singularity.LocalUniformizationCompleteCase` in the module `T6Statements`, a statement of type `Prop` that is not proved in Lean. The theorem `Singularity.localUniformizationCellAlgClosed_of_completeCase` (proved) gives a cell from the complete case and the kernel K3. The complete case of part 1 is `Singularity.isCompleteCase_of_rationalRank_eq_one_of_finite` in the module `T6CompleteCase`, in progress (tamnd/singularity-lean#687).
+Lean: the cited theorem is `Singularity.LocalUniformizationCompleteCase` in the module `T6Statements`, a statement of type `Prop` that is not proved in Lean. In `Singularity/Valuation/T6CompleteCase.lean`, with this cited statement as a hypothesis: `Singularity.T6CompleteCase.hasLocalUniformization_of_rationalRank_eq_one_of_finite` (part 1), `Singularity.T6CompleteCase.localUniformizationCompleteCell_one_three` (the complete part of the cell $(1, 3)$) and `Singularity.T6CompleteCase.localUniformizationCompleteCell_two_two` (part 2). The complete part of a cell is the statement `Singularity.T6CompleteCase.LocalUniformizationCompleteCell`. The complete case of part 1 is `Singularity.T6CompleteCase.isCompleteCase_of_rationalRank_eq_one_of_finite`. Part 3 is `Singularity.T6CompleteCase.not_isCompleteCase_of_not_finite`, with no hypothesis. The theorem `Singularity.localUniformizationCellAlgClosed_of_completeCase` (proved) gives a cell from the complete case and the kernel K3.
 
 *Proof.* By Remark 13.1.6, $\kappa_\nu = k$. 1. By Proposition 13.8.3, part 3, $(F, \nu)$ is in the complete case, and Theorem 13.8.5 gives local uniformization, since $k$ is perfect. 2. This is Theorem 13.8.5. 3. This is Proposition 13.8.3, part 1. $\square$
 
@@ -105,7 +105,7 @@ Lean: the cited theorem is `Singularity.LocalUniformizationCompleteCase` in the 
 
 Status: a remark.
 
-Lean: the kernel K3 is the open statement `Singularity.LocalUniformizationNotCompleteCell` in the module `T6Statements`, a definition of type `Prop` and not an axiom. It is the field `k3` of `Singularity.T6CellTableFour`.
+Lean: the kernel K3 is the open statement `Singularity.LocalUniformizationNotCompleteCell` in the module `T6Statements`, a definition of type `Prop` and not an axiom. It is the field `k3` of `Singularity.T6CellTableFour`. The complete part of a cell is `Singularity.T6CompleteCase.LocalUniformizationCompleteCell`, and `Singularity.T6CompleteCase.localUniformizationCellAlgClosed_of_completeCell` (proved, tamnd/singularity-lean#716) joins the two parts into the cell.
 
 | Cell | Value group | Complete case | Status |
 |---|---|---|---|
@@ -155,11 +155,11 @@ Lean: this example is not in Lean.
 
 ### Status
 
-- Proposition 13.8.3 (Proposition 2.7.9) is proved here in full. Part 3 is planned in Lean, in progress (tamnd/singularity-lean#687).
+- Proposition 13.8.3 (Proposition 2.7.9) is proved here in full. Parts 1 and 3 are proved in Lean (tamnd/singularity-lean#716): in part 1 the claim $\Gamma \cong \mathbb{Z}^r$, over each field, and part 3 over an algebraically closed field. Part 2 is not in Lean.
 - Proposition 13.8.4 is proved here from Proposition 13.7.4. It is not in Lean.
 - Definition 13.8.1 is `Singularity.IsCompleteCase` in Lean.
 - Theorem 13.8.2 and Theorem 13.8.5 are theorems of the literature [KK09]. In Lean the complete case over an algebraically closed field is the cited statement `Singularity.LocalUniformizationCompleteCase`, which is not proved in Lean.
-- Corollary 13.8.6 is a consequence of Proposition 13.8.3 and [KK09, Theorem 1.5].
+- Corollary 13.8.6 is a consequence of Proposition 13.8.3 and [KK09, Theorem 1.5]. Its Lean form takes the cited theorem as a hypothesis (tamnd/singularity-lean#716). It is not a Lean proof of the complete parts with no hypothesis.
 
 ### Notes and references
 
