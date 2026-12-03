@@ -442,7 +442,7 @@ This statement is not in Lean.
 - These parts are new in this text and had no check by a second person: the proof of Lemma 7.2.1, part 2, without Lemma 5.1.2; Lemma 7.2.2 in this form; the closed image in Step 1 of the proof of Proposition 7.2.11; the direct proof of HR($F$) in Corollary 7.2.16, part 1, and Remark 7.2.17; the corrected proof of item 5 of Corollary 7.2.18 and Remark 7.2.19; the formula of Example 7.2.5; the claim on $\Lambda_0$ and $\Lambda_1$ in Example 7.2.22; the exercises.
 - This section closes three gaps of the earlier proofs in Chapter 6. The earlier proof of item 5 of Corollary 6.8.14 applied the Frobenius map of $\hat F$ to $F^{1/p}$, which is not inside $\hat F$ (Remark 7.2.19). The earlier proof of HR($F$) in Corollary 6.8.13, part 1, went through M($F$), and so through Theorem 3.47.2, with no need (Remark 7.2.17). Step 1 of the earlier proof of Proposition 6.8.8 used the restriction isomorphism for a Galois extension that may be infinite, but did not show that the image is closed (proof of Proposition 7.2.11). No statement of Chapter 6 changes because of them.
 - M($F$) in Corollaries 7.2.16 and 7.2.18 depends on Proposition 3.50.7, Theorem 3.47.2 in case (a) and Lemma 3.45.8.
-- No outside expert has read this section. Nothing in this section is in Lean.
+- No outside expert has read this section. Only part 1 of Lemma 7.2.1 has a Lean form, and that form is in progress (tamnd/singularity-lean#673, not merged). Section 7.9 describes it.
 
 ### Notes and references
 

@@ -857,7 +857,7 @@ This statement is not in Lean.
 - Proposition 7.4.30 and Corollary 7.4.31 are new. They are claims with a written proof, with no check by a second person. Lemma 7.4.21, part 2, and the first claim of Proposition 7.4.22, part 3, are new as well.
 - The text of this section, its proofs in this form, the examples, Remark 7.4.34 and the exercises had no check by a second person.
 - Theorem 7.4.19, Proposition 7.4.25, Theorem 7.4.27, part 4, and Proposition 7.4.30, part 2, depend on the quoted Theorems 7.4.13 and 7.4.14 and on the facts (A1) to (A6). Proposition 7.4.28, part 5, Lemma 7.4.29, part 2, and the ramified case of Proposition 7.4.30, part 4, depend on Proposition 3.50.7 and Lemma 3.50.10, and so on Theorem 3.47.2 in case (a) when the value group is not finitely generated.
-- (UP$_m$) is open for each $m \ge 3$. No outside expert has read this section. Nothing in this section is in Lean.
+- (UP$_m$) is open for each $m \ge 3$. No outside expert has read this section. Lean has Definitions 7.4.8 and 7.4.26 and some parts of Proposition 7.4.28, Lemma 7.4.29 and Proposition 7.4.30 (on `main`). Lean does not prove (UP$_m$) or Theorem 7.4.27. Section 7.9 describes the Lean work.
 
 ### Notes and references
 

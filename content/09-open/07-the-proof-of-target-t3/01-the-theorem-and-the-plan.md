@@ -138,6 +138,7 @@ The proof of Target T3 that this chapter writes has three layers.
 1. From HR to local uniformization. HR($F$) gives M($F$) by Proposition 3.50.7, and M($F$) gives local uniformization by Lemma 3.45.6. This layer is in Chapter 3. Section 7.5 writes it again with complete proofs (Theorem 7.5.36). When $\Gamma_F$ is not finitely generated, for instance when $F$ is wild, all steps are in Section 7.5, up to quoted results of the literature. Section 7.5 also gives a direct route from HR($F$) to local uniformization that does not use M (Corollary 7.5.39).
 2. The completion. The invariant $d$ splits the fields of the Setting into two classes. Section 7.2 proves $s \le d \le m + 1$, and it gives five equivalent forms of $d \le m$: for instance, $d \le m$ exactly when $\hat F$ is not separable over $F$, and exactly when $F$ lies in the closure of the algebraic closure of a subfield $k(z)$ with $m$ generators. When $d = m + 1$ it gives a tool: each transcendence basis of $F^h$ over $k$ is analytically bounded, so it can be moved a little without a change of the henselization (Theorem 7.2.15 and Corollary 7.2.16).
 3. The two cases. When $d \le m$, Theorem 7.3.12 proves HR($F$). When $d = m + 1$, Theorem 7.4.19 proves HR for the subfield $E_{n_0} = F^{p^{n_0}}(x)$, and the tower $E_{n_0} \subseteq E_{n_0 - 1} \subseteq \dots \subseteq E_0 = F$ with $E_j = F^{p^j}(x)$ carries HR up to $F$. Each link has the degree $p$, and $E_{j-1} = E_j(t^{p^{j-1}})$. Each link uses Theorem 7.4.9: when $d = m + 1$, HR($E$) holds exactly when $\hat E$ is a rational complete field. So the link from $E_j$ to $E_{j-1}$ is exactly an instance of (UP$_m$) for $\mathbb{F} = \hat E_j$ (Proposition 7.4.30). This is the open point.
+4. The formal proof. Section 7.9 gives the Lean statement of Target T3 and its named hypotheses (in progress, tamnd/singularity-lean#673), with the status of each statement of Sections 7.1 to 7.5.
 
 The dependence is this. Section 7.2 uses only Chapter 3 and the quoted facts. Layer 3 is Sections 7.3 and 7.4. It uses Section 7.2 and the quoted Theorems 7.4.13 and 7.4.14.
 
@@ -153,7 +154,7 @@ The dependence is this. Section 7.2 uses only Chapter 3 and the quoted facts. La
 
 - Theorem 7.1.3 and Corollary 7.1.5 are assemblies of results of this project. They add no new step. Remark 7.1.4 is a consequence of the results it names. Remark 7.1.6 is a report.
 - These statements are new in this text and had no check by a second person. No outside expert has read them.
-- Nothing in this section is in Lean.
+- No statement of this section is proved in Lean on `main`. The Lean lines give the Lean names of Definitions 7.1.1 and 7.1.2. The Lean form of Theorem 7.1.3 with named hypotheses is in progress (tamnd/singularity-lean#673, not merged). Section 7.9 describes it.
 
 ### Notes and references
 

@@ -699,7 +699,7 @@ The direct route of Corollary 7.5.39 is new. It is not a repair, because the rou
 - The restated statements are claims of this project with written proofs, from Sections 3.45, 3.46, 3.47, 3.50 and 5.5. In their form in Chapter 3, Lemmas 3.45.7 and 3.45.8 had a line by line reading inside the project. This text checked all of them again for item C7, with no check by a second person.
 - Corollaries 7.5.8, 7.5.23 and 7.5.39, Proposition 7.5.22 in this form, Lemma 7.5.37, Proposition 7.5.38 and Example 7.5.41 are new. They are claims with a written proof, with no check by a second person.
 - Theorem 7.5.36 rests on Theorem 3.47.2 in case (b) when $\Gamma_F$ is finitely generated. For a wild field it rests only on this section and the quoted results.
-- No outside expert has read this section. Only Lemma 7.5.3 is in Lean.
+- No outside expert has read this section. Lemma 7.5.3 is in Lean. Lean proves parts of Lemmas 7.5.5, 7.5.7 and 7.5.37 on `main`. The work in progress of tamnd/singularity-lean#673 proves the step from HR to M and local uniformization (Theorem 7.5.36 and Corollary 7.5.39) from the named hypothesis `RationalM`, which is Theorem 7.5.30. Theorem 7.5.30 is not proved in Lean. Section 7.9 describes it.
 
 ### Notes and references
 

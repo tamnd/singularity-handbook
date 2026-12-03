@@ -392,7 +392,7 @@ This statement is not in Lean.
 - The text of this section, Examples 7.3.2, 7.3.5, 7.3.8 and 7.3.11, Remark 7.3.16 and the exercises are new and had no check by a second person.
 - We found no false step in the proofs of Chapter 6 that this section restates. Remark 7.3.16 lists the points where this text adds steps or separates dependences.
 - M($F$) in Corollary 7.3.14 depends on Proposition 3.50.7, Theorem 3.47.2 in case (a) and Lemma 3.45.8.
-- No outside expert has read this section. Nothing in this section is in Lean.
+- No outside expert has read this section. Lean proves only the step in the value group of Lemma 7.3.9 (on `main`). In the work in progress of tamnd/singularity-lean#673, Theorem 7.3.12 is a named hypothesis, and Corollary 7.3.14 is proved from named hypotheses. Section 7.9 describes it.
 
 ### Notes and references
 
