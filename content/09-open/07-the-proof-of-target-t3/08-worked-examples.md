@@ -270,7 +270,84 @@ The same field is an Artin-Schreier extension of two rational subfields, $E = k(
 
 ### M and local uniformization from end to end
 
-(to be written)
+We go on with the field $F = k(x, u, w)$ of Example 7.8.8. Theorem 7.5.36 says that M($F$), a good ring and HR($F$) are equivalent. We now go around this circle by hand. We start from the good ring $R$ of $E$ (Example 7.8.2), we lift it to a good ring of $F$ by the chart lemma, we read off HR($F$) from it, and we use it as a state for M.
+
+**Example 7.8.10 (a good ring of F by the chart lemma).** Let $F$ be as in Example 7.8.8, and let $\xi$, $z$ and $R = k[\xi, z]_{(\xi, z - 1)}$ be as in Example 7.8.2. Put
+
+$$v = \xi^qw, \qquad h(V) = V^p - \xi^{(p-1)q}V - z^{-q} \in R[V].$$
+
+1. $\nu(v) = 0$, the residue of $v$ is $1$, and $h(v) = 0$.
+2. Let $T = R[v]_{\mathfrak{p}}$ with $\mathfrak{p} = \mathfrak{m}_F \cap R[v]$. Then $T$ is a regular local ring of dimension $2$ with the regular system of parameters $(\xi, v - 1)$. It is essentially of finite type over $k$, dominated by $\nu$, with the fraction field $F$, and $R \subseteq T$.
+3. $T$ is a good ring of $F$ with the parameters $(\xi, v - 1)$.
+4. In $T$ we have $z^{-q} - 1 = (v - 1)^p - \xi^{(p-1)q}v$. So $z - 1 \in \mathfrak{m}_T^2$, and $(\xi, z - 1)$ is not a regular system of parameters of $T$.
+
+This illustrates Lemma 7.5.33 with $d = 2$, $e = 1$, $c = 1$ and $n = 2$.
+
+Status: elementary, from Examples 7.8.2 and 7.8.8 and Lemma 7.5.33. New in this text, with no check by a second person.
+
+This statement is not in Lean.
+
+*Proof.* (1) We have $\nu(\xi) = 1/p$ and $\nu(w) = -q/p$, so $\nu(v) = 0$. Write $u = x^{1 - 1/p}(1 + \varepsilon)$ and $w = x^{-q/p}(1 + \varepsilon')$ with $\nu(\varepsilon), \nu(\varepsilon') > 0$. Then $\xi = x^{1/p}(1 + \varepsilon)^{-1}$, and $v = (1 + \varepsilon)^{-q}(1 + \varepsilon')$ has the residue $1$. Next, $x = \xi^pz$ gives $x^{-q} = \xi^{-pq}z^{-q}$, so
+
+$$h(v) = \xi^{pq}w^p - \xi^{pq}w - z^{-q} = \xi^{pq}(w^p - w) - z^{-q} = \xi^{pq}x^{-q} - z^{-q} = 0.$$
+
+(2) We check the data of Lemma 7.5.33 with $L = F$, $n = \operatorname{trdeg}_kF = 2$, the ring $R$ of dimension $d = 2$, and $e = 1$ element $v$ in the role of $\xi_1$, with the residue $\lambda_1 = 1$. The element $z$ has the residue $1$, so it is a unit of $R$, and $h \in R[V]$. We have $F = E(w) = E(v)$, so $T$ has the fraction field $F$. Let $\mathfrak{n} = (\xi, z - 1, V - 1) \subseteq R[V]$ and $P = R[V]_{\mathfrak{n}}$. Take $c = 1$, $h_1 = h$, and $g = (\xi, V - 1)$ in $\mathfrak{n}P$. Then $c + n = 3 = d + e$, and $h_1$ maps to $h(v) = 0$. It remains to show that $(h, \xi, V - 1)$ generates $\mathfrak{n}P$. Modulo $(\xi, V - 1)$ we have
+
+$$h \equiv 1 - z^{-q} = z^{-q}(z - 1)(1 + z + \dots + z^{q-1}).$$
+
+The factor $z^{-q}$ is a unit, and $1 + z + \dots + z^{q-1}$ has the residue $q$, which is not $0$ in $k$ because $p \nmid q$. So it is a unit of $P$, and $z - 1 \in (h, \xi, V - 1)$. So $(h, \xi, V - 1) = \mathfrak{n}P$. Lemma 7.5.33 gives part 2.
+
+(3) The first parameter $\xi$ has the value $1/p \ne 0$. So $T$ is a good ring (Definition 7.5.32).
+
+(4) The relation $h(v) = 0$ gives $z^{-q} = v^p - \xi^{(p-1)q}v$, and $v^p - 1 = (v - 1)^p$. Both $(v - 1)^p$ and $\xi^{(p-1)q}v$ lie in $\mathfrak{m}_T^2$, since $p \ge 2$ and $(p - 1)q \ge 2$. Also $z^{-q} - 1 = -z^{-q}(z - 1)(1 + z + \dots + z^{q-1})$ is $z - 1$ times a unit. So $z - 1 \in \mathfrak{m}_T^2$. $\square$
+
+The choice of $g$ matters. With $g = (\xi, z - 1)$ the hypothesis of Lemma 7.5.33 fails: modulo $(\xi, z - 1)$ we get $h \equiv V^p - 1 = (V - 1)^p$, and the ideal $(\xi, z - 1, (V - 1)^p)$ does not contain $V - 1$. Part 4 says the same thing inside $T$. The old parameter $z - 1$ of $R$ is not a parameter of $T$. It is replaced by $v - 1$, whose $p$-th power is $z - 1$ up to a unit and a term in $\xi$.
+
+**Example 7.8.11 (HR from the good ring).** Let $T$ be the good ring of Example 7.8.10, and let $E'' = k(\xi, v)$.
+
+1. $\xi$ and $v$ are algebraically independent over $k$, and $F = E''(z)$ with
+$$z^q = \rho, \qquad \rho = \frac{1}{v^p - \xi^{(p-1)q}v} \in E''.$$
+2. $F \subseteq E''^h$. So HR($F$) holds with the coordinates $(\xi, v - 1)$.
+
+This illustrates Proposition 7.5.34. It gives a second pair of HR coordinates of $F$, next to the pair $(x, w + \lambda u)$ of Example 7.8.9.
+
+Status: elementary, from Example 7.8.10. New in this text, with no check by a second person.
+
+This statement is not in Lean.
+
+*Proof.* (1) We have $x = \xi^pz$, $u = \xi^{p-1}z$ and $w = \xi^{-q}v$, so $F = k(\xi, z, v)$. The relation $h(v) = 0$ gives $z^{-q} = v^p - \xi^{(p-1)q}v$. So $z$ is algebraic over $k(\xi, v)$, and $\operatorname{trdeg}_kk(\xi, v) = 2$.
+
+(2) The element $\rho$ has the value $0$ and the residue $1$, because $v$ has the residue $1$ and $\nu(\xi) > 0$. The polynomial $Z^q - \rho$ has coefficients in the valuation ring of $E''$, and its reduction $Z^q - 1$ has the simple root $1$, since $p \nmid q$. Take $E''^h$ inside $F^h$ (H1). Both valuation rings are henselian (H5). So $Z^q - \rho$ has exactly one root with the residue $1$ in $F^h$, and it lies in $E''^h$. The element $z \in F$ is such a root. So $z \in E''^h$, and $F = E''(z) \subseteq E''^h$. Since $\nu(\xi) = 1/p \ne 0$, HR($F$) holds with $(\xi, v - 1)$, and also with $(\xi, v)$. $\square$
+
+The proof of Proposition 7.5.34 goes through étale algebras and the completion of $T$. Here the étale map is visible. The ring $B' = k[\xi, z, z^{-1}, v]$ of Example 7.8.12 contains $\rho = z^q$ and $\rho^{-1}$, it is generated over $k[\xi, v, \rho]$ by $z$, a root of $Z^q - \rho$, and the derivative $qz^{q-1}$ is a unit of $B'$.
+
+**Example 7.8.12 (M and local uniformization for F).** Let $T$ be the good ring of Example 7.8.10, and let $D = \{\xi\}$.
+
+1. $(T, D)$ is a state of $F$ (Definition 7.5.1).
+2. The elements of $\Sigma = \{x, u, w, u - x\}$ are monomials of $(T, D)$:
+$$x = \xi^p \cdot z, \qquad u = \xi^{p-1} \cdot z, \qquad w = \xi^{-q} \cdot v, \qquad u - x = \xi^{p-1} \cdot z(1 - \xi),$$
+with the units $z$, $v$ and $z(1 - \xi)$ of $T$. The set $\Sigma$ is totally ordered by divisibility in $T$, in the order $w \mid u$, $u \mid u - x$, $u - x \mid u$, $u \mid x$.
+3. Let $B' = k[\xi, z, z^{-1}, v]$. Then $B'$ is an affine model of $F/k$ with $x, u, u - x, v \in B' \subseteq \mathcal{O}_F$, and $B'_{\mathfrak{m}_F \cap B'} = T$ is regular.
+4. M($F$) holds, and $\nu$ has local uniformization on $F$.
+5. The element $z - 1$ is not a monomial of $(T, D)$.
+
+This illustrates Theorem 7.5.36, Lemma 7.5.3 and Corollary 7.5.39.
+
+Status: parts 1 to 3 and 5 are elementary, from Example 7.8.10. Part 4 is Theorem 7.5.36 and Corollary 7.5.39 applied to Example 7.8.9 or 7.8.11, and it has their status: it rests on Theorem 7.5.30 in case (a), with the inputs listed in Remark 7.5.40. New in this text, with no check by a second person.
+
+This statement is not in Lean.
+
+*Proof.* (1) $T$ is a regular local ring, essentially of finite type over $k$, with the fraction field $F$ and dominated by $\nu$, and $\xi$ is a part of the regular system of parameters $(\xi, v - 1)$ (Example 7.8.10).
+
+(2) The four formulas come from Examples 7.8.2 and 7.8.10. The elements $z$, $v$ and $z(1 - \xi)$ lie in $T$ and have the value $0$, so they are units by rule (U). Two monomials $\xi^a\cdot(\text{unit})$ and $\xi^b\cdot(\text{unit})$ satisfy: the first divides the second if and only if $a \le b$. The exponents are $p$, $p - 1$, $-q$ and $p - 1$. So $\Sigma$ is totally ordered by divisibility, and the order is the order of the values $1$, $1 - 1/p$, $-q/p$, $1 - 1/p$.
+
+(3) The ring $B'$ is a finitely generated $k$-algebra with the fraction field $F$. Its generators have the values $1/p$, $0$, $0$ and $0$, so $B' \subseteq \mathcal{O}_F$. The ring $R[v]$ is a localization of $B'$, because $R = k[\xi, z]_{(\xi, z - 1)}$ and $z^{-1} \in R$. So $B'_{\mathfrak{m}_F \cap B'} = R[v]_{\mathfrak{p}} = T$, which is regular by Example 7.8.10.
+
+(4) Example 7.8.9 or Example 7.8.11 gives HR($F$). Theorem 7.5.36 gives M($F$) and local uniformization. Corollary 7.5.39 gives local uniformization by the direct route, because $\Gamma_F = \mathbb{Z}[1/p]$ is not finitely generated.
+
+(5) By Example 7.8.10, part 4, $z - 1$ is a unit times $(v - 1)^p - \xi^{(p-1)q}v$. If $z - 1 = \xi^a\varepsilon$ with a unit $\varepsilon$, then $a \ge 1$, because $\nu(z - 1) > 0$. Then $(v - 1)^p \in \xi T$. But $T/\xi T$ is a regular local ring of dimension $1$ with the parameter the class of $v - 1$, so $(v - 1)^p \notin \xi T$. $\square$
+
+Part 3 is local uniformization for the finite set $\{x, u, u - x, v\}$, by hand: the center of $\nu$ on $\operatorname{Spec}B'$ is the point $\xi = 0$, $z = 1$, $v = 1$, and $B'$ is regular there. M($F$) asks for more. For each finite $\Sigma$ it asks for a later state in which $\Sigma$ becomes a set of monomials, totally ordered by divisibility. For $\Sigma = \{z - 1\}$ part 5 shows that the state $(T, D)$ is not enough. A later state exists by Theorem 7.5.36. Its construction goes through the key polynomials of $E'' = k(\xi, v)$ in case (A) and the toric charts of Proposition 7.5.29, and then up to $F$ by Lemma 7.5.5.
 
 ### Steps by a p-th root
 
