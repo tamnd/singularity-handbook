@@ -1,7 +1,7 @@
 ---
 title: The blowup of a regular local ring
 nodes: [SG0000003C]
-sources: [Mat, Hir64, AM69, Har]
+sources: [Mat, Hir64, AM69, Har, Stacks]
 status: drafted
 drafted_by: writer
 reviewed_by: []
@@ -9,6 +9,8 @@ reviewed_by: []
 ## The blowup of a regular local ring
 
 Each resolution algorithm blows up regular centers in a regular ambient space, and it needs that the result is again regular. In this section we prove this for the simplest center, a closed point. We work with one affine chart of the blowup at a time. The proof is algebraic, and it holds in every characteristic. The main tool is the structure of the associated graded ring of a regular local ring.
+
+*Why the blowup of a regular local ring.* Each step of a resolution is a blowup, and the ambient space must stay regular after each step, so that the next step can use the same tools. Theorem 1.10.6 is the local form of this fact when the center is a point. Volume 4 uses the case of dimension $2$ to prove that the blowup of a regular surface at a closed point is regular, with an exceptional curve that is a projective line (Volume 4, Theorem 1.1.7). The quadratic transforms of Zariski in Volume 5, Section 1.1 are local rings of the charts of this section, and Volume 5 uses Theorem 1.10.6 to see that they are regular.
 
 Throughout the section, $(R, \mathfrak{m}, \kappa)$ is a regular local ring of dimension $n$.
 
@@ -25,7 +27,7 @@ Lean: `Singularity.Algebra.coeff_mem_maximalIdeal_of_aeval_mem_pow`
 $$\dim_\kappa \mathfrak{m}^k/\mathfrak{m}^{k+1} = \binom{k+n}{n} - \binom{k-1+n}{n} = \binom{k+n-1}{n-1},$$
 and this is the number of the monomials of degree $k$ in $n$ variables. So in each degree, $\varphi$ is a surjective $\kappa$-linear map between vector spaces of the same finite dimension, and it is bijective. For the second statement, the image of $F(x_1, \dots, x_n)$ in $\mathfrak{m}^k/\mathfrak{m}^{k+1}$ is $\varphi(\bar F)$, where $\bar F$ is the reduction of $F$ modulo $\mathfrak{m}$. $\square$
 
-In particular, $\operatorname{gr}(R)$ is a domain. For $a \in R$ with $a \ne 0$, let $\operatorname{in}(a)$ be the image of $a$ in $\mathfrak{m}^j/\mathfrak{m}^{j+1}$, where $j$ is the largest integer with $a \in \mathfrak{m}^j$. This $j$ exists by the intersection theorem of Krull [AM69, Chapter 10]. Since $\operatorname{gr}(R)$ is a domain, $\operatorname{in}(ab) = \operatorname{in}(a) \operatorname{in}(b)$ for $a, b \ne 0$.
+In particular, $\operatorname{gr}(R)$ is a domain. For $a \in R$ with $a \ne 0$, let $\operatorname{in}(a)$ be the image of $a$ in $\mathfrak{m}^j/\mathfrak{m}^{j+1}$, where $j$ is the largest integer with $a \in \mathfrak{m}^j$. This $j$ exists by the intersection theorem of Krull [AM69, Theorem 10.17], [Stacks, Tag 00IP], which gives $\bigcap_j \mathfrak{m}^j = 0$. Since $\operatorname{gr}(R)$ is a domain, $\operatorname{in}(ab) = \operatorname{in}(a) \operatorname{in}(b)$ for $a, b \ne 0$.
 
 **Corollary 1.10.2.** Let $x \in \mathfrak{m} \setminus \mathfrak{m}^2$ and let $k, j \ge 0$. If $a \in R$ and $x^j a \in \mathfrak{m}^{k+j}$, then $a \in \mathfrak{m}^k$.
 
@@ -45,7 +47,7 @@ The blowup of $\operatorname{Spec} R$ at the closed point is covered by the spec
 
 The elements of the second description form a subring, because $(b/x^k)(c/x^l) = bc/x^{k+l}$ with $bc \in \mathfrak{m}^{k+l}$, and $b/x^k + c/x^l = (x^l b + x^k c)/x^{k+l}$ with $x^l b + x^k c \in \mathfrak{m}^{k+l}$. A product of $k$ fractions $a_i/x$ has this form, and conversely $b/x^k$ with $b \in \mathfrak{m}^k$ is a sum of such products. So the two descriptions agree.
 
-Now let $x \in \mathfrak{m} \setminus \mathfrak{m}^2$. Then $x$ is a member of a minimal set of generators of $\mathfrak{m}$, by the lemma of Nakayama. So there are $y_1, \dots, y_d$ with $d = n - 1$ such that $x, y_1, \dots, y_d$ generate $\mathfrak{m}$.
+Now let $x \in \mathfrak{m} \setminus \mathfrak{m}^2$. Then $x$ is a member of a minimal set of generators of $\mathfrak{m}$, by the lemma of Nakayama [Stacks, Tag 00DV]. So there are $y_1, \dots, y_d$ with $d = n - 1$ such that $x, y_1, \dots, y_d$ generate $\mathfrak{m}$.
 
 Lean: `Singularity.Algebra.exists_fin_cons_span_eq_maximalIdeal`
 
@@ -82,13 +84,13 @@ Node: SG0000003C · Lean: `Singularity.Algebra.isRegularRing_blowupChart`, `Sing
 
 *Proof.* Let $B = R[\mathfrak{m}/x]$. By the surjection $\psi$, $B$ is a quotient of a polynomial ring over $R$ in finitely many variables, so it is Noetherian by the basis theorem of Hilbert. The ring $R$ is a domain by Theorem 1.3.3, and $x \ne 0$. So $B$ is a subring of the domain $R_x$, and it is a domain.
 
-We apply Lemma 1.10.5 with $A = B$ and $t = x$. Since $R \subseteq B \subseteq R_x$ and $x$ is a unit of $R_x$, we have $B_x = R_x$. Each localization of $R_x$ at a prime ideal is a localization of $R$ at a prime ideal, so it is regular by Corollary 1.6.9. Thus $B_x$ is regular. By Proposition 1.10.4, $B/xB$ is a polynomial ring over the field $\kappa$, and a polynomial ring over a field is a regular ring [Mat, Theorem 19.5]. By Lemma 1.10.5, $B$ is regular. $\square$
+We apply Lemma 1.10.5 with $A = B$ and $t = x$. Since $R \subseteq B \subseteq R_x$ and $x$ is a unit of $R_x$, we have $B_x = R_x$. Each localization of $R_x$ at a prime ideal is a localization of $R$ at a prime ideal, so it is regular by Corollary 1.6.9. Thus $B_x$ is regular. By Proposition 1.10.4, $B/xB$ is a polynomial ring over the field $\kappa$, and a polynomial ring over a field is a regular ring [Mat, Theorem 19.5], [Stacks, Tag 00OQ]. By Lemma 1.10.5, $B$ is regular. $\square$
 
 The theorem says that the blowup of a regular scheme at a closed point is regular, because the blowup is covered by the spectra of these charts. The blowup along a regular center of higher dimension is also regular [Hir64]. The library does not have this case yet.
 
-### Two examples
+### Examples
 
-In the next two examples we compute charts of global rings. Let $A$ be a domain, let $\mathfrak{m}$ be an ideal of $A$ and let $x \in \mathfrak{m}$ with $x \ne 0$. We define the chart $A[\mathfrak{m}/x]$ as in Definition 1.10.3: it is the subring of $A_x$ that $A$ and the fractions $a/x$ with $a \in \mathfrak{m}$ generate. If $\mathfrak{m}$ is a maximal ideal, then the localization of $A[\mathfrak{m}/x]$ at the multiplicative set $A \setminus \mathfrak{m}$ is the chart $A_\mathfrak{m}[\mathfrak{m}A_\mathfrak{m}/x]$ of the local ring.
+In the next three examples we compute charts of global rings. Let $A$ be a domain, let $\mathfrak{m}$ be an ideal of $A$ and let $x \in \mathfrak{m}$ with $x \ne 0$. We define the chart $A[\mathfrak{m}/x]$ as in Definition 1.10.3: it is the subring of $A_x$ that $A$ and the fractions $a/x$ with $a \in \mathfrak{m}$ generate. If $\mathfrak{m}$ is a maximal ideal, then the localization of $A[\mathfrak{m}/x]$ at the multiplicative set $A \setminus \mathfrak{m}$ is the chart $A_\mathfrak{m}[\mathfrak{m}A_\mathfrak{m}/x]$ of the local ring.
 
 **Example 1.10.7 (the blowup of the plane).** Let $k$ be a field, let $A = k[x, y]$ and let $\mathfrak{m} = (x, y)$. Let $u = y/x$. The chart for $x$ is $B = A[\mathfrak{m}/x] = k[x, u]$, with $y = xu$. The elements $x$ and $u$ are algebraically independent over $k$, because they generate the field $k(x, y)$ of transcendence degree $2$. So $B$ is a polynomial ring in $x$ and $u$. Also $\mathfrak{m}B = (x, xu) = xB$, and the exceptional divisor of the chart is $\operatorname{Spec} B/xB = \operatorname{Spec} k[u]$, a line. In the same way, the chart for $y$ is $k[y, w]$ with $w = x/y$ and $x = yw$. On the overlap, $uw = 1$. So the two lines glue to the projective line $\mathbb{P}^1_k$, as Proposition 1.10.4 predicts.
 
@@ -116,10 +118,24 @@ Compare this with Proposition 1.10.4. The local ring of the cone has embedding d
 
 Lean: `Singularity.Example.cone_chart_x`, `Singularity.Example.cone_chart_z`, `Singularity.Example.cone_overlap` (the chart equations only)
 
+**Example 1.10.9 (the blowup of 3-space and the strict transform of the cone).** Let $k$ be a field, let $A = k[x, y, z]$ and let $\mathfrak{m} = (x, y, z)$. The local ring $R = A_\mathfrak{m}$ is regular of dimension $3$ [Stacks, Tag 00OQ], and $x \in \mathfrak{m} \setminus \mathfrak{m}^2$. We check Proposition 1.10.4 and Theorem 1.10.6 for the chart for $x$.
+
+Let $u = y/x$ and $v = z/x$. Then $A[\mathfrak{m}/x] = k[x, u, v]$, with $y = xu$ and $z = xv$. The elements $x, u, v$ generate the field $k(x, y, z)$ of transcendence degree $3$, so they are algebraically independent, and $B = k[x, u, v]$ is a polynomial ring. It is a regular ring [Stacks, Tag 00OQ], as Theorem 1.10.6 says. The chart $R[\mathfrak{m}/x]$ of the local ring is the localization of $B$ at $A \setminus \mathfrak{m}$, so it is also regular. Here $d = 2$, with $y_1 = y$ and $y_2 = z$, and $\psi$ sends $T_1$ to $u$ and $T_2$ to $v$. Also $\mathfrak{m}B = (x, xu, xv) = xB$ and $B/xB = k[u, v]$, so the exceptional divisor of the chart is the plane $\mathbb{A}^2_k$, as Proposition 1.10.4 says. It is the chart $X \ne 0$ of $\mathbb{P}^2_k$, with $u = Y/X$ and $v = Z/X$. At the origin $\mathfrak{n} = (x, u, v)$ of the chart, the local ring $B_\mathfrak{n}$ has the regular system of parameters $x, y/x, z/x$.
+
+Now let $F = xy - z^2$, the equation of the cone of Example 1.10.8. Then
+$$F(x, xu, xv) = x \cdot xu - x^2v^2 = x^2(u - v^2).$$
+The factor $x^2$ is the exceptional divisor with multiplicity $2$, the order of $F$ at the origin. The strict transform of the cone is $V(u - v^2) \subseteq \operatorname{Spec} B$. Its ring is $k[x, u, v]/(u - v^2) \cong k[x, v]$. This is the chart for $x$ of Example 1.10.8. So on this chart the strict transform of the cone agrees with the blowup of the cone, and it is regular. The strict transform meets the exceptional divisor $x = 0$ in the curve $u = v^2$ of the plane $\operatorname{Spec} k[u, v]$. With $u = Y/X$ and $v = Z/X$, this is the conic $XY = Z^2$ in $\mathbb{P}^2_k$, the exceptional divisor of the blowup of the cone in Example 1.10.8.
+
 ### The Lean proof
 
 The results of this section are in `Singularity/Algebra/BlowupChart.lean`. The Lean proof follows the proofs of this section. For Proposition 1.10.1 it uses `Singularity.Algebra.length_grPiece_eq_choose`, the dimension count of Theorem 3.3.13. In the proof of Proposition 1.10.4, the Lean proof works with the fractions $b/x^k$ of Definition 1.10.3, which `Singularity.Algebra.mem_blowupChart_iff` describes. The regularity of the polynomial ring over a field comes from Mathlib. The main theorems use only the axioms `propext`, `Classical.choice` and `Quot.sound`.
 
 ### Notes and references
 
-Proposition 1.10.1 is [AM69, Theorem 11.22]. Matsumura treats it in [Mat, Section 14]. The regularity of the blowup of a regular scheme along a regular center is a standard step of each resolution proof. Hironaka proves it in [Hir64]. For the blowup itself, see [Har, Section II.7].
+Proposition 1.10.1 is [AM69, Theorem 11.22] and [Stacks, Tag 00NO]. Matsumura treats it in [Mat, Section 14]. The regularity of the blowup of a regular scheme along a regular center is a standard step of each resolution proof. Hironaka proves it in [Hir64]. For the blowup itself, see [Har, Section II.7], and for the affine charts $R[I/x]$ of a blowup see [Stacks, Tags 052P and 01OF].
+
+### Exercises
+
+1. Let $k$ be a field of characteristic different from $2$, let $A = k[x, y]$ and let $f = y^2 - x^4$, the tacnode. Show that the strict transform of $V(f)$ in the chart for $x$ is $V(u^2 - x^2)$ with $u = y/x$, that it is a node at the origin of the chart, and that the strict transform does not meet the exceptional divisor in the chart for $y$. Show that one more blowup of the chart at its origin gives two disjoint regular curves. Hint: use the formula $f(x, xu) = x^d f'(x, u)$ of Example 1.10.7 with $d = 2$. For the second blowup, put $u = xu'$, and get $x^2(u'^2 - 1)$.
+2. Show that the hypothesis $x \notin \mathfrak{m}^2$ is necessary in Proposition 1.10.4. Let $k$ be a field, let $A = k[x, y]$, let $\mathfrak{m} = (x, y)$ and let $s = x^2$. Show that $A[\mathfrak{m}/s] = k[x, x^{-1}, y/x^2]$ and that $A[\mathfrak{m}/s]/sA[\mathfrak{m}/s] = 0$. Hint: $x/s = 1/x$ is in the chart, so $x$ and $s$ are units.
+3. Show that Theorem 1.10.6 needs the hypothesis that $R$ is regular. Let $k$ be a field, let $A = k[x, y, z]/(xy - z^4)$ and let $\mathfrak{m} = (x, y, z)$. Show that $z \notin \mathfrak{m}^2$ and that the chart $A[\mathfrak{m}/z]$ is $k[z, a, b]/(ab - z^2)$ with $a = x/z$ and $b = y/z$. Conclude that this chart is not regular at the point $(z, a, b)$. Hint: $ab = xy/z^2 = z^2$. The ring $k[z, a, b]/(ab - z^2)$ is a domain of dimension $2$, and it maps onto the chart, which is a domain of dimension $2$, so the map is an isomorphism. At the point $(z, a, b)$ the chart is the cone of Example 1.10.8, and Exercise 2 of Section 1.7 shows that the vertex of the cone is not regular.

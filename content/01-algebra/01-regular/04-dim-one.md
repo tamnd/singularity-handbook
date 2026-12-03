@@ -10,6 +10,8 @@ reviewed_by: []
 
 In dimension 1 there is a complete description of the regular local rings. A Noetherian local domain of dimension 1 is regular if and only if it is a discrete valuation ring, and if and only if it is integrally closed. The last condition is the important one for geometry. Integral closure is a construction that we can do on each curve, and the theorem tells us that its result is regular. This is the reason why the resolution of curves is easy, and Volume 4 uses it.
 
+*Why dimension 1.* The local rings of dimension 1 are the local rings of curves, and also the local rings of a variety at the generic points of its prime divisors. The theorem of this section has three uses in the book. First, it reduces the resolution of a curve to the normalization, which Chapter 2 constructs (Section 2.5). Second, it says that on a normal variety the local ring at a prime divisor is a discrete valuation ring, so each prime divisor gives a valuation. The exceptional divisors of the blowups in Volume 4 give the valuations that Volume 3 studies in this way. Third, the implication $4 \Rightarrow 1$ is the first case of the normality criterion of Serre, which the notes at the end of this section state: a normal Noetherian ring is regular in codimension 1.
+
 Throughout this section, $(R, \mathfrak{m}, \kappa)$ is a Noetherian local domain of dimension 1, and $K$ is its field of fractions.
 
 ### The prime ideals
@@ -41,7 +43,7 @@ We prove $1 \Leftrightarrow 2$, $2 \Rightarrow 3$, $3 \Rightarrow 4$ and $4 \Rig
 
 By the intersection theorem of Krull (Corollary 4.1.8), $\bigcap_{n \ge 0} \mathfrak{m}^n = 0$. Thus there is a largest $n$ such that $a \in \mathfrak{m}^n = (t^n)$. Write $a = u t^n$. If $u \in \mathfrak{m}$, then $a \in \mathfrak{m}^{n+1}$, and this contradicts the choice of $n$. Thus $u$ is a unit. For the uniqueness, assume that $u t^n = u' t^{n'}$ with units $u, u'$ and $n < n'$. Since $R$ is a domain, we can cancel $t^n$ and get $u = u' t^{n'-n} \in \mathfrak{m}$. This is false, because $u$ is a unit.
 
-Now define $v : K^\times \to \mathbb{Z}$ by $v(a/b) = n - m$, where $a = u t^n$ and $b = u' t^m$. The value does not depend on the choice of $a$ and $b$, because $a/b = (u/u') t^{n-m}$, and the uniqueness above shows that the exponent is determined by the element of $K$. The map $v$ is a homomorphism of groups, and $v(x + y) \ge \min(v(x), v(y))$, because $u t^n + u' t^m = t^{\min(n,m)} \cdot (\text{an element of } R)$. An element $x \in K^\times$ is in $R$ if and only if $v(x) \ge 0$. Thus $R$ is the valuation ring of the discrete valuation $v$, and $t$ is a uniformizer. $\square$
+Now define $v : K^\times \to \mathbb{Z}$ by $v(a/b) = n - m$, where $a = u t^n$ and $b = u' t^m$. The value does not depend on the choice of $a$ and $b$, because $a/b = (u/u') t^{n-m}$, and the uniqueness above shows that the exponent is determined by the element of $K$. The map $v$ is a homomorphism of groups, and $v(x + y) \ge \min(v(x), v(y))$ when $x + y \ne 0$. For $x, y \in R$ this holds because $u t^n + u' t^m = t^{\min(n,m)} \cdot (\text{an element of } R)$. For general $x, y \in K^\times$, write $x = a/c$ and $y = b/c$ with a common denominator $c$. Then $v(x + y) = v(a + b) - v(c) \ge \min(v(a), v(b)) - v(c) = \min(v(x), v(y))$. An element $x \in K^\times$ is in $R$ if and only if $v(x) \ge 0$. Thus $R$ is the valuation ring of the discrete valuation $v$, and $t$ is a uniformizer. $\square$
 
 *Proof of $3 \Rightarrow 4$.* Each valuation ring is integrally closed [AM69, Proposition 5.18]. We give the argument. Let $v$ be the valuation, let $x \in K$ be integral over $R$, and assume that $x \notin R$. Then $v(x) < 0$, so $x^{-1} \in \mathfrak{m}$. Let
 $$x^n + a_1 x^{n-1} + \dots + a_n = 0$$
@@ -95,6 +97,18 @@ Now let $f \in \operatorname{Frac}(S)$ be integral over $S$. Then $f$ is integra
 
 Geometrically, $V(xy - z^2) \subseteq \mathbb{A}^3_k$ is a cone over a conic. It is normal, and its vertex is a singular point. Normalization resolves the singularities of curves, but it does not resolve the singularities of surfaces.
 
+**Example 1.4.7 (the circle at a point).** The examples above show rings that are not regular. Here we follow the proof of Theorem 1.4.2 in a ring that is regular, and we compute its valuation. Let $k$ be a field of characteristic different from 2, let $A = k[x, y]/(x^2 + y^2 - 1)$, and let $R$ be the localization of $A$ at the maximal ideal $(x - 1, y)$ of the point $P = (1, 0)$.
+
+*$R$ is a Noetherian local domain of dimension 1.* The polynomial $y^2 + (x^2 - 1)$ is irreducible in $k[x][y]$, because $1 - x^2$ is not a square in $k[x]$. Indeed, if $1 - x^2 = (ax + b)^2$, then $a^2 = -1$, $2ab = 0$ and $b^2 = 1$, so $b \ne 0$ and $a = 0$, which contradicts $a^2 = -1$. Thus $A$ and $R$ are domains. The maximal ideal $\mathfrak{m}$ of $R$ is not $0$, because $y \ne 0$ in $R$, so $\dim R \ge 1$. We show below that $\mathfrak{m}$ is principal, so Corollary 1.1.3 gives $\dim R \le 1$.
+
+*The maximal ideal is principal.* In $R$ we have $(x - 1)(x + 1) = x^2 - 1 = -y^2$. The element $x + 1$ takes the value $2 \ne 0$ at $P$, so it is not in $(x - 1, y)$, and it is a unit of $R$. Thus
+$$x - 1 = -\frac{y^2}{x + 1} \in (y),$$
+and $\mathfrak{m} = (x - 1, y) = (y)$. By Theorem 1.4.2, $R$ is regular, it is a discrete valuation ring with uniformizer $y$, and it is integrally closed.
+
+*The valuation.* Let $v$ be the valuation of $R$. Then $v(y) = 1$, $v(x + 1) = 0$, and $v(x - 1) = v(y^2) - v(x + 1) = 2$. The tangent line $x = 1$ of the circle at $P$ meets the circle with multiplicity 2, and this is the number $v(x - 1)$. The rational function $g = (x - 1)/y$ has $v(g) = 1$, so it is in $\mathfrak{m}$, and indeed $g = -y/(x + 1)$. Its inverse $y/(x - 1)$ has value $-1$, so it is not in $R$.
+
+*The proof of $4 \Rightarrow 2$ in this ring.* Take $a = x - 1$ in Step 1. Then $\mathfrak{m}^2 = (y^2) = (x - 1) = (a)$, and $\mathfrak{m} = (y) \not\subseteq (a)$ because $v(y) = 1 < 2$. So $n = 2$, and we can take $b = y \in \mathfrak{m} \setminus (a)$. Step 2 gives $y_0 = a/b = (x - 1)/y = g$, and Step 4 gives $\mathfrak{m} = g R$. This agrees with the computation above, since $g = -y/(x + 1)$ is $y$ times a unit.
+
 ### The Lean proof
 
 The equivalence $1 \Leftrightarrow 3$ is `Singularity.Algebra.isRegularLocalRing_iff_isDiscreteValuationRing`, and the equivalence $1 \Leftrightarrow 4$ is `Singularity.Algebra.isRegularLocalRing_iff_isIntegrallyClosed`. Both take the hypothesis `ringKrullDim R = 1`, with `R` a Noetherian local domain.
@@ -105,6 +119,12 @@ The Lean proof of Corollary 1.4.3 is `Singularity.isRegularScheme_of_isIntegrall
 
 ### Notes and references
 
-Theorem 1.4.2 is [AM69, Proposition 9.2] and [Mat, Theorem 11.2]. Atiyah and Macdonald list two more equivalent conditions: each nonzero ideal is a power of $\mathfrak{m}$, and there is $t$ such that each nonzero ideal is $(t^k)$ for some $k \ge 0$. The theorem is the local part of the theory of Dedekind domains [AM69, Chapter 9]: a Noetherian domain of dimension 1 is a Dedekind domain if and only if it is integrally closed, and if and only if each of its localizations at a nonzero prime ideal is a discrete valuation ring.
+Theorem 1.4.2 is [AM69, Proposition 9.2], [Mat, Theorem 11.2] and [Stacks, Tag 00PD]. Atiyah and Macdonald list two more equivalent conditions: each nonzero ideal is a power of $\mathfrak{m}$, and there is $t$ such that each nonzero ideal is $(t^k)$ for some $k \ge 0$. The theorem is the local part of the theory of Dedekind domains [AM69, Chapter 9]: a Noetherian domain of dimension 1 is a Dedekind domain if and only if it is integrally closed, and if and only if each of its localizations at a nonzero prime ideal is a discrete valuation ring.
 
-In higher dimension, a regular local ring is integrally closed (Theorem 1.3.12), but the converse is false, as Example 1.4.6 shows. Serre's criterion says that a Noetherian domain is normal if and only if it is regular in codimension 1 and satisfies the condition $S_2$ [Mat, Theorem 23.8]. Thus a normal variety is regular outside a closed subset of codimension at least 2.
+In higher dimension, a regular local ring is integrally closed (Theorem 1.3.12), but the converse is false, as Example 1.4.6 shows. Serre's criterion says that a Noetherian domain is normal if and only if it is regular in codimension 1 and satisfies the condition $S_2$ [Mat, Theorem 23.8], [Stacks, Tag 031S]. Thus a normal variety is regular outside a closed subset of codimension at least 2.
+
+### Exercises
+
+1. Let $R$ be a discrete valuation ring with uniformizer $t$. Show that the nonzero ideals of $R$ are the ideals $(t^n)$ with $n \ge 0$, and that $R/(t^n)$ has length $n$. Hint: each nonzero element is $u t^m$ with $u$ a unit, by the proof of $2 \Rightarrow 3$. An ideal $I \ne 0$ is generated by an element of least value.
+2. Let $k$ be a field, let $A = k[t^2, t^3] \subseteq k[t]$, and let $\mathfrak{p} = (t^2 - 1, t^3 - 1)A$, the maximal ideal of the point $t = 1$ of the cusp. Show that $A_\mathfrak{p} = k[t]_{(t - 1)}$, so $A_\mathfrak{p}$ is a discrete valuation ring, while the local ring at the cusp point is not (Example 1.4.4). Hint: $t^2 \notin \mathfrak{p}$, so $t = t^3/t^2 \in A_\mathfrak{p}$. For $g \in k[t]$ with $g(1) \ne 0$, the element $t^2 g$ is in $A$ and not in $\mathfrak{p}$, so $1/g = t^2/(t^2 g) \in A_\mathfrak{p}$.
+3. Let $p$ be a prime number with $p \equiv 3 \pmod 4$. Show that $p$ generates a maximal ideal of $\mathbb{Z}[i]$, and that $\mathbb{Z}[i]_{(p)}$ is a discrete valuation ring with uniformizer $p$. For $p = 2$, show that $\mathbb{Z}[i]_{(1 + i)}$ is a discrete valuation ring with uniformizer $1 + i$, and that $v(2) = 2$. Hint: $\mathbb{Z}[i]/(p) \cong \mathbb{F}_p[T]/(T^2 + 1)$, and $T^2 + 1$ has no root in $\mathbb{F}_p$ when $p \equiv 3 \pmod 4$. For $p = 2$, use $2 = -i(1 + i)^2$. In each case use condition 2 of Theorem 1.4.2.
