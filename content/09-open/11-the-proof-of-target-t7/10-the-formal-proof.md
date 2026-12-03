@@ -8,7 +8,7 @@ reviewed_by: []
 ---
 ## The formal proof
 
-This section is for students who want to read the Lean side of this chapter. The project tamnd/singularity-lean states Target T7 in Lean, and its milestone issue tamnd/singularity-lean#685 plans the formal proof. Target T7 is stated in Lean and is not proved there. Proposition 11.10.1 shows that the Lean statement `Singularity.LocalUniformizationPthRootStep p n` says the same as Definition 11.1.2. Proposition 11.10.2 reads the case split of the Lean file. A table lists each numbered statement of Sections 11.1 to 11.9 and 11.11 to 11.16 with its Lean name, or says that the statement is not in Lean. Then we describe the plan of #685 level by level, the check of the axioms, and the way the project states an open step as a hypothesis. Example 11.10.3 reads a short Lean proof line by line next to the proof of Theorem 11.3.6, part 1. Remark 11.10.4 gives the state of the formal proof.
+This section is for students who want to read the Lean side of this chapter. The project tamnd/singularity-lean states Target T7 in Lean, and its milestone issue tamnd/singularity-lean#685 plans the formal proof. Target T7 is stated in Lean and is not proved there. Proposition 11.10.1 shows that the Lean statement `Singularity.LocalUniformizationPthRootStep p n` says the same as Definition 11.1.2. Proposition 11.10.2 reads the case split of the Lean file. A table lists each numbered statement of Sections 11.1 to 11.9 and 11.11 to 11.18 with its Lean name, or says that the statement is not in Lean. Then we describe the plan of #685 level by level, the check of the axioms, and the way the project states an open step as a hypothesis. Example 11.10.3 reads a short Lean proof line by line next to the proof of Theorem 11.3.6, part 1. Remark 11.10.4 gives the state of the formal proof.
 
 ### Conventions
 
@@ -103,7 +103,7 @@ The first line takes all the data. Each name stands for one item of the list abo
 
 ### The table
 
-The table gives each numbered statement of Sections 11.1 to 11.9 and 11.11 to 11.17 and its Lean name on main. "Not in Lean" means that no Lean declaration states it. A "Prop" is a definition of a statement. It is a hypothesis of the theorems that use it, and it has no proof in Lean. The column "Remark" names the Lean form when it differs from the text. The Lean line of each statement in its section gives the details.
+The table gives each numbered statement of Sections 11.1 to 11.9 and 11.11 to 11.18 and its Lean name on main. "Not in Lean" means that no Lean declaration states it. A "Prop" is a definition of a statement. It is a hypothesis of the theorems that use it, and it has no proof in Lean. The column "Remark" names the Lean form when it differs from the text. The Lean line of each statement in its section gives the details.
 
 | Statement | Lean name on main | Remark |
 |---|---|---|
@@ -194,6 +194,7 @@ The table gives each numbered statement of Sections 11.1 to 11.9 and 11.11 to 11
 | 11.15.1 to 11.15.13 | not in Lean | Definition 3.45.4 of a dense subfield, which Lemma 11.15.3 and Corollary 11.15.4 use, is `Singularity.DenseSubfield`. |
 | 11.16.1 to 11.16.14 | not in Lean | The lattice lemma, which Lemma 11.16.2 uses, is `Singularity.latticeLemma`. Definition 3.45.4 of a dense subfield, which Lemma 11.16.4 and Theorem 11.16.5 use, is `Singularity.DenseSubfield`. |
 | 11.17.1 to 11.17.10 | not in Lean | The log Jacobian ideal, which Theorem 11.17.5 uses, is `Singularity.derivationIdeal`, and in the polynomial model `Singularity.logJacobian`. Proposition 2.7.9, part 1, which Lemma 11.17.2 uses, is `Singularity.IsCompleteCase.finite_free`. |
+| 11.18.1 to 11.18.11 | not in Lean | Theorem 12.5.4, which Theorem 11.18.7 uses, is `Singularity.Algebra.exists_quadraticTransform_chain`. The log Jacobian ideal, which Corollary 11.18.8 uses, is `Singularity.derivationIdeal`. |
 
 ### The plan of the Lean proof
 
@@ -355,7 +356,7 @@ This statement is not in Lean.
 - Proposition 11.10.2 is proved in Lean on main. It proves no case of Target T7.
 - Example 11.10.3 reads Lean proofs that are on main. Part 1 of Theorem 11.3.6 is proved in Lean, with the value group on the subalgebra $K[\theta]$. The form for the field $K(\theta)$, with $e = p$ and $f = 1$, is `Singularity.ramificationIndex_adjoin_eq_of_hasBestPthPowerApproximation` (#748).
 - Remark 11.10.4 reports the state of the formal proof at the commit b903892, the release 0.8.5. Target T7 has no Lean proof for any $n \ge 1$. For $n = 4$ it is open.
-- Each Lean name of this section was checked against the declarations on main at the commit 749fba0. The names in the rows of Section 11.12 and of the statements 11.8.9 and 11.9.4 were checked again at the commit 7f209ca. The names in the rows of 11.5.7 to 11.5.9 and of Level 4 were checked again at the commit 618bd3b. The names in the rows of 11.3.1 to 11.4.10 and of Levels 2 and 3 were checked again at the commit 00092a0. All the names of this section were checked again at the commit b903892 and at the commit 7d5a43c, with the names of tamnd/singularity-lean#755, #757, #783, #787 and #813. The Lean proofs were not built for this section, and `#print axioms` was not run. The last build of main that the workflow `build.yml` completed, at the commit 4f611fe, passed the check of the axioms. The builds of the later commits were cancelled or are still running.
+- Each Lean name of this section was checked against the declarations on main at the commit 749fba0. The names in the rows of Section 11.12 and of the statements 11.8.9 and 11.9.4 were checked again at the commit 7f209ca. The names in the rows of 11.5.7 to 11.5.9 and of Level 4 were checked again at the commit 618bd3b. The names in the rows of 11.3.1 to 11.4.10 and of Levels 2 and 3 were checked again at the commit 00092a0. All the names of this section were checked again at the commit b903892 and at the commit 7d5a43c, with the names of tamnd/singularity-lean#755, #757, #783, #787 and #813. The names in the row of 11.18.1 to 11.18.11 were checked at the commit c364a62, and again at the commit e78bedd. The Lean proofs were not built for this section, and `#print axioms` was not run. The last build of main that the workflow `build.yml` completed, at the commit 4f611fe, passed the check of the axioms. The builds of the later commits were cancelled or are still running.
 
 ### Notes and references
 
