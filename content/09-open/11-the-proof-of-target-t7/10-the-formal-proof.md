@@ -103,7 +103,7 @@ The first line takes all the data. Each name stands for one item of the list abo
 
 ### The table
 
-The table gives each numbered statement of Sections 11.1 to 11.9 and 11.11 to 11.16 and its Lean name on main. "Not in Lean" means that no Lean declaration states it. A "Prop" is a definition of a statement. It is a hypothesis of the theorems that use it, and it has no proof in Lean. The column "Remark" names the Lean form when it differs from the text. The Lean line of each statement in its section gives the details.
+The table gives each numbered statement of Sections 11.1 to 11.9 and 11.11 to 11.17 and its Lean name on main. "Not in Lean" means that no Lean declaration states it. A "Prop" is a definition of a statement. It is a hypothesis of the theorems that use it, and it has no proof in Lean. The column "Remark" names the Lean form when it differs from the text. The Lean line of each statement in its section gives the details.
 
 | Statement | Lean name on main | Remark |
 |---|---|---|
@@ -193,6 +193,7 @@ The table gives each numbered statement of Sections 11.1 to 11.9 and 11.11 to 11
 | 11.14.12 | not in Lean | It is the case $\Gamma \cong \mathbb{Z}$ of Problem 11.6.5. Its input, Proposition 11.9.2, part 2, is not in Lean. |
 | 11.15.1 to 11.15.13 | not in Lean | Definition 3.45.4 of a dense subfield, which Lemma 11.15.3 and Corollary 11.15.4 use, is `Singularity.DenseSubfield`. |
 | 11.16.1 to 11.16.14 | not in Lean | The lattice lemma, which Lemma 11.16.2 uses, is `Singularity.latticeLemma`. Definition 3.45.4 of a dense subfield, which Lemma 11.16.4 and Theorem 11.16.5 use, is `Singularity.DenseSubfield`. |
+| 11.17.1 to 11.17.10 | not in Lean | The log Jacobian ideal, which Theorem 11.17.5 uses, is `Singularity.derivationIdeal`, and in the polynomial model `Singularity.logJacobian`. Proposition 2.7.9, part 1, which Lemma 11.17.2 uses, is `Singularity.IsCompleteCase.finite_free`. |
 
 ### The plan of the Lean proof
 

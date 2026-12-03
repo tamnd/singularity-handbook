@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Chapter 11 (The proof of Target T7): Section 11.17 (The monomial Jacobian statement in rational rank one). For each pair of $\mathcal{C}(n, k)$, a regular system of parameters $t, y$ whose contact $\min_l\nu(y_l)/\nu(t)$ is larger than $\min(\lceil\beta_0/2\rceil, \beta_1)$, with the Jacobian orders $\beta_0, \beta_1$ of $f$ along the curve $y = 0$, gives the model $A_1[y_l/t^c]$ with $J_{\{t\}}(f) = t^mR''$ (Theorem 11.17.5), which contains Theorem 11.14.9 for $r = 1$. For the pairs of rational rank one with a value group that is not finitely generated there is no arc chart, and translations of the parameters keep the contact below a finite bound (Proposition 11.17.6), so $\mathrm{MJ}$ for these pairs stays open (Problems 11.17.7 and 11.17.8). Also a finite test for data of $\mathrm{MJ}$ (Lemma 11.17.3), discrete valuations that follow $\nu$ (Proposition 11.17.4), an explicit pair with $\Gamma = \mathbb{Z}[1/6]$ (Example 11.17.9), and a hand computation (Example 11.17.10). Updates Sections 2.8, 11.6, 11.9, 11.10, 11.13, the introduction and the solutions. No new case of local uniformization or of Target T7. Results of this project, not in a journal, with no outside referee.
+
 ## [0.12.7] - 2026-12-04
 
 ### Added
