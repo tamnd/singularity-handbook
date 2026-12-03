@@ -22,4 +22,10 @@ Section 14.3 proves local uniformization in each dimension by induction. It reca
 
 Section 14.4 treats the four cells of dimension 4. The cell $(4, 0)$ is cited. In the cell $(3, 1)$ the finitely generated part is Target T1, and the other part is kernel K2, with Targets T2 and T3. In the cells $(2, 2)$ and $(1, 3)$ the complete case is cited, and the other part is kernel K3, with Targets T4, T5, T7 and T9. The section proves that Layer I over an algebraically closed field is equivalent to K2 and K3 (Theorem 14.4.8 and Proposition 14.4.9), and it builds one explicit valuation in each cell (Lemma 14.4.10).
 
-Sections 14.5 to 14.8 are not written yet. Their titles and their content can change. The plan in Section 14.1 lists them: the ground field and the step $\mathrm{G}(p)$; the proof of the main theorem and its consequences, the regular alterations in dimension 4 and the core problem P1; dimension $n \ge 5$; and the ledger of the open statements.
+Section 14.5 treats the ground field. It splits the step $\mathrm{G}(p)$ from algebraically closed fields to all fields into two layers (Definition 14.5.2), proves the easy directions (Lemma 14.5.3), proves that the cell of a valuation does not change over $\bar k$ (Corollary 14.5.10), moves a uniformizing model from $\bar k$ to a finite extension of $k$ (Proposition 14.5.12), and isolates the open descent along that extension (Definition 14.5.13 and Proposition 14.5.14).
+
+Section 14.6 gives the proof of the main theorem with all references, as Theorem 14.6.2, case by case. It derives the regular alterations in dimension 4 (Corollary 14.6.5) and the core problem P1 in dimension 4 (Corollary 14.6.7) from the four open statements, and it proves the form over an algebraically closed field without $\mathrm{G}(p)$ (Theorem 14.6.10).
+
+Section 14.7 runs the assembly in each dimension $n \ge 4$ (Theorem 14.7.5). Target T1 gives the finitely generated part of each cell $(m - 1, 1)$, and the section names the open kernels of each dimension $m$ (Definition 14.7.1) and the literature that holds in each dimension.
+
+Section 14.8 is the ledger: one table of every named statement with its source, its state on paper, its state in Lean and its target. It proves that the table is complete for Theorem 14.6.2 (Proposition 14.8.2), and it describes the Lean form in progress.

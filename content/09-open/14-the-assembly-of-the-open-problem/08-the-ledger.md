@@ -1,0 +1,194 @@
+---
+title: "The ledger"
+nodes: [SG00000007, SG00000006, SG0000001J, SG0000001H]
+sources: [Lip78, CP08, CP09, CP19, KK05, KK09, Cut20, NS14, Tem23]
+status: drafted
+drafted_by: writer
+reviewed_by: []
+---
+## The ledger
+
+This section collects in one table every statement that the proof of Target T0 in this chapter uses or names. For each statement the table gives its place in the handbook, its source, its state on paper, its state in Lean with the declaration and the issue, and the target of this volume to which it belongs. Proposition 14.8.2 proves that the table is complete for the proof of Theorem 14.6.2: each input of that proof is a row. Proposition 14.8.3 writes the same proof as a composite of declarations on main of tamnd/singularity-lean, with the open statements as hypotheses. The last subsection describes the Lean form that is in progress. The table records four open statements in dimension 4, and Target T0 stays open for each prime $p$.
+
+### The table
+
+**Definition 14.8.1 (the ledger).** The *ledger* of Target T0 is Table 14.8.1 below. Its columns are these.
+
+1. *Name*: the label of Section 14.1, or the label of the definition in this chapter.
+2. *Statement*: the statement in short form, with its number in the handbook.
+3. *Source*: the paper, or the part of this volume, that proves it.
+4. *State on paper*: one of *elementary*, *cited* (a theorem of the literature), *result of this project* (a written proof in the handbook that no outside expert has read), *claim* (a written proof with a gap or with no outside reading, as stated in its section), *definition*, or *open*.
+5. *State in Lean*: the declaration on main of tamnd/singularity-lean, with one of *proved*, *statement only* (a definition of a proposition, not proved), *named hypothesis* (it enters a proved theorem as a hypothesis), *planned* (not on main), or *not in Lean*. An issue number `#N` is an issue of tamnd/singularity-lean. For the targets T2 to T5 and T7 to T9 the column gives the milestone only, and the milestone records the Lean state.
+6. *Target*: the target of this volume to which the row belongs, or which open row it serves. The rows of the assembly itself have the target T0.
+
+Status: a definition.
+
+Lean: the table is not in Lean.
+
+Table 14.8.1. The ledger of Target T0.
+
+| Name | Statement | Source | State on paper | State in Lean (declaration and issue) | Target |
+|---|---|---|---|---|---|
+| T0 | $\mathrm{Res}(p, 4)$, Conjecture 14.1.1 | Conjecture 2.1.1 | open for each prime $p$ | `Singularity.ResolutionDimFourCharP`, statement only (SG00000007) | T0 |
+| $\mathrm{Res}(p, n)$ | resolution in dimension $n$, Definition 2.5.1 | Section 2.5 | holds for $n \le 3$ (Theorem 2.1.4); open for $n \ge 4$ | `Singularity.ResolutionInDim p n`, statement only (SG00000006) | T0 |
+| E | $\mathrm{LU}(p, 0)$ and $\mathrm{LU}(p, 1)$, Lemma 13.6.1 and Proposition 13.6.2 | this volume | elementary | `Singularity.localUniformizationInDim_zero`, `Singularity.localUniformizationInDim_one`, proved | T6 |
+| C1 | $\mathrm{LU}(p, 2)$, Theorem 13.6.5 | [Lip78] | cited | `Singularity.LocalUniformizationTrdegTwo`, statement only; field `two` of `Singularity.T6CellTableFour` | T6 |
+| C2 | $\mathrm{LU}(p, m)$ for $m \le 3$, Theorem 13.6.6 | [CP08, CP09, CP19] | cited | `Singularity.localUniformization_three`, statement only (SG0000001F); field `three` | T6 |
+| C3 | $\mathrm{LU}_{\mathrm{cell}}(p, n, 0)$, Theorem 13.7.8 | [KK05, Theorem 1.1], [Cut20, Theorem 1.1] | cited | `Singularity.localUniformization_abhyankar` (SG0000001E) and `Singularity.LocalUniformizationAbhyankarInseparable`, statements only | T6 |
+| C4 | the complete case over an algebraically closed field, Theorem 13.8.2 | [KK09, Theorem 1.5] | cited | `Singularity.LocalUniformizationCompleteCase p`, statement only; field `complete` | T6 |
+| C5 | the reduction to rank one | [NS14, Theorem 1.1], [Tem23, Theorem 2.3.1] | cited; the handbook proof of the step is (R1) | `Singularity.RankOneReductionInDim p n` and `Singularity.RankOneReductionOverField k n`, named hypotheses | T6 |
+| R1 | arrow (a), Proposition 13.5.5 (Proposition 3.43.8) | this volume | result of this project | not in Lean; the proofs use (C5) in its place | T6 |
+| R2 | arrow (b), Corollary 13.4.6 (Lemma 3.43.4) | this volume | result of this project | `Singularity.hasLocalUniformization_of_residueTrdeg_ne_zero`, proved | T6 |
+| R3 | the finitely generated part of the cell $(n - 1, 1)$, Theorem 4.1.1 and Theorem 14.4.2 | Part 4 | result of this project | `Singularity.T1Proof.localUniformizationDefectOneFinitelyGenerated_holds p r`, proved; #509, #667 | T1 |
+| K2 | the cell $(3, 1)$ with $\Gamma$ not finitely generated, Conjecture 14.4.3 (Conjecture 13.11.2) | Section 2.7 | open for each prime $p$ | `Singularity.LocalUniformizationDefectOneNotFinitelyGenerated p 3`, statement only; field `k2`; #687 | T0; served by T2, T3, T7 |
+| K3 | the cells $(2, 2)$ and $(1, 3)$ outside the complete case, Conjecture 14.4.6 (Conjecture 13.11.4) | Section 2.7 | open for each prime $p$ | `Singularity.LocalUniformizationNotCompleteCell p r s`, statement only; field `k3`; #687 | T0; served by T4, T5, T7, T9 |
+| G | $\mathrm{G}(p) = \mathrm{G}_4(p)$, Definition 14.5.2 (Conjecture 13.11.7) | Remark 3.43.13 | open for each prime $p$ | `Singularity.LocalUniformizationOfAlgClosedFour`, statement only | T0 |
+| $\mathrm{G}^{\mathrm{perf} \to \mathrm{all}}_4$ | the second layer of G, Definition 14.5.2 | Section 14.5 | open | `Singularity.LocalUniformizationOfPerfectFour`, statement only | T0 |
+| $\mathrm{G}^{\mathrm{ac} \to \mathrm{perf}}_4$ | the first layer of G, Definition 14.5.2 | Section 14.5 | open | not in Lean | T0 |
+| $\mathrm{D}^{\mathrm{c}}_4$ | descent along a finite extension of the constants, Definition 14.5.13; it implies G (Proposition 14.5.14) | Section 14.5 | open | not in Lean | T0 |
+| P | $\mathrm{P}(p) = \mathrm{Patch}(p, 4)$, Definition 14.1.2 (Conjecture 13.11.11) | Section 2.7 | open for each prime $p$ | `Singularity.resolution_of_localUniformization_four`, statement only (SG0000001J); `Singularity.resolution_of_localUniformization_four_iff`, proved | T0; served by T8 |
+| $\mathrm{P}^{\mathrm{ac}}$ | patching over algebraically closed fields, Definition 14.6.9 | Section 14.6 | open | not in Lean; the nearest statement is `Singularity.PatchingAlgClosedFour` | T0 |
+| $\mathrm{K2}_m$ | the cell $(m - 1, 1)$ with $\Gamma$ not finitely generated, Definition 14.7.1 | Section 14.7 | open for $m \ge 4$ | `Singularity.LocalUniformizationDefectOneNotFinitelyGenerated p (m - 1)`, statement only | T0 |
+| $\mathrm{K3}_m$ | the cells $(r, m - r)$ with $1 \le r \le m - 2$ outside the complete case, Definition 14.7.1 | Section 14.7 | open for $m \ge 4$ | `Singularity.LocalUniformizationNotCompleteCell p r (m - r)`, statement only | T0 |
+| $\mathrm{G}_m$ | the step from algebraically closed fields in dimension $m$, Definition 14.5.2 | Section 14.5 | holds for $m \le 3$; open for $m \ge 4$ | not in Lean for $m \ne 4$ | T0 |
+| $\mathrm{Patch}(p, n)$ | patching in dimension $n$, Definition 14.1.2 | Section 14.1 | open for $n \ge 4$ | planned `Singularity.PatchInDim p n`; #702 | T0 |
+| Thm 14.6.2 | (K2), (K3), (G) and (P) give $\mathrm{Res}(p, 4)$ | Section 14.6 | result of this project with cited input | planned `Singularity.T0Assembly.resolutionDimFourCharP_of_kernels`; #702. Steps 1 to 3: `Singularity.localUniformizationFour_of_cellTable_of_arrows`, proved with named hypotheses | T0 |
+| Thm 14.7.5 | the kernels in each dimension $m \le n$ and $\mathrm{Patch}(p, n)$ give $\mathrm{Res}(p, n)$ | Section 14.7 | result of this project with cited input | planned `Singularity.resolutionInDim_of_kernels`; #702. One step: `Singularity.localUniformizationAlgClosedInDim_of_cells`, proved with named hypotheses | T0 |
+| T1 | Theorem 4.1.1 | Part 4 | result of this project | `Singularity.T1Proof.localUniformizationDefectOneFinitelyGenerated_holds`, proved; #509, #667 | T1; it is (R3) |
+| T2 | Theorem 5.1.1 | Part 5 | a claim of this project, no outside reading | milestone #580 | T2; serves (K2), the tame part |
+| T3 | Theorem 7.1.3 | Parts 6 and 7 | proved under the hypothesis (UP$_3$), which is open | milestone #673 | T3; serves (K2), the wild part |
+| T4 | Theorem 8.1.2 | Part 8 | result of this project; it names no case of K3 | milestone #676 | T4; serves (K3) |
+| T5 | Definitions 9.1.4 and 9.1.5 | Part 9 | T5-R proved in cells 1 to 3 of Chapter 9 and open in cell 4; T5-HR open | milestone #678 | T5; serves (K3) |
+| T6 | Theorem 13.1.7 | Part 13 | result of this project with cited input | `Singularity.localUniformizationFour_of_cellTable_of_arrows`, proved with named hypotheses; #687 | T6; Layer I over an algebraically closed field |
+| T7 | Theorem 11.9.3 | Part 11 | open for $n = 4$; as hard as (K2) and (K3) | milestone #685 | T7; serves (K2) and (K3) |
+| T8 | Conjecture 12.1.1 | Part 12 | open | milestone #686 | T8; serves (P) |
+| T9 | Theorem 10.1.1 | Part 10 | result of this project | milestone #677 | T9; serves (K3) |
+
+The rows K2, K3, G and P are the four open hypotheses of Theorem 14.6.2. The rows $\mathrm{G}^{\mathrm{perf} \to \mathrm{all}}_4$, $\mathrm{G}^{\mathrm{ac} \to \mathrm{perf}}_4$ and $\mathrm{D}^{\mathrm{c}}_4$ are forms of G (Proposition 14.5.4 and Proposition 14.5.14). The row $\mathrm{P}^{\mathrm{ac}}$ is the form of P over algebraically closed fields (Theorem 14.6.10). The rows with an index $m$ or $n$ are those of Section 14.7.
+
+### Completeness of the ledger
+
+**Proposition 14.8.2 (the ledger is complete for Theorem 14.6.2).** Let $p$ be a prime. Each statement that the proof of Theorem 14.6.2 uses is a row of Table 14.8.1, or an elementary step of that proof. The rows of Table 14.8.1 that the proof uses and that are open are exactly K2, K3, G and P.
+
+Status: elementary, given the proof of Theorem 14.6.2.
+
+Lean: this statement is not in Lean.
+
+*Proof.* We go through the proof of Theorem 14.6.2 step by step.
+
+Step 1 uses Lemma 13.6.1 and Proposition 13.6.2 (row E), the theorem of Lipman (row C1) and the theorem of Cossart and Piltant (row C2).
+
+Step 2 uses Lemma 14.6.1, which is elementary, and the eight cases. Case 1 uses no input: a trivial valuation has local uniformization by Case 1 of the proof of Theorem 14.3.6. Case 2 uses Step 1 and arrow (a) (row R1). Case 3 uses Step 1 and arrow (b) (row R2). Case 4 uses row C3. Case 5 uses row R3. Case 6 uses row K2. Case 7 uses row C4. Case 8 uses row K3.
+
+Step 3 applies row G to the conclusion of Step 2. Step 4 applies row P to the conclusions of Steps 1 and 3.
+
+So each input is a row, or Lemma 14.6.1, or Case 1. Among the rows E, C1 to C4, R1 to R3, K2, K3, G and P, the rows E, C1 to C4 and R1 to R3 are elementary, cited or results of this project, and the rows K2, K3, G and P are open. Row C5 is not used on paper: the proof of Case 2 uses (R1). $\square$
+
+**Corollary 14.8.3 (a failure of an open row is a failure of T0).** Let $p$ be a prime. If one of K2, K3 for one algebraically closed field of characteristic $p$, $\mathrm{G}(p)$ or $\mathrm{P}(p)$ is false, then $\mathrm{Res}(p, 4)$ is false.
+
+Status: elementary, given Proposition 14.1.4.
+
+Lean: this statement is not in Lean.
+
+*Proof.* Proposition 14.1.4 says that $\mathrm{Res}(p, 4)$ implies K2 and K3 for each algebraically closed field of characteristic $p$, $\mathrm{G}(p)$ and $\mathrm{P}(p)$. The corollary is the contrapositive. $\square$
+
+By Proposition 14.8.2, Corollary 14.8.3 and Theorem 14.6.2, given the rows E, C1 to C4 and R1 to R3, $\mathrm{Res}(p, 4)$ holds if and only if the four open rows hold. The ledger does not say whether they hold.
+
+### The proof on main as a composite
+
+**Proposition 14.8.4 (the proof of Theorem 14.6.2 from declarations on main).** Assume these statements, for one universe of Lean types.
+
+1. `Singularity.T6CellTableFour`, with the cited fields `two` (C1), `three` (C2) and `complete` (C4), and the open fields `k2` (K2 for each prime) and `k3` (K3 for each prime).
+2. For each prime $p$ and each algebraically closed field $k$ of characteristic $p$, `Singularity.RankOneReductionOverField k 4` (C5).
+3. `Singularity.LocalUniformizationOfAlgClosedFour` (G for each prime).
+4. `Singularity.resolution_of_localUniformization_four` (P for each prime).
+
+Then `Singularity.ResolutionDimFourCharP` holds, and so do `Singularity.LocalUniformizationFour` and `Singularity.ResolutionInDim p 4` for each prime $p$.
+
+Node: SG00000007 · Lean: `Singularity.ResolutionDimFourCharP` (the statement only)
+
+Node: SG0000001H · Lean: `Singularity.LocalUniformizationFour` (the statement only)
+
+Status: elementary, given the declarations named in the proof. The composite is not checked by Lean: it is the planned theorem of tamnd/singularity-lean#702. Hypotheses 1 to 4 have the open parts K2, K3, G and P, so the proposition does not prove `Singularity.ResolutionDimFourCharP`.
+
+Lean: the planned `Singularity.T0Assembly.resolutionDimFourCharP_of_kernels` (tamnd/singularity-lean#702). Each declaration of the proof is on main.
+
+*Proof.* Let $h$ be hypothesis 1, $h_{\mathrm{red}}$ hypothesis 2, $h_G$ hypothesis 3 and $h_P$ hypothesis 4.
+
+Target T1 in dimension 4. For each prime $p$, `Singularity.T1Proof.localUniformizationDefectOneFinitelyGeneratedFour_holds p` gives `Singularity.LocalUniformizationDefectOneFinitelyGeneratedFour p`. It is proved, and it needs the instance `Fact p.Prime`, which the proof of $p$ prime gives. Call this family $h_{T1}$.
+
+Local uniformization in dimension 4. The proved theorem `Singularity.localUniformizationFour_of_cellTable_of_arrows` takes $h$, $h_{\mathrm{red}}$, $h_{T1}$ and $h_G$, and gives `Singularity.LocalUniformizationFour`: for each prime $p$, $\mathrm{LU}(p, 4)$. Its proof is Steps 1 to 3 of Theorem 14.6.2: it uses `Singularity.localUniformizationInDim_lt_four p hp h.two h.three` for $m < 4$ (Step 1), `Singularity.localUniformizationAlgClosedInDim_of_cells` and `Singularity.localUniformizationCellAlgClosed_four_of_cellTable` for the cases of Step 2, and the application of $h_G$ (Step 3).
+
+Patching. Let $p$ be a prime. For $m \le 4$, either $m < 4$, and `Singularity.localUniformizationInDim_lt_four p hp h.two h.three m` gives $\mathrm{LU}(p, m)$, or $m = 4$, and the previous paragraph gives it. So the premise of $h_P\ p$ holds, and $h_P$ gives `Singularity.ResolutionInDim p 4`. This holds for each prime $p$, which is the definition of `Singularity.ResolutionDimFourCharP`. $\square$
+
+### The Lean form
+
+The Lean form of the main theorem of this chapter is in progress in tamnd/singularity-lean#702. The planned declarations are these. None of them is on main.
+
+- `Singularity.T0KernelsFour`: a structure that collects the open statements of dimension 4, the rows K2, K3, G and P, as its fields. Its exact fields are fixed in #702.
+- `Singularity.T0Assembly.resolutionDimFourCharP_of_kernels`: from `Singularity.T0KernelsFour` and the cited statements, `Singularity.ResolutionDimFourCharP`. It is Theorem 14.6.2 for each prime, and Proposition 14.8.4 is its proof on paper.
+- `Singularity.resolutionInDim_of_kernels`: Theorem 14.7.5, from the rows $\mathrm{K2}_m$, $\mathrm{K3}_m$ and $\mathrm{G}_m$ for $4 \le m \le n$ and $\mathrm{Patch}(p, n)$, the conclusion `Singularity.ResolutionInDim p n`. It needs the planned statement `Singularity.PatchInDim p n` and the form of $\mathrm{G}_m$ for each $m$.
+
+The parts on main are these.
+
+- The statements of the problem and of the two layers: `Singularity.ResolutionDimFourCharP`, `Singularity.ResolutionInDim`, `Singularity.LocalUniformizationInDim`, `Singularity.LocalUniformizationFour` and `Singularity.resolution_of_localUniformization_four`.
+- The cells and the kernels: `Singularity.LocalUniformizationCell`, `Singularity.LocalUniformizationCellAlgClosed`, `Singularity.LocalUniformizationDefectOneNotFinitelyGenerated`, `Singularity.LocalUniformizationNotCompleteCell`, `Singularity.LocalUniformizationCompleteCase` and the structure `Singularity.T6CellTableFour` (#687).
+- The ground field: `Singularity.LocalUniformizationOfAlgClosedFour` and `Singularity.LocalUniformizationOfPerfectFour`.
+- Target T1: `Singularity.T1Proof.localUniformizationDefectOneFinitelyGenerated_holds`, proved (#667).
+- The case split: `Singularity.localUniformizationAlgClosedInDim_of_cells`, `Singularity.localUniformizationCellAlgClosed_four_of_cellTable`, `Singularity.localUniformizationAlgClosedFour_of_cellTable_of_arrows` and `Singularity.localUniformizationFour_of_cellTable_of_arrows`, proved with named hypotheses.
+- The consequences: `Singularity.purelyInseparableHypersurfaceResolution_four`, `Singularity.purelyInseparableHypersurfaceResolution_of_resolutionInDim` and `Singularity.regularAlterationInDim_of_resolutionInDim`, proved from the statement of resolution.
+
+Node: SG00000006 · Lean: `Singularity.ResolutionInDim` (the statement only)
+
+Node: SG0000001J · Lean: `Singularity.resolution_of_localUniformization_four` (the statement only)
+
+When #702 is merged, the planned declarations become rows of the table with the state *proved with named hypotheses*. The four open rows keep the state *statement only* until a proof of them exists.
+
+### Examples
+
+**Example 14.8.5 (reading the row K2).** The row K2 says: the statement is Conjecture 14.4.3; its source is Section 2.7; it is open for each prime $p$; in Lean it is `Singularity.LocalUniformizationDefectOneNotFinitelyGenerated p 3`, a definition of a proposition, and the field `k2` of `Singularity.T6CellTableFour`; Targets T2, T3 and T7 serve it. Example 13.9.11 gives a valuation in K2 for which no theorem of the literature known to this text gives local uniformization. Target T2 claims local uniformization for it (Theorem 13.9.7), and T2 has no outside reading. So the row stays open.
+
+Status: elementary.
+
+**Example 14.8.6 (a row with different states on paper and in Lean).** The row R1 is a result of this project on paper, and it is not in Lean. The Lean proofs use the cited statement (C5) in its place, as a named hypothesis. So the Lean proof of Proposition 14.8.4 has hypothesis 2, and the paper proof of Theorem 14.6.2 does not. The two proofs have the same open rows.
+
+Status: elementary.
+
+**Example 14.8.7 (the rows of dimension 5).** For $n = 5$, Theorem 14.7.5 uses the rows $\mathrm{K2}_4 = $ K2, $\mathrm{K3}_4 = $ K3, $\mathrm{G}_4 = $ G, $\mathrm{K2}_5$, $\mathrm{K3}_5$, $\mathrm{G}_5$ and $\mathrm{Patch}(p, 5)$, and not the row P. In Lean, $\mathrm{K2}_5$ is `Singularity.LocalUniformizationDefectOneNotFinitelyGenerated p 4` and $\mathrm{K3}_5$ is `Singularity.LocalUniformizationNotCompleteCell p r (5 - r)` for $r = 1, 2, 3$, statements only. $\mathrm{G}_5$ and $\mathrm{Patch}(p, 5)$ are not in Lean.
+
+Status: elementary.
+
+### Exercises
+
+1. For each row C1 to C5, find the statement in the handbook and check its source against Section 14.1.
+2. Rewrite the proof of Proposition 14.8.2 for Theorem 14.6.10. Show that the open rows it uses are K2, K3 and $\mathrm{P}^{\mathrm{ac}}$, and that it does not use G.
+3. Rewrite the proof of Proposition 14.8.2 for Theorem 14.7.5. List the rows it uses for $n = 6$.
+4. In the proof of Proposition 14.8.4, where is the instance `Fact p.Prime` needed, and why does the hypothesis $p$ prime give it?
+5. Suppose a proof of $\mathrm{D}^{\mathrm{c}}_4$ appears. Which rows of Table 14.8.1 change their state on paper? Use Proposition 14.5.14.
+6. Show that the table has no row whose state on paper is open and whose state in Lean is proved. Explain why such a row would be an error in the table.
+
+### What this section does not prove
+
+- It does not prove any of the open rows of Table 14.8.1, and it does not prove $\mathrm{Res}(p, 4)$ or $\mathrm{Res}(p, n)$ for $n \ge 4$ and any prime $p$.
+- It does not check the Lean states by running Lean. The states are those recorded in the declarations on main and in the issues.
+- It does not record the Lean state of Targets T2 to T5 and T7 to T9 beyond their milestones.
+
+### Status
+
+- Definition 14.8.1 is a definition. Table 14.8.1 records the states of the other sections, and it adds no claim.
+- Proposition 14.8.2 and Corollary 14.8.3 are elementary.
+- Proposition 14.8.4 is elementary on paper. Its Lean form is planned in tamnd/singularity-lean#702.
+- Examples 14.8.5 to 14.8.7 add no claim.
+- Target T0 is open for each prime $p$.
+
+### Notes and references
+
+- [Lip78] J. Lipman, Desingularization of two-dimensional schemes, Ann. of Math. 107 (1978). Row C1.
+- [CP08] V. Cossart and O. Piltant, Resolution of singularities of threefolds in positive characteristic I, J. Algebra 320 (2008). Row C2.
+- [CP09] V. Cossart and O. Piltant, Resolution of singularities of threefolds in positive characteristic II, J. Algebra 321 (2009). Row C2.
+- [CP19] V. Cossart and O. Piltant, Resolution of singularities of arithmetical threefolds, J. Algebra 529 (2019). Row C2.
+- [KK05] H. Knaf and F.-V. Kuhlmann, Abhyankar places admit local uniformization in any characteristic, Ann. Sci. ENS 38 (2005). Row C3, Theorem 1.1.
+- [Cut20] S. D. Cutkosky, Local uniformization of Abhyankar valuations, Michigan Math. J. 71 (2022). Row C3, Theorem 1.1.
+- [KK09] H. Knaf and F.-V. Kuhlmann, Every place admits local uniformization in a finite extension of the function field, Adv. Math. 221 (2009). Row C4, Theorem 1.5.
+- [NS14] J. Novacoski and M. Spivakovsky, Reduction of local uniformization to the rank one case, arXiv 1204.4751. Row C5, Theorem 1.1.
+- [Tem23] M. Temkin, arXiv 2301.09160. Row C5, Theorem 2.3.1.
