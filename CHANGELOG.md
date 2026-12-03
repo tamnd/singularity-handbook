@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.9.6] - 2026-12-03
+
 ### Added
 
 - Volume 9, Sections 11.4 to 11.6 (The proof of Target T7, continued). Section 11.4 (The normal form) gives the $p$-basis of a regular local ring, coordinates and their derivations (Lemma 11.4.1), the log derivations and the log Jacobian ideal (Definition 11.4.2 and Lemma 11.4.3), the Taylor basis (Lemma 11.4.4), and proves Lemma 2.8.8 and Propositions 2.8.9 and 2.8.10 in full (Lemma 11.4.5 and Propositions 11.4.6 and 11.4.7), with the converse (Corollary 11.4.8). Section 11.5 (The monomial step) proves Volume 5, Theorem 4.3.14 in full (Theorem 11.5.9): the end cases (Proposition 11.5.5), the lattice and the toric chart (Lemma 11.5.6), the regularity of the local ring of the toric chart, Steps 4 to 8 (Proposition 11.5.7), and the toric step (Theorem 11.5.8). It ends with Corollary 2.8.11 (Corollary 11.5.10). In Lean, Proposition 11.5.7 is still the hypothesis `Singularity.ToricChartRegular`. Section 11.6 (The monomial Jacobian statement) states $\mathrm{MJ}(F, \nu)$ (Definition 11.6.1), proves Propositions 2.8.13 and 2.8.14 and Corollary 2.8.15 in full (Propositions 11.6.2 and 11.6.3 and Corollary 11.6.4), states $\mathrm{MJ}(n, k)$ as Problem 11.6.5, open for $n \ge 4$, and explains why it is hard with blow-ups of strata (Lemma 11.6.6) and case D (Lemma 11.6.8). Each section has worked examples and exercises with hints. The introduction of Chapter 11 describes the three sections.
