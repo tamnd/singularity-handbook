@@ -89,9 +89,9 @@ Status: a result of this project. The statement is elementary, and we do not cla
 
 Part 2. Assume $\mathrm{LU}_4(k)$, and let $X$ be an integral variety of dimension 4 over $k$. Then each valuation of $k(X)/k$ has local uniformization, so $X$ satisfies the hypothesis of Target T8. Target T8 gives a resolution of $X$. So $\mathrm{Res}_4(k)$ holds.
 
-Part 3. Part 1 gives the direction from $\mathrm{Res}_4(k)$ to Target T8. Part 2 and $\mathrm{LU}_4(k)$ give the converse. Proposition 2.9.11 gives the equivalence of $\mathrm{Res}_4(k)$ and Conjecture 2.9.9 for $k$ under $\mathrm{LU}_4(k)$. $\square$
+Part 3. Part 1 gives the direction from $\mathrm{Res}_4(k)$ to Target T8. Part 2 and $\mathrm{LU}_4(k)$ give the converse. Proposition 2.9.11 gives the equivalence of $\mathrm{Res}_4(k)$ and Conjecture 2.9.9 for $k$ under $\mathrm{LU}_4(k)$. Theorem 12.4.4 writes out each step of this proof. $\square$
 
-So a proof of Target T8 over $k$, for all varieties, together with $\mathrm{LU}_4(k)$, is a proof of resolution in dimension 4 over $k$. Target T8 is not a small step. It is the whole global half of the open problem.
+So a proof of Target T8 over $k$, for all varieties, together with $\mathrm{LU}_4(k)$, is a proof of resolution in dimension 4 over $k$. Target T8 is not a small step. It is the whole global half of the open problem. Corollary 12.4.5 proves the same statements in each dimension $n$, with the problem on two models $\mathrm{E}_n$ of Definition 12.4.1.
 
 ### The route through the fundamental theorem
 
@@ -138,7 +138,7 @@ Status: a step of logic only. It does not make the problem smaller.
 
 ### The kernels
 
-The open part of the route is named by three kernels. The names K1, K2 and K4 follow issue #736 of the handbook and the Lean work, where $\mathrm{Fund}_4$ is called K3.
+The open part of the route is named by three kernels. The names K1, K2 and K4 follow the Lean work, where $\mathrm{Fund}_4$ is called K3.
 
 **Conjecture 12.1.9 (kernel K1, weak principalization in dimension 4).** Let $k$ be an algebraically closed field of characteristic $p > 0$. Let $U$ be a regular quasi-projective variety of dimension 4 over $k$, and let $I \subseteq \mathcal{O}_U$ be a nonzero coherent ideal. Write $I = \mathcal{O}_U(-D) I'$ with $D$ an effective divisor and $V(I')$ of codimension at least 2 (Lemma 3.25.1). Then there is a projective birational morphism $\sigma \colon W \to U$ with $W$ regular, $\sigma$ an isomorphism over $U \setminus V(I')$, and $I \mathcal{O}_W$ invertible.
 
@@ -192,7 +192,7 @@ Over an algebraically closed field $k$ of characteristic $p > 0$, the route from
 
 Over a field that is not algebraically closed, step 5 has no named substitute for one variety. For the global form there is K4, and it is open.
 
-Sections 12.4 and 12.5 continue the chapter, and they are written separately. Later sections are planned on the bookkeeping of the finitely many models, the patching in dimensions 2 and 3, the route through $\mathrm{Fund}_4$ in full, the kernels, and a table of the Lean statements. This section does not depend on them.
+Section 12.4 does the bookkeeping of the forms in each dimension $n$. It proves that under $\mathrm{LU}_n(k)$ the problem on two models, Form 1 of the patching statement, the global form and $\mathrm{Res}_n(k)$ are equivalent, and that Form 1 gives Form 2. Section 12.5 proves every form in dimension 2 over each field. It rests on the theorem of Lipman, which it cites, and it adds the factorization of birational morphisms of regular surfaces into blowups of points. Later sections are planned on the patching in dimension 3, the route through $\mathrm{Fund}_4$ in full, the kernels, and a table of the Lean statements. This section does not depend on them.
 
 ### Exercises
 
