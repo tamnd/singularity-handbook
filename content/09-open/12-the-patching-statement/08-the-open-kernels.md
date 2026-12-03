@@ -309,7 +309,7 @@ The local form of K2 at one curve is Conjecture 3.24.25 (Node SG000000C9): given
 
 Node: SG000000BQ · Lean: `Singularity.FundamentalTheoremFour` (the statement only, with complete models in place of projective models)
 
-Status: open for each prime $p$. It follows from K1 and K2 (Proposition 12.1.12), and it gives Target T8 over $k$ (Proposition 12.1.7). In Lean, both arrows are proved for the models of Zariski with named hypotheses (boxes E5 and E8). Section 12.9 lists them.
+Status: open for each prime $p$. It follows from K1 and K2 (Proposition 12.1.12), and it gives Target T8 over $k$ (Proposition 12.1.7). In Lean, both arrows are proved for the models of Zariski with named hypotheses (boxes E5 and E8). With boxes E9 and A1n, the first arrow has only K1, Step 5 and K2 as hypotheses, and the second arrow has only $\mathrm{Fund}_4$ as a hypothesis. Section 12.9 lists them.
 
 The deduction of K3 from K1 and K2 is Proposition 3.24.21 together with Lemma 3.25.3, and Section 12.7 writes it in full (Theorem 12.7.13). We do not repeat it. Here are the known cases of K3 itself.
 

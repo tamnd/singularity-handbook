@@ -26,7 +26,7 @@ Theorem 12.2.24 says that the fundamental locus of a birational map from a norma
 
 **Corollary 12.5.1 (the fundamental locus on a normal surface).** Let $Y$ and $X$ be models of $F/k$, where $Y$ is a normal surface. Assume that $X$ is proper over $k$, or that there are a model $S$ and birational morphisms $Y \to S$ and $X \to S$ with $X \to S$ proper. Then the fundamental locus $\Phi$ of $\varphi \colon Y \dashrightarrow X$ is a finite set of closed points.
 
-Lean: this statement is not in Lean.
+Lean: this statement is not in Lean. The bound that it uses, that a point of $\Phi$ has a local ring of dimension at least 2, is in Lean for the models of Zariski in each dimension: `Singularity.T8FundamentalLocus.not_isInFundamentalLocus_of_ringKrullDim_le_one` (box D1 of tamnd/singularity-lean#686, pull request #756). Section 12.2 gives the form of the hypotheses.
 
 Status: classical, due to Zariski. The proof here is complete.
 
@@ -116,7 +116,7 @@ An excellent scheme satisfies condition 4. A variety over a field is excellent (
 
 **Theorem 12.5.8 (dimension 2).** Let $k$ be any field. Then $\mathrm{Res}_2(k)$, $\mathrm{LU}_2(k)$ and $\mathrm{E}_2(k)$ hold, and so do $\mathrm{Patch}^1_2(k)$, $\mathrm{Patch}^2_2(k)$ and $\mathrm{Patch}_2(k)$. In $\mathrm{E}_2(k)$ the model $Y$ can be chosen regular. If $X_1$ and $X_2$ are regular, the morphisms $Y \to X_i$ can be chosen to be composites of blowups of closed points.
 
-Lean: this statement is not in Lean.
+Lean: the claim $\mathrm{E}_2(k)$ with a regular $Y$, for the models of Zariski and for each field $k$, is `Singularity.T8TwoModelsSurface.twoModelsTwo_of_resolutionOfSurfaces` and `Singularity.T8TwoModelsSurface.exists_twoModels_of_resolutionOfSurfaces` (box D3 of tamnd/singularity-lean#686, pull request #758). It is proved with one named hypothesis, `Singularity.T8TwoModelsSurface.ResolutionOfSurfaces`: each model of Zariski of dimension 2 has a regular model that is proper and birational over it. This is Theorem 12.5.7 for the models of Zariski. It is known, but Lean does not prove it. The proof follows the proof below. The first claim of Theorem 12.4.4, in each dimension, is `Singularity.T8TwoModelsSurface.twoModelsInDim_of_modelResolutionInDim`. The other claims of the theorem are not in Lean.
 
 Status: a consequence of the theorem of Lipman with the bookkeeping of Section 12.4. Every part is known.
 
@@ -181,6 +181,7 @@ In charts (b) and (c) the two generators are algebraically independent over $k$,
 - Corollary 12.5.1, Lemma 12.5.3, Theorems 12.5.4 and 12.5.5 and Corollary 12.5.6 are classical, and they are proved here in full. Corollary 12.5.1 uses Theorem 12.2.24, which is proved in Section 12.2. Theorem 12.5.4 uses Volume 5, Theorem 1.2.6, which is proved there. Lemma 12.5.3 uses the theorem of Zariski on quasi-finite algebras, which is cited. Corollary 12.5.6 uses the theorem of Lipman.
 - Theorem 12.5.7 is a theorem of Lipman, cited, and proved in Volume 4.
 - Theorem 12.5.8 is a consequence of the theorem of Lipman and of Section 12.4. Every part of it is known.
+- Lean: the claim $\mathrm{E}_2(k)$ of Theorem 12.5.8 is proved on `main` for the models of Zariski, with the theorem of Lipman as the named hypothesis `ResolutionOfSurfaces` (box D3). The bound of Theorem 12.2.24 that Corollary 12.5.1 uses is proved on `main` for the models of Zariski (box D1). Corollary 12.5.1 itself and the other claims of Theorem 12.5.8 are not in Lean. Box D4, Example 12.5.10, is open. Section 12.9 gives the names.
 - The computations of Example 12.5.10 are complete, and they hold over each field.
 
 ### Notes and references
