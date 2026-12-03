@@ -11,6 +11,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ### Added
 
+- Volume 9, Section 7.10 (Reductions of the step by a p-th root): the refereed results of a second research round on (UP_m) for m >= 3, which stays open. It explains why each known theorem misses the step, defines a defect class of a purely inseparable step, gives a criterion with one system and Problem 6.29.24 for two terms when p does not divide n, proves that (UP_m) is equivalent to descent through steps of index p with a criterion by a principal log module, gives criteria for orthogonal bases and the reduction to the elements g_lambda, and lists the conjectures that imply (UP_m) and the open problems (Statements 7.10.1 to 7.10.70).
 - Volume 9, Section 11.13 and Section 11.20: a referee check of Section 11.13 and full solutions to its five exercises. The check found no gap in the proof of Theorem 11.13.8. It completes the proof of Proposition 11.13.11, part 1, replaces an unproved claim after it, completes the direct checks of Examples 11.13.14 and 11.13.16, and adds the missing hypothesis $u_1 \in A_1$ to Exercise 11.13.2.
 - Volume 9, Section 11.13 (The monomial Jacobian statement beyond dimension 2): proves the monomial Jacobian statement for each pair with transcendence defect 0, in each dimension, so in the cell 2 and for these pairs in dimension 3, through monomial rings and charts of the lattice lemma. It reduces the case of positive transcendence defect to one model, shows why the method fails there, and states the open cases as problems.
 
