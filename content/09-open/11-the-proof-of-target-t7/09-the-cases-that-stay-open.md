@@ -8,7 +8,7 @@ reviewed_by: []
 ---
 ## The cases that stay open
 
-Sections 11.7 and 11.8 prove Target T7 in the cells 1, 2 and 3, and the form M of Target T7 in the cell 3 and for $n \le 3$. This section treats what is left: the cells 4 and 5, the monomial Jacobian statement $\mathrm{MJ}(n, k)$, a good ring of the field $K_0$ of the tower, and Problem 2.8.19 outside the cell 3. For each of them we say what is missing, what is known, and what the smallest open statement is. We prove two small positive results. The pairs with a discrete value group satisfy Target T7 in each dimension. For $n = 4$, Target T7 in the cells 4 and 5 is equivalent to the kernels K2 and K3 of Section 2.7. A table at the end lists the cells and what this chapter proves in each.
+Sections 11.7 and 11.8 prove Target T7 in the cells 1, 2 and 3, and the form M of Target T7 in the cell 3 and for $n \le 3$. This section treats what is left: the cells 4 and 5, the monomial Jacobian statement $\mathrm{MJ}(n, k)$, a good ring of the field $K_0$ of the tower, and Problem 2.8.19 outside the cell 3. For each of them we say what is missing, what is known, and what the smallest open statement is. We prove two small positive results. The pairs with a discrete value group satisfy Target T7 in each dimension. For $n = 4$, Target T7$^{\mathrm{rc}}$ in the cells 4 and 5 is equivalent to the kernels K2 and K3 of Section 2.7. A table at the end lists the cells and what this chapter proves in each.
 
 We say it plainly: Target T7 for $n = 4$ in the cells 4 and 5 is open. This holds apart from the tame part of the cell 4, where it rests on a claim, and apart from the pairs with a discrete value group. This section does not change that.
 
@@ -71,7 +71,7 @@ Part 3. A pair of the cell 5 for $n = 4$ has $r \le 2$. If it is in the complete
 
 Part 4. By Theorem 11.1.8, part 3, T7$^{\mathrm{rc}}$($4, k$) holds if and only if each pair of $\mathcal{C}(4, k)$ has local uniformization. The cell 1 is empty for $n = 4$. The pairs of the cell 2 have local uniformization by Theorem 11.7.4, and the pairs of the cell 3 by Theorem 11.7.5. So the condition is local uniformization in the cells 4 and 5, which is K2 and K3 by parts 1 and 3. $\square$
 
-So Target T7 for $n = 4$ is as hard as K2 and K3 together. By Theorem 13.1.7, K2 and K3 give local uniformization for each valuation of each function field of transcendence degree 4 over $k$. Target T7 does not give a shorter route to them: Theorem 11.1.8 uses T7$^{\mathrm{rc}}$, and Remark 11.1.9 explains why T7 alone does not give local uniformization.
+So Target T7$^{\mathrm{rc}}$ for $n = 4$ is as hard as K2 and K3 together. By Theorem 13.1.7, K2 and K3 give local uniformization for each valuation of each function field of transcendence degree 4 over $k$. Target T7 does not give a shorter route to them: Theorem 11.1.8 uses T7$^{\mathrm{rc}}$, and Remark 11.1.9 explains why T7 alone does not give local uniformization.
 
 ### The tame part of the cell 4
 
@@ -125,7 +125,7 @@ The smallest open statement. T5-R in the cell 4 of Chapter 9 with $m = 2$: the p
 
 ### The monomial Jacobian statement
 
-**Remark 11.9.7 (MJ in the open cells).** Problem 11.6.5, $\mathrm{MJ}(n, k)$, is open for $n \ge 4$, and the handbook does not check it for $n = 2$ and $n = 3$. By Corollary 11.6.4, part 2, MJ in a cell gives local uniformization and Target T7 in the cell. In the cells 2 and 3 these conclusions are known by Theorems 11.7.4 and 11.7.5, so MJ there gives nothing new. In the tame part of the cell 4, MJ would give a proof that does not rest on Theorem 5.1.1. The smallest case where MJ would give a new result is the wild part of the cell 4 with $n = 4$: by Theorem 11.9.3, part 2, it would give the half of T3($3$) on local uniformization. Section 11.6 shows the obstacles: the transformation law of the log Jacobian ideal holds only for blow-ups of strata (Lemma 11.6.6), a blow-up of another center can make a principal ideal not principal (Example 11.6.7), and the steps of case D need the decompositions of Lemma 11.6.8.
+**Remark 11.9.7 (MJ in the open cells).** Problem 11.6.5, $\mathrm{MJ}(n, k)$, is open for $n \ge 4$, and the handbook does not check it for $n = 2$ and $n = 3$. By Corollary 11.6.4, part 2, MJ in a cell gives local uniformization and Target T7 in the cell. In the cells 2 and 3 these conclusions are known by Theorems 11.7.4 and 11.7.5, so MJ there gives nothing new. In the tame part of the cell 4, MJ would give a proof that does not rest on Theorem 5.1.1. The smallest case where MJ would give a new result is the wild part of the cell 4 with $n = 4$: by Theorem 11.9.3, part 2, it would give the half of T3($3$) on local uniformization. Section 11.6 shows the obstacles: the equality $J_{D'}(f) = J_D(f)R_1$ of Lemma 11.6.6 holds for blow-ups of strata, and for other centers the inclusion can be strict, a blow-up of another center can make a principal ideal not principal (Example 11.6.7), and in case D no decomposition of $f$ is a best approximation by $p$-th powers (Lemma 11.6.8).
 
 This statement is not in Lean.
 
@@ -166,9 +166,9 @@ The table lists the cells of Definition 11.1.4 and what this chapter proves in e
 | 2 | $n \ge 4$, $s = 0$ | known [KK05] | known, each step in case R | (not defined) | Theorem 11.7.4 |
 | 3 | $n \ge 4$, $s = 1$, $\Gamma$ finitely generated | proved from Theorem 4.1.3, also in Lean | proved from Theorem 4.1.3 | proved from Theorem 4.1.3 | Theorem 11.7.5, Theorem 11.8.8 |
 | 4, tame | $s = 1$, $\Gamma$ not finitely generated, $\dim\Gamma/p\Gamma = n - 1$ | claim (Theorem 5.1.1) | claim | claim | Proposition 11.9.4, Corollary 11.8.9 |
-| 4, wild | $s = 1$, $\dim\Gamma/p\Gamma < n - 1$ | open (T3) | open, for $n = 4$ equivalent to the half of T3($3$) on local uniformization | open (Problem 11.9.9) | Theorem 11.9.3, Problem 11.9.5 |
+| 4, wild | $s = 1$, $\dim\Gamma/p\Gamma < n - 1$ | open (T3) | open; for $n = 4$, T7$^{\mathrm{rc}}$ is equivalent to the half of T3($3$) on local uniformization | open (Problem 11.9.9) | Theorem 11.9.3, Problem 11.9.5 |
 | 5 | $s \ge 2$, $\Gamma \cong \mathbb{Z}$ | known [KK09] | known, with Proposition 11.9.2 | (not defined) | Proposition 11.9.2 |
-| 5 | $s \ge 2$, other $\Gamma$ | open (K3 for $n = 4$); parts are known or claims | open, for $n = 4$ equivalent to K3 | (not defined) | Theorem 11.9.3, Problem 11.9.6 |
+| 5 | $s \ge 2$, other $\Gamma$ | open (K3 for $n = 4$); parts are known or claims | open; for $n = 4$, T7$^{\mathrm{rc}}$ is equivalent to K3 | (not defined) | Theorem 11.9.3, Problem 11.9.6 |
 
 In the cells 2, 3 and 5 with $\Gamma \cong \mathbb{Z}$ the proofs of Target T7 do not use its hypothesis: they prove local uniformization above the step directly. In no cell does this chapter prove a step from local uniformization below to local uniformization above that uses the hypothesis below. In the cell 4 for $n = 4$, apart from the tame part as a claim, and in the cell 5 for $n = 4$, apart from $\Gamma \cong \mathbb{Z}$, Target T7 is open.
 
@@ -188,7 +188,7 @@ In the cells 2, 3 and 5 with $\Gamma \cong \mathbb{Z}$ the proofs of Target T7 d
 
 ### What this section does not prove
 
-- It does not prove Target T7 in the wild part of the cell 4 or in the cell 5 for $n = 4$, apart from the pairs with $\Gamma \cong \mathbb{Z}$. Theorem 11.9.3 shows that these cases are equivalent to the open kernels K2 (the wild part) and K3.
+- It does not prove Target T7 in the wild part of the cell 4 or in the cell 5 for $n = 4$, apart from the pairs with $\Gamma \cong \mathbb{Z}$. Theorem 11.9.3 shows that T7$^{\mathrm{rc}}$ in these cases is equivalent to the half of T3($3$) on local uniformization (the wild part) and to the open kernel K3.
 - It does not prove Theorem 5.1.1, so T7 in the tame part of the cell 4 is a claim.
 - It does not prove $\mathrm{MJ}(n, k)$ for any $n \ge 2$.
 - It does not prove that the complete case is closed under steps.

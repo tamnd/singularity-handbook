@@ -49,7 +49,7 @@ Status: a result of this project, with cited input (Theorem 3.47.2, with its cit
 
 *Proof.* The field $E$ has rank one and the perfect residue field $k$, so the setting of Section 11.3 holds for $E$ and $a$. In case R choose $h \in E$ with $\nu(a - h^p) = \delta(a)$. By Theorem 11.3.6, part 1, $\nu(a - h^p) \notin p\Gamma_E$. Let $g = a - h^p$ and $\theta' = \theta - h$. Then $g \ne 0$, because $a \notin E^p$, and $\theta'^p = \theta^p - h^p = g$, because the Frobenius map is additive. Also $E(\theta') = E(\theta) = E'$. Lemma 3.50.10 with $\ell = p$, the element $g$ and the root $\theta'$ gives a good ring of $E'$, M($E'$) and local uniformization. $\square$
 
-The proof uses only that $\nu(g) \notin p\Gamma_E$ for one $g$ with $E' = E(g^{1/p})$. By Theorem 11.3.6, part 3, case R is the case $e(E'/E) = p$, and Corollary 3.50.11, part 2, gives the same proof from a $y \in E'$ with $\nu(y) \notin \Gamma_E$. Example 11.8.10 below shows a step of case R with $\nu(a) = 0 \in p\Gamma_E$. There one must first subtract the $p$-th power $h^p = 1$.
+The proof uses only that $\nu(g) \notin p\Gamma_E$ for one $g$ with $E' = E(g^{1/p})$. By Theorem 11.3.6, part 3, case R is the case $e(E'/E) = p$, and Corollary 3.50.11, part 2, gives the same proof from a $y \in E'$ with $\nu(y) \notin \Gamma_E$. Example 11.8.11 below shows a step of case R with $\nu(a) = 0 \in p\Gamma_E$. There one must first subtract the $p$-th power $h^p = 1$.
 
 ### The Frobenius twist and the tower
 
