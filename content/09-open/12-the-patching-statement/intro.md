@@ -34,7 +34,7 @@ Section 12.8 studies the open kernels K1, K2, K3 and K4. For each kernel it give
 
 Section 12.9 (the formal proof) is a guide to the Lean work on Target T8. For each statement of Sections 12.1 to 12.8 it gives the Lean name, the file and the status, and it lists what is still open in Lean.
 
-Section 12.10 gives the cases of Target T8 that are proved.
+Section 12.10 (the cases that are proved) collects the special cases of Target T8 with complete proofs. It proves that Target T8 holds for each variety with a regular modification, and that this class contains the toric 4-folds, the 4-folds smooth over a variety of dimension at most 3, the products of two varieties of dimension at most 3 over a perfect field, and the cones over regular 3-folds. It proves that each 4-fold has a proper birational model that is regular over the complement of a finite set of closed points (Theorem 12.10.11), so the global problem is local at finitely many closed points. It proves that a patching theorem for the Abhyankar valuations alone has the full conclusion of Target T8 (Proposition 12.10.16), and it explains why the inseparable form of Temkin and the alterations do not give Target T8. It ends with a table of the proved cases of K1, K2 and K3.
 
 Section 12.11 computes the objects of the route by hand on explicit examples in dimension 4. It gives two regular models with a singular join and their fundamental locus, a finite cover of the Zariski-Riemann space by the open sets of the compactness theorem, a weak principalization by three blowups, a fundamental curve with a check of (A$^{\rm w}$), the toric pair where the naive choice fails, and two examples where the characteristic matters. It proves no new theorem.
 
