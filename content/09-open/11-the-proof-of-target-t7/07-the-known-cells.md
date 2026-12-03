@@ -95,7 +95,7 @@ In the cell 3 the input is Target T1 in the form of Theorem 4.1.3. This form giv
 3. Let $S \subseteq \mathcal{O}_\nu$ be finite, and let $L$, $w$, $q$ and the tower $K_0 = M_0 \subsetneq \dots \subsetneq M_r = K$ be as in Proposition 11.1.6, for $(K, \nu)$ in the place of $(F, \nu)$. Then $L$, $K_0$ and each $M_i$ satisfy M and have a good ring.
 4. T7 and T7$^{\mathrm{rc}}$ hold in the cell 3 for each $n \ge 4$.
 
-This statement is not in Lean. Local uniformization of the pairs with $s = 1$ and a finitely generated value group is proved in Lean: the statement `Singularity.LocalUniformizationDefectOneFinitelyGenerated p r` has the proof `Singularity.T1Proof.localUniformizationDefectOneFinitelyGenerated_holds`. The property M of Theorem 4.1.3 is proved in Lean for each prime $p$: the statement `Singularity.PropertyMDefectOneFinitelyGenerated p r` has the proof `Singularity.T1PropertyM.propertyMDefectOneFinitelyGenerated_holds` (tamnd/singularity-lean#712). The good ring of Theorem 4.1.3 and the closure of Proposition 11.2.6 are not in Lean.
+This statement is not in Lean. Local uniformization of the pairs with $s = 1$ and a finitely generated value group is proved in Lean: the statement `Singularity.LocalUniformizationDefectOneFinitelyGenerated p r` has the proof `Singularity.T1Proof.localUniformizationDefectOneFinitelyGenerated_holds`. The property M of Theorem 4.1.3 is proved in Lean for each prime $p$: the statement `Singularity.PropertyMDefectOneFinitelyGenerated p r` has the proof `Singularity.T1PropertyM.propertyMDefectOneFinitelyGenerated_holds` (tamnd/singularity-lean#712). Part 2 for the property M is `Singularity.T7PropertyMStep.propertyM_pthRootStep_finitelyGenerated` (tamnd/singularity-lean#787), and part 4 for T7 is `Singularity.T7ClassClosure.localUniformizationPthRootStepFinitelyGenerated_holds` (Theorem 11.2.10, tamnd/singularity-lean#783). Both have no open Prop. The closure of Proposition 11.2.6 is in Lean in part. The good rings, part 3 and T7$^{\mathrm{rc}}$ are not in Lean.
 
 Status: proved in this handbook from Theorem 4.1.3 (Target T1). The status of the result is the status of Theorem 4.1.3: a result of this project with a written proof, read inside the project, that no outside expert has read. The steps from Theorem 4.1.3 to this theorem are elementary.
 
@@ -149,7 +149,7 @@ Status: an assembly of Proposition 11.7.2 and Theorems 11.7.3, 11.7.4 and 11.7.5
 - Proposition 11.7.2 is proved in full from quoted standard facts. Part 2 is in Lean for each valuation of a function field of transcendence degree at most 1.
 - Theorem 11.7.3 is a theorem of the literature, with the step of Theorem 11.1.8, part 2.
 - Theorem 11.7.4 is a theorem of the literature [KK05, Theorem 1.1], with the steps of Lemma 11.7.1 and Theorem 11.1.8, part 2.
-- Theorem 11.7.5 is proved here from Theorem 4.1.3, a result of this project that no outside expert has read. Its parts on local uniformization and on the property M of a pair with $s = 1$ and a finitely generated value group are in Lean (Theorems 4.8.1 and 4.8.24).
+- Theorem 11.7.5 is proved here from Theorem 4.1.3, a result of this project that no outside expert has read. Its parts on local uniformization and on the property M of a pair with $s = 1$ and a finitely generated value group are in Lean (Theorems 4.8.1 and 4.8.24). Part 2 for the property M and part 4 for T7 are in Lean with no open Prop (tamnd/singularity-lean#783 and #787).
 - Corollary 11.7.6 is an assembly with the status of its parts.
 - Examples 11.7.7 to 11.7.9 are computed by hand.
 

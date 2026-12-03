@@ -21,7 +21,7 @@ In this section $k$ is an algebraically closed field of characteristic $p > 0$, 
 3. The pair is tame in the sense of Definition 7.1.1 if and only if $\dim_{\mathbb{F}_p}\Gamma_F/p\Gamma_F = n - 1$. Each pair of the Setting with a finitely generated value group is tame. So for $m \ge 3$ the wild pairs of the Setting are exactly the wild pairs of the cell 4.
 4. If $(E, \nu)$ is in the Setting and $a \in E \setminus E^p$, then $(E(a^{1/p}), \nu)$ is in the Setting, with the same $\dim_{\mathbb{F}_p}\Gamma/p\Gamma$. The value group of $E(a^{1/p})$ is finitely generated if and only if $\Gamma_E$ is.
 
-This statement is not in Lean.
+Parts 1 to 3 are not in Lean. Part 4 is in Lean in part, with no open Prop, by the names of Proposition 11.2.6: `Singularity.T7ClassClosure.pow_mem_fieldRange_of_adjoin_eq_top`, `Singularity.T7ClassClosure.isFunctionField_of_finiteDimensional`, `Singularity.trdeg_eq_of_finiteDimensional`, `Singularity.T7ClassClosure.ringKrullDim_eq_of_pow_mem`, `Singularity.T7ClassClosure.surjective_algebraMap_residueField_of_pow_mem` and `Singularity.T7ClassClosure.rationalRank_eq_of_pow_mem` put $(E(a^{1/p}), \nu)$ in the Setting, for $k$ algebraically closed. `Singularity.T7ClassClosure.module_finite_valueGroup_of_pow_mem` and `Singularity.T7ClassClosure.module_finite_valueGroup_comap` give the two directions of the last sentence. The claim on $\dim_{\mathbb{F}_p}\Gamma/p\Gamma$ is not in Lean.
 
 Status: proved in this handbook. It is bookkeeping with the definitions and Proposition 11.2.6.
 
@@ -35,7 +35,7 @@ Part 4. Proposition 11.2.6 for the finite extension $E(a^{1/p})/E$ gives the cla
 
 **Definition 11.8.2 (Target T7 for the property M).** Let $n = m + 1 \ge 2$. *Target T7$^{\mathrm{M}}$ for $n$ over $k$*, written T7$^{\mathrm{M}}$($n, k$), is this statement. Let $(K, \nu) \in \mathcal{C}(n, k)$ with $s = 1$, let $a \in K \setminus K^p$, and let $K' = K(\theta)$ with $\theta^p = a$. If M($K$) holds, then M($K'$) holds. Let $c$ be a set of pairs of $\mathcal{C}(n, k)$ with $s = 1$. We say that T7$^{\mathrm{M}}$ *holds in $c$* if the statement holds for each $(K, \nu)$ in $c$.
 
-This statement is not in Lean. The property M is `Singularity.HasPropertyM` in Lean, and the step from M to local uniformization is `Singularity.hasLocalUniformization_of_hasPropertyM`. The form M of Target T7 is not stated in Lean.
+Lean: `Singularity.PropertyMPthRootStep p m` (tamnd/singularity-lean#787), a Prop, not a theorem. In Lean $k$ is algebraically closed of characteristic $p$, $K$ is a function field of transcendence degree $m + 1$, the valuation ring $V$ has dimension one, residue field $k$ and rational rank $m$, and $K'$ is a field generated over $K$ by one $z$ with $z^p = a$. The conclusion is M for each valuation ring of $K'$ over $V$. The property M is `Singularity.HasPropertyM`. The forms in case R, in case D and for a finitely generated value group are the Props `Singularity.PropertyMPthRootStepRamified`, `Singularity.PropertyMPthRootStepDefect` and `Singularity.PropertyMPthRootStepFinitelyGenerated`. The step from M to local uniformization is `Singularity.hasLocalUniformization_of_hasPropertyM`. The form for a set $c$ is not in Lean.
 
 By Proposition 3.50.7, M($K$) holds if and only if $K$ has a good ring, and M($K'$) gives local uniformization of the valuation of $K'$. So T7$^{\mathrm{M}}$ in a set $c$ that is closed under steps gives the conclusion of Target T7 in $c$ for the pairs $(K, \nu)$ with M($K$). We do not know that local uniformization of $\nu$ gives M($K$) for a pair of the Setting. Section 3.50 says this. So T7$^{\mathrm{M}}$ does not give T7 in a direct way, and T7 does not give T7$^{\mathrm{M}}$.
 
@@ -43,7 +43,7 @@ By Proposition 3.50.7, M($K$) holds if and only if $K$ has a good ring, and M($K
 
 **Proposition 11.8.3 (case R keeps a good ring).** Let $(E, \nu)$ be in the Setting with a good ring, let $a \in E \setminus E^p$, and assume that the step $E' = E(\theta)$ with $\theta^p = a$ is in case R. Then $E'$ has a good ring, M($E'$) holds, and the valuation of $E'$ has local uniformization.
 
-This statement is not in Lean.
+This statement is not in Lean, because good rings are not defined in Lean. Its form for the property M is `Singularity.T7PropertyMStep.propertyM_pthRootStep_ramified` (tamnd/singularity-lean#787). It proves the Prop `Singularity.PropertyMPthRootStepRamified` from the open Prop `Singularity.PropertyMRamifiedRadicalStep`, which is Lemma 3.50.10 with $\ell = p$ together with Proposition 3.50.7.
 
 Status: a result of this project, with cited input (Theorem 3.47.2, with its cited input [Kuh10, Theorem 1.1], [Nar21], [NN, Section 7], and [Ful93, Section 2.6] through Lemma 3.50.2). The proof is new, and it is not yet in a journal. It is Proposition 2.8.17, part 3, and it rests on Lemma 3.50.10 and Proposition 3.50.7.
 
@@ -90,7 +90,7 @@ The hypothesis of part 2 says that the tower has no step of case D. It holds whe
 
 **Proposition 11.8.6 (case D over a rational base).** Let $(F, \nu)$ be in the Setting. Let $u_1, \dots, u_m, x \in F$ be algebraically independent over $k$, such that $\nu(u_1), \dots, \nu(u_m)$ are linearly independent over $\mathbb{Q}$ and $\Gamma_F = \bigoplus_i\mathbb{Z}\nu(u_i)$. Let $K_0' = k(u_1, \dots, u_m)$ and $E = K_0'(x)$, and assume that $F = E(\theta)$ with $\theta^p \in E \setminus E^p$. Then the step $F/E$ is in case D, and $F$ has a good ring. So M($F$) holds, and $\nu$ has local uniformization.
 
-This statement is not in Lean.
+This statement is not in Lean in this form. `Singularity.T7PropertyMStep.propertyM_pthRootStep_rationalBase` (tamnd/singularity-lean#787) proves a form for the property M, with no open Prop. Its hypotheses are: $k$ is algebraically closed, $\operatorname{trdeg}_k F = m + 1$, $\nu$ has rank one, $F\nu = k$, the rational rank is $m$, the values of nonzero elements $u_1, \dots, u_m$ generate $\Gamma_F$, and $\theta^p \in k(u, x)$ is not a $p$-th power in $k(u, x)$. It gives case D for the step $E(\theta)/E$, the property M of $F$ and local uniformization of $\nu$. It does not ask that $u, x$ are algebraically independent, that the values $\nu(u_i)$ are linearly independent, or that $F = E(\theta)$. Its proof uses Target T1 in place of Volume 5, Theorem 4.8.6. A good ring is not in Lean.
 
 Status: a consequence of results of this project. It is Proposition 2.8.18. It rests on Volume 5, Theorem 4.8.6, a result of this project, and on Proposition 3.50.7, a result of this project with cited input. Neither is in a journal.
 
@@ -108,7 +108,7 @@ The hypothesis $\Gamma_F = \bigoplus_i\mathbb{Z}\nu(u_i)$ asks that the value gr
 
 The same equivalence holds in each set $c$ of pairs of the Setting that is closed under steps, with T7$^{\mathrm{M}}$ in $c$ and the fields $E$ in $c$.
 
-This statement is not in Lean.
+Lean: statements 1 and 2 are `Singularity.T7PropertyMStep.propertyMPthRootStep_iff_defect` (tamnd/singularity-lean#787): `Singularity.PropertyMPthRootStep p m` holds if and only if `Singularity.PropertyMPthRootStepDefect p m` holds. It is proved from the open Prop `Singularity.PropertyMRamifiedRadicalStep`. The step from the two cases to statement 1 is `Singularity.T7PropertyMStep.propertyMPthRootStep_of_cases`, with no open Prop. Statement 3 and the form for a set $c$ are not in Lean, because good rings are not defined in Lean.
 
 Status: a result of this project, with the cited input of Proposition 11.8.3. The proof is new, and it is not yet in a journal. It is short once Proposition 11.8.3 is given.
 
@@ -128,7 +128,7 @@ So the form M of Target T7 is exactly the step of case D, in the form of Problem
 2. If $m \le 2$, then M($E$) and M($E'$) hold, and $E$ and $E'$ have good rings. So T7$^{\mathrm{M}}$($n, k$) holds for $n \le 3$, and Problem 2.8.19 holds for $m \le 2$.
 3. Let $(F, \nu)$ be in the Setting with a finitely generated value group, or with $m \le 2$, and let $L$, $K_0$ and $M_i$ be as in Proposition 11.8.4. Then each of these fields has a good ring.
 
-This statement is not in Lean.
+Lean: part 1 for the property M is `Singularity.T7PropertyMStep.propertyM_pthRootStep_finitelyGenerated` (tamnd/singularity-lean#787), which proves the Prop `Singularity.PropertyMPthRootStepFinitelyGenerated p m` for each prime $p$ and each $m$, with no open Prop. Its case D is `Singularity.T7PropertyMStep.propertyM_pthRootStepDefect_finitelyGenerated`. Both use Target T1 in Lean, `Singularity.T1PropertyM.propertyMDefectOneFinitelyGenerated_holds`, which also gives M($E$). The good rings of part 1, part 2 and part 3 are not in Lean.
 
 Status: part 1 and its case of part 3 are proved in this handbook from Theorem 4.1.3, a result of this project with cited input that no outside expert has read. Part 2 and its case of part 3 are proved from Theorem 3.48.7, a result of this project that depends on [CP19, Theorem 1.1] and [CJS20, Corollary 0.4], and from Proposition 3.50.7. None of these results is in a journal.
 
@@ -193,7 +193,7 @@ Chapter 7 reduces the wild case to the step by a $p$-th root (UP$_m$) of Definit
 - Theorem 11.8.8 rests on Theorem 4.1.3 (part 1) and on Theorem 3.48.7 (part 2), results of this project that no outside expert has read.
 - Corollary 11.8.9, part 1, is now Theorem 11.12.2. It is proved from Theorem 5.1.1, which is a claim by its Status. Part 2 is a claim. It rests on Theorem 7.1.3.
 - Remark 11.8.10 reports what is open. It is not a theorem.
-- Nothing in this section is in Lean. The property M and the step from M to local uniformization are in Lean.
+- In Lean (tamnd/singularity-lean#787): Definition 11.8.2 is the Prop `Singularity.PropertyMPthRootStep`. Theorem 11.8.8, part 1, for the property M is proved with no open Prop. Proposition 11.8.6 for the property M is proved with no open Prop, in a form with other hypotheses. Proposition 11.8.3 and the equivalence of statements 1 and 2 of Theorem 11.8.7 for the property M are proved from the open Prop `Singularity.PropertyMRamifiedRadicalStep`. Part 4 of Lemma 11.8.1 is in Lean in part. Good rings are not defined in Lean, so the claims on good rings are not in Lean. Propositions 11.8.4 and 11.8.5, Corollary 11.8.9 and part 2 of Theorem 11.8.8 are not in Lean.
 
 ### Notes and references
 

@@ -16,7 +16,7 @@ In this section $p$ is a prime number and $k$ is a perfect field of characterist
 
 **Definition 2.8.1 (the class $\mathcal{C}(n, k)$).** Let $n \ge 1$. The class $\mathcal{C}(n, k)$ is the class of the pairs $(E, \nu)$, where $E/k$ is a function field of transcendence degree $n$ and $\nu$ is a valuation of $E/k$ of rank one with $E\nu = k$.
 
-This statement is not in Lean.
+This statement is not in Lean as one definition. Its conditions are hypotheses of the Props `Singularity.LocalUniformizationPthRootStep` and `Singularity.MonomialJacobianInDim`: a function field of transcendence degree $n$, a valuation ring of Krull dimension one, and the residue field $k$. The first Prop also asks that $k$ is algebraically closed.
 
 If $k$ is algebraically closed and $\operatorname{trdeg}_k F = 4$, the valuations of $F/k$ that Theorem 2.7.5 does not treat are the valuations of rank one with $d = 0$, and these are the pairs $(F, \nu)$ of $\mathcal{C}(4, k)$ (see the Mark of Theorem 2.7.5). For a perfect field $k$ that is not algebraically closed, the class $\mathcal{C}(n, k)$ is only a part of the open case.
 
@@ -26,7 +26,7 @@ If $k$ is algebraically closed and $\operatorname{trdeg}_k F = 4$, the valuation
 2. If $\Gamma_F \cong \mathbb{Z}^r$, then $\Gamma_M \cong \mathbb{Z}^r$. If $\Gamma_F$ is not finitely generated, then $\Gamma_M$ is not finitely generated.
 3. Let $R \subseteq M$ be a local domain that is essentially of finite type over $k$, with fraction field $M$, dominated by $\nu$. Then the residue field of $R$ is $k$, and $\dim R = n$.
 
-This statement is not in Lean.
+Lean: in part, with no open Prop. Let $F^{p^e} \subseteq M$ for some $e$. Then `Singularity.T7ClassClosure.ringKrullDim_eq_of_pow_mem` gives that $\nu$ has rank one on $M$, and `Singularity.T7ClassClosure.rationalRank_eq_of_pow_mem` gives the equal rational ranks (part 1). For each subfield $M$, `Singularity.T7ClassClosure.module_finite_valueGroup_comap` gives that $\Gamma_M$ is finitely generated if $\Gamma_F$ is finitely generated. When $F^{p^e} \subseteq M$, `Singularity.T7ClassClosure.module_finite_valueGroup_of_pow_mem` gives the converse, which is the second claim of part 2. The rest is not in Lean: part 1 for a general subfield of finite index, the claim that $M/k$ is a function field, the residue field of $M$, the bound $(\Gamma_F : \Gamma_M) \le [F : M]$, the isomorphism $\Gamma_M \cong \mathbb{Z}^r$ and part 3.
 
 Status: a result of this project. The proof is new, and it is not yet in a journal. The statement is elementary, and we do not claim that it is new.
 
@@ -61,7 +61,7 @@ Theorem 2.8.3 says exactly at which field the tower starts: it is $K_0 = L^q$, a
 2. $(L, w)$ lies in $\mathcal{C}(n, k)$, and $\varphi$ maps $\Gamma_L$ onto $q\Gamma_L = \Gamma_{K_0}$.
 3. For each $i$, $e_i = (\Gamma_{M_i} : \Gamma_{M_{i-1}})$ is $1$ or $p$, and the residue degree is $1$. The number of the indices $i$ with $e_i = p$ is $\log_p(\Gamma_F : \Gamma_{K_0})$, and the number of the indices with $e_i = 1$ is $\log_p [F : K_0] - \log_p(\Gamma_F : \Gamma_{K_0})$. Both numbers depend only on $K_0$, not on the choice of the tower.
 
-This statement is not in Lean.
+Lean: in part, with no open Prop. Lean treats an extension $E_2/E_1$ with $E_2^{p^e} \subseteq E_1$. This covers $L/F$, $L/K_0$ and $F/M_i$, because $F^q \subseteq K_0 \subseteq M_i$. For part 1, `Singularity.T7ClassClosure.ringKrullDim_eq_of_pow_mem` and `Singularity.T7ClassClosure.rationalRank_eq_of_pow_mem` give the rank one and the rational rank of $\Gamma_F$ on $M_i$, and `Singularity.T7ClassClosure.module_finite_valueGroup_comap` gives that $\Gamma_{M_i}$ is finitely generated when $\Gamma_F$ is finitely generated. For part 2, `Singularity.T7ClassClosure.isFunctionField_of_finiteDimensional` and `Singularity.trdeg_eq_of_finiteDimensional` give that $L$ is a function field of transcendence degree $n$, `Singularity.T7ClassClosure.ringKrullDim_eq_of_pow_mem` gives the rank one, and `Singularity.T7ClassClosure.surjective_algebraMap_residueField_of_pow_mem` gives $Lw = k$ when $k$ is algebraically closed. The map $\varphi$ is `Singularity.T7ClassClosure.descent`, and `Singularity.T7ClassClosure.eq_comap_descent` gives $\mathcal{O}_w = \varphi^{-1}(\mathcal{O}_\nu \cap K_0)$. The tower, the function field and the residue field of $M_i$, the isomorphism $\Gamma_{M_i} \cong \mathbb{Z}^r$, the equation $\varphi(\Gamma_L) = \Gamma_{K_0}$ and part 3 are not in Lean.
 
 Status: a result of this project. The proof is new, and it is not yet in a journal. The statement is elementary, and we do not claim that it is new.
 
@@ -73,7 +73,7 @@ We fix one step. Let $(E, \nu)$ be a valued field of characteristic $p$ of rank 
 
 **Definition 2.8.5 (case R and case D).** The step $E'/E$ is in *case R* if $\delta(a)$ is a maximum, that is, $\delta(a) \in A(a)$. It is in *case D* if $\delta(a)$ is not a maximum.
 
-This statement is not in Lean.
+Lean: `Singularity.HasBestPthPowerApproximation` (case R; the Lean definition asks for a least element in the multiplicative notation, which is a largest element of $A(a)$). Case D is its negation.
 
 **Theorem 2.8.6 (the two cases, Volume 5, Theorem 4.6.6 and Corollary 4.6.7).** In this situation:
 
@@ -82,7 +82,7 @@ This statement is not in Lean.
 3. The step is in case R if and only if $E'/E$ is not immediate. So the case depends only on the extension $E'/E$, not on the choice of $a$.
 4. If $(E, \nu)$ is henselian and the step is in case D, then the defect of $E'/E$ is $p$.
 
-Lean: `Singularity.valuation_sub_pow_ne_of_isLeast` and `Singularity.relIndex_valueGroup_eq_of_isLeast` (part 1). Parts 3 and 4 are not in Lean.
+Lean: `Singularity.valuation_sub_pow_ne_of_isLeast`, `Singularity.relIndex_valueGroup_eq_of_isLeast` and `Singularity.ramificationIndex_adjoin_eq_of_hasBestPthPowerApproximation` (part 1), `Singularity.isImmediate_adjoin_of_not_hasBestPthPowerApproximation` and `Singularity.valueGroup_adjoin_eq_of_not_hasBestPthPowerApproximation` (part 2), `Singularity.hasBestPthPowerApproximation_iff_not_immediate`, `Singularity.hasBestPthPowerApproximation_iff_ramificationIndex_adjoin_eq` and `Singularity.hasBestPthPowerApproximation_iff_of_adjoin_eq` (part 3), and `Singularity.defect_adjoin_eq_of_not_hasBestPthPowerApproximation` (part 4), in the module `Singularity.Valuation.T7TwoCases` (tamnd/singularity-lean#748). They are proved with no open Prop, for subfields of a field $\Omega$ whose valuation has an archimedean value group. Part 4 is in Lean with no hypothesis that $E$ is henselian.
 
 Mark: proved in this handbook. Parts 1 and 2 are Volume 5, Theorem 4.6.6, parts 1 and 2. Part 3 is Volume 5, Corollary 4.6.7, part 1. Part 4 is Volume 5, Corollary 4.6.7, part 2, and it needs that $(E, \nu)$ is henselian.
 
@@ -90,7 +90,7 @@ Corollary 4.6.7 states the defect only for a henselian field, and the fields $M_
 
 **Lemma 2.8.7 (case D over the henselization).** In the situation above, assume that the step is in case D. Then $a \notin (E^h)^p$, the number $\sup\{\nu(a - g^p) : g \in E^h\}$ is not a maximum, the extension $E^h(\theta)/E^h$ is immediate of degree $p$, and its defect is $p$.
 
-This statement is not in Lean.
+Lean: `Singularity.mem_of_mem_henselization_of_pow_mem` ($a \notin (E^h)^p$), `Singularity.not_hasBestPthPowerApproximation_henselization` (the supremum is not a maximum) and `Singularity.defect_henselization_adjoin_eq` (the lemma), in the module `Singularity.Valuation.T7TwoCases` (tamnd/singularity-lean#748). They are proved with no open Prop, for a field inside an algebraically closed field $\Omega$ whose valuation has an archimedean value group, with the henselization `Singularity.henselization` built inside $\Omega$.
 
 Status: a result of this project. The proof is new, and it is not yet in a journal. The statement is elementary, and we do not claim that it is new.
 
@@ -115,7 +115,7 @@ Since $0 \le c_{x_i} \le p - 1$ and $\alpha_i \ge 0$, we have $\beta(c)_i \ge 0$
 1. $R$ is a free module over the subring $R^p = \{g^p : g \in R\}$ with the basis $z^c$, $c \in Q$. So each $f \in R$ is $f = \sum_{c \in Q} g_c^p z^c$ with unique $g_c \in R$.
 2. Let $\alpha \in \mathbb{N}^r$, and let $f = \sum_c g_c^p z^c$. Then $f \in x^\alpha R$ if and only if $g_c \in x^{\beta(c)}R$ for each $c \in Q$.
 
-This statement is not in Lean. Volume 5, Lemma 4.4.13, is `Singularity.taylorBasis`.
+Lean: `Singularity.IsCoordinateFamily.existsUnique_eq_sum_pow_mul` (part 1) and `Singularity.IsCoordinateFamily.mem_span_prod_pow_iff` (part 2), for a reduced ring with a family of coordinates in the form of the structure `Singularity.IsCoordinateFamily`. When $\kappa = k$, part 1 is in Lean with no open Prop: `Singularity.Algebra.isRingPBasis_of_isRegularLocalRing` and `Singularity.regularParametersArePBasis` say that a regular system of parameters is a $p$-basis of $R$ (`Singularity.IsRingPBasis`). The proof uses the theorem of Kunz, in the module `Singularity.Algebra.KunzRegular`. Then `Singularity.exists_isCoordinateFamily_of_isRegularSystemOfParameters` gives derivations with which the regular system of parameters is a family of coordinates, so part 2 also holds for $R$. The case $\kappa \ne k$ is not in Lean. Volume 5, Lemma 4.4.13, is `Singularity.taylorBasis`.
 
 Status: a result of this project. The proof is new, and it is not yet in a journal. The statement is elementary, and we do not claim that it is new.
 
@@ -135,7 +135,7 @@ $$I_\alpha(v) = \big(\alpha_1 v + x_1\partial_{x_1}v, \dots, \alpha_r v + x_r\pa
 3. $J_D(f) = x^\alpha R$ if and only if $f = B^p + x^\alpha v$ with $B, v \in R$ and $I_\alpha(v) = R$. In this case $I_\alpha(v) = R$ holds for each such decomposition of $f$.
 4. $I_\alpha(v) = R$ if and only if (i) $v$ is a unit and $p \nmid \alpha_i$ for some $i$, or (ii) $\partial_{y_j}v$ is a unit for some $j$.
 
-This statement is not in Lean.
+Lean: `Singularity.IsCoordinateFamily.derivLogJacobian_le_span_iff` (part 1, for a reduced ring), `Singularity.derivLogJacobian_pow_add_prod_mul` (part 2), `Singularity.IsCoordinateFamily.derivLogJacobian_eq_span_iff` (part 3, for a domain) and `Singularity.residualDerivLogJacobian_eq_top_iff` (part 4, for a local ring), with $J_D(f)$ as `Singularity.derivLogJacobian`. They assume a family of coordinates. When $\kappa = k$, each regular system of parameters is a family of coordinates for some derivations (`Singularity.exists_isCoordinateFamily_of_isRegularSystemOfParameters`, with no open Prop). The case $\kappa \ne k$ is not in Lean.
 
 Status: a result of this project. The proof is new, and it is not yet in a journal.
 
@@ -158,7 +158,7 @@ Part 1 with $\alpha = 0$ is empty, and part 3 with $\alpha = 0$ says: $J_D(f) = 
 
 In both cases $f$ is monomial modulo $p$-th powers in $R$, of the ramified type (Volume 5, Definition 4.3.4).
 
-This statement is not in Lean.
+Lean: `Singularity.IsCoordinateFamily.normalForm` (the forms (A) and (B), for a local domain with a family of coordinates in the maximal ideal, when each residue class is a $p$-th power) and `Singularity.isMonomialModPow_of_isRegularSystemOfParameters` (the last claim). The second one has no open Prop: for each regular system of parameters of $R$ there are derivations with which it is a family of coordinates, and each $f$ whose log Jacobian ideal for them is a monomial is monomial modulo $p$-th powers.
 
 Status: a result of this project. The proof is new, and it is not yet in a journal.
 
@@ -172,7 +172,7 @@ In case (A), take $h = B$, $g = 1$, the regular system of parameters $(x, y)$ an
 
 **Corollary 2.8.11 (the step from a monomial log Jacobian ideal).** In the setting of Volume 5, Section 4.3, with $k$ perfect, let $E'/E$ be purely inseparable of degree $p$, let $w$ be a valuation of $E'$ with restriction $v$ to $E$, let $A \subseteq \mathcal{O}_v$ be an affine model of $E/k$ whose local ring $R$ at the center of $v$ is regular with residue field $k$, and let $\theta \in E' \setminus E$ with $f = \theta^p \in R$. Assume that $J_D(f) = x^\alpha R$ for a normal crossings divisor $D$ of $R$. Then $w$ has a regular center on an affine model of $E'/k$ that contains $A$.
 
-This statement is not in Lean. The monomial step of Volume 5 is `Singularity.monomialInseparableStep_of_prime` in Lean, and the case (B) with $\rho = 0$ is `Singularity.hasRegularCenter_of_eq_add_parameter`.
+Lean: `Singularity.hasRegularCenter_of_derivLogJacobian_eq_span_of_isRegularSystemOfParameters`, with no open Prop. It takes $[E' : E] = p$, the residue field $k$ of $R$ and a regular system of parameters $z$ of $R$. It gives derivations with which $z$ is a family of coordinates. Then for each $\theta \notin E$ with $\theta^p = f \in R$ and $J_D(f) = z^\alpha R$, computed with these derivations for a set $D$ of the $z_i$, it gives a regular center of $w$ on an affine model of $E'/k$ that contains $A$. Lean derives that $E'/E$ is purely inseparable (`Singularity.isPurelyInseparable_of_finrank_eq_prime`). The form for a given family of coordinates is `Singularity.hasRegularCenter_of_derivLogJacobian_eq_span`, and the form for the model $k[x]$ and a valuation centered at the origin is `Singularity.hasRegularCenter_of_derivLogJacobian_eq_span_mvPolynomial`. The monomial step of Volume 5 is `Singularity.monomialInseparableStep_of_prime` in Lean, and the case (B) with $\rho = 0$ is `Singularity.hasRegularCenter_of_eq_add_parameter`.
 
 Status: a result of this project. The proof is new, and it is not yet in a journal. It puts Proposition 2.8.10 together with Volume 5, Theorem 4.3.14.
 
@@ -186,13 +186,13 @@ Comparison with Volume 5. Section 4.4 proves that $J_D(f)$ is principal for some
 
 **Definition 2.8.12 (the monomial Jacobian statement).** Let $(F, \nu) \in \mathcal{C}(n, k)$. The statement $\mathrm{MJ}(F, \nu)$ is the following. Let $M$ be a field with $k \subseteq M \subseteq F$ and $[F : M] < \infty$, let $A \subseteq \mathcal{O}_\nu$ be an affine model of $M/k$ whose local ring at the center of $\nu$ is regular, and let $f \in A \setminus M^p$. Then there are an affine model $A'$ of $M/k$ with $A \subseteq A' \subseteq \mathcal{O}_\nu$ whose local ring $R'$ at the center of $\nu$ is regular, a normal crossings divisor $D = \{x_1, \dots, x_r\}$ of $R'$ and $\alpha \in \mathbb{N}^r$ with $J_D(f) = x^\alpha R'$. The statement $\mathrm{MJ}(n, k)$ is: $\mathrm{MJ}(F, \nu)$ holds for each $(F, \nu) \in \mathcal{C}(n, k)$.
 
-This statement is not in Lean.
+Lean: `Singularity.MonomialJacobian` ($\mathrm{MJ}(F, \nu)$, for each valuation ring of $F$) and `Singularity.MonomialJacobianInDim` ($\mathrm{MJ}(n, k)$). These are Props, not theorems. In the Lean form the divisor $D$ is a part of a family of coordinates of $R'$ that generates the maximal ideal and has $\dim R'$ elements (`Singularity.HasMonomialLogJacobian`).
 
 A stronger form of the statement asks for a sequence of blow-ups along $\nu$ in regular centers. A blow-up of $\operatorname{Spec} A$ in a center with the ideal $(g_1, \dots, g_c)$ has the affine charts $A[g_a/g_b : a \ne b]$, and the chart that contains the center of $\nu$ lies in $\mathcal{O}_\nu$. So the form with blow-ups implies Definition 2.8.12. We use only the weaker form. By Lemma 2.8.2, the residue field of $R'$ is $k$, so Proposition 2.8.10 applies to $R'$.
 
 **Proposition 2.8.13 (the kernel gives local uniformization along $\nu$).** Let $(F, \nu) \in \mathcal{C}(n, k)$, and assume $\mathrm{MJ}(F, \nu)$. Then $\nu$ has local uniformization.
 
-This statement is not in Lean.
+Lean: `Singularity.hasLocalUniformization_of_monomialJacobian`, for a perfect field $k$ and each valuation of a function field $F/k$, not only the pairs of $\mathcal{C}(n, k)$. It takes the theorem of Temkin as the hypothesis `Singularity.localUniformization_inseparable`, a Prop that the library does not prove. It has no other open Prop.
 
 Status: a result of this project. The proof is new, and it is not yet in a journal. It is bookkeeping of the cited results.
 
@@ -202,7 +202,7 @@ The same proof with Volume 5, Corollary 4.4.17 and Theorem 4.4.11 in place of Co
 
 **Proposition 2.8.14 (dimension one).** $\mathrm{MJ}(1, k)$ holds. More exactly, in Definition 2.8.12 with $n = 1$ we can take $A' = A$ and $D = \{x\}$, where $x$ is a regular parameter of $R = R'$.
 
-This statement is not in Lean.
+This statement is not in Lean. `Singularity.monomialJacobian_of_forall_ringKrullDim_eq_one` gives $\mathrm{MJ}(F, \nu)$ with $A' = A$ if each regular local ring $T_A$ at the center has dimension one and residue field $k$. For $[F : M] < \infty$ this hypothesis is Lemma 2.8.2, part 3, which is not in Lean. But the Lean hypothesis is for each field $M$ between $k$ and $F$, also when $[F : M]$ is infinite. For $M = k$ and $A = k$ the ring $T_A = k$ is regular of dimension zero. So the hypothesis never holds, and the theorem proves no case. The same holds for `Singularity.monomialJacobian_of_forall_exists_coordinate`. The step in one ring is in Lean: `Singularity.IsCoordinateFamily.monomialJacobian_dim_one` gives $J_{\{x\}}(f) = x^mR$ and $f = B^p + u\,x^m$ with a unit $u$ and $p \nmid m$, in a noetherian local domain with one coordinate $x$ that generates the maximal ideal. `Singularity.monomialJacobian_dim_one_originLocalRing` gives this for $k[x]_{(x)}$ with no hypothesis.
 
 Status: a result of this project. The proof is new, and it is not yet in a journal. The statement is elementary, and we do not claim that it is new.
 
@@ -223,7 +223,7 @@ Status: a result of this project. The proof is new, and it is not yet in a journ
 
 **Problem 2.8.16 (the monomial Jacobian statement in dimension $n$).** Prove $\mathrm{MJ}(n, k)$.
 
-Status: open for $n \ge 4$. Proposition 2.8.14 proves it for $n = 1$. Theorem 11.11.9 proves it for $n = 2$. That theorem is a result of this project, and no outside referee has read its proof. Theorem 11.13.8 proves $\mathrm{MJ}(F, \nu)$ for each pair with $s = 0$, in each dimension. It is also a result of this project, and no outside referee has read its proof. Theorem 11.14.12 proves $\mathrm{MJ}(F, \nu)$ for each pair with $\Gamma \cong \mathbb{Z}$, in each dimension. It is also a result of this project, and no outside referee has read its proof. For $n = 3$ the text does not prove this for the pairs with $s = 1$, or for the pairs with $s = 2$ whose value group is not finitely generated. Theorem 11.15.7 shows that the method of Section 11.14 does not reach all pairs with $s = 1$: for each $n \ge 3$ there is a pair with $s = 1$ and $\Gamma \cong \mathbb{Z}^{n-1}$ that has no arc chart. It is a result of this project, and no outside referee has read its proof. Theorem 11.16.10 shows that this also happens in the complete case: for each $n \ge 3$ there is a pair with $s = 1$ and $\Gamma \cong \mathbb{Z}^{n-1}$ in the complete case that has no arc chart. Corollary 11.16.8 proves $\mathrm{MJ}$ on each subfield of finite index with the same value group of a rational arc pair. Both are results of this project, and no outside referee has read their proofs. This statement is not in Lean.
+Status: open for $n \ge 4$. Proposition 2.8.14 proves it for $n = 1$. Theorem 11.11.9 proves it for $n = 2$. That theorem is a result of this project, and no outside referee has read its proof. Theorem 11.13.8 proves $\mathrm{MJ}(F, \nu)$ for each pair with $s = 0$, in each dimension. It is also a result of this project, and no outside referee has read its proof. Theorem 11.14.12 proves $\mathrm{MJ}(F, \nu)$ for each pair with $\Gamma \cong \mathbb{Z}$, in each dimension. It is also a result of this project, and no outside referee has read its proof. For $n = 3$ the text does not prove this for the pairs with $s = 1$, or for the pairs with $s = 2$ whose value group is not finitely generated. Theorem 11.15.7 shows that the method of Section 11.14 does not reach all pairs with $s = 1$: for each $n \ge 3$ there is a pair with $s = 1$ and $\Gamma \cong \mathbb{Z}^{n-1}$ that has no arc chart. It is a result of this project, and no outside referee has read its proof. Theorem 11.16.10 shows that this also happens in the complete case: for each $n \ge 3$ there is a pair with $s = 1$ and $\Gamma \cong \mathbb{Z}^{n-1}$ in the complete case that has no arc chart. Corollary 11.16.8 proves $\mathrm{MJ}$ on each subfield of finite index with the same value group of a rational arc pair. Both are results of this project, and no outside referee has read their proofs. The Prop `Singularity.MonomialJacobianInDim` states $\mathrm{MJ}(n, k)$ in Lean, and no Lean theorem proves it for any $n$.
 
 Local uniformization is known for $n \le 3$ (Theorem 2.1.4 and Volume 3), but local uniformization does not give $\mathrm{MJ}(n, k)$ in a direct way. One obstacle is the transformation law: Volume 5, Corollary 4.4.19, keeps $J_D(f)$ only for blow-ups of strata of $D$, and a blow-up of a center that is not a stratum can make a principal ideal not principal (Volume 5, Example 4.4.22). Volume 5, Section 4.4, says that the existence of a principal $J_D(f)$ is open for $n \ge 4$, and that it is not known if $J_D(f)$ becomes principal on some model along a valuation with a defect. These two statements apply to $\mathrm{MJ}(n, k)$ also, because a monomial ideal is principal.
 
@@ -238,7 +238,7 @@ In this part $k$ is algebraically closed, $m \ge 1$, and $(F, \nu)$ is in the Se
 3. If $M_{i-1}$ has a good ring and the step $M_i/M_{i-1}$ is in case R, then $M_i$ has a good ring.
 4. If $M_j$ has a good ring and all the steps $M_i/M_{i-1}$ with $i > j$ are in case R, then $F$ has a good ring, M($F$) holds, and $\nu$ has local uniformization.
 
-This statement is not in Lean.
+This statement is not in Lean, because good rings are not defined in Lean. Part 1 is in Lean in part, by the names of Proposition 2.8.4. Part 3 for the property M in place of a good ring is `Singularity.T7PropertyMStep.propertyM_pthRootStep_ramified`. It proves the Prop `Singularity.PropertyMPthRootStepRamified` from the open Prop `Singularity.PropertyMRamifiedRadicalStep`, which is Lemma 3.50.10 with $\ell = p$ together with Proposition 3.50.7.
 
 Status: a result of this project. The proof is new, and it is not yet in a journal. Parts 3 and 4 rest on Lemma 3.50.10 and Proposition 3.50.7, which are results of this project with cited input.
 
@@ -254,7 +254,7 @@ Part 4 with $j = 0$ needs a good ring of $K_0$. Theorem 2.8.3 gives only a regul
 
 **Proposition 2.8.18 (one step in case D over a rational base, Volume 5, Theorem 4.8.6).** Let $u_1, \dots, u_m, x \in F$ be algebraically independent over $k$, let $K_0' = k(u_1, \dots, u_m)$, and assume that $\nu(u_1), \dots, \nu(u_m)$ are linearly independent over $\mathbb{Q}$ and $\Gamma_F = \bigoplus_i \mathbb{Z}\nu(u_i)$. Let $E = K_0'(x)$, and assume that $F = E(\theta)$ with $\theta^p \in E \setminus E^p$. Then the step $F/E$ is in case D, and $F$ has a good ring.
 
-This statement is not in Lean.
+This statement is not in Lean in this form. `Singularity.T7PropertyMStep.propertyM_pthRootStep_rationalBase` proves a form for the property M, with no open Prop. Its hypotheses are: $k$ is algebraically closed, $\operatorname{trdeg}_k F = m + 1$, $\nu$ has rank one, $F\nu = k$, the rational rank is $m$, the values of nonzero elements $u_1, \dots, u_m$ generate $\Gamma_F$, and $\theta^p \in k(u, x)$ is not a $p$-th power in $k(u, x)$. It gives case D for the step $E(\theta)/E$, the property M of $F$ and local uniformization of $\nu$. It does not ask that $u, x$ are algebraically independent, that the values $\nu(u_i)$ are linearly independent, or that $F = E(\theta)$. Its proof uses Target T1 in place of Volume 5, Theorem 4.8.6. A good ring is not in Lean.
 
 Mark: a consequence of results of this handbook. The step is in case D because $\Gamma_E = \Gamma_F$ and $E\nu = F\nu = k$, so $F/E$ is immediate (Theorem 2.8.6, part 3). The extension $F/K_0'$ is immediate, because $\Gamma_{K_0'} \supseteq \bigoplus_i\mathbb{Z}\nu(u_i) = \Gamma_F$. Volume 5, Theorem 4.8.6, gives $y \in F$ with $F \subseteq K_0'(y)^h$. Then part 3 of Proposition 3.50.7 holds with the parameters $(u, y)$, so $F$ has a good ring. The hypothesis on $\Gamma_F$ is strong: it asks that the value group is generated by the values of $m$ elements of a transcendence basis.
 
@@ -262,7 +262,7 @@ Volume 5, Theorem 4.10.20, treats one more case of one step, over a field betwee
 
 **Problem 2.8.19 (the immediate purely inseparable step).** Let $E$ be in the Setting of Section 3.50 with a good ring, let $a \in E \setminus E^p$, and let $F = E(a^{1/p})$ with $F/E$ immediate. Show that $F$ has a good ring.
 
-Status: open. This statement is not in Lean.
+Status: open. This statement is not in Lean, because good rings are not defined in Lean. Its form for the property M is the Prop `Singularity.PropertyMPthRootStepDefect`, which asks for case D. By Theorem 2.8.6, part 3, case D is the immediate step. Lean proves this form for a finitely generated value group with no open Prop (`Singularity.T7PropertyMStep.propertyM_pthRootStepDefect_finitelyGenerated`). For a value group that is not finitely generated it is open.
 
 This is the case $e = 1$ of Corollary 3.50.11, part 2, which Section 3.50 does not treat. By Lemma 2.8.7 the step has the defect $p$ over the henselization, and $a^{1/p} \notin E^h$. So Lemma 3.50.8, which treats steps inside the henselization, does not apply.
 
@@ -325,7 +325,7 @@ This section does not prove local uniformization or resolution of singularities 
 
 ### Status
 
-Theorem 2.8.3 is Volume 5, Theorem 4.3.2, with the theorem of Temkin [Tem13, Theorem 1.3.2] as input. Theorem 2.8.6 is Volume 5, Theorem 4.6.6 and Corollary 4.6.7. Lemma 2.8.2, Proposition 2.8.4, Lemma 2.8.7, Lemma 2.8.8, Propositions 2.8.9, 2.8.10, 2.8.13 and 2.8.14, and Corollaries 2.8.11 and 2.8.15 are proved here. Proposition 2.8.17 rests on Section 3.50, and Proposition 2.8.18 on Volume 5, Theorem 4.8.6, and Proposition 3.50.7. Problems 2.8.16 and 2.8.19 are open. No statement of this section is in Lean.
+Theorem 2.8.3 is Volume 5, Theorem 4.3.2, with the theorem of Temkin [Tem13, Theorem 1.3.2] as input. Theorem 2.8.6 is Volume 5, Theorem 4.6.6 and Corollary 4.6.7. Lemma 2.8.2, Proposition 2.8.4, Lemma 2.8.7, Lemma 2.8.8, Propositions 2.8.9, 2.8.10, 2.8.13 and 2.8.14, and Corollaries 2.8.11 and 2.8.15 are proved here. Proposition 2.8.17 rests on Section 3.50, and Proposition 2.8.18 on Volume 5, Theorem 4.8.6, and Proposition 3.50.7. Problems 2.8.16 and 2.8.19 are open. These statements are in Lean with no open Prop: Theorem 2.8.6 and Lemma 2.8.7 (tamnd/singularity-lean#748), Lemma 2.8.8 and Propositions 2.8.9 and 2.8.10 for $\kappa = k$ (#813, with the theorem of Kunz), Corollary 2.8.11 (#755 and #813), the form for the property M of Proposition 2.8.18 (#787), and the form for the property M of Problem 2.8.19 for a finitely generated value group (#787). Lemma 2.8.2, parts 1 and 2, and Proposition 2.8.4, parts 1 and 2, are in Lean in part, for the extensions $E_2/E_1$ with $E_2^{p^e} \subseteq E_1$ (#783). Proposition 2.8.13 is in Lean with the theorem of Temkin as a hypothesis (#757). Proposition 2.8.17, part 3, is in Lean for the property M from the open Prop `Singularity.PropertyMRamifiedRadicalStep` (#787). Definition 2.8.12 and Problem 2.8.16 are the Props `Singularity.MonomialJacobian` and `Singularity.MonomialJacobianInDim` (#757), and Lean proves $\mathrm{MJ}(n, k)$ for no $n$. Theorem 2.8.3 is not in Lean in this form. Lemma 2.8.2, part 3, Proposition 2.8.14, Corollary 2.8.15 and the good rings are not in Lean.
 
 ### Notes and references
 
