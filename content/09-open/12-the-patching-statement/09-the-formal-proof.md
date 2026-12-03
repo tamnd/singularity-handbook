@@ -181,7 +181,8 @@ Box D2 of #686 was merged into `main` in pull request #706. The Lean proof of Th
 | Definition 12.7.1, parts 1 and 4 | `Singularity.RegularModificationInDim`, `Singularity.WeakLocalUniformizationInDim` | `Singularity/Statements/Fundamental.lean` | defined on main |
 | Theorem 12.7.2, the statement | `Singularity.regularModification_of_weakLocalUniformization_fundamental_four` | `Singularity/Valuation/OpenCasePatchFund4.lean` | stated and open |
 | Theorem 12.7.2, the proof | none on main | none | in progress (#686, box E3) |
-| Proposition 12.7.4 | `Singularity.StrongResolutionOfRegularModificationFour` (box E4) | `Singularity/Valuation/OpenCasePatchFund4.lean` | stated and open |
+| Proposition 12.7.4 | none; the equivalence of its two statements is not in Lean | none | not formalized |
+| The passage of Proposition 12.7.4, open by Remark 12.7.5 | `Singularity.StrongResolutionOfRegularModificationFour` (box E4) | `Singularity/Valuation/OpenCasePatchFund4.lean` | stated and open |
 | Lemmas 12.7.6 to 12.7.9 | none | none | not formalized |
 | Definition 12.7.10, part 1 | `Singularity.WeakPrincipalizationFour` | `Singularity/Statements/Principalization.lean` | defined on main |
 | Construction 12.7.11 | none | none | not formalized |
@@ -196,7 +197,7 @@ Box D2 of #686 was merged into `main` in pull request #706. The Lean proof of Th
 | Theorem 12.7.29 | `Singularity.weakPrincipalization_of_embeddedResolution` (box E6), for infinite perfect fields | `Singularity/Statements/Principalization.lean` | stated and open |
 | Corollary 12.7.31 | none | none | not formalized |
 
-The statement of Theorem 12.7.2 is a named Prop, so its status is "stated and open", although Theorem 12.7.2 is a theorem of the handbook. The Lean proof of the named Prop is the work of box E3. The same holds for Proposition 12.7.4 (box E4, not started) and Theorem 12.7.29 (box E6, not started).
+The statement of Theorem 12.7.2 is a named Prop, so its status is "stated and open", although Theorem 12.7.2 is a theorem of the handbook. The Lean proof of the named Prop is the work of box E3. The same holds for Theorem 12.7.29 (box E6, not started). The named Prop of box E4 is different: it is the passage from a regular modification to a resolution, and it is open in the handbook too (Remark 12.7.5). The handbook route to Target T8 does not need it.
 
 ### Section 12.8
 
@@ -267,7 +268,7 @@ The kernels sit above the levels. They are the open problem, and no known method
 - K3 is `Singularity.FundamentalTheoremFour`. By box E5, K1 and K2 give K3.
 - K4 is `Singularity.ResolutionBaseChangeFour`.
 
-The planned theorem `T8Assembly.patchFour_of_kernels` (box A1) is not on `main`. It will prove Target T8 for one model from the named Props K1, K2 and K4 and the theorems of the boxes B to E. Over an algebraically closed field the route is K1 and K2, then K3 by E5, then E3 and E4. The proved theorem `Singularity.patchingAlgClosedFour_of_fundamental` already does the last step, with E3 and E4 as hypotheses. Over other fields the route also uses K4, through `Singularity.resolution_of_localUniformization_four_iff`. A second route is box C3, from $\mathrm{E}_4$. Box A2 is Target T8 with no hypothesis, and it can be ticked only when K1, K2 and K4 are proved. Box A3 is the global form `Singularity.resolution_of_localUniformization_four`.
+The planned theorem `T8Assembly.patchFour_of_kernels` (box A1) is not on `main`. The plan of #686 says that it will prove Target T8 for one model from the named Props K1, K2 and K4 and the theorems of the boxes B to E. Compare this plan with the handbook. Over an algebraically closed field the handbook route is K1 and K2, then K3 by E5 (Theorem 12.7.13), then Target T8 by Proposition 12.1.7, which has no box yet. The plan of #686 names E3 and E4 for the last step, through the proved theorem `Singularity.patchingAlgClosedFour_of_fundamental`. That theorem has the global form over algebraically closed fields as its conclusion, so it needs E4, which is open (Remark 12.7.5). The route of Proposition 12.1.7 needs neither E3 nor E4. Over other fields the plan uses K4, through `Singularity.resolution_of_localUniformization_four_iff`. The premise of K4 is local uniformization for all function fields, and the hypothesis of `PatchFour` gives it only for the valuations with a center on $M$. So K4 does not give `PatchFour` over a field that is not algebraically closed, and the handbook knows no route there (Remark 12.1.15). The statement `PatchFour` is over each field of characteristic $p$, so box A1 as planned has a gap at this point. A second route is box C3, from $\mathrm{E}_4$. Box A2 is Target T8 with no hypothesis. The plan says that it can be ticked only when K1, K2 and K4 are proved, and by the gap above these three are not enough for the fields that are not algebraically closed. Box A3 is the global form `Singularity.resolution_of_localUniformization_four`.
 
 ### Exercises
 
@@ -295,4 +296,4 @@ This section records the state of tamnd/singularity-lean at commit 95e985a on `m
 - [Har] R. Hartshorne, Algebraic Geometry, Springer 1977. Used: Chapter II, Theorems 4.3 and 4.7, the valuative criteria, as in Section 12.2.
 - [Abh56] S. S. Abhyankar, On the valuations centered in a local domain, Amer. J. Math. 78 (1956). Used: Theorem 3, which is the Lean proof of Theorem 12.5.4.
 - [CP19] V. Cossart and O. Piltant, Resolution of singularities of arithmetical threefolds, J. Algebra 529 (2019). Used: Proposition 4.2, the form of Theorem 12.5.4 that the Lean file cites.
-- [Cut09] S. D. Cutkosky, Resolution of singularities for 3-folds in positive characteristic, Amer. J. Math. 131 (2009). Used: Theorems 16.1 and 16.2, through box E3.
+- [Cut09] S. D. Cutkosky, Resolution of singularities for 3-folds in positive characteristic, Amer. J. Math. 131 (2009). Used: Theorems 16.1 and 16.2, through box E3. The numbers are those of the journal version, as in Section 12.6.

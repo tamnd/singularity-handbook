@@ -8,7 +8,7 @@ reviewed_by: []
 ---
 ## Dimension 3: patching by Zariski, Cutkosky and Cossart-Piltant
 
-This section gives the patching step in dimension 3 in full. The main result is the theorem of Cutkosky [Cut09, Theorem 9.1], here Theorem 12.6.6. We give its proof step by step, and we mark each place where the proof uses dimension 3. Then we derive the consequences of Cutkosky [Cut09, Corollary 9.2 and Theorems 16.1 and 16.2], we compare the proof with the patching of Cossart and Piltant [CP08, CP09, CP19], and we list the steps that need an open statement in dimension 4.
+This section gives the patching step in dimension 3 in full. The main result is the theorem of Cutkosky [Cut09, Theorem 15.1], here Theorem 12.6.6. We give its proof step by step, and we mark each place where the proof uses dimension 3. Then we derive the consequences of Cutkosky [Cut09, Corollary 15.2 and Theorems 16.1 and 16.2], we compare the proof with the patching of Cossart and Piltant [CP08, CP09, CP19], and we list the steps that need an open statement in dimension 4.
 
 The section uses Sections 12.2 and 12.3, and two sections that come before it in this part: "The bookkeeping of the forms" (Section 12.4) and "Dimension two in full" (Section 12.5). From Section 12.5 we use only the local factorization theorem for regular local rings of dimension 2. From Section 3.24 we use the proof of Theorem 3.24.13, which is the proof of Cutkosky written for dimension 4.
 
@@ -45,7 +45,7 @@ Lean: none yet
 
 Status: cited. This is Theorem 2.9.3, in the form of [CP19, Proposition 4.1]. Zariski proved it in [Zar44]. We do not reprove the proof of Zariski. Corollary 12.6.7 gives a proof of a statement that contains it over an algebraically closed field of any characteristic, by the method of Cutkosky.
 
-*Sketch of the proof, from the accounts of [CP19] and [Cut09].* We did not check the sketch against [Zar44]. Cossart and Piltant write that the proof of Zariski "relies on the next three propositions which were only known for varieties of characteristic zero at the time". These are [CP19, Propositions 4.2, 4.3 and 4.4]: the factorization of Abhyankar for regular local rings of dimension 2, the embedded resolution of surfaces, and principalization of ideals on a regular scheme of dimension 3. They also write that the patching theorem itself "only requires Proposition 4.2 and Lemma 4.5". Cutkosky writes: "Zariski's original proof made use of general Bertini theorems which are not valid in positive characteristic." The plan of the proof has three steps.
+*Sketch of the proof, from the accounts of [CP19] and [Cut09].* We did not check the sketch against [Zar44]. Cossart and Piltant write that the proof of Zariski "relies on the next three propositions which were only known for varieties of characteristic zero at the time". These are [CP19, Propositions 4.2, 4.3 and 4.4]: the factorization of Abhyankar for regular local rings of dimension 2, the embedded resolution of surfaces, and principalization of ideals on a regular scheme of dimension 3. They also write that the patching theorem itself "only requires Proposition 4.2 and Lemma 4.5". Cutkosky writes: "Zariski's original characteristic zero proof [Z4] made use of general Bertini theorems which are not valid in positive characteristic" [Cut09, Section 3, Step 4]. Here [Z4] is [Zar44]. The plan of the proof has three steps.
 
 1. Replace $V$ and $V'$ by their normalizations, and take the graph of $V \dashrightarrow V'$. The normalization does not change a regular point, so the hypothesis stays true.
 2. Remove the fundamental locus of the birational map on the regular part of one model by blowups of points and of curves. At the generic point of a fundamental curve that maps onto a curve, the two local rings are regular of dimension 2, and the factorization in dimension 2 controls the blowups. At the other points, principalization of an ideal does the work.
@@ -110,9 +110,9 @@ The proof of Lemma 3.24.11 adds Zariski's Main Theorem and shows that $\tau$ is 
 
 ### The theorem of Cutkosky
 
-We state the theorem in the words of Cutkosky. In the arXiv version 3 of [Cut09], which Sections 2.9 and 12.1 cite, it is Theorem 9.1. In version 4 and in the journal version it is Theorem 15.1, which Section 3.24 cites. The text is the same.
+We state the theorem in the words of Cutkosky. In this chapter the numbers of [Cut09] are those of the journal version, and the Notes of this section map them to arXiv version 3.
 
-**Theorem 12.6.6 (Cutkosky [Cut09, Theorem 9.1]).** Suppose that $K$ is a 3-dimensional algebraic function field over an algebraically closed field $k$. Let $N$ be a set of valuation rings of $K$ which contain $k$ and whose residue fields are $k$. Suppose that $V_0$ and $V_1$ are normal projective varieties with function field $K$ such that each element of $N$ dominates a regular point on $V_0$ or $V_1$. Then there exists a normal projective variety $W$, with birational morphisms to $V_0$ and $V_1$, such that each element of $N$ dominates a nonsingular point of $W$.
+**Theorem 12.6.6 (Cutkosky [Cut09, Theorem 15.1]).** Suppose that $K$ is a 3-dimensional algebraic function field over an algebraically closed field $k$. Let $N$ be a set of valuation rings of $K$ which contain $k$ and whose residue fields are $k$. Suppose that $V_0$ and $V_1$ are normal projective varieties with function field $K$ such that each element of $N$ dominates a regular point on $V_0$ or $V_1$. Then there exists a normal projective variety $W$, with birational morphisms to $V_0$ and $V_1$, such that each element of $N$ dominates a nonsingular point of $W$.
 
 Node: SG0000001D · Lean: none yet
 
@@ -170,7 +170,7 @@ The following table lists the steps, what each step uses, and whether it uses di
 | 5 | Lemmas 3.24.8 and 3.24.9, Theorem 12.6.3 on $\tilde U_2$, weak form | yes, principalization on a regular 3-fold |
 | 6 | Lemma 12.2.20, Proposition 12.2.8 | no |
 
-The proof does not use the embedded resolution of surfaces (Volume 6, Theorem 1.2.2, [Cut09, Theorem 1.2]). In [Cut09] the embedded resolution of surfaces enters the local step, that is, the proof of local uniformization [Cut09, Theorem 14.4]. Cutkosky writes: "The patching argument in the fourth step is proven directly. This is where the theorem on principalization of ideals (Theorem 1.3) is required."
+The proof does not use the embedded resolution of surfaces (Volume 6, Theorem 1.2.2, [Cut09, Theorem 1.2]). In [Cut09] the embedded resolution of surfaces enters the local step, that is, the proof of local uniformization [Cut09, Theorem 14.4]. Cutkosky writes of this step: "This step is where the theorem on principalization of ideals (Theorem 1.3) is required. It is essential in this application that we blow up only above the locus where the ideal sheaf is not principal" [Cut09, Section 3, Step 4].
 
 **Corollary 12.6.7 ($\mathrm{Fund}_3$).** Let $k$ be an algebraically closed field of any characteristic. Then $\mathrm{Fund}_3(k)$ holds. In particular, Theorem 12.6.2 holds over each algebraically closed field.
 
@@ -206,11 +206,11 @@ Part 2. We have $\mathcal{O}_{X,p^*} \subseteq \mathcal{O}^* \subseteq \mathcal{
 
 Part 3. Let $x$ be a closed point of a model $X$. Choose a valuation ring $\mathcal{O}_\nu$ of $K$ that dominates $\mathcal{O}_{X,x}$ (Volume 3, Theorem 1.3.2). It contains $k$. By part 1, the ring $\mathcal{O}^*$ has residue field $k$ and dominates $\mathcal{O}_{X,x}$. $\square$
 
-**Corollary 12.6.9 (Cutkosky [Cut09, Corollary 9.2]).** Suppose that $K$ is a 3-dimensional algebraic function field over an algebraically closed field $k$. Let $N$ be the set of all valuation rings of $K$ which contain $k$ and whose residue field is $k$. Suppose that $V_1, \dots, V_n$ are normal projective varieties with function field $K$ such that each element of $N$ dominates a nonsingular point on some $V_i$, with $1 \le i \le n$. Then there exists a nonsingular projective variety $W$ such that the function field of $W$ is $K$.
+**Corollary 12.6.9 (Cutkosky [Cut09, Corollary 15.2]).** Suppose that $K$ is a 3-dimensional algebraic function field over an algebraically closed field $k$. Let $N$ be the set of all valuation rings of $K$ which contain $k$ and whose residue field is $k$. Suppose that $V_1, \dots, V_n$ are normal projective varieties with function field $K$ such that each element of $N$ dominates a nonsingular point on some $V_i$, with $1 \le i \le n$. Then there exists a nonsingular projective variety $W$ such that the function field of $W$ is $K$.
 
 Lean: none yet
 
-Status: proved here, given Theorem 12.6.6. In version 4 and in the journal version of [Cut09] it is Corollary 15.2. Cutkosky writes that the proof "is immediate from induction on the statement of Theorem 9.1". We give the induction and the last step. Proposition 2.9.10 does the same induction in dimension 4, from the two-model statement.
+Status: proved here, given Theorem 12.6.6. Cutkosky writes that the proof "is immediate from induction on the statement of Theorem 15.1". We give the induction and the last step. Proposition 2.9.10 does the same induction in dimension 4, from the two-model statement.
 
 *Proof.* Put $W_1 = V_1$. Suppose that $W_j$ is a normal projective model such that each element of $N$ with a regular center on one of $V_1, \dots, V_j$ has a regular center on $W_j$. Let $N_j$ be the set of the elements of $N$ with a regular center on $W_j$ or on $V_{j+1}$. Theorem 12.6.6 for $(W_j, V_{j+1}, N_j)$ gives a normal projective model $W_{j+1}$ on which each element of $N_j$ has a regular center. Each element of $N$ with a regular center on one of $V_1, \dots, V_{j+1}$ lies in $N_j$, so $W_{j+1}$ has the property for $j + 1$. Put $W = W_n$. Each element of $N$ has a regular center on $W$.
 
@@ -220,7 +220,7 @@ Let $x$ be a closed point of $W$. By Lemma 12.6.8, part 3, it is the center of a
 
 Lean: none yet
 
-Status: proved here, given Theorem 12.6.6. This is the proof of [Cut09, Theorem 16.1], which is Theorem 10.1 of arXiv version 3. Cutkosky states the theorem for $k$ of characteristic not 2, 3 or 5, and he gets the hypothesis from his local uniformization theorem [Cut09, Theorem 14.4], which is Theorem 8.4 of version 3. That theorem is cited here, not proved. In each characteristic the hypothesis follows from the local uniformization of Cossart and Piltant (Volume 6, Theorem 1.1.6) and Lemma 12.1.4, parts 1 and 2.
+Status: proved here, given Theorem 12.6.6. This is the proof of [Cut09, Theorem 16.1]. Cutkosky states the theorem for $k$ of characteristic not 2, 3 or 5, and he gets the hypothesis from his local uniformization theorem [Cut09, Theorem 14.4]. That theorem is cited here, not proved. In each characteristic the hypothesis follows from the local uniformization of Cossart and Piltant (Volume 6, Theorem 1.1.6) and Lemma 12.1.4, parts 1 and 2.
 
 *Proof.* Step 1 (one model for each valuation). Let $\mathcal{O}_\nu$ be a valuation ring of $K/k$. Let $\mathcal{O}^*$ be as in Lemma 12.6.8, part 1. By hypothesis $\mathcal{O}^*$ dominates a regular local ring $A$ as in the statement. By Lemma 12.1.4, part 2, $A = B_{\mathfrak{q}}$ for an affine model $\operatorname{Spec} B$, and the center of $\mathcal{O}^*$ on $\operatorname{Spec} B$ is $\mathfrak{q}$. Write $B = k[b_1, \dots, b_r]$, embed $\operatorname{Spec} B$ in $\mathbb{A}^r_k \subseteq \mathbb{P}^r_k$, let $\bar X$ be its closure, and let $W_\nu$ be the normalization of $\bar X$. It is a normal projective model (Volume 1, Theorem 2.4.7). The ring $B_{\mathfrak{q}}$ is regular, so it is normal. Normalization commutes with localization, so there is exactly one point $p^*$ of $W_\nu$ over $\mathfrak{q}$, with local ring $B_{\mathfrak{q}}$. It is the center of $\mathcal{O}^*$ on $W_\nu$, and it is regular. By Lemma 12.6.8, part 2, the center of $\mathcal{O}_\nu$ on $W_\nu$ is regular.
 
@@ -232,13 +232,13 @@ Step 3 (patching). Each valuation of $K/k$, and in particular each valuation wit
 
 Lean: none yet
 
-Status: proved here, given Theorem 12.6.3. Cutkosky states it for $k$ of characteristic not 2, 3 or 5, where Theorem 12.6.10 with [Cut09, Theorem 14.4] gives $W_0$. It is Theorem 10.2 of arXiv version 3. By Volume 6, Theorem 1.1.6, and Theorem 12.6.10, the hypothesis holds in each characteristic.
+Status: proved here, given Theorem 12.6.3. Cutkosky states it for $k$ of characteristic not 2, 3 or 5, where Theorem 12.6.10 with [Cut09, Theorem 14.4] gives $W_0$. By Volume 6, Theorem 1.1.6, and Theorem 12.6.10, the hypothesis holds in each characteristic.
 
 *Proof.* Let $\Gamma \subseteq V \times W_0$ be the closure of the graph of the birational map $V \dashrightarrow W_0$. The projection $\Gamma \to W_0$ is projective and birational, so $\Gamma \cong \mathrm{Bl}_I W_0$ for a coherent ideal $I$ [Har, Theorem II.7.17]. Theorem 12.6.3 gives a sequence of blowups $W \to W_0$ of points and nonsingular curves with $I \mathcal{O}_W$ invertible. Then $W$ is nonsingular, and it is projective, because $W \to W_0$ is projective. By the universal property of the blowup, $W \to W_0$ factors through $\Gamma$. The composite $W \to \Gamma \to V$ is birational. $\square$
 
 *Where dimension 3 is used.* Theorem 12.6.11 uses Theorem 12.6.3 on the nonsingular 3-fold $W_0$. Theorem 12.6.10 and Corollary 12.6.9 use dimension 3 only through Theorem 12.6.6.
 
-**Remark 12.6.12 (what the patching does not give).** The model $W$ of Theorem 12.6.11 is not an isomorphism over $\mathrm{Reg}\, V$. Cutkosky gets this stronger form in a separate step, the last section of [Cut09] (Section 17 of version 4, Section 11 of version 3), with [Cut09, Lemma 17.1] on the strict transforms of curves and the method of Cossart [Cos92]. Cutkosky writes: "The patching argument of Step 4 and the argument of step 5 also do not extend to higher dimensions". This step is not part of the patching. Target T8 and Conjecture 2.9.7 ask only for a regular model, so they do not need it. Also, the hypothesis on the characteristic in [Cut09, Theorem 1.1] comes from the local step [Cut09, Theorem 14.4], which uses the embedded resolution of surfaces. Theorems 12.6.6 and 12.6.11 and Corollary 12.6.9 have no hypothesis on the characteristic.
+**Remark 12.6.12 (what the patching does not give).** The model $W$ of Theorem 12.6.11 is not an isomorphism over $\mathrm{Reg}\, V$. Cutkosky gets this stronger form in a separate step, the last section of [Cut09], Section 17, with [Cut09, Lemma 17.1] on the strict transforms of curves and the method of Cossart [Cos92]. Both Step 4 and Step 5 of his outline use that "a birational morphism of nonsingular 3-folds factors in a canonical way over the general point of a curve", and of this fact he writes: "This fails completely in higher dimensions" [Cut09, Section 3, Steps 4 and 5]. This step is not part of the patching. Target T8 and Conjecture 2.9.7 ask only for a regular model, so they do not need it. Also, the hypothesis on the characteristic in [Cut09, Theorem 1.1] comes from the local step [Cut09, Theorem 14.4], which uses the embedded resolution of surfaces. Theorems 12.6.6 and 12.6.11 and Corollary 12.6.9 have no hypothesis on the characteristic.
 
 ### Cossart and Piltant
 
@@ -316,8 +316,8 @@ Now the blowup of $K$ itself. On the chart $a = x/y^2$ it is $\operatorname{Spec
 
 - Theorem 12.6.2 is a theorem of Zariski [Zar44], cited in the form of [CP19, Proposition 4.1]. Corollary 12.6.7 gives a proof of it over algebraically closed fields of each characteristic, given Theorem 12.6.3 and Section 12.5.
 - Theorem 12.6.3 is cited from [Cut09, Theorem 1.3], [CP08, Proposition 4.2] and [CP19, Proposition 4.4].
-- Lemmas 12.6.4, 12.6.5 and 12.6.8 are proved here. Lemma 12.6.5 is Lemma 3.24.11 in dimension 3, and its proof is the argument of Cutkosky in the case $d = 1$ of [Cut09, Theorem 9.1].
-- Theorem 12.6.6 and Corollary 12.6.9 are results of Cutkosky [Cut09, Theorem 9.1 and Corollary 9.2], Theorem 15.1 and Corollary 15.2 of the journal version. Their proofs are given here in full, given Theorem 12.6.3 and Section 12.5, with the repair of Section 3.24.
+- Lemmas 12.6.4, 12.6.5 and 12.6.8 are proved here. Lemma 12.6.5 is Lemma 3.24.11 in dimension 3, and its proof is the argument of Cutkosky in the case $d = 1$ of [Cut09, Theorem 15.1].
+- Theorem 12.6.6 and Corollary 12.6.9 are results of Cutkosky [Cut09, Theorem 15.1 and Corollary 15.2]. Their proofs are given here in full, given Theorem 12.6.3 and Section 12.5, with the repair of Section 3.24.
 - Corollary 12.6.7 is proved here. It is elementary given the proof of Cutkosky, and we do not claim that it is new.
 - Theorems 12.6.10 and 12.6.11 are the arguments of [Cut09, Theorems 16.1 and 16.2], proved here given their inputs.
 - Theorem 12.6.13 is a theorem of Cossart and Piltant, cited as Theorem 2.9.6.
@@ -325,10 +325,24 @@ Now the blowup of $K$ itself. On the chart $a = x/y^2$ it is $\operatorname{Spec
 
 ### Notes and references
 
-The proof of Theorem 12.6.6 follows [Cut09, Section 9 of arXiv version 3] and the 4-dimensional version in Section 3.24. The numbering of [Cut09] differs between versions: Theorem 9.1, Corollary 9.2, Theorems 10.1 and 10.2, Theorem 8.4 and Section 11 of arXiv version 3 are Theorem 15.1, Corollary 15.2, Theorems 16.1 and 16.2, Theorem 14.4 and Section 17 of version 4 and of the journal version. Sections 2.9 and 12.1 use the first numbering for Theorem 9.1 and Corollary 9.2, and Sections 3.24 and 12.1 use the second numbering for the other statements. We follow the same usage.
+The proof of Theorem 12.6.6 follows [Cut09, Section 15] and the 4-dimensional version in Section 3.24.
+
+*The numbering of [Cut09].* Part 12 cites [Cut09] in the numbering of the journal version, Amer. J. Math. 131 (2009), no. 1, 59-127. We read the final copy of the author, which carries the journal reference, and arXiv version 4 (math/0606530v4), which says that it is the final version to appear in the journal. The two have the same numbers. We did not see the typeset pages of the journal. arXiv version 3 has other numbers, and Sections 2.7 and 2.9 use them. The map is as follows.
+
+| journal and arXiv version 4 | arXiv version 3 |
+|---|---|
+| Theorems 1.2 and 1.3 | Theorems 1.2 and 1.3 |
+| Section 3, Steps 4 and 5 (the outline of the proof) | the outline in Section 1, with other words |
+| Theorem 14.4 (local uniformization) | Theorem 8.4 |
+| Section 15, Patching | Section 9, Patching |
+| Theorem 15.1 and Corollary 15.2 | Theorem 9.1 and Corollary 9.2 |
+| Section 16, Theorems 16.1 and 16.2 | Section 10, Theorems 10.1 and 10.2 |
+| Section 17 and Lemma 17.1 | Section 11 and Lemma 11.1 |
+
+We checked each row in the two texts. The statements of Theorem 15.1 and Corollary 15.2 are word for word those of Theorem 9.1 and Corollary 9.2. Theorem 5.6 of the journal, order reduction for a resolution datum, has no row. Version 3 has a comparable statement, Theorem 5.1, on the weak transform of an ideal, but its form is different, and we do not claim that the two match. The quotes in this section are from the journal version. In its outline version 3 has two sentences that the journal does not have: "The patching argument in the fourth step is proven directly", and "The patching argument of Step 4 and the argument of step 5 also do not extend to higher dimensions". In the proof of Theorem 16.1 the journal quotes the composite valuations from "page 57 [Ab4]", and version 3 from "page 57 [Ab2]". Both keys are the book of Abhyankar on ramification theoretic methods, [Abh59] here. So Theorem 9.1 and Corollary 9.2 in Theorem 2.9.4 are Theorem 15.1 and Corollary 15.2 here, and Theorems 8.4 and 10.1 in Section 2.9 are Theorems 14.4 and 16.1 here.
 
 - [Zar44] O. Zariski, Reduction of the singularities of algebraic three dimensional varieties, Ann. of Math. 45 (1944). Cited for Theorem 12.6.2 and for the history. Not opened.
-- [Cut09] S. D. Cutkosky, Resolution of singularities for 3-folds in positive characteristic, Amer. J. Math. 131 (2009), arXiv math/0606530. Used: Theorems 1.3, 9.1, 16.1 and 16.2 and Corollary 9.2, with their proofs, Theorem 14.4 (cited), Section 17 and Lemma 17.1 (cited), and the outline in the introduction.
+- [Cut09] S. D. Cutkosky, Resolution of singularities for 3-folds in positive characteristic, Amer. J. Math. 131 (2009), arXiv math/0606530. Used: Theorems 1.3, 15.1, 16.1 and 16.2 and Corollary 15.2, with their proofs, Theorems 1.2, 5.6 and 14.4 (cited), Section 17 and Lemma 17.1 (cited), and the outline of the proof in Section 3.
 - [Cut99] S. D. Cutkosky, Local monomialization and factorization of morphisms, Astérisque 260 (1999). Used: through Section 2.9, for the examples of Sally and Shannon.
 - [CP08] V. Cossart and O. Piltant, Resolution of singularities of threefolds in positive characteristic I, J. Algebra 320 (2008). Used: Propositions 4.2 and 9.1, through the handbook. The patching step was not opened.
 - [CP09] V. Cossart and O. Piltant, Resolution of singularities of threefolds in positive characteristic II, J. Algebra 321 (2009). Used: the setting, through the handbook.

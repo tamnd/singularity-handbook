@@ -35,3 +35,24 @@ Section 12.8 studies the open kernels K1, K2, K3 and K4. For each kernel it give
 Section 12.9 (the formal proof) is a guide to the Lean work on Target T8. For each statement of Sections 12.1 to 12.8 it gives the Lean name, the file and the status, and it lists what is still open in Lean.
 
 Each section has exercises with hints. Each section ends with a list of what it does not prove, its status and its references.
+
+### The proof of Target T8 at a glance
+
+Over an algebraically closed field $k$ of characteristic $p$, the chain is short:
+
+$$\text{K1 and K2} \;\Longrightarrow\; \mathrm{Fund}_4 \;\Longrightarrow\; \text{Target T8 over } k.$$
+
+The first arrow is Theorem 12.7.13, which is Proposition 12.1.12. The second arrow is Proposition 12.1.7. Both arrows are proved. K1 and K2 are open, so Target T8 is open. The list below gives each arrow with its statement number. For each arrow it says whether the arrow is proved here, cited, or open.
+
+1. The hypothesis of Target T8 (Conjecture 12.1.1) gives finitely many projective models $X_i \to X$ with open sets $U_i \subseteq \operatorname{Reg}(X_i)$ that cover $\operatorname{ZR}_X$ (Theorem 12.3.9). Proved here. The openness of the regular locus (Theorem 12.3.6) is cited from Volume 1.
+2. These models can be made normal and projective over $k$, and $X$ can be taken quasi-projective (Proposition 12.1.7, Steps 1 and 2). Proved here. Chow's lemma and the finiteness of the normalization are cited.
+3. $\mathrm{Emb}_3^{\rm bd,iso}$ gives K1 (Theorem 12.7.29). Proved here, with [CJS20] and a Bertini theorem cited. $\mathrm{Emb}_3^{\rm bd,iso}$ is open.
+4. K1, weak principalization on a regular 4-fold (Conjecture 12.1.9). Open.
+5. K2, the condition (A$^{\rm w}$) (Conjecture 12.1.10). Open. The chain criterion (Theorem 12.7.15) restates it as the absence of a bad chain. The criterion is proved here and in Lean.
+6. K1 and K2 give $\mathrm{Fund}_4$ (Theorem 12.7.13, which is Proposition 12.1.12). Proved here. It uses the bound on the fundamental locus (Theorem 12.2.24), which is proved here.
+7. $\mathrm{Fund}_4$ and items 1 and 2 give Target T8 over $k$ (Proposition 12.1.7, Steps 3 to 5). Proved here.
+8. Items 4 to 7 together are Corollary 12.1.13. With item 3 they are Corollary 12.7.31. Both are proved here as implications, and their hypotheses are open.
+9. Over a field that is not algebraically closed there is no arrow to Target T8 for one variety (Remark 12.1.15). Open, and no named statement fills the gap.
+10. For the global form, Conjecture 2.7.13 holds if and only if $\mathrm{Patch}_4^{\rm ac}$ and K4 hold (Proposition 12.1.8). Proved here and in Lean. K4 (Conjecture 12.1.11) is open. $\mathrm{Patch}_4^{\rm ac}$ asks for resolutions that are isomorphisms over the regular locus. Theorem 12.7.2 gives only a regular modification (proved here, from $\mathrm{LU}_4^-$ and $\mathrm{Fund}_4$), and the passage to a resolution is open (Proposition 12.7.4 and Remark 12.7.5). Target T8 does not need this passage.
+
+In dimension 3 the same chain is complete. Principalization on a regular 3-fold (Theorem 12.6.3, cited) gives the patching theorem of Cutkosky (Theorem 12.6.6, proved here), and this gives $\mathrm{Fund}_3$ (Corollary 12.6.7). Section 12.6 marks the steps that need K1 or K2 in dimension 4 (Remark 12.6.14).
