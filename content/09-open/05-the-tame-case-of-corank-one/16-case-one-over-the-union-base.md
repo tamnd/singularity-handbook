@@ -59,7 +59,7 @@ Status: a result of this project, with the cited input Lemma 5.15.10. It had no 
 
 **Remark 5.16.3 (the hypothesis on $d$).** The statement `UnionTameRootChange` asks that $d$ is prime to $p$. Lemma 5.16.1 and Proposition 5.16.2 do not use this, and neither do `exists_valuation_sub_ne` and `tameRootChange_core`. The same holds for Lemma 4.3.1 (1) and Lemma 4.3.4. The proofs also use no count of degrees such as $[F^h(x^{\varpi}) : F^h] = d$. They use only the values of the monomials. The hypothesis on $d$ matters in Theorem 5.16.4, where it keeps $K''$ in the setting of route (c) and gives the Bezout coefficients.
 
-**Theorem 5.16.4 (the tie off the values).** Let $(f, c)$ be a representative with $\beta_1 + \delta < 0$ and $\beta_j + j\delta \ge \beta_1 + \delta$ for each $j \ge 1$. Let $J \ge 2$ be the largest index with $\beta_J + J\delta = \beta_1 + \delta$. Then $\beta_J \in pG'$.
+**Theorem 5.16.4 (the tie off the values).** Let $(f, c)$ be a representative with $\beta_1 + \delta < 0$ and $\beta_j + j\delta \ge \beta_1 + \delta$ for each $j \ge 1$. Assume that some $j \ge 2$ has $\beta_j + j\delta = \beta_1 + \delta$, and let $J$ be the largest such index. Then $\beta_J \in pG'$.
 
 Status: a result of this project, with the cited inputs Lemma 4.2.27 (read over $K'$ by Proposition 5.3.3) and the tie values input of Theorem 5.15.12, used over $K''$. It had no check by a reader of the project who did not write it.
 
@@ -89,9 +89,9 @@ A *value grading* of a field $F_1 \subseteq \Omega$ is a family $(V_s)$ of addit
 
 Status: a result of this project. It uses no Hahn field. The research notes call parts 2 and 3 Lemmas A3.15 and A3.16. It had no check by a reader of the project who did not write it.
 
-*Proof.* (1) Write $c' = \sum_ab_a^py^a$. Then $v^p - c' = (v - b_0)^p - \sum_{a \ne 0}b_a^py^a$. If $v \ne b_0$, the first term has the value $p\nu(v - b_0)$. This is the value of $(v - b_0')^p$ for some $b_0' \in E_1$, by (b). So it is the value of a term with $a = 0$, and it differs from the value of each nonzero term with $a \ne 0$. The nonzero terms with $a \ne 0$ also have pairwise different values. So $\nu(v^p - c')$ is the least of the values of the nonzero terms, and $p\nu(v - b_0) \ge \nu(v^p - c') > p\sigma$. If $v = b_0$, then $\nu(v - b_0) = \infty$. So $b = b_0$ works.
+*Proof.* (1) Write $c' = \sum_ab_a^py^a$. Then $v^p - c' = (v - b_0)^p - \sum_{a \ne 0}b_a^py^a$. If $v \ne b_0$, the first term has the value $p\nu(v - b_0)$. By (b), some $b' \in E_1$ has $\nu(b') = \nu(v - b_0)$. So $p\nu(v - b_0)$ is the value of the term $b'^py^0$ with $a = 0$, and it differs from the value of each nonzero term with $a \ne 0$. The nonzero terms with $a \ne 0$ also have pairwise different values. So $\nu(v^p - c')$ is the least of the values of the nonzero terms, and $p\nu(v - b_0) \ge \nu(v^p - c') > p\sigma$. If $v = b_0$, then $\nu(v - b_0) = \infty$. So $b = b_0$ works.
 
-(2) If $u \in E_1$, the claim is clear. Otherwise put $\epsilon = \sup_{e \in E_1}\nu(u - e) < \infty$, and assume that $\epsilon \le \rho$. Let $e \in E_1$. Since $u^p = g + u$, we have $u^p - (c + e) = (g - c) + (u - e)$, and $c + e \in E_1$. Put $m_e = \min(\nu(g - c), \nu(u - e))$. For each $\sigma$ with $p\sigma < m_e$, part 1 gives $b \in E_1$ with $\nu(u - b) > \sigma$. So $\epsilon \ge m_e/p$ for each $e$. If $\nu(g - c) \le \nu(u - e)$ for some $e$, then $\epsilon \ge \nu(g - c)/p > \rho$. Otherwise $\epsilon \ge \nu(u - e)/p$ for each $e$, so $\epsilon \ge \epsilon/p$, and $\epsilon \ge 0 > \rho$. Both cases contradict $\epsilon \le \rho$. For the last claim, let $\rho < \operatorname{dist}(g, E_1)/p$. Then $\rho < 0$, and some $c \in E_1$ has $\nu(g - c) > p\rho$. So some $e$ has $\nu(u - e) > \rho$.
+(2) If $u \in E_1$, the claim is clear. Otherwise put $\epsilon = \sup_{e \in E_1}\nu(u - e)$, and assume that $\epsilon \le \rho$. Then $\epsilon$ is a real number. Let $e \in E_1$. Since $u^p = g + u$, we have $u^p - (c + e) = (g - c) + (u - e)$, and $c + e \in E_1$. Put $m_e = \min(\nu(g - c), \nu(u - e))$. For each $\sigma$ with $p\sigma < m_e$, part 1 gives $b \in E_1$ with $\nu(u - b) > \sigma$. So $\epsilon \ge m_e/p$ for each $e$. If $\nu(g - c) \le \nu(u - e)$ for some $e$, then $\epsilon \ge \nu(g - c)/p > \rho$. Otherwise $\epsilon \ge \nu(u - e)/p$ for each $e$, so $\epsilon \ge \epsilon/p$, and $\epsilon \ge 0 > \rho$. Both cases contradict $\epsilon \le \rho$. For the last claim, let $\rho < \operatorname{dist}(g, E_1)/p$. Then $\rho < 0$, and some $c \in E_1$ has $\nu(g - c) > p\rho$. So some $e$ has $\nu(u - e) > \rho$.
 
 (3) Let $e \in E_1$, and write $e = \sum_se_s$ as in (c). Then $u - e = \sum_s(u_s - e_s)$ with $u_s - e_s \in V_s$. So $\nu(u_s - e_s) \ge \nu(u - e)$ for each $s$, and $e_s \in E_1$. $\square$
 
@@ -191,11 +191,11 @@ Status: a result of this project. It had no check by a reader of the project who
 
 ### What this section does not prove
 
-- This section does not give a complete formal proof of Theorem 5.1.1. At commit 8b96021, B12 was reduced to `MonomialTransform` (Lemma 5.13.7). Section 5.17 proves that statement (#675), and Remark 5.17.9 gives the consequence.
+- This section does not give a complete formal proof of Theorem 5.1.1. At commit 8b96021, B12 was reduced to `MonomialTransform`, the Lean form of Lemma 5.13.7 with a valuation as in part 2. Section 5.17 proves that statement (#675), and Remark 5.17.9 gives the consequence.
 - Several Lean theorems of this section assume that $p$ is prime. A defect step makes $p$ prime, so B6 holds for each $p$. B13 in the characteristic $0$ is still open.
 - Lean does not prove that the union base is defectless, and this section does not use it.
 - Theorem 5.16.4 cites Lemma 4.2.27 over $K'$ and the tie values input of Theorem 5.15.12 over $K''$. That input rests on Theorem 5.7.15, part 1, over a union base. This section does not prove these inputs again.
-- In the rational case the paper proof of Proposition 5.16.8 uses a good centre, and the Lean proof uses a pseudo Cauchy sequence. The proof of Lemma 5.16.7, part 1, also differs from the Lean proof. No reader has compared these routes line by line.
+- In the rational case the paper proof of Proposition 5.16.8 uses a good centre, and the Lean proof uses a pseudo Cauchy sequence. The proof of Lemma 5.16.7, part 1, also differs from the Lean proof. The written proofs do not use the Lean proofs, and they cover each real $\delta$. A review of this project checked them step by step. No reader has compared the two routes line by line.
 - Target T2 is not solved. No outside expert has read this section, and its results are not in a journal.
 
 ### Status

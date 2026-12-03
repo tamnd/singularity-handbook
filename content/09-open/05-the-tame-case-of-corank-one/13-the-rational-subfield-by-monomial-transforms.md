@@ -119,7 +119,7 @@ For each admissible sequence, Lemma 3.46.9, part (iv), with the maximality of $\
 
 Status: a result of this project. It is a special case of Steps 2 to 4 of the proof of Lemma 3.48.6. The proof below is a second proof, by flatness: it uses [Mat, Theorems 14.4, 15.1, 17.8, 23.1 and 23.7] and no dimension formula. The proof is not yet in a journal.
 
-Lean: `Singularity.T2MonomialTransform.monomialTransform` (tamnd/singularity-lean#675), in the form with a valuation as in part 2, by a second proof without flatness (Section 5.17, Theorem 5.17.6)
+Lean: `Singularity.T2MonomialTransform.monomialTransform` (tamnd/singularity-lean#675), in the form with a valuation as in part 2, by a second proof that uses flatness only for a polynomial extension (Section 5.17, Theorem 5.17.6)
 
 *Proof.* Step 1: the base ring. The $\eta_i$ are algebraically independent over $k$. Indeed, $\operatorname{gr}_{\mathfrak{m}_R}(R)$ is the polynomial ring over $k$ in the classes of the $\eta_i$ [Mat, Theorem 14.4]. If $\Phi(\eta) = 0$ for a nonzero polynomial $\Phi$ with the homogeneous part $\Phi_d$ of least degree $d$, then $\Phi_d(\eta) \in \mathfrak{m}_R^{d + 1}$, so the class of $\Phi_d(\eta)$ in $\mathfrak{m}_R^d/\mathfrak{m}_R^{d + 1}$ is $0$, which is false. Let $P_0 = k[\eta]_{(\eta)}$, a regular local ring of dimension $m + 1$. A polynomial in $\eta$ with a nonzero constant term is a unit of $R$, so $P_0 \subseteq R$, and $P_0 \to R$ is a local homomorphism.
 
@@ -249,7 +249,7 @@ Lean: not in Lean (tamnd/singularity-lean#580)
 - Lemma 5.13.3, Proposition 5.13.4 and Remark 5.13.5 compare M($E'$) with the literature. The field $E'$ has the transcendence defect $1$, so it is not Abhyankar, and it lies in no completion of an Abhyankar subfield. For $m \le 2$ the literature gives M($E'$) through Theorem 3.48.7.
 - Lemmas 5.13.6, 5.13.7 and 5.13.8, Theorem 5.13.10 and Theorem 5.13.11 are results of this project with full written proofs. Their cited inputs are [Mat, Theorems 14.4, 15.1, 17.8, 23.1 and 23.7], with the known Lemma 3.48.5. They give M($E'$) for the field of Lemma 5.5.6 for each $m$, and M($E$) in case (a) of Theorem 3.47.2, without the toric chart of Section 3.47.
 - So the gap that this section addresses is closed by a result of this project, with no outside check. Remark 5.13.13 says how this changes the inputs of Theorem 5.1.1. The text had no check by a reader of the project who did not write it, no outside expert has read it, and it is not in a journal.
-- Nothing in this section is in Lean. The map has no nodes for these statements yet.
+- Lemma 5.13.7 is in Lean only in the form with a valuation as in part 2 (Theorem 5.17.6). Theorems 5.13.10 and 5.13.11 are in Lean only through the statements `ChartStep` and `ChainM` of the formal proof (`T2ChartStep.chartStep_of_monomialTransform` and `T2ChartStep.chainM_of_monomialTransform`, Corollary 5.17.8). The other statements of this section are not in Lean. The map has no nodes for these statements yet.
 
 ### Notes and references
 
