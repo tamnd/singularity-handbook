@@ -4,6 +4,14 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Chapter 14 (The proof of Target T0): Theorem 14.1.9, the sharp main theorem. The wild part of kernel K2 (Target T3), K3, G(p) and P(p) give $\mathrm{Res}(p, 4)$. Theorem 14.4.16, Proposition 14.4.17, Corollary 14.5.23 and Example 14.8.8 are new, and the ledger of Section 14.8 records the fields of `T0KernelsFourSharp` (tamnd/singularity-lean#804) with their states (#884).
+
+### Changed
+
+- Volume 9, Theorem 3.47.2, Corollary 3.59.11 and Chapter 9 name the Lean proofs of Target T4 and of the transcendental case of Target T5 (tamnd/singularity-lean#805). Section 7.11 uses the citation keys HP19a and HP19b of the map (#884).
+
 ## [0.12.6] - 2026-12-04
 
 ### Added
