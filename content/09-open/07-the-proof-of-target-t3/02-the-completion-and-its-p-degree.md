@@ -432,7 +432,7 @@ This statement is not in Lean.
 - It does not prove Target T3, local uniformization in characteristic $p$ in dimension 4 or more, or $\mathrm{Res}(p, 4)$.
 - It does not prove Theorem 7.3.12 (Theorem 6.8.3), which gives the implication from item 1 to item 2 of Corollary 7.2.18 and HR($F$) when $d \le m$. Section 7.3 proves it.
 - It does not remove the cited input of Proposition 3.50.7 from M($F$) in Corollaries 7.2.16 and 7.2.18. Remark 7.2.17 removes it only from HR($F$).
-- It does not compute $d$ for a given field in general. It gives no field in the Setting with $m \ge 2$ and $s < d \le m$.
+- It does not compute $d$ for a given field in general. Example 7.8.5 gives a field in the Setting with $s < d \le m$ for each $m \ge 2$.
 - It does not check the quoted facts (F1) to (F6), the equivalence of norms, the criterion of MacLane, or the results of Section 3.52 again.
 
 ### Status

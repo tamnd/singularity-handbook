@@ -496,7 +496,7 @@ This statement is not in Lean.
 
 - It does not prove HR($F$) or M($F$) in any new case. All fields of this section have the form $k(x, t)$ or $k(x_1, \dots, x_m, t)$, so HR($F$) holds trivially for them. The section does not prove local uniformization in any case, and it does not solve Problem 6.1.2 or Problem 6.8.16.
 - It does not prove $\mathrm{Res}(p, 4)$, and it proves nothing on resolution of singularities.
-- It answers the first part of Question 6.6.13 only with a field with $m = 1$. It gives no field with $m \ge 2$ and $s < d \le m$ (Question 6.10.28).
+- It answers the first part of Question 6.6.13 only with a field with $m = 1$. It gives no field with $m \ge 2$ and $s < d \le m$ (Question 6.10.28). Example 7.8.5 gives such a field for each $m \ge 2$.
 - It does not compute $d$ for $t = \omega(c)$ when some $D_n(c) = 0$ (Question 6.10.26), and it does not decide whether $d \ge s + 3$ occurs (Question 6.10.27). Section 6.22 decides this question: Proposition 6.22.16 gives fields with $s = 0$ and $d = m + 1$ for each $m \ge 2$.
 - For the field of Theorem 6.10.20 it does not decide whether $F \cap \hat F^p \ne F^p$. Remark 6.8.15 shows that this condition is not equivalent to $d \le m$ in general.
 - The claim that no $z \in F^m$ has $F \subseteq C_z$, in Theorems 6.10.15 and 6.10.25 and in Corollary 6.10.17, depends on Corollary 6.8.10. Only the case $z = x$ of Theorem 6.10.15 has a direct proof here (Proposition 6.10.16), and Lemma 6.10.24 gives the case $z = x$ of Theorem 6.10.25.
@@ -508,7 +508,7 @@ This statement is not in Lean.
 - Lemmas 6.10.2 to 6.10.7, Corollary 6.10.8, Proposition 6.10.21 and parts 2 and 3 of Lemma 6.10.1 are elementary or standard, with proofs.
 - These parts are new in this text and had no check by a second person: Lemma 6.10.1, parts 4 and 5, and the proof of the last sentence of part 1; Lemma 6.10.2, part 3; Lemma 6.10.4; the proof in Lemma 6.10.3 that the map is a homomorphism of fields; Lemma 6.10.10, part 4; the proof of the equality $[E_n : K_n] = e$ in Lemma 6.10.23; the use of one constant for each derivation in Corollary 6.10.17. The proof of Proposition 6.10.16, part 1, was found in the line by line check, and it had no other check by a second person.
 - The quoted facts are the theorem of Hahn that a Hahn field is a field [Kap42], Krasner's lemma (Volume 5, Lemma 4.10.1, with a proof there), Hensel's lemma (fact (b) of Section 3.45) and the facts (F1), (F3), (F4), (F5) and (F6). The claims on separability and on the fields $C_z$ in Theorems 6.10.15, 6.10.20 and 6.10.25 and in Corollary 6.10.17 use Corollaries 6.8.10 and 6.8.14, with the status that Section 6.8 gives them.
-- Questions 6.10.26 and 6.10.28 are open. Question 6.10.27 has the answer yes by Proposition 6.22.16 of Section 6.22, with its status.
+- Question 6.10.26 is open. Question 6.10.28 has the answer yes by Example 7.8.5 of Section 7.8, with its status. Question 6.10.27 has the answer yes by Proposition 6.22.16 of Section 6.22, with its status.
 - The bound for a polynomial in the proof of Lemma 6.10.7 is in Lean, in `Singularity/Valuation/DerivativeValueBound.lean` (the declarations named at the lemma). The derivations, the fields of the examples and each other statement of this section are not in Lean. The map has no nodes for these statements yet.
 
 ### Notes and references
