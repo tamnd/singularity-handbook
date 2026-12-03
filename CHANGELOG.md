@@ -26,6 +26,9 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 ### Added
 
 - Volume 9, Chapter 9 (The proof of Target T5): Section 9.13 (Closest roots and the discontinuous part of cell 4). A tower of additive equations is fixed by the residue of its first member and lies in the closed field of its coefficients (Theorem 9.13.1), which settles the degenerate case of Remark 9.12.9 (Corollary 9.13.2). Discontinuity of $\partial_1$ is a closure condition (Lemma 9.13.6) and a condition on logarithmic derivatives (Proposition 9.13.7), read off from closest roots (Theorem 9.13.8, Proposition 9.13.9). Krasner approximants are the clusters of size prime to $p$, and on (O1-W) deep clusters have a size divisible by $p$ (Corollary 9.13.11). On (O1) the element $t_1$ has an algebraic type of degree $p^k$ over $L_{t_2}$ (Theorem 9.13.12). Two worked examples, exercises and the next target as an open question. Nothing is in Lean.
+### Changed
+
+- Volume 9, Chapter 10 and Section 3.58: the other claims of Target T9 are proved in Lean for pCs indexed by $\mathbb{N}$ (tamnd/singularity-lean#730, refers to #722). These are the immediacy (Lemma 3.58.4, part 3), the claim on $E^h$ (Lemma 3.58.5, part 3), the form for a subfield, and Corollary 3.58.14, parts 1 and 2. The Status and Lean lines, the table of Section 10.8 and the new Propositions 10.8.13 to 10.8.16 now say this.
 
 ## [0.10.0] - 2026-12-03
 
