@@ -191,12 +191,12 @@ Status: a result of this project. It had no check by a reader of the project who
 
 ### What this section does not prove
 
-- This section does not give a complete formal proof of Theorem 5.1.1. At commit 8b96021, B12 was reduced to `MonomialTransform`, the Lean form of Lemma 5.13.7 with a valuation as in part 2. Section 5.17 proves that statement (#675), and Remark 5.17.9 gives the consequence.
+- This section does not give a complete formal proof of Theorem 5.1.1. At commit 8b96021, B12 was reduced to `MonomialTransform`, the Lean form of Lemma 5.13.7 with a valuation as in part 2. Section 5.17 proves that statement (#675), Remark 5.17.9 gives the consequence, and Section 5.18 gives the complete formal proof for a prime $p$ (#698).
 - Several Lean theorems of this section assume that $p$ is prime. A defect step makes $p$ prime, so B6 holds for each $p$. B13 in the characteristic $0$ is still open.
 - Lean does not prove that the union base is defectless, and this section does not use it.
 - Theorem 5.16.4 cites Lemma 4.2.27 over $K'$ and the tie values input of Theorem 5.15.12 over $K''$. That input rests on Theorem 5.7.15, part 1, over a union base. This section does not prove these inputs again.
 - In the rational case the paper proof of Proposition 5.16.8 uses a good centre, and the Lean proof uses a pseudo Cauchy sequence. The proof of Lemma 5.16.7, part 1, also differs from the Lean proof. The written proofs do not use the Lean proofs, and they cover each real $\delta$. A review of this project checked them step by step. No reader has compared the two routes line by line.
-- Target T2 is not solved. No outside expert has read this section, and its results are not in a journal.
+- For a prime $p$ the Lean statements of Target T2 are proved in Lean as a result of this project (Section 5.18, #698). The characteristic $0$ is open, and Target T2 as a whole is not solved. No outside expert has read this section, and its results are not in a journal.
 
 ### Status
 

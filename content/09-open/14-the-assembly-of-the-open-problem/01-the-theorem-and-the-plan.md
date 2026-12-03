@@ -76,7 +76,7 @@ The targets of this volume serve the list as follows. Target T1 is (R3), and it 
 | Target | Part | Statement | Serves | Status | Lean milestone |
 |---|---|---|---|---|---|
 | T1 | 4 | Theorem 4.1.1 | (R3), cell $(3, 1)$, $\Gamma$ finitely generated | result of this project | #509, proved in #667; the property M in #712 |
-| T2 | 5 | Theorem 5.1.1 | (K2), the tame part | a claim of this project, no outside reading | #580 |
+| T2 | 5 | Theorem 5.1.1 | (K2), the tame part | a claim of this project, no outside reading | #580, proved in Lean for a prime $p$ in #698; the characteristic $0$ open |
 | T3 | 6, 7 | Theorem 7.1.3 | (K2), the wild part | proved under the hypothesis (UP$_3$), which is open | #673 |
 | T4 | 8 | Theorem 8.1.2 | (K3), fields in the completion of the first level | result of this project; it names no case of K3 | #676 |
 | T5 | 9 | Definitions 9.1.4 and 9.1.5 | (K3), the closure of the second level | T5-R proved in cells 1 to 3 of Chapter 9 and open in cell 4; T5-HR open | #678 |

@@ -100,7 +100,7 @@ Target T2 is a method for the tame part of K2, and Target T3 for the wild part. 
 
 Status: a claim of this project. It is Theorem 5.1.1 with $m = 3$, by Lemma 13.9.2. The written proof is in Chapter 5. It is not in a journal, and no outside expert has read it. So this text does not count the tame part of K2 as proved, and Conjecture 13.9.6 stays open.
 
-Lean: the statement is `Singularity.LocalUniformizationTameCorankOne p 3`. The theorem `Singularity.T2Assembly.localUniformizationTameCorankOne_of_hypotheses` derives it from the structure `T2Assembly.T2Hypotheses p r` and Target T1, and Remark 5.17.9 records a Lean proof of each field of that structure for $p$ prime. The final theorem `T2Proof.localUniformizationTameCorankOne_holds` is planned, and it is not in the main branch of tamnd/singularity-lean.
+Lean: the statement is `Singularity.LocalUniformizationTameCorankOne p 3`. The theorem `Singularity.T2Assembly.localUniformizationTameCorankOne_of_hypotheses` derives it from the structure `T2Assembly.T2Hypotheses p r` and Target T1, and Remark 5.17.9 records a Lean proof of each field of that structure for $p$ prime. The theorem `Singularity.T2Proof.localUniformizationTameCorankOne_holds` (tamnd/singularity-lean#698, Section 5.18) proves it for each prime $p$, as a result of this project. No reader outside the project has checked this Lean proof.
 
 *Proof.* By Lemma 13.9.2, $(F, \nu)$ satisfies the hypotheses of Theorem 5.1.1 with $m = 3$ and $G = \Gamma$, since $\dim_{\mathbb{F}_p} G/pG = e(\Gamma) = 3$. Theorem 5.1.1 gives the claim. $\square$
 
@@ -128,7 +128,7 @@ Lean: the statement of the wild part for local uniformization is `Singularity.Lo
 
 Status: a step of logic, given the cited results with their status. It does not prove Conjecture 13.9.6, because T3($3$) and (UP$_3$) are open, and Theorem 13.9.7 is a claim with no outside reading.
 
-Lean: `Singularity.localUniformization_of_tame_of_wild` with $r = 3$, which is proved. It says that the statements of Target T2 and Target T3 together give local uniformization for each valuation of rank one with residue field $k$ and rational rank 3, over each algebraically closed field of characteristic $p$, with no condition on the group. Its hypotheses are open in Lean.
+Lean: `Singularity.localUniformization_of_tame_of_wild` with $r = 3$, which is proved. It says that the statements of Target T2 and Target T3 together give local uniformization for each valuation of rank one with residue field $k$ and rational rank 3, over each algebraically closed field of characteristic $p$, with no condition on the group. For a prime $p$ its hypothesis on Target T2 is proved in Lean (tamnd/singularity-lean#698). Its hypothesis on Target T3 is open.
 
 *Proof.* 1. By Lemma 13.9.3 each $\nu$ of Conjecture 13.9.6 is in the tame part or in the wild part.
 
@@ -146,7 +146,7 @@ The table collects the parts of the cell $(3, 1)$ over an algebraically closed f
 |---|---|---|---|---|
 | $\Gamma \cong \mathbb{Z}^3$, complete case | 3 | any | known | [KK09, Theorem 1.5]; also Theorem 4.1.1 |
 | $\Gamma \cong \mathbb{Z}^3$, a finite distance | 3 | any | a claim with a written proof over an algebraically closed field, no outside reading; proved in Lean | Theorem 4.1.1 (kernel K1); Lean: `Singularity.T1Proof.localUniformizationDefectOneFinitelyGenerated_holds` |
-| not finitely generated, tame | 3 | any | open (kernel K2) | claim: Theorem 5.1.1 (Target T2) |
+| not finitely generated, tame | 3 | any | a claim with a written proof, no outside reading; proved in Lean (kernel K2) | Theorem 5.1.1 (Target T2); Lean: `Singularity.T2Proof.localUniformizationTameCorankOne_holds` |
 | not finitely generated, wild | 0 to 2 | 0 to 3 | open (kernel K2) | claim: Theorem 7.1.3, parts 1 and 3 (Target T3) |
 | not finitely generated, wild | 0 to 2 | 4 | open (kernel K2) | (UP$_3$) would give it: Theorem 7.1.3, parts 2 and 3; (UP$_3$) is open, Problem 6.11.13 |
 

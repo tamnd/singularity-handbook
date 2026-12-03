@@ -4,6 +4,14 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Chapter 5 (the tame case of corank one): Section 5.18 (The proof of Theorem 5.1.1 for a prime p). It states each input B0 to B14 of Remark 5.15.1 in mathematical language and names the section that proves it, proves the rational subfield from B1 to B11 (Lemma 5.18.1) and the property M from B1 to B14 (Proposition 5.18.2), shows that Lemma 3.45.6 gives local uniformization without Target T1 (Remark 5.18.3) and that the statement is empty for $p \ne 0$ not prime (Remark 5.18.4), and gives a reading guide. Lean: the module `T2Proof` of tamnd/singularity-lean#698. These are results of this project; a reader outside the project has not checked them. The characteristic $0$ and Target T3 stay open.
+
+### Changed
+
+- Volume 9, Chapters 5, 7, 11, 13 and 14 and the introduction of Volume 9: the Lean lines and status rows of Target T2 now say that for a prime $p$ the Lean statements of Target T2 are proved in Lean (tamnd/singularity-lean#698) as a result of this project, and that the characteristic $0$ is open. The ledger of Section 14.8 now records the Lean state of Target T2. The status of kernel K2 and of the open problem does not change.
+
 ### Fixed
 
 - Volume 9, Sections 5.13 and 5.15 to 5.17: a referee reading of Sections 5.16 and 5.17 and of the table and open list of Section 5.15. Lemma 5.16.5 now gets the term of index $0$ from (b) correctly and no longer assumes that the distance is finite. Theorem 5.16.4 now assumes that a second index of least weight exists. Lemma 5.15.11, part 1, has a complete argument for $x^{g'/q} \in K'(z)$. Proposition 5.17.3 cites [Mat, Section 5] with the statement in place of a doubtful theorem number, and the proof of Theorem 5.17.6 gets the residue field before it uses Proposition 5.17.3. Section 5.17 and the introduction now say that flatness is used for the polynomial extension of Lemma 5.17.1. Each citation of `MonomialTransform` now says that it is Lemma 5.13.7 with a valuation as in part 2, and Section 5.13 now says which of its statements are in Lean.
