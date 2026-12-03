@@ -102,7 +102,7 @@ This statement is not in Lean.
 
 Status: a comparison of two statements. The comparison is ours; it has not had an outside reading.
 
-Lean: `Singularity.PropertyMSecondLevel`, `Singularity.PropertyMSecondLevelAlgebraic` and `Singularity.PropertyMSecondLevelTranscendental` are stated, with no proof. `Singularity.propertyMSecondLevel_iff_cases` is proved. The bridges B1 to B4 are not in Lean.
+Lean: `Singularity.PropertyMSecondLevel` and `Singularity.PropertyMSecondLevelAlgebraic` are stated, with no proof. `Singularity.PropertyMSecondLevelTranscendental` is proved for each $p$ by `Singularity.T5Transcendental.propertyMSecondLevelTranscendental_holds` (tamnd/singularity-lean#678, Theorem 9.3.3 and Corollary 3.59.11). `Singularity.propertyMSecondLevel_iff_cases` is proved. So in Lean, T5-R is equivalent to its case of algebraic type. The bridges B1 to B4 are not in Lean.
 
 ### Why two steps are harder than one
 
@@ -182,7 +182,7 @@ Section 9.4 treats a descent by perturbation of one coordinate, which answers Qu
 
 - Definition 9.1.1 and Definitions 9.1.4 and 9.1.5 are definitions of this project. Targets T5-R and T5-HR are open.
 - Lemmas 9.1.2 and 9.1.3, Remark 9.1.6 and Examples 9.1.8 and 9.1.9 are results of this project. Their proofs in this section have not had an outside reading.
-- Remark 9.1.7 is a comparison with the Lean statements on `main` of tamnd/singularity-lean. In Lean, T5-R and its two cases are stated and not proved, and the case split `Singularity.propertyMSecondLevel_iff_cases` is proved.
+- Remark 9.1.7 is a comparison with the Lean statements on `main` of tamnd/singularity-lean. In Lean, T5-R and its case of algebraic type are stated and not proved, its case of transcendental type is proved (`Singularity.T5Transcendental.propertyMSecondLevelTranscendental_holds`, tamnd/singularity-lean#678), and the case split `Singularity.propertyMSecondLevel_iff_cases` is proved.
 - No outside expert has read this section.
 
 ### Notes and references

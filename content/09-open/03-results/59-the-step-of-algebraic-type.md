@@ -204,7 +204,7 @@ For large $N$ the right side has a value larger than $\Lambda_0$. Also $\nu(y) >
 
 Status: a result of this project, with the cited input of Theorems 3.47.2 and 3.58.7. The proof is new, and it is not yet in a journal.
 
-This statement is not in Lean.
+Lean: the case where $(y_1, y_2) = (t_1, t_2)$ are the data of Target T5-R (Definition 9.1.4) and $y_2$ is of transcendental type over $k(x, y_1)$ is the statement `Singularity.PropertyMSecondLevelTranscendental`. It is proved for each $p$ by `Singularity.T5Transcendental.propertyMSecondLevelTranscendental_holds` (tamnd/singularity-lean#678, box A2 of the plan of Target T5). In these data $k(x, y_1)$ is immediate over $k(x)$, so the Lean proof takes M($k(x, y_1)$) from `Singularity.T4Final.rationalFieldM_holds` and the step from Target T9 (`Singularity.T9Assembly.propertyMPseudoLimitStep_holds`). The general form of the corollary is not in Lean.
 
 *Proof.* The field $k(x, y_1)$ has rank one, and its residue field lies between $k$ and the residue field $k$ of $F$. So it is in Setting RF with $u_i = x_i$ and $y = y_1$, and Theorem 3.47.2, part 3, gives M($k(x, y_1)$). The element $y_2$ is transcendental over $k(x, y_1)$. Theorem 3.58.7, with Remark 3.58.8 in the dense case, gives M($k(x, y_1)(y_2)$) = M($F$). $\square$
 
@@ -446,7 +446,7 @@ This part is heuristic. It records three attempts and the point where each one s
 - It does not prove that the chain of key polynomials of Remark 3.59.6 is finite, and it does not use finiteness.
 - It does not treat valuations of rank more than one, and it does not treat dimension 3 with a value group of rational rank 1 that is not discrete.
 - It does not prove local uniformization or resolution of singularities in characteristic $p$ in dimension 4 or more. That problem is open.
-- No statement of this section is in Lean.
+- In Lean only one case of Corollary 3.59.11 is proved (see the Lean line after it). No other statement of this section is in Lean.
 
 ### Status
 
@@ -456,7 +456,7 @@ This part is heuristic. It records three attempts and the point where each one s
 - Questions 3.59.15 and 3.59.23 are open.
 - Examples 3.59.18 and 3.59.19 are proved. Their numbers were computed by hand and checked again by a computer program in exact arithmetic.
 - Quoted input, with its source. The density of a field of rank one in its henselization (Theorem 4.2.11, part 3, from Engler and Prestel, Section 2.4; also [Kuh-book] and [KV, proof of Lemma 10.1]): quoted, not checked in the primary source. The unique extension of the valuation of a henselian field (fact (b) of Section 3.45, from [Kuh-book]): quoted, not checked. The theorem of Ostrowski (Volume 3, Theorem 3.1.4, from [Kuh-book]): quoted, not checked. Krasner's lemma (Volume 5, Lemma 4.10.1): proved there. The henselian property of $H$ ([Kuh-book]; Theorem 4.2.7, a theorem of Krull): quoted, not checked. The theory of limit key polynomials ([Vaq07] and the paper of Novacoski and Spivakovsky): quoted, not checked, and used only in Remark 3.59.6. The theorem of Abhyankar for surfaces (Volume 3, Theorem 4.1.4, [Abh56s]): quoted, not checked, and used only in Proposition 3.59.16.
-- The proofs were read inside the project only, by two readers of the project and in a line by line check. An outside expert has not yet read them. No statement is in Lean, and the map has no nodes for the new statements yet.
+- The proofs were read inside the project only, by two readers of the project and in a line by line check. An outside expert has not yet read them. In Lean only one case of Corollary 3.59.11 is proved (`Singularity.T5Transcendental.propertyMSecondLevelTranscendental_holds`). No other statement is in Lean, and the map has no nodes for the new statements yet.
 
 ### Notes and references
 

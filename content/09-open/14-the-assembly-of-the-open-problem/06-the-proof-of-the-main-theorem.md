@@ -54,7 +54,7 @@ Node: SG00000007 · Lean: `Singularity.ResolutionDimFourCharP` (the statement on
 
 Status: a result of this project with cited input, as Theorem 14.1.3. The cited input is (C1) to (C4). The results of this project that it uses are (R1), (R2) and (R3). The four hypotheses are open for each prime $p$. So the theorem does not prove $\mathrm{Res}(p, 4)$ for any prime $p$.
 
-Lean: the Lean form is in progress (tamnd/singularity-lean#702), with the planned name `Singularity.T0Assembly.resolutionDimFourCharP_of_kernels`. On main, Steps 1 to 3 below are `Singularity.localUniformizationFour_of_cellTable_of_arrows`, proved, with the structure `Singularity.T6CellTableFour`, the reduction to rank one (C5) and Target T1 in dimension 4 as named hypotheses. The hypothesis on Target T1 is discharged by `Singularity.T1Proof.localUniformizationDefectOneFinitelyGeneratedFour_holds`, which is proved. The hypothesis (C5) follows from the fields `two` and `three` by `Singularity.T6RankReduction.hasLocalUniformization_of_ringKrullDim_eq_one_imp`, which is proved (tamnd/singularity-lean#735), and box A7 of tamnd/singularity-lean#687 is to drop it. Step 4 is the application of `Singularity.resolution_of_localUniformization_four`, the statement only.
+Lean: `Singularity.T0Assembly.resolutionDimFourCharP_of_kernels`, proved (tamnd/singularity-lean#702), with the structure `Singularity.T0Statements.T0KernelsFour` as its only hypothesis (see the Lean line of Theorem 14.1.3). The sharp form is `Singularity.T0GroundField.resolutionDimFourCharP_of_sharpKernels` (Theorem 14.1.9). Also on main, Steps 1 to 3 below are `Singularity.localUniformizationFour_of_cellTable_of_arrows`, proved, with the structure `Singularity.T6CellTableFour`, the reduction to rank one (C5) and Target T1 in dimension 4 as named hypotheses. The hypothesis on Target T1 is discharged by `Singularity.T1Proof.localUniformizationDefectOneFinitelyGeneratedFour_holds`, which is proved. The hypothesis (C5) follows from the fields `two` and `three` by `Singularity.T6RankReduction.hasLocalUniformization_of_ringKrullDim_eq_one_imp`, which is proved (tamnd/singularity-lean#735). For $n = 4$ this is `Singularity.T0GroundField.rankOneReductionOverField_four`. Step 4 is the application of `Singularity.resolution_of_localUniformization_four`, the statement only.
 
 *Proof.* Fix the prime $p$ and assume (K2), (K3), (G) and (P).
 
@@ -85,7 +85,7 @@ Node: SG00000007 · Lean: `Singularity.ResolutionDimFourCharP` (the statement on
 
 Status: a result of this project with cited input, as Theorem 14.6.2. The hypotheses are open.
 
-Lean: the planned `Singularity.T0Assembly.resolutionDimFourCharP_of_kernels` is not on main: the Lean form is in progress (tamnd/singularity-lean#702).
+Lean: `Singularity.T0Assembly.resolutionDimFourCharP_of_kernels`, proved, with `Singularity.T0Statements.T0KernelsFour` as its only hypothesis (tamnd/singularity-lean#702). The sharp form is `Singularity.T0GroundField.resolutionDimFourCharP_of_sharpKernels`. Some fields of each structure are open, so neither theorem proves `Singularity.ResolutionDimFourCharP`.
 
 *Proof.* Apply Theorem 14.6.2 to each prime $p$. $\square$
 
@@ -103,7 +103,7 @@ Lean: `Singularity.IsResolution.isAlteration`. It is proved.
 
 Status: elementary, given Theorem 14.6.2 and Lemma 14.6.4. The conclusion $\mathrm{Alt}(p, n)$ is a theorem for each $n$, by the theorem of de Jong [dJ96, Theorem 4.1] (Theorem 2.3.8). So the corollary gives no new result. It is a check that the conclusion of Theorem 14.6.2 is consistent with the known theorem.
 
-Lean: `Singularity.regularAlterationInDim_of_resolutionInDim` is the implication from $\mathrm{Res}(p, n)$ to $\mathrm{Alt}(p, n)$. It is proved. `Singularity.regularAlterationInDim_of_deJongAlteration` derives $\mathrm{Alt}(p, n)$ from the statement of the theorem of de Jong. It is proved.
+Lean: `Singularity.regularAlterationInDim_of_resolutionInDim` is the implication from $\mathrm{Res}(p, n)$ to $\mathrm{Alt}(p, n)$. It is proved. The composite with Theorem 14.6.2 is `Singularity.T0Assembly.regularAlterationInDimFour_of_kernels`, proved with `Singularity.T0Statements.T0KernelsFour` as its hypothesis. `Singularity.regularAlterationInDim_of_deJongAlteration` derives $\mathrm{Alt}(p, n)$ from the statement of the theorem of de Jong. It is proved.
 
 *Proof.* Theorem 14.6.2 gives $\mathrm{Res}(p, 4)$. Let $X$ be an integral variety of dimension at most $n$ over a field of characteristic $p$, and assume $\mathrm{Res}(p, n)$. Then $X$ has a resolution $\pi \colon Y \to X$, and Lemma 14.6.4 shows that $\pi$ is an alteration with $Y$ regular. Take $n = 4$. $\square$
 
@@ -137,7 +137,7 @@ Node: SG0000001X · Lean: `Singularity.purelyInseparableHypersurfaceResolution_o
 
 Status: elementary, given Theorem 14.6.2 and Lemma 14.6.6. The hypotheses are open, so the corollary does not prove P1 in dimension 4. P1 for $n = 4$ is open (node SG00000009).
 
-Lean: `Singularity.purelyInseparableHypersurfaceResolution_four` derives `Singularity.PurelyInseparableHypersurfaceResolution p 4` from `Singularity.ResolutionDimFourCharP`. It is proved.
+Lean: `Singularity.purelyInseparableHypersurfaceResolution_four` derives `Singularity.PurelyInseparableHypersurfaceResolution p 4` from `Singularity.ResolutionDimFourCharP`. It is proved. The composite with Theorem 14.6.2 is `Singularity.T0Assembly.purelyInseparableHypersurfaceResolution_four_of_kernels`, proved with `Singularity.T0Statements.T0KernelsFour` as its hypothesis.
 
 *Proof.* Theorem 14.6.2 gives $\mathrm{Res}(p, 4)$. By Lemma 14.6.6, $X_g$ is a variety of dimension 4 over $k$. So $\mathrm{Res}(p, 4)$ gives it a resolution. The same argument with $n$ variables gives the general claim. $\square$
 

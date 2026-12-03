@@ -1,7 +1,7 @@
 ---
 title: The second attack on the step by a p-th root
 nodes: []
-sources: [HP19, HP18, Cut15, CP09, CP19, CJS20, Kuh-book]
+sources: [HP19b, HP19a, Cut15, CP09, CP19, CJS20, Kuh-book]
 status: drafted
 drafted_by: writer
 reviewed_by: []
@@ -139,7 +139,7 @@ This statement is not in Lean.
 1. For each step $(\mathbb{G}, \mathbb{E})$ of index $p$, some positive system of $\mathbb{G}$ makes $J$ principal for the line of the step.
 2. The same holds for each step $(\mathbb{G}, \mathbb{E}')$ with $\mathbb{E}' = \mathbb{G}^p(c'_1, \dots, c'_m)$ and $c'_i \in k[\zeta]$.
 
-Moreover, in the setting of Proposition 7.11.4:
+Also, in the setting of Proposition 7.11.4:
 
 - $\mathbb{E}'$ is the closure in $\mathbb{G}$ of the finitely generated field $R' = k(\zeta_0^p, \dots, \zeta_m^p, c'_1, \dots, c'_m)$;
 - $\mathbb{E}$ is rational if and only if $\mathbb{E}'$ is rational;
@@ -372,7 +372,7 @@ By Proposition 7.11.4, part 4, each line is conjugate to a line defined over the
 
 ### The hypersurface view
 
-Here we look at $c$ as the equation $W^p = c$ of a hypersurface, as in the resolution programme of [HP18] and [HP19]. The aim is a monomial form $c = g^p + h^p\zeta^a u$ in a positive system $\zeta$, with $a \notin p\mathbb{Z}^{m+1}$ and $u$ a unit. By Proposition 6.12.7 such a form gives $c \in \mathcal{G}(\mathbb{F})$. First we study the good rings of Definition 7.5.32 under blowups along $\nu$. Then we study chains of Perron steps with translations.
+Here we look at $c$ as the equation $W^p = c$ of a hypersurface, as in the resolution programme of [HP19a] and [HP19b]. The aim is a monomial form $c = g^p + h^p\zeta^a u$ in a positive system $\zeta$, with $a \notin p\mathbb{Z}^{m+1}$ and $u$ a unit. By Proposition 6.12.7 such a form gives $c \in \mathcal{G}(\mathbb{F})$. First we study the good rings of Definition 7.5.32 under blowups along $\nu$. Then we study chains of Perron steps with translations.
 
 #### Good rings along $\nu$
 
@@ -415,7 +415,7 @@ Status: a claim with a written proof, checked by one referee. From A2, Result A2
 
 This statement is not in Lean.
 
-In the language of [HP19], a chart sends $x_1 \mapsto x_1$ and $x_i \mapsto x_1(x_i + t_i)$ for $i$ in a set $T$ of the chart index and the translated indices. If the subordinate parameters of [HP19] are the designated parameters, then Proposition 7.11.22 says $|T| \le 2$, and if $|T| = 2$, then $T = \{x_j, t\}$. For a center spanned by members of another regular system of parameters, the chart lemma still gives a regular local ring, but its goodness is not proved: the three cases above use the independence of the $x$-part. The system $(T, y_+, y_-)$ of Example 7.7.28 shows that another system need not have it.
+In the language of [HP19b], a chart sends $x_1 \mapsto x_1$ and $x_i \mapsto x_1(x_i + t_i)$ for $i$ in a set $T$ of the chart index and the translated indices. If the subordinate parameters of [HP19b] are the designated parameters, then Proposition 7.11.22 says $|T| \le 2$, and if $|T| = 2$, then $T = \{x_j, t\}$. For a center spanned by members of another regular system of parameters, the chart lemma still gives a regular local ring, but its goodness is not proved: the three cases above use the independence of the $x$-part. The system $(T, y_+, y_-)$ of Example 7.7.28 shows that another system need not have it.
 
 #### A pointwise monomial form
 
@@ -435,7 +435,7 @@ Status: a claim with a written proof, checked by one referee. From A2, Result A2
 
 This statement is not in Lean.
 
-In the terms of [HP18, Section 2] and [HP19], take the divisor $V(\zeta_0 \cdots \zeta_m)$, the ideal $J = (z^p + F_c)$ with $z = W - g$, and $F_c = \zeta^r G$ with $r_i = \operatorname{ord}_{\zeta_i}F_c$. The coefficient ideal of $J$ is $(F_c^{(p-1)!})$. So the residual order in the normalization of [HP19] is $(p-1)!\operatorname{ord}G$. It vanishes exactly when $\operatorname{ord}G = 0$. So Proposition 7.11.23 says: residual order $0$ in some positive system gives $c \in \mathcal{G}(\mathbb{F})$. It is a pointwise variant of the sufficient condition after Remark 6.12.14, not a special case of it. That condition uses good rings of the fixed field $k(T, X)$, while Proposition 7.11.23 uses any positive system.
+In the terms of [HP19a, Section 2] and [HP19b], take the divisor $V(\zeta_0 \cdots \zeta_m)$, the ideal $J = (z^p + F_c)$ with $z = W - g$, and $F_c = \zeta^r G$ with $r_i = \operatorname{ord}_{\zeta_i}F_c$. The coefficient ideal of $J$ is $(F_c^{(p-1)!})$. So the residual order in the normalization of [HP19b] is $(p-1)!\operatorname{ord}G$. It vanishes exactly when $\operatorname{ord}G = 0$. So Proposition 7.11.23 says: residual order $0$ in some positive system gives $c \in \mathcal{G}(\mathbb{F})$. It is a pointwise variant of the sufficient condition after Remark 6.12.14, not a special case of it. That condition uses good rings of the fixed field $k(T, X)$, while Proposition 7.11.23 uses any positive system.
 
 **Lemma 7.11.24 (a monomial form survives one translation).** Let $w_0, \dots, w_m \in \mathbb{F}^\times$ with $w_0 = \lambda + w'_0$, where $\lambda \in k^\times$ and $\nu(w'_0) > 0$. Let $a \in \mathbb{Z}^{m+1} \setminus p\mathbb{Z}^{m+1}$, let $g, h \in \mathbb{F}$ with $h \ne 0$, and let $c = g^p + h^pw^a$. Then there are $g' \in \mathbb{F}$, $a' \in \mathbb{Z}^{m+1} \setminus p\mathbb{Z}^{m+1}$ and $\Psi \in k[[Y]]$ with $\Psi(0) \ne 0$ such that
 $$c = g'^p + h^p\, w_0'^{\,a'_0}w_1^{a'_1}\cdots w_m^{a'_m}\,\Psi(w'_0).$$
@@ -1873,7 +1873,7 @@ Questions 7.11.79 and 7.11.89 are smaller open questions on the fields of Sectio
 - It does not settle (UP) for the fields $\mathbb{F}\langle Y\rangle$ of Section 6.31 (Problem 6.31.17). Proposition 7.11.75 shows only that the mixed tie $t + Y$ is a member of a system.
 - It does not prove any tie good that was not good before. Theorem 7.11.90 is a common frame for known criteria.
 - It does not prove Proposition 7.11.25 in the configuration left open after Corollary 7.11.37. The first proof of that case had a gap.
-- It does not check the quoted results of [HP19], [HP18], [CP09], [CP19] and [CJS20] line by line. No proof of a new result of this section depends on [HP19], [HP18], [CP09] or [Cut15].
+- It does not check the quoted results of [HP19b], [HP19a], [CP09], [CP19] and [CJS20] line by line. No proof of a new result of this section depends on [HP19b], [HP19a], [CP09] or [Cut15].
 
 ### Status
 
@@ -1888,10 +1888,10 @@ Questions 7.11.79 and 7.11.89 are smaller open questions on the fields of Sectio
 
 ### Notes and references
 
-The research notes A1 to A9 and their referee reports VA1 to VA9 are the sources of this section. The note A10 has no referee report, and the section does not use it. The note A6 checked Proposition A2.8 again, and its review confirmed only some cases of Result A2.5. The setting is that of Sections 6.11, 6.12, 6.16, 7.6 and 7.10. The descent route continues Section 7.10, Part 4. The hypersurface route uses the language of [HP18] and [HP19] and the normal forms of Section 7.7. The norm route continues Sections 6.22, 6.23 and 7.10, Part 5. The split by value group and the tie elements continue Sections 6.16, 6.20, 6.26 and 6.29 to 6.32. Proposition 7.11.75 corrects a remark after Corollary 6.31.13, with the argument of Proposition 6.20.17, part 3. Local monomialization can fail in positive characteristic [Cut15]. We cite this for context only.
+The research notes A1 to A9 and their referee reports VA1 to VA9 are the sources of this section. The note A10 has no referee report, and the section does not use it. The note A6 checked Proposition A2.8 again, and its review confirmed only some cases of Result A2.5. The setting is that of Sections 6.11, 6.12, 6.16, 7.6 and 7.10. The descent route continues Section 7.10, Part 4. The hypersurface route uses the language of [HP19a] and [HP19b] and the normal forms of Section 7.7. The norm route continues Sections 6.22, 6.23 and 7.10, Part 5. The split by value group and the tie elements continue Sections 6.16, 6.20, 6.26 and 6.29 to 6.32. Proposition 7.11.75 corrects a remark after Corollary 6.31.13, with the argument of Proposition 6.20.17, part 3. Local monomialization can fail in positive characteristic [Cut15]. We cite this for context only.
 
-- [HP19] H. Hauser and S. Perlega, Characterizing the increase of the residual order under blowup in positive characteristic, Publ. RIMS 55 (2019), 835-857, arXiv 1906.09593. Used: for the comparison after Propositions 7.11.22 and 7.11.23. No proof here depends on it.
-- [HP18] H. Hauser and S. Perlega, Cycles of singularities appearing in the resolution problem in positive characteristic, J. Algebraic Geom. 28 (2019), 391-403, arXiv 1802.05010. Used: Section 2, for the comparison after Proposition 7.11.23. No proof here depends on it.
+- [HP19b] H. Hauser and S. Perlega, Characterizing the increase of the residual order under blowup in positive characteristic, Publ. RIMS 55 (2019), 835-857, arXiv 1906.09593. Used: for the comparison after Propositions 7.11.22 and 7.11.23. No proof here depends on it.
+- [HP19a] H. Hauser and S. Perlega, Cycles of singularities appearing in the resolution problem in positive characteristic, J. Algebraic Geom. 28 (2019), 391-403, arXiv 1802.05010. Used: Section 2, for the comparison after Proposition 7.11.23. No proof here depends on it.
 - [Cut15] S. D. Cutkosky, Counterexamples to local monomialization in positive characteristic, Math. Ann. 362 (2015), 321-334, arXiv 1404.7459. Used: for context in these notes. No proof here depends on it.
 - [CP09] V. Cossart and O. Piltant, Resolution of singularities of threefolds in positive characteristic II, J. Algebra 321 (2009), 1836-1976. Cited after Conjecture 7.11.26 as a possible source for $m = 2$. We did not read it for this section.
 - [CP19] V. Cossart and O. Piltant, Resolution of singularities of arithmetical threefolds, J. Algebra 529 (2019), 268-535, arXiv 1412.0868. Used: Theorem 1.1, through Theorem 3.48.7, after Conjecture 7.11.40.

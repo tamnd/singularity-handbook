@@ -41,7 +41,7 @@ The exponents of a monomial can be negative. A monomial $vx^a$ of $(A, D)$ is in
 
 Status: a result of this project, with cited input ([Kuh10, Theorem 1.1], [Nar21], [NN, Section 7], [Ful93, Section 2.6], [Har, Chapter I, Theorem 1.8A]). The proof is new, and it is not yet in a journal. Reading status: a reading inside the project (research notes, full-reading-2-chapter3) checked parts 1 to 4 line by line, given Section 3.46 and the quoted results, and found no false step. An outside expert has not read it.
 
-This statement is not in Lean.
+Lean: part 3 in the case where $E$ is immediate over $K_0$, that is $\Gamma = \Gamma_0$, is the named statement `Singularity.T4Assembly.RationalFieldM`, and `Singularity.T4Final.rationalFieldM_holds` (tamnd/singularity-lean#777) proves it for each prime $p$. This is a subcase of case (b). The Lean proof does not follow the toric charts of this section. It uses the property M of Target T1 (`Singularity.T1PropertyM.propertyMDefectOneFinitelyGenerated_holds`), as in Theorem 8.8.2. The other parts and cases of Theorem 3.47.2 are not in Lean in this form.
 
 By (R4) the exponents of the elements of $Z$ are totally ordered in the product order, and $b(f) \ge 0$ if $\nu(f) \ge 0$. The cited input enters through Theorem 3.46.15 and Proposition 3.46.16. Part 2 in case (a) uses Theorem 3.46.15 only to identify case (a) with a group $\Gamma$ that is not finitely generated. If the chain is given, the construction of case (a) uses only the subdivision of a cone [Ful93, Section 2.6] and the dimension formula [Har, Chapter I, Theorem 1.8A]. The proof of Theorem 3.47.2 is in the subsection "The proof of Theorem RF" below.
 
@@ -377,7 +377,7 @@ We found no published statement of Theorem 3.47.2. Our search was not systematic
 - It treats only the field $E = K_0(y)$ of Setting RF, with a monomial base, rank one and residue field $k$. Apart from the sentence on Lemma 3.45.8 after the proof of Theorem RF, it says nothing on other fields. In particular it says nothing on a valuation of rank at least two, on a residue field larger than $k$, or on a finite extension of $E$ outside $E^h$.
 - The chart depends on the finite set $Z$. The section gives no resolution of a variety, no embedded resolution and no global statement. The polynomials $\psi$ and $\psi''$ of case (b) and the level $l$ are not given by an algorithm, because the numbers $\alpha_f$ of Proposition 3.46.16 are not explicit.
 - Examples 3.47.10 and 3.47.11 have $m = 1$, so $q = 1$ and Lemma 3.47.4 is trivial in them. Example 3.47.12 has $m = 2$ and a bounded plateau at level 0. No example has a bounded plateau at a level $l \ge 1$.
-- We do not claim that Theorem 3.47.2 cannot be derived from the work of San Saturnino. No statement of this section is in Lean.
+- We do not claim that Theorem 3.47.2 cannot be derived from the work of San Saturnino. In Lean only one case of Theorem 3.47.2, part 3, is proved, by another route (see the Lean line after Theorem 3.47.2). No other statement of this section is in Lean.
 
 ### Exercises
 

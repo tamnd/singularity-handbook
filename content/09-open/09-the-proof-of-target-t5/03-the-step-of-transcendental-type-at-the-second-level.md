@@ -42,7 +42,7 @@ The hypothesis that $\nu(t - L)$ has no largest element is needed (Exercise 4).
 
 Status: a result of this project; the proof in this section has not had an outside reading. It has the cited input of Theorem 3.47.2, part 3.
 
-This statement is not in Lean.
+Lean: the field $E$ is immediate over $K_0$, so this is the named statement `Singularity.T4Assembly.RationalFieldM` with $z = t_1$, and `Singularity.T4Final.rationalFieldM_holds` (tamnd/singularity-lean#777) proves it for each prime $p$. The identification with case (b) of Setting RF is not in Lean.
 
 *Proof.* The field $k$ is algebraically closed of characteristic $p$, and $m \ge 1$ by Lemma 9.1.3. The element $t_1$ is transcendental over $K_0$. The valuation of $E$ is trivial on $k$. By Lemma 9.1.2, part 4, $E$ has the value group $\Gamma \ne 0$ and the residue field $k$, so it has rank one. The values of $x$ are linearly independent over $\mathbb{Q}$. So $E$ is in Setting RF. Its value group $\Gamma$ is free of rank $m$, which is case (b). Theorem 3.47.2, part 3, gives M($E$). $\square$
 
@@ -56,7 +56,7 @@ The plan of the target asks for M($E$) only when $\lambda_1 < \infty$, and it li
 
 Status: a result of this project; the proof in this section has not had an outside reading. It has the cited input of Theorem 3.47.2, part 3, through Proposition 9.3.2. It uses Theorem 3.58.7, whose proof had a line by line check inside the project.
 
-Lean: `Singularity.PropertyMSecondLevelTranscendental` (statement only). The Lean statement is the case $\lambda_2 < \infty$ of the theorem, with the hypothesis `¬IsAlgebraicApproximationType` (Remark 9.1.7, part 5).
+Lean: `Singularity.PropertyMSecondLevelTranscendental`, proved for each $p$ by `Singularity.T5Transcendental.propertyMSecondLevelTranscendental_holds` (tamnd/singularity-lean#678, box A2 of the plan). The Lean statement is the case $\lambda_2 < \infty$ of the theorem, with the hypothesis `¬IsAlgebraicApproximationType` (Remark 9.1.7, part 5).
 
 *Proof.* By Lemma 9.2.2, part 1, the set $\nu(t_2 - E)$ has no largest element. By Lemma 9.3.1 there is a pCs $(c_n)$ in $E$ with the limit $t_2$ and of transcendental type. By Proposition 9.3.2, M($E$) holds. The field $F$ is a valued function field over $k$ of rank one, and $k \subseteq E \subseteq F$ (Lemma 9.1.2, part 3). Theorem 9.3.7 below, or Theorem 3.58.7, gives M($E(t_2)$) = M($F$). Lemma 3.45.6 gives local uniformization. $\square$
 
@@ -203,7 +203,7 @@ In cases 1 and 2 the obstruction is to the method and not to the property M: M($
 - Lemma 9.3.1, Proposition 9.3.2, Theorem 9.3.3, Lemma 9.3.5, Theorem 9.3.7 and Examples 9.3.8 and 9.3.9 are results of this project or summaries of them. Their proofs in this section have not had an outside reading. Proposition 9.3.2 and Theorem 9.3.3 have the cited input of Theorem 3.47.2.
 - Lemma 9.3.4 is known [Kap42], and Lemma 9.3.6 is elementary.
 - Theorem 9.3.7 is Theorem 3.58.7 for sequences indexed by $\mathbb{N}$. The proof of Theorem 3.58.7 had a line by line check inside the project and no outside reading.
-- In Lean, `Singularity.PropertyMSecondLevelTranscendental` and `Singularity.PropertyMPseudoLimitStep` are stated. `Singularity.PropertyMPseudoLimitStep` is proved with no hypothesis (`Singularity.T9Assembly.propertyMPseudoLimitStep_holds`, tamnd/singularity-lean#717). `Singularity.PropertyMSecondLevelTranscendental` has no proof. The bridge B2 (Lemma 9.3.1) is not in Lean.
+- In Lean, `Singularity.PropertyMSecondLevelTranscendental` and `Singularity.PropertyMPseudoLimitStep` are stated. `Singularity.PropertyMPseudoLimitStep` is proved with no hypothesis (`Singularity.T9Assembly.propertyMPseudoLimitStep_holds`, tamnd/singularity-lean#717). `Singularity.PropertyMSecondLevelTranscendental` is proved for each $p$ (`Singularity.T5Transcendental.propertyMSecondLevelTranscendental_holds`, tamnd/singularity-lean#678), from `Singularity.T4Final.rationalFieldM_holds` and Target T9. The bridge B2 (Lemma 9.3.1) is not in Lean.
 - No outside expert has read this section.
 
 ### Notes and references
