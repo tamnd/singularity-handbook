@@ -30,6 +30,12 @@ Section 13.7 proves the Abhyankar cell $(n, 0)$ over an algebraically closed fie
 
 Section 13.8 proves Proposition 2.7.9, states [KK09, Theorem 1.5], and settles the complete parts of the cells $(2, 2)$ and $(1, 3)$.
 
-Sections 13.9 to 13.12 are not written yet. Their titles and their content can change. The plan in Section 13.1 lists them: the cell $(3, 1)$, the table with the proof of Theorem 13.1.7, the open part, and the formal proof.
+Section 13.9 treats the cell $(3, 1)$. It proves that a torsion free group of rational rank $r$ is finitely generated only if it is $\mathbb{Z}^r$ (Lemma 13.9.1), and it splits the cell into three parts: the group $\mathbb{Z}^3$, a tame part and a wild part (Lemma 13.9.3). The first part is Theorem 4.1.1 (Corollary 13.9.5). The other two parts are kernel K2 (Conjecture 13.9.6). The section says which claims of Chapters 5 and 7 reach them (Theorems 13.9.7 and 13.9.8), and it reduces K2 to Targets T2 and T3 (Proposition 13.9.9).
+
+Section 13.10 lists all invariants of a valuation in transcendence degree 4 (Lemma 13.10.1), gives the table of the cells with the status and the source of each row, and proves Theorem 13.1.7 from the table (Theorem 13.10.2). It separates the part of the table that needs no open hypothesis (Corollary 13.10.3), and it states the result over each field with the step $\mathrm{G}(p)$ from algebraically closed fields as one more hypothesis (Corollary 13.10.6).
+
+Section 13.11 states the four open statements precisely: kernel K2, kernel K3, the step $\mathrm{G}(p)$ and the patching of Layer II (Conjectures 13.11.2, 13.11.4, 13.11.7 and 13.11.11). It proves that the first three are exactly the open part of Layer I (Proposition 13.11.1), splits K3 into three parts (Proposition 13.11.5), and lists for each statement the point where each known method stops.
+
+Section 13.12 is not written yet. Its title and its content can change. The plan in Section 13.1 lists it: the formal proof.
 
 Each section has examples and exercises with hints. Each section ends with a list of what it does not prove, its status and its references.

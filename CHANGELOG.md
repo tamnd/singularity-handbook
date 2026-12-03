@@ -4,6 +4,14 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Sections 13.9 to 13.11 (tamnd/singularity-handbook#737). Section 13.9 treats the cell $(3, 1)$: torsion free groups of finite rational rank (Lemma 13.9.1), the cell as the Setting of Chapters 4 to 7 with $m = 3$ (Lemma 13.9.2), its three parts (Lemma 13.9.3), the finitely generated part by Theorem 4.1.1 (Corollary 13.9.5), kernel K2 (Conjecture 13.9.6), the tame and the wild part (Theorems 13.9.7 and 13.9.8, claims) and the split of K2 (Proposition 13.9.9). Section 13.10 lists the invariants in transcendence degree 4 (Lemma 13.10.1), gives the table of the cells with the status and the source of each row, proves Theorem 13.1.7 from the table (Theorem 13.10.2), states the part with no open hypothesis (Corollary 13.10.3), the step $\mathrm{G}(p)$ (Definition 13.10.5) and the result over each field (Corollary 13.10.6). Section 13.11 states kernel K2, kernel K3, $\mathrm{G}(p)$ and the patching of Layer II (Conjectures 13.11.2, 13.11.4, 13.11.7 and 13.11.11), proves that the first three are the open part of Layer I (Proposition 13.11.1), splits K3 into three parts (Proposition 13.11.5), collects what holds over each field (Proposition 13.11.8), shows that a general descent along purely inseparable extensions would give local uniformization (Proposition 13.11.9), and says where each known method stops. No open statement is proved.
+
+### Changed
+
+- Volume 9, Section 3.43: the remark after Lemma 3.43.5 now says that $R'$ is a subring of $R_\mathfrak{p}$, with the reason, and the introduction of the section points to Sections 13.10 and 13.11. Section 2.7 points to Section 13.10 after the table of the cells. The introduction of Chapter 13 has paragraphs on Sections 13.9 to 13.11.
+
 ## [0.9.6] - 2026-12-03
 
 ### Added
