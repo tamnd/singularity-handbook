@@ -155,11 +155,11 @@ Status: a result of this project. It had no check by a reader of the project who
 
 ### What this section does not prove
 
-- B13 in the characteristic $0$ needs `T1CompleteCase.MonomialAlgebraicallyMaximal 0 r`, which is not proved. This section does not cover that case, and Remark 5.17.9 is only for a prime $p$.
+- B13 in the characteristic $0$ needs `T1CompleteCase.MonomialAlgebraicallyMaximal 0 r`. This section does not prove it, and Section 5.19 does. This section does not cover that case, and Remark 5.17.9 is only for a prime $p$.
 - It does not prove part 1 of Lemma 5.13.7 without a valuation as in part 2 (Remark 5.17.7, part 2). It does not prove the flatness statements of the first proof of Lemma 5.13.7.
 - The planned module T2Proof was not in main when this section was written. Section 5.18 describes it (#698).
 - No reader outside the project has checked the proofs of this section or the Lean proofs that it describes. The proof of Theorem 5.1.1 is not published, and it is not in a journal.
-- For a prime $p$ the Lean statements of Target T2 are proved in Lean as a result of this project (Section 5.18, #698). The characteristic $0$ is open, and Target T2 as a whole is not solved. The open problem is not solved.
+- For a prime $p$ the Lean statements of Target T2 are proved in Lean as a result of this project (Section 5.18, #698). Section 5.19 treats the characteristic $0$. No reader outside the project has checked these results. The open problem is not solved.
 
 ### Status
 

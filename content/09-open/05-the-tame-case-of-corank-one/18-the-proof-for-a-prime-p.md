@@ -145,14 +145,14 @@ The module only puts merged results together. The command `#print axioms` for th
 
 ### What this section does not prove
 
-- It does not treat the characteristic $0$. Theorem 5.1.1 assumes $p > 0$, but the Lean statements also have the case $p = 0$, and Lean does not prove `LocalUniformizationTameCorankOne 0 m` or `PropertyMTameCorankOne 0 m`. Six fields of `T2Assembly.T2Hypotheses 0 m` are not proved in Lean: B3, B5, B7, B9, B10 and B13. B0 for $p = 0$ is not proved in Lean either. Each of these gaps reduces to one fact, (M1) of Section 3.55 in the characteristic $0$: the algebraic maximality of the henselian Hahn model base with the residue characteristic $0$. For B13 this is the statement `T1CompleteCase.MonomialAlgebraicallyMaximal 0 m`. Work on this fact is in progress, and it is not done. In the characteristic $0$, local uniformization itself is a theorem of Zariski. The open part is the Lean proof of these statements.
+- It does not treat the characteristic $0$, and Section 5.19 does. Theorem 5.1.1 assumes $p > 0$, but the Lean statements also have the case $p = 0$, and the modules of this section do not prove `LocalUniformizationTameCorankOne 0 m` or `PropertyMTameCorankOne 0 m`. With the modules of this section alone, six fields of `T2Assembly.T2Hypotheses 0 m` are not proved in Lean: B3, B5, B7, B9, B10 and B13. B0 for $p = 0$ is not proved in Lean either. Each of these gaps reduces to one fact, (M1) of Section 3.55 in the characteristic $0$: the algebraic maximality of the henselian Hahn model base with the residue characteristic $0$. For B13 this is the statement `T1CompleteCase.MonomialAlgebraicallyMaximal 0 m`. Section 5.19 proves this fact, the six fields and the two Lean statements for $p = 0$. In the characteristic $0$, local uniformization itself is a theorem of Zariski.
 - No reader outside the project has checked the proofs that this section cites, the Lean proofs, or the translation of the Lean statements into the language of this section.
 - The proof is not published, and it is not in a journal.
 - It does not treat Target T3, the wild case $\dim_{\mathbb{F}_p}G/pG < m$ of corank one. Target T3 is open, and it is the real open part of the problem. So kernel K2 (Conjecture 2.7.11) stays open, and the open problem is not solved.
 
 ### Status
 
-This section reports the Lean project with the module `T2Proof` of #698. Lemma 5.18.1 and Proposition 5.18.2, part 1, are results of this project, and they follow the Lean proofs. Proposition 5.18.2, part 2, is Lemma 3.45.6. Remark 5.18.4 is elementary. For a prime $p$, the Lean statements of Target T2 are proved in Lean as a result of this project. A reader outside the project has not checked them. The characteristic $0$ is open in Lean. Target T3 is open.
+This section reports the Lean project with the module `T2Proof` of #698. Lemma 5.18.1 and Proposition 5.18.2, part 1, are results of this project, and they follow the Lean proofs. Proposition 5.18.2, part 2, is Lemma 3.45.6. Remark 5.18.4 is elementary. For a prime $p$, the Lean statements of Target T2 are proved in Lean as a result of this project. A reader outside the project has not checked them. Section 5.19 treats the characteristic $0$. Target T3 is open.
 
 ### Notes and references
 
