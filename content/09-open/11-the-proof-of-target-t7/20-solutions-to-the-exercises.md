@@ -8,7 +8,7 @@ reviewed_by: []
 ---
 ## Solutions to the exercises
 
-This section gives full solutions to the exercises of Sections 11.1 to 11.9. The solution to Exercise $j$ of Section 11.$N$ is called the solution to Exercise 11.$N$.$j$. Each solution uses the statements of the chapter, the statements of other chapters and volumes that it cites by number, and the standard facts that the chapter quotes. The solution to Exercise 11.3.4 proves a corrected form of the exercise. The last conclusion of that exercise does not follow from its two formulas when $p$ is odd, and the solution says what does follow.
+This section gives full solutions to the exercises of Sections 11.1 to 11.9. The solution to Exercise $j$ of Section 11.$N$ is called the solution to Exercise 11.$N$.$j$. Each solution uses the statements of the chapter, the statements of other chapters and volumes that it cites by number, and the standard facts that the chapter quotes.
 
 ### Exercises of Section 11.1
 
@@ -110,9 +110,7 @@ So $A(u^p)$ is not bounded, and $\delta(u^p) = \infty$. Each element of $A(u^p)$
 
 The step $M_1'/K_0$. Here $M_1' = K_0(u)$ with $[M_1' : K_0] = p$, so $u \notin K_0$, and as above $a = u^p \in K_0 \setminus K_0^p$. Each $g_j$ lies in $K_0$, and the same computation gives $v(u^p - g_j^p) \ge p^2j$. So $\delta(u^p) = \infty$, and the step is in case D. Both results agree with Corollary 11.3.8, because both steps have $e = 1$ by Example 11.2.11. $\square$
 
-**Solution to Exercise 11.3.4.** The two formulas and the invariance of the case under $a \mapsto c^pa + b^p$ hold. The conclusion that the case depends only on the field $E(a^{1/p})$ follows from them only for $p = 2$. For $p$ odd there are generators of the same field that are not of the form $c^pa + b^p$. We prove this corrected statement.
-
-*Corrected statement.* Let $c \in E^\times$ and $b \in E$. Then $A(ac^p) = A(a) + p\,v(c)$ and $A(a + b^p) = A(a)$. So the step is in case R for $a$ if and only if it is in case R for $c^pa + b^p$, and both elements give the same field. For $p = 2$ each $a'$ with $E(a'^{1/2}) = E(a^{1/2})$ has this form, so the case depends only on the field. For $p$ odd the element $a' = a^2$ gives the same field and does not have this form. The general fact that the case depends only on the field is Theorem 11.3.6, part 3.
+**Solution to Exercise 11.3.4.** We prove the two formulas and the invariance of the case. For $p = 2$ we also show that the formulas alone give the fact that the case depends only on the field. For $p$ odd this does not follow from the formulas, because the element $a' = a^2$ gives the same field and is not of the form $c^pa + b^p$. For each $p$ the fact is Theorem 11.3.6, part 3.
 
 *Proof.* The elements $ac^p$ and $a + b^p$ do not lie in $E^p$, because $a$ does not. The map $h \mapsto hc$ is a bijection of $E$, because $c \ne 0$. We have $v(ac^p - (hc)^p) = v(c^p(a - h^p)) = p\,v(c) + v(a - h^p)$. So $A(ac^p) = A(a) + p\,v(c)$. The map $h \mapsto h + b$ is a bijection of $E$, and $(h + b)^p = h^p + b^p$ in characteristic $p$. So $v(a + b^p - (h + b)^p) = v(a - h^p)$, and $A(a + b^p) = A(a)$. Combining the two, $A(c^pa + b^p) = A(a) + p\,v(c)$. Since $p\,v(c) \in p\Gamma$, the set $A(c^pa + b^p)$ lies in $p\Gamma$ if and only if $A(a)$ does. By Lemma 11.3.3, part 3, the two steps are in the same case. The element $c\theta + b$ is a $p$-th root of $c^pa + b^p$, and $E(c\theta + b) = E(\theta)$, because $c \ne 0$.
 
