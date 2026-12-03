@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.9.1] - 2026-12-03
+
 ### Added
 
 - Volume 9, Chapter 7 (The proof of Target T3): a new chapter that writes the main line of the proof of Target T3 for students. Section 7.1 gives the Setting, the invariants $s$ and $d$, the conditional main theorem (Theorem 7.1.3: HR when $d \le m$, HR from (UP) when $d = m + 1$, and the converse), Corollary 7.1.5, a table of each input with its status, and the plan. Section 7.2 gives the completion and its $p$-degree with complete proofs: the bounds $s \le d \le m + 1$ (Lemma 7.2.3), the $p$-degree in a completed perfect closure (Theorem 7.2.9), a form of the theorem of Ax, Sen and Tate (Proposition 7.2.11), the analytic bound and the $p$-degree (Theorem 7.2.15), Corollaries 7.2.16 and 7.2.18, examples for $m = 1$ and exercises with hints. It closes three gaps in the proofs of Section 6.8 (Remarks 7.2.17 and 7.2.19 and the proof of Proposition 7.2.11). (UP) and Target T3 stay open for $m \ge 3$. These are results of this project with no outside reader.
