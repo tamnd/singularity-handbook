@@ -4,6 +4,9 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Changed
+
+- Volume 9, Sections 11.3, 11.4, 11.10 and 11.12 and the introduction of Chapter 11: the Lean lines and the Lean status now follow tamnd/singularity-lean#748 and #741. Theorem 11.3.6 is in Lean in all four parts, and Lemma 11.3.7 is in Lean inside an algebraically closed field with the henselization built in it. Corollary 11.3.8 is not in Lean. Lemma 11.4.5 and Propositions 11.4.6 and 11.4.7 are in Lean for each ring with a family of coordinates, and so for k[x] and its localizations. For a general regular local ring the p-basis is the open Prop `Singularity.RegularParametersArePBasis`. The mathematics does not change.
 ### Added
 
 - Volume 9, Chapter 9 (The proof of Target T5): Section 9.14 (The Artin-Schreier normal form of discontinuity). Discontinuity of $\partial_1$ is the unboundedness of $\nu(t_1 - R(t_1^p))$ for the normal forms $X\,C(X^p) - A(X^p)$ (Lemma 9.14.1). Their Newton polygon at $t_1$ splits the closest clusters into those that give Krasner approximants and those of size $pi$ with a radius in $\frac{1}{pi}\Gamma$ (Theorem 9.14.3, Corollary 9.14.4), with a residual polynomial and a contraction criterion (Proposition 9.14.5, Corollary 9.14.6). Approximants of bounded degree stay at a bounded distance (Lemma 9.14.9, Corollary 9.14.10). The closest discs can be nested, but their radii lie in $\mathbb{Q} \otimes \Gamma$ (Lemma 9.14.11, Remark 9.14.12). Discontinuity is the largest possible module of Kähler differentials (Lemma 9.14.13), and Krasner approximability is a condition on key polynomials (Theorem 9.14.16). Two worked examples, exercises and a local question with a strategy (Question 9.14.19). Nothing is in Lean.

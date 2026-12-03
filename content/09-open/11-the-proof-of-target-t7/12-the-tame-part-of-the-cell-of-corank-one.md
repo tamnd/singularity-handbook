@@ -102,7 +102,7 @@ This statement is not in Lean.
 | Input | Used in | Standing |
 |---|---|---|
 | Lemma 11.8.1, Corollary 11.2.7, Lemma 11.9.1 | Lemma 11.12.1, Theorem 11.12.2, part 3, Corollary 11.12.3 | proved in this handbook |
-| Lemma 11.3.1, Lemma 11.3.3, Theorem 11.3.6 | Lemma 11.12.1, part 3, Proposition 11.12.7, examples | classical, with a proof in this handbook; Theorem 11.3.6, part 1, is in Lean |
+| Lemma 11.3.1, Lemma 11.3.3, Theorem 11.3.6 | Lemma 11.12.1, part 3, Proposition 11.12.7, examples | classical, with a proof in this handbook; Theorem 11.3.6 is in Lean in all four parts (tamnd/singularity-lean#748) |
 | Lemma 3.45.6 | step (vi) of Theorem 5.1.1 | proved in this handbook, and in Lean as `Singularity.hasLocalUniformization_of_hasPropertyM` |
 | Theorem 5.1.1 | Theorem 11.12.2, part 1 | a result of this project with a complete written proof; no outside reading; a claim by its Status |
 | Lemma 3.50.6 | Theorem 11.12.2, parts 1 and 2, Proposition 11.12.7 | a result of this project with [Ful93, Section 2.6]; read inside the project |

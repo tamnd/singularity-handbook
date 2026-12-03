@@ -28,7 +28,7 @@ To prove it, let $U$ be a third variable. We expand $g(X + T + U)$ in two ways. 
 2. The function $w(y) = v(y^p)/p$ is a valuation of $E'$ that extends $v$, and it is the only valuation of $E'$ that extends $v$. Its values lie in $\frac{1}{p}\Gamma \cup \{\infty\}$, so it has rank one.
 3. For each $h \in E$ we have $p\,w(\theta - h) = v(a - h^p)$, and this number is finite.
 
-Lean: `Singularity.finrank_adjoin_eq_of_pow` (part 1), `Singularity.valuation_eq_of_adjoin_eq_top` (part 2, the uniqueness), `Singularity.existsUnique_valuationSubring_comap_eq` (part 2, the existence and the uniqueness of the valuation ring) and `Singularity.valuation_sub_algebraMap_pow` (part 3)
+Lean: `Singularity.finrank_adjoin_eq_of_pow` and `Singularity.relfinrank_adjoin_eq_of_pow_eq` (part 1; the second is the degree $[E' : E] = p$ for a subfield $E$ of a field $\Omega$ and $\theta \in \Omega$), `Singularity.valuation_eq_of_adjoin_eq_top` (part 2, the uniqueness), `Singularity.existsUnique_valuationSubring_comap_eq` (part 2, the existence and the uniqueness of the valuation ring) and `Singularity.valuation_sub_algebraMap_pow` (part 3)
 
 Status: classical. It is Volume 5, Lemma 4.6.1. We give the proof.
 
@@ -77,7 +77,7 @@ Part 3 gives a practical test. To show case R, it is enough to find one $h$ with
 1. $E'w = Ev$, so $f(E'/E) = 1$.
 2. $\Gamma \subseteq \Gamma_w \subseteq \frac{1}{p}\Gamma$, and $e(E'/E)$ is $1$ or $p$.
 
-Lean: `Singularity.exists_valuation_sub_lt_one_of_mem_adjoin` (part 1, in an elementary form) and `Singularity.relIndex_valueGroup_eq_one_or_eq` (part 2)
+Lean: `Singularity.exists_valuation_sub_lt_one_of_mem_adjoin` (part 1, in an elementary form), `Singularity.residueDegree_adjoin_eq_one` (part 1, $f(E'/E) = 1$, with no rank hypothesis), `Singularity.relIndex_valueGroup_eq_one_or_eq` (part 2) and `Singularity.ramificationIndex_adjoin_eq_one_or_eq` (part 2, $e(E'/E)$ is $1$ or $p$, with the hypotheses of Theorem 11.3.6, part 3, in Lean)
 
 Status: classical. It is Volume 5, Lemma 4.6.4. We give the proof.
 
@@ -123,9 +123,9 @@ We call $i_g$ the *dominant index* of $g$ along $(h_j)$. The polynomial $g$ is *
 3. The step is in case R if and only if $E'/E$ is not immediate. In case R, $e(E'/E) = p$ and $f(E'/E) = 1$. So the case depends only on the valued field extension $E'/E$, and not on the choice of the element $a$ with $E' = E(a^{1/p})$.
 4. Assume that $(E, v)$ is henselian and that the step is in case D. Then the defect $d(E'/E) = [E' : E]/(e(E'/E)f(E'/E))$ of Volume 3, Definition 3.2.1, is $p$.
 
-Lean: `Singularity.valuation_sub_pow_ne_of_isLeast` and `Singularity.relIndex_valueGroup_eq_of_isLeast` (part 1)
+Lean: `Singularity.valuation_sub_pow_ne_of_isLeast`, `Singularity.relIndex_valueGroup_eq_of_isLeast` and `Singularity.ramificationIndex_adjoin_eq_of_hasBestPthPowerApproximation` (part 1; the last one gives $e(E'/E) = p$ and $f(E'/E) = 1$), `Singularity.isImmediate_adjoin_of_not_hasBestPthPowerApproximation` and `Singularity.valueGroup_adjoin_eq_of_not_hasBestPthPowerApproximation` (part 2), `Singularity.hasBestPthPowerApproximation_iff_not_immediate`, `Singularity.hasBestPthPowerApproximation_iff_ramificationIndex_adjoin_eq` and `Singularity.hasBestPthPowerApproximation_iff_of_adjoin_eq` (part 3; the last one says that the case does not depend on the choice of $a$), and `Singularity.defect_adjoin_eq_of_not_hasBestPthPowerApproximation` (part 4). These are in the module `Singularity.Valuation.T7TwoCases` (tamnd/singularity-lean#748).
 
-For parts 2, 3 and 4: this statement is not in Lean. The Lean library has statements close to parts 2 and 3 in an elementary form, with the hypothesis of rank one in the form `MulArchimedean`: `Singularity.range_eq_of_not_exists` and `Singularity.exists_valuation_sub_lt_one_of_not_exists` for part 2, and `Singularity.relIndex_valueGroup_eq_iff_exists` and `Singularity.relIndex_valueGroup_eq_one_of_not_exists` for part 3. They are not linked to this theorem yet. Part 4 needs henselian fields and the defect. The Lean project defines the defect (`Singularity.Valuation.defect`), but part 4 is not stated with it.
+The Lean form has other hypotheses than the setting. The fields $E$ and $E' = E(\theta)$ are subfields of one field $\Omega$ of characteristic $p$ with a valuation ring $V$, and $\theta \in \Omega$. The valuations $v$ and $w$ are the restrictions of the valuation of $V$, and $e$, $f$ and the defect are `Singularity.Valuation.ramificationIndex`, `Singularity.Valuation.residueDegree` and `Singularity.Valuation.defect`. Rank one is the hypothesis `MulArchimedean` on the value group of $V$. The perfect residue field is the hypothesis `hres`: for each $u \in E$ with $v(u) \ge 0$ there is $r \in E$ with $v(r) \ge 0$ and $v(u - r^p) > 0$. Part 1 uses `hres` and no rank hypothesis. Part 2 uses the rank hypothesis and not `hres`. Part 3 uses both. Part 4 uses the rank hypothesis and not `hres`, and it has no hypothesis that $(E, v)$ is henselian: the Lean defect is the number $[E' : E]/(e(E'/E)f(E'/E))$ for each field $E$. The older forms `Singularity.range_eq_of_not_exists`, `Singularity.exists_valuation_sub_lt_one_of_not_exists`, `Singularity.relIndex_valueGroup_eq_iff_exists` and `Singularity.relIndex_valueGroup_eq_one_of_not_exists` state parts 2 and 3 in an elementary form, for the ring $E[\theta]$ with a valuation $w$ that extends $v$.
 
 Status: classical. It is Theorem 2.8.6, that is, Volume 5, Theorem 4.6.6, and Corollary 4.6.7. It follows from the theory of pseudo Cauchy sequences of Kaplansky [Kap42] and the theory of defect extensions of Kuhlmann [Kuh-book], [Kuh10b]. We give a complete proof, and we do not claim that it is new.
 
@@ -171,7 +171,9 @@ Theorem 11.3.6, part 4, needs a henselian field. The fields of a tower of Propos
 
 **Lemma 11.3.7 (case D over the henselization).** In the setting, assume that the step is in case D. Let $(E^h, v^h)$ be a henselization of $(E, v)$, and take $\theta$ in an algebraic closure of $E^h$. Then $a \notin (E^h)^p$, the number $\sup\{v^h(a - g^p) : g \in E^h\}$ is not a maximum, the extension $E^h(\theta)/E^h$ is immediate of degree $p$, and its defect is $p$.
 
-This statement is not in Lean.
+Lean: `Singularity.mem_of_mem_henselization_of_pow_mem` (Step 1), `Singularity.not_hasBestPthPowerApproximation_henselization` (the sup is not a maximum, Steps 1 to 3) and `Singularity.defect_henselization_adjoin_eq` (the lemma: $a \notin (E^h)^p$, the degree $p$, $e = f = 1$ and the defect $p$), in the module `Singularity.Valuation.T7TwoCases` (tamnd/singularity-lean#748). Step 2 is `Singularity.exists_valuation_sub_lt_of_mem_henselization`.
+
+The Lean form is narrower than the lemma. It does not take an abstract henselization. It takes an algebraically closed field $\Omega$ of characteristic $p$, a valuation ring $W$ of $\Omega$ whose value group is archimedean (`MulArchimedean`), and a field $E$ that is an intermediate field of $\Omega/k$ for a field $k$, with the restriction of the valuation of $W$. The henselization $E^h$ is the field `Singularity.henselization` built inside $\Omega$, and $\theta \in \Omega$. The algebraically closed field $\Omega$ is needed because `Singularity.henselization` is built inside such a field. The Lean form does not use the perfect residue field.
 
 Status: a result of this project. It is Lemma 2.8.7. The proof is new, and it is not yet in a journal. The statement is elementary, and we do not claim that it is new.
 
@@ -191,7 +193,7 @@ Step 4 (the defect). By (H1) the field $(E^h, v^h)$ has the value group $\Gamma$
 
 **Corollary 11.3.8 (the cases along the tower).** Let $(F, \nu) \in \mathcal{C}(n, k)$, and let $K_0 = M_0 \subsetneq \dots \subsetneq M_r = F$ be a tower of Proposition 11.1.6, with $M_i = M_{i-1}(b_i)$ and $a_i = b_i^p$. For each $i$, the step $M_i/M_{i-1}$ is in case R if and only if $e_i = (\Gamma_{M_i} : \Gamma_{M_{i-1}}) = p$, and it is in case D if and only if $e_i = 1$. The number of the steps in case R is $\log_p(\Gamma_F : \Gamma_{K_0})$, and the number of the steps in case D is $\log_p[F : K_0] - \log_p(\Gamma_F : \Gamma_{K_0})$. Over the henselization of $M_{i-1}$, each step in case D has the defect $p$.
 
-This statement is not in Lean.
+This statement is not in Lean. Its claims on one step are in Lean with the hypotheses of the Lean forms of Theorem 11.3.6 and Lemma 11.3.7: `Singularity.hasBestPthPowerApproximation_iff_ramificationIndex_adjoin_eq` for the case of the step, and `Singularity.defect_henselization_adjoin_eq` for the defect over the henselization. The tower and the count of the steps are not in Lean.
 
 Status: proved in this handbook. It is the last sentence of the part "The two cases of one step" of Section 2.8.
 
@@ -229,8 +231,8 @@ Let $a = u$. The field $K = k(t, u, x_2, x_3)$ is a rational function field in f
 
 ### Status
 
-- Lemmas 11.3.1, 11.3.3, 11.3.4 and 11.3.5 and Theorem 11.3.6 are classical, and we prove them in full. They are Volume 5, Lemmas 4.6.1 to 4.6.5, Theorem 4.6.6 and Corollary 4.6.7. Part 1 of Theorem 11.3.6 is in Lean. Parts 2 to 4 are not in Lean in this form.
-- Lemma 11.3.7 is Lemma 2.8.7, and Corollary 11.3.8 is the last sentence of the part on the two cases of Section 2.8. Both are proved in full from the quoted facts on the henselization. They are not in Lean.
+- Lemmas 11.3.1, 11.3.3, 11.3.4 and 11.3.5 and Theorem 11.3.6 are classical, and we prove them in full. They are Volume 5, Lemmas 4.6.1 to 4.6.5, Theorem 4.6.6 and Corollary 4.6.7. Theorem 11.3.6 is in Lean in all four parts (tamnd/singularity-lean#748), for subfields of a field $\Omega$ whose valuation has an archimedean value group. Part 4 is in Lean with no hypothesis that $E$ is henselian. Lemma 11.3.1, part 1, and Lemma 11.3.4 are in Lean in the same frame.
+- Lemma 11.3.7 is Lemma 2.8.7, and Corollary 11.3.8 is the last sentence of the part on the two cases of Section 2.8. Both are proved in full from the quoted facts on the henselization. Lemma 11.3.7 is in Lean for a field inside an algebraically closed field $\Omega$ whose valuation has an archimedean value group, with the henselization built inside $\Omega$ (#748). Corollary 11.3.8 is not in Lean.
 - Definition 11.3.2 is a definition. Case R is `Singularity.HasBestPthPowerApproximation` in Lean.
 - Examples 11.3.9 and 11.3.10 are elementary. Example 11.3.10 uses Theorem 11.2.10.
 
