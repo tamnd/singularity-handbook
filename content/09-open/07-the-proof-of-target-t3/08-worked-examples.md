@@ -206,7 +206,67 @@ This statement is not in Lean.
 
 ### A field that is not rational, with d at most m
 
-(to be written)
+For a rational function field $k(x, t)$ in the Setting, HR holds with $(x, t)$ itself. So HR is a statement about fields that are not rational. We now build such a field with $m = 1$ and $d = 0$, and we compute the coordinates that Theorem 7.3.12 gives. The field is an Artin-Schreier extension of the field $E$ of Example 7.2.6.
+
+**Example 7.8.8 (an Artin-Schreier extension that is not rational).** Let $q \ge 2$ be an integer prime to $p$, and put
+
+$$w = \sum_{n \ge 1}x^{-q/p^n} \in H, \qquad F = E(w) = k(x, u, w),$$
+
+where $E = k(x, u)$ is the field of Example 7.2.6. Give $F$ the valuation of $H$.
+
+1. $w^p - w = x^{-q}$, and $w \notin P$. So $w \notin E$, and $[F : E] = p$.
+2. $F$ is in the Setting with $m = 1$, and $\Gamma_F = \mathbb{Z}[1/p]$. So $F | E$ is immediate.
+3. $\hat F = P(w)$. It is perfect, so $(s, d) = (0, 0)$.
+4. $F$ does not embed in $E^h$ over $E$, respecting the valuations.
+5. $F$ is not a rational function field over $k$.
+
+Part 5 is not used in any proof below. It only shows that HR($F$) is not trivial.
+
+Status: elementary, from Example 7.2.6 and Lemma 6.10.1. New in this text, with no check by a second person. Part 5 uses the theorem of Riemann and Roch [Har, Chapter IV, Section 1] and Lüroth's theorem [Har, Chapter IV, Section 2].
+
+This statement is not in Lean.
+
+*Proof.* (1) The support $\{-q/p^n : n \ge 1\}$ is an increasing sequence, so it is well ordered, and $w \in H$. The Frobenius map acts termwise, so $w^p = \sum_{n \ge 1}x^{-q/p^{n-1}} = x^{-q} + w$. The support of $w$ has infinitely many points below $0$. By the description of $P$ in the conventions, $w \notin P$. Since $E \subseteq P$, we get $w \notin E$. The roots of $X^p - X - x^{-q}$ are $w + i$ with $i \in \mathbb{F}_p$. If the polynomial had a monic factor of degree $r$ over $E$ with $0 < r < p$, the sum of its roots $rw + i'$ would lie in $E$, and $w \in E$. So the polynomial is irreducible over $E$, and $[F : E] = p$.
+
+(2) The element $w$ is algebraic over $k(x)$, so $\operatorname{trdeg}_kF = 2$. The valuation is real, trivial on $k$, and the residue field is $k$, because $k \subseteq F \subseteq H$. The value group satisfies $\mathbb{Z}[1/p] = \Gamma_E \subseteq \Gamma_F$, with $e = [\Gamma_F : \Gamma_E] \le [F : E] = p$ by the fundamental inequality. If $e = p$, then $p\Gamma_F \subseteq \Gamma_E$, so $\Gamma_F \subseteq p^{-1}\mathbb{Z}[1/p] = \mathbb{Z}[1/p]$, and $e = 1$. So $e = 1$ in each case, and $\Gamma_F = \mathbb{Z}[1/p]$ has the rational rank $1$.
+
+(3) The field $P(w)$ is finite over the complete field $P$, so it is complete (F1), and it contains $F$. So $\hat F \subseteq P(w)$. Conversely $\hat F \supseteq \hat E = P$ and $w \in \hat F$. So $\hat F = P(w)$. The extension $P(w) | P$ is separable, because $X^p - X - x^{-q}$ has the derivative $-1$. A finite separable extension of a perfect field is perfect. So $d = 0$, and $s \le d$ by Lemma 7.2.3, so $s = 0$.
+
+(4) The field $P$ is complete, so it is henselian (F2), and $E^h$ embeds in $P$ over $E$ by (H1). An embedding of $F$ in $E^h$ over $E$ would send $w$ to a root of $X^p - X - x^{-q}$ in $P$. The roots in an algebraic closure of $H$ are the elements $w + i$ of $H$, and none of them lies in $P$, by part 1. So there is no such embedding.
+
+(5) Put $z = x^{-1}$ and $K_1 = k(x, w) = k(z, w)$. Then $w^p - w = z^q$, and $u$ is transcendental over $K_1$, so $F = K_1(u)$. First, $K_1$ is not rational. The ring $k[z, W]/(W^p - W - z^q)$ is regular by the Jacobian criterion, since the partial derivative in $W$ is $-1$. So it is the integral closure of $k[z]$ in $K_1$. Over the place $z = \infty$ of $k(z)$, a place of $K_1$ with $v(z) < 0$ has $pv(w) = qv(z)$, and $p \nmid q$, so $p \mid v(z)$. So there is exactly one such place $P_\infty$, with $v_\infty(z) = -p$ and $v_\infty(w) = -q$. The elements $z^aw^b$ with $a \ge 0$ and $0 \le b \le p - 1$ are a basis of $k[z, w]$ over $k$, and they have the pole orders $pa + qb$ at $P_\infty$. These numbers are pairwise different, because $p \nmid q$. So each nonconstant function with poles only at $P_\infty$ has a pole order in $\{pa + qb\} \setminus \{0\}$, whose least element is $\min(p, q) \ge 2$. If $K_1$ had the genus $0$, the theorem of Riemann and Roch would give a function with a simple pole at $P_\infty$ and no other pole. So the genus is positive, and $K_1$ is not rational. Second, assume $F = k(s_1, s_2)$. Then $z$ and $w$ are rational functions of $s_1, s_2$, and $z$ is not constant. For a general line $s_1 = \alpha + \beta s$, $s_2 = \gamma + \delta s$ with $\alpha, \beta, \gamma, \delta \in k$, the restrictions $z(s)$ and $w(s)$ are defined, $z(s)$ is not constant, and $w(s)^p - w(s) = z(s)^q$. The map $k[z, w] \to k(s)$ is then injective, because its kernel is a prime ideal of a ring of dimension $1$, and a nonzero kernel would make $z(s)$ constant. So $K_1$ embeds in $k(s)$, and Lüroth's theorem gives that $K_1$ is rational. This contradicts the first step. $\square$
+
+The value $q = 1$ is excluded for a reason. For $q = 1$ the curve $w^p - w = z$ is rational, with $K_1 = k(w)$, and then $F = k(w, u)$ is rational.
+
+**Example 7.8.9 (the coordinates of Theorem 7.3.12).** Let $F = k(x, u, w)$ be as in Example 7.8.8, and let $\lambda \in k$. Put $t' = w + \lambda u$ and $E' = k(x, t')$.
+
+1. $(x, u)$ is a $p$-basis of $F$, and $\hat F \subseteq C_x$. So Theorem 7.3.12 applies with $x$, $t = u$ and $a = w$.
+2. Let $\lambda \ne 0$. Then $t'$ is transcendental over $k(x)$, $E'$ is dense in $F$, and $F = E'(v)$ with $v = \lambda u$ and
+$$v^p - v = t'^p - t' - x^{-q}.$$
+So $F | E'$ is an Artin-Schreier extension of degree $p$, and $F \subseteq E'^h$. HR($F$) holds with the coordinates $(x, t')$.
+3. For $\lambda = 0$ the element $t' = w$ is algebraic over $k(x)$, and the conclusion fails. So the finite set of exceptions in Theorem 7.3.12 is $\{0\}$ here.
+
+This illustrates Theorem 7.3.12, Proposition 7.3.7 with $B = \emptyset$, and Lemma 7.5.7.
+
+Status: elementary, from Example 7.8.8. New in this text, with no check by a second person.
+
+This statement is not in Lean.
+
+*Proof.* (1) The family $(x, u)$ is a $p$-basis of $E$ by (F3), so $E \subseteq E^p(x, u) \subseteq F^p(x, u)$. Also $w = w^p - x^{-q} \in F^p(x)$. So $F = F^p(x, u)$. Since $[F : F^p] = p^2$ for a function field of transcendence degree $2$ over the perfect field $k$, the pair $(x, u)$ is a $p$-basis, and $x$ is $p$-independent in $F$. The field $\hat F$ is perfect by Example 7.8.8, part 3, so Proposition 7.3.7 with $B = \emptyset$ gives $\hat F \subseteq C_x$. And $F = k(x, u, w)$.
+
+(2) Density. From $w^p = w + x^{-q}$ we get, by induction on $N$,
+
+$$w^{p^N} = w + \sum_{j=0}^{N-1}x^{-qp^j}, \qquad t' - t'^{p^N} + \sum_{j=0}^{N-1}x^{-qp^j} = \lambda u - \lambda^{p^N}u^{p^N}.$$
+
+The left side lies in $E'$, and $\nu(u^{p^N}) = p^N(1 - 1/p) \to \infty$. So $\lambda u$ is a limit of elements of $E'$. Since $\lambda \ne 0$, $u$ lies in the closure of $E'$, and so does $w = t' - \lambda u$. The closure of $E'$ in $\hat F$ is a field that contains $x$, $u$ and $w$. So $E'$ is dense in $F$.
+
+Transcendence. If $t'$ were algebraic over $k(x)$, then $k((x))(t')$ would be finite over the complete field $k((x))$, so complete by (F1), and it would contain the closure of $E'$, which contains $F$. Then $\Gamma_F = \mathbb{Z}[1/p]$ would contain $\mathbb{Z}$ with a finite index, by (F4). This is false. So $E'$ is a rational function field in $x$ and $t'$.
+
+The equation. We have $t'^p - t' = (w^p - w) + \lambda^pu^p - \lambda u = x^{-q} + v^p - v$. So $v$ is a root of the separable polynomial $V^p - V - (t'^p - t' - x^{-q})$ over $E'$, and $w = t' - v$. So $F = E'(v)$. An Artin-Schreier polynomial is irreducible or splits into linear factors over $E'$. It does not split, because $F$ is not rational (Example 7.8.8, part 5) and $E'$ is. So $[F : E'] = p$. Lemma 7.5.7 gives $F \subseteq E'^h$, since $F | E'$ is separable and $E'$ is dense in $F$. The value $\nu(x) = 1$ is linearly independent over $\mathbb{Q}$, so HR($F$) holds with $(x, t')$.
+
+(3) $w$ is a root of $X^p - X - x^{-q}$. $\square$
+
+The same field is an Artin-Schreier extension of two rational subfields, $E = k(x, u)$ and $E' = k(x, w + \lambda u)$. Over $E$ the generator $w$ stays at a positive distance from $E$, because $w \notin P = \hat E$, and $F \not\subseteq E^h$. Over $E'$ the extension is immediate, $E'$ is dense, and $F \subseteq E'^h$. The step from $t = u$ to $t' = w + \lambda u$ is the step of Theorem 7.3.12 that adds the missing element $a = w$ to the coordinate. Exercise 10 asks to check that the proof of part 2 does not need part 5 of Example 7.8.8 if one only wants $F \subseteq E'^h$.
 
 ### M and local uniformization from end to end
 
