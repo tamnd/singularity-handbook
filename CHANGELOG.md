@@ -6,6 +6,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ### Added
 
+- Volume 9, Section 11.13 and Section 11.20: a referee check of Section 11.13 and full solutions to its five exercises. The check found no gap in the proof of Theorem 11.13.8. It completes the proof of Proposition 11.13.11, part 1, replaces an unproved claim after it, completes the direct checks of Examples 11.13.14 and 11.13.16, and adds the missing hypothesis $u_1 \in A_1$ to Exercise 11.13.2.
 - Volume 9, Section 11.13 (The monomial Jacobian statement beyond dimension 2): proves the monomial Jacobian statement for each pair with transcendence defect 0, in each dimension, so in the cell 2 and for these pairs in dimension 3, through monomial rings and charts of the lattice lemma. It reduces the case of positive transcendence defect to one model, shows why the method fails there, and states the open cases as problems.
 
 ## [0.10.1] - 2026-12-03

@@ -8,7 +8,7 @@ reviewed_by: []
 ---
 ## Solutions to the exercises
 
-This section gives full solutions to the exercises of Sections 11.1 to 11.12. The solution to Exercise $j$ of Section 11.$N$ is called the solution to Exercise 11.$N$.$j$. Each solution uses the statements of the chapter, the statements of other chapters and volumes that it cites by number, and the standard facts that the chapter quotes.
+This section gives full solutions to the exercises of Sections 11.1 to 11.13. The solution to Exercise $j$ of Section 11.$N$ is called the solution to Exercise 11.$N$.$j$. Each solution uses the statements of the chapter, the statements of other chapters and volumes that it cites by number, and the standard facts that the chapter quotes.
 
 ### Exercises of Section 11.1
 
@@ -448,14 +448,45 @@ So "a good ring gives M" is needed in Proposition 11.8.3 for both of its uses, i
 
 By Lemma 11.12.1, part 1, the proof of Theorem 5.1.1 applies to $K$ and to $K'$. For each of these fields, steps (i) to (iii) choose $x$, the homomorphism $\varphi$, the base $B$ and the element $t$, and they define $\lambda = \operatorname{dist}(t, B)$. These are the data of the setting of Section 5.8. Step (iv) is the case $\lambda = \infty$, and step (v) is the case $\lambda < \infty$. By Theorem 5.8.6, conditions 1 and 5 are equivalent: $\lambda = \infty$ if and only if $d = m$. The same theorem shows that this does not depend on the choice of the data. So step (iv) occurs for $K$ if and only if $d(K) = m$, and it occurs for $K'$ if and only if $d(K') = m$. Since $d(K') = d(K)$, step (iv) occurs for $K'$ if and only if it occurs for $K$. In the other case $d(K) = d(K') = m + 1$, and step (v) occurs for both fields. This solution has the standing of Theorem 5.8.6, a result of this project with a written proof that no second person has checked. $\square$
 
+### Exercises of Section 11.13
+
+**Solution to Exercise 11.13.1.** In Example 11.13.15 we have $\delta_x = x\partial_x$, $\delta_y = y\partial_y$ and $\delta_z = z\partial_z$ for the coordinates $x, y, z$ of $R$, and $x = w_1^2w_2$, $y = w_1^3w_2$, $z = w_3$. So $x^3z = w_1^6w_2^3w_3$ and $y^2 = w_1^6w_2^2$. From the formulas,
+$$\varepsilon_2f = x\partial_xf + y\partial_yf = 3x^3z + 2y^2 = 3w_1^6w_2^3w_3 + 2w_1^6w_2^2 = w_1^6w_2^2(2 + 3w_2w_3),$$
+and $\varepsilon_3f = z\partial_zf = x^3z = w_1^6w_2^3w_3$. Directly in $R'$, $f = w_1^6w_2^2 + w_1^6w_2^3w_3$. So $w_2\partial_{w_2}f = 2w_1^6w_2^2 + 3w_1^6w_2^3w_3 = w_1^6w_2^2(2 + 3w_2w_3)$ and $w_3\partial_{w_3}f = w_1^6w_2^3w_3$. The two computations agree. We can also check the formulas themselves. A $k$-derivation of $M$ is fixed by its values at $x, y, z$, by Lemma 11.4.1, part 4. We have $\varepsilon_2(x) = w_2\partial_{w_2}(w_1^2w_2) = x$, $\varepsilon_2(y) = w_2\partial_{w_2}(w_1^3w_2) = y$ and $\varepsilon_2(z) = 0$. These are the values of $\delta_x + \delta_y$ at $x, y, z$. Also $\varepsilon_3(x) = \varepsilon_3(y) = 0$ and $\varepsilon_3(z) = z$, the values of $\delta_z$. $\square$
+
+**Solution to Exercise 11.13.2.** The vectors $b_1 = (1, 0)$ and $b_2 = (-1, 1)$ are the rows of a matrix with determinant $1$, so they are a basis of $\mathbb{Z}^2$. Their values are $b_1 \cdot \gamma = \gamma_1 > 0$ and $b_2 \cdot \gamma = \gamma_2 - \gamma_1 > 0$. Also $e_1 = b_1$ and $e_2 = b_1 + b_2$, so $e_1$ and $e_2$ lie in $\mathbb{N}b_1 + \mathbb{N}b_2$. So $b_1, b_2$ is a chart datum of Definition 11.13.4, with $c_{11} = 1$, $c_{12} = 0$, $c_{21} = 1$ and $c_{22} = 1$. Then $w_1 = u^{b_1} = u_1$ and $w_2 = u^{b_2} = u_2/u_1$. By Definition 11.13.4, $A' = A_1[u_1, u_2/u_1]$. Since $u_1 \in A_1$, this is $A_1[u_2/u_1]$. Also $D' = \{w_1, w_2\} = \{u_1, u_2/u_1\}$. By Lemma 11.13.5, part 4, $u_1, u_2/u_1, u_3, \dots, u_n$ is a regular system of parameters of $R'$. If also $u_2 \in A_1$, then $A'$ is the chart of the blow-up of the ideal $(u_1, u_2)A_1$ in which $u_1$ generates the pulled back ideal.
+
+The vectors $b_1 = (1, -1)$ and $b_2 = (0, 1)$ are a basis of $\mathbb{Z}^2$, and $e_1 = b_1 + b_2$ and $e_2 = b_2$ lie in their $\mathbb{N}$-span. But $b_1 \cdot \gamma = \gamma_1 - \gamma_2 < 0$, and Definition 11.13.4 asks $b_j \cdot \gamma > 0$ for each $j$. So they are not a chart datum. Indeed $w_1 = u_1/u_2$ has a negative value, so it does not lie in $\mathcal{O}_\nu$. $\square$
+
+**Solution to Exercise 11.13.3.** In Example 11.13.16, $\nu$ is the monomial valuation in $x, s, z$ with $\nu(x) = 1$, $\nu(s) = \sqrt{2}$ and $\nu(z) = \sqrt{3}$, and $y = x + s$. The two terms of $x + s$ have the distinct values $1$ and $\sqrt{2}$, so $\nu(y) = 1$. So $\min(\nu(x), \nu(y)) = 1$. With $P = Y - X$ we get $P(x, y, z) = y - x = s$, and $\nu(s) = \sqrt{2} > 1$.
+
+The leading exponent of a nonzero $g \in R$ in Lemma 11.13.3, part 4, is the only $\beta \in \mathbb{Z}^n$ with $\beta \cdot \gamma = \nu(g)$. In the system $x, y, z$ we have $\gamma = (1, 1, \sqrt{3})$. Both $e_1$ and $e_2$ have the value $1 = \nu(y)$. So no single exponent is determined by the value of $y$, and $y$ has no leading exponent in this system. The reason is that $x, y, z$ is not a monomial system: its values are linearly dependent over $\mathbb{Q}$, and Lemma 11.13.3 does not apply. The polynomial $P$ shows the effect of this, as in Proposition 11.13.11, part 1, with $\beta = e_2 - e_1$ and $c = 1$. Its two terms have the value $1$, but $\nu(P(x, y, z)) = \sqrt{2}$. So the value of an element cannot be read off a term of least value.
+
+The values $1, \sqrt{2}, \sqrt{3}$ of $x, s, z$ are a basis of the value group $\mathbb{Z} + \mathbb{Z}\sqrt{2} + \mathbb{Z}\sqrt{3}$, so $x, s, z$ is a monomial system of $R$. Here $\gamma_{\min} = 1$, and $N = 2$ satisfies $N\gamma_{\min} > \nu(y)$. The polynomial $P = X + S$ has degree less than $2$, and $y - P(x, s, z) = 0 \in \mathfrak{m}^2$. Its term of least value is $X$, with the value $1$. By Lemma 11.13.3, part 4, the leading exponent of $y$ is $e_1$, and it is the only element of $\mathbb{Z}^3$ with the value $1$. $\square$
+
+**Solution to Exercise 11.13.4.** Let $s = 0$. The field $F$ is finitely generated over $k$. Choose generators $a_1, \dots, a_m$ of $F$ over $k$. For each $j$ let $a'_j = a_j$ if $\nu(a_j) \ge 0$, and $a'_j = a_j^{-1}$ otherwise. Then $a'_j \in \mathcal{O}_\nu$, and $A = k[a'_1, \dots, a'_m]$ is an affine model of $F/k$ with $A \subseteq \mathcal{O}_\nu$, because its fraction field contains each $a_j$. Lemma 11.13.2 with $M = F$ gives an affine model $A_1 \supseteq A$ in $\mathcal{O}_\nu$ whose local ring at the center of $\nu$ is a monomial ring of $(F, \nu)$.
+
+Conversely, let $R$ be a monomial ring of $(F, \nu)$ with a monomial system $u_1, \dots, u_n$. By Definition 11.13.1 the values $\nu(u_1), \dots, \nu(u_n)$ are a basis of $\Gamma_F$ over $\mathbb{Z}$. So $\Gamma_F \cong \mathbb{Z}^n$ and $\operatorname{rr}\Gamma_F = n$. By Proposition 11.2.5, part 1, $\operatorname{rr}\Gamma_F = n - s$. So $s = 0$. This direction is also Proposition 11.13.11, part 2. The first direction has the standing of Lemma 11.13.2. $\square$
+
+**Solution to Exercise 11.13.5.** In Example 11.2.11, $F = k(t, u) \subseteq k((t))$, and $\nu$ is the order in $t$, with $\nu(t) = 1$. If $c_i = 0$ for each $i \ge 1$, then $u = c_0 \in k$, and $u$ is not transcendental over $k(t)$. So some $c_i$ with $i \ge 1$ is not $0$, and $i_0$ exists. If only finitely many $c_i$ are not $0$, then $u \in k[t]$, which is again false. So there is a least index $i_1 > i_0$ with $c_{i_1} \ne 0$. Now
+$$u - c_0 = \sum_{i \ge i_0}c_it^{pi} = c_{i_0}t^{pi_0}(1 + h), \qquad h = \sum_{i > i_0}c_{i_0}^{-1}c_it^{p(i - i_0)},$$
+and $\nu(h) > 0$. So $\nu(u - c_0) = pi_0$.
+
+By Example 11.11.17, $t, u - c_0$ is a regular system of parameters of $R_0$, with the values $\gamma = (1, pi_0)$. A vector $\beta = (\beta_1, \beta_2) \in \mathbb{Z}^2$ has $\beta \cdot \gamma = 0$ if and only if $\beta_1 = -pi_0\beta_2$, so the solutions are the integer multiples of $\beta = (pi_0, -1)$. Take this $\beta$. Then $\beta^+ = (pi_0, 0)$ and $\beta^- = (0, 1)$. The quotient of the proof of Proposition 11.13.11 is
+$$q = \frac{t^{pi_0}}{u - c_0} = c_{i_0}^{-1}(1 + h)^{-1},$$
+and its residue is $c_{i_0}^{-1}$, because $\nu(h) > 0$. So $c = c_{i_0}^{-1}$, and it is the only $c \in k^\times$ with $\nu(q - c) > 0$. The polynomial is $P = U_1^{pi_0} - c_{i_0}^{-1}U_2$, and
+$$P(u) = t^{pi_0} - c_{i_0}^{-1}(u - c_0) = t^{pi_0} - \sum_{i \ge i_0}c_{i_0}^{-1}c_it^{pi} = -\sum_{i > i_0}c_{i_0}^{-1}c_it^{pi}.$$
+Its value is $pi_1 > pi_0$. Both terms of $P$ have the value $pi_0$, as Proposition 11.13.11, part 1, says. The vector $-\beta$ gives the same polynomial up to the factor $-c_{i_0}^{-1}$. $\square$
+
 ### What this section does not prove
 
-- It does not prove any new numbered statement. It solves the exercises from the statements of Sections 11.1 to 11.12 and from the cited statements of other chapters and volumes.
+- It does not prove any new numbered statement. It solves the exercises from the statements of Sections 11.1 to 11.13 and from the cited statements of other chapters and volumes.
 - It does not prove Target T7 in any cell where the chapter does not prove it. The solution to Exercise 11.8.2 assumes T7$^{\mathrm{M}}$($m + 1, k$), which is not proved in general.
 - It does not remove the dependence on claims. The solution to Exercise 11.7.4 uses Theorem 11.7.5, which rests on Theorem 4.1.3, except for the good ring of $M_1'$ by hand. The solution to Exercise 11.9.5 uses Corollary 6.10.17, a claim, and Theorem 7.1.3, part 3.
 - It does not prove that the complete case is closed under steps, and it does not prove that it is not closed (Exercise 11.9.1).
 - It does not check a Lean proof. The solutions to the exercises of Section 11.10 read the Lean files on main and do not build them or run `#print axioms`.
 - It does not prove Theorem 5.1.1 or Theorem 5.8.6. The solutions to Exercises 11.12.4 and 11.12.5 only read their proofs and use their statements.
+- It does not prove Lemma 11.13.2. The solution to Exercise 11.13.4 uses it.
 - It does not prove the standard facts that it quotes: the equality $[F : F^p] = p^n$, the facts on integral extensions, the regularity of polynomial rings over a field, the criterion for the regularity of $B/fB$, and the completeness of a finite extension of a complete field of rank one.
 
 ### Status
@@ -465,6 +496,8 @@ By Lemma 11.12.1, part 1, the proof of Theorem 5.1.1 applies to $K$ and to $K'$.
 - The solution to Exercise 11.12.5 has the standing of Theorem 5.8.6, a result of this project with a written proof that no second person has checked. The solution to Exercise 11.12.3 uses the data of Example 11.12.10, which rest on the claim Corollary 6.10.17. The computations of the solution are proved here for these data.
 - The solution to Exercise 11.3.4 proves a corrected form of the exercise. As stated, the exercise draws a conclusion that its two formulas give only for $p = 2$.
 - The solution to Exercise 11.9.5 adds a step that the hint omits: the inclusion $\Gamma_{F'} \subseteq \mathbb{Z}[1/p] \oplus \mathbb{Z}\gamma_2 \oplus \mathbb{Z}\gamma_3$.
+- The solution to Exercise 11.13.4 has the standing of Lemma 11.13.2, a result of this project that no outside referee has read. The solutions to Exercises 11.13.1, 11.13.2, 11.13.3 and 11.13.5 are elementary computations.
+- Exercise 11.13.2 needed a correction. As first stated, it named no affine model $A_1$ that contains $u_1$, and without $u_1 \in A_1$ $A_1[u_1, u_2/u_1]$ can be larger than $A_1[u_2/u_1]$. The exercise now assumes $u_1 \in A_1$.
 - No exercise of Sections 11.10 to 11.12 needed a correction. The solution to Exercise 11.10.3 adds an example that shows that the instance `IsScalarTower k K L` cannot be dropped.
 - The solutions are not in Lean. Related Lean statements are `Singularity.hasLocalUniformization_of_trdeg_le_one` (local uniformization in transcendence degree at most one, used in Exercises 11.1.1 and 11.6.2 through Volume 3, Proposition 4.1.7), `Singularity.existsUnique_valuationSubring_comap_eq` (the unique extension of a valuation ring to a purely inseparable extension, as in Exercise 11.1.5) and `Singularity.exists_valuation_eq_mul_pow_of_mem_adjoin` (a weaker form of Exercise 11.3.5). The solutions to the exercises of Section 11.10 read `Singularity.finrank_adjoin_eq_of_pow`, `Singularity.valuation_eq_of_adjoin_eq_top`, `Singularity.localUniformizationPthRootStep_iff_cases` and `Singularity.localUniformizationPthRootStep_of_cases` on main.
 
