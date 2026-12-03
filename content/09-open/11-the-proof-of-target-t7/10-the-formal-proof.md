@@ -8,7 +8,7 @@ reviewed_by: []
 ---
 ## The formal proof
 
-This section is for students who want to read the Lean side of this chapter. The project tamnd/singularity-lean states Target T7 in Lean, and its milestone issue tamnd/singularity-lean#685 plans the formal proof. Target T7 is stated in Lean and is not proved there. Proposition 11.10.1 shows that the Lean statement `Singularity.LocalUniformizationPthRootStep p n` says the same as Definition 11.1.2. Proposition 11.10.2 reads the case split of the Lean file. A table lists each numbered statement of Sections 11.1 to 11.9, 11.11, 11.12 and 11.13 with its Lean name, or says that the statement is not in Lean. Then we describe the plan of #685 level by level, the check of the axioms, and the way the project states an open step as a hypothesis. Example 11.10.3 reads a short Lean proof line by line next to the proof of Theorem 11.3.6, part 1. Remark 11.10.4 gives the state of the formal proof.
+This section is for students who want to read the Lean side of this chapter. The project tamnd/singularity-lean states Target T7 in Lean, and its milestone issue tamnd/singularity-lean#685 plans the formal proof. Target T7 is stated in Lean and is not proved there. Proposition 11.10.1 shows that the Lean statement `Singularity.LocalUniformizationPthRootStep p n` says the same as Definition 11.1.2. Proposition 11.10.2 reads the case split of the Lean file. A table lists each numbered statement of Sections 11.1 to 11.9 and 11.11 to 11.14 with its Lean name, or says that the statement is not in Lean. Then we describe the plan of #685 level by level, the check of the axioms, and the way the project states an open step as a hypothesis. Example 11.10.3 reads a short Lean proof line by line next to the proof of Theorem 11.3.6, part 1. Remark 11.10.4 gives the state of the formal proof.
 
 ### Conventions
 
@@ -103,7 +103,7 @@ The first line takes all the data. Each name stands for one item of the list abo
 
 ### The table
 
-The table gives each numbered statement of Sections 11.1 to 11.9, 11.11, 11.12 and 11.13 and its Lean name on main. "Not in Lean" means that no Lean declaration states it. A "Prop" is a definition of a statement. It is a hypothesis of the theorems that use it, and it has no proof in Lean. The column "Remark" names the Lean form when it differs from the text. The Lean line of each statement in its section gives the details.
+The table gives each numbered statement of Sections 11.1 to 11.9 and 11.11 to 11.14 and its Lean name on main. "Not in Lean" means that no Lean declaration states it. A "Prop" is a definition of a statement. It is a hypothesis of the theorems that use it, and it has no proof in Lean. The column "Remark" names the Lean form when it differs from the text. The Lean line of each statement in its section gives the details.
 
 | Statement | Lean name on main | Remark |
 |---|---|---|
@@ -173,6 +173,10 @@ The table gives each numbered statement of Sections 11.1 to 11.9, 11.11, 11.12 a
 | 11.13.2 | not in Lean | Two inputs are in Lean: `Singularity.IsEtaleGenerator.centerSubring_closure_eq` (Volume 5, Lemma 1.3.3, first part) and `Singularity.T6AbhyankarCell.le_henselization_adjoin` (the inclusion of Proposition 13.7.4, part 1). |
 | 11.13.7 | not in Lean | The lattice lemma that its proof uses is `Singularity.latticeLemma`. |
 | 11.13.8 | not in Lean | It is the case $s = 0$ of Problem 11.6.5. No Lean declaration states $\mathrm{MJ}(n, k)$. |
+| 11.14.1 to 11.14.7, 11.14.10, 11.14.11, 11.14.13 to 11.14.18 | not in Lean | |
+| 11.14.8 | not in Lean | The lattice lemma that its proof uses is `Singularity.latticeLemma`. |
+| 11.14.9 | not in Lean | It reduces $\mathrm{MJ}$ to the existence of an arc chart. No Lean declaration states $\mathrm{MJ}(n, k)$. |
+| 11.14.12 | not in Lean | It is the case $\Gamma \cong \mathbb{Z}$ of Problem 11.6.5. Its input, Proposition 11.9.2, part 2, is not in Lean. |
 
 ### The plan of the Lean proof
 

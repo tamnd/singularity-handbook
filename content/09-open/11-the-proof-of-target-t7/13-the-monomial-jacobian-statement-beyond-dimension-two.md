@@ -192,13 +192,13 @@ So for $s \ge 1$ the leading term of an element of $R$ is not defined by its val
 
 **Problem 11.13.12 (MJ for $s \ge 1$).** Let $n \ge 3$, and let $(F, \nu) \in \mathcal{C}(n, k)$ with $s \ge 1$. Prove $\mathrm{MJ}(F, \nu)$. By Proposition 11.13.10 it is enough to find, for each $M$, $A$ and $f$ of Definition 11.6.1, a model $A_1$, parameters $u$ and $r \le n - s$ with the properties 1 and 2 of Proposition 11.13.10.
 
-Status: open for $n \ge 4$, as a part of Problem 11.6.5. For $n = 3$ this handbook does not prove it, and we do not know a proof. For $n = 2$ the statement holds by Theorem 11.11.9. This statement is not in Lean.
+Status: open for $n \ge 4$, as a part of Problem 11.6.5. For $n = 3$ this handbook does not prove it, and we do not know a proof. For $n = 2$ the statement holds by Theorem 11.11.9. Theorem 11.14.12 proves it for each pair with $\Gamma_F \cong \mathbb{Z}$, and Corollary 11.14.11 reduces it to the existence of arc charts (Problem 11.14.15). This statement is not in Lean.
 
 The cell 3, where $s = 1$ and the value group is finitely generated, is a part of Problem 11.13.12. Local uniformization and Target T7 are known there (Theorem 11.7.5), but $\mathrm{MJ}$ is not known to us. Proposition 11.13.11 applies to it, because $s = 1$.
 
 **Problem 11.13.13 (the rest of $\mathrm{MJ}(3, k)$).** Prove $\mathrm{MJ}(F, \nu)$ for each pair $(F, \nu) \in \mathcal{C}(3, k)$ with $s \in \{1, 2\}$.
 
-Status: open in this handbook. We do not know a proof. This statement is not in Lean.
+Status: open in this handbook. We do not know a proof. Corollary 11.14.13 proves the case $s = 2$ with $\Gamma_F \cong \mathbb{Z}$. The case $s = 1$, and the case $s = 2$ with a value group that is not finitely generated, stay open. This statement is not in Lean.
 
 A pair of $\mathcal{C}(3, k)$ has $\operatorname{rr}\Gamma \ge 1$, so $s \le 2$. By Theorem 11.13.8, a solution of Problem 11.13.13 gives $\mathrm{MJ}(3, k)$, the case $n = 3$ of Problem 11.6.5. A solution of Problem 11.11.14 gives $\mathrm{MJ}(3, k)$ too, and so it solves Problem 11.13.13. We do not know whether the monomial charts of this section arise by the permitted blow-ups of Proposition 11.11.12, so we do not claim that Theorem 11.13.8 gives parts 1 and 2 of that proposition for $s = 0$.
 

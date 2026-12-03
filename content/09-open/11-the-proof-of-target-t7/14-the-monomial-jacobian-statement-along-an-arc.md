@@ -307,7 +307,8 @@ It is transcendental over $k(X, Y)$. Indeed, in the field $k((X))((Y))$ the elem
 
 Let $A = k[x, y, z]$, $D = \{x, y\}$ and $f = z^2 - y^4$. Then $\partial_zf = 2z \ne 0$, so $f \notin F^p$. By Lemma 11.4.3, part 2, $J_D(f) = (x\partial_xf, y\partial_yf, \partial_zf) = (0, -4y^4, 2z) = (y^4, z)R$. It is not principal, as in Example 11.14.17.
 
-Along the arc, $$f_0 = \varphi^2 - Y^4 = (X^3 + X^6g)(2Y^2 + X^3 + X^6g) = 2X^3Y^2 + 2X^6gY^2 + X^6 + 2X^9g + X^{12}g^2.$$
+Along the arc,
+$$f_0 = \varphi^2 - Y^4 = (X^3 + X^6g)(2Y^2 + X^3 + X^6g) = 2X^3Y^2 + 2X^6gY^2 + X^6 + 2X^9g + X^{12}g^2.$$
 Its exponents are $(3, 2)$, $(6, 0)$ and exponents above these two. The leading exponent of $\delta_1f_0$ and of $\delta_2f_0$ is $\beta_0 = (3, 2)$, with the value $3 + 2\sqrt{2}$ and the coefficients $6$ and $4$. So we are in Case 1. The minimal exponents give the vector $(6, 0) - (3, 2) = (3, -2)$, with the value $3 - 2\sqrt{2} > 0$. The terms of $\varphi$ of value at most $3 + 2\sqrt{2}$ give $\Phi = Y^2 + X^3$. The minimal exponent of $\varphi - \Phi = X^6g$ is $(6, 0)$, and it gives the same vector $(3, -2)$. The chart datum
 $$b_1 = (3, -2), \qquad b_2 = (-1, 1)$$
 has the determinant $1$ and the values $3 - 2\sqrt{2}$ and $\sqrt{2} - 1$, both positive. We have $e_1 = b_1 + 2b_2$ and $e_2 = b_1 + 3b_2$, so $C$ has the rows $(1, 2)$ and $(1, 3)$. So $x'_1 = x^3/y^2$ and $x'_2 = y/x$, with $x = x'_1x'^2_2$ and $y = x'_1x'^3_2$. Then $c = C^{\mathsf{T}}(3, 2) = (5, 12)$, $x'^c = x^3y^2$, and
