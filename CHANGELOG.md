@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.11.1] - 2026-12-03
+
+### Changed
+
+- Volume 9, Part 12 and Section 2.9: the Lean lines now follow tamnd/singularity-lean#752 and #733 (#843). Target T8 over an algebraically closed field is assembled in Lean from five named hypotheses (`Singularity.T8Assembly.patchFourAlgClosed_of_kernels`). The kernels K1 and K2 and Step 5 are open. The completion and restriction statements are known, and Lean does not prove them yet. Theorem 12.7.13 (E5) and Proposition 12.7.18 (E7) are in Lean. Theorem 12.7.29 enters Lean only as a named hypothesis. Section 12.9 lists the five hypotheses. Target T8 stays open, and the mathematics does not change.
+
 ## [0.11.0] - 2026-12-03
 
 ### Changed
