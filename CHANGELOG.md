@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.12.7] - 2026-12-04
+
 ### Added
 
 - Volume 9, Chapter 14 (The proof of Target T0): Theorem 14.1.9, the sharp main theorem. The wild part of kernel K2 (Target T3), K3, G(p) and P(p) give $\mathrm{Res}(p, 4)$. Theorem 14.4.16, Proposition 14.4.17, Corollary 14.5.23 and Example 14.8.8 are new, and the ledger of Section 14.8 records the fields of `T0KernelsFourSharp` (tamnd/singularity-lean#804) with their states (#884).
