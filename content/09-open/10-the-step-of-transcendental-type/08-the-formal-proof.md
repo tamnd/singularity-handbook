@@ -233,7 +233,7 @@ Part 1 is Corollary 10.7.7, part 1. The Lean form does not ask that $K$ be a fun
 
 ### The axioms
 
-The pull request #717 reports that `#print axioms Singularity.T9Assembly.propertyMPseudoLimitStep_holds` gives only `propext`, `Classical.choice` and `Quot.sound`. The pull requests #694 and #700 report the same for their main theorems. These are the standard axioms of Lean and Mathlib. There is no `sorry` and no new axiom. The named propositions `TaylorBound` and `PolynomialStateExists` of Theorem 10.8.11 are definitions of type `Prop`, not axioms, and `taylorBound_holds` and `polynomialStateExists_holds` prove them. This section does not give the list of axioms for the theorems of #730.
+The pull request #717 reports that `#print axioms Singularity.T9Assembly.propertyMPseudoLimitStep_holds` gives only `propext`, `Classical.choice` and `Quot.sound`. The pull requests #694, #700 and #729 report the same for their main theorems. The pull request #730 reports the same for the 25 theorems of `T9Immediate`, `T9Henselization`, `T9Subfield` and `T9Tower`, and for `T9Assembly.hasPropertyM_of_isPseudoLimit`. These are the standard axioms of Lean and Mathlib. There is no `sorry` and no new axiom. The named propositions `TaylorBound` and `PolynomialStateExists` of Theorem 10.8.11 are definitions of type `Prop`, not axioms, and `taylorBound_holds` and `polynomialStateExists_holds` prove them.
 
 ### The table
 
@@ -281,8 +281,8 @@ The pull request #717 reports that `#print axioms Singularity.T9Assembly.propert
 
 ### Status
 
-- The Lean statements, names, modules and pull requests were read from `main` of tamnd/singularity-lean after #717 (merge commit deceab0), which adds the modules `T9Rules`, `T9Steps` and `T9Assembly` and proves Theorem 10.8.1. Propositions 10.8.13 to 10.8.16 were read from the branch `t9-level6` of #730 (commit 9467e00), which adds the modules `T9Immediate`, `T9Henselization`, `T9Subfield` and `T9Tower` and the general form in `T9Assembly`. The earlier parts are #694 (Kaplansky's lemma and the Taylor bound) and #700 (the polynomial state for Target T4). The issue tamnd/singularity-lean#677 lists the name `T9Proof.propertyMPseudoLimitStep_holds` for the final theorem. The name on `main` is `T9Assembly.propertyMPseudoLimitStep_holds`.
-- The Lean proofs were not run for this section. The list of axioms is the one that #694, #700 and #717 report. This section gives no list of axioms for #730.
+- The Lean statements, names, modules and pull requests were read from `main` of tamnd/singularity-lean after #717 (merge commit deceab0), which adds the modules `T9Rules`, `T9Steps` and `T9Assembly` and proves Theorem 10.8.1. Propositions 10.8.13 to 10.8.16 were read from the branch `t9-level6` of #730 (commit 9467e00, merged as 04c65ec), which adds the modules `T9Immediate`, `T9Henselization`, `T9Subfield` and `T9Tower` and the general form in `T9Assembly`. The earlier parts are #694 (Kaplansky's lemma and the Taylor bound) and #700 (the polynomial state for Target T4). The issue tamnd/singularity-lean#677 lists the name `T9Proof.propertyMPseudoLimitStep_holds` for the final theorem. The name on `main` is `T9Assembly.propertyMPseudoLimitStep_holds`.
+- The Lean proofs were not run for this section. The list of axioms is the one that #694, #700, #717, #729 and #730 report.
 - Remark 10.1.2 and the introduction of the chapter now point to this section. No second reader has checked this section.
 
 ### Notes and references

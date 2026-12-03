@@ -8,6 +8,11 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 - Volume 9, Chapter 9 (The proof of Target T5): Section 9.14 (The Artin-Schreier normal form of discontinuity). Discontinuity of $\partial_1$ is the unboundedness of $\nu(t_1 - R(t_1^p))$ for the normal forms $X\,C(X^p) - A(X^p)$ (Lemma 9.14.1). Their Newton polygon at $t_1$ splits the closest clusters into those that give Krasner approximants and those of size $pi$ with a radius in $\frac{1}{pi}\Gamma$ (Theorem 9.14.3, Corollary 9.14.4), with a residual polynomial and a contraction criterion (Proposition 9.14.5, Corollary 9.14.6). Approximants of bounded degree stay at a bounded distance (Lemma 9.14.9, Corollary 9.14.10). The closest discs can be nested, but their radii lie in $\mathbb{Q} \otimes \Gamma$ (Lemma 9.14.11, Remark 9.14.12). Discontinuity is the largest possible module of Kähler differentials (Lemma 9.14.13), and Krasner approximability is a condition on key polynomials (Theorem 9.14.16). Two worked examples, exercises and a local question with a strategy (Question 9.14.19). Nothing is in Lean.
 
+### Changed
+
+- Volume 9, Chapter 10 and Section 3.58: the other claims of Target T9 are proved in Lean for pCs indexed by $\mathbb{N}$ (tamnd/singularity-lean#730, refers to #722). These are the immediacy (Lemma 3.58.4, part 3), the claim on $E^h$ (Lemma 3.58.5, part 3), the form for a subfield, and Corollary 3.58.14, parts 1 and 2. The Status and Lean lines, the table of Section 10.8 and the new Propositions 10.8.13 to 10.8.16 now say this.
+- Volume 9, Sections 10.5, 10.8 and 3.45: the dimension formula of Theorem 10.5.2 and Lemma 10.5.4 (Proposition 10.8.8, and Lemma 3.45.17 for $s = 1$) is proved in Lean (tamnd/singularity-lean#729).
+
 ## [0.10.2] - 2026-12-03
 
 ### Changed
@@ -26,10 +31,6 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 ### Added
 
 - Volume 9, Chapter 9 (The proof of Target T5): Section 9.13 (Closest roots and the discontinuous part of cell 4). A tower of additive equations is fixed by the residue of its first member and lies in the closed field of its coefficients (Theorem 9.13.1), which settles the degenerate case of Remark 9.12.9 (Corollary 9.13.2). Discontinuity of $\partial_1$ is a closure condition (Lemma 9.13.6) and a condition on logarithmic derivatives (Proposition 9.13.7), read off from closest roots (Theorem 9.13.8, Proposition 9.13.9). Krasner approximants are the clusters of size prime to $p$, and on (O1-W) deep clusters have a size divisible by $p$ (Corollary 9.13.11). On (O1) the element $t_1$ has an algebraic type of degree $p^k$ over $L_{t_2}$ (Theorem 9.13.12). Two worked examples, exercises and the next target as an open question. Nothing is in Lean.
-### Changed
-
-- Volume 9, Chapter 10 and Section 3.58: the other claims of Target T9 are proved in Lean for pCs indexed by $\mathbb{N}$ (tamnd/singularity-lean#730, refers to #722). These are the immediacy (Lemma 3.58.4, part 3), the claim on $E^h$ (Lemma 3.58.5, part 3), the form for a subfield, and Corollary 3.58.14, parts 1 and 2. The Status and Lean lines, the table of Section 10.8 and the new Propositions 10.8.13 to 10.8.16 now say this.
-- Volume 9, Sections 10.5, 10.8 and 3.45: the dimension formula of Theorem 10.5.2 and Lemma 10.5.4 (Proposition 10.8.8, and Lemma 3.45.17 for $s = 1$) is proved in Lean (tamnd/singularity-lean#729).
 
 ## [0.10.0] - 2026-12-03
 
