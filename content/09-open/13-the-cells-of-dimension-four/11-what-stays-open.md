@@ -16,21 +16,28 @@ In this section $p$ is a prime and $k$ is a field of characteristic $p$. Until t
 
 ### The open part of Layer I
 
-The first statement says that the open part of Layer I in transcendence degree 4 is exactly the three statements K2, K3 and $\mathrm{G}(p)$, given the inputs of Theorem 13.10.2.
+The first statement says that the open part of Layer I in transcendence degree 4 is exactly the three statements K2, K3 and $\mathrm{G}(p)$, given the inputs of Theorem 13.10.2. One direction needs these inputs, and the other direction needs nothing. The statement keeps the two directions apart.
 
-**Proposition 13.11.1 (the open part of Layer I).** Let $p$ be a prime. Then $\mathrm{LU}(p, 4)$ holds if and only if the following three statements hold.
+**Proposition 13.11.1 (the open part of Layer I).** Let $p$ be a prime, and consider the following three statements.
 
 1. Conjecture 2.7.11 (kernel K2) holds for each algebraically closed field of characteristic $p$.
 2. Conjecture 2.7.12 (kernel K3) holds for each algebraically closed field of characteristic $p$.
 3. $\mathrm{G}(p)$ of Definition 13.10.5 holds.
 
-Status: a step of logic. The direction from 1, 2 and 3 to $\mathrm{LU}(p, 4)$ is Corollary 13.10.6, and it has the status of Theorem 13.10.2: it rests on cited theorems ([CP19, Theorem 1.1], [Lip78], [KK05, Theorem 1.1], [KK09, Theorem 1.5]) and on results of this project with no outside reading (Proposition 13.5.5, Lemma 3.43.4, Theorem 4.1.1). The other direction is elementary. Statements 1, 2 and 3 are open, so the proposition does not prove $\mathrm{LU}(p, 4)$.
+Then:
 
-Lean: this statement is not in Lean. The direction from 1, 2 and 3 to $\mathrm{LU}(p, 4)$ is `Singularity.localUniformizationFour_of_cellTable`, in progress (tamnd/singularity-lean#687).
+- (a) If $\mathrm{LU}(p, 4)$ holds, then 1, 2 and 3 hold.
+- (b) Assume the inputs of Theorem 13.10.2 in items 1 to 5 of Remark 13.10.4. If 1, 2 and 3 hold, then $\mathrm{LU}(p, 4)$ holds.
 
-*Proof.* Assume 1, 2 and 3. Corollary 13.10.6 gives $\mathrm{LU}(p, 4)$.
+So, given these inputs, $\mathrm{LU}(p, 4)$ holds if and only if 1, 2 and 3 hold.
 
-Conversely, assume $\mathrm{LU}(p, 4)$. Then each valuation of each function field of transcendence degree 4 over each field of characteristic $p$ has local uniformization. An algebraically closed field of characteristic $p$ is such a field, so the conclusions of Conjectures 2.7.11 and 2.7.12 hold over it, and 1 and 2 hold. The statement $\mathrm{G}(p)$ is an implication whose conclusion is $\mathrm{LU}(p, 4)$. Its conclusion is true, so the implication is true, and 3 holds. $\square$
+Status: a step of logic. Part (a) is elementary, and it uses no input. Part (b) is Corollary 13.10.6, and it has the status of Theorem 13.10.2: it rests on cited theorems ([CP19, Theorem 1.1], [Lip78], [KK05, Theorem 1.1], [KK09, Theorem 1.5]) and on results of this project with no outside reading (Proposition 13.5.5, Lemma 3.43.4, Theorem 4.1.1). Theorem 4.1.1 is a claim with a written proof and not an accepted theorem (its Status line). This is why the equivalence is stated under these inputs. Statements 1, 2 and 3 are open, so the proposition does not prove $\mathrm{LU}(p, 4)$.
+
+Lean: the proposition is not in Lean as one theorem. Part (b), with arrow (a) and Target T1 as extra hypotheses and for all primes together, is `Singularity.localUniformizationFour_of_cellTable_of_arrows`, which is proved. For part (a), `Singularity.LocalUniformizationAlgClosedInDim.of_localUniformizationInDim`, `Singularity.localUniformizationCellAlgClosed_of_algClosedInDim`, `Singularity.LocalUniformizationDefectOneNotFinitelyGenerated.of_cellAlgClosed` and `Singularity.LocalUniformizationNotCompleteCell.of_cellAlgClosed` are proved, and together they give statements 1 and 2 from $\mathrm{LU}(p, 4)$.
+
+*Proof.* (b) Assume 1, 2 and 3, and the inputs. Corollary 13.10.6 gives $\mathrm{LU}(p, 4)$.
+
+(a) Assume $\mathrm{LU}(p, 4)$. Then each valuation of each function field of transcendence degree 4 over each field of characteristic $p$ has local uniformization. An algebraically closed field of characteristic $p$ is such a field. The hypotheses of Conjectures 2.7.11 and 2.7.12 describe valuations of function fields of transcendence degree 4 over such a field, so the conclusions of the conjectures hold over it, and 1 and 2 hold. The statement $\mathrm{G}(p)$ is an implication whose conclusion is $\mathrm{LU}(p, 4)$. Its conclusion is true, so the implication is true, and 3 holds. $\square$
 
 The proof of the second direction is empty in content. It shows only that none of the three statements is stronger than $\mathrm{LU}(p, 4)$. So a proof of $\mathrm{LU}(p, 4)$ through Theorem 13.10.2 must prove K2, K3 and $\mathrm{G}(p)$, or replace one of them by a stronger input.
 
@@ -40,7 +47,7 @@ The proof of the second direction is empty in content. It shows only that none o
 
 Status: open for each prime $p$.
 
-Lean: `Singularity.LocalUniformizationDefectOneNotFinitelyGenerated`, the field `k2` of `Singularity.T6CellTableFour`, in progress (tamnd/singularity-lean#687).
+Lean: `Singularity.LocalUniformizationDefectOneNotFinitelyGenerated p 3`, the field `k2` of `Singularity.T6CellTableFour`. Both are in the main branch of tamnd/singularity-lean, as definitions of type `Prop` and not as axioms. The statement has no proof.
 
 By Lemma 13.9.3, Conjecture 13.11.2 has two parts. The tame part has $e(\Gamma) = 3$. The wild part has $e(\Gamma) \le 2$, and then $e(\Gamma) \le \delta(F) \le 4$. Proposition 13.9.9 says that the two parts together are the conjecture.
 
@@ -63,7 +70,7 @@ Lean: this statement is not in Lean.
 
 Status: open for each prime $p$.
 
-Lean: `Singularity.LocalUniformizationNotCompleteCell`, the field `k3` of `Singularity.T6CellTableFour`, in progress (tamnd/singularity-lean#687).
+Lean: `Singularity.LocalUniformizationNotCompleteCell p r s` for $r + s = 4$ and $r \le 2$, the field `k3` of `Singularity.T6CellTableFour`, with the complete case `Singularity.IsCompleteCase`. All three are in the main branch of tamnd/singularity-lean, as definitions and not as axioms. The statement has no proof.
 
 The hypothesis "not in the complete case" is a negative condition, and it is hard to test on a given valuation. The next proposition replaces it by conditions on the value group and on distances, as far as this is possible.
 
@@ -109,7 +116,7 @@ Theorem 13.1.7 and its table speak of an algebraically closed field $k$. The sta
 
 Status: open for each prime $p$ (Remark 13.1.11, part 2, and Remark 3.43.13). It is true if $\mathrm{LU}(p, 4)$ is true (Proposition 13.11.1).
 
-Lean: `Singularity.LocalUniformizationOfAlgClosedFour`, in progress (tamnd/singularity-lean#687).
+Lean: `Singularity.LocalUniformizationOfAlgClosedFour`, for all primes together. It is in the main branch of tamnd/singularity-lean, as a definition of type `Prop` and not as an axiom. It has no proof.
 
 Over a field that is not algebraically closed, a large part of the table holds all the same. The next statement collects it. It shows that the step $\mathrm{G}(p)$ is needed only for the valuations of rank one with an algebraic residue field.
 
@@ -123,7 +130,7 @@ So, over $k$, local uniformization can fail only for valuations of rank one with
 
 Status: a consequence of cited theorems and of results of this project, with their status. Part 1 is Corollary 13.5.7, part 2 is Theorem 13.7.8 ([KK05, Theorem 1.1] and [Cut20, Theorem 1.1]), and part 3 is [KK09, Theorem 1.5].
 
-Lean: this statement is not in Lean.
+Lean: this statement is not in Lean as one theorem. Part 2 is `Singularity.localUniformizationAbhyankarCell_of_abhyankarInseparable`, with the cited theorem of Cutkosky `Singularity.LocalUniformizationAbhyankarInseparable` as its hypothesis. It is proved.
 
 *Proof.* 1. A trivial valuation has the generic point as its center on each model, and its local ring is the field $F$, which is regular. If $\rho \ge 2$ or $d \ge 1$, Corollary 13.5.7 gives local uniformization over each field of characteristic $p > 0$.
 
@@ -141,7 +148,11 @@ Status: a step of logic, given the theorem of Temkin [Tem13, Theorem 1.3.2] (The
 
 Lean: this statement is not in Lean.
 
-*Proof.* Let $\nu$ be a valuation of a function field $F/k$ of transcendence degree $n$, and let $S \subseteq \mathcal{O}_\nu$ be finite. Let $F'/F$ be a finite purely inseparable extension. For each $z \in F'$ some power $z^{p^e}$ lies in $F$. So $\nu$ has exactly one extension $\nu'$ to $F'$, given by $\nu'(z) = p^{-e}\nu(z^{p^e})$. By Theorem 2.7.15 there is a finite purely inseparable extension $F'$ of $F$ such that $\nu'$ has a regular center on an affine model of $F'/k$ that contains $S$. Then $\mathrm{D}_n$, applied to $F \subseteq F'$, $\nu$ and $S$, gives a regular center of $\nu$ on an affine model of $F/k$ that contains $S$. Since $S$ is arbitrary, $\nu$ has local uniformization. $\square$
+*Proof.* Assume $\mathrm{D}_n$. Let $k$ be a field, let $F/k$ be a function field of transcendence degree $n$, let $\nu$ be a valuation of $F/k$, and let $S \subseteq \mathcal{O}_\nu$ be finite. By Theorem 2.7.15 there is a finite purely inseparable extension $F'$ of $F$ such that the extension $\nu'$ of $\nu$ to $F'$ has a regular center on an affine model of $F'/k$ that contains $S$.
+
+We check that $F'$, $\nu'$ and $S$ are data of $\mathrm{D}_n$. The extension $\nu'$ is unique. Indeed, let $z \in F'^\times$. Since $F'/F$ is finite and purely inseparable, some power $z^{p^e}$ lies in $F$, and each extension $\mu$ of $\nu$ to $F'$ satisfies $p^e \mu(z) = \nu(z^{p^e})$, so $\mu(z) = p^{-e}\nu(z^{p^e})$ in the divisible hull of $\Gamma$. The field $F'$ is finite over $F$, so it is finitely generated over $k$, and it is algebraic over $F$, so $\operatorname{trdeg}_k F' = n$. The valuation $\nu'$ is trivial on $k$, because $\nu$ is. So $F'/k$ is a function field of transcendence degree $n$, and $\nu'$ is a valuation of $F'/k$. Finally $S \subseteq \mathcal{O}_\nu \subseteq \mathcal{O}_{\nu'}$.
+
+Now $\mathrm{D}_n$, applied to $k$, $F \subseteq F'$, $\nu$, $\nu'$ and $S$, gives a regular center of $\nu$ on an affine model of $F/k$ that contains $S$. Since $S$ is arbitrary, $\nu$ has local uniformization. Since $k$, $F$ and $\nu$ are arbitrary, local uniformization holds in transcendence degree $n$ over each field. $\square$
 
 The proof shows the shape of the obstacle. Over a perfect field $k$ the extension $\bar k/k$ is separable, so a descent from $\bar k$ to $k$ only needs to cross separable extensions of $F$. Over an imperfect field, $\bar k/k$ also has a purely inseparable part, and by Proposition 13.11.9 a descent along all purely inseparable extensions of $F$ would prove local uniformization in every dimension. So a proof of $\mathrm{G}(p)$ has to use that $F'$ comes from an extension of the constants, or it has to avoid descent.
 
@@ -187,18 +198,30 @@ Lean: this statement is not in Lean.
 
 **Example 13.11.13 (a field of the cell $(2, 2)$ whose part we cannot decide).** Take the data of Target T5 with $m = 2$ and both distances finite, as in Example 9.1.8: $F = k(x_1, x_2, t_1, t_2)$, with $\nu(x_1), \nu(x_2)$ linearly independent over $\mathbb{Q}$, $E = k(x, t_1)$ immediate over $k(x)$, $F$ immediate over $E$, $\lambda_1 < \infty$ and $\lambda_2 < \infty$. By Lemma 9.1.2, $\nu$ has rank one, $\kappa_\nu = k$, $\Gamma = \mathbb{Z}\nu(x_1) \oplus \mathbb{Z}\nu(x_2) \cong \mathbb{Z}^2$, and $\operatorname{trdeg}_k F = 4$. So $\nu$ is in the cell $(2, 2)$ with a finitely generated group. The element $t_1$ has the finite distance $\lambda_1$ to $k(x_1, x_2)$. By Proposition 13.11.5, either $(F, \nu)$ is in the complete case with some other subfield, or it is in part 3 of K3. We do not know which. If $t_2$ is of transcendental type over $E$, then T5-R gives M($F$) (cell 2 of Chapter 9, Theorem 9.3.3), and Lemma 3.45.6 gives local uniformization in either case. If the field is in cell 4, the question is open.
 
+Status: elementary, given Lemma 9.1.2, Proposition 13.11.5 and Theorem 9.3.3, with their status.
+
+Lean: this example is not in Lean.
+
 **Example 13.11.14 (an inseparable extension of the constants).** Let $k = \mathbb{F}_p(t)$ with $t$ transcendental over $\mathbb{F}_p$, and let $F = k(x_1, x_2, x_3, x_4)$ be a rational function field. Then $t \notin F^p$. Indeed $F^p = L(x_1^p, \dots, x_4^p)$ with $L = \mathbb{F}_p(t^p)$. If $t = P/Q$ with polynomials $P, Q$ over $L$ in the $x_i^p$, then $tQ - P = 0$ is a polynomial relation over $\mathbb{F}_p(t)$ between the algebraically independent elements $x_1^p, \dots, x_4^p$. So $tQ = P$ coefficient by coefficient. A nonzero coefficient $q$ of $Q$ and the coefficient $tq$ of $P$ give $t \in L$, which is false, because $[\mathbb{F}_p(t) : \mathbb{F}_p(t^p)] = p$. So $F' = F(t^{1/p})$ is a purely inseparable extension of $F$ of degree $p$, and $F' = k'(x_1, \dots, x_4)$ with $k' = k(t^{1/p}) \subseteq \bar k$. A descent from $\bar k$ to $k$ for this $F$ must cross the extension $F'/F$, which is purely inseparable. Proposition 13.11.9 shows that a descent along all such extensions would prove local uniformization in general. Here the extension comes from the constants, and this is the extra structure that a proof of $\mathrm{G}(p)$ could use.
+
+Status: elementary.
+
+Lean: this example is not in Lean.
 
 **Example 13.11.15 (the two kernels of the same name).** Kernel K2 of this chapter is a class of valuations: rank one, $\kappa_\nu = k$, $r = 3$, $\Gamma$ not finitely generated. Kernel K2 of Chapter 12 is the condition (A$^{\rm w}$) on principalizations in the proof of Theorem 3.24.13. The first is a statement of Layer I, the second a statement of Layer II. A proof of one says nothing about the other. Remark 12.1.14 records the clash of names.
 
+Status: a remark on names. It adds no claim.
+
+Lean: this example is not in Lean.
+
 ### Exercises
 
-1. Let $\nu$ be a valuation of $F/k$ of rank one with $\kappa_\nu = k$ and $r = 1$. Show directly, without Proposition 13.8.3, that if $\Gamma \cong \mathbb{Z}$, then $k(t)$ is dense in $F$ for each $t$ with $\nu(t)$ the positive generator of $\Gamma$. Deduce that part 1 of K3 is the whole of K3 in the cell $(1, 3)$.
+1. Let $\nu$ be a valuation of $F/k$ of rank one with $\kappa_\nu = k$ and $r = 1$. Show directly, without Proposition 13.8.3, that if $\Gamma \cong \mathbb{Z}$, then $k(t)$ is dense in $F$ for each $t$ with $\nu(t)$ the positive generator of $\Gamma$. Deduce that part 1 of K3 is the whole of K3 in the cell $(1, 3)$. Hint: normalize $\nu(t) = 1$. For $\phi \in F^\times$ with $\nu(\phi) = m$, the residue $c$ of $\phi t^{-m}$ lies in $k^\times$, and $\nu(\phi - ct^m) \ge m + 1$, because the values lie in $\mathbb{Z}$. Repeat. For the deduction, use Proposition 13.11.5.
 2. Let $\nu$ be a valuation of $F/k$ of rank one with $\kappa_\nu = k$, rational rank $r$ and a group $\Gamma$ that is not finitely generated. Let $x_1, \dots, x_r \in F$ have values that are linearly independent over $\mathbb{Q}$. Show that $\nu(k(x)^\times) = \bigoplus_i \mathbb{Z}\nu(x_i)$, and deduce that $F/k(x)$ is not immediate. Hint: distinct monomials in $x$ have distinct values, as in the proof of Lemma 9.1.2, part 1. Show also that $F$ is not in the completion of $k(x)$.
-3. Show that Proposition 13.11.9 stays true if $\mathrm{D}_n$ is asked only for extensions $F'/F$ of degree a power of $p$ inside $F^{1/p^\infty}$.
-4. In Example 13.11.14, show that $[F' : F] = p$ and that $\nu$ has exactly one extension to $F'$ for each valuation $\nu$ of $F/k$. Compute the value group and the residue field of the extension of the monomial valuation with $\nu(x_i) = \sqrt{q_i}$ for distinct primes $q_1, \dots, q_4$.
-5. Show that Target T8 for each integral variety of dimension 4 over $k$ implies $\mathrm{Patch}_4(k)$ of Definition 12.1.2. Compare with Proposition 12.1.6, part 2.
-6. Let $k$ be a perfect field that is not algebraically closed. Use Proposition 13.11.8 to list the cells of dimension 4 over $k$ in which local uniformization is known, and compare the list with the table of Section 13.10 over $\bar k$.
+3. Show that Proposition 13.11.9 stays true if $\mathrm{D}_n$ is asked only for extensions $F'/F$ of degree a power of $p$ inside $F^{1/p^\infty}$. Hint: a finite purely inseparable extension of $F$ has degree a power of $p$, and it embeds over $F$ in $F^{1/p^\infty}$ inside an algebraic closure of $F$. The proof uses $\mathrm{D}_n$ only for the field $F'$ of Theorem 2.7.15.
+4. In Example 13.11.14, show that $[F' : F] = p$ and that $\nu$ has exactly one extension to $F'$ for each valuation $\nu$ of $F/k$. Compute the value group and the residue field of the extension of the monomial valuation with $\nu(x_i) = \sqrt{q_i}$ for distinct primes $q_1, \dots, q_4$. Hint: the numbers $\sqrt{q_i}$ are linearly independent over $\mathbb{Q}$. The monomial valuation of $k'(x_1, \dots, x_4)$ with the same weights extends $\nu$. Its residue field contains $k'$, so $f \ge p$, and the fundamental inequality $ef \le [F' : F] = p$ gives $e = 1$. So the value group is $\bigoplus_i \mathbb{Z}\sqrt{q_i}$, and the residue field is $k'$.
+5. Show that Target T8 for each integral variety of dimension 4 over $k$ implies $\mathrm{Patch}_4(k)$ of Definition 12.1.2. Compare with Proposition 12.1.6, part 2. Hint: assume $\mathrm{LU}_4(k)$. Then each valuation of $k(X)/k$ with a center on $X$ has local uniformization, which is the premise of Target T8 for $X$.
+6. Let $k$ be a perfect field that is not algebraically closed. Use Proposition 13.11.8 to list the cells of dimension 4 over $k$ in which local uniformization is known, and compare the list with the table of Section 13.10 over $\bar k$. Hint: over a perfect field each algebraic residue field is separable, so part 3 of Proposition 13.11.8 covers the whole complete case. Theorem 4.1.1 asks for an algebraically closed field, so the finitely generated part of the cell $(3, 1)$ outside the complete case is known only over $\bar k$.
 
 ### What this section does not prove
 
@@ -210,7 +233,7 @@ Lean: this statement is not in Lean.
 
 ### Status
 
-Proposition 13.11.1 is a step of logic with the status of Theorem 13.10.2. Proposition 13.11.5 is a result of this project with an elementary proof. Proposition 13.11.8 rests on Corollary 13.5.7, which is a result of this project with no outside reading, and on the cited theorems [KK05], [Cut20] and [KK09]. Proposition 13.11.9 is a step of logic from [Tem13, Theorem 1.3.2]. Conjectures 13.11.2, 13.11.4, 13.11.7 and 13.11.11 are open. Remarks 13.11.3, 13.11.6, 13.11.10 and 13.11.12 add no claim. The Lean names of K2, K3 and $\mathrm{G}(p)$ are in progress (tamnd/singularity-lean#687). The Lean statements of patching on the main branch are statements only, except the split `Singularity.resolution_of_localUniformization_four_iff`, which is proved.
+Proposition 13.11.1 is a step of logic. Its part (a) is elementary, and its part (b) has the status of Theorem 13.10.2, so the equivalence holds given the inputs of Theorem 13.10.2. Proposition 13.11.5 is a result of this project with an elementary proof. Proposition 13.11.8 rests on Corollary 13.5.7, which is a result of this project with no outside reading, and on the cited theorems [KK05], [Cut20] and [KK09]. Proposition 13.11.9 is a step of logic from [Tem13, Theorem 1.3.2]. Conjectures 13.11.2, 13.11.4, 13.11.7 and 13.11.11 are open. Remarks 13.11.3, 13.11.6, 13.11.10 and 13.11.12 add no claim. The Lean statements of K2, K3 and $\mathrm{G}(p)$ are in the main branch as definitions with no proof, and part (b) of Proposition 13.11.1, with arrow (a) and Target T1 as extra hypotheses, is the proved theorem `Singularity.localUniformizationFour_of_cellTable_of_arrows`. The Lean statements of patching on the main branch are statements only, except the split `Singularity.resolution_of_localUniformization_four_iff`, which is proved.
 
 ### Notes and references
 

@@ -1,7 +1,7 @@
 ---
 title: "The cell (3, 1)"
 nodes: []
-sources: [KK09, Zar40, CP19, ZS2]
+sources: [KK09, Zar40, CP19, ZS2, KK05, Tem13]
 status: drafted
 drafted_by: writer
 reviewed_by: []
@@ -70,7 +70,7 @@ The first part of the cell is the case $n = 4$ of Target T1. We state Theorem 4.
 
 **Theorem 13.9.4 (Theorem 4.1.1, Target T1).** Let $k$ be an algebraically closed field of characteristic $p > 0$, and let $F|k$ be a function field of transcendence degree $n$. Let $\nu$ be a valuation of $F|k$ of rank one, with residue field $k$ and with a value group isomorphic to $\mathbb{Z}^{n-1}$. Then $F$ has the property M (Definition 3.45.3), and $\nu$ has local uniformization on $F$.
 
-Status: a result of this project with cited input, listed in the Status line of Theorem 4.1.1. The proof is in Chapter 4. It is not in a journal, and no outside expert has read it.
+Status: a result of this project with cited input, listed in the Status line of Theorem 4.1.1. The proof is in Chapter 4. It is not in a journal, and no outside expert has read it. Until an outside reading, the reader must treat it as a claim with a written proof and not as an accepted theorem (Status line of Theorem 4.1.1). Its part on local uniformization is proved in Lean (below).
 
 Lean: the part on local uniformization, for each $n = r + 1$ and each prime $p$, is the statement `Singularity.LocalUniformizationDefectOneFinitelyGenerated p r`. It is proved as `Singularity.T1Proof.localUniformizationDefectOneFinitelyGenerated_holds`. The Lean statement asks for a finitely generated group of rational rank $r$ instead of $\mathbb{Z}^{n-1}$. The two forms agree by Lemma 13.9.1, part 2. The property M is not part of this Lean statement.
 
@@ -92,7 +92,7 @@ The corollary covers the whole of part 1 of the cell. Proposition 13.8.3, part 2
 
 Status: open.
 
-Lean: the statement `Singularity.LocalUniformizationDefectOneNotFinitelyGenerated`, the field `k2` of `Singularity.T6CellTableFour` (Remark 13.1.8), in progress (tamnd/singularity-lean#687).
+Lean: the statement `Singularity.LocalUniformizationDefectOneNotFinitelyGenerated p 3`, the field `k2` of `Singularity.T6CellTableFour` (Remark 13.1.8). Both are in the main branch of tamnd/singularity-lean, as definitions of type `Prop` and not as axioms. The statement has no proof.
 
 Target T2 is a method for the tame part of K2, and Target T3 for the wild part. Neither of them changes the status of Conjecture 13.9.6. We state what each of them gives.
 
@@ -111,14 +111,14 @@ By Lemma 13.9.1, part 3, a group $\mathbb{Z}^3$ has $e = 3$. So Theorem 13.9.7 c
 1. If $\delta(F) \le 3$, then $F$ is henselian rational in the sense of HR($F$) of Definition 7.1.1, $F$ has the property M, and $\nu$ has local uniformization.
 2. If $\delta(F) = 4$ and the step by a $p$-th root (UP$_3$) of Definition 7.1.2 holds for $k$, then the same conclusions hold.
 
-Status: a claim of this project with a written proof. Part 1 is Theorem 7.3.12 with Theorem 7.5.36, and part 2 is Theorem 7.1.3, parts 2 and 3. Since $\Gamma$ is not finitely generated, Theorem 7.5.36 writes each step from HR to M in Section 7.5. No outside expert has read these proofs. (UP$_3$) is open (Problem 6.11.13).
+Status: a claim of this project with a written proof, and not an accepted theorem. Part 1 is Theorem 7.3.12 (HR), with Theorem 7.5.36 (from HR to M and local uniformization). Theorem 7.3.12 had one line by line check inside the project, and its text here had no check by a second person (its Status line). Part 2 is Theorem 7.1.3, parts 2 and 3. Part 2 of Theorem 7.1.3 is Theorem 7.4.27, part 4, a claim with a written proof, which depends on Theorem 7.4.19, and Theorem 7.4.19 quotes [Tem13, Theorem 3.2.6] and [KK05, Theorem 3.4]. Since $\Gamma$ is not finitely generated, the route of Theorem 7.1.3, part 3, through case (a) of Theorem 3.47.2 has no literature support known to the project. So we use Theorem 7.5.36 for this step, which writes each step from HR to M in Section 7.5. No outside expert has read these proofs. (UP$_3$) is open (Problem 6.11.13), so part 2 proves nothing unconditionally.
 
 Lean: the statement of the wild part for local uniformization is `Singularity.LocalUniformizationWildCorankOne p 3`. It is open, and Lean has no proof of it. (UP$_m$) is stated as `Singularity.StepByPthRootProblem`, and it is open. Theorem 13.9.8 itself is not in Lean.
 
 *Proof.* By Lemma 13.9.2, $(F, \nu)$ is in the Setting of Definition 7.1.1 with $m = 3$, and it is wild there, because $e(\Gamma) < 3$. By Lemma 13.9.3, $\delta(F) \le 4 = m + 1$, so the two parts cover each case.
 
-1. Theorem 7.1.3, part 1, with $m = 3$ and $\delta(F) \le m$, gives HR($F$). Theorem 7.1.3, part 3, gives M($F$) and local uniformization.
-2. Theorem 7.1.3, part 2, gives HR($F$) from (UP$_3$), and part 3 gives M($F$) and local uniformization. $\square$
+1. By Lemma 13.9.2, $(F, \nu)$ is in the Setting of Definition 7.1.1 with $m = 3$. Theorem 7.1.3, part 1, with $\delta(F) \le m$, gives HR($F$). Theorem 7.5.36, which gives part 3 of Theorem 7.1.3, gives M($F$) and local uniformization.
+2. Theorem 7.1.3, part 2, gives HR($F$) from (UP$_3$), and Theorem 7.5.36 gives M($F$) and local uniformization. $\square$
 
 **Proposition 13.9.9 (the split of K2).** Let $k$ be an algebraically closed field of characteristic $p > 0$.
 
@@ -145,7 +145,7 @@ The table collects the parts of the cell $(3, 1)$ over an algebraically closed f
 | Part of the cell $(3, 1)$ | $e(\Gamma)$ | $\delta(F)$ | Status | Source |
 |---|---|---|---|---|
 | $\Gamma \cong \mathbb{Z}^3$, complete case | 3 | any | known | [KK09, Theorem 1.5]; also Theorem 4.1.1 |
-| $\Gamma \cong \mathbb{Z}^3$, a finite distance | 3 | any | proved over an algebraically closed field, no outside reading | Theorem 4.1.1 (kernel K1); Lean: `Singularity.T1Proof.localUniformizationDefectOneFinitelyGenerated_holds` |
+| $\Gamma \cong \mathbb{Z}^3$, a finite distance | 3 | any | a claim with a written proof over an algebraically closed field, no outside reading; proved in Lean | Theorem 4.1.1 (kernel K1); Lean: `Singularity.T1Proof.localUniformizationDefectOneFinitelyGenerated_holds` |
 | not finitely generated, tame | 3 | any | open (kernel K2) | claim: Theorem 5.1.1 (Target T2) |
 | not finitely generated, wild | 0 to 2 | 0 to 3 | open (kernel K2) | claim: Theorem 7.1.3, parts 1 and 3 (Target T3) |
 | not finitely generated, wild | 0 to 2 | 4 | open (kernel K2) | (UP$_3$) would give it: Theorem 7.1.3, parts 2 and 3; (UP$_3$) is open, Problem 6.11.13 |
@@ -158,11 +158,15 @@ Over a field $k$ that is not algebraically closed, the residue field of a valuat
 
 Status: elementary, given Section 13.8, Exercise 1, for the existence of $\varphi$, and Theorem 4.1.1 or [KK09, Theorem 1.5] for local uniformization.
 
+Lean: this example is not in Lean.
+
 **Example 13.9.11 (a valuation in the tame part of K2).** Let $\ell \ne p$ be a prime. Let $E = k(u, y)$ with $y = \sum_{i \ge 1} u^{1 - \ell^{-i}}$ in the field of Hahn series $k((u^\mathbb{Q}))$, as in Example 3.46.17. That example shows that $y$ is transcendental over $k(u)$ and that the value group of $E$ is $\mathbb{Z}[1/\ell]$. The field of Hahn series has residue field $k$, and $E$ contains $k$, so the residue field of $E$ is $k$. Let $z_1, z_2$ be algebraically independent over $E$, let $F = E(z_1, z_2)$, and give $F$ the monomial valuation $\nu(\sum_{i, j} a_{ij} z_1^i z_2^j) = \min_{i, j}(\nu(a_{ij}) + i\sqrt 2 + j\sqrt 3)$ over $E$. Two distinct pairs $(i, j)$ give values that differ modulo $\mathbb{Q}$, because $1$, $\sqrt 2$, $\sqrt 3$ are linearly independent over $\mathbb{Q}$ and $\nu(E^\times) \subseteq \mathbb{Q}$. So the minimum is attained at one term, $\nu$ is a valuation by Volume 3, Lemma 1.6.1, and
 $$\Gamma = \mathbb{Z}[1/\ell] + \mathbb{Z}\sqrt 2 + \mathbb{Z}\sqrt 3 \subseteq \mathbb{R}.$$
 The residue field is the residue field of $E$, which is $k$, by the argument of Lemma 13.7.2, part 2. So $F/k$ has transcendence degree 4, $\nu$ has rank one, $d = 0$ and $r = 3$, and $\nu$ is in the cell $(3, 1)$. The group $\Gamma$ contains $\mathbb{Z}[1/\ell]$, which is not finitely generated, and a subgroup of a finitely generated abelian group is finitely generated. So $\Gamma$ is not finitely generated, and $\nu$ is in K2. Finally $\Gamma \cong \mathbb{Z}[1/\ell] \oplus \mathbb{Z}^2$, and $\mathbb{Z}[1/\ell]/p\mathbb{Z}[1/\ell] \cong \mathbb{F}_p$ because $p$ is not invertible in $\mathbb{Z}[1/\ell]$ and $\ell$ is invertible modulo $p$ (Exercise 1). So $e(\Gamma) = 3$, and $\nu$ is in the tame part. Theorem 13.9.7 claims local uniformization for it. No theorem of the literature that this text knows covers it.
 
 Status: elementary, given Example 3.46.17.
+
+Lean: this example is not in Lean.
 
 **Example 13.9.12 (a field in the wild part with $\delta(F) = 4$).** Let $m = 3$ in Corollary 6.10.17. Take $\gamma_2 = \sqrt 2$ and $\gamma_3 = \sqrt 3$. The corollary gives a field $F = k(x_1, x_2, x_3, t)$ in the Setting of Definition 7.1.1, with
 $$\Gamma = \mathbb{Z}[1/p] \oplus \mathbb{Z}\sqrt 2 \oplus \mathbb{Z}\sqrt 3, \qquad e(\Gamma) = 2, \qquad \delta(F) = 4.$$
@@ -170,15 +174,17 @@ By Lemma 13.9.2, $\nu$ is in the cell $(3, 1)$. The group is not finitely genera
 
 Status: a claim with a written proof, given Corollary 6.10.17 and Theorem 7.1.3, part 3, with their status.
 
+Lean: this example is not in Lean.
+
 ### Exercises
 
 1. Let $\ell \ne p$ be primes. Show that $\mathbb{Z}[1/\ell]/p\mathbb{Z}[1/\ell] \cong \mathbb{F}_p$ and that $\mathbb{Z}[1/p] = p\mathbb{Z}[1/p]$. Deduce the values $e = 3, 2, 1, 0$ for the four groups after Lemma 13.9.1. Hint: map $a/\ell^j$ to $a\ell^{-j}$ in $\mathbb{F}_p$, and use $G/pG \cong \bigoplus_i G_i/pG_i$ for a direct sum.
-2. Let $G = \mathbb{Z}/p\mathbb{Z}$. Show that $G$ has rational rank 0 and $e(G) = 1$. So Lemma 13.9.1, part 1, needs the hypothesis that $G$ is torsion free.
+2. Let $G = \mathbb{Z}/p\mathbb{Z}$. Show that $G$ has rational rank 0 and $e(G) = 1$. So Lemma 13.9.1, part 1, needs the hypothesis that $G$ is torsion free. Hint: $G \otimes_\mathbb{Z} \mathbb{Q} = 0$, because $1 \otimes q = p \otimes (q/p) = 0$, and $pG = 0$, so $G/pG = \mathbb{F}_p$.
 3. Let $\nu$ be in the cell $(3, 1)$. Show that $\Gamma$ is countable, and that $\Gamma$ is the union of an increasing sequence of subgroups $G_1 \subseteq G_2 \subseteq \dots$ with $G_j \cong \mathbb{Z}^3$. Hint: $\Gamma$ embeds in $\Gamma \otimes_\mathbb{Z} \mathbb{Q} \cong \mathbb{Q}^3$. Start with three elements of $\Gamma$ that are linearly independent over $\mathbb{Q}$, add the elements of $\Gamma$ one at a time, and use Lemma 13.9.1, part 2.
 4. Show that a valued field in the wild part of the cell $(3, 1)$ has a value group that is not finitely generated, so that the wild part of the cell lies in K2. Hint: Lemma 13.9.1, part 3.
-5. In Example 13.9.10, find a polynomial $P_N \in k[x_1]$ with $\nu(y - P_N) \ge N$ for each $N$, and deduce that $k(x_1, x_2, x_3)$ is dense in $F$.
+5. In Example 13.9.10, find a polynomial $P_N \in k[x_1]$ with $\nu(y - P_N) \ge N$ for each $N$, and deduce that $k(x_1, x_2, x_3)$ is dense in $F$. Hint: let $P_N$ be the truncation of the series $\varphi$ below degree $N$, with $t$ replaced by $x_1$. Then $y - P_N$ maps to a series in $t^N k[[t]]$, and $\nu = \operatorname{ord}_t$ on $L$.
 6. State the analogue of Lemma 13.9.3 for the cell $(2, 1)$ of a function field of transcendence degree 3, and explain why each of its parts has local uniformization. Hint: Lemma 3.43.3 ([CP19, Theorem 1.1]); for the property M, Remark 7.1.4, part 1.
-7. Let $\Gamma = \mathbb{Q} + \mathbb{Z}\sqrt 2 + \mathbb{Z}\sqrt 3$. Compute $e(\Gamma)$. Is a valuation in the cell $(3, 1)$ with this group in the tame part or in the wild part?
+7. Let $\Gamma = \mathbb{Q} + \mathbb{Z}\sqrt 2 + \mathbb{Z}\sqrt 3$. Compute $e(\Gamma)$. Is a valuation in the cell $(3, 1)$ with this group in the tame part or in the wild part? Hint: $\mathbb{Q} = p\mathbb{Q}$, so $\Gamma/p\Gamma \cong \mathbb{F}_p^2$ and $e(\Gamma) = 2$.
 
 ### What this section does not prove
 
@@ -190,10 +196,11 @@ Status: a claim with a written proof, given Corollary 6.10.17 and Theorem 7.1.3,
 ### Status
 
 - Lemmas 13.9.1, 13.9.2 and 13.9.3 are elementary and proved here.
-- Theorem 13.9.4 is Theorem 4.1.1, a result of this project with cited input and no outside reading. Its part on local uniformization is proved in Lean.
+- Theorem 13.9.4 is Theorem 4.1.1, a result of this project with cited input and no outside reading. Until an outside reading it is a claim with a written proof. Its part on local uniformization is proved in Lean.
 - Corollary 13.9.5 follows from Theorem 4.1.1. Its Lean form is proved.
 - Conjecture 13.9.6 (kernel K2) is open.
-- Theorems 13.9.7 and 13.9.8 are claims of this project with written proofs and no outside reading. Part 2 of Theorem 13.9.8 assumes the open statement (UP$_3$).
+- Theorems 13.9.7 and 13.9.8 are claims of this project with written proofs and no outside reading. Part 2 of Theorem 13.9.8 assumes the open statement (UP$_3$), and it rests on [Tem13, Theorem 3.2.6] and [KK05, Theorem 3.4] through Theorem 7.4.19.
+- Conjecture 13.9.6 is in Lean as a definition with no proof.
 - Proposition 13.9.9 is a step of logic. Its Lean form `Singularity.localUniformization_of_tame_of_wild` is proved, with open hypotheses.
 
 ### Notes and references
@@ -201,5 +208,7 @@ Status: a claim with a written proof, given Corollary 6.10.17 and Theorem 7.1.3,
 - [KK09] H. Knaf and F.-V. Kuhlmann, Every place admits local uniformization in a finite extension of the function field, Adv. Math. 221 (2009). Used: Theorem 1.5, for the complete case of the part $\Gamma \cong \mathbb{Z}^3$.
 - [Zar40] O. Zariski, Local uniformization on algebraic varieties, Ann. of Math. 41 (1940). Used: local uniformization in characteristic 0, so that the section can assume $p > 0$.
 - [CP19] V. Cossart and O. Piltant, Resolution of singularities of arithmetical threefolds, J. Algebra 529 (2019), 268-535. Used: Theorem 1.1, through Lemma 3.43.3, in Exercise 6.
+- [KK05] H. Knaf and F.-V. Kuhlmann, Abhyankar places admit local uniformization in any characteristic, Ann. Sci. École Norm. Sup. 38 (2005). Used: Theorem 3.4, through Theorem 7.4.19, in the Status line of Theorem 13.9.8.
+- [Tem13] M. Temkin, Inseparable local uniformization, J. Algebra 373 (2013), 65-119. Used: Theorem 3.2.6, through Theorem 7.4.19, in the Status line of Theorem 13.9.8.
 - [ZS2] O. Zariski and P. Samuel, Commutative Algebra, Volume II, Van Nostrand 1960. Used: Chapter VI, the theorem of Hölder, for the embedding of $\Gamma$ in $\mathbb{R}$.
 - Chapters 4, 5 and 7 contain the proofs of Theorems 4.1.1, 5.1.1 and 7.1.3. Chapter 6 states (UP$_m$) and Problem 6.11.13.
