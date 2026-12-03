@@ -215,7 +215,7 @@ The module `T3StepCriterion` (tamnd/singularity-lean#690, on `main`) proves a pa
 - Lemma 7.4.29, parts 2 and 3, without the claim that $c$ is good: `valuation_sub_pow_le`, `exists_valuation_sub_pow_lt` and the dichotomy `forall_valuation_sub_pow_le_iff`. The last says that $b$ gives the largest value $\nu(c - b^p)$ if and only if $\nu(c - b^p) \notin p\Gamma$.
 - Proposition 6.12.1, part 1: after a purely inseparable step $L | \mathbb{F}$ with a finite index of value groups, $[\Gamma : p\Gamma] = [\Gamma' : p\Gamma']$ (`relIndex_valueGroup_eq`).
 
-The module does not prove parts 2, 5 and 6 of Proposition 7.4.28, part 1 of Lemma 7.4.29, part 2 of Proposition 6.12.1, Theorem 7.4.27 or (UP$_m$). The next part lists the parts of Proposition 7.4.28 and Lemma 7.4.29 that the module `T3CompletionDegree` proves.
+The module does not prove parts 2, 5 and 6 of Proposition 7.4.28, part 1 of Lemma 7.4.29, part 2 of Proposition 6.12.1, Theorem 7.4.27 or (UP$_m$). A later module, `T3StepFiniteGeneration` (tamnd/singularity-lean#834), proves part 2 of Proposition 6.12.1 and (UP$_m$) for every $m$ when the value group is finitely generated, by the theorem `Singularity.T3StepFiniteGeneration.stepByPthRootProblemFinite_holds`, with Target T1 in the place of Theorem 5.1.1 (Section 7.12, Proposition 7.12.20). The next part lists the parts of Proposition 7.4.28 and Lemma 7.4.29 that the module `T3CompletionDegree` proves.
 
 ### The completion on main
 
@@ -276,8 +276,8 @@ These statements of Sections 7.1 to 7.5 have no Lean counterpart: Remark 7.1.4, 
 
 We say this plainly. Target T3 is not proved in Lean, and it is not proved in this volume for any $m \ge 3$.
 
-- (UP$_m$) for $m \ge 3$ is open. In Lean it is the proposition `StepByPthRootProblem p m`, with no proof. Theorem 7.9.11 takes it as the field `stepByPthRoot`.
-- (UP$_1$) and (UP$_2$) are not in Lean. The handbook gets them through Theorem 3.48.7, which quotes [CP19] and [CJS20], or for $m = 1$ through Section 6.13. Neither route is formalized.
+- (UP$_m$) for $m \ge 3$ is open. In Lean it is the proposition `StepByPthRootProblem p m`, with no proof. Theorem 7.9.11 takes it as the field `stepByPthRoot`. The case of a finitely generated value group is proved in Lean as `Singularity.T3StepFiniteGeneration.stepByPthRootProblemFinite_holds` (tamnd/singularity-lean#834). The case of a value group that is not finitely generated, which contains the open class of Corollary 6.12.2, is open for $m \ge 3$ and not in Lean.
+- (UP$_1$) and (UP$_2$) are not in Lean in full. For $m = 1$ the Lean theorem of the finitely generated case is vacuous, and for $m = 2$ it covers only the fields with a finitely generated value group. The handbook gets them through Theorem 3.48.7, which quotes [CP19] and [CJS20], or for $m = 1$ through Section 6.13. Neither route is formalized.
 - The fields `rationalM`, `hrSmall` and `hrLarge` are not proved in Lean. They have written proofs in this volume, with quoted input. So even with (UP$_m$) the Lean form of Target T3 would still need three formal proofs.
 - The facts on the completion that make `IsAnalyticCompletion` equal to $d = m + 1$ are not proved in Lean. The module `T3CompletionDegree` proves the bound $d \le m + 1$ for the completion of Mathlib, but no theorem links that completion to `IsAnalyticCompletion`. These facts matter only for the comparison with the handbook. The Lean proofs do not use them.
 - Part 4 of Theorem 7.1.3 and the converse in Corollary 7.1.5 are not in Lean.
@@ -333,7 +333,7 @@ The second and third lines are as important as the first. The four named hypothe
 ### What this section does not prove
 
 - It does not prove Target T3 for any $m \ge 3$, in Lean or on paper. Theorem 7.9.11 is conditional on four named hypotheses.
-- It does not prove (UP$_m$) for any $m$ in Lean. (UP$_m$) is open for $m \ge 3$ (Problem 6.11.13).
+- It does not prove (UP$_m$) for any $m$ in Lean. The case of a finitely generated value group is proved in Lean after this section was written (tamnd/singularity-lean#834, Section 7.12). (UP$_m$) is open for $m \ge 3$ (Problem 6.11.13).
 - It does not prove the fields `rationalM`, `hrSmall` and `hrLarge` in Lean.
 - It does not prove the facts on the completion that relate `IsAnalyticCompletion` to the invariant $d$.
 - It does not report the output of `#print axioms`. No Lean was run for this section.
