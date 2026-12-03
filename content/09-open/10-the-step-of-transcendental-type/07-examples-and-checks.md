@@ -206,7 +206,7 @@ This is Corollary 3.58.14.
 
 Status: a result of this project, with cited input Lemmas 3.45.6 and 3.45.8. The proof is new, and it is not yet in a journal.
 
-This statement is not yet in Lean.
+Lean: parts 1 and 2, for pCs indexed by $\mathbb{N}$, are `Singularity.T9Tower.tower` and `Singularity.T9Tower.tower_le_henselization` (PR #730). The Lean form of part 1 needs no hypothesis that $F$ is a function field or that $\nu$ has rank one, and it states that $t_1, t_2$ are algebraically independent over $E$. In the Lean form of part 2, the ambient field is $F'$, and $K$ lies in it. The field $F'$ is a function field over $k$ of rank one, and it lies in the henselization of $K$ inside an algebraically closed field that is algebraic over $F'$. The Lean proof uses the transfer of Volume 9, Theorem 5.10.3, in place of Lemma 3.45.8 (Section 10.8, Proposition 10.8.16). Part 3 is not in Lean.
 
 *Proof.* (1) Theorem 10.1.1 twice, and Lemma 10.3.8, part 3, twice. Each $t_i$ is transcendental over the field before it, by Lemma 10.3.7, part 3. (2) $F'$ is finitely generated over $k$ and algebraic over $K$, so $F'|K$ is finite. Lemma 3.45.8 for $K$ and $F'$ gives M($F'$), and Lemma 3.45.6 gives local uniformization. (3) Proposition 10.7.4, parts 1, 4 and 5. $\square$
 
@@ -233,7 +233,7 @@ What Corollary 10.7.7 gives and what it does not give. It gives local uniformiza
 - Remark 10.7.2 is Proposition 3.58.9, part 7. It holds under the proviso stated after its proof.
 - Example 10.7.3 and the numbers of Propositions 10.7.1 and 10.7.4 are computed by hand. They were checked again for this chapter, and the reading inside the project (research notes, full-reading-1-chapter10) checked each of them by an exact computation in $\mathbb{Z}[\sqrt2]$ and in characteristic $2$.
 - Remark 10.7.5 is an analysis of the proof, followed by the description of an open problem.
-- No statement of this section is in Lean.
+- Corollary 10.7.7, parts 1 and 2, are proved in Lean for pCs indexed by $\mathbb{N}$ (PR #730, Section 10.8, Proposition 10.8.16). The other statements of this section, and part 3 of Corollary 10.7.7, are not in Lean.
 
 ### Notes and references
 

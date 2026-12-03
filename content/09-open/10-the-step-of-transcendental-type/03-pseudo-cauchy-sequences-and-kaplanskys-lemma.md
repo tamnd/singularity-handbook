@@ -170,7 +170,7 @@ This is Lemma 3.58.4, with the last sentence of part 2 added.
 
 Status: known in substance. Part 3 is Theorem 2 of Kaplansky [Kap42], in the form of [KV, Theorem 6.1 and Corollary 6.2]. We give a complete proof.
 
-This statement is not yet in Lean.
+Lean: part 3 is proved in Lean in the situation of part 1, for a pCs indexed by $\mathbb{N}$. The transcendence of $t$ is `Singularity.IsTranscendentalPseudoLimit.transcendental` (PR #517). The claim that $E(t)|E$ is immediate is `Singularity.T9Immediate.isImmediateWithin_adjoin` (PR #730). The Lean proof uses Lemma 10.4.1 in place of part 1 (Section 10.8, Proposition 10.8.13). Parts 1 and 2, and part 3 in the situation of part 2, are not in Lean.
 
 *Proof.* (1) Let $b \in E$, and assume that $\nu(t - b) \ge \gamma_\rho$ for all $\rho$. Let $\rho \in \Lambda$, and take $\rho' > \rho$. Then $\nu(t - c_\rho) = \gamma_\rho < \gamma_{\rho'} \le \nu(t - b)$, so $\nu(c_\rho - b) = \nu((c_\rho - t) + (t - b)) = \gamma_\rho$. So for $f = X - b$ the value $\nu(f(c_\rho)) = \gamma_\rho$ is strictly increasing, and it is not eventually constant. This contradicts the transcendental type. So for each $b \in E$ there is $\rho$ with $\nu(t - b) < \gamma_\rho$. Since $\gamma_\rho = \nu(t - c_\rho) \in \nu(t - E)$, the family $(\gamma_\rho)$ is cofinal in $\nu(t - E)$, and $\nu(t - E)$ has no largest element. A limit $b \in E$ of $(c_\rho)$ would have $\nu(b - c_\rho) = \gamma_\rho$, so $\nu(t - b) \ge \min(\nu(t - c_\rho), \nu(c_\rho - b)) = \gamma_\rho$ for all $\rho$. We have just excluded this.
 
@@ -230,7 +230,7 @@ This is Lemma 3.58.5.
 
 Status: a result of this project. We did not search the literature for it, and we do not claim that it is new. The proof is not yet in a journal.
 
-This statement is not yet in Lean.
+Lean: part 3, for a pCs indexed by $\mathbb{N}$, is `Singularity.T9Henselization.isTranscendentalType_henselization_iff` (PR #730). In the Lean form, $\Omega$ is an algebraically closed field that is algebraic over a subfield of rank one, and $E^h$ is `Singularity.henselizationOver` inside $\Omega$. For this lemma, the subfield is $L$ and $\Omega$ is an algebraic closure of $L^h$. The Lean proof does not use parts 1 and 2 (Section 10.8, Proposition 10.8.14). Parts 1 and 2 are not in Lean.
 
 *Proof.* (1) The inclusion $\nu(t - E) \subseteq \nu(t - E^h)$ is clear. Let $b \in E^h$. Since $t \ne b$, the value $\nu(t - b)$ is finite. By density (Theorem 10.9.5) take $c \in E$ with $\nu(b - c) > \nu(t - b)$. Then $\nu(t - c) = \nu((t - b) + (b - c)) = \nu(t - b)$.
 
@@ -272,7 +272,7 @@ So in rank one, "transcendental type over $E$" and "transcendental type over $E^
 - Definitions 10.3.1, 10.3.3, 10.3.5 and 10.3.6 are standard ([Kap42], [KV, Section 5]).
 - Lemmas 10.3.2 and 10.3.4 and Remark 10.3.10 are elementary. Lemma 10.3.7 is known ([Kap42]). Lemmas 10.3.8 and 10.3.9 are known in substance ([Kap42], [KV]). We prove them in full.
 - Lemma 10.3.11 is a result of this project (Lemma 3.58.5). It uses the density of a field of rank one in its henselization, which Theorem 10.9.5 proves.
-- The notions of a pCs, of a limit and of a pCs of transcendental type are in Lean for sequences indexed by $\mathbb{N}$ (`Singularity.IsPseudoCauchySeq`, `Singularity.IsPseudoLimit`, `Singularity.IsTranscendentalType`). Lemma 10.3.2, part 3, and Lemma 10.3.7 are proved in Lean for a pCs indexed by $\mathbb{N}$ (PR #694). Section 10.8 describes the Lean proof. The other lemmas of this section are not in Lean.
+- The notions of a pCs, of a limit and of a pCs of transcendental type are in Lean for sequences indexed by $\mathbb{N}$ (`Singularity.IsPseudoCauchySeq`, `Singularity.IsPseudoLimit`, `Singularity.IsTranscendentalType`). Lemma 10.3.2, part 3, and Lemma 10.3.7 are proved in Lean for a pCs indexed by $\mathbb{N}$ (PR #694). Lemma 10.3.8, part 3, in the situation of part 1, and Lemma 10.3.11, part 3, are proved in Lean for a pCs indexed by $\mathbb{N}$ (PR #730). Section 10.8 describes the Lean proofs. The other lemmas of this section, and the other parts of Lemmas 10.3.8 and 10.3.11, are not in Lean.
 
 ### Notes and references
 
