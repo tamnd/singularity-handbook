@@ -267,7 +267,7 @@ The last obstruction concerns the fixed generator $t_2$. Under FIN a different g
 3. Theorem 9.4.6 gives M($F_V$) $\Rightarrow$ M($F$) and M($F$) $\Rightarrow$ M($F_V$). Both fail, by Theorem 9.10.16, part 5.
 4. Conversely, let $V' \in F^h$ be transcendental over $K_0$ with $t_2 \in h(K_0(V'))$, and put $F_{V'} = K_0(t_1, V')$. If $A_{F_{V'}}(K_0(V')) = h(K_0(V'))$, then FIN holds at $U$.
 
-So FIN at $U$ holds if and only if some change of the generator $t_2$ of this kind removes the gap at the base. We do not prove that $F_V$ meets all clauses of Definition 9.1.1 and of the main case of Setting S, so we do not prove that $F_V$ lies in (O2). If it does, then Theorem 9.17.12, part 3, gives $\delta^* = \delta^{ac}$ at the base $K_0(V)$ for the data $(x, t_1, V)$, relative to [Ax70, p. 417].
+So FIN at $U$ holds if and only if some change of the generator $t_2$ of this kind removes the gap at the base. We do not prove that $F_V$ meets all clauses of Definition 9.1.1 and of the main case of Setting S, so we do not prove that $F_V$ lies in (O2). Proposition 9.19.3 checks these clauses and shows that $F_V$ lies in (O2). If it does, then Theorem 9.17.12, part 3, gives $\delta^* = \delta^{ac}$ at the base $K_0(V)$ for the data $(x, t_1, V)$, relative to [Ax70, p. 417].
 
 *Proof.* (1) We have $t_1 \in F$ and $V \in F^h$, so $F_V \subseteq F^h$ and $h(F_V) \subseteq F^h$. Also $t_2 \in A(U) = h(K_0(V)) \subseteq h(F_V)$, so $F \subseteq h(F_V)$ and $F^h \subseteq h(F_V)$. So $F^{ac} = F_V^{ac}$, the two fields have the same closure in $\mathbb{M}$ (Definition 9.8.1), and $\tau$ depends only on this closure.
 
@@ -277,7 +277,7 @@ So FIN at $U$ holds if and only if some change of the generator $t_2$ of this ki
 
 (4) The element $t_2$ is algebraic over $K_0(V')$, and $V'$ is transcendental over $K_0$, so $V'$ is algebraic over $U$. As in parts 1 and 2, $F_{V'}^h = F^h$ and $A_{F_{V'}}(K_0(V')) = A(U)$. The field $N(U)(V')$ is henselian, and it contains $K_0(V')$. Also $h(K_0(V'))$ contains $t_2$, so it contains $N(U)$ and $V'$. So $h(K_0(V')) = N(U)(V')$, which is finite over $N(U)$. By hypothesis it is $A(U)$. $\square$
 
-Status: a remark with proofs of parts 1 to 4. It comes from the referee report on the round 13 research notes, which states it as a proposition for the next round and checks a sketch of its proof. The clauses of Definition 9.1.1 and of the main case of Setting S for $F_V$ are not checked, so we keep the statement as a remark. The converse needs the hypothesis $t_2 \in h(K_0(V'))$, which we add.
+Status: a remark with proofs of parts 1 to 4. It comes from the referee report on the round 13 research notes, which states it as a proposition for the next round and checks a sketch of its proof. The clauses of Definition 9.1.1 and of the main case of Setting S for $F_V$ are not checked, so we keep the statement as a remark. Proposition 9.19.3 checks them. The converse needs the hypothesis $t_2 \in h(K_0(V'))$, which we add.
 
 ### Twisted towers with values that tend to $0$
 
@@ -380,7 +380,7 @@ We update the map of Section 9.17. The conventions are those of Section 9.17. Th
 
 | Class | Derivations | What is new |
 |---|---|---|
-| (O2) | $\partial_1$ and $\partial_2$ continuous | $\delta^* = \lim_lp^{-l}\operatorname{dist}(t_1^{p^l}, U)$, nondecreasing, and $A(U) = N(U)$ if and only if this limit is $\delta^{ac}$ (Proposition 9.18.7). A gap gives an Artin-Schreier step of degree $p$ over a finite extension $N''$ of $N(U)$ that is not separable (Proposition 9.18.4). $t_1$ has algebraic type over each finite $N$ with $N(U) \subseteq N \subseteq A(U)$, and $N = h(K_0(V))$ (Lemma 9.18.10). With FIN, the type of $t_1$ changes only in the perfect hull of $A(U) \cdot U^r$ (Corollary 9.18.11), and a change of the generator $t_2$ removes the gap at the base (Remark 9.18.13, with unchecked clauses). The mechanism of $F_*$ (a cell 3 field) and of Test 2 does not give a gap. FIN is open. |
+| (O2) | $\partial_1$ and $\partial_2$ continuous | $\delta^* = \lim_lp^{-l}\operatorname{dist}(t_1^{p^l}, U)$, nondecreasing, and $A(U) = N(U)$ if and only if this limit is $\delta^{ac}$ (Proposition 9.18.7). A gap gives an Artin-Schreier step of degree $p$ over a finite extension $N''$ of $N(U)$ that is not separable (Proposition 9.18.4). $t_1$ has algebraic type over each finite $N$ with $N(U) \subseteq N \subseteq A(U)$, and $N = h(K_0(V))$ (Lemma 9.18.10). With FIN, the type of $t_1$ changes only in the perfect hull of $A(U) \cdot U^r$ (Corollary 9.18.11), and a change of the generator $t_2$ removes the gap at the base (Remark 9.18.13, with unchecked clauses; checked in Proposition 9.19.3). The mechanism of $F_*$ (a cell 3 field) and of Test 2 does not give a gap. FIN is open. |
 | (O1-W, cont) | $\partial_1$ continuous | As in Section 9.17. The finiteness of the orbit of $t_1$ under $G_{K^*}$ is still open. |
 | Test fields | | $F_*$ lies in cell 3 (Corollary 9.18.2), so it is no test for cell 4. Whether the field of Test 2 lies in cell 4 is open, and Theorem 9.18.1 does not reach it. Question 9.8.26 is open. |
 | Towers for (IT') | | Monomial twisted towers with $\mu_n < 0$ for all large $n$ need $\Lambda_n < \infty$ (Theorem 9.18.17). This excludes $\inf\beta_n > 0$ and $\beta_n$ of order $n^{-a}$ with $0 < a \le 1$ (Corollary 9.18.18). The cases with $\Lambda_n < \infty$ are open (Remark 9.18.20). |
@@ -415,14 +415,14 @@ This statement is not in Lean.
 6. Let $\beta_m = \beta > 0$ for each $m$. Show that $F_{n,N}(\beta) = (N - n + 1)\beta$. Hint: every step adds, because $(p - 1)e \ge \beta$ for $e \ge \beta$.
 7. In Example 9.18.19, compute $F_{n,N}(\beta_N)$ for $N \notin S$ with $N - 1 \in S$, and compare it with the bound of Corollary 9.18.18, part 1. Hint: the step $N - 1$ multiplies, because $(p - 1)\beta_N < 1 \le \beta_{N-1}$.
 8. Let $K$ be a henselian field of characteristic $p$ with an algebraically closed residue field, and let $A \in K$ with $\nu(A) \ge 0$. Show that $X^p - X - A$ has $p$ roots in $K$. Where is this used in Lemma 9.18.15 and in Proposition 9.18.9? Hint: Hensel's lemma for the simple roots of the residue polynomial.
-9. In $F_*$, put $E' = K_0(\vartheta')$. Show that $\operatorname{dist}(t_2, E') = \operatorname{dist}(t_2, E'^{ac}) = 2$. Compare with Proposition 9.17.18, part 1, where the base is $E = K_0(t_1)$ and $\operatorname{dist}(t_2, K^*_E) = 0$. Hint: $t_2 - \vartheta' = z$. Use Lemma 9.8.13 with $S = \{\vartheta'\}$ and $\theta = z$, and Lemma 9.8.14, part 3.
+9. In $F_*$, put $E' = K_0(\vartheta')$. Show that $\operatorname{dist}(t_2, E') = \operatorname{dist}(t_2, E'^{ac}) = 2$. Compare with Proposition 9.17.18, part 1, where the base is $E = K_0(t_1)$ and $\operatorname{dist}(t_2, K^*_E) = 0$. Hint: $t_2 - \vartheta' = z$. Use Lemma 9.8.13 with $S = \{\vartheta'\}$ and $\theta = z$, and Lemma 9.8.14, part 3. Example 9.19.7 carries this further.
 
 ### What this section does not prove
 
 - It does not prove FIN of Question 9.7.4 at any base on (O), and it gives no field where FIN fails.
 - It does not decide whether $\delta^* = \delta^{ac}$ on (O2), that is whether the Frobenius limit of Proposition 9.18.7 reaches $\delta^{ac}$.
 - It does not decide whether the case of Proposition 9.18.9 occurs on (O2). The referee report on the round 13 research notes claims that it does not, and we could not verify that claim.
-- It does not check that the field $F_V$ of Remark 9.18.13 meets Definition 9.1.1 and the main case of Setting S.
+- It does not check that the field $F_V$ of Remark 9.18.13 meets Definition 9.1.1 and the main case of Setting S (Proposition 9.19.3 does this).
 - It does not decide whether the field of Test 2 lies in cell 4. Theorem 9.18.1 needs the Hahn data of $F_*$ with fresh coefficients, and Lemma 9.8.13 says nothing over $\overline{\mathbb{F}}_2$.
 - It does not decide whether $\vartheta'$ has transcendental type over $K_0(z)$ in $F_*$.
 - It does not prove (IT') for any $h(k(x, u))$ with value group $\mathbb{Z}^m$. It does not exclude twisted towers with $\Lambda_n < \infty$ for each $n$, or with $\mu_n \ge 0$ for infinitely many $n$.

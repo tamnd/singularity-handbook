@@ -328,9 +328,9 @@ This statement is not in Lean.
 
 *Proof.* Theorem 9.11.10, part 3, gives the invariance. Let $F$ lie in (O). By Theorem 9.10.16, part 3, $\tau(F) \in \{1, 2\}$. If $\tau(F) = 2$, then $F$ is in (O2). Corollary 9.11.9, parts 1 and 2, gives the claims on the data of Theorem 9.4.6, and Theorem 9.11.10, part 4, the claim on the roots. If $\tau(F) = 1$, then after a swap $F \subseteq \operatorname{cl}(t_2)$ (Theorem 9.11.10, part 5), and $F$ lies in (O1-K) or in (O1-W). In (O1-K), $t_1 \notin L^{ac}$ by Corollary 9.11.6, part 1, Proposition 9.11.14, parts 1 and 3, give the claims on $\partial_1$ and $S_L$, and parts 4 and 5 give the claims on $A(U)$. The claim on side 2 is Theorem 9.11.10, part 4. The description of (O1-W) is the negation of the definition of Krasner approximable. If $t_1 \notin \hat F^p(x, t_2)$, then $\partial_1$ is bounded with some constant $C$ (Lemmas 9.11.11, part 1, and 9.11.2, part 1), and Lemma 9.11.12, part 2, gives the condition of (O1-W) with $c = C$. The $p$-degree $p^{m+2}$ gives $t_1 \notin \hat F^p(x, t_2)$ by Lemma 9.11.11, part 2. The equivalence with T5-R in cell 4 is Theorem 9.10.16, part 1, because M($F$) does not depend on the order of $t_1$ and $t_2$. The last claim is Proposition 9.11.14, part 5, on both sides. $\square$
 
-**Question 9.11.18 (the class (O2)).** Does some field of (O) have $\tau(F) = 2$? If so, does M($F$) hold for it?
+**Question 9.11.18 (the class (O2)).** Is (O2) empty? Equivalently (Remark 9.19.1), does M hold on each field of cell 4 with $\tau(F) = 2$?
 
-Status: open. The first question is a form of Question 9.8.26 and of Question 9.10.17, part 3.
+Status: open. The first question is a form of Question 9.8.26 and of Question 9.10.17, part 3. An earlier form of this question also asked whether M($F$) holds for a field of (O2). By Remark 9.19.1 the answer to that is no for each field, since M fails on (O2) by definition. A negative answer to Question 9.8.26 makes (O2) empty, and it is a strictly stronger statement.
 
 This statement is not in Lean.
 
