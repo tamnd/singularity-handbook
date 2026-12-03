@@ -1,7 +1,7 @@
 ---
 title: The Artin-Rees lemma and the intersection theorem of Krull
 nodes: []
-sources: [AM69, Mat, Mathlib]
+sources: [AM69, Mat, Mathlib, Stacks]
 status: drafted
 drafted_by: writer
 reviewed_by: []
@@ -9,6 +9,8 @@ reviewed_by: []
 ## The Artin-Rees lemma and the intersection theorem of Krull
 
 Let $R$ be a ring, let $I$ be an ideal of $R$ and let $M$ be an $R$-module. The powers of $I$ give a chain of submodules $M \supseteq IM \supseteq I^2 M \supseteq \dots$. For a submodule $N \subseteq M$ there are two natural chains in $N$: the chain $I^n N$ and the chain $I^n M \cap N$. The Artin-Rees lemma says that, for a Noetherian ring and a finitely generated module, the two chains are close to each other. This is the key to the exactness of completion in Section 4.2. A first consequence is the intersection theorem of Krull, which Section 3.2 used without proof.
+
+*Why the Artin-Rees lemma.* Resolution of singularities is a local problem, and many local questions are easier in the completion of a local ring. The node of Example 4.3.5 is a curve that is irreducible, but its completion shows two branches. To pass from a ring $R$ to its completion $\hat{R}$ and back, we need two facts of Section 4.2: completion is exact on finitely generated modules, and $\hat{R}$ is flat over $R$. Both facts rest on Theorem 4.1.5. The intersection theorem of Krull says that the $\mathfrak{m}$-adic topology of a Noetherian local ring is separated. Thus each nonzero element has a finite order (Section 3.2). The order is the first invariant of a singularity, and Volume 3 uses Corollary 4.1.8 to show that a Noetherian valuation ring is a discrete valuation ring (Volume 3, Section 1.1).
 
 ### Filtrations and the Rees algebra
 
@@ -75,10 +77,35 @@ Lean: `Singularity.Algebra.iInf_pow_eq_bot_of_isDomain`
 
 Lean: `Singularity.Algebra.iInf_pow_prod_eq`, `Singularity.Algebra.prod_mul_mem_eq_zero`
 
+### Worked examples
+
+**Example 4.1.11 (the constant of Artin-Rees).** Let $k$ be a field, let $R = M = k[x]$, let $I = (x)$ and let $N = (x^2)$. Then
+$$I^n M \cap N = (x^n) \cap (x^2) = (x^{\max(n, 2)}).$$
+*The constant $c = 2$ works.* For $n \ge 2$ we have $I^{n-2}(I^2 M \cap N) = x^{n-2}(x^2) = (x^n) = I^n M \cap N$.
+
+*The constant $c = 1$ does not work.* For $n \ge 2$ we have $I^{n-1}(IM \cap N) = x^{n-1}(x^2) = (x^{n+1})$, and this is not $(x^n)$. In the same way $c = 0$ gives $I^n N = (x^{n+2}) \ne (x^n)$. So the least constant is $c = 2$.
+
+*The two chains.* The chain $I^n N = (x^{n+2})$ and the chain $I^n M \cap N = (x^n)$ for $n \ge 2$ are not equal, but each term of one chain contains a term of the other. This is Corollary 4.1.6: $I^n N \subseteq I^n M \cap N \subseteq I^{n-2} N$.
+
+**Example 4.1.12 (the order of an element).** Let $k$ be a field, let $R = M = k[x, y]$, let $I = \mathfrak{m} = (x, y)$ and let $N = fR$ for a polynomial $f$ of order $d \ge 1$ at the origin. Thus $f = f_d + f_{d+1} + \dots$ with homogeneous parts $f_j$ of degree $j$ and $f_d \ne 0$. The ideal $\mathfrak{m}^n$ is the set of the polynomials whose terms all have degree at least $n$.
+
+*The intersection.* Let $h \ne 0$, and let $h_e$ be the homogeneous part of $h$ of least degree. Since $k[x, y]$ is a domain, $f_d h_e \ne 0$, and it is the homogeneous part of $fh$ of least degree. So $fh \in \mathfrak{m}^n$ if and only if $d + e \ge n$, that is, if and only if $h \in \mathfrak{m}^{n-d}$. This gives
+$$\mathfrak{m}^n \cap fR = f\mathfrak{m}^{n-d} \quad \text{for } n \ge d.$$
+*The constant.* Since $\mathfrak{m}^d \cap fR = fR$, the formula says $\mathfrak{m}^n \cap N = \mathfrak{m}^{n-d}(\mathfrak{m}^d \cap N)$, so $c = d$ works. The constant $c = d - 1$ does not work: $\mathfrak{m}^{n-d+1}(\mathfrak{m}^{d-1} \cap N) = f\mathfrak{m}^{n-d+1}$ does not contain $fx^{n-d}$. So the least constant is the order of $f$. For example, $f = y^2 - x^3$ has $c = 2$, and $f = y$ has $c = 1$.
+
+**Example 4.1.13 (the element $1 + a$ of Krull).** Let $k$ be a field, let $R = k[x]$, let $I = (x)$ and let $M = R/(x - 1)$. In $M$ the element $x$ acts as $1$, so $IM = M$ and $I^n M = M$ for each $n$. Thus $E = \bigcap_n I^n M = M \ne 0$, and $IE = E$, as Theorem 4.1.7 says. The element $a = -x$ of $I$ gives $1 + a = 1 - x$, and $1 - x$ kills $M$. Here $I$ is not in the Jacobson radical of $k[x]$, which is $0$, so Corollary 4.1.8 does not apply. After localization at the maximal ideal $(x)$ the module becomes $0$, because $x - 1$ is a unit in $k[x]_{(x)}$. This agrees with Corollary 4.1.8 for the local ring $k[x]_{(x)}$.
+
 ### The Lean proof
 
-Theorem 3.2.4 uses the case of Corollary 4.1.8 with $M = R$ and a local ring $R$. In Lean it is the Mathlib theorem `Ideal.iInf_pow_eq_bot_of_isLocalRing`, which the proof of `Singularity.Algebra.order_eq_top_iff` calls. The other results of this section are not yet in the Lean library of the project.
+Theorem 3.2.4 uses the case of Corollary 4.1.8 with $M = R$ and a local ring $R$. In Lean it is the Mathlib theorem `Ideal.iInf_pow_eq_bot_of_isLocalRing`, which the proof of `Singularity.Algebra.order_eq_top_iff` calls. The other results of this section are also in the Lean library of the project. The Lean line of each item names its declaration.
 
 ### Notes and references
 
-The lemma of Artin and Rees is [AM69, Proposition 10.9] in the language of filtrations, the form of Theorem 4.1.5 is [AM69, Corollary 10.10], and Corollary 4.1.6 is [AM69, Theorem 10.11]. Our proof with the Rees algebra follows [AM69, Chapter 10]. Matsumura proves the same results in [Mat, Section 8]. The intersection theorem of Krull is [AM69, Theorem 10.17]. Atiyah and Macdonald state it in the form that $E$ is the set of the elements of $M$ that some $1 + a$ with $a \in I$ kills, and Corollaries 4.1.8 and 4.1.9 are among the corollaries that follow it in [AM69, Chapter 10].
+The lemma of Artin and Rees is [AM69, Proposition 10.9] in the language of filtrations, the form of Theorem 4.1.5 is [AM69, Corollary 10.10], and Corollary 4.1.6 is [AM69, Theorem 10.11]. Our proof with the Rees algebra follows [AM69, Chapter 10]. Matsumura proves the same results in [Mat, Section 8]. The intersection theorem of Krull is [AM69, Theorem 10.17]. Atiyah and Macdonald state it in the form that $E$ is the set of the elements of $M$ that some $1 + a$ with $a \in I$ kills, and Corollaries 4.1.8 and 4.1.9 are among the corollaries that follow it: Corollary 4.1.8 is [AM69, Corollary 10.19] and [AM69, Corollary 10.20], and Corollary 4.1.9 is [AM69, Corollary 10.18]. In the Stacks project, the lemma of Artin and Rees is [Stacks, Tag 00IN], and the intersection theorem of Krull is [Stacks, Tag 00IP] for a local ring and [Stacks, Tag 00IQ] for an ideal in the Jacobson radical.
+
+### Exercises
+
+1. Let $k$ be a field, let $R = M = k[x]$, let $I = (x)$ and let $N = (x^m)$ with $m \ge 1$. Show that the least constant $c$ of Theorem 4.1.5 is $m$. Hint: follow Example 4.1.11. Compute $I^n M \cap N = (x^{\max(n, m)})$ and compare with $I^{n-c}(I^c M \cap N)$ for $c = m$ and $c = m - 1$.
+2. Let $R$ be a Noetherian ring, let $I$ be an ideal and let $x \in R$ be a nonzerodivisor. Show that there is $c$ such that $(I^n : x) \subseteq I^{n-c}$ for each $n \ge c$. Hint: apply Theorem 4.1.5 to $N = xR$ in $M = R$. If $xy \in I^n$, then $xy \in I^{n-c}(I^c \cap xR) \subseteq xI^{n-c}$. Cancel $x$.
+3. In the situation of Theorem 4.1.7, show that $E$ is the set of the elements $z \in M$ such that $(1 + a)z = 0$ for some $a \in I$. This is the form of [AM69, Theorem 10.17]. Hint: one inclusion is Theorem 4.1.7. For the other, $(1 + a)z = 0$ gives $z = -az$, so $z = (-a)^n z \in I^n M$ for each $n$.
+4. Let $k$ be a field, and let $A$ be the subring of $k(x, y)$ that $x$ and the elements $y/x^n$ for $n \ge 0$ generate. Show that the elements $x^i y^j$ with $j = 0$ and $i \ge 0$, or with $j \ge 1$ and $i \in \mathbb{Z}$, are a basis of $A$ over $k$. Show that the span $\mathfrak{m}$ of these elements other than $1$ is a maximal ideal. Let $R = A_\mathfrak{m}$. Show that $y \in \bigcap_n \mathfrak{m}^n R$, and deduce that $R$ is a local domain that is not Noetherian. Hint: $y = x^n \cdot (y/x^n)$ and $x, y/x^n \in \mathfrak{m}$. For the last claim use Corollary 4.1.8.
