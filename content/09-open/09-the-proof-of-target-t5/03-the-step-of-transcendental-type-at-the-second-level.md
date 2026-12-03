@@ -180,7 +180,7 @@ Status: a summary of results of Sections 3.58 and 3.59, with their status. The s
 
 This statement is not in Lean.
 
-In cases 1 and 2 the obstruction is to the method and not to the property M: M($F$) holds, but Theorem 9.3.7 over $E$ does not prove it. In case 3, outside the cases of Proposition 3.59.22, we do not know if M($F$) holds. Over $E$ the polynomial $g = X^2 + X + t_1$ has the value $2\nu(t_2 - c)$ at $c \in E$, which is not fixed on any ball, while $\nu(g(t_2)) = \nu(z) > 0$. So no center $c \in E$ gives $g(t_2)$ as $g(c)$ times a unit, and Step 3 of Theorem 9.3.7 fails (Section 3.58, after Proposition 3.58.12). Sections 9.4 and 9.5 will treat this case, and Section 9.7 states what stays open in case 3 (Questions 9.7.7 and 9.7.8).
+In cases 1 and 2 the obstruction is to the method and not to the property M: M($F$) holds, but Theorem 9.3.7 over $E$ does not prove it. In case 3, outside the cases of Proposition 3.59.22, we do not know if M($F$) holds. Over $E$ the polynomial $g = X^2 + X + t_1$ has the value $2\nu(t_2 - c)$ at $c \in E$, which is not fixed on any ball, while $\nu(g(t_2)) = \nu(z) > 0$. So no center $c \in E$ gives $g(t_2)$ as $g(c)$ times a unit, and Step 3 of Theorem 9.3.7 fails (Section 3.58, after Proposition 3.58.12). Sections 9.4 and 9.5 treat this case. They prove M($F$) in several subcases (Propositions 9.5.6 and 9.5.7, Theorem 9.5.20), and Section 9.7 states what stays open in case 3 (Questions 9.7.7 and 9.7.8).
 
 ### Exercises
 
