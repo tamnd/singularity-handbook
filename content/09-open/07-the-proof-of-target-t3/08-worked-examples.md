@@ -1,7 +1,7 @@
 ---
 title: Worked examples
 nodes: []
-sources: [Kuh-book, Kap42, Har, Mat]
+sources: [Kuh-book, Kap42, Har, Mat, KK05]
 status: drafted
 drafted_by: writer
 reviewed_by: []
@@ -29,7 +29,7 @@ Each example names the result that it illustrates. The table is a guide.
 | 7.8.8, 7.8.9 | a field that is not rational, with $d \le m$, and its HR coordinates | Theorem 7.3.12, Lemma 7.5.7 |
 | 7.8.10 to 7.8.12 | a good ring, HR and M for that field | Lemma 7.5.33, Proposition 7.5.34, Theorem 7.5.36, Corollary 7.5.39 |
 | 7.8.13 to 7.8.17 | steps by a $p$-th root | Lemma 7.4.29, Propositions 7.4.28 and 7.4.30, Sections 6.12, 6.15, 6.16 and 6.22 |
-| 7.8.18 to 7.8.22 | fields where a hypothesis fails | Definition 7.1.1, Corollary 7.5.23, Lemma 7.5.7 |
+| 7.8.18 to 7.8.21 | fields where a hypothesis fails | Definitions 7.1.1 and 7.1.2, Lemma 7.5.7, Corollary 7.5.23 |
 
 ### The key polynomials of a wild field
 
@@ -378,7 +378,7 @@ because $t^p = \sum_{i \ge 1}c_i^px_1^{-1/p^{i-1}}$. The sum has a value at leas
 
 (4) We have $k(t^{-1}, x) = k(t, x)$ and $\nu(t^{-1}) = 1/p > 0$, so the family is a positive rational coordinate system by Remark 6.12.5, part 2. The element $x_1$ is $\zeta^v$ with $v = (0, 1, 0, \dots, 0) \notin p\mathbb{Z}^{m+1}$ and $u = 1$. The root $x_1^{1/p} = y^{1/p}$ lies in $H_\Delta$, and the argument of part 2 gives $\nu(x_1 - b^p) \in p\Gamma$ for each $b$. For $m = 3$ the field $\mathbb{F}$ is the field of the example after Corollary 6.12.2. $\square$
 
-The steps in part 3 follow the proof of Lemma 7.4.29, part 3. At each step the leading term of $g_3 - b^p$ is a constant times a $p$-th power of a monomial in $y$, and an element of $\mathbb{F}$ with the right leading term improves $b$. Exercise 5 asks for the next step. The distance $2$ is a limit of these values, and no step reaches it.
+The steps in part 3 follow the proof of Lemma 7.4.29, part 3: an element of $\mathbb{F}$ with the right leading term improves $b$. Exercise 5 gives the next step. No step reaches the distance $2$.
 
 **Theorem 7.8.14 (the element X_1 + T^2 is good).** Let $m \ge 1$, let $\mathbb{F}$ be a rational complete field of rational rank $m$ of the analytic regime, and let $(T, X_1, \dots, X_m)$ be a rational coordinate system of $\mathbb{F}$. Then $c = X_1 + T^2$ is not in $\mathbb{F}^p$, and $c \in \mathcal{G}(\mathbb{F})$. The same holds for $X_1 + \lambda T^2$ with $\lambda \in k^\times$.
 
@@ -405,7 +405,7 @@ The span of these vectors contains $\delta$ and $e_0$, so it contains $e_1 = \pm
 **Remark 7.8.15 (where Theorem 7.8.14 stands).**
 1. Remark 6.14.7, part 5, shows that neither the test of Theorem 6.14.6 nor Proposition 6.12.9 decides $c = X_1 + T^2$ in the coordinates $(T, X)$ when $p$ is odd and $q_1 = 0$. The proof of Theorem 7.8.14 changes the coordinates. In Case 2 the element is a monomial times a unit in monomial coordinates. In Case 1 the root $\theta$ replaces $T$.
 2. For $p$ odd, Theorem 6.17.9 with $A = Z^2 + X_1$, $B = 1$ and $n = 2 < p$ also gives $c \in \mathcal{G}(\mathbb{F})$. Its part 4 depends on Theorem 3.47.2 unless $e = 1$. Theorem 7.8.14 is a second proof that uses neither Section 3.50 nor Theorem 3.47.2.
-3. The proof of Case 2 works for each binomial $\zeta^\alpha + \lambda\zeta^\beta$ with $\lambda \in k^\times$, $\nu(\zeta^\alpha) \ne \nu(\zeta^\beta)$ and $\alpha \notin p\mathbb{Z}^{m+1}$ or $\beta \notin p\mathbb{Z}^{m+1}$. Exercise 4 asks for the details. When $\nu(\zeta^\alpha) = \nu(\zeta^\beta)$, the vector $\alpha - \beta$ lies in the kernel of the value map $\mathbb{Z}^{m+1} \to \Gamma$, and the leading terms can cancel. Case 1 handles this for $X_1 + T^2$ by an explicit coordinate system.
+3. Case 2 works for each binomial with two different values (Exercise 4). When the values are equal, the leading terms can cancel, and Case 1 handles this for $X_1 + T^2$ by an explicit coordinate system.
 
 Status: a remark. Part 2 restates Theorem 6.17.9 with its status. Part 3 is Exercise 4.
 
@@ -452,24 +452,96 @@ This statement is not in Lean.
 
 Now let $w < -(2p+1)/(p(p-1))$. The element $x$ is a coordinate of $\mathbb{F}$ by Proposition 6.16.4, part 1, so it is good by Proposition 7.4.28, part 4, and $d(x) = e_0(x) = d_0(x) = 2$. Put $r = ty^{1-p}$. Then $\nu(r) = -1/p + (1 - p)w$, and $\nu(r) > 2$ if and only if $(p - 1)w < -(2 + 1/p)$, which is our case. By Corollary 6.15.5, $x + r$ is good. Now $c = y^p(x + r)$, so $c$ is good by Proposition 7.4.28, part 3. $\square$
 
-Theorem 6.16.10 gives the same result in one line, because $c$ has no tie and (UP) holds for $\mathbb{F}_0$ by Corollary 6.22.21. The proof above shows what the spectator lemma does inside that theorem: it splits $c$ into a good leading part and a remainder beyond the distance of the leading part.
+Theorem 6.16.10 gives the same result at once, because $c$ has no tie and (UP) holds for $\mathbb{F}_0$ by Corollary 6.22.21. The proof above opens that theorem: it splits $c$ into a good leading part and a remainder beyond its distance.
 
 ### Where the hypotheses fail
 
-(to be written)
+The examples below show what goes wrong when one hypothesis is dropped. Each one marks the boundary of a definition or of a lemma of Sections 7.1 to 7.5.
+
+**Example 7.8.18 (three valued function fields outside the Setting).** Let $m = 1$, and let $F = k(x, t)$ with $x, t$ algebraically independent over $k$.
+1. Let $\nu(\sum a_{ij}x^it^j)$ be the least pair $(i, j)$ with $a_{ij} \ne 0$ in the lexicographic order of $\mathbb{Z}^2$, extended to $F$. The value group is $\mathbb{Z}^2$ with this order. It has the rank two, so $\nu$ has no real values.
+2. Let $\nu$ be the Gauss valuation over the $x$-adic valuation of $k(x)$: $\nu(\sum_ja_j(x)t^j) = \min_j\operatorname{ord}_x(a_j)$. It has the rank one and the value group $\mathbb{Z}$, but its residue field is $k(\bar t)$, not $k$.
+3. Let $\nu$ be the monomial valuation with $\nu(x) = 1$ and $\nu(t) = \sqrt 2$ of Example 7.5.2. It has the rank one and the residue field $k$, but the rational rank $2 = \operatorname{trdeg}_kF$.
+
+None of the three fields is in the Setting for any $m$. In each case $\operatorname{rr}\Gamma + \operatorname{trdeg}_k(\text{residue field}) = 2 = \operatorname{trdeg}_kF$, so the valuation is an Abhyankar valuation (Volume 3, Definition 2.2.3), and it has local uniformization by [KK05]. A field in the Setting has $\operatorname{rr}\Gamma = m$ and the residue field $k$, so the left side is $m$, one less than $\operatorname{trdeg}_kF = m + 1$. This illustrates Definition 7.1.1: Target T3 is about the valuations one step below the Abhyankar bound.
+
+Status: elementary, from Example 7.5.2, Volume 3, Definition 2.2.3, and [KK05]. New in this text, with no check by a second person.
+
+This statement is not in Lean.
+
+*Proof.* (1) The least exponent of a product is the sum of the least exponents, so $\nu$ is a valuation. The convex subgroup $0 \times \mathbb{Z}$ is proper and not $0$, so the rank is two. (2) The Gauss valuation is a valuation with value group $\mathbb{Z}$, and the residues of $1, t, t^2, \dots$ are linearly independent over $k$, so the residue field contains $k(\bar t)$. Its valuation ring is $k[x, t]_{(x)}$, a regular local ring, so local uniformization holds here directly. (3) This is Example 7.5.2: the values $1$ and $\sqrt 2$ are linearly independent over $\mathbb{Q}$. $\square$
+
+**Example 7.8.19 (a rational complete field outside the analytic regime).** Let $E = k(x, u)$ be the field of Example 7.2.6, with $\hat E = P$. Then $P$ is a rational complete field of rational rank $1$ with the rational coordinate system $(u, x)$, and $[P : P^p] = 1$. So $P$ is not of the analytic regime, and (UP$_1$) says nothing about $P$, because $P = P^p$. The field $P(w)$ of Example 7.8.8 is a second such field. It is the completion of a field that is not rational.
+
+This illustrates Definition 7.1.2, part 2, and the hypothesis $d = m + 1$ of Theorem 7.4.9. For fields with $d \le m$ the completion is not where HR is decided. Section 7.3 decides HR for them by the coordinates of Theorem 7.3.12.
+
+Status: elementary, from Examples 7.2.6, 7.8.8 and 7.8.9. New in this text, with no check by a second person.
+
+This statement is not in Lean.
+
+*Proof.* The field $P$ is complete, its residue field is $k$, and $\Gamma_P = \mathbb{Z}[1/p]$ has the rational rank $1$ (Example 7.2.6 and (F4)). The elements $u$ and $x$ are algebraically independent over $k$, $\nu(x) = 1 \ne 0$, and $k(u, x) = E$ is dense in $\hat E = P$. So $P$ is a rational complete field of rational rank $1$. It is perfect, so $[P : P^p] = 1 < p^2$. For $P(w)$, Example 7.8.8, part 3, gives that $P(w) = \hat F$ is perfect. By Example 7.8.9, part 2, with $\lambda \ne 0$, the rational field $E' = k(x, t')$ is dense in $F$, so it is dense in $\hat F$, and $(t', x)$ is a rational coordinate system of $P(w)$. $\square$
+
+**Example 7.8.20 (two extensions that do not lie in the henselization).** Let $E = k(x, u)$ be the field of Example 7.2.6.
+1. The field $F = E(w)$ of Example 7.8.8 is separable over $E$, and $E$ is not dense in $F$.
+2. The field $F' = E(x^{1/p}) = k(x^{1/p}, u)$ is in the Setting, $E$ is dense in $F'$, and $F' | E$ is purely inseparable of degree $p$.
+3. Neither $F$ nor $F'$ embeds in $E^h$ over $E$, respecting the valuations.
+
+This illustrates the two conditions of Lemma 7.5.7. Each example keeps one condition and loses the other.
+
+Status: elementary, from Example 7.2.6, Example 7.8.8 and Lemma 7.5.7. New in this text, with no check by a second person.
+
+This statement is not in Lean.
+
+*Proof.* (1) The polynomial $X^p - X - x^{-q}$ has the derivative $-1$, so $F | E$ is separable. By Example 7.8.8, part 3, $\hat F = P(w) \ne P = \hat E$, so $E$ is not dense in $F$. (2) The pair $(x, u)$ is a $p$-basis of $E$, so $x \notin E^p$ and $x^{1/p} \notin E$. So $[F' : E] = p$, and $F' | E$ is purely inseparable. The element $x^{1/p} = y^{1/p}$ lies in $P$, so $E \subseteq F' \subseteq P = \hat E$, and $E$ is dense in $F'$. The field $F'$ has the transcendence degree $2$, values in $\mathbb{Z}[1/p]$ and the residue field $k$, so it is in the Setting. (3) Lemma 7.5.7. $\square$
+
+Both $F$ and $F'$ still satisfy HR. For $F$ this is Example 7.8.9. For $F'$ it is trivial, because $F' = k(x^{1/p}, u)$ is rational.
+
+**Example 7.8.21 (a tame field whose value group is not finitely generated).** Let $F = k(x, u)$ be the field of Example 7.2.22, with $u = \sum_{i \ge 1}x^{1 - \ell^{-i}}$ for a prime $\ell \ne p$. Then $F$ is tame, and $\Gamma_F$ is not finitely generated. So the converse of Corollary 7.5.23, part 1, fails. HR($F$) holds with $x_1 = x$ and $t = u$, and Corollary 7.5.23, part 2, puts $E' = F$ in case (A).
+
+Status: elementary, from Theorem 6.10.25, with its status. New in this text, with no check by a second person.
+
+This statement is not in Lean.
+
+*Proof.* By Theorem 6.10.25, $s = 1 = m$, so $F$ is tame. The group $\Gamma_F$ lies in $\mathbb{Z}[1/\ell]$, which has the rank one, and it is not cyclic by that theorem. A finitely generated subgroup of $\mathbb{Q}$ is cyclic, so $\Gamma_F$ is not finitely generated. The field $F$ is the rational function field $k(x, u)$, so HR($F$) holds with $(x, u)$. The last claim is Corollary 7.5.23, part 2. $\square$
+
+So case (A) is not a sign of a wild field. Wildness is measured by $s$, not by the size of the value group.
 
 ### Exercises
 
-(to be written)
+1. In Example 7.8.1, show that $Q_2(u)^p + M_2(u) + x^{2p^2 - p}Q_2(u) = \sum_{i \ge 3}x^{p^2i - p^{2-i}}$, and that its value $3p^2 - 1/p$ lies in $\Gamma_1$. Hint: write $Q_2(u) = \sum_{i \ge 3}x^{pi - p^{1-i}} - \sum_{i \ge 2}x^{2p - 1 + i - p^{-i}}$. In the sum of the three series, the term of $Q_2(u)^p$ for $i = 2$ in the second sum cancels the first term of $M_2(u) = x^{2p^2 + p - 1}u$, and the other terms cancel in pairs.
+2. Let $F_0 = k(x_1, u)$ with $u = \sum_{n \ge 1}x_1^{n!}$, the field of Example 7.2.5, and let $F = F_0(x_2, \dots, x_m)$ with spectators as in Lemma 7.8.3. Show that $(s, d) = (m, m)$, so $F$ is tame. Hint: $\hat F_0 = k((x_1))$ has the $p$-basis $\{x_1\}$. Use Lemma 7.8.3, parts 2 and 6, with $E_0 = F_0$, $b = x_1$, the termwise derivative $\delta_0 = d/dx_1$ and $C_0 = 1$.
+3. Let $E = k(x, u)$ be the field of Example 7.2.6, and let $w_0 = -\sum_{n \ge 0}(xu)^{p^n}$. Show that $w_0 \in P$, $w_0^p - w_0 = xu$, $F_0 = E(w_0) = k(x, w_0)$ is rational, $F_0 \subseteq E^h$ and $\hat F_0 = P$. Compare with Example 7.8.8. Hint: $\nu(xu) = 2 - 1/p > 0$, and $P$ is complete and perfect. Then $u = (w_0^p - w_0)/x$, and Lemma 7.5.7 applies.
+4. Let $\mathbb{F}$ and $\zeta$ be as in Theorem 7.8.14, let $\lambda \in k^\times$, and let $\alpha \ne \beta$ in $\mathbb{Z}^{m+1}$ with $\nu(\zeta^\alpha) < \nu(\zeta^\beta)$, and with $\alpha \notin p\mathbb{Z}^{m+1}$ or $\beta \notin p\mathbb{Z}^{m+1}$. Show that $\zeta^\alpha + \lambda\zeta^\beta$ is good. Hint: if $\alpha \notin p\mathbb{Z}^{m+1}$, write $\beta - \alpha = n\delta_0$ with $n \ge 1$ and $\delta_0$ primitive, and follow Case 2 of the proof with $\delta_0$ and the unit $1 + \lambda\zeta'^n_0$. If $\alpha \in p\mathbb{Z}^{m+1}$, divide by $\zeta^\alpha$, subtract $1$, and use Lemma 6.12.6 and Proposition 7.4.28, part 3.
+5. In Example 7.8.13, part 3, assume $c_2 \ne 0$, and let $b = x_2 + c_1t^{-1}$. Put $\psi = t^p - (c_2^p/c_1)t - c_1^px_1^{-1}$. Show that $\nu(\psi) = -1/p^2$, and find $\lambda \in k$ with $\nu(g_3 - (b + \lambda t^{-2}\psi)^p) > 2 - 1/p$. Hint: the coefficient of $x_1^{-1/p^2}$ in $\psi$ is $D_2(c)/c_1$, with $D_2(c) = c_1c_3^p - c_2^{p+1} \ne 0$ by (G). The leading term of $g_3 - b^p$ is $(c_2/c_1)^px_1^{2 - 1/p}$, and $\lambda = c_1^2c_2/D_2(c)$.
+6. In the field of Example 7.8.16, let $c = T^2 + x_1^{-1} + x_2^{-1}$. Compute $d(c)$ and the direction of $c$ for $p = 2$ and for $p$ odd. Hint: for $p = 2$ the formula gives $d(c) = 0$ and $\lambda = (0, 1, 1, 0, \dots, 0)$. For $p$ odd, $\nu(2T) < 0$ decides.
+7. In Example 7.8.13, show that $t + x_2$ is good, that $d(t + x_2) = 0$, and that the link $L \subseteq L((t + x_2)^{1/p})$ is immediate. Hint: Corollary 6.15.5 with $r = x_2$, since $\nu(x_2) = \tau > 0 = d(t)$. For the link, Theorem 6.15.3 gives an isomorphism of valued fields between $\mathbb{F}((t + x_2)^{1/p})$ and $\mathbb{F}(t^{1/p})$.
+8. Let $n \ge 1$, $\lambda \in k^\times$, and let $\mathbb{F}$ and $(T, X)$ be as in Theorem 7.8.14. Show that $X_1 + \lambda T^n$ is good. Hint: if $p \mid n$, use Proposition 7.4.28, parts 3 and 4. If $\nu(X_1) = n\nu(T)$, the family $(\theta, T, X_2, \dots, X_m)$ is a rational coordinate system of $\mathbb{F}(\theta)$, as in Case 1. Otherwise use Exercise 4.
+9. In the setting of Example 7.8.17, let $c' = ty^p + xy$. Compute $e_1(c')$ and $e_p(c')$, show that $c'$ has no tie, and show by hand that $c'$ is good for each irrational $w$. Hint: $e_1(c') = 1 + w$ and $e_p(c') = pw$. If $w > 1/(p - 1)$, approximate $t$ by a $p$-th power and use Proposition 6.16.6, part 2, for $xy$. If $w < 1/(p - 1)$, write $c' = y^p(t + xy^{1 - p})$ and use $d(t) = 0$.
+10. In Example 7.8.9, part 2, show that $F \subseteq E'^h$ follows from the separability of $F | E'$ and the density of $E'$ in $F$ alone, by Lemma 7.5.7. Check that this part of the proof does not use Example 7.8.8, part 5. Hint: part 5 is only used to show that HR($F$) is not trivial.
 
 ### What this section does not prove
 
-(to be written)
+- It does not prove (UP$_m$) or Target T3 for any $m \ge 3$. Each example decides single fields or single elements. Both statements stay open for $m \ge 3$.
+- It does not give a field in the Setting where HR fails, and it does not give an element $c$ of a rational complete field of the analytic regime that is not good. No such field and no such element is known.
+- It does not decide the pairs $(s, d)$ that Remark 7.8.7 leaves open, for example $(0, 0)$, $(0, 1)$ and $(0, 2)$ for $m = 2$.
+- It does not prove the results of Chapter 6 that it uses. They keep their status, and some of them depend on Theorem 3.47.2.
+- It does not repeat Section 7.6 or Section 7.7.
 
 ### Status
 
-(to be written)
+- Lemma 7.8.3 and Theorem 7.8.14 are new. They are claims with a written proof, with no check by a second person. Theorem 7.8.14 does not use Section 3.50 or Theorem 3.47.2.
+- Example 7.8.5 is new. It answers Question 6.10.28 with yes, and the first part of Question 6.6.13 with no, for each $m \ge 2$. It rests on Lemma 7.8.3 and Theorem 6.10.20.
+- Example 7.8.13, part 4, answers the question at the end of Remark 6.12.8 with yes. It is elementary.
+- The other examples are elementary computations from the results that they name, with the status of those results. They are new in this text, and no second person has checked them.
+- Remarks 7.8.7 and 7.8.15 are summaries.
+- No outside expert has read this section. No statement of this section is in Lean.
 
 ### Notes and references
 
-(to be written)
+The Hahn fields $k((y^G))$ go back to Hahn, and their use for maximal valued fields to Kaplansky [Kap42]. The field of Example 7.2.6 and the fields of Section 6.10 come from Chapter 6 of this book. The proof that the curve of Example 7.8.8 is not rational is the classical computation of a Weierstrass semigroup.
+
+- [Kap42] I. Kaplansky, Maximal fields with valuations, Duke Math. J. 9 (1942), 303-321. Used: the background of the Hahn fields of the conventions.
+- [Har] R. Hartshorne, Algebraic Geometry, Springer, 1977. Used: Chapter IV, Sections 1 and 2, the theorem of Riemann and Roch and Lüroth's theorem, in Example 7.8.8, part 5.
+- [Mat] H. Matsumura, Commutative Ring Theory. Used: the Jacobian criterion and the facts on regular local rings, in Examples 7.8.8, 7.8.10 and 7.8.12.
+- [Kuh-book] F.-V. Kuhlmann, Valuation Theory, book in preparation. Used: completions and henselizations, through the facts (F1) to (F6) and (H1) to (H6).
+- [KK05] H. Knaf and F.-V. Kuhlmann, Abhyankar places admit local uniformization in any characteristic, Ann. Sci. École Norm. Sup. (4) 38 (2005), 833-846. Used: local uniformization of Abhyankar valuations, in Example 7.8.18.
