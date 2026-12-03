@@ -95,7 +95,7 @@ In the cell 3 the input is Target T1 in the form of Theorem 4.1.3. This form giv
 3. Let $S \subseteq \mathcal{O}_\nu$ be finite, and let $L$, $w$, $q$ and the tower $K_0 = M_0 \subsetneq \dots \subsetneq M_r = K$ be as in Proposition 11.1.6, for $(K, \nu)$ in the place of $(F, \nu)$. Then $L$, $K_0$ and each $M_i$ satisfy M and have a good ring.
 4. T7 and T7$^{\mathrm{rc}}$ hold in the cell 3 for each $n \ge 4$.
 
-This statement is not in Lean. Local uniformization of the pairs with $s = 1$ and a finitely generated value group is proved in Lean: the statement `Singularity.LocalUniformizationDefectOneFinitelyGenerated p r` has the proof `Singularity.T1Proof.localUniformizationDefectOneFinitelyGenerated_holds`. The property M of Theorem 4.1.3 and the closure of Proposition 11.2.6 are not in Lean.
+This statement is not in Lean. Local uniformization of the pairs with $s = 1$ and a finitely generated value group is proved in Lean: the statement `Singularity.LocalUniformizationDefectOneFinitelyGenerated p r` has the proof `Singularity.T1Proof.localUniformizationDefectOneFinitelyGenerated_holds`. The property M of Theorem 4.1.3 is proved in Lean for each prime $p$: the statement `Singularity.PropertyMDefectOneFinitelyGenerated p r` has the proof `Singularity.T1PropertyM.propertyMDefectOneFinitelyGenerated_holds` (tamnd/singularity-lean#712). The good ring of Theorem 4.1.3 and the closure of Proposition 11.2.6 are not in Lean.
 
 Status: proved in this handbook from Theorem 4.1.3 (Target T1). The status of the result is the status of Theorem 4.1.3: a result of this project with a written proof, read inside the project, that no outside expert has read. The steps from Theorem 4.1.3 to this theorem are elementary.
 

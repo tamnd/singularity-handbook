@@ -39,7 +39,7 @@ Table 14.8.1. The ledger of Target T0.
 | C5 | the reduction to rank one | [NS14, Theorem 1.1], [Tem23, Theorem 2.3.1] | cited; the handbook proof of the step is (R1) | `Singularity.RankOneReductionInDim p n` and `Singularity.RankOneReductionOverField k n`, named hypotheses | T6 |
 | R1 | arrow (a), Proposition 13.5.5 (Proposition 3.43.8) | this volume | result of this project | not in Lean; the proofs use (C5) in its place | T6 |
 | R2 | arrow (b), Corollary 13.4.6 (Lemma 3.43.4) | this volume | result of this project | `Singularity.hasLocalUniformization_of_residueTrdeg_ne_zero`, proved | T6 |
-| R3 | the finitely generated part of the cell $(n - 1, 1)$, Theorem 4.1.1 and Theorem 14.4.2 | Part 4 | result of this project | `Singularity.T1Proof.localUniformizationDefectOneFinitelyGenerated_holds p r`, proved; #509, #667 | T1 |
+| R3 | the finitely generated part of the cell $(n - 1, 1)$, Theorem 4.1.1 and Theorem 14.4.2 | Part 4 | result of this project | `Singularity.T1Proof.localUniformizationDefectOneFinitelyGenerated_holds p r`, proved; #509, #667. The property M: `Singularity.T1PropertyM.propertyMDefectOneFinitelyGenerated_holds p r`, proved; #712 | T1 |
 | K2 | the cell $(3, 1)$ with $\Gamma$ not finitely generated, Conjecture 14.4.3 (Conjecture 13.11.2) | Section 2.7 | open for each prime $p$ | `Singularity.LocalUniformizationDefectOneNotFinitelyGenerated p 3`, statement only; field `k2`; #687 | T0; served by T2, T3, T7 |
 | K3 | the cells $(2, 2)$ and $(1, 3)$ outside the complete case, Conjecture 14.4.6 (Conjecture 13.11.4) | Section 2.7 | open for each prime $p$ | `Singularity.LocalUniformizationNotCompleteCell p r s`, statement only; field `k3`; #687 | T0; served by T4, T5, T7, T9 |
 | G | $\mathrm{G}(p) = \mathrm{G}_4(p)$, Definition 14.5.2 (Conjecture 13.11.7) | Remark 3.43.13 | open for each prime $p$ | `Singularity.LocalUniformizationOfAlgClosedFour`, statement only | T0 |
@@ -54,7 +54,7 @@ Table 14.8.1. The ledger of Target T0.
 | $\mathrm{Patch}(p, n)$ | patching in dimension $n$, Definition 14.1.2 | Section 14.1 | open for $n \ge 4$ | planned `Singularity.PatchInDim p n`; #702 | T0 |
 | Thm 14.6.2 | (K2), (K3), (G) and (P) give $\mathrm{Res}(p, 4)$ | Section 14.6 | result of this project with cited input | planned `Singularity.T0Assembly.resolutionDimFourCharP_of_kernels`; #702. Steps 1 to 3: `Singularity.localUniformizationFour_of_cellTable_of_arrows`, proved with named hypotheses | T0 |
 | Thm 14.7.5 | the kernels in each dimension $m \le n$ and $\mathrm{Patch}(p, n)$ give $\mathrm{Res}(p, n)$ | Section 14.7 | result of this project with cited input | planned `Singularity.resolutionInDim_of_kernels`; #702. One step: `Singularity.localUniformizationAlgClosedInDim_of_cells`, proved with named hypotheses | T0 |
-| T1 | Theorem 4.1.1 | Part 4 | result of this project | `Singularity.T1Proof.localUniformizationDefectOneFinitelyGenerated_holds`, proved; #509, #667 | T1; it is (R3) |
+| T1 | Theorem 4.1.1 | Part 4 | result of this project | `Singularity.T1Proof.localUniformizationDefectOneFinitelyGenerated_holds`, proved; #509, #667. The property M: `Singularity.T1PropertyM.propertyMDefectOneFinitelyGenerated_holds`, proved; #712 | T1; it is (R3) |
 | T2 | Theorem 5.1.1 | Part 5 | a claim of this project, no outside reading | milestone #580 | T2; serves (K2), the tame part |
 | T3 | Theorem 7.1.3 | Parts 6 and 7 | proved under the hypothesis (UP$_3$), which is open | milestone #673 | T3; serves (K2), the wild part |
 | T4 | Theorem 8.1.2 | Part 8 | result of this project; it names no case of K3 | milestone #676 | T4; serves (K3) |
@@ -134,7 +134,7 @@ The parts on main are these.
 - The statements of the problem and of the two layers: `Singularity.ResolutionDimFourCharP`, `Singularity.ResolutionInDim`, `Singularity.LocalUniformizationInDim`, `Singularity.LocalUniformizationFour` and `Singularity.resolution_of_localUniformization_four`.
 - The cells and the kernels: `Singularity.LocalUniformizationCell`, `Singularity.LocalUniformizationCellAlgClosed`, `Singularity.LocalUniformizationDefectOneNotFinitelyGenerated`, `Singularity.LocalUniformizationNotCompleteCell`, `Singularity.LocalUniformizationCompleteCase` and the structure `Singularity.T6CellTableFour` (#687).
 - The ground field: `Singularity.LocalUniformizationOfAlgClosedFour` and `Singularity.LocalUniformizationOfPerfectFour`.
-- Target T1: `Singularity.T1Proof.localUniformizationDefectOneFinitelyGenerated_holds`, proved (#667).
+- Target T1: `Singularity.T1Proof.localUniformizationDefectOneFinitelyGenerated_holds`, proved (#667). The property M of Target T1: the statements `Singularity.PropertyMDefectOneFinitelyGenerated` and `Singularity.PropertyMDefectOneFinitelyGeneratedFour`, with the proofs `Singularity.T1PropertyM.propertyMDefectOneFinitelyGenerated_holds` and `Singularity.T1PropertyM.propertyMDefectOneFinitelyGeneratedFour_holds`, for each prime $p$ (#712). The proof of Theorem 14.6.2 does not use the property M.
 - The case split: `Singularity.localUniformizationAlgClosedInDim_of_cells`, `Singularity.localUniformizationCellAlgClosed_four_of_cellTable`, `Singularity.localUniformizationAlgClosedFour_of_cellTable_of_arrows` and `Singularity.localUniformizationFour_of_cellTable_of_arrows`, proved with named hypotheses.
 - The consequences: `Singularity.purelyInseparableHypersurfaceResolution_four`, `Singularity.purelyInseparableHypersurfaceResolution_of_resolutionInDim` and `Singularity.regularAlterationInDim_of_resolutionInDim`, proved from the statement of resolution.
 
@@ -179,6 +179,7 @@ Status: elementary.
 - Proposition 14.8.2 and Corollary 14.8.3 are elementary.
 - Proposition 14.8.4 is elementary on paper. Its Lean form is planned in tamnd/singularity-lean#702.
 - Examples 14.8.5 to 14.8.7 add no claim.
+- Rows R3 and T1 record the Lean proof of the property M of Target T1 (tamnd/singularity-lean#712, release 0.5.3). No reader outside the project has checked it.
 - Target T0 is open for each prime $p$.
 
 ### Notes and references

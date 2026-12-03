@@ -62,7 +62,7 @@ The results of this project are these. Each has a written proof in the handbook.
 
 - (R1) Arrow (a), the reduction of rank at least 2: Proposition 13.5.5, which is Proposition 3.43.8.
 - (R2) Arrow (b), the change of the ground field: Corollary 13.4.6, which is Lemma 3.43.4. Lean: `Singularity.hasLocalUniformization_of_residueTrdeg_ne_zero`, proved.
-- (R3) Target T1: Theorem 4.1.1 (Theorem 13.9.4). Over an algebraically closed field, a valuation of rank one with residue field $k$ and value group $\mathbb{Z}^{n-1}$ in transcendence degree $n$ has local uniformization. Lean milestone tamnd/singularity-lean#509; the part on local uniformization is proved as `Singularity.T1Proof.localUniformizationDefectOneFinitelyGenerated_holds` (tamnd/singularity-lean#667).
+- (R3) Target T1: Theorem 4.1.1 (Theorem 13.9.4). Over an algebraically closed field, a valuation of rank one with residue field $k$ and value group $\mathbb{Z}^{n-1}$ in transcendence degree $n$ has local uniformization. Lean milestone tamnd/singularity-lean#509; the part on local uniformization is proved as `Singularity.T1Proof.localUniformizationDefectOneFinitelyGenerated_holds` (tamnd/singularity-lean#667), and the property M as `Singularity.T1PropertyM.propertyMDefectOneFinitelyGenerated_holds` (tamnd/singularity-lean#712).
 
 The open statements are these. Each is open for each prime $p$.
 
@@ -75,7 +75,7 @@ The targets of this volume serve the list as follows. Target T1 is (R3), and it 
 
 | Target | Part | Statement | Serves | Status | Lean milestone |
 |---|---|---|---|---|---|
-| T1 | 4 | Theorem 4.1.1 | (R3), cell $(3, 1)$, $\Gamma$ finitely generated | result of this project | #509, proved in #667 |
+| T1 | 4 | Theorem 4.1.1 | (R3), cell $(3, 1)$, $\Gamma$ finitely generated | result of this project | #509, proved in #667; the property M in #712 |
 | T2 | 5 | Theorem 5.1.1 | (K2), the tame part | a claim of this project, no outside reading | #580 |
 | T3 | 6, 7 | Theorem 7.1.3 | (K2), the wild part | proved under the hypothesis (UP$_3$), which is open | #673 |
 | T4 | 8 | Theorem 8.1.2 | (K3), fields in the completion of the first level | result of this project; it names no case of K3 | #676 |
