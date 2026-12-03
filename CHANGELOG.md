@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Changed
+
+- Volume 5, Lemma 1.3.3: the Lean line now names `exists_etaleGenerator_of_finrank_adjoin_henselizationOver_le` and the related results of tamnd/singularity-lean step B3.4, which prove the second part from the henselization with the hypothesis $[K_0^hK : K_0^h] \le f$. A second proof through the inertia field and an example over $\mathbb{Q}(i)$ follow the proof. Only the identification $K^h = K_0^hK$ is still not in Lean.
+
 ## [0.8.28] - 2026-12-03
 
 ### Added
