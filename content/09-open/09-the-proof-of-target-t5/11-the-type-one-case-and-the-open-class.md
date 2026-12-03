@@ -284,6 +284,8 @@ because $N(U) \subseteq L$. The product gives $[S_L : L] \le [A(U) : N(U)]$.
 
 [Du, Proposition 1.5] holds for each extension of $\nu$ to the algebraic closure of $\hat K(X)$. So no comparison between the valuation of $\mathbb{M}$ and a valuation chosen in [Du] is needed in part 4. The step from M on (O) to Question 9.7.4 goes one way only: FIN at $k(x, t_2)$ removes the Krasner approximable part, and it says nothing on the rest.
 
+Corollary 9.16.4, part 1, proves parts 4 and 5 without [Du, Proposition 1.5] and without the hypothesis on $t_1$, with equality in part 4.
+
 **Proposition 9.11.15 (the elements of $F$ in $\operatorname{cl}(\emptyset)$).** Assume the data of T5-R. Then $F \cap \operatorname{cl}(\emptyset) = F \cap \bar K_0$.
 
 Status: a result of this project, with the cited input of Proposition 9.8.6. The proof is elementary. The proof in this section has not had an outside reading.
@@ -334,7 +336,7 @@ This statement is not in Lean.
 
 **Question 9.11.19 (the class (O1-K)).** Is the class (O1-K) empty? Equivalently, relative to [Du, Proposition 1.5]: for a field of cell 4 with $\tau(F) = 1$, $F \subseteq \operatorname{cl}(t_2)$ and $t_1$ Krasner approximable and transcendental over $L_{t_2}$, is $[A(U) : N(U)]$ finite at $U = k(x, t_2)$?
 
-Status: open. A yes to FIN of Question 9.7.4 at $k(x, t_2)$ empties (O1-K), relative to [Du, Proposition 1.5].
+Status: open. A yes to FIN of Question 9.7.4 at $k(x, t_2)$ empties (O1-K), relative to [Du, Proposition 1.5]. By Corollary 9.16.4, part 1, both statements hold without [Du, Proposition 1.5].
 
 This statement is not in Lean.
 
