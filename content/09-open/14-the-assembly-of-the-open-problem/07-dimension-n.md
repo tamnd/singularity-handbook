@@ -65,7 +65,7 @@ Node: SG0000001E · Lean: `Singularity.localUniformization_abhyankar` (the state
 
 Status: a result of this project with cited input: Proposition 14.7.3 and its status.
 
-Lean: the three cell steps are proved for general $r$ and $s$: `Singularity.localUniformizationCellAlgClosed_abhyankar_of_completeCase` for $r = m$, `Singularity.localUniformizationCellAlgClosed_defectOne` for $r = m - 1$, and `Singularity.localUniformizationCellAlgClosed_of_completeCase` for $r \le m - 2$. The case split over all $r$ for a general $m$ is not on main. For $m = 4$ it is `Singularity.localUniformizationCellAlgClosed_four_of_cellTable`.
+Lean: the three cell steps are proved for general $r$ and $s$: `Singularity.localUniformizationCellAlgClosed_abhyankar_of_completeCase` for $r = m$, `Singularity.localUniformizationCellAlgClosed_defectOne` for $r = m - 1$, and `Singularity.localUniformizationCellAlgClosed_of_completeCase` for $r \le m - 2$. The case split over all $r$ for a general $m$ is not on main. For $m = 4$ it is `Singularity.localUniformizationCellAlgClosed_four_of_cellTable`, and `Singularity.T6Proof.localUniformizationCellAlgClosed_of_cellTable`, which takes the cell $(4, 0)$ from `Singularity.localUniformizationCellAlgClosed_abhyankar_holds` with no hypothesis and Target T1 from its proof (tamnd/singularity-lean#808).
 
 *Proof.* Let $k$ be algebraically closed of characteristic $p$, let $1 \le r \le m$, and let $\nu$ be a valuation in the cell $(r, m - r)$ of a function field $F/k$. Then $\nu$ has rank one, $d = 0$ and $\kappa_\nu = k$.
 

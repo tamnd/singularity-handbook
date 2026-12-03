@@ -80,7 +80,7 @@ Lean: the part on local uniformization, for each $n = r + 1$ and each prime $p$,
 
 Status: a consequence of Theorem 4.1.1, with its status.
 
-Lean: `Singularity.T1Proof.localUniformizationDefectOneFinitelyGeneratedFour_holds`, the case $r = 3$, for local uniformization. It is proved. The property M for $r = 3$ is `Singularity.T1PropertyM.propertyMDefectOneFinitelyGeneratedFour_holds` (tamnd/singularity-lean#712). It is proved.
+Lean: `Singularity.T1Proof.localUniformizationDefectOneFinitelyGeneratedFour_holds`, the case $r = 3$, for local uniformization. It is proved. The property M for $r = 3$ is `Singularity.T1PropertyM.propertyMDefectOneFinitelyGeneratedFour_holds` (tamnd/singularity-lean#712). It is proved. The form for the cell over an algebraically closed field is `Singularity.T6DefectOneCell.hasLocalUniformization_defectOne_of_finite`, proved for each prime $p$ with no hypothesis (box A6, tamnd/singularity-lean#810).
 
 *Proof.* By Lemma 13.9.3, part 1, $\Gamma \cong \mathbb{Z}^3$. By Lemma 13.9.2, $\kappa_\nu = k$, and $\nu$ has rank one. So $\nu$ satisfies the hypotheses of Theorem 13.9.4 with $n = 4$, since $\mathbb{Z}^3 = \mathbb{Z}^{n-1}$. Theorem 13.9.4 gives the property M and local uniformization. $\square$
 
@@ -92,7 +92,7 @@ The corollary covers the whole of part 1 of the cell. Proposition 13.8.3, part 2
 
 Status: open.
 
-Lean: the statement `Singularity.LocalUniformizationDefectOneNotFinitelyGenerated p 3`, the field `k2` of `Singularity.T6CellTableFour` (Remark 13.1.8). Both are in the main branch of tamnd/singularity-lean, as definitions of type `Prop` and not as axioms. The statement has no proof.
+Lean: the statement `Singularity.LocalUniformizationDefectOneNotFinitelyGenerated p 3`, the field `k2` of `Singularity.T6CellTableFour` (Remark 13.1.8). Both are in the main branch of tamnd/singularity-lean, as definitions of type `Prop` and not as axioms. The statement has no proof. The theorem `Singularity.T6DefectOneCell.localUniformizationCellAlgClosed_defectOne_of_notFinitelyGenerated` is proved: for a prime $p$, K2 alone gives the cell $(r, 1)$ over an algebraically closed field, because Target T1 gives the finitely generated part (box B9, tamnd/singularity-lean#810).
 
 Target T2 is a method for the tame part of K2, and Target T3 for the wild part. Neither of them changes the status of Conjecture 13.9.6. We state what each of them gives.
 
@@ -128,7 +128,7 @@ Lean: the statement of the wild part for local uniformization is `Singularity.Lo
 
 Status: a step of logic, given the cited results with their status. It does not prove Conjecture 13.9.6, because T3($3$) and (UP$_3$) are open, and Theorem 13.9.7 is a claim with no outside reading.
 
-Lean: `Singularity.localUniformization_of_tame_of_wild` with $r = 3$, which is proved. It says that the statements of Target T2 and Target T3 together give local uniformization for each valuation of rank one with residue field $k$ and rational rank 3, over each algebraically closed field of characteristic $p$, with no condition on the group. For a prime $p$ its hypothesis on Target T2 is proved in Lean (tamnd/singularity-lean#698). Its hypothesis on Target T3 is open.
+Lean: `Singularity.localUniformization_of_tame_of_wild` with $r = 3$, which is proved. It says that the statements of Target T2 and Target T3 together give local uniformization for each valuation of rank one with residue field $k$ and rational rank 3, over each algebraically closed field of characteristic $p$, with no condition on the group. For a prime $p$ its hypothesis on Target T2 is proved in Lean (tamnd/singularity-lean#698). Its hypothesis on Target T3 is open. The form for K2 is `Singularity.T6DefectOneCell.localUniformizationDefectOneNotFinitelyGenerated_of_tame_of_wild`, proved (box B9, tamnd/singularity-lean#810). Since the Lean form of Target T2 is proved, `Singularity.T6DefectOneCell.localUniformizationDefectOneNotFinitelyGenerated_of_wild` and `Singularity.T6DefectOneCell.localUniformizationCellAlgClosed_defectOne_of_wild` give K2 and the cell $(r, 1)$ from Target T3 alone, for a prime $p$. They are proved, with the open hypothesis `Singularity.LocalUniformizationWildCorankOne p r`.
 
 *Proof.* 1. By Lemma 13.9.3 each $\nu$ of Conjecture 13.9.6 is in the tame part or in the wild part.
 
@@ -197,10 +197,10 @@ Lean: this example is not in Lean.
 
 - Lemmas 13.9.1, 13.9.2 and 13.9.3 are elementary and proved here.
 - Theorem 13.9.4 is Theorem 4.1.1, a result of this project with cited input and no outside reading. Until an outside reading it is a claim with a written proof. Its part on local uniformization and its part on the property M are proved in Lean for each prime $p$ (tamnd/singularity-lean#667 and #712).
-- Corollary 13.9.5 follows from Theorem 4.1.1. Its Lean form is proved.
+- Corollary 13.9.5 follows from Theorem 4.1.1. Its Lean form is proved, and so is its form for the cell over an algebraically closed field (tamnd/singularity-lean#810).
 - Conjecture 13.9.6 (kernel K2) is open.
 - Theorems 13.9.7 and 13.9.8 are claims of this project with written proofs and no outside reading. Part 2 of Theorem 13.9.8 assumes the open statement (UP$_3$), and it rests on [Tem13, Theorem 3.2.6] and [KK05, Theorem 3.4] through Theorem 7.4.19.
-- Conjecture 13.9.6 is in Lean as a definition with no proof.
+- Conjecture 13.9.6 is in Lean as a definition with no proof. In Lean it gives the cell $(3, 1)$, and Target T3 gives it (tamnd/singularity-lean#810). Target T3 is open, so K2 stays open.
 - Proposition 13.9.9 is a step of logic. Its Lean form `Singularity.localUniformization_of_tame_of_wild` is proved, with open hypotheses.
 
 ### Notes and references
