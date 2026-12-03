@@ -27,7 +27,7 @@ Status: elementary. We give the proof.
 
 *Proof.* Part 1. Let $t_1, \dots, t_m \in M$ be a transcendence basis of $M/k$. The field $F$ is finite over $M$, so it is algebraic over $M$, and $M$ is algebraic over $k(t)$. So $F$ is algebraic over $k(t)$. The elements $t_1, \dots, t_m$ are algebraically independent over $k$, so they form a transcendence basis of $F/k$, and $m = n$. Write $F = k(c_1, \dots, c_l)$. Each $c_j$ is algebraic over $k(t)$, so $F = k(t)(c_1, \dots, c_l)$ is finite over $k(t)$. The field $M$ is a $k(t)$-subspace of $F$, so it has a finite basis $e_1, \dots, e_d$ over $k(t)$. Then $M = k(t_1, \dots, t_n, e_1, \dots, e_d)$, and $M/k$ is finitely generated.
 
-Part 2. Let $d_1, \dots, d_l$ be a basis of $L$ over $F$. Then $L = k(c_1, \dots, c_l, d_1, \dots, d_l)$ is finitely generated over $k$. The field $L$ is algebraic over $F$, so a transcendence basis of $F/k$ is a transcendence basis of $L/k$. $\square$
+Part 2. Let $d_1, \dots, d_h$ be a basis of $L$ over $F$. Then $L = k(c_1, \dots, c_l, d_1, \dots, d_h)$ is finitely generated over $k$. The field $L$ is algebraic over $F$, so a transcendence basis of $F/k$ is a transcendence basis of $L/k$. $\square$
 
 **Lemma 11.2.2 (the inequality $ef \le [L : K]$).** Let $(L, w)/(K, v)$ be an extension of valued fields with $[L : K] = d$ finite. Then $e(L/K)$ and $f(L/K)$ are finite, and $e(L/K)f(L/K) \le d$.
 

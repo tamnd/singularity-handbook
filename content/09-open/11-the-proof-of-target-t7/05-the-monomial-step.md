@@ -164,7 +164,7 @@ The element $z^p$ is not a $p$-th power in $E$ by Lemma 11.5.2, part 1. So $Z^p 
 
 Step 8 (part 3). The composite $R \to C_{Q_C} \to T_Q \subseteq E'$ is the inclusion of $R$ in $E'$, so $R \to C_{Q_C}$ is injective. The ring $C_{Q_C}$ is a domain by Step 6, so each nonzero element of $R$ is a nonzerodivisor on $C_{Q_C}$, and the map $C_{Q_C} \to C_{Q_C} \otimes_RE$ is injective. The ring $C_{Q_C} \otimes_RE$ is a localization of $C \otimes_RE$, which is a field by Step 7, and it is not $0$, because it contains $C_{Q_C}$. A localization of a field that is not $0$ is the field itself. So we get an injective map $C_{Q_C} \to C \otimes_RE \cong E'$. It is a map of $R$-algebras that sends the class of $Y_j$ to $U_j$. The composite $C_{Q_C} \to T_Q \subseteq E'$ has the same two properties. Two maps of $R$-algebras from $C_{Q_C}$ that agree on the classes of the $Y_j$ agree on $C$, and so on its localization $C_{Q_C}$. So the two maps are equal, and $C_{Q_C} \to T_Q$ is injective. With Step 4 it is an isomorphism. This is part 3, and $T_Q$ is regular by part 2. $\square$
 
-The proof uses the valuation only at two points: in Step 3, to choose the basis with $w(U_j) \ge 0$, and in the definition of $Q$. The regularity comes from the algebra of Steps 5 and 6. Proposition 11.5.7 does not compute $\dim T_Q = |J| + e$, and we do not need it.
+The proof uses the valuation only at two points: in Step 3, to choose the basis with $w(U_j) \ge 0$, and in the definition of $Q$. The regularity comes from the algebra of Steps 5 and 6. Proposition 11.5.7 gives $\dim T_Q = |J| + e$, but it does not compute $e$, and we do not need it.
 
 **Theorem 11.5.8 (the toric step).** In the setting, let $d \ge 1$, let $x_1, \dots, x_d$ be a regular system of parameters of $R$, and let $z \in E' \setminus E$ with $z^p = x_1x_2^{r_2} \cdots x_d^{r_d}$ and $0 \le r_i < p$. Let $U_1, \dots, U_d$ be as in Lemma 11.5.6. Then $A'' = A[U_1, \dots, U_d]$ is an affine model of $E'/k$ with $A \subseteq A'' \subseteq \mathcal{O}_w$, and its local ring at the center of $w$ is the regular local ring $T_Q$ of Proposition 11.5.7. So $w$ has a regular center on an affine model of $E'/k$ that contains $A$.
 
@@ -226,7 +226,7 @@ The local ring. Both values $w(U_1), w(U_2)$ are positive, so $J = \{1, 2\}$. Th
 
 - It does not prove the facts on integral extensions (lying over, going up, and the maximal ideals over a maximal ideal) or the regularity of polynomial rings over a field. We quote them from [AM69, Chapter 5] and [Mat, Section 19]. It uses the lattice lemma of Volume 5, Lemma 2.1.4.
 - It does not prove that $f$ becomes monomial modulo $p$-th powers on some model. Corollary 11.5.10 assumes a monomial log Jacobian ideal. This hypothesis is the statement MJ of Section 11.6, and it is open for $n \ge 4$.
-- It does not compute the dimension of $T_Q$, and it does not compare the toric chart with the normalization of $A$ in $E'$.
+- It does not compute the number $e$ of Proposition 11.5.7, so it does not give the dimension $|J| + e$ of $T_Q$ in terms of $w$, and it does not compare the toric chart with the normalization of $A$ in $E'$.
 - It does not prove the Lean hypothesis `Singularity.ToricChartRegular` in Lean. Proposition 11.5.7 is its proof on paper.
 
 ### Status
