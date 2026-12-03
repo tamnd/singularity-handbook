@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.10.2] - 2026-12-03
+
 ### Changed
 
 - Volume 9, Sections 11.5 and 11.10 and the introduction of Chapter 11, Section 2.8, and Volume 5, Sections 4.3 and 4.4 and the introduction: the Lean lines and the Lean status now follow tamnd/singularity-lean#739. Proposition 11.5.7 (Volume 5, Lemma 4.3.12, Steps 4 to 8) is in Lean as `Singularity.toricChartRegular_of_prime`, and the toric step and the monomial step (Theorems 11.5.8 and 11.5.9, Volume 5, Lemma 4.3.12 and Theorem 4.3.14) are in Lean for each prime $p$ with no hypothesis (`Singularity.toricInseparableStep_of_prime`, `Singularity.monomialInseparableStep_of_prime`). Level 4 of the plan in Section 11.10 is done. The mathematics does not change.
