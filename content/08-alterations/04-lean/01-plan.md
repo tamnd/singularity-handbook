@@ -27,7 +27,7 @@ The theorems of this volume are on route R6 of the map, the route through altera
 | SG0000004K | de Jong, regular model of a semistable curve | Theorem 2.1.8 | none yet |
 | SG0000004G | Deligne-Mumford, Knudsen, moduli of stable pointed curves | Theorem 2.2.2 | none yet |
 | SG0000004H | the level-$\ell$ moduli | Hypothesis 2.2.4 | none yet |
-| SG0000004J | extension after an alteration | Hypothesis 2.2.5 | none yet |
+| SG0000004J | extension after an alteration | Hypothesis 2.2.5 | `Singularity.StableCurveModuli`, a named hypothesis (Hypothesis 2.2.11) |
 
 The node SG0000001K uses SG00000002, SG0000000V and SG0000004J, and its note records Q-08. The nodes SG0000001M and SG0000001N use SG0000001K, and SG0000001N also uses SG0000001G. The node SG0000004J uses SG0000004H, and SG0000004H uses SG0000004G. The stable reduction theorem is part of the properness in SG0000004G, and the map has no separate node for it. The map has no node for the definition of a semistable curve in Section 2.1.
 
@@ -52,7 +52,7 @@ The first group of steps, B1, is done. It proves the blowup of a node in an alge
 
 **Step B2.2. Proposition 2.4.3 on schemes.** The step proves that the blowup of a node of a family of curves is again a semistable family, with the local equations of Proposition 2.4.3. State: open. It needs the definition of a semistable curve over a base scheme (Definition 2.1.1), and Mathlib has no curves with ordinary double points. The local computations that the step uses are proved in step B1.
 
-**Step B3.1. The moduli of stable curves as a named hypothesis.** The step writes a Lean structure that holds the properties of the moduli that Section 2.2 uses, as Q-08 asks. Our proposal is the hypothesis above, in the form of Hypothesis 2.2.5. State: a named hypothesis, not written yet. The step does not prove the theorem of Deligne-Mumford and Knudsen. When it is done, the Lean statements that use it take it as a hypothesis, and their state is proved-mod, not proved.
+**Step B3.1. The moduli of stable curves as a named hypothesis.** The step writes a Lean structure that holds the properties of the moduli that Section 2.2 uses, as Q-08 asks. Our proposal is the hypothesis above, in the form of Hypothesis 2.2.5. State: a named hypothesis, written as the structure `Singularity.StableCurveModuli` in the file `Singularity/Alteration/Moduli/StableCurves.lean`. Section 2.2 gives it as Hypothesis 2.2.11 and explains each field. The step does not prove the theorem of Deligne-Mumford and Knudsen. When it is done, the Lean statements that use it take it as a hypothesis, and their state is proved-mod, not proved.
 
 **Step B3.2. The curve case of Section 2.1.** The step proves the results of Section 2.1 on semistable curves, with Theorem 2.1.8 (node SG0000004K) as the goal. The local parts are proved. `Singularity.Algebra.isRegularLocalRing_quotient_span_singleton_iff` and `Singularity.Algebra.isRegularLocalRing_quotient_X_mul_X_sub_C_iff` give Lemma 2.1.3, with the regularity of $A[[u, v]]$ as a hypothesis. `Singularity.Algebra.isRegularLocalRing_quotient_X_mul_X_sub_C_monomial_iff` gives Corollary 2.1.4 with the same hypothesis. `Singularity.Algebra.nodeChartEquiv` and `Singularity.Algebra.nodeChartTwoEquiv` give the two charts of Proposition 2.1.5 as quotient rings. State: open. Definition 2.1.1, Proposition 2.1.2 and Theorem 2.1.8 are not in Lean.
 
