@@ -166,7 +166,7 @@ Status: a result of this project, proved in Part 3. It is not yet in a journal.
 
 *Proof.* This is Proposition 3.24.21 together with Lemma 3.25.3. Steps 1 to 3 of the proof of Theorem 3.24.13 need only a regular principalization of $I|_{U_0}$ and a regular $W_1$ that dominates $\alpha^{-1}(U_1)$, and K1 gives both (Lemma 3.25.3, parts 1 and 2). Step 4 defines $L$ and $\Phi$. K2 gives the choices and the open set $\tilde U_2$ with (A$^{\rm w}$). Proposition 3.24.21 runs Steps 5 and 6 with this $\tilde U_2$ and $G = \Phi \cap \tilde U_2$. Step 5 uses K1 for the ideal $J_2$ on $\tilde U_2$ (Lemma 3.25.3, part 3). It also uses that $\Phi$ has codimension at least 2, which is Theorem 12.2.24, because $V_2$ is normal and $V_3$ is projective. The proof does not use Claim A, so it does not use Lemma 3.24.11, which is the only step that needs the strong form of principalization (Lemma 3.25.3, part 4). $\square$
 
-A later section of this chapter will write this proof again in full.
+Section 12.7 writes this proof again in full (Theorem 12.7.13).
 
 **Corollary 12.1.13 (K1 and K2 give Target T8 over an algebraically closed field).** Let $k$ be an algebraically closed field of characteristic $p > 0$. Assume K1 over $k$, and K2 for each triple $(V_0, V_1, N)$ over $k$. Then Target T8 holds for each integral variety of dimension 4 over $k$.
 
