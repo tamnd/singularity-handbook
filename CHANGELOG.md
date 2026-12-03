@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.12.8] - 2026-12-04
+
 ### Added
 
 - Volume 9, Chapter 9 (The proof of Target T5): Section 9.19 (Change of generator, rigidity of FIN, and blocked monomial towers). It shows that on cell 4 with $\tau(F) = 2$ a field lies in (O) if and only if M fails (Remark 9.19.1), checks the change of generator under FIN and puts the new field in (O2) with no gap at its base (Proposition 9.19.3), reduces M on (O2) under FIN at both bases to a statement about fields with no gap on either side (Corollary 9.19.6), proves FIN at both bases of $F_*$ (Example 9.19.7), writes FIN at $U$ as a rigidity of the gaps of the finite subextensions of $A(U)$ (Propositions 9.19.9 and 9.19.10), and builds from a failure of FIN a chain of fields of (O2) with gaps that tend to $0$ and an Artin-Schreier tower at the perfect level (Propositions 9.19.11 and 9.19.12). It blocks monomial twisted towers without resonance when $p^n\beta_n$ has finitely many right records (Theorem 9.19.22, Corollary 9.19.23), and bounds the distance to $K_0$ in the summable case (Theorem 9.19.21). Question 9.19.26 states the next target. It does not prove FIN on any part of (O).
