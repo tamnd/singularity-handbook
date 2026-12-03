@@ -29,6 +29,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 ### Changed
 
 - Volume 9, Chapter 10 and Section 3.58: the other claims of Target T9 are proved in Lean for pCs indexed by $\mathbb{N}$ (tamnd/singularity-lean#730, refers to #722). These are the immediacy (Lemma 3.58.4, part 3), the claim on $E^h$ (Lemma 3.58.5, part 3), the form for a subfield, and Corollary 3.58.14, parts 1 and 2. The Status and Lean lines, the table of Section 10.8 and the new Propositions 10.8.13 to 10.8.16 now say this.
+- Volume 9, Sections 10.5, 10.8 and 3.45: the dimension formula of Theorem 10.5.2 and Lemma 10.5.4 (Proposition 10.8.8, and Lemma 3.45.17 for $s = 1$) is proved in Lean (tamnd/singularity-lean#729).
 
 ## [0.10.0] - 2026-12-03
 
