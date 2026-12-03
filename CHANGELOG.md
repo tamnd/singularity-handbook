@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Changed
+
+- Volume 6, Sections 2.1 and 2.2: worked examples and exercises with hints for the reduction to $z^p + g$. Section 2.1 has Example 2.1.6 (a purely inseparable step of degree 2 over $\mathbb{F}_2(t)$, with the change of variable to $T^2 = t$, the ramification and two models of multiplicity 2 and 1), Example 2.1.7 (the step $y^2 + x^3$ over $k(x, y)$ and its singular and regular models) and four exercises. Section 2.2 has Example 2.2.6 (a purely inseparable extension of degree 4 in Step 2 in characteristic 2, with no generator and a tower of two steps), Example 2.2.7 (Lemma 2.2.2 and the regularity test on one element) and Exercises 3 to 5. No item is renumbered and no Lean line is changed. Step A3 of tamnd/singularity#7.
+
 ## [0.9.3] - 2026-12-03
 
 ### Added
