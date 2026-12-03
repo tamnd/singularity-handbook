@@ -411,7 +411,7 @@ This statement is not in Lean.
 
 The next proposition is the exact criterion. It is the form in Section D of the referee report on the round 15 research notes. It removes a condition $b \in H$ that the research notes needed.
 
-**Proposition 9.20.24 (the criterion for regime (A)).** Let $k$ be countable, for example $k = \overline{\mathbb{F}}_2$ or $k = k_*$. Fix $\vartheta^\circ$ as in Definition 9.20.1, part 1, and put $B = K_0(\vartheta^\circ)$. These statements are equivalent.
+**Proposition 9.20.24 (the criterion for regime (A)).** Let $k$ be an algebraically closed field of characteristic $2$, for example $k = \overline{\mathbb{F}}_2$ or $k = k_*$. Fix $\vartheta^\circ$ as in Definition 9.20.1, part 1, and put $B = K_0(\vartheta^\circ)$. These statements are equivalent.
 
 1. Regime (A) for this $\vartheta^\circ$ is not empty: some $z \in H$ with $\nu(z) > 0$, transcendental over $B$, is of algebraic type over $B$ and not dense.
 2. There is $\beta \in B^{ac}$ such that $\nu(\beta - h(B))$ is bounded above and has no largest element.
@@ -419,7 +419,7 @@ The next proposition is the exact criterion. It is the form in Section D of the 
 
 In particular regime (A) is empty if $h(B)$ is algebraically maximal, and it is not empty if $h(B)$ has a proper immediate separable algebraic extension.
 
-Status: a result of this project. It comes from the referee report on the round 15 research notes, which states it and proves it. The research notes have the weaker form with $b \in H$. The proof in this section has not had an outside reading.
+Status: a result of this project. It comes from the referee report on the round 15 research notes, which states it and proves it for countable $k$. The research notes have the weaker form with $b \in H$. The extension to every algebraically closed $k$ comes from the referee report on the round 16 research notes, and the paragraph after the proof gives it. The proof in this section has not had an outside reading.
 
 This statement is not in Lean.
 
@@ -433,13 +433,13 @@ This statement is not in Lean.
 
 Step 2. The element $0 \in B$ is not a limit. So $\nu(c'_n)$ is eventually constant, equal to some $\varepsilon$ with $\varepsilon < \gamma_n$ for large $n$, and each limit has the value $\varepsilon$. Choose a monomial $\mu \in K_0$ with $\nu(\mu) > -\varepsilon$. The pCs $(\mu c'_n)$ in $B$ has the values $\nu(\mu) + \gamma_n$, with the supremum $\Lambda' = \nu(\mu) + \Lambda$. Its limits are the elements $\mu y$ with $y$ a limit of $(c'_n)$, so they have the value $\nu(\mu) + \varepsilon > 0$, and none of them lies in $B$. It is of algebraic type over $B$: for $f \in B[X]$ the polynomial $f(\mu X)$ is in $B[X]$.
 
-Step 3. The field $H$ is maximally complete [Kap42], so $(\mu c'_n)$ has a limit $z' \in H$. The limits in $H$ are the elements of the ball $\{y \in H : \nu(y - z') \ge \Lambda'\}$. This ball is uncountable: choose $e_1 < e_2 < \cdots$ in $\Gamma_0$ with $e_1 \ge \Lambda'$, and take $z' + \sum_n\varepsilon_nu^{e_n}$ with $\varepsilon_n \in \{0, 1\}$. The field $B^{ac}$ is countable, because $k$ is countable. So there is a limit $z$ in the ball with $z \notin B^{ac}$.
+Step 3. The field $H$ is maximally complete [Kap42], so $(\mu c'_n)$ has a limit $z' \in H$. The limits in $H$ are the elements of the ball $\{y \in H : \nu(y - z') \ge \Lambda'\}$. Choose an integer $N > \Lambda'$ and an element $x \in u_1^Nk[[u_1]]$ that is transcendental over $B(z')$. Such an $x$ exists by the paragraph after this proof. Put $z = z' + x$. Then $\nu(z - z') \ge N > \Lambda'$, so $z$ is a limit. If $z$ were algebraic over $B$, then $x = z - z'$ would be algebraic over $B(z')$. So $z \notin B^{ac}$. For countable $k$ there is also a shorter way: the ball is uncountable, since one can take $e_1 < e_2 < \cdots$ in $\Gamma_0$ with $e_1 \ge \Lambda'$ and the elements $z' + \sum_n\varepsilon_nu^{e_n}$ with $\varepsilon_n \in \{0, 1\}$, while $B^{ac}$ is countable.
 
 Step 4. Then $z \in H$ is transcendental over $B$, and $\nu(z) = \nu(\mu) + \varepsilon > 0$. The values $\nu(\mu) + \gamma_n$ are cofinal in $\nu(z - B)$: an element $c \in B$ with $\nu(z - c) \ge \Lambda'$ would be a limit in $B$. So $\operatorname{dist}(z, B) = \Lambda' < \infty$, and $z$ is not dense. If the type of $z$ over $B$ were transcendental, Lemma 3.58.4, part 2, would make the cofinal pCs $(\mu c'_n)$ of transcendental type. So the type is not transcendental, and since $B(z) \subseteq H$ is immediate over $B$, it is algebraic. This is regime (A).
 
 For the last sentence: if $h(B)$ is algebraically maximal, it has no proper immediate algebraic extension, so (3) fails. Let $L$ be a proper immediate separable algebraic extension, and let $\beta \in L \setminus h(B)$. A henselian field of rank one is separably closed in its completion [Kuh-book]. So $\beta$ is not in the completion, and (3) holds. $\square$
 
-The countability of $k$ is used only in Step 3, to choose $z$ outside $B^{ac}$. For an uncountable $k$ the proof that (2) implies (1) needs another way to choose $z$. The research notes do this with fresh coefficients, as in Lemma 9.9.1, when $k$ has enough transcendence degree. We do not state that case here.
+We show that the element $x$ of Step 3 exists for every algebraically closed field $k$ of characteristic $2$. This argument comes from the referee report on the round 16 research notes. It replaces the countability of $k$, which the round 15 version of Step 3 needed. First, the field $k((t))$ of Laurent series has infinite transcendence degree over $k$. The field $\overline{\mathbb{F}}_2((t))$ is uncountable, and a field of finite transcendence degree over the countable field $\overline{\mathbb{F}}_2$ is countable, so for each $m$ there are $f_1, \ldots, f_m \in \overline{\mathbb{F}}_2((t))$ that are algebraically independent over $\overline{\mathbb{F}}_2 \subseteq k$. They stay independent over $k$. Indeed, let $\sum_\alpha c_\alpha f^\alpha = 0$ with $c_\alpha \in k$, and write $c_\alpha = \sum_\beta a_{\alpha\beta}b_\beta$ with $a_{\alpha\beta} \in \overline{\mathbb{F}}_2$ and elements $b_\beta \in k$ that are linearly independent over $\overline{\mathbb{F}}_2$. The coefficient of $t^n$ in $\sum_\beta b_\beta\sum_\alpha a_{\alpha\beta}f^\alpha$ is $\sum_\beta b_\beta g_{\beta n}$ with $g_{\beta n} \in \overline{\mathbb{F}}_2$, so all $g_{\beta n}$ are $0$. Hence $\sum_\alpha a_{\alpha\beta}f^\alpha = 0$ for each $\beta$, so all $a_{\alpha\beta}$ and all $c_\alpha$ are $0$. Second, $k((u_1)) \subseteq H$ is generated over $k(u_1)$ by $u_1^Nk[[u_1]]$, because each Laurent series is $u_1^{-M}$ times a polynomial plus an element of $u_1^Nk[[u_1]]$. The field $B(z')$ has finite transcendence degree over $k$. If each element of $u_1^Nk[[u_1]]$ were algebraic over $B(z')$, then $k((u_1))$ would be algebraic over $B(z')$, which is false. So some $x \in u_1^Nk[[u_1]]$ is transcendental over $B(z')$.
 
 The next example shows how a natural candidate for (2) fails. It replaces the heuristic computation of the research notes, which named the wrong reason.
 
@@ -580,7 +580,7 @@ By Corollary 9.20.18 and Proposition 9.20.24, the Test 2 family with $\vartheta^
 
 **Question 9.20.33 (a defect of $h(k(u_1, u_2, w))$).** Let $k = \overline{\mathbb{F}}_2$ and $B = K_0(\vartheta) = k(u_1, u_2, w)$. Does $h(B)$ have an immediate algebraic extension in $\mathbb{M}$ that is not contained in the completion of $h(B)$? Equivalently: is there $\beta \in B^{ac}$ such that $\nu(\beta - h(B))$ is bounded above and has no largest element?
 
-Status: open. It is the round 16 target of the referee report on the round 15 research notes. A "no" means that regime (A) is empty for $\vartheta^\circ = \vartheta$ (Proposition 9.20.24), so every field of Question 3.59.23 lies in cell 3 and has M (Corollary 9.20.18). That answers Question 3.59.23 positively. A "yes" gives, by the proof of Proposition 9.20.24, explicit members $z \in H$ of regime (A). These are the first members of regime (A), and they are candidates for cell 4 with $\tau = 2$.
+Status: reduced. It is the round 16 target of the referee report on the round 15 research notes. Section 9.21 reduces it to Question 9.21.28: by Theorem 9.21.16, a "no" to Question 9.20.33 is the same as a "yes" to Question 9.21.28, which asks whether $h(B)$ is relatively algebraically closed in $H$. Both questions are open. A "no" means that regime (A) is empty for $\vartheta^\circ = \vartheta$ (Proposition 9.20.24), so every field of Question 3.59.23 lies in cell 3 and has M (Corollary 9.20.18). That answers Question 3.59.23 positively. A "yes" gives, by the proof of Proposition 9.20.24, explicit members $z \in H$ of regime (A). These are the first members of regime (A), and they are candidates for cell 4 with $\tau = 2$.
 
 This statement is not in Lean.
 
@@ -600,11 +600,10 @@ The following plan comes from Section H of the referee report. It is a plan, not
 
 ### What this section does not prove
 
-- It gives no member of regime (A), and so no field of the family outside cell 3. Question 9.20.33 is open.
+- It gives no member of regime (A), and so no field of the family outside cell 3. Question 9.20.33 is open. Section 9.21 reduces it to Question 9.21.28.
 - It gives no field in cell 4. The heuristic of Remark 9.20.26 suggests that a member of regime (A) repeats the problem one level up, but this is not proved.
 - It does not decide $\tau$ for the field of Example 9.20.22, and it does not decide whether $\vartheta^\circ \in \operatorname{cl}(z)$ in regime (b1) in general.
 - It does not prove Remark 9.20.16, the extension of Theorem 9.20.15 to other characteristics and other elements $\eta$.
-- For an uncountable field $k$ it does not prove that part 2 of Proposition 9.20.24 implies part 1.
 - It does not prove Conjecture 9.20.29, and it does not decide whether $\tau$ or cell 4 is invariant under changes of $x$ (Proposition 9.20.32).
 - For $F_*$ it does not give a second proof of the claims of Theorem 9.18.1 on $\delta^*$ and on $A(U) = N(U)$.
 
@@ -612,9 +611,9 @@ The following plan comes from Section H of the referee report. It is a plan, not
 
 - Definition 9.20.1 is a definition of this project.
 - Lemmas 9.20.2, 9.20.3, 9.20.4, 9.20.14 and 9.20.31, Propositions 9.20.5 to 9.20.9, 9.20.12, 9.20.23, 9.20.27, 9.20.28, 9.20.30 and 9.20.32, Theorems 9.20.15 and 9.20.17, Corollaries 9.20.13 and 9.20.18 to 9.20.20, and Examples 9.20.10, 9.20.11, 9.20.21 and 9.20.22 are results of this project from the round 15 research notes. The referee report on them checked each of them, and this section applies all the repairs that it asks for.
-- Proposition 9.20.24 and Example 9.20.25 come from the referee report on the round 15 research notes.
-- Remark 9.20.16 and Remark 9.20.26 are heuristics. Conjecture 9.20.29 is a conjecture. Question 9.20.33 is open.
-- Compared with the research notes, this section is weaker in these points. Proposition 9.20.24 is stated for countable $k$ only, and the claim for uncountable $k$ with enough transcendence degree is not stated. Remark 9.20.16 is only a heuristic. The heuristic computations of the research notes on Artin-Schreier roots in $H$ are replaced by Example 9.20.25. Proposition 9.20.30, part 2, makes no claim on transcendence in the dense case. The remark of the referee report that purely inseparable immediate extensions inside the completion give only dense $z$ is not included.
+- Proposition 9.20.24 and Example 9.20.25 come from the referee report on the round 15 research notes. The proof of Proposition 9.20.24 for every algebraically closed $k$, in place of countable $k$, comes from the referee report on the round 16 research notes.
+- Remark 9.20.16 and Remark 9.20.26 are heuristics. Conjecture 9.20.29 is a conjecture. Question 9.20.33 is open, and Section 9.21 reduces it to Question 9.21.28.
+- Compared with the research notes, this section is weaker in these points. Remark 9.20.16 is only a heuristic. The heuristic computations of the research notes on Artin-Schreier roots in $H$ are replaced by Example 9.20.25. Proposition 9.20.30, part 2, makes no claim on transcendence in the dense case. The remark of the referee report that purely inseparable immediate extensions inside the completion give only dense $z$ is not included.
 - The referee report gives $\lambda'_1 = -\sqrt2$ in Proposition 9.20.27. The correct value is $-1$, by Lemma 9.20.2, part 2. The value $-\sqrt2$ is $\nu(t_2)$.
 - Theorem 9.20.17 holds for every algebraically closed field $k$ of characteristic $2$, in particular for $k = \overline{\mathbb{F}}_2$. So, for the Test 2 family, the limitation of Theorem 9.18.1 to fields $k$ with many algebraically independent elements does not hold.
 - No outside expert has read this section.

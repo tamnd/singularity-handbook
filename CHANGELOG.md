@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Chapter 9 (The proof of Target T5): Section 9.21 (Algebraic maximality of the base of the Test 2 family). The field $L = h(k(u_1, u_2, w))$ has no proper immediate purely inseparable extension, because the even and odd parts of $w$ have distances to $L$ in different cosets of the value group (Theorem 9.21.9). So every Artin-Schreier defect extension of $L$ and of its tame extensions of odd degree is independent, with roots in a Hahn field (Propositions 9.21.13 and 9.21.14), and $L$ is algebraically maximal if and only if it is relatively algebraically closed in $k((u^{\Gamma_0}))$, if and only if regime (A) is empty for $\vartheta^\circ = \vartheta$ (Theorem 9.21.16). Elements of degree one in $w$ give no immediate Artin-Schreier extension (Proposition 9.21.19), and the even and odd parts of $w$ are algebraically independent over $k(u_1, u_2)$ by an additive Ostrowski lemma (Theorem 9.21.26). Question 9.21.28 asks whether $L$ is relatively algebraically closed in $k((u^{\Gamma_0}))$. Section 9.20 now proves Proposition 9.20.24 for every algebraically closed field $k$ of characteristic $2$, and Question 9.20.33 is marked as reduced.
+
 ## [0.13.0] - 2026-12-04
 
 ### Added
