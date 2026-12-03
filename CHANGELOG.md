@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.9.0] - 2026-12-03
+
+### Changed
+
+- Volume 9, Section 4.8 and the status lines of Sections 4.3, 4.4, 4.6 and 5.15: the Lean statement of Target T1 is now proved for each prime $p$ (tamnd/singularity-lean#667, release 0.5.0). Theorem 4.8.1 names `Singularity.T1Proof.localUniformizationDefectOneFinitelyGenerated_holds`. Remark 4.8.23 gives the last two steps, `FrobeniusDescentRational` (#661) and `TameRootChange` (#662), and the one line final proof. The table has rows for the new Lean names. The mathematics is not changed. The property M is not a Lean target, and the open case is not proved (#707).
+
 ## [0.8.29] - 2026-12-03
 
 ### Changed
