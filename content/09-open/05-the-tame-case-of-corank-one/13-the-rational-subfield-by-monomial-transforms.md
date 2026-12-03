@@ -119,7 +119,7 @@ For each admissible sequence, Lemma 3.46.9, part (iv), with the maximality of $\
 
 Status: a result of this project. It is a special case of Steps 2 to 4 of the proof of Lemma 3.48.6. The proof below is a second proof, by flatness: it uses [Mat, Theorems 14.4, 15.1, 17.8, 23.1 and 23.7] and no dimension formula. The proof is not yet in a journal.
 
-Lean: not in Lean (tamnd/singularity-lean#580)
+Lean: `Singularity.T2MonomialTransform.monomialTransform` (tamnd/singularity-lean#675), in the form with a valuation as in part 2, by a second proof without flatness (Section 5.17, Theorem 5.17.6)
 
 *Proof.* Step 1: the base ring. The $\eta_i$ are algebraically independent over $k$. Indeed, $\operatorname{gr}_{\mathfrak{m}_R}(R)$ is the polynomial ring over $k$ in the classes of the $\eta_i$ [Mat, Theorem 14.4]. If $\Phi(\eta) = 0$ for a nonzero polynomial $\Phi$ with the homogeneous part $\Phi_d$ of least degree $d$, then $\Phi_d(\eta) \in \mathfrak{m}_R^{d + 1}$, so the class of $\Phi_d(\eta)$ in $\mathfrak{m}_R^d/\mathfrak{m}_R^{d + 1}$ is $0$, which is false. Let $P_0 = k[\eta]_{(\eta)}$, a regular local ring of dimension $m + 1$. A polynomial in $\eta$ with a nonzero constant term is a unit of $R$, so $P_0 \subseteq R$, and $P_0 \to R$ is a local homomorphism.
 

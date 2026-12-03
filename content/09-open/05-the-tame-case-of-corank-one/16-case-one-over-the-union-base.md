@@ -191,7 +191,7 @@ Status: a result of this project. It had no check by a reader of the project who
 
 ### What this section does not prove
 
-- Theorem 5.1.1 has no complete formal proof. B12 is reduced to `MonomialTransform` (Lemma 5.13.7), which is open in Lean, and Remark 5.15.1 lists the other inputs that stay open.
+- This section does not give a complete formal proof of Theorem 5.1.1. At commit 8b96021, B12 was reduced to `MonomialTransform` (Lemma 5.13.7). Section 5.17 proves that statement (#675), and Remark 5.17.9 gives the consequence.
 - Several Lean theorems of this section assume that $p$ is prime. A defect step makes $p$ prime, so B6 holds for each $p$. B13 in the characteristic $0$ is still open.
 - Lean does not prove that the union base is defectless, and this section does not use it.
 - Theorem 5.16.4 cites Lemma 4.2.27 over $K'$ and the tie values input of Theorem 5.15.12 over $K''$. That input rests on Theorem 5.7.15, part 1, over a union base. This section does not prove these inputs again.
