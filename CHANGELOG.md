@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Section 11.14 (The monomial Jacobian statement along an arc): proves the monomial Jacobian statement for each pair with value group $\mathbb{Z}$, in each dimension (Theorem 11.14.12). This covers the pairs of $\mathcal{C}(3, k)$ with transcendence defect 2 and a discrete value group, and a part of the cell 5. An arc chart replaces the monomial ring of Section 11.13: parameters of independent values, further parameters, and a map into a power series ring that reads off the valuation. On an arc chart, a chart of the lattice lemma with a translation along the arc makes the log Jacobian ideal a monomial (Theorem 11.14.9), and arc charts exist above each model once one exists (Proposition 11.14.10). Rational arc pairs (Proposition 11.14.14), two worked examples in $k[t, u, v]$ and $k[x, y, z]$, four exercises with solutions in Section 11.20, and updates to the introduction, Sections 2.8, 11.6, 11.9, 11.10 and 11.13. A referee check of the section found no mathematical error; it added three small steps to the examples and updated the status lines of Sections 2.8, 11.6 and 11.13. The existence of arc charts for transcendence defect at least 1 and a finitely generated value group stays open (Problem 11.14.15). Result of this project, not in a journal. No outside referee has read this proof. Nothing is in Lean.
+
 ## [0.11.5] - 2026-12-04
 
 ### Added
