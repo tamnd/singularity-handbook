@@ -339,6 +339,8 @@ For the last claim, the case $\delta^* = \infty$ is (a), because $\delta^* \le \
 
 (5) By part 4, $\delta^* < \delta^{ac}$. Take $a \in U^{ac}$ with $\nu(t_1 - a) > \delta^*$. Then $a \notin K^*$. $\square$
 
+Theorem 9.17.10 makes part 3 an equality, $\operatorname{IC}(K^*(t_1)/K^*) = A(U) \cdot K^*$, and Theorem 9.17.12 makes part 4 an equivalence: $A(U) = N(U)$ if and only if $\delta^* = \delta^{ac}$.
+
 **Proposition 9.16.19 (algebraicity over the completion of $K^*$).** Assume the data of T5-R. Let $t_1$ be algebraic of degree $d$ over $\widehat{K^*}$. Then $[A(U) : N(U)] \le d$.
 
 Status: a result of this project. It comes from the referee report on the round 11 research notes. The case $d = 1$ is Theorem 9.16.18, part 4, case (a). The proof in this section has not had an outside reading.
