@@ -10,6 +10,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ### Changed
 
+- Volume 9, Part 12: the Lean lines of Section 12.14 (From varieties to models) name tamnd/singularity-lean#809 and #812. Proposition 12.14.16 and Corollary 12.14.17 on the trace ideal are formal. Steps 3 and 4 of the proof of Proposition 12.14.11 are formal for models, from the named absolute theorem of Nagata. A new paragraph after the proof of Proposition 12.14.11 shows how the relative form follows from the absolute form through the join, which is the closure of the graph.
 - Volume 9, Part 12: Section 12.14 (From varieties to models) gets a subsection on the trace ideal. For a finite set $F$ of rational functions over a domain $A$, the ideal $F \cdot (A : FA)$ commutes with localization, and it is invertible only where $F$ is principal, also after a pull back to a larger local ring (Proposition 12.14.16). On a model it gives a coherent ideal with invertible locus $U \setminus N$ (Corollary 12.14.17), so Steps 2 and 6 of the proof of Theorem 12.14.14 need no divisor and no factoriality. Remark 12.14.18 compares it with the twist by the polar divisor, and Exercise 12.14.8, with its solution in Section 12.12, computes an example where the two differ. The Lean lines of Section 12.14 also name tamnd/singularity-lean#803: the scheme of a model is normal if and only if the model is normal, and Corollary 12.14.9 holds for a set with a common denominator.
 
 ## [0.12.4] - 2026-12-04
