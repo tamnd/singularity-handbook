@@ -152,7 +152,7 @@ The quasi-compactness of the space of valuations is due to Zariski [Zar40], [ZS2
 
 - [ZS2] O. Zariski and P. Samuel, Commutative Algebra, Volume II, Van Nostrand 1960. Used: Chapter VI, Section 17, Theorem 40, the quasi-compactness. We did not check the number of the theorem against the book.
 - [Zar40] O. Zariski, Local uniformization on algebraic varieties, Ann. of Math. 41 (1940). Cited only for the history.
-- [Cut09] S. D. Cutkosky, Resolution of singularities for 3-folds in positive characteristic, Amer. J. Math. 131 (2009), arXiv math/0606530. Used: the proof of Theorem 16.1, the step of compactness. This is the numbering of the journal version, and it is Theorem 10.1 of arXiv version 3 (Section 12.6 explains the two numberings).
+- [Cut09] S. D. Cutkosky, Resolution of singularities for 3-folds in positive characteristic, Amer. J. Math. 131 (2009), arXiv math/0606530. Used: the proof of Theorem 16.1, the step of compactness. The numbers are those of the journal version, and the Notes of Section 12.6 map them to arXiv version 3.
 - [CP19] V. Cossart and O. Piltant, Resolution of singularities of arithmetical threefolds, J. Algebra 529 (2019). Used: the proof of Proposition 4.6, Step 3.
 - [Har] R. Hartshorne, Algebraic Geometry, Springer 1977. Used: the language of Chapter II.
 - [Mat] H. Matsumura, Commutative Ring Theory, Cambridge 1986. Used: as background for regular local rings.
