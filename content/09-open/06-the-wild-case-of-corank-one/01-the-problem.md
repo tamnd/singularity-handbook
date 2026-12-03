@@ -41,9 +41,7 @@ Status: elementary. We give the proof, and we do not claim it as a result of the
 
 This statement is not in Lean.
 
-*Proof.* (1) If $\Gamma_F$ is finitely generated, then it is free of rank $m$ by Lemma 3.55.6, part 4. Then $\Gamma_F/p\Gamma_F$ has the dimension $m$, and $s = m$.
-
-(2) The group $\Gamma_0$ has the rational rank $m$, as $\Gamma_F$ has. So each element of $\Gamma_F/\Gamma_0$ has a finite order. If each element had an order prime to $p$, then Lemma 5.1.2 with $\gamma_i = \nu(x_i)$ would give $s = m$. So some element has the order $pn$ with $n \ge 1$, and $n$ times this element has the order $p$. $\square$
+*Proof.* See Lemma 7.2.1, which gives the full proof. $\square$
 
 **Problem 6.1.2 (the wild case of corank one).** Let $k$ be algebraically closed of characteristic $p > 0$, let $m \ge 3$, and let $(F, \nu)$ be in the Setting with $\dim_{\mathbb{F}_p}\Gamma_F/p\Gamma_F < m$. Show that M($F$) holds. By Proposition 3.50.7 this is the same as HR($F$), and the same as the existence of a good ring of $F$.
 
@@ -67,7 +65,7 @@ Status: elementary. We give the proof, and we do not claim it as a result of the
 
 This statement is not in Lean.
 
-*Proof.* By (F3) the field $F$ has a $p$-basis $z = (z_1, \dots, z_{m+1})$, so $F = F^p(z)$. The Frobenius map is an injective ring map of $\hat F$ onto $\hat F^p$, and it multiplies the values by $p$. So $\hat F^p$ is complete, and it is closed in $\hat F$. The field $\hat F^p(z)$ is finite over $\hat F^p$, because $z_i^p \in \hat F^p$. By (F1) it is complete and closed in $\hat F$. It contains $F^p(z) = F$, which is dense in $\hat F$. So $\hat F^p(z) = \hat F$. In the tower $\hat F^p \subseteq \hat F^p(z_1) \subseteq \dots \subseteq \hat F^p(z_1, \dots, z_{m+1})$ each step adjoins an element whose $p$-th power lies in the field below, so each step has the degree $1$ or $p$. So $[\hat F : \hat F^p] = p^d$ with $d \le m + 1$. The value group of $\hat F$ is $\Gamma_F$, and the value group of $\hat F^p$ is $p\Gamma_F$. By (F4), $p^d \ge [\Gamma_F : p\Gamma_F] = p^s$. $\square$
+*Proof.* See Lemma 7.2.3, which gives the full proof. $\square$
 
 Section 6.5 shows that $d = s$ when $\hat F$ is finite over one of the bases of Section 6.2 (Lemma 6.5.4).
 
@@ -81,6 +79,7 @@ Section 6.5 shows that $d = s$ when $\hat F$ is finite over one of the bases of 
 ### Status
 
 - Lemmas 6.1.1 and 6.1.3 are elementary. Lemma 6.1.3 had one line by line check inside the project by a reader of the project who did not write it, and no false step was found. Lemma 6.1.1 had no check by a second person.
+- Section 7.2 now gives the full proofs of Lemmas 6.1.1 and 6.1.3.
 - Problem 6.1.2 is open.
 - Nothing in this section is in Lean. The map has no nodes for these statements yet.
 

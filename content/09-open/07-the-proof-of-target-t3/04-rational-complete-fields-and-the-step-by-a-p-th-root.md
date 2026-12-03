@@ -123,7 +123,7 @@ $$\min_\beta\nu(a_\beta^p\zeta^\beta) \ge \nu\Bigl(\sum_{\beta < p}a_\beta^p\zet
 
 No condition on the signs of the values $\nu(\zeta_i)$ is needed.
 
-Status: a claim with a written proof, with the quoted equivalence of norms. This is Lemma 6.11.4. The proof of Lemma 6.11.4 had one line by line check inside the project by a reader of the project who did not write it, and the repair of that check is in Chapter 6: no condition on the signs of the $\nu(\zeta_i)$. This text had no check by a second person. No outside expert has read it.
+Status: a claim with a written proof, with the quoted equivalence of norms. This is Lemma 6.11.4. The proof of Lemma 6.11.4 had one line by line check inside the project by a reader of the project who did not write it, and the repair of that check, made in Chapter 6, is kept in the proof below: no condition on the signs of the $\nu(\zeta_i)$. This text had no check by a second person. No outside expert has read it.
 
 This statement is not in Lean.
 
@@ -191,7 +191,7 @@ where the exchange of the sums is allowed because all terms tend to $0$ uniforml
 
 **Corollary 7.4.7 (moving a dense subfield into $F$; Corollary 6.11.6).** Let $(F, \nu)$ be in the Setting with $d = m + 1$. Let $\zeta = (\zeta_0, \dots, \zeta_m) \in \hat F^{m+1}$ be such that $\nu(\zeta_1), \dots, \nu(\zeta_m)$ are linearly independent over $\mathbb{Q}$ and $k(\zeta)$ is dense in $\hat F$. Then $\zeta$ is a $p$-basis of $\hat F$. There is $\zeta' \in F^{m+1}$ with $\nu(\zeta'_i) = \nu(\zeta_i)$ for each $i$ such that $k(\zeta')$ is dense in $F$. So HR($F$) holds with $x = (\zeta'_1, \dots, \zeta'_m)$ and $t = \zeta'_0$.
 
-Status: a claim with a written proof. This is Corollary 6.11.6. The proof of Corollary 6.11.6 had one line by line check inside the project by a reader of the project who did not write it, and the repair of that check is in Chapter 6: no normalization of the signs of the values. This text had no check by a second person. No outside expert has read it.
+Status: a claim with a written proof. This is Corollary 6.11.6. The proof of Corollary 6.11.6 had one line by line check inside the project by a reader of the project who did not write it, and the repair of that check, made in Chapter 6, is kept in the proof below: no normalization of the signs of the values. This text had no check by a second person. No outside expert has read it.
 
 This statement is not in Lean.
 
@@ -239,7 +239,7 @@ The next lemma prepares the step by a $p$-th root. In a rational complete field 
 
 Here $\mathbb{F}(g^{1/p})$ lies in an algebraic closure of $\mathbb{F}$, with the unique extension of $\nu$ of (R1).
 
-Status: a claim with a written proof. This is Lemma 6.11.9. The proof of Lemma 6.11.9 had one line by line check inside the project by a reader of the project who did not write it, and the repair of that check is in Chapter 6: part 2 exchanges one element of the $p$-basis. This text had no check by a second person. No outside expert has read it.
+Status: a claim with a written proof. This is Lemma 6.11.9. The proof of Lemma 6.11.9 had one line by line check inside the project by a reader of the project who did not write it, and the repair of that check, made in Chapter 6, is kept in the proof below: part 2 exchanges one element of the $p$-basis. This text had no check by a second person. No outside expert has read it.
 
 This statement is not in Lean.
 
@@ -292,7 +292,7 @@ For a field $L \subseteq \Omega$ in the Setting, $y \in L^m$ and $t \in L$, we s
 4. In part 3, HR($L$) holds with $(y, t)$ if and only if HR($\varphi_n(L)$) holds with $(\varphi_n(y), \varphi_n(t))$. In particular, HR($F_n$) holds if and only if HR($E_n$) holds.
 5. Let $t \in F$ be such that $F | K(t)$ is finite and separable. Then $F_n | K_n(t)$ is finite and separable, and $E_n | K(t^{p^n})$ is finite and separable. So if $F | K$ is separable, then $F_n | K_n$ and $E_n | K$ are separable.
 
-Status: a claim with a written proof. This is Lemma 6.9.1. Parts of the proof of Lemma 6.9.1 had one line by line check inside the project by a reader of the project who did not write it, and no false step was found. Part 2 has a new proof here. It replaces a fact that Chapter 6 uses without proof (Remark 7.4.34). This text had no check by a second person. No outside expert has read it.
+Status: a claim with a written proof. This is Lemma 6.9.1. Parts of the proof of Lemma 6.9.1 had one line by line check inside the project by a reader of the project who did not write it, and no false step was found. Part 2 has a new proof here. It replaces a fact that the earlier proof in Chapter 6 used without proof (Remark 7.4.34). This text had no check by a second person. No outside expert has read it.
 
 This statement is not in Lean.
 
@@ -435,7 +435,7 @@ The field $F'$ is finite over $F_n$, so it is in the Setting (Lemma 7.4.1, part 
 
 **Theorem 7.4.19 (HR after a purely inseparable extension of the base; Theorem 6.9.9).** Let $(F, \nu)$ be in the Setting, let $x \in F^m$ have values that are linearly independent over $\mathbb{Q}$, put $K = k(x)$, and assume that $F | K$ is separable. Then there is $n_0 \ge 0$ such that HR($F(x^{1/p^n})$) and HR($K.F^{p^n}$) hold for each $n \ge n_0$. If $d \le m$, we can take $n_0 = 0$.
 
-Status: a claim with a written proof, with the quoted inputs of Theorems 7.4.13 and 7.4.14 and the standard facts (A1) to (A6). This is Theorem 6.9.9. The proof of Theorem 6.9.9 had one line by line check inside the project by a reader of the project who did not write it, and the repair of that check is in Chapter 6. The case $d \le m$ now uses Theorem 7.3.12, and the case $d = m + 1$ uses Corollary 7.2.13 and Theorem 7.2.15. This text had no check by a second person. No outside expert has read it.
+Status: a claim with a written proof, with the quoted inputs of Theorems 7.4.13 and 7.4.14 and the standard facts (A1) to (A6). This is Theorem 6.9.9. The proof of Theorem 6.9.9 had one line by line check inside the project by a reader of the project who did not write it, and the repair of that check, made in Chapter 6, is kept in the proof below. The case $d \le m$ now uses Theorem 7.3.12, and the case $d = m + 1$ uses Corollary 7.2.13 and Theorem 7.2.15. This text had no check by a second person. No outside expert has read it.
 
 This statement is not in Lean.
 
@@ -475,7 +475,7 @@ We call $x \in F^m$ *admissible* for $F$ if the values $\nu(x_1), \dots, \nu(x_m
 $$E_{j-1}^p(x) = E_j \subseteq E_{j-1}, \qquad [E_j : E_{j-1}^p] = p^m, \qquad [E_{j-1} : E_j] = p.$$
 2. Let $x$ be admissible with $t$. Then $(x, t^{p^{j-1}})$ is a $p$-basis of $E_{j-1}$. Also $t^{p^{j-1}} \notin E_j$ and $E_{j-1} = E_j(t^{p^{j-1}})$.
 
-Status: a claim with a written proof. Part 1 is Lemma 6.9.11. The proof of Lemma 6.9.11 had one line by line check inside the project by a reader of the project who did not write it, and no false step was found. Part 2 is new in this text. It replaces the list of generators in the proof of Theorem 6.11.10, part 4 (Remark 7.4.34). This text had no check by a second person. No outside expert has read it.
+Status: a claim with a written proof. Part 1 is Lemma 6.9.11. The proof of Lemma 6.9.11 had one line by line check inside the project by a reader of the project who did not write it, and no false step was found. Part 2 is new in this text. It replaces the list of generators in the earlier proof of Theorem 6.11.10, part 4 (Remark 7.4.34). This text had no check by a second person. No outside expert has read it.
 
 This statement is not in Lean.
 
@@ -585,7 +585,7 @@ The difference to Proposition 7.4.15 is that $T$ must lie in $\hat F$, not only 
 2. (G$_n$)($x$) holds for some $x$ and some $n \ge 0$.
 3. (G$_0$)($x$) holds for some $x$.
 
-Status: a claim with a written proof, with the quoted inputs of Theorems 7.4.13 and 7.4.14 through Proposition 7.4.18. This is Proposition 6.9.14. The equivalence had one line by line check inside the project by a reader of the project who did not write it, and the repair of that check is in Chapter 6. The proof through Proposition 7.4.18 with $B = F$ had no check by a second person in Chapter 6. This text had no check by a second person. No outside expert has read it.
+Status: a claim with a written proof, with the quoted inputs of Theorems 7.4.13 and 7.4.14 through Proposition 7.4.18. This is Proposition 6.9.14. The equivalence had one line by line check inside the project by a reader of the project who did not write it, and the repair of that check, made in Chapter 6, is kept in the proof below. The proof through Proposition 7.4.18 with $B = F$ had no check by a second person in Chapter 6. This text had no check by a second person. No outside expert has read it.
 
 This statement is not in Lean.
 
@@ -621,7 +621,7 @@ In (UP$_m$) the field $\mathbb{F}(c^{1/p})$ is already complete, by (F1). By (R1
 3. If HR($F$) holds for each $(F, \nu)$ in the Setting with this $m$, then (UP$_m$) holds.
 4. If (UP$_m$) holds, then HR($F$) holds for each $(F, \nu)$ in the Setting with this $m$.
 
-Status: a claim with a written proof. This is Theorem 6.11.10. Part 4 depends on Theorem 7.4.19, and so on the quoted Theorems 7.4.13 and 7.4.14 and on the facts (A1) to (A6). Parts 1 to 3 do not depend on it. The proof of Theorem 6.11.10 had one line by line check inside the project by a reader of the project who did not write it, and the repairs of that check are in Chapter 6. The proof of part 4 through Lemma 7.4.21, part 2, is new in this text (Remark 7.4.34). This text had no check by a second person. No outside expert has read it.
+Status: a claim with a written proof. This is Theorem 6.11.10. Part 4 depends on Theorem 7.4.19, and so on the quoted Theorems 7.4.13 and 7.4.14 and on the facts (A1) to (A6). Parts 1 to 3 do not depend on it. The proof of Theorem 6.11.10 had one line by line check inside the project by a reader of the project who did not write it, and the repairs of that check, made in Chapter 6, are kept in the proof below. The proof of part 4 through Lemma 7.4.21, part 2, is new in this text (Remark 7.4.34). This text had no check by a second person. No outside expert has read it.
 
 This statement is not in Lean.
 
@@ -662,7 +662,7 @@ For the estimates we fix a rational coordinate system $\zeta = (T, X_1, \dots, X
 5. Let $c \in \mathbb{F} \setminus \mathbb{F}^p$, and assume that $\nu(c - b^p) \notin p\Gamma$ for some $b \in \mathbb{F}$. Then $c$ is good.
 6. Let $c \in \mathbb{F} \setminus \mathbb{F}^p$. Then $\nu(c - b^p) \le C_c$ for each $b \in \mathbb{F}$. If $\nu(c' - c) > C_c$, then $\nu(c' - b^p) = \nu(c - b^p)$ for each $b \in \mathbb{F}$.
 
-Status: a claim with a written proof. This is Proposition 6.11.11. Part 5 depends on Proposition 3.50.7 and Lemma 3.50.10, and so on Theorem 3.47.2 with its cited input. When $\Gamma$ is not finitely generated, the step from HR to a good ring in Proposition 3.50.7 uses Theorem 3.47.2 in case (a), and this case has no support in the literature that the project knows. The other parts do not use Section 3.50. The proof of Proposition 6.11.11 had one line by line check inside the project by a reader of the project who did not write it, and the repair of that check is in Chapter 6. This text had no check by a second person. No outside expert has read it.
+Status: a claim with a written proof. This is Proposition 6.11.11. Part 5 depends on Proposition 3.50.7 and Lemma 3.50.10, and so on Theorem 3.47.2 with its cited input. When $\Gamma$ is not finitely generated, the step from HR to a good ring in Proposition 3.50.7 uses Theorem 3.47.2 in case (a), and this case has no support in the literature that the project knows. The other parts do not use Section 3.50. The proof of Proposition 6.11.11 had one line by line check inside the project by a reader of the project who did not write it, and the repair of that check, made in Chapter 6, is kept in the proof below. This text had no check by a second person. No outside expert has read it.
 
 This statement is not in Lean.
 
@@ -719,7 +719,7 @@ $$\text{HR}(L') \iff g \in \mathcal{G}(\hat L).$$
 3. Let $\mathbb{F}$ be a rational complete field of rational rank $m$ of the analytic regime, and let $c \in \mathbb{F} \setminus \mathbb{F}^p$. Then there are a field $F'$ in the Setting with $d(F') = m + 1$ and a family $X$ admissible for $F'$ with these properties. The field $E_1 = F'^p(X)$ of the tower of $F'$ for $X$ is a rational function field $k(T, X)$ whose completion is $\mathbb{F}$, so HR($E_1$) holds. The completion of $F' = E_0$ is isomorphic to $\mathbb{F}(c^{1/p})$ as a valued field over $k$. And HR($F'$) holds if and only if $c \in \mathcal{G}(\mathbb{F})$.
 4. In part 1, $[\Gamma_{L'} : \Gamma_L]$ is $1$ or $p$. If it is $p$, then $g \in \mathcal{G}(\hat L)$, and HR($L'$) holds. If it is $1$, then $\nu(g - b^p) \in p\Gamma_L$ for each $b \in \hat L$, and the supremum $\operatorname{dist}(g, \hat L^p)$ is finite and not attained.
 
-Status: a claim with a written proof, no check by a second person. New in this text. Parts 1 and 2 sharpen the proof of Theorem 6.11.10, part 2, to an equivalence. Part 3 is new. The ramified case of part 4 depends on Proposition 3.50.7 and Lemma 3.50.10, and so on Theorem 3.47.2 with its cited input. Parts 1 to 3 and the immediate case of part 4 do not depend on Section 3.50. No outside expert has read it.
+Status: a claim with a written proof, no check by a second person. New in this text. Parts 1 and 2 sharpen the proof of Theorem 7.4.27, part 2, to an equivalence. Part 3 is new. The ramified case of part 4 depends on Proposition 3.50.7 and Lemma 3.50.10, and so on Theorem 3.47.2 with its cited input. Parts 1 to 3 and the immediate case of part 4 do not depend on Section 3.50. No outside expert has read it.
 
 This statement is not in Lean.
 
@@ -813,14 +813,14 @@ This statement is not in Lean.
 
 The two examples show the two cases of Proposition 7.4.30, part 4. The second one shows that the converse of Lemma 7.4.29, part 4, is false: $x$ is good, all values $\nu(x - b^p)$ lie in $p\Gamma$, and the distance is not attained. So these two properties do not detect bad elements. In Example 7.4.24 the tower of $F$ for $x$ consists of rational function fields. So HR($E_j$) holds for all $j$, and by Proposition 7.4.30, part 2, $t^{p^j} \in \mathcal{G}(\hat E_j)$ for each $j \ge 1$.
 
-**Remark 7.4.34 (gaps found and repaired, and changes of route).** We list the places where this section adds to the proofs of Sections 6.9 and 6.11.
+**Remark 7.4.34 (gaps found and repaired, and changes of route).** We list the places where this section adds to the earlier proofs in Sections 6.9 and 6.11.
 
-1. A gap. The proof of Lemma 6.9.1, part 2, uses without proof that a valuation and a positive multiple of it give the same henselian subfields and the same henselizations. Section 6.9 says this. Lemma 7.4.12, part 2, proves the facts we need: a subfield is henselian if and only if its image under $\varphi_n$ is henselian, and $\varphi_n$ maps $h_\Omega(E)$ onto $h_\Omega(\varphi_n(E))$. The proof uses only the definition of a henselian field by the uniqueness of extensions and the description of $h_\Omega(E)$ as the least henselian subfield that contains $E$ (Lemma 3.52.1, part 1).
-2. A change of route. The proof of Theorem 6.11.10, part 4, climbs from $K.F^{p^{n_0}}$ to $F$ along a list of $p$-power roots of generators of $F$. That proof is correct. Here we climb the tower $E_{n_0} \subseteq \dots \subseteq E_0$ of Section 6.9 instead, with the explicit generators $t^{p^{j-1}}$ of Lemma 7.4.21, part 2. This needs an admissible $x$, which Proposition 7.4.23, part 2, provides. The explicit links are what Proposition 7.4.30, part 2, uses.
-3. Added steps. Step 1 of the proof of Proposition 7.4.18 writes out the Krasner argument that gives $l_0$, with the bound $r\kappa'$. The proof of Proposition 7.4.23 writes out the choice of the values, which Chapter 6 refers to the proof of Lemma 6.8.1. The proof of Proposition 7.4.22, part 1, says why a polynomial with distinct roots that divides $(Y - \sigma)^p$ is $Y - \sigma$. Proposition 7.4.22, part 3, adds that $(y, t)$ is a $p$-basis of $F$. Proposition 7.4.25 says which parts of the proofs of Proposition 7.4.15 and Theorem 7.4.19 it reuses.
+1. A gap. The earlier proof of Lemma 6.9.1, part 2, used without proof that a valuation and a positive multiple of it give the same henselian subfields and the same henselizations. Section 6.9 says this. Lemma 7.4.12, part 2, proves the facts we need: a subfield is henselian if and only if its image under $\varphi_n$ is henselian, and $\varphi_n$ maps $h_\Omega(E)$ onto $h_\Omega(\varphi_n(E))$. The proof uses only the definition of a henselian field by the uniqueness of extensions and the description of $h_\Omega(E)$ as the least henselian subfield that contains $E$ (Lemma 3.52.1, part 1).
+2. A change of route. The earlier proof of Theorem 6.11.10, part 4, climbed from $K.F^{p^{n_0}}$ to $F$ along a list of $p$-power roots of generators of $F$. That proof was correct. Here we climb the tower $E_{n_0} \subseteq \dots \subseteq E_0$ of Section 6.9 instead, with the explicit generators $t^{p^{j-1}}$ of Lemma 7.4.21, part 2. This needs an admissible $x$, which Proposition 7.4.23, part 2, provides. The explicit links are what Proposition 7.4.30, part 2, uses.
+3. Added steps. Step 1 of the proof of Proposition 7.4.18 writes out the Krasner argument that gives $l_0$, with the bound $r\kappa'$. The proof of Proposition 7.4.23 writes out the choice of the values, which the earlier proof in Chapter 6 left to the earlier proof of Lemma 6.8.1 (now Lemma 7.3.9). The proof of Proposition 7.4.22, part 1, says why a polynomial with distinct roots that divides $(Y - \sigma)^p$ is $Y - \sigma$. Proposition 7.4.22, part 3, adds that $(y, t)$ is a $p$-basis of $F$. Proposition 7.4.25 says which parts of the proofs of Proposition 7.4.15 and Theorem 7.4.19 it reuses.
 4. Separated dependences. Theorem 7.4.2, parts 3 and 4, and Theorem 7.4.19 in the case $d \le m$ now rest on Theorem 7.3.12 and Corollary 7.2.16. So HR($F$) in these statements does not depend on Theorem 3.47.2. Theorem 7.4.19 in the case $d = m + 1$ rests on Corollary 7.2.13 and Theorem 7.2.15. Only Proposition 7.4.28, part 5, Lemma 7.4.29, part 2, and the ramified case of Proposition 7.4.30, part 4, use Section 3.50, and so Theorem 3.47.2.
 
-We found no false step in the proofs of Sections 6.9 and 6.11 that this section restates.
+We found no false step in the earlier proofs in Sections 6.9 and 6.11 of the statements that this section restates.
 
 Status: a remark on the text. New in this text, with no check by a second person.
 
