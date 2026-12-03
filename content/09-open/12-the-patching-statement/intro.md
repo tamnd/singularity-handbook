@@ -36,7 +36,7 @@ Section 12.9 (the formal proof) is a guide to the Lean work on Target T8. For ea
 
 Section 12.10 gives the cases of Target T8 that are proved.
 
-Section 12.11 gives worked examples in dimension four.
+Section 12.11 computes the objects of the route by hand on explicit examples in dimension 4. It gives two regular models with a singular join and their fundamental locus, a finite cover of the Zariski-Riemann space by the open sets of the compactness theorem, a weak principalization by three blowups, a fundamental curve with a check of (A$^{\rm w}$), the toric pair where the naive choice fails, and two examples where the characteristic matters. It proves no new theorem.
 
 Section 12.12 gives hints and complete solutions to the exercises of Sections 12.1 to 12.8. It does not treat the exercises of Sections 12.9 to 12.11.
 
