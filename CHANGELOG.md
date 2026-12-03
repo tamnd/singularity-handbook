@@ -37,6 +37,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 ### Changed
 
 - Target T0 (tamnd/singularity-handbook#755): the status page of Volume 0 states Target T0 with its status. Theorem 14.1.3 is conditional on the open statements K2, K3, $\mathrm{G}(p)$ and $\mathrm{P}(p)$, and its Lean form is in progress (tamnd/singularity-lean#702). Volume 9, Sections 2.5 and 2.7 point to Chapter 14 and Theorem 14.1.3.
+- Volume 9, Section 7.7 (The small cases m = 1 and m = 2): the wild condition for $m = 1$ and $m = 2$ with examples of groups and fields (Lemmas 7.7.1 and 7.7.3), the proof of (UP$_1$) of Section 6.13 written again in full (Lemmas 7.7.5 to 7.7.13, Theorems 7.7.7, 7.7.14 and 7.7.15), T3($1$) by the route of Giraud with its list of inputs (Corollary 7.7.16, Remark 7.7.17), (UP$_2$) and T3($2$) from Theorem 3.48.7 (Corollary 7.7.21), the hypersurface form of (UP$_m$) (Proposition 7.7.22), why there is no elementary proof of (UP$_2$) (Remark 7.7.23), five worked examples, and four small gaps in Section 6.13 with their repairs (Remark 7.7.29). Nothing is claimed for $m \ge 3$.
 
 ## [0.9.7] - 2026-12-03
 

@@ -127,7 +127,7 @@ The idea. Part 2 says that $R_{n+1}$ is the local ring of the blowup of $R_n$ at
 
 Fix a regular system of parameters $(x, y)$. Then $c_x, c_y \in R$, not both $0$. Let $g$ be a greatest common divisor of $c_x$ and $c_y$ in $R$, and put $a = c_y/g$, $b = -c_x/g$ and $E = a\partial_x + b\partial_y$. We call $E$ the *generator* of $c$ on $R$.
 
-2. $E(c) = 0$, and $a, b$ have no common prime factor. The derivations $D \in \mathcal{D}(R)$ with $D(c) = 0$ are the multiples $rE$ with $r \in R$. If moreover $D(x), D(y)$ have no common prime factor, then $r$ is a unit. So $E$ depends only on $c$ and $R$, up to a unit.
+2. $E(c) = 0$, and $a, b$ have no common prime factor. The derivations $D \in \mathcal{D}(R)$ with $D(c) = 0$ are the multiples $rE$ with $r \in R$. If also $D(x), D(y)$ have no common prime factor, then $r$ is a unit. So $E$ depends only on $c$ and $R$, up to a unit.
 3. The kernel of $E$ on $\mathbb{F}$ is $\mathbb{F}^p(c)$.
 4. $E^p = \kappa E$ with $\kappa \in R$.
 5. $E(\kappa) = 0$.
