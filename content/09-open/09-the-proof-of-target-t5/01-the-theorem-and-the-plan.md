@@ -12,7 +12,7 @@ This section states Target T5 in exact form and explains the plan of the chapter
 
 ### Setting and notation
 
-In this chapter $k$ is an algebraically closed field of characteristic $p > 0$. Valuations are trivial on $k$, and their values are real numbers. We write $\nu(0) = \infty$. We use the notions of Section 3.45: valued function field (Definition 3.45.1), state, monomial and later state (Definition 3.45.2), the property M (Definition 3.45.3) and dense subfield (Definition 3.45.4). We use the rules (U), (C) and (D) of Section 3.45. An extension of valued fields is *immediate* if it keeps the value group and the residue field. For a subfield $L$ of a valued field and an element $t$ we write $\nu(t - L) = \{\nu(t - c) : c \in L\}$, and we call $\sup \nu(t - L) \in \mathbb{R} \cup \{\infty\}$ the *distance* of $t$ to $L$. Pseudo Cauchy sequences, their limits, Hasse derivatives and approximation types are those of Definitions 3.58.1 and 3.58.2.
+In this chapter $k$ is an algebraically closed field of characteristic $p > 0$. Valuations are trivial on $k$, and their values are real numbers. We write $\nu(0) = \infty$. We use the notions of Section 3.45: valued function field (Definition 3.45.1), state, monomial and later state (Definition 3.45.2), the property M (Definition 3.45.3) and dense subfield (Definition 3.45.4). We use the rules (U), (C) and (D) of Section 3.45. An extension of valued fields is *immediate* if it keeps the value group and the residue field. For a subfield $L$ of a valued field and an element $t$ we write $\nu(t - L) = \{\nu(t - c) : c \in L\}$, and we call $\operatorname{dist}(t, L) = \sup \nu(t - L) \in \mathbb{R} \cup \{\infty\}$ the *distance* of $t$ to $L$. Sections 9.6 and 9.7 use the same notation. Pseudo Cauchy sequences, their limits, Hasse derivatives and approximation types are those of Definitions 3.58.1 and 3.58.2.
 
 Let $(\Omega, \nu)$ be a complete valued field with real values. For a subfield $A \subseteq \Omega$ we write $\bar A$ for the closure of $A$ in $\Omega$ and $h(A)$ for the henselization of $A$ inside $\Omega$, as in Section 3.57. We use Lemma 3.57.1 many times: $\bar A$ is a complete henselian subfield of $\Omega$, so $h(A) \subseteq \bar A$, and $A \subseteq B \subseteq \bar A$ gives $\bar B = \bar A$. An element $y \in \Omega$ lies in $\bar A$ if and only if its distance to $A$ is $\infty$. If $A \subseteq B \subseteq \bar A$, then $A$ is dense in $B$ in the sense of Definition 3.45.4.
 
@@ -68,7 +68,7 @@ Issue #416 states Target T5, the closure of the second level, in two parts. The 
 
 **Definition 9.1.4 (Target T5-R).** *Target T5-R* is the statement: for all data of Target T5 with $\lambda_2 < \infty$, the property M($F$) holds.
 
-Status: a target of this project. It is open: this chapter proves it in cells 1 and 2, Section 3.59 proves it in cell 3, and cell 4 is open (see below).
+Status: a target of this project. It is open: this chapter proves it in cells 1 and 2, Section 3.59 proves it in cell 3, Section 9.7 proves some cases of cell 4, and the rest of cell 4 is open (see below).
 
 Lean: `Singularity.PropertyMSecondLevel` (statement only; it has no proof in Lean). The Lean statement quantifies over the prime $p$, the field $F$, the valuation ring $V$ of Krull dimension $1$ and the data `IsRationalSecondLevel`. Remark 9.1.7 compares it with this definition.
 
@@ -80,7 +80,7 @@ Status: a target of this project. It is open in general. Section 3.60 proves a s
 
 This statement is not in Lean.
 
-The field $\hat F$ is complete of rank one, so it is henselian, and $\nu$ has exactly one extension to $\tilde\Omega$. A finite extension $L$ of the henselian field $N_2$ is henselian, so the henselization of a subfield inside $L$ makes sense, and it is unique by fact (a) of Section 3.45. Target T5-HR keeps the elements $x$. A weaker form lets $x$ change too. The elements $t'_1$ and $t'_2$ lie in $L$, and they need not lie in a finite extension of $F$ chosen in advance. So T5-HR does not give M for the fields between $F$ and $L$ by itself. Section 9.6 will come back to this.
+The field $\hat F$ is complete of rank one, so it is henselian, and $\nu$ has exactly one extension to $\tilde\Omega$. A finite extension $L$ of the henselian field $N_2$ is henselian, so the henselization of a subfield inside $L$ makes sense, and it is unique by fact (a) of Section 3.45. Target T5-HR keeps the elements $x$. A weaker form lets $x$ change too. The elements $t'_1$ and $t'_2$ lie in $L$, and they need not lie in a finite extension of $F$ chosen in advance. So T5-HR does not give M for the fields between $F$ and $L$ by itself. Lemma 9.6.5 comes back to this: M of the new field $k(x, t'_1, t'_2)$ does not give M($F$).
 
 **Remark 9.1.6 (dimensions 3 and 4).** The field $F$ has the transcendence degree $m + 2$.
 
@@ -118,10 +118,12 @@ The proof of T5-R splits by two questions. Is $\lambda_1$ infinite? What is the 
 |---|---|---|---|
 | 1 | $\lambda_1 = \infty$ | proved, with no use of Target T4 | Proposition 9.2.1 |
 | 2 | the type of $t_2$ over $E$ is transcendental | proved, for each $\lambda_1$ | Theorem 9.3.3 |
-| 3 | the type is algebraic, and one pair $(y_1, y_2)$ of generators of $F$ over $K_0$ is good | proved | Corollary 3.59.11, Theorem 3.59.13 |
-| 4 | Setting S with no good pair inside $F$ | open | Section 9.7 |
+| 3 | the type is algebraic, and $F = k(x, u, v)$ for a good pair $(u, v)$ in $F$ | proved | Corollary 3.59.11, Theorem 3.59.13 |
+| 4 | Setting S with no good pair inside $F$ | open in general; some cases are proved | Proposition 9.7.1, Theorem 9.7.2 |
 
-A pair $(y_1, y_2)$ is *good* if $F = K_0(y_1, y_2)$ and $y_2$ lies in the closure of $k(x, y_1)$ or is a limit of a pseudo Cauchy sequence in $k(x, y_1)$ of transcendental type. Corollary 3.59.11 gives M($F$) for each good pair. The pair $(t_1, t_2)$ is good exactly in cell 2, and the pair $(t_2, t_1)$ is good in cell 1 (proof of Proposition 9.2.1). Cell 3 asks for some other good pair. Theorem 3.59.13 (condition H1) gives one in a family of cases.
+A pair $(u, v)$ of elements of $F$ is *good* if $v$ is transcendental over $k(x, u)$, and $v$ lies in the closure of $k(x, u)$ or is a limit of a pseudo Cauchy sequence in $k(x, u)$ of transcendental type. Section 9.7 uses the same word for elements of $h(F)$, and it says "dense or of transcendental type over $k(x, u)$". The two forms agree. The set $\nu(v - k(x, u))$ has no largest element by Lemma 9.2.2, part 1, because $k(x, u)(v)$ is immediate over $k(x, u)$ (Lemma 9.1.2, part 4). So Lemma 3.58.4, parts 1 and 2, turns a pseudo Cauchy sequence of transcendental type with the limit $v$ into the transcendental approximation type of $v$, and back. A dense element also has the transcendental approximation type (Proposition 9.2.3), but Section 9.7 lists it as a separate case. If $F = k(x, u, v)$ for a good pair $(u, v)$, then Corollary 3.59.11 gives M($F$), because $x, u, v$ are then algebraically independent (Lemma 9.1.2, part 3). The pair $(t_1, t_2)$ is good exactly in cell 2, by Lemma 3.58.4, part 1, Proposition 9.2.3 and Lemma 9.3.1. The pair $(t_2, t_1)$ is good in cell 1 (proof of Proposition 9.2.1). Cell 3 asks for some other good pair. Theorem 3.59.13 (condition H1) gives one in a family of cases.
+
+Cells 3 and 4 have the algebraic type, and then the data are in Setting S of Definition 3.59.1, in its main case. Indeed, choose $c_n \in E$ such that $\nu(t_2 - c_n)$ is strictly increasing and tends to $\lambda_2$, as in the proof of Lemma 9.3.1, part 2. As in the proof of Lemma 9.3.1, part 3, $(c_n)$ is a pseudo Cauchy sequence with the limit $t_2$, and its values are cofinal in $\nu(t_2 - E)$. It has no limit in $E$: a limit $b \in E$ would have $\nu(t_2 - b) \ge \nu(t_2 - c_n)$ for each $n$, so $\nu(t_2 - b) \ge \lambda_2$, but the supremum $\lambda_2$ is not attained. It is of algebraic type, because a sequence of transcendental type would make the approximation type of $t_2$ transcendental (Lemma 3.58.4, part 1). M($E$) holds by Proposition 9.3.2.
 
 The cells overlap. Cell 1 with $\lambda_2 < \infty$ lies in cell 2 (Exercise 1 of Section 9.3). For $m = 1$ only cell 1 occurs, and the hypothesis $\lambda_2 < \infty$ of T5-R fails. Cell 4 needs $m \ge 2$ and $\lambda_1 < \infty$.
 
@@ -143,7 +145,7 @@ This statement is not in Lean.
 
 (3) This is Proposition 3.58.12, part 4. The value $\nu(g(c)) = 2\nu(t_2 - c)$ of $g = X^2 + X + t_1$ is not fixed on any ball. $\square$
 
-Whether this field lies in cell 3 depends on $z$. Example 9.3.9 gives the three cases that are known.
+Whether this field lies in cell 3 depends on $z$. Example 9.3.9 lists the cases that are known.
 
 **Example 9.1.9 (data with $m = 1$).** Let $p = 3$, $k = \overline{\mathbb{F}}_3$ and $H = k((x_1))$, the field of formal Laurent series with the $x_1$-adic valuation, $\nu(x_1) = 1$. Put $K_0 = k(x_1)$. The field $K_0$ is countable, so the algebraic closure of $K_0(t)$ in $H$ is countable for each $t \in H$. The set $x_1 + x_1^2k[[x_1]]$ is uncountable. So we can choose $t_1 \in x_1 + x_1^2k[[x_1]]$ transcendental over $K_0$, and then $t_2 \in x_1 + x_1^2k[[x_1]]$ transcendental over $K_0(t_1)$. Put $E = K_0(t_1)$ and $F = E(t_2)$, with the valuation of $H$. These are data of Target T5 with $m = 1$, and $\nu(t_1) = \nu(t_2) = 1$.
 
@@ -159,7 +161,7 @@ Section 9.2 treats cell 1 and the case $m = 1$. The key fact for cell 1 is that 
 
 Section 9.3 treats cell 2. It proves M($E$) for each $\lambda_1$, by Theorem 3.47.2 in case (b). Then Theorem 3.58.7 gives M($F$). The section writes the proof of Theorem 3.58.7 again for sequences indexed by $\mathbb{N}$, in the form that the Lean statement uses.
 
-Sections 9.4 to 9.7 are not written yet. Section 9.4 will treat a descent by perturbation of one generator, which answers Question 3.59.15 in a family of cases. Section 9.5 will treat cell 3 and the exchange of a root. Section 9.6 will treat T5-HR. Section 9.7 will list the open statements of cell 4.
+Sections 9.4 and 9.5 are not written yet. Section 9.4 will treat a descent by perturbation of one generator, which answers Question 3.59.15 in a family of cases. Section 9.5 will treat cell 3 and the exchange of a root. Section 9.6 studies T5-HR: it shows which parts of the proof of Chapter 4 go through over the base $N_1$, and where each part stops. Section 9.7 collects what the chapter proves on cell 4 (Proposition 9.7.1 and Theorem 9.7.2), and it states the open parts as questions. Sections 9.6 and 9.7 also cite results of the research notes that Sections 9.4 and 9.5 will write.
 
 ### Exercises
 
