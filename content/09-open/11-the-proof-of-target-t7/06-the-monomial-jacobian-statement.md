@@ -73,7 +73,7 @@ With the table of Definition 11.1.4, part 2 is new information only for the open
 
 **Problem 11.6.5 (the monomial Jacobian statement in dimension $n$).** Prove $\mathrm{MJ}(n, k)$.
 
-Status: open for $n \ge 4$. Proposition 11.6.3 proves it for $n = 1$. For $n = 2$ and $n = 3$ local uniformization is known [CP08], [CP09], but this does not give $\mathrm{MJ}(n, k)$, and this handbook does not check $\mathrm{MJ}(2, k)$ or $\mathrm{MJ}(3, k)$. This statement is not in Lean.
+Status: open for $n \ge 4$. Proposition 11.6.3 proves it for $n = 1$. Theorem 11.11.9 proves it for $n = 2$. Theorem 11.11.9 is a result of this project, and no outside referee has read its proof. For $n = 3$ local uniformization is known [CP08], [CP09], but this does not give $\mathrm{MJ}(3, k)$, and this handbook does not check $\mathrm{MJ}(3, k)$. This statement is not in Lean.
 
 ### Why MJ is hard
 
@@ -149,7 +149,7 @@ We do not know a choice of centers and divisors that makes $J_D(f)$ a monomial a
 
 ### What this section does not prove
 
-- It does not prove $\mathrm{MJ}(n, k)$ for $n \ge 2$. It is open for $n \ge 4$, and the handbook does not check it for $n = 2$ and $n = 3$.
+- It does not prove $\mathrm{MJ}(n, k)$ for $n \ge 2$. Theorem 11.11.9 proves it for $n = 2$. It is open for $n \ge 4$, and the handbook does not check it for $n = 3$.
 - It does not prove the weaker statement that $J_D(f)$ is principal on some model along $\nu$. Over a perfect field the hypothesis $\mathrm{FLM}(n, k)$ of Volume 5, Definition 4.4.9, is equivalent to this statement for all valuations (Volume 5, Section 4.4, part "What stays open"). It is also open for $n \ge 4$.
 - It does not prove the standard fact that the elements of $D'_b$ in $P$ are part of a regular system of parameters of $R_1$, or the principalization of monomial ideals by blow-ups of strata. We quote the first and do not use the second.
 - It does not prove Target T7 in the wild part of the cell 4 or in the cell 5. Corollary 11.6.4 reduces it there to $\mathrm{MJ}$, which is open.
@@ -158,7 +158,7 @@ We do not know a choice of centers and divisors that makes $J_D(f)$ a monomial a
 
 - Definition 11.6.1 is Definition 2.8.12. It is not in Lean.
 - Proposition 11.6.2, Proposition 11.6.3 and Corollary 11.6.4 are Propositions 2.8.13 and 2.8.14 and Corollary 2.8.15, with part 2 of the corollary restated cell by cell. They are results of this project, proved here in full from Theorem 11.1.5 and the sections before. They are not in Lean.
-- Problem 11.6.5 is open for $n \ge 4$. For $n = 2$ and $n = 3$ it is not checked.
+- Problem 11.6.5 is open for $n \ge 4$. For $n = 2$ it is Theorem 11.11.9, a result of this project that no outside referee has read. For $n = 3$ it is not checked.
 - Lemma 11.6.6 is proved from Volume 5, Corollary 4.4.19, and a quoted standard fact. It is in Lean in the charts of the polynomial model. Lemma 11.6.8 is proved in full. It is not in Lean.
 - Examples 11.6.7, 11.6.9 and 11.6.10 are elementary. Example 11.6.7 is in Lean in the polynomial ring of the chart.
 
