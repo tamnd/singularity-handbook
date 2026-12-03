@@ -83,7 +83,7 @@ The converse of part 1 is not known in general. Novacoski and Spivakovsky report
 2. If Target T8 holds for each integral variety of dimension 4 over $k$, then $\mathrm{Patch}_4(k)$ holds.
 3. Assume $\mathrm{LU}_4(k)$. Then these three statements are equivalent: Target T8 for each integral variety of dimension 4 over $k$; $\mathrm{Res}_4(k)$; and Conjecture 2.9.9 for $k$.
 
-Lean: this statement is not in Lean.
+Lean: part 3 is proved for the models of Zariski and for all fields of characteristic $p$ at once (box C4 of tamnd/singularity-lean#686). Resolution of models in dimension 4 is the definition `Singularity.T8Bookkeeping.ModelResolutionFour`. The equivalence with Conjecture 2.9.9 is `Singularity.T8Bookkeeping.modelResolutionFour_iff_twoModelsFour`, and the equivalence with Target T8 is `Singularity.T8Bookkeeping.patchFour_of_modelResolutionFour` with `Singularity.T8Bookkeeping.modelResolutionFour_of_patchFour`. Parts 1 and 2 are not in Lean.
 
 Status: a result of this project. The statement is elementary, and we do not claim that it is new. It is bookkeeping, and it does not make the problem smaller.
 
@@ -105,7 +105,7 @@ The Lean form is `Singularity.FundamentalTheoremFour`, with complete models in p
 
 **Proposition 12.1.7 ($\mathrm{Fund}_4$ gives Target T8 over an algebraically closed field).** Let $k$ be an algebraically closed field of characteristic $p > 0$, and assume $\mathrm{Fund}_4$ over $k$. Then Target T8 holds for each integral variety of dimension 4 over $k$.
 
-Lean: this form is not in Lean. The nearest Lean statement is `Singularity.patchingAlgClosedFour_of_fundamental`. It is proved, and it has two more hypotheses: the first half of Theorem 3.24.4 and a statement that passes from a regular modification to a resolution in the sense of Section 2.3.
+Lean: `Singularity.T8Reductions.patchFourAlgClosed_of_fundamentalTheoremInDim` (box E8 of tamnd/singularity-lean#686), for the models of Zariski, with complete normal models in $\mathrm{Fund}_4$ in place of projective ones. Its conclusion is `Singularity.T8Reductions.PatchFourAlgClosed`. It is proved with two named Props as hypotheses: `Singularity.T8Reductions.CompleteNormalCompletion` (the theorem of Nagata on compactification, with the finiteness of the normalization) and `Singularity.T8Reductions.ModelRestriction` (the domain of definition of a rational map is open, as in Lemma 12.2.23). Both are known theorems, and box E9 asks for their Lean proofs. The Lean proof does its own compactness step and does not use box C1.
 
 Status: a result of this project. The proof is the argument of Theorem 3.24.4, Steps 2 to 4, which is the argument of Cutkosky [Cut09, Theorems 16.1 and 16.2], applied to the valuations with a center on $X$ only. The proof uses Theorem 12.3.9, which is proved in Section 12.3. It is not yet in a journal. The statement is elementary given $\mathrm{Fund}_4$, and we do not claim that it is new.
 
@@ -172,7 +172,7 @@ Section 12.7 writes this proof again in full (Theorem 12.7.13).
 
 **Corollary 12.1.13 (K1 and K2 give Target T8 over an algebraically closed field).** Let $k$ be an algebraically closed field of characteristic $p > 0$. Assume K1 over $k$, and K2 for each triple $(V_0, V_1, N)$ over $k$. Then Target T8 holds for each integral variety of dimension 4 over $k$.
 
-Lean: this statement is not in Lean.
+Lean: this statement is not in Lean. It is the planned theorem `T8Assembly.patchFourAlgClosed_of_kernels` of box A1. It needs box E5 (Proposition 12.1.12), which is open, and box E8, which is proved with two named Props as hypotheses (Proposition 12.1.7).
 
 Status: a conditional result of this project. K1 and K2 are open.
 
@@ -180,7 +180,7 @@ Status: a conditional result of this project. K1 and K2 are open.
 
 **Remark 12.1.14 (two sets of kernels).** Section 2.7 also has kernels K1, K2 and K3 (Conjectures 2.7.10 to 2.7.12). They are cells of Layer I: each one is local uniformization for a class of valuations. The kernels K1, K2 and K4 of this chapter are statements of Layer II. The names clash. In this chapter K1, K2, K3 and K4 always mean the kernels of Layer II: weak principalization, the condition (A$^{\rm w}$), $\mathrm{Fund}_4$ and the change of the base field. When we refer to the cells of Section 2.7, we give the number of the conjecture.
 
-**Remark 12.1.15 (fields that are not algebraically closed).** Let $k$ be a field of characteristic $p$ that is not algebraically closed. This chapter gives no route to Target T8 for one variety $X$ over $k$. The base change $X_{\bar k}$ can fail to be reduced when $k$ is imperfect, a valuation of $\bar k(X_{\bar k})$ does not restrict to a valuation with the same properties, and we know no way to descend a resolution of $X_{\bar k}$ to a resolution of $X$. The only named statement for these fields is the global statement K4, and it asks for all of the conclusion.
+**Remark 12.1.15 (fields that are not algebraically closed).** Let $k$ be a field of characteristic $p$ that is not algebraically closed. This chapter gives no route to Target T8 for one variety $X$ over $k$. The base change $X_{\bar k}$ can fail to be reduced when $k$ is imperfect, a valuation of $\bar k(X_{\bar k})$ does not restrict to a valuation with the same properties, and we know no way to descend a resolution of $X_{\bar k}$ to a resolution of $X$. The only named statement for these fields is the global statement K4, and it asks for all of the conclusion. The Lean plan tamnd/singularity-lean#686 now names Target T8 for one variety over these fields as the kernel K5. It is open.
 
 ### The map of the proof
 
@@ -221,6 +221,7 @@ Section 12.4 does the bookkeeping of the forms in each dimension $n$. It proves 
 - Proposition 12.1.8 is a step of logic, and it is proved in Lean.
 - Conjectures 12.1.9, 12.1.10 and 12.1.11 are open.
 - Proposition 12.1.12 is Proposition 3.24.21 with Lemma 3.25.3, results of this project. Corollary 12.1.13 is conditional on K1 and K2.
+- Lean: Proposition 12.1.7 is proved on `main` for the models of Zariski, with the two known statements `CompleteNormalCompletion` and `ModelRestriction` as hypotheses (box E8). Part 3 of Proposition 12.1.6 is proved on `main` for the models of Zariski (box C4). Proposition 12.1.12 (box E5), Corollary 12.1.13 (box A1) and the Lean proofs of the two known statements (box E9) are open. K1, K2 and K4 are open, and so is the kernel K5 of the Lean plan: Target T8 for one variety over a field that is not algebraically closed (Remark 12.1.15). Section 12.9 gives the names.
 
 ### Notes and references
 

@@ -49,7 +49,7 @@ The next theorem is the first half of Theorem 3.24.4. Its proof is the proof of 
 
 Node: SG000000BS · Lean: `Singularity.regularModification_of_weakLocalUniformization_fundamental_four` (the statement only, with proper morphisms and complete normal models in place of projective ones)
 
-Status: proved here, given the two hypotheses, which are open in characteristic $p$. The Lean statement is not proved in Lean.
+Status: proved here, given the two hypotheses, which are open in characteristic $p$. The Lean statement is not proved in Lean. Box E3 of tamnd/singularity-lean#686 proves part 1 in the form with complete normal models. The theorem `Singularity.T8Reductions.exists_regular_of_weakLocalUniformization_fundamental` says that $\mathrm{LU}_4^-$ and $\mathrm{Fund}_4$ give a regular complete normal model that dominates a given complete normal model. It takes the named Prop `Singularity.T8Reductions.CompleteNormalCompletion` as a hypothesis, which is a known theorem (box E9). Part 2 is not proved in Lean.
 
 *Proof.* Let $K/k$ be a function field of transcendence degree 4.
 
@@ -63,7 +63,7 @@ Step 4 (a given 4-fold). Let $X$ be a $4$-fold with function field $K$. By Chow'
 
 *What is new in dimension 4.* In Theorem 12.6.10 the dimension enters only through Corollary 12.6.9, which rests on the theorem of Cutkosky (Theorem 12.6.6). Here $\mathrm{Fund}_4$ takes its place, and it is a hypothesis. In Theorem 12.6.11 the dimension enters through principalization on a regular 3-fold (Theorem 12.6.3), which eliminates the indeterminacy of $V \dashrightarrow W_0$. Principalization on a regular 4-fold is open. Step 4 avoids it: $\mathrm{Fund}_4$ applied to a pair with a regular member $V_1$ already gives a regular model over $V_0$. Proposition 12.1.7 has a different hypothesis: the plain form of local uniformization for the valuations with a center on one variety $X$. Theorem 12.7.2 asks for the weak form for all valuations of all function fields, and in exchange it gives $\mathrm{Reg}_4(k)$ as well. By Lemma 12.1.4, part 4, the conclusion of Theorem 12.7.2 gives back the plain form of local uniformization for each valuation of transcendence degree 4.
 
-*The Lean form.* The Lean statement asks for a proper morphism, and its $\mathrm{Fund}_4$ uses complete normal models. Step 4 then needs only the properness of $W' \to \bar X$, and Steps 1 to 3 do not change, because a projective model is complete. We expect that the same proof gives the Lean form, through the dictionary between models and Zariski models of Proposition 12.2.15, but this is not checked.
+*The Lean form.* The Lean statement asks for a proper morphism, and its $\mathrm{Fund}_4$ uses complete normal models. Step 4 then needs only the properness of $W' \to \bar X$, and Steps 1 to 3 do not change, because a projective model is complete. We expect that the same proof gives the Lean form, through the dictionary between models and Zariski models of Proposition 12.2.15, but this is not checked. Box E3 proves part 1 in Lean for complete normal models of Zariski (see the Status above). The Lean statement of part 2 is about schemes, and its proof needs this dictionary.
 
 ### From a regular modification to a resolution
 
@@ -91,7 +91,7 @@ Status: proved here. The equivalence uses the theorem of Cossart and Piltant in 
 3. With the first half of Theorem 3.24.4 and $\mathrm{Fund}_4$, it gives the patching statement over algebraically closed fields. The Lean theorem `Singularity.patchingAlgClosedFour_of_fundamental` proves this implication. So the Lean route from $\mathrm{Fund}_4$ to Conjecture 2.7.13 needs three inputs that Lean does not prove, besides $\mathrm{Fund}_4$ and local uniformization: the first half of Theorem 3.24.4 in its Lean form, the passage of Proposition 12.7.4, and the change of the base field K4 (Conjecture 12.1.11). The first input is Theorem 12.7.2. It is proved here on paper, but not in Lean, and not in its Lean form (see the paragraph after the proof of Theorem 12.7.2). The second and the third inputs are open.
 4. We do not know a proof that $\mathrm{Res}_4^{\rm pr}(k)$ gives $\mathrm{Res}_4^{\rm iso}(k)$, even with $\mathrm{Fund}_4(k)$ and K1. The obvious attempts fail for these reasons. The model $W'$ that $\mathrm{Fund}_4$ gives in Step 4 of Theorem 12.7.2 has regular centers for all valuations, but $\mathrm{Fund}_4$ says nothing about the morphism $W' \to V_0$ over $\mathrm{Reg}\, V_0$, and it can blow up regular points, as in Example 12.7.3. Weak principalization gives an isomorphism outside the cosupport of an ideal on a regular 4-fold (Definition 12.7.10), so it controls a morphism to a regular variety, not to $X$. This is the content of Proposition 3.25.6: for $X \to U$ with $U$ regular it gives $W \to X$ that is an isomorphism only over $U \setminus G$. Finally, we cannot glue $\mathrm{Reg}\, X$ and a regular modification along the open set where they agree, because the result is in general not separated.
 
-Target T8 and the problem on two models ask only for a regular modification, so the route to Target T8 does not need statement 2 (Remark 12.6.12). Statement 2 is needed only for the global form with resolutions.
+Target T8 and the problem on two models ask only for a regular modification, so the route to Target T8 does not need statement 2 (Remark 12.6.12). Statement 2 is needed only for the global form with resolutions. In Lean this route is box E8: `Singularity.T8Reductions.patchFourAlgClosed_of_fundamentalTheoremInDim` gives Target T8 over an algebraically closed field from $\mathrm{Fund}_4$ (Proposition 12.1.7). It needs neither the first half of Theorem 3.24.4 nor the passage of Proposition 12.7.4. It takes the two known statements `Singularity.T8Reductions.CompleteNormalCompletion` and `Singularity.T8Reductions.ModelRestriction` as hypotheses.
 
 ### Three lemmas on blowups
 
@@ -446,12 +446,12 @@ Status: proved here, as an implication. Its hypotheses are open. It does not giv
 ### Status
 
 - Definition 12.7.1 collects statements of Section 3.24 and Section 3.67. Each of its parts 1 to 4 is open in characteristic $p$ for 4-folds.
-- Theorem 12.7.2 is proved here, given $\mathrm{LU}_4^-(k)$ and $\mathrm{Fund}_4(k)$. It is the first half of Theorem 3.24.4 and the argument of [Cut09, Theorems 16.1 and 16.2]. Its Lean form is a statement only.
+- Theorem 12.7.2 is proved here, given $\mathrm{LU}_4^-(k)$ and $\mathrm{Fund}_4(k)$. It is the first half of Theorem 3.24.4 and the argument of [Cut09, Theorems 16.1 and 16.2]. Its Lean form is a statement only. Part 1, in the form with complete normal models, is proved in Lean with `CompleteNormalCompletion` as a hypothesis (box E3).
 - Example 12.7.3 is proved here.
 - Proposition 12.7.4 is proved here, with Proposition 1.3.3 of Volume 9 and the theorem of Cossart and Piltant (Theorem 2.1.4 of Volume 9), which is cited. The statement `Singularity.StrongResolutionOfRegularModificationFour` itself is open (Remark 12.7.5).
 - Lemmas 12.7.6, 12.7.7, 12.7.8 and 12.7.9 are proved here.
 - Definition 12.7.10 states K1, which is open.
-- Construction 12.7.11 and Theorem 12.7.13 are proved here, given $\mathrm{Princ}_4^{\rm w}(k)$ and (A$^{\rm w}$). Theorem 12.7.13 is Proposition 12.1.12 with a full proof. It is a result of this project, not yet in a journal.
+- Construction 12.7.11 and Theorem 12.7.13 are proved here, given $\mathrm{Princ}_4^{\rm w}(k)$ and (A$^{\rm w}$). Theorem 12.7.13 is Proposition 12.1.12 with a full proof. It is a result of this project, not yet in a journal. It is not in Lean: box E5 of tamnd/singularity-lean#686 is open.
 - Definition 12.7.12 states the condition of K2, which is open.
 - Theorem 12.7.15 and Corollary 12.7.16 are proved here and in Lean.
 - Example 12.7.17 is proved here.

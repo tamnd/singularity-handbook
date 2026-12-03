@@ -68,7 +68,7 @@ We do not prove Theorem 12.3.6 again. Over a perfect field it follows from the J
 
 **Corollary 12.3.7 (valuations with a regular center).** Let $A$ be an affine model of $F/k$, and let $G \subseteq \operatorname{Spec} A$ be open. Then $c_A^{-1}(G)$ is open in $\operatorname{ZR}(F/k)$. In particular, the set of the valuations $\nu$ with $A \subseteq \mathcal{O}_\nu$ and $A_\nu$ regular is open. For a model $X$, the set of the valuations with a regular center on $X$ is open in $\operatorname{ZR}(F/k)$.
 
-Lean: `Singularity.isOpen_setOf_regularCenter`.
+Lean: `Singularity.isOpen_setOf_regularCenter`, with the openness of the regular locus of $A$ as a hypothesis. With no such hypothesis, the affine case is `Singularity.T8RegularLocus.isOpen_regularCenterSet`, and the case of a model of Zariski is `Singularity.T8RegularLocus.isOpen_setOf_hasRegularCenterOn_of_isModel`.
 
 *Proof.* By Proposition 12.3.3, $c_A^{-1}(G)$ is open in $\operatorname{ZR}(F/A)$, which is open in $\operatorname{ZR}(F/k)$. Take $G = \operatorname{Reg}(\operatorname{Spec} A)$, which is open by Theorem 12.3.6. For a model $X$, the set is $c_X^{-1}(\operatorname{Reg}(X))$, which is open by Lemma 12.3.5 and Theorem 12.3.6. $\square$
 
@@ -87,7 +87,7 @@ The next theorem is Proposition 2.9.2, parts 1 and 2. We give the proof again in
 1. Assume that each $\nu \in \operatorname{ZR}_X$ has local uniformization. Then there are finitely many models $X_1, \dots, X_m$, projective birational morphisms $X_i \to X$, and open sets $U_i \subseteq \operatorname{Reg}(X_i)$ with this property: for each $\nu \in \operatorname{ZR}_X$ there is an $i$ such that the center of $\nu$ on $X_i$ lies in $U_i$. Each $U_i$ is isomorphic to an open subset of $\operatorname{Spec} A_i$ for an affine model $A_i$.
 2. Let $\mathcal{I} \subseteq \mathcal{O}_X$ be a nonzero coherent ideal sheaf. Assume that each $\nu \in \operatorname{ZR}_X$ has the embedded form of local uniformization. Then the $X_i$ and $U_i$ of part 1 can be chosen such that, in addition, $\mathcal{I}\mathcal{O}_{X_i}$ is invertible on $U_i$ for each $i$.
 
-Lean: this statement is not in Lean. The affine case over all of $\operatorname{ZR}(F/k)$ is `Singularity.exists_finset_affineModel_regularCenter`, with the openness of the regular locus as a hypothesis.
+Lean: part 1 is `Singularity.T8Compactness.exists_finset_regularCenter_of_isModel` and `Singularity.T8Compactness.exists_finset_isProperBirational_hasRegularCenterOn` (box C1 of tamnd/singularity-lean#686), for the models of Zariski and with proper morphisms in place of projective ones. Their only hypothesis is local uniformization for each valuation with a center on $X$. Part 2 is not in Lean (box C2).
 
 Status: a result of this project, first proved as Proposition 2.9.2. It is not yet in a journal. The statement is elementary, and we do not claim that it is new. It is the step of Volume 3, Proposition 4.1.2, of [Cut09, proof of Theorem 16.1] and of [CP19, proof of Proposition 4.6, Step 3]. It does not make the problem smaller: it puts the local solutions into a finite list, and it does not join them.
 
@@ -145,6 +145,7 @@ This is Volume 3, Proposition 4.1.2, with projective morphisms in place of prope
 - Proposition 12.3.3, Lemmas 12.3.5 and 12.3.8, and Corollaries 12.3.7 and 12.3.10 are proved here. They are elementary, and we do not claim that they are new.
 - Theorem 12.3.6 is proved in Volume 1 and cited here.
 - Theorem 12.3.9 is Proposition 2.9.2, parts 1 and 2, a result of this project, proved here in full.
+- Lean: part 1 of Theorem 12.3.9 is proved on `main` for the models of Zariski, with proper morphisms in place of projective ones (box C1). The openness of the regular locus of a chart is proved there too (box B6). Part 2 is not in Lean. Section 12.9 gives the names.
 
 ### Notes and references
 

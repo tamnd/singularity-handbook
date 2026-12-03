@@ -40,7 +40,7 @@ We now prove Proposition 2.9.10 in each dimension. The first step is the compact
 
 **Theorem 12.4.3 (compactness and $\mathrm{E}_n$ give Form 1).** Let $k$ be a field and let $n \ge 1$. Assume $\mathrm{E}_n(k)$. Let $X$ be an integral variety of dimension $n$ over $k$ such that each valuation of $k(X)/k$ with a center on $X$ has local uniformization. Then $X$ has a regular modification. So $\mathrm{E}_n(k)$ gives $\mathrm{Patch}^1_n(k)$. For $n = 4$, Conjecture 2.9.9 gives Conjecture 2.9.7.
 
-Lean: this statement is not in Lean.
+Lean: for the models of Zariski, `Singularity.T8Bookkeeping.exists_isRegularModel_of_twoModels` proves the statement for one model $X$ in each dimension, with $\mathrm{E}_n$ over $X$ as a hypothesis. For $n = 4$ the last claim is `Singularity.T8Bookkeeping.patchFour_of_twoModelsFour` (box C3 of tamnd/singularity-lean#686). Both are proved. The Lean proof uses Theorem 12.3.9, part 1, in the form of box C1.
 
 Status: this is Proposition 2.9.10, in each dimension. It is a result of this project, it is elementary, and we do not claim that it is new. The hypothesis $\mathrm{E}_n(k)$ is open for $n = 4$ and each field of characteristic $p$.
 
@@ -64,7 +64,7 @@ By Lemma 12.1.4, part 4, $\mathrm{Res}_n(k)$ gives $\mathrm{LU}_n(k)$ for each f
 
 **Theorem 12.4.4 ($\mathrm{Res}_n$ gives $\mathrm{E}_n$).** Let $k$ be a field and let $n \ge 1$. If $\mathrm{Res}_n(k)$ holds, then $\mathrm{E}_n(k)$ holds. If $\mathrm{LU}_n(k)$ holds, then $\mathrm{E}_n(k)$ is equivalent to $\mathrm{Res}_n(k)$.
 
-Lean: this statement is not in Lean.
+Lean: for $n = 4$, for the models of Zariski, and for all fields of characteristic $p$ at once (box C4 of tamnd/singularity-lean#686). Resolution of models is `Singularity.T8Bookkeeping.ModelResolutionFour`. The first claim is `Singularity.T8Bookkeeping.twoModelsFour_of_modelResolutionFour`, and the second claim is `Singularity.T8Bookkeeping.modelResolutionFour_iff_twoModelsFour`. Both are proved. The proof of the first claim uses the join of box B4.
 
 Status: this is Proposition 2.9.11, in each dimension. It is a result of this project, it is elementary, and we do not claim that it is new.
 
@@ -106,7 +106,7 @@ Lean: for $n = 4$ this is `Singularity.T8Statements.patchFourEmbedded_of_patchFo
 
 **Theorem 12.4.9 (characteristic 0).** Let $k$ be a field of characteristic 0 and let $n \ge 1$. Then $\mathrm{Res}_n(k)$, $\mathrm{LU}_n(k)$ and $\mathrm{E}_n(k)$ hold, and the conclusions of $\mathrm{Patch}^1_n(k)$, $\mathrm{Patch}^2_n(k)$ and $\mathrm{Patch}_n(k)$ hold with no hypothesis.
 
-Lean: this statement is not in Lean. Hironaka's theorem is `Singularity.resolutionInDim_charZero` (node SG0000001P).
+Lean: for $n = 4$ and the models of Zariski, `Singularity.T8Bookkeeping.charZero_of_resolutionInDim` (box C6 of tamnd/singularity-lean#686) gives resolution of models, $\mathrm{E}_4$ and Forms 1 and 2 in characteristic 0. It is proved with two hypotheses: `Singularity.ResolutionInDim 0 4` and the named Prop `Singularity.T8Bookkeeping.ModelResolutionBridge`, which says that resolution of schemes gives resolution of models. The first hypothesis is Hironaka's theorem, `Singularity.resolutionInDim_charZero` (node SG0000001P), in the package `base`, which the T8 files do not import. The second is open in Lean (Proposition 12.2.15 is not in Lean).
 
 Status: a consequence of the theorem of Hironaka [Hir64] (Volume 2, Theorem 1.1.1), with the bookkeeping of this section.
 
@@ -181,6 +181,7 @@ Proposition 12.4.13 does not give a resolution of $X$ in the sense of Volume 0, 
 - Theorem 12.4.9 is a consequence of the theorem of Hironaka (Volume 2, Theorem 1.1.1), which is cited.
 - Proposition 12.4.12 rests on Corollary 3.43.10, a result of this project that rests on the theorem of Cossart and Piltant.
 - Proposition 12.4.13 rests on the theorem of Cossart and Piltant (Theorem 2.1.4), which is cited.
+- Lean: Theorem 12.4.3 (box C3), Theorem 12.4.4 for $n = 4$ (box C4) and Proposition 12.4.7 for $n = 4$ (box C5) are proved on `main` for the models of Zariski. Theorem 12.4.9 for $n = 4$ (box C6) is proved there with the named Prop `ModelResolutionBridge` as a hypothesis. Section 12.9 gives the names.
 
 ### Notes and references
 
