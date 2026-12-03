@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.12.3] - 2026-12-04
+
 ### Added
 
 - Volume 9, Chapter 7 (The proof of Target T3): Section 7.12 (A conditional route to the step by a p-th root). It is a conditional theorem and does not prove (UP$_m$). It names six handbook results H1 to H6, checked only inside the project, and shows that they give (UP$_m$) for each $m \ge 1$ (Theorem 7.12.7). When the value group is not finitely generated, H1 to H5 are enough: in each toric chart of Section 7.5 the module $J$ equals the module $\Lambda$ of logarithmic derivatives (Lemma 7.12.13), and $\Lambda$ is nonzero and principal in the chart adapted to the line (Lemma 7.12.14), so each step of index $p$ is rational (Theorem 7.12.17). The finitely generated case rests on H6, whose core (Theorem 4.4.4 and Propositions 4.5.12, 4.5.14 and 4.6.2) has no second reading. Corollary 7.12.8 answers Question 6.7.11 for rational fields with a value group that is not finitely generated, under H1 and H2. Examples 7.12.25 to 7.12.27 give a chart that is not adapted, with $J$ not principal, a fixed ring, and a defect step for $m = 1$. No outside expert has read the route. In Lean only Theorem 7.4.5 and Lemma 7.4.10, parts 1 to 4, are proved, and a check of the case $\Gamma \cong \mathbb{Z}^m$ is in progress. Section 6.7 gets a one-sentence pointer at Question 6.7.11, and the introduction of Chapter 7 gets one paragraph.
@@ -14,6 +16,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 - Volume 4, Theorem 1.2.2, Lemma 1.2.3 and Theorem 1.2.4: the Lean lines now name `Singularity.isFinite_normalization_of_locallyOfFiniteType` (part 1 of Theorem 1.2.2 for an integral scheme), `Singularity.finite_isClosed_of_ringKrullDim_stalk_eq_two` and `Singularity.finite_isClosed_compl_regularLocus` (for Noetherian schemes, from tamnd/singularity-lean#745). The section now describes the normalization as a relative normalization, gives the full proof of part 1 of Theorem 1.2.2, explains why Lemma 1.2.3 needs no bound on $\dim X$, and adds a worked example and Exercises 5 and 6. Part 2 of Theorem 1.2.2 and the openness of $\operatorname{Reg}(X)$ for excellent surfaces are still not in Lean.
 - Volume 9, Part 12: Section 12.14 and the table of Section 12.9 name the Lean proof that the scheme of a Zariski model is a separated integral variety with function field $K$ (tamnd/singularity-lean#795, part of box S5b). Part 2 of Proposition 12.14.3 is now formal for finitely generated charts.
 - Volume 9, Part 12: Section 12.14 and the table of Section 12.9 name the Lean proof that the scheme of a Zariski model is proper over $k$ if and only if the model is complete (tamnd/singularity-lean#801, part of box S5b).
+
+### Fixed
+
+- `EDITION`: release 0.12.2 left the file empty. It now has `version 0.12.3` and the commit of the map repo that 0.12.1 used, so the tag build can make the PDF and the EPUB of each volume again.
 
 ## [0.12.2] - 2026-12-04
 
