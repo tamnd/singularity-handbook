@@ -28,7 +28,7 @@ This is Lemma 3.58.6, with the last sentence added.
 
 Status: a result of this project. It is a form of [KK09, Lemma 2.18], with the normalization $\nu(t') > 0$ and the least value at the constant term. The proof is new in this form, and it is not yet in a journal.
 
-Lean: for a pCs indexed by $\mathbb{N}$ and $\mu = c_\sigma - c_\rho$, this is `Singularity.T9TaylorBound.exists_taylorBound`. It is proved in Lean (PR #694). Section 10.8 describes it.
+Lean: for a pCs indexed by $\mathbb{N}$ and $\mu = c_\sigma - c_\rho$, this is `Singularity.T9TaylorBound.exists_taylorBound`. It is proved in Lean (PR #694). The Lean proof of Theorem 10.1.1 uses it through `Singularity.T9Assembly.taylorBound_holds` (PR #717). Section 10.8 describes it.
 
 *Proof.* Let $\rho_0$ be the largest of the finitely many indices $\rho_2(g)$, $g \in Z$. Let $\rho_0 \le \rho < \sigma$, and let $c$, $\mu$ and $t'$ be as in the statement. An element $\mu$ with $\nu(\mu) = \gamma_\rho$ exists: $\mu = c_\sigma - c_\rho$ is one, by the definition of $\gamma_\rho$.
 

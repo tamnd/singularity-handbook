@@ -83,7 +83,7 @@ The targets of this volume serve the list as follows. Target T1 is (R3), and it 
 | T6 | 13 | Theorem 13.1.7 | Layer I over an algebraically closed field, from (K2) and (K3) | result of this project with cited input | #687 |
 | T7 | 11 | Theorem 11.9.3 | (K2) and (K3), one step of degree $p$ | open for $n = 4$; as hard as (K2) and (K3) | #685 |
 | T8 | 12 | Conjecture 12.1.1 | (P), one integral variety | open | #686 |
-| T9 | 10 | Theorem 10.1.1 | (K3), a step of transcendental type | result of this project | #677 |
+| T9 | 10 | Theorem 10.1.1 | (K3), a step of transcendental type | result of this project | #677, proved in #717 |
 
 The Lean milestones are in the repository tamnd/singularity-lean. Section 14.4 gives the place of each target inside the cells. No target of the table proves one of the four open statements.
 

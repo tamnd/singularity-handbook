@@ -117,7 +117,7 @@ What is known.
 2. The pairs with $\Gamma \cong \mathbb{Z}^2$ in the complete case, by Theorem 2.7.7 [KK09, Theorem 1.5] (Corollary 13.8.6). For these pairs T7 is not known in general, because we do not know that the complete case is closed under steps.
 3. Target T4 (Theorem 8.1.2, with $m = 2$ and $s = 2$): M and local uniformization when $F$ lies in the closure of a field $k(x_1, x_2, t_1)$ with $t_1$ immediate over $k(x_1, x_2)$, also with a finite distance. A claim with no outside reading.
 4. Target T5 (Chapter 9, with $m = 2$): M for $F = k(x_1, x_2, t_1, t_2)$ in the cells 1, 2 and 3 of Chapter 9 (Proposition 9.2.1, Theorem 9.3.3, Section 3.59). Claims with no outside reading. The Lean statement of T5-R is `Singularity.PropertyMSecondLevel`, stated and not proved.
-5. Target T9 (Theorem 10.1.1): M goes up along a step of transcendental type. A claim with no outside reading. Its Lean statement is `Singularity.PropertyMPseudoLimitStep`, stated and not proved.
+5. Target T9 (Theorem 10.1.1): M goes up along a step of transcendental type. A claim with no outside reading. Its Lean statement is `Singularity.PropertyMPseudoLimitStep`, proved with no hypothesis as `Singularity.T9Assembly.propertyMPseudoLimitStep_holds` (tamnd/singularity-lean#717).
 
 These results cover parts of the cell $(2, 2)$ with $\Gamma \cong \mathbb{Z}^2$. They do not cover the cell, and they say nothing on a value group that is not finitely generated. Each of them gives local uniformization of a pair, and not that a step keeps the property.
 
@@ -204,7 +204,7 @@ In the cells 2, 3 and 5 with $\Gamma \cong \mathbb{Z}$ the proofs of Target T7 d
 - Problems 11.9.5, 11.9.6, 11.9.8 and 11.9.9 are open.
 - Remark 11.9.7 reports the status of Problem 11.6.5, which is open for $n \ge 4$.
 - Example 11.9.11 uses Corollary 6.10.17, a claim.
-- Nothing in this section is in Lean. Target T7 for $n = 4$, the wild part of the cell 4, (UP$_m$), T5-R and T9 are stated in Lean as propositions, and none of them has a proof there. The two Lean forms of Theorem 5.1.1, which give the tame part of the cell 4, are stated too. Each of their inputs has a Lean proof on the main branch for a prime $p$, and no theorem on the main branch states them as proved (Remark 11.12.5).
+- Nothing in this section is in Lean. Target T7 for $n = 4$, the wild part of the cell 4, (UP$_m$) and T5-R are stated in Lean as propositions, and none of them has a proof there. T9 is stated in Lean and proved there (tamnd/singularity-lean#717). The two Lean forms of Theorem 5.1.1, which give the tame part of the cell 4, are stated too. Each of their inputs has a Lean proof on the main branch for a prime $p$, and no theorem on the main branch states them as proved (Remark 11.12.5).
 
 ### Notes and references
 
