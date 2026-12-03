@@ -191,6 +191,8 @@ The first open dimension is $\operatorname{trdeg}_kF = 4$, that is $m = 2$. For 
 | cell 4, inside the closure of one $K_0(V)$ | proved | Theorem 3.57.5, Corollary 3.57.6 |
 | cell 4, the finite gap; the descents from the H2 field | proved | Sections 9.4 and 9.5 |
 | Question 3.59.23 | proved in the cases of Proposition 3.59.22 and two cases of Section 9.5; open in (Q-a) and (Q-b) | Questions 9.7.7, 9.7.8 |
+| cell 4, $F$ algebraic over the closure $L_u$ of one $K_0(u)$, separable or not | proved | Theorem 9.10.9 |
+| cell 4 outside the class (O) | proved; M on (O) is open | Theorem 9.10.16, Question 9.10.17 |
 | cell 4 in general | open | Questions 9.7.4 to 9.7.10 |
 | T5-HR | proved for the steps of Proposition 9.6.10, for Example 9.6.19, and for the steps of Propositions 3.60.17 and 3.60.24; open in general | Section 9.6 |
 
