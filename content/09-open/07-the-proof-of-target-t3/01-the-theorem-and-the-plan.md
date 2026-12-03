@@ -65,7 +65,7 @@ The idea. HR($F$) is the central property. It says that the henselization of $F$
 
 (2) This is Theorem 7.4.27, part 4. Its proof uses Theorem 7.4.19 only through its statement, and it uses part 1 when $d \le m$. We recall the three steps when $d = m + 1$. Step 1: By Proposition 7.4.23, part 2, $F$ has an admissible family $x$: the values of $x_1, \dots, x_m$ are linearly independent over $\mathbb{Q}$, and $(x, t)$ is a $p$-basis of $F$ for some $t \in F$. Then $F | k(x)$ is separable. Step 2: Theorem 7.4.19 gives $n_0 \ge 0$ such that HR($E_{n_0}$) holds for the subfield $E_{n_0} = F^{p^{n_0}}(x)$ that $x$ and $F^{p^{n_0}}$ generate. Step 3: Put $E_j = F^{p^j}(x)$. By Lemma 7.4.21, part 2, $E_{j-1} = E_j(t^{p^{j-1}})$ with $t^{p^{j-1}} \notin E_j$ and $(t^{p^{j-1}})^p \in E_j$, so each link of the tower $E_{n_0} \subseteq \dots \subseteq E_0 = F$ has the degree $p$. Each $E_j$ is in the Setting with $d(E_j) = m + 1$ (Lemma 7.4.12, part 1). Theorem 7.4.27, part 2, which uses (UP$_m$), moves HR from $E_j$ to $E_{j-1}$. After $n_0$ links we get HR($F$).
 
-(3) HR($F$) is statement 3 of Proposition 3.50.7. That proposition gives statement 1, which is M($F$). Lemma 3.45.6 gives local uniformization.
+(3) HR($F$) is statement 3 of Proposition 3.50.7. That proposition gives statement 1, which is M($F$). Lemma 3.45.6 gives local uniformization. Section 7.5 writes this proof again in full (Theorem 7.5.36), and it checks each step.
 
 (4) This is Theorem 7.4.27, part 3. The idea: by Theorem 7.4.27, part 1, (UP$_m$) is equivalent to the same statement for rational function fields $R = k(y, T)$ with $d(R) = m + 1$, and that statement asks HR for the fields $R(c^{1/p})$, which are in the Setting.
 
@@ -110,7 +110,7 @@ The table lists each input of Theorem 7.1.3 and of Section 7.2. The column "stat
 |---|---|---|---|
 | M gives local uniformization | Lemma 3.45.6 | Theorem 7.1.3, part 3 | proved in this volume |
 | M, good ring and HR are equivalent | Proposition 3.50.7 | Theorem 7.1.3, part 3; Corollary 7.1.5 | proved in this volume, with cited input through Theorem 3.47.2 (below) |
-| M for the rational subfield $k(x, t)$ | Theorem 3.47.2, part 3 | Proposition 3.50.7, step from 3 to 1 | proved in this volume, with cited input [Kuh10, Theorem 1.1], [Nar21], [NN, Section 7], [Ful93, Section 2.6], [Har, Chapter I, Theorem 1.8A]; case (a) has no literature support known to the project |
+| M for the rational subfield $k(x, t)$ | Theorem 3.47.2, part 3; in case (a) Theorem 7.5.30 | Proposition 3.50.7, step from 3 to 1 | proved in this volume, with cited input [Kuh10, Theorem 1.1], [Nar21], [NN, Section 7], [Ful93, Section 2.6], [Har, Chapter I, Theorem 1.8A]; case (a) has no literature support known to the project |
 | M goes up inside the henselization | Lemma 3.45.8 | Proposition 3.50.7, step from 3 to 1 | proved in this volume |
 | Henselizations inside a henselian field | Lemma 3.52.1 | Section 7.2 | proved in this volume (known) |
 | Perturbation of generators | Theorem 3.52.6, Lemmas 3.52.9 and 3.52.10 | Section 7.2 | proved in this volume |
@@ -135,7 +135,7 @@ The table lists each input of Theorem 7.1.3 and of Section 7.2. The column "stat
 
 The proof of Target T3 that this chapter writes has three layers.
 
-1. From HR to local uniformization. HR($F$) gives M($F$) by Proposition 3.50.7, and M($F$) gives local uniformization by Lemma 3.45.6. This layer is in Chapter 3. This chapter does not write it again.
+1. From HR to local uniformization. HR($F$) gives M($F$) by Proposition 3.50.7, and M($F$) gives local uniformization by Lemma 3.45.6. This layer is in Chapter 3. Section 7.5 writes it again with complete proofs (Theorem 7.5.36). When $\Gamma_F$ is not finitely generated, for instance when $F$ is wild, all steps are in Section 7.5, up to quoted results of the literature. Section 7.5 also gives a direct route from HR($F$) to local uniformization that does not use M (Corollary 7.5.39).
 2. The completion. The invariant $d$ splits the fields of the Setting into two classes. Section 7.2 proves $s \le d \le m + 1$, and it gives five equivalent forms of $d \le m$: for instance, $d \le m$ exactly when $\hat F$ is not separable over $F$, and exactly when $F$ lies in the closure of the algebraic closure of a subfield $k(z)$ with $m$ generators. When $d = m + 1$ it gives a tool: each transcendence basis of $F^h$ over $k$ is analytically bounded, so it can be moved a little without a change of the henselization (Theorem 7.2.15 and Corollary 7.2.16).
 3. The two cases. When $d \le m$, Theorem 7.3.12 proves HR($F$). When $d = m + 1$, Theorem 7.4.19 proves HR for the subfield $E_{n_0} = F^{p^{n_0}}(x)$, and the tower $E_{n_0} \subseteq E_{n_0 - 1} \subseteq \dots \subseteq E_0 = F$ with $E_j = F^{p^j}(x)$ carries HR up to $F$. Each link has the degree $p$, and $E_{j-1} = E_j(t^{p^{j-1}})$. Each link uses Theorem 7.4.9: when $d = m + 1$, HR($E$) holds exactly when $\hat E$ is a rational complete field. So the link from $E_j$ to $E_{j-1}$ is exactly an instance of (UP$_m$) for $\mathbb{F} = \hat E_j$ (Proposition 7.4.30). This is the open point.
 
@@ -146,7 +146,7 @@ The dependence is this. Section 7.2 uses only Chapter 3 and the quoted facts. La
 - It does not prove (UP$_m$) for any $m \ge 3$. Problem 6.11.13 is open.
 - It does not prove Target T3 for any $m \ge 3$. Theorem 7.1.3 and Corollary 7.1.5 are conditional on (UP$_m$).
 - It does not prove local uniformization in characteristic $p$ in dimension 4 or more, and it does not prove $\mathrm{Res}(p, 4)$. A proof of T3($3$) would cover only the wild part of the cell $(3, 1)$ of the table of Section 2.7. The kernel K3 (Conjecture 2.7.12) and the patching statement of Section 2.9 would stay open.
-- It does not remove the cited input of Proposition 3.50.7. M($F$) in Theorem 7.1.3, part 3, depends on Theorem 3.47.2, and in case (a) that theorem has no literature support known to the project.
+- It does not remove the cited input of Proposition 3.50.7. M($F$) in Theorem 7.1.3, part 3, depends on Theorem 3.47.2, and in case (a) that theorem has no literature support known to the project. Section 7.5 checks the proof of case (a) again (Remark 7.5.42), and this check had no second reader.
 - It does not prove Theorem 7.4.19. Section 7.4 proves it, and it does not check the quoted input of that proof.
 
 ### Status
