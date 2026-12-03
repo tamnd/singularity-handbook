@@ -28,7 +28,7 @@ This statement is not in Lean.
 
 *Proof.* Put $L = k(x, u)$. The field $F$ is algebraic over $k(x, u, v)$ and has the transcendence degree $m + 2$ over $k$. So $x, u, v$ are algebraically independent over $k$, and $u$ is transcendental over $K_0$. The field $K_0(u)$ lies in $F$, so it is immediate over $K_0$. By Proposition 9.3.2 applied to $u$ in the place of $t_1$ (its proof uses only that $u$ is transcendental over $K_0$ and that $K_0(u)/K_0$ is immediate), M($L$) holds. If $v$ is dense over $L$, then $v$ is transcendental over $L$ and lies in the closure of $L$. If $v$ is of transcendental type over $L$ and not dense, then $\nu(v - L)$ has no largest element and is bounded, and Lemma 3.58.4, part 2, gives a pseudo Cauchy sequence in $L$ with the limit $v$, cofinal in $\nu(v - L)$. Its type is the type of $v$, so it is of transcendental type. In both cases Proposition 3.59.25 with this $L$ and $y = v$ applies, because $F \subseteq h(L(v))$. It gives M($F$). $\square$
 
-Sections 9.4 and 9.5 show that the form of this statement with $v \in F^h$ instead of $v \in F$ (the statement SLE of the research notes) is equivalent to it. They also show that the transcendental type passes to the henselization: if $\eta$ is dense or of transcendental type over $B$, then each $w \in h(B(\eta)) \setminus h(B)$ is transcendental over $B$ and of the same kind as $\eta$, and $h(B)$ is relatively algebraically closed in $h(B(\eta))$. This answers the question that the research notes call Q$^h$. So Q$^h$ is not on the list of this section. This direction needs no hypothesis on $B$ beyond $\eta$ transcendental over $B$. The converse direction (if $w$ is of algebraic type over $B$, then so is $\eta$) needs the fourth case above to be excluded, for example by $K_0 \subseteq B$ and $\eta, w \in F^h$. Each use of the converse in this section has a base that contains $K_0$. A consequence is the following. Let $B \subseteq F$ have M($B$), and let $\eta \in F^h$ be of transcendental type over $B$ and not dense, with $F \subseteq h(B(\eta))$. Then Sections 9.4 and 9.5 give $\eta' \in F$ of transcendental type over $B$ with $F \subseteq h(B(\eta'))$, and Proposition 3.59.25 gives M($F$). If in addition $B = k(x, u)$ with $u \in F$, this is Proposition 9.7.1. So Theorem P of Section 9.4 is new, over a base $B$ with M($B$), only when $\eta$ is not of transcendental type over $B$ (for $K_0 \subseteq B$: of algebraic type) and $\operatorname{dist}(\eta, B^{ac}) < \infty$.
+Sections 9.4 and 9.5 show that the form of this statement with $v \in F^h$ instead of $v \in F$ (the statement SLE of the research notes) is equivalent to it. They also show that the transcendental type passes to the henselization: if $\eta$ is dense or of transcendental type over $B$, then each $w \in h(B(\eta)) \setminus h(B)$ is transcendental over $B$ and of the same kind as $\eta$, and $h(B)$ is relatively algebraically closed in $h(B(\eta))$. This answers the question that the research notes call Q$^h$. So Q$^h$ is not on the list of this section. This direction needs no hypothesis on $B$ beyond $\eta$ transcendental over $B$. The converse direction (if $w$ is of algebraic type over $B$, then so is $\eta$) needs the fourth case above to be excluded, for example by $K_0 \subseteq B$ and $\eta, w \in F^h$. Each use of the converse in this section has a base that contains $K_0$. A consequence is the following. Let $B \subseteq F$ have M($B$), and let $\eta \in F^h$ be of transcendental type over $B$ and not dense, with $F \subseteq h(B(\eta))$. Then Sections 9.4 and 9.5 give $\eta' \in F$ of transcendental type over $B$ with $F \subseteq h(B(\eta'))$, and Proposition 3.59.25 gives M($F$). If in addition $B = k(x, u)$ with $u \in F$, this is Proposition 9.7.1. So Theorem P (Theorem 9.4.6) is new, over a base $B$ with M($B$), only when $\eta$ is not of transcendental type over $B$ (for $K_0 \subseteq B$: of algebraic type) and $\operatorname{dist}(\eta, B^{ac}) < \infty$.
 
 **Theorem 9.7.2 (the proved part of T5-R).** Assume the data of Target T5. Then M($F$) holds in each of the following cases.
 
@@ -36,7 +36,7 @@ Sections 9.4 and 9.5 show that the form of this statement with $v \in F^h$ inste
 2. Cell 2: the type of $t_2$ over $E$ is transcendental, for each $\lambda_1$ and $\lambda_2$ (Theorem 9.3.3).
 3. Cell 3: $F = k(x, u, v)$ for a good pair $(u, v)$ in $F$ (Corollary 3.59.11, Theorem 3.59.13).
 4. There are $u, v \in F$ with $F \subseteq h(k(x, u, v))$ and $(u, v)$ good (Proposition 9.7.1).
-5. There are a subfield $B \subseteq F$ and $\eta \in F^h$ with $F \subseteq h(B(\eta))$, M($B(\eta)$) and $\operatorname{dist}(\eta, B^{ac}) < \infty$ (Theorem P of Section 9.4).
+5. There are a subfield $B \subseteq F$ and $\eta \in F^h$ with $F \subseteq h(B(\eta))$, M($B(\eta)$) and $\operatorname{dist}(\eta, B^{ac}) < \infty$ (Theorem 9.4.6, Theorem P).
 6. There is $V \in \hat F$ with $K_0(V)/K_0$ immediate and $F \subseteq \overline{K_0(V)}$ (Theorem 3.57.5 and Corollary 3.57.6). Here $V$ need not be transcendental over $K_0$, and its distance to $K_0$ need not be finite: Theorem 3.57.5 covers both $\lambda = \infty$ and $\lambda < \infty$.
 7. The gap is finite: there are $u \in F$ with $\operatorname{dist}(u, K_0) < \infty$ and $\eta \in F^h$ with $F \subseteq h(k(x, u)(\eta))$, such that $\eta$ lies in the closure of $h(k(x, u, a))$ for some $a \in F^h$ that is separable algebraic over $k(x, u)$ (Sections 9.4 and 9.5).
 8. The descents from the field of condition H2 in Sections 9.4 and 9.5: a polynomial $g = P(X) - t_1$ of Setting S has a root $\eta \in F^h$, the element $z = t_2 - \eta$ is dense or of transcendental type over $K_0(\eta)$, and some $r \in F \setminus E$ with $z \in h(K_0(\eta, r))$ is not in the total gap: $\eta$ is dense or of transcendental type over $K_0(r)$, or $\operatorname{dist}(\eta, K_0(r)^{ac}) < \infty$.
@@ -84,7 +84,7 @@ The two parts pull in opposite directions. A yes to (FIN) gives the termination 
 
 ### The gap and the root in the henselization
 
-Let $B = k(x, u)$ with $u \in F$ and $\operatorname{dist}(u, K_0) < \infty$, and let $\eta \in F^h$ with $F \subseteq h(B(\eta))$. The *gap* is the case $\operatorname{dist}(\eta, B) < \operatorname{dist}(\eta, B^{ac}) = \infty$. In the gap Theorem P of Section 9.4 does not apply, and by Lemma 9.6.1, part 1, $\eta$ is not of transcendental type over $B$. Approximation data alone do not exclude the gap (Sections 9.4 and 9.5). Case 7 of Theorem 9.7.2 shows that the gap does no harm if $\eta$ lies in the closure of a finite separable extension of $h(B)$ inside $F^h$.
+Let $B = k(x, u)$ with $u \in F$ and $\operatorname{dist}(u, K_0) < \infty$, and let $\eta \in F^h$ with $F \subseteq h(B(\eta))$. The *gap* is the case $\operatorname{dist}(\eta, B) < \operatorname{dist}(\eta, B^{ac}) = \infty$. In the gap Theorem P (Theorem 9.4.6) does not apply, and by Lemma 9.6.1, part 1, $\eta$ is not of transcendental type over $B$. Approximation data alone do not exclude the gap (Sections 9.4 and 9.5). Case 7 of Theorem 9.7.2 shows that the gap does no harm if $\eta$ lies in the closure of a finite separable extension of $h(B)$ inside $F^h$.
 
 **Question 9.7.5 (the infinite gap).** In the data of Target T5, can the gap occur with $F \subseteq h(B(\eta))$ and with $\eta$ outside the closure of $h(B(a))$ for each $a \in F^h$ that is separable algebraic over $B$?
 
@@ -119,7 +119,7 @@ Status: open.
 
 This statement is not in Lean.
 
-In this case each base that we know gives $\operatorname{dist}(\vartheta, \cdot^{ac}) = \infty$. The perturbation of Theorem P of Section 9.4 needs the uniform continuity that a finite distance gives, so it has nothing to work with.
+In this case each base that we know gives $\operatorname{dist}(\vartheta, \cdot^{ac}) = \infty$. The perturbation of Theorem P (Theorem 9.4.6) needs the uniform continuity that a finite distance gives, so it has nothing to work with.
 
 **Question 9.7.8 (Q-b).** Assume (Q-b). Then $E' = K_0(\vartheta)$ and $t_2$ are again in Setting S, in the main case, with $\vartheta$ in the role of $t_1$, and $h(E'(t_2)) = F^h$. Does some polynomial $g'$ of Setting S over $E'$, of degree $2^{e'}$, have a root in $F^h$? Does the ping-pong tower that starts at $(E', k(u_1, u_2, t_2))$ end in a good state?
 
@@ -147,7 +147,7 @@ Test 2 shows the difficulty. In characteristic $2$, $(t_2^2 + t_2) + t_1 = (\var
 
 1. Does M($F$) hold in all of cell 4? Equivalently, since cells 1 to 3 are proved, does T5-R hold?
 2. Is there, in each case of cell 4, a pair $(u, v)$ as in Proposition 9.7.1?
-3. Question 3.59.15 outside the cases of Theorem P of Section 9.4: if $F \subseteq F' \subseteq F^h$ with $F'/F$ finite and M($F'$), does M($F$) hold?
+3. Question 3.59.15 outside the cases of Theorem P (Theorem 9.4.6): if $F \subseteq F' \subseteq F^h$ with $F'/F$ finite and M($F'$), does M($F$) hold?
 4. Question 3.59.23 in full: does M($E(\vartheta + z)$) hold for each $z$ as there?
 
 Status: open.
@@ -187,7 +187,7 @@ The first open dimension is $\operatorname{trdeg}_kF = 4$, that is $m = 2$. For 
 | cell 2, transcendental type | proved | Theorem 9.3.3 |
 | cell 3, a good pair of generators | proved | Corollary 3.59.11, Theorem 3.59.13 |
 | cell 4, a good pair in the henselization | proved | Proposition 9.7.1 |
-| cell 4, descent with a finite distance to $B^{ac}$ | proved | Theorem P of Section 9.4 |
+| cell 4, descent with a finite distance to $B^{ac}$ | proved | Theorem P (Theorem 9.4.6) |
 | cell 4, inside the closure of one $K_0(V)$ | proved | Theorem 3.57.5, Corollary 3.57.6 |
 | cell 4, the finite gap; the descents from the H2 field | proved | Sections 9.4 and 9.5 |
 | Question 3.59.23 | proved in the cases of Proposition 3.59.22 and two cases of Section 9.5; open in (Q-a) and (Q-b) | Questions 9.7.7, 9.7.8 |
