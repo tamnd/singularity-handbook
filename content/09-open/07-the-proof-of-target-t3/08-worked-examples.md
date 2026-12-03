@@ -351,7 +351,108 @@ Part 3 is local uniformization for the finite set $\{x, u, u - x, v\}$, by hand:
 
 ### Steps by a p-th root
 
-(to be written)
+Proposition 7.4.30 reduces each step by a $p$-th root to one question: is the element $c$ good? This subsection answers the question for explicit elements. The tools are Proposition 7.4.28, Lemma 7.4.29 and results of Sections 6.12, 6.15, 6.16 and 6.22. Each example decides single elements of a field. None of them decides (UP$_m$) for a field with $m \ge 3$.
+
+**Example 7.8.13 (three steps over one field).** Let $m \ge 2$, and let $L = k(x_1, \dots, x_m, t)$ be the field of Corollary 6.10.17, with $\gamma_2 = \tau$ and $0 < \tau < 1/p$. So $t = \sum_{i \ge 1}c_ix_1^{-1/p^i}$ with a sequence $c$ that satisfies (G), and $c_1 \ne 0$ (Lemma 6.10.10, part 4). Let $\Gamma = \Gamma_L = \mathbb{Z}[1/p] \oplus \bigoplus_{j \ge 2}\mathbb{Z}\gamma_j$, and let $\mathbb{F} = \hat L$ be the closure of $L$ in $H_G$. Consider the three elements
+$$g_1 = x_2(1 + x_1), \qquad g_2 = t, \qquad g_3 = x_1 + x_2^p.$$
+1. $\nu(g_1 - b^p) \le \tau = \nu(g_1)$ for each $b \in \mathbb{F}$, so $\operatorname{dist}(g_1, \mathbb{F}^p) = \tau$ is attained at $b = 0$. The link $L \subseteq L(g_1^{1/p})$ is ramified, $g_1$ is good, and $L(g_1^{1/p})$ is a rational function field.
+2. $g_2$ is good, and the link $L \subseteq L(g_2^{1/p})$ is immediate. Each value $\nu(g_2 - b^p)$ lies in $p\Gamma$, and $d(g_2) = 0$ is not attained.
+3. $g_3$ is good, and the link $L \subseteq L(g_3^{1/p})$ is immediate. Each value $\nu(g_3 - b^p)$ lies in $p\Gamma$, and $d(g_3) = 2$ is not attained. The approximations $b = 0$, $b = x_2$ and $b = x_2 + c_1t^{-1}$ give the values $p\tau$, $1$, and at least $2 - 1/p$, with equality if $c_2 \ne 0$.
+4. The family $(t^{-1}, x_1, \dots, x_m)$ is a positive rational coordinate system, so $x_1$ has the form of Proposition 6.12.7, and $\nu(x_1 - b^p) \in p\Gamma$ for each $b \in \mathbb{F}$.
+
+This illustrates Lemma 7.4.29, parts 2 and 3, Proposition 7.4.30, parts 1 and 4, and Proposition 7.4.28, parts 3 and 4. For $m = 3$, part 4 answers the question at the end of Remark 6.12.8 with yes: the element $x_1$ comes from Proposition 6.12.7, and its distance to $\mathbb{F}^p$ is not attained.
+
+Status: elementary, from Corollary 6.10.17, Theorem 6.10.15, Remark 6.16.5, Lemma 6.16.7, Proposition 7.4.28, parts 3 and 4, and Lemma 7.4.29, part 3, with their status. Part 1 does not use Proposition 7.4.28, part 5. New in this text, with no check by a second person.
+
+This statement is not in Lean.
+
+*Proof.* By Corollary 6.10.17 and Example 7.8.6, $(t, x)$ is a rational coordinate system of $\mathbb{F}$, $d(L) = m + 1$, and HR($L$) holds. We have $p\Gamma = \mathbb{Z}[1/p] \oplus \bigoplus_{j \ge 2}p\mathbb{Z}\gamma_j$. So $\tau \notin p\Gamma$, and $p\tau$, $1$, $2 - 1/p$ and $-1/p$ lie in $p\Gamma$. By Remark 6.16.5, $\mathbb{F} = \mathbb{F}_1\langle x_2, \dots, x_m\rangle$, where $\mathbb{F}_1$ is the closure of $k(x_1, t)$. By Theorem 6.10.15, part 4, and the density of $k(x_1, t)$ in $\mathbb{F}_1$, we have $d_{\mathbb{F}_1}(x_1) = p \cdot 2/p = 2$ and $d_{\mathbb{F}_1}(t) = 0$. Lemma 6.16.7, part 3, with the index $a = 0$ gives $d(x_1) = 2$ and $d(t) = 0$ in $\mathbb{F}$.
+
+(1) We have $\nu(1 + x_1) = 0$, so $\nu(g_1) = \tau$. For $b \in \mathbb{F}$ the value $\nu(b^p) = p\nu(b)$ lies in $p\Gamma$, so it is not $\tau$, and $\nu(g_1 - b^p) = \min(\tau, p\nu(b)) \le \tau$. This is the computation in the proof of Lemma 7.4.29, part 2. Let $\theta^p = g_1$. Then $\nu(\theta) = \tau/p \notin \Gamma$, so the link is ramified. Now $x_2 = \theta^p/(1 + x_1)$, so $L(\theta) = k(x_1, \theta, x_3, \dots, x_m, t)$. This field has the transcendence degree $m + 1$ and $m + 1$ generators, so the generators are algebraically independent. The values $1, \tau/p, \gamma_3, \dots, \gamma_m$ are linearly independent over $\mathbb{Q}$. By Proposition 7.4.30, part 1, $L(\theta)$ is in the Setting and its completion is $\mathbb{F}(\theta)$, in which $L(\theta)$ is dense. So $(t, x_1, \theta, x_3, \dots, x_m)$ is a rational coordinate system of $\mathbb{F}(\theta)$, and $g_1$ is good. This proof of goodness does not use Section 3.50, while the ramified case of Proposition 7.4.30, part 4, uses it in general.
+
+(2) The coordinate $t$ is good by Proposition 7.4.28, part 4. The Frobenius map acts termwise and $k$ is perfect, so $\theta = t^{1/p} = \sum_ic_i^{1/p}x_1^{-1/p^{i+1}}$ is a series in $H_G$ with support in $\mathbb{Z}[1/p]$. The proof of Corollary 6.10.17 shows $\Gamma = \Delta$ for the group $\Delta$ of the subfield $H_\Delta$, and $\theta \in H_\Delta$. So the closure $\mathbb{F}(\theta)$ of $L(\theta)$ lies in $H_\Delta$, and its value group is $\Gamma$. The link is immediate. If $\nu(t - b^p) \notin p\Gamma$ for some $b \in \mathbb{F}$, then $\nu(\theta - b) = \nu(t - b^p)/p \notin \Gamma$, which is false. So each value lies in $p\Gamma$, and by Lemma 7.4.29, part 3, no $b$ attains the supremum $d(t) = 0$. For $b = 0$ the value is $\nu(t) = -1/p$. This is the immediate case of Proposition 7.4.30, part 4.
+
+(3) We have $g_3 - x_1 = x_2^p$, so $\mathbb{F}^p(g_3) = \mathbb{F}^p(x_1)$, and $g_3$ is good by Proposition 7.4.28, parts 3 and 4. Also $d(g_3) = d(x_1) = 2$. The root is $g_3^{1/p} = y^{1/p} + x_2 \in H_\Delta$, so the argument of part 2 applies: the link is immediate, each value $\nu(g_3 - b^p)$ lies in $p\Gamma$, and the supremum is not attained. Now the three approximations. For $b = 0$ the two terms of $g_3$ have the values $1$ and $p\tau < 1$, so $\nu(g_3) = p\tau$. For $b = x_2$ we get $g_3 - b^p = x_1$, of value $1$. The leading term of $x_1$ is $y = (y^{1/p})^p$, but $y^{1/p} \notin \mathbb{F}$, because $x_1 \notin \mathbb{F}^p$. The element $c_1t^{-1}$ of $\mathbb{F}$ has the leading term $y^{1/p}$. For $b = x_2 + c_1t^{-1}$ we get
+$$g_3 - b^p = x_1 - c_1^pt^{-p} = t^{-p}(x_1t^p - c_1^p), \qquad x_1t^p - c_1^p = \sum_{i \ge 2}c_i^px_1^{1 - 1/p^{i-1}},$$
+because $t^p = \sum_{i \ge 1}c_i^px_1^{-1/p^{i-1}}$. The sum has a value at least $1 - 1/p$, with equality if $c_2 \ne 0$, and $\nu(t^{-p}) = 1$. So $\nu(g_3 - b^p) \ge 2 - 1/p$. All three values lie in $p\Gamma$ and below $d(g_3) = 2$.
+
+(4) We have $k(t^{-1}, x) = k(t, x)$ and $\nu(t^{-1}) = 1/p > 0$, so the family is a positive rational coordinate system by Remark 6.12.5, part 2. The element $x_1$ is $\zeta^v$ with $v = (0, 1, 0, \dots, 0) \notin p\mathbb{Z}^{m+1}$ and $u = 1$. The root $x_1^{1/p} = y^{1/p}$ lies in $H_\Delta$, and the argument of part 2 gives $\nu(x_1 - b^p) \in p\Gamma$ for each $b$. For $m = 3$ the field $\mathbb{F}$ is the field of the example after Corollary 6.12.2. $\square$
+
+The steps in part 3 follow the proof of Lemma 7.4.29, part 3. At each step the leading term of $g_3 - b^p$ is a constant times a $p$-th power of a monomial in $y$, and an element of $\mathbb{F}$ with the right leading term improves $b$. Exercise 5 asks for the next step. The distance $2$ is a limit of these values, and no step reaches it.
+
+**Theorem 7.8.14 (the element X_1 + T^2 is good).** Let $m \ge 1$, let $\mathbb{F}$ be a rational complete field of rational rank $m$ of the analytic regime, and let $(T, X_1, \dots, X_m)$ be a rational coordinate system of $\mathbb{F}$. Then $c = X_1 + T^2$ is not in $\mathbb{F}^p$, and $c \in \mathcal{G}(\mathbb{F})$. The same holds for $X_1 + \lambda T^2$ with $\lambda \in k^\times$.
+
+This illustrates Proposition 7.4.28, parts 3 and 4, and Proposition 6.12.7 after a change of coordinates by Remark 6.12.5, part 2. It decides the element that Remark 6.14.7, part 5, leaves open in the given coordinates when $q_1 = 0$.
+
+Status: a claim with a written proof, no check by a second person. New in this text. It uses Lemma 6.11.9, part 1, Remark 6.12.5, part 2, Proposition 6.12.7 and Proposition 7.4.28, parts 3 and 4, with their status. It does not use Section 3.50 or Theorem 3.47.2. No outside expert has read it.
+
+This statement is not in Lean.
+
+*Proof.* The field $k$ is algebraically closed, so $\lambda = \mu^2$ with $\mu \in k^\times$, and $(\mu T, X)$ is again a rational coordinate system. So it is enough to treat $\lambda = 1$. By Lemma 6.11.9, part 1, the family $\zeta = (T, X)$ is a $p$-basis of $\mathbb{F}$.
+
+The case $p = 2$. Here $c = X_1 + T^2$ and $\mathbb{F}^p(c) = \mathbb{F}^p(X_1)$. So $c \notin \mathbb{F}^p$, and $c$ is good by Proposition 7.4.28, parts 3 and 4.
+
+From now on $p$ is odd. The monomials $\zeta^a$ with $0 \le a_i < p$ form a basis of $\mathbb{F}$ over $\mathbb{F}^p$. Since $p \ge 3$, the elements $X_1$ and $T^2$ are two different basis monomials, so $c \notin \mathbb{F}^p$.
+
+Case 1: $\nu(X_1) = 2\nu(T)$. Then $\nu(T) = \nu(X_1)/2$, so $\nu(T), \nu(X_2), \dots, \nu(X_m)$ are linearly independent over $\mathbb{Q}$. Let $\theta^p = c$ and $\mathbb{F}' = \mathbb{F}(\theta)$. The field $\mathbb{F}'$ is complete, its valuation is the unique extension of $\nu$, its residue field is $k$, because $k$ is algebraically closed, and its value group has the rational rank $m$. The field $k(\theta, T, X_2, \dots, X_m)$ contains $X_1 = \theta^p - T^2$, so it is $k(T, X)(\theta)$. It has the transcendence degree $m + 1$, so its $m + 1$ generators are algebraically independent. It is dense in $\mathbb{F}'$: each $z \in \mathbb{F}'$ is $\sum_{i < p}a_i\theta^i$ with $a_i \in \mathbb{F}$, and for $r_i \in k(T, X)$ we have $\nu(z - \sum_ir_i\theta^i) \ge \min_i(\nu(a_i - r_i) + i\nu(\theta))$, which is as large as we like. So $(\theta, T, X_2, \dots, X_m)$ is a rational coordinate system of $\mathbb{F}'$, with $\theta$ in the place of $T$ and $T$ in the place of $X_1$. So $c$ is good.
+
+Case 2: $\nu(X_1) \ne 2\nu(T)$. We index the exponents by $\{0, 1, \dots, m\}$, with the index $0$ for $T$, and we write $e_0, \dots, e_m$ for the standard basis of $\mathbb{Z}^{m+1}$. If $\nu(X_1) < 2\nu(T)$, put $\alpha = e_1$ and $\delta = 2e_0 - e_1$. If $\nu(X_1) > 2\nu(T)$, put $\alpha = 2e_0$ and $\delta = e_1 - 2e_0$. In both cases
+$$c = \zeta^\alpha(1 + \zeta^\delta), \qquad \nu(\zeta^\delta) > 0.$$
+Choose an integer $N$ with $\nu(T) + N\nu(\zeta^\delta) > 0$, and signs $\epsilon_i \in \{1, -1\}$ with $\epsilon_i\nu(X_i) > 0$ for $2 \le i \le m$. The values $\nu(X_i)$ are not $0$, because they are linearly independent over $\mathbb{Q}$. Put
+$$B_0 = \delta, \qquad B_1 = e_0 + N\delta, \qquad B_i = \epsilon_ie_i \quad (2 \le i \le m).$$
+The span of these vectors contains $\delta$ and $e_0$, so it contains $e_1 = \pm(2e_0 - \delta)$, and it contains each $e_i$ with $i \ge 2$. So $B$ is a basis of $\mathbb{Z}^{m+1}$. Put $\zeta'_j = \zeta^{B_j}$. By Remark 6.12.5, part 2, after the choice of the index of $T'$, the family $\zeta'$ is a rational coordinate system. Each $\zeta'_j$ has a positive value by the choice of $N$ and $\epsilon_i$, so $\zeta'$ is positive. The element $u = 1 + \zeta'_0$ is a unit of $k[[\zeta']]$. Write $\alpha = \sum_jv_jB_j$ with $v \in \mathbb{Z}^{m+1}$. If $v \in p\mathbb{Z}^{m+1}$, then $\alpha \in p\mathbb{Z}^{m+1}$, which is false, because $p$ is odd. So $c = \zeta'^vu$ with $v \notin p\mathbb{Z}^{m+1}$, and Proposition 6.12.7 with $b = 0$ and the factor $1$ gives $c \in \mathcal{G}(\mathbb{F})$. $\square$
+
+**Remark 7.8.15 (where Theorem 7.8.14 stands).**
+1. Remark 6.14.7, part 5, shows that neither the test of Theorem 6.14.6 nor Proposition 6.12.9 decides $c = X_1 + T^2$ in the coordinates $(T, X)$ when $p$ is odd and $q_1 = 0$. The proof of Theorem 7.8.14 changes the coordinates. In Case 2 the element is a monomial times a unit in monomial coordinates. In Case 1 the root $\theta$ replaces $T$.
+2. For $p$ odd, Theorem 6.17.9 with $A = Z^2 + X_1$, $B = 1$ and $n = 2 < p$ also gives $c \in \mathcal{G}(\mathbb{F})$. Its part 4 depends on Theorem 3.47.2 unless $e = 1$. Theorem 7.8.14 is a second proof that uses neither Section 3.50 nor Theorem 3.47.2.
+3. The proof of Case 2 works for each binomial $\zeta^\alpha + \lambda\zeta^\beta$ with $\lambda \in k^\times$, $\nu(\zeta^\alpha) \ne \nu(\zeta^\beta)$ and $\alpha \notin p\mathbb{Z}^{m+1}$ or $\beta \notin p\mathbb{Z}^{m+1}$. Exercise 4 asks for the details. When $\nu(\zeta^\alpha) = \nu(\zeta^\beta)$, the vector $\alpha - \beta$ lies in the kernel of the value map $\mathbb{Z}^{m+1} \to \Gamma$, and the leading terms can cancel. Case 1 handles this for $X_1 + T^2$ by an explicit coordinate system.
+
+Status: a remark. Part 2 restates Theorem 6.17.9 with its status. Part 3 is Exercise 4.
+
+This statement is not in Lean.
+
+**Example 7.8.16 (distances and directions in the field of Section 6.22).** Let $k$, $m \ge 2$, $1 = w_1 < \dots < w_m < p$, $T$ and $F$ be as in Section 6.22, with $(\mathrm{G}_T)$. So $F$ is complete, $\Gamma_F = p\Gamma_F$, and $\nu(T) = -w_m/p$, because $a_1 = \det B_1 \ne 0$.
+1. Let $c = T^2 + x_1^{-1}$. If $p$ is odd, then $d(c) = -w_m/p$ and $c \parallel T$. If $p = 2$, then $d(c) = 0$ and $c \parallel x_1^{-1}$.
+2. Let $g = x_1^{-1}x_2^{-1}$. Then $d(g) = -w_2$ and $g \parallel x_1^{-1}$.
+3. The elements $c$ and $g$ are good, and their distances to $F^p$ are not attained.
+
+This illustrates the formula of Theorem 6.22.18, part 2, and the directions of part 3. Part 3 shows that the converse of Lemma 7.4.29, part 4, fails: a good element can have a distance that is not attained.
+
+Status: elementary, from Proposition 6.22.17 and Theorem 6.22.18, with their status. New in this text, with no check by a second person.
+
+This statement is not in Lean.
+
+*Proof.* (1) We have $\partial_Tc = 2T$, $\partial_1c = -x_1^{-2}$ and $\partial_ic = 0$ for $i \ge 2$. Theorem 6.22.18, part 2, gives
+$$d(c) = \min(\nu(2T), \nu(x_1^{-2}) + 2w_1) = \min(\nu(2T), 0).$$
+Let $p$ be odd. Then $\nu(2T) = -w_m/p < 0$, so $d(c) = -w_m/p$. Take $a \in F$ with $p\nu(a) = d(c)$, which exists because $\Gamma_F = p\Gamma_F$. The element $\partial_Tc = 2T$ has the value $d(c)$, so $\lambda_0$ is the residue of $2T/a^p$, and $\lambda_0 \ne 0$. The element $-x_1^2\partial_1c = 1$ has the value $0 > d(c)$, so $\lambda_1 = 0$, and $\lambda_i = 0$ for $i \ge 2$. By Theorem 6.22.18, part 3, $c \parallel \lambda_0T$. Write $\lambda_0 = \mu^p$ with $\mu \in k$. Then $\lambda_0T = \mu^pT$, so $c \parallel T$. Let $p = 2$. Then $\partial_Tc = 0$, so $d(c) = 0$, $a = 1$, $\lambda_0 = 0$ and $\lambda_1 = 1$. So $c \parallel x_1^{-1}$. Here we can see it directly: $c - x_1^{-1} = T^2 \in F^2$.
+
+(2) We have $\partial_Tg = 0$, $\partial_1g = -x_1^{-2}x_2^{-1}$ and $\partial_2g = -x_1^{-1}x_2^{-2}$. So $\nu(\partial_1g) + 2w_1 = -w_2$ and $\nu(\partial_2g) + 2w_2 = -1$. Since $w_2 > 1$, $d(g) = -w_2$. The element $-x_1^2\partial_1g = x_2^{-1}$ has the value $d(g)$, so $\lambda_1 \ne 0$. The element $-x_2^2\partial_2g = x_1^{-1}$ has the value $-1 > d(g)$, so $\lambda_2 = 0$. So $g \parallel x_1^{-1}$.
+
+(3) Theorem 6.22.18, part 3, gives $\mathcal{G}(F) = F \setminus F^p$, and Proposition 6.22.17, part 4, says that no distance is attained. $\square$
+
+Part 2 has a direct reading. By Proposition 6.22.17, part 2, $d(x_2^{-1}) = 0$, so $x_2^{-1} = b^p + r$ with $b \in F$ and $\nu(r) > 1 - w_2$. Then $b \ne 0$, $g - b^px_1^{-1} = rx_1^{-1}$, and $d(g - b^px_1^{-1}) \ge \nu(rx_1^{-1}) > -w_2 = d(g)$. This is $g \parallel x_1^{-1}$ by Definition 6.22.1, with no use of Theorem 6.22.18, part 3. At the level $d(g)$ the factor $x_2^{-1}$ acts as a $p$-th power. The monomial $g$ is also good by Lemma 6.12.6, but that lemma gives no direction.
+
+**Example 7.8.17 (a binomial over a field with a spectator coordinate).** Let $\mathbb{F}_0$ be the closure of the field $k(x, t)$ of Theorem 6.10.15, so $m_0 = 1$, $\Gamma_0 = \mathbb{Z}[1/p]$, $\nu(t) = -1/p$, $d_0(x) = 2$ and $d_0(t) = 0$. Let $w$ be an irrational real number, of either sign, and let $\mathbb{F} = \mathbb{F}_0\langle y\rangle$ with the weight $w$ (Definition 6.16.2). Put
+$$c = ty + xy^p.$$
+1. $e_1(c) = w - 1/p$ and $e_p(c) = 2 + pw$, and $c$ has no tie.
+2. If $w > -(2p+1)/(p(p-1))$, then $d(c) = w - 1/p$. If $w < -(2p+1)/(p(p-1))$, then $d(c) = 2 + pw$.
+3. In both cases $c$ is good. The proof uses no hypothesis on $\mathcal{G}(\mathbb{F}_0)$.
+
+For $w = \tau$ with $0 < \tau < 1/p$ the field $\mathbb{F}$ is the field $\hat L$ of Example 7.8.13 with $m = 2$ and $y = x_2$, by Remark 6.16.5. This illustrates Proposition 6.16.6, part 2, Lemma 6.16.7, Corollary 6.15.5 and Proposition 7.4.28, parts 3 and 4.
+
+Status: elementary, from Theorem 6.10.15, Proposition 6.16.6, part 2, Lemma 6.16.7 and Corollary 6.15.5, with their status. New in this text, with no check by a second person.
+
+This statement is not in Lean.
+
+*Proof.* (1) The coefficients of $c$ are $g_1 = t$ and $g_p = x$. The index $1$ is not in $p\mathbb{Z}$, so $e_1(c) = \nu(t) + w = w - 1/p$. The index $p$ is in $p\mathbb{Z}$, so $e_p(c) = d_0(x) + pw = 2 + pw$. They are equal only for $w = -(2p+1)/(p(p-1))$, which is rational. So there is no tie.
+
+(2) By Lemma 6.16.7, part 3, $d(c) = \min(e_1(c), e_p(c))$. We have $w - 1/p < 2 + pw$ if and only if $w > -(2p+1)/(p(p-1))$.
+
+(3) First let $w > -(2p+1)/(p(p-1))$. Then $2 + pw > w - 1/p$, and since $d_0(x) = 2$ there is $b_1 \in \mathbb{F}_0$ with $\nu(x - b_1^p) + pw > w - 1/p$. Put $r = (x - b_1^p)y^p$. Then $c - (b_1y)^p = ty + r$ and $\nu(r) > w - 1/p$. By Proposition 6.16.6, part 2, with $g = t$ and $a = 1$, the element $ty$ is good. By Lemma 6.16.7, $d(ty) = e_1(ty) = w - 1/p < \nu(r)$. By Corollary 6.15.5, $ty + r$ is good, and by Proposition 7.4.28, part 3, $c$ is good.
+
+Now let $w < -(2p+1)/(p(p-1))$. The element $x$ is a coordinate of $\mathbb{F}$ by Proposition 6.16.4, part 1, so it is good by Proposition 7.4.28, part 4, and $d(x) = e_0(x) = d_0(x) = 2$. Put $r = ty^{1-p}$. Then $\nu(r) = -1/p + (1 - p)w$, and $\nu(r) > 2$ if and only if $(p - 1)w < -(2 + 1/p)$, which is our case. By Corollary 6.15.5, $x + r$ is good. Now $c = y^p(x + r)$, so $c$ is good by Proposition 7.4.28, part 3. $\square$
+
+Theorem 6.16.10 gives the same result in one line, because $c$ has no tie and (UP) holds for $\mathbb{F}_0$ by Corollary 6.22.21. The proof above shows what the spectator lemma does inside that theorem: it splits $c$ into a good leading part and a remainder beyond the distance of the leading part.
 
 ### Where the hypotheses fail
 
