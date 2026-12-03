@@ -74,7 +74,7 @@ Lean: `Singularity.isOpen_setOf_regularCenter`, with the openness of the regular
 
 **Lemma 12.3.8 (the principal locus is open).** Let $A$ be a Noetherian domain, and let $I \subseteq A$ be a nonzero ideal. Then the set of the primes $Q$ of $A$ with $I A_Q$ principal is open in $\operatorname{Spec} A$. On this set the ideal sheaf $\tilde I$ is invertible.
 
-Lean: this statement is not in Lean.
+Lean: this statement is not in Lean. A related form in terms of valuations is box C2 of tamnd/singularity-lean#686 (pull request #762). For a finite subset $S$ of $F$ and a chart $A$, the set of the valuations at whose center on $\operatorname{Spec} A$ the set $S$ generates a principal ideal is open in $\operatorname{ZR}(F/k)$. This is `Singularity.T8CompactnessIdeal.isOpen_setOf_isPrincipalAtCenter`.
 
 *Proof.* Let $g_1, \dots, g_q$ generate $I$, and let $I A_Q$ be principal. Then $I A_Q = g A_Q$ for some $g \in I$: if $I A_Q = h A_Q$ with $h = g/t$, $g \in I$ and $t \notin Q$, then $g A_Q = h A_Q$. So $g_i = g a_i / s_i$ with $a_i \in A$ and $s_i \in A \setminus Q$. Put $s = s_1 \cdots s_q$. Then each $g_i$ lies in $g A_s$, and $g \in I$, so $I A_s = g A_s$. For each prime $Q' \in D(s)$, the ideal $I A_{Q'}$ is principal. So the set is open. The ideal $I$ is nonzero, so $g \ne 0$, and in the domain $A_s$ the ideal $g A_s$ is isomorphic to $A_s$. So $\tilde I$ is invertible on $D(s)$. $\square$
 
@@ -87,7 +87,7 @@ The next theorem is Proposition 2.9.2, parts 1 and 2. We give the proof again in
 1. Assume that each $\nu \in \operatorname{ZR}_X$ has local uniformization. Then there are finitely many models $X_1, \dots, X_m$, projective birational morphisms $X_i \to X$, and open sets $U_i \subseteq \operatorname{Reg}(X_i)$ with this property: for each $\nu \in \operatorname{ZR}_X$ there is an $i$ such that the center of $\nu$ on $X_i$ lies in $U_i$. Each $U_i$ is isomorphic to an open subset of $\operatorname{Spec} A_i$ for an affine model $A_i$.
 2. Let $\mathcal{I} \subseteq \mathcal{O}_X$ be a nonzero coherent ideal sheaf. Assume that each $\nu \in \operatorname{ZR}_X$ has the embedded form of local uniformization. Then the $X_i$ and $U_i$ of part 1 can be chosen such that, in addition, $\mathcal{I}\mathcal{O}_{X_i}$ is invertible on $U_i$ for each $i$.
 
-Lean: part 1 is `Singularity.T8Compactness.exists_finset_regularCenter_of_isModel` and `Singularity.T8Compactness.exists_finset_isProperBirational_hasRegularCenterOn` (box C1 of tamnd/singularity-lean#686), for the models of Zariski and with proper morphisms in place of projective ones. Their only hypothesis is local uniformization for each valuation with a center on $X$. Part 2 is not in Lean (box C2).
+Lean: part 1 is `Singularity.T8Compactness.exists_finset_regularCenter_of_isModel` and `Singularity.T8Compactness.exists_finset_isProperBirational_hasRegularCenterOn` (box C1 of tamnd/singularity-lean#686), for the models of Zariski and with proper morphisms in place of projective ones. Their only hypothesis is local uniformization for each valuation with a center on $X$. Part 2 is `Singularity.T8CompactnessIdeal.exists_finset_isProperBirational_isPrincipalAtCenter` and `Singularity.T8CompactnessIdeal.exists_finset_isProperBirational_isInvertibleAt` (box C2, pull request #762), in the same form. Their only hypothesis is the embedded form `Singularity.T8Statements.HasEmbeddedLocalUniformization` for each valuation with a center on $X$. The ideal sheaf is given by finitely many generators on each chart of $X$, and one of them is not zero (`Singularity.T8CompactnessIdeal.IsNonzeroIdealOn`). As in part 1, the open sets $U_i$ are given as sets of valuations: the set `Singularity.T8CompactnessIdeal.regularPrincipalCenterSet` is open by `Singularity.T8CompactnessIdeal.isOpen_regularPrincipalCenterSet`.
 
 Status: a result of this project, first proved as Proposition 2.9.2. It is not yet in a journal. The statement is elementary, and we do not claim that it is new. It is the step of Volume 3, Proposition 4.1.2, of [Cut09, proof of Theorem 16.1] and of [CP19, proof of Proposition 4.6, Step 3]. It does not make the problem smaller: it puts the local solutions into a finite list, and it does not join them.
 
@@ -145,7 +145,7 @@ This is Volume 3, Proposition 4.1.2, with projective morphisms in place of prope
 - Proposition 12.3.3, Lemmas 12.3.5 and 12.3.8, and Corollaries 12.3.7 and 12.3.10 are proved here. They are elementary, and we do not claim that they are new.
 - Theorem 12.3.6 is proved in Volume 1 and cited here.
 - Theorem 12.3.9 is Proposition 2.9.2, parts 1 and 2, a result of this project, proved here in full.
-- Lean: part 1 of Theorem 12.3.9 is proved on `main` for the models of Zariski, with proper morphisms in place of projective ones (box C1). The openness of the regular locus of a chart is proved there too (box B6). Part 2 is not in Lean. Section 12.9 gives the names.
+- Lean: part 1 of Theorem 12.3.9 is proved on `main` for the models of Zariski, with proper morphisms in place of projective ones (box C1). The openness of the regular locus of a chart is proved there too (box B6). Part 2 is proved on `main` in the same form (box C2). Section 12.9 gives the names.
 
 ### Notes and references
 
