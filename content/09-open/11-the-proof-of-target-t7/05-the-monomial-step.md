@@ -144,7 +144,7 @@ Let $J = \{j : w(U_j) > 0\}$.
 2. The binomials $g_1, \dots, g_d$ are part of a regular system of parameters of $B$. So $B/(g_1, \dots, g_d)B$ is a regular local ring.
 3. The map $\pi$ induces an isomorphism $B/(g_1, \dots, g_d)B \cong T_Q$. So $T_Q$ is a regular local ring.
 
-This statement is not in Lean. Its conclusion, that $T_Q$ is a regular local ring, is the predicate `Singularity.ToricChartRegularAt`. The Lean library uses it through the explicit hypothesis `Singularity.ToricChartRegular`, and it does not prove this hypothesis. The monomial computations of Step 6 are `Singularity.toric_prod_mem_sq` and `Singularity.toric_prod_eq_of_sum_eq_one`, and the combinatorics of Step 7 is `Singularity.nsmul_mem_span_toricParamVec` and `Singularity.exists_toricParamVec_vecMul_ne_zero`.
+Lean: `Singularity.Algebra.isRegularLocalRing_quotient_binomials` (the conclusion of part 2, that $B/(g_1, \dots, g_d)B$ is a regular local ring), `Singularity.isRegularLocalRing_centerSubring_eval₂Hom` (the abstract form of Steps 4 to 8), `Singularity.toricChartRegularAt_of_finrank_prime` (the conclusion, that $T_Q$ is a regular local ring, as the predicate `Singularity.ToricChartRegularAt`), and `Singularity.toricChartRegular_of_prime` and `Singularity.toricChartRegularResidueAlgebraic_of_prime` (the Props `Singularity.ToricChartRegular` and `Singularity.ToricChartRegularResidueAlgebraic` for each prime $p$). Part 1 and the isomorphism of part 3 are not separate statements in Lean. The Lean proof of part 2 counts dimensions with the height theorem of Krull, and the Lean proof of Step 8 shows the injectivity with the lattice lemma and the linear independence of $1, z, \dots, z^{p - 1}$ over $E$. The monomial computations of Step 6 are `Singularity.toric_prod_mem_sq` and `Singularity.toric_prod_eq_of_sum_eq_one`, and the combinatorics of Step 7 is `Singularity.nsmul_mem_span_toricParamVec` and `Singularity.exists_toricParamVec_vecMul_ne_zero`.
 
 Status: proved in this handbook. It is Volume 5, Lemma 4.3.12, Steps 4 to 8. We give the proof.
 
@@ -168,7 +168,7 @@ The proof uses the valuation only at two points: in Step 3, to choose the basis 
 
 **Theorem 11.5.8 (the toric step).** In the setting, let $d \ge 1$, let $x_1, \dots, x_d$ be a regular system of parameters of $R$, and let $z \in E' \setminus E$ with $z^p = x_1x_2^{r_2} \cdots x_d^{r_d}$ and $0 \le r_i < p$. Let $U_1, \dots, U_d$ be as in Lemma 11.5.6. Then $A'' = A[U_1, \dots, U_d]$ is an affine model of $E'/k$ with $A \subseteq A'' \subseteq \mathcal{O}_w$, and its local ring at the center of $w$ is the regular local ring $T_Q$ of Proposition 11.5.7. So $w$ has a regular center on an affine model of $E'/k$ that contains $A$.
 
-Lean: `Singularity.hasRegularCenter_of_centerSubring_closure` (Step 9) and `Singularity.hasRegularCenter_of_toricChartRegularAt` (the theorem, with the regularity of $T_Q$ as the hypothesis `Singularity.ToricChartRegularAt`)
+Lean: `Singularity.hasRegularCenter_of_centerSubring_closure` (Step 9), `Singularity.hasRegularCenter_of_toricChartRegularAt` (the theorem, with the regularity of $T_Q$ as the hypothesis `Singularity.ToricChartRegularAt`, which `Singularity.toricChartRegularAt_of_finrank_prime` proves), and `Singularity.toricInseparableStep_of_prime` and `Singularity.toricInseparableStepResidueAlgebraic_of_prime` (the toric step for each prime $p$, with no hypothesis)
 
 Status: proved in this handbook. It is Volume 5, Lemma 4.3.12. We give the proof of the last step.
 
@@ -178,7 +178,7 @@ Status: proved in this handbook. It is Volume 5, Lemma 4.3.12. We give the proof
 
 **Theorem 11.5.9 (the monomial step).** In the setting, let $\theta \in E' \setminus E$ with $f = \theta^p \in R$, and assume that $f$ is monomial modulo $p$-th powers in $R$. Then $w$ has a regular center on an affine model of $E'/k$ that contains $A$.
 
-Lean: the statement is the hypothesis `Singularity.MonomialInseparableStep` of the library. It is proved from the hypothesis `Singularity.ToricChartRegular`, that is, from Proposition 11.5.7, by `Singularity.toricInseparableStep_of_toricChartRegular` and `Singularity.monomialInseparableStep_of_toricInseparableStep`, and for an algebraic residue field by `Singularity.monomialInseparableStepResidueAlgebraic_of_toricChartRegular`. The end cases are proved without hypotheses: `Singularity.hasRegularCenter_of_eq_add_unit` (the residual type) and `Singularity.hasRegularCenter_of_eq_add_parameter` (a parameter with the exponent $1$).
+Lean: `Singularity.monomialInseparableStep_of_prime` proves the Prop `Singularity.MonomialInseparableStep` for each prime $p$ and each field $k$ of characteristic $p$, with no hypothesis. `Singularity.monomialInseparableStepResidueAlgebraic_of_prime` proves the form for an algebraic residue field. They come from the toric step `Singularity.toricInseparableStep_of_prime` by `Singularity.monomialInseparableStep_of_toricInseparableStep`, and from `Singularity.toricInseparableStepResidueAlgebraic_of_prime` by `Singularity.monomialInseparableStepResidueAlgebraic_iff_toric`. The toric step comes from Proposition 11.5.7 by `Singularity.toricInseparableStep_of_toricChartRegular`. The end cases are proved without hypotheses: `Singularity.hasRegularCenter_of_eq_add_unit` (the residual type) and `Singularity.hasRegularCenter_of_eq_add_parameter` (a parameter with the exponent $1$).
 
 Status: proved in this handbook. It is Volume 5, Theorem 4.3.14. We give the proof.
 
@@ -188,7 +188,7 @@ Status: proved in this handbook. It is Volume 5, Theorem 4.3.14. We give the pro
 
 **Corollary 11.5.10 (the step from a monomial log Jacobian ideal).** In the setting, let $k$ be perfect, and assume that $\kappa = k$. Let $\theta \in E' \setminus E$ with $f = \theta^p \in R$. Assume that $J_D(f) = x^\alpha R$ for a normal crossings divisor $D = \{x_1, \dots, x_r\}$ of $R$ and some $\alpha \in \mathbb{N}^r$. Then $w$ has a regular center on an affine model of $E'/k$ that contains $A$.
 
-This statement is not in Lean. The monomial step is the hypothesis `Singularity.MonomialInseparableStep`, and case (B) with $\rho = 0$ is `Singularity.hasRegularCenter_of_eq_add_parameter`.
+This statement is not in Lean. The monomial step is `Singularity.monomialInseparableStep_of_prime`, and case (B) with $\rho = 0$ is `Singularity.hasRegularCenter_of_eq_add_parameter`.
 
 Status: a result of this project. It is Corollary 2.8.11. The proof is new, and it is not yet in a journal. It puts Proposition 11.4.7 together with Theorem 11.5.9.
 
@@ -227,12 +227,11 @@ The local ring. Both values $w(U_1), w(U_2)$ are positive, so $J = \{1, 2\}$. Th
 - It does not prove the facts on integral extensions (lying over, going up, and the maximal ideals over a maximal ideal) or the regularity of polynomial rings over a field. We quote them from [AM69, Chapter 5] and [Mat, Section 19]. It uses the lattice lemma of Volume 5, Lemma 2.1.4.
 - It does not prove that $f$ becomes monomial modulo $p$-th powers on some model. Corollary 11.5.10 assumes a monomial log Jacobian ideal. This hypothesis is the statement MJ of Section 11.6, and it is open for $n \ge 4$.
 - It does not compute the number $e$ of Proposition 11.5.7, so it does not give the dimension $|J| + e$ of $T_Q$ in terms of $w$, and it does not compare the toric chart with the normalization of $A$ in $E'$.
-- It does not prove the Lean hypothesis `Singularity.ToricChartRegular` in Lean. Proposition 11.5.7 is its proof on paper.
 
 ### Status
 
 - Lemmas 11.5.2, 11.5.3 and 11.5.4 and Proposition 11.5.5 are classical, and we prove them in full. They are Volume 5, Lemmas 4.3.3 and 4.3.7, Theorems 4.3.8 and 4.3.10, Corollary 4.3.9 and Proposition 4.3.11. They are in Lean, except parts 3 and 4 of Lemma 11.5.2, which are not in Lean in this form.
-- Lemma 11.5.6, Proposition 11.5.7 and Theorems 11.5.8 and 11.5.9 are proved here in full. They are Volume 5, Lemma 4.3.12 and Theorem 4.3.14. Lemma 11.5.6 is in Lean. Proposition 11.5.7 is not in Lean: its conclusion is the explicit hypothesis `Singularity.ToricChartRegular` of the library. So Theorems 11.5.8 and 11.5.9 are in Lean only from this hypothesis.
+- Lemma 11.5.6, Proposition 11.5.7 and Theorems 11.5.8 and 11.5.9 are proved here in full. They are Volume 5, Lemma 4.3.12 and Theorem 4.3.14. Lemma 11.5.6 is in Lean. The conclusion of Proposition 11.5.7 is in Lean for each prime $p$ (`Singularity.toricChartRegular_of_prime`, tamnd/singularity-lean#739). So Theorems 11.5.8 and 11.5.9 are in Lean for each prime $p$, with no hypothesis (`Singularity.toricInseparableStep_of_prime`, `Singularity.monomialInseparableStep_of_prime`).
 - Corollary 11.5.10 is Corollary 2.8.11. It is a result of this project, proved here in full. It is not in Lean.
 - Definition 11.5.1 is a definition, and it is in Lean. Examples 11.5.11 and 11.5.12 are elementary.
 
@@ -241,4 +240,4 @@ The local ring. Both values $w(U_1), w(U_2)$ are positive, so $J = \{1, 2\}$. Th
 - [AM69] M. F. Atiyah and I. G. Macdonald, Introduction to Commutative Algebra, Addison-Wesley, 1969. Used: Chapter 5, integral extensions, lying over and going up, in Lemma 11.5.4.
 - [Mat] H. Matsumura, Commutative Ring Theory, Cambridge University Press, 1986. Used: Section 19, a polynomial ring over a field is regular, in Step 5 of Proposition 11.5.7.
 - The toric chart is the method of Theorem 2.1.5 of Volume 5 for valuations of Abhyankar type, where the chart is a polynomial ring. Here the chart is not a polynomial ring over $R$, but its local ring is cut out by binomials that are part of a regular system of parameters.
-- The Lean proof of Theorem 11.5.9 from the hypothesis is in the module `Singularity.Valuation.MonomialInseparableStepProof` of the Lean library.
+- The Lean proof of Theorem 11.5.9 from the toric step is in the module `Singularity.Valuation.MonomialInseparableStepProof` of the Lean library. The Lean proof of Proposition 11.5.7 is in the modules `Singularity.Algebra.ToricQuotientRegular` and `Singularity.Valuation.ToricChartRegularProof` (tamnd/singularity-lean#739).

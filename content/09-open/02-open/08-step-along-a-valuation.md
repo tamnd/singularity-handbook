@@ -172,7 +172,7 @@ In case (A), take $h = B$, $g = 1$, the regular system of parameters $(x, y)$ an
 
 **Corollary 2.8.11 (the step from a monomial log Jacobian ideal).** In the setting of Volume 5, Section 4.3, with $k$ perfect, let $E'/E$ be purely inseparable of degree $p$, let $w$ be a valuation of $E'$ with restriction $v$ to $E$, let $A \subseteq \mathcal{O}_v$ be an affine model of $E/k$ whose local ring $R$ at the center of $v$ is regular with residue field $k$, and let $\theta \in E' \setminus E$ with $f = \theta^p \in R$. Assume that $J_D(f) = x^\alpha R$ for a normal crossings divisor $D$ of $R$. Then $w$ has a regular center on an affine model of $E'/k$ that contains $A$.
 
-This statement is not in Lean. The monomial step of Volume 5 is the hypothesis `Singularity.MonomialInseparableStep` in Lean, and the case (B) with $\rho = 0$ is `Singularity.hasRegularCenter_of_eq_add_parameter`.
+This statement is not in Lean. The monomial step of Volume 5 is `Singularity.monomialInseparableStep_of_prime` in Lean, and the case (B) with $\rho = 0$ is `Singularity.hasRegularCenter_of_eq_add_parameter`.
 
 Status: a result of this project. The proof is new, and it is not yet in a journal. It puts Proposition 2.8.10 together with Volume 5, Theorem 4.3.14.
 
