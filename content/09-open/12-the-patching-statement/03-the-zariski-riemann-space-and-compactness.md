@@ -87,7 +87,7 @@ The next theorem is Proposition 2.9.2, parts 1 and 2. We give the proof again in
 
 Lean: this statement is not in Lean. The affine case over all of $\operatorname{ZR}(F/k)$ is `Singularity.exists_finset_affineModel_regularCenter`, with the openness of the regular locus as a hypothesis.
 
-Status: a result of this project, first proved as Proposition 2.9.2. It is not yet in a journal. The statement is elementary, and we do not claim that it is new. It is the step of Volume 3, Proposition 4.1.2, of [Cut09, proof of Theorem 10.1] and of [CP19, proof of Proposition 4.6, Step 3]. It does not make the problem smaller: it puts the local solutions into a finite list, and it does not join them.
+Status: a result of this project, first proved as Proposition 2.9.2. It is not yet in a journal. The statement is elementary, and we do not claim that it is new. It is the step of Volume 3, Proposition 4.1.2, of [Cut09, proof of Theorem 16.1] and of [CP19, proof of Proposition 4.6, Step 3]. It does not make the problem smaller: it puts the local solutions into a finite list, and it does not join them.
 
 *Proof.* Cover $X$ by affine open sets $\operatorname{Spec} B_1, \dots, \operatorname{Spec} B_r$. In part 2 put $I_j = \mathcal{I}(\operatorname{Spec} B_j)$. Each $I_j$ is nonzero. Indeed, some stalk $\mathcal{I}_x$ is a nonzero ideal of the domain $\mathcal{O}_{X,x}$, so the stalk at the generic point $\eta$ is $\mathcal{I}_\eta = \mathcal{I}_x \otimes F \ne 0$, and $\mathcal{I}_\eta = I_j \otimes_{B_j} F$ for each $j$, because $\mathcal{I}$ is coherent.
 
@@ -150,7 +150,7 @@ The quasi-compactness of the space of valuations is due to Zariski [Zar40], [ZS2
 
 - [ZS2] O. Zariski and P. Samuel, Commutative Algebra, Volume II, Van Nostrand 1960. Used: Chapter VI, Section 17, Theorem 40, the quasi-compactness. We did not check the number of the theorem against the book.
 - [Zar40] O. Zariski, Local uniformization on algebraic varieties, Ann. of Math. 41 (1940). Cited only for the history.
-- [Cut09] S. D. Cutkosky, Resolution of singularities for 3-folds in positive characteristic, Amer. J. Math. 131 (2009). Used: the proof of Theorem 10.1, the step of compactness.
+- [Cut09] S. D. Cutkosky, Resolution of singularities for 3-folds in positive characteristic, Amer. J. Math. 131 (2009), arXiv math/0606530. Used: the proof of Theorem 16.1, the step of compactness. This is the numbering of the journal version, and it is Theorem 10.1 of arXiv version 3 (Section 12.6 explains the two numberings).
 - [CP19] V. Cossart and O. Piltant, Resolution of singularities of arithmetical threefolds, J. Algebra 529 (2019). Used: the proof of Proposition 4.6, Step 3.
 - [Har] R. Hartshorne, Algebraic Geometry, Springer 1977. Used: the language of Chapter II.
 - [Mat] H. Matsumura, Commutative Ring Theory, Cambridge 1986. Used: as background for regular local rings.

@@ -224,7 +224,7 @@ Section 12.4 does the bookkeeping of the forms in each dimension $n$. It proves 
 The two layers are the layers of Section 2.7. The route through $\mathrm{Fund}_4$ is the route of Zariski [Zar44] and of Cutkosky [Cut09]. The kernels and their Lean names come from the Lean module `Singularity/Valuation/OpenCasePatchFund4.lean` and from Sections 3.24, 3.25 and 3.29.
 
 - [Zar44] O. Zariski, Reduction of the singularities of algebraic three dimensional varieties, Ann. of Math. 45 (1944). Cited only for the history.
-- [Cut09] S. D. Cutkosky, Resolution of singularities for 3-folds in positive characteristic, Amer. J. Math. 131 (2009), arXiv math/0606530. Used: Theorems 9.1, 16.1 and 16.2, and Corollary 9.2.
+- [Cut09] S. D. Cutkosky, Resolution of singularities for 3-folds in positive characteristic, Amer. J. Math. 131 (2009), arXiv math/0606530. Used: Theorem 9.1 and Corollary 9.2 in the numbering of arXiv version 3 (Theorem 15.1 and Corollary 15.2 of the journal version), and Theorems 16.1 and 16.2 in the numbering of the journal version (Theorems 10.1 and 10.2 of arXiv version 3). Section 12.6 explains the two numberings.
 - [CP19] V. Cossart and O. Piltant, Resolution of singularities of arithmetical threefolds, J. Algebra 529 (2019). Used: through Section 2.9, for the patching in dimension 3.
 - [Tem13] M. Temkin, Inseparable local uniformization, J. Algebra 373 (2013). Used: the quoted sentence of Section 1.2(ii).
 - [NS14] J. Novacoski and M. Spivakovsky, Reduction of local uniformization to the rank one case, arXiv 1204.4751, and the survey arXiv 1509.06350. Used: Definition 2.22 and the report on the equivalence of the embedded forms.
