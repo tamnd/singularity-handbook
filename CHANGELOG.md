@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Changed
+
+- Volume 4: each Lean line now names declarations that are on the main branch of singularity-lean. The Node line of Definition 1.1.1 says that `Singularity.IsBlowUpAlong`, the Lean name of SG0000000S in the map, is not in Lean yet, and a separate Lean line names the affine results. The Node lines of Theorem 1.1.7 and of Volume 1, Theorem 1.10.6 name only `Singularity.Algebra.isRegularRing_blowupChart`, the Lean name of SG0000003C, and separate Lean lines name the other results. The citations of EGA IV now give 7.8.3 (vi) and (vii), checked against the text on numdam, and the notes of Section 2.2 say that [Art86] is cited as a full work. Step A5 of tamnd/singularity#5.
+
 ## [0.9.0] - 2026-12-03
 
 ### Changed

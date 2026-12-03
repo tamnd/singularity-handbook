@@ -80,7 +80,9 @@ Lean: `Singularity.Algebra.isRegularRing_of_quotient_of_isLocalization`
 
 **Theorem 1.10.6.** Let $(R, \mathfrak{m})$ be a regular local ring and let $x \in \mathfrak{m} \setminus \mathfrak{m}^2$. Then $R[\mathfrak{m}/x]$ is a Noetherian regular domain.
 
-Node: SG0000003C · Lean: `Singularity.Algebra.isRegularRing_blowupChart`, `Singularity.Algebra.isNoetherianRing_blowupChart`
+Node: SG0000003C · Lean: `Singularity.Algebra.isRegularRing_blowupChart`
+
+Lean: `Singularity.Algebra.isNoetherianRing_blowupChart`, `Singularity.Algebra.isDomain_blowupChart` (the chart is Noetherian, and it is a domain)
 
 *Proof.* Let $B = R[\mathfrak{m}/x]$. By the surjection $\psi$, $B$ is a quotient of a polynomial ring over $R$ in finitely many variables, so it is Noetherian by the basis theorem of Hilbert. The ring $R$ is a domain by Theorem 1.3.3, and $x \ne 0$. So $B$ is a subring of the domain $R_x$, and it is a domain.
 
