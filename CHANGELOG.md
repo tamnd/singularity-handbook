@@ -4,9 +4,14 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Chapter 9 (The proof of Target T5): Section 9.11 (The Type I case and the open class of cell 4). Condition (C) is tested on the two generators (Theorem 9.11.3), its failure is the Type I case of Dutta at both generators (Corollary 9.11.6), cell 4 and the class (O) are symmetric in $t_1$ and $t_2$ (Theorem 9.11.10), and the open part of cell 4 is stated as three classes (Theorem 9.11.17) with four open questions. Nothing is in Lean.
+
 ### Changed
 
 - Volume 9, Section 11.11: a referee reading. Every step of Lemmas 11.11.3 to 11.11.8, Theorem 11.11.9, Corollary 11.11.10, Proposition 11.11.12, the examples and the exercises was checked. The proof of Lemma 11.11.1, part 3, no longer says that the parameters of Definition 11.11.2 lie in the affine rings. Example 11.11.15 and Exercise 4 now write $t = x/u$, because $x_2$ is already $u$. Example 11.11.17 no longer gives the name $t$ to $u - c_0$. Theorem 11.11.9 is now cited, as a result of this project that no outside referee has read, in Problem 11.6.5, Problem 2.8.16 and its table row, Remark 11.9.7, the table of Section 11.10 and the introduction of Chapter 11.
+
 ## [0.9.12] - 2026-12-03
 
 ### Added
