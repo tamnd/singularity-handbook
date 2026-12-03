@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Chapter 5 (The tame case of corank one): Section 5.19 (The proof of Theorem 5.1.1 in characteristic 0). A trace lemma shows that a henselian field of residue characteristic $0$ is algebraically maximal (Lemma 5.19.1, Theorem 5.19.2), which gives fact (M1) and the algebraic maximality of the union bases for $p = 0$ (Corollary 5.19.3). The section proves the inputs B3, B5, B7, B9, B10 and B13 for $p = 0$ and Theorem 5.1.1 for $p = 0$ (Theorem 5.19.14) and for each characteristic (Corollary 5.19.15). It follows tamnd/singularity-lean#737, #743 and #744 (refers to #580). The Lean status lines of Sections 5.1, 5.9 and 5.15 to 5.18, of Chapters 11 and 14, and of the introductions of Volume 9 and of Chapter 5 now say that the case $p = 0$ is proved in Lean as a result of this project.
+
 ## [0.11.0] - 2026-12-03
 
 ### Changed

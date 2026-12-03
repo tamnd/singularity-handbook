@@ -55,7 +55,7 @@ Table 14.8.1. The ledger of Target T0.
 | Thm 14.6.2 | (K2), (K3), (G) and (P) give $\mathrm{Res}(p, 4)$ | Section 14.6 | result of this project with cited input | planned `Singularity.T0Assembly.resolutionDimFourCharP_of_kernels`; #702. Steps 1 to 3: `Singularity.localUniformizationFour_of_cellTable_of_arrows`, proved with named hypotheses | T0 |
 | Thm 14.7.5 | the kernels in each dimension $m \le n$ and $\mathrm{Patch}(p, n)$ give $\mathrm{Res}(p, n)$ | Section 14.7 | result of this project with cited input | planned `Singularity.resolutionInDim_of_kernels`; #702. One step: `Singularity.localUniformizationAlgClosedInDim_of_cells`, proved with named hypotheses | T0 |
 | T1 | Theorem 4.1.1 | Part 4 | result of this project | `Singularity.T1Proof.localUniformizationDefectOneFinitelyGenerated_holds`, proved; #509, #667. The property M: `Singularity.T1PropertyM.propertyMDefectOneFinitelyGenerated_holds`, proved; #712 | T1; it is (R3) |
-| T2 | Theorem 5.1.1 | Part 5 | a claim of this project, no outside reading | `Singularity.T2Proof.localUniformizationTameCorankOne_holds` and `Singularity.T2Proof.propertyMTameCorankOne_holds`, proved for a prime $p$; #580, #698. The case $p = 0$: open | T2; serves (K2), the tame part |
+| T2 | Theorem 5.1.1 | Part 5 | a claim of this project, no outside reading | `Singularity.T2Proof.localUniformizationTameCorankOne_holds` and `Singularity.T2Proof.propertyMTameCorankOne_holds`, proved for a prime $p$; #580, #698. The case $p = 0$: `Singularity.T2CharZero.localUniformizationTameCorankOne_zero` and `Singularity.T2CharZero.propertyMTameCorankOne_zero`, #737, #743, #744 | T2; serves (K2), the tame part |
 | T3 | Theorem 7.1.3 | Parts 6 and 7 | proved under the hypothesis (UP$_3$), which is open | milestone #673 | T3; serves (K2), the wild part |
 | T4 | Theorem 8.1.2 | Part 8 | result of this project; it names no case of K3 | milestone #676 | T4; serves (K3) |
 | T5 | Definitions 9.1.4 and 9.1.5 | Part 9 | T5-R proved in cells 1 to 3 of Chapter 9 and open in cell 4; T5-HR open | milestone #678 | T5; serves (K3) |
@@ -172,7 +172,7 @@ Status: elementary.
 
 - It does not prove any of the open rows of Table 14.8.1, and it does not prove $\mathrm{Res}(p, 4)$ or $\mathrm{Res}(p, n)$ for $n \ge 4$ and any prime $p$.
 - It does not check the Lean states by running Lean. The states are those recorded in the declarations on main and in the issues.
-- It does not record the Lean state of Targets T3 to T5, T7 and T8 beyond their milestones. For Target T2 it records the Lean theorems of #698, which cover a prime $p$ only.
+- It does not record the Lean state of Targets T3 to T5, T7 and T8 beyond their milestones. For Target T2 it records the Lean theorems of #698 for a prime $p$ and of #744 for $p = 0$.
 
 ### Status
 
