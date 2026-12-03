@@ -4,9 +4,16 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.12.6] - 2026-12-04
+
 ### Added
 
+- Volume 9, Chapter 14 (The proof of Target T0): Theorem 14.1.9, the sharp main theorem. The wild part of kernel K2 (Target T3), K3, G(p) and P(p) give $\mathrm{Res}(p, 4)$. Theorem 14.4.16, Proposition 14.4.17, Corollary 14.5.23 and Example 14.8.8 are new, and the ledger of Section 14.8 records the fields of `T0KernelsFourSharp` (tamnd/singularity-lean#804) with their states (#884).
 - Volume 9, Chapter 9 (The proof of Target T5): Section 9.18 (The test field $F_*$ is in cell 3, and the Frobenius limit on (O2)). It shows that the distances of $t_1$ in $F_*$ to $U^{ac}$ and to $K^*$ are both $2$, so $A(U) = h(U)$ and $F_*$ lies in cell 3 (Theorem 9.18.1, Corollary 9.18.2). It writes $\operatorname{dist}(t_1, K^*)$ as a Frobenius limit (Proposition 9.18.7), gives an Artin-Schreier step over a finite extension of $h(U)$ at a gap (Proposition 9.18.4), proves tame invariance of distances (Lemma 9.18.6), treats the finite subextensions of $A(U)$ on (O2) (Lemma 9.18.10, Corollary 9.18.11), and blocks twisted towers with $\Lambda_n = \infty$ (Theorem 9.18.17, Corollary 9.18.18). Sections 9.8, 9.9, 9.11, 9.17 and the chapter introduction now say that $F_*$ lies in cell 3, and Question 9.8.17 is answered.
+
+### Changed
+
+- Volume 9, Theorem 3.47.2, Corollary 3.59.11 and Chapter 9 name the Lean proofs of Target T4 and of the transcendental case of Target T5 (tamnd/singularity-lean#805). Section 7.11 uses the citation keys HP19a and HP19b of the map (#884).
 
 ## [0.12.5] - 2026-12-04
 
