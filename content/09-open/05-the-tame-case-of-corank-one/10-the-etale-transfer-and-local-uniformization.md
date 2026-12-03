@@ -45,7 +45,7 @@ This statement is not in Lean.
 
 Status: a result of this project, from the research notes, with the known input of Definition 3.45.2 and Lemma 3.45.5, and with Lemma 5.9.3. We do not claim that the statement is new: it follows from Lemmas 3.45.11 and 3.45.8. The proof is elementary and new, and it is not yet in a journal. No outside expert has read it.
 
-This statement is not in Lean.
+Lean: `Singularity.T2Transfer.transfer_holds`, which proves the named statement `Singularity.T2Assembly.Transfer`. The Lean statement asks also that the residue field is $k$.
 
 *Proof.* The field $F$ is finite over $E$, so $(F, \nu)$ is a valued function field over $k$. By Lemma 3.45.5, part 2, $\nu(F^\times) = \nu(E^\times)$, so $F$ has rank one, and its values are real numbers.
 
@@ -115,7 +115,7 @@ Compared with the proof in Section 5.5, the corollary changes two inputs. When $
 - Corollary 5.10.5 is only as strong as its inputs. When $G$ is not finitely generated, it rests on Theorem 5.13.11, which had no outside reading.
 - The argument of the research notes behind Lemma 5.10.1 and Theorem 5.10.3 had one audit inside the project, which read it as a proof of Lemma 3.45.8 in rank one. The text of this section had no check by a reader other than its writer.
 - No outside expert has read the section.
-- Nothing in this section is in Lean. The map has no nodes for these statements yet.
+- Theorem 5.10.3 is in Lean as `Singularity.T2Transfer.transfer_holds`, with the residue field $k$ as a hypothesis. The other statements of this section are not in Lean in this form. The map has no nodes for these statements yet.
 
 ### Notes and references
 

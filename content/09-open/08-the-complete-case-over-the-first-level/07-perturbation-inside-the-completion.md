@@ -8,7 +8,7 @@ reviewed_by: []
 ---
 ## Perturbation inside the completion
 
-Let $t$ be immediate over $K_0 = k(x)$ with a finite distance $\lambda$ to $K_0$, and assume that $K_0(t)$ is dense in a complete field $\Omega$. This section proves that each element $z \in \Omega$ with $\nu(z - t) > \lambda$ is transcendental over $K_0$ and that $K_0(z)$ is dense in $\Omega$ (Theorem 8.7.3). This is Lemma 3.57.4 for the system $\zeta' = (z, x_1, \dots, x_m)$. The proof is a Newton iteration inside the closure of $K_0(z)$. Each step doubles the excess of the distance over $\lambda$, and the archimedean property of $\mathbb{R}$ ends the proof. The only estimate that it uses is the Taylor bound of Section 8.6. Remark 8.7.4 explains the proof of Section 3.57 through the maps $\sigma_w$ of Section 3.52, and why the Lean proof does not take that route.
+Let $t$ be immediate over $K_0 = k(x)$ with a finite distance $\lambda$ to $K_0$, and assume that $K_0(t)$ is dense in a complete field $\Omega$. This section proves that each element $z \in \Omega$ with $\nu(z - t) > \lambda$ is transcendental over $K_0$ and that $K_0(z)$ is dense in $\Omega$ (Theorem 8.7.3). Proposition 8.7.9 extends this to $\nu(z - t) \ge \lambda$, and Example 8.7.8 shows that the bound $\lambda$ is sharp. This is Lemma 3.57.4 for the system $\zeta' = (z, x_1, \dots, x_m)$. The proof is a Newton iteration inside the closure of $K_0(z)$. Each step doubles the excess of the distance over $\lambda$, and the archimedean property of $\mathbb{R}$ ends the proof. The only estimate that it uses is the Taylor bound of Section 8.6. Remark 8.7.4 explains the proof of Section 3.57 through the maps $\sigma_w$ of Section 3.52, and why the Lean proof does not take that route.
 
 In the second part of the section we apply Theorem 8.7.3 to the element $z$ of Proposition 8.5.4. This gives the density of $k(x, z)$ in $F$ that Theorem 8.1.2 needs (Corollary 8.7.5). If the distance is infinite, each $p$-basis that contains $x$ works (Proposition 8.7.6).
 
@@ -61,7 +61,7 @@ The element $c$ is an approximation of the error $d = y - t$ by a rational funct
 
 Status: a result of this project. It is Lemma 3.57.4 for the system $\zeta = (t, x_1, \dots, x_m)$ and $\zeta' = (z, x_1, \dots, x_m)$, with a new proof that follows the plan of the Lean proof (tamnd/singularity-lean#676). We did not search the literature for this statement, and we do not claim that it is new. The proof is not in a journal, and no second person has checked it.
 
-This statement is not in Lean.
+Lean: the density part is the named statement `Singularity.T4Assembly.PerturbationInClosure` (tamnd/singularity-lean#689). It has no proof on main. Its proof is in progress (tamnd/singularity-lean#676, box E5).
 
 *Proof.* The element $z$ is transcendental over $K_0$ by Theorem 8.6.7, part 2, with $\varepsilon = 0$. Let $C$ be the closure of $K_0(z)$ in $\Omega$. It is a closed subfield of $\Omega$ that contains $K_0$ and $z$ (Lemma 8.2.5, part 1). We show that $t \in C$.
 
@@ -98,7 +98,7 @@ Proposition 8.5.4 already gives an element $z \in F$ near $t_1$ with $z \notin F
 
 Status: a result of this project. Parts 1 and 3 are Theorem 3.57.5, part 3, without the Krasner step, with Theorem 8.7.3 in place of Lemma 3.57.4. We do not claim that it is new.
 
-This statement is not in Lean.
+Lean: `Singularity.T4PBasis.exists_dense_not_mem_adjoin` (tamnd/singularity-lean#689) proves that some $z \notin F^p(x)$ with $k(x, z)$ dense in $F$ exists. It takes the named statement `Singularity.T4Assembly.PerturbationInClosure` as a hypothesis, so it is proved from a named statement and not unconditionally. Part 2 is not in Lean.
 
 *Proof.* (1) By Theorem 8.5.3, part 1, $\hat F = \bar E_1$, so $K_0(t_1)$ is dense in $\hat F$. So Theorem 8.7.3 applies with $\Omega = \hat F$ and $t = t_1$. It shows that $z$ is transcendental over $K_0$ and that $K_0(z) = k(x, z)$ is dense in $\hat F$. We have $k(x, z) \subseteq F \subseteq \hat F$, so $k(x, z)$ is dense in $F$ by Lemma 8.2.2, part 3.
 
@@ -126,22 +126,41 @@ So $\nu(u_{j + 1} - t) = 2 + p\nu(u_j - t)$, and the values tend to $\infty$. So
 
 This statement is not in Lean.
 
-**Example 8.7.8 (the threshold $\lambda$).** Let $t$ be as in Theorem 8.7.3, and let $\gamma < \lambda$. There is $a \in K_0$ with $\nu(a - t) > \gamma$. The field $K_0(a) = K_0$ is not dense in $\Omega$, because $t \notin \bar K_0$ (Lemma 8.2.7, part 3). So the hypothesis $\nu(z - t) > \lambda$ of Theorem 8.7.3 cannot be replaced by $\nu(z - t) > \gamma$ for any $\gamma < \lambda$. We do not know an element $z$ with $\nu(z - t) = \lambda$ for which $K_0(z)$ is not dense.
+**Example 8.7.8 (the threshold $\lambda$).** Let $t$ be as in Theorem 8.7.3, and let $\gamma < \lambda$. There is $a \in K_0$ with $\nu(a - t) > \gamma$. The field $K_0(a) = K_0$ is not dense in $\Omega$, because $t \notin \bar K_0$ (Lemma 8.2.7, part 3). So the hypothesis $\nu(z - t) > \lambda$ of Theorem 8.7.3 cannot be replaced by $\nu(z - t) > \gamma$ for any $\gamma < \lambda$. Proposition 8.7.9 shows that the bound $\lambda$ itself is allowed: each $z$ with $\nu(z - t) = \lambda$ also gives a dense field $K_0(z)$.
 
 This statement is not in Lean.
+
+### The threshold itself
+
+Example 8.7.8 shows that no bound below $\lambda$ works. The next proposition shows that the bound $\lambda$ works. The idea is one correction of $t$ by a monomial, as in the proof of Lemma 5.14.1, part 2. The correction does not change the field $K_0(t)$, and it moves $t$ nearer to $z$.
+
+**Proposition 8.7.9 (the threshold is allowed).** Let $t \in \Omega$ be immediate over $K_0$ with $\lambda = \Lambda(t) < \infty$, and assume that $K_0(t)$ is dense in $\Omega$. Let $z \in \Omega$ with $\nu(z - t) \ge \lambda$. Then $z$ is transcendental over $K_0$, and $K_0(z)$ is dense in $\Omega$.
+
+Status: a result of this project, from Theorem 8.7.3. The proof is elementary. We do not claim that it is new.
+
+This statement is not in Lean.
+
+*Proof.* If $\nu(z - t) > \lambda$, this is Theorem 8.7.3. Let $\nu(z - t) = \lambda$. Then $z \ne t$, because $\lambda$ is finite. The field $K_0(t)$ is dense in $\Omega$, so $\Omega/K_0(t)$ is immediate (Lemma 8.2.2, part 2). The extension $K_0(t)/K_0$ is immediate by hypothesis. So $\Omega$ has the value group $\Gamma$ and the residue field $k$. So $\lambda = \nu(z - t)$ lies in $\Gamma$, and $\lambda = w(n)$ for some $n \in \mathbb{Z}^m$. The element $(z - t)/x^n$ has the value $0$, and its residue lies in the residue field $k$. So there is $c \in k^\times$ with $\nu((z - t)/x^n - c) > 0$. Put $t' = t + cx^n$. We check the hypotheses of Theorem 8.7.3 for $t'$ and $z$.
+
+- $K_0(t') = K_0(t)$, because $cx^n \in K_0$. So $t'$ is immediate over $K_0$, and $K_0(t')$ is dense in $\Omega$.
+- $\Lambda(t') = \lambda$. For $a \in K_0$ we have $t' - a = t - (a - cx^n)$, and the map $a \mapsto a - cx^n$ is a bijection of $K_0$. So the sets $\{\nu(t' - a) : a \in K_0\}$ and $\{\nu(t - a) : a \in K_0\}$ are equal, and so are their suprema.
+- $\nu(z - t') = \nu(x^n) + \nu((z - t)/x^n - c) > w(n) = \lambda$.
+
+Theorem 8.7.3 for $t'$ and $z$ gives the claims. $\square$
+
+So the condition on $z$ in Theorem 8.7.3 is exactly $\nu(z - t) \ge \lambda$: by Example 8.7.8 no weaker bound of the form $\nu(z - t) > \gamma$ with $\gamma < \lambda$ works. In Theorem 8.1.2 we keep the strict condition $\nu(z - t_1) > \lambda$, because Corollary 8.7.5, Proposition 8.8.4 and the Lean statement `Singularity.T4Assembly.PerturbationInClosure` are stated with it.
 
 ### What this section does not prove
 
 - It does not prove that the henselization of $K_0(z)$ is the henselization of $K_0(t)$. Theorem 8.7.3 gives only density. Section 8.9 gets the henselization of $F$ from density with the Krasner step (Lemma 8.9.1).
 - It does not choose $z$ outside $F^p(x)$. Proposition 8.5.4 does this.
 - It does not prove the full analytic bound of Lemma 3.57.3, part 3, and it does not prove Theorem 7.2.15 or Corollary 7.2.16 again.
-- It does not decide whether an element $z$ with $\nu(z - t) = \lambda$ can give a field $K_0(z)$ that is not dense.
 - It says nothing on resolution of singularities in characteristic $p$ in dimension 4 or more, which stays open.
 
 ### Exercises
 
 1. Let $z$ be as in Theorem 8.7.3. Show that $\Lambda(z) = \lambda$ and that $z$ is immediate over $K_0$, without Corollary 8.7.5. Hint: $\nu(z - a) = \nu(t - a)$ for each $a \in K_0$, because $\nu(t - a) \le \lambda < \nu(z - t)$. For the second claim use the density of $K_0(z)$ and Lemma 8.2.2, part 2.
-2. Find the places in the proof of Theorem 8.7.3 where the values must be real numbers. Hint: fact (F5) and the archimedean property.
+2. Find the places in the proof of Theorem 8.7.3 where the values must be real numbers. Hint: Lemma 8.2.2, part 4, and the archimedean property.
 3. Show that the map $\sigma_y$ of Lemma 8.7.1 is an isometry: $\nu(\sigma_y(c) - \sigma_y(c')) = \nu(c - c')$. Show that it extends to an isometric homomorphism of fields $\hat\sigma_y \colon \Omega \to \Omega$. Show that $\hat\sigma_y$ is onto if $K_0(y)$ is dense in $\Omega$. Hint: apply the last claim of Lemma 8.7.1 to $c - c'$. A Cauchy sequence in $K_0(t)$ goes to a Cauchy sequence, and $\Omega$ is complete. For the last claim, the image of $\hat\sigma_y$ is complete, so it is closed, and it contains $K_0(y)$.
 4. In Example 8.7.7, carry out the first Newton step of Lemma 8.7.2 with $y = z$ and $c = d = x_1^2t^p$. Show that $y^+ = z - x_1^2z^p = u_1$, and compute $\nu(y^+ - t)$. Hint: $\sigma_z(x_1^2t^p) = x_1^2z^p$.
 5. In Example 8.7.7, show that $K_0(t)/K_0(z)$ is separable of degree $p$. Show also that $K_0(t)/K_0(t^p)$ is purely inseparable of degree $p$, and that Theorem 8.7.3 does not apply to $t^p$. Hint: $\nu(t^p - t) = \nu(t) = 2 - \sqrt{2} < 1 = \lambda$.
@@ -150,9 +169,10 @@ This statement is not in Lean.
 ### Status
 
 - Lemmas 8.7.1 and 8.7.2 and Theorem 8.7.3 are results of this project. The proofs are new in this text and follow the Lean plan of tamnd/singularity-lean#676 (box E5). We did not search the literature for these statements, and we do not claim that they are new. No second person has checked them, and no outside expert has read them.
+- Proposition 8.7.9 is a result of this project, with an elementary proof from Theorem 8.7.3. It shows that the case $\nu(z - t) = \lambda$ is allowed. We do not claim that it is new.
 - Corollary 8.7.5 and Proposition 8.7.6 are Theorem 3.57.5, parts 3 and 2, without the Krasner step. They depend on Theorem 8.5.3 and Proposition 8.5.4 (Theorem 3.57.5, part 1, and Lemma 3.57.2), and on Lemmas 8.2.2, 8.2.5 and 8.2.7.
 - A reading of Part 8 inside the project (research notes, full-reading-1-chapter8) checked each proof of this section as a referee and as a student, and it found no false step. It replaced the second proof of the choice of $z$ by a citation of Proposition 8.5.4, and the second proof that a closure is a field by a citation of Lemma 8.2.5, part 1. It proves $\Lambda(z) = \lambda$ once, in Corollary 8.7.5, part 2.
-- Nothing in this section is in Lean. The Lean proofs of Theorem 8.7.3 and Corollary 8.7.5 are in progress (tamnd/singularity-lean#676, boxes E5 and E6).
+- The density part of Theorem 8.7.3 is the named statement `Singularity.T4Assembly.PerturbationInClosure`, and its Lean proof is in progress (tamnd/singularity-lean#676, box E5). Corollary 8.7.5 is in Lean in an existence form, proved from this named statement (box E6). The other statements of this section are not in Lean.
 
 ### Notes and references
 
