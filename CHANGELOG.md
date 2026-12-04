@@ -17,6 +17,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 - Volume 9, Section 9.5: the Lean lines of Propositions 9.5.38 and 9.5.40 and Corollary 9.5.39 (tamnd/singularity-lean#998).
 
+### Changed
+
+- Volume 9, Sections 5.11, 5.12, 6.7, 6.8, 6.9, 6.11, 7.1, 7.2, 7.3, 7.4, 7.5, 7.9, 7.11 and 7.12: the Lean lines record tamnd/singularity-lean#945, tamnd/singularity-lean#970, tamnd/singularity-lean#973, tamnd/singularity-lean#974, tamnd/singularity-lean#977, tamnd/singularity-lean#979, tamnd/singularity-lean#981, tamnd/singularity-lean#983, tamnd/singularity-lean#985, tamnd/singularity-lean#986, tamnd/singularity-lean#987, tamnd/singularity-lean#989, tamnd/singularity-lean#991, tamnd/singularity-lean#992 and tamnd/singularity-lean#993. The bridge to `HRSmall` (Theorem 7.3.22) is in Lean with the named hypothesis `CompletionIsAlgClosed`. Theorem 7.4.2, part 3, and Corollary 7.2.16, part 2, for each $d$ are in Lean with the same hypothesis. Box L1 (Lemma 7.5.45) gives `RationalM` from `AbhyankarDefectless`, and box L2 proves `AbhyankarDefectless` in rank one. The case of higher rank stays the named hypothesis `AbhyankarDefectlessHigherRank`, and box L3 derives `KnafKuhlmannTrivialBase` from it. Boxes D7, D8 and D13 are done, and so are gaps G1 to G3 and link L9 of box D12. Gap G4 and the assembly `T3NonFGAssembly` are left, so (UP$_m$) for a value group that is not finitely generated is not proved in Lean.
+
 ## [0.13.13] - 2026-12-04
 
 ### Added

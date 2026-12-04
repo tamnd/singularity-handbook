@@ -58,7 +58,7 @@ Lean: as for Lemma 7.4.1, only part 1 in the cases that Lemma 6.11.9 uses, in th
 
 Status: a claim with a written proof. It had one line by line check inside the project by a reader of the project who did not write it, and no false step was found. The proof of part 2 given here is new in this text and had no check by a second person. No outside expert has read it, and it is not in a journal.
 
-Lean: as for Theorem 7.4.2. Parts 1 and 2 and part 3 for $d = m + 1$ are in the module `T3RationalDense` (tamnd/singularity-lean#799), with `Singularity.T3RationalDense.hasRationalHenselianSubfield_iff_exists_dense` for part 3. Part 4 is `Singularity.T3RationalHenselian.hasRationalHenselianSubfield_of_dense_henselization` (tamnd/singularity-lean#847). No named hypothesis. Part 3 for $d \le m$ is not in Lean.
+Lean: as for Theorem 7.4.2. Parts 1 and 2 and part 3 for $d = m + 1$ are in the module `T3RationalDense` (tamnd/singularity-lean#799), with `Singularity.T3RationalDense.hasRationalHenselianSubfield_iff_exists_dense` for part 3. Part 4 is `Singularity.T3RationalHenselian.hasRationalHenselianSubfield_of_dense_henselization` (tamnd/singularity-lean#847). No named hypothesis. Part 3 for each $d$ is `Singularity.T3DenseRationalAll.hasRationalHenselianSubfield_iff_exists_dense` (tamnd/singularity-lean#973), with the named hypothesis `Singularity.T3HRSmall.CompletionIsAlgClosed` for $d \le m$.
 
 *Proof.* See Theorem 7.4.2, which gives the full proof. Remark 7.4.34, item 4, says on which results parts 3 and 4 there depend. $\square$
 
@@ -254,7 +254,7 @@ In part 3 the field $\hat R(s^{1/p})$ is rational exactly when $s \in \mathcal{S
 - Theorem 6.11.10, part 4, depends on Theorem 6.9.9. Proposition 6.11.11, part 5, and so Lemma 6.11.12, part 2, depend on Proposition 3.50.7 and Lemma 3.50.10, and through them on Theorem 3.47.2, in case (a) when the value group is not finitely generated.
 - The quoted facts are the equivalence of norms on a vector space of finite dimension over a complete field of rank one, and the facts (F1) to (F5).
 - Problem 6.11.13 is open.
-- Most numbered statements of this section are in Lean in the form of the matching statements of Section 7.4 (the declarations named there). Lemma 6.11.1, Theorem 6.11.2, Proposition 6.11.11 and Lemma 6.11.12 are in Lean only in parts. Theorem 6.11.10 is in Lean only as a named hypothesis for part 4. Problem 6.11.13 and Remark 6.11.14 are not in Lean. The map has no nodes for these statements yet.
+- Most numbered statements of this section are in Lean in the form of the matching statements of Section 7.4 (the declarations named there). Lemma 6.11.1, Proposition 6.11.11 and Lemma 6.11.12 are in Lean only in parts. Theorem 6.11.2 is in Lean, with the named hypothesis `CompletionIsAlgClosed` for part 3 when $d \le m$ (tamnd/singularity-lean#973). Theorem 6.11.10 is in Lean only as a named hypothesis for part 4. Problem 6.11.13 and Remark 6.11.14 are not in Lean. The map has no nodes for these statements yet.
 
 ### Notes and references
 

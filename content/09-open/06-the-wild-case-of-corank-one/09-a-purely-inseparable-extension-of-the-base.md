@@ -72,7 +72,7 @@ So the extension of the base in this step of Temkin is already finite and purely
 
 Status: quoted. It is Theorem 2.6.5 of this handbook. The paper adds that c) holds for each $T$ with a) and b). A reader of the project who did not write this text compared the quote with the paper. The proof in the paper was not checked line by line.
 
-Lean: not proved. It enters Lean as the named hypothesis `Singularity.T3QuotedInputs.KnafKuhlmannTrivialBase` (tamnd/singularity-lean#849), as for Theorem 7.4.14.
+Lean: not proved without a named hypothesis. It enters Lean as the named hypothesis `Singularity.T3QuotedInputs.KnafKuhlmannTrivialBase` (tamnd/singularity-lean#849), as for Theorem 7.4.14. As there, `Singularity.T3KnafKuhlmannFromStability.knafKuhlmannTrivialBase_of_abhyankarDefectless` (tamnd/singularity-lean#974) proves it from the named hypothesis `AbhyankarDefectless`, which is proved for a valuation of rank one (tamnd/singularity-lean#993). The case of higher rank stays the named hypothesis `AbhyankarDefectlessHigherRank`.
 
 The text after Theorem 2.6.5 says: "If the residue field is algebraically closed, then the absolute inertia field of $K(T)$ is its henselization." We use the notions of a defectless field and of a valued function field without transcendence defect of Volume 5, Section 2.2. There a trivially valued field is defectless.
 
