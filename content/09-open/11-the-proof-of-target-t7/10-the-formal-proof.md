@@ -103,7 +103,7 @@ The first line takes all the data. Each name stands for one item of the list abo
 
 ### The table
 
-The table gives each numbered statement of Sections 11.1 to 11.9 and 11.11 to 11.22 and its Lean name on main. "Not in Lean" means that no Lean declaration states it. A "Prop" is a definition of a statement. It is a hypothesis of the theorems that use it, and it has no proof in Lean. The column "Remark" names the Lean form when it differs from the text. The Lean line of each statement in its section gives the details.
+The table gives each numbered statement of Sections 11.1 to 11.9 and 11.11 to 11.23 and its Lean name on main. "Not in Lean" means that no Lean declaration states it. A "Prop" is a definition of a statement. It is a hypothesis of the theorems that use it, and it has no proof in Lean. The column "Remark" names the Lean form when it differs from the text. The Lean line of each statement in its section gives the details.
 
 | Statement | Lean name on main | Remark |
 |---|---|---|
@@ -202,6 +202,7 @@ The table gives each numbered statement of Sections 11.1 to 11.9 and 11.11 to 11
 | 11.20.1 to 11.20.11 | not in Lean | The statement $\mathrm{MJ}(F, \nu)$, whose conclusion Theorem 11.20.6 gives for the field $M = F$, is the Prop `Singularity.MonomialJacobian`, and the log Jacobian ideal is `Singularity.derivationIdeal`. Lemma 11.20.2 uses Proposition 11.6.2, whose Lean form `Singularity.hasLocalUniformization_of_monomialJacobian` takes the full Prop `Singularity.MonomialJacobian` and the hypothesis `Singularity.localUniformization_inseparable`. |
 | 11.21.1 to 11.21.13 | not in Lean | The statement $\mathrm{MJ}(F, \nu)$, whose conclusion Theorem 11.21.9 and Corollaries 11.21.10 and 11.21.11 give for some subfields $M$, is the Prop `Singularity.MonomialJacobian`, and the log Jacobian ideal is `Singularity.derivationIdeal`. |
 | 11.22.1 to 11.22.15 | not in Lean | The statement $\mathrm{MJ}(F, \nu)$, whose conclusion Theorem 11.22.5 gives for the field $M = F$ and Theorem 11.22.11 and Corollary 11.22.12 give for some subfields $M$, is the Prop `Singularity.MonomialJacobian`, and the log Jacobian ideal is `Singularity.derivationIdeal`. |
+| 11.23.1 to 11.23.12 | not in Lean | The statement $\mathrm{MJ}(F, \nu)$, whose conclusion Theorem 11.23.3 and Theorem 11.23.7 give for some subfields $M$, is the Prop `Singularity.MonomialJacobian`, and the log Jacobian ideal is `Singularity.derivationIdeal`. |
 
 ### The Lean assembly of Target T7
 
