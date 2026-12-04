@@ -111,6 +111,8 @@ Status: open. This statement is not in Lean.
 
 Section 11.31 shows that M goes up along the ramified steps and the Galois steps of an order prime to $p$ in each corank, and it reduces K3 for $\Gamma \cong \mathbb{Z}^2$ to T5-R and the statement GR(2) of Definition 11.31.9, given the claims Proposition 9.3.2 and Proposition 3.45.10 (Theorem 11.31.12 and Problem 11.31.13). GR(2) is open, so this gives no new case of K3.
 
+Section 11.34 treats Problem 11.31.13, part 2, the Artin-Schreier defect steps over a T5 field with $m = 2$. With no hypothesis, it gives a full good ring of corank $2$ when a representative of the step is a generator of the field (Corollary 11.34.4), or a parameter of a full good ring of the base up to a factor $\mu^p$ (Theorem 11.34.3). It gives one when a representative lies in a subfield of corank $1$ and M holds for the step of corank $1$ (Proposition 11.34.5), and, given T5-M(2), for two more forms of the field (Propositions 11.34.6 and 11.34.7). Problem 11.34.10 states the rest, and Problem 11.31.13 stays open. It gives no new case of K3.
+
 What is missing. A method for the pairs of transcendence defect $s \ge 2$ with a value group $\mathbb{Z}^2$ and a finite distance, and for the pairs whose value group is not finitely generated with $r \le 2$. The form M of this chapter does not apply here: Definition 3.50.1 and Proposition 3.50.7 need $s = 1$.
 
 What is known.
