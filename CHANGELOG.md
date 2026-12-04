@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.13.13] - 2026-12-04
+
 ### Added
 
 - Volume 9, Section 9.5: towers of affine isoclinic moves, for point 1 of Remark 9.5.34 and box G8 of Target T5 (#724). Proposition 9.5.35 allows a constant at each move. If the coefficients lie in $K_0$ with values at least $\beta > 0$ and each constant lies within $\beta$ of an element of $k$, an infinite tower converges to $K_0$. Corollary 9.5.36 shows that such a tower stops if it starts at $t_1 - c$ with $\lambda_1 < \infty$, or at $t_2 - c$ with $\lambda_2 < \infty$. Remark 9.5.37 states what stays open. Box G8 stays open.
@@ -11,6 +13,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 ### Changed
 
 - Volume 9, Section 9.5: the Lean lines of Proposition 9.5.35 and Corollary 9.5.36 (tamnd/singularity-lean#980).
+
 ## [0.13.12] - 2026-12-04
 
 ### Added
