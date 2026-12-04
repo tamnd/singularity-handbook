@@ -200,6 +200,7 @@ The table gives each numbered statement of Sections 11.1 to 11.9 and 11.11 to 11
 | 11.18.1 to 11.18.11 | not in Lean | Theorem 12.5.4, which Theorem 11.18.7 uses, is `Singularity.Algebra.exists_quadraticTransform_chain`. The log Jacobian ideal, which Corollary 11.18.8 uses, is `Singularity.derivationIdeal`. |
 | 11.19.1 to 11.19.15 | not in Lean | The log Jacobian ideal, which Theorem 11.19.7 uses, is `Singularity.derivationIdeal`. The statement $\mathrm{MJ}(F, \nu)$, whose conclusion Theorem 11.19.7, part 3, and Proposition 11.19.12 give in special cases, is the Prop `Singularity.MonomialJacobian`. |
 | 11.20.1 to 11.20.11 | not in Lean | The statement $\mathrm{MJ}(F, \nu)$, whose conclusion Theorem 11.20.6 gives for the field $M = F$, is the Prop `Singularity.MonomialJacobian`, and the log Jacobian ideal is `Singularity.derivationIdeal`. Lemma 11.20.2 uses Proposition 11.6.2, whose Lean form `Singularity.hasLocalUniformization_of_monomialJacobian` takes the full Prop `Singularity.MonomialJacobian` and the hypothesis `Singularity.localUniformization_inseparable`. |
+| 11.21.1 to 11.21.13 | not in Lean | The statement $\mathrm{MJ}(F, \nu)$, whose conclusion Theorem 11.21.9 and Corollaries 11.21.10 and 11.21.11 give for some subfields $M$, is the Prop `Singularity.MonomialJacobian`, and the log Jacobian ideal is `Singularity.derivationIdeal`. |
 
 ### The Lean assembly of Target T7
 
