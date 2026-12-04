@@ -1,0 +1,504 @@
+---
+title: Finite sets of valuations
+nodes: [SG000000BQ, SG000000C6, SG000000C9, SG000000CG]
+sources: [KK05, Kuh10, Abh56, Har, Mat, Stacks, ZS2, Liu, BH, Ful93, KKMS]
+status: drafted
+drafted_by: writer
+reviewed_by: []
+---
+## Finite sets of valuations
+
+The kernel K2 asks for the condition (A$^{\rm w}$) for all the valuations of the set $N$ of $\mathrm{Fund}_4$ (Conjecture 12.1.10). The set $N$ is infinite. This section studies the finite form $\mathrm{Fund}_4(N_0)$ for a finite set $N_0$ of valuations (item 5 of the list at the start of Section 12.7). The finite form is the open core of K2 that we can attack with the methods of valuation theory. Proposition 12.7.18 proves it when all the members of $N_0$ are divisorial, and Remark 3.67.17, part 3(b), proves it for one valuation with local uniformization. Section 3.67, open item 6, asks for the other cases.
+
+The section has five parts. First, we show that $\mathrm{Fund}_4(N_0)$ is a problem of simultaneous local uniformization of $N_0$ over one model, the normalized join of the pair (Proposition 12.18.2 and Theorem 12.18.5). Then the mixed case of two valuations is the whole case (Corollary 12.18.6). Second, we prove that coarsenings and divisorial valuations can be added to a set for free (Propositions 12.18.8 and 12.18.9), and we show where the argument for one valuation stops (Lemmas 12.18.10 and 12.18.11 and Example 12.18.12). We introduce a relative form $\mathrm{LU}^{\rm reg}$ of local uniformization, and we show that it gives the finite form for all finite sets (Theorem 12.18.15). Third, we read the chain criterion for two valuations (Proposition 12.18.18), and we prove relative strong factorization when it is a direct factorization (Proposition 12.18.19). Fourth, we prove the finite form for finitely many valuations of rank 1 and rational rank 4, with no condition on the value groups (Theorem 12.18.27). The proof has a toric step, an étale step and a descent step. Fifth, we state the open core (Problems 12.18.30 and 12.18.31 and Conjecture 12.18.32).
+
+### Conventions
+
+In this section $k$ is an algebraically closed field of any characteristic, and $K/k$ is a function field of transcendence degree 4. A *model* of $K/k$ is as in Definition 12.2.1, and a valuation of $K/k$ is a valuation of $K$ that is trivial on $k$. We write $\mathcal{O}_\nu$, $\mathfrak{m}_\nu$ and $\kappa(\nu)$ for the ring, the maximal ideal and the residue field of $\nu$, and $c_X(\nu)$ for the center of $\nu$ on a model $X$ (Definition 12.2.2). A valuation has at most one center on a model (Proposition 12.2.5), it has a center on each proper model, and a birational morphism maps centers to centers (Proposition 12.2.8). For an affine model $A$ and a valuation $\nu$ with $A \subseteq \mathcal{O}_\nu$ we write $P_\nu = \mathfrak{m}_\nu \cap A$. This is the center of $\nu$ on $\operatorname{Spec} A$, and $A_{P_\nu} \subseteq \mathcal{O}_\nu$ (Lemma 12.2.3).
+
+For normal projective models $V_0$ and $V_1$ we write $N(V_0, V_1)$ for the set of the valuations of $K/k$ whose center on $V_0$ or on $V_1$ is a regular point. This is the largest set $N$ of Definition 12.6.1. For a finite set $N_0 \subseteq N(V_0, V_1)$, $\mathrm{Fund}_4(N_0)$ for the pair $(V_0, V_1)$ is the statement of item 5 of the list at the start of Section 12.7.
+
+The normalization of a model is finite over it [Har, Chapter I, Theorem 3.9A]. So the normalization of a projective model is a normal projective model. A morphism $f \colon W \to M$ from a projective $k$-scheme $W$ to a separated $k$-scheme $M$ of finite type is projective: it is the closed immersion of the graph $W \to W \times_k M$, followed by the projection $W \times_k M \to M$, and $W \times_k M$ is closed in $\mathbb{P}^r_M$. We use this fact without comment.
+
+Most of the proofs never use that $k$ is algebraically closed or that the transcendence degree is 4. We say so in the remarks. Lemma 12.18.3 and Lemma 12.18.25 use that $k$ is infinite, and Lemmas 12.18.24 and 12.18.26 use that $\kappa(\nu) = k$ for the valuations there.
+
+### Three forms of the finite problem
+
+**Definition 12.18.1 (simultaneous local uniformization).** Let $N_0$ be a finite set of valuations of $K/k$.
+
+1. The *normalized join* of normal projective models $X_1, \dots, X_m$ is the normalization of the closure of the image of $\operatorname{Spec} K$ in $X_1 \times_k \dots \times_k X_m$. It is a normal projective model, and it has birational morphisms to each $X_i$ (Definition 12.2.18 and Proposition 12.2.19, applied $m - 1$ times).
+2. Let $M$ be a normal projective model. $\mathrm{Sim}(N_0; M)$ is the statement: there is a projective birational morphism $f \colon W \to M$, with $W$ a normal projective model, such that $c_W(\nu)$ is a regular point for each $\nu \in N_0$.
+3. $\mathrm{Sim}(N_0)$ is the statement: $\mathrm{Sim}(N_0; M)$ holds for each normal projective model $M$.
+4. $\mathrm{SimLU}(N_0)$ is the statement: for each finite set $S \subseteq \bigcap_{\nu \in N_0} \mathcal{O}_\nu$ there is an affine model $A$ of $K/k$ with $S \subseteq A \subseteq \bigcap_{\nu \in N_0} \mathcal{O}_\nu$ such that $A_{P_\nu}$ is regular for each $\nu \in N_0$.
+
+For $N_0 = \{\nu\}$, $\mathrm{SimLU}(\{\nu\})$ is the affine form of local uniformization (Definition 12.1.3, part 2). By Lemma 12.1.4, part 3, it is equivalent to the plain form.
+
+Lean: none. In Lean, $\mathrm{Fund}_4(N_0)$ is `Singularity.T8FundamentalRoute.FundamentalOn`, for complete normal Zariski models, and the affine form for one valuation is `Singularity.HasLocalUniformization`.
+
+Status: definition.
+
+**Proposition 12.18.2 (the finite problem sees only the join).** Let $V_0$ and $V_1$ be normal projective models, let $M$ be their normalized join, and let $N_0 \subseteq N(V_0, V_1)$ be finite. Then $\mathrm{Fund}_4(N_0)$ holds for $(V_0, V_1)$ if and only if $\mathrm{Sim}(N_0; M)$ holds.
+
+Lean: none. The normalized join of two projective Zariski models is projective by `Singularity.T8ProjectiveModels.isProjectiveNormal_normalization_join`.
+
+Status: proved here.
+
+*Proof.* If $W \to M$ is as in $\mathrm{Sim}(N_0; M)$, then the composites $W \to M \to V_i$ are birational morphisms, so $W$ satisfies $\mathrm{Fund}_4(N_0)$. Conversely, let $W$ be a normal projective model with birational morphisms $g_i \colon W \to V_i$, such that each $\nu \in N_0$ has a regular center on $W$. The morphism $(g_0, g_1) \colon W \to V_0 \times_k V_1$ maps the generic point of $W$ to the image $\xi$ of $\operatorname{Spec} K$. Let $J$ be the closure of $\xi$ with the reduced structure. The preimage of $J$ is closed and contains the generic point of $W$, so it is all of $W$. The scheme $W$ is reduced, so $(g_0, g_1)$ factors through $J$. The morphism $W \to J$ is dominant, and $W$ is normal and integral, so it factors through the normalization $M$ of $J$ [Har, Chapter II, Exercise 3.8]. The morphism $W \to M$ is birational, and it is projective. So $\mathrm{Sim}(N_0; M)$ holds. $\square$
+
+So $\mathrm{Fund}_4(N_0)$ does not use that the members of $N_0$ are regular on $V_0$ or on $V_1$. It is the problem of simultaneous local uniformization of $N_0$ over the one model $M$.
+
+**Lemma 12.18.3 (a common affine chart).** Let $X$ be a projective scheme over an infinite field $k$, let $U \subseteq X$ be open, and let $x_1, \dots, x_n \in U$ be points, not necessarily closed. Then there is an affine open set $U' \subseteq U$ that contains $x_1, \dots, x_n$.
+
+Lean: none.
+
+Status: proved here. It is also [Liu, Proposition 3.3.36], by homogeneous prime avoidance [BH, Lemma 1.5.10].
+
+*Proof.* Write $X = \operatorname{Proj} R$ with $R = k[T_0, \dots, T_r]/I$, and let $R_+$ be the irrelevant ideal. Let $J \subseteq R$ be a homogeneous ideal with $V_+(J) = X \setminus U$. The point $x_i$ is a homogeneous prime $\mathfrak{p}_i$ with $R_+ \not\subseteq \mathfrak{p}_i$, and $x_i \in U$ means $J \not\subseteq \mathfrak{p}_i$. Choose homogeneous elements $a_i \in J \setminus \mathfrak{p}_i$ and $s_i \in R_+ \setminus \mathfrak{p}_i$. Then $g_i = a_i s_i$ is homogeneous of positive degree, it lies in $J$, and it is not in $\mathfrak{p}_i$, because $\mathfrak{p}_i$ is prime. Let $D$ be a common multiple of the degrees of the $g_i$. Then $g_i^{D / \deg g_i}$ lies in the degree $D$ part $J_D$ and not in $\mathfrak{p}_i$. So each $J_D \cap \mathfrak{p}_i$ is a proper subspace of the finite dimensional $k$-vector space $J_D$. A vector space over an infinite field is not a finite union of proper subspaces. So there is $f \in J_D$ with $f \notin \mathfrak{p}_i$ for each $i$. Then $U' = D_+(f)$ is affine, it contains each $x_i$, and it lies in $U$, because $V_+(J) \subseteq V_+(f)$. $\square$
+
+**Lemma 12.18.4 (adjoining elements).** Let $A$ be an affine model of $K/k$, let $N_0$ be a finite set of valuations with $A \subseteq \mathcal{O}_\nu$ for each $\nu \in N_0$, and let $Z \subseteq \bigcap_{\nu \in N_0} A_{P_\nu}$ be finite. Put $A' = A[Z]$ and $P'_\nu = \mathfrak{m}_\nu \cap A'$. Then $A'$ is an affine model, $A' \subseteq \bigcap_{\nu \in N_0} \mathcal{O}_\nu$, and $A'_{P'_\nu} = A_{P_\nu}$ for each $\nu \in N_0$.
+
+Lean: none.
+
+Status: proved here.
+
+*Proof.* The ring $A'$ is a finitely generated $k$-algebra with $A \subseteq A' \subseteq K$, so it is an affine model. Fix $\nu \in N_0$. Then $A \subseteq A' \subseteq A_{P_\nu} \subseteq \mathcal{O}_\nu$. So $A_{P_\nu} \subseteq A'_{P'_\nu}$, because $A \setminus P_\nu \subseteq A' \setminus P'_\nu$. Conversely, let $s \in A' \setminus P'_\nu$. Then $s \in A_{P_\nu}$ and $s \notin \mathfrak{m}_\nu$. The ring $\mathcal{O}_\nu$ dominates $A_{P_\nu}$, so $\mathfrak{m}_\nu \cap A_{P_\nu} = P_\nu A_{P_\nu}$, and $s$ is a unit of $A_{P_\nu}$. So $A'_{P'_\nu} \subseteq A_{P_\nu}$. $\square$
+
+**Theorem 12.18.5 (three forms of the finite problem).** Let $N_0$ be a finite set of valuations of $K/k$. These statements are equivalent.
+
+1. $\mathrm{SimLU}(N_0)$.
+2. $\mathrm{Sim}(N_0)$.
+3. Each $\nu \in N_0$ has local uniformization, and $\mathrm{Fund}_4(N'_0)$ holds for each pair $(V_0, V_1)$ of normal projective models and each $N'_0 \subseteq N_0$ with $N'_0 \subseteq N(V_0, V_1)$.
+
+Lean: none.
+
+Status: proved here.
+
+*Proof.* (1 implies 2.) Let $M$ be a normal projective model. By Lemma 12.18.3 there is an affine open set $\operatorname{Spec} C \subseteq M$ that contains $c_M(\nu)$ for each $\nu \in N_0$. Then $C \subseteq \mathcal{O}_{M, c_M(\nu)} \subseteq \mathcal{O}_\nu$ for each $\nu$. Let $S$ be a finite set of generators of the $k$-algebra $C$, and let $A$ be as in $\mathrm{SimLU}(N_0)$ for $S$. Then $C \subseteq A$. Write $A = k[a_1, \dots, a_m]$, and let $\bar Z \subseteq \mathbb{P}^m_k$ be the closure of the image of $\operatorname{Spec} K$ under the point $(1 : a_1 : \dots : a_m)$. Then $\bar Z \cap \{x_0 \ne 0\} = \operatorname{Spec} A$. Let $X'$ be the join of $M$ and $\bar Z$ (Definition 12.2.18), and let $W$ be the normalization of $X'$. The projection $X' \to M$ is projective (Proposition 12.2.19, part 3), so $W \to M$ is projective and birational. Let $\nu \in N_0$. The center $y'$ of $\nu$ on $X'$ maps to $c_M(\nu) \in \operatorname{Spec} C$ and to the center of $\nu$ on $\bar Z$, which lies in $\operatorname{Spec} A$, because $A \subseteq \mathcal{O}_\nu$. So $y'$ lies in the open set $X' \cap (\operatorname{Spec} C \times_k \operatorname{Spec} A)$. By Proposition 12.2.19, part 2, this open set is $\operatorname{Spec}(CA) = \operatorname{Spec} A$. So $\mathcal{O}_{X', y'} = A_{P_\nu}$. This ring is regular, so it is a normal domain. The local rings of $W$ over $y'$ are the localizations of the integral closure of $A_{P_\nu}$, which is $A_{P_\nu}$. So exactly one point of $W$ lies over $y'$, and its local ring is $A_{P_\nu}$. This point is $c_W(\nu)$, and it is regular.
+
+(2 implies 1.) Let $S \subseteq D = \bigcap_{\nu \in N_0} \mathcal{O}_\nu$ be finite. Keep only the members of $N_0$ whose rings are minimal for inclusion, and keep one member for each such ring. This does not change $D$. Then $D$ is a semilocal ring whose localizations at its maximal ideals are the rings $\mathcal{O}_\nu$ [Mat, Theorem 12.2]. So the fraction field of $D$ is $K$. Choose generators $t_1, \dots, t_r$ of the field $K$ over $k$, and write $t_i = a_i / b_i$ with $a_i, b_i \in D$. Then $B = k[S, a_1, b_1, \dots, a_r, b_r] \subseteq D$ is an affine model. Let $M$ be the normalization of the closure of $\operatorname{Spec} B$ in a projective space, as in the first part. The preimage of $\operatorname{Spec} B$ in $M$ is $\operatorname{Spec} B'$, where $B'$ is the integral closure of $B$. Valuation rings are integrally closed, so $B' \subseteq D$, and each $\nu \in N_0$ has its center in $\operatorname{Spec} B'$ (Lemma 12.2.3). Let $f \colon W \to M$ be as in $\mathrm{Sim}(N_0; M)$. The centers $c_W(\nu)$ lie in $f^{-1}(\operatorname{Spec} B')$. By Lemma 12.18.3 there is an affine open set $\operatorname{Spec} A \subseteq f^{-1}(\operatorname{Spec} B')$ that contains them. The morphism $\operatorname{Spec} A \to \operatorname{Spec} B'$ is birational, so $B' \subseteq A$ inside $K$. The centers lie in $\operatorname{Spec} A$, so $A \subseteq \mathcal{O}_\nu$, and $A_{P_\nu} = \mathcal{O}_{W, c_W(\nu)}$ is regular. So $S \subseteq B \subseteq A \subseteq D$, as required.
+
+(2 implies 3.) $\mathrm{Sim}(N_0)$ gives $\mathrm{Sim}(\{\nu\})$ for each $\nu \in N_0$, with the same $W$. The proof of (2 implies 1) for $\{\nu\}$ gives $\mathrm{SimLU}(\{\nu\})$, which is the affine form of local uniformization. By Lemma 12.1.4, part 3, $\nu$ has local uniformization. For $\mathrm{Fund}_4(N'_0)$, apply $\mathrm{Sim}(N_0)$ to the normalized join $M$ of $V_0$ and $V_1$. The model $W$ makes each member of $N'_0$ regular, and Proposition 12.18.2 gives $\mathrm{Fund}_4(N'_0)$.
+
+(3 implies 2.) We use induction on the number of elements of $N_0$. Statement 3 for $N_0$ gives statement 3 for each subset. For $N_0 = \{\nu\}$, the affine form of local uniformization is $\mathrm{SimLU}(\{\nu\})$, and (1 implies 2) gives $\mathrm{Sim}(\{\nu\})$. Let $N_0 = N''_0 \cup \{\nu\}$ with $\nu \notin N''_0$, and let $M$ be given. By induction there is $W' \to M$ such that each member of $N''_0$ has a regular center on $W'$. By the case of one valuation there is $W'' \to M$ such that $\nu$ has a regular center on $W''$. Then $N_0 \subseteq N(W', W'')$, and $\mathrm{Fund}_4(N_0)$ for the pair $(W', W'')$ gives a normal projective model $W$ with a birational morphism $W \to W'$. The composite $W \to W' \to M$ is projective and birational. $\square$
+
+For two valuations we can say more.
+
+**Corollary 12.18.6 (the mixed case is the whole case).** Let $\nu_1$ and $\nu_2$ be valuations of $K/k$ with local uniformization. Then $\mathrm{Sim}(\{\nu_1, \nu_2\})$ holds if and only if $\mathrm{Fund}_4(\{\nu_1, \nu_2\})$ holds for each pair $(V_0, V_1)$ of normal projective models such that $c_{V_0}(\nu_1)$ and $c_{V_1}(\nu_2)$ are regular and $c_{V_1}(\nu_1)$ and $c_{V_0}(\nu_2)$ are singular.
+
+Lean: none.
+
+Status: proved here.
+
+*Proof.* "Only if" is Theorem 12.18.5. For "if", let $M$ be given. By Theorem 12.18.5 for one valuation there are $W' \to M$ and $W'' \to M$ such that $c_{W'}(\nu_1)$ and $c_{W''}(\nu_2)$ are regular. If $c_{W''}(\nu_1)$ is regular, take $W = W''$. If $c_{W'}(\nu_2)$ is regular, take $W = W'$. Otherwise $(W', W'')$ is a mixed pair, and $\mathrm{Fund}_4(\{\nu_1, \nu_2\})$ gives $W$ over $W'$, hence over $M$. $\square$
+
+### What is known, and two rules of absorption
+
+Volume 5, Theorem 2.2.1, gives local uniformization for each Abhyankar valuation [KK05]. For finite sets of Abhyankar valuations, an unpublished preprint of Knaf and Kuhlmann [KK03, Theorem 1.4] states a simultaneous form. It is not in the published paper [KK05], which has Sections 1 to 5 only. We cite it with a caveat.
+
+**Corollary 12.18.7 (Abhyankar valuations with isomorphic value groups, after [KK03]).** Let $N_0$ be a finite set of Abhyankar valuations of $K/k$ whose value groups are pairwise isomorphic as ordered groups. Assume [KK03, Theorem 1.4]. Then $\mathrm{SimLU}(N_0)$ and $\mathrm{Sim}(N_0)$ hold. So $\mathrm{Fund}_4(N'_0)$ holds for each pair $(V_0, V_1)$ and each $N'_0 \subseteq N_0 \cap N(V_0, V_1)$.
+
+Lean: none.
+
+Status: the deduction is proved here. The input [KK03, Theorem 1.4] is a theorem of the unpublished preprint arXiv:math/0304159v1 of Knaf and Kuhlmann. It is not a published theorem. Its proof in the preprint has an unjustified step in Lemma 6.2: for dependent valuations, the compatibility condition of the approximation theorem is not justified. The value part of that step can be repaired. The residue part, for residue transcendence degree $\tau > 0$, has not been checked. So this corollary is conditional.
+
+*Proof.* Apply [KK03, Theorem 1.4] to the function field $K/k$ with $R = k$ and the places of the members of $N_0$. We check its hypotheses. The common restriction to $k$ is trivial, and a trivially valued field is defectless. Each residue field is separable over $k$, because $k$ is perfect. The isomorphisms of the value groups exist by assumption, and the condition that they are the identity on the value group of $k$ is empty, because this group is $0$. Each value group is torsion free over the value group $0$ of $k$. The ring $R = k$ is a regular local ring of dimension 0. For a finite set $Z \subseteq \bigcap_{\nu \in N_0} \mathcal{O}_\nu$ the theorem gives an affine model $A$ such that each $\nu \in N_0$ has a regular center $P_\nu$ on $\operatorname{Spec} A$, with $Z \subseteq A_{P_\nu}$ for each $\nu$. It does not say that $Z \subseteq A$. Lemma 12.18.4 gives $A' = A[Z]$ with $Z \subseteq A' \subseteq \bigcap_\nu \mathcal{O}_\nu$ and $A'_{P'_\nu} = A_{P_\nu}$ regular. This is $\mathrm{SimLU}(N_0)$. Theorem 12.18.5 gives the rest. $\square$
+
+All divisorial valuations have the value group $\mathbb{Z}$, so Corollary 12.18.7 contains Proposition 12.7.18 in dimension 4, but Proposition 12.7.18 has a proof that does not use the preprint. Two valuations of rank 1 and rational rank $r \ge 2$ satisfy the hypothesis exactly when their value groups, as subgroups of $\mathbb{R}$, differ by a positive real factor, because an isomorphism of ordered subgroups of $\mathbb{R}$ is a multiplication by a positive real number. So $\mathbb{Z} + \mathbb{Z}\sqrt2 + \mathbb{Z}\sqrt3 + \mathbb{Z}\sqrt5$ and $\mathbb{Z} + \mathbb{Z}\sqrt6 + \mathbb{Z}\sqrt7 + \mathbb{Z}\sqrt{11}$ are not covered. Theorem 12.18.27 below covers them, with a proof that does not use the preprint.
+
+**Proposition 12.18.8 (coarsenings are free).** Let $\nu$ and $\omega$ be valuations of $K/k$ with $\mathcal{O}_\nu \subseteq \mathcal{O}_\omega$. Let $X$ be a model on which $\nu$ has a center $x$, and let $\mathfrak{q} = \mathfrak{m}_\omega \cap \mathcal{O}_{X,x}$. Then the center of $\omega$ on $X$ is the generization $y$ of $x$ that corresponds to $\mathfrak{q}$, and $\mathcal{O}_{X,y} = (\mathcal{O}_{X,x})_{\mathfrak{q}}$. If $x$ is regular, then $y$ is regular. So, if $\nu \in N_0$, then $\mathrm{Sim}(N_0 \cup \{\omega\}) \iff \mathrm{Sim}(N_0)$ and $\mathrm{SimLU}(N_0 \cup \{\omega\}) \iff \mathrm{SimLU}(N_0)$.
+
+Lean: none.
+
+Status: proved here.
+
+*Proof.* We have $\mathfrak{m}_\omega \subseteq \mathfrak{m}_\nu$: if $a \in \mathfrak{m}_\omega$ is nonzero, then $a^{-1} \notin \mathcal{O}_\omega$, so $a^{-1} \notin \mathcal{O}_\nu$, so $a \in \mathfrak{m}_\nu$. So $\mathfrak{q} \subseteq \mathfrak{m}_\nu \cap \mathcal{O}_{X,x}$, which is the maximal ideal of $\mathcal{O}_{X,x}$. So $\mathfrak{q}$ is a prime of $\mathcal{O}_{X,x}$, and it corresponds to a generization $y$ of $x$ with $\mathcal{O}_{X,y} = (\mathcal{O}_{X,x})_{\mathfrak{q}}$. The elements of $\mathcal{O}_{X,x} \setminus \mathfrak{q}$ lie in $\mathcal{O}_\omega \setminus \mathfrak{m}_\omega$, so they are units of $\mathcal{O}_\omega$. So $\mathcal{O}_{X,y} \subseteq \mathcal{O}_\omega$, and $\mathfrak{m}_\omega \cap \mathcal{O}_{X,y} = \mathfrak{q}\, \mathcal{O}_{X,y}$. So $\mathcal{O}_\omega$ dominates $\mathcal{O}_{X,y}$, and $y$ is the center of $\omega$ (Proposition 12.2.5). A localization of a regular local ring is regular [Mat, Theorem 19.3]. This gives the claim for $\mathrm{Sim}$. For $\mathrm{SimLU}$, note that $\bigcap_{N_0 \cup \{\omega\}} \mathcal{O} = \bigcap_{N_0} \mathcal{O}$. If $A$ works for $N_0$, then $A \subseteq \mathcal{O}_\nu \subseteq \mathcal{O}_\omega$, and $A_{P_\omega}$ is a localization of $A_{P_\nu}$, because $P_\omega \subseteq P_\nu$. So $A$ works for $N_0 \cup \{\omega\}$. $\square$
+
+**Proposition 12.18.9 (divisorial valuations are free).** Let $d$ be a divisorial valuation of $K/k$, and let $N_0$ be a finite set of valuations. Then $\mathrm{Sim}(N_0)$ implies $\mathrm{Sim}(N_0 \cup \{d\})$. In particular $\mathrm{Sim}(\{\nu, d\})$ holds for each valuation $\nu$ with local uniformization.
+
+Lean: none. For sets of divisorial valuations, compare `Singularity.T8FundamentalRoute.fundamentalOn_of_divisorial` (Proposition 12.7.18).
+
+Status: proved here.
+
+*Proof.* There is a normal projective model $X_d$ on which the center $x$ of $d$ has codimension 1 [ZS2, Chapter VI, Section 14], as in the proof of Proposition 12.7.18. The ring $\mathcal{O}_{X_d, x}$ is a normal local domain of dimension 1, so it is a discrete valuation ring, and $\mathcal{O}_d$ dominates it. So $\mathcal{O}_{X_d, x} = \mathcal{O}_d$. Let $M$ be a normal projective model, and let $M'$ be the normalized join of $M$ and $X_d$. $\mathrm{Sim}(N_0; M')$ gives $W \to M' \to M$, such that each member of $N_0$ has a regular center on $W$. The center $y$ of $d$ on $W$ maps to $x$. So $\mathcal{O}_d = \mathcal{O}_{X_d, x} \subseteq \mathcal{O}_{W, y} \subseteq \mathcal{O}_d$, and $\mathcal{O}_{W,y} = \mathcal{O}_d$ is regular. The last claim follows, because $\mathrm{Sim}(\{\nu\})$ holds by Theorem 12.18.5 and Lemma 12.1.4, part 3. $\square$
+
+### Where the argument for one valuation stops
+
+Remark 3.67.17, part 3(b), proves $\mathrm{Fund}_4(\{\nu\})$ for one valuation $\nu$ with local uniformization. Can two such modifications be glued? They can if each one is an isomorphism near the center of the other valuation.
+
+**Lemma 12.18.10 (separation).** Let $M$ be a normal projective model, let $\nu_1$ and $\nu_2$ be valuations, and let $f_i \colon W_i \to M$ be projective birational morphisms, with $W_i$ a normal projective model and $c_{W_i}(\nu_i)$ regular. Assume that $f_2$ is an isomorphism over an open neighbourhood $U_1$ of $c_M(\nu_1)$, and $f_1$ is an isomorphism over an open neighbourhood $U_2$ of $c_M(\nu_2)$. Let $W$ be the normalization of the closure of the image of $\operatorname{Spec} K$ in $W_1 \times_M W_2$. Then $W \to M$ is projective and birational, and $c_W(\nu_1)$ and $c_W(\nu_2)$ are regular.
+
+Lean: none.
+
+Status: proved here.
+
+*Proof.* Over $U_1$, the scheme $W_1 \times_M W_2$ is $f_1^{-1}(U_1) \times_{U_1} f_2^{-1}(U_1) \cong f_1^{-1}(U_1)$, which is integral and normal. So over $U_1$ the closure of the image of $\operatorname{Spec} K$ is $f_1^{-1}(U_1)$, and the normalization does not change it. The center of $\nu_1$ on $W$ lies over $c_M(\nu_1) \in U_1$, so under this isomorphism it is the point $c_{W_1}(\nu_1)$, which is regular. The same argument over $U_2$ works for $\nu_2$. The morphism $W_1 \times_M W_2 \to M$ is projective, as a base change followed by a projective morphism, so $W \to M$ is projective. $\square$
+
+**Lemma 12.18.11 (one center specializes the other).** Let $M$ be a model, let $x_1, x_2 \in M$ with $x_2 \in \overline{\{x_1\}}$ and $x_1 \in \mathrm{Sing}\, M$, and let $\nu_1$ have the center $x_1$. Then no proper birational morphism $f \colon W \to M$ with $c_W(\nu_1)$ regular is an isomorphism over a neighbourhood of $x_2$.
+
+Lean: none.
+
+Status: proved here.
+
+*Proof.* Each open set that contains $x_2$ contains its generization $x_1$. If $f$ were an isomorphism over such a set, then $\mathcal{O}_{W, c_W(\nu_1)} \cong \mathcal{O}_{M, x_1}$, and this ring is not regular. $\square$
+
+So when the more general center is singular, Lemma 12.18.10 never applies. The next example shows that the obstruction also appears for two distinct closed points.
+
+**Example 12.18.12 (two closed centers with a common coarsening).** Let $X = \operatorname{Spec} k[x, y, z, w, t]/(xy - zw)$. We check four facts.
+
+1. $X$ is a normal 4-fold, and its singular locus is the line $C = \{x = y = z = w = 0\}$. Indeed $X$ is a hypersurface, and it is singular exactly where the partial derivatives $y$, $x$, $-w$, $-z$ vanish. This holds in each characteristic. A hypersurface is Cohen-Macaulay, and the singular locus has codimension 3, so $X$ is normal by the criterion of Serre.
+2. Let $Q = \operatorname{Spec} k[x, y, z, w]/(xy - zw)$, so $X = Q \times_k \mathbb{A}^1_t$. The blowup of $Q$ at its vertex is the total space of a line bundle over the smooth quadric surface $\mathbb{P}^1 \times \mathbb{P}^1$, so it is regular. Blowups commute with the flat base change $\mathbb{A}^1_t \to \operatorname{Spec} k$, so $Y = \operatorname{Bl}_C X$ is $\operatorname{Bl}_0 Q \times_k \mathbb{A}^1_t$, and it is regular. Its exceptional divisor is $E \cong \mathbb{P}^1 \times \mathbb{P}^1 \times \mathbb{A}^1_t$, and it maps onto $C$. Let $\omega = \mathrm{ord}_E$. It is a divisorial valuation, and its center on $X$ is the generic point $\eta_C$ of $C$.
+3. For $i = 1, 2$, choose a closed point $e_i \in E$ over $t = i - 1$, and a valuation $\bar u_i$ of the function field $k(E)$ with the center $e_i$ on $E$. Let $\nu_i$ be the composite valuation with $\mathcal{O}_{\nu_i} = \{g \in \mathcal{O}_\omega : \bar g \in \mathcal{O}_{\bar u_i}\}$, where $\bar g$ is the residue of $g$ in $\kappa(\omega) = k(E)$. The center of $\nu_i$ on $Y$ is $e_i$. Indeed $\mathcal{O}_{Y, e_i} \subseteq \mathcal{O}_{Y, \eta_E} = \mathcal{O}_\omega$. For $g \in \mathcal{O}_{Y, e_i}$, the residue $\bar g$ lies in $\mathcal{O}_{E, e_i} \subseteq \mathcal{O}_{\bar u_i}$, so $g \in \mathcal{O}_{\nu_i}$. If $g$ lies in the maximal ideal of $\mathcal{O}_{Y, e_i}$, then either $g$ lies in the ideal of $E$, so $g \in \mathfrak{m}_\omega \subseteq \mathfrak{m}_{\nu_i}$, or $\bar g$ lies in the maximal ideal of $\mathcal{O}_{E, e_i}$, so $\bar g \in \mathfrak{m}_{\bar u_i}$ and $g \in \mathfrak{m}_{\nu_i}$. So $\mathcal{O}_{\nu_i}$ dominates $\mathcal{O}_{Y, e_i}$. So $c_X(\nu_1) = (0, 0, 0, 0, 0)$ and $c_X(\nu_2) = (0, 0, 0, 0, 1)$. These are distinct closed points of $C$, and neither specializes the other.
+4. Let $\bar X$ be the normalization of the closure of $X$ in $\mathbb{P}^5_k$. It is a normal projective model, and $X$ is open in it, because $X$ is normal. Lemma 12.18.10 never applies on $\bar X$. Let $f_1 \colon W_1 \to \bar X$ be proper and birational with $c_{W_1}(\nu_1)$ regular. Since $\mathcal{O}_{\nu_1} \subseteq \mathcal{O}_\omega$, Proposition 12.18.8 shows that $c_{W_1}(\omega)$ is regular. If $f_1$ were an isomorphism over a neighbourhood of $c_X(\nu_2)$, this neighbourhood would contain $\eta_C$, and $c_{W_1}(\omega)$ would have the singular local ring $\mathcal{O}_{X, \eta_C}$. The same holds with the roles of $\nu_1$ and $\nu_2$ exchanged.
+5. Still $\mathrm{Sim}(\{\nu_1, \nu_2\}; \bar X)$ holds. Let $W$ be the normalization of the blowup of $\bar X$ along the closure of $C$. Over $X$ it is $Y$, which is regular, hence normal. The centers of $\nu_1$ and $\nu_2$ lie over $X$. So $W \to \bar X$ is projective and birational, and both centers on $W$ are regular. So the example breaks the method of Lemma 12.18.10, not the statement.
+
+Lean: none.
+
+Status: proved here.
+
+If the $\bar u_i$ are divisorial, the $\nu_i$ have the value group $\mathbb{Z}^2$ with the lexicographic order. If the $\bar u_i$ have rank 1 and value groups that are not homothetic, the value groups of the $\nu_i$ are not isomorphic.
+
+### The relative form of local uniformization
+
+**Definition 12.18.13 ($\mathrm{LU}^{\rm reg}$).** A valuation $\nu$ of $K/k$ has $\mathrm{LU}^{\rm reg}$ if for each normal projective model $M$ there is a projective birational morphism $f \colon W \to M$, with $W$ a normal projective model, such that $c_W(\nu)$ is regular and $f^{-1}(\mathrm{Reg}\, M) \subseteq \mathrm{Reg}\, W$.
+
+Lean: none.
+
+Status: definition.
+
+**Proposition 12.18.14 (divisorial valuations have $\mathrm{LU}^{\rm reg}$).** Let $d$ be a divisorial valuation of $K/k$ and $M$ a normal projective model. Then $d$ has $\mathrm{LU}^{\rm reg}$. If $c_M(d)$ is a singular point of $M$, then more is true: there is a projective birational morphism $f \colon W \to M$, with $W$ a normal projective model, such that $\mathcal{O}_{W, c_W(d)} = \mathcal{O}_d$ and $f$ is an isomorphism over $\mathrm{Reg}\, M$.
+
+Lean: none.
+
+Status: proved here.
+
+*Proof.* If $c_M(d)$ is regular, then $W = M$ and the identity $f$ satisfy Definition 12.18.13. So assume that $c_M(d)$ is singular. Normalize $d$ so that its value group is $\mathbb{Z}$. As in the proof of Proposition 12.18.9, $\mathcal{O}_d$ is a local ring of an affine model, so $\mathcal{O}_d = B_{\mathfrak{p}}$ for an affine model $B = k[g_1, \dots, g_m]$ with $g_1, \dots, g_m \in \mathcal{O}_d$ and $\mathfrak{p} = \mathfrak{m}_d \cap B$.
+
+Put $X_0 = M$. Given $X_i$, let $x_i = c_{X_i}(d)$, $R_i = \mathcal{O}_{X_i, x_i}$, and let $Z_i$ be the closure of $x_i$ with the reduced structure. Put $X_{i+1} = \operatorname{Bl}_{Z_i} X_i$. Each $X_i$ is an integral projective scheme over $k$, and $X_{i+1} \to X_i$ is projective and birational. The center $x_{i+1}$ maps to $x_i$, so $R_i \subseteq R_{i+1} \subseteq \mathcal{O}_d$.
+
+For $g \in \mathcal{O}_d$ and $i \ge 0$, let $n_i(g)$ be the least value $d(b)$ over all ways to write $g = a/b$ with $a, b \in R_i$ and $b \ne 0$. Then $n_{i+1}(g) \le n_i(g)$, because $R_i \subseteq R_{i+1}$. If $n_i(g) = 0$, then $g = a/b$ with $b \notin \mathfrak{m}_d$. The ring $\mathcal{O}_d$ dominates $R_i$, so $b$ is a unit of $R_i$, and $g \in R_i$. Assume $n_i(g) > 0$, and write $g = a/b$ with $d(b) = n_i(g)$. Then $b$ and $a$ lie in $\mathfrak{m}_d \cap R_i$, the maximal ideal of $R_i$. The ideal of $Z_i$ in $R_i$ is this maximal ideal, so after the blowup it becomes principal: its extension to $R_{i+1}$ is $h R_{i+1}$ for some $h$ in the maximal ideal of $R_i$. Then $d(h) \ge 1$. Write $a = h a'$ and $b = h b'$ with $a', b' \in R_{i+1}$. Then $g = a'/b'$ and $d(b') = d(b) - d(h) < d(b)$. So $n_{i+1}(g) < n_i(g)$. The values $n_i(g)$ are nonnegative integers. So there is $N$ with $g_1, \dots, g_m \in R_N$. Then $B \subseteq R_N \subseteq \mathcal{O}_d$. An element of $B \setminus \mathfrak{p}$ lies in $R_N$ and not in $\mathfrak{m}_d$, so it is a unit of $R_N$. So $\mathcal{O}_d = B_{\mathfrak{p}} \subseteq R_N$, and $R_N = \mathcal{O}_d$.
+
+We show by induction that $X_i \to M$ is an isomorphism over $\mathrm{Reg}\, M$. The set $\mathrm{Sing}\, M$ is closed (Theorem 12.3.6). The center $x_i$ maps to $c_M(d) \in \mathrm{Sing}\, M$, so $Z_i$ maps into $\overline{\{c_M(d)\}} \subseteq \mathrm{Sing}\, M$. By induction, the preimage of $\mathrm{Reg}\, M$ in $X_i$ is isomorphic to $\mathrm{Reg}\, M$, and it does not meet $Z_i$. So the blowup is an isomorphism there.
+
+Let $W$ be the normalization of $X_N$. Over $\mathrm{Reg}\, M$ the scheme $X_N$ is regular, hence normal, so the normalization changes nothing there. So $f \colon W \to M$ is projective, birational, and an isomorphism over $\mathrm{Reg}\, M$. The center of $d$ on $W$ maps to $x_N$, so $\mathcal{O}_d = R_N \subseteq \mathcal{O}_{W, c_W(d)} \subseteq \mathcal{O}_d$. So $\mathcal{O}_{W, c_W(d)} = \mathcal{O}_d$, a discrete valuation ring, which is regular. In particular $f^{-1}(\mathrm{Reg}\, M) \subseteq \mathrm{Reg}\, W$, and $d$ has $\mathrm{LU}^{\rm reg}$. $\square$
+
+The proof does not use the lemma of Zariski on the blowups of the center of a divisorial valuation [ZS2, Chapter VI, Section 14]. It shows directly that the local ring of the center grows until it is $\mathcal{O}_d$. If $c_M(d)$ is regular, the same blowups still give $\mathcal{O}_{W, c_W(d)} = \mathcal{O}_d$, but they need not be isomorphisms over $\mathrm{Reg}\, M$: the blowup of a regular point is an example.
+
+**Theorem 12.18.15 (one valuation with LU and the others with $\mathrm{LU}^{\rm reg}$).** Let $N_0 = \{\nu_1, \dots, \nu_n\}$, where $\nu_1$ has local uniformization and $\nu_2, \dots, \nu_n$ have $\mathrm{LU}^{\rm reg}$. Then $\mathrm{Sim}(N_0)$ holds. So $\mathrm{Fund}_4(N'_0)$ holds for each pair $(V_0, V_1)$ and each $N'_0 \subseteq N_0 \cap N(V_0, V_1)$.
+
+Lean: none.
+
+Status: proved here.
+
+*Proof.* Let $M$ be given. By Theorem 12.18.5 for $\{\nu_1\}$ there is $W_1 \to M$ with $c_{W_1}(\nu_1)$ regular. For $j = 2, \dots, n$, let $f_j \colon W_j \to W_{j-1}$ be given by $\mathrm{LU}^{\rm reg}(\nu_j)$ on $W_{j-1}$. We show by induction on $j$ that $c_{W_j}(\nu_i)$ is regular for each $i \le j$. For $i = j$ this holds by the choice of $f_j$. For $i < j$, the point $c_{W_j}(\nu_i)$ maps to $c_{W_{j-1}}(\nu_i)$, which is regular by induction. So $c_{W_j}(\nu_i) \in f_j^{-1}(\mathrm{Reg}\, W_{j-1}) \subseteq \mathrm{Reg}\, W_j$. The composite $W_n \to M$ is projective and birational. Proposition 12.18.2 gives the last claim. $\square$
+
+With Proposition 12.18.14 this gives Proposition 12.18.9 again. It also shows where the difficulty is: in the relative statement $\mathrm{LU}^{\rm reg}$ for one valuation. For a normal projective model $M$ we write $N_M$ for the set of the valuations of $K/k$ with a regular center on $M$.
+
+**Proposition 12.18.16 ($\mathrm{Fund}_4$ gives $\mathrm{LU}^{\rm reg}$).** Let $M$ be a normal projective model and $\nu$ a valuation of $K/k$.
+
+1. Let $M_1$ be a normal projective model with $c_{M_1}(\nu)$ regular. If the conclusion of $\mathrm{Fund}_4$ holds for $(M, M_1, N(M, M_1))$, then $\mathrm{LU}^{\rm reg}(\nu)$ holds over $M$.
+2. $\mathrm{LU}^{\rm reg}(\nu)$ holds over $M$ if and only if there is a normal projective model $M_1$ with $c_{M_1}(\nu)$ regular such that the conclusion of $\mathrm{Fund}_4$ holds for $(M, M_1, N_M \cup \{\nu\})$.
+
+Lean: none.
+
+Status: proved here.
+
+*Proof.* Part 1 and the "if" part of part 2. Let $W$ dominate $M$ and $M_1$, with $f \colon W \to M$, such that each member of $N_M \cup \{\nu\}$ has a regular center on $W$. Then $c_W(\nu)$ is regular. Let $y \in W$ with $f(y) \in \mathrm{Reg}\, M$. A valuation ring of $K$ dominates $\mathcal{O}_{W,y}$ (Volume 3, Theorem 1.3.2). It contains $k$, so $y = c_W(\omega)$ for a valuation $\omega$ of $K/k$. Then $c_M(\omega) = f(y)$ is regular, so $\omega \in N_M$, and $y = c_W(\omega)$ is regular. So $f^{-1}(\mathrm{Reg}\, M) \subseteq \mathrm{Reg}\, W$. The morphism $f$ is projective and birational.
+
+"Only if" in part 2. Let $f \colon W \to M$ be as in $\mathrm{LU}^{\rm reg}(\nu)$, and take $M_1 = W$. Then $W$ dominates $M$ and $M_1$, $c_W(\nu)$ is regular, and each $\omega \in N_M$ has $c_W(\omega) \in f^{-1}(\mathrm{Reg}\, M) \subseteq \mathrm{Reg}\, W$. $\square$
+
+So, if all valuations have local uniformization, we have the chain: $\mathrm{Fund}_4$ for all pairs gives $\mathrm{LU}^{\rm reg}$ for all valuations, which gives $\mathrm{Sim}(N_0)$ for all finite sets $N_0$, which gives $\mathrm{Fund}_4(N_0)$ for all finite sets and all pairs. By part 2, $\mathrm{LU}^{\rm reg}(\nu)$ is itself a problem of type $\mathrm{Fund}_4$ in the mixed form. One side carries all of $N_M$, and the other side carries $\nu$.
+
+**Remark 12.18.17 (two dead ends).**
+
+1. *No reduction from finite sets to pairs.* If $\nu_1$ has local uniformization, then $\mathrm{Sim}(\{\nu_1, \nu_2\})$ is equivalent to the relative statement: for each normal projective $M$ with $c_M(\nu_1)$ regular there is $W \to M$ with both centers regular. An induction from $n - 1$ to $n$ valuations needs the relative statement with $n - 1$ given regular centers. Pairs give this only if the regularity of one center forces the regularity of the others. By Proposition 12.18.8 this happens when the valuations form a chain under coarsening. We know no other case, and we know no reduction of $\mathrm{Sim}(N_0)$ to $\mathrm{Sim}$ for pairs.
+2. *No compactness.* $\mathrm{LU}^{\rm reg}$ for all valuations does not give $\mathrm{Fund}_4$ by compactness. For a pair $(V_0, V_1)$, $\mathrm{LU}^{\rm reg}$ gives for each valuation $\omega$ a model $W_\omega$ over $V_0$ that keeps the preimage of $\mathrm{Reg}\, V_0$ regular and makes $\omega$ regular. The set of the valuations whose center on $V_0$ is singular is closed in the quasi-compact space $\operatorname{ZR}(K/k)$ (Section 12.3), so finitely many models $W_{\omega_1}, \dots, W_{\omega_m}$ cover it. To combine them into one model that keeps all their regular loci is again a problem of type $\mathrm{Fund}_4$ for $m$ models.
+3. *The ping-pong with K1.* Let $\nu$ have local uniformization with $c_M(\nu) \in \mathrm{Sing}\, M$, and try to prove $\mathrm{LU}^{\rm reg}(\nu)$ over $M$ with K1. Let $V_1 = \operatorname{Bl}_I M$ make $\nu$ regular [Har, Chapter II, Theorem 7.17]. K1 on $\mathrm{Reg}\, M$ makes $I$ invertible there, and extension of the ideal gives $W_0 \to M$ that is regular over $\mathrm{Reg}\, M$ and maps there to $V_1$. The normalized join of $W_0$ and $V_1$ proves $\mathrm{LU}^{\rm reg}(\nu)$ if $c_{V_1}(\nu)$ is not in the fundamental locus of $V_1 \dashrightarrow W_0$. If it is, the natural repair with K1 near $c_{V_1}(\nu)$ changes $V_1$, and then $W_0 \dashrightarrow V_1$ is no longer a morphism over $\mathrm{Reg}\, M$. This is Steps 2 and 3 of Construction 12.7.11 for the pair $(M, V_1)$ and the set $N_M \cup \{\nu\}$. The termination of such alternating repairs is the need (N4) of Section 3.25, which is open.
+
+### The chain criterion and relative strong factorization
+
+We now read the method of Section 12.7 for two valuations. Let $(V_0, V_1, N)$ be a triple as in $\mathrm{Fund}_4$, and let $V_2$, $V_3$, $\alpha$, $U_2 = \mathrm{Reg}\, V_2$, $\Phi$ and $A = \alpha^{-1}(U_1)$ be as in Construction 12.7.11.
+
+**Proposition 12.18.18 (the chain criterion for two valuations).** Let $N_0 = \{\nu_1, \nu_2\} \subseteq N$ with $c_{V_1}(\nu_1) \in \mathrm{Sing}\, V_1$ and $c_{V_1}(\nu_2) \in U_1$. So $L_0 = \{\ell\}$ and $A_0 = \{a\}$ in Definition 12.7.12, with $\ell = c_{V_2}(\nu_1)$ and $a = c_{V_2}(\nu_2)$.
+
+1. The condition (A$^{\rm w}$)$(N_0)$ fails if and only if $a \notin U_2$ and some irreducible component of $\Phi$ contains both $\ell$ and $a$.
+2. Assume $\mathrm{Princ}_4^{\rm w}(k)$. If $a \in U_2$, or if no irreducible component of $\Phi$ contains both $\ell$ and $a$, then $\mathrm{Fund}_4(N_0)$ holds.
+
+Lean: none. The chain criterion is `Singularity.weakPatching_iff_not_hasBadChain`, and Theorem 12.7.13, part 2, is `Singularity.T8FundamentalRoute.fundamentalOn_of_weakPatchingCondition`.
+
+Status: proved here.
+
+*Proof.* Part 1. The center of $\nu_1$ on $V_0$ is regular, because $\nu_1 \in N$ and its center on $V_1$ is singular. So $\ell \in \pi^{-1}(U_0) \subseteq U_2$ (Construction 12.7.11). The fundamental locus $\Phi$ is closed, and it has finitely many irreducible components $\Gamma_1, \dots, \Gamma_n$, each the closure of its generic point. Apply Theorem 12.7.15 with $X = V_2$, the set $A_0$ in place of $A$, $U = U_2$ and $L = L_0$. Its statement 1 is (A$^{\rm w}$)$(N_0)$. So (A$^{\rm w}$)$(N_0)$ fails if and only if there is a bad chain $i_0, \dots, i_m$. This means: $\ell \in \Gamma_{i_0}$, $a \in \Gamma_{i_k} \cap \Gamma_{i_{k+1}}$ for each $k < m$, because $A_0 = \{a\}$, and $a \in \Gamma_{i_m} \setminus U_2$. If $m \ge 1$, the first link gives $a \in \Gamma_{i_0}$, and $a \notin U_2$, so $i_0$ alone is a bad chain of length 0. So a bad chain exists if and only if some $\Gamma_i$ contains $\ell$ and $a$, and $a \notin U_2$.
+
+Part 2. By part 1, (A$^{\rm w}$)$(N_0)$ holds. Theorem 12.7.13, part 2, gives $\mathrm{Fund}_4(N_0)$. $\square$
+
+So for two valuations the chains of length at least 1 never matter. If $\ell$ and $a$ lie on no common component of $\Phi$, then (A$^{\rm w}$)$(N_0)$ holds. If $a \in \overline{\{\ell\}}$ and $\ell \in \Phi$, then the component through $\ell$ contains $a$, and (A$^{\rm w}$)$(N_0)$ fails exactly when $a$ is singular on $V_2$. Remark 12.7.19 is an instance: there $L_0 = \{p_2\}$, $A_0 = \{z\}$, and a curve of $\Phi$ contains both. If both members of $N_0$ have their centers on the same side, then $L_0$ or $A_0$ is empty, and there is no bad chain.
+
+Conjecture 3.24.25 needs relative strong factorization $\mathrm{RSF}(R, S)$ (Definition 3.25.8 and Definition 12.8.16). We prove it in the case where $S$ is an iterated monoidal transform of $R$. This is Exercise 8 of Section 3.25.
+
+**Proposition 12.18.19 ($\mathrm{RSF}$ for iterated monoidal transforms).** Let $R \subseteq S$ be as in Definition 3.25.8. Assume that $R$ is a Nagata ring, for example essentially of finite type over a field. If $S$ is an iterated monoidal transform of $R$ (Definition 3.24.14), then $\mathrm{RSF}(R, S)$ holds, with $Z = Y$, with $\zeta$ the point with the local ring $S$, and with an empty second composite.
+
+Lean: none.
+
+Status: proved here.
+
+*Proof.* Let $R = R_0 \subseteq R_1 \subseteq \dots \subseteq R_n = S$, where $R_{i+1}$ is a local ring of $\operatorname{Bl}_{P_i} \operatorname{Spec} R_i$ that dominates $R_i$, and $R_i / P_i$ is regular. We build $Y_i \to \operatorname{Spec} R$, a composite of blowups along regular centers, and a point $y_i \in Y_i$ with $\mathcal{O}_{Y_i, y_i} = R_i$. Start with $Y_0 = \operatorname{Spec} R$ and its closed point $s$.
+
+We first collect four facts. (i) Each $R_i$ has dimension 3. The dimension inequality [Mat, Theorem 15.5] gives $\dim R_{i+1} \le \dim R_i$, and $\dim R_n = \dim R_0 = 3$. (ii) The residue field of $R_{i+1}$ is algebraic over that of $R_i$. Indeed $R_i$ is regular, hence universally catenary, so the dimension formula holds [Mat, Theorem 15.6], and the transcendence degree is $\dim R_i - \dim R_{i+1} = 0$. (iii) The point $y_i$ is a closed point of $Y_i$. It lies over $s$, because $R_i$ dominates $R$, and its residue field is algebraic over $\kappa(s)$ by (ii). So it is a closed point of the fibre over $s$, which is of finite type over $\kappa(s)$, and this fibre is closed in $Y_i$. (iv) Each closed point $y$ of $Y_i$ lies over $s$, because $Y_i \to \operatorname{Spec} R$ is proper, hence closed. By the dimension formula, and because $\kappa(y)$ is finite over $\kappa(s)$, $\dim \mathcal{O}_{Y_i, y} = 3$.
+
+The step from $i$ to $i + 1$. If $P_i$ has height 1, then it is principal, because $R_i$ is factorial [Mat, Theorem 20.3]. The blowup is an isomorphism, and $R_{i+1} = R_i$. Put $Y_{i+1} = Y_i$. If $P_i$ is the maximal ideal, blow up the closed point $y_i$, which is a regular center. Otherwise $P_i$ has height 2. Let $q \in Y_i$ be the point that corresponds to $P_i$, and let $C$ be its closure with the reduced structure. Then $\mathcal{O}_{C, y_i} = R_i / P_i$, so $C$ is regular at $y_i$.
+
+$C$ is a curve. For each closed point $y \in C$, the ring $\mathcal{O}_{Y_i, y}$ is a catenary local domain of dimension 3 by (iv), so $\dim \mathcal{O}_{C, y} = 3 - \operatorname{ht}(q\, \mathcal{O}_{Y_i, y}) = 3 - 2 = 1$ [Mat, Theorem 31.4]. Here $\operatorname{ht}(q\, \mathcal{O}_{Y_i, y}) = \dim \mathcal{O}_{Y_i, q} = \operatorname{ht} P_i = 2$.
+
+We make $C$ regular by blowups of closed points other than $y_i$. The generic point of $C$ is regular. $C$ is of finite type over the Nagata ring $R$, so its normalization $\tilde C \to C$ is finite. So the non-normal locus is closed, and it does not contain the generic point. So it is a finite set of closed points. On a curve, a point is normal if and only if it is regular. Let $y \ne y_i$ be a singular point of $C$, and blow up $Y_i$ at $y$. This blowup is an isomorphism near $y_i$, and the strict transform of $C$ is $\operatorname{Bl}_y C$ [Har, Chapter II, Corollary 7.15]. Put $B = \mathcal{O}_{C, y}$, with maximal ideal $\mathfrak{n}$, normalization $\bar B$, finite over $B$, and $\delta(B) = \ell_B(\bar B / B) < \infty$. The blowup $\operatorname{Bl}_{\mathfrak{n}} \operatorname{Spec} B$ is projective and quasi-finite over $\operatorname{Spec} B$, hence finite. So it is $\operatorname{Spec} B'$ with $B \subseteq B' \subseteq \bar B$. Also $B' \ne B$: otherwise $\mathfrak{n}$ would be invertible, hence principal, and $B$ would be a discrete valuation ring. For the maximal ideals $\mathfrak{n}'$ of $B'$ we have $\ell_B(\bar B / B') = \sum_{\mathfrak{n}'} [\kappa(\mathfrak{n}') : \kappa(\mathfrak{n})]\, \ell_{B'_{\mathfrak{n}'}}(\bar B_{\mathfrak{n}'} / B'_{\mathfrak{n}'}) \ge \sum_{\mathfrak{n}'} \delta(B'_{\mathfrak{n}'})$. So $\sum_{\mathfrak{n}'} \delta(B'_{\mathfrak{n}'}) \le \delta(B) - \ell_B(B'/B) < \delta(B)$. So the sum of $\delta$ over the finitely many singular points of the curve strictly drops, and the process stops. We get $Y'_i \to Y_i$, a composite of blowups of closed points, which is an isomorphism near $y_i$, such that the strict transform $C'$ of $C$ is regular.
+
+Blow up $Y'_i$ along $C'$, a regular center, to get $Y_{i+1}$. Blowups commute with the flat base change $\operatorname{Spec} R_i \to Y'_i$, and the ideal of $C'$ at $y_i$ is $P_i$. So $Y_{i+1} \times_{Y'_i} \operatorname{Spec} R_i = \operatorname{Bl}_{P_i} \operatorname{Spec} R_i$, and $R_{i+1}$ is the local ring of $Y_{i+1}$ at a point $y_{i+1}$.
+
+Conclusion. $Y = Y_n \to \operatorname{Spec} R$ is a composite of blowups along regular centers. It is projective, because blowups of coherent ideals are projective and $\operatorname{Spec} R$ is quasi-compact. Take $Z = Y$ and $\zeta = y_n$, so $\mathcal{O}_{Z, \zeta} = S$. Then $Y \to Z$ is the identity, and $Y \times_Z \operatorname{Spec} S \to \operatorname{Spec} S$ is the identity, the empty composite of blowups. $\square$
+
+**Remark 12.18.20 (what Proposition 12.18.19 does not give).**
+
+1. The proposition is the case where $\mathrm{Fac}_3$ already holds at the point. By Lemma 3.24.15, $\mathrm{Fac}_3$ makes $S$ an iterated monoidal transform of $R$. So the proposition says nothing about Construction 3.24.19, where $\mathrm{Fac}_3^L$ fails (Theorem 3.24.20). The content of $\mathrm{RSF}_3$ lies in the pairs where $S$ is not an iterated monoidal transform of $R$. Theorem 3.24.17 and Corollary 3.24.18 show that such pairs exist.
+2. The proof does not give the strong variant of Definition 3.25.8. The blowups of the singular points of $C$ lie over $s$, but $C'$ need not lie over the non-invertible locus of the ideal $K$.
+3. The second composite is empty. Definition 3.25.8 allows this: the empty composite is the identity. Lemma 3.25.9 needs only this.
+4. The Nagata hypothesis is used only to make the singular locus of $C$ finite and $\delta$ finite. It holds in all the applications to $\mathrm{Fund}_4$.
+
+### A toric case with arbitrary value groups
+
+A *monomial valuation* of $k(T_1, \dots, T_4)$ in the coordinates $T$ with the weight vector $\beta \in \mathbb{R}^4_{>0}$ is the valuation $\omega$ with $\omega(\sum_a c_a T^a) = \min\{\beta \cdot a : c_a \ne 0\}$ on polynomials. Its value group is $\sum_i \mathbb{Z} \beta_i$. If the coordinates of $\beta$ are linearly independent over $\mathbb{Q}$, then $\beta \cdot a = \beta \cdot b$ for $a, b \in \mathbb{Z}^4$ forces $a = b$. So for each nonzero polynomial $g$ the minimum is attained at exactly one exponent, which we call $a_\omega(g)$. For a toric variety $X_\Sigma$ of a fan $\Sigma$ in $\mathbb{R}^4$ and a cone $\sigma \in \Sigma$, we write $U_\sigma = \operatorname{Spec} k[\sigma^\vee \cap \mathbb{Z}^4]$ for its affine chart and $x_\sigma$ for its distinguished point, when $\sigma$ has dimension 4 [Ful93, Sections 1.3 and 3.1].
+
+**Lemma 12.18.21 (the toric step with separate sets).** Let $E = k(T_1, \dots, T_4)$, and let $\omega_1, \dots, \omega_n$ be monomial valuations in $T$ with weight vectors $\beta_1, \dots, \beta_n \in \mathbb{R}^4_{>0}$, each with coordinates that are linearly independent over $\mathbb{Q}$. Repetitions are allowed. Let $S_j \subseteq \mathcal{O}_{\omega_j}$ be finite sets. Then there is a regular projective model $X$ of $E/k$ such that $S_j \subseteq \mathcal{O}_{X, c_X(\omega_j)}$ for each $j$.
+
+Lean: none.
+
+Status: proved here.
+
+*Proof.* Write each $s \in \bigcup_j S_j$ as $s = g_s / h_s$ with polynomials $g_s, h_s$, and let $G$ be the finite set of all the $g_s$ and $h_s$. Write $a_j = a_{\omega_j}$, and for $s \in S_j$ put $e_j(s) = a_j(g_s) - a_j(h_s)$. Then $\beta_j \cdot e_j(s) = \omega_j(s) \ge 0$, and $\beta_j \cdot e_j(s) \ne 0$ if $e_j(s) \ne 0$, by the $\mathbb{Q}$-independence.
+
+For each $j$ let $\Omega_j$ be the set of the $u \in \mathbb{R}^4_{>0}$ such that $u \cdot (b - a_j(g)) > 0$ for each $g \in G$ and each exponent $b \ne a_j(g)$ of $g$, and $u \cdot e_j(s) > 0$ for each $s \in S_j$ with $e_j(s) \ne 0$. It is a finite intersection of open half-spaces with the open orthant, so it is an open convex cone, and it contains $\beta_j$. Choose rational vectors $r_1, \dots, r_4 \in \Omega_j$, close to $\beta_j$, such that $\beta_j$ lies in the interior of the cone $\tau_j$ that they span. Then $\tau_j$ is a rational simplicial cone, and $\tau_j \setminus \{0\} \subseteq \Omega_j$, because $\Omega_j$ is a convex cone.
+
+Let $\mathcal{H}$ be the finite set of the hyperplanes spanned by the facets of the cones $\tau_j$, together with the four coordinate hyperplanes. For each $H \in \mathcal{H}$ choose a primitive integral normal vector $n_H$. Let $\Sigma_0$ be the fan of the arrangement $\mathcal{H}$: its maximal cones are the closures of the connected components of $\mathbb{R}^4 \setminus \bigcup \mathcal{H}$. Its cones are strongly convex and rational, because the coordinate hyperplanes are in $\mathcal{H}$. The fan $\Sigma_0$ is the normal fan of the lattice zonotope $\sum_H [-n_H, n_H]$, because the normal fan of a Minkowski sum is the common refinement of the normal fans of the summands. So $X_{\Sigma_0}$ is projective [Ful93, Section 1.5]. Let $\Sigma'$ be a regular refinement of $\Sigma_0$ by star subdivisions. Then $X_{\Sigma'} \to X_{\Sigma_0}$ is projective (Cox, Little and Schenck [CLS, Theorem 11.1.9]). Put $X = X_{\Sigma'}$. It is regular, because $\Sigma'$ is regular, and projective. These constructions are combinatorial, and they work over each field [KKMS, Chapter I].
+
+Fix $j$, and let $\sigma_j$ be the smallest cone of $\Sigma'$ that contains $\beta_j$. A rational subspace of dimension less than 4 contains no vector with $\mathbb{Q}$-independent coordinates. So $\sigma_j$ has dimension 4, and $\beta_j$ lies in its interior. The cone of $\Sigma_0$ that contains $\sigma_j$ is the closure of the chamber that contains $\beta_j$. On each facet hyperplane of $\tau_j$ this chamber has the sign of the interior of $\tau_j$, so it lies in $\tau_j$. So $\sigma_j \subseteq \tau_j$.
+
+The center of $\omega_j$ on $X$ is $x_{\sigma_j}$. Indeed, each monomial $T^m$ with $m \in \sigma_j^\vee$ has the value $\beta_j \cdot m \ge 0$, so $k[\sigma_j^\vee \cap \mathbb{Z}^4] \subseteq \mathcal{O}_{\omega_j}$. Each monomial with $m \in \sigma_j^\vee \setminus \{0\}$ has a positive value, because $\beta_j$ is in the interior of $\sigma_j$. These monomials span the maximal ideal of $x_{\sigma_j}$. So $\mathcal{O}_{\omega_j}$ dominates $\mathcal{O}_{X, x_{\sigma_j}}$.
+
+Let $g \in G$ and write $a = a_j(g)$. In the chart $U_{\sigma_j}$ we have $g = T^a (c_a + \sum_{b \ne a} c_b T^{b - a})$ with $c_a \ne 0$. For $u \in \sigma_j \setminus \{0\} \subseteq \Omega_j$ we have $u \cdot (b - a) > 0$. So $b - a$ lies in the interior of $\sigma_j^\vee$, and $T^{b-a}$ vanishes at $x_{\sigma_j}$. Also $a \in \mathbb{Z}^4_{\ge 0} \subseteq \sigma_j^\vee$. So $g$ is a unit of $\mathcal{O}_{X, x_{\sigma_j}}$ times $T^{a}$. For $s \in S_j$, it follows that $s$ is a unit times $T^{e_j(s)}$. If $e_j(s) = 0$, this is a unit. Otherwise $u \cdot e_j(s) > 0$ for each $u \in \sigma_j \setminus \{0\}$, so $e_j(s) \in \sigma_j^\vee$, and $T^{e_j(s)} \in \mathcal{O}_{X, x_{\sigma_j}}$. So $S_j \subseteq \mathcal{O}_{X, x_{\sigma_j}}$. $\square$
+
+**Proposition 12.18.22 (monomial valuations in one system of coordinates).** Let $K = k(x_1, \dots, x_4)$, and let $\nu_1, \dots, \nu_n$ be monomial valuations in $x$ with weight vectors in $\mathbb{R}^4_{>0}$, each with $\mathbb{Q}$-independent coordinates. Then $\mathrm{SimLU}(\{\nu_1, \dots, \nu_n\})$ holds. There is no condition on the value groups.
+
+Lean: none.
+
+Status: proved here.
+
+*Proof.* Let $S \subseteq \bigcap_j \mathcal{O}_{\nu_j}$ be finite. Lemma 12.18.21 with $S_j = S$ gives a regular projective model $X$ with $S \subseteq \mathcal{O}_{X, c_X(\nu_j)}$ for each $j$. By Lemma 12.18.3 there is an affine open set $\operatorname{Spec} A_0 \subseteq X$ that contains each $c_X(\nu_j)$. Then $\mathcal{O}_{X, c_X(\nu_j)} = (A_0)_{P_{\nu_j}}$. By Lemma 12.18.4, $A = A_0[S]$ satisfies $S \subseteq A \subseteq \bigcap_j \mathcal{O}_{\nu_j}$, and $A_{P_{\nu_j}} = (A_0)_{P_{\nu_j}}$ is regular. $\square$
+
+For example, the weights $(1, \sqrt2, \sqrt3, \sqrt5)$ and $(1, \sqrt6, \sqrt7, \sqrt{11})$ give value groups that are not homothetic. A factor $\lambda$ with $\lambda G_2 = G_1$ would lie in $G_1 \subseteq F = \mathbb{Q}(\sqrt2, \sqrt3, \sqrt5)$, because $1 \in G_2$, and it would give $\sqrt7 = (\lambda \sqrt7)/\lambda \in F$, which is false. So the hypothesis on the value groups in Corollary 12.18.7 is not necessary for the conclusion.
+
+### Finitely many valuations of rank 1 and rational rank 4
+
+Proposition 12.18.22 needs one system of coordinates in which all the valuations are monomial. We now remove this condition for valuations of rank 1 and rational rank 4. The route is that of [KK03, Section 6], with one new step (Lemma 12.18.25). In this subsection $N_0 = \{\nu_1, \dots, \nu_n\}$ is a finite set of valuations of $K/k$, each of rank 1 and rational rank 4, and the $\nu_j$ are pairwise distinct. By the inequality of Abhyankar [Abh56], the residue field $\kappa(\nu_j)$ is algebraic over $k$, so $\kappa(\nu_j) = k$. The value group $\nu_j K \subseteq \mathbb{R}$ is finitely generated [KK05, Corollary 2.2] and torsion free of rational rank 4, so it is free of rank 4. Distinct valuations of rank 1 are independent, so the approximation theorem for independent valuations applies to them [EP, Theorem 2.4.1].
+
+**Lemma 12.18.23 (a common transcendence basis).** There is a transcendence basis $T = (T_1, \dots, T_4)$ of $K/k$ with $T_i \in \bigcap_j \mathfrak{m}_{\nu_j}$, such that for each $j$ the values $\nu_j(T_1), \dots, \nu_j(T_4)$ form a $\mathbb{Z}$-basis of $\nu_j K$. For each such $T$, the restriction $\omega_j$ of $\nu_j$ to $E = k(T)$ is the monomial valuation in $T$ with the weight vector $\beta_j = (\nu_j(T_1), \dots, \nu_j(T_4))$, and $\omega_j E = \nu_j K$.
+
+Lean: none.
+
+Status: proved here. This is the case of rank 1 of [KK03, Remark 6.3], which is in the preprint only and is stated there without proof.
+
+*Proof.* For each $j$ choose a $\mathbb{Z}$-basis $(\beta_{j,1}, \dots, \beta_{j,4})$ of $\nu_j K$ with all $\beta_{j,i} > 0$. To get it, start with any basis, change the sign of $\beta_{j,1}$ if needed, and replace $\beta_{j,i}$ by $\beta_{j,i} + N \beta_{j,1}$ for $i \ge 2$ and a large integer $N$. Choose $a_{j,i} \in K$ with $\nu_j(a_{j,i}) = \beta_{j,i}$. The approximation theorem gives $T_i \in K$ with $\nu_j(T_i - a_{j,i}) > \beta_{j,i}$ for each $j$. Then $\nu_j(T_i) = \beta_{j,i} > 0$. For a polynomial $g = \sum_a c_a T^a$ with coefficients in $k$, the values $\nu_j(c_a T^a) = \beta_j \cdot a$ of its nonzero terms are pairwise distinct, because the $\beta_{j,i}$ are $\mathbb{Q}$-independent. So $\nu_j(g) = \min\{\beta_j \cdot a : c_a \ne 0\}$, which is finite if $g \ne 0$. So $T$ is algebraically independent over $k$, hence a transcendence basis, and $\omega_j$ is the monomial valuation with the weights $\beta_j$. Its value group is $\sum_i \mathbb{Z} \beta_{j,i} = \nu_j K$. $\square$
+
+Fix $T$ as in Lemma 12.18.23, and put $E = k(T)$. The extension $K/E$ is finite. Fix an algebraic closure $\bar E$ of $E$, the separable closure $E^{\rm sep} \subseteq \bar E$ of $E$, and for each $j$ an extension $\bar\omega_j$ of $\omega_j$ to $\bar E$. Let $D_j \subseteq \operatorname{Gal}(E^{\rm sep}/E)$ be the decomposition group of the restriction of $\bar\omega_j$ to $E^{\rm sep}$, and let $E^h_j \subseteq E^{\rm sep}$ be its fixed field. This is the henselization of $(E, \omega_j)$ [EP, Section 5.2]. It is separable over $E$, and it is an immediate extension: it has the value group $\omega_j E$ and the residue field $k$. For an algebraic extension $L/E$ inside $\bar E$, the henselization of $(L, \bar\omega_j|_L)$ inside $\bar E$ is the compositum $L \cdot E^h_j$ [EP, Section 5.2]. Each extension of $\omega_j$ to $K$ has the form $\bar\omega_j \circ \iota$ for an $E$-embedding $\iota \colon K \to \bar E$ [EP, Theorem 3.2.15].
+
+**Lemma 12.18.24 (local degree one).** Let $\iota \colon K \to \bar E$ be an $E$-embedding with $\bar\omega_j \circ \iota = \nu_j$. Then $\iota(K) \subseteq E^h_j$. In particular $K/E$ is separable. If $\iota'$ is another $E$-embedding with $\bar\omega_j \circ \iota' = \nu_j$, then $\iota' = \iota$.
+
+Lean: none.
+
+Status: proved here, given the Generalized Stability Theorem [KK05, Theorem 3.1], [Kuh10] and [KK05, Corollary 3.3]. The first claim is also [KK05, Theorem 3.4(c)]: here the absolute inertia field is the henselization, because the residue field $k$ is separably closed.
+
+*Proof.* The valued field $(E, \omega_j)$ is a valued function field over the trivially valued field $k$ without transcendence defect: its rational rank is 4, which is the transcendence degree. A trivially valued field is defectless. By the Generalized Stability Theorem [KK05, Theorem 3.1], whose primary source is [Kuh10], $(E, \omega_j)$ is defectless. By [KK05, Corollary 3.3], the henselization $E^h_j$ has no proper immediate algebraic extension. This holds for all algebraic extensions, separable or not, because defectless is defined by all finite extensions.
+
+Let $L = \iota(K) \cdot E^h_j$. By the compositum fact above, $L$ is the henselization of $(\iota(K), \bar\omega_j)$. The valued field $(\iota(K), \bar\omega_j)$ is isomorphic to $(K, \nu_j)$, so it has the value group $\nu_j K$ and the residue field $k$, and so does its henselization $L$, which is immediate. The field $E^h_j$ has the value group $\omega_j E = \nu_j K$ (Lemma 12.18.23) and the residue field $k$. So $L / E^h_j$ is an immediate algebraic extension, and $L = E^h_j$. So $\iota(K) \subseteq E^h_j \subseteq E^{\rm sep}$, and $K/E$ is separable.
+
+For the last claim, extend $\iota' \circ \iota^{-1} \colon \iota(K) \to \bar E$ to $\sigma \in \operatorname{Aut}(\bar E / E)$, so that $\iota' = \sigma \circ \iota$. On $\iota(K)$, both $\bar\omega_j \circ \sigma$ and $\bar\omega_j$ restrict to $\nu_j \circ \iota^{-1}$. By the conjugacy of extensions over $\iota(K)$ [EP, Theorem 3.2.15] there is $\rho \in \operatorname{Aut}(\bar E / \iota(K))$ with $\bar\omega_j \circ \sigma = \bar\omega_j \circ \rho$. Then $g = \sigma \rho^{-1}$ satisfies $\bar\omega_j \circ g = \bar\omega_j$. So the restriction of $g$ to $E^{\rm sep}$ lies in $D_j$, and $g$ fixes $E^h_j \supseteq \iota(K)$. So $\iota' = \sigma \circ \iota = g \circ \rho \circ \iota = g \circ \iota = \iota$. $\square$
+
+**Lemma 12.18.25 (one étale primitive element for all the valuations).** There is $u \in K$ with $K = E(u)$ and the minimal polynomial $\mu$ of $u$ over $E$, such that:
+
+1. $u \in \mathcal{O}_{\nu'}$ for each extension $\nu'$ to $K$ of each $\omega_j$, and the coefficients of $\mu$ lie in $\bigcap_j \mathcal{O}_{\omega_j}$;
+2. $\mu'(u) \notin \mathfrak{m}_{\nu_j}$ for each $j$.
+
+Lean: none.
+
+Status: proved here.
+
+*Proof.* Let $V$ be the finite set of all the extensions to $K$ of all the $\omega_j$. Its members have rank 1, because $K/E$ is algebraic, so distinct members are independent. Choose constants $c(\nu') \in k$, pairwise distinct for $\nu' \in V$. This is possible, because $k$ is infinite. The approximation theorem gives $u_0 \in K$ with $\nu'(u_0 - c(\nu')) > 0$ for each $\nu' \in V$.
+
+We make $u_0$ primitive. By Lemma 12.18.24, $K/E$ is finite and separable. Choose a primitive element $z_0$ of $K/E$. Each $\nu' \in V$ extends some $\omega_j$, so $\nu'(T_1) = \omega_j(T_1) > 0$. So there is $M \ge 0$ with $z = T_1^M z_0 \in \bigcap_{\nu' \in V} \mathcal{O}_{\nu'}$. For $N \ge 1$ put $u_N = u_0 + T_1^N z$. Then $\nu'(u_N - c(\nu')) > 0$ for each $\nu' \in V$. There are only finitely many fields between $E$ and $K$, so $E(u_N) = E(u_{N'})$ for some $N \ne N'$. Call this field $L$. Then $(T_1^N - T_1^{N'}) z \in L$, and $T_1^N \ne T_1^{N'}$, so $z \in L$ and $L = K$. Put $u = u_N$.
+
+Part 1. For $\nu' \in V$ we have $\nu'(u - c(\nu')) > 0$ and $c(\nu') \in k$, so $u \in \mathcal{O}_{\nu'}$. The integral closure of $\mathcal{O}_{\omega_j}$ in $K$ is the intersection of the rings $\mathcal{O}_{\nu'}$ over the extensions $\nu'$ of $\omega_j$ [EP, Theorem 3.1.3]. So $u$ is integral over $\mathcal{O}_{\omega_j}$. The coefficients of $\mu$ are symmetric functions of the conjugates of $u$, so they are integral over $\mathcal{O}_{\omega_j}$. They lie in $E$, and $\mathcal{O}_{\omega_j}$ is integrally closed, so they lie in $\mathcal{O}_{\omega_j}$.
+
+Part 2. Let $\iota$ be an $E$-embedding with $\bar\omega_j \circ \iota = \nu_j$. The roots of $\mu$ in $\bar E$ are the elements $\iota'(u)$ for the $[K : E]$ distinct $E$-embeddings $\iota'$, and they are distinct. So $\mu'(\iota(u)) = \prod_{\iota' \ne \iota} (\iota(u) - \iota'(u))$. Let $\iota' \ne \iota$. The valuation $\nu' = \bar\omega_j \circ \iota'$ is an extension of $\omega_j$, and $\nu' \ne \nu_j$ by Lemma 12.18.24. We have $\bar\omega_j(\iota(u) - c(\nu_j)) = \nu_j(u - c(\nu_j)) > 0$ and $\bar\omega_j(\iota'(u) - c(\nu')) = \nu'(u - c(\nu')) > 0$, while $c(\nu_j) - c(\nu') \in k^\times$ has the value 0. So $\bar\omega_j(\iota(u) - \iota'(u)) = 0$ for each factor, and $\nu_j(\mu'(u)) = \bar\omega_j(\mu'(\iota(u))) = 0$. $\square$
+
+**Lemma 12.18.26 (descent to the valuation ring).** Let $u$ and $\mu$ be as in Lemma 12.18.25, and let $R_j$ be the localization of $\mathcal{O}_{\omega_j}[u]$ at the prime $\mathfrak{m}_{\nu_j} \cap \mathcal{O}_{\omega_j}[u]$. Then $R_j = \mathcal{O}_{\nu_j}$.
+
+Lean: none.
+
+Status: proved here, given the cited facts of [Stacks] on henselization.
+
+*Proof.* The polynomial $\mu$ is monic with coefficients in $\mathcal{O}_{\omega_j}$, and $1, u, \dots, u^{d-1}$ are linearly independent over $E$, where $d = [K : E]$. The ring $\mathcal{O}_{\omega_j}[X]/(\mu)$ is free over $\mathcal{O}_{\omega_j}$ with the basis $1, X, \dots, X^{d-1}$. So the map $\mathcal{O}_{\omega_j}[X]/(\mu) \to \mathcal{O}_{\omega_j}[u]$ is an isomorphism. So $S' = \mathcal{O}_{\omega_j}[u][\mu'(u)^{-1}]$ is a standard étale $\mathcal{O}_{\omega_j}$-algebra [Stacks, Tag 00UB]. Since $\mu'(u) \notin \mathfrak{m}_{\nu_j}$, $R_j$ is the localization of $S'$ at the prime $Q = \mathfrak{m}_{\nu_j} \cap S'$, which lies over $\mathfrak{m}_{\omega_j}$. Its residue field lies between $k$ and $\kappa(\nu_j) = k$, so it is $k$, the residue field of $\mathcal{O}_{\omega_j}$.
+
+The henselization $R_j^h$ is a filtered colimit of local rings of étale $S'$-algebras at primes over $Q$ with the residue field $k$ [Stacks, Tag 04GV]. These algebras are étale over $\mathcal{O}_{\omega_j}$, because a composite of étale ring maps is étale [Stacks, Tag 00U2]. So $R_j^h$ is a henselian local ring, a filtered colimit of local rings of étale $\mathcal{O}_{\omega_j}$-algebras, with the residue field $k$. By the uniqueness of the henselization [Stacks, Tag 08HT], $R_j^h \cong \mathcal{O}_{\omega_j}^h$ as $\mathcal{O}_{\omega_j}$-algebras. The ring $\mathcal{O}_{\omega_j}^h$ is a valuation ring [Stacks, Tag 0ASK]. The map $R_j \to R_j^h$ is faithfully flat [Stacks, Tag 07QM], so it is injective, and it extends to an $E$-embedding $\iota'' \colon K = \operatorname{Frac} R_j \to \operatorname{Frac}(R_j^h)$.
+
+Let $s = c/e \in K$ with $c, e \in R_j$, $e \ne 0$, and $\iota''(s) \in R_j^h$. Then $c \in e R_j^h \cap R_j = e R_j$, because $R_j \to R_j^h$ is faithfully flat [Stacks, Tag 05CK]. So $s \in R_j$. Hence $R_j = \iota''^{-1}(R_j^h)$. The preimage of a valuation ring under a field embedding is a valuation ring, so $R_j$ is a valuation ring of $K$. It is dominated by $\mathcal{O}_{\nu_j}$, and a valuation ring is maximal for domination. So $R_j = \mathcal{O}_{\nu_j}$. $\square$
+
+**Theorem 12.18.27 (finitely many valuations of rank 1 and rational rank 4).** Let $k$ be an algebraically closed field of any characteristic, and let $K/k$ be a function field of transcendence degree 4. Let $N_0$ be a finite set of valuations of $K/k$, each of rank 1 and rational rank 4. Then $\mathrm{SimLU}(N_0)$ and $\mathrm{Sim}(N_0)$ hold. So $\mathrm{Fund}_4(N'_0)$ holds for each pair $(V_0, V_1)$ of normal projective models and each $N'_0 \subseteq N_0 \cap N(V_0, V_1)$. There is no condition on the value groups.
+
+Lean: none.
+
+Status: proved here. The proof is new in this handbook and has had one independent check. No outside expert has read it yet. It uses the known results cited in Lemmas 12.18.23 to 12.18.26.
+
+*Proof.* Let $S \subseteq \bigcap_j \mathcal{O}_{\nu_j}$ be finite. Take $T$, $E$ and $\omega_j$ from Lemma 12.18.23, and $u$ and $\mu$ from Lemma 12.18.25. By Lemma 12.18.26, for each $s \in S$ and each $j$ we can write $s = \alpha_{s,j} / \gamma_{s,j}$ with $\alpha_{s,j}, \gamma_{s,j} \in \mathcal{O}_{\omega_j}[u]$ and $\gamma_{s,j} \notin \mathfrak{m}_{\nu_j}$. Write $\alpha_{s,j}$ and $\gamma_{s,j}$ as polynomials in $u$ with coefficients in $\mathcal{O}_{\omega_j}$. Let $S_j \subseteq \mathcal{O}_{\omega_j}$ be the finite set of these coefficients for all $s \in S$, together with the coefficients of $\mu$.
+
+The weight vectors $\beta_j$ have positive and $\mathbb{Q}$-independent coordinates, because they form a $\mathbb{Z}$-basis of a free group of rank 4 inside $\mathbb{R}$. Lemma 12.18.21 gives a regular projective model $X$ of $E/k$ with $S_j \subseteq \mathcal{O}_{X, x_j}$, where $x_j = c_X(\omega_j)$. By Lemma 12.18.3 there is an affine open set $\operatorname{Spec} A_0 \subseteq X$ that contains each $x_j$. Let $B = A_0[\text{coefficients of } \mu]$. The coefficients of $\mu$ lie in $S_j \subseteq (A_0)_{\mathfrak{m}_{\omega_j} \cap A_0}$. By Lemma 12.18.4, $B \subseteq \bigcap_j \mathcal{O}_{\omega_j}$, and $B_{P_j} = \mathcal{O}_{X, x_j}$, where $P_j = \mathfrak{m}_{\omega_j} \cap B$. This ring is regular, and it contains $S_j$.
+
+Let $C = B[u, \mu'(u)^{-1}]$. As in the proof of Lemma 12.18.26, $B[u] \cong B[X]/(\mu)$, so $C$ is a standard étale $B$-algebra. It lies in $\bigcap_j \mathcal{O}_{\nu_j}$, because $\mathcal{O}_{\omega_j} \subseteq \mathcal{O}_{\nu_j}$, $u \in \mathcal{O}_{\nu_j}$ and $\mu'(u)^{-1} \in \mathcal{O}_{\nu_j}$ by Lemma 12.18.25. Its fraction field is $E(u) = K$, and it is a finitely generated $k$-algebra, so it is an affine model. Let $Q_j = \mathfrak{m}_{\nu_j} \cap C$. It lies over $\mathfrak{m}_{\omega_j} \cap B = P_j$. The local homomorphism $B_{P_j} \to C_{Q_j}$ is flat, and its closed fibre $C_{Q_j} / P_j C_{Q_j}$ is the field $\kappa(Q_j)$, because $C$ is étale over $B$. So $C_{Q_j}$ is regular [Mat, Theorem 23.7].
+
+Each $s \in S$ lies in $C_{Q_j}$. Indeed, the coefficients of $\alpha_{s,j}$ and $\gamma_{s,j}$ lie in $S_j \subseteq B_{P_j} \subseteq C_{Q_j}$, and $u \in C$. So $\alpha_{s,j}, \gamma_{s,j} \in C_{Q_j}$. The ring $\mathcal{O}_{\nu_j}$ dominates $C_{Q_j}$, and $\gamma_{s,j} \notin \mathfrak{m}_{\nu_j}$, so $\gamma_{s,j}$ is a unit of $C_{Q_j}$. Finally let $A = C[S]$. By Lemma 12.18.4, $S \subseteq A \subseteq \bigcap_j \mathcal{O}_{\nu_j}$, and $A_{\mathfrak{m}_{\nu_j} \cap A} = C_{Q_j}$ is regular. This is $\mathrm{SimLU}(N_0)$. Theorem 12.18.5 gives the rest. $\square$
+
+The hypotheses are used as follows. The field $k$ is algebraically closed, so the residue fields are $k$. This is used in Lemmas 12.18.24 and 12.18.26. The field $k$ is infinite, for Lemmas 12.18.3 and 12.18.25. The rank is 1, so the extensions are pairwise independent and the approximation theorem applies. The rational rank equals the transcendence degree. Nothing is assumed on the characteristic or on the value groups. The number 4 is not used: the same proof gives $\mathrm{SimLU}$ for finitely many valuations of rank 1 whose rational rank is the transcendence degree, in each dimension.
+
+### A worked example
+
+**Example 12.18.28 (the route in coordinates).** Let $K = k(x_1, \dots, x_4)$. Let $\nu_1$ be the monomial valuation in $x$ with the weights $(1, \sqrt2, \sqrt3, \sqrt5)$. Put $y = (x_1, x_2 + x_1, x_3, x_4)$, and let $\nu_2$ be the monomial valuation in $y$ with the weights $(1, \sqrt6, \sqrt7, \sqrt{11})$.
+
+1. Neither valuation is monomial in the coordinates of the other. We have $\nu_1(y_2 - y_1) = \nu_1(x_2) = \sqrt2$, but $\min(\nu_1(y_2), \nu_1(y_1)) = \min(1, 1) = 1$. And $\nu_2(x_2 + x_1) = \nu_2(y_2) = \sqrt6$, but $\nu_2(x_2) = \nu_2(y_2 - y_1) = 1 = \nu_2(x_1)$. The value groups are not homothetic (after Proposition 12.18.22). So Corollary 12.18.7 does not apply, and the example rules out the two given coordinate systems for Proposition 12.18.22, not every coordinate system.
+2. Lemma 12.18.23 can be made explicit. Put $u = x_2 / x_1$ and $t = u^2 + u = x_2 (x_2 + x_1) / x_1^2$, and $T = (x_1, t, x_3, x_4)$. Then $\nu_1(u) = \sqrt2 - 1$ and $\nu_1(u + 1) = \nu_1((x_2 + x_1)/x_1) = 0$, so $\nu_1(t) = \sqrt2 - 1$. And $\nu_2(t) = \nu_2(x_2) + \nu_2(x_2 + x_1) - 2\nu_2(x_1) = 1 + \sqrt6 - 2 = \sqrt6 - 1$. So the $\nu_1$-values of $T$ are $(1, \sqrt2 - 1, \sqrt3, \sqrt5)$, and the $\nu_2$-values are $(1, \sqrt6 - 1, \sqrt7, \sqrt{11})$. Each is a $\mathbb{Z}$-basis of the value group, and all the values are positive.
+3. $K = k(T)(u)$, because $x_2 = u x_1$. The minimal polynomial of $u$ over $k(T)$ is $\mu(X) = X^2 + X - t$. Indeed $u$ is transcendental over $k(x_1, x_3, x_4)$, and $k(T) = k(x_1, x_3, x_4)(u^2 + u)$. The rational function $u^2 + u$ has degree 2, so $[K : k(T)] = 2$. The polynomial $\mu$ is separable in each characteristic: $\mu' = 2X + 1$, and in characteristic 2 it is the Artin-Schreier polynomial $X^2 + X - t$ with $\mu' = 1$.
+4. $\mu'(u) = 2u + 1$. Since $\nu_1(u) > 0$, $\mu'(u) \equiv 1$ modulo $\mathfrak{m}_{\nu_1}$. We have $u = y_2 / y_1 - 1$ and $\nu_2(y_2/y_1) = \sqrt6 - 1 > 0$, so $\mu'(u) \equiv -1$ modulo $\mathfrak{m}_{\nu_2}$. So $\mu'(u)$ is a unit for both valuations, and $u$ satisfies part 2 of Lemma 12.18.25. The other root of $\mu$ is $-1 - u$. The conjugate valuations $\nu_i \circ \sigma$, with $\sigma(u) = -1 - u$, give $u$ the values $\nu_1(-1-u) = 0$ and $\nu_2(-1-u) = \nu_2(y_2/y_1) > 0$. So $u$ satisfies part 1 too, and the proof of Theorem 12.18.27 runs with this $u$.
+
+Lean: none.
+
+Status: proved here.
+
+**Remark 12.18.29 (what the proof uses, and what stops it).**
+
+1. The new step, compared with [KK03], is Lemma 12.18.25. In [KK03] all the valuations have the same restriction to $k(T)$, and Lemma 6.4 there finds a primitive element for one local ring. Here the restrictions differ, and the approximation theorem over all the extensions of all the $\omega_j$ replaces the construction with Galois groups. The approximation step needs the extensions to be pairwise independent, which is automatic in rank 1.
+2. For higher rank, Lemma 12.18.21 needs a toric argument for monomial valuations with values in $\mathbb{Z}^r$ with an order that is not archimedean, and the extensions of different $\omega_j$ can be dependent. Then the approximation theorem of Lemma 12.18.25 must be replaced by the general theorem of Ribenboim, with its compatibility conditions. For residue transcendence degree $\tau > 0$, the residue field $\kappa(\nu_j)$ is not $k$, the local degree in Lemma 12.18.24 is not 1 in general, and the choice of the constants in Lemma 12.18.25 must respect the residue field extension. Conjecture 12.18.32 states the expected general result.
+
+### The open core
+
+We collect what is known for finite sets. Let $N_0$ be the union of a core set $N_1$, finitely many divisorial valuations (Proposition 12.18.9) and coarsenings of members (Proposition 12.18.8). Then $\mathrm{Sim}(N_0)$ holds, and so $\mathrm{Fund}_4(N'_0)$ holds for each pair $(V_0, V_1)$ and each $N'_0 \subseteq N_0 \cap N(V_0, V_1)$, if $N_1$ is one of these sets.
+
+1. A set of Abhyankar valuations with pairwise isomorphic value groups (Corollary 12.18.7). This case is conditional: it rests on [KK03, Theorem 1.4], a theorem of an unpublished preprint, whose Lemma 6.2 has the gap described in the status of Corollary 12.18.7.
+2. A set of valuations of rank 1 and rational rank 4 (Theorem 12.18.27).
+3. A set of monomial valuations, with positive $\mathbb{Q}$-independent weights, in one system of coordinates (Proposition 12.18.22).
+4. A set in which one member has local uniformization and all the others have $\mathrm{LU}^{\rm reg}$ (Theorem 12.18.15). The only valuations known to have $\mathrm{LU}^{\rm reg}$ are the divisorial ones (Proposition 12.18.14). So at present this case adds nothing to Proposition 12.18.9.
+
+A union of two sets of different kinds is not covered. For example, a valuation of rank 1 and rational rank 4 together with an Abhyankar valuation of rank 2 is not covered. By Theorem 12.18.5 and Corollary 12.18.6, $\mathrm{Fund}_4(N_0)$ for two valuations with local uniformization is $\mathrm{Sim}(\{\nu_1, \nu_2\})$, and the relative form is enough.
+
+**Problem 12.18.30 (the open core for two valuations).** Let $\nu_1$ and $\nu_2$ be valuations of $K/k$ with local uniformization, such that:
+
+1. $\mathcal{O}_{\nu_1}$ and $\mathcal{O}_{\nu_2}$ are not comparable (otherwise Proposition 12.18.8 applies);
+2. neither is divisorial (otherwise Proposition 12.18.9 applies);
+3. $\{\nu_1, \nu_2\}$ is not one of the sets of items 1 to 3 above;
+4. neither is known to have $\mathrm{LU}^{\rm reg}$ (otherwise Theorem 12.18.15 applies).
+
+Show: for each normal projective model $M$ with $c_M(\nu_1)$ regular, there is a projective birational morphism $W \to M$, with $W$ a normal projective model, such that $c_W(\nu_1)$ and $c_W(\nu_2)$ are regular.
+
+Lean: none.
+
+Status: open. By Corollary 12.18.6 it is equivalent to $\mathrm{Fund}_4(\{\nu_1, \nu_2\})$ for each mixed pair.
+
+**Problem 12.18.31 (the relative core for one valuation).** Show that each valuation $\nu$ of $K/k$ with local uniformization has $\mathrm{LU}^{\rm reg}$ (Definition 12.18.13).
+
+Lean: none.
+
+Status: open. We know these facts.
+
+- It implies $\mathrm{Sim}(N_0)$ for each finite set $N_0$ of valuations with local uniformization (Theorem 12.18.15).
+- It follows from $\mathrm{Fund}_4$ (Proposition 12.18.16, part 1), and it is itself an instance of $\mathrm{Fund}_4$ for the set $N_M \cup \{\nu\}$ (Proposition 12.18.16, part 2).
+- It holds for divisorial valuations (Proposition 12.18.14).
+- It is not known for any valuation that is not divisorial, not even for one valuation of rank 1 and rational rank 4. Theorem 12.18.27 does not give it, because $\mathrm{Reg}\, M$ carries infinitely many valuations.
+- The natural attempt with K1 is the ping-pong of Remark 12.18.17, part 3, which is the termination question (N4) of Section 3.25.
+
+Two refinements of Problem 12.18.30 show where the difficulty is. If $\nu_1$ and $\nu_2$ are independent, a function $f$ with $f \in \mathfrak{m}_{\nu_1}$ and $f^{-1} \in \mathfrak{m}_{\nu_2}$, chosen with the approximation theorem so that the same holds for all the nontrivial coarsenings, separates the centers of $\nu_1$ and $\nu_2$ on the normalized join of $M$ and the graph of $f$. Then Lemma 12.18.10 would apply if the modification of local uniformization for $\nu_1$ could be chosen to be an isomorphism away from the fibre $f = 0$, and the one for $\nu_2$ away from the fibre $f = \infty$. We cannot prove this localized form of local uniformization, and we know no counterexample. If $\nu_1$ and $\nu_2$ have a common nontrivial coarsening $\omega$, then each solution must make the center of the finest common coarsening regular and keep it regular, as in Example 12.18.12. If $\omega$ is divisorial, Proposition 12.18.14 makes its center a divisor without a change over $\mathrm{Reg}\, M$. Then one needs simultaneous local uniformization of the residue valuations on the exceptional divisor together with the regularity of the ambient space. This is a relative form of the same problem in dimension 3.
+
+**Conjecture 12.18.32 (the Abhyankar part).** $\mathrm{SimLU}(N_0)$ holds for each finite set $N_0$ of Abhyankar valuations of $K/k$. In particular $\mathrm{Fund}_4(N_0)$ holds for each pair $(V_0, V_1)$ with $N_0 \subseteq N(V_0, V_1)$.
+
+Lean: none.
+
+Status: open. The proof of Theorem 12.18.27 has four steps, and we expect each to extend.
+
+1. A common transcendence basis $T$ adapted to each $\nu_j$ in the sense of [KK05, Theorem 3.4] (Lemma 12.18.23). In general this is [KK03, Remark 6.3]. That remark is in the unpublished preprint only, and it is stated there without proof. It uses the approximation theorem of Ribenboim for incomparable valuations.
+2. A toric step for the restrictions $\omega_j = \nu_j|_{k(T)}$ with separate sets $S_j$ (Lemma 12.18.21).
+3. An étale primitive element $u$ of $K/k(T)$ that works at all the $\nu_j$ at once (Lemma 12.18.25).
+4. The descent $\mathcal{O}_{\nu_j} = (\mathcal{O}_{\omega_j}[u])_{\mathfrak{m}_{\nu_j}}$ (Lemma 12.18.26), and the étale lift (Theorem 12.18.27).
+
+Steps 1 and 4 should go through for all Abhyankar valuations with the same proofs, if [KK03, Remark 6.3] is proved for step 1, and with the absolute inertia field in place of the henselization in step 4. The open points are these.
+
+- (G1) Step 2 for monomial valuations of higher rank and with residue transcendence degree $\tau > 0$. This is a toric statement for valuations of $k(x, y)$ given by an ordered group of rank up to 4 on the variables $x$ and a generic point in the variables $y$.
+- (G2) Step 3 in general: a semilocal form of [KK03, Lemma 6.4] for a ring $\mathcal{O}_{\omega_1} \cap \dots \cap \mathcal{O}_{\omega_m}$ with several different restrictions $\omega_i$, when the extensions of the $\omega_i$ to $K$ need not be independent and the residue fields need not be $k$.
+
+We expect (G1) to follow from a toric argument as in Lemma 12.18.21, with the order of $\mathbb{Z}^r$ realized by finitely many real weights, and (G2) from the general approximation theorem. We have not carried this out.
+
+**Problem 12.18.33 (the first case not covered).** In $K = k(x_1, \dots, x_4)$, let $\nu_1$ be the monomial valuation in $x$ with the weights $(1, \sqrt2, \sqrt3, \sqrt5)$. Let $y = (x_1, x_2 + x_1, x_3, x_4)$, let $\bar u$ be the monomial valuation in $y_1, y_2, y_3$ on $k(y_1, y_2, y_3)$ with the weights $(1, \sqrt6, \sqrt7)$, and let $\nu_2 = \mathrm{ord}_{y_4} \circ \bar u$, the composite valuation. Then $\nu_2$ is an Abhyankar valuation of rank 2 with the value group $\mathbb{Z} \times (\mathbb{Z} + \mathbb{Z}\sqrt6 + \mathbb{Z}\sqrt7)$, ordered lexicographically. The value groups of $\nu_1$ and $\nu_2$ are not isomorphic, and $\nu_2$ does not have rank 1. Prove $\mathrm{Sim}(\{\nu_1, \nu_2\})$.
+
+Lean: none.
+
+Status: open. It is the smallest test of Conjecture 12.18.32: (G1) with rank 2.
+
+### Relation to the rest of the handbook
+
+1. Problem 3.67.16 asks for a repair of an admissible pair by controlled blowups. The results of this section build $W$ from scratch over the normalized join (Theorem 12.18.5), so they do not touch Problem 3.67.16. Proposition 12.18.18 shows that for two valuations the chains of length at least 1 never matter.
+2. Open item 6 of Section 3.67 is now the pair of Problems 12.18.30 and 12.18.31. The cases of the list above are known or proved here.
+3. The finite form is a test, not a step. A full proof of Conjecture 12.18.32 and of Problem 12.18.30 does not give $\mathrm{Fund}_4$, because $N$ is infinite (Remark 12.18.17, part 2). Problem 12.18.31 for all valuations comes closest, and it follows from $\mathrm{Fund}_4$.
+
+### Lean
+
+No statement of this section is in Lean. The related Lean statements are these. The finite form $\mathrm{Fund}_4(N_0)$ is `Singularity.T8FundamentalRoute.FundamentalOn`, for complete normal Zariski models, and `Singularity.T8FundamentalRoute.FundamentalOn.mono` restricts it to subsets. Proposition 12.7.18 is `Singularity.T8FundamentalRoute.fundamentalOn_of_divisorial`, and Theorem 12.7.13, part 2, is `Singularity.T8FundamentalRoute.fundamentalOn_of_weakPatchingCondition`. The chain criterion, Theorem 12.7.15, is `Singularity.weakPatching_iff_not_hasBadChain`. The affine form of local uniformization for one valuation is `Singularity.HasLocalUniformization`, and the normalized join of two projective Zariski models is projective by `Singularity.T8ProjectiveModels.isProjectiveNormal_normalization_join`. A Lean form of Theorem 12.18.5, Proposition 12.18.9 and Theorem 12.18.27 would need the projective normalized join, Lemma 12.18.3 and, for Theorem 12.18.27, henselizations and the Generalized Stability Theorem, which Mathlib does not have.
+
+### Exercises
+
+1. Let $N_0 \subseteq N'_0$ be finite sets of valuations. Show that $\mathrm{Sim}(N'_0)$ implies $\mathrm{Sim}(N_0)$, and that $\mathrm{SimLU}(N'_0)$ implies $\mathrm{SimLU}(N_0)$. Hint: the first claim is direct. For the second, a finite set $S \subseteq \bigcap_{\nu \in N_0} \mathcal{O}_\nu$ need not lie in the smaller ring $\bigcap_{\nu \in N'_0} \mathcal{O}_\nu$, so use Theorem 12.18.5.
+2. Let $X = \mathbb{P}^1_{\mathbb{F}_2}$. Show that its three rational points lie in no common affine open set of the form $D_+(f)$ with $f$ of degree 1, but that they lie in $D_+(f)$ for a form $f$ of degree 2. Hint: each nonzero linear form over $\mathbb{F}_2$ vanishes at one of the three points. Try $f = x^2 + xy + y^2$.
+3. Let $\nu$ be a valuation of rank 2, and let $\omega$ be its coarsening of rank 1. Show that $c_X(\nu) \in \overline{\{c_X(\omega)\}}$ on each model $X$ on which $\nu$ has a center. Give an example where $c_X(\omega)$ is regular and $c_X(\nu)$ is singular. So the converse of Proposition 12.18.8 is false. Hint: on a normal model, take for $\omega$ the order of vanishing along a prime divisor $D$ that passes through a singular point $x$, and compose it with a valuation of $k(D)$ with the center $x$ on $D$.
+4. In Example 12.18.12, compute the value groups of $\nu_1$ and $\nu_2$ when $\bar u_1$ and $\bar u_2$ are monomial valuations of $k(E)$ in local coordinates at $e_1$ and $e_2$ with the weights $(1, \sqrt2, \sqrt3)$ and $(1, \sqrt6, \sqrt7)$. Hint: the value group of a composite valuation is an extension of the value group of $\bar u_i$ by $\mathbb{Z}$, with the lexicographic order.
+5. Run the blowups of the proof of Proposition 12.18.14 for $M = \mathbb{P}^2_k$ and the order of vanishing $d$ along the exceptional curve of the blowup of the origin. The proof does not use the dimension. Show that $R_1 = \mathcal{O}_d$. Hint: $\mathcal{O}_d = k[x, y/x]_{(x)}$.
+6. In Proposition 12.18.18, take $\ell = a$. Show directly from Definition 12.7.12 that (A$^{\rm w}$)$(N_0)$ holds. Hint: $\ell \in U_2$.
+7. Prove Exercise 8 of Section 3.25 when $S$ is a single monoidal transform of $R$ along a prime $P$ of height 2, without Proposition 12.18.19. Hint: the closed set $V(P) = \operatorname{Spec} R/P$ of $\operatorname{Spec} R$ is regular, because each localization of the regular local ring $R/P$ is regular. So you can blow it up at once.
+8. In Lemma 12.18.21, take $n = 1$, $\beta_1 = (1, \sqrt2, \sqrt3, \sqrt5)$ and $S_1 = \{x_2 / x_1\}$. Find a cone $\tau_1$ and describe a regular fan that works. Hint: you need $u_2 > u_1$ on $\tau_1$.
+9. In Lemma 12.18.24, show that the fixed field in $\bar E$ of the group $\{\sigma \in \operatorname{Aut}(\bar E/E) : \bar\omega_j \circ \sigma = \bar\omega_j\}$ contains the perfect hull of $E$ when $k$ has characteristic $p > 0$. Show that its value group is $\omega_j E \otimes \mathbb{Z}[1/p]$. This is why the proof works in $E^{\rm sep}$. Hint: each automorphism of $\bar E$ fixes the purely inseparable closure of $E$.
+10. In Example 12.18.28, find the constants $c(\nu')$ of the proof of Lemma 12.18.25 for the four extensions $\nu_1$, $\nu_1 \circ \sigma$, $\nu_2$, $\nu_2 \circ \sigma$ for the given $u$. Show that they are not pairwise distinct, and explain why $u$ still satisfies Lemma 12.18.25. Hint: $c(\nu_1) = 0$, $c(\nu_1 \circ \sigma) = -1$, $c(\nu_2) = -1$ and $c(\nu_2 \circ \sigma) = 0$. Part 2 compares only extensions of the same $\omega_j$.
+
+### What this section does not prove
+
+- It does not prove $\mathrm{Fund}_4(N_0)$ for all finite sets $N_0$, and it does not prove Problems 12.18.30, 12.18.31 and 12.18.33 or Conjecture 12.18.32.
+- It does not prove [KK03, Theorem 1.4]. Corollary 12.18.7 is conditional on it. We do not repair the gap of [KK03, Lemma 6.2], and we do not check its residue part for $\tau > 0$.
+- It does not prove K2 (Conjecture 12.1.10), $\mathrm{Fund}_4$ or $\mathrm{RSF}_3$, and it does not touch Problem 3.67.16.
+- It does not prove the strong variant of $\mathrm{RSF}(R, S)$ in Proposition 12.18.19.
+- It does not prove the cited results: the Generalized Stability Theorem [KK05, Theorem 3.1], [Kuh10], [KK05, Corollaries 2.2 and 3.3], the approximation theorem and the facts on henselization of [EP], the facts of [Stacks] on henselization, and the toric facts of [Ful93] and [CLS]. We did not check the numbering of the theorems of [EP] against the book.
+
+### Status
+
+- Proposition 12.18.2, Lemmas 12.18.3 and 12.18.4, Theorem 12.18.5, Corollary 12.18.6, Propositions 12.18.8 and 12.18.9, Lemmas 12.18.10 and 12.18.11, Example 12.18.12, Propositions 12.18.14, 12.18.16, 12.18.18 and 12.18.19, Theorem 12.18.15, Lemma 12.18.21 and Proposition 12.18.22 are proved here. They are elementary consequences of known results, and we do not claim that they are new.
+- Lemmas 12.18.23 to 12.18.26, Theorem 12.18.27 and Example 12.18.28 are proved here, given the cited results of [KK05], [Kuh10], [EP], [Stacks] and [Mat]. The proof of Theorem 12.18.27 is new in this handbook and has had one independent check. No outside expert has read it yet.
+- Corollary 12.18.7 is conditional on [KK03, Theorem 1.4], a theorem of the unpublished preprint arXiv:math/0304159v1. It is not a published theorem.
+- Problems 12.18.30, 12.18.31 and 12.18.33 and Conjecture 12.18.32 are open.
+- The section comes from the research note on $\mathrm{Fund}_4$ for two and for finitely many valuations of this project, and from the referee report on it. Proposition 3.1 of the note is Proposition 12.18.2, Lemma 3.2 is Lemma 12.18.3, Theorem 3.3 is Theorem 12.18.5, Corollary 3.4 is Corollary 12.18.6, Corollary 3.5 is Corollary 12.18.7, Propositions 3.6 and 3.7 are Propositions 12.18.8 and 12.18.9, Lemmas 3.8 and 3.9 are Lemmas 12.18.10 and 12.18.11, Example 3.10 is Example 12.18.12, Definition and Proposition 3.13 are Definition 12.18.13 and Proposition 12.18.14, Theorem 3.14 is Theorem 12.18.15, Proposition 3.15 is Proposition 12.18.16, Remarks 3.16 and 3.17 are Remark 12.18.17, Proposition 3.18 is Proposition 12.18.18, Proposition 3.21 is Proposition 12.18.19, Remark 3.22 is Remark 12.18.20, Proposition 3.23 is Proposition 12.18.22, Lemmas 3.24 to 3.28 are Lemma 12.18.21 and Lemmas 12.18.23 to 12.18.26, Theorem 3.29 is Theorem 12.18.27, Example 3.30 is Example 12.18.28, Problems 4.1 and 4.2 are Problems 12.18.30 and 12.18.31, Conjecture 4.3 is Conjecture 12.18.32, and Problem 4.4 is Problem 12.18.33. Lemma 12.18.4 is new here; it is the step that the note repeats in Corollary 3.5, Proposition 3.23 and Theorem 3.29.
+- While we checked the note, we made these corrections, after the referee report. The henselization in Lemma 12.18.24 is taken in $E^{\rm sep}$, not in $\bar E$: in characteristic $p$ the fixed field in $\bar E$ is the perfect hull of the henselization, and its value group is too large (Exercise 9). We added the fact $L^h = L \cdot E^h$ for algebraic $L$, and we read $g \in D_j$ as a statement on the restriction of $g$ to $E^{\rm sep}$. The citations of Knaf and Kuhlmann are split between the published paper [KK05], which has Theorems 1.1, 1.2, 3.1, 3.4, 4.1 and 5.3, Corollaries 1.3, 2.2, 3.3 and 5.2 and Lemma 5.1, and the preprint [KK03], which alone has Theorem 1.4, Section 6, Lemmas 6.1 to 6.4 and Remark 6.3. The minimal polynomial is called $\mu$, and the constants of Lemma 12.18.25 are pairwise distinct for all the valuations. The toric step uses a complete fan with a projective toric variety, so it needs no relative projectivity criterion. The proof of Proposition 12.18.14 does not use the lemma of Zariski. Example 12.18.12 is placed on a projective model. The second composite in Proposition 12.18.19 is empty, and Definition 3.25.8 now says that this is allowed.
+- In Lean, none of these statements is formalized. The related Lean statements are listed in the subsection Lean.
+
+### Notes and references
+
+- [KK05] H. Knaf and F.-V. Kuhlmann, Abhyankar places admit local uniformization in any characteristic, Ann. Sci. École Norm. Sup. (4) 38 (2005), 833 to 846. Used: Theorem 3.1 (the Generalized Stability Theorem, quoted there), Corollary 2.2, Corollary 3.3 and Theorem 3.4, in Lemmas 12.18.23 and 12.18.24; Theorem 1.1, through Volume 5, Theorem 2.2.1, for local uniformization of Abhyankar valuations. The published paper has Sections 1 to 5 only.
+- [KK03] H. Knaf and F.-V. Kuhlmann, the same title, preprint arXiv:math/0304159v1 (2003), Sections 1 to 6. Not published in this form. Used: Theorem 1.4, in Corollary 12.18.7, with the caveat stated there; Section 6, Lemma 6.2, Remark 6.3 and Lemma 6.4, for comparison.
+- [Kuh10] F.-V. Kuhlmann, Elimination of ramification I: the generalized stability theorem, Trans. Amer. Math. Soc. 362 (2010). Used: the Generalized Stability Theorem, the primary source of [KK05, Theorem 3.1].
+- [EP] A. J. Engler and A. Prestel, Valued Fields (2005). Used: Theorem 2.4.1 (approximation for independent valuations), Theorem 3.1.3 (integral closure), Theorem 3.2.15 (conjugacy of extensions) and Section 5.2 (henselization, and $L^h = L \cdot E^h$). We did not check the numbering against the book.
+- [Abh56] S. S. Abhyankar, On the valuations centered in a local domain, Amer. J. Math. 78 (1956). Used: the inequality of Abhyankar.
+- [Stacks] The Stacks project. Used: Tags 00UB (standard étale), 00U2 (composites of étale maps), 04GV and 08HT (construction and uniqueness of the henselization), 07QM (the henselization is faithfully flat), 05CK (faithfully flat extensions and ideals) and 0ASK (the henselization of a valuation ring).
+- [Mat] H. Matsumura, Commutative Ring Theory (1986). Used: Theorems 12.2, 15.5, 15.6, 19.3, 20.3, 23.7 and 31.4.
+- [Har] R. Hartshorne, Algebraic Geometry (1977). Used: Chapter I, Theorem 3.9A; Chapter II, Exercise 3.8, Corollary 7.15 and Theorem 7.17.
+- [ZS2] O. Zariski and P. Samuel, Commutative Algebra II (1960). Used: Chapter VI, Section 14, for the model on which a divisorial valuation has a center of codimension 1.
+- [Liu] Q. Liu, Algebraic Geometry and Arithmetic Curves (2002). Used: Proposition 3.3.36, for comparison with Lemma 12.18.3.
+- [BH] W. Bruns and J. Herzog, Cohen-Macaulay Rings (1993). Used: Lemma 1.5.10, homogeneous prime avoidance.
+- [Ful93] W. Fulton, Introduction to Toric Varieties (1993). Used: Sections 1.3, 1.5 and 3.1, for affine charts, projective toric varieties from polytopes, and the distinguished points.
+- [CLS] D. A. Cox, J. B. Little and H. K. Schenck, Toric Varieties (2011). Used: Theorem 11.1.9, regular refinements by star subdivisions with a projective morphism.
+- [KKMS] G. Kempf, F. Knudsen, D. Mumford and B. Saint-Donat, Toroidal Embeddings I (1973). Used: Chapter I, for toric varieties over each field.
