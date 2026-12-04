@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Changed
+
+- Volume 9, Sections 3.55, 6.2, 6.7, 6.8, 6.9, 7.2, 7.4, 7.5, 7.9, 7.12 and 9.4: the Lean lines record tamnd/singularity-lean#861, tamnd/singularity-lean#889, tamnd/singularity-lean#941, tamnd/singularity-lean#942, tamnd/singularity-lean#943 and tamnd/singularity-lean#944 (#715). The embedding of Proposition 7.5.34 (Proposition 3.50.5) is in Lean as `Singularity.T7GoodRing.goodRingLeHenselization`, with no named hypothesis, and Hypotheses 7.12.1 and 7.12.2 and Section 6.7 now say so. Proposition 7.2.14 (6.8.11) and both directions of Theorem 7.2.15 (6.8.12) are in Lean. Theorem 7.4.19 for $d = m + 1$ and Proposition 7.4.25 are stated in Lean with Theorem 3.52.6 supplied (`Singularity.T3PerturbDischarged`), so only the quoted theorems of Temkin and of Knaf and Kuhlmann stay as named hypotheses. The basic facts of Hypothesis 7.12.5 (Lemma 3.45.5, part 2, Lemma 3.55.6, part 4, and Lemma 6.2.1) are in Lean. Lemma 9.4.2 is the case of one generator of `Singularity.T3DistanceBound.isAnalyticBound_of_distance`.
+
 ## [0.13.11] - 2026-12-04
 
 ### Added
