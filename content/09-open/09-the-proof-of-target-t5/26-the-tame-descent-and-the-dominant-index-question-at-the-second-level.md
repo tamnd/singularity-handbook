@@ -14,7 +14,7 @@ This section makes one observation and follows it through. The proofs of Section
 
 With this word the section proves the following. The type of $t_2$ passes between $N_1$ and every algebraic extension of $N_1$, in the form of pseudo Cauchy sequences that a formal proof needs (Proposition 9.26.5). A polynomial in a t-element is a t-element (Proposition 9.26.6), and the type of an Artin-Schreier generator is an exact distance equation (Proposition 9.26.8). The tame descent holds over every henselian base $B$ between $h(K_0)$ and $L$ when $L(y)$ has a t-coordinate over $B(y)$ (Theorem 9.26.11). A Galois invariant Artin-Schreier class descends (Lemma 9.26.15). On Question 9.6.11 we prove that a representative of degree less than $p$ always gives a positive answer (Proposition 9.26.18), that the obstruction (O0) of Question 9.6.18 disappears (Corollary 9.26.20), and that a peeling process answers the question under three hypotheses (Theorem 9.26.25). The main hypothesis splits into two parts (P1) and (P2) (Proposition 9.26.26). Last, we state a form $\mathrm{HR}^t(L)$ of the henselian rational form after a tame base change that gives T5-HR for $L$ with no further descent argument (Proposition 9.26.29).
 
-The section does not prove T5-HR in any new cell. It does not answer Question 9.6.11. It refers to Sections 9.24 and 9.25 only by number, and it does not use their results.
+The section does not prove T5-HR in any new cell. It does not answer Question 9.6.11. Section 9.28 answers it in the negative (Theorem 9.28.23 and Corollary 9.28.25). It refers to Sections 9.24 and 9.25 only by number, and it does not use their results.
 
 ### Setting
 
@@ -427,7 +427,7 @@ This statement is not in Lean.
 
 In both cases T5-HR holds for $N_2(\theta)$ by Proposition 9.6.10.
 
-Status: conditional. The proof is a result of this project, and a second reader of the project checked it and found no error. The hypotheses of part 2 are not proved. No outside expert has read it.
+Status: conditional. The proof is a result of this project, and a second reader of the project checked it and found no error. The hypotheses of part 2 are not proved, and (P) is false in general: Theorems 9.28.19 and 9.28.23 give defect steps where $\mu^* < 0$ is attained and (P1) or (P2) fails. Part 2 stays true as an implication. No outside expert has read it.
 
 This statement is not in Lean.
 
@@ -456,13 +456,13 @@ Conversely let (P) hold. Then (P2) holds, because it is a special case. Assume t
 
 At the first level the content of (P1) is known in two forms. A representative with $1 \in M(f)$ comes from the Frobenius reduction (Theorem 4.4.4, Case 1, through Corollary 4.3.11, part 3). And the configuration of Example 4.4.8, $M(f) = \{J\}$ with $\beta_J \notin p\Gamma$, is excluded by Lemma X in the block on the irrational case after the proof of Theorem 4.4.4, without Corollary 4.3.11, part 5. Peeling moves the obstructions (O2) and (O4) of Question 9.6.18 into (P1). It does not remove them.
 
-Later work of the project, which a later section will write up in full, gives the following. We state it without proofs. A second reader of the project checked the proofs and found no error. No outside expert has read them. The work is in Setting H of Section 3.60: $t_1, t_2$ lie in the Hahn field $H = k((x^\Gamma))$, and an element of $H$ is *odd* if its support lies in $\Gamma \setminus p\Gamma$. Let $t_2$ be a t-element over $N_1$, and say that $f \in R$ is *odd dominant* if $\mu_f < 0$, $1 \notin M(f)$, and $\beta_i(f) \notin p\Gamma$ for each $i \in M(f)$.
+Section 9.28 writes up the following in full, with proofs. We state it here without proofs. A second reader of the project checked the proofs and found no error. No outside expert has read them. The work is in Setting H of Section 3.60: $t_1, t_2$ lie in the Hahn field $H = k((x^\Gamma))$, and an element of $H$ is *odd* if its support lies in $\Gamma \setminus p\Gamma$. Let $t_2$ be a t-element over $N_1$, and say that $f \in R$ is *odd dominant* if $\mu_f < 0$, $1 \notin M(f)$, and $\beta_i(f) \notin p\Gamma$ for each $i \in M(f)$.
 
-- The exact form of (P1). If some $f \in R$ is odd dominant, then for each sequence $a_r \in N_1$ that approximates $t_2$ and each large $r$, the class $f(a_r) + \wp(N_1)$ contains no odd element of $N_1$. So this class is a defect class of $N_1$ (alternative D) or a ramified class of $N_1$ with no odd element (alternative R). The proof uses the algebraic point test, and it does not use $t_2 \in H$. The same proof at the first level shows that no representative of a first level defect step is odd dominant. This generalizes Lemma X from $M(f) = \{J\}$ to arbitrary dominant sets. With peeling at each index of $M(f)$ whose value lies in $p\Gamma$, it shows that each maximizer has $1$ in its dominant set. A representative that is not a maximizer can have $1 \notin M(f)$: if $M(f_1) = \{1\}$ and $D \in K_0$ is a monomial with $\nu(D)$ small enough, then $f_1 + D^pS^p - DS$ is a representative with the dominant set $\{p\}$.
+- The exact form of (P1). If some $f \in R$ is odd dominant, then for each sequence $a_r \in N_1$ that approximates $t_2$ and each large $r$, the class $f(a_r) + \wp(N_1)$ contains no odd element of $N_1$. So this class is a defect class of $N_1$ (alternative D) or a ramified class of $N_1$ with no odd element (alternative R). The proof uses the algebraic point test, and it does not use $t_2 \in H$. The same proof at the first level shows that no representative of a first level defect step is odd dominant. This generalizes Lemma X from $M(f) = \{J\}$ to arbitrary dominant sets. With peeling at each index of $M(f)$ whose value lies in $p\Gamma$, it shows that at the first level each maximizer has $1$ in its dominant set. At the second level this fails (Theorem 9.28.23). A representative that is not a maximizer can have $1 \notin M(f)$: if $M(f_1) = \{1\}$ and $D \in K_0$ is a monomial with $\nu(D)$ small enough, then $f_1 + D^pS^p - DS$ is a representative with the dominant set $\{p\}$.
 - The case $\lambda_1 = \infty$. Each henselian field $B$ with $K_0 \subseteq B \subseteq \hat K_0$ has the property that each class $a + \wp(B)$ contains an odd element of $B$. If $\lambda_1 = \infty$, then $t_1 \in \hat K_0$ by Lemma 3.54.10, parts 1 and 2, so $N_1 \subseteq \hat K_0$. Then no element of $R$ is odd dominant, and (P1) holds for every defect step over $N_2$, with no further hypothesis. In this cell (P2), the case $\mu^* = 0$ and the attainment of $\mu^*$ stay open.
 - The test case of Proposition 4.4.5. For $t_1 = \wp(\sigma)$ as in Proposition 4.4.5 with $\lambda_1 < \infty$, the class of $t_1$ is a defect class of $N_1$, so alternative D occurs. When $t_2$ is a t-element over this $N_1$, it gives, for suitable polynomials $P$, defect steps $\wp(\theta) = t_1 + P(t_2)$ over $N_2$ with a representative whose dominant set is $\{p\}$ and whose value at $p$ lies outside $p\Gamma$. If the coefficients of $P$ lie in $h(k(x, t_2))$, then $N_2(\theta) = h(k(x, \theta, t_2))$, so T5-HR holds for $N_2(\theta)$ after the exchange of $t_1$ for $\theta$. More generally, if the class of $g$ contains $ut_1 + v$ with $u \ne 0$ and $u, v \in h(k(x, t_2))$, then $N_2(\theta) = h(k(x, \theta', t_2))$ for a root $\theta'$ of $\wp(X) = ut_1 + v$.
 
-These steps are a candidate counterexample to the first half of Question 9.6.11, and only a candidate. They are of neither kind of Definition 9.26.17 if three hypotheses hold: a parity property of the Artin-Schreier classes of this $N_1$; the absence of a representative $f_1(t_2)$ with $M(f_1) = \{1\}$ in the class of $g$; and the existence of a t-element $t_2$ over this $N_1$ with the needed parameters. None of the three is proved, and Question 9.6.11 stays open. But the steps with the coefficients of $P$ in $h(k(x, t_2))$ are henselian rational in each case, so a proof of T5-HR through the dominant index must allow a change of the generators $t_1, t_2$.
+Section 9.28 shows that these steps answer the first half of Question 9.6.11 in the negative. No parity property is needed (Theorem 9.28.19), and for a countable $k$ a t-element $t_2$ with the needed parameters exists (Lemma 9.28.22). Theorem 9.28.23 gives explicit data, and Corollary 9.28.25 shows that the second half fails at the first field of the chain with the coordinate $t_2$. The steps with the coefficients of $P$ in $h(k(x, t_2))$ are henselian rational, so a proof of T5-HR through the dominant index must allow a change of the generators $t_1, t_2$. Section 9.28 studies this change.
 
 At a maximizer $f$ with $M(f) = \{J\}$ and $J > 1$, Proposition 9.26.23, part 2, already forces $\beta_J \notin p\Gamma$. So for such $f$ the hypothesis (P) says that they do not exist. It is a statement of nonexistence, not a statement about values.
 
@@ -522,7 +522,7 @@ This statement is not in Lean.
 
 The section reduces the second level tame descent to the type of one coordinate, and it reduces the first half of Question 9.6.11 to three statements about the set $R$. These are open:
 
-- (P1) and (P2) of Proposition 9.26.26. (P2) is the second level form of Theorem 4.4.2. (P1) carries the obstructions (O2) and (O4). By Remark 9.26.27, (P1) holds when $\lambda_1 = \infty$, and in general it fails only through the classes of $N_1$ (alternatives D and R).
+- (P1) and (P2) of Proposition 9.26.26 in the cell $\lambda_1 = \infty$, where (P1) holds (Theorem 9.28.10). In general both fail (Theorem 9.28.19), and Question 9.6.11 has a negative answer (Corollary 9.28.25).
 - The case $\mu^* = 0$, the place of (O3).
 - The attainment of $\mu^*$ when $\mu^* < 0$.
 - The hypothesis (H2) of Corollary 9.6.17 without (AM$^*$). By Proposition 9.26.21 it is a statement over $N_1$ about the single element $\theta^*$.
@@ -530,7 +530,7 @@ The section reduces the second level tame descent to the type of one coordinate,
 - The tame descent statement of Remark 9.26.16 in general, and which steps of the chain of Proposition 9.6.7 satisfy the hypotheses of Lemma 9.26.15.
 - All forms of these results over the fields $L_i$ of the chain. They need Proposition 9.6.10 over $L_i$, which is not written.
 
-No counterexample to Question 9.6.11 is known. Remark 9.26.27 describes a candidate that depends on three unproved hypotheses, and the candidate steps are henselian rational.
+Section 9.28 gives a counterexample to Question 9.6.11 (Theorem 9.28.23 and Corollary 9.28.25). Its steps are henselian rational, and Section 9.28 states a widened question that allows a change of the generators (Definition 9.28.26).
 
 ### Exercises
 
@@ -545,7 +545,7 @@ No counterexample to Question 9.6.11 is known. Remark 9.26.27 describes a candid
 ### What this section does not prove
 
 - It does not prove T5-HR in any new cell.
-- It does not answer Question 9.6.11. It answers the first half for steps with $\mu^* > 0$, for steps with a representative of degree less than $p$, and, under (P), for steps where $\mu^* < 0$ is attained.
+- It does not answer Question 9.6.11. It answers the first half for steps with $\mu^* > 0$, for steps with a representative of degree less than $p$, and, under (P), for steps where $\mu^* < 0$ is attained. Section 9.28 answers the question in the negative.
 - It does not prove (P1), (P2), the case $\mu^* = 0$ or the attainment of $\mu^*$.
 - It does not prove (H2) of Corollary 9.6.17 without (AM$^*$), and it does not decide whether (AM$^*$) holds for $N_1$ for some $t_1$.
 - It does not prove the tame descent statement of Remark 9.26.16 in general. It proves it only when a t-coordinate over a base $B(y)$ with $B \subseteq L$ is given.
@@ -554,7 +554,7 @@ No counterexample to Question 9.6.11 is known. Remark 9.26.27 describes a candid
 
 ### The next step
 
-The main open hypothesis is (P1) when $\lambda_1 < \infty$. A first concrete task is to decide the three hypotheses of the candidate of Remark 9.26.27 for the $t_1$ of Proposition 4.4.5, and to test the subfamily of Section 3.60 (Example 9.6.19). There the Artin-Schreier classes of $N_1$ are explicit. In parallel, Question 9.6.11 should be tested in a form that allows a change of the generators. After (P), the next targets are the attainment of $\mu^*$ and the case $\mu^* = 0$. At the first level the case $\mu' = 0$ is a separate argument (Theorem 4.4.4, Case 2), and we expect the same here.
+Section 9.28 shows that (P1) fails in general when $\lambda_1 < \infty$. It decides the three hypotheses of the candidate of Remark 9.26.27 for the $t_1$ of Proposition 4.4.5, and it answers Question 9.6.11 in the negative. The next task is the form of the question that allows a change of the generators (Definition 9.28.26), and the subfamily of Section 3.60 (Example 9.6.19). After (P), the next targets are the attainment of $\mu^*$ and the case $\mu^* = 0$. At the first level the case $\mu' = 0$ is a separate argument (Theorem 4.4.4, Case 2), and we expect the same here.
 
 On the formal side, the order is: Proposition 9.26.5, part 1, in the form of sequences; Proposition 9.26.18, part 3, and its transfer to $N_1(y)$; Lemma 9.26.19 and the first part of Corollary 9.26.20, which does not need Definition 9.6.16; then the condition $\mathrm{HR}^t(L)$ and Proposition 9.26.30, part 1; and last the port of Theorem 9.26.11 (Remark 9.26.31, item 4).
 
@@ -563,7 +563,7 @@ On the formal side, the order is: Proposition 9.26.5, part 1, in the form of seq
 - Lemmas 9.26.3, 9.26.7 and 9.26.19 are elementary, and we do not claim that they are new. Part 3 of Lemma 9.26.3 is due to Kaplansky.
 - Proposition 9.26.18 is known in substance in parts 1 and 2. Its part 3 and its consequence are results of this project.
 - Propositions 9.26.5, 9.26.6, 9.26.8, 9.26.9, 9.26.21, 9.26.22, 9.26.23, 9.26.26, 9.26.29 and 9.26.30, Lemmas 9.26.10, 9.26.12 and 9.26.15, Theorem 9.26.11 and Corollaries 9.26.13, 9.26.14 and 9.26.20 are results of this project. A second reader of the project checked their proofs and found no error. Lemma 9.26.10 is a check of the proofs of Section 4.5.
-- Theorem 9.26.25 is conditional. Its part 2 rests on (P), on $\mu^* < 0$ and on the attainment of $\mu^*$, and these are not proved.
+- Theorem 9.26.25 is conditional. Its part 2 rests on (P), on $\mu^* < 0$ and on the attainment of $\mu^*$. Section 9.28 shows that (P) is false in general.
 - Remark 9.26.16 contains one HEURISTIC sentence.
 - The equivalence of (AM$^*$) with algebraic maximality is cited from [Kap42] without a theorem number, and it is not used.
 - The distance statement of Proposition 9.26.5, part 4, and parts 1 and 2 of Proposition 9.26.18 over $N_1$ are in Lean (Remark 9.26.31). None of the other statements is in Lean.
