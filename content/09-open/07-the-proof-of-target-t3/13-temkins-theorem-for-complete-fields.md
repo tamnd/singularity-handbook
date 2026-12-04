@@ -12,7 +12,7 @@ Section 7.4 uses two results of Temkin's paper [Tem13] on inseparable local unif
 
 Temkin's proof has three ingredients. The first is a theorem from an earlier paper [Tem3, Theorem 6.3.1(i)]: over a base whose value group is divisible and whose residue field is algebraically closed, a one-dimensional field of type 4 that is split over the base is the closure of $k(T)$. The second is the split criterion [Tem13, Corollary 3.1.11] and the theorem of Ax and Sen. The third is an assembly. It passes from the closure of the tame closure of $k$ down to $k$ with a theorem of Ducros on tame forms of discs, and Theorem 7.4.41 is the field form of that step.
 
-This section starts with the second ingredient, because the others use it. It proves [Tem13, Proposition 3.1.7] by a trace estimate and again by a Sylow argument (Proposition 7.13.5), and so the quoted Theorem 7.4.37 is now a theorem with a proof in this handbook. It proves the split criterion (Corollary 7.13.9) and the theorem of Ax and Sen in the form that Temkin uses (Theorem 7.13.10). Then it proves the first ingredient, Theorem A (Theorem 7.13.29). For this it needs tame-closed bases, fields of type 4, a Gauss function at a point, the equations $T^p - aT + b$ of the steps of degree $p$, a normal form of such equations, and a perturbation lemma. The assembly is not yet written in this section. Until it is, Theorem 7.4.13 stays a quoted input of the chapter.
+This section starts with the second ingredient, because the others use it. It proves [Tem13, Proposition 3.1.7] by a trace estimate and again by a Sylow argument (Proposition 7.13.5), and so the quoted Theorem 7.4.37 is now a theorem with a proof in this handbook. It proves the split criterion (Corollary 7.13.9) and the theorem of Ax and Sen in the form that Temkin uses (Theorem 7.13.10). Then it proves the first ingredient, Theorem A (Theorem 7.13.29). For this it needs tame-closed bases, fields of type 4, a Gauss function at a point, the equations $T^p - aT + b$ of the steps of degree $p$, a normal form of such equations, and a perturbation lemma. Last it proves the assembly. Theorem B (Theorem 7.13.35) passes from the closure of the tame closure of $k$ down to $k$, with an averaging projection and Theorem 7.4.41. Theorem C (Theorem 7.13.36) is the field form of [Tem13, Theorem 3.2.3] for a base with an algebraically closed residue field.
 
 The section is item C26 of tamnd/singularity-handbook#715. Its Lean form is boxes K3 and K4 of tamnd/singularity-lean#673.
 
@@ -566,6 +566,155 @@ Step 6: the case $a = 0$. Put $b' = -\alpha^p \in L$. Then $\nu(b - b') = \nu(\a
 
 The proof gives a little more. In each step of degree $p$, the new generator is a root of $T^p - T + b$ or a $p$-th root of $-b'$, where $b$ is a generator of the smaller field and $b'$ is close to such a generator.
 
+### The descent from the tame closure
+
+Theorem A needs a tame-closed base. A base $k$ with an algebraically closed residue field is tame-closed if and only if its value group is divisible. In general the value group is not divisible: $\Gamma_k$ is divisible by $p$, because $k$ is perfect, but it need not be divisible by the integers prime to $p$. So we first pass to a larger base where these roots exist, and then we come back to $k$. The way up is a union of finite extensions of degree prime to $p$, and its closure is a tame-closed base. The way down has two steps. An averaging projection brings a generator down to one finite extension $M$ of $k$, and the tame descent of Theorem 7.4.41 brings it from $M$ to $k$.
+
+In this subsection we fix the following data.
+
+- (D) $k$ is a base, and its residue field is algebraically closed. $K \supseteq k$ is a closed subfield of $\Omega$ that is one-dimensional of type 4 over $k$ (Definition 7.13.12, part 3), and $k$ is algebraically closed in $K$.
+
+**Definition 7.13.30 (Kummer fields and the tame closure).** Let $k$ be a base with an algebraically closed residue field.
+
+1. A *Kummer field over $k$* is a subfield $M = k(\alpha_1, \dots, \alpha_r)$ of $\Omega$, with $r \ge 0$, such that $\alpha_i^N \in k^\times$ for each $i$ and for one integer $N \ge 1$ prime to $p$. Let $\mathcal{M}$ be the set of the Kummer fields over $k$.
+2. The *tame closure* of $k$ is the union $k_t$ of all $M \in \mathcal{M}$. Let $k_m$ be the closure of $k_t$.
+3. For a closed subfield $K \supseteq k$ of $\Omega$ and $M \in \mathcal{M}$, put $K_M = KM$, the smallest subfield of $\Omega$ that contains $K$ and $M$. Let $K_m$ be the closure of the smallest subfield $Kk_t$ of $\Omega$ that contains $K$ and $k_t$.
+
+Status: definitions. In [Tem13] the field $k_t$ is the maximal tamely ramified extension $k^{tr}$ of $k$, and $k_m$ and $K_m$ have the same names. When the residue field of $k$ is algebraically closed, the two definitions of $k_t$ agree, but we do not need this fact.
+
+This statement is not in Lean.
+
+**Lemma 7.13.31 (Kummer fields).** Let $k$ be a base with an algebraically closed residue field.
+
+1. For each integer $N \ge 1$ prime to $p$, the field $k$ contains $N$ distinct roots of $X^N - 1$.
+2. Each $M \in \mathcal{M}$ is a finite Galois extension of $k$, and $\operatorname{Gal}(M | k)$ is abelian of order prime to $p$. The field $M$ is a base, and its residue field is the residue field of $k$.
+3. If $M, M' \in \mathcal{M}$, then $MM' \in \mathcal{M}$. So $k_t$ is a subfield of $\tilde k$.
+4. Let $M \subseteq M'$ be fields in $\mathcal{M}$. Then $M' | M$ is Galois, its group is abelian, and $[M' : M]$ is prime to $p$.
+
+Status: standard, with a proof here.
+
+Lean: box K3 of tamnd/singularity-lean#673, not started. The module `T3TameClosureDescent` of the plan of box K3 is planned for the results of this subsection.
+
+*Proof.* (1) The argument is the one in the proof of Lemma 7.4.39, part 4. The polynomial $X^N - 1$ has $N$ distinct simple roots in the algebraically closed residue field, because $p \nmid N$. The field $k$ is henselian by (F2), so they lift to $N$ distinct roots in $k$.
+
+(2) Let $M = k(\alpha_1, \dots, \alpha_r)$ with $a_i = \alpha_i^N \in k^\times$. Let $\mu_N \subseteq k$ be the group of the roots of $X^N - 1$, from part 1. The roots of $X^N - a_i$ in $\Omega$ are the elements $\zeta\alpha_i$ with $\zeta \in \mu_N$, and they are $N$ distinct elements of $M$. So each polynomial $X^N - a_i$ is separable, and $M$ is the splitting field over $k$ of these $r$ polynomials. So $M | k$ is finite and Galois [Lan02, Chapter VI, Section 1]. Let $G = \operatorname{Gal}(M | k)$ and $\sigma \in G$. Then $\sigma(\alpha_i)$ is a root of $X^N - a_i$, so $\sigma(\alpha_i) = \chi_i(\sigma)\alpha_i$ with $\chi_i(\sigma) \in \mu_N$. Each $\sigma \in G$ fixes $\mu_N \subseteq k$, so for $\sigma, \tau \in G$ we get $\sigma\tau(\alpha_i) = \sigma(\chi_i(\tau)\alpha_i) = \chi_i(\tau)\chi_i(\sigma)\alpha_i$. So $\sigma \mapsto (\chi_1(\sigma), \dots, \chi_r(\sigma))$ is a group homomorphism from $G$ to $\mu_N^r$. It is injective, because $\sigma$ is fixed by its values on the generators $\alpha_i$. So $G$ is abelian, and its order divides $N^r$, which is prime to $p$. The field $M$ is finite over $k$, so it is a base (see the paragraph on bases). By (F4) the residue field of $M$ is finite over the residue field of $k$, which is algebraically closed. So the two residue fields are equal.
+
+(3) Let $M = k(\alpha_1, \dots, \alpha_r)$ with the exponent $N$, and $M' = k(\beta_1, \dots, \beta_s)$ with the exponent $N'$. Then $\alpha_i^{NN'} = (\alpha_i^N)^{N'} \in k^\times$ and $\beta_j^{NN'} \in k^\times$, and $NN'$ is prime to $p$. So $MM' = k(\alpha_1, \dots, \alpha_r, \beta_1, \dots, \beta_s) \in \mathcal{M}$. Any two fields of $\mathcal{M}$ thus lie in a third one. So the union $k_t$ is a field. It lies in $\tilde k$ by part 2.
+
+(4) The extension $M' | k$ is Galois with an abelian group, by part 2. So $M' | M$ is Galois, and $\operatorname{Gal}(M' | M)$ is a subgroup of $\operatorname{Gal}(M' | k)$. So it is abelian, and its order $[M' : M]$ divides $[M' : k]$, which is prime to $p$. $\square$
+
+**Lemma 7.13.32 (the closure of the tame closure).** Let $k$ be a base with an algebraically closed residue field, and let $C$ be the closure of $\tilde k$.
+
+1. $k_m$ is a tame-closed base. Its value group is $\mathbb{Q}\Gamma_k$, and its residue field is the residue field of $k$.
+2. $k \subseteq k_m \subseteq C$, the closure of $\tilde k_m$ is $C$, and $\operatorname{dist}(x, \tilde k_m) = \operatorname{dist}(x, \tilde k)$ for each $x \in \Omega$.
+
+Status: standard, with a proof here.
+
+Lean: box K3 of tamnd/singularity-lean#673, not started.
+
+*Proof.* (1) The field $k_m$ is closed, and $\nu$ is not trivial on $k \subseteq k_m$. Each $M \in \mathcal{M}$ is perfect, so the union $k_t$ is perfect. The closure of a perfect subfield is perfect, by the argument in the proof of Corollary 7.13.11, part 1. So $k_m$ is a base. Next we compute the value group of $k_t$. Each $M \in \mathcal{M}$ is finite over $k$, so $\Gamma_M/\Gamma_k$ is finite by (F4), and $\Gamma_M \subseteq \mathbb{Q}\Gamma_k$. Conversely, let $\gamma \in \Gamma_k$ and let $m = p^eN \ge 1$ with $p \nmid N$. Take $a \in k$ with $\nu(a) = \gamma$. The element $b = a^{1/p^e}$ lies in $k$, because $k$ is perfect, and $\nu(b) = \gamma/p^e$. A root $\beta$ of $X^N - b$ generates the field $k(\beta) \in \mathcal{M}$, and $\nu(\beta) = \gamma/m$. So $\Gamma_{k_t} = \mathbb{Q}\Gamma_k$. The residue field of $k_t$ is the union of the residue fields of the fields $M \in \mathcal{M}$, and by Lemma 7.13.31, part 2, each of them is the residue field of $k$. The field $k_t$ is dense in $k_m$, so by (F4) the field $k_m$ has the value group $\mathbb{Q}\Gamma_k$, which is divisible, and the residue field of $k$, which is algebraically closed. So $k_m$ is tame-closed.
+
+(2) The field $C$ is closed, and it is algebraically closed by (F6). It contains $k_t \subseteq \tilde k$, so it contains $k_m$ and each element of $\Omega$ that is algebraic over $k_m$. So $\tilde k \subseteq \tilde k_m \subseteq C$. Since $\tilde k$ is dense in $C$, the closure of $\tilde k_m$ is $C$. For $x \in \Omega$ we get $\operatorname{dist}(x, \tilde k) \le \operatorname{dist}(x, \tilde k_m) \le \operatorname{dist}(x, C)$. Let $c \in C$ and let $B$ be a real number. There is $a \in \tilde k$ with $\nu(c - a) > B$, and then $\operatorname{dist}(x, \tilde k) \ge \nu(x - a) \ge \min(\nu(x - c), B)$. Since $B$ is arbitrary, $\operatorname{dist}(x, \tilde k) \ge \nu(x - c)$. So $\operatorname{dist}(x, \tilde k) \ge \operatorname{dist}(x, C)$, and the three distances are equal. $\square$
+
+The next lemma is Temkin's first reduction. Step 1 of the proof of [Tem13, Theorem 3.2.3] says that $K_m$ is split over $k_m$ by Corollary 3.1.11 there. That corollary needs that $k_m$ is algebraically closed in $K_m$, and the proof in [Tem13] does not show this. Part 3 below proves the split property directly, from the split property of the finite steps $K_M$.
+
+**Lemma 7.13.33 (the base change to the tame closure).** Assume (D), and let $z$ be as in Definition 7.13.12, part 3, for $K$ over $k$.
+
+1. Let $M \in \mathcal{M}$. Then $K_M$ is closed and Galois over $K$, and restriction to $M$ is an isomorphism $\operatorname{Gal}(K_M | K) \to \operatorname{Gal}(M | k)$. The field $M$ is algebraically closed in $K_M$, the field $K_M$ is of type 4 over $M$, and $K_M$ is $M$-split.
+2. $Kk_t$ is the union of the fields $K_M$ with $M \in \mathcal{M}$, and it is dense in $K_m$.
+3. $K_m$ is immediate over $k_m$. The field $K_m$ is finite over the closure of $k_m(z)$, and $K_m$ is one-dimensional of type 4 over $k_m$.
+4. $K_m$ is $k_m$-split.
+
+Status: a claim with a written proof. Part 4 fills the step of [Tem13] described above. New in this text in this form. It had no check by a second person.
+
+Lean: box K3 of tamnd/singularity-lean#673, not started.
+
+*Proof.* (1) We apply Lemma 7.4.39 with $\kappa = k$, $\mathbb{M} = K$ and $l = M$. Its hypotheses hold: $k$ is closed and perfect, $\nu$ is not trivial on $k$, and its residue field is algebraically closed. The field $K$ is closed, of type 4 over $k$ in the sense of Definition 7.4.35, part 1, by Definition 7.13.12, part 3, and $k$ is algebraically closed in $K$. By Lemma 7.13.31, part 2, $M | k$ is finite and Galois of degree prime to $p$. Part 1 of Lemma 7.4.39 gives the first two claims, and part 2 gives that $M$ is algebraically closed in $K_M$ and that $K_M$ is of type 4 over $M$. The field $M$ is a base, so $K_M$ is $M$-split by Corollary 7.13.9.
+
+(2) Each $K_M$ lies in $Kk_t$. By Lemma 7.13.31, part 3, two fields $K_M$ and $K_{M'}$ lie in $K_{MM'}$. So the union of the fields $K_M$ is a field. It contains $K$ and $k_t$, so it is $Kk_t$. By definition, $Kk_t$ is dense in $K_m$.
+
+(3) Let $M \in \mathcal{M}$. The field $K_M$ is finite over $K$, so by (F4) $\Gamma_{K_M}/\Gamma_K$ is finite, and the residue field of $K_M$ is finite over that of $K$. The group $\Gamma_K/\Gamma_k$ is a torsion group, and the residue field of $K$ is algebraic over that of $k$, because $K$ is of type 4 over $k$. So $\Gamma_{K_M} \subseteq \mathbb{Q}\Gamma_k$, and the residue field of $K_M$ is algebraic over the algebraically closed residue field of $k$, so it is equal to it. By part 2 and (F4) for the dense subfield $Kk_t$ of $K_m$, the value group of $K_m$ lies in $\mathbb{Q}\Gamma_k$, and the residue field of $K_m$ is the residue field of $k$. By Lemma 7.13.32, part 1, these are the value group and the residue field of $k_m \subseteq K_m$. So $K_m$ is immediate over $k_m$.
+
+Now let $K_0$ be the closure of $k(z)$, and write $K = K_0(\theta_1, \dots, \theta_s)$, which is possible because $K$ is finite over $K_0$. Let $E_0$ be the closure of $k_m(z)$, and put $E = E_0(\theta_1, \dots, \theta_s)$. The field $E$ is finite over the closed field $E_0$, so it is closed by (F1). It contains $K_0 \subseteq E_0$ and the elements $\theta_i$, so it contains $K$. It contains $k_t \subseteq E_0$. So it contains $Kk_t$ and its closure $K_m$. Conversely, $K_m$ is closed and contains $k_m$, $z$ and the elements $\theta_i$, so $E \subseteq K_m$. So $K_m = E$, and $K_m$ is finite over the closure of $k_m(z)$.
+
+By (R1), $z$ does not lie in $C$, the closure of $\tilde k$. By Lemma 7.13.32, part 2, $C$ is the closure of $\tilde k_m$. So $K_m$ is not contained in the closure of $\tilde k_m$. With the immediate property, $K_m$ is of type 4 over $k_m$ in the sense of Definition 7.4.35, part 1. With the finite degree over the closure of $k_m(z)$, it is one-dimensional of type 4 over $k_m$.
+
+(4) Let $x \in K_m$. By Lemma 7.13.32, part 2, we must show that $\operatorname{dist}(x, k_m) \ge \operatorname{dist}(x, \tilde k)$. By part 2 there are $x_n \in Kk_t$ with $x_n \to x$, and each $x_n$ lies in some $K_{M_n}$ with $M_n \in \mathcal{M}$. By part 1, $K_{M_n}$ is $M_n$-split, and $\tilde M_n = \tilde k$. So
+$$\operatorname{dist}(x_n, k_m) \ge \operatorname{dist}(x_n, M_n) \ge \operatorname{dist}(x_n, \tilde k) \ge \min(\nu(x_n - x), \operatorname{dist}(x, \tilde k)),$$
+where the last step is (1). By (1) again,
+$$\operatorname{dist}(x, k_m) \ge \min(\nu(x - x_n), \operatorname{dist}(x_n, k_m)) \ge \min(\nu(x - x_n), \operatorname{dist}(x, \tilde k)).$$
+We let $n$ tend to infinity. Then $\nu(x - x_n)$ tends to $\infty$, and $\operatorname{dist}(x, k_m) \ge \operatorname{dist}(x, \tilde k)$. $\square$
+
+With Corollary 7.13.9, part 4 shows that $k_m$ is algebraically closed in $K_m$ (Exercise 12). This is the statement that [Tem13] uses.
+
+The next lemma is the tool for the way down. An average over a Galois group of order prime to $p$ is a projection that does not decrease values. It moves an element of a larger field into a smaller field and keeps the elements of the smaller field.
+
+**Lemma 7.13.34 (the averaging projection).** Assume (D). Let $M \subseteq M'$ be fields in $\mathcal{M}$, put $n = [M' : M]$, and let $H = \operatorname{Gal}(K_{M'} | K_M)$.
+
+1. Restriction to $M'$ is an isomorphism $H \to \operatorname{Gal}(M' | M)$. So $|H| = n$, and $n$ is prime to $p$. Each $\sigma \in H$ keeps $\nu$, and the fixed field of $H$ is $K_M$.
+2. For $x \in K_{M'}$ put
+$$\pi(x) = \frac1n\sum_{\sigma \in H}\sigma(x).$$
+Then $\pi(x) \in K_M$ and $\nu(\pi(x)) \ge \nu(x)$. The map $\pi \colon K_{M'} \to K_M$ is $K_M$-linear, and $\pi(\theta) = \theta$ for each $\theta \in K_M$.
+3. Let $N$ be a field with $M \subseteq N \subseteq K_M$, and let $NM'$ be the smallest subfield of $\Omega$ that contains $N$ and $M'$. Then $\pi(y) \in N$ for each $y \in NM'$.
+
+Status: a claim with a written proof. In [Tem13] this step is the descent from $k_m$ to a finite extension $l$ in Step 1 of the proof of Theorem 3.2.3, which uses that an affinoid domain is defined over a finite extension of the base. The averaging projection replaces this. New in this text in this form. It had no check by a second person.
+
+Lean: box K3 of tamnd/singularity-lean#673, not started.
+
+*Proof.* (1) We apply Lemma 7.4.39 with $\kappa = M$, $\mathbb{M} = K_M$ and $l = M'$. Its hypotheses hold: $M$ is a base with an algebraically closed residue field by Lemma 7.13.31, part 2. The field $K_M$ is closed, of type 4 over $M$, and $M$ is algebraically closed in $K_M$, by Lemma 7.13.33, part 1. The extension $M' | M$ is finite and Galois of degree $n$ prime to $p$, by Lemma 7.13.31, part 4. Here $\mathbb{M}_l = K_MM' = KM' = K_{M'}$. Lemma 7.4.39, parts 1 and 3, gives the claims.
+
+(2) For $\tau \in H$ we have $\tau(\pi(x)) = \frac1n\sum_{\sigma \in H}\tau\sigma(x) = \pi(x)$, because $\sigma \mapsto \tau\sigma$ is a bijection of $H$. So $\pi(x)$ lies in the fixed field $K_M$ of $H$. The integer $n$ is prime to $p$, so it is a nonzero element of $\mathbb{F}_p$, and $\nu(n) = 0$. Each $\sigma \in H$ keeps $\nu$. So $\nu(\pi(x)) \ge \min_\sigma\nu(\sigma(x)) = \nu(x)$. Each $\sigma \in H$ is additive and fixes $K_M$, so $\sigma(\theta x) = \theta\sigma(x)$ for $\theta \in K_M$, and $\pi$ is $K_M$-linear. For $\theta \in K_M$ each term of the sum is $\theta$, so $\pi(\theta) = \theta$.
+
+(3) The field $M'$ is algebraic over $M \subseteq N$, so $NM'$ is spanned over $N$ by $M'$, and a basis of $M'$ over $M$ spans $NM'$ over $N$. So $[NM' : N] \le n$. Write $M' = k(\beta_1, \dots, \beta_s)$ with $b_j = \beta_j^{N'} \in k^\times$ and $p \nmid N'$. Then $NM' = N(\beta_1, \dots, \beta_s)$, and as in the proof of Lemma 7.13.31, part 2, it is the splitting field over $N$ of the separable polynomials $X^{N'} - b_j$. So $NM' | N$ is Galois. Let $\sigma \in H$. It fixes $N \subseteq K_M$, and it maps $M'$ onto $M'$, because $M' | M$ is normal and $\sigma$ fixes $M$. So $\sigma(NM') = NM'$, and the restriction of $\sigma$ lies in $\operatorname{Gal}(NM' | N)$. This gives a group homomorphism $r \colon H \to \operatorname{Gal}(NM' | N)$. If $r(\sigma)$ is the identity, then $\sigma$ fixes $M'$, and $\sigma = 1$ by part 1. So $r$ is injective. Since $|\operatorname{Gal}(NM' | N)| = [NM' : N] \le n = |H|$, the map $r$ is a bijection. Let $y \in NM'$. Then
+$$\pi(y) = \frac1n\sum_{\rho \in \operatorname{Gal}(NM' | N)}\rho(y),$$
+and as in part 2 this element is fixed by $\operatorname{Gal}(NM' | N)$. By the Galois correspondence it lies in $N$. $\square$
+
+**Theorem 7.13.35 (Theorem B: the descent from the tame closure).** Assume (D). Then there is $T \in K$ such that $K$ is the closure of $k(T)$.
+
+Status: a claim with a written proof, with no quoted input. It is Step 1 of the proof of [Tem13, Theorem 3.2.3], in field form, for a base with an algebraically closed residue field. Temkin's proof descends from $k_m$ to a finite extension $l$ with a field of definition of an affinoid domain, and from $l$ to $k$ with a theorem of Ducros on tame forms of discs [Duc13, Corollaire 3.6]. Here the first descent is the averaging projection (Lemma 7.13.34), and the second descent is Theorem 7.4.41. New in this text in this form. It had no check by a second person.
+
+Lean: box K3 of tamnd/singularity-lean#673, not started, with the tame descent Theorem 7.4.41, which is box K2.
+
+The idea. Over $k_m$, Theorem A gives a generator $T'$ of $K_m$. An element $Y$ of some $K_M$ close to $T'$ is again a generator of $K_m$ (Lemma 7.4.16). The averaging projection shows that $Y$ already generates $K_M$ over $M$. Then the tame descent finds a generator of $K$ over $k$.
+
+*Proof.* Step 1: a generator over $k_m$. By Lemma 7.13.32, part 1, $k_m$ is a tame-closed base. By Lemma 7.13.33, parts 3 and 4, $K_m$ is one-dimensional of type 4 over $k_m$ and $k_m$-split. Theorem 7.13.29 gives $T' \in K_m$ such that $K_m$ is the closure of $k_m(T')$, and $\rho = \operatorname{dist}(T', \tilde k_m)$ is a real number.
+
+Step 2: a generator in a finite step. The field $Kk_t$ is dense in $K_m$, by Lemma 7.13.33, part 2. So there is $Y \in Kk_t$ with $\nu(Y - T') > \rho$, and there is $M \in \mathcal{M}$ with $Y \in K_M$. By Lemma 7.4.16, with $l = k_m$, $T = T'$ and $L = K_m$, the field $K_m$ is the closure of $k_m(Y)$.
+
+Step 3: $K_M$ is the closure of $M(Y)$. Let $N$ be the closure of $M(Y)$. The field $K_M$ is closed by Lemma 7.13.33, part 1, and it contains $M$ and $Y$, so $N \subseteq K_M$. Conversely, let $\theta \in K_M$ and let $B$ be a real number. The closure of $k_t(Y)$ is closed and contains $k_t$, so it contains $k_m$ and $Y$, and so it contains $K_m$. So $k_t(Y)$ is dense in $K_m$, and there is $y \in k_t(Y)$ with $\nu(\theta - y) > B$. The finitely many coefficients of $y$ as a rational function of $Y$ lie in one field $M'' \in \mathcal{M}$, by Lemma 7.13.31, part 3. Put $M' = MM'' \in \mathcal{M}$. Then $M \subseteq M'$, and $y \in M'(Y) \subseteq NM' \subseteq K_{M'}$. Let $\pi$ be the averaging projection of Lemma 7.13.34 for $M \subseteq M'$. By part 3 of that lemma, $\pi(y) \in N$. By part 2, $\pi(\theta) = \theta$, and
+$$\nu(\theta - \pi(y)) = \nu(\pi(\theta - y)) \ge \nu(\theta - y) > B.$$
+So $\theta$ lies in the closure of $N$, which is $N$. Hence $K_M = N$.
+
+Step 4: the tame descent. We apply Theorem 7.4.41, part 1, with $\kappa = k$, $\mathbb{M} = K$ and $l = M$. The hypotheses are those of Lemma 7.4.39, and we checked them in the proof of Lemma 7.13.33, part 1. Here $\mathbb{M}_l = K_M$ is the closure of $l(Y)$ by Step 3. So there is $T \in K$ such that $K$ is the closure of $k(T)$.
+
+The proof of Theorem 7.4.41 uses two quoted inputs. Theorem 7.4.37 is Proposition 7.13.5. The fact that $G = \operatorname{Gal}(M | k)$ is abelian (Lemma 7.4.39, part 4) holds here by Lemma 7.13.31, part 2, because $M$ is a Kummer field. So no quoted input is left. $\square$
+
+### The assembly
+
+Now we drop the hypothesis that $k$ is algebraically closed in $K$. Temkin replaces $k$ by the closure $L$ of the algebraic part of $K$, applies Step 1 over $L$, and then comes back to a finite extension of $k$ inside $L$. For the last step Temkin uses the finiteness theorem [Tem3, Corollary 6.3.4]. Here a perturbation of the element $z$ of Definition 7.13.12 and a minimal degree replace it.
+
+**Theorem 7.13.36 (Theorem C: Temkin's theorem; [Tem13, Theorem 3.2.3], field form).** Let $k$ be a base with an algebraically closed residue field, and let $K \supseteq k$ be a closed subfield of $\Omega$ that is one-dimensional of type 4 over $k$. Then there are a field $l$ with $k \subseteq l \subseteq K$ and $[l : k]$ finite, and an element $T \in K$, such that $K$ is the closure of $l(T)$. If $k$ is algebraically closed in $K$, we can take $l = k$.
+
+Status: a claim with a written proof, with no quoted input. It is the field form of [Tem13, Theorem 3.2.3] for a base with an algebraically closed residue field. A base is a deeply ramified field (see the subsection on the setting), and with this translation $K = l(T)$ in [Tem13] means that $K$ is the closure of $l(T)$. Temkin's theorem holds for each deeply ramified $k$, and this text does not prove the case of a residue field that is not algebraically closed. The proof follows Temkin's proof, with the changes of Lemmas 7.13.33 and 7.13.34 and of Step 3 below. New in this text in this form. It had no check by a second person. No outside expert has read it.
+
+Lean: `Singularity.T3QuotedInputs.TemkinTypeFourSplit` (tamnd/singularity-lean#996) states it, with a finite set $B$ of elements of $K$ that are algebraic over $k$ in place of $l = k(B)$. Its proof `temkinTypeFourSplit_holds` is box K4 of tamnd/singularity-lean#673, not started. It needs boxes K2 and K3.
+
+The idea. The closure $L$ of $K \cap \tilde k$ is a new base, algebraically closed in $K$. Theorem B over $L$ gives a generator $T$. Then $K$ is the closure of $L(T)$, and a finite part $l$ of $K \cap \tilde k$ is enough, because the degrees $[K : \text{closure of } l(T)]$ are finite and must become stable.
+
+*Proof.* Step 1: the case where $k$ is algebraically closed in $K$. Then (D) holds, and Theorem 7.13.35 gives $T$ with $l = k$.
+
+Step 2: the closed field of constants. Let $A = K \cap \tilde k$, and let $L$ be its closure. By Corollary 7.13.11, $L$ is a base, $k \subseteq L \subseteq K$, and $L$ is algebraically closed in $K$. We check (D) for $L$ and $K$. The residue field of $L$ contains the residue field of $k$, and it lies in the residue field of $K$, which is algebraic over the algebraically closed residue field of $k$. So the three residue fields are equal, and the residue field of $L$ is algebraically closed. The group $\Gamma_K/\Gamma_L$ is a quotient of the torsion group $\Gamma_K/\Gamma_k$. Let $C$ be the closure of $\tilde k$. The field $C$ is closed and algebraically closed by (F6), and $L \subseteq C$, so $\tilde k \subseteq \tilde L \subseteq C$, and the closure of $\tilde L$ is $C$. The field $K$ does not lie in $C$, because $K$ is of type 4 over $k$. So $K$ is of type 4 over $L$ in the sense of Definition 7.4.35, part 1. Let $z$ be as in Definition 7.13.12, part 3, for $K$ over $k$. The closure of $L(z)$ contains the closure of $k(z)$ and lies in $K$, so $K$ is finite over it. So $K$ is one-dimensional of type 4 over $L$. By Step 1 for $L$ and $K$, there is $T \in K$ such that $K$ is the closure of $L(T)$.
+
+Step 3: the stabilisation. For a field $l$ with $k \subseteq l \subseteq A$ and $[l : k]$ finite, let $N_l$ be the closure of $l(T)$. It lies in $K$. The closure of $A(T)$ contains $A$, so it contains $L$ and $L(T)$, and so it is $K$. So $A(T)$ is dense in $K$. By (R1), $\rho_z = \operatorname{dist}(z, \tilde k)$ is a real number. So there is $z' \in A(T)$ with $\nu(z' - z) \ge \rho_z + 1$. The finitely many coefficients of $z'$ as a rational function of $T$ generate a field $l_0$ with $k \subseteq l_0 \subseteq A$ and $[l_0 : k]$ finite, and $z' \in N_{l_0}$. Lemma 7.13.27, with $F = k$ and $\varepsilon = 1$, gives a field isomorphism $\varphi$ from the closure of $k(z)$ onto the closure of $k(z')$ with $\nu(\varphi(x) - x) \ge \nu(x) + 1$. Both closures lie in $K$. By Lemma 7.13.28 for these fields in $K$,
+$$[K : \text{closure of } k(z')] = [K : \text{closure of } k(z)],$$
+and this degree is finite. The closure of $k(z')$ lies in $N_{l_0}$. So $[K : N_{l_0}]$ is finite, and so is $[K : N_l]$ for each $l \supseteq l_0$.
+
+Among the fields $l$ with $l_0 \subseteq l \subseteq A$ and $[l : k]$ finite, choose $l_1$ with $[K : N_{l_1}]$ as small as possible. Let $a \in A$, and put $l_2 = l_1(a)$. It is finite over $k$, because $a$ is algebraic over $k$, and $N_{l_1} \subseteq N_{l_2}$. So $[K : N_{l_1}] = [K : N_{l_2}][N_{l_2} : N_{l_1}]$, and the choice of $l_1$ gives $[N_{l_2} : N_{l_1}] = 1$. So $a \in N_{l_2} = N_{l_1}$. Hence $A \subseteq N_{l_1}$. The field $N_{l_1}$ is closed and contains $T$, so it contains $L$ and $L(T)$, and so it contains $K$. So $K = N_{l_1}$, and we take $l = l_1$. $\square$
+
+The proof gives a little more. The element $T$ is any generator of $K$ over the closure of $K \cap \tilde k$, and the field $l$ can be any finite extension of $k$ in $K \cap \tilde k$ that contains $l_1$, because $N_l$ lies between $N_{l_1}$ and $K$.
+
+With Theorem C, the core of [Tem13, Theorem 3.2.6] has a proof in this handbook for a base with an algebraically closed residue field. Theorem 7.4.13 quotes [Tem13, Theorem 3.2.6] in the language of analytic curves. The passage from Theorem C to the form that Proposition 7.4.15 uses is box C24 of tamnd/singularity-handbook#715, and it belongs to Section 7.4. In the Setting of Definition 7.1.1 the residue field is the algebraically closed field $k$, so the hypothesis of Theorem C on the residue field holds for the bases that come from the Setting.
+
 ### Exercises
 
 1. Let $k$ be a base and let $\alpha \in \tilde k \setminus k$ with $[k(\alpha) : k]$ prime to $p$. Show that $\operatorname{dist}(\alpha, k)$ is attained. Show that in Example 7.13.6, part 1, it is not attained. Hint: Lemma 7.13.2.
@@ -577,23 +726,29 @@ The proof gives a little more. In each step of degree $p$, the new generator is 
 7. Let $z \in \Omega$ and let $\rho$ be a real number. Show that $w_{z,\rho}(PQ) = w_{z,\rho}(P) + w_{z,\rho}(Q)$ for all $P, Q \in \Omega[X]$. Hint: look at the smallest index $i$ with $\nu(p_i) + i\rho = w(P)$ and the smallest index $j$ with $\nu(q_j) + j\rho = w(Q)$, and at the coefficient of $W^{i+j}$.
 8. In Example 7.13.23, show that the closure of $k(y)$ is $k$-split. Hint: the map $x \mapsto x^{1/p}$ of $\Omega$ keeps $k$ and $\tilde k$, and it maps the closure of $k(z)$ onto the closure of $k(y)$.
 9. In Example 7.13.23, show directly that $\sup_{x \in k}\nu(x^p - z) = \rho$. Deduce that the bound of Lemma 7.13.20 cannot be improved.
+10. Let $t \in \Omega$ with $\nu(t) = 1$, and let $k$ be the closure of the perfect closure of $\bar{\mathbb{F}}_p(t)$ in $\Omega$. Show that $k$ is a base with the residue field $\bar{\mathbb{F}}_p$ and the value group $\mathbb{Z}[1/p]$. Let $N \ge 2$ be prime to $p$. Show that $t^{1/N} \in k_m$ and $t^{1/N} \notin k$. Hint: Lemma 7.13.32, part 1, and (F4).
+11. In Lemma 7.13.34, show that $\pi$ maps $K_{M'}$ onto $K_M$ and that $\pi(\pi(x)) = \pi(x)$ for each $x \in K_{M'}$. Hint: part 2.
+12. Assume (D). Show that $k_m$ is algebraically closed in $K_m$. Hint: Lemma 7.13.33, part 4, and Corollary 7.13.9.
+13. Let $k$ and $K$ be as in Theorem 7.13.36, and let $k' \subseteq K$ be a field that is finite over $k$. Show that $K$ is one-dimensional of type 4 over $k'$. Hint: Step 2 of the proof of Theorem 7.13.36.
 
 ### What this section does not prove
 
-- It does not yet prove the assembly of [Tem13, Theorem 3.2.3]. So Theorem 7.4.13 stays a quoted input of the chapter.
-- Theorem 7.13.29 covers only fields of type 4 over a tame-closed base. It is the only case of [Tem3, Theorem 6.3.1] that the assembly needs. The section does not prove the finiteness statement [Tem3, Corollary 6.3.4].
-- It does not prove that the group $G$ of Lemma 7.4.39, part 4, is abelian. Theorem 7.4.41 still quotes this fact.
+- It proves [Tem13, Theorem 3.2.3] only for a base with an algebraically closed residue field (Theorem 7.13.36). For a deeply ramified base with another residue field, Temkin's proof also passes through unramified extensions, whose degrees can be divisible by $p$, and the averaging projection of Lemma 7.13.34 does not apply to them. The Setting of Definition 7.1.1 does not need this case.
+- It does not derive Theorem 7.4.13 or Proposition 7.4.15 from Theorem 7.13.36. This is box C24 of tamnd/singularity-handbook#715. Until it is done, Theorem 7.4.13 stays a quoted input of the chapter.
+- Theorem 7.13.29 covers only fields of type 4 over a tame-closed base. It is the only case of [Tem3, Theorem 6.3.1] that the assembly needs. The section does not prove the finiteness statement [Tem3, Corollary 6.3.4], and the assembly does not use it (Step 3 of the proof of Theorem 7.13.36).
+- It does not prove that the group $G$ of Lemma 7.4.39, part 4, is abelian for each tame extension. Theorem 7.4.41 quotes this fact. In the application in Theorem 7.13.35 the field $l$ is a Kummer field, and there the group is abelian by Lemma 7.13.31, part 2.
 - It does not prove Target T3 or the step by a $p$-th root (UP$_m$) for any $m \ge 3$.
 - It does not treat mixed characteristic. Every field of this section has characteristic $p$.
 
 ### Status
 
-- Lemmas 7.13.1, 7.13.2, 7.13.4, 7.13.13, 7.13.14, 7.13.19 and 7.13.26 and Corollary 7.13.15 are standard facts, with proofs.
+- Lemmas 7.13.1, 7.13.2, 7.13.4, 7.13.13, 7.13.14, 7.13.19, 7.13.26, 7.13.31 and 7.13.32 and Corollary 7.13.15 are standard facts, with proofs.
 - Lemma 7.13.3, Proposition 7.13.5, Corollary 7.13.9 and Theorem 7.13.10 are known results of [Tem13], with new proofs in this text. Lemma 7.13.8 and Corollary 7.13.11 are claims with written proofs. Examples 7.13.6, 7.13.18 and 7.13.23 are examples with written proofs.
+- Lemmas 7.13.33 and 7.13.34 and Theorems 7.13.35 and 7.13.36 are claims with written proofs. Theorem 7.13.36 is the field form of [Tem13, Theorem 3.2.3] for a base with an algebraically closed residue field. Its proof uses Theorem 7.4.41 of Section 7.4, and it has no quoted input: the two inputs that Theorem 7.4.41 quotes are Proposition 7.13.5 and, for a Kummer field, Lemma 7.13.31, part 2.
 - Lemmas 7.13.17, 7.13.20, 7.13.22, 7.13.24, 7.13.27 and 7.13.28, Propositions 7.13.21 and 7.13.25, and Theorem 7.13.29 are known results of [Tem3], with proofs in this text. The proofs replace discs by distances and the completed tensor products of [Tem3] by the Gauss bound.
-- The proofs of this section are new in this form and had no check by a second person. We compared each step with [Tem13, Section 3.1] and [Tem3, Section 6] and found no error there. Two steps of [Tem13] are only sketched: the tame step of prime degree in the proof of Proposition 3.1.7, and the existence of the tower in the same proof. The trace proof of Proposition 7.13.5 does not need them.
+- The proofs of this section are new in this form and had no check by a second person. We compared each step with [Tem13, Sections 3.1 and 3.2] and [Tem3, Section 6] and found no false step there. One step of the proof of [Tem13, Theorem 3.2.3] has no proof in [Tem13]: that $K_m$ is split over $k_m$. Lemma 7.13.33, part 4, proves it. Two steps of [Tem13] are only sketched: the tame step of prime degree in the proof of Proposition 3.1.7, and the existence of the tower in the same proof. The trace proof of Proposition 7.13.5 does not need them.
 - No outside expert has read this section.
-- In Lean, Lemma 7.13.1, parts 1 and 2, Lemma 7.13.3, Proposition 7.13.5, Lemma 7.13.8, parts 1 and 3, Corollary 7.13.9, Theorem 7.13.10 and Corollary 7.13.11, part 2, are proved (tamnd/singularity-lean#1004), and so is Lemma 7.13.17, part 1 (tamnd/singularity-lean#870). The definitions of Definition 7.13.12 are in box K1. The rest of Theorem A is box K3 of tamnd/singularity-lean#673, not started.
+- In Lean, Lemma 7.13.1, parts 1 and 2, Lemma 7.13.3, Proposition 7.13.5, Lemma 7.13.8, parts 1 and 3, Corollary 7.13.9, Theorem 7.13.10 and Corollary 7.13.11, part 2, are proved (tamnd/singularity-lean#1004), and so is Lemma 7.13.17, part 1 (tamnd/singularity-lean#870). The definitions of Definition 7.13.12 are in box K1. The rest of Theorem A and the results of the last two subsections are box K3 of tamnd/singularity-lean#673, not started. Theorem 7.13.36 is stated as `Singularity.T3QuotedInputs.TemkinTypeFourSplit` (box K1), and its proof is box K4, not started.
 
 ### Notes and references
 
@@ -601,9 +756,12 @@ Proposition 7.13.5 is the key step. Temkin proves it with a tower of tame steps,
 
 Theorem 7.13.29 follows Temkin's proof of the type 4 case of [Tem3, Theorem 6.3.1(i)], with five changes. First, Temkin works with special cosets of the form $b + S_{a,s}(K)$. In characteristic $p$ the conditions (C1) and (C2) say all that the proof uses about them. Second, Temkin proves a lemma on critical cosets with Hensel's lemma [Tem3, Lemma 6.1.2]. In characteristic $p$, Proposition 7.13.21 gets (C1) directly from the factorization of $g$, and the lemma is not needed. Third, the zeros of functions on discs and the Weierstrass domains of [Tem3] become the product of the values $\nu(\alpha - \beta_j)$ over the roots $\beta_j$ of a polynomial. Fourth, in the case $a = 0$ the last step uses Lemma 7.13.20 and needs no lemma of Krasner. Fifth, Temkin's perturbation bound is strict, and we use the weak bound of Lemma 7.13.27, which survives a passage to limits. In Lemma 7.13.24 only the inequality $w(PQ) \ge w(P) + w(Q)$ of the Gauss function is needed. We found no error in [Tem3, Section 6].
 
-- [Tem13] M. Temkin, Inseparable local uniformization, J. Algebra 373 (2013), 65-119, arXiv 0804.1554. Used: Lemma 3.1.3, Lemma 3.1.6, Proposition 3.1.7, Corollary 3.1.11 and Remark 3.1.12, which this section proves again, and the definition of a split field in Section 3.1.
+Theorems 7.13.35 and 7.13.36 follow Temkin's proof of [Tem13, Theorem 3.2.3], with four changes. First, Temkin says that $K_m$ is split over $k_m$ by [Tem13, Corollary 3.1.11], but that corollary needs that $k_m$ is algebraically closed in $K_m$, and this is not shown. Lemma 7.13.33, part 4, gets the split property from the finite steps $K_M$, and then Corollary 7.13.9 gives the algebraic closedness (Exercise 12). Second, Temkin descends from $k_m$ to a finite extension with a field of definition of an affinoid domain. Here the averaging projection of Lemma 7.13.34 does this, and Lemma 7.4.16 moves the generator into a finite step. Third, the descent from a finite tame extension to $k$ is the theorem of Ducros [Duc13, Corollaire 3.6] in [Tem13]. Here it is Theorem 7.4.41, and the extension is a Kummer field, so its group is abelian with no quoted input. Fourth, the last sentence of Step 2 of Temkin's proof uses the finiteness theorem [Tem3, Corollary 6.3.4]. Here a perturbation of $z$ (Lemmas 7.13.27 and 7.13.28) shows that the degrees are finite, and a field $l$ with the least degree works. We found no false step in Temkin's proof.
+
+- [Tem13] M. Temkin, Inseparable local uniformization, J. Algebra 373 (2013), 65-119, arXiv 0804.1554. Used: Lemma 3.1.3, Lemma 3.1.6, Proposition 3.1.7, Corollary 3.1.11, Remark 3.1.12 and Theorem 3.2.3, which this section proves again, the definition of a split field in Section 3.1, and the definition of a one-dimensional field of type 4 in Section 3.2.
 - J. Ax, Zeros of polynomials over local fields: the Galois action, J. Algebra 15 (1970), 417-428. Not used. Cited for Theorem 7.13.10.
 - [Tem3] M. Temkin, Stable modification of relative curves, J. Algebraic Geom. 19 (2010), 603-677, arXiv 0707.3953. Used: Section 6, with Proposition 6.1.4, Assumption 6.2.1, Remark 6.2.2, Proposition 6.2.4, Lemmas 6.2.7, 6.2.8 and 6.2.9, Theorem 6.3.1(i) and Lemmas 6.3.2 and 6.3.3, which this section proves again in the type 4 case.
+- [Duc13] A. Ducros, Toute forme modérément ramifiée d'un polydisque ouvert est triviale, arXiv 1106.0135. Not used here. Cited for Theorem 7.13.35, where Theorem 7.4.41 takes its place.
 - [BGR] S. Bosch, U. Güntzer and R. Remmert, Non-Archimedean Analysis, Springer, 1984. Used: Chapter 2, for the bases that are almost orthogonal of Lemma 7.13.26.
 - [Kuh-book] F.-V. Kuhlmann, Valuation Theory, book in preparation. Used: through (F1), (F5) and (F6) of Section 7.2.
-- [Lan02] S. Lang, Algebra, revised third edition, Springer, 2002. Used: Chapter I, Section 6 (the theorems of Sylow and the chains of subgroups of a $p$-group) in Lemma 7.13.4 and Corollary 7.13.15, Chapter V, Section 6 (purely inseparable extensions) in Proposition 7.13.21, Chapter V, Theorem 2.8 (the extension of embeddings) in Lemma 7.13.1, Proposition 7.13.5 and Lemma 7.13.8, Chapter VI, Section 1 (the Galois correspondence) in Lemmas 7.13.4 and 7.13.8 and Corollary 7.13.15, Chapter VI, Section 5 (the trace) through Lemma 7.2.10, and Chapter VI, Theorem 6.4 (Artin-Schreier extensions) in Example 7.13.6.
+- [Lan02] S. Lang, Algebra, revised third edition, Springer, 2002. Used: Chapter I, Section 6 (the theorems of Sylow and the chains of subgroups of a $p$-group) in Lemma 7.13.4 and Corollary 7.13.15, Chapter V, Section 6 (purely inseparable extensions) in Proposition 7.13.21, Chapter V, Theorem 2.8 (the extension of embeddings) in Lemma 7.13.1, Proposition 7.13.5 and Lemma 7.13.8, Chapter VI, Section 1 (the Galois correspondence and splitting fields) in Lemmas 7.13.4, 7.13.8, 7.13.31 and 7.13.34 and Corollary 7.13.15, Chapter VI, Section 5 (the trace) through Lemma 7.2.10, and Chapter VI, Theorem 6.4 (Artin-Schreier extensions) in Example 7.13.6.
