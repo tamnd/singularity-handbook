@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Section 12.18 (Finite sets of valuations): Abhyankar valuations of any rank, from the research note on $\mathrm{LU}^{\rm reg}$ in ranks 3 and 4 and its referee report (#736). Lemma 12.18.93 gives the layers and the lexicographic forms in rank $h$. Lemmas 12.18.94 to 12.18.96 give the toric step for $h$ layers through the moment curve, and Example 12.18.97 shows that in rank 4 it is the weighted blowup of $(T_1, T_2, T_3, T_4^t)$. Propositions 12.18.98 to 12.18.100 give $\mathrm{LU}^{\rm iso}$ from good coordinates and the étale lifting criterion through the finest proper coarsening $\eta'$. Lemma 12.18.101 lifts the parameters of the center of $\eta'$, and Theorems 12.18.102 and 12.18.103 prove $\mathrm{LU}^{\rm iso}$ on two classes of models with no hypothesis. Remark 12.18.104 says where the rank 2 proofs stop. Given [CJS20], Lemma 12.18.105 monomializes with the residue field in each rank, Theorem 12.18.106 proves $\mathrm{LU}^{\rm reg}$ for each Abhyankar valuation when $n \le 4$, Example 12.18.107 runs it in ranks 4 and 3, and Corollary 12.18.108 proves Conjecture 12.18.32. Problems 12.18.49 and 12.18.92 and Conjecture 12.18.32 are now solved given [CJS20] and open without it. Exercise 18 runs the weighted blowup in rank 4, and the Lean lines cite tamnd/singularity-lean#1007. Hypothesis 12.18.86 now asks that $X$ contains no irreducible component of $Z$, because item 4 with $r \ge 1$ fails for $X = Z$; Lemma 12.18.87 uses it only for a hypersurface. The Lean lines of Hypotheses 12.18.70 and 12.18.86 cite `Singularity.EmbeddedResolutionDimTwo` and `Singularity.EmbeddedResolutionWithBoundaryDimTwo` (tamnd/singularity-lean#1010), stated and not proved.
+
 ## [0.13.14] - 2026-12-05
 
 ### Added
