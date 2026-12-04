@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Chapter 11 (The proof of Target T7): Section 11.26 (Bounded depth for surface systems), on Problem 11.25.12, part 1. The surface charts of Section 11.21 form a set of regular models with (LU), and their local ring does not change when the transversal parameter changes with $f$ (Lemma 11.26.1). At the stages $P_{j,0}$ of the quadratic sequence one exceptional curve passes through the center, and the surface parameters are powers of it times units (Lemma 11.26.2). So each field with a surface system has (BD), with the depth bound $1 + \lfloor(2\lambda + C_{q_1})/\nu(\mathfrak{m}_S)\rfloor$ (Theorem 11.26.3). With Theorem 11.25.5 this proves, for odd $p$, the statement of Definition 11.6.1 for each finite separable extension in the henselization of such a field (Corollary 11.26.4), in particular for $F^p(x + x^pz)$ for each $N$, for $F^p(x + x^py + x^{2p}z)$ and for $F^p(x + G)$ with $G \in k[X, y, z]_{(X, y, z)}$ and $\nu(G) \ge 6$ (Corollary 11.26.5). Example 11.26.6 computes a datum and the bound for $p = 3$. The case $p = 2$, other fields of index $p$ such as $F^p(y + x^pz)$, and the pairs of Definition 11.22.1 stay open (Problem 11.26.7), so $\mathrm{MJ}_{\mathrm{ins}}$ stays open, and the section gives no new case of local uniformization or of Target T7. The exponents, the depth bounds and the Hensel identities were checked by a computer with sympy; this check is part of the project and is not an outside referee. Result of this project, not in a journal, and no outside referee has read the proofs. The solutions move to Section 11.27, with solutions to the five new exercises, and the status of Corollary 11.25.11, Problems 11.24.6 and 11.25.12, the status lists of Sections 11.6, 11.9 and 11.10 and the introduction are updated.
+
 ## [0.13.13] - 2026-12-04
 
 ### Added
