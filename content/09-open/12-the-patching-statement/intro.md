@@ -46,6 +46,8 @@ Section 12.14 (from varieties to models) proves the bridge S5b of tamnd/singular
 
 Section 12.15 (the compactification theorem of Nagata) proves that each Zariski model is a subset of a complete Zariski model with the same local rings (Theorem 12.15.28). It follows the proof of Vojta in the language of models. A blowup away from a common open model makes the identity a quasi-domination (Theorem 12.15.19, the theorem of Deligne), and two models with a common open model glue after such blowups (Proposition 12.15.22). A blowup separates the closures of the bad loci of the charts (Lemma 12.15.25), and the pieces glue to a complete model. Examples with the affine plane minus a point show why the closure of one chart is not enough. This is box E9n of tamnd/singularity-lean#686, and its Lean proof is in progress.
 
+Section 12.16 (weak principalization in dimension four) studies the kernel K1 alone. It shows that K1 for one ideal is a resolution problem for the normalized blowup of the ideal (Proposition 12.16.2), and that K1 for all ideals follows from K1 for sums of two invertible ideals, whose blowup is the hypersurface $g T_1 = h T_0$ (Lemma 12.16.5 and Theorem 12.16.7). It proves the strong form for ideals pulled back from a regular 3-fold along a smooth morphism and for two divisors that cross normally near their intersection (Propositions 12.16.9 and 12.16.10), and it explains why these cases do not glue. It states the open core as Conjecture 12.16.12 and works out the test case of Example 12.8.8 as far as it goes.
+
 Each section has exercises with hints. Each section ends with a list of what it does not prove, its status and its references.
 
 ### The proof of Target T8 at a glance
