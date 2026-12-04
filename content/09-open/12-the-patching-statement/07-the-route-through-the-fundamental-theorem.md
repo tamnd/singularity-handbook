@@ -149,7 +149,7 @@ Status: proved here.
 
 Node: SG000000CC · Lean: `Singularity.WeakPrincipalizationFour` (the statement only, part 1, over each field, with a proper surjective morphism in place of a projective birational one)
 
-$\mathrm{Princ}_4^{\rm w}(k)$ is the kernel K1 (Conjecture 12.1.9). We have $\mathrm{Princ}_4 \Rightarrow \mathrm{Princ}_4^{\rm bl} \Rightarrow \mathrm{Princ}_4^{\rm w}$. For the first arrow, the non-invertible locus of the transform lies over the non-invertible locus $V(I')$ of $I$. For the second arrow, a composite of blowups of a quasi-projective variety along centers over $V(I')$ is projective, birational, and an isomorphism over $U \setminus V(I')$. Each form is open in characteristic $p$.
+$\mathrm{Princ}_4^{\rm w}(k)$ is the kernel K1 (Conjecture 12.1.9). We have $\mathrm{Princ}_4 \Rightarrow \mathrm{Princ}_4^{\rm bl} \Rightarrow \mathrm{Princ}_4^{\rm w}$. For the first arrow, the non-invertible locus of the transform lies over the non-invertible locus $V(I')$ of $I$. For the second arrow, a composite of blowups of a quasi-projective variety along centers over $V(I')$ is projective, birational, and an isomorphism over $U \setminus V(I')$. Each form is open in characteristic $p$. Section 12.16 studies this kernel: it proves that K1 is equivalent to a statement on two divisors and proves the case of ideals pulled back from a regular 3-fold.
 
 ### The construction of Cutkosky in dimension 4
 
