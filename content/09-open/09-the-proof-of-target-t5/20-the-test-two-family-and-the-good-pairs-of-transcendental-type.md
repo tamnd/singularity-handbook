@@ -292,7 +292,7 @@ Theorem 9.18.1 perturbs one series of $F_*$ with fresh coefficients inside $k$. 
 
 **Remark 9.20.16 (a heuristic on the scope of the method).** The characteristic enters Theorem 9.20.15 only through Step 1 and through the facts of Lemma 9.20.2 on $\vartheta^\circ$. With $z_1 = z - \Delta$ the identity $\vartheta_1 + z_1 = t_2$ holds in every characteristic, and the coefficients $z_{\ell_n} - \alpha_n$ are still algebraically independent over $k$. This suggests that Theorem 9.20.15 holds for an element $\eta$ in place of $\vartheta^\circ$ that is a limit of a pCs of transcendental type over $K_0$ with coefficients in $k$, satisfies $\nu(\eta - a) < \delta$ for each $a \in K_0^{ac}$, where $\delta$ is the breadth of $\eta$ over $K_0$, and has $\nu(z) > \delta$. In Theorem 9.20.17 below, characteristic $2$ also enters through the Artin-Schreier transfer from $z$ to $t_1$.
 
-Status: a heuristic. It is not proved. A proof needs a form of Lemma 9.20.4 and of Proposition 9.20.12 with $-1$ replaced by $\delta$, and a transfer from $z$ to $t_1$ for additive polynomials of degree $p$. None of this is written down. The referee report on the round 15 research notes asks that this item be labelled as a heuristic.
+Status: proved in characteristic $2$ for $\eta = Y = \sum_nc_nu^{-\delta_n}$ of Hahn type, with the breadth $0$ and coefficients in $k$ (Section 9.33, Part G: Lemmas 9.33.46 to 9.33.48, Proposition 9.33.49 and Theorems 9.33.51 and 9.33.52). It is still a heuristic for a general $\eta$ and for $p \ge 3$. For those cases a proof needs a form of Lemma 9.20.4 and of Proposition 9.20.12 with $-1$ replaced by $\delta$, and a transfer from $z$ to $t_1$ for additive polynomials of degree $p$. For $\eta$ of Hahn type and every $p$, Remark 9.33.55 expects the same proof to work; this is not yet refereed. The referee report on the round 15 research notes asks that the general item be labelled as a heuristic.
 
 This statement is not in Lean.
 
@@ -417,7 +417,7 @@ The next proposition is the exact criterion. It is the form in Section D of the 
 2. There is $\beta \in B^{ac}$ such that $\nu(\beta - h(B))$ is bounded above and has no largest element.
 3. $h(B)$ has a proper immediate algebraic extension in $\mathbb{M}$ that is not contained in the completion of $h(B)$.
 
-In particular regime (A) is empty if $h(B)$ is algebraically maximal, and it is not empty if $h(B)$ has a proper immediate separable algebraic extension.
+In particular regime (A) is empty if $h(B)$ is algebraically maximal, and it is not empty if $h(B)$ has a proper immediate separable algebraic extension, and also if $h(B)$ has a proper immediate purely inseparable extension not contained in its completion. Proposition 9.33.40 extends the criterion to every base $K_0(\eta)$ and every characteristic.
 
 Status: a result of this project. It comes from the referee report on the round 15 research notes, which states it and proves it for countable $k$. The research notes have the weaker form with $b \in H$. The extension to every algebraically closed $k$ comes from the referee report on the round 16 research notes, and the paragraph after the proof gives it. The proof in this section has not had an outside reading.
 
@@ -603,7 +603,7 @@ The following plan comes from Section H of the referee report. It is a plan, not
 - It gives no member of regime (A), and so no field of the family outside cell 3. Section 9.21 reduces Question 9.20.33 to Question 9.21.28, and Corollary 9.31.7 answers it with no. By Corollary 9.31.8, regime (A) is empty.
 - It gives no field in cell 4. The heuristic of Remark 9.20.26 suggests that a member of regime (A) repeats the problem one level up, but this is not proved.
 - It does not decide $\tau$ for the field of Example 9.20.22, and it does not decide whether $\vartheta^\circ \in \operatorname{cl}(z)$ in regime (b1) in general.
-- It does not prove Remark 9.20.16, the extension of Theorem 9.20.15 to other characteristics and other elements $\eta$.
+- It does not prove Remark 9.20.16, the extension of Theorem 9.20.15 to other characteristics and other elements $\eta$. Section 9.33, Part G, proves it for $p = 2$ and $\eta$ of Hahn type. It stays open for a general $\eta$ and for $p \ge 3$.
 - It does not prove Conjecture 9.20.29, and it does not decide whether $\tau$ or cell 4 is invariant under changes of $x$ (Proposition 9.20.32).
 - For $F_*$ it does not give a second proof of the claims of Theorem 9.18.1 on $\delta^*$ and on $A(U) = N(U)$.
 
@@ -612,7 +612,7 @@ The following plan comes from Section H of the referee report. It is a plan, not
 - Definition 9.20.1 is a definition of this project.
 - Lemmas 9.20.2, 9.20.3, 9.20.4, 9.20.14 and 9.20.31, Propositions 9.20.5 to 9.20.9, 9.20.12, 9.20.23, 9.20.27, 9.20.28, 9.20.30 and 9.20.32, Theorems 9.20.15 and 9.20.17, Corollaries 9.20.13 and 9.20.18 to 9.20.20, and Examples 9.20.10, 9.20.11, 9.20.21 and 9.20.22 are results of this project from the round 15 research notes. The referee report on them checked each of them, and this section applies all the repairs that it asks for.
 - Proposition 9.20.24 and Example 9.20.25 come from the referee report on the round 15 research notes. The proof of Proposition 9.20.24 for every algebraically closed $k$, in place of countable $k$, comes from the referee report on the round 16 research notes.
-- Remark 9.20.16 and Remark 9.20.26 are heuristics. Conjecture 9.20.29 is a conjecture. Section 9.21 reduces Question 9.20.33 to Question 9.21.28, and Corollary 9.31.7 answers it with no.
+- Remark 9.20.16 is a heuristic for a general $\eta$ and for $p \ge 3$; Section 9.33, Part G, proves it for $p = 2$ and $\eta$ of Hahn type. Remark 9.20.26 is a heuristic. Conjecture 9.20.29 is a conjecture. Section 9.21 reduces Question 9.20.33 to Question 9.21.28, and Corollary 9.31.7 answers it with no.
 - Compared with the research notes, this section is weaker in these points. Remark 9.20.16 is only a heuristic. The heuristic computations of the research notes on Artin-Schreier roots in $H$ are replaced by Example 9.20.25. Proposition 9.20.30, part 2, makes no claim on transcendence in the dense case. The remark of the referee report that purely inseparable immediate extensions inside the completion give only dense $z$ is not included.
 - The referee report gives $\lambda'_1 = -\sqrt2$ in Proposition 9.20.27. The correct value is $-1$, by Lemma 9.20.2, part 2. The value $-\sqrt2$ is $\nu(t_2)$.
 - Theorem 9.20.17 holds for every algebraically closed field $k$ of characteristic $2$, in particular for $k = \overline{\mathbb{F}}_2$. So, for the Test 2 family, the limitation of Theorem 9.18.1 to fields $k$ with many algebraically independent elements does not hold.

@@ -191,6 +191,8 @@ Also $|P| = |Q| \le s2^D\lambda^{x_{q+1}}$. So $1 \le d^2s2^D(s2^D + C_\Delta)\l
 
 (2) Let $q_1 < \cdots < q_r$ be the cuts. Part 1 at $q_1$ shows that the lowest block has sum $\delta$. Part 1 at $q_l$ and at $q_{l+1}$ shows that the sums over the indices $t \le q_l$ and $t \le q_{l+1}$ are both $\delta$, so the block between the two cuts has sum $0$. Part 1 at $q_r$ shows that the last block has sum $0$. If there is no cut, the single block has sum $\delta$. Inside a block each gap is at most $G_0$, and there are at most $s - 1$ gaps. $\square$
 
+The factor $d^2$ in $G_0$ is not needed. Lemma 9.33.5 proves the same statement for every real algebraic unit whose other conjugates have absolute value at least $1$, and for $\beta = \lambda$ its bound has no factor $d^2$. The reason is that a relation forces its right side into $\mathbb{Z}[\lambda]$, so no denominator can occur.
+
 **Lemma 9.22.11 (2-adic lemma).** Let $a \ge 0$ and $n$ be integers, let $I$ be a nonempty finite set of integers $b \ge 0$, and let $m_b \in \mathbb{Z}$ for $b \in I$, with
 $$2^a\lambda^n = \sum_{b \in I}2^b\lambda^{m_b}.$$
 Then $\min I \ge a$ and $\sum_{b \in I}2^b \ge 2^a$, with equality if and only if $I = \{a\}$ and $m_a = n$.

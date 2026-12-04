@@ -466,7 +466,7 @@ Section 9.28 shows that these steps answer the first half of Question 9.6.11 in 
 
 At a maximizer $f$ with $M(f) = \{J\}$ and $J > 1$, Proposition 9.26.23, part 2, already forces $\beta_J \notin p\Gamma$. So for such $f$ the hypothesis (P) says that they do not exist. It is a statement of nonexistence, not a statement about values.
 
-Two more gaps remain outside (P). The first is the case $\mu^* = 0$. There peeling at $M(f) = \{J\}$ gives no contradiction, because $\mu/p = \mu = 0$. This is the place of (O3) in this route. The second is attainment: if $\mu^* < 0$ is not attained, Theorem 9.26.25 has no maximizer to start from.
+Two more gaps remain outside (P). The first is the case $\mu^* = 0$. There peeling at $M(f) = \{J\}$ gives no contradiction, because $\mu/p = \mu = 0$. This is the place of (O3) in this route. The second is attainment: if $\mu^* < 0$ is not attained, Theorem 9.26.25 has no maximizer to start from. Attainment fails in general (Theorem 9.32.21 (a), Corollary 9.32.22): there is a defect step over $N_2$ of neither kind with $\mu^* = 1 - \sqrt2 < 0$ not attained. The question is whether such a step is still decided by another pair, as it is there (the partner $t_2$).
 
 This statement is not in Lean.
 
@@ -524,7 +524,7 @@ The section reduces the second level tame descent to the type of one coordinate,
 
 - (P1) and (P2) of Proposition 9.26.26 in the cell $\lambda_1 = \infty$, where (P1) holds (Theorem 9.28.10). In general both fail (Theorem 9.28.19), and Question 9.6.11 has a negative answer (Corollary 9.28.25).
 - The case $\mu^* = 0$, the place of (O3).
-- The attainment of $\mu^*$ when $\mu^* < 0$.
+- The attainment of $\mu^*$ when $\mu^* < 0$. Attainment fails in general (Theorem 9.32.21 (a), Corollary 9.32.22): there is a defect step over $N_2$ of neither kind with $\mu^* = 1 - \sqrt2 < 0$ not attained. The question is whether such a step is still decided by another pair, as it is there (the partner $t_2$).
 - The hypothesis (H2) of Corollary 9.6.17 without (AM$^*$). By Proposition 9.26.21 it is a statement over $N_1$ about the single element $\theta^*$.
 - Whether (AM$^*$) holds for $N_1$ for some $t_1$ with $\lambda_1 < \infty$ (the negation of (NAM) of Question 9.7.4), and whether (AM$^*$) for $N_1$ passes to $N_1(y)$.
 - The tame descent statement of Remark 9.26.16 in general, and which steps of the chain of Proposition 9.6.7 satisfy the hypotheses of Lemma 9.26.15.
@@ -546,7 +546,7 @@ Section 9.28 gives a counterexample to Question 9.6.11 (Theorem 9.28.23 and Coro
 
 - It does not prove T5-HR in any new cell.
 - It does not answer Question 9.6.11. It answers the first half for steps with $\mu^* > 0$, for steps with a representative of degree less than $p$, and, under (P), for steps where $\mu^* < 0$ is attained. Section 9.28 answers the question in the negative.
-- It does not prove (P1), (P2), the case $\mu^* = 0$ or the attainment of $\mu^*$.
+- It does not prove (P1), (P2), the case $\mu^* = 0$ or the attainment of $\mu^*$. The attainment of $\mu^*$ fails in general by Corollary 9.32.22.
 - It does not prove (H2) of Corollary 9.6.17 without (AM$^*$), and it does not decide whether (AM$^*$) holds for $N_1$ for some $t_1$.
 - It does not prove the tame descent statement of Remark 9.26.16 in general. It proves it only when a t-coordinate over a base $B(y)$ with $B \subseteq L$ is given.
 - It proves nothing over the fields $L_i$ of the chain beyond Lemma 9.26.15, and it does not treat the purely inseparable part $L/L_s$ of Lemma 9.6.6.

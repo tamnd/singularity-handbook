@@ -200,6 +200,8 @@ Step 5 (part 2). Let $F/L_\Gamma$ be a proper purely inseparable algebraic exten
 
 For $c = w$ the proof gives $x_0 = P$, $x_2 = Q$ and $m = \frac{\sqrt2}2 + \nu(Q) = 1 - \frac{\sqrt2}2$ (Exercise 1).
 
+Theorem 9.21.9 holds for a much wider class of bases. Theorem 9.33.29 proves it for every series $\sum_nc_nu^{-\delta_n}$ whose exponents satisfy the hypotheses (H0) and (H2) of Section 9.33, in every rank. The proof of Lemma 9.33.27 shows that Lemma 9.21.6 holds in the same generality: its proof uses only that the support of the generator of the base is well ordered and has all its accumulation points in $\Gamma$.
+
 **Corollary 9.21.10 (consequences).** Let $\Gamma$ be as in the setting.
 
 1. Each element of $H_\Gamma$ that is purely inseparable over $L_\Gamma$ lies in $L_\Gamma$. The elements $P$, $Q$, $W_e$ and $W_o$ are not in $L_\Gamma$.

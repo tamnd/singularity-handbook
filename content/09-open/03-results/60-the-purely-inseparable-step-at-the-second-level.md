@@ -12,7 +12,7 @@ This section stays a research report. Volume 9, Part 9, Sections 9.6 and 9.7 (Th
 
 This section gives the sixtieth research result. Let $k$ be an algebraically closed field of characteristic $p > 0$, let $K_0 = k(x_1, \dots, x_m)$ carry a monomial valuation with real values, and let $H$ be the field of Hahn series over $k$ with the value group of $K_0$. Take $t_1, t_2 \in H$ such that $x, t_1, t_2$ are algebraically independent over $k$. The first level is the henselization $N_1$ of $k(x, t_1)$ inside $H$, and the second level is the henselization $N_2$ of $k(x, t_1, t_2)$. The step is a purely inseparable extension $F' = N_2(\theta)$ of degree $p$, with $\theta^p = a \in N_2$. The question is henselian rationality (HR): is $F'$ the henselization of $k(y)$ for some $m + 2$ elements $y$ of $F'$? A positive answer gives, in many cases, the property M and local uniformization for the function fields with the henselization $F'$. This question is the third of the three open statements at the end of Section 3.59. There the root of $X^p - b$ does not lie in the henselization, so the methods of that section do not apply, and the question was left for this section.
 
-The section does not answer the question in general. It proves the answer for several classes of steps, it builds a class of immediate steps in which the known tools fail, and it reduces the first open case to one explicit membership question. The main results are these. If one of the two distances of the tower is infinite, then each dense step is HR (Proposition 3.60.17). Under a condition (T) of transcendental type, a step in "case (i)" is HR (Proposition 3.60.24), and no coordinate of the evident form exists in "case (ii)" (Proposition 3.60.28). Under a countability condition, immediate steps of case (ii) exist (Theorem 3.60.26), their closures are separable, and no step over them is dense (Proposition 3.60.29). Some of them are HR by another coordinate (Proposition 3.60.27, Example 3.60.38). For the algebraic type with the polynomial $X^p - b$, an exchange of generators reduces the question in one case to the cell with an infinite second distance (Proposition 3.60.32). The $p$-degree of the closure $\hat N_2$ is bounded by a field invariant, with equality in all cases that we can compute (Proposition 3.60.20).
+The section does not answer the question in general. It proves the answer for several classes of steps, it builds a class of immediate steps in which the known tools fail, and it reduces the first open case to one explicit membership question. The main results are these. If one of the two distances of the tower is infinite, then each dense step is HR (Proposition 3.60.17). Under a condition (T) of transcendental type, a step in "case (i)" is HR (Proposition 3.60.24), and no coordinate of the evident form exists in "case (ii)" (Proposition 3.60.28). Under a countability condition, immediate steps of case (ii) exist (Theorem 3.60.26), their closures are separable, and no step over them is dense (Proposition 3.60.29). Some of them are HR by another coordinate (Proposition 3.60.27, Example 3.60.38). For the algebraic type with the polynomial $X^p - b$, an exchange of generators reduces the question in one case to the cell with an infinite second distance (Proposition 3.60.32). The $p$-degree of the closure $\hat N_2$ is bounded by a field invariant, with equality in all cases that we can compute (Proposition 3.60.20). Section 9.32 later decides both halves of the first open case, Question 3.60.42: the element $B$ is not in $L$ (Theorem 9.32.12), and the step is HR with another coordinate (Theorem 9.32.13).
 
 Why this step matters. An induction on the transcendence defect has to cross immediate steps. At the second level these steps are finite extensions of a henselian field of transcendence degree $m + 2$, and the purely inseparable steps of degree $p$ are the first ones that the separable methods of Sections 3.55 to 3.57 do not reach. The section does not prove local uniformization in characteristic $p$ in dimension 4 or more. That problem stays open.
 
@@ -533,7 +533,7 @@ This statement is not in Lean.
 
 ### What is open
 
-The first open case is the following. It has $\kappa_1 = 1$, so the Krasner argument of Example 3.60.38 does not apply.
+The first open case is the following. It has $\kappa_1 = 1$, so the Krasner argument of Example 3.60.38 does not apply. Section 9.32 decides it (Theorems 9.32.12 and 9.32.13).
 
 **Proposition 3.60.41 (the reduction of the first open case).** Keep the data of Example 3.60.37 with $\kappa \notin X$ and $\kappa_1 = 1$. Let $a_3$, $\theta_3$, $L$ and $P$ be as in Example 3.60.38, and $F' = N_2(\theta_3)$.
 
@@ -551,7 +551,7 @@ This statement is not in Lean.
 
 **Question 3.60.42 (the first open case).** In Proposition 3.60.41, is $\operatorname{dist}(B, L) > 14 - 10\sqrt2$, that is, is $B \in h(k(x, t_2, a_3))$? Is $F'$ HR? More generally, let (T) hold, let $a$ be in strict case (ii), and let $F' \subseteq H$ be immediate and not descended, with no evident coordinate that keeps $(x, t_1)$ (Proposition 3.60.28) or $(x, t_2)$. Is $F'$ HR?
 
-Status: open.
+Status: open in general. The first case is decided in Section 9.32. There $B \notin L$ and $\operatorname{dist}(B, L) \le 14 - 10\sqrt2$ (Theorem 9.32.12), and $F'$ is HR with the coordinate $\theta_3 + x_1x_2^{-1}B$, of the form (a) of Proposition 9.24.28 (Theorem 9.32.13). The general part stays open. Proposition 9.32.16, part 3, gives its exact form for the untwisted candidates, and Proposition 9.32.15 excludes the untwisted candidates that keep $(x, t_1)$.
 
 **Question 3.60.43 (the exchange).** In Setting B: can condition (ii) of Proposition 3.60.32 fail? If $\lambda'_2 < \infty$, what is the approximation type of $s$ over $N'_1$? If the new tower is again in Setting B, can the exchange repeat forever? Is one of the three differences $\lambda'_2 - p\lambda'_1$, $\lambda'_2 - p\lambda_2$ and $\lambda_2 - \lambda'_1$ of Remark 3.60.35 monotone along the exchanges? If (ii) fails, we have no candidate coordinate.
 
@@ -571,7 +571,7 @@ Status: open.
 
 ### What this section does not prove
 
-- It does not answer the HR question for the purely inseparable step at the second level in general. The first open case is Question 3.60.42.
+- It does not answer the HR question for the purely inseparable step at the second level in general. Its first open case, Question 3.60.42, is decided in Section 9.32 (Theorems 9.32.12 and 9.32.13). The general part of Question 3.60.42 stays open.
 - It does not show that the exchange of Proposition 3.60.32 ends.
 - It does not prove $\operatorname{pdeg}(\hat N_2) = \operatorname{Inv}(N_2)$ in general.
 - It does not prove Theorem 3.60.26 for an uncountable $k$.
