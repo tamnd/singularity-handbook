@@ -48,7 +48,7 @@ Lean: as for Lemma 7.3.10, part 1, `Singularity.T3PBasisChoice.exists_good_famil
 
 Status: a claim with a written proof. The part on M($F$) has the quoted input of Corollary 6.6.8: Proposition 3.50.7 and, through it, Theorem 3.47.2 in case (a) and Lemma 3.45.8. It had one line by line check inside the project by a reader of the project who did not write it, and no false step was found. No outside expert has read it, and it is not in a journal.
 
-Lean: as for Theorem 7.3.12 and Corollary 7.3.14. The part on HR($F$) is `Singularity.T3CaseDAtMostM.caseDAtMostM` (tamnd/singularity-lean#882), in the setting that the Lean line of Theorem 7.3.12 gives, with no named hypothesis. The part on M($F$) uses the named hypotheses of Corollary 7.3.14. A bridge from `caseDAtMostM` to the named hypothesis `Singularity.T3Assembly.HRSmall` is not in Lean.
+Lean: as for Theorem 7.3.12 and Corollary 7.3.14. The part on HR($F$) is `Singularity.T3CaseDAtMostM.caseDAtMostM` (tamnd/singularity-lean#882), in the setting that the Lean line of Theorem 7.3.12 gives, with no named hypothesis. The part on M($F$) uses the named hypotheses of Corollary 7.3.14. The bridge from `caseDAtMostM` to the named hypothesis `Singularity.T3Assembly.HRSmall` is `Singularity.T3HRSmall.hrSmall` (tamnd/singularity-lean#945), with the named hypothesis `Singularity.T3HRSmall.CompletionIsAlgClosed`, as for Theorem 7.3.22.
 
 *Proof.* See Theorem 7.3.12 for HR($F$) and Corollary 7.3.14 for M($F$), which gives the full proof. Remark 7.3.16, item 5, explains why the two parts are proved apart. $\square$
 
@@ -154,7 +154,7 @@ Lean: as for Theorem 7.2.15. The claim for $d = m + 1$ is proved by `Singularity
 
 Status: a claim with a written proof. Parts 1 and 2 had one line by line check inside the project by a reader of the project who did not write them. No false step was found in part 1, and the repair of that check is in the proof of part 2. Part 3 is new in this text and had no check by a second person. The part on M($F$) has the quoted input of Theorem 3.52.13 through Proposition 3.50.7. No outside expert has read it, and it is not in a journal.
 
-Lean: as for Corollary 7.2.16. Part 1, HR($F$), is `Singularity.T3RationalGenerators.hasRationalHenselianSubfield_of_isHenselianGeneratingFamily` (tamnd/singularity-lean#866), with no named hypothesis, and the claim M($F$) uses the named hypothesis `RationalM`. Part 2 is `Singularity.T3RationalHenselian.hasRationalHenselianSubfield_of_le_henselization` (tamnd/singularity-lean#847). Part 3 is `Singularity.T3RationalGenerators.exists_isHenselianGeneratingFamily` (tamnd/singularity-lean#866).
+Lean: as for Corollary 7.2.16. Part 1, HR($F$), is `Singularity.T3RationalGenerators.hasRationalHenselianSubfield_of_isHenselianGeneratingFamily` (tamnd/singularity-lean#866), with no named hypothesis, and the claim M($F$) uses the named hypothesis `RationalM`. Part 2 is `Singularity.T3RationalHenselian.hasRationalHenselianSubfield_of_le_henselization` (tamnd/singularity-lean#847). Part 2 for each $d$ is `Singularity.T3DenseRationalAll.hasRationalHenselianSubfield_of_le_henselization` (tamnd/singularity-lean#973), with the named hypothesis `CompletionIsAlgClosed` for $d \le m$. Part 3 is `Singularity.T3RationalGenerators.exists_isHenselianGeneratingFamily` (tamnd/singularity-lean#866).
 
 *Proof.* See Corollary 7.2.16, which gives the full proof. Remark 7.2.17 explains how that proof gets HR($F$) without Theorem 3.47.2, and Exercise 6 of Section 7.2 extends part 2 to $d \le m$. $\square$
 
