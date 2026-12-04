@@ -110,7 +110,7 @@ The table lists each input of Theorem 7.1.3 and of Section 7.2. The column "stat
 |---|---|---|---|
 | M gives local uniformization | Lemma 3.45.6 | Theorem 7.1.3, part 3 | proved in this volume |
 | M, good ring and HR are equivalent | Proposition 3.50.7 | Theorem 7.1.3, part 3; Corollary 7.1.5 | proved in this volume, with cited input through Theorem 3.47.2 (below) |
-| M for the rational subfield $k(x, t)$ | Theorem 3.47.2, part 3; in case (a) Theorem 7.5.30 | Proposition 3.50.7, step from 3 to 1 | proved in this volume, with cited input [Kuh10, Theorem 1.1], [Nar21], [NN, Section 7], [Ful93, Section 2.6], [Har, Chapter I, Theorem 1.8A]; case (a) has no literature support known to the project |
+| M for the rational subfield $k(x, t)$ | Theorem 3.47.2, part 3; in case (a) Theorem 7.5.30 | Proposition 3.50.7, step from 3 to 1 | proved in this volume, with cited input [Kuh10, Theorem 1.1], [Nar21], [NN, Section 7], [Ful93, Section 2.6], [Har, Chapter I, Theorem 1.8A]; in case (a) Theorem 7.5.30 needs only [Har], with Corollary 5.12.4 and Lemma 7.5.45 in place of [Kuh10], [Nar21] and [NN]; case (a) has no literature support known to the project |
 | M goes up inside the henselization | Lemma 3.45.8 | Proposition 3.50.7, step from 3 to 1 | proved in this volume |
 | Henselizations inside a henselian field | Lemma 3.52.1 | Section 7.2 | proved in this volume (known) |
 | Perturbation of generators | Theorem 3.52.6, Lemmas 3.52.9 and 3.52.10 | Section 7.2 | proved in this volume |
@@ -173,4 +173,4 @@ Theorem 7.1.3 collects Theorem 7.3.12, Theorem 7.4.27 and Proposition 3.50.7. Th
 - [Kuh-book] F.-V. Kuhlmann, Valuation Theory, book in preparation. Used: the facts (F1) to (F6).
 - [Mat] H. Matsumura, Commutative Ring Theory, Cambridge University Press, 1986. Used: Section 26 ($p$-bases and the criterion of MacLane).
 - [Lan02] S. Lang, Algebra, revised third edition, Springer, 2002. Used: Chapter VI (Galois theory and the trace) and Chapter VIII (linear disjointness).
-- The papers [Nar21] and [NN] are cited through Theorem 3.47.2, as Section 3.47 cites them.
+- The papers [Nar21] and [NN] are cited through Theorem 3.47.2, as Section 3.47 cites them. In case (a), Theorem 7.5.30 does not use them or [Kuh10] (Lemma 7.5.45 and Corollary 5.12.4).
