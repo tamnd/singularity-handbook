@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.13.16] - 2026-12-05
+
 ### Changed
 
 - Volume 9, Sections 7.4 and 7.13: a referee check of the proofs of Section 7.13 and of Definitions and Theorems 7.4.35 to 7.4.52 (#715). No false step was found. The fixes are small. In Section 7.4 the number $\kappa_H(\beta)$ before Theorem 7.4.47 now has the term $0$, so that it decreases when $H$ grows. Theorem 7.4.37 is no longer marked as quoted, because Proposition 7.13.5 proves it, and the status lines of Lemma 7.4.38, Theorem 7.4.41 and the section now say this. The text after Corollary 7.4.48 now says that the second proof of Theorem 7.4.27, part 4, has no quoted input. In Section 7.13, Step 3 of the proof of Proposition 7.13.21 states the inequality $e_i + ir_0 > pr$ that Step 4 uses, and the proof of Corollary 7.13.15 writes $E_{\mathrm{sep}}$ for the separable part, which was $E_s$ and so had the name of a field of the chain.
