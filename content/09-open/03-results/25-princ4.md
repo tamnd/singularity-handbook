@@ -102,7 +102,7 @@ Let $\Gamma \subseteq \Phi$ be as in Conjecture 3.24.25, with generic point $\et
 1. a composite $Y \to \operatorname{Spec} R$ of blowups along regular centers, and
 2. a projective birational morphism $Z \to \operatorname{Spec} R$ and a point $\zeta \in Z$ with $\mathcal{O}_{Z,\zeta} = S$,
 
-such that $Y \to Z$ is a morphism over a neighborhood of $\zeta$, and $Y \times_Z \operatorname{Spec} S \to \operatorname{Spec} S$ is a composite of blowups along regular centers. For an ideal $K$ of $R$ with $K S$ invertible, the *strong variant* asks in addition that the centers of $Y \to \operatorname{Spec} R$ lie over the non-invertible locus of $K$. $\mathrm{RSF}_3$ is the statement that $\mathrm{RSF}(R, S)$ holds for all such pairs.
+such that $Y \to Z$ is a morphism over a neighborhood of $\zeta$, and $Y \times_Z \operatorname{Spec} S \to \operatorname{Spec} S$ is a composite of blowups along regular centers. For an ideal $K$ of $R$ with $K S$ invertible, the *strong variant* asks in addition that the centers of $Y \to \operatorname{Spec} R$ lie over the non-invertible locus of $K$. $\mathrm{RSF}_3$ is the statement that $\mathrm{RSF}(R, S)$ holds for all such pairs. The second composite may be empty. The empty composite is the identity, so $Y \times_Z \operatorname{Spec} S = \operatorname{Spec} S$ is allowed. Lemma 3.25.9 needs only this.
 
 Node: SG000000CG · Lean: none yet
 
@@ -314,7 +314,7 @@ Research note 85 recommends the route through Theorem 3.24.13 in the form of Pro
 5. Check that the six cones of $\mathcal{G}$ in Theorem 3.25.10 are regular and lie in $\sigma_0$, with the inward normals $u_1$, $u_2$, $u_3$.
 6. In Theorem 3.25.10(3), write the first blowup of $\operatorname{Spec} S_0$, along $a = c = 0$, in coordinates. Show that the chart of the cone $\langle (2,2,3), g_2, g_3 \rangle$ has the coordinates $a/c$, $b$, $c$, and express $x$, $y$, $z$ in them.
 7. Show that $K$ is not principal on the cone $\langle e_3, e_2 \rangle$, the first center of Theorem 3.25.10, and that it is principal on $\sigma_0$.
-8. Let $R \subseteq S$ be as in Definition 3.25.8 with $S$ an iterated monoidal transform of $R$. Prove $\mathrm{RSF}(R, S)$.
+8. Let $R \subseteq S$ be as in Definition 3.25.8 with $S$ an iterated monoidal transform of $R$. Prove $\mathrm{RSF}(R, S)$. (Proposition 12.18.19 proves it, when $R$ is a Nagata ring.)
 9. In Theorem 3.25.18, take $(p, k, r, s) = (1, 3, 3, 2)$ and $\varphi = -x_m^3$. Compute $W$ and check (F1) to (F3) directly. Compare with Remark 3.25.19.
 10. In Theorem 3.25.18, show that the condition $(r, s) \ne (1, 1)$ is necessary for the last case of the proof. What goes wrong for $(r, s) = (1, 1)$?
 11. Show that a valuation of rank 1 and rational rank 3 on a function field of dimension 3 is an Abhyankar valuation, and that its residue field is algebraic over $k$.
