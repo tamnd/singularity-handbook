@@ -581,7 +581,7 @@ Condition (H1) holds if all slopes satisfy $\kappa_n \ge \beta$ and all $a_{n,i}
 
 Status: a result of this project; the proof in this section has not had an outside reading. The proof is the proof of Theorem 9.13.1, parts 1 to 3, with the constants added. Its cited input is Lemma 9.1.2.
 
-This statement is not in Lean.
+Lean: `Singularity.T5AffineTower.IsAffineIsoclinicTower` is the tower, and part 1 is `Singularity.T5AffineTower.IsAffineIsoclinicTower.valuation_le_one`. Part 2 is `Singularity.T5AffineTower.IsAffineIsoclinicTower.exists_residue`, and part 3 is `Singularity.T5AffineTower.IsAffineIsoclinicTower.not_hasFiniteDistance`, with the slope form `Singularity.T5AffineTower.IsAffineIsoclinicTower.not_hasFiniteDistance_of_slope_le` (tamnd/singularity-lean#980). In Lean the constant of step $n$ has the index $n$, so the Lean constant $c_n$ is the constant $c_{n+1}$ of the statement above. Part 1 in Lean needs only $\nu(c_n) \ge 0$.
 
 *Proof.* We use the facts from the proof of Theorem 9.5.32, part 4. The values of $F^h$ lie in the group $\Gamma$, which is free of finite rank, so $\bigcap_jp^j\Gamma = 0$. Each element of $F^h$ with a value at least $0$ has the residue of exactly one element of $k$. Each $b \in k$ satisfies $b = 0$ or $\nu(b) = 0$. So (H2) gives $\nu(c_n) \ge 0$, and the residue of $c_n$ is the residue of $b_n$. By (H1), each term $a_{n,i}y^{p^i}$ with $\nu(y) \ge 0$ has a value at least $\beta$.
 
@@ -602,7 +602,7 @@ Here $\nu(w^{q_n}) \ge q_nj\beta \ge (j + 1)\beta$ and $\nu(a_{n,i}w^{p^i}) \ge 
 
 Status: a result of this project; the proof in this section has not had an outside reading. It is a consequence of Proposition 9.5.35.
 
-This statement is not in Lean.
+Lean: `Singularity.T5AffineTower.IsAffineIsoclinicTower.ne_sub_one` (part 1) and `Singularity.T5AffineTower.IsAffineIsoclinicTower.ne_sub_two` (part 2), with the general form `Singularity.T5AffineTower.IsAffineIsoclinicTower.ne_sub_of_hasFiniteDistance` (tamnd/singularity-lean#980).
 
 *Proof.* (1) Since $c \in K_0$, we have $\nu(t_1 - c - K_0) = \nu(t_1 - K_0)$, so $\operatorname{dist}(t_1 - c, K_0) = \lambda_1 < \infty$. This contradicts Proposition 9.5.35, part 3. (2) Since $K_0 \subseteq E$ and $c \in K_0$, each value $\nu(t_2 - c - d)$ with $d \in K_0$ is a value $\nu(t_2 - d')$ with $d' = c + d \in E$. So $\operatorname{dist}(t_2 - c, K_0) \le \lambda_2 < \infty$, and Proposition 9.5.35, part 3, gives the contradiction. $\square$
 
@@ -636,7 +636,7 @@ This statement is not in Lean.
 - Theorem 9.5.22 is a summary.
 - Corollary 9.5.26 is a result of this project. It is conditional on (SLE$_w$), which is open.
 - Theorem 9.5.28 and Corollary 9.5.29 are results of this project, with no hypothesis beyond the class where the first exchange stops. Their proofs in this section have not had an outside reading.
-- Definition 9.5.30 is a definition of this project. Lemma 9.5.31, Theorem 9.5.32 and Corollary 9.5.33 are results of this project. Their proofs in this section have not had an outside reading. Definition 9.5.30, Lemma 9.5.31 and Theorem 9.5.32, parts 1 to 3, are in Lean (tamnd/singularity-lean#947 and #966). Theorem 9.5.32, part 4, is in Lean, and Corollary 9.5.33 is in Lean for each side of the tower (tamnd/singularity-lean#975). The step of Corollary 9.5.33 from the tower of states to its two sides is not in Lean. Remark 9.5.34 lists open cases. Proposition 9.5.35 and Corollary 9.5.36 are results of this project. Their proofs in this section have not had an outside reading, and they are not in Lean. Remark 9.5.37 is a remark.
+- Definition 9.5.30 is a definition of this project. Lemma 9.5.31, Theorem 9.5.32 and Corollary 9.5.33 are results of this project. Their proofs in this section have not had an outside reading. Definition 9.5.30, Lemma 9.5.31 and Theorem 9.5.32, parts 1 to 3, are in Lean (tamnd/singularity-lean#947 and #966). Theorem 9.5.32, part 4, is in Lean, and Corollary 9.5.33 is in Lean for each side of the tower (tamnd/singularity-lean#975). The step of Corollary 9.5.33 from the tower of states to its two sides is not in Lean. Remark 9.5.34 lists open cases. Proposition 9.5.35 and Corollary 9.5.36 are results of this project. Their proofs in this section have not had an outside reading. They are in Lean (tamnd/singularity-lean#980). Remark 9.5.37 is a remark.
 - Corollary 9.5.26 is in Lean, in the form `Singularity.T5Descent.propertyMSecondLevel_of_secondLevelExchange` (tamnd/singularity-lean#823). Lemma 9.5.27, Theorem 9.5.28 and Corollary 9.5.29 are proved in Lean with no hypothesis (`Singularity.T5OneStep.mem_of_krasner_of_isHenselianIn`, `Singularity.T5OneStep.secondLevelExchangeOneStep_holds` and `Singularity.T5OneStep.hasPropertyM_of_oneStepCase_holds`, tamnd/singularity-lean#865). No other statement of this section is in Lean.
 - No outside expert has read this section.
 
