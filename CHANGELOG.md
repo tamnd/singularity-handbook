@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.13.4] - 2026-12-04
+
 ### Added
 
 - Volume 9, Chapter 12 (The patching statement): Section 12.16 (Weak principalization in dimension four). A study of the kernel K1 of Target T8. The output of K1 is integral (Lemma 12.16.1). K1 for one ideal holds if and only if the normalized blowup of the ideal has a regular projective modification that is an isomorphism over the invertible locus (Proposition 12.16.2 and Corollaries 12.16.3 and 12.16.4). The blowup of a sum of two invertible ideals is the hypersurface $g T_1 = h T_0$ in a $\mathbb{P}^1$-bundle (Lemma 12.16.5), and K1 is equivalent to its case of two divisors and to a pencil form (Theorem 12.16.7). The strong form holds for ideals pulled back from a regular 3-fold along a smooth morphism (Lemma 12.16.8 and Proposition 12.16.9) and for two divisors that cross normally near their intersection (Proposition 12.16.10). The section explains why these cases do not glue and why local uniformization gives only local principalization (Lemma 12.16.11). It states the open core (Conjecture 12.16.12) and computes a worked example (Example 12.16.6) and the test case of Example 12.8.8 (Example 12.16.13). The known results are listed with exact references, and the claims of Hironaka (2017) and Tian (2026) are marked as not checked and not used. The research note on K1 is corrected in three points. The introduction of Chapter 12 and the paragraph after Definition 12.7.10 point to the new section. Elementary consequences of known theorems, not in a journal, and no outside referee has read the proofs.
