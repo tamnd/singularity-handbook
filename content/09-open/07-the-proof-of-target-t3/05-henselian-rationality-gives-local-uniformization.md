@@ -176,7 +176,7 @@ From here to the end of the subsection "The chart in case (a)" we work with one 
 
 Status: a definition. This is Definition 3.46.1.
 
-This statement is not in Lean.
+Lean: `Singularity.T3RFKeyChain.rfValuation` and `Singularity.T3RFKeyChain.isRF` (tamnd/singularity-lean#881).
 
 Each $g \in E$ with $\nu(g) = 0$ has a *residue*: the unique $c \in k^\times$ with $\nu(g - c) > 0$. It exists because the residue field is $k$.
 
@@ -184,7 +184,7 @@ Each $g \in E$ with $\nu(g) = 0$ has a *residue*: the unique $c \in k^\times$ wi
 
 Status: a claim with a written proof. This is Lemma 3.46.2.
 
-This statement is not in Lean.
+Lean: `Singularity.T3RFKeyChain.constGroup_eq` and `constGroup_fg` (tamnd/singularity-lean#881), for the value group of $K_0 = k(u)$. No named hypothesis.
 
 *Proof.* Two exponents $a \ne a'$ give different values, since the $\nu(u_i)$ are linearly independent over $\mathbb{Q}$. So the least value of a term occurs once, and the strict triangle inequality gives $\nu(b)$. An element of $K_0^\times$ is a quotient of two nonzero polynomials in $u$, so its value lies in $\Gamma_0$. Let $b = b_1/b_2$ with $\nu(b) = 0$ and $b_1, b_2 \in k[u]$. The terms of least value of $b_1$ and $b_2$ have the same value, so they have the same exponent $a$. Write $b_i = c_iu^a(1 + g_i)$ with $c_i \in k^\times$ and $g_i \in L_0$. Each term of $g_i$ has a positive value, so $\nu(g_i) > 0$, and $\nu(b - c_1/c_2) > 0$. $\square$
 
@@ -240,7 +240,7 @@ We also use a standard fact [Kuh-book]: if $\varphi \in K[y]$ is irreducible, th
 
 Status: a claim with a written proof. This is Lemma 3.46.6. Part 1 uses Theorem 7.5.11. Corollary 5.12.4, part 1, gives part 1 without it.
 
-This statement is not in Lean.
+Lean: part 2, for a valuation of rank one, is `Singularity.T3RFKeyChain.exists_dominant_decomposition` and `exists_mem_laurentRing_valuation_sub_lt` (tamnd/singularity-lean#881). No named hypothesis. Part 1 is not in Lean.
 
 *Proof.* (1) $K_0/k$ has transcendence degree $m$, the value group $\Gamma_0$ has rational rank $m$, and the residue field is $k$ (Lemma 7.5.10). So $(K_0/k, v)$ has no transcendence defect. The field $k$ with the trivial valuation is defectless, because it is algebraically closed. Theorem 7.5.11 gives (1).
 
@@ -254,7 +254,7 @@ The idea is to build key polynomials by hand. For $d \ge 1$ let $S(d)$ be the se
 
 Status: a definition. This is Definition 3.46.7.
 
-This statement is not in Lean.
+Lean: `Singularity.T3AdmissibleSequence.IsAdmissible`, with `grp`, `idx` and `deg` for $\Gamma_l$, $e_l$ and $d_l$ (tamnd/singularity-lean#841). Setting RF and the monomials of Lemma 7.5.10 enter as the structures `IsRF` and `IsMonomialBasis`.
 
 **Lemma 7.5.16 (box expansion).** Let $Q_1, \dots, Q_l$ be admissible.
 
@@ -264,7 +264,7 @@ This statement is not in Lean.
 
 Status: a claim with a written proof. This is Lemma 3.46.8.
 
-This statement is not in Lean.
+Lean: in the module `T3AdmissibleSequence` (tamnd/singularity-lean#841), for example `exists_monomial_expansion` and `existsUnique_boxMonomial`. No named hypothesis.
 
 *Proof.* (1) Write an integer $0 \le N < d_{l+1}$ in the mixed base $(e_1, \dots, e_l)$: $N = \sum_j\alpha_jd_j$ with $\alpha \in B_l$, in exactly one way, since $d_1 = 1$ and $d_{j+1} = e_jd_j$. The polynomial $Q^\alpha$ is monic of degree $\sum_j\alpha_jd_j$. So the $Q^\alpha$ have the degrees $0, 1, \dots, d_{l+1} - 1$, once each, and they form a basis of the polynomials of degree $< d_{l+1}$. The change of basis to $1, y, \dots$ is triangular with $1$ on the diagonal, so if its entries lie in $L_0$, so do the entries of its inverse.
 
@@ -280,7 +280,7 @@ This statement is not in Lean.
 
 Status: a claim with a written proof. This is Lemma 3.46.9, parts (iii), (iii') and (iv).
 
-This statement is not in Lean.
+Lean: in the module `T3AdmissibleSequence` (tamnd/singularity-lean#841): `exists_lt_of_valUnit_mem`, `valUnit_not_mem_of_isLeast` and `isLeast_of_valUnit_not_mem`. No named hypothesis.
 
 *Proof.* (1) Let $Q$ be monic of degree $d$ with $\nu(Q) = \gamma \in \Gamma_l$. Part 2 of Lemma 7.5.16 gives a box monomial $N$ of level $l$ with $\nu(N) = \gamma$, and $\deg N < d$. Let $c$ be the residue of $Q/N$. Then $Q - cN$ is monic of degree $d$ with a value $> \gamma$. (2) Let $Q$ be monic of degree $d$ with $\nu(Q) = \gamma$, and let $Q'$ be monic of degree $d$ with $\nu(Q') > \gamma$. Then $\deg(Q - Q') < d$, so $\nu(Q - Q') \in \Gamma_l$ by Lemma 7.5.16. But $\nu(Q - Q') = \gamma \notin \Gamma_l$. (3) The order of $\gamma_l$ modulo $\Gamma_{l-1}$ is $e_l$. The polynomial $Q_l^{e_l}$ is monic of degree $d$ with the value $e_l\gamma_l \in \Gamma_l$, and part 1 applies. $\square$
 
@@ -290,7 +290,7 @@ Part 1 for the sequence $Q_1, \dots, Q_{j-1}$ gives $\gamma_j \notin \Gamma_{j-1
 
 Status: a claim with a written proof. This is Lemma 3.46.10.
 
-This statement is not in Lean.
+Lean: in the module `T3AdmissibleSequence` (tamnd/singularity-lean#841), with `exists_relation` and `not_fg_valueGroup`. No named hypothesis.
 
 *Proof.* Since $e_l\gamma_l \in \Gamma_{l-1}$, the box monomial with this value has $\alpha_l = 0$ by part 2 of Lemma 7.5.16. Put $H_\psi = \psi - Q_l^{e_l} + c_lM_l$. The leading terms of $\psi$ and $Q_l^{e_l}$ cancel, so $\deg H_\psi < d_{l+1}$. Both $\psi$ and $Q_l^{e_l} - c_lM_l$ have values $> e_l\gamma_l$, so $H_\psi$ has too. The last claim is part 3 of Lemma 7.5.16. $\square$
 
@@ -304,7 +304,7 @@ When the sequence goes on, we write $H_l = H_{Q_{l+1}}$. Part 3 of Lemma 7.5.17 
 
 Status: a claim with a written proof. This is Proposition 3.46.11, in a shorter form.
 
-This statement is not in Lean.
+Lean: in the module `T3KeyPolynomials` (tamnd/singularity-lean#878). The cases are the definitions `Singularity.T3KeyPolynomials.IsCaseV`, `IsCaseA` and `IsCaseP`. `exists_cases` says that one case holds, and `not_isCaseV_of_isCaseA`, `not_isCaseP_of_isCaseA` and `not_isCaseP_of_isCaseV` say that the cases exclude each other. `map_eq_of_isAdmissible`, `grp_eq_of_isAdmissible`, `idx_eq_of_isAdmissible` and `deg_eq_of_isAdmissible` say that the data do not depend on the choices. These results have no named hypothesis. The claim $\Gamma = \Gamma_l$ in case (P), `IsCaseP.valueGroup_eq`, uses the named hypothesis `Singularity.T3CaseAInfinite.LimitStepFacts`.
 
 *Proof.* Start with the empty sequence. Let $Q_1, \dots, Q_l$ be admissible. If $S(d_{l+1})$ has no largest element, we are in (P). Otherwise let $Q_{l+1}$ be monic of degree $d_{l+1}$ with the largest value $\gamma$. Then $\gamma \notin \Gamma_l$ by Lemma 7.5.17. If $\gamma \notin \mathbb{Q}\Gamma_0$, we are in (V). Otherwise $\gamma \in \mathbb{Q}\Gamma_l$, so $e_{l+1} < \infty$ and $Q_1, \dots, Q_{l+1}$ is admissible. If the process never stops, we are in (A). Each datum is determined by the earlier data and $\nu$: $\gamma_{l+1} = \max S(d_{l+1})$, then $\Gamma_{l+1}$, $e_{l+1}$ and $d_{l+2}$. So the outcome does not depend on the choices, and the cases exclude each other.
 
@@ -316,7 +316,7 @@ In (A), $e_j \ge 2$ gives $d_l \to \infty$ and $\Gamma_{l-1} \ne \Gamma_l$. Each
 
 Status: a claim with a written proof. This is Lemma 3.46.12, part 1.
 
-This statement is not in Lean.
+Lean: for a valuation of rank one, `Singularity.T3RFKeyChain.exists_isCaseA_coeff_mem` (tamnd/singularity-lean#881), with `exists_monic_coeff_mem_laurentRing` and `isAdmissible_of_map_eq`. No named hypothesis. The lemma for a valuation of higher rank is not in Lean.
 
 *Proof.* Let $Q = y^d + \sum_{s<d}q_sy^s$ be monic in $K_0[y]$. By Lemma 7.5.14, part 2, choose $q'_s \in L_0$ with $\nu(q_s - q'_s) > \nu(Q) - s\nu(y)$, and $q'_s = 0$ if $q_s = 0$. Then $Q' = y^d + \sum_sq'_sy^s$ has $\nu(Q - Q') > \nu(Q)$, so $\nu(Q') = \nu(Q)$. Definition 7.5.15 and the outcomes of Proposition 7.5.19 depend only on the degrees and the values of the $Q_j$. So we can replace each $Q_j$ by $Q'_j$. $\square$
 
@@ -328,7 +328,7 @@ The data $M_l$, $c_l$ and $H_l$ of Lemma 7.5.18 depend on the $Q_j$. After the r
 
 Status: a claim with a written proof. This is Lemma 3.46.13. It uses Theorems 7.5.11, 7.5.12 and 7.5.13 and the fact of [Kuh-book] quoted after Theorem 7.5.13.
 
-This statement is not in Lean.
+Lean: `Singularity.T3CaseAInfinite.completeFamily_forall_isStable` (tamnd/singularity-lean#850), in case (P) of Proposition 7.5.19. The quoted results of [Kuh10], [Nar21] and [NN] enter as the named hypothesis `Singularity.T3CaseAInfinite.LimitStepFacts`.
 
 The idea. A limit step gives a field $L = K_0[y]/(\varphi)$ of degree $D$ with exactly one extension $w$ of $v$. All values of $w$ lie in a group of index $m_n < D$ over $\Gamma_0$, and the residue field does not grow. So $e(w/v)f(w/v) < [L : K_0]$. This is a defect, and $K_0$ is defectless.
 
@@ -352,7 +352,7 @@ In this case there is an infinite admissible sequence in $L_0[y]$, and $d_l \to 
 
 Status: a claim with a written proof, no check by a second person. The equivalence of parts 1 and 2 is Theorem 3.46.15, part 2. The proof here is new and shorter. It does not use items 2 and 3 of Theorem 3.46.4 or the plateau analysis of Proposition 3.46.14, part 2.
 
-This statement is not in Lean.
+Lean: the equivalence of parts 1 and 2 is `Singularity.T3CaseAInfinite.not_fg_valueGroup_iff` and `exists_isAdmissible_of_not_fg` (tamnd/singularity-lean#850). The three cases by the value group of Theorem 3.46.15 are `Singularity.T3KeyPolynomials.exists_isCaseA_iff_not_fg`, `exists_isCaseV_iff` and `exists_isCaseP_iff` (tamnd/singularity-lean#878). All use the named hypothesis `Singularity.T3CaseAInfinite.LimitStepFacts`. The ranks of Theorem 3.46.15 are not stated: the Lean cases use $\mathbb{Q}\Gamma_0$ in their place. Part 3 is not in Lean.
 
 The idea. If the chain stops, the value group is generated by $\Gamma_0$ and the finitely many values $\gamma^*_n$. If the chain goes on forever, then it has only ordinary steps, and each ordinary step is a step of an admissible sequence.
 
@@ -488,7 +488,7 @@ The uniqueness argument by values replaces the argument by unique factorization 
 
 Status: a claim with a written proof. This is Theorem 3.47.2, parts 2 to 4, in case (a). It uses Theorems 7.5.11, 7.5.12 and 7.5.13 through Proposition 7.5.22, and [Har, Chapter I, Theorem 1.8A]. The project knows no literature source for these charts in case (a).
 
-Lean: the claim M($E$) is the named hypothesis `Singularity.T3Assembly.RationalM p r` (on `main`, tamnd/singularity-lean#720), in this form: $F$ is in the Setting, $\Gamma_F$ is not finitely generated, $x_1, \dots, x_m, t \in F$, the values of the $x_i$ are linearly independent, and $F$ is finite over $E = k(x, t)$. It is not proved in Lean. The charts of Proposition 7.5.29 are not in Lean.
+Lean: the claim M($E$) is the named hypothesis `Singularity.T3Assembly.RationalM p r` (on `main`, tamnd/singularity-lean#720), in this form: $F$ is in the Setting, $\Gamma_F$ is not finitely generated, $x_1, \dots, x_m, t \in F$, the values of the $x_i$ are linearly independent, and $F$ is finite over $E = k(x, t)$. This named hypothesis is not proved in Lean. Later Lean work proves the claim M($E$) of the theorem in rank one. `Singularity.T3RFKeyChain.hasPropertyM_of_not_fg` (tamnd/singularity-lean#881) proves that $k(x, t)$ has M and local uniformization when the valuation has rank one and the value group is not finitely generated. Its only named hypothesis is `Singularity.T3CaseAInfinite.LimitStepFacts`, which states the results of [Kuh10], [Nar21] and [NN] that Lemma 7.5.21 quotes. In case (A), `hasPropertyM_of_isCaseA` and `hasPropertyM_of_isCaseA_of_rankOne` give M with no named hypothesis. The last step is Theorem 5.13.11, part 3, for free values: `Singularity.T3RFChain.hasPropertyM_of_isKeyChain`, with `chartStep_holds`, `chainCharts_holds` and `chainStates_holds` (tamnd/singularity-lean#879), on the structures `ChainStates`, `ChainCharts` and `ChartStep` of Section 5.13 without monomial data modulo $p$ (tamnd/singularity-lean#868). This route goes through Section 5.13 in place of the charts of Proposition 7.5.29, which are not in Lean as stated. Lemma 7.5.20 in higher rank, the ranks of Theorem 3.46.15, and the step from M($E$) to the form of `RationalM`, where $F$ is finite over $E$, are not in Lean. So `RationalM` is not yet discharged.
 
 The idea. Write each element as a quotient of two polynomials. Put all numerators, denominators and cross products into one set $Z$. Then (R3) makes every element a monomial, and (R4) turns the order of the values into divisibility.
 
@@ -699,7 +699,7 @@ The direct route of Corollary 7.5.39 is new. It is not a repair, because the rou
 - The restated statements are claims of this project with written proofs, from Sections 3.45, 3.46, 3.47, 3.50 and 5.5. In their form in Chapter 3, Lemmas 3.45.7 and 3.45.8 had a line by line reading inside the project. This text checked all of them again for item C7, with no check by a second person.
 - Corollaries 7.5.8, 7.5.23 and 7.5.39, Proposition 7.5.22 in this form, Lemma 7.5.37, Proposition 7.5.38 and Example 7.5.41 are new. They are claims with a written proof, with no check by a second person.
 - Theorem 7.5.36 rests on Theorem 3.47.2 in case (b) when $\Gamma_F$ is finitely generated. For a wild field it rests only on this section and the quoted results.
-- No outside expert has read this section. Lemma 7.5.3 is in Lean. Lean proves parts of Lemmas 7.5.5, 7.5.7 and 7.5.37 on `main`. The Lean assembly on `main` (tamnd/singularity-lean#720) proves the step from HR to M and local uniformization (Theorem 7.5.36 and Corollary 7.5.39) from the named hypothesis `RationalM`, which is Theorem 7.5.30. Theorem 7.5.30 is not proved in Lean. Section 7.9 describes it.
+- No outside expert has read this section. Lemma 7.5.3 is in Lean. Lean proves parts of Lemmas 7.5.5, 7.5.7 and 7.5.37 on `main`. The Lean assembly on `main` (tamnd/singularity-lean#720) proves the step from HR to M and local uniformization (Theorem 7.5.36 and Corollary 7.5.39) from the named hypothesis `RationalM`, which is Theorem 7.5.30. Section 7.9 describes it. Later Lean work proves Definition 7.5.9, Lemma 7.5.10, Lemma 7.5.14, part 2, and Lemma 7.5.20 in rank one (tamnd/singularity-lean#881), Proposition 7.5.19 (tamnd/singularity-lean#878), and the claim M($E$) of Theorem 7.5.30 in rank one under the named hypothesis `LimitStepFacts` (tamnd/singularity-lean#881, with tamnd/singularity-lean#868 and tamnd/singularity-lean#879). Definition 7.5.15 and Lemmas 7.5.16 to 7.5.18 are tamnd/singularity-lean#841, and Lemma 7.5.21 and Proposition 7.5.22, parts 1 and 2, are tamnd/singularity-lean#850. The named hypothesis `RationalM` is not yet discharged.
 
 ### Notes and references
 
