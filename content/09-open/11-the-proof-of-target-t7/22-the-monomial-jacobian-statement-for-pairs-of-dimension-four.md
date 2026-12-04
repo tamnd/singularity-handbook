@@ -14,7 +14,7 @@ The idea is simple. The surface does not change: it is the surface of Section 11
 
 The method stops at the fields that mix the surface generator $x$ with the curve. The fields $F^p(z + cx)$, $F^p(z + xw)$, $F^p(xz)$ and $F^p(x)$ have no admissible system, and for $p = 2$ no field without $x$ has one (Proposition 11.22.14). For these fields the method needs a new idea: a surface field that contains a generator such as $z + cx$, with an explicit quadratic sequence and a uniform bound like Lemma 11.21.6. The field $F^p(z + xw)$ is of a kind that has no analogue in dimension 3, because its generator is a product of the surface generator $x$ and a transversal generator. These questions are Problem 11.22.15.
 
-We are honest about the value of the result. Local uniformization for the pairs of this section is elementary: it follows at once from Lemma 11.22.3 (Corollary 11.22.6, part 1). For $n = 3$ local uniformization is known in general [CP08], [CP09], and for $n = 4$ it is open in general (Problem 11.9.6), but the pairs here are too special to matter for that problem. So the section gives no new case of local uniformization, of kernel K3 or of Target T7. It does not prove $\mathrm{MJ}_{\mathrm{ins}}(F, \nu)$ or $\mathrm{MJ}(F, \nu)$. Its value is the method: in this handbook it is the first family of pairs of the cell 5 whose value group is not finitely generated for which the conclusion of $\mathrm{MJ}$ is proved for the field $M = F$, every model and every element, and for an infinite family of proper subfields that contain $F^p$.
+We are honest about the value of the result. Local uniformization for the pairs of this section is elementary: it follows at once from Lemma 11.22.3 (Corollary 11.22.6, part 1). For $n = 3$ local uniformization is known in general [CP08], [CP09]. For $n = 4$ it is open in general. Kernel K3, local uniformization for the pairs of $\mathcal{C}(4, k)$ with $r \le 2$ that are not in the complete case, is open, and Problem 11.9.6 states it as the form of Target T7 in the cell 5. The pairs here are too special to matter for that problem. So the section gives no new case of local uniformization, of kernel K3, of the cell 5 or of Target T7. It does not prove $\mathrm{MJ}_{\mathrm{ins}}(F, \nu)$ or $\mathrm{MJ}(F, \nu)$. By the remark after Lemma 11.20.2, the proof of Proposition 11.6.2 uses only proper subfields of $F$ that contain some $F^q$. So $\mathrm{MJ}_{\mathrm{top}}(F, \nu)$ alone, and so Theorem 11.22.5 alone, feeds no step of that proof. Theorem 11.22.11 and Corollary 11.22.12 prove the statement of Definition 11.6.1 for some fields that contain some $F^q$, but not for all of them. So the section does not prove $\mathrm{MJ}_{\mathrm{ins}}(F, \nu)$, and Lemma 11.20.2 does not apply. Its value is the method: in this handbook it is the first family of pairs of the cell 5 whose value group is not finitely generated for which the conclusion of $\mathrm{MJ}$ is proved for the field $M = F$, every model and every element, and for an infinite family of proper subfields that contain $F^p$.
 
 ### The setting
 
@@ -308,14 +308,14 @@ So the new idea that dimension 4 asks for is a surface field that is not generat
 **Problem 11.22.15 (the remaining fields in dimension four).** Let $(F, \nu)$ be a pair of Definition 11.22.1.
 
 1. Let $p = 2$. Prove the statement of Definition 11.6.1 for $k(x^2, y^2, z, w)$ when $y^N\psi \notin k[[y^2]]$ or $y^{N'}\chi \notin k[[y^2]]$, and for $F^2(az + bw)$ when the image of $az + bw$ is not in $k[[y^2]]$.
-2. Prove it for the fields $k(x^{q_1}, y^{q_2}, z^{q_3}, w^{q_4})$ that Corollaries 11.22.6 and 11.22.12 do not cover, for example $k(x, y^p, z^p, w^p) = F^p(x)$.
+2. Prove it for the fields $k(x^{q_1}, y^{q_2}, z^{q_3}, w^{q_4})$ that Theorem 11.22.11 and Corollaries 11.22.6 and 11.22.12 do not cover, for example $k(x, y^p, z^p, w^p) = F^p(x)$.
 3. Prove it for $F^p(z + cx)$ with $c \in k^\times$, for $F^p(z + xw)$ and for $F^p(xz)$. More generally, prove $\mathrm{MJ}_{\mathrm{ins}}(F, \nu)$.
 4. Prove it for the fields $M$ with $[F : M] < \infty$ that contain no $F^q$. Together with part 3 this is $\mathrm{MJ}(F, \nu)$.
 5. Prove $\mathrm{MJ}_{\mathrm{top}}$ for other pairs of $\mathcal{C}(4, k)$ with the rational rank one, and for pairs of the cell 5 with the rational rank two.
 
 This statement is not in Lean.
 
-Status: open in this handbook. Theorem 11.22.11 and Corollaries 11.22.6 and 11.22.12 prove the cases that they state. Proposition 11.22.14 shows that the fields of parts 1 to 3 have no admissible system, except the fields $k(x^{q_1}, y^{q_2}, z^{q_3}, w^{q_4})$ of part 2 that contain $x$. By Lemma 11.20.2, part 3 is enough for local uniformization of $\nu$, but local uniformization of $\nu$ is already known (Corollary 11.22.6, part 1).
+Status: open in this handbook. Theorem 11.22.11 and Corollaries 11.22.6 and 11.22.12 prove the cases that they state. Proposition 11.22.14 shows that the fields of parts 1 and 3 and the field $F^p(x)$ of part 2 have no admissible system. For the other fields of part 2 this handbook does not decide if they have an admissible system. By Lemma 11.20.2, part 3 is enough for local uniformization of $\nu$, but local uniformization of $\nu$ is already known (Corollary 11.22.6, part 1).
 
 ### Exercises
 
@@ -328,7 +328,7 @@ Status: open in this handbook. Theorem 11.22.11 and Corollaries 11.22.6 and 11.2
 ### What this section does not prove
 
 - It does not prove $\mathrm{MJ}_{\mathrm{ins}}(F, \nu)$ or $\mathrm{MJ}(F, \nu)$ for any pair of $\mathcal{C}(4, k)$. It proves $\mathrm{MJ}_{\mathrm{top}}(F, \nu)$ for the pairs of Definition 11.22.1, and the statement of Definition 11.6.1 for the fields of Corollary 11.22.6, Theorem 11.22.11 and Corollary 11.22.12. The other fields of finite index, for example $F^p(z + cx)$, $F^p(z + xw)$, $F^p(xz)$ and $F^p(x)$, stay open (Problem 11.22.15).
-- So Lemma 11.20.2 and Proposition 11.6.2 give nothing new for these pairs.
+- By the remark after Lemma 11.20.2, the proof of Proposition 11.6.2 uses only proper subfields of $F$ that contain some $F^q$. So $\mathrm{MJ}_{\mathrm{top}}(F, \nu)$ alone, and so Theorem 11.22.5 alone, feeds no step of that proof. The section does not prove $\mathrm{MJ}_{\mathrm{ins}}(F, \nu)$, so Lemma 11.20.2 and Proposition 11.6.2 give nothing new for these pairs.
 - It gives no new case of local uniformization, of kernel K3 or of Target T7. For the pairs of Definition 11.22.1 local uniformization is elementary (Corollary 11.22.6, part 1).
 - It does not treat the fields $k(x^2, y^2, z, w)$ and $F^2(az + bw)$ for $p = 2$, except in Case 2 of Corollary 11.22.12 and in the remark on $p = 2$ after Proposition 11.22.14.
 - It treats no pair of $\mathcal{C}(4, k)$ other than the pairs of Definition 11.22.1. Lemma 11.22.9 uses the explicit surface of Section 11.18, and Lemma 11.22.8 uses the explicit series in $k((y))$.
@@ -341,7 +341,7 @@ Status: open in this handbook. Theorem 11.22.11 and Corollaries 11.22.6 and 11.2
 - The lattice bases of Lemma 11.22.8 for six vectors $\mathbf{m}$, the identities and the bounds of Lemma 11.22.8, part 3, for the field $F^3(z + w)$ of Example 11.22.13, part 2, with five series over $\mathbb{F}_3$, the chain rule of Lemma 11.22.4, the computation of Example 11.22.13, part 1, for $p = 3, 5, 7$, and the derivatives in Proposition 11.22.14, part 3, were checked by a computer with sympy and with truncated power series. The identities are formal, so the check does not need the series to be transcendental. This check is part of this project. It is not an outside referee.
 - Example 11.22.13 is an elementary computation, checked twice by hand: through Corollary 11.19.8 and Theorem 11.19.7, and by the direct computation in the coordinates of $R''$. This check is part of this project. It is not an outside referee.
 - Problem 11.22.15 is open in this handbook.
-- No referee check of this project has read this section yet.
+- A referee check of this project recomputed the section by hand and ran the sympy checks again. It found no error in the main proofs. It corrected the Status of Problem 11.22.15, made part 2 of that problem exclude the fields of Theorem 11.22.11, made the remark on Problem 11.9.6 precise, and added that Theorem 11.22.5 alone feeds no step of Proposition 11.6.2. This check is part of this project. It is not an outside referee.
 - Nothing in this section is in Lean. The statement $\mathrm{MJ}(F, \nu)$ is the Prop `Singularity.MonomialJacobian`, $\mathrm{MJ}(n, k)$ is the Prop `Singularity.MonomialJacobianInDim`, the log Jacobian ideal is `Singularity.derivationIdeal`, and the Lean form of Proposition 11.6.2 is `Singularity.hasLocalUniformization_of_monomialJacobian`.
 
 ### Notes and references
