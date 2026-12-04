@@ -133,7 +133,7 @@ Lean: as for Proposition 7.4.18, `Singularity.T3FiniteExtensionHR.exists_finite_
 
 Status: a claim with a written proof, with the quoted inputs of Theorems 6.9.2 and 6.9.4 and the standard facts (A1) to (A6). It had one line by line check inside the project by a reader of the project who did not write it, and the repair of that check is in the proof: the descent from $F'$ to $F_n$ uses Theorems 6.8.12 and 3.52.6 directly. No outside expert has read it, and it is not in a journal.
 
-Lean: only parts, as for Theorem 7.4.19. `Singularity.T3PerturbStep.hrWith_of_perturbation` and `hrWith_map_of_perturbation` (tamnd/singularity-lean#875) prove the case $d = m + 1$ from the output of Proposition 6.9.8 as explicit data, with the named hypothesis `Singularity.T3QuotedInputs.PerturbationOfGenerators`. Lean does not join Proposition 6.9.8 to these results, so the theorem in full is not proved in Lean.
+Lean: as for Theorem 7.4.19. The case $d = m + 1$ is `Singularity.T3BaseChangeSplit.hrWith_fieldFn_of_temkin` (tamnd/singularity-lean#928), with `Singularity.T3BaseChangeHR.hrWith_fieldFn_of_coordinate` (tamnd/singularity-lean#923), from the data of Proposition 6.9.5. The named hypotheses are `TemkinSplitDisc` and `KnafKuhlmannTrivialBase` (Theorems 6.9.2 and 6.9.4) and `PerturbationOfGenerators` (Theorem 3.52.6). Theorem 3.52.6 is proved in Lean by `Singularity.T3PerturbGenerators.perturbationOfGenerators_holds` (tamnd/singularity-lean#935). The case $d \le m$ is not in Lean, so the theorem in full is not proved in Lean.
 
 *Proof.* See Theorem 7.4.19, which gives the full proof. Remark 7.4.34, item 4, says on which results HR($F$) there depends. $\square$
 
@@ -203,7 +203,7 @@ Here $K_n$ and $F_n$ are formed with this $x$. These statements are equivalent.
 
 Status: a claim with a written proof. The equivalence had one line by line check inside the project by a reader of the project who did not write it, and the repairs of that check are in the text: the condition (G$_n$) does not use Proposition 6.9.5, and the element $T'$ stays fixed because the proof uses Theorem 3.52.6. The proof through Proposition 6.9.8 with $B = F$ is written here, and it had no check by a second person. No outside expert has read it, and it is not in a journal.
 
-Lean: only the step from statement 2 to statement 1, as for Proposition 7.4.25: `Singularity.T3HRCriterion.hrWith_of_hrWith_closure` and `hrWith_of_perturbation_tower` (tamnd/singularity-lean#877), with the named hypothesis `Singularity.T3QuotedInputs.PerturbationOfGenerators`. The step from statement 1 to statement 3 is not in Lean.
+Lean: as for Proposition 7.4.25, `Singularity.T3HRCriterionSplit.hr_tfae` (tamnd/singularity-lean#929). The named hypotheses are `KnafKuhlmannTrivialBase` (Theorem 6.9.4) and `PerturbationOfGenerators` (Theorem 3.52.6). Theorem 3.52.6 is proved in Lean by `Singularity.T3PerturbGenerators.perturbationOfGenerators_holds` (tamnd/singularity-lean#935).
 
 *Proof.* See Proposition 7.4.25, which gives the full proof. $\square$
 
@@ -260,7 +260,7 @@ Lean: the chain of steps of degree $p$ in the step down is `Singularity.T3IndexC
 - Section 7.4 now gives the full proofs of the numbered statements of this section, and the notes above on repairs and new parts refer to those proofs.
 - Remark 6.9.15, second paragraph, depends on Lemma 3.50.10 and on Proposition 3.50.7, and so on Theorem 3.47.2.
 - Problem 6.8.16, Problem 6.1.2, the conditions (A$_j$) and (G$_n$)($x$) for a fixed $x$, and the descent from $K.F^{p^n}$ to $F$ are open.
-- Most numbered statements of this section are in Lean in the form of the matching statements of Section 7.4 (the declarations named there). Theorems 6.9.2 and 6.9.4 enter Lean as named hypotheses. Proposition 6.9.8 is in Lean in full (tamnd/singularity-lean#916), with the named hypothesis for Theorem 6.9.4. Theorem 6.9.9 and Proposition 6.9.14 are in Lean only in parts, and Lean does not join Proposition 6.9.8 to them. Theorem 6.9.3 and Remarks 6.9.15 and 6.9.16 are not in Lean. The map has no nodes for these statements yet.
+- Most numbered statements of this section are in Lean in the form of the matching statements of Section 7.4 (the declarations named there). Theorems 6.9.2 and 6.9.4 enter Lean as named hypotheses. Proposition 6.9.8 is in Lean in full (tamnd/singularity-lean#916), with the named hypothesis for Theorem 6.9.4. Theorem 6.9.9 is in Lean in the case $d = m + 1$ (tamnd/singularity-lean#923, tamnd/singularity-lean#928), with the named hypotheses for Theorems 6.9.2 and 6.9.4. Proposition 6.9.14 is in Lean in full (tamnd/singularity-lean#929), with the named hypothesis for Theorem 6.9.4. The perturbation of generators that they use, Theorem 3.52.6, is proved in Lean (tamnd/singularity-lean#935). Theorem 6.9.3 and Remarks 6.9.15 and 6.9.16 are not in Lean. The map has no nodes for these statements yet.
 
 ### Notes and references
 
