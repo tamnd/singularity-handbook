@@ -222,7 +222,7 @@ The fields of index $p$ for $p = 2$ that do not contain a uniformizer of the cur
 
 This statement is not in Lean.
 
-Status: open in this handbook. Part 3 of Problem 11.26.7 is solved by Theorem 11.30.3. For odd $p$, Corollary 11.30.6 proves the three fields that part 3 of Problem 11.22.15 names and the field $F^p(x)$ of its part 2. The general clause of part 3, $\mathrm{MJ}_{\mathrm{ins}}(F, \nu)$, stays open, as part 3 of this problem says. By Lemma 11.20.2 a proof of $\mathrm{MJ}_{\mathrm{ins}}(F, \nu)$ would give local uniformization of $\nu$ [Tem13], but this is already known (Corollary 11.22.6, part 1).
+Status: open in this handbook. Part 3 of Problem 11.26.7 is solved by Theorem 11.30.3. For $p = 2$, Section 11.32 solves part 1 for the fields that it names, with surface systems of type 2 (Corollaries 11.32.8, 11.32.10 and 11.32.11), and Problem 11.32.13 lists what stays open for $p = 2$. For odd $p$, Corollary 11.30.6 proves the three fields that part 3 of Problem 11.22.15 names and the field $F^p(x)$ of its part 2. The general clause of part 3, $\mathrm{MJ}_{\mathrm{ins}}(F, \nu)$, stays open, as part 3 of this problem says. By Lemma 11.20.2 a proof of $\mathrm{MJ}_{\mathrm{ins}}(F, \nu)$ would give local uniformization of $\nu$ [Tem13], but this is already known (Corollary 11.22.6, part 1).
 
 ### Exercises
 
