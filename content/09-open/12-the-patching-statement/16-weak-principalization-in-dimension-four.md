@@ -221,7 +221,7 @@ Status: proved here.
 
 We build $U_l$ with $V_l$ as the preimage of $V$, by induction. Assume that $U_l \to U$ is an isomorphism over $U \setminus Z$ and that the preimage of $V$ in $U_l$ is $V_l$. Then $Z_l$ is closed in $U_l$, and $Z_l \subseteq V_l$. The set $C_l$ is closed in $V_l$ and lies in $Z_l$, so it is closed in $Z_l$, and so it is closed in $U_l$. Put $U_{l+1} = \operatorname{Bl}_{C_l} U_l$. Blowups commute with restriction to open sets, so the preimage of $V$ in $U_{l+1}$ is $V_{l+1}$, and $U_{l+1} \to U_l$ is an isomorphism off $C_l \subseteq Z_l$. The non-invertible locus of $J \mathcal{O}_{U_l}$ lies in $Z_l \subseteq V_l$, because $J = \mathcal{O}_U$ off $Z$, and on $V_l$ it is the non-invertible locus of $J \mathcal{O}_{V_l}$. So $C_l$ lies in it. At the end, $J \mathcal{O}_{U_n}$ is invertible on $V_n$, and it is the unit ideal on $U_n \setminus Z_n$, and these two open sets cover $U_n$. $\square$
 
-This extends Theorem 12.8.6, part 3, for two divisors, with an explicit control of the centers. The hypothesis is only on a neighborhood of $Z$. Far from $Z$ the divisors $D_0$ and $D_1$ can be as singular as we like.
+This extends Theorem 12.8.6, part 3, for two divisors, with an explicit control of the centers. The hypothesis is only on a neighborhood of $Z$. Far from $Z$ the divisors $D_0$ and $D_1$ can be as singular as we like. The proofs of Lemma 12.7.26 and Proposition 12.16.10 use only that the local rings of a regular variety are factorial [Mat, Theorem 20.3] and that the blowup of a regular variety along a regular center is regular. They do not use that $k$ is algebraically closed. So both results hold over each field, and Theorems 12.16.14 and 12.16.17 below use them in this form.
 
 ### Why local uniformization does not give K1
 
@@ -279,6 +279,98 @@ in $\mathbb{A}^5_k$. This is a purely inseparable equation of the form of Conjec
 *Methods that fail.* Take $p$ odd and $g = w^2$. Then $\Sigma$ is the union of the $x$-axis and the $y$-axis in the plane $w = z = 0$ (Exercise 7). An embedded resolution of the plane curve $z^p + w^2 = 0$ in $\mathbb{A}^2_{w,z}$, multiplied by $\mathbb{A}^2_{x,y}$, makes $I$ locally monomial, but its first center $\{w = z = 0\}$ contains points with $xy \ne 0$, where $I$ is the unit ideal. So it is not an isomorphism over $U^\circ$. Toric methods in the coordinates $x, y, w, z$ fail in the same way, because $F$ is not a monomial. This $I$ is a binomial ideal, and the work of Blanco [Bla12] may cover it. We read only the abstracts, so we do not claim that this instance is open.
 
 *What remains.* For a general $g$, outside the cases above, we know no proof of K1 for $(U, I)$. Corollary 12.16.4 gives the proper form except over finitely many closed points of $Z$. The proof of Proposition 12.16.10 shows that the difficulty sits at $\Sigma$, but we do not know how to combine the two statements, because the points of Corollary 12.16.4 come from Theorem 12.10.11 and are not controlled. The result of Bierstone, Grigoriev, Milman and Włodarczyk needs the degrees to be small compared with $p$. The degree of $F$ is at least $p$, so we expect its hypothesis $M(d, 4, l) < p$ to fail here, but we did not check the definition of $M$. The test case is open.
+
+### One divisor regular near the intersection
+
+Proposition 12.16.10 asks that both divisors cross normally near $Z$. The next theorem asks only that one of them is regular near $Z$, and the other divisor can be arbitrary. The proof has two phases. First, the embedded resolution of surfaces of Cossart, Jannsen and Saito makes the trace of the second divisor on the first one a divisor with simple normal crossings. Second, a few more blowups make the pair cross normally, and Proposition 12.16.10 finishes.
+
+We use one standard fact on the pullback of a divisor. Let $U$ be a regular variety, let $C \subseteq U$ be a regular closed subscheme, and let $\pi \colon \operatorname{Bl}_C U \to U$ be the blowup. The connected components $c$ of $C$ are integral, and $E_c = \pi^{-1}(c)$ is a prime divisor. For an effective divisor $D$ on $U$ let $\operatorname{ord}_c D$ be the order of a local equation of $D$ in the regular local ring $\mathcal{O}_{U, c}$ at the generic point of $c$. Then
+$$\pi^* D = \tilde D + \sum_c (\operatorname{ord}_c D) E_c,$$
+where $\tilde D$ is the strict transform, which has no exceptional component. Indeed, the graded ring of a regular local ring for the powers of its maximal ideal is a polynomial ring [Mat, Theorem 14.4]. It is a domain, so the order function of $\mathcal{O}_{U, c}$ is a valuation, and this valuation is the valuation of $E_c$.
+
+**Theorem 12.16.14 (one divisor regular near the intersection).** Let $k$ be a field, and let $U$ be a regular variety over $k$ of dimension $n \le 4$. Let $D$ and $G$ be effective divisors on $U$ with no common component. Put $J = \mathcal{O}_U(-D) + \mathcal{O}_U(-G)$ and $Z = \operatorname{Supp} D \cap \operatorname{Supp} G$. Assume that there is an open set $V \supseteq Z$ such that $D|_V$, as a closed subscheme of $V$, is regular. Then there is a finite sequence of blowups $U_m \to \dots \to U_0 = U$ along regular centers, each contained in the non-invertible locus of the transform of $J$ and in the preimage of $Z$, such that $J \mathcal{O}_{U_m}$ is invertible. In particular K1 holds for $(U, J)$ if $U$ is a quasi-projective 4-fold.
+
+Lean: none.
+
+Status: proved here, given [CJS20, Theorem 0.3 and Lemma 3.2] and Lemma 12.7.26.
+
+*Proof.* By Lemma 12.16.5, part 2, the non-invertible locus of $J$ is $Z$. We use the same lemma for each new pair below.
+
+*Step 0: reduction to $V = U$.* Suppose that the theorem holds for $(V, D|_V, G|_V)$. Its centers lie in the preimage of $Z \cap V = Z$. The second paragraph of the proof of Proposition 12.16.10 extends each of these blowups to a blowup of the preimage $U_i$ of $U$ along the same center, and it shows that the result is a sequence for $(U, D, G)$: on the preimage of $U \setminus Z$ the ideal $J$ is the unit ideal, and the preimage of $Z$ lies in the preimage of $V$. So we may assume $V = U$. Then $D$ is a regular scheme. Its connected components are integral, so $D$ is a disjoint union of regular prime divisors, and in particular $D$ is reduced.
+
+*Step 1: one blowup.* Let $U_i$ be a regular variety, let $D_i$ be an effective divisor on $U_i$ that is a regular scheme, let $G_i$ be an effective divisor with no common component with $D_i$, and put $J_i = \mathcal{O}(-D_i) + \mathcal{O}(-G_i)$. Let $C \subseteq D_i \cap \operatorname{Supp} G_i$ be a regular closed subscheme, let $\pi \colon U_{i+1} \to U_i$ be the blowup along $C$, and let $E = \sum_c E_c$ be the exceptional divisor. Then:
+
+1. $U_{i+1}$ is regular, as a blowup of a regular variety along a regular center.
+2. The strict transform $D_{i+1}$ of $D_i$ is the blowup of $D_i$ along $C$ [Har, Chapter II, Corollary 7.15]. So it is regular.
+3. $\pi^* D_i = D_{i+1} + E$. Indeed, $D_i$ is regular at the generic point of each component $c$ of $C$, so a local equation of $D_i$ is not in the square of the maximal ideal of $\mathcal{O}_{U_i, c}$, and $\operatorname{ord}_c D_i = 1$.
+4. $G_{i+1} := \pi^* G_i - E$ is effective, because a local equation of $G_i$ vanishes on $C$, so $\operatorname{ord}_c G_i \ge 1$.
+5. $J_i \mathcal{O}_{U_{i+1}} = \mathcal{O}(-E) \cdot J_{i+1}$ with $J_{i+1} = \mathcal{O}(-D_{i+1}) + \mathcal{O}(-G_{i+1})$.
+6. $D_{i+1}$ and $G_{i+1}$ have no common component. The components of $D_{i+1}$ are strict transforms of components of $D_i$. They are not exceptional, and they are not strict transforms of components of $G_i$.
+
+So by Lemma 12.16.5, part 2, the non-invertible locus of $J_i \mathcal{O}_{U_{i+1}}$ is $D_{i+1} \cap \operatorname{Supp} G_{i+1}$.
+
+We now restrict to the divisor. No component of $D_i$ lies in $\operatorname{Supp} G_i$, so $H_i := G_i|_{D_i}$ is an effective Cartier divisor on $D_i$, and $\operatorname{Supp} H_i = D_i \cap \operatorname{Supp} G_i$ is the non-invertible locus of $J_i$. Let $\pi_D \colon D_{i+1} \to D_i$ be the blowup along $C$, with exceptional divisor $E_D$. The ideal of $E$ generates on $D_{i+1}$ the same ideal as the ideal of $C$, and this is the exceptional ideal of $\pi_D$. So $E|_{D_{i+1}} = E_D$. The pullback of Cartier divisors commutes with the restriction, so
+$$H_{i+1} = \pi_D^* H_i - E_D. \qquad (\mathrm{R})$$
+So we have a problem on the regular $(n-1)$-fold $D_i$: we may blow up a regular center $C \subseteq \operatorname{Supp} H_i$, and then $H$ changes by the rule (R).
+
+*Step 2: the support of $H$ becomes snc.* Put $X_0 = (\operatorname{Supp} H_0)_{\rm red} \subseteq D_0 = D$. It is the support of an effective Cartier divisor on the regular variety $D$, so it is reduced of pure codimension 1 in $D$, and $\dim X_0 = n - 2 \le 2$. A variety over a field is excellent. Apply [CJS20, Theorem 0.3] to $X_0 \subseteq D_0$ with the empty boundary. It gives blowups $D_{i+1} \to D_i$ along regular centers $C_i \subseteq (X_i)_{\rm sing}$ for $0 \le i < N$, where $X_{i+1}$ is the strict transform of $X_i$ and $B_{i+1}$ is the complete transform of $B_i$, with $B_0 = \emptyset$. So $B_i$ is the union of the strict transforms of the exceptional divisors. At the end $X_N$ is regular, $B_N$ is an snc divisor, and $X_N$ meets $B_N$ transversally.
+
+We blow up the same centers in $U_i$. By Step 1 this is allowed if $C_i \subseteq \operatorname{Supp} H_i$, and then the strict transform of $D_i$ is the blowup $D_{i+1}$ of Step 2. We show $X_i \subseteq \operatorname{Supp} H_i$ by induction on $i$. For $i = 0$ this is the definition. Let $Y$ be a component of $X_{i+1}$. It is the strict transform of a component $Y'$ of $X_i$, and $\pi_D$ is an isomorphism at the generic point of $Y$, because $C_i$ lies in the singular locus of the reduced scheme $X_i$ and so contains no component of $X_i$. So the coefficient of $Y$ in $\pi_D^* H_i$ is the coefficient of $Y'$ in $H_i$, which is at least 1. The rule (R) subtracts only $E_D$, which does not contain $Y$. So $Y \subseteq \operatorname{Supp} H_{i+1}$. In particular $C_i \subseteq X_i \subseteq \operatorname{Supp} H_i$.
+
+At the end, each component of $H_N$ is a strict transform of a component of $X_0$, so a component of $X_N$, or it is exceptional for $D_N \to D$, so a component of $B_N$. So $\operatorname{Supp} H_N \subseteq X_N \cup B_N$. The divisor $X_N + B_N$ is snc. Indeed, let $x \in X_N$. By transversality [CJS20, Definition 3.1] there is a regular system of parameters $z_1, \dots, z_d$ of $\mathcal{O}_{D_N, x}$ such that $X_N = V(z_1)$ near $x$ and the union of the components of $B_N$ through $x$ is $V(\prod_{j \in J} z_j)$ with $J \subseteq \{2, \dots, d\}$. Here $X_N$ is defined by one parameter, because it has codimension 1. Off $X_N$ we use that $B_N$ is snc. So $\operatorname{Supp} H_N$ is a union of components of an snc divisor, and it is snc. Let $F_1, \dots, F_r$ be its components, and let $c_j \ge 1$ be the coefficient of $F_j$ in $H_N$. Each $F_j$ is regular.
+
+*Step 3: one blowup for each component.* From now on we write $U$, $D$, $G$ and $H$ for $U_N$, $D_N$, $G_N$ and $H_N$. Blow up $F_1$, then $F_2$, and so on up to $F_r$. Each $F_j$ is a regular closed subscheme of codimension 1 in $D$ and of codimension 2 in $U$. The blowup of $D$ along the Cartier divisor $F_j$ is an isomorphism with $E_D = F_j$. So the strict transform of $D$ maps isomorphically to $D$, and we identify the two. By (R), the blowup of $F_j$ lowers the coefficient of $F_j$ in $H$ by one and changes no other coefficient. So before the $j$-th blowup the coefficient of $F_j$ is still $c_j \ge 1$, and Step 1 applies. Let $E''_j$ be the exceptional divisor of the $j$-th blowup, and use the same name for its strict transforms. We prove three claims by induction on $j$.
+
+(a) $E''_j|_D = F_j$ as Cartier divisors on $D$. This holds after the $j$-th blowup, because the exceptional ideal of the blowup of $D$ along $F_j$ is the ideal of $F_j$.
+
+(b) The later blowups do not change $E''_j$. Let $i > j$. If $F_i \subseteq E''_j$, then $F_i \subseteq E''_j \cap D = F_j$ by (a), but $F_i$ and $F_j$ are distinct prime divisors of $D$. So $F_i \not\subseteq E''_j$, the pullback of $E''_j$ is its strict transform, and (a) still holds after the blowup of $F_i$.
+
+(c) $B'_j := D + E''_1 + \dots + E''_j$ is an snc divisor. For $j = 0$ it is the regular divisor $D$. For the step, let $x \in F_{j+1}$, and let $S = \{l \le j : x \in F_l\}$. The divisors $F_l$ with $l \in S \cup \{j+1\}$ pass through $x$, and $\operatorname{Supp} H$ is snc, so their local equations $s_l$ are part of a regular system of parameters of $\mathcal{O}_{D, x}$. Let $t$ be a local equation of $D$, let $e_l$ be a local equation of $E''_l$, and let $\tilde s_{j+1}$ be a lift of $s_{j+1}$ to $\mathcal{O}_{U, x}$. By (a) the image of $e_l$ in $\mathcal{O}_{D, x} = \mathcal{O}_{U, x}/(t)$ is a unit times $s_l$. So the images of the $e_l$ with $l \in S$ and of $\tilde s_{j+1}$ are part of a regular system of parameters of $\mathcal{O}_{D, x}$, and $t$, these $e_l$ and $\tilde s_{j+1}$ are part of a regular system of parameters of $\mathcal{O}_{U, x}$. Near $x$ we have $F_{j+1} = V(t, \tilde s_{j+1})$. The components of $B'_j$ through $x$ are $D = V(t)$ and the $E''_l = V(e_l)$ with $l \in S$, because a point of $D$ lies on $E''_l$ only if it lies on $F_l$. So $F_{j+1}$ is normal crossing with $B'_j$ in the sense of [CJS20, Definition 3.1], and [CJS20, Lemma 3.2] shows that the complete transform $B'_{j+1}$ is snc.
+
+At the end let $U'$ be the last blowup, with the strict transforms $D' \cong D$ and $G'$, and put $M = \sum_j (c_j - 1) E''_j$. By (a) and (b), $G'|_{D'} = H' = \sum_j (c_j - 1) F_j = M|_{D'}$.
+
+*Step 4: the pair becomes snc.* Let $q \in D'$, and let $t$, $h$ and $m$ be local equations of $D'$, $G'$ and $M$ at $q$. The images of $h$ and $m$ in $\mathcal{O}_{D', q}$ define the same Cartier divisor, so $h \equiv v m$ modulo $t$ for a unit $v$ of $\mathcal{O}_{D', q}$. Lift $v$ to a unit $\tilde v$ of $\mathcal{O}_{U', q}$. Then $h = \tilde v m + t r$ for some $r$, and $(t, h) = (t, m)$ near $q$. Off $D'$ both ideals below are the unit ideal. So
+$$J' := \mathcal{O}(-D') + \mathcal{O}(-G') = \mathcal{O}(-D') + \mathcal{O}(-M),$$
+and $J \mathcal{O}_{U'} = \mathcal{O}(-A) J'$ for an effective exceptional divisor $A$, by item 5 of Step 1. The divisors $D'$ and $M$ have no common component, and $(D' + M)_{\rm red}$ is a union of components of the snc divisor $B'_r$, so it is snc on all of $U'$. Proposition 12.16.10, applied to $(D', M)$ on $U'$, gives blowups along regular centers in the non-invertible locus of the transform of $J'$, after which $J'$ is invertible. The non-invertible loci of the transforms of $J'$ and of $J$ are the same, so $J$ becomes invertible.
+
+*Step 5: the centers.* By Step 1, at each stage the transform of $J$ is $\mathcal{O}(-A_i) J_i$ with $A_i$ effective, and its non-invertible locus is $D_i \cap \operatorname{Supp} G_i$. The centers of Steps 2 and 3 lie in this set, and the centers of Step 4 lie in the non-invertible locus by Proposition 12.16.10. The transform of $J$ is the unit ideal over the preimage of $U \setminus Z$, so each center lies in the preimage of $Z$. The last claim follows as in Proposition 12.16.10: the composite is projective, and it is an isomorphism over $U \setminus Z$. $\square$
+
+*Remarks.* (1) The statement is symmetric: it is enough that one of the two divisors is regular near $Z$. (2) The field $k$ is arbitrary. [CJS20, Theorem 0.3] holds for excellent schemes, and Lemma 12.7.26 and Proposition 12.16.10 hold over each field (the paragraph after Proposition 12.16.10). (3) The hypothesis is regularity, not smoothness. If $k$ is perfect, the two notions agree, and the Jacobian criterion tests them. (4) The second phase depends on the order of $F_1, \dots, F_r$, so the sequence is not canonical. We do not need canonicity, because all steps are global on $U$.
+
+The next proposition reduces a pair with a singular $D$ to Theorem 12.16.14, under an order condition.
+
+**Proposition 12.16.15 (blowups that respect the order).** Let $k$ be a field, let $U$ be a regular variety over $k$ of dimension at most 4, and let $D$ and $G$ be effective divisors on $U$ with no common component. Put $U_0 = U$, $D_0 = D$ and $G_0 = G$. Assume that there is a sequence of blowups $\pi_i \colon U_{i+1} \to U_i$ along regular closed centers $C_i$, for $0 \le i < N$, with these properties. For each component $c$ of $C_i$ let $E_{i, c}$ be the exceptional divisor over $c$, let $D_{i+1}$ be the strict transform of $D_i$, and put
+$$G_{i+1} = \pi_i^* G_i - \sum_c (\operatorname{ord}_c D_i) E_{i, c}.$$
+
+1. $C_i \subseteq \operatorname{Supp} D_i \cap \operatorname{Supp} G_i$.
+2. $\operatorname{ord}_c D_i \le \operatorname{ord}_c G_i$ for each component $c$ of $C_i$.
+3. There is an open set $V \supseteq \operatorname{Supp} D_N \cap \operatorname{Supp} G_N$ such that $D_N|_V$ is regular.
+
+Then the conclusion of Theorem 12.16.14 holds for $(U, J)$ with $J = \mathcal{O}(-D) + \mathcal{O}(-G)$.
+
+Lean: none.
+
+Status: proved here, given Theorem 12.16.14.
+
+*Proof.* By the fact on pullbacks before Theorem 12.16.14, $\pi_i^* D_i = D_{i+1} + \sum_c (\operatorname{ord}_c D_i) E_{i, c}$ and $\pi_i^* G_i = \tilde G_i + \sum_c (\operatorname{ord}_c G_i) E_{i, c}$ with $\tilde G_i$ the strict transform. So $G_{i+1}$ is effective by condition 2, and
+$$(\mathcal{O}(-D_i) + \mathcal{O}(-G_i)) \mathcal{O}_{U_{i+1}} = \mathcal{O}\Big(-\sum_c (\operatorname{ord}_c D_i) E_{i, c}\Big) \cdot \big(\mathcal{O}(-D_{i+1}) + \mathcal{O}(-G_{i+1})\big).$$
+The divisor $D_{i+1}$ has no exceptional component, and the other components of $G_{i+1}$ are strict transforms of components of $G_i$. So $D_{i+1}$ and $G_{i+1}$ have no common component. By induction $J \mathcal{O}_{U_i} = \mathcal{O}(-A_i) J_i$ with $A_i$ effective and $J_i = \mathcal{O}(-D_i) + \mathcal{O}(-G_i)$. By Lemma 12.16.5, part 2, the non-invertible locus of $J \mathcal{O}_{U_i}$ is $\operatorname{Supp} D_i \cap \operatorname{Supp} G_i$, so it contains $C_i$ by condition 1, and it lies in the preimage of $Z$. Each $U_i$ is a regular variety of dimension at most 4. Theorem 12.16.14 for $(U_N, D_N, G_N)$, with the open set of condition 3, gives the remaining blowups. $\square$
+
+The order condition can fail on the singular locus of $D$, and then no sequence as in Proposition 12.16.15 exists.
+
+**Example 12.16.16 (the order condition can fail).** Let $k$ be a field of odd characteristic $p$, let $U = \mathbb{A}^4_k$ with coordinates $x, y, z, w$, and let $D = \operatorname{div}(z^p + w^2)$ and $G = \operatorname{div}(x)$. Then no sequence of blowups as in Proposition 12.16.15 exists for $(U, D, G)$. K1 holds for this pair nevertheless, by Example 12.16.18 below.
+
+Lean: none.
+
+Status: proved here.
+
+*Proof.* The polynomial $z^p + w^2$ is irreducible, because $-z^p$ is not a square in $k(z)$, since $p$ is odd. So $D$ is a prime divisor, and $x$ does not divide $z^p + w^2$. Let $L = V(x, z, w)$, the $y$-axis, with generic point $\eta$. In the regular local ring $\mathcal{O}_{U, \eta}$ with maximal ideal $(x, z, w)$ we have $z^p + w^2 \in \mathfrak{m}^2 \setminus \mathfrak{m}^3$, because $p \ge 3$, and $x \in \mathfrak{m} \setminus \mathfrak{m}^2$. So $\operatorname{ord}_L D = 2$ and $\operatorname{ord}_L G = 1$, and $D$ is not regular at $\eta$. The set $\operatorname{Supp} D \cap \operatorname{Supp} G$ is the surface $S = V(x, z^p + w^2)$, the product of the $y$-line and the plane curve $z^p + w^2 = 0$. It is irreducible, and its local ring at $\eta$ is not regular, because $z^p + w^2$ lies in the square of the maximal ideal of $k(y)[z, w]_{(z, w)}$.
+
+Take a sequence of blowups with conditions 1 and 2 of Proposition 12.16.15. We show by induction on $i$ that $U_i \to U$ is an isomorphism over an open neighborhood $N_i$ of $\eta$. For $i = 0$ put $N_0 = U$. Assume the claim for $i$, and let $\eta_i$ be the only point of $U_i$ over $\eta$. Over $N_i$ we have $D_i = D$ and $G_i = G$, because no exceptional divisor meets the preimage of $N_i$. Assume that $\eta_i \in C_i$, and let $c$ be the component of $C_i$ through $\eta_i$. By condition 1, the part of $c$ over $N_i$ maps isomorphically to an irreducible closed subset of $S \cap N_i$ that contains $\eta$. Such a subset is $L \cap N_i$ or $S \cap N_i$, because $S$ is irreducible of dimension 2. It is not $S \cap N_i$, because $c$ is regular and $S$ is not regular at $\eta$. So the generic point of $c$ is $\eta_i$, and $\operatorname{ord}_c D_i = 2 > 1 = \operatorname{ord}_c G_i$, against condition 2. So $\eta_i \notin C_i$. The image of $C_i$ in $U$ is closed, because $U_i \to U$ is proper, and it does not contain $\eta$. So $N_{i+1} = N_i \setminus \pi(C_i)$ is an open neighborhood of $\eta$ with the claim for $i + 1$.
+
+At the end $\eta_N$ lies in $\operatorname{Supp} D_N \cap \operatorname{Supp} G_N$, and $D_N = D$ near $\eta_N$ is not regular at $\eta_N$. So condition 3 fails for each open set $V$ that contains $\operatorname{Supp} D_N \cap \operatorname{Supp} G_N$. $\square$
+
+So Proposition 12.16.15 does not reduce Conjecture 12.16.12 to a resolution problem for one divisor alone. The obstruction sits on the singular locus of $D$, where $D$ can have a larger order than $G$. With $G = 2 \operatorname{div}(x)$ the order condition holds along $L$, and Exercise 12 carries out the reduction.
 
 ### Lean
 
