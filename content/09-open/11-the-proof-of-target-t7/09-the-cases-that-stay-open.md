@@ -109,6 +109,8 @@ The smallest open statement. HR($F$), or equivalently M($F$) (Proposition 3.50.7
 
 Status: open. This statement is not in Lean.
 
+Section 11.31 shows that M goes up along the ramified steps and the Galois steps of an order prime to $p$ in each corank, and it reduces K3 for $\Gamma \cong \mathbb{Z}^2$ to T5-R and the statement GR(2) of Definition 11.31.9, given the claims Proposition 9.3.2 and Proposition 3.45.10 (Theorem 11.31.12 and Problem 11.31.13). GR(2) is open, so this gives no new case of K3.
+
 What is missing. A method for the pairs of transcendence defect $s \ge 2$ with a value group $\mathbb{Z}^2$ and a finite distance, and for the pairs whose value group is not finitely generated with $r \le 2$. The form M of this chapter does not apply here: Definition 3.50.1 and Proposition 3.50.7 need $s = 1$.
 
 What is known.
