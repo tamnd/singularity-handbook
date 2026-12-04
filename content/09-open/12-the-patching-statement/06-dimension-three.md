@@ -22,6 +22,8 @@ A center is not always a closed point. A valuation whose residue field is $k$ ha
 
 Node: SG000000BQ · Lean: for $n = 4$, `Singularity.FundamentalTheoremFour` (the statement only, with complete models in place of projective models)
 
+The faithful Lean form for one function field is `Singularity.T8KernelsQP.FundamentalPairProjective`, in the file `Singularity/Valuation/T8KernelsQP.lean`. Its models $V_0$, $V_1$ and $W$ are projective and normal, as in the definition. The older forms `Singularity.FundamentalTheoremFour`, `Singularity.T8Reductions.FundamentalPair` and `Singularity.FundamentalTheoremInDim` take complete normal models $V_0$ and $V_1$. Each projective model is complete, so these forms have more inputs, and in this sense they are stronger. The form with complete inputs and a projective output, `Singularity.T8KernelTwoTrivial.FundamentalPairProj`, gives the faithful form (`Singularity.T8KernelsQP.fundamentalPairProjective_of_fundamentalPairProj`). We do not know if the faithful form gives the forms with complete inputs. Target T8 needs only the faithful form (Proposition 12.1.7 and `Singularity.T8KernelsQP.patchFour_conclusion_of_fundamentalPairProjective`).
+
 For $n = 4$ this is Conjecture 3.24.3. The statement for the largest set $N$ gives the statement for each subset of $N$, because the conclusion is a property of each valuation separately. A triple $(V_0, V_1, N)$ with $N$ a subset of this largest set is called a triple *as in* $\mathrm{Fund}_n$.
 
 ### What patching means in dimension 3

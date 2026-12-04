@@ -8,7 +8,7 @@ reviewed_by: []
 ---
 ## The compactification theorem of Nagata
 
-Section 12.14 uses the compactification theorem of Nagata once, in Step 3 of the proof of Proposition 12.14.11. The Lean proof of the bridge S5b has the absolute form of the theorem as a named hypothesis, `Singularity.T8Completion.NagataCompactification`. The theorem is known mathematics, so this hypothesis is not a gap in the mathematics. It is a gap in the formal proof, and box E9n of the Lean plan tamnd/singularity-lean#686 removes it. This section gives the proof that the Lean work formalizes. The statement is Theorem 12.15.28: each Zariski model of a function field is a subset of a complete Zariski model.
+Section 12.14 uses the compactification theorem of Nagata once, in Step 3 of the proof of Proposition 12.14.11. The theorem is known mathematics. Box E9n of the Lean plan tamnd/singularity-lean#686 proves it in Lean as `Singularity.T8Nagata.nagataCompactification`, with no hypothesis (tamnd/singularity-lean#938). So the Lean proof of the bridge S5b no longer has the theorem as a named hypothesis: the file `Singularity/Valuation/T8BridgeNagataFree.lean` gives the Lean theorems of Section 12.14 without it. This section gives the proof that the Lean work formalizes. The statement is Theorem 12.15.28: each Zariski model of a function field is a subset of a complete Zariski model.
 
 The theorem has several proofs. Nagata proved it in 1962 and 1963. Deligne gave a proof with blowups, and Conrad wrote it out. Lütkebohmert gave a proof in rigid geometry. Vojta gave a short proof of the general relative form for Noetherian schemes, in P. Vojta, Nagata's embedding theorem, arXiv:0706.1907 (2007). We follow the proof of Vojta. We rewrite each step in the language of Zariski models, because the Lean work uses this language (Definition 12.2.14).
 
@@ -49,7 +49,7 @@ We use the theorem of Chevalley (Volume 3, Theorem 1.3.2) in this form: if $T$ i
 4. Let $P \subseteq \operatorname{ZR}(K/k)$. The *closure* $\operatorname{cl}_{\mathcal{X}}(P)$ is the set of the $\nu \in \operatorname{ZR}_{\mathcal{X}}$ that specialize some $\mu \in P \cap \operatorname{ZR}_{\mathcal{X}}$ on $\mathcal{X}$. The set $P$ is *closed in* $\mathcal{X}$ if $P \subseteq \operatorname{ZR}_{\mathcal{X}}$ and $\operatorname{cl}_{\mathcal{X}}(P) = P$.
 5. A model $\mathcal{X}'$ *dominates* $\mathcal{X}$ if for each $C' \in \mathcal{X}'$ and each $\nu$ with $C' \subseteq \mathcal{O}_\nu$ some chart of $\mathcal{X}$ lies in $C'_\nu$ (Remark 12.2.17).
 
-Lean: part 2 is `Singularity.T8Reductions.HasLocalRingsIn`, part 3 is `Singularity.T8FundamentalRoute.CenterSpecializes`, and part 5 is `Singularity.ModelDominates`.
+Lean: part 2 is `Singularity.T8Reductions.HasLocalRingsIn`, part 3 is `Singularity.T8FundamentalRoute.CenterSpecializes`, part 4 is `Singularity.T8Nagata.IsInClosure` (file `Singularity/Valuation/T8NagataClosed.lean`), and part 5 is `Singularity.ModelDominates`.
 
 The local ring in part 1 does not depend on $C$. If $C, C' \in \mathcal{X}$ both lie in $\mathcal{O}_\nu$, then $C \subseteq C'_\nu$ by the separation condition, so $C_\nu \subseteq C'_\nu$ by fact 2 of the conventions, and by symmetry $C_\nu = C'_\nu$. Each chart $A$ of a model $\mathcal{X}$ gives an open submodel $\{A\} \sqsubseteq \mathcal{X}$, because $\mathcal{O}_{\mathcal{X},\nu} = A_\nu$ for each $\nu$ with $A \subseteq \mathcal{O}_\nu$.
 
@@ -62,7 +62,7 @@ By Proposition 12.14.3 a model $\mathcal{X}$ glues to a variety $X_{\mathcal{X}}
 3. Let $\mathcal{U} \sqsubseteq \mathcal{X}$. If $\nu \in \operatorname{ZR}_{\mathcal{U}}$ specializes $\mu$ on $\mathcal{X}$, then $\mu \in \operatorname{ZR}_{\mathcal{U}}$. For $\nu, \mu \in \operatorname{ZR}_{\mathcal{U}}$, $\nu$ specializes $\mu$ on $\mathcal{U}$ if and only if it does on $\mathcal{X}$. So $\operatorname{cl}_{\mathcal{U}}(P) = \operatorname{cl}_{\mathcal{X}}(P) \cap \operatorname{ZR}_{\mathcal{U}}$ for each $P \subseteq \operatorname{ZR}_{\mathcal{U}}$.
 4. Let $\mathcal{X}'$ dominate $\mathcal{X}$. Then $\operatorname{ZR}_{\mathcal{X}'} \subseteq \operatorname{ZR}_{\mathcal{X}}$, and $\mathcal{O}_{\mathcal{X},\nu} \subseteq \mathcal{O}_{\mathcal{X}',\nu}$ for each $\nu \in \operatorname{ZR}_{\mathcal{X}'}$. If $\nu$ specializes $\mu$ on $\mathcal{X}'$, then $\nu$ specializes $\mu$ on $\mathcal{X}$. So $\operatorname{cl}_{\mathcal{X}'}(P) \subseteq \operatorname{cl}_{\mathcal{X}}(P)$ for each $P \subseteq \operatorname{ZR}_{\mathcal{X}'}$. If $\mathcal{X}''$ dominates $\mathcal{X}'$, then $\mathcal{X}''$ dominates $\mathcal{X}$.
 
-Lean: file L4 of the plan, `Singularity/Valuation/T8NagataClosed.lean`. The Lean proof is in progress.
+Lean: in the namespace `Singularity.T8Nagata`. Part 1 is `centerSpecializes_iff_valuation` (file `Singularity/Valuation/T8NagataClosed.lean`). Part 2 is `centerSpecializes_self` and `CenterSpecializes.trans` (file `T8NagataPieces.lean`). Part 3 is `centerSpecializes_of_hasLocalRingsIn` and `centerSpecializes_iff_of_hasLocalRingsIn` (file `T8NagataGeneric.lean`) and `hasCenterOn_of_centerSpecializes` (file `T8NagataSeparate.lean`). Part 4 is `CenterSpecializes.of_modelDominates` (file `T8NagataPieces.lean`) and `isInClosure_of_modelDominates` (file `T8NagataClosed.lean`). The rules for closures in part 2 are not separate Lean statements. The Lean proof uses them in the form `IsInClosure`.
 
 Status: proved here.
 
@@ -145,7 +145,7 @@ The corollary means that we may work up to local rings. The theorem of Nagata as
 2. For $\nu \in \operatorname{ZR}_{\mathcal{V}} \cap \operatorname{ZR}_{\mathcal{W}}$ the local ring of $J(\mathcal{V}, \mathcal{W})$ at $\nu$ is $(\mathcal{O}_{\mathcal{V},\nu} \mathcal{O}_{\mathcal{W},\nu})_\nu$.
 3. If $\mathcal{V} \dashrightarrow \mathcal{W}$, then $J(\mathcal{V}, \mathcal{W}) \sqsubseteq \mathcal{V}$.
 
-Lean: part 1 is `Singularity.T8Join.isModel_join`, `Singularity.T8Join.hasCenterOn_join_iff`, `Singularity.T8Join.modelDominates_join_left` and `Singularity.T8Join.modelDominates_join_right` (Proposition 12.2.19). Parts 2 and 3 are in file L1 or L4 of the plan, and their Lean proof is in progress.
+Lean: part 1 is `Singularity.T8Join.isModel_join`, `Singularity.T8Join.hasCenterOn_join_iff`, `Singularity.T8Join.modelDominates_join_left` and `Singularity.T8Join.modelDominates_join_right` (Proposition 12.2.19). Part 3 is `Singularity.T8Nagata.hasLocalRingsIn_join_of_quasiDominates`, in the file `Singularity/Valuation/T8NagataIdealOps.lean`. Its proof uses the local rings of part 2.
 
 Status: proved here. Part 1 is Proposition 12.2.19, parts 1 and 4, in model language.
 
@@ -169,7 +169,7 @@ A coherent ideal sheaf on a variety is given on each affine chart by finitely ma
 4. Let $\mathcal{U} \sqsubseteq \mathcal{X}$. The ideal sheaf $I$ is $\mathcal{U}$-*admissible* if it is integral and principal at each $\nu \in \operatorname{ZR}_{\mathcal{U}}$.
 5. The *sum* of ideal sheaves $I_1, \dots, I_n$ is $(I_1 + \dots + I_n)(C) = I_1(C) \cup \dots \cup I_n(C)$. The *product* of $I$ and $J$ is $(IJ)(C) = \{ab : a \in I(C), b \in J(C)\}$.
 
-Lean: file L2 of the plan, `Singularity/Valuation/T8NagataBlowup.lean`, for parts 1 to 3, and file L3, `Singularity/Valuation/T8NagataIdealOps.lean`, for parts 4 and 5. See the Status subsection for the state of the Lean proof.
+Lean: in the namespace `Singularity.T8Nagata`. Parts 1 and 3 are `IsIdealSheaf` and `spanAt` (file `Singularity/Valuation/T8NagataBlowup.lean`), and the condition of part 3 at a chart is `Singularity.T8CompactnessIdeal.IsPrincipalAtCenter`. Part 2 is `IsInZeroLocus` (file `T8NagataClosed.lean`). Part 5 is `isIdealSheaf_union` and `isIdealSheaf_mul` (file `T8NagataIdealOps.lean`). Part 4 enters the Lean proof through `IsAdmissibleBlowup` (Definition 12.15.8).
 
 The stalk does not depend on $C$, by the condition in part 1. The condition in part 2 does not depend on $C$ either, because $\mathfrak{m}_\nu$ is an $\mathcal{O}_{\mathcal{X},\nu}$-module. Part 3 does not depend on $C$: it holds if and only if $I_\nu = gR$ for some $g \in K$, where $R = \mathcal{O}_{\mathcal{X},\nu}$. Indeed, let $I_\nu = gR$ with $g \in K$, and let $C' \in \mathcal{X}$ with $C' \subseteq \mathcal{O}_\nu$. Then $g \ne 0$, because $I(C')$ has a nonzero element. We have $g = \sum_j r_j h_j$ with $r_j \in R$ and $h_j \in I(C')$. Each $h_j$ lies in $gR$, so $h_j/g \in R$, and $1 = \sum_j r_j (h_j/g)$. The ring $R$ is local, so some $h_j/g$ is a unit of $R$. Then $I(C') \subseteq gR = h_jR$. This is the argument of Lemma 12.14.8. If $I$ is integral and $\nu \notin Z(I)$, then some element of $I(C)$ is a unit of $R$, so $I_\nu = R$, and $I$ is principal at $\nu$.
 
@@ -181,7 +181,7 @@ $$\operatorname{Bl}_I \mathcal{X} = \{C[I(C)/g] : C \in \mathcal{X},\ g \in I(C)
 
 Let $\mathcal{U} \sqsubseteq \mathcal{X}$. A $\mathcal{U}$-*admissible tower* over $\mathcal{X}$ is a model $\mathcal{X}_r$ with a chain $\mathcal{X} = \mathcal{X}_0, \mathcal{X}_1, \dots, \mathcal{X}_r$ such that $\mathcal{X}_{i+1} = \operatorname{Bl}_{I_i} \mathcal{X}_i$ for a $\mathcal{U}$-admissible ideal sheaf $I_i$ on $\mathcal{X}_i$. Here $\mathcal{U} \sqsubseteq \mathcal{X}_i$ for each $i$, by Proposition 12.15.9, part 5, and induction.
 
-Lean: file L2 of the plan, `Singularity/Valuation/T8NagataBlowup.lean`, for the blowup, and file L3, `Singularity/Valuation/T8NagataIdealOps.lean`, for the towers.
+Lean: the blowup is `Singularity.T8Nagata.blowupModel` (file `Singularity/Valuation/T8NagataBlowup.lean`). A $\mathcal{U}$-admissible tower is `Singularity.T8Nagata.IsAdmissibleBlowup U X X'` (file `T8NagataIdealOps.lean`).
 
 The chart $C[I(C)/g]$ is the affine chart $g \ne 0$ of the blowup of $\operatorname{Spec} C$ along the ideal $I(C)C$. Vojta composes blowups into one blowup (Vojta, Proposition 1.5). With towers we do not need this.
 
@@ -194,7 +194,7 @@ The chart $C[I(C)/g]$ is the affine chart $g \ne 0$ of the blowup of $\operatorn
 5. Let $\mathcal{U} \sqsubseteq \mathcal{X}$. If $I$ is principal at each $\nu \in \operatorname{ZR}_{\mathcal{U}}$, then $\mathcal{U} \sqsubseteq \mathcal{X}'$.
 6. Let $\mathcal{U} \sqsubseteq \mathcal{X}$ and let $\mathcal{X}'$ be a $\mathcal{U}$-admissible tower over $\mathcal{X}$. Then $\mathcal{X}'$ is a model, $\operatorname{ZR}_{\mathcal{X}'} = \operatorname{ZR}_{\mathcal{X}}$, $\mathcal{X}'$ dominates $\mathcal{X}$, and $\mathcal{U} \sqsubseteq \mathcal{X}'$. A $\mathcal{U}$-admissible tower over $\mathcal{X}'$ is a $\mathcal{U}$-admissible tower over $\mathcal{X}$. If $\mathcal{X}$ is complete, then $\mathcal{X}'$ is complete.
 
-Lean: file L2 of the plan, `Singularity/Valuation/T8NagataBlowup.lean`, for parts 1 to 5, and file L3, `Singularity/Valuation/T8NagataIdealOps.lean`, for part 6.
+Lean: in the namespace `Singularity.T8Nagata`, file `Singularity/Valuation/T8NagataBlowup.lean`. Part 1 is `hasCenterOn_blowupModel_iff`, part 2 is `isModel_blowupModel` and `isProperBirational_blowupModel`, parts 3 and 4 are `centerLocalRing_blowupModel` and `centerLocalRing_blowupModel_eq_of_min`, and part 5 is `hasLocalRingsIn_blowupModel`. Part 6 is `IsAdmissibleBlowup.isModel`, `IsAdmissibleBlowup.isProperBirational`, `IsAdmissibleBlowup.hasLocalRingsIn` and `IsAdmissibleBlowup.trans`, in the file `T8NagataIdealOps.lean`.
 
 Status: proved here.
 
@@ -219,7 +219,7 @@ Part 4 is the reason for the admissible towers. A blowup along an ideal sheaf th
 1. Let $I$ and $J$ be ideal sheaves on $\mathcal{X}$. Then $\operatorname{Bl}_{IJ} \mathcal{X}$ dominates $\operatorname{Bl}_I \mathcal{X}$.
 2. Let $I_1, \dots, I_n$ be ideal sheaves on $\mathcal{X}$, let $\Sigma = I_1 + \dots + I_n$, and let $\mathcal{X}' = \operatorname{Bl}_\Sigma \mathcal{X}$. Then for each $\nu \in \operatorname{ZR}_{\mathcal{X}}$ there is an index $i$ with $\nu \notin \operatorname{cl}_{\mathcal{X}'}(Z(I_i) \setminus Z(\Sigma))$. So $\bigcap_{i=1}^n \operatorname{cl}_{\mathcal{X}'}(Z(I_i) \setminus Z(\Sigma)) = \emptyset$.
 
-Lean: file L3 of the plan, `Singularity/Valuation/T8NagataIdealOps.lean`.
+Lean: part 1 is `Singularity.T8Nagata.modelDominates_blowupModel_mul` (file `Singularity/Valuation/T8NagataIdealOps.lean`), and part 2 is `Singularity.T8Nagata.exists_not_isInClosure_blowupModel_sup` (file `T8NagataClosed.lean`).
 
 Status: proved here. Part 1 is Lemma 1.4 of Vojta, and part 2 is his Lemma 1.1 [Har, Chapter II, Exercise 7.12].
 
@@ -237,7 +237,7 @@ $$\mathcal{P}(T) = \{k[T/t] : t \in T,\ t \ne 0\}, \qquad k[T/t] = k[s/t : s \in
 
 Then $\mathcal{P}(T)$ is a complete model, and $k[T] = k[T/1]$ is one of its charts.
 
-Lean: file L9 or L10 of the plan, `Singularity/Valuation/T8NagataDeligne.lean` or `T8NagataGlue.lean`. The Lean proof is in progress.
+Lean: the model $\mathcal{P}(T)$ is `Singularity.T8Completion.projModel`, and `Singularity.T8Completion.isModel_projModel` and `Singularity.T8Completion.hasCenterOn_projModel` say that it is a complete model. The file `Singularity/Valuation/T8NagataBlowup.lean` also proves `Singularity.T8Nagata.modelDominates_blowupModel_projModel`, which is Lemma 2.3 of Vojta.
 
 Status: proved here.
 
@@ -270,7 +270,7 @@ The proof removes closed sets and blows up along closed sets. So we need ideal s
 1. Let $\Phi \subseteq \operatorname{ZR}_{\mathcal{X}}$ be a finite set of nontrivial valuations. For $C \in \mathcal{X}$ let $I_\Phi(C)$ be a finite set of generators of the ideal $\mathfrak{p}_\Phi(C) = \bigcap \{P_\mu(C) : \mu \in \Phi,\ C \subseteq \mathcal{O}_\mu\}$ of $C$, which is $C$ if no $\mu \in \Phi$ contains $C$. Then $I_\Phi$ is an integral ideal sheaf on $\mathcal{X}$, with stalk $I_{\Phi,\nu} = \bigcap \{\mathfrak{m}_\mu \cap \mathcal{O}_{\mathcal{X},\nu} : \mu \in \Phi,\ \nu \text{ specializes } \mu \text{ on } \mathcal{X}\}$, and $Z(I_\Phi) = \operatorname{cl}_{\mathcal{X}}(\Phi)$.
 2. Let $I$ be an integral ideal sheaf on $\mathcal{X}$, and put $\mathcal{X}^\circ = \{C[1/g] : C \in \mathcal{X},\ g \in I(C),\ g \ne 0\}$. Then $\mathcal{X}^\circ$ is a model, $\mathcal{X}^\circ \sqsubseteq \mathcal{X}$, and $\operatorname{ZR}_{\mathcal{X}^\circ} = \operatorname{ZR}_{\mathcal{X}} \setminus Z(I)$. We call $\mathcal{X}^\circ$ the *complement* of $Z(I)$ in $\mathcal{X}$.
 
-Lean: file L4 of the plan, `Singularity/Valuation/T8NagataClosed.lean`. The Lean proof is in progress.
+Lean: in the namespace `Singularity.T8Nagata`, file `Singularity/Valuation/T8NagataClosed.lean`. Part 1 is `exists_idealOfClosure`, and part 2 is `exists_complementModel_zeroLocus`.
 
 Status: proved here.
 
@@ -286,7 +286,7 @@ For a chart $C$ and $b \in K$, the *ideal of denominators* is $d_C(b) = \{c \in 
 
 **Lemma 12.15.14 (finitely many generic points).** Let $\mathcal{X}$ be a model, and let $Z \subseteq \operatorname{ZR}_{\mathcal{X}}$. Assume that for each $C \in \mathcal{X}$ there is a nonzero ideal $\mathfrak{a}_C$ of $C$ such that a valuation $\nu$ with $C \subseteq \mathcal{O}_\nu$ lies in $Z$ if and only if $\mathfrak{a}_C \subseteq P_\nu(C)$. Then there is a finite set $\Phi \subseteq Z$ of nontrivial valuations with $Z = \operatorname{cl}_{\mathcal{X}}(\Phi)$. So $Z = Z(I_\Phi)$ (Lemma 12.15.13).
 
-Lean: file L5 of the plan, `Singularity/Valuation/T8NagataGeneric.lean`. The Lean proof is in progress.
+Lean: `Singularity.T8Nagata.exists_generic_ideal`, in the file `Singularity/Valuation/T8NagataGeneric.lean`. It is the form for one chart and one ideal, which is the first step of the proof.
 
 Status: proved here.
 
@@ -300,7 +300,7 @@ First, $Z$ is closed. Let $\nu \in \operatorname{ZR}_{\mathcal{X}}$ specialize $
 2. *The complement of an open submodel.* Let $\mathcal{U} \sqsubseteq \mathcal{X}$. Then $\operatorname{ZR}_{\mathcal{X}} \setminus \operatorname{ZR}_{\mathcal{U}} = \operatorname{cl}_{\mathcal{X}}(\Psi)$ for a finite set $\Psi \subseteq \operatorname{ZR}_{\mathcal{X}} \setminus \operatorname{ZR}_{\mathcal{U}}$ of nontrivial valuations.
 3. *The closure of a bad locus in a model that quasi-dominates.* Let $A \in \mathcal{X}$, put $F = \beta_{\mathcal{X}}(A)$, and let $\mathcal{V} \dashrightarrow \mathcal{X}$. Then $\operatorname{cl}_{\mathcal{V}}(F) \cap \operatorname{ZR}_{\mathcal{X}} = F \cap \operatorname{ZR}_{\mathcal{V}}$, and $\operatorname{cl}_{\mathcal{V}}(F) = \operatorname{cl}_{\mathcal{V}}(\Phi)$ for a finite set $\Phi \subseteq F \cap \operatorname{ZR}_{\mathcal{V}}$ of nontrivial valuations.
 
-Lean: file L5 of the plan, `Singularity/Valuation/T8NagataGeneric.lean`. The Lean proof is in progress.
+Lean: in the namespace `Singularity.T8Nagata`. Part 1 is `badLocus`, `not_forall_mem_iff_le_commonDenIdeal` and `exists_generic_badLocus` (file `Singularity/Valuation/T8NagataGeneric.lean`). Part 3 is `exists_generic_isInClosure_badLocus` (file `T8NagataPieces.lean`).
 
 Status: proved here.
 
@@ -316,7 +316,7 @@ Part 3 is the model form of a simple fact. In scheme language, $\mathcal{V} \das
 
 **Lemma 12.15.16 (the pole lemma).** Let $E$ be a Noetherian domain, let $\mathfrak{a}$ be an ideal of $E$, and let $s \in \operatorname{Frac} E$. Assume that $s \in E_Q$ for each prime $Q$ of $E$ with $\mathfrak{a} \not\subseteq Q$. Then there is $N \ge 0$ with $\mathfrak{a}^N s \subseteq E$.
 
-Lean: file L6 of the plan, `Singularity/Valuation/T8NagataTwist.lean`. The Lean proof is in progress.
+Lean: `Singularity.T8Nagata.exists_pow_mul_mem`, in the file `Singularity/Valuation/T8NagataTwist.lean`. It is the form for an ideal sheaf on a model, and the file uses it to build the ideal sheaf `twistIdeal` of the proof of Theorem 12.15.19.
 
 Status: proved here.
 
@@ -336,7 +336,7 @@ of $C$, where $I(D) \cdot CD$ is the ideal of the ring $CD$ that $I(D)$ generate
 2. For $\nu \in \operatorname{ZR}_{\mathcal{N}} \cap \operatorname{ZR}_{\mathcal{P}}$ the stalk is $I_\nu \mathcal{O}_{\mathcal{N},\nu}$.
 3. Let $\mathcal{U}$ be a model with $\mathcal{U} \sqsubseteq \mathcal{N}$ and $\mathcal{U} \sqsubseteq \mathcal{P}$. If $I$ is $\mathcal{U}$-admissible, then so is $I^{\mathcal{N}}$.
 
-Lean: files L3 and L7 of the plan, `Singularity/Valuation/T8NagataIdealOps.lean` for the pullback and `Singularity/Valuation/T8NagataExtend.lean` for the extension. The Lean proof is in progress.
+Lean: in the namespace `Singularity.T8Nagata`. The pullback is `pullbackIdeal`, with `isIdealSheaf_pullbackIdeal`, `spanAt_pullbackIdeal` and `isPrincipalAtCenter_pullbackIdeal` (file `Singularity/Valuation/T8NagataIdealOps.lean`). The extension from an open submodel is `exists_extension_idealSheaf` and `exists_extension_idealSheaf_frac` (file `T8NagataExtend.lean`), which is Lemma 1.2 of Vojta.
 
 Status: proved here. If $\mathcal{P} \sqsubseteq \mathcal{N}$, then $\mathcal{N} \dashrightarrow \mathcal{P}$ by Lemma 12.15.4, part 4, and $I^{\mathcal{N}}$ extends $I$ from the open submodel $\mathcal{P}$ to $\mathcal{N}$ with the same stalks on $\operatorname{ZR}_{\mathcal{P}}$. This is Lemma 1.2 of Vojta.
 
@@ -354,7 +354,7 @@ The next lemma is the key tool of the proof. Let $\mathcal{U} \sqsubseteq \mathc
 
 **Lemma 12.15.18 (separation by a blowup).** Let $\mathcal{U} \sqsubseteq \mathcal{X}$, let $\mathcal{Z}$ be a finite set of charts, and let $\Phi \subseteq \operatorname{ZR}_{\mathcal{U}}$ be a finite set of nontrivial valuations. Assume that no valuation in $\operatorname{cl}_{\mathcal{U}}(\Phi)$ contains a chart of $\mathcal{Z}$. Then there is a $\mathcal{U}$-admissible ideal sheaf $\mathfrak{a}$ on $\mathcal{X}$ such that no valuation in $\operatorname{cl}_{\operatorname{Bl}_{\mathfrak{a}} \mathcal{X}}(\Phi)$ contains a chart of $\mathcal{Z}$. Also $\mathfrak{a}_\nu = \mathcal{O}_{\mathcal{X},\nu}$ for each $\nu \in \operatorname{ZR}_{\mathcal{U}}$.
 
-Lean: file L8 of the plan, `Singularity/Valuation/T8NagataSeparate.lean`. The Lean proof is in progress.
+Lean: `Singularity.T8Nagata.exists_separatingIdeal`, in the file `Singularity/Valuation/T8NagataSeparate.lean`. It is Lemma 1.7 of Vojta.
 
 Status: proved here. It is the case of Lemma 1.7 of Vojta that the proof needs.
 
@@ -384,7 +384,7 @@ The proof has two steps. Let $B$ be a chart of $\mathcal{Y}$. The bad locus $\be
 
 **Theorem 12.15.19 (Deligne).** Let $\mathcal{X}$, $\mathcal{Y}$ and $\mathcal{U}$ be models with $\mathcal{U} \sqsubseteq \mathcal{X}$ and $\mathcal{U} \sqsubseteq \mathcal{Y}$. Then there is a $\mathcal{U}$-admissible tower $\mathcal{X}_2$ over $\mathcal{X}$ with $\mathcal{X}_2 \dashrightarrow \mathcal{Y}$.
 
-Lean: file L9 of the plan, `Singularity/Valuation/T8NagataDeligne.lean`. The Lean proof is in progress.
+Lean: `Singularity.T8Nagata.exists_admissible_quasiDominates`, in the file `Singularity/Valuation/T8NagataDeligne.lean`.
 
 Status: proved here. This is the case of Theorem 2.4 of Vojta in which the map from $U$ to $Y$ is an open immersion. The proof below differs from the proof of Vojta. It uses the pole lemma in place of the projective completions of Lemma 2.3 of Vojta and the graphs.
 
@@ -426,7 +426,7 @@ In scheme language the theorem says the following. Let $U$ be open and dense in 
 
 **Corollary 12.15.20 (Chow).** Let $\mathcal{X}$ be a model and let $A \in \mathcal{X}$. Then there is a complete model $\mathcal{Y}$ with $\{A\} \sqsubseteq \mathcal{Y}$ and $\mathcal{Y} \dashrightarrow \mathcal{X}$.
 
-Lean: file L10 of the plan, `Singularity/Valuation/T8NagataGlue.lean`. The Lean proof is in progress.
+Lean: `Singularity.T8Nagata.exists_complete_chart_quasiDominates`, in the file `Singularity/Valuation/T8NagataGlue.lean`.
 
 Status: proved here. This is the case of Corollary 2.5 of Vojta that the proof needs.
 
@@ -444,7 +444,7 @@ To blow up a model along the tower of another model, we pull the ideals back.
 
 $$\mathcal{O}_{\mathcal{N}',\nu} = (\mathcal{O}_{\mathcal{N},\nu} \, \mathcal{O}_{\mathcal{P}',\nu})_\nu \quad \text{for each } \nu \in \operatorname{ZR}_{\mathcal{N}} \cap \operatorname{ZR}_{\mathcal{P}}.$$
 
-Lean: file L10 of the plan, `Singularity/Valuation/T8NagataGlue.lean`. The Lean proof is in progress.
+Lean: `Singularity.T8Nagata.exists_lift_admissible`, in the file `Singularity/Valuation/T8NagataGlue.lean`.
 
 Status: proved here.
 
@@ -460,7 +460,7 @@ Also $\mathcal{O}_{\mathcal{P}',\nu} = (Q[I(D)/h])_\nu$ by Proposition 12.15.9, 
 
 **Proposition 12.15.22 (gluing two models).** Let $\mathcal{U}$, $\mathcal{X}_1$ and $\mathcal{X}_2$ be models with $\mathcal{U} \sqsubseteq \mathcal{X}_1$ and $\mathcal{U} \sqsubseteq \mathcal{X}_2$. Then there is a model $\mathcal{X}$ with $\mathcal{U} \sqsubseteq \mathcal{X}$ and $\operatorname{ZR}_{\mathcal{X}} = \operatorname{ZR}_{\mathcal{X}_1} \cup \operatorname{ZR}_{\mathcal{X}_2}$.
 
-Lean: file L10 of the plan, `Singularity/Valuation/T8NagataGlue.lean`. The Lean proof is in progress.
+Lean: `Singularity.T8Nagata.exists_glue_two`, in the file `Singularity/Valuation/T8NagataGlue.lean`.
 
 Status: proved here. This is the model form of Proposition 2.8 of Vojta and of Lemma 2.7 of Vojta.
 
@@ -480,7 +480,7 @@ In scheme language, $X_1''$ and $X_2''$ have the same local ring at each common 
 
 **Corollary 12.15.23 (gluing finitely many models).** Let $\mathcal{U}$ be a model, and let $\mathcal{X}_1, \dots, \mathcal{X}_n$ be models with $n \ge 1$ and $\mathcal{U} \sqsubseteq \mathcal{X}_i$ for each $i$. Then there is a model $\mathcal{X}$ with $\mathcal{U} \sqsubseteq \mathcal{X}$ and $\operatorname{ZR}_{\mathcal{X}} = \operatorname{ZR}_{\mathcal{X}_1} \cup \dots \cup \operatorname{ZR}_{\mathcal{X}_n}$.
 
-Lean: file L10 of the plan, `Singularity/Valuation/T8NagataGlue.lean`. The Lean proof is in progress.
+Lean: `Singularity.T8Nagata.exists_glue`, in the file `Singularity/Valuation/T8NagataGlue.lean`.
 
 Status: proved here.
 
@@ -496,7 +496,7 @@ The first lemma compares two closures of one bad locus. Let $\mathcal{W}$ be a c
 
 $$\operatorname{cl}_{\operatorname{Bl}_{\mathfrak{a}} \mathcal{Y}}(F) \subseteq \operatorname{cl}_{\mathcal{W}}(F).$$
 
-Lean: file L11 of the plan, `Singularity/Valuation/T8NagataSeparated.lean`. The Lean proof is in progress.
+Lean: `Singularity.T8Nagata.exists_admissibleBlowup_not_isInClosure`, in the file `Singularity/Valuation/T8NagataSeparated.lean`. It is the form of Lemma 3.2 of Vojta: a model $\mathcal{Z}$ takes the place of $\mathcal{W}$, and no valuation with a center on $\mathcal{Z}$ is in the closure after the blowup.
 
 Status: proved here. It is the model form of Lemma 3.2 of Vojta.
 
@@ -514,7 +514,7 @@ It remains to show $\operatorname{cl}_{\mathcal{Y}'}(F) \subseteq \operatorname{
 
 $$\bigcap_{i=1}^n \operatorname{cl}_{\mathcal{Y}_i'}(F_i) = \emptyset.$$
 
-Lean: file L11 of the plan, `Singularity/Valuation/T8NagataSeparated.lean`. The Lean proof is in progress.
+Lean: in the namespace `Singularity.T8Nagata`, file `Singularity/Valuation/T8NagataSeparated.lean`. The form of Lemma 3.3 of Vojta is `exists_model_not_isInClosure_badLocus`. It gives one complete model $\mathcal{W}$ such that each valuation has a center on $\mathcal{W}$ outside the closure of some $F_i$. Then `exists_admissible_cover` and `exists_pieces_cover` give the form that the proof of Theorem 12.15.28 uses.
 
 Status: proved here. It is the model form of Lemma 3.3 of Vojta.
 
@@ -540,7 +540,7 @@ In the proof of Lemma 12.15.25, the model $\mathcal{X}^*$ has the local rings of
 
 $$\operatorname{ZR}_{\mathcal{M}} = \operatorname{ZR}_{\mathcal{X}} \cup (\operatorname{ZR}_{\mathcal{Y}} \setminus \operatorname{cl}_{\mathcal{Y}}(F)).$$
 
-Lean: file L12 of the plan, `Singularity/Valuation/T8NagataPieces.lean`. The Lean proof is in progress.
+Lean: `Singularity.T8Nagata.exists_piece`, with `exists_complementModel_isInClosure_badLocus` and `quasiDominates_complementModel`, in the file `Singularity/Valuation/T8NagataPieces.lean`.
 
 Status: proved here.
 
@@ -550,7 +550,7 @@ In scheme language, $M$ is $X$ glued with $Y \setminus \overline{F}$ along the o
 
 **Theorem 12.15.28 (the compactification theorem of Nagata).** Let $\mathcal{X}$ be a model of $K/k$. Then there is a complete model $\bar{\mathcal{X}}$ with $\mathcal{X} \subseteq \bar{\mathcal{X}}$ and $\mathcal{X} \sqsubseteq \bar{\mathcal{X}}$.
 
-Lean: file L13 of the plan, `Singularity/Valuation/T8NagataMain.lean`, for the statement `Singularity.T8Completion.NagataCompactification k K`. The Lean proof is in progress.
+Lean: `Singularity.T8Nagata.nagataCompactification : Singularity.T8Completion.NagataCompactification k K`, in the file `Singularity/Valuation/T8NagataMain.lean` (tamnd/singularity-lean#938). It has no hypothesis on $k$ or $K$. The same file proves `Singularity.T8Nagata.nagataCompactification_of_glue`, which takes Corollary 2.5 and Proposition 2.8 of Vojta as hypotheses, in the forms of Corollaries 12.15.20 and 12.15.23.
 
 Status: proved here. It is the theorem of Nagata for varieties over a field, in the language of models, and the case of Theorem 4.1 of Vojta over $S = \operatorname{Spec} k$ for integral schemes.
 
@@ -572,7 +572,7 @@ The proof of Vojta starts with a cover of $X$ by dense open affine sets that are
 
 The proof needs no Proj construction, no coherent sheaf, no extension theorem for coherent sheaves and no gluing of schemes. It does not use that $k$ is perfect or algebraically closed, and it does not use the dimension of $K$. A blowup in this section is a finite set of charts $C[I(C)/g]$, and Proposition 12.15.9 shows that it is a model. The separation condition replaces the separatedness of each scheme in the proof of Vojta.
 
-**Remark 12.15.30 (the Lean plan).** The Lean plan of box E9n splits the proof into fourteen files. File L1 is `Singularity/Valuation/T8NagataQdom.lean` (pull request #857), and it proves Lemma 12.15.4 and Corollary 12.15.5. Files L2 to L13 prove the other statements of this section, as their Lean lines say. The last file, L14, removes the hypothesis `NagataCompactificationFour p` from the Lean theorems of Section 12.14, such as `Singularity.T8Bridge.weakPrincipalizationModelBridge_of_nagata`. After L14, the Lean assembly of Target T8 will have the two open kernels K1 and K2 as its only hypotheses. The Lean proof of files L2 to L14 is in progress.
+**Remark 12.15.30 (the Lean proof).** The Lean proof of box E9n has fourteen files. File L1 is `Singularity/Valuation/T8NagataQdom.lean` (pull request #857), and it proves Lemma 12.15.4 and Corollary 12.15.5. Files L2 to L13 are `T8NagataBlowup`, `T8NagataIdealOps`, `T8NagataClosed`, `T8NagataGeneric`, `T8NagataTwist`, `T8NagataExtend`, `T8NagataSeparate`, `T8NagataDeligne`, `T8NagataGlue`, `T8NagataSeparated`, `T8NagataPieces` and `T8NagataMain`, in `Singularity/Valuation/`. They prove the other statements of this section, as their Lean lines say. The last file, L14, is `Singularity/Valuation/T8BridgeNagataFree.lean`. It removes the hypothesis `NagataCompactificationFour p` from the Lean theorems of Section 12.14. For example, `Singularity.T8BridgeNagataFree.weakPrincipalizationModelBridge` replaces `Singularity.T8Bridge.weakPrincipalizationModelBridge_of_nagata`, and `Singularity.T8BridgeNagataFree.completeNormalCompletion` proves `CompleteNormalCompletion`. Files L13 and L14 are tamnd/singularity-lean#938. So the Lean assembly of Target T8 in `Singularity.T8BridgeNagataFree.patchFour_of_kernelsProj_allFields` has the two open kernels K1 and K2 as its only hypotheses. These are the old Lean forms of K1 and K2, which Section 12.9 compares with the kernels of this chapter. The faithful Lean forms are in `Singularity/Valuation/T8KernelsQP.lean` (Section 12.7).
 
 ### Exercises
 
@@ -597,7 +597,7 @@ The proof needs no Proj construction, no coherent sheaf, no extension theorem fo
 - Lemmas 12.15.2, 12.15.4, 12.15.6, 12.15.10, 12.15.11, 12.15.13, 12.15.14, 12.15.16, 12.15.17, 12.15.18, 12.15.21, 12.15.24, 12.15.25 and 12.15.27, Corollaries 12.15.5, 12.15.15, 12.15.20 and 12.15.23, Propositions 12.15.9 and 12.15.22, and Theorems 12.15.19 and 12.15.28 are proved here, given the theorem of Chevalley and the results of [AM69] and [Har] quoted in the proofs.
 - Examples 12.15.12 and 12.15.26 are proved here.
 - Theorem 12.15.28 is a known theorem, due to Nagata. The proof follows the proof of Vojta. The main changes are the model language and the use of the pole lemma in Theorem 12.15.19 in place of projective completions. We do not claim that they are new.
-- In Lean, Lemma 12.15.4 and Corollary 12.15.5 are proved in file L1, `Singularity/Valuation/T8NagataQdom.lean` (pull request #857). Lemma 12.15.6, part 1, and the notions of Definition 12.15.1 were in Lean before. The Lean proof of the other statements, files L2 to L14 of the plan, is in progress. Until it is done, the Lean assembly has `Singularity.T8Completion.NagataCompactification` as a named hypothesis.
+- In Lean, all the statements of this section with a Lean line are proved, with no sorry and no axiom. Lemma 12.15.4 and Corollary 12.15.5 are in file L1, `Singularity/Valuation/T8NagataQdom.lean` (pull request #857). Lemma 12.15.6, part 1, and parts 2, 3 and 5 of Definition 12.15.1 were in Lean before. Theorem 12.15.28 is `Singularity.T8Nagata.nagataCompactification`, with no hypothesis (tamnd/singularity-lean#938). The file `Singularity/Valuation/T8BridgeNagataFree.lean` removes `Singularity.T8Completion.NagataCompactification` as a named hypothesis from the Lean assembly of Target T8.
 
 ### Notes and references
 
