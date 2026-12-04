@@ -161,7 +161,7 @@ If the $\bar u_i$ are divisorial, the $\nu_i$ have the value group $\mathbb{Z}^2
 
 **Definition 12.18.13 ($\mathrm{LU}^{\rm reg}$).** A valuation $\nu$ of $K/k$ has $\mathrm{LU}^{\rm reg}$ if for each normal projective model $M$ there is a projective birational morphism $f \colon W \to M$, with $W$ a normal projective model, such that $c_W(\nu)$ is regular and $f^{-1}(\mathrm{Reg}\, M) \subseteq \mathrm{Reg}\, W$.
 
-Lean: `Singularity.T8FiniteFundamental.RegularPreservingLUOn`, `Singularity.T8FiniteFundamental.RegularPreservingLU` (tamnd/singularity-lean#930). The docstring of `Singularity.T8FiniteFundamental.RegularPreservingLU` says that it is open for each valuation that is not divisorial. This is out of date: Theorem 12.18.43 proves it for each Abhyankar valuation of rank 1, and `Singularity.T8LUReg.regularPreservingLU_of_hasLUIso` (tamnd/singularity-lean#940) gives it from $\mathrm{LU}^{\rm iso}$.
+Lean: `Singularity.T8FiniteFundamental.RegularPreservingLUOn`, `Singularity.T8FiniteFundamental.RegularPreservingLU` (tamnd/singularity-lean#930). The docstring of `Singularity.T8FiniteFundamental.RegularPreservingLU` agrees with this section (tamnd/singularity-lean#959). It says that the property holds for the divisorial valuations, that Theorem 12.18.43 proves it for each Abhyankar valuation of rank 1, and that in Lean it follows for these valuations from the open statement `Singularity.T8LUReg.LUIsoRankOneAbhyankar` by `Singularity.T8LUReg.regularPreservingLU_of_hasLUIso` (tamnd/singularity-lean#940). It is open for the other valuations that are not divisorial.
 
 Status: definition.
 
