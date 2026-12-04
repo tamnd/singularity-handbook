@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.13.5] - 2026-12-04
+
 ### Changed
 
 - Volume 9, Chapter 12 (The patching statement): Section 12.13 (Fields that are not algebraically closed) runs the route of Sections 12.1 and 12.7 over each field. Theorem 12.13.16 shows that $\mathrm{Fund}_4(k)$ gives $\mathrm{T8}(k)$ with a projective regular modification, and Theorem 12.13.17 shows that $\mathrm{K1}(k)$ and $\mathrm{K2}(k)$ give $\mathrm{Fund}_4(k)$, with [Liu, Theorem 8.1.24] in place of [Har, Chapter II, Theorem 7.17]. Corollary 12.13.18 gives Target T8 over all fields from the kernels over all fields, so K5 is not needed on this route, and it cites the Lean theorems of `T8AnyField.lean` (tamnd/singularity-lean#901). Remark 12.13.19 compares with [CP19, Proposition 4.6]. Lemma 12.13.20 and Theorems 12.13.21 to 12.13.23 descend equivariant principalizations, outputs of $\mathrm{Fund}_4$ and choices of K2 along a finite Galois extension. Proposition 12.13.24 descends a quasi-projective regular modification with a Galois action (SGA 1, Exposé V). Proposition 12.13.26 and Example 12.13.27 treat isolated singular points that split. Remark 12.13.28 gives the state of K5.2, and Remark 12.13.29 treats gap G3 with the theorem of Poonen over finite fields. Part 1 of Conjecture 12.13.13 is now K5.1', with the hypothesis $\mathrm{H}_k(X)$, and the proof of Lemma 12.13.8, part 1, now chooses the open set $U$ with an argument. Exercise 9 is the non-split case, and Exercises 10 to 15 are new.
