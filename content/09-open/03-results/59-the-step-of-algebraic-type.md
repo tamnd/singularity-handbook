@@ -32,7 +32,7 @@ The *main case* is the case $E = k(x_1, \dots, x_m, t_1)$ with $m \ge 1$, where 
 
 Status: a definition of this project.
 
-This statement is not in Lean.
+Lean: `Singularity.T5SettingS.SettingS` (tamnd/singularity-lean#886, box G1 of the Lean plan of Target T5). The structure `Singularity.T5SettingS.FullSettingS` adds the residue field, the property M of $E$ and the function fields. In Lean a pCs is indexed by $\mathbb{N}$, as in `Singularity.IsPseudoCauchySeq`.
 
 We do not assume that $\delta$ is finite. Lemma 3.59.2 proves it.
 
@@ -46,7 +46,7 @@ We do not assume that $\delta$ is finite. Lemma 3.59.2 proves it.
 
 Status: a result of this project. The proof is elementary.
 
-This statement is not in Lean.
+Lean: parts 1 and 2 are `Singularity.T5SettingS.SettingS.exists_lt`, `Singularity.T5SettingS.SettingS.exists_bound`, `Singularity.T5SettingS.SettingS.hasFiniteDistance` and `Singularity.T5SettingS.SettingS.bound_iff`, and part 3 is `Singularity.T5SettingS.isPseudoLimit_of_le`, `Singularity.T5SettingS.isPseudoLimit_of_eventually_eq` and `Singularity.T5SettingS.eventually_valuation_sub_eq_of_not_isPseudoLimit` (tamnd/singularity-lean#886, box G1). Lean states the breadth with bounds and does not define the supremum.
 
 *Proof.* (1) Let $c \in E$, and assume that $\nu(t - c) \ge \gamma_\rho$ for all $\rho$. The family $(\gamma_\rho)$ is strictly increasing and $\Lambda$ has no largest element, so $\nu(t - c) > \gamma_\rho$ for all $\rho$. Then $\nu(c - c_\rho) = \nu((c - t) + (t - c_\rho)) = \gamma_\rho$ for all $\rho$, and $c \in E$ is a limit. This contradicts Setting S. So some $\gamma_\rho$ is larger than $\nu(t - c)$, and $\nu(t - c) < \delta$. Since $\gamma_\rho = \nu(t - c_\rho) \in \nu(t - E)$, the family is cofinal.
 
@@ -83,7 +83,7 @@ $$\nu(g(c)) = d\,\nu(t - c) < d\delta \le \nu(g(t)) \quad \text{for each } c \in
 
 Status: a result of this project, with cited input: the density of a field of rank one in its henselization (Theorem 4.2.11, part 3, of this volume, quoted from Engler and Prestel; see also Lemma 3.58.5), the unique extension of the valuation of a henselian field (fact (b) of Section 3.45, from [Kuh-book]), and the theorem of Ostrowski (Volume 3, Theorem 3.1.4, from [Kuh-book]) for part 6. The proof is new in this form, and it is not yet in a journal. Parts 3, 5 and 6 are known facts on limit key polynomials in another language (Remark 3.59.6).
 
-This statement is not in Lean.
+Lean: box G2 of the Lean plan of Target T5 (tamnd/singularity-lean#886). Parts 1 to 5 are proved: `Singularity.T5SettingS.SettingS.not_isPseudoLimit_of_mem_henselization`, `Singularity.T5SettingS.SettingS.isEventuallyConstValue_of_natDegree_lt`, `Singularity.T5SettingS.SettingS.irreducible_mapHenselization`, `Singularity.T5SettingS.SettingS.isPseudoLimit_of_aeval_eq_zero`, `Singularity.T5SettingS.SettingS.finrank_adjoin` and `Singularity.T5SettingS.SettingS.isImmediateOver_adjoin`. The proofs use the roots of the polynomials in place of Lemma 3.59.3. Part 6 is `Singularity.T5SettingS.SettingS.exists_eq_prime_pow`, and it takes the theorem of Ostrowski as the hypothesis `Singularity.T5SettingS.OstrowskiImmediate`, which is open in Lean.
 
 *Proof.* The field $E$ has rank one, so it is dense in $E^h$ by Theorem 4.2.11, part 3. By Lemma 3.45.5, part 4, for each $b \in E^h$ and each real number $\Lambda_0$ there is $c \in E$ with $\nu(b - c) > \Lambda_0$. By Lemma 3.59.2, part 2, $\delta$ is finite.
 
@@ -253,7 +253,7 @@ Put $F' = F(\eta) = E(\eta)(t)$. Then:
 
 Status: a result of this project, with the cited input of Krasner's lemma (fact (c) of Section 3.45, Volume 5, Lemma 4.10.1) and of Theorems 3.47.2 and 3.58.7. The proof is new, and it is not yet in a journal.
 
-This statement is not in Lean.
+Lean: part 4 is box G4 of the Lean plan of Target T5 (tamnd/singularity-lean#921), and it is proved. In Setting S it is `Singularity.T5SettingSMain.SettingS.hasPropertyM_adjoin_root`, which uses box G3 under (K) with $g$ separable, and `Singularity.T5SettingSMain.SettingS.hasPropertyM_adjoin_root_of_mem_henselization`, which asks only that $\eta$ is in $F^h$. In the data of Part T5-R it is `Singularity.T5SettingSMain.hasPropertyM_adjoin_root_secondLevel`, with no extra hypothesis. The equality $E(\eta) = k(x, \eta)$ is `Singularity.T5SettingSMain.adjoin_insert_eq_of_aeval_eq`. The Lean statements do not ask that $P$ is monic. Part 1 is box G3 (`Singularity.T5SettingS.SettingS.mem_henselization_adjoin`, tamnd/singularity-lean#886), and parts 1 and 2 together are box G5 (`Singularity.T5SettingS.SettingS.hasPropertyM_adjoin_root`, tamnd/singularity-lean#898).
 
 *Proof.* (1) The field $F^h$ is henselian, $t \in F^h$, and $\eta \in \Omega$ is separable algebraic over $F^h$, because $g \in F^h[X]$ is separable. The conjugates of $\eta$ over $F^h$ are roots of $g$, and by (K) we have $\nu(t - \eta) > \nu(\eta - \eta')$ for each conjugate $\eta' \ne \eta$. Krasner's lemma with $H = F^h$, $\alpha = \eta$ and $\beta = t$ gives $F^h(\eta) \subseteq F^h(t) = F^h$.
 
@@ -262,6 +262,8 @@ This statement is not in Lean.
 (3) The field $E$ is algebraically closed in $E(t)$. Indeed, let $\beta = a(t)/b(t) \in E(t)$ be algebraic over $E$, with $a, b \in E[X]$ and $b \ne 0$. Then $t$ is a root of $a(X) - \beta\,b(X) \in E(\beta)[X]$. If this polynomial is $0$, then $\beta$ is a quotient of two coefficients of $a$ and $b$, so $\beta \in E$. Otherwise $t$ is algebraic over $E(\beta)$, so over $E$, which is false. Now $\eta$ is algebraic over $E$, and $\eta \notin E$ by Proposition 3.59.4, part 3. So $\eta \notin F$.
 
 (4) $t_1 = P(\eta)$, so $E(\eta) = k(x, t_1, \eta) = k(x, \eta)$. It has the transcendence degree $m + 1$ over $k$, so $\eta$ is transcendental over $k(x)$. As a subfield of $F' \subseteq F^h$ it has rank one, and its residue field is $k$, because $F^h|F$ and $F|E$ are immediate. So $E(\eta)$ is in Setting RF, and Theorem 3.47.2, part 3, gives M($E(\eta)$). $\square$
+
+The Lean proof of part 4 also gets M($k(x, \eta)$) from Theorem 3.47.2, part 3 (`Singularity.T4Final.rationalFieldM_holds`, which rests on Target T1). The Lean form of that theorem asks that $k(x, \eta)/k(x)$ is immediate. So in Setting S the Lean statements ask that $E/k(x)$ is immediate. In the data of Part T5-R, `Singularity.IsRationalSecondLevel` gives this, so there the Lean statement has no extra hypothesis.
 
 The line where H2 stops. Theorem 3.59.14 ends at M($F'$). The step from M($F'$) to M($F$) is Question 3.59.15. Lemma 3.45.8 goes the other way, from $F$ up to $F'$. For a purely inseparable $g = X^q - b$, the root $\eta$ is not in $F^h$, because $F^h|F$ is separable and $\eta \notin F$. Then H2 needs another descent, from the purely inseparable extension $F(\eta)$ to $F$.
 
@@ -446,7 +448,7 @@ This part is heuristic. It records three attempts and the point where each one s
 - It does not prove that the chain of key polynomials of Remark 3.59.6 is finite, and it does not use finiteness.
 - It does not treat valuations of rank more than one, and it does not treat dimension 3 with a value group of rational rank 1 that is not discrete.
 - It does not prove local uniformization or resolution of singularities in characteristic $p$ in dimension 4 or more. That problem is open.
-- In Lean only one case of Corollary 3.59.11 is proved (see the Lean line after it). No other statement of this section is in Lean.
+- In Lean Definition 3.59.1 and Lemma 3.59.2 are stated and proved (box G1), Proposition 3.59.4 is proved in parts 1 to 5 and in part 6 from the theorem of Ostrowski as a hypothesis (box G2), one case of Corollary 3.59.11 is proved, and parts 1, 2 and 4 of Theorem 3.59.14 are proved (see the Lean lines after them).
 
 ### Status
 
@@ -456,7 +458,7 @@ This part is heuristic. It records three attempts and the point where each one s
 - Questions 3.59.15 and 3.59.23 are open.
 - Examples 3.59.18 and 3.59.19 are proved. Their numbers were computed by hand and checked again by a computer program in exact arithmetic.
 - Quoted input, with its source. The density of a field of rank one in its henselization (Theorem 4.2.11, part 3, from Engler and Prestel, Section 2.4; also [Kuh-book] and [KV, proof of Lemma 10.1]): quoted, not checked in the primary source. The unique extension of the valuation of a henselian field (fact (b) of Section 3.45, from [Kuh-book]): quoted, not checked. The theorem of Ostrowski (Volume 3, Theorem 3.1.4, from [Kuh-book]): quoted, not checked. Krasner's lemma (Volume 5, Lemma 4.10.1): proved there. The henselian property of $H$ ([Kuh-book]; Theorem 4.2.7, a theorem of Krull): quoted, not checked. The theory of limit key polynomials ([Vaq07] and the paper of Novacoski and Spivakovsky): quoted, not checked, and used only in Remark 3.59.6. The theorem of Abhyankar for surfaces (Volume 3, Theorem 4.1.4, [Abh56s]): quoted, not checked, and used only in Proposition 3.59.16.
-- The proofs were read inside the project only, by two readers of the project and in a line by line check. An outside expert has not yet read them. In Lean only one case of Corollary 3.59.11 is proved (`Singularity.T5Transcendental.propertyMSecondLevelTranscendental_holds`). No other statement is in Lean, and the map has no nodes for the new statements yet.
+- The proofs were read inside the project only, by two readers of the project and in a line by line check. An outside expert has not yet read them. In Lean one case of Corollary 3.59.11 is proved (`Singularity.T5Transcendental.propertyMSecondLevelTranscendental_holds`). Definition 3.59.1, Lemma 3.59.2 and Proposition 3.59.4 are in Lean as boxes G1 and G2, with the theorem of Ostrowski as a hypothesis in part 6 of Proposition 3.59.4. Parts 1, 2 and 4 of Theorem 3.59.14 are proved in Lean too, as boxes G3, G5 and G4 of the Lean plan of Target T5 (tamnd/singularity-lean#886, #898 and #921). The map has no nodes for the new statements yet.
 
 ### Notes and references
 
