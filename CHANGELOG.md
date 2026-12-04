@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.13.12] - 2026-12-04
+
 ### Added
 
 - Volume 9, Section 7.5: the limit step in rank one (#715, item C21). Lemma 7.5.45 proves by an approximation that a limit key polynomial of a family below a valuation with support $0$ is irreducible over the completion and over the henselization, that the limit values give a valuation of $K[y]/(\varphi)$, that this valuation is the only extension, and that over a defectless henselization with an algebraically closed residue field the index of the value group is the degree. Remark 7.5.46 gives an Artin-Schreier example over the henselization of $k(t^{1/p^\infty})$ in which this index is $1$ and the degree is $p$, so the defectless base is needed. Lemma 7.5.21 has a new part 1, the complete family in case (P), and its limit step uses Lemma 7.5.45 and Corollary 5.12.4, part 1. Proposition 7.5.22 proves that a value group that is not finitely generated gives case (A) through this part 1. So the proof of Theorem 7.5.30 and of `RationalM` no longer uses [Kuh10], [Nar21] or [NN]. The Lean paragraphs of Theorem 7.5.30 and Proposition 7.5.44 now say that box R1 is done and that box L1 is the remaining input, and Sections 7.1, 7.7, 7.9 and 7.12 update their lists of quoted inputs.
