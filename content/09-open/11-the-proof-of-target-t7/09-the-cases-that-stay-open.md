@@ -133,13 +133,15 @@ This statement is not in Lean.
 
 **Problem 11.9.8 (a good ring of $K_0$).** Let $(F, \nu)$ be a wild pair of the Setting with $m \ge 3$, let $S \subseteq \mathcal{O}_\nu$ be finite, and let $L$ and $K_0 = L^q$ be as in Proposition 11.1.6. Show that $K_0$ has a good ring.
 
-Status: open. This statement is not in Lean.
+Status: open. This is the literal reading, the reading (A) of Definition 11.28.1, where each admissible $L$ must work. Given claims of Chapter 7, the weaker reading (E), where we may choose $L$ and which the hypothesis of Proposition 11.8.5 uses, holds (Corollary 11.28.6). The reading (E) gives M($F$) for no new field. This statement is not in Lean.
 
 What is missing. Theorem 11.1.5 gives a regular center of $w$ on an affine model of $L$, and so a regular center of $\nu$ on $K_0$ (Proposition 11.1.6, part 2). A good ring needs more: parameters $x_1, \dots, x_m$ whose values are linearly independent over $\mathbb{Q}$. We do not know how to get them from a regular center. By Proposition 11.8.4, part 2, the problem is the same as M($L$), and $L$ is a wild field of the Setting (Propositions 11.2.6 and 11.8.4, part 1). So the problem is a case of T3($m$), the half on M.
 
 What is known. A good ring of $K_0$ exists when $\Gamma_F$ is finitely generated or $m \le 2$ (Theorem 11.8.8, part 3). It exists when $F$ is tame, with the standing of Theorem 5.1.1, which is a claim by its Status: then $K_0$ is in the Setting by Proposition 11.8.4, part 1, and it is tame by Lemma 11.8.1, part 4, along the tower $K_0 = M_0 \subsetneq \dots \subsetneq M_r = F$, and Theorem 11.12.2, part 1, gives a good ring of $K_0$. With a good ring of $K_0$ and T7$^{\mathrm{M}}$ along the tower, Proposition 11.8.5, part 3, gives M($F$).
 
 The smallest open statement. M($L$) for one wild field $L$ of the Setting with $m = 3$ and $d(L) = 4$, as in Problem 11.9.5.
+
+Section 11.28 studies this problem. The field $L = F(x^{1/q})$ of Chapter 7, with an admissible family $x$ and a large $q$, has HR by Theorem 7.4.19, a claim, and so $K_0 = F^q(x)$ has a good ring (Theorem 11.28.5). This gives the reading (E). The reading (A) is equivalent to the statement that a regular center gives a good ring on each wild field (Theorem 11.28.7), and it stays open. Given the claims and Proposition 11.8.3, M on all wild fields with the rational rank $m$ is equivalent to Problem 11.9.9 for them and to Problem 11.28.9 for all data, on one immediate link of a Frobenius tower (Theorems 11.28.8 and 11.28.10). Problem 11.28.9 is a case of Problem 11.9.9, not of this problem. The smallest open statement above does not change.
 
 ### Problem 2.8.19 outside the cell 3
 
@@ -201,7 +203,7 @@ In the cells 2, 3 and 5 with $\Gamma \cong \mathbb{Z}$ the proofs of Target T7 d
 - Proposition 11.9.2 is proved in this handbook from [KK09, Theorem 1.5].
 - Theorem 11.9.3 is proved in this handbook as bookkeeping. Its part 4 uses Theorem 4.1.3. Its right sides, K2 and K3, are open, so it proves no case of Target T7.
 - Proposition 11.9.4 is conditional on Theorem 5.1.1, a claim. Corollary 11.12.3 replaces it, with the standing of Theorem 5.1.1.
-- Problems 11.9.5, 11.9.6, 11.9.8 and 11.9.9 are open.
+- Problems 11.9.5, 11.9.6, 11.9.8 and 11.9.9 are open. For Problem 11.9.8 this is the literal reading (A) of Definition 11.28.1. Given claims of Chapter 7, its weaker reading (E) holds (Corollary 11.28.6).
 - Remark 11.9.7 reports the status of Problem 11.6.5, which is open for $n \ge 4$.
 - Example 11.9.11 uses Corollary 6.10.17, a claim.
 - Theorem 11.9.3 is in Lean in part: the "if" directions of parts 1, 3 and 4 hold for each $n \ge 4$, parts 3 and 4 with a stronger hypothesis in place of K3 (tamnd/singularity-lean#831, #844). The other statements of this section are not in Lean. Target T7 for $n = 4$, the wild part of the cell 4, (UP$_m$) and T5-R are stated in Lean as propositions, and none of them has a proof there. T9 is stated in Lean and proved there (tamnd/singularity-lean#717). The two Lean forms of Theorem 5.1.1, which give the tame part of the cell 4, are stated too. For each prime $p$ both are proved in Lean, as a result of this project (tamnd/singularity-lean#698, Remark 11.12.5). The case $p = 0$ is proved in Lean too, as a result of this project (tamnd/singularity-lean#744, Volume 9, Section 5.19).
