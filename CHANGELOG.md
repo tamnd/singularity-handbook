@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.13.15] - 2026-12-05
+
 ### Added
 
 - Volume 9, Chapter 9 (The proof of Target T5): Section 9.32 (Frame suprema and the resonance cases of the dominant index question). A frame is a henselian base, an immediate henselian extension and a t-coordinate, and the frame supremum of a class is the supremum of the distances of its elements to the base. Proposition 9.32.3 shows that a t-coordinate in a class is a maximizer, so a class with a t-coordinate has an attained frame supremum. Theorem 9.32.7 decides the resonance line at $-p$ for $A = t_1$. Theorems 9.32.12 and 9.32.13 decide both halves of the first case of Question 3.60.42: $B$ is not in $L$, and the step is henselian rational with the coordinate $\theta_3 + x_1x_2^{-1}B$. Theorem 9.32.19 shows that an immediate purely inseparable extension of the base blocks attainment, by one explicit inequality. Theorem 9.32.21 gives explicit defect steps over $N_2$ whose frame supremum is not attained, in each of the two frames, and Corollary 9.32.22 gives a defect step of neither kind whose number $\mu^*$ is not attained. Corollary 9.32.24 decides (Alt3) with a given partner for classes of degree at most $p$, and Proposition 9.32.25 is Lemma 3.60.25 in every frame. The results come from the p4 research notes and the referee report on them. None is in Lean.
