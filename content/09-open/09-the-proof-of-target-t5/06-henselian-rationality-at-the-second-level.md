@@ -113,7 +113,7 @@ We follow the proof of Proposition 4.5.14, steps (a) to (e), with $N_2$ in the p
 2. $N_1(y) = h(k(y, t_1))$ and $N_2(y) = h(k(y, t_1, t_2))$, and $(y, t_1, t_2)$ are data of Target T5. The fields $N_1(y)$, $N_2(y)$ and $L_s(y)$ have the value group $\Gamma' = \bigoplus_i\mathbb{Z}\nu(y_i)$ and the residue field $k$.
 3. $\operatorname{dist}(t_1, k(y)) = \lambda_1$ and $\operatorname{dist}(t_2, N_1(y)) = \lambda_2$. If the approximation type of $t_2$ over $N_1$ is transcendental and $\lambda_2 < \infty$, then the approximation type of $t_2$ over $N_1(y)$ is transcendental.
 
-Status: a result of this project; the proof in this section has not had an outside reading. It is the proof of Proposition 4.5.14, steps (a) to (e), with a new base.
+Status: a result of this project; the proof in this section has not had an outside reading. It is the proof of Proposition 4.5.14, steps (a) to (e), with a new base. A second reader of the project checked the proof of part 3 again, in the form of pseudo Cauchy sequences, and found no error. Proposition 9.26.5 gives this form and the converse of part 3.
 
 This statement is not in Lean.
 
@@ -138,7 +138,7 @@ Step (f) of Proposition 4.5.14 does not go through. It applies Proposition 4.5.1
 - (B7) holds: $\lambda_1 < \infty$ gives $m \ge 2$ by Lemma 3.57.3, part 2.
 - (B8) holds: all the extensions in the chain are immediate.
 
-So the base $N'_1$ loses (B1) and (B2), and (B4) is open. Theorem 4.2.5, the algebraic maximality of $K_0^h$, has no analogue: by the second item, $N_1$ need not be algebraically maximal. Proposition 4.4.5 gives one example. We do not know whether $N_1$ is algebraically maximal for other choices of $t_1$.
+So the base $N'_1$ loses (B1) and (B2), and (B4) is open. Theorem 4.2.5, the algebraic maximality of $K_0^h$, has no analogue: by the second item, $N_1$ need not be algebraically maximal. Proposition 4.4.5 gives one example. We do not know whether $N_1$ is algebraically maximal for other choices of $t_1$. Section 9.26 shows that the tame descent uses (B1) and (B2) only through the transcendental approximation type of one coordinate (Lemma 9.26.10, Theorem 9.26.11).
 
 This statement is not in Lean.
 
@@ -175,11 +175,11 @@ In Chapter 4 the first kind of step does not occur. A representative in $K_0^h$ 
 
 **Question 9.6.11 (the dominant index at the second level).** Let $\wp(\theta) = g$ be a defect step over $N_2$. Is there $c \in N_2$ such that $g - \wp(c)$ lies in $N_1$, or such that $g - \wp(c) = f_1(t_2)$ with $f_1$ as in Proposition 9.6.10, part 2? Is the same true over each field $L_i$ of the chain of Proposition 9.6.7, with $N_1(y)$ in the place of $N_1$ and a coordinate of $L_i$ over $N_1(y)$ in the place of $t_2$?
 
-Status: open.
+Status: open. Section 9.26 gives partial and conditional answers to the first question (Proposition 9.26.18, Corollary 9.26.20, Theorem 9.26.25).
 
 This statement is not in Lean.
 
-A yes to both questions would not prove T5-HR by itself. Two further steps are open. The first is the tame descent from $L_s(y)$ to $L_s$: Proposition 4.6.2 uses Lemmas 4.5.7 to 4.5.11 over a henselian monomial base, and (B2) enters through Lemma 4.5.3. The second is the purely inseparable part $L/L_s$ of Lemma 9.6.6, which Section 3.60 treats only for one step of a special form.
+A yes to both questions would not prove T5-HR by itself. Two further steps are open. The first is the tame descent from $L_s(y)$ to $L_s$: Proposition 4.6.2 uses Lemmas 4.5.7 to 4.5.11 over a henselian monomial base, and (B2) enters through Lemma 4.5.3. Section 9.26 proves this descent when $L_s(y)$ has a coordinate with the transcendental approximation type over $B(y)$, for a henselian field $B$ with $h(K_0) \subseteq B \subseteq L_s$ (Theorem 9.26.11, Corollaries 9.26.13 and 9.26.14). The second is the purely inseparable part $L/L_s$ of Lemma 9.6.6, which Section 3.60 treats only for one step of a special form.
 
 ### The Frobenius base at the second level
 
