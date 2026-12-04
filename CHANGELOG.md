@@ -6,6 +6,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ### Added
 
+- Volume 9, Section 3.52: a second proof of Theorem 3.52.6 (the perturbation of generators), after the first proof. It follows the Lean proof of tamnd/singularity-lean#932, tamnd/singularity-lean#934 and tamnd/singularity-lean#935 in eleven claims, each with its Lean declarations. Each derivation of $k(\zeta', \zeta)$ over $k(\zeta')$ is zero, by the Hasse derivatives of $k(\zeta)$ and the density of $k(\zeta)$ in its henselization, so the extension is separable, and a conjugate argument over $h_L(k(\zeta'))$ (the rigidity step) puts each $\zeta_j$ in $h_L(k(\zeta'))$. The second proof uses no completion and no Newton iteration, and it uses the bound only on $k(\zeta)$. The Lean line of Theorem 3.52.6 and the Status list are updated.
 - Volume 9, Chapter 9 (The proof of Target T5): Section 9.27 (The derivation test on the gap steps of the FIN chain). The type of a gap step is a function of its base, an abstract mixed configuration, $d/dt_2$ on the gap steps with the jump bound $(p - 1)|d|$ and its sharpness, the exact constant on finite pieces and Lemma R in Hasse-Taylor form, $\Lambda_2 < \delta_2$, the Euler derivations, the level-$q$ dichotomy with the open questions (MS1) and (MS2), and the proof that $F'_q$ is not dense in $F$.
 
 ## [0.13.9] - 2026-12-04
