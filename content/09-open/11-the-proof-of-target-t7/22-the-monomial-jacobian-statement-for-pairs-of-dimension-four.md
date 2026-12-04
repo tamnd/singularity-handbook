@@ -315,7 +315,7 @@ So the new idea that dimension 4 asks for is a surface field that is not generat
 
 This statement is not in Lean.
 
-Status: open in this handbook. Theorem 11.22.11 and Corollaries 11.22.6 and 11.22.12 prove the cases that they state. Proposition 11.22.14 shows that the fields of parts 1 and 3 and the field $F^p(x)$ of part 2 have no admissible system. For the other fields of part 2 this handbook does not decide if they have an admissible system. By Lemma 11.20.2, part 3 is enough for local uniformization of $\nu$, but local uniformization of $\nu$ is already known (Corollary 11.22.6, part 1).
+Status: open in this handbook. Theorem 11.22.11 and Corollaries 11.22.6 and 11.22.12 prove the cases that they state. Proposition 11.22.14 shows that the fields of parts 1 and 3 and the field $F^p(x)$ of part 2 have no admissible system. For the other fields of part 2 this handbook does not decide if they have an admissible system. The dimension-three analogues of the fields of parts 2 and 3, that is, $F^p(x)$, $F^p(z + cx)$ and $F^p(xz)$ for the pairs of $\mathcal{C}(3, k)$, are solved for odd $p$ in Section 11.23 by a surface system (Corollary 11.23.8). The method of Section 11.23 has no dimension-four form here, because it rests on the explicit surface sequence of Section 11.18, and the dimension-four pairs stay open. By Lemma 11.20.2, part 3 is enough for local uniformization of $\nu$, but local uniformization of $\nu$ is already known (Corollary 11.22.6, part 1).
 
 ### Exercises
 

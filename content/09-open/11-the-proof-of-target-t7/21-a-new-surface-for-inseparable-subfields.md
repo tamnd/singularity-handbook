@@ -285,9 +285,9 @@ The element $f = Y$ is a cube in $F$ but not in $M$. Over the surface field $K^3
 
 This statement is not in Lean.
 
-Status: open in this handbook. Theorem 11.21.9 and Corollaries 11.21.10 and 11.21.11 prove the cases that they state. For part 3 the fields $F^p(z + cx)$ with $c \in k$ are pairwise distinct (Exercise 5), so a reduction to finitely many fields fails, and part 4 asks for the weaker reduction up to isomorphism. Part 2 of Problem 11.20.11, the fields that contain no $F^q$, stays open as well. By Lemma 11.20.2, part 3 is enough for local uniformization of $\nu$, but local uniformization of $\nu$ is already known (Corollary 11.20.7, part 1, [CP08], [CP09]).
+Status: open in this handbook. Theorem 11.21.9 and Corollaries 11.21.10 and 11.21.11 prove the cases that they state. For odd $p$, Section 11.23 solves part 3 for the fields $F^p(z + cx)$ and part 2 for the monomial fields it names, by the surface system of Definition 11.23.1 (Corollaries 11.23.8 and 11.23.9). The fields with no generator $xP + Q$, the case $p = 2$ of part 1, and the fields that contain no $F^q$ stay open (Problem 11.23.12). The fields $F^p(z + cx)$ with $c \in k$ are pairwise distinct (Exercise 5), so a reduction to finitely many fields fails, and part 4 asks for the weaker reduction up to isomorphism. Part 2 of Problem 11.20.11, the fields that contain no $F^q$, stays open as well. By Lemma 11.20.2, part 3 is enough for local uniformization of $\nu$, but local uniformization of $\nu$ is already known (Corollary 11.20.7, part 1, [CP08], [CP09]).
 
-For part 3 a proof along the lines of this section needs, for the field $F^p(z + cx)$, a surface field $L'$ with a transversal parameter that is a series in a uniformizer of $L'$, and a surface sequence of $L'$ with bounded parameter values and least values of finite sum. In $\hat K$ the element $z + cx$ is not a series in $y$, because $x = y^2u_1$ is not, so the choice of $s$ above has no direct analogue.
+For part 3 a proof along the lines of this section needs, for the field $F^p(z + cx)$, a surface field $L'$ with a transversal parameter that is a series in a uniformizer of $L'$, and a surface sequence of $L'$ with bounded parameter values and least values of finite sum. In $\hat K$ the element $z + cx$ is not a series in $y$, because $x = y^2u_1$ is not, so the choice of $s$ above has no direct analogue. Section 11.23 answers this for odd $p$: it keeps $s = Y$ as the uniformizer and repairs the gap with a residual series $\Phi$ (Lemma 11.23.5), so that $z + cx$ gives a surface system after all. For the fields $F^p(x + x^py)$ the same obstruction stands, because there is no rational surface system (Problem 11.23.12, part 3).
 
 ### Exercises
 
@@ -299,7 +299,7 @@ For part 3 a proof along the lines of this section needs, for the field $F^p(z +
 
 ### What this section does not prove
 
-- It does not prove $\mathrm{MJ}_{\mathrm{ins}}(F, \nu)$ or $\mathrm{MJ}(F, \nu)$ for any pair of $\mathcal{C}(3, k)$ with $s \ge 1$ and a value group that is not finitely generated. It proves the statement of Definition 11.6.1 for the fields of Theorem 11.21.9 and Corollaries 11.21.10 and 11.21.11. The other fields between $F^q$ and $F$, for example $F^p(z + cx)$, stay open (Problem 11.21.13).
+- It does not prove $\mathrm{MJ}_{\mathrm{ins}}(F, \nu)$ or $\mathrm{MJ}(F, \nu)$ for any pair of $\mathcal{C}(3, k)$ with $s \ge 1$ and a value group that is not finitely generated. It proves the statement of Definition 11.6.1 for the fields of Theorem 11.21.9 and Corollaries 11.21.10 and 11.21.11. The fields $F^p(z + cx)$ with odd $p$ are reached in Section 11.23, and the other fields between $F^q$ and $F$ stay open (Problems 11.21.13 and 11.23.12).
 - It does not treat the field $k(x^2, y^2, z)$ for $p = 2$ and $y^N\psi \notin k[[y^2]]$.
 - So Lemma 11.20.2 and Proposition 11.6.2 give nothing new for these pairs.
 - It gives no new case of local uniformization or of Target T7. For the pairs of Proposition 11.19.11 local uniformization is elementary (Corollary 11.20.7, part 1), and for $n = 3$ it is known [CP08], [CP09].
