@@ -154,7 +154,7 @@ The identities of the example were checked by a computer (Status). The bound $24
 
 This statement is not in Lean.
 
-Status: open in this handbook. Parts 2 and 3 of Problem 11.25.12 also stay open. A solution of part 2 for all the fields of index $p$ would prove $\mathrm{MJ}_{\mathrm{ins}}(F, \nu)$ at the level $q = p$ for these pairs. By Lemma 11.20.2 the full statement would give local uniformization of $\nu$ [Tem13], but this is already known (Corollary 11.20.7, part 1, [CP08], [CP09]).
+Status: open in this handbook. Part 3 is solved by Theorem 11.30.3 for the fields of these pairs with a surface system in dimension four. Parts 2 and 3 of Problem 11.25.12 also stay open. A solution of part 2 for all the fields of index $p$ would prove $\mathrm{MJ}_{\mathrm{ins}}(F, \nu)$ at the level $q = p$ for these pairs. By Lemma 11.20.2 the full statement would give local uniformization of $\nu$ [Tem13], but this is already known (Corollary 11.20.7, part 1, [CP08], [CP09]).
 
 ### Exercises
 
