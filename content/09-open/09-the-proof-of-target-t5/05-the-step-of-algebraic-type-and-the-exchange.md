@@ -491,7 +491,7 @@ such that all the roots $w \ne 0$ of $A$ in $\tilde\Omega$ have the same value. 
 
 Status: a definition of this project.
 
-This statement is not in Lean.
+Lean: `Singularity.T5Isoclinic.IsIsoclinicAdditive` (tamnd/singularity-lean#947). The Lean form gives the polynomial by its exponent $e$ and its coefficients, and it states the slope by the values of the coefficients, as in Lemma 9.5.31, part 1.
 
 The polynomial $A$ is additive: $A(y + z) = A(y) + A(z)$ for all $y, z \in \tilde\Omega$, because $Y \mapsto Y^{p^i}$ is additive in characteristic $p$. Its derivative is the constant $a_0 \ne 0$. So $A$ is separable, and its $q$ roots form a subgroup $W$ of the additive group of $\tilde\Omega$. Each polynomial $X^p + a_0X$ with $a_0 \ne 0$ is isoclinic, because its nonzero roots are the roots of $X^{p-1} + a_0$, and each of them has the value $\nu(a_0)/(p - 1)$. For the same reason $X^q - \pi X$ with $\pi \ne 0$ is isoclinic with the slope $\nu(\pi)/(q - 1)$. In particular the Artin-Schreier polynomial $X^p - X$ is isoclinic with the slope $0$.
 
@@ -503,7 +503,7 @@ The polynomial $A$ is additive: $A(y + z) = A(y) + A(z)$ for all $y, z \in \tild
 
 Status: a result of this project; the proof in this section has not had an outside reading. The proof is elementary, and its only cited input is Lemma 9.5.27.
 
-This statement is not in Lean.
+Lean: `Singularity.T5Isoclinic.IsIsoclinicAdditive.valuation_coeff_zero` and `Singularity.T5Isoclinic.IsIsoclinicAdditive.valuation_coeff_le` (part 1), `Singularity.T5Isoclinic.IsIsoclinicAdditive.slope_lt_valuation_of_isImmediateOver` and `Singularity.T5Isoclinic.IsIsoclinicAdditive.valuation_eval_eq` (tamnd/singularity-lean#947).
 
 *Proof.* (1) Let $W$ be the set of the roots of $A$ in $\tilde\Omega$. The polynomial $A$ is separable and $A(0) = 0$, so $W$ has $q$ elements, $0 \in W$, and $A = \prod_{w \in W}(X - w)$. For $0 \le i < e$, the coefficient $a_i$ of $X^{p^i}$ is, up to the sign, the sum of the products of $q - p^i$ distinct elements of $W$. A product that contains the root $0$ is $0$. A product of $q - p^i$ nonzero roots has the value $(q - p^i)\kappa$. So $\nu(a_i) \ge (q - p^i)\kappa$. For $i = 0$ exactly one product of $q - 1$ distinct elements of $W$ does not contain $0$, namely the product of all nonzero roots. So $a_0$ is this product up to the sign, and $\nu(a_0) = (q - 1)\kappa$. Since $a_0 \ne 0$, the slope $\kappa$ is a real number.
 
@@ -530,7 +530,7 @@ The bound on the coefficients in part 4 holds if $\kappa_n \ge \beta$ for each $
 
 Status: a result of this project; the proof in this section has not had an outside reading. It has the cited input of Lemma 9.5.31, Lemma 9.1.2 and, in part 4, Theorem 9.13.1. It does not use (FIN), and it does not use the relative degree $[A(U_0) : N(U_0)]$ of Lemma 9.7.3, part 3.
 
-This statement is not in Lean.
+Lean: parts 1 to 3 are `Singularity.T5Isoclinic.IsIsoclinicTower.valuation_eq`, `Singularity.T5Isoclinic.IsIsoclinicTower.exists_pow_iff`, `Singularity.T5Isoclinic.IsIsoclinicTower.sum_lt`, `Singularity.T5Isoclinic.IsIsoclinicTower.length_lt` and `Singularity.T5Isoclinic.IsIsoclinicTower.valuation_eq_one` (tamnd/singularity-lean#947). In Lean, part 2 has the hypothesis that the value of $s_0$ is not a $p^N$-th power of a value of the field. Lemma 9.1.2 gives this hypothesis for the data of Target T5, and Lemma 9.1.2 is not in Lean. Part 4 is not in Lean. Its input Theorem 9.13.1 is in Lean.
 
 *Proof.* (1) Fix $n$, and put $L = N(U_{n-1})$. It is a henselian field, and it contains $U_{n-1}$. By induction $s_{n-1} \in U_{n-1}$: this holds for $n = 1$, and $s_n \in U_{n-1}(s_n) = U_n$. So $A_n(s_n) = s_{n-1} \in L$, and $s_n \notin L$ by the definition of a move. The field $L(s_n)$ lies in $F^h$, and $L$ contains $K_0$. Both fields have the value group $\Gamma$ and the residue field $k$, because $F^h$ is immediate over $K_0$. So $L(s_n)/L$ is immediate. Lemma 9.5.31, parts 2 and 3, gives $\nu(s_n) < \kappa_n$ and $\nu(s_{n-1}) = \nu(A_n(s_n)) = q_n\nu(s_n)$. The element $s_r$ is not $0$, because $s_r \notin N(U_{r-1})$. So $\nu(s_r)$ is finite, and by induction $\nu(s_0) = q_1\cdots q_n\,\nu(s_n)$ is finite for each $n$. Thus $s_0 \ne 0$.
 
@@ -594,7 +594,7 @@ So block (a) of box G8 is proved only for the towers of Corollary 9.5.33. Box G8
 - Theorem 9.5.22 is a summary.
 - Corollary 9.5.26 is a result of this project. It is conditional on (SLE$_w$), which is open.
 - Theorem 9.5.28 and Corollary 9.5.29 are results of this project, with no hypothesis beyond the class where the first exchange stops. Their proofs in this section have not had an outside reading.
-- Definition 9.5.30 is a definition of this project. Lemma 9.5.31, Theorem 9.5.32 and Corollary 9.5.33 are results of this project. Their proofs in this section have not had an outside reading. They are not in Lean. Remark 9.5.34 lists open cases.
+- Definition 9.5.30 is a definition of this project. Lemma 9.5.31, Theorem 9.5.32 and Corollary 9.5.33 are results of this project. Their proofs in this section have not had an outside reading. Definition 9.5.30, Lemma 9.5.31 and Theorem 9.5.32, parts 1 to 3, are in Lean (tamnd/singularity-lean#947). Theorem 9.5.32, part 4, and Corollary 9.5.33 are not in Lean. Remark 9.5.34 lists open cases.
 - Corollary 9.5.26 is in Lean, in the form `Singularity.T5Descent.propertyMSecondLevel_of_secondLevelExchange` (tamnd/singularity-lean#823). Lemma 9.5.27, Theorem 9.5.28 and Corollary 9.5.29 are proved in Lean with no hypothesis (`Singularity.T5OneStep.mem_of_krasner_of_isHenselianIn`, `Singularity.T5OneStep.secondLevelExchangeOneStep_holds` and `Singularity.T5OneStep.hasPropertyM_of_oneStepCase_holds`, tamnd/singularity-lean#865). No other statement of this section is in Lean.
 - No outside expert has read this section.
 
