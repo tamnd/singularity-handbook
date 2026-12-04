@@ -81,17 +81,17 @@ Where each hypothesis is used. The hypothesis $F \subseteq C_x$ lets $G$ act on 
 
 Status: a claim with a written proof. An earlier proof had one line by line check inside the project by a reader of the project who did not write it. The proof below derives the lemma from Lemma 3.58.3 and had no check by a second person. We did not compare it with [Kap42].
 
-Lean: as for Lemma 7.3.6, `Singularity.T3PthPowerDistance.exists_valuation_sub_lt` (tamnd/singularity-lean#818). No named hypothesis.
+Lean: as for Lemma 7.3.6, part 2, `Singularity.T3PthPowerDistance.exists_valuation_sub_lt` (tamnd/singularity-lean#818). No named hypothesis.
 
-*Proof.* See Lemma 7.3.6, which gives the full proof. $\square$
+*Proof.* See Lemma 7.3.6, part 2, which gives the full proof. $\square$
 
 **Proposition 6.6.5 (a $p$-basis among the $x_i$ puts $F$ in $C_x$).** Let $(F, \nu)$ be in the Setting, and let $x \in F^m$ have values that are linearly independent over $\mathbb{Q}$. Assume that a subset $B \subseteq \{x_1, \dots, x_m\}$ is a $p$-basis of $\hat F$, with $B = \emptyset$ when $\hat F$ is perfect. Then $\hat F \subseteq C_x$.
 
-Status: a claim with a written proof. An earlier proof had one line by line check inside the project by a reader of the project who did not write it, and the repairs of that check are in the text. Step 3 of the proof below uses Lemma 3.58.4 in place of results of [Kap42], and this form had no check by a second person. No outside expert has read it.
+Status: a claim with a written proof. An earlier proof had one line by line check inside the project by a reader of the project who did not write it, and the repairs of that check are in the text. The proof in Chapter 6 used Lemma 3.58.4 in place of results of [Kap42]. The proof of Proposition 7.3.7 replaces those steps by Lemma 7.3.6, part 1, and this form had no check by a second person. No outside expert has read it.
 
-Lean: as for Proposition 7.3.7, `Singularity.T3PBasisClosure.topologicalClosure_subset_closure_algClosure` (tamnd/singularity-lean#836), with Steps 2 to 4 from tamnd/singularity-lean#818. The conditions of the Setting enter as hypotheses. No named hypothesis.
+Lean: as for Proposition 7.3.7, `Singularity.T3PBasisClosure.topologicalClosure_subset_closure_algClosure` (tamnd/singularity-lean#836). Lean follows the earlier proof of Chapter 6, with Lemma 7.3.6, part 2, and Lemma 3.58.4 from tamnd/singularity-lean#818. The conditions of the Setting enter as hypotheses. No named hypothesis.
 
-*Proof.* See Proposition 7.3.7, which gives the full proof. Remark 7.3.16, item 2, lists the changes to the earlier proof here. $\square$
+*Proof.* See Proposition 7.3.7, which gives the full proof. Remark 7.3.16, items 2 and 7, list the changes to the earlier proof here. $\square$
 
 **Lemma 6.6.6 (a good $x$ when $d = s$).** Let $(F, \nu)$ be in the Setting with $d = s$. Then there is $x \in F^m$ with values that are linearly independent over $\mathbb{Q}$, $p$-independent in $F$, such that $\{x_1, \dots, x_s\}$ is a $p$-basis of $\hat F$.
 
