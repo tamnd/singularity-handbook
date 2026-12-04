@@ -713,7 +713,7 @@ Among the fields $l$ with $l_0 \subseteq l \subseteq A$ and $[l : k]$ finite, ch
 
 The proof gives a little more. The element $T$ is any generator of $K$ over the closure of $K \cap \tilde k$, and the field $l$ can be any finite extension of $k$ in $K \cap \tilde k$ that contains $l_1$, because $N_l$ lies between $N_{l_1}$ and $K$.
 
-With Theorem C, the core of [Tem13, Theorem 3.2.6] has a proof in this handbook for a base with an algebraically closed residue field. Theorem 7.4.13 quotes [Tem13, Theorem 3.2.6] in the language of analytic curves. The passage from Theorem C to the form that Proposition 7.4.15 uses is box C24 of tamnd/singularity-handbook#715, and it belongs to Section 7.4. In the Setting of Definition 7.1.1 the residue field is the algebraically closed field $k$, so the hypothesis of Theorem C on the residue field holds for the bases that come from the Setting.
+With Theorem C, the core of [Tem13, Theorem 3.2.6] has a proof in this handbook for a base with an algebraically closed residue field. Theorem 7.4.13 quotes [Tem13, Theorem 3.2.6] in the language of analytic curves. Theorem 7.4.47 passes from Theorem C to the form that Proposition 7.4.15 uses. In the Setting of Definition 7.1.1 the residue field is the algebraically closed field $k$, so the hypothesis of Theorem C on the residue field holds for the bases that come from the Setting.
 
 ### Exercises
 
@@ -734,7 +734,7 @@ With Theorem C, the core of [Tem13, Theorem 3.2.6] has a proof in this handbook 
 ### What this section does not prove
 
 - It proves [Tem13, Theorem 3.2.3] only for a base with an algebraically closed residue field (Theorem 7.13.36). For a deeply ramified base with another residue field, Temkin's proof also passes through unramified extensions, whose degrees can be divisible by $p$, and the averaging projection of Lemma 7.13.34 does not apply to them. The Setting of Definition 7.1.1 does not need this case.
-- It does not derive Theorem 7.4.13 or Proposition 7.4.15 from Theorem 7.13.36. This is box C24 of tamnd/singularity-handbook#715. Until it is done, Theorem 7.4.13 stays a quoted input of the chapter.
+- It does not derive Proposition 7.4.15 from Theorem 7.13.36. Theorem 7.4.47 does this, and after it Section 7.4 no longer needs the quoted Theorem 7.4.13.
 - Theorem 7.13.29 covers only fields of type 4 over a tame-closed base. It is the only case of [Tem3, Theorem 6.3.1] that the assembly needs. The section does not prove the finiteness statement [Tem3, Corollary 6.3.4], and the assembly does not use it (Step 3 of the proof of Theorem 7.13.36).
 - It does not prove that the group $G$ of Lemma 7.4.39, part 4, is abelian for each tame extension. Theorem 7.4.41 quotes this fact. In the application in Theorem 7.13.35 the field $l$ is a Kummer field, and there the group is abelian by Lemma 7.13.31, part 2.
 - It does not prove Target T3 or the step by a $p$-th root (UP$_m$) for any $m \ge 3$.
