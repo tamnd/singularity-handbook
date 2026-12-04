@@ -175,7 +175,7 @@ In Chapter 4 the first kind of step does not occur. A representative in $K_0^h$ 
 
 **Question 9.6.11 (the dominant index at the second level).** Let $\wp(\theta) = g$ be a defect step over $N_2$. Is there $c \in N_2$ such that $g - \wp(c)$ lies in $N_1$, or such that $g - \wp(c) = f_1(t_2)$ with $f_1$ as in Proposition 9.6.10, part 2? Is the same true over each field $L_i$ of the chain of Proposition 9.6.7, with $N_1(y)$ in the place of $N_1$ and a coordinate of $L_i$ over $N_1(y)$ in the place of $t_2$?
 
-Status: open. Section 9.26 gives partial and conditional answers to the first question (Proposition 9.26.18, Corollary 9.26.20, Theorem 9.26.25).
+Status: answered in the negative. Section 9.26 gives partial and conditional positive answers to the first question (Proposition 9.26.18, Corollary 9.26.20, Theorem 9.26.25). Section 9.28 gives a defect step over $N_2$ of neither kind (Theorem 9.28.23), so the first question has a negative answer. For this step the chain of Proposition 9.6.7 has $n_0 = 1$, and the second question fails at $i = 0$ with the coordinate $t_2$ (Corollary 9.28.25). The step is still henselian rational, $N_2(\theta) = h(k(x, \theta, t_2))$. A widened form of the question that allows a change of the generators is open (Definition 9.28.26 and Theorem 9.28.27).
 
 This statement is not in Lean.
 
@@ -326,7 +326,7 @@ Three remarks place this example. First, the step is purely inseparable, so it l
 ### What this section does not prove
 
 - It does not prove T5-HR in any cell. It proves T5-HR only for the two kinds of defect steps over $N_2$ of Proposition 9.6.10, and it recalls the subfamily of Section 3.60 (Example 9.6.19).
-- It does not prove the dominant index theorem at the second level (Question 9.6.11), the hypotheses (H1) and (H2) of Corollary 9.6.17, or any of the obstructions (O0) to (O4) (Question 9.6.18).
+- It does not prove the dominant index theorem at the second level (Question 9.6.11; Section 9.28 shows that it fails in this form), the hypotheses (H1) and (H2) of Corollary 9.6.17, or any of the obstructions (O0) to (O4) (Question 9.6.18).
 - It does not prove the tame descent at the second level, and it does not treat the purely inseparable part $L/L_s$ beyond Section 3.60.
 - It does not prove that $N_1$ is algebraically maximal or that it is not. Proposition 4.4.5 gives one $t_1$ for which it is not.
 - It does not prove M for the fields between $F$ and $L$, and it does not prove M($F$) in cell 4 (Lemma 9.6.5 and the text after it).
@@ -337,7 +337,7 @@ Three remarks place this example. First, the step is purely inseparable, so it l
 - Lemmas 9.6.1, 9.6.3, 9.6.4, 9.6.6, 9.6.9 and 9.6.12 are elementary, and we do not claim that they are new.
 - Lemma 9.6.5, Propositions 9.6.7, 9.6.10 and 9.6.13 and Corollary 9.6.17 are results of this project. Their proofs in this section have not had an outside reading. Proposition 9.6.10, part 1, has the cited input of Theorem 4.1.2. Corollary 9.6.17 is conditional on (H1) and (H2).
 - Remark 9.6.15 is a principle, not a theorem. Its use in Corollary 4.3.11, parts 3 to 5, was not checked step by step.
-- Questions 9.6.11 and 9.6.18 are open.
+- Question 9.6.11 has a negative answer (Section 9.28, Theorem 9.28.23 and Corollary 9.28.25). Its widened form (Definition 9.28.26) and Question 9.6.18 are open.
 - Example 9.6.19 restates results of Section 3.60.
 - None of these statements is in Lean.
 - No outside expert has read this section.
