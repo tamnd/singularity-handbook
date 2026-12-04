@@ -1,7 +1,7 @@
 ---
 title: The gluing of local patchings and the chain criterion
 nodes: [SG000000C6, SG000000C9]
-sources: [Cut09, Har, ZS2, Ful93, Gow05]
+sources: [Cut09, Har, ZS2, Ful93, Gow05, KK05, Mat]
 status: drafted
 drafted_by: writer
 reviewed_by: []
@@ -201,8 +201,28 @@ Blowups along centers that are regular at their points in $U_2$ keep $U_2$ regul
 3. Problem $(\mathrm{P}_{\tau_1})$ of Section 3.26 for $V_2'$, and toric $\mathrm{RSF}_3$ in general [O]. Sections 3.27 and 3.28 do not prove the general toric case, and the number $\mu$ of bad cones can go up (Counterexample 3.26.24).
 4. A geometric bad chain with $m \ge 1$ on a 4-fold [O]. Section 3.70 discusses it. Example 3.67.6 is a finite space.
 5. The analogue of Theorem 3.67.11 (1) outside the toric case, with the ring $T$ of Remark 3.67.12 (4). Section 3.70 proves it for strong pairs (Theorem 3.70.5) [P]. For admissible pairs that are not strong it is open [O].
-6. $\mathrm{Fund}_4(N_0)$ for finite sets of valuations that are not divisorial [O].
+6. $\mathrm{Fund}_4(N_0)$ for finite sets of valuations that are not divisorial [O]. For one valuation with local uniformization it holds (Remark 3.67.17, part 3(b)). For two or more such valuations it is open.
 7. $\mathrm{Fund}_4$ (Conjecture 3.24.3) [O].
+
+### The existence form of K2 and the cases that are proved
+
+**Remark 3.67.17 (the Lean form of K2, and the cases that are proved).** (1) *The Lean form is a statement of existence.* The named Prop `Singularity.T8FundamentalRoute.KernelTwo` of the Lean project is the kernel K2 of Section 12.1 in the language of models. For each pair of complete normal models $V_0$, $V_1$ it asks for models $V_2$, $V_3$ with the properties `Singularity.T8FundamentalRoute.IsCutkoskyData` and the condition (A$^{\rm w}$). These properties are properties 1, 3 and 4 of Definition 3.67.1 for complete normal $V_2$ and $V_3$, and a form of property 2 that is a little stronger: each valuation with a regular center on $V_0$ has a regular center on $V_2$, that is, $\pi^{-1}(U_0) \subseteq U_2$. They do not ask that $(V_2, V_3)$ comes from Steps 2 and 3 of the proof of Theorem 3.24.13, and they do not ask that the pair is strong. So the Lean K2 says that some admissible pair satisfies (A$^{\rm w}$), and the proof of Proposition 3.67.3 (2) applies to it. Let $W$ satisfy $\mathrm{Fund}_4$, and put $V_2 = V_3 = W$. Each point of $W$ over $U_0$ is the center of a valuation with a regular center on $V_0$ (Lemma 3.67.2), so it is regular, and the stronger form of property 2 holds. The other properties hold as in Proposition 3.67.3 (2). Then $\Phi = \emptyset$, so (A$^{\rm w}$) holds with $\tilde U_2 = U_2$, which is open because a finitely generated algebra over a field is excellent and the regular locus of an excellent ring is open [Mat, Section 32]. So $\mathrm{Fund}_4$ gives the Lean K2. Conversely, box E5 gives $\mathrm{Fund}_4$ from the Lean K2, given Step 5. In Lean these are `Singularity.T8KernelTwoTrivial.kernelTwo_of_fundamentalPair` and `Singularity.T8KernelTwoTrivial.kernelTwo_iff_fundamentalPair` (Remark 12.1.16). So the Lean K2 is not a smaller problem than $\mathrm{Fund}_4$. The handbook K2, Conjecture 12.1.10, asks for more: the principalizations of Steps 2 and 3 can be chosen so that (A$^{\rm w}$) holds. Its gluing form is Problem 3.67.16.
+
+(2) *The chain criterion does not weaken (A$^{\rm w}$).* Theorem 3.67.4 is an equivalence. So "there is no bad chain" is the condition (A$^{\rm w}$) in other words, and a proof of K2 by chains must prove (A$^{\rm w}$) itself. For the pair $V_2 = V_3 = W$ of part 1 the fundamental locus is empty, so there are no chains at all.
+
+(3) *The cases that are proved.* In each case below, $\mathrm{Fund}_4$ or $\mathrm{Fund}_4(N_0)$ holds, or (A$^{\rm w}$) holds for a given pair.
+
+(a) If $N_0$ is finite and each $v \in N_0$ is divisorial, then $\mathrm{Fund}_4(N_0)$ holds (Proposition 3.67.13).
+
+(b) Let $v$ be one valuation of $K/k$ with local uniformization in the plain form of Definition 12.1.3. Then $\mathrm{Fund}_4(\{v\})$ holds. In particular this holds for each Abhyankar valuation $v$, by the theorem of Knaf and Kuhlmann (Volume 5, Theorem 2.2.1, [KK05]). Its hypothesis that the residue field of $v$ is separable over $k$ holds, because $k$ is algebraically closed. *Proof.* The plain form and the affine form are equivalent (Lemma 12.1.4, part 3). Let $\operatorname{Spec} C_0 \subseteq V_0$ and $\operatorname{Spec} C_1 \subseteq V_1$ be affine open sets that contain the centers of $v$. Then $C_0, C_1 \subseteq \mathcal{O}_v$. Let $S$ be a finite set of generators of the $k$-algebras $C_0$ and $C_1$. The affine form gives a finitely generated $k$-algebra $A$ with $S \subseteq A \subseteq \mathcal{O}_v$ and fraction field $K$, such that $A_P$ is regular, where $P = \mathfrak{m}_v \cap A$. Let $a_1, \dots, a_m$ generate $A$, and let $\bar Z \subseteq \mathbb{P}^m_k$ be the closure of the image of $\operatorname{Spec} K$ under the point $(1 : a_1 : \dots : a_m)$. Then $\bar Z$ is projective, and its open set $\bar Z \cap \{x_0 \neq 0\}$ is $\operatorname{Spec} k[a_1, \dots, a_m] = \operatorname{Spec} A$. Let $X'$ be the closure of the image of $\operatorname{Spec} K$ in $V_0 \times V_1 \times \bar Z$, and let $W$ be the normalization of $X'$. Then $W$ is normal and projective, and it dominates $V_0$ and $V_1$. The center $y'$ of $v$ on $X'$ maps to the centers of $v$ on $V_0$, $V_1$ and $\bar Z$, so it lies in the open set $X' \cap (\operatorname{Spec} C_0 \times \operatorname{Spec} C_1 \times \operatorname{Spec} A)$. This open set is $\operatorname{Spec} k[C_0, C_1, A]$, where $k[C_0, C_1, A] \subseteq K$ is the subring generated by $C_0$, $C_1$ and $A$. It is equal to $A$, because $C_0$ and $C_1$ lie in $A$. So $\mathcal{O}_{X', y'} = A_P$, which is regular. A regular local ring is a normal domain, so the normalization does not change $X'$ near $y'$, and the center of $v$ on $W$ has the local ring $A_P$. So it is regular. $\square$ This argument does not glue: for two valuations $v$, $v'$ the chart of the model of $v'$ at the center of $v$ need not lie in the ring $A$ of $v$. So item 6 of the open list stays open for two or more valuations.
+
+(c) If $V_0 = V_1$, then $W = V_0$ satisfies $\mathrm{Fund}_4$, because each $v \in N$ has a regular center on $V_0$. So the pair $V_2 = V_3 = V_0$ is admissible with $\Phi = \emptyset$ (Proposition 3.67.3 (2)).
+
+(d) If $V_1$ is regular, or if $V_0$ is regular, then (A$^{\rm w}$) holds for the pair of Steps 2 and 3 (Remark 12.7.14, parts 2 and 3). These cases do not remove the need for K1, because Steps 2 and 3 use $\mathrm{Princ}_4^{\rm w}$. For example, if $V_1$ is regular, then property 3 asks that $V_3$ is regular and that $\gamma$ is a morphism on all of $V_3$, and Step 3 gets this from $\mathrm{Princ}_4^{\rm w}$ on all of $V_1$.
+
+(e) If no component of $\Phi$ meets $L$, then (A$^{\rm w}$) holds with $\tilde U_2 = U_2 \setminus \Phi$ (Corollary 3.67.5 (2)).
+
+(4) *What stays open.* None of these cases touches Problem 3.67.16 for the pair of Construction 3.24.19, and we do not know whether Problem 3.67.16 is equivalent to $\mathrm{Fund}_4$ (item 1 of the open list).
 
 ### Status
 
@@ -210,7 +230,7 @@ The results are new in research note 125. Before this section was written, resea
 
 The check gave nine fixes, which this section applies. (1) Lemma 3.67.7 holds for each point over the generic point, without the hypothesis that $f$ is an isomorphism near it. (2) Corollary 3.67.8 names $\mathrm{RSF}_3$ as the local input of research note 85, not as a result of note 125. (3) Corollary 3.67.5 has part 3, which covers Proposition 3.26.9, and part 5 describes the forced closure exactly. (4) The proof of Lemma 3.67.10 does not use a cone of the dimension of $\varphi$; note 125 took such a cone, and it need not exist. The same change is in the proof of Theorem 3.67.11 (3). (5) Theorem 3.67.11 (2) describes the star at $F_{13}$ as a blowup only over $\mathrm{Reg}\, V_2$. (6) Remark 1 after Proposition 3.67.9 has an example. (7) A toric pair in the strong model is admissible only if its fan is projective. (8) The proof of Proposition 3.67.3 (3) says why $W_1$ is the blowup of one ideal. (9) The programs and the sources are named.
 
-Theorem 3.67.4 has a Lean proof in its topological form, in the file `Singularity/Scheme/PatchingChains.lean` of the Lean project. The other statements have no Lean proof. An outside expert has not yet read the result. $\mathrm{Fund}_4$ stays open.
+Theorem 3.67.4 has a Lean proof in its topological form, in the file `Singularity/Scheme/PatchingChains.lean` of the Lean project. The two theorems that Remark 3.67.17, part 1, cites have Lean proofs in the file `Singularity/Valuation/T8KernelTwoTrivial.lean` (pull request #900). The other statements have no Lean proof. An outside expert has not yet read the result. $\mathrm{Fund}_4$ stays open.
 
 ### Notes and references
 
