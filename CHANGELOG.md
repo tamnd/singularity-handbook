@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Chapter 9 (The proof of Target T5): Section 9.23 (Hahn embeddings of the completion and the polynomial removal lemma). The henselization, its algebraic closure and the completion of each datum of T5 have valued embeddings over $K_0$ into $k((t^{\mathbb{Q}\Gamma}))$ (Theorem 9.23.1), and the henselization and the completion embed into $k((t^{\Gamma[1/p]}))$ by Kaplansky's uniqueness theorem (Theorem 9.23.3). These embeddings keep every invariant of the chapter (Corollary 9.23.5). An explicit field $h(k(x, c))$ inside $k((t^\Gamma))$ has two maximal immediate extensions that are not isomorphic over it, with a dependent Artin-Schreier defect (Proposition 9.23.8). The results on monomial towers of Sections 9.17 to 9.19 hold in every henselian field with value group $\Gamma$ and residue field $k$ over $K_0$ (Proposition 9.23.9). The henselization embeds into $k((t^\Gamma))$ on cells 1 to 3 (Proposition 9.23.10), and Question 9.23.11 asks about cell 4. Remark 9.23.14 gives a repaired text for Remark 9.19.16(b)(3). For the Test 2 base, a sharpened reduction loop (Proposition 9.23.20) and an analysis of its pushes (Proposition 9.23.25) prove the removal lemma for polynomials of degree at most $6$ in $Y = u_1^{-1}w$ (Theorem 9.23.26). Question 9.23.27 states the remaining case.
+
 ## [0.13.6] - 2026-12-04
 
 ### Added
