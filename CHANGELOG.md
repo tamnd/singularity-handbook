@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Chapter 12 (The proof of Target T8): Section 12.19 (The method form of K2). The Lean form of K2 is proved from $\mathrm{Fund}_4$ by the trivial pair, so the section asks what a form of K2 must say so that the method does the work. It proves that the set $N$ of $\mathrm{Fund}_4$ is quasi-compact (Lemma 12.19.1), defines repairs under controls and the method forms of K2 (Definitions 12.19.2 and 12.19.3), and shows that the W-form collapses to $\mathrm{Fund}_4$ while the S-form gives $\mathrm{Fund}_4$ with K1, follows from K1 and a projective resolution that is an isomorphism over the regular locus, and is not proved by the trivial pair (Theorem 12.19.4 and Proposition 12.19.5). It proves the S-form for toric $V_2$ with a worked example at the point $z$ of Construction 3.24.19 (Proposition 12.19.6), the finite forms from Section 12.18 (Theorems 12.19.7 and 12.19.8), and that $\mathrm{Fund}_4$ is local on the Zariski-Riemann space (Theorem 12.19.11). It states the uniformity lemma (Conjecture 12.19.13) and the core form of K2 (Conjecture 12.19.16), lists the forms that are too optimistic (Remark 12.19.17), and relates the S-form to K6 (Remark 12.19.18). Section 12.9 has a table for Section 12.19 with the Lean work of tamnd/singularity-lean#1015. Short pointers are added after Conjecture 12.1.10, in Remark 3.67.12 and Problem 3.67.16, in Remark 12.18.17 and in Definition 12.17.1 (#736).
+
 ## [0.13.16] - 2026-12-05
 
 ### Changed

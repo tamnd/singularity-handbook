@@ -37,7 +37,7 @@ We use these abbreviations, for a prime $p$ and a field $k$.
 
 Lean: part 2 is `Singularity.T8KernelSix.KernelSix`, part 3 is `Singularity.T8KernelSix.KernelSixAllFields`, and part 4 is `Singularity.T8KernelSix.KernelSixRegularBase`. They are statements only. Part 1 is not in Lean.
 
-Status: definition. Parts 2, 3 and 4 are open for each prime $p$.
+Status: definition. Parts 2, 3 and 4 are open for each prime $p$. Remark 12.19.18 relates K6 to the S-form of K2.
 
 We make four comments on the definition.
 
