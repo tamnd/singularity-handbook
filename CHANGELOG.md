@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Chapter 9 (The proof of Target T5): Section 9.27 (The derivation test on the gap steps of the FIN chain). The type of a gap step is a function of its base, an abstract mixed configuration, $d/dt_2$ on the gap steps with the jump bound $(p - 1)|d|$ and its sharpness, the exact constant on finite pieces and Lemma R in Hasse-Taylor form, $\Lambda_2 < \delta_2$, the Euler derivations, the level-$q$ dichotomy with the open questions (MS1) and (MS2), and the proof that $F'_q$ is not dense in $F$.
+
 ## [0.13.9] - 2026-12-04
 
 ### Added
