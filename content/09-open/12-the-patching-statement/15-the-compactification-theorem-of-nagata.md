@@ -8,7 +8,7 @@ reviewed_by: []
 ---
 ## The compactification theorem of Nagata
 
-Section 12.14 uses the compactification theorem of Nagata once, in Step 3 of the proof of Proposition 12.14.11. The Lean proof of the bridge S5b has the absolute form of the theorem as a named hypothesis, `Singularity.T8Completion.NagataCompactification`. The theorem is known mathematics, so this hypothesis is not a gap in the mathematics. It is a gap in the formal proof, and box E9n of the Lean plan tamnd/singularity-lean#686 removes it. This section gives the proof that the Lean work formalizes. The statement is Theorem 12.15.25: each Zariski model of a function field is a subset of a complete Zariski model.
+Section 12.14 uses the compactification theorem of Nagata once, in Step 3 of the proof of Proposition 12.14.11. The Lean proof of the bridge S5b has the absolute form of the theorem as a named hypothesis, `Singularity.T8Completion.NagataCompactification`. The theorem is known mathematics, so this hypothesis is not a gap in the mathematics. It is a gap in the formal proof, and box E9n of the Lean plan tamnd/singularity-lean#686 removes it. This section gives the proof that the Lean work formalizes. The statement is Theorem 12.15.28: each Zariski model of a function field is a subset of a complete Zariski model.
 
 The theorem has several proofs. Nagata proved it in 1962 and 1963. Deligne gave a proof with blowups, and Conrad wrote it out. Lütkebohmert gave a proof in rigid geometry. Vojta gave a short proof of the general relative form for Noetherian schemes, in P. Vojta, Nagata's embedding theorem, arXiv:0706.1907 (2007). We follow the proof of Vojta. We rewrite each step in the language of Zariski models, because the Lean work uses this language (Definition 12.2.14).
 
@@ -16,14 +16,14 @@ The model language makes the proof shorter. A Zariski model is a finite set of f
 
 ### The idea of the proof
 
-Let $\mathcal{X} = \{A_1, \dots, A_n\}$ be a Zariski model. A single chart is easy to compactify. If $A = k[a_1, \dots, a_r]$, then the closure of $\operatorname{Spec} A$ in $\mathbb{P}^r_k$ under $(1 : a_1 : \dots : a_r)$ is a complete model that contains $A$ as a chart. In model language this is the projective closure $\mathcal{P}(T)$ of the set $T = \{1, a_1, \dots, a_r\}$ (Lemma 12.15.10). The difficulty is to put the charts together. The model $\mathcal{P}(T)$ and the model $\mathcal{X}$ need not glue: their union need not satisfy the separation condition. Example 12.15.11 shows this for the affine plane minus a point. The closure of one chart contracts a curve of $\mathcal{X}$ to a point.
+Let $\mathcal{X} = \{A_1, \dots, A_n\}$ be a Zariski model. A single chart is easy to compactify. If $A = k[a_1, \dots, a_r]$, then the closure of $\operatorname{Spec} A$ in $\mathbb{P}^r_k$ under $(1 : a_1 : \dots : a_r)$ is a complete model that contains $A$ as a chart. In model language this is the projective closure $\mathcal{P}(T)$ of the set $T = \{1, a_1, \dots, a_r\}$ (Lemma 12.15.11). The difficulty is to put the charts together. The model $\mathcal{P}(T)$ and the model $\mathcal{X}$ need not glue: their union need not satisfy the separation condition. Example 12.15.12 shows this for the affine plane minus a point. The closure of one chart contracts a curve of $\mathcal{X}$ to a point.
 
 The proof has four steps.
 
-1. A blowup of $\mathcal{P}(T)$ away from $A$ makes the identity of $K$ a quasi-domination $\mathcal{P}(T)' \dashrightarrow \mathcal{X}$ (Definition 12.15.3). This is the theorem of Deligne (Theorem 12.15.18). Its proof uses two tools: a blowup that separates closed sets (Lemma 12.15.17), and the pole lemma (Lemma 12.15.15). For each chart $A_i$ this gives a complete model $\mathcal{Y}_i$ that contains $A_i$ with its local rings and quasi-dominates $\mathcal{X}$ (Corollary 12.15.19).
-2. Two models that both contain a model $\mathcal{U}$ with its local rings glue after blowups away from $\mathcal{U}$ (Proposition 12.15.21). The glued model contains the valuations with a center on either model.
-3. Let $F_i$ be the set of the valuations with a center on $\mathcal{X}$ but not on $A_i$. Remove the closure of $F_i$ from $\mathcal{Y}_i$ and add $\mathcal{X}$. The result is a model $\mathcal{M}_i$ that contains $\mathcal{X}$ with its local rings (Lemma 12.15.26). If the closures of the $F_i$ have no common point, then each valuation has a center on some $\mathcal{M}_i$.
-4. The closures can meet (Example 12.15.25). A further blowup of each $\mathcal{Y}_i$ separates them (Lemma 12.15.24). Then Step 2 glues the models $\mathcal{M}_i$ into a complete model that contains $\mathcal{X}$ with its local rings. A last union puts the charts of $\mathcal{X}$ in (Corollary 12.15.5).
+1. A blowup of $\mathcal{P}(T)$ away from $A$ makes the identity of $K$ a quasi-domination $\mathcal{P}(T)' \dashrightarrow \mathcal{X}$ (Definition 12.15.3). This is the theorem of Deligne (Theorem 12.15.19). Its proof uses two tools: a blowup that separates closed sets (Lemma 12.15.18), and the pole lemma (Lemma 12.15.16). For each chart $A_i$ this gives a complete model $\mathcal{Y}_i$ that contains $A_i$ with its local rings and quasi-dominates $\mathcal{X}$ (Corollary 12.15.20).
+2. Two models that both contain a model $\mathcal{U}$ with its local rings glue after blowups away from $\mathcal{U}$ (Proposition 12.15.22). The glued model contains the valuations with a center on either model.
+3. Let $F_i$ be the set of the valuations with a center on $\mathcal{X}$ but not on $A_i$. Remove the closure of $F_i$ from $\mathcal{Y}_i$ and add $\mathcal{X}$. The result is a model $\mathcal{M}_i$ that contains $\mathcal{X}$ with its local rings (Lemma 12.15.27). If the closures of the $F_i$ have no common point, then each valuation has a center on some $\mathcal{M}_i$.
+4. The closures can meet (Example 12.15.26). A further blowup of each $\mathcal{Y}_i$ separates them (Lemma 12.15.25). Then Step 2 glues the models $\mathcal{M}_i$ into a complete model that contains $\mathcal{X}$ with its local rings. A last union puts the charts of $\mathcal{X}$ in (Corollary 12.15.5).
 
 ### Conventions
 
@@ -485,3 +485,126 @@ Lean: file L10 of the plan, `Singularity/Valuation/T8NagataGlue.lean`. The Lean 
 Status: proved here.
 
 *Proof.* Induction on $n$. For $n = 1$ take $\mathcal{X} = \mathcal{X}_1$. For $n \ge 2$, the induction hypothesis gives a model $\mathcal{X}'$ with $\mathcal{U} \sqsubseteq \mathcal{X}'$ and $\operatorname{ZR}_{\mathcal{X}'} = \operatorname{ZR}_{\mathcal{X}_1} \cup \dots \cup \operatorname{ZR}_{\mathcal{X}_{n-1}}$. Proposition 12.15.22, applied to $\mathcal{X}'$ and $\mathcal{X}_n$, gives $\mathcal{X}$. $\square$
+
+### Separating the bad loci
+
+Let $\mathcal{X} = \{A_1, \dots, A_n\}$. For each $i$, Corollary 12.15.20 gives a complete model $\mathcal{Y}_i$ with $\{A_i\} \sqsubseteq \mathcal{Y}_i$ and $\mathcal{Y}_i \dashrightarrow \mathcal{X}$. Let $F_i = \beta_{\mathcal{X}}(A_i)$ be the set of the valuations with a center on $\mathcal{X}$ but not on $A_i$. Each valuation with a center on $\mathcal{X}$ contains some $A_i$, so the sets $F_i$ have no common element. We want to remove the closure of $F_i$ from $\mathcal{Y}_i$ and glue the rest with $\mathcal{X}$ (Lemma 12.15.27). The pieces cover all valuations only if the closures $\operatorname{cl}_{\mathcal{Y}_i}(F_i)$ have no common element. This can fail (Example 12.15.26). The next two lemmas repair it with blowups of the $\mathcal{Y}_i$ away from $A_i$.
+
+The first lemma compares two closures of one bad locus. Let $\mathcal{W}$ be a complete model. If the closure of $F$ in $\mathcal{W}$ is small, then a blowup of $\mathcal{Y}$ makes the closure of $F$ in $\mathcal{Y}$ at least as small.
+
+**Lemma 12.15.24 (shrinking a closure).** Let $\mathcal{X}$ be a model, let $A \in \mathcal{X}$, and put $F = \beta_{\mathcal{X}}(A)$. Let $\mathcal{Y}$ be a model with $\{A\} \sqsubseteq \mathcal{Y}$ and $\mathcal{Y} \dashrightarrow \mathcal{X}$, and let $\mathcal{W}$ be a complete model with $\mathcal{W} \dashrightarrow \mathcal{X}$. Then there is an $\{A\}$-admissible ideal sheaf $\mathfrak{a}$ on $\mathcal{Y}$ with
+
+$$\operatorname{cl}_{\operatorname{Bl}_{\mathfrak{a}} \mathcal{Y}}(F) \subseteq \operatorname{cl}_{\mathcal{W}}(F).$$
+
+Lean: file L11 of the plan, `Singularity/Valuation/T8NagataSeparated.lean`. The Lean proof is in progress.
+
+Status: proved here. It is the model form of Lemma 3.2 of Vojta.
+
+*Proof.* Let $\mathcal{U} = J(\mathcal{Y}, \mathcal{X})$. By Lemma 12.15.6, $\mathcal{U} \sqsubseteq \mathcal{Y}$ and $\operatorname{ZR}_{\mathcal{U}} = \operatorname{ZR}_{\mathcal{Y}} \cap \operatorname{ZR}_{\mathcal{X}}$. Also $\{A\} \sqsubseteq \mathcal{U}$: a valuation that contains $A$ has a center on $\mathcal{X}$ and on $\mathcal{Y}$, and $\mathcal{O}_{\mathcal{U},\nu} = \mathcal{O}_{\mathcal{Y},\nu} = A_\nu$. So each $\mathcal{U}$-admissible ideal sheaf is $\{A\}$-admissible.
+
+By Corollary 12.15.15, part 3, applied to $\mathcal{V} = \mathcal{Y}$, there is a finite set $\Phi \subseteq F \cap \operatorname{ZR}_{\mathcal{Y}}$ of nontrivial valuations with $\operatorname{cl}_{\mathcal{Y}}(F) = \operatorname{cl}_{\mathcal{Y}}(\Phi)$, and $\operatorname{cl}_{\mathcal{Y}}(F) \cap \operatorname{ZR}_{\mathcal{X}} = F \cap \operatorname{ZR}_{\mathcal{Y}}$. Here $\Phi \subseteq \operatorname{ZR}_{\mathcal{U}}$, and Lemma 12.15.2, part 3, gives
+
+$$\text{(1)}\quad \operatorname{cl}_{\mathcal{U}}(\Phi) = \operatorname{cl}_{\mathcal{Y}}(F) \cap \operatorname{ZR}_{\mathcal{U}} = F \cap \operatorname{ZR}_{\mathcal{Y}}.$$
+
+By the same corollary, applied to $\mathcal{V} = \mathcal{W}$, there is a finite set $\Phi'$ of nontrivial valuations with $\operatorname{cl}_{\mathcal{W}}(F) = \operatorname{cl}_{\mathcal{W}}(\Phi')$. Let $\mathcal{Z}$ be the complement of $Z(I_{\Phi'}) = \operatorname{cl}_{\mathcal{W}}(F)$ in $\mathcal{W}$ (Lemma 12.15.13). Since $\mathcal{W}$ is complete, a valuation contains a chart of $\mathcal{Z}$ if and only if it lies outside $\operatorname{cl}_{\mathcal{W}}(F)$. By (1), $\operatorname{cl}_{\mathcal{U}}(\Phi) \subseteq F \subseteq \operatorname{cl}_{\mathcal{W}}(F)$, so no valuation in $\operatorname{cl}_{\mathcal{U}}(\Phi)$ contains a chart of $\mathcal{Z}$. Lemma 12.15.18, applied to $\mathcal{U} \sqsubseteq \mathcal{Y}$, $\mathcal{Z}$ and $\Phi$, gives a $\mathcal{U}$-admissible ideal sheaf $\mathfrak{a}$ on $\mathcal{Y}$ such that no valuation in $\operatorname{cl}_{\mathcal{Y}'}(\Phi)$ contains a chart of $\mathcal{Z}$, where $\mathcal{Y}' = \operatorname{Bl}_{\mathfrak{a}} \mathcal{Y}$. So $\operatorname{cl}_{\mathcal{Y}'}(\Phi) \subseteq \operatorname{cl}_{\mathcal{W}}(F)$.
+
+It remains to show $\operatorname{cl}_{\mathcal{Y}'}(F) \subseteq \operatorname{cl}_{\mathcal{Y}'}(\Phi)$. By Proposition 12.15.9, parts 2 and 5, $\operatorname{ZR}_{\mathcal{Y}'} = \operatorname{ZR}_{\mathcal{Y}}$ and $\mathcal{U} \sqsubseteq \mathcal{Y}'$. Each element of $F \cap \operatorname{ZR}_{\mathcal{Y}'}$ lies in $\operatorname{ZR}_{\mathcal{U}}$, and by (1) and Lemma 12.15.2, part 3, it lies in $\operatorname{cl}_{\mathcal{U}}(\Phi) \subseteq \operatorname{cl}_{\mathcal{Y}'}(\Phi)$. Lemma 12.15.2, part 2, gives $\operatorname{cl}_{\mathcal{Y}'}(F) \subseteq \operatorname{cl}_{\mathcal{Y}'}(\Phi)$. $\square$
+
+**Lemma 12.15.25 (the closures have no common point).** Let $\mathcal{X} = \{A_1, \dots, A_n\}$ be a model, and put $F_i = \beta_{\mathcal{X}}(A_i)$. For each $i$ let $\mathcal{Y}_i$ be a complete model with $\{A_i\} \sqsubseteq \mathcal{Y}_i$ and $\mathcal{Y}_i \dashrightarrow \mathcal{X}$. Then for each $i$ there is an $\{A_i\}$-admissible ideal sheaf $\mathfrak{a}_i$ on $\mathcal{Y}_i$ such that, with $\mathcal{Y}_i' = \operatorname{Bl}_{\mathfrak{a}_i} \mathcal{Y}_i$,
+
+$$\bigcap_{i=1}^n \operatorname{cl}_{\mathcal{Y}_i'}(F_i) = \emptyset.$$
+
+Lean: file L11 of the plan, `Singularity/Valuation/T8NagataSeparated.lean`. The Lean proof is in progress.
+
+Status: proved here. It is the model form of Lemma 3.3 of Vojta.
+
+*Proof.* Let $\mathcal{X}^* = J(\mathcal{Y}_1, \dots, \mathcal{Y}_n)$. It is a complete model that dominates each $\mathcal{Y}_i$ (Lemma 12.15.6), so $\mathcal{X}^* \dashrightarrow \mathcal{X}$ by Lemma 12.15.4, part 3. Put $Z_i = \operatorname{cl}_{\mathcal{X}^*}(F_i)$. By Corollary 12.15.15, part 3, there is a finite set $\Phi_i$ of nontrivial valuations with $Z_i = \operatorname{cl}_{\mathcal{X}^*}(\Phi_i)$, and $Z_i \cap \operatorname{ZR}_{\mathcal{X}} = F_i$. Let $I_i = I_{\Phi_i}$ on $\mathcal{X}^*$, so that $Z(I_i) = Z_i$ (Lemma 12.15.13). Let $\Sigma = I_1 + \dots + I_n$. A valuation lies in $Z(\Sigma)$ if and only if it lies in each $Z(I_i)$, so $Z(\Sigma) = Z_1 \cap \dots \cap Z_n$. This set does not meet $\operatorname{ZR}_{\mathcal{X}}$, because $Z(\Sigma) \cap \operatorname{ZR}_{\mathcal{X}} = F_1 \cap \dots \cap F_n = \emptyset$. So $F_i \subseteq Z_i \setminus Z(\Sigma)$.
+
+Let $\mathcal{X}^{**} = \operatorname{Bl}_\Sigma \mathcal{X}^*$. It is complete, it dominates $\mathcal{X}^*$, and so $\mathcal{X}^{**} \dashrightarrow \mathcal{X}$ (Lemma 12.15.4, part 3). By Lemma 12.15.10, part 2, and Lemma 12.15.2, part 2,
+
+$$\bigcap_{i=1}^n \operatorname{cl}_{\mathcal{X}^{**}}(F_i) \subseteq \bigcap_{i=1}^n \operatorname{cl}_{\mathcal{X}^{**}}(Z(I_i) \setminus Z(\Sigma)) = \emptyset.$$
+
+For each $i$, Lemma 12.15.24, applied to $A_i$, $\mathcal{Y}_i$ and $\mathcal{W} = \mathcal{X}^{**}$, gives an $\{A_i\}$-admissible $\mathfrak{a}_i$ with $\operatorname{cl}_{\mathcal{Y}_i'}(F_i) \subseteq \operatorname{cl}_{\mathcal{X}^{**}}(F_i)$. So the intersection of the sets $\operatorname{cl}_{\mathcal{Y}_i'}(F_i)$ is empty. $\square$
+
+In scheme language, $X^*$ is the closure of the diagonal image of the common open set in the product of the $Y_i$. The sets $Z_i$ meet only outside $X$, but they can meet. The blowup along the sum of their ideals makes their strict transforms disjoint, and Lemma 12.15.24 carries this back to each $Y_i$.
+
+**Example 12.15.26 (two closures that meet).** Let $\mathcal{X} = \{A_1, A_2\}$ be the model of Example 12.15.12, with $A_1 = k[x, y, 1/x]$ and $A_2 = k[x, y, 1/y]$. Let $\mathcal{P}^2 = \mathcal{P}(\{1, x, y\}) = \{k[x, y], k[1/x, y/x], k[1/y, x/y]\}$, the projective plane. A valuation with a center on $\mathcal{X}$ contains $k[x, y]$, and $x$ or $y$ is a unit of its local ring, so $k[x, y]_\nu = (A_1)_\nu$ or $k[x, y]_\nu = (A_2)_\nu$. So $\mathcal{X} \sqsubseteq \mathcal{P}^2$. Take $\mathcal{Y}_1 = \mathcal{Y}_2 = \mathcal{P}^2$. Then $\{A_i\} \sqsubseteq \mathcal{Y}_i$ and $\mathcal{Y}_i \dashrightarrow \mathcal{X}$, as in Lemma 12.15.25.
+
+The bad locus $F_1 = \beta_{\mathcal{X}}(A_1)$ is the set of the $\nu$ with $\nu(x) > 0 = \nu(y)$. Its closure in $\mathcal{P}^2$ is the closure of the valuation $\mu_1 = \operatorname{ord}_x$, the set of the valuations whose center lies on the line $x = 0$. In the same way, $\operatorname{cl}_{\mathcal{P}^2}(F_2)$ is the closure of $\mu_2 = \operatorname{ord}_y$. The two lines meet at the origin. The valuation $\nu_0$ of Example 12.15.12 has the center $(x, y)$ on $k[x, y]$, and $P_{\mu_1}(k[x, y]) = (x)$ and $P_{\mu_2}(k[x, y]) = (y)$ lie in $(x, y)$. So $\nu_0$ lies in both closures. It has no center on $\mathcal{X}$. So $\nu_0$ has a center on neither of the pieces $\mathcal{X} \cup (\mathcal{Y}_i \setminus \operatorname{cl}(F_i))$ of Lemma 12.15.27, and their gluing is not complete.
+
+In the proof of Lemma 12.15.25, the model $\mathcal{X}^*$ has the local rings of $\mathcal{P}^2$, the sets $Z_1$ and $Z_2$ are the two lines, and $Z(\Sigma)$ is the origin. Blow up the origin. The blowup $\mathcal{Y}' = \operatorname{Bl}_{(x, y)} \mathcal{P}^2$ has the charts $k[x, y/x]$, $k[y, x/y]$, $k[1/x, y/x]$ and $k[1/y, x/y]$. Each chart contains $y/x$ or $x/y$. Now $\mu_1(y/x) = -1$ and $\mu_2(x/y) = -1$. So no chart of $\mathcal{Y}'$ lies in both $\mathcal{O}_{\mu_1}$ and $\mathcal{O}_{\mu_2}$. By Lemma 12.15.2, part 1, no valuation specializes both $\mu_1$ and $\mu_2$ on $\mathcal{Y}'$, and the two closures are disjoint. For example, $\nu_0$ has the center $(x)$ on $k[x, y/x]$, a point of the exceptional line. The chart $k[x, y/x]$ does not lie in $\mathcal{O}_{\mu_1}$, and $P_{\mu_2}(k[x, y/x]) = (y/x) \not\subseteq (x)$. So $\nu_0$ lies in neither closure.
+
+### The pieces and the theorem
+
+**Lemma 12.15.27 (the pieces).** Let $\mathcal{X}$ be a model, let $A \in \mathcal{X}$, and put $F = \beta_{\mathcal{X}}(A)$. Let $\mathcal{Y}$ be a model with $\{A\} \sqsubseteq \mathcal{Y}$ and $\mathcal{Y} \dashrightarrow \mathcal{X}$. Then there is a model $\mathcal{M}$ with $\mathcal{X} \sqsubseteq \mathcal{M}$ and
+
+$$\operatorname{ZR}_{\mathcal{M}} = \operatorname{ZR}_{\mathcal{X}} \cup (\operatorname{ZR}_{\mathcal{Y}} \setminus \operatorname{cl}_{\mathcal{Y}}(F)).$$
+
+Lean: file L12 of the plan, `Singularity/Valuation/T8NagataPieces.lean`. The Lean proof is in progress.
+
+Status: proved here.
+
+*Proof.* By Corollary 12.15.15, part 3, applied to $\mathcal{V} = \mathcal{Y}$, there is a finite set $\Phi$ of nontrivial valuations with $\operatorname{cl}_{\mathcal{Y}}(F) = \operatorname{cl}_{\mathcal{Y}}(\Phi)$. Let $\mathcal{Y}^\circ$ be the complement of $Z(I_\Phi) = \operatorname{cl}_{\mathcal{Y}}(F)$ in $\mathcal{Y}$ (Lemma 12.15.13). Then $\mathcal{Y}^\circ \sqsubseteq \mathcal{Y}$ and $\operatorname{ZR}_{\mathcal{Y}^\circ} = \operatorname{ZR}_{\mathcal{Y}} \setminus \operatorname{cl}_{\mathcal{Y}}(F)$. By Lemma 12.15.4, part 2, $\mathcal{Y}^\circ \dashrightarrow \mathcal{X}$. We show $\mathcal{X} \dashrightarrow \mathcal{Y}^\circ$. Let $\nu \in \operatorname{ZR}_{\mathcal{X}} \cap \operatorname{ZR}_{\mathcal{Y}^\circ}$. Then $\nu \notin \operatorname{cl}_{\mathcal{Y}}(F)$, so $\nu \notin F$, and $A \subseteq \mathcal{O}_\nu$. So $\mathcal{O}_{\mathcal{X},\nu} = A_\nu = \mathcal{O}_{\mathcal{Y},\nu} = \mathcal{O}_{\mathcal{Y}^\circ,\nu}$, because $\{A\} \sqsubseteq \mathcal{Y}$ and $\mathcal{Y}^\circ \sqsubseteq \mathcal{Y}$. Lemma 12.15.4, part 5, shows that $\mathcal{M} = \mathcal{X} \cup \mathcal{Y}^\circ$ is a model with the stated set $\operatorname{ZR}$ and with $\mathcal{X} \sqsubseteq \mathcal{M}$. $\square$
+
+In scheme language, $M$ is $X$ glued with $Y \setminus \overline{F}$ along the open set where both contain $\operatorname{Spec} A$. The quasi-domination $Y \dashrightarrow X$ is an isomorphism over $\operatorname{Spec} A$, and the closure of $F$ removes the points of $Y$ that lie over $X \setminus \operatorname{Spec} A$.
+
+**Theorem 12.15.28 (the compactification theorem of Nagata).** Let $\mathcal{X}$ be a model of $K/k$. Then there is a complete model $\bar{\mathcal{X}}$ with $\mathcal{X} \subseteq \bar{\mathcal{X}}$ and $\mathcal{X} \sqsubseteq \bar{\mathcal{X}}$.
+
+Lean: file L13 of the plan, `Singularity/Valuation/T8NagataMain.lean`, for the statement `Singularity.T8Completion.NagataCompactification k K`. The Lean proof is in progress.
+
+Status: proved here. It is the theorem of Nagata for varieties over a field, in the language of models, and the case of Theorem 4.1 of Vojta over $S = \operatorname{Spec} k$ for integral schemes.
+
+*Proof.* Let $\mathcal{X} = \{A_1, \dots, A_n\}$ and $F_i = \beta_{\mathcal{X}}(A_i)$.
+
+1. By Corollary 12.15.20, for each $i$ there is a complete model $\mathcal{Y}_i$ with $\{A_i\} \sqsubseteq \mathcal{Y}_i$ and $\mathcal{Y}_i \dashrightarrow \mathcal{X}$.
+2. By Lemma 12.15.25 there are $\{A_i\}$-admissible blowups $\mathcal{Y}_i'$ of $\mathcal{Y}_i$ with $\bigcap_i \operatorname{cl}_{\mathcal{Y}_i'}(F_i) = \emptyset$. Each $\mathcal{Y}_i'$ is complete, $\{A_i\} \sqsubseteq \mathcal{Y}_i'$ (Proposition 12.15.9, part 6), and $\mathcal{Y}_i' \dashrightarrow \mathcal{X}$ (Lemma 12.15.4, part 3).
+3. By Lemma 12.15.27, for each $i$ there is a model $\mathcal{M}_i$ with $\mathcal{X} \sqsubseteq \mathcal{M}_i$ and $\operatorname{ZR}_{\mathcal{M}_i} \supseteq \operatorname{ZR}(K/k) \setminus \operatorname{cl}_{\mathcal{Y}_i'}(F_i)$.
+4. By Corollary 12.15.23, applied to $\mathcal{U} = \mathcal{X}$ and the models $\mathcal{M}_i$, there is a model $\mathcal{M}$ with $\mathcal{X} \sqsubseteq \mathcal{M}$ and $\operatorname{ZR}_{\mathcal{M}} = \bigcup_i \operatorname{ZR}_{\mathcal{M}_i}$. This set contains $\operatorname{ZR}(K/k) \setminus \bigcap_i \operatorname{cl}_{\mathcal{Y}_i'}(F_i) = \operatorname{ZR}(K/k)$. So $\mathcal{M}$ is complete.
+5. By Corollary 12.15.5, $\bar{\mathcal{X}} = \mathcal{X} \cup \mathcal{M}$ is a complete model with $\mathcal{X} \subseteq \bar{\mathcal{X}}$ and $\mathcal{X} \sqsubseteq \bar{\mathcal{X}}$. $\square$
+
+The proof of Vojta starts with a cover of $X$ by dense open affine sets that are quasi-projective (Vojta, Lemma 3.1). In model language the charts $A_i$ are this cover, and each chart is affine and dense, so this step is empty. Vojta proves properness with the valuative criterion. In model language this is step 4: each valuation has a center on some piece.
+
+**Remark 12.15.29 (what each step needs).** The proof uses three facts from outside this section.
+
+1. *Noetherian rings.* Each chart is a finitely generated $k$-algebra, so it is Noetherian, and so is the compositum of two charts. The proof uses two facts on Noetherian rings: an ideal has finitely many minimal primes (Lemma 12.15.14), and an ideal contains a power of its radical (Lemma 12.15.16). These are the only places where finite generation enters, beyond the finiteness of the sets of generators.
+2. *The theorem of Chevalley.* Each prime of a subring of $K$ that contains $k$ is the center of a valuation. Lemmas 12.15.14, 12.15.17 and 12.15.18 and Theorem 12.15.19 use it to turn a prime ideal into a valuation.
+3. *Localization.* Localization commutes with finite intersections, and membership in a submodule is a local property (Lemmas 12.15.13, 12.15.17 and 12.15.18).
+
+The proof needs no Proj construction, no coherent sheaf, no extension theorem for coherent sheaves and no gluing of schemes. It does not use that $k$ is perfect or algebraically closed, and it does not use the dimension of $K$. A blowup in this section is a finite set of charts $C[I(C)/g]$, and Proposition 12.15.9 shows that it is a model. The separation condition replaces the separatedness of each scheme in the proof of Vojta.
+
+**Remark 12.15.30 (the Lean plan).** The Lean plan of box E9n splits the proof into fourteen files. File L1 is `Singularity/Valuation/T8NagataQdom.lean` (pull request #857), and it proves Lemma 12.15.4 and Corollary 12.15.5. Files L2 to L13 prove the other statements of this section, as their Lean lines say. The last file, L14, removes the hypothesis `NagataCompactificationFour p` from the Lean theorems of Section 12.14, such as `Singularity.T8Bridge.weakPrincipalizationModelBridge_of_nagata`. After L14, the Lean assembly of Target T8 will have the two open kernels K1 and K2 as its only hypotheses. The Lean proof of files L2 to L14 is in progress.
+
+### Exercises
+
+1. In Example 12.15.12, show that $\beta_{\mathcal{X}}(A_1) = \operatorname{cl}_{\mathcal{X}}(\{\operatorname{ord}_x\})$ and $\beta_{\mathcal{X}}(A_2) = \operatorname{cl}_{\mathcal{X}}(\{\operatorname{ord}_y\})$. Compute the ideals of denominators $d_{A_2}(1/x)$ and $d_{A_1}(1/y)$ of Corollary 12.15.15, part 1. Show that $\nu_0$ lies in $\operatorname{cl}_{\mathcal{P}(T_1)}(\beta_{\mathcal{X}}(A_1))$. Hint: on $\mathcal{P}(T_1)$, both $\nu_0$ and $\operatorname{ord}_x$ have their centers on the chart $k[x, xy]$.
+2. Let $E = k[x, y]$. For $\mathfrak{a} = (x)$ and $s = y/x^2$, check the hypothesis of Lemma 12.15.16 and find the least $N$ with $\mathfrak{a}^N s \subseteq E$. For $\mathfrak{a} = (x, y)$, show that each $s$ that satisfies the hypothesis lies in $E$, so that $N = 0$. Hint: for the second part, the primes of height 1 of $E$ do not contain $(x, y)$, and [Mat, Theorem 11.5].
+3. Show that the hypothesis of Lemma 12.15.18 is necessary. Let $\nu \in \operatorname{cl}_{\mathcal{U}}(\Phi)$ contain a chart $D \in \mathcal{Z}$. Show that $\nu \in \operatorname{cl}_{\mathcal{X}'}(\Phi)$ for each $\mathcal{U}$-admissible tower $\mathcal{X}'$ over $\mathcal{X}$. Hint: Proposition 12.15.9, part 6, and Lemma 12.15.2, part 3.
+4. Show that Theorem 12.15.19 needs the hypothesis $\mathcal{U} \sqsubseteq \mathcal{Y}$. Let $K = k(t)$, $\mathcal{U} = \mathcal{X} = \{k[t^2, t^3]\}$ and $\mathcal{Y} = \{k[t]\}$. Show that $\mathcal{U}$ is not open in $\mathcal{Y}$, and that no $\mathcal{U}$-admissible tower over $\mathcal{X}$ quasi-dominates $\mathcal{Y}$. Hint: a $\mathcal{U}$-admissible tower keeps the local ring of $k[t^2, t^3]$ at $\operatorname{ord}_t$, and this ring does not contain $t$.
+5. Let $\mathcal{X}_1 = \mathcal{P}^2$ and let $\mathcal{X}_2 = \operatorname{Bl}_{(x, y)} \mathcal{P}^2$, as in Example 12.15.26, and let $\mathcal{U} = \{k[x, y, 1/x], k[x, y, 1/y]\}$. Show that $\mathcal{X}_2 \dashrightarrow \mathcal{X}_1$ and that $\mathcal{X}_1 \dashrightarrow \mathcal{X}_2$ fails. Show that $\mathcal{X}_2$ is a model as in Proposition 12.15.22 for $\mathcal{X}_1$ and $\mathcal{X}_2$. Hint: Lemma 12.15.4, part 1, and the valuation $\nu_0$.
+6. In Lemma 12.15.21, let $\mathcal{N} = \mathcal{P}$. Show that the formula gives $\mathcal{O}_{\mathcal{N}',\nu} = \mathcal{O}_{\mathcal{P}',\nu}$ for each $\nu \in \operatorname{ZR}_{\mathcal{P}}$, so that $\mathcal{N}'$ and $\mathcal{P}'$ have the same local rings. Hint: Lemma 12.15.2, part 4, for $\mathcal{P}'$ over $\mathcal{P}$.
+7. Let $K = k(x, y)$ and $\mathcal{X} = \{k[x, y, 1/x], k[x, y, 1/y], k[x, y, 1/(x + y - 1)]\}$. Show that $\mathcal{X}$ is a model with the same valuations and the same local rings as $\{k[x, y]\}$. Find a complete model that contains $\mathcal{X}$. Hint: the lines $x = 0$, $y = 0$ and $x + y = 1$ have no common point. Use $\mathcal{P}^2$ and Corollary 12.15.5.
+
+### What this section does not prove
+
+- It does not prove the relative form of the theorem of Nagata over a Noetherian base [Stacks, Tag 0F41], and it does not prove the statements of Vojta on schematic density. Section 12.14 derives the relative form for models from Theorem 12.15.28, in the paragraph after the proof of Proposition 12.14.11.
+- It does not prove the theorem of Chevalley (Volume 3, Theorem 1.3.2) or the facts of [AM69] that it quotes.
+- It does not give a projective compactification. A complete variety need not be projective, so Theorem 12.15.28 cannot give one in general.
+- It does not prove the dictionary between models and varieties. It uses Propositions 12.14.3 and 12.14.5 only to read the statements in scheme language.
+
+### Status
+
+- Definitions 12.15.1, 12.15.3, 12.15.7 and 12.15.8 are definitions.
+- Lemmas 12.15.2, 12.15.4, 12.15.6, 12.15.10, 12.15.11, 12.15.13, 12.15.14, 12.15.16, 12.15.17, 12.15.18, 12.15.21, 12.15.24, 12.15.25 and 12.15.27, Corollaries 12.15.5, 12.15.15, 12.15.20 and 12.15.23, Propositions 12.15.9 and 12.15.22, and Theorems 12.15.19 and 12.15.28 are proved here, given the theorem of Chevalley and the results of [AM69] and [Har] quoted in the proofs.
+- Examples 12.15.12 and 12.15.26 are proved here.
+- Theorem 12.15.28 is a known theorem, due to Nagata. The proof follows the proof of Vojta. The main changes are the model language and the use of the pole lemma in Theorem 12.15.19 in place of projective completions. We do not claim that they are new.
+- In Lean, Lemma 12.15.4 and Corollary 12.15.5 are proved in file L1, `Singularity/Valuation/T8NagataQdom.lean` (pull request #857). Lemma 12.15.6, part 1, and the notions of Definition 12.15.1 were in Lean before. The Lean proof of the other statements, files L2 to L14 of the plan, is in progress. Until it is done, the Lean assembly has `Singularity.T8Completion.NagataCompactification` as a named hypothesis.
+
+### Notes and references
+
+The compactification theorem is due to Nagata, Imbedding of an abstract variety in a complete variety, J. Math. Kyoto Univ. 2 (1962), and A generalization of the imbedding problem of an abstract variety in a complete variety, J. Math. Kyoto Univ. 3 (1963). Deligne wrote notes with a proof by blowups, and B. Conrad wrote them out in Deligne's notes on Nagata compactifications, J. Ramanujan Math. Soc. 22 (2007). W. Lütkebohmert gave a proof in rigid geometry, On compactification of schemes, Manuscripta Math. 80 (1993). We follow P. Vojta, Nagata's embedding theorem, arXiv:0706.1907 (2007), which is based on the notes of Deligne. These sources are not in the list of sources of the handbook. We refer to Vojta by the numbers of his statements, for example (Vojta, Theorem 2.4). The models of Zariski are sets of local rings [ZS2, Chapter VI, Section 17].
+
+- [AM69] M. F. Atiyah and I. G. Macdonald, Introduction to Commutative Algebra (1969). Used: Corollary 3.4 (localization commutes with finite intersections), Proposition 3.8 (a local property), Proposition 3.11 (the primes of a localization), Theorem 7.13 and Proposition 4.6 (finitely many minimal primes), Proposition 7.14 (an ideal contains a power of its radical).
+- [Har] R. Hartshorne, Algebraic Geometry (1977). Used: Chapter II, Exercise 7.12 (strict transforms after a blowup along a sum), for Lemma 12.15.10, and Lemma 5.3 (sections with poles), for comparison with Lemma 12.15.16.
+- [Mat] H. Matsumura, Commutative Ring Theory (1986). Used: Theorem 11.5 (a normal Noetherian domain is the intersection of its localizations at the primes of height 1), in Exercise 2.
+- [Stacks] The Stacks project. Used: Tag 0F41 (the compactification theorem of Nagata, relative form), for comparison.
+- [ZS2] O. Zariski and P. Samuel, Commutative Algebra II. Used: Chapter VI, Section 17 (models as sets of local rings), for comparison.
