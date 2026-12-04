@@ -310,7 +310,7 @@ We do not compute the finite set $\Lambda_1$ of this example. Lemma 7.3.1 says o
 
 Status: a claim with a written proof. This is Theorem 6.8.3, without the claim on M($F$), which is Corollary 7.3.14 here. The proof of Theorem 6.8.3 had one line by line check inside the project by a reader of the project who did not write it, and no false step was found. This text had no check by a second person. HR($F$) here does not depend on Theorem 3.47.2. No outside expert has read it.
 
-Lean: for the wild fields, the named hypothesis `Singularity.T3Assembly.HRSmall p r` (on `main`, tamnd/singularity-lean#720). Lean states $d \le m$ as the negation of `Singularity.T3Assembly.IsAnalyticCompletion p r V`. The statement is not proved in Lean.
+Lean: for the wild fields, the named hypothesis `Singularity.T3Assembly.HRSmall p r` (on `main`, tamnd/singularity-lean#720). Lean states $d \le m$ as the negation of `Singularity.T3Assembly.IsAnalyticCompletion p r V`. A later module proves the theorem in another setting: `Singularity.T3CaseDAtMostM.caseDAtMostM` (tamnd/singularity-lean#882). It gives $x$ with $F \subseteq C_x$ and $t$ such that the family has the HR property of the definition `IsHRFamily`. The choice of $x$ is `exists_good_x` (Lemmas 7.3.9 and 7.3.10 with Proposition 7.3.7), `forall_mem_fieldClosure_of_good_family` applies Proposition 7.3.7, and `isHRFamily_of_forall_mem` applies Theorem 7.3.4. It has no named hypothesis. The Setting enters as ordinary hypotheses on a field $\Omega$: $\Omega$ is complete and algebraically closed, its values lie in $\mathbb{Q}\Gamma_F$, and its residue field is $k$. These are the facts (F3) and (F6) of Section 7.2. The named hypothesis `HRSmall` uses a valuation subring $V$ and an algebraic $\Omega$. A bridge from the setting of `caseDAtMostM` to that of `HRSmall` is not in Lean, so `HRSmall` is not yet discharged.
 
 This theorem is part 1 of Theorem 7.1.3. It holds in the tame case $s = m$ too.
 
@@ -322,7 +322,7 @@ The proof uses $d \le m$ only in Lemma 7.3.9, to find enough room for independen
 
 Status: a claim with a written proof. This is Theorem 6.6.7. Its proof had one line by line check inside the project, in its form in Section 6.6, by a reader of the project who did not write it. This text had no check by a second person. No outside expert has read it.
 
-This statement is not in Lean.
+Lean: `Singularity.T3NoInseparableDefect.noInseparableDefect` (tamnd/singularity-lean#908), from Theorem 7.3.12 in the form `caseDAtMostM`. The last claim, for a perfect $\hat F$, is `perfectCompletion`. The bound $s \le m$ of Lemma 3.55.6, part 1, is `card_le_of_isIndependentModP` and `card_le_rank_of_isIndependentModP`. No named hypothesis. The Setting enters as in Theorem 7.3.12.
 
 *Proof.* By Lemma 3.55.6, part 1, $s \le m$, so $d = s \le m$. Lemma 7.3.10, part 2, gives $x$ with the extra property on the classes, and the proof of Theorem 7.3.12 applies to this $x$. If $\hat F$ is perfect, then $d = 0$, and $s \le d$ by Lemma 7.2.3, part 3, so $s = 0$. $\square$
 
@@ -392,7 +392,7 @@ This statement is not in Lean.
 - The text of this section, Examples 7.3.2, 7.3.5, 7.3.8 and 7.3.11, Remark 7.3.16 and the exercises are new and had no check by a second person.
 - We found no false step in the proofs of Chapter 6 that this section restates. Remark 7.3.16 lists the points where this text adds steps or separates dependences.
 - M($F$) in Corollary 7.3.14 depends on Proposition 3.50.7, Theorem 3.47.2 in case (a) and Lemma 3.45.8.
-- No outside expert has read this section. Lean proves only the step in the value group of Lemma 7.3.9 (on `main`). In the Lean assembly on `main` (tamnd/singularity-lean#720), Theorem 7.3.12 is a named hypothesis, and Corollary 7.3.14 is proved from named hypotheses. Section 7.9 describes it.
+- No outside expert has read this section. Lean proves only the step in the value group of Lemma 7.3.9 (on `main`). In the Lean assembly on `main` (tamnd/singularity-lean#720), Theorem 7.3.12 is a named hypothesis, and Corollary 7.3.14 is proved from named hypotheses. Section 7.9 describes it. Later Lean work proves Theorem 7.3.12 (tamnd/singularity-lean#882) and Corollary 7.3.13 (tamnd/singularity-lean#908), with no named hypothesis, for a complete algebraically closed $\Omega$. The bridge to the named hypothesis `HRSmall` of the assembly is not in Lean.
 
 ### Notes and references
 

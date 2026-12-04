@@ -105,7 +105,7 @@ The map $\varphi$ can be taken to be a map $\varphi_\delta$ of Theorem 6.11.5 fo
 
 Status: a claim with a written proof, checked by one referee. From A7, Theorem A7.5. It extends Lemma 6.11.9, part 3, slot by slot, with the same proof. For $r = 1$ it is that lemma. No outside expert has read it.
 
-This statement is not in Lean.
+Lean: `Singularity.T3PolynomialLine.exists_algEquiv_slots` (tamnd/singularity-lean#855) gives parts 1 to 3 for the slots of a $p$-basis. Step 1 of the proof, the $p$-basis, is `Singularity.T3RationalComplete.IsPBasisFamily.exists_adjoin_eq` (tamnd/singularity-lean#883). No named hypothesis. This is part of box D9 of tamnd/singularity-lean#673.
 
 *Proof.* Step 1: a $p$-basis through the $c_i$. Let $\xi'$ be a finite $p$-basis of $\mathbb{G}$. Put $K_0 = \mathbb{G}^p(c_1, \dots, c_r)$. While $K_j \ne \mathbb{G}$, some member of $\xi'$ is not in $K_j$, since $\mathbb{G} = \mathbb{G}^p(\xi')$. Adjoin it to get $K_{j+1}$. Each adjunction has degree exactly $p$. Indeed, let $e \notin K$ with $e^p \in K$. The minimal polynomial of $e$ over $K$ divides $X^p - e^p = (X - e)^p$, so it is $(X - e)^d$ with $d \le p$, and its constant term $\pm e^d$ lies in $K$. If $d < p$, choose integers $u, v$ with $ud + vp = 1$; then $e = (e^d)^u(e^p)^v \in K$, which is false. So exactly $n + 1 - r$ members of $\xi'$ are adjoined. Together with $c_1, \dots, c_r$ they give $n + 1$ elements $\xi = (\xi_0, \dots, \xi_n)$ with $\mathbb{G} = \mathbb{G}^p(\xi)$. The $p^{n+1}$ monomials $\xi^\beta$ with $\beta < p$ span $\mathbb{G}$ over $\mathbb{G}^p$, and the dimension is $p^{n+1}$, so they form a basis, and $\xi$ is a $p$-basis.
 
@@ -124,7 +124,7 @@ Along a fixed coordinate system the equations $\varphi_\delta(c_i) = c'_i$ are n
 
 Status: a claim with a written proof, checked by one referee. From A7, Corollary A7.6, with the referee's fix in part 3: the fact that $[\mathbb{G} : \mathbb{E}'] = p$ already makes the derivations that kill $\mathbb{E}'$ a line. No outside expert has read it.
 
-This statement is not in Lean.
+Lean: part 1 is `Singularity.T3RationalComplete.IsPBasisFamily.exists_adjoin_compl_eq` and `Singularity.T3RationalComplete.exists_adjoin_compl_eq_of_finrank_eq` (tamnd/singularity-lean#883). Part 2 is `Singularity.T3PolynomialLine.exists_polynomial_algEquiv` (tamnd/singularity-lean#855). Part 3 for the ring $k[\zeta]$ is in the module `T3MinorDerivation` (tamnd/singularity-lean#854), and the claim $D'(A) \subseteq A$ for $A = k[[\zeta]]$ is `Singularity.T3PowerSeriesLine.minorDerivation_mem_powerSeriesRing` (tamnd/singularity-lean#904). Part 4 is `Singularity.T3PolynomialLine.exists_conj_line` for the ring $k[\zeta]$ (tamnd/singularity-lean#883) and `Singularity.T3PowerSeriesLine.exists_conj_powerSeries_line` for $k[[\zeta]]$ (tamnd/singularity-lean#904). No named hypothesis.
 
 *Proof.* (1) We have $[\mathbb{E} : \mathbb{G}^p] = p^{m+1}/p = p^m$. Choose $c_1 \in \mathbb{E} \setminus \mathbb{G}^p$, then $c_2 \in \mathbb{E} \setminus \mathbb{G}^p(c_1)$, and so on. Each step has degree $p$, as in Step 1 of the proof of Proposition 7.11.3. After $m$ steps the degree is $p^m$, so $\mathbb{E} = \mathbb{G}^p(c_1, \dots, c_m)$, and the $c_i$ are $p$-independent.
 
@@ -147,7 +147,7 @@ Also, in the setting of Proposition 7.11.4:
 
 Status: a claim with a written proof, checked by one referee. From A7, Corollary A7.7. No outside expert has read it.
 
-This statement is not in Lean.
+Lean: the equivalence of statements 1 and 2 is `Singularity.T3LineIdeal.forall_isPrincipalFor_iff` (tamnd/singularity-lean#909). The closure claim is `Singularity.T3PolynomialLine.approxSubfield_adjoin_eq`, and the claim on $\mathcal{A}$ is `isDescentElement_map_iff` with `IsRationalCoordinateSystem.map_algEquiv` (tamnd/singularity-lean#883). The rationality claim is `Singularity.T3PolynomialLine.isRationalCompleteField_map_iff` (tamnd/singularity-lean#855). No named hypothesis. Statement 1 itself is the conjecture (J$_m$), Conjecture 7.10.37, and it is not proved in Lean or on paper.
 
 *Proof.* From 2 to 1. Let $\ell = \operatorname{Der}_{\mathbb{E}}(\mathbb{G})$, and take $\varphi$ and $\mathbb{E}'$ as in Proposition 7.11.4, part 2. By part 2 of the theorem, some positive system $\omega$ and some $D' \ne 0$ in the line $\ell'$ of $\mathbb{E}'$ make $J_{k[[\omega]]}(D')$ principal. Put $\psi = \varphi^{-1}$ and $D = \psi D'\varphi \in \ell$. As in Proposition 7.11.4, part 4, $\psi(\omega)$ is a positive system with ring $\psi(k[[\omega]])$. Also $D(\psi(\omega_l)) = \psi(D'(\omega_l))$, and the slots keep their roles. So $J_{\psi(k[[\omega]])}(D) = \psi(J_{k[[\omega]]}(D'))$, which is principal, since $\psi$ is a ring isomorphism. From 1 to 2 is clear.
 
@@ -172,7 +172,7 @@ In this part $\mathbb{G}$ is rational of rational rank $m$ of the analytic regim
 
 Status: a claim with a written proof, checked by one referee. From A1, Lemma A1.1. Parts 1 and 2 restate Lemma 6.7.1 and Lemma 7.7.6, part 5. No outside expert has read it.
 
-This statement is not in Lean.
+Lean: for $J$, the consequence of part 3 that $J_A(fD)$ is principal if and only if $J_A(D)$ is principal is `Singularity.T3LineIdeal.isPrincipal_lineIdeal_smul_iff` (tamnd/singularity-lean#909). No named hypothesis. The rest of the lemma is not in Lean in this form.
 
 *Proof.* Part 1 and $\kappa \in \mathbb{E}$ are Lemma 6.7.1, parts 3 and 4, with $L = \mathbb{G}$ and $K = \mathbb{E}$. For $D(\kappa) = 0$ we compute $D^{p+1}(h)$ in two ways. First, $D^{p+1}(h) = D(\kappa D(h)) = D(\kappa)D(h) + \kappa D^2(h)$. Second, $D^{p+1}(h) = D^p(D(h)) = \kappa D^2(h)$. So $D(\kappa)D = 0$, and $D(\kappa) = 0$. In part 3 each generator is multiplied by $f$. For part 4, $[\mathbb{G} : \mathbb{G}^p] = p^2$, so $[\mathbb{E} : \mathbb{G}^p] = p$, and $[\mathbb{G}^p(s) : \mathbb{G}^p] = p$ by (P5). $\square$
 
@@ -200,7 +200,7 @@ So $J$ is principal for $(\ell, \zeta)$ if and only if it is principal for $(\va
 
 Status: a claim with a written proof, checked by one referee. From A1, Lemma A1.3. Part 1 is the argument of Proposition 7.11.4, part 4. No outside expert has read it.
 
-This statement is not in Lean.
+Lean: the second claim of part 1, $k[[\varphi\zeta]] = \varphi(k[[\zeta]])$, is `Singularity.T3PowerSeriesEmbedding.map_powerSeriesRing` (tamnd/singularity-lean#894). The equation of $J$ in part 3 and the last claim are `Singularity.T3LineIdeal.isPrincipal_lineIdeal_conj_iff` (tamnd/singularity-lean#909). No named hypothesis. Part 2 is not in Lean.
 
 *Proof.* Part 1 is proved as Proposition 7.11.4, part 4, with $\psi$ replaced by $\varphi$. For part 2, $\varphi(\mathbb{G}^p) = \mathbb{G}^p$, and degrees do not change. For part 3, $D^\varphi$ is a derivation that kills $\varphi(\mathbb{E})$. It sends $\varphi(X_i)$ to $\varphi(D(X_i))$ and $\varphi(T)$ to $\varphi(D(T))$. So the generators of the new module are the images under $\varphi$ of the old generators. $\square$
 
@@ -1884,7 +1884,7 @@ Questions 7.11.79 and 7.11.89 are smaller open questions on the fields of Sectio
 - Theorem 7.11.27 was checked by two referees. Each other statement with a proof is a claim with a written proof, checked by one referee. Where the referee asked for a fix, the fix is applied, and the status line says so.
 - The written proof of Lemma 7.11.44 completes the outline of the referee, and it had no second check.
 - The status line of a statement names its dependence on the readings (G1) to (G4), on Theorem 3.47.2, on Theorem 3.48.7 or on Section 3.50, when there is one. Example 7.11.104 assumes that a completion is of the analytic regime, and its status line says that nobody has checked this.
-- No outside expert has read this section. No statement of this section is in Lean.
+- No outside expert has read this section. Later Lean work, box D9 of tamnd/singularity-lean#673, proves Propositions 7.11.3 and 7.11.4, Theorem 7.11.5 without statement 1 itself, and parts of Lemmas 7.11.6 and 7.11.8 (tamnd/singularity-lean#855, tamnd/singularity-lean#883, tamnd/singularity-lean#894, tamnd/singularity-lean#904, tamnd/singularity-lean#909). No named hypothesis is used. Statement 1 of Theorem 7.11.5 is (J$_m$), and it is not in Lean. No other statement of this section is in Lean.
 
 ### Notes and references
 
