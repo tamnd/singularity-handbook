@@ -76,7 +76,7 @@ We collect three facts on $p$-th powers. They are used many times below.
 
 Status: elementary. The proof is written out here, and the project does not claim the result as its own. Part 2 is Lemma 6.10.5. No second person has checked this text of the proof.
 
-Lean: in the module `T3CompletionDegree` (tamnd/singularity-lean#709, on `main`), for a valued field with values in the nonnegative real numbers and a valuation that is not trivial. Part 1 is `Singularity.T3CompletionDegree.isClosed_pthPowers` and `Singularity.T3CompletionDegree.completeSpace_pthPowers`. Part 2 is `Singularity.T3CompletionDegree.span_image_eq_top`, in the form of a span: if a finite set spans $E$ over $E^p$, then its image spans $N$ over $N^p$. Part 3 is not in this module.
+Lean: in the module `T3CompletionDegree` (tamnd/singularity-lean#709, on `main`), for a valued field with values in the nonnegative real numbers and a valuation that is not trivial. Part 1 is `Singularity.T3CompletionDegree.isClosed_pthPowers` and `Singularity.T3CompletionDegree.completeSpace_pthPowers`. Part 2 is `Singularity.T3CompletionDegree.span_image_eq_top`, in the form of a span: if a finite set spans $E$ over $E^p$, then its image spans $N$ over $N^p$. Part 3 is `isPBasis_of_maximal`, `exists_isPBasis_subset` and `pDegree_eq_pow_card_iff` in the same namespace, in the module `T3CompletionPBasis` (tamnd/singularity-lean#734). That module also proves part 2 for the $p$-monomials (`span_pMonomial_image_eq_top`). No named hypothesis.
 
 *Proof.* (1) The Frobenius map $\varphi(a) = a^p$ is an injective ring map of $N$ onto $N^p$, and $\nu(\varphi(a)) = p\nu(a)$. Let $(a_n^p)$ be a Cauchy sequence in $N^p$. Then $\nu(a_n - a_{n'}) = \nu(a_n^p - a_{n'}^p)/p$, so $(a_n)$ is a Cauchy sequence in $N$. It has a limit $a$, and $a_n^p \to a^p \in N^p$. So $N^p$ is complete. Let $y \in N$ be a limit of a sequence in $N^p$. This sequence is a Cauchy sequence, so it has a limit in $N^p$, and limits in $N$ are unique. So $y \in N^p$, and $N^p$ is closed.
 
@@ -94,7 +94,7 @@ Lean: in the module `T3CompletionDegree` (tamnd/singularity-lean#709, on `main`)
 
 Status: elementary. The proof is written out here, and the project does not claim the result as its own. Part 2 holds what was the first paragraph of the earlier proof of Lemma 6.8.1 in Chapter 6.
 
-Lean: only the bound of parts 1 and 2, for the completion `UniformSpace.Completion F` of Mathlib: if $[F : F^p]$ is finite, then $[\hat F : \hat F^p]$ is finite and $[\hat F : \hat F^p] \le [F : F^p]$ (`Singularity.T3CompletionDegree.pDegree_completion_le`). For $[F : F^p] = p^{m+1}$ this is the bound $d \le m + 1$ (`Singularity.T3CompletionDegree.pDegree_completion_le_of_isAnalyticRegime`). Both are on `main` (tamnd/singularity-lean#709). The number of elements of $z$, the claim on the maximal $p$-independent subfamilies, and part 3 are not in Lean.
+Lean: the lemma in full, for the completion `UniformSpace.Completion F` of Mathlib. The bound of parts 1 and 2 is on `main` (tamnd/singularity-lean#709): if $[F : F^p]$ is finite, then $[\hat F : \hat F^p]$ is finite and $[\hat F : \hat F^p] \le [F : F^p]$ (`Singularity.T3CompletionDegree.pDegree_completion_le`). For $[F : F^p] = p^{m+1}$ this is the bound $d \le m + 1$ (`Singularity.T3CompletionDegree.pDegree_completion_le_of_isAnalyticRegime`). The rest is in the module `T3CompletionPBasis` (tamnd/singularity-lean#734), in the same namespace. Parts 1 and 2 are `pBasis_completion`: $\hat F = \hat F^p(z)$, a maximal subfamily of $z$ that is $p$-independent in $\hat F$ is a $p$-basis of $\hat F$, and $[\hat F : \hat F^p] = p^{|z|}$ if and only if $z$ is $p$-independent in $\hat F$. The number of elements of $z$ is `card_pBasis_eq_of_isAnalyticRegime`. Part 3 is `pow_card_le_pDegree_completion`, `card_le_of_pDegree_completion_eq` and `exists_pDegree_completion_eq_pow`, with $\Gamma_{\hat F} = \Gamma_F$ from `valueGroup_completion`. Part 2 as a family $c_1, \dots, c_d$ in $F$ is `Singularity.T3PBasisChoice.exists_completion_family` (tamnd/singularity-lean#843). No named hypothesis.
 
 The idea. The $p$-basis of $F$ still generates $\hat F$ over $\hat F^p$, because the field that it generates is closed. So $d \le m + 1$. Some of the monomials may become dependent over the larger field $\hat F^p$, so $d$ can be smaller. On the other side, the values of $\hat F$ modulo the values of $\hat F^p$ give a lower bound.
 
@@ -162,7 +162,7 @@ Since $m_0^p \in M^p$, we get $\operatorname{dist}(c, M^p) \ge \nu(c - y^p) - C_
 
 Status: a claim with a written proof. In its form in Chapter 6 the proof was read line by line by one reader of the project, not its writer, who found no false step. No outside expert has read it.
 
-This statement is not in Lean.
+Lean: `Singularity.T3PDegreeAtMostM.not_linearIndependent_of_mem_closure` (tamnd/singularity-lean#789), in a stronger form: it needs only $u \notin M$, not that $u$ lies in none of the fields $M^{1/p^n}$. No named hypothesis.
 
 *Proof.* The $n$-th power of the Frobenius map is an isomorphism of $M^{1/p^n}$ onto $M$, and it multiplies the values by $p^n$. So $M^{1/p^n}$ is complete, as in Lemma 7.2.2, part 1, and it is closed in $P$. So $D_n = \operatorname{dist}(u, M^{1/p^n})$ is a real number, since $u \notin M^{1/p^n}$. The sequence $(D_n)$ is increasing, not necessarily strictly, and $D_n \to \infty$, because $u$ lies in the closure of the union of the fields $M^{1/p^n}$.
 
@@ -180,7 +180,7 @@ So for each $B$ there are $c \in M$ and $y \in N$ with this property. If $b$ wer
 
 Status: a claim with a written proof. In its form in Chapter 6 the proof was read line by line by one reader of the project, not its writer, who found no false step. No outside expert has read it.
 
-This statement is not in Lean.
+Lean: `Singularity.T3PDegreeAtMostM.finiteDimensional_and_pDegree_le` (tamnd/singularity-lean#789). Cases 1 and 2 of the proof are `pDegree_adjoinClosure_le`. An induction on finite sets, `exists_le_of_finset`, replaces Zorn's lemma. No named hypothesis.
 
 The idea. Take a maximal complete field $M^*$ between $M$ and $N$ with the $p$-degree at most $p^e$. If $M^* \ne N$, add one element $u$ of $N$. If $u$ is a $p$-power root of an element of $M^*$, the $p$-degree does not change. If not, Lemma 7.2.8 says that the old $p$-basis loses one degree, and $u$ adds at most one. In both cases we get a larger field in the family.
 
@@ -206,7 +206,7 @@ The next result is a form in characteristic $p$ of the theorem of Ax, Sen and Ta
 
 Status: a known fact, with a proof here. In its form in Chapter 6 the proof was read line by line by one reader of the project, not its writer, who found no false step.
 
-This statement is not in Lean.
+Lean: `Singularity.T3AxSenTate.exists_valuation_sub_le_two_mul` (tamnd/singularity-lean#800). No named hypothesis.
 
 The idea. In characteristic $0$ we would take the average $\frac1n\operatorname{Tr}(\alpha)$ of the conjugates. In characteristic $p$ we cannot divide by $n$. Instead we use $\operatorname{Tr}(c\alpha)$ for an element $c$ of trace $1$. A perfect field has such elements with a value as close to $0$ as we like, because we can take $p$-th roots.
 
@@ -220,7 +220,7 @@ Each embedding $\sigma$ is the restriction of an element of $\operatorname{Aut}(
 
 Status: a claim with a written proof. It is a version of the theorem of Ax, Sen and Tate for characteristic $p$. In its form in Chapter 6 the proof was read line by line by one reader of the project, not its writer, who found no false step. Step 1 now shows that the image is closed. That argument is new in this text, and no second person has checked it. No outside expert has read it.
 
-This statement is not in Lean.
+Lean: `Singularity.T3AxSenTate.subset_closure_rootSet` (tamnd/singularity-lean#800), for a subfield $H$ of a complete algebraically closed field that is henselian in the form of the definition `IsHenselianIn`: conjugates over $H$ have the same value. The lemma `isConjRoot_of_isConjRoot` replaces Step 1 and its infinite Galois theory. No named hypothesis.
 
 The idea. Each automorphism of $\tilde K$ over $M$ extends to the closure $C$, and it fixes $H$ pointwise (Step 1). So an element $\alpha \in \tilde K$ near $u \in H$ is moved only a little by these automorphisms. Lemma 7.2.10 then gives an element of $M^{1/p^\infty}$ near $\alpha$ (Step 2).
 
@@ -238,7 +238,7 @@ $$[\hat H : \hat H^p] \le [\hat M : \hat M^p] \le [M : M^p] \le p^m.$$
 
 Status: a claim with a written proof. In its form in Chapter 6 the proof was read line by line by one reader of the project, not its writer, who found no false step. The line that shows that $\nu$ is not trivial on $K$ was not part of that check, and no second person has checked it. No outside expert has read it.
 
-This statement is not in Lean.
+Lean: `Singularity.T3ClosurePDegree.finiteDimensional_and_pDegree_closure_le` (tamnd/singularity-lean#811). The fact (F2) for a closed subfield is `isHenselianIn_of_isClosed`, Lemma 6.2.1 for subfields is `pDegree_eq_of_relfinrank_ne_zero`, and the line that shows that $\nu$ is not trivial on $M$ is `exists_mem_of_subset_closure_rootSet`. No named hypothesis.
 
 *Proof.* The valuation is not trivial on $K$. Indeed, otherwise it is trivial on $\tilde K$, because $\tilde K$ is algebraic over $K$ (Exercise 5). Then $\tilde K$ is closed in $\Omega_H$ (Exercise 5), so $C = \tilde K$, and the valuation of $H \subseteq C$ is trivial. This is false. So $M \supseteq K$ has rank one, and so have all fields below.
 
@@ -250,7 +250,7 @@ By Proposition 7.2.11, $H \subseteq P$, so $\hat H \subseteq P$. Also $M \subset
 
 Status: a claim with a written proof. In its form in Chapter 6 the proof was read line by line by one reader of the project, not its writer, and the repair from that reading is kept here. No outside expert has read it.
 
-This statement is not in Lean.
+Lean: `Singularity.T3ClosurePDegree.finiteDimensional_and_pDegree_closure_le_of_subset` (tamnd/singularity-lean#811). It applies Theorem 7.2.12 to the closure of $F$, which is henselian, and not to the henselization $F^h$. No named hypothesis.
 
 *Proof.* Let $H = F^h$. It is algebraic over $F$, and $C_z$ is algebraically closed, so $H \subseteq C_z$. Let $\bar H$ be the algebraic closure of $H$ in $\Omega$, and let $\Omega_H$ be the closure of $\bar H$ in $\Omega$. Then $\Omega_H$ is complete, and $\bar H$ is dense in it, so $\Omega_H$ is a completion of an algebraic closure of $H$. The field $\widetilde{k(z)}$ is algebraic over $k(z) \subseteq H$, so it lies in $\bar H$. So it is the algebraic closure of $k(z)$ in $\Omega_H$, and its closure in $\Omega_H$ is $C_z$. The field $F$ is dense in $H$, so the closure of $H$ is $\hat F$. The field $k$ is algebraically closed, so it is perfect. Theorem 7.2.12 with this $\Omega_H$ gives $[\hat F : \hat F^p] \le p^m$. $\square$
 
@@ -302,7 +302,7 @@ So in the open case $d = m + 1$ we have a strong tool: each transcendence basis 
 
 Status: a claim with a written proof. In their form in Chapter 6, parts 1 and 2 were read line by line by one reader of the project, not their writer. The proof of HR($F$) in part 1 is direct here (Remark 7.2.17). That proof and part 3 are new in this text, and no second person has checked them. The claim M($F$) rests on the quoted Proposition 3.50.7. No outside expert has read it.
 
-Lean: parts 1 and 3 are in the module `T3RationalGenerators` (tamnd/singularity-lean#866). Part 1, HR($F$), is `Singularity.T3RationalGenerators.hasRationalHenselianSubfield_of_isHenselianGeneratingFamily`, with no named hypothesis. The claim M($F$) of part 1 is `hasPropertyM_of_isHenselianGeneratingFamily`, with the named hypothesis `RationalM`. Part 3 is `exists_isHenselianGeneratingFamily` and `hasRationalHenselianSubfield_iff`. Part 2 is tamnd/singularity-lean#847.
+Lean: parts 1 and 3 are in the module `T3RationalGenerators` (tamnd/singularity-lean#866). Part 1, HR($F$), is `Singularity.T3RationalGenerators.hasRationalHenselianSubfield_of_isHenselianGeneratingFamily`, with no named hypothesis. The claim M($F$) of part 1 is `hasPropertyM_of_isHenselianGeneratingFamily`, with the named hypothesis `RationalM`. Part 3 is `exists_isHenselianGeneratingFamily` and `hasRationalHenselianSubfield_iff`. Part 2 is `Singularity.T3RationalHenselian.hasRationalHenselianSubfield_of_le_henselization` (tamnd/singularity-lean#847), with no named hypothesis.
 
 *Proof.* (1) By Theorem 7.2.15, $(\zeta, \nu)$ is analytically bounded. Let $C$ be a bound. The hypothesis says that $F^h$ is a henselization of $k(\zeta)$, so we can take $L = F^h$ in Section 3.52. The field $F$ is dense in $F^h$. By (F5) there are $\zeta'_i \in F$ with $\nu(\zeta'_i - \zeta_i) > C_i$ for each $i$. Since $C_i \ge \nu(\zeta_i)$, we get $\nu(\zeta'_i) = \nu(\zeta_i)$. Theorem 3.52.6 shows that $\zeta'$ is algebraically independent over $k$ and $h_{F^h}(k(\zeta')) = F^h$. Put $t = \zeta'_0$ and $x_i = \zeta'_i$ for $1 \le i \le m$. Then $x, t \in F$, the values $\nu(x_i) = \nu(\zeta_i)$ are linearly independent over $\mathbb{Q}$, and $F^h$ is a henselization of $k(x, t)$ that contains $F$. So $k(x, t) \subseteq F \subseteq k(x, t)^h$, with the inclusion of $F$ in $F^h$ as the embedding. This is HR($F$). Proposition 3.50.7 gives M($F$).
 
@@ -332,7 +332,7 @@ Under these conditions both HR($F$) and M($F$) hold.
 
 Status: a claim with a written proof. In its form in Chapter 6 the proof was read line by line by one reader of the project, not its writer, who found items 1 to 4 correct. The proof of item 5 is corrected here (Remark 7.2.19), and no second person has checked the corrected proof. The step from item 1 to item 2 and the last claim are Theorem 7.3.12 (Theorem 6.8.3), and Section 7.3 proves them. No outside expert has read it.
 
-This statement is not in Lean.
+Lean: only the first step of the proof that items 1 and 5 are equivalent, `Singularity.T3CompletionDegree.pDegree_completion_eq_iff_linearIndependent` (tamnd/singularity-lean#736): $[\hat F : \hat F^p] = [F : F^p]$ if and only if a basis of $F$ over $F^p$ stays linearly independent over $\hat F^p$. The form for $[F : F^p] = p^{m+1}$ is `isAnalyticRegime_completion_iff`. No named hypothesis. Items 2 to 4, the step of item 5 that uses the criterion of MacLane, and the last claim are not joined in Lean.
 
 Here "separable" is meant in the sense of MacLane for extensions that need not be algebraic: $\hat F | F$ is separable if $\hat F$ and $F^{1/p}$ are linearly disjoint over $F$ inside a common field. The criterion of MacLane says that this is the same as the separability of each finitely generated subextension [Mat, Section 26].
 
@@ -354,7 +354,7 @@ The five conditions show that $d \le m$ is a "smallness" condition from several 
 
 Status: elementary. The proof had no check by a second person.
 
-This statement is not in Lean.
+Lean: `Singularity.T3CompletionDegree.exists_pDegree_completion_eq_pow_le_of_mem` (tamnd/singularity-lean#736). No named hypothesis.
 
 The converse is false. A field with $d \le m$ can have $F \cap \hat F^p = F^p$. Then the inseparability of $\hat F | F$ is not seen by single elements of $F$, only by the linear relations between them.
 
@@ -442,7 +442,7 @@ This statement is not in Lean.
 - These parts are new in this text and had no check by a second person: the proof of Lemma 7.2.1, part 2, without Lemma 5.1.2; Lemma 7.2.2 in this form; the closed image in Step 1 of the proof of Proposition 7.2.11; the direct proof of HR($F$) in Corollary 7.2.16, part 1, and Remark 7.2.17; the corrected proof of item 5 of Corollary 7.2.18 and Remark 7.2.19; the formula of Example 7.2.5; the claim on $\Lambda_0$ and $\Lambda_1$ in Example 7.2.22; the exercises.
 - This section closes three gaps of the earlier proofs in Chapter 6. The earlier proof of item 5 of Corollary 6.8.14 applied the Frobenius map of $\hat F$ to $F^{1/p}$, which is not inside $\hat F$ (Remark 7.2.19). The earlier proof of HR($F$) in Corollary 6.8.13, part 1, went through M($F$), and so through Theorem 3.47.2, with no need (Remark 7.2.17). Step 1 of the earlier proof of Proposition 6.8.8 used the restriction isomorphism for a Galois extension that may be infinite, but did not show that the image is closed (proof of Proposition 7.2.11). No statement of Chapter 6 changes because of them.
 - M($F$) in Corollaries 7.2.16 and 7.2.18 depends on Proposition 3.50.7, Theorem 3.47.2 in case (a) and Lemma 3.45.8.
-- No outside expert has read this section. Part 1 of Lemma 7.2.1 is in Lean (tamnd/singularity-lean#720). Parts 1 and 2 of Lemma 7.2.2, the bound of Lemma 7.2.3 and Lemma 7.2.7 are in Lean in the module `T3CompletionDegree` (tamnd/singularity-lean#709). All are on `main`. Section 7.9 describes them. Later Lean work proves more. Theorem 7.2.15 for $d = m + 1$ is in Lean (tamnd/singularity-lean#866, tamnd/singularity-lean#870, tamnd/singularity-lean#889), but the direction "bounded implies $d = m + 1$" and Proposition 7.2.14 are not. Corollary 7.2.16, parts 1 and 3, is in Lean (tamnd/singularity-lean#866). The fact (F2) for a closed subfield of a complete algebraically closed field, and Lemma 3.52.1, part 1, are `Singularity.T3HenselComplete.henselianLocalRing_of_isClosed`, `isHenselianIn_of_isClosed` and `henselization_le_of_isClosed` (tamnd/singularity-lean#892). Corollary 7.2.18 is not in Lean.
+- No outside expert has read this section. Part 1 of Lemma 7.2.1 is in Lean (tamnd/singularity-lean#720). Parts 1 and 2 of Lemma 7.2.2, the bound of Lemma 7.2.3 and Lemma 7.2.7 are in Lean in the module `T3CompletionDegree` (tamnd/singularity-lean#709). All are on `main`. Section 7.9 describes them. Later Lean work proves more. Lemma 7.2.2, part 3, and Lemma 7.2.3 in full are in Lean (tamnd/singularity-lean#734). Lemmas 7.2.8 and 7.2.10, Theorems 7.2.9 and 7.2.12, Proposition 7.2.11 and Corollary 7.2.13 are in Lean with no named hypothesis (tamnd/singularity-lean#789, tamnd/singularity-lean#800, tamnd/singularity-lean#811). Theorem 7.2.15 for $d = m + 1$ is in Lean (tamnd/singularity-lean#866, tamnd/singularity-lean#870, tamnd/singularity-lean#889), but the direction "bounded implies $d = m + 1$" and Proposition 7.2.14 are not. Corollary 7.2.16, parts 1 and 3, is in Lean (tamnd/singularity-lean#866), and part 2 is in Lean (tamnd/singularity-lean#847). The fact (F2) for a closed subfield of a complete algebraically closed field, and Lemma 3.52.1, part 1, are `Singularity.T3HenselComplete.henselianLocalRing_of_isClosed`, `isHenselianIn_of_isClosed` and `henselization_le_of_isClosed` (tamnd/singularity-lean#892). Remark 7.2.20 and the first step of the proof of items 1 and 5 of Corollary 7.2.18 are in Lean (tamnd/singularity-lean#736). The rest of Corollary 7.2.18 is not joined in Lean.
 
 ### Notes and references
 

@@ -137,7 +137,7 @@ Fix a regular system of parameters $(x, y)$. Then $c_x, c_y \in R$, not both $0$
 
 Status: a claim with a written proof. This is Lemma 6.13.2, with the status given there, including the repaired step on the field of fractions in part 4. The proof below is written again for this section, with no check by a second person.
 
-This statement is not in Lean.
+Lean: only parts over the field $\mathbb{F}$ with $[\mathbb{F} : \mathbb{F}^p] = p^2$, in the module `T3StepRankOneDerivation` (tamnd/singularity-lean#747). Part 2 over the field is `Singularity.T3StepRankOne.exists_eq_mul_of_apply_eq_zero`: the derivations that kill $c$ form a line. Part 3 is `apply_eq_zero_iff_mem`. The first step of part 4, that $D^p$ is a derivation, is `derivation_pow_char_apply_mul` and `powChar`. Part 5 is `apply_eq_zero_of_pow_eq_mul`, and parts 4 and 5 over the field are `exists_pow_eq_mul`. No named hypothesis. Part 1, the claims on the ring $R$ in parts 2 and 4, and parts 6 to 8 are not in Lean.
 
 The idea. In a factorial ring a line of derivations has a generator with coprime coefficients, and it is unique up to a unit. Case (R) means that the generator does not vanish at the closed point. Case (N) means that it vanishes there, but its linear part is not nilpotent. Since $E^p$ is again in the line, $L^p$ is a multiple of $L$, and this forces $L$ to be semisimple.
 
@@ -171,7 +171,7 @@ The two cases do not cover everything. For $p \ge 5$ and $c = \eta^2 + \xi^3$, t
 
 Status: a claim with a written proof. This is Theorem 6.13.3, with the status given there. The proof below is written again for this section, with no check by a second person.
 
-This statement is not in Lean.
+Lean: only the algebra of the two normal forms, over the field $\mathbb{F}$ with $[\mathbb{F} : \mathbb{F}^p] = p^2$. The last claim of part 1 is `Singularity.T3StepRankOne.isGoodElement_of_derivation_coordinate` (tamnd/singularity-lean#747). The other steps are in the module `T3StepRankOneNormalForm` (tamnd/singularity-lean#750), in the same namespace. For part 1, `exists_apply_eq_zero_of_isUnit` constructs $y$, and `inv_smul_pow_eq_zero` and `exists_mem_pthPowerAdjoin_of_isUnit` give $E'^p = 0$ and $\mathbb{F}^p(y) = \mathbb{F}^p(c)$. For part 2, `apply_eq_zero_of_pow_mul_eq_one` gives $E(\gamma) = 0$, `smul_pow_eq_self` gives $(\gamma E)^p = \gamma E$, `apply_pow_mul_pow_eq_zero` gives $\gamma E(M) = 0$, `gradingProj_sub_mem` gives the classes of $y_1, y_2$ in $\mathfrak{m}/\mathfrak{m}^2$, and `isGoodElement_iff_monomial` gives that $c$ is good if and only if $M$ is good. No named hypothesis. The regular systems of parameters, the unit $\gamma$ and part 3 are not in Lean.
 
 The idea. In case (R) we normalize $E$ so that it sends $x$ to $1$. Then $E^p = 0$, and a truncated Taylor formula produces a second coordinate $y$ that $E$ kills. In case (N) we rescale $E$ by a unit $\gamma$ that $E$ kills, so that $(\gamma E)^p = \gamma E$. An operator with this identity splits into eigenspaces with eigenvalues in $\mathbb{F}_p$, and explicit projectors produce eigencoordinates.
 
@@ -521,7 +521,7 @@ Exercise 6 shows why the proof of Theorem 7.7.7, part 1, needs $E'^p = 0$, and w
 - Lemmas 7.7.5, 7.7.6, 7.7.11, 7.7.12 and 7.7.13 and Theorems 7.7.7, 7.7.14 and 7.7.15 restate Lemmas 6.13.1, 6.13.2, 6.13.6, 6.13.7 and 6.13.8, Theorems 6.13.3 and 6.13.9 and Corollary 6.13.10, with the status given there. The proofs here are written again, with the repairs of Remark 7.7.29, and had no check by a second person.
 - Theorem 7.7.15 and Corollary 7.7.16 depend on the quoted Theorem 7.7.8 and Proposition 7.7.9, on the corrections of Section 3.37, and on (G1) to (G4). Corollary 7.7.16 also depends on Theorem 7.4.19, which quotes [Tem13] and [KK05], and on Theorem 7.5.36 with its inputs.
 - Corollary 7.7.21 depends on Theorem 7.7.18, which is Theorem 3.48.7, a result of this project that depends on [CP19, Theorem 1.1] and [CJS20, Corollary 0.4].
-- Nothing in this section is in Lean. The map has no nodes for these statements yet.
+- Most of this section is not in Lean. Lean proves the parts of Lemma 7.7.6 and Theorem 7.7.7 over the field $\mathbb{F}$, with no named hypothesis (tamnd/singularity-lean#747, tamnd/singularity-lean#750). The rings $R_n$ and $k[[\xi, \eta]]$ and the other statements of this section are not in Lean.
 
 ### Notes and references
 

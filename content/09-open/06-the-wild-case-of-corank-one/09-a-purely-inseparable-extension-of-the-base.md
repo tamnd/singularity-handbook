@@ -44,7 +44,7 @@ and $\varphi_n(a) = a^{p^n}$ for $a \in \Omega$. When $n$ is fixed, $u$ always m
 
 Status: a claim with a written proof. The first three claims of part 1, part 4 and part 5 come from an argument that had one line by line check inside the project by a reader of the project who did not write it, and no false step was found. The other claims of part 1, the rescaling of the valuation in part 2, and part 3 are written here, and they had no check by a second person. No outside expert has read it, and it is not in a journal.
 
-This statement is not in Lean.
+Lean: as for Lemma 7.4.12. Parts 1 to 4 are in the module `T3FrobeniusLink` (tamnd/singularity-lean#832), with `Singularity.T3FrobeniusLink.hrWith_frobenius_iff` for part 4. Part 5 for $E_n$ is `Singularity.T3SeparableTower.IsSeparatingWith.towerField_isSeparable` (tamnd/singularity-lean#794). No named hypothesis. The other claims of part 1 are not in Lean.
 
 *Proof.* See Lemma 7.4.12, which gives the full proof. Its part 2 proves a fact that the earlier proof of part 2 here used without proof (Remark 7.4.34, item 1). $\square$
 
@@ -56,7 +56,7 @@ We quote two statements of Temkin [Tem13]. The page numbers are those of the arX
 
 Status: quoted. A reader of the project who did not write this text compared the quote with the paper, and checked line by line that the hypotheses hold in the proof of Proposition 6.9.5. The proof in the paper was not checked line by line.
 
-This statement is not in Lean.
+Lean: not proved. It enters Lean as the named hypothesis `Singularity.T3QuotedInputs.TemkinSplitDisc` (tamnd/singularity-lean#849), as for Theorem 7.4.13.
 
 The theorem in [Tem13] has two more sentences. The first one is on points that are not critical. The second one says that $k'$ can be chosen inside a given dense subfield of the completed perfection. We do not quote them, and we do not use them. Step 2 of the proof of Proposition 7.4.15 (Proposition 6.9.5) puts $k'$ in a field of our form without the second sentence.
 
@@ -72,7 +72,7 @@ So the extension of the base in this step of Temkin is already finite and purely
 
 Status: quoted. It is Theorem 2.6.5 of this handbook. The paper adds that c) holds for each $T$ with a) and b). A reader of the project who did not write this text compared the quote with the paper. The proof in the paper was not checked line by line.
 
-This statement is not in Lean.
+Lean: not proved. It enters Lean as the named hypothesis `Singularity.T3QuotedInputs.KnafKuhlmannTrivialBase` (tamnd/singularity-lean#849), as for Theorem 7.4.14.
 
 The text after Theorem 2.6.5 says: "If the residue field is algebraically closed, then the absolute inertia field of $K(T)$ is its henselization." We use the notions of a defectless field and of a valued function field without transcendence defect of Volume 5, Section 2.2. There a trivially valued field is defectless.
 
@@ -93,7 +93,7 @@ The proof of Proposition 6.9.5, given as Proposition 7.4.15, uses these standard
 
 Status: a claim with a written proof, with the quoted input of Theorem 6.9.2 and the standard facts (A1) to (A6). It had one line by line check inside the project by a reader of the project who did not write it, and no false step was found. Step 2 of the proof follows a remark of that check, and it is written here with no check by a second person. No outside expert has read it, and it is not in a journal.
 
-This statement is not in Lean.
+Lean: as for Proposition 7.4.15, `Singularity.T3SplitDisc.exists_splitDisc` (tamnd/singularity-lean#873), with the named hypothesis `Singularity.T3QuotedInputs.TemkinSplitDisc`.
 
 *Proof.* See Proposition 7.4.15, which gives the full proof. $\square$
 
@@ -103,7 +103,7 @@ This statement is not in Lean.
 
 Status: a claim with a written proof. It had one line by line check inside the project by a reader of the project who did not write it, and no false step was found. No outside expert has read it, and it is not in a journal.
 
-This statement is not in Lean.
+Lean: as for Lemma 7.4.16, `Singularity.T3MoveCoordinate.closure_adjoin_eq` (tamnd/singularity-lean#896). No named hypothesis.
 
 *Proof.* See Lemma 7.4.16, which gives the full proof. $\square$
 
@@ -111,7 +111,7 @@ This statement is not in Lean.
 
 Status: a claim with a written proof, with the quoted input of Theorem 6.9.4 and of the text after Theorem 2.6.5. It had one line by line check inside the project by a reader of the project who did not write it, and no false step was found. No outside expert has read it, and it is not in a journal.
 
-This statement is not in Lean.
+Lean: as for Lemma 7.4.17, `Singularity.T3AbhyankarSubfield.exists_free_basis_henselization` (tamnd/singularity-lean#871), with the named hypothesis `Singularity.T3QuotedInputs.KnafKuhlmannTrivialBase`.
 
 *Proof.* See Lemma 7.4.17, which gives the full proof. $\square$
 
@@ -123,7 +123,7 @@ So HR($F'$) holds with $(y, T')$.
 
 Status: a claim with a written proof, with the quoted input of Lemma 6.9.7. The argument for $B = F_n$ had one line by line check inside the project by a reader of the project who did not write it, and no false step was found. These parts are written here and had no check by a second person: the general field $B$, the Krasner step in the form below, and the use of Lemma 3.55.5, part 2, in Step 4. No outside expert has read it, and it is not in a journal.
 
-This statement is not in Lean.
+Lean: as for Proposition 7.4.18, `Singularity.T3FiniteExtensionHR.exists_finite_extension_hr` (tamnd/singularity-lean#916), the proposition in full, with the named hypothesis `Singularity.T3QuotedInputs.KnafKuhlmannTrivialBase` through Lemma 6.9.7. The Lean line of Proposition 7.4.18 gives the steps (tamnd/singularity-lean#907, tamnd/singularity-lean#912 and tamnd/singularity-lean#913).
 
 *Proof.* See Proposition 7.4.18, which gives the full proof. Its Step 1 writes out the Krasner argument that gives $l_0$ (Remark 7.4.34, item 3). $\square$
 
@@ -133,7 +133,7 @@ This statement is not in Lean.
 
 Status: a claim with a written proof, with the quoted inputs of Theorems 6.9.2 and 6.9.4 and the standard facts (A1) to (A6). It had one line by line check inside the project by a reader of the project who did not write it, and the repair of that check is in the proof: the descent from $F'$ to $F_n$ uses Theorems 6.8.12 and 3.52.6 directly. No outside expert has read it, and it is not in a journal.
 
-This statement is not in Lean.
+Lean: only parts, as for Theorem 7.4.19. `Singularity.T3PerturbStep.hrWith_of_perturbation` and `hrWith_map_of_perturbation` (tamnd/singularity-lean#875) prove the case $d = m + 1$ from the output of Proposition 6.9.8 as explicit data, with the named hypothesis `Singularity.T3QuotedInputs.PerturbationOfGenerators`. Lean does not join Proposition 6.9.8 to these results, so the theorem in full is not proved in Lean.
 
 *Proof.* See Theorem 7.4.19, which gives the full proof. Remark 7.4.34, item 4, says on which results HR($F$) there depends. $\square$
 
@@ -145,7 +145,7 @@ The proof of Theorem 7.4.19 (Theorem 6.9.9) gives more when $d = m + 1$: for eac
 
 Status: a claim with a written proof. The argument had one line by line check inside the project by a reader of the project who did not write it, and no false step was found. The proof in the detailed form below is written here, and it had no check by a second person. No outside expert has read it, and it is not in a journal.
 
-This statement is not in Lean.
+Lean: as for Corollary 7.4.20. The second claim is `Singularity.T3TowerShift.hrWith_of_hrWith_shift` (tamnd/singularity-lean#876), from the conclusion of Theorem 6.9.9 for $E_r$ as an explicit hypothesis. No named hypothesis. The first claim is tamnd/singularity-lean#859.
 
 *Proof.* See Corollary 7.4.20, which gives the full proof. $\square$
 
@@ -158,7 +158,7 @@ $$E_{j-1}^p(x) = E_j \subseteq E_{j-1}, \quad [E_j : E_{j-1}^p] = p^m, \quad [E_
 
 Status: a claim with a written proof. It had one line by line check inside the project by a reader of the project who did not write it, and no false step was found. No outside expert has read it, and it is not in a journal.
 
-This statement is not in Lean.
+Lean: as for Lemma 7.4.21, part 1. For $x$ admissible with $t$ it is `Singularity.T3InseparableBase.towerField_link` (tamnd/singularity-lean#779), and for each separable $F | K$ it is `Singularity.T3SeparableTower.IsSeparatingWith.towerField_link` (tamnd/singularity-lean#794). No named hypothesis.
 
 *Proof.* See Lemma 7.4.21, part 1, which gives the full proof. $\square$
 
@@ -173,7 +173,7 @@ Without the assumption that $F | K$ is separable, this holds.
 
 Status: a claim with a written proof. It had one line by line check inside the project by a reader of the project who did not write it, and no false step was found. No outside expert has read it, and it is not in a journal.
 
-This statement is not in Lean.
+Lean: as for Proposition 7.4.22, in the module `T3FrobeniusLink` (tamnd/singularity-lean#832): `Singularity.T3FrobeniusLink.hrWith_link`, `hrWith_of_hrWith_towerField` and `hrWith_towerField_of_hrWith`. No named hypothesis.
 
 *Proof.* See Proposition 7.4.22, which gives the full proof. Remark 7.4.34, item 3, lists the steps that it adds. $\square$
 
@@ -183,7 +183,7 @@ Part 3 is a converse. If HR($F$) holds with $(y, t)$, then the tower for $y$ in 
 
 Status: a claim with a written proof. The argument comes from the line by line check of this section, done inside the project by a reader of the project who did not write the section. The proof as written here is new in this text and had no check by a second person. No outside expert has read it, and it is not in a journal.
 
-This statement is not in Lean.
+Lean: as for Proposition 7.4.23, `Singularity.T3InseparableBase.exists_admissible_of_finrank_eq` and `exists_isAdmissibleWith` (tamnd/singularity-lean#774). No named hypothesis.
 
 *Proof.* See Proposition 7.4.23, which gives the full proof. It writes out the choice of the values (Remark 7.4.34, item 3). $\square$
 
@@ -203,7 +203,7 @@ Here $K_n$ and $F_n$ are formed with this $x$. These statements are equivalent.
 
 Status: a claim with a written proof. The equivalence had one line by line check inside the project by a reader of the project who did not write it, and the repairs of that check are in the text: the condition (G$_n$) does not use Proposition 6.9.5, and the element $T'$ stays fixed because the proof uses Theorem 3.52.6. The proof through Proposition 6.9.8 with $B = F$ is written here, and it had no check by a second person. No outside expert has read it, and it is not in a journal.
 
-This statement is not in Lean.
+Lean: only the step from statement 2 to statement 1, as for Proposition 7.4.25: `Singularity.T3HRCriterion.hrWith_of_hrWith_closure` and `hrWith_of_perturbation_tower` (tamnd/singularity-lean#877), with the named hypothesis `Singularity.T3QuotedInputs.PerturbationOfGenerators`. The step from statement 1 to statement 3 is not in Lean.
 
 *Proof.* See Proposition 7.4.25, which gives the full proof. $\square$
 
@@ -241,7 +241,7 @@ For $m \le 2$ each field of the Setting has HR($F$) by Theorem 3.48.7 and Propos
 
 Status: a list of open questions. Each of them is open.
 
-This statement is not in Lean.
+Lean: the chain of steps of degree $p$ in the step down is `Singularity.T3IndexChain.exists_chain` (tamnd/singularity-lean#846): if $E \subseteq L$, $L^p \subseteq E$ and $[L : E]$ is finite, then $[L : E] = p^r$ and there is a chain of $r$ steps of degree $p$ from $L$ to $E$. No named hypothesis. The open questions are not in Lean.
 
 ### What this section does not prove
 
@@ -260,7 +260,7 @@ This statement is not in Lean.
 - Section 7.4 now gives the full proofs of the numbered statements of this section, and the notes above on repairs and new parts refer to those proofs.
 - Remark 6.9.15, second paragraph, depends on Lemma 3.50.10 and on Proposition 3.50.7, and so on Theorem 3.47.2.
 - Problem 6.8.16, Problem 6.1.2, the conditions (A$_j$) and (G$_n$)($x$) for a fixed $x$, and the descent from $K.F^{p^n}$ to $F$ are open.
-- Nothing in this section is in Lean. The map has no nodes for these statements yet.
+- Most numbered statements of this section are in Lean in the form of the matching statements of Section 7.4 (the declarations named there). Theorems 6.9.2 and 6.9.4 enter Lean as named hypotheses. Proposition 6.9.8 is in Lean in full (tamnd/singularity-lean#916), with the named hypothesis for Theorem 6.9.4. Theorem 6.9.9 and Proposition 6.9.14 are in Lean only in parts, and Lean does not join Proposition 6.9.8 to them. Theorem 6.9.3 and Remarks 6.9.15 and 6.9.16 are not in Lean. The map has no nodes for these statements yet.
 
 ### Notes and references
 

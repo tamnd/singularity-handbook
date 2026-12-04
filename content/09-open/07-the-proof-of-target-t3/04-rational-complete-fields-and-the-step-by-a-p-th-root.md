@@ -49,7 +49,7 @@ The first lemma says that finite extensions do not change the completion picture
 
 Status: elementary. This is Lemma 6.11.1. We give the proof, and we do not claim it as a result of the project. This text had no check by a second person.
 
-This statement is not in Lean.
+Lean: only parts 1 and 2 in the cases that Lemma 7.4.10 uses, in the module `T3RationalSetting` (tamnd/singularity-lean#845). For a dense subfield of a complete field with the values of the Setting, they are `Singularity.T3RationalSetting.isT2Data_of_dense` and `isAnalyticCompletion_of_dense`. For $L = \mathbb{F}(g_0^{1/p})$ and its dense subfield $R(g_0^{1/p})$, they are `setting_rootField`. No named hypothesis. Parts 1 and 2 for a general finite extension, and part 3, are not in Lean.
 
 The idea. The closure of $L'$ is a closed subfield of $M$ that contains $\hat L$ and $L'$, so it is all of $M$. The invariants of the Setting pass to finite extensions by the fundamental inequality, and the $p$-degree passes to finite extensions of the completion. Part 3 is Lemma 7.2.3 read in the case $d = m + 1$.
 
@@ -68,7 +68,7 @@ The idea. The closure of $L'$ is a closed subfield of $M$ that contains $\hat L$
 
 Status: a claim with a written proof. This is Theorem 6.11.2. The proof of Theorem 6.11.2 had one line by line check inside the project by a reader of the project who did not write it, and no false step was found. Part 3 now uses Theorem 7.3.12, and part 4 now uses Corollary 7.2.16, part 2, so HR($F$) here does not depend on Theorem 3.47.2. This text had no check by a second person. No outside expert has read it.
 
-This statement is not in Lean.
+Lean: in the module `T3RationalDense` (tamnd/singularity-lean#799). Part 1 is `Singularity.T3RationalDense.denseSubfield_of_le_henselization`, part 2 is `hasRationalHenselianSubfield_of_dense`, and part 3 for $d = m + 1$ is `hasRationalHenselianSubfield_iff_exists_dense`. Part 4 is `Singularity.T3RationalHenselian.hasRationalHenselianSubfield_of_dense_henselization` (tamnd/singularity-lean#847). No named hypothesis. Part 3 for $d \le m$ is not in Lean.
 
 The idea. For part 1, the henselization of $E$ sits inside the closure of $E$, which is complete and so henselian. For part 2, the field $\hat F^p(x, t)$ is closed and contains a dense subfield, so it is $\hat F$. Counting dimensions, $(x, t)$ is a $p$-basis of $\hat F$ and then of $F$, so $F$ is finite and separable over $E$, and the Krasner step applies. Part 4 adjoins the finitely many algebraic elements $x, t$ to $F$ and comes down again by Corollary 7.2.16.
 
@@ -99,7 +99,7 @@ $$\partial^{[\alpha]}(gh) = \sum_{\beta + \gamma = \alpha}\partial^{[\beta]}(g)\
 
 Status: elementary. This is Lemma 6.11.3. We give the proof, and we do not claim it as a result of the project. The proof of Lemma 6.11.3 had one line by line check inside the project by a reader of the project who did not write it, and no false step was found. This text had no check by a second person.
 
-This statement is not in Lean.
+Lean: in the module `T3RationalTaylor` (tamnd/singularity-lean#821), for a finite $p$-basis over a perfect field $k$. The Hasse derivatives are `Singularity.T3RationalTaylor.hasse`, and $T$ is the ring homomorphism `taylor` (parts 3 and 4). Part 4 is `hasse_mul` with the other lemmas of the module, and part 5 is `taylor_pow`. The uniqueness `eq_taylor` replaces the maps $T_r$ of part 2. Part 1 is `basisPowMon` and `linearIndependent_powMon`, and the linearity over $\mathbb{F}^{p^r}$ in part 4 is `hasseLinearMap`, both in the module `T3RationalTaylorBasis` (tamnd/singularity-lean#848). No named hypothesis.
 
 The idea. Part 1 is the base $p$ expansion of exponents. Part 2 defines $T_r$ on a presentation of $\mathbb{F}$ over $\mathbb{F}^{p^r}$ and checks the relations. The maps $T_r$ are compatible, so they glue to $T$. The other parts are bookkeeping with coefficients.
 
@@ -125,7 +125,7 @@ No condition on the signs of the values $\nu(\zeta_i)$ is needed.
 
 Status: a claim with a written proof, with the quoted equivalence of norms. This is Lemma 6.11.4. The proof of Lemma 6.11.4 had one line by line check inside the project by a reader of the project who did not write it, and the repair of that check, made in Chapter 6, is kept in the proof below: no condition on the signs of the $\nu(\zeta_i)$. This text had no check by a second person. No outside expert has read it.
 
-This statement is not in Lean.
+Lean: part 1 is `Singularity.T3RationalComplete.exists_coeff_bound` (tamnd/singularity-lean#775), in multiplicative form. Part 2 is `Singularity.T3RationalTaylor.valuation_hasse_le` and `exists_valuation_hasse_le` (tamnd/singularity-lean#821). No named hypothesis.
 
 The idea. Part 1 says that the expansion along the $p$-basis cannot cancel much. This is the equivalence of two norms on a vector space of finite dimension over the complete field $\mathbb{F}^p$. For part 2, a Hasse derivative of $g$ is a sum of $p$-th powers of Hasse derivatives of the coefficients $a_\beta$, of a smaller order. Induction on the number of base $p$ digits of $\alpha$ costs $\kappa$ at each level, multiplied by $p$ each time. A level is reached only when $|\alpha|$ is large, so the total cost is linear in $|\alpha|$.
 
@@ -155,7 +155,7 @@ Then the limit exists, and $\varphi_\delta$ is an automorphism of the valued fie
 
 Status: a claim with a written proof. This is Theorem 6.11.5. The proof of Theorem 6.11.5 had one line by line check inside the project by a reader of the project who did not write it, and no false step was found. This text had no check by a second person. No outside expert has read it.
 
-This statement is not in Lean.
+Lean: `Singularity.T3RationalComplete.TaylorData.exists_ringEquiv` and `Singularity.T3RationalComplete.exists_algEquiv` (tamnd/singularity-lean#775), over a perfect field $k$. The map is the limit of iterates of a Taylor step. In multiplicative form, the condition $K_c^2(K_c\eta)^{p-1} < 1$ with $v(\delta_i) \le \eta v(\zeta_i)$ replaces the condition $\nu(\delta_i) > C_i$. No named hypothesis.
 
 The idea. By Lemma 7.4.4 the term of index $\alpha$ is smaller than $g$ by at least $\varepsilon|\alpha|$, so the series converges. The product formula for Hasse derivatives makes the partial sums almost multiplicative, and the error goes to $0$. A map that differs from the identity by a contracting additive map is bijective on a complete field: invert it by a geometric series.
 
@@ -193,7 +193,7 @@ where the exchange of the sums is allowed because all terms tend to $0$ uniforml
 
 Status: a claim with a written proof. This is Corollary 6.11.6. The proof of Corollary 6.11.6 had one line by line check inside the project by a reader of the project who did not write it, and the repair of that check, made in Chapter 6, is kept in the proof below: no normalization of the signs of the values. This text had no check by a second person. No outside expert has read it.
 
-This statement is not in Lean.
+Lean: the first claim is `Singularity.T3RationalComplete.isPBasisFamily_of_dense` (tamnd/singularity-lean#778). The family $\zeta'$ and the automorphism are `exists_dense_algEquiv`, for a complete field with a dense subfield. The last step HR($F$) is `Singularity.T3RationalDense.hasRationalHenselianSubfield_of_dense_completion` (tamnd/singularity-lean#799). No named hypothesis.
 
 The idea. Choose $\zeta'$ in $F$ very close to $\zeta$. The automorphism $\varphi_{\zeta' - \zeta}$ maps $k(\zeta)$ onto $k(\zeta')$, and an automorphism maps a dense subfield to a dense subfield.
 
@@ -218,7 +218,7 @@ So a rational complete field is the completion of a rational function field $k(T
 
 Status: a claim with a written proof. This is Theorem 6.11.8. The proof of Theorem 6.11.8 had one line by line check inside the project by a reader of the project who did not write it, and no false step was found. This text had no check by a second person. No outside expert has read it.
 
-This statement is not in Lean.
+Lean: part 1 is `Singularity.T3RationalDense.hasRationalHenselianSubfield_iff_isRationalCompleteField`, and part 2 is `hasRationalHenselianSubfield_iff_of_algEquiv` (tamnd/singularity-lean#799). No named hypothesis.
 
 The idea. HR($F$) gives a dense rational subfield of $\hat F$ by Theorem 7.4.2. Conversely, Corollary 7.4.7 moves a dense rational subfield of $\hat F$ into $F$.
 
@@ -241,7 +241,7 @@ Here $\mathbb{F}(g^{1/p})$ lies in an algebraic closure of $\mathbb{F}$, with th
 
 Status: a claim with a written proof. This is Lemma 6.11.9. The proof of Lemma 6.11.9 had one line by line check inside the project by a reader of the project who did not write it, and the repair of that check, made in Chapter 6, is kept in the proof below: part 2 exchanges one element of the $p$-basis. This text had no check by a second person. No outside expert has read it.
 
-This statement is not in Lean.
+Lean: the first claim of part 1 is `Singularity.T3RationalComplete.isPBasisFamily_of_dense` (tamnd/singularity-lean#778), and the claims on the Setting are `Singularity.T3RationalSetting.isT2Data_adjoin_range` and `isAnalyticCompletion_adjoin_range` (tamnd/singularity-lean#845). Part 2 is `Singularity.T3RationalComplete.IsPBasisFamily.exists_not_mem_adjoin` and `IsPBasisFamily.update` (tamnd/singularity-lean#778). Part 3 is `Singularity.T3RationalComplete.exists_algEquiv_apply_eq` (tamnd/singularity-lean#778), and the extension to $\mathbb{F}(g^{1/p})$ is `Singularity.T3RationalRoot.exists_algEquiv_root` and `exists_algEquiv_apply_eq_root` (tamnd/singularity-lean#807). Part 4 is `Singularity.T3RationalComplete.exists_mem_algEquiv_apply_eq` (tamnd/singularity-lean#778) and `Singularity.T3RationalRoot.exists_mem_algEquiv_root` (tamnd/singularity-lean#807), and with the claims on the Setting it is `Singularity.T3RationalSetting.exists_mem_setting_algEquiv_root` (tamnd/singularity-lean#845). No named hypothesis.
 
 The idea. Expand $g$ along $\zeta$. Some monomial with $\zeta_j$ in it has a nonzero coefficient, and then $g$ can take the place of $\zeta_j$. In the new $p$-basis, $g$ is a coordinate, and the automorphism of Theorem 7.4.5 that moves only this coordinate maps $g$ to any $g'$ close enough to $g$. The dense subfield $R$ has such elements $g'$.
 
@@ -294,7 +294,7 @@ For a field $L \subseteq \Omega$ in the Setting, $y \in L^m$ and $t \in L$, we s
 
 Status: a claim with a written proof. This is Lemma 6.9.1. Parts of the proof of Lemma 6.9.1 had one line by line check inside the project by a reader of the project who did not write it, and no false step was found. Part 2 has a new proof here. It replaces a fact that the earlier proof in Chapter 6 used without proof (Remark 7.4.34). This text had no check by a second person. No outside expert has read it.
 
-This statement is not in Lean.
+Lean: parts 1 to 4 are in the module `T3FrobeniusLink` (tamnd/singularity-lean#832). The key step of part 1 is `Singularity.T3FrobeniusLink.mem_adjoin_iff_pow_mem`: for a perfect $k$, $\varphi_n$ maps $k(S)$ onto $k(S^{p^n})$. Part 2 is `isHenselianIn_iff_pow` and `mem_henselization_iff_pow`. Part 3 is the definition `HRWith`. Part 4 is `hrWith_frobenius_iff` and `exists_hrWith_frobenius_iff`, and with part 1 it gives $\varphi_n(F_n) = E_n$ and the equivalence of HR($F_n$) and HR($E_n$), `map_closure_eq_towerField` and `hrWith_closure_iff_towerField`. Part 5 for $E_n$ is `Singularity.T3SeparableTower.IsSeparatingWith.towerField_isSeparable` (tamnd/singularity-lean#794). No named hypothesis. The other claims of part 1 are not in Lean.
 
 The idea. The Frobenius map is an isomorphism of fields that multiplies all values by $p^n$. Each notion that we use is defined by fields and by inequalities between values, so it is carried along. The henselian property is the uniqueness of extensions of the valuation, and a positive factor does not change uniqueness.
 
@@ -328,7 +328,7 @@ We first collect the notions of [Tem13] that the quote uses. An analytic field i
 
 Status: quoted. This is Theorem 6.9.2. A reader of the project who did not write Section 6.9 compared the quote with the paper. The proof in the paper was not checked line by line. This text had no check by a second person.
 
-This statement is not in Lean.
+Lean: not proved. It enters Lean as the named hypothesis `Singularity.T3QuotedInputs.TemkinSplitDisc` (tamnd/singularity-lean#849), in the form for fields that Steps 1 and 3 of the proof of Proposition 7.4.15 use. This hypothesis also holds the facts (A1) to (A6). The fact (A1) alone is proved: `Singularity.T3CurveFacts.exists_smooth_model` (tamnd/singularity-lean#853), with a curve given by its transcendence degree $1$.
 
 In [Tem13] the theorem has two more sentences: one on points that are not critical, and one on a choice of $k'$ inside a dense subfield. We do not use them. Step 2 of the proof of Proposition 7.4.15 finds a field of our form that contains $k'$ without them.
 
@@ -336,7 +336,7 @@ In [Tem13] the theorem has two more sentences: one on points that are not critic
 
 Status: quoted. This is Theorem 6.9.4, and it is Theorem 2.6.5 of this handbook. A reader of the project who did not write Section 6.9 compared the quote with the paper. The proof in the paper was not checked line by line. This text had no check by a second person.
 
-This statement is not in Lean.
+Lean: not proved. It enters Lean as the named hypothesis `Singularity.T3QuotedInputs.KnafKuhlmannTrivialBase` (tamnd/singularity-lean#849), over a base that is trivially valued and algebraically closed. This is the form that the proof of Lemma 7.4.17 uses.
 
 We also use one sentence from the text after Theorem 2.6.5: "If the residue field is algebraically closed, then the absolute inertia field of $K(T)$ is its henselization." The notions of a defectless field and of a valued function field without transcendence defect are those of Volume 5, Section 2.2. A field with the trivial valuation is defectless.
 
@@ -407,7 +407,7 @@ So HR($F'$) holds with $(y, T')$.
 
 Status: a claim with a written proof, with the quoted input of Lemma 7.4.17. This is Proposition 6.9.8. The proof of Proposition 6.9.8 for $B = F_n$ had one line by line check inside the project by a reader of the project who did not write it, and no false step was found. The general field $B$, the Krasner step in Step 1 and the use of (F3) in Step 4 had no check by a second person in Chapter 6. This text had no check by a second person. No outside expert has read it.
 
-Lean: only Step 1. `Singularity.T3FiniteConstants.exists_finite_constants` (tamnd/singularity-lean#907) gives a field of constants that is finite over $K_n$. It uses Krasner's lemma over a henselian subfield, `Singularity.T3Krasner.mem_adjoin_of_isHenselianIn`, `adjoin_eq_adjoin_of_isHenselianIn` and `adjoin_eq_adjoin_of_isClosed` (tamnd/singularity-lean#893), and the fact (F2) of tamnd/singularity-lean#892. No named hypothesis. Steps 2 to 7 are not in Lean. Lemma 7.4.16, which Step 5 uses, is in Lean (tamnd/singularity-lean#896).
+Lean: `Singularity.T3FiniteExtensionHR.exists_finite_extension_hr` (tamnd/singularity-lean#916), the proposition in full, with the named hypothesis `Singularity.T3QuotedInputs.KnafKuhlmannTrivialBase` through Lemma 7.4.17. The field $F_n$ enters by its properties: it is finitely generated over $k$, it contains $u$ and $B$, and it is separable over $k(u, t)$. Step 1 is `Singularity.T3FiniteConstants.exists_finite_constants` (tamnd/singularity-lean#907). It uses Krasner's lemma over a henselian subfield, `Singularity.T3Krasner.mem_adjoin_of_isHenselianIn`, `adjoin_eq_adjoin_of_isHenselianIn` and `adjoin_eq_adjoin_of_isClosed` (tamnd/singularity-lean#893), and the fact (F2) of tamnd/singularity-lean#892. Steps 2 and 6 are in the module `T3KrasnerStep` (tamnd/singularity-lean#912). Step 2 is `Singularity.T3KrasnerStep.le_henselization_of_subset_closure`. The Krasner step, Lemma 3.45.11, is `mem_henselization_of_isApprox` and `mem_henselization_of_mem_closure`, and Lemma 3.52.1, part 4, for Step 6 is `henselization_eq_of_isApprox` and `henselization_eq_of_subset_closure`. Steps 3 and 4 are `Singularity.T3Hyperplane.exists_isSeparable_adjoin` (tamnd/singularity-lean#913), with `relfinrank_towerField_one` for $[M' : N] = p$ and `isSeparatingWith_of_not_mem` for Step 4. Step 3 takes $q = t$, and the number $e$ of Step 3 is `exists_pow_mul_lt`. Step 5 uses Lemma 7.4.16 (tamnd/singularity-lean#896), and Step 7 uses Lemma 7.4.17 (tamnd/singularity-lean#871).
 
 The idea. First replace the complete field of constants $l$ by a finite extension $l_0$ of $K_n$, by Krasner's lemma. The field $l_0$ lies in the henselization of $F_n$. Then pick $T'$ in $B$ close to $T$, and so close that $T'$ completes $u$ to a $p$-basis. The field $M = l_0(T')$ is then dense in a finite separable extension $M'$ of $F_n$, so they have the same henselization. Last, $l_0$ lies in the henselization of some $k(y)$ by Lemma 7.4.17.
 
@@ -437,7 +437,7 @@ The field $F'$ is finite over $F_n$, so it is in the Setting (Lemma 7.4.1, part 
 
 Status: a claim with a written proof, with the quoted inputs of Theorems 7.4.13 and 7.4.14 and the standard facts (A1) to (A6). This is Theorem 6.9.9. The proof of Theorem 6.9.9 had one line by line check inside the project by a reader of the project who did not write it, and the repair of that check, made in Chapter 6, is kept in the proof below. The case $d \le m$ now uses Theorem 7.3.12, and the case $d = m + 1$ uses Corollary 7.2.13 and Theorem 7.2.15. This text had no check by a second person. No outside expert has read it.
 
-Lean: only parts. `Singularity.T3PerturbStep.hrWith_of_perturbation` and `hrWith_map_of_perturbation` (tamnd/singularity-lean#875) prove the case $d = m + 1$ after Proposition 7.4.18, and they give HR($E_n$). `exists_hrWith_of_exists_hrWith_map` proves the case $d \le m$ from HR($E_n$). The named hypothesis is `Singularity.T3QuotedInputs.PerturbationOfGenerators`, which states Theorem 3.52.6. The analytic bound is an explicit hypothesis, and `Singularity.T3DistanceBound.exists_isAnalyticBound` (tamnd/singularity-lean#889) now gives it from Theorem 7.2.15. The data $T'$ and $y$ are the output of Proposition 7.4.18, which is not in Lean, and HR($E_n$) in the case $d \le m$ is an explicit hypothesis. So the theorem in full is not proved in Lean.
+Lean: only parts. `Singularity.T3PerturbStep.hrWith_of_perturbation` and `hrWith_map_of_perturbation` (tamnd/singularity-lean#875) prove the case $d = m + 1$ after Proposition 7.4.18, and they give HR($E_n$). `exists_hrWith_of_exists_hrWith_map` proves the case $d \le m$ from HR($E_n$). The named hypothesis is `Singularity.T3QuotedInputs.PerturbationOfGenerators`, which states Theorem 3.52.6. The analytic bound is an explicit hypothesis, and `Singularity.T3DistanceBound.exists_isAnalyticBound` (tamnd/singularity-lean#889) now gives it from Theorem 7.2.15. The data $T'$ and $y$ are explicit hypotheses. They are the output of Proposition 7.4.18, which is now in Lean (tamnd/singularity-lean#916), but Lean does not join the two results. HR($E_n$) in the case $d \le m$ is an explicit hypothesis. So the theorem in full is not proved in Lean.
 
 The idea. Proposition 7.4.18 gives HR for a finite extension $F'$ of $F_n$ inside its henselization, with generators $(y, T')$ where $y$ lies in $F'$ and not in $F_n$. When $d = m + 1$ the generators are analytically bounded, so the perturbation theorem lets us move $y$ into $F_n$ without changing the henselization. The Frobenius map then carries HR from $F_n$ to $E_n$.
 
@@ -477,7 +477,7 @@ $$E_{j-1}^p(x) = E_j \subseteq E_{j-1}, \qquad [E_j : E_{j-1}^p] = p^m, \qquad [
 
 Status: a claim with a written proof. Part 1 is Lemma 6.9.11. The proof of Lemma 6.9.11 had one line by line check inside the project by a reader of the project who did not write it, and no false step was found. Part 2 is new in this text. It replaces the list of generators in the earlier proof of Theorem 6.11.10, part 4 (Remark 7.4.34). This text had no check by a second person. No outside expert has read it.
 
-This statement is not in Lean.
+Lean: in the module `T3InseparableBase` (tamnd/singularity-lean#779). Part 1 for an admissible family is `Singularity.T3InseparableBase.closure_map_frobenius_union_eq` with the degrees `relfinrank_towerField`. Part 2 is `towerField_eq_closure_insert`, and `towerField_link` gives parts 1 and 2 together for $x$ admissible with $t$. Part 1 for each separable $F | K$ is `Singularity.T3SeparableTower.IsSeparatingWith.towerField_link` (tamnd/singularity-lean#794). No named hypothesis.
 
 The idea. The Frobenius map carries $F$ onto $F^{p^{j-1}}$, and it carries a $p$-basis to a $p$-basis. Adjoining $x$ to $F^{p^j}$ adds $m$ independent directions, and one direction is left. In part 2 we can name the last direction: it is the image of $t$.
 
@@ -506,7 +506,7 @@ The last part does not assume that $F | K$ is separable.
 
 Status: a claim with a written proof. This is Proposition 6.9.12. The proof of Proposition 6.9.12 had one line by line check inside the project by a reader of the project who did not write it, and no false step was found. The first claim of part 3, that $(y, t)$ is a $p$-basis, is new in this text. This text had no check by a second person. No outside expert has read it.
 
-This statement is not in Lean.
+Lean: in the module `T3FrobeniusLink` (tamnd/singularity-lean#832). Part 1 is `Singularity.T3FrobeniusLink.hrWith_link`, and part 2 is `hrWith_of_hrWith_towerField`. Part 3 is `isSeparatingWith_of_hrWith`, `isPBasis_of_hrWith` and `hrWith_towerField_of_hrWith`. No named hypothesis.
 
 The idea. In part 1, the element $\sigma$ is purely inseparable over $k(y, b)$, while the henselization of $k(y, b)$ is separable over it. So $\sigma$ is not in the henselization, and so not in $E_j$. This makes $E_j(\sigma)$ the whole link. The henselization of $k(y, \sigma)$ contains the henselization of $k(y, b)$ and $\sigma$, and that is all we need. Part 2 repeats part 1. Part 3 runs the Frobenius map the other way.
 
@@ -537,7 +537,7 @@ The next proposition shows that the links of towers are not special. Every purel
 
 Status: a claim with a written proof. This is Proposition 6.9.13. The proof of Proposition 6.9.13 is new in Chapter 6 and had no check by a second person there. Here the choice of the values is written out in full, and part 2 is new. This text had no check by a second person. No outside expert has read it.
 
-This statement is not in Lean.
+Lean: part 1 is `Singularity.T3InseparableBase.exists_admissible_of_finrank_eq` (tamnd/singularity-lean#774), with the equality $F'^p(z) = k(z).F'^p$ as `closure_algebraMap_union_eq`. Part 2 is `exists_isAdmissibleWith`. The facts $[F' : F'^p] = p^{m+1}$ and the rational rank $m$ enter as hypotheses. No named hypothesis.
 
 The idea. The field $F$ is spanned over $F'^p$ by $m$ elements $c_1, \dots, c_m$, chosen one at a time. Each $c_i$ can be multiplied by any nonzero $p$-th power without changing the field $F'^p(c)$. The values of $p$-th powers fill the group $p\Gamma_{F'}$, of rational rank $m$, so we can push the values of the $c_i$ into general position.
 
@@ -587,7 +587,7 @@ The difference to Proposition 7.4.15 is that $T$ must lie in $\hat F$, not only 
 
 Status: a claim with a written proof, with the quoted inputs of Theorems 7.4.13 and 7.4.14 through Proposition 7.4.18. This is Proposition 6.9.14. The equivalence had one line by line check inside the project by a reader of the project who did not write it, and the repair of that check, made in Chapter 6, is kept in the proof below. The proof through Proposition 7.4.18 with $B = F$ had no check by a second person in Chapter 6. This text had no check by a second person. No outside expert has read it.
 
-Lean: only the step from statement 2 to statement 1, `Singularity.T3HRCriterion.hrWith_of_hrWith_closure` and `hrWith_of_perturbation_tower` (tamnd/singularity-lean#877). The named hypothesis is `Singularity.T3QuotedInputs.PerturbationOfGenerators` (Theorem 3.52.6). The output of Proposition 7.4.18 with $B = F$ is taken as data, and the analytic bound is an explicit hypothesis. The step from statement 1 to statement 3 is not in Lean.
+Lean: only the step from statement 2 to statement 1, `Singularity.T3HRCriterion.hrWith_of_hrWith_closure` and `hrWith_of_perturbation_tower` (tamnd/singularity-lean#877). The named hypothesis is `Singularity.T3QuotedInputs.PerturbationOfGenerators` (Theorem 3.52.6). The output of Proposition 7.4.18 with $B = F$ is taken as data, and the analytic bound is an explicit hypothesis. Proposition 7.4.18 is now in Lean (tamnd/singularity-lean#916), but Lean does not join it to this step. The step from statement 1 to statement 3 is not in Lean.
 
 The idea. If HR($F$) holds with $(y, t)$, then $t$ is a coordinate of the disc over the trivial field of constants $\hat K$. Conversely, a coordinate $T$ in $\hat F$ can be replaced by a close element $T'$ of $F$ itself (Proposition 7.4.18 with $B = F$). Then HR comes down to $F_n$ as in Theorem 7.4.19, and the Frobenius map and the tower carry it to $F$. Because the second generator $T'$ lies in $F$, its $p^n$-th power lies in $F^{p^n}$, and Proposition 7.4.22, part 2, applies.
 
@@ -857,7 +857,7 @@ This statement is not in Lean.
 - Proposition 7.4.30 and Corollary 7.4.31 are new. They are claims with a written proof, with no check by a second person. Lemma 7.4.21, part 2, and the first claim of Proposition 7.4.22, part 3, are new as well.
 - The text of this section, its proofs in this form, the examples, Remark 7.4.34 and the exercises had no check by a second person.
 - Theorem 7.4.19, Proposition 7.4.25, Theorem 7.4.27, part 4, and Proposition 7.4.30, part 2, depend on the quoted Theorems 7.4.13 and 7.4.14 and on the facts (A1) to (A6). Proposition 7.4.28, part 5, Lemma 7.4.29, part 2, and the ramified case of Proposition 7.4.30, part 4, depend on Proposition 3.50.7 and Lemma 3.50.10, and so on Theorem 3.47.2 in case (a) when the value group is not finitely generated.
-- (UP$_m$) is open for each $m \ge 3$. No outside expert has read this section. Lean has Definitions 7.4.8 and 7.4.26 and some parts of Proposition 7.4.28, Lemma 7.4.29 and Proposition 7.4.30 (on `main`), and the named hypothesis for Theorem 7.4.27, part 4 (tamnd/singularity-lean#720). Later Lean work proves Proposition 7.4.28, part 2, and part 6 with one radius (tamnd/singularity-lean#863), so parts 1 to 4 and 6 of it are in Lean. It proves Proposition 7.4.15 under the named hypothesis `TemkinSplitDisc` (tamnd/singularity-lean#873), Lemma 7.4.16 (tamnd/singularity-lean#896), Lemma 7.4.17 under the named hypothesis `KnafKuhlmannTrivialBase` (tamnd/singularity-lean#871), and the second claim of Corollary 7.4.20 (tamnd/singularity-lean#876). It also proves Step 1 of Proposition 7.4.18 (tamnd/singularity-lean#907, with Krasner's lemma from tamnd/singularity-lean#893), the perturbation step of Theorem 7.4.19 (tamnd/singularity-lean#875), and the step from statement 2 to statement 1 of Proposition 7.4.25 (tamnd/singularity-lean#877), the last two under the named hypothesis `PerturbationOfGenerators`. Steps 2 to 7 of Proposition 7.4.18, the step from statement 1 to statement 3 of Proposition 7.4.25, Theorem 7.4.19 in full, part 5 of Proposition 7.4.28 and Theorem 7.4.27 are not in Lean. Lean proves (UP$_m$) when the value group is finitely generated (tamnd/singularity-lean#834, Proposition 7.12.20). Lean does not prove (UP$_m$) when the value group is not finitely generated, and it does not prove Theorem 7.4.27. Section 7.9 describes the Lean work.
+- (UP$_m$) is open for each $m \ge 3$. No outside expert has read this section. Lean has Definitions 7.4.8 and 7.4.26 and some parts of Proposition 7.4.28, Lemma 7.4.29 and Proposition 7.4.30 (on `main`), and the named hypothesis for Theorem 7.4.27, part 4 (tamnd/singularity-lean#720). Later Lean work proves Lemmas 7.4.3, 7.4.4 and 7.4.10, Theorems 7.4.5 and 7.4.9 and Corollary 7.4.7, Theorem 7.4.2 except part 3 for $d \le m$, and Lemma 7.4.1 in the cases that Lemma 7.4.10 uses, with no named hypothesis (tamnd/singularity-lean#775, tamnd/singularity-lean#778, tamnd/singularity-lean#799, tamnd/singularity-lean#807, tamnd/singularity-lean#821, tamnd/singularity-lean#845, tamnd/singularity-lean#847, tamnd/singularity-lean#848). It proves parts 2 to 5 of Lemma 7.4.12 and the key step of part 1, Lemma 7.4.21 and Propositions 7.4.22 and 7.4.23, with no named hypothesis (tamnd/singularity-lean#774, tamnd/singularity-lean#779, tamnd/singularity-lean#794, tamnd/singularity-lean#832), and the first claim of Corollary 7.4.20 (tamnd/singularity-lean#859). Theorems 7.4.13 and 7.4.14 enter Lean as the named hypotheses `TemkinSplitDisc` and `KnafKuhlmannTrivialBase` (tamnd/singularity-lean#849), and the fact (A1) is proved (tamnd/singularity-lean#853). Lean also proves Proposition 7.4.28, part 2, and part 6 with one radius (tamnd/singularity-lean#863), so parts 1 to 4 and 6 of it are in Lean. It proves Proposition 7.4.15 under the named hypothesis `TemkinSplitDisc` (tamnd/singularity-lean#873), Lemma 7.4.16 (tamnd/singularity-lean#896), Lemma 7.4.17 under the named hypothesis `KnafKuhlmannTrivialBase` (tamnd/singularity-lean#871), and the second claim of Corollary 7.4.20 (tamnd/singularity-lean#876). It also proves Proposition 7.4.18 in full under the named hypothesis `KnafKuhlmannTrivialBase` (tamnd/singularity-lean#907, tamnd/singularity-lean#912, tamnd/singularity-lean#913, tamnd/singularity-lean#916, with Krasner's lemma from tamnd/singularity-lean#893), the perturbation step of Theorem 7.4.19 (tamnd/singularity-lean#875), and the step from statement 2 to statement 1 of Proposition 7.4.25 (tamnd/singularity-lean#877), the last two under the named hypothesis `PerturbationOfGenerators`. The step from statement 1 to statement 3 of Proposition 7.4.25, Theorem 7.4.19 in full, part 5 of Proposition 7.4.28 and Theorem 7.4.27 are not in Lean. Lean proves (UP$_m$) when the value group is finitely generated (tamnd/singularity-lean#834, Proposition 7.12.20). Lean does not prove (UP$_m$) when the value group is not finitely generated, and it does not prove Theorem 7.4.27. Section 7.9 describes the Lean work.
 
 ### Notes and references
 

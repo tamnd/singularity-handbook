@@ -46,7 +46,7 @@ $$\mathrm{Stab}_G(a + \lambda t) \ne H.$$
 
 Status: a claim with a written proof. This is Lemma 6.6.1. The proof of Lemma 6.6.1 had one line by line check inside the project by a reader of the project who did not write it. The proof below has the same plan with more steps, and this text had no check by a second person. No outside expert has read it. We know no source for the lemma, and this does not show that it is new.
 
-This statement is not in Lean.
+Lean: `Singularity.T3PrimitiveElement.finite_stabilizer_ne_of_continuousSMul` (tamnd/singularity-lean#754), as stated here, for a continuous action $G \times L \to L$. The form `finite_stabilizer_ne` asks only that the orbit maps of $t$ and $a$ are continuous (`OrbitContinuous`). Steps 2 and 3 of the proof are `exists_valuation_sub_le`, and `exists_stabilizer_eq` gives some $\lambda$ with $\mathrm{Stab}_G(a + \lambda t) = H$. No named hypothesis.
 
 The idea. A bad $\lambda$ has a witness $\sigma \notin H$ that fixes $a + \lambda t$, and $\lambda$ is a function $\varphi(\sigma)$ of the witness. Split the witnesses by the value of $\sigma t - t$. The witnesses with a small value form a compact set, on which $\varphi$ is continuous, and a compact subset of $L$ meets $k$ in a finite set. For the witnesses with a large value, a Taylor expansion of $f$ shows that $\lambda$ is close to one fixed element $c_{10}/c_{01}$ of $L$, and two different elements of $k$ cannot both be close to it.
 
@@ -99,7 +99,7 @@ The stabilizer lemma needs a compact group that acts continuously on a complete 
 
 Status: standard facts on Galois groups and completions. This is Lemma 6.6.2. We give the proof. The proof of Lemma 6.6.2 had one line by line check inside the project by a reader of the project who did not write it. This text had no check by a second person.
 
-This statement is not in Lean.
+Lean: part 1 is `Singularity.T3IsometryGroup.mem_isometryGroup_iff` (tamnd/singularity-lean#817): an automorphism keeps the valuation if and only if it fixes $K^h$. Part 2 is the action `Singularity.T3ClosureAction.instMulSemiringActionFieldClosure` (tamnd/singularity-lean#817), and its uniqueness is `Singularity.T3ActionClosure.eq_of_isApprox` (tamnd/singularity-lean#796). Part 3 is `T3ActionClosure.orbitContinuous_of_isApprox` (tamnd/singularity-lean#796) and `T3ClosureAction.orbitContinuous_fieldClosure` (tamnd/singularity-lean#817). Part 4 is `T3ActionClosure.smul_eq_of_isApprox` (tamnd/singularity-lean#796). No named hypothesis.
 
 The idea. Part 1 is the uniqueness of the extension of a valuation from a henselian field, and the uniqueness of the henselization. Part 2 is the extension of a uniformly continuous map to a completion. For part 3, a point of $C_x$ is close to a point $y_0$ of $\tilde K$, and the open subgroup $\mathrm{Stab}_G(y_0)$ does not move $y_0$ at all.
 
@@ -129,7 +129,7 @@ So HR($F$) holds with $x$ and $t'$.
 
 Status: a claim with a written proof. This is Theorem 6.6.3. The proof of Theorem 6.6.3 had one line by line check inside the project by a reader of the project who did not write it, and the repairs of that check, made in Chapter 6, are kept in the proof below. The proof below adds steps, and this text had no check by a second person. No outside expert has read it. We know no source for the theorem, and this does not show that it is new.
 
-This statement is not in Lean.
+Lean: parts 1 to 3 are `Singularity.T3DenseGenerator.exists_finite_forall_mem_henselizationOver` (tamnd/singularity-lean#817), and parts 1 and 2 are `exists_finite_forall_isApprox`. Part 1 alone, for all $\lambda$ but at most one, is `Singularity.T3PrimitiveElement.exists_forall_ne_isPBasis` (tamnd/singularity-lean#754). Step 0 of the proof is `T3ActionClosure.finite_stabilizer_ne_of_isApprox` (tamnd/singularity-lean#796) and `T3ClosureAction.finite_stabilizer_ne_closure` (tamnd/singularity-lean#817), and Step C is `valuation_algEquiv_apply`. The fact (F2) that Step C uses is `valuation_eq_of_isConjRoot_of_isApprox` (tamnd/singularity-lean#824). That PR removed the named hypothesis `CompleteIsHenselian`, so the theorem has no named hypothesis.
 
 The elements $t$ and $a$ exist. The family $x$ is $p$-independent, and $[F : F^p] = p^{m+1}$ by (F3). So (F3), part 3, extends $x$ to a $p$-basis $(x, t)$. By (F3), part 2, $F$ is finite and separable over $k(x, t)$, so the primitive element theorem gives $a$.
 
@@ -197,7 +197,7 @@ $$\nu(u - r) < \gamma_\rho \quad \text{for each } \rho \ge \rho_0.$$
 
 Status: a claim with a written proof. This is Lemma 6.6.4. It is derived from Lemma 3.58.3, as in Chapter 6. That proof had no check by a second person, and neither had this text. We did not compare it with [Kap42].
 
-This statement is not in Lean.
+Lean: `Singularity.T3PthPowerDistance.exists_valuation_sub_lt` (tamnd/singularity-lean#818). No named hypothesis.
 
 The idea. An element $r$ of $E(u^p)$ is a quotient $f(u^p)/h(u^p)$. Then $u - r$ is $g(u)/h(u^p)$ for the polynomial $g(X) = Xh(X^p) - f(X^p)$, and the first Hasse derivative of $g$ is just $h(X^p)$, because the other terms are polynomials in $X^p$. Kaplansky's lemma says that the value of a polynomial at $u$ is its eventual value along the pCs, and that the value of $g$ is eventually smaller than the value of its first derivative plus $\gamma_\rho$. Dividing gives the claim. So the lemma says that a $p$-th power cannot help to approximate a limit of transcendental type.
 
@@ -221,7 +221,7 @@ The lemma has force only when the family $(\gamma_\rho)$ is bounded. If $\gamma_
 
 Status: a claim with a written proof. This is Proposition 6.6.5. An earlier proof had one line by line check inside the project by a reader of the project who did not write it. Step 3 uses Lemma 3.58.4 in place of results of [Kap42], as in Chapter 6, and that form had no check by a second person. This text had no check by a second person. No outside expert has read it.
 
-This statement is not in Lean.
+Lean: `Singularity.T3PBasisClosure.topologicalClosure_subset_closure_algClosure` (tamnd/singularity-lean#836). Step 1 is `pow_mem_topologicalClosure` and `mem_topologicalClosure_adjoin_pow`, with Lemma 6.2.3, part 1, as `isPBasisIn_of_le`. Steps 2 to 4 are `Singularity.T3PthPowerDistance.mem_fieldClosure_of_isApprox_adjoin` (tamnd/singularity-lean#818). The fact (F1) is `isClosed_closure_union`. The conditions of the Setting enter as hypotheses. No named hypothesis.
 
 The idea. Take $u \in F$ that is transcendental over $K$. Two facts pull in opposite directions. Since $B$ is a $p$-basis and $B \subseteq x$, the element $u$ is approximated by $k(x, u^p)$. If $u$ were outside $C_x$, its distance to $\tilde K$ would be finite, and Lemma 7.3.6 would bound how well $\tilde K(u^p)$ approximates $u$. The two facts cannot both hold.
 
@@ -257,7 +257,7 @@ It remains to find an $x$ for Proposition 7.3.7. We need values that are linearl
 
 Status: a claim with a written proof. This is Lemma 6.8.1. The proof of Lemma 6.8.1 had one line by line check inside the project by a reader of the project who did not write it, and no false step was found. This text had no check by a second person. No outside expert has read it.
 
-Lean: only the step in the value group, `Singularity.exists_linearIndependent_add_nsmul_real` (on `main`): real numbers $c_1, \dots, c_d$ can be moved inside their cosets $c_i + p\Gamma$ to numbers that are linearly independent over $\mathbb{Q}$, when the subgroup $\Gamma$ of $\mathbb{R}$ has $m \ge d$ such numbers. The step from the values to the elements of $F$ is not in Lean.
+Lean: `Singularity.T3PBasisChoice.exists_isPBasis_completion_linearIndependent` (tamnd/singularity-lean#843), for the completion `UniformSpace.Completion F`. Steps 1 to 3 are `Singularity.T3PBasisValues.exists_isPBasis_linearIndependent` (tamnd/singularity-lean#796). The step in the value group is `Singularity.exists_linearIndependent_add_nsmul_real` (on `main`): real numbers $c_1, \dots, c_d$ can be moved inside their cosets $c_i + p\Gamma$ to numbers that are linearly independent over $\mathbb{Q}$, when the subgroup $\Gamma$ of $\mathbb{R}$ has $m \ge d$ such numbers. No named hypothesis.
 
 The idea. Lemma 7.2.3 gives a $p$-basis $c_1, \dots, c_d$ of $\hat F$ inside $F$, but its values can be dependent, or even $0$. Each class $\nu(c_i) + p\Gamma_F$ is a translate of $p\Gamma_F$, which has the rational rank $m$. A $\mathbb{Q}$-subspace of dimension less than $m$ cannot contain such a class. So we can choose the values one by one.
 
@@ -278,7 +278,7 @@ The next lemma completes the family to $m$ elements. The new elements need value
 
 Status: a claim with a written proof. Part 1 is Lemma 6.8.2, and part 2 is Lemma 6.6.6. The proofs of both had one line by line check inside the project by a reader of the project who did not write them, and no false step was found. This text had no check by a second person. No outside expert has read it.
 
-This statement is not in Lean.
+Lean: part 1 is `Singularity.T3PBasisChoice.exists_good_family`, and part 2 is `exists_good_family_of_isIndependentModP` (tamnd/singularity-lean#843). Steps 3 to 5 of the proof of part 1 are `Singularity.T3PBasisExchange.exists_isPBasis_add_mul_family` (tamnd/singularity-lean#818), with no use of differentials. The rational rank enters as $m$ values of $F$ that are linearly independent over $\mathbb{Q}$, and $d \le m$ is a hypothesis. No named hypothesis.
 
 The idea. Start from a $p$-basis $y_1, \dots, y_d$ of $\hat F$ with good values, and add $y_{d+1}, \dots, y_m$ with values that keep the independence. The $y_i$ with $i > d$ may be $p$-dependent on the others. So we replace $y_i$ by $y_i + \lambda_iz_i$, where $z_i$ is an element of a $p$-basis of $F$ with a larger value. The values do not change. The family is $p$-independent exactly when the wedge product of the differentials is not $0$, and this wedge product depends on $\lambda$ through a nonzero polynomial.
 
@@ -342,7 +342,7 @@ Lean: for the wild fields with $d \le m$, `Singularity.T3Assembly.localUniformiz
 
 Status: a claim with a written proof. This is the part of Corollary 6.8.14 with items 1 to 3, and items 1 to 3 of Corollary 7.2.18. The proof of item 1 to item 2 is now in this chapter. No outside expert has read it.
 
-This statement is not in Lean.
+Lean: the step from item 1 to item 2 is `Singularity.T3CaseDAtMostM.exists_good_x` (tamnd/singularity-lean#882), and the step from item 3 to item 1 is Corollary 7.2.13, `Singularity.T3ClosurePDegree.finiteDimensional_and_pDegree_closure_le_of_subset` (tamnd/singularity-lean#811). Lean does not join them in one statement. No named hypothesis.
 
 *Proof.* Item 1 gives item 2 by Theorem 7.3.12. Item 2 gives item 3 with $z = x$. Item 3 gives item 1 by Corollary 7.2.13. $\square$
 
@@ -392,7 +392,7 @@ This statement is not in Lean.
 - The text of this section, Examples 7.3.2, 7.3.5, 7.3.8 and 7.3.11, Remark 7.3.16 and the exercises are new and had no check by a second person.
 - We found no false step in the proofs of Chapter 6 that this section restates. Remark 7.3.16 lists the points where this text adds steps or separates dependences.
 - M($F$) in Corollary 7.3.14 depends on Proposition 3.50.7, Theorem 3.47.2 in case (a) and Lemma 3.45.8.
-- No outside expert has read this section. Lean proves only the step in the value group of Lemma 7.3.9 (on `main`). In the Lean assembly on `main` (tamnd/singularity-lean#720), Theorem 7.3.12 is a named hypothesis, and Corollary 7.3.14 is proved from named hypotheses. Section 7.9 describes it. Later Lean work proves Theorem 7.3.12 (tamnd/singularity-lean#882) and Corollary 7.3.13 (tamnd/singularity-lean#908), with no named hypothesis, for a complete algebraically closed $\Omega$. The bridge to the named hypothesis `HRSmall` of the assembly is not in Lean.
+- No outside expert has read this section. On `main`, Lean proves only the step in the value group of Lemma 7.3.9. In the Lean assembly on `main` (tamnd/singularity-lean#720), Theorem 7.3.12 is a named hypothesis, and Corollary 7.3.14 is proved from named hypotheses. Section 7.9 describes it. Later Lean work proves Lemmas 7.3.1, 7.3.3, 7.3.6, 7.3.9 and 7.3.10, Theorem 7.3.4 and Proposition 7.3.7, with no named hypothesis (tamnd/singularity-lean#754, tamnd/singularity-lean#796, tamnd/singularity-lean#817, tamnd/singularity-lean#818, tamnd/singularity-lean#824, tamnd/singularity-lean#836, tamnd/singularity-lean#843). It also proves Theorem 7.3.12 (tamnd/singularity-lean#882) and Corollary 7.3.13 (tamnd/singularity-lean#908), with no named hypothesis, for a complete algebraically closed $\Omega$. The bridge to the named hypothesis `HRSmall` of the assembly is not in Lean.
 
 ### Notes and references
 
