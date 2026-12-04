@@ -344,7 +344,7 @@ The idea. HR($F$) is the central property (Theorem 7.1.3). For $d \le 1$ it hold
 
 *Proof.* Step 1: HR($F$). We have $d \le m + 1 = 2$ (Lemma 7.2.3). If $d \le 1$, Theorem 7.1.3, part 1, which is Theorem 7.3.12, gives HR($F$). If $d = 2$, Theorem 7.7.15 gives (UP$_1$), and Theorem 7.1.3, part 2, which is Theorem 7.4.27, part 4, gives HR($F$).
 
-Step 2: M($F$) and local uniformization. By Lemma 7.7.1, $\Gamma_F = p\Gamma_F$ is not finitely generated. So Theorem 7.5.36, from 3 to 1, gives M($F$), and its proof in this case uses only Theorems 7.5.11, 7.5.12 and 7.5.13 and the facts (Hen1) to (Hen6), not Theorem 3.47.2. Lemma 7.5.3 gives local uniformization. Corollary 7.5.39 gives local uniformization also without M.
+Step 2: M($F$) and local uniformization. By Lemma 7.7.1, $\Gamma_F = p\Gamma_F$ is not finitely generated. So Theorem 7.5.36, from 3 to 1, gives M($F$), and its proof in this case uses only Corollary 5.12.4, part 1, Lemma 7.5.45 and the facts (Hen1) to (Hen6), not Theorems 7.5.11 to 7.5.13 and not Theorem 3.47.2. Lemma 7.5.3 gives local uniformization. Corollary 7.5.39 gives local uniformization also without M.
 
 By Definition 7.1.2, part 1, this is T3($1$). $\square$
 
@@ -353,7 +353,7 @@ By Definition 7.1.2, part 1, this is T3($1$). $\square$
 - (UP$_1$), Theorem 7.7.15. It quotes [Gir83, Théorème 2.4 and Proposition 1.5], with (G1) to (G4) and with the corrections of Section 3.37 to the proof of [Gir83, Lemma 2.3]. Inside the handbook it uses Lemma 6.12.3 (with [Mat, Theorem 29.4]), Proposition 6.12.4 (with [Mat, Theorem 8.4]), Lemma 6.12.6, Proposition 6.12.11, Lemma 6.12.15, Proposition 7.4.28, parts 3 and 4, Lemma 7.4.10, part 1, and [Mat, Theorem 20.3].
 - Theorem 7.4.27, part 4. It uses Theorem 7.4.19, which quotes [Tem13, Theorem 3.2.6] and [KK05, Theorem 3.4] and uses the facts (A1) to (A6) of Section 7.4.
 
-Step 1 for $d \le 1$ uses Theorem 7.3.12 and nothing quoted from outside the volume beyond what Section 7.3 lists. Step 2 uses Theorem 7.5.36 for a group that is not finitely generated: Theorem 7.5.11 ([Kuh10]), Theorem 7.5.12 ([Nar21]), Theorem 7.5.13 ([NN]), and (H1) to (H6). The route does not use [CP19], [CJS20], Theorem 3.48.7, Theorem 3.47.2 or Theorem 5.1.1. Corollary 7.1.5 is not needed for T3($1$); it adds the converse, and the converse uses Theorem 5.1.1.
+Step 1 for $d \le 1$ uses Theorem 7.3.12 and nothing quoted from outside the volume beyond what Section 7.3 lists. Step 2 uses Theorem 7.5.36 for a group that is not finitely generated: Corollary 5.12.4, part 1, Lemma 7.5.45, and (H1) to (H6). It does not use Theorem 7.5.11 ([Kuh10]), Theorem 7.5.12 ([Nar21]) or Theorem 7.5.13 ([NN]). The route does not use [CP19], [CJS20], Theorem 3.48.7, Theorem 3.47.2 or Theorem 5.1.1. Corollary 7.1.5 is not needed for T3($1$); it adds the converse, and the converse uses Theorem 5.1.1.
 
 Status: a remark. It reads the dependencies off the proofs named.
 
@@ -533,6 +533,6 @@ The generator of Lemma 7.7.6 is the saturated generator of the $p$-closed foliat
 - [CP08] V. Cossart and O. Piltant, Resolution of singularities of threefolds in positive characteristic I, J. Algebra 320 (2008), 1051-1082. Named as context in Remark 7.7.23. Not read for this section.
 - [CP09] V. Cossart and O. Piltant, Resolution of singularities of threefolds in positive characteristic II, J. Algebra 321 (2009), 1836-1976. Named as context in Remark 7.7.23. Not read for this section.
 - [Tem13] and [KK05]: through Theorem 7.4.19, in Corollary 7.7.16.
-- [Kuh10]: through Theorem 7.5.11, in Corollary 7.7.16.
+- [Kuh10]: Theorem 7.5.11 quotes it. Corollary 7.7.16 does not need it, since Theorem 7.5.30 uses Corollary 5.12.4, part 1, in its place.
 - [Kuh-book] F.-V. Kuhlmann, Valuation Theory, book in preparation. Used: completions and the extension of valuations, through Sections 7.4 and 6.12.
 - [Mat] H. Matsumura, Commutative Ring Theory, Cambridge University Press, 1986. Used: Theorem 20.3 (regular local rings are factorial) in Lemma 7.7.6, and Theorems 8.4 and 29.4 through Proposition 6.12.4 and Lemma 6.12.3.
