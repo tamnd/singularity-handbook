@@ -322,7 +322,7 @@ Status: proved here.
 
 *Proof.* Let $\mathfrak{d} = \{e \in E : es \in E\}$, an ideal of $E$. Let $Q$ be a prime with $\mathfrak{a} \not\subseteq Q$. Then $s = e/t$ with $e \in E$ and $t \in E \setminus Q$, so $t \in \mathfrak{d} \setminus Q$. So each prime that contains $\mathfrak{d}$ contains $\mathfrak{a}$, and $\mathfrak{a} \subseteq \sqrt{\mathfrak{d}}$. Since $E$ is Noetherian, $\mathfrak{d}$ contains a power of its radical [AM69, Proposition 7.14]. So $\mathfrak{a}^N \subseteq \mathfrak{d}$ for some $N$. $\square$
 
-The lemma says that a rational function whose poles lie in $V(\mathfrak{a})$ becomes regular after multiplication by a power of $\mathfrak{a}$. This is the algebra behind [Har, Chapter II, Lemma 5.3]. The theorem of Deligne uses it twice. Vojta uses instead the extension of coherent sheaves [EGA I, 9.5.10] and the twist by a power of an ideal.
+The lemma says that a rational function whose poles lie in $V(\mathfrak{a})$ becomes regular after multiplication by a power of $\mathfrak{a}$. This is the algebra behind [Har, Chapter II, Lemma 5.3]. The theorem of Deligne uses it twice. Vojta uses instead the extension of coherent sheaves from an open subscheme (Vojta, Lemma 1.2) and the projective completions of his Lemma 2.3.
 
 The next lemma moves an ideal sheaf from one model to another along a quasi-domination. In scheme language it pulls back an ideal sheaf along the map $W \dashrightarrow X$ on the domain of definition, and then extends it to $W$. The extension of an ideal sheaf from an open subscheme is Lemma 1.2 of Vojta.
 
