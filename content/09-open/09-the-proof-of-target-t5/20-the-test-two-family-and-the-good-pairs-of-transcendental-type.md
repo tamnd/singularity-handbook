@@ -580,7 +580,7 @@ By Corollary 9.20.18 and Proposition 9.20.24, the Test 2 family with $\vartheta^
 
 **Question 9.20.33 (a defect of $h(k(u_1, u_2, w))$).** Let $k = \overline{\mathbb{F}}_2$ and $B = K_0(\vartheta) = k(u_1, u_2, w)$. Does $h(B)$ have an immediate algebraic extension in $\mathbb{M}$ that is not contained in the completion of $h(B)$? Equivalently: is there $\beta \in B^{ac}$ such that $\nu(\beta - h(B))$ is bounded above and has no largest element?
 
-Status: reduced. It is the round 16 target of the referee report on the round 15 research notes. Section 9.21 reduces it to Question 9.21.28: by Theorem 9.21.16, a "no" to Question 9.20.33 is the same as a "yes" to Question 9.21.28, which asks whether $h(B)$ is relatively algebraically closed in $H$. Both questions are open. A "no" means that regime (A) is empty for $\vartheta^\circ = \vartheta$ (Proposition 9.20.24), so every field of Question 3.59.23 lies in cell 3 and has M (Corollary 9.20.18). That answers Question 3.59.23 positively. A "yes" gives, by the proof of Proposition 9.20.24, explicit members $z \in H$ of regime (A). These are the first members of regime (A), and they are candidates for cell 4 with $\tau = 2$.
+Status: answered. Corollary 9.31.7 answers this question: the answer is no, since $h(B)$ is algebraically maximal. It is the round 16 target of the referee report on the round 15 research notes. Section 9.21 reduces it to Question 9.21.28: by Theorem 9.21.16, a "no" to Question 9.20.33 is the same as a "yes" to Question 9.21.28, which asks whether $h(B)$ is relatively algebraically closed in $H$. Section 9.31 answers both questions. A "no" means that regime (A) is empty for $\vartheta^\circ = \vartheta$ (Proposition 9.20.24), so every field of Question 3.59.23 lies in cell 3 and has M (Corollary 9.20.18). That answers Question 3.59.23 positively. A "yes" gives, by the proof of Proposition 9.20.24, explicit members $z \in H$ of regime (A). These are the first members of regime (A), and they are candidates for cell 4 with $\tau = 2$.
 
 This statement is not in Lean.
 
@@ -600,7 +600,7 @@ The following plan comes from Section H of the referee report. It is a plan, not
 
 ### What this section does not prove
 
-- It gives no member of regime (A), and so no field of the family outside cell 3. Question 9.20.33 is open. Section 9.21 reduces it to Question 9.21.28.
+- It gives no member of regime (A), and so no field of the family outside cell 3. Section 9.21 reduces Question 9.20.33 to Question 9.21.28, and Corollary 9.31.7 answers it with no. By Corollary 9.31.8, regime (A) is empty.
 - It gives no field in cell 4. The heuristic of Remark 9.20.26 suggests that a member of regime (A) repeats the problem one level up, but this is not proved.
 - It does not decide $\tau$ for the field of Example 9.20.22, and it does not decide whether $\vartheta^\circ \in \operatorname{cl}(z)$ in regime (b1) in general.
 - It does not prove Remark 9.20.16, the extension of Theorem 9.20.15 to other characteristics and other elements $\eta$.
@@ -612,7 +612,7 @@ The following plan comes from Section H of the referee report. It is a plan, not
 - Definition 9.20.1 is a definition of this project.
 - Lemmas 9.20.2, 9.20.3, 9.20.4, 9.20.14 and 9.20.31, Propositions 9.20.5 to 9.20.9, 9.20.12, 9.20.23, 9.20.27, 9.20.28, 9.20.30 and 9.20.32, Theorems 9.20.15 and 9.20.17, Corollaries 9.20.13 and 9.20.18 to 9.20.20, and Examples 9.20.10, 9.20.11, 9.20.21 and 9.20.22 are results of this project from the round 15 research notes. The referee report on them checked each of them, and this section applies all the repairs that it asks for.
 - Proposition 9.20.24 and Example 9.20.25 come from the referee report on the round 15 research notes. The proof of Proposition 9.20.24 for every algebraically closed $k$, in place of countable $k$, comes from the referee report on the round 16 research notes.
-- Remark 9.20.16 and Remark 9.20.26 are heuristics. Conjecture 9.20.29 is a conjecture. Question 9.20.33 is open, and Section 9.21 reduces it to Question 9.21.28.
+- Remark 9.20.16 and Remark 9.20.26 are heuristics. Conjecture 9.20.29 is a conjecture. Section 9.21 reduces Question 9.20.33 to Question 9.21.28, and Corollary 9.31.7 answers it with no.
 - Compared with the research notes, this section is weaker in these points. Remark 9.20.16 is only a heuristic. The heuristic computations of the research notes on Artin-Schreier roots in $H$ are replaced by Example 9.20.25. Proposition 9.20.30, part 2, makes no claim on transcendence in the dense case. The remark of the referee report that purely inseparable immediate extensions inside the completion give only dense $z$ is not included.
 - The referee report gives $\lambda'_1 = -\sqrt2$ in Proposition 9.20.27. The correct value is $-1$, by Lemma 9.20.2, part 2. The value $-\sqrt2$ is $\nu(t_2)$.
 - Theorem 9.20.17 holds for every algebraically closed field $k$ of characteristic $2$, in particular for $k = \overline{\mathbb{F}}_2$. So, for the Test 2 family, the limitation of Theorem 9.18.1 to fields $k$ with many algebraically independent elements does not hold.

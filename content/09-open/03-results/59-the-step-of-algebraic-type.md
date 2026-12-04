@@ -399,7 +399,7 @@ This does not settle Question 3.59.23. We do not know an explicit $z$ outside th
 
 Here $F = E(\vartheta + z) = k(u_1, u_2, t_2, \zeta)$ is a rational function field of transcendence degree 4 over $k$. The valuation has rank one, rational rank 2 and residue field $k$, and $F$ is immediate over $K_0$. M($E$) holds, and $t_2$ has algebraic type over $E$, with $d = 2$ and $\delta = -1$ (Example 3.59.18).
 
-Status: open. The answer is yes when $\vartheta$ lies in the closure of $K_0(z)$ or has a transcendental approximation type over $K_0(z)$ (Proposition 3.59.22). Section 9.20 shows that the answer is yes whenever $z$ is of transcendental type over $K_0(\vartheta)$ (Corollary 9.20.19). So the question is open only in a part of case (c) of Example 3.59.21. The answer is yes for all $z$ if $h(K_0(\vartheta))$ has no immediate algebraic extension outside its completion (Proposition 9.20.24 and Question 9.20.33). A positive answer for all such $z$ would not prove local uniformization in dimension 4. It would remove one explicit family of obstructions.
+Status: answered. Corollary 9.31.8, part 3, answers this question: the answer is yes for every such $z$, since $h(K_0(\vartheta))$ is algebraically maximal (Corollary 9.31.7). Before Section 9.31 the question was open. The answer is yes when $\vartheta$ lies in the closure of $K_0(z)$ or has a transcendental approximation type over $K_0(z)$ (Proposition 3.59.22). Section 9.20 shows that the answer is yes whenever $z$ is of transcendental type over $K_0(\vartheta)$ (Corollary 9.20.19). So the question is open only in a part of case (c) of Example 3.59.21. The answer is yes for all $z$ if $h(K_0(\vartheta))$ has no immediate algebraic extension outside its completion (Proposition 9.20.24 and Question 9.20.33). A positive answer for all such $z$ would not prove local uniformization in dimension 4. It would remove one explicit family of obstructions.
 
 This statement is not in Lean.
 
@@ -438,13 +438,13 @@ This part is heuristic. It records three attempts and the point where each one s
 ### Three open statements
 
 - (a) The descent inside the henselization, Question 3.59.15. It is answered in transcendence degree 2 by Proposition 3.59.16: there $F \subseteq k(y_1, y_2)^h$ for the parameters $y_1, y_2$ of a regular local ring given by the theorem of Abhyankar, and M goes up from $k(y_1, y_2)$ by Lemma 3.45.8. In transcendence degree 3 or more it is open.
-- (b) The smallest open case, Question 3.59.23, in dimension 4 with $p = 2$.
+- (b) The smallest open case, Question 3.59.23, in dimension 4 with $p = 2$. Corollary 9.31.8, part 3, answers it with yes.
 - (c) Henselian rationality for the purely inseparable step at the second level. For $g = X^q - b$, the root $\eta$ is not in $F^h$, so Theorem 3.59.14 does not apply, and Proposition 3.59.25 needs a generator inside $F$. Section 3.60 takes up this question.
 
 ### What this section does not prove
 
 - It does not solve the step of algebraic type. For a base $E$ with M and an immediate transcendental $t$ of algebraic type over $E$, we do not know in general whether M($E(t)$) holds.
-- It does not answer Question 3.59.15 in transcendence degree 3 or more, and it does not answer Question 3.59.23.
+- It does not answer Question 3.59.15 in transcendence degree 3 or more, and it does not answer Question 3.59.23. Corollary 9.31.8, part 3, answers it.
 - It does not prove that the chain of key polynomials of Remark 3.59.6 is finite, and it does not use finiteness.
 - It does not treat valuations of rank more than one, and it does not treat dimension 3 with a value group of rational rank 1 that is not discrete.
 - It does not prove local uniformization or resolution of singularities in characteristic $p$ in dimension 4 or more. That problem is open.
@@ -455,7 +455,7 @@ This part is heuristic. It records three attempts and the point where each one s
 - Definition 3.59.1 is a definition of this project. Lemmas 3.59.2, 3.59.3 and 3.59.12 and Proposition 3.59.24 are elementary. Lemma 3.59.3 is the lemma of Kaplansky with no assumption on the type ([Kap42], [KV, Lemmas 5.1 and 5.2]).
 - Propositions 3.59.4, 3.59.5, 3.59.7, 3.59.8 and 3.59.10, Theorems 3.59.9, 3.59.13 and 3.59.14, Corollary 3.59.11, and Propositions 3.59.16, 3.59.20, 3.59.22 and 3.59.25 are results of this project, with the cited input named in their status lines. The proofs are new in this form, and they are not yet in a journal. Parts of Propositions 3.59.4 and 3.59.5 are known in the language of key polynomials. We did not search the literature for the other statements, and we do not claim that they are new.
 - Remark 3.59.6 is heuristic in its quoted part. The three routes that do not work are heuristic. The sentences on the order $d$ in the last variable, after Proposition 3.59.7 and in the relation with embedded local uniformization, are heuristic. The relation of H2 with the second plateau is heuristic.
-- Questions 3.59.15 and 3.59.23 are open.
+- Question 3.59.15 is open. Corollary 9.31.8, part 3, answers Question 3.59.23 with yes.
 - Examples 3.59.18 and 3.59.19 are proved. Their numbers were computed by hand and checked again by a computer program in exact arithmetic.
 - Quoted input, with its source. The density of a field of rank one in its henselization (Theorem 4.2.11, part 3, from Engler and Prestel, Section 2.4; also [Kuh-book] and [KV, proof of Lemma 10.1]): quoted, not checked in the primary source. The unique extension of the valuation of a henselian field (fact (b) of Section 3.45, from [Kuh-book]): quoted, not checked. The theorem of Ostrowski (Volume 3, Theorem 3.1.4, from [Kuh-book]): quoted, not checked. Krasner's lemma (Volume 5, Lemma 4.10.1): proved there. The henselian property of $H$ ([Kuh-book]; Theorem 4.2.7, a theorem of Krull): quoted, not checked. The theory of limit key polynomials ([Vaq07] and the paper of Novacoski and Spivakovsky): quoted, not checked, and used only in Remark 3.59.6. The theorem of Abhyankar for surfaces (Volume 3, Theorem 4.1.4, [Abh56s]): quoted, not checked, and used only in Proposition 3.59.16.
 - The proofs were read inside the project only, by two readers of the project and in a line by line check. An outside expert has not yet read them. In Lean one case of Corollary 3.59.11 is proved (`Singularity.T5Transcendental.propertyMSecondLevelTranscendental_holds`). Definition 3.59.1, Lemma 3.59.2 and Proposition 3.59.4 are in Lean as boxes G1 and G2, with the theorem of Ostrowski as a hypothesis in part 6 of Proposition 3.59.4. Parts 1, 2 and 4 of Theorem 3.59.14 are proved in Lean too, as boxes G3, G5 and G4 of the Lean plan of Target T5 (tamnd/singularity-lean#886, #898 and #921). The map has no nodes for the new statements yet.

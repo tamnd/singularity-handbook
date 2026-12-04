@@ -570,7 +570,7 @@ From degree $7$ on, the following heuristic suggests that both pushes can occur.
 
 **Question 9.23.27 (the reduced removal lemma).** Let $c \in K_0[Y]$ be in the normal form of Lemma 9.23.17, part 5, let $M$ be large, and let $\mu \in (\lambda^{M+1}, 2\lambda^{M+1})$. Can the loop end with $(i, 0)$, $i$ odd, as the minimizer after alternative 1 or alternative 2 of Proposition 9.23.25 has happened?
 
-Status: open.
+Status: open in this literal form, and no longer needed. Theorem 9.31.2 shows that an end in case (c) never hides an element of $\varphi(H_\Delta)$, and Corollary 9.31.3 proves the removal lemma in every degree (Remark 9.31.4).
 
 This statement is not in Lean.
 
@@ -591,7 +591,7 @@ By Proposition 9.23.25 and Lemma 9.23.17, part 5, a negative answer, for $K_0$ a
 - It does not decide Question 9.23.11. So we do not know whether a field of cell 4, or of (O2), embeds into $H = k((t^\Gamma))$ over $K_0$, nor whether $K_0^h$ has a unique maximal immediate extension.
 - The embeddings of Theorems 9.23.1 and 9.23.3 do not cure (V1). Their targets have $p$-divisible value groups, and the steps of the chain of Section 9.19 live over $U^r$ or $K^*$.
 - Theorems 9.20.15 and 9.20.17, Theorem 9.21.16 and the generic point lemma are not transferred to cell 4. They need explicit expansions, and an embedding gives none.
-- It does not decide Question 9.23.27. So polynomials of degree at least $7$ and the elements of $B$ that are not polynomials in $Y$ stay open, and so does Question 9.21.28.
+- It does not decide Question 9.23.27. So polynomials of degree at least $7$ and the elements of $B$ that are not polynomials in $Y$ stay open here. Corollary 9.31.3 and Theorem 9.31.6 treat them, and Corollary 9.31.7 answers Question 9.21.28.
 - It does not extend the loop to rational functions, beyond the inequality of Lemma 9.23.19.
 
 ### The next step
@@ -611,7 +611,7 @@ Over the perfect field $K^*$ every Artin-Schreier defect extension is independen
 - Corollary 9.23.5, Lemma 9.23.7, Propositions 9.23.8, 9.23.9, 9.23.10, 9.23.12 and 9.23.13, and all results of Part B are results of this project. Their proofs in this section have not had an outside reading. Proposition 9.23.9 rests on a check of the proofs of the listed results.
 - Proposition 9.23.8 is relative to [Kap42, Theorems 2 and 3]. Proposition 9.23.10 is relative to [Kap42, Theorems 2 to 4] and [Kuh10, Theorem 1.1].
 - Part B uses the generic point lemma, Lemma 9.22.14, in case (b) of Proposition 9.23.20, and so in Theorem 9.23.26.
-- Questions 9.23.11 and 9.23.27 are open. Remark 9.23.14 proposes a text for Remark 9.19.16(b)(3), which this section does not edit.
+- Questions 9.23.11 and 9.23.27 are open. Question 9.23.27 is open only in its literal form, and Section 9.31 makes it unnecessary. Remark 9.23.14 proposes a text for Remark 9.19.16(b)(3), which this section does not edit.
 - The numbers of the theorems in [EP] are not cited, since we did not compare them with the source. The equivalence of the two forms of hypothesis A, due to Whaples and Delon, was not compared with the sources.
 - No outside expert has read this section.
 - None of these statements is in Lean.
