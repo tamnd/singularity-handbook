@@ -1,7 +1,7 @@
 ---
 title: Finite sets of valuations
 nodes: [SG000000BQ, SG000000C6, SG000000C9, SG000000CG]
-sources: [KK05, Kuh10, Abh56, Har, Mat, Stacks, ZS2, Liu, BH, Ful93, KKMS, Cut20]
+sources: [KK05, Kuh10, Abh56, Har, Mat, Stacks, ZS2, Liu, BH, Ful93, KKMS, Cut20, CJS20, Hir64, Eis95, EGA4]
 status: drafted
 drafted_by: writer
 reviewed_by: []
@@ -726,7 +726,7 @@ For a valuation that is not Abhyankar, $\mathrm{LU}^{\rm reg}$ contains local un
 
 Lean: none.
 
-Status: open. Both valuations are Abhyankar of rank 2, so both have local uniformization, and neither is known to have $\mathrm{LU}^{\rm reg}$. Their value groups $\mathbb{Z} \times (\mathbb{Z} + \mathbb{Z}\sqrt6 + \mathbb{Z}\sqrt7)$ and $\mathbb{Z} \times (\mathbb{Z} + \mathbb{Z}\sqrt2 + \mathbb{Z}\sqrt3)$ are not isomorphic as ordered groups. An isomorphism would map the convex subgroup of rank 1 onto the convex subgroup of rank 1 by a positive homothety, by the theorem of Hölder, and then $\sqrt2 \in \mathbb{Q}(\sqrt6, \sqrt7)$, which is false. Neither valuation is monomial in the coordinates of the other: $\nu_2(x_2) = \nu_2(y_2 - y_1) = (0, 1) = \nu_2(x_1)$, and $\nu'_2(y_2) = \nu'_2(x_2 + x_1) = (0, 1) = \nu'_2(y_1)$. So the pair is an instance of Problem 12.18.30, and Theorem 12.18.45 does not apply. It is the case of Problem 12.18.30 closest to what is known. It follows from Problem 12.18.49 for $\nu_2$ or for $\nu'_2$, with Theorem 12.18.15, or from Conjecture 12.18.32.
+Status: solved, given [CJS20, Theorem 0.2] (Hypothesis 12.18.70), by Corollary 12.18.73, part 1. Without this hypothesis it is open. Both valuations are Abhyankar of rank 2, so both have local uniformization. Their coarsenings $\mathrm{ord}_{y_4}$ and $\mathrm{ord}_{x_4}$ are divisorial, and Theorem 12.18.72 gives $\mathrm{LU}^{\rm reg}$ for both, given the hypothesis. Without it, Theorem 12.18.61 and Corollary 12.18.67 give $\mathrm{LU}^{\rm reg}(\nu'_2; M)$ only on the models $M$ where the center of $\mathrm{ord}_{x_4}$ is a divisor, is the point $c_M(\nu'_2)$, or is singular. Their value groups $\mathbb{Z} \times (\mathbb{Z} + \mathbb{Z}\sqrt6 + \mathbb{Z}\sqrt7)$ and $\mathbb{Z} \times (\mathbb{Z} + \mathbb{Z}\sqrt2 + \mathbb{Z}\sqrt3)$ are not isomorphic as ordered groups. An isomorphism would map the convex subgroup of rank 1 onto the convex subgroup of rank 1 by a positive homothety, by the theorem of Hölder, and then $\sqrt2 \in \mathbb{Q}(\sqrt6, \sqrt7)$, which is false. Neither valuation is monomial in the coordinates of the other: $\nu_2(x_2) = \nu_2(y_2 - y_1) = (0, 1) = \nu_2(x_1)$, and $\nu'_2(y_2) = \nu'_2(x_2 + x_1) = (0, 1) = \nu'_2(y_1)$. So the pair is an instance of Problem 12.18.30, and Theorem 12.18.45 does not apply. It is the case of Problem 12.18.30 closest to what is known. Without the hypothesis, it follows from a proof of Lemma 12.18.71 that does not use [CJS20], from Problem 12.18.49 for $\nu_2$ or for $\nu'_2$ with Theorem 12.18.15, or from Conjecture 12.18.32.
 
 ### $\mathrm{LU}^{\rm reg}$ for Abhyankar valuations of rank 2
 
@@ -1111,6 +1111,112 @@ The blowup of a regular scheme in a closed point is regular, so the hypothesis t
 Lean: none.
 
 Status: from the research note on $\mathrm{LU}^{\rm reg}$ in rank 2; one referee has checked it. Items 1, 2 and 5 are proved or cited. Item 3 is a heuristic at the referee's request, and item 4 states an expectation.
+
+### Results conditional on embedded resolution of surfaces
+
+The results of this subsection use one published theorem that this handbook does not prove: the embedded resolution of surfaces of Cossart, Jannsen and Saito [CJS20, Theorem 0.2]. We state the form that we use as Hypothesis 12.18.70, and each result below names it in its statement. The theorem lets us blow up a closed subscheme $Y$ of $\mathrm{Reg}\, M$ through the center of a valuation. First we make $Y$ regular by blowups whose centers avoid the points where $Y$ is already regular. Then we blow up the regular strict transform, and the result stays regular. The theorem needs $\dim Y \le 2$, and this holds because $n \le 4$. This is the only use of $n \le 4$ in this section.
+
+**Hypothesis 12.18.70 (embedded resolution of surfaces [CJS20, Theorem 0.2]).** Let $U$ be a regular excellent noetherian scheme, and let $Y \subseteq U$ be a reduced closed subscheme with $\dim Y \le 2$. Then there are a finite sequence of morphisms $U_m \to U_{m-1} \to \dots \to U_0 = U$ and closed subschemes $D_j \subseteq U_j$, $j < m$, with these properties. Put $Y_0 = Y$.
+
+1. $U_{j+1} = \operatorname{Bl}_{D_j} U_j$, and $Y_{j+1}$ is the strict transform of $Y_j$ in $U_{j+1}$.
+2. Each $D_j$ is regular, and $D_j \subseteq \mathrm{Sing}\, Y_j$.
+3. Each $U_j$ is regular, and $Y_m$ is regular.
+4. The composite $U_m \to U$ is proper and surjective, and it is an isomorphism over $U \setminus \mathrm{Sing}\, Y$.
+
+Lean: `Singularity.EmbeddedResolutionSurface` (the statement only, in a weaker form, and not proved in Lean). The Lean statement asks for one proper morphism, not for a sequence of blowups. So it does not give the centers $D_j$, which the proofs below use.
+
+Status: a published theorem [CJS20, Theorem 0.2 and the paragraph after it], arXiv:0905.2191v2 (2013), Springer Lecture Notes in Mathematics 2270 (2020). Theorem 2.1.3 states a weaker form. The centers in the singular locus of the strict transform and the isomorphism over $U \setminus \mathrm{Sing}\, Y$ are in the paragraph after [CJS20, Theorem 0.2]. This handbook does not prove it, and we have not checked its proof. The referee of the research note on $\mathrm{LU}^{\rm reg}$ in rank 2 checked that the statement fits this use. The bound on the dimension is on $Y$ only, not on $U$. The ambient scheme $U$ must be regular and excellent. In the form without a boundary, the centers lie in the singular locus of the strict transform. We apply the hypothesis only to open subschemes $U$ of normal projective models that are regular. They are of finite type over $k$, so they are excellent [EGA4, Scholie 7.8.3]. Statements 12.18.71 to 12.18.74 and 12.18.76 are proved here given Hypothesis 12.18.70, and their statements say so.
+
+Monoidal transforms. Let $A$ be a regular local ring with the fraction field $K$, and let $\mu$ be a valuation of $K/k$ that dominates $A$, that is, $A \subseteq \mathcal{O}_\mu$ and $\mathfrak{m}_\mu \cap A = \mathfrak{m}_A$. Let $Q$ be a prime ideal of $A$ such that $A/Q$ is regular. Then $Q$ is generated by a part of a regular system of parameters of $A$ [Mat, Theorem 14.2]. The *monoidal transform* of $A$ with the center $Q$ along $\mu$ is the local ring at the center of $\mu$ on $\operatorname{Bl}_Q \operatorname{Spec} A$. The blowup is proper over $\operatorname{Spec} A$, so this center exists. The blowup of a regular scheme along a regular closed subscheme is regular [Liu, Theorem 8.1.19], so the monoidal transform is a regular local ring that $\mu$ dominates. For $Q = \mathfrak{m}_A$ it is the *quadratic transform* of $A$ along $\mu$. This is the step of Lemma 12.18.68.
+
+**Lemma 12.18.71 (one quadratic transform inside the regular locus, given [CJS20]).** Assume $n \le 4$ and Hypothesis 12.18.70. Let $W$ be a normal projective model, let $U \subseteq W$ be an open subscheme that is regular, and let $\mu$ be a valuation of $K/k$ whose center $x_\mu = c_W(\mu)$ lies in $U$. Put $A = \mathcal{O}_{W, x_\mu}$, and assume $\dim A \ge 2$. Then there is a projective birational morphism $g \colon W' \to W$, with $W'$ a normal projective model, such that $g^{-1}(U)$ is regular and $\mathcal{O}_{W', c_{W'}(\mu)}$ is the quadratic transform of $A$ along $\mu$.
+
+Lean: none.
+
+Status: proved in the research note on $\mathrm{LU}^{\rm reg}$ in rank 2, given [CJS20, Theorem 0.2]; one referee has checked it. The note states it for a divisorial $\mu$, but the proof does not use this. New in this handbook. No outside expert has read it yet.
+
+*Proof.* Let $Y$ be the closure of $x_\mu$ in $U$, with the reduced structure. It is integral with the generic point $x_\mu$, and $\dim Y = n - \dim A \le 2$, because $W$ is a variety of dimension $n \le 4$ and $\dim A \ge 2$.
+
+- Embedded resolution. Hypothesis 12.18.70 for $Y \subseteq U$ gives $U_j$, $D_j$ and $Y_j$ for $j \le m$.
+- Globalization. Put $W_0 = W$. Let $\bar D_j$ be the closure of $D_j$ in $W_j$, with the reduced structure, and let $W_{j+1}$ be the normalization of $\operatorname{Bl}_{\bar D_j} W_j$. We show by induction on $j$ that the preimage of $U$ in $W_j$ is $U_j$, as a scheme over $U$. Blowing up commutes with the restriction to an open subscheme. The scheme $D_j$ is regular, so it is reduced, and it is closed in $U_j$. So $\bar D_j \cap U_j = D_j$, and the preimage of $U_j$ in $\operatorname{Bl}_{\bar D_j} W_j$ is $\operatorname{Bl}_{D_j} U_j = U_{j+1}$. This scheme is regular, so it is normal, and the normalization does not change it. Each $W_j$ is a normal projective model, and $W_j \to W$ is projective and birational.
+- The center of $\mu$ does not move. The point $x_\mu$ is the generic point of the reduced scheme $Y$, so $Y$ is regular at $x_\mu$, and $x_\mu \notin \mathrm{Sing}\, Y$. By part 4 of Hypothesis 12.18.70, $U_m \to U$ is an isomorphism over a neighbourhood of $x_\mu$. So the fibre of $W_m \to W$ over $x_\mu$ is one point $y_m \in U_m$, with $\mathcal{O}_{W_m, y_m} = A$, and $y_m$ is the generic point of $Y_m$. A birational morphism maps centers to centers, so $c_{W_m}(\mu) = y_m$.
+- The blowup. Let $\bar Y_m$ be the closure of $Y_m$ in $W_m$, with the reduced structure, let $W'$ be the normalization of $\operatorname{Bl}_{\bar Y_m} W_m$, and let $g \colon W' \to W$ be the composite. Over $U_m$ this is $\operatorname{Bl}_{Y_m} U_m$. Here $Y_m$ is a regular closed subscheme of the regular scheme $U_m$, so $\operatorname{Bl}_{Y_m} U_m$ is regular [Liu, Theorem 8.1.19]. So the normalization changes nothing over $U_m$, and $g^{-1}(U) = \operatorname{Bl}_{Y_m} U_m$ is regular.
+- The local ring. The ideal of $Y_m$ in $\mathcal{O}_{W_m, y_m} = A$ is $\mathfrak{m}_A$, because $y_m$ is the generic point of $Y_m$. The morphism $\operatorname{Spec} A \to U_m$ is flat, and blowing up commutes with flat base change. So $\operatorname{Bl}_{Y_m} U_m \times_{U_m} \operatorname{Spec} A = \operatorname{Bl}_{\mathfrak{m}_A} \operatorname{Spec} A$. The center of $\mu$ on $W'$ maps to $y_m$, so it lies in this fibre product, and its local ring is the local ring at the center of $\mu$ on $\operatorname{Bl}_{\mathfrak{m}_A} \operatorname{Spec} A$. $\square$
+
+**Theorem 12.18.72 ($\mathrm{LU}^{\rm reg}$ when the coarsening is divisorial, given [CJS20]).** Assume $n \le 4$ and Hypothesis 12.18.70. Let $\nu$ be an Abhyankar valuation of $K/k$ of rank 2 whose coarsening $\eta$ of rank 1 is divisorial. Then $\nu$ has $\mathrm{LU}^{\rm reg}$.
+
+Lean: none.
+
+Status: proved in the research note on $\mathrm{LU}^{\rm reg}$ in rank 2 (Theorem B there), given [CJS20, Theorem 0.2]; one referee has checked it. It also uses [KK05], through Lemma 12.18.54 in Theorem 12.18.61. New in this handbook. No outside expert has read it yet.
+
+*Proof.* Normalize $\eta$ so that $\eta K = \mathbb{Z}$. Let $M$ be a normal projective model, with $x$, $R$, $P$ and $x_\eta$ as in the setting. If $x$ is regular, take $W = M$. We first build a projective birational morphism $f_1 \colon W_1 \to M$, with $W_1$ a normal projective model, such that $f_1^{-1}(\mathrm{Reg}\, M) \subseteq \mathrm{Reg}\, W_1$ and $\dim \mathcal{O}_{W_1, c_{W_1}(\eta)} = 1$.
+
+- If $\dim \mathcal{O}_{M, x_\eta} = 1$, take $W_1 = M$.
+- If $x_\eta \in \mathrm{Sing}\, M$, Corollary 12.18.44 for $d = \eta$ gives $f_1$, an isomorphism over $M \setminus Z_M(\eta)$, with $\mathcal{O}_{W_1, c_{W_1}(\eta)} = \mathcal{O}_\eta$. The set $\mathrm{Sing}\, M$ is closed and contains $x_\eta$, so it contains $Z_M(\eta)$. So $f_1$ is an isomorphism over $\mathrm{Reg}\, M$.
+- If $x_\eta \in \mathrm{Reg}\, M$ and $\dim \mathcal{O}_{M, x_\eta} \ge 2$, put $V_0 = M$ and $U_0 = \mathrm{Reg}\, M$. This set is open (Theorem 12.3.6) and regular. Given $V_i$ and an open regular $U_i \subseteq V_i$ that contains $c_{V_i}(\eta)$, with $\dim \mathcal{O}_{V_i, c_{V_i}(\eta)} \ge 2$, Lemma 12.18.71 for $\mu = \eta$ gives $g_i \colon V_{i+1} \to V_i$. Put $U_{i+1} = g_i^{-1}(U_i)$. It is regular, and it contains $c_{V_{i+1}}(\eta)$, because this point maps to $c_{V_i}(\eta) \in U_i$. The rings $R_i = \mathcal{O}_{V_i, c_{V_i}(\eta)}$ are regular, essentially of finite type over $k$ and dominated by $\mathcal{O}_\eta$, and $R_{i+1}$ is the quadratic transform of $R_i$ along $\eta$. By Lemma 12.18.68, $\dim R_i = 1$ for some $i$. Take $W_1 = V_i$. The preimage of $\mathrm{Reg}\, M$ in $W_1$ is $U_i$, which is regular.
+
+Let $x_1 = c_{W_1}(\nu)$ and $P_1 = \mathfrak{m}_\eta \cap \mathcal{O}_{W_1, x_1}$. By Proposition 12.18.8, $(\mathcal{O}_{W_1, x_1})_{P_1} = \mathcal{O}_{W_1, c_{W_1}(\eta)}$, which has dimension 1. So $\operatorname{ht} P_1 = 1$. If $x_1$ is regular, take $W = W_1$. Otherwise Theorem 12.18.61 applies to $W_1$. It gives $g \colon W \to W_1$, an isomorphism over $W_1 \setminus Z_{W_1}(\nu)$, with $c_W(\nu)$ regular. The closed set $Z_{W_1}(\nu)$ lies in $\mathrm{Sing}\, W_1$, so it does not meet $f_1^{-1}(\mathrm{Reg}\, M) \subseteq \mathrm{Reg}\, W_1$. So $g$ is an isomorphism over $f_1^{-1}(\mathrm{Reg}\, M)$, and $(f_1 \circ g)^{-1}(\mathrm{Reg}\, M)$ is regular. $\square$
+
+We note three points.
+
+1. The theorem gives $\mathrm{LU}^{\rm reg}$, not $\mathrm{LU}^{\rm iso}$. In the third case the modification changes $M$ over the regular points of $Z_M(\eta)$. We do not know whether $\mathrm{LU}^{\rm iso}(\nu; M)$ holds when $x_\eta \in \mathrm{Reg}\, M$ and $\dim \mathcal{O}_{M, x_\eta} \ge 2$.
+2. The bound $n \le 4$ is used only to get $\dim Y \le 2$ in Lemma 12.18.71. In characteristic 0 the embedded resolution of Hironaka [Hir64] has no bound on the dimension, but then Remark 12.18.69, item 5, gives $\mathrm{LU}^{\rm reg}$ more directly. In characteristic $p > 0$ and $n = 5$ the sequence of quadratic transforms can pass through centers of codimension 2, where $\dim Y = 3$. So we claim nothing for $n = 5$.
+3. The only cases that need Hypothesis 12.18.70 are the models with $x_\eta \in \mathrm{Reg}\, M$ and $\dim \mathcal{O}_{M, x_\eta} \ge 2$, and with $x$ singular. On all the other models, Theorem 12.18.61 and Corollary 12.18.67 give $\mathrm{LU}^{\rm reg}(\nu; M)$ without it.
+
+**Corollary 12.18.73 (Problem 12.18.50, given [CJS20]).** Assume Hypothesis 12.18.70.
+
+1. Let $\nu_2$ and $\nu'_2$ be as in Problem 12.18.50. Then $\mathrm{Sim}(N_0)$ and $\mathrm{SimLU}(N_0)$ hold for $N_0 = \{\nu_2, \nu'_2, \mathrm{ord}_{y_4}, \mathrm{ord}_{x_4}\}$. In particular $\mathrm{Sim}(\{\nu_2, \nu'_2\})$ holds, and $\mathrm{Fund}_4(N'_0)$ holds for each pair $(V_0, V_1)$ of normal projective models and each $N'_0 \subseteq \{\nu_2, \nu'_2, \mathrm{ord}_{y_4}, \mathrm{ord}_{x_4}\} \cap N(V_0, V_1)$.
+2. Let $n \le 4$, and let $N_0 = \{\nu_0\} \cup N_1 \cup N_2 \cup N_3$ be a finite set of valuations of $K/k$, where $\nu_0$ has local uniformization (for example, $\nu_0$ is an Abhyankar valuation), each member of $N_1$ is an Abhyankar valuation of rank 1, each member of $N_2$ is an Abhyankar valuation of rank 2 whose coarsening of rank 1 is divisorial, and each member of $N_3$ is a coarsening of a member of $\{\nu_0\} \cup N_1 \cup N_2$. Then $\mathrm{Sim}(N_0)$ and $\mathrm{SimLU}(N_0)$ hold. So $\mathrm{Fund}_4(N'_0)$ holds for each pair $(V_0, V_1)$ of normal projective models and each $N'_0 \subseteq N_0 \cap N(V_0, V_1)$.
+
+Lean: none.
+
+Status: proved in the research note on $\mathrm{LU}^{\rm reg}$ in rank 2 (Corollary 3.19 there), given [CJS20, Theorem 0.2]; one referee has checked it. We have made the referee's fix: the sets $N'_0$ lie in $N(V_0, V_1)$. The claim on $\mathrm{SimLU}$ is the step of Theorem 12.18.5, as in Theorem 12.18.45. New in this handbook. No outside expert has read it yet.
+
+*Proof.* Part 1. The proof of Theorem 12.18.46 shows that $\nu_2$ is an Abhyankar valuation of rank 2 with the coarsening $\mathrm{ord}_{y_4}$, which is divisorial. The same computation in $x$, with the weights $(1, \sqrt2, \sqrt3)$, shows that $\nu'_2$ is an Abhyankar valuation of rank 2 with the coarsening $\mathrm{ord}_{x_4}$, which is divisorial. By Theorem 12.18.72, $\nu'_2$ has $\mathrm{LU}^{\rm reg}$. By Volume 5, Theorem 2.2.1 [KK05, Theorem 1.1], $\nu_2$ has local uniformization. Theorem 12.18.15 gives $\mathrm{Sim}(\{\nu_2, \nu'_2\})$. Proposition 12.18.8 adds the coarsenings $\mathrm{ord}_{y_4}$ and $\mathrm{ord}_{x_4}$, one at a time. Theorem 12.18.5 gives $\mathrm{SimLU}(N_0)$, and Proposition 12.18.2 gives the claim on $\mathrm{Fund}_4$.
+
+Part 2. Each member of $N_1$ has $\mathrm{LU}^{\rm reg}$ by Theorem 12.18.43 and Lemma 12.18.35, and each member of $N_2$ has it by Theorem 12.18.72. Theorem 12.18.15 gives $\mathrm{Sim}(\{\nu_0\} \cup N_1 \cup N_2)$. Proposition 12.18.8 adds the members of $N_3$, one at a time. Theorem 12.18.5 and Proposition 12.18.2 give the other claims. $\square$
+
+Part 2 contains Theorem 12.18.45, and part 1 is the case of two valuations of rank 2. We cannot add to $N_2$ the Abhyankar valuations of rank 2 whose coarsening is not divisorial. Theorem 12.18.15 needs $\mathrm{LU}^{\rm reg}(\nu; M)$ on all the models $M$ that occur in its induction, and we cannot choose them. Theorem 12.18.66 and Corollary 12.18.67 give it only on the models where the center of the coarsening is singular, is the point itself, or satisfies (H$_\eta$). The missing models are those of Problem 12.18.75.
+
+**Lemma 12.18.74 (monoidal transforms inside the regular locus, given [CJS20]).** Assume $n \le 4$ and Hypothesis 12.18.70. Let $W$ be a normal projective model, let $U \subseteq W$ be an open subscheme that is regular, and let $\mu$ be a valuation of $K/k$ whose center $x_\mu = c_W(\mu)$ lies in $U$. Put $A = \mathcal{O}_{W, x_\mu}$. Let $Q$ be a prime ideal of $A$ with $\operatorname{ht} Q \ge 2$ such that $A/Q$ is regular. Then there is a projective birational morphism $g \colon W' \to W$, with $W'$ a normal projective model, such that $g^{-1}(U)$ is regular and $\mathcal{O}_{W', c_{W'}(\mu)}$ is the monoidal transform of $A$ with the center $Q$ along $\mu$.
+
+Lean: none.
+
+Status: proved in the research note on $\mathrm{LU}^{\rm reg}$ in rank 2, given [CJS20, Theorem 0.2]; one referee has checked it. The referee added the point that $x_\mu$ is a regular point of $Y$, not its generic point. New in this handbook. No outside expert has read it yet.
+
+*Proof.* Let $q$ be the point of $W$ that corresponds to $Q$. It is a generization of $x_\mu$, so it lies in $U$, and $\mathcal{O}_{W, q} = A_Q$. Let $Y$ be the closure of $q$ in $U$, with the reduced structure. Then $\dim Y = n - \operatorname{ht} Q \le 2$. The ideal of $Y$ in $A$ is $Q$, so $\mathcal{O}_{Y, x_\mu} = A/Q$ is regular, and $x_\mu \notin \mathrm{Sing}\, Y$.
+
+We follow the proof of Lemma 12.18.71 with this $Y$. The first two steps are the same. In the third step, $x_\mu$ is not the generic point of $Y$, but it is a regular point of $Y$, and this is all that the step uses. By part 4 of Hypothesis 12.18.70, $U_m \to U$ is an isomorphism over $U \setminus \mathrm{Sing}\, Y$, which is a neighbourhood of $x_\mu$. So the fibre of $W_m \to W$ over $x_\mu$ is one point $y_m \in U_m$, with $\mathcal{O}_{W_m, y_m} = A$, and $c_{W_m}(\mu) = y_m$. Near $y_m$ the scheme $Y_m$ is $Y$, so the ideal of $Y_m$ in $A$ is $Q$. The fourth step is the same: $g^{-1}(U) = \operatorname{Bl}_{Y_m} U_m$ is regular. In the last step, flat base change gives $\operatorname{Bl}_{Y_m} U_m \times_{U_m} \operatorname{Spec} A = \operatorname{Bl}_Q \operatorname{Spec} A$. So the local ring at the center of $\mu$ on $W'$ is the local ring at the center of $\mu$ on $\operatorname{Bl}_Q \operatorname{Spec} A$. $\square$
+
+For $Q = \mathfrak{m}_A$ this is Lemma 12.18.71. We need $\operatorname{ht} Q \ge 2$ only for the bound $\dim Y \le 2$. If $\operatorname{ht} Q = 1$, then $Q$ is principal, and the blowup changes nothing.
+
+**Problem 12.18.75 (monomialization of the coarsening by monoidal transforms with regular centers).** Let $\nu$ be an Abhyankar valuation of $K/k$ of rank 2, let $\eta$ be its coarsening of rank 1, and let $r_1 = \operatorname{rr}(\eta)$. Let $M$ be a normal projective model with $x_\eta \in \mathrm{Reg}\, M$ and $P \ne \mathfrak{m}$, and put $A_0 = \mathcal{O}_{M, x_\eta}$. Show (MON): there is a finite sequence $A_0 \subseteq A_1 \subseteq \dots \subseteq A_m$ with these properties.
+
+- For each $j < m$, $A_{j+1}$ is the monoidal transform of $A_j$ along $\eta$ with a center $Q_j$, where $Q_j$ is a prime ideal of $A_j$ with $\operatorname{ht} Q_j \ge 2$ and $A_j / Q_j$ regular. So each center is regular.
+- $A_m$ is regular of dimension $r_1$, and it has a regular system of parameters whose values under $\eta$ form a $\mathbb{Z}$-basis of $\eta K$. This is the condition (H$_\eta$) of Theorem 12.18.66 for $A_m$.
+
+Lean: none.
+
+Status: open for $r_1 \ge 2$. This is Problem 4.1 of the research note, with the referee's fix: the centers must be regular, that is, $A_j / Q_j$ is regular, because Lemma 12.18.74 needs it. We know these facts.
+
+- If $r_1 = 1$, then (MON) holds with quadratic transforms, by Lemma 12.18.68: the sequence ends at $\mathcal{O}_\eta$, a discrete valuation ring. This is the proof of Theorem 12.18.72.
+- If $n = 4$, then $r_1 \le \dim A_0 < \dim R \le 4$, by Lemma 12.18.52 and since $P \ne \mathfrak{m}$. So $\dim A_0 \in \{2, 3\}$ when $r_1 \ge 2$.
+- If $\dim A_0 = 2 = r_1$, (MON) is the classical statement that a valuation of rank 1 and rational rank 2 that dominates a regular local ring of dimension 2 becomes monomial, with values that form a basis, after finitely many quadratic transforms [Abh56]. Neither the note nor this handbook gives a proof, and we have not checked the reference for this use. Some care is needed when $\kappa(\eta)/\kappa(A_0)$ is not separable.
+- If $\dim A_0 = 3$, (MON) is a local monomialization, by monoidal transforms, of an Abhyankar valuation of rank 1 on a regular local ring of dimension 3 in characteristic $p > 0$. We know no reference that gives it from an arbitrary regular $A_0$. [Cut20, Theorems 1.2 and 1.3] give a regular local ring with good parameters after a birational extension, and transforms from such a ring on. They do not give a sequence of monoidal transforms from an arbitrary regular $A_0$, so they do not give (MON) directly.
+
+**Proposition 12.18.76 (a reduction to monoidal transforms with regular centers, given [CJS20]).** Assume $n \le 4$ and Hypothesis 12.18.70. Let $\nu$ be an Abhyankar valuation of $K/k$ of rank 2, let $M$ be a normal projective model with $x_\eta \in \mathrm{Reg}\, M$ and $P \ne \mathfrak{m}$, and assume that (MON) of Problem 12.18.75 holds for $\nu$ and $M$, with monoidal transforms along $\eta$ whose centers $Q_j$ are regular, that is, $A_j / Q_j$ is regular, and have $\operatorname{ht} Q_j \ge 2$. Then $\mathrm{LU}^{\rm reg}(\nu; M)$ holds.
+
+Lean: none.
+
+Status: proved in the research note on $\mathrm{LU}^{\rm reg}$ in rank 2 (Proposition 3.25 there), given [CJS20, Theorem 0.2] and (MON); one referee has checked it. We have made the referee's fix: the centers in (MON) are regular. New in this handbook. No outside expert has read it yet.
+
+*Proof.* Put $V_0 = M$ and $U_0 = \mathrm{Reg}\, M$. Let $A_0 \subseteq \dots \subseteq A_m$ and $Q_0, \dots, Q_{m-1}$ be as in (MON). For $j < m$, assume that $U_j \subseteq V_j$ is open and regular, that it contains $c_{V_j}(\eta)$, and that $\mathcal{O}_{V_j, c_{V_j}(\eta)} = A_j$. Lemma 12.18.74 for $\mu = \eta$ and $Q = Q_j$ gives $g_j \colon V_{j+1} \to V_j$ such that $U_{j+1} = g_j^{-1}(U_j)$ is regular and $\mathcal{O}_{V_{j+1}, c_{V_{j+1}}(\eta)} = A_{j+1}$. The center of $\eta$ on $V_{j+1}$ maps to $c_{V_j}(\eta) \in U_j$, so it lies in $U_{j+1}$. Put $W_1 = V_m$, and let $f_1 \colon W_1 \to M$ be the composite. Then $f_1^{-1}(\mathrm{Reg}\, M) = U_m$ is regular, and $\mathcal{O}_{W_1, c_{W_1}(\eta)} = A_m$ satisfies (H$_\eta$). Let $x_1 = c_{W_1}(\nu)$ and $P_1 = \mathfrak{m}_\eta \cap \mathcal{O}_{W_1, x_1}$.
+
+- If $x_1$ is regular, take $W = W_1$.
+- If $P_1$ is the maximal ideal of $\mathcal{O}_{W_1, x_1}$, then $x_1 = c_{W_1}(\eta)$ by Proposition 12.18.8, and $\mathcal{O}_{W_1, x_1} = A_m$ is regular. This is the first case.
+- Otherwise $x_1$ is singular, and Theorem 12.18.66 applies to $W_1$. It gives $g \colon W \to W_1$, an isomorphism over $W_1 \setminus Z_{W_1}(\nu)$, with $c_W(\nu)$ regular. The closed set $Z_{W_1}(\nu)$ lies in $\mathrm{Sing}\, W_1$, so it does not meet $f_1^{-1}(\mathrm{Reg}\, M) \subseteq \mathrm{Reg}\, W_1$. So $(f_1 \circ g)^{-1}(\mathrm{Reg}\, M)$ is regular. $\square$
+
+So, given Hypothesis 12.18.70 and $n \le 4$, an Abhyankar valuation $\nu$ of rank 2 has $\mathrm{LU}^{\rm reg}$ if (MON) holds for $\nu$ and each normal projective model $M$ with $x_\eta \in \mathrm{Reg}\, M$ and $P \ne \mathfrak{m}$. Indeed, let $M$ be a normal projective model. If $x$ is regular, take $W = M$. If $x_\eta$ is singular, apply Corollary 12.18.67, part 1. If $P = \mathfrak{m}$ and $x_\eta$ is regular, then $x = x_\eta$ is regular. The case that is left is the case of Proposition 12.18.76.
 
 ### Relation to the rest of the handbook
 
