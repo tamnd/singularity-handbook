@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Changed
+
+- Volume 9, Sections 2.1, 3.25, 3.29, 3.67, 12.1, 12.7, 12.9 and 12.14 (research corrections for Target T8, #736): Theorem 2.1.4 asks for a separated scheme. Theorem 3.29.11 is proved only for a quasi-projective $U$ (gap G5), and Theorem 3.29.12 has a proof through an ample family. Construction 12.7.11 and Theorem 12.7.13 work over any field. Section 12.1 runs Proposition 12.1.7 over any field, adds the relations that give K4 from K1, K2 and K6 over each field, and proves in Remark 12.1.16 that the Lean form of K2 is equivalent to $\mathrm{Fund}_4$ given Step 5 and that its projective form contains $\mathrm{RegChow}_4$. Section 12.7 names K6 and states that box E4 is equivalent to it. Section 12.14 records that the bridge applies K1 to schemes that need not be quasi-projective. Section 12.9 adds the rows for tamnd/singularity-lean#900 and #901 and a list of the known gaps between the Lean kernels and the handbook. Section 3.25 records that $\mathrm{RSF}_3$ is not known even in characteristic 0. Remark 3.67.17 lists the proved cases of K2, with a proof of $\mathrm{Fund}_4(\{v\})$ for one valuation with local uniformization.
+
 ## [0.13.3] - 2026-12-04
 
 ### Added

@@ -40,13 +40,13 @@ The proof [CJS20] uses the Hilbert-Samuel function of Volume 1, the directrix, a
 
 Abhyankar proved resolution of threefolds over an algebraically closed field of characteristic $p > 5$ [Abh66]. Cutkosky gave a shorter proof of the same theorem [Cut09]. Cossart and Piltant then removed the conditions on $p$ and on the field.
 
-**Theorem 2.1.4 (Cossart-Piltant).** Let $X$ be a reduced quasi-excellent Noetherian scheme of dimension at most 3. Then there is a proper birational morphism $Y \to X$ with $Y$ regular that is an isomorphism over the regular locus of $X$. In particular, $\mathrm{Res}(p, 3)$ holds for each $p$.
+**Theorem 2.1.4 (Cossart-Piltant).** Let $X$ be a reduced, separated, quasi-excellent Noetherian scheme of dimension at most 3. Then there is a proper birational morphism $Y \to X$ with $Y$ regular that is an isomorphism over the regular locus of $X$. In particular, $\mathrm{Res}(p, 3)$ holds for each $p$.
 
 Node: SG0000001V · Lean: `Singularity.resolution_quasiExcellent_three` (planned, no Lean statement yet)
 
 Node: SG0000001D · Lean: `Singularity.ResolutionInDim` (the statement only)
 
-The proof is in three papers. The first two [CP08, CP09] prove birational resolution of threefolds over a field $k$ of characteristic $p > 0$ that is differentially finite over a perfect subfield, that is, there is a perfect subfield $k_0 \subseteq k$ such that $\Omega_{k/k_0}$ is a finite-dimensional $k$-vector space. The third [CP19] removes this hypothesis, and it proves the statement above, which is the resolution conjecture of Grothendieck in dimension 3. The method is the method of Zariski. First, the authors prove local uniformization along each valuation.
+The proof is in three papers. The first two [CP08, CP09] prove birational resolution of threefolds over a field $k$ of characteristic $p > 0$ that is differentially finite over a perfect subfield, that is, there is a perfect subfield $k_0 \subseteq k$ such that $\Omega_{k/k_0}$ is a finite-dimensional $k$-vector space. The third [CP19] removes this hypothesis, and it proves the statement above, which is the resolution conjecture of Grothendieck in dimension 3. The hypothesis that $X$ is separated is part of [CP19, Theorem 1.1]. It costs nothing for varieties, because a variety is separated, and a scheme of finite type over a field is excellent. The method is the method of Zariski. First, the authors prove local uniformization along each valuation.
 
 **Theorem 2.1.5 (Cossart-Piltant).** Let $K$ be a function field of transcendence degree 3 over a field $k$ of characteristic $p > 0$. Each valuation of $K$ over $k$ has local uniformization.
 
