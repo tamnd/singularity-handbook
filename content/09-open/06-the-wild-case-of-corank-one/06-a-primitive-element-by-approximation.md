@@ -36,7 +36,7 @@ $$\mathrm{Stab}_G(a + \lambda t) = H.$$
 
 Status: a claim with a written proof. It had one line by line check inside the project by a reader of the project who did not write it, and the repairs of that check are in the text. No outside expert has read it, and it is not in a journal. We know no source for it. This does not show that it is new.
 
-This statement is not in Lean.
+Lean: as for Lemma 7.3.1, `Singularity.T3PrimitiveElement.finite_stabilizer_ne_of_continuousSMul` (tamnd/singularity-lean#754). No named hypothesis.
 
 *Proof.* See Lemma 7.3.1, which gives the full proof. $\square$
 
@@ -53,7 +53,7 @@ Remarks. These remarks refer to the proof of Lemma 7.3.1, which has the same Ste
 
 Status: standard facts. We give the proof. It had one line by line check inside the project by a reader of the project who did not write it, and the repairs of that check are in the text.
 
-This statement is not in Lean.
+Lean: as for Lemma 7.3.3. Part 1 is `Singularity.T3IsometryGroup.mem_isometryGroup_iff`, and part 2 is `Singularity.T3ClosureAction.instMulSemiringActionFieldClosure` (tamnd/singularity-lean#817). The uniqueness in part 2 and parts 3 and 4 are in `Singularity.T3ActionClosure` (tamnd/singularity-lean#796) and `Singularity.T3ClosureAction` (tamnd/singularity-lean#817). The Lean line of Lemma 7.3.3 gives the names. No named hypothesis.
 
 *Proof.* See Lemma 7.3.3, which gives the full proof. It also gives the reason why $G$ is compact (Remark 7.3.16, item 3). $\square$
 
@@ -69,7 +69,7 @@ So HR($F$) holds with this $x$ and this $t'$.
 
 Status: a claim with a written proof. It had one line by line check inside the project by a reader of the project who did not write it, and the repairs of that check are in the text. No outside expert has read it, and it is not in a journal. We know no source for it. This does not show that it is new.
 
-This statement is not in Lean.
+Lean: as for Theorem 7.3.4. Parts 1 to 3 are `Singularity.T3DenseGenerator.exists_finite_forall_mem_henselizationOver` (tamnd/singularity-lean#817), with inputs from tamnd/singularity-lean#754, tamnd/singularity-lean#796 and tamnd/singularity-lean#824. No named hypothesis.
 
 *Proof.* See Theorem 7.3.4, which gives the full proof. Its Steps B to E write out the automorphism $\tau$ and the equality $\hat\sigma = \tau$, which the earlier proof here stated in one sentence each (Remark 7.3.16, item 1). $\square$
 
@@ -81,7 +81,7 @@ Where each hypothesis is used. The hypothesis $F \subseteq C_x$ lets $G$ act on 
 
 Status: a claim with a written proof. An earlier proof had one line by line check inside the project by a reader of the project who did not write it. The proof below derives the lemma from Lemma 3.58.3 and had no check by a second person. We did not compare it with [Kap42].
 
-This statement is not in Lean.
+Lean: as for Lemma 7.3.6, `Singularity.T3PthPowerDistance.exists_valuation_sub_lt` (tamnd/singularity-lean#818). No named hypothesis.
 
 *Proof.* See Lemma 7.3.6, which gives the full proof. $\square$
 
@@ -89,7 +89,7 @@ This statement is not in Lean.
 
 Status: a claim with a written proof. An earlier proof had one line by line check inside the project by a reader of the project who did not write it, and the repairs of that check are in the text. Step 3 of the proof below uses Lemma 3.58.4 in place of results of [Kap42], and this form had no check by a second person. No outside expert has read it.
 
-This statement is not in Lean.
+Lean: as for Proposition 7.3.7, `Singularity.T3PBasisClosure.topologicalClosure_subset_closure_algClosure` (tamnd/singularity-lean#836), with Steps 2 to 4 from tamnd/singularity-lean#818. The conditions of the Setting enter as hypotheses. No named hypothesis.
 
 *Proof.* See Proposition 7.3.7, which gives the full proof. Remark 7.3.16, item 2, lists the changes to the earlier proof here. $\square$
 
@@ -97,7 +97,7 @@ This statement is not in Lean.
 
 Status: a claim with a written proof. It had one line by line check inside the project by a reader of the project who did not write it, and no false step was found. No outside expert has read it.
 
-This statement is not in Lean.
+Lean: as for Lemma 7.3.10, part 2, `Singularity.T3PBasisChoice.exists_good_family_of_isIndependentModP` (tamnd/singularity-lean#843). No named hypothesis.
 
 *Proof.* See Lemma 7.3.10, part 2, which gives the full proof. $\square$
 
@@ -105,7 +105,7 @@ This statement is not in Lean.
 
 Status: a claim with a written proof. It had one line by line check inside the project by a reader of the project who did not write it, and the repairs of that check are in the text. No outside expert has read it, and it is not in a journal.
 
-This statement is not in Lean.
+Lean: as for Corollary 7.3.13, `Singularity.T3NoInseparableDefect.noInseparableDefect` (tamnd/singularity-lean#908). The last claim, for a perfect $\hat F$, is `perfectCompletion`. No named hypothesis.
 
 *Proof.* See Corollary 7.3.13, which gives the full proof. $\square$
 
@@ -228,7 +228,7 @@ Questions 6.5.6 and 6.5.7 are answered in part by Corollary 6.6.9 and Theorem 6.
 - Section 7.3 now gives the full proofs of the numbered statements of this section apart from Corollary 6.6.9 and the examples, and the notes above on repairs refer to those proofs.
 - The parts of Examples 6.6.11 and 6.6.12 that are marked in their status lines had no check by a second person.
 - Section 6.10 answers Question 6.6.14 and the first part of Question 6.6.13, both with no. Section 6.8 answers Question 6.6.15 and the second part of Question 6.6.13.
-- Nothing in this section is in Lean. The map has no nodes for these statements yet.
+- Lemmas 6.6.1, 6.6.2, 6.6.4 and 6.6.6, Theorems 6.6.3 and 6.6.7 and Proposition 6.6.5 are in Lean in the form of the matching statements of Section 7.3 (the declarations named there). Corollaries 6.6.8 and 6.6.9 and the examples have no Lean line in this section. The map has no nodes for these statements yet.
 
 ### Notes and references
 

@@ -45,7 +45,7 @@ Three facts on $p$-th powers are used often.
 
 Status: elementary. We give the proof, and we do not claim it as a result of the project.
 
-This statement is not in Lean.
+Lean: as for Lemma 7.4.1, only part 1 in the cases that Lemma 6.11.9 uses, in the module `T3RationalSetting` (tamnd/singularity-lean#845): `Singularity.T3RationalSetting.isT2Data_of_dense`, `isAnalyticCompletion_of_dense` and `setting_rootField`. No named hypothesis. Part 1 for a general finite extension, and part 2, are not in Lean.
 
 *Proof.* See Lemma 7.4.1, which gives the full proof. $\square$
 
@@ -58,7 +58,7 @@ This statement is not in Lean.
 
 Status: a claim with a written proof. It had one line by line check inside the project by a reader of the project who did not write it, and no false step was found. The proof of part 2 given here is new in this text and had no check by a second person. No outside expert has read it, and it is not in a journal.
 
-This statement is not in Lean.
+Lean: as for Theorem 7.4.2. Parts 1 and 2 and part 3 for $d = m + 1$ are in the module `T3RationalDense` (tamnd/singularity-lean#799), with `Singularity.T3RationalDense.hasRationalHenselianSubfield_iff_exists_dense` for part 3. Part 4 is `Singularity.T3RationalHenselian.hasRationalHenselianSubfield_of_dense_henselization` (tamnd/singularity-lean#847). No named hypothesis. Part 3 for $d \le m$ is not in Lean.
 
 *Proof.* See Theorem 7.4.2, which gives the full proof. Remark 7.4.34, item 4, says on which results parts 3 and 4 there depend. $\square$
 
@@ -79,7 +79,7 @@ $$\partial^{[\alpha]}(gh) = \sum_{\beta + \gamma = \alpha}\partial^{[\beta]}(g)\
 
 Status: elementary. We give the proof, and we do not claim it as a result of the project. It had one line by line check inside the project by a reader of the project who did not write it, and no false step was found.
 
-This statement is not in Lean.
+Lean: as for Lemma 7.4.3, in the modules `T3RationalTaylor` (tamnd/singularity-lean#821) and `T3RationalTaylorBasis` (tamnd/singularity-lean#848), for a finite $p$-basis over a perfect field $k$. The map $T$ is `Singularity.T3RationalTaylor.taylor`, and the uniqueness `eq_taylor` replaces the maps $T_r$ of part 2. No named hypothesis.
 
 *Proof.* See Lemma 7.4.3, which gives the full proof. $\square$
 
@@ -94,7 +94,7 @@ Here $\nu(\zeta_i)$ is the value with its sign, and no condition on the signs is
 
 Status: a claim with a written proof. The equivalence of norms is quoted. It had one line by line check inside the project by a reader of the project who did not write it, and the repair of that check is in the text: the statement has no condition on the signs of the values $\nu(\zeta_i)$. No outside expert has read it, and it is not in a journal.
 
-This statement is not in Lean.
+Lean: as for Lemma 7.4.4. Part 1 is `Singularity.T3RationalComplete.exists_coeff_bound` (tamnd/singularity-lean#775), in multiplicative form. Part 2 is `Singularity.T3RationalTaylor.exists_valuation_hasse_le` (tamnd/singularity-lean#821). No named hypothesis.
 
 *Proof.* See Lemma 7.4.4, which gives the full proof. There the constant $c$ is called $\kappa$. $\square$
 
@@ -104,7 +104,7 @@ Then the limit exists, and $\varphi_\delta$ is an automorphism of the valued fie
 
 Status: a claim with a written proof. It had one line by line check inside the project by a reader of the project who did not write it, and no false step was found. No outside expert has read it, and it is not in a journal.
 
-This statement is not in Lean.
+Lean: as for Theorem 7.4.5, `Singularity.T3RationalComplete.TaylorData.exists_ringEquiv` and `Singularity.T3RationalComplete.exists_algEquiv` (tamnd/singularity-lean#775), over a perfect field $k$, in multiplicative form. The Lean line of Theorem 7.4.5 gives the condition that replaces $\nu(\delta_i) > C_i$. No named hypothesis.
 
 *Proof.* See Theorem 7.4.5, which gives the full proof. $\square$
 
@@ -114,7 +114,7 @@ If $\delta = 0$ we put $\varphi_\delta = \mathrm{id}$, and the claims of Theorem
 
 Status: a claim with a written proof. It had one line by line check inside the project by a reader of the project who did not write it, and the repair of that check is in the text: no normalization of the signs of the values is used. No outside expert has read it, and it is not in a journal.
 
-This statement is not in Lean.
+Lean: as for Corollary 7.4.7, `Singularity.T3RationalComplete.isPBasisFamily_of_dense` and `exists_dense_algEquiv` (tamnd/singularity-lean#778), with the last step HR($F$) as `Singularity.T3RationalDense.hasRationalHenselianSubfield_of_dense_completion` (tamnd/singularity-lean#799). No named hypothesis.
 
 *Proof.* See Corollary 7.4.7, which gives the full proof. $\square$
 
@@ -131,7 +131,7 @@ This statement is not in Lean.
 
 Status: a claim with a written proof. It had one line by line check inside the project by a reader of the project who did not write it, and no false step was found. No outside expert has read it, and it is not in a journal.
 
-This statement is not in Lean.
+Lean: as for Theorem 7.4.9. Part 1 is `Singularity.T3RationalDense.hasRationalHenselianSubfield_iff_isRationalCompleteField`, and part 2 is `hasRationalHenselianSubfield_iff_of_algEquiv` (tamnd/singularity-lean#799). No named hypothesis.
 
 *Proof.* See Theorem 7.4.9, which gives the full proof. $\square$
 
@@ -150,7 +150,7 @@ Here $\mathbb{F}(g^{1/p})$ lies in an algebraic closure of $\mathbb{F}$, and it 
 
 Status: a claim with a written proof. It had one line by line check inside the project by a reader of the project who did not write it, and the repair of that check is in the text: part 2 is the exchange of one element of the $p$-basis. No outside expert has read it, and it is not in a journal.
 
-This statement is not in Lean.
+Lean: as for Lemma 7.4.10, in the modules `T3RationalComplete` (tamnd/singularity-lean#778), `T3RationalRoot` (tamnd/singularity-lean#807) and `T3RationalSetting` (tamnd/singularity-lean#845). Part 3 is `Singularity.T3RationalComplete.exists_algEquiv_apply_eq`, with the extension to $\mathbb{F}(g^{1/p})$ as `Singularity.T3RationalRoot.exists_algEquiv_root`. With the claims on the Setting, part 4 is `Singularity.T3RationalSetting.exists_mem_setting_algEquiv_root`. The Lean line of Lemma 7.4.10 gives the other names. No named hypothesis.
 
 *Proof.* See Lemma 7.4.10, which gives the full proof. $\square$
 
@@ -170,7 +170,7 @@ In (UP) the field $\mathbb{F}(s^{1/p})$ is complete by (F1). Its value group lie
 
 Status: a claim with a written proof. Part 4 depends on Theorem 6.9.9, and it uses only the statement of that theorem. Parts 1 to 3 do not depend on it. The theorem had one line by line check inside the project by a reader of the project who did not write it, and the repairs of that check are in the text: the proof of part 1 says why $s \notin \hat R^p$, and part 4 goes up from $K.F^{p^N}$ to $F$ by steps of degree $p$. The proof of $s \notin \hat R^p$ through $p$-bases and the choice of $x$ in the proof of part 4 are new in this text and had no check by a second person. No outside expert has read it, and it is not in a journal.
 
-This statement is not in Lean.
+Lean: as for Theorem 7.4.27. Part 4, for the wild fields with $d = m + 1$, is the named hypothesis `Singularity.T3Assembly.HRLargeOfStep p r` (on `main`, tamnd/singularity-lean#720). Parts 1 to 3 are not in Lean.
 
 *Proof.* See Theorem 7.4.27, which gives the full proof. Its proof of part 4 takes another route through the tower of Section 6.9 (Remark 7.4.34, item 2). $\square$
 
@@ -193,7 +193,7 @@ For $s \in \mathbb{F} \setminus \mathbb{F}^p$ fix $j$ as in Lemma 6.11.9, part 2
 
 Status: a claim with a written proof. Part 5 depends on Proposition 3.50.7 and Lemma 3.50.10, and so on Theorem 3.47.2 with its cited input. When $\Gamma_{\mathbb{F}}$ is not finitely generated, the step from HR to a good ring in Proposition 3.50.7 uses Theorem 3.47.2 in case (a), and this case has no literature support known to the project. The proposition had one line by line check inside the project by a reader of the project who did not write it, and the repair of that check is in the text: the input of part 5 is Lemma 3.50.10. No outside expert has read it, and it is not in a journal.
 
-This statement is not in Lean.
+Lean: as for Proposition 7.4.28, in the form with $\mathbb{F}^p(c)$, in the modules `T3StepCriterion` (tamnd/singularity-lean#690, on `main`), `T3CompletionDegree` (tamnd/singularity-lean#709, on `main`) and `T3GoodElementBall` (tamnd/singularity-lean#863). The Lean line of Proposition 7.4.28 gives the names part by part. No named hypothesis. Part 5 is not in Lean.
 
 *Proof.* See Proposition 7.4.28, which gives the full proof. $\square$
 
@@ -206,7 +206,7 @@ This statement is not in Lean.
 
 Status: a claim with a written proof. It had one line by line check inside the project by a reader of the project who did not write it, and no false step was found. No outside expert has read it, and it is not in a journal.
 
-This statement is not in Lean.
+Lean: as for Lemma 7.4.29. Part 2 without the claim $s \in \mathcal{S}$ is `Singularity.T3StepCriterion.valuation_sub_pow_le`, and part 3 is `Singularity.T3StepCriterion.exists_valuation_sub_pow_lt` (tamnd/singularity-lean#690, on `main`). Part 1, with some bound in place of $C_s$, is `Singularity.T3CompletionDegree.exists_pos_le_valuation_sub_pow` (tamnd/singularity-lean#709, on `main`). No named hypothesis. Part 4 and the claim $s \in \mathcal{S}$ of part 2 are not in Lean.
 
 *Proof.* See Lemma 7.4.29, which gives the full proof. $\square$
 
@@ -254,7 +254,7 @@ In part 3 the field $\hat R(s^{1/p})$ is rational exactly when $s \in \mathcal{S
 - Theorem 6.11.10, part 4, depends on Theorem 6.9.9. Proposition 6.11.11, part 5, and so Lemma 6.11.12, part 2, depend on Proposition 3.50.7 and Lemma 3.50.10, and through them on Theorem 3.47.2, in case (a) when the value group is not finitely generated.
 - The quoted facts are the equivalence of norms on a vector space of finite dimension over a complete field of rank one, and the facts (F1) to (F5).
 - Problem 6.11.13 is open.
-- Nothing in this section is in Lean. The map has no nodes for these statements yet.
+- Most numbered statements of this section are in Lean in the form of the matching statements of Section 7.4 (the declarations named there). Lemma 6.11.1, Theorem 6.11.2, Proposition 6.11.11 and Lemma 6.11.12 are in Lean only in parts. Theorem 6.11.10 is in Lean only as a named hypothesis for part 4. Problem 6.11.13 and Remark 6.11.14 are not in Lean. The map has no nodes for these statements yet.
 
 ### Notes and references
 

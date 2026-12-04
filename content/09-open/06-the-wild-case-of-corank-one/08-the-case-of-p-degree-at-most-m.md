@@ -32,7 +32,7 @@ For a subset $A$ of a valued field and an element $c$ we put $\operatorname{dist
 
 Status: a claim with a written proof. It had one line by line check inside the project by a reader of the project who did not write it, and no false step was found. No outside expert has read it, and it is not in a journal.
 
-This statement is not in Lean.
+Lean: as for Lemma 7.3.9, `Singularity.T3PBasisChoice.exists_isPBasis_completion_linearIndependent` (tamnd/singularity-lean#843), with Steps 1 to 3 from tamnd/singularity-lean#796. No named hypothesis.
 
 *Proof.* See Lemma 7.3.9, which gives the full proof. $\square$
 
@@ -40,7 +40,7 @@ This statement is not in Lean.
 
 Status: a claim with a written proof. It follows the second part of the proof of Lemma 6.6.6, with $d$ in place of $s$. It had one line by line check inside the project by a reader of the project who did not write it, and no false step was found. No outside expert has read it, and it is not in a journal.
 
-This statement is not in Lean.
+Lean: as for Lemma 7.3.10, part 1, `Singularity.T3PBasisChoice.exists_good_family` (tamnd/singularity-lean#843), with Steps 3 to 5 from tamnd/singularity-lean#818. No named hypothesis.
 
 *Proof.* See Lemma 7.3.10, part 1, which gives the full proof. $\square$
 
@@ -48,7 +48,7 @@ This statement is not in Lean.
 
 Status: a claim with a written proof. The part on M($F$) has the quoted input of Corollary 6.6.8: Proposition 3.50.7 and, through it, Theorem 3.47.2 in case (a) and Lemma 3.45.8. It had one line by line check inside the project by a reader of the project who did not write it, and no false step was found. No outside expert has read it, and it is not in a journal.
 
-This statement is not in Lean.
+Lean: as for Theorem 7.3.12 and Corollary 7.3.14. The part on HR($F$) is `Singularity.T3CaseDAtMostM.caseDAtMostM` (tamnd/singularity-lean#882), in the setting that the Lean line of Theorem 7.3.12 gives, with no named hypothesis. The part on M($F$) uses the named hypotheses of Corollary 7.3.14. A bridge from `caseDAtMostM` to the named hypothesis `Singularity.T3Assembly.HRSmall` is not in Lean.
 
 *Proof.* See Theorem 7.3.12 for HR($F$) and Corollary 7.3.14 for M($F$), which gives the full proof. Remark 7.3.16, item 5, explains why the two parts are proved apart. $\square$
 
@@ -64,7 +64,7 @@ $$\nu(c - y^p) \le \operatorname{dist}(c, M^p) + C.$$
 
 Status: a claim with a written proof. The equivalence of norms is quoted. It had one line by line check inside the project by a reader of the project who did not write it, and no false step was found. No outside expert has read it, and it is not in a journal.
 
-This statement is not in Lean.
+Lean: as for Lemma 7.2.7, `Singularity.T3CompletionDegree.exists_valuation_sub_pow_le` (tamnd/singularity-lean#709, on `main`), in multiplicative form.
 
 *Proof.* See Lemma 7.2.7, which gives the full proof. $\square$
 
@@ -72,7 +72,7 @@ This statement is not in Lean.
 
 Status: a claim with a written proof. It had one line by line check inside the project by a reader of the project who did not write it, and no false step was found. No outside expert has read it, and it is not in a journal.
 
-This statement is not in Lean.
+Lean: as for Lemma 7.2.8, `Singularity.T3PDegreeAtMostM.not_linearIndependent_of_mem_closure` (tamnd/singularity-lean#789), in a stronger form that needs only $u \notin M$. No named hypothesis.
 
 *Proof.* See Lemma 7.2.8, which gives the full proof. $\square$
 
@@ -80,7 +80,7 @@ This statement is not in Lean.
 
 Status: a claim with a written proof. It had one line by line check inside the project by a reader of the project who did not write it, and no false step was found. No outside expert has read it, and it is not in a journal.
 
-This statement is not in Lean.
+Lean: as for Theorem 7.2.9, `Singularity.T3PDegreeAtMostM.finiteDimensional_and_pDegree_le` (tamnd/singularity-lean#789). No named hypothesis.
 
 *Proof.* See Theorem 7.2.9, which gives the full proof. $\square$
 
@@ -92,7 +92,7 @@ For $M = k((x))$ the theorem says that each complete field between $k((x))$ and 
 
 Status: a known fact. We give the proof. It had one line by line check inside the project by a reader of the project who did not write it, and no false step was found.
 
-This statement is not in Lean.
+Lean: as for Lemma 7.2.10, `Singularity.T3AxSenTate.exists_valuation_sub_le_two_mul` (tamnd/singularity-lean#800). No named hypothesis.
 
 *Proof.* See Lemma 7.2.10, which gives the full proof. $\square$
 
@@ -100,7 +100,7 @@ This statement is not in Lean.
 
 Status: a claim with a written proof. It is a form in characteristic $p$ of the theorem of Ax, Sen and Tate (see the notes and references). It had one line by line check inside the project by a reader of the project who did not write it, and no false step was found. No outside expert has read it.
 
-This statement is not in Lean.
+Lean: as for Proposition 7.2.11, `Singularity.T3AxSenTate.subset_closure_rootSet` (tamnd/singularity-lean#800), for a subfield $H$ that is henselian in the form of the definition `IsHenselianIn`. No named hypothesis.
 
 *Proof.* See Proposition 7.2.11, which gives the full proof. That proof adds a step that the earlier proof here did not give: the image of the restriction map is closed. $\square$
 
@@ -110,7 +110,7 @@ $$[\hat H : \hat H^p] \le [\hat M : \hat M^p] \le [M : M^p] \le p^m.$$
 
 Status: a claim with a written proof. It had one line by line check inside the project by a reader of the project who did not write it, and no false step was found. One line of the proof, on the valuation of $K$, is new in this text and had no check by a second person. No outside expert has read it, and it is not in a journal.
 
-This statement is not in Lean.
+Lean: as for Theorem 7.2.12, `Singularity.T3ClosurePDegree.finiteDimensional_and_pDegree_closure_le` (tamnd/singularity-lean#811). No named hypothesis.
 
 *Proof.* See Theorem 7.2.12, which gives the full proof. $\square$
 
@@ -118,7 +118,7 @@ This statement is not in Lean.
 
 Status: a claim with a written proof. It had one line by line check inside the project by a reader of the project who did not write it, and the repair of that check is in the text. No outside expert has read it, and it is not in a journal.
 
-This statement is not in Lean.
+Lean: as for Corollary 7.2.13, `Singularity.T3ClosurePDegree.finiteDimensional_and_pDegree_closure_le_of_subset` (tamnd/singularity-lean#811). No named hypothesis.
 
 *Proof.* See Corollary 7.2.13, which gives the full proof. $\square$
 
@@ -142,7 +142,7 @@ Remark 3.52.7 uses this argument in a special case.
 
 Status: a claim with a written proof, from Theorem 6.8.9, Lemma 3.52.10 and Proposition 6.8.11. It had one line by line check inside the project by a reader of the project who did not write it, and the repair of that check is in the text. The first paragraph of the proof is new in this text and had no check by a second person. No outside expert has read it, and it is not in a journal.
 
-This statement is not in Lean.
+Lean: as for Theorem 7.2.15, only the claim for $d = m + 1$: `Singularity.T3AnalyticBound.exists_pos_le_valuation_sub` (tamnd/singularity-lean#866), `Singularity.T3OneVariableBound.exists_pos_valuation_hasseDeriv_eval_mul_le` (tamnd/singularity-lean#870) and `Singularity.T3DistanceBound.exists_isAnalyticBound` (tamnd/singularity-lean#889). No named hypothesis. The direction "bounded implies $d = m + 1$" is not in Lean.
 
 *Proof.* See Theorem 7.2.15, which gives the full proof. $\square$
 
@@ -154,7 +154,7 @@ This statement is not in Lean.
 
 Status: a claim with a written proof. Parts 1 and 2 had one line by line check inside the project by a reader of the project who did not write them. No false step was found in part 1, and the repair of that check is in the proof of part 2. Part 3 is new in this text and had no check by a second person. The part on M($F$) has the quoted input of Theorem 3.52.13 through Proposition 3.50.7. No outside expert has read it, and it is not in a journal.
 
-This statement is not in Lean.
+Lean: as for Corollary 7.2.16. Part 1, HR($F$), is `Singularity.T3RationalGenerators.hasRationalHenselianSubfield_of_isHenselianGeneratingFamily` (tamnd/singularity-lean#866), with no named hypothesis, and the claim M($F$) uses the named hypothesis `RationalM`. Part 2 is `Singularity.T3RationalHenselian.hasRationalHenselianSubfield_of_le_henselization` (tamnd/singularity-lean#847). Part 3 is `Singularity.T3RationalGenerators.exists_isHenselianGeneratingFamily` (tamnd/singularity-lean#866).
 
 *Proof.* See Corollary 7.2.16, which gives the full proof. Remark 7.2.17 explains how that proof gets HR($F$) without Theorem 3.47.2, and Exercise 6 of Section 7.2 extends part 2 to $d \le m$. $\square$
 
@@ -174,7 +174,7 @@ If they hold, then HR($F$) and M($F$) hold.
 
 Status: a claim with a written proof. It had one line by line check inside the project by a reader of the project who did not write it. Items 1 to 4 were found correct. A second form of item 5 was found false and is not stated (Remark 6.8.15). No outside expert has read it, and it is not in a journal.
 
-This statement is not in Lean.
+Lean: as for Corollary 7.2.18, only the first step of the proof that items 1 and 5 are equivalent: `Singularity.T3CompletionDegree.pDegree_completion_eq_iff_linearIndependent` (tamnd/singularity-lean#736). No named hypothesis. The other steps are not joined in Lean.
 
 *Proof.* See Corollary 7.2.18, which gives the full proof. Remark 7.2.19 repairs a step of the earlier proof of item 5 here. $\square$
 
@@ -184,7 +184,7 @@ The converse is false. Let $p = 2$ and $m = 1$, let $e_0, e_1 \in k[[x]]$ be suc
 
 Status: a claim with a written proof. The example was found in the line by line check of this section. The writer of this text repeated its computation, and it had no other check by a second person. The proof of the first claim is new in this text and had no check by a second person.
 
-This statement is not in Lean.
+Lean: the first claim is `Singularity.T3CompletionDegree.exists_pDegree_completion_eq_pow_le_of_mem` (tamnd/singularity-lean#736), as for Remark 7.2.20. No named hypothesis. The example is not in Lean.
 
 ### The open case
 
@@ -236,7 +236,7 @@ Theorem 6.8.3 also gives M($F$) for the fields of Question 6.5.5 with $d \le m$.
 - Sections 7.2 and 7.3 now give the full proofs of the numbered statements of this section, and the notes above on repairs and new parts refer to those proofs.
 - M($F$) in Theorem 6.8.3 and in Corollary 6.8.13 depends on Proposition 3.50.7, on Theorem 3.47.2 in case (a), and on Lemma 3.45.8.
 - Problem 6.8.16 is open. Section 6.10 answers the first part of Question 6.6.13 and Question 6.6.14.
-- Nothing in this section is in Lean. The map has no nodes for these statements yet.
+- Most numbered statements of this section are in Lean in the form of the matching statements of Sections 7.2 and 7.3 (the declarations named there). Theorem 6.8.12 is in Lean only for $d = m + 1$, and Corollary 6.8.14 only in its first step. The part on M($F$) in Theorem 6.8.3 and in Corollary 6.8.13 uses named hypotheses. Proposition 6.8.11 and the example of Remark 6.8.15 are not in Lean. The map has no nodes for these statements yet.
 
 ### Notes and references
 
