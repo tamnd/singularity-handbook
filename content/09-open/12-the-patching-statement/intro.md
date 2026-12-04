@@ -48,6 +48,8 @@ Section 12.15 (the compactification theorem of Nagata) proves that each Zariski 
 
 Section 12.16 (weak principalization in dimension four) studies the kernel K1 alone. It shows that K1 for one ideal is a resolution problem for the normalized blowup of the ideal (Proposition 12.16.2), and that K1 for all ideals follows from K1 for sums of two invertible ideals, whose blowup is the hypersurface $g T_1 = h T_0$ (Lemma 12.16.5 and Theorem 12.16.7). It proves the strong form for ideals pulled back from a regular 3-fold along a smooth morphism and for two divisors that cross normally near their intersection (Propositions 12.16.9 and 12.16.10), and it explains why these cases do not glue. It states the open core as Conjecture 12.16.12 and works out the test case of Example 12.8.8 as far as it goes.
 
+Section 12.17 (the kernel K6) studies the passage from a regular modification to a resolution that is an isomorphism over the regular locus. It states K6 and its forms exactly (Definition 12.17.1), and it proves that K6 for the blowups of ideals on regular 4-folds gives the kernel K1 (Proposition 12.17.3). It lists what is known, and it reduces K6 to a local statement C1 and a gluing statement C2 (Theorem 12.17.13), with a disconnection lemma (Lemma 12.17.9). It checks the last step of Cutkosky in dimension 4, it explains why the method of Hironaka does not work with K1, and it shows a blowup with a smaller center that is singular (Example 12.17.16). It states the open core as Conjecture 12.17.17.
+
 Each section has exercises with hints. Each section ends with a list of what it does not prove, its status and its references.
 
 ### The proof of Target T8 at a glance
