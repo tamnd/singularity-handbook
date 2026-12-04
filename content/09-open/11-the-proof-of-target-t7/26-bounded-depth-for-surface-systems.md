@@ -67,7 +67,7 @@ and $2^{j-J-1} + e_12^{j-J} = 2^{j-J-1}(1 + 2e_1) = 2^{j-J-1}q_1$.
 
 Part 3. The number $b$ is the smaller of the exponents $2^{j-J}$ and $2^{j-J-1}q_1$ of part 2, and $b \ge 1$ because $j \ge J + 1$. So $\mathfrak{m}_SP_{j,0} = (u, v)P_{j,0} = \sigma_j^bP_{j,0}$. With $\nu(\sigma_j) = 2^{1-j}$ we get $b\nu(\sigma_j) = 2^{1-J} = \nu(u)$ if $q_1 \ge 3$, and $b\nu(\sigma_j) = 2^{-J} = \nu(v)$ if $q_1 = 1$. In both cases this is $\min(\nu(u), \nu(v))$, the least value on $\mathfrak{m}_S$. $\square$
 
-The rings $P'_j$ of the sequence carry a divisor with two elements. There the maximal ideal of $S$ goes into both components, but the transversal parameter can miss one of them, and then the depth is infinite (Exercise 5). This is why we take the stages at the rings $P_{j,0}$. The remark after Corollary 11.25.6 asks for stages where only one exceptional curve passes through the center. Lemma 11.26.2 gives such stages for the surface ring, at each level $j$, and Step 2 of the proof of Theorem 11.26.3 treats the transversal parameter.
+The rings $P'_j$ of the sequence carry a divisor with two elements. There the maximal ideal of $S$ goes into both components, but the transversal parameter can miss one of them, and then the depth is infinite (Exercise 5). This is why we take the stages at the rings $P_{j,0}$. The remark after Corollary 11.25.6 asks for stages where only one exceptional curve passes through the center. Lemma 11.26.2 gives such stages for the surface ring, at each level $j$, and Step 2 of the proof of Theorem 11.26.3 treats the transversal parameter. That remark also says that for a valuation of rational rank $2$ two exceptional curves pass through the center at all late stages. This case does not occur here: the value group of $L$ is $\mathbb{Z}[1/2]$, of rational rank one (Lemma 11.23.2, part 1), and Lemma 11.23.2, part 2, gives the quadratic sequence of $S$ explicitly, with one ring $P_{j,0}$ at each level. So the stages $P_{j,0}$ are cofinal in the sequence for each field with a surface system. For a surface ring with a value group of rational rank $2$ the lemma has no analogue, and the proof of Theorem 11.26.3 does not apply.
 
 ### Bounded depth
 
@@ -100,7 +100,7 @@ In both cases $\nu(w^\mu) \le \max(2\lambda_T, \lambda_T + C) \le 2\lambda_T + C
 
 Finally $\nu(\mathfrak{m}_S) \le \nu(u) = 2^{1-J} \le 2$ and $C \ge 9$, so $(2\lambda + C)/\nu(\mathfrak{m}_S) \ge 9/2$ and $\sigma_{A_0}(\lambda) \ge 5$ for each $\lambda \ge 0$. So $\rho \le \sigma_{A_0}(\lambda_T)$ in each case. The map $\sigma_{A_0}$ depends only on $A_0$, through $J$ and $q_1$. This is (BD). $\square$
 
-The bound grows linearly in $\lambda$. A linear growth is needed: in Example 11.25.7 the depth of the datum is $2 + \lambda/\nu(t)$. In the case $1 \le \gamma < b$ the depth is in fact at most $2$ (Exercise 2), but we do not need this. The proof uses the oddness of $q_1$ only through Theorem 11.23.3 and Lemma 11.21.6, and the rational rank one of $\Gamma_L$ only through Corollary 11.19.9.
+The bound grows linearly in $\lambda$. In general a bound of (BD) cannot be constant: in Example 11.25.7 each datum has the depth $2 + \lambda/\nu(t)$. We do not know whether a bound that grows more slowly in $\lambda$ holds for the surface charts. In the case $1 \le \gamma < b$ the depth is in fact at most $2$ (Exercise 2), but we do not need this. The proof uses the oddness of $q_1$ through Definition 11.23.1, that is, through Lemma 11.23.2, Theorem 11.23.3 and Lemma 11.21.6. It uses the rational rank one of $\Gamma_L$ in Corollary 11.19.9, and the explicit quadratic sequence of Lemma 11.23.2, part 2, in Lemma 11.26.2.
 
 ### The transfer for surface systems
 
@@ -128,7 +128,7 @@ Its coefficients are polynomials in $h^p, Y, Z$ over $k$, so they lie in $M_0$ a
 
 The examples. In part 1, $G = Xz$ has the value $5p + 2N \ge 6$, and $g = ZT^p + T - h^p$. In part 2, $G = Xy + X^2z$ has the value $5p + 2$, and $g = ZT^{2p} + YT^p + T - h^p$. In part 3, $A(X) \in Xk[X]_{(X)}$ has a value at least $5p$, and $R$ has a value at least $0$, so $G = A(X)R \in k[X, y, z]_{(X, y, z)}$ has a value at least $5p \ge 15$. $\square$
 
-So Problem 11.24.6, part 1, is solved for $F^p(x + x^pz)$ with $N \ge 2$ and for $F^p(x + A(X)R)$ with $R \in k[y, z]_{(y, z)}$, and part 2 is solved for $F^p(x + x^py + x^{2p}z)$ and the other fields $F^p(x + G)$ of the corollary. The corollary does not apply as stated to $R \notin k[y, z]_{(y, z)}$, for example $R = z/y$ (Exercise 4), to the generators $xG_1 + G_0$ with $G_1 \notin F^p$, to $F^p(y + x^pz)$, or to the fields of index $p$ of part 3. For some $G$ the field $M$ equals $M_0$, for example for $G = y^3$, and then the corollary is Theorem 11.23.3 again.
+So for odd $p$ the corollary proves these fields of Problem 11.24.6: in part 1, $F^p(x + x^pz)$ with $N \ge 2$ and the fields $F^p(x + A(X)R)$ with $R \in k[y, z]_{(y, z)}$, and in part 2, $F^p(x + x^py + x^{2p}z)$ and the other fields $F^p(x + G)$ of the corollary. Parts 1 and 2 of the problem are not solved in full. The corollary does not apply as stated to $R \notin k[y, z]_{(y, z)}$, for example $R = z/y$ (Exercise 4), to the generators $xG_1 + G_0$ with $G_1 \notin F^p$, to $F^p(y + x^pz)$, or to the fields of index $p$ of part 3. For some $G$ the field $M$ equals $M_0$, for example for $G = y^3$, and then the corollary is Theorem 11.23.3 again.
 
 ### An example
 
@@ -142,7 +142,7 @@ with $q_1 = 3$, $e_1 = 1$, $j_0 = 1$, $r = 6$, $\varepsilon = (1 + \tau)^{-1}$, 
 
 This statement is not in Lean.
 
-The identities of the example were checked by a computer (Status). The bound $24$ is far from the depth $6$, because Lemma 11.21.6 is a uniform bound and $\lambda_T(h) = 4$ counts the derivative of the value $4$, while the datum lives at the value $5$.
+The identities of the example were checked by a computer (Status). The bound $24$ is far from the depth $6$. The map $\sigma_{A_0}$ uses the bound $2\lambda_T(h) + C_3 = 23$, with the factor $2$ that the case $D_\zeta f \ne 0$ needs. In the case $D_\zeta h = 0$ the proof gives $\nu(w^\mu) \le \lambda_T(h) + C_3 = 19$, and the constant $C_3 = 15$ of Lemma 11.21.6 is a uniform bound for all $f$. Here $\nu(w^\mu) = 5 = \lambda_T(h) + 1$, because the datum is the log Jacobian ideal and $w\partial_wh$ has the value $\nu(h) = 5$.
 
 ### The open questions
 
@@ -179,6 +179,7 @@ Status: open in this handbook. Parts 2 and 3 of Problem 11.25.12 also stay open.
 - Theorem 11.26.3 rests on Theorem 11.23.3 and through it on Theorem 11.21.9, Theorem 11.19.7, Corollary 11.19.9, Lemma 11.19.6 and Theorem 11.11.9, on Lemma 11.21.6 through Lemma 11.23.2, part 3, and on Lemma 11.25.4. Corollaries 11.26.4 and 11.26.5 also rest on Theorem 11.25.5 and Corollary 11.25.11. These are results of this project that no outside referee has read.
 - Problem 11.25.12, part 1, is solved by Theorem 11.26.3. Its parts 2 and 3 stay open. Problem 11.26.7 is open in this handbook.
 - The exponents of Lemma 11.26.2 for $q_1 \in \{1, 3, 5, 7\}$ and four levels, the constants $C_{q_1}$, the depth bounds of the proof of Theorem 11.26.3 and of Exercise 2 in a monomial model of $R''$ (1260 cases), the case analysis of the value bound, the identities of Example 11.26.6, and the Hensel identities of Corollary 11.26.5 for random $P, Q$ over $\mathbb{F}_p$ with $p \in \{3, 5, 7\}$ and for the fields of its parts 1 and 2 were checked by a computer with sympy. This check is part of this project. It is not an outside referee.
+- A referee check of this section made these corrections. The remark after Theorem 11.26.3 said that a linear growth of the bound is needed and that the proof uses the rational rank one of $\Gamma_L$ only through Corollary 11.19.9. Example 11.25.7 shows only that a bound cannot be constant in general, and Lemma 11.26.2 also uses the explicit quadratic sequence of Lemma 11.23.2, part 2. The remark after Lemma 11.26.2 now says why the rational rank $2$ case of the remark after Corollary 11.25.6 does not occur. The remark after Example 11.26.6 now explains the gap between the bound $24$ and the depth $6$ correctly. The remark after Corollary 11.26.5 said that parts 1 and 2 of Problem 11.24.6 are solved for some fields, and it now says that the corollary proves these fields and that the parts are not solved in full. The solution to Exercise 11.26.3 used $\nu(\mathfrak{m}_S)$ in place of $\nu(\mathfrak{m}_T)$ of Lemma 11.25.4, part 4. No statement needed a weaker form, and Theorem 11.26.3 and Corollary 11.26.5 hold as stated.
 - Nothing in this section is in Lean. The statement $\mathrm{MJ}(F, \nu)$ is the Prop `Singularity.MonomialJacobian`, and the log Jacobian ideal is `Singularity.derivationIdeal`.
 
 ### Notes and references
