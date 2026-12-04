@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Chapter 9 (The proof of Target T5): Section 9.22 (Polynomial and pole candidates for a defect over the Test 2 base). The subseries of $w$ along the residue classes modulo $N$ are algebraically independent over $k(u_1, u_2)$ for every $N$ (Theorem 9.22.3), and series $\sum_nu^{-\delta_n}$ give independent defects over $h(K_0(\varphi(y_*)))$ (Proposition 9.22.5). Algebraic maximality of $L = h(k(u_1, u_2, w))$ becomes a statement about $B$ (Proposition 9.22.7). A generic point lemma settles chains, monomials, quadratics, nondegenerate polynomials and pole chains in $w$, and a reduction loop brings every element of $B$ to a narrow window (Theorem 9.22.27, Proposition 9.22.28). Conjecture 9.22.35 and the removal question 9.22.36 are open, and Remark 9.22.37 records the place of the question in the proof of Target T5. Section 9.21 now points to these results, and Question 9.21.28 is marked partly reduced. Result of this project, not in a journal. No outside referee has read these proofs.
+
 ## [0.13.5] - 2026-12-04
 
 ### Changed
