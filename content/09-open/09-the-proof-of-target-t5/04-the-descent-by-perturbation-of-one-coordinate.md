@@ -133,7 +133,7 @@ Write $N(c_n) = \sum_{i \ge 1}D_i(c_n - \eta)^i$ with $D_i = N^{[i]}(\eta)$, the
 
 Status: a result of this project; the proof in this section has not had an outside reading. It has the cited input of Theorems 3.47.2 and 3.58.7 and Corollary 3.59.11. The research notes call it Corollary P'. The Lean plan of Target T5 uses this name for another statement, Corollary 9.4.21. Proposition 9.4.13 shows that part 2 gives nothing beyond Corollary 3.59.11, and Proposition 9.4.14 shows that part 1 also follows from Proposition 3.59.25.
 
-This statement is not in Lean.
+Lean: part 2 is `Singularity.T5SettingS.hasPropertyM_of_isGoodOver_baseIn` (tamnd/singularity-lean#898, box G6 of the Lean plan of Target T5), in the data of Target T5-R with $B = k(x, t_2)$. Part 1 is not in Lean in this form.
 
 *Proof.* (1) The field $B(\eta) \subseteq F^h$ is a valued function field of rank one. By Lemma 3.58.4, part 2, $\eta$ is a limit of a pCs in $B$ of transcendental type. Theorem 3.58.7, applied in $B(\eta)$, gives M($B(\eta)$). By Lemma 9.4.1, $\operatorname{dist}(\eta, B^{ac}) = \operatorname{dist}(\eta, B) < \infty$, because $\eta$ is not dense. Theorem 9.4.6 gives M($F$).
 
@@ -145,7 +145,7 @@ The research plan of the target proves the dense case of part 2 with Target T4. 
 
 Status: a result of this project; the proof in this section has not had an outside reading. It has the cited input of Theorem 3.59.14. The research notes call it Corollary P''. The Lean plan of Target T5 uses this name for another statement, Corollary 9.4.22.
 
-This statement is not in Lean.
+Lean: `Singularity.T5SettingS.hasPropertyM_of_krasner_mainCase` (tamnd/singularity-lean#898, box G6 of the Lean plan of Target T5). The Lean form asks $t_1 \in k(x, \eta)$ in place of $g = P(X) - t_1$, and it does not ask that $\eta$ is transcendental over $B$, because the finite distance gives it.
 
 *Proof.* Theorem 3.59.14, part 1, gives $\eta \in F^h$. Part 4 gives $E(\eta) = k(x, \eta)$ and M($E(\eta)$). If $z$ is not dense over $E(\eta)$, then $z$ is a limit of a pCs in $E(\eta)$ of transcendental type (Lemma 3.58.4, part 2). So part 2 gives M($F'$) with $F' = E(\eta)(t) = k(x, \eta, t) = B(\eta)$. Then $F \subseteq F' \subseteq F^h$, so $h(B(\eta)) = h(F') = F^h \supseteq F$ (Lemma 3.52.1, part 2). Theorem 9.4.6 with this $B \subseteq F$ gives M($F$). $\square$
 
@@ -375,7 +375,7 @@ So the descent of this section closes each case in which an exchange pair exists
 - In Theorem 9.4.10, part A3 for $w$ transcendental over $B$ is due to Kuhlmann and Vlahu [KV14]. The rest is a result of this project.
 - In Proposition 9.4.14, the existence of $\eta'$ is [KV14, Theorem 11.1].
 - Corollaries 9.4.21 and 9.4.23 are results of this project. Their proofs in this section have not had an outside reading.
-- Lemma 9.4.4 and Theorem 9.4.6 are proved in Lean (`Singularity.T5PerturbSeparable.relativePerturbation_holds` and `Singularity.T5PerturbSeparable.descentByPerturbation_holds`, tamnd/singularity-lean#678). Lemma 9.4.5 is proved in Lean (`Singularity.T5Perturb.hasPropertyM_of_algEquiv`, tamnd/singularity-lean#746). Lemma 9.4.20 and Corollaries 9.4.21 and 9.4.22 are proved in Lean for each prime $p$ with no hypothesis (`Singularity.T5ExchangeBase.exchangeBasePropertyM_holds`, tamnd/singularity-lean#823), and Corollary 9.4.23 is proved in Lean in the data of T5-R with $\lambda_1 < \infty$ (`Singularity.T5Assembly.hasPropertyM_of_isExchangePair` with `Singularity.T5Descent.t5DescentHypotheses_holds`, tamnd/singularity-lean#823). No other statement of this section is in Lean.
+- Lemma 9.4.4 and Theorem 9.4.6 are proved in Lean (`Singularity.T5PerturbSeparable.relativePerturbation_holds` and `Singularity.T5PerturbSeparable.descentByPerturbation_holds`, tamnd/singularity-lean#678). Lemma 9.4.5 is proved in Lean (`Singularity.T5Perturb.hasPropertyM_of_algEquiv`, tamnd/singularity-lean#746). Lemma 9.4.20 and Corollaries 9.4.21 and 9.4.22 are proved in Lean for each prime $p$ with no hypothesis (`Singularity.T5ExchangeBase.exchangeBasePropertyM_holds`, tamnd/singularity-lean#823), and Corollary 9.4.23 is proved in Lean in the data of T5-R with $\lambda_1 < \infty$ (`Singularity.T5Assembly.hasPropertyM_of_isExchangePair` with `Singularity.T5Descent.t5DescentHypotheses_holds`, tamnd/singularity-lean#823). Corollary 9.4.8, part 2, and Corollary 9.4.9 are proved in Lean as box G6 (`Singularity.T5SettingS.hasPropertyM_of_isGoodOver_baseIn` and `Singularity.T5SettingS.hasPropertyM_of_krasner_mainCase`, tamnd/singularity-lean#898). No other statement of this section is in Lean.
 - No outside expert has read this section.
 
 ### Notes and references
