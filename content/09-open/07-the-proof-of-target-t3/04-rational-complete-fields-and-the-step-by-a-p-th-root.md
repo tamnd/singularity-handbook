@@ -886,6 +886,8 @@ Status: quoted. The proof in [Tem13] is one page long and elementary: Lemma 3.1.
 
 Lean: box K3 of tamnd/singularity-lean#673, not started.
 
+Proposition 7.13.5 proves this statement for each perfect closed field with a valuation that is not trivial, the only case that this section uses, by a Sylow argument in place of the tower of [Tem13].
+
 In [Tem13, Section 3.1] the field $k$ is an analytic field, that is, complete for a real valuation, and $k^a$ is an algebraic closure. On the same page we read that "a valued field $k$ is called deeply ramified if it is not discretely valued and $k^\circ = (k^\circ)^p + pk^\circ$". Here $k^\circ$ is the ring of the elements of value at least $0$. In characteristic $p$ we have $p = 0$ in $k^\circ$. So a field of characteristic $p$ with a valuation of rank one is deeply ramified if it is perfect and $\nu$ is not trivial: then $\Gamma$ is divisible by $p$, so it is not discrete, and each $a \in k^\circ$ is the $p$-th power of $a^{1/p} \in k^\circ$. With $|a| = e^{-\nu(a)}$ the quote reads $\min_i\nu(\alpha - \alpha_i) = \operatorname{dist}(\alpha, k)$.
 
 **Lemma 7.4.38 (split fields; [Tem13, Corollary 3.1.11] for fields).** Let $l \subseteq L$ be closed subfields of $\Omega$. Assume that $l$ is perfect, that $\nu$ is not trivial on $l$, and that $l$ is algebraically closed in $L$.
