@@ -589,7 +589,7 @@ This statement is not in Lean.
 
 The boundary $\mu_0 \ge 0$. If $\mu_0 > 0$, then $f_0$ has $\mu_{f_0} > 0$, and the step is of the first kind by Theorem 9.26.25, part 1. If $\mu_0 = 0$, the proof of Theorem 9.28.19, part 1, fails at one place. In Case A the term $-h^{[pj]}$ can have the weight exactly $0$ and a value in $\beta + p\Gamma$, and then it can cancel $\kappa(w^{[j]})^p$ at the index $pj$. Case B still gives $\mu_f \le p\mu_h < 0$. So for $\mu_0 = 0$ either the step is of the first kind, or $\mu^* = 0$ and it is attained by $f_0$. For $w = S$, Theorem 9.28.51 decides it: $\mu^* = 0$, attained by $f_0$.
 
-The general attainment of $\mu^*$ when $\mu^* < 0$ is not decided here. Theorem 9.28.19 gives it only in its families.
+The general attainment of $\mu^*$ when $\mu^* < 0$ is not decided here. Theorem 9.28.19 gives it only in its families. Corollary 9.32.22 shows that attainment fails in general: it gives a defect step over $N_2$ of neither kind with $\mu^* = 1 - \sqrt2 < 0$ not attained. That step is still decided by another pair (the partner $t_2$).
 
 This statement is not in Lean.
 
@@ -933,6 +933,8 @@ Status: open. We have no counterexample and no proof.
 
 This statement is not in Lean.
 
+Section 9.32 gives a positive instance and a partial decision. Theorem 9.32.13 is a positive instance: $M = N_2$, $b = a_3$ and the pair $(t_2, V')$ with $V' = a_3 + c^2$. Propositions 9.32.15 and 9.32.25 decide the untwisted candidates $d^pb + E^p$ for representatives of degree at most $p$. The twisted candidates stay open.
+
 ### What is open
 
 - The widened question of Definition 9.28.26. In Setting H, for one step, it asks whether $[g]_{N_2}$ meets $\mathrm{Gen}(N_2)$ (Theorem 9.28.27). For the steps $A + Y$ with a first level defect part it is open only in the cases (Res-r), (Res-d) and (Y-dom) of Proposition 9.28.47 when $[Y]_{N_2}$ does not meet $N_1 + h(k(x, t_2))$, and for the separated steps with two ramified classes that Corollary 9.28.28 does not cover (Remark 9.28.48). It is open for the steps with no first level defect part.
@@ -942,9 +944,9 @@ This statement is not in Lean.
 - The Target statement 9.28.34 in general: the type condition (t) of Proposition 9.28.32 along chains that do not satisfy (R*) at each step, or whose last partner changes.
 - The second half of Question 9.6.11 for other coordinates than $t_2$, and over the fields $L_i$ of chains with $n_0 > 1$.
 - A t-element $t_2$ over $N_1$ with given parameters when $k$ is not countable and $t_1$ is not in $k_0((x^\Gamma))$ (Question 3.60.45). Lemma 9.28.22, part 2, covers the $t_1$ of Proposition 4.4.5.
-- The attainment of $\mu^*$ when $\mu^* < 0$ in general, and the boundary $\mu_0 = 0$ of Theorem 9.28.19 for $w \ne S$.
+- The attainment of $\mu^*$ when $\mu^* < 0$ in general (it fails for the step of Corollary 9.32.22, which is still decided by the partner $t_2$), and the boundary $\mu_0 = 0$ of Theorem 9.28.19 for $w \ne S$.
 - (P2) when (Par) of Proposition 9.28.12 fails, and in the cell $\lambda_1 = \infty$ the statement (P2), the case $\mu^* = 0$ and the attainment of $\mu^*$.
-- The purely inseparable part $L/L_s$ of Lemma 9.6.6: Question 9.28.53.
+- The purely inseparable part $L/L_s$ of Lemma 9.6.6: Question 9.28.53. Section 9.32 decides its untwisted candidates for representatives of degree at most $p$ (Proposition 9.32.25).
 
 ### Exercises
 
@@ -967,7 +969,7 @@ This statement is not in Lean.
 - It does not prove (t) of Proposition 9.28.32 outside Theorem 9.28.41 and Corollary 9.28.50, and it does not prove the Target statement 9.28.34.
 - It does not decide Question 9.28.43, and it does not prove $\mu_A = s_A$ outside Lemma 9.28.42, part 4.
 - It does not answer the second half of Question 9.6.11 for coordinates other than $t_2$, or for chains with $n_0 > 1$.
-- It does not decide the attainment of $\mu^*$ in general, the boundary $\mu_0 = 0$ for $w \ne S$, or (P2) in the cell $\lambda_1 = \infty$.
+- It does not decide the attainment of $\mu^*$ in general (Corollary 9.32.22 later shows that it fails), the boundary $\mu_0 = 0$ for $w \ne S$, or (P2) in the cell $\lambda_1 = \infty$.
 - It does not give a t-element $t_2$ with given parameters for an uncountable $k$ and a $t_1$ outside $k_0((x^\Gamma))$.
 - It does not treat the purely inseparable part $L/L_s$ beyond one step (Proposition 9.28.52), and it does not decide Question 9.28.53.
 - It does not prove M for any new field.
