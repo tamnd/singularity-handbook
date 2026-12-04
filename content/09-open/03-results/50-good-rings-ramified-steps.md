@@ -84,7 +84,7 @@ Part 2 is also Volume 3, Lemma 2.1.2, with $n = 1$ and $y_1 = 1$.
 
 **Proposition 3.50.5 (a good ring lies over a rational base).** Let $(F, \nu)$ be in the Setting, and let $S$ be a good ring of $F$ with parameters $(x_1, \dots, x_m, t)$. Then $x_1, \dots, x_m, t$ are algebraically independent over $k$, the field $F$ is finite over $E' = k(x, t)$, the valued field $(E', \nu)$ is in Setting RF (Definition 3.46.1) with $u_i = x_i$ and $y = t$, and $E' \subseteq F \subseteq E'^h$. So M($F$) holds, and $\nu$ has local uniformization.
 
-Status: a result of this project, with cited input (Theorem 3.47.2, with its cited input [Kuh10, Theorem 1.1], [Nar21], [NN, Section 7]). The proof is new, and it is not yet in a journal.
+Status: a result of this project. The proof is new, and it is not yet in a journal. Steps 1 to 6 use only standard facts on completions and étale algebras [Mat], [EGA4], [Stacks], so the algebraic independence, the finiteness of $F$ over $E'$, Setting RF for $E'$ and the embedding $E' \subseteq F \subseteq E'^h$ have no cited input. Only the last sentence of the statement, M($F$) and local uniformization (Step 7), uses Theorem 3.47.2, with its cited input [Kuh10, Theorem 1.1], [Nar21], [NN, Section 7].
 
 Lean: in part. The embedding $E' \subseteq F \subseteq E'^h$ is in Lean with no open Prop. `Singularity.T7GoodRing.goodRingLeHenselization` (tamnd/singularity-lean#861) proves the Prop `Singularity.GoodRingLeHenselization` (stated in #830), with the henselization of $E'$ inside an algebraic closure of $F$. The rest of the statement is not in Lean in this form.
 
