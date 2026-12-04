@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Section 7.5: a new subsection on the property M of $k(x, t)$ for a field of the Setting. Lemma 7.5.43 bounds the index of the value group in a finite extension. Proposition 7.5.44 states the named Lean hypothesis `RationalM` in plain mathematics and proves it from Theorem 7.5.30: the elements $x, t$ are algebraically independent, $k(x, t)$ is in Setting RF, and its value group has a finite index in $\Gamma_F$, so it is not finitely generated. Section 7.9 points to it. The Lean proof is box R1 of tamnd/singularity-lean#673, in progress.
+
 ### Changed
 
 - Volume 9, Sections 3.55, 6.2, 6.7, 6.8, 6.9, 7.2, 7.4, 7.5, 7.9, 7.12 and 9.4: the Lean lines record tamnd/singularity-lean#861, tamnd/singularity-lean#889, tamnd/singularity-lean#941, tamnd/singularity-lean#942, tamnd/singularity-lean#943 and tamnd/singularity-lean#944 (#715). The embedding of Proposition 7.5.34 (Proposition 3.50.5) is in Lean as `Singularity.T7GoodRing.goodRingLeHenselization`, with no named hypothesis, and Hypotheses 7.12.1 and 7.12.2 and Section 6.7 now say so. Proposition 7.2.14 (6.8.11) and both directions of Theorem 7.2.15 (6.8.12) are in Lean. Theorem 7.4.19 for $d = m + 1$ and Proposition 7.4.25 are stated in Lean with Theorem 3.52.6 supplied (`Singularity.T3PerturbDischarged`), so only the quoted theorems of Temkin and of Knaf and Kuhlmann stay as named hypotheses. The basic facts of Hypothesis 7.12.5 (Lemma 3.45.5, part 2, Lemma 3.55.6, part 4, and Lemma 6.2.1) are in Lean. Lemma 9.4.2 is the case of one generator of `Singularity.T3DistanceBound.isAnalyticBound_of_distance`.
