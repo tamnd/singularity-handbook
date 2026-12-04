@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Section 3.52: a second proof of Theorem 3.52.6 (the perturbation of generators), after the first proof. It follows the Lean proof of tamnd/singularity-lean#932, tamnd/singularity-lean#934 and tamnd/singularity-lean#935 in eleven claims, each with its Lean declarations. Each derivation of $k(\zeta', \zeta)$ over $k(\zeta')$ is zero, by the Hasse derivatives of $k(\zeta)$ and the density of $k(\zeta)$ in its henselization, so the extension is separable, and a conjugate argument over $h_L(k(\zeta'))$ (the rigidity step) puts each $\zeta_j$ in $h_L(k(\zeta'))$. The second proof uses no completion and no Newton iteration, and it uses the bound only on $k(\zeta)$. The Lean line of Theorem 3.52.6 and the Status list are updated.
+
 ## [0.13.9] - 2026-12-04
 
 ### Added
