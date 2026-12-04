@@ -103,7 +103,7 @@ The first line takes all the data. Each name stands for one item of the list abo
 
 ### The table
 
-The table gives each numbered statement of Sections 11.1 to 11.9 and 11.11 to 11.25 and its Lean name on main. "Not in Lean" means that no Lean declaration states it. A "Prop" is a definition of a statement. It is a hypothesis of the theorems that use it, and it has no proof in Lean. The column "Remark" names the Lean form when it differs from the text. The Lean line of each statement in its section gives the details.
+The table gives each numbered statement of Sections 11.1 to 11.9 and 11.11 to 11.26 and its Lean name on main. "Not in Lean" means that no Lean declaration states it. A "Prop" is a definition of a statement. It is a hypothesis of the theorems that use it, and it has no proof in Lean. The column "Remark" names the Lean form when it differs from the text. The Lean line of each statement in its section gives the details.
 
 | Statement | Lean name on main | Remark |
 |---|---|---|
@@ -205,6 +205,7 @@ The table gives each numbered statement of Sections 11.1 to 11.9 and 11.11 to 11
 | 11.23.1 to 11.23.12 | not in Lean | The statement $\mathrm{MJ}(F, \nu)$, whose conclusion Theorem 11.23.3 and Theorem 11.23.7 give for some subfields $M$, is the Prop `Singularity.MonomialJacobian`, and the log Jacobian ideal is `Singularity.derivationIdeal`. |
 | 11.24.1 to 11.24.6 | not in Lean | The statement $\mathrm{MJ}(F, \nu)$, whose conclusion Theorem 11.24.2 gives for some subfields $M$, is the Prop `Singularity.MonomialJacobian`, and the log Jacobian ideal is `Singularity.derivationIdeal`. |
 | 11.25.1 to 11.25.12 | not in Lean | The statement $\mathrm{MJ}(F, \nu)$, whose conclusion Theorem 11.25.5 transfers to some separable extensions, is the Prop `Singularity.MonomialJacobian`, the log Jacobian ideal is `Singularity.derivationIdeal`, and Definition 3.45.4 of a dense subfield is `Singularity.DenseSubfield`. |
+| 11.26.1 to 11.26.7 | not in Lean | The statement $\mathrm{MJ}(F, \nu)$, whose conclusion Corollaries 11.26.4 and 11.26.5 give for some separable extensions of fields with a surface system, is the Prop `Singularity.MonomialJacobian`, and the log Jacobian ideal is `Singularity.derivationIdeal`. |
 
 ### The Lean assembly of Target T7
 
