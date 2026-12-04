@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.13.8] - 2026-12-04
+
 ### Added
 
 - Volume 9, Chapter 9 (The proof of Target T5): Section 9.5 (The step of algebraic type and the exchange) has a new part on towers of additive moves, for block (a) of box G8 (the termination of the alternating exchange). An isoclinic additive polynomial is an additive polynomial whose nonzero roots all have one value, the slope (Definition 9.5.30). A root $s \notin L$ of $A(X) - r$ over a henselian field $L$ with $L(s)/L$ immediate has a value below the slope, and $\nu(r) = q\nu(s)$ (Lemma 9.5.31). So along a tower of such moves inside $F^h$ the $p$-adic order of the value of the generator in the free group $\Gamma$ decreases strictly, and a tower that starts at a generator of nonzero value has at most $\operatorname{ord}_p\nu(s_0)$ moves (Theorem 9.5.32). With coefficients in $K_0$ and slopes bounded below by some $\beta > 0$, an infinite tower needs a generator in the closure of $K_0$ (Theorem 9.5.32, part 4, from Theorem 9.13.1). Corollary 9.5.33 applies this to alternating towers that start at $(k(x, t_1), k(x, t_2))$ with $\lambda_1, \lambda_2 < \infty$. Remark 9.5.34 lists the cases where the argument stops: constants after the first move, polynomials that are not isoclinic additive, slopes that tend to $0$, and the question whether the polynomial of the exchange is additive. Box G8 and Target T5 stay open. Result of this project, not in a journal, and no outside referee has read the proofs. The new statements are not in Lean.
