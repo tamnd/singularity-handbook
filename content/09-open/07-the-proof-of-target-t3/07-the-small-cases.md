@@ -344,7 +344,7 @@ The idea. HR($F$) is the central property (Theorem 7.1.3). For $d \le 1$ it hold
 
 *Proof.* Step 1: HR($F$). We have $d \le m + 1 = 2$ (Lemma 7.2.3). If $d \le 1$, Theorem 7.1.3, part 1, which is Theorem 7.3.12, gives HR($F$). If $d = 2$, Theorem 7.7.15 gives (UP$_1$), and Theorem 7.1.3, part 2, which is Theorem 7.4.27, part 4, gives HR($F$).
 
-Step 2: M($F$) and local uniformization. By Lemma 7.7.1, $\Gamma_F = p\Gamma_F$ is not finitely generated. So Theorem 7.5.36, from 3 to 1, gives M($F$), and its proof in this case uses only Theorems 7.5.11, 7.5.12 and 7.5.13 and the facts (H1) to (H6), not Theorem 3.47.2. Lemma 7.5.3 gives local uniformization. Corollary 7.5.39 gives local uniformization also without M.
+Step 2: M($F$) and local uniformization. By Lemma 7.7.1, $\Gamma_F = p\Gamma_F$ is not finitely generated. So Theorem 7.5.36, from 3 to 1, gives M($F$), and its proof in this case uses only Theorems 7.5.11, 7.5.12 and 7.5.13 and the facts (Hen1) to (Hen6), not Theorem 3.47.2. Lemma 7.5.3 gives local uniformization. Corollary 7.5.39 gives local uniformization also without M.
 
 By Definition 7.1.2, part 1, this is T3($1$). $\square$
 
