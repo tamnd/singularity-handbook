@@ -215,7 +215,7 @@ In the proof of Theorem 11.20.6 the surface field is $K$, the transversal parame
 $$f = u_0^2u_1\big(u_0^NP_d(u_0) + u_0^{Np+2}u_1y'\big)^p = u_0^{Np+2}u_1\,\theta^p, \qquad \theta = P_d(u_0) + u_0^{N(p-1)+2}u_1y'.$$
 The element $\theta$ is a unit of $R''$, because its constant term is $1$. The generators of $J_{\{u_0, u_1\}}(f)$ are $u_0\partial_{u_0}f = (Np + 2)f$, $u_1\partial_{u_1}f = f$ and $\partial_{y'}f = 0$. So $J_{\{u_0, u_1\}}(f) = fR'' = u_0^{Np+2}u_1R''$. This confirms item 5.
 
-On the chart $T$ itself the same divisor gives $J_{\{u_0, u_1\}}(f) = fT = u_0^2u_1z^pT$, and this is not a monomial ideal (Exercise 2). So the division by $w^\alpha$ is needed.
+On the chart $T$ itself the same divisor gives $J_{\{u_0, u_1\}}(f) = fT = u_0^2u_1z^pT$, and this is not a monomial ideal (Exercise 2). So for this divisor the division by $w^\alpha$ is needed. The divisor $\{u_0, u_1, z\}$ gives the monomial $fT$ on $T$ at once, so the example does not show that $T$ fails $\mathrm{MJ}$. It shows how the proof of Theorem 11.20.6 works when the transversal parameter is not in the divisor.
 
 This statement is not in Lean.
 
@@ -236,7 +236,7 @@ The obstruction in part 1 is concrete. A proof along the lines of Theorem 11.20.
 2. In Example 11.20.10, show that $J_{\{u_0, u_1\}}(f) = fT$ on the chart $T = k[u_0, u_1, z_d]_{(u_0, u_1, z_d)}$, and that $fT \ne u_0^au_1^bT$ for all $a, b \in \mathbb{N}$.
 3. In Lemma 11.20.4, take $J = 0$, $e = 0$ and $g = y^2z + xz^p$. Compute $\partial_ug$, $\partial_vg$ and $\partial_tg$ in two ways: from the formulas of the lemma, and by writing $g$ as a polynomial in $u_0, u_1, z_d$.
 4. Let $(M_0, \nu_0) \in \mathcal{C}(2, k)$, let $(R_i)$ be a quadratic sequence along $\nu_0$, and let $a_i$ be the least value on the maximal ideal of $R_i$. Show that $a_{i+1} \le a_i$ for each $i$. For the surface of Section 11.18 show that $\sum_ia_i = 8$ for the sequence that starts at $S_0$. Let $\phi \in tk[[t]]$ be transcendental over $k(t)$, and let $\nu$ be the valuation of $k(u, v)$ with $\nu(g) = \operatorname{ord}_tg(t, \phi(t))$. Show that $a_i = 1$ for each $i$ in the sequence that starts at $k[u, v]_{(u, v)}$, so $\sum_ia_i = \infty$. Which step of the proof of Lemma 11.20.5 fails for such a surface?
-5. Let $(F, \nu)$ be the pair of Proposition 11.19.11 for $N$ and $\psi$. Show that $(F^p, \nu|_{F^p})$ is isomorphic, by $a \mapsto a^{1/p}$, to the pair for $N$ and the series $\psi^{(1/p)} = \sum_i\psi_i^{1/p}y^i$ with the valuation multiplied by $p$. Deduce the case $q' = 1$ of Corollary 11.20.8 from Theorem 11.20.6.
+5. Let $(F, \nu)$ be the pair of Proposition 11.19.11 for $N$ and $\psi$, and let $q$ be a power of $p$. Show that $\sigma(a) = a^q$ is a ring isomorphism from $F$ onto $F^q$ with $\nu(\sigma(a)) = q\nu(a)$, and that it maps $\mathcal{O}_\nu$ onto $\mathcal{O}_\nu \cap F^q$. Write the image of $z^q$ in $\hat K$ as a series in $y^q$. Deduce the case $q' = 1$ of Corollary 11.20.8, that is the field $M = F^q$, from Theorem 11.20.6.
 
 ### What this section does not prove
 
