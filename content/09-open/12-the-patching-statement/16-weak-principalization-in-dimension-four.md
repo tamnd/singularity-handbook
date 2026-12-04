@@ -127,7 +127,7 @@ For a sum of two invertible ideals the blowup has an explicit equation. Let $U$ 
 2. The set $Z = V(J)$ is closed, each of its irreducible components has codimension exactly 2, and $J$ is invertible exactly on $U \setminus Z$.
 3. $X$ is integral, and $X = \operatorname{Bl}_J U$. So $J \mathcal{O}_X$ is invertible, $\pi$ is an isomorphism over $U \setminus Z$, and $\pi$ is projective if $U$ is quasi-projective.
 
-Lean: none.
+Lean: part 2, the local algebra only: `Singularity.T8KernelOneCore.not_isInvertibleAt_span_pair` in `Singularity/Valuation/T8KernelOneCore.lean` (tamnd/singularity-lean#988). It says that two relatively prime elements of the maximal ideal of a local ring do not generate a principal ideal with a nonzerodivisor as generator. So $J$ is not invertible at a point of $Z$. Parts 1 and 3 and the claim on the codimension are not in Lean.
 
 Status: proved here.
 
@@ -799,7 +799,7 @@ Corollary 12.16.35 localizes on a model where the ideal is already invertible. O
 2. Let $\sigma \colon W \to U$ be a morphism, and let $O \subseteq U$ be an open set such that $\sigma^{-1}(O) \to O$ is an isomorphism and $J \mathcal{O}_W$ is invertible. Then $O \cap Z = \emptyset$.
 3. Let $q \in Z$ be a closed point. Then no morphism $\sigma \colon W \to U$ that is an isomorphism over $U \setminus \{q\}$ makes $J$ invertible. For example, this holds for $J = (x, y)$ on $\mathbb{A}^4_k$ and the origin $q$.
 
-Lean: none.
+Lean: part 2 is `Singularity.T8KernelOneCore.subset_invertibleLocus_of_isIso_over`, for a morphism of schemes and an ideal sheaf $I$ with $I \mathcal{O}_W$ invertible at each point. Part 1 has its algebraic core in `Singularity.T8KernelOneCore.exists_prime_ne_maximal_of_span_pair`: in a Noetherian local ring of dimension at least 3, two elements of the maximal ideal lie in a prime ideal other than the maximal ideal. Both are proved, in `Singularity/Valuation/T8KernelOneCore.lean` (tamnd/singularity-lean#988). Part 3 is not in Lean.
 
 Status: proved here.
 
@@ -817,13 +817,13 @@ Remark (3) after Theorem 12.16.7 explains why Theorem 12.16.7 does not reduce K1
 
 **Conjecture 12.16.37 ($\mathrm{K1}^{\log}$).** Let $k$ be an algebraically closed field of characteristic $p > 0$. Let $U$ be a regular quasi-projective 4-fold over $k$, and let $E$ be a reduced divisor on $U$ with simple normal crossings. Let $D$ and $G$ be effective divisors on $U$ with no common component and with $\operatorname{Supp} D \subseteq E$. Put $J = \mathcal{O}(-D) + \mathcal{O}(-G)$. Then there is a projective birational morphism $\sigma \colon W \to U$ with $W$ regular and integral, $\sigma$ an isomorphism over $U \setminus (\operatorname{Supp} D \cap \operatorname{Supp} G)$, and $J \mathcal{O}_W$ invertible, such that $\sigma^{-1}(E)_{\rm red}$ is a divisor with simple normal crossings.
 
-Lean: none.
+Lean: `Singularity.WeakPrincipalizationFourQPLog` in `Singularity/Statements/PrincipalizationQP.lean` (tamnd/singularity-lean#988). It is a statement only, and it is open. It has the form of the faithful K1, `Singularity.WeakPrincipalizationFourQP`: $U$ is quasi-projective, $\sigma$ is projective, and the ideal sheaves of $D$ and $G$ are invertible at each point.
 
 Status: open. It contains the test case of Example 12.16.13 with the snc clause added: take $E = \{xy = 0\}$, $D = a \operatorname{div}(x) + b \operatorname{div}(y)$ and $G = \operatorname{div}(F)$.
 
 **Theorem 12.16.38 ($\mathrm{K1}^{\log}$ implies K1).** Let $k$ be an algebraically closed field of characteristic $p > 0$. If Conjecture 12.16.37 holds over $k$, then K1 holds over $k$.
 
-Lean: none.
+Lean: `Singularity.weakPrincipalizationFourQP_of_log` in `Singularity/Statements/PrincipalizationQP.lean` (tamnd/singularity-lean#988). It is a named statement that says that $\mathrm{K1}^{\log}$ gives `Singularity.WeakPrincipalizationFourQP`. It is not proved in Lean.
 
 Status: proved here, given Lemma 12.7.22, which cites [CJS20], and the proof of Theorem 12.16.7.
 
@@ -857,7 +857,9 @@ K1 is equivalent to Conjecture 12.16.24. Theorem 12.16.27 removes from it the pa
 
 ### Lean
 
-The Lean form of K1 is `Singularity.WeakPrincipalizationFour` in `Singularity/Statements/Principalization.lean`, with the conclusion `Singularity.IsWeakPrincipalization`. It is a statement only, and it is not proved. Definition 12.14.2, part 1, states it in words, and the paragraph after it lists how it differs from Definition 12.7.10, part 1. Lemma 12.16.1 shows that, for a regular variety $U$, its proper surjective morphism is birational once the other clauses hold. This is a remark on the mathematics, and it is not proved in Lean. None of the statements of this section is in Lean.
+The first Lean form of K1 is `Singularity.WeakPrincipalizationFour` in `Singularity/Statements/Principalization.lean`, with the conclusion `Singularity.IsWeakPrincipalization`. Definition 12.14.2, part 1, states it in words, and the paragraph after it lists how it differs from Definition 12.7.10, part 1. Lemma 12.16.1 shows that, for a regular variety $U$, its proper surjective morphism is birational once the other clauses hold. This is a remark on the mathematics, and it is not proved in Lean. The faithful form of K1 is `Singularity.WeakPrincipalizationFourQP` in `Singularity/Statements/PrincipalizationQP.lean` (tamnd/singularity-lean#922). It asks for a regular quasi-projective $U$ and a projective $\sigma$, as Definition 12.7.10, part 1, does. Both forms are statements only, and both are open.
+
+The file `Singularity/Valuation/T8KernelOneCore.lean` (tamnd/singularity-lean#988) proves three small results of this section. The theorem `Singularity.T8KernelOneCore.not_isInvertibleAt_span_pair` is the local algebra of Lemma 12.16.5, part 2. The theorems `Singularity.T8KernelOneCore.subset_invertibleLocus_of_isIso_over` and `Singularity.T8KernelOneCore.exists_prime_ne_maximal_of_span_pair` are part 2 and the algebraic core of part 1 of Proposition 12.16.36. The same pull request states the log form. `Singularity.WeakPrincipalizationFourQPLog` is Conjecture 12.16.37, and it is open. `Singularity.weakPrincipalizationFourQP_of_log` is the claim of Theorem 12.16.38, and it is a named statement that is not proved in Lean. The other statements of this section are not in Lean.
 
 ### Exercises
 
@@ -908,7 +910,7 @@ The Lean form of K1 is `Singularity.WeakPrincipalizationFour` in `Singularity/St
 - Lemmas 12.16.26 and 12.16.34 and Propositions 12.16.33 and 12.16.36 are proved here. Corollary 12.16.35 is a conditional statement, and its proof is complete, given Lemma 12.16.34. Its hypotheses are open in general. Proposition 12.16.32 is proved here, given Theorem 12.16.14. Theorem 12.16.38 is proved here, given Lemma 12.7.22 and the proof of Theorem 12.16.7. Theorem 12.16.27 is proved here, given Proposition 12.16.15.
 - Corollaries 12.16.28 and 12.16.29 and Example 12.16.30 are proved here, given [CJS20, Theorem 0.3]. They have the same standing as Theorem 12.16.14. In Example 12.16.31, parts 1 and 3 are computations, and part 2 is proved here, given Theorem 12.16.27. The hypothesis of part 2 is open. Conjecture 12.16.37 is open.
 - Lemma 12.16.26 to Theorem 12.16.38 come from a third research note of this project, on the core of K1. While we checked it, we corrected these points. (1) Theorem 12.16.27 needs $n_j \ge 1$ for all $j$. (2) The proof of part 2 of Example 12.16.31 needed a repair: (R3) is first extended from $\operatorname{div}(y)$ to $\operatorname{div}(x) + \operatorname{div}(y)$, and the center over the generic point of the $x$-axis is found through the irreducible surface $T$. (3) The bound $b_0(g_0) \ge 5$ in Example 12.16.30 is only a lower bound. (4) Part 3 of Example 12.16.30 holds only up to the automorphism $z \mapsto z + c$, it is stated in the coordinates $x, y, w, z$, and Corollaries 12.16.20 to 12.16.22 are checked there. (5) Proposition 12.16.33 also needs that $D_M$ is not regular at $q$, because Theorem 12.16.14 needs only one regular divisor. (6) Lemma 12.16.34 cites [Stacks, Tag 080L] and [Har, Chapter II, Proposition 7.16]. (7) Remark (3) after Corollary 12.16.35 is only a sketch. (8) The note drew from Proposition 12.16.36 that the problem can be localized only on a model where the ideal is already invertible. This is not proved, and we state only the consequence for regular models. (9) [CJS20, Theorem 0.3] asks that no component of $X$ lies in $B$. This holds here, because $B$ is empty. (10) In Remark (2) after Lemma 12.16.26 the note had exchanged the left side and the right side of the inequality. (11) In the proof of Lemma 12.16.26 the note called $U_i$ a divisor, and it did not say why each $\pi_i$ is dominant.
-- In Lean, K1 is the statement `Singularity.WeakPrincipalizationFour`, and it is open. The statements of this section are not in Lean.
+- In Lean, K1 is the statement `Singularity.WeakPrincipalizationFour`, and its faithful form is `Singularity.WeakPrincipalizationFourQP` (tamnd/singularity-lean#922). Both are open. Lemma 12.16.5, part 2, in its local algebra, and part 2 and the algebraic core of part 1 of Proposition 12.16.36 are proved in Lean (tamnd/singularity-lean#988). Conjecture 12.16.37 is stated and open in Lean, and the claim of Theorem 12.16.38 is a named statement that is not proved in Lean. The other statements of this section are not in Lean.
 
 ### Notes and references
 
