@@ -31,7 +31,7 @@ We use these facts. We do not prove them.
 - (F3) Lemma 3.55.5: let $F$ be finitely generated over $k$ with $\operatorname{trdeg}_kF = n$. Then $[F : F^p] = p^n$. If $F = F^p(z_1, \dots, z_n)$, then $z$ is a $p$-basis and a separating transcendence basis of $F$. Each $p$-independent family of $F$ is a part of a $p$-basis (part 3). The proof there quotes [Mat, Section 26] and [Har, Chapter II, Theorem 8.6A].
 - (F4) For a finite extension $L | K$ of valued fields, $[L : K] \ge e(L | K)f(L | K)$. This is the fundamental inequality [Kuh-book]. A dense subfield and the whole field have equal value groups and equal residue fields (Lemma 3.45.5, part 2).
 - (F5) Lemma 3.45.5, part 4: if $E$ is dense in a valued field $L$ of rank one, then for each $z \in L$ and each real number $B$ there is $c \in E$ with $\nu(z - c) > B$.
-- (F6) Take a valued field $L$ of rank one and an algebraic closure $\bar L$ with an extension of $\nu$. The value group of $\bar L$ is $\mathbb{Q}\Gamma_L$, and the residue field of $\bar L$ is an algebraic closure of that of $L$. If a valued field of rank one is algebraically closed, then so is its completion [Kuh-book].
+- (F6) Take a valued field $L$ of rank one and an algebraic closure $\bar L$ with an extension of $\nu$. The value group of $\bar L$ is $\mathbb{Q}\Gamma_L$, and the residue field of $\bar L$ is an algebraic closure of that of $L$. If a valued field of rank one is algebraically closed, then so is its completion [Kuh-book]. Proposition 7.3.18 proves this last claim.
 
 By (F6) the field $\Omega$ is algebraically closed, and each $C_z$ is algebraically closed: it is the closure of the algebraically closed field $\widetilde{k(z)}$, so it is a completion of it. The field $\hat F$ is complete, so it is closed in $\Omega$, and it is the closure of $F$. By (F2) the field $\hat F$ is henselian, so $F^h \subseteq \hat F$ by Lemma 3.52.1, part 1. So $F$ is dense in $F^h$.
 
@@ -433,7 +433,7 @@ This statement is not in Lean.
 - It does not prove Theorem 7.3.12 (Theorem 6.8.3), which gives the implication from item 1 to item 2 of Corollary 7.2.18 and HR($F$) when $d \le m$. Section 7.3 proves it.
 - It does not remove the cited input of Proposition 3.50.7 from M($F$) in Corollaries 7.2.16 and 7.2.18. Remark 7.2.17 removes it only from HR($F$).
 - It does not compute $d$ for a given field in general. Example 7.8.5 gives a field in the Setting with $s < d \le m$ for each $m \ge 2$.
-- It does not check the quoted facts (F1) to (F6), the equivalence of norms, the criterion of MacLane, or the results of Section 3.52 again.
+- It does not check the quoted facts (F1) to (F6), the equivalence of norms, the criterion of MacLane, or the results of Section 3.52 again. Section 7.3 proves the last claim of (F6) in Proposition 7.3.18.
 
 ### Status
 
