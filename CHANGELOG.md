@@ -21,6 +21,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ### Changed
 
+- Volume 9, Section 9.5: the Lean lines of Proposition 9.5.41 and Corollary 9.5.39, part 3 (tamnd/singularity-lean#1001).
 - Volume 9, Section 9.5: the Lean lines of Propositions 9.5.38 and 9.5.40 and Corollary 9.5.39 (tamnd/singularity-lean#998).
 
 ### Changed
