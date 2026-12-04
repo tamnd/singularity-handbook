@@ -19,6 +19,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ### Changed
 
+- Volume 9, Section 9.5: the Lean lines of Theorem 9.5.32, part 4, and of Corollary 9.5.33 for each side of the tower (tamnd/singularity-lean#975).
 - Volume 9, Sections 9.1 and 9.5: the Lean lines of Definition 9.1.1, Lemma 9.1.2, parts 1 and 2, and Lemma 9.1.3 (tamnd/singularity-lean#966), and of Theorem 9.5.32, part 2, in the data of Target T5.
 - Volume 9, Sections 9.5 and 9.13: the Lean lines of Definition 9.5.30, Lemma 9.5.31, Theorem 9.5.32, parts 1 to 3 (tamnd/singularity-lean#947), and Theorem 9.13.1, parts 1 to 5 (tamnd/singularity-lean#961). Theorem 9.5.32, part 4, and Corollary 9.5.33 are not in Lean.
 - Volume 9, Sections 7.5, 7.11 and 7.12: the route of Theorem 7.12.7 no longer uses H4. Lemmas 7.12.13 and 7.11.97 use Lemma 6.7.3 in the place of Lemma 7.11.93, part 3, and Theorem 7.12.17 now has the proof by Theorem 6.7.4 first. Theorems 7.12.7 and 7.12.17 and Proposition 7.12.19 assume H1, H2, H3 and H5. H1 lists the quoted inputs of Lemma 7.5.21 and Proposition 7.5.22, H2 cites Proposition 7.5.34, and the labels (H1) to (H6) of Section 7.5 are now (Hen1) to (Hen6).
