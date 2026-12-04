@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.13.3] - 2026-12-04
+
 ### Added
 
 - Volume 9, Chapter 12 (The patching statement): Section 12.15 (The compactification theorem of Nagata). A proof of the theorem of Nagata in the language of Zariski models, following Vojta (arXiv:0706.1907): each Zariski model is a subset of a complete Zariski model with the same local rings (Theorem 12.15.28). It proves quasi-domination and the union trick (Lemma 12.15.4 and Corollary 12.15.5), blowups as finite sets of charts (Proposition 12.15.9), the ideal of a closure and the complement model (Lemma 12.15.13), the pole lemma (Lemma 12.15.16), the pullback of an ideal sheaf (Lemma 12.15.17), separation by a blowup (Lemma 12.15.18), the theorem of Deligne (Theorem 12.15.19), Chow (Corollary 12.15.20), the gluing of two models (Proposition 12.15.22), and the separation of the bad loci (Lemmas 12.15.24 and 12.15.25). Two worked examples with the affine plane minus a point show why the closure of one chart is not enough and why the closures of the bad loci must be separated. This is box E9n of tamnd/singularity-lean#686. In Lean, file L1 (pull request #857) proves Lemma 12.15.4 and Corollary 12.15.5, and the Lean proof of the other files is in progress. The introduction of Chapter 12 and the paragraph after the proof of Proposition 12.14.11 now point to the new section.
