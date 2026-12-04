@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Chapter 11 (The proof of Target T7): Section 11.20 (The monomial Jacobian statement for a pair of dimension three). For each pair of $\mathcal{C}(3, k)$ of Proposition 11.19.11 it proves the conclusion of $\mathrm{MJ}$ for the field $M = F$, every affine model and every $f \notin F^p$ (Theorem 11.20.6), by surface charts above each model with a refinable transversal parameter (Lemma 11.20.3) and a bound $\nu(w^\alpha) \le \lambda + 9$ on the surface for the case $\partial_zf = 0$ (Lemma 11.20.5). It adds the subfields $k(x^q, y^q, z^{qq'})$ (Corollary 11.20.8), shows that only the subfields that contain some $F^q$ matter for local uniformization, and that the proof of Proposition 11.6.2 never uses the field $M = F$ itself (Lemma 11.20.2), and locates the obstruction at the subfield $k(x^p, y^p, z)$ (Proposition 11.20.9). The full statement $\mathrm{MJ}(F, \nu)$ stays open (Problem 11.20.11). Local uniformization for these pairs is elementary and known [CP08], [CP09], so the value is the method. Result of this project, not in a journal, and no outside referee has read the proofs. The solutions move to Section 11.21, with solutions to the five new exercises, and the status lists of Sections 11.6, 11.9, 11.10 and 11.19 and the introduction are updated.
+
 ## [0.13.2] - 2026-12-04
 
 ### Added
