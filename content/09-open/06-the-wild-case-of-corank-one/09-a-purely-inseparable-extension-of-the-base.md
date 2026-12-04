@@ -133,7 +133,7 @@ Lean: as for Proposition 7.4.18, `Singularity.T3FiniteExtensionHR.exists_finite_
 
 Status: a claim with a written proof, with the quoted inputs of Theorems 6.9.2 and 6.9.4 and the standard facts (A1) to (A6). It had one line by line check inside the project by a reader of the project who did not write it, and the repair of that check is in the proof: the descent from $F'$ to $F_n$ uses Theorems 6.8.12 and 3.52.6 directly. No outside expert has read it, and it is not in a journal.
 
-Lean: as for Theorem 7.4.19. The case $d = m + 1$ is `Singularity.T3BaseChangeSplit.hrWith_fieldFn_of_temkin` (tamnd/singularity-lean#928), with `Singularity.T3BaseChangeHR.hrWith_fieldFn_of_coordinate` (tamnd/singularity-lean#923), from the data of Proposition 6.9.5. The named hypotheses are `TemkinSplitDisc` and `KnafKuhlmannTrivialBase` (Theorems 6.9.2 and 6.9.4) and `PerturbationOfGenerators` (Theorem 3.52.6). Theorem 3.52.6 is proved in Lean by `Singularity.T3PerturbGenerators.perturbationOfGenerators_holds` (tamnd/singularity-lean#935). The case $d \le m$ is not in Lean, so the theorem in full is not proved in Lean.
+Lean: as for Theorem 7.4.19. The case $d = m + 1$ is `Singularity.T3BaseChangeSplit.hrWith_fieldFn_of_temkin` (tamnd/singularity-lean#928), with `Singularity.T3BaseChangeHR.hrWith_fieldFn_of_coordinate` (tamnd/singularity-lean#923), from the data of Proposition 6.9.5. The named hypotheses are `TemkinSplitDisc` and `KnafKuhlmannTrivialBase` (Theorems 6.9.2 and 6.9.4) and `PerturbationOfGenerators` (Theorem 3.52.6). Theorem 3.52.6 is proved in Lean by `Singularity.T3PerturbGenerators.perturbationOfGenerators_holds` (tamnd/singularity-lean#935), and `Singularity.T3PerturbDischarged.hrWith_fieldFn_of_temkin` (tamnd/singularity-lean#943) supplies it, so only the two quoted theorems stay. The case $d \le m$ is not in Lean, so the theorem in full is not proved in Lean.
 
 *Proof.* See Theorem 7.4.19, which gives the full proof. Remark 7.4.34, item 4, says on which results HR($F$) there depends. $\square$
 
@@ -203,7 +203,7 @@ Here $K_n$ and $F_n$ are formed with this $x$. These statements are equivalent.
 
 Status: a claim with a written proof. The equivalence had one line by line check inside the project by a reader of the project who did not write it, and the repairs of that check are in the text: the condition (G$_n$) does not use Proposition 6.9.5, and the element $T'$ stays fixed because the proof uses Theorem 3.52.6. The proof through Proposition 6.9.8 with $B = F$ is written here, and it had no check by a second person. No outside expert has read it, and it is not in a journal.
 
-Lean: as for Proposition 7.4.25, `Singularity.T3HRCriterionSplit.hr_tfae` (tamnd/singularity-lean#929). The named hypotheses are `KnafKuhlmannTrivialBase` (Theorem 6.9.4) and `PerturbationOfGenerators` (Theorem 3.52.6). Theorem 3.52.6 is proved in Lean by `Singularity.T3PerturbGenerators.perturbationOfGenerators_holds` (tamnd/singularity-lean#935).
+Lean: as for Proposition 7.4.25, `Singularity.T3HRCriterionSplit.hr_tfae` (tamnd/singularity-lean#929). The named hypotheses are `KnafKuhlmannTrivialBase` (Theorem 6.9.4) and `PerturbationOfGenerators` (Theorem 3.52.6). Theorem 3.52.6 is proved in Lean by `Singularity.T3PerturbGenerators.perturbationOfGenerators_holds` (tamnd/singularity-lean#935), and `Singularity.T3PerturbDischarged.hr_tfae` (tamnd/singularity-lean#943) supplies it, so only Theorem 6.9.4 stays.
 
 *Proof.* See Proposition 7.4.25, which gives the full proof. $\square$
 

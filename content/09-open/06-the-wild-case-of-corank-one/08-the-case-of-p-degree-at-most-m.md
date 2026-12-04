@@ -132,7 +132,7 @@ We use the notions of Section 3.52: the Hasse derivatives, a bound (Definition 3
 
 Status: a claim with a written proof, from Theorem 3.52.6. It had one line by line check inside the project by a reader of the project who did not write it, and no false step was found. No outside expert has read it, and it is not in a journal.
 
-This statement is not in Lean.
+Lean: as for Proposition 7.2.14, `Singularity.T3BoundedPIndependent.pDegree_closure_eq_of_isAnalyticBound` (tamnd/singularity-lean#941), with no named hypothesis.
 
 *Proof.* See Proposition 7.2.14, which gives the full proof. $\square$
 
@@ -142,7 +142,7 @@ Remark 3.52.7 uses this argument in a special case.
 
 Status: a claim with a written proof, from Theorem 6.8.9, Lemma 3.52.10 and Proposition 6.8.11. It had one line by line check inside the project by a reader of the project who did not write it, and the repair of that check is in the text. The first paragraph of the proof is new in this text and had no check by a second person. No outside expert has read it, and it is not in a journal.
 
-Lean: as for Theorem 7.2.15, only the claim for $d = m + 1$: `Singularity.T3AnalyticBound.exists_pos_le_valuation_sub` (tamnd/singularity-lean#866), `Singularity.T3OneVariableBound.exists_pos_valuation_hasseDeriv_eval_mul_le` (tamnd/singularity-lean#870) and `Singularity.T3DistanceBound.exists_isAnalyticBound` (tamnd/singularity-lean#889). No named hypothesis. The direction "bounded implies $d = m + 1$" is not in Lean.
+Lean: as for Theorem 7.2.15. The claim for $d = m + 1$ is proved by `Singularity.T3AnalyticBound.exists_pos_le_valuation_sub` (tamnd/singularity-lean#866), `Singularity.T3OneVariableBound.exists_pos_valuation_hasseDeriv_eval_mul_le` (tamnd/singularity-lean#870) and `Singularity.T3DistanceBound.exists_isAnalyticBound` (tamnd/singularity-lean#889). The direction "bounded implies $d = m + 1$" is `Singularity.T3BoundedPDegree.pDegree_closure_eq_of_isAnalyticBound` (tamnd/singularity-lean#942), with Proposition 6.8.11 (tamnd/singularity-lean#941). No named hypothesis.
 
 *Proof.* See Theorem 7.2.15, which gives the full proof. $\square$
 
@@ -236,7 +236,7 @@ Theorem 6.8.3 also gives M($F$) for the fields of Question 6.5.5 with $d \le m$.
 - Sections 7.2 and 7.3 now give the full proofs of the numbered statements of this section, and the notes above on repairs and new parts refer to those proofs.
 - M($F$) in Theorem 6.8.3 and in Corollary 6.8.13 depends on Proposition 3.50.7, on Theorem 3.47.2 in case (a), and on Lemma 3.45.8.
 - Problem 6.8.16 is open. Section 6.10 answers the first part of Question 6.6.13 and Question 6.6.14.
-- Most numbered statements of this section are in Lean in the form of the matching statements of Sections 7.2 and 7.3 (the declarations named there). Theorem 6.8.12 is in Lean only for $d = m + 1$, and Corollary 6.8.14 only in its first step. The part on M($F$) in Theorem 6.8.3 and in Corollary 6.8.13 uses named hypotheses. Proposition 6.8.11 and the example of Remark 6.8.15 are not in Lean. The map has no nodes for these statements yet.
+- Most numbered statements of this section are in Lean in the form of the matching statements of Sections 7.2 and 7.3 (the declarations named there). Proposition 6.8.11 and Theorem 6.8.12 are in Lean in full (tamnd/singularity-lean#941, tamnd/singularity-lean#942), and Corollary 6.8.14 only in its first step. The part on M($F$) in Theorem 6.8.3 and in Corollary 6.8.13 uses named hypotheses. The example of Remark 6.8.15 is not in Lean. The map has no nodes for these statements yet.
 
 ### Notes and references
 

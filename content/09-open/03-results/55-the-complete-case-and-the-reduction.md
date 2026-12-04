@@ -132,7 +132,7 @@ Step 3. Let $z_1, \dots, z_s \in F$ with $F = F^p(z)$ and $z_i \notin F_{i-1}$ f
 
 This lemma is elementary. We give the proof.
 
-This statement is not in Lean.
+Lean: part 1, in the form of the bound $\dim_{\mathbb{F}_p}\Gamma_F/p\Gamma_F \le m$ for $\ell = p$, is `Singularity.T3NoInseparableDefect.card_le_of_isIndependentModP` (tamnd/singularity-lean#908). Part 4 is `Singularity.T3BasicFacts.nonempty_basis_of_fg` and `free_and_finrank_eq_of_fg` (tamnd/singularity-lean#944). No named hypothesis. Parts 2 and 3 are not in Lean.
 
 *Proof.* (1) Let $\sum_in_ig_i = 0$ with integers $n_i$, not all $0$. Let $\ell^c$ be the largest power of $\ell$ that divides all $n_i$, and let $n_i = \ell^cn_i'$. Then $\ell^c\sum_in_i'g_i = 0$, so $\sum_in_i'g_i = 0$, because $G$ is torsion free. Some $n_i'$ is prime to $\ell$, so the classes satisfy a nontrivial linear relation over $\mathbb{F}_\ell$. This is a contradiction. Elements that are linearly independent over $\mathbb{Z}$ stay linearly independent in $G \otimes \mathbb{Q}$, so there are at most $m$ of them.
 
