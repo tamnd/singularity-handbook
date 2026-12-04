@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.13.14] - 2026-12-05
+
 ### Added
 
 - Volume 9, Section 7.13 (Temkin's theorem for complete fields), last part (#715, item C26). Two new subsections prove the assembly of [Tem13, Theorem 3.2.3] in field form, for a base with an algebraically closed residue field. Kummer fields and the tame closure $k_t$ (Definition 7.13.30 and Lemma 7.13.31) give a tame-closed base $k_m$ (Lemma 7.13.32). Over it, $K_m$ is one-dimensional of type 4 and $k_m$-split (Lemma 7.13.33). The split property is a step that [Tem13] states without proof, and part 4 proves it from the finite steps. An averaging projection over a Galois group of order prime to $p$ (Lemma 7.13.34) brings a generator from $K_m$ down to one finite Kummer step, and Theorem 7.4.41 brings it down to $k$ (Theorem 7.13.35, Theorem B). Theorem 7.13.36 (Theorem C) passes to the closure of $K \cap \tilde k$ and back to a finite extension $l$ of $k$ by a perturbation of $z$ and a least degree, in place of [Tem3, Corollary 6.3.4]. The group of the tame descent is abelian here because the extension is a Kummer field, so the proof has no quoted input. Four new exercises. Theorem 7.4.13 stays a quoted input until box C24 derives it from Theorem C.
