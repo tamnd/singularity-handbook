@@ -62,6 +62,8 @@ This is Definition 3.67.1 and Proposition 3.24.21. The pair $(V_2, V_3)$ of Step
 
 Node: SG000000BV · Lean: `Singularity.WeakPrincipalizationFour` (the statement only, over each field, for regular separated schemes of finite type of dimension at most 4)
 
+The faithful Lean form is `Singularity.WeakPrincipalizationFourQP`, the statement only, over each field, for regular quasi-projective $U$ of dimension 4 and with $W$ quasi-projective over $k$, so that $\sigma$ is projective (Definition 12.7.10). The older form is not comparable with it.
+
 Status: open for each prime $p$.
 
 The patching proof uses principalization at three places. Lemma 3.25.3 records which form each place needs.
@@ -252,7 +254,9 @@ Section 3.70 adds a sharper limit. In Example 12.8.14 the curve $\Gamma$ is not 
 
 Node: SG000000C9 · Lean: `Singularity.T8FundamentalRoute.KernelTwoFour` (a named Prop, for the models of Zariski, with complete normal models in place of projective ones)
 
-Status: open for each prime $p$. The Lean form also asks for the existence of the models $V_2$ and $V_3$ of Construction 12.7.11, which the handbook builds from K1 (Conjecture 12.1.10).
+The faithful Lean form is `Singularity.T8KernelsQP.KernelTwoProjective`, for one function field, and `Singularity.T8KernelsQP.KernelTwoFourProjective` over each algebraically closed field of characteristic $p$ (pull request #922). All four models $V_0$, $V_1$, $V_2$ and $V_3$ are projective and normal, as in Construction 12.7.11. Given Step 5 in the form `Singularity.T8KernelsQP.RemovalStepProjective`, it is equivalent to $\mathrm{Fund}_4$ in the form `Singularity.T8KernelsQP.FundamentalPairProjective` (`Singularity.T8KernelsQP.kernelTwoProjective_iff`). One direction is Theorem 12.7.13. For the other, the trivial pair $V_2 = V_3 = W$ of a model $W$ as in $\mathrm{Fund}_4$ satisfies (A$^{\rm w}$) (Proposition 3.67.3, part 2, and Remark 12.1.16). So the Lean form asserts nothing beyond what K1 and K2 give through Theorem 12.7.13. Unlike the older projective form `Singularity.T8RemovalModel.KernelTwoProj`, it does not contain $\mathrm{RegChow}_4$.
+
+Status: open for each prime $p$. The Lean form also asks for the existence of the models $V_2$ and $V_3$ of Construction 12.7.11, which the handbook builds from K1 (Conjecture 12.1.10). So the faithful Lean form is equivalent to $\mathrm{Fund}_4$ given Step 5, and it is not a smaller problem.
 
 In K2, Step 3 may use any regular $W_1$, projective and birational over $U_1$, that dominates $\alpha^{-1}(U_1)$, because this is all that the later steps use (Proposition 12.8.5, part 1). We call this the *weak reading* of Step 3. The *strong reading* asks that $W_1 \to U_1$ be a composite of blowups along regular centers, which makes $(V_2, V_3)$ a strong admissible pair. Several results below hold for one reading only, and we say which.
 
@@ -309,7 +313,9 @@ The local form of K2 at one curve is Conjecture 3.24.25 (Node SG000000C9): given
 
 Node: SG000000BQ · Lean: `Singularity.FundamentalTheoremFour` (the statement only, with complete models in place of projective models)
 
-Status: open for each prime $p$. It follows from K1 and K2 (Proposition 12.1.12), and it gives Target T8 over $k$ (Proposition 12.1.7). In Lean, both arrows are proved for the models of Zariski with named hypotheses (boxes E5 and E8). With boxes E9 and A1n, the first arrow has only K1, Step 5 and K2 as hypotheses, and the second arrow has only $\mathrm{Fund}_4$ as a hypothesis. Section 12.9 lists them.
+The faithful Lean form is `Singularity.T8KernelsQP.FundamentalPairProjective`, for one function field, with projective normal models $V_0$, $V_1$ and $W$ (Definition 12.6.1).
+
+Status: open for each prime $p$. It follows from K1 and K2 (Proposition 12.1.12), and it gives Target T8 over $k$ (Proposition 12.1.7). In Lean, both arrows are proved for the models of Zariski with named hypotheses (boxes E5 and E8). With boxes E9 and A1n, the first arrow has only K1, Step 5 and K2 as hypotheses, and the second arrow has only $\mathrm{Fund}_4$ as a hypothesis. In the faithful forms, the first arrow is `Singularity.T8KernelsQP.fundamentalPairProjective_of_kernelTwoProjective`, from Step 5 and K2, and Step 5 follows from K1 and the projective bridge of Section 12.14 (`Singularity.T8KernelsQP.removalStepProjective_of_kernelOne`). The second arrow is `Singularity.T8KernelsQP.patchFour_conclusion_of_fundamentalPairProjective`, with only $\mathrm{Fund}_4$ as a hypothesis. Section 12.9 lists them.
 
 The deduction of K3 from K1 and K2 is Proposition 3.24.21 together with Lemma 3.25.3, and Section 12.7 writes it in full (Theorem 12.7.13). We do not repeat it. Here are the known cases of K3 itself.
 
@@ -321,7 +327,7 @@ The deduction of K3 from K1 and K2 is Proposition 3.24.21 together with Lemma 3.
 4. Over each field, if $V_0$ and $V_1$ are projective toric 4-folds with the same torus, then the conclusion of $\mathrm{Fund}_4$ holds, with a regular toric $W$.
 5. If $N_0 \subseteq N$ is a finite set of divisorial valuations, then the conclusion of $\mathrm{Fund}_4$ holds for $N_0$ in place of $N$ (Proposition 3.67.13, which is Proposition 12.7.18).
 
-Lean: part 5 is `Singularity.T8FundamentalRoute.fundamentalOn_of_divisorial` (box E7), proved for the models of Zariski with `Singularity.T8Reductions.CompleteNormalCompletion` as a hypothesis. The other parts are not in Lean.
+Lean: part 5 is `Singularity.T8FundamentalRoute.fundamentalOn_of_divisorial` (box E7), proved for the models of Zariski with `Singularity.T8Reductions.CompleteNormalCompletion` as a hypothesis. Box E9n proves this hypothesis, as `Singularity.T8BridgeNagataFree.completeNormalCompletion` (pull request #938). The other parts are not in Lean.
 
 *Proof.* (1) Theorem 12.4.9 gives resolution over $k$ in characteristic 0, and resolution of the normalized graph of $V_0 \dashrightarrow V_1$ by a projective morphism gives a regular projective $W$ that dominates both models. This is the converse half of Theorem 3.24.4. Each valuation has a regular center on a regular $W$. (2) This is Corollary 12.6.7 and Theorem 12.5.8. For $n = 1$ the two normal projective models are equal and regular, so $W = V_0$ works.
 
