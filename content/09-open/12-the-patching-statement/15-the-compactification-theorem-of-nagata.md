@@ -375,3 +375,113 @@ $$1 = \sum_i b_i \cdot \frac{f_i}{x}.$$
 Each $f_i$ lies in $\mathfrak{a}(C)$, so $f_i/x \in E$. Since $\mu \in \Phi$ and $C \subseteq \mathcal{O}_\mu$, we have $f(C) \subseteq P_\mu(C)$, so $\mu(f_i) > 0$ and $\mu(f_i/x) > 0$. So $f_i/x \in P_\mu(E) \subseteq P_\nu(E) \subseteq \mathfrak{m}_\nu$. Also $b_i \in CD \subseteq \mathcal{O}_\nu$, because $C$ and $D$ lie in $\mathcal{O}_\nu$. So the right side lies in $\mathfrak{m}_\nu$, a contradiction. $\square$
 
 The ideal $\mathfrak{a}(C)$ consists of the functions on $C$ that lie in the ideal of the closure of $\Phi$ wherever a chart of $\mathcal{Z}$ is defined. Step 2 says that this condition is empty on $\mathcal{U}$, where the closure of $\Phi$ and the charts of $\mathcal{Z}$ do not meet. Step 3 is the computation of Vojta in the chart where $x$ divides the generators.
+
+### The theorem of Deligne
+
+We now prove the first main step. Let $\mathcal{U}$ be open in two models $\mathcal{X}$ and $\mathcal{Y}$. In scheme language, the identity of $U$ is a rational map $X \dashrightarrow Y$. In general it is not a quasi-domination. In Example 12.15.12 the identity of $\mathcal{U} = \{A_1\}$ is not a quasi-domination $\mathcal{P}(T_1) \dashrightarrow \mathcal{X}$, because $A_2 \not\subseteq \mathcal{O}_{\mathcal{P}(T_1), \operatorname{ord}_x}$. The theorem of Deligne says that a blowup of $\mathcal{X}$ away from $\mathcal{U}$ makes it one.
+
+The proof has two steps. Let $B$ be a chart of $\mathcal{Y}$. The bad locus $\beta_{\mathcal{U}}(B)$ is the set of the valuations with a center on $\mathcal{U}$ but not on $B$. First, a blowup separates the closure of the bad locus from the valuations that contain $B$ (Lemma 12.15.18). After this, a valuation $\nu$ that contains $B$ lies outside the closure of the bad locus. Second, the pole lemma gives an ideal sheaf whose blowup puts the generators of $B$ into the local ring at each such $\nu$.
+
+**Theorem 12.15.19 (Deligne).** Let $\mathcal{X}$, $\mathcal{Y}$ and $\mathcal{U}$ be models with $\mathcal{U} \sqsubseteq \mathcal{X}$ and $\mathcal{U} \sqsubseteq \mathcal{Y}$. Then there is a $\mathcal{U}$-admissible tower $\mathcal{X}_2$ over $\mathcal{X}$ with $\mathcal{X}_2 \dashrightarrow \mathcal{Y}$.
+
+Lean: file L9 of the plan, `Singularity/Valuation/T8NagataDeligne.lean`. The Lean proof is in progress.
+
+Status: proved here. This is the case of Theorem 2.4 of Vojta in which the map from $U$ to $Y$ is an open immersion. The proof below differs from the proof of Vojta. It uses the pole lemma in place of the projective completions of Lemma 2.3 of Vojta and the graphs.
+
+*Proof.* Let $\mathcal{Y} = \{B_1, \dots, B_m\}$, and for each $j$ let $S_j$ be a finite set of generators of the $k$-algebra $B_j$. We first reduce the claim to the charts of $\mathcal{Y}$. Let $\mathcal{X}'$ be a model that dominates $\mathcal{X}$, and assume:
+
+$$(\ast)\quad \text{for each } j \text{ and each } \nu \in \operatorname{ZR}_{\mathcal{X}'} \text{ with } B_j \subseteq \mathcal{O}_\nu, \text{ we have } S_j \subseteq \mathcal{O}_{\mathcal{X}',\nu}.$$
+
+Then $\mathcal{X}' \dashrightarrow \mathcal{Y}$. Indeed, let $\nu \in \operatorname{ZR}_{\mathcal{X}'} \cap \operatorname{ZR}_{\mathcal{Y}}$, choose $j$ with $B_j \subseteq \mathcal{O}_\nu$, and put $R = \mathcal{O}_{\mathcal{X}',\nu}$. Then $B_j = k[S_j] \subseteq R$. Each element of $B_j \setminus P_\nu(B_j)$ is a unit of $\mathcal{O}_\nu$ that lies in $R$. The ring $R$ is local with maximal ideal $\mathfrak{m}_\nu \cap R$, so the element is a unit of $R$. So $\mathcal{O}_{\mathcal{Y},\nu} = (B_j)_\nu \subseteq R$.
+
+*Step 1: separation.* Fix $j$. The chart $B_j$ satisfies the hypothesis of Corollary 12.15.15, part 1, for $\mathcal{U}$, because $\mathcal{U} \sqsubseteq \mathcal{Y}$ and $B_j \in \mathcal{Y}$. So there is a finite set $\Phi_j$ of nontrivial valuations with $\beta_{\mathcal{U}}(B_j) = \operatorname{cl}_{\mathcal{U}}(\Phi_j)$. By definition no valuation in $\beta_{\mathcal{U}}(B_j)$ contains $B_j$. Lemma 12.15.18, with $\mathcal{Z} = \{B_j\}$, gives a $\mathcal{U}$-admissible ideal sheaf $\mathfrak{a}_j$ on $\mathcal{X}$ such that no valuation in $\operatorname{cl}_{\operatorname{Bl}_{\mathfrak{a}_j} \mathcal{X}}(\Phi_j)$ contains $B_j$. Let $\mathfrak{a} = \mathfrak{a}_1 \cdots \mathfrak{a}_m$, and put $\mathcal{X}_1 = \operatorname{Bl}_{\mathfrak{a}} \mathcal{X}$. The product of integral ideal sheaves is integral. If $\mathfrak{a}_i(C) \subseteq g_i \mathcal{O}_{\mathcal{X},\nu}$ with $g_i \in \mathfrak{a}_i(C)$ for each $i$, then $\mathfrak{a}(C) \subseteq g_1 \cdots g_m \mathcal{O}_{\mathcal{X},\nu}$. So $\mathfrak{a}$ is $\mathcal{U}$-admissible. By Lemma 12.15.10, part 1, $\mathcal{X}_1$ dominates $\operatorname{Bl}_{\mathfrak{a}_j} \mathcal{X}$, so Lemma 12.15.2, part 4, gives:
+
+$$\text{(1)}\quad \text{no valuation in } \operatorname{cl}_{\mathcal{X}_1}(\Phi_j) \text{ contains } B_j.$$
+
+By Proposition 12.15.9, part 6, $\mathcal{U} \sqsubseteq \mathcal{X}_1$ and $\operatorname{ZR}_{\mathcal{X}_1} = \operatorname{ZR}_{\mathcal{X}}$.
+
+*Step 2: the first use of the pole lemma.* Let $J_j = I_{\Phi_j}$ be the ideal sheaf of Lemma 12.15.13 on $\mathcal{X}_1$, so that $Z(J_j) = \operatorname{cl}_{\mathcal{X}_1}(\Phi_j)$. For a finite set $F \subseteq K$ and $N \ge 0$ we write $F^N$ for the set of the products of $N$ elements of $F$, with $F^0 = \{1\}$. Let $C \in \mathcal{X}_1$, $D \in \mathcal{U}$ and $s \in S_j$. We claim that there is $N$ with $J_j(C)^N s \subseteq CD$. The ring $CD$ is a finitely generated $k$-algebra, so it is Noetherian. By the pole lemma, applied to $E = CD$ and to the ideal $\mathfrak{a}$ of $CD$ that $J_j(C)$ generates, it is enough to show $s \in (CD)_Q$ for each prime $Q$ of $CD$ with $J_j(C) \not\subseteq Q$. Let $\mu$ be a valuation that dominates $(CD)_Q$. Then $C, D \subseteq \mathcal{O}_\mu$, so $\mu \in \operatorname{ZR}_{\mathcal{U}}$. Also $J_j(C) \not\subseteq \mathfrak{m}_\mu$, so $\mu \notin Z(J_j) = \operatorname{cl}_{\mathcal{X}_1}(\Phi_j)$. By Lemma 12.15.2, part 3, $\mu \notin \operatorname{cl}_{\mathcal{U}}(\Phi_j) = \beta_{\mathcal{U}}(B_j)$. So $B_j \subseteq \mathcal{O}_\mu$, and by the hypothesis of Corollary 12.15.15, part 1, $B_j \subseteq D_\mu \subseteq (CD)_\mu = (CD)_Q$. This proves the claim. Since $J_j(C) \subseteq C \subseteq CD$, a larger exponent also works. There are finitely many $C$, $D$ and $s$, so there is one $N_j$ with $J_j(C)^{N_j} S_j \subseteq CD$ for each $C \in \mathcal{X}_1$ and each $D \in \mathcal{U}$. Put
+
+$$T_j(C) = \{1\} \cup J_j(C)^{N_j} S_j.$$
+
+Let $\nu \in \operatorname{ZR}_{\mathcal{U}}$, and let $C \in \mathcal{X}_1$ and $D \in \mathcal{U}$ lie in $\mathcal{O}_\nu$. Then $D \subseteq \mathcal{O}_{\mathcal{U},\nu} = \mathcal{O}_{\mathcal{X}_1,\nu} = C_\nu$, so $CD \subseteq C_\nu$. So:
+
+$$\text{(2)}\quad T_j(C) \subseteq C_\nu \text{ for each } \nu \in \operatorname{ZR}_{\mathcal{U}} \text{ with } C \subseteq \mathcal{O}_\nu.$$
+
+*Step 3: the second use of the pole lemma.* By Corollary 12.15.15, part 2, there is a finite set $\Psi$ of nontrivial valuations with $\operatorname{ZR}_{\mathcal{X}_1} \setminus \operatorname{ZR}_{\mathcal{U}} = \operatorname{cl}_{\mathcal{X}_1}(\Psi)$. If $\Psi$ is empty, then $\mathcal{U}$ has the same valuations as $\mathcal{X}_1$, and we put $L(C) = \{1\}$. If not, let $L = I_\Psi$ on $\mathcal{X}_1$. In both cases $L$ is an integral ideal sheaf with $Z(L) = \operatorname{ZR}_{\mathcal{X}_1} \setminus \operatorname{ZR}_{\mathcal{U}}$. Let $C \in \mathcal{X}_1$ and $t \in T_j(C)$. Let $Q$ be a prime of $C$ with $L(C) \not\subseteq Q$, and let $\mu$ dominate $C_Q$. Then $\mu \notin Z(L)$, so $\mu \in \operatorname{ZR}_{\mathcal{U}}$, and (2) gives $t \in C_\mu = C_Q$. The pole lemma, applied to $E = C$, gives $L(C)^M t \subseteq C$ for some $M$. Again there is one $M_j$ that works for each $C$ and each $t$. Put
+
+$$K_j(C) = L(C)^{M_j} \, T_j(C) = \{l t : l \in L(C)^{M_j},\ t \in T_j(C)\}.$$
+
+Then $K_j(C)$ is a finite subset of $C$. It contains $L(C)^{M_j}$, because $1 \in T_j(C)$, so it has a nonzero element. For $\nu \in \operatorname{ZR}_{\mathcal{X}_1}$ with $C \subseteq \mathcal{O}_\nu$, and $R = C_\nu$, the module $K_j(C) R$ is $L_\nu^{M_j} (R + J_{j,\nu}^{N_j} S_j R)$, where $L_\nu$ and $J_{j,\nu}$ are the stalks. It depends only on $R$. So $K_j$ is an integral ideal sheaf on $\mathcal{X}_1$. Let $\nu \in \operatorname{ZR}_{\mathcal{U}}$. Then $\nu \notin Z(L)$, so $L_\nu = R$, and $T_j(C) R = R$ by (2), because $1 \in T_j(C)$. So the stalk of $K_j$ at $\nu$ is $R$, and $K_j$ is principal at $\nu$. So $K_j$ is $\mathcal{U}$-admissible. Let $K = K_1 \cdots K_m$, which is $\mathcal{U}$-admissible as in Step 1, and put $\mathcal{X}_2 = \operatorname{Bl}_K \mathcal{X}_1$. Then $\mathcal{X}_2$ is a $\mathcal{U}$-admissible tower over $\mathcal{X}$.
+
+*Step 4: the check of $(\ast)$.* Fix $j$, and let $\nu \in \operatorname{ZR}_{\mathcal{X}_2} = \operatorname{ZR}_{\mathcal{X}_1}$ with $B_j \subseteq \mathcal{O}_\nu$. Put $\mathcal{X}' = \operatorname{Bl}_{K_j} \mathcal{X}_1$. By Lemma 12.15.10, part 1, and Lemma 12.15.2, part 4, $\mathcal{O}_{\mathcal{X}',\nu} \subseteq \mathcal{O}_{\mathcal{X}_2,\nu}$. So it is enough to show $S_j \subseteq \mathcal{O}_{\mathcal{X}',\nu}$. Let $C \in \mathcal{X}_1$ with $C \subseteq \mathcal{O}_\nu$. By (1), $\nu \notin \operatorname{cl}_{\mathcal{X}_1}(\Phi_j) = Z(J_j)$, so there is $g \in J_j(C)$ with $\nu(g) = 0$. Each element of $T_j(C)$ has a value $\ge 0$, because $J_j(C) \subseteq C \subseteq \mathcal{O}_\nu$ and $S_j \subseteq B_j \subseteq \mathcal{O}_\nu$. The element $1 \in T_j(C)$ has the value $0$. Let $l_0 \in L(C)^{M_j}$ have the least value in $L(C)^{M_j}$. Then $l_0 = l_0 \cdot 1$ has the least value in $K_j(C)$. Put $E = C[K_j(C)/l_0]$, a chart of $\mathcal{X}'$ in $\mathcal{O}_\nu$, so that $\mathcal{O}_{\mathcal{X}',\nu} = E_\nu$. Let $s \in S_j$. Then $g^{N_j} s \in T_j(C)$, so $l_0 g^{N_j} s \in K_j(C)$, and
+
+$$g^{N_j} s = \frac{l_0 \, g^{N_j} s}{l_0} \in E.$$
+
+The element $g \in C \subseteq E$ has $\nu(g) = 0$, so it is a unit of $E_\nu$. So $s \in E_\nu = \mathcal{O}_{\mathcal{X}',\nu}$. This proves $(\ast)$ for $\mathcal{X}_2$, and so $\mathcal{X}_2 \dashrightarrow \mathcal{Y}$. $\square$
+
+The ideal $K_j$ has a clear meaning. On $\mathcal{U}$ the generators of $B_j$ are regular away from the bad locus, so a power of $J_j$ clears their poles there (Step 2). Away from $\mathcal{U}$ we know nothing, so a power of $L$ clears all the remaining poles (Step 3). At a valuation that contains $B_j$, the blowup along $K_j$ divides by an element of $L^{M_j}$ of least value. This element is a common factor of $K_j(C)$, and what remains is $g^{N_j} s$ with $g$ a unit.
+
+In scheme language the theorem says the following. Let $U$ be open and dense in $X$ and in $Y$. Then there is a blowup $X_2 \to X$ with center away from $U$, such that the identity of $U$ extends to a morphism from an open subset of $X_2$ to $Y$ with closed graph.
+
+**Corollary 12.15.20 (Chow).** Let $\mathcal{X}$ be a model and let $A \in \mathcal{X}$. Then there is a complete model $\mathcal{Y}$ with $\{A\} \sqsubseteq \mathcal{Y}$ and $\mathcal{Y} \dashrightarrow \mathcal{X}$.
+
+Lean: file L10 of the plan, `Singularity/Valuation/T8NagataGlue.lean`. The Lean proof is in progress.
+
+Status: proved here. This is the case of Corollary 2.5 of Vojta that the proof needs.
+
+*Proof.* Let $T$ be a finite set of generators of $A$, together with $1$. By Lemma 12.15.11, $\mathcal{P}(T)$ is a complete model, and it contains the chart $k[T/1] = A$. So $\{A\} \sqsubseteq \mathcal{P}(T)$. Also $\{A\} \sqsubseteq \mathcal{X}$, because $A \in \mathcal{X}$. Theorem 12.15.19, applied to $\mathcal{P}(T)$, $\mathcal{X}$ and $\mathcal{U} = \{A\}$, gives an $\{A\}$-admissible tower $\mathcal{Y}$ over $\mathcal{P}(T)$ with $\mathcal{Y} \dashrightarrow \mathcal{X}$. By Proposition 12.15.9, part 6, $\mathcal{Y}$ is complete and $\{A\} \sqsubseteq \mathcal{Y}$. $\square$
+
+In scheme language, $Y$ is a blowup of the projective closure of $\operatorname{Spec} A$. It is projective and it contains $\operatorname{Spec} A$ as an open set. The map $Y \dashrightarrow X$ is a morphism on an open set $V \subseteq Y$, with closed graph. In Example 12.15.12 the model $\mathcal{Y}$ is the blowup of the quadric cone at the vertex $(0 : 0 : 0 : 1)$.
+
+### Gluing two models along a common open model
+
+Let $\mathcal{U}$ be open in $\mathcal{X}_1$ and in $\mathcal{X}_2$. In scheme language we want to glue $X_1$ and $X_2$ along $U$, and more: along the largest open sets where the identity of $U$ extends to an isomorphism. The union $\mathcal{X}_1 \cup \mathcal{X}_2$ is a model only if the two models have the same local ring at each common valuation (Lemma 12.15.4, part 5). In general this fails. Let $\mathcal{X}_1 = \mathcal{P}(\{1, x, y\})$ be the projective plane, and let $\mathcal{X}_2$ be its blowup at the origin. Both contain $\mathcal{U} = \{k[x, y, 1/x], k[x, y, 1/y]\}$ as an open model. The valuation $\nu_0$ of Example 12.15.12 has the local ring $k[x, y]_{(x, y)}$ on $\mathcal{X}_1$ and the local ring of a point of the exceptional line on $\mathcal{X}_2$. These are different, so $\mathcal{X}_1 \cup \mathcal{X}_2$ is not a model. A blowup of $\mathcal{X}_1$ at the origin repairs this. In general we blow up both models, and the theorem of Deligne tells us how.
+
+To blow up a model along the tower of another model, we pull the ideals back.
+
+**Lemma 12.15.21 (lifting a tower).** Let $\mathcal{N}$, $\mathcal{P}$ and $\mathcal{U}$ be models with $\mathcal{U} \sqsubseteq \mathcal{N}$, $\mathcal{U} \sqsubseteq \mathcal{P}$ and $\mathcal{N} \dashrightarrow \mathcal{P}$. Let $\mathcal{P}'$ be a $\mathcal{U}$-admissible tower over $\mathcal{P}$. Then there is a $\mathcal{U}$-admissible tower $\mathcal{N}'$ over $\mathcal{N}$ with $\mathcal{N}' \dashrightarrow \mathcal{P}'$ and
+
+$$\mathcal{O}_{\mathcal{N}',\nu} = (\mathcal{O}_{\mathcal{N},\nu} \, \mathcal{O}_{\mathcal{P}',\nu})_\nu \quad \text{for each } \nu \in \operatorname{ZR}_{\mathcal{N}} \cap \operatorname{ZR}_{\mathcal{P}}.$$
+
+Lean: file L10 of the plan, `Singularity/Valuation/T8NagataGlue.lean`. The Lean proof is in progress.
+
+Status: proved here.
+
+*Proof.* First a remark on blowups. Let $R \subseteq \mathcal{O}_\nu$ be a subring, and let $F$ and $G$ be finite subsets of $\mathcal{O}_\nu$ with $FR = GR$, each with a nonzero element. Let $f \in F$ and $g \in G$ have the least values in $F$ and in $G$. Then $(R[F/f])_\nu = (R[G/g])_\nu$. Indeed, each element of $FR$ has a value $\ge \nu(f)$, and each element of $GR$ has a value $\ge \nu(g)$, so $\nu(f) = \nu(g)$. Put $A = R[F/f]$ and $B = R[G/g]$, two subrings of $\mathcal{O}_\nu$. The element $f/g$ lies in $B$, because $f \in GR$, and $\nu(f/g) = 0$. So $f/g$ is a unit of $B_\nu$, and $F/f = (F/g)(g/f) \subseteq B_\nu$. So $A \subseteq B_\nu$. By symmetry $B \subseteq A_\nu$. Then $B \subseteq AB \subseteq B_\nu$, and fact 2 of the conventions gives $(AB)_\nu = B_\nu$. By symmetry $(AB)_\nu = A_\nu$.
+
+We use induction on the length of the tower. If the length is $0$, put $\mathcal{N}' = \mathcal{N}$. Then the formula holds, because $\mathcal{O}_{\mathcal{P},\nu} \subseteq \mathcal{O}_{\mathcal{N},\nu}$. Now let $\mathcal{P}'$ be a $\mathcal{U}$-admissible tower of length $n \ge 1$. It is $\operatorname{Bl}_I \mathcal{P}_1$, where $\mathcal{P}_1$ is a tower of length $n - 1$ over $\mathcal{P}$ and $I$ is a $\mathcal{U}$-admissible ideal sheaf on $\mathcal{P}_1$. By induction there is a $\mathcal{U}$-admissible tower $\mathcal{N}_1$ over $\mathcal{N}$ with $\mathcal{N}_1 \dashrightarrow \mathcal{P}_1$ and with the formula for $\mathcal{N}_1$ and $\mathcal{P}_1$. By Proposition 12.15.9, part 6, $\mathcal{U} \sqsubseteq \mathcal{N}_1$ and $\mathcal{U} \sqsubseteq \mathcal{P}_1$. By Lemma 12.15.17, part 3, the pullback $I^{\mathcal{N}_1}$ is $\mathcal{U}$-admissible. Put $\mathcal{N}' = \operatorname{Bl}_{I^{\mathcal{N}_1}} \mathcal{N}_1$. It is a $\mathcal{U}$-admissible tower over $\mathcal{N}$.
+
+Let $\nu \in \operatorname{ZR}_{\mathcal{N}} \cap \operatorname{ZR}_{\mathcal{P}}$, which is also $\operatorname{ZR}_{\mathcal{N}_1} \cap \operatorname{ZR}_{\mathcal{P}_1}$. Put $R = \mathcal{O}_{\mathcal{N}_1,\nu}$ and $Q = \mathcal{O}_{\mathcal{P}_1,\nu}$, so that $Q \subseteq R$. Let $D \in \mathcal{P}_1$ and $C \in \mathcal{N}_1$ lie in $\mathcal{O}_\nu$, let $h \in I(D)$ have the least value in $I(D)$, and let $x \in I^{\mathcal{N}_1}(C)$ have the least value in $I^{\mathcal{N}_1}(C)$. By Lemma 12.15.17, part 2, $I^{\mathcal{N}_1}(C) R = I(D) R$. By Proposition 12.15.9, part 3, and by the remark above:
+
+$$\mathcal{O}_{\mathcal{N}',\nu} = (R[I^{\mathcal{N}_1}(C)/x])_\nu = (R[I(D)/h])_\nu = (R \cdot Q[I(D)/h])_\nu.$$
+
+Also $\mathcal{O}_{\mathcal{P}',\nu} = (Q[I(D)/h])_\nu$ by Proposition 12.15.9, part 3. Fact 3 of the conventions gives $\mathcal{O}_{\mathcal{N}',\nu} = (R \, \mathcal{O}_{\mathcal{P}',\nu})_\nu$. By induction $R = (\mathcal{O}_{\mathcal{N},\nu} Q)_\nu$. Fact 3 again gives $\mathcal{O}_{\mathcal{N}',\nu} = (\mathcal{O}_{\mathcal{N},\nu} \, Q \, \mathcal{O}_{\mathcal{P}',\nu})_\nu$. Finally $Q \subseteq \mathcal{O}_{\mathcal{P}',\nu}$, because $\mathcal{P}'$ dominates $\mathcal{P}_1$ (Lemma 12.15.2, part 4). This gives the formula. It shows $\mathcal{O}_{\mathcal{P}',\nu} \subseteq \mathcal{O}_{\mathcal{N}',\nu}$, and $\operatorname{ZR}_{\mathcal{N}'} \cap \operatorname{ZR}_{\mathcal{P}'} = \operatorname{ZR}_{\mathcal{N}} \cap \operatorname{ZR}_{\mathcal{P}}$, so $\mathcal{N}' \dashrightarrow \mathcal{P}'$. $\square$
+
+**Proposition 12.15.22 (gluing two models).** Let $\mathcal{U}$, $\mathcal{X}_1$ and $\mathcal{X}_2$ be models with $\mathcal{U} \sqsubseteq \mathcal{X}_1$ and $\mathcal{U} \sqsubseteq \mathcal{X}_2$. Then there is a model $\mathcal{X}$ with $\mathcal{U} \sqsubseteq \mathcal{X}$ and $\operatorname{ZR}_{\mathcal{X}} = \operatorname{ZR}_{\mathcal{X}_1} \cup \operatorname{ZR}_{\mathcal{X}_2}$.
+
+Lean: file L10 of the plan, `Singularity/Valuation/T8NagataGlue.lean`. The Lean proof is in progress.
+
+Status: proved here. This is the model form of Proposition 2.8 of Vojta and of Lemma 2.7 of Vojta.
+
+*Proof.* We follow Vojta.
+
+1. By Theorem 12.15.19 there is a $\mathcal{U}$-admissible tower $\mathcal{X}_1'$ over $\mathcal{X}_1$ with $\mathcal{X}_1' \dashrightarrow \mathcal{X}_2$, and a $\mathcal{U}$-admissible tower $\mathcal{X}_2'$ over $\mathcal{X}_2$ with $\mathcal{X}_2' \dashrightarrow \mathcal{X}_1$.
+2. Apply Lemma 12.15.21 to $\mathcal{N} = \mathcal{X}_1'$, $\mathcal{P} = \mathcal{X}_2$ and the tower $\mathcal{X}_2'$ over $\mathcal{X}_2$. This gives a $\mathcal{U}$-admissible tower $\mathcal{X}_1''$ over $\mathcal{X}_1'$.
+3. Apply Lemma 12.15.21 to $\mathcal{N} = \mathcal{X}_2'$, $\mathcal{P} = \mathcal{X}_1$ and the tower $\mathcal{X}_1'$ over $\mathcal{X}_1$. This gives a $\mathcal{U}$-admissible tower $\mathcal{X}_2''$ over $\mathcal{X}_2'$.
+
+The hypotheses of Lemma 12.15.21 hold by Step 1 and by Proposition 12.15.9, part 6. Towers do not change the set $\operatorname{ZR}$. Let $\nu \in \operatorname{ZR}_{\mathcal{X}_1} \cap \operatorname{ZR}_{\mathcal{X}_2}$, and let $a' = \mathcal{O}_{\mathcal{X}_1',\nu}$ and $b' = \mathcal{O}_{\mathcal{X}_2',\nu}$. Steps 2 and 3 give
+
+$$\mathcal{O}_{\mathcal{X}_1'',\nu} = (a' b')_\nu = \mathcal{O}_{\mathcal{X}_2'',\nu}.$$
+
+So $\mathcal{X}_1'' \dashrightarrow \mathcal{X}_2''$ and $\mathcal{X}_2'' \dashrightarrow \mathcal{X}_1''$. By Lemma 12.15.4, part 5, $\mathcal{X} = \mathcal{X}_1'' \cup \mathcal{X}_2''$ is a model with $\operatorname{ZR}_{\mathcal{X}} = \operatorname{ZR}_{\mathcal{X}_1} \cup \operatorname{ZR}_{\mathcal{X}_2}$ and $\mathcal{X}_1'' \sqsubseteq \mathcal{X}$. Also $\mathcal{U} \sqsubseteq \mathcal{X}_1''$. The relation $\sqsubseteq$ is transitive, so $\mathcal{U} \sqsubseteq \mathcal{X}$. $\square$
+
+In scheme language, $X_1''$ and $X_2''$ have the same local ring at each common point. So the identity of $U$ extends to an isomorphism between two open subsets, and $X$ is the scheme glued along it. Its separatedness is the separation condition of the model $\mathcal{X}$. Vojta proves it with the closed graphs of the two quasi-dominations (Vojta, Lemma 2.7).
+
+**Corollary 12.15.23 (gluing finitely many models).** Let $\mathcal{U}$ be a model, and let $\mathcal{X}_1, \dots, \mathcal{X}_n$ be models with $n \ge 1$ and $\mathcal{U} \sqsubseteq \mathcal{X}_i$ for each $i$. Then there is a model $\mathcal{X}$ with $\mathcal{U} \sqsubseteq \mathcal{X}$ and $\operatorname{ZR}_{\mathcal{X}} = \operatorname{ZR}_{\mathcal{X}_1} \cup \dots \cup \operatorname{ZR}_{\mathcal{X}_n}$.
+
+Lean: file L10 of the plan, `Singularity/Valuation/T8NagataGlue.lean`. The Lean proof is in progress.
+
+Status: proved here.
+
+*Proof.* Induction on $n$. For $n = 1$ take $\mathcal{X} = \mathcal{X}_1$. For $n \ge 2$, the induction hypothesis gives a model $\mathcal{X}'$ with $\mathcal{U} \sqsubseteq \mathcal{X}'$ and $\operatorname{ZR}_{\mathcal{X}'} = \operatorname{ZR}_{\mathcal{X}_1} \cup \dots \cup \operatorname{ZR}_{\mathcal{X}_{n-1}}$. Proposition 12.15.22, applied to $\mathcal{X}'$ and $\mathcal{X}_n$, gives $\mathcal{X}$. $\square$
