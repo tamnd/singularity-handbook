@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.13.2] - 2026-12-04
+
 ### Added
 
 - Volume 9, Chapter 11 (The proof of Target T7): Section 11.19 (The monomial Jacobian statement along a surface). A surface chart splits a regular system of parameters into two parameters of a surface and transversal parameters, and an adapted element is $f_0 + \sum_lf_ly_l$ modulo $(y)^2$ with $f_0$ and $f_l$ on the surface. At a good stage of the quadratic sequence of the surface with divisors, a division of the transversal parameters by a monomial in the divisor gives $J_{D_m}(f) = w^\mu R''$ when a least exponent exists below twice the exponent of the division (Theorem 11.19.7). The divisor may have two components. In rational rank one good stages with one component exist, and the condition holds when a linear coefficient has a value below the values of the transversal parameters (Corollary 11.19.9). The theorem covers the data $J_{\{y\}}(xy^4) = y^4S_0$ of Section 11.18. An obstruction by a surface contact (Proposition 11.19.10), a pair of $\mathcal{C}(3, k)$ over the pair of Section 11.18 with the conclusion of $\mathrm{MJ}$ for the field $M = F$, the model $k[x, y, z]$ and each $f$ with $\partial_zf \ne 0$ (Propositions 11.19.11 and 11.19.12), a worked example where the curve fails and the surface works, and Problem 11.19.15. Exercises with solutions in Section 11.20, and updated status lists in Sections 11.6, 11.9, 11.10 and the introduction of Chapter 11. Result of this project, not in a journal. No outside referee has read this proof.
