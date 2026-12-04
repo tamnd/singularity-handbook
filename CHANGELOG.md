@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Chapter 9 (The proof of Target T5): Section 9.37 (The reduction of the class (O2) to fields of Hahn type). Definition 9.37.1 defines generalized Hahn data with their sharp and flat fields. Theorem 9.37.2 gives every transcendental element of $F^h$ with finite distance to $K_0$ a canonical Hahn series, and Proposition 9.37.3 shows that the class of the distance modulo $\Gamma$ depends only on the field. Lemma 9.37.4 (the common coordinate lemma) and Theorem 9.37.5 (the Artin-Schreier descent by $Y \mapsto Y + 1$, for every $p$) show that the sharp and flat fields have the same henselization and, for $\tau = 2$, M together. Corollary 9.37.6 gives the facts of Lemmas 9.33.46 and 9.33.47 for every $p$. Theorem 9.37.7 shows that every field of (O2) is a field of generalized Hahn type, and Remark 9.37.8 names the two differences from Section 9.33. Proposition 9.37.10 reads FIN and Corollary 9.19.6 in this language. Theorem 9.37.12 extends the Frobenius exchange to $p^e$-th roots, Proposition 9.37.13 puts its sharp fields in cell 3, and Example 9.37.15 shows that its condition (b) depends on the decomposition. Theorem 9.37.16 proves (NR) for every base with one recurring class $0$, and Corollary 9.37.17 gives members of regime (A) over every such base. The results come from the round 28 research notes and the referee report on them. None is in Lean.
+
 ## [0.13.17] - 2026-12-05
 
 ### Added
@@ -17,7 +21,6 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 - Volume 9, Section 9.5: the Lean lines of Proposition 9.5.43, part 2, and Corollary 9.5.53 (tamnd/singularity-lean#1020).
 - Volume 9, Section 9.5: the referee fixes for the exchange and the affine towers (#724). Definition 9.5.51 states the scope of condition (ii) and of (TERM) and quotes the Lean docstring of box G8, Theorem 9.5.52 cites Lemma 3.59.2, Corollary 9.5.53 is stated for the move with $P = A + c$ and $\nu(e_1) = 0$ for moves without a constant, Corollary 9.5.55 excludes each move $n \ge 2$ for every $\mu$, and Remark 9.5.56 shows that $D \ne 0$ is not intrinsic and names the one-sided exchange.
-- Volume 9, Chapter 9 (The proof of Target T5): Section 9.37 (The reduction of the class (O2) to fields of Hahn type). Definition 9.37.1 defines generalized Hahn data with their sharp and flat fields. Theorem 9.37.2 gives every transcendental element of $F^h$ with finite distance to $K_0$ a canonical Hahn series, and Proposition 9.37.3 shows that the class of the distance modulo $\Gamma$ depends only on the field. Lemma 9.37.4 (the common coordinate lemma) and Theorem 9.37.5 (the Artin-Schreier descent by $Y \mapsto Y + 1$, for every $p$) show that the sharp and flat fields have the same henselization and, for $\tau = 2$, M together. Corollary 9.37.6 gives the facts of Lemmas 9.33.46 and 9.33.47 for every $p$. Theorem 9.37.7 shows that every field of (O2) is a field of generalized Hahn type, and Remark 9.37.8 names the two differences from Section 9.33. Proposition 9.37.10 reads FIN and Corollary 9.19.6 in this language. Theorem 9.37.12 extends the Frobenius exchange to $p^e$-th roots, Proposition 9.37.13 puts its sharp fields in cell 3, and Example 9.37.15 shows that its condition (b) depends on the decomposition. Theorem 9.37.16 proves (NR) for every base with one recurring class $0$, and Corollary 9.37.17 gives members of regime (A) over every such base. The results come from the round 28 research notes and the referee report on them. None is in Lean.
 
 ## [0.13.16] - 2026-12-05
 
