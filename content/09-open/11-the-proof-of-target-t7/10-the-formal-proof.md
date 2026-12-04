@@ -103,7 +103,7 @@ The first line takes all the data. Each name stands for one item of the list abo
 
 ### The table
 
-The table gives each numbered statement of Sections 11.1 to 11.9 and 11.11 to 11.27 and its Lean name on main. "Not in Lean" means that no Lean declaration states it. A "Prop" is a definition of a statement. It is a hypothesis of the theorems that use it, and it has no proof in Lean. The column "Remark" names the Lean form when it differs from the text. The Lean line of each statement in its section gives the details.
+The table gives each numbered statement of Sections 11.1 to 11.9 and 11.11 to 11.28 and its Lean name on main. "Not in Lean" means that no Lean declaration states it. A "Prop" is a definition of a statement. It is a hypothesis of the theorems that use it, and it has no proof in Lean. The column "Remark" names the Lean form when it differs from the text. The Lean line of each statement in its section gives the details.
 
 | Statement | Lean name on main | Remark |
 |---|---|---|
@@ -207,6 +207,7 @@ The table gives each numbered statement of Sections 11.1 to 11.9 and 11.11 to 11
 | 11.25.1 to 11.25.12 | not in Lean | The statement $\mathrm{MJ}(F, \nu)$, whose conclusion Theorem 11.25.5 transfers to some separable extensions, is the Prop `Singularity.MonomialJacobian`, the log Jacobian ideal is `Singularity.derivationIdeal`, and Definition 3.45.4 of a dense subfield is `Singularity.DenseSubfield`. |
 | 11.26.1 to 11.26.7 | not in Lean | The statement $\mathrm{MJ}(F, \nu)$, whose conclusion Corollaries 11.26.4 and 11.26.5 give for some separable extensions of fields with a surface system, is the Prop `Singularity.MonomialJacobian`, and the log Jacobian ideal is `Singularity.derivationIdeal`. |
 | 11.27.1 to 11.27.13 | not in Lean | Target T7, which Theorem 11.27.3 proves for the class $\mathcal{W}$ given claims of Chapters 3 and 6, is the Prop `Singularity.LocalUniformizationPthRootStep`, and its form for M is `Singularity.PropertyMPthRootStep`. Problem 11.9.5, which stays open, is `Singularity.LocalUniformizationWildCorankOne p 3`, and (UP$_m$) is `Singularity.StepByPthRootProblem p m`. |
+| 11.28.1 to 11.28.13 | not in Lean | Good rings are `Singularity.IsGoodRing`. The equality $\Gamma_{L^q} = q\Gamma_L$ of Proposition 11.28.3, part 1, is `Singularity.T7ClassGeneral.valueSubgroup_frobeniusField`, and HR under the Frobenius map is `Singularity.T3FrobeniusLink.hrWith_frobenius_iff`. The HR input of Theorem 11.28.5 is `Singularity.T3PerturbDischarged.hrWith_fieldFn_of_temkin`, with the theorems of Temkin and of Knaf and Kuhlmann as named hypotheses, and its links are `Singularity.T3InseparableBase.towerField_link`. |
 
 ### The Lean assembly of Target T7
 
