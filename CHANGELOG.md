@@ -15,6 +15,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ### Changed
 
+- Volume 9, Section 9.5: the Lean lines of Proposition 9.5.43, part 2, and Corollary 9.5.53 (tamnd/singularity-lean#1020).
 - Volume 9, Section 9.5: the referee fixes for the exchange and the affine towers (#724). Definition 9.5.51 states the scope of condition (ii) and of (TERM) and quotes the Lean docstring of box G8, Theorem 9.5.52 cites Lemma 3.59.2, Corollary 9.5.53 is stated for the move with $P = A + c$ and $\nu(e_1) = 0$ for moves without a constant, Corollary 9.5.55 excludes each move $n \ge 2$ for every $\mu$, and Remark 9.5.56 shows that $D \ne 0$ is not intrinsic and names the one-sided exchange.
 
 ## [0.13.16] - 2026-12-05
