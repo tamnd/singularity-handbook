@@ -8,7 +8,7 @@ reviewed_by: []
 ---
 ## Solutions to the exercises
 
-This section gives full solutions to the exercises of Sections 11.1 to 11.19. The solution to Exercise $j$ of Section 11.$N$ is called the solution to Exercise 11.$N$.$j$. Each solution uses the statements of the chapter, the statements of other chapters and volumes that it cites by number, and the standard facts that the chapter quotes.
+This section gives full solutions to the exercises of Sections 11.1 to 11.20. The solution to Exercise $j$ of Section 11.$N$ is called the solution to Exercise 11.$N$.$j$. Each solution uses the statements of the chapter, the statements of other chapters and volumes that it cites by number, and the standard facts that the chapter quotes.
 
 ### Exercises of Section 11.1
 
@@ -564,7 +564,7 @@ where $\delta = w\partial_w$. Let $\mu = \min(a, b + c)$, which is finite, becau
 
 ### What this section does not prove
 
-- It does not prove any new numbered statement. It solves the exercises from the statements of Sections 11.1 to 11.19 and from the cited statements of other chapters and volumes.
+- It does not prove any new numbered statement. It solves the exercises from the statements of Sections 11.1 to 11.20 and from the cited statements of other chapters and volumes.
 - It does not prove Target T7 in any cell where the chapter does not prove it. The solution to Exercise 11.8.2 assumes T7$^{\mathrm{M}}$($m + 1, k$), which is not proved in general.
 - It does not remove the dependence on claims. The solution to Exercise 11.7.4 uses Theorem 11.7.5, which rests on Theorem 4.1.3, except for the good ring of $M_1'$ by hand. The solution to Exercise 11.9.5 uses Corollary 6.10.17, a claim, and Theorem 7.1.3, part 3.
 - It does not prove that the complete case is closed under steps, and it does not prove that it is not closed (Exercise 11.9.1).
