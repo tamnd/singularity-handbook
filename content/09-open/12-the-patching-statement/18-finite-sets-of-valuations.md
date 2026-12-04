@@ -33,13 +33,13 @@ Most of the proofs never use that $k$ is algebraically closed or that the transc
 
 For $N_0 = \{\nu\}$, $\mathrm{SimLU}(\{\nu\})$ is the affine form of local uniformization (Definition 12.1.3, part 2). By Lemma 12.1.4, part 3, it is equivalent to the plain form.
 
-Lean: none. In Lean, $\mathrm{Fund}_4(N_0)$ is `Singularity.T8FundamentalRoute.FundamentalOn`, for complete normal Zariski models, and the affine form for one valuation is `Singularity.HasLocalUniformization`.
+Lean: `Singularity.T8FiniteFundamental.IsProjectiveNormalModel`, `Singularity.T8FiniteFundamental.SimultaneousOn`, `Singularity.T8FiniteFundamental.Simultaneous`, `Singularity.T8FiniteFundamental.HasSimultaneousLocalUniformization` (tamnd/singularity-lean#930). `Singularity.T8FiniteFundamental.SimultaneousOn` is $\mathrm{Sim}(N_0; M)$, `Singularity.T8FiniteFundamental.Simultaneous` is $\mathrm{Sim}(N_0)$, and `Singularity.T8FiniteFundamental.HasSimultaneousLocalUniformization` is $\mathrm{SimLU}(N_0)$. The form of $\mathrm{Fund}_4(N_0)$ for projective normal models is `Singularity.T8FiniteFundamental.FundamentalOnProjective`, with `Singularity.T8FiniteFundamental.FundamentalOnProjective.mono`, `Singularity.T8FiniteFundamental.FundamentalOnProjective.fundamentalOn` and `Singularity.T8FiniteFundamental.fundamentalPairProjective_iff`. The form for complete normal Zariski models is `Singularity.T8FundamentalRoute.FundamentalOn`, and the affine form for one valuation is `Singularity.HasLocalUniformization`. The facts $\mathrm{Sim}(\emptyset)$ and the restriction to subsets are `Singularity.T8FiniteFundamental.simultaneous_empty`, `Singularity.T8FiniteFundamental.Simultaneous.mono`, `Singularity.T8FiniteFundamental.HasSimultaneousLocalUniformization.mono`.
 
 Status: definition.
 
 **Proposition 12.18.2 (the finite problem sees only the join).** Let $V_0$ and $V_1$ be normal projective models, let $M$ be their normalized join, and let $N_0 \subseteq N(V_0, V_1)$ be finite. Then $\mathrm{Fund}_4(N_0)$ holds for $(V_0, V_1)$ if and only if $\mathrm{Sim}(N_0; M)$ holds.
 
-Lean: none. The normalized join of two projective Zariski models is projective by `Singularity.T8ProjectiveModels.isProjectiveNormal_normalization_join`.
+Lean: `Singularity.T8FiniteFundamental.fundamentalOnProjective_of_simultaneousOn`, `Singularity.T8FiniteFundamental.simultaneousOn_of_fundamentalOnProjective`, `Singularity.T8FiniteFundamental.fundamentalOnProjective_iff_simultaneousOn` (tamnd/singularity-lean#930). The normalized join is a projective normal model that dominates both models by `Singularity.T8FiniteFundamental.isProjectiveNormalModel_normalization_join`, `Singularity.T8FiniteFundamental.modelDominates_normalization_join`, and it is projective by `Singularity.T8ProjectiveModels.isProjectiveNormal_normalization_join`.
 
 Status: proved here.
 
@@ -49,7 +49,7 @@ So $\mathrm{Fund}_4(N_0)$ does not use that the members of $N_0$ are regular on 
 
 **Lemma 12.18.3 (a common affine chart).** Let $X$ be a projective scheme over an infinite field $k$, let $U \subseteq X$ be open, and let $x_1, \dots, x_n \in U$ be points, not necessarily closed. Then there is an affine open set $U' \subseteq U$ that contains $x_1, \dots, x_n$.
 
-Lean: none.
+Lean: the lemma is the named hypothesis `Singularity.T8FiniteFundamental.CommonAffineChart` (tamnd/singularity-lean#930). It is not proved in Lean.
 
 Status: proved here. It is also [Liu, Proposition 3.3.36], by homogeneous prime avoidance [BH, Lemma 1.5.10].
 
@@ -69,7 +69,7 @@ Status: proved here.
 2. $\mathrm{Sim}(N_0)$.
 3. Each $\nu \in N_0$ has local uniformization, and $\mathrm{Fund}_4(N'_0)$ holds for each pair $(V_0, V_1)$ of normal projective models and each $N'_0 \subseteq N_0$ with $N'_0 \subseteq N(V_0, V_1)$.
 
-Lean: none.
+Lean: `Singularity.T8FiniteFundamental.simultaneousOn_of_hasSimultaneousLocalUniformization`, `Singularity.T8FiniteFundamental.simultaneous_of_hasSimultaneousLocalUniformization` (1 implies 2), `Singularity.T8FiniteFundamental.hasSimultaneousLocalUniformization_of_simultaneous` (2 implies 1, with `Singularity.T8FiniteFundamental.CommonAffineChart`), `Singularity.T8FiniteFundamental.hasLocalUniformization_of_simultaneous`, `Singularity.T8FiniteFundamental.fundamentalOnProjective_of_simultaneous` (2 implies 3), `Singularity.T8FiniteFundamental.simultaneous_of_forall`, through `Singularity.T8FiniteFundamental.simultaneous_insert` (3 implies 2), and `Singularity.T8FiniteFundamental.simultaneous_iff`, `Singularity.T8FiniteFundamental.hasSimultaneousLocalUniformization_iff_simultaneous` (tamnd/singularity-lean#930). The case of one valuation is `Singularity.T8FiniteFundamental.hasSimultaneousLocalUniformization_singleton_iff`, `Singularity.T8FiniteFundamental.simultaneous_singleton_of_hasLocalUniformization`, `Singularity.T8FiniteFundamental.fundamentalOnProjective_of_hasSimultaneousLocalUniformization`.
 
 Status: proved here.
 
@@ -85,7 +85,7 @@ For two valuations we can say more.
 
 **Corollary 12.18.6 (the mixed case is the whole case).** Let $\nu_1$ and $\nu_2$ be valuations of $K/k$ with local uniformization. Then $\mathrm{Sim}(\{\nu_1, \nu_2\})$ holds if and only if $\mathrm{Fund}_4(\{\nu_1, \nu_2\})$ holds for each pair $(V_0, V_1)$ of normal projective models such that $c_{V_0}(\nu_1)$ and $c_{V_1}(\nu_2)$ are regular and $c_{V_1}(\nu_1)$ and $c_{V_0}(\nu_2)$ are singular.
 
-Lean: none.
+Lean: `Singularity.T8FiniteFundamental.simultaneous_pair_iff` (tamnd/singularity-lean#930).
 
 Status: proved here.
 
@@ -107,7 +107,7 @@ All divisorial valuations have the value group $\mathbb{Z}$, so Corollary 12.18.
 
 **Proposition 12.18.8 (coarsenings are free).** Let $\nu$ and $\omega$ be valuations of $K/k$ with $\mathcal{O}_\nu \subseteq \mathcal{O}_\omega$. Let $X$ be a model on which $\nu$ has a center $x$, and let $\mathfrak{q} = \mathfrak{m}_\omega \cap \mathcal{O}_{X,x}$. Then the center of $\omega$ on $X$ is the generization $y$ of $x$ that corresponds to $\mathfrak{q}$, and $\mathcal{O}_{X,y} = (\mathcal{O}_{X,x})_{\mathfrak{q}}$. If $x$ is regular, then $y$ is regular. So, if $\nu \in N_0$, then $\mathrm{Sim}(N_0 \cup \{\omega\}) \iff \mathrm{Sim}(N_0)$ and $\mathrm{SimLU}(N_0 \cup \{\omega\}) \iff \mathrm{SimLU}(N_0)$.
 
-Lean: none.
+Lean: `Singularity.T8FiniteFundamental.hasRegularCenterOn_of_le`, `Singularity.T8FiniteFundamental.Simultaneous.insert_of_le`, `Singularity.T8FiniteFundamental.simultaneous_insert_iff_of_le`, `Singularity.T8FiniteFundamental.HasSimultaneousLocalUniformization.insert_of_le`, `Singularity.T8FiniteFundamental.hasSimultaneousLocalUniformization_insert_iff_of_le`, `Singularity.T8FiniteFundamental.hasLocalUniformization_of_le` (tamnd/singularity-lean#930). The form for a set of coarsenings that can be infinite is `Singularity.T8LUReg.Simultaneous.union_of_le` (tamnd/singularity-lean#940).
 
 Status: proved here.
 
@@ -115,7 +115,7 @@ Status: proved here.
 
 **Proposition 12.18.9 (divisorial valuations are free).** Let $d$ be a divisorial valuation of $K/k$, and let $N_0$ be a finite set of valuations. Then $\mathrm{Sim}(N_0)$ implies $\mathrm{Sim}(N_0 \cup \{d\})$. In particular $\mathrm{Sim}(\{\nu, d\})$ holds for each valuation $\nu$ with local uniformization.
 
-Lean: none. For sets of divisorial valuations, compare `Singularity.T8FundamentalRoute.fundamentalOn_of_divisorial` (Proposition 12.7.18).
+Lean: `Singularity.T8FiniteFundamental.Simultaneous.insert_divisorial`, `Singularity.T8FiniteFundamental.simultaneous_pair_divisorial` (tamnd/singularity-lean#930). For sets of divisorial valuations, compare `Singularity.T8FundamentalRoute.fundamentalOn_of_divisorial` (Proposition 12.7.18).
 
 Status: proved here.
 
@@ -161,7 +161,7 @@ If the $\bar u_i$ are divisorial, the $\nu_i$ have the value group $\mathbb{Z}^2
 
 **Definition 12.18.13 ($\mathrm{LU}^{\rm reg}$).** A valuation $\nu$ of $K/k$ has $\mathrm{LU}^{\rm reg}$ if for each normal projective model $M$ there is a projective birational morphism $f \colon W \to M$, with $W$ a normal projective model, such that $c_W(\nu)$ is regular and $f^{-1}(\mathrm{Reg}\, M) \subseteq \mathrm{Reg}\, W$.
 
-Lean: none.
+Lean: `Singularity.T8FiniteFundamental.RegularPreservingLUOn`, `Singularity.T8FiniteFundamental.RegularPreservingLU` (tamnd/singularity-lean#930). The docstring of `Singularity.T8FiniteFundamental.RegularPreservingLU` says that it is open for each valuation that is not divisorial. This is out of date: Theorem 12.18.43 proves it for each Abhyankar valuation of rank 1, and `Singularity.T8LUReg.regularPreservingLU_of_hasLUIso` (tamnd/singularity-lean#940) gives it from $\mathrm{LU}^{\rm iso}$.
 
 Status: definition.
 
@@ -187,7 +187,7 @@ Corollary 12.18.44 gives a second proof by one blowup and one normalization, in 
 
 **Theorem 12.18.15 (one valuation with LU and the others with $\mathrm{LU}^{\rm reg}$).** Let $N_0 = \{\nu_1, \dots, \nu_n\}$, where $\nu_1$ has local uniformization and $\nu_2, \dots, \nu_n$ have $\mathrm{LU}^{\rm reg}$. Then $\mathrm{Sim}(N_0)$ holds. So $\mathrm{Fund}_4(N'_0)$ holds for each pair $(V_0, V_1)$ and each $N'_0 \subseteq N_0 \cap N(V_0, V_1)$.
 
-Lean: none.
+Lean: `Singularity.T8FiniteFundamental.Simultaneous.insert_of_regularPreservingLU`, `Singularity.T8FiniteFundamental.Simultaneous.union_of_regularPreservingLU`, `Singularity.T8FiniteFundamental.simultaneous_of_regularPreservingLU` (tamnd/singularity-lean#930).
 
 Status: proved here.
 
@@ -200,7 +200,7 @@ With Proposition 12.18.14 this gives Proposition 12.18.9 again. It also shows wh
 1. Let $M_1$ be a normal projective model with $c_{M_1}(\nu)$ regular. If the conclusion of $\mathrm{Fund}_4$ holds for $(M, M_1, N(M, M_1))$, then $\mathrm{LU}^{\rm reg}(\nu)$ holds over $M$.
 2. $\mathrm{LU}^{\rm reg}(\nu)$ holds over $M$ if and only if there is a normal projective model $M_1$ with $c_{M_1}(\nu)$ regular such that the conclusion of $\mathrm{Fund}_4$ holds for $(M, M_1, N_M \cup \{\nu\})$.
 
-Lean: none.
+Lean: `Singularity.T8FiniteFundamental.regularPreservingLUOn_of_fundamentalOnProjective` (part 1) and `Singularity.T8FiniteFundamental.regularPreservingLUOn_iff` (part 2) (tamnd/singularity-lean#930). The chain that follows the proof is `Singularity.T8FiniteFundamental.regularPreservingLU_of_fundamentalPairProjective`, `Singularity.T8FiniteFundamental.simultaneous_of_fundamentalPairProjective`, with `Singularity.T8KernelsQP.FundamentalPairProjective` for $\mathrm{Fund}_4$.
 
 Status: proved here.
 
@@ -353,7 +353,7 @@ Let $s = c/e \in K$ with $c, e \in R_j$, $e \ne 0$, and $\iota''(s) \in R_j^h$. 
 
 **Theorem 12.18.27 (finitely many valuations of rank 1 and rational rank 4).** Let $k$ be an algebraically closed field of any characteristic, and let $K/k$ be a function field of transcendence degree 4. Let $N_0$ be a finite set of valuations of $K/k$, each of rank 1 and rational rank 4. Then $\mathrm{SimLU}(N_0)$ and $\mathrm{Sim}(N_0)$ hold. So $\mathrm{Fund}_4(N'_0)$ holds for each pair $(V_0, V_1)$ of normal projective models and each $N'_0 \subseteq N_0 \cap N(V_0, V_1)$. There is no condition on the value groups.
 
-Lean: none.
+Lean: the statement is the named Prop `Singularity.T8FiniteFundamental.SimultaneousRankOne`, which is open in Lean, and `Singularity.T8FiniteFundamental.simultaneous_of_simultaneousRankOne` gives $\mathrm{Sim}(N_0)$ and $\mathrm{Fund}_4$ from it (tamnd/singularity-lean#930).
 
 Status: proved here. The proof is new in this handbook and has had one independent check. No outside expert has read it yet. It uses the known results cited in Lemmas 12.18.23 to 12.18.26.
 
@@ -736,7 +736,7 @@ Status: open. Both valuations are Abhyankar of rank 2, so both have local unifor
 
 ### Lean
 
-No statement of this section is in Lean. The related Lean statements are these. The finite form $\mathrm{Fund}_4(N_0)$ is `Singularity.T8FundamentalRoute.FundamentalOn`, for complete normal Zariski models, and `Singularity.T8FundamentalRoute.FundamentalOn.mono` restricts it to subsets. Proposition 12.7.18 is `Singularity.T8FundamentalRoute.fundamentalOn_of_divisorial`, and Theorem 12.7.13, part 2, is `Singularity.T8FundamentalRoute.fundamentalOn_of_weakPatchingCondition`. The chain criterion, Theorem 12.7.15, is `Singularity.weakPatching_iff_not_hasBadChain`. The affine form of local uniformization for one valuation is `Singularity.HasLocalUniformization`, and the normalized join of two projective Zariski models is projective by `Singularity.T8ProjectiveModels.isProjectiveNormal_normalization_join`. A Lean form of Theorem 12.18.5, Proposition 12.18.9 and Theorem 12.18.27 would need the projective normalized join, Lemma 12.18.3 and, for Theorem 12.18.27, henselizations and the Generalized Stability Theorem, which Mathlib does not have.
+The Lean file `Singularity/Valuation/T8FiniteFundamental.lean` (namespace `Singularity.T8FiniteFundamental`, tamnd/singularity-lean#930) formalizes Definition 12.18.1, Proposition 12.18.2, Theorem 12.18.5, Corollary 12.18.6, Propositions 12.18.8 and 12.18.9, Definition 12.18.13, Theorem 12.18.15 and Proposition 12.18.16, for the projective normal models of `Singularity.T8FiniteFundamental.IsProjectiveNormalModel`. Each statement gives its Lean names in its Lean line. Lemma 12.18.3 is the named hypothesis `Singularity.T8FiniteFundamental.CommonAffineChart`, and Theorem 12.18.27 is the named Prop `Singularity.T8FiniteFundamental.SimultaneousRankOne`. Neither is proved in Lean. The Lean files of tamnd/singularity-lean#940 formalize the part of the sixth part that is formal in the language of models. Lemma 12.18.36 is in `Singularity/Valuation/Uniformization/ValueSemigroupBasis.lean`, Lemma 12.18.37 in its rank 1 form is in `Singularity/Valuation/Uniformization/ParametersPrescribedValues.lean`, and `Singularity/Valuation/T8LUReg.lean` (namespace `Singularity.T8LUReg`) has Definition 12.18.34 (`HasLUIso`), Lemma 12.18.35, the statement of Theorem 12.18.43 as the open Prop `LUIsoRankOneAbhyankar`, and Theorem 12.18.45 conditional on it. Lemmas 12.18.38 to 12.18.40, Theorems 12.18.41 and 12.18.43 and Corollary 12.18.44 are not in Lean: they need blowups of ideals, normalization, Zariski's Main Theorem, henselizations and the Generalized Stability Theorem. The other related Lean statements are these. The finite form $\mathrm{Fund}_4(N_0)$ for complete normal Zariski models is `Singularity.T8FundamentalRoute.FundamentalOn`, and `Singularity.T8FundamentalRoute.FundamentalOn.mono` restricts it to subsets. Proposition 12.7.18 is `Singularity.T8FundamentalRoute.fundamentalOn_of_divisorial`, and Theorem 12.7.13, part 2, is `Singularity.T8FundamentalRoute.fundamentalOn_of_weakPatchingCondition`. The chain criterion, Theorem 12.7.15, is `Singularity.weakPatching_iff_not_hasBadChain`. The affine form of local uniformization for one valuation is `Singularity.HasLocalUniformization`.
 
 ### Exercises
 
@@ -773,7 +773,7 @@ No statement of this section is in Lean. The related Lean statements are these. 
 - We made these corrections to the note, after its referee report. In Lemma 12.18.38, part 3, we cite $L^h = L \cdot E^h$, we derive $[E^h(\iota(u)) : E^h] = f$ directly, and we show that $\mu_0$ has integral coefficients because its roots are $D$-conjugates of $\iota(u)$. Lemma 12.18.39 uses one regular cone that contains $\beta$. Remark 12.18.42, part 1, is a heuristic, and part 3 says that the valuation ideals are $\mathfrak{m}_x$-primary exactly when the coarsening of rank 1 of $\nu$ is centered at $x$. Corollary 12.18.44 is a second proof of Proposition 12.18.14, not a proof without the lemma of Zariski. Theorem 12.18.45 gives $\mathrm{SimLU}$ as well as $\mathrm{Sim}$, by Theorem 12.18.5. In Theorem 12.18.46 the sets $N'_0$ lie in $\{\nu_1, \nu_2, d\} \cap N(V_0, V_1)$, and the order of the steps is forced only for this method. Remark 12.18.48 assumes $P \ne \mathfrak{m}$ and rational rank 4, and its part 3 is conditional. Problem 12.18.49 splits case (b) into (b1) and (b2), and part (a) is a conjecture. Lemma 12.18.37 holds in each rank when the coarsening of rank 1 is centered at the point. The claim that no published result gives $\mathrm{LU}^{\rm reg}$ is our reading of [KK05] and [Cut20], not a theorem.
 - The section comes from the research note on $\mathrm{Fund}_4$ for two and for finitely many valuations of this project, and from the referee report on it. Proposition 3.1 of the note is Proposition 12.18.2, Lemma 3.2 is Lemma 12.18.3, Theorem 3.3 is Theorem 12.18.5, Corollary 3.4 is Corollary 12.18.6, Corollary 3.5 is Corollary 12.18.7, Propositions 3.6 and 3.7 are Propositions 12.18.8 and 12.18.9, Lemmas 3.8 and 3.9 are Lemmas 12.18.10 and 12.18.11, Example 3.10 is Example 12.18.12, Definition and Proposition 3.13 are Definition 12.18.13 and Proposition 12.18.14, Theorem 3.14 is Theorem 12.18.15, Proposition 3.15 is Proposition 12.18.16, Remarks 3.16 and 3.17 are Remark 12.18.17, Proposition 3.18 is Proposition 12.18.18, Proposition 3.21 is Proposition 12.18.19, Remark 3.22 is Remark 12.18.20, Proposition 3.23 is Proposition 12.18.22, Lemmas 3.24 to 3.28 are Lemma 12.18.21 and Lemmas 12.18.23 to 12.18.26, Theorem 3.29 is Theorem 12.18.27, Example 3.30 is Example 12.18.28, Problems 4.1 and 4.2 are Problems 12.18.30 and 12.18.31, Conjecture 4.3 is Conjecture 12.18.32, and Problem 4.4 is Problem 12.18.33. Lemma 12.18.4 is new here; it is the step that the note repeats in Corollary 3.5, Proposition 3.23 and Theorem 3.29.
 - While we checked the note, we made these corrections, after the referee report. The henselization in Lemma 12.18.24 is taken in $E^{\rm sep}$, not in $\bar E$: in characteristic $p$ the fixed field in $\bar E$ is the perfect hull of the henselization, and its value group is too large (Exercise 9). We added the fact $L^h = L \cdot E^h$ for algebraic $L$, and we read $g \in D_j$ as a statement on the restriction of $g$ to $E^{\rm sep}$. The citations of Knaf and Kuhlmann are split between the published paper [KK05], which has Theorems 1.1, 1.2, 3.1, 3.4, 4.1 and 5.3, Corollaries 1.3, 2.2, 3.3 and 5.2 and Lemma 5.1, and the preprint [KK03], which alone has Theorem 1.4, Section 6, Lemmas 6.1 to 6.4 and Remark 6.3. The minimal polynomial is called $\mu$, and the constants of Lemma 12.18.25 are pairwise distinct for all the valuations. The toric step uses a complete fan with a projective toric variety, so it needs no relative projectivity criterion. The proof of Proposition 12.18.14 does not use the lemma of Zariski. Example 12.18.12 is placed on a projective model. The second composite in Proposition 12.18.19 is empty, and Definition 3.25.8 now says that this is allowed.
-- In Lean, none of these statements is formalized. The related Lean statements are listed in the subsection Lean.
+- In Lean, the statements listed in the subsection Lean are formalized in tamnd/singularity-lean#930 and #940. Lemma 12.18.3, Theorem 12.18.27 and Theorem 12.18.43 are named hypotheses or open Props there, so the Lean forms of the results that use them are conditional.
 
 ### Notes and references
 
