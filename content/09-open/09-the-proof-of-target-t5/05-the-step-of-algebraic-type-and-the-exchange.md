@@ -8,7 +8,7 @@ reviewed_by: []
 ---
 ## The step of algebraic type and the exchange
 
-This section studies cell 4 of Section 9.1: Setting S of Definition 3.59.1, where $t_2$ is of algebraic type over $E = k(x, t_1)$. It does not prove Target T5-R in cell 4. It proves a list of partial results, and it states each part that stays open with its exact gap. First we show that the choice of the generator $t$ of $F$ over $E$ does not matter (Proposition 9.5.1), and we give an Artin-Schreier criterion for the Krasner condition (K) of Theorem 3.59.14 (Proposition 9.5.2). Next we show that (K) is used only to put a root of $g$ into $F^h$ (Lemma 9.5.3), and we describe when such a root exists (Proposition 9.5.5). Then we give two new descents in the smallest open case, Question 3.59.23 (Propositions 9.5.6 and 9.5.7), and a family of descents from the field of condition H2 (Propositions 9.5.8 and 9.5.9). Theorem 9.5.10 shows that the form of cell 3 with one element in $F^h$ (the statement SLE of the research notes) is equivalent to its form inside $F$. The middle part of the section studies the tower of Section 3.59, which exchanges the two sides. The relative degrees $[A(U) : N(U)]$ of Section 9.7 control it, and they can be infinite if a base field has an infinite chain of immediate extensions (Proposition 9.5.11). The last part studies the gap $\operatorname{dist}(\eta, B) < \operatorname{dist}(\eta, B^{ac}) = \infty$, where Theorem 9.4.6 does not apply. Theorem 9.5.16 gives an intrinsic test for the harmless form of the gap, and Corollary 9.5.18 describes what remains. Theorem 9.5.22 collects the proved part. Corollary 9.5.26 shows that T5-R follows from one statement, the weak form (SLE$_w$) of SLE in the Lean plan. This reduction is proved in Lean, and (SLE$_w$) is open. The last part proves box G7 of the Lean plan, the class where the first exchange of a root stops. Lemma 9.5.27 is Krasner's lemma over a henselian field, Theorem 9.5.28 shows that the first exchange then gives an exchange pair, and Corollary 9.5.29 gives M($F$) in this class. These three statements are proved in Lean.
+This section studies cell 4 of Section 9.1: Setting S of Definition 3.59.1, where $t_2$ is of algebraic type over $E = k(x, t_1)$. It does not prove Target T5-R in cell 4. It proves a list of partial results, and it states each part that stays open with its exact gap. First we show that the choice of the generator $t$ of $F$ over $E$ does not matter (Proposition 9.5.1), and we give an Artin-Schreier criterion for the Krasner condition (K) of Theorem 3.59.14 (Proposition 9.5.2). Next we show that (K) is used only to put a root of $g$ into $F^h$ (Lemma 9.5.3), and we describe when such a root exists (Proposition 9.5.5). Then we give two new descents in the smallest open case, Question 3.59.23 (Propositions 9.5.6 and 9.5.7), and a family of descents from the field of condition H2 (Propositions 9.5.8 and 9.5.9). Theorem 9.5.10 shows that the form of cell 3 with one element in $F^h$ (the statement SLE of the research notes) is equivalent to its form inside $F$. The middle part of the section studies the tower of Section 3.59, which exchanges the two sides. The relative degrees $[A(U) : N(U)]$ of Section 9.7 control it, and they can be infinite if a base field has an infinite chain of immediate extensions (Proposition 9.5.11). The last part studies the gap $\operatorname{dist}(\eta, B) < \operatorname{dist}(\eta, B^{ac}) = \infty$, where Theorem 9.4.6 does not apply. Theorem 9.5.16 gives an intrinsic test for the harmless form of the gap, and Corollary 9.5.18 describes what remains. Theorem 9.5.22 collects the proved part. Corollary 9.5.26 shows that T5-R follows from one statement, the weak form (SLE$_w$) of SLE in the Lean plan. This reduction is proved in Lean, and (SLE$_w$) is open. The last part proves box G7 of the Lean plan, the class where the first exchange of a root stops. Lemma 9.5.27 is Krasner's lemma over a henselian field, Theorem 9.5.28 shows that the first exchange then gives an exchange pair, and Corollary 9.5.29 gives M($F$) in this class. These three statements are proved in Lean. The end of the section studies the towers of isoclinic additive moves, where each move adjoins a root of an additive polynomial whose nonzero roots have one value. Such a move divides the value of the generator by a power of $p$ (Lemma 9.5.31), so a tower of such moves stops (Theorem 9.5.32 and Corollary 9.5.33). Remark 9.5.34 states where this argument stops for the general alternating exchange.
 
 ### Setting
 
@@ -479,6 +479,93 @@ Lean: `Singularity.T5OneStep.hasPropertyM_of_oneStepCase_holds` (tamnd/singulari
 
 On paper, Corollary 9.5.29 is close to results of Section 9.4. In case (a) of condition 3 it is Corollary 9.4.8, part 2, with $B = k(x, t_2)$, once Theorem 9.5.28 gives $\eta \in F^h$ and $F \subseteq h(B(\eta))$. In case (b), in the main case of Setting S, it is Corollary 9.4.9. What is new is the Lean proof: box G7 of the plan now holds with no hypothesis. Box G8 is still open. It asks an exchange pair for each field of the data of Target T5 with $\lambda_1 < \infty$ and $t_2$ of algebraic type, also when the alternating exchange of the plan does not stop after one step, in the gap case, and when (K) fails (Proposition 9.5.2 shows that (K) can fail for $d = p$). T5-HR is also open. So Target T5 is not proved, and $\mathrm{Res}(p, 4)$ stays open.
 
+### Towers of additive moves
+
+This part proves that the alternating exchange stops in one class of towers. In this class each move adjoins a root of an additive polynomial whose nonzero roots all have the same value. The termination of the alternating exchange is the first of the three blocks of box G8 of the Lean plan. The results below do not prove this block, and Remark 9.5.34 states where the argument stops.
+
+We use the states and the moves of Lemma 9.7.3. A move on side 1 replaces $U$ by $U(\eta)$, where $\eta \in F^h \setminus N(U)$ is algebraic over $U$. In the main case of Setting S, Theorem 3.59.14, part 1, puts a root $\eta$ of $g = P(X) - t_1$ into $F^h$, and it moves the base $E = k(x, t_1)$ to $E(\eta) = k(x, \eta)$. The old generator $t_1 = P(\eta)$ is then a polynomial in the new generator $\eta$, with coefficients in $K_0$. We study the moves where this polynomial is additive.
+
+**Definition 9.5.30 (isoclinic additive polynomial).** Let $L \subseteq \tilde\Omega$ be a subfield. An *isoclinic additive polynomial* over $L$ is a polynomial
+$$A(X) = X^q + a_{e-1}X^{p^{e-1}} + \dots + a_1X^p + a_0X, \qquad q = p^e, \quad e \ge 1, \quad a_i \in L, \quad a_0 \ne 0,$$
+such that all the roots $w \ne 0$ of $A$ in $\tilde\Omega$ have the same value. This value is the *slope* $\kappa(A)$ of $A$.
+
+Status: a definition of this project.
+
+This statement is not in Lean.
+
+The polynomial $A$ is additive: $A(y + z) = A(y) + A(z)$ for all $y, z \in \tilde\Omega$, because $Y \mapsto Y^{p^i}$ is additive in characteristic $p$. Its derivative is the constant $a_0 \ne 0$. So $A$ is separable, and its $q$ roots form a subgroup $W$ of the additive group of $\tilde\Omega$. Each polynomial $X^p + a_0X$ with $a_0 \ne 0$ is isoclinic, because its nonzero roots are the roots of $X^{p-1} + a_0$, and each of them has the value $\nu(a_0)/(p - 1)$. For the same reason $X^q - \pi X$ with $\pi \ne 0$ is isoclinic with the slope $\nu(\pi)/(q - 1)$. In particular the Artin-Schreier polynomial $X^p - X$ is isoclinic with the slope $0$.
+
+**Lemma 9.5.31 (an isoclinic additive move lowers the value).** Let $L \subseteq \tilde\Omega$ be a subfield, and let $A$ be an isoclinic additive polynomial over $L$ of degree $q = p^e$ with the slope $\kappa$.
+
+1. $\nu(a_0) = (q - 1)\kappa$, and $\nu(a_i) \ge (q - p^i)\kappa$ for $0 \le i < e$.
+2. Let the restriction of $\nu$ to $L$ be henselian. Let $s \in \tilde\Omega$ with $A(s) \in L$ and $s \notin L$, and let $L(s)/L$ be immediate. Then $\nu(s) < \kappa$.
+3. In the situation of part 2, $\nu(A(s)) = q\nu(s)$.
+
+Status: a result of this project; the proof in this section has not had an outside reading. The proof is elementary, and its only cited input is Lemma 9.5.27.
+
+This statement is not in Lean.
+
+*Proof.* (1) Let $W$ be the set of the roots of $A$ in $\tilde\Omega$. The polynomial $A$ is separable and $A(0) = 0$, so $W$ has $q$ elements, $0 \in W$, and $A = \prod_{w \in W}(X - w)$. For $0 \le i < e$, the coefficient $a_i$ of $X^{p^i}$ is, up to the sign, the sum of the products of $q - p^i$ distinct elements of $W$. A product that contains the root $0$ is $0$. A product of $q - p^i$ nonzero roots has the value $(q - p^i)\kappa$. So $\nu(a_i) \ge (q - p^i)\kappa$. For $i = 0$ exactly one product of $q - 1$ distinct elements of $W$ does not contain $0$, namely the product of all nonzero roots. So $a_0$ is this product up to the sign, and $\nu(a_0) = (q - 1)\kappa$. Since $a_0 \ne 0$, the slope $\kappa$ is a real number.
+
+(2) Put $g = A(X) - A(s) \in L[X]$. Its derivative is $a_0 \ne 0$, so $g$ is separable. Since $A$ is additive, the roots of $g$ are the elements $s + w$ with $w \in W$. For each root $s + w \ne s$ we have $\nu((s + w) - s) = \nu(w) = \kappa$. Assume that $\nu(s) \ge \kappa$. We find $y \in L$ with $\nu(y - s) > \kappa$. If $\nu(s) > \kappa$, put $y = 0$. Let $\nu(s) = \kappa$. Since $L(s)/L$ is immediate, there is $b \in L$ with $\nu(b) = \nu(s)$, and the element $s/b$ of the value $0$ has the residue of some $a \in L$ with $\nu(a) \ge 0$. Then $\nu(s/b - a) > 0$. Put $y = ab \in L$. Then $\nu(s - y) = \nu(b) + \nu(s/b - a) > \kappa$. Now apply Lemma 9.5.27 with $\Omega = \tilde\Omega$, $H = B = L$, the polynomial $g$, its root $s$ and the element $y$: we have $\nu(y - s) > \kappa = \nu(\eta' - s)$ for each root $\eta' \ne s$ of $g$. So $s \in L$, against the hypothesis. Thus $\nu(s) < \kappa$.
+
+(3) The element $s$ is not $0$, because $s \notin L$. For $i < e$, parts 1 and 2 give
+$$\nu(a_is^{p^i}) \ge (q - p^i)\kappa + p^i\nu(s) = q\nu(s) + (q - p^i)(\kappa - \nu(s)) > q\nu(s),$$
+because $q > p^i$ and $\kappa > \nu(s)$. So the term $s^q$ of $A(s)$ has a value strictly below the values of all other terms, and $\nu(A(s)) = q\nu(s)$. $\square$
+
+For the Artin-Schreier polynomial the lemma says: if $L$ is henselian, $s \notin L$, $s^p - s \in L$ and $L(s)/L$ is immediate, then $\nu(s) < 0$ and $\nu(s^p - s) = p\nu(s)$.
+
+Now we return to the data of Target T5. By Lemma 9.1.2, part 2, the value group $\Gamma$ of $F$ is free of rank $m$, and $F$ is immediate over $K_0$. The henselization $F^h$ is immediate over $F$ (fact (a) of Section 3.45). So $F^h$ is immediate over $K_0$, with the value group $\Gamma$ and the residue field $k$. For $\gamma \in \Gamma$ with $\gamma \ne 0$ let $\operatorname{ord}_p(\gamma)$ be the largest integer $j \ge 0$ with $\gamma \in p^j\Gamma$. It exists: if $\gamma = \sum_in_i\gamma_i$ in a basis $\gamma_1, \dots, \gamma_m$ of $\Gamma$, then $\gamma \in p^j\Gamma$ if and only if $p^j$ divides each $n_i$, and some $n_i$ is not $0$. In the same way $\operatorname{ord}_p(p^e\gamma) = e + \operatorname{ord}_p(\gamma)$ for $e \ge 0$.
+
+Let $U \subseteq F^h$ be finitely generated over $K_0$ of transcendence degree one, and let $u \in U$. An *isoclinic additive move* from $(U, u)$ replaces $(U, u)$ by $(U(u'), u')$, where $u' \in F^h \setminus N(U)$ and $A(u') = u$ for an isoclinic additive polynomial $A$ over $N(U)$. The element $u'$ is a root of $A(X) - u \in N(U)[X]$, and $N(U)$ is algebraic over $U$. So $u'$ is algebraic over $U$, and $U \to U(u')$ is a move on side 1 in the sense of Lemma 9.7.3. In the main case of Setting S with (K) and with $P$ isoclinic additive, the move of Theorem 3.59.14 from $(E, t_1)$ to $(k(x, \eta), \eta)$ is an isoclinic additive move, with $A = P \in K_0[X]$: the root $\eta$ lies in $F^h$ by Theorem 3.59.14, part 1, and $\eta \notin N_1$, because $g$ is irreducible over $N_1 = E^h$ (Proposition 3.59.4) and has the degree $q \ge 2$.
+
+**Theorem 9.5.32 (towers of isoclinic additive moves).** Assume the data of Target T5. Let $U_0 \subseteq F^h$ be finitely generated over $K_0$ of transcendence degree one, and let $s_0 \in U_0$. Let $r \ge 1$, and for $n = 1, \dots, r$ let $(U_n, s_n)$ come from $(U_{n-1}, s_{n-1})$ by an isoclinic additive move with the polynomial $A_n$ of degree $q_n = p^{e_n}$ and slope $\kappa_n$.
+
+1. For each $n$ we have $\nu(s_n) < \kappa_n$ and $\nu(s_{n-1}) = q_n\nu(s_n)$. So $s_0 \ne 0$, and $\nu(s_0) = q_1q_2\cdots q_n\,\nu(s_n)$ for each $n$.
+2. If $\nu(s_0) \ne 0$, then $\operatorname{ord}_p\nu(s_n) = \operatorname{ord}_p\nu(s_0) - (e_1 + \dots + e_n)$ for each $n$. This number decreases strictly with $n$, and $r \le e_1 + \dots + e_r \le \operatorname{ord}_p\nu(s_0)$.
+3. If $\nu(s_0) = 0$, then $\nu(s_n) = 0$ and $\kappa_n > 0$ for each $n$.
+4. Let $(U_n, s_n)_{n \ge 0}$ be an infinite sequence in which each step is an isoclinic additive move with a polynomial $A_n = X^{q_n} + \sum_{i < e_n}a_{n,i}X^{p^i}$. Assume that all coefficients $a_{n,i}$ lie in $K_0$, and that there is a real $\beta > 0$ with $\nu(a_{n,i}) \ge \beta$ for each $n \ge 1$ and each $i < e_n$. Then $\nu(s_0) = 0$, and $s_0$ lies in the closure of $K_0$, that is, $\operatorname{dist}(s_0, K_0) = \infty$.
+
+The bound on the coefficients in part 4 holds if $\kappa_n \ge \beta$ for each $n$, by Lemma 9.5.31, part 1, because $q_n - p^i \ge 1$ for $i < e_n$.
+
+Status: a result of this project; the proof in this section has not had an outside reading. It has the cited input of Lemma 9.5.31, Lemma 9.1.2 and, in part 4, Theorem 9.13.1. It does not use (FIN), and it does not use the relative degree $[A(U_0) : N(U_0)]$ of Lemma 9.7.3, part 3.
+
+This statement is not in Lean.
+
+*Proof.* (1) Fix $n$, and put $L = N(U_{n-1})$. It is a henselian field, and it contains $U_{n-1}$. By induction $s_{n-1} \in U_{n-1}$: this holds for $n = 1$, and $s_n \in U_{n-1}(s_n) = U_n$. So $A_n(s_n) = s_{n-1} \in L$, and $s_n \notin L$ by the definition of a move. The field $L(s_n)$ lies in $F^h$, and $L$ contains $K_0$. Both fields have the value group $\Gamma$ and the residue field $k$, because $F^h$ is immediate over $K_0$. So $L(s_n)/L$ is immediate. Lemma 9.5.31, parts 2 and 3, gives $\nu(s_n) < \kappa_n$ and $\nu(s_{n-1}) = \nu(A_n(s_n)) = q_n\nu(s_n)$. The element $s_r$ is not $0$, because $s_r \notin N(U_{r-1})$. So $\nu(s_r)$ is finite, and by induction $\nu(s_0) = q_1\cdots q_n\,\nu(s_n)$ is finite for each $n$. Thus $s_0 \ne 0$.
+
+(2) Let $\nu(s_0) \ne 0$. By part 1, $\nu(s_n) \ne 0$ for each $n$, and $\nu(s_{n-1}) = p^{e_n}\nu(s_n)$. So $\operatorname{ord}_p\nu(s_{n-1}) = e_n + \operatorname{ord}_p\nu(s_n)$, and the formula follows by induction. Each $e_n \ge 1$, so the number decreases strictly. It is not negative, so $e_1 + \dots + e_r \le \operatorname{ord}_p\nu(s_0)$, and $r \le e_1 + \dots + e_r$.
+
+(3) By part 1, $q_1\cdots q_n\,\nu(s_n) = 0$, so $\nu(s_n) = 0$, and $0 = \nu(s_n) < \kappa_n$.
+
+(4) Part 2 applies to the first $r$ steps for each $r$. So $\nu(s_0) \ne 0$ is not possible, and $\nu(s_0) = 0$. We apply Theorem 9.13.1 to the field $V = F^h$ with the subfield $k$. The values are real, because $\Gamma \subseteq \mathbb{R}$. The group $\Gamma$ is free of finite rank, so $\bigcap_jp^j\Gamma = 0$, which is (V1). By Lemma 9.1.2, part 1, $\nu(c) = 0$ for $c \in k^\times$, so $k$ lies in the valuation ring, and the residue field of $F^h$ is $k$. This is (V2). For $n \ge 0$ put $\varphi_n = A_{n+1}$, that is $c_{n,i} = -a_{n+1,i}$, with $\nu(c_{n,i}) \ge \beta$. Then $s_n = \varphi_n(s_{n+1})$ for each $n \ge 0$, so $(s_n)$ is a tower for $(\varphi_n)$. Let $N_0$ be the closure of $K_0$ in $F^h$. It is a closed subfield of $F^h$, and it contains $k$ and all $c_{n,i}$. Theorem 9.13.1, part 3, gives $s_0 \in N_0$. So for each real $\gamma$ there is $c \in K_0$ with $\nu(s_0 - c) > \gamma$, and $\operatorname{dist}(s_0, K_0) = \infty$. $\square$
+
+The proof of part 2 uses only the value group. A move that adjoins a root of an isoclinic additive polynomial divides the value of the generator by a power of $p$, and in the free group $\Gamma$ a nonzero value can be divided by $p$ only finitely many times. This is the argument of Theorem 9.12.7, part 2, and of Theorem 9.13.1, parts 1 and 2. What is new is Lemma 9.5.31, part 2: for a move, that is for $s \notin N(U)$, the value of the new generator lies below the slope, so the leading term of $A$ always fixes the value.
+
+**Corollary 9.5.33 (alternating towers of isoclinic additive moves).** Assume the data of Target T5 with $\lambda_1 < \infty$ and $\lambda_2 < \infty$, for example a field of cell 4. Let $c_1, c_2 \in K_0$, and put $u_0 = t_1 - c_1$ and $v_0 = t_2 - c_2$. Consider a tower of states that starts at $(U_0, V_0) = (E, k(x, t_2))$ with the generators $u_0$ and $v_0$, in which each move is an isoclinic additive move on side 1, from $(U, u)$, or on side 2, from $(V, v)$.
+
+1. If $\nu(u_0) \ne 0$, the tower has at most $\operatorname{ord}_p\nu(u_0)$ moves on side 1. If $\nu(v_0) \ne 0$, it has at most $\operatorname{ord}_p\nu(v_0)$ moves on side 2. So if $\nu(u_0) \ne 0$ and $\nu(v_0) \ne 0$, the tower stops after at most $\operatorname{ord}_p\nu(u_0) + \operatorname{ord}_p\nu(v_0)$ moves.
+2. If the polynomials of all moves on side 1 have their coefficients in $K_0$ and the slopes of all of them are at least one real $\beta > 0$, the tower has only finitely many moves on side 1. The same holds for side 2.
+
+Status: a result of this project; the proof in this section has not had an outside reading. It is a consequence of Theorem 9.5.32 and Lemma 9.7.3, part 2. It is a statement about the towers of isoclinic additive moves only. It does not show that the alternating exchange of Section 3.59 consists of such moves, and it does not prove box G8.
+
+This statement is not in Lean.
+
+*Proof.* The fields $U_0 = k(x, t_1)$ and $V_0 = k(x, t_2)$ are finitely generated over $K_0$ of transcendence degree one, and $h(U_0V_0) = h(F) = F^h$. So $(U_0, V_0)$ is a state. Each isoclinic additive move is a move in the sense of Lemma 9.7.3, so by Lemma 9.7.3, part 2, each step of the tower gives a state again. A move on side 1 does not change $(V, v)$, and a move on side 2 does not change $(U, u)$. So the moves on side 1, in their order, form a sequence as in Theorem 9.5.32 with $U_0 = E$ and $s_0 = u_0 \in E$, and the moves on side 2 form such a sequence with $V_0$ in the place of $U_0$ and $s_0 = v_0 \in V_0$.
+
+(1) This is Theorem 9.5.32, part 2, for each side.
+
+(2) Assume that the tower has infinitely many moves on side 1. By Theorem 9.5.32, part 4, and the remark after it, $\operatorname{dist}(u_0, K_0) = \infty$. But $\nu(u_0 - K_0) = \nu(t_1 - K_0)$, because $c_1 \in K_0$, so $\operatorname{dist}(u_0, K_0) = \lambda_1 < \infty$. This is a contradiction. On side 2, $K_0 \subseteq E$ gives $\operatorname{dist}(v_0, K_0) = \operatorname{dist}(t_2, K_0) \le \operatorname{dist}(t_2, E) = \lambda_2 < \infty$, and the same argument applies. $\square$
+
+**Remark 9.5.34 (where the argument stops).** Corollary 9.5.33 is the termination statement of this section for the alternating exchange. The general case of block (a) of box G8 stays open at the following points.
+
+1. The constants. In the main case of Setting S the polynomial is $g = P(X) - u$ with a monic $P \in K_0[X]$. If $P = A + c$ with $A$ isoclinic additive and $c \in K_0$, the move goes from $u - c$ to $\eta$, and Lemma 9.5.31 gives $\nu(u - c) = q\nu(\eta)$. The value $\nu(u - c)$ can be larger than $\nu(u)$, and then $\operatorname{ord}_p\nu(u)$ says nothing about the next step. Corollary 9.5.33 allows a constant only at the first move on each side, through $c_1$ and $c_2$.
+2. The other polynomials. If $A$ is additive and its nonzero roots have more than one value, or if $P$ is not additive, then $\nu(P(\eta))$ is not a function of $\nu(\eta)$ alone. We know no invariant that decreases strictly along such moves.
+3. The value $0$. If $\nu(u_0) = 0$, Theorem 9.5.32, part 3, gives only $\kappa_n > 0$. Part 2 of Corollary 9.5.33 needs one lower bound $\beta > 0$ for all slopes and coefficients in $K_0$. We do not know whether a tower with $\kappa_n \to 0$ can be infinite.
+4. The polynomial of the exchange. Nothing above shows that the polynomial of a move of the alternating exchange is additive. Lemma 9.7.3, part 3, bounds the number of moves by $\log_p[A(U_0) : N(U_0)]$, and this degree is infinite under (IT') (Proposition 9.5.11). Corollary 9.5.33 gives a bound that does not use (FIN), but only in its class.
+
+So block (a) of box G8 is proved only for the towers of Corollary 9.5.33. Box G8 stays open, Target T5 is not proved, and $\mathrm{Res}(p, 4)$ stays open.
+
 ### Exercises
 
 1. Let $g = X^p - X - b$ with $b$ in a field of characteristic $p$, and let $\eta$ be a root of $g$. Show that the roots of $g$ are $\eta + i$ with $i \in \mathbb{F}_p$. Hint: $\wp(X) = X^p - X$ is additive, and $\wp(i) = 0$ for $i \in \mathbb{F}_p$.
@@ -496,6 +583,7 @@ On paper, Corollary 9.5.29 is close to results of Section 9.4. In case (a) of co
 - It does not prove (FIN) or (NAM) (Question 9.7.4). Proposition 9.5.11 is conditional on (IT'), and it does not claim that its field lies in cell 4.
 - It does not exclude the gap of Type I or of inseparable Type II (Question 9.7.5).
 - It does not settle (Q-a) or (Q-b) (Questions 9.7.7 and 9.7.8).
+- It does not prove the termination of the alternating exchange (block (a) of box G8). Theorem 9.5.32 and Corollary 9.5.33 prove it only for towers of isoclinic additive moves, and Remark 9.5.34 lists the cases that stay open.
 - It does not prove local uniformization in characteristic $p$ in dimension 4 or more.
 
 ### Status
@@ -506,6 +594,7 @@ On paper, Corollary 9.5.29 is close to results of Section 9.4. In case (a) of co
 - Theorem 9.5.22 is a summary.
 - Corollary 9.5.26 is a result of this project. It is conditional on (SLE$_w$), which is open.
 - Theorem 9.5.28 and Corollary 9.5.29 are results of this project, with no hypothesis beyond the class where the first exchange stops. Their proofs in this section have not had an outside reading.
+- Definition 9.5.30 is a definition of this project. Lemma 9.5.31, Theorem 9.5.32 and Corollary 9.5.33 are results of this project. Their proofs in this section have not had an outside reading. They are not in Lean. Remark 9.5.34 lists open cases.
 - Corollary 9.5.26 is in Lean, in the form `Singularity.T5Descent.propertyMSecondLevel_of_secondLevelExchange` (tamnd/singularity-lean#823). Lemma 9.5.27, Theorem 9.5.28 and Corollary 9.5.29 are proved in Lean with no hypothesis (`Singularity.T5OneStep.mem_of_krasner_of_isHenselianIn`, `Singularity.T5OneStep.secondLevelExchangeOneStep_holds` and `Singularity.T5OneStep.hasPropertyM_of_oneStepCase_holds`, tamnd/singularity-lean#865). No other statement of this section is in Lean.
 - No outside expert has read this section.
 
