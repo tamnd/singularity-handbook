@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.13.10] - 2026-12-04
+
 ### Added
 
 - Volume 9, Section 12.18 (Finite sets of valuations): $\mathrm{LU}^{\rm reg}$ for each Abhyankar valuation of rank 1, from the research note on $\mathrm{LU}^{\rm reg}$ and its referee report (#736). New Definition 12.18.34 ($\mathrm{LU}^{\rm iso}$), Lemmas 12.18.35 to 12.18.40, Theorem 12.18.41 ($\mathrm{LU}^{\rm iso}$ for rank 1 and rational rank 4, by one blowup of an $\mathfrak{m}_x$-primary monomial ideal and one normalization, with Zariski's Main Theorem at the center), Remark 12.18.42, Theorem 12.18.43 ($\mathrm{LU}^{\rm iso}$ for each Abhyankar valuation of rank 1, in any characteristic), Corollary 12.18.44 (a second proof of Proposition 12.18.14), Theorem 12.18.45 ($\mathrm{Sim}$ and $\mathrm{SimLU}$ for one valuation with local uniformization, finitely many Abhyankar valuations of rank 1 and coarsenings), Theorem 12.18.46 (Problem 12.18.33 is solved), the worked Example 12.18.47, Remark 12.18.48, Problem 12.18.49 ($\mathrm{LU}^{\rm reg}$ in rank at least 2, split into the cases (a), (b1) and (b2)) and Problem 12.18.50 (the new smallest test for two valuations). The referee fixes are applied. Problems 12.18.30 and 12.18.31, Conjecture 12.18.32 and the list of known cases now say that $\mathrm{LU}^{\rm reg}$ is known for each Abhyankar valuation of rank 1. Exercises 11 to 13 are new. The Lean lines name the results of tamnd/singularity-lean#930 and #940. The introduction of Chapter 12, Sections 3.67, 12.8 and 12.10 point to the new results.
