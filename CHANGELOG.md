@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.13.17] - 2026-12-05
+
 ### Added
 
 - Volume 9, Section 9.5: the exchange and the affine towers, for block (a) of box G8 of Target T5 (#724). Definition 9.5.51 defines the exchange of Section 3.59, with its pointed states, its steps on the two sides and the termination statement (TERM). Theorem 9.5.52 shows that an exchange keeps the distances of its generators to $K_0$, and Corollary 9.5.53 shows that an affine isoclinic step after the first forces the common distance to be $0$. Proposition 9.5.54 shows that the first move of the towers of Corollary 9.5.49 is an exchange step for a suitable $t$, and Corollary 9.5.55 shows that no exchange contains two of their moves. So these towers do not make block (a) false. Remark 9.5.56 states what stays open. Block (a), box G8, Target T5 and $\mathrm{Res}(p, 4)$ stay open.
