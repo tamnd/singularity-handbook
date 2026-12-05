@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.14.7] - 2026-12-05
+
 ### Added
 
 - Volume 9, Chapter 9 (The proof of Target T5): Section 9.57 (The generic removal lemma and algebraic maximality). Definition 9.57.1 introduces the condition (GEN) that the coefficients $c_n$ are algebraically independent over $\mathbb{F}_p$. Theorem 9.57.2 proves the removal lemma at every admissible $\Delta$ under (H2) and (GEN), with no (H0), (H1') or (SEP). Proposition 9.57.3 shows that for $R = \{0, \rho_1\}$ the inseparable half holds if and only if $D(W_0) = 0$, and Proposition 9.57.4 shows that $D(W_0) = 0$ under (GEN). Corollary 9.57.5 shows that under (GEN) $L$ is algebraically maximal if and only if $|R| \ge 2$, and then regime (A) is empty and FIN holds at $B$. Corollary 9.57.6 decides Remark 9.33.35 under (GEN). Theorem 9.57.7 and Example 9.57.8 give bases $Y = \varphi(A)$ with $0 \in R$ and an immediate Artin-Schreier extension, and Remark 9.57.9 lists the cases left open. Lemmas 9.57.10 and 9.57.11 refine the block count of Lemma 9.33.12 without (H1'), Corollary 9.57.12 settles the indices $i \in \{1, 2, 4, 5, 8\}$ for E4, E6 and E7 with any coefficients, and Remark 9.57.13 shows that the open candidates occur already at $j = 0$. Proposition 9.57.14 computes the distances of the series $W_\rho$ at irrational breadth, and Theorem 9.57.15 proves the inseparable half there in $Y$-degree at most $1$ when $\lambda \notin \mathbb{Q}\Gamma$ and $|R| \ge 2$.
