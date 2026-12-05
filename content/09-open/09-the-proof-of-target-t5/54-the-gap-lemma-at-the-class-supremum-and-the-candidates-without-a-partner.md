@@ -86,7 +86,7 @@ The theorem contains Theorem 9.45.14, part 2. Under the hypothesis $D_{E_z}(g) >
 
 If $\Delta_z = 0$, then $\mu + \Delta_z = \mu \le s_g$, so only part 2 occurs, and $w$ is a partner. This is the case of an independent pair $(z, w)$, by Lemma 9.28.39, part 2. For $(z, w) = (t_1, t_2)$ under (Ind) it is Theorem 9.40.3, part 2, and for other independent pairs it is the gap lemma for a pair of the Setting of Section 9.43.
 
-For the standard pair the theorem says nothing in (D-aa) or in (D-33) at $0$, because there $D_{N_1}(g) = D_{B_2}(g) = s_g$. Its use there is for other pairs (Corollary 9.54.3). In Example 9.45.16, with $(z, w) = (t_1, t'_2)$ and a loss $\Delta_{t_1} \ge p$, the theorem lowers the threshold from $s_g + \Delta_{t_1}$ to $s_g$, at the price of the alternative $D_{B'_2}(g) > s_g$. It still needs the frame $(B'_2, N_2, t_1)$, which Example 9.45.16 does not check.
+For the standard pair the theorem says nothing in (D-aa) or in (D-33) at $0$, because there $D_{N_1}(g) = D_{B_2}(g) = s_g$. Its use there is for other pairs (Corollary 9.54.3). In Example 9.45.16, with $(z, w) = (t_1, t'_2)$ and a loss $\Delta_{t_1} \ge p$, the theorem lowers the threshold from $s_g + \Delta_{t_1}$ to $s_g$, at the price of the alternative $D_{B'_2}(g) > s_g$. It still needs the frame $(B'_2, N_2, t_1)$, which Lemma 9.56.1 checks, with $\Delta_{t_1} = p + 1/2$.
 
 **Corollary 9.54.2 (two frames and no standard partner).** Assume (Imm). Assume that $(B_2, N_2, t_1)$ and $(N_1, N_2, t_2)$ are frames, and that neither $t_1$ nor $t_2$ is a partner. Let $\wp(\theta) = g$ be a defect step over $N_2$. Then
 $$D_{N_1}(g) > s_g \iff D_{B_2}(g) > s_g.$$
@@ -96,7 +96,7 @@ Status: a result of this project from the p14 research notes, checked by the ref
 
 *Proof.* Let $D_{N_1}(g) > s_g$. Apply Theorem 9.54.1 with $(z, w) = (t_1, t_2)$. Then $E_z = N_1$, $E_w = B_2$, and the frame is $(B_2, N_2, t_1)$. Since $t_2$ is not a partner, $D_{B_2}(g) > s_g$. The converse is the same with $(z, w) = (t_2, t_1)$ and the frame $(N_1, N_2, t_2)$. Both frame suprema are at least $s_g$, by the Setting. This gives the dichotomy. Under (Ind), $D_{N_1}(g) > s_g$ would give the partner $t_2$ by Theorem 9.40.3, part 2. So the first case holds, which is also Theorem 9.40.3, part 6. $\square$
 
-Whether the second case, $D_{N_1}(g) > s_g$ and $D_{B_2}(g) > s_g$ with no standard partner, occurs for a generating pair that is not independent is open. In that case Theorem 9.54.1 puts every choice of $e$, $b$ and normalization into part 3, on both sides. So $\mu + \Delta_z \ge \operatorname{dist}(Y, E_w) > s_g$ for every such choice, with $z = t_1$ and with $z = t_2$.
+The second case, $D_{N_1}(g) > s_g$ and $D_{B_2}(g) > s_g$ with no standard partner, occurs for a generating pair that is not independent (Theorem 9.56.2 and Corollary 9.56.3, part 2). In that case Theorem 9.54.1 puts every choice of $e$, $b$ and normalization into part 3, on both sides. So $\mu + \Delta_z \ge \operatorname{dist}(Y, E_w) > s_g$ for every such choice, with $z = t_1$ and with $z = t_2$.
 
 The main use of the theorem is for the dependent candidates of Section 9.43. In (D-aa) and in (D-33) at $0$, both alternatives of Theorem 9.54.1 fail for a pair $(W, t_2)$, and this pins the frame supremum over $E_W$.
 
@@ -283,7 +283,7 @@ The rest of this paragraph is a heuristic, not a result. The descent from $E_u^{
 2. The translates $W_v$ with $\operatorname{dist}(v, h(K_0)) < \lambda_1$ and $h(N_1(v)) \ne N_2$ (Proposition 9.54.6). More generally, the t-coordinates $W$ of $N_2$ over $B_2$ or over $N_1$ with a frame over $E_W$ that pass the coset test of Corollary 9.54.3, part 2.
 3. Whether $t_2$ is a t-element over $E_W$ for a t-coordinate $W$ of $N_2$ over $B_2$, that is, whether $E_W$ carries a frame (Corollary 9.54.3, part 2). The same over $N_1$ with $t_1$.
 4. Whether $m^* = s_g$ in Proposition 9.54.8 (the paragraph after Proposition 9.42.16).
-5. Whether the doubly gapped case of Corollary 9.54.2 occurs for a generating pair that is not independent.
+5. Whether the doubly gapped case of Corollary 9.54.2 occurs for a generating pair that is not independent. Answered: it occurs (Corollary 9.56.3).
 6. Whether steps of kind (ii), with $\mathrm{Gen}_y(L_{i + 1}) \cap L_i = \emptyset$, occur, and whether (LD) can hold at such a step (Lemma 9.54.9).
 7. A descent statement of this form: if $L_s \subseteq h(E^{ac}(T))$, then $L_s = h(E(V))$ for some $V$, under a condition on $E$ that frames can check (Remark 9.54.10). We know no candidate condition.
 
@@ -305,7 +305,7 @@ The rest of this paragraph is a heuristic, not a result. The descent from $E_u^{
 1. It does not decide (D-aa) or (D-33) at $0$, and it gives no example of either.
 2. It does not find a partner outside $\{t_1, t_2\}$. It excludes the translates $W_v$ with an independent standard complement in (D-33) at $0$, and in (D-aa) when the coset test fails. For the other t-coordinates over $B_2$ or $N_1$ it gives only a coset test, under a frame hypothesis.
 3. It does not prove that $E_W$ carries a frame for a t-coordinate $W$ over $B_2$. So it does not decide the translates $W_v$ with $\operatorname{dist}(v, h(K_0)) < \lambda_1$ and $h(N_1(v)) \ne N_2$.
-4. It does not exclude the doubly gapped case of Corollary 9.54.2 for a pair that is not independent.
+4. It does not exclude the doubly gapped case of Corollary 9.54.2 for a pair that is not independent. Corollary 9.56.3 shows that it occurs.
 5. It does not prove $m^* = s_g$ in Proposition 9.54.8, and it does not show that separated steps without a standard partner fail to exist.
 6. It does not prove T5-HR for $L_s$ through Kuhlmann's theorem. Remark 9.54.10 shows that this route stops at a descent problem.
 

@@ -469,7 +469,7 @@ A positive answer to (a) gives the partner $t_2 - c_n$ at every strict gap $D_{N
 4. Whether the frame supremum $0$ in the last region of the table (III) with $\lambda \in \Gamma$ is attained (Question 9.52.23).
 5. A bound on $m(c)$ along translates, an independent translate, and steps that are balanced for every translate (Question 9.52.24).
 6. The kind of the class in E2, and in E1 at the edge outside the case $\lambda \in \Gamma \setminus p\Gamma$ (Remark 9.52.12, part 3).
-7. Whether $(B'_2, N_2, t_1)$ is a frame in Example 9.52.18, that is, whether $t_1$ is a t-element over $B'_2$.
+7. Whether $(B'_2, N_2, t_1)$ is a frame in Example 9.52.18, that is, whether $t_1$ is a t-element over $B'_2$. Answered: it is a frame, and the loss is exactly $p + 1/2$ (Lemma 9.56.1).
 
 ### Exercises
 
@@ -492,7 +492,7 @@ A positive answer to (a) gives the partner $t_2 - c_n$ at every strict gap $D_{N
 4. It does not decide the last region of the table (III) at $D = 0$ with $\lambda \in \Gamma$. It gives no proof of attainment and no example with $D = 0$ not attained.
 5. It does not decide the cell of (Dom) with $s_g < 0$, $\lambda \notin \Gamma$ and (P) failing.
 6. It gives no gap lemma without the condition (H) and without a loss. Proposition 9.52.17, part 2, is conditional.
-7. It does not check that $(B'_2, N_2, t_1)$ is a frame in Example 9.52.18.
+7. It does not check that $(B'_2, N_2, t_1)$ is a frame in Example 9.52.18. Lemma 9.56.1 checks it.
 
 ### The next step
 
