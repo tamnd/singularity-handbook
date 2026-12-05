@@ -200,7 +200,7 @@ This statement is not in Lean.
 
 So $g'$ is an attained obstruction. Theorem 9.40.8, part 1, gives $D_{B_2}(g) = \chi(g')$, so $\chi(g') = s_g$. Since $\wp(\theta) = g$ is a defect step, Lemma 9.35.6 shows that (Sm) fails. The case of $N_1$ is the same. $\square$
 
-By Proposition 9.38.3, part 3, read for the coordinate $W$, the representative is then in case $(\alpha)$ or in case $(\beta)$. Case $(\alpha)$ gives a partner, as in Proposition 9.38.5. For a general $W$ this partner is $W$ itself, and it lies outside $\{t_1, t_2\}$ when $h(k(x, W))$ is a third field.
+By Proposition 9.38.3, part 3, read for the coordinate $W$, the representative is then in case $(\alpha)$ or in case $(\beta)$. Case $(\alpha)$ gives a partner, as in Proposition 9.38.5. For a general $W$ this partner is $W$ itself, and it lies outside $\{t_1, t_2\}$ when $h(k(x, W))$ is a third field. Corollary 9.43.5, part 1, shows that case $(\alpha)$ does not occur here: every such representative is in case $(\beta)$.
 
 **Proposition 9.42.9 (case $(\beta)$ in an independent frame, or a partner outside $\{t_1, t_2\}$).** Assume the hypotheses of Proposition 9.42.8. Let $W$ be a t-coordinate of $N_2$ over $B_2$ such that the pair $(t_2, W)$ is independent over $h(K_0)$. Then the representative $g'$ of Proposition 9.42.8 in the frame $(B_2, N_2, W)$ is in case $(\beta)$ of Proposition 9.38.3, or $N_2(\theta) = h(k(x, W, \theta'))$ for some $\theta' \in \theta + N_2$. In the second case $z = W$ is a partner in the sense of Theorem 9.28.27. Also $N_2 = h(k(x, t_2, W))$.
 
@@ -248,7 +248,7 @@ and $\nu(v - a') > \lambda_1 > \nu(t_1 - a)$. By the strict triangle inequality,
 
 The sign in part 3 matters. The element $W_v - a' - a$ is $(t_1 - a - 2a') - (v - a')$. For $p \ne 2$ its value need not be $\nu(t_1 - a)$ (Exercise 3).
 
-So, in (D-aa), a step with no partner at all needs case $(\beta)$ in the frame of $W_v$ for every $v \in h(K_0)$ (as in Proposition 9.40.12, part 4) and for every $v \in B_2$ with $\operatorname{dist}(v, h(K_0)) > \lambda_1$. When $v \notin h(K_0)$, the field $h(k(x, t_1 - v))$ is in general a third field, different from $N_1$ and $B_2$. Case $(\alpha)$ at such a $v$ would give a partner outside $\{t_1, t_2\}$. In the frame of $W_v$, case $(\beta)$ says that $[a_0 + a_1v + uv^p]_{B_2}$ is ramified with the largest value exactly $p(\delta_1 + \nu(t_1 - v))$. We do not know whether case $(\alpha)$ can be reached by a choice of $v$.
+So, in (D-aa), a step with no partner at all needs case $(\beta)$ in the frame of $W_v$ for every $v \in h(K_0)$ (as in Proposition 9.40.12, part 4) and for every $v \in B_2$ with $\operatorname{dist}(v, h(K_0)) > \lambda_1$. When $v \notin h(K_0)$, the field $h(k(x, t_1 - v))$ is in general a third field, different from $N_1$ and $B_2$. Case $(\alpha)$ at such a $v$ would give a partner outside $\{t_1, t_2\}$. In the frame of $W_v$, case $(\beta)$ says that $[a_0 + a_1v + uv^p]_{B_2}$ is ramified with the largest value exactly $p(\delta_1 + \nu(t_1 - v))$. Case $(\alpha)$ cannot be reached by a choice of $v$: by Corollary 9.43.5, part 1, every $W_v$ with $v \in B_2$ is in case $(\beta)$ in (D-aa).
 
 The same holds in (D-33) at the value $0$.
 
@@ -260,7 +260,7 @@ This statement is not in Lean.
 
 *Proof.* By Lemma 9.42.10, part 2, the translation keeps $\vartheta$, $\delta$, $\chi$ and $\xi$, so the representative stays in case (iii). Since the step is a defect step, Lemma 9.35.5, part 3, shows that (Sm) fails. Proposition 9.38.3, part 3, read for $W_v$, gives case $(\alpha)$ or $(\beta)$. By Lemma 9.42.10, part 3, the pair $(t_2, W_v)$ is independent over $h(K_0)$. In case $(\alpha)$ the proof of Proposition 9.42.9 applies word for word and gives the partner $W_v$. $\square$
 
-So in (D-33) at $0$, too, a step with no partner at all needs case $(\beta)$ at every independent $W_v$. Whether such a step exists is open.
+So in (D-33) at $0$, too, a step with no partner at all needs case $(\beta)$ at every independent $W_v$. By Corollary 9.43.5, part 2, case $(\beta)$ holds there at every $W_v$, and Proposition 9.43.14 shows that no independent $W_v$ is a partner. Whether such a step exists is open.
 
 Next we explain why simple candidates for (D-aa) fail. Here we use Setting H: $t_1, t_2$ lie in the Hahn field $H = k((x^\Gamma))$, and every element of a field between $K_0$ and $H$ has a support in $\Gamma$.
 
@@ -498,7 +498,7 @@ In Example 9.28.40 the pair $(t_1, t'_2)$ with $t'_2 = t_1 + t_2$ is not indepen
 
 **Remark 9.42.26 (what remains for the Lean statement).** The open content of `GeneratorStepSecondLevel` splits as follows.
 
-- (L1) The balanced case for an independent generating pair, in every degree. Its cells are those of Proposition 9.40.16, part 3. Within it, (D-aa) and (D-33) at $s_g = 0$, for representatives of the form $a_0 + a_1W + uW^p$ under (SHI), defeat both standard partners (Propositions 9.40.12, part 1, and 9.42.7, part 1). They need a partner outside $\{t_1, t_2\}$, with the candidates $t_1 - v$ (Proposition 9.42.9), or they would refute the statement. Above degree $p$ the cells of termination and (Dom) of Part E remain.
+- (L1) The balanced case for an independent generating pair, in every degree. Its cells are those of Proposition 9.40.16, part 3. Within it, (D-aa) and (D-33) at $s_g = 0$, for representatives of the form $a_0 + a_1W + uW^p$ under (SHI), defeat both standard partners (Propositions 9.40.12, part 1, and 9.42.7, part 1). They need a partner outside $\{t_1, t_2\}$, with the candidates $t_1 - v$ (Proposition 9.42.9), or they would refute the statement. Section 9.43 closes case $(\alpha)$ there (Corollary 9.43.5) and tests the candidates with an independent standard complement (Corollary 9.43.9 and Proposition 9.43.14). Above degree $p$ the cells of termination and (Dom) of Part E remain.
 - (L2) The dependent case. Either every $N_2$ under the Lean hypotheses has an independent generating pair, and then Proposition 9.42.24 reduces (L2) to (L1), or a gap lemma without (H) is needed. Both are open.
 - (L3) Setting H is not a Lean hypothesis. It is used only in the analysis inside (Bal): Theorem 9.36.4, Propositions 9.38.2 and 9.38.3, Corollary 9.28.30, and Propositions 9.42.7, 9.42.8, 9.42.9, 9.42.15 and 9.42.16, Lemma 9.42.12 and Corollaries 9.42.11 and 9.42.13. It is not used by Theorem 9.40.3, by Proposition 9.42.1, Corollary 9.42.2, Theorem 9.42.4, Proposition 9.42.6, Lemma 9.42.14, Propositions 9.42.17, 9.42.19, 9.42.23 and 9.42.24, Lemma 9.42.22, or by the equivalence of (a), (b) and (c) in Theorem 9.28.27. Lemma 9.42.14 needs only a henselian field $L \supseteq K_0$ with the value group $\Gamma$ and the residue field $k$. So (L1) splits into a part that needs a Hahn embedding, or a replacement, and a part that does not.
 - (L4) Formalization. These inputs are not in Lean: Lemmas 9.28.1, 9.28.2, 9.28.39 and 9.28.42, Propositions 9.28.44 and 9.28.45, Lemma 9.32.2, Theorem 9.40.3, Lemma 9.40.5, and Proposition 4.5.12, whose proof uses a Hahn embedding. Proposition 9.32.3 is not in Lean except the first claim of its part 3, $D_B(W') = \mu'$ for a t-coordinate with $\mu' < 0$, which is `Singularity.T5FrameSuprema.isLUB_frameSup_of_isFrame` (tamnd/singularity-lean#994). The special case $\eta^p \in B$ of Lemma 9.40.1, part 1, is in Lean (Lemma 9.38.1, part 2). The implication (a) $\Rightarrow$ (b) of Theorem 9.28.27 is in Lean as `Singularity.T5FrobeniusReduction.isHenselizationIn_sup_of_isHenselizationIn` (tamnd/singularity-lean#967). Proposition 9.42.1 is a short consequence of Proposition 9.32.3 and Lemma 9.40.5. Its case $\mu' < 0$ is already in Lean through #994, and the cases $\mu' \ge 0$ need Proposition 9.32.3, parts 1 and 2, and Lemma 9.40.5.
@@ -515,14 +515,14 @@ We now say plainly what the results mean for the widened question, the form (b) 
 
 Before this section, the balanced case at degree at most $p$ had two configurations. In (D-aa) it was known that both standard partners fail. In (D-33) at $s_g = 0$ a t-coordinate of the distance $0$ was not excluded. Now both configurations defeat both standard partners (Propositions 9.40.12 and 9.42.7). In both, the failure is a property of the class: it holds in every frame over $B_2$ or $N_1$ with a representative of the form $a_0 + a_1W + uW^p$ (Propositions 9.42.7, part 4, and 9.42.8).
 
-So in these configurations the widened question can hold only through a partner $z$ outside $\{t_1, t_2\}$, with $h(k(x, z))$ different from $N_1$ and $B_2$. The natural candidates are $z = t_1 - v$ with $v \in B_2$ (Proposition 9.42.9 and Lemma 9.42.10). Such a $z$ is a partner when the representative in its frame is in case $(\alpha)$. If a step lies in one of these configurations and is in case $(\beta)$ for every candidate, we know no partner at all. Such a step, if it exists, would be a counterexample to the widened question in its present form. We know neither such a step nor a proof that it does not exist.
+So in these configurations the widened question can hold only through a partner $z$ outside $\{t_1, t_2\}$, with $h(k(x, z))$ different from $N_1$ and $B_2$. The natural candidates are $z = t_1 - v$ with $v \in B_2$ (Proposition 9.42.9 and Lemma 9.42.10). Such a $z$ is a partner when the representative in its frame is in case $(\alpha)$. Section 9.43 shows that this case does not occur in these configurations (Corollary 9.43.5). If a step lies in one of these configurations and is in case $(\beta)$ for every candidate, we know no partner at all. Such a step, if it exists, would be a counterexample to the widened question in its present form. We know neither such a step nor a proof that it does not exist.
 
 The numbers give no obstruction either way. In (D-aa) the coset test fails for both standard frames, as it must. A partner $t_1 - v$ is not seen by the coset test, because its frame has the base $h(k(x, t_1 - v))$ and not $N_1$ or $B_2$.
 
 ### What stays open
 
-1. The configuration (D-aa): whether it is empty, an example, or a partner $t_1 - v$ (Propositions 9.42.8 and 9.42.9, Lemma 9.42.10). For separated steps, whether some $c \in N_1 \cap B_2$ reaches $m(c) \ge s_g$ (Proposition 9.42.16).
-2. The configuration (D-33) at $s_g = 0$: whether it is empty, or whether case $(\alpha)$ holds at some $t_1 - v$ (Proposition 9.42.7, Corollary 9.42.11).
+1. The configuration (D-aa): whether it is empty, an example, or a partner $t_1 - v$ (Propositions 9.42.8 and 9.42.9, Lemma 9.42.10). Case $(\alpha)$ does not occur there (Corollary 9.43.5), and the partners outside $\{t_1, t_2\}$ are Question 9.43.12. For separated steps, whether some $c \in N_1 \cap B_2$ reaches $m(c) \ge s_g$ (Proposition 9.42.16).
+2. The configuration (D-33) at $s_g = 0$: whether it is empty, or whether it has a partner outside $\{t_1, t_2\}$ (Proposition 9.42.7, Corollary 9.42.11). Case $(\alpha)$ does not hold at any $t_1 - v$ (Corollary 9.43.5), and the remaining partners are Question 9.43.17.
 3. The termination of peeling with an error, the condition $(A_L)$ after peeling, and the region (c) of Theorem 9.36.13 and (Dom) when $\rho < s_g$ (Proposition 9.42.17).
 4. The boundary $\rho = \chi$ in (Bal): whether $s_g = D_B = \chi$ with $(A_L)$ failing occurs (Remark 9.42.20).
 5. The last region of the table (III) with $D_B = 0$: whether $\lambda \in \Gamma$ is sufficient for a t-coordinate (Remark 9.42.5).
@@ -544,7 +544,7 @@ The numbers give no obstruction either way. In (D-aa) the coset test fails for b
 ### What this section does not prove
 
 1. It does not decide (Bal). In particular it does not decide (D-aa), or (D-33) at $s_g = 0$.
-2. It does not find a partner outside $\{t_1, t_2\}$. It does not show that case $(\alpha)$ holds at some $t_1 - v$.
+2. It does not find a partner outside $\{t_1, t_2\}$. It does not show that case $(\alpha)$ holds at some $t_1 - v$. Section 9.43 shows that it does not (Corollary 9.43.5).
 3. It does not prove that peeling with an error ends, and it does not decide region (c) or the boundary $\rho = \chi$ in (Bal).
 4. It does not decide whether $\lambda \in \Gamma$ suffices in the last region of the table (III).
 5. It does not show that every $N_2$ under the Lean hypotheses has an independent generating pair.
@@ -552,7 +552,7 @@ The numbers give no obstruction either way. In (D-aa) the coset test fails for b
 
 ### The next step
 
-Two lines continue from here. The first is the family of frames of the coordinates $t_1 - v$. A proof that case $(\alpha)$ holds at some $v$ would give a partner outside $\{t_1, t_2\}$ in (D-aa) and in (D-33) at $0$. The second line is a search for a step that is in case $(\beta)$ at every $v$. Such a step must be a defect class with a cancellation of all terms of negative value outside $p\Gamma$ (Corollary 9.42.13), and for a separated step it needs a splitting supremum that is not attained (Proposition 9.42.16). For the Lean statement, the next step is the existence of an independent generating pair of $N_2$.
+Two lines continue from here. The first is the family of frames of the coordinates $t_1 - v$. A proof that case $(\alpha)$ holds at some $v$ would give a partner outside $\{t_1, t_2\}$ in (D-aa) and in (D-33) at $0$. Section 9.43 shows that case $(\alpha)$ holds at no $v$ (Corollary 9.43.5), so this line is closed. The second line is a search for a step that is in case $(\beta)$ at every $v$. Such a step must be a defect class with a cancellation of all terms of negative value outside $p\Gamma$ (Corollary 9.42.13), and for a separated step it needs a splitting supremum that is not attained (Proposition 9.42.16). For the Lean statement, the next step is the existence of an independent generating pair of $N_2$.
 
 ### Status
 
