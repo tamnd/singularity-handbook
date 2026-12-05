@@ -14,6 +14,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ### Changed
 
+- Volume 9, Chapter 14, Section 14.14 (The test valuations of K3): the Lean lines of Definition 14.14.3, Lemma 14.14.6, Theorem 14.14.7, Corollary 14.14.8, Lemma 14.14.9, Definition 14.14.17 and Proposition 14.14.18 now give the declarations of `Singularity/Valuation/T0TestValuations.lean` and what is not in Lean. The lists What this section does not prove and Status, and the good first targets for Lean, follow. Section 14.9: the Lean line of Definition 14.9.8 names `Singularity.T0TestValuations.KernelThreeA` and `Singularity.T0TestValuations.KernelThreeB`.
 - Volume 9, Section 9.62: open item 7 and the paragraph after Proposition 9.62.6 point to Proposition 9.73.8.
 - Volume 9, Sections 9.66 and 9.55: the question whether the failure of the exchange property can occur on (O1-bi, cont) points to Corollary 9.73.6.
 - Volume 9, Section 9.46: open items 2 and 3 record (CT$_h$), (CT$_{bi}$) and the split of (N2-cont).

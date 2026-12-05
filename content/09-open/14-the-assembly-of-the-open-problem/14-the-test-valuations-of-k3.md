@@ -51,7 +51,7 @@ Lean: not in Lean in this form. Compare `Singularity.T2RationalSubfield.monomial
 
 Status: a definition of this section.
 
-Lean: not in Lean.
+Lean: `Singularity.T0TestValuations.IsStepWithFullGroup k V E t`, with the condition $\Gamma_E = \Gamma$ as `Singularity.T0TestValuations.HasFullValueGroup V E`, in tamnd/singularity-lean. The condition $F \subseteq h(E(t))$ is read inside the algebraic closure of $F$ for some extension of $\nu$, as in `Singularity.T0KernelThreeStep.IsOneStepOverDimThree`. The structure does not ask that $(F, \nu) \in \mathcal{K}_3(k)$; each result asks for the parts of this condition that it uses. The claim after the definition that $F/E$ is immediate is `Singularity.T0TestValuations.isImmediateWithin_univ_of_hasFullValueGroup`, for a residue field $k$, and the claim that each witness is a step with the full group is `Singularity.T0TestValuations.exists_isStepWithFullGroup_of_isOneStepOverDimThree`.
 
 So a step with the full group has property 2 of Definition 14.9.3, and the conclusion of Lemma 14.9.4, part 2, on the value group. By Lemma 14.9.4, part 2, each witness is a step with the full group. Since $\kappa_\nu = k$, the residue field of $E$ is also $k$, and $F/E$ is immediate.
 
@@ -90,7 +90,7 @@ So the obstruction recorded in Examples 14.9.20 and 14.9.22 does not apply to th
 
 Status: elementary.
 
-Lean: not in Lean.
+Lean: `Singularity.T0TestValuations.exists_valuation_sub_lt` in tamnd/singularity-lean, with the multiplicative valuation: for each $e_0 \in E$ there is $e \in E$ with $v(t - e) < v(t - e_0)$. It uses only $\Gamma_E = \Gamma$, the residue field $k$ and $t \notin E$. The form with $k$ algebraically closed and residue transcendence degree 0 is `Singularity.T0TestValuations.exists_valuation_sub_lt_of_residueTrdeg`.
 
 *Proof.* Since $t \notin E$, each element of $\nu(t - E)$ is finite. Let $\gamma = \nu(t - e_0)$ with $e_0 \in E$. Since $\gamma \in \Gamma = \Gamma_E$, there is $d \in E$ with $\nu(d) = \gamma$. Then $\nu((t - e_0)/d) = 0$, and its residue $c$ lies in $\kappa_\nu = k \subseteq E$, with $c \ne 0$. So $\nu((t - e_0)/d - c) > 0$, and $\nu(t - (e_0 + cd)) > \gamma$ with $e_0 + cd \in E$. $\square$
 
@@ -101,7 +101,7 @@ Lean: not in Lean.
 
 Status: proved here, given Lemmas 3.58.4 and 3.58.5 and Theorem 4.2.6 ([Kap42, Theorem 3]).
 
-Lean: not in Lean.
+Lean: in tamnd/singularity-lean, the first claim is `Singularity.T0TestValuations.xor_hasTranscendental_isAlgebraic`. Part 1 is `Singularity.T0TestValuations.isStepOverSubfield_of_hasTranscendentalApproximationType` and `Singularity.T0TestValuations.isOneStepOverDimThree_of_hasTranscendentalApproximationType`. In part 2, the claim that $(E, t)$ is not a witness is `Singularity.T0TestValuations.not_isStepOverSubfield_of_isAlgebraic`, and the last claim is `Singularity.T0TestValuations.not_isAlgebraicallyMaximalIn_henselization`, for each extension of $\nu$ to an algebraically closed field algebraic over $F$. The Lean proof does not use Theorem 4.2.6. It uses the other direction of the theory of Kaplansky (`Singularity.eventually_valuation_eval_eq_of_isAlgebraicallyMaximalIn`) and Lemma 3.58.5, part 2. For a point of the closure it uses a Lipschitz bound for polynomials in place of the Taylor formula (`Singularity.T0TestValuations.hasTranscendentalApproximationType_of_isApproximatedBy`). The claim of part 2 on the pseudo Cauchy sequences in $E$ is not in Lean.
 
 *Proof.* By Lemma 14.14.6 the set $\nu(t - E)$ has no largest element. So by Definition 3.58.2 the approximation type of $t$ over $E$ is transcendental or algebraic, and not both.
 
@@ -121,7 +121,7 @@ A henselian field that is defectless has no proper immediate algebraic extension
 
 Status: proved here, given Theorem 14.14.7 and Lemma 14.9.4, part 2. The claim of local uniformization in part 2 has the status of Lemma 14.9.4.
 
-Lean: not in Lean. The class $\mathcal{D}_3$ is `Singularity.T0KernelThreeStep.IsOneStepOverDimThree`, and Lemma 14.9.4, part 3, with Theorem 3.48.7 as a hypothesis, is `Singularity.T0KernelThreeStep.localUniformizationNotCompleteCellOneStep_of_propertyM`, both in tamnd/singularity-lean.
+Lean: in tamnd/singularity-lean, part 1 is `Singularity.T0TestValuations.isOneStepOverDimThree_iff`, for a function field $F$ and a valuation of rank one. Part 2 is `Singularity.T0TestValuations.isOneStepOverDimThree_of_isAlgebraicallyMaximalIn`, and its claim of local uniformization is `Singularity.T0TestValuations.hasLocalUniformization_of_isAlgebraicallyMaximalIn`, with Theorem 3.48.7 as the hypothesis `Singularity.T0KernelThreeStep.PropertyMTrdegThreeSubfield`. Part 3 is `Singularity.T0TestValuations.isAlgebraic_and_not_isAlgebraicallyMaximalIn_of_not_isOneStepOverDimThree`. In parts 2 and 3, $E^h$ is the henselization of $E$ inside an algebraically closed field algebraic over $F$, for an extension of $\nu$. Part 2 asks for one such extension, and part 3 holds for each of them. The class $\mathcal{D}_3$ is `Singularity.T0KernelThreeStep.IsOneStepOverDimThree`.
 
 *Proof.* (1) Let $(E, t)$ be a witness. By Lemma 14.9.4, part 2, it is a step with the full group. If $t$ is a limit of a pCs of transcendental type, Lemma 3.58.4, part 1, makes the type transcendental. If $t \in \bar E$, the proof of Theorem 14.14.7, part 2, shows that the type is transcendental. The converse is Theorem 14.14.7, part 1. (2) and (3) follow from Theorem 14.14.7, part 2, and the remark after it, with Lemma 14.9.4 for local uniformization. $\square$
 
@@ -137,7 +137,7 @@ is an automorphism of $H_G$ over $k$ with $\nu \circ \sigma_\chi = \nu$. It exte
 
 Status: proved here, given [EP, Theorem 3.2.15]. The automorphisms $\sigma_\chi$ are classical.
 
-Lean: not in Lean.
+Lean: `Singularity.T0TestValuations.HahnTwist.twist` in tamnd/singularity-lean, for a linearly ordered abelian group $G$ and an additive character $\chi$ of $G$ with values in $k$. `Singularity.T0TestValuations.HahnTwist.addVal_twist` gives $\nu \circ \sigma_\chi = \nu$, and `Singularity.T0TestValuations.HahnTwist.twist_eq_self` gives the claim on $H_{G_1}$. The extension of $\sigma_\chi$ to $\Omega$ by [EP, Theorem 3.2.15] is not in Lean.
 
 *Proof.* The map $\sigma_\chi$ keeps the support, so it is well defined, it is additive, and it keeps $\nu$. For two series, the coefficient of $u^g$ in the product is $\sum_{g' + g'' = g}c_{g'}c'_{g''}$, a finite sum. Since $\chi(g') \chi(g'') = \chi(g)$, $\sigma_\chi$ is multiplicative. Its inverse is $\sigma_{\chi^{-1}}$. It fixes $k$, and it fixes each series with support in $G_1$ if $\chi(G_1) = 1$. The automorphism $\sigma_\chi$ extends to an automorphism $\sigma'$ of the algebraic closure $\Omega$. Then $\bar\nu \circ \sigma'$ is an extension of $\nu \circ \sigma_\chi = \nu$ to $\Omega$. Two extensions of $\nu$ to the normal extension $\Omega$ of $H_G$ are conjugate [EP, Theorem 3.2.15]: there is an automorphism $\tau$ of $\Omega$ over $H_G$ with $\bar\nu \circ \sigma' = \bar\nu \circ \tau$. Put $\tilde\sigma = \sigma' \circ \tau^{-1}$. It extends $\sigma_\chi$, and $\bar\nu(\tilde\sigma(x)) = \bar\nu(\sigma'(\tau^{-1}x)) = \bar\nu(\tau\tau^{-1}x) = \bar\nu(x)$. $\square$
 
@@ -250,7 +250,7 @@ Status: a remark. Statements 1 and 2 are not proved in the handbook. Section 14.
 
 Status: each of the six statements is open for each prime $p$.
 
-Lean: not in Lean.
+Lean: in tamnd/singularity-lean, K3.a and K3.b of Definition 14.9.8 are `Singularity.T0TestValuations.KernelThreeA p` and `Singularity.T0TestValuations.KernelThreeB p`, and statements 1 to 3 are `KernelThreeAWild`, `KernelThreeANoFull`, `KernelThreeBWild` and `KernelThreeBNoFull` in the same namespace. They are open, and they are not axioms. They are stated for all algebraically closed fields of characteristic $p$, not for one field $k$. Statements 4 and 5 are not in Lean, because the class $\mathcal{T}_5$ is not in Lean.
 
 The letter w stands for wild. By Corollary 14.14.8, part 3, in the class of K3.a$^{\mathrm{w}}$, K3.b$^{\mathrm{w}}$ or K3.c$^{\mathrm{w}}$ each step with the full group has the algebraic approximation type, and the henselization of its first entry carries a defect. The letters nf stand for no full group.
 
@@ -258,7 +258,7 @@ The letter w stands for wild. By Corollary 14.14.8, part 3, in the class of K3.a
 
 Status: elementary, given Lemma 14.9.4, part 2. The last claim has the status of Theorem 14.9.9.
 
-Lean: not in Lean.
+Lean: `Singularity.T0TestValuations.kernelThreeA_iff` and `Singularity.T0TestValuations.kernelThreeB_iff` in tamnd/singularity-lean, for $x = \mathrm{a}$ and $x = \mathrm{b}$ and for all fields of characteristic $p$ together. The case $x = \mathrm{c}$ and the last claim, which needs Theorem 14.9.9, are not in Lean.
 
 *Proof.* By Lemma 14.9.4, part 2, a witness is a step with the full group. So a pair with no step with the full group is not in $\mathcal{D}_3$. Hence the class of K3.$x$ is the disjoint union of the class of K3.$x^{\mathrm{w}}$ and the class of K3.$x^{\mathrm{nf}}$. A statement of local uniformization on a union of two classes holds if and only if it holds on each class. The last claim is Theorem 14.9.9. $\square$
 
@@ -323,7 +323,7 @@ Lean: not in Lean.
 - It does not answer Question 14.14.15, and it does not prove either statement of Remark 14.14.16. Section 14.15 studies statement 2, and it does not prove it either.
 - It does not show that the class of K3.a$^{\mathrm{w}}$, K3.a$^{\mathrm{nf}}$, K3.b$^{\mathrm{w}}$, K3.b$^{\mathrm{nf}}$, K3.c$^{\mathrm{w}}$ or K3.c$^{\mathrm{nf}}$ is not empty.
 - It does not show that each pair of K3 with a tame value group has the union base inside $h(F)$. It shows this for the test valuations only.
-- Nothing in this section is in Lean.
+- In Lean, Definition 14.14.3, Lemma 14.14.6, Theorem 14.14.7 without the claim on the pseudo Cauchy sequences, Corollary 14.14.8, Lemma 14.14.9 on $H_G$, and Definition 14.14.17 and Proposition 14.14.18 for K3.a and K3.b are in `Singularity/Valuation/T0TestValuations.lean`. The other results of this section are not in Lean.
 
 ### Status
 
@@ -335,9 +335,9 @@ Lean: not in Lean.
 - Theorem 14.14.13: proved here, given the results above and Theorem 4.2.11. The claim M($E_n$) has the status of Theorem 3.48.7.
 - Proposition 14.14.19: proved here, given Corollary 14.14.8.
 - Definitions 14.14.3, 14.14.14 and 14.14.17: definitions. Question 14.14.15 and the six statements of Definition 14.14.17: open.
-- No outside reading. Nothing is in Lean.
+- No outside reading. The Lean status of each result is in its Lean line.
 
-Good first targets for Lean are these. (a) Lemma 14.14.6 for a valuation subring of rank one: an immediate extension with residue field $k$ gives $\nu(t - E)$ with no largest element. (b) The counting step of Proposition 14.14.11 in abstract form: if $D + 1$ automorphisms of $\Omega$ fix $E_0$, keep $\bar\nu$, and move $y$ to pairwise points at distance at most $\gamma$, then each $a$ of degree $D$ over $E_0$ has $\bar\nu(a - y) \le \gamma$. (c) Lemma 14.14.2, next to `Singularity.T2RationalSubfield.monomial_mem_of_isSupport`. (d) Corollary 14.14.8, part 1, on top of `Singularity.T0KernelThreeStep.IsOneStepOverDimThree` and `Singularity.T0KernelThreeStep.isImmediateWithin_univ`.
+Good first targets for Lean are these. (a) The counting step of Proposition 14.14.11 in abstract form: if $D + 1$ automorphisms of $\Omega$ fix $E_0$, keep $\bar\nu$, and move $y$ to pairwise points at distance at most $\gamma$, then each $a$ of degree $D$ over $E_0$ has $\bar\nu(a - y) \le \gamma$. (b) Lemma 14.14.2, next to `Singularity.T2RationalSubfield.monomial_mem_of_isSupport`. (c) The claim of Theorem 14.14.7, part 2, on the pseudo Cauchy sequences in $E$. (d) The extension of $\sigma_\chi$ in Lemma 14.14.9 to $\Omega$.
 
 ### Notes and references
 
