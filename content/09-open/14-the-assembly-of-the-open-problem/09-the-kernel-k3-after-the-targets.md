@@ -61,7 +61,7 @@ We call $(E, t)$ a *witness*. The case $F = E(t)$ is allowed. Then property 2 ho
 
 Status: a definition of this section.
 
-Lean: this definition is not in Lean.
+Lean: `Singularity.T0KernelThreeStep.IsStepOverSubfield V E t` is the witness of one step (a transcendental $t$ that is a limit of a pCs of transcendental type indexed by $\mathbb{N}$, or lies in the closure of $E$). The class $\mathcal{D}_3$ is `Singularity.T0KernelThreeStep.IsOneStepOverDimThree k V` (tamnd/singularity-lean#1106).
 
 **Lemma 14.9.4 (the glue lemma for one step over dimension three).** Let $(F, \nu)$ be in the class $\mathcal{D}_3$, with a witness $(E, t)$.
 
@@ -71,7 +71,7 @@ Lean: this definition is not in Lean.
 
 Status: a result of this project, with the cited input [CP19, Theorem 1.1] and [CJS20, Corollary 0.4] through Theorem 3.48.7. It puts together Theorem 3.48.7, Proposition 3.59.25 (which rests on Theorem 3.58.7 and Lemma 3.45.8) and Lemma 3.45.6. These are results of this project. They are not yet in a journal, and they have had no outside reading. The combination is new in this text. We did not search the literature for these cases of local uniformization, and we do not claim that they are new.
 
-Lean: not in Lean as one statement. Theorem 3.48.7 is not in Lean. The other steps are on main. Theorem 3.58.7 for an intermediate field is `Singularity.T9Tower.hasPropertyM_adjoin_insert` and `Singularity.T9Subfield.hasPropertyM_adjoin`, for a pCs indexed by $\mathbb{N}$. The dense step is `Singularity.CompletionPrinciple.hasPropertyM_of_transcendental` (Proposition 3.45.10 for one variable). Lemma 3.45.8 with Lemma 3.45.6, in rank one, is `Singularity.T9Tower.hasPropertyM_of_le_henselization`. Lemma 3.45.6 is `Singularity.hasLocalUniformization_of_hasPropertyM`. So the Lean form of part 1 is a composite of declarations on main with M($E$) as a named hypothesis (Exercise 3).
+Lean: parts 1 and 2 are `Singularity.T0KernelThreeStep.hasPropertyM_and_hasLocalUniformization` and `Singularity.T0KernelThreeStep.isImmediateWithin_univ`, proved with M($E$) as the explicit hypothesis `hM` (tamnd/singularity-lean#1106). Theorem 3.48.7 is not in Lean. The proof composes `Singularity.T9Tower.hasPropertyM_adjoin_insert`, `Singularity.CompletionPrinciple.hasPropertyM_of_transcendental` (the dense step), `Singularity.T9Tower.hasPropertyM_of_le_henselization` and `Singularity.hasLocalUniformization_of_hasPropertyM`. The corollary on value groups and residue fields in part 2 is not in Lean; only the statement that the extension is immediate is.
 
 *Proof.* (1) The pair $(E, \nu|_E)$ is a valued function field over $k$ by Definition 3.45.1, part 3, and $\operatorname{trdeg}_k E = 3$. Theorem 3.48.7 allows each rank, so it gives M($E$). Now apply Proposition 3.59.25 with $L = E$ and $y = t$. Its hypotheses hold: $(F, \nu)$ is a valued function field of rank one, $k \subseteq E \subseteq F$, M($E$) holds, $t$ is a limit of a pCs in $E$ of transcendental type or is transcendental over $E$ and lies in the closure of $E$, and $F \subseteq h(E(t))$, which is a henselization of $E(t)$. So M($F$) holds. Lemma 3.45.6 gives local uniformization.
 
@@ -130,7 +130,7 @@ Lean: not in Lean.
 
 Status: each of K3.a, K3.b and K3.c is open for each prime $p$. We know no pair for which one of them fails. Examples 14.9.20 and 14.9.22 give pairs of parts 1 and 2 for which we do not know whether they are in $\mathcal{D}_3$. For K3.c we know no pair at all: no valuation is known to lie in part 3, so we do not know whether the class of K3.c is empty. Section 14.14 splits each of the three statements into a defect half and a half with no step with the full group (Proposition 14.14.18).
 
-Lean: not in Lean. The class $\mathcal{D}_3$ has no Lean definition yet.
+Lean: not in Lean. The class $\mathcal{D}_3$ is `Singularity.T0KernelThreeStep.IsOneStepOverDimThree k V`, and K3 on $\mathcal{D}_3$ is `Singularity.T0KernelThreeStep.localUniformizationNotCompleteCellOneStep_of_propertyM`, proved with Theorem 3.48.7 as a named hypothesis (tamnd/singularity-lean#1106). The statements K3.a, K3.b and K3.c, on the pairs outside $\mathcal{D}_3$, have no Lean form yet.
 
 The following table lists the sub-cases. Sub-cases 1.D, 2.D, 3.D and 3.T are covered. The other three are open.
 
