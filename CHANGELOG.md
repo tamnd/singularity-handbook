@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Chapter 11 (The proof of Target T7): Section 11.41 (The root of each base element and split fields), on Problem 11.36.10. Theorem 11.41.1 shows that in $p$-degree two the supremum $\delta = \sup_f|d\theta + f\,dy|$ equals the distance $\rho$ of the root to the base, so Corollary 11.41.2 gives $D(\mathbb{F}_c(s_0^{1/p})) = \mathbb{Z}[1/p]$ for each $s_0$ and answers the weaker question of Problem 11.36.10 and the general question of Problem 11.27.13 positively, given the claims. Proposition 11.41.10 shows that the equality $d_L(u) = \rho$ fails for some generators, and Proposition 11.41.9 decides it for each generator. Lemma 11.41.5 bounds the distance to all $p$-th powers of $\mathbb{F}_c$ through Lemma 6.10.11, and Theorem 11.41.6 gives a normal form for a step over a split field with a corrector. So each field has a generator in the T-class or the X-class (Corollary 11.41.7), fields after two base steps are split, fields after three base steps have rational distances, and the towers $\mathbb{F}_c(t^{1/p^n})$ and $\mathbb{F}_c(x^{1/p^n})$ stay split (Corollary 11.41.8). Corollary 11.41.11 gives Target T7 at these fields over the field of Corollary 6.10.17, given the claims, and Example 11.41.12 decides the element $t + t^2/x$. Problem 11.41.14 states what stays open. The section has two worked examples and six exercises; the solutions are in the solutions section of Chapter 11. Sections 11.9 and 11.10 and the chapter introduction list Section 11.41.
+
 ## [0.14.16] - 2026-12-06
 
 ### Added
