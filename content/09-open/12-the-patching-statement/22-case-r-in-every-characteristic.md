@@ -73,7 +73,7 @@ If $R > \tfrac{15}{2}$, then all of the following hold:
 
 In particular $R \le \tfrac{15}{2}$ when $p \nmid v(y)$. If $v$ is the monomial valuation with weights $(a, b, c)$ on $(y, w, z)$, then $R \le 6$.
 
-Lean: none.
+Lean: `Singularity.T8KernelOneRatio.ratio_bound` (parts 1 to 3) and `Singularity.T8KernelOneRatio.not_ratio_gt_of_not_dvd` (the sentence that begins with "In particular") in `Singularity/Valuation/T8KernelOneRatio.lean` (tamnd/singularity-lean#1144). They hold for an additive valuation with values in $\mathbb{Z} \cup \{\infty\}$, a prime $p \ge 5$ and $v(y) \ge 0$, with $R > \tfrac{15}{2}$ in the form $15 v(y) < 2 v(f_0)$ and $15 v(y) < 10 v(w)$. The last sentence is `Singularity.T8KernelOneRatio.min_vf_le_six_mul` in the form $\min(\operatorname{vf}, 5 b) \le 6 a$ on the weights. That $v(f_0) = \operatorname{vf}$ for a monomial valuation is not in Lean.
 
 Status: proved here.
 
@@ -89,7 +89,7 @@ So a center can have $R_c > \tfrac{15}{2}$ only if its valuation has high contac
 
 **Corollary 12.22.5 (K1 from a finishing sequence).** Let $k$ be a perfect field of characteristic $p \ge 7$. Assume that there is a finishing sequence over $k$ in which every component $c$ of every center has $R_c \le \tfrac{15}{2}$. By Theorem 12.22.4 the last condition holds for each $c$ for which one of the conditions (1) to (3) there fails, for example when $p \nmid v_c(y)$. Then K1 holds in the strong form for $(\mathbb{A}^4_k, (F, x^a y^b))$ for all $a \ge 1$ and $b \ge 8$.
 
-Lean: none.
+Lean: part, the numbers of Remark (2) only: `Singularity.T8KernelOneRatio.not_seven_order` in `Singularity/Valuation/T8KernelOneRatio.lean` (tamnd/singularity-lean#1144) says that $v(H) = 14$ and $v(y) = 2$ give $7 v(y) > v(H)$ false and $8 v(y) > v(H)$ true. The corollary is not in Lean.
 
 Status: proved here, given Theorem 12.16.27.
 
@@ -112,7 +112,7 @@ $$A_2 = z^{p-6} + (z w_2^2 - y_1^3)^2, \qquad B_2 = z^4 w_2^5,$$
 with $E_2 = \{z = 0\}$, $Y = \{y_1 = 0\}$ and $W = \{w_2 = 0\}$. The strict transform of $\Gamma_0$ passes through $P_W$.
 4. Blow up $\ell_2$. Over 0, the set $V(A_3, B_3)$ is the union of the strict transform $C'$ of $C$ and a curve $\ell_3 \subseteq E_3$. They meet in one point $Q = C' \cap E_3$. Along $\ell_3$, $(\operatorname{ord} A, \operatorname{ord} B) = (2, 3)$, $v(y) = 2$ and $v(H) = 14$.
 
-Lean: none.
+Lean: part 3, the formulas for $A_2$ and $B_2$ only: `Singularity.T8KernelOneCharts.chart_PW` in `Singularity/Valuation/T8KernelOneCharts.lean` (tamnd/singularity-lean#1144), for $p \ge 6$ over any commutative ring. The other parts are not in Lean.
 
 Status: proved here.
 
@@ -155,7 +155,7 @@ $$\big(S_1 (1 + S_1^{2p-16} e_2^{2p-14} Z^p), \ e_2\big).$$
 So after these two blowups the end condition holds at every point over a neighbourhood of $\ell_3 \setminus \{Q\}$.
 4. For $p = 7$ the restriction of $A$ to $E'$ in part 3 is $S_1^2 + Z^7$. This is the cusp of Step 2 of the proof of Proposition 12.16.51.
 
-Lean: none.
+Lean: part, the identities of $A$ and $B$ in the charts only, in `Singularity/Valuation/T8KernelOneCharts.lean` (tamnd/singularity-lean#1144). Part 1 is `Singularity.T8KernelOneCharts.chart_ell3` and `Singularity.T8KernelOneCharts.chart_ell3_square`, part 2 in the chart $S = e S_1$ is `Singularity.T8KernelOneCharts.chart_ell3_blowup`, and part 3 in the chart $e = S_1 e_2$ is `Singularity.T8KernelOneCharts.chart_ell3_blowup_two`. The claims on the bad points and on the other charts are not in Lean.
 
 Status: proved here.
 
@@ -178,7 +178,7 @@ which is a unit near the new divisor except at the points with $Y' = 1$. These p
 3. The curve $V(e, S_1)$: $m = 1$, $v(y) = 2$, $v(H) = 15$ and $R = \tfrac{15}{2}$. In the chart $e = S_1 e'$ the pair is $(S_1 \cdot \text{unit}, \ e' Y^6)$ near the points over 0, and the end condition holds there. In the chart $S_1 = e S_2$ the pair is $(u \, e^{\alpha - 3} Y^{\beta} + e S_2^2, \ Y^6)$, the new divisor $E_{11} = \{e = 0\}$ has $B$-exponent 0, and the bad points are the points of the curve $V(Y, S_2)$.
 4. Three times the curve $V(Y, S_i)$, for $i = 2, 3, 4$, with $S_i = Y S_{i+1}$. Each time $m = 2$, and $\operatorname{ord} B = 6, 4, 2$, $v(y) = 4$, $v(H) = 26, 28, 30$ and $R = 6.5, 7, 7.5$. After the $j$-th of these blowups the pair is $(u \, e^{\alpha - 3} Y^{\beta - 2j} + e S_{j+2}^2, \ Y^{6 - 2j})$, and after the third one $B$ is a unit. In the other charts $Y = S_i Y'$, $A$ is $e$ times a unit near the points over 0, and $B$ is a monomial in $S_i$ and $Y'$ in which the exponent of $Y'$ is at least 2. The exponent of $S_i$ may be 0: in the chart $Y = S_4 Y'$ of the last blowup, $B = Y'^2$. So the end condition holds there.
 
-Lean: none.
+Lean: part, the formulas for $A_3$ and $B_3$ in the statement only: `Singularity.T8KernelOneCharts.chart_Q` and `Singularity.T8KernelOneCharts.chart_Q_ell2` in `Singularity/Valuation/T8KernelOneCharts.lean` (tamnd/singularity-lean#1144). Parts 1 to 4 are not in Lean.
 
 Status: proved here.
 
@@ -249,7 +249,7 @@ where $m$ runs over $z^p, w^4, w^2 y^3, y^6$, with coefficients $1, 1, -2, 1$. S
 $$\Big(\tfrac{p+5}{6}, \tfrac{p+3}{4}\Big), \quad \Big(\tfrac{p+1}{6}, \tfrac{p+3}{4}\Big), \quad \Big(\tfrac{p+5}{6}, \tfrac{p+1}{4}\Big), \quad \Big(\tfrac{p+1}{6}, \tfrac{p+1}{4}\Big)$$
 for $p \equiv 1, 5, 7, 11 \pmod{12}$.
 
-Lean: none.
+Lean: part, the arithmetic only, in `Singularity/Valuation/T8KernelOneRatio.lean` and `Singularity/Valuation/T8KernelOneCharts.lean` (tamnd/singularity-lean#1144). Part 1: `Singularity.T8KernelOneRatio.vf_eq_min`, `Singularity.T8KernelOneRatio.le_bexp` and `Singularity.T8KernelOneRatio.min_vf_le_six_mul` give $\operatorname{vf}(p, \nu) = \min(p c, 4 b, 6 a)$, $\operatorname{bexp}(p, \nu) \ge b$ and $R_\nu \le 6$. Part 2: `Singularity.T8KernelOneRatio.two_le_alpha_iff` and `Singularity.T8KernelOneRatio.alpha_thirteen`, and `Singularity.T8KernelOneCharts.cusp_singular_iff` says that for $\alpha \ge 1$ the curve $s^2 + t^\alpha$ is singular at 0 if and only if $\alpha \ge 2$. Part 3, the last sentence and the table: `Singularity.T8KernelOneRatio.lt_cornerRay`, `Singularity.T8KernelOneRatio.prime_mod_twelve`, `Singularity.T8KernelOneRatio.cornerRay_one`, `Singularity.T8KernelOneRatio.cornerRay_five`, `Singularity.T8KernelOneRatio.cornerRay_seven` and `Singularity.T8KernelOneRatio.cornerRay_eleven`. The chart formulas are not in Lean.
 
 Status: proved here.
 
@@ -271,7 +271,7 @@ The corner chart of Lemma 12.22.10, part 3, also shows the role of $\Gamma_0$. T
 $$A = Z^{p-12} + (W'^2 - Y'^3)^2, \qquad B = Z^3 W'^5,$$
 with $E = \{Z = 0\}$ the last exceptional divisor, of $B$-exponent 3, $W = \{W' = 0\}$ and $Y = \{Y' = 0\}$.
 
-Lean: none.
+Lean: `Singularity.T8KernelOneCharts.chart_corner` in `Singularity/Valuation/T8KernelOneCharts.lean` (tamnd/singularity-lean#1144), for $p \ge 12$ over any commutative ring. It gives $f_0 = Z^{12} \big(Z^{p-12} + (W'^2 - Y'^3)^2\big)$ and $w^5 = Z^{12} \cdot Z^3 W'^5$ in the corner chart.
 
 Status: proved here.
 
@@ -332,7 +332,7 @@ at the cones $\{e_y, e_w, e_z\}$, $\{E1_0, e_w\}$, $\{E1_0, E2_0\}$, $\{E2_0, e_
 
 For example, $p = 41$ has $K_3 = (20, 30, 3)$, $M_3 = (34, 51, 5)$ and $N_3 = (21, 31, 3)$, and $p = 43$ has $G_3 = (36, 54, 5)$ and $H_3 = (29, 43, 4)$.
 
-Lean: none.
+Lean: part, the ray sums of the examples for $p = 41$ and $p = 43$ only: `Singularity.T8KernelOneLevels.base_plans` in `Singularity/Valuation/T8KernelOneLevels.lean` (tamnd/singularity-lean#1144).
 
 The rays of $S_{\mathrm{tor}}(p)$ on $\Pi$ with $\alpha \ge 1$ are $\mu_j$, $E3_j$ and $E9_j$, and the base rays on $\Pi$. On the rays of level $j$ we have
 $$\alpha(\mu_j) = p - 12j, \quad \beta(\mu_j) = 3j; \qquad \alpha(E3_j) = 2p - 24j - 12, \quad \beta(E3_j) = 6j + 3; \qquad \alpha(E9_j) = 3p - 36j - 24, \quad \beta(E9_j) = 9j + 6.$$
@@ -355,7 +355,7 @@ At level $j$ the crossings are $C1_j = (\mu_j, E3_j)$, $C2_j = (E3_j, E9_j)$ and
 $$\operatorname{vf}(p, T^j \rho) = \operatorname{vf}(p - 12j, \rho) + 12jc, \qquad \operatorname{bexp}(p, T^j \rho) = \operatorname{bexp}(p - 12j, \rho) + 3jc.$$
 So the chart of a regular cone $T^j \sigma$ for $p$ is the chart of $\sigma$ for $N = p - 12j$, with the same $A_\sigma$, and with $B_\sigma$ multiplied by $\prod_i u_i^{3 j c_i}$, where $c_i$ is the last coordinate of the $i$-th ray of $\sigma$.
 
-Lean: none.
+Lean: `Singularity.T8KernelOneLevels.vf_shift` and `Singularity.T8KernelOneLevels.bexp_shift` (the two formulas, for all integers $j$) and `Singularity.T8KernelOneLevels.alpha_shift` in `Singularity/Valuation/T8KernelOneLevels.lean` (tamnd/singularity-lean#1144). The claim on the charts is not in Lean.
 
 Status: proved here.
 
@@ -409,7 +409,7 @@ with $\alpha' = \alpha(\rho')$, $\beta' = \beta(\rho')$ and some integer $e$.
 $$A = \text{unit} \cdot \big((1 + s)^e t^\alpha + t'^\gamma s^2\big), \qquad B = \text{unit} \cdot t^\beta t'^{3k' + \gamma}.$$
 4. The units in front of $A$ and $B$ can be removed. Precisely, the end condition and the product centers do not change if $A$ and $B$ are multiplied by units. So we may take $A$ and $B$ equal to the brackets in parts 1 to 3.
 
-Lean: none.
+Lean: part 3, the exponent only: `Singularity.T8KernelOneLevels.bexp_transition` in `Singularity/Valuation/T8KernelOneLevels.lean` (tamnd/singularity-lean#1144) says that a ray $(2k, 3k, c)$ with $p c < 12 k$ has the $A$-exponent 0 and the $B$-exponent $3 k + \gamma$. The local forms are not in Lean.
 
 Status: proved here.
 
@@ -423,7 +423,7 @@ Part 4. Write $A = a_0 A'$ and $B = b_0 B'$ with units $a_0$ and $b_0$. Then $A 
 $$\operatorname{red}(\alpha, \beta) = \begin{cases} (\alpha - \beta, 0) & \text{if } \alpha \ge \beta \text{ and } \beta \text{ is even}, \\ (\alpha - \beta + 1, 1) & \text{if } \alpha \ge \beta \text{ and } \beta \text{ is odd}, \\ (0, \beta - \alpha) & \text{if } \alpha < \beta \text{ and } \alpha \text{ is even}, \\ (1, \beta - \alpha + 1) & \text{if } \alpha < \beta \text{ and } \alpha \text{ is odd}. \end{cases}$$
 The number of subtractions is $\lfloor \min(\alpha, \beta) / 2 \rfloor$. So $\operatorname{red}(\alpha, \beta)$ depends only on $\alpha - \beta$ and on the parities of $\alpha$ and $\beta$.
 
-Lean: none.
+Lean: `Singularity.T8KernelOneLevels.red` in `Singularity/Valuation/T8KernelOneLevels.lean` (tamnd/singularity-lean#1144) is the recursive definition. `Singularity.T8KernelOneLevels.red_of_le` and `Singularity.T8KernelOneLevels.red_of_lt` give the four cases, and `Singularity.T8KernelOneLevels.red_eq_side` says that $\operatorname{red}(\alpha, \beta)$ depends only on $\alpha - \beta$ and on the parities. The number of subtractions is not in Lean.
 
 Status: proved here.
 
@@ -528,7 +528,7 @@ The mixed pairs, with one side of small $A$-exponent and large $B$-exponent and 
 
 Here the congruences of $\beta$ are modulo 2.
 
-Lean: none.
+Lean: part, the arithmetic of the levels and the three crossings, in `Singularity/Valuation/T8KernelOneLevels.lean` (tamnd/singularity-lean#1144). `Singularity.T8KernelOneLevels.level_mod` gives $D \equiv p \pmod{15}$, and `Singularity.T8KernelOneLevels.isCoprime_level` gives $\gcd(D, 15) = 1$ for a prime $p \ge 7$. `Singularity.T8KernelOneLevels.crossing_C1`, `Singularity.T8KernelOneLevels.crossing_C2` and `Singularity.T8KernelOneLevels.crossing_C3` give the reduced sides of $C1_j$, $C2_j$ and $C3_j$ as functions of $D$ alone, for odd $p$ and $p \ge 12 j + 6$, $12 j + 8$ or $12 j + 12$. In them the parity of $\beta$ is $D + 1$ modulo 2. The claim $j \equiv D + 1 \pmod 2$ is not a separate statement in Lean.
 
 Status: proved here.
 
@@ -580,7 +580,7 @@ Status: proved here, computer-assisted (exact local orbit tests, `certify_all.py
 
 Every transition that occurs has $\alpha = 1$ or $\gamma = 1$.
 
-Lean: none.
+Lean: part, the minimal models only, in `Singularity/Valuation/T8KernelOneLevels.lean` (tamnd/singularity-lean#1144). Part 1: `Singularity.T8KernelOneLevels.base_ez`, for $p \ge 7$. Part 2: `Singularity.T8KernelOneLevels.base_r5`, for $q \ge 2$, gives the sides $(1, 3q - 4)$, $(1, 9q + 1)$ and $(1, 15q + 6)$. Part 3: `Singularity.T8KernelOneLevels.base_r7`, for $q \ge 3$ only. Part 4: `Singularity.T8KernelOneLevels.base_r11` gives $D = 11 - 3q$. The claims that the models are finished, and the transitions, are not in Lean.
 
 Status: proved here, computer-assisted (parametric certificates in $q$ or $p$, `cert_tr.py`).
 
@@ -590,7 +590,7 @@ Status: proved here, computer-assisted (parametric certificates in $q$ or $p$, `
 
 **Lemma 12.22.28 (the ratios of $S(p)$).** Every center of $S(p)$ has $R \le \tfrac{15}{2}$, and every toric center has $R \le 6$. In particular $8 v_c(y) > v_c(H)$ for every component $c$ of every center.
 
-Lean: none.
+Lean: part, the arithmetic only, in `Singularity/Valuation/T8KernelOneRatio.lean` (tamnd/singularity-lean#1144). `Singularity.T8KernelOneRatio.cusp_ray_value` and `Singularity.T8KernelOneRatio.two_mul_vH_le` give $2 v(H) \le 15 v(y)$ from $v(H) \le 5 v(w)$ at a center whose valuation is a sum of two rays on the cusp plane. `Singularity.T8KernelOneRatio.two_le_vy` gives $v(y) \ge 2$ there. `Singularity.T8KernelOneRatio.min_vf_le_six_mul` gives $R \le 6$ for a toric center, in the form of weights. `Singularity.T8KernelOneRatio.vH_lt_eight_mul` and `Singularity.T8KernelOneRatio.lt_mul_of_two_mul_le` give the last sentence. That the centers of $S(p)$ have these valuations is not in Lean.
 
 Status: proved here.
 
@@ -643,7 +643,7 @@ In this subsection we finish the three open models, and the model $(3, 1, 1, 10)
 $$A_1 = t_1 \big(\lambda t_1^{a - 2} t_2^{a_2} + s_1^2\big), \qquad B_1 = t_2^{b_2}.$$
 At the origin $Q$ of this chart, $\operatorname{ord} B_1 = b_2 \ge 2$ and $\operatorname{ord} A_1 \ge 2$, so $Q$ is a bad point. The second side, in state A0 or A1, gets no further step.
 
-Lean: none.
+Lean: part, the formula for $A_1$ only: `Singularity.T8KernelOneCharts.chart_bad_point` in `Singularity/Valuation/T8KernelOneCharts.lean` (tamnd/singularity-lean#1144), for $a \ge 2$. The claim that $Q$ is a bad point is not in Lean.
 
 Status: proved here.
 
@@ -705,7 +705,7 @@ N17, for $(3, 1, 1, 10)$. Eight centers and 18 final cones.
 7. $\{(5,1,8), (8,2,13)\} \to (13,3,21)$
 8. $\{(5,1,8), (13,3,21)\} \to (18,4,29)$
 
-Lean: none.
+Lean: part, the claim that each new ray is the sum of the rays of its center: `Singularity.T8KernelOneLevels.N2_sums`, `Singularity.T8KernelOneLevels.N4_sums`, `Singularity.T8KernelOneLevels.N14_sums` (for every $k$) and `Singularity.T8KernelOneLevels.N17_sums` in `Singularity/Valuation/T8KernelOneLevels.lean` (tamnd/singularity-lean#1144).
 
 The names give the value of $D$ (Lemma 12.22.25) at which the model occurs, and 17 for the prime $p = 17$. They are not the pre-fix F2 of Proposition 12.22.26, which treats the different model $(2, 1, 1, 7)$. In each list the first center is the bad point $Q$ of Lemma 12.22.30. Every new ray has all three coordinates at least 1, so every center is local in the sense of Lemma 12.22.22, and lies over $P$.
 
@@ -826,7 +826,7 @@ Status: proved here, given Theorem 12.16.27, and computer-assisted: for $p = 7, 
 - For the primes other than the replay primes ($13, 23, 37, 41, 43, 97$ for $S(p)$ and $13, 17, 19, 23, 29, 31, 37, 47, 59, 79, 89, 107$ for $S'(p)$), no full chart replay was run. For them the proof rests on the reduction to finitely many local models, the parametric certificates and the integer certificate.
 - It gives no result for $b \le 7$, except through Section 12.16 for $p = 7$. By Remark (2) after Corollary 12.22.5, product centers cannot give $b \le 7$.
 - It does not claim that the post-fixes N2, N4, N14 and N17 are the shortest possible, and it gives no conceptual reason why they exist.
-- None of the results is formalized in Lean.
+- Lean proves only the algebra and the arithmetic of some items, as each item says (tamnd/singularity-lean#1144): the ratio bound of Theorem 12.22.4, chart identities, the level shift, the minimal models and the crossings, and the ray sums of the post-fixes. It does not prove the blowup sequences $S(p)$ and $S'(p)$, Proposition 12.22.12 or Theorems 12.22.29, 12.22.33, 12.22.35 and 12.22.36.
 - The greedy sequences of Proposition 12.22.12 follow no formula in $p$, and we make no claim that they have one.
 
 ### Status
