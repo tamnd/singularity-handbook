@@ -57,7 +57,7 @@ The denominator. Put $h_1 = h a_1 \cdots a_m$. Then $u_i^{-1} = h^M/a_i$ and $c_
 
 1. If $C$ has a separating denominator, then there is a nonzero ideal $I' \subseteq A'$ with (Iso) of Theorem 14.15.6 and $\mathcal{O}(A', I', \nu') = T$.
 2. Conversely, let $I' \subseteq A'$ be a nonzero ideal with (Iso), and let $f \in I'$ be $\nu'$-minimal. Then $f$ is a separating denominator of $C_0 = A'[I'/f]$, and $\mathcal{O}(A', I', \nu')$ is the local ring of $C_0$ at the center.
-3. Let $\pi$ be a prime of height one of $T$, put $P = \pi \cap A'$, and assume that $T \not\subseteq A'_P$. Then each denominator of $C$ lies in $\pi$, and $\pi$ is a minimal prime of $hT$ for each denominator $h$. If moreover $P \subseteq \mathfrak{q}$ for some other prime $\mathfrak{q}$ over $\mathfrak{p}$, then no nonzero ideal $I' \subseteq A'$ with (Iso) has $\mathcal{O}(A', I', \nu') = T$.
+3. Let $\pi$ be a prime of height one of $T$, put $P = \pi \cap A'$, and assume that $T \not\subseteq A'_P$. Then each denominator of $C$ lies in $\pi$, and $\pi$ is a minimal prime of $hT$ for each denominator $h$. If also $P \subseteq \mathfrak{q}$ for some other prime $\mathfrak{q}$ over $\mathfrak{p}$, then no nonzero ideal $I' \subseteq A'$ with (Iso) has $\mathcal{O}(A', I', \nu') = T$.
 
 Status: proved here, given Lemma 14.13.5 and [Mat, Theorem 9.3].
 
