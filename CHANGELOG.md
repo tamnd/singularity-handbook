@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Chapter 11 (The proof of Target T7): Section 11.35 (Charts for the obstructed step), on Problems 11.29.17 and 11.33.12. Definition 11.35.1 defines spread systems. Lemma 11.35.2 turns a monomial in a regular system of parameters whose values span a space of dimension $m$ into a generator of type M or of type T after one toric chart. Theorem 11.35.3 shows that a principal log Jacobian ideal on a spread system gives an unobstructed step, through the first integrals of Theorem 4.4.16, and Corollary 11.35.4 shows that a step is unobstructed if and only if some good ring has a saturated log form that does not vanish at the closed point, which replaces $w_t$ by $v_t$ in Theorem 11.33.6. Theorem 11.35.6 shows that each step with $m = 1$ is unobstructed, from Theorem 11.11.9 (local uniformization is known there, so this is about the method). Corollary 11.35.7 and Proposition 11.35.8 treat generators from a surface field and polynomials in $p$-th powers, and Example 11.35.9 is a step over the field of Corollary 6.10.17, given that claim, that Proposition 11.33.8 does not cover. Remark 11.35.10 says where the argument stops (MJ for $m \ge 2$, a condition on the values, and the expression of the generator), and Problem 11.35.11 is the open statement. Problems 11.29.17, 11.33.12 and 11.9.9 stay open.
+
 ## [0.14.8] - 2026-12-05
 
 ### Added
