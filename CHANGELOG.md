@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Section 9.5: a new part on the second move of a move tower. Lemma 9.5.67 is a lemma of Kaplansky along the diagonal: if $\nu(h(c_\rho, w)) = \beta_0 + d\gamma_\rho$ along a pCs of transcendental type with the limit $w$, then the Hasse derivative of $h$ of order $d$ in $Y$ is not zero on the diagonal, and $h$ has degree at least $d$ in $Y$. Theorem 9.5.68 shows that a move of degree $d$ has a degree at least $d$ in each generator $w$ of its base with the same distances to $K_0$ as its element, up to affine changes, and that $[K_0(w, \theta) : K_0(\theta)] \ge d$; this extends Theorem 9.5.64. Corollary 9.5.69 applies this to the moves after the first, and to every second move on the other side than the first, whose base is $K_0(v_0)$ or $K_0(u_0)$. Remark 9.5.70 shows that the values at $K_0$ give no better bound, and it states what stays open: the existence of a move tower with two moves, the second moves of degree at least $d$ in the generator, and the second moves on the same side. Block (a), box G8, Target T5 and $\mathrm{Res}(p, 4)$ stay open (#724).
+
 ## [0.14.1] - 2026-12-05
 
 ### Changed
