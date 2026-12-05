@@ -290,7 +290,7 @@ Two further constraints on the configuration come from earlier sections. The bas
 
 **Question 9.56.16 (the no gap configuration).** Is there a step in (D-aa), an element $z \in N_2$ with an independent standard complement, and a frame $(E_z, N_2, W)$ with a representative of $[g]_{N_2}$ of degree $p$ form in the unattained obstruction? By Corollary 9.56.12 and Proposition 9.56.13 such a representative is in the no gap case: for every $b \in E_z$, $[a_0(b)]_{N_2}$ is a defect class with the supremum $p(\delta_E + \nu(W - b))$, and $p\delta_E \in \Gamma \setminus p\Gamma$.
 
-Status: an open question of this project from the gap research notes, kept open by the referee report on them. It is tied to the existence of steps in (D-aa) (Question 9.43.12).
+Status: an open question of this project from the gap research notes, kept open by the referee report on them. It is tied to the existence of steps in (D-aa) (Question 9.43.12). By Remark 9.68.9 it is the attainment question in a candidate frame of a step in (D-aa), and it is empty for $E_z \in \{N_1, B_2\}$.
 
 ### Part D. The clause (t) through other first generators
 

@@ -95,7 +95,7 @@ Section 9.40 asked whether a class in the region (A4) with $\chi = 0$ can contai
 
 1. $\delta \notin \Gamma$, $p\delta \in \Gamma \setminus p\Gamma$, and $\lambda = -\delta \in \frac1p\Gamma \setminus \Gamma$.
 2. The class $[F(W)]_L$ contains no t-coordinate of $L$ over $B$ whose distance lies in $\Gamma$. In particular it contains none of the distance $0$.
-3. $D_B(F(W)) \in \{0, \infty\}$. If $D_B(F(W)) = 0$, the class contains no t-coordinate of $L$ over $B$. If $D_B(F(W)) = \infty$, then (Mb) holds.
+3. $D_B(F(W)) \in \{0, \infty\}$. If $D_B(F(W)) = 0$, it is attained by $F_{b_0}(W)$ (Remark 9.68.7), and the class contains no t-coordinate of $L$ over $B$. If $D_B(F(W)) = \infty$, then (Mb) holds.
 
 Status: a result of this project from the research notes p11, checked by the referee report on them.
 
@@ -402,6 +402,8 @@ This statement is not in Lean.
 
 (2) We have $s_g = w_{p^s}(F_b) = \beta_{p^s}(F_b) + p^s\lambda$. Here $\beta_{p^s}(F_b)$ is the value of a nonzero element of $N_2$, so it lies in $\Gamma$. So $s_g \in p^s\lambda + \Gamma$. The partner $z$ gives $s_g \in \lambda + \Gamma$ (Corollary 9.42.2). The difference gives $(p^s - 1)\lambda \in \Gamma$. The last sentence is Proposition 9.38.19, part 1. $\square$
 
+Theorem 9.68.1 sharpens part 2: for $\lambda \notin \Gamma$, (Alt3) holds with the partner $z$ if and only if (P) holds, and then also $s_g - p^s\lambda \in p\Gamma$.
+
 The condition $(p^s - 1)\lambda \in \Gamma$ can hold with $\lambda \notin \Gamma$, for example $\Gamma = \mathbb{Z}$ and $\lambda = 1/(p^s - 1)$. It fails for $\lambda = 1/p$ (Exercise 7).
 
 Region (c) of Theorem 9.36.13 inside (Bal) is open. That region gives $F_b$ with $\mu_{F_b} = \rho$ for $b$ close to $\vartheta$, so $\rho \le D_B = s_g$, and we know only this inequality. If $\rho = s_g$, Proposition 9.42.19 applies. If $\rho < s_g$, no such $F_b$ is a maximizer, and the question is whether the next peeling at $p^s$ reaches $s_g$. This is the open question of termination. The condition $(A_L)$ after peeling is open too: in the attained case it is automatic (Lemma 9.40.1, part 2), and in the unattained case the mechanism of Example 9.36.10 applies. By Theorem 9.38.14, part 2, approximability of the $p$-th root is necessary. A sufficient condition would need termination.
@@ -527,7 +529,7 @@ The numbers give no obstruction either way. In (D-aa) the coset test fails for b
 2. The configuration (D-33) at $s_g = 0$: whether it is empty, or whether it has a partner outside $\{t_1, t_2\}$ (Proposition 9.42.7, Corollary 9.42.11). Case $(\alpha)$ does not hold at any $t_1 - v$ (Corollary 9.43.5), and the remaining partners are Question 9.43.17.
 3. The termination of peeling with an error, the condition $(A_L)$ after peeling, and the region (c) of Theorem 9.36.13 and (Dom) when $\rho < s_g$ (Proposition 9.42.17).
 4. The boundary $\rho = \chi$ in (Bal): whether $s_g = D_B = \chi$ with $(A_L)$ failing occurs (Remark 9.42.20).
-5. The last region of the table (III) with $D_B = 0$: whether $\lambda \in \Gamma$ is sufficient for a t-coordinate (Remark 9.42.5).
+5. The last region of the table (III) with $D_B = 0$: whether $\lambda \in \Gamma$ is sufficient for a t-coordinate (Remark 9.42.5). Corollary 9.68.10 answers yes for classes that also meet $B + BW + BW^p$.
 6. Whether every $N_2$ under the Lean hypotheses has an independent generating pair, or a gap lemma without (H) (Corollary 9.42.25). Theorem 9.45.14 gives a gap lemma without (H) at the loss $\Delta$, with the hypothesis $D_{N_1}(g) > s_g + \Delta$ in the place of $D_{N_1}(g) > s_g$. It does not settle (L2).
 7. The Lean proposition `GeneratorStepSecondLevel` (Remark 9.42.26).
 
@@ -548,7 +550,7 @@ The numbers give no obstruction either way. In (D-aa) the coset test fails for b
 1. It does not decide (Bal). In particular it does not decide (D-aa), or (D-33) at $s_g = 0$.
 2. It does not find a partner outside $\{t_1, t_2\}$. It does not show that case $(\alpha)$ holds at some $t_1 - v$. Section 9.43 shows that it does not (Corollary 9.43.5).
 3. It does not prove that peeling with an error ends, and it does not decide region (c) or the boundary $\rho = \chi$ in (Bal).
-4. It does not decide whether $\lambda \in \Gamma$ suffices in the last region of the table (III).
+4. It does not decide whether $\lambda \in \Gamma$ suffices in the last region of the table (III). Corollary 9.68.10 answers yes for classes that also meet $B + BW + BW^p$.
 5. It does not show that every $N_2$ under the Lean hypotheses has an independent generating pair.
 6. It does not prove or refute the Lean proposition `GeneratorStepSecondLevel`.
 

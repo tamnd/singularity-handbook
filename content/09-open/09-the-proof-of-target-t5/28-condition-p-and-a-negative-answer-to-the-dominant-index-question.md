@@ -711,7 +711,7 @@ This statement is not in Lean.
 
 **Question 9.28.43 (the number $\mu_A$).** Does $\mu_A$ depend on the normalization? Is $\mu_A = s_A$ for each defect class $[A]_{N_1}$ and each normalization?
 
-By Lemma 9.28.42, part 4, the answer to the second question is yes for $A = t_1$. A positive answer in general would make the cases (Res-r) and (Res-d) of Proposition 9.28.47 statements about the suprema of the two classes, with no choice. Remark 9.49.10 gives a positive answer for the classes $[A]_{N_1}$ that the gap lemma produces (Theorem 9.40.3, part 2, under (Ind)): $\mu_A = s_A = s_g$ for every normalization. The same holds over the framed fields of the chain.
+By Lemma 9.28.42, part 4, the answer to the second question is yes for $A = t_1$. A positive answer in general would make the cases (Res-r) and (Res-d) of Proposition 9.28.47 statements about the suprema of the two classes, with no choice. Remark 9.49.10 gives a positive answer for the classes $[A]_{N_1}$ that the gap lemma produces (Theorem 9.40.3, part 2, under (Ind)): $\mu_A = s_A = s_g$ for every normalization. The same holds over the framed fields of the chain. It is also positive for the classes $[a_0(b)]_{N_1}$ of a no gap configuration in $\mathcal{F}_2$ (Proposition 9.68.14, part 2), if such a configuration exists.
 
 Status: open.
 

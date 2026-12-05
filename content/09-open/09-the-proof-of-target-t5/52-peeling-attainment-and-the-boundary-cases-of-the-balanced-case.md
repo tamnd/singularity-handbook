@@ -10,9 +10,9 @@ reviewed_by: []
 
 Sections 9.42 and 9.43 reduce the balanced case (Bal) of Definition 9.40.2 to a small number of cells. In a standard frame $(B, N_2, W)$ of a balanced step, the frame supremum $D_B(g)$ is the class supremum $s_g$. The partner $z$ with $B_z = B$ exists if and only if the class contains a t-coordinate of $N_2$ over $B$ (Lemma 9.32.2, part 4). Proposition 9.42.17 shows that such a t-coordinate forces $D_B(g)$ to be attained, and it puts each polynomial maximizer into one of three cells. Three questions stayed open there. The first asks whether a peeling ends (Section 9.43, What stays open, item 5). The second asks whether the boundary $\rho = \chi$ of the region (b) of Theorem 9.36.13 can be decided (item 6 there, and Remark 9.42.20). The third asks whether $\lambda \in \Gamma$ is sufficient for a t-coordinate in the last region of the table (III) of Theorem 9.38.18 (Remark 9.42.5).
 
-This section shows that the three questions meet in one question: in (Bal), is the frame supremum $D_B(g) = s_g$ attained? Attainment decides the partner in every cell but one cell of (Dom). We state the question and that cell together as Question 9.52.20. This question is the thread of the section.
+This section shows that the three questions meet in one question: in (Bal), is the frame supremum $D_B(g) = s_g$ attained? Attainment decides the partner in every cell but one cell of (Dom). We state the question and that cell together as Question 9.52.20. This question is the thread of the section. Section 9.68 later decides that cell negatively and removes the exception (Corollaries 9.68.3 and 9.68.4).
 
-The results are these. Some finite sequence of monomial peelings takes a polynomial representative to a polynomial maximizer if and only if the frame supremum is attained (Proposition 9.52.2). At the frame supremum $0$ with $\lambda \in \Gamma$, attainment gives a t-coordinate (Theorem 9.52.4). This needs no tie hypothesis and no hypothesis on the kind of the class. So at $D_B(g) = 0$ the class contains a t-coordinate if and only if $D_B(g)$ is attained and $\lambda \in \Gamma$ (Corollary 9.52.5). The last region of the table (III) is not empty, and it contains no representative of degree at most $p$ and no $p$-th power (Example 9.52.8 and Proposition 9.52.9). On the boundary $\rho = \chi$, two representatives in one frame can have the same numbers $\delta$, $\chi$, $\xi$ and $\rho$, both with $(A_L)$ failing, and opposite answers (Examples 9.52.10 and 9.52.11 and Remark 9.52.12). Such frames exist when $\Gamma$ is dense (Proposition 9.52.13). In a balanced step, attainment decides the partner except in one cell of (Dom) (Proposition 9.52.19).
+The results are these. Some finite sequence of monomial peelings takes a polynomial representative to a polynomial maximizer if and only if the frame supremum is attained (Proposition 9.52.2). At the frame supremum $0$ with $\lambda \in \Gamma$, attainment gives a t-coordinate (Theorem 9.52.4). This needs no tie hypothesis and no hypothesis on the kind of the class. So at $D_B(g) = 0$ the class contains a t-coordinate if and only if $D_B(g)$ is attained and $\lambda \in \Gamma$ (Corollary 9.52.5). The last region of the table (III) is not empty, and it contains no representative of degree at most $p$ and no $p$-th power (Example 9.52.8 and Proposition 9.52.9). On the boundary $\rho = \chi$, two representatives in one frame can have the same numbers $\delta$, $\chi$, $\xi$ and $\rho$, both with $(A_L)$ failing, and opposite answers (Examples 9.52.10 and 9.52.11 and Remark 9.52.12). Such frames exist when $\Gamma$ is dense (Proposition 9.52.13). In a balanced step, attainment decides the partner except in one cell of (Dom) (Proposition 9.52.19). Corollary 9.68.4 removes this exception.
 
 The last part treats generating pairs that may be dependent. We translate $t_2$ by elements $c \in N_1$. A comparison lemma bounds the loss $\Delta$ of Theorem 9.45.14 by a multiple of the defect of independence $\varepsilon(c)$ of the translate (Lemma 9.52.15). With Theorem 9.45.14, part 2, this gives a gap lemma for each translate (Proposition 9.52.16). The infimum of $\varepsilon(c)$ is $0$ (Proposition 9.52.17), but a bound on the multiplier is open. In the data of Theorem 9.28.23 the loss of Example 9.45.16 is at least $p + 1/2$ (Example 9.52.18).
 
@@ -137,7 +137,7 @@ This answers the question of Remark 9.42.5 up to attainment. In the last region 
    - (a) $[g]_L$ is a defect class, $D < 0$, and the tie hypothesis (P) holds. This is the proof of Proposition 9.32.3, part 4.
    - (b) $[g]_L$ is a defect class, $D < 0$, $\lambda \in \Gamma$ and $D \in p\Gamma$. Then $\beta_J = D - J\lambda \in p\Gamma$ for every polynomial maximizer, so (P) holds, and (a) applies. This is Proposition 9.32.3, part 5.
    - (c) $D = 0$ and $\lambda \in \Gamma$. This is Theorem 9.52.4.
-2. Let $D < 0$, $\lambda \in \Gamma$ and $D \notin p\Gamma$. Then $J\lambda \in p\Gamma$, so $\beta_J(F) = D - J\lambda \notin p\Gamma$, and the peeling cannot start. The class contains no t-coordinate of $L$ over $B$. Indeed, $D = \mu_F \in \Gamma \setminus p\Gamma$, and a t-coordinate in the class would have the distance $D$ (Proposition 9.32.3, part 3). Then the same part 3 would give $M(F) = \{1\}$, against $J(F) > 1$. For a defect class this is also Proposition 9.32.3, part 5.
+2. Let $D < 0$, $\lambda \in \Gamma$ and $D \notin p\Gamma$. Then $J\lambda \in p\Gamma$, so $\beta_J(F) = D - J\lambda \notin p\Gamma$, and the peeling cannot start. The class contains no t-coordinate of $L$ over $B$. Indeed, $D = \mu_F \in \Gamma \setminus p\Gamma$, and a t-coordinate in the class would have the distance $D$ (Proposition 9.32.3, part 3). Then the same part 3 would give $M(F) = \{1\}$, against $J(F) > 1$. For a defect class this is also Proposition 9.32.3, part 5. For every $\lambda$, at $D < 0$, a polynomial maximizer $F$ with $\beta_j(F) \notin p\Gamma$ for some $j \in M(F)$ with $j \ge 2$ certifies that the class contains no t-coordinate of $L$ over $B$ (Theorem 9.68.1).
 3. Let $D = 0$ and $\lambda \notin \Gamma$. The step at $J = p^s$ needs $\beta_J = -J\lambda \in p\Gamma$, that is, $(J/p)\lambda \in \Gamma$. Steps 2 to 5 of the proof of Theorem 9.52.4 use $\lambda \in \Gamma$ only through this condition. So the peeling continues while $(J/p)\lambda \in \Gamma$, and it stops at some $J > 1$, at the latest at $J = p$. The class contains no t-coordinate of $L$ over $B$, by Proposition 9.42.1: such a t-coordinate would have the distance $0$, and $0 - \lambda \in \Gamma$.
 
 So in the cases 2 and 3 the peeling stops at a polynomial maximizer with $J > 1$, and this is a true end.
@@ -398,25 +398,25 @@ We now collect what attainment decides in (Bal). This gives the organizing quest
 2. Let $D$ be attained. Then a finite sequence of monomial peelings takes each polynomial representative to a polynomial maximizer. Let $F'$ be a polynomial maximizer. Then:
    - if $F'$ is in (T), then (Alt3) holds with the partner $z$;
    - if $F'$ is in (A4) with $\chi' = s_g$, then (Alt3) fails with the partner $z$;
-   - if $F'$ is in (Dom) at an index $p^s$ with $s \ge 2$ and $s_g < 0$, then: for $\lambda \in \Gamma$, (Alt3) holds with the partner $z$ if and only if $s_g \in p\Gamma$; for $\lambda \notin \Gamma$, it holds if (P) holds, and it forces $(p^s - 1)\lambda \in \Gamma$;
+   - if $F'$ is in (Dom) at an index $p^s$ with $s \ge 2$ and $s_g < 0$, then: for $\lambda \in \Gamma$, (Alt3) holds with the partner $z$ if and only if $s_g \in p\Gamma$; for $\lambda \notin \Gamma$, it holds if and only if (P) holds, and then $(p^s - 1)\lambda \in \Gamma$ and $s_g - p^s\lambda \in p\Gamma$ (Theorem 9.68.1);
    - if $F'$ is in (Dom) and $s_g = 0$, then (Alt3) holds with the partner $z$ if and only if $\lambda \in \Gamma$.
 
-So attainment decides the partner $z$, except in the cell of (Dom) with $s_g < 0$, $\lambda \notin \Gamma$ and (P) failing.
+So attainment decides the partner $z$ in every cell (Corollary 9.68.4).
 
-Status: a result of this project from the research notes peel, checked by the referee report on them. We use the repairs of the report: the cell of (Dom) with $s_g = 0$ and $\lambda \notin \Gamma$ is decided, negatively, by Proposition 9.42.1; the cell with $s_g < 0$, $\lambda \notin \Gamma$ and (P) failing stays open; and the partner question is called reduced to attainment, not equivalent to it.
+Status: a result of this project from the research notes peel, checked by the referee report on them. We use the repairs of the report: the cell of (Dom) with $s_g = 0$ and $\lambda \notin \Gamma$ is decided, negatively, by Proposition 9.42.1; the cell with $s_g < 0$, $\lambda \notin \Gamma$ and (P) failing was left open here, and Corollary 9.68.3 decides it negatively; and the partner question is called reduced to attainment, not equivalent to it.
 
 This statement is not in Lean.
 
-*Proof.* (1) This is Proposition 9.42.17, part 2. (2) Proposition 9.52.2 gives the finite peeling. Proposition 9.42.17, part 3, puts $F'$ in one of the three cells, and it says whether the class contains a t-coordinate of $N_2$ over $B$ in (T) and in (A4). Lemma 9.32.2, part 4, turns this into the partner $z$. The class is a defect class, so $s_g \le 0$ (Lemma 9.28.1, part 3). For (Dom) with $s_g < 0$ use Proposition 9.42.19. For (Dom) with $s_g = 0$, the maximizer attains $D = 0$, and Corollary 9.52.7 decides the partner. $\square$
+*Proof.* (1) This is Proposition 9.42.17, part 2. (2) Proposition 9.52.2 gives the finite peeling. Proposition 9.42.17, part 3, puts $F'$ in one of the three cells, and it says whether the class contains a t-coordinate of $N_2$ over $B$ in (T) and in (A4). Lemma 9.32.2, part 4, turns this into the partner $z$. The class is a defect class, so $s_g \le 0$ (Lemma 9.28.1, part 3). For (Dom) with $s_g < 0$ use Proposition 9.42.19 and Theorem 9.68.1. For (Dom) with $s_g = 0$, the maximizer attains $D = 0$, and Corollary 9.52.7 decides the partner. $\square$
 
-The proposition is stated for the standard frames. For a candidate frame $(E_z, N_2, W)$ of Section 9.43 the equality $D_{E_z}(g) = s_g$ is not automatic. Under it as an assumption, the proofs of Propositions 9.42.17 and 9.42.19 work at the level of the frame, and Lemma 9.43.1 turns a t-coordinate over $E_z$ into the partner $z$. So the partner question in (Bal) is reduced to the next question, together with the open cell of (Dom).
+The proposition is stated for the standard frames. For a candidate frame $(E_z, N_2, W)$ of Section 9.43 the equality $D_{E_z}(g) = s_g$ is not automatic. Under it as an assumption, the proofs of Propositions 9.42.17 and 9.42.19 work at the level of the frame, and Lemma 9.43.1 turns a t-coordinate over $E_z$ into the partner $z$. So the partner question in (Bal) is reduced to the next question, part 1. Part 2 of the next question is answered by Corollary 9.68.3.
 
 **Question 9.52.20 (attainment in the balanced case).** Let $\wp(\theta) = g$ be a balanced defect step, and let $(B, N_2, W)$ be a standard frame of it.
 
 1. Is the frame supremum $D_B(g) = s_g$ attained?
 2. Let $s_g < 0$ and $\lambda \notin \Gamma$, let a polynomial maximizer be in (Dom) at an index $p^s$ with $s \ge 2$, and let the tie hypothesis (P) fail. Does $[g]_{N_2}$ contain a t-coordinate of $N_2$ over $B$?
 
-Status: a question of this project from the research notes peel, checked by the referee report on them. It is open. We use the repair of the report: part 2 is listed beside part 1.
+Status: a question of this project from the research notes peel, checked by the referee report on them. It is open. We use the repair of the report: part 2 is listed beside part 1. Part 2 is answered, negatively: in this cell the class contains no t-coordinate of $N_2$ over $B$ (Corollary 9.68.3). Part 1 stays open. Section 9.68 answers it for classes that meet $V_1$ and $V_2$ (Theorem 9.68.13).
 
 This statement is not in Lean.
 
@@ -439,15 +439,15 @@ Status: a question of this project from the research notes peel, checked by the 
 
 This statement is not in Lean.
 
-Part (a) is the question of Remark 9.42.20 and Proposition 9.43.18, part 3. Remark 9.52.12 shows that the numbers alone cannot answer it. By Proposition 9.52.19, part (b) decides the partner, except in the open cell of (Dom).
+Part (a) is the question of Remark 9.42.20 and Proposition 9.43.18, part 3. Remark 9.52.12 shows that the numbers alone cannot answer it. By Proposition 9.52.19 and Corollary 9.68.4, part (b) decides the partner.
 
 **Question 9.52.23 (the last region at the frame supremum zero).** Let $(B, L, W)$ be a frame with $\lambda \in \Gamma$, and let $g \in L$ have a polynomial representative in the last region of the table (III), with $D_B(g) = 0$. Is $D_B(g)$ attained?
 
-Status: a question of this project from the research notes peel, checked by the referee report on them. It is open. We use the repair of the report on the evidence below.
+Status: a question of this project from the research notes peel, checked by the referee report on them. It is open. We use the repair of the report on the evidence below. For classes that also meet $B + BW + BW^p$ the answer is yes (Corollary 9.68.10). For the other classes it stays open.
 
 This statement is not in Lean.
 
-By Corollary 9.52.5 this is the whole question of the sufficiency of $\lambda \in \Gamma$ in Remark 9.42.5. At the level of a step it is Question 9.52.20, part 1, at $s_g = 0$. Three facts bear on it. Attainment at $D = 0$ is known in (D-33) (Proposition 9.42.7, part 2). Case (iii) of Theorem 9.35.4 gives only $D \ge 0$, and Theorem 9.32.19, part 1, gives attainment only at a negative frame supremum. The only known mechanism for an unattained frame supremum, Theorem 9.36.9, needs $(A_L)$, and $(A_L)$ is impossible in the last region, because it forces $\xi < \chi/p = 0$. We know no frame with an unattained frame supremum $0$.
+By Corollary 9.52.5 this is the whole question of the sufficiency of $\lambda \in \Gamma$ in Remark 9.42.5. At the level of a step it is Question 9.52.20, part 1, at $s_g = 0$. Three facts bear on it. Attainment at $D = 0$ is known in (D-33) (Proposition 9.42.7, part 2). For classes that also meet $B + BW + BW^p$, $D = 0$ is attained, and the answer is yes (Corollary 9.68.10); in case (iii) of Theorem 9.35.4, $D = 0$ is attained by $a_0 + (cW)^p$ (Proposition 9.68.6, part 3), and Theorem 9.32.19, part 1, gives attainment only at a negative frame supremum. The only known mechanism for an unattained frame supremum, Theorem 9.36.9, needs $(A_L)$, and $(A_L)$ is impossible in the last region, because it forces $\xi < \chi/p = 0$. We know no frame with an unattained frame supremum $0$.
 
 **Question 9.52.24 (translates).** Assume the setting of Part E.
 
@@ -463,10 +463,10 @@ A positive answer to (a) gives the partner $t_2 - c_n$ at every strict gap $D_{N
 
 ### What stays open
 
-1. Whether the frame supremum $s_g$ of a balanced step is attained, and the cell of (Dom) with $s_g < 0$, $\lambda \notin \Gamma$ and (P) failing (Question 9.52.20).
+1. Whether the frame supremum $s_g$ of a balanced step is attained (Question 9.52.20). The cell of (Dom) with $s_g < 0$, $\lambda \notin \Gamma$ and (P) failing is decided negatively by Corollary 9.68.3.
 2. Whether the greedy peeling reaches a maximizer (Question 9.52.21).
 3. Whether a balanced step has a boundary representative with $(A_L)$ failing, and whether its frame supremum is attained (Question 9.52.22).
-4. Whether the frame supremum $0$ in the last region of the table (III) with $\lambda \in \Gamma$ is attained (Question 9.52.23).
+4. Whether the frame supremum $0$ in the last region of the table (III) with $\lambda \in \Gamma$ is attained (Question 9.52.23). It is open only for classes that do not meet $B + BW + BW^p$ (Corollary 9.68.10).
 5. A bound on $m(c)$ along translates, an independent translate, and steps that are balanced for every translate (Question 9.52.24).
 6. The kind of the class in E2, and in E1 at the edge outside the case $\lambda \in \Gamma \setminus p\Gamma$ (Remark 9.52.12, part 3).
 7. Whether $(B'_2, N_2, t_1)$ is a frame in Example 9.52.18, that is, whether $t_1$ is a t-element over $B'_2$. Answered: it is a frame, and the loss is exactly $p + 1/2$ (Lemma 9.56.1).
@@ -490,13 +490,13 @@ A positive answer to (a) gives the partner $t_2 - c_n$ at every strict gap $D_{N
 2. It does not prove that the greedy peeling ends. Proposition 9.52.2 is about some finite peeling, not about a rule.
 3. It does not decide the boundary $\rho = \chi$ at the level of a step. Examples 9.52.10 and 9.52.11 live at the level of a frame, and the kind of the class is not determined, except at the edge with $\lambda \in \Gamma \setminus p\Gamma$, where the class is not a defect class.
 4. It does not decide the last region of the table (III) at $D = 0$ with $\lambda \in \Gamma$. It gives no proof of attainment and no example with $D = 0$ not attained.
-5. It does not decide the cell of (Dom) with $s_g < 0$, $\lambda \notin \Gamma$ and (P) failing.
+5. It does not decide the cell of (Dom) with $s_g < 0$, $\lambda \notin \Gamma$ and (P) failing. Section 9.68 decides it negatively (Corollary 9.68.3).
 6. It gives no gap lemma without the condition (H) and without a loss. Proposition 9.52.17, part 2, is conditional.
 7. It does not check that $(B'_2, N_2, t_1)$ is a frame in Example 9.52.18. Lemma 9.56.1 checks it.
 
 ### The next step
 
-The proved part is this. A finite peeling reaches a maximizer exactly when the frame supremum is attained (Proposition 9.52.2). At the frame supremum $0$, a t-coordinate exists exactly when the supremum is attained and $\lambda \in \Gamma$ (Corollary 9.52.5). In a balanced step, attainment decides the partner $z$ with $B_z = B$, except in one cell of (Dom) (Proposition 9.52.19). The numbers $\delta$, $\chi$, $\xi$, $\rho$ and $(A_L)$ do not decide the boundary $\rho = \chi$ in a frame (Remark 9.52.12). For translates, the loss is at most $m(c)\varepsilon(c)$ (Lemma 9.52.15).
+The proved part is this. A finite peeling reaches a maximizer exactly when the frame supremum is attained (Proposition 9.52.2). At the frame supremum $0$, a t-coordinate exists exactly when the supremum is attained and $\lambda \in \Gamma$ (Corollary 9.52.5). In a balanced step, attainment decides the partner $z$ with $B_z = B$, except in one cell of (Dom) (Proposition 9.52.19); Corollary 9.68.4 removes the exception. The numbers $\delta$, $\chi$, $\xi$, $\rho$ and $(A_L)$ do not decide the boundary $\rho = \chi$ in a frame (Remark 9.52.12). For translates, the loss is at most $m(c)\varepsilon(c)$ (Lemma 9.52.15).
 
 So the next step is Question 9.52.20. The first test case is the last region of the table (III) with $\lambda \in \Gamma$ (Question 9.52.23). There Corollary 9.52.5 reduces everything to attainment, and the only known mechanism for an unattained frame supremum is not available. For dependent pairs the next step is a bound on $m(c)$ along translates (Question 9.52.24, part (a)).
 
