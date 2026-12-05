@@ -196,7 +196,7 @@ So no $G_i$ lies in $\mathcal H(F)$. Since $F \in \mathcal H(F)$, no $G_i$ is $F
 
 (6) The proof of part 5 excludes every old tool at the least index $i$ with $G_i \in \mathcal H(F)$. So M($G_i$) comes from the new tool. $\square$
 
-The tools of Sections 3.50 to 3.55 work in the Setting of Section 3.50, where the transcendence degree is $m + 1$. They never conclude M for a field of transcendence degree $m + 2$. In particular Theorem 3.52.13 and Corollary 3.52.14 descend M inside the henselization, but only in that Setting. Section 9.60 adds a descent from the henselization at transcendence defect two when $\tau = 2$ (Theorem 9.60.4 and Corollaries 9.60.6 and 9.60.9), and the separable closure criterion (Proposition 9.60.10). They are not in the list of Proposition 9.62.6. The descent needs $\tau(F) = 2$, so it does not apply on (O1-bi), where $\tau(F) = 1$ (Proposition 9.62.8, part 1). The separable closure criterion makes $F$ algebraic over the closure of $k(x, u)$ with $u \in F^h \subseteq \hat F$, so Lemma 9.62.3, part 2, excludes it at full $p$-degree.
+The tools of Sections 3.50 to 3.55 work in the Setting of Section 3.50, where the transcendence degree is $m + 1$. They never conclude M for a field of transcendence degree $m + 2$. In particular Theorem 3.52.13 and Corollary 3.52.14 descend M inside the henselization, but only in that Setting. Section 9.60 adds a descent from the henselization at transcendence defect two when $\tau = 2$ (Theorem 9.60.4 and Corollaries 9.60.6 and 9.60.9), and the separable closure criterion (Proposition 9.60.10). They are not in the list of Proposition 9.62.6. The descent needs $\tau(F) = 2$, so it does not apply on (O1-bi), where $\tau(F) = 1$ (Proposition 9.62.8, part 1). The separable closure criterion makes $F$ algebraic over the closure of $k(x, u)$ with $u \in F^h \subseteq \hat F$, so Lemma 9.62.3, part 2, excludes it at full $p$-degree. Proposition 9.73.8 adds these tools, Proposition 3.60.17 and tools of Sections 9.51 and 9.66 to the list of Proposition 9.62.6, and it shows that on the full-$p$-degree part of (O) parts 5 and 6 of Proposition 9.62.6 still hold.
 
 Proposition 9.62.6 does not need the data of $F$ to be bi-closed. It covers each field of (O) of full $p$-degree. At full $p$-degree part 6 never applies: no $G_i$ in $\mathcal H(F)$ is the top of a dense purely inseparable step (Corollary 9.72.4). The next proposition is the form on (O), with no condition on the $p$-degree, of the descent of transcendental type.
 
@@ -354,7 +354,7 @@ Part 2 removes one obstruction. If $x_1$ lies in the closure of $E'$ and $D$ is 
 4. Question 3.45.16 for $(P_i, t_i)$, and M($P_i$), on (O1-bi, disc).
 5. Whether (O1-bi, disc) is empty without FIN, and whether (O1-bi) has any field at all (Section 9.46, What stays open, item 4).
 6. For the field of Proposition 9.62.13: whether $x_1$ lies in the closure of $k(x_2, \dots, x_m, t_1, t_2)$, and for $m = 2$ whether $\nu(x_1)$ lies in the value group of $k(x_2, t_1, t_2)$. A yes to the first question for $m = 2$ gives M for this field. Whether the field lies in (O) is open too (Theorem 9.58.7, part 6).
-7. Proposition 3.60.17 (Setting H) was not checked as a tool on (O). We do not know whether it can conclude M for a field of $\mathcal H(F)$.
+7. Proposition 3.60.17 and the tools of Sections 9.51, 9.60 and 9.66 can be added to the list of Proposition 9.62.6 on the full-$p$-degree part of (O) without changing parts 5 and 6 (Proposition 9.73.8). On (O1-bi, disc) the question stays open.
 
 ### Exercises
 

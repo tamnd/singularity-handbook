@@ -142,7 +142,7 @@ This statement is not in Lean.
 
 Status: a remark of this project from the o1w research notes, checked by the referee report on them. It uses [Te] only as context. Not in Lean.
 
-A henselian good pair on a field of (O1) gives a failure of the exchange property at $(t'_1, t_2)$ inside $F^h$ (Proposition 9.66.13). On (O1-bi) this is the only failure that (TERM) produces. The exchange property for all data of T5-R with $\tau = 1$ is false (Theorem 9.71.8). The open form is (EX-O) of Section 9.66. Whether the exchange property can fail on (O1-bi, cont) is open.
+A henselian good pair on a field of (O1) gives a failure of the exchange property at $(t'_1, t_2)$ inside $F^h$ (Proposition 9.66.13). On (O1-bi) this is the only failure that (TERM) produces. The exchange property for all data of T5-R with $\tau = 1$ is false (Theorem 9.71.8). The open form is (EX-O) of Section 9.66. Whether the exchange property can fail on (O1-bi, cont) is open (Corollary 9.73.6 and the remark after it).
 
 ### Part C. Change of generator on the fields of (O1) that are not bi-closed
 
