@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.13.22] - 2026-12-05
+
 ### Added
 
 - Volume 9, Chapter 12 (The proof of Target T8): Section 12.20 (K2 through factorization). Proposition 12.20.1 shows that $\Phi \cap A$ is the locus where $W \to A$ is not a local isomorphism, Theorem 12.20.3 states the chain criterion on connected components, and Corollary 12.20.4 and Proposition 12.20.5 give the exact pointwise form of Claim A and its minimality. Definition 12.20.7 defines $\mathrm{DF}_L$ and $\mathrm{Fund}_4^{\rm str}$; Theorem 12.20.8 and Propositions 12.20.9 to 12.20.11 prove $\mathrm{Fund}_4^{\rm str} \Rightarrow \mathrm{DF}_L \Rightarrow \mathrm{Fund}_4$ (the second arrow with K1), the collapse of the weak form, the join form, and $\mathrm{Fund}_4^{\rm str}$ for toric triples, and Example 12.20.12 treats Construction 3.24.19. Propositions 12.20.14 and 12.20.15 and Theorems 12.20.17 and 12.20.18 prove weak relative factorization, the extension of one local solution with $L'$ regular, $\mathrm{RSF}'$ when $\dim T = 2$, and local strong factorization along valuations with a transcendental residue field, in each characteristic. Remark 12.20.19 is conditional, and Problem 12.20.20 lists the open cases M1 to M3. Pointers in Sections 3.25, 3.67, 12.19 and 12.9 and in the chapter introduction (#736).
