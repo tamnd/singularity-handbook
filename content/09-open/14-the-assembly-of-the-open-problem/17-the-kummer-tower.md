@@ -128,7 +128,7 @@ $$\bar\nu(b - y) \le 1 - \ell^{-(n+m)}.$$
 
 Status: proved here, given Lemmas 14.14.9 and 14.14.10.
 
-Lean: not in Lean.
+Lean: the two steps of the proof are in tamnd/singularity-lean, but the lemma for $b \in \Omega$ is not. `Singularity.T0HenselDescent.le_valuation_sub_of_algEquiv` is the counting step: if $D + 1$ automorphisms of a field $\Omega$ over $E$ keep a valuation $v$ and $\gamma \le v(\sigma_j y - \sigma_{j'} y)$ for $j \ne j'$, then $\gamma \le v(b - y)$ for each $b$ of degree at most $D$ over $E$. The valuation is multiplicative in Lean, so the inequalities are in the other direction. `Singularity.T0HenselDescent.orderTop_twist_pow_sub_le` is the coefficient step for the twists `Singularity.T0TestValuations.HahnTwist.twist` of the Hahn field: if $\chi(g)$ is a primitive $N$-th root of unity, $j \ne j'$ are less than $N$ and $y$ has a nonzero coefficient at $g$, then the difference of the twists of $y$ by $\chi^j$ and $\chi^{j'}$ has order at most $g$. The extension of the twists to $\Omega$ (Lemma 14.14.9) and the character of Lemma 14.14.10 are not in Lean.
 
 *Proof.* Let $\chi_1 \colon G \to k^\times$ be the character of Lemma 14.14.10 for $G$, $G_1 = \Delta_0$ and $M = \ell_1\ell_2$ (part 1) or $M = \ell_1$ (part 2). Put $\chi = \chi_1^{\ell^n}$. Then $\chi$ is trivial on $\Delta_0$, and $\chi(\ell^{-n}) = \chi_1(\ell^{-n})^{\ell^n} = 1$, because $\chi_1(\ell^{-n})$ is an $\ell^n$-th root of unity. So $\chi$ is trivial on $\Delta_n$. Also $\zeta = \chi(\ell^{-(n+m)}) = \chi_1(\ell^{-(n+m)})^{\ell^n}$ is a primitive $\ell^m$-th root of unity. For $j = 0, 1, \dots, D$ let $\sigma_j$ be an extension of $\sigma_{\chi^j}$ to $\Omega$ as in Lemma 14.14.9. It fixes $H_{\Delta_n} \supseteq E_n$, and it keeps $\bar\nu$. Since $\chi(1) = 1$,
 $$\sigma_j(y) - \sigma_{j'}(y) = \sum_{i \ge 1}\big(\chi(\ell^{-i})^{-j} - \chi(\ell^{-i})^{-j'}\big)u^{1 - \ell^{-i}}.$$
@@ -143,7 +143,7 @@ For $n = 0$ this is Proposition 14.14.11. The bound is reached, by Example 14.14
 
 Status: proved here, given Lemma 14.17.7 and Theorem 14.14.13.
 
-Lean: not in Lean.
+Lean: part 2 for $d_n = 1 - \ell^{-(n+1)}$ is in tamnd/singularity-lean. `Singularity.T0HenselDescent.one_sub_inv_pow_ne_rat` proves $1 - \ell^{-(n+1)} \ne a/M^k + b/\ell^n$ in $\mathbb{Q}$ for all integers $a, b$ when the prime $\ell$ does not divide $M$. With $M = \ell_1 \ell_2$ this is Example 14.9.20. `Singularity.T0HenselDescent.one_sub_inv_pow_ne_real` proves $1 - \ell^{-(n+1)} \ne a/M^k + c\sqrt 2 + b/\ell^n$ in $\mathbb{R}$ for all integers $a, b, c$. With $M = \ell_1$ this is Example 14.9.22. The groups $\Delta_n$ are written out in this form, and Lean does not state $\Delta_n = \Gamma_{E_n}$. Part 1 is not in Lean, because the fields $E_n$ and $\Omega$ of the Kummer tower are not in Lean.
 
 *Proof.* (1) We have $s_n \in E_n$ and $\nu(y - s_n) = d_n$. Each $c \in E_n$ has degree $1 < \ell$ over $E_n$, so Lemma 14.17.7 with $m = 1$ gives $\nu(c - y) \le 1 - \ell^{-(n+1)} = d_n$.
 
