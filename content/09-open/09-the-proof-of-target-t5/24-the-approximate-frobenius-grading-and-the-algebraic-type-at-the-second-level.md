@@ -572,6 +572,8 @@ Example 3.60.15 and Proposition 3.60.17 give henselian rational purely inseparab
 
 This statement is not in Lean.
 
+Section 9.48 returns to (TERM) and (PURE). An algebraically maximal first level $h(k(x, s_1))$ makes every second coordinate good, so it gives a henselian good pair (Proposition 9.48.8), and (TERM) reduces to Question 9.48.12. A descended step needs a first level that is not p.i.-maximal (Proposition 9.48.2), a step that is not dense comes with a separable immediate step of $N_2$ (Proposition 9.48.4), and a dense step needs $\hat N_2/N_2$ to be inseparable (Proposition 9.48.6). Remark 9.48.13 records that (PURE) is used only for $\tau = 1$, and Remark 9.48.14 separates (SEP) of Definition 9.24.17 from (SEP) of Section 9.33.
+
 **Question 9.24.36 (the best representative at the second level).** In Definition 9.6.16 with $\mu' = 0$, is the supremum of $\operatorname{dist}(f(t_2), N_1^{1/q})$ over the polynomial representatives $f$ of the step attained? Is it at most $0$?
 
 Status: open. At the first level both parts follow from Lemma 4.2.30, part 2, which rests on Theorem 4.2.5, the algebraic maximality of the base. The field $N_1$ need not be algebraically maximal (Remark 9.6.8). So this question is a form of the obstruction (O0) of Question 9.6.18.

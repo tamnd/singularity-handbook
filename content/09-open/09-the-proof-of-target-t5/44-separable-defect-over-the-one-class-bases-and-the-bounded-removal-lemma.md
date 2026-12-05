@@ -112,6 +112,8 @@ This statement is not in Lean.
 
 The monomials of $K_0$ have all values in $\Gamma$, which is unbounded below, so $t$ exists. Theorem 9.44.2, parts 2 to 4, gives the rest. For the bound in (S1), put $\nu(t) = -\gamma$, $\nu(Z) = (g - \delta_1)/p$ and $D = g/p$. Then (44.2) reads $-(p - 1)\gamma \le (g - \delta_1)/p - g$, that is $(p - 1)\gamma \ge (g(p - 1) + \delta_1)/p$. $\square$
 
+Theorem 9.44.2 holds with any algebraically closed valued field in place of $\mathbb{M}$, since its proof computes values and uses only Lemma 9.33.20 and Exercise 3 of Section 9.37. Section 9.48 applies it at the second level: an immediate purely inseparable step of $N_2$ that is not dense comes with an immediate Artin-Schreier extension of $N_2$, so $N_2$ is then not separable-algebraically maximal (Proposition 9.48.4).
+
 **Example 9.44.4 (E2 and E8).** We use the sequences of Example 9.33.38, with $\Gamma = \mathbb{Z} + \mathbb{Z}\sqrt2$, any $c_n \in k^\times$, the setting (S1), $g = 1$ and $t = u^{-1}$.
 
 1. E2: $p = 2$ and $\delta_n = (3 - 2\sqrt2)^n$. Here $Z^2 = uY$, $\nu(Z) = (1 - \delta_1)/2 = \sqrt2 - 1$ and $D = \frac12$. The condition (44.2) reads $-1 \le \sqrt2 - 2$, which holds. The extension is
