@@ -383,7 +383,7 @@ Over an algebraically maximal $E_z$, the hypothesis that the representative has 
 
 **Remark 9.59.21 (what algebraic maximality of the base does to Sections 9.45 and 9.49).** Let $(E_z, L, W)$ be a frame over $k(x)$ or over $k(y)$ with $E_z$ algebraically maximal.
 
-1. No representative $a_0 + a_1W + uW^p$ with $a_0, a_1, u \in E_z$ of a class over $L$ is in the unattained obstruction, by the argument of Remark 9.48.5. So the hypothesis of Theorem 9.49.15 never holds for such a frame, and case 3 of Proposition 9.45.5 never occurs.
+1. No representative $a_0 + a_1W + uW^p$ with $a_0, a_1, u \in E_z$ of a class over $L$ is in the unattained obstruction, by the argument of Remark 9.48.5. The obstruction depends only on $\delta$, $\chi$ and $\xi$, which do not involve $a_0$. So the hypothesis of Theorem 9.49.15 never holds for such a frame, and case 3 of Proposition 9.45.5 never occurs.
 2. Let the frame be over $k(y)$ with $L = L_i$, and let $z$, $V$ and $\theta'$ be as in Theorem 9.49.13. By Proposition 9.59.20, part 3, the element $\theta'$ is a t-element over $E_z$, and $\mu = \operatorname{dist}(V, E_z)$ equals $p\delta$ with $\delta = \operatorname{dist}(\theta', E_z)$. Assume that $\operatorname{dist}(\theta', K') = s_g/p$. The inequalities $(*)$ in the proof of Theorem 9.49.13 give $\operatorname{dist}(\theta', K') \le \delta \le s_g/p$, so $\delta = s_g/p$, and then $\mu = p\delta = s_g$. So condition (ii) of Theorem 9.49.13 reduces to $\operatorname{dist}(\theta', K') = s_g/p$.
 3. No class of a defect step over $L$ meets $E_z$ (Proposition 9.59.17).
 4. Let the data lie in cell 2 with $N_1$ algebraically maximal, as for the Hahn bases of Corollary 9.41.5, part 3, and let $(N_1, N_2, t_2)$ be a frame. Then each defect step over $N_2$ whose class has a representative of degree $p$ form in this frame, with coefficients in $N_1$ and an $N_1$-point, has the partner $t_1$. This is Proposition 9.59.20, part 1, with $z = t_1$ and $E_z = N_1$. By part 2 of that proposition, the frame over $N_1$ persists after the step.
@@ -407,7 +407,7 @@ of defect steps $L_{i + 1} = L_i(\theta_i)$ with $\wp(\theta_i) = g_i \in L_i$. 
 
    Then (ii) holds for $s_1$: $N_2 = h(k(x, s_1, s))$ for some $s \in N_2$.
 
-Status: a result of this project from the G-TERM research notes, checked by the referee report on them, with the repairs R2, R3, R4 and R13 of the report. Part 2 is a conditional result. It is relative to Theorem 2.6.8 [ER2] and to Proposition 9.59.20. The hypothesis (AM-tame) always holds (Theorem 9.70.3). The hypothesis (DEG-p) is open (Question 9.59.26 and Section 9.70). On (O2) its conclusion is false, so (DEG-p) fails there (Corollaries 9.59.23 and 9.70.13). Theorem 9.76.3 extends part 2 to every finite, separable, immediate $L \supseteq N_2$.
+Status: a result of this project from the G-TERM research notes, checked by the referee report on them, with the repairs R2, R3, R4 and R13 of the report. Part 2 is a conditional result. It is relative to Theorem 2.6.8 [ER2] and to Proposition 9.59.20. The hypothesis (AM-tame) always holds (Theorem 9.70.3). The hypothesis (DEG-p) is open (Question 9.59.26 and Section 9.70). On (O2) its conclusion is false, so (DEG-p) fails there (Corollaries 9.59.23 and 9.70.13). (DEG-p) at step $i$ is (C-step) at step $i$ (Theorem 9.75.2); see Theorem 9.75.18 for the route on the fields of (O) with $\tau = 1$. Theorem 9.76.3 extends part 2 to every finite, separable, immediate $L \supseteq N_2$.
 
 This statement is not in Lean.
 
@@ -456,7 +456,7 @@ This statement is not in Lean.
 
 **Question 9.59.26 ((DEG-p$\forall$)).** Let $B = h(k(y, z))$ be algebraically maximal, let $(B, L, W)$ be a frame over $k(y)$, and let $\wp(\theta) = g$ be a defect step over $L$. Does $[g]_L$ have a representative $a_0 + a_1W' + uW'^p$ with $a_0, a_1, u \in B$ and a $B$-point, in some frame $(B, L, W')$?
 
-Status: open. A question of this project from the referee report on the G-TERM research notes, which states it in its repair R4. A positive answer gives (DEG-p) of Theorem 9.59.22 for every tower whose base is algebraically maximal. It is equivalent to (PART$\forall$) (Proposition 9.70.9). For each class it is equivalent to positive answers to Questions 9.70.11 and 9.70.12. With Corollary 9.70.4, a positive answer gives (DEG-p) for every tower of Theorem 9.59.22. Where (S1) of Section 9.76 holds, a positive answer gives (SEP) (Corollary 9.76.6).
+Status: open. A question of this project from the referee report on the G-TERM research notes, which states it in its repair R4. A positive answer gives (DEG-p) of Theorem 9.59.22 for every tower whose base is algebraically maximal. It is equivalent to (PART$\forall$) (Proposition 9.70.9). At each defect step it is the condition (C-step), which does not depend on the coordinate (Theorem 9.75.2). Its failures are of three kinds (Theorem 9.75.8). For each class it is equivalent to positive answers to Questions 9.70.11 and 9.70.12. With Corollary 9.70.4, a positive answer gives (DEG-p) for every tower of Theorem 9.59.22. Where (S1) of Section 9.76 holds, a positive answer gives (SEP) (Corollary 9.76.6).
 
 This statement is not in Lean.
 
@@ -490,7 +490,7 @@ This statement is not in Lean.
 
 - Question 9.59.28: whether some $s_1 \in N_2 \setminus F$ satisfies (i) on cell 4, with $N_2/E_{s_1}$ separable.
 - Condition (ii) itself over an algebraically maximal first level.
-- (DEG-p) and the existence of points, Question 9.59.26.
+- (DEG-p) and the existence of points, Question 9.59.26, and its form along a tower, Question 9.75.19.
 - Existential closedness of the first level, Question 9.59.27.
 - Whether Theorem 9.47.7 and Corollary 9.47.9 persist over a separable-algebraically maximal first level (Remark 9.59.18).
 - Whether (O2) is empty.
@@ -517,7 +517,7 @@ This statement is not in Lean.
 
 ### The next step
 
-The criterion of Theorem 9.59.22 rests on one open statement about an algebraically maximal first level: (DEG-p), and its universal form (DEG-p$\forall$). Section 9.70 proves (AM-tame) and reduces (DEG-p) to Questions 9.70.11 and 9.70.12. A first test is the Hahn bases of Corollary 9.41.5, part 3, and of Corollary 9.57.5, part 1, which are algebraically maximal and whose first levels can be written down. There one can try to compute the points of Question 9.59.26. The other open input is Question 9.59.28, the existence of a first coordinate with (i) on cell 4. On (O2) it would already be decisive together with Question 9.59.26 (Corollary 9.59.23, part 4).
+The criterion of Theorem 9.59.22 rests on one open statement about an algebraically maximal first level: (DEG-p), and its universal form (DEG-p$\forall$). Section 9.70 proves (AM-tame) and reduces (DEG-p) to Questions 9.70.11 and 9.70.12. Section 9.75 reduces it to the condition (C-step) at each step. A first test is the Hahn bases of Corollary 9.41.5, part 3, and of Corollary 9.57.5, part 1, which are algebraically maximal and whose first levels can be written down. There one can try to compute the points of Question 9.59.26. The other open input is Question 9.59.28, the existence of a first coordinate with (i) on cell 4. On (O2) it would already be decisive together with Question 9.59.26 (Corollary 9.59.23, part 4).
 
 ### Status
 

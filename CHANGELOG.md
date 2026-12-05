@@ -7,10 +7,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 ### Added
 
 - Volume 9, Chapter 9 (The proof of Target T5): Section 9.76 ((SEP) on cell 2: separable towers over a maximal first level). Theorem 9.76.3 extends the criterion of Theorem 9.59.22 to every finite, separable, immediate extension of $N_2$ over one first coordinate with (FD) and (i). Corollary 9.76.4 treats the data whose first level is separable-algebraically maximal, Example 9.76.5 the sharp data of a generalized Hahn datum, and Corollary 9.76.6 reduces (SEP), (TERM)$_{\tau=2}$ and (TERM)$_{(\mathrm O),\tau=1}$ to Question 9.59.26 and the statement (S1). Proposition 9.76.2 says where (SEP) is needed, Lemma 9.76.7 proves Proposition 9.25.6 without its splitting hypothesis, and Question 9.76.10 asks for (S1) on cell 2.
+- Volume 9, Chapter 9 (The proof of Target T5): Section 9.75 (The step criterion for (DEG-p) and its three failure modes). Theorem 9.75.2 shows that a defect class with a finite frame supremum contains a t-coordinate if and only if the condition (C-step) holds, so (DEG-p) at a tower step does not depend on the coordinate. Theorem 9.75.3 shows that Questions 9.70.11 and 9.70.12 are not independent: at a class without a t-coordinate exactly one of them has a negative answer. Theorem 9.75.8 gives the three failure modes (F-u), (F-0) and (F-P). The Shadow Lemma 9.75.11 extends the balanced configuration (BAL) to representatives of any degree, and Proposition 9.75.16 shows that attainment cannot exclude (BAL). Theorem 9.75.18 reduces (TERM) at the fields of (O) with $\tau = 1$ to the statement (TERM-1), and notes that the unrestricted form fails at $F_{ex}$.
 
 ### Changed
 
 - Volume 9, Chapter 9 (The proof of Target T5): pointers to Section 9.76. Remark 9.24.35 and the closing text of Section 9.24 name Remark 9.76.1, Theorem 9.76.3 and Corollaries 9.76.4 and 9.76.6. Remark 9.59.11 and Example 9.59.29, part 1, now say "the (SEP) of Section 9.33", and Remark 9.59.15, Theorem 9.59.22 and Question 9.59.26 point to Section 9.76. Pointers also in the Status of Proposition 9.25.6, Corollary 9.41.5 and Example 9.48.11, in Remark 9.48.14, after Theorem 9.51.5, and in Section 9.74, What stays open.
+- Volume 9, Sections 9.59 and 9.70: Remark 9.59.21, part 1, now says that the obstruction does not involve $a_0$; Theorem 9.59.22, Question 9.59.26, the paragraphs after Theorem 9.70.7 and Question 9.70.12, and the closing lists of both sections point to Section 9.75.
 
 ## [0.14.14] - 2026-12-06
 

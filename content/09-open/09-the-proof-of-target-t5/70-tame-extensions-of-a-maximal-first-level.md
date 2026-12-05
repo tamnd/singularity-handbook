@@ -181,7 +181,7 @@ The comparison. Suppose that $\gamma(b) \ne r_b$. The element $e_b - \wp(c) = (a
 
 Exclusivity. If (BAL) holds, then the representative is in case (iii) or is an attained obstruction, and $D < \infty$. By Proposition 9.68.6, parts 3 and 4, $[g]_L$ contains no t-coordinate of $L$ over $B$. Proposition 9.68.6 is a frame statement, so it holds for frames over $k(y)$ by tier (a) of Theorem 9.49.6. When $\lambda \in \Gamma$, this also follows from Lemma 9.35.5, part 1, which makes case (iii) empty, and Theorem 9.35.3, part 2. The last claim is Proposition 9.68.6, consequence (c), since $D < \infty$. $\square$
 
-Over an algebraically maximal $B$, the proof shows that the first item of (BAL) implies the second for every representative of degree $p$ form of a defect class over $L$. So, for such a representative, (BAL) holds if and only if the representative is in case (iii) or is an attained obstruction. Then $D_B(g) = 0$ or $D_B(g) = \chi < 0$, and it is attained (Proposition 9.68.6, parts 3 and 4).
+Over an algebraically maximal $B$, the proof shows that the first item of (BAL) implies the second for every representative of degree $p$ form of a defect class over $L$. So, for such a representative, (BAL) holds if and only if the representative is in case (iii) or is an attained obstruction. Then $D_B(g) = 0$ or $D_B(g) = \chi < 0$, and it is attained (Proposition 9.68.6, parts 3 and 4). The translate classes of (BAL) are the case $J = p$ of the Shadow Lemma 9.75.11.
 
 **Corollary 9.70.8 (when a representative gives a t-coordinate).** In the setting of Theorem 9.70.7:
 
@@ -247,7 +247,7 @@ Status: open. A question of this project from the amtame research notes, checked
 
 This statement is not in Lean.
 
-By the paragraph after Theorem 9.70.7, Question 9.70.12 asks whether no representative of degree $p$ form satisfies (BAL). The two questions are not independent leaves. For one class, ($\beta$) of Proposition 9.70.9 holds if and only if both questions have positive answers for this class. Indeed, a t-coordinate is a representative of degree $p$ form, and by Theorem 9.70.7 no representative satisfies (BAL) when the class contains one. Conversely, a representative of degree $p$ form that is not in case (iii) and is not an attained obstruction does not satisfy (BAL), so Theorem 9.70.7 gives ($\beta$). So (DEG-p) at a step of a tower of Theorem 9.59.22 at which $L_i$ has a t-coordinate over $B$ is equivalent to positive answers to both questions for the class of that step, and Question 9.59.26 is equivalent to positive answers to both for all classes over $k(y)$. A class with no representative of degree $p$ form answers Question 9.70.11 in the negative and Question 9.70.12 vacuously in the positive. Only the two answers together decide the partner. A later section treats how they interact.
+By the paragraph after Theorem 9.70.7, Question 9.70.12 asks whether no representative of degree $p$ form satisfies (BAL). The two questions are not independent leaves. For one class, ($\beta$) of Proposition 9.70.9 holds if and only if both questions have positive answers for this class. Indeed, a t-coordinate is a representative of degree $p$ form, and by Theorem 9.70.7 no representative satisfies (BAL) when the class contains one. Conversely, a representative of degree $p$ form that is not in case (iii) and is not an attained obstruction does not satisfy (BAL), so Theorem 9.70.7 gives ($\beta$). So (DEG-p) at a step of a tower of Theorem 9.59.22 at which $L_i$ has a t-coordinate over $B$ is equivalent to positive answers to both questions for the class of that step, and Question 9.59.26 is equivalent to positive answers to both for all classes over $k(y)$. A class with no representative of degree $p$ form answers Question 9.70.11 in the negative and Question 9.70.12 vacuously in the positive. Only the two answers together decide the partner. Section 9.75 shows how they interact: when the class contains no t-coordinate, exactly one of them has a negative answer (Theorem 9.75.3), and together they are Question 9.75.19 at each step.
 
 ### Part C. The first level on (O2)
 
@@ -334,7 +334,7 @@ This statement is not in Lean.
 
 ### What stays open
 
-1. (DEG-p) for a tower of Theorem 9.59.22, and Questions 9.70.11 and 9.70.12, which together decide it at each step.
+1. (DEG-p) for a tower of Theorem 9.59.22, and Questions 9.70.11 and 9.70.12, which together decide it at each step, and Question 9.75.19, which is the two together along a tower.
 2. Questions 9.59.26, 9.59.27 and 9.59.28.
 3. Whether (O2) is empty.
 4. (TERM) at the fields of (O) with $\tau = 1$, and M on the fields of (O) with $\tau = 1$, that is (N1) and (N2).
@@ -368,7 +368,7 @@ This statement is not in Lean.
 
 The proved part is this. A separable-algebraically maximal first level stays separable-algebraically maximal along the tame tower (Theorem 9.70.3), so (AM-tame) is no longer a hypothesis. Over an algebraically maximal base, a representative of degree $p$ form gives a t-coordinate or is balanced (Theorem 9.70.7), and (DEG-p) is the statement that $s_1$ is a partner at each step of the tower (Proposition 9.70.9). On (O2), (DEG-p) fails for every first coordinate with (i) (Corollary 9.70.13), and on (O) with $\tau = 1$ a success of (DEG-p) breaks exchange (Proposition 9.70.16).
 
-So the next step is the pair of Questions 9.70.11 and 9.70.12. They are not independent, and a later section treats how they interact. A first test is the balanced configuration (BAL) itself: one can try to show that a defect class over $L$ never has a representative in case (iii) or in the attained obstruction over an algebraically maximal base, by a comparison of the representatives $e_b$ for different $b$. The other open input is Question 9.59.28, the existence of a first coordinate with (i) on cell 4.
+So the next step is the pair of Questions 9.70.11 and 9.70.12. They are not independent: at a class without a t-coordinate exactly one of them has a negative answer, and both have positive answers exactly when the condition (C-step) holds (Section 9.75, Theorem 9.75.3). A first test is the balanced configuration (BAL) itself: one can try to show that a defect class over $L$ never has a representative in case (iii) or in the attained obstruction over an algebraically maximal base, by a comparison of the representatives $e_b$ for different $b$. The other open input is Question 9.59.28, the existence of a first coordinate with (i) on cell 4.
 
 ### Status
 
@@ -378,6 +378,7 @@ So the next step is the pair of Questions 9.70.11 and 9.70.12. They are not inde
 - The fact that (TERM) as stated fails at the field of Theorem 9.71.8 rests on the fact that this field lies in cell 4. This fact is Corollary 9.79.3, and Corollary 9.79.5 gives the failure of (TERM). The section uses it only to restrict (TERM) to a given datum or to the fields of (O) with $\tau = 1$.
 - Status notes added to earlier sections: in Section 9.59, the introduction, Remark 9.59.16, Theorem 9.59.22, Corollary 9.59.23, Remark 9.59.24, the paragraph after Proposition 9.59.20, Remark 9.59.21, part 1, Questions 9.59.25, 9.59.26 and 9.59.28, and the closing lists; in Section 9.41, Proposition 9.41.14 and its applications; in Section 9.63, the clauses on Lemma 2.6.11 and item 6 of What this section does not prove.
 - Left out: the list of known candidates of the notes has one more item from a research note that is not in the handbook, and we do not cite it. The effect of the results on the proof tree of the notes is turned into the status notes above. The unrestricted exchange property of an earlier note is not used, because it is false (Section 9.66, Part F).
+- Section 9.75 shows how Questions 9.70.11 and 9.70.12 depend on each other (Theorem 9.75.3), and it extends the translate classes of (BAL) to representatives of any degree (Lemma 9.75.11).
 - No statement of this section is in Lean.
 - No outside expert has read this section.
 
