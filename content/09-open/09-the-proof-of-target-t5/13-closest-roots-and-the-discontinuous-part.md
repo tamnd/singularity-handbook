@@ -353,12 +353,12 @@ The results above reduce the question whether (O1-W, disc) is empty to a questio
 
 **Question 9.13.13 (the next target).**
 
-1. Is there a field of the data of T5-R with $\lambda_1 < \infty$ in which (C) fails and $t_1 \in \hat F^p(x, t_2) \setminus \hat F^p$? Is there one in cell 4? Is there one in (O)? This is Question 9.12.10, parts 1 and 2.
+1. Is there a field of the data of T5-R with $\lambda_1 < \infty$ in which (C) fails and $t_1 \in \hat F^p(x, t_2) \setminus \hat F^p$? The answer to this first question is yes (Corollary 9.58.8). Is there one in cell 4? Is there one in (O)? This is Question 9.12.10, parts 1 and 2.
 2. Is the class (O1-W, disc) empty? Equivalently: in a field of (O1) with $\partial_1$ not continuous, is $t_1$ always Krasner approximable over $L_{t_2}$?
 3. Is the class (O1-K) empty? This is Question 9.11.19.
 4. Let $F$ lie in (O1-K) or in (O1-W, disc). Does M($F$) hold? This is Question 9.12.10, part 3.
 
-Status: open.
+Status: the first question of part 1 has the answer yes (Corollary 9.58.8). The rest is open.
 
 This statement is not in Lean.
 
@@ -403,7 +403,7 @@ The plan has four steps.
 ### Status
 
 - Theorem 9.13.1, Corollary 9.13.2, Lemma 9.13.6, Proposition 9.13.7, Theorem 9.13.8, Proposition 9.13.9, Corollary 9.13.11 and Theorem 9.13.12 are results of this project. They rest on the statements of Sections 9.4, 9.8, 9.10, 9.11 and 9.12 that they cite, on Theorem 3 of Kaplansky and on the theorem of Ostrowski. Part 3 of Theorem 9.13.8 is the averaging argument of Ax in a relative form. Part 1 of Corollary 9.13.11 is a restatement of results of Section 9.12.
-- Examples 9.13.3 and 9.13.10 are computations. Remarks 9.13.4 and 9.13.5 are remarks. Question 9.13.13 is open, and the strategy after it is a plan.
+- Examples 9.13.3 and 9.13.10 are computations. Remarks 9.13.4 and 9.13.5 are remarks. Question 9.13.13 is open, except the first question of its part 1, which has the answer yes (Corollary 9.58.8). The strategy after it is a plan.
 - A reading inside the project (research notes, round 8, with a referee report on them) checked the proofs of these statements in an earlier form. It found no false statement. It asked for these repairs, which this section makes: the tower is fixed by the residue of its first member (Theorem 9.13.1, part 4); Artin-Schreier towers are covered only after a rescaling with consecutive members (Remark 9.13.4, part 1); a weaker form of (V2) needs a field of representatives (Remark 9.13.4, part 2); the statement on Temkin's mechanism holds only for towers that lie in $\hat F$ (Remark 9.13.5); the group $H$ is defined through $\sigma\alpha_1 \in \mathcal{D}$, and part 4 of Theorem 9.13.8 is stated for a root as the unique closest root; Corollary 9.13.11, part 2, holds on all of (O1); the conclusion after Example 9.13.10 is a heuristic. Proposition 9.13.9 and Theorem 9.13.12 are from the referee report. No outside expert has read this section.
 - Theorem 9.13.1, parts 1 to 5, is in Lean with no hypothesis beyond its statement (tamnd/singularity-lean#961). None of the other statements is in Lean.
 

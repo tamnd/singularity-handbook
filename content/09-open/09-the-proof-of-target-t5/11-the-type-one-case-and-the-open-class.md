@@ -317,12 +317,12 @@ This statement is not in Lean.
 **Theorem 9.11.17 (what stays open in cell 4).** The class (O) does not change under the swap of $t_1$ and $t_2$. Up to this swap, each field of (O) lies in one of the following three classes.
 
 - (O2): $\tau(F) = 2$. Then no datum $(B, \eta)$ with $F \subseteq h(B(\eta))$ and M($B(\eta)$) has $\operatorname{trdeg}(K_0(B)/K_0) \le 1$, each such datum has $\eta$ in the closure of $B^{ac}$, and there is no root of condition H2 on either side.
-- (O1-K): $\tau(F) = 1$, $F \subseteq \operatorname{cl}(t_2)$, and $t_1$ is Krasner approximable over $L = L_{t_2}$. Then $t_1 \notin L^{ac}$, $\partial_1$ is not continuous, $S_L$ is dense in $\hat F$, and $[S_L : L] = \infty$. Relative to [Du, Proposition 1.5], also $S_L = L \cdot A(U)$ and $[A(U) : N(U)] = \infty$ for $U = k(x, t_2)$, so FIN fails at $k(x, t_2)$. There is no root of condition H2 on side 2 unless also $F \subseteq \operatorname{cl}(t_1)$.
+- (O1-K): $\tau(F) = 1$, $F \subseteq \operatorname{cl}(t_2)$, and $t_1$ is Krasner approximable over $L = L_{t_2}$. Then $t_1 \notin L^{ac}$, $\partial_1$ is not continuous, $S_L$ is dense in $\hat F$, and $[S_L : L] = \infty$. Also $S_L = L \cdot A(U)$ and $[A(U) : N(U)] = \infty$ for $U = k(x, t_2)$, so FIN fails at $k(x, t_2)$ (Corollary 9.16.4, part 1). Theorem 9.58.6 describes this class exactly. There is no root of condition H2 on side 2 unless also $F \subseteq \operatorname{cl}(t_1)$.
 - (O1-W): $\tau(F) = 1$, $F \subseteq \operatorname{cl}(t_2)$, and $t_1$ is not Krasner approximable over $L = L_{t_2}$. That is, there is a real number $c$ such that each $a$ separable algebraic over $L$ with $\nu(t_1 - a) > c$ has an $L$-conjugate $\sigma a \ne a$ with $\nu(a - \sigma a) \ge \nu(t_1 - a)$. This class contains each field of (O) with $\tau(F) = 1$, $F \subseteq \operatorname{cl}(t_2)$ and $t_1 \notin \hat F^p(x, t_2)$, in particular each such field with $[\hat F : \hat F^p] = p^{m+2}$.
 
-T5-R holds in cell 4 if and only if M($F$) holds on these three classes. If FIN holds at both $k(x, t_1)$ and $k(x, t_2)$ for every field of cell 4, then (O1-K) and its mirror are empty, relative to [Du, Proposition 1.5].
+T5-R holds in cell 4 if and only if M($F$) holds on these three classes. If FIN holds at both $k(x, t_1)$ and $k(x, t_2)$ for every field of cell 4, then (O1-K) and its mirror are empty (Corollary 9.16.4, part 1).
 
-Status: a result of this project. It collects Theorem 9.10.16, Corollaries 9.11.6 and 9.11.9, Theorem 9.11.10, Lemmas 9.11.11 and 9.11.12 and Proposition 9.11.14. The parts that use Proposition 9.11.14, parts 4 and 5, are relative to [Du, Proposition 1.5]. It is a description, and it does not prove M on any of the three classes. The proof in this section has not had an outside reading.
+Status: a result of this project. It collects Theorem 9.10.16, Corollaries 9.11.6 and 9.11.9, Theorem 9.11.10, Lemmas 9.11.11 and 9.11.12 and Proposition 9.11.14. The parts that use Proposition 9.11.14, parts 4 and 5, need no [Du, Proposition 1.5], by Corollary 9.16.4, part 1. It is a description, and it does not prove M on any of the three classes. The proof in this section has not had an outside reading.
 
 This statement is not in Lean.
 
@@ -336,9 +336,9 @@ Status: open. The first question is a form of Question 9.8.26 and of Question 9.
 
 This statement is not in Lean.
 
-**Question 9.11.19 (the class (O1-K)).** Is the class (O1-K) empty? Equivalently, relative to [Du, Proposition 1.5]: for a field of cell 4 with $\tau(F) = 1$, $F \subseteq \operatorname{cl}(t_2)$ and $t_1$ Krasner approximable and transcendental over $L_{t_2}$, is $[A(U) : N(U)]$ finite at $U = k(x, t_2)$?
+**Question 9.11.19 (the class (O1-K)).** Is the class (O1-K) empty? It is empty if no field of cell 4 has $t_1$ Krasner approximable and transcendental over $L_{t_2}$. On every such field FIN fails at $k(x, t_2)$ and (C) fails (Corollary 9.16.4, part 1, and Theorem 9.58.2). So (O1-K) is the set of such fields with no datum of Theorem 9.4.6 (Theorem 9.58.6).
 
-Status: open. A yes to FIN of Question 9.7.4 at $k(x, t_2)$ empties (O1-K), relative to [Du, Proposition 1.5]. By Corollary 9.16.4, part 1, both statements hold without [Du, Proposition 1.5].
+Status: open. A yes to FIN of Question 9.7.4 at $k(x, t_2)$ empties (O1-K) (Corollary 9.16.4, part 1). The fields above that are not in (O1-K) are exactly those with a datum of Theorem 9.4.6. So the question whether there are such fields is not known to be equivalent to this question (Remark 9.58.12, item 3).
 
 This statement is not in Lean.
 

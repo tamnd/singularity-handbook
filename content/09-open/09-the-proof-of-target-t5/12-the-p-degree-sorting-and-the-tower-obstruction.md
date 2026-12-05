@@ -262,7 +262,7 @@ Theorem 9.12.7, part 1, restricts the target $t_1 \in \hat F^p$. The theory need
    - (a) Is there such a field with $F \not\subseteq \operatorname{cl}(t_1)$? M fails on each such field (Corollary 9.46.4, part 2).
    - (b) Let also $F \subseteq \operatorname{cl}(t_1)$. Does M($F$) hold?
 
-Status: open.
+Status: part 1 has the answer yes (Corollary 9.58.8). Parts 2 and 3 are open.
 
 This statement is not in Lean.
 
@@ -293,7 +293,7 @@ The link to FIN of Question 9.7.4, part 1, goes through Krasner absorption. A fi
 
 - Proposition 9.12.1, Theorem 9.12.2, Corollary 9.12.3 and Theorem 9.12.7 are results of this project. They rest on the statements of Sections 9.4, 9.8, 9.10 and 9.11 that they cite. Corollary 9.12.3, parts 2 and 4, use Proposition 9.11.14, part 1, which is not relative to [Du].
 - Corollary 9.12.4 is a restatement of Theorem 9.12.2 with the theorem of Ostrowski.
-- Examples 9.12.5, 9.12.6 and 9.12.8 are computations. Remark 9.12.9 is a remark, and its part 2 is open. Question 9.12.10 is open.
+- Examples 9.12.5, 9.12.6 and 9.12.8 are computations. Remark 9.12.9 is a remark, and its part 2 is open. Question 9.12.10 is open, except part 1, which Corollary 9.58.8 answers with yes.
 - A reading inside the project (research notes, round 7, with a referee report on them) checked the proofs of these statements in an earlier form. It found one false claim in the notes: that the field of Example 9.12.8 might be immediate over $E$. Part 6 of the example corrects it, and Theorem 9.12.7 is the general form of the correction from the referee report. The reading also found that the distance bound of the notes is Lemma 9.4.2 with $l = 1$, so this section cites Lemma 9.4.2 and adds no new lemma for it. No outside expert has read this section.
 - None of these statements is in Lean.
 

@@ -434,7 +434,7 @@ Status: open.
 
 This statement is not in Lean.
 
-A yes to part 1 for each field of (O1) gives, by Corollary 9.15.18, part 1, that $\partial_1$ is continuous on (O1). Then (O1-K) and (O1-W, disc) are empty, relative to [KT18] and [Du]. A yes to part 1 gives a yes to part 2, relative to [Du], by Proposition 9.11.14, part 4. By Corollary 9.16.4, part 3, parts 1 and 2 are equivalent with no outside input. A yes to part 2 alone already gives that $\partial_1$ is continuous, relative to [KT18] only, by Theorem 9.15.17, part 5. A yes to part 3 answers the finiteness FIN of Question 9.7.4 in the negative.
+A yes to part 1 for each field of (O1) gives, by Corollary 9.15.18, part 1, that $\partial_1$ is continuous on (O1). Then (O1-K) and (O1-W, disc) are empty, relative to [KT18, Lemma 2.4] (Corollary 9.16.4, part 2). A yes to part 1 gives a yes to part 2 by Theorem 9.16.2, part 3. On (O1-K) FIN fails at $U$ (Proposition 9.58.5, part 1). By Corollary 9.16.4, part 3, parts 1 and 2 are equivalent with no outside input. A yes to part 2 alone already gives that $\partial_1$ is continuous, relative to [KT18] only, by Theorem 9.15.17, part 5. A yes to part 3 answers the finiteness FIN of Question 9.7.4 in the negative.
 
 *A strategy for Question 9.15.21.* We state a plan, and we prove none of its steps. It comes from the referee report on the round 10 research notes. Question 9.14.19 is no longer needed for the reduction to FIN, so the plan works over $U$ and not over $L$.
 
