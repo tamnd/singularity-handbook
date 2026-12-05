@@ -111,9 +111,9 @@ By Lemma 13.9.1, part 3, a group $\mathbb{Z}^3$ has $e = 3$. So Theorem 13.9.7 c
 1. If $\delta(F) \le 3$, then $F$ is henselian rational in the sense of HR($F$) of Definition 7.1.1, $F$ has the property M, and $\nu$ has local uniformization.
 2. If $\delta(F) = 4$ and the step by a $p$-th root (UP$_3$) of Definition 7.1.2 holds for $k$, then the same conclusions hold.
 
-Status: a claim of this project with a written proof, and not an accepted theorem. Part 1 is Theorem 7.3.12 (HR), with Theorem 7.5.36 (from HR to M and local uniformization). Theorem 7.3.12 had one line by line check inside the project, and its text here had no check by a second person (its Status line). Part 2 is Theorem 7.1.3, parts 2 and 3. Part 2 of Theorem 7.1.3 is Theorem 7.4.27, part 4, a claim with a written proof, which depends on Theorem 7.4.19, and Theorem 7.4.19 quotes [Tem13, Theorem 3.2.6] and [KK05, Theorem 3.4]. Since $\Gamma$ is not finitely generated, the route of Theorem 7.1.3, part 3, through case (a) of Theorem 3.47.2 has no literature support known to the project. So we use Theorem 7.5.36 for this step, which writes each step from HR to M in Section 7.5. No outside expert has read these proofs. (UP$_3$) is open (Problem 6.11.13), so part 2 proves nothing unconditionally.
+Status: a claim of this project with a written proof, and not an accepted theorem. Part 1 is Theorem 7.3.12 (HR), with Theorem 7.5.36 (from HR to M and local uniformization). Theorem 7.3.12 had one line by line check inside the project, and its text here had no check by a second person (its Status line). Part 2 is Theorem 7.1.3, parts 2 and 3. Part 2 of Theorem 7.1.3 is Theorem 7.4.27, part 4, a claim with a written proof, which depends on Theorem 7.4.19, and Theorem 7.4.19 quotes [Tem13, Theorem 3.2.6] and [KK05, Theorem 3.4]. Since $\Gamma$ is not finitely generated, the route of Theorem 7.1.3, part 3, through case (a) of Theorem 3.47.2 has no literature support known to the project. So we use Theorem 7.5.36 for this step, which writes each step from HR to M in Section 7.5. No outside expert has read these proofs. (UP$_3$) is open on paper (Problem 6.11.13), so part 2 proves nothing unconditionally on paper. The Lean form of (UP$_3$) is proved in Lean (tamnd/singularity-lean#1035), but Theorem 7.1.3 is not proved in Lean.
 
-Lean: the statement of the wild part for local uniformization is `Singularity.LocalUniformizationWildCorankOne p 3`. It is open, and Lean has no proof of it. (UP$_m$) is stated as `Singularity.StepByPthRootProblem`, and Lean proves it with the one named hypothesis `Singularity.T3RationalMProof.LimitStepFactsRF` (tamnd/singularity-lean#1025, Volume 9, Section 7.12). Theorem 13.9.8 itself is not in Lean.
+Lean: the statement of the wild part for local uniformization is `Singularity.LocalUniformizationWildCorankOne p 3`. It is open, and Lean has no proof of it. (UP$_m$) is stated as `Singularity.StepByPthRootProblem`, and Lean proves it for each $m$ with no named hypothesis (`Singularity.T3StepByPthRootProof.stepByPthRootProblem_holds`, tamnd/singularity-lean#1035, Section 7.12). Theorem 13.9.8 itself is not in Lean.
 
 *Proof.* By Lemma 13.9.2, $(F, \nu)$ is in the Setting of Definition 7.1.1 with $m = 3$, and it is wild there, because $e(\Gamma) < 3$. By Lemma 13.9.3, $\delta(F) \le 4 = m + 1$, so the two parts cover each case.
 
@@ -148,7 +148,7 @@ The table collects the parts of the cell $(3, 1)$ over an algebraically closed f
 | $\Gamma \cong \mathbb{Z}^3$, a finite distance | 3 | any | a claim with a written proof over an algebraically closed field, no outside reading; proved in Lean | Theorem 4.1.1 (kernel K1); Lean: `Singularity.T1Proof.localUniformizationDefectOneFinitelyGenerated_holds` |
 | not finitely generated, tame | 3 | any | a claim with a written proof, no outside reading; proved in Lean (kernel K2) | Theorem 5.1.1 (Target T2); Lean: `Singularity.T2Proof.localUniformizationTameCorankOne_holds` |
 | not finitely generated, wild | 0 to 2 | 0 to 3 | open (kernel K2) | claim: Theorem 7.1.3, parts 1 and 3 (Target T3) |
-| not finitely generated, wild | 0 to 2 | 4 | open (kernel K2) | (UP$_3$) would give it: Theorem 7.1.3, parts 2 and 3; (UP$_3$) is open, Problem 6.11.13 |
+| not finitely generated, wild | 0 to 2 | 4 | open (kernel K2) | (UP$_3$) would give it: Theorem 7.1.3, parts 2 and 3; (UP$_3$) is open on paper, Problem 6.11.13, and its Lean form is proved (tamnd/singularity-lean#1035) |
 
 Over a field $k$ that is not algebraically closed, the residue field of a valuation with $d = 0$ can be a proper finite extension of $k$ (Remark 13.1.6), and none of Theorems 4.1.1, 5.1.1 and 7.1.3 applies. The complete case is then covered by [KK09, Theorem 1.5] when the residue field is separable over $k$. The rest of the cell over such a field is open (Remark 13.1.11 and Section 13.11).
 
@@ -188,7 +188,7 @@ Lean: this example is not in Lean.
 
 ### What this section does not prove
 
-- It does not prove Conjecture 13.9.6, the kernel K2. The tame part is a claim of Chapter 5, and the wild part with $\delta(F) = 4$ needs the open statement (UP$_3$).
+- It does not prove Conjecture 13.9.6, the kernel K2. The tame part is a claim of Chapter 5, and the wild part with $\delta(F) = 4$ needs the statement (UP$_3$), which is open on paper. Its Lean form is proved in Lean (tamnd/singularity-lean#1035), but Theorem 7.1.3 is not.
 - It does not prove Theorem 4.1.1, Theorem 5.1.1 or Theorem 7.1.3. It cites them with their status.
 - It does not treat the cell $(3, 1)$ over a field that is not algebraically closed.
 - It does not prove local uniformization in transcendence degree 4, and it does not prove resolution of singularities in characteristic $p$ in dimension 4 or more.
@@ -199,7 +199,7 @@ Lean: this example is not in Lean.
 - Theorem 13.9.4 is Theorem 4.1.1, a result of this project with cited input and no outside reading. Until an outside reading it is a claim with a written proof. Its part on local uniformization and its part on the property M are proved in Lean for each prime $p$ (tamnd/singularity-lean#667 and #712).
 - Corollary 13.9.5 follows from Theorem 4.1.1. Its Lean form is proved, and so is its form for the cell over an algebraically closed field (tamnd/singularity-lean#810).
 - Conjecture 13.9.6 (kernel K2) is open.
-- Theorems 13.9.7 and 13.9.8 are claims of this project with written proofs and no outside reading. Part 2 of Theorem 13.9.8 assumes the open statement (UP$_3$), and it rests on [Tem13, Theorem 3.2.6] and [KK05, Theorem 3.4] through Theorem 7.4.19.
+- Theorems 13.9.7 and 13.9.8 are claims of this project with written proofs and no outside reading. Part 2 of Theorem 13.9.8 assumes the statement (UP$_3$), which is open on paper and whose Lean form is proved in Lean (tamnd/singularity-lean#1035), and it rests on [Tem13, Theorem 3.2.6] and [KK05, Theorem 3.4] through Theorem 7.4.19.
 - Conjecture 13.9.6 is in Lean as a definition with no proof. In Lean it gives the cell $(3, 1)$, and Target T3 gives it (tamnd/singularity-lean#810). Target T3 is open, so K2 stays open.
 - Proposition 13.9.9 is a step of logic. Its Lean form `Singularity.localUniformization_of_tame_of_wild` is proved, with open hypotheses.
 
