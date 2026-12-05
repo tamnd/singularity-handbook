@@ -179,6 +179,8 @@ This statement is not in Lean.
 
 *Proof.* Parts 1 to 3 are the negations of (v), (i), (ii) and (vi) of Corollary 9.65.4, which are equivalent to (C). (4) A dense subfield $E'$ has $\operatorname{trdeg}_kE' \le m + 2$, and by part 1 it is not at most $m + 1$. In Proposition 9.62.4, part 1, $s \ge 1$ means $\operatorname{trdeg}_kE' \le m + 1$. Theorem 9.62.10, part 3, assumes $\operatorname{trdeg}_kE' \le m + 1$ for a dense $E'$. (5) A field of (O1-bi, disc) lies in (O), so by part 1 it has no dense subfield of transcendence degree $3 = m + 1$. So (D3) holds exactly when there is no such field. (6) Parts 1 and 3. $\square$
 
+The remaining route through Proposition 9.62.11, iterated along the ladder of Section 9.72, is Theorem 9.78.6.
+
 **Remark 9.65.8 (the completion principle at transcendence degree $m + 1$).** Let $E'$ be a dense subfield of $F$ with $\operatorname{trdeg}_kE' = m + 1$. Then $E'$ is a valued function field over $k$ of rank one (Definition 3.45.1, part 3). Its value group is $\Gamma$, finitely generated of rational rank $m$, and its residue field is $k$, because its completion is $\hat F$. So Theorem 4.1.3 gives M($E'$). If $F$ is separably generated over $E'$, then Theorem 3.45.12 gives M($F$). This holds for each $m \ge 2$, and it removes the restriction $\operatorname{trdeg}_kE' \le 3$ of Theorem 9.62.10, part 2. By Corollary 9.65.4 such an $E'$ exists only under (C), and then M($F$) is already known. So on (O) the remark has no instance.
 
 Status: a remark from the d3 research notes, checked by the referee report on them. Theorem 4.1.3 rests on Theorem 4.1.2.
@@ -242,6 +244,8 @@ So the two halves of (N2) differ. No finite chain of the tools of Proposition 9.
 **Remark 9.65.12 (the ladder fields).** Let $F$ lie in (O). The ladder fields $P_{i, n}$ carry data of T5-R for each $n \ge 1$ (Proposition 9.72.13, part 1), with no further hypothesis. Let $\partial_i$ be not continuous. Then $P_{i, n}$ is dense in $F$ and $\hat P_{i, n} = \hat F$ (Proposition 9.72.13, part 2). A dense subfield of $P_{i, n}$ is dense in $F$, so by Corollary 9.65.7, part 1, $P_{i, n}$ has no dense subfield of transcendence degree at most $m + 1$, and (C) fails for $P_{i, n}$ for all coordinates (Corollary 9.65.7 for $P_{i, n}$, or Proposition 9.72.13, part 2). Also $P_{i, n} \notin \mathcal H(F)$. Whether $P_{i, n}$ lies in (O) is open (Section 9.72, What stays open, item 2). If FIN holds at both bases, then, relative to [KT18, Lemma 2.4], both derivations are continuous (Corollary 9.15.18, part 3), and (O1-bi, disc) is empty (Theorem 9.62.12, part 4).
 
 Status: a remark from the d3 research notes, checked by the referee report on them, with the correction of the referee report on the q34516 notes: the ladder fields carry data of T5-R on all of (O), with no conditional. The density claims rest on Corollary 9.65.7, so on Theorem 4.1.2, part 1, and on Section 9.10. The claim on FIN is relative to [KT18, Lemma 2.4].
+
+Proposition 9.78.11 reads this remark on the ladder steps: no base of the form of Theorem 9.78.9 exists there. Theorem 9.78.6 splits (O1-bi, disc) into the fields whose ladder leaves (O) and the fields whose ladder stays in (O).
 
 ### Part E. Hypothesis 3.57.7
 
