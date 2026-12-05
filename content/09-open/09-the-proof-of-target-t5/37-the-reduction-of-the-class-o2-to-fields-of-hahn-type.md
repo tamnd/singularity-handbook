@@ -358,7 +358,7 @@ We return to the bases of Section 9.33, and to the case $R = \{0\}$. After the n
 
 Status: a result of this project from the round 28 research notes, checked by the referee report on them. The proof in this section has not had an outside reading.
 
-This statement is not in Lean.
+Lean: `Singularity.T5ConditionNR.theorem_9_37_16` for $\Gamma_0$ with a finite $\mathbb{Z}$-basis, and `Singularity.T5ConditionNR.conditionNR_of_recurringEqZero` for $\Gamma_0$ free of finite rank (tamnd/singularity-lean#1032). The core of the proof is `Singularity.T5ConditionNR.exists_not_isSumOfTerms`. Lean does not assume the normalization: `Singularity.T5ConditionNR.eventually_mem_pPow_one` proves that all but finitely many $\delta_n$ lie in $p\Gamma_0$ when $R = \{0\}$. The step $\bigcap_lp^l\Gamma_0 = 0$ is `Singularity.T5ConditionNR.eq_zero_of_forall_mem_pPow`. In Lean $\Gamma_0$ is any subgroup of $\mathbb{R}$ with a finite basis, and the Lean index $n$ is the handbook index $n + 1$.
 
 *Proof.* Suppose that there is $N_0$ such that for every $n \ge N_0$
 $$\frac{\delta_n}p = \delta_{m_1} + \cdots + \delta_{m_j}$$
@@ -368,7 +368,7 @@ for some $j \ge 1$ and some indices $m_1, \dots, m_j$. Every term is positive an
 
 Status: a result of this project from the round 28 research notes, checked by the referee report on them. It removes the hypothesis of finite depth from Proposition 9.33.42 and the hypothesis (NR) from the corresponding result of Section 9.34. The proof in this section has not had an outside reading.
 
-This statement is not in Lean.
+Lean: `Singularity.T5RegimeANonempty.corollary_9_37_17` and `Singularity.T5RegimeANonempty.corollary_9_37_17_series` (tamnd/singularity-lean#1046) prove the first claim from the open statement `Singularity.T5RegimeANonempty.HenselizationInClosure`, which is Lemma 3.57.1, part 1, for the subfields of `HahnSeries ℝ k`. They give that $Z$ is not in the completion of $L$ and $Z \notin L$, and the second also gives $Z^p = Y$ and $[L(Z) : L] = p$, with the coefficients of $Y$ written as $c_n = a_n^p$. `Singularity.T5RegimeANonempty.not_isInClosure_baseField` proves that $Z$ is not in the completion of $B$, with no open hypothesis. The step of the proof about exponents and supports is in `Singularity.T5ConditionNR` (tamnd/singularity-lean#1032): `finite_rep_of_locFin`, `finite_coeff_ne_zero`, `not_orderTop_sub_pos` and `not_orderTop_sub_pos_of_recurringEqZero`. For the members, `Singularity.T5RegimeANonempty.regimeA_members` gives only the distances (see Proposition 9.33.42). The immediacy of $L(Z)/L$ and the claim that the elements $z$ are members of regime (A) are not in Lean.
 
 *Proof.* We follow the proof of Proposition 9.33.42 and change one step. The extension $L(Z)/L$ is immediate and purely inseparable of degree $p$ by Proposition 9.33.30, with $\rho_0 = 0$. Suppose that some element of the completion of $L$ has a distance greater than $0$ from $Z$. As in that proof, there is $P = \sum_{j \le d}a_jY^j$ with $a_j \in K_0$ and $\nu(Z - P) > 0$, and $P$ has the coefficient $c_n^{1/p}$ at $-\delta_n/p$ for every $n$. Let $N'$ be the infinite set of $n$ given by Theorem 9.37.16, so that $\delta_n/p$ is not a finite sum of terms of the sequence for $n \in N'$. In that proof $N'$ is the set of $n$ with $\delta_n \notin p^{a+1}\Gamma_0$. The argument of that proof, with this $N'$, gives an infinite subset of $N'$ on which
 $$\frac{\delta_n}p = \sum_{i \in T}\delta_{m_i(n)}$$
@@ -378,7 +378,7 @@ with a nonempty set $T$ of at most $d$ indices. This contradicts the choice of $
 
 Status: a result of this project from the round 28 research notes, checked by the referee report on them, after a repair, which we apply: the sequence $(6 - 3\sqrt3)^n$ is not a new case. The notes and the referee checked the depths with exact arithmetic for small $n$.
 
-This statement is not in Lean.
+Lean: the claims on the first sequence are in `Singularity.T5ConditionNR` (tamnd/singularity-lean#1032): `exSeq_isExponentSeq`, `exSeq_mem_pPow` and `exSeq_not_mem_pPow` (the depth), `exSeq_recurringEqZero` ($R = \{0\}$), `exSeq_eventually_mem_pPow` (the depth of Proposition 9.33.42 is infinite) and `exSeq_conditionNR`. The comparison with Section 9.34 is `Singularity.T5RegimeANonempty.exSeq_conj_neg` (tamnd/singularity-lean#1046). The claims on the second sequence are `seq3_isExponentSeq`, `seq3_mem_pPow`, `seq3_not_mem_pPow`, `seq3_recurringEqZero`, `seq3_eventually_mem_pPow` and `seq3_not_isSumOfTerms`, in `Singularity.T5RegimeANonempty`. Here `seq3_not_isSumOfTerms` uses `not_isSumOfTerms_of_conj`, which is Theorem 9.34.19, part 3. For these sequences, Corollary 9.37.17 is proved in Lean only from the open statement `HenselizationInClosure`.
 
 The members of regime (A) over these bases have the form $z = \mu Z + w$. Those with conditions (a) and (b) for some decomposition have M by Theorem 9.37.12, and that theorem adds the decompositions with $Y^{1/q}$ for $q = p^e$.
 
@@ -426,7 +426,8 @@ Four steps are in order. First, decide the type of $Y$ over $K_0(z)$, that is th
 - Theorem 9.37.2 and Theorem 9.37.5 use [Kuh10, Theorem 1.1] through (D) of Section 9.23. Proposition 9.37.10 does not use the clauses of Corollary 9.19.6, part 3, that are relative to [Ax70].
 - The upper bound $\lambda_1 \le 0$ in Corollary 9.37.6 and the restriction to $\tau = 2$ in Corollary 9.37.9 come from the referee report.
 - The notes contain heuristic remarks on another choice of the first generator and on an iteration of the exchange. They are not results, and this section does not use them.
-- None of the statements of this section is in Lean.
+- Theorem 9.37.16 is in Lean (tamnd/singularity-lean#1032), and so is Example 9.37.18, except its use of Corollary 9.37.17 (tamnd/singularity-lean#1032 and #1046). Corollary 9.37.17 is proved in Lean from the open statement `HenselizationInClosure` (Lemma 3.57.1, part 1). The Lean lines give the details.
+- Exercises 6 and 7 are in Lean, in `Singularity.T5ConditionNR` (tamnd/singularity-lean#1032). Exercise 6 is `exSeq_not_isSumOfTerms`. Exercise 7 is `halfSeq_recurringEqZero`, `not_halfSeq_conditionNR` and `dyadic_no_finite_basis`. None of the other statements of this section is in Lean.
 - No outside expert has read this section.
 
 ### Notes and references
