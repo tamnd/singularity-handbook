@@ -32,7 +32,7 @@ Theorem 11.8.8, part 1, does not treat the step. It proves M($E'$) directly from
 
 In addition, the map $y \mapsto y^p$ is an isomorphism of fields $E' \to E^p(a)$, and $\nu(y^p) = p\nu(y)$. So $E'$ and $E^p(a)$ are the same valued field, with the values multiplied by $p$.
 
-This statement is not in Lean. A regular system of parameters is a $p$-basis by `Singularity.regularParametersArePBasis`.
+Lean: the equivalence of statements 1 and 2 is `Singularity.T7UnobstructedStep.exists_pow_eq_adjoin_eq_top_iff` (tamnd/singularity-lean#1133), with no open Prop. In statement 1 the root is an element $\eta \in E'$ with $\eta^p = g$ and $E[\eta] = E'$. The field $E^p(a)$ is the predicate `Singularity.T7UnobstructedStep.MemPthAdjoin`. Statement 3 and the last claim, on the Frobenius map, are not in Lean. A regular system of parameters is a $p$-basis by `Singularity.regularParametersArePBasis`.
 
 Status: classical in substance, and we give the proof. Lemma 7.10.14 is the analogue in a complete field. We do not claim that the lemma is new.
 
@@ -55,7 +55,7 @@ So the step is a property of the subfield $E^p(a)$ of $E$. For each $g \in E^p(a
 3. An element $g \in E$ is *of type T on $R$* if $g \in \mathfrak{m}_R \setminus \mathfrak{m}_R^2$ and $R$ has a regular system of parameters $(g, y_2, \dots, y_{m+1})$ whose values $\nu(g), \nu(y_2), \dots, \nu(y_{m+1})$ span a $\mathbb{Q}$-vector space of dimension $m$.
 4. Let $a \in E \setminus E^p$. The step $E(a^{1/p})/E$ is *unobstructed* if there is a good ring $R$ of $E$ and a generator $g \in E^p(a) \setminus E^p$ of type M or of type T on $R$. Otherwise it is *obstructed*.
 
-This statement is not in Lean. Good rings are `Singularity.IsGoodRing`.
+Lean: parts 2, 3 and 4 are `Singularity.T7UnobstructedStep.IsTypeM`, `Singularity.T7UnobstructedStep.IsTypeT` and `Singularity.T7UnobstructedStep.IsUnobstructedStep` (tamnd/singularity-lean#1133). In Lean, $g$ is of type T on $R$ if $R$ is a good ring with some parameters $(x', t')$ and $g$ is one of them. This is the form that the proof of Lemma 11.29.5, part 3, uses. Its equivalence with part 3 is not in Lean. Part 1 is not in Lean. Good rings are `Singularity.IsGoodRing`.
 
 Status: a definition of this project.
 
@@ -101,7 +101,7 @@ Status: result of this project, not in a journal. No outside referee has read th
 2. Let $F = E(\eta)$ with $\eta^p = g$, with the unique extension of $\nu$. The ring $S = R[\eta] \cong R[Y]/(Y^p - g)$ is a regular local ring of dimension $m + 1$, essentially of finite type over $k$, with fraction field $F$ and dominated by $\nu$. If $(g, y_2, \dots, y_{m+1})$ is a regular system of parameters of $R$, then $(\eta, y_2, \dots, y_{m+1})$ is a regular system of parameters of $S$.
 3. If $g$ is of type T on $R$, then $S$ is a good ring of $F$. Its parameters are $m$ elements of $(\eta, y_2, \dots, y_{m+1})$ with linearly independent values, and the remaining element.
 
-This statement is not in Lean.
+Lean: parts 2 and 3 are `Singularity.T7UnobstructedStep.exists_isGoodRing_of_pow_eq_param` (tamnd/singularity-lean#1133), with no open Prop, for $g = t$ where $R$ has the parameters $(x, t)$. It gives a good ring of $F$ with the parameters $(x, \eta)$ that contains $R$. It holds for each $\ell > 0$ in the place of $p$. The isomorphism $S = R[\eta] \cong R[Y]/(Y^p - g)$ is not in Lean. Part 1 is not in Lean.
 
 Status: result of this project, not in a journal. No outside referee has read this proof. The proof is elementary, with no cited input.
 
@@ -117,7 +117,7 @@ If $g$ is of type T, the lemma gives the good ring with no toric chart. If $g \i
 
 **Theorem 11.29.6 (the criterion).** Let $E$ be in the Setting with a good ring $R$, let $a \in E \setminus E^p$, and let $E' = E(a^{1/p})$. Assume that $E^p(a)$ contains an element $g$ of type M or of type T on $R$. Equivalently, there is such a $g$ with $dg \in E \cdot da$. Then $E'$ has a good ring $S$ with $R \subseteq S$. So M($E'$) holds, and $\nu$ has local uniformization on $E'$. In particular each unobstructed step has a good ring above.
 
-This statement is not in Lean. The chart of type M is `Singularity.T7RamifiedStep.exists_isGoodRing_of_pow_eq`.
+Lean: the form M is `Singularity.T7UnobstructedStep.hasPropertyM_of_isUnobstructedStep` (tamnd/singularity-lean#1133), with no open Prop. If the step is unobstructed, then M($E'$) holds. It asks neither M($E$) nor case D. Its proof uses the chart of type M (`Singularity.T7RamifiedStep.exists_isGoodRing_of_pow_eq`), the chart of type T and Proposition 3.50.7. The good ring $S \supseteq R$ for the given $R$ and the form with $dg \in E \cdot da$ are not in Lean.
 
 Status: result of this project, not in a journal. No outside referee has read this proof. The good ring $S$ needs no cited input for type T, and [Ful93, Section 2.6] through Lemma 3.50.2 for type M. Theorem 3.47.2 is not used for $S$. The last sentence on M($E'$) and local uniformization uses Proposition 3.50.7, so Theorem 3.47.2, with its cited input [Kuh10, Theorem 1.1], [Nar21], [NN, Section 7].
 
@@ -235,7 +235,7 @@ This covers each $a \in E \setminus E^p$ with $da \in E \cdot dg$ for some $g \i
 
 **Problem 11.29.17 (the obstructed step).** Let $(E, \nu)$ be a wild field of the Setting with $m = 3$ and a good ring, let $a \in E \setminus E^p$, and assume that the step $E' = E(a^{1/p})$ is in case D, with $d(E') = 4$, and obstructed in the sense of Definition 11.29.2. Show that $E'$ has a good ring. Or show that no such step exists.
 
-Status: open. This statement is not in Lean.
+Status: open. This statement is not in Lean in this form. Its form for the property M, for each $m$, is the Prop `Singularity.PropertyMObstructedStep` (tamnd/singularity-lean#1133), stated and open. By `Singularity.T7UnobstructedStep.propertyMPthRootStep_iff_obstructed`, the form M of Target T7 holds if and only if this Prop holds.
 
 By Theorem 11.29.6, Problem 11.9.9 holds for each unobstructed step. So Problem 11.9.9 for $m = 3$ and $d(E') = 4$ reduces to Problem 11.29.17. Theorem 11.29.8 and Corollary 11.29.9 can also reach some obstructed steps, so the reduction can be smaller. Problem 11.29.17 is the new smallest open statement in the form of Problem 11.9.9. We do not know an obstructed step. We do not know one in the field of Example 11.29.13 either. Since $d(E) = d(E') = 4$ (Section 11.9), Proposition 11.29.10 shows, given the claim of Corollary 6.8.14, that an obstructed step has generators of arbitrarily small positive value, all of them in $p\Lambda_R$ on the ring where they are monomials. We also do not know if a good ring of $E'$ makes the step unobstructed. Given the claims of Corollary 11.27.4, each step over the field of Example 11.29.13 has a good ring, obstructed or not.
 
@@ -269,7 +269,7 @@ The link with Section 11.28. In an instance of Problem 11.28.9 put $a = t^{p^j} 
 - The examples rest on the claims Corollary 6.10.17 and Theorem 6.10.15.
 - Problem 11.29.17 is open in this handbook. Problem 11.28.9 for an obstructed link is open.
 - The lattice of Example 11.29.13, the kernel of the chart of type M for the values $(1/p, \gamma_2, \gamma_3, 1/p^2)$, the Frobenius expansion of $x_1t^p$ on truncated Hahn series, the differentials and the ratio of Example 11.29.14, the descent identity of Proposition 11.29.10, the differential of Example 11.29.15, the linear parts of the generators and the bound of Lemma 11.29.3, part 2, on random matrices were checked by a computer with sympy over $\mathbb{F}_p$ for $p \in \{2, 3, 5, 7\}$, as the case asks. This check is part of this project. It is not an outside referee.
-- Lean: the chart of type M is `Singularity.T7RamifiedStep.exists_isGoodRing_of_pow_eq` with $\ell = p$, with no open Prop. The rest of the section is not in Lean.
+- Lean: the chart of type M is `Singularity.T7RamifiedStep.exists_isGoodRing_of_pow_eq` with $\ell = p$, with no open Prop. Lemma 11.29.1, statements 1 and 2, Definition 11.29.2, parts 2 to 4, Lemma 11.29.5, parts 2 and 3, and the form M of Theorem 11.29.6 are in Lean with no open Prop (tamnd/singularity-lean#1133). The form M of Target T7 is equivalent in Lean to the Prop `Singularity.PropertyMObstructedStep`, the form M of Problem 11.29.17, which is open (`Singularity.T7UnobstructedStep.propertyMPthRootStep_iff_obstructed`). Lemma 11.29.1, statement 3, Lemma 11.29.3, Lemma 11.29.5, part 1, the fibration, the descent and the examples are not in Lean.
 
 ### Notes and references
 

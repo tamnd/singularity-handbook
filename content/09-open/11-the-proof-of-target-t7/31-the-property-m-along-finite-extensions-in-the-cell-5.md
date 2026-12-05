@@ -93,7 +93,7 @@ For $s = 1$ the field $E'$ is in Setting RF, and Theorem 3.47.2 gives M($E'$), s
 
 Then M($F$) holds, and $\nu$ has local uniformization on $F$.
 
-This statement is not in Lean. For $s = 1$ and $\ell = p$ the conclusion of part 1 is the Prop `Singularity.PropertyMRamifiedRadicalStep`, which `Singularity.T7GoodRing.propertyMRamifiedRadicalStep` proves from the open Prop `Singularity.T3Assembly.RationalM`.
+This statement is not in Lean in this form. For $s = 1$ and $\ell = p$ the conclusion M($F$) of part 1 is the Prop `Singularity.PropertyMRamifiedRadicalStep`. `Singularity.T7RadicalStepM.propertyMRamifiedRadicalStep` (tamnd/singularity-lean#1128) proves it with no hypothesis, by this proof and Proposition 11.31.4. The step for one field is `Singularity.T7RadicalStepM.hasPropertyM_of_pow_eq`.
 
 Status: result of this project, not in a journal. No outside referee has read this proof. Its cited input is [Ful93, Section 2.6], through Lemma 3.50.2. It does not use Theorem 3.47.2 or Target T5. It rests on Lemmas 3.50.2, 3.50.3 and 3.50.4, Proposition 3.50.12, the proofs of Lemmas 3.50.9 and 3.50.10 and of Proposition 3.50.13, Lemma 3.45.6 and Proposition 11.31.4. These are results of this project with written proofs, and no outside referee has read them.
 
@@ -111,7 +111,7 @@ is a monomial in $x''$ times a unit of $S''$, with an exponent in $\mathbb{N}^m$
 
 Step 6 ($A \subseteq S''$). Each nonzero $b_j$ has $\nu(b_j) \ge 0$, so $b_j \in S''$ by Step 5. So $B \subseteq S''$. An element of $B \setminus \mathfrak{q}$ has the value $0$, so it is a unit of $S''$ by rule (U). So $A \subseteq S''$. This proves MG($F$). Proposition 11.31.4 gives M($F$), and Lemma 3.45.6 gives local uniformization. $\square$
 
-For $s = 1$ the theorem gives M($F$) from M($E$) for the steps of Lemma 3.50.10 and Proposition 3.50.13 without Theorem 3.47.2. The handbook proofs of those results pass through Proposition 3.50.7, and so through Theorem 3.47.2. For $s = 1$ and $\ell = p$ the hypotheses of part 1 are those of the Prop `Singularity.PropertyMRamifiedRadicalStep`: the transcendence degree $m + 1$, the rational rank $m$, rank one (Krull dimension $1$), the residue field $k$, M($E$), $\nu(g) \notin p\Gamma_E$, $F = E(\theta)$ and each extension of $\nu$ to $F$. So this route would prove that Prop with no use of `Singularity.T3Assembly.RationalM`. It is not in Lean.
+For $s = 1$ the theorem gives M($F$) from M($E$) for the steps of Lemma 3.50.10 and Proposition 3.50.13 without Theorem 3.47.2. The handbook proofs of those results pass through Proposition 3.50.7, and so through Theorem 3.47.2. For $s = 1$ and $\ell = p$ the hypotheses of part 1 are those of the Prop `Singularity.PropertyMRamifiedRadicalStep`: the transcendence degree $m + 1$, the rational rank $m$, rank one (Krull dimension $1$), the residue field $k$, M($E$), $\nu(g) \notin p\Gamma_E$, $F = E(\theta)$ and each extension of $\nu$ to $F$. So this route proves that Prop with no use of `Singularity.T3Assembly.RationalM`. The Lean proof `Singularity.T7RadicalStepM.propertyMRamifiedRadicalStep` (tamnd/singularity-lean#1128) follows this route.
 
 **Corollary 11.31.7 (towers, Galois steps and the step of T7 in case R).** Let $(E, \nu) \in \mathcal{C}(n, k)$ with $m \ge 1$ and M($E$).
 
@@ -121,7 +121,7 @@ For $s = 1$ the theorem gives M($F$) from M($E$) for the steps of Lemma 3.50.10 
 
 In each case $\nu$ has local uniformization on the top field.
 
-This statement is not in Lean. For $s = 1$ part 3 has the form of Theorem 11.8.7, statements 1 and 2, which is `Singularity.T7PropertyMStep.propertyMPthRootStep_iff_defect`.
+This statement is not in Lean in this form. For $s = 1$ the first claim of part 3 is `Singularity.T7RadicalStepM.propertyMPthRootStepRamified` (tamnd/singularity-lean#1128), with no open Prop. For $s = 1$ the second claim of part 3 has the form of Theorem 11.8.7, statements 1 and 2, which is `Singularity.T7RadicalStepM.propertyMPthRootStep_iff_defect`, with no open Prop.
 
 Status: result of this project, not in a journal. No outside referee has read this proof. Its cited input is [Ful93, Section 2.6] through Lemma 3.50.2, [Stacks] for the lifting of simple roots, and [Lan02, Chapter VI, Theorem 1.12 and Section 6] in part 2. Besides Theorem 11.31.6, it rests on Lemma 3.45.8 and on the proof of Corollary 3.50.11, part 1, results of this project that no outside referee has read, and on Theorem 11.3.6, part 1, which is classical. It does not use Theorem 3.47.2 or Target T5.
 
@@ -261,7 +261,7 @@ $$\theta = x'^{-2}_1x'^{-2}_2\zeta^{-1}(1 + x'_1x'_2\zeta).$$
 - Theorem 11.31.6 and Corollary 11.31.7 do not use Theorem 3.47.2, Target T5 or any open statement. They rest on results of Sections 3.45 and 3.50 and on Proposition 11.31.4, results of this project that no outside referee has read. The statements M in Examples 11.31.14 and 11.31.17 rest on the case $\lambda_2 = \infty$ of T5-M(2), and so on the claims Proposition 9.3.2 and Proposition 3.45.10. Theorem 11.31.12, part 4, is conditional on T5-R with $m = 2$, which is open in the cell 4 of Chapter 9, on IGU(2) or GR(2), which is open, and on the claims Proposition 9.3.2 and Proposition 3.45.10. Proposition 11.31.11 is conditional on T5-HR and on Question 3.59.15.
 - Problem 11.31.13 is open.
 - The identities of Examples 11.31.15, 11.31.16 and 11.31.17, the sign chart of Exercise 1, the counts $c + n = d + e$ of the charts for $m \le 4$ and $s \le 3$, and the identity $f - \wp(a_0) = f'$ over $\mathbb{F}_p$ for $p \in \{2, 3, 5, 7\}$ were checked by a computer with sympy. This check is part of this project. It is not an outside referee.
-- Nothing in this section is in Lean. Good rings of corank $1$ are `Singularity.IsGoodRing`, M is `Singularity.HasPropertyM`, the data of Target T5 are `Singularity.T5Data`, and the step from M to local uniformization is `Singularity.hasLocalUniformization_of_hasPropertyM`.
+- For $s = 1$, the form M of Theorem 11.31.6, part 1, with $\ell = p$, and of Corollary 11.31.7, part 3, is in Lean with no open Prop (`Singularity.T7RadicalStepM.propertyMRamifiedRadicalStep` and `Singularity.T7RadicalStepM.propertyMPthRootStepRamified`, tamnd/singularity-lean#1128). The rest of this section is not in Lean. Good rings of corank $1$ are `Singularity.IsGoodRing`, M is `Singularity.HasPropertyM`, the data of Target T5 are `Singularity.T5Data`, and the step from M to local uniformization is `Singularity.hasLocalUniformization_of_hasPropertyM`.
 
 ### Notes and references
 
