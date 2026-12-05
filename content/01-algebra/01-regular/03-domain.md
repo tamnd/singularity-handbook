@@ -1,6 +1,6 @@
 ---
 title: A regular local ring is a domain
-nodes: [SG0000000J]
+nodes: [SG0000000J, SG00000023]
 sources: [AM69, Mat, Stacks, Ser55, Mathlib, HirLean]
 status: drafted
 drafted_by: writer
@@ -213,8 +213,10 @@ Property (D) is stronger than integral closure in general. For example, a valuat
 
 A regular local ring has two more properties that this section does not prove.
 
-1. A regular local ring is a unique factorization domain. This is the theorem of Auslander-Buchsbaum [Mat, Theorem 20.3]. This section does not prove it, and it is not yet in Lean. The project has the node SG00000023 for this result. A unique factorization domain is integrally closed, so the theorem implies that a regular local ring is integrally closed. This section proves that consequence in a direct way, without unique factorization (Theorem 1.3.12).
+1. A regular local ring is a unique factorization domain. This is the theorem of Auslander-Buchsbaum [Mat, Theorem 20.3]. This section does not prove it, but the Lean library of the project proves it (see the Lean line after this list and the last paragraph of the Lean proof below). The project has the node SG00000023 for this result. A unique factorization domain is integrally closed, so the theorem implies that a regular local ring is integrally closed. This section proves that consequence in a direct way, without unique factorization (Theorem 1.3.12).
 2. Let $R$ be a regular local ring and let $\mathfrak{p}$ be a prime ideal. Then $R_\mathfrak{p}$ is a regular local ring. This is a theorem of Serre [Ser55], and its proof uses homological algebra: a Noetherian local ring is regular if and only if it has finite global dimension [Mat, Theorems 19.2 and 19.3]. The project has the node SG0000000H for this result. Sections 1.5 and 1.6 prove it: it is Corollary 1.6.9, and in Lean it is `Singularity.Algebra.isRegularLocalRing_localization`.
+
+Node: SG00000023 · Lean: `Singularity.Algebra.uniqueFactorizationMonoid_of_isRegularLocalRing`
 
 The second property is important for geometry. It says that the set of regular points of a scheme is stable under generization, and it is the first step to prove that the regular locus is open. Sections 1.7 to 1.9 prove that the regular locus of a scheme of finite type over a field is open, and the chapter of this volume on excellence returns to this question.
 
@@ -227,6 +229,8 @@ Prime avoidance is the Mathlib lemma `Ideal.subset_union_prime`. The step $\math
 The Lean form of Corollary 1.3.4 is affine. Let $A$ be a commutative ring and let $\mathfrak{q}$ be a prime ideal such that $A_\mathfrak{q}$ is a regular local ring. The theorem `Singularity.Algebra.existsUnique_minimalPrimes_le_of_isRegularLocalRing` in the file `Singularity/Algebra/RegularComponent.lean` states that exactly one minimal prime of $A$ is contained in $\mathfrak{q}$. The minimal primes of $A$ in $\mathfrak{q}$ correspond to the minimal primes of $A_\mathfrak{q}$, and Theorem 1.3.3 gives that $A_\mathfrak{q}$ is a domain, so its only minimal prime is $(0)$. The irreducible components of $\operatorname{Spec} A$ through $\mathfrak{q}$ are the closed sets $V(\mathfrak{p})$ for these minimal primes $\mathfrak{p}$. The scheme form is not yet in Lean.
 
 The proof of Theorem 1.3.12 is in the file `Singularity/Algebra/RegularIntegrallyClosed.lean`. The induction is the theorem `Singularity.Algebra.isDvdClosed_of_isRegularLocalRing_of_ringKrullDim_eq`, which quantifies over all regular local rings of a given dimension, as in the proof of Theorem 1.3.3. The link with integral closure goes through the Mathlib notion `IsAlmostIntegral`: the theorem `Singularity.Algebra.IsDvdClosed.mem_range_of_isAlmostIntegral` says that each almost integral element of the fraction field of a domain with property (D) is in the ring, and Lemma 1.3.6 follows from it. Lemma 1.3.8 is the Mathlib lemma `WfDvdMonoid.max_power_factor`, which applies because a Noetherian domain has the ascending chain condition on principal ideals. Step 3 of Proposition 1.3.11 uses the intersection theorem of Krull in the form `Ideal.iInf_pow_smul_eq_bot_of_isLocalRing`, with the ideal $(x)$ in place of $\mathfrak{m}$ and the module $R/(b)$. Corollary 1.3.13 uses the Mathlib lemma `IsIntegral.of_pow`.
+
+The theorem of Auslander and Buchsbaum, item 1 of the list in the last part of this section, is `Singularity.Algebra.uniqueFactorizationMonoid_of_isRegularLocalRing` in the file `Singularity/Algebra/RegularUFD.lean` (tamnd/singularity-lean#1102). The proof is the proof of Kaplansky, by induction on the dimension. Let $x \in \mathfrak{m} \setminus \mathfrak{m}^2$. Then $R/(x)$ is regular, so $x$ is a prime element, and by the criterion of Nagata it is sufficient to show that $R[1/x]$ is factorial. Let $P$ be a prime ideal of $R[1/x]$ of height 1. The local rings of $R[1/x]$ have a smaller dimension, so $P$ is principal at each prime by induction (`Singularity/Algebra/RegularUFDLocal.lean`, tamnd/singularity-lean#1086). Thus $P$ is invertible (`Singularity/Algebra/LocallyPrincipalIdeal.lean`, tamnd/singularity-lean#1099). The ideal $P$ has a finite free resolution, because $P \cap R$ has one over the regular ring $R$ (`Singularity/Algebra/FiniteFreeResolution.lean`, tamnd/singularity-lean#1070) and localization keeps it (`Singularity/Algebra/FiniteFreeResolutionLocalization.lean`, tamnd/singularity-lean#1071). A projective module with a finite free resolution is stably free (`Singularity/Algebra/StablyFreeResolution.lean`, tamnd/singularity-lean#1071), and an invertible ideal that is stably free is principal (`Singularity/Algebra/LocallyPrincipalIdeal.lean`). So $P$ is principal.
 
 ### Notes and references
 

@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Changed
+
+- Volume 1, Section 1.3: the theorem of Auslander and Buchsbaum (a regular local ring is factorial, [Mat, Theorem 20.3], node SG00000023) gets a Node line with `Singularity.Algebra.uniqueFactorizationMonoid_of_isRegularLocalRing` (tamnd/singularity-lean#1102), and the Lean proof subsection names the files of its steps (tamnd/singularity-lean#1070, #1071, #1086 and #1099). The list of what the section does not prove no longer says that the theorem is not in Lean.
+- Volume 4, Section 1.1: the Lean lines of Definition 1.1.1 and Theorem 1.1.2 now give the blowup of a locally Noetherian scheme along an ideal sheaf, `Singularity.exists_isBlowup` and `Singularity.isBlowup_schemeBlowupTo` (tamnd/singularity-lean#1078).
+- Volume 9, Section 12.7: the Node lines of Lemmas 12.7.6 and 12.7.7 now give their Lean forms for the models of Zariski, and a new Lean line under Theorem 12.7.13 gives the projective bridge (Step 5 in the model form), `Singularity.T8RegularLocalUFD.weakPrincipalizationProjBridge` and `Singularity.T8RegularLocalUFD.patchFour_of_kernelOneTwo_allFields` (tamnd/singularity-lean#1107) and `Singularity.T8BridgeProj.weakPrincipalizationProjBridge_of_regularLocalUFD` (tamnd/singularity-lean#1092). The text and the status list no longer say that the bridge is open in Lean (#736).
+
 ## [0.14.4] - 2026-12-05
 
 ### Added
