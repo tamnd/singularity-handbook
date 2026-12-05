@@ -274,7 +274,7 @@ This statement is not in Lean.
 
 (2) Part 1 would give $0 = s_g \le \chi_E < 0$. In (D-33), $s_g = 0$ by Proposition 9.40.13, part 1. $\square$
 
-In Theorem 9.32.21 the bound holds: $s_g = 5 - 5\sqrt2 \le 1 - \sqrt2$ in (a), and the class supremum $4 - 6\sqrt2$ is at most $2 - 4\sqrt2$ in (b) and (c).
+In Theorem 9.32.21 the bound holds: $s_g = 5 - 5\sqrt2 \le 1 - \sqrt2$ in (a), and the class supremum $4 - 6\sqrt2$ is at most $2 - 4\sqrt2$ in (b) and (c). At a near point $b$ the class supremum is exactly $p(\delta + \nu(W - b))$ (Theorem 9.56.10, part 1), and in Theorem 9.32.21 this gives the values above.
 
 **Corollary 9.45.12 (no twisted pair over the standard bases in (D-aa)).** Assume (D-aa). Let $E \in \{B_2, N_1\}$, let $W$ be a t-coordinate of $N_2$ over $E$, and let $a_0 + a_1W + uW^p$ be a representative of $[g]_{N_2}$ of degree $p$ form in the frame $(E, N_2, W)$. Put $a_0(b) = a_0 + a_1b + ub^p$ for $b \in E$.
 
@@ -313,7 +313,7 @@ This statement is not in Lean.
 
 (2) By part 1, $p\delta_E = s_g - p\lambda_E$. By Proposition 9.40.12, parts 2 and 3, $s_g = p\delta_k + p\lambda_k$ with $p\delta_k \in \Gamma$. So $p\delta_E = p\delta_k + p(\lambda_k - \lambda_E)$, and $\lambda_k - \lambda_E \in \Gamma$ by part 1. Hence $p\delta_E \in \Gamma$. $\square$
 
-Observation. Parts 1 and 2 give no contradiction, and we know no further constraint. For an attained distance, Lemma 9.38.1, part 2, gives $\delta \notin \Gamma$ and $p\delta \in \Gamma \setminus p\Gamma$. For a distance that is not attained the handbook has no such statement. An unattained $\delta$ with $p\delta \in \Gamma$ does occur: in Example 9.45.6 (b), $\delta = -2\sqrt2$. The coset test of Proposition 9.43.7, part 3, and Corollary 9.43.9, part 1, also does not apply here. It needs $z$ to be a partner, and in the unattained obstruction $z$ is not one (Proposition 9.45.5, case 3). So the test is absent for a structural reason. Whether such twisted pairs occur in (D-aa) is open.
+Observation. Parts 1 and 2 give no contradiction. Proposition 9.56.13 adds the constraint $p\delta_E \in \Gamma \setminus p\Gamma$. For an attained distance, Lemma 9.38.1, part 2, gives $\delta \notin \Gamma$ and $p\delta \in \Gamma \setminus p\Gamma$. For a distance that is not attained the handbook has no such statement. An unattained $\delta$ with $p\delta \in \Gamma$ does occur: in Example 9.45.6 (b), $\delta = -2\sqrt2$. The coset test of Proposition 9.43.7, part 3, and Corollary 9.43.9, part 1, also does not apply here. It needs $z$ to be a partner, and in the unattained obstruction $z$ is not one (Proposition 9.45.5, case 3). So the test is absent for a structural reason. Such twisted pairs do not occur in (D-aa): the representative has no near point (Corollary 9.56.12).
 
 ### Part D. The gap lemma without (H)
 
@@ -375,7 +375,7 @@ The loss $\Delta$ can be large.
 
 **Example 9.45.16 ($\Delta$ can be at least $p$).** Take the data of Theorem 9.28.23 and the pair $(t_1, t'_2)$ with $t'_2 = t_1 + t_2$ of Example 9.28.40. It generates $N_2$. Put $B'_2 = h(k(x, t'_2))$. By Example 9.28.40, $\operatorname{dist}(t_1, B'_2) \ge \nu(t_1 - t'_2) = \nu(t_2) = 0$ and $\operatorname{dist}(t_1, h(K_0)) = \lambda_1 = -p$. So the loss of Theorem 9.45.14, part 2, for $(z, w) = (t_1, t'_2)$ is $\Delta_{t_1} = \operatorname{dist}(t_1, B'_2) + p \ge p$. Assume (Imm), as Theorem 9.45.14 does. The pair $(t_1, t_2)$ is independent over $h(K_0)$ (Theorem 9.28.41, part 1, with $n_0 = 1$), so $t_2$ is a t-element over $N_1$, and $(N_1, N_2, t_2)$ is a frame. By Proposition 9.32.3, part 2, a finite $D_{N_1}(g)$ is at most $0$. So, when $s_g > -p$, the hypothesis $D_{N_1}(g) > s_g + \Delta_{t_1}$ of Theorem 9.45.14, part 2, for this pair holds only when $D_{N_1}(g) = \infty$, that is, when the class meets $N_1$.
 
-Status: a computation of this project from the research notes p13, checked by the referee report on them. We use the repair of the report: the notes called this a check of sharpness, and the report showed that it is only an example of a large loss. The theorem also needs $(B'_2, N_2, t_1)$ to be a frame, that is, $t_1$ a t-element over $B'_2$. We have not checked this.
+Status: a computation of this project from the research notes p13, checked by the referee report on them. We use the repair of the report: the notes called this a check of sharpness, and the report showed that it is only an example of a large loss. The theorem also needs $(B'_2, N_2, t_1)$ to be a frame, that is, $t_1$ a t-element over $B'_2$. This holds, and the loss is exactly $\Delta_{t_1} = p + 1/2$ (Lemma 9.56.1).
 
 This statement is not in Lean.
 
@@ -386,10 +386,10 @@ Example 9.52.18 sharpens the bound: $\Delta_{t_1} \ge p + 1/2$, so the conclusio
 ### What stays open
 
 1. Whether a step in (D-aa) exists, and whether such a step has a partner (Question 9.43.12).
-2. Whether twisted pairs over a base $E_z$ with an independent complement occur in (D-aa) (Proposition 9.45.13).
-3. Whether a gap $0 < D_{N_1}(g) - s_g \le \Delta$ still forces the partner $t_2$ (Theorem 9.45.14). Answered in part by Theorem 9.54.1 and Corollary 9.54.2; the doubly gapped case for a pair that is not independent is open.
+2. Whether twisted pairs over a base $E_z$ with an independent complement occur in (D-aa) (Proposition 9.45.13). Answered NO for an independent standard complement by Corollary 9.56.12, part 3; whether the no gap configuration occurs there is open (Question 9.56.16).
+3. Whether a gap $0 < D_{N_1}(g) - s_g \le \Delta$ still forces the partner $t_2$ (Theorem 9.45.14). Answered in part by Theorem 9.54.1 and Corollary 9.54.2. The doubly gapped case occurs for a pair that is not independent (Theorem 9.56.2 and Corollary 9.56.3), so the answer for the second generator of a pair is NO.
 4. Whether the dependent candidates $W_v$ with $\operatorname{dist}(v, h(K_0)) < \lambda_1$ are partners. Corollary 9.45.15 bounds their frame suprema and does not decide them. The case $\operatorname{dist}(v, h(K_0)) = \lambda_1$ is also open. The case $\lambda_1$ is decided by Proposition 9.54.5, and for every $W_v$ the frame supremum is $s_g$ (Corollary 9.54.3).
-5. Whether (LD) holds at a step in (D-aa) without a partner, through a pair whose first generator has a base of another kind than in Corollary 9.45.9. This includes the bases over which a representative in the unattained obstruction has $a_0 \ne 0$ and no point over the base.
+5. Whether (LD) holds at a step in (D-aa) without a partner, through a pair whose first generator has a base of another kind than in Corollary 9.45.9. This includes the bases over which a representative in the unattained obstruction has no near point (Corollary 9.56.17). In (D-aa), over a base with an independent standard complement, no near point exists (Proposition 9.56.19).
 6. Pairs of $L_{i + 1}$ in which both generators are new (Remark 9.43.19, item 7). The twisted pair keeps the old generator $z$. Lemma 9.54.9 states this item in a form that does not depend on a pair.
 7. Whether, after a twisted step, the next field has a generating pair that the frame tools can use (Remark 9.45.10, items 2 and 3).
 8. For an odd prime $p$, a description of the automorphisms of $L'/N$ in terms of $s$, as Proposition 9.45.4, part 2, gives for $p = 2$.
@@ -410,7 +410,7 @@ Example 9.52.18 sharpens the bound: $\Delta_{t_1} \ge p + 1/2$, so the conclusio
 1. It does not decide (D-aa) or (D-33), and it gives no example of either.
 2. It does not find a partner outside $\{t_1, t_2\}$, and it does not exclude one beyond the results of Section 9.43.
 3. It does not show that the twisted pairs help the descent. They never give the clause (t) of (LD) with the first generator $z$ (Theorem 9.45.7 and Corollary 9.45.9).
-4. It does not prove the gap lemma without a frame over $B_2$, and it does not prove it without the loss $\Delta$. Example 9.45.16 shows only that $\Delta$ can be large. It does not show that the threshold is sharp. Theorem 9.54.1 removes the loss at the price of an alternative.
+4. It does not prove the gap lemma without a frame over $B_2$, and it does not prove it without the loss $\Delta$. Example 9.45.16 shows only that $\Delta$ can be large. It does not show that the threshold is sharp. Theorem 9.54.1 removes the loss at the price of an alternative. Theorem 9.56.2 shows that a gap below $\Delta$ need not give a partner in the pair.
 5. It does not decide the dependent candidates $W_v$ of Corollary 9.43.9, part 3. Corollary 9.54.3 and Propositions 9.54.5 and 9.54.6 decide part of them.
 6. It does not describe the Galois action on a twisted generator for an odd prime $p$.
 
@@ -418,7 +418,7 @@ Example 9.52.18 sharpens the bound: $\Delta_{t_1} \ge p + 1/2$, so the conclusio
 
 The proved part is this. The twisted mechanism keeps a step henselian rational where the partner $z$ fails, and it occurs in every step of Theorem 9.32.21 (Proposition 9.45.5 and Example 9.45.6). It never gives the clause (t) of (LD) with $s_1 = z$ (Theorem 9.45.7). In (D-aa) it gives nothing over $B_2$ and $N_1$, and in (D-33) it gives nothing over any base with a frame (Proposition 9.45.11 and Corollary 9.45.12). The gap lemma holds without (H) at the loss $\Delta$ (Theorem 9.45.14), and in (D-aa) it confines the frame supremum over the base of each dependent candidate to an interval of length $\Delta$ (Corollary 9.45.15).
 
-So the remaining route to (LD) at a step in (D-aa) without a partner goes through a first generator whose base carries no representative in the unattained obstruction with $a_0 = 0$ or with a point over the base (Corollary 9.45.9). The first test case is the base $E_{W_v}$ of a dependent candidate. There $D_{E_{W_v}}(g)$ lies in $[s_g, s_g + \lambda_1 - d]$. One must decide whether the class contains a t-coordinate over $E_{W_v}$. This needs a frame over $E_{W_v}$, that is, a t-coordinate of $N_2$ over $E_{W_v}$, and we do not know one.
+So the remaining route to (LD) at a step in (D-aa) without a partner goes through a first generator whose base carries no representative in the unattained obstruction with a near point (Corollaries 9.45.9 and 9.56.17). The first test case is the base $E_{W_v}$ of a dependent candidate. There $D_{E_{W_v}}(g) = s_g$ (Corollary 9.54.3). One must decide whether the class contains a t-coordinate over $E_{W_v}$. This needs a frame over $E_{W_v}$, that is, a t-coordinate of $N_2$ over $E_{W_v}$, and we do not know one.
 
 The rest of this paragraph states expectations, not results. We expect that a smaller loss needs a finer normalization than Proposition 4.5.12 over $h(K_0)$: a normalization over a base between $h(K_0)$ and $B_2$ that sees the part of $t_1$ that $B_2$ approximates better. We see no such normalization with the present tools.
 
