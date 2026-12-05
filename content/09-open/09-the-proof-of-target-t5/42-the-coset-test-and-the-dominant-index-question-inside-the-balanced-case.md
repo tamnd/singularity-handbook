@@ -246,7 +246,7 @@ Let $\operatorname{dist}(v, h(K_0)) > \lambda_1$. Choose $a' \in h(K_0)$ with $\
 $$W_v + a' - a = (t_1 - a) - (v - a'),$$
 and $\nu(v - a') > \lambda_1 > \nu(t_1 - a)$. By the strict triangle inequality, $\nu(W_v + a' - a) = \nu(t_1 - a)$. As $a$ runs over $h(K_0)$, so does $a - a'$. So $\operatorname{dist}(W_v, h(K_0)) = \sup_a \nu(t_1 - a) = \lambda_1$. $\square$
 
-The sign in part 3 matters. The element $W_v - a' - a$ is $(t_1 - a - 2a') - (v - a')$. For $p \ne 2$ its value need not be $\nu(t_1 - a)$ (Exercise 3).
+The sign in part 3 matters. The element $W_v - a' - a$ is $(t_1 - a - 2a') - (v - a')$. For $p \ne 2$ its value need not be $\nu(t_1 - a)$ (Exercise 3). Proposition 9.54.5 extends part 3 to $\operatorname{dist}(v, h(K_0)) \ge \lambda_1$, with a proof that avoids this sign issue.
 
 So, in (D-aa), a step with no partner at all needs case $(\beta)$ in the frame of $W_v$ for every $v \in h(K_0)$ (as in Proposition 9.40.12, part 4) and for every $v \in B_2$ with $\operatorname{dist}(v, h(K_0)) > \lambda_1$. When $v \notin h(K_0)$, the field $h(k(x, t_1 - v))$ is in general a third field, different from $N_1$ and $B_2$. Case $(\alpha)$ at such a $v$ would give a partner outside $\{t_1, t_2\}$. In the frame of $W_v$, case $(\beta)$ says that $[a_0 + a_1v + uv^p]_{B_2}$ is ramified with the largest value exactly $p(\delta_1 + \nu(t_1 - v))$. Case $(\alpha)$ cannot be reached by a choice of $v$: by Corollary 9.43.5, part 1, every $W_v$ with $v \in B_2$ is in case $(\beta)$ in (D-aa).
 
@@ -336,7 +336,7 @@ This statement is not in Lean.
 
 (2) By part 1, $M^* \le s_g$. Suppose that some $c \in S$ has $m(c) = M^*$. Take $e \in [D + c]_{N_1}$ with $\nu(e) = m(c) < 0$. The field $N_1$ has the value group $\Gamma$ and the residue field $k$. So there is a monomial $q$ of $K_0$ with $\nu(e - q) > m(c)$. Then $c - q \in S$, because $K_0 \subseteq S$, and $e - q \in [D + c - q]_{N_1}$. So $m(c - q) \ge \nu(e - q) > m(c) = M^*$. This contradicts the definition of $M^*$. $\square$
 
-So a separated step in (D-aa) with no partner at all needs an infinite peeling $c_0, c_0 - q_1, c_0 - q_1 - q_2, \dots$, with $m$ strictly increasing below $s_g$. The sum of the $q_j$ lies only in the completion of $K_0$. If some $c \in S$ had $m(c) \ge s_g$, part 1 would give a contradiction, and (a) of Theorem 9.28.27 would hold. Whether such a $c$ exists is open. An argument would have to use that $S$ is henselian and that the elements of $N_1 \setminus h(K_0)$ have a finite distance to $h(K_0)$.
+So a separated step in (D-aa) with no partner at all needs an infinite peeling $c_0, c_0 - q_1, c_0 - q_1 - q_2, \dots$, with $m$ strictly increasing below $s_g$. The sum of the $q_j$ lies only in the completion of $K_0$. If some $c \in S$ had $m(c) \ge s_g$, part 1 would give a contradiction, and (a) of Theorem 9.28.27 would hold. Whether such a $c$ exists is open. An argument would have to use that $S$ is henselian and that the elements of $N_1 \setminus h(K_0)$ have a finite distance to $h(K_0)$. Proposition 9.54.8 proves parts 1 and 2 under (Ind), for every step in which neither $t_1$ nor $t_2$ is a partner.
 
 ### Part E. Inside the balanced case
 
