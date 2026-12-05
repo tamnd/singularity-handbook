@@ -119,6 +119,8 @@ This statement is not in Lean.
 
 *Proof.* By Proposition 9.42.1 a t-coordinate in the class has the distance $D = 0$, and $0 - \lambda \in \Gamma$. So $\lambda \in \Gamma$. Since $\chi = p(\delta + \lambda) = 0$, we have $\delta = -\lambda$, so $\lambda \in \Gamma$ if and only if $\delta \in \Gamma$. $\square$
 
+Theorem 9.52.4 and Corollary 9.52.5 show that the condition is also sufficient when $D_B(F(W)) = 0$ is attained. Whether it is attained is Question 9.52.23.
+
 Now we read Theorem 9.42.4 at the level of a step.
 
 **Proposition 9.42.6 ((A4) with $\chi = 0$ in a step).** Assume (Ind). Let $\wp(\theta) = g$ be a defect step over $N_2$ with a polynomial representative $F(t_1)$, $F \in B_2[X]$, such that $F$ is in the region (A4) of Theorem 9.38.18 in the frame $\mathcal{F}_1$, with $\delta_1$ attained and $\chi_1 = 0$.
@@ -371,7 +373,7 @@ This statement is not in Lean.
 
 (c) The last region of the table (III) with $D = 0$ contains no polynomial maximizer. There $\delta$ is not attained and $\chi = 0$, so $w_p(F_b) = p(\nu(\vartheta - b) + \lambda) < p(\delta + \lambda) = 0$ for every $b \in B$. So $\mu_{F_b} < 0 = D$ for every $F_b$, and in particular for $F_0 = F$. Applied to $F'$ itself, this shows that $F'$ is not in that region. This agrees with (b). $\square$
 
-So in (Bal), the end of a peeling means a polynomial maximizer, and the partner $z$ with $B_z = B$ can exist only if a peeling ends in this sense. Whether peeling with an error ends is open. The weights increase, they are bounded by $s_g$, and $\Gamma$ is dense, so values alone do not force an end.
+So in (Bal), the end of a peeling means a polynomial maximizer, and the partner $z$ with $B_z = B$ can exist only if a peeling ends in this sense. Whether peeling with an error ends is open. The weights increase, they are bounded by $s_g$, and $\Gamma$ is dense, so values alone do not force an end. Proposition 9.52.2 shows that some finite peeling reaches a polynomial maximizer if and only if $D_B(g)$ is attained, and Proposition 9.52.3 treats the unattained case. So the end of a peeling in (Bal) is Question 9.52.20, part 1. Whether the greedy peeling ends is Question 9.52.21.
 
 The third alternative of part 3 cannot be sharpened to $M(F') = \{1\}$. A polynomial maximizer in (T) can have two indices in $M$.
 
@@ -414,7 +416,7 @@ Status: a result of this project from the research notes p11, checked by the ref
 
 This statement is not in Lean.
 
-Example 9.36.10 has $\rho = \chi$, and its class contains a t-coordinate with the distance $\xi \ge \chi$. This agrees with the remark, since $D_B > \chi$ is possible there.
+Example 9.36.10 has $\rho = \chi$, and its class contains a t-coordinate with the distance $\xi \ge \chi$. This agrees with the remark, since $D_B > \chi$ is possible there. Examples 9.52.10 and 9.52.11 and Remark 9.52.12 show that the numbers $\delta$, $\chi$, $\xi$, $\rho$ and $(A_L)$ do not decide the boundary in a frame. The question for a step is Question 9.52.22.
 
 ### Part F. The Lean statement and independent pairs
 

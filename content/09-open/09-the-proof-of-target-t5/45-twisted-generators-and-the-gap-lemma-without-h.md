@@ -381,6 +381,8 @@ This statement is not in Lean.
 
 The example does not show that the threshold $s_g + \Delta$ is sharp. Nothing here shows that it cannot be lowered. In this example $t'_2 - t_1 = t_2$, so the same field has the independent pair $(t_1, t_2)$, and Theorem 9.40.3 applies to that pair with no loss.
 
+Example 9.52.18 sharpens the bound: $\Delta_{t_1} \ge p + 1/2$, so the conclusion of the example holds for every $s_g > -p - 1/2$.
+
 ### What stays open
 
 1. Whether a step in (D-aa) exists, and whether such a step has a partner (Question 9.43.12).
