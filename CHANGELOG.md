@@ -11,6 +11,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ### Changed
 
+- Volume 9, Sections 14.15 and 14.17: the Lean lines of Lemma 14.15.2, Theorem 14.15.6, Corollary 14.15.7, Lemma 14.17.7 and Lemma 14.17.8 now name the declarations of `Singularity.T0HenselDescent` in tamnd/singularity-lean and say how they differ from the statements. The Lean line of Corollary 14.15.7 also records a gap in its proof: the element $h$ of part 1 can be $0$ when there is no other prime $\mathfrak{q}$ over $\mathfrak{p}$.
 - Volume 9, Sections 9.59, 9.41, 9.44 and 9.63: (AM-tame) and Question 9.59.25 are now answered (Theorem 9.70.3), and Theorem 9.59.22, Corollary 9.59.23, Remark 9.59.24, Questions 9.59.26 and 9.59.28 and the closing lists of Section 9.59 rest on (DEG-p) alone. The condition of Proposition 9.41.14 is now necessary at every admissible $\Delta$ (Corollary 9.70.5). Corollary 9.63.10 no longer needs Lemma 2.6.11 in the separable case (Corollary 9.59.5). The Chapter 9 introduction gets a table row and a summary for Section 9.70.
 
 ## [0.14.13] - 2026-12-06
