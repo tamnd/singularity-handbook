@@ -7,6 +7,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 ### Changed
 
 - Volume 9, Section 9.5: a referee check of Proposition 9.5.57, Theorem 9.5.58 and Corollary 9.5.59 found the proof correct. The earlier text now points to Corollary 9.5.59 where it speaks of exchanges with two or more steps: after Definition 9.5.51, Theorem 9.5.52, Proposition 9.5.54 and Corollary 9.5.55, in Remark 9.5.56 and in the introduction of the part. The list of what the section does not prove now names the tower of moves of Section 9.7 for block (a) (#724).
+- Volume 9, Section 9.5: Lean lines for Definition 9.5.51, Theorem 9.5.52 and Corollary 9.5.53 (tamnd/singularity-lean#1056), and the status list now says which parts of them are in Lean (#724).
 
 ## [0.13.21] - 2026-12-05
 
