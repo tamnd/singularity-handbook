@@ -82,7 +82,7 @@ So $\mathrm{G}(p)$ is the statement: if $\mathrm{LU}^{\mathrm{ac}}(p, 4)$ holds,
 
 Status: elementary, given [Mat, Theorem 23.7]. Parts 1 and 2 are classical facts in a new form.
 
-Lean: this statement is not in Lean.
+Lean: parts 1 and 2 are `Singularity.T0GroundRoutes.eq_refl_of_inertia` and `Singularity.T0GroundRoutes.eq_refl_of_valuation_inertia` (tamnd/singularity-lean#1111). Part 1 does not use the hypothesis $\sigma(\mathfrak{q}_2) = \mathfrak{q}_2$. In part 2, the Lean form has the hypothesis $k_2 \subseteq \mathcal{O}_{\nu_2}$, which the proof gets from integrality. Parts 3 and 4 are not in Lean.
 
 *Proof.* 1. For $\lambda \in k_2$ we have $\sigma(\lambda) - \lambda \in \mathfrak{q}_2 \cap k_2$. Each nonzero element of the field $k_2$ is a unit of $A_2$, and a prime ideal contains no unit. So $\mathfrak{q}_2 \cap k_2 = 0$, and $\sigma$ fixes each element of $k_2$. The group $H = \operatorname{Gal}(k_2/k)$ acts faithfully on $k_2$, so $\sigma = 1$.
 
@@ -111,7 +111,7 @@ In this part we assume $a \notin F^p$, and we use $k'$, $F'$, $\nu'$, $D'$ and $
 
 Status: elementary. It is the case of one derivation of the classical descent theory for purely inseparable extensions. We give a full proof.
 
-Lean: this statement is not in Lean.
+Lean: `Singularity.T0GroundRoutes.constants`, `Singularity.T0GroundRoutes.flatSections`, `Singularity.T0GroundRoutes.existsUnique_expansion`, `Singularity.T0GroundRoutes.coeff_eq_slice`, `Singularity.T0GroundRoutes.slice_flat`, `Singularity.T0GroundRoutes.sliceBasis`, `Singularity.T0GroundRoutes.free_of_slice` and `Singularity.T0GroundRoutes.pow_mem_constants` (tamnd/singularity-lean#1111). The Lean form inverts $j!$ with `Ring.inverse`. The expansion in $V$ does not use $E^p = 0$. Only the basis of $B$ uses it.
 
 *Proof.* We have $E(1) = E(1 \cdot 1) = 2E(1)$, so $E(1) = 0$, and the Leibniz rule shows that $B_0$ is a subring. For $b_0 \in B_0$ and $v_0 \in V_0$ we have $\nabla(b_0 v_0) = E(b_0)v_0 + b_0 \nabla(v_0) = 0$, so $V_0$ is a $B_0$-submodule. The integers $1, \dots, p - 1$ are units in $\mathbb{F}_p \subseteq B$, so the factorials $i!$ with $i < p$ are units. We use two facts. (a) $E(x^j) = jx^{j-1}$ for $j \ge 1$. So $E^m(x^j) = j(j-1)\cdots(j-m+1)x^{j-m}$ for $m \le j$, and $E^m(x^j) = 0$ for $m > j$, because $E^j(x^j) = j!$ is a constant. (b) For $b \in B$ and $u \in V_0$ we have $\nabla(bu) = E(b)u$, so $\nabla^m(bu) = E^m(b)u$.
 
@@ -155,7 +155,7 @@ We have $Z \subseteq A' \cap F = A$. Let $f \in F$. Write $f = b/c$ with $b, c \
 
 Status: elementary.
 
-Lean: this statement is not in Lean.
+Lean: parts 1, 3 and 5 and the first claim of part 4 are `Singularity.T0GroundRoutes.pow_mem_inf`, `Singularity.T0GroundRoutes.exists_frac_inf`, `Singularity.T0GroundRoutes.exists_localization_inf` and `Singularity.T0GroundRoutes.prime_eq_of_inf` (tamnd/singularity-lean#1111), for a subring $A'$ of $F'$ with $F'^p \subseteq F$. Part 2 and the other claims of part 4 are not in Lean.
 
 *Proof.* 1. We have $F'^p = F^p(a) \subseteq F$, so $b^p \in A' \cap F = A$.
 
@@ -191,7 +191,7 @@ Part 2 is a statement about a foliation. The derivations $gD'$ with $g \in F'^\t
 
 Status: elementary.
 
-Lean: this statement is not in Lean.
+Lean: parts 1 and 2 are `Singularity.T0GroundRoutes.pow_ne_of_inert`, `Singularity.T0GroundRoutes.valuation_sum`, `Singularity.T0GroundRoutes.valuation_sum_eq_sup'`, `Singularity.T0GroundRoutes.minpoly_residue`, `Singularity.T0GroundRoutes.sum_mem_iff`, `Singularity.T0GroundRoutes.coeff_unique`, `Singularity.T0GroundRoutes.mem_iff_exists_sum`, `Singularity.T0GroundRoutes.exists_valuation_eq`, `Singularity.T0GroundRoutes.exists_residue_eq_sum` and `Singularity.T0GroundRoutes.derivation_mem` (tamnd/singularity-lean#1111). The Lean form states that $\bar a$ is not a $p$-th power as $\bar a \ne \bar b^p$ for each $b \in \mathcal{O}_{\nu'} \cap F$, states $F' = F(\alpha)$ as the hypothesis that each element of $F'$ is $\sum_{j<p} c_j\alpha^j$ with $c_j \in F$, and states the basis as the existence and the uniqueness of the coefficients. Parts 3 and 4 are not in Lean.
 
 *Proof.* 1. If $a = c^p$ with $c \in F$, then $c$ is a root of $X^p - a$, which has coefficients in $\mathcal{O}_\nu$. The ring $\mathcal{O}_\nu$ is integrally closed, so $c \in \mathcal{O}_\nu$, and $\bar a = \bar c^p$, which is false. So $a \notin F^p$. The residue $\bar\alpha$ of $\alpha$ satisfies $\bar\alpha^p = \bar a$. Since $\bar a \notin \kappa_\nu^p$, the polynomial $X^p - \bar a$ is irreducible over $\kappa_\nu$, so $1, \bar\alpha, \dots, \bar\alpha^{p-1}$ are linearly independent over $\kappa_\nu$. Let $b = \sum_j c_j\alpha^j \ne 0$, and let $m$ be an index with $\nu(c_m) = \min_j \nu(c_j)$. Then $b/c_m = \sum_j (c_j/c_m)\alpha^j$ with $c_j/c_m \in \mathcal{O}_\nu$, and its residue $\sum_j \overline{(c_j/c_m)}\,\bar\alpha^j$ is not $0$, because its coefficient at $j = m$ is $1$. So $\nu'(b/c_m) = 0$, and $\nu'(b) = \nu(c_m)$.
 
