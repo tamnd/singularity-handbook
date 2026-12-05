@@ -334,7 +334,7 @@ At $t_2$ and at $\zeta$ the descents of Propositions 9.5.6 and 9.5.7 are exclude
 4. If neither Corollary 9.4.8, part 2, nor Proposition 3.59.22 gives M($F$), then $\vartheta$ is of algebraic type over $K_0(t_2)$ and over $K_0(z)$.
 5. If $t_2$ is separable algebraic over the closure of $h(E')$, then M($F$) holds.
 
-Status: a result of this project; the proof in this section has not had an outside reading. Whether M($F$) holds in (Q-b) is open (Question 9.7.8).
+Status: a result of this project; the proof in this section has not had an outside reading. Whether M($F$) holds in (Q-b) is open in this section (Question 9.7.8). Section 9.31 shows that (Q-b) never holds (Corollary 9.31.8, part 1).
 
 This statement is not in Lean.
 
@@ -1293,7 +1293,7 @@ So block (a) of box G8 is still open. Box G8 stays open, Target T5 is not proved
 - It does not show that a polynomial of Setting S with a root in $F^h$ exists (Question 9.7.6), and it does not decide whether a root in $F^h$ is weaker than (K).
 - It does not prove (FIN) or (NAM) (Question 9.7.4). Proposition 9.5.11 is conditional on (IT'), and it does not claim that its field lies in cell 4. Theorem 9.5.48 proves (IT') for the bases $h(k(x, g_0))$, so (NAM) has the answer yes for $V = g_0$, but (NAM) for each $V$ and (FIN) in cell 4 stay open.
 - It does not exclude the gap of Type I or of inseparable Type II (Question 9.7.5).
-- It does not settle (Q-a) or (Q-b) (Questions 9.7.7 and 9.7.8).
+- It does not settle (Q-a) or (Q-b) (Questions 9.7.7 and 9.7.8). Later sections show that both are empty (Corollaries 9.20.20 and 9.31.8).
 - It does not prove the termination of the alternating tower of moves of Section 9.7 (block (a) of box G8). Theorem 9.5.32 and Corollary 9.5.33 prove it only for towers of isoclinic additive moves, Corollary 9.5.39 and Proposition 9.5.40 extend this, and Remarks 9.5.34 and 9.5.42 list the cases that stay open.
 - It does not prove block (a) of box G8. Corollary 9.5.59 proves the statement (TERM) of Definition 9.5.51, but only because no exchange of Definition 9.5.51 has a second step, so (TERM) is not a faithful reading of block (a) (Remark 9.5.60). The tower of moves of Section 9.7 with a general polynomial of Setting S at each move, the type of $s_1$ over $V_0$ in Proposition 9.5.54 and the question whether the fields of Corollary 9.5.49 lie in cell 4 stay open (Remarks 9.5.56 and 9.5.60). The generators of a base that are not affine images of its generator give no second step (Corollary 9.5.65, part 2).
 - It does not prove (TERM') or (GOOD') of Definition 9.5.61, and it does not decide whether a move tower with two moves exists. Corollary 9.5.65 excludes only the moves after the first whose polynomial is linear in the generator of the base, and Theorem 9.5.68 and Corollary 9.5.69 extend this only to the polynomials of degree less than the degree $d$ of the move in this generator, with coefficients in the field that it generates over $K_0$. A second move of degree at least $d$ in the generator, and a second move on the same side as the first, stay open (Remark 9.5.70). It gives no passage from a good marked state after a move on each side to an exchange pair or to M($F$) (Proposition 9.5.63 and Remark 9.5.66).

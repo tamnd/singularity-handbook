@@ -8,7 +8,7 @@ reviewed_by: []
 ---
 ## The cases that stay open
 
-This section ends the chapter. It collects what Sections 9.2 to 9.6 prove about Target T5, and it states each open part exactly. For T5-R the open part is a part of cell 4, the step of algebraic type with no good pair of generators. Sections 9.4 and 9.5 reduce it to a short list of questions: the finiteness of certain relative algebraic closures and the non-maximality statement (NAM), the infinite form of the gap, the existence of a polynomial of Setting S with a root in the henselization, the two remaining parts of the smallest open case, and the compositum of the two first level fields. For T5-HR the open part is the dominant index theorem at the second level, the obstructions of Section 9.6, and the purely inseparable step of Section 3.60. We relate these questions to the open problems of Kuhlmann in Section 2.6. In Lean, T5-R depends only on (SLE$_w$) (Corollary 9.7.12), boxes G1 to G7 of the Lean plan are proved, among them box G4 (Theorem 3.59.14, part 4) and box G7 (Corollary 9.5.29), and T5-HR stays open. We end with an exact account of dimension four.
+This section ends the chapter. It collects what Sections 9.2 to 9.6 prove about Target T5, and it states each open part exactly. For T5-R the open part is a part of cell 4, the step of algebraic type with no good pair of generators. Sections 9.4 and 9.5 reduce it to a short list of questions: the finiteness of certain relative algebraic closures and the non-maximality statement (NAM), the infinite form of the gap, the existence of a polynomial of Setting S with a root in the henselization, the two remaining parts of the smallest open case, and the compositum of the two first level fields. Later sections close the smallest open case: both of its parts are empty (Corollaries 9.20.20 and 9.31.8), and Corollary 9.31.8, part 3, answers Question 3.59.23 with yes. Later sections also reduce cell 4 to the class (O) (Theorem 9.10.16, part 1), and Theorem 9.11.17 splits (O) into three classes. For T5-HR the open part is the dominant index theorem at the second level, the obstructions of Section 9.6, and the purely inseparable step of Section 3.60. We relate these questions to the open problems of Kuhlmann in Section 2.6. In Lean, T5-R depends only on (SLE$_w$) (Corollary 9.7.12), boxes G1 to G7 of the Lean plan are proved, among them box G4 (Theorem 3.59.14, part 4) and box G7 (Corollary 9.5.29), and T5-HR stays open. We end with an exact account of dimension four.
 
 The section proves one new statement, Proposition 9.7.1, and one elementary lemma, Lemma 9.7.3. The other statements are questions, or summaries of results that are proved in other sections. Corollary 9.7.12 records the state of T5-R in Lean: T5-R follows from the weak form (SLE$_w$) of the statement SLE alone, and (SLE$_w$) is open. Corollary 9.7.12 is the only statement of this section that is in Lean.
 
@@ -48,7 +48,7 @@ Status: a summary. Each case is proved in the place that is cited, and each proo
 
 This statement is not in Lean.
 
-Cases 7 and 8 are special cases of cases 5 and 6, but they are the forms that one can check on examples. The research notes state case 5 with the remark that, when M($B$) holds and $\eta$ is of transcendental type, it is a case of case 4. This is false for a general $B$, because case 4 needs a base of the form $k(x, u)$ with $u \in F$. The correct form is this. If M($B$) holds and $\eta$ is of transcendental type over $B$ and not dense, then the reduction of Sections 9.4 and 9.5 gives $\eta' \in F$ of transcendental type over $B$ with $F \subseteq h(B(\eta'))$, and M($F$) follows from Proposition 3.59.25 with $L = B$. If in addition $B = k(x, u)$ with $u \in F$, this is a case of case 4. The proof of Theorem 9.7.2 does not use the remark. Criterion (F) of Theorem 9.5.16 is an intrinsic test for M($F$). By Theorem 9.5.22 it gives no fields beyond the cases of Theorem 9.7.2.
+Cases 7 and 8 are special cases of cases 5 and 6, but they are the forms that one can check on examples. The research notes state case 5 with the remark that, when M($B$) holds and $\eta$ is of transcendental type, it is a case of case 4. This is false for a general $B$, because case 4 needs a base of the form $k(x, u)$ with $u \in F$. The correct form is this. If M($B$) holds and $\eta$ is of transcendental type over $B$ and not dense, then the reduction of Sections 9.4 and 9.5 gives $\eta' \in F$ of transcendental type over $B$ with $F \subseteq h(B(\eta'))$, and M($F$) follows from Proposition 3.59.25 with $L = B$. If in addition $B = k(x, u)$ with $u \in F$, this is a case of case 4. The proof of Theorem 9.7.2 does not use the remark. Criterion (F) of Theorem 9.5.16 is an intrinsic test for M($F$). By Theorem 9.5.22 it gives no fields beyond the cases of Theorem 9.7.2. Later sections extend the list. Corollary 9.31.8, part 3, gives M($F$) for all data of Question 3.59.23, so case 9 now covers each $z$ there. Theorem 9.10.16, part 1, gives M($F$) for each field of cell 4 outside the class (O) of Definition 9.10.15.
 
 ### The ping-pong tower and the relative degrees
 
@@ -111,6 +111,8 @@ We use the data of Question 3.59.23, with $x = (u_1, u_2)$, the element $\varthe
 - (Q-a) $z$ is of transcendental type over $K_0(\vartheta)$ and not dense, and $\operatorname{dist}(\vartheta, K_0(t_2)^{ac}) = \operatorname{dist}(\vartheta, K_0(z)^{ac}) = \infty$.
 - (Q-b) $z$ is of algebraic type over $K_0(\vartheta)$.
 
+Later sections show that both parts are empty. Section 9.20 shows that (Q-a) never holds (Corollary 9.20.20). The data of Question 3.59.23 are the data of Test 2 type of Definition 9.20.1 with $\vartheta^\circ = \vartheta$, and (Q-b) is regime (A) for them, because $z$ is not dense over $K_0(\vartheta)$. Section 9.31 shows that regime (A) is empty (Corollary 9.31.8, part 1). So $F$ lies in cell 3 and M($F$) holds for each $z$ as above (Corollary 9.31.8, parts 1 and 3). The rest of this part keeps the questions as this section states them, and their Status lines give the answers.
+
 Let $\mathcal{O}$ be the valuation ring of $K_0$. For $\varphi = \sum_i\varphi_iX^i \in \mathcal{O}[X]$ such that the residue of $\varphi_1$ is not $1$, put $r_\varphi = t_2 + \varphi(\zeta)$. For $\varphi = 0$ this is $t_2$. Sections 9.4 and 9.5 show that $z \in h(K_0(\vartheta, r_\varphi))$ for each such $\varphi$, so that case 8 of Theorem 9.7.2 applies to $r = r_\varphi$ unless $\vartheta$ is in the total gap at $r_\varphi$: of algebraic type over $K_0(r_\varphi)$, not in its closure, and with $\operatorname{dist}(\vartheta, K_0(r_\varphi)^{ac}) = \infty$. The same holds for $r = \zeta$.
 
 **Question 9.7.7 (Q-a in the simultaneous total gap).** Is there $z$ as in (Q-a) such that $\vartheta$ is in the total gap at $\zeta$ and at each $r_\varphi$, and case 7 of Theorem 9.7.2 applies to none of $t_2$ and the $r_\varphi$? For such $z$, does M($F$) hold?
@@ -123,7 +125,7 @@ In this case each base that we know gives $\operatorname{dist}(\vartheta, \cdot^
 
 **Question 9.7.8 (Q-b).** Assume (Q-b). Then $E' = K_0(\vartheta)$ and $t_2$ are again in Setting S, in the main case, with $\vartheta$ in the role of $t_1$, and $h(E'(t_2)) = F^h$. Does some polynomial $g'$ of Setting S over $E'$, of degree $2^{e'}$, have a root in $F^h$? Does the ping-pong tower that starts at $(E', k(u_1, u_2, t_2))$ end in a good state?
 
-Status: open.
+Status: open in this section. Section 9.31 answers it: (Q-b) is regime (A) of Definition 9.20.1 with $\vartheta^\circ = \vartheta$, and regime (A) is empty (Corollary 9.31.8, part 1). So (Q-b) never holds, and the question is vacuous. M($F$) holds for each $z$ of Question 3.59.23 (Corollary 9.31.8, part 3).
 
 This statement is not in Lean.
 
@@ -150,7 +152,7 @@ Test 2 shows the difficulty. In characteristic $2$, $(t_2^2 + t_2) + t_1 = (\var
 3. Question 3.59.15 outside the cases of Theorem P (Theorem 9.4.6): if $F \subseteq F' \subseteq F^h$ with $F'/F$ finite and M($F'$), does M($F$) hold?
 4. Question 3.59.23 in full: does M($E(\vartheta + z)$) hold for each $z$ as there?
 
-Status: open.
+Status: parts 1 to 3 are open. Part 4 has the answer yes: Corollary 9.31.8, part 3, answers Question 3.59.23. For part 1, Theorem 9.10.16, part 1, reduces cell 4 to the class (O), and Question 9.10.17 and Theorem 9.11.17 state what stays open.
 
 This statement is not in Lean.
 
@@ -181,13 +183,13 @@ This statement is not in Lean.
 
 The Lean work on Target T5 reduces T5-R to one statement. Box C1 (Lemma 9.2.8), Corollaries P' and P'' of the plan (Corollaries 9.4.21 and 9.4.22), the descent of Corollary 9.4.23, the Krasner steps G1 to G6 of the plan, among them Krasner's lemma over a henselian field (box G3, Lemma 9.5.27) and the property M of the field $k(x, \eta)$ of condition H2 (box G4, Theorem 3.59.14, part 4), and box G7 (Theorem 9.5.28 and Corollary 9.5.29) are proved in Lean. What remains is the weak form (SLE$_w$) of the statement SLE (Section 9.5): in the data of Target T5 with $\lambda_1 < \infty$ and $t_2$ of algebraic type over $E$, an exchange pair exists (Definition 9.4.19).
 
-**Corollary 9.7.12 (the open part of T5-R is one statement).** If (SLE$_w$) holds for each field of the data of Target T5, then T5-R holds. In each field $F$ of cell 4 with no exchange pair, M($F$) is open.
+**Corollary 9.7.12 (the open part of T5-R is one statement).** If (SLE$_w$) holds for each field of the data of Target T5, then T5-R holds. Let $F$ be a field of cell 4 with no exchange pair. If $F$ is not in the class (O) of Definition 9.10.15, then M($F$) holds. On (O) the property M is open: we do not know whether M holds on each field of (O), or whether (O) is empty (Question 9.10.17).
 
-Status: a result of this project, with the cited input of Corollaries 9.4.23 and 9.5.26. It is conditional on (SLE$_w$), which is open. So it does not prove T5-R.
+Status: a result of this project, with the cited input of Corollaries 9.4.23 and 9.5.26 and of Theorem 9.10.16, part 1. The first sentence is conditional on (SLE$_w$), which is open. So it does not prove T5-R.
 
-Lean: `Singularity.T5Descent.propertyMSecondLevel_of_secondLevelExchange`, tamnd/singularity-lean#823. The hypothesis is `Singularity.T5Assembly.SecondLevelExchange` (box G8 of the plan), and it is not proved.
+Lean: `Singularity.T5Descent.propertyMSecondLevel_of_secondLevelExchange`, tamnd/singularity-lean#823, for the first sentence. The hypothesis is `Singularity.T5Assembly.SecondLevelExchange` (box G8 of the plan), and it is not proved.
 
-*Proof.* The first sentence is Corollary 9.5.26. For the second sentence, let $F$ be a field of cell 4. Cell 4 needs $\lambda_1 < \infty$ (Section 9.1), and $t_2$ is of algebraic type over $E$. If an exchange pair exists for $F$, then Corollary 9.4.23 gives M($F$). If no exchange pair exists, no result of this chapter gives M($F$) in general, and Questions 9.7.4 to 9.7.10 describe what is missing. $\square$
+*Proof.* The first sentence is Corollary 9.5.26. For the rest, let $F$ be a field of cell 4. Cell 4 needs $\lambda_1 < \infty$ (Section 9.1), and $t_2$ is of algebraic type over $E$. If an exchange pair exists for $F$, then Corollary 9.4.23 gives M($F$). Assume that no exchange pair exists. If $F$ is not in (O), then Theorem 9.10.16, part 1, gives M($F$). If $F$ is in (O), then no case of Theorem 9.7.2 applies (Theorem 9.10.16, part 2), and Question 9.10.17 and Theorem 9.11.17 describe what is missing. On the part of (O) with $\tau(F) = 2$, M($F$) fails for each field (Remark 9.19.1), so there the open question is whether this part is empty. The last sentence of the statement records this state, and it claims no theorem. $\square$
 
 So the questions of this section on T5-R are now questions on (SLE$_w$). Each of them asks for an exchange pair, or for a descent where no exchange pair is known. In the Lean plan (SLE$_w$) is box G8, and the Krasner steps G1 to G6 lie below it. These six steps are proved in Lean (tamnd/singularity-lean#886, #898 and #921). Among them are box G3, Krasner's lemma over $F^h$ (Lemma 9.5.27), and box G4, the property M of $k(x, \eta)$ in the main case of Setting S (Theorem 3.59.14, part 4, `Singularity.T5SettingSMain.hasPropertyM_adjoin_root_secondLevel`). Box G7, the class where the first exchange of a root stops, is proved on paper and in Lean with no hypothesis (Theorem 9.5.28 and Corollary 9.5.29, tamnd/singularity-lean#865). In this class an exchange pair exists and M($F$) holds. Box G8 is open: we do not know that the alternating exchange stops, and the gap case and the failure of (K) are not treated. T5-HR (boxes H1 to H8 of the plan) does not depend on (SLE$_w$), and it stays open. So Target T5 is not proved, and $\mathrm{Res}(p, 4)$ stays open.
 
@@ -204,13 +206,13 @@ The first open dimension is $\operatorname{trdeg}_kF = 4$, that is $m = 2$. For 
 | cell 4, descent with a finite distance to $B^{ac}$ | proved | Theorem P (Theorem 9.4.6) |
 | cell 4, inside the closure of one $K_0(V)$ | proved | Theorem 3.57.5, Corollary 3.57.6 |
 | cell 4, the finite gap; the descents from the H2 field | proved | Sections 9.4 and 9.5 |
-| Question 3.59.23 | proved in the cases of Proposition 3.59.22 and two cases of Section 9.5, and whenever $z$ is of transcendental type over $K_0(\vartheta)$ (Corollary 9.20.19); (Q-a) is empty (Corollary 9.20.20); open only in part of (Q-b) | Questions 9.7.7, 9.7.8, 9.20.33 |
+| Question 3.59.23 | proved for each $z$ (Corollary 9.31.8, part 3); (Q-a) is empty (Corollary 9.20.20), and (Q-b) is empty (Corollary 9.31.8, part 1), so Questions 9.7.7 and 9.7.8 are vacuous | Corollaries 9.20.19, 9.20.20 and 9.31.8, Questions 9.7.7, 9.7.8, 9.20.33 |
 | cell 4, $F$ algebraic over the closure $L_u$ of one $K_0(u)$, separable or not | proved | Theorem 9.10.9 |
 | cell 4 outside the class (O) | proved; M on (O) is open | Theorem 9.10.16, Question 9.10.17 |
 | cell 4 with an exchange pair | proved; in Lean too | Corollary 9.4.23 |
 | cell 4 where the first exchange stops (box G7) | proved; in Lean too | Theorem 9.5.28, Corollary 9.5.29 |
 | cell 4 in the main case of Setting S, M of the field $k(x, \eta)$ of condition H2 (box G4) | proved; in Lean too | Theorem 3.59.14, part 4 |
-| cell 4 in general | open; T5-R follows from (SLE$_w$) alone, in Lean too | Questions 9.7.4 to 9.7.10, Corollary 9.7.12 |
+| cell 4 in the class (O) | open; cell 4 reduces to (O); T5-R follows from (SLE$_w$) alone, in Lean too | Theorem 9.10.16, Question 9.10.17, Theorem 9.11.17, Corollary 9.7.12 |
 | T5-HR | proved for the steps of Proposition 9.6.10, for Example 9.6.19, and for the steps of Propositions 3.60.17 and 3.60.24; open in general | Section 9.6 |
 
 The chapter does not prove T5-R for $m = 2$, and it does not prove T5-HR for $m = 2$. It does not prove local uniformization in characteristic $p$ in dimension 4 or more, and it does not prove the open problem $\mathrm{Res}(p, 4)$ of this volume.
@@ -226,12 +228,12 @@ The chapter does not prove T5-R for $m = 2$, and it does not prove T5-HR for $m 
 
 ### What this section does not prove
 
-- It does not prove T5-R in cell 4, and it does not prove any of Questions 9.7.4 to 9.7.10.
+- It does not prove T5-R in cell 4, and it does not prove any of Questions 9.7.4 to 9.7.10. Later sections show that Questions 9.7.7 and 9.7.8 are vacuous and answer Question 9.7.10, part 4 (Corollaries 9.20.20 and 9.31.8).
 - It does not prove (SLE$_w$). Corollary 9.7.12 is conditional on it. Boxes G1 to G7 are proved in Lean, with box G4 as Theorem 3.59.14, part 4, and box G7 as Corollary 9.5.29. Box G8 is open.
 - It does not prove T5-HR in any cell beyond the cases of Section 9.6 and Section 3.60.
 - It does not prove (FIN) or (NAM), and it does not construct data in cell 4 with an infinite relative degree.
 - It does not decide whether the gap can be infinite (Question 9.7.5).
-- It does not prove Question 3.59.15 or Question 3.59.23.
+- It does not prove Question 3.59.15 or Question 3.59.23. Corollary 9.31.8, part 3, answers Question 3.59.23.
 - It does not prove local uniformization in characteristic $p$ in dimension 4 or more, and it does not prove $\mathrm{Res}(p, 4)$.
 
 ### Status
@@ -239,9 +241,9 @@ The chapter does not prove T5-R for $m = 2$, and it does not prove T5-HR for $m 
 - Proposition 9.7.1 is a result of this project, with the cited input of Propositions 9.3.2 and 3.59.25. Its proof in this section has not had an outside reading.
 - Theorem 9.7.2 is a summary. Its cases are proved in Sections 9.2 to 9.5, 3.57 and 3.59.
 - Lemma 9.7.3, parts 1 to 3, is elementary. Part 4 rests on the result of Sections 9.4 and 9.5 on the henselization.
-- Questions 9.7.4 to 9.7.10 are open.
+- Questions 9.7.4, 9.7.5, 9.7.6 and 9.7.9 and parts 1 to 3 of Question 9.7.10 are open. Questions 9.7.7 and 9.7.8 are vacuous (Corollaries 9.20.20 and 9.31.8, part 1). Question 9.7.10, part 4, has the answer yes (Corollary 9.31.8, part 3).
 - Remark 9.7.11 compares this chapter with the problems of Section 2.6. It proves no new theorem.
-- Corollary 9.7.12 is conditional on (SLE$_w$), which is open. It is in Lean as `Singularity.T5Descent.propertyMSecondLevel_of_secondLevelExchange` (tamnd/singularity-lean#823).
+- Corollary 9.7.12, first sentence, is conditional on (SLE$_w$), which is open. The rest uses Theorem 9.10.16, part 1. The first sentence is in Lean as `Singularity.T5Descent.propertyMSecondLevel_of_secondLevelExchange` (tamnd/singularity-lean#823).
 - Box G7 is proved in Section 9.5 (Theorem 9.5.28 and Corollary 9.5.29), and in Lean as `Singularity.T5OneStep.secondLevelExchangeOneStep_holds` and `Singularity.T5OneStep.hasPropertyM_of_oneStepCase_holds` (tamnd/singularity-lean#865). It does not give (SLE$_w$).
 - No other statement of this section is in Lean.
 - No outside expert has read this section.
