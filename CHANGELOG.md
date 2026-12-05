@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.14.9] - 2026-12-05
+
 ### Added
 
 - Volume 9, Chapter 11 (The proof of Target T7): Section 11.37 (Henselian generators of an Artin-Schreier defect step in corank two), on Problem 11.34.10. A henselian generator pair of the step is an element $y \in K$ and a representative $f'$ with $K \subseteq h(K_0(y, f'))$ (Definition 11.37.1). Lemma 11.37.2 shows that such a pair gives a T5 field $K''$ of $F$ with $F \subseteq h(K'')$, so a full good ring of $F$ given M($K''$), and that it contains Corollary 11.34.4 and Propositions 11.34.6 and 11.34.7. Theorem 11.37.3 bounds the degree $[h(K) : h(K_0(y, r))]$ by the number of roots of $P - rQ$ in the ball of radius $\operatorname{dist}(t, K_0(y))$ about $t$, and Proposition 11.37.4 reads this number from the Hasse derivatives. For a polynomial representative its index one case is a case of Proposition 9.6.10, part 2, and the rational representatives are new. Example 11.37.5 applies the test to the family $c + bt + \kappa t^p$, and the test decides only some members. Proposition 11.37.6 gives M($K''$) with no hypothesis for some approximation types, and Theorem 11.37.7 and Corollary 11.37.8 bring a pair down from $h(K)$ when the class of $f$ over $h(K)$ meets $\mathrm{Gen}(h(K))$ with finite distances. By Lemma 9.60.2 the distances are finite when $\tau = 2$. Problem 11.37.9 states the smallest open case. Problems 11.34.10 and 11.31.13 stay open. Solutions to the exercises are in the solutions section. These are results of this project, not in a journal, and no outside referee has read the proofs.
