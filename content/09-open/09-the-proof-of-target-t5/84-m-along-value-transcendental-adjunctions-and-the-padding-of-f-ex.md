@@ -122,12 +122,12 @@ First let all $y_j$ lie in $F$. Then $K(y) \subseteq F \subseteq h(K(y))$. So $F
 
 In both cases $\Gamma = \Gamma_F = \Gamma_K \oplus \bigoplus_j\mathbb{Z}\nu(y_j)$. The group $\Gamma$ has the rational rank $2$, $\operatorname{rr}\Gamma_K \ge 1$ and $r \ge 1$. So $r = 1$ and $\operatorname{rr}\Gamma_K = 1$. The group $\Gamma_K$ is a subgroup of $\Gamma \cong \mathbb{Z}^2$, so it is free, and it has rank $1$. So $\Gamma_K = \mathbb{Z}\delta$ for some $\delta > 0$, and $\Gamma = \mathbb{Z}\delta \oplus \mathbb{Z}\nu(y_1)$, so $(\delta, \nu(y_1))$ is a basis of $\Gamma$. Also $\operatorname{trdeg}_kK = 4 - 1 = 3$, so Theorem 3.48.7 gives M($K$). Suppose that $x$ is algebraic over $K$. Then $K(x)$ is algebraic over $K$, so $\Gamma_{K(x)}/\Gamma_K$ is a torsion group, and $\operatorname{rr}\Gamma_{K(x)} = 1$. But $\Gamma_{K(x)}$ contains $\nu(K_0^\times) = \Gamma$, of rational rank $2$. This is a contradiction. $\square$
 
-So at $m = 2$ the base of a flag is a transverse base in the sense of Section 9.79, of transcendence degree $3$ with a cyclic value group, and the flag element completes its value group to $\Gamma$. The hypothesis M($K$) in the definition of a flag is automatic at $m = 2$. The simplest transverse bases of Section 9.79 are not flag bases.
+So at $m = 2$ the base of a flag is a transverse base in the sense of Section 9.79, of transcendence degree $3$ with a cyclic value group, and the flag element completes its value group to $\Gamma$. The hypothesis M($K$) in the definition of a flag is automatic at $m = 2$. The simplest transverse bases of Section 9.79 are not flag bases. By Theorem 9.85.4 no flag exists at $m = 2$, so Proposition 9.84.4 has no instance; it is kept because its argument is used in Corollaries 9.85.5 and 9.85.7.
 
 **Remark 9.84.5 (bases that are not flag bases).**
 
 1. The oblique base $E' = k(x_2, \dots, x_m, t_1, t_2)$ of Section 9.79 never gives a flag with $y = x_1$. Indeed $\nu(E'^\times)$ has the rational rank $m$ (Proposition 9.79.17), so $\nu(x_1) \in \mathbb{Q}\nu(E'^\times)$, and $x_1$ is not value-transcendental over $E'$.
-2. Let $m = 2$. No field $K = k(x^a, t_1, t_2)$ with $a \in \mathbb{Z}^2$ is the base of a flag. For $a = 0$ the field $k(t_1, t_2)$ has the transcendence degree $2$, not $3$. Let $a$ be primitive. Then there is $A \in \operatorname{GL}_2(\mathbb{Z})$ with the first row $a$. For the monomial basis $y' = x^A$ and $i = 2$, the field $K$ is the field $E'_2 = k(y'_1, t_1, t_2)$ of Proposition 9.79.23, and $\nu(E_2'^\times)$ has the rational rank $2$ by part 1 of that proposition. Now let $a = da'$ with $d \ge 2$ and $a'$ primitive. Then $x^{a'}$ is a root of $X^d - x^a$, so $k(x^{a'}, t_1, t_2)$ is finite over $K$, and the rational rank of $\Gamma_K$ is again $2$. A flag base at $m = 2$ has a cyclic value group (Proposition 9.84.4). So the base of a flag at $m = 2$ is not of the form $k(x^a, t_1, t_2)$.
+2. Let $m = 2$. No field $K = k(x^a, t_1, t_2)$ with $a \in \mathbb{Z}^2$ is the base of a flag. For $a = 0$ the field $k(t_1, t_2)$ has the transcendence degree $2$, not $3$. Let $a$ be primitive. Then there is $A \in \operatorname{GL}_2(\mathbb{Z})$ with the first row $a$. For the monomial basis $y' = x^A$ and $i = 2$, the field $K$ is the field $E'_2 = k(y'_1, t_1, t_2)$ of Proposition 9.79.23, and $\nu(E_2'^\times)$ has the rational rank $2$ by part 1 of that proposition. Now let $a = da'$ with $d \ge 2$ and $a'$ primitive. Then $x^{a'}$ is a root of $X^d - x^a$, so $k(x^{a'}, t_1, t_2)$ is finite over $K$, and the rational rank of $\Gamma_K$ is again $2$. A flag base at $m = 2$ has a cyclic value group (Proposition 9.84.4). So the base of a flag at $m = 2$ is not of the form $k(x^a, t_1, t_2)$. This item is also a special case of Theorem 9.85.4, which shows that no flag exists at $m = 2$.
 
 Status: a remark of this project from the mdir research notes, checked by the referee report on them, with its repair R4 in item 2. Item 2 rests on Proposition 9.79.23, part 1.
 
@@ -276,7 +276,7 @@ This statement is not in Lean.
 1. By Proposition 9.84.8, part 3, this field is not a padding, and the kernel case does not occur. So the reduction of Part C gives nothing here.
 2. Proposition 9.84.9 gives the full good ring $k[x', t_1, t_2]_{(x', t_1, t_2)}$ with $x' = (x_1, x_2x_1^N)$ for each $N \ge 0$ with $\sqrt2 + N > 0$. Here $N = 0$ works, so $x' = x$ and the ring is $k[x_1, x_2, t_1, t_2]_{(x_1, x_2, t_1, t_2)}$.
 3. M($F$) is equivalent to each form listed in Remark 9.79.28.
-4. Whether this field has a flag is open. By Remark 9.84.5, item 2, no field $k(x^a, t_1, t_2)$ with $a \in \mathbb{Z}^2$ is the base of a flag of it.
+4. This field has no flag (Theorem 9.85.4). By Remark 9.84.5, item 2, no field $k(x^a, t_1, t_2)$ with $a \in \mathbb{Z}^2$ is the base of a flag of it.
 
 Status: an example of this project from the mdir research notes, checked by the referee report on them, with its repair R10 in item 4.
 
@@ -285,11 +285,11 @@ This statement is not in Lean.
 ### What stays open
 
 1. M($F_{ex}$). It is open for each admissible choice, also for the smallest choice of Example 9.84.12. The question is asked for each choice of $t_2$, and we do not know whether the answer can depend on the choice.
-2. Flags at $m = 2$. Does some field $F_{ex}$ with $m = 2$ have a flag, that is, a field $K \subseteq F$ of transcendence degree $3$ with a cyclic value group, with $x$ not algebraic over $K$ and $K$ not of the form $k(x^a, t_1, t_2)$, and an element $y \in F^h$, value-transcendental over $K$, with $F \subseteq h(K(y))$? A positive answer gives M for that field (Corollary 9.84.3).
-3. The converse. Does M($F_{ex}$) imply that $F_{ex}$ has a flag?
+2. Flags at $m = 2$. Does some field $F_{ex}$ with $m = 2$ have a flag, that is, a field $K \subseteq F$ of transcendence degree $3$ with a cyclic value group, with $x$ not algebraic over $K$ and $K$ not of the form $k(x^a, t_1, t_2)$, and an element $y \in F^h$, value-transcendental over $K$, with $F \subseteq h(K(y))$? A positive answer gives M for that field (Corollary 9.84.3). No: Theorem 9.85.4.
+3. The converse. Does M($F_{ex}$) imply that $F_{ex}$ has a flag? At $m = 2$ no flag exists, so the implication holds exactly when M($F_{ex}$) fails (Remark 9.85.8); for $m \ge 3$ the base of a flag has the shape of Corollary 9.85.7.
 4. The fields $F_{ex}$ with $m \ge 3$ that are not paddings for any presentation. Proposition 9.84.6 reduces only the choices that lie in a proper direct summand that contains $\gamma_1$, with $t_2$ in the matching Hahn field.
 5. Value-transcendental descent. Does M($K(y)$) imply M($K$) when $y$ is value-transcendental over $K$? A positive answer makes padding an equivalence: M($F$) holds if and only if M($F_0$) holds, in Proposition 9.84.6.
-6. M along an infinite immediate tower of algebraic type. Let $E \subseteq F$ with M($E$), and let $t_2 \in F$ be a pseudo-limit of a sequence $a_n \in E(s_n)$, where $E \subseteq E(s_1) \subseteq E(s_2) \subseteq \cdots \subseteq F^h$ is an infinite immediate tower with M($E(s_n)$) for each $n$ and $[h(E(s_n)) : h(E)] \to \infty$. When does M($E(t_2)$) hold? For $F_{ex}$ this is M($F$) itself. It is the infinite form of the steps of algebraic type of Section 3.59. This is a new form of the question, not a reduction of it.
+6. M along an infinite immediate tower of algebraic type. Let $E \subseteq F$ with M($E$), and let $t_2 \in F$ be a pseudo-limit of a sequence $a_n \in E(s_n)$, where $E \subseteq E(s_1) \subseteq E(s_2) \subseteq \cdots \subseteq F^h$ is an infinite immediate tower with M($E(s_n)$) for each $n$ and $[h(E(s_n)) : h(E)] \to \infty$. When does M($E(t_2)$) hold? For $F_{ex}$ this is M($F$) itself. It is the infinite form of the steps of algebraic type of Section 3.59. This is a new form of the question, not a reduction of it. Section 9.85 proves the non-uniform form (Theorem 9.85.14 and Corollary 9.85.15), shows that the uniform forms fail at $F_{ex}$ (Theorem 9.85.21), and reduces what is left to Question 9.85.25.
 7. Theorem 9.77.2 at the value bases $\tilde x$ of $F_{ex}$ with $k(\tilde x) \ne K_0$.
 8. The kernel case for the other choices: with $\lambda$ zero on $\zeta$ and on each $\varepsilon_{j-1}/Q_{j-1}$, but with some $\theta_n \notin H_\lambda$ or $t_2 \notin \mathbb{M}_\lambda$. Does $F$ lie in the closure of $E_i'^{ac}$ in $\mathbb{M}$?
 
@@ -307,14 +307,14 @@ This statement is not in Lean.
 1. It does not decide M($F_{ex}$) for any choice, also not for the smallest choice of Example 9.84.12.
 2. It does not prove that M descends along value-transcendental adjunctions.
 3. It does not treat the fields $F_{ex}$ with $m \ge 3$ that are not paddings, and it does not treat the other choices of the kernel case.
-4. It does not decide whether a field $F_{ex}$ has a flag.
+4. It does not decide whether a field $F_{ex}$ has a flag. Section 9.85 shows that no field $F_{ex}$ with $m = 2$ has a flag (Theorem 9.85.4).
 5. It does not prove that the choice of $t_2$ changes the valued field $F_{ex}$ up to isomorphism, or the answer to M.
 6. It does not check Theorem 9.77.2 at value bases $\tilde x$ with $k(\tilde x) \ne K_0$.
 7. It does not formalize any of its statements in Lean.
 
 ### The next step
 
-The reductions of this section end at the fields $F_{ex}$ with $m = 2$, and there the question is M($F_{ex}$) itself. The step that it needs is item 6 of What stays open: the ascent of M along an infinite immediate tower of algebraic type, which is the form in which the failure of FIN at $E$ meets M. The flag questions, items 2 and 3, are open.
+The reductions of this section end at the fields $F_{ex}$ with $m = 2$, and there the question is M($F_{ex}$) itself. The step that it needs is item 6 of What stays open: the ascent of M along an infinite immediate tower of algebraic type, which is the form in which the failure of FIN at $E$ meets M. The flag questions, items 2 and 3, are open. Section 9.85 closes item 2 and removes item 3 at $m = 2$, and it treats item 6.
 
 ### Status
 
