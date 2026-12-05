@@ -78,7 +78,7 @@ So in a frame the type condition costs nothing: as soon as one t-coordinate over
 
 Status: a result of this project from the p4 research notes, checked by the referee report on them. We use the two repairs of the report: constant polynomials get $\mu = \infty$ in part 1, and part 5 cites Proposition 9.26.18, part 2. Part 4 is Theorem 9.26.25, part 2, moved to an arbitrary frame. Parts 1 to 3 use no hypothesis on the kind of the class.
 
-This statement is not in Lean.
+This statement is not in Lean. Only the first claim of part 3 is in Lean, as `Singularity.T5FrameSuprema.isLUB_frameSup_of_isFrame` (tamnd/singularity-lean#994): if $(B, L, W')$ is a frame with $\mu' = \operatorname{dist}(W', B) < 0$, then $D_B(W') = \mu'$, and $W'$ attains it. The form for a polynomial is `Singularity.T5FrameNormalization.isLUB_frameSup_of_weight_one` (tamnd/singularity-lean#1003): if $F \in B[X]$ has $w_1(F) = \mu_F < 0$, then $D_B(F(W)) = \mu_F$, and $F(W)$ attains it. The claim for $\mu' \in \Gamma \setminus p\Gamma$ and parts 1, 2, 4 and 5 are not in Lean. The Lean valuation is an abstract `AddValuation` on $\Omega$ with values in `WithTop ℝ`, and the frame axioms are the fields of `IsFrame`.
 
 *Proof.* (1) For a polynomial representative $F$, $\mu_F = \operatorname{dist}(F(W), B)$. For nonconstant $F$ this is Proposition 9.26.6, and for constant $F$ both sides are $\infty$. So the supremum of the $\mu_F$ is at most $D$. Conversely, let $e \in [g]_L$, and take a real number $\Lambda > \max(0, \operatorname{dist}(e, B))$. Lemma 4.5.8 over $B$ (Lemma 9.26.10, part 1) gives $F \in B[X]$ with $\nu(e - F(W)) > \Lambda$. The difference has a positive value, so it lies in $\wp(L)$ by Lemma 4.2.19, and $F(W) \in [g]_L$. By (D-close), $\operatorname{dist}(F(W), B) = \operatorname{dist}(e, B)$, so $\mu_F = \operatorname{dist}(e, B)$. If $e$ is a maximizer, $F$ is a polynomial maximizer.
 
@@ -133,7 +133,7 @@ We first show that (Res-r) is a tie problem.
 
 Status: a result of this project from the p4 research notes, checked by the referee report on them. Part 1 is also the first item of Remark 9.28.48.
 
-This statement is not in Lean.
+This statement is not in Lean. Only part 1 is in Lean, through Proposition 9.35.9, which shows that (Res-r) does not occur for every $\mu_A$. Its Lean form is `Singularity.T5FrameNormalization.resR_empty` (tamnd/singularity-lean#1003). In Lean the immediacy of $N_2 | B_2$ is the hypothesis `himm`, which is (Imm) of Section 9.35. Parts 2 and 3 are not in Lean. The Lean valuation is an abstract `AddValuation` on $\Omega$ with values in `WithTop ℝ`, and the frame axioms are the fields of `IsFrame`.
 
 *Proof.* (1) (Res-r) needs $\gamma = \mu_A \notin p\Gamma$ (Proposition 9.28.47). (2) $\operatorname{dist}(e_Y, B_2) \ge \nu(e_Y) = \mu_A$, and $\operatorname{dist}(e_Y, B_2) \le \mu_A$ because (R') fails. Then $\operatorname{dist}(A_0 + e_Y, B_2) \ge \min(\mu_A, \mu_A) = \mu_A$. (3) In (Res-r), $\mu_A = \gamma \notin p\Gamma$, so $\mu_A \ne 0$ and $\mu_A < 0$. The class $[g]_{N_2}$ is a defect class (Lemma 9.28.2). Proposition 9.32.3, part 5, with $D = \mu_A \notin p\Gamma$, and Lemma 9.32.2, part 4, give the claim. $\square$
 
@@ -389,7 +389,7 @@ In particular $\operatorname{dist}(\vartheta, L) = \delta$. If $\delta$ is not a
 
 Status: a result of this project from the p4 research notes, checked by the referee report on them. It is Lemma 3.60.11 in the form of a frame: there the frame is $(N_1, N_2, t_2)$ under (T), and the proof is the proof of Lemma 3.60.11.
 
-This statement is not in Lean.
+Lean: `Singularity.T5FrameSuprema.not_mem_of_isAlgebraic`, `Singularity.T5FrameSuprema.valSet_eq_of_isAlgebraic`, `Singularity.T5FrameSuprema.isLUB_valSet_of_isAlgebraic` and `Singularity.T5FrameSuprema.val_sub_lt_of_isAlgebraic` (tamnd/singularity-lean#994). They are, in this order, $\vartheta \notin L$, the equality of the two sets, $\operatorname{dist}(\vartheta, L) = \delta$ and the last sentence. The key step of the proof is `Singularity.T5FrameSuprema.exists_mem_val_eq`. In Lean $\delta$ is a real number, $\tilde\Omega$ is an algebraically closed field $\Omega$, and $\vartheta$ is algebraic over $B$ if it is a root of a nonzero polynomial with coefficients in $B$. The Lean valuation is an abstract `AddValuation` on $\Omega$ with values in `WithTop ℝ`, and the frame axioms are the fields of `IsFrame`.
 
 *Proof.* If $\vartheta$ were in $L$, then by Lemma 9.32.2, part 1, it would be a t-element over $B$, so it would be transcendental over $B$. So $\vartheta \notin L$. The inclusion $\supseteq$ is clear. Let $c \in L$. By Lemma 9.26.10, part 1, there is $G \in B[X]$ with $\nu(c - G(W)) > \nu(\vartheta - c)$. Then $\nu(\vartheta - G(W)) = \nu(\vartheta - c)$. If $G$ is constant, then $G(W) \in B$, and we are done. Otherwise write
 $$G(X) - \vartheta = a\prod_j(X - r_j),$$
@@ -410,7 +410,7 @@ So in all cases $D_B(g) = \min(\xi, \chi)$, and it is attained if and only if $\
 
 Status: a result of this project from the p4 research notes, checked by the referee report on them. No hypothesis on the kind of the class $[g]_L$ is used.
 
-This statement is not in Lean.
+Lean: `Singularity.T5FrameSuprema.frameSup_of_lt` (part 1), `Singularity.T5FrameSuprema.frameSup_of_le` (part 2) and `Singularity.T5FrameSuprema.frameSup_eq_min` (the last sentence) (tamnd/singularity-lean#994). Part 1 in Lean does not need that $\delta$ is not attained. It gives $D_B(g) = \xi$, it is attained, and $[g]_L$ contains $F_b(W)$ for some $b \in B$ with $M(F_b) = \{1\}$ and $\mu_{F_b} = \xi$. That $F_b(W)$ is a t-coordinate needs Lemma 9.26.10, part 2, which is not in Lean. In part 2 the Lean form of the last two claims is that no $V \in [g]_L$ gives a frame $(B, L, V)$. The first remark after the theorem, the twin of Lemma 3.60.25, is `Singularity.T5FrameSuprema.not_isAttained_iff`. The other two remarks are not in Lean. In Lean $\delta$ and $\lambda$ are real numbers, and $g$ is the value at $W$ of `fPoly p A₀ v η` $= A_0 + vX + (\eta X)^p$, with $A_0 = a_0$, $v = a_1$ and $\eta = \vartheta$. The Lean valuation is an abstract `AddValuation` on $\Omega$ with values in `WithTop ℝ`, and the frame axioms are the fields of `IsFrame`.
 
 *Proof.* Normalization. For $b \in B$,
 $$g - \wp(bW) = a_0 + (a_1 + b)W + (u - b^p)W^p.$$
@@ -465,7 +465,7 @@ Let $H_{od}^-$ be the set of the $f \in H$ whose support lies in $\{\gamma \in \
 
 Status: a result of this project from the p4 research notes, checked by the referee report on them. We use the repair of the citations from the report: the facts on $H$ come from Setting H of Section 3.60, and the defect criterion is Lemmas 9.28.1 and 9.28.2.
 
-This statement is not in Lean.
+This statement is not in Lean. Only some valuation steps are in Lean, in `Singularity.T5FrameSuprema` (tamnd/singularity-lean#994), for an abstract valuation and a subfield $H$ of $\Omega$. `valuation_artinSchreier_of_neg` gives $\nu(\wp(f)) = p\nu(f)$ for $\nu(f) < 0$, and `valuation_artinSchreier_nonneg` gives $\nu(\wp(f)) \ge 0$ for $\nu(f) \ge 0$. `artinSchreier_ne_of_not_isNsmulValue` says that an element $z$ with $\nu(z) < 0$ and $\nu(z) \notin p\nu(H)$ is not in $\wp(H)$. These are the steps for the directness of the sum in part 1. `valuation_add_eq_min` and `valuation_sub_eq_min` give $\nu(x \pm \zeta) = \min(\nu(x), \nu(\zeta))$ for $x \in H$ when $p\nu(\zeta) = \nu(z) \notin p\nu(H)$. This is the step for the formula of part 2 (b). The existence of the decomposition in part 1, part 2 (a) and the kind of the step in part 2 (b) are not in Lean, and the Hahn field $H$ of Setting H is not in Lean.
 
 *Proof.* (1) Existence. Write $f \in H$ as $f = f_- + f_0 + f_+$, with $f_-$ the part with negative support, $f_0 \in k$ the constant term and $f_+$ the part with positive support. Since $k$ is algebraically closed, $f_0 = \wp(a)$ for some $a \in k$. The family $(f_+^{p^i})_{i \ge 0}$ is summable in $H$, because the least element of the support of $f_+^{p^i}$ is $p^i\nu(f_+)$, which tends to $\infty$. So $y = -\sum_{i \ge 0}f_+^{p^i}$ exists, and $\wp(y) = f_+$.
 
@@ -579,7 +579,7 @@ Theorem 9.32.19 decides attainment in a frame by one inequality. Lemma 9.32.2, p
 
 Status: a result of this project from the p4 research notes, checked by the referee report on them.
 
-This statement is not in Lean.
+Lean: `Singularity.T5FrameSuprema.isExchangedGenWith_iff_lt` (part 1) and `Singularity.T5FrameSuprema.isExchangedGenWith_of_mem` (part 2) (tamnd/singularity-lean#994). (Alt3) with the partner $z$ is `Singularity.T5FrameSuprema.IsExchangedGenWith`, and `Singularity.T5FrameSuprema.meetsGenWith_iff_isExchangedGenWith` gives its form with the class $[g]_{N_2}$. In Lean $k(x)$ is an intermediate field $E_0$ in $N_2$. Both parts have the input `hcoord`, which is Lemma 9.26.10, part 2: each $F \in B_z[X]$ with $M(F) = \{1\}$ gives $N_2 = h(E_0(F(W), z))$. Part 1 also has the input `hframe`: each $V$ with $N_2 = h(E_0(V, z))$ gives a frame $(B_z, N_2, V)$. In Lean $B_z$ is a subfield, $\delta$ and $\lambda$ are real numbers, and the valuation $\nu$ of the frame and the valuation ring of the henselizations are not linked. The inputs give the link. The Lean valuation is an abstract `AddValuation` on $\Omega$ with values in `WithTop ℝ`, and the frame axioms are the fields of `IsFrame`.
 
 *Proof.* (1) We may replace $g$ by the element $a_0 + a_1W + uW^p$ of its class: the defect step and (Alt3) with the partner $z$ depend only on the class. By Lemma 9.32.2, part 4, (Alt3) with the partner $z$ holds if and only if $[g]_{N_2}$ contains a t-coordinate of $N_2$ over $B_z$. By Theorem 9.32.19, it does if and only if $\xi < \chi$.
 
@@ -607,7 +607,7 @@ In particular, assume (T), and let $a = A + Ct_2 + Bt_2^p$ with $A, B, C \in N_1
 
 Status: a result of this project from the p4 research notes, checked by the referee report on them. We use the repair of the report: the last claim assumes $a \notin N_2^p$. The direction from (a) to (c) in the frame $(N_1, N_2, t_2)$ is Proposition 9.32.15. The converse gives the coordinates of case (i) of Section 3.60 by frames, without the input of [KV].
 
-This statement is not in Lean.
+Lean: the equivalence of (a) and (c) is `Singularity.T5FrameSuprema.untwisted_iff_lt`, and the equivalence of (b) and (c) is `Singularity.T5FrameSuprema.dominant_iff_lt` (tamnd/singularity-lean#994), for finite $\delta$. The steps are `Singularity.T5FrameSuprema.exists_dominant_of_lt` ((c) implies (b)), `Singularity.T5FrameSuprema.untwisted_of_dominant` ((b) implies (a)) and `Singularity.T5FrameSuprema.lt_of_untwisted` ((a) implies (c)). `Singularity.T5FrameSuprema.lt_iff_lt_real` is the real form of (c). In Lean, to be the second member of a pair in $\mathrm{Gen}^2(M)$ is an abstract predicate `IsSecond`, with two inputs. The input `hcoord` is Proposition 9.32.14, part 3, with $d = 1$, and the input `happrox` is Proposition 9.32.14, part 1, with Lemma 9.26.10, part 3. The hypothesis `hb` is $b \notin M^p$. The last claim, under (T), is not in Lean. The Lean valuation is an abstract `AddValuation` on $\Omega$ with values in `WithTop ℝ`, and the frame axioms are the fields of `IsFrame`.
 
 *Proof.* (c) implies (b). If $\delta$ is finite, (c) says $(\nu(a_1) + \lambda)/p - \lambda < \delta$. So there is $b' \in B'$ with $p\nu(\vartheta - b') + p\lambda > \nu(a_1) + \lambda$. If $\delta = \infty$, such a $b'$ exists as well. Put $G = -b'X$. Then $F_b + G^p = a_0 + a_1X + (u - b'^p)X^p$. Its Hasse derivative of order $1$ is $a_1$, of order $p$ is $u - b'^p = (\vartheta - b')^p$, and the others of positive order are $0$. So $w_1 = \nu(a_1) + \lambda < p\nu(\vartheta - b') + p\lambda = w_p$, and $M_s(F_b + G^p) = \{1\}$.
 
@@ -697,7 +697,7 @@ The third task is the search for a class obstructed in both frames. Take $p = 2$
 
 The fourth task is Question 9.28.53 for twisted candidates. For $p = 2$ and the partner $t_1$ these are $V = v_0 + v_1\theta$ with $v_1 \in N_2 \setminus N_1$. The calibration cases are Example 3.60.38 and Proposition 3.60.41, where the answer is known: compute the weights for $v_1 = t_2$ and $v_1 = t_2 + b$ with a monomial $b \in K_0$. After that, the task is to find a strict case (ii) step in which (NC$_j$) fails in the frame $(B_2, N_2, s_1)$.
 
-On the formal side, Lemma 9.32.18, Theorem 9.32.19, Lemma 9.32.20, Corollary 9.32.24 and Proposition 9.32.25 are the best targets. They use only Proposition 9.26.6, Lemma 9.26.10 and Lemma 4.5.8 over a henselian base, and they are short.
+On the formal side, Lemma 9.32.18 is in Lean, and Theorem 9.32.19 is in Lean except that the element of part 1 is a t-coordinate (tamnd/singularity-lean#994). Corollary 9.32.24 and Proposition 9.32.25 are in Lean with the inputs that their Lean lines name, and some valuation steps of Lemma 9.32.20 are in Lean. These results use only Proposition 9.26.6, Lemma 9.26.10 and Lemma 4.5.8 over a henselian base, and they are short.
 
 ### Status
 
@@ -707,7 +707,7 @@ On the formal side, Lemma 9.32.18, Theorem 9.32.19, Lemma 9.32.20, Corollary 9.3
 - Theorems 9.32.12, 9.32.13 and 9.32.21 are unconditional and explicit, for $p = 2$. Proposition 9.32.23 is unconditional in parts 1 to 3, and part 4 is conditional on its hypotheses.
 - The exact values in Theorem 9.32.21 were also checked by a script with exact arithmetic in $\mathbb{Q}(\sqrt2)$. The proof does not depend on the script.
 - Questions 9.32.9 and 9.32.17 are open.
-- None of the statements of this section is in Lean.
+- Lemma 9.32.18 is in Lean, and Theorem 9.32.19 is in Lean except that the element of part 1 is a t-coordinate (tamnd/singularity-lean#994, the module T5FrameSuprema). Corollary 9.32.24 and Proposition 9.32.25, except its last claim, are in Lean with the inputs that their Lean lines name. Parts of Proposition 9.32.3, Proposition 9.32.5 and Lemma 9.32.20 are in Lean (tamnd/singularity-lean#994 and #1003). The Lean lines give the details. None of the other statements of this section is in Lean.
 - No outside expert has read this section.
 
 ### Notes and references

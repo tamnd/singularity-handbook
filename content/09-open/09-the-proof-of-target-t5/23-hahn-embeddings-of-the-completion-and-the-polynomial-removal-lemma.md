@@ -377,7 +377,7 @@ For $m' \ge 0$ let $\Sigma_{m'}$ be the set of sums $\lambda^{n_1} + \cdots + \l
 
 Status: elementary.
 
-This statement is not in Lean.
+Lean: in `Singularity.T5TestTwoExponents` (tamnd/singularity-lean#1012), where `powSum m'` is $\Sigma_{m'}$ and `powSumLE m' N` is $\Sigma_{m'}^{\le N}$. Part 1 is `Singularity.T5TestTwoExponents.exists_max_of_subset_powSum` and `Singularity.T5TestTwoExponents.not_strictMono_of_mem_powSum`. Part 2 is `Singularity.T5TestTwoExponents.finite_lam_pow_add_mem_powSumLE`. Part 3 is `Singularity.T5TestTwoExponents.lam_pow_not_mem_two` and `Singularity.T5TestTwoExponents.lam_pow_ne_two_mul_lam_pow`. The first claim of part 3 holds for every integer exponent, as `Singularity.T5TestTwoExponents.lam_zpow_not_mem_two`.
 
 *Proof.* (1) Let $(s^{(j)})$ be a strictly increasing sequence in $\Sigma_{m'}$, with $s^{(j)} = \sum_l\lambda^{n_l^{(j)}}$. Pass to a subsequence along which each exponent $n_l^{(j)}$ is constant or tends to infinity. Let $s$ be the sum of the constant terms. Then $s^{(j)} \to s$ and $s^{(j)} \ge s$ for each $j$. A strictly increasing sequence that converges to $s$ stays below $s$, which is a contradiction. A set of reals that is bounded above, here by $m'\lambda$, and contains no strictly increasing sequence has a largest element.
 
@@ -392,7 +392,7 @@ This statement is not in Lean.
 
 Status: elementary. Part 1 is Lemma 9.21.18 for $K_\Delta$.
 
-This statement is not in Lean.
+Lean: part 1 is `Singularity.T5TestTwoHahn.KD_le_LF` (tamnd/singularity-lean#1016). Part 2 is `Singularity.T5TestTwoHahn.eqOn_lt_of_isInClosure_KD` (the agreement below each bound) and `Singularity.T5TestTwoHahn.isLocFin_support_of_isInClosure_KD` (the finiteness), for the closure of $K_\Delta$ in `HahnSeries ℝ k`. Both parts hold in Lean for every subgroup $\Delta$ of $\mathbb{R}$. The case of $h(K_\Delta)$ is not stated in Lean.
 
 *Proof.* (1) The proof of Lemma 9.21.18 uses only that $K_0$ is the field of fractions of the Laurent polynomials in two monomials of positive value. It holds for $K_\Delta = k(u^{g_1}, u^{g_2})$ with $g_1, g_2 > 0$.
 
@@ -463,7 +463,7 @@ From now on let $c \in K_\Delta[Y]$ have degree $d \ge 1$, $c = \sum_{j=0}^dr_jY
 
 Status: a result of this project. The proof in this section has not had an outside reading.
 
-This statement is not in Lean.
+This statement is not in Lean. Only a variant of the loop is in Lean, for a finite form of the expansion, as `Singularity.T5TestTwoReduction.reduce_loop` (tamnd/singularity-lean#1057). In Lean each $c_k$ is a finite sum of terms $u^h$ with $h \in \Delta$ and $h \le 0$. From the top index down, the Lean loop removes all pairs $(k, h)$ of even type with $k \ge 1$, and not only the minimizers. It gives an expansion of the same kind in which each pair with $k \ge 1$ has odd type, and the two expansions differ by $\varphi(b)$ with $b \in B_\Delta$. Each step uses $au^{2y}\Psi_M^{2s} = \varphi(a^{1/2}u^y\Psi_M^s) - a^{1/2}u^y\Psi_M^s$. `Singularity.T5TestTwoGeneric.eq_zero_of_reduced` shows that such a reduced expansion in $\varphi(H_\Delta)$ has $c_k = 0$ for $1 \le k \le d$, by Lemmas 9.22.14 and 9.22.15 and Theorem 9.31.2. The cases (a), (b) and (c) are not stated in Lean. In Lean the exponents are real numbers, and $H_\Delta$ is the subfield of `HahnSeries ℝ k` of the series with support in $\Delta$.
 
 *Proof.* Each step subtracts $\varphi(q\Psi_M^{i/2})$ with $q = a^{1/2}u^{h_0/2}$. Since the reduced pair has even type, $h_0 \in 2\Delta$, so $q$ is a monomial of $K_\Delta$ and $q\Psi_M^{i/2} \in B_\Delta$. This gives the second sentence.
 
@@ -546,7 +546,7 @@ because $\mu < 2\lambda^{M+1} = (2\lambda)\lambda^M < \lambda^M$, as $2\lambda \
 
 Status: a result of this project. The proof in this section has not had an outside reading.
 
-This statement is not in Lean.
+This statement is not in Lean. Only the claim $c \in \varphi(B_\Delta) + \mathcal O_{B_\Delta}$ is in Lean, as a case of Corollary 9.31.3, which holds in every degree: `Singularity.T5TestTwoReduction.removalLemmaPoly` (tamnd/singularity-lean#1057), for $k$ algebraically closed of characteristic $2$. The claim on the loop is not in Lean.
 
 *Proof.* By Proposition 9.23.25, case (c) needs an odd $i$ with $3 \le i \le d$ and either $2i \le d$ (alternative 1) or $2i - 2 \le d$ (alternative 2). For $d \le 3$ no $i$ qualifies. For $d \in \{4, 5, 6\}$ the only candidate is $i = 3$, since $i = 5$ needs $d \ge 8$.
 
@@ -614,7 +614,7 @@ Over the perfect field $K^*$ every Artin-Schreier defect extension is independen
 - Questions 9.23.11 and 9.23.27 are open. Question 9.23.27 is open only in its literal form, and Section 9.31 makes it unnecessary. Remark 9.23.14 proposes a text for Remark 9.19.16(b)(3), which this section does not edit.
 - The numbers of the theorems in [EP] are not cited, since we did not compare them with the source. The equivalence of the two forms of hypothesis A, due to Whaples and Delon, was not compared with the sources.
 - No outside expert has read this section.
-- None of these statements is in Lean.
+- Lemmas 9.23.15 and 9.23.16 are in Lean (tamnd/singularity-lean#1012 and #1016). The Lean lines give the details. Exercises 5 and 6 are in Lean, in `Singularity.T5TestTwoExponents` (tamnd/singularity-lean#1012). Exercise 5 is `lamZ_pow_parity`, `lam_pow_sub_mem_two` and `lam_pow_succ_sub_not_mem_two`. Exercise 6 is the case $m = 3$ of `sqrt_two_mul_lam_zpow_ne`, which says that $\sqrt2\lambda^m \ne 2^j\lambda^n$ for all $j \ge 0$ and all integers $m$ and $n$. A variant of the reduction loop of Proposition 9.23.20 is in Lean, and the claim $c \in \varphi(B_\Delta) + \mathcal O_{B_\Delta}$ of Theorem 9.23.26 follows from Corollary 9.31.3 in Lean (tamnd/singularity-lean#1057). The output of the reduction loop of Part B, together with Theorem 9.31.2, is the Lean statement `Singularity.T5TestTwoRemoval.NegPartReduction` (tamnd/singularity-lean#1028), and `Singularity.T5TestTwoReduction.negPartReduction` (tamnd/singularity-lean#1057) proves it, see Corollary 9.31.3. None of the other statements of this section is in Lean.
 
 ### Notes and references
 
