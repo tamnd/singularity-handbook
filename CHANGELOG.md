@@ -4,6 +4,14 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Chapter 9 (The proof of Target T5): Section 9.69 (The Krasner class and M on (O1-K)). Definition 9.69.1 defines the Krasner class $\mathcal K_i$ and the statements CP2', (N1-K) and (N2-K). Proposition 9.69.2 shows that the tree of Target T5 needs on (O1-K) only CP2', which is M on all of $\mathcal K_i$, and that CP2' splits into (N1-K) and (N2-K), with (N2-K) a part of (N2-disc). Proposition 9.69.3 lists examples outside $\mathcal K_i$, and the field $F_{ex}$ of Section 9.71 is the first explicit field of $\mathcal K_i$ whose data are not bi-closed. Propositions 9.69.4 to 9.69.6 treat FIN, the henselian tower and Section 9.60 on $\mathcal K_i$. Proposition 9.69.7 gives the cl-rigidity criterion, Theorem 9.69.8 and Corollary 9.69.9 the Frobenius ladder on $\mathcal K_i$, Proposition 9.69.10 and Remark 9.69.11 the control of henselian presentations at deficient $p$-degree, and Proposition 9.69.12 immediate presentations of transcendence degree $m + 1$.
+
+### Changed
+
+- Volume 9, Chapter 9 (The proof of Target T5): pointers to Section 9.69 in the Status of Question 9.11.19, in What stays open, items 1 and 4, of Section 9.58, and in What stays open, item 6, of Section 9.62.
+
 ## [0.14.11] - 2026-12-05
 
 ### Added
