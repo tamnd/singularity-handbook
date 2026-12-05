@@ -269,7 +269,7 @@ In the coordinates $(\tau, x_1)$ the first entry of the sequence is $0$. This is
 
 This statement is not in Lean. The general statements that it serves are `Singularity.LocalUniformizationWildCorankOne p 3`, proved in Lean with no named hypothesis (tamnd/singularity-lean#1065), and `Singularity.StepByPthRootProblem p m`, proved in Lean for each $m$ with no named hypothesis (tamnd/singularity-lean#1035, Section 7.12).
 
-Status: open in this handbook.
+Status: the first question has a positive answer given the claims: $D(L_0) = \mathbb{Z}[1/p]$ (Corollary 11.36.6). The general question is reduced to Problem 11.36.10 and proved for four classes of $s_0$ (Theorems 11.36.4 and 11.36.5). It stays open in general.
 
 A positive answer for one sequence $c$ gives, by Proposition 11.27.12, part 4, Target T7 and Target T7$^{\mathrm{M}}$ at $F(t^{1/p})$ for each $m \ge 2$ and each choice of $\gamma$, given the claims that Theorem 11.27.3 uses. For $m = 2$ this is known from Theorem 3.48.7. For $m = 3$ it gives them at a pair of the wild part of the cell 4 that is not covered by Corollary 11.27.10. A positive answer to the general question gives, by Proposition 11.27.7, part 3, that $\mathcal{W}$ is closed under all base steps. By Proposition 11.27.12, part 6, it is enough to show that $d_{L_0}(t^{1/p})$ is rational and that the supremum $\delta$ is not attained or rational. A positive answer is not automatic: Theorem 6.20.15 gives base fields of rational rank one of the open class with an irrational distance, so some fields of this kind have ties (Proposition 6.16.19, part 2).
 
