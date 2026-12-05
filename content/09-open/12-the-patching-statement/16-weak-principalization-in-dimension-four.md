@@ -1115,6 +1115,8 @@ Let $F = \sum_j a_j w^j$ with $a_j \in k[x, y, z]$, and assume that $\operatorna
 2. $F = (y^6 + z^p) - 2 y^3 w^2 + w^4 + x w^5$. The coefficient ideal of $F$ at order 4 with respect to $w$ is $(y^6 + z^p, 4) + (-2 y^3, 2)$. It does not involve $x$.
 3. $\{\operatorname{ord} F \ge 4\} = L$ and $\{\operatorname{ord} F \ge 5\} = \emptyset$.
 
+Lean: part 1 and the expansion in part 2, in `Singularity/Valuation/T8KernelOneCaseR.lean` (tamnd/singularity-lean#1073). `Singularity.T8KernelOneCaseR.iterate_pderiv_w_three` and `Singularity.T8KernelOneCaseR.iterate_pderiv_w_four` give the third and the fourth derivative of $F$ in $w$, over any commutative ring. For a field of characteristic $p \ge 5$, `Singularity.T8KernelOneCaseR.eval_iterate_three_eq_zero_iff` says that the third derivative is zero at a point with $2 + 5 x w \ne 0$ if and only if $w = 0$ there, and `Singularity.T8KernelOneCaseR.eval_iterate_four_ne_zero` says that the fourth derivative is not zero at the points of $V(w)$. `Singularity.T8KernelOneCaseR.caseRPoly_expand` is the expansion of $F$, and `Singularity.T8KernelOneCaseR.pderiv_zero_caseRBase` says that $f_0$ does not involve $x$. The coefficient ideal and part 3 are not in Lean.
+
 Status: proved here.
 
 *Proof.* Part 1. We have $\partial_w F = 4 w^3 - 4 w y^3 + 5 x w^4$, $\partial_w^2 F = 12 w^2 - 4 y^3 + 20 x w^3$, $\partial_w^3 F = 24 w + 60 x w^2 = 12 w (2 + 5 x w)$ and $\partial_w^4 F = 24 + 120 x w = 24 (1 + 5 x w)$. The integers 12 and 24 are units, because $p \ge 5$. On $L$ we have $w = 0$, so $2 + 5 x w = 2$ and $1 + 5 x w = 1$ there.
@@ -1132,6 +1134,8 @@ $$F_1 = z^3 + y'^6 z^2 + (x w'^5 - 2 w'^2 y'^3) z + w'^4.$$
 2. Put $\tilde z = z + y'^6 / 3$. Then $F_1 = \tilde z^3 + c_1 \tilde z + c_0$, with
 $$c_1 = x w'^5 - 2 w'^2 y'^3 - \tfrac{1}{3} y'^{12}, \qquad c_0 = w'^4 + \tfrac{2}{3} w'^2 y'^9 - \tfrac{1}{3} x w'^5 y'^6 + \tfrac{2}{27} y'^{18}.$$
 3. Consider the part of $(c_0, 3) + (c_1, 2)$ that does not involve $x$, in the variables $y', w'$. Plot each monomial $y'^i w'^j$ of $c_0$ as the point $(i/3, j/3)$ and each monomial of $c_1$ as $(i/2, j/2)$. The Newton polygon of these points has one compact edge, on the line $2 i + 9 j = 12$. The initial forms of $c_0$ and $c_1$ for this edge have no common zero on the torus $y' w' \ne 0$.
+
+Lean: part 2 and the last sentence of part 3, in `Singularity/Valuation/T8KernelOneCaseR.lean` (tamnd/singularity-lean#1073). `Singularity.T8KernelOneCaseR.coreR_tschirnhausen` is part 2, for a field with $3 \ne 0$. The initial forms of $c_1$ and $c_0$ for the edge are $-y'^3 (2 w'^2 + y'^9 / 3)$ and $w'^4 + \tfrac{2}{3} w'^2 y'^9 + \tfrac{2}{27} y'^{18}$, and `Singularity.T8KernelOneCaseR.coreR_initial_nondeg` says that the second is not zero where $y' \ne 0$ and $2 w'^2 + y'^9 / 3 = 0$. Part 1 and the Newton polygon are not in Lean.
 
 Status: proved here.
 
@@ -1164,6 +1168,8 @@ These are local equations, defined up to a common unit. Then:
 3. For a component $c$ of $c_i$, $\mathbb{A}^1 \times c \subseteq H_i$ if and only if $c \subseteq V(A_i, B_i)$. In this case $\operatorname{ord}_{\mathbb{A}^1 \times c} H_i = m_c$.
 4. Let $v \in V_N$ be a closed point with $A_N(v) = B_N(v) = 0$. Then $H_N$ is regular at all points of $\mathbb{A}^1 \times \{v\}$ if and only if $dA_N(v) \notin k \cdot dB_N(v)$ in the cotangent space $\mathfrak{m}_v / \mathfrak{m}_v^2$. If $v$ is a closed point with $(A_N(v), B_N(v)) \ne (0, 0)$, then $H_N$ is regular at all points of $\mathbb{A}^1 \times \{v\}$.
 
+Lean: part, the algebra only, in `Singularity/Valuation/T8KernelOneCaseR.lean` (tamnd/singularity-lean#1073). `Singularity.T8KernelOneCaseR.caseRPoly_eq_rename` is part 2 for $i = 0$, that is, $F = A_0 + x B_0$. `Singularity.T8KernelOneCaseR.forall_add_mul_eq_zero_iff` is part 3 at one point: $a + x b = 0$ for each $x$ if and only if $a = b = 0$. `Singularity.T8KernelOneCaseR.forall_add_smul_ne_zero_iff` is the linear algebra of part 4. The blowups, part 1 and the claims on regularity are not in Lean.
+
 Status: proved here.
 
 *Proof.* By the fact before Theorem 12.16.14, $\operatorname{ord}_{E_c} \pi_i^* g = \operatorname{ord}_c g$ for a function $g$ on $V_i$. So $A_{i+1}$ and $B_{i+1}$ are regular functions, and along $E_c$ one of them has order 0.
@@ -1186,6 +1192,8 @@ The next theorem is conditional. Its hypothesis is the existence of a sequence o
 For a component $c$ of a center let $v_c$ be the valuation of Lemma 12.16.26 for the center $\mathbb{A}^1 \times c$. Then K1 holds in the strong form for $(\mathbb{A}^4_k, (F, x^a y^b))$ for all $a \ge 1$ and all
 $$b \ge 1 + \max_c \lfloor v_c(H) / v_c(y) \rfloor.$$
 
+Lean: none.
+
 Status: conditional. Proved here, given Theorem 12.16.27 and Lemma 12.16.49. The hypothesis is open in general. Proposition 12.16.51 proves it for $p = 7$ and $p = 11$. For $p \ge 13$ it is open.
 
 *Proof.* We check (R1) to (R3) of Theorem 12.16.27 for $D = H$ and $B = \operatorname{div}(y)$, with the centers $\mathbb{A}^1 \times c_i$ in $U_i$. These centers are regular, because $c_i$ is regular. By hypothesis 1 and Lemma 12.16.49, part 1, each $c_i$ lies in a set of codimension at least 2 in $V_i$, so it is a union of points and curves, and $\mathbb{A}^1 \times c_i$ has codimension at least 2 in $U_i$. By hypothesis 1 and Lemma 12.16.49, part 3, $\mathbb{A}^1 \times c_i \subseteq H_i$. This is (R1). The image of $\mathbb{A}^1 \times c_i$ in $U$ lies in $\mathbb{A}^1 \times \{0\} = L \subseteq \operatorname{div}(y)$. This is (R2). For (R3) we show that $H_N$ is regular, so that the open set $U_N$ works. Off the preimage of $L$ the map $U_N \to U$ is an isomorphism, and $H$ is regular off $L$ (Example 12.16.31, part 1). At the points over $L$, $H_N$ is regular by hypothesis 2 and Lemma 12.16.49, part 4.
@@ -1198,6 +1206,8 @@ The divisor $H$ is reduced, because $F$ is irreducible. As in the proof of Examp
 2. each component $c$ of each center satisfies $v_c(H) \le \tfrac{15}{2} v_c(y)$ and $v_c(x) = 0$.
 
 So, by Theorem 12.16.27 with $B = \operatorname{div}(x) + \operatorname{div}(y)$, K1 holds in the strong form for $(\mathbb{A}^4_k, (F, x^a y^b))$ for all $a \ge 1$ and $b \ge 8$.
+
+Lean: none.
 
 Status: proved here, given Theorem 12.16.27, and with a computer verification of the charts (Singular over $\mathbb{F}_p$; two independent programs).
 
@@ -1270,6 +1280,8 @@ Each emptiness test is a Gröbner basis computation over $\mathbb{F}_p$, so it c
 1. The monomial $x w^5$ is not in the $\omega$-initial form of $F$.
 2. If the $\omega$-initial form of $F$ contains $z^p$, $w^4$, $w^2 y^3$ and $y^6$, then $(\omega(y), \omega(w), \omega(z)) = \lambda (2 p, 3 p, 12)$ for a rational number $\lambda > 0$. For integer weights, $\lambda$ is an integer, so $\omega(y)$ and $\omega(w)$ are divisible by $p$.
 
+Lean: `Singularity.T8KernelOneCaseR.caseR_weight_lt` (part 1) and `Singularity.T8KernelOneCaseR.caseR_weight_eq` (part 2 for weights in the natural numbers) in `Singularity/Valuation/T8KernelOneCaseR.lean` (tamnd/singularity-lean#1073). The second says that for a prime $p \ge 5$, the equations $p c = 4 b = 2 b + 3 a = 6 a$ give $(a, b, c) = m (2 p, 3 p, 12)$ for a natural number $m$.
+
 Status: proved here.
 
 *Proof.* The monomials of $F$ are distinct, so its $\omega$-initial form is the sum of its terms of minimal weight. Part 1: $\omega(x w^5) = \omega(x) + 5 \omega(w) > 4 \omega(w) = \omega(w^4)$. Part 2: the four weights are equal, so $p \, \omega(z) = 4 \omega(w) = 2 \omega(w) + 3 \omega(y) = 6 \omega(y)$. So $2 \omega(w) = 3 \omega(y)$, and with $\lambda = \omega(y) / (2 p)$ we get $\omega(w) = 3 p \lambda$ and $\omega(z) = 4 \omega(w) / p = 12 \lambda$. Write $\lambda = r / s$ in lowest terms with $s \ge 1$. If the weights are integers, then $s$ divides $2 p r$, $3 p r$ and $12 r$, so $s$ divides $\gcd(2 p, 3 p, 12) = 1$, because $p \ge 5$ is prime. $\square$
@@ -1281,6 +1293,8 @@ Status: proved here.
 1. $C$ has normal crossings with $Y + X + \sum_j E_j$ in $U$;
 2. after the blowup $U_1 \to U$ along $C$, the strict transforms of $Y$, $X$ and the $E_j$, together with the exceptional divisor, form an snc divisor;
 3. the strict transform of $Y$ is $\operatorname{Bl}_C Y$.
+
+Lean: none.
 
 Status: proved here.
 
@@ -1294,6 +1308,8 @@ Part 3 is [Har, Chapter II, Corollary 7.15]. $\square$
 
 **Lemma 12.16.54 (the order route with $D := x^a y^b$ is blocked).** Let $k$ be a field of characteristic $p \ge 7$ and let $a, b \ge 2$. There is no sequence of blowups as in Proposition 12.16.15 for the pair with $D := \operatorname{div}(x^a y^b)$ and $G := H$.
 
+Lean: none.
+
 Status: proved here.
 
 *Proof.* Let $C_0 = V(x, y, z^p + w^4)$. The polynomial $-w^4$ is not a $p$-th power in $k(w)$, because $\gcd(p, 4) = 1$, so $z^p + w^4$ is irreducible and $C_0$ is an irreducible curve. Let $\eta$ be its generic point. The function $w$ is not 0 on $C_0$, because $w = 0$ and $z^p + w^4 = 0$ give the single point $z = 0$. So $\partial_x F = w^5$ is a unit at $\eta$. If $F$ were in $\mathfrak{m}_\eta^2$, its derivative $\partial_x F$ would be in $\mathfrak{m}_\eta$. So $\operatorname{ord}_\eta H = 1$. Also $\eta \in H$, because $F = z^p + w^4 = 0$ on $C_0$.
@@ -1303,6 +1319,8 @@ Assume that a sequence exists. The divisor $D$ is not regular at $\eta$, because
 *Remark.* For $a, b \ge 2$ the divisor $D = aX + bY$ is not reduced. So condition 3 of Proposition 12.16.15 even forces the strict transforms of $X$ and $Y$ to stay away from $\operatorname{Supp} G_N$. The proof shows the stronger failure at $\eta$. For $p = 7$, Lemma 12.16.60 below extends the lemma to $\max(a, b) \ge 2$.
 
 **Lemma 12.16.55 (a singular component that meets $G$ forces equality).** Let $D$ and $G$ be effective divisors on $U$ and let a sequence of blowups satisfy conditions 1 to 3 of Proposition 12.16.15. Let $K$ be an irreducible component of $\operatorname{Sing}(D_{\rm red})$ with $K \not\subseteq \operatorname{Supp} G$ and $K \cap \operatorname{Supp} G \ne \emptyset$. Then some component $c$ of some center has $v_c(G) = v_c(D)$. In particular, if $D$ is reduced, no sequence with (R1) to (R3) of Theorem 12.16.27 exists for $D$ and $B = G_{\rm red}$.
+
+Lean: part, the combinatorial core only, in `Singularity/Valuation/T8KernelOneCaseR.lean` (tamnd/singularity-lean#1073). `Singularity.T8KernelOneCaseR.exists_eq_of_disjoint` says: if $v_c(D) \le v_c(G)$ for each $c$, $K$ meets the preimage of $\operatorname{Supp} G$, and $K$ does not meet $\operatorname{Supp} G_N$, then $K$ meets some $E_c$ with $v_c(G) = v_c(D)$. Here $K$, the components of $G$ and the $E_c$ are sets. `Singularity.T8KernelOneCaseR.not_nonempty_of_forall_lt` is the same core for the last claim. The geometry of the blowups is not in Lean.
 
 Status: proved here.
 
@@ -1324,6 +1342,8 @@ The remark after Theorem 12.16.42 asks for K1 for the pair $(z^p + g_0, x^2)$, w
 $$D_0' = \pi_1^*(D - a E), \qquad D_1' = a X'.$$
 So $(W \to V, X', D - a E, 0, a)$ is again in Setting (L).
 
+Lean: none.
+
 Status: proved here.
 
 *Proof.* Let $V' \subseteq V$ be an affine open set on which $\mathcal{L}$ is trivial, with the fibre coordinate $x$, and on which $E = V(e)$ for a function $e$. On $V'$ the equation of $D$ is $h = e^\gamma s$, where $s$ is not divisible by $e$. At each point of $E$, $e$ is part of a regular system of parameters, because $E$ is regular. Over $V' \setminus E$ the blowup is an isomorphism, and all claims hold there by the definitions.
@@ -1336,6 +1356,8 @@ Parts 2 and 3. Over $V'$ the blowup is covered by two charts. In the $e$-chart, 
 
 1. Let $\pi \colon U \to V$ be the total space of a line bundle, with zero section $X$, and put $I = \mathcal{O}(-\pi^* D) + \mathcal{O}(-2 X)$ and $Z = V(I)$. Then a composite of blowups of $U$ along regular centers over $Z$ makes $I$ invertible. If $V$ is quasi-projective, this is $\mathrm{Princ}_4^{\rm bl}$ for $(U, I)$, and K1 holds for $(U, I)$.
 2. (Relative form.) Let $U'$ be a regular variety over $k$, let $W \subseteq U'$ be an open set with a line bundle structure $\pi \colon W \to V$ and zero section $X \subseteq W$, and let $D_0'$ and $D_1'$ be effective divisors on $U'$ with no common component, such that $Z' = \operatorname{Supp} D_0' \cap \operatorname{Supp} D_1'$ lies in $W$, and $D_0'|_W = \pi^* D$ and $D_1'|_W = 2 X$. Then a composite of blowups along regular centers over $Z'$ makes $\mathcal{O}(-D_0') + \mathcal{O}(-D_1')$ invertible.
+
+Lean: none.
 
 Status: proved here, given [CJS20, Theorems 0.1 and 2.10(5)], Proposition 12.16.41 and Theorem 12.16.14.
 
@@ -1350,6 +1372,8 @@ Status: proved here, given [CJS20, Theorems 0.1 and 2.10(5)], Proposition 12.16.
 *Remarks.* (1) Every center of this proof lies in the cosupport $Z_i$ of the transform, which is the non-invertible locus of the transform (Lemma 12.16.5, part 2). With Theorem 12.16.14 at the end, this suggests that the strong form holds. We did not check this. (2) The proof needs $\operatorname{ord}_c D_i = 2$ exactly. A center of odd order $m \ge 3$ would leave the coefficient $m - 2$ on the exceptional divisor, and Lemma 12.16.56 lowers it only to 1.
 
 **Theorem 12.16.58 (the pair $(z^7 + g_0, x^2)$).** Let $k$ be algebraically closed of characteristic 7, let $g_0 = (w^2 - y^3)^2 + w^5$, and let $I = (z^7 + g_0, x^2)$ on $\mathbb{A}^4_k$. Then a composite of blowups along regular centers over $Z = V(I)$ makes $I$ invertible, and K1 holds for $(\mathbb{A}^4_k, I)$.
+
+Lean: none.
 
 Status: proved here, given Theorem 12.16.57 and Lemma 12.16.56, and with a computer verification of the chart cover (Singular over $\mathbb{F}_7$).
 
@@ -1383,6 +1407,8 @@ In this subsection $k$ is algebraically closed of characteristic 7, and $F$, $H$
 2. for $b \le 4$ the main hypothesis of Theorem 12.16.27 fails at $c$ (compare Example 12.16.31, part 2);
 3. a first center at the origin is allowed if and only if $a + b \ge 4$, and its exceptional divisor gets the coefficient $a + b - 4$, but it does not contain the point over $\eta_L$, so the condition at $c$ is still $b \ge 4$.
 
+Lean: none.
+
 Status: proved here.
 
 *Proof.* The divisor $H$ is not regular at $\eta_L$, and $\eta_L \in Y \subseteq \operatorname{Supp} G$. A center that does not contain the point over $\eta_L$ leaves a neighborhood of this point unchanged, because centers are closed. So if no center contains it, $D_N$ is not regular at a point of $\operatorname{Supp} D_N \cap \operatorname{Supp} G_N$, and condition 3 fails. Let $c$ be the first component of a center through the point $\eta_i$ over $\eta_L$. Near $\eta_i$ the map to $U$ is an isomorphism, and $x$ is a unit at $\eta_L$. So by condition 1 the closure of the image of $c$ lies in $T = H \cap Y = V(y, z^7 + w^4 (1 + x w))$. As in the proof of Example 12.16.31, part 2, $T$ is an irreducible surface that is not regular at $\eta_L$, while $c$ is regular. So the generic point of $c$ is $\eta_i$, and $v_c$ is the order at $\eta_L$. Then $v_c(H) = \operatorname{ord}_L F = 4$, $v_c(y) = 1$ and $v_c(x) = 0$, so $v_c(G) = b$. Parts 1 and 2 follow. For part 3, $\operatorname{ord}_0 F = 4$ and $v_0(G) = a + b$, and the exceptional divisor of the origin lies over the origin, so it does not contain $\eta_i$. $\square$
@@ -1390,6 +1416,8 @@ Status: proved here.
 The lemma shows that earlier blowups do not raise the multiplicity of $y$ at $\eta_L$. By Lemma 12.16.26 the order condition depends only on the valuation of the center.
 
 **Lemma 12.16.60 (the orientation $D := aX + bY$).** If $a \ge 2$ or $b \ge 2$, there is no sequence as in Proposition 12.16.15 with $D := aX + bY$ and $G := H$.
+
+Lean: none.
 
 Status: proved here.
 
@@ -1400,6 +1428,8 @@ Assume $a \ge 2$. Use $S_X = V(x, F) = V(x, z^7 + (w^2 - y^3)^2)$ in the same wa
 So for $p = 7$ this lemma extends Lemma 12.16.54 to the case $\max(a, b) \ge 2$.
 
 **Lemma 12.16.61 ($b = 5$ is blocked).** For $b = 5$ and every $a \ge 1$ there is no sequence as in Proposition 12.16.15 in either orientation.
+
+Lean: none.
 
 Status: proved here.
 
@@ -1421,6 +1451,8 @@ and $x, u, s, t$ are étale coordinates on a neighborhood of the lift of the $\a
 4. The singular point $Q$ is isolated in the sense that $V(h, \partial h) = \{Q\}$ near $Q$. In characteristic 7 the Jacobian ideal of $s^2 + t^7 + x u$ is $(s, u, x)$, so the partial derivatives alone do not cut out a point: the Milnor number is infinite, and the Tjurina number is 7.
 5. The coefficients of $E_1, \dots, E_9$ in $G_9$ for $G = aX + 7Y$ are 3, 1, 2, 7, 7, 7, 0, 7, 7. So $G_9 = a X_9$ near $Q$.
 
+Lean: none.
+
 Status: proved here, with a computer verification of parts 1 and 2 (Singular over $\mathbb{F}_7$, a full cover).
 
 *Proof.* Part 2. The formulas for $y$, $w$ and $z$ follow from $\alpha \beta = (w^2 - y^3) / y^3$, so $1 + \alpha \beta = w^2 / y^3$. Then $w^2 - y^3 = y^3 \alpha \beta$, so $(w^2 - y^3)^2 = \alpha^{14} (1 + \alpha \beta)^6 \beta^2$. Also $z^7 = \gamma^7 \alpha^{14} (1 + \alpha \beta)^7$ and $x w^5 = x \alpha^{15} (1 + \alpha \beta)^{10}$. This gives the formula for $F$. In characteristic 7, $(1 + \alpha \beta)^4 = 1 - 3 \alpha \beta - \alpha^2 \beta^2 - 3 \alpha^3 \beta^3 + \alpha^4 \beta^4$. That $W_9$ is a chart of $V_9$, and which divisors meet it, is part of the computer cover.
@@ -1434,6 +1466,8 @@ Part 4. The partial derivatives of $s^2 + t^7 + x u$ are $2 s$, $7 t^6 = 0$, $u$
 Part 5. By Lemma 12.16.26, part 3, the coefficient of $E_j$ is $7 v(y) - v(H)$, with the values of the table in Proposition 12.16.51. For $E_7$ this is $7 \cdot 2 - 14 = 0$. $\square$
 
 **Theorem 12.16.63 ($b = 7$, $a \ge 2$, for $p = 7$).** Let $k$ be algebraically closed of characteristic 7, let $a \ge 2$, and let $I = (F, x^a y^7)$. Steps 1 to 9 of Proposition 12.16.51, followed by three point blowups at $Q$ and at two points $Q_2$ and $Q_3$ over it, satisfy conditions 1 to 3 of Proposition 12.16.15 for $D := H$ and $G := aX + 7Y$, with the open set $U_{12}$ in condition 3. So the conclusion of Theorem 12.16.14 holds for $(\mathbb{A}^4_k, I)$, that is, the strong form of K1.
+
+Lean: none.
 
 Status: proved here, given Lemma 12.16.62 and the computer-checked steps 1 to 9 of Proposition 12.16.51.
 
@@ -1460,6 +1494,8 @@ Lemma 12.16.62 also gives a curve through $Q$ along which the trace of $H_9$ on 
 3. $\Gamma_9$ is closed in $U_9$, it is isomorphic to $\mathbb{A}^1$, and it is the strict transform of $\Gamma$.
 4. $\Gamma_9$ meets the exceptional divisors of steps 1 to 9 only at $Q$, which lies on $E_7$ only. It does not meet $Y_9$.
 
+Lean: none.
+
 Status: proved here.
 
 *Proof.* Part 1. Identify $X$ with $\mathbb{A}^3$ with the coordinates $y, w, z$, and put $g = w^2 - y^3$. Then $X \cap H = V(z^7 + g^2)$, and the partial derivatives are 0 (in $z$), $4 w g$ and $-6 y^2 g$. If $g = 0$ at a point of $X \cap H$, then $z = 0$, and the point lies on $\Gamma$. If $g \ne 0$, then $w = y = 0$, so $g = 0$, a contradiction. Each point of $\Gamma$ is singular, because there the equation and all partial derivatives vanish.
@@ -1471,6 +1507,8 @@ Part 3. All centers of steps 1 to 9 lie over the origin of $V$, so $U_9 \to U$ i
 Part 4. By part 3, $\Gamma_9 \subseteq \mathbb{A}^1 \times W_9$, where the only divisors are $X_9$, $E_2$ and $E_7$ (Lemma 12.16.62, part 2). On the axis, $E_2 = V(1 + \alpha \beta)$ is empty and $E_7 = V(\alpha)$ is the point $Q$. $\square$
 
 **Theorem 12.16.65 ($b = 7$, all $a \ge 1$, for $p = 7$).** Let $k$ be algebraically closed of characteristic 7, let $a \ge 1$, and let $I = (F, x^a y^7)$. Steps 1 to 9 of Proposition 12.16.51, followed by the six steps below, satisfy conditions 1 to 3 of Proposition 12.16.15 for $D := H$ and $G := aX + 7Y$, with the open set $U_{15}$ in condition 3. So the conclusion of Theorem 12.16.14 holds for $(\mathbb{A}^4_k, I)$, that is, the strong form of K1. The six steps are: the curve $\Gamma_9$; then the surface $X_{10} \cap F_{10}$; then the curve $X_{11} \cap S_{11} \cap F_{11}$; then $X_{12} \cap F_{12}$; then $X_{13} \cap S_{13} \cap F_{13}$; then $X_{14} \cap F_{14}$. Here $F_j$ is the exceptional divisor of step $j$, and $S_j$ is the strict transform of $V(\beta)$ in $\mathbb{A}^1 \times W_9$.
+
+Lean: none.
 
 Status: proved here, given Lemmas 12.16.62 and 12.16.64 and the computer-checked steps 1 to 9 of Proposition 12.16.51. Steps 10 to 15 are also checked by two independent computer programs.
 
@@ -1510,6 +1548,8 @@ with $m = t_2^5 t_3^7$, $t_2^3 t_3^5$ and $t_2 t_3^3$. The first is regular, sin
 1. In a continuation of steps 1 to 9 with at least one later center, all of whose later centers lie over $Q$, condition 2 of Proposition 12.16.15 fails at the first later center. The empty continuation fails condition 3.
 2. No morphism $\sigma \colon W \to U_9$ that is an isomorphism over $U_9 \setminus \{Q\}$ makes $J_9 = \mathcal{O}(-D_9) + \mathcal{O}(-G_9)$ invertible. More generally, a morphism that makes $J_9$ invertible is not an isomorphism over any open set that meets $Z_9 = \operatorname{Supp} D_9 \cap \operatorname{Supp} G_9$. So a solution has to modify $U_9$ over every point of $Z_9$, in particular over all of the surface $X_9 \cap H_9$ near $Q$.
 
+Lean: none.
+
 Status: proved here.
 
 *Proof.* Part 1. Before the first later center the preimage of $Q$ is the point $Q$, so this center is $Q$. By the table in the proof of Theorem 12.16.63, $v_Q(H) = 16$ and $v_Q(G) = 1 + 7 \cdot 2 = 15 < 16$. The empty continuation fails condition 3, because $H_9$ is singular at $Q \in X_9$, and $X_9$ has the coefficient 1 in $G_9$.
@@ -1519,6 +1559,8 @@ Part 2. Apply Proposition 12.16.36 on $U_9$ to $D_0 = D_9 = H_9$ and $D_1 = G_9$
 *Remark.* The sequence of Theorem 12.16.65 is a global sequence of blowups of $U_9$, because each center is a regular closed subscheme of the current variety. So no gluing statement such as Lemma 12.16.34 is needed. Lemma 12.16.66 is about $U_9$ only. It says nothing about Corollary 12.16.35 for another, singular, model.
 
 **Proposition 12.16.67 ($b = 6$ with odd $a$, for $p = 7$).** Let $b = 6$ and let $a$ be odd. Consider the following nine steps: steps 1 to 6 of Proposition 12.16.51, then the curve $E_3 \cap E_5$, then the curve $E_3 \cap E_6$, then the curve $E_3 \cap E_8'$, where $E_8'$ is the exceptional divisor of the eighth step. No sequence of blowups that begins with these nine steps satisfies conditions 1 to 3 of Proposition 12.16.15 for $D := H$ and $G := aX + 6Y$. By Lemma 12.16.60 the other orientation is blocked too. So no sequence as in Proposition 12.16.15 begins with these nine steps.
+
+Lean: none.
 
 Status: proved here, given the computer-checked chart data of the nine steps (Singular over $\mathbb{F}_7$, two independent programs). Sequences with other beginnings are not excluded, and they are open.
 
@@ -1570,6 +1612,8 @@ Let $\rho_i \colon U_i \to U$ be the composite. Then for each $i \le N$:
 4. $G_i - D_i = \rho_i^*(G - D)$. So, for $j < i$, if $v_j$ is the valuation of $E_j$, the strict transform of $E_j$ in $U_i$ is a component of $G_i$ with the coefficient $v_j(G) - v_j(D)$ if this number is positive, a component of $D_i$ with the coefficient $v_j(D) - v_j(G)$ if it is negative, and a component of neither if it is 0.
 5. Assume that $D_N$ is regular at each point of $\operatorname{Supp} D_N \cap \operatorname{Supp} G_N$. Then there are further blowups along regular centers, each in the non-invertible locus of the transform of $J$ and in the preimage of $Z$, after which $J$ is invertible. The composite of all the blowups is projective and birational, and it is an isomorphism over $U \setminus Z$. So the conclusion of Theorem 12.16.14 holds for $(U, J)$.
 
+Lean: parts 1, 2 and 4, on the coefficient functions of the divisors only, in `Singularity/Valuation/T8KernelOneTwoSided.lean` (tamnd/singularity-lean#1144). Part 1: `Singularity.T8KernelOneTwoSided.one_le_min`, `Singularity.T8KernelOneTwoSided.noCommon_update` and `Singularity.T8KernelOneTwoSided.seq_noCommon`. Part 2: `Singularity.T8KernelOneTwoSided.add_update_D` and `Singularity.T8KernelOneTwoSided.add_update_G`. Part 4: `Singularity.T8KernelOneTwoSided.sub_update` and `Singularity.T8KernelOneTwoSided.seq_coeff`, and `Singularity.T8KernelOneTwoSided.update_of_lt`, `Singularity.T8KernelOneTwoSided.update_of_gt` and `Singularity.T8KernelOneTwoSided.update_of_eq` give the side of the new divisor. Regularity, the ideals, and parts 3 and 5 are not in Lean.
+
 Status: proved here, given Theorem 12.16.14.
 
 *Proof.* Part 1. We use induction on $i$. The blowup of a regular variety along a regular closed subscheme is regular, as in Proposition 12.16.15. The center $C_i$ is irreducible, so $E_i$ is irreducible. By the fact before Theorem 12.16.14, the coefficient of $E_i$ in $\pi_i^* D_i$ is $\operatorname{ord}_{C_i} D_i$, so $\pi_i^* D_i = D_i' + (\operatorname{ord}_{C_i} D_i) E_i$, where $D_i'$ is the strict transform. The same holds for $G_i$. Since $C_i \subseteq \operatorname{Supp} D_i \cap \operatorname{Supp} G_i$, both orders are at least 1, so $m_i \ge 1$. So $D_{i+1} = D_i' + (\operatorname{ord}_{C_i} D_i - m_i) E_i$ and $G_{i+1} = G_i' + (\operatorname{ord}_{C_i} G_i - m_i) E_i$ are effective, and one of the two coefficients of $E_i$ is 0. The prime divisors of $U_{i+1}$ other than $E_i$ are the strict transforms of the prime divisors of $U_i$, and different prime divisors have different strict transforms. So $D_i'$ and $G_i'$ have no common component, and $D_{i+1}$ and $G_{i+1}$ have no common component.
@@ -1586,6 +1630,8 @@ Part 5. The regular locus of $D_N$ is open, because $D_N$ is of finite type over
 *Remarks.* (1) If $\operatorname{ord}_{C_i} D_i \le \operatorname{ord}_{C_i} G_i$ at each center, then all the coefficients of the exceptional divisors are on the side of $G$, $D_i$ is the strict transform of $D$, and the sequence is a sequence of Proposition 12.16.15. In general the sequences of Lemma 12.16.68 are not sequences of Proposition 12.16.15 or of Theorem 12.16.27: a center can have $v_c(G) < v_c(D)$, and then its exceptional divisor becomes a component of $D$. The proof of part 5 does not use these two results. It goes to Theorem 12.16.14 directly. Lemma 12.16.26 does not contradict this. It is about the one-sided bookkeeping, in which $D_i$ is the strict transform. (2) The divisor $D_N$ is the strict transform $H_N$ of $D$ plus the exceptional divisors on the side of $D$. So the hypothesis of part 5 says this, at each point of $\operatorname{Supp} D_N \cap \operatorname{Supp} G_N$: no exceptional divisor on the side of $D$ meets $H_N$ there, no two of them meet there, none of coefficient at least 2 passes there, each of them is regular there, and $H_N$ is regular there. (3) A center is admissible if and only if it lies in a component of $D_i$ and in a component of $G_i$.
 
 **Lemma 12.16.69 (split finish).** Let $U$, $D$, $G$, $J$ and $Z$ be as in Lemma 12.16.68, and assume that $Z = T_1 \sqcup T_2$ with $T_1$ and $T_2$ closed. Assume that for $l = 1, 2$ there is an open set $V_l \supseteq T_l$ with $V_l \cap T_{3-l} = \emptyset$ such that $D|_{V_l}$ is regular or $G|_{V_l}$ is regular. Then the conclusion of Theorem 12.16.14 holds for $(U, J)$.
+
+Lean: none.
 
 Status: proved here, given Theorem 12.16.14.
 
@@ -1608,6 +1654,8 @@ where $h = \sum_m c_m x^m$. No $T_i$ divides $h_\sigma$, because a term with $\l
 3. If $M(\tau)$ is not empty and $f_\tau$ is non-degenerate, then at each point $q$ of $O_\tau \cap H_\Sigma$ the scheme $H_\Sigma$ is regular, and it meets the toric divisors through $q$ transversally.
 4. Let $\tau$ be a cone of $\Sigma$ of dimension at least 2. The blowup of $X_\Sigma$ along $V(\tau)$ is $X_{\Sigma'}$, where $\Sigma'$ is the star subdivision of $\Sigma$ at $\tau$, and the new ray is the sum $\rho_\tau$ of the rays of $\tau$. The exceptional divisor is the toric divisor of $\rho_\tau$, and for a polynomial $g$ its order along this divisor is $\min \langle \rho_\tau, m \rangle$ over the monomials $x^m$ of $g$.
 
+Lean: none.
+
 Status: proved here, given [CLS, Theorem 3.2.6].
 
 *Proof.* Part 1. Take a chart $U_\sigma$ with $\sigma \supseteq \tau$. Modulo $(T_i : \rho_i \in \tau)$ exactly the terms of $h_\sigma$ with $x^m \in M(\tau)$ survive, and they stay different monomials. So $h_\sigma$ vanishes on $V(\tau) \cap U_\sigma$ if and only if $M(\tau)$ is empty. The set $V(\tau)$ is irreducible, and $V(\tau) \cap U_\sigma$ is dense in it.
@@ -1625,6 +1673,8 @@ The next two polynomials are the local models at the two special points of the c
 **Lemma 12.16.71 (non-degeneracy at the two special points).** Let $k$ have characteristic 7, and put
 $$h_{R_0} = \delta^2 + u^2 t^7 (1 + \delta) + x u^3 (1 + \delta)^4, \qquad h_{R'} = \delta^2 + u t^2 (1 + \delta) + x u^{12} t^3 (1 + \delta)^4$$
 in $k[x, \delta, u, t]$. Let $\tau$ be a cone in $\mathbb{R}^4_{\ge 0}$, generated by finitely many vectors, with $M(\tau) \ne \emptyset$ for $h = h_{R_0}$ or for $h = h_{R'}$. Then $f_\tau$ is non-degenerate.
+
+Lean: none.
 
 Status: proved here.
 
@@ -1646,6 +1696,8 @@ In the rest of this subsection $k$ is algebraically closed of characteristic 7, 
 4. $C \subseteq (\mathbb{A}^1 \times W_0) \cup (\mathbb{A}^1 \times W')$, and $C \cong \mathbb{P}^1$.
 5. On $\mathbb{A}^1 \times W_0$ and on $\mathbb{A}^1 \times W'$, $G - D = a \operatorname{div}(x) - \operatorname{div}(h)$, with $h = h_{R_0}$ or $h = h_{R'}$. So after toric blowups over these charts, as in Lemma 12.16.70, the toric divisor of a ray $\rho$ in the coordinates $(x, \delta, u, t)$ has the coefficient $\varphi(\rho) = a \rho_x - \operatorname{val}(\rho)$ in $G - D$, by Lemma 12.16.68, part 4.
 6. The $u$-axis $\Gamma' = V(x, \delta, t)$ of $\mathbb{A}^1 \times W_0$ is closed in $U_9$. It is the strict transform of $\Gamma$, and it meets the exceptional locus only at $R_0$.
+
+Lean: the chart identities of parts 2 and 3 and the arithmetic of part 5. In `Singularity/Valuation/T8KernelOneCharts.lean` (tamnd/singularity-lean#1144), `Singularity.T8KernelOneCharts.chart_W0` and `Singularity.T8KernelOneCharts.hR0_eq` give $F = u^{12} \beta^6 h_{R_0}$ and $y = u^2 (1 + \delta)$ on $W_0$. `Singularity.T8KernelOneCharts.chart_W` gives $F$ in the chart $(\alpha, \beta, \gamma)$, and `Singularity.T8KernelOneCharts.chart_W'` gives $F = u^{48} t^{12} \beta^6 h_{R'}$ and $y = u^8 t^2 (1 + \delta)$ on $W'$. In `Singularity/Valuation/T8KernelOneTwoSided.lean` (tamnd/singularity-lean#1144), `Singularity.T8KernelOneTwoSided.vG_vD_W0` and `Singularity.T8KernelOneTwoSided.vG_vD_W'` give $v(G) - v(D) = a \rho_x - \operatorname{val}(\rho)$ on the two charts. Parts 1, 4 and 6 are not in Lean.
 
 Status: proved here, with the computer-checked chart data of Proposition 12.16.67 for parts 1 and 3.
 
@@ -1680,6 +1732,8 @@ In both charts $C_j$ is $V(\tau_j)$ for the cone $\tau_j = (p_{j-1}, e_\delta, e
 1. Stages 1 and 2 satisfy the hypotheses of Lemma 12.16.68, and the centers of Stage 1 satisfy $\operatorname{ord} D_i \le \operatorname{ord} G_i$.
 2. Let $U_N$ be the result of Stages 1 and 2. Then $D_N$ is regular at each point of $\operatorname{Supp} D_N \cap \operatorname{Supp} G_N$ that does not lie over $R_0$.
 
+Lean: none.
+
 Status: proved here, given the computer-checked chart data of Proposition 12.16.67 and Lemma 12.16.72, part 1.
 
 *Proof.* *Stage 1.* By the table of Proposition 12.16.67 all coefficients are at least 0, so the order condition holds, $D_i = H_i$, and no exceptional divisor goes to the side of $D$. Each center lies in $H_i$ by the computer data and Lemma 12.16.49, part 3. It lies in $Y$ (steps 1 and 4) or in an exceptional divisor with a positive coefficient: $E_1$ for steps 2 and 3, $E_4$ and $E_5$ for steps 5 and 6, $E_5$ and $E_6$ for steps 7 and 8, and $E_8'$ for step 9.
@@ -1703,6 +1757,8 @@ Status: proved here, given the computer-checked chart data of Proposition 12.16.
 So for $b = 6$ the nine steps and Stage 2 reduce the problem, for every $a$, to the preimage of the single point $R_0$, in the chart $W_0$, with the model $h_{R_0}$ and the coefficient $\varphi(\rho) = a \rho_x - \operatorname{val}(\rho)$. This does not contradict Proposition 12.16.36: the non-invertible locus of $J$ is still of pure codimension 2, and only the failure of the regularity of $D_N$ at $\operatorname{Supp} G_N$ is reduced to the preimage of $R_0$.
 
 **Theorem 12.16.74 ($b = 6$ and $1 \le a \le 14$, for $p = 7$).** Let $k$ be algebraically closed of characteristic 7, let $1 \le a \le 14$, and let $I = (F, x^a y^6)$. There is a sequence of Stages 1, 2 and 3 as above that satisfies the hypotheses of Lemma 12.16.68 for $D := H$ and $G := aX + 6Y$, such that $D_N$ is regular at each point of $\operatorname{Supp} D_N \cap \operatorname{Supp} G_N$. So the conclusion of Theorem 12.16.14 holds for $(\mathbb{A}^4_k, I)$, that is, the strong form of K1.
+
+Lean: none.
 
 Status: proved here, with a computer verification of Stage 3 and of the final test (Singular over $\mathbb{F}_7$; two independent programs), given Proposition 12.16.73 and the computer-checked chart data of Proposition 12.16.67. These data rest on steps 1 to 6 of Proposition 12.16.51 for $p = 7$.
 
@@ -1750,6 +1806,8 @@ For $a = 2$ the Newton rule also ends, with 50 blowups and 180 final cones. The 
 
 In each case the forced center lies in $\operatorname{Supp} D_i \cap \operatorname{Supp} G_i$, so it is admissible in Lemma 12.16.68. In Lemmas 12.16.59 to 12.16.61 and Proposition 12.16.67 the contradiction is exactly that one of these coefficients is negative, which is condition 2 of Proposition 12.16.15.
 
+Lean: part 4, the arithmetic of the coefficients only, in `Singularity/Valuation/T8KernelOneTwoSided.lean` (tamnd/singularity-lean#1144). `Singularity.T8KernelOneTwoSided.val_p_W0` and `Singularity.T8KernelOneTwoSided.phi_p` say that the ray $(1, j + 1, j + 1, 0)$ of $W_0$ has the coefficient $a - 2 (j + 1)$, and `Singularity.T8KernelOneTwoSided.phi_p_odd` says that this is $-1$ for $j = m$. `Singularity.T8KernelOneTwoSided.nu_p_odd` says that for this ray with $j = m$, $v(G) = 14 (m + 1) - 1$ and $v(D) = 14 (m + 1)$. That the centers are forced is not in Lean.
+
 Status: proved here.
 
 *Proof.* The proofs of Lemmas 12.16.59, 12.16.60 and 12.16.61 and of Proposition 12.16.67 find the forced centers with conditions 1 and 3 of Proposition 12.16.15 only. These are hypotheses of Lemma 12.16.68 and of the final condition here: the centers lie in $\operatorname{Supp} D_i \cap \operatorname{Supp} G_i$, and $D_N$ is regular at the end near $\operatorname{Supp} G_N$. Before the forced center, near the point over the generic point in question, $D_i$ and $G_i$ are the same as in those proofs: no earlier center passes through this point, except in part 4, where the earlier centers have the coefficients $a - 2 (j + 1) \ge 1$ on the side of $G$, as in the proof of Proposition 12.16.67. Those proofs compute the valuations of the forced centers, and Lemma 12.16.68, part 4, turns them into the coefficients: $b \cdot 1 - 4$ in part 1, $5 \cdot 1 - 6$ in part 2, $1 - b$ and $1 - a$ in part 3, and $a + 12 (j + 1) - 14 (j + 1)$ in part 4. The inequalities that fail in those proofs are $b \ge 4$ at $L$ (for $b \le 3$), $1 \ge b$ at $S_Y$ (for $b \ge 2$), $1 \ge a$ at $S_X$ (for $a \ge 2$), $5 \ge 6$ at $S$, and $2 m + 1 \ge 2 m + 2$ at $\eta_m$. Each of them is condition 2 of Proposition 12.16.15 at the forced center, and each says that the coefficient above is at least 0. $\square$
@@ -1759,6 +1817,8 @@ So Lemmas 12.16.59 to 12.16.61 and Proposition 12.16.67 exclude only sequences w
 *Remark (open: $b \le 5$).* No complete sequence is known for $b \le 5$. We record what the two-sided class allows. These observations are not used elsewhere. (1) For $b = 5$, steps 1 to 6 of Proposition 12.16.51 have the values $v(y) = 1, 1, 2, 2, 3, 4$ and $v(H) = 4, 6, 12, 7, 14, 21$, so the coefficients $5 v(y) - v(H)$ of $E_1, \dots, E_6$ are $1, -1, -2, 3, 1, -1$. Steps 1 and 2 are the forced centers of Proposition 12.16.75, parts 1 and 2. Steps 3 to 6 are $E_1 \cap E_2$, $E_2 \cap Y$, $E_2 \cap E_4$ and $E_2 \cap E_5$. Each lies in a divisor on the side of $G$ ($E_1$, $Y$, $E_4$ or $E_5$) and in $E_2$, which is on the side of $D$, so they are admissible. The surface $\mathbb{A}^1 \times \ell_3$ lies only on $E_3$, which is on the side of $D$, so it is not admissible. The real obstruction is different. The divisor $E_3$ has the coefficient 2 on the side of $D$, so at the end it must not meet $\operatorname{Supp} G$, but it meets $X$. The first step to separate them is the surface $X \cap E_3$, with $v(x) = 1$, $v(y) = 2$ and $v(H) = 12$, so with the coefficient $a - 2$. For $a = 1$ more steps are needed. Proposition 12.16.80 and Lemma 12.16.81 continue this case. (2) For $b = 4$, $E_L$ has the coefficient 0. The surface $X \cap S$, with $S$ as in the proof of Lemma 12.16.61, has $v(x) = 1$, $v(y) = 1$ and $v(H) = 6$, so the coefficient $a - 2$, and it is admissible for every $a$. The research note also finds admissible centers over the point where the line $\ell_1$ meets the strict transform of $Y$, but no complete sequence. (3) For $b \le 3$, $E_L$ is on the side of $D$ with the coefficient $4 - b$, and it meets $Y$. The initial form of $F$ at $\eta_L$ is $w^4$, so the generic point of the surface $Y_1 \cap E_L$ does not lie on $H_1$, and this surface has $v(H) = 4$, $v(y) = 2$ and the coefficient $2 b - 4$. For $b = 2$ it is a center with the coefficient 0 that separates $Y$ from $E_L$. For $b = 1$ and $b = 3$ more steps are needed.
 
 **Conjecture 12.16.76 ($b = 6$ for all $a$) [C].** Let $k$ be algebraically closed of characteristic 7. For every $a \ge 31$ the strong form of K1 holds for $(\mathbb{A}^4_k, (F, x^a y^6))$, by Stages 1 and 2 and a finite Stage 3 over $R_0$ and $\Gamma'$.
+
+Lean: none.
 
 Status: open. Lemmas 12.16.68 to 12.16.72 and Proposition 12.16.73 hold for every $a$. What is left is one local toric problem: over the chart $W_0$, with $h = h_{R_0}$ and $\varphi(\rho) = a \rho_x - \operatorname{val}(\rho)$, find star subdivisions at cones over $R_0$ or $\Gamma'$ that contain a ray on the side of $G$ and lie in $H$ or in a divisor on the side of $D$, until each cone over $R_0$ or $\Gamma'$ with a ray on the side of $G$ has $M(\tau) \ne \emptyset$, or $H$ regular along its orbit, and no ray on the side of $D$. Lemmas 12.16.70 and 12.16.71 then finish the proof. For $a \le 30$ the Newton rule ends (Theorems 12.16.74 and 12.16.78). By Lemma 12.16.77 and Remark (1) after it, it is enough that the Newton rule ends for $J_0$ on $\Sigma_2 \times e_t$, that is, that the star subdivisions at the cones where $J_0$ is not principal make $J_0$ principal after finitely many steps. Lemma 12.16.79 and the remark after it give what we know about this. The number of blowups grows roughly linearly with $a$, but we know no general pattern.
 
@@ -1791,6 +1851,8 @@ We say that $\rho$ is on the side of $G$ if $\varphi(\rho) > 0$, and on the side
 5. Assume that each star subdivision from $\Sigma_2 \times e_t$ to $\Sigma$ is at a cone on which $\psi$ is not linear. Then each cone of $\Sigma$ on which $\psi$ is not linear has a ray sum with positive $x$-, $\delta$- and $t$-entries. So, if $X_\Sigma$ is the preimage of $\mathbb{A}^1 \times W_0$ in $U_i$ as above, then $V(\tau)$ lies in the preimage of $\Gamma'$, and it is closed in $U_i$.
 6. Let $U_i$ be as above. If $\psi$ is linear on every cone of $\Sigma$, then $D_i$ is regular at each point of $\operatorname{Supp} D_i \cap \operatorname{Supp} G_i$ in the preimage of $\mathbb{A}^1 \times W_0$. The inputs are Lemma 12.16.70, part 3, Lemma 12.16.71, and the fact that over $\mathbb{A}^1 \times W_0$ each divisor of the pair is toric or is the strict transform of $H$, because $Y$ does not meet this chart and $E_2$ and $E_3$ have the coefficient 0 (Lemma 12.16.72, part 2).
 
+Lean: part, in `Singularity/Valuation/T8KernelOneTwoSided.lean` (tamnd/singularity-lean#1144). `Singularity.T8KernelOneTwoSided.psi_sum_le` and `Singularity.T8KernelOneTwoSided.psi_sum_eq_iff` are the step of part 1 on the sum of two rays. `Singularity.T8KernelOneTwoSided.psiR0_eq` says that $\psi$ is the maximum of $L_0, \dots, L_3$, and `Singularity.T8KernelOneTwoSided.min_eq_sub_psi` is the identity $\min(a w_x, \operatorname{val}) = a w_x - \psi$ that the proof of part 4 uses. The conclusions of parts 1 to 6 on the fan are not in Lean.
+
 Status: proved here, given Lemmas 12.16.68 to 12.16.72 and the proof of Proposition 12.16.73.
 
 *Proof.* Part 1. Let $v = \rho_1 + \dots + \rho_k$. Then
@@ -1820,6 +1882,8 @@ Part 6. Let $z$ be a closed point of $\operatorname{Supp} D_\Sigma \cap \operato
 *Remarks.* (1) If $\psi = L_j$ on a maximal cone $\sigma$, then $\psi = L_j$ on each face of $\sigma$. So $\psi$ is linear on every cone of $\Sigma$ if and only if it is linear on every maximal cone. By parts 2, 4 and 6, the Newton rule of the proof of Theorem 12.16.74 blows up exactly the cones on which $\psi$ is not linear, it stops exactly when $J_0 \mathcal{O}_{X_\Sigma}$ is invertible, and then Lemma 12.16.68, part 5, applies over $\mathbb{A}^1 \times W_0$. (2) The lemma describes the problem at $R_0$ only among toric centers. Among the sequences of toric centers over $\mathbb{A}^1 \times W_0$, the problem at $R_0$, with the stopping test of the Newton rule, is the principalization of $J_0$ by star subdivisions at the cones where $J_0$ is not principal. These cones are all the toric centers that are admissible in Lemma 12.16.68: $V(\tau)$ lies in $\operatorname{Supp} G_\Sigma$ only if $\tau$ has a ray on the side of $G$, and it lies in $\operatorname{Supp} D_\Sigma$ only if $\tau$ has a ray on the side of $D$ or $V(\tau) \subseteq H_\Sigma$, that is, $M(\tau) = \emptyset$. The problem itself is larger. The set $\operatorname{Supp} D \cap \operatorname{Supp} G$ also contains points off the toric boundary of the problem, where $H$ meets a divisor on the side of $G$, centers that are not orbit closures are not considered, and the finish of Lemma 12.16.68, part 5, asks less than the invertibility of $J_0$. (3) Part 6 gives a sufficient condition only. The hypothesis of Lemma 12.16.68, part 5, allows, for example, a divisor on the side of $D$ with the coefficient 1 to meet $\operatorname{Supp} G$ at points where $D$ is regular. The Newton rule does not use this. (4) By part 5, the condition on the ray sum in the Newton rule of the proof of Theorem 12.16.74 changes nothing: each cone on which $\psi$ is not linear satisfies it.
 
 **Theorem 12.16.78 ($b = 6$ and $1 \le a \le 30$, for $p = 7$).** Let $k$ be algebraically closed of characteristic 7, let $1 \le a \le 30$, and let $I = (F, x^a y^6)$. Stages 1 and 2, followed by a Stage 3 of blowups chosen by the Newton rule, satisfy the hypotheses of Lemma 12.16.68 for $D := H$ and $G := aX + 6Y$, and at the end $D_N$ is regular at each point of $\operatorname{Supp} D_N \cap \operatorname{Supp} G_N$. So the conclusion of Theorem 12.16.14 holds for $(\mathbb{A}^4_k, I)$, that is, the strong form of K1.
+
+Lean: none.
 
 Status: proved here, with a computer verification of Stage 3, given Lemma 12.16.77, Proposition 12.16.73 and the computer-checked chart data of Proposition 12.16.67. These data rest on steps 1 to 6 of Proposition 12.16.51 for $p = 7$. For $1 \le a \le 14$ this is Theorem 12.16.74 again.
 
@@ -1870,6 +1934,8 @@ For $17 \le a \le 30$ with $a \ne 20, 25, 30$ the check is the second program, w
 2. Let $\Sigma'$ be the star subdivision of $\Sigma$ at a cone $\tau$ on which $\psi$ is not linear, with the new ray $r$. Then $\lambda_{\Sigma'} \le \lambda_\Sigma$ everywhere, and $\lambda_{\Sigma'}(r) = \psi(r) < \lambda_\Sigma(r)$.
 3. At each lattice point $v$, $\lambda_\Sigma(v) - \psi(v)$ is a nonnegative integer.
 
+Lean: none.
+
 Status: proved here.
 
 *Proof.* The function $\lambda_\Sigma$ exists: the rays of a regular cone are linearly independent, so a linear function on the cone is fixed by its values at the rays, and two cones meet in a common face, where the two linear functions agree. Part 1. Let $w = \sum_i \lambda_i \rho_i$ with $\lambda_i \ge 0$ in a cone with the rays $\rho_i$. Then $\lambda_\Sigma(w) = \sum_i \lambda_i \psi(\rho_i) \ge \psi(w)$ by convexity and homogeneity. If $\psi$ is linear on $\tau$, then $\psi = L_j$ on $\tau$ by Lemma 12.16.77, part 1, and $\lambda_\Sigma$ and $L_j$ are linear on $\tau$ and agree at its rays, so $\lambda_\Sigma = \psi$ on $\tau$. Conversely, if $\lambda_\Sigma = \psi$ at the ray sum $v$ of $\tau$, then $\psi(v) = \sum_{\rho \in \tau} \psi(\rho)$.
@@ -1896,6 +1962,8 @@ The proofs of parts 1 to 4 and 6 of Lemma 12.16.77 then hold word for word with 
 2. Over $\mathbb{A}^1 \times W_0$ the centers of Stage B2 are the orbit closures of the cones $(q_{k-1}, e_u)$, with $q_0 = e_x$ and the new rays $q_k = (1, 0, k, 0)$, and for odd $a$ of the cone $(q_m, q_{m+1})$, with the new ray $q_e = (2, 0, 2m + 1, 0)$. Let $\Sigma$ be obtained from the fan after Stage B2 over this chart by star subdivisions at cones on which $\psi_5$ is not linear. Then each cone of $\Sigma$ on which $\psi_5$ is not linear has a ray with a positive $\delta$-entry. So its orbit closure lies in $V(\delta)$, and it does not meet $E_2$.
 3. Let $\Sigma$ be as in part 2, and let $z$ be a point of $E_2 \cap \operatorname{Supp} G_\Sigma$. Then $D_\Sigma = E_2$ near $z$, and $D_\Sigma$ is regular at $z$.
 
+Lean: part 1, the values of the coefficients only, in `Singularity/Valuation/T8KernelOneTwoSided.lean` (tamnd/singularity-lean#1144). `Singularity.T8KernelOneTwoSided.b5_chain` gives the coefficient $a - 2 k$ of $N_k$, the coefficient 0 of the last divisor for odd $a$, and the coefficient $-1$ of $q_{m+1}$. `Singularity.T8KernelOneTwoSided.phi5_beta_zero` says that $\operatorname{val} = 0$ on a ray with the $\beta$-entry 0. The hypotheses of Lemma 12.16.68 and parts 2 and 3 are not in Lean.
+
 Status: proved here, given the computer-checked chart data of steps 1 to 6 of Proposition 12.16.51 for $p = 7$. Parts 2 and 3 use only the chart. The hypothesis of part 1 that $E_3^V$ is regular holds if the centers of steps 4 to 6 meet $E_3$ transversally. The computer check of these steps in the research note tests that no center is tangent to a divisor that does not contain it, and this check is under referee check with the rest of these data. The tables of Proposition 12.16.51 do not record it, so we keep it as a hypothesis.
 
 *Proof.* Part 1, Stage B1. The centers are those of steps 1 to 6 of Stage 1 for $b = 6$, so they are regular, irreducible and closed, of codimension at least 2, and they lie in $H_i$, as in the proof of Proposition 12.16.73, part 1. Each center also lies in a divisor on the side of $G$: step 1 in $Y$, with the coefficient 5; steps 2 and 3 in $E_1$, with the coefficient 1; step 4 in $Y$; step 5 in $E_4$, with the coefficient 3; and step 6 in $E_5$, with the coefficient 1. By Lemma 12.16.68, part 4, these coefficients do not change under later blowups.
@@ -1918,6 +1986,8 @@ Part 3. The image of $z$ has $\delta = -1$. If a ray of the cone $\tau$ with $z 
 2. (Conditional.) The $u$-axis $\Gamma' = V(x, \delta, t)$ of $\mathbb{A}^1 \times W_0$ is closed in $U_6$. If Stages B2 and B3 extend to sequences on $U_6$ that satisfy the hypotheses of Lemma 12.16.68 and whose restriction to the preimage of $\mathbb{A}^1 \times W_0$ is the given one, then each center of Stage B4 is closed in the result.
 
 This is a statement about one pair on $\mathbb{A}^4$. It gives nothing on $U_6$: a center that is closed over $\mathbb{A}^1 \times W_0$ need not be closed in a blowup of $U_6$.
+
+Lean: none.
 
 Status: proved here, with a computer verification of Stages B3 and B4, given Lemma 12.16.77 for $\psi_5$ and Proposition 12.16.80, parts 2 and 3. Part 2 is a conditional statement, and its proof is complete.
 
@@ -1989,7 +2059,7 @@ The ideals of Example 12.16.30 are settled for K1 by Example 12.16.44, for all $
 
 The first Lean form of K1 is `Singularity.WeakPrincipalizationFour` in `Singularity/Statements/Principalization.lean`, with the conclusion `Singularity.IsWeakPrincipalization`. Definition 12.14.2, part 1, states it in words, and the paragraph after it lists how it differs from Definition 12.7.10, part 1. Lemma 12.16.1 shows that, for a regular variety $U$, its proper surjective morphism is birational once the other clauses hold. This is a remark on the mathematics, and it is not proved in Lean. The faithful form of K1 is `Singularity.WeakPrincipalizationFourQP` in `Singularity/Statements/PrincipalizationQP.lean` (tamnd/singularity-lean#922). It asks for a regular quasi-projective $U$ and a projective $\sigma$, as Definition 12.7.10, part 1, does. Both forms are statements only, and both are open.
 
-The file `Singularity/Valuation/T8KernelOneCore.lean` (tamnd/singularity-lean#988) proves three small results of this section. The theorem `Singularity.T8KernelOneCore.not_isInvertibleAt_span_pair` is the local algebra of Lemma 12.16.5, part 2. The theorems `Singularity.T8KernelOneCore.subset_invertibleLocus_of_isIso_over` and `Singularity.T8KernelOneCore.exists_prime_ne_maximal_of_span_pair` are part 2 and the algebraic core of part 1 of Proposition 12.16.36. The same pull request states the log form. `Singularity.WeakPrincipalizationFourQPLog` is Conjecture 12.16.37, and it is open. `Singularity.weakPrincipalizationFourQP_of_log` is the claim of Theorem 12.16.38, and it is a named statement that is not proved in Lean. For one pair on $\mathbb{A}^4_k$, the conclusion of Theorems 12.16.40 and 12.16.42 is the conclusion of `Singularity.WeakPrincipalizationFourQP` for that pair. The hypothesis (E) of Proposition 12.16.46 is a weak form of one instance of `Singularity.EmbeddedResolutionThreefoldBoundaryIso`, the Lean form of Definition 12.7.20, part 2. The file `Singularity/Valuation/T8KernelOneCrit.lean` (tamnd/singularity-lean#1019) proves the critical points of $g_0$ in Example 12.16.30, part 1: `Singularity.T8KernelOneCrit.pderiv_g0`, `Singularity.T8KernelOneCrit.g0_crit_y_eq_zero` and `Singularity.T8KernelOneCrit.g0_second_crit`. For the polynomials $g_c = (w^2 - y^3)^2 + c w^5$, which are the slices $x = c$ of the polynomial $g$ of case (R), it proves the derivatives (`Singularity.T8KernelOneCrit.pderiv_gc`) and, for $c \ne 0$ and $p \ge 7$, that a common zero of the two derivatives has $y = 0$ and $w \in \{0, -4/(5c)\}$ (`Singularity.T8KernelOneCrit.gc_crit_y_eq_zero`, `Singularity.T8KernelOneCrit.gc_crit_w` and `Singularity.T8KernelOneCrit.gc_crit_eq`). For $c = 0$ the derivatives vanish on the cusp $(t^2, t^3)$ (`Singularity.T8KernelOneCrit.cusp_identity` and `Singularity.T8KernelOneCrit.cusp_crit`). The file `Singularity/Valuation/T8KernelOneCaseS.lean` of the same pull request states Corollary 12.16.43, part 1, and Example 12.16.44, part 1, with $c = q = 0$ and $k$ algebraically closed, as the named Props `Singularity.T8KernelOneCaseS.WeakPrincipalizationTestCaseProduct` and `Singularity.T8KernelOneCaseS.WeakPrincipalizationCaseS`. It proves the reduction `Singularity.T8KernelOneCaseS.weakPrincipalizationCaseS_of_testCaseProduct` from the first Prop to the second for $p \ge 7$. Lean does not prove the two Props. The handbook proves them, given [CJS20, Theorem 0.3], because Mathlib has no blowups. The other statements of this section are not in Lean.
+The file `Singularity/Valuation/T8KernelOneCore.lean` (tamnd/singularity-lean#988) proves three small results of this section. The theorem `Singularity.T8KernelOneCore.not_isInvertibleAt_span_pair` is the local algebra of Lemma 12.16.5, part 2. The theorems `Singularity.T8KernelOneCore.subset_invertibleLocus_of_isIso_over` and `Singularity.T8KernelOneCore.exists_prime_ne_maximal_of_span_pair` are part 2 and the algebraic core of part 1 of Proposition 12.16.36. The same pull request states the log form. `Singularity.WeakPrincipalizationFourQPLog` is Conjecture 12.16.37, and it is open. `Singularity.weakPrincipalizationFourQP_of_log` is the claim of Theorem 12.16.38, and it is a named statement that is not proved in Lean. For one pair on $\mathbb{A}^4_k$, the conclusion of Theorems 12.16.40 and 12.16.42 is the conclusion of `Singularity.WeakPrincipalizationFourQP` for that pair. The hypothesis (E) of Proposition 12.16.46 is a weak form of one instance of `Singularity.EmbeddedResolutionThreefoldBoundaryIso`, the Lean form of Definition 12.7.20, part 2. The file `Singularity/Valuation/T8KernelOneCrit.lean` (tamnd/singularity-lean#1019) proves the critical points of $g_0$ in Example 12.16.30, part 1: `Singularity.T8KernelOneCrit.pderiv_g0`, `Singularity.T8KernelOneCrit.g0_crit_y_eq_zero` and `Singularity.T8KernelOneCrit.g0_second_crit`. For the polynomials $g_c = (w^2 - y^3)^2 + c w^5$, which are the slices $x = c$ of the polynomial $g$ of case (R), it proves the derivatives (`Singularity.T8KernelOneCrit.pderiv_gc`) and, for $c \ne 0$ and $p \ge 7$, that a common zero of the two derivatives has $y = 0$ and $w \in \{0, -4/(5c)\}$ (`Singularity.T8KernelOneCrit.gc_crit_y_eq_zero`, `Singularity.T8KernelOneCrit.gc_crit_w` and `Singularity.T8KernelOneCrit.gc_crit_eq`). For $c = 0$ the derivatives vanish on the cusp $(t^2, t^3)$ (`Singularity.T8KernelOneCrit.cusp_identity` and `Singularity.T8KernelOneCrit.cusp_crit`). The file `Singularity/Valuation/T8KernelOneCaseS.lean` of the same pull request states Corollary 12.16.43, part 1, and Example 12.16.44, part 1, with $c = q = 0$ and $k$ algebraically closed, as the named Props `Singularity.T8KernelOneCaseS.WeakPrincipalizationTestCaseProduct` and `Singularity.T8KernelOneCaseS.WeakPrincipalizationCaseS`. It proves the reduction `Singularity.T8KernelOneCaseS.weakPrincipalizationCaseS_of_testCaseProduct` from the first Prop to the second for $p \ge 7$. Lean does not prove the two Props. The handbook proves them, given [CJS20, Theorem 0.3], because Mathlib has no blowups. The file `Singularity/Valuation/T8KernelOneCaseR.lean` (tamnd/singularity-lean#1073) proves the algebra of Lemmas 12.16.47, 12.16.48, 12.16.49, 12.16.52 and 12.16.55. The files `Singularity/Valuation/T8KernelOneCharts.lean` and `Singularity/Valuation/T8KernelOneTwoSided.lean` (tamnd/singularity-lean#1144) prove the chart identities of Lemma 12.16.72, the bookkeeping of coefficients in Lemma 12.16.68, and the arithmetic of coefficients in Lemma 12.16.72, Proposition 12.16.75, Lemma 12.16.77 and Proposition 12.16.80. Each item gives the parts that these files prove. They do not prove the blowup sequences or the theorems on $b = 5, 6, 7$. The other statements of this section are not in Lean.
 
 ### Exercises
 
@@ -2051,7 +2121,7 @@ The file `Singularity/Valuation/T8KernelOneCore.lean` (tamnd/singularity-lean#98
 - Lemma 12.16.68 to Conjecture 12.16.76 come from a further sequel of the fifth research note, on small $b$. A referee checked it, and we follow the report. These are the main corrections. (1) Lemma 12.16.68 needs centers of codimension at least 2, $U$ of dimension at most 4 and quasi-projective, and the openness of the regular locus of $D_N$; its hypothesis includes that the exceptional divisors on the side of $D$ are regular, and its sequences are not sequences of Theorem 12.16.27 or Proposition 12.16.15. (2) Lemma 12.16.71 needs $M(\tau) \ne \emptyset$. (3) Proposition 12.16.75 is stated as a list of forced centers that can be checked, and it covers sequences finished by $G_N$ regular only without the order condition. (4) The chart $(\alpha, \beta, \gamma)$ of Proposition 12.16.67 is a chart of $V_8$, and not of $V_9$.
 - Lemmas 12.16.77 and 12.16.79 are proved here, given Lemmas 12.16.68 to 12.16.72 and the proof of Proposition 12.16.73. Theorem 12.16.78 is proved here, with a computer verification of its third stage by a second program and, for $a \le 16$ and $a = 20, 25, 30$, by independent replays, and it rests on steps 1 to 6 of Proposition 12.16.51 for $p = 7$. Proposition 12.16.80 is proved here, given the chart data of steps 1 to 6 of Proposition 12.16.51; its part 1 is conditional on the regularity of $E_3^V$. Lemma 12.16.81 is proved here, with a computer verification, as a statement about one pair on $\mathbb{A}^4$; its part 2 is a conditional statement. Conjecture 12.16.76 is now stated for $a \ge 31$. The remarks marked open after Lemmas 12.16.79 and 12.16.81 are not proved. The case $b = 5$ is open.
 - Lemmas 12.16.77 to 12.16.81 come from a further section of the same research note. A referee checked it, and we follow the report. These are the main corrections. (1) The problem at $R_0$ is a monomial principalization only among toric centers, and the Newton rule stops exactly when $J_0$ is principal (Remark (2) after Lemma 12.16.77). (2) Part 5 of Lemma 12.16.77 needs the argument with the faces of the cones of $\Sigma_2 \times e_t$, and part 2 needs the argument with the vertices of a pointed polyhedron. (3) Part 2 of Lemma 12.16.81 is conditional, and the lemma says nothing on $U_6$. (4) Part 3 of Proposition 12.16.80 needs that $\delta$ is a chart coordinate. (5) The regularity of $E_3^V$ is the transversality part of the check of steps 1 to 6, and we keep it as a hypothesis. (6) The citations [Gow05] and [Mats03] in the remark after Lemma 12.16.79 are not checked. (7) Conjecture 12.16.76 is now stated for $a \ge 31$.
-- In Lean, K1 is the statement `Singularity.WeakPrincipalizationFour`, and its faithful form is `Singularity.WeakPrincipalizationFourQP` (tamnd/singularity-lean#922). Both are open. Lemma 12.16.5, part 2, in its local algebra, and part 2 and the algebraic core of part 1 of Proposition 12.16.36 are proved in Lean (tamnd/singularity-lean#988). Conjecture 12.16.37 is stated and open in Lean, and the claim of Theorem 12.16.38 is a named statement that is not proved in Lean. The critical points of $g_0$ in Example 12.16.30, part 1, are proved in Lean (tamnd/singularity-lean#1019). Corollary 12.16.43, part 1, and Example 12.16.44, part 1, with $c = q = 0$ and $k$ algebraically closed, are named Props in Lean, and the reduction of the second to the first is proved in Lean. The two Props are proved here on paper, given [CJS20, Theorem 0.3], and not in Lean. The other statements of this section are not in Lean.
+- In Lean, K1 is the statement `Singularity.WeakPrincipalizationFour`, and its faithful form is `Singularity.WeakPrincipalizationFourQP` (tamnd/singularity-lean#922). Both are open. Lemma 12.16.5, part 2, in its local algebra, and part 2 and the algebraic core of part 1 of Proposition 12.16.36 are proved in Lean (tamnd/singularity-lean#988). Conjecture 12.16.37 is stated and open in Lean, and the claim of Theorem 12.16.38 is a named statement that is not proved in Lean. The critical points of $g_0$ in Example 12.16.30, part 1, are proved in Lean (tamnd/singularity-lean#1019). Corollary 12.16.43, part 1, and Example 12.16.44, part 1, with $c = q = 0$ and $k$ algebraically closed, are named Props in Lean, and the reduction of the second to the first is proved in Lean. The two Props are proved here on paper, given [CJS20, Theorem 0.3], and not in Lean. Parts of Lemmas 12.16.47 to 12.16.49, 12.16.52, 12.16.55, 12.16.68, 12.16.72 and 12.16.77 and of Propositions 12.16.75 and 12.16.80, that is, their algebra, chart identities and arithmetic of coefficients, are proved in Lean (tamnd/singularity-lean#1073 and tamnd/singularity-lean#1144), but no blowup sequence and no theorem on $b = 5, 6, 7$ is in Lean. The other statements of this section are not in Lean.
 
 ### Notes and references
 
