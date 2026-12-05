@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.14.13] - 2026-12-06
+
 ### Changed
 
 - Volume 9, Sections 12.16 and 12.22: Lean lines for Lemmas 12.16.47 to 12.16.81 and for the items of Section 12.22. They name the declarations of tamnd/singularity-lean#1073 and tamnd/singularity-lean#1144 that prove the algebra, the chart identities and the arithmetic of some items, and they say which parts are not in Lean. The status of Section 12.16 and the list of what Section 12.22 does not prove say what is in Lean.
