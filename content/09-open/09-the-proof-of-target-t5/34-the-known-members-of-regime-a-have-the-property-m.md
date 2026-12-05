@@ -242,7 +242,7 @@ This statement is not in Lean.
 
 So the members of regime (A) with $\tau(F) = 2$ of Theorem 9.34.8 are not in (O2). Section 9.33 had no member with $\tau(F) = 2$; its members have $\tau(F) = 1$ by Theorem 9.34.4.
 
-**Remark 9.34.12 (the cell of these fields is open).** Corollary 9.34.11 does not say whether the fields of Theorem 9.34.8 lie in cell 3 or in cell 4. If one of them lies in cell 4, it is a field of cell 4 with $\tau(F) = 2$ and with M. It would answer Question 9.8.26 with yes. It would also show that cell 4 with $\tau(F) = 2$ contains a field outside (O2), so that the inclusion of (O2) in the class of the fields of cell 4 with $\tau(F) = 2$ is strict (Remark 9.19.1). Proposition 9.37.13 puts the field $K_0(Y, z)$ of such a member in cell 3, but $F$ is a subfield of it of index $p$, and the cell of $F$ stays open there too. We know no good pair for these fields. The pair $(t_1, t_2)$ is not good, since $t_2$ has algebraic type over $E$ and $\lambda_2 = 0$ (Lemma 9.34.1). For the pairs $(t_2, t_1)$ and $(\zeta, t_2)$ we cannot decide the types.
+**Remark 9.34.12 (the cell of these fields is open).** Corollary 9.34.11 does not say whether the fields of Theorem 9.34.8 lie in cell 3 or in cell 4. If one of them lies in cell 4, it is a field of cell 4 with $\tau(F) = 2$ and with M. It would answer Question 9.8.26 with yes. It would also show that cell 4 with $\tau(F) = 2$ contains a field outside (O2), so that the inclusion of (O2) in the class of the fields of cell 4 with $\tau(F) = 2$ is strict (Remark 9.19.1). Proposition 9.37.13 puts the field $K_0(Y, z)$ of such a member in cell 3, but $F$ is a subfield of it of index $p$, and the cell of $F$ stays open there too. We know no good pair for these fields. The pair $(t_1, t_2)$ is not good, since $t_2$ has algebraic type over $E$ and $\lambda_2 = 0$ (Lemma 9.34.1). For the pairs $(t_2, t_1)$ and $(\zeta, t_2)$ we cannot decide the types here. Section 9.61 decides the cell: the pair $(\zeta, t_2)$ is good, and these fields lie in cell 3 (Corollary 9.61.12, part 1).
 
 Status: a result of this project from the round 27 research notes, checked by the referee report on them, in the wording of the report.
 
@@ -409,7 +409,7 @@ This statement is not in Lean.
 ### What stays open
 
 1. Question 9.34.13: does $L(Z)$ carry all of the immediate algebraic defect of $L$ over a one-class base? Corollary 9.44.5 answers it with no. Also the members $z = \mu Z + w$ for which condition (b) of Theorem 9.34.9 fails.
-2. The cell of the fields of this section, in particular of the fields with $\tau(F) = 2$ of Theorem 9.34.8. A field of cell 4 among them would answer Question 9.8.26 with yes (Remark 9.34.12).
+2. The cell of the fields of this section, in particular of the fields with $\tau(F) = 2$ of Theorem 9.34.8. A field of cell 4 among them would answer Question 9.8.26 with yes (Remark 9.34.12). Section 9.61 puts the fields of Proposition 9.34.6 (Corollary 9.61.4) and of Theorem 9.34.8 (Corollary 9.61.12, part 1) in cell 3. For the other members of Theorem 9.34.9 the cell stays open.
 3. Members of regime (A) with $\tau(F) = 2$ when $k$ is the algebraic closure of $\mathbb{F}_p$. Lemma 9.8.13 says nothing there, and we know no such member.
 4. The bases with $0 \in R$ and $|R| \ge 2$ (Remark 9.33.35), and the sequences without (SEP). The bases with $R = \{0\}$ where (NR) fails do not exist (Theorem 9.37.16). Under the condition (GEN) on the coefficients regime (A) is empty over them (Corollary 9.57.5), and for the bases of Theorem 9.57.7 it is not empty.
 5. For $p \ge 3$: the ties of Case B (Remark 9.34.17), the $Y$-degree at least $3$, the hypothesis (T), and Part G of Section 9.33 (Remark 9.33.55). Section 9.39 proves Part G, and Section 9.41 settles Case B under (H0) and (H2), in every $Y$-degree and without (T) (Theorem 9.41.4).
@@ -430,7 +430,7 @@ This statement is not in Lean.
 
 ### What this section does not prove
 
-1. It gives no field of cell 4 and no field of (O2), and it does not decide the cell of any field it treats.
+1. It gives no field of cell 4 and no field of (O2), and it does not decide the cell of any field it treats. Section 9.61 puts the fields of Proposition 9.34.6 and Theorem 9.34.8 in cell 3 (Corollaries 9.61.4 and 9.61.12).
 2. It does not prove that (O2) is empty, and it says nothing on (O1-K) and (O1-W).
 3. It does not prove that every member of regime (A) has M. Question 9.34.13 and the members where condition (b) fails stay open.
 4. It does not settle Case B for $p \ge 3$. Theorem 9.34.15 removes only the first of the two obstacles of Remark 9.33.34. Section 9.41 settles Case B (Theorem 9.41.4).
@@ -440,7 +440,7 @@ This statement is not in Lean.
 
 ### The next step
 
-The first task is Question 9.34.13 for $\delta_n = \lambda^{2n}$ and $p = 2$: does $L(Z)$ carry all of the immediate algebraic defect of $L$? Corollary 9.44.5 answers it with no. A yes would cover every member of regime (A) over this base by Theorems 9.34.4 and 9.34.9, up to the failure of (b). The second task is the cell of the fields of Theorem 9.34.8, which bears on Question 9.8.26. The third is the ties of Case B for the sequence of Example 9.34.16, starting with $c = u^gY^2 + n^3u^{g'}Y$. Section 9.41 settles Case B without these ties (Theorem 9.41.4). The fourth is a base with $0 \in R$ and $|R| \ge 2$, starting with an example where (AI) can be proved.
+The first task is Question 9.34.13 for $\delta_n = \lambda^{2n}$ and $p = 2$: does $L(Z)$ carry all of the immediate algebraic defect of $L$? Corollary 9.44.5 answers it with no. A yes would cover every member of regime (A) over this base by Theorems 9.34.4 and 9.34.9, up to the failure of (b). The second task is the cell of the fields of Theorem 9.34.8, which bears on Question 9.8.26. Corollary 9.61.12, part 1, settles it: these fields lie in cell 3. The third is the ties of Case B for the sequence of Example 9.34.16, starting with $c = u^gY^2 + n^3u^{g'}Y$. Section 9.41 settles Case B without these ties (Theorem 9.41.4). The fourth is a base with $0 \in R$ and $|R| \ge 2$, starting with an example where (AI) can be proved.
 
 ### Status
 

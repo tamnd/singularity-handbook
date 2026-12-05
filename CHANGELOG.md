@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Chapter 9 (The proof of Target T5): Section 9.61 (The swap lemma and the cell of the flat field in regime (A)). Lemma 9.61.1 shows that the pair $(\zeta, t_2)$ of $F^\flat$, with $\zeta = \varphi(z)$, is good if and only if $Y$ is dense or of transcendental type over $K_0(z)$. Theorem 9.61.3 and Corollary 9.61.4 put the members of regime (A) with a Hahn tail in cell 3, among them Example 9.34.7, the members of Theorem 9.44.6 and Example 9.46.8. Lemma 9.61.6, Theorem 9.61.7 and Corollary 9.61.8 show that $z$ has algebraic type over $U$ for the centers $\mu Z$. Theorem 9.61.10 and Corollary 9.61.12 put the data with $\tau = 2$ of Theorem 9.34.8, Example 9.37.15 and Theorem 9.53.18 in cell 3. Theorem 9.61.13 gives bases $Y = \varphi(A)$ with data of regime (A) and $\tau = 2$ in cell 3, and Corollary 9.61.15 gives the shape of an (O2) datum. Pointers in Sections 9.33, 9.34, 9.37, 9.39, 9.41, 9.44, 9.46, 9.51, 9.53 and 9.57.
+
 ## [0.14.7] - 2026-12-05
 
 ### Added

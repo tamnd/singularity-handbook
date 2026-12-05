@@ -193,7 +193,7 @@ We now apply the transfer to Example 9.34.7. In the notation of Section 9.34, $p
 2. $\operatorname{dist}(t_1, U) = \frac12$, $t_1 \notin \hat U$, and $t_1$ has algebraic type over $U$.
 3. Neither $(t_2, t_1)$ nor $(t_1, t_2)$ is a good pair.
 
-So the threshold question of Corollary 9.44.13 is answered for this member. The cell of $F^\flat$ is not decided.
+So the threshold question of Corollary 9.44.13 is answered for this member. This theorem does not decide the cell of $F^\flat$; Corollary 9.61.4 puts it in cell 3, through the pair $(\zeta, t_2)$.
 
 Status: a result of this project from the research notes on Question 3.60.46 and the class (O2), checked by the referee report on them, which redid the computation by hand. The citations are those of the handbook, as the report asks: Example 9.44.4, part 1, Proposition 9.44.12 and Corollary 9.44.13. The value $\operatorname{dist}(t_1, U)$ in part 2 is a one-line addition of this section. The proof has not had an outside reading.
 
@@ -223,7 +223,7 @@ The element $u_1^2 + u_1 \in U$ has the value $1$, and $u_1^2a + x'^2 + x' \in \
 
 (3) A pair $(u, v)$ is good if $v$ is dense or of transcendental type over $k(x, u)$ (Section 9.1). By part 2, $(t_2, t_1)$ is not good. By Lemma 9.39.1, part 3, $t_2$ has algebraic type over $E$, so $(t_1, t_2)$ is not good. $\square$
 
-**Remark 9.51.10 (what Theorem 9.51.9 does not decide).** For Example 9.34.7 neither natural pair is good. The field $F^\flat$ there has $\tau = 1$ and M (Proposition 9.34.6). So a verdict of cell 4 would not touch (O2) or Question 9.8.26. It would give the first field of T5-R that is proved to lie in cell 4. Section 9.1 says that no such field is known. Whether some other pair $(u', v')$ with $F^\flat = K_0(u', v')$ is good is open. Cell 4 does not depend on the choice of $t_1$ and $t_2$ (Proposition 9.20.6), but a proof of cell 4 needs all pairs.
+**Remark 9.51.10 (what Theorem 9.51.9 does not decide).** For Example 9.34.7 neither natural pair is good. The field $F^\flat$ there has $\tau = 1$ and M (Proposition 9.34.6). So a verdict of cell 4 would not touch (O2) or Question 9.8.26. It would give the first field of T5-R that is proved to lie in cell 4. Section 9.1 says that no such field is known. Whether some other pair $(u', v')$ with $F^\flat = K_0(u', v')$ is good is not decided here. Corollary 9.61.4 answers it: the pair $(\zeta, t_2)$ is good, so $F^\flat$ lies in cell 3. Cell 4 does not depend on the choice of $t_1$ and $t_2$ (Proposition 9.20.6), but a proof of cell 4 needs all pairs.
 
 Status: a remark of this project from the research notes on Question 3.60.46 and the class (O2), checked by the referee report on them.
 
@@ -317,8 +317,8 @@ Both halves are needed. (LV) alone gives only "(O2) is empty, or (MS1)$_p$ fails
 
 ### What stays open
 
-1. The cell of $F^\flat$ for Example 9.34.7, and more generally in case 2 of Proposition 9.44.12. Theorem 9.51.9 shows that neither natural pair is good there. A proof of cell 4 needs all pairs (Proposition 9.20.6).
-2. The type of $z$ over $U$ for the members with $\tau = 2$ of Theorem 9.34.8. A cell 4 answer there would answer Question 9.8.26 (Remark 9.39.10).
+1. The cell of $F^\flat$ for Example 9.34.7, and more generally in case 2 of Proposition 9.44.12. Theorem 9.51.9 shows that neither natural pair is good there. A proof of cell 4 needs all pairs (Proposition 9.20.6). Corollary 9.61.4 settles Example 9.34.7 and the members that Proposition 9.44.12 lists: cell 3, through the pair $(\zeta, t_2)$. It stays open in case 2 for data with $Y$ not in the closure of $K_0(b)$ (Remark 9.61.5).
+2. The type of $z$ over $U$ for the members with $\tau = 2$ of Theorem 9.34.8. A cell 4 answer there would answer Question 9.8.26 (Remark 9.39.10). Corollary 9.61.12, part 1, puts these fields in cell 3, so they do not answer Question 9.8.26; the type of $z$ over $U$ itself stays open.
 3. Whether pure Type I occurs, and (HR-R) for the fields of pure Type I with no hypothesis.
 4. (TERM) on cell 4, and (SEP), with the open parts named in Remark 9.24.35.
 5. (MS1)$_p$ and (LV). Whether (O2) is empty (Question 9.11.18).
@@ -337,14 +337,14 @@ Both halves are needed. (LV) alone gives only "(O2) is empty, or (MS1)$_p$ fails
 ### What this section does not prove
 
 1. It does not prove (TERM), (SEP) or (PURE), and it does not prove (HR-R) for the fields of pure Type I. Target T5-HR stays open.
-2. It does not decide the cell of $F^\flat$ for any member of regime (A), and it gives no field of cell 4.
+2. It does not decide the cell of $F^\flat$ for any member of regime (A), and it gives no field of cell 4. Section 9.61 decides it for the members listed in Corollaries 9.61.4 and 9.61.12.
 3. It does not prove that (O2) is empty, and it does not find a field of (O2). Proposition 9.51.14 is a reformulation of (LV).
 4. It does not treat the data with $\lambda_1 = \lambda_2 = \infty$ beyond Proposition 3.60.17, part 2.
 5. It does not give an outside reading of Section 9.10, and it gives no Lean proof.
 
 ### The next step
 
-By Theorem 9.51.5, (TERM) and (SEP) are now the whole content of (HR-R), for every $\tau$, and (PURE) is no longer a separate target. The first target stays (SEP), as in Section 9.24. On the side of (O2), the test of (MS1) at the level $p$ should be made on fields with $\tau = 2$ (Proposition 9.51.13): among the known members these are those of Theorem 9.34.8. For them the type of $z$ over $U$ is also the open step towards Question 9.8.26.
+By Theorem 9.51.5, (TERM) and (SEP) are now the whole content of (HR-R), for every $\tau$, and (PURE) is no longer a separate target. The first target stays (SEP), as in Section 9.24. On the side of (O2), the test of (MS1) at the level $p$ should be made on fields with $\tau = 2$ (Proposition 9.51.13): among the known members these are those of Theorem 9.34.8. Their fields lie in cell 3 (Corollary 9.61.12, part 1), so the open step towards Question 9.8.26 is now the type of $Y$ over $K_0(z)$ for the other data in regime (A) with $\tau = 2$ (Corollary 9.61.15).
 
 ### Status
 
