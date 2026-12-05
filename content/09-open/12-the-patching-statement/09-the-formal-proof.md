@@ -409,6 +409,7 @@ The handbook proves Theorems 12.18.27 and 12.18.43 and quotes Hypotheses 12.18.7
 | Theorem 12.19.4, part 2, the equivalence | `Singularity.T8KernelTwoMethod.kernelTwoMethodW_iff`, with `Singularity.T8KernelTwoMethod.CutkoskyDataExistsProjective` and `Singularity.T8KernelsQP.RemovalStepProjective` | `Singularity/Valuation/T8KernelTwoMethod.lean` | proved on main, with named hypotheses |
 | Definition 12.19.10, part 1 ($\mathrm{LU}^{\rm reg}_{\rm loc}$) | `Singularity.T8KernelTwoMethod.RegularPreservingLULocal` | `Singularity/Valuation/T8KernelTwoMethod.lean` | defined on main |
 | Theorem 12.19.11, part 1 gives part 2 | `Singularity.T8KernelTwoMethod.regularPreservingLULocal_of_fundamentalPairProjective` | `Singularity/Valuation/T8KernelTwoMethod.lean` | proved on main |
+| Statements 12.19.19 to 12.19.31 (the uniformity lemma: the patching property, the good set and the rational case) | none on main | none | in progress |
 | The other statements of Section 12.19 | none | none | not formalized |
 
 In Lean the existence of data as in Construction 12.7.11 is the named Prop `Singularity.T8KernelTwoMethod.CutkoskyDataExistsProjective`, and no file proves it from K1. The handbook builds the data from K1. The converse direction of Theorem 12.19.11, Theorem 12.19.4, parts 3, 4 and 5, and the toric and finite results of Section 12.19 have no Lean form. The statement that the trivial pair is not a witness for the S-form is a remark about Construction 3.24.19, which is not in Lean.
