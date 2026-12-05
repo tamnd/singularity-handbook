@@ -338,7 +338,7 @@ This statement is not in Lean.
 
 **Question 9.11.19 (the class (O1-K)).** Is the class (O1-K) empty? It is empty if no field of cell 4 has $t_1$ Krasner approximable and transcendental over $L_{t_2}$. On every such field FIN fails at $k(x, t_2)$ and (C) fails (Corollary 9.16.4, part 1, and Theorem 9.58.2). So (O1-K) is the set of such fields with no datum of Theorem 9.4.6 (Theorem 9.58.6).
 
-Status: open. A yes to FIN of Question 9.7.4 at $k(x, t_2)$ empties (O1-K) (Corollary 9.16.4, part 1). The fields above that are not in (O1-K) are exactly those with a datum of Theorem 9.4.6. So the question whether there are such fields is not known to be equivalent to this question (Remark 9.58.12, item 3). The field of Theorem 9.71.8 satisfies condition (i) of Theorem 9.58.6 (Theorem 9.71.10) and is not bi-closed. It lies in (O1-K) exactly when M fails for it (Corollary 9.71.11). Then (O1-K) is not empty and M fails on it.
+Status: open. A yes to FIN of Question 9.7.4 at $k(x, t_2)$ empties (O1-K) (Corollary 9.16.4, part 1). The fields above that are not in (O1-K) are exactly those with a datum of Theorem 9.4.6. So the question whether there are such fields is not known to be equivalent to this question (Remark 9.58.12, item 3). The field of Theorem 9.71.8 satisfies condition (i) of Theorem 9.58.6 (Theorem 9.71.10) and is not bi-closed. It lies in (O1-K) exactly when M fails for it (Corollary 9.71.11). Then (O1-K) is not empty and M fails on it. The tree of Target T5 needs M on (O1-K), not the emptiness of (O1-K) (Proposition 9.69.2).
 
 This statement is not in Lean.
 
