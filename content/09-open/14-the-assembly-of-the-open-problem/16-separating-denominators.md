@@ -164,7 +164,7 @@ Lean: not in Lean.
 
 *Proof.* 1. The group $\Gamma$ lies in $\mathbb{Q}$. Theorem 14.16.8, part 1, applies. 2. Statement 1 gives M($F_n$) for large $n$, so $\nu$ has local uniformization on $F_n$ by Lemma 3.45.6. Part 1 gives Iso($F_n/F$), and Corollary 14.15.9 gives local uniformization on $F$. $\square$
 
-So for Example 14.9.20 the second input of Remark 14.14.16 can be replaced by DM($F_n$) for one large $n$. Statement 2 is still not proved for it, so its local uniformization still rests on statement 1 and on DM($F_n$). For Example 14.9.22 the group $\mathbb{Z}[1/(\ell_1\ell_2)] + \mathbb{Z}\sqrt 2$ has rational rank two. Property 2 of Theorem 14.16.4 then fails for some monomials. So Theorem 14.16.8 does not apply to it.
+So for Example 14.9.20 the second input of Remark 14.14.16 can be replaced by DM($F_n$) for one large $n$. Statement 2 is still not proved for it, so its local uniformization still rests on statement 1 and on DM($F_n$). By Corollary 14.17.3, DM($F_n$) alone gives M($F_n$) and local uniformization on $F$, so the hypothesis statement 1 in part 2 is not needed, and DM($F_n$) is at least as strong as the conclusion. For Example 14.9.22 the group $\mathbb{Z}[1/(\ell_1\ell_2)] + \mathbb{Z}\sqrt 2$ has rational rank two. Property 2 of Theorem 14.16.4 then fails for some monomials. So Theorem 14.16.8 does not apply to it.
 
 ### Examples
 
@@ -186,7 +186,7 @@ Status: an example. It uses Theorems 14.16.3 and 14.16.4 and Proposition 14.16.6
 
 Lean: not in Lean.
 
-**Remark 14.16.13 (why M does not give DM).** The property M of Definition 3.45.3 gives, for a state $(T, D)$ and a finite set $\Sigma$, a later state $(T_2, D_2)$ in which $\Sigma$ consists of monomials. A later state only needs $T \subseteq T_2$ and the elements of $D$ to be monomials (Definition 3.45.2, part 5). So $T_2$ is the local ring of an affine model $C_2 \subseteq C_{d_2}$ with some $d_2$, and nothing makes $d_2$ a monomial in $T_2$. If we put $d_2$ into $\Sigma$ and apply M again, we get a new state with a new denominator $d_3$. We see no way to stop this regress. The denominator matters, because each exceptional divisor of $T_2$ over $A'$ contains each denominator, and Theorem 14.16.3, part 3, forbids those whose image runs into another prime. So DM is the precise part of Iso that M does not reach.
+**Remark 14.16.13 (why M does not give DM).** The property M of Definition 3.45.3 gives, for a state $(T, D)$ and a finite set $\Sigma$, a later state $(T_2, D_2)$ in which $\Sigma$ consists of monomials. A later state only needs $T \subseteq T_2$ and the elements of $D$ to be monomials (Definition 3.45.2, part 5). So $T_2$ is the local ring of an affine model $C_2 \subseteq C_{d_2}$ with some $d_2$, and nothing makes $d_2$ a monomial in $T_2$. If we put $d_2$ into $\Sigma$ and apply M again, we get a new state with a new denominator $d_3$. We see no way to stop this regress. The denominator matters, because each exceptional divisor of $T_2$ over $A'$ contains each denominator, and Theorem 14.16.3, part 3, forbids those whose image runs into another prime. So DM is the precise part of Iso that M does not reach. Section 14.17 proves the converse direction in rational rank one: DM($K$) gives M($K$) when $K$ has a state (Proposition 14.17.2). So for Example 14.9.20, DM($F_n$) contains statement 1 (Corollary 14.17.3). Whether M gives DM is Question 14.17.6.
 
 Status: a remark. It adds no claim.
 
@@ -217,9 +217,9 @@ Lean: not in Lean.
 - It does not prove Iso($F'/F$) or HD($F'/F$) for any extension where they are not trivial. Theorem 14.16.8 proves Iso($F'/F$) from DM($F'$), or from local uniformization on $F$ and DM($F$), when $\Gamma$ has rational rank one.
 - It does not prove DM($K$) for any field $K$. DM($F_n$) is open for the test valuations.
 - It does not prove Iso($F_n/F$) or statement 2 of Remark 14.14.16 for the test valuations. For Example 14.9.20 it reduces Iso($F_n/F$) to DM($F_n$). For Example 14.9.22, whose group has rational rank two, it gives no reduction.
-- It does not prove statement 1 of Remark 14.14.16.
+- It does not prove statement 1 of Remark 14.14.16. Section 14.17 proves it for the test valuations up to a change of level (Theorem 14.17.10).
 - It does not decide whether HD($F'/F$) implies Iso($F'/F$) in general. It proves the implication under DM($F$) and rational rank one, given local uniformization on $F'$.
-- It does not decide whether M($F'$) implies DM($F'$) (Remark 14.16.13).
+- It does not decide whether M($F'$) implies DM($F'$) (Remark 14.16.13). Section 14.17 proves the converse in rational rank one, for fields with a state (Proposition 14.17.2).
 - It does not prove kernel K3, kernel G, kernel P or Target T0.
 - Nothing in this section is in Lean.
 
