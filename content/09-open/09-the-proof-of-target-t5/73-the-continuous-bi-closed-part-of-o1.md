@@ -377,7 +377,7 @@ This statement is not in Lean.
 
 ### What stays open
 
-- (CT), (CT$_h$) and (CT$_{bi}$). Under (TERM), (CT$_h$) is a reformulation of the statement that (O) has no field with $\tau = 1$ and full $p$-degree (Theorem 9.73.11, part 6).
+- (CT), (CT$_h$) and (CT$_{bi}$). Under (TERM), (CT$_h$) is a reformulation of the statement that (O) has no field with $\tau = 1$ and full $p$-degree (Theorem 9.73.11, part 6). Section 9.80 makes $\partial_1$ continuous by purely inseparable approximation of $t_1$ over $L_{t_2}$ (Proposition 9.80.6), shows that such an approximation together with $t_2 \notin \operatorname{cl}(t_1)$ would give a CT field (Proposition 9.80.7, part 2), and states the open part as Question 9.80.18.
 - (N2-cont, T), that is, Question 3.59.15 for the configuration (R) steps of full $p$-degree, and (N2-cont, $\neg$T).
 - In the branch $\neg$T: whether a field of (O1-bi, cont) has a henselian presentation in cell 4 with a datum of Theorem 9.4.6, of the CT kind or of the bi-closed kind.
 - Whether (TERM) holds on (O1-bi, cont), that is, whether the continuous failure of the exchange property of Corollary 9.73.6 occurs.
@@ -404,7 +404,7 @@ This statement is not in Lean.
 
 ### The next step
 
-Two directions remain on (O1-bi, cont). The first is an exchange statement on the continuous side: either a proof of (CT$_{bi}$), which with (TERM) empties the class, or a CT field with M, which would show that continuity does not force the exchange property. A test is to look for a CT field among variants of the construction of Theorem 9.71.8 in which $\partial_1$ is continuous. The second direction is a descent statement: a tool for purely inseparable steps that are not dense, such as the candidate analogue of Theorem 9.4.6 in Section 9.27. Both derivations are bounded on (O1-bi, cont), so continuity does not exclude this candidate.
+Two directions remain on (O1-bi, cont). The first is an exchange statement on the continuous side: either a proof of (CT$_{bi}$), which with (TERM) empties the class, or a CT field with M, which would show that continuity does not force the exchange property. A test is to look for a CT field among variants of the construction of Theorem 9.71.8 in which $\partial_1$ is continuous. Section 9.80 carries out one such test with a purely inseparable tower. The resulting field is always bi-closed, and $\partial_1$ is unbounded on it for every $p$ (Theorem 9.80.13). The second direction is a descent statement: a tool for purely inseparable steps that are not dense, such as the candidate analogue of Theorem 9.4.6 in Section 9.27. Both derivations are bounded on (O1-bi, cont), so continuity does not exclude this candidate.
 
 ### Status
 

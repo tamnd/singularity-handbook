@@ -227,6 +227,7 @@ Remarks on rigidity.
 - Rigidity is the strong form of (N1) for one field. It asks $F \subseteq \operatorname{cl}(b)$ for all $b \in F \setminus K_0$, and not only for $b \in \{t_1, t_2\}$.
 - The field of Theorem 9.58.7 is the test case. Its data are bi-closed, which is rigidity for $b \in \{t_1, t_2\}$. Whether it is cl-rigid is open. A proof would put it in cell 4 by part 1, since (C) fails for it (Theorem 9.58.7, part 4). Then it would lie in (O) exactly when it has no oblique datum, and then in (O1-K) for both orders and in (O1-bi) (Theorem 9.58.7, part 6). Part 5 gives a first test: $F \cap \hat K_0 = K_0$.
 - The field $F_{ex}$ is not cl-rigid, since its data are not bi-closed (Theorem 9.71.8, part 7, and part 4 above).
+- The field $F_\pi$ of Setting 9.80.11 is a second test case, and it is one-sided. Its data are always bi-closed (Proposition 9.80.12). For $p \ge 3$ it lies in $\mathcal K_i$ for the order $(t_1, t_2)$ and never for the order $(t_2, t_1)$, once its data are data of T5-R with $t_1$ transcendental over $L_{t_2}$ (Corollary 9.80.16). If it is cl-rigid, part 1 puts it in cell 4, and part 3 applies to it.
 
 The second reduction uses the dense purely inseparable step of Proposition 9.62.11. On $\mathcal K_i$ it can be repeated, and each repetition stays in $\mathcal K_i$.
 

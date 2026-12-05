@@ -353,7 +353,7 @@ This statement is not in Lean.
 
 **Question 9.11.21 (existence).** Is cell 4 empty? Is (O) empty? Is there a field of the data of T5-R with $\tau(F) = 1$ and $[\hat F : \hat F^p] = p^{m+2}$? Is there one with $t_1$ Krasner approximable and transcendental over $L_{t_2}$?
 
-Status: open. We know no field in cell 4 and no field in (O). Restricted to data that are not bi-closed, a negative answer to the third part is the statement (CT) of Definition 9.73.1 (Theorem 9.73.11, part 3, and Remark 9.73.13).
+Status: open. We know no field in cell 4 and no field in (O). Restricted to data that are not bi-closed, a negative answer to the third part is the statement (CT) of Definition 9.73.1 (Theorem 9.73.11, part 3, and Remark 9.73.13). A field of the data of T5-R in which each of $t_1$, $t_2$ is a limit of purely inseparable elements over the closure of the other, and transcendental over it, would answer the third part in the positive, relative to [KT18, Lemma 2.4] (Proposition 9.80.7, part 1). No such field is known (Question 9.80.18).
 
 This statement is not in Lean.
 
