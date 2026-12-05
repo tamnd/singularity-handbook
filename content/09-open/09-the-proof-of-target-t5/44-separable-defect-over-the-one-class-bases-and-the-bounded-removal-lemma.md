@@ -292,7 +292,7 @@ This statement is not in Lean.
 $$f(X) = X^p + \mu u^gX + u^g(x - t_2), \qquad t_2 = Y + z,$$
 which has coefficients in $\hat U$. In characteristic $p$, $f(Z + r) = f(Z) + r^p + \mu u^gr$. So the roots of $f$ are the $Z + r$ with $r = 0$ or $r^{p-1} = -\mu u^g$, and the nonzero $r$ have the value $r_0$. The derivative of $f$ is the nonzero constant $\mu u^g$, so $f$ is separable. The field $\hat U$ is complete of rank one, so it is henselian. If some $c \in U$ has $\nu(Z - c) > r_0$, then Lemma 9.5.27, with the henselian field $\hat U$ and $y = c$, gives $Z \in \hat U$. Conversely, $Z \in \hat U$ gives $\operatorname{dist}(Z, U) = \infty > r_0$. $\square$
 
-For E2 with $\mu = 1$ (Example 9.34.7), $r_0 = 1$, while the partial sums of $Z$ give only $\operatorname{dist}(Z, U) \ge \operatorname{dist}(Z, K_0) = \frac12$. Whether $\operatorname{dist}(Z, U) > 1$ is not known. So the cell of $F^\flat$ for Example 9.34.7 stays open, and Question 9.8.26 is untouched.
+For E2 with $\mu = 1$ (Example 9.34.7), $r_0 = 1$, while the partial sums of $Z$ give only $\operatorname{dist}(Z, U) \ge \operatorname{dist}(Z, K_0) = \frac12$. Whether $\operatorname{dist}(Z, U) > 1$ is not known. So the cell of $F^\flat$ for Example 9.34.7 stays open, and Question 9.8.26 is untouched. Theorem 9.51.9 shows that $\operatorname{dist}(Z, U) = \frac12$, so this member lies in case 2. Its cell stays open.
 
 ### Part D. The removal lemma in bounded degree
 
@@ -431,10 +431,10 @@ This statement is not in Lean.
 2. Whether $L$ is relatively separably algebraically closed in $H$, for example for E2. The roots of Corollary 9.44.3 for E2 and E8 lie outside $H$ (Example 9.44.4), so they do not decide it.
 3. Whether $L(Z)$ is algebraically maximal, for example for E2. A positive answer together with item 1 would describe all immediate algebraic extensions of $L$.
 4. Whether generalized Hahn data with $\tau(F^\sharp) = 2$ and a center $\mu\theta$ as in Corollary 9.44.9 exist.
-5. The cell of $F^\flat$ for Example 9.34.7, which by Corollary 9.44.13 asks whether $\operatorname{dist}(Z, U) > 1$, and more generally the cell of $F^\flat$ in case 2 of Proposition 9.44.12.
+5. The cell of $F^\flat$ for Example 9.34.7, which by Corollary 9.44.13 asks whether $\operatorname{dist}(Z, U) > 1$, and more generally the cell of $F^\flat$ in case 2 of Proposition 9.44.12. Theorem 9.51.9 answers the threshold question: $\operatorname{dist}(Z, U) = \frac12$, so Example 9.34.7 lies in case 2. The cell stays open.
 6. The full Artin-Schreier half for E4, E6 and E7: the condition of Proposition 9.41.14, and the removal lemma in $Y$-degree at least $5$.
 7. Whether some member of regime (A) lies in (O2).
-8. Property M for the fields of the members of Theorem 9.44.6. These fields have $\tau \le 1$, so the question does not affect (O2). Example 9.46.8 answers this: the sharp fields of these members satisfy (C) and M, so they are not in (O).
+8. Property M for the fields of the members of Theorem 9.44.6. These fields have $\tau \le 1$, so the question does not affect (O2). Example 9.46.8 answers this: the sharp fields of these members satisfy (C) and M, so they are not in (O). Corollary 9.51.12 gives M for the flat fields too.
 9. FIN at both bases for the fields of (O2), statement (b) of Corollary 9.19.6, and Target T5.
 
 ### Exercises
@@ -453,7 +453,7 @@ This statement is not in Lean.
 1. It does not prove that (O2) is empty, and it does not find a field of (O2). Target T5 stays open.
 2. It does not decide whether every immediate algebraic extension of $L$ over a one-class base is dependent on $L(Z)$, or whether $L$ is relatively separably algebraically closed in $H$.
 3. It does not find members of regime (A) with $\tau = 2$ whose centers lie in $F^h$, and it does not decide side 2 of (G2) for the known members with $\tau = 2$.
-4. It does not decide the cell of $F^\flat$ for any member of regime (A) in case 2 of Proposition 9.44.12, in particular for Example 9.34.7.
+4. It does not decide the cell of $F^\flat$ for any member of regime (A) in case 2 of Proposition 9.44.12, in particular for Example 9.34.7. Theorem 9.51.9 places Example 9.34.7 in case 2, but it does not decide the cell either.
 5. It does not prove the Artin-Schreier half for E4, E6 and E7, and it does not show that the removal lemma fails for them in any degree.
 6. It does not prove FIN on (O2).
 

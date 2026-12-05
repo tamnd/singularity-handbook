@@ -284,7 +284,7 @@ This statement is not in Lean.
 
 - $(\infty, \infty)$: each immediate step is dense and HR, and M holds (Proposition 3.60.17 (2)). Here $\operatorname{pdeg}(\hat N_2) = \operatorname{Inv}(N_2) = m$.
 - $(\infty, < \infty)$: the swap of Lemma 3.60.16 gives the cell $(< \infty, \infty)$.
-- $(< \infty, \infty)$: the dense steps are HR (Proposition 3.60.17 (1)). A descended step is HR if the step below it is HR (Lemma 3.60.6 (3)). A step with an evident coordinate is HR (Lemma 3.60.6 (4)). Here $\operatorname{pdeg}(\hat N_2) = \operatorname{Inv}(N_2) = m + 1$. Not covered: the steps that are not dense, not descended, and have no evident coordinate. Example 3.60.15 is not dense and not descended, and it is HR.
+- $(< \infty, \infty)$: the dense steps are HR (Proposition 3.60.17 (1)). A descended step is HR if the step below it is HR (Lemma 3.60.6 (3)). A step with an evident coordinate is HR (Lemma 3.60.6 (4)). Here $\operatorname{pdeg}(\hat N_2) = \operatorname{Inv}(N_2) = m + 1$. Not covered: the steps that are not dense, not descended, and have no evident coordinate. Example 3.60.15 is not dense and not descended, and it is HR. Corollary 9.51.3 covers them: every finite immediate step is HR with $x$ kept, and M holds.
 - $(< \infty, < \infty)$: under (T), the steps of case (i) are HR (Proposition 3.60.24). Steps of strict case (ii) exist under (K) (Theorem 3.60.26), and some of them are HR (Proposition 3.60.27, Example 3.60.38). In the algebraic type with the polynomial $X^p - b$, the exchange of Proposition 3.60.32 may move the field to the cell $(< \infty, \infty)$. Here $\operatorname{pdeg}(\hat N_2)$ is $m + 1$ in Example 3.60.14 and $m + 2$ in Proposition 3.60.29.
 
 Status: a summary. Each entry cites a statement of this section.
@@ -455,7 +455,7 @@ This statement is not in Lean.
 
 0. Let $L = h(k(x, b, t_2))$. If some $c \in L$ has $\nu(t_1 - c) > \nu(t_1 - t'_1)$ for each conjugate $t'_1 \ne t_1$ of $t_1$ over $L$, then (ii) holds. Indeed, $t_1$ is separable algebraic over $L$, and fact (c) of Section 3.45 gives $L(t_1) \subseteq L(c) = L$.
 1. The step $N_2(\vartheta)$ has the coordinates $(x, \vartheta, e)$ if and only if the conditions of Proposition 3.60.32 hold. This is (iii).
-2. Let (i) hold, and let $\lambda'_2 = \operatorname{dist}(s, k(x, t_2)) = \infty$. Then each step over $N_2$ is a step over the cell $(\lambda'_1, \infty)$ for the generators $(t_2, s)$, with $\lambda'_1 = \operatorname{dist}(t_2, K_0) < \infty$. The dense steps are HR by Proposition 3.60.17 (1). A positive answer to Question 3.60.46 would give HR and M for all immediate steps.
+2. Let (i) hold, and let $\lambda'_2 = \operatorname{dist}(s, k(x, t_2)) = \infty$. Then each step over $N_2$ is a step over the cell $(\lambda'_1, \infty)$ for the generators $(t_2, s)$, with $\lambda'_1 = \operatorname{dist}(t_2, K_0) < \infty$. The dense steps are HR by Proposition 3.60.17 (1). A positive answer to Question 3.60.46 would give HR and M for all immediate steps. Corollary 9.51.3 gives this.
 
 Status: parts 0, 1 and 2 are proved above or in the cited statements.
 
@@ -569,7 +569,7 @@ Status: open.
 
 **Question 3.60.46 (the cell with an infinite second distance).** Let $\lambda_1 < \infty = \lambda_2$, and let $F'$ be a finite immediate extension of $N_2$. Is there $V \in F'$ with $F' \subseteq \widehat{k(x, V)}$? If so, the proof of Proposition 3.60.17 (1), with $V$ in place of $t_1$, gives HR($F'$) and M. Example 3.60.15 has such an element, $V = \theta$.
 
-Status: open.
+Status: answered: yes (Corollary 9.51.3).
 
 ### What this section does not prove
 

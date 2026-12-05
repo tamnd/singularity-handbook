@@ -521,7 +521,7 @@ $$e_n = -\frac{1 + \delta^n}2 = -\frac{1 + A_n}2 + \frac{B_n}2\sqrt2, \qquad Y =
 3. The order of $\lambda$ in $\mathbb{Q}\Gamma/\Gamma$ is $N = 2$, and $p = 2$ divides $N$. So this is case (ii), and (C) holds. Directly: $(1 - 2j)\lambda = j - \frac12 \notin \Gamma$.
 4. $f_n = (e_n - 1)/2 = -(3 + \delta^n)/4$ lies in $\Gamma$ and increases strictly to $\lambda' = -\frac34$, and $Z = \sum_nu^{f_n}$ satisfies $Z^2 = u^{-1}Y$. By Theorem 9.39.21, parts 1 and 2, $\operatorname{dist}(Z, B) = -\frac34$ is not attained, and $h(B)$ is not algebraically maximal.
 5. Take $\mu = u$. Then $\nu(\mu) + f_1 = 1 + (-5 + 3\sqrt2) = -4 + 3\sqrt2 > 0$. Take $\gamma = 1$ and $N = 1$, so $N\gamma = 1 > \nu(\mu) + \lambda' = \frac14$, and let $x' \in uk[[u]]$ be transcendental over $B(Z)$. By Theorem 9.39.21, part 4, $z = uZ + x'$ is a member of regime (A) for $B$ with $\operatorname{dist}(z, B) = \frac14$, and $(Y, z)$ is a generalized Hahn datum in regime (A), with $\nu(z) = -4 + 3\sqrt2$.
-6. For the decomposition $z = uZ + x'$ of Theorem 9.37.12, $\Lambda^* = \operatorname{dist}(uZ, K_0) = \frac14$: the partial sums of $uZ$ lie in $K_0$ with values $1 + f_{n+1}$ that increase to $\frac14$, and $\operatorname{dist}(uZ, K_0) \le \operatorname{dist}(uZ, B) = 1 + \lambda' = \frac14$. Condition (a) holds, since $\nu(x') \ge 1$. We do not check condition (b), and we do not compute $\tau(F^\sharp)$.
+6. For the decomposition $z = uZ + x'$ of Theorem 9.37.12, $\Lambda^* = \operatorname{dist}(uZ, K_0) = \frac14$: the partial sums of $uZ$ lie in $K_0$ with values $1 + f_{n+1}$ that increase to $\frac14$, and $\operatorname{dist}(uZ, K_0) \le \operatorname{dist}(uZ, B) = 1 + \lambda' = \frac14$. Condition (a) holds, since $\nu(x') \ge 1$. We do not check condition (b), and we do not compute $\tau(F^\sharp)$. Corollary 9.51.12 shows that $\tau(F^\sharp) = 1$ and that M holds.
 
 Status: a result of this project from the round 29 research notes, checked by the referee report on them, for Theorem 9.39.21, which the example applies. The example itself is new in this section. Its claims follow from that theorem and from the arithmetic above, and no referee has checked it.
 
@@ -559,7 +559,7 @@ The base of Example 9.39.22 is not covered by Section 9.33, whose exponents incr
 3. It does not answer (MS1). Theorem 9.39.15 and Corollary 9.39.16 are conditional on M at a level or on a positive answer to (MS1).
 4. It does not settle Case B, so it does not prove Corollary 9.33.54 for $p \ge 3$. Section 9.41 does both (Theorem 9.41.4 and Corollary 9.41.5).
 5. It does not decide the cell of $F^\flat$ in regime (A), and it does not answer Question 9.8.26.
-6. It does not treat the exceptional case (iii') or several recurring classes for bases of irrational breadth, and it does not prove M for the member of Example 9.39.22. Section 9.41 treats the case (iii') (Theorem 9.41.16).
+6. It does not treat the exceptional case (iii') or several recurring classes for bases of irrational breadth, and it does not prove M for the member of Example 9.39.22. Corollary 9.51.12 proves M and $\tau = 1$ for it. Section 9.41 treats the case (iii') (Theorem 9.41.16).
 
 ### The next step
 
