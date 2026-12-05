@@ -119,7 +119,7 @@ So Kuhlmann's classification has content only below the perfect level, over $U^r
 2. $\operatorname{dist}(\eta, L) = d$, and the supremum is not attained;
 3. $L(\eta)/L$ is an immediate purely inseparable extension of degree $p$.
 
-Status: a result of this project. It comes from the round 19 research notes, and the referee report on them checked it. The construction is that of the proof of [Kuh10b, Proposition 4.2], made explicit. The proof in this section has not had an outside reading.
+Status: a result of this project. It comes from the round 19 research notes, and the referee report on them checked it. The construction is that of the proof of [Kuh10b, Proposition 4.2], made explicit. The proof in this section has not had an outside reading. Parts 1 and 2 do not use the splitting hypothesis, and Lemma 9.76.7 proves part 3 without it.
 
 This statement is not in Lean.
 
