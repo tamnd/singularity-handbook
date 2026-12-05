@@ -550,13 +550,15 @@ This statement is not in Lean.
 
 By Proposition 9.25.36, FIN is constant along the chain of Proposition 9.19.11, under Corollary 9.19.6 and under a change of generator. So no result of the handbook gives two data as in Lemma 9.25.37. Such a pair needs a datum where FIN fails, and none is known.
 
-**Proposition 9.25.38 (the known way to make FIN fail destroys AFG_2).** Let $u$, $U = k(x, u)$ and $t$ be as in Proposition 9.16.24, part 3, so that (IT') holds for $N(U)$ and $F' = k(x, u, t) \subseteq \operatorname{cl}(u)$. Then the derivation $d/dt$ of $F'$ over $U$ is not continuous. So both derivations are not continuous for $F'$, in either order of $(u, t)$. More generally, let $F'' = k(x, u, t)$ be data of Target T5 with $t \in \operatorname{cl}(U)$. Then $d/dt$ over $U$ is not continuous.
+**Proposition 9.25.38 (the known way to make FIN fail destroys AFG_2).** Let $u$, $U = k(x, u)$ and $t$ be as in Proposition 9.16.24, part 3, so that (IT') holds for $N(U)$ and $F' = k(x, u, t) \subseteq \operatorname{cl}(u)$. Then the derivation $d/dt$ of $F'$ over $U$ is not continuous. So $F'$ does not satisfy AFG_2, in either order of $(u, t)$. More generally, let $F'' = k(x, u, t)$, where $t$ is transcendental over $U = k(x, u)$. If $t$ lies in the closure in $\mathbb{M}$ of the set of elements of $\widehat{F''}$ that are separable algebraic over $L_u$, in particular if $t \in L_u$, then $d/dt$ over $U$ is not continuous.
 
-Status: a result of this project. It comes from the research notes on AFG_2, and the referee report on them checked it. The proof in this section has not had an outside reading.
+Status: a result of this project. It comes from the research notes on AFG_2, and the referee report on them checked it. The general claim and the second sentence were corrected after the referee report on the o1w research notes: the earlier general claim, with the hypothesis $t \in \operatorname{cl}(U)$, was false (Example 9.55.1), and the earlier second sentence said that both derivations are not continuous, which has no proof. The proof in this section has not had an outside reading.
 
 This statement is not in Lean.
 
-*Proof.* The first claim is part of Proposition 9.16.24, part 3. For the general claim, suppose that $D = d/dt$ is continuous on $F''$. Then it is bounded (Lemma 9.11.2, part 1), and it extends to a continuous derivation of $\widehat{F''}$ (Lemma 9.11.2, part 2). It vanishes on $U$, hence by continuity on the closure of $U$ in $\widehat{F''}$, which contains $t$. But $D(t) = 1$. $\square$
+*Proof.* The first claim is part of Proposition 9.16.24, part 3. One discontinuous derivation is enough to make AFG_2 fail (Definition 9.25.32). For the general claim, suppose that $D = d/dt$ is continuous on $F''$. Then it is bounded (Lemma 9.11.2, part 1), and it extends to a continuous derivation $D$ of $\widehat{F''}$ (Lemma 9.11.2, part 2). It vanishes on $U$, hence by continuity on the closure $L_u$ of $U$ in $\widehat{F''}$. Let $s \in \widehat{F''}$ be separable algebraic over $L_u$, with minimal polynomial $P$ over $L_u$. Then $0 = D(P(s)) = P'(s)D(s)$ and $P'(s) \ne 0$, so $D(s) = 0$. By continuity $D$ vanishes on the closure of these elements, which contains $t$. But $D(t) = 1$. The first claim is also a case of the general claim, because $S_{L_u}$ is dense in $\widehat{F'}$ (Proposition 9.16.24, part 3). $\square$
+
+The hypothesis $t \in \operatorname{cl}(U)$ is not enough. For the data of Example 9.34.7, $t_2$ is algebraic over $L_{t_1}$, so $t_2 \in \operatorname{cl}(t_1)$, and $\partial_2$ is continuous, because $t_2 \notin \hat F^p(x, t_1)$ (Proposition 9.8.21, part 2, Proposition 9.8.22, part 1, and Lemma 9.11.11, part 1; Example 9.55.1).
 
 So a datum where (I) fails must come from a new mechanism. Its element $t_1$ has $\operatorname{dist}(t_1, S_L) \le C$, by Lemma 9.11.12, part 2, and Proposition 9.16.10, part 1, while the construction of Proposition 9.5.11 pushes $t$ into $\operatorname{cl}(u)$ through Krasner approximants with $\nu(t - a_n) \to \infty$.
 
@@ -598,7 +600,7 @@ Status: a remark. The referee report on the research notes on AFG_2 asked for th
 
 Status: open.
 
-By Proposition 9.16.24, part 1, a positive answer for $u$ needs (IT') for $h(U)$. The hypothesis $\operatorname{dist}(u, K_0) < \infty$ of that proposition holds by property 4, as the proof of Theorem 9.25.42 shows. By Proposition 9.25.38, such an element $t$ is not in $\operatorname{cl}(U)$.
+By Proposition 9.16.24, part 1, a positive answer for $u$ needs (IT') for $h(U)$. The hypothesis $\operatorname{dist}(u, K_0) < \infty$ of that proposition holds by property 4, as the proof of Theorem 9.25.42 shows. By Proposition 9.25.38, such an element $t$ is not in the closure of the elements of the completion of $U(t)$ that are separable algebraic over $L_u$; in particular $t \notin L_u$.
 
 **Theorem 9.25.42 (the reduction of (I)).**
 
