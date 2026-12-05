@@ -181,7 +181,7 @@ Configuration (R\*). A pair $(u, v)$ is in *configuration (R\*)* if $u \in F$, $
 3. If M($F$) holds for each pair $(F, x) \in (\mathrm O)_G$, then (N1) and (N2) hold. Conversely, (N1) and (N2) give M($F$) for each pair of $(\mathrm O)_G$ of kind (K1).
 4. Each pair of $(\mathrm O)_G$ has exactly one of the kinds (K1) to (K4).
    - On kind (K2), let $t'$ be a henselian presentation with M that is not bi-closed, numbered so that $t'_1 \notin \operatorname{cl}(t'_2)$. Let $s \in F$ be the element of Proposition 9.60.13, part 1. Then $(K_0(s), t'_2)$ is a gap of Type I at $s$, $t'_2 \notin F$, and $(s, t'_2)$ is in configuration (R\*).
-   - On kind (K3), no bi-closed henselian presentation is a henselian good pair.
+   - On kind (K3), no bi-closed henselian presentation is a henselian good pair. In fact on kind (K3), $F^h$ has no henselian good pair at all (Theorem 9.74.8, part 1).
 
 Status: a result of this project from the gap1 research notes, checked by the referee report on them.
 
@@ -195,7 +195,7 @@ This statement is not in Lean.
 
 (4) The kinds are exclusive by their order, and (K4) collects the pairs that fit no earlier kind. Let the pair have kind (K2). By Lemma 9.66.4, part 1, and Lemma 9.60.1, $t'_1 \in \operatorname{cl}(t'_2)$ or $t'_2 \in \operatorname{cl}(t'_1)$, and not both. So we can number $t'$ so that $t'_1 \notin \operatorname{cl}(t'_2)$. Proposition 9.60.13, part 1, gives $s \in F$ with $h(K_0(s, t'_2)) = F^h$, M($K_0(s, t'_2)$) and $s \notin \operatorname{cl}(t'_2)$. Proposition 9.66.5 with $\eta = t'_2$ gives the gap of Type I. If $t'_2 \in F$, then $s, t'_2 \in F$ and $F \subseteq h(K_0(s, t'_2))$, so the pair has kind (K1). So $t'_2 \notin F$. Since $s \notin \operatorname{cl}(t'_2)$, (R5) gives $\operatorname{dist}(s, K_0(t'_2)^{ac}) < \infty$. So $(s, t'_2)$ is in configuration (R\*). Let now $t'$ be a bi-closed henselian good pair. Then $t'_2 \in \operatorname{cl}(t'_1)$, so $t'_2 \in L_{t'_1}$ by Lemma 9.66.3, and (H) gives $F \subseteq h(K_0(t'_1, t'_2)) \subseteq L_{t'_1}$. Then (C) holds at $t'_1$, which is excluded on $(\mathrm O)_G$. $\square$
 
-So on kind (K1) the problem is the class (O) of the data of T5-R with $\tau = 1$. On kind (K2) it is configuration (R\*). On kind (K3) it is a bi-closed presentation that is not good. On kind (K4) the handbook has no tool.
+So on kind (K1) the problem is the class (O) of the data of T5-R with $\tau = 1$. On kind (K2) it is configuration (R\*). On kind (K3) it is a bi-closed presentation that is not good, and so a failure of (TERM) on $\tau = 1$ (Theorem 9.74.8). On kind (K4) the problem is a failure of (HR-R) on $\tau = 1$ or a failure of (N1) or (N2) (Theorem 9.74.10).
 
 ### Part D. Pairs that fail condition 4
 
@@ -379,8 +379,8 @@ This statement is not in Lean.
 
 - (EX-O), which under (TERM) is equivalent to the statement that (O) has no field with $\tau = 1$ (Corollary 9.66.14 and the remark after it). (EX-O) implies (N1). The form (N1') of Theorem 9.46.5, part 4, and (N2) also stay open.
 - The exchange property at all pairs of elements of $F^h$ fails for some data of T5-R with $\tau = 1$. A construction with additive polynomials of growing degree gives such data (Theorem 9.71.8). Whether that field lies in (O) is open. So the exchange property is asked here only on the fields of (O).
-- The kinds (K2), (K3) and (K4) of $(\mathrm O)_G$: configuration (R\*), bi-closed presentations with M that are not good, and fields with no henselian presentation with M.
-- The analogue of Theorem 9.60.4, part 2, at $\tau = 1$: does every pair of $(\mathrm O)_G$ with a henselian presentation with M have kind (K1)?
+- Kind (K2), configuration (R\*): Question 9.74.6. Kinds (K3) and (K4) reduce to (TERM) and (SEP) on $\tau = 1$ and to (N1) and (N2) (Theorems 9.74.8 and 9.74.10).
+- The analogue of Theorem 9.60.4, part 2, at $\tau = 1$: does every pair of $(\mathrm O)_G$ with a henselian presentation with M have kind (K1)? Under (TERM) on all data of T5-R with $\tau = 1$, kind (K3) is empty, so this asks whether (K2) is empty (Section 9.74).
 - Whether (C), and so the class $(\mathrm O)_G$, depend on $x$ beyond Proposition 9.66.12, part 6. We expect, but do not prove, that $\tau_x(F)$ does not depend on $x$. The topological transcendence degree of Temkin [Te] suggests this.
 - Pure Type I (the text after Corollary 9.10.10, and Theorem 9.10.16, part 4): we do not know whether it occurs.
 - Whether the failure of the exchange property in Proposition 9.66.13 can occur on (O1-bi, cont).
@@ -396,7 +396,7 @@ This statement is not in Lean.
 ### What this section does not prove
 
 - It does not prove (EX-O), (N1) or (N2), and it does not decide whether (TERM) holds on the fields of (O) with $\tau = 1$.
-- It does not prove M on configuration (R) or (R\*), or on the kinds (K2) to (K4). It does not answer Question 3.59.15 at $\tau = 1$.
+- It does not prove M on configuration (R) or (R\*), or on the kinds (K2) to (K4) (Section 9.74 for (K3) and (K4)). It does not answer Question 3.59.15 at $\tau = 1$.
 - It does not show that the exchange property at all pairs of elements of $N_2$ fails on a field of (O).
 - It does not compare $(\mathrm O)_G$ for two bases $x$ with different closures $\hat K_0$.
 - It does not decide whether pure Type I occurs.
