@@ -86,7 +86,7 @@ This statement is not in Lean.
 
 **Corollary 7.1.5 (Target T3 is equivalent to the step by a $p$-th root).** Let $m \ge 1$. Then T3($m$) holds if and only if (UP$_m$) holds.
 
-Status: a claim with a written proof, from Theorem 7.1.3, Theorem 5.1.1 and Proposition 3.50.7, with their status. The direction from (UP$_m$) to T3($m$) depends on Theorem 7.4.19. The other direction depends on Theorem 5.1.1, the tame case, which is a claim of the project that no outside expert has read. For $m \ge 3$ both sides have a written proof in Theorem 7.14.1, a claim of this project that no outside expert has read.
+Status: a claim with a written proof, from Theorem 7.1.3, Theorem 5.1.1 and Proposition 3.50.7, with their status. The direction from (UP$_m$) to T3($m$) depends on Theorem 7.4.19, or, through Corollary 7.4.48, on Theorem 7.13.36, with no quoted input. The other direction depends on Theorem 5.1.1, the tame case, which is a claim of the project that no outside expert has read. For $m \ge 3$ both sides have a written proof in Theorem 7.14.1, a claim of this project that no outside expert has read.
 
 Lean: only the direction from (UP$_m$) to T3($m$), and only together with the other three named hypotheses of `Singularity.T3Assembly.T3Hypotheses p r` (on `main`, tamnd/singularity-lean#720). Lean proves all three with no named hypothesis (`Singularity.T3Main.t3Hypotheses_holds`, tamnd/singularity-lean#1065, and Section 7.14, "The four fields of the assembly"), and it proves (UP$_m$) too, so it proves T3($m$). The converse is not in Lean.
 
