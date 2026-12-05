@@ -136,7 +136,7 @@ This statement is not in Lean.
 2. Let $\tau(F) = 1$. If (TERM) and (SEP) hold for all data of T5-R with $\tau = 1$, then (HR-R) holds for $F$.
 3. If (TERM) and (SEP) hold for all data of T5-R, then (HR-R) holds for all data of T5-R. In particular (PURE) holds. So (PURE) is not needed as a hypothesis for (HR-R).
 
-Status: a result of this project from the research notes on Question 3.60.46 and the class (O2), checked by the referee report on them, with its repair: the hypothesis asks for (TERM) and (SEP) on all data of T5-R with $\tau = 1$, not only on $F$, because the proof applies them to new data. The result rests on Section 9.10 through Theorem 9.51.2, and Section 9.10 has had no outside reading. Part 3 uses Proposition 9.24.34, part 3, for $\tau = 2$. The proof has not had an outside reading.
+Status: a result of this project from the research notes on Question 3.60.46 and the class (O2), checked by the referee report on them, with its repair: the hypothesis asks for (TERM) and (SEP) on all data of T5-R with $\tau = 1$, not only on $F$, because the proof applies them to new data. The result rests on Section 9.10 through Theorem 9.51.2, and Section 9.10 has had no outside reading. Part 3 uses Proposition 9.24.34, part 3, for $\tau = 2$. The proof has not had an outside reading. The hypotheses of parts 2 and 3 are false: (TERM) fails at the field $F_{ex}$ of Section 9.71, which has $\tau = 1$ (Corollary 9.79.5). The proof applies (TERM) to new data, so a restriction of (TERM) to (O) does not save these parts (Remark 9.79.10).
 
 This statement is not in Lean.
 
@@ -153,7 +153,7 @@ Case B: both distances are finite. Then $(x, s_1, s_2)$ are data of T5-R with $\
 
 (3) By Proposition 9.8.6, $\tau(F) \in \{1, 2\}$. For $\tau(F) = 2$ the claim is Proposition 9.24.34, part 3. For $\tau(F) = 1$ it is part 2. (PURE) is the case of (HR-R) where $L/N_2$ is purely inseparable. $\square$
 
-By part 1, for $\tau(F) = 1$ only the fields of pure Type I need (TERM) and (SEP) for (HR-R). For the Lean plan this is a remark on paper, not a Lean statement. The statement `Singularity.T5Assembly.HenselianSkeleton` asks for the grading, (TERM) and (PURE). Theorem 9.51.5 shows that on paper (TERM) and (SEP) suffice, so that (PURE) is redundant once (SEP) is available. The Lean statements of (TERM) and (HR-R) already quantify over all data, and the Lean data do not record $\tau$ (Remark 9.24.35). A Lean proof of Theorem 9.51.5 would need Theorem 9.51.2, hence Section 9.10, Theorem 4.1.2 and Theorem 3.57.5. None of this is in Lean, and we make no claim about the Lean skeleton.
+By part 1, for $\tau(F) = 1$ only the fields of pure Type I need (TERM) and (SEP) for (HR-R). Since (TERM) is false on $\tau = 1$ (Corollary 9.79.5), (HR-R) on these fields has no reduction to an open statement here. For the Lean plan this is a remark on paper, not a Lean statement. The statement `Singularity.T5Assembly.HenselianSkeleton` asks for the grading, (TERM) and (PURE). Theorem 9.51.5 shows that on paper (TERM) and (SEP) suffice, so that (PURE) is redundant once (SEP) is available. The Lean statements of (TERM) and (HR-R) already quantify over all data, and the Lean data do not record $\tau$ (Remark 9.24.35). A Lean proof of Theorem 9.51.5 would need Theorem 9.51.2, hence Section 9.10, Theorem 4.1.2 and Theorem 3.57.5. None of this is in Lean, and we make no claim about the Lean skeleton.
 
 ### Part D. The flat field of a generalized Hahn datum
 

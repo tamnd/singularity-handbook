@@ -269,7 +269,7 @@ We say that one of these statements holds for $F$ if it holds for the given data
 
 Status: definitions of the Lean plan of Target T5 (boxes A4 and H8 of the plan, tamnd/singularity-lean#678), and of this section for (SEP).
 
-Lean: (TERM) is `Singularity.T5Assembly.AlgebraicTypeTermination`, (PURE) is `Singularity.T5Assembly.PurelyInseparableSecondLevel`, (HR-R) is `Singularity.T5Assembly.HenselianRationalSecondLevel`, and (SLE$_w$) is `Singularity.T5Assembly.SecondLevelExchange`. The Lean statements work inside an algebraic closure $\Omega$ of $F$. The Lean plan also has `Singularity.T5Assembly.HenselianSkeleton`, which is the implication from the grading, (TERM) and (PURE) to (HR-R). It is open.
+Lean: (TERM) is `Singularity.T5Assembly.AlgebraicTypeTermination`, (PURE) is `Singularity.T5Assembly.PurelyInseparableSecondLevel`, (HR-R) is `Singularity.T5Assembly.HenselianRationalSecondLevel`, and (SLE$_w$) is `Singularity.T5Assembly.SecondLevelExchange`. The Lean statements work inside an algebraic closure $\Omega$ of $F$. The Lean plan also has `Singularity.T5Assembly.HenselianSkeleton`, which is the implication from the grading, (TERM) and (PURE) to (HR-R). Section 9.79 shows on paper that (TERM) and (SLE$_w$) are false for every prime $p$, at the field $F_{ex}$ of Section 9.71 (Corollaries 9.79.5 and 9.79.6). So `AlgebraicTypeTermination` and `SecondLevelExchange` are false, and `HenselianSkeleton` holds only because its premise is false (Remark 9.79.7). The forms on $\tau = 2$ stay open (Definition 9.79.8).
 
 The pair of (TERM) lies in $N_2$, not in $F$. The hypothesis of (TERM) is the algebraic type over $N_1$. The hypothesis of (SLE$_w$) is the algebraic type over $E$. Proposition 9.24.18, part 1, shows that they agree.
 
@@ -279,7 +279,7 @@ The pair of (TERM) lies in $N_2$, not in $F$. The hypothesis of (TERM) is the al
 
 1. The type of $t_2$ over $N_1$ is algebraic if and only if the type of $t_2$ over $E$ is algebraic. So the hypothesis of (TERM) says: $F$ lies in cell 3 or in cell 4.
 2. If $F$ lies in cell 3, the conclusion of (TERM) holds, with a good pair $(u, v)$ in $F$ that generates $F$.
-3. So (TERM) is equivalent to: for each datum of T5-R in cell 4, $N_2$ has a henselian good pair. In particular (TERM) holds if no datum of T5-R lies in cell 4. We know no datum in cell 4 (Section 9.1, the list of what the chapter does not prove).
+3. So (TERM) is equivalent to: for each datum of T5-R in cell 4, $N_2$ has a henselian good pair. In particular (TERM) holds if no datum of T5-R lies in cell 4. The field $F_{ex}$ of Section 9.71 is a datum in cell 4 whose $N_2$ has no henselian good pair, so (TERM) is false (Corollary 9.79.5).
 4. The conclusion of (TERM) depends only on $(k, x, N_2)$, so only on $(k, x, F^h)$. It does not see the choice of $(t_1, t_2)$, and it does not see the subfield $F$ of $N_2$.
 
 Status: a result of this project, elementary. The proof in this section has not had an outside reading.
@@ -342,7 +342,7 @@ This sharpens the remark after Lemma 9.6.5 in one point. That remark says that t
 4. Under FIN at $U$, and relative to Theorem 4.1.2: let $F$ lie in (O2), and let $F_V$ be the field of Proposition 9.19.3. There is no pair $(u, v)$ with $u \in F_V$, $v \in F^h$, $v$ transcendental and good over $k(x, u)$ and $F^h = h(k(x, u, v))$. This strengthens Proposition 9.19.3, part 4, which says that there is no good pair inside $F_V$.
 5. The first case of Corollary 9.19.4 is the case $u = t_1$ of Proposition 9.24.21, part 3.
 
-Status: a result of this project. Part 4 is relative to Theorem 4.1.2, through Lemma 9.18.10 and Proposition 9.19.3. The proof in this section has not had an outside reading.
+Status: a result of this project. Part 4 is relative to Theorem 4.1.2, through Lemma 9.18.10 and Proposition 9.19.3. The proof in this section has not had an outside reading. The hypothesis "(TERM) holds" of part 1 is false (Corollary 9.79.5), so part 1 gives nothing. Its content on $\tau = 2$ is Corollary 9.60.7, part 3.
 
 This statement is not in Lean.
 
@@ -582,7 +582,7 @@ This statement is not in Lean.
 
 Why this question. Proposition 9.24.9, part 4, makes the loss as small as we like by a choice of the center. One might hope to use this to get the exact bound that Case 2 of Theorem 4.4.4 needs at the second level, the obstruction (O3) of Question 9.6.18. But the representative $f^0$ depends on the center, so the limit gives a family $f^0_b$ with distances at least $-(q - 1)\kappa_b$, and not one representative with the exact bound. Question 9.24.36 is what is left.
 
-What is open. Target T5-HR with $\lambda_2 < \infty$ is not proved. Its separable core on cell 2, (SEP), is open. The route through the dominant index at the second level (Question 9.6.11) and the obstructions (O0) to (O4) of Question 9.6.18 does not work as stated: Question 9.6.11 has a negative answer (Corollary 9.28.25), (O0) is resolved by Corollary 9.26.20, (O1) has a negative answer (Theorem 9.47.7), and the conclusion that (O2) to (O4) aim at is false (Corollary 9.47.9). For one step, (SEP) now needs the form (b) of Theorem 9.28.27 (the Lean statement `Singularity.T5FrobeniusReduction.GeneratorStepSecondLevel`), for which Question 9.47.11 is one route, and it needs the tame descent. The grading of Part A removes the size of the loss as an obstruction, but it does not restore class separation. The termination (TERM) is open exactly on cell 4, and no field of cell 4 is known. The bridge from (TERM) to M is Question 3.59.15 only when $\tau = 1$. When $\tau = 2$ no bridge is needed (Theorem 9.60.4 and Corollary 9.60.7). Whether the grading at the second level implies FIN is open. (PURE) is open beyond the steps of the form (a) of Proposition 9.24.28, and the general part of Question 3.60.42 is its first open case. The first case of Question 3.60.42 is decided by Theorems 9.32.12 and 9.32.13. For $\tau = 1$ the reductions need the cells with an infinite distance (Question 3.60.46). Corollary 9.51.3 and Theorem 9.51.2 treat these cells, and Theorem 9.51.5 shows that (TERM) and (SEP) suffice for $\tau = 1$ too.
+What is open. Target T5-HR with $\lambda_2 < \infty$ is not proved. Its separable core on cell 2, (SEP), is open. The route through the dominant index at the second level (Question 9.6.11) and the obstructions (O0) to (O4) of Question 9.6.18 does not work as stated: Question 9.6.11 has a negative answer (Corollary 9.28.25), (O0) is resolved by Corollary 9.26.20, (O1) has a negative answer (Theorem 9.47.7), and the conclusion that (O2) to (O4) aim at is false (Corollary 9.47.9). For one step, (SEP) now needs the form (b) of Theorem 9.28.27 (the Lean statement `Singularity.T5FrobeniusReduction.GeneratorStepSecondLevel`), for which Question 9.47.11 is one route, and it needs the tame descent. The grading of Part A removes the size of the loss as an obstruction, but it does not restore class separation. The termination (TERM) is a statement on cell 4. Section 9.79 found a field of cell 4 with $\tau = 1$ on which (TERM) fails (Corollary 9.79.5), and (TERM) on cell 4 with $\tau = 2$ is open. The bridge from (TERM) to M is Question 3.59.15 only when $\tau = 1$. When $\tau = 2$ no bridge is needed (Theorem 9.60.4 and Corollary 9.60.7). Whether the grading at the second level implies FIN is open. (PURE) is open beyond the steps of the form (a) of Proposition 9.24.28, and the general part of Question 3.60.42 is its first open case. The first case of Question 3.60.42 is decided by Theorems 9.32.12 and 9.32.13. For $\tau = 1$ the reductions need the cells with an infinite distance (Question 3.60.46). Corollary 9.51.3 and Theorem 9.51.2 treat these cells, and Theorem 9.51.5 shows that (TERM) and (SEP) suffice for $\tau = 1$ too.
 
 ### Exercises
 
@@ -595,7 +595,7 @@ What is open. Target T5-HR with $\lambda_2 < \infty$ is not proved. Its separabl
 
 ### What this section does not prove
 
-- It does not prove (SEP), (TERM), (PURE) or (HR-R). Target T5-HR is open.
+- It does not prove (SEP), (TERM), (PURE) or (HR-R). Target T5-HR is open. (TERM) is false on the data with $\tau = 1$ (Corollary 9.79.5).
 - It does not decide whether the grading at the second level, that is $[\hat F : \hat F^p] = p^{m+2}$, implies FIN at $U$ or at $E$.
 - It does not decide whether FIN implies (TERM) on (O2) (Remark 9.24.25). The converse holds with an empty hypothesis (Corollary 9.60.7).
 - It does not give a field of cell 4, of (O2) or of (O1-K).
@@ -612,7 +612,7 @@ Third, Question 3.59.15. It is the bridge from (TERM) to M (Corollary 9.24.22) w
 
 Section 9.71 limits what (TERM) gives for $\tau = 1$ through an exchange property. (TERM) on the fields of (O) with $\tau = 1$ together with the exchange property (EX-O) shows that (O) has no field with $\tau = 1$ (Corollary 9.66.14). Under (TERM), (EX-O) is equivalent to this statement (Proposition 9.71.2, part 4). Exchange for all data of T5-R with $\tau = 1$ is false (Theorem 9.71.8).
 
-Last, (TERM) on cell 4, and only when a field of cell 4 is found, for example from Question 9.21.28. No field of cell 4 is known, so there is nothing to test, and by Proposition 9.24.24, part 5, the exclusion methods for (O2) cannot see the difference.
+Last, (TERM) on cell 4. Section 9.79 found a field of cell 4, the field $F_{ex}$ of Section 9.71 with $\tau = 1$, and (TERM) fails on it (Corollary 9.79.5). (TERM) on cell 4 with $\tau = 2$ stays open, and by Proposition 9.24.24, part 5, the exclusion methods for (O2) cannot see the difference.
 
 ### Status
 

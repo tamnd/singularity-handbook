@@ -16,7 +16,7 @@ The main tool is simple. Let $t' = (t'_1, t'_2)$ be a henselian presentation of 
 - On kind (K3), $F^h$ has no henselian good pair at all, and (TERM) on all data of T5-R with $\tau = 1$ makes kind (K3) empty (Theorem 9.74.8). One step of the proof uses the generalized Lüroth theorem of Igusa (Theorem 9.74.2).
 - Kind (K4) needs a failure of (HR-R) on $\tau = 1$, or a field of (O) with $\tau = 1$ on which M fails, that is, a failure of (N1) or (N2) (Theorem 9.74.10).
 
-Corollary 9.74.11 collects the results. M on $(\mathrm O)_G$ follows from (N1), (N2), (TERM) and (SEP) on $\tau = 1$, and the statement that kind (K2) is empty (Question 9.77.12). It also follows from Question 3.59.15 on $\tau = 1$, (TERM) on the fields of (O) with $\tau = 1$, and (HR-R) on $\tau = 1$. Proposition 9.74.12 shows that no known datum gives a pair of kind (K2), (K3) or (K4).
+Corollary 9.74.11 collects the results. M on $(\mathrm O)_G$ follows from (N1), (N2), (TERM) and (SEP) on $\tau = 1$, and the statement that kind (K2) is empty (Question 9.77.12). It also follows from Question 3.59.15 on $\tau = 1$, (TERM) on the fields of (O) with $\tau = 1$, and (HR-R) on $\tau = 1$. Proposition 9.74.12 shows that no known datum gives a pair of kind (K2), (K3) or (K4). Section 9.79 shows that (TERM)$_{\tau=1}$ is false (Corollary 9.79.5). So the first of these routes gives nothing, and the second uses (TERM) only on (O).
 
 The section has six parts. Part A shows that each henselian presentation of a field of $(\mathrm O)_G$ is a field of the data of T5-R without (C). Part B treats kind (K2), Part C kind (K3) and Part D kind (K4). Part E states what M on $(\mathrm O)_G$ needs. Part F tests the known examples.
 
@@ -163,7 +163,7 @@ On kind (K3) every presentation with M is bi-closed. We show that $F^h$ then has
    - no step uses (EX-O).
 5. M($FK'$) holds, and M($F$) holds if and only if Question 3.59.15 has a positive answer for $F \subseteq FK' = F(t'_1, t'_2)$. On kind (K3), M($F$) fails (Corollary 9.77.3), so both sides are false.
 
-Status: a result of this project from the gapk research notes, checked by the referee report on them, with its repairs R6 and R7, relative to the generalized Lüroth theorem [Ig51] in part 3 (b). Part 5 is Proposition 9.60.13, part 3.
+Status: a result of this project from the gapk research notes, checked by the referee report on them, with its repairs R6 and R7, relative to the generalized Lüroth theorem [Ig51] in part 3 (b). Part 5 is Proposition 9.60.13, part 3. The first item of part 4 has a false hypothesis: (TERM)$_{\tau=1}$ fails (Corollary 9.79.5). The second item is not affected.
 
 This statement is not in Lean.
 
@@ -217,7 +217,7 @@ On kind (K4) no presentation has M. We use the T5 field $K$ of Theorem 11.31.12 
    - kinds (K3) and (K4) are empty if (TERM)$_{\tau=1}$ and (SEP)$_{\tau=1}$ hold;
    - if (TERM)$_{\tau=1}$ and (SEP)$_{\tau=1}$ hold, then each pair of $(\mathrm O)_G$ has kind (K1) or (K2). Also $F^h$ has a henselian good pair $(u, v)$, $u \notin F$, and the pair $(s, u)$ of Corollary 9.66.11, part 2, is in configuration (R).
 
-Status: a result of this project from the gapk research notes, checked by the referee report on them, with its repair R2 in part 5. Part 2 does not say that (TERM) or (SEP) fails at $K$ itself, because the proof of Theorem 9.51.5 applies them to new data.
+Status: a result of this project from the gapk research notes, checked by the referee report on them, with its repair R2 in part 5. Part 2 does not say that (TERM) or (SEP) fails at $K$ itself, because the proof of Theorem 9.51.5 applies them to new data. (TERM)$_{\tau=1}$ is false (Corollary 9.79.5). So the disjunction in part 2 is true for a trivial reason, and the second and third items of part 5 have a false hypothesis. Part 4 is not affected.
 
 This statement is not in Lean.
 
@@ -253,7 +253,7 @@ We collect the results. The statements (N1), (N2), (TERM)$_{\tau=1}$ and (SEP)$_
    - kind (K4a): it is empty under (HR-R)$_{\tau=1}$, so under (TERM)$_{\tau=1}$ and (SEP)$_{\tau=1}$ (Theorem 9.74.10, part 2);
    - kind (K4b): it is empty under (N1) and (N2), and under (TERM)$_{(\mathrm O),\tau=1}$ (Theorem 9.74.10, parts 3 and 4).
 
-Status: a result of this project from the gapk research notes, checked by the referee report on them, with its repairs R9 and R10. Part 3 is the sharper form of repair R10. Part 2 is Proposition 9.66.7, part 3. By Corollary 9.77.3, part 3, the last hypothesis of part 1 is equivalent to the statement that kind (K2) is empty.
+Status: a result of this project from the gapk research notes, checked by the referee report on them, with its repairs R9 and R10. Part 3 is the sharper form of repair R10. Part 2 is Proposition 9.66.7, part 3. By Corollary 9.77.3, part 3, the last hypothesis of part 1 is equivalent to the statement that kind (K2) is empty. (TERM)$_{\tau=1}$ is false (Corollary 9.79.5). So part 1, the second sentence of part 3, and the items of part 4 on (TERM)$_{\tau=1}$ give nothing. The first sentence of part 3 and the item on (TERM)$_{(\mathrm O),\tau=1}$ stay open.
 
 This statement is not in Lean.
 
@@ -274,7 +274,7 @@ The field $F(t'_1, t'_2)$ lies in $F^h = h(K_0(t'_1, t'_2))$, and it is finite o
 
 The exchange property enters only through (N1). By Corollary 9.66.14, (EX-O) implies (N1), and (EX-O) with (TERM)$_{(\mathrm O),\tau=1}$ implies that (O) has no field with $\tau = 1$, so that (N1) and (N2) hold with no instance. Under (TERM)$_{(\mathrm O),\tau=1}$, (EX-O) is equivalent to the statement that (O) has no field with $\tau = 1$ (the remark after Corollary 9.66.14). So (EX-O) is a reformulation there, not a separate reduction. Then GAP$_m$ follows from (EX-O), (TERM)$_{\tau=1}$, (SEP)$_{\tau=1}$ and the statement that kind (K2) is empty.
 
-(TERM)$_{\tau=1}$ now carries more weight. Besides the class (O), it carries kind (K3), and with (SEP)$_{\tau=1}$ it carries kind (K4a). Section 9.59 gives a route to (TERM) through an element $s_1 \in N_2$ with the conditions of Theorem 9.59.22 (see Question 9.59.28) and the hypothesis (DEG-p). On a field $F$ of (O) with $\tau = 1$, a success of this route at $F$ gives a henselian good pair of $F^h$. By Proposition 9.66.13, after the swap of Theorem 9.11.10, part 5, such a pair breaks the exchange property inside $F^h$, so (EX-O) fails at $F$. So the route can reach a field of (O) with $\tau = 1$ only where the exchange property fails at that field. Outside (O) this gives no obstruction. There (TERM)$_{\tau=1}$ is also needed: in case (b) of Theorem 9.74.8, and at the T5 field of Theorem 9.74.10, part 2, through Theorem 9.51.5.
+(TERM)$_{\tau=1}$ now carries more weight. Section 9.79 shows that it is false, at the field $F_{ex}$ of Section 9.71 (Corollary 9.79.5). The rest of this paragraph explains the role it would have had. Besides the class (O), it carries kind (K3), and with (SEP)$_{\tau=1}$ it carries kind (K4a). Section 9.59 gives a route to (TERM) through an element $s_1 \in N_2$ with the conditions of Theorem 9.59.22 (see Question 9.59.28) and the hypothesis (DEG-p). On a field $F$ of (O) with $\tau = 1$, a success of this route at $F$ gives a henselian good pair of $F^h$. By Proposition 9.66.13, after the swap of Theorem 9.11.10, part 5, such a pair breaks the exchange property inside $F^h$, so (EX-O) fails at $F$. So the route can reach a field of (O) with $\tau = 1$ only where the exchange property fails at that field. Outside (O) this gives no obstruction. There (TERM)$_{\tau=1}$ is also needed: in case (b) of Theorem 9.74.8, and at the T5 field of Theorem 9.74.10, part 2, through Theorem 9.51.5.
 
 ### Part F. Tests on known examples
 
@@ -308,7 +308,7 @@ So the constructions of Sections 9.61 and 9.64 cannot produce a member of kinds 
 - on kind (K4b), (N1) or (N2) already fails (Theorem 9.74.10, part 3);
 - on kind (K4a), (HR-R) fails at the T5 field of $F'$ (Theorem 9.74.10, part 2).
 
-**Remark 9.74.13 (a search direction for kind (K2)).** This remark is a heuristic. It proves nothing. To find a pair of kind (K2), take a field $F$ of unknown status in (O) whose data are not bi-closed, for example the field of Theorem 9.71.8 if it lies in cell 4 and has no datum of Theorem 9.4.6. Then look for a defect extension $F' \subseteq F^{\mathrm{sep}}$ with $F' \not\subseteq F^h$ such that $F'$ has no datum of Theorem 9.4.6. The first step would be a henselian good pair of $F^h$, from (TERM). The absence of a datum is automatic for a non-(K1) extension (Proposition 9.77.5); the obstacle is to make $F'$ non-(K1). So this is only a direction.
+**Remark 9.74.13 (a search direction for kind (K2)).** This remark is a heuristic. It proves nothing. To find a pair of kind (K2), take a field $F$ of unknown status in (O) whose data are not bi-closed, for example the field of Theorem 9.71.8, which lies in cell 4 (Corollary 9.79.3), if it has no datum of Theorem 9.4.6. Then look for a defect extension $F' \subseteq F^{\mathrm{sep}}$ with $F' \not\subseteq F^h$ such that $F'$ has no datum of Theorem 9.4.6. The first step would be a henselian good pair of $F^h$, from (TERM). For the field of Theorem 9.71.8 no such pair exists (Theorem 9.79.2). The absence of a datum is automatic for a non-(K1) extension (Proposition 9.77.5); the obstacle is to make $F'$ non-(K1). So this is only a direction.
 
 Status: a heuristic of this project from the gapk research notes, labelled as a heuristic by the referee report on them.
 
@@ -319,7 +319,7 @@ This statement is not in Lean.
 - Whether kind (K2) is empty (Question 9.77.12). Question 9.74.6, the descent on kind (K2), has a negative answer at each instance (Corollary 9.77.3), and instances exist exactly when kind (K2) is not empty.
 - Case (b) of Theorem 9.74.8: whether a pair of kind (K3) can have a presentation whose field lies outside (O) (Remark 9.74.9).
 - Whether any of the kinds (K2), (K3) and (K4) is non-empty (Proposition 9.74.12).
-- (TERM)$_{\tau=1}$ and (SEP)$_{\tau=1}$. (SEP) is the separable statement on cell 2 of Definition 9.24.17, part 5.
+- (SEP)$_{\tau=1}$ and (TERM)$_{(\mathrm O),\tau=1}$. (SEP) is the separable statement on cell 2 of Definition 9.24.17, part 5. (TERM)$_{\tau=1}$ is false (Corollary 9.79.5).
 - (N1) and (N2), which carry kinds (K1) and (K4b).
 
 ### Exercises

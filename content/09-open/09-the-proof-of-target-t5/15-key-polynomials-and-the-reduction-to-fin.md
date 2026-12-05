@@ -430,7 +430,7 @@ So, relative to [KT18] and [Du], FIN at both $k(x, t_1)$ and $k(x, t_2)$ for eac
 2. Is $[S_L : L] < \infty$?
 3. Is there a field of cell 4 with $[A(U) : N(U)] = \infty$?
 
-Status: open.
+Status: part 3 has the answer yes: the field $F_{ex}$ of Section 9.71 lies in cell 4 and has $[A(U) : N(U)] = \infty$ (Theorem 9.71.9, part 3, and Proposition 9.79.13, part 3). Parts 1 and 2 are open in general.
 
 This statement is not in Lean.
 

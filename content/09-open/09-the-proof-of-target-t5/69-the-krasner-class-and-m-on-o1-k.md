@@ -377,7 +377,7 @@ On $F_{ex}$, (C) fails (Theorem 9.71.9, part 4), and this base gives the oblique
 
 1. It does not prove CP2, CP2', (N1-K) or (N2-K).
 2. It gives no field of (O1-K). In particular it does not decide M for $F_{ex}$.
-3. It gives no field of $\mathcal K_i$ in cell 4.
+3. It gives no field of $\mathcal K_i$ in cell 4. Section 9.79 gives one: $F_{ex}$ lies in $\mathcal K_i$ (Theorem 9.71.10 and Theorem 9.71.9, part 4) and in cell 4 (Corollary 9.79.3).
 4. It does not prove that the induction along the tower $F(r_n)$ is a dead route. The remark after Proposition 9.69.5 is a heuristic.
 5. No statement of this section is in Lean.
 
