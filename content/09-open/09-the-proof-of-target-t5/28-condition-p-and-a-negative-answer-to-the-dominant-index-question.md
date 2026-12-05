@@ -467,7 +467,7 @@ So in Setting H the widened question for one step is the question whether $[g]_{
 
 Status: a result of this project, with cited input Theorem 4.4.4 for item 2 and Lemma 3.54.10 for item 3. A second reader of the project checked the proof and found no error. No outside expert has read it.
 
-This statement is not in Lean.
+Lean: the implication (a) $\Rightarrow$ (b) is `Singularity.T5FrobeniusReduction.isHenselizationIn_sup_of_isHenselizationIn` (tamnd/singularity-lean#967): if $N$ is a henselization of $k(S, u, z)$, $\wp(\theta') = u$ and $\theta' - \theta \in N$, then $N(\theta)$ is a henselization of $k(S, \theta', z)$. The implication (b) $\Rightarrow$ (a), the equivalence with (c), and items 1 to 3 are not in Lean.
 
 *Proof.* Each henselian field that contains a field $E$ contains $h(E)$ (Lemma 3.52.1, part 1).
 
