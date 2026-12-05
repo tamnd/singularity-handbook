@@ -395,7 +395,7 @@ This statement is not in Lean.
 
 *Proof.* The field $L_\eta(u)$ is finite over $L_\eta$, so it is complete. It contains $K_0(u)$, so it contains $L_u$, and it contains $\eta$. So it contains $L_u(\eta) = \hat F$, and $F$ is algebraic over $L_\eta$. By Proposition 9.8.21 with $\eta$ in place of $u$, $F$ is separable over $L_\eta$, because $\eta \notin \hat F^p(x)$. The element $\eta \in F^h$ is transcendental over $K_0$ and has a finite distance to $K_0$. So criterion (F) holds at $\eta$, and Theorem 9.5.16 gives M($F$). $\square$
 
-We do not know whether the inseparable case occurs at all in T5-R. A henselian field of rank one can have elements in its completion that are inseparable over it (Example 9.5.25), so general principles do not exclude it.
+The inseparable case occurs in T5-R. Take a datum of Hahn type with one recurring class, for example $Y = \sum_nu^{-\lambda^{2n}}$ with $p = 2$, and $z = Z + x$ with $Z^2 = u_1Y$ and $x \in u_1k[[u_1]]$ transcendental over $K_0(Y, Z)$. Then $F$ is inseparable over $L_{t_1}$ and separable over $L_{t_2}$ (Proposition 9.34.6 and Example 9.34.7). Corollary 9.10.10, parts 3 and 4, closes every instance of this case. General principles do not exclude it either: a henselian field of rank one can have elements in its completion that are inseparable over it (Example 9.5.25).
 
 **Question 9.8.24 (exchange over the completion).** Let $u, \eta \in F^h$ be transcendental over $K_0$ with finite distances to $K_0$, and let $\eta$ be algebraic over $L_u$. Is $u$ algebraic over $L_\eta$?
 
@@ -442,7 +442,7 @@ If every field with $\tau = 2$ has a good pair of transcendental type, then cell
 - It does not prove T5-R in cell 4, and it does not decide whether any field with $\tau = 2$ lies in cell 4 (Question 9.8.26). It does not decide whether $F_*$ lies in cell 4 (Question 9.8.17); Section 9.18 shows that it lies in cell 3.
 - It does not prove M($F$) in the remaining case of Corollary 9.8.10, part 4: $\eta \in \operatorname{cl}(t_2)$, and $\eta$ transcendental or inseparable algebraic over $L_{t_2}$. This case has $\tau(F) = 1$.
 - For $\tau(F) = 1$ it does not treat the case where $F \subseteq \operatorname{cl}(t_i)$ and $t_{3-i}$ is transcendental over $L_{t_i}$.
-- It does not decide whether the inseparable case of Proposition 9.8.22 occurs, and it does not answer the exchange question (Question 9.8.24).
+- It does not decide whether the inseparable case of Proposition 9.8.22 occurs. Section 9.34 decides this by an example (Proposition 9.34.6). It does not answer the exchange question (Question 9.8.24). Corollary 9.10.10 answers it except when $\eta \in L_u(\eta)^p(x)$ (part 4 there), and that case stays open.
 - It does not give a general rule that passes M from two subfields to their compositum (Remark 9.8.12 and Question 9.7.9).
 - It does not prove criterion (F) again; that is Theorem 9.5.16.
 - It does not prove local uniformization in characteristic $p$ in dimension 4 or more, and it does not prove $\mathrm{Res}(p, 4)$.

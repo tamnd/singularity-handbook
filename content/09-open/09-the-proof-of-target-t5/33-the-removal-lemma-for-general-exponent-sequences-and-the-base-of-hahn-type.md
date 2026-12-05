@@ -904,8 +904,8 @@ This statement is not in Lean.
 
 - Every datum of Hahn type outside regime (A) for $B$ lies in cell 3 and has M (Corollary 9.33.53), whatever the classes of the $\delta_n$ are. Every datum of Hahn type gives data of T5-R outside cells 1 and 2 (Lemma 9.33.47).
 - Over the bases with (H0), (H2) and (SEP), for example every geometric sequence with (H0) and (H2), regime (A) is empty, so no datum lies in (O2) (Corollary 9.33.54).
-- Over the bases with one recurring class $\rho_0 \ne 0$, such as $\lambda^{2n}$, and over the bases with $R = \{0\}$ of finite $p$-depth, such as $2\lambda^n$, regime (A) for $B$ is not empty, with explicit members $z = \mu Z + x$ (Corollary 9.33.41, part 2, and Proposition 9.33.42). Whether the fields of these members lie in cell 4 is open (Remark 9.20.26). These are the only bases of this shape with known members of regime (A).
-- Over the bases with $R = \{0\}$ of infinite $p$-depth, the bases with $0 \in R$ and $|R| \ge 2$, and the bases without (SEP), regime (A) is open.
+- Over the bases with one recurring class $\rho_0 \ne 0$, such as $\lambda^{2n}$, and over the bases with $R = \{0\}$ of finite $p$-depth, such as $2\lambda^n$, regime (A) for $B$ is not empty, with explicit members $z = \mu Z + x$ (Corollary 9.33.41, part 2, and Proposition 9.33.42). These members have $\tau(F) = 1$ and M (Theorem 9.10.9 and Theorem 9.34.4). When $k$ has infinite transcendence degree over $\mathbb{F}_p$, regime (A) also has members with $\tau(F) = 2$, and they have M too (Theorem 9.34.8 and Corollary 9.34.11). Section 9.34 adds the bases with $R = \{0\}$ and the condition (NR), such as $(6 - 4\sqrt2)^n$, of infinite depth (Theorem 9.34.19 and Example 9.34.21), and Section 9.37 shows that (NR) holds for every base with $R = \{0\}$ (Corollary 9.37.17). Whether the fields of these members lie in cell 4 is open (Remark 9.20.26).
+- Over the bases with $0 \in R$ and $|R| \ge 2$, and the bases without (SEP), regime (A) is open. The bases with $R = \{0\}$ of infinite $p$-depth are decided: Theorem 9.34.19 treats them under the condition (NR), and Theorem 9.37.16 shows that (NR) always holds.
 
 For $p = 2$ the condition (H1') is (H0), so the bases that fail (H1') are the bases with $0 \in R$, and they need no separate entry. For $p \ge 3$ the base side is covered by Theorem 9.33.37 up to Case B and (T), and Part G is proved only for $p = 2$.
 
@@ -917,9 +917,9 @@ This statement is not in Lean.
 
 1. Case B (Remark 9.33.34): for $p \ge 3$, an immediate purely inseparable extension $L_\Delta(x)$ with $x^p$ of $Y$-degree at least $2$ and $x \notin H_\Delta$. This is the only gap in the algebraic maximality of $L$ for $p \ge 3$ under (H1'), (H2) and (SEP).
 2. The transcendence hypotheses (T) and (AI) for sequences other than $\lambda^n$, for example for E5 of Example 9.33.38.
-3. The bases with $0 \in R$ and $|R| \ge 2$ (Remark 9.33.35), the bases with $R = \{0\}$ of infinite $p$-depth (Proposition 9.33.42), and the sequences without (SEP).
+3. The bases with $0 \in R$ and $|R| \ge 2$ (Remark 9.33.35), and the sequences without (SEP). The bases with $R = \{0\}$ of infinite $p$-depth are decided by Theorem 9.34.19 and Corollary 9.37.17.
 4. The sequences that fail (H1'), such as E4, E6 and E7 of Example 9.33.38. For E6 the weight lemma itself fails (Example 9.33.4).
-5. The cell 4 question for the members of regime (A) over the bases with one recurring class and over the bases of Proposition 9.33.42: does the field of such a member lie in cell 4? Remark 9.20.26 describes what is expected, and the pairs $(t_1, t_2)$, $(t_2, t_1)$ and $(\zeta, t_2)$ are the first candidates for a good pair.
+5. The cell 4 question for the members of regime (A) over the bases with one recurring class and over the bases of Proposition 9.33.42: does the field of such a member lie in cell 4? The known members have M (Section 9.34), so only the cell stays open. Remark 9.20.26 describes what is expected, and the pairs $(t_1, t_2)$, $(t_2, t_1)$ and $(\zeta, t_2)$ are the first candidates for a good pair.
 6. Part G for $p \ge 3$ (Remark 9.33.55).
 7. FIN, statement (b) of Corollary 9.19.6, and M on (O2). Target T5.
 
