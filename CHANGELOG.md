@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.14.2] - 2026-12-05
+
 ### Added
 
 - Volume 9, Section 9.5: a new part on the second move of a move tower. Lemma 9.5.67 is a lemma of Kaplansky along the diagonal: if $\nu(h(c_\rho, w)) = \beta_0 + d\gamma_\rho$ along a pCs of transcendental type with the limit $w$, then the Hasse derivative of $h$ of order $d$ in $Y$ is not zero on the diagonal, and $h$ has degree at least $d$ in $Y$. Theorem 9.5.68 shows that a move of degree $d$ has a degree at least $d$ in each generator $w$ of its base with the same distances to $K_0$ as its element, up to affine changes, and that $[K_0(w, \theta) : K_0(\theta)] \ge d$; this extends Theorem 9.5.64. Corollary 9.5.69 applies this to the moves after the first, and to every second move on the other side than the first, whose base is $K_0(v_0)$ or $K_0(u_0)$. Remark 9.5.70 shows that the values at $K_0$ give no better bound, and it states what stays open: the existence of a move tower with two moves, the second moves of degree at least $d$ in the generator, and the second moves on the same side. Block (a), box G8, Target T5 and $\mathrm{Res}(p, 4)$ stay open (#724).
@@ -11,6 +13,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ### Changed
 
+- Volume 9, Sections 2.7, 11.1, 11.9, 11.10, 13.1, 13.9 to 13.12, 14.1, 14.4, 14.6, 14.7 and 14.8 and the introductions of Chapters 13 and 14: the Lean status of the kernel K2 (tamnd/singularity-handbook#1046). Lean now proves K2 for each prime $p$ (tamnd/singularity-lean#1094), from Target T2 and Target T3. The text names the new theorems of `Singularity.T3KernelTwo`: K2, the cells $(r, 1)$ and $(3, 1)$, the forms of Theorem 13.1.7 and of the main theorems of Chapter 14 without K2, and the cell 4 of Target T7. On paper K2 stays open under the policy of Theorem 13.9.7. Chapter 12 does not change, because its kernel K2 is a different statement. Exercise 6 of Section 14.8 now asks for the rows that are open on paper and proved in Lean.
 - Volume 9, Section 9.40: the duplicated paragraph on $r(m)$ after Proposition 9.40.12 is removed, and the paragraph after Proposition 9.40.13 now uses Corollary 9.43.5 for case $(\beta)$ in (D-33).
 - Volume 9, Section 9.42: pointers to Section 9.43 where it closes case $(\alpha)$ for the coordinates $t_1 - v$ and tests the partners outside $\{t_1, t_2\}$. The chapter introduction gets the row and the paragraph of Section 9.43, and the row of Section 9.42 gets its Lean column.
 
