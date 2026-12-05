@@ -442,7 +442,7 @@ By Theorem 6.18.16, parts 1 and 2, $\pi$ is a projection in Problem 6.18.27. The
 
 ### What this section does not prove
 
-- It does not prove (UP), and it does not solve Problem 6.11.13. Problem 6.11.13 stays open for each $m \ge 3$.
+- It does not prove (UP), and it does not solve Problem 6.11.13. Theorem 7.14.1 solves Problem 6.11.13 by another route.
 - (TAME) is open (Problem 6.18.13). We do not know whether (TAME) is easier than (SUP), and we do not know whether (UP) implies (TAME).
 - It gives no element that it decides and that the earlier sections do not decide. For the element $T^2 + c$ of Example 6.18.22 with $m \ge 3$, $\mathbb{F}$ in the open class and a general $c$, we know no earlier statement that decides it, but we do not show that the earlier sections leave it open. It gives no example in which Corollary 6.18.8 is needed.
 - It says nothing when each projection that we find has a degree divisible by $p$. Problem 6.18.27 is open, and it covers only a part of this wild case.
@@ -471,7 +471,7 @@ By Theorem 6.18.16, parts 1 and 2, $\pi$ is a projection in Problem 6.18.27. The
 - Corollary 6.18.25 has the same status. It has in addition the dependence of Proposition 6.12.13 and Remark 6.12.14: Lemma 3.50.6, Proposition 3.50.7, and Theorem 3.47.2 in case (a) when $\Gamma$ is not finitely generated. The proof of the claims after it is new in this text and had no check by a second person.
 - Remark 6.18.26 has the same status. It uses Corollary 6.18.5, Proposition 6.11.11, part 3, (F5) and the lemma of Ostrowski.
 - Problem 6.18.27 is open.
-- Problem 6.11.13 stays open for each $m \ge 3$.
+- This section does not solve Problem 6.11.13. Theorem 7.14.1 solves Problem 6.11.13 by another route.
 - Nothing in this section is in Lean. The map has no nodes for these statements yet.
 
 ### Notes and references

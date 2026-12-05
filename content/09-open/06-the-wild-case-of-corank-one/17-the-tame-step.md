@@ -357,7 +357,7 @@ This statement is not in Lean.
 
 ### What this section does not prove
 
-- It does not prove (UP), and it does not solve Problem 6.11.13. Problem 6.11.13 stays open for each $m \ge 3$.
+- It does not prove (UP), and it does not solve Problem 6.11.13. Theorem 7.14.1 solves Problem 6.11.13 by another route.
 - It says nothing new for $p = 2$. Then the only degree in its range is $n = 1$, which is Proposition 6.11.11, part 4.
 - It proves nothing for an element of a degree $n \ge p$ in $T$, also when $\partial_T(s) \ne 0$. For such an element $M | M_1$ is a finite separable extension of a rational complete field, and it can have a defect.
 - It gives no exact description of the elements that it decides and that the earlier sections do not decide. It does not show that the earlier sections leave the element of Example 6.17.13 open.

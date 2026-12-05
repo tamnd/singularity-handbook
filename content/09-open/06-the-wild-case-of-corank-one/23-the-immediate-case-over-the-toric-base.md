@@ -12,7 +12,7 @@ This section studies one family of complete fields of rational rank $m \ge 2$ ov
 
 Problem 6.11.13 asks for (UP) on the rational complete fields of the analytic regime. By Lemma 6.11.12, the elements that are not known to give a rational step have distances that are not attained. Section 6.19 turns these distances into the norm of a differential. The fields $\mathbb{F}$ of this section are the simplest immediate extensions of the toric base, so they are a test case for this norm. We find two kinds (Definition 6.23.17). In the kind (A) the differentials have an orthogonal basis, as for the base field of Proposition 6.19.22. In the fields of Example 6.23.20, which are of the kind (A), some distances are not attained. In the kind (NA) the differentials have no orthogonal basis, each distance in $\mathbb{F}$ is the distance in the Hahn field, and each distance is attained (Theorem 6.23.18). For exponents with a growth condition, the kind depends only on the classes of the exponents modulo $p$ (Theorem 6.23.24). Example 6.23.26 gives both kinds with numbers.
 
-The section does not prove (UP) for any $m \ge 3$, and Problem 6.11.13 stays open. The value group of each field $\mathbb{F}$ of this section is the group $\Gamma_0 = \langle w, \mathbb{Z}^m\rangle$, which is free of rank $m$. So for an algebraically closed field $k$ these fields are in the case of Proposition 6.12.1, part 2, which gives $\mathcal{S} = \mathbb{F} \setminus \mathbb{F}^p$ for them with the status given there, and they are not in the open class. They give no new case of (UP) (Remark 6.23.27). For the other perfect fields $k$ the section gives only statements on distances and norms.
+The section does not prove (UP) for any $m \ge 3$. Theorem 7.14.1 solves Problem 6.11.13 by another route. The value group of each field $\mathbb{F}$ of this section is the group $\Gamma_0 = \langle w, \mathbb{Z}^m\rangle$, which is free of rank $m$. So for an algebraically closed field $k$ these fields are in the case of Proposition 6.12.1, part 2, which gives $\mathcal{S} = \mathbb{F} \setminus \mathbb{F}^p$ for them with the status given there, and they are not in the open class. They give no new case of (UP) (Remark 6.23.27). For the other perfect fields $k$ the section gives only statements on distances and norms.
 
 ### The setting and the notation
 
@@ -423,7 +423,7 @@ This statement is not in Lean.
 
 ### What this section does not prove
 
-- It does not prove (UP) for any $m \ge 3$. Problem 6.11.13 and Problem 6.1.2 stay open. It does not prove local uniformization or resolution of singularities in any new case.
+- It does not prove (UP) for any $m \ge 3$. Theorem 7.14.1 solves Problem 6.11.13 and Problem 6.1.2 by another route. It does not prove local uniformization or resolution of singularities in any new case.
 - The fields of this section have the value group $\Gamma_0$, which is finitely generated. For an algebraically closed $k$ they are not in the open class (Remark 6.23.27). The section says nothing on immediate extensions of the toric base with a value group that is not finitely generated, and nothing on the fields of the open class.
 - It does not decide the kind of $\mathbb{F}$ for sequences without (D), except in the case of Theorem 6.23.24 where the classes are constant for large $l$.
 - It does not deduce Theorem 6.23.8 from Volume 5, Corollary 4.5.6, or conversely, and it does not compare Theorem 6.23.8 with the literature beyond Remark 6.23.9.

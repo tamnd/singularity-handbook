@@ -419,7 +419,7 @@ This statement is not in Lean.
 
 ### What this section does not prove
 
-- It does not prove (UP) for a general field of rational rank $m \ge 3$. Problem 6.11.13 and Problem 6.1.2 stay open.
+- It does not prove (UP) for a general field of rational rank $m \ge 3$. Theorem 7.14.1 solves Problem 6.11.13 and Problem 6.1.2 by another route.
 - The fields of Theorem 6.22.18 are special fields. Their value group is $p$-divisible, and they have a rational coordinate system with orthogonal differentials and equal distances. They are a thin part of the open class, and Theorem 6.22.18 says nothing on the other fields of the open class.
 - The case of an orthogonal rational coordinate system with two distances that differ by a nonzero element of $\Gamma$ is open (Problem 6.22.24). The section decides only the case of Theorem 6.22.11, which contains the case of pairwise different cosets (Remark 6.22.12, part 1).
 - It does not decide whether a distance basis has $N$ elements, or whether a field with $\Gamma = p\Gamma$ has an orthogonal rational coordinate system (Problems 6.22.22 and 6.22.23). It does not treat fields with $\Gamma \ne p\Gamma$ (Problem 6.22.25).

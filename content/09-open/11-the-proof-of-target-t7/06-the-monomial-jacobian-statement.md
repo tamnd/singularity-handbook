@@ -69,7 +69,7 @@ Status: a result of this project. Part 1 is Corollary 2.8.15, part 1. Part 2 rep
 
 Part 2. Each pair in $c$ has local uniformization by Proposition 11.6.2. Theorem 11.1.8, part 2, gives T7$^{\mathrm{rc}}$ and T7 in $c$. $\square$
 
-With the table of Definition 11.1.4, part 2 is new information only for the open cells: the wild part of the cell 4 and the cell 5, for $n \ge 4$. In the cells 1, 2 and 3 and in the tame part of the cell 4, Target T7 is known or claimed by other means (Section 11.1). For these cells $\mathrm{MJ}$ is a stronger statement than the conclusion, and we do not prove it there.
+With the table of Definition 11.1.4, part 2 is new information only for the open cell: the cell 5, for $n \ge 4$. In the cells 1, 2 and 3 and in the tame part of the cell 4, Target T7 is known or claimed by other means (Section 11.1). In the wild part of the cell 4, Theorem 7.14.1 gives it, as a result of this project that no outside expert has read. For these cells $\mathrm{MJ}$ is a stronger statement than the conclusion, and we do not prove it there.
 
 **Problem 11.6.5 (the monomial Jacobian statement in dimension $n$).** Prove $\mathrm{MJ}(n, k)$.
 

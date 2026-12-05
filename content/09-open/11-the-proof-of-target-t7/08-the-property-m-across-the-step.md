@@ -147,7 +147,7 @@ Part 3 says that in the cell 3 the open arrow "a good ring of $K_0$" of Section 
 
 This statement is not in Lean. The M form of Theorem 5.1.1 is stated in Lean as `Singularity.PropertyMTameCorankOne p r`. The theorem `Singularity.T2Assembly.propertyMTameCorankOne_of_hypotheses` derives it from the structure `Singularity.T2Assembly.T2Hypotheses p r`, and each field of this structure has a Lean proof on the main branch for a prime $p$ (Remark 11.12.5). The theorem `Singularity.T2Proof.propertyMTameCorankOne_holds` (tamnd/singularity-lean#698, Volume 9, Section 5.18) puts them together. So the M form of Theorem 5.1.1 is proved in Lean for each prime $p$, as a result of this project. The case $p = 0$ is proved in Lean too, as a result of this project (tamnd/singularity-lean#744, Volume 9, Section 5.19).
 
-Status: part 1 is now Theorem 11.12.2, parts 1 and 2. It is proved in this handbook from Theorem 5.1.1, which is a claim by its Status: a result of this project with a complete written proof that no outside expert has read. So part 1 has the standing of Theorem 5.1.1. The proof of Theorem 11.12.2 does not use Theorem 11.8.7 or Proposition 3.50.7. Part 2 is a claim with a written proof. It depends on Theorem 7.3.12 through Theorem 7.1.3, part 1, a result of this project that no outside expert has read, and the reader must treat it as a claim (Remark 11.12.6). We do not count part 2 as proved.
+Status: part 1 is now Theorem 11.12.2, parts 1 and 2. It is proved in this handbook from Theorem 5.1.1, which is a claim by its Status: a result of this project with a complete written proof that no outside expert has read. So part 1 has the standing of Theorem 5.1.1. The proof of Theorem 11.12.2 does not use Theorem 11.8.7 or Proposition 3.50.7. Part 2 is a claim with a written proof. It depends on Theorem 7.3.12 through Theorem 7.1.3, part 1, a result of this project that no outside expert has read, and until an outside reading the reader must treat it as a claim (Remark 11.12.6).
 
 *Proof.* Part 1. By Lemma 11.8.1, part 4, $E'$ is in the Setting with $\dim_{\mathbb{F}_p}\Gamma_{E'}/p\Gamma_{E'} = \dim_{\mathbb{F}_p}\Gamma_E/p\Gamma_E = m$. So $E'$ is tame, and Theorem 5.1.1 applies to $E$ and to $E'$. Theorem 11.8.7 for the set of the tame fields, which is closed under steps, gives the rest.
 
@@ -158,7 +158,7 @@ Part 2. By Lemma 11.8.1, part 4, $E'$ is in the Setting. Theorem 7.1.3, part 1, 
 1. Lemma 3.45.8 moves M from $E$ to a finite extension inside the henselization $E^h$. In case D the element $\theta$ is purely inseparable over $E$ and not in $E$, while $E^h/E$ is separable. So $\theta \notin E^h$ (Corollary 3.50.11, part 2), and the lemma does not apply.
 2. Theorem 3.45.12 moves M from a dense subfield $E$ to $F$ if $F$ is separably generated over $E$. Here $E'/E$ is algebraic, so a separating family over $E$ is empty, and $E'$ would have to be separable over $E$. It is purely inseparable of degree $p$. So the theorem does not apply (Exercise 4).
 
-Chapter 7 reduces the wild case to the step by a $p$-th root (UP$_m$) of Definition 7.1.2. That step is a step of the same kind in a complete field, and it is open for $m \ge 3$ (Problem 6.11.13).
+Chapter 7 reduces the wild case to the step by a $p$-th root (UP$_m$) of Definition 7.1.2. That step is a step of the same kind in a complete field. It was open for $m \ge 3$ (Problem 6.11.13), and Theorem 7.14.1, part 2, now proves it, as a result of this project that no outside expert has read.
 
 ### Worked examples
 
@@ -179,7 +179,7 @@ Chapter 7 reduces the wild case to the step by a $p$-th root (UP$_m$) of Definit
 - It does not solve Problem 2.8.19. The step of case D with a good ring below is open for the wild fields of the Setting with $m \ge 3$.
 - It does not prove that local uniformization of a pair of the Setting gives M or a good ring. So it does not derive T7 from T7$^{\mathrm{M}}$, or the converse.
 - It does not give a good ring of $K_0$ outside the cell 3 and the cases $m \le 2$. Problem 11.9.6 states this.
-- It does not prove Theorem 5.1.1 or Theorem 7.1.3. Part 1 of Corollary 11.8.9 is now Theorem 11.12.2, which is proved from Theorem 5.1.1, a claim by its Status. Part 2 depends on Theorem 7.1.3, and we do not count it as proved.
+- It does not prove Theorem 5.1.1 or Theorem 7.1.3. Part 1 of Corollary 11.8.9 is now Theorem 11.12.2, which is proved from Theorem 5.1.1, a claim by its Status. Part 2 depends on Theorem 7.1.3, a result of this project that no outside expert has read.
 - It does not treat the Artin-Schreier defect step of Problem 3.50.20. The steps of this chapter are purely inseparable.
 
 ### Status

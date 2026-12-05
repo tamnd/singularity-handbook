@@ -14,7 +14,7 @@ This section tests one construction of such a base. Over the toric base $M$ of r
 
 Two side results come out. A base of rational rank $2$ in the open class can have a distance outside $\Gamma \otimes \mathbb{Q}$ with $\operatorname{er} = 1$ (Proposition 6.28.12). A value group can force $\operatorname{er} = 2$ without being $p$-divisible (Proposition 6.28.14).
 
-The section does not do more than this. It does not find a base of the kind of Problem 6.26.30. Section 6.31 answers Problem 6.26.30 by another construction (Theorem 6.31.10). The case where $\rho_\infty$ equals the accumulation point is not decided (Problem 6.28.18 for the tower, and the list at the end of the section for $\omega$ and $T_{22}$). Problem 6.28.20 asks a related question for another element. The section proves no new case of (UP), Problem 6.11.13 stays open, and resolution of singularities in characteristic $p$ in dimension $4$ and higher is not solved.
+The section does not do more than this. It does not find a base of the kind of Problem 6.26.30. Section 6.31 answers Problem 6.26.30 by another construction (Theorem 6.31.10). The case where $\rho_\infty$ equals the accumulation point is not decided (Problem 6.28.18 for the tower, and the list at the end of the section for $\omega$ and $T_{22}$). Problem 6.28.20 asks a related question for another element. The section proves no new case of (UP), it does not solve Problem 6.11.13, and resolution of singularities in characteristic $p$ in dimension $4$ and higher is not solved.
 
 ### The setting and the notation
 
@@ -291,7 +291,7 @@ Status: open. This statement is not in Lean.
 
 - It does not find a base of the kind of Problem 6.26.30. Section 6.31 answers Problem 6.26.30 by another construction (Theorem 6.31.10).
 - It proves no new case of (UP). The fields for which it gives (UP) are isomorphic to fields of Sections 6.16, 6.19 and 6.22, or they are of the known class of Proposition 6.12.1, part 2.
-- It does not prove (UP) for $m \ge 3$, and Problem 6.11.13 stays open.
+- It does not prove (UP) for $m \ge 3$. Theorem 7.14.1 solves Problem 6.11.13 by another route.
 - It does not prove local uniformization or resolution of singularities in characteristic $p$ in any new case. Resolution of singularities in dimension $4$ and higher is not solved.
 - It does not treat the case $\rho_\infty = 0$ for $W = \omega$ and $W = T_{22}$, or the case $\rho_\infty = \alpha$ for $W = t_{20}$ (Problem 6.28.18).
 - It does not prove (A20), so the case $\rho_\infty > \alpha$ for $t_{20}$ is not proved (Remark 6.28.13).

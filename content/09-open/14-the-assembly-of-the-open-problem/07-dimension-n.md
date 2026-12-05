@@ -24,7 +24,7 @@ We keep the setting of Sections 14.1 and 14.5. For $n \ge 0$, $\mathrm{Res}(p, n
 
 So $\mathrm{K2}_4$ is (K2) of Section 14.1 (Conjecture 14.4.3), and $\mathrm{K3}_4$ is (K3) (Conjecture 14.4.6). The statement $\mathrm{K2}_m$ is the part of the cell $(m - 1, 1)$ with a value group that is not finitely generated, and $\mathrm{K3}_m$ is the part of the cells $(r, m - r)$ with $s = m - r \ge 2$ outside the complete case.
 
-Status: definitions. $\mathrm{K3}_m(p)$ is open for each $m \ge 4$ and each prime $p$. On paper $\mathrm{K2}_m(p)$ is open for each $m \ge 4$: Proposition 14.11.5 gives it from Theorems 5.1.1 and 7.14.1, which this text does not count as proved (Theorem 13.9.7). Lean proves it for each $m$. For $m \le 3$ they hold, because $\mathrm{LU}(p, m)$ holds (Proposition 14.3.5).
+Status: definitions. $\mathrm{K3}_m(p)$ is open for each $m \ge 4$ and each prime $p$. On paper $\mathrm{K2}_m(p)$ is open for each $m \ge 4$: Proposition 14.11.5 gives it from Theorems 5.1.1 and 7.14.1, which no outside expert has read, so under the policy of Theorem 13.9.7 they do not yet close it. Lean proves it for each $m$. For $m \le 3$ they hold, because $\mathrm{LU}(p, m)$ holds (Proposition 14.3.5).
 
 Lean: $\mathrm{K2}_m(p)$ is `Singularity.LocalUniformizationDefectOneNotFinitelyGenerated p (m - 1)`, and $\mathrm{K3}_m(p)$ is the family `Singularity.LocalUniformizationNotCompleteCell p r (m - r)` for $1 \le r \le m - 2$. These are definitions on main. Lean proves $\mathrm{K2}_m(p)$ for each prime $p$ and each $m$ (`Singularity.T3KernelTwo.localUniformizationDefectOneNotFinitelyGenerated_holds`, tamnd/singularity-lean#1094), and it stays open on paper. The family $\mathrm{K3}_m(p)$ is the statement only.
 

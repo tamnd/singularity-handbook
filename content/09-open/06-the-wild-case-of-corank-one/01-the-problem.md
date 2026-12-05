@@ -45,7 +45,7 @@ This statement is not in Lean.
 
 **Problem 6.1.2 (the wild case of corank one).** Let $k$ be algebraically closed of characteristic $p > 0$, let $m \ge 3$, and let $(F, \nu)$ be in the Setting with $\dim_{\mathbb{F}_p}\Gamma_F/p\Gamma_F < m$. Show that M($F$) holds. By Proposition 3.50.7 this is the same as HR($F$), and the same as the existence of a good ring of $F$.
 
-Status: open. This chapter does not solve it. Section 6.3 gives a claim with a written proof of M($F$) for one class of these fields, the fields of separable dense type (Definition 6.3.1), and Section 6.5 lists what stays open.
+Status: solved by Theorem 7.14.1, part 1, for each $m \ge 3$, as a result of this project with a complete written proof. The proof is new, it is not yet in a journal, and no outside expert has read it. This chapter does not solve the problem, and we keep its statement as it was. Section 6.3 gives a claim with a written proof of M($F$) for one class of these fields, the fields of separable dense type (Definition 6.3.1), and Section 6.5 lists what stays open.
 
 This statement is not in Lean.
 
@@ -71,7 +71,7 @@ Section 6.5 shows that $d = s$ when $\hat F$ is finite over one of the bases of 
 
 ### What this section does not prove
 
-- Local uniformization in characteristic $p$ in dimension 4 or more is open in general. This section does not prove it. Problem 6.1.2 is open, and the chapter does not solve it.
+- Local uniformization in characteristic $p$ in dimension 4 or more is open in general. This section does not prove it. This chapter does not solve Problem 6.1.2. Theorem 7.14.1 solves it later, as a result of this project.
 - The section does not compute $d$. It does not say which values of $d$ occur in the wild case.
 - The chapter does not treat a residue field other than $k$, a rational rank less than $\operatorname{trdeg}_kF - 1$, or a valuation of rank two or more.
 - Local uniformization does not give resolution of singularities (Section 2.9). The chapter proves nothing on resolution.
@@ -80,7 +80,7 @@ Section 6.5 shows that $d = s$ when $\hat F$ is finite over one of the bases of 
 
 - Lemmas 6.1.1 and 6.1.3 are elementary. Lemma 6.1.3 had one line by line check inside the project by a reader of the project who did not write it, and no false step was found. Lemma 6.1.1 had no check by a second person.
 - Section 7.2 now gives the full proofs of Lemmas 6.1.1 and 6.1.3.
-- Problem 6.1.2 is open.
+- This chapter does not solve Problem 6.1.2. Theorem 7.14.1 solves it, as a result of this project that is not yet in a journal.
 - Nothing in this section is in Lean. The map has no nodes for these statements yet.
 
 ### Notes and references
