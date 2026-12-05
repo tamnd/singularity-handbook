@@ -307,7 +307,7 @@ We do not know an example with $m = 2$ and a valuation $\nu$ of $E$ in which an 
 
 By Corollary 11.40.4 and Theorem 11.40.9 a process as in part 1 that does not stop has $a(r_{0,j}) = 1$ for all large $j$ and infinitely many $j$ with $\nu(t_j) \notin w_j(\mathbb{N}^2)$. So both questions are about these steps only.
 
-Status: open. This statement is not in Lean.
+Status: open. This statement is not in Lean. Section 11.42 answers it in part: part 2 for the pairs at which $t$ lies in the closure of $k(x)$, and part 1 for these pairs and the processes whose steps outside the monoid are toric steps (Corollary 11.42.8). The rest for toric steps reduces to Problem 11.42.14.
 
 A positive answer to part 2 for all pairs answers Problem 11.38.13, part 1, for extended Newton processes, and it proves that each step with $m = 2$ that has a polynomial generator in the parameters of some good ring is unobstructed. For $m = 2$ local uniformization is known (Volume 3, Theorem 4.1.5), so this is a question about the method. A natural first case is rational rank $2$ with a valuation given by an arc $t = \psi(x_1, x_2)$ whose support lies in a strictly convex cone of $\mathbb{Z}^2$ that is not $\mathbb{N}^2$. The proof of Lemma 11.40.8 uses only initial exponents and the classes of exponents modulo $p$, so it may extend to series with exponents in such a cone, but we have not checked this. The missing piece is an analogue of Lemma 11.40.5 for the changes of $x$.
 
@@ -319,8 +319,6 @@ A positive answer to part 2 for all pairs answers Problem 11.38.13, part 1, for 
 4. Let $m = 1$ and $F = t$, and let $\phi = \theta^p$ with $\theta \in k[[x]]$ transcendental over $k(x)$. Show that conditions 1 and 2 of Lemma 11.40.8 hold with $\hat\eta = 0$, and that the conclusion fails. Which condition fails?
 5. Let $m = 1$, $p = 5$, $\nu(x) = 2$, $\nu(t) = 3$, and let the residue of $t^2/x^3$ be $-1$. Let $f = t^2 + x^3 + x^2t^2$. Show that the pair $((x, t), f)$ does not stop and that $a(r_0) = 2$ and $h = 2$. Use the chart with $x' = t/x$ and $\zeta = t^2/x^3$, and $N = 1$. Compute $f_1$, and show that the new pair stops, as Lemma 11.40.3 predicts.
 6. Let $m = 1$ and assume that the value group $\Gamma_E$ is not discrete. Show without Lemma 11.40.8 that there is no infinite chain process in $E$. Hint: use Lemma 11.40.5 and the inequality $[\Gamma_E : \Gamma_{E_0}] \le [E : E_0]$.
-
-The solutions are in Section 11.39.
 
 ### What this section does not prove
 
