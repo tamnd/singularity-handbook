@@ -228,7 +228,7 @@ So all natural candidates for a good pair are blocked for one reason. The closur
 3. Question 9.15.21, part 3: yes, $F_{ex}$ is a field of cell 4 with $[A(U) : N(U)] = \infty$.
 4. Question 9.10.17, part 3, first question: yes, $F_{ex}$ is of pure Type I, and it lies in cell 4.
 5. Question 9.13.13, part 1, the question "Is there one in cell 4?": yes, $F_{ex}$ with $\varepsilon_0 \in \Gamma \setminus p\Gamma$. The question "Is there one in (O)?" stays open. For $F_{ex}$ it is the failure of M($F_{ex}$).
-6. Question 9.48.12: relative to Lemma 2.6.11, the answer at $F_{ex}$ is no.
+6. Question 9.48.12: relative to Lemma 2.6.11, the answer at $F_{ex}$ is no. Theorem 9.81.13, part 3, gives the same answer without Lemma 2.6.11.
 7. Remark 9.74.9: this section does not decide whether its case (b) occurs.
 
 Status: a result of this project from the mfex research notes, checked by the referee report on their core part, which found it correct. We use its repair R6 for parts 2 and 6.
@@ -467,7 +467,8 @@ These routes are closed:
 - data of Theorem 9.4.6 with $x$ algebraic over the base, which reduce to the base $E$ and so to M($F$) itself (Proposition 9.79.16);
 - the oblique bases $E'$ and $E'_i$ with $\mathfrak d \ne 0$ or $\mathfrak d_i \ne 0$, for Theorems 3.58.7, 9.62.10 and 9.4.6 (Theorem 9.79.20 and Proposition 9.79.23);
 - dense subfields of transcendence degree at most $m + 1$ (Corollary 9.65.7, part 1);
-- the Frobenius ladder as a source of good pairs (Proposition 9.79.11).
+- the Frobenius ladder as a source of good pairs (Proposition 9.79.11);
+- the route of Section 9.59 through a first coordinate: no first coordinate of $F_{ex}$ satisfies condition (i) of Section 9.59, because FIN fails at $E$ (Theorem 9.81.13).
 
 These are left:
 
@@ -483,7 +484,7 @@ This statement is not in Lean.
 
 ### What stays open
 
-1. M($F_{ex}$). Remark 9.79.28 lists its equivalent forms and the routes that are left.
+1. M($F_{ex}$). Remark 9.79.28 lists its equivalent forms and the routes that are left. Theorem 9.81.13, part 6, lists four more statements that imply it.
 2. (TERM)$_{\tau=2}$, (TERM)$_{(\mathrm O),\tau=1}$, (SLE$_w$)$_{\tau=2}$ and (WSLE) (Definition 9.79.8 and Proposition 9.79.9).
 3. (HR-R) on the fields of pure Type I with $\tau = 1$. Its reduction through Theorem 9.51.5 has a false hypothesis.
 4. Whether the derivative argument of Part E works for every separating transcendence basis, not only for monomial ones, and what happens when $\mathfrak d = 0$.
