@@ -358,7 +358,7 @@ The results above reduce the question whether (O1-W, disc) is empty to a questio
 3. Is the class (O1-K) empty? This is Question 9.11.19.
 4. Let $F$ lie in (O1-K) or in (O1-W, disc). Does M($F$) hold? This is Question 9.12.10, part 3.
 
-Status: the first question of part 1 has the answer yes (Corollary 9.58.8). The rest is open.
+Status: the first question of part 1 has the answer yes (Corollary 9.58.8, and Remark 9.71.16 with $F \not\subseteq \operatorname{cl}(t_1)$). The rest is open. On the field of Theorem 9.71.8, $\partial_1$ is not continuous and $t_1$ is Krasner approximable over $L_{t_2}$ (Theorem 9.71.10). So that field is not a candidate for (O1-W, disc).
 
 This statement is not in Lean.
 

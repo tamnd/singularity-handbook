@@ -290,6 +290,8 @@ Status: a result of this project from the n2 research notes, checked by the refe
 
 The field $P_2$ is not in $\mathcal H(F)$: the extension $P_2^h/P_2$ is separable, and $t_2$ is purely inseparable over $P_2$ and not in $P_2$ (Exercise 7). So Proposition 9.62.11 is the kind of step that Proposition 9.62.6, part 6, allows.
 
+On the field of Theorem 9.71.8 only the $\partial_1$ case applies ($\partial_2$ is continuous, Theorem 9.71.9). The ladder of $\partial_1$ starts at $P_1$, and its rungs are the fields $K_0(t_1^{p^j}, t_2)$ with $j \ge 1$. In each rung, $t_1^{p^j}$ is again Krasner approximable over $L_{t_2}$ (Theorem 9.71.10).
+
 **Theorem 9.62.12 (the split of (N2)).**
 
 1. (N2) holds if and only if (N2-disc) and (N2-cont) hold. Both (O1-bi, disc) and (O1-bi, cont) are invariant under the swap of $t_1$ and $t_2$.

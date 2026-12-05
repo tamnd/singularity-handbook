@@ -405,6 +405,8 @@ This statement is not in Lean.
 
 A yes removes the inseparable case of Proposition 9.8.22, by Proposition 9.8.23. For the weaker relation "topologically algebraic" the exchange can fail: [Te, Remark 5.2.6] recalls an example of Matignon and Reversat [MR84] of a maximal topgebraically independent set that does not generate, and Kedlaya and Temkin [KT] study related phenomena. Question 9.8.24 is about a different relation, so these examples serve only as a warning. We make no conjecture.
 
+The field of Theorem 9.71.8 does not test this question. On it, $t_1$ is transcendental over $L_{t_2}$, and (C) fails (Theorem 9.71.9, part 4).
+
 ### Cell 4 and the invariant
 
 **Proposition 9.8.25 (cell 4 and $\tau$).** Let $F$ lie in cell 4, and assume $\lambda_1 < \infty$. Then $\tau(F) \in \{1, 2\}$, and $t_1, t_2 \notin \operatorname{cl}(\emptyset)$.

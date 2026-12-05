@@ -338,7 +338,7 @@ This statement is not in Lean.
 
 **Question 9.11.19 (the class (O1-K)).** Is the class (O1-K) empty? It is empty if no field of cell 4 has $t_1$ Krasner approximable and transcendental over $L_{t_2}$. On every such field FIN fails at $k(x, t_2)$ and (C) fails (Corollary 9.16.4, part 1, and Theorem 9.58.2). So (O1-K) is the set of such fields with no datum of Theorem 9.4.6 (Theorem 9.58.6).
 
-Status: open. A yes to FIN of Question 9.7.4 at $k(x, t_2)$ empties (O1-K) (Corollary 9.16.4, part 1). The fields above that are not in (O1-K) are exactly those with a datum of Theorem 9.4.6. So the question whether there are such fields is not known to be equivalent to this question (Remark 9.58.12, item 3).
+Status: open. A yes to FIN of Question 9.7.4 at $k(x, t_2)$ empties (O1-K) (Corollary 9.16.4, part 1). The fields above that are not in (O1-K) are exactly those with a datum of Theorem 9.4.6. So the question whether there are such fields is not known to be equivalent to this question (Remark 9.58.12, item 3). The field of Theorem 9.71.8 satisfies condition (i) of Theorem 9.58.6 (Theorem 9.71.10) and is not bi-closed. It lies in (O1-K) exactly when M fails for it (Corollary 9.71.11). Then (O1-K) is not empty and M fails on it.
 
 This statement is not in Lean.
 
@@ -358,6 +358,8 @@ Status: open. We know no field in cell 4 and no field in (O). Restricted to data
 This statement is not in Lean.
 
 Questions 9.7.4, 9.7.6, 9.7.8, 9.8.26 and 9.10.17 stay open. In Question 9.10.17, part 3, a field of pure Type I with $F \subseteq \operatorname{cl}(t_2)$ is now a field where $t_1$ is transcendental over $L_{t_2}$ and $t_2$ is transcendental over $L_{t_1}$ (Corollary 9.11.6, part 1). Temkin [Te] constructs, for complete base fields, an element $x$ in the closure of an algebraic closure of $\widehat{k(y)}$ such that $y$ is not in the closure of an algebraic closure of $\widehat{k(x)}$. In our language this is the shape $\tau = 1$, $F \subseteq \operatorname{cl}(t_2)$ and $F \not\subseteq \operatorname{cl}(t_1)$. His fields are completions of fields of the form $k(x)$ over a complete base $k$. We do not see how to transfer the construction to a field $F$ that is finitely generated over $k$ and immediate over $K_0 = k(x_1, \dots, x_m)$, so we do not use it.
+
+Section 9.71 transfers the mechanism to the data of T5-R. The field of Theorem 9.71.8 has $\tau(F) = 1$, $F \subseteq \operatorname{cl}(t_2)$, $F \not\subseteq \operatorname{cl}(t_1)$, $p$-degree $p^{m+1}$, and $t_1$ transcendental over $L_{t_2}$ (Theorem 9.71.9). It lies in (O) exactly when M fails for it, and then it lies in (O1-K) (Corollary 9.71.11). If M fails for it, then (O) is not empty.
 
 ### Exercises
 
