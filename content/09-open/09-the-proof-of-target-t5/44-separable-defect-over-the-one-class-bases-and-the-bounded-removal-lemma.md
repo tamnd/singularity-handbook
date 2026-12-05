@@ -87,7 +87,7 @@ So $\nu(t\eta) = w < 0$. Let $y$ be a root of $X^p - X - a$ with $\nu(a) < 0$. I
 
 (5) The element $\eta$ is purely inseparable over $L$, and $\eta \notin L$, because its distance to $L$ is finite. The extension $L(\theta)/L$ is separable. So $\eta \notin L(\theta)$. Since $D$ is not attained, $L(\eta)/L$ is immediate of degree $p$ by Lemma 9.33.20, so $\nu(L(\eta)^\times) = \nu(L^\times)$. The element $\theta_1 = \theta - t\eta$ lies in $L(\eta, \theta)$, and $\theta_1$ is a root of $X^p - X - t\eta$ over $L(\eta)$, so $[L(\eta, \theta) : L(\eta)] \le p$. If $w \notin p\nu(L^\times)$, then $w/p \notin \nu(L(\eta)^\times)$, so the value group grows, the ramification index is at least $p$, and the degree is $p$. Finally, $\nu(L^\times)$ unbounded below gives $t$ with (44.2). $\square$
 
-The condition $w \notin p\nu(L^\times)$ can always be met when $K_0 \subseteq L$ and $\nu(L^\times) = \Gamma$. Indeed, $w \in p\Gamma$ holds exactly when $\nu(t)$ lies in the class $-\nu(\eta) + p\Gamma$. The group $\Gamma/p\Gamma$ has $p^r \ge p^2$ elements, and every class contains values of monomials of $K_0$ below any bound. So we can choose a monomial $t$ with (44.2) whose value lies in another class.
+The condition $w \notin p\nu(L^\times)$ can always be met when $K_0 \subseteq L$ and $\nu(L^\times) = \Gamma$. Indeed, $w \in p\Gamma$ holds exactly when $\nu(t)$ lies in the class $-\nu(\eta) + p\Gamma$. The group $\Gamma/p\Gamma$ has $p^r \ge p^2$ elements, and every class contains values of monomials of $K_0$ below any bound. So we can choose a monomial $t$ with (44.2) whose value lies in another class. In (S1) with $f_2 - f_1 \notin p\Gamma$, which holds for E2 and E8, Proposition 9.53.8 shows that $L(\eta, \theta)/L(\eta)$ is ramified of degree $p$ also when $w \in p\Gamma$, for every $t = cu^\gamma$ with $c \in k^\times$ and $\gamma \in \Gamma$.
 
 In the language of Definition 9.25.3, $L(\theta)/L$ is a *dependent* Artin-Schreier defect extension, because its distance $\nu(t) + D$ is negative. Part 5 makes the dependence explicit: the defect of $L(\theta)/L$ comes from the purely inseparable defect extension $L(\eta)/L$, and it disappears over $L(\eta)$ when $w \notin p\Gamma$.
 
@@ -145,7 +145,7 @@ Since $c \in \hat L$, there is $d \in L$ with $\nu(c - d) > 0$. Then $\nu(c + 1 
 
 For the special case, $\theta$ is a root of $X^p - X - t^pu^gY$, which has coefficients in $B$, so $\theta \in B^{ac}$. Its distance to $h(B)$ is given by Corollary 9.44.3. If $\beta$ is a Möbius transformation over $K_0$, then $\beta(Z)^p$ lies in $K_0(Z^p) \subseteq L$, so $\beta(Z) \in L^{1/p^\infty}$. $\square$
 
-The corrected form of Question 9.34.13 asks whether every proper immediate algebraic extension of $L$ becomes ramified or trivial over $L(Z)$. In the language of Definition 9.25.3, it asks whether $L$ has an independent Artin-Schreier defect extension. This question is open (What stays open, item 1).
+The corrected form of Question 9.34.13 asks whether every proper immediate algebraic extension of $L$ becomes ramified or trivial over $L(Z)$. By Proposition 9.53.22 it is equivalent to the algebraic maximality of $L(Z)$. An independent Artin-Schreier defect extension of $L$ in the sense of Definition 9.25.3 would give a negative answer, and the converse is not known. This question is open (What stays open, item 1).
 
 ### Part B. Members of regime (A) with centers inside $F^h$
 
@@ -218,7 +218,7 @@ This removes the restriction stated after Theorem 9.39.17, that the theorem does
 3. $\theta \in A(B) \setminus h(B)$, so the datum does not have (G2). If moreover $\nu(w') > \operatorname{dist}(\mu\theta, B)$, it does not have (G3).
 4. If such a datum lay in (O2), it would not have (G2). So by Proposition 9.37.10, part 4, such data are never counterexamples to statement (b) of Corollary 9.19.6.
 
-Whether such data exist is open.
+Under the hypothesis (Gen) of Section 9.53 such data exist, and they have M (Theorems 9.53.18 and 9.53.19). Whether they exist when the $c_n$ lie in the algebraic closure of $\mathbb{F}_p$, for example for the literal E2 and E8, is open.
 
 Status: a result of this project from the research notes of round 31, checked by the referee report on them.
 
@@ -228,9 +228,9 @@ This statement is not in Lean.
 $$Y = \frac{\theta^p - \theta}{t^pa_0} - \frac{a_1}{a_0} \in K_0(\theta) = K_0(\gamma) \subseteq h(K_0(\gamma)).$$
 So (H$'_\gamma$) holds, and Theorem 9.44.8 gives parts 1 and 2 through parts 1 to 4 of Theorem 9.39.17, with $w = w'$ and $q = 1$. For part 3, $\theta \in F^h \cap B^{ac}$, and $\theta \notin h(B)$ by Theorem 9.44.2, part 4. If $\nu(w') > \operatorname{dist}(\mu\theta, B)$, then $\nu(z - c) = \nu(\mu\theta - c)$ for every $c \in B$, because the distance of $\mu\theta$ to $B$ is not attained (step (c) of the proof of Theorem 9.44.6). So $\operatorname{dist}(z, B) = \operatorname{dist}(\mu\theta, B) < \nu(z - \mu\theta)$, and $b = \mu\theta$ violates (G3). Part 4 follows from part 3 and Proposition 9.37.10, part 4. $\square$
 
-When $w'$ is not in $\hat K_0$, the immediacy argument of step (d) of the proof of Theorem 9.44.6 fails. So the existence of data as in Corollary 9.44.9 needs a new idea, for example the coefficient lemma 9.8.13 combined with the extension $L(\theta)$.
+When $w'$ is not in $\hat K_0$, the immediacy argument of step (d) of the proof of Theorem 9.44.6 fails. So the existence of data as in Corollary 9.44.9 needs a new idea, for example the coefficient lemma 9.8.13 combined with the extension $L(\theta)$. Section 9.53 carries out this idea with the coefficient lemma 9.9.1, under the hypothesis (Gen).
 
-**Remark 9.44.10 (FIN over the one-class bases).** For the data of Theorem 9.44.6, $\theta \in A(B) \setminus h(B)$, so $A(B)$ contains $h(B)(\theta)$, and $[A(B) : h(B)] \ge p$. So over the one-class bases, $A(B) = h(B)$ cannot follow from a separable algebraic maximality of $h(B)$, and any argument for FIN at $B$ over these bases must bound the degree $[A(B) : h(B)]$. It cannot prove equality. This section does not decide FIN for the fields of (O2).
+**Remark 9.44.10 (FIN over the one-class bases).** For the data of Theorem 9.44.6, $\theta \in A(B) \setminus h(B)$, so $A(B)$ contains $h(B)(\theta)$, and $[A(B) : h(B)] \ge p$. So over the one-class bases, $A(B) = h(B)$ cannot follow from a separable algebraic maximality of $h(B)$, and any argument for FIN at $B$ over these bases must bound the degree $[A(B) : h(B)]$. It cannot prove equality. This section does not decide FIN for the fields of (O2). Section 9.53 bounds the degree conditionally: if $L(Z)$ is separably defectless, then $[A(B) : h(B)] \le p$ (Proposition 9.53.6 and Corollary 9.53.7), and for the data of Theorem 9.44.6, $A(B) = h(B)(\theta)$ (Corollary 9.53.3).
 
 Status: a result of this project from the research notes of round 31, checked by the referee report on them.
 
@@ -427,10 +427,10 @@ This statement is not in Lean.
 
 ### What stays open
 
-1. The independent defect: over a one-class base, does every proper immediate algebraic extension of $L$ become ramified, or trivial, over $L(Z)$? Equivalently, does $L$ have an independent Artin-Schreier defect extension in the sense of Definition 9.25.3? This is the corrected form of Question 9.34.13.
+1. The independent defect: over a one-class base, does every proper immediate algebraic extension of $L$ become ramified, or trivial, over $L(Z)$? By Proposition 9.53.22 this is the algebraic maximality of $L(Z)$. An independent Artin-Schreier defect extension of $L$ in the sense of Definition 9.25.3 would give a negative answer, and the converse is not known. This is the corrected form of Question 9.34.13.
 2. Whether $L$ is relatively separably algebraically closed in $H$, for example for E2. The roots of Corollary 9.44.3 for E2 and E8 lie outside $H$ (Example 9.44.4), so they do not decide it.
 3. Whether $L(Z)$ is algebraically maximal, for example for E2. A positive answer together with item 1 would describe all immediate algebraic extensions of $L$.
-4. Whether generalized Hahn data with $\tau(F^\sharp) = 2$ and a center $\mu\theta$ as in Corollary 9.44.9 exist.
+4. Whether generalized Hahn data with $\tau(F^\sharp) = 2$ and a center $\mu\theta$ as in Corollary 9.44.9 exist. Under the hypothesis (Gen) of Section 9.53 they exist (Theorem 9.53.18). Whether they exist when the $c_n$ lie in the algebraic closure of $\mathbb{F}_p$, for example for the literal E2 and E8, is open.
 5. The cell of $F^\flat$ for Example 9.34.7, which by Corollary 9.44.13 asks whether $\operatorname{dist}(Z, U) > 1$, and more generally the cell of $F^\flat$ in case 2 of Proposition 9.44.12. Theorem 9.51.9 answers the threshold question: $\operatorname{dist}(Z, U) = \frac12$, so Example 9.34.7 lies in case 2. The cell stays open.
 6. The full Artin-Schreier half for E4, E6 and E7: the condition of Proposition 9.41.14, and the removal lemma in $Y$-degree at least $5$.
 7. Whether some member of regime (A) lies in (O2).
@@ -452,14 +452,14 @@ This statement is not in Lean.
 
 1. It does not prove that (O2) is empty, and it does not find a field of (O2). Target T5 stays open.
 2. It does not decide whether every immediate algebraic extension of $L$ over a one-class base is dependent on $L(Z)$, or whether $L$ is relatively separably algebraically closed in $H$.
-3. It does not find members of regime (A) with $\tau = 2$ whose centers lie in $F^h$, and it does not decide side 2 of (G2) for the known members with $\tau = 2$.
+3. It does not find members of regime (A) with $\tau = 2$ whose centers lie in $F^h$ (Section 9.53 finds them under the hypothesis (Gen)), and it does not decide side 2 of (G2) for the known members with $\tau = 2$.
 4. It does not decide the cell of $F^\flat$ for any member of regime (A) in case 2 of Proposition 9.44.12, in particular for Example 9.34.7. Theorem 9.51.9 places Example 9.34.7 in case 2, but it does not decide the cell either.
 5. It does not prove the Artin-Schreier half for E4, E6 and E7, and it does not show that the removal lemma fails for them in any degree.
 6. It does not prove FIN on (O2).
 
 ### The next step
 
-Over the one-class bases, the separable defect now exists, so side 1 of (G2) can fail, and it does fail for the members of Theorem 9.44.6. These members have $\tau \le 1$. Three steps are in order. First, decide whether data with $\tau = 2$ and a center $\mu\theta$ exist (Corollary 9.44.9). Such data are not counterexamples to statement (b) of Corollary 9.19.6, so a negative answer would remove them from the search. Second, decide whether $L$ has an independent Artin-Schreier defect extension over E2. Third, for E4, E6 and E7, count the extra candidates of Lemma 9.33.12 that the relations of Proposition 9.44.18 create, and decide whether $S_{g'}(c)$ can vanish.
+Over the one-class bases, the separable defect now exists, so side 1 of (G2) can fail, and it does fail for the members of Theorem 9.44.6. These members have $\tau \le 1$. Three steps are in order. First, decide whether data with $\tau = 2$ and a center $\mu\theta$ exist (Corollary 9.44.9). Section 9.53 builds them under the hypothesis (Gen), and the question stays open when the $c_n$ lie in the algebraic closure of $\mathbb{F}_p$. Such data are not counterexamples to statement (b) of Corollary 9.19.6, so a negative answer would remove them from the search. Second, decide whether $L$ has an independent Artin-Schreier defect extension over E2. Third, for E4, E6 and E7, count the extra candidates of Lemma 9.33.12 that the relations of Proposition 9.44.18 create, and decide whether $S_{g'}(c)$ can vanish.
 
 ### Status
 
