@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.14.12] - 2026-12-05
+
 ### Added
 
 - Volume 9, Chapter 9 (The proof of Target T5): Section 9.67 (Center reduction, the family C and the question Q_C). Theorem 9.67.1 reduces a generalized Hahn datum with a center of Krasner form to the field $h(K_0(\theta, w))$, and Theorem 9.67.2 extends Corollary 9.64.14 to the family $\mathcal{C}_2$ for $p = 2$ and to the subfamily $\mathcal{C}_{\ge}$. Proposition 9.67.4 applies Corollary 9.60.7 at every center: the transcendental type on either side, or condition (b) alone, gives M, so a datum of (O2) is tied on both sides at each center. Corollary 9.67.5 shows that (W) for the remainder of one center in $F^h$ excludes (O2), Corollary 9.67.6 shows that the first levels at a center are not algebraically maximal on (O2), and Corollary 9.67.8 excludes the members of $\mathcal{C}$ with generic remainders, among them Example 9.64.15. Over a countable field such as $\overline{\mathbb{F}}_p$, a counting argument replaces generic coefficients: Theorem 9.67.10 gives uncountably many data with a center in $F^h$ that are not in (O2) and satisfy M when $\tau = 2$, over the explicit bases $Y_2$ and $Y_3$ of Proposition 9.67.9. Remark 9.67.13 shows that no such series lies in $\operatorname{cl}(\emptyset)$. Question 9.67.16 (Q$_C$) asks whether some datum over $Y_2$ or $Y_3$ lies in (O2), Proposition 9.67.15 gives its equivalent forms, and Corollary 9.67.17 lists the necessary conditions (C1) to (C7) on a positive answer.
