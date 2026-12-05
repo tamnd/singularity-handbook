@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.14.4] - 2026-12-05
+
 ### Added
 
 - Volume 9, Chapter 12 (The patching statement): Section 12.20 gets a subsection on toric pairs. Theorem 12.20.83 gives the certificates of depth 12 of the classes $O_1$ and $O_2$ in full, checked independently of Theorem 3.27.20. Theorem 12.20.85 realizes each regular cone in the octant as the cone of an M2-shaped point, so $\mathrm{RSF}$ at the points of $N_3$ gives toric $\mathrm{RSF}_3$ over $k(t)$ without the unreachability conjecture (Corollary 12.20.87). Proposition 12.20.90 proves toric local strong factorization along a vector of rational rank 1 or 2, and with Karu's theorem in rank 3 it gives local strong factorization along each valuation for toric pairs over each field and for monomial M2 pairs with any cone (Theorems 12.20.91 and 12.20.92, Corollaries 12.20.93 and 12.20.94). Proposition 12.20.95 shows that the passage from these local results to $\mathrm{RSF}$ is as hard as toric $\mathrm{RSF}_3$, and Problem 12.20.97 states the uniform toric statements with the literature on the conjecture of Oda. Corollary 12.20.70 now covers all cones with entries at most 6, and Remark 12.20.76, part 2, is now proved (#736).
