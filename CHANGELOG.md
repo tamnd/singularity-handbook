@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.13.18] - 2026-12-05
+
 ### Added
 
 - Volume 9, Chapter 9 (The proof of Target T5): Section 9.34 (The known members of regime (A) have the property M). Lemma 9.34.1 and Proposition 9.34.2 extend the data of Hahn type to every prime $p$ and compute $\tau$ from the pair $(Y, z)$. Theorem 9.34.4 shows that every member of regime (A) that is algebraic over $L_\emptyset(Y)$ gives a field with $\tau = 1$ and M, and Proposition 9.34.6 and Example 9.34.7 show that the inseparable case of Proposition 9.8.22 occurs on data of T5-R. Theorem 9.34.8 gives members of regime (A) with $\tau = 2$ when $k$ has infinite transcendence degree, and the Frobenius exchange $K_0(Y, z) = K_0(z, w^p)$ proves M for them (Theorem 9.34.9 and Corollary 9.34.11), so they are not in (O2). Theorem 9.34.15 computes the distance of a product of two class series for $p \ge 3$, with the six values of Example 9.34.16. Theorem 9.34.19 replaces the finite depth of Proposition 9.33.42 by the condition (NR), with the base $(6 - 4\sqrt2)^n$ of infinite depth (Example 9.34.21). Question 9.34.13 and the cell of the new fields stay open. From the round 27 research notes and the referee report on them.
