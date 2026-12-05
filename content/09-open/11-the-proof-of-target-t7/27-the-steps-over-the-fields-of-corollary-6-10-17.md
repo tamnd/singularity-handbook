@@ -267,7 +267,7 @@ In the coordinates $(\tau, x_1)$ the first entry of the sequence is $0$. This is
 
 **Problem 11.27.13 (the distances of the base after the root of $t$).** Let $c$ be a sequence in $k$ with (G), or with (G$\infty$). Let $L_0 = \mathbb{F}_c(t^{1/p})$, the closure of $k(x, t^{1/p})$ in $H$, which is the kernel of $\bar D_X$ in $\mathbb{F}_{c^{1/p}}$ (Proposition 11.27.11, part 3). Is each distance of $L_0$ rational, that is, $D(L_0) \subseteq \mathbb{Q}$? More generally, is $D(\mathbb{F}_c(s_0^{1/p})) \subseteq \mathbb{Q}$ for each $s_0 \in \mathbb{F}_c \setminus \mathbb{F}_c^p$?
 
-This statement is not in Lean. The general statements that it serves are `Singularity.LocalUniformizationWildCorankOne p 3` and `Singularity.StepByPthRootProblem p m`, stated and open.
+This statement is not in Lean. The general statements that it serves are `Singularity.LocalUniformizationWildCorankOne p 3`, stated and open, and `Singularity.StepByPthRootProblem p m`, proved with the one named hypothesis `LimitStepFactsRF` (tamnd/singularity-lean#1025, Section 7.12).
 
 Status: open in this handbook.
 

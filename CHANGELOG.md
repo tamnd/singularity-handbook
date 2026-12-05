@@ -13,6 +13,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 ### Changed
 
 - Volume 9, Section 7.4: the Lean lines of Lemmas 7.4.36, 7.4.38 and 7.4.39, Proposition 7.4.40 and Theorem 7.4.41 (box K2, tamnd/singularity-lean#1022, tamnd/singularity-lean#1023 and tamnd/singularity-lean#1026).
+- Volume 9, Sections 6.7, 6.11, 6.12, 7.1, 7.4, 7.9, 7.12, 11.27, 13.9 and 13.11 and the introduction of Chapter 7: the Lean lines of (UP$_m$) after tamnd/singularity-lean#999, tamnd/singularity-lean#1002, tamnd/singularity-lean#1009, tamnd/singularity-lean#1011 and tamnd/singularity-lean#1025. Lean proves `StepByPthRootProblem p m` for each $m$ with the one named hypothesis `LimitStepFactsRF`, the quoted input of Lemma 7.5.21 in Setting RF (`T3NonFGAssembly.stepByPthRootProblem_holds`). Section 7.12 has a new subsection "The proof in Lean" that follows this proof: link L1, the coordinate step with Theorem 6.7.4 in Setting RF, link L9 for the closure $\mathbb{E}'$, the transport back to $\mathbb{E}$, the chain and the finitely generated case. Box D12 is done, and box D10 is not needed. On paper (UP$_m$) stays open for $m \ge 3$, and Target T3 is not proved.
 
 ## [0.13.17] - 2026-12-05
 
