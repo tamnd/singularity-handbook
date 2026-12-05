@@ -163,7 +163,7 @@ This statement is not in Lean.
 
 Let $B$ be henselian, and let $B(\theta')/B$ be a defect step. By Lemma 4.5.2, $\nu(\theta' - B)$ has no largest element. The distance is finite: otherwise $\theta'$ lies in the completion of $B$, and a henselian field of rank one is separably closed in its completion, so $\theta' \in B$. (Remark 9.6.8, item (B2), uses the same fact.) By the first part, $\theta'$ is a t-element over $B$. But $\theta'$ is algebraic over $B$, and the test with $\alpha = \theta'$ fails. So there is no defect step. The last claim is the first part together with Lemma 4.5.2. $\square$
 
-Remark 9.6.8 shows that (AM$^*$) fails for $N_1$ when $t_1$ is the element of Proposition 4.4.5. We do not know whether (AM$^*$) holds for $N_1$ for some $t_1$ with $\lambda_1 < \infty$. This is the negation of part 2 (NAM) of Question 9.7.4 at $V = t_1$.
+Remark 9.6.8 shows that (AM$^*$) fails for $N_1$ when $t_1$ is the element of Proposition 4.4.5. (AM$^*$) can hold for $N_1$ with $\lambda_1 < \infty$. This is the negation of part 2 (NAM) of Question 9.7.4 at $V = t_1$. By Fact (K4) of Section 9.37, an algebraically maximal field satisfies (AM$^*$). So (AM$^*$) holds for the field $h(K_0(w))$ of Corollary 9.31.7, and for $N_1$ of any data with $t_1 = w$, where $\lambda_1 = \operatorname{dist}(w, K_0) < \infty$. Corollary 9.41.5, part 3, gives another such field. So (NAM) has the answer no (Section 9.81).
 
 ### The relative tame descent
 
@@ -528,7 +528,7 @@ The section reduces the second level tame descent to the type of one coordinate,
 - The case $\mu^* = 0$, the place of (O3).
 - The attainment of $\mu^*$ when $\mu^* < 0$. Attainment fails in general (Theorem 9.32.21 (a), Corollary 9.32.22): there is a defect step over $N_2$ of neither kind with $\mu^* = 1 - \sqrt2 < 0$ not attained. The question is whether such a step is still decided by another pair, as it is there (the partner $t_2$).
 - The hypothesis (H2) of Corollary 9.6.17 without (AM$^*$). By Proposition 9.26.21 it is a statement over $N_1$ about the single element $\theta^*$. Without (AM$^*$) it fails in general: it fails in the data of Theorem 9.28.23 (Theorem 9.47.7). What stays open is for which steps it holds.
-- Whether (AM$^*$) holds for $N_1$ for some $t_1$ with $\lambda_1 < \infty$ (the negation of (NAM) of Question 9.7.4), and whether (AM$^*$) for $N_1$ passes to $N_1(y)$.
+- Whether (AM$^*$) for $N_1$ passes to $N_1(y)$. (AM$^*$) holds for $N_1$ for some $t_1$ with $\lambda_1 < \infty$, by Corollaries 9.31.7 and 9.41.5, part 3, so (NAM) of Question 9.7.4 has the answer no (Section 9.81).
 - The tame descent statement of Remark 9.26.16 in general, and which steps of the chain of Proposition 9.6.7 satisfy the hypotheses of Lemma 9.26.15.
 - All forms of these results over the fields $L_i$ of the chain. They need Proposition 9.6.10 over $L_i$, which is not written.
 
@@ -549,7 +549,7 @@ Section 9.28 gives a counterexample to Question 9.6.11 (Theorem 9.28.23 and Coro
 - It does not prove T5-HR in any new cell.
 - It does not answer Question 9.6.11. It answers the first half for steps with $\mu^* > 0$, for steps with a representative of degree less than $p$, and, under (P), for steps where $\mu^* < 0$ is attained. Section 9.28 answers the question in the negative.
 - It does not prove (P1), (P2), the case $\mu^* = 0$ or the attainment of $\mu^*$. The attainment of $\mu^*$ fails in general by Corollary 9.32.22.
-- It does not prove (H2) of Corollary 9.6.17 without (AM$^*$), and it does not decide whether (AM$^*$) holds for $N_1$ for some $t_1$. Without (AM$^*$), (H2) fails in the data of Theorem 9.28.23 (Theorem 9.47.7).
+- It does not prove (H2) of Corollary 9.6.17 without (AM$^*$), and it does not decide for which $t_1$ (AM$^*$) holds for $N_1$. Corollaries 9.31.7 and 9.41.5, part 3, give some $t_1$ for which it holds. Without (AM$^*$), (H2) fails in the data of Theorem 9.28.23 (Theorem 9.47.7).
 - It does not prove the tame descent statement of Remark 9.26.16 in general. It proves it only when a t-coordinate over a base $B(y)$ with $B \subseteq L$ is given.
 - It proves nothing over the fields $L_i$ of the chain beyond Lemma 9.26.15, and it does not treat the purely inseparable part $L/L_s$ of Lemma 9.6.6.
 - It does not prove M for any new field.

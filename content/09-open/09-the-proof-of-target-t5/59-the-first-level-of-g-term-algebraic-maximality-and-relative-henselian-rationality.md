@@ -10,7 +10,7 @@ reviewed_by: []
 
 Question 9.48.12 asks for a pair of generators $(s_1, s_2)$ of $N_2$ whose first level $N' = h(k(x, s_1))$ satisfies two conditions: (i) $N'$ is separable-algebraically maximal, and (ii) $N_2 = h(N'(s))$ for some $s \in N_2$. We call this statement G-TERM'. A positive answer gives a henselian good pair, and so the termination (TERM) of Definition 9.24.17 (Proposition 9.48.9). This section studies the two conditions one at a time. Condition (i) is about the first coordinate $s_1$ alone. Condition (ii) is a relative form of henselian rationality over $N'$.
 
-Section 9.60 shows that no field of (O2) has a henselian good pair (Corollary 9.60.7, part 3). So Question 9.48.12 has a negative answer on each field of (O2). Relative to Lemma 2.6.11, it also has a negative answer at the field $F_{ex}$ of Section 9.71, which has $\tau = 1$ (Proposition 9.79.13, part 6). This fixes the scope of the present section. We study condition (i) alone, on every cell. We study G-TERM' as a route to (TERM) when $\tau(F) = 1$, which includes (O1), and when $\tau(F) = 2$ outside (O2). On (O2) we draw the contrapositive: each sufficient condition for (ii) that we prove must fail there (Corollary 9.59.23). Whether (O2) is empty is open.
+Section 9.60 shows that no field of (O2) has a henselian good pair (Corollary 9.60.7, part 3). So Question 9.48.12 has a negative answer on each field of (O2). Relative to Lemma 2.6.11, it also has a negative answer at the field $F_{ex}$ of Section 9.71, which has $\tau = 1$ (Proposition 9.79.13, part 6). Theorem 9.81.13, part 3, removes this relativity: no first coordinate of $F_{ex}$ satisfies (i), so the answer at $F_{ex}$ is negative without Lemma 2.6.11. This fixes the scope of the present section. We study condition (i) alone, on every cell. We study G-TERM' as a route to (TERM) when $\tau(F) = 1$, which includes (O1), and when $\tau(F) = 2$ outside (O2). On (O2) we draw the contrapositive: each sufficient condition for (ii) that we prove must fail there (Corollary 9.59.23). Whether (O2) is empty is open.
 
 The first main result is about condition (i). Let $s_1 \in N_2$ have a finite distance to $K_0$. Then $N'$ is separable-algebraically maximal if and only if it is algebraically maximal (Corollary 9.59.5). When $\tau(F) = 2$, every first coordinate has a finite distance (Theorem 9.59.4). So for these first levels the separable case of Proposition 9.48.8 needs no input from Lemma 2.6.11, and the same holds for Proposition 9.48.9 and for the sufficiency in Question 9.48.12. The proof uses Kaplansky's theorem, the Artin-Schreier defect of Theorem 9.44.2, and the $p$-degree of the completion (Corollary 9.24.8).
 
@@ -51,7 +51,7 @@ Finite distances. Several results need finite distances. We say that $s_1$ satis
 - $\operatorname{dist}(s_1, K_0) < \infty$.
 - $\operatorname{dist}(t, k(x, s_1)) < \infty$ for each $t \in \{t_1, t_2\}$ that is transcendental over $k(x, s_1)$.
 
-If $\tau(F) = 2$, then every $s_1 \in N_2$ that is transcendental over $K_0$ satisfies (FD). This is Theorem 9.59.4, part 2, applied to $s_1$ and to $t_1$.
+If $\tau(F) = 2$, then every $s_1 \in N_2$ that is transcendental over $K_0$ satisfies (FD). This is Theorem 9.59.4, part 2, applied to $s_1$ and to $t_1$. More generally (FD) holds for every such $s_1$ wherever (C) fails, with any $\tau$ (Theorem 9.81.3).
 
 We use the fact (HA) of the Setting of Section 9.24: if $A$ is a subfield of $\tilde\Omega$ and $\beta$ is algebraic over $A$, then $h(A)(\beta) = h(A(\beta))$.
 
@@ -114,6 +114,8 @@ This statement is not in Lean.
 *Proof.* (1) We have $\operatorname{trdeg}_kN_2 = m + 2$ (Lemma 9.1.2, part 3), and $N_2$ is algebraic over $k(x, s_1, t_1, t_2)$. The field $k(x, s_1)$ has transcendence degree $m + 1$. So $t_1$ or $t_2$ is transcendental over $k(x, s_1)$. Let $t$ be such an element, and put $E' = K_0(s_1)$. We check Definition 9.1.1. The valuation of $F'$ has rank one and is trivial on $k$. The values $\nu(x_i)$ are linearly independent over $\mathbb{Q}$. The element $s_1$ is transcendental over $K_0$, and $t$ is transcendental over $E'$, with $F' = E'(t)$. The fields $E'$ and $F'$ lie in $N_2$, so they have the value group $\Gamma$ and the residue field $k$. So $E'/K_0$ and $F'/E'$ are immediate. Finally $F'$ has transcendence degree $m + 2$ over $k$, so $N_2$ is algebraic over $F'$.
 
 (2) By part 1, $F$ is algebraic over $F'$. Lemma 9.24.16 applies to the data $(x, s_1, t)$ for $F'$. It gives $\operatorname{dist}(s_1, K_0) < \infty$ and $\operatorname{dist}(t, k(x, s_1)) < \infty$. $\square$
+
+The real reason for part 2 is the failure of (C). Theorem 9.81.3 proves (FD) for every first coordinate on each field of T5-R where (C) fails, with any $\tau$. Example 9.81.4 shows that (FD) can fail at $\tau = 1$ where (C) holds.
 
 **Corollary 9.59.5 (condition (i) is algebraic maximality when the distance is finite).** Let the data be data of Target T5. Let $s_1 \in N_2$ be transcendental over $K_0$ with $\operatorname{dist}(s_1, K_0) < \infty$, and put $N' = E_{s_1}$. By Theorem 9.59.4, part 2, this holds for every such $s_1$ when $\tau(F) = 2$.
 
@@ -232,7 +234,7 @@ We sum up what is known about the coordinates for G-TERM'. On cell 4, the first 
 
 ### Part D. Condition (ii) when the distances are finite
 
-In this part, $s_1 \in N_2$ is transcendental over $K_0$, satisfies (i) and (FD), and $N' = E_{s_1}$. By Corollary 9.59.5, $N'$ is algebraically maximal, and $(x, s_1)$ is a $p$-basis of $N'$ and of $\hat N'$. When $\tau(F) = 2$, (FD) holds for every $s_1$.
+In this part, $s_1 \in N_2$ is transcendental over $K_0$, satisfies (i) and (FD), and $N' = E_{s_1}$. By Corollary 9.59.5, $N'$ is algebraically maximal, and $(x, s_1)$ is a $p$-basis of $N'$ and of $\hat N'$. When $\tau(F) = 2$, (FD) holds for every $s_1$, and more generally wherever (C) fails (Theorem 9.81.3).
 
 **Proposition 9.59.13 (necessary conditions for (ii)).** Let $s_1$ satisfy (FD) and (i), and assume (ii).
 
@@ -468,7 +470,7 @@ This statement is not in Lean.
 
 **Question 9.59.28 (a first coordinate with (i) on cell 4).** Let the data be data of T5-R in cell 4. Is there $s_1 \in N_2$, transcendental over $K_0$, such that $E_{s_1}$ is separable-algebraically maximal and $N_2/E_{s_1}$ is separable?
 
-Status: open. A question of this project from the G-TERM research notes, checked by the referee report on them. By Proposition 9.59.8, $s_1$ cannot be the first member of a generating pair of $F$. The question is meaningful on (O2) as well. There a positive answer for all fields, with a positive answer to Question 9.59.26, would make (O2) empty (Corollary 9.59.23, part 4, and Theorem 9.70.3).
+Status: open. A question of this project from the G-TERM research notes, checked by the referee report on them. By Proposition 9.59.8, $s_1$ cannot be the first member of a generating pair of $F$. The question is meaningful on (O2) as well. There a positive answer for all fields, with a positive answer to Question 9.59.26, would make (O2) empty (Corollary 9.59.23, part 4, and Theorem 9.70.3). Section 9.81 settles part of the question. At the field $F_{ex}$ of Section 9.71 the answer is negative (Theorem 9.81.13, part 4). On the fields of cell 4 in Setting NB of Section 9.81 a positive answer is the statement (AM$_E$) (Theorem 9.81.7). On (O1-bi) the question becomes Question 9.81.15.
 
 This statement is not in Lean.
 
@@ -488,7 +490,7 @@ This statement is not in Lean.
 
 ### What stays open
 
-- Question 9.59.28: whether some $s_1 \in N_2 \setminus F$ satisfies (i) on cell 4, with $N_2/E_{s_1}$ separable.
+- Question 9.59.28: whether some $s_1 \in N_2 \setminus F$ satisfies (i) on cell 4, with $N_2/E_{s_1}$ separable. The answer is negative at $F_{ex}$, and on the part of (O1) that is not bi-closed the question is (AM$_E$) (Section 9.81). On (O1-bi) it is Question 9.81.15.
 - Condition (ii) itself over an algebraically maximal first level.
 - (DEG-p) and the existence of points, Question 9.59.26, and its form along a tower, Question 9.75.19.
 - Existential closedness of the first level, Question 9.59.27.

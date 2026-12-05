@@ -435,6 +435,7 @@ This statement is not in Lean.
 4. For $F_\pi$: whether it is cl-rigid, whether $F_\pi \cap \hat K_0 = K_0$, and whether it lies in (O). If it lies in (O) and $p \ge 3$, it is a one-sided test field for (N2-K).
 5. For $F_\pi$ with $p = 2$: whether $S_{L_{t_2}}$ is dense without [KT18].
 6. The two branches of route (a) in Remark 9.80.17, item 1.
+7. Question 9.81.15: a first coordinate with condition (i) of Section 9.59 on (O1-bi). Such a first coordinate breaks exchange inside $F^h$ (Proposition 9.81.11).
 
 ### Exercises
 

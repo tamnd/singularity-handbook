@@ -402,6 +402,8 @@ The equivalence of a datum with M in part 2 uses that $F$ is not bi-closed. The 
 
 Remark. Question 9.8.24 asks whether $\eta$ algebraic over $L_u$ gives $u$ algebraic over $L_\eta$. On $F_{ex}$ the pair $(u, \eta) = (t_2, t_1)$ does not test it, because $t_1$ is transcendental over $L_{t_2}$ (Theorem 9.71.9, part 4). An earlier form of Corollary 9.71.11 had a branch through this question. The branch does not occur.
 
+Section 9.81 adds four statements to the list of part 4. Each of them implies M($F$): (S1) at each field of (O) with $\tau = 1$; (TERM-1) at each such field; FIN at $E$ at each field of (O1) whose data are not bi-closed; and a positive answer to Question 9.81.14. The reason is that each of them fails at $F$, so $F \notin$ (O), and part 3 applies (Theorem 9.81.13, part 6).
+
 The next corollary states what the exchange property can do for the case $\tau = 1$.
 
 **Corollary 9.71.12 (the form of exchange that the case $\tau = 1$ can use).**
