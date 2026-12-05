@@ -91,7 +91,7 @@ Corollary 11.12.3 gives the same conclusion with no hypothesis, and adds a good 
 
 Status: open. The statement on local uniformization is the proposition `Singularity.LocalUniformizationWildCorankOne p 3` in Lean. It is stated and open.
 
-What is missing. A method that gives local uniformization, or M, for a wild field of the Setting with $m = 3$. Chapter 7 reduces this to the step by a $p$-th root (UP$_3$) of Definition 7.1.2 (Theorem 7.1.3, part 2), which is open (Problem 6.11.13). The Lean form of (UP$_m$) is the proposition `Singularity.StepByPthRootProblem p m`, stated and open.
+What is missing. A method that gives local uniformization, or M, for a wild field of the Setting with $m = 3$. Chapter 7 reduces this to the step by a $p$-th root (UP$_3$) of Definition 7.1.2 (Theorem 7.1.3, part 2), which is open on paper (Problem 6.11.13). The Lean form of (UP$_m$) is the proposition `Singularity.StepByPthRootProblem p m`, and Lean proves it for each $m$ with no named hypothesis (tamnd/singularity-lean#1035). The step from (UP$_3$) to local uniformization, Theorem 7.1.3, is not proved in Lean.
 
 What is known. All of the following are claims with written proofs that no outside expert has read.
 
