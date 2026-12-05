@@ -89,9 +89,9 @@ Corollary 11.12.3 gives the same conclusion with no hypothesis, and adds a good 
 
 **Problem 11.9.5 (Target T7 in the wild part of the cell 4).** Let $n = 4$. Prove T7$^{\mathrm{rc}}$ in the wild part of the cell 4. Equivalently (Theorem 11.9.3, part 2), prove local uniformization for each pair of $\mathcal{C}(4, k)$ with $s = 1$ and $\dim_{\mathbb{F}_p}\Gamma/p\Gamma \le 2$.
 
-Status: open. The statement on local uniformization is the proposition `Singularity.LocalUniformizationWildCorankOne p 3` in Lean. It is stated and open.
+Status: open. The statement on local uniformization is the proposition `Singularity.LocalUniformizationWildCorankOne p 3` in Lean. Lean proves it with no named hypothesis (`Singularity.T3Main.localUniformizationWildCorankOne_holds`, tamnd/singularity-lean#1065). On paper it stays open by the policy of Theorem 13.9.7, because its written proof, Theorem 7.14.1, has no outside reading.
 
-What is missing. A method that gives local uniformization, or M, for a wild field of the Setting with $m = 3$. Chapter 7 reduces this to the step by a $p$-th root (UP$_3$) of Definition 7.1.2 (Theorem 7.1.3, part 2), which is open on paper (Problem 6.11.13). The Lean form of (UP$_m$) is the proposition `Singularity.StepByPthRootProblem p m`, and Lean proves it for each $m$ with no named hypothesis (tamnd/singularity-lean#1035). The step from (UP$_3$) to local uniformization, Theorem 7.1.3, is not proved in Lean.
+What is missing. A method that gives local uniformization, or M, for a wild field of the Setting with $m = 3$. Chapter 7 reduces this to the step by a $p$-th root (UP$_3$) of Definition 7.1.2 (Theorem 7.1.3, part 2), which is open on paper in the sense of the policy of Theorem 13.9.7 (Problem 6.11.13). Theorem 7.14.1 gives a written proof that no outside expert has read. The Lean form of (UP$_m$) is the proposition `Singularity.StepByPthRootProblem p m`, and Lean proves it for each $m$ with no named hypothesis (tamnd/singularity-lean#1035). Lean proves the Lean form of Target T3 with no named hypothesis (tamnd/singularity-lean#1065).
 
 What is known. All of the following are claims with written proofs that no outside expert has read.
 
