@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.14.14] - 2026-12-06
+
 ### Added
 
 - Volume 9, Chapter 11 (The proof of Target T7): Section 11.40 (The termination of the Newton process), on Problem 11.38.13, part 1. The height of the leading line does not grow under a Newton step and drops when the kernel vector has a last coordinate of absolute value at least $2$ (Lemma 11.40.3). An infinite sequence of chain steps would give a transcendental arc, and a rigidity lemma rules it out for every $m$ (Theorem 11.40.9). So the Newton process with chain steps stops for $m = 1$ (Theorem 11.40.10). An explicit algebraic arc in characteristic $2$ gives a formal process that never stops, so in characteristic $2$ no function of the finite data $(F, \nu(x), \nu(t), c)$ of a pair drops at each degenerate step (Example 11.40.13, Proposition 11.40.14). Problem 11.38.13 stays open for $m = 2$, the case $m = 2$ outside the monoid is Problem 11.40.16, and Problem 11.35.11 stays open. For $m \le 2$ these results are about the method. Six exercises with solutions in Section 11.39. Results of this project, not in a journal.
