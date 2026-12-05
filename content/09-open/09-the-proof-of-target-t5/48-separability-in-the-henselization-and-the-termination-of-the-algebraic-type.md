@@ -174,6 +174,8 @@ The triple $(x, t_1, t_2)$ is a $p$-basis of $N_2$ (Lemma 9.6.6, part 3). Let $\
 
 Equality holds if and only if $\mathcal B$ is linearly independent over $\hat N_2^p$. The Frobenius map is an injective ring homomorphism of $\tilde\Omega$, so this holds if and only if the set $\mathcal B^{1/p}$ of the $p$-th roots of the elements of $\mathcal B$ is linearly independent over $\hat N_2$. The set $\mathcal B^{1/p}$ is a basis of $N_2^{1/p}$ over $N_2$, since $\mathcal B$ is a basis of $N_2$ over $N_2^p$. Linear disjointness may be tested on one basis. So equality holds if and only if $\hat N_2/N_2$ is separable. The last claim now follows from parts 1 and 2 with $N = N_2$. $\square$
 
+Part 3 is a case of Proposition 9.72.2, part 1, applied to the top $N_2(\eta)$, whose $p$-degree is $p^{m+2}$ by Lemma 9.8.18. That proof needs no henselization and no $p$-basis of a fixed form.
+
 **Example 9.48.7 (a dense step and a discontinuous derivation).** Take the data of Example 3.60.14, with $p = 2$ and $m = 2$. They are data of T5-R, as we saw after Proposition 9.48.1. Part 8 of that example gives $\varepsilon \in \hat N_2 \setminus N_2$ with
 $$\varepsilon^2 = t_2^2 + t_1 + x_1 \in N_2.$$
 So $N_2(\varepsilon)$ is a dense immediate purely inseparable step, and Proposition 9.48.6 applies. The derivation $\partial_{t_1}$ of the $p$-basis $(x_1, x_2, t_1, t_2)$ has $\partial_{t_1}(\varepsilon^2) = 1$. But $\varepsilon^2$ is a limit of squares of elements of $N_2$, on which $\partial_{t_1}$ vanishes. So $\partial_{t_1}$ is not continuous. Also $\operatorname{pdeg}(\hat N_2) = 3 = m + 1$ (Remark 3.60.18), as part 3 requires.

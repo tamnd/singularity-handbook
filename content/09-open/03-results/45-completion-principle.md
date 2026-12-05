@@ -298,6 +298,8 @@ Status: open.
 
 In Example 3.45.14 the answer is yes, because another base exists. We do not know an argument that works from $E$ alone.
 
+Section 9.72 studies the question, and it stays open. Each dense step lies in the completion of its base and is given by an element of $(E \cap \hat E^p) \setminus E^p$ (Lemma 9.72.1). For $k$ perfect, $F$ is the top of such a step if and only if $[\hat F : \hat F^p] < [F : F^p]$ (Proposition 9.72.2). The answer is yes when the value group is $\mathbb{Z}$ and the residue field is $k$, with $k$ perfect (Proposition 9.72.8). A condition on one state of $E$ gives M($F$) (Theorem 9.72.10). In Target T5 the question gives nothing at full $p$-degree (Corollary 9.72.4), and on the deficient fields of the class (O) that are not bi-closed it has a test for a negative answer (Corollary 9.72.14).
+
 ### The polynomial extension of a state
 
 Steps 2 and 4 of the proof of Proposition 3.45.10 use neither density nor the choice of $\mu$ and $c$. The next lemma states them for a general state, so that other proofs can cite them (Theorem 3.58.7).
