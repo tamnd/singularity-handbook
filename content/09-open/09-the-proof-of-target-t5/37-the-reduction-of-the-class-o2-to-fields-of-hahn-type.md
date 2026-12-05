@@ -225,7 +225,7 @@ This statement is not in Lean.
 
 **Corollary 9.37.9 (outside regime (A), every $p$, $\tau = 2$).** Let $p$ be any prime, and let $(Y, z)$ be a datum of Hahn type with $\tau(F) = 2$ that is not in regime (A) for $B$. Then M($F$) holds, so $F$ is not in (O2).
 
-Status: a result of this project from the round 28 research notes, checked by the referee report on them, after a repair, which we apply: the statement needs $\tau(F) = 2$. For $p = 2$ Corollary 9.33.53 gives more, with no condition on $\tau$. For $p \ge 3$ and $\tau(F) \le 1$ the property M outside regime (A) still needs the form of Corollary 9.33.53 for $p \ge 3$, which Remark 9.33.55 expects but does not prove, or another argument. The proof in this section has not had an outside reading.
+Status: a result of this project from the round 28 research notes, checked by the referee report on them, after a repair, which we apply: the statement needs $\tau(F) = 2$. For $p = 2$ Corollary 9.33.53 gives more, with no condition on $\tau$. For $p \ge 3$ and $\tau(F) \le 1$ the property M outside regime (A) needed the form of Corollary 9.33.53 for $p \ge 3$, which Remark 9.33.55 expects. Section 9.39 proves it: Corollary 9.39.8, part 2, removes the condition $\tau(F) = 2$ for every $p$, and gives the statement for every generalized Hahn datum. The proof in this section has not had an outside reading.
 
 This statement is not in Lean.
 
@@ -391,7 +391,7 @@ The members of regime (A) over these bases have the form $z = \mu Z + w$. Those 
 5. The cell of the flat field $F^\flat$ in Proposition 9.37.13 and Remark 9.37.14. A cell 4 answer would answer Question 9.8.26.
 6. The bases with $0 \in R$ and $|R| \ge 2$ (Remark 9.33.35). The divisibility argument of Theorem 9.37.16 does not apply, because $Y_0$ is a partial sum of $Y$ and not a function of $Y$.
 7. Sequences without (SEP).
-8. Case B for $p \ge 3$ (Remark 9.33.34), and the form of Corollary 9.33.53 for $p \ge 3$, which is still needed for M on data of Hahn type with $\tau \le 1$ outside regime (A).
+8. Case B for $p \ge 3$ (Remark 9.33.34). The form of Corollary 9.33.53 for $p \ge 3$, which was needed for M on data of Hahn type with $\tau \le 1$ outside regime (A), is Corollary 9.39.8, part 1.
 9. Bases of irrational breadth (Remark 9.37.8): their algebraic maximality and their regime (A). Whether every field of (O2) has a first generator $W$ inside $F^h$ with $\operatorname{dist}(W, K_0) \in \Gamma$.
 10. Whether a field of (O2) has a valued embedding into $H$ over $E$ with $t_1 \mapsto y(t_1)$, the relative form of Question 9.23.11, part 1.
 
