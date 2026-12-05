@@ -53,7 +53,7 @@ The field $k_2$ lies in $\mathcal{O}_{\nu_2}$, because it is integral over $k$, 
 
 Status: elementary, given the fundamental inequality [EP, Section 3.3]. Parts 1 to 3 are the classical theory of the decomposition group in a new form; part 3 also follows from the conjugacy of extensions [EP, Theorem 3.2.15]. We give a proof that uses only the fundamental inequality.
 
-Lean: this statement is not in Lean. The inclusion $H_{\nu_2} \subseteq \operatorname{Gal}(k_2/k_{\mathrm{dec}})$ in step 1 of the proof is a good small target.
+Lean: step 1 of the proof, the inclusion $H_{\nu_2} \subseteq \operatorname{Gal}(k_2/k_{\mathrm{dec}})$, is `Singularity.T0GaloisDescent.fix_of_mem_decField` (tamnd/singularity-lean#1126). The field $k_{\mathrm{dec}}$ of Definition 14.13.2 is `Singularity.T0GaloisDescent.decField`, with $k \subseteq k_{\mathrm{dec}} \subseteq k_2$ in `inf_le_decField` and `decField_le`. In the Lean form, $F$, $k_2$ and $\mathcal{O}_{\nu_2}$ are a subfield, a subfield and a valuation ring of $F_2$, and $\sigma \in H_{\nu_2}$ is the hypothesis $\sigma(b) \in \mathcal{O}_{\nu_2} \Leftrightarrow b \in \mathcal{O}_{\nu_2}$. Steps 2 to 4 and parts 1 to 5 are not in Lean, because they use the fundamental inequality.
 
 *Proof.* Step 1. Let $\sigma \in H_{\nu_2}$ and $\lambda \in k_{\mathrm{dec}}$, with $a \in \mathcal{O}_\nu$ and $\lambda - a \in \mathfrak{m}_{\nu_2}$. Then $\sigma(\mathfrak{m}_{\nu_2}) = \mathfrak{m}_{\nu_2}$ and $\sigma(a) = a$, so $\sigma(\lambda) - a \in \mathfrak{m}_{\nu_2}$, and $\sigma(\lambda) - \lambda \in \mathfrak{m}_{\nu_2} \cap k_2 = 0$. So $H_{\nu_2} \subseteq \operatorname{Gal}(k_2/k_{\mathrm{dec}})$, and $|H_{\nu_2}| \le [k_2 : k_{\mathrm{dec}}]$.
 
@@ -79,7 +79,7 @@ So the extensions of the constants are unramified in the strongest sense: the va
 
 Status: elementary, given Lemma 14.5.15 and [Mat, Theorems 9.3 and 23.7].
 
-Lean: this statement is not in Lean.
+Lean: part 4 is `Singularity.T0GaloisDescent.center_ne_of_not_mem_decomposition` (tamnd/singularity-lean#1126), with the main step in `Singularity.T0GaloisDescent.fix_of_residueInBase`. The Lean form takes the inclusion $\operatorname{Gal}(k_2/k_{\mathrm{dec}}) \subseteq H_{\nu_2}$ of Proposition 14.13.3, part 1, as a hypothesis. It states (C) for each $\lambda \in k_{\mathrm{dec}}$ in the form $\lambda s - b \in x_2$ with $b, s \in A_2 \cap F$ and $s \notin x_2$, which (C) implies. Its conclusion is that $\sigma$ does not map $x_2$ into $x_2$. Parts 1, 2, 3 and 5 are not in Lean.
 
 *Proof.* 1. The first two claims are Proposition 14.10.4, part 3. By Lemma 14.5.15, $A_2^H = (A \otimes_k k_2)^H = A$. Since $\sigma(A_2) = A_2$ and $A_2 \subseteq \mathcal{O}_{\nu_2}$, we get $A_2 \subseteq \sigma(\mathcal{O}_{\nu_2})$, and the center of $\nu_2 \circ \sigma^{-1}$ is $\sigma(\mathfrak{m}_{\nu_2}) \cap A_2 = \sigma(x_2)$.
 
@@ -103,7 +103,7 @@ So under (C) the centers of the conjugates of $\nu_2$ on $A_2$ are $[k_{\mathrm{
 
 Status: elementary.
 
-Lean: this statement is not in Lean. Parts 2 and 4 are good small targets.
+Lean: parts 1, 2 and 4 are in `Singularity.T0GaloisDescent` (tamnd/singularity-lean#1126). Part 1 is `exists_isMinimal` and `chart_le_integer`. Part 2 is `centerLocalization_eq_of_le`, where `centerLocalization v C` is the ring of the fractions $a/s$ with $a, s \in C$ and $\mu(s) = 0$, the local ring at the center when $C \subseteq \mathcal{O}_\mu$; the Lean form does not need $C_2 \subseteq \mathcal{O}_\mu$. Part 4 is `isMinimal_prod` and `chart_prod`, for a finite family of ideals; the chart is the ring that $R$ and the rings $R[I_j/f_j]$ generate, and the Lean form needs only $f_j \in I_j$ and $f_j \ne 0$. Parts 3 and 5 are not in Lean.
 
 *Proof.* 1. Let $g_1, \dots, g_t$ generate $I$, and let $f$ be a $g_j$ of least value. Each $g \in I$ is $\sum r_j g_j$ with $r_j \in R \subseteq \mathcal{O}_\mu$, so $\mu(g) \ge \mu(f)$, and $g/f \in \mathcal{O}_\mu$.
 
@@ -129,7 +129,7 @@ Then there are a nonzero ideal $I$ of $A$ and a $\nu$-minimal $f \in I$ such tha
 
 Status: elementary, given Lemma 14.5.15, Proposition 14.10.4 and [Mat, Theorem 23.7 (i)]. Condition (C) is not needed. The case of an $H$-stable ideal is a restatement of the problem (Remark 14.13.14, part 4). The content of the theorem is that an ideal stable only under $H_{\nu_2}$ is enough, if it has (b).
 
-Lean: this statement is not in Lean. A Lean proof needs Lemma 14.13.5, the descent of $H$-stable ideals (Lemma 14.5.15 for ideals), and the flat descent of regularity.
+Lean: this statement is not in Lean. A Lean proof needs Lemma 14.13.5, the descent of $H$-stable ideals (Lemma 14.5.15 for ideals), and the flat descent of regularity. Lemma 14.5.15 for ideals of $A \otimes_k k_2$ is `Singularity.T0GaloisDescent.ideal_eq_map_comap` (tamnd/singularity-lean#1126), and the flat descent of regularity is `Singularity.Algebra.isRegularLocalRing_of_flat`. The transfer from $A \otimes_k k_2$ to $A_2$ (Proposition 14.10.4, part 3) and parts 3 and 5 of Lemma 14.13.5 are not in Lean.
 
 *Proof.* If $I_2$ is stable under $H$, put $K = I_2$ and go to step 3. In the other case we use steps 1 and 2.
 
