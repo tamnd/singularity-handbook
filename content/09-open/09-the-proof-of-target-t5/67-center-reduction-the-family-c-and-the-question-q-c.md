@@ -304,13 +304,13 @@ Status: a result of this project from the research notes on the question Q$_C$, 
 
 This statement is not in Lean.
 
-**Remark 9.67.13 ($Y \notin \operatorname{cl}(\emptyset)$).** Let $Y = \sum_nc_nu^{e_n}$ be any series as in Definition 9.37.1, part 1, with $c_n \in k^\times$ and $e_n \in \Gamma$ increasing strictly to a real number $\lambda$. Then $Y \notin \operatorname{cl}(\emptyset)$. In particular $Y_2, Y_3 \notin \operatorname{cl}(\emptyset)$, and the base series of every one-class setting lies outside $\operatorname{cl}(\emptyset)$.
+**Remark 9.67.13 ($Y \notin \operatorname{cl}(\emptyset)$).** Let $Y = \sum_nc_nu^{e_n}$ with $c_n \in k^\times$ and $e_n \in \Gamma$ increasing strictly to a real number $\lambda$, with no bound on $\lambda$. Definition 9.37.1, part 1, is the case $\lambda \le 0$, and (S3) allows any $\lambda$. Then $Y \notin \operatorname{cl}(\emptyset)$. In particular $Y_2, Y_3 \notin \operatorname{cl}(\emptyset)$, and the base series of every one-class setting lies outside $\operatorname{cl}(\emptyset)$.
 
 Status: checked by the author of this section, not by a referee. The referee report on the question Q$_C$ lists $Y_p \notin \operatorname{cl}(\emptyset)$ as open. The proof below uses only Theorem 9.37.2, part 3, Lemma 9.6.1, part 1, and Lemma 9.8.2, part 3, so we state it as proved.
 
 This statement is not in Lean.
 
-*Proof.* By Theorem 9.37.2, part 3, $Y$ is transcendental over $K_0$, of transcendental type over $K_0$, and $\operatorname{dist}(Y, K_0) = \lambda < \infty$. Lemma 9.6.1, part 1, with $\Omega' = \mathbb{M}_\Gamma$ and $L = K_0$, gives $\nu(Y - a) < \lambda$ for each $a \in K_0^{ac}$. So $\operatorname{dist}(Y, K_0^{ac}) \le \lambda < \infty$, and Lemma 9.8.2, part 3, gives $Y \notin \operatorname{cl}(\emptyset)$. When $Y$ lies in the completion $\hat F$ of the field of a datum, for example $Y \in F^\sharp$, this is also Proposition 9.8.6. $\square$
+*Proof.* By Theorem 9.37.2, part 3, $Y$ is transcendental over $K_0$, of transcendental type over $K_0$, and $\operatorname{dist}(Y, K_0) = \lambda < \infty$. Lemma 9.6.1, part 1, with the algebraically closed field $\Omega' = \mathbb{M}_\Gamma$ of rank one and $L = K_0$, gives $\nu(Y - a) < \lambda$ for each $a \in K_0^{ac}$. So $\operatorname{dist}(Y, K_0^{ac}) \le \lambda < \infty$, and Lemma 9.8.2, part 3, gives $Y \notin \operatorname{cl}(\emptyset)$. When $Y$ lies in the completion $\hat F$ of the field of a datum, for example $Y \in F^\sharp$, this is also Proposition 9.8.6. $\square$
 
 A positive instance of Q$_C(p)$ would therefore need no extra hypothesis on $Y_p$ alone: the implication "$Y_p \in \operatorname{cl}(\emptyset)$ gives a negative answer to Q$_C(p)$" has a hypothesis that never holds. The remark also answers the first question of Section 9.53, What stays open, item 3. The second question there, on $\operatorname{cl}(w') \cap \operatorname{cl}(w'')$, stays open.
 
