@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.14.15] - 2026-12-06
+
 ### Added
 
 - Volume 9, Chapter 12 (The patching statement): Section 12.23 (The isomorphism clause and a new case of K2). For the pairs of Construction 12.7.11 the non-isomorphism locus $Z_\alpha$ of $\alpha$ over $U_1$ depends only on the choice in Step 2 (Proposition 12.23.3). K2 holds when no connected component of $Z_\alpha$ meets $\alpha(B)$ and has a closure that meets $\alpha(L)$ (Theorem 12.23.6), and Example 12.8.14 shows the excluded configuration (Proposition 12.23.8). Item 5 of Problem 12.20.20 is implied by an isomorphism clause near $\gamma_A^{-1}(B)$ for a $\mathrm{Fund}_4$ model (Corollary 12.23.13), and $\mathrm{Fund}_4$ models are not rigid (Proposition 12.23.18). A resolution of the join that is an isomorphism over its regular locus gives K2 with no use of K1 (Proposition 12.23.20), so K2 holds for toric triples (Proposition 12.23.25). Problem 12.23.28 states what stays open.
