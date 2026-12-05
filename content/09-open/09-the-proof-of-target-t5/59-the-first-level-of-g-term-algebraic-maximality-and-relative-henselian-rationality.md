@@ -16,7 +16,7 @@ The first main result is about condition (i). Let $s_1 \in N_2$ have a finite di
 
 The second group of results says which first coordinates can satisfy (i). On cell 4, the first member of a generating pair of $F$ never does (Proposition 9.59.8). In Setting H of Section 3.60, a $p$-th power never does (Proposition 9.59.10). On the other hand, a henselian good pair can have a first level that is not separable-algebraically maximal (Remark 9.59.11). So G-TERM' is narrower than (TERM).
 
-The third group is about condition (ii). Condition (ii) is equivalent to henselian rationality over $N'$ of a function field of transcendence degree 1 (Proposition 9.59.14). Kuhlmann's descent along tame extensions (Theorem 2.6.8) applies to it. Over an algebraically maximal first level, defect steps of degree $p$ form with a point keep the first level and the frame (Proposition 9.59.20). From this we get a criterion for (ii) under two named hypotheses, (AM-tame) and (DEG-p) (Theorem 9.59.22). Both hypotheses are open.
+The third group is about condition (ii). Condition (ii) is equivalent to henselian rationality over $N'$ of a function field of transcendence degree 1 (Proposition 9.59.14). Kuhlmann's descent along tame extensions (Theorem 2.6.8) applies to it. Over an algebraically maximal first level, defect steps of degree $p$ form with a point keep the first level and the frame (Proposition 9.59.20). From this we get a criterion for (ii) under two named hypotheses, (AM-tame) and (DEG-p) (Theorem 9.59.22). (AM-tame) always holds (Theorem 9.70.3). (DEG-p) is open.
 
 Section 9.6 lists obstructions (O0) to (O4) in Question 9.6.18. They are not the classes (O1) and (O2) of cell 4. To avoid the clash, in this section we call the obstructions of Question 9.6.18 (Ob0) to (Ob4). So (Ob$j$) is the item (O$j$) of Question 9.6.18, for $j = 0, \dots, 4$. The names (O), (O1) and (O2) always mean the classes of cell 4.
 
@@ -285,7 +285,7 @@ This statement is not in Lean.
 | Step | Content | Hypothesis on the base | Over $N'$ and $B$ |
 |---|---|---|---|
 | K1 | $K[x]$ is dense in $K(x)^h$, so each Galois step of degree $p$ is $\wp(\vartheta) = f(x)$ with $f \in K[X]$ ([ER2, Lemma 4.1]; Lemma 9.6.9 at the second level) | rank 1, $K(x)/K$ immediate | holds |
-| K2 | the approximation type of $x$ over $K$ is transcendental (Lemma 2.6.11) | separable-algebraically maximal | over $N'$: holds by (i), with no Lemma 2.6.11 (Lemma 9.59.3 and Corollary 9.59.5); over $B$: this is (AM-tame), open |
+| K2 | the approximation type of $x$ over $K$ is transcendental (Lemma 2.6.11) | separable-algebraically maximal | over $N'$: holds by (i), with no Lemma 2.6.11 (Lemma 9.59.3 and Corollary 9.59.5); over $B$: holds, by (i) alone (Theorem 9.70.3) |
 | K3 | the normal form with $K' = K$ (Lemma 2.6.10) | $K$ perfect, or $K$ dense in its perfect hull | fails over $N'$ (see below); replaced for representatives of degree $p$ form with a point (Proposition 9.59.20); open in higher degree |
 | K4 | a unique coefficient of least value at an index prime to $p$ gives $K(z)^h = K(f(z))^h$ (Lemma 2.6.12) | transcendental type only | holds |
 | K5 | a finite separable extension is a tower of Galois steps of degree $p$ ([ER2, Lemma 5.1]) | divisible value group, algebraically closed residue field | fails as stated; replaced by the tame reduction of Theorem 9.59.22, part 1 |
@@ -306,7 +306,7 @@ The properties (B1) to (B8) of Remark 4.6.9 behave as follows for $N'$. Compare 
 - (B7) holds: $m \ge 2$ by Lemma 3.57.3, part 2, since $\operatorname{dist}(s_1, K_0) < \infty$.
 - (B8) holds: the extensions are immediate.
 
-So, compared with Remark 9.6.8, the base $N'$ recovers (B2). It still loses (B1), and (B4) is open. Two steps of Kuhlmann's proof are missing. The first is K2 at the tame extension, that is (AM-tame). The second is K3, which we replace only for representatives of degree $p$ form with a point. The dominant index theorem, Theorem 4.4.4, is where K3 uses (B1) and (B4) over $K_0^h$.
+So, compared with Remark 9.6.8, the base $N'$ recovers (B2). It still loses (B1), and (B4) is open. One step of Kuhlmann's proof is missing. K2 at the tame extension, that is (AM-tame), holds (Theorem 9.70.3). The missing step is K3, which we replace only for representatives of degree $p$ form with a point. The dominant index theorem, Theorem 4.4.4, is where K3 uses (B1) and (B4) over $K_0^h$.
 
 Status: a remark of this project from the G-TERM research notes, checked by the referee report on them, with the repair R6 of the report.
 
@@ -379,9 +379,11 @@ The frame. The field $E_z$ is henselian with $h(K_0) \subseteq E_z$, the value g
 
 (3) The proof is the same. Proposition 9.45.5 and Lemma 9.43.1 hold over $k(y)$ in tier (a) of Theorem 9.49.6, with the partner of Definition 9.49.1, part 6. Proposition 9.59.17, Lemma 9.59.3, Lemma 9.33.20 and Proposition 9.26.8 do not depend on the base field $K_0$. $\square$
 
+Over an algebraically maximal $E_z$, the hypothesis that the representative has an $E_z$-point can be weakened to the hypothesis that it does not satisfy (BAL) (Theorem 9.70.7 and Corollary 9.70.8).
+
 **Remark 9.59.21 (what algebraic maximality of the base does to Sections 9.45 and 9.49).** Let $(E_z, L, W)$ be a frame over $k(x)$ or over $k(y)$ with $E_z$ algebraically maximal.
 
-1. No representative $a_1W + uW^p$ with $a_1, u \in E_z$ of a class over $L$ is in the unattained obstruction, by the argument of Remark 9.48.5. So the hypothesis of Theorem 9.49.15 never holds for such a frame, and case 3 of Proposition 9.45.5 never occurs.
+1. No representative $a_0 + a_1W + uW^p$ with $a_0, a_1, u \in E_z$ of a class over $L$ is in the unattained obstruction, by the argument of Remark 9.48.5. So the hypothesis of Theorem 9.49.15 never holds for such a frame, and case 3 of Proposition 9.45.5 never occurs.
 2. Let the frame be over $k(y)$ with $L = L_i$, and let $z$, $V$ and $\theta'$ be as in Theorem 9.49.13. By Proposition 9.59.20, part 3, the element $\theta'$ is a t-element over $E_z$, and $\mu = \operatorname{dist}(V, E_z)$ equals $p\delta$ with $\delta = \operatorname{dist}(\theta', E_z)$. Assume that $\operatorname{dist}(\theta', K') = s_g/p$. The inequalities $(*)$ in the proof of Theorem 9.49.13 give $\operatorname{dist}(\theta', K') \le \delta \le s_g/p$, so $\delta = s_g/p$, and then $\mu = p\delta = s_g$. So condition (ii) of Theorem 9.49.13 reduces to $\operatorname{dist}(\theta', K') = s_g/p$.
 3. No class of a defect step over $L$ meets $E_z$ (Proposition 9.59.17).
 4. Let the data lie in cell 2 with $N_1$ algebraically maximal, as for the Hahn bases of Corollary 9.41.5, part 3, and let $(N_1, N_2, t_2)$ be a frame. Then each defect step over $N_2$ whose class has a representative of degree $p$ form in this frame, with coefficients in $N_1$ and an $N_1$-point, has the partner $t_1$. This is Proposition 9.59.20, part 1, with $z = t_1$ and $E_z = N_1$. By part 2 of that proposition, the frame over $N_1$ persists after the step.
@@ -400,18 +402,18 @@ We now put the pieces together. The tame reduction of Section 9.6 turns $N_2$, o
 $$N''(y) = L_0 \subseteq L_1 \subseteq \dots \subseteq L_n = N_2(y)$$
 of defect steps $L_{i + 1} = L_i(\theta_i)$ with $\wp(\theta_i) = g_i \in L_i$. All the $L_i$ have the value group $\Gamma'$ and the residue field $k$. Moreover $N''(y) = h(k(y, s_1, t))$, $E_{s_1}(y) = h(k(y, s_1))$, and $t$ is a t-element over $E_{s_1}(y)$.
 2. Fix such a tower, and put $B = E_{s_1}(y)$. Assume the following.
-   - (AM-tame) $B$ is separable-algebraically maximal. This is automatic if $n_0 = 1$.
+   - (AM-tame) $B$ is separable-algebraically maximal. This always holds under (i) (Theorem 9.70.3), and it is trivial if $n_0 = 1$.
    - (DEG-p) For each $i$, if $L_i$ has a t-coordinate over $B$, then for some t-coordinate $W$ of $L_i$ over $B$ the class $[g_i]_{L_i}$ has a representative $a_0 + a_1W + uW^p$ with $a_0, a_1, u \in B$ and a $B$-point.
 
    Then (ii) holds for $s_1$: $N_2 = h(k(x, s_1, s))$ for some $s \in N_2$.
 
-Status: a result of this project from the G-TERM research notes, checked by the referee report on them, with the repairs R2, R3, R4 and R13 of the report. Part 2 is a conditional result. It is relative to Theorem 2.6.8 [ER2] and to Proposition 9.59.20. Both hypotheses are open (Questions 9.59.25 and 9.59.26). On (O2) its conclusion is false, so a hypothesis fails there (Corollary 9.59.23).
+Status: a result of this project from the G-TERM research notes, checked by the referee report on them, with the repairs R2, R3, R4 and R13 of the report. Part 2 is a conditional result. It is relative to Theorem 2.6.8 [ER2] and to Proposition 9.59.20. The hypothesis (AM-tame) always holds (Theorem 9.70.3). The hypothesis (DEG-p) is open (Question 9.59.26 and Section 9.70). On (O2) its conclusion is false, so (DEG-p) fails there (Corollaries 9.59.23 and 9.70.13).
 
 This statement is not in Lean.
 
 *Proof.* (1) We use the proof of Proposition 9.6.7, part 1, with the pair $(N_2, L_s)$ replaced by $(N'', N_2)$. That proof uses three facts about the lower field: it is henselian with the residue field $k$; each of its nonzero elements is $c_0x^e$ times a $1$-unit, because it is immediate over $K_0$; and its $1$-units have $n_0$-th roots in it. The field $N''$ has these three properties. It also uses that the upper field is a finite separable immediate extension of the lower field. This holds for $N_2/N''$ by Proposition 9.59.14, part 2. So we get $n_0$ and the tower. Lemma 4.5.4 for $B_1 = N''$ and for $B_1 = N_2$ gives the value group $\Gamma'$ and the residue field $k$ at both ends, so each step is immediate. The equalities of fields are the argument of Proposition 9.6.7, part 2. By Proposition 9.59.14, part 1, $t$ is a t-element over $E_{s_1}$. By Lemma 9.6.1, part 3, it stays a t-element over the algebraic extension $E_{s_1}(y)$, with the same distance.
 
-(2) The base. The field $E_{s_1}$ is algebraically maximal by Corollary 9.59.5. So it has no proper immediate purely inseparable extension of degree $p$, and by Lemma 9.59.19 neither has $B$. We show that $B$ is algebraically maximal. Let $B'/B$ be a proper immediate algebraic extension. By (AM-tame), the separable closure of $B$ in $B'$ is $B$, so $B'/B$ is purely inseparable. Take $a \in B' \setminus B$, and let $e$ be the least integer with $a^{p^e} \in B$. Then $e \ge 1$, and $b = a^{p^{e - 1}}$ satisfies $b \notin B$ and $b^p \in B$. The extension $B(b)/B$ is purely inseparable of degree $p$, and it is immediate as a subextension of $B'/B$. This contradicts Lemma 9.59.19. If $n_0 = 1$, then $B = E_{s_1}$, and (AM-tame) is (i).
+(2) The base. The field $E_{s_1}$ is algebraically maximal by Corollary 9.59.5. So it has no proper immediate purely inseparable extension of degree $p$, and by Lemma 9.59.19 neither has $B$. We show that $B$ is algebraically maximal. Let $B'/B$ be a proper immediate algebraic extension. By (AM-tame), which holds by Theorem 9.70.3, the separable closure of $B$ in $B'$ is $B$, so $B'/B$ is purely inseparable. Take $a \in B' \setminus B$, and let $e$ be the least integer with $a^{p^e} \in B$. Then $e \ge 1$, and $b = a^{p^{e - 1}}$ satisfies $b \notin B$ and $b^p \in B$. The extension $B(b)/B$ is purely inseparable of degree $p$, and it is immediate as a subextension of $B'/B$. This contradicts Lemma 9.59.19. If $n_0 = 1$, then $B = E_{s_1}$, and (AM-tame) is (i).
 
 The induction. Put $W_0 = t$. The field $L_0 = h(k(y, s_1, t))$ equals $B(t)^h$, and $L_0/B$ is immediate. So $(B, L_0, W_0)$ is a frame over $k(y)$ by part 1. Let $(B, L_i, W_i)$ be a frame. Then $L_i$ has a t-coordinate over $B$, and (DEG-p) gives a t-coordinate $W$ of $L_i$ over $B$ and a representative of degree $p$ form with a $B$-point. The triple $(B, L_i, W)$ is a frame. Proposition 9.59.20, parts 2 and 3, with $z = s_1$, gives $\theta'_i$ with $\theta'_i - \theta_i \in L_i$ such that $(B, L_{i + 1}, \theta'_i)$ is a frame. Put $W_{i + 1} = \theta'_i$. At the end $N_2(y) = L_n = B(W_n)^h$.
 
@@ -422,23 +424,23 @@ On the fields with $\tau(F) = 1$, Theorem 9.59.22 is a sufficient condition for 
 **Corollary 9.59.23 (the criterion on (O2)).** Let $F$ lie in (O2). Let $s_1 \in N_2$ satisfy (i), and let $N_2/N'$ be separable.
 
 1. Condition (ii) fails for $s_1$.
-2. For each tower as in Theorem 9.59.22, part 1, (AM-tame) or (DEG-p) fails. If the tower has $n_0 = 1$, then (DEG-p) fails.
+2. For each tower as in Theorem 9.59.22, part 1, (DEG-p) fails.
 3. HR$_{\mathrm{sep}}(N')$ fails.
-4. Assume that every field of T5-R in cell 4 with $\tau(F) = 2$ has an element $s_1$ with (i) and $N_2/E_{s_1}$ separable. Assume moreover that Questions 9.59.25 and 9.59.26 have positive answers. Then (TERM) holds for all data of T5-R in cell 4 with $\tau(F) = 2$, and (O2) is empty.
+4. Assume that every field of T5-R in cell 4 with $\tau(F) = 2$ has an element $s_1$ with (i) and $N_2/E_{s_1}$ separable. Assume moreover that Question 9.59.26 has a positive answer. Then (TERM) holds for all data of T5-R in cell 4 with $\tau(F) = 2$, and (O2) is empty.
 
 Status: a result of this project from the referee report on the G-TERM research notes, which asks for it in its repair R8.
 
 This statement is not in Lean.
 
-*Proof.* A field of (O2) is a field of cell 4 with $\tau(F) = 2$. So $s_1$ satisfies (FD) (Theorem 9.59.4, part 2, applied to $s_1$ and to $t_1$). (1) If (ii) held, Proposition 9.59.6, part 3, with Corollary 9.59.5, would give a henselian good pair $(s_1, s)$. This contradicts Corollary 9.60.7, part 3. Part 1 is also Corollary 9.63.10, part 1, with Corollary 9.59.5 in place of Lemma 2.6.11. (2) By part 1 and Theorem 9.59.22. If $n_0 = 1$, then (AM-tame) holds. (3) By part 1 and Proposition 9.59.14, part 4. (4) Let $F$ be such a field, and let $s_1$ be as assumed. A positive answer to Question 9.59.25 gives (AM-tame) for each tower. Then $B$ is algebraically maximal, as in the proof of Theorem 9.59.22. A positive answer to Question 9.59.26 then gives (DEG-p) for each tower. So Theorem 9.59.22 gives (ii), and Proposition 9.59.6, part 3, gives a henselian good pair. So (TERM) holds for $F$. If some field of (O2) existed, this would contradict part 1. $\square$
+*Proof.* A field of (O2) is a field of cell 4 with $\tau(F) = 2$. So $s_1$ satisfies (FD) (Theorem 9.59.4, part 2, applied to $s_1$ and to $t_1$). (1) If (ii) held, Proposition 9.59.6, part 3, with Corollary 9.59.5, would give a henselian good pair $(s_1, s)$. This contradicts Corollary 9.60.7, part 3. Part 1 is also Corollary 9.63.10, part 1, with Corollary 9.59.5 in place of Lemma 2.6.11. (2) By part 1, Theorem 9.59.22 and Theorem 9.70.3. (3) By part 1 and Proposition 9.59.14, part 4. (4) Let $F$ be such a field, and let $s_1$ be as assumed. Theorem 9.70.3 gives (AM-tame) for each tower, and Corollary 9.70.4 shows that $B$ is algebraically maximal. A positive answer to Question 9.59.26 then gives (DEG-p) for each tower. So Theorem 9.59.22 gives (ii), and Proposition 9.59.6, part 3, gives a henselian good pair. So (TERM) holds for $F$. If some field of (O2) existed, this would contradict part 1. $\square$
 
 **Remark 9.59.24 (on the hypotheses of Theorem 9.59.22).**
 
-(AM-tame). It is automatic if $n_0 = 1$ (compare Proposition 9.49.16). Lemma 9.59.19 is its purely inseparable half. There is also a partial result for the separable half. Let $\alpha$ lie in an immediate separable algebraic extension of $B = E_{s_1}(y)$, with $\alpha \notin B$. Assume that $E_{s_1}(\alpha)$ has the value group $\Gamma$. Then $E_{s_1}(\alpha)/E_{s_1}$ has the residue field $k$ and the value group $\Gamma$, so it is immediate. It is separable, because $B/E_{s_1}$ is Galois (Lemma 4.5.4). So $\alpha \in E_{s_1}$ by (i), against $\alpha \notin B$. Hence a counterexample to (AM-tame) needs an $\alpha$ for which $E_{s_1}(\alpha)/E_{s_1}$ is ramified.
+(AM-tame). It is automatic if $n_0 = 1$ (compare Proposition 9.49.16). Lemma 9.59.19 is its purely inseparable half. There is also a partial result for the separable half. Let $\alpha$ lie in an immediate separable algebraic extension of $B = E_{s_1}(y)$, with $\alpha \notin B$. Assume that $E_{s_1}(\alpha)$ has the value group $\Gamma$. Then $E_{s_1}(\alpha)/E_{s_1}$ has the residue field $k$ and the value group $\Gamma$, so it is immediate. It is separable, because $B/E_{s_1}$ is Galois (Lemma 4.5.4). So $\alpha \in E_{s_1}$ by (i), against $\alpha \notin B$. Hence a counterexample to (AM-tame) needs an $\alpha$ for which $E_{s_1}(\alpha)/E_{s_1}$ is ramified. Theorem 9.70.3 shows that no counterexample exists. Its proof does not adjoin $\alpha$ to $E_{s_1}$. It passes to a finite level of the tame tower where the defect becomes an immediate Artin-Schreier extension of distance 0, and descends the $p$-part of its Galois closure to $E_{s_1}$ by a Schur-Zassenhaus complement.
 
-(DEG-p). Over $K_0^h$ the analogue is the dominant index theorem, Theorem 4.4.4, which uses (B1) and (B4). At the second level the dominant index question has a negative answer (Theorem 9.28.23), but there the base $N_1$ is not separable-algebraically maximal (Remark 9.59.11). Algebraic maximality of the base does not by itself exclude the configuration (D-aa) of Section 9.40, in which both frames have an attained obstruction (Proposition 9.40.12). We do not know whether its classes have representatives of degree $p$ form with a point.
+(DEG-p). Over $K_0^h$ the analogue is the dominant index theorem, Theorem 4.4.4, which uses (B1) and (B4). At the second level the dominant index question has a negative answer (Theorem 9.28.23), but there the base $N_1$ is not separable-algebraically maximal (Remark 9.59.11). Algebraic maximality of the base does not by itself exclude the configuration (D-aa) of Section 9.40, in which both frames have an attained obstruction (Proposition 9.40.12). We do not know whether its classes have representatives of degree $p$ form with a point. When the base of the frame is algebraically maximal, they have none (Corollary 9.70.8, part 4).
 
-The point. Let $a_0 \in E_z$ with $E_z$ algebraically maximal. By Proposition 9.59.17 with $M = E_z$, the equation $\wp(X) = a_0$ is not a defect step over $E_z$. So either it has a root $c \in E_z$, and then $(0, c)$ is an $E_z$-point of each representative with this $a_0$, or $E_z(X)/E_z$ is of degree $p$ and not immediate. In the second case it is ramified, because the residue field $k$ is algebraically closed. A point also exists when $\nu(a_0 + a_1b + ub^p) \ge 0$ for some $b \in E_z$ (Lemma 9.45.2, part 2).
+The point. Let $a_0 \in E_z$ with $E_z$ algebraically maximal. By Proposition 9.59.17 with $M = E_z$, the equation $\wp(X) = a_0$ is not a defect step over $E_z$. So either it has a root $c \in E_z$, and then $(0, c)$ is an $E_z$-point of each representative with this $a_0$, or $E_z(X)/E_z$ is of degree $p$ and not immediate. In the second case it is ramified, because the residue field $k$ is algebraically closed. A point also exists when $\nu(a_0 + a_1b + ub^p) \ge 0$ for some $b \in E_z$ (Lemma 9.45.2, part 2). Theorem 9.70.7 describes the representatives with no point: over an algebraically maximal $E_z$, a representative of degree $p$ form gives a t-coordinate, or it is balanced, and then it has no point.
 
 So the step K3 of Remark 9.59.16 splits in two. In degree $p$, the density in the perfect hull is replaced by the absence of an immediate purely inseparable extension of degree $p$, which every algebraically maximal base has. For representatives of degree $p$ form with a point this is proved (Proposition 9.59.20). In higher degree the question is open. It is the dominant index question over $E_{s_1}$.
 
@@ -448,13 +450,13 @@ This statement is not in Lean.
 
 **Question 9.59.25 ((AM-tame)).** Let the data be data of Target T5, let $s_1 \in N_2$ be transcendental over $K_0$ with $\operatorname{dist}(s_1, K_0) < \infty$, and let $E_{s_1}$ be algebraically maximal. Let $n_0 \ge 1$ be prime to $p$, and let $y$ be as in Lemma 9.59.19. Is $E_{s_1}(y)$ separable-algebraically maximal?
 
-Status: open. A question of this project from the G-TERM research notes, checked by the referee report on them. The case $n_0 = 1$ is trivial, and the purely inseparable half is Lemma 9.59.19.
+Status: answered. The answer is yes, for every $n_0$ prime to $p$, without the hypothesis $\operatorname{dist}(s_1, K_0) < \infty$, and with $E_{s_1}$ only separable-algebraically maximal (Theorem 9.70.3). A question of this project from the G-TERM research notes, checked by the referee report on them.
 
 This statement is not in Lean.
 
 **Question 9.59.26 ((DEG-p$\forall$)).** Let $B = h(k(y, z))$ be algebraically maximal, let $(B, L, W)$ be a frame over $k(y)$, and let $\wp(\theta) = g$ be a defect step over $L$. Does $[g]_L$ have a representative $a_0 + a_1W' + uW'^p$ with $a_0, a_1, u \in B$ and a $B$-point, in some frame $(B, L, W')$?
 
-Status: open. A question of this project from the referee report on the G-TERM research notes, which states it in its repair R4. A positive answer gives (DEG-p) of Theorem 9.59.22 for every tower whose base is algebraically maximal.
+Status: open. A question of this project from the referee report on the G-TERM research notes, which states it in its repair R4. A positive answer gives (DEG-p) of Theorem 9.59.22 for every tower whose base is algebraically maximal. It is equivalent to (PART$\forall$) (Proposition 9.70.9). For each class it is equivalent to positive answers to Questions 9.70.11 and 9.70.12. With Corollary 9.70.4, a positive answer gives (DEG-p) for every tower of Theorem 9.59.22.
 
 This statement is not in Lean.
 
@@ -466,7 +468,7 @@ This statement is not in Lean.
 
 **Question 9.59.28 (a first coordinate with (i) on cell 4).** Let the data be data of T5-R in cell 4. Is there $s_1 \in N_2$, transcendental over $K_0$, such that $E_{s_1}$ is separable-algebraically maximal and $N_2/E_{s_1}$ is separable?
 
-Status: open. A question of this project from the G-TERM research notes, checked by the referee report on them. By Proposition 9.59.8, $s_1$ cannot be the first member of a generating pair of $F$. The question is meaningful on (O2) as well. There a positive answer for all fields, with positive answers to Questions 9.59.25 and 9.59.26, would make (O2) empty (Corollary 9.59.23, part 4).
+Status: open. A question of this project from the G-TERM research notes, checked by the referee report on them. By Proposition 9.59.8, $s_1$ cannot be the first member of a generating pair of $F$. The question is meaningful on (O2) as well. There a positive answer for all fields, with a positive answer to Question 9.59.26, would make (O2) empty (Corollary 9.59.23, part 4, and Theorem 9.70.3).
 
 This statement is not in Lean.
 
@@ -488,7 +490,6 @@ This statement is not in Lean.
 
 - Question 9.59.28: whether some $s_1 \in N_2 \setminus F$ satisfies (i) on cell 4, with $N_2/E_{s_1}$ separable.
 - Condition (ii) itself over an algebraically maximal first level.
-- (AM-tame), Question 9.59.25.
 - (DEG-p) and the existence of points, Question 9.59.26.
 - Existential closedness of the first level, Question 9.59.27.
 - Whether Theorem 9.47.7 and Corollary 9.47.9 persist over a separable-algebraically maximal first level (Remark 9.59.18).
@@ -508,7 +509,7 @@ This statement is not in Lean.
 ### What this section does not prove
 
 - It does not prove (TERM) on any field of cell 4, and it does not decide Question 9.48.12 off (O2).
-- It does not prove condition (ii) for any first level of a field of cell 4. Theorem 9.59.22 is conditional on (AM-tame) and (DEG-p).
+- It does not prove condition (ii) for any first level of a field of cell 4. Theorem 9.59.22 is conditional on (DEG-p). Its other hypothesis, (AM-tame), is Theorem 9.70.3.
 - It does not find a first coordinate with (i) on cell 4.
 - It does not prove that (O2) is empty. Corollary 9.59.23, part 4, is conditional.
 - It does not remove Lemma 2.6.11 from Proposition 9.48.8, part (b), for first levels with an infinite distance.
@@ -516,7 +517,7 @@ This statement is not in Lean.
 
 ### The next step
 
-The criterion of Theorem 9.59.22 rests on two statements about an algebraically maximal first level: (AM-tame) and (DEG-p$\forall$). A first test is the Hahn bases of Corollary 9.41.5, part 3, and of Corollary 9.57.5, part 1, which are algebraically maximal and whose first levels can be written down. There one can try to decide Question 9.59.25 for $n_0 > 1$ and to compute the points of Question 9.59.26. The other open input is Question 9.59.28, the existence of a first coordinate with (i) on cell 4. On (O2) it would already be decisive together with the two questions (Corollary 9.59.23, part 4).
+The criterion of Theorem 9.59.22 rests on one open statement about an algebraically maximal first level: (DEG-p), and its universal form (DEG-p$\forall$). Section 9.70 proves (AM-tame) and reduces (DEG-p) to Questions 9.70.11 and 9.70.12. A first test is the Hahn bases of Corollary 9.41.5, part 3, and of Corollary 9.57.5, part 1, which are algebraically maximal and whose first levels can be written down. There one can try to compute the points of Question 9.59.26. The other open input is Question 9.59.28, the existence of a first coordinate with (i) on cell 4. On (O2) it would already be decisive together with Question 9.59.26 (Corollary 9.59.23, part 4).
 
 ### Status
 
@@ -526,6 +527,7 @@ The criterion of Theorem 9.59.22 rests on two statements about an algebraically 
 - Lemma 9.59.3 is known in substance [Kap42, Theorem 3].
 - Theorem 9.59.4, part 2, and Corollary 9.59.5 are relative to Lemma 9.24.16 and Corollary 9.24.8, whose proofs have not had an outside reading.
 - Proposition 9.59.14, part 3, and Theorem 9.59.22 are relative to Theorem 2.6.8 [ER2]. Proposition 9.59.13, part 3, uses Proposition 2.6.24. Proposition 9.59.20 is relative to Proposition 9.45.5, read for a henselian field immediate over $K_0$.
+- (AM-tame) is proved in Section 9.70 (Theorem 9.70.3), which answers Question 9.59.25. Section 9.70 also shows that (DEG-p) fails on (O2) (Corollary 9.70.13).
 - None of the statements of this section is in Lean.
 - No outside expert has read this section.
 

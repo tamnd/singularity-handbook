@@ -4,6 +4,14 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Chapter 9 (The proof of Target T5): Section 9.70 (Tame extensions of a maximal first level). Theorem 9.70.3 shows that a separable-algebraically maximal field with the value group $\Gamma$ and the residue field $k$ stays separable-algebraically maximal along the tame tower, which proves (AM-tame) and answers Question 9.59.25 positively. Corollary 9.70.4 is the algebraically maximal form, and Corollary 9.70.5 shows that the condition of Proposition 9.41.14 is also necessary. Theorem 9.70.7 shows that over an algebraically maximal base a representative of degree $p$ form gives a t-coordinate or is balanced, and Proposition 9.70.9 makes (DEG-p) a partner statement. Questions 9.70.11 and 9.70.12 together decide (DEG-p) at a step. Corollary 9.70.13 shows that (DEG-p) fails on (O2). Theorem 9.70.15 gives (TERM) at a field from (DEG-p), and Proposition 9.70.16 shows that on (O) with $\tau = 1$ a success of (DEG-p) breaks exchange.
+
+### Changed
+
+- Volume 9, Sections 9.59, 9.41, 9.44 and 9.63: (AM-tame) and Question 9.59.25 are now answered (Theorem 9.70.3), and Theorem 9.59.22, Corollary 9.59.23, Remark 9.59.24, Questions 9.59.26 and 9.59.28 and the closing lists of Section 9.59 rest on (DEG-p) alone. The condition of Proposition 9.41.14 is now necessary at every admissible $\Delta$ (Corollary 9.70.5). Corollary 9.63.10 no longer needs Lemma 2.6.11 in the separable case (Corollary 9.59.5). The Chapter 9 introduction gets a table row and a summary for Section 9.70.
+
 ## [0.14.13] - 2026-12-06
 
 ### Changed
@@ -207,8 +215,6 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 - Volume 9, Sections 9.6, 9.7, 9.24 and 9.26: pointers to Section 9.47. The status of Corollary 9.6.17 and of Question 9.6.18, the item (O1), the table, the list of what Section 9.6 does not prove and its status list, the open item on (O0) to (O4) in Section 9.7, the plan for (SEP) in Section 9.24, and the two items on (H2) in Section 9.26 now say that (O0) is resolved by Corollary 9.26.20, that (O1) has a negative answer and (H2) fails in general (Theorem 9.47.7), that the conclusion that (O2) to (O4) aim at is false (Corollary 9.28.25 and Corollary 9.47.9), and that what remains of the descent is Question 9.47.11.
 - Volume 9, Sections 9.28, 9.40 and 9.43: pointers to Section 9.49. Question 9.28.43 notes the positive case of Remark 9.49.10, and the paragraph after Target statement 9.28.34 notes that for $n_0 = 1$ part 2 and the conditions (G) and (D) of part 1 can be dropped (Proposition 9.49.16). Theorem 9.40.3 notes that Remark 9.49.10 gives $\mu_A = s_A = s_g$ in part 2 also when $s_g = 0$. Remark 9.43.19, item 6, now says that the excluded partners include the pairs that the two mechanisms produce from the standard pair $(t_1, t_2)$, and that by Theorem 9.49.9 the hypothesis (R*) of Theorem 9.28.49 holds at each step that is not balanced for the pair.
 - Sections 9.42, 9.43 and 9.45: short pointers to Section 9.54.
-
-### Fixed
 
 ## [0.14.4] - 2026-12-05
 
