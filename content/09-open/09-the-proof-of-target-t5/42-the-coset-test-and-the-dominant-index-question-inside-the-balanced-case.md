@@ -526,7 +526,7 @@ The numbers give no obstruction either way. In (D-aa) the coset test fails for b
 3. The termination of peeling with an error, the condition $(A_L)$ after peeling, and the region (c) of Theorem 9.36.13 and (Dom) when $\rho < s_g$ (Proposition 9.42.17).
 4. The boundary $\rho = \chi$ in (Bal): whether $s_g = D_B = \chi$ with $(A_L)$ failing occurs (Remark 9.42.20).
 5. The last region of the table (III) with $D_B = 0$: whether $\lambda \in \Gamma$ is sufficient for a t-coordinate (Remark 9.42.5).
-6. Whether every $N_2$ under the Lean hypotheses has an independent generating pair, or a gap lemma without (H) (Corollary 9.42.25).
+6. Whether every $N_2$ under the Lean hypotheses has an independent generating pair, or a gap lemma without (H) (Corollary 9.42.25). Theorem 9.45.14 gives a gap lemma without (H) at the loss $\Delta$, with the hypothesis $D_{N_1}(g) > s_g + \Delta$ in the place of $D_{N_1}(g) > s_g$. It does not settle (L2).
 7. The Lean proposition `GeneratorStepSecondLevel` (Remark 9.42.26).
 
 ### Exercises
