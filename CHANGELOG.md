@@ -4,6 +4,14 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Chapter 9 (The proof of Target T5): Section 9.39 (Part G in every characteristic and the Frobenius levels of the class (O2)). Lemmas 9.39.1 and 9.39.2, Proposition 9.39.3 and Theorem 9.39.4 compare the distances of $z$ to $K_0(Y)$ and to $K_0(Y + z)$ for every prime $p$, and Lemma 9.39.5 transfers them to $t_1$ by the factorization of $X^p - X$ over $\mathbb{F}_p$. Theorem 9.39.6 shows that outside regime (A) the flat field of every generalized Hahn datum lies in cell 3 with the good pair $(t_2, t_1)$, and that the flat and the sharp field have M, for every $p$ and every $\tau$. Proposition 9.39.7 shows that regime (A) is empty over a base whose henselization is algebraically maximal, and Corollary 9.39.8 gives Theorem 9.33.52 and Corollary 9.33.53 for every $p$ and Corollary 9.37.9 without $\tau = 2$. Remark 9.39.10 shows that a flat field in cell 4 forces $z$ to have algebraic type over $K_0(Y + z)$. On (O2), Proposition 9.39.12 reads side 1 of (G2) through the Frobenius levels, Theorem 9.39.15 turns M at one level into a field of (O2) on which (MS1) fails at the level $p$, Corollary 9.39.16 gives the consequences of a positive answer to (MS1), and Theorem 9.39.17 and Proposition 9.39.18 extend the exchange of Theorem 9.37.12. For bases of irrational breadth, Lemmas 9.39.19 and 9.39.20 and Theorem 9.39.21 show that regime (A) is not empty for one recurring class under a condition (C), with the member of Example 9.39.22. The section does not advance (O2) through Part G, since its fields have $\tau = 2$. The results come from the round 29 research notes and the referee report on them. None is in Lean.
+
+### Changed
+
+- Volume 9, Sections 9.33 and 9.37: the status of Corollary 9.33.53 and of Remark 9.33.55, the last paragraph of Remark 9.33.56, Step 0 of the proof of Theorem 9.33.51, the lists of what stays open and of what Section 9.33 does not prove, and the status of Section 9.33 now point to Corollary 9.39.8, which proves Part G for every prime $p$. The status of Corollary 9.37.9 and item 8 of what stays open in Section 9.37 now say that Corollary 9.39.8 removes the condition $\tau = 2$.
+
 ## [0.13.20] - 2026-12-05
 
 ### Added

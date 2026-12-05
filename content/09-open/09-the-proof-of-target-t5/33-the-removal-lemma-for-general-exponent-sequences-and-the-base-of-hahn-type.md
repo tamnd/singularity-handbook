@@ -840,7 +840,7 @@ This statement is not in Lean.
 
 *Proof.* We follow Steps 0 to 6 of the proof of Theorem 9.20.15.
 
-Step 0. By Lemma 9.33.46, part 6, $\Lambda_0$ is not attained in $B$, and $\Lambda_0 > \nu(z) > 0$. Lemma 3.58.4, part 2, gives a pCs $(w_\rho)$ in $B$ with the limit $z$ and cofinal values $\gamma'_\rho = \nu(z - w_\rho) > \nu(z)$. Write $w_\rho = R_\rho(Y)$ with $R_\rho \in K_0(X)$, and put $B_+ = K_+(Y) = k_+B$. Lemma 9.20.14 is stated for every subfield $L \supseteq K_0$ of $\mathbb{M}$, and its proof does not use the rank. With $L = B$ it shows that $(w_\rho)$ is of transcendental type over $B_+$ with values cofinal in $\nu(z - B_+)$, and $\operatorname{dist}(z, B_+) = \Lambda_0$.
+Step 0. By Lemma 9.33.46, part 6, $\Lambda_0$ is not attained in $B$, and $\Lambda_0 > \nu(z) > 0$. Lemma 3.58.4, part 2, gives a pCs $(w_\rho)$ in $B$ with the limit $z$ and cofinal values $\gamma'_\rho = \nu(z - w_\rho) > \nu(z)$. Write $w_\rho = R_\rho(Y)$ with $R_\rho \in K_0(X)$, and put $B_+ = K_+(Y) = k_+B$. Lemma 9.20.14 is stated for every subfield $L \supseteq K_0$ of $\mathbb{M}$, and its proof does not use the rank. It uses neither the value group nor $p$, only that the elements of $L$ have their coefficients in $k$ (see Step 0 of the proof of Theorem 9.39.4). With $L = B$ it shows that $(w_\rho)$ is of transcendental type over $B_+$ with values cofinal in $\nu(z - B_+)$, and $\operatorname{dist}(z, B_+) = \Lambda_0$.
 
 Step 1. Fix $J \ge 1$. The group $\Gamma_0$ has rank at least $2$, so it is dense in $\mathbb{R}$. Choose $\ell_1 < \ell_2 < \cdots$ in $\Gamma_0$ with $\Lambda_0 < \ell_n < \Lambda_0 + 1/J$, and put
 $$\Delta = \sum_{n \ge 1}\alpha_nu^{\ell_n}, \qquad Y_1 = Y + \Delta, \qquad z_1 = z + \Delta.$$
@@ -876,7 +876,7 @@ This statement is not in Lean.
 
 **Corollary 9.33.53 (data of Hahn type outside regime (A)).** Let $(Y, z)$ be a datum of Hahn type in characteristic $2$ with $z$ not of algebraic type over $B$. Then $F$ lies in cell 3 with the good pair $(t_2, t_1)$, and M($F$) holds. So $F$ can lie in cell 4 only if $z$ is in regime (A) for $B$.
 
-Status: a result of this project from the second referee report on the round 26 research notes. It is Corollary 9.20.18, cases (b0) and (b1), for $Y$. It needs no hypothesis on the classes of the $\delta_n$.
+Status: a result of this project from the second referee report on the round 26 research notes. It is Corollary 9.20.18, cases (b0) and (b1), for $Y$. It needs no hypothesis on the classes of the $\delta_n$. This statement is for $p = 2$. Corollary 9.39.8, part 1, proves it for every prime $p$.
 
 This statement is not in Lean.
 
@@ -896,7 +896,7 @@ This statement is not in Lean.
 $$\zeta - \varphi(a) = \prod_{i \in \mathbb{F}_p}(z - a - i),$$
 and at most one factor has a positive value. So we expect Theorem 9.33.52 and Corollary 9.33.53 for every $p$. For $p \ge 3$ regime (A) is still open over the bases with (H1'), (H2) and (SEP), because Case B is open (Remark 9.33.34).
 
-Status: a heuristic from the second referee report on the round 26 research notes. The report checks each step once and does not claim a proof for $p \ge 3$. It is not yet refereed.
+Status: a heuristic from the second referee report on the round 26 research notes. The report checks each step once and does not claim a proof for $p \ge 3$. Section 9.39 turns it into a theorem: Theorem 9.39.6 and Corollary 9.39.8, part 1, prove Theorem 9.33.52 and Corollary 9.33.53 for every prime $p$.
 
 This statement is not in Lean.
 
@@ -907,7 +907,7 @@ This statement is not in Lean.
 - Over the bases with one recurring class $\rho_0 \ne 0$, such as $\lambda^{2n}$, and over the bases with $R = \{0\}$ of finite $p$-depth, such as $2\lambda^n$, regime (A) for $B$ is not empty, with explicit members $z = \mu Z + x$ (Corollary 9.33.41, part 2, and Proposition 9.33.42). These members have $\tau(F) = 1$ and M (Theorem 9.10.9 and Theorem 9.34.4). When $k$ has infinite transcendence degree over $\mathbb{F}_p$, regime (A) also has members with $\tau(F) = 2$, and they have M too (Theorem 9.34.8 and Corollary 9.34.11). Section 9.34 adds the bases with $R = \{0\}$ and the condition (NR), such as $(6 - 4\sqrt2)^n$, of infinite depth (Theorem 9.34.19 and Example 9.34.21), and Section 9.37 shows that (NR) holds for every base with $R = \{0\}$ (Corollary 9.37.17). Whether the fields of these members lie in cell 4 is open (Remark 9.20.26).
 - Over the bases with $0 \in R$ and $|R| \ge 2$, and the bases without (SEP), regime (A) is open. The bases with $R = \{0\}$ of infinite $p$-depth are decided: Theorem 9.34.19 treats them under the condition (NR), and Theorem 9.37.16 shows that (NR) always holds.
 
-For $p = 2$ the condition (H1') is (H0), so the bases that fail (H1') are the bases with $0 \in R$, and they need no separate entry. For $p \ge 3$ the base side is covered by Theorem 9.33.37 up to Case B and (T), and Part G is proved only for $p = 2$.
+For $p = 2$ the condition (H1') is (H0), so the bases that fail (H1') are the bases with $0 \in R$, and they need no separate entry. For $p \ge 3$ the base side is covered by Theorem 9.33.37 up to Case B and (T), and Part G is proved for every $p$ in Section 9.39 (Corollary 9.39.8).
 
 Status: a result of this project from the round 26 research notes, in the form of the second referee report on them. It collects the results above and proves nothing new.
 
@@ -920,7 +920,7 @@ This statement is not in Lean.
 3. The bases with $0 \in R$ and $|R| \ge 2$ (Remark 9.33.35), and the sequences without (SEP). The bases with $R = \{0\}$ of infinite $p$-depth are decided by Theorem 9.34.19 and Corollary 9.37.17.
 4. The sequences that fail (H1'), such as E4, E6 and E7 of Example 9.33.38. For E6 the weight lemma itself fails (Example 9.33.4).
 5. The cell 4 question for the members of regime (A) over the bases with one recurring class and over the bases of Proposition 9.33.42: does the field of such a member lie in cell 4? The known members have M (Section 9.34), so only the cell stays open. Remark 9.20.26 describes what is expected, and the pairs $(t_1, t_2)$, $(t_2, t_1)$ and $(\zeta, t_2)$ are the first candidates for a good pair.
-6. Part G for $p \ge 3$ (Remark 9.33.55).
+6. Part G for $p \ge 3$ (Remark 9.33.55). Section 9.39 proves it (Corollary 9.39.8, part 1).
 7. FIN, statement (b) of Corollary 9.19.6, and M on (O2). Target T5.
 
 ### Exercises
@@ -940,7 +940,7 @@ This statement is not in Lean.
 1. It does not prove the inseparable half for $p \ge 3$ in general. Case B is open, and (T) is known only for $\lambda^n$.
 2. It does not prove that the method of Part B fails for a base with one recurring class. Example 9.33.13 shows that the generic point lemma has no generic point there. The conclusion fails for other reasons (Proposition 9.33.30).
 3. It does not decide the cell of the field of a member of regime (A). It does not prove part 4 of Theorem 9.20.17, or the claim $\tau(F) = 1$ of Corollary 9.20.13, for data of Hahn type.
-4. It does not prove Part G for $p \ge 3$.
+4. It does not prove Part G for $p \ge 3$. Section 9.39 does.
 5. It gives no field of cell 4 and no field of (O2). It does not prove FIN, statement (b) of Corollary 9.19.6, or M on (O2). Target T5 stays open.
 6. The computer checks of the examples prove nothing beyond the elements computed, and none of the proofs depends on them.
 
@@ -951,7 +951,7 @@ For $p = 2$ the route to (O2) through one approximation type over $K_0$ of the f
 ### Status
 
 - Lemmas 9.33.1 to 9.33.3 and 9.33.5 to 9.33.7, Examples 9.33.4, 9.33.13, 9.33.15, 9.33.31 and 9.33.38, Lemmas 9.33.8 to 9.33.10, Proposition 9.33.11, Lemmas 9.33.12, 9.33.14 and 9.33.16, Theorems 9.33.17 and 9.33.18, Remark 9.33.19, Lemma 9.33.20, Propositions 9.33.21 to 9.33.23, Theorem 9.33.24, Corollary 9.33.25, Remark 9.33.26, Lemma 9.33.27, Theorems 9.33.28 and 9.33.29, Proposition 9.33.30, Proposition 9.33.32, Corollary 9.33.33, Remark 9.33.34, Theorems 9.33.36 and 9.33.37, Definition 9.33.39, Proposition 9.33.40, Corollary 9.33.41, Remark 9.33.44, Corollary 9.33.54 and Remark 9.33.56 are results of this project from the round 26 research notes, checked by two referee reports on them. We apply all repairs of both reports.
-- Remark 9.33.35, Proposition 9.33.42, Example 9.33.43, Definition 9.33.45, Lemmas 9.33.46 to 9.33.48, Proposition 9.33.49, Corollary 9.33.50, Theorems 9.33.51 and 9.33.52 and Corollary 9.33.53 come from the second referee report on the round 26 research notes. Remark 9.33.55 is a heuristic from the same report, and it is not yet refereed.
+- Remark 9.33.35, Proposition 9.33.42, Example 9.33.43, Definition 9.33.45, Lemmas 9.33.46 to 9.33.48, Proposition 9.33.49, Corollary 9.33.50, Theorems 9.33.51 and 9.33.52 and Corollary 9.33.53 come from the second referee report on the round 26 research notes. Remark 9.33.55 is a heuristic from the same report, and it is not yet refereed. Section 9.39 proves the statement it expects.
 - The notes treat the analogue of Section 9.20 for $Y$ as a heuristic, and they assume it in their form of Corollary 9.33.54. Part G proves it for $p = 2$, and we drop the assumption. The notes leave the case $R = \{0\}$ open; Proposition 9.33.42 decides it for finite depth. A paragraph of the notes on the case $0 \in R$ is wrong, and Remark 9.33.35 replaces it. The notes say that their remark corrects Remark 9.31.13; Remark 9.33.44 says that it sharpens it.
 - The chain of Part B rests on Sections 9.21 to 9.23 and 9.31. The project's referees checked those results, and they have had no outside reading.
 - None of the statements of this section is in Lean.
