@@ -298,7 +298,7 @@ The theorem covers the bases with $R = \{0\}$ and centers $b = \mu Y^{1/q}$, for
 
 **Proposition 9.37.13 (the cell of the sharp fields).** Let $(Y, z)$, $b$, $w$, $q$ and $\beta$ be as in Theorem 9.37.12, with (P3), and let the datum be in regime (A). Then $F^\sharp$, with the data $(x, Y, z)$, lies in cell 3. The flat field $F^\flat$ is a subfield of $F^\sharp$ of index $p$, inside its henselization.
 
-Status: a result of this project from the round 28 research notes, checked by the referee report on them. The cell of $F^\flat$ is open. The proof in this section has not had an outside reading.
+Status: a result of this project from the round 28 research notes, checked by the referee report on them. The cell of $F^\flat$ is cell 3 when condition (W) of Theorem 9.61.10 holds (Remark 9.61.11 and Corollary 9.61.12, part 4); otherwise it is open. The proof in this section has not had an outside reading.
 
 This statement is not in Lean.
 
@@ -309,9 +309,9 @@ $$t_2^p - t_1 = Y + \mu^pZ^p + w^p = (1 + \mu^pa_0)Y + \mu^pa_1 + w^p.$$
 So $s = (1 + \mu^pa_0)Y + w^p$ lies in $F^\flat$, and $F^\flat = K_0(s, t_2)$. Take the members of regime (A) of Section 9.34 over $\delta_n = \lambda^{2n}$: there $p = 2$, $\mu = 1$, $a_0 = u_1$, $a_1 = 0$, $Z^2 = u_1Y$, and $z = Z + w$. Then $s = ((1 + u_1)/u_1)Z^2 + w^2$, so
 $$Z = \rho(s^{1/2} + w), \qquad \rho = \Big(\frac{u_1}{1 + u_1}\Big)^{1/2},$$
 $$t_2 = \Big[\frac s{1 + u_1} + \rho s^{1/2}\Big] + \Big[\frac{w^2}{1 + u_1} + (1 + \rho)w\Big],$$
-and the first bracket lies in $K_0(s)^{ac}$. Also $s = t_2^2 + t_1$. So whether $(s, t_2)$ is a good pair of $F^\flat$ depends on how well $K_0(s)^{ac}$ approximates the additive polynomial $w^2/(1 + u_1) + (1 + \rho)w$ in $w$. The pair $(t_2, s)$ is the pair $(t_2, t_1)$ in disguise, since $s - t_1 \in K_0(t_2)$. We cannot decide either case. These fields have M and $\tau = 2$ (Section 9.34). So if one of them lies in cell 4, it answers Question 9.8.26 positively. It also shows that the cell is not invariant under a passage to a subfield of index $p$ inside the henselization, since $F^\sharp$ lies in cell 3 by Proposition 9.37.13.
+and the first bracket lies in $K_0(s)^{ac}$. Also $s = t_2^2 + t_1$. So whether $(s, t_2)$ is a good pair of $F^\flat$ depends on how well $K_0(s)^{ac}$ approximates the additive polynomial $w^2/(1 + u_1) + (1 + \rho)w$ in $w$. The pair $(t_2, s)$ is the pair $(t_2, t_1)$ in disguise, since $s - t_1 \in K_0(t_2)$. We cannot decide either case. These fields have M and $\tau = 2$ (Section 9.34). They lie in cell 3 all the same, through the pair $(\zeta, t_2)$ (Corollary 9.61.12, part 1), so they do not answer Question 9.8.26.
 
-Status: the identities are a result of this project from the round 28 research notes, checked by the referee report on them, which checks each identity by hand. The cell of $F^\flat$ is open.
+Status: the identities are a result of this project from the round 28 research notes, checked by the referee report on them, which checks each identity by hand. The cell of $F^\flat$ is cell 3 by Corollary 9.61.12, part 1; whether $(s, t_2)$ or $(t_2, s)$ is good is open.
 
 This statement is not in Lean.
 
@@ -390,7 +390,7 @@ The members of regime (A) over these bases have the form $z = \mu Z + w$. Those 
 2. The classes (O1-K) and (O1-W) of Theorem 9.11.17.
 3. The question of Section 9.34: over a base with one recurring class $\rho_0 \ne 0$, is every $b \in B^{ac}$ with $\operatorname{dist}(b, h(B))$ finite and not attained of the form $\beta(Z) + c$, with $\beta$ a Moebius transformation over $K_0$ and $c$ in the completion of $h(B)$? Corollary 9.44.5 answers it with no.
 4. Members of regime (A) for which condition (b) of Theorem 9.37.12 fails for every admissible decomposition. For them M still holds if $Y$ has transcendental type over $K_0(z)$, by (P2).
-5. The cell of the flat field $F^\flat$ in Proposition 9.37.13 and Remark 9.37.14. A cell 4 answer would answer Question 9.8.26.
+5. The cell of the flat field $F^\flat$ in Proposition 9.37.13 and Remark 9.37.14. A cell 4 answer would answer Question 9.8.26. Section 9.61 puts the flat fields of Remark 9.37.14 and Example 9.37.15 in cell 3 (Corollary 9.61.12, parts 1 and 2), and those of Proposition 9.37.13 when condition (W) of Theorem 9.61.10 holds (Corollary 9.61.12, part 4). It stays open for the data of Proposition 9.37.13 with $\tau(F^\sharp) = 2$ that fail (W).
 6. The bases with $0 \in R$ and $|R| \ge 2$ (Remark 9.33.35). The divisibility argument of Theorem 9.37.16 does not apply, because $Y_0$ is a partial sum of $Y$ and not a function of $Y$. Section 9.41 proves the inseparable half for $|R| \ge 3$, and for $R = \{0, \rho_1\}$ under a hypothesis on $W_0$ (Theorem 9.41.13). Section 9.57 shows that this hypothesis is necessary (Proposition 9.57.3) and that it holds under the condition (GEN) on the coefficients (Proposition 9.57.4). Under (GEN), $L$ is algebraically maximal (Corollary 9.57.5). For the bases of Theorem 9.57.7 the Artin-Schreier half fails.
 7. Sequences without (SEP). Section 9.57 decides them under (GEN) when $|R| \ge 2$ (Corollary 9.57.5).
 8. Case B for $p \ge 3$ (Remark 9.33.34). Section 9.41 settles it under (H0) and (H2), for every prime (Theorem 9.41.4 and Corollary 9.41.5). The form of Corollary 9.33.53 for $p \ge 3$, which was needed for M on data of Hahn type with $\tau \le 1$ outside regime (A), is Corollary 9.39.8, part 1.

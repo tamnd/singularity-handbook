@@ -391,6 +391,8 @@ This statement is not in Lean.
 
 So the question of Corollary 9.44.9 has this answer. Under (Gen) data with $\tau = 2$ and a center $\mu\theta$ exist. Side 1 of (G2) and (G3) fail for them, and they have property M, so they are not in (O2). They agree with Corollary 9.44.9, part 4, and they do not touch statement (b) of Corollary 9.19.6. FIN holds at $B$ for them, with $[A(B) : h(B)] = p$. These are the first members of regime (A) with $\tau = 2$ whose centers lie in $F^h$.
 
+The cell of these fields is decided in Section 9.61: $F^\sharp$ and $F^\flat$ lie in cell 3, through the pairs $(z, Y)$ and $(\zeta, t_2)$ (Corollary 9.61.12, part 3).
+
 **Proposition 9.53.20 (the shape of an (O2) member with a separable center).** Let $(Y, z)$ be a generalized Hahn datum whose sharp field lies in (O2), and let $z = b + w$ with $b \in F^h$ and $Y \in h(K_0(b))$. Put $\Lambda^* = \operatorname{dist}(b, K_0)$. Then:
 
 1. $z$ does not have transcendental type over $K_0(w)$.

@@ -209,7 +209,7 @@ Section 9.44 builds the first members of regime (A) with centers in $F^h$, and i
 4. $\operatorname{cl}(Y) = \operatorname{cl}(z) = \operatorname{cl}(\theta)$, and this field contains $F^\sharp$. So the data are bi-closed, and $\tau(F^\sharp) = 1$.
 5. $\lambda_1 < \infty$, and $F^\sharp$ lies in cell 3 or in cell 4.
 
-Status: a result of this project from the research notes on box A3, checked by the referee report on them, after a repair, which we apply: the Hahn tail is renamed $x'$, and the hypothesis $\lambda_2 < \infty$ of T5-R is Theorem 9.44.6, part 2. We do not know which of the cells 3 and 4 contains $F^\sharp$. The proof has not had an outside reading.
+Status: a result of this project from the research notes on box A3, checked by the referee report on them, after a repair, which we apply: the Hahn tail is renamed $x'$, and the hypothesis $\lambda_2 < \infty$ of T5-R is Theorem 9.44.6, part 2. This section does not decide which of the cells 3 and 4 contains $F^\sharp$; Corollary 9.61.4 shows that it is cell 3. The proof has not had an outside reading.
 
 This statement is not in Lean.
 
@@ -223,7 +223,7 @@ This statement is not in Lean.
 
 (5) The type of $z$ over $E$ is algebraic by part 1. By Proposition 9.46.9, $\lambda_1 < \infty$. Proposition 9.20.5, part 4, gives the cell. $\square$
 
-Section 9.37 proves cell 3 only for the sharp fields of Proposition 9.37.13, which need (P3) of Theorem 9.37.12. The members of Theorem 9.44.6 have an Artin-Schreier center $\mu\theta$, and Proposition 9.37.13 does not cover them. So their cell stays open. In either cell they have M, by part 3.
+Section 9.37 proves cell 3 only for the sharp fields of Proposition 9.37.13, which need (P3) of Theorem 9.37.12. The members of Theorem 9.44.6 have an Artin-Schreier center $\mu\theta$, and Proposition 9.37.13 does not cover them. So Section 9.37 leaves their cell open. In either cell they have M, by part 3. Corollary 9.61.4 decides the cell: $F^\sharp$ and $F^\flat$ lie in cell 3, because $Y \in K_0(\theta)$ and the tail $x'$ lies in $\hat K_0$.
 
 The last result solves Exercise 1 of Section 9.3 in the case that the reduction uses. Section 9.1 cites the exercise for the fact that cell 1 with $\lambda_2 < \infty$ lies in cell 2.
 
