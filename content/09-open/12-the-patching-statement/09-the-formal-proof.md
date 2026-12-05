@@ -429,12 +429,17 @@ In Lean the existence of data as in Construction 12.7.11 is the named Prop `Sing
 | Statement | Lean name | File | Status |
 |---|---|---|---|
 | Theorem 3.67.4, which Theorem 12.20.3 rewrites on connected components | `Singularity.weakPatching_iff_not_hasBadChain` | `Singularity/Scheme/PatchingChains.lean` | proved on main |
+| Proposition 12.20.2, parts 2 and 3 | `Singularity.mem_of_closure_singleton_inter_nonempty`, `Singularity.closure_diff_inter_eq_empty` | `Singularity/Scheme/PatchingComponents.lean` | proved on main, topological form |
+| Theorem 12.20.3 | `Singularity.weakPatching_iff_not_exists_component`, `Singularity.hasBadChain_iff_exists_component` | `Singularity/Scheme/PatchingComponents.lean` | proved on main, topological form |
+| Corollary 12.20.4 | `Singularity.NoComponentMeets`, `Singularity.noComponentMeets_iff_inter_eq_empty`, `Singularity.noComponentMeets_iff_exists_isOpen`, `Singularity.weakPatching_of_noComponentMeets` | `Singularity/Scheme/PatchingComponents.lean` | proved on main, topological form |
+| Proposition 12.20.5 | `Singularity.noComponentMeets_iff_forall_weakPatching` | `Singularity/Scheme/PatchingComponents.lean` | proved on main, topological form |
 | Theorem 12.20.8, part 3, the hypothesis K1 in the quasi-projective form | `Singularity.WeakPrincipalizationFourQP` | `Singularity/Statements/PrincipalizationQP.lean` | stated and open |
 | Example 12.20.12, the computation behind Corollary 3.70.3 | `Singularity.f13_columns_incomparable` | `Singularity/Scheme/PatchingPermanence.lean` | proved on main |
 | Theorem 12.20.18, Step 4 with $t = 1$ (Abhyankar's theorem in dimension 2) | `Singularity.Algebra.exists_quadraticTransform_chain` | `Singularity/Algebra/QuadraticFactorization.lean` | proved on main |
+| Theorem 12.20.18, Step 4 with $t = 2$ | `Singularity.Algebra.LocalSubring.eq_of_le_of_isDiscreteValuationRing` | `Singularity/Scheme/PatchingComponents.lean` | proved on main |
 | The other statements of Section 12.20 | none | none | not formalized |
 
-Section 12.20 adds no Lean code. The definitions $\mathrm{DF}_L$, $\mathrm{Fund}_4^{\rm str}$, $\mathrm{wRSF}$ and $\mathrm{RSF}'$ have no Lean form, and neither do the proofs of the section. The parts of Propositions 12.20.2 and 12.20.5 that are only topology are candidates for Lean.
+Section 12.20 adds no Lean code. The topological parts of Proposition 12.20.2, Theorem 12.20.3, Corollary 12.20.4 and Proposition 12.20.5 are in Lean (tamnd/singularity-lean#1052). The definitions $\mathrm{DF}_L$, $\mathrm{Fund}_4^{\rm str}$, $\mathrm{wRSF}$ and $\mathrm{RSF}'$ have no Lean form, and neither do the other proofs of the section, in particular the items from Lemma 12.20.21 on.
 
 ### A worked example
 
