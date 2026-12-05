@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Chapter 12 (The patching statement): Section 12.24 (Product centers for small b), on case (R) of K1 with $b \le 7$ and $p \ge 11$. Theorem 12.24.3 shows that for $p \ge 11$ and $b \le 7$ no sequence of product centers in the two-sided class of Lemma 12.16.68 with $D := H$ has a regular end; the forced chain has the coefficients $b - 4$, $b - 6$, $2b - 12$, $2b - 14$ and $2b - 15$, and the proof needs $2p - 15 \ge 1$. Lemma 12.24.4 excludes the orientation $D := x^a y^b$ for product sequences, also for $a = b = 1$, and Corollary 12.24.5 shows that $b \ge 8$ is exact for product sequences with one orientation; split ends are not excluded. Proposition 12.24.6 extends Lemmas 12.16.59 to 12.16.61 to every $p \ge 7$. For $b = 7$ at $p = 11$ and $13$, Proposition 12.24.7 gives the bad locus after ten product centers, Lemma 12.24.8 reduces it to three toric models, Proposition 12.24.9 finishes one model with one blowup for $a \ge 2$, and Proposition 12.24.10 lists local sequences checked by two programs. The gluing, the model at $P_W$ for $(11, 4)$, $(11, 5)$, $(13, 3)$ to $(13, 6)$ and $a \ge 7$, and every $p \ge 17$ stay open, so K1 for $b = 7$ is not claimed. A remark records a route for $p = 7$ that is not refereed. Results of this project, not in a journal. The chapter introduction lists Section 12.24.
+
 ## [0.14.15] - 2026-12-06
 
 ### Added
