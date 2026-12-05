@@ -130,7 +130,7 @@ Lean: not in Lean.
 
 Status: each of K3.a, K3.b and K3.c is open for each prime $p$. We know no pair for which one of them fails. Examples 14.9.20 and 14.9.22 give pairs of parts 1 and 2 for which we do not know whether they are in $\mathcal{D}_3$. For K3.c we know no pair at all: no valuation is known to lie in part 3, so we do not know whether the class of K3.c is empty. Section 14.14 splits each of the three statements into a defect half and a half with no step with the full group (Proposition 14.14.18).
 
-Lean: not in Lean. The class $\mathcal{D}_3$ is `Singularity.T0KernelThreeStep.IsOneStepOverDimThree k V`, and K3 on $\mathcal{D}_3$ is `Singularity.T0KernelThreeStep.localUniformizationNotCompleteCellOneStep_of_propertyM`, proved with Theorem 3.48.7 as a named hypothesis (tamnd/singularity-lean#1106). The statements K3.a, K3.b and K3.c, on the pairs outside $\mathcal{D}_3$, have no Lean form yet.
+Lean: not in Lean. The class $\mathcal{D}_3$ is `Singularity.T0KernelThreeStep.IsOneStepOverDimThree k V`, and K3 on $\mathcal{D}_3$ is `Singularity.T0KernelThreeStep.localUniformizationNotCompleteCellOneStep_of_propertyM`, proved with Theorem 3.48.7 as a named hypothesis (tamnd/singularity-lean#1106). The statements K3.a and K3.b, on the pairs outside $\mathcal{D}_3$, are `Singularity.T0TestValuations.KernelThreeA p` and `Singularity.T0TestValuations.KernelThreeB p`, stated for all algebraically closed fields of characteristic $p$ (see Section 14.14). They are open. The statement K3.c has no Lean form yet, because the class $\mathcal{T}_5$ has no Lean form.
 
 The following table lists the sub-cases. Sub-cases 1.D, 2.D, 3.D and 3.T are covered. The other three are open.
 
