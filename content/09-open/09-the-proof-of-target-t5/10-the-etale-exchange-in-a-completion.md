@@ -325,7 +325,9 @@ For $\tau(F) = 2$, condition 2 of Definition 9.10.15 always holds (Proposition 9
 **Question 9.10.17 (the class (O)).**
 
 1. Is the class (O) empty, for example for $m = 2$? A yes proves T5-R in cell 4, by Theorem 9.10.16, part 1.
-2. Does M($F$) hold for each $F$ in (O)? On the part of (O) with $\tau(F) = 2$ the answer is no for each field, by Remark 9.19.1, so there the question is whether this part is empty, that is whether M holds on each field of cell 4 with $\tau(F) = 2$.
+2. Does M($F$) hold for each $F$ in (O)? On the part of (O) with $\tau(F) = 2$ the answer is no for each field, by Remark 9.19.1, so there the question is whether this part is empty, that is whether M holds on each field of cell 4 with $\tau(F) = 2$. Corollary 9.46.3 extends this, so the question has two parts.
+   - (a) Is the part of (O) with $F \not\subseteq \operatorname{cl}(t_1) \cap \operatorname{cl}(t_2)$ empty? M fails on each field of this part (Corollary 9.46.3), and this part contains the part with $\tau(F) = 2$.
+   - (b) Does M($F$) hold for each $F$ in (O) with $F \subseteq \operatorname{cl}(t_1) \cap \operatorname{cl}(t_2)$?
 3. Is there a field of the data of T5-R, in cell 4 or not, of pure Type I, that is with $\tau(F) = 1$ and $F$ algebraic over no $L_u$ with $u \in \hat F \setminus \operatorname{cl}(\emptyset)$? Does some field of (O) have $\tau(F) = 2$? The second question is a form of Question 9.8.26.
 4. Let $u, \eta \in F^h$ be as in Question 9.8.24, with $\eta \in L_u(\eta)^p(x)$. Is $u$ algebraic over $L_\eta$?
 

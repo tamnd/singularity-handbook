@@ -432,7 +432,7 @@ This statement is not in Lean.
 5. The cell of $F^\flat$ for Example 9.34.7, which by Corollary 9.44.13 asks whether $\operatorname{dist}(Z, U) > 1$, and more generally the cell of $F^\flat$ in case 2 of Proposition 9.44.12.
 6. The full Artin-Schreier half for E4, E6 and E7: the condition of Proposition 9.41.14, and the removal lemma in $Y$-degree at least $5$.
 7. Whether some member of regime (A) lies in (O2).
-8. Property M for the fields of the members of Theorem 9.44.6. These fields have $\tau \le 1$, so the question does not affect (O2).
+8. Property M for the fields of the members of Theorem 9.44.6. These fields have $\tau \le 1$, so the question does not affect (O2). Example 9.46.8 answers this: the sharp fields of these members satisfy (C) and M, so they are not in (O).
 9. FIN at both bases for the fields of (O2), statement (b) of Corollary 9.19.6, and Target T5.
 
 ### Exercises
