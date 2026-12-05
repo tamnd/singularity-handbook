@@ -569,7 +569,7 @@ This statement is not in Lean.
 2. the last Artin-Schreier generator $\theta'$ can be chosen to be a t-element over $h(k(y, z))$;
 3. the purely inseparable part $L/L_s$ is henselian rational over the result: if $L_s = h(k(x, u, V))$, then $L = h(k(x, u', V'))$ for some $u', V' \in L$.
 
-Parts 1 and 2 give T5-HR for $L_s$ by Proposition 9.28.32 (for $n = 0$ there is nothing to prove). Part 1 cannot be replaced by Question 9.6.11: the steps of Theorem 9.28.23 satisfy part 1 with the partner $t_2$, and they have no representative of either kind. Part 2 holds for the step of Theorem 9.28.23 (Theorem 9.28.41) and along the chains of Corollary 9.28.50. Part 3 is the separate problem of Section 3.60 (Questions 3.60.42 and 3.60.43). Proposition 9.28.52 reduces it, one step at a time, to Question 9.28.53.
+Parts 1 and 2 give T5-HR for $L_s$ by Proposition 9.28.32 (for $n = 0$ there is nothing to prove). For $n_0 = 1$, part 2 and the conditions (G) and (D) of part 1 can be dropped (Proposition 9.49.16). Part 1 cannot be replaced by Question 9.6.11: the steps of Theorem 9.28.23 satisfy part 1 with the partner $t_2$, and they have no representative of either kind. Part 2 holds for the step of Theorem 9.28.23 (Theorem 9.28.41) and along the chains of Corollary 9.28.50. Part 3 is the separate problem of Section 3.60 (Questions 3.60.42 and 3.60.43). Proposition 9.28.52 reduces it, one step at a time, to Question 9.28.53.
 
 Status: open. This is a target statement, not a theorem.
 
@@ -709,7 +709,7 @@ This statement is not in Lean.
 
 **Question 9.28.43 (the number $\mu_A$).** Does $\mu_A$ depend on the normalization? Is $\mu_A = s_A$ for each defect class $[A]_{N_1}$ and each normalization?
 
-By Lemma 9.28.42, part 4, the answer to the second question is yes for $A = t_1$. A positive answer in general would make the cases (Res-r) and (Res-d) of Proposition 9.28.47 statements about the suprema of the two classes, with no choice.
+By Lemma 9.28.42, part 4, the answer to the second question is yes for $A = t_1$. A positive answer in general would make the cases (Res-r) and (Res-d) of Proposition 9.28.47 statements about the suprema of the two classes, with no choice. Remark 9.49.10 gives a positive answer for the classes $[A]_{N_1}$ that the gap lemma produces (Theorem 9.40.3, part 2, under (Ind)): $\mu_A = s_A = s_g$ for every normalization. The same holds over the framed fields of the chain.
 
 Status: open.
 

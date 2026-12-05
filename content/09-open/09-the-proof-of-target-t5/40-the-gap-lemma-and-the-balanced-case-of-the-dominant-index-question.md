@@ -134,7 +134,7 @@ so all these numbers are equal. Part 3 is the same after the exchange.
 
 What the proof uses. The proof uses only the independence of $(t_1, t_2)$ over $h(K_0)$ and the immediacy of $N_2/K_0$. It uses no bound on the degree of a representative, no case of Theorem 9.35.4, and no part of Setting H. The immediacy is used in three places. It makes $\mathcal{F}_1$ and $\mathcal{F}_2$ frames. It gives $N_1$ and $N_2$ the value group $\Gamma$ and the residue field $k$, so that Lemma 9.28.1 applies over them. And it gives the normalization of $[A]_{N_1}$, through Proposition 4.5.12 over the monomial base $h(K_0)$. The proof of Proposition 4.5.12 uses a Hahn embedding over that base, but this is internal to the proof and is not a hypothesis on $N_2$. Proposition 9.28.45 itself assumes only independence and a defect step over $N_2$. The equivalence of (a), (b) and (c) in Theorem 9.28.27 holds without Setting H.
 
-Part 4 also gives $\mu_A = s_A$ for the element $A$ of the proof. This agrees with Proposition 9.35.8.
+Part 4 also gives $\mu_A = s_A$ for the element $A$ of the proof. This agrees with Proposition 9.35.8. Remark 9.49.10 shows that $\mu_A = s_A = s_g$ in part 2 also when $s_g = 0$, for each normalization, and that then $D_{B_2}(g) \in \{0, \infty\}$.
 
 **Remark 9.40.4 (the gap lemma on the examples of the handbook).**
 
