@@ -411,3 +411,56 @@ Status: a result of this project from the research notes on the question Q$_C$, 
 This statement is not in Lean.
 
 *Proof.* Parts 1 to 4 are proved in the text of each part, with (C2) for part 3. For part 5, the transcendence degree of $E'$ over $K_0$ is at most $1$, since $\operatorname{trdeg}_kK_0 = m$. If it is $0$, then $E' \subseteq K_0^{ac}$, and $F^\sharp$ lies in the closure of $E'$, which lies in $\operatorname{cl}(\emptyset)$. Then $\tau(F^\sharp) = 0$, against Proposition 9.8.6. Otherwise take $v \in E'$ transcendental over $K_0$. Then $E'$ is algebraic over $K_0(v)$, so $E' \subseteq \operatorname{cl}(v)$, which is complete (Lemma 9.8.2, part 1). Since $E'$ is dense in $F^\sharp$, $F^\sharp \subseteq \operatorname{cl}(v)$, and $\tau(F^\sharp) \le 1$. This is the case $K_0 \subseteq E'$ of the proof of Proposition 9.62.4, part 1. $\square$
+
+### What stays open
+
+1. (U1) Data over $Y_p$ with no center of the form $\mu\theta^{(t)}$ in $F^h$. This happens when side 1 has no gap, or when the gap is not of the Artin-Schreier form $\theta^{(t)}$. Theorem 9.67.10 says nothing about them. They are constrained by (C7), which holds also for the centers $\mu\theta^{(t)}$ outside $F^h$, and by (C1), (C2) and (C5). Whether $L$ has immediate separable extensions other than the $L(\theta^{(t)})$ is Section 9.53, What stays open, item 1. This case matches Section 9.61, What stays open, item 1($\alpha$).
+2. (U2) $\tau = 2$ for one member of Theorem 9.67.10: the statement $Y \notin \operatorname{cl}(z_\alpha)$ for one $\alpha \notin \mathcal{N}$ in parts 1 to 4, or $A \notin \operatorname{cl}(w_\alpha)$ for one admissible $\alpha$ in part 5. Since $Y \notin \operatorname{cl}(\emptyset)$ (Remark 9.67.13) and $z_\alpha \notin \operatorname{cl}(Y)$, the failure $Y \in \operatorname{cl}(z_\alpha)$ would be a failure of exchange for the closure operator $\operatorname{cl}$ at $(Y, z_\alpha)$. Question 9.8.24 concerns the different relation "algebraic over $L_u$", and a positive answer to it does not decide this. Exchange for $\operatorname{cl}$ can fail in general (the paragraph after Question 9.8.24), and it fails in some data of T5-R with $\tau = 1$ (Theorem 9.71.8). This question does not concern (O2), since these members are not in (O2) whatever $\tau$ is.
+3. (U3) Data with a center whose remainder is tied, that is, the data that satisfy (C3). No such datum is known, and none is excluded beyond those where condition (b) holds for some center. By (C6), a datum of this kind with a center $\mu\theta^{(t)}$ would answer Section 9.53, What stays open, item 1, relative to Lemma 2.6.11. This case matches Section 9.61, What stays open, item 1($\beta$).
+4. The cell of the members of Theorem 9.67.10 over $\overline{\mathbb{F}}_p$. It needs condition (E) of Theorem 9.61.10, which is not known there. It does not concern (O2).
+5. Heuristic, not a result: we expect Q$_C(p)$ to have a negative answer. A positive answer would be a failure of M, and so a counterexample to local uniformization at this level. All the necessary conditions of Corollary 9.67.17 are of the kind "no good pair", and none is known to be satisfiable together with $\tau = 2$ over $\overline{\mathbb{F}}_p$. The family $\mathcal{C}$ adds no new difficulty and no new evidence beyond the base $K_0(Y_p)$.
+6. Q$_C(2)$ and Q$_C(3)$ (Question 9.67.16), and Questions 9.64.17 and 9.64.18 in general.
+
+### Exercises
+
+1. Show that $288.49^2 < 83232 < 288.5^2$ and that $(204\sqrt2)^2 = 83232$. Deduce that $\nu(Z) = -288 + 204\sqrt2$ lies in $(0.49, 0.5)$ and that $-\omega = 289 - 204\sqrt2$ lies in $(0.5, 0.51)$ for $p = 2$. *Hint:* $288.5^2 = 83232.25$ and $288.49^2 = 83226.4801$.
+2. Let $\beta = 3 - 2\sqrt2$. Show that $\beta^4 - 1 = 24(24 - 17\sqrt2)$, and deduce that $\beta^{4n} \equiv 1$ modulo $24\Gamma$ for every $n \ge 1$. *Hint:* $\Gamma = \mathbb{Z}[\sqrt2]$ is a ring, and $X - 1$ divides $X^n - 1$.
+3. Let $p = 3$ in Proposition 9.67.9. Show that $-\omega = 193 - 136\sqrt2$ lies in $(0.66, 0.67)$, and that $\omega \notin 3\Gamma$. *Hint:* $(136\sqrt2)^2 = 36992$, $192.33^2 < 36992 < 192.34^2$, and $193$ is not divisible by $3$.
+4. Let $k$ be countable. Show that $B^{ac}$ is countable, and that $\{1, \zeta\}^{\mathbb{N}}$ is uncountable. *Hint:* a countable field has countably many polynomials, each with finitely many roots. For the second claim use the diagonal argument.
+5. In Theorem 9.67.10, replace the $l_n$ by elements of $\Gamma$ that increase to $\infty$. Show that $w'_\alpha \in \hat K_0$, and that $\tau(F_\alpha) \le 1$. *Hint:* the partial sums converge to $w'_\alpha$, and $\operatorname{cl}(Y)$ is complete and contains $K_0$ and $\mu\theta$.
+6. Let $\Omega \subseteq \mathbb{M}_\Gamma$ be a perfect field with $K_0 \subseteq \Omega$, and let $a_0 \in K_0^\times$ and $a_1 \in K_0$. Show that $a' \mapsto (a'^p - a_1)/a_0$ is a bijection of $\Omega$ onto itself. Where is this used in Lemma 9.67.7? *Hint:* the inverse map is $c \mapsto (a_0c + a_1)^{1/p}$.
+7. Let $p = 2$ in the family $\mathcal{C}_2$. Show that $z = (\mu_1 + \mu_2)A + \mu_2Y + x'$ and $z - \mu_1A = \mu_2A^2 + x'$. Show that $\nu(\mu_2A^2) > \nu(\mu_1)$. *Hint:* $A^2 = A + Y$, and $\nu(A) = -e_1$.
+8. Let $\mu \in K_0^\times$, and put $Q(X) = \mu^{-p}X^p - \mu^{-1}X$. Show that $Q$ is additive and that $Q(\mu\theta) = \varphi(\theta)$. Deduce the shape $Y = \beta'(Q(b))$ used in (C7). *Hint:* in characteristic $p$, $(X + X')^p = X^p + X'^p$.
+9. In Remark 9.67.12, let $\alpha^{(j)} \to \alpha$ in the product topology, with $\alpha^{(j)} \ne \alpha$. Show that $\nu(w'_{\alpha^{(j)}} - w'_\alpha) < \Lambda_w$ for all $j$, so that $w'_{\alpha^{(j)}}$ does not converge to $w'_\alpha$. *Hint:* the first difference of $\alpha^{(j)}$ and $\alpha$ sits at some index $n_j$, and the value of the difference is $l_{n_j}$.
+
+### What this section does not prove
+
+- It does not prove that (O2) is empty, and it does not prove M for any field of (O2).
+- It does not answer Q$_C(2)$ or Q$_C(3)$.
+- It does not prove $\tau = 2$ for any datum over $\overline{\mathbb{F}}_p$, in particular for no member of Theorem 9.67.10 or of Example 9.67.14.
+- It decides no cell for the members over $\overline{\mathbb{F}}_p$.
+- It gives no answer to Question 9.8.24.
+
+### The next step
+
+The most concrete open point is (U2): show $Y_p \notin \operatorname{cl}(z_\alpha)$ for one $\alpha \notin \mathcal{N}$ in Example 9.67.14, part 2, or $Y_p \notin \operatorname{cl}(w_\alpha)$ in part 3. Remark 9.67.13 removes the first obstacle, since $Y_p \notin \operatorname{cl}(\emptyset)$. This would give data with $\tau = 2$ and M over $\overline{\mathbb{F}}_p$, but it would not touch (O2). For (O2) itself the next step is (U3): show that a center with a tied remainder over $Y_p$ is impossible, or find one. By (C6), one route is to show that $L$ has no finite immediate separable extension of degree $p^2$ for E2 and E8, which is Section 9.53, What stays open, item 1.
+
+### Status
+
+- Theorem 9.67.1, Theorem 9.67.2, Remark 9.67.3, Corollary 9.67.5, parts 2 and 3, and Corollary 9.67.8, parts 2 and 3, are results of this project from the research notes on the family $\mathcal{C}$. The referee report on those notes checked them and found them correct, and we apply its repairs R0 to R11.
+- Proposition 9.67.4, Lemma 9.67.7, Corollary 9.67.8, part 1, Theorem 9.67.10, parts 1 to 4, Remarks 9.67.11, 9.67.12 and 9.67.18, Proposition 9.67.15 and Corollary 9.67.17 are results of this project from the research notes on the question Q$_C$. The referee report on those notes checked them and found them correct, and we apply its repairs R1 to R8.
+- Proposition 9.67.9 and Example 9.67.14 come from both sets of notes, checked by both reports.
+- Corollary 9.67.5, part 1, Corollary 9.67.6 and Theorem 9.67.10, part 5, are proved in the referee reports, with no second reading.
+- Remark 9.67.13 is checked by the author of this section, not by a referee. The referee report on the question Q$_C$ lists $Y_p \notin \operatorname{cl}(\emptyset)$ as open, and its consequence "if $Y_p \in \operatorname{cl}(\emptyset)$, then Q$_C(p)$ has a negative answer". The short proof by Theorem 9.37.2, part 3, Lemma 9.6.1, part 1, and Lemma 9.8.2, part 3, shows that the hypothesis never holds. So we do not list it as open.
+- Left out: a specialization heuristic of the notes on Q$_C$ (from generic coefficients to coefficients $1$ by a place of $k$), which is not a result. We use no computer checks: every number is checked by hand in the proofs and in the exercises.
+- Reading status. Proposition 9.67.4, parts 2 to 4, Corollary 9.67.5, Corollary 9.67.8, part 2, and Theorem 9.67.10, parts 3 and 5, rest on Corollary 9.60.7, part 1, which goes through Theorem 9.60.4, Proposition 9.24.20 and Proposition 9.46.1, part 3. None of them uses Theorem 4.1.2. Corollary 9.67.6 is relative to Lemma 2.6.11 in its separable form. Condition (C5) of Corollary 9.67.17 and part 5 of Remark 9.67.18 are relative to Theorem 4.1.2, part 1, and Section 9.10, through Corollary 9.65.7, parts 1 and 4.
+- Question 9.67.16 is open.
+- None of the statements of this section is in Lean.
+- No outside expert has read this section.
+
+### Notes and references
+
+The center reduction is Krasner's lemma in the form of Lemma 9.5.27, used as in Corollary 9.44.9 and Corollary 9.64.14. The pairs at a center use the henselian good pairs of Section 9.24 and the descent of Section 9.60. The counting argument of Theorem 9.67.10 replaces the generic coefficients of Lemma 9.9.1 by the countability of $\overline{\mathbb{F}}_p$. The exponents $\beta^{4n}$ come from the unit $3 - 2\sqrt2$ of $\mathbb{Z}[\sqrt2]$, as in Example 9.33.38.
+
+- [EP] A. J. Engler and A. Prestel, Valued Fields, Springer, 2005. Used: Krasner's lemma and henselizations inside a henselian field, through Lemma 9.5.27 and Lemma 3.57.1, in Theorem 9.67.1 and Proposition 9.67.4, and Artin-Schreier extensions, in Proposition 9.67.9 and Corollary 9.67.6.
+- [Kap42] I. Kaplansky, Maximal fields with valuations, Duke Math. J. 9 (1942), 303-321. Used: pseudo Cauchy sequences of transcendental type, through Theorem 9.37.2 and Lemma 9.6.1, in Proposition 9.67.4, Corollaries 9.67.5 and 9.67.8 and Remark 9.67.13, and the algebraic closedness of $\mathbb{M}_\Gamma$.
