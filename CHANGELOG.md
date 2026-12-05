@@ -14,6 +14,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 - Volume 9, Chapter 14: the chapter introduction lists Section 14.10.
 - Volume 9, Sections 9.40, 9.42 and 9.43: pointers to Section 9.45. The open items of Sections 9.40, 9.42 and 9.43 on a gap lemma without (H), and the lists of what Sections 9.40 and 9.43 do not prove, now point to Theorem 9.45.14 and Corollary 9.45.15. Remark 9.43.19, item 6, now names the twisted generator of Lemma 9.45.1 as a third mechanism, and the open item of Section 9.43 on pairs with two new generators says that Section 9.45 does not touch it.
+- Volume 9, Sections 14.9, 14.10 and 14.11: corrections from a referee pass (#755). Section 14.9: the introduction no longer says that the class $\mathcal{D}_3$ contains fields of part 3 of K3, since no field of part 3 is known, and Proposition 14.9.12, part 4, now says only that T9 followed by Lemma 3.45.8 gives M for no pair of K3.a, K3.b and K3.c. Section 14.10: the proof of Proposition 14.10.4, part 2, says why part 1 applies to $\mathcal{O}_{\nu_2}$, and Lemma 14.10.7 and Proposition 14.10.10 cite the flatness criterion as [Mat, Theorem 23.1]. Section 14.11: Exercise 1 no longer asks to prove that only one part of a cell is empty, since this text does not know whether the parts $\mathrm{Z}(r, s)$ with $r \ge 2$ and $s \ge 2$ are empty.
 
 ## [0.14.3] - 2026-12-05
 
