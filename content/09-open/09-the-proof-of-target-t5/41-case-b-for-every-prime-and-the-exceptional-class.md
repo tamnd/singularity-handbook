@@ -317,7 +317,7 @@ What Theorem 9.41.9 decides, and what it does not. The roots $\theta$ are not ca
 
 ### Part D. Separability and side 1 of (G2)
 
-Proposition 9.37.10 reduces statement (b) of Corollary 9.19.6 to the property (G2) of generalized Hahn data. Side 1 of (G2) says $A(B) = h(B)$, where $A(B) = B^{ac} \cap F^h$ is computed inside the henselization $F^h$ of the sharp field $F^\sharp = K_0(Y, z)$. This part shows that $A(B)$ is separable over $B$. So the inseparable immediate extensions of $h(B)$, such as $L(W)$ over a one-class base, never matter for (G2).
+Proposition 9.37.10 reduces statement (b) of Corollary 9.19.6 to the property (G2) of generalized Hahn data. Side 1 of (G2) says $A(B) = h(B)$, where $A(B) = B^{ac} \cap F^h$ is computed inside the henselization $F^h$ of the sharp field $F^\sharp = K_0(Y, z)$. This part shows that $A(B)$ is separable over $B$. So an immediate extension of $h(B)$ that contains an element purely inseparable over $h(B)$, such as $L(W)$ over a one-class base, does not meet $A(B)$ outside $h(B)$. This part does not decide whether $h(B)$ has a proper immediate separable algebraic extension.
 
 **Proposition 9.41.11 (side 1 of (G2) is a separable question).** Let $(Y, z)$ be a generalized Hahn datum, with any $\tau$. Compute $A$ inside $F^h$, the henselization of $F^\sharp = K_0(Y, z)$ in $\mathbb{M}_\Gamma$.
 
@@ -340,7 +340,7 @@ This statement is not in Lean.
 
 **Remark 9.41.12 (what this means for (G2)).**
 
-1. The inseparable immediate extensions of $h(B)$ never meet $A(B)$ outside $h(B)$ (Proposition 9.41.11, part 4). So for side 1 of (G2) only the separable immediate extensions of $h(B)$ matter. For the one-class bases $h(B)$ is not algebraically maximal (Proposition 9.33.30), but this has no effect on (G2): the defect comes from $L(W)$, which is purely inseparable over $L$.
+1. The inseparable immediate extensions of $h(B)$ never meet $A(B)$ outside $h(B)$ (Proposition 9.41.11, part 4). So for side 1 of (G2) only the separable immediate extensions of $h(B)$ matter. For the one-class bases $h(B)$ is not algebraically maximal (Proposition 9.33.30). The extension $L(W)$ is purely inseparable over $L$, so it does not meet $A(B)$ outside $h(B)$. Whether $h(B)$ also has a proper immediate separable algebraic extension over these bases is open. So this section does not decide side 1 of (G2) over them.
 2. Proposition 9.41.11 applies at every Frobenius level $(Y, z^{p^l})$ of Section 9.39 (Proposition 9.39.12, Lemma 9.39.14, Theorem 9.39.15 and Exercise 5 of Section 9.39). The level changes $z$ and not $B$, and by Lemma 9.39.14, part 1, each level is again a generalized Hahn datum.
 
 Status: a result of this project from the research notes of round 30, checked by the referee report on them. Whether $h(B)$ has a proper immediate separable algebraic extension over a one-class base is open.
@@ -508,7 +508,7 @@ A small instance shows the arithmetic. Let $p = 2$, $\Gamma = \mathbb{Z} + \math
 
 ### The next step
 
-On the base side, the bases with (H1'), (H2) and (SEP) are now complete for every prime, and the one-class bases are complete for every $\lambda$. What remains is regime (A) itself. Three steps are in order. First, decide whether $h(B)$ has a proper immediate separable algebraic extension over a one-class base, for example E2. By Proposition 9.41.11 a negative answer gives side 1 of (G2) for every datum over that base. Second, decide the condition $\varphi(H_\Delta) \cap L_\Delta = \varphi(L_\Delta)$ of Proposition 9.41.14 for E4, E6 and E7. Third, compute the type of $z = \mu W + x'$ over $K_0(Y + z)$ over E2, which decides the cell of $F^\flat$ by Remark 9.39.10.
+On the base side, the bases with (H1'), (H2) and (SEP) are now complete for every prime, and over the one-class bases the distance of $W$ and the members $\mu W + x'$ of regime (A) are known for every $\lambda$. What remains is regime (A) itself. Three steps are in order. First, decide whether $h(B)$ has a proper immediate separable algebraic extension over a one-class base, for example E2. By Proposition 9.41.11 a negative answer gives side 1 of (G2) for every datum over that base. Second, decide the condition $\varphi(H_\Delta) \cap L_\Delta = \varphi(L_\Delta)$ of Proposition 9.41.14 for E4, E6 and E7. Third, compute the type of $z = \mu W + x'$ over $K_0(Y + z)$ over E2, which decides the cell of $F^\flat$ by Remark 9.39.10.
 
 ### Status
 
