@@ -147,7 +147,7 @@ We now turn to discontinuity itself. By Lemma 9.11.11, part 1, $\partial_1$ is n
 
 1. $\hat F^p$ is the closure of $F^p = k(x^p, t_1^p, t_2^p)$ in $\mathbb{M}$.
 2. $\hat F^p(x)$ is the closure of $K_0(t_1^p, t_2^p)$, and $\hat F^p(x, t_2)$ is the closure of $K_0(t_1^p, t_2)$ and also of $L(t_1^p)$.
-3. $\partial_1$ is not continuous if and only if $t_1$ lies in the closure of $L(t_1^p)$, and if and only if $t_1$ is a limit of elements of $K_0(t_1^p, t_2)$.
+3. $\partial_1$ is not continuous if and only if $t_1$ lies in the closure of $L(t_1^p)$, and if and only if $t_1$ is a limit of elements of $K_0(t_1^p, t_2)$. Remark 9.62.2 gives the same criterion for $\partial_2$, with the field $k(x, t_1, t_2^p)$, and iterates it.
 
 Status: a result of this project, with the cited input of Lemma 9.11.11, part 1. The proof is elementary. The proof in this section has not had an outside reading.
 

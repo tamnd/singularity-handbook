@@ -209,7 +209,7 @@ So the ping-pong of Question 9.7.8 is symmetric from the start. For a field of (
 
 1. $\partial_1$ is continuous if and only if $t_1 \notin \hat F^p(x, t_2)$. The same holds for $\partial_2$ and $t_2 \notin \hat F^p(x, t_1)$.
 2. $[\hat F : \hat F^p] = p^{m+2}$ if and only if both $\partial_1$ and $\partial_2$ are continuous.
-3. If $[\hat F : \hat F^p] = p^{m+2}$, then (C) fails. If (C) holds and $i \in \{1, 2\}$ has $t_i \notin \hat F^p(x)$, then $\partial_{3-i}$ is not continuous.
+3. If $[\hat F : \hat F^p] = p^{m+2}$, then (C) fails. If (C) holds and $i \in \{1, 2\}$ has $t_i \notin \hat F^p(x)$, then $\partial_{3-i}$ is not continuous. Lemma 9.62.3 extends the first claim to condition (C) for any coordinates.
 
 Status: a result of this project, with the cited input of Lemma 9.11.2, Theorem 9.11.3, Lemma 9.8.19 and Proposition 9.8.20. The proof in this section has not had an outside reading.
 
@@ -344,7 +344,7 @@ This statement is not in Lean.
 
 **Question 9.11.20 (the class (O1-W)).** Let $F$ lie in (O1-W).
 
-1. Is the part of (O1-W) with $F \not\subseteq \operatorname{cl}(t_1)$ empty? In particular, is there a field of (O) with $\tau(F) = 1$ and $[\hat F : \hat F^p] = p^{m+2}$? M fails on each field of this part (Corollary 9.46.4, part 2).
+1. Is the part of (O1-W) with $F \not\subseteq \operatorname{cl}(t_1)$ empty? In particular, is there a field of (O) with $\tau(F) = 1$ and $[\hat F : \hat F^p] = p^{m+2}$? M fails on each field of this part (Corollary 9.46.4, part 2). On a field of full $p$-degree, (C) fails for all coordinates, not only for $x$ (Lemma 9.62.3).
 2. Let also $F \subseteq \operatorname{cl}(t_1)$. Does M($F$) hold?
 
 Status: open. An earlier form asked for M on all of (O1-W). On the part with $F \not\subseteq \operatorname{cl}(t_1)$ that question has the answer no for each field (Corollary 9.46.4), so part 1 asks for emptiness there.
