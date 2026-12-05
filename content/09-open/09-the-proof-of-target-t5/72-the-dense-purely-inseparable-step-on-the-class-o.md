@@ -215,6 +215,8 @@ We say that *(T') holds* if the same is true with (ii) replaced by:
 
 If (T) or (T') holds, then M($G$) holds. If M($E$) holds, then for each Taylor center there is a state with property (i): apply M($E$) to the finite set $\Sigma_E \cup \{a_t\}$. So, given M($E$), the content of (T) is (ii), and the content of (T') is (ii').
 
+(T) needs no M at the base. So for a field $F$ of (O1-bi, disc), (T) at the step $(P_i, t_i, F)$ alone gives M($F$) (Theorem 9.78.6, part 0).
+
 Status: a result of this project from the q34516 research notes, checked by the referee report on them, with its repair: the element $a_t$ belongs to the totally ordered set of (i). Not in Lean.
 
 *Proof.* Fix $Z$, $(\mu, c)$, $(R_E, D_E)$ and $i$ as in (T). Let $\mathfrak{m}$ be the maximal ideal of $R_E$, and extend $D_E$ to a regular system of parameters $s_1, \dots, s_d$ of $R_E$.
@@ -271,7 +273,7 @@ So (T) is not necessary for M($G$) at a given state. Since $\operatorname{dist}(
 2. Is (T) necessary for M($G$): does M($G$) imply that (T) holds?
 3. In Example 3.45.14, does (T) hold at some states of $E$ other than those of Proposition 9.72.11, part 5?
 
-Status: open. It is the open part of the q34516 research notes, and the referee report on them added items 2 and 3.
+Status: open. It is the open part of the q34516 research notes, and the referee report on them added items 2 and 3. Part 1 is ambiguous. In its universal reading it has answer no (Proposition 9.78.8), and its existential reading is (T) itself. Part 3 has answer yes (Corollary 9.78.10). Part 2 is open.
 
 ### Part E. The ladder fields on (O)
 
@@ -341,8 +343,8 @@ Status: a remark of this project from the q34516 research notes, checked by the 
 ### What stays open
 
 1. Question 3.45.16 itself, in general and on (O1-bi, disc) for the steps $(P_{i, n+1}, t_i^{p^n}, P_{i, n})$.
-2. Whether $P_{2, n}$ (or $P_{1, n}$) lies in (O) for some $n$, or for all $n$, when $F$ lies in (O1-bi, disc).
-3. Question 9.72.12: whether the improvement loop stops, whether (T) is necessary for M of the top, and whether (T) holds at some state in Example 3.45.14.
+2. Whether $P_{2, n}$ (or $P_{1, n}$) lies in (O) for some $n$, or for all $n$, when $F$ lies in (O1-bi, disc). Theorem 9.78.6 splits (O1-bi, disc) by this question into EXIT and STAY.
+3. Question 9.72.12, part 2: whether (T) is necessary for M of the top. Parts 1 and 3 are answered in Section 9.78 (Proposition 9.78.8 and Corollary 9.78.10).
 4. A counterexample on (O1-K) or (O1-W, disc) through Corollary 9.72.14. No field of these classes is known.
 5. Whether Proposition 3.60.17 can conclude M for a field of $\mathcal H(F)$ (Section 9.62, What stays open, item 7).
 
@@ -367,7 +369,7 @@ Status: a remark of this project from the q34516 research notes, checked by the 
 
 ### The next step
 
-The next step is the loop of Question 9.72.12 on examples where M of the top is known by another base, first on Example 3.45.14 and then on examples of rank one with a value group of rational rank at least $2$. These test whether (T) can hold at some state, and so whether Theorem 9.72.10 can give new cases. A second step is to decide, for a field of (O1-bi, disc), whether some $P_{i, n}$ lies outside (O). By Proposition 9.72.13 this would reduce M($F$) to Question 3.45.16 alone.
+The test on Example 3.45.14 is done: (T) holds there (Corollary 9.78.10), but by a mechanism that is absent when (C) fails (Proposition 9.78.11). The test on examples of rank one with a value group of rational rank at least $2$ remains. It tests whether (T) can hold at some state where M of the top is known by another route, and so whether Theorem 9.72.10 can give new cases. A second step is to decide, for a field of (O1-bi, disc), whether some $P_{i, n}$ lies outside (O). By Proposition 9.72.13 this would reduce M($F$) to Question 3.45.16, or to the condition (T|M) of Definition 9.78.1, at the steps below the rung (Theorem 9.78.6).
 
 ### Status
 

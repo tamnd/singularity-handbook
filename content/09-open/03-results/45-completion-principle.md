@@ -298,7 +298,7 @@ Status: open.
 
 In Example 3.45.14 the answer is yes, because another base exists. We do not know an argument that works from $E$ alone.
 
-Section 9.72 studies the question, and it stays open. Each dense step lies in the completion of its base and is given by an element of $(E \cap \hat E^p) \setminus E^p$ (Lemma 9.72.1). For $k$ perfect, $F$ is the top of such a step if and only if $[\hat F : \hat F^p] < [F : F^p]$ (Proposition 9.72.2). The answer is yes when the value group is $\mathbb{Z}$ and the residue field is $k$, with $k$ perfect (Proposition 9.72.8). A condition on one state of $E$ gives M($F$) (Theorem 9.72.10). In Target T5 the question gives nothing at full $p$-degree (Corollary 9.72.4), and on the deficient fields of the class (O) that are not bi-closed it has a test for a negative answer (Corollary 9.72.14).
+Section 9.72 studies the question, and it stays open. Each dense step lies in the completion of its base and is given by an element of $(E \cap \hat E^p) \setminus E^p$ (Lemma 9.72.1). For $k$ perfect, $F$ is the top of such a step if and only if $[\hat F : \hat F^p] < [F : F^p]$ (Proposition 9.72.2). The answer is yes when the value group is $\mathbb{Z}$ and the residue field is $k$, with $k$ perfect (Proposition 9.72.8). A condition on one state of $E$ gives M($F$) (Theorem 9.72.10). In Target T5 the question gives nothing at full $p$-degree (Corollary 9.72.4), and on the deficient fields of the class (O) that are not bi-closed it has a test for a negative answer (Corollary 9.72.14). The condition (T) of Theorem 9.72.10 holds in Example 3.45.14 (Corollary 9.78.10), and Section 9.78 follows the question down the Frobenius ladder of (O1-bi, disc) (Theorem 9.78.6).
 
 ### The polynomial extension of a state
 
