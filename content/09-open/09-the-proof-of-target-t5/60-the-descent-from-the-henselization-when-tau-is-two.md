@@ -316,6 +316,8 @@ Status: a remark of this project. The first version, from the referee report on 
 
 This statement is not in Lean.
 
+Section 9.71 takes up the case $\tau = 1$ from the side of the exchange property. (TERM) on the fields of (O) with $\tau = 1$ together with the exchange property (EX-O) shows that (O) has no field with $\tau = 1$, and under (TERM) the two statements are equivalent (Corollary 9.66.14 and Proposition 9.71.2, parts 2 and 4). Exchange for all data of T5-R with $\tau = 1$ is false (Theorem 9.71.8).
+
 ### Part F. Corrections to Sections 9.24 and 9.48
 
 Some remarks in Sections 9.24 and 9.48 are wrong or empty after Corollaries 9.60.6 and 9.60.7. The texts of those sections now carry short corrections with pointers to this section. Here we state what was wrong and why.
@@ -367,7 +369,7 @@ Some status lines were not wrong when written, but they are now out of date. The
 
 ### The next step
 
-The descent problem now sits at $\tau = 1$. Proposition 9.60.13 reduces it, for a presentation with M, to the gap of Theorem 9.4.6 at an element $s \in F$, or to the bi-closed case. The gap at $s$ is the case of Corollary 9.5.18 in which $t'_2$ is transcendental over $L_s$. The inseparable algebraic case gives (C) (Section 9.66). Section 9.66 shows that on (O) every henselian good pair leads to this case through configuration (R). (TERM) with the exchange property (EX-O) empties the part of (O) with $\tau = 1$, and under (TERM) the two statements are equivalent. A first step is to test this case on the fields of Example 9.8.7 with $\tau = 1$. For $\tau = 2$ the open statements are now (HR-R) and T5-R on cell 4, and they meet at the statement that (O2) is empty.
+The descent problem now sits at $\tau = 1$. Proposition 9.60.13 reduces it, for a presentation with M, to the gap of Theorem 9.4.6 at an element $s \in F$, or to the bi-closed case. The gap at $s$ is the case of Corollary 9.5.18 in which $t'_2$ is transcendental over $L_s$. The inseparable algebraic case gives (C) (Section 9.66). Section 9.66 shows that on (O) every henselian good pair leads to this case through configuration (R). (TERM) with the exchange property (EX-O) empties the part of (O) with $\tau = 1$, and under (TERM) the two statements are equivalent. A first step is to test this case on the fields of Example 9.8.7 with $\tau = 1$. For $\tau = 2$ the open statements are now (HR-R) and T5-R on cell 4, and they meet at the statement that (O2) is empty. For $\tau = 1$, (TERM) with the exchange property (EX-O) is no reduction: under (TERM), (EX-O) is equivalent to the statement that (O) has no field with $\tau = 1$ (Corollary 9.66.14 and Proposition 9.71.2, part 4).
 
 ### Status
 

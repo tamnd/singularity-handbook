@@ -610,6 +610,8 @@ Second, as a short side question with a fixed time limit: does the grading at th
 
 Third, Question 3.59.15. It is the bridge from (TERM) to M (Corollary 9.24.22) when $\tau = 1$, but it pays off only together with (TERM). When $\tau = 2$ it is not needed (Section 9.60). When $\tau = 1$, (TERM) with the exchange property (EX-O) on the fields of (O) makes the part of (O) with $\tau = 1$ empty, and under (TERM) the two are equivalent (Corollary 9.66.14). (TERM) on all data of T5-R with $\tau = 1$ also empties kinds (K3) and, with (SEP), (K4a) of $(\mathrm O)_G$ (Section 9.74).
 
+Section 9.71 limits what (TERM) gives for $\tau = 1$ through an exchange property. (TERM) on the fields of (O) with $\tau = 1$ together with the exchange property (EX-O) shows that (O) has no field with $\tau = 1$ (Corollary 9.66.14). Under (TERM), (EX-O) is equivalent to this statement (Proposition 9.71.2, part 4). Exchange for all data of T5-R with $\tau = 1$ is false (Theorem 9.71.8).
+
 Last, (TERM) on cell 4, and only when a field of cell 4 is found, for example from Question 9.21.28. No field of cell 4 is known, so there is nothing to test, and by Proposition 9.24.24, part 5, the exclusion methods for (O2) cannot see the difference.
 
 ### Status

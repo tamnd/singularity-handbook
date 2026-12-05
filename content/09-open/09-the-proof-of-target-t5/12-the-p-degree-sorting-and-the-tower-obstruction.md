@@ -244,7 +244,7 @@ A change of the free parameters does not help. The choices of $e_n$, of $r_n$ an
 
 1. The Krasner step of Example 9.12.8, part 4, works for each start $s_0 \in F$ of value $0$, each $\pi \in K_0$ with $\nu(\pi) > 0$ and all $\pi_n \in K_0^\times$, as soon as $\nu(t_2 - c_{n+1}) - \nu(\pi_n)$ is larger than the distance $\nu(\pi)/(q_{n-1} - 1)$ between two roots of $P_n$ for each $n \ge 1$. Then all $s_n$ lie in $\hat F$, and in a datum of Target T5, Theorem 9.12.7, part 3, forces $\nu(s_n - b_n) = \nu(\pi)$ for each $n$.
 2. The degenerate case $\nu(s_n - b_n) = \nu(\pi)$ for each $n$ is not excluded. It needs an exact cancellation at every level: the leading term of $s_{n-1} - b_{n-1}$ must cancel the leading term of $\pi s_n$ (Exercise 5). We do not know whether such a tower can occur in $\hat F$ for a datum of T5-R.
-3. The theorem says nothing about towers of other polynomials, and nothing about other ways to put $t_1$ into $\hat F^p(x, t_2)$. Part 1 of the theorem concerns only $t_1 \in \hat F^p$.
+3. The theorem says nothing about towers of other polynomials, and nothing about other ways to put $t_1$ into $\hat F^p(x, t_2)$. Part 1 of the theorem concerns only $t_1 \in \hat F^p$. Theorem 9.71.8 is such a tower, of the affine maps $X^{q_n} - zX + c_n$ with growing degrees $q_n$, inside $F^h$ of a datum of T5-R.
 
 Status: a remark. Part 2 is open.
 
@@ -262,7 +262,7 @@ Theorem 9.12.7, part 1, restricts the target $t_1 \in \hat F^p$. The theory need
    - (a) Is there such a field with $F \not\subseteq \operatorname{cl}(t_1)$? M fails on each such field (Corollary 9.46.4, part 2).
    - (b) Let also $F \subseteq \operatorname{cl}(t_1)$. Does M($F$) hold?
 
-Status: part 1 has the answer yes (Corollary 9.58.8). Parts 2 and 3 are open.
+Status: part 1 has the answer yes (Corollary 9.58.8, and Remark 9.71.16 with $F \not\subseteq \operatorname{cl}(t_1)$). Parts 2 and 3 are open. If M fails for the field of Remark 9.71.16, then it lies in (O1-K), and parts 2 and 3(a) have the answer yes (Corollary 9.71.11).
 
 This statement is not in Lean.
 

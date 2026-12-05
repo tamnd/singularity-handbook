@@ -177,6 +177,8 @@ The tower. The fields $T_n = N(U)(a_1, \dots, a_n)$ lie in $A(U)$, so they are f
 
 The tower of the last claim is not claimed to come from the construction of Proposition 9.5.11, with its multipliers $c_n = \alpha y^N$. But the proof of Proposition 9.16.24, part 3, uses only the Krasner bounds and the unbounded degrees, so it applies to this tower word for word. In particular $N(U)$ satisfies (IT'), as Proposition 9.16.24, part 1, also shows. So the construction of Proposition 9.16.24, part 3, is the general shape of (O1-K), and the only conditions on (O1-K) that the base and the limit do not decide are cell 4 and the absence of a datum.
 
+Condition (i) holds on the field of Theorem 9.58.7 and on the field of Theorem 9.71.8, which is not bi-closed (Theorem 9.71.10).
+
 ### Part D. A bi-closed Krasner limit field
 
 We now build a Krasner limit field in which each generator is a Krasner limit over the completion of the other. The base is the field $h(k(x, g_0))$ of Theorem 9.5.48, and the limit is built as in Proposition 9.5.11, with multipliers that are small enough.
@@ -269,6 +271,8 @@ By Corollary 9.5.49, part 1, these are data of T5-R with $\lambda_1 = \mu < \inf
 
 Parts 2 and 3 of Question 9.12.10 stay open: is there such a field in (O), and does M hold on it? The sentences of Question 9.13.13, part 1, on cell 4 and on (O) stay open too. The field of Corollary 9.58.8 is the field of Theorem 9.58.7, so it lies in (O) exactly when it lies in cell 4 and has no datum.
 
+Remark 9.71.16 gives a second answer yes to Question 9.12.10, part 1, with a field that has $F \not\subseteq \operatorname{cl}(t_1)$.
+
 There is a second route, with the roles of the generators exchanged. If $\varepsilon_1 \notin p^2\Gamma$, then $\nu(s_1) = \varepsilon_1/p \notin p\Gamma$, and $t_2$ is close to $s_1$. But this route needs the swap of $t_1$ and $t_2$ in the data of Target T5, and Theorem 9.11.10 gives the swap only in cell 4. So we do not use it.
 
 ### Part E. The Galois bound and what is left
@@ -325,7 +329,7 @@ Closure. Each $a_J$ is algebraic over $B$, so $s \in \operatorname{cl}(Y)$, and 
 **Remark 9.58.12 (what is left for (O1-K)).**
 
 1. By Theorem 9.58.6, the class (O1-K) is empty if and only if every field of the data of T5-R in which $t_1$ is Krasner approximable and transcendental over $L_{t_2}$ is not in cell 4 or has a datum of Theorem 9.4.6. Condition (i) of Theorem 9.58.6 can be met whenever some base $h(k(x, u))$ satisfies (IT'): Corollary 9.5.49, part 1, and Proposition 9.16.24, part 1, give such bases. So Question 9.11.19 is exactly the question whether every Krasner limit field over an (IT') base, with the limit transcendental over $L_u$, fails to be in cell 4 or has a datum.
-2. For the field of Theorem 9.58.7, a datum would give M($F$) (Theorem 9.4.6). If the field lies in cell 4 and has no datum, then it lies in (O1-bi), and M($F$) is the statement (N2) for it. So it is the first explicit test case for (N2). It does not test (N1), because its data are bi-closed.
+2. For the field of Theorem 9.58.7, a datum would give M($F$) (Theorem 9.4.6). If the field lies in cell 4 and has no datum, then it lies in (O1-bi), and M($F$) is the statement (N2) for it. So it is the first explicit test case for (N2). It does not test (N1), because its data are bi-closed. Theorem 9.71.8 gives a second explicit field of the data of T5-R where $t_1$ is Krasner approximable and transcendental over $L_{t_2}$ (Theorem 9.71.10). It is not bi-closed. It lies in (O) exactly when M fails for it, and then it lies in (O1-K) (Corollary 9.71.11). So it is the first explicit test case for (N1) on (O1-K).
 3. Question 9.11.19 used to say "Equivalently" before its second form. Let $\mathcal{K}$ be the class of the fields of cell 4 in which $t_1$ is Krasner approximable and transcendental over $L_{t_2}$. On $\mathcal{K}$ the conditions $\tau(F) = 1$ and $F \subseteq \operatorname{cl}(t_2)$ hold automatically, FIN fails at $k(x, t_2)$ and (C) fails (Theorem 9.58.6). So the second form asks whether $\mathcal{K}$ is empty. If $\mathcal{K}$ is empty, then (O1-K) is empty, because (O1-K) lies in $\mathcal{K}$. The converse needs that each field of $\mathcal{K}$ lies in (O). By Theorem 9.58.6 the fields of $\mathcal{K}$ that are not in (O) are exactly those with a datum of Theorem 9.4.6. Nothing known decides whether such fields exist, so the equivalence is not proved. Question 9.11.19 now states the sufficient condition and the description.
 
 Status: a result of this project from the fin-o1 research notes, checked by the referee report on them. Not in Lean. Items 2 and 3 apply repairs of the referee report.
