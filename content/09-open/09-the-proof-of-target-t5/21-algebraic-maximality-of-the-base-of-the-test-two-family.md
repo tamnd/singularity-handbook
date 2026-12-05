@@ -114,7 +114,7 @@ So if no element of $V(c)$ is negative and outside $2\Gamma$, then all elements 
 
 Status: elementary. It comes from the round 16 research notes.
 
-This statement is not in Lean.
+Lean: in `Singularity.T5TestTwoExponents` (tamnd/singularity-lean#1012), where `IsOddIndex Δ` says that $\Gamma_0 \subseteq \Delta$ and that $[\Delta : \Gamma_0]$ is finite and odd. Part 1 is `Singularity.T5TestTwoExponents.IsOddIndex.mem_gamma0_of_two_mul_mem` (the first equality) and `Singularity.T5TestTwoExponents.IsOddIndex.two_inf_gamma0` (the second equality). Part 2 is `Singularity.T5TestTwoExponents.IsOddIndex.half_sub_half_mem_iff`: the class of $\frac{a + b\sqrt2}2$ modulo $\Gamma$ is given by the classes of $a$ and $b$ modulo $2$. Part 3 is `Singularity.T5TestTwoExponents.IsOddIndex.finite_two_pow_dvd`. In Lean $\Gamma$ is a subgroup of $\mathbb{R}$.
 
 *Proof.* (1) Let $g \in \Gamma$ with $2g \in \Gamma_0$. The order of $g + \Gamma_0$ in $\Gamma/\Gamma_0$ divides $n$, so $ng \in \Gamma_0$. Since $n$ is odd, $g = ng - \frac{n-1}2(2g) \in \Gamma_0$. This gives the first equality. If $2g \in \Gamma_0$ with $g \in \Gamma$, then $g \in \Gamma_0$, so $2g \in 2\Gamma_0$. This gives the second.
 
@@ -126,7 +126,7 @@ This statement is not in Lean.
 
 Status: a result of this project. It comes from the round 16 research notes, and the referee report on them checked it. The proof in this section has not had an outside reading.
 
-This statement is not in Lean.
+Lean: `Singularity.T5TestTwoHahn.isAccPt_mem_of_isInClosure_BD` (tamnd/singularity-lean#1016), for $e$ in the closure of $B_\Gamma$, and `Singularity.T5TestTwoHahn.isGood_support_of_mem_BD` for $e \in B_\Gamma$. The main step of the proof, on sumsets of good sets, is `Singularity.T5TestTwoHahn.isGood_add`, and the last step is `Singularity.T5TestTwoHahn.IsSupportClass.of_isInClosure`. In Lean the exponents are real numbers, $\Gamma$ is any subgroup of $\mathbb{R}$ that contains $\Gamma_0$, and $B_\Gamma = K_\Gamma(u_1^{-1}w)$ is a subfield of `HahnSeries ℝ k`. The case $e \in L_\Gamma$ is not stated in Lean.
 
 *Proof.* Call a set $X \subseteq \Gamma$ good if it is well-ordered and all its accumulation points lie in $\Gamma$. A subset of a good set is good. A finite union of good sets is good, since a strictly increasing sequence in the union has a strictly increasing subsequence in one of the sets.
 
@@ -296,7 +296,7 @@ If these statements fail, then each immediate Artin-Schreier extension $L_\Gamma
 
 Status: a result of this project. Items 1 to 5 and 7 come from the round 16 research notes, and the referee report on them checked every implication. Item 6 comes from the referee report. Item 4 of the research notes has the extra condition $\operatorname{dist}(y, L_\Gamma) = 0$, which the referee report shows to be redundant; we drop it. The proof of the equivalence of items 1 and 7 uses Propositions 9.20.23 and 9.20.24 in place of the round 15 statements that the research notes cite. The proof in this section has not had an outside reading.
 
-This statement is not in Lean.
+This statement is not in Lean. Only item 5 is in Lean, as the open statement `Singularity.T5TestTwoHahn.AlgMaxItemFive` (tamnd/singularity-lean#1016). The statement `Singularity.T5TestTwoHahn.AlgMaxStatement` says that item 5 holds for every algebraically closed $k$ of characteristic $2$. The equivalence of the items is not in Lean.
 
 *Proof.* (1) implies (2): clear. (2) implies (1): Corollary 9.21.10, part 2.
 
@@ -532,7 +532,7 @@ Third, difference algebra. The field $B = K_0(Y)$ is a difference field for $\ps
 - The repairs of the referee report are applied as follows. The fact that a henselian field is separable-algebraically closed in its completion is cited to the proof of Theorem 2.3 of [Kuh19], which cites Warner. Proposition 9.20.24 now holds for every algebraically closed $k$, by the simplified argument of the referee report, which Section 9.20 carries. Proposition 9.21.11 cites the absolute ramification field and gives a direct argument. Example 9.21.20, part 2, treats the case $\mu + \nu_2 = 0$. Proposition 9.21.23 has the finite distance argument. The citation of [Kuh19] after Question 9.21.28 names Lemma 4.6, Lemma 4.7 and Proposition 4.8, with the condition of Proposition 4.8. Lemmas 9.21.1 and 9.21.2 credit Nart and Novacoski.
 - Compared with the research notes and the referee report, this section is weaker in these points. Heuristic 16.22 of the research notes and the heuristic sentence of their Remark 16.19 are not included. The remark of the research notes that $\psi$ maps $L_\Gamma$ onto $L_{\lambda\Gamma}$ and multiplies distances by $\lambda$ is not included. No lemma number of [Kuh10b] is cited, since the referee could not check a copy. The fact that a finite tame extension lies in the absolute ramification field is cited without a theorem number.
 - No outside expert has read this section.
-- None of these statements is in Lean.
+- Lemmas 9.21.5 and 9.21.6 are in Lean (tamnd/singularity-lean#1012 and #1016). Item 5 of Theorem 9.21.16 is only stated in Lean. The fact of the setting that $s_n \in 2\Gamma_0$ if and only if $n$ is even is `Singularity.T5TestTwoExponents.one_sub_lam_pow_mem_two_iff` (tamnd/singularity-lean#1012). The Lean lines give the details. None of the other statements of this section is in Lean.
 
 ### Notes and references
 

@@ -340,7 +340,7 @@ Proposition 9.33.42 treats $R = \{0\}$ when the sequence has a finite depth in t
 
 Status: a definition of this project from the round 27 research notes.
 
-This statement is not in Lean.
+Lean: `Singularity.T5ConditionNR.ConditionNR` (tamnd/singularity-lean#1032), with `Singularity.T5ConditionNR.IsShortSum` for a sum of between $1$ and $D$ terms. In Lean the sequence is a map `δ : ℕ → ℝ`, and the Lean index $n$ is the index $n + 1$ of the handbook.
 
 **Theorem 9.34.19 (the class $0$ under (NR)).** Let $R = \{0\}$, normalize so that every $\delta_n$ lies in $p\Gamma_0$, and put $Z = Y^{1/p} = \sum_nc_n^{1/p}u^{-\delta_n/p} \in H$.
 
@@ -350,7 +350,7 @@ This statement is not in Lean.
 
 Status: a result of this project from the round 27 research notes, checked by the referee report on them. Part 1 contains Proposition 9.33.42 by part 2. In part 3 the notes also assume $s(\kappa) > 0$. The report shows that this is not needed (remark S1 of the report).
 
-This statement is not in Lean.
+This statement is not in Lean. Only parts of it are in Lean. Part 3 is `Singularity.T5RegimeANonempty.not_isSumOfTerms_of_conj` (tamnd/singularity-lean#1046). In Lean $\kappa$ and $\beta$ lie in $\mathbb{Z}[\sqrt d]$ with $d \ge 0$, the map $\mathbb{Z}[\sqrt d] \to \mathbb{R}$ is injective, $\kappa \ne 0$, $(\delta_n)$ is an exponent sequence (`IsExponentSeq`), $p > 1$, and the Lean index $n$ is the index $n + 1$ of the handbook. The sentence that (NR) holds follows with `Singularity.T5ConditionNR.conditionNR_of_infinite` (tamnd/singularity-lean#1032), but it is not one theorem in Lean. The conclusion of part 2 is in Lean without the hypothesis on the depth, as Theorem 9.37.16: `Singularity.T5ConditionNR.conditionNR_of_recurringEqZero` (tamnd/singularity-lean#1032), for $\Gamma_0$ free of finite rank. The first two claims of part 1 are in Lean without (NR) and without the normalization, for $\Gamma_0$ with a finite basis: `Singularity.T5HenselInClosure.corollary_9_37_17'` (tamnd/singularity-lean#1051) gives $\nu(Z - c) \le 0$ for every $c \in \hat L$, and $Z \notin \hat L$. `Singularity.T5HenselInClosure.corollary_9_37_17_series'` adds $Z^p = Y$ and $[L(Z) : L] = p$, with $c_n = a_n^p$. For the members, `Singularity.T5RegimeANonempty.regimeA_members` (tamnd/singularity-lean#1046) gives $\operatorname{dist}(z, F) = \nu(\mu)$ for every field $F \supseteq K_0$ in which no $c$ has $\nu(Z - c) > 0$, for example $F = B$. The immediacy of $L(Z)/L$, the existence of $x$ and the claim that the elements $z$ are members of regime (A) are not in Lean.
 
 *Proof.* (1) We follow the proof of Proposition 9.33.42. Suppose that some $c \in \hat L$ has $\nu(Z - c) > 0$. Since $\hat L$ is the closure of $B$ (Lemma 3.57.1) and $K_0[Y]$ is dense in $B$ (Lemma 9.33.6, part 3), there is $P = \sum_{j \le d}a_jY^j$ with $a_j \in K_0$, $d \ge 1$ and $\nu(Z - P) > 0$. Then $P$ has the coefficient $c_n^{1/p} \ne 0$ at $-\delta_n/p$ for every $n$. Let $N'$ be the infinite set of $n$ that (NR) gives for $D = d$. For $n \in N'$,
 $$-\frac{\delta_n}p = h - (\delta_{m_1} + \cdots + \delta_{m_j})$$
@@ -445,7 +445,7 @@ The first task is Question 9.34.13 for $\delta_n = \lambda^{2n}$ and $p = 2$: do
 - Lemma 9.34.1 to Proposition 9.34.19, Example 9.34.21 and Remark 9.34.22 are results of this project from the round 27 research notes, checked by the referee report on them. Several of them carry repairs of the report, named in their Status lines.
 - Remark 9.34.20 and Remark 9.34.23 are results of this project from the referee report on the round 27 research notes. So are the bound $\lambda_1 \le 0$ in Lemma 9.34.1 and the proof of Theorem 9.34.15, part 3.
 - Question 9.34.13 is open. Remark 9.34.17 names open cases, and Part G of Section 9.33 for $p \ge 3$ is a heuristic.
-- None of the statements of this section is in Lean.
+- Definition 9.34.18 is in Lean (tamnd/singularity-lean#1032). Part 3 of Theorem 9.34.19 is in Lean (tamnd/singularity-lean#1046). The conclusion of its part 2 and the first two claims of its part 1 are in Lean without the hypothesis on the depth and without (NR) (tamnd/singularity-lean#1032 and #1051). The Lean lines give the details. None of the other statements of this section is in Lean.
 - No outside expert has read this section.
 
 ### Notes and references

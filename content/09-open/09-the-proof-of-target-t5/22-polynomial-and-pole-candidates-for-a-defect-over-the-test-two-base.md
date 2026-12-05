@@ -138,7 +138,7 @@ $$\varphi(H_\Gamma) \cap B_\Gamma = \varphi(B_\Gamma) + \mathcal O_{B_\Gamma}.$$
 
 Status: a result of this project. It comes from the round 17 research notes, and the referee report on them checked each part. The proof in this section has not had an outside reading.
 
-This statement is not in Lean.
+This statement is not in Lean. Only a case of part 4 is in Lean, in `Singularity.T5TestTwoRemoval` (tamnd/singularity-lean#1028): `Singularity.T5TestTwoRemoval.not_mem_phi_HD_of_ray` says that if $g < 0$, $g \notin 2\Gamma$, $c$ has a nonzero coefficient at $g$ and the coefficient $0$ at each $2^jg$ with $j \ge 1$, then $c \notin \varphi(H_\Gamma)$. This is the direction "only if" in the case where $S_g(c)$ has one nonzero term, which is the case that Lemmas 9.22.14 and 9.22.15 use. Its steps are `coeff_two_pow_mul_of_ray` (the coefficients of $y$ along the ray $2^jg$), `coeff_eq_zero_of_ray` and `coeff_phi_eq_zero_of_ray`. The right side of part 6, for one $\Gamma$ and for every $\Gamma$ of odd index, is stated in Lean as `Singularity.T5TestTwoHahn.RemovalLemma` and `Singularity.T5TestTwoHahn.RemovalLemmaAllOdd` (tamnd/singularity-lean#1016). `Singularity.T5TestTwoReduction.removalLemmaStatement` (tamnd/singularity-lean#1057) proves the right side for every algebraically closed $k$ of characteristic $2$ (Theorem 9.31.6). The equivalence of part 6 is not in Lean. In Lean the exponents are real numbers, and $H_\Gamma$ is the subfield of `HahnSeries ℝ k` of the series with support in $\Gamma$.
 
 *Proof.* (1) Let $x \in L_\Gamma$. By (F2) there is $b \in B_\Gamma$ with $\nu(x - b) > 0$, and then $x_- = b_-$. Since $B_\Gamma \subseteq L_\Gamma$, this proves the first claim. By (F3) each $x \in K_\Gamma$ has finitely many support points below $0$, so $x_- \in \mathcal F_\Gamma$. Conversely each element of $\mathcal F_\Gamma$ lies in $K_\Gamma$ and is its own negative part.
 
@@ -156,7 +156,7 @@ This statement is not in Lean.
 
 Status: a result of this project. It comes from the round 17 research notes, and the referee report on them checked it. The inclusion $\varphi(\mathcal F_\Gamma) \subseteq \ker S$, which the research notes use without proof, is proved here as in the referee report. The proof in this section has not had an outside reading.
 
-This statement is not in Lean.
+This statement is not in Lean. Only the consequence and its key step are in Lean, in `Singularity.T5TestTwoRemoval` (tamnd/singularity-lean#1028). The consequence is `Singularity.T5TestTwoRemoval.mem_phi_BD_add_valRing_of_finite`, for $\Gamma$ of odd index. Its key step is `Singularity.T5TestTwoRemoval.finite_negSupport_of_phi`: if $y \in H_\Gamma$ and $\varphi(y)$ has only finitely many support points below $0$, then so has $y$. The Lean proof uses the ray criterion and Lemma 9.21.5, part 3, in place of the identity $\mathcal F_\Gamma \cap \ker S = \varphi(\mathcal F_\Gamma)$, which is not in Lean.
 
 *Proof.* Let $x \in H_\Gamma$ and $g \notin 2\Gamma$. The coefficient of $x^2$ at $g$ is $0$, and its coefficient at $2^ig$ with $i \ge 1$ is $(x_{2^{i-1}g})^2$. So $S_g(x^2) = \sum_{i \ge 1}(x_{2^{i-1}g})^{2/2^i} = S_g(x)$. Since $S_g$ is additive, $S_g(\varphi(x)) = 0$. This gives $\varphi(\mathcal F_\Gamma) \subseteq \ker S$.
 
@@ -183,7 +183,7 @@ Let $x_1 \le x_2 \le \cdots \le x_s$ be integers with $x_1 \ge 0$, let $c_1, \do
 
 Status: a result of this project. It comes from the round 17 research notes, and the referee report on them checked it. The research notes state part 1 only. Part 2, the application at each cut, and the hypothesis $x_1 \ge 0$ are the repairs that the referee report asks for. The proof in this section has not had an outside reading.
 
-This statement is not in Lean.
+Lean: part 1 is `Singularity.T5TestTwoHahn.cluster_lemma` (tamnd/singularity-lean#1016), and its norm argument is `Singularity.T5TestTwoHahn.cluster_core`. Part 2 is `Singularity.T5TestTwoHahn.cluster_block_sum` (the sums over the blocks) and `Singularity.T5TestTwoHahn.cluster_block_span_le` (the span of a block). In Lean $\delta$ lies in $\mathbb{Z}[\sqrt2]$, which is the case $d = 1$, and the bound is `Singularity.T5TestTwoHahn.clusterBound`, which is $G_0$ without the factor $d^2$. The remark after the proof says why this factor is not needed. The Lean indices run from $0$ to $s - 1$.
 
 *Proof.* (1) Put $P = \sum_{t \le q}c_t\lambda^{x_t} - \delta$ and $Q = \sum_{t > q}c_t\lambda^{x_t}$. Then $P = -Q$ and $dP \in \mathbb{Z}[\sqrt2]$. Assume $P \ne 0$. Then $|dP| \cdot |dP'| \ge 1$. Since $0 \le x_t \le x_q$ for $t \le q$, we have $\lambda^{-x_t} \le \lambda^{-x_q}$ and $1 \le \lambda^{-x_q}$, so
 $$|P'| \le s2^D\lambda^{-x_q} + C_\Delta \le (s2^D + C_\Delta)\lambda^{-x_q}.$$
@@ -199,7 +199,7 @@ Then $\min I \ge a$ and $\sum_{b \in I}2^b \ge 2^a$, with equality if and only i
 
 Status: a result of this project. It comes from the round 17 research notes, and the referee report on them checked it. The proof in this section has not had an outside reading.
 
-This statement is not in Lean.
+Lean: `Singularity.T5TestTwoExponents.two_adic_lemma` (tamnd/singularity-lean#1012).
 
 *Proof.* Let $b_0 = \min I$ and assume $b_0 < a$. Division by $2^{b_0}$ gives
 $$\lambda^{m_{b_0}} = 2^{a - b_0}\lambda^n - \sum_{b \in I,\ b > b_0}2^{b - b_0}\lambda^{m_b} \in 2\mathbb{Z}[\sqrt2].$$
@@ -234,7 +234,7 @@ In particular a pair $(k, h)$ with $k \ge 1$ contributes to a negative exponent 
 
 Status: a result of this project. It comes from the round 17 research notes, and the referee report on them checked it and completed the argument for the second claim of part 1. The proof in this section has not had an outside reading.
 
-This statement is not in Lean.
+This statement is not in Lean. Only the first claim of part 1 is in Lean, in `Singularity.T5TestTwoExponents` (tamnd/singularity-lean#1012), in the form that only finitely many tuples $(m_l)$ of $\Psi_M^k$ have $\sum_l2^{a_l}\lambda^{m_l} > h$. This is `Singularity.T5TestTwoExponents.finite_tuples_of_lt_sum_two_pow`, and `Singularity.T5TestTwoExponents.finite_tuples_of_lt_weightedSum` is the form with any weights $w_l \ge 1$ in place of $2^{a_l}$. The key step is `Singularity.T5TestTwoExponents.exists_bound_of_lt_weightedSum`.
 
 *Proof.* (1) A tuple gives a negative exponent only if $\sum_l2^{a_l}\lambda^{m_l} > h$. Assume that infinitely many distinct tuples do so. Each coordinate is an integer larger than $M$, so we may pass to a subsequence along which each coordinate is either constant or tends to $\infty$. Let $U$ be the set of the coordinates that tend to $\infty$. It is nonempty, since the tuples are distinct. In the limit, $\sum_{l \notin U}2^{a_l}\lambda^{m_l} \ge h$. If $U$ contains all coordinates, this says $0 \ge h$, which is false. Otherwise the left side is at most $\lambda^{M+1}(k - \sum_{l \in U}2^{a_l}) \le (k - 1)\lambda^{M+1} < h$, which is false too. For the second claim, assume that infinitely many tuples have the exponent $x$, and take $U$ as before. Along the subsequence the sum over $U$ is a positive number that tends to $0$, while it equals $-x$ minus the constant sum over the other coordinates. This is impossible.
 
@@ -246,7 +246,7 @@ is negative, does not lie in $2\Gamma$, and satisfies $S_{g'}(c) = \alpha$. In p
 
 Status: a result of this project. It comes from the round 17 research notes, and the referee report on them checked each step. The candidates with $i' = 0$ in the proof are the points of $\operatorname{supp}(c_{[0]})$ below $0$. The research notes place them in an interval that need not contain them, and this is the wording repair that the referee report asks for. The bound $J$ in the proof is defined here without the assumption $c \ne 0$. The proof in this section has not had an outside reading.
 
-This statement is not in Lean.
+This statement is not in Lean. Only its last sentence is in Lean, for a finite form of the expansion, as `Singularity.T5TestTwoGeneric.not_mem_phi_of_minimizer` (tamnd/singularity-lean#1057). In Lean $c = \sum_{t \le d}E_t\Psi_M^t$, where each $E_t$ is a finite sum of terms $u^h$ with $h \in \Gamma$, and $\mu > \lambda^{M+1}$. The pair $(i, h_0)$ minimizes $h - t\mu$ over the pairs $(t, h)$ with $t \ge 1$, $h_0 < 0$, and $i$ is odd or $h_0 \notin 2\Gamma$. The proof builds one point $g'$ of this kind with the block lemma `Singularity.T5TestTwoBlock.exists_block_bound`. The claims on $g'$ for each tuple and the equality $S_{g'}(c) = \alpha$ are not in Lean. In Lean the exponents are real numbers, and $\Gamma$ is a subgroup of $\mathbb{R}$ of odd index.
 
 *Proof.* Parity. By the setting, $\lambda^n \equiv 1 + n\sqrt2 \pmod{2\Gamma_0}$, and $2\Gamma_0 \subseteq 2\Gamma$. If $i$ is even, then each $a_l \ge 1$, each $2^{a_l}\lambda^{n_l}$ lies in $2\Gamma$, and $g' \equiv h_0 \pmod{2\Gamma}$. Since $P$ is of odd type and $i$ is even, $h_0 \notin 2\Gamma$. If $i$ is odd, then $a_1 = 0$ and $g' \equiv h_0 - 1 - n_1\sqrt2 \pmod{2\Gamma}$. The two parities of $n_1$ give two classes that differ by the class of $\sqrt2$, which is not $0$ because $2\Gamma \cap \Gamma_0 = 2\Gamma_0$. So one of the two classes is not $0$. In both cases $g' \notin 2\Gamma$, and $g' < h_0 < 0$.
 
@@ -280,7 +280,7 @@ Hence $S_{g'}(c) = \alpha \ne 0$, and $c \notin \varphi(H_\Gamma)$ by Propositio
 
 Status: a result of this project. It comes from the round 17 research notes, and the referee report on them checked it. The research notes state part 1 for a single $c_{[j]}$. The form for infinitely many $j$, which uses admissibility, is the repair that the referee report asks for in Theorem 17.27 of the notes. The proof in this section has not had an outside reading.
 
-This statement is not in Lean.
+This statement is not in Lean. Only the conclusions are in Lean, for $c = \alpha\Psi_M + f + o$ with $f$ a finite sum of terms of $H_\Gamma$ and $\nu(o) \ge 0$, in `Singularity.T5TestTwoRemoval` (tamnd/singularity-lean#1028). `Singularity.T5TestTwoRemoval.not_mem_phi_HD_of_psi` proves that $c \notin \varphi(H_\Gamma)$ if $\alpha \ne 0$, for $\Gamma$ of odd index. `Singularity.T5TestTwoRemoval.mem_phi_BD_add_valRing_of_psi` proves that $c \in B_\Gamma \cap \varphi(H_\Gamma)$ gives $\alpha = 0$ and $c \in \varphi(B_\Gamma) + \mathcal O_{B_\Gamma}$. The step that uses Lemma 9.22.11 is `Singularity.T5TestTwoRemoval.neg_two_pow_mul_not_mem_psiSupp`. The tail $\Psi_M$ is `Singularity.T5TestTwoRemoval.Psi`. The claims that $c_-$ has this form, from the admissible expansion, are not in Lean.
 
 *Proof.* (1) By Lemma 9.22.13, part 2, a pair contributes to a negative exponent only if $\Phi(j, h) < 0$. By admissibility there are finitely many such pairs, and each of them gives finitely many negative exponents by Lemma 9.22.13, part 1. The part $(c_{[0]})_-$ is finite, since $c_{[0]}$ has finitely many support points below $0$. So $c_-$ is finite. The second claim is Lemma 9.22.8.
 
@@ -609,7 +609,7 @@ This statement is not in Lean.
 
 Status: proved. Corollary 9.31.3 proves this conjecture, for every $\Gamma$ of odd index and every degree. It comes from the round 17 research notes, where it is Conjecture 17.23, in the form for every $\Gamma$ of odd index that the referee report on them asks for, since Proposition 9.22.7, part 6, needs all $\Gamma$. No counterexample is known. Theorem 9.22.17, Corollary 9.22.18 and Proposition 9.22.20 prove it for chains, monomials, quadratics and nondegenerate polynomials.
 
-This statement is not in Lean.
+This statement is not in Lean. Only the form $c \in \varphi(B_\Gamma) + \mathcal O_{B_\Gamma}$ of Corollary 9.31.3 is in Lean, as `Singularity.T5TestTwoReduction.removalLemmaPoly` (tamnd/singularity-lean#1057), for $k$ algebraically closed of characteristic $2$. The step from there to $c \in \varphi(L_\Gamma)$, which uses Proposition 9.22.7, part 3, is not in Lean.
 
 **Question 9.22.36 (the removal question).** Let $\Gamma$ be of odd index and $c \in K_\Gamma[Y]$. Is it true that for every large $M$ there is an admissible $\mu$ such that the loop of Proposition 9.22.28, started at the expansion $c_{[k]} = c^{[k]}(Y_{\le M})$, does not end in case (c)?
 
@@ -668,7 +668,7 @@ This statement is not in Lean.
 - Compared with the research notes and the referee report, this section is weaker in these points. Remark 17.22 of the research notes, which says that the loop only recovers the distance $0$, and Remark 17.28, the list of open cases, are not included as statements. Their content is in the list of what this section does not prove. Proposition 16.20 of the round 16 research notes is not carried, since Theorem 9.22.3 makes its hypothesis false. Proposition 9.22.20 asks for nondegeneracy in every class, and part 4 of Example 9.22.21 needs $M \ge 2$ and $\mu < \lambda^2$. The action of $\psi$ in Remark 9.22.32 is stated for $\Gamma_0$ only. The removal lemma of the referee report is a question here, not a lemma. No result of [Kuh19] is used.
 - Compared with the research notes and the referee report, this section adds these points. Part 3 of Corollary 9.22.31. Part 3 of Example 9.22.21 for all $M \ge 1$ and all $\mu < \lambda$. The threshold $\theta$ in the loop of Lemma 9.22.26, so that Theorem 9.22.27 and Proposition 9.22.28 use one loop. The observation that Theorem 9.22.27 in this form decides Example 9.22.29, and that case (c) occurs there for $\mu > \lambda/2$, so Question 9.22.36 asks for some admissible $\mu$. The parity condition in part 2 of Example 9.22.19, with the check at $4g'$.
 - No outside expert has read this section.
-- None of these statements is in Lean.
+- Lemmas 9.22.10 and 9.22.11 are in Lean (tamnd/singularity-lean#1016 and #1012). Parts of Proposition 9.22.7 and of Lemmas 9.22.8, 9.22.13, 9.22.14 and 9.22.15 are in Lean (tamnd/singularity-lean#1012, #1016, #1028 and #1057). The form $c \in \varphi(B_\Gamma) + \mathcal O_{B_\Gamma}$ of Conjecture 9.22.35 is in Lean, as Corollary 9.31.3 (tamnd/singularity-lean#1057). The Lean lines give the details. None of the other statements of this section is in Lean.
 
 ### Notes and references
 
