@@ -260,7 +260,7 @@ The class analysis of Section 9.33 does not settle the algebraic maximality of $
 
 ### Part E. Products of class series for $p \ge 3$
 
-Remark 9.33.34 names two obstacles to Case B. The first is that Lemma 9.33.27 does not give the distance of a product $W_\rho W_{\rho'}$ to $L_\Delta$. This part removes that obstacle. The second obstacle stays (Remark 9.34.17).
+Remark 9.33.34 names two obstacles to Case B. The first is that Lemma 9.33.27 does not give the distance of a product $W_\rho W_{\rho'}$ to $L_\Delta$. This part removes that obstacle. The second obstacle stays (Remark 9.34.17). Section 9.41 avoids both obstacles and settles Case B (Theorem 9.41.4).
 
 In this part we assume (H0), and $\Delta$ is admissible. For $\rho \in R$ let $n_0(\rho)$ be the least $n$ with $[\delta_n] = \rho$. Since $c_{n_0(\rho)} \ne 0$, the first term of $W_\rho$ gives
 $$\nu(W_\rho) = \frac{g_\rho - \delta_{n_0(\rho)}}p \in \Gamma_0.$$
@@ -328,7 +328,7 @@ This statement is not in Lean.
 
 **Remark 9.34.17 (what remains of Case B).** Let $p \ge 3$ and let $c \in L_\Delta$ have $Y$-degree $2$. By (33.6), a component $x_\sigma$ of $c^{1/p}$ is a sum of terms of two kinds: terms $nu^eW_\rho$ from $Y^1$, with $\sigma = \tau - \rho$, and terms $n'u^{e'}W_{\rho_1}W_{\rho_2}$ from $Y^2$, with $\sigma = \tau' - \rho_1 - \rho_2$. Lemma 9.33.27 and Theorem 9.34.15 give the distance of each term. For the sequence of Example 9.34.16 every coset $\sigma$ is reached by terms of both kinds. For example $\sigma = (0, 1)$ is reached from $(\tau, \rho) = ((1, 0), (1, 2))$ and from $(\tau', \rho_1, \rho_2) = ((2, 0), (1, 0), (1, 2))$. The distances of terms of both kinds can lie in the same coset of $\Delta$ and be equal, since they depend on the values $\nu(a_{\tau,l})$ of the coefficients in (33.5), and these are free. When the two smallest distances in $x_\sigma$ are equal, Lemma 9.21.8, part 1, does not apply, and a cancellation that lowers the distance is not excluded. Such a cancellation could produce an immediate extension. So Case B is reduced to these ties, to $Y$-degree at least $3$, and to (T). All three are open. When no ties occur, we expect the argument of Theorem 9.33.28 to go through with Theorem 9.34.15 in place of Lemma 9.33.27. This is a heuristic, and we do not use it.
 
-Status: a result of this project from the round 27 research notes, checked by the referee report on them. The cases it names are open.
+Status: a result of this project from the round 27 research notes, checked by the referee report on them. The cases it names were open here. Section 9.41 settles Case B under (H0) and (H2) without comparing these ties (Theorem 9.41.4 and Example 9.41.6).
 
 This statement is not in Lean.
 
@@ -389,8 +389,8 @@ The bases with $0 \in R$ and $|R| \ge 2$ have no new result here. Remark 9.33.35
 **Remark 9.34.22 (what this route now covers).** Consider the fields built on one approximation type over $K_0$ of the form $Y = \sum_nc_nu^{-\delta_n}$.
 
 1. Let $p = 2$. Every datum of Hahn type outside regime (A) for $B$ lies in cell 3 and has M (Corollary 9.33.53). Regime (A) is empty over the bases with (H0), (H2) and (SEP) (Corollary 9.33.41, part 1). Over the bases with one recurring class $\rho_0 \ne 0$, and over the bases with $R = \{0\}$ and (NR), regime (A) is not empty. Each member that is algebraic over $L_\emptyset(Y)$ has M (Theorem 9.34.4). Each member $z = b + w$ with $b = \mu Z$, or $b$ a Möbius transform of $Z$ over $K_0$, that satisfies (a) and (b) of Theorem 9.34.9 and $Y \notin \operatorname{cl}(t_2)$ has M (Theorem 9.34.9 and Remark 9.34.10). This includes every explicit member that we know, and the members with $\tau(F) = 2$ of Theorem 9.34.8.
-2. Let $p$ be any prime. Lemma 9.34.1, Proposition 9.34.2, Theorem 9.34.4 and Theorem 9.34.9 hold for every $p$. That the data outside regime (A) lie in cell 3 and have M is proved only for $p = 2$. For $p \ge 3$ it would follow from Theorem 9.33.52 and Corollary 9.33.53 for every $p$, which Remark 9.33.55 expects but does not prove. We do not use it. Regime (A) for $p \ge 3$ over the bases with (H1'), (H2) and (SEP) reduces to Case B (Remark 9.34.17) and (T).
-3. Open on this route: the members of regime (A) over one-class bases that the theorems above do not cover (Question 9.34.13, and the failure of (b)); the bases with $0 \in R$ and $|R| \ge 2$; the sequences without (SEP); and for $p \ge 3$ the ties of Case B, the $Y$-degree at least $3$, (T), and Part G of Section 9.33.
+2. Let $p$ be any prime. Lemma 9.34.1, Proposition 9.34.2, Theorem 9.34.4 and Theorem 9.34.9 hold for every $p$. That the data outside regime (A) lie in cell 3 and have M is proved only for $p = 2$. For $p \ge 3$ it would follow from Theorem 9.33.52 and Corollary 9.33.53 for every $p$, which Remark 9.33.55 expects but does not prove. We do not use it. Regime (A) for $p \ge 3$ over the bases with (H1'), (H2) and (SEP) reduces to Case B (Remark 9.34.17) and (T). Section 9.41 settles Case B without (T), so this regime (A) is empty for every $p$ (Corollary 9.41.5, part 4).
+3. Open on this route: the members of regime (A) over one-class bases that the theorems above do not cover (Question 9.34.13, and the failure of (b)); the bases with $0 \in R$ and $|R| \ge 2$; the sequences without (SEP); and for $p \ge 3$ the ties of Case B, the $Y$-degree at least $3$, (T), and Part G of Section 9.33. Section 9.39 proves Part G for every $p$, and Section 9.41 settles Case B under (H0) and (H2) (Theorem 9.41.4).
 
 No field built on one approximation type over $K_0$ of this form is known to lie in (O2), and every explicit member of regime (A) that we know gives a field with M. By itself this route cannot prove that (O2) is empty, because the data of T5-R need not come from one Hahn series $Y$ with $t_1 = \varphi(Y)$. Section 9.37 shows that every field of (O2) comes from such a series up to two differences (Theorem 9.37.7 and Remark 9.37.8).
 
@@ -410,7 +410,7 @@ This statement is not in Lean.
 2. The cell of the fields of this section, in particular of the fields with $\tau(F) = 2$ of Theorem 9.34.8. A field of cell 4 among them would answer Question 9.8.26 with yes (Remark 9.34.12).
 3. Members of regime (A) with $\tau(F) = 2$ when $k$ is the algebraic closure of $\mathbb{F}_p$. Lemma 9.8.13 says nothing there, and we know no such member.
 4. The bases with $0 \in R$ and $|R| \ge 2$ (Remark 9.33.35), and the sequences without (SEP). The bases with $R = \{0\}$ where (NR) fails do not exist (Theorem 9.37.16).
-5. For $p \ge 3$: the ties of Case B (Remark 9.34.17), the $Y$-degree at least $3$, the hypothesis (T), and Part G of Section 9.33 (Remark 9.33.55).
+5. For $p \ge 3$: the ties of Case B (Remark 9.34.17), the $Y$-degree at least $3$, the hypothesis (T), and Part G of Section 9.33 (Remark 9.33.55). Section 9.39 proves Part G, and Section 9.41 settles Case B under (H0) and (H2), in every $Y$-degree and without (T) (Theorem 9.41.4).
 6. FIN, statement (b) of Corollary 9.19.6, M on (O2), (O1-K) and (O1-W) (Remark 9.34.23), and Target T5.
 
 ### Exercises
@@ -431,14 +431,14 @@ This statement is not in Lean.
 1. It gives no field of cell 4 and no field of (O2), and it does not decide the cell of any field it treats.
 2. It does not prove that (O2) is empty, and it says nothing on (O1-K) and (O1-W).
 3. It does not prove that every member of regime (A) has M. Question 9.34.13 and the members where condition (b) fails stay open.
-4. It does not settle Case B for $p \ge 3$. Theorem 9.34.15 removes only the first of the two obstacles of Remark 9.33.34.
+4. It does not settle Case B for $p \ge 3$. Theorem 9.34.15 removes only the first of the two obstacles of Remark 9.33.34. Section 9.41 settles Case B (Theorem 9.41.4).
 5. It does not prove Part G of Section 9.33 for $p \ge 3$.
 6. It does not answer Question 9.8.24 when $\eta \in L_u(\eta)^p(x)$ (Corollary 9.10.10, part 4).
 7. The computer checks of the values in Examples 9.34.16 and 9.34.21 prove nothing beyond these values.
 
 ### The next step
 
-The first task is Question 9.34.13 for $\delta_n = \lambda^{2n}$ and $p = 2$: does $L(Z)$ carry all of the immediate algebraic defect of $L$? A yes would cover every member of regime (A) over this base by Theorems 9.34.4 and 9.34.9, up to the failure of (b). The second task is the cell of the fields of Theorem 9.34.8, which bears on Question 9.8.26. The third is the ties of Case B for the sequence of Example 9.34.16, starting with $c = u^gY^2 + n^3u^{g'}Y$. The fourth is a base with $0 \in R$ and $|R| \ge 2$, starting with an example where (AI) can be proved.
+The first task is Question 9.34.13 for $\delta_n = \lambda^{2n}$ and $p = 2$: does $L(Z)$ carry all of the immediate algebraic defect of $L$? A yes would cover every member of regime (A) over this base by Theorems 9.34.4 and 9.34.9, up to the failure of (b). The second task is the cell of the fields of Theorem 9.34.8, which bears on Question 9.8.26. The third is the ties of Case B for the sequence of Example 9.34.16, starting with $c = u^gY^2 + n^3u^{g'}Y$. Section 9.41 settles Case B without these ties (Theorem 9.41.4). The fourth is a base with $0 \in R$ and $|R| \ge 2$, starting with an example where (AI) can be proved.
 
 ### Status
 

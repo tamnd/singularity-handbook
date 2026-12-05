@@ -573,7 +573,7 @@ Then $Y_\psi$ is algebraic over $B$, against (T). $\square$
 
 **Corollary 9.33.33 (relative algebraic closedness).** Assume (H1'), (H2), (SEP) and (T). Then $L$ is relatively algebraically closed in $H$: $H \cap B^{ac} = L$. In particular every $b \in H$ that is algebraic over $B$ lies in the closure of $B$.
 
-Status: a result of this project from the round 26 research notes, checked by two referee reports on them.
+Status: a result of this project from the round 26 research notes, checked by two referee reports on them. Section 9.41 removes the hypothesis (T) (Corollary 9.41.5, part 3).
 
 This statement is not in Lean.
 
@@ -581,11 +581,11 @@ This statement is not in Lean.
 
 **Remark 9.33.34 (Case B is open).** Let $p \ge 3$, and let $F = L_\Delta(x)$ be an immediate purely inseparable extension of degree $p$, with $x^p = c$. Under (T), Proposition 9.33.32 says that $x \notin H_\Delta$: some component $x_\sigma$ with $\sigma \ne 0$ in (33.7) is not $0$. Immediacy then forces $\operatorname{dist}(x_0, L_\Delta) \le m$, since otherwise (33.7) gives a value outside $\Delta$. Theorem 9.33.28 shows that this cannot happen when $c$ has a $Y$-degree at most $1$, and Theorem 9.33.29 is this case for $p = 2$. For a $Y$-degree $l \ge 2$ the components $x_\sigma$ contain the products $W_{\rho_1}\cdots W_{\rho_l}$ from the powers of $Y^{1/p}$ in (33.6), shifted into the coset of $(g_\tau - g_{\rho_1} - \cdots - g_{\rho_l})/p$. Two things break. First, Lemma 9.33.27 does not give the distance of a product $W_\rho W_{\rho'}$ to $L_\Delta$: its support has the accumulation points $g_\rho/p + (g_{\rho'} - \delta_n)/p$ for all $n$, and it is not clear that the first of them is the distance. Second, terms with different $l$ can land in the same coset, $\sigma = \tau - \rho = \tau' - \rho_1 - \rho_2$, with the same distance. So a coset argument does not exclude cancellations between them. We call this *Case B*: $p \ge 3$, $c$ of $Y$-degree at least $2$, and $x \notin H_\Delta$. It is open. Such an $F$ would be an immediate extension of $L_\Delta$ that does not embed into $H_\Delta$ over $L_\Delta$. Kaplansky's uniqueness of maximal immediate extensions does not exclude it, because its hypothesis fails: $\Delta$ is not $p$-divisible.
 
-Status: a result of this project from the round 26 research notes, checked by two referee reports on them. The case it describes is open.
+Status: a result of this project from the round 26 research notes, checked by two referee reports on them. The case it describes was open here. Section 9.41 settles it under (H0) and (H2), for every prime (Theorem 9.41.4).
 
 This statement is not in Lean.
 
-**Remark 9.33.35 (the class $0$ recurs).** Assume $0 \in R$ and $|R| \ge 2$. Then $Y_0 = W_0^p$ with $W_0 = \sum_{[\delta_n] = 0}c_n^{1/p}u^{-\delta_n/p} \in H$. If $Y_0$ is algebraic over $L$ and not in $L$, then $L(Y_0)/L$ is a proper immediate algebraic extension. If $Y_0$ is in $L$ but not in $L^p$, then $L(W_0)/L$ is one, and it is purely inseparable. If $Y_0$ is transcendental over $L$, as (AI) would predict, $W_0$ gives nothing. Under (T), Proposition 9.33.32 excludes the middle case. We cannot decide which case occurs. The Artin-Schreier half also breaks, because Lemma 9.33.10 needs (H0).
+**Remark 9.33.35 (the class $0$ recurs).** Assume $0 \in R$ and $|R| \ge 2$. Then $Y_0 = W_0^p$ with $W_0 = \sum_{[\delta_n] = 0}c_n^{1/p}u^{-\delta_n/p} \in H$. If $Y_0$ is algebraic over $L$ and not in $L$, then $L(Y_0)/L$ is a proper immediate algebraic extension. If $Y_0$ is in $L$ but not in $L^p$, then $L(W_0)/L$ is one, and it is purely inseparable. If $Y_0$ is transcendental over $L$, as (AI) would predict, $W_0$ gives nothing. Under (T), Proposition 9.33.32 excludes the middle case, and Theorem 9.41.13 excludes it when $|R| \ge 3$. We cannot decide which case occurs. The Artin-Schreier half also breaks, because Lemma 9.33.10 needs (H0).
 
 Status: a result of this project from the second referee report on the round 26 research notes. It replaces a paragraph of the notes that the report rejects.
 
@@ -613,7 +613,7 @@ Three remarks. (1) For $r = 2$, $\Gamma_0 = \mathbb{Z} + \mathbb{Z}\sqrt2$, $\de
 4. $L$ is algebraically maximal if no $L_\Delta$ has a proper immediate purely inseparable extension. If such an extension $L_\Delta(x)$ exists, then every generator $x$ with $x^p$ in $L_\Delta$ has $c = x^p$ of $Y$-degree at least $2$ (Theorem 9.33.28), and, under (T), $x$ is not in $H_\Delta$ (Proposition 9.33.32).
 5. If $|R| = 1$, then $L$ is not algebraically maximal. This holds for every $p$ and needs none of the hypotheses.
 
-Status: a result of this project from the round 26 research notes, checked by two referee reports on them, with the wording of the first report for item 4. The remaining case of item 4 is Case B of Remark 9.33.34, and it is open.
+Status: a result of this project from the round 26 research notes, checked by two referee reports on them, with the wording of the first report for item 4. The remaining case of item 4 is Case B of Remark 9.33.34. Section 9.41 settles it (Theorem 9.41.4), so $L$ is algebraically maximal, and item 3 holds without (T) (Corollary 9.41.5, part 3).
 
 This statement is not in Lean.
 
@@ -627,12 +627,12 @@ This statement is not in Lean.
 | E2 | $3 - 2\sqrt2$ | $2$ | $(1,0)$ | (H2) fails; not maximal |
 | E3 | $2 - \sqrt3$ | $2$ | $(1,0)$, $(0,1)$ | (H1) with $\chi = (1,1)$; maximal; new |
 | E4 | $2 - \sqrt3$ | $3$ | the six classes with a nonzero first coordinate | (H1') fails: $(1,0) + (2,0) = 0$ |
-| E5 | $7 - 4\sqrt3$ | $3$ | $(1,0)$, $(1,1)$, $(1,2)$ | (H1) with $\chi$ the first coordinate; Artin-Schreier half proved; Case B open; (T) not known |
+| E5 | $7 - 4\sqrt3$ | $3$ | $(1,0)$, $(1,1)$, $(1,2)$ | (H1) with $\chi$ the first coordinate; maximal (Corollary 9.41.5); (T) not known |
 | E6 | $\sqrt2 - 1$ | $3$ | the eight nonzero classes | (H1') fails: $(0,1) + (0,2) = 0$ |
 | E7 | $3 - 2\sqrt2$ | $3$ | $(0,1)$, $(0,2)$, $(1,0)$, $(2,0)$ | (H1') fails |
 | E8 | $577 - 408\sqrt2$ | $3$ | $(1,0)$ | (H2) fails; not maximal |
 
-The units have the norms $-1$, $1$, $1$, $1$, $1$ in the order $\sqrt2 - 1$, $3 - 2\sqrt2$, $2 - \sqrt3$, $7 - 4\sqrt3$, $577 - 408\sqrt2$. For E1 and E3, Theorem 9.33.36 applies. For E2 and E8, Proposition 9.33.30 applies. For E5, items 1, 2 and 4 of Theorem 9.33.37 apply. For E4, E6 and E7 the theorems of this section give nothing. For E6 the weight lemma itself fails (Example 9.33.4).
+The units have the norms $-1$, $1$, $1$, $1$, $1$ in the order $\sqrt2 - 1$, $3 - 2\sqrt2$, $2 - \sqrt3$, $7 - 4\sqrt3$, $577 - 408\sqrt2$. For E1 and E3, Theorem 9.33.36 applies. For E2 and E8, Proposition 9.33.30 applies. For E5, items 1, 2 and 4 of Theorem 9.33.37 apply. For E4, E6 and E7 the theorems of this section give nothing. For E6 the weight lemma itself fails (Example 9.33.4). Section 9.41 shows that E5 is maximal (Corollary 9.41.5, part 3), and that E4, E6 and E7 have the inseparable half (Corollary 9.41.5, part 1, and Proposition 9.41.14).
 
 Status: a result of this project from the round 26 research notes, checked by two referee reports on them. Both the notes and the referee reports compute the classes with exact arithmetic.
 
@@ -886,7 +886,7 @@ The corollary covers the bases with one recurring class and the bases of Proposi
 
 **Corollary 9.33.54 (no field of (O2) over the bases of Theorem 9.33.36).** Let $p = 2$, and let $(\delta_n)$ satisfy (H0), (H2) and (SEP). Then the field $F$ of every datum $(Y, z)$ of Hahn type lies in cell 3, M($F$) holds, and $F$ is not in (O2).
 
-Status: a result of this project from the round 26 research notes, checked by two referee reports on them. The notes assumed the analogue of Section 9.20 for $Y$ as a heuristic. The second report proves it (Corollary 9.33.53), and the corollary holds without that assumption.
+Status: a result of this project from the round 26 research notes, checked by two referee reports on them. The notes assumed the analogue of Section 9.20 for $Y$ as a heuristic. The second report proves it (Corollary 9.33.53), and the corollary holds without that assumption. Corollary 9.41.5, part 5, proves it for every $p$, with (H1') in place of (H0).
 
 This statement is not in Lean.
 
@@ -896,7 +896,7 @@ This statement is not in Lean.
 $$\zeta - \varphi(a) = \prod_{i \in \mathbb{F}_p}(z - a - i),$$
 and at most one factor has a positive value. So we expect Theorem 9.33.52 and Corollary 9.33.53 for every $p$. For $p \ge 3$ regime (A) is still open over the bases with (H1'), (H2) and (SEP), because Case B is open (Remark 9.33.34).
 
-Status: a heuristic from the second referee report on the round 26 research notes. The report checks each step once and does not claim a proof for $p \ge 3$. Section 9.39 turns it into a theorem: Theorem 9.39.6 and Corollary 9.39.8, part 1, prove Theorem 9.33.52 and Corollary 9.33.53 for every prime $p$.
+Status: a heuristic from the second referee report on the round 26 research notes. The report checks each step once and does not claim a proof for $p \ge 3$. Section 9.39 turns it into a theorem: Theorem 9.39.6 and Corollary 9.39.8, part 1, prove Theorem 9.33.52 and Corollary 9.33.53 for every prime $p$. Section 9.41 settles Case B, so regime (A) is empty over the bases with (H1'), (H2) and (SEP) for every $p$ (Corollary 9.41.5, part 4).
 
 This statement is not in Lean.
 
@@ -907,7 +907,7 @@ This statement is not in Lean.
 - Over the bases with one recurring class $\rho_0 \ne 0$, such as $\lambda^{2n}$, and over the bases with $R = \{0\}$ of finite $p$-depth, such as $2\lambda^n$, regime (A) for $B$ is not empty, with explicit members $z = \mu Z + x$ (Corollary 9.33.41, part 2, and Proposition 9.33.42). These members have $\tau(F) = 1$ and M (Theorem 9.10.9 and Theorem 9.34.4). When $k$ has infinite transcendence degree over $\mathbb{F}_p$, regime (A) also has members with $\tau(F) = 2$, and they have M too (Theorem 9.34.8 and Corollary 9.34.11). Section 9.34 adds the bases with $R = \{0\}$ and the condition (NR), such as $(6 - 4\sqrt2)^n$, of infinite depth (Theorem 9.34.19 and Example 9.34.21), and Section 9.37 shows that (NR) holds for every base with $R = \{0\}$ (Corollary 9.37.17). Whether the fields of these members lie in cell 4 is open (Remark 9.20.26).
 - Over the bases with $0 \in R$ and $|R| \ge 2$, and the bases without (SEP), regime (A) is open. The bases with $R = \{0\}$ of infinite $p$-depth are decided: Theorem 9.34.19 treats them under the condition (NR), and Theorem 9.37.16 shows that (NR) always holds.
 
-For $p = 2$ the condition (H1') is (H0), so the bases that fail (H1') are the bases with $0 \in R$, and they need no separate entry. For $p \ge 3$ the base side is covered by Theorem 9.33.37 up to Case B and (T), and Part G is proved for every $p$ in Section 9.39 (Corollary 9.39.8).
+For $p = 2$ the condition (H1') is (H0), so the bases that fail (H1') are the bases with $0 \in R$, and they need no separate entry. For $p \ge 3$ the base side is covered by Theorem 9.33.37 up to Case B and (T), and Part G is proved for every $p$ in Section 9.39 (Corollary 9.39.8). Section 9.41 settles Case B, and Corollary 9.41.5 gives the picture of the second item for every $p$, with (H1') in place of (H0).
 
 Status: a result of this project from the round 26 research notes, in the form of the second referee report on them. It collects the results above and proves nothing new.
 
@@ -915,10 +915,10 @@ This statement is not in Lean.
 
 ### What stays open
 
-1. Case B (Remark 9.33.34): for $p \ge 3$, an immediate purely inseparable extension $L_\Delta(x)$ with $x^p$ of $Y$-degree at least $2$ and $x \notin H_\Delta$. This is the only gap in the algebraic maximality of $L$ for $p \ge 3$ under (H1'), (H2) and (SEP).
+1. Case B (Remark 9.33.34): for $p \ge 3$, an immediate purely inseparable extension $L_\Delta(x)$ with $x^p$ of $Y$-degree at least $2$ and $x \notin H_\Delta$. This is the only gap in the algebraic maximality of $L$ for $p \ge 3$ under (H1'), (H2) and (SEP). Section 9.41 settles it under (H0) and (H2), for every prime (Theorem 9.41.4 and Corollary 9.41.5).
 2. The transcendence hypotheses (T) and (AI) for sequences other than $\lambda^n$, for example for E5 of Example 9.33.38.
 3. The bases with $0 \in R$ and $|R| \ge 2$ (Remark 9.33.35), and the sequences without (SEP). The bases with $R = \{0\}$ of infinite $p$-depth are decided by Theorem 9.34.19 and Corollary 9.37.17.
-4. The sequences that fail (H1'), such as E4, E6 and E7 of Example 9.33.38. For E6 the weight lemma itself fails (Example 9.33.4).
+4. The sequences that fail (H1'), such as E4, E6 and E7 of Example 9.33.38. For E6 the weight lemma itself fails (Example 9.33.4). Section 9.41 proves the inseparable half for E4, E6 and E7 (Corollary 9.41.5, part 1), and it reduces the Artin-Schreier half to one condition (Proposition 9.41.14).
 5. The cell 4 question for the members of regime (A) over the bases with one recurring class and over the bases of Proposition 9.33.42: does the field of such a member lie in cell 4? The known members have M (Section 9.34), so only the cell stays open. Remark 9.20.26 describes what is expected, and the pairs $(t_1, t_2)$, $(t_2, t_1)$ and $(\zeta, t_2)$ are the first candidates for a good pair.
 6. Part G for $p \ge 3$ (Remark 9.33.55). Section 9.39 proves it (Corollary 9.39.8, part 1).
 7. FIN, statement (b) of Corollary 9.19.6, and M on (O2). Target T5.
@@ -937,7 +937,7 @@ This statement is not in Lean.
 
 ### What this section does not prove
 
-1. It does not prove the inseparable half for $p \ge 3$ in general. Case B is open, and (T) is known only for $\lambda^n$.
+1. It does not prove the inseparable half for $p \ge 3$ in general. Case B is open, and (T) is known only for $\lambda^n$. Section 9.41 proves the inseparable half under (H0) and (H2) (Theorem 9.41.4).
 2. It does not prove that the method of Part B fails for a base with one recurring class. Example 9.33.13 shows that the generic point lemma has no generic point there. The conclusion fails for other reasons (Proposition 9.33.30).
 3. It does not decide the cell of the field of a member of regime (A). It does not prove part 4 of Theorem 9.20.17, or the claim $\tau(F) = 1$ of Corollary 9.20.13, for data of Hahn type.
 4. It does not prove Part G for $p \ge 3$. Section 9.39 does.
@@ -946,7 +946,7 @@ This statement is not in Lean.
 
 ### The next step
 
-For $p = 2$ the route to (O2) through one approximation type over $K_0$ of the form $\sum_nc_nu^{-\delta_n}$ is now closed over every base with (H0), (H2) and (SEP). It is open in two directions. The first is the cell 4 question for the explicit members $z = \mu Z + x$ of regime (A) over the bases with one recurring class, such as $\lambda^{2n}$, and over the bases of Proposition 9.33.42, such as $2\lambda^n$. These are the first known members of regime (A), so they are the first fields on which Remark 9.20.26 can be tested. The second direction is the bases where regime (A) is undecided: $R = \{0\}$ of infinite depth, $0 \in R$ with $|R| \ge 2$, and sequences without (SEP). For $p \ge 3$ the next step on the base side is Case B. In parallel, the chain of results behind Theorems 9.33.18 and 9.33.36 needs an outside reading.
+For $p = 2$ the route to (O2) through one approximation type over $K_0$ of the form $\sum_nc_nu^{-\delta_n}$ is now closed over every base with (H0), (H2) and (SEP). It is open in two directions. The first is the cell 4 question for the explicit members $z = \mu Z + x$ of regime (A) over the bases with one recurring class, such as $\lambda^{2n}$, and over the bases of Proposition 9.33.42, such as $2\lambda^n$. These are the first known members of regime (A), so they are the first fields on which Remark 9.20.26 can be tested. The second direction is the bases where regime (A) is undecided: $R = \{0\}$ of infinite depth, $0 \in R$ with $|R| \ge 2$, and sequences without (SEP). For $p \ge 3$ the next step on the base side is Case B. Section 9.41 settles it (Theorem 9.41.4). In parallel, the chain of results behind Theorems 9.33.18 and 9.33.36 needs an outside reading.
 
 ### Status
 

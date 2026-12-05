@@ -217,7 +217,7 @@ This statement is not in Lean.
 
 (3) Proposition 9.39.7 gives M($F^\flat$) and M($F^\sharp$). A field with M is not in (O2), by Remark 9.19.1. $\square$
 
-For $p \ge 3$ the bases of Theorem 9.33.37, with (H1'), (H2) and (SEP), are not yet known to have $h(B)$ algebraically maximal. The only missing piece is Case B (Remark 9.33.34). Once Case B is settled, part 3 applies to them, and Corollary 9.33.54 holds for $p \ge 3$. Before this section, the other half of that statement, cell 3 and M outside regime (A), was also missing for $p \ge 3$.
+For $p \ge 3$ the bases of Theorem 9.33.37, with (H1'), (H2) and (SEP), are not yet known to have $h(B)$ algebraically maximal. The only missing piece is Case B (Remark 9.33.34). Once Case B is settled, part 3 applies to them, and Corollary 9.33.54 holds for $p \ge 3$. Before this section, the other half of that statement, cell 3 and M outside regime (A), was also missing for $p \ge 3$. Section 9.41 settles Case B for every prime (Theorem 9.41.4), so part 3 applies to these bases, and Corollary 9.33.54 holds for every $p$ (Corollary 9.41.5).
 
 Theorem 9.39.6 for $\tau = 2$ and the field $F^\sharp$ adds nothing to Theorem 9.37.7, part 3, which already puts $F^\sharp$ in cell 2 with M when $\tau = 2$ and the datum is not in regime (A). Every field of (O2) has $\tau = 2$. So Theorem 9.39.6 gives no new information on (O2). Its new content is the case $\tau \le 1$, the cell 3 statement for the flat field $F^\flat$ with an explicit good pair, and Corollary 9.33.53 for $p \ge 3$. The two cell statements do not conflict: $F^\sharp$ and $F^\flat$ are different fields with different data.
 
@@ -246,7 +246,7 @@ This statement is not in Lean.
 
 ### Part C. Frobenius levels on (O2)
 
-We now turn to the fields of (O2). By Proposition 9.37.10, under FIN, (O2) is not empty only if some generalized Hahn datum with $F^\sharp$ in (O2) has the property (G2): $A(B) = h(B)$ and $A(K_0(z)) = h(K_0(z))$. This part studies side 1 of (G2) through the Frobenius levels $K_0(Y, z^{p^l})$. For the swapped data these levels are the fields $F'_q$ of Section 9.27, and Question 9.27.26 (MS1) asks whether M descends from $F'_q$ to $F$. The main result, Theorem 9.39.15, says that M at some level of a field of (O2) produces a field of (O2) on which (MS1) fails at the level $p$.
+We now turn to the fields of (O2). By Proposition 9.37.10, under FIN, (O2) is not empty only if some generalized Hahn datum with $F^\sharp$ in (O2) has the property (G2): $A(B) = h(B)$ and $A(K_0(z)) = h(K_0(z))$. This part studies side 1 of (G2) through the Frobenius levels $K_0(Y, z^{p^l})$. For the swapped data these levels are the fields $F'_q$ of Section 9.27, and Question 9.27.26 (MS1) asks whether M descends from $F'_q$ to $F$. The main result, Theorem 9.39.15, says that M at some level of a field of (O2) produces a field of (O2) on which (MS1) fails at the level $p$. Section 9.41 shows that side 1 of (G2) concerns only the separable immediate extensions of $h(B)$ (Proposition 9.41.11).
 
 **Lemma 9.39.11 (the swapped data).** Let $(Y, z)$ be a generalized Hahn datum with $\tau(F^\sharp) = 2$.
 
@@ -509,7 +509,7 @@ The case list. Fix $j \ge 1$. (i) If $\lambda \notin \mathbb{Q}\Gamma$, then $(1
 $$(1 - jp)\lambda = (1 - j_0p)\lambda - tp(N\lambda),$$
 and $N\lambda \in \Gamma$. So the class of $(1 - jp)\lambda$ modulo $p\Gamma$ is the class of $(1 - j_0p)\lambda$, and $g$ does not lie in it. The same computation shows that this class does not depend on $j_0$, and that (C) fails in case (iii'). For $\lambda = 0$, $N = 1$ and the class is that of $0$. $\square$
 
-The exceptional case (iii') is not treated here. Neither are several recurring classes with irrational breadth. For them the natural candidates $W_\rho$ are $p$-th roots of partial series of $Y$, and it is not known whether they are algebraic over $B$.
+Section 9.41 proves the theorem in the exceptional case (iii') as well (Theorem 9.41.16). Several recurring classes with irrational breadth are not treated here. For them the natural candidates $W_\rho$ are $p$-th roots of partial series of $Y$, and it is not known whether they are algebraic over $B$.
 
 We close with an explicit member of regime (A) over a base of irrational breadth.
 
@@ -532,12 +532,12 @@ The base of Example 9.39.22 is not covered by Section 9.33, whose exponents incr
 ### What stays open
 
 1. The property (G2) of Proposition 9.37.10: does some generalized Hahn datum with $F^\sharp$ in (O2) have (G2)? Part C reduces side 1 to the Frobenius levels and to (MS1), but it does not decide (G2).
-2. Case B for $p \ge 3$ (Remark 9.33.34). It is now the only missing piece of Corollary 9.33.54 for $p \ge 3$.
-3. The bases with $0 \in R$ and $|R| \ge 2$ (Remark 9.33.35). Proposition 9.39.7 reduces them to regime (A), but neither the divisibility argument of Theorem 9.37.16 nor the support argument of Theorem 9.39.21 applies, because $Y_0$ is a partial sum of $Y$ and not a function of $Y$.
-4. The bases with $R = \{0\}$ without (NR). By Theorem 9.37.16, (NR) holds for every base with $R = \{0\}$ in the Setting of Section 9.33, so this case is empty there. This section adds nothing to it.
-5. The bases without (SEP).
+2. Case B for $p \ge 3$ (Remark 9.33.34). It is now the only missing piece of Corollary 9.33.54 for $p \ge 3$. Section 9.41 settles it under (H0) and (H2) (Theorem 9.41.4), and Corollary 9.33.54 then holds for every $p$ (Corollary 9.41.5).
+3. The bases with $0 \in R$ and $|R| \ge 2$ (Remark 9.33.35). Proposition 9.39.7 reduces them to regime (A), but neither the divisibility argument of Theorem 9.37.16 nor the support argument of Theorem 9.39.21 applies, because $Y_0$ is a partial sum of $Y$ and not a function of $Y$. Section 9.41 proves the inseparable half for $|R| \ge 3$, and for $|R| = 2$ under a hypothesis on $W_0$ (Theorem 9.41.13).
+4. The bases with $R = \{0\}$ without (NR). By Theorem 9.37.16, (NR) holds for every base with $R = \{0\}$ in the Setting of Section 9.33, so this case is empty there (Remark 9.41.15). This section adds nothing to it.
+5. The bases without (SEP). Under (H0) and (H2) Section 9.41 proves the inseparable half, and it reduces the Artin-Schreier half to one condition (Proposition 9.41.14).
 6. The cell of $F^\flat$ in regime (A). By Remark 9.39.10, cell 4 forces $z$ to have algebraic type over $K_0(Y + z)$. For the fields of Proposition 9.37.13 the cell is open, and a cell 4 answer would answer Question 9.8.26.
-7. Bases of irrational breadth in the exceptional case (iii') of Theorem 9.39.21, and with several recurring classes. Their algebraic maximality and their regime (A) are open.
+7. Bases of irrational breadth with several recurring classes. Their algebraic maximality and their regime (A) are open. Section 9.41 settles the exceptional case (iii') of Theorem 9.39.21 (Theorem 9.41.16).
 8. (MS1) of Question 9.27.26 at the level $p$ on (O2). By Theorem 9.39.15 a negative answer on (O2) follows from M at one Frobenius level of a field of (O2).
 9. FIN at both bases on (O2), and statement (b) of Corollary 9.19.6.
 10. M on (O2), and Target T5.
@@ -557,13 +557,13 @@ The base of Example 9.39.22 is not covered by Section 9.33, whose exponents incr
 1. It does not prove that (O2) is empty, and it does not find a field of (O2). Theorem 9.39.6 adds nothing for fields with $\tau = 2$ beyond Theorem 9.37.7, part 3, and every field of (O2) has $\tau = 2$.
 2. It does not prove (G2) or its negation for any field of (O2), and it does not prove FIN or statement (b) of Corollary 9.19.6.
 3. It does not answer (MS1). Theorem 9.39.15 and Corollary 9.39.16 are conditional on M at a level or on a positive answer to (MS1).
-4. It does not settle Case B, so it does not prove Corollary 9.33.54 for $p \ge 3$.
+4. It does not settle Case B, so it does not prove Corollary 9.33.54 for $p \ge 3$. Section 9.41 does both (Theorem 9.41.4 and Corollary 9.41.5).
 5. It does not decide the cell of $F^\flat$ in regime (A), and it does not answer Question 9.8.26.
-6. It does not treat the exceptional case (iii') or several recurring classes for bases of irrational breadth, and it does not prove M for the member of Example 9.39.22.
+6. It does not treat the exceptional case (iii') or several recurring classes for bases of irrational breadth, and it does not prove M for the member of Example 9.39.22. Section 9.41 treats the case (iii') (Theorem 9.41.16).
 
 ### The next step
 
-The base side and the field side now separate cleanly. On the field side, outside regime (A) everything is known in every characteristic, so the work is in regime (A). Three steps are in order. First, decide the type of $z$ over $K_0(Y + z)$ for the fields of Proposition 9.37.13. By Remark 9.39.10 a transcendental type puts $F^\flat$ in cell 3. Second, test (MS1) at the level $p$ on the members of regime (A) of Section 9.34 and of Example 9.39.22, in the form of Theorem 9.39.15: is some Frobenius level transcendental? Third, on the base side, attack Case B for $p \ge 3$, which by Corollary 9.39.8, part 3, is all that stands between the bases of Theorem 9.33.37 and the absence of (O2) over them.
+The base side and the field side now separate cleanly. On the field side, outside regime (A) everything is known in every characteristic, so the work is in regime (A). Three steps are in order. First, decide the type of $z$ over $K_0(Y + z)$ for the fields of Proposition 9.37.13. By Remark 9.39.10 a transcendental type puts $F^\flat$ in cell 3. Second, test (MS1) at the level $p$ on the members of regime (A) of Section 9.34 and of Example 9.39.22, in the form of Theorem 9.39.15: is some Frobenius level transcendental? Third, on the base side, attack Case B for $p \ge 3$, which by Corollary 9.39.8, part 3, is all that stands between the bases of Theorem 9.33.37 and the absence of (O2) over them. Section 9.41 takes this third step (Theorem 9.41.4 and Corollary 9.41.5).
 
 ### Status
 
@@ -571,7 +571,7 @@ The base side and the field side now separate cleanly. On the field side, outsid
 - Example 9.39.22 is new in this section. It applies Theorem 9.39.21 and has not been checked by a referee.
 - Only Proposition 9.39.12, part 4 (the converse), and Corollary 9.39.16, part 3 (first claim), use [Ax70], through Theorem 9.17.12, part 3.
 - The notes include a script that checks the identity $X^p - X = \prod_{i \in \mathbb{F}_p}(X - i)$ for small $p$, and the referee report a script that checks the case list for (C) on random cases. Both facts are proved in the text, and no proof rests on a script.
-- The notes contain heuristic and open remarks on the exceptional case (iii'), on a summary of the members of regime (A) where condition (b) fails, and on separable centers. This section does not state them as results.
+- The notes contain heuristic and open remarks on the exceptional case (iii'), on a summary of the members of regime (A) where condition (b) fails, and on separable centers. This section does not state them as results. Section 9.41 settles the case (iii') (Theorem 9.41.16).
 - None of the statements of this section is in Lean.
 - No outside expert has read this section.
 
