@@ -12,6 +12,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 - Volume 9, Sections 9.33, 9.34, 9.37, 9.39 and 9.41: pointers to Section 9.44, as the referee report on the round 31 research notes asks. Question 9.34.13 and its Status, the open items and the Status of Section 9.34, Remark 9.41.12 and its Status, the comment on Theorem 9.41.9, the open items of Sections 9.33, 9.37 and 9.41, and the text after Proposition 9.33.30, Example 9.33.38, Remark 9.37.11 and Theorem 9.39.17 now say that $h(B)$ has a proper immediate separable extension over every one-class base, that Question 9.34.13 has the answer no, that Theorem 9.44.6 gives members of regime (A) with centers in $F^h$, and that the removal lemma holds for E4, E6 and E7 in $Y$-degree at most $4$.
 
+### Fixed
+
+- Volume 9, Sections 9.5, 9.7 and 9.24: stale status text found by an audit of the open questions of Target T5. Section 9.7 now says that Corollary 9.31.8, part 3, answers Question 3.59.23, that (Q-a) is empty by Corollary 9.20.20 and (Q-b) is empty by Corollary 9.31.8, part 1, so that Questions 9.7.7 and 9.7.8 are vacuous and Question 9.7.10, part 4, has the answer yes. The second sentence of Corollary 9.7.12 now says that a field of cell 4 with no exchange pair has M outside the class (O) (Theorem 9.10.16, part 1), and that M is open only on (O). The table of dimension four gets the new status of Question 3.59.23, and its row for cell 4 in general becomes the row for the class (O), with pointers to Theorem 9.10.16, Question 9.10.17 and Theorem 9.11.17. The status of Proposition 9.5.21 and the list of what Section 9.5 does not prove point to the same answers. Section 9.24: a typo in the sentence after Proposition 9.24.34.
+
 ## [0.14.2] - 2026-12-05
 
 ### Added
