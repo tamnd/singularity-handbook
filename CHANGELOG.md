@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.14.17] - 2026-12-06
+
 ### Added
 
 - Volume 9, Chapter 11 (The proof of Target T7): Section 11.43 (Balanced pairs and all base steps), on Problem 11.41.14. The definition of a split field does not depend on the order of the $p$-basis, so in a step with a tie the normal form of Theorem 11.41.6 can keep the element $z_b$ with the larger number $r$, and $z_b^{-1}$ is a corrector when $\nu(z_b) = r/2$ (a balanced pair). Theorem 11.43.3 shows that each base step over a balanced field gives a balanced field, so each field after a finite number of base steps from $\mathbb{F}_c$, and each finite purely inseparable extension of $\mathbb{F}_c$ in $H$, is well split with $D = \mathbb{Z}[1/p]$ (Corollary 11.43.4). This answers Problem 11.41.14, part 1, and part 2 for $\mathbb{F}_c(x^{1/p^2})$, given the claims of Sections 6.10 and 6.19. Corollary 11.43.6 gives Target T7 and Target T7$^{\mathrm{M}}$ at each field reached from the field of Corollary 6.10.17 by the steps of Proposition 11.27.7, with no bound on the number of steps, given also the claims that Theorem 11.27.3 uses. For $m = 2$ this is known from Theorem 3.48.7, and Theorem 7.14.1 gives these fields by another route, so the result is about the method. Problem 11.43.11 asks about well split fields with no known balanced pair. Solutions to Exercises 11.43.1 to 11.43.6 are in the solutions section, and pointers are in Sections 11.9, 11.10, 11.27, 11.36, 11.41 and the chapter introduction. The computations were checked with sympy (13631 assertions).
