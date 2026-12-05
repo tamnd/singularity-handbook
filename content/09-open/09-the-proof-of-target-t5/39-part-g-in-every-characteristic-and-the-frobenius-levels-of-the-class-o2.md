@@ -426,7 +426,7 @@ This statement is not in Lean.
 $$q\Lambda_w \le \operatorname{dist}(w^q, B) \le \operatorname{dist}(w^q, B^{ac}) \le q\Lambda_w,$$
 and the supremum is not attained in $B^{ac}$. Lemma 9.6.1, part 2, gives the transcendental type. $\square$
 
-Proposition 9.39.18 does not prove M. It moves the case to (MS1) at the level $p$.
+Proposition 9.39.18 does not prove M. It moves the case to (MS1) at the level $p$. Compare Corollary 9.64.5: if the coefficients of $z$ below $\operatorname{dist}(z, B)$ have infinite transcendence degree over $k_Y$, then M($F^\sharp$) holds, with no decomposition of $z$ and no use of (MS1).
 
 ### Part D. Bases of irrational breadth
 
