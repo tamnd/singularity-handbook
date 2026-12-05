@@ -8,6 +8,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 - Volume 9, Sections 14.15 and 14.17: the Lean lines of Lemma 14.15.2, Theorem 14.15.6, Corollary 14.15.7, Lemma 14.17.7 and Lemma 14.17.8 now name the declarations of `Singularity.T0HenselDescent` in tamnd/singularity-lean and say how they differ from the statements. The Lean line of Corollary 14.15.7 also records a gap in its proof: the element $h$ of part 1 can be $0$ when there is no other prime $\mathfrak{q}$ over $\mathfrak{p}$.
 
+### Fixed
+
+- Volume 9, Sections 14.13 and 14.15: the proofs of Corollary 14.13.7 and Corollary 14.15.7, part 1, now apply prime avoidance also to the prime $(0)$, so the common denominator $h$ is nonzero when there is no other prime over the center. The Lean work of tamnd/singularity-lean#1150 found this gap. The Lean line of Corollary 14.15.7 no longer describes it as open.
+
 ## [0.14.17] - 2026-12-06
 
 ### Added
