@@ -14,6 +14,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 - Volume 9, Chapter 9 (The proof of Target T5): pointers to Section 9.76. Remark 9.24.35 and the closing text of Section 9.24 name Remark 9.76.1, Theorem 9.76.3 and Corollaries 9.76.4 and 9.76.6. Remark 9.59.11 and Example 9.59.29, part 1, now say "the (SEP) of Section 9.33", and Remark 9.59.15, Theorem 9.59.22 and Question 9.59.26 point to Section 9.76. Pointers also in the Status of Proposition 9.25.6, Corollary 9.41.5 and Example 9.48.11, in Remark 9.48.14, after Theorem 9.51.5, and in Section 9.74, What stays open.
 - Volume 9, Sections 9.59 and 9.70: Remark 9.59.21, part 1, now says that the obstruction does not involve $a_0$; Theorem 9.59.22, Question 9.59.26, the paragraphs after Theorem 9.70.7 and Question 9.70.12, and the closing lists of both sections point to Section 9.75.
 
+### Fixed
+
+- Volume 9, Section 14.15 (The descent inside the henselization): Example 14.15.10 now proves that $(f, w)A'_{\mathfrak{p}'}$ differs from $I'A'_{\mathfrak{p}'}$ by a comparison modulo $w$ in the regular local domain $k[s, y]_{(s - 1, y)}$. The old reason, $f \in \mathfrak{p}'I'$, needed a Nakayama step that was not written.
+- Volume 9, Section 14.16 (Separating denominators): a separating element is now nonzero, as the existence of $a \in A \cap gA'$ after Proposition 14.16.6 needs, and the setting says when separating elements exist. Example 14.16.11 now takes $A$ normal, because the étale argument $A' = A[\theta]$ needs it, assumes $m > 1$, shows $\varepsilon - c^m \ne 0$, and states the hypothesis on the group of values that Proposition 14.16.6 needs, with Theorem 14.18.6, part 1, for Example 14.9.22. The status list of Proposition 14.16.6 now cites [Mat, Theorem 20.3].
+- Volume 9, Section 14.18 (The second test valuation and the denominator of DM): the Status line of Theorem 14.18.5 now cites [Mat, Theorem 20.3], as the status list does. Proposition 14.18.8, part 2, now counts the transcendence degree of $E_n$ directly. Remark 14.18.9 now says that the hypothesis of rational rank one entered through the cyclic group, and part 4 cites Corollary 14.15.9.
+
 ## [0.14.14] - 2026-12-06
 
 ### Added
