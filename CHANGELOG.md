@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.14.3] - 2026-12-05
+
 ### Added
 
 - Volume 9, Chapter 9 (The proof of Target T5): Section 9.44 (Separable defect over the one-class bases and the bounded removal lemma). Theorem 9.44.2 turns a purely inseparable defect $L(\eta)/L$ with a distance that is not attained into an immediate Artin-Schreier extension $L(\theta)/L$ with $\varphi(\theta) = t^p\eta^p$. Corollary 9.44.3 applies it over every one-class base, Example 9.44.4 gives $\theta^2 - \theta = u^{-1}Y$ for E2 and $\theta^3 - \theta = u^{-2}Y$ for E8, and Corollary 9.44.5 answers Question 9.34.13 with no. Theorem 9.44.6 gives members of regime (A) with centers in $F^h$, for which side 1 of (G2) and (G3) fail, with $\tau \le 1$. Theorem 9.44.8 extends Theorem 9.39.17 to generators in $F^h$, and Corollary 9.44.9 applies it to Artin-Schreier centers. Propositions 9.44.11 and 9.44.12 and Corollary 9.44.13 treat side 2 for the centers $\mu Z$ and the cell of the flat field. Theorem 9.44.16 proves the removal lemma under (H0), (H2), (SEP) and the weight inequality (WI$_d$) for polynomials of $Y$-degree at most $d$. Proposition 9.44.17 proves (WI$_4$) for E4, E6 and E7, Proposition 9.44.18 shows that (WI) fails for them, and Lemma 9.44.19 describes the relations for units of norm $1$. The results come from the round 31 research notes and the referee report on them, with its repairs R1 to R7. None is in Lean.
