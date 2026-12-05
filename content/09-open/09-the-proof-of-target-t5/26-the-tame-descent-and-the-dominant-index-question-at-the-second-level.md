@@ -253,6 +253,8 @@ Now $B(y) = h(k(y, s_1)) = K'(s_1)^h$ with $K' = h(k(y))$, a henselian monomial 
 
 Condition (G) holds when $s_1 = y^bu$ with $b \in A$ and $u \in L$ (Exercise 7). In particular it holds for $s_1 = t_1$.
 
+The condition on the distance of $s_1$ is not needed: Corollary 9.50.8 gives the same conclusion without it, and Theorem 9.50.10 also weakens (G) to a condition (G$^*$).
+
 ### The Galois obstruction
 
 Along the chain of Proposition 9.6.7, a step of the first kind over $N_1(y)$ can give a new first generator that is not stable under $G$. The next lemma says when a step of the chain comes down to $L$.

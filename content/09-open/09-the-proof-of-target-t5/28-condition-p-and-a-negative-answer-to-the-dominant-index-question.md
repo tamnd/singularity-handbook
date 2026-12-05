@@ -553,6 +553,8 @@ This statement is not in Lean.
 
 *Proof.* Corollary 9.26.14 with $s_1 = z$ and $s_2 = \theta'$ asks for $L(y) = h(k(y, s_1, s_2))$, which is Lemma 9.28.31, for (G), for $\operatorname{dist}(s_1, h(k(y))) < \infty$, which is (D), and for $s_2$ to be a t-element over $h(k(y, s_1)) = B'_1$, which is (t). Its conclusion is the first claim. For the second, apply Proposition 9.26.8 with $B = B'_1$, $B_2 = L_{n - 1}$, $\theta_0 = \theta'$ and $w = \wp(\theta')$. The field $B'_1$ lies in $L_{n - 1}$, because $y, z \in L_{n - 1}$. The field $L_{n - 1}$ is henselian with the residue field $k$, $w \in L_{n - 1}$, and $\theta' \notin L_{n - 1}$. So part 0 gives $\operatorname{dist}(\theta', B'_1) \le 0$, and part 2 gives the equivalence. $\square$
 
+By Corollary 9.50.11, the first claim holds without (D), and also with (G) weakened to the condition (G$^*$) that each $\sigma(z)$ is algebraic over $k(y, z)$. Condition (G$^*$) holds when $z \in L$, and it can hold when (G) fails (Example 9.50.12).
+
 **Remark 9.28.33 (when the conditions hold).**
 
 - If $z \in L$, in particular if $z = t_2$, then (G) holds: this is Exercise 7 of Section 9.26 with $b = 0$.
@@ -569,7 +571,7 @@ This statement is not in Lean.
 2. the last Artin-Schreier generator $\theta'$ can be chosen to be a t-element over $h(k(y, z))$;
 3. the purely inseparable part $L/L_s$ is henselian rational over the result: if $L_s = h(k(x, u, V))$, then $L = h(k(x, u', V'))$ for some $u', V' \in L$.
 
-Parts 1 and 2 give T5-HR for $L_s$ by Proposition 9.28.32 (for $n = 0$ there is nothing to prove). For $n_0 = 1$, part 2 and the conditions (G) and (D) of part 1 can be dropped (Proposition 9.49.16). Part 1 cannot be replaced by Question 9.6.11: the steps of Theorem 9.28.23 satisfy part 1 with the partner $t_2$, and they have no representative of either kind. Part 2 holds for the step of Theorem 9.28.23 (Theorem 9.28.41) and along the chains of Corollary 9.28.50. Part 3 is the separate problem of Section 3.60 (Questions 3.60.42 and 3.60.43). Proposition 9.28.52 reduces it, one step at a time, to Question 9.28.53.
+Parts 1 and 2 give T5-HR for $L_s$ by Proposition 9.28.32 (for $n = 0$ there is nothing to prove). For $n_0 = 1$, part 2 and the conditions (G) and (D) of part 1 can be dropped (Proposition 9.49.16). By Corollary 9.50.11, part 1 can be weakened: (D) can be dropped, and (G) can be weakened to (G$^*$). Part 1 cannot be replaced by Question 9.6.11: the steps of Theorem 9.28.23 satisfy part 1 with the partner $t_2$, and they have no representative of either kind. Part 2 holds for the step of Theorem 9.28.23 (Theorem 9.28.41) and along the chains of Corollary 9.28.50. Part 3 is the separate problem of Section 3.60 (Questions 3.60.42 and 3.60.43). Proposition 9.28.52 reduces it, one step at a time, to Question 9.28.53.
 
 Status: open. This is a target statement, not a theorem.
 

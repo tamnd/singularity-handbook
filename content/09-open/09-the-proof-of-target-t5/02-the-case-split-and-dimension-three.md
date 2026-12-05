@@ -90,6 +90,8 @@ This statement is not in Lean.
 
 The theorem is not a new case of local uniformization. In dimension 3, local uniformization is known by Theorem 3.48.7 (with the input of [CP19] and [CJS20]), and here $F$ lies in the completion of the Abhyankar field $k(x_1)$, so [KK09, Theorem 1.5] also applies. What is new is the exact statement: for $m = 1$ the data of Target T5 force both distances to be infinite.
 
+For $m = 1$, Theorem 9.50.16 also proves T5-HR: each finite immediate extension of $N_2$ lies in the closure of $h(K_0)$, and Kuhlmann's Theorem 2.6.7 applies.
+
 **Remark 9.2.5 (the test bed of Cossart and Piltant).** Issue #416 names as a test bed the threefolds of Cossart and Piltant [CP19] with rational rank 1 and transcendence defect 2. Let $F'$ be a valued function field over $k$ of transcendence degree 3, with a valuation of rank one, the value group $\mathbb{Z}\gamma_0$ and the residue field $k$. Take $x_1 \in F'$ with $\nu(x_1) = \gamma_0$, and put $K_0 = k(x_1)$. Then $F'/K_0$ is immediate, and Lemma 9.2.2, part 2, puts each element of $F'$ in the closure of $K_0$. So $F'$ lies in the completion of the Abhyankar field $K_0$, and local uniformization holds by [KK09, Theorem 1.5]. Also Theorem 3.57.5 and Corollary 3.57.6 apply, with $m = 1$, $s = 2$ and any $t_1 \in F'$ that is transcendental over $K_0$, and they give M($F'$). If the value group of $F'$ has rational rank 1 and is not discrete, for example $\mathbb{Z}[1/p]$, then $F'$ is not an instance of the data of Target T5, because there the value group is $\mathbb{Z}\nu(x_1)$. Such fields have M by Theorem 3.48.7, with the input of [CP19] and [CJS20]. So T5-R has content only for $m \ge 2$, that is, in transcendence degree 4 and more.
 
 Status: a result of this project; the proof in this section has not had an outside reading. It has the cited input [KK09, Theorem 1.5] and, for the fields with a group that is not discrete, Theorem 3.48.7.
@@ -193,7 +195,7 @@ The exchange of the levels turns cell 1 into a case of Target T4. This is the se
 ### What this section does not prove
 
 - It does not prove T5-R in cells 2, 3 or 4. Section 9.3 proves cell 2.
-- It does not prove T5-HR. In cell 1 with $\lambda_2 = \infty$, Theorem 3.57.5, part 2, gives the henselization of $F$ as the henselization of $k(x, b)$ for a $p$-basis $(x, b)$. We do not treat the finite immediate extensions of $N_2$ here.
+- It does not prove T5-HR. In cell 1 with $\lambda_2 = \infty$, Theorem 3.57.5, part 2, gives the henselization of $F$ as the henselization of $k(x, b)$ for a $p$-basis $(x, b)$. We do not treat the finite immediate extensions of $N_2$ here. Theorem 9.50.16 proves T5-HR for $m = 1$.
 - It does not give a new case of local uniformization in dimension 3. The case $m = 1$ is covered by [KK09, Theorem 1.5] and by Theorem 3.48.7.
 - It does not prove local uniformization in characteristic $p$ in dimension 4 or more.
 
