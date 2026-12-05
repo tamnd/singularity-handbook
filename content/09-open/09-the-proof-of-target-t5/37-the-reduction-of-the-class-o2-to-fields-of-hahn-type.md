@@ -265,6 +265,8 @@ Status: a result of this project from the round 28 research notes, checked by th
 
 This statement is not in Lean.
 
+Section 9.44 finds the first members of regime (A) whose centers lie in $F^h$ (Theorem 9.44.6). Their centers are $\mu\theta + x$, where $\theta$ is an Artin-Schreier root over $h(B)$ (Theorem 9.44.2), so they are separable over $B$. For them side 1 of (G2) and (G3) fail. They have $\tau(F^\sharp) \le 1$, so they do not contradict Proposition 9.37.10.
+
 ### Part E. The exchange for $p^e$-th roots
 
 Let $(Y, z)$ be a datum in regime (A). Theorem 9.37.7 says that this is the only case left. The pair $(Y, z)$ is not good, because $z$ has algebraic type over $B$. Proposition 9.23.12 writes $z = b + w$ with $b \in B^{ac}$ and $\nu(w) \ge \operatorname{dist}(z, B)$. The Frobenius exchange of Section 9.34 uses such a decomposition when $b = \mu Z$ and $Z^p$ is affine in $Y$. Then $z^p - w^p$ lies in $K_0(Y)$, and $Y$ can be replaced by $w^p$. We now allow every $p$-power $q$ and every Moebius transformation.
@@ -386,7 +388,7 @@ The members of regime (A) over these bases have the form $z = \mu Z + w$. Those 
 
 1. FIN at $E$ and at $U$ on (O2), and statement (b) of Corollary 9.19.6. By Proposition 9.37.10, statement (b) is the statement that no generalized Hahn datum with $F^\sharp$ in (O2) has (G2).
 2. The classes (O1-K) and (O1-W) of Theorem 9.11.17.
-3. The question of Section 9.34: over a base with one recurring class $\rho_0 \ne 0$, is every $b \in B^{ac}$ with $\operatorname{dist}(b, h(B))$ finite and not attained of the form $\beta(Z) + c$, with $\beta$ a Moebius transformation over $K_0$ and $c$ in the completion of $h(B)$?
+3. The question of Section 9.34: over a base with one recurring class $\rho_0 \ne 0$, is every $b \in B^{ac}$ with $\operatorname{dist}(b, h(B))$ finite and not attained of the form $\beta(Z) + c$, with $\beta$ a Moebius transformation over $K_0$ and $c$ in the completion of $h(B)$? Corollary 9.44.5 answers it with no.
 4. Members of regime (A) for which condition (b) of Theorem 9.37.12 fails for every admissible decomposition. For them M still holds if $Y$ has transcendental type over $K_0(z)$, by (P2).
 5. The cell of the flat field $F^\flat$ in Proposition 9.37.13 and Remark 9.37.14. A cell 4 answer would answer Question 9.8.26.
 6. The bases with $0 \in R$ and $|R| \ge 2$ (Remark 9.33.35). The divisibility argument of Theorem 9.37.16 does not apply, because $Y_0$ is a partial sum of $Y$ and not a function of $Y$. Section 9.41 proves the inseparable half for $|R| \ge 3$, and for $R = \{0, \rho_1\}$ under a hypothesis on $W_0$ (Theorem 9.41.13).

@@ -4,6 +4,14 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Chapter 9 (The proof of Target T5): Section 9.44 (Separable defect over the one-class bases and the bounded removal lemma). Theorem 9.44.2 turns a purely inseparable defect $L(\eta)/L$ with a distance that is not attained into an immediate Artin-Schreier extension $L(\theta)/L$ with $\varphi(\theta) = t^p\eta^p$. Corollary 9.44.3 applies it over every one-class base, Example 9.44.4 gives $\theta^2 - \theta = u^{-1}Y$ for E2 and $\theta^3 - \theta = u^{-2}Y$ for E8, and Corollary 9.44.5 answers Question 9.34.13 with no. Theorem 9.44.6 gives members of regime (A) with centers in $F^h$, for which side 1 of (G2) and (G3) fail, with $\tau \le 1$. Theorem 9.44.8 extends Theorem 9.39.17 to generators in $F^h$, and Corollary 9.44.9 applies it to Artin-Schreier centers. Propositions 9.44.11 and 9.44.12 and Corollary 9.44.13 treat side 2 for the centers $\mu Z$ and the cell of the flat field. Theorem 9.44.16 proves the removal lemma under (H0), (H2), (SEP) and the weight inequality (WI$_d$) for polynomials of $Y$-degree at most $d$. Proposition 9.44.17 proves (WI$_4$) for E4, E6 and E7, Proposition 9.44.18 shows that (WI) fails for them, and Lemma 9.44.19 describes the relations for units of norm $1$. The results come from the round 31 research notes and the referee report on them, with its repairs R1 to R7. None is in Lean.
+
+### Changed
+
+- Volume 9, Sections 9.33, 9.34, 9.37, 9.39 and 9.41: pointers to Section 9.44, as the referee report on the round 31 research notes asks. Question 9.34.13 and its Status, the open items and the Status of Section 9.34, Remark 9.41.12 and its Status, the comment on Theorem 9.41.9, the open items of Sections 9.33, 9.37 and 9.41, and the text after Proposition 9.33.30, Example 9.33.38, Remark 9.37.11 and Theorem 9.39.17 now say that $h(B)$ has a proper immediate separable extension over every one-class base, that Question 9.34.13 has the answer no, that Theorem 9.44.6 gives members of regime (A) with centers in $F^h$, and that the removal lemma holds for E4, E6 and E7 in $Y$-degree at most $4$.
+
 ## [0.14.2] - 2026-12-05
 
 ### Added

@@ -406,7 +406,7 @@ This statement is not in Lean.
 
 The sufficient condition. A henselian field of rank one is separably algebraically closed in its completion [Kuh-book]. By Lemma 3.57.1, $h(K_0(\gamma))$ has the same completion as $K_0(\gamma)$. So an element of that completion that is separable algebraic over $K_0(\gamma)$ lies in $h(K_0(\gamma))$. $\square$
 
-Theorem 9.37.12 needs $K_0(b^q) = B$, up to a Moebius transformation. Theorem 9.39.17 allows any $b^q \in h(B)$ that generates $h(B)$ over $K_0$ as a henselian field. In particular it covers centers $b$ with $K_0(b^q)$ strictly smaller than $B$, as long as $Y \in h(K_0(b^q))$. It does not cover centers that are separable over $B$ and not in $h(B)$, such as Artin-Schreier roots.
+Theorem 9.37.12 needs $K_0(b^q) = B$, up to a Moebius transformation. Theorem 9.39.17 allows any $b^q \in h(B)$ that generates $h(B)$ over $K_0$ as a henselian field. In particular it covers centers $b$ with $K_0(b^q)$ strictly smaller than $B$, as long as $Y \in h(K_0(b^q))$. It does not cover centers that are separable over $B$ and not in $h(B)$, such as Artin-Schreier roots. Theorem 9.44.8 extends it to generators $\gamma = b^q$ that lie in $F^h$, and so covers the Artin-Schreier roots $\theta$ of Theorem 9.44.2 (Corollary 9.44.9).
 
 **Proposition 9.39.18 (a transcendental level of the remainder).** Let $(Y, z)$ be a generalized Hahn datum with $\tau(F^\sharp) = 2$. Let $z = b + w$ with $b^q = \beta(Y)$, where $\beta$ is a Moebius transformation over $K_0$ and $q = p^e$ with $e \ge 1$. This is the setting of Theorem 9.37.12, without conditions (a) and (b).
 
