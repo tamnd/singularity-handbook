@@ -91,7 +91,7 @@ The parts $\mathrm{Z}(r, s)$ are different. For $r \ge 2$ and $s \ge 2$ this tex
 
 So Theorems 5.1.1 and 7.14.1 give $\mathrm{K2}_m(p)$, and together with Theorem 4.1.1 they give $\mathrm{LU}^{\mathrm{ac}}_{\mathrm{cell}}(p, m - 1, 1)$.
 
-Status: elementary, given Theorems 4.1.1, 5.1.1 and 7.14.1. On paper, Theorem 4.1.1 is a result of this project with cited input that no outside expert has read. Theorems 5.1.1 and 7.14.1 are claims of this project with written proofs that no outside expert has read. Under the policy of Theorem 13.9.7 this text does not count them as proved. So on paper $\mathrm{K2}_m(p)$ stays open for each $m \ge 4$, and this proposition reduces it to the two claims. The three theorems are stated for each rational rank, and their written proofs take the rank as a parameter. For $m = 4$ the proposition is Proposition 14.4.17 together with Theorem 13.9.7 and Theorem 7.14.1. We did not read the three proofs again for this section.
+Status: elementary, given Theorems 4.1.1, 5.1.1 and 7.14.1. On paper, Theorem 4.1.1 is a result of this project with cited input that no outside expert has read. Theorem 5.1.1 is a claim of this project with a written proof that no outside expert has read. Theorem 7.14.1 is a result of this project with a complete written proof, and no outside expert has read it. Under the policy of Theorem 13.9.7 they do not yet close $\mathrm{K2}_m(p)$. So on paper $\mathrm{K2}_m(p)$ stays open for each $m \ge 4$, and this proposition reduces it to Theorems 5.1.1 and 7.14.1. The three theorems are stated for each rational rank, and their written proofs take the rank as a parameter. For $m = 4$ the proposition is Proposition 14.4.17 together with Theorem 13.9.7 and Theorem 7.14.1. We did not read the three proofs again for this section.
 
 Lean: $\mathrm{K2}_m(p)$ is `Singularity.T3KernelTwo.localUniformizationDefectOneNotFinitelyGenerated_holds p (m - 1) hp`, and the whole cell over the algebraically closed fields is `Singularity.T3KernelTwo.localUniformizationCellAlgClosed_defectOne_holds p (m - 1) hp`, with `hp : p.Prime`. Both are proved, for each prime $p$ and each rank (tamnd/singularity-lean#1094). The three parts are `Singularity.T1Proof.localUniformizationDefectOneFinitelyGenerated_holds p (m - 1)`, `Singularity.T2Proof.localUniformizationTameCorankOne_holds p (m - 1)` and `Singularity.T3Main.localUniformizationWildCorankOne_holds p (m - 1)`. No reader outside the project has checked these Lean proofs. We did not run Lean for this section.
 
@@ -105,14 +105,14 @@ Lean: $\mathrm{K2}_m(p)$ is `Singularity.T3KernelTwo.localUniformizationDefectOn
 
 By Lemma 14.11.2, parts 1 and 3, the tame part and the wild part are the valuations of $\mathrm{K2}_m(k)$, and the three parts are the whole cell. This holds for each algebraically closed field $k$ of characteristic $p$. $\square$
 
-**Remark 14.11.6 (the table of dimension $m$).** Let $m \ge 4$. The table gives the state of each part of each cell of dimension $m$ over an algebraically closed field $k$ of characteristic $p$. "Claim" means a written proof of this project that no outside expert has read and that this text does not count as proved (Theorem 13.9.7).
+**Remark 14.11.6 (the table of dimension $m$).** Let $m \ge 4$. The table gives the state of each part of each cell of dimension $m$ over an algebraically closed field $k$ of characteristic $p$. "Claim" means a written proof of this project that no outside expert has read and that this text does not count as proved (Theorem 13.9.7). "Proved, no outside reading" means a result of this project with a complete written proof that no outside expert has read. Under the policy of Theorem 13.9.7 it does not yet close a kernel.
 
 | Cell | Part | On paper | In Lean |
 |---|---|---|---|
 | $(m, 0)$ | the cell | cited: [KK05, Theorem 1.1], [Cut20, Theorem 1.1] (Theorem 13.7.8) | proved: `Singularity.localUniformizationCellAlgClosed_abhyankar_holds p m` |
 | $(m - 1, 1)$ | finitely generated | Target T1, Theorem 4.1.1: a result of this project, no outside reading | proved: `Singularity.T1Proof.localUniformizationDefectOneFinitelyGenerated_holds p (m - 1)` |
 | $(m - 1, 1)$ | tame | Target T2, Theorem 5.1.1: a claim | proved: `Singularity.T2Proof.localUniformizationTameCorankOne_holds p (m - 1)` |
-| $(m - 1, 1)$ | wild | Target T3, Theorem 7.14.1, part 1: a claim | proved: `Singularity.T3Main.localUniformizationWildCorankOne_holds p (m - 1)` |
+| $(m - 1, 1)$ | wild | Target T3, Theorem 7.14.1, part 1: proved, no outside reading | proved: `Singularity.T3Main.localUniformizationWildCorankOne_holds p (m - 1)` |
 | $(r, m - r)$, $1 \le r \le m - 2$ | complete | cited: [KK09, Theorem 1.5] (Theorem 13.8.2) | cited: the statement `Singularity.LocalUniformizationCompleteCase p`, not proved |
 | $(r, m - r)$, $2 \le r \le m - 2$ | $\mathrm{Z}(r, m - r)$ | open, part of $\mathrm{K3}_m$ | open: `Singularity.LocalUniformizationNotCompleteCell p r (m - r)` |
 | $(r, m - r)$, $1 \le r \le m - 2$ | $\mathrm{N}(r, m - r)$ | open, part of $\mathrm{K3}_m$ | open: the same statement |
@@ -125,7 +125,7 @@ For $m = 4, 5, 6$ the cells with $s \ge 2$ and the open parts are these.
 | 5 | $(3, 2)$, $(2, 3)$, $(1, 4)$ | $\mathrm{N}(3, 2)$, $\mathrm{Z}(3, 2)$, $\mathrm{N}(2, 3)$, $\mathrm{Z}(2, 3)$, $\mathrm{N}(1, 4)$ | 5 |
 | 6 | $(4, 2)$, $(3, 3)$, $(2, 4)$, $(1, 5)$ | $\mathrm{N}(4, 2)$, $\mathrm{Z}(4, 2)$, $\mathrm{N}(3, 3)$, $\mathrm{Z}(3, 3)$, $\mathrm{N}(2, 4)$, $\mathrm{Z}(2, 4)$, $\mathrm{N}(1, 5)$ | 7 |
 
-So in each dimension $m \ge 4$ the cells $(m, 0)$ and $(m - 1, 1)$ are covered: by cited results and Target T1 on paper, with Targets T2 and T3 as claims, and in Lean with no open input. In each cell with $s \ge 2$ only the complete part is covered, and it is cited.
+So in each dimension $m \ge 4$ the cells $(m, 0)$ and $(m - 1, 1)$ are covered: by cited results and Target T1 on paper, with Target T2 as a claim and Target T3 proved with no outside reading, and in Lean with no open input. In each cell with $s \ge 2$ only the complete part is covered, and it is cited.
 
 Status: a summary of Lemma 14.11.2, Proposition 14.11.5 and Proposition 14.7.3 with their status. It adds no claim.
 
@@ -193,7 +193,7 @@ Lean: this statement is not in Lean as one statement.
 
 Then $\mathrm{Res}(p, n)$ holds. Without part 2 of the hypotheses, Layer I in dimension $n$ holds. Conversely, $\mathrm{Res}(p, n)$ implies each statement of parts 1 and 2.
 
-Status: a result of this project with cited input. It uses Theorem 14.7.5 and Proposition 14.11.5, so the cited input (C1) to (C5) for each $m \le n$, the results (R1) to (R3), and Theorems 5.1.1 and 7.14.1. Theorems 5.1.1 and 7.14.1 are claims that no outside expert has read, and under the policy of Theorem 13.9.7 this text does not count them as proved. So on paper the theorem is proved relative to these two claims. Without them, the list of Theorem 14.7.5 stays the list on paper. The hypotheses are open for each prime $p$ and each $n \ge 4$. So the theorem does not prove $\mathrm{Res}(p, n)$ for any $n \ge 4$. For $n = 4$ it is Theorem 14.1.9 with the wild part of (K2) supplied by Theorem 7.14.1.
+Status: a result of this project with cited input. It uses Theorem 14.7.5 and Proposition 14.11.5, so the cited input (C1) to (C5) for each $m \le n$, the results (R1) to (R3), and Theorems 5.1.1 and 7.14.1. Theorem 5.1.1 is a claim, and Theorem 7.14.1 is a result of this project with a complete written proof. No outside expert has read either proof, and under the policy of Theorem 13.9.7 they do not yet close $\mathrm{K2}_m(p)$. So on paper the theorem is proved relative to these two theorems. Without them, the list of Theorem 14.7.5 stays the list on paper. The hypotheses are open for each prime $p$ and each $n \ge 4$. So the theorem does not prove $\mathrm{Res}(p, n)$ for any $n \ge 4$. For $n = 4$ it is Theorem 14.1.9 with the wild part of (K2) supplied by Theorem 7.14.1.
 
 Lean: for $n = 4$, `Singularity.T3KernelTwo.resolutionDimFourCharP_of_kernels`, proved, for all primes at the same time. Its hypotheses are (C1) and (C2), cited, the cells $(2, 2)$ and $(1, 3)$ over the algebraically closed fields, which are $\mathrm{K3}_4$ together with the complete case, $\mathrm{G}(p)$ and $\mathrm{P}(p)$. For $n \ge 5$ there is no Lean theorem with this list as its hypotheses. `Singularity.T0Assembly.resolutionInDim_of_kernels` asks for each cell $(r, m - r)$ with $r \ge 1$ over each field, and the proof of $\mathrm{K2}_m$ does not remove a field of `Singularity.T0Statements.T0KernelsInDim p n`, because the field `cell` is over each field and contains $\mathrm{G}_m$. The pieces for one $m$ are on main: `Singularity.localUniformizationAlgClosedInDim_of_cells`, `Singularity.localUniformizationCellAlgClosed_abhyankar_holds`, `Singularity.T3KernelTwo.localUniformizationCellAlgClosed_defectOne_holds` and `Singularity.T0GroundField.localUniformizationCell_of_algClosedInDim_of_ground`.
 
@@ -265,7 +265,7 @@ Lean: this example is not in Lean.
 
 - It does not prove $\mathrm{Res}(p, n)$, $\mathrm{LU}(p, n)$ or $\mathrm{LU}^{\mathrm{ac}}(p, n)$ for any $n \ge 4$ and any prime $p$.
 - It does not prove $\mathrm{K3}_m(p)$ or $\mathrm{G}_m(p)$ for any $m \ge 4$, or $\mathrm{Patch}(p, n)$ for any $n \ge 4$.
-- It does not count $\mathrm{K2}_m(p)$ as proved on paper. Proposition 14.11.5 reduces it to Theorems 5.1.1 and 7.14.1, which are claims that no outside expert has read. Lean proves it.
+- It does not close $\mathrm{K2}_m(p)$ on paper. Proposition 14.11.5 reduces it to Theorems 5.1.1 and 7.14.1, which no outside expert has read, so under the policy of Theorem 13.9.7 the kernel stays open on paper. Lean proves it.
 - It does not show that any part $\mathrm{Z}(r, s)$ with $r \ge 2$ and $s \ge 2$ is not empty, or that a field of Target T4 or Target T5 lies in such a part.
 - It does not read the proofs of Targets T1, T2 and T3 again for each rank. It uses that their statements are for each rank.
 - It does not give a route to $\mathrm{Patch}(p, n)$ for $n \ge 5$.
@@ -274,7 +274,7 @@ Lean: this example is not in Lean.
 
 - Definition 14.11.1 is a definition.
 - Lemmas 14.11.2 and 14.11.3 and Proposition 14.11.4 are elementary. Proposition 14.11.4 uses Example 3.46.17.
-- Proposition 14.11.5 is elementary given Targets T1, T2 and T3. On paper Targets T2 and T3 are claims, so $\mathrm{K2}_m(p)$ is open on paper for $m \ge 4$ under the policy of Theorem 13.9.7. In Lean it is proved for each $m$.
+- Proposition 14.11.5 is elementary given Targets T1, T2 and T3. On paper Target T2 is a claim and Target T3 is proved in this text (Theorem 7.14.1), both with no outside reading, so $\mathrm{K2}_m(p)$ is open on paper for $m \ge 4$ under the policy of Theorem 13.9.7. In Lean it is proved for each $m$.
 - Proposition 14.11.7 is elementary given Theorems 8.1.2, 10.1.1 and 11.1.8, Lemma 9.1.2 and [KK09, Theorem 1.5].
 - Theorem 14.11.10 is a result of this project with cited input, relative to Theorems 5.1.1 and 7.14.1. Its hypotheses are open. It is in Lean for $n = 4$ only.
 - Remarks 14.11.6, 14.11.8, 14.11.9 and 14.11.12 and Examples 14.11.11 and 14.11.13 to 14.11.15 add no claim beyond the statements that they cite.

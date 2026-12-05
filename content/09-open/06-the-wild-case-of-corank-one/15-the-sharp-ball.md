@@ -270,7 +270,7 @@ In this case $s + r \notin \mathbb{F}^p$ and $d(s + r) = d(s)$. Indeed, $d(s)$ i
 
 ### What this section does not prove
 
-- It does not prove (UP) for any $m \ge 3$. Problem 6.11.13 stays open, and so do Problems 6.12.17 and 6.13.15.
+- It does not prove (UP) for any $m \ge 3$. Problems 6.12.17 and 6.13.15 stay open. Theorem 7.14.1 solves Problem 6.11.13 by another route.
 - It proves nothing on the boundary case $\nu(r) = d(s)$ when $d(s)$ is not attained (Problem 6.15.11).
 - Theorem 6.15.3 and Corollary 6.15.5 do not say which classes of the relation $\approx$ contain an element of $\mathcal{S}$.
 - It gives no orbit statement at the radius $d(s)$. The example of Remark 6.15.4, part 2, is not a rational complete field of the analytic regime, and the section does not decide whether the orbit statement of Proposition 6.11.11, part 2, holds at the radius $d(s)$ in such a field.

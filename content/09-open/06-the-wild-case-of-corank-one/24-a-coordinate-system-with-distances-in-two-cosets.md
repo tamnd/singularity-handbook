@@ -12,7 +12,7 @@ This section studies a base field $\mathbb{F}_0$ of rational rank one and the fi
 
 Problem 6.11.13 asks for (UP) for rational complete fields of rational rank $m \ge 3$. For $|J| \ge 2$ the fields $\mathbb{F}_0\langle z\rangle$ have rational rank $m = 1 + |J| \ge 3$, so they are test cases in the range of the problem. Theorem 6.16.10 reduces (UP) for them to the elements with a tie, and Section 6.21 decides many ties under the conditions (B1) to (B3) on a fixed coordinate system of the base. Theorem 6.24.5 gives the coordinate condition (B2) of Section 6.21 from (G) and the condition that $D_0$ meets two cosets of $\Gamma_0$. This condition holds for each pure tie and each tie with three terms (Proposition 6.24.1). The value condition (B3') of this section replaces the divisibility of (B3). Under (G), (B1) and (U2), the section reduces the elements of $\mathbb{F}_0\langle z\rangle$ that stay undecided to the ties with three terms of one special kind (Corollary 6.24.18). Without (U2), some ties with two terms also stay undecided (Remark 6.24.19).
 
-The section does not do more than this. It treats only the special fields $\mathbb{F}_0\langle z\rangle$ over a base of rational rank one, and its positive statements depend on named hypotheses, chiefly the readings (G) of Section 6.13. It gives no case of (UP) for a general field of rational rank $m \ge 3$, and Problem 6.11.13 stays open. It proves no case of local uniformization or of resolution of singularities.
+The section does not do more than this. It treats only the special fields $\mathbb{F}_0\langle z\rangle$ over a base of rational rank one, and its positive statements depend on named hypotheses, chiefly the readings (G) of Section 6.13. It gives no case of (UP) for a general field of rational rank $m \ge 3$. Theorem 7.14.1 solves Problem 6.11.13 by another route. It proves no case of local uniformization or of resolution of singularities.
 
 ### The setting and the notation
 
@@ -350,7 +350,7 @@ Proposition 6.24.23 does not decide the property of pairs of directions when $\G
 
 ### What this section does not prove
 
-- It does not prove (UP) for any general field of rational rank $m \ge 3$, and Problem 6.11.13 stays open. The fields $\mathbb{F}_0\langle z\rangle$ with $|J| \ge 2$ are special fields of rational rank at least $3$, and nothing in this section applies to general fields of rational rank at least $3$.
+- It does not prove (UP) for any general field of rational rank $m \ge 3$. Theorem 7.14.1 solves Problem 6.11.13 by another route. The fields $\mathbb{F}_0\langle z\rangle$ with $|J| \ge 2$ are special fields of rational rank at least $3$, and nothing in this section applies to general fields of rational rank at least $3$.
 - It does not prove local uniformization or resolution of singularities in characteristic $p$ in any new case, and in particular not in dimension $4$ or more.
 - It does not prove Theorem 6.24.5 without (G). Without (G) we do not know whether $D_0$ can meet two cosets of $\Gamma_0$ while each rational coordinate system has its two distances in one coset.
 - It does not decide the property of pairs of directions when $\Gamma_0 \ne p\Gamma_0$. For $p = 2$ and $p = 3$ it does not decide the form with a fixed pair in the exceptional cases of Proposition 6.24.23, part 3.

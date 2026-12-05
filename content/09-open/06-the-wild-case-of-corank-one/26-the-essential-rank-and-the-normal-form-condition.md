@@ -12,7 +12,7 @@ This section studies two questions on the rational complete fields of Section 6.
 
 The second question is a normal form condition (NF): each field between $\mathbb{F}^p$ and $\mathbb{F}$ of degree $p$ over $\mathbb{F}^p$ contains a member of a rational coordinate system. The condition (NF) is the sufficient condition after Problem 6.11.13 in another form (Proposition 6.26.16), it gives (UP) (Proposition 6.26.17), and for $m = 1$ it follows from the readings (G1) to (G4) of Section 6.13 (Proposition 6.26.21). We also study a direction property (DIR), and we show that the proof of Theorem 6.24.12, part 1, works over a base of each rational rank with (DIR) (Proposition 6.26.23).
 
-The section does not do more than this. It gives no case of (UP) for a general field of rational rank $m \ge 3$, and Problem 6.11.13 stays open. It does not decide whether (UP) gives (NF) for any $m \ge 2$. It proves no case of local uniformization or of resolution of singularities, and resolution of singularities in characteristic $p$ in dimension $4$ and higher is not solved.
+The section does not do more than this. It gives no case of (UP) for a general field of rational rank $m \ge 3$. Theorem 7.14.1 solves Problem 6.11.13 by another route. It does not decide whether (UP) gives (NF) for any $m \ge 2$. It proves no case of local uniformization or of resolution of singularities, and resolution of singularities in characteristic $p$ in dimension $4$ and higher is not solved.
 
 ### The setting and the notation
 
@@ -209,7 +209,7 @@ Status: it is new in this text. It had one line by line check inside the project
 
 This statement is not in Lean.
 
-**Remark 6.26.14 (rational rank 3 and essential rank 3).** Let $m = 3$ and $\operatorname{er}(\mathbb{F}) = 3$. By Proposition 6.26.7, part 4, $\mathbb{F}$ is not isomorphic to a field $\mathbb{F}_0\langle y\rangle$, so the methods of Sections 6.16, 6.21, 6.24 and 6.25 do not apply to it. Each field with $\Gamma = p\Gamma$ has $\operatorname{er}(\mathbb{F}) = m$ (Proposition 6.26.8, part 2). Theorem 6.22.18 decides the fields of that theorem, that is, the fields of Section 6.22 with $m \ge 2$ and $(\mathrm{G}_T)$. If $\mathbb{F}$ is not in the open class, Proposition 6.12.1, part 2, decides it. The fields of Section 6.23 with $m = 3$ have $\operatorname{er}(\mathbb{F}) \in \{2, 3\}$ by Proposition 6.26.8, part 3, and they are not in the open class. For the other fields of the open class with $m = 3$ and $\operatorname{er}(\mathbb{F}) = 3$, (UP) is open. We know no such field with $s_{\mathbb{F}} \ge 1$ (Problem 6.26.31).
+**Remark 6.26.14 (rational rank 3 and essential rank 3).** Let $m = 3$ and $\operatorname{er}(\mathbb{F}) = 3$. By Proposition 6.26.7, part 4, $\mathbb{F}$ is not isomorphic to a field $\mathbb{F}_0\langle y\rangle$, so the methods of Sections 6.16, 6.21, 6.24 and 6.25 do not apply to it. Each field with $\Gamma = p\Gamma$ has $\operatorname{er}(\mathbb{F}) = m$ (Proposition 6.26.8, part 2). Theorem 6.22.18 decides the fields of that theorem, that is, the fields of Section 6.22 with $m \ge 2$ and $(\mathrm{G}_T)$. If $\mathbb{F}$ is not in the open class, Proposition 6.12.1, part 2, decides it. The fields of Section 6.23 with $m = 3$ have $\operatorname{er}(\mathbb{F}) \in \{2, 3\}$ by Proposition 6.26.8, part 3, and they are not in the open class. For the other fields of the open class with $m = 3$ and $\operatorname{er}(\mathbb{F}) = 3$, the methods of this chapter do not decide (UP), and Theorem 7.14.1 proves it by another route. We know no such field with $s_{\mathbb{F}} \ge 1$ (Problem 6.26.31).
 
 Status: it is new in this text. It had one line by line check inside the project by a reader of the project who did not write it, and no false step was found after the repairs. It depends on Propositions 6.26.7 and 6.26.8, Theorem 6.22.18 and Proposition 6.12.1, part 2, with their status.
 
@@ -382,7 +382,7 @@ This statement is not in Lean.
 
 ### What this section does not prove
 
-- It does not prove (UP) for any general field of rational rank $m \ge 3$, and Problem 6.11.13 stays open. The fields for which it gives (UP) are special fields.
+- It does not prove (UP) for any general field of rational rank $m \ge 3$. Theorem 7.14.1 solves Problem 6.11.13 by another route. The fields for which it gives (UP) are special fields.
 - It does not prove local uniformization or resolution of singularities in characteristic $p$ in any new case, and in particular not in dimension $4$ or more.
 - It does not decide whether (UP) gives (NF) for any $m \ge 2$, and it does not prove (NF) for $m = 2$ or for the fields of Theorem 6.22.18 (Problems 6.26.27 to 6.26.29). Section 6.27 answers Problem 6.26.29. The proof of (NF) for $m = 1$ depends on (G).
 - It does not compute the essential rank of the fields of Section 6.23 with $m \ge 3$. It proves only $\operatorname{er}(\mathbb{F}) \ge 2$ for them.

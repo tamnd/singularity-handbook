@@ -232,7 +232,7 @@ This statement is not in Lean.
 **Remark 6.9.17 (what stays open).** These questions stay open.
 
 - The descent from $K.F^{p^n}$ to $F$. Theorem 6.9.9 gives HR($E_n$) for $n \ge n_0$. By Lemma 6.9.11 and Proposition 6.9.12, it comes down to $F$ through $n$ steps of degree $p$. We do not know how to do one step in general (Remark 6.9.15).
-- HR($F$) when $d = m + 1$. This section does not prove it. Problem 6.8.16 and Problem 6.1.2 stay open.
+- HR($F$) when $d = m + 1$. This section does not prove it. Problem 6.8.16 stays open. Theorem 7.14.1 solves Problem 6.1.2 by another route.
 - The condition (A$_j$) of Remark 6.9.15, and the condition (G$_n$)($x$) of Proposition 6.9.14 for a fixed $x$.
 - The step down. Let $j \ge 1$. The field $E_{j-1}^p$ lies in $E_j$ with the degree $p^m$ (Lemma 6.9.11), and HR($E_{j-1}^p$) is the same as HR($E_{j-1}$) by Lemma 6.9.1, part 4. For $m = 1$ this degree is $p$, and the pair $F' = E_j$, $F = E_{j-1}^p$ is in the setting of Question 6.7.11. A positive answer there would give HR($E_{j-1}^p$) by Theorem 6.7.4, and so HR($E_{j-1}$). Question 6.7.11 asks for a condition that is sufficient by Theorem 6.7.4, so it is not the same as the step down. For $m \ge 2$ the step down has the degree $p^m$, and it needs $m$ steps of degree $p$.
 - Problem 2.6.21 asks for a descent of a similar kind in another setting. This section does not answer it.

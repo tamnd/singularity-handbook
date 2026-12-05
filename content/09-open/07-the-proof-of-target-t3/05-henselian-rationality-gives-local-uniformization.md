@@ -796,7 +796,7 @@ The example also shows the role of the rank in Lemma 7.5.45. The approximation i
 
 - It does not prove M($E'$) when $\Gamma_F$ is finitely generated. Theorem 7.5.36 quotes Theorem 3.47.2, part 3, in case (b) for this. Case (V) of Proposition 7.5.19 does not occur for the fields of the Setting.
 - It does not prove HR($F$) for any field. HR is the hypothesis of part 3 of Theorem 7.1.3.
-- It does not prove (UP) or (UP$_m$). For $m \ge 3$, Target T3 and (UP$_m$) have a written proof in Theorem 7.14.1, a claim of this project that no outside expert has read. Its Step 4 is Theorem 7.5.36.
+- It does not prove (UP) or (UP$_m$). For $m \ge 3$, Target T3 and (UP$_m$) are proved in Theorem 7.14.1, a result of this project that no outside expert has read. Its Step 4 is Theorem 7.5.36.
 - It does not prove the quoted results: Theorems 7.5.11, 7.5.12 and 7.5.13, the facts (Hen1) to (Hen6), and the cited results of [Har], [Mat] and [Eis95]. The proof of Theorem 7.5.30, and so of `RationalM`, does not use Theorems 7.5.11 to 7.5.13.
 - It does not give a new proof of Lemma 5.5.7 or of Corollary 5.12.4.
 - It does not show that M($F$) and local uniformization of $\nu$ on $F$ are equivalent in general. Route B gives local uniformization without M, but not M.

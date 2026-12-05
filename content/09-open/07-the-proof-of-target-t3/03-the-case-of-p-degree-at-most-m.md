@@ -505,7 +505,7 @@ Steps 3 and 4 repeat the proof of Lemma 3.45.11 inside $\bar F$ in place of $\ha
 
 ### What this section does not prove
 
-- It does not prove HR($F$) when $d = m + 1$. That case needs (UP$_m$), which has a written proof in Theorem 7.14.1, part 2, a claim of this project that no outside expert has read. The Lean form of (UP$_m$) is proved in Lean (tamnd/singularity-lean#1035). Section 7.4 treats it.
+- It does not prove HR($F$) when $d = m + 1$. That case needs (UP$_m$), which is proved in Theorem 7.14.1, part 2, a result of this project that no outside expert has read. The Lean form of (UP$_m$) is proved in Lean (tamnd/singularity-lean#1035). Section 7.4 treats it.
 - It does not prove Target T3, local uniformization in characteristic $p$ in dimension 4 or more, or $\mathrm{Res}(p, 4)$.
 - It does not remove the cited input of Proposition 3.50.7, and so of Theorem 3.47.2 in case (a), from M($F$) in Corollary 7.3.14. HR($F$) in Theorem 7.3.12 does not need it.
 - It does not compute the finite set $\Lambda$ of Theorem 7.3.4 in general, and it gives no bound for its size in terms of $F$.

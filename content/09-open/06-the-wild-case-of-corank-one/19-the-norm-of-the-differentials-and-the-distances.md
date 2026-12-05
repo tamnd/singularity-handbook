@@ -573,7 +573,7 @@ What the family shows. A distance to the $p$-th powers can be each real number, 
 
 ### What this section does not prove
 
-- It does not prove (UP) for any $m \ge 3$. Problem 6.11.13 is open.
+- It does not prove (UP) for any $m \ge 3$. Theorem 7.14.1 proves (UP) by another route, and so solves Problem 6.11.13.
 - Problems 6.16.15 and 6.16.16 are open in general. The section shows only that they have no instance over one base field, the base field of Example 6.16.13. Proposition 6.19.15 reduces Problem 6.16.16 to the exponent one; it does not solve it.
 - This section gives no base field for Problem 6.19.26. Section 6.20 gives such base fields (Theorem 6.20.15, with its status), and over them a mixed tie of an element of $\mathcal{S}$ (Proposition 6.20.17). The ties of Corollary 6.19.30 are over base fields that are not in the open class. There $\mathcal{S}$ is known, so these ties decide no new element. For the family of Proposition 6.19.28 it is not known whether $\delta$ is attained when some $r_i$ is not in $p\mathbb{Z}[1/\ell]$.
 - The section names no element of a general field that it newly decides. The fields with spectator coordinates are special fields, and they are a thin part of the open class; for example, a field of rational rank $3$ with a $p$-divisible value group has no spectator coordinate.
@@ -604,7 +604,7 @@ What the family shows. A distance to the $p$-th powers can be each real number, 
 - Lemma 6.19.27 and Proposition 6.19.28 are results of this project with one line by line check inside the project and no false step after one repair. The full transfer in Proposition 6.19.28, part 1, the direct check of Definition 6.11.7 in its part 2, and the claim $D_0 \subseteq \Gamma_0$ in its part 5 are new in this text and had no check by a second person.
 - Proposition 6.19.29 and Corollary 6.19.30 are results of this project. The inclusion $x^{r_i} \in \mathbb{F}_0$, part 6 of the proposition without the words "not attained", and parts 1 to 3 of the corollary had one line by line check inside the project, and no false step was found after the repairs. The other parts came from that check; the writer of the first derivation read them line by line and found no false step, and they had no other check. They depend on Proposition 6.19.28. Corollary 6.19.30, part 4, depends on Proposition 6.12.1, part 2, so on Theorem 5.1.1 and on Theorem 3.47.2 in case (a).
 - Facts (K1) to (K4) and (E4) of the setting are elementary. Their proofs are new in this text and had no check by a second person.
-- Problem 6.11.13 stays open for each $m \ge 3$.
+- This section does not solve Problem 6.11.13. Theorem 7.14.1 solves Problem 6.11.13 by another route.
 - Lemma 6.19.4, the linear algebra of Theorem 6.19.5, part 1, and Lemma 6.19.6 are in Lean in an abstract form, for an ultrametric norm on a vector space over a field with a valuation, in `Singularity/Valuation/NormCosets.lean` and `Singularity/Valuation/NormDimensionTwo.lean` (the declarations named there). The norm of the differentials of a complete field, the equality $|ds| = d(s)$, the fields of the examples and each statement on distances are not in Lean. The strict bound for a polynomial in the proof of Proposition 6.19.29, part 3, is in Lean, in `Singularity/Valuation/DerivativeValueBound.lean` (the declaration named there). The map has no nodes for these statements yet.
 
 ### Notes and references

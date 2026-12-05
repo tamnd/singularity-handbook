@@ -60,7 +60,7 @@ and the residue field is $k$. So $E$ is in the Setting with $m = 3$. Since $\Gam
 
 This statement is not in Lean.
 
-These fields are special cases of Problem 6.1.2 with $m = 3$. They are of separable dense type, and Problem 6.1.2 stays open for the fields that are not of this type.
+These fields are special cases of Problem 6.1.2 with $m = 3$. They are of separable dense type. For the fields that are not of this type, this section leaves Problem 6.1.2 open, and Theorem 7.14.1 solves it by another route.
 
 ### The numbers of the dense type
 
@@ -109,7 +109,7 @@ Status: open. A positive answer would put each such field in the dense type. The
 
 This statement is not in Lean.
 
-The dense type is a thin, structured part of the wild case. By Lemma 6.5.4 the value group has a finite index over $\Gamma_S$, and the completion is algebraic over a base that monomials and their $p$-power roots generate. The project does not know how large this part is for $m \ge 3$. Section 6.6 treats the larger class of the fields with $d = s$ by another method. Problem 6.1.2 stays open, and so does local uniformization in characteristic $p$ in dimension 4 or more.
+The dense type is a thin, structured part of the wild case. By Lemma 6.5.4 the value group has a finite index over $\Gamma_S$, and the completion is algebraic over a base that monomials and their $p$-power roots generate. The project does not know how large this part is for $m \ge 3$. Section 6.6 treats the larger class of the fields with $d = s$ by another method. This section does not solve Problem 6.1.2, and Theorem 7.14.1 solves it by another route. Local uniformization in characteristic $p$ in dimension 4 or more stays open.
 
 ### What was checked by a computer
 
