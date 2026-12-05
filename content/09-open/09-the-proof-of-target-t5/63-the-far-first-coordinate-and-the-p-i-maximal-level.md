@@ -14,7 +14,7 @@ Part A answers the first point for every prime $p$. Let $Y$ be a series of Secti
 
 Part B treats the first coordinate. Kaplansky's construction of a limit of a pseudo Cauchy sequence of algebraic type suggests a chain. Start with $N_1$ and $t_2$. If $t_2$ is not good over the current field, subtract an element $\beta$ of $N_2$ that is algebraic over the field and at least as close to $t_2$ as the field, and adjoin $\beta$. If FIN at $E$ holds, the chain stops, and Proposition 9.24.26 turns its last field into a first level. So FIN at $E$ and a condition (CN) on the existence of such elements give a henselian good pair with its first coordinate in $A(E)$ (Proposition 9.63.6). On (O2) this is impossible. So on (O2) every maximal chain meets an element of algebraic type with no such element in $N_2$ (Corollary 9.63.7). Henselian good pairs are closed upward along first levels (Proposition 9.63.9). An algebraically maximal first level gives nothing on (O2): its first coordinate lies in no pair of generators (Corollary 9.63.10).
 
-The section does not prove (TERM), and it does not decide whether (O2) is empty. Part A uses no outside input beyond the results cited by number. Part B is relative to Theorem 4.1.2 where it uses Proposition 9.24.26, and relative to Lemma 2.6.11 where it uses separable-algebraically maximal fields.
+The section does not prove (TERM), and it does not decide whether (O2) is empty. Part A uses no outside input beyond the results cited by number. Part B is relative to Theorem 4.1.2 where it uses Proposition 9.24.26, It needs no input from Lemma 2.6.11 where it uses separable-algebraically maximal fields: on (O2) these first levels are algebraically maximal (Corollary 9.59.5).
 
 ### Setting
 
@@ -199,21 +199,21 @@ When $\tau(F) = 2$, Corollary 9.60.7, part 1, goes the other way: it moves the f
 
 The last result concerns part (i) of Question 9.48.12. It strengthens Example 9.48.11, part 3: on (O2) an algebraically maximal first level cannot even be the first level of a pair of generators.
 
-**Corollary 9.63.10 (maximal first levels on (O2)).** Let $F$ lie in (O2). Let $s_1 \in N_2$ be transcendental over $K_0$, and let $N' = h(k(x, s_1))$ be algebraically maximal, or, relative to Lemma 2.6.11, separable-algebraically maximal.
+**Corollary 9.63.10 (maximal first levels on (O2)).** Let $F$ lie in (O2). Let $s_1 \in N_2$ be transcendental over $K_0$, and let $N' = h(k(x, s_1))$ be algebraically maximal or separable-algebraically maximal (Corollary 9.59.5: on (O2) the two are the same).
 
 1. No $s \in N_2$ satisfies $N_2 = h(k(x, s_1, s))$. So $s_1$ is a coordinate of no pair of generators of $N_2$.
 2. One of $t_1, t_2$, call it $t$, is transcendental over $N'$. Put $N'' = h(k(x, s_1, t))$. Then $N_2/N''$ is finite, immediate and proper, of degree $p^d$ with $d \ge 1$.
 3. So on (O2) no pair of generators of $N_2$ satisfies part (i) of Question 9.48.12, and none satisfies the hypotheses of Proposition 9.48.8, of Proposition 9.48.9, or of Corollary 9.48.10.
 
-Status: a result of this project from the hr4 research notes, checked by the referee report on them, after a repair, which we apply: part 1 holds for every $s \in N_2$, through Corollary 9.60.7, and the proof of part 2 follows the proof of Proposition 9.48.9, part 1, which uses only $s_1$. A third claim of the notes, about part (ii) of Question 9.48.12, is left out, since part 3 makes it vacuous. It is relative to Lemma 2.6.11 when $N'$ is only separable-algebraically maximal.
+Status: a result of this project from the hr4 research notes, checked by the referee report on them, after a repair, which we apply: part 1 holds for every $s \in N_2$, through Corollary 9.60.7, and the proof of part 2 follows the proof of Proposition 9.48.9, part 1, which uses only $s_1$. A third claim of the notes, about part (ii) of Question 9.48.12, is left out, since part 3 makes it vacuous. When $N'$ is only separable-algebraically maximal, it is relative to Lemma 9.24.16 and Corollary 9.24.8, through Theorem 9.59.4, part 2, and Corollary 9.59.5, in place of Lemma 2.6.11.
 
 This statement is not in Lean.
 
-*Proof.* (1) Let $s \in N_2$ with $N_2 = h(k(x, s_1, s))$. Then $(s_1, s)$ is a pair of generators of $N_2$ with the first level $N'$. By Lemma 9.6.5, part 1, $s$ is transcendental over $k(x, s_1)$, so it is transcendental over the algebraic extension $N'$. Proposition 9.48.8, part (a), or, relative to Lemma 2.6.11, part (b), makes $(s_1, s)$ a henselian good pair for $N_2$. By Corollary 9.60.7, part 3, no field of (O2) has one. Since $h(k(x, s, s_1)) = h(k(x, s_1, s))$, the element $s_1$ is not the second coordinate of a pair of generators either.
+*Proof.* (1) Let $s \in N_2$ with $N_2 = h(k(x, s_1, s))$. Then $(s_1, s)$ is a pair of generators of $N_2$ with the first level $N'$. By Lemma 9.6.5, part 1, $s$ is transcendental over $k(x, s_1)$, so it is transcendental over the algebraic extension $N'$. Since $\tau(F) = 2$, we have $\operatorname{dist}(s_1, K_0) < \infty$ (Theorem 9.59.4, part 2), so $N'$ is algebraically maximal (Corollary 9.59.5, part 2). Proposition 9.48.8, part (a), makes $(s_1, s)$ a henselian good pair for $N_2$. By Corollary 9.60.7, part 3, no field of (O2) has one. Since $h(k(x, s, s_1)) = h(k(x, s_1, s))$, the element $s_1$ is not the second coordinate of a pair of generators either.
 
 (2) The field $N_2$ has the transcendence degree $m + 2$ over $k$ (Lemma 9.1.2, part 3), and $N'$ is algebraic over $k(x, s_1)$, of transcendence degree $m + 1$. If $t_1$ and $t_2$ were both algebraic over $N'$, then $F$, and so $N_2$, would be algebraic over $N'$. So some $t \in \{t_1, t_2\}$ is transcendental over $N'$, and $x, s_1, t$ are algebraically independent. The field $F(s_1) = k(x, s_1, t_1, t_2)$ has the transcendence degree $m + 2$ and contains $k(x, s_1, t)$, so it is finite over $k(x, s_1, t)$. The element $s_1 \in N_2$ is algebraic over $F$, so the fact (HA) gives $h(F(s_1)) = N_2(s_1) = N_2$. By Volume 3, Proposition 3.4.14, part 1, the henselization of $F(s_1)$ is $N''F(s_1)$. So $N_2 = N''F(s_1)$ is finite over $N''$. It is immediate by the squeeze. Part 1 with $s = t$ gives $N'' \ne N_2$. The field $N''$ is henselian, and $N_2/N''$ has the ramification index $1$ and the residue degree $1$. So Theorem 3.1.4 gives $[N_2 : N''] = p^d$, and $d \ge 1$.
 
-(3) A pair of generators with an algebraically maximal first level, or, relative to Lemma 2.6.11, a separable-algebraically maximal one, would contradict part 1. Proposition 9.48.8, Proposition 9.48.9 and Question 9.48.12, part (i), ask for such a first level, and Corollary 9.48.10 gives one. $\square$
+(3) A pair of generators with an algebraically maximal first level, or a separable-algebraically maximal one (Corollary 9.59.5), would contradict part 1. Proposition 9.48.8, Proposition 9.48.9 and Question 9.48.12, part (i), ask for such a first level, and Corollary 9.48.10 gives one. $\square$
 
 ### What stays open
 
@@ -242,7 +242,7 @@ This statement is not in Lean.
 3. It does not decide the cell of the data of Theorem 9.63.2 when $z$ is in regime (A) for $B$.
 4. It does not treat case (b) of Theorem 9.41.13 with $D(W_0) > 0$.
 5. It does not construct a henselian good pair whose first coordinate is far from $F$, and it does not show that such a pair is impossible off (O2).
-6. It does not prove the separable case of Corollary 9.63.10 without Lemma 2.6.11.
+6. It does not prove the separable case of Corollary 9.63.10 without Lemma 2.6.11 in general. On (O2) the lemma is not needed: $\tau = 2$ gives a finite distance (Theorem 9.59.4, part 2), so a separable-algebraically maximal $N'$ is algebraically maximal (Corollary 9.59.5 and Remark 9.59.7).
 
 ### The next step
 
@@ -252,7 +252,7 @@ Part A closes a question on the class 1(b), and it gives the first bases for cas
 
 - Lemma 9.63.1, Theorem 9.63.2, Remark 9.63.3, Example 9.63.4, Propositions 9.63.6 and 9.63.9, and Corollaries 9.63.7 and 9.63.10 are results of this project from the hr4 research notes. The referee report on those notes checked them and found no wrong mathematical statement. Definition 9.63.5 is from the same notes. Remark 9.63.8 is a heuristic.
 - The section applies every repair of the report: the reading of the datum of Hahn type for every $p$, the box representative from the start, the name $W$, the citation of Lemma 3.57.1, part 1, and the failure of algebraic maximality in Theorem 9.63.2; the classes over $\Delta$ and the vacuous part 3 in Lemma 9.63.1; the citation of Theorem 9.51.5 in Remark 9.63.3; the proof of Corollary 9.63.7 through Corollary 9.60.7 and the words "every maximal center chain"; and the proof of Corollary 9.63.10, part 2, through the proof of Proposition 9.48.9, part 1, with the sharpening of part 1 to every $s \in N_2$.
-- Part A uses no outside input beyond the results cited by number. Proposition 9.63.6 and Corollary 9.63.7 are relative to Theorem 4.1.2 through Proposition 9.24.26. Corollary 9.63.10 is relative to Lemma 2.6.11 ([ER2, Lemma 4.6]) in the separable case.
+- Part A uses no outside input beyond the results cited by number. Proposition 9.63.6 and Corollary 9.63.7 are relative to Theorem 4.1.2 through Proposition 9.24.26. Corollary 9.63.10 needs no Lemma 2.6.11 ([ER2, Lemma 4.6]) in the separable case. It uses Corollary 9.59.5 instead, which is relative to Lemma 9.24.16 and Corollary 9.24.8.
 - Left out, as the report asks: the statements of the notes on a generation graph of $N_2$ and its connected components, a theorem that excludes henselian good pairs on (O2) from the component of $F$, the corollaries and the question on connectivity that follow from it, a reformulation of (TERM) for $\tau = 2$ that restates Definition 9.24.17 and Proposition 9.24.23, and the heuristics and summary answers of the notes. Their statements about (O2) are vacuous or superseded by Corollary 9.60.7. Two lemmas of the notes on the transfer of M along pairs of generators are Theorem 9.8.9 and Corollary 9.60.6 in other words, and they are not repeated.
 - None of the statements of this section is in Lean.
 - No outside expert has read this section.
@@ -261,5 +261,5 @@ Part A closes a question on the class 1(b), and it gives the first bases for cas
 
 The section has two ideas. The first is that the Artin-Schreier root of a one-class series is the class series of the class $0$ of its image: $W_0(\varphi(Y)) = Y$. This turns the distance hypothesis of Theorem 9.41.13 into the bound $\nu(Y - c) < 0$ of Corollary 9.37.6, and it puts an Artin-Schreier defect of the first level inside $N_2$, next to the purely inseparable defect of Proposition 9.33.30. The second is Kaplansky's construction of immediate algebraic extensions from pseudo Cauchy sequences of algebraic type [Kap42], run inside $N_2$ and stopped by FIN.
 
-- [ER2] F.-V. Kuhlmann, Elimination of ramification II: henselian rationality, Israel J. Math. 234 (2019), arXiv 1701.05508. Used: Lemma 4.6, through Lemma 2.6.11 and Proposition 9.48.8, part (b), in Corollary 9.63.10.
+- [ER2] F.-V. Kuhlmann, Elimination of ramification II: henselian rationality, Israel J. Math. 234 (2019), arXiv 1701.05508. Used: Lemma 4.6, through Lemma 2.6.11 and Proposition 9.48.8, part (b), only for comparison. Corollary 9.63.10 uses Corollary 9.59.5 in its place.
 - [Kap42] I. Kaplansky, Maximal fields with valuations, Duke Math. J. 9 (1942), 303-321. Used: the fact (K4) of the Setting of Section 9.37, as motivation for Part B, and through Proposition 9.48.8, part (a), in Corollary 9.63.10.
