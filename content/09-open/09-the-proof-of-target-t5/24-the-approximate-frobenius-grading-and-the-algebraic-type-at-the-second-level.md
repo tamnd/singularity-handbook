@@ -608,7 +608,7 @@ The first target is (SEP), through the form (b) of Theorem 9.28.27 for one step 
 
 Second, as a short side question with a fixed time limit: does the grading at the second level imply FIN? It holds on (O2) (Proposition 9.24.13), so a positive answer would give FIN on (O2), which is statement (a) of Corollary 9.19.6. Proposition 9.24.11 suggests that FIN is stronger, so the chance of a full proof is low.
 
-Third, Question 3.59.15. It is the bridge from (TERM) to M (Corollary 9.24.22) when $\tau = 1$, but it pays off only together with (TERM). When $\tau = 2$ it is not needed (Section 9.60). When $\tau = 1$, (TERM) with the exchange property (EX-O) on the fields of (O) makes the part of (O) with $\tau = 1$ empty, and under (TERM) the two are equivalent (Corollary 9.66.14).
+Third, Question 3.59.15. It is the bridge from (TERM) to M (Corollary 9.24.22) when $\tau = 1$, but it pays off only together with (TERM). When $\tau = 2$ it is not needed (Section 9.60). When $\tau = 1$, (TERM) with the exchange property (EX-O) on the fields of (O) makes the part of (O) with $\tau = 1$ empty, and under (TERM) the two are equivalent (Corollary 9.66.14). (TERM) on all data of T5-R with $\tau = 1$ also empties kinds (K3) and, with (SEP), (K4a) of $(\mathrm O)_G$ (Section 9.74).
 
 Last, (TERM) on cell 4, and only when a field of cell 4 is found, for example from Question 9.21.28. No field of cell 4 is known, so there is nothing to test, and by Proposition 9.24.24, part 5, the exclusion methods for (O2) cannot see the difference.
 

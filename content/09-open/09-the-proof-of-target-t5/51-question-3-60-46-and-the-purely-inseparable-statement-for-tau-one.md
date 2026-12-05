@@ -320,7 +320,7 @@ Both halves are needed. (LV) alone gives only "(O2) is empty, or (MS1)$_p$ fails
 1. The cell of $F^\flat$ for Example 9.34.7, and more generally in case 2 of Proposition 9.44.12. Theorem 9.51.9 shows that neither natural pair is good there. A proof of cell 4 needs all pairs (Proposition 9.20.6). Corollary 9.61.4 settles Example 9.34.7 and the members that Proposition 9.44.12 lists: cell 3, through the pair $(\zeta, t_2)$. It stays open in case 2 for data with $Y$ not in the closure of $K_0(b)$ (Remark 9.61.5).
 2. The type of $z$ over $U$ for the members with $\tau = 2$ of Theorem 9.34.8. A cell 4 answer there would answer Question 9.8.26 (Remark 9.39.10). Corollary 9.61.12, part 1, puts these fields in cell 3, so they do not answer Question 9.8.26; the type of $z$ over $U$ itself stays open.
 3. Whether pure Type I occurs, and (HR-R) for the fields of pure Type I with no hypothesis.
-4. (TERM) on cell 4, and (SEP), with the open parts named in Remark 9.24.35.
+4. (TERM) on cell 4, and (SEP), with the open parts named in Remark 9.24.35. Theorem 9.51.5, part 2, applied at the T5 field of a pair of $(\mathrm O)_G$, shows that kind (K4a) needs a failure of (TERM) or (SEP) on $\tau = 1$ (Theorem 9.74.10, part 2).
 5. (MS1)$_p$ and (LV). Whether (O2) is empty (Question 9.11.18).
 6. (HR-R) in the cell $\lambda_1 = \lambda_2 = \infty$ beyond Proposition 3.60.17, part 2. These data have $\tau = 0$, and they never come from data of T5-R (Lemma 9.51.4).
 7. An outside reading of Section 9.10, on which Theorems 9.51.2 and 9.51.5 and Proposition 9.51.11 rest.
