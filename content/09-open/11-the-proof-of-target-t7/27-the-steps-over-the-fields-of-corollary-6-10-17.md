@@ -87,7 +87,7 @@ Status: result of this project, not in a journal. No outside referee has read th
 
 *Proof.* Lemma 11.27.2 and Theorem 11.27.3, part 4. $\square$
 
-For $m = 3$ the pair lies in the wild part of the cell 4, and the corollary is a case of Problem 11.9.5 where the step is closed, given the claims. It does not prove Problem 11.9.5, and it does not prove Problem 11.9.9 in general. Problem 11.9.5 asks for each pair of the wild part, and by Theorem 7.1.3 it is a form of (UP$_3$), which is open on paper. The Lean form of (UP$_3$) is proved in Lean (tamnd/singularity-lean#1035), but the step from it to Problem 11.9.5 is not.
+For $m = 3$ the pair lies in the wild part of the cell 4, and the corollary is a case of Problem 11.9.5 where the step is closed, given the claims. It does not prove Problem 11.9.5, and it does not prove Problem 11.9.9 in general. Problem 11.9.5 asks for each pair of the wild part, and by Theorem 7.1.3 it is a form of (UP$_3$), which is open on paper in the sense of the policy of Theorem 13.9.7. Theorem 7.14.1 gives a written proof that no outside expert has read. The Lean form of (UP$_3$) is proved in Lean (tamnd/singularity-lean#1035), but the step from it to Problem 11.9.5 is not.
 
 ### Case D over the field and over its completion
 
@@ -267,7 +267,7 @@ In the coordinates $(\tau, x_1)$ the first entry of the sequence is $0$. This is
 
 **Problem 11.27.13 (the distances of the base after the root of $t$).** Let $c$ be a sequence in $k$ with (G), or with (G$\infty$). Let $L_0 = \mathbb{F}_c(t^{1/p})$, the closure of $k(x, t^{1/p})$ in $H$, which is the kernel of $\bar D_X$ in $\mathbb{F}_{c^{1/p}}$ (Proposition 11.27.11, part 3). Is each distance of $L_0$ rational, that is, $D(L_0) \subseteq \mathbb{Q}$? More generally, is $D(\mathbb{F}_c(s_0^{1/p})) \subseteq \mathbb{Q}$ for each $s_0 \in \mathbb{F}_c \setminus \mathbb{F}_c^p$?
 
-This statement is not in Lean. The general statements that it serves are `Singularity.LocalUniformizationWildCorankOne p 3`, stated and open, and `Singularity.StepByPthRootProblem p m`, proved in Lean for each $m$ with no named hypothesis (tamnd/singularity-lean#1035, Section 7.12).
+This statement is not in Lean. The general statements that it serves are `Singularity.LocalUniformizationWildCorankOne p 3`, proved in Lean with no named hypothesis (tamnd/singularity-lean#1065), and `Singularity.StepByPthRootProblem p m`, proved in Lean for each $m$ with no named hypothesis (tamnd/singularity-lean#1035, Section 7.12).
 
 Status: open in this handbook.
 
@@ -275,7 +275,7 @@ A positive answer for one sequence $c$ gives, by Proposition 11.27.12, part 4, T
 
 What is missing. A pair of derivations of $L_0$, dual to the $p$-basis $(t^{1/p}, x)$, with bounds of the kind of Lemma 6.19.16, part 1, and the two distances of Theorem 6.10.15, part 4, for $L_0$. Proposition 11.27.11, part 4, gives the first derivation and its bound. The second derivation is not a restriction from $\mathbb{F}_{c^{1/p}}$.
 
-What would remain. Even with a positive answer, Problem 11.9.5 stays open. The class $\mathcal{W}$ is a thin part of the wild part of the cell 4: its fields have a completion with spectator coordinates over a base of rational rank one. A general wild field of the Setting with $m = 3$ need not have such a completion, and for it Target T7 is a form of (UP$_3$), which is open on paper (Problem 6.11.13). Its Lean form is proved in Lean (tamnd/singularity-lean#1035). We do not know either if $\mathcal{W}$ is closed under the steps of Example 11.27.6.
+What would remain. Even with a positive answer, Problem 11.9.5 stays open. The class $\mathcal{W}$ is a thin part of the wild part of the cell 4: its fields have a completion with spectator coordinates over a base of rational rank one. A general wild field of the Setting with $m = 3$ need not have such a completion, and for it Target T7 is a form of (UP$_3$), which is open on paper in the sense of the policy of Theorem 13.9.7 (Problem 6.11.13). Theorem 7.14.1 gives a written proof that no outside expert has read. Its Lean form is proved in Lean (tamnd/singularity-lean#1035). We do not know either if $\mathcal{W}$ is closed under the steps of Example 11.27.6.
 
 ### Exercises
 
@@ -304,7 +304,7 @@ What would remain. Even with a positive answer, Problem 11.9.5 stays open. The c
 - For $m = 2$ the pairs of $\mathcal{W}$ have the transcendence degree 3 and lie in the cell 1. Theorem 3.48.7, through [CP19] and [CJS20], already gives M and local uniformization for them (Remark 7.1.4, part 1), so the conclusions of Theorem 11.27.3 for $m = 2$ are not new. We know no result in the literature that gives local uniformization for the pairs of $\mathcal{W}$ with $m \ge 3$. So the conclusions of Theorem 11.27.3 for these pairs are new cases of local uniformization given the claims. Their value as unconditional results is the value of the claims. The main content is about the method of Chapters 6 and 7.
 - Problem 11.27.13 is open in this handbook. (UP$_3$) and Problem 11.9.5 stay open.
 - The recursion of Lemma 6.10.10, part 1, for the shifted sequences, the Frobenius rule for $D_n$, the sequence of Lemma 11.27.9, part 3, a sequence with (G$\infty$) up to the top index $7$ in $\mathrm{GF}(27)$, the exponents of Lemma 11.27.8, the numbers of Example 11.27.6 and of Exercises 4, 5 and 6, and the independence of the new weights in Proposition 11.27.7, part 2, were checked by a computer with sympy, for the primes $p \le 7$ that each check names. The script is `the-steps-over-the-fields-of-corollary-6-10-17_check.py`. This check is part of this project. It is not an outside referee.
-- Nothing in this section is in Lean. The general statements are `Singularity.LocalUniformizationWildCorankOne p 3` for Problem 11.9.5, `Singularity.StepByPthRootProblem p m` for (UP$_m$), `Singularity.LocalUniformizationPthRootStepDefect p n` for case D of Target T7, and `Singularity.PropertyMPthRootStep p m` for Target T7$^{\mathrm{M}}$. They are stated. `StepByPthRootProblem p m` is proved with no named hypothesis (tamnd/singularity-lean#1035), and the others are open.
+- Nothing in this section is in Lean. The general statements are `Singularity.LocalUniformizationWildCorankOne p 3` for Problem 11.9.5, `Singularity.StepByPthRootProblem p m` for (UP$_m$), `Singularity.LocalUniformizationPthRootStepDefect p n` for case D of Target T7, and `Singularity.PropertyMPthRootStep p m` for Target T7$^{\mathrm{M}}$. They are stated. `StepByPthRootProblem p m` (tamnd/singularity-lean#1035) and `LocalUniformizationWildCorankOne p 3` (tamnd/singularity-lean#1065) are proved with no named hypothesis, and the others are open.
 
 ### Notes and references
 

@@ -14,7 +14,7 @@ Temkin's proof has three ingredients. The first is a theorem from an earlier pap
 
 This section starts with the second ingredient, because the others use it. It proves [Tem13, Proposition 3.1.7] by a trace estimate and again by a Sylow argument (Proposition 7.13.5), and so the quoted Theorem 7.4.37 is now a theorem with a proof in this handbook. It proves the split criterion (Corollary 7.13.9) and the theorem of Ax and Sen in the form that Temkin uses (Theorem 7.13.10). Then it proves the first ingredient, Theorem A (Theorem 7.13.29). For this it needs tame-closed bases, fields of type 4, a Gauss function at a point, the equations $T^p - aT + b$ of the steps of degree $p$, a normal form of such equations, and a perturbation lemma. Last it proves the assembly. Theorem B (Theorem 7.13.35) passes from the closure of the tame closure of $k$ down to $k$, with an averaging projection and Theorem 7.4.41. Theorem C (Theorem 7.13.36) is the field form of [Tem13, Theorem 3.2.3] for a base with an algebraically closed residue field.
 
-The section is item C26 of tamnd/singularity-handbook#715. Its Lean form is boxes K3 and K4 of tamnd/singularity-lean#673.
+The section is item C26 of tamnd/singularity-handbook#715. Its Lean form is boxes K3 and K4 of tamnd/singularity-lean#673, and both are done: `Singularity.T3Main.temkinTypeFourSplit_holds` (tamnd/singularity-lean#1065) proves Theorem 7.13.36 in Lean with no named hypothesis. Section 7.14 uses Theorem 7.13.36 to prove Target T3.
 
 ### Setting and notation
 
@@ -36,7 +36,7 @@ If $\nu(x - y) > \operatorname{dist}(x, A)$, then $\nu(y - a) = \nu(x - a)$ for 
 
 Status: standard, with a proof here. The only input is (F1).
 
-Lean: part 1 is `Singularity.T3ClosurePDegree.isHenselianIn_of_isClosed` (tamnd/singularity-lean#811), in the form `Singularity.T3AxSenTate.IsHenselianIn`: conjugates over a closed subfield have the same value. Part 2 is `Singularity.T3SplitCriterion.valuation_sub_le_of_isConjRoot` (tamnd/singularity-lean#1004). Part 3 is part of box K3 of tamnd/singularity-lean#673, not started.
+Lean: part 1 is `Singularity.T3ClosurePDegree.isHenselianIn_of_isClosed` (tamnd/singularity-lean#811), in the form `Singularity.T3AxSenTate.IsHenselianIn`: conjugates over a closed subfield have the same value. Part 2 is `Singularity.T3SplitCriterion.valuation_sub_le_of_isConjRoot` (tamnd/singularity-lean#1004). Part 3 is not in Lean as a separate statement, and the Lean proof of box K3 of tamnd/singularity-lean#673 does not use it (`T3TameClosedField`, tamnd/singularity-lean#1030).
 
 *Proof.* (1) Let $a \in E$. The field $K(a)$ is finite over $K$. Put $w(b) = \nu(\tau(b))$ for $b \in K(a)$. Since $\tau$ is an injective ring homomorphism, $w$ is a valuation on $K(a)$. It agrees with $\nu$ on $K$, because $\tau$ fixes $K$. The field $K$ is complete, so by (F1) the valuation $\nu$ of $K$ has exactly one extension to $K(a)$. So $w = \nu$ on $K(a)$, and $\nu(\tau(a)) = \nu(a)$.
 
@@ -56,7 +56,7 @@ So the distance is attained at $c$. If $d \ge 2$, the minimum is attained at a c
 
 Status: standard, with a proof here. In [Tem13] the proof of Proposition 3.1.7 treats this case in two cases, tame steps of prime degree and unramified steps, and the first of them only by "a simple computation". The average treats all extensions of degree prime to $p$ at once.
 
-Lean: box K3 of tamnd/singularity-lean#673, not started.
+Lean: `Singularity.T3TameClosedField.exists_isConjRoot_valuation_sub_le` and `Singularity.T3TameClosedField.exists_mem_forall_valuation_sub_le` (tamnd/singularity-lean#1030), box K3 of tamnd/singularity-lean#673.
 
 *Proof.* The degree of inseparability of $k(\alpha) | k$ is a power of $p$ that divides $d$, so it is $1$. So $\alpha$ is separable over $k$, and its minimal polynomial has the $d$ distinct roots $\alpha_1, \dots, \alpha_d$. The sum $\alpha_1 + \dots + \alpha_d$ is minus the coefficient of $X^{d-1}$ of the minimal polynomial, so it lies in $k$. The integer $d$ is not divisible by $p$, so it is a nonzero element of the prime field $\mathbb{F}_p$, and $\nu(d) = 0$. Then
 $$\alpha - c = \frac1d\sum_{i=1}^d(\alpha - \alpha_i),$$
@@ -94,7 +94,7 @@ such that $[E_0 : k]$ is prime to $p$ and each $E_i | E_{i-1}$, for $1 \le i \le
 
 Status: standard, with a proof here. It uses the theorems of Sylow and the Galois correspondence. Only the second proof of Proposition 7.13.5 uses it.
 
-Lean: box K3 of tamnd/singularity-lean#673, not started. Mathlib has the theorems of Sylow and the Galois correspondence for finite extensions.
+Lean: not in Lean as a separate statement. Box K3 of tamnd/singularity-lean#673 proves Corollary 7.13.15 in `T3TameClosedField` (tamnd/singularity-lean#1030), with the theorems of Sylow and the Galois correspondence of Mathlib.
 
 *Proof.* Let $G = \operatorname{Gal}(M | k)$, and write $|G| = p^nm$ with $m$ prime to $p$. By the theorems of Sylow, $G$ has a subgroup $P$ of order $p^n$ [Lan02, Chapter I, Section 6]. A group of order $p^n$ has a chain of subgroups $\{1\} = G_0 \subseteq G_1 \subseteq \dots \subseteq G_n = P$ such that each $G_j$ is normal in $P$ and $G_{j+1}/G_j$ has order $p$ [Lan02, Chapter I, Section 6]. Put $P_i = G_{n-i}$ and let $E_i$ be the fixed field of $P_i$ in $M$. By the Galois correspondence [Lan02, Chapter VI, Section 1], $[E_0 : k] = [G : P] = m$, and $\operatorname{Gal}(M | E_{i-1}) = P_{i-1}$. The group $P_i$ is normal in $P_{i-1}$ with the quotient of order $p$. So $E_i | E_{i-1}$ is Galois with the group $P_{i-1}/P_i$ of order $p$. Finally $E_n$ is the fixed field of $\{1\}$, which is $M$. $\square$
 
@@ -250,7 +250,7 @@ We use two remarks on part 3. Let $k$ be a base, and let $L$ be one-dimensional 
 
 Status: standard, with a proof here.
 
-Lean: box K3 of tamnd/singularity-lean#673, not started.
+Lean: `Singularity.T3TameClosedField.exists_valuation_sub_lt_of_isAlgApprox` (tamnd/singularity-lean#1030), box K3 of tamnd/singularity-lean#673, for a field $E$ that is approximated by the algebraic closure of $F$. `Singularity.T3CriticalCoset.exists_dist` (tamnd/singularity-lean#1059) is the form that the proof of Proposition 7.13.21 uses.
 
 *Proof.* Put $s = \operatorname{dist}(x, F)$. It is a real number by Lemma 7.13.1, part 3. Assume that $\nu(x - c) = s$ for some $c \in F$. Then $s \in \Gamma_E = \Gamma_F$, so there is $d \in F$ with $\nu(d) = s$. The element $(x - c)/d$ of $E$ has the value $0$. Its residue lies in the residue field of $E$, which is the residue field of $F$. So there is $e \in F$ with $\nu((x - c)/d - e) > 0$. Then $\nu(x - (c + de)) > \nu(d) = s$, and $c + de \in F$. This contradicts the definition of $s$. $\square$
 
@@ -262,7 +262,7 @@ Lean: box K3 of tamnd/singularity-lean#673, not started.
 
 Status: standard, with a proof here. Part 2 is the reason why only steps of degree $p$ occur in the proof of Theorem A.
 
-Lean: box K3 of tamnd/singularity-lean#673, not started.
+Lean: in `Singularity.T3TameClosedField` (tamnd/singularity-lean#1030), box K3 of tamnd/singularity-lean#673. Part 1 is `isTameClosed_of_isAlgApprox`, for a field that is approximated by the algebraic closure of $K$, in the form that the proofs use. Part 2 is `mem_of_not_dvd_natDegree`. Part 3 is `mem_of_aeval_eq_zero_of_natDegree_lt` and `splits_of_natDegree_lt`.
 
 *Proof.* (1) The argument of (R2) with $K$ in place of $k$ shows that $E$ is immediate over $K$. Then $\nu$ is not trivial on $E$, the residue field of $E$ is algebraically closed, and $\Gamma_E = \Gamma_K$ is divisible. So $E$ is tame-closed. If $E$ is finite over $K$, then $E$ is closed by (F1). By (F4), $\Gamma_E/\Gamma_K$ is finite and the residue field of $E$ is finite over that of $K$. So the hypotheses hold.
 
@@ -276,7 +276,7 @@ with $[E_i : E_{i-1}] = p$ for $1 \le i \le n$. Each $E_i$ is closed, immediate 
 
 Status: standard, with a proof here.
 
-Lean: box K3 of tamnd/singularity-lean#673, not started. Mathlib has the theorems of Sylow and the Galois correspondence for finite extensions.
+Lean: `Singularity.T3TameClosedField.exists_le_relfinrank_eq` and `Singularity.T3TameClosedField.exists_relfinrank_eq_pow` (tamnd/singularity-lean#1030), box K3 of tamnd/singularity-lean#673. The proof uses the theorems of Sylow and the Galois correspondence of Mathlib.
 
 *Proof.* Step 1: the separable part. Let $E_{\mathrm{sep}}$ be the set of elements of $E$ that are separable over $K$. It is a field, and $E | E_{\mathrm{sep}}$ is purely inseparable. Let $M \subseteq \Omega$ be the normal closure of $E_{\mathrm{sep}}$ over $K$, and let $G = \operatorname{Gal}(M | K)$. Let $P$ be a Sylow $p$-subgroup of $G$, and let $F$ be its fixed field. Then $[F : K] = [G : P]$ is prime to $p$. For $y \in F$ the degree $[K(y) : K]$ divides $[F : K]$, so it is prime to $p$, and $y \in K$ by Lemma 7.13.14, part 2. So $F = K$ and $G = P$ is a $p$-group. Put $H_0 = \operatorname{Gal}(M | E_{\mathrm{sep}})$. If $H_{j-1}$ is a proper subgroup of the $p$-group $G$, then $H_{j-1}$ is a proper subgroup of its normalizer $N$ in $G$ [Lan02, Chapter I, Section 6]. The group $N/H_{j-1}$ is a $p$-group with more than one element, so it has a subgroup of order $p$, and its preimage $H_j$ in $N$ contains $H_{j-1}$ with index $p$. This gives a chain $H_0 \subseteq H_1 \subseteq \dots \subseteq H_q = G$ in which each index is $p$. By the Galois correspondence [Lan02, Chapter VI, Section 1], the fixed fields form a chain from $E_{\mathrm{sep}}$ down to $K$, and each step has degree $p$.
 
@@ -311,7 +311,7 @@ In fact $w(PQ) = w(P) + w(Q)$ (Exercise 7), but we do not need this.
 
 Status: standard, with a proof here. Part 2 is [Tem3, Lemma 6.2.7]. Part 1 takes the place of the isomorphism between a completed tensor product and a ring of power series in the proof of [Tem3, Lemma 6.2.9].
 
-Lean: part 1 is `Singularity.T3OneVariableBound.valuation_hasseDeriv_eval_mul_le_of_coeff_mem` (tamnd/singularity-lean#870), the case of one variable of Lemma 3.52.9, with the algebraic closure $\tilde k$ in place of $K$. Part 2 is part of box K3 of tamnd/singularity-lean#673, not started.
+Lean: part 1 is `Singularity.T3OneVariableBound.valuation_hasseDeriv_eval_mul_le_of_coeff_mem` (tamnd/singularity-lean#870), the case of one variable of Lemma 3.52.9, with the algebraic closure $\tilde k$ in place of $K$. Part 2 is `Singularity.T3GaussPoint.leadingCoeff_mul_pow_le_valuation_aeval` and `Singularity.T3GaussPoint.leadingCoeff_mul_pow_lt_valuation_aeval` (tamnd/singularity-lean#1031), box K3 of tamnd/singularity-lean#673, and `Singularity.T3GaussPoint.valuation_hasseDeriv_mul_le` gives part 1 again in this setting.
 
 *Proof.* The field $\tilde k$ is algebraically closed, because $\Omega$ is algebraically closed. Let $P \in \tilde k[X]$ be nonzero, and write $P = b_m\prod_{j=1}^m(X - \gamma_j)$ with $\gamma_j \in \tilde k$. Each $\nu(z - \gamma_j)$ is at most $\rho$.
 
@@ -336,7 +336,7 @@ The proof is the computation in the statement, with (G4) and $\nu(z - c) \le \rh
 
 Status: standard, with a proof here. [Tem3, Section 6.2] states it before Lemma 6.2.7, with a sequence of discs.
 
-Lean: box K3 of tamnd/singularity-lean#673, not started.
+Lean: the density claim is `Singularity.T3GaussPoint.isLimit_polynomial` (tamnd/singularity-lean#1031), box K3 of tamnd/singularity-lean#673, for a split coordinate $z$.
 
 *Proof.* If $z$ were algebraic over $k$, then $z \in \tilde k$ and $\operatorname{dist}(z, \tilde k) = \infty$. So $z$ is transcendental. The field $k(z)$ is dense in its closure, so it is enough to show that each element $P(z)/Q(z)$ of $k(z)$, with $P, Q \in k[X]$ and $Q \ne 0$, is a limit of elements of $k[z]$. Since multiplication by $P(z)$ is continuous, it is enough to treat $1/Q(z)$. Write $Q = \lambda\prod_j(X - \gamma_j)$ with $\gamma_j \in \tilde k$. Each $\nu(z - \gamma_j)$ is less than $\rho = \operatorname{dist}(z, k)$. So there is $c \in k$ with $\nu(z - c) > \nu(z - \gamma_j)$ for each $j$. Then $\nu(c - \gamma_j) = \nu(z - \gamma_j)$, so $Q(c) \ne 0$, and
 $$\frac{Q(z)}{Q(c)} = \prod_j\Big(1 + \frac{z - c}{c - \gamma_j}\Big)$$
@@ -348,7 +348,7 @@ and the partial sums of this series lie in $k[z]$. $\square$
 
 Status: a known result, with a proof here. [Tem3, Lemma 6.2.8] is the last sentence. The bound is new in this text in this form. It had no check by a second person.
 
-Lean: box K3 of tamnd/singularity-lean#673, not started.
+Lean: `Singularity.T3GaussPoint.le_valuation_pow_sub` and `Singularity.T3GaussPoint.pow_ne_of_isLimit` (tamnd/singularity-lean#1031), box K3 of tamnd/singularity-lean#673.
 
 The idea. A $p$-th power has no linear term in $X - z$. So the linear term of $P^p - XQ^p$ is $-Q(z)^p$, and the Gauss bound turns this into a bound on the value at $z$.
 
@@ -371,7 +371,7 @@ By Corollary 7.13.15, a finite extension of a tame-closed field is a tower of st
 
 Status: a known result [Tem3, Proposition 6.1.4, parts (i) and (ii)], for a tame-closed field in characteristic $p$, with a proof here. Temkin's proof uses discs in two places: to show that the derivatives of the minimal polynomial have no zero near $\alpha$, and to find a zero of $g$ near $\alpha$. The proof below uses the factorization of the derivatives over $K$ (Lemma 7.13.14, part 3) and the product of the values $\nu(\alpha - \beta_j)$ over the roots $\beta_j$ of $g$. In the tame-closed case the tame base change of [Tem3, Proposition 6.1.4(ii)] is not needed. New in this text in this form. It had no check by a second person.
 
-Lean: box K3 of tamnd/singularity-lean#673, not started. The module `T3CriticalCosets` of the plan of box K3 is planned for it.
+Lean: `Singularity.T3CriticalCoset.exists_isCriticalCoset_of_natDegree_eq` and `Singularity.T3CriticalCoset.exists_isCriticalCoset` (tamnd/singularity-lean#1059), box K3, chain A, of tamnd/singularity-lean#673. Lean writes the values multiplicatively, so the number $\sigma$ becomes a real number $s > 0$, with $s = 1$ if $a = 1$.
 
 The idea. If $L | K$ is inseparable, it is generated by a $p$-th root. If it is separable, we expand the minimal polynomial of an element $\alpha$ of $L$ around a good centre $c' \in K$. The terms of degree $2$ to $p - 1$ are then small at $\alpha - c'$, and we drop them. What is left is $T^p - aT + b$.
 
@@ -412,7 +412,7 @@ Step 7: the case $a \ne 0$. The polynomial $T^{p-1} - a$ has a root $u \in K$, b
 
 Status: a known result [Tem3, Proposition 6.1.4(iii)], with a proof here. It is a case of Krasner's lemma, and the proof uses Lemma 7.13.1 in its place.
 
-Lean: box K3 of tamnd/singularity-lean#673, not started.
+Lean: `Singularity.T3CriticalCoset.exists_artinSchreier_root` and `Singularity.T3CriticalCoset.exists_artinSchreier_root_not_mem` (tamnd/singularity-lean#1059), box K3, chain A, of tamnd/singularity-lean#673.
 
 *Proof.* Let $\beta_0$ be a root of $g$ in $\Omega$. The roots of $g$ are the elements $\beta_0 + i$ with $i \in \mathbb{F}_p$, because $(\beta_0 + i)^p - (\beta_0 + i) = \beta_0^p - \beta_0$. So $\sum_{i \in \mathbb{F}_p}\nu(\alpha - \beta_0 - i) = \nu(g(\alpha)) > 0$, and some root $\beta$ has $\nu(\alpha - \beta) > 0$. For $i \ne 0$ we have $\nu(i) = 0 < \nu(\beta - \alpha)$, so $\nu(\alpha - (\beta + i)) = 0$.
 
@@ -448,7 +448,7 @@ The equation of Proposition 7.13.21 has a coefficient $b \in K$. We may change $
 
 Status: a known result [Tem3, Lemma 6.2.9], in characteristic $p$, with a proof here. Temkin's estimates "up to small terms" are exact identities in characteristic $p$, and the Gauss bound (Lemma 7.13.17) replaces the completed tensor product. New in this text in this form. It had no check by a second person.
 
-Lean: box K3 of tamnd/singularity-lean#673, not started.
+Lean: `Singularity.T3CosetNormalForm.leadingCoeff_mul_pow_le` (tamnd/singularity-lean#1062), box K3, chain A, of tamnd/singularity-lean#673.
 
 The idea. Approximate $c$ by a polynomial $C(z)$. Then $F = B + C^p - aC$ has a large value at $z$, so by the Gauss bound all its coefficients in powers of $X - z$ are small. A $p$-th power has no linear term, so for $a = 0$ the linear coefficient of $F$ is $B'(z)$. For $a = 1$ an Artin-Schreier reduction moves the coefficients of $B$ at the powers $p^n$ to the linear term.
 
@@ -478,7 +478,7 @@ Steps 2 and 3 give $0 \le \nu(\beta) + \rho \le \nu(b_m) + m\rho$, with strict i
 
 Status: a known result, the type 4 case of [Tem3, Proposition 6.2.4], in characteristic $p$, with a proof here. Temkin's proof recentres $z$ in the case $p \mid m$. In characteristic $p$ this is not needed. New in this text in this form. It had no check by a second person.
 
-Lean: box K3 of tamnd/singularity-lean#673, not started.
+Lean: `Singularity.T3CosetNormalForm.exists_normalForm` (tamnd/singularity-lean#1062), box K3, chain A, of tamnd/singularity-lean#673, with the move of the first paragraph of the proof as `Singularity.T3CosetNormalForm.isCriticalCoset_move`.
 
 *Proof.* We call the passage from $b$ to $b + c^p - ac + d$, with $c, d \in K$ and $\nu(d) > \sigma$, a *move*. Two moves in a row form one move. After a move by $(c, d)$ the new polynomial is $x \mapsto g(x + c) + d$, as a direct computation shows. It satisfies (C1): for $x \in K$ we have $\nu(g(x + c)) < \sigma < \nu(d)$, so $\nu(g(x + c) + d) = \nu(g(x + c))$, and $x \mapsto x + c$ is a bijection of $K$.
 
@@ -500,7 +500,7 @@ The last step of the proof of Theorem A meets an element $b'$ of $L$ that is clo
 
 Status: standard [BGR, Chapter 2], with a proof here.
 
-Lean: box K3 of tamnd/singularity-lean#673, not started. Mathlib proves that a finite-dimensional subspace over a complete field is complete, for a normed field.
+Lean: part 1 is `Singularity.T3OrthogonalPerturb.exists_orthogonal_basis` and part 2 is `Singularity.T3OrthogonalPerturb.isClosed_submodule` (tamnd/singularity-lean#1028), box K3 of tamnd/singularity-lean#673.
 
 *Proof.* We use induction on $n$. For $n = 0$, $V = \{0\}$, and both claims hold. Let $n \ge 1$, and assume both claims for dimension $n - 1$. Choose a basis $x_1, \dots, x_n$ of $V$, and let $V'$ be the span of $x_1, \dots, x_{n-1}$.
 
@@ -516,7 +516,7 @@ for each $x$ in the closure of $F(z)$.
 
 Status: a known result [Tem3, Lemma 6.3.2], with a proof here. Temkin writes $|x - \varphi(x)| < \varepsilon|x|$. After a passage to limits only the weak inequality is clear, and the form above uses the weak inequality from the start.
 
-Lean: box K3 of tamnd/singularity-lean#673, not started. `Singularity.T3PerturbRigid.valuation_div_sub_le` (tamnd/singularity-lean#934) proves the same kind of bound for rational functions in several variables, with an analytic bound in place of $\rho$.
+Lean: `Singularity.T3OrthogonalPerturb.exists_isometry_of_lt_dist`, and on the closures `Singularity.T3OrthogonalPerturb.exists_near_of_lt_dist` (tamnd/singularity-lean#1028), box K3 of tamnd/singularity-lean#673. `Singularity.T3PerturbRigid.valuation_div_sub_le` (tamnd/singularity-lean#934) proves the same kind of bound for rational functions in several variables, with an analytic bound in place of $\rho$.
 
 *Proof.* Let $U$ be the set of the elements $1 + u$ of $\Omega$ with $\nu(u) \ge \varepsilon$. It is a subgroup of $\Omega^\times$: $(1 + u)(1 + u') = 1 + (u + u' + uu')$, and $(1 + u)^{-1} = 1 - u/(1 + u)$ with $\nu(1 + u) = 0$.
 
@@ -528,7 +528,7 @@ The map $\varphi_0$ keeps $\nu$, and it is additive, so $\nu(\varphi_0(x) - \var
 
 Status: a known result [Tem3, Lemma 6.3.3], with a proof here.
 
-Lean: box K3 of tamnd/singularity-lean#673, not started.
+Lean: `Singularity.T3OrthogonalPerturb.finrank_le_of_near` and `Singularity.T3OrthogonalPerturb.finrank_eq_of_near` (tamnd/singularity-lean#1028), box K3 of tamnd/singularity-lean#673. `Singularity.T3OrthogonalPerturb.finrank_adjoinClosure_eq_of_lt_dist` joins it with Lemma 7.13.27.
 
 *Proof.* Put $n = [L : A]$. By Lemma 7.13.26, part 1, with $\varepsilon/2$, the $A$-space $L$ has a basis $x_1, \dots, x_n$ with $\nu(\sum_ia_ix_i) \le \min_i\nu(a_ix_i) + \varepsilon/2$. Let $V$ be the $B$-span of $x_1, \dots, x_n$. It is closed by Lemma 7.13.26, part 2, and $V \subseteq L$. For $x = \sum_ia_ix_i \in L$ put $x' = \sum_i\varphi(a_i)x_i \in V$. Then
 $$\nu(x - x') \ge \min_i\big(\nu(a_i) + \varepsilon + \nu(x_i)\big) \ge \nu(x) - \varepsilon/2 + \varepsilon = \nu(x) + \varepsilon/2.$$
@@ -542,7 +542,7 @@ For each $a \in A$ we have $\nu(\varphi(a) - a) > \nu(a)$, so $\nu(\varphi(a)) =
 
 Status: a known result, with a proof here. It is the type 4 case of [Tem3, Theorem 6.3.1(i)] under [Tem3, Assumption 6.2.1(ii)], in characteristic $p$. By [Tem3, Remark 6.2.2] the base there is a tame-closed base. Temkin's conclusion is an unramified generator $T$. Here $L$ is immediate over the closure of $k(T)$, so an unramified generator is a topological generator. The proof follows Temkin's proof of the type 4 case. It replaces discs by distances, the completed tensor product by the Gauss bound, and the zeros of functions on discs by factorizations of polynomials. We compared each step with [Tem3, Section 6] and found no error there. New in this text in this form. It had no check by a second person.
 
-Lean: box K3 of tamnd/singularity-lean#673, not started. The module `T3UnramifiedGenerator` of the plan of box K3 is planned for it.
+Lean: `Singularity.T3TypeFourGenerator.exists_generator_of_isSplitOver`, and in the form of the named statement `Singularity.T3TypeFourSplit.TypeFourGeneratorStatement p` (tamnd/singularity-lean#1043), `Singularity.T3TypeFourGenerator.typeFourGeneratorStatement_holds` (tamnd/singularity-lean#1063), with no named hypothesis. Steps 0 and 1 of the proof are in `Singularity.T3TypeFourTower` (tamnd/singularity-lean#1060): `exists_isSplitAt_of_mem_adjoinClosure` is Step 0, which gives the second claim, and `exists_eq_adjoinClosure_of_step` is Step 1. That module takes the claim (*) as the named statement `Singularity.T3TypeFourTower.GeneratorStepStatement p Ω`. `Singularity.T3TypeFourGenerator.generatorStepStatement_holds` (tamnd/singularity-lean#1063) proves it, by Steps 2 to 6. This is box K3, chain A, of tamnd/singularity-lean#673.
 
 The idea. The field $L$ is a tower of steps of degree $p$ over the closure of $k(z)$. In a step $K \subseteq L$ with $K$ the closure of $k(t)$, Proposition 7.13.21 gives an equation $T^p - aT + b$, and the normal form makes $b$ a generator of $K$. If $a = 1$, a root of the Artin-Schreier equation generates $L$. If $a = 0$, then $-\alpha^p$ is close to $b$. Perturbation shows that the closure of $k(\alpha^p)$ has degree $p$ under $L$, and Lemma 7.13.20 shows that $\alpha$ is not in it. So $\alpha$ generates $L$.
 
@@ -593,7 +593,7 @@ This statement is not in Lean.
 
 Status: standard, with a proof here.
 
-Lean: box K3 of tamnd/singularity-lean#673, not started. The module `T3TameClosureDescent` of the plan of box K3 is planned for the results of this subsection.
+Lean: in `Singularity.T3TameClosureDescent` (tamnd/singularity-lean#1036), box K3 of tamnd/singularity-lean#673. Part 1 is `Singularity.T3TameBaseChange.roots_mem_of_isClosed`. Part 3 is `Singularity.T3TameClosureDescent.IsKummerField.sup`. The degree claims of parts 2 and 4 are `natDegree_minpoly_dvd`, `relfinrank_closure_dvd` and `finiteDimensional_of_isKummerField`. The claims that the groups are abelian are not in Lean as separate statements.
 
 *Proof.* (1) The argument is the one in the proof of Lemma 7.4.39, part 4. The polynomial $X^N - 1$ has $N$ distinct simple roots in the algebraically closed residue field, because $p \nmid N$. The field $k$ is henselian by (F2), so they lift to $N$ distinct roots in $k$.
 
@@ -610,7 +610,7 @@ Lean: box K3 of tamnd/singularity-lean#673, not started. The module `T3TameClosu
 
 Status: standard, with a proof here.
 
-Lean: box K3 of tamnd/singularity-lean#673, not started.
+Lean: part 1 is `Singularity.T3TameClosureType.isTameClosed_closure` (tamnd/singularity-lean#1048), with the perfectness `Singularity.T3TameClosureDescent.exists_pow_eq_closure` (tamnd/singularity-lean#1036) and the value group `Singularity.T3TameClosureType.exists_mem_tameClosure_valuation_eq`. In the form of the named statement `Singularity.T3TypeFourSplit.TameClosedStatement p` it is `Singularity.T3TameClosureType.tameClosedStatement_holds`. Part 2 is `Singularity.T3TameClosureDescent.isLimit_of_isAlgebraic_closure` (tamnd/singularity-lean#1036).
 
 *Proof.* (1) The field $k_m$ is closed, and $\nu$ is not trivial on $k \subseteq k_m$. Each $M \in \mathcal{M}$ is perfect, so the union $k_t$ is perfect. The closure of a perfect subfield is perfect, by the argument in the proof of Corollary 7.13.11, part 1. So $k_m$ is a base. Next we compute the value group of $k_t$. Each $M \in \mathcal{M}$ is finite over $k$, so $\Gamma_M/\Gamma_k$ is finite by (F4), and $\Gamma_M \subseteq \mathbb{Q}\Gamma_k$. Conversely, let $\gamma \in \Gamma_k$ and let $m = p^eN \ge 1$ with $p \nmid N$. Take $a \in k$ with $\nu(a) = \gamma$. The element $b = a^{1/p^e}$ lies in $k$, because $k$ is perfect, and $\nu(b) = \gamma/p^e$. A root $\beta$ of $X^N - b$ generates the field $k(\beta) \in \mathcal{M}$, and $\nu(\beta) = \gamma/m$. So $\Gamma_{k_t} = \mathbb{Q}\Gamma_k$. The residue field of $k_t$ is the union of the residue fields of the fields $M \in \mathcal{M}$, and by Lemma 7.13.31, part 2, each of them is the residue field of $k$. The field $k_t$ is dense in $k_m$, so by (F4) the field $k_m$ has the value group $\mathbb{Q}\Gamma_k$, which is divisible, and the residue field of $k$, which is algebraically closed. So $k_m$ is tame-closed.
 
@@ -627,7 +627,7 @@ The next lemma is Temkin's first reduction. Step 1 of the proof of [Tem13, Theor
 
 Status: a claim with a written proof. Part 4 fills the step of [Tem13] described above. New in this text in this form. It had no check by a second person.
 
-Lean: box K3 of tamnd/singularity-lean#673, not started.
+Lean: part 1 is the named statement `Singularity.T3TypeFourSplit.KummerRegularStatement p`, which `Singularity.T3TameKummer.kummerRegularStatement_holds` (tamnd/singularity-lean#1050) proves, with `Singularity.T3TameClosureDescent.isClosed_sup` (tamnd/singularity-lean#1036). Part 2 is `Singularity.T3TameClosureDescent.exists_mem_sup` (tamnd/singularity-lean#1036). Part 3 is `Singularity.T3TameClosureType.isOneDimTypeFour_closure` (tamnd/singularity-lean#1048), and in the form of the named statement `TameTypeFourStatement p` it is `Singularity.T3TameClosureType.tameTypeFourStatement_holds`. Part 4 is `Singularity.T3TameClosureDescent.isSplitOver_closure` (tamnd/singularity-lean#1036).
 
 *Proof.* (1) We apply Lemma 7.4.39 with $\kappa = k$, $\mathbb{M} = K$ and $l = M$. Its hypotheses hold: $k$ is closed and perfect, $\nu$ is not trivial on $k$, and its residue field is algebraically closed. The field $K$ is closed, of type 4 over $k$ in the sense of Definition 7.4.35, part 1, by Definition 7.13.12, part 3, and $k$ is algebraically closed in $K$. By Lemma 7.13.31, part 2, $M | k$ is finite and Galois of degree prime to $p$. Part 1 of Lemma 7.4.39 gives the first two claims, and part 2 gives that $M$ is algebraically closed in $K_M$ and that $K_M$ is of type 4 over $M$. The field $M$ is a base, so $K_M$ is $M$-split by Corollary 7.13.9.
 
@@ -659,7 +659,7 @@ Then $\pi(x) \in K_M$ and $\nu(\pi(x)) \ge \nu(x)$. The map $\pi \colon K_{M'} \
 
 Status: a claim with a written proof. In [Tem13] this step is the descent from $k_m$ to a finite extension $l$ in Step 1 of the proof of Theorem 3.2.3, which uses that an affinoid domain is defined over a finite extension of the base. The averaging projection replaces this. New in this text in this form. It had no check by a second person.
 
-Lean: box K3 of tamnd/singularity-lean#673, not started.
+Lean: the degree claim of part 1 is `Singularity.T3TameClosureDescent.finiteDimensional_of_isKummerField`, and parts 2 and 3 are `proj_eq_self`, `valuation_proj_le`, `proj_mem_of_isAlgebraic` and `proj_mem_closure_insert` in `Singularity.T3TameClosureDescent` (tamnd/singularity-lean#1036), box K3 of tamnd/singularity-lean#673.
 
 *Proof.* (1) We apply Lemma 7.4.39 with $\kappa = M$, $\mathbb{M} = K_M$ and $l = M'$. Its hypotheses hold: $M$ is a base with an algebraically closed residue field by Lemma 7.13.31, part 2. The field $K_M$ is closed, of type 4 over $M$, and $M$ is algebraically closed in $K_M$, by Lemma 7.13.33, part 1. The extension $M' | M$ is finite and Galois of degree $n$ prime to $p$, by Lemma 7.13.31, part 4. Here $\mathbb{M}_l = K_MM' = KM' = K_{M'}$. Lemma 7.4.39, parts 1 and 3, gives the claims.
 
@@ -673,7 +673,7 @@ and as in part 2 this element is fixed by $\operatorname{Gal}(NM' | N)$. By the 
 
 Status: a claim with a written proof, with no quoted input. It is Step 1 of the proof of [Tem13, Theorem 3.2.3], in field form, for a base with an algebraically closed residue field. Temkin's proof descends from $k_m$ to a finite extension $l$ with a field of definition of an affinoid domain, and from $l$ to $k$ with a theorem of Ducros on tame forms of discs [Duc13, Corollaire 3.6]. Here the first descent is the averaging projection (Lemma 7.13.34), and the second descent is Theorem 7.4.41. New in this text in this form. It had no check by a second person.
 
-Lean: box K3 of tamnd/singularity-lean#673, not started, with the tame descent Theorem 7.4.41, which is box K2.
+Lean: Steps 1 to 3 are `Singularity.T3TameClosureDescent.exists_kummer_generator` (tamnd/singularity-lean#1036), with Theorem 7.13.29 as a hypothesis. `Singularity.T3TameClosureDescent.exists_generator` adds Step 4, with the Kummer case of Theorem 7.4.41 as the hypotheses `hreg` and `hdesc`. `Singularity.T3TameClosureDescent.exists_generator'` (tamnd/singularity-lean#1050) proves these two hypotheses, through `Singularity.T3TameKummer.kummerRegularStatement_holds` and `Singularity.T3TameKummer.tameKummerDescentStatement_holds`. It keeps Theorem 7.13.29 as the hypothesis `hA`, and `Singularity.T3TypeFourGenerator.typeFourGeneratorStatement_holds` (tamnd/singularity-lean#1063) proves it.
 
 The idea. Over $k_m$, Theorem A gives a generator $T'$ of $K_m$. An element $Y$ of some $K_M$ close to $T'$ is again a generator of $K_m$ (Lemma 7.4.16). The averaging projection shows that $Y$ already generates $K_M$ over $M$. Then the tame descent finds a generator of $K$ over $k$.
 
@@ -697,7 +697,7 @@ Now we drop the hypothesis that $k$ is algebraically closed in $K$. Temkin repla
 
 Status: a claim with a written proof, with no quoted input. It is the field form of [Tem13, Theorem 3.2.3] for a base with an algebraically closed residue field. A base is a deeply ramified field (see the subsection on the setting), and with this translation $K = l(T)$ in [Tem13] means that $K$ is the closure of $l(T)$. Temkin's theorem holds for each deeply ramified $k$, and this text does not prove the case of a residue field that is not algebraically closed. The proof follows Temkin's proof, with the changes of Lemmas 7.13.33 and 7.13.34 and of Step 3 below. New in this text in this form. It had no check by a second person. No outside expert has read it.
 
-Lean: `Singularity.T3QuotedInputs.TemkinTypeFourSplit` (tamnd/singularity-lean#996) states it, with a finite set $B$ of elements of $K$ that are algebraic over $k$ in place of $l = k(B)$. Its proof `temkinTypeFourSplit_holds` is box K4 of tamnd/singularity-lean#673, not started. It needs boxes K2 and K3.
+Lean: `Singularity.T3QuotedInputs.TemkinTypeFourSplit` (tamnd/singularity-lean#996) states it, with a finite set $B$ of elements of $K$ that are algebraic over $k$ in place of $l = k(B)$. Box K4 of tamnd/singularity-lean#673 (tamnd/singularity-lean#1043) proves it from five named statements by `Singularity.T3TypeFourSplit.temkinTypeFourSplit_of_parts`. `Singularity.T3TameKummer.temkinTypeFourSplit_of_generator` (tamnd/singularity-lean#1050) proves it from Theorem 7.13.29 alone. `Singularity.T3Main.temkinTypeFourSplit_holds` (tamnd/singularity-lean#1065) proves it with no named hypothesis. Section 7.14 gives the table of the five statements.
 
 The idea. The closure $L$ of $K \cap \tilde k$ is a new base, algebraically closed in $K$. Theorem B over $L$ gives a generator $T$. Then $K$ is the closure of $L(T)$, and a finite part $l$ of $K \cap \tilde k$ is enough, because the degrees $[K : \text{closure of } l(T)]$ are finite and must become stable.
 
@@ -737,7 +737,7 @@ With Theorem C, the core of [Tem13, Theorem 3.2.6] has a proof in this handbook 
 - It does not derive Proposition 7.4.15 from Theorem 7.13.36. Theorem 7.4.47 does this, and after it Section 7.4 no longer needs the quoted Theorem 7.4.13.
 - Theorem 7.13.29 covers only fields of type 4 over a tame-closed base. It is the only case of [Tem3, Theorem 6.3.1] that the assembly needs. The section does not prove the finiteness statement [Tem3, Corollary 6.3.4], and the assembly does not use it (Step 3 of the proof of Theorem 7.13.36).
 - It does not prove that the group $G$ of Lemma 7.4.39, part 4, is abelian for each tame extension. Theorem 7.4.41 quotes this fact. In the application in Theorem 7.13.35 the field $l$ is a Kummer field, and there the group is abelian by Lemma 7.13.31, part 2.
-- It does not prove Target T3 or the step by a $p$-th root (UP$_m$) for any $m \ge 3$.
+- It does not prove Target T3 or the step by a $p$-th root (UP$_m$) for any $m \ge 3$. Section 7.14 does this, with Theorem 7.13.36 as one input.
 - It does not treat mixed characteristic. Every field of this section has characteristic $p$.
 
 ### Status
@@ -748,7 +748,7 @@ With Theorem C, the core of [Tem13, Theorem 3.2.6] has a proof in this handbook 
 - Lemmas 7.13.17, 7.13.20, 7.13.22, 7.13.24, 7.13.27 and 7.13.28, Propositions 7.13.21 and 7.13.25, and Theorem 7.13.29 are known results of [Tem3], with proofs in this text. The proofs replace discs by distances and the completed tensor products of [Tem3] by the Gauss bound.
 - The proofs of this section are new in this form and had no check by a second person. We compared each step with [Tem13, Sections 3.1 and 3.2] and [Tem3, Section 6] and found no false step there. One step of the proof of [Tem13, Theorem 3.2.3] has no proof in [Tem13]: that $K_m$ is split over $k_m$. Lemma 7.13.33, part 4, proves it. Two steps of [Tem13] are only sketched: the tame step of prime degree in the proof of Proposition 3.1.7, and the existence of the tower in the same proof. The trace proof of Proposition 7.13.5 does not need them.
 - No outside expert has read this section.
-- In Lean, Lemma 7.13.1, parts 1 and 2, Lemma 7.13.3, Proposition 7.13.5, Lemma 7.13.8, parts 1 and 3, Corollary 7.13.9, Theorem 7.13.10 and Corollary 7.13.11, part 2, are proved (tamnd/singularity-lean#1004), and so is Lemma 7.13.17, part 1 (tamnd/singularity-lean#870). The definitions of Definition 7.13.12 are in box K1. The rest of Theorem A and the results of the last two subsections are box K3 of tamnd/singularity-lean#673, not started. Theorem 7.13.36 is stated as `Singularity.T3QuotedInputs.TemkinTypeFourSplit` (box K1), and its proof is box K4, not started.
+- In Lean, Lemma 7.13.1, parts 1 and 2, Lemma 7.13.3, Proposition 7.13.5, Lemma 7.13.8, parts 1 and 3, Corollary 7.13.9, Theorem 7.13.10 and Corollary 7.13.11, part 2, are proved (tamnd/singularity-lean#1004), and so is Lemma 7.13.17, part 1 (tamnd/singularity-lean#870). The definitions of Definition 7.13.12 are in box K1. Box K3 of tamnd/singularity-lean#673 proves Lemma 7.13.2, Lemma 7.13.13, Lemma 7.13.14, Corollary 7.13.15, Lemma 7.13.17, part 2, Lemmas 7.13.19 and 7.13.20, Proposition 7.13.21, Lemma 7.13.22, Lemma 7.13.24, Proposition 7.13.25, Lemmas 7.13.26 to 7.13.28, Theorem 7.13.29, Lemmas 7.13.31 to 7.13.34 and Theorem 7.13.35, in the forms that their Lean lines give (tamnd/singularity-lean#1028, tamnd/singularity-lean#1030, tamnd/singularity-lean#1031, tamnd/singularity-lean#1036, tamnd/singularity-lean#1048, tamnd/singularity-lean#1050, tamnd/singularity-lean#1059, tamnd/singularity-lean#1060, tamnd/singularity-lean#1062 and tamnd/singularity-lean#1063). Theorem 7.13.36 is stated as `Singularity.T3QuotedInputs.TemkinTypeFourSplit` (box K1). Box K4 (tamnd/singularity-lean#1043) proves it from five named statements, and `Singularity.T3Main.temkinTypeFourSplit_holds` (tamnd/singularity-lean#1065) proves it with no named hypothesis. Lemma 7.13.1, part 3, and Lemma 7.13.4 are not in Lean as separate statements. The Lean proofs were read on `main` at commit 6fe8ca8. We did not run Lean.
 
 ### Notes and references
 

@@ -428,7 +428,7 @@ This statement is not in Lean.
 
 ### What this section does not prove
 
-- It does not prove HR($F$) when $d = m + 1$. That is the open case of Theorem 7.1.3, and it needs (UP$_m$), which is open on paper for $m \ge 3$. The Lean form of (UP$_m$) is proved in Lean (tamnd/singularity-lean#1035).
+- It does not prove HR($F$) when $d = m + 1$. That is the case of Theorem 7.1.3 that needs (UP$_m$). For $m \ge 3$, (UP$_m$) and HR($F$) have a written proof in Theorem 7.14.1, a claim of this project that no outside expert has read. The Lean form of (UP$_m$) is proved in Lean (tamnd/singularity-lean#1035).
 - It does not prove Target T3, local uniformization in characteristic $p$ in dimension 4 or more, or $\mathrm{Res}(p, 4)$.
 - It does not prove Theorem 7.3.12 (Theorem 6.8.3), which gives the implication from item 1 to item 2 of Corollary 7.2.18 and HR($F$) when $d \le m$. Section 7.3 proves it.
 - It does not remove the cited input of Proposition 3.50.7 from M($F$) in Corollaries 7.2.16 and 7.2.18. Remark 7.2.17 removes it only from HR($F$).

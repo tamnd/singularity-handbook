@@ -521,7 +521,7 @@ So case (A) is not a sign of a wild field. Wildness is measured by $s$, not by t
 
 ### What this section does not prove
 
-- It does not prove (UP$_m$) or Target T3 for any $m \ge 3$. Each example decides single fields or single elements. Both statements stay open for $m \ge 3$.
+- It does not prove (UP$_m$) or Target T3 for any $m \ge 3$. Each example decides single fields or single elements. For $m \ge 3$, Theorem 7.14.1 gives both statements a written proof, a claim of this project that no outside expert has read.
 - It does not give a field in the Setting where HR fails, and it does not give an element $c$ of a rational complete field of the analytic regime that is not good. No such field and no such element is known.
 - It does not decide the pairs $(s, d)$ that Remark 7.8.7 leaves open, for example $(0, 0)$, $(0, 1)$ and $(0, 2)$ for $m = 2$.
 - It does not prove the results of Chapter 6 that it uses. They keep their status, and some of them depend on Theorem 3.47.2.
