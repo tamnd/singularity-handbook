@@ -312,7 +312,7 @@ This statement is not in Lean.
 
 *Proof.* Put $u = t'_1 \in F$ and $v = t'_2 \in N_2 = F^h$. Condition 1 is part of Definition 9.24.17, part 1. Condition 2 holds, since $F \subseteq N_2 = h(k(x, u, v))$. Condition 3, case (a), holds by Lemma 9.24.15. Condition 4: suppose $\operatorname{dist}(v, k(x, u)^{ac}) = \infty$. Then $v$ lies in the closure of $K_0(u)^{ac}$, which is $\operatorname{cl}(u)$. So $k(x, u, v) \subseteq \operatorname{cl}(u)$. The field $N_2$ is algebraic over $k(x, u, v)$ and $\operatorname{cl}(u)$ is algebraically closed, so $F \subseteq N_2 \subseteq \operatorname{cl}(u)$, against $\tau(F) = 2$. $\square$
 
-So (TERM) and (SLE$_w$) differ in one point: (SLE$_w$) asks that one coordinate of the pair lies in $F$. The next results show that this is the point where M is decided.
+So (TERM) and (SLE$_w$) differ in one point: (SLE$_w$) asks that one coordinate of the pair lies in $F$. The next results show that this is the point where M is decided. On (O2) no henselian good pair with $t'_1 \in F$ exists, because no field of (O) has an exchange pair (Proposition 9.46.1).
 
 ### Part B. The termination and the property M
 
