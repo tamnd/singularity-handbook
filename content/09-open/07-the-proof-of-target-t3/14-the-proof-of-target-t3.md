@@ -1,7 +1,7 @@
 ---
 title: The proof of Target T3
 nodes: []
-sources: [Tem13, Tem3, KK05, Kuh10, Kuh-book, Har, Mat, Eis95, Lan02, EGA4, Stacks, CP19, CJS20, Gir83]
+sources: [Tem13, KK05, Kuh10, Kuh-book, Har, Mat, Eis95, Lan02, EGA4, Stacks, CP19, CJS20, Gir83]
 status: drafted
 drafted_by: writer
 reviewed_by: []
