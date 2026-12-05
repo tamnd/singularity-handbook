@@ -319,7 +319,7 @@ This statement is not in Lean.
 - Whether kind (K2) is empty (Question 9.77.12). Question 9.74.6, the descent on kind (K2), has a negative answer at each instance (Corollary 9.77.3), and instances exist exactly when kind (K2) is not empty.
 - Case (b) of Theorem 9.74.8: whether a pair of kind (K3) can have a presentation whose field lies outside (O) (Remark 9.74.9).
 - Whether any of the kinds (K2), (K3) and (K4) is non-empty (Proposition 9.74.12).
-- (SEP)$_{\tau=1}$ and (TERM)$_{(\mathrm O),\tau=1}$. (SEP) is the separable statement on cell 2 of Definition 9.24.17, part 5. (TERM)$_{\tau=1}$ is false (Corollary 9.79.5).
+- (SEP)$_{\tau=1}$ and (TERM)$_{(\mathrm O),\tau=1}$. (SEP) is the separable statement on cell 2 of Definition 9.24.17, part 5. (TERM)$_{\tau=1}$ is false (Corollary 9.79.5). Corollary 9.76.6, parts 3 and 4, reduces (SEP)$_{\tau=1}$ and (TERM)$_{(\mathrm O),\tau=1}$ to Question 9.59.26 and to (S1) of Section 9.76 on the corresponding data.
 - (N1) and (N2), which carry kinds (K1) and (K4b).
 
 ### Exercises

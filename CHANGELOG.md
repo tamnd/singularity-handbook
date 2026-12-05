@@ -4,6 +4,14 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Chapter 9 (The proof of Target T5): Section 9.76 ((SEP) on cell 2: separable towers over a maximal first level). Theorem 9.76.3 extends the criterion of Theorem 9.59.22 to every finite, separable, immediate extension of $N_2$ over one first coordinate with (FD) and (i). Corollary 9.76.4 treats the data whose first level is separable-algebraically maximal, Example 9.76.5 the sharp data of a generalized Hahn datum, and Corollary 9.76.6 reduces (SEP), (TERM)$_{\tau=2}$ and (TERM)$_{(\mathrm O),\tau=1}$ to Question 9.59.26 and the statement (S1). Proposition 9.76.2 says where (SEP) is needed, Lemma 9.76.7 proves Proposition 9.25.6 without its splitting hypothesis, and Question 9.76.10 asks for (S1) on cell 2.
+
+### Changed
+
+- Volume 9, Chapter 9 (The proof of Target T5): pointers to Section 9.76. Remark 9.24.35 and the closing text of Section 9.24 name Remark 9.76.1, Theorem 9.76.3 and Corollaries 9.76.4 and 9.76.6. Remark 9.59.11 and Example 9.59.29, part 1, now say "the (SEP) of Section 9.33", and Remark 9.59.15, Theorem 9.59.22 and Question 9.59.26 point to Section 9.76. Pointers also in the Status of Proposition 9.25.6, Corollary 9.41.5 and Example 9.48.11, in Remark 9.48.14, after Theorem 9.51.5, and in Section 9.74, What stays open.
+
 ## [0.14.14] - 2026-12-06
 
 ### Added

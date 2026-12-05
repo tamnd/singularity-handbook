@@ -240,7 +240,7 @@ This statement is not in Lean.
 2. The one-class bases of Section 9.44 give no first level of this kind: $h(B)$ is not separable-algebraically maximal there (Corollary 9.44.3).
 3. Let $F$ lie in (O2) with $\lambda_1 \in \Gamma$. Then $F$ lies in cell 4, so $N_1$ is not algebraically maximal, by the remark after Proposition 9.48.8. By Corollary 9.48.10 with $(s_1, s_2) = (t_1, t_2)$, the canonical series of $t_1/m_1$ with $\nu(m_1) = \lambda_1$ fails one of (H1'), (H2) and (SEP) of Section 9.33. More generally, a pair of generators as in Corollary 9.48.10 would be a henselian good pair, and no field of (O2) has a henselian good pair (Corollary 9.60.7, part 3). In fact, on (O2) no pair of generators has an algebraically maximal first level, or, relative to Lemma 2.6.11, a separable-algebraically maximal one: such a pair would be a henselian good pair by Proposition 9.48.8, and Corollary 9.60.7, part 3, excludes it. So on (O2) no pair of generators satisfies the hypotheses of Proposition 9.48.8, of Proposition 9.48.9, or of Corollary 9.48.10. Corollary 9.63.10 shows more: such a first coordinate lies in no pair of generators at all. Every field of (O2) is of generalized Hahn type up to a valued isomorphism (Theorem 9.37.7, part 1), and Corollary 9.41.5, part 5, excludes from (O2) the generalized Hahn data whose series satisfies these three conditions. The two arguments agree.
 
-Status: a result of this project from the H8 research notes, checked by the referee report on them, with the citation of Corollary 9.44.3 in part 2 that the report asks for.
+Status: a result of this project from the H8 research notes, checked by the referee report on them, with the citation of Corollary 9.44.3 in part 2 that the report asks for. Example 9.76.5 treats the finite, separable, immediate extensions of $N_2$ for the data of part 1.
 
 This statement is not in Lean.
 
@@ -275,7 +275,7 @@ This statement is not in Lean.
 
 **Remark 9.48.14 (two statements named (SEP)).** The name (SEP) has two meanings in this chapter.
 
-- (SEP) of Definition 9.24.17, part 5, is the separable statement on cell 2 of Target T5-HR. It is open. Proposition 9.24.34, part 3, and Remark 9.48.13 use it.
+- (SEP) of Definition 9.24.17, part 5, is the separable statement on cell 2 of Target T5-HR. It is open. Proposition 9.24.34, part 3, and Remark 9.48.13 use it. Section 9.76 reduces it to Question 9.59.26 and the statement (S1) of that section.
 - (SEP) of the Setting of Section 9.33 is a condition on the additive relations of the exponent sequence $(\delta_n)$. Lemma 9.33.5 proves it for the Pisot and Salem units. Theorem 9.33.18, Corollary 9.41.5, part 3, Theorem 9.44.16 and Corollary 9.48.10 use it.
 
 The two meet in this section: Corollary 9.48.10 uses the second to approach (TERM), which Proposition 9.24.34, part 3, pairs with the first. We do not rename either, since many sections use both names. Where the meaning is not clear from the context, we write "(SEP) of Definition 9.24.17" or "(SEP) of Section 9.33". The name (TERM) has the same problem: Definition 9.5.51, part 5, has a statement (TERM) on the exchanges of Section 9.5, which Remark 9.5.60, part 3, discusses, and it is not the (TERM) of Definition 9.24.17.

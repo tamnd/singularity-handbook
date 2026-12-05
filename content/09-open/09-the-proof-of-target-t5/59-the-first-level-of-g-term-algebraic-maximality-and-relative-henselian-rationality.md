@@ -206,7 +206,7 @@ Proposition 9.59.10 is the implication behind Corollary 9.48.3, part 3, in contr
 **Remark 9.59.11 (first levels that are not maximal, and first levels that are).** In the data of Theorem 9.28.23, the element $t_2$ is a t-element over $N_1$ (Lemma 9.28.22). So $(t_1, t_2)$ is a henselian good pair for $N_2$, and the data lie in cell 2. By Lemma 9.28.14, the class $[t_1]_{N_1}$ is a defect class. So $N_1(\theta_1)$ with $\wp(\theta_1) = t_1$ is an immediate separable extension of $N_1$ of degree $p$, and $N_1$ is not separable-algebraically maximal. Hence (TERM) can hold through a pair that G-TERM' does not see. The example lies in cell 2, so it says nothing directly about cell 4. Other known data behave in the same way.
 
 - The one-class bases are not separable-algebraically maximal (Corollary 9.44.3). Their first coordinates fail (i).
-- The Hahn bases with (H1'), (H2) and (SEP) are algebraically maximal (Corollary 9.41.5, part 3). For their generalized Hahn data, $F^\flat$ lies in cell 3, and neither $F^\flat$ nor $F^\sharp$ lies in (O2) (Corollary 9.41.5, part 5). Example 9.48.11, part 1, shows that the pair $(Y, z)$ of E5 is a henselian good pair, so (i) and (ii) hold for it.
+- The Hahn bases with (H1'), (H2) and the (SEP) of Section 9.33 are algebraically maximal (Corollary 9.41.5, part 3). For their generalized Hahn data, $F^\flat$ lies in cell 3, and neither $F^\flat$ nor $F^\sharp$ lies in (O2) (Corollary 9.41.5, part 5). Example 9.48.11, part 1, shows that the pair $(Y, z)$ of E5 is a henselian good pair, so (i) and (ii) hold for it.
 
 So on the known data, (i) holds only where cell 4 does not occur.
 
@@ -274,7 +274,7 @@ Let $t$ be such an element. If $t$ were algebraic over $N'$, then $t \in N'$ by 
 
 (4) Let (ii) hold, with $N_2 = h(N'(s))$. Put $F_1 = F'(s)$. Then $F_1 \subseteq h(N'(s))$ with $s \in F_1$ transcendental over $N'$, so $F_1/N'$ is henselian rational. Conversely, let $F_1$ be henselian rational over $N'$, with $F_1 \subseteq h(N'(s))$ for some $s \in F_1$. Then $N_2 = h(F_1) \subseteq h(N'(s)) \subseteq N_2$, so (ii) holds. If HR$_{\mathrm{sep}}(N')$ holds, then $F'$ itself is henselian rational over $N'$ by part 2, and (ii) follows. $\square$
 
-**Remark 9.59.15 (condition (ii) fixes the first level).** The status of Question 9.48.12 compares (ii) with the cell 2 case of (SEP) of Definition 9.24.17 for the data $(x, s_1, \cdot)$. Proposition 9.59.14 makes the comparison precise. The extension $N_2/N''$ is finite, separable and immediate, and $N_2$ already has the henselian generation $N_2 = h(k(x, t_1, t_2))$ by a pair. So the content of (ii) is not the existence of some generating pair. It is the existence of a generating pair whose first member is the given $s_1$. In short, (ii) is a form of (SEP) with the first level fixed, and (SEP) does not imply it.
+**Remark 9.59.15 (condition (ii) fixes the first level).** The status of Question 9.48.12 compares (ii) with the cell 2 case of (SEP) of Definition 9.24.17 for the data $(x, s_1, \cdot)$. Proposition 9.59.14 makes the comparison precise. The extension $N_2/N''$ is finite, separable and immediate, and $N_2$ already has the henselian generation $N_2 = h(k(x, t_1, t_2))$ by a pair. So the content of (ii) is not the existence of some generating pair. It is the existence of a generating pair whose first member is the given $s_1$. In short, (ii) is a form of (SEP) with the first level fixed, and (SEP) does not imply it. Theorem 9.76.3 gives the same criterion for every finite, separable, immediate extension of $N_2$.
 
 Status: a remark of this project from the G-TERM research notes, checked by the referee report on them.
 
@@ -407,7 +407,7 @@ of defect steps $L_{i + 1} = L_i(\theta_i)$ with $\wp(\theta_i) = g_i \in L_i$. 
 
    Then (ii) holds for $s_1$: $N_2 = h(k(x, s_1, s))$ for some $s \in N_2$.
 
-Status: a result of this project from the G-TERM research notes, checked by the referee report on them, with the repairs R2, R3, R4 and R13 of the report. Part 2 is a conditional result. It is relative to Theorem 2.6.8 [ER2] and to Proposition 9.59.20. The hypothesis (AM-tame) always holds (Theorem 9.70.3). The hypothesis (DEG-p) is open (Question 9.59.26 and Section 9.70). On (O2) its conclusion is false, so (DEG-p) fails there (Corollaries 9.59.23 and 9.70.13).
+Status: a result of this project from the G-TERM research notes, checked by the referee report on them, with the repairs R2, R3, R4 and R13 of the report. Part 2 is a conditional result. It is relative to Theorem 2.6.8 [ER2] and to Proposition 9.59.20. The hypothesis (AM-tame) always holds (Theorem 9.70.3). The hypothesis (DEG-p) is open (Question 9.59.26 and Section 9.70). On (O2) its conclusion is false, so (DEG-p) fails there (Corollaries 9.59.23 and 9.70.13). Theorem 9.76.3 extends part 2 to every finite, separable, immediate $L \supseteq N_2$.
 
 This statement is not in Lean.
 
@@ -456,7 +456,7 @@ This statement is not in Lean.
 
 **Question 9.59.26 ((DEG-p$\forall$)).** Let $B = h(k(y, z))$ be algebraically maximal, let $(B, L, W)$ be a frame over $k(y)$, and let $\wp(\theta) = g$ be a defect step over $L$. Does $[g]_L$ have a representative $a_0 + a_1W' + uW'^p$ with $a_0, a_1, u \in B$ and a $B$-point, in some frame $(B, L, W')$?
 
-Status: open. A question of this project from the referee report on the G-TERM research notes, which states it in its repair R4. A positive answer gives (DEG-p) of Theorem 9.59.22 for every tower whose base is algebraically maximal. It is equivalent to (PART$\forall$) (Proposition 9.70.9). For each class it is equivalent to positive answers to Questions 9.70.11 and 9.70.12. With Corollary 9.70.4, a positive answer gives (DEG-p) for every tower of Theorem 9.59.22.
+Status: open. A question of this project from the referee report on the G-TERM research notes, which states it in its repair R4. A positive answer gives (DEG-p) of Theorem 9.59.22 for every tower whose base is algebraically maximal. It is equivalent to (PART$\forall$) (Proposition 9.70.9). For each class it is equivalent to positive answers to Questions 9.70.11 and 9.70.12. With Corollary 9.70.4, a positive answer gives (DEG-p) for every tower of Theorem 9.59.22. Where (S1) of Section 9.76 holds, a positive answer gives (SEP) (Corollary 9.76.6).
 
 This statement is not in Lean.
 
@@ -476,7 +476,7 @@ This statement is not in Lean.
 
 **Example 9.59.29 (the results on the worked examples).**
 
-1. The Hahn bases with (H1'), (H2) and (SEP), such as the series E5 of Example 9.33.38. The field $h(K_0(Y))$ is algebraically maximal (Corollary 9.41.5, part 3), and $(Y, z)$ is a henselian good pair, so (ii) holds for $Y$ (Example 9.48.11, part 1). Here $\operatorname{dist}(Y, K_0) = 0$ (Theorem 9.37.2, part 3), so Corollary 9.59.5 applies, and it agrees. The field $F^\flat$ lies in cell 3, and neither $F^\flat$ nor $F^\sharp$ lies in (O2) (Corollary 9.41.5, part 5). This agrees with Proposition 9.59.8: a generating pair of a field of cell 4 cannot have an algebraically maximal first level.
+1. The Hahn bases with (H1'), (H2) and the (SEP) of Section 9.33, such as the series E5 of Example 9.33.38. The field $h(K_0(Y))$ is algebraically maximal (Corollary 9.41.5, part 3), and $(Y, z)$ is a henselian good pair, so (ii) holds for $Y$ (Example 9.48.11, part 1). Here $\operatorname{dist}(Y, K_0) = 0$ (Theorem 9.37.2, part 3), so Corollary 9.59.5 applies, and it agrees. The field $F^\flat$ lies in cell 3, and neither $F^\flat$ nor $F^\sharp$ lies in (O2) (Corollary 9.41.5, part 5). This agrees with Proposition 9.59.8: a generating pair of a field of cell 4 cannot have an algebraically maximal first level.
 2. The one-class bases. The base is not separable-algebraically maximal (Corollary 9.44.3), so the coordinate $Y$ fails (i).
 3. Setting H and Example 9.6.19. The first level $N_1 = h(k(x, B))$ with $B \in H^p$ fails (i) by Proposition 9.59.10. The field $L = h(k(x, \theta, t_2))$ of Example 9.6.19, part 3, has the first coordinate $\theta$. Whether $E_\theta$ is separable-algebraically maximal is open.
 4. Theorem 9.28.23. The first level $N_1$ fails (i) (Remark 9.59.11). In the frame $(N_1, N_2, t_2)$ the step $g = t_1 + \kappa_0t_2^p$ has the representative $a_0 + uW^p$ with $a_0 = t_1$, $a_1 = 0$, $u = \kappa_0$ and $W = t_2$. This representative has no $N_1$-point. Indeed, let $b, c \in N_1$ with $\wp(c) = t_1 + \kappa_0b^p$. Then $b \ne 0$, because $t_1 \notin \wp(N_1)$ (Lemma 9.28.14). So $\nu(t_1 - \wp(c)) = \nu(\kappa_0) + p\nu(b)$, which lies in $\nu(\kappa_0) + p\Gamma$. But $\nu(\kappa_0) \notin p\Gamma$, and the proof of Theorem 9.28.23, part 1, shows that $t_1 - \wp(c)$ has a value in $p\Gamma$ for each $c \in N_1$. Over an algebraically maximal base a class never meets the base (Proposition 9.59.17), so this mechanism is not available there.

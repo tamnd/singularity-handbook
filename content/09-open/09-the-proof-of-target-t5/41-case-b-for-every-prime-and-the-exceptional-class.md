@@ -189,7 +189,7 @@ Four remarks on the proof. First, for $l = 1$ we have $\mathrm{Rem} = 0$ and $b_
 4. Under the hypotheses of part 3, regime (A) for $B$ is empty, for every $p$.
 5. Under the hypotheses of part 3, every generalized Hahn datum $(Y, z)$ with this $Y$, with any $\tau$, has M($F^\flat$) and M($F^\sharp$), $F^\flat$ lies in cell 3, and neither $F^\flat$ nor $F^\sharp$ lies in (O2). Every datum of Hahn type with this $Y$ lies in cell 3 with the good pair $(t_2, t_1)$ and has M. This is Corollary 9.33.54 for every $p$, with (H1') in place of (H0).
 
-Status: a result of this project from the research notes of round 30, checked by the referee report on them, after a wording repair, which we apply: part 2 replaces the hypothesis (T) of Proposition 9.33.32 by (H0) and (H2). It does not strengthen that proposition, which needs neither (H0) nor (H2), and Proposition 9.33.32 stays as it is.
+Status: a result of this project from the research notes of round 30, checked by the referee report on them, after a wording repair, which we apply: part 2 replaces the hypothesis (T) of Proposition 9.33.32 by (H0) and (H2). It does not strengthen that proposition, which needs neither (H0) nor (H2), and Proposition 9.33.32 stays as it is. Example 9.76.5 uses part 3 for the sharp data of a generalized Hahn datum, where it reduces (SEP) of Definition 9.24.17 to (DEG-p).
 
 This statement is not in Lean.
 
