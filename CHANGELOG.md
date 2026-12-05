@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Chapter 11 (The proof of Target T7): Section 11.38 (The derivation of the step and the leading line), on Problem 11.35.11. The derivation of $E'$ over $E$ on a regular local ring $S$ of $E'$ and its Taylor projection show that $S \cap E$ is regular when $S$ has parameters with all but one in $E$, and a generator of type T exists if and only if such parameters have spreading values (Theorem 11.38.4, Corollary 11.38.5). The full log Jacobian ideal is stable under a monomial chart (Lemma 11.38.6). A step is unobstructed if and only if some expansion of an element of $E^p(a)$ has a nondegenerate leading line (Theorem 11.38.8, Corollary 11.38.9). A Newton process for polynomial generators, a worked example with $m = 2$, six exercises with solutions, and the open Problem 11.38.13 on the termination of the process.
+
 ## [0.14.10] - 2026-12-05
 
 ### Added
