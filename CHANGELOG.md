@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Changed
+
+- Volume 9, Sections 7.1, 7.9, 7.14 and 13.9 and the introduction of Chapter 7: fixes after a referee report on Section 7.14. The status of Theorem 7.14.1 now says that part 2 has its written proof on paper through Corollary 7.1.5 and Theorem 5.1.1, and that the first proof needs Proposition 7.12.27, in Lean or under H3 and H6. Step 3, item 6, and the table of inputs say why the descent uses no result of [Kuh10], [Nar21] or [NN]. Step 4 and the table name all inputs of Theorem 7.5.36 from HR to M (Corollary 7.5.23, Theorem 7.5.30 and Lemma 7.5.5). The notation $F_n$ is defined, Step 3, item 7, cites only the first claim of Proposition 7.4.30, part 2, and Remark 7.14.2 names the inputs of part 2 for $m = 2$. The text on the Lean documentation follows tamnd/singularity-lean#1067. The project labels of the plans move to the notes, which now give full references for [Tem3], [Nar21], [NN], [Kap42] and Bourbaki. The status of Corollary 7.1.5 and of Theorem 13.9.8 now names Corollary 7.4.48 with Theorem 7.13.36 as a route with no quoted input, and (UP$_3$) stays open on paper under the policy of Theorem 13.9.7.
+
 ## [0.14.0] - 2026-12-05
 
 ### Added
