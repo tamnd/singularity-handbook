@@ -177,7 +177,7 @@ Each step has the ramification index $p$. Section 11.3 calls such a step case R 
 
 ### Status
 
-- Definitions 11.1.1 to 11.1.4 are definitions. Definition 11.1.1 is the structure `Singularity.IsInT7Class` in Lean (tamnd/singularity-lean#827). Definitions 11.1.2 and 11.1.3 are in Lean as propositions that are stated and not proved, and so are their forms in the five cells of Definition 11.1.4 (#831, #838, #844). Lean proves Definition 11.1.2 for $n = 1$ (#851), and it proves both statements in the cells 2 and 3 (Section 11.7). The tame part and the wild part of the cell 4 are not in Lean.
+- Definitions 11.1.1 to 11.1.4 are definitions. Definition 11.1.1 is the structure `Singularity.IsInT7Class` in Lean (tamnd/singularity-lean#827). Definitions 11.1.2 and 11.1.3 are in Lean as propositions that are stated and not proved, and so are their forms in the five cells of Definition 11.1.4 (#831, #838, #844). Lean proves Definition 11.1.2 for $n = 1$ (#851), and it proves both statements in the cells 2 and 3 (Section 11.7) and in the cell 4 (#1094, Section 11.10). The tame part and the wild part of the cell 4 are not in Lean.
 - Theorem 11.1.5 is a theorem of the literature that we cite.
 - Proposition 11.1.6 and Lemma 11.1.7 are proved in full. They are the proof of Volume 5, Theorem 4.3.2, written again. The Lean proof of Volume 5, Theorem 4.3.2, contains them in a general form. Proposition 11.1.6 is in Lean for the pairs of the class, with the theorem of Temkin as a hypothesis (#838).
 - Theorem 11.1.8 is proved here from Theorem 11.1.5 and Section 11.2. It is a result of this project in this form. Part 1 for the whole class and part 2 for one pair are in Lean (#838, #831, #844). Part 1 for one cell alone and part 3 are not.

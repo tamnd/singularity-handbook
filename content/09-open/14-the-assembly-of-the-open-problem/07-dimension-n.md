@@ -26,7 +26,7 @@ So $\mathrm{K2}_4$ is (K2) of Section 14.1 (Conjecture 14.4.3), and $\mathrm{K3}
 
 Status: definitions. $\mathrm{K2}_m(p)$ and $\mathrm{K3}_m(p)$ are open for each $m \ge 4$ and each prime $p$. For $m \le 3$ they hold, because $\mathrm{LU}(p, m)$ holds (Proposition 14.3.5).
 
-Lean: $\mathrm{K2}_m(p)$ is `Singularity.LocalUniformizationDefectOneNotFinitelyGenerated p (m - 1)`, and $\mathrm{K3}_m(p)$ is the family `Singularity.LocalUniformizationNotCompleteCell p r (m - r)` for $1 \le r \le m - 2$. These are definitions on main, the statements only.
+Lean: $\mathrm{K2}_m(p)$ is `Singularity.LocalUniformizationDefectOneNotFinitelyGenerated p (m - 1)`, and $\mathrm{K3}_m(p)$ is the family `Singularity.LocalUniformizationNotCompleteCell p r (m - r)` for $1 \le r \le m - 2$. These are definitions on main. Lean proves $\mathrm{K2}_m(p)$ for each prime $p$ and each $m$ (`Singularity.T3KernelTwo.localUniformizationDefectOneNotFinitelyGenerated_holds`, tamnd/singularity-lean#1094), and it stays open on paper. The family $\mathrm{K3}_m(p)$ is the statement only.
 
 **Lemma 14.7.2 (the kernels are parts of the cells).** Let $p$ be a prime, let $m \ge 2$, and let $k$ be an algebraically closed field of characteristic $p$. A valuation of $\mathrm{K2}_m(k)$ lies in the cell $(m - 1, 1)$. A valuation of $\mathrm{K3}_m(k)$ with rational rank $r$ lies in the cell $(r, m - r)$, and $m - r \ge 2$. Conversely, if $\mathrm{LU}^{\mathrm{ac}}_{\mathrm{cell}}(p, r, m - r)$ holds for each $1 \le r \le m - 1$, then $\mathrm{K2}_m(p)$ and $\mathrm{K3}_m(p)$ hold.
 
