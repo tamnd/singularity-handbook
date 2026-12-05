@@ -343,7 +343,7 @@ We list exactly what this section leaves open in case (R) for $b \le 7$ and $p \
 - For $b \le 6$ and $p \ge 11$: everything after the forced data of Proposition 12.24.11.
 - Product sequences with a split end as in Lemma 12.16.69 (Remark (1) after Corollary 12.24.5).
 
-*Remark (a route for $p = 7$ that is not by product centers).* For $p = 7$ a research note of this project proposes a different route, which is still under study. It applies Kollár's principalization of monomial ideals, in the form of star subdivisions of fans, twice. The first stage principalizes the monomial ideal $(x^a y^b, z^7, w^4, y^6, x w^5)$ on $\mathbb{A}^4$. The second stage works on the open set where $w^2 / y^3$ is a unit, in a second toric structure with coordinates $u$, $\beta$ and $t$, and principalizes $(x^a u^{2b}, u^{12} \beta^2, u^{14} t^7, x u^{15})$ there. The note claims that this gives the strong form of K1 for all $a, b \ge 1$ at $p = 7$. The claim has not been refereed, and we do not state it as a theorem. Its centers are orbit closures in the coordinates $(x, y, w, z)$ and involve $x$, so they are not products. This is consistent with Theorem 12.24.3, whose proof for $b \le 6$ does not use $\Delta$. Whether a similar route works for $p \ge 11$ is not known.
+*Remark (a route for $p = 7$ that is not by product centers).* For $p = 7$ a research note of this project proposes a different route. It applies Kollár's principalization of monomial ideals, in the form of star subdivisions of fans, twice. The first stage principalizes the monomial ideal $(x^a y^b, z^7, w^4, y^6, x w^5)$ on $\mathbb{A}^4$. The second stage works on the open set where $w^2 / y^3$ is a unit, in a second toric structure with coordinates $u$, $\beta$ and $t$, and principalizes $(x^a u^{2b}, u^{12} \beta^2, u^{14} t^7, x u^{15})$ there. The note claims that this gives the strong form of K1 for all $a, b \ge 1$ at $p = 7$. Section 12.25 proves this, for every prime $p \ge 7$ (Theorem 12.25.18 and Corollary 12.25.19), after two referees checked it. Its centers are orbit closures in the coordinates $(x, y, w, z)$ and involve $x$, so they are not products. This is consistent with Theorem 12.24.3, whose proof for $b \le 6$ does not use $\Delta$. The same route works for $p \ge 11$, so K1 holds in the strong form for $b \le 7$ and every $p \ge 7$, by centers that are not products (Corollary 12.25.20).
 
 ### Exercises
 
@@ -364,7 +364,7 @@ We list exactly what this section leaves open in case (R) for $b \le 7$ and $p \
 - It does not exclude product sequences with a split end (Lemma 12.16.69), or sequences in which some center is not a product.
 - The statements of Proposition 12.24.10 are about the models. Their transfer to $U_N$ is part of the gluing.
 - It gives no result for $p \ge 17$ beyond Theorem 12.24.3, Corollary 12.24.5, Proposition 12.24.6, Proposition 12.24.9 and Proposition 12.24.11.
-- It does not state the route of the remark on $p = 7$ as a theorem.
+- It does not prove the route of the remark on $p = 7$. Section 12.25 proves it, for every $p \ge 7$.
 - Nothing in this section is in Lean.
 
 ### Status
@@ -379,7 +379,7 @@ We list exactly what this section leaves open in case (R) for $b \le 7$ and $p \
 The hand parts of this section use only the charts of blowups, the graph lemma 12.16.49 and the bookkeeping of Lemma 12.16.68. The toric language follows [Ful93]. The impossibility results for product centers, the local models and the local sequences are results of this project, not in a journal, and they were checked by the referee of the research note.
 
 - [Ful93] W. Fulton, Introduction to toric varieties, Annals of Mathematics Studies 131, Princeton University Press (1993). Used: fans, star subdivisions, orbits and the charts of regular cones, in Lemma 12.24.8 and Propositions 12.24.9 and 12.24.10.
-- [Kol07] J. Kollár, Lectures on Resolution of Singularities, Ann. of Math. Stud. 166 (2007), arXiv:math/0508332. Used: the principalization of ideals, in the remark on $p = 7$ only.
+- [Kol07] J. Kollár, Lectures on Resolution of Singularities, Ann. of Math. Stud. 166 (2007), arXiv:math/0508332. Used: the principalization of ideals, in the remark on $p = 7$ only. Section 12.25 uses it in the proofs.
 - [Mat] H. Matsumura, Commutative ring theory. Used: Theorem 23.7 (regularity under flat local homomorphisms), for the étale models of Lemma 12.24.8.
 - [Stacks] The Stacks project. Used: Tag 0805 (blowups commute with flat base change), in the conventions.
 
