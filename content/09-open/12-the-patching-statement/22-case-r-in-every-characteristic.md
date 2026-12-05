@@ -10,9 +10,9 @@ reviewed_by: []
 
 Section 12.16 studies the test case (R). Let $k$ be a field of characteristic $p \ge 7$, and let $F = z^p + (w^2 - y^3)^2 + x w^5$ on $\mathbb{A}^4_k$, with $H = V(F)$. The question is whether K1 holds for the ideal $I = (F, x^a y^b)$. Example 12.16.31 reduces it to a resolution problem for $H$ over the $x$-axis. Theorem 12.16.50 reduces that problem to a sequence of blowups of the 3-fold $V = \mathbb{A}^3_k$, with coordinates $y, w, z$, that ends with a pencil condition. Proposition 12.16.51 gives such a sequence for $p = 7$ and for $p = 11$, and so the strong form of K1 for $a \ge 1$ and $b \ge 8$. For $p \ge 13$ the question stayed open there. This section takes up all primes.
 
-The section has four steps. First, we compute the value of $H$ at the center of each blowup, and we prove that the ratio $v_c(H)/v_c(y)$ is at most $\tfrac{15}{2}$ unless the center has high contact with one curve (Lemma 12.22.3 and Theorem 12.22.4). So one sequence with the pencil condition at the end gives K1 for all $b \ge 8$ (Corollary 12.22.5). Second, we prove by hand, for every $p \ge 11$, that a fixed list of blowups, the same for all $p$, finishes the problem at every point over the origin except near one point $P_W$ (Lemmas 12.22.6 to 12.22.8 and Corollary 12.22.9). Third, we study the toric part of the problem near $P_W$ (Lemma 12.22.10), and we find a corner chart in which the problem for $p$ comes back with $p - 12$ in place of $p$ (Lemma 12.22.11). With a computer search and two independent certificates we then get K1 for $p = 13, 17, 19, 23, 29, 31$ (Proposition 12.22.12). Fourth, we define one sequence $S(p)$ for every prime $p \ge 13$: it repeats a fixed toric plan at the levels $p, p - 12, p - 24, \ldots$, and then it resolves the cusp curves by a local rule. We prove that $S(p)$ is finishing for every prime $p \ge 37$ with $p \equiv 1, 7, 8, 11, 13 \pmod{15}$ and for $p = 13, 23, 31$ (Theorem 12.22.29). For $p \equiv 2, 4, 14 \pmod{15}$ it meets three local models that it does not finish.
+The section has five steps. First, we compute the value of $H$ at the center of each blowup, and we prove that the ratio $v_c(H)/v_c(y)$ is at most $\tfrac{15}{2}$ unless the center has high contact with one curve (Lemma 12.22.3 and Theorem 12.22.4). So one sequence with the pencil condition at the end gives K1 for all $b \ge 8$ (Corollary 12.22.5). Second, we prove by hand, for every $p \ge 11$, that a fixed list of blowups, the same for all $p$, finishes the problem at every point over the origin except near one point $P_W$ (Lemmas 12.22.6 to 12.22.8 and Corollary 12.22.9). Third, we study the toric part of the problem near $P_W$ (Lemma 12.22.10), and we find a corner chart in which the problem for $p$ comes back with $p - 12$ in place of $p$ (Lemma 12.22.11). With a computer search and two independent certificates we then get K1 for $p = 13, 17, 19, 23, 29, 31$ (Proposition 12.22.12). Fourth, we define one sequence $S(p)$ for every prime $p \ge 13$: it repeats a fixed toric plan at the levels $p, p - 12, p - 24, \ldots$, and then it resolves the cusp curves by a local rule. We prove that $S(p)$ is finishing for every prime $p \ge 37$ with $p \equiv 1, 7, 8, 11, 13 \pmod{15}$ and for $p = 13, 23, 31$ (Theorem 12.22.29). For $p \equiv 2, 4, 14 \pmod{15}$ it meets three local models that it does not finish. Fifth, we finish these three models, and one more model that occurs only for $p = 17$, by explicit lists of toric blowups (Theorem 12.22.33). The sequence $S'(p)$ with these post-fixes is finishing for every prime $p \ge 13$ (Theorem 12.22.35). With Proposition 12.16.51 for $p = 7$ and $11$, this proves the main result: K1 holds in the strong form for $(F, x^a y^b)$ with $a \ge 1$ and $b \ge 8$ for every prime $p \ge 7$ (Theorem 12.22.36).
 
-We say which parts are proved by hand and which parts use a computer. Lemmas 12.22.2 to 12.22.11 and Corollaries 12.22.5 and 12.22.9 are proved by hand. Proposition 12.22.12 is computer-assisted: its sequences were found by a program and checked by an exact chart computation, and the reproducibility section at the end lists the programs. For the uniform sequence, Lemmas 12.22.15, 12.22.17 to 12.22.23, 12.22.25 and 12.22.28 are proved by hand. Lemma 12.22.16 and Propositions 12.22.24, 12.22.26 and 12.22.27 reduce to exact finite checks by a computer, so Theorem 12.22.29 is computer-assisted. An independent program replays $S(p)$ on a full chart cover for $p = 13, 23, 37, 41, 43, 97$.
+We say which parts are proved by hand and which parts use a computer. Lemmas 12.22.2 to 12.22.11 and Corollaries 12.22.5 and 12.22.9 are proved by hand. Proposition 12.22.12 is computer-assisted: its sequences were found by a program and checked by an exact chart computation, and the appendix at the end lists the programs. For the uniform sequence, Lemmas 12.22.15, 12.22.17 to 12.22.23, 12.22.25 and 12.22.28 are proved by hand. Lemma 12.22.16 and Propositions 12.22.24, 12.22.26 and 12.22.27 reduce to exact finite checks by a computer, so Theorem 12.22.29 is computer-assisted. An independent program replays $S(p)$ on a full chart cover for $p = 13, 23, 37, 41, 43, 97$. Lemmas 12.22.30 and 12.22.31 are proved by hand. Theorem 12.22.33 rests on an exact integer certificate for 110 charts and a hand argument for the unit $\lambda$, and Theorems 12.22.35 and 12.22.36 are computer-assisted. A third program replays $S'(p)$ for $p = 13, 17, 19, 23, 29, 31, 37, 47, 59, 79, 89, 107$. The appendix at the end of the section lists every program and the claim it supports.
 
 ### Conventions
 
@@ -277,7 +277,7 @@ Status: proved here.
 
 *Proof.* The stellar subdivisions at $\{e_y, e_w, e_z\}$, at $\{(1,1,1), e_w\}$, at $\{(1,2,1), e_y\}$ and at $\{(2,2,1), e_w\}$ give the rays $(1,1,1)$, $(1,2,1)$, $(2,2,1)$ and $(2,3,1)$. The last subdivision splits the cone $\{e_y, e_w, (2,2,1)\}$ and produces the cone $\{e_y, e_w, (2,3,1)\}$. The cone $\{(1,1,1), (1,2,1)\}$ of $\ell_2$ is not a face of it. In the chart, $f_0 = Z^p + Z^{12} (W'^2 - Y'^3)^2$ and $w^5 = Z^{15} W'^5$, and $\operatorname{vf}(p, (2,3,1)) = \min(p, 12) = 12$ for $p \ge 13$. Lemma 12.22.10, part 1, gives $A$ and $B$. The centers lie in $V(A, B)$ and over 0. By Lemma 12.22.10, part 1, their orders are $(4, 5)$, $(2, 6)$, $(2, 4)$ and $(\min(p, 12) - 8, 2 + 5) = (4, 7)$, so $m = 4, 2, 2, 4$. For step 7, $v(y) = 2$ and $v(H) = \operatorname{vf}(p, (2,3,1)) = 12$. $\square$
 
-So the corner chart is the original problem with $p$ replaced by $n = p - 12$, except that $B$ has the extra factor $E^3$. The extra factor matters. The curve $\{Z = 0, \ W'^2 = Y'^3\}$ on $E$ lies over 0, and by Lemma 12.22.10, part 2, at the ray $(2, 3, 1)$ with $\alpha = p - 12$, it is a curve of bad points if $p \ge 14$. For $p = 13$ it is not bad, and $A = Z + (W'^2 - Y'^3)^2$ is regular. If one repeats the four toric steps in each new corner chart, the exponent runs through $p, p - 12, p - 24, \ldots$, and stops at the residue $n \in \{1, 5, 7, 11\}$ of $p$ modulo 12. At each level with remaining exponent $n \ge 2$ there is one double cusp curve of $B$-exponent at least 3 through the corner. For $n = 1$ the corner is regular for $A$, by Lemma 12.22.10, part 3. This explains why $p \bmod 12$ should matter. Lemma 12.22.11 by itself does not prove that each level can be finished by a fixed pattern. Theorem 12.22.29 below does this for five classes of $p$ modulo 15.
+So the corner chart is the original problem with $p$ replaced by $n = p - 12$, except that $B$ has the extra factor $E^3$. The extra factor matters. The curve $\{Z = 0, \ W'^2 = Y'^3\}$ on $E$ lies over 0, and by Lemma 12.22.10, part 2, at the ray $(2, 3, 1)$ with $\alpha = p - 12$, it is a curve of bad points if $p \ge 14$. For $p = 13$ it is not bad, and $A = Z + (W'^2 - Y'^3)^2$ is regular. If one repeats the four toric steps in each new corner chart, the exponent runs through $p, p - 12, p - 24, \ldots$, and stops at the residue $n \in \{1, 5, 7, 11\}$ of $p$ modulo 12. At each level with remaining exponent $n \ge 2$ there is one double cusp curve of $B$-exponent at least 3 through the corner. For $n = 1$ the corner is regular for $A$, by Lemma 12.22.10, part 3. This explains why $p \bmod 12$ should matter. Lemma 12.22.11 by itself does not prove that each level can be finished by a fixed pattern. Theorem 12.22.29 below does this for five classes of $p$ modulo 15, and Theorem 12.22.35 for every $p \ge 13$.
 
 ### Computer runs for $13 \le p \le 31$
 
@@ -625,7 +625,7 @@ So the end condition holds at every point over 0, and $S(p)$ is finishing. Lemma
 | 43 | 7 | 85 | 356 | 398 | 27 | pass | 7.5 / 6 |
 | 97 | 1 | 311 | 1558 | 1636 | 59 | pass | 7.5 / 6 |
 
-So Theorem 12.22.29 is certified independently for $p = 13, 23, 37, 41, 43$ and $97$. These runs use every fix, AA, BB, the level with $N = 13$, and all four base plans. As negative controls, $S(13)$ without the fix F9 fails the final test exactly at the crossing $(E9_0, E7_0)$, and $S(17)$ fails exactly at the crossing $(E7_0, K_1)$. For the other primes of the theorem the proof rests on the hand lemmas and the parametric certificates. (2) The maximum $R = \tfrac{15}{2}$ is attained; the replay above computes $v(H)$ directly. The numbers of centers (toric, D steps, fixes) are $19 = 7 + 5 + 7$ for $p = 13$, $41 = 14 + 16 + 11$ for $p = 23$, $48 = 22 + 24 + 2$ for $p = 31$, $67 = 21 + 37 + 9$ for $p = 37$, $311 = 56 + 241 + 14$ for $p = 97$, and $26173 = 588 + 25502 + 83$ for $p = 1009$. The number of D steps grows like $p^2$, because the $B$-exponents grow linearly with the level and there are about $p/12$ levels. (3) A program builds $S(p)$ for every prime $37 \le p \le 1500$ and checks the toric stage and every local model at the actual $p$. The 143 primes with $p \bmod 15 \in \{1, 7, 8, 11, 13\}$ pass. Each of the 85 primes with $p \bmod 15 \in \{2, 4, 14\}$ meets an open model and passes everywhere else. This is a consistency check, not part of the proof. (4) For $p = 17, 19, 29$ the sequence $S(p)$ is not finishing: $p = 17$ meets the model $(3, 1, 1, 10)$ at the base for $r = 5$, $p = 19$ meets $(5, 1, 0, 7)$, and $p = 29$ meets $(13, 1, 1, 2)$. These primes are covered by Proposition 12.22.12. For $p = 7$ and $11$, $S(p)$ is not defined, and Proposition 12.16.51 covers them.
+So Theorem 12.22.29 is certified independently for $p = 13, 23, 37, 41, 43$ and $97$. These runs use every fix, AA, BB, the level with $N = 13$, and all four base plans. As negative controls, $S(13)$ without the fix F9 fails the final test exactly at the crossing $(E9_0, E7_0)$, and $S(17)$ fails exactly at the crossing $(E7_0, K_1)$. For the other primes of the theorem the proof rests on the hand lemmas and the parametric certificates. (2) The maximum $R = \tfrac{15}{2}$ is attained; the replay above computes $v(H)$ directly. The numbers of centers (toric, D steps, fixes) are $19 = 7 + 5 + 7$ for $p = 13$, $41 = 14 + 16 + 11$ for $p = 23$, $48 = 22 + 24 + 2$ for $p = 31$, $67 = 21 + 37 + 9$ for $p = 37$, $311 = 56 + 241 + 14$ for $p = 97$, and $26173 = 588 + 25502 + 83$ for $p = 1009$. The number of D steps grows like $p^2$, because the $B$-exponents grow linearly with the level and there are about $p/12$ levels. (3) A program builds $S(p)$ for every prime $37 \le p \le 1500$ and checks the toric stage and every local model at the actual $p$. The 143 primes with $p \bmod 15 \in \{1, 7, 8, 11, 13\}$ pass. Each of the 85 primes with $p \bmod 15 \in \{2, 4, 14\}$ meets an open model and passes everywhere else. This is a consistency check, not part of the proof. (4) For $p = 17, 19, 29$ the sequence $S(p)$ is not finishing: $p = 17$ meets the model $(3, 1, 1, 10)$ at the base for $r = 5$, $p = 19$ meets $(5, 1, 0, 7)$, and $p = 29$ meets $(13, 1, 1, 2)$. These primes are covered by Proposition 12.22.12, and by Theorem 12.22.35. For $p = 7$ and $11$, $S(p)$ is not defined, and Proposition 12.16.51 covers them.
 
 **The open models.** For $p \ge 47$ with $p \equiv 2, 4, 14 \pmod{15}$, $S(p)$ meets one of three models, which do not depend on $p$:
 
@@ -633,7 +633,174 @@ So Theorem 12.22.29 is certified independently for $p = 13, 23, 37, 41, 43$ and 
 - $(5, 1, 0, 7)$, state B1-A0, $A = t^5 + s^2$, $B = t \, t'^7$: the crossing $C1$ with $D = 4$, first at $p = 79$;
 - $(13, 1, 1, 2)$, state B1-A1, $A = t^{13} t' + s^2$, $B = t \, t'^2$: the crossing $C3$ with $D = 14$, first at $p = 59$.
 
-In each of them the $m = 1$ step of the B1 side leaves a point over $P$ where $A$ is singular and $B$ has order at least 2, and neither AA nor BB removes it. The first such primes are $47, 59, 79, 89, 107, 109, 137, 139, 149, 167, 179, 197$. Since the rest of the proof of Theorem 12.22.29 does not depend on $p \bmod 15$, a finishing local treatment of these three models would extend the theorem to all $p \ge 37$.
+In each of them the $m = 1$ step of the B1 side leaves a point over $P$ where $A$ is singular and $B$ has order at least 2, and neither AA nor BB removes it. The first such primes are $47, 59, 79, 89, 107, 109, 137, 139, 149, 167, 179, 197$. Since the rest of the proof of Theorem 12.22.29 does not depend on $p \bmod 15$, a finishing local treatment of these three models extends the theorem to all $p \ge 37$. Lemma 12.22.30 shows what goes wrong, and Theorem 12.22.33 gives such treatments.
+
+### The open models and the sequence $S'(p)$
+
+In this subsection we finish the three open models, and the model $(3, 1, 1, 10)$ that $S(17)$ meets, by explicit post-fixes. With them, a small change of $S(p)$ is finishing for every prime $p \ge 13$, and K1 follows for every prime $p \ge 7$. We keep the local toric structure of Lemma 12.22.19 at a crossing point $P$, with the coordinates $(t, t', s)$ and the rays $ET$, $ET2$, $ES$.
+
+**Lemma 12.22.30 (the bad point after std).** Let the minimal model be $(a, 1, a_2, b_2)$ with $a \ge 3$, $a_2 \le 1$ and $b_2 \ge 2$. This covers the four models $(3, 1, 0, 11)$, $(5, 1, 0, 7)$, $(13, 1, 1, 2)$ and $(3, 1, 1, 10)$. The $m = 1$ step of the first side is the stellar subdivision at $\{ET, ES\}$, with the new ray $(1, 0, 1)$. On the chart $\sigma_Q = \{(1, 0, 1), ET2, ES\}$, with coordinates $(t_1, t_2, s_1)$ and $t = t_1$, $t' = t_2$, $s = t_1 s_1$, the pair is
+$$A_1 = t_1 \big(\lambda t_1^{a - 2} t_2^{a_2} + s_1^2\big), \qquad B_1 = t_2^{b_2}.$$
+At the origin $Q$ of this chart, $\operatorname{ord} B_1 = b_2 \ge 2$ and $\operatorname{ord} A_1 \ge 2$, so $Q$ is a bad point. The second side, in state A0 or A1, gets no further step.
+
+Lean: none.
+
+Status: proved here.
+
+*Proof.* Substitution gives $A = t_1^2 (\lambda t_1^{a - 2} t_2^{a_2} + s_1^2)$ and $B = t_1 t_2^{b_2}$. Along the center $V(t, s)$ we have $\operatorname{ord} A = 2$ and $\operatorname{ord} B = 1$, so $m = 1$, and division by $t_1$ gives $A_1$ and $B_1$. The order of $A_1$ at $Q$ is $1 + \min(a - 2 + a_2, 2) \ge 2$, because $a \ge 3$. So $dA_1(Q) = 0$ and $dB_1(Q) = 0$, and $Q$ is bad by Lemma 12.22.2. The second side $(a_2, b_2)$ has $a_2 \le 1$, so the rule of Definition 12.22.14, part 3, gives no step for it. $\square$
+
+The point $Q$ is the orbit closure $V(\{(1, 0, 1), ET2, ES\})$, and it lies over $P$. Exercise 11 is the case $(3, 1, 0, 11)$.
+
+To treat $Q$ we go up one dimension and look at $H$ itself.
+
+**Lemma 12.22.31 (the four-dimensional model).** Let $U_P$ be the neighbourhood of a crossing point $P$ of Lemma 12.22.22, and let the minimal model at $P$ be $(a, u, a_2, b_2)$ with $u = 1$. On $\mathbb{A}^1_x \times U_P$, after the $m = 2$ steps, the strict transform of $H$ is $V(h)$ with
+$$h = \lambda t^a t'^{a_2} + s^2 + x' t \, t'^{b_2}, \qquad x' = x g,$$
+where $g$ is a unit on $U_P$ and $\lambda = (1 + s)^e$. The map $(x, q) \mapsto (x g(q), q)$ is an automorphism of $\mathbb{A}^1_x \times U_P$ over $U_P$, and it maps every product center $\mathbb{A}^1_x \times C$ to itself. So, after any product blowups along centers over $P$, the strict transform $H_N$ is regular at every point of $\mathbb{A}^1_x \times \{q\}$, for $q$ over $P$, if and only if the strict transform $V(h_N)$ of $V(h)$ is regular there, and this is the end condition at $q$.
+
+Lean: none.
+
+Status: proved here.
+
+*Proof.* By Lemma 12.16.49, part 2, the strict transform is $V(A + x B)$. By Lemma 12.22.17, part 4, and Lemma 12.22.19, $A = a_0 (\lambda t^a t'^{a_2} + s^2)$ and $B = b_0 \, t \, t'^{b_2}$ near $P$, with units $a_0$ and $b_0$. So $A + x B = a_0 h$ with $g = b_0 / a_0$, and a unit factor does not change the hypersurface. The map is an automorphism because $g$ is invertible, and it is the identity on the factor $U_P$, so it maps $\mathbb{A}^1_x \times C$ to itself for every $C \subseteq U_P$. So it commutes with the blowups along such centers. The last statement is Lemma 12.16.49, part 4. $\square$
+
+So the problem at $Q$ is a problem about a hypersurface in the coordinates $(x', t, t', s)$, given by three monomials and the unit $\lambda$. A product center over $P$ is the orbit closure of a cone whose rays have $x'$-coordinate 0. For $\lambda = 1$ this is a toric problem for a trinomial: the exponent vectors $(0, a, a_2, 0)$, $(0, 0, 0, 2)$ and $(1, 1, b_2, 0)$ in $(x', t, t', s)$ are linearly independent.
+
+**Definition 12.22.32 (the post-fixes N2, N4, N14 and N17).** Each post-fix is a list of local centers, blown up in this order after the $m = 1$ step at $\{ET, ES\}$, which creates the ray $(1, 0, 1)$. We write each center as a cone, and after the arrow its new ray, which is the sum of its rays. A cone with three rays is a point center, and a cone with two rays is a curve center.
+
+N2, for $(3, 1, 0, 11)$. Nine centers and 20 final cones.
+
+1. $\{ES, ET2, (1,0,1)\} \to (1,1,2)$
+2. $\{(1,0,1), (1,1,2)\} \to (2,1,3)$
+3. $\{ES, (1,0,1), (2,1,3)\} \to (3,1,5)$
+4. $\{(1,0,1), (3,1,5)\} \to (4,1,6)$
+5. $\{ES, (1,0,1), (4,1,6)\} \to (5,1,8)$
+6. $\{(1,0,1), (5,1,8)\} \to (6,1,9)$
+7. $\{(4,1,6), (6,1,9)\} \to (10,2,15)$
+8. $\{(6,1,9), (10,2,15)\} \to (16,3,24)$
+9. $\{(6,1,9), (16,3,24)\} \to (22,4,33)$
+
+N4, for $(5, 1, 0, 7)$. Ten centers and 22 final cones.
+
+1. $\{ES, ET2, (1,0,1)\} \to (1,1,2)$
+2. $\{ES, (1,0,1), (1,1,2)\} \to (2,1,4)$
+3. $\{(1,0,1), (2,1,4)\} \to (3,1,5)$
+4. $\{ES, (1,1,2)\} \to (1,1,3)$
+5. $\{ES, (2,1,4)\} \to (2,1,5)$
+6. $\{(1,1,3), (2,1,4), (2,1,5)\} \to (5,3,12)$
+7. $\{(1,1,3), (2,1,5)\} \to (3,2,8)$
+8. $\{(2,1,5), (3,2,8)\} \to (5,3,13)$
+9. $\{(2,1,5), (5,3,12), (5,3,13)\} \to (12,7,30)$
+10. $\{(2,1,5), (12,7,30)\} \to (14,8,35)$
+
+N14, for $(13, 1, 1, 2)$. Twenty-four point centers and 50 final cones: first, for $k = 0, 1, \ldots, 11$ in this order, $\{ES, ET2, (1, k, k + 1)\} \to (1, k + 1, k + 2)$; then, for $k = 0, 1, \ldots, 11$ in this order, $\{ET2, (1, k, k + 1), (1, k + 1, k + 2)\} \to (2, 2k + 2, 2k + 3)$.
+
+N17, for $(3, 1, 1, 10)$. Eight centers and 18 final cones.
+
+1. $\{ES, ET2, (1,0,1)\} \to (1,1,2)$
+2. $\{ES, (1,0,1), (1,1,2)\} \to (2,1,4)$
+3. $\{(1,0,1), (2,1,4)\} \to (3,1,5)$
+4. $\{ES, (1,0,1), (3,1,5)\} \to (4,1,7)$
+5. $\{(1,0,1), (4,1,7)\} \to (5,1,8)$
+6. $\{(3,1,5), (5,1,8)\} \to (8,2,13)$
+7. $\{(5,1,8), (8,2,13)\} \to (13,3,21)$
+8. $\{(5,1,8), (13,3,21)\} \to (18,4,29)$
+
+Lean: none.
+
+The names give the value of $D$ (Lemma 12.22.25) at which the model occurs, and 17 for the prime $p = 17$. They are not the pre-fix F2 of Proposition 12.22.26, which treats the different model $(2, 1, 1, 7)$. In each list the first center is the bad point $Q$ of Lemma 12.22.30. Every new ray has all three coordinates at least 1, so every center is local in the sense of Lemma 12.22.22, and lies over $P$.
+
+**Theorem 12.22.33 (the post-fixes finish their models).** Let $(a, 1, a_2, b_2)$ be one of $(3, 1, 0, 11)$, $(5, 1, 0, 7)$, $(13, 1, 1, 2)$ and $(3, 1, 1, 10)$. Apply std, and then N2, N4, N14 or N17, to this minimal model. Then:
+
+1. each center is the orbit closure of a face of a cone of the current local fan, it lies in $V(A_i, B_i)$, it is local, and every intermediate fan is regular;
+2. for every prime $p \ge 7$, after the last center the end condition holds at every point over $P$.
+
+The orders $m$ along the centers, with the $m = 1$ step of std first, are:
+
+| fix | $m$ along the centers |
+|---|---|
+| N2 | 1, 2, 2, 2, 2, 2, 1, 1, 1, 1 |
+| N4 | 1, 3, 3, 1, 1, 1, 2, 1, 1, 2, 1 |
+| N14 | 1, then 2 for all 24 centers |
+| N17 | 1, 3, 2, 2, 2, 1, 1, 1, 1 |
+
+Lean: none.
+
+Status: proved here, computer-assisted (an exact integer certificate, and a second proof by exact orbit tests).
+
+*Proof.* Part 1 is a finite check. A program replays the centers and asserts, at each center, that its cone is a face of a cone of the current fan, that $\operatorname{ord} A \ge 1$ and $\operatorname{ord} B \ge 1$ along it, and that the sum of its rays has three positive coordinates. A stellar subdivision of a regular fan at a face is regular, and the program also checks that every final cone has determinant $\pm 1$. Two programs with no shared code did this, and they find the same new rays, the same orders and the same numbers of final cones.
+
+Part 2. By Lemma 12.22.31 it is enough to show that $V(h_N)$ is regular at every point over $P$. The final 4-dimensional fan is the product of the final local fan with the ray $EX'$ of $x'$. Its maximal cones are $\sigma = \sigma_3 \cup \{EX'\}$, with $\sigma_3$ a maximal cone of the local fan, and on the chart of $\sigma$, with coordinates $z_\rho$ for $\rho \in \sigma$ and $z_{EX'} = x'$, the strict transform is
+$$h_\sigma = \lambda \prod_\rho z_\rho^{E_\rho(m_1)} + \prod_\rho z_\rho^{E_\rho(m_2)} + \prod_\rho z_\rho^{E_\rho(m_3)}, \qquad E_\rho(m) = \langle m, \rho \rangle - \min_{m'} \langle m', \rho \rangle,$$
+where $m_1, m_2, m_3$ are the three monomials of $h$ and $m'$ runs over them.
+
+(a) The model with $\lambda = 1$. For each of the $110 = 20 + 22 + 50 + 18$ final charts, a computation in Singular over the ring $\mathbb{Z}$, with a strong standard basis, shows that 1 lies in the ideal
+$$J_\sigma = \Big(h_\sigma, \ \frac{\partial h_\sigma}{\partial x'}, \ \frac{\partial h_\sigma}{\partial z_1}, \ \frac{\partial h_\sigma}{\partial z_2}, \ \frac{\partial h_\sigma}{\partial z_3}\Big) \subseteq \mathbb{Z}[x', z_1, z_2, z_3].$$
+So $J_\sigma \otimes K$ is the unit ideal for every field $K$, and $V(h_\sigma)$ is smooth, hence regular, on the whole chart, for all $x'$ and in every characteristic.
+
+(b) The unit $\lambda$. Let $\hat{\mathcal{O}} = k[[t, t', s]]$ be the completion of the local ring of $U_P$ at $P$. Since $\lambda(P) = 1$ and $p$ is odd, the binomial series gives $\lambda^{-1/2} \in \hat{\mathcal{O}}$. Put $s_1 = s \lambda^{-1/2}$. Then $(t, t', s_1)$ is a regular system of parameters, and
+$$h = \lambda \big(t^a t'^{a_2} + s_1^2 + x'' t \, t'^{b_2}\big), \qquad x'' = x' / \lambda.$$
+The map $x' \mapsto x''$ is again an automorphism over $\operatorname{Spec} \hat{\mathcal{O}}$ that fixes every product center. Every center of std and of the post-fix is an intersection of the strict transforms of $\{t = 0\}$, $\{t' = 0\}$, $\{s = 0\}$ and of the earlier exceptional divisors, and $\{s = 0\} = \{s_1 = 0\}$. Blowups commute with flat base change [Stacks, Tag 0805]. So, after base change to $\operatorname{Spec} \hat{\mathcal{O}}$, the sequence and $V(h_N)$ are the base change of the toric sequence and of the model of (a), in the coordinates $(t, t', s_1)$, along the flat map $\operatorname{Spec} \hat{\mathcal{O}} \to \mathbb{A}^3$, whose fibres are regular. By (a) and [Mat, Theorem 23.7, part (ii)], the base change of $V(h_N)$ is regular at every point over $P$. The map $\operatorname{Spec} \hat{\mathcal{O}} \to U_P$ is flat, and its fibre over $P$ is one point with the same residue field, so every point of $V(h_N)$ over $P$ has a point over it with a flat local homomorphism of local rings. By [Mat, Theorem 23.7, part (i)], $V(h_N)$ is regular at every point over $P$. $\square$
+
+*Remarks.* (1) (A second proof by orbit tests.) A second program, written by the author of the research note, decides each orbit $O(\tau)$ over $P$ of the final 4-dimensional fan by one of three exact criteria, as in Lemma 12.22.16. Let $U$ be the set of the monomials of $h_\sigma$ that are units on $O(\tau)$, with monomials that agree on $O(\tau)$ merged, so that their coefficients add up. If $|U| = 1$, $V(h_\sigma)$ misses $O(\tau)$. If $|U| \ge 2$, a singular point $q$ of $V(h_\sigma)$ on $O(\tau)$ gives a solution $y_m = c_m T^{e_m}(q) \ne 0$ of the linear system $\sum_m y_m = 0$ and $\sum_m e_m[j] y_m = 0$ for all $j$. The program finds a nonzero $|U| \times |U|$ minor of its integer matrix, so for $p$ prime to this minor there is no such point. If $U$ is empty, the program finds a ray $\rho \in \tau$ such that exactly one merged monomial with coefficient $c$ is linear in $z_\rho$ and a unit in the other coordinates of $\tau$, so for $p \nmid c$ the derivative $\partial h_\sigma / \partial z_\rho$ has no zero on $O(\tau)$. The unit $\lambda$ does not change these tests, by the argument of Lemma 12.22.20, because $s$ vanishes on every orbit over $P$. The recorded integers are $1, 3$ for N2 and N17, $1, 2, 3, 5$ for N4, and $1, \ldots, 14, 16, 18, 20, 22$ for N14. So this proof gives part 2 for every $p \ge 7$ for N2, N4 and N17, and for every $p \ge 23$ for N14. The integer certificate of (a) shows that these integers come from the particular minors that the program chose, and that they are not real bad primes. (2) (Cross-checks.) The local checker of Proposition 12.22.24 replays the four post-fixes after std at $p = 17, 19, 23, 29, 47, 59, 79, 89, 107, 10007$, and a Gröbner basis check of each final chart in sympy, with $\lambda = 1$, runs over $\mathbb{Q}$ and over $\mathbb{F}_p$ for the same primes. All pass. These are checks at the listed primes and over $\mathbb{Q}$ only. A check over $\mathbb{Q}$ does not say which primes are excluded, and a finite list of primes says nothing about other primes. The statement for all $p$ rests on (a), and for $p$ outside the recorded integers also on Remark (1). (3) (Negative controls.) After std alone, the chart $\sigma_Q$ is singular in all four models, over $\mathbb{Q}$ and over every $\mathbb{F}_p$ tested, and the integer computation gives the ideal $(0)$ there in place of $(1)$. (4) The post-fixes were found by greedy and randomized searches in the 4-dimensional engine. They use rays with $t'$-coordinate up to 24, and N14 has 24 centers, which is why the searches behind the table after Lemma 12.22.25 did not find them. How they were found plays no role in the proof. We do not claim that they are the shortest post-fixes.
+
+**Definition 12.22.34 (the sequence $S'(p)$).** For a prime $p \ge 13$, the sequence $S'(p)$ is $S(p)$ of Definition 12.22.14, with the last phase extended: at every crossing whose minimal model, with the side of smaller $\operatorname{pos}$ first, is $(3, 1, 0, 11)$, $(5, 1, 0, 7)$, $(13, 1, 1, 2)$ or $(3, 1, 1, 10)$, the post-fix is N2, N4, N14 or N17. Nothing else changes.
+
+Lean: none.
+
+The post-fixes glue into a global sequence for the reasons of Lemma 12.22.22. At $P$ the coordinates $(t, t', s)$ are a translate of chart coordinates. Every center of a post-fix is a component of an intersection of named divisors, so it does not depend on the choice of coordinates. Every center is local, so it lies in the fibre over the point $P$; it is closed in $U_P$ and proper over $P$, hence closed in the whole variety, and its blowup is the identity away from $P$. Centers at different crossings are disjoint, so their order does not matter. The $m = 1$ step before the post-fix is not local: it is the global $m = 1$ step of the D curve, the same blowup seen from both ends of the curve.
+
+**Theorem 12.22.35 (the sequence $S'(p)$ finishes).** Let $p \ge 13$ be prime. Then $S'(p)$ is a finishing sequence, defined over $\mathbb{F}_p$, of regular centers over 0, and every component of every center has $R \le \tfrac{15}{2}$. So, for every perfect field $k$ of characteristic $p$, K1 holds in the strong form for $(\mathbb{A}^4_k, (F, x^a y^b))$ for all $a \ge 1$ and $b \ge 8$.
+
+Lean: none.
+
+Status: proved here, given Theorem 12.16.27, and computer-assisted, through Theorems 12.22.29 and 12.22.33.
+
+*Proof.* We follow the proof of Theorem 12.22.29. The parts (i) to (iii) of the cover do not change, because the post-fixes are local and lie over crossing points. Only part (iv) changes: the end models that occur, and their treatments.
+
+(1) $p \ge 37$. For $p \equiv 1, 7, 8, 11, 13 \pmod{15}$ no new model occurs, and the proof of Theorem 12.22.29 applies. Let $p \equiv 2, 4, 14 \pmod{15}$. At the regular levels $D \equiv p \pmod{15}$ (Lemma 12.22.25). The values of $D$ in the band $-4 < D < 19$ with $D \equiv p$ are $\{2, 17\}$, $\{4\}$ and $\{-1, 14\}$. The other values are at most $-4$ or at least 19, and these models are finished by std, AA or BB (Proposition 12.22.24). The table after Lemma 12.22.25 gives:
+
+- $D = 2$: $(3, 1, 0, 11)$ with N2, $(0, 11, 1, 25)$ with std, $(1, 25, 1, 14)$ with AA;
+- $D = 4$: $(5, 1, 0, 7)$ with N4, $(0, 7, 1, 19)$ with std, $(1, 19, 1, 12)$ with AA;
+- $D = 14$: $(15, 1, 14, 1)$ with BB, $(14, 1, 13, 1)$ with BB, $(13, 1, 1, 2)$ with N14;
+- $D = 17$: $(17, 0, 20, 1)$, $(20, 1, 21, 0)$ and $(21, 0, 3, 1)$, all with std;
+- $D = -1$: $(1, 2, 0, 17)$ and $(0, 17, 1, 34)$ with std, $(1, 34, 1, 17)$ with AA.
+
+The base crossings and the transitions are finished for $q \ge 3$, whatever $p \bmod 15$ is (Proposition 12.22.27). For $r = 11$ the crossings $C1_q$ and $C2_q$ have $D = 11 - 3q \equiv p \pmod{15}$, so they are entries of the table; for example $p = 47$ has $q = 3$ and $D = 2$, and uses N2 at its base. The new models are finished by Theorem 12.22.33.
+
+(2) $13 \le p \le 31$. As for $p = 13, 23, 31$ in Theorem 12.22.29, the toric stage and every crossing and transition model of $S'(p)$ were checked directly at the given $p$ with the exact checkers of Lemma 12.22.16 and Proposition 12.22.24, and with Theorem 12.22.33 for the new models. Here $p = 17$ uses N17 at the base crossing $(E7_0, K_1)$, $p = 19$ uses N4 at the base crossing $(\mu_1, E3_1)$, and $p = 29$ uses N14 at $C3_1$.
+
+(3) Admissibility and ratios. The new centers are faces of the local fans, regular, and contained in $V(A_i, B_i)$ (Theorem 12.22.33, part 1), and they are local, so Lemma 12.22.22 applies to them. They lie at crossings of two rays on the cusp plane other than $e_z$; for N17 the rays are $E7_0 = (2, 3, 1)$ and $K_1 = (8, 12, 3)$. So Lemma 12.22.28 gives $R \le \tfrac{15}{2}$ for them. Corollary 12.22.5, with Remark (1) after it, gives K1. $\square$
+
+*Remarks.* (1) (Independent replay of $S'(p)$.) The referee of Section 13 of the research note wrote a third program, which shares no code with the others. It builds $S'(p)$ from the text alone and checks the final fan over the fibre over 0 in Singular over $\mathbb{F}_p$, with the true units and not the model with $\lambda = 1$. On the cones that contain two rays on the cusp plane, one of them a D ray, it replays the whole local process in the true coordinates, with $u_{\rho''} = 1 + s$ and the unit expanded exactly modulo $p$, and it checks that every final chart is regular. On the cones with one D ray and no other ray on the cusp plane, it checks the end condition away from the crossings by a saturation. On all other cones it checks the whole chart. The results:
+
+| $p$ | $p \bmod 15$ | new post-fix | centers | charts | bad charts | max $R$ |
+|---|---|---|---|---|---|---|
+| 13 | 13 | none | 19 | 63 | 0 | 15/2 |
+| 17 | 2 | N17 | 30 | 95 | 0 | 15/2 |
+| 19 | 4 | N4 | 33 | 103 | 0 | 15/2 |
+| 23 | 8 | none | 41 | 137 | 0 | 15/2 |
+| 29 | 14 | N14 | 71 | 245 | 0 | 15/2 |
+| 31 | 1 | none | 48 | 149 | 0 | 15/2 |
+| 37 | 7 | none | 67 | 227 | 0 | 15/2 |
+| 47 | 2 | N2 | 96 | 329 | 0 | 15/2 |
+| 59 | 14 | N14 | 153 | 543 | 0 | 15/2 |
+| 79 | 4 | N4 | 223 | 793 | 0 | 15/2 |
+| 89 | 14 | N14 | 291 | 1055 | 0 | 15/2 |
+| 107 | 2 | N2 | 370 | 1355 | 0 | 15/2 |
+
+So Theorem 12.22.35 is certified independently for the twelve replay primes $p = 13, 17, 19, 23, 29, 31, 37, 47, 59, 79, 89, 107$, which cover the three new classes 2, 4 and 14 modulo 15 and every new post-fix. In every replay the maximum of $R$ over the local centers is $\tfrac{15}{2}$, the maximum over the toric centers is 6, and $8 v(y) > v(H)$ holds at every center. The same program, without Singular, checked every prime $13 \le p \le 300$: every end gets a treatment, the D steps agree from both ends, and $b = 8$ works. Its center counts at $p = 13, 23, 31, 37, 41, 43, 53, 61, 101$ agree with Remark (2) after Theorem 12.22.29. It also tested that the model of a regular level crossing depends only on $D$, over 565 pairs of a normalized crossing and a value of $D$, with no exception. (2) (Sweep.) A program builds $S'(p)$ for every prime $13 \le p \le 1500$ and checks the toric stage and every crossing and transition model at the actual $p$. All 234 primes pass. The new post-fixes are used by the 30 primes with $p \equiv 2 \pmod{15}$ (29 with N2, and $p = 17$ with N17), by the 28 primes with $p \equiv 4$ (N4, including $p = 19$) and by the 30 primes with $p \equiv 14$ (N14, including $p = 29$), and by no other prime. For $p \ge 37$ this is a consistency check; for $13 \le p \le 31$ it is part (2) of the proof. (3) The post-fixes use only toric product centers. So the global order of $S(p)$ is unchanged except for the last phase, no non-toric center and no two-sided bookkeeping is needed, and the strong form of K1 holds. (4) The searches also found fixes of $(3, 1, 0, 11)$ and $(5, 1, 0, 7)$ with one center inside the strict transform of $\{x = 0\}$. They are not product centers, and we do not use them.
+
+We can now state the main result of the section.
+
+**Theorem 12.22.36 (K1 for case (R) with $b \ge 8$ in every characteristic).** Let $p \ge 7$ be prime, and let $k$ be a perfect field of characteristic $p$. Then K1 holds in the strong form $\mathrm{Princ}_4$ for $(\mathbb{A}^4_k, (F, x^a y^b))$, with $F = z^p + (w^2 - y^3)^2 + x w^5$, for all $a \ge 1$ and $b \ge 8$. The principalization uses only product centers $\mathbb{A}^1_x \times C$, with $C$ regular of dimension 0 or 1 over the origin.
+
+Lean: none.
+
+Status: proved here, given Theorem 12.16.27, and computer-assisted: for $p = 7, 11$ through Proposition 12.16.51, and for $p \ge 13$ through Theorem 12.22.35.
+
+*Proof.* For $p = 7$ and $p = 11$ this is Proposition 12.16.51. For $p \ge 13$ it is Theorem 12.22.35. $\square$
+
+*Remarks.* (1) For $p = 13, 17, 19, 23, 29, 31$ there are two proofs: the greedy sequences of Proposition 12.22.12, and $S'(p)$. (2) The hand part of the proof is: the ratio bound (Theorem 12.22.4 and Corollary 12.22.5), the reduction to $P_W$ (Corollary 12.22.9), the level shift, the local forms and the reduction of $S'(p)$ to finitely many local models (Lemmas 12.22.15 to 12.22.23, 12.22.25, 12.22.28, 12.22.30 and 12.22.31), and part (b) of the proof of Theorem 12.22.33. The computer part is: the toric check of Lemma 12.22.16, the local checks of Propositions 12.22.24, 12.22.26 and 12.22.27, the integer certificate of Theorem 12.22.33, and the direct checks for $13 \le p \le 31$. Each of these checks is exact and finite, and the appendix at the end of the section says how to repeat it.
 
 ### Exercises
 
@@ -649,13 +816,17 @@ In each of them the $m = 1$ step of the B1 side leaves a point over $P$ where $A
 10. Let $r = 5$. Show that $K_q = (6q + 2, 9q + 3, 3)$, $M_q = (10q + 4, 15q + 6, 5)$ and $E3_q = (4q + 2, 6q + 3, 2)$. Show that $\alpha(M_q) = 1$, $\beta(M_q) = 15q + 6$, $\alpha(E3_q) = -2$ and $\operatorname{bexp}(p, E3_q) = 6q + 5$, as in Proposition 12.22.27, part 2. Hint: $T^q(a, b, c) = (a + 2qc, b + 3qc, c)$, and use $\operatorname{bexp} = 3k' + \gamma$ for a ray with $\alpha < 0$.
 11. In the model $(3, 1, 0, 11)$, with $A = t^3 + s^2$ and $B = t \, t'^{11}$, blow up $V(t, s)$, and show that the chart $s = t s_1$ contains a bad point over $P$. Hint: there $A = t^2 + t s_1^2$ and $B = t'^{11}$, so at $t = s_1 = t' = 0$ we have $dA = 0$ and $\operatorname{ord} B = 11$.
 12. Let $\rho$ be a ray with $\alpha(\rho) \ge 2$ in state A0 after its $m = 2$ steps, so that $A = \lambda + s_k^2$ near a generic point of the last divisor. Show that the end condition holds there, and explain why the proof needs $\partial \lambda / \partial s_k = 0$ on $\{t = 0\}$. Hint: if $\lambda$ depended on $s_k$ along $\{t = 0\}$, the derivative $\partial A / \partial s_k$ would be $2 s_k + \partial \lambda / \partial s_k$, which could vanish at a zero of $A$.
+13. For the model $(13, 1, 1, 2)$, compute $A_1$ and $B_1$ on the chart $\sigma_Q$ of Lemma 12.22.30, and check that the first center of N14 is the point $Q$. Hint: $A_1 = t_1 (\lambda t_1^{11} t_2 + s_1^2)$ and $B_1 = t_2^2$; the cone $\{ES, ET2, (1, 0, 1)\}$ is $\sigma_Q$ itself.
+14. Show that each cone $\{ES, ET2, (1, k, k + 1)\}$ and $\{ET2, (1, k, k + 1), (1, k + 1, k + 2)\}$ of N14 is regular, and that the new rays are $(1, k + 1, k + 2)$ and $(2, 2k + 2, 2k + 3)$. Hint: compute the determinants; for the second cone, subtract the second row from the third.
+15. Let the crossing be $C1_j = (\mu_j, E3_j)$, and let $c$ be the first center of N2, with ray $(1, 1, 2)$ in $(t, t', s)$. Show that $v_c(y) = 6j + 2$ and $v_c(w) = 9j + 3$, and deduce $R_c \le \tfrac{15}{2}$ from Lemma 12.22.3. Hint: $v_c(y) = n_1 a + n_2 a'$ with $\mu_j = (2j, 3j, 1)$ and $E3_j = (4j + 2, 6j + 3, 2)$, as in the proof of Lemma 12.22.28.
+16. Let $K$ be a field of characteristic $p \ne 2$, and let $\lambda \in K[[t, t', s]]$ with $\lambda(0) = 1$. Show that $\lambda$ has a square root $\mu$ with $\mu(0) = 1$, and that $s_1 = s / \mu$ gives $\lambda t^a t'^{a_2} + s^2 = \lambda (t^a t'^{a_2} + s_1^2)$. Hint: write $\lambda = 1 + n$ with $n$ in the maximal ideal, and use the binomial series of $(1 + n)^{1/2}$, whose coefficients lie in $\mathbb{Z}[\tfrac{1}{2}]$.
 
 ### What this section does not prove
 
-- It gives no finishing sequence for the primes $p \ge 47$ with $p \equiv 2, 4, 14 \pmod{15}$. For them $S(p)$ meets one of the three open models listed after Theorem 12.22.29.
-- For the primes of Theorem 12.22.29 other than $13, 23, 37, 41, 43, 97$, no full chart replay of $S(p)$ was run. The proof rests on the reduction to local models and on the parametric certificates.
+- For the primes other than the replay primes ($13, 23, 37, 41, 43, 97$ for $S(p)$ and $13, 17, 19, 23, 29, 31, 37, 47, 59, 79, 89, 107$ for $S'(p)$), no full chart replay was run. For them the proof rests on the reduction to finitely many local models, the parametric certificates and the integer certificate.
 - It gives no result for $b \le 7$, except through Section 12.16 for $p = 7$. By Remark (2) after Corollary 12.22.5, product centers cannot give $b \le 7$.
-- It does not prove that the corner identity of Lemma 12.22.11 gives a terminating recursion for every $p$. Theorem 12.22.29 gives one for five classes of $p$ modulo 15.
+- It does not claim that the post-fixes N2, N4, N14 and N17 are the shortest possible, and it gives no conceptual reason why they exist.
+- None of the results is formalized in Lean.
 - The greedy sequences of Proposition 12.22.12 follow no formula in $p$, and we make no claim that they have one.
 
 ### Status
@@ -665,22 +836,52 @@ In each of them the $m = 1$ step of the B1 side leaves a point over $P$ where $A
 - The results come from a research note of this project on the core of case (R), Section 11, and from its referee report. While we checked it, we corrected these points. (1) In Lemma 12.22.8, part 1, one chart of the third blowup is not a unit near the new divisor at $Y' = 1$. That point lies in the chart of $T_3$. (2) In Lemma 12.22.8, part 4, the exponent of $S_4$ in $B$ is 0 in the last chart, and only the exponent of $Y'$ is at least 2. (3) The note took the base locus after two blowups from the computer runs. Lemma 12.22.6 proves it by hand for every $p \ge 7$. (4) The note said that $\ell_3$ is not a permitted center at $Q$ because it is tangent to $E_2$ there. Theorem 12.16.27 does not ask for normal crossings, so we only say that the sequence does not blow it up at that stage. (5) The note said that the cusp curve on $E_\nu$ is bad whenever $pc > 12k$. It is bad only for $pc \ge 12k + 2$ (Lemma 12.22.10, part 2), and so the curve at the corner of Lemma 12.22.11 is not bad for $p = 13$. (6) The lower bound $b \ge 8$ holds only for sequences of product centers (Remark (2) after Corollary 12.22.5).
 - Lemmas 12.22.15, 12.22.17 to 12.22.23, 12.22.25 and 12.22.28 are proved here by hand. Lemma 12.22.16 and Propositions 12.22.24, 12.22.26 and 12.22.27 are proved here by a hand reduction to an exact finite computer check. Theorem 12.22.29 is proved here, given Theorem 12.16.27, and it is computer-assisted. A second program, which shares no code with the first, replays $S(p)$ on a full chart cover and certifies Theorem 12.22.29 for $p = 13, 23, 37, 41, 43, 97$.
 - The uniform sequence comes from Section 12 of the same research note and from its referee report. While we checked it, we corrected these points. (7) The finite list of the toric check did not contain the level with $N = 13$, which occurs for $p \equiv 1 \pmod{12}$; Lemma 12.22.16, part (b), adds it. (8) The note did not treat the 1-dimensional orbit of a transition; Lemma 12.22.16 now does. (9) The neighbour at a transition is a ray on the cusp plane with $\alpha < 0$, and its $B$-exponent is $3k' + \gamma$, not $3k'$ (Lemma 12.22.17, part 3). (10) That a D curve has two ends depends on $\Pi$-compatibility, which is a checked property with one exception (Lemma 12.22.16). (11) The $m = 2$ steps near a crossing treat the curve of smaller $\operatorname{pos}$ first, so the crossing with $e_z$ has the model $(p, 0, 2p - 14, 1)$, not $(2p - 14, 1, p, 0)$. (12) The unit $\lambda$ is not constant along a D curve; the proof of Lemma 12.22.21 uses that $\partial \lambda / \partial s_k = 0$ on $\{t = 0\}$. (13) The proof of Lemma 12.22.28 needs $v(y) > 0$, which we check. (14) The step counter of the note caps the ratio at $\tfrac{15}{2}$, so the claim that $\tfrac{15}{2}$ is attained rests on the independent replay, which computes $v(H)$ directly. (15) The cover in the proof of Theorem 12.22.29 now contains the orbits of crossings and transitions and the D curves with $\alpha = 1$.
+- Lemmas 12.22.30 and 12.22.31 are proved here by hand. Theorem 12.22.33 is proved here with an exact integer certificate and a hand argument for the unit, and a second exact program proves it again for $p$ outside a short list of integers. Theorems 12.22.35 and 12.22.36 are proved here, given Theorem 12.16.27, and they are computer-assisted. A third program, which shares no code with the others, certifies Theorem 12.22.35 for $p = 13, 17, 19, 23, 29, 31, 37, 47, 59, 79, 89, 107$.
+- The post-fixes come from Section 13 of the same research note and from its referee report. While we checked it, we corrected these points. (16) The note called the post-fix for $(3, 1, 0, 11)$ F2, the name of the pre-fix of Proposition 12.22.26; we call the post-fixes N2, N4, N14 and N17. (17) The note said that three programs prove Theorem 12.22.33 for every prime. Only the orbit tests prove it for all $p$ outside the recorded integers; the checks at ten primes and over $\mathbb{Q}$ are cross-checks. (18) The note proved N14 only for $p \ge 23$. The integer certificate of the referee, with part (b) of the proof, gives every $p \ge 7$. Theorem 12.22.35 needs N14 only for $p \equiv 14 \pmod{15}$, so the old bound was enough there. (19) The note did not replay $S'(p)$ with an independent program; the referee did, at twelve primes.
 
-### Reproducibility
+### Notes and references
 
-All computations used Singular 4.4.1, installed with micromamba from conda-forge, over $\mathbb{F}_p$. The programs are Python scripts that call Singular, and they were run on a server, one process at a time.
+The ratio bound and the hand computations of this section are elementary: they use only the Gauss extension of a valuation, monomial valuations and the charts of blowups. The toric language follows [Ful93]. The computer part follows the method of Proposition 12.16.51. The uniform sequence $S(p)$, its local models, the parametric certificates and the post-fixes of $S'(p)$ are results of this project, not in a journal, and they were checked by the referees of the research note.
+
+- [Ful93] W. Fulton, Introduction to toric varieties, Annals of Mathematics Studies 131, Princeton University Press (1993). Used: fans, stellar subdivisions, orbits and the charts of regular cones, in Lemmas 12.22.10, 12.22.11 and 12.22.15 to 12.22.17.
+- [Mat] H. Matsumura, Commutative ring theory. Used: Theorem 23.7 (a scheme smooth over a perfect field is regular; regularity under flat local homomorphisms), in Corollary 12.22.5 and Theorem 12.22.33.
+- [Stacks] The Stacks project. Used: Tag 0805 (blowups commute with flat base change), in Corollary 12.22.5 and Theorem 12.22.33.
+
+### Appendix: reproducibility
+
+This appendix lists the programs behind each computer-assisted statement of the section, and what each run proves. All computations are exact: they use integer arithmetic, computations over $\mathbb{F}_p$, $\mathbb{Q}$ or $\mathbb{Z}$, and Gröbner bases, and no floating point. The Singular runs used Singular 4.4.1, installed with micromamba from conda-forge, on a server, one process at a time. No Lean was run.
+
+**Part 1: Proposition 12.22.12.**
 
 - The search: `c14_engine.py` (the chart engine of Proposition 12.16.51, with the path of Singular in the variable `SING`), `c15_script.py` (the driver with the script `try2`: six fixed steps and up to 40 greedy steps) and `c16_longrun.py` (the same driver with the script `try3`, up to 150 greedy steps, used for $p = 29$ and $31$). Usage: `python3 c16_longrun.py 29 try3`, run from the folder of the scripts, because it imports `c15_script`.
 - The first certificate: `c18_fullcover.py` replays the rules of a search log with the engine `ref2_engine.py` of the referee of Proposition 12.16.51. Usage: `python3 c18_fullcover.py 13 c16_try2_p13.log`, with the environment variable `SING` set to the Singular binary. It prints the data of each piece, the final test and the list of problems, and it writes a JSON log. `c17_ratio_check.py` reads a log and prints the number of steps and pieces, the maximal ratio and the centers with $p \mid v(y)$.
 - The second certificate: `indep.py` of the referee of Section 11 of the note, for $p = 13, 17, 19, 23$.
-- The uniform sequence: the pure Python scripts `toric.py` and `run_toric.py` (the toric check of Lemma 12.22.16), `bases.py` (the plans of Definition 12.22.13), `local.py`, `minimal.py` and `enum.py` (local fans and minimal models), `pverify.py` (Lemma 12.22.23), `sides.py` and `certify_all.py` (Propositions 12.22.24 and 12.22.26), `cert_tr.py` (Proposition 12.22.27), `sweep.py` with `sweep_lib.py` (Remark (3) after Theorem 12.22.29; usage `python3 sweep.py 37 1500`, about 30 seconds) and `stepcount.py` (the counts of Remark (2)). They need no Singular. The second check of Proposition 12.22.26 is `mkcharts.py` with `chartcheck.py`, which call Singular, with the outputs `check37.out`, `check10007.out` and `neg37.out`.
-- The independent replay of Theorem 12.22.29: `gen12.py` (the generator of $S(p)$ from the definitions) and `indep12.py` (the full-cover engine), written by the referee of Section 12 of the note, with the environment variable `SING` set to the Singular binary.
 - The logs: `c16_try2_p13.log`, `c16_try2_p17.log`, `c16_try2_p19.log`, `c16_try2_p23.log`, `c16_try3_p29.log` and `c16_try3_p31.log` for the search, and `c18_p13.out` to `c18_p31.out` for the first certificate.
 
-### Notes and references
+**Part 2: the uniform sequence $S(p)$.**
 
-The ratio bound and the hand computations of this section are elementary: they use only the Gauss extension of a valuation, monomial valuations and the charts of blowups. The toric language follows [Ful93]. The computer part follows the method of Proposition 12.16.51. The uniform sequence $S(p)$, its local models and the parametric certificates are results of this project.
+- The certificates: the pure Python scripts `toric.py` and `run_toric.py` (the toric check of Lemma 12.22.16), `bases.py` (the plans of Definition 12.22.13), `local.py`, `minimal.py` and `enum.py` (local fans and minimal models), `pverify.py` (Lemma 12.22.23), `sides.py` and `certify_all.py` (Propositions 12.22.24 and 12.22.26), `cert_tr.py` (Proposition 12.22.27), `sweep.py` with `sweep_lib.py` (Remark (3) after Theorem 12.22.29; usage `python3 sweep.py 37 1500`, about 30 seconds) and `stepcount.py` (the counts of Remark (2)). They need no Singular. The second check of Proposition 12.22.26 is `mkcharts.py` with `chartcheck.py`, which call Singular, with the outputs `check37.out`, `check10007.out` and `neg37.out`.
+- The independent replay of Theorem 12.22.29: `gen12.py` (the generator of $S(p)$ from the definitions) and `indep12.py` (the full-cover engine), written by the referee of Section 12 of the note, with the environment variable `SING` set to the Singular binary.
+- The replay primes for $S(p)$ are $p = 13, 23, 37, 41, 43, 97$ (Remark (1) after Theorem 12.22.29). The run for $p = 97$ has 311 centers and 1636 final charts, and its final test takes about two minutes.
 
-- [Ful93] W. Fulton, Introduction to toric varieties, Annals of Mathematics Studies 131, Princeton University Press (1993). Used: fans, stellar subdivisions, orbits and the charts of regular cones, in Lemmas 12.22.10, 12.22.11 and 12.22.15 to 12.22.17.
-- [Mat] H. Matsumura, Commutative ring theory. Used: Theorem 23.7 (a scheme smooth over a perfect field is regular), in Corollary 12.22.5.
-- [Stacks] The Stacks project. Used: Tag 0805 (blowups commute with flat base change), in Corollary 12.22.5.
+**Part 3: the post-fixes and $S'(p)$.**
+
+- The definitions: `postfix13.py` holds N2, N4, N14 and N17 as lists of cones in $(t, t', s)$.
+- Theorem 12.22.33, part 1, and Remark (1) after it: `eng4.py` (the 4-dimensional toric engine, with the face, center and locality assertions and the three orbit criteria, which records the integers) and `verify13.py` (it replays std and each post-fix and prints the centers, the new rays, the orders, the bad orbits, the irregular cones and the recorded integers; output `verify13.out`).
+- Theorem 12.22.33, part 2 (a): the integer certificate of the referee of Section 13 of the note. `tor.py` replays the fixes with its own fan code, and `item1.py` writes, for each of the 110 final charts, a Singular script over the ring $\mathbb{Z}$ that computes a strong standard basis of the Jacobian ideal $J_\sigma$ and prints its constant. The constant is 1 for all 110 charts. The same scripts run over $\mathbb{Q}$ and over $\mathbb{F}_p$ for $p = 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 47, 59, 79, 89, 107, 10007$ as a cross-check.
+- Cross-checks of Theorem 12.22.33 (Remark (2)): `cross3d.py` replays the post-fixes with the local checker `local.py` of Part 2 at ten primes, with negative controls (output `cross3d.out`), and `gb4.py` is the Gröbner check in sympy, with its negative control `gbneg.py`.
+- Theorem 12.22.35, part (2), and Remark (2) after it: `sweep13.py` is `sweep.py` with the post-fixes. Usage: `python3 sweep13.py 13 1500`, about 35 seconds; output `sweep13_13_1500.out`.
+- The independent replay of $S'(p)$ (Remark (1) after Theorem 12.22.35): `glob.py` of the referee of Section 13 builds $S'(p)$ from the text and writes the Singular checks of the final charts. The replay primes for $S'(p)$ are $p = 13, 17, 19, 23, 29, 31, 37, 47, 59, 79, 89, 107$. The same program without Singular runs the sweep over $13 \le p \le 300$.
+- The searches that found the post-fixes, `greedy4.py`, `prodonly.py` and `randp.py`, are not needed for any proof.
+
+**Summary.** The table lists each computer-assisted statement, the program that proves it, and the independent check.
+
+| statement | proof | independent check |
+|---|---|---|
+| Proposition 12.22.12 | `c18_fullcover.py` with `ref2_engine.py`, $p = 13, 17, 19, 23, 29, 31$ | `indep.py`, $p = 13, 17, 19, 23$ |
+| Lemma 12.22.16 | `toric.py` at $p = 13, 37, 41, 43, 47$ | `indep12.py` at the replay primes of $S(p)$ |
+| Propositions 12.22.24 and 12.22.26 | `certify_all.py` with `pverify.py` | `chartcheck.py` at $p = 37, 10007$; rerun by the referee |
+| Proposition 12.22.27 | `cert_tr.py` | rerun by the referee |
+| Theorem 12.22.29 | the hand lemmas with the three rows above | `gen12.py` and `indep12.py`, $p = 13, 23, 37, 41, 43, 97$ |
+| Theorem 12.22.33 | the integer certificate (`item1.py`) | `eng4.py` with `verify13.py`; `cross3d.py`; `gb4.py` |
+| Theorem 12.22.35 | Theorems 12.22.29 and 12.22.33; `sweep13.py` for $13 \le p \le 31$ | `glob.py`, $p = 13, 17, 19, 23, 29, 31, 37, 47, 59, 79, 89, 107$ |
