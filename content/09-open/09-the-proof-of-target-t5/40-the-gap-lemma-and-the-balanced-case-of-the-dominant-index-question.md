@@ -465,7 +465,7 @@ This statement is not in Lean. The Lean proposition it describes is open.
 3. The termination of peeling with an error, the condition $(A_L)$ after peeling, and the region (c) of Theorem 9.36.13. By Proposition 9.40.16 they matter for a step only inside (Bal).
 4. The boundary $\rho = \chi$ of the region (b) of Theorem 9.36.13 when $(A_L)$ fails, in the balanced case with $s_g = D_B \ge \chi$ (Proposition 9.40.18, part 2).
 5. The region (A4) with $\chi = 0$: whether the class can contain a t-coordinate with the distance $0$. This item is now settled: it cannot, in every degree (Theorem 9.42.4).
-6. The case without independence. The gap lemma needs Proposition 9.28.45, and so the independence of $(t_1, t_2)$.
+6. The case without independence. The gap lemma needs Proposition 9.28.45, and so the independence of $(t_1, t_2)$. Theorem 9.45.14 proves it without (H), when $(B_2, N_2, t_1)$ is still a frame, at the loss $\Delta = \operatorname{dist}(t_1, B_2) - \operatorname{dist}(t_1, h(K_0))$ in the threshold.
 7. The Lean proposition `GeneratorStepSecondLevel` (Remark 9.40.19).
 
 ### Exercises
@@ -485,7 +485,7 @@ This statement is not in Lean. The Lean proposition it describes is open.
 2. It does not decide (Bal). In particular it does not decide (D-aa), or (D-33) with $s_g = 0$.
 3. It does not prove that peeling with an error terminates, and it does not decide the region (Dom) when no $F_b$ is a polynomial maximizer.
 4. It does not decide the boundary $\rho = \chi$ of the region (b) of Theorem 9.36.13 when $(A_L)$ fails, or the region (A4) with $\chi = 0$. Theorem 9.42.4 settles the region (A4) with $\chi = 0$.
-5. It does not treat pairs $(t_1, t_2)$ that are not independent over $h(K_0)$.
+5. It does not treat pairs $(t_1, t_2)$ that are not independent over $h(K_0)$. Section 9.45 gives the gap lemma for such pairs at a loss (Theorem 9.45.14).
 6. It does not prove or refute the Lean proposition `GeneratorStepSecondLevel`.
 
 ### The next step
