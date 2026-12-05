@@ -147,7 +147,7 @@ So the element $V'$, which is very near $t_1$, gives the henselization of $F$ wi
 ### What this section does not prove
 
 - It does not prove local uniformization or resolution of singularities in characteristic $p$ in dimension 4 or more. These problems stay open.
-- It does not treat a field $F$ that is not in the closure of a field $k(x, t_1)$ with $t_1$ immediate over $K_0$. In particular it does not treat two levels of immediate elements (Theorem 3.57.8, which is conditional on Hypothesis 3.57.7).
+- It does not treat a field $F$ that is not in the closure of a field $k(x, t_1)$ with $t_1$ immediate over $K_0$. In particular it does not treat two levels of immediate elements (Theorem 3.57.8, whose part 3 uses Hypothesis 3.57.7, which holds by Theorem 4.1.2, part 1).
 - It does not decide whether the field of Example 8.9.5 is in the complete case of Section 2.7 for some Abhyankar subfield. So it does not prove a new case of the kernels of Conjectures 2.7.10 to 2.7.12.
 - It does not give the Lean proof of Corollary 8.1.3 and of the closure form of Theorem 8.1.2. Section 8.10 describes them.
 

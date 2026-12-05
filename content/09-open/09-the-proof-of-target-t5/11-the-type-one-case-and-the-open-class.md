@@ -72,7 +72,7 @@ This statement is not in Lean.
 
 (2) If (c) holds with $L_{t_i}$, then $t_{3-i} \in \hat F$ is algebraic over $L_{t_i}$. This gives (b). Let (b) hold, with $t_{3-i}$ algebraic over $L_{t_i}$. Then $F = K_0(t_i)(t_{3-i})$ is algebraic over $L_{t_i}$. Since $\lambda_1 < \infty$ and $\lambda_2 < \infty$, Proposition 9.8.6 gives $t_i \notin \operatorname{cl}(\emptyset)$. Theorem 9.10.9 with $u = t_i$ gives (C). Part 3 gives (c) from (a). $\square$
 
-If $\lambda_1 = \infty$, then $t_1 \in \bar K_0 \subseteq L_{t_2}$, and (C) holds at $t_2$ (the proof of Theorem 9.10.16, part 2, case 1). Part 3 shows that, under (C), Theorem 9.10.3 alone gives the step from $\hat F = L_V$ to a generator. The direction (b) to (a) still needs Theorem 9.10.9.
+If $\lambda_1 = \infty$, then $t_1 \in \bar K_0 \subseteq L_{t_2}$, and (C) holds at $t_2$ (the proof of Theorem 9.10.16, part 2, case 1). Part 3 shows that, under (C), Theorem 9.10.3 alone gives the step from $\hat F = L_V$ to a generator. The direction (b) to (a) still needs Theorem 9.10.9. Theorem 9.65.3, part 2, extends the "if" half of part 3 to each $W \in \hat F \setminus \hat F^p(x)$, under (C) for any coordinates, without Theorem 4.1.2.
 
 **Corollary 9.11.4 ($p$-generating pairs).** Assume the data of T5-R. Let $u, v \in \hat F$ with $\hat F = \hat F^p(x, u, v)$. For example, take $u, v \in F$ with $F = K_0(u, v)$. Then (C) holds if and only if $\hat F$ is finite over $L_u$ or over $L_v$.
 
@@ -209,7 +209,7 @@ So the ping-pong of Question 9.7.8 is symmetric from the start. For a field of (
 
 1. $\partial_1$ is continuous if and only if $t_1 \notin \hat F^p(x, t_2)$. The same holds for $\partial_2$ and $t_2 \notin \hat F^p(x, t_1)$.
 2. $[\hat F : \hat F^p] = p^{m+2}$ if and only if both $\partial_1$ and $\partial_2$ are continuous.
-3. If $[\hat F : \hat F^p] = p^{m+2}$, then (C) fails. If (C) holds and $i \in \{1, 2\}$ has $t_i \notin \hat F^p(x)$, then $\partial_{3-i}$ is not continuous. Lemma 9.62.3 extends the first claim to condition (C) for any coordinates.
+3. If $[\hat F : \hat F^p] = p^{m+2}$, then (C) fails. If (C) holds and $i \in \{1, 2\}$ has $t_i \notin \hat F^p(x)$, then $\partial_{3-i}$ is not continuous. Lemma 9.62.3 extends the first claim to condition (C) for any coordinates. Theorem 9.65.3 shows that (C) for any coordinates whose values form a basis of $\Gamma$ is (C) for $x$, at every $p$-degree.
 
 Status: a result of this project, with the cited input of Lemma 9.11.2, Theorem 9.11.3, Lemma 9.8.19 and Proposition 9.8.20. The proof in this section has not had an outside reading.
 
