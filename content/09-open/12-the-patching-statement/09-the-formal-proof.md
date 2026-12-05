@@ -337,9 +337,16 @@ Box E9n is the Lean work of Section 12.15 (pull requests #857 to #938). Some lem
 | Proposition 12.16.36, part 2, and the algebraic core of part 1 | `Singularity.T8KernelOneCore.subset_invertibleLocus_of_isIso_over`, `Singularity.T8KernelOneCore.exists_prime_ne_maximal_of_span_pair` | `Singularity/Valuation/T8KernelOneCore.lean` | proved on main |
 | Conjecture 12.16.37 ($\mathrm{K1}^{\log}$) | `Singularity.WeakPrincipalizationFourQPLog` | `Singularity/Statements/PrincipalizationQP.lean` | stated and open |
 | Theorem 12.16.38 | `Singularity.weakPrincipalizationFourQP_of_log` | `Singularity/Statements/PrincipalizationQP.lean` | stated and open |
+| Example 12.16.30, part 1, the critical points of $g_0$ | `Singularity.T8KernelOneCrit.pderiv_g0`, `Singularity.T8KernelOneCrit.g0_crit_y_eq_zero`, `Singularity.T8KernelOneCrit.g0_second_crit` | `Singularity/Valuation/T8KernelOneCrit.lean` | proved on main |
+| The critical points of the slices $g_c = (w^2 - y^3)^2 + c w^5$ of case (R) | `Singularity.T8KernelOneCrit.pderiv_gc`, `Singularity.T8KernelOneCrit.gc_crit_y_eq_zero`, `Singularity.T8KernelOneCrit.gc_crit_w`, `Singularity.T8KernelOneCrit.gc_crit_eq`, `Singularity.T8KernelOneCrit.cusp_identity`, `Singularity.T8KernelOneCrit.cusp_crit` | `Singularity/Valuation/T8KernelOneCrit.lean` | proved on main |
+| Corollary 12.16.43, part 1, with $c = q = 0$ and $k$ algebraically closed | `Singularity.T8KernelOneCaseS.WeakPrincipalizationTestCaseProduct` | `Singularity/Valuation/T8KernelOneCaseS.lean` | named Prop, proved on paper given [CJS20] |
+| Example 12.16.44, part 1, with $c = q = 0$ and $k$ algebraically closed | `Singularity.T8KernelOneCaseS.WeakPrincipalizationCaseS` | `Singularity/Valuation/T8KernelOneCaseS.lean` | named Prop, proved on paper given [CJS20] |
+| Example 12.16.44, part 1, from Corollary 12.16.43, part 1, for $p \ge 7$ | `Singularity.T8KernelOneCaseS.weakPrincipalizationCaseS_of_testCaseProduct` | `Singularity/Valuation/T8KernelOneCaseS.lean` | proved on main |
 | The other statements of Section 12.16 | none | none | not formalized |
 
 The handbook proves Theorem 12.16.38. In Lean its claim is a named Prop, and no file proves it yet. The proof needs blowups, and Mathlib has none.
+
+The rows for Example 12.16.30 and for Corollary 12.16.43 and Example 12.16.44 come from tamnd/singularity-lean#1019. The two named Props are the kernel K1 for single pairs on $\mathbb{A}^4_k$. The handbook proves them through Theorem 12.16.40, given [CJS20, Theorem 0.3], and Lean does not prove them. They are not axioms. The reduction theorem takes the first Prop as a hypothesis.
 
 ### Section 12.17
 
