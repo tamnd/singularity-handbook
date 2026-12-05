@@ -4,6 +4,14 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Chapter 14 (The assembly of the open problem): Section 14.10 (Routes to the kernel G). It tests six routes to kernel G and gives for each what it proves, where it stops in dimension 4 and what it leaves. Theorem 14.10.3 splits G, given local uniformization over algebraically closed fields, into a descent along one $p$-th root of a constant and a Galois descent over a perfect field. Proposition 14.10.4 shows that a Galois extension of the constants acts freely. Lemma 14.10.6 and Propositions 14.10.8, 14.10.10 and 14.10.11 descend a model along the vector field of the inseparable step. Proposition 14.10.16 restates [KK09, Theorem 1.2] as two descents. Corollary 14.10.20 gives the smallest open form of G. Two worked examples over $\mathbb{F}_p(t)$ and $\mathbb{F}_p(s, t)$. G stays open.
+
+### Changed
+
+- Volume 9, Chapter 14: the chapter introduction lists Section 14.10.
+
 ## [0.14.3] - 2026-12-05
 
 ### Added
