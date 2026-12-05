@@ -16,7 +16,7 @@ Section 14.16 reduced Iso($F_n/F$) for the test valuation of Example 14.9.20 to 
 4. A fixed level fails for the proof of Theorem 3.58.7 (Example 14.17.12). The element $y - s_n$ of $F_n$ has a value outside $\Gamma_{E_n}$, so no state of the form used in that proof makes it a monomial.
 5. With Theorem 14.17.10, M($F$) is equivalent to a descent of states along the tower (Proposition 14.17.14). This is a reformulation. It shows that the open part is a descent inside the henselization, of the same kind as statement 2.
 
-Statement 1 of Remark 14.14.16 stays open for the test valuations, and so do statement 2, Iso($F_n/F$) and DM($F_n$). We do not know whether M($K$) gives DM($K$) in rational rank one (Question 14.17.6). The section does not prove local uniformization for either test valuation.
+Statement 1 of Remark 14.14.16 stays open for the test valuations, and so do statement 2, Iso($F_n/F$) and DM($F_n$). We do not know whether M($K$) gives DM($K$) in rational rank one (Question 14.17.6). Section 14.18 studies this question and the second test valuation. The section does not prove local uniformization for either test valuation.
 
 ### The setting
 
@@ -67,7 +67,7 @@ Case $r \ge 1$. The values $\nu(z_1), \dots, \nu(z_r)$ generate a finitely gener
 
 $K$ has a state by hypothesis. So M($K$) holds. $\square$
 
-The proof uses only part of DM: one function becomes a unit times a monomial in a regular model over a given one. The denominator plays no role. So in rational rank one, this weak form of DM already gives M.
+The proof uses only part of DM: one function becomes a unit times a monomial in a regular model over a given one. The denominator plays no role. So in rational rank one, this weak form of DM already gives M. Proposition 14.18.2 removes the hypothesis on the rational rank: for each field with a state, M is equivalent to this weak form of DM.
 
 **Corollary 14.17.3 (DM on the Kummer tower contains the goal).** Let $(F, \nu)$ be the pair of Example 14.9.20, and let $F_n$ be as in the setting.
 
@@ -119,7 +119,7 @@ Status: open.
 
 Lean: not in Lean.
 
-By Proposition 14.17.2, a positive answer would make DM and M equivalent in rational rank one, for fields with a state. Then statement 1 of Remark 14.14.16 for Example 14.9.20 would give DM($F_n$), and Corollary 14.16.10 would give local uniformization of that test valuation without statement 2. Remark 14.16.13 explains why the property M does not give a monomial denominator directly.
+By Proposition 14.17.2, a positive answer would make DM and M equivalent in rational rank one, for fields with a state. Then statement 1 of Remark 14.14.16 for Example 14.9.20 would give DM($F_n$), and Corollary 14.16.10 would give local uniformization of that test valuation without statement 2. Remark 14.16.13 explains why the property M does not give a monomial denominator directly. Section 14.18 does not decide the question. It reduces it to one monomial element of a relative denominator ideal (Proposition 14.18.11), states the form for valuations of rank one (Question 14.18.12), and names the obstruction (Remark 14.18.13).
 
 ### The Kummer tower
 
@@ -235,9 +235,9 @@ Lean: not in Lean.
 - It does not prove statement 1 of Remark 14.14.16 for either test valuation. Theorem 14.17.10 proves M along the tower with a level shift that depends on the degrees of the data.
 - It does not prove statement 2 of Remark 14.14.16, Iso($F_n/F$), DM($F_n$) or SD($F_N/F$) for any test valuation.
 - It does not prove local uniformization of $\nu$ on $F$ for either test valuation. Corollary 14.17.11 gives it on $F_N$, with $N$ depending on the finite set.
-- It does not decide whether M($K$) implies DM($K$) (Question 14.17.6), or whether local uniformization on $F$ implies DM($F_n$).
+- It does not decide whether M($K$) implies DM($K$) (Question 14.17.6), or whether local uniformization on $F$ implies DM($F_n$). Section 14.18 does not decide this either.
 - It does not decide whether the test valuations are in $\mathcal{D}_3$.
-- Proposition 14.17.2 needs rational rank one. The section does not relate DM and M for Example 14.9.22.
+- Proposition 14.17.2 needs rational rank one. The section does not relate DM and M for Example 14.9.22. Section 14.18 does this: Proposition 14.18.2 holds in each rank, and Corollary 14.18.7 is the analogue of Corollary 14.17.3 for Example 14.9.22.
 - It does not prove kernel K3, kernel G, kernel P or Target T0.
 - Nothing in this section is in Lean.
 
@@ -247,7 +247,7 @@ Lean: not in Lean.
 - Proposition 14.17.2: proved here, given Lemma 14.17.1 and [Mat, Theorem 20.3].
 - Corollary 14.17.3: proved here, given Proposition 14.17.2, Theorem 14.14.13, Lemma 3.45.6, Corollary 14.16.10 and Corollary 14.15.9.
 - Remarks 14.17.4, 14.17.5 and 14.17.15: remarks.
-- Question 14.17.6: open.
+- Question 14.17.6: open. Section 14.18 does not decide it.
 - Lemmas 14.17.7 and 14.17.8: proved here, given Lemmas 14.14.9 and 14.14.10 and Theorem 14.14.13.
 - Proposition 14.17.9: proved here, given Lemmas 3.58.4, 3.58.6 and 3.45.17 and the proof of Theorem 3.58.7.
 - Theorem 14.17.10: proved here, given Lemma 14.17.7, Theorem 14.14.13, Theorem 3.48.7, Lemma 3.45.17 and the proof of Theorem 3.58.7. Its use of M($E_N$) has the status of Theorem 3.48.7.
