@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.14.5] - 2026-12-05
+
 ### Added
 
 - Volume 9, Chapter 12 (The patching statement): Section 12.20 gets a subsection that asks whether K2 can avoid relative strong factorization. Proposition 12.20.98 shows that the relative form $\mathrm{DF}_L^{\rm rel}$ gives $\mathrm{RSF}'$ at each point of $E_L$, so it is at least as hard as toric $\mathrm{RSF}_3$ over $k(t)$ (Corollary 12.20.99), and Proposition 12.20.100 shows that a proof that the free form needs $\mathrm{RSF}$ would prove toric $\mathrm{RSF}_3$ over $k(t)$. Lemma 12.20.101 gives the toric mechanism at lattice distance 1, and Proposition 12.20.102 makes the realized sets open and covers $c^{-1}(E_L)$ in the patch topology. Definition 12.20.103 and Proposition 12.20.104 show that what is left of the free form is the resolution statement $\mathrm{G2}^{\rm free}$, which gives $\mathrm{Fund}_4$ by itself, so it is not a new form of K2. Theorem 12.20.106 shows that Step 6 of Theorem 12.7.13 needs only the condition (A$^\natural$) on $H_2' \mathcal{O}_W$, which is no stronger than (A$^{\rm w}$) and depends on the output of K1 in Step 5, and Proposition 12.20.107 shows that its existential form is $\mathrm{Fund}_4$. Section 12.7 gets a paragraph before Remark 12.7.14 that refers to Theorem 12.20.106 (#736).
