@@ -435,7 +435,7 @@ The case (Mb) is reached through the following fact. If $\mu_{F_b} > 0$ or $F_b$
 - (A3) $\rho < \chi$, $\rho \le w_1^0$ and $\rho \le 0$ give (Dom) with $b = b_0$.
 - (A4) $\chi \le \min(w_1^0, \rho)$ and $\chi \le 0$. This is the attained obstruction: $\mu_{F_0} = \chi$, $p \in M(F_0)$, and $D_B(F(W)) \ge \chi$.
 
-On (A4) we know the following. For $F = a_0 + a_1X + uX^p$, (A4) with $\chi < 0$ is an attained obstruction of Definition 9.35.1, and $D_B = \chi$ is attained by $F_0$ (Theorem 9.35.3, part 2). (A4) with $\chi = 0$ is case (iii) of Theorem 9.35.4, and $D_B \in \{0, \infty\}$ (Theorem 9.35.4, case (iii), and Proposition 9.32.3, part 2); $D_B = \infty$ is a case of (Mb). For degree at most $p$ with middle indices (the case (R1b) of Theorem 9.35.29) and $\chi < 0$, the upper bound part of the proof of Theorem 9.35.3, part 2, applies unchanged, because it uses only the indices $1$, $p$ and $ph > p$, and $F^{[ph]} = 0$. So $D_B = \chi$ there as well. Above degree $p$ with $\chi < 0$, the upper bound $D_B \le \chi$ is open. With $\chi = 0$, $D_B \in \{0, \infty\}$ in every degree.
+On (A4) we know the following. For $F = a_0 + a_1X + uX^p$, (A4) with $\chi < 0$ is an attained obstruction of Definition 9.35.1, and $D_B = \chi$ is attained by $F_0$ (Theorem 9.35.3, part 2). (A4) with $\chi = 0$ is case (iii) of Theorem 9.35.4, and $D_B \in \{0, \infty\}$ (Theorem 9.35.4, case (iii), and Proposition 9.32.3, part 2); $D_B = \infty$ is a case of (Mb). For degree at most $p$ with middle indices (the case (R1b) of Theorem 9.35.29) and $\chi < 0$, the upper bound part of the proof of Theorem 9.35.3, part 2, applies unchanged, because it uses only the indices $1$, $p$ and $ph > p$, and $F^{[ph]} = 0$. So $D_B = \chi$ there as well. Above degree $p$ with $\chi < 0$, the upper bound $D_B \le \chi$ is open. With $\chi = 0$, $D_B \in \{0, \infty\}$ in every degree. If $D_B = 0$, it is attained by $F_0(W)$ (Remark 9.68.7).
 
 Status: a result of this project from the research notes p9, checked by the referee report on them. We use the repair of the report on the paragraph on (A4): the case $\chi = 0$ gives only $D_B \in \{0, \infty\}$, and the case (R1b) needs the extension of the upper bound of Theorem 9.35.3, part 2.
 
@@ -526,8 +526,8 @@ This statement is not in Lean. The Lean proposition it describes is open.
 1. It does not prove T5-HR in any new cell. It proves the form (b) of Theorem 9.28.27 for more defect steps: those in case $(\alpha)$ in some standard frame, and those with a representative in a region (T) or (Mb) of Theorem 9.38.18.
 2. It does not decide $(M\beta)$ or $(D\beta\beta)$. It does not show that they occur, or that they do not.
 3. It does not prove $(A_L)$ on the boundary of Corollary 9.38.15, part 2, and it does not prove that peeling with an error terminates.
-4. It does not decide the region (Dom) when the supremum is not attained by some $F_b$, or when the tie hypothesis fails.
-5. It does not decide (A4) above degree $p$ with $\chi < 0$, or the last region of (III) with $D_B = 0$.
+4. It does not decide the region (Dom) when the supremum is not attained by some $F_b$, or when the tie hypothesis fails. When the tie hypothesis fails at $D_B < 0$, Theorem 9.68.1 shows that the class contains no t-coordinate.
+5. It does not decide (A4) above degree $p$ with $\chi < 0$, or the last region of (III) with $D_B = 0$. Section 9.68 decides the last region of (III) at $D_B = 0$ for classes that also meet $B + BW + BW^p$ (Corollary 9.68.10).
 6. It does not prove or refute the Lean proposition `GeneratorStepSecondLevel`.
 
 ### The next step
