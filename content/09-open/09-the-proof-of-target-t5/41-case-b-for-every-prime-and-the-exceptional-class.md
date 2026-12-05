@@ -203,6 +203,8 @@ This statement is not in Lean.
 
 (5) The pair $(Y, z)$ is a generalized Hahn datum with $e_n = -\delta_n$ and $\lambda = 0$. Since $h(B)$ is algebraically maximal by part 3, Proposition 9.39.7 gives cell 3 for $F^\flat$, M($F^\flat$) and M($F^\sharp$), for every $\tau$. A field with M is not in (O2) (Remark 9.19.1). A datum of Hahn type is a generalized Hahn datum with $\lambda = 0$ and $z \in H$, and its field is $F^\flat$. By part 4, $z$ is not in regime (A), so it lies in regime (b0) or (b1), and Corollary 9.39.8, part 1, gives cell 3 with the good pair $(t_2, t_1)$ and M. For $p = 2$, (H1') is (H0), so this is Corollary 9.33.54. $\square$
 
+Section 9.48 carries parts 1 and 3 to the second level through the canonical series of Section 9.37. With $\lambda_1 \in \Gamma$, (H0) and (H2) for the series of $t_1$ make $N_1$ p.i.-maximal, so no purely inseparable step of $N_2$ is descended for $(t_1, t_2)$ (Corollary 9.48.3). With (H1'), (H2) and (SEP) for the series of a first coordinate $s_1$, the pair $(s_1, s_2)$ is a henselian good pair (Corollary 9.48.10).
+
 So under (H1'), (H2) and (SEP) the base side of Section 9.33 is complete for every prime. Theorem 9.34.15 stays true, but no result depends on it any more.
 
 **Example 9.41.6 (E5 with $p = 3$).** Let $p = 3$, $\Gamma_0 = \mathbb{Z} + \mathbb{Z}\sqrt3$ with the basis $1, \sqrt3$, $\delta_n = (7 - 4\sqrt3)^n$, $c_n = 1$ and $\Delta = \Gamma_0$. Write $(a, b)$ for $a + b\sqrt3$. The classes of $\delta_1, \delta_2, \delta_3$ are $(1, 2)$, $(1, 1)$, $(1, 0)$, with period $3$, so $R = \{(1,0), (1,1), (1,2)\}$, and (H0), (H1') and (H2) hold (Example 9.33.38). Take $c = uY + u^2Y^2$. Its $Y$-degree is $2$, so it is in Case B. In (33.5) the term $uY$ has $\tau = (1, 0)$ and $l = 1$, and the term $u^2Y^2$ has $\tau = (2, 0)$ and $l = 2$. So $x = c^{1/3} = F(Z)$ with
@@ -346,6 +348,8 @@ This statement is not in Lean.
 Status: a result of this project from the research notes of round 30, checked by the referee report on them. Whether $h(B)$ has a proper immediate separable algebraic extension over a one-class base was open here. Corollary 9.44.3 shows that it has one.
 
 This statement is not in Lean.
+
+The proof of Proposition 9.41.11, part 1, works for every field $B$ and every element $z$ transcendental over $B$. Proposition 9.48.1 states this general form and applies it to the data of Target T5.
 
 ### Part E. Other bases
 

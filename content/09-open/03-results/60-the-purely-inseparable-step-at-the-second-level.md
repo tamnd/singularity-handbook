@@ -291,6 +291,8 @@ Status: a summary. Each entry cites a statement of this section.
 
 This statement is not in Lean.
 
+Section 9.48 gives two necessary conditions for a dense step for any data of Target T5: $\hat N_2/N_2$ is not separable, and some derivation of the $p$-basis $(x, t_1, t_2)$ of $N_2$ is not continuous (Proposition 9.48.6). For Example 3.60.14 this is the derivation $\partial_{t_1}$ (Example 9.48.7).
+
 ### The $p$-degree of the closure
 
 **Proposition 3.60.19 ($p$-degree of a closure).** Let $y_1, \dots, y_r \in H$, let $x, y$ be algebraically independent over $k$, and let $N = h(k(x, y))$. Then $\hat N = \hat N^p[x, y]$, $m \le \operatorname{pdeg}(\hat N) \le m + r$, and $\hat N/N$ is separable if and only if $\operatorname{pdeg}(\hat N) = m + r$.
