@@ -143,6 +143,8 @@ Both conclusions contradict $F \in$ (O). So (C) fails for $E'$, and $E'$ has no 
 
 (4) Lemma 3.45.8 applies with $K = E'$, because $F \subseteq E'^h$ is finite over $E'$. So M($F$) holds. Corollary 9.46.3 for $E'$ and the pair $(u, v)$ gives $E' \subseteq \operatorname{cl}(u) \cap \operatorname{cl}(v)$. So the data $(x, u, v)$ are bi-closed, and $E'$ lies in (O1-bi) by part 3. The fields $\operatorname{cl}(u)$ and $\operatorname{cl}(v)$ are algebraically closed (Lemma 9.8.2, part 1), and $F$ is algebraic over $E'$, so $F \subseteq \operatorname{cl}(u) \cap \operatorname{cl}(v)$. Finally $\hat E' = \hat F$, so $E'$ has the same $p$-degree of its completion as $F$. $\square$
 
+Theorem 9.66.6 extends this to the pairs of Setting G with $\tau_x = 1$ in the class $(\mathrm O)_G$ of Section 9.66.
+
 A general subfield $E'$ with $F \subseteq E'^h$ need not contain $K_0$. Then $x$ are not coordinates of data of Target T5 for $E'$, and (O) is not defined for $E'$. The next proposition replaces Proposition 9.62.5 for such subfields, on fields of full $p$-degree.
 
 **Proposition 9.62.6 (the henselization class and chains of tools).** Let $F$ lie in (O) with $[\hat F : \hat F^p] = p^{m+2}$. Then the following hold for each $E' \in \mathcal H(F)$.

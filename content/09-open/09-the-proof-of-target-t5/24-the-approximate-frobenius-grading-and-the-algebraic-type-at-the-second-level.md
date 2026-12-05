@@ -312,7 +312,7 @@ This statement is not in Lean.
 
 *Proof.* Put $u = t'_1 \in F$ and $v = t'_2 \in N_2 = F^h$. Condition 1 is part of Definition 9.24.17, part 1. Condition 2 holds, since $F \subseteq N_2 = h(k(x, u, v))$. Condition 3, case (a), holds by Lemma 9.24.15. Condition 4: suppose $\operatorname{dist}(v, k(x, u)^{ac}) = \infty$. Then $v$ lies in the closure of $K_0(u)^{ac}$, which is $\operatorname{cl}(u)$. So $k(x, u, v) \subseteq \operatorname{cl}(u)$. The field $N_2$ is algebraic over $k(x, u, v)$ and $\operatorname{cl}(u)$ is algebraically closed, so $F \subseteq N_2 \subseteq \operatorname{cl}(u)$, against $\tau(F) = 2$. $\square$
 
-So (TERM) and (SLE$_w$) differ in one point: (SLE$_w$) asks that one coordinate of the pair lies in $F$. The next results show that this is the point where M is decided. On (O2) no henselian good pair with $t'_1 \in F$ exists, because no field of (O) has an exchange pair (Proposition 9.46.1). Correction (Section 9.60): when $\tau = 2$ the point is empty. Then (TERM) and (SLE$_w$) are equivalent for each field, and on (O2) no henselian good pair exists at all (Corollary 9.60.7). The difference matters only when $\tau = 1$ (Remark 9.60.14).
+So (TERM) and (SLE$_w$) differ in one point: (SLE$_w$) asks that one coordinate of the pair lies in $F$. The next results show that this is the point where M is decided. On (O2) no henselian good pair with $t'_1 \in F$ exists, because no field of (O) has an exchange pair (Proposition 9.46.1). Correction (Section 9.60): when $\tau = 2$ the point is empty. Then (TERM) and (SLE$_w$) are equivalent for each field, and on (O2) no henselian good pair exists at all (Corollary 9.60.7). When $\tau = 1$, Proposition 9.24.20 holds in the form of Corollary 9.66.10. The difference between (TERM) and (SLE$_w$) lies on the fields of (O1) with a henselian good pair, where the pair is in configuration (R) and breaks the exchange property (Section 9.66).
 
 ### Part B. The termination and the property M
 
@@ -608,7 +608,7 @@ The first target is (SEP), through the form (b) of Theorem 9.28.27 for one step 
 
 Second, as a short side question with a fixed time limit: does the grading at the second level imply FIN? It holds on (O2) (Proposition 9.24.13), so a positive answer would give FIN on (O2), which is statement (a) of Corollary 9.19.6. Proposition 9.24.11 suggests that FIN is stronger, so the chance of a full proof is low.
 
-Third, Question 3.59.15. It is the bridge from (TERM) to M (Corollary 9.24.22) when $\tau = 1$, but it pays off only together with (TERM). When $\tau = 2$ it is not needed (Section 9.60).
+Third, Question 3.59.15. It is the bridge from (TERM) to M (Corollary 9.24.22) when $\tau = 1$, but it pays off only together with (TERM). When $\tau = 2$ it is not needed (Section 9.60). When $\tau = 1$, (TERM) with the exchange property (EX-O) on the fields of (O) makes the part of (O) with $\tau = 1$ empty, and under (TERM) the two are equivalent (Corollary 9.66.14).
 
 Last, (TERM) on cell 4, and only when a field of cell 4 is found, for example from Question 9.21.28. No field of cell 4 is known, so there is nothing to test, and by Proposition 9.24.24, part 5, the exclusion methods for (O2) cannot see the difference.
 

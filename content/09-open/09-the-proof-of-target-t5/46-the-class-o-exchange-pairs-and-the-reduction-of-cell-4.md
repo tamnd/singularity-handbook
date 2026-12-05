@@ -252,13 +252,13 @@ The constant $C$ is a Lipschitz constant for $G$ on the set of the elements of v
 ### What stays open
 
 1. Whether (O2) is empty (Question 9.11.18).
-2. (N1): whether the data of each field of (O) with $\tau(F) = 1$ are bi-closed. Under FIN at $k(x, t_2)$ on (O1), and relative to [KT18, Lemma 2.4], this is (N1'): whether some field of (O1-W, cont) has $F \not\subseteq \operatorname{cl}(t_1)$.
-3. (N2): whether M holds on (O1-bi). It splits into (N2-disc), on the part (O1-bi, disc) where $\partial_1$ or $\partial_2$ is not continuous, and (N2-cont), on the rest (Theorem 9.62.12). On (O1-bi, cont) the tools listed in Proposition 9.62.6 give M only through Question 3.45.16. On (O1-bi, disc), and for $m = 2$, M follows from (D3) (Theorem 9.62.10). Under FIN at both bases, relative to [KT18, Lemma 2.4], (O1-bi, disc) is empty (Corollary 9.15.18, part 3).
+2. (N1): whether the data of each field of (O) with $\tau(F) = 1$ are bi-closed. Under FIN at $k(x, t_2)$ on (O1), and relative to [KT18, Lemma 2.4], this is (N1'): whether some field of (O1-W, cont) has $F \not\subseteq \operatorname{cl}(t_1)$. (N1) is the exchange property at $(t_1, t_2)$ on (O1) (Remark 9.55.4). It follows from the exchange property (EX-O) on the fields of (O) with $\tau = 1$ (Corollary 9.66.14), and a henselian good pair on (O1) breaks the exchange property at $(t'_1, t_2)$ (Section 9.66). The exchange property for all data of T5-R with $\tau = 1$ is false (Theorem 9.71.8). If the field of Theorem 9.71.8 lies in cell 4 and has no datum of Theorem 9.4.6, then (N1) fails.
+3. (N2): whether M holds on (O1-bi). It splits into (N2-disc), on the part (O1-bi, disc) where $\partial_1$ or $\partial_2$ is not continuous, and (N2-cont), on the rest (Theorem 9.62.12). On (O1-bi, cont) the tools listed in Proposition 9.62.6 give M only through Question 3.45.16. On (O1-bi, disc), and for $m = 2$, M follows from (D3) (Theorem 9.62.10). Under FIN at both bases, relative to [KT18, Lemma 2.4], (O1-bi, disc) is empty (Corollary 9.15.18, part 3). (TERM) on (O1-bi) is a failure of the exchange property (Section 9.66).
 4. Whether a field of (O) with bi-closed data exists.
 5. On cell 4 with $\tau(F) = 2$: whether M($F$), or equivalently a datum of Theorem 9.4.6, gives an exchange pair. More generally, whether (WSLE) implies (SLE$_w$).
 6. The cell of the members of Theorem 9.44.6: cell 3 or cell 4.
 7. (GOOD') on (O2), and a passage from a good marked state of kind (α), (β) or (γ) to M($F$) with no exchange pair.
-8. Block (b), the distance condition $\operatorname{dist}(\eta, V_0^{ac}) < \infty$, on (O1).
+8. Block (b), the distance condition $\operatorname{dist}(\eta, V_0^{ac}) < \infty$, on (O1). For henselian good pairs, the failing distance condition is configuration (R) of Section 9.66.
 9. (D3): for $m = 2$, whether each field of (O1-bi, disc) has a dense subfield of transcendence degree 3 that separably generates it (Section 9.62).
 
 ### Exercises

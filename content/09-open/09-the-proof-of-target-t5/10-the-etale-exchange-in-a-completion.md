@@ -188,6 +188,8 @@ This statement is not in Lean.
 
 *Proof.* The field $M = L_u(F) = L_u(t_1, t_2)$ is finite over $L_u$, so it is complete. It lies in $\hat F$, because $u \in \hat F$, and it contains $F$. So $M = \hat F$. Proposition 9.10.8, part 3, gives $V' \in \hat F \setminus \operatorname{cl}(\emptyset)$ with $\hat F = L_{V'}$. The extension $K_0(V')/K_0$ is immediate, because $V' \in \hat F$. So $F$ lies in the closure $\bar E_1$ of $E_1 = K_0(V')$, and Theorem 3.57.5 applies with $t_1 := V'$ and $s = 2$. Corollary 3.57.6 gives M($F$) and local uniformization. $\square$
 
+Theorem 9.10.9 holds in Setting G of Section 9.60, with $V \in F$ (Theorem 9.66.1).
+
 **Corollary 9.10.10 (condition (C), the gap and the exchange question).**
 
 1. The following are equivalent: (a) condition (C) holds at some $V \in \hat F$; (b) $\hat F = L_V$ for some $V \in \hat F$; (c) $F$ is separable algebraic over $L_u$ for some $u \in \hat F \setminus \operatorname{cl}(\emptyset)$; (d) $F$ is algebraic over $L_u$ for some $u \in \hat F \setminus \operatorname{cl}(\emptyset)$. If they hold, then M($F$) holds.
@@ -206,6 +208,8 @@ This statement is not in Lean.
 (3) In Proposition 9.8.22, $\hat F = L_u(\eta)$ with $\eta$ algebraic over $L_u$, so $F$ is algebraic over $L_u$. If $u \in \operatorname{cl}(\emptyset)$, then $L_u \subseteq \operatorname{cl}(\emptyset)$, and $F \subseteq \operatorname{cl}(\emptyset)$ because $\operatorname{cl}(\emptyset)$ is algebraically closed. Then $\tau(F) = 0$, against Proposition 9.8.6. So $u \in \hat F \setminus \operatorname{cl}(\emptyset)$, and Theorem 9.10.9 applies. This argument does not use that $\eta$ is inseparable over $L_u$.
 
 (4) The field $M$ is finite over $L_u$ and lies in $\hat F$. Proposition 9.10.8, part 2, with $W = \eta$ gives the first claim. Then $u \in M$ is algebraic over $L_\eta$. In Question 9.8.24 the elements $u, \eta \in F^h$ are transcendental over $K_0$ with finite distances to $K_0$, so they lie outside $\operatorname{cl}(\emptyset)$ by Proposition 9.8.6. In the inseparable case of Proposition 9.8.22, $u \notin \operatorname{cl}(\emptyset)$ by the proof of part 3, $\eta \notin \operatorname{cl}(\emptyset)$ by its part 3 and Proposition 9.8.6, $M = L_u(\eta) = \hat F$, and $\eta \notin \hat F^p(x)$ by its part 1. $\square$
+
+In Setting G, the Type I gap of part 2 at an element of $F$ is described by Proposition 9.66.5.
 
 The results from Lemma 9.10.1 to Proposition 9.10.8, and Proposition 9.8.6, hold with $\hat F$ replaced by the completion $\hat L$ of any field $L$ with $K_0 \subseteq L \subseteq \tilde\Omega$ that is immediate over $K_0$. This also holds when $\lambda_2 = \infty$, as long as $m \ge 2$ (Proposition 9.51.1). The field $\hat L$ can be finite over $L_u$ and not contained in $\hat F$. Theorem 9.51.2 uses this to treat the finite immediate extensions of $N_2$.
 
