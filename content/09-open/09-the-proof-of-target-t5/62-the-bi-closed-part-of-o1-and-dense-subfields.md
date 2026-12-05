@@ -20,7 +20,7 @@ We prove five main facts.
 4. So (N2) splits into (N2-cont) and (N2-disc) (Theorem 9.62.12). Under FIN at both bases, relative to [KT18, Lemma 2.4], the part (N2-disc) is empty.
 5. On the bi-closed Krasner limit field of Section 9.58, built with small enough multipliers, the derivation $\partial/\partial x_1$ over $k(x_2, \dots, x_m, t_1, t_2)$ is not continuous (Proposition 9.62.13). So the first obstruction to the density of this subfield goes away. For $m = 2$ its density would give M for the field.
 
-These facts correct the remark after Theorem 9.46.5. Its argument excludes (C) at the coordinates $x$, Theorem 9.4.6, Theorem 9.10.9 at the coordinates $x$, and exchange pairs. It excludes nothing else. On the part of (O1-bi) where a derivation is not continuous, the routes of fact 3 and condition (C) for other coordinates are not excluded. On the other part, the claim of the remark holds for the listed tools, also with a positive answer to Question 3.45.16 as an extra tool (Section 9.72), but its proof needs Lemma 9.62.3 and Proposition 9.62.6. We correct the remark and item 3 of What stays open of Section 9.46 in place.
+These facts correct the remark after Theorem 9.46.5. Its argument excludes (C) at the coordinates $x$, Theorem 9.4.6, Theorem 9.10.9 at the coordinates $x$, and exchange pairs. It excludes nothing else. On the part of (O1-bi) where a derivation is not continuous, the routes of fact 3 and condition (C) for other coordinates are not excluded by this section. Section 9.65 excludes the route of Theorem 9.62.10 and (C) for other coordinates on all of (O) (Corollary 9.65.7). On the other part, the claim of the remark holds for the listed tools, also with a positive answer to Question 3.45.16 as an extra tool (Section 9.72), but its proof needs Lemma 9.62.3 and Proposition 9.62.6. We correct the remark and item 3 of What stays open of Section 9.46 in place.
 
 The section has five parts. Part A bounds the $p$-degree of a completion. Part B studies the subfields of $F$ through which M can come. Part C collects the structure of a field of (O1-bi). Part D splits (N2). Part E tests the route of dimension three on the field of Section 9.58.
 
@@ -103,7 +103,7 @@ Status: a result of this project from the n2 research notes, checked by the refe
 
 (2) Let $G$ be algebraic over the closure $\bar E'$ of such a field $E'$. Then $\bar E'(G)$ is finite over $\bar E'$, so it is complete. It lies in $\hat F$ and contains $G$, so it is $\hat G = \hat F$. Lemma 9.62.1, part 2, gives $[\hat F : \hat F^p] \le p^{m+1}$, a contradiction. Now take coordinates $x' \subseteq G$ with values linearly independent over $\mathbb{Q}$. They have at most $m$ elements, as in part 1. The hypotheses of the four results each make $G$ algebraic over the closure of such a field. In Theorem 3.57.5 and Corollary 3.57.6, $G$ lies in the closure of $k(x', t_1)$. In Theorem 3.57.8, $G$ is finite over $k(x', t_1)(t_2, \dots, t_s)$ with each $t_j$ in the closure of $k(x', t_1)$. In Corollary 3.57.11, $G$ lies in the closure of $F_1$, where $\operatorname{trdeg}_kF_1 = m_1 + 1$ and $m_1$ is the rational rank of $\nu(F_1^\times)$, so $m_1 \le m$. In Theorem 9.10.9 for data with coordinates $x'$, $G$ is algebraic over the closure of $k(x', u)$. Condition (C) is the case of Theorem 3.57.5. $\square$
 
-The class (O) is defined with the fixed coordinates $x$. Lemma 9.62.3 shows that on fields of full $p$-degree the choice of coordinates does not matter for (C). On fields where a derivation is not continuous, the lemma says nothing, and (C) for other coordinates is not excluded by the definition of (O).
+The class (O) is defined with the fixed coordinates $x$. Lemma 9.62.3 shows that on fields of full $p$-degree the choice of coordinates does not matter for (C). On fields where a derivation is not continuous, the lemma says nothing, and (C) for other coordinates is not excluded by the definition of (O). Theorem 9.65.3 closes this gap: (C) for any coordinates whose values form a basis of $\Gamma$ is (C) for $x$, with no hypothesis on the $p$-degree, so on (O) it fails for all coordinates.
 
 **Proposition 9.62.4 (dense subfields of a field of (O)).** Assume the data of Target T5, let $E' \subseteq F$ be dense in $F$ with $k \subseteq E'$, and put $s = \operatorname{trdeg}(F/E')$.
 
@@ -119,7 +119,7 @@ Status: a result of this project from the n2 research notes, checked by the refe
 
 (3) A separably generated extension of transcendence degree $0$ is finite and separable, so $F$ is not separably generated over $E'$. The extension $F/E'_s$ is finite and purely inseparable, so it is a tower of steps of degree $p$ of the stated form. Each field $E''$ of the tower contains $E'$, so it is dense in $F$. $\square$
 
-Case 3 never occurs at full $p$-degree (Proposition 9.72.3).
+Case 3 never occurs at full $p$-degree (Proposition 9.72.3). The case $s \ge 1$ of part 1 never occurs on (O) (Corollary 9.65.7, part 4).
 
 ### Part B. Subfields and steps
 
@@ -278,7 +278,7 @@ Status: a result of this project from the n2 research notes, checked by the refe
 
 (3) Here $\operatorname{trdeg}(F/E') \ge 1$, and Proposition 9.62.4, part 1, applies. $\square$
 
-The definition of (O) does not exclude such a base. Let $F$ lie in (O), and let $E'$ be as in the theorem with $\operatorname{trdeg}(F/E') = 1$ and a separating element $y_1$. Then $E'(y_1)$ is dense in $F$ and $F/E'(y_1)$ is finite and separable, so $F \subseteq h(E'(y_1))$ (Proposition 9.62.4, part 2). If M($E'$) holds, then M($E'(y_1)$) holds (Proposition 3.45.10). So $(E', y_1)$ has every property of a datum of Theorem 9.4.6 except one: $y_1 \in \hat E'$, so $\operatorname{dist}(y_1, E'^{ac}) = \infty$. This is what Corollary 9.11.9, part 1, asks for every pair $(B, \eta)$ with M($B(\eta)$) on (O). Also $\operatorname{trdeg}_kE' = m + 1$ and $F \subseteq \hat E' \subseteq \operatorname{cl}(E')$, which is what Corollary 9.11.9, parts 1 and 3, asks. And $K_0 \not\subseteq E'$, so $E'$ gives no (C) at the coordinates $x$. We know no field of (O) with such a subfield $E'$.
+The definition of (O) does not exclude such a base. Let $F$ lie in (O), and let $E'$ be as in the theorem with $\operatorname{trdeg}(F/E') = 1$ and a separating element $y_1$. Then $E'(y_1)$ is dense in $F$ and $F/E'(y_1)$ is finite and separable, so $F \subseteq h(E'(y_1))$ (Proposition 9.62.4, part 2). If M($E'$) holds, then M($E'(y_1)$) holds (Proposition 3.45.10). So $(E', y_1)$ has every property of a datum of Theorem 9.4.6 except one: $y_1 \in \hat E'$, so $\operatorname{dist}(y_1, E'^{ac}) = \infty$. This is what Corollary 9.11.9, part 1, asks for every pair $(B, \eta)$ with M($B(\eta)$) on (O). Also $\operatorname{trdeg}_kE' = m + 1$ and $F \subseteq \hat E' \subseteq \operatorname{cl}(E')$, which is what Corollary 9.11.9, parts 1 and 3, asks. And $K_0 \not\subseteq E'$, so $E'$ gives no (C) at the coordinates $x$. We know no field of (O) with such a subfield $E'$, and there is none: a field of (O) has no dense subfield of transcendence degree at most $m + 1$ (Corollary 9.65.7).
 
 The second route is the dense purely inseparable step.
 
@@ -303,7 +303,7 @@ Status: a result of this project from the n2 research notes, checked by the refe
 
 *Proof.* (1) This is a split of a set. The $p$-degree of $\hat F$ does not depend on the order of the generators, and the swap keeps (O) and bi-closed data (Theorems 9.11.10 and 9.11.17). (2) This collects Remark 9.62.2, Theorem 9.62.10 and Proposition 9.62.11. Lemma 9.62.3 needs the full $p$-degree, so it says nothing here. (3) This collects Lemma 9.62.3, Proposition 9.62.4, part 1, and Proposition 9.62.6, parts 5 and 6. (4) This is Proposition 9.62.8, part 5, or Corollary 9.15.18, part 3, with Corollary 9.16.4, part 2. $\square$
 
-So the claim of the old remark after Theorem 9.46.5 holds on (O1-bi, cont) in this form: no finite chain of the listed tools gives M there, and a positive answer to Question 3.45.16 added as a tool does not change this (Section 9.72). On (O1-bi, disc), two routes of the handbook stay open. Under FIN at both bases, relative to [KT18, Lemma 2.4], only (O1-bi, cont) is left.
+So the claim of the old remark after Theorem 9.46.5 holds on (O1-bi, cont) in this form: no finite chain of the listed tools gives M there, and a positive answer to Question 3.45.16 added as a tool does not change this (Section 9.72). On (O1-bi, disc), two routes of the handbook stay open. Section 9.65 shows that the first of them, Theorem 9.62.10, and (C) for other coordinates have no instance on (O) (Corollary 9.65.7), so only the route of Proposition 9.62.11 remains. Under FIN at both bases, relative to [KT18, Lemma 2.4], only (O1-bi, cont) is left.
 
 ### Part E. The bi-closed Krasner limit field as a test case for (D3)
 
@@ -346,16 +346,16 @@ Step 4: conclusion. Suppose that $D$ is continuous on $F$. An additive map that 
 
 (4) By Theorem 9.58.7, parts 5 and 6, neither derivation is continuous, and a field of (O) of this form lies in (O1-bi). So it lies in (O1-bi, disc). $\square$
 
-Part 2 removes one obstruction. If $x_1$ lies in the closure of $E'$ and $D$ is continuous, then $\hat D$ vanishes on the closure of $E'$, because it vanishes on $E'$, but $\hat Dx_1 = 1$. So a continuous $D$ would rule out the density of $E'$, and part 2 shows that $D$ is not continuous. Part 3 gives a second necessary condition. For $m = 2$ it asks whether $\nu(x_1)$ lies in the value group of $k(x_2, t_1, t_2)$. This depends on the choice of the sequence $(\varepsilon_j)$ of Theorem 9.5.48, and we do not decide it. The field also has the dense subfields $P_1$ and $P_2$ of Proposition 9.62.11, so both routes of Theorem 9.62.12, part 2, apply to it.
+Part 2 removes one obstruction. If $x_1$ lies in the closure of $E'$ and $D$ is continuous, then $\hat D$ vanishes on the closure of $E'$, because it vanishes on $E'$, but $\hat Dx_1 = 1$. So a continuous $D$ would rule out the density of $E'$, and part 2 shows that $D$ is not continuous. Part 3 gives a second necessary condition. For $m = 2$ it asks whether $\nu(x_1)$ lies in the value group of $k(x_2, t_1, t_2)$. This depends on the choice of the sequence $(\varepsilon_j)$ of Theorem 9.5.48, and we do not decide it. The field also has the dense subfields $P_1$ and $P_2$ of Proposition 9.62.11, so both routes of Theorem 9.62.12, part 2, apply to it. Proposition 9.65.9, part 3, shows that the hypothesis of Proposition 9.62.13, part 3, never holds: $x_1$ does not lie in the closure of $E'$.
 
 ### What stays open
 
 1. (N2-cont): whether M holds on (O1-bi, cont). By Theorem 9.62.12, part 3, the tools of Proposition 9.62.6 give no M there, also with a positive answer to Question 3.45.16 as an extra tool (Corollary 9.72.4).
-2. (D3), and with it (N2-disc): for $m = 2$, whether each field of (O1-bi, disc) has a dense subfield of transcendence degree $3$ that separably generates it. For general $m$, whether such a subfield of transcendence degree $m + 1$ exists and has M.
-3. Whether (C) holds for other coordinates on some field of (O1-bi, disc), and whether (C) moves between coordinates that are not equivalent (Proposition 9.20.32).
+2. (D3), and with it (N2-disc): for $m = 2$, whether each field of (O1-bi, disc) has a dense subfield of transcendence degree $3$ that separably generates it. For general $m$, whether such a subfield of transcendence degree $m + 1$ exists and has M. Corollary 9.65.7 answers this: no field of (O) has such a subfield, so (D3) holds for $m = 2$ exactly when (O1-bi, disc) is empty.
+3. Whether (C) holds for other coordinates on some field of (O1-bi, disc), and whether (C) moves between coordinates that are not equivalent (Proposition 9.20.32). Theorem 9.65.3 answers both: (C) does not depend on the coordinates (Remark 9.65.5), so it fails for all coordinates on (O).
 4. Question 3.45.16 for $(P_i, t_i)$, and M($P_i$), on (O1-bi, disc).
 5. Whether (O1-bi, disc) is empty without FIN, and whether (O1-bi) has any field at all (Section 9.46, What stays open, item 4).
-6. For the field of Proposition 9.62.13: whether $x_1$ lies in the closure of $k(x_2, \dots, x_m, t_1, t_2)$, and for $m = 2$ whether $\nu(x_1)$ lies in the value group of $k(x_2, t_1, t_2)$. A yes to the first question for $m = 2$ gives M for this field. Whether the field lies in (O) is open too (Theorem 9.58.7, part 6).
+6. For the field of Proposition 9.62.13: whether $x_1$ lies in the closure of $k(x_2, \dots, x_m, t_1, t_2)$, and for $m = 2$ whether $\nu(x_1)$ lies in the value group of $k(x_2, t_1, t_2)$. A yes to the first question for $m = 2$ gives M for this field. Proposition 9.65.9, part 3, answers the first question with no. Whether the field lies in (O) is open too (Theorem 9.58.7, part 6).
 7. Proposition 3.60.17 and the tools of Sections 9.51, 9.60 and 9.66 can be added to the list of Proposition 9.62.6 on the full-$p$-degree part of (O) without changing parts 5 and 6 (Proposition 9.73.8). On (O1-bi, disc) the question stays open.
 
 ### Exercises
@@ -380,7 +380,7 @@ Part 2 removes one obstruction. If $x_1$ lies in the closure of $E'$ and $D$ is 
 
 ### The next step
 
-On (O1-bi, disc) the next step is to test (D3) on candidate fields, first on the field of Proposition 9.62.13: to find, for $m = 2$, a dense subfield of transcendence degree $3$ that separably generates the field, or to prove that none exists. A second step is Question 3.45.16 for the fields $P_i$, where the base has the same completion as $F$. On (O1-bi, cont) the listed tools give nothing, even with a positive answer to Question 3.45.16 (Section 9.72), so a new tool is needed there, or a proof that (O1-bi, cont) is empty.
+On (O1-bi, disc) the next step is to test (D3) on candidate fields, first on the field of Proposition 9.62.13: to find, for $m = 2$, a dense subfield of transcendence degree $3$ that separably generates the field, or to prove that none exists. Section 9.65 proves that none exists on any field of (O) (Corollary 9.65.7). A second step is Question 3.45.16 for the fields $P_i$, where the base has the same completion as $F$. On (O1-bi, cont) the listed tools give nothing, even with a positive answer to Question 3.45.16 (Section 9.72), so a new tool is needed there, or a proof that (O1-bi, cont) is empty.
 
 ### Status
 
