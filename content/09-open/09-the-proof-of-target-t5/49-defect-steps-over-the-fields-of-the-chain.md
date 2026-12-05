@@ -342,6 +342,8 @@ Status: a remark of this project from the research notes li, checked by the refe
 
 This statement is not in Lean.
 
+Over an algebraically maximal $E_z$, condition (ii) of Theorem 9.49.13 reduces to $\operatorname{dist}(\theta', K') = s_g/p$ (Remark 9.59.21).
+
 The twisted generator of Lemma 9.45.1 gives a third mechanism. Its statements in Section 9.45 are stated over $N_2$, but Lemma 9.45.1 is stated for arbitrary henselian fields, and the paragraph before Corollary 9.45.9 reads Lemma 9.45.2, part 1, and Theorem 9.45.7, parts 1 to 3, over $k(y)$. Proposition 9.45.5, case 3, and Proposition 9.45.11, part 1, are frame results, so they hold over $k(y)$ by tier (a). We now place the mechanism in the chain.
 
 **Theorem 9.49.15 (twisted pairs over $L_i$).** Let $z \in L_i$, let $E = E_z$, and let $(E, L_i, W)$ be a frame over $k(y)$. Let $\wp(\theta) = g$ be a defect step over $L_i$ whose class contains $a_1W + uW^p$ with $a_1, u \in E$, in the unattained obstruction with the numbers $\delta$ and $\chi_E$. (By Lemma 9.45.2 a representative $a_0 + a_1W + uW^p$ with an $E$-point reduces to this case.) Let $\theta'$ with $\theta' - \theta \in L_i$ satisfy $\wp(\theta') = a_1W + uW^p$, and put $s = \theta'/W$.
@@ -371,6 +373,8 @@ This statement is not in Lean.
 (5) The first claim is Corollary 9.45.9 with $s_1 = z$, or part 3. The clause (D) holds because $K' \subseteq E$ gives $\operatorname{dist}(s, K') \le \operatorname{dist}(s, E) = \delta < \infty$ by part 3. $\square$
 
 So the twisted pair keeps $L_{i + 1}$ henselian rational over $k(y)$ at a step where the partner $z$ fails. This is the condition for asking the widened question at the step $i + 1$ (Remark 9.45.10, item 3). But its generator $z$ never feeds the induction of Theorems 9.49.9 to 9.49.13. For $E = B_1$ or $E = B_2$, the twisted pair is needed only when $s_g = \chi_E$. For a base $E_z$ that is not a standard base, part 4 says nothing.
+
+Over an algebraically maximal $E_z$ the hypothesis of Theorem 9.49.15 never holds (Remark 9.59.21).
 
 ### Part F. What the chain condition reduces to
 

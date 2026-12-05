@@ -253,6 +253,8 @@ Status: open. It is a target from the H8 research notes, and the referee report 
 
 This statement is not in Lean.
 
+Section 9.59 removes Lemma 2.6.11 from Proposition 9.48.8, part (b), Proposition 9.48.9 and the sufficiency in this question for first levels with a finite distance, in particular when $\tau = 2$, so the negative answer on (O2) holds without Lemma 2.6.11 (Corollary 9.59.5 and Remark 9.59.7).
+
 Three points limit the question.
 
 - It is not known to be necessary. Definition 9.24.17 asks only that the second coordinate be good over the first level, not that the first level be separable-algebraically maximal. First levels that are not separable-algebraically maximal occur naturally (Corollary 9.44.3). So (TERM) could hold for a datum for which no $s_1$ satisfies (i). No such datum is known, and none is excluded.
