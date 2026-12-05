@@ -214,9 +214,9 @@ So the elements $s$ that are not known to lie in $\mathcal{S}$ are those for whi
 
 **Problem 6.11.13 (the step by a $p$-th root).** Let $m \ge 3$. Prove (UP): let $\mathbb{F}$ be a rational complete field of rational rank $m$ of the analytic regime, and let $s \in \mathbb{F}$ with $s \notin \mathbb{F}^p$. Show that $\mathbb{F}(s^{1/p})$ is a rational complete field. In the notation above, show that $\mathcal{S} = \mathbb{F} \setminus \mathbb{F}^p$.
 
-Status: open.
+Status: open on paper. Lean proves its Lean form with one named hypothesis, as the Lean line says.
 
-This statement is not in Lean.
+Lean: `Singularity.StepByPthRootProblem p m` (Section 7.9), with the field $\mathbb{F}^p(s)$ in place of $\mathbb{F}(s^{1/p})$ (Definition 7.4.26). `Singularity.T3NonFGAssembly.stepByPthRootProblem_holds` (tamnd/singularity-lean#1025) proves it for each $p$ and each $m$, if `Singularity.T3RationalMProof.LimitStepFactsRF m` holds for each $m$. This is the one named hypothesis, the quoted input of Lemma 7.5.21 in Setting RF. For a finitely generated value group, `Singularity.T3StepFiniteGeneration.stepByPthRootProblemFinite_holds` (tamnd/singularity-lean#834) proves it with no named hypothesis. Section 7.12 gives the Lean proof.
 
 A sufficient condition. Assume that for each $s \in \mathbb{F} \setminus \mathbb{F}^p$ there are an automorphism $\varphi$ of the valued field $\mathbb{F}$ over $k$ and a rational coordinate system $(T', X')$ of $\mathbb{F}$ with $\mathbb{F}^p(\varphi(s)) = \mathbb{F}^p(T')$, for example $\varphi(s) = c^pT' + b^p$ with $b, c \in \mathbb{F}$ and $c \ne 0$. Then $\mathcal{S} = \mathbb{F} \setminus \mathbb{F}^p$. Indeed, $T' \in \mathcal{S}$ by Proposition 6.11.11, part 4, for the system $(T', X')$, so $\varphi(s) \in \mathcal{S}$ by part 3, and $s \in \mathcal{S}$ by part 1. We do not know whether this condition is also necessary. If $\mathbb{F}(s^{1/p})$ is rational with a rational coordinate system $(T'', X'')$, we do not know how to find a rational coordinate system of $\mathbb{F}$ of the form above. The field $\mathbb{F}$ is complete and different from $\mathbb{F}(s^{1/p})$, so it is closed and not dense in $\mathbb{F}(s^{1/p})$. So the method of Corollary 6.11.6, which needs a dense subfield, does not move $(T'', X'')$ into $\mathbb{F}$.
 
@@ -238,7 +238,7 @@ In part 3 the field $\hat R(s^{1/p})$ is rational exactly when $s \in \mathcal{S
 
 ### What this section does not prove
 
-- It does not prove (UP). Problem 6.11.13 is open for each $m \ge 3$, and so is (UP-rat).
+- It does not prove (UP) on paper. Problem 6.11.13 is open for each $m \ge 3$, and so is (UP-rat). Lean proves the Lean form of (UP) with the one named hypothesis `LimitStepFactsRF` (tamnd/singularity-lean#1025, Section 7.12).
 - It does not prove HR($F$) for any field of the Setting with $d = m + 1$ for which HR($F$) was open. Theorem 6.11.10 only reduces HR($F$) for all fields of the Setting to (UP), and the direction from (UP) to HR($F$) depends on Theorem 6.9.9.
 - It does not prove local uniformization in characteristic $p$ in dimension 4 or more. It does not solve Problem 6.1.2 or Problem 6.8.16, and it does not prove $\mathrm{Res}(p, 4)$.
 - It does not prove that the sufficient condition after Problem 6.11.13 is necessary, and it gives no method for the elements $s$ of Lemma 6.11.12, part 4.
@@ -253,8 +253,8 @@ In part 3 the field $\hat R(s^{1/p})$ is rational exactly when $s \in \mathcal{S
 - After the text was written, the whole section had one more reading line by line by a reader of the project who did not write it, and no false step was found. The status lines of the statements do not count this reading.
 - Theorem 6.11.10, part 4, depends on Theorem 6.9.9. Proposition 6.11.11, part 5, and so Lemma 6.11.12, part 2, depend on Proposition 3.50.7 and Lemma 3.50.10, and through them on Theorem 3.47.2, in case (a) when the value group is not finitely generated.
 - The quoted facts are the equivalence of norms on a vector space of finite dimension over a complete field of rank one, and the facts (F1) to (F5).
-- Problem 6.11.13 is open.
-- Most numbered statements of this section are in Lean in the form of the matching statements of Section 7.4 (the declarations named there). Lemma 6.11.1, Proposition 6.11.11 and Lemma 6.11.12 are in Lean only in parts. Theorem 6.11.2 is in Lean, with the named hypothesis `CompletionIsAlgClosed` for part 3 when $d \le m$ (tamnd/singularity-lean#973). Theorem 6.11.10 is in Lean only as a named hypothesis for part 4. Problem 6.11.13 and Remark 6.11.14 are not in Lean. The map has no nodes for these statements yet.
+- Problem 6.11.13 is open on paper. In Lean it is proved with the one named hypothesis `LimitStepFactsRF` (tamnd/singularity-lean#1025).
+- Most numbered statements of this section are in Lean in the form of the matching statements of Section 7.4 (the declarations named there). Lemma 6.11.1, Proposition 6.11.11 and Lemma 6.11.12 are in Lean only in parts. Theorem 6.11.2 is in Lean, with the named hypothesis `CompletionIsAlgClosed` for part 3 when $d \le m$ (tamnd/singularity-lean#973). Theorem 6.11.10 is in Lean only as a named hypothesis for part 4. Problem 6.11.13 is in Lean as `StepByPthRootProblem`, proved with the one named hypothesis `LimitStepFactsRF` (tamnd/singularity-lean#1025). Remark 6.11.14 is not in Lean. The map has no nodes for these statements yet.
 
 ### Notes and references
 
