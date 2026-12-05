@@ -158,7 +158,7 @@ The trace $I' \cap A$ is $(f, w)$ with $f = y^2 - x^2(1 + x)$. Indeed, $A'/I' = 
 
 Statement 2 is not at stake here, because $A$ is regular. An approximation of $s$ also gives a regular chart downstairs. Let $s_N \in k[x]$ be the truncation of $s$ at degree $N \ge 6$. Then $\nu(y - x s_N) = \nu(z + x(s - s_N)) = 7$, and $A[(y - x s_N)/w] = k[x, w, t_N]$ with $t_N = (y - x s_N)/w$ is a polynomial ring with the center $(x, w, t_N)$. The example shows only that a regular modification upstairs need not have a regular trace downstairs when it meets two primes over the center.
 
-**Remark 14.15.11 (the test valuations).** In Remark 14.14.16 the fields are $F_n = F(u^{\ell^{-n}})$, with $F \subseteq F_n \subseteq h(F)$ by Theorem 14.14.13, part 1. The field $k = \bar{\mathbb{F}}_p$ contains the $\ell^n$-th roots of unity, so $F_n/F$ is a Kummer extension, and it is Galois. If statement 1 of Remark 14.14.16 holds, then M($F_n$) holds for large $n$, and $\nu$ has local uniformization on $F_n$ by Lemma 3.45.6. Then Iso($F_n/F$) for one large $n$ gives local uniformization on $F$ (Corollary 14.15.9). By Corollary 14.15.4, HD($F_n/F$) gives HD($F_m/F$) for each $m \le n$. The other primes over the center play the part of the conjugate centers in the split case of Corollary 14.13.8, part 2, and there, too, isolation is all of the difficulty. So the test valuations still need both statements of Remark 14.14.16, and statement 2 can be replaced by Iso($F_n/F$) for one large $n$.
+**Remark 14.15.11 (the test valuations).** In Remark 14.14.16 the fields are $F_n = F(u^{\ell^{-n}})$, with $F \subseteq F_n \subseteq h(F)$ by Theorem 14.14.13, part 1. The field $k = \bar{\mathbb{F}}_p$ contains the $\ell^n$-th roots of unity, so $F_n/F$ is a Kummer extension, and it is Galois. If statement 1 of Remark 14.14.16 holds, then M($F_n$) holds for large $n$, and $\nu$ has local uniformization on $F_n$ by Lemma 3.45.6. Then Iso($F_n/F$) for one large $n$ gives local uniformization on $F$ (Corollary 14.15.9). By Corollary 14.15.4, HD($F_n/F$) gives HD($F_m/F$) for each $m \le n$. The other primes over the center play the part of the conjugate centers in the split case of Corollary 14.13.8, part 2, and there, too, isolation is all of the difficulty. So the test valuations still need both statements of Remark 14.14.16, and statement 2 can be replaced by Iso($F_n/F$) for one large $n$. Section 14.16 attacks Iso($F_n/F$). It shows that Iso is a condition on the denominators of a regular model (Theorem 14.16.3), and for Example 14.9.20, whose value group has rational rank one, it reduces Iso($F_n/F$) to the controlled monomialization DM($F_n$) of Definition 14.16.7 (Corollary 14.16.10). DM($F_n$) is open.
 
 Status: a remark. It adds no claim beyond the cited results.
 
@@ -188,7 +188,7 @@ Lean: not in Lean.
 - It does not prove statement 2 of Remark 14.14.16, HD($F'/F$) or Iso($F'/F$) for any extension $F'/F$ where they are not trivial.
 - It does not prove statement 1 of Remark 14.14.16. The test valuations still need both statements, with Iso($F_n/F$) as a sufficient form of statement 2.
 - It does not prove kernel K3, kernel G, kernel P or Target T0.
-- It does not decide whether HD($F'/F$) implies Iso($F'/F$).
+- It does not decide whether HD($F'/F$) implies Iso($F'/F$). Section 14.16 proves the implication only under the extra statement DM($F$) and for value groups of rational rank one (Theorem 14.16.8).
 - Nothing in this section is in Lean.
 
 ### Status
