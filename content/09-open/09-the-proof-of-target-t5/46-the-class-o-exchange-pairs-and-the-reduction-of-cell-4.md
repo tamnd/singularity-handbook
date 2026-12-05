@@ -131,7 +131,7 @@ We now collect the reduction. The case of algebraic type of T5-R is the open hal
 3. If (SLE$_w$) holds for each field of the data of Target T5, then (O) is empty. The class (O) is empty if and only if (WSLE) holds. If (O) is empty, then the case of algebraic type of T5-R holds. If the case of algebraic type of T5-R holds, then (O) is equal to (O1-bi), and M holds on each of its fields.
 4. Assume that FIN holds at $k(x, t_2)$ for each data of T5-R whose field lies in (O1). Then (O1-K) is empty. Relative to [KT18, Lemma 2.4], also (O1-W, disc) is empty. So under this hypothesis, and relative to [KT18, Lemma 2.4], (N1) is equivalent to the statement (N1'): no field of (O1-W, cont) has $F \not\subseteq \operatorname{cl}(t_1)$.
 
-Status: a result of this project from the research notes on boxes G8 and A3, checked by the referee report on them, in the combined form of that report. The proof has not had an outside reading.
+Status: a result of this project from the research notes on boxes G8 and A3, checked by the referee report on them, in the combined form of that report. The proof has not had an outside reading. Corollary 9.55.6 shows that the equivalence of part 4 needs FIN at $k(x, t_2)$ only on the fields of (O1) whose data are not bi-closed.
 
 This statement is not in Lean.
 
