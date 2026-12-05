@@ -105,6 +105,10 @@ This statement is not in Lean.
 1. The shape of $b$ plays no role. Every member of $\mathcal{C}$ has the decomposition $z = \mu_1A + w$ with $w = \mu_2A^2 + x'$, and $Y = Q(\mu_1A)$ with the additive polynomial $Q(X) = \mu_1^{-p}X^p - \mu_1^{-1}X$ (Lemma 9.64.12, part 1, with $\mu' = \mu_1$ and $c = 0$). So it is a decomposition as in Theorem 9.61.10, with $\beta$ the identity. Whether this decomposition has (W) depends on $x'$. For example, let $\operatorname{dist}(x', K_0) < \nu(\mu_2) - e_1$, and let the coefficients of $x'$ along exponents in $\Gamma$ that increase to $\operatorname{dist}(x', K_0)$ be algebraically independent over $k_A$. The partial sums of $A^2$ give $\operatorname{dist}(\mu_2A^2, K_0) \ge \nu(\mu_2) - e_1$, so $\operatorname{dist}(w, K_0) = \operatorname{dist}(x', K_0)$. For $a \in B^{ac} = K_0(A)^{ac}$ we have $a - \mu_2A^2 \in K_0(A)^{ac}$, so Lemma 9.9.1, part 3, with $S = \{A\}$ gives $\nu(w - a) < \operatorname{dist}(w, K_0)$. So $w$ has (W). All decompositions of all members with the same field $h(K_0(A, x'))$ decide (O2) together.
 2. Theorem 9.67.1 applies in the same way to the members $\mu A + mw$ of Theorem 9.61.13, part 3, with $\theta = A$ and $\delta = 0$, whenever $\nu(mw) > \nu(\mu)$. It also applies to the Artin-Schreier centers $\mu\theta$ of Corollary 9.44.9 and Theorem 9.53.18. There $\theta$ is a root of $X^p - X - t^p(a_0Y + a_1)$, whose roots are $\theta + i$ with $i \in \mathbb{F}_p$, so $\delta = 0$. Also $Y \in K_0(\theta)$, since $a_0 \ne 0$. The conclusion $F^h = h(K_0(\theta, w'))$ is Corollary 9.44.9, part 1, because $K_0(z, w') = K_0(\theta, w')$.
 
+Status: a result of this project from the research notes on the family $\mathcal{C}$, checked by the referee report on them, with its repair R4 in part 2. The example of (W) in part 1 is the repair R11 of that report.
+
+This statement is not in Lean.
+
 ### Part B. Henselian good pairs at a center
 
 Corollary 9.60.7 says that a field of (O2) has no henselian good pair. A center $b$ and its remainder $w$ generate $F^h$ over $K_0$ up to the henselization. So each center gives two candidate pairs, $(b, w)$ and $(w, b)$. This part makes that remark precise. It gives necessary conditions on (O2) that hold at every center.
@@ -284,7 +288,7 @@ Part 3 gives M without condition (E) of Theorem 9.61.10. That theorem would also
 
 What part 4 leaves is the statement $Y \notin \operatorname{cl}(z_\alpha)$ for one $\alpha \notin \mathcal{N}$. Here $Y \notin \operatorname{cl}(\emptyset)$ (Remark 9.67.13) and $z_\alpha \notin \operatorname{cl}(Y)$ (step (i)). So a failure $Y \in \operatorname{cl}(z_\alpha)$ would be a failure of exchange for the closure operator $\operatorname{cl}$ at $(Y, z_\alpha)$. Question 9.8.24 concerns the different relation "algebraic over $L_u$", and a positive answer to it does not decide this. Exchange for $\operatorname{cl}$ can fail in general (the paragraph after Question 9.8.24), and it fails in some data of T5-R with $\tau = 1$ (Theorem 9.71.8). The same holds for $A \notin \operatorname{cl}(w_\alpha)$ in part 5.
 
-The next three remarks explain why the counting cannot be replaced by an explicit choice or by a limit argument.
+The next two remarks explain why the counting cannot be replaced by an explicit choice or by a limit argument. The third remark removes a hypothesis on $Y$ that part 4 seems to need.
 
 **Remark 9.67.11 (the instance of Section 9.53 with coefficients $1$).** In the instance after Theorem 9.53.18 we have $t = u^{-1}$, $\mu = u$ and $l_n = 2 - \delta_n$. Take $c_n = 1$ and $\alpha_n = 1$ for all $n$. Then
 $$w' = \sum_nu^{2 - \delta_n} = u^2Y \in B.$$
@@ -292,19 +296,23 @@ So $z = u\theta + u^2Y$ is algebraic over $B$, and $(Y, z)$ is not a generalized
 
 Status: a result of this project from the research notes on the question Q$_C$, checked by the referee report on them.
 
+This statement is not in Lean.
+
 **Remark 9.67.12 (no limit argument on this family).** Let $\alpha \ne \alpha'$ in $S^{\mathbb{N}}$, and let $n$ be the first index with $\alpha_n \ne \alpha'_n$. Then $w'_\alpha - w'_{\alpha'}$ has the leading term $(\alpha_n - \alpha'_n)u^{l_n}$, so $\nu(w'_\alpha - w'_{\alpha'}) = l_n < \Lambda_w$. So every ball $\{y : \nu(y - c) \ge \Lambda_w\}$ contains at most one of the points $w'_\alpha$: the image of $S^{\mathbb{N}}$ is uniformly discrete. In particular the map $\alpha \mapsto w'_\alpha$ is not continuous from the product topology to the valuation topology. So we cannot show that the bad sets of $\alpha$ are closed, and a Baire category argument gives nothing beyond the counting. The finiteness of $\Lambda_w$ is needed: if $l_n \to \infty$, then $w'_\alpha \in \hat K_0 \subseteq \operatorname{cl}(Y)$, so $z_\alpha \in \operatorname{cl}(Y)$ and $\tau \le 1$ (Exercise 5).
 
 Status: a result of this project from the research notes on the question Q$_C$, checked by the referee report on them.
 
+This statement is not in Lean.
+
 **Remark 9.67.13 ($Y \notin \operatorname{cl}(\emptyset)$).** Let $Y = \sum_nc_nu^{e_n}$ be any series as in Definition 9.37.1, part 1, with $c_n \in k^\times$ and $e_n \in \Gamma$ increasing strictly to a real number $\lambda$. Then $Y \notin \operatorname{cl}(\emptyset)$. In particular $Y_2, Y_3 \notin \operatorname{cl}(\emptyset)$, and the base series of every one-class setting lies outside $\operatorname{cl}(\emptyset)$.
-
-*Proof.* By Theorem 9.37.2, part 3, $Y$ is transcendental over $K_0$, of transcendental type over $K_0$, and $\operatorname{dist}(Y, K_0) = \lambda < \infty$. Lemma 9.6.1, part 1, with $\Omega' = \mathbb{M}_\Gamma$ and $L = K_0$, gives $\nu(Y - a) < \lambda$ for each $a \in K_0^{ac}$. So $\operatorname{dist}(Y, K_0^{ac}) \le \lambda < \infty$, and Lemma 9.8.2, part 3, gives $Y \notin \operatorname{cl}(\emptyset)$. When $Y$ lies in the completion $\hat F$ of the field of a datum, for example $Y \in F^\sharp$, this is also Proposition 9.8.6. $\square$
-
-A positive instance of Q$_C(p)$ would therefore need no extra hypothesis on $Y_p$ alone: the implication "$Y_p \in \operatorname{cl}(\emptyset)$ gives a negative answer to Q$_C(p)$" has a hypothesis that never holds. The remark also answers the first question of Section 9.53, What stays open, item 3. The second question there, on $\operatorname{cl}(w') \cap \operatorname{cl}(w'')$, stays open.
 
 Status: checked by the author of this section, not by a referee. The referee report on the question Q$_C$ lists $Y_p \notin \operatorname{cl}(\emptyset)$ as open. The proof above uses only Theorem 9.37.2, part 3, Lemma 9.6.1, part 1, and Lemma 9.8.2, part 3, so we state it as proved.
 
 This statement is not in Lean.
+
+*Proof.* By Theorem 9.37.2, part 3, $Y$ is transcendental over $K_0$, of transcendental type over $K_0$, and $\operatorname{dist}(Y, K_0) = \lambda < \infty$. Lemma 9.6.1, part 1, with $\Omega' = \mathbb{M}_\Gamma$ and $L = K_0$, gives $\nu(Y - a) < \lambda$ for each $a \in K_0^{ac}$. So $\operatorname{dist}(Y, K_0^{ac}) \le \lambda < \infty$, and Lemma 9.8.2, part 3, gives $Y \notin \operatorname{cl}(\emptyset)$. When $Y$ lies in the completion $\hat F$ of the field of a datum, for example $Y \in F^\sharp$, this is also Proposition 9.8.6. $\square$
+
+A positive instance of Q$_C(p)$ would therefore need no extra hypothesis on $Y_p$ alone: the implication "$Y_p \in \operatorname{cl}(\emptyset)$ gives a negative answer to Q$_C(p)$" has a hypothesis that never holds. The remark also answers the first question of Section 9.53, What stays open, item 3. The second question there, on $\operatorname{cl}(w') \cap \operatorname{cl}(w'')$, stays open.
 
 **Example 9.67.14 (explicit members over $\overline{\mathbb{F}}_p$).** Let $k = \overline{\mathbb{F}}_p$ with $p \in \{2, 3\}$, and use Proposition 9.67.9.
 
@@ -320,15 +328,9 @@ This statement is not in Lean.
 
 ### Part D. The question Q$_C$
 
-We now state the question that remains over these bases. By Lemma 9.37.4 and Theorem 9.37.5, part 4, a generalized Hahn datum with $\tau = 2$ on which M fails is exactly a datum whose sharp field lies in (O2).
+We now state the question that remains over these bases. For $p \in \{2, 3\}$ and $k = \overline{\mathbb{F}}_p$, the question Q$_C(p)$ asks whether some generalized Hahn datum $(Y_p, z)$ has $\tau = 2$ and fails M. Question 9.67.16 below states it in full. By Lemma 9.37.4 and Theorem 9.37.5, part 4, a generalized Hahn datum with $\tau = 2$ on which M fails is exactly a datum whose sharp field lies in (O2). So Q$_C(p)$ asks whether some datum over the base $K_0(Y_p)$ has its sharp field in (O2).
 
-**Question 9.67.16 (Q$_C(p)$).** Let $p \in \{2, 3\}$, $k = \overline{\mathbb{F}}_p$, $\Gamma = \mathbb{Z} + \mathbb{Z}\sqrt2$, $K_0 = k(u, u^{\sqrt2})$, and let $Y_p$ be the series of Proposition 9.67.9. Is there $z \in \mathbb{M}_\Gamma$ with $\nu(z) > 0$ such that $(Y_p, z)$ is a generalized Hahn datum, $\tau(F^\sharp) = 2$ for $F^\sharp = K_0(Y_p, z)$, and M($F^\sharp$) fails?
-
-Status: open.
-
-This statement is not in Lean.
-
-The last two conditions say that $F^\sharp$ lies in (O2) (Lemma 9.37.4, or Remark 9.19.1, with Theorem 9.37.5, part 4). For $p = 3$, Q$_C(3)$ is Question 9.64.18 for the series $A = Y_3$, and so it is the case of Example 9.64.15. It contains the open part of Corollary 9.44.9 for the literal E8 with coefficients $1$. The next proposition relates Q$_C(p)$ to the statement that (O2) is empty. Let (E-S1) be the statement: no generalized Hahn datum $(Y, z)$ has $F^\sharp$ in (O2) when $Y$ is the series of a one-class setting of type (S1), for any $k$, $p$, $\Gamma$, $\delta_n$ and $c_n$ as in Section 9.44.
+The next proposition relates Q$_C(p)$ to the statement that (O2) is empty. Let (E-S1) be the statement: no generalized Hahn datum $(Y, z)$ has $F^\sharp$ in (O2) when $Y$ is the series of a one-class setting of type (S1), for any $k$, $p$, $\Gamma$, $\delta_n$ and $c_n$ as in Section 9.44.
 
 **Proposition 9.67.15 (Q$_C$ and the emptiness of (O2)).**
 
@@ -357,6 +359,14 @@ The converse of part 1 is not known. Q$_C(p)$ fixes five things: $k = \overline{
 - Change of $\Gamma$ and $m$.
 
 Part of (E-S1) is already closed, and this part does not separate Q$_C$ from it. Every datum whose second generator has, along exponents that increase to its distance to $K_0$, coefficients algebraically independent over $k_Y$ is excluded by the coefficient criterion of Section 9.64 (Corollary 9.64.5). Every datum with a center and (W) for its remainder is excluded by Corollary 9.67.5, part 1, and Theorem 9.67.10 gives such data over $\overline{\mathbb{F}}_p$. So the open part of (E-S1) is the part where the coefficients are tied, and Q$_C(p)$ is the case where the tie is total, since every coefficient of every element of $\mathbb{M}_\Gamma$ lies in $\overline{\mathbb{F}}_p$.
+
+**Question 9.67.16 (Q$_C(p)$).** Let $p \in \{2, 3\}$, $k = \overline{\mathbb{F}}_p$, $\Gamma = \mathbb{Z} + \mathbb{Z}\sqrt2$, $K_0 = k(u, u^{\sqrt2})$, and let $Y_p$ be the series of Proposition 9.67.9. Is there $z \in \mathbb{M}_\Gamma$ with $\nu(z) > 0$ such that $(Y_p, z)$ is a generalized Hahn datum, $\tau(F^\sharp) = 2$ for $F^\sharp = K_0(Y_p, z)$, and M($F^\sharp$) fails?
+
+Status: open.
+
+This statement is not in Lean.
+
+The last two conditions say that $F^\sharp$ lies in (O2) (Lemma 9.37.4, or Remark 9.19.1, with Theorem 9.37.5, part 4). For $p = 3$, Q$_C(3)$ is Question 9.64.18 for the series $A = Y_3$, and so it is the case of Example 9.64.15. It contains the open part of Corollary 9.44.9 for the literal E8 with coefficients $1$. By Proposition 9.67.15, a positive answer shows that (O2) is not empty. The next corollary collects what such an answer must satisfy.
 
 **Corollary 9.67.17 (necessary conditions for a positive answer to Q$_C(p)$).** Let $(Y_p, z)$ be a generalized Hahn datum with $F^\sharp$ in (O2). Then the following hold.
 
