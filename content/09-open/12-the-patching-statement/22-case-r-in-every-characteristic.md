@@ -10,9 +10,9 @@ reviewed_by: []
 
 Section 12.16 studies the test case (R). Let $k$ be a field of characteristic $p \ge 7$, and let $F = z^p + (w^2 - y^3)^2 + x w^5$ on $\mathbb{A}^4_k$, with $H = V(F)$. The question is whether K1 holds for the ideal $I = (F, x^a y^b)$. Example 12.16.31 reduces it to a resolution problem for $H$ over the $x$-axis. Theorem 12.16.50 reduces that problem to a sequence of blowups of the 3-fold $V = \mathbb{A}^3_k$, with coordinates $y, w, z$, that ends with a pencil condition. Proposition 12.16.51 gives such a sequence for $p = 7$ and for $p = 11$, and so the strong form of K1 for $a \ge 1$ and $b \ge 8$. For $p \ge 13$ the question stayed open there. This section takes up all primes.
 
-This part of the section has three steps. First, we compute the value of $H$ at the center of each blowup, and we prove that the ratio $v_c(H)/v_c(y)$ is at most $\tfrac{15}{2}$ unless the center has high contact with one curve (Lemma 12.22.3 and Theorem 12.22.4). So one sequence with the pencil condition at the end gives K1 for all $b \ge 8$ (Corollary 12.22.5). Second, we prove by hand, for every $p \ge 11$, that a fixed list of blowups, the same for all $p$, finishes the problem at every point over the origin except near one point $P_W$ (Lemmas 12.22.6 to 12.22.8 and Corollary 12.22.9). Third, we study the toric part of the problem near $P_W$ (Lemma 12.22.10), and we find a corner chart in which the problem for $p$ comes back with $p - 12$ in place of $p$ (Lemma 12.22.11). With a computer search and two independent certificates we then get K1 for $p = 13, 17, 19, 23, 29, 31$ (Proposition 12.22.12).
+The section has four steps. First, we compute the value of $H$ at the center of each blowup, and we prove that the ratio $v_c(H)/v_c(y)$ is at most $\tfrac{15}{2}$ unless the center has high contact with one curve (Lemma 12.22.3 and Theorem 12.22.4). So one sequence with the pencil condition at the end gives K1 for all $b \ge 8$ (Corollary 12.22.5). Second, we prove by hand, for every $p \ge 11$, that a fixed list of blowups, the same for all $p$, finishes the problem at every point over the origin except near one point $P_W$ (Lemmas 12.22.6 to 12.22.8 and Corollary 12.22.9). Third, we study the toric part of the problem near $P_W$ (Lemma 12.22.10), and we find a corner chart in which the problem for $p$ comes back with $p - 12$ in place of $p$ (Lemma 12.22.11). With a computer search and two independent certificates we then get K1 for $p = 13, 17, 19, 23, 29, 31$ (Proposition 12.22.12). Fourth, we define one sequence $S(p)$ for every prime $p \ge 13$: it repeats a fixed toric plan at the levels $p, p - 12, p - 24, \ldots$, and then it resolves the cusp curves by a local rule. We prove that $S(p)$ is finishing for every prime $p \ge 37$ with $p \equiv 1, 7, 8, 11, 13 \pmod{15}$ and for $p = 13, 23, 31$ (Theorem 12.22.29). For $p \equiv 2, 4, 14 \pmod{15}$ it meets three local models that it does not finish.
 
-We say which parts are proved by hand and which parts use a computer. Lemmas 12.22.2 to 12.22.11 and Corollaries 12.22.5 and 12.22.9 are proved by hand. Proposition 12.22.12 is computer-assisted: its sequences were found by a program and checked by an exact chart computation, and the reproducibility section at the end lists the programs.
+We say which parts are proved by hand and which parts use a computer. Lemmas 12.22.2 to 12.22.11 and Corollaries 12.22.5 and 12.22.9 are proved by hand. Proposition 12.22.12 is computer-assisted: its sequences were found by a program and checked by an exact chart computation, and the reproducibility section at the end lists the programs. For the uniform sequence, Lemmas 12.22.15, 12.22.17 to 12.22.23, 12.22.25 and 12.22.28 are proved by hand. Lemma 12.22.16 and Propositions 12.22.24, 12.22.26 and 12.22.27 reduce to exact finite checks by a computer, so Theorem 12.22.29 is computer-assisted. An independent program replays $S(p)$ on a full chart cover for $p = 13, 23, 37, 41, 43, 97$.
 
 ### Conventions
 
@@ -277,7 +277,7 @@ Status: proved here.
 
 *Proof.* The stellar subdivisions at $\{e_y, e_w, e_z\}$, at $\{(1,1,1), e_w\}$, at $\{(1,2,1), e_y\}$ and at $\{(2,2,1), e_w\}$ give the rays $(1,1,1)$, $(1,2,1)$, $(2,2,1)$ and $(2,3,1)$. The last subdivision splits the cone $\{e_y, e_w, (2,2,1)\}$ and produces the cone $\{e_y, e_w, (2,3,1)\}$. The cone $\{(1,1,1), (1,2,1)\}$ of $\ell_2$ is not a face of it. In the chart, $f_0 = Z^p + Z^{12} (W'^2 - Y'^3)^2$ and $w^5 = Z^{15} W'^5$, and $\operatorname{vf}(p, (2,3,1)) = \min(p, 12) = 12$ for $p \ge 13$. Lemma 12.22.10, part 1, gives $A$ and $B$. The centers lie in $V(A, B)$ and over 0. By Lemma 12.22.10, part 1, their orders are $(4, 5)$, $(2, 6)$, $(2, 4)$ and $(\min(p, 12) - 8, 2 + 5) = (4, 7)$, so $m = 4, 2, 2, 4$. For step 7, $v(y) = 2$ and $v(H) = \operatorname{vf}(p, (2,3,1)) = 12$. $\square$
 
-So the corner chart is the original problem with $p$ replaced by $n = p - 12$, except that $B$ has the extra factor $E^3$. The extra factor matters. The curve $\{Z = 0, \ W'^2 = Y'^3\}$ on $E$ lies over 0, and by Lemma 12.22.10, part 2, at the ray $(2, 3, 1)$ with $\alpha = p - 12$, it is a curve of bad points if $p \ge 14$. For $p = 13$ it is not bad, and $A = Z + (W'^2 - Y'^3)^2$ is regular. If one repeats the four toric steps in each new corner chart, the exponent runs through $p, p - 12, p - 24, \ldots$, and stops at the residue $n \in \{1, 5, 7, 11\}$ of $p$ modulo 12. At each level with remaining exponent $n \ge 2$ there is one double cusp curve of $B$-exponent at least 3 through the corner. For $n = 1$ the corner is regular for $A$, by Lemma 12.22.10, part 3. This explains why $p \bmod 12$ should matter. Lemma 12.22.11 by itself does not prove that each level can be finished by a fixed pattern.
+So the corner chart is the original problem with $p$ replaced by $n = p - 12$, except that $B$ has the extra factor $E^3$. The extra factor matters. The curve $\{Z = 0, \ W'^2 = Y'^3\}$ on $E$ lies over 0, and by Lemma 12.22.10, part 2, at the ray $(2, 3, 1)$ with $\alpha = p - 12$, it is a curve of bad points if $p \ge 14$. For $p = 13$ it is not bad, and $A = Z + (W'^2 - Y'^3)^2$ is regular. If one repeats the four toric steps in each new corner chart, the exponent runs through $p, p - 12, p - 24, \ldots$, and stops at the residue $n \in \{1, 5, 7, 11\}$ of $p$ modulo 12. At each level with remaining exponent $n \ge 2$ there is one double cusp curve of $B$-exponent at least 3 through the corner. For $n = 1$ the corner is regular for $A$, by Lemma 12.22.10, part 3. This explains why $p \bmod 12$ should matter. Lemma 12.22.11 by itself does not prove that each level can be finished by a fixed pattern. Theorem 12.22.29 below does this for five classes of $p$ modulo 15.
 
 ### Computer runs for $13 \le p \le 31$
 
@@ -310,6 +310,331 @@ Here "steps" counts the steps of the search program, with the empty steps 4 to 6
 
 *Remarks.* (1) Steps 1 to 14 of all six runs are the steps of the table after Corollary 12.22.9. After step 14 the runs differ, and the order of the centers comes from the greedy rule, not from a structure in $p$. Some later centers have large $v(y)$, up to 62 for $p = 23$ and 116 for $p = 29$, so no bound on $v(y)$ independent of $p$ is visible, with ratios close to $\tfrac{15}{2}$, such as $418/56$ and $465/62$ for $p = 23$. (2) A few centers have $p \mid v(y)$, so Theorem 12.22.4 does not bound their ratio. For $p = 17$ the pairs $(v(y), v(H))$ are $(17, 102)$, $(34, 204)$, $(34, 254)$ and $(34, 255)$, and for $p = 19$ the pair is $(38, 228)$. Their ratios are at most $\tfrac{15}{2}$ by the direct computation. (3) The full cover finds pieces of the same global centers in charts that the search program had dropped. For $p = 17$ one such piece, at step 31, has values that the search log does not show at that step: a curve with $m = 1$, $v(y) = 52$ and $v(H) = 390$, so with ratio $\tfrac{15}{2}$. This does not change the maximum.
 
+### The uniform sequence $S(p)$
+
+The greedy runs of Proposition 12.22.12 do not follow a pattern in $p$. In this subsection we define one sequence $S(p)$ for every prime $p \ge 13$, by a rule, and we prove that it finishes for all $p \ge 37$ in five of the eight classes of $p$ modulo 15, and for $p = 13, 23, 31$. The idea comes from Lemma 12.22.11: near $P_W$ the problem for $p$ contains, in a corner chart, the problem for $p - 12$. So we repeat a fixed toric plan at the levels $p, p - 12, p - 24, \ldots$, and we then resolve the cusp curves on the cusp plane by a local rule.
+
+We use the toric notation of Lemma 12.22.10. For an integer $N$ and a ray $\rho = (a, b, c)$ put
+$$\operatorname{vf}(N, \rho) = \min(Nc, 4b, 2b + 3a, 6a), \qquad \operatorname{bexp}(N, \rho) = 5b - \operatorname{vf}(N, \rho).$$
+For $N = p$ these are $v_\rho(H)$ and the $B$-exponent of $E_\rho$ (Lemma 12.22.10, part 1). For the *cusp plane* $\Pi = \{2b = 3a\}$, a ray on $\Pi$ has the form $\rho = (2k, 3k, c)$, and we put $\alpha(\rho) = pc - 12k$. If $\alpha(\rho) > 0$ we put $\beta(\rho) = \operatorname{bexp}(p, \rho) = 3k$. If $\alpha(\rho) < 0$ we put $\gamma(\rho) = -\alpha(\rho)$, and then $\operatorname{bexp}(p, \rho) = 15k - pc = 3k + \gamma(\rho)$. The value $\alpha(\rho) = 0$ does not occur for the rays below. We write $\chi = w^2 / y^3$ for the character $(-3, 2, 0)$, and $\operatorname{pos}(\rho) = a / c$ for a ray with $c > 0$.
+
+**Definition 12.22.13 (the toric part $S_{\mathrm{tor}}(p)$).** Let $T$ be the linear map $T(a, b, c) = (a + 2c, b + 3c, c)$. It is unimodular, it fixes $e_y$ and $e_w$, and it maps $\Pi$ to $\Pi$. Put $\mu_j = T^j e_z = (2j, 3j, 1)$.
+
+1. The *level 0 plan* is the list of seven stellar subdivisions
+$$E1_0 = (1,1,1), \ E2_0 = (1,2,1), \ E3_0 = (2,3,2), \ C_0 = (2,2,1), \ E7_0 = (2,3,1), \ E8_0 = (3,4,2), \ E9_0 = (4,6,3),$$
+at the cones $\{e_y, e_w, e_z\}$, $\{E1_0, e_w\}$, $\{E1_0, E2_0\}$, $\{E2_0, e_y\}$, $\{C_0, e_w\}$, $\{E2_0, C_0\}$ and $\{E2_0, E8_0\}$, in this order. These are the steps 1, 2, 3a, 3b, 7, 8 and 9 of the table after Corollary 12.22.9. After them the fan contains the *corner cone* $\{e_y, e_w, E7_0\} = T\{e_y, e_w, e_z\}$.
+2. The *level $j$ plan* is $T^j$ applied to the level 0 plan. It is performed inside the corner cone $\{e_y, e_w, \mu_j\}$ of level $j - 1$. Its rays are $E1_j = T^j E1_0$, and so on, and its corner ray is $E7_j = \mu_{j+1}$.
+3. Write $p = 12q + r$ with $r \in \{1, 5, 7, 11\}$. Then $S_{\mathrm{tor}}(p)$ performs the plans of the levels $0, 1, \ldots, q - 1$, and then a *base plan* inside the corner cone $\{e_y, e_w, \mu_q\}$:
+   - $r = 1$: nothing;
+   - $r = 11$: the level $q$ plan;
+   - $r = 7$: the subdivisions at $E1_q$, $E2_q$, $E3_q$, $C_q$, $E8_q$ and $E9_q$ of the level $q$ plan, without $E7_q$, then the rays $G_q = E3_q + E9_q$ and $H_q = E3_q + E8_q$;
+   - $r = 5$: the rays $E1_q$ and $E2_q$, then the point $K_q = E1_q + \mu_q + E2_q$ of the cone $\{E1_q, \mu_q, E2_q\}$, then the rays $E3_q$, $M_q = K_q + E3_q$ and $N_q = E1_q + E3_q$.
+
+For example, $p = 41$ has $K_3 = (20, 30, 3)$, $M_3 = (34, 51, 5)$ and $N_3 = (21, 31, 3)$, and $p = 43$ has $G_3 = (36, 54, 5)$ and $H_3 = (29, 43, 4)$.
+
+Lean: none.
+
+The rays of $S_{\mathrm{tor}}(p)$ on $\Pi$ with $\alpha \ge 1$ are $\mu_j$, $E3_j$ and $E9_j$, and the base rays on $\Pi$. On the rays of level $j$ we have
+$$\alpha(\mu_j) = p - 12j, \quad \beta(\mu_j) = 3j; \qquad \alpha(E3_j) = 2p - 24j - 12, \quad \beta(E3_j) = 6j + 3; \qquad \alpha(E9_j) = 3p - 36j - 24, \quad \beta(E9_j) = 9j + 6.$$
+
+**Definition 12.22.14 (D curves, crossings, transitions and the sequence $S(p)$).** Let $\Sigma$ be the fan of $S_{\mathrm{tor}}(p)$.
+
+1. For a ray $\rho$ of $\Sigma$ on $\Pi$ with $\alpha(\rho) \ge 1$, the *D curve* $D(\rho)$ is the closure in $E_\rho$ of the curve $\{\chi = 1\}$ in the open orbit of $E_\rho$. By Lemma 12.22.10, part 2, its points are bad when $\alpha(\rho) \ge 2$, and not when $\alpha(\rho) = 1$.
+2. The fan is *$\Pi$-compatible* at $\rho$ if the plane $\Pi$ is, near $\rho$, a union of two 2-dimensional cones $\{\rho, \rho'\}$ and $\{\rho, \rho''\}$ of $\Sigma$. Then $\rho'$ and $\rho''$ are the *$\Pi$-neighbours* of $\rho$, and the points $D(\rho) \cap E_{\rho'}$ and $D(\rho) \cap E_{\rho''}$ are the two *ends* of $D(\rho)$ (Lemma 12.22.17). An end on $E_{\rho'}$ is a *crossing* if $\alpha(\rho') > 0$, and a *transition* if $\alpha(\rho') < 0$.
+3. The *D steps* of a ray $\rho$ with $\alpha(\rho) \ge 2$: let $(x, u)$ be the current pair, with $(x, u) = (\alpha(\rho), \beta(\rho))$ at the start. While $x \ge 2$ and $u \ge 2$, blow up the current D curve, which is the strict transform of $D(\rho)$ on the newest divisor that contains it, and replace $(x, u)$ by $(x - 2, u - 2)$. These are the *$m = 2$ steps*. After them, if $u = 1$ and $x \ge 1$, blow up the current D curve once more. This is the *$m = 1$ step*.
+4. At some crossings a finite list of *local fixes* is blown up near the crossing point, before the $m = 1$ steps (*pre-fix*) or after them (*post-fix*). They are given in Proposition 12.22.26.
+5. The sequence $S(p)$ is $S_{\mathrm{tor}}(p)$ followed by four phases: all $m = 2$ steps of all D curves, curve by curve in the order of increasing $\operatorname{pos}(\rho)$; all pre-fixes; all $m = 1$ steps, in the order of increasing $\operatorname{pos}(\rho)$; all post-fixes.
+
+Lean: none.
+
+At level $j$ the crossings are $C1_j = (\mu_j, E3_j)$, $C2_j = (E3_j, E9_j)$ and $C3_j = (E9_j, \mu_{j+1})$. At level 0, $C1$ is replaced by the crossing $(e_z, E3_0)$, because $\mu_0 = e_z$. The base plans add a few crossings and transitions, listed in Proposition 12.22.27. For the rays $E3_0$ and $E9_0$ the D steps are the steps 10 to 14 of the table after Corollary 12.22.9: $(2p - 12, 3)$ gives one $m = 2$ step and one $m = 1$ step, and $(3p - 24, 6)$ gives three $m = 2$ steps. So $S(p)$ contains all the centers of Corollary 12.22.9 and the center of step 7, and it treats the whole fibre over 0.
+
+### The toric stage
+
+**Lemma 12.22.15 (level shift).** For every ray $\rho = (a, b, c)$ and every $j \ge 0$,
+$$\operatorname{vf}(p, T^j \rho) = \operatorname{vf}(p - 12j, \rho) + 12jc, \qquad \operatorname{bexp}(p, T^j \rho) = \operatorname{bexp}(p - 12j, \rho) + 3jc.$$
+So the chart of a regular cone $T^j \sigma$ for $p$ is the chart of $\sigma$ for $N = p - 12j$, with the same $A_\sigma$, and with $B_\sigma$ multiplied by $\prod_i u_i^{3 j c_i}$, where $c_i$ is the last coordinate of the $i$-th ray of $\sigma$.
+
+Lean: none.
+
+Status: proved here.
+
+*Proof.* We have $\langle z^p, T^j \rho \rangle = pc$, and $\langle m, T^j \rho \rangle = \langle m, \rho \rangle + 12jc$ for $m = w^4, w^2 y^3, y^6$, because $\langle m, (2, 3, 0) \rangle = 12$ for these three monomials. So $\operatorname{vf}(p, T^j \rho) = 12jc + \min((p - 12j)c, 4b, 2b + 3a, 6a)$. The $A$-exponent of $z^p$ on $T^j \rho$ is $pc - \operatorname{vf}(p, T^j \rho) = (p - 12j)c - \operatorname{vf}(p - 12j, \rho)$, and the $A$-exponent of each other monomial $m$ is $\langle m, \rho \rangle - \operatorname{vf}(p - 12j, \rho)$. These are the exponents for $N = p - 12j$ on $\rho$. For $B$, $\langle w^5, T^j \rho \rangle = 5b + 15jc$. Since $T$ is unimodular, it maps regular cones to regular cones, and the chart coordinates correspond. $\square$
+
+For a cone $\tau$ of a fan and a chart $\sigma \supseteq \tau$, let $S(\tau)$ be the set of the monomials of $f_0$ whose $A$-exponents vanish on every ray of $\tau$. These are the monomials that are units on the orbit $O(\tau)$.
+
+**Lemma 12.22.16 (the toric stage).** Let $p \ge 13$ be prime, and let $\Sigma$ be the fan of $S_{\mathrm{tor}}(p)$. Every center of $S_{\mathrm{tor}}(p)$ is the orbit closure of a cone of the current fan, it lies in $V(A, B)$ and over 0, and the fan stays regular. Every orbit $O(\tau)$ of $\Sigma$ over 0 satisfies the end condition at its points, except at the points of the following sets: the D curves $D(\rho)$ with $\alpha(\rho) \ge 1$, the 1-dimensional orbits $O(\{\rho, \rho'\})$ of the crossings, and the 1-dimensional orbits of the transitions. These exceptional sets behave as follows. On the orbit of a crossing, $A$ is a unit times $s^2$, so its points other than the crossing point are not in $V(A)$. On the orbit of a transition, the end condition holds at every point other than the end of the D curve. The fan is $\Pi$-compatible at every ray $\rho$ with $\alpha(\rho) \ge 1$, except at $\mu_q$ for $r = 1$, where $\alpha(\mu_q) = 1$.
+
+Lean: none.
+
+Status: proved here, with a finite exact computer check.
+
+*Proof.* The maximal cones of $\Sigma$ are the cones $T^j \sigma$, with $\sigma$ a cone of the level 0 fan other than the corner cone and $0 \le j < q$, and the cones $T^q \sigma$ with $\sigma$ a cone of the base fan for $r$. By Lemma 12.22.15, the data of $T^j \sigma$ are those of $\sigma$ for $N_j = p - 12j$, with $B$ multiplied by a factor of order at least $3j$ on every orbit over 0. Every orbit over 0 has a ray with $c \ge 1$ in $\tau$, because the rays with $c = 0$ are $e_y$ and $e_w$, and $O(\{e_y, e_w\})$ is not over 0.
+
+(a) Level 0 with $N \ge 14$. On the rays $e_z$, $E1$, $E2$, $E3$, $C$, $E7$, $E8$, $E9$ of the level 0 fan, the $A$-exponent of $z^p$ is $N$, $N - 4$, $N - 6$, $2N - 12$, $N - 8$, $N - 12$, $2N - 16$ and $3N - 24$. For $N \ge 14$ all of them are at least 2, and the minimum that defines $\operatorname{vf}(N, \rho)$ is attained by a monomial other than $z^p$, with a value that does not depend on $N$. So along every orbit over 0 the monomial $z^p$ vanishes to order at least 2. It is never a unit there, and it never gives a linear term. So the check of $O(\tau)$ does not depend on $N \ge 14$.
+
+(b) Level 0 with $N = 13$. This is the last regular level $j = q - 1$ for $r = 1$. There the $A$-exponent of $z^p$ on $E7 = \mu_q$ is $N - 12 = 1$, and (a) fails. This case is checked separately, once with the level 0 data of $B$ (this is $p = 13$) and once with $\operatorname{ord} B \ge 3$ (this is $p = 37$). For $r = 5, 7, 11$ the last regular level has $N = 17, 19, 23$, and (a) applies.
+
+(c) Levels $j \ge 1$. Here $\operatorname{ord} B \ge 3j \ge 3$ on every orbit over 0. So the end condition is that $A$ is smooth, by Lemma 12.22.2, and by (a) and (b) the check does not depend on $j$.
+
+(d) The base. Here $N = r$, and $\operatorname{ord} B \ge 3q \ge 3$ on every orbit over 0. So the check is that $A$ is smooth, with the fixed data of the base fan for $r$.
+
+In all cases $A_\sigma$ is a sum of four monomials with known exponents, and the end condition on $O(\tau)$ is decided by the following tests.
+
+- $|S(\tau)| = 1$. Then $A$ is a unit near $O(\tau)$.
+- $S(\tau) = \{z^p, w^4\}$ or $\{z^p, y^6\}$. Then $A|_{O(\tau)}$ is a unit times $1 + \chi'$, with $\chi'$ the restriction of $(0, -4, p)$ or $(-6, 0, p)$. These characters are primitive, and $\tau^\perp \cap \mathbb{Z}^3$ is saturated, so their restrictions are primitive characters of the torus $O(\tau)$, and $1 + \chi'$ is smooth (Lemma 12.22.10, part 2). For a point orbit the value is $2 \ne 0$. The test also asks that $B$ does not have order 1 there.
+- $S(\tau)$ contains $w^4$, $w^2 y^3$ and $y^6$ and not $z^p$. Then every ray of $\tau$ is on $\Pi$. For $\tau = \{\rho\}$ this is the open orbit of $E_\rho$, and the points of $V(A, B)$ on it are the points of $D(\rho)$. For $\tau = \{\rho, \rho'\}$ it is a crossing or a transition. Anything else is reported as a failure.
+- $S(\tau)$ is empty, so $O(\tau) \subseteq V(A)$. For a point orbit, the test asks for a ray $\rho \in \tau$ such that the sum of the coefficients of the monomials that are linear in $u_\rho$ and units in the other coordinates is not 0, so that $\partial A / \partial u_\rho \ne 0$. For an orbit of dimension 1 or 2 it asks for a ray with exactly one such monomial. If $B$ has order 1 on $O(\tau)$, the linear term must come from a ray other than the one that carries $B$.
+- $\Pi$-compatibility. If a ray $\rho$ with $\alpha(\rho) \ge 1$ lies in a cone whose two other rays are on opposite sides of $\Pi$, a failure is reported, except at the corner cone $\{e_y, e_w, \mu_q\}$ for $r = 1$. There $\alpha(\mu_q) = 1$, and $A$ is regular by Lemma 12.22.10, part 3, with $N = 1$.
+
+On the orbit of a crossing $\{\rho, \rho'\}$, the chart form of Lemma 12.22.17, part 2, gives $A = $ unit $\cdot s^2$ there, since $t = t' = 0$. On the orbit of a transition, Lemma 12.22.17, part 3, gives $A = \lambda t^\alpha + t'^\gamma s^2$, and the test asks that $\min(\alpha, \gamma) = 1$. Then $\operatorname{ord} B \ge 2$ on the orbit, and $dA$ contains $\lambda \, dt$ if $\alpha = 1$, or $s^2 \, dt'$ with $s \ne 0$ off the end if $\gamma = 1$. So the end condition holds on the orbit minus the end.
+
+The finite list of cases is: the level 0 cones with $N \ge 14$, with the level 0 data of $B$ and with $\operatorname{ord} B \ge 3$; the same cones with $N = 13$ and both kinds of $B$-data; and the four base fans with $\operatorname{ord} B \ge 3$. All of them occur in $S_{\mathrm{tor}}(p)$ for $p = 13, 37, 41, 43, 47$, which have $r = 1, 1, 5, 7, 11$ and $q = 1, 3, 3, 3, 3$. The exact checker `toric.py` runs the tests above on every orbit over 0 for these primes, and it reports no failure. It also checks that each toric center is a face of a cone of the current fan, contained in $V(A, B)$ and over 0. The tests decide only whether an exponent is 0, 1 or at least 2, which monomials are units, and the sign of $\alpha$, so the finite check covers all $p \ge 13$. $\square$
+
+*Remarks.* (1) The same checker reports no failure for any prime $p$ with $13 \le p \le 1500$. This is a consistency check. (2) The orbits on the strict transforms of $Y$, $W$ and $\{z = 0\}$ alone are not over 0.
+
+### The D curves
+
+In the next lemmas we use a *local toric structure* near an end. At a crossing or a transition $P$, the lemma below gives coordinates $(t, t', s)$ on a neighbourhood $U_P$ of $P$, with $P$ the origin. We read them as the coordinates of $\mathbb{A}^3$ with its torus, with the rays $ET = (1, 0, 0)$, $ET2 = (0, 1, 0)$ and $ES = (0, 0, 1)$. A *local center* is the orbit closure $V(\tau)$ of a cone $\tau$ of a regular fan that refines the positive octant of this structure. Its blowup is again described by charts as in Lemma 12.22.10. The surface $\{s = 0\}$ is the strict transform of $\{w^2 = y^3\}$ near $P$.
+
+**Lemma 12.22.17 (local forms along a D curve).** Let $\rho = (2k, 3k, c)$ be a ray of $\Sigma$ on $\Pi$ with $\alpha = \alpha(\rho) \ge 1$ and $\beta = 3k$, and assume that $\Sigma$ is $\Pi$-compatible at $\rho$.
+
+1. $D(\rho)$ is a smooth rational curve, and it meets the boundary of $E_\rho$ in two points, its two ends. At a point of $D(\rho)$ that is not an end, there are local coordinates $(t, s, \zeta)$ with $E_\rho = \{t = 0\}$ and $D(\rho) = \{t = s = 0\}$, and
+$$A = \text{unit} \cdot (\lambda t^\alpha + s^2), \qquad B = \text{unit} \cdot t^\beta,$$
+with $\lambda = (1 + s)^e \zeta^f$ for some integers $e$ and $f$.
+2. At a crossing with an $\Pi$-neighbour $\rho'$, with the regular cone $\{\rho, \rho', \rho''\}$, there are local coordinates $(t, t', s)$ with $t = u_\rho$, $t' = u_{\rho'}$ and $s = u_{\rho''}^{\pm 1} - 1$, and
+$$A = \text{unit} \cdot \big((1 + s)^e t^\alpha t'^{\alpha'} + s^2\big), \qquad B = \text{unit} \cdot t^\beta t'^{\beta'},$$
+with $\alpha' = \alpha(\rho')$, $\beta' = \beta(\rho')$ and some integer $e$.
+3. At a transition, the neighbour $\rho' = (2k', 3k', c')$ is on $\Pi$ with $\alpha(\rho') < 0$. With $\gamma = \gamma(\rho')$ and coordinates as in part 2,
+$$A = \text{unit} \cdot \big((1 + s)^e t^\alpha + t'^\gamma s^2\big), \qquad B = \text{unit} \cdot t^\beta t'^{3k' + \gamma}.$$
+4. The units in front of $A$ and $B$ can be removed. Precisely, the end condition and the product centers do not change if $A$ and $B$ are multiplied by units. So we may take $A$ and $B$ equal to the brackets in parts 1 to 3.
+
+Lean: none.
+
+Status: proved here.
+
+*Proof.* The character $\chi = (-3, 2, 0)$ is primitive and orthogonal to every ray on $\Pi$. On a regular cone $\{\rho, \rho', \rho''\}$ with $\rho, \rho'$ on $\Pi$, the function $\chi$ is $\prod_i u_i^{\langle \chi, \rho_i \rangle} = u_{\rho''}^{\langle \chi, \rho'' \rangle}$. The integers $\langle \chi, \rho_i \rangle$ are the coordinates of $\chi$ in the dual basis, and $\chi$ is primitive, so $\langle \chi, \rho'' \rangle = \pm 1$. Now $f_0 = z^p + y^6 (\chi - 1)^2$. On $\rho$ the minimum $\operatorname{vf}(p, \rho)$ is $12k$, attained by $y^6$, and on $\rho'$ it is $12k'$ if $\alpha' > 0$, and $pc'$ if $\alpha' < 0$. Division by the strip $\prod u_i^{\operatorname{vf}(p, \rho_i)}$ gives part 2 and part 3, where the unit is the power of $u_{\rho''}$ and $(1 + s)^e$ is the part of the $z^p$ monomial that is a power of $u_{\rho''}$. In part 3 the three cusp monomials have the common exponent $12k' - pc' = \gamma$ on $\rho'$, and $\operatorname{bexp}(p, \rho') = 15k' - pc' = 3k' + \gamma$.
+
+For part 1, use the same computation on the open orbit of $E_\rho$, which is a 2-dimensional torus. Since $\chi$ is primitive on its character lattice, $s = \chi - 1$ and a second character $\zeta$ give coordinates near $\{\chi = 1\}$, and the $z^p$ monomial is $(1 + s)^e \zeta^f$ times a unit. The curve $\{\chi = 1\}$ is a translate of the 1-dimensional subtorus $\ker \chi$, whose cocharacters lie in $\Pi$. Its closure in the toric surface $E_\rho$ meets the boundary in the orbits of the two rays of the star of $\rho$ in the directions $\pm \ker \chi$. By $\Pi$-compatibility these are the images of the $\Pi$-neighbours $\rho'$ and $\rho''$. In the chart of a cone $\{\rho, \rho', \rho'''\}$ the closure is $\{u_\rho = 0, \ u_{\rho'''}^{\pm 1} = 1\}$, which is smooth. So $D(\rho)$ is a smooth rational curve with two ends.
+
+Part 4. Write $A = a_0 A'$ and $B = b_0 B'$ with units $a_0$ and $b_0$. Then $A + xB = a_0 (A' + x' B')$ with $x' = x b_0 / a_0$, and $(x, P) \mapsto (x', P)$ is an automorphism of $\mathbb{A}^1 \times U_P$ over $U_P$. It maps product centers to product centers. At a point with $A = B = 0$ we have $dA = a_0 \, dA'$ and $dB = b_0 \, dB'$, so the end condition is the same for $(A, B)$ and $(A', B')$. $\square$
+
+**Lemma 12.22.18 (the minimal model).** For integers $\alpha, \beta \ge 0$ let $\operatorname{red}(\alpha, \beta)$ be the pair obtained by subtracting 2 from both entries while both are at least 2. Then
+$$\operatorname{red}(\alpha, \beta) = \begin{cases} (\alpha - \beta, 0) & \text{if } \alpha \ge \beta \text{ and } \beta \text{ is even}, \\ (\alpha - \beta + 1, 1) & \text{if } \alpha \ge \beta \text{ and } \beta \text{ is odd}, \\ (0, \beta - \alpha) & \text{if } \alpha < \beta \text{ and } \alpha \text{ is even}, \\ (1, \beta - \alpha + 1) & \text{if } \alpha < \beta \text{ and } \alpha \text{ is odd}. \end{cases}$$
+The number of subtractions is $\lfloor \min(\alpha, \beta) / 2 \rfloor$. So $\operatorname{red}(\alpha, \beta)$ depends only on $\alpha - \beta$ and on the parities of $\alpha$ and $\beta$.
+
+Lean: none.
+
+Status: proved here.
+
+*Proof.* The subtraction stops when the smaller entry is 0 or 1, that is, after $\lfloor \min(\alpha, \beta) / 2 \rfloor$ steps. The smaller entry ends at its parity, and the difference of the entries does not change. $\square$
+
+**Lemma 12.22.19 (the $m = 2$ steps near a crossing).** In the local form of Lemma 12.22.17, part 2, let $\rho$ be the ray with smaller $\operatorname{pos}$. Let $k$ and $l$ be the numbers of $m = 2$ steps of $D(\rho)$ and $D(\rho')$. Do first the $k$ steps of $D(\rho)$, with centers $V(t, s)$ and then $V(t_i, s_i)$, and then the $l$ steps of $D(\rho')$. Then the local fan consists of:
+
+1. the cone $\sigma_0 = \{(1, 0, k), (0, 1, l), ES\}$, whose chart carries
+$$A = \lambda t^x t'^y + s^2, \qquad B = t^u t'^v,$$
+with $(x, u) = \operatorname{red}(\alpha, \beta)$, $(y, v) = \operatorname{red}(\alpha', \beta')$ and $\lambda$ a unit equal to 1 on $\{s = 0\}$;
+2. the cones $\{(1, 0, i), (1, 0, i + 1), ET2\}$ for $0 \le i < k$, and $\{(1, 0, k), (0, 1, j), (0, 1, j + 1)\}$ for $0 \le j < l$.
+
+We call the data in part 1 the *minimal model* $M(x, u, y, v)$ of the crossing. On the cones of part 2 the end condition holds at every point over $P$, and no later center of $S(p)$ meets their charts over $P$. The same holds at a transition, with $l = 0$ and $A = \lambda t^x + t'^\gamma s^2$ on $\sigma_0$.
+
+Lean: none.
+
+Status: proved here.
+
+*Proof.* The $i$-th step is the stellar subdivision at $\{(1, 0, i), ES\}$, with $(1, 0, 0) = ET$. Each step has $m = 2$: along the current curve, $A$ has order $\min(x_i, 2) = 2$ and $B$ has order $u_i \ge 2$, where $(x_i, u_i)$ is the current pair. On the chart of $\{(1, 0, i), (1, 0, i + 1), ET2\}$, with coordinates $u_1, u_2, u_3$, we have $t = u_1 u_2$, $t' = u_3$ and $s = u_1^i u_2^{i+1}$. The strip on $(1, 0, i)$ is $u_1^{2i}$, since $2i \le 2k - 2 \le \alpha - 2$, and on $(1, 0, i + 1)$ it is $u_2^{2i+2}$. So
+$$A = \lambda u_1^{\alpha - 2i} u_2^{\alpha - 2i - 2} u_3^{\alpha'} + 1.$$
+The preimage of $P$ is $\{u_3 = 0, \ u_1 u_2 = 0\}$. Since $\alpha' \ge 1$ at a crossing, the first term vanishes there and $A$ is a unit. On the chart of $\{(1, 0, k), (0, 1, j), (0, 1, j + 1)\}$ the same computation gives $A = \lambda u_1^{x} u_2^{\alpha' - 2j} u_3^{\alpha' - 2j - 2} + 1$, and the preimage of $P$ is $\{u_1 = 0, \ u_2 u_3 = 0\}$. If $x \ge 1$, $A$ is a unit there. If $x = 0$, the first term vanishes on the preimage of $P$ unless $j = l - 1$, $\alpha' - 2j - 2 = 0$ and $u_3 = 0$. There $A = 1 + \lambda u_2^2$. Here $\lambda = (1 + s)^e$ with $s = u_1^k u_2^j u_3^{j+1}$, so $\partial \lambda / \partial u_2 = 0$ on $\{u_3 = 0\}$, and at a zero of $A$ we get $\partial A / \partial u_2 = 2 \lambda u_2 \ne 0$, since $u_2 \ne 0$ there and $p \ne 2$. This also gives the smoothness of the restriction of $A$ to each coordinate hyperplane through the point. So the end condition holds.
+
+The cone $\sigma_0$ has $t = u_1$, $t' = u_2$ and $s = u_1^k u_2^l u_3$. The strip is $u_1^{2k} u_2^{2l}$, and division gives part 1, with $\lambda = (1 + s)^e$, which is 1 on $\{s = 0\}$. The later centers of $S(p)$ near $P$ are the $m = 1$ steps of the two curves and the fixes at $P$. They are orbit closures of cones that contain $ES$ and are not faces of the cones of part 2, so they miss the charts of these cones. The D curves of other rays do not pass through $P$. At a transition there are no steps of $\rho'$, and on the side cones $A = \lambda M + u_3^\gamma$ with a monomial $M$ that vanishes over $P$. If $\gamma = 1$ then $\partial A / \partial u_3 = 1$, and if $\alpha = 1$ there are no steps. In $S(p)$ one of these holds by Lemma 12.22.16. $\square$
+
+The order matters. In $S(p)$ the curve of smaller $\operatorname{pos}$ is always treated first, by Definition 12.22.14, part 5.
+
+**Lemma 12.22.20 (the unit $\lambda$ is harmless).** Let $M(x, u, y, v)$ be a minimal model. Then the exact orbit tests of Lemma 12.22.16, applied to a local fan over $\sigma_0$, give the same answers for $A = \lambda t^x t'^y + s^2$ as for $A = t^x t'^y + s^2$, on a neighbourhood of the preimage of $P$.
+
+Lean: none.
+
+Status: proved here.
+
+*Proof.* Every orbit $O(\tau)$ of a local fan that lies over $P$ has a ray with positive $s$-coordinate in $\tau$. So $s$ vanishes on $O(\tau)$, and $\lambda = (1 + s)^e = 1$ there. The tests use only the restriction of $A$ to $O(\tau)$, the restrictions of the derivatives $\partial A / \partial u_\rho$ to $O(\tau)$ for $\rho \in \tau$ when neither monomial is a unit on $O(\tau)$, and the same data for the restriction of $A$ to a divisor $\{u_i = 0\}$. For the first, $(\lambda M_1 + M_2)|_{O(\tau)} = (M_1 + M_2)|_{O(\tau)}$. For the second, $\partial(\lambda M_1) / \partial u_\rho = \lambda \, \partial M_1 / \partial u_\rho + M_1 \, \partial \lambda / \partial u_\rho$, and $M_1$ vanishes on $O(\tau)$, so the restriction is that of $\partial M_1 / \partial u_\rho$. The third is the same argument inside the divisor. The end condition is an open condition, and the preimage of $P$ is proper, so the conclusion holds on a neighbourhood. $\square$
+
+**Lemma 12.22.21 (generic points of a D curve).** Let $\rho$ be a ray with $\alpha(\rho) \ge 2$, and let $(x, u) = \operatorname{red}(\alpha, \beta)$. Let $Q_0$ be a point of $D(\rho)$ that is not an end. After the D steps of $\rho$, the end condition holds at every point over $Q_0$. In detail, with the *state* of $(x, u)$:
+
+- A0 ($x = 0$, $u \ge 2$) and A1 ($x = 1$, $u \ge 2$): no further step, and $A$ is smooth;
+- B0 ($x \ge 2$, $u = 0$), S10 ($x = 1$, $u = 0$) and S00 ($x = u = 0$): $B$ is a unit;
+- S01 ($x = 0$, $u = 1$): no further step, and $A$ restricted to $\{t = 0\}$ is smooth;
+- B1 ($x \ge 2$, $u = 1$) and S11 ($x = u = 1$): after the $m = 1$ step the end condition holds.
+
+Lean: none.
+
+Status: proved here.
+
+*Proof.* Use Lemma 12.22.17, parts 1 and 4: $A = \lambda t^\alpha + s^2$ and $B = t^\beta$ with $\lambda = (1 + s)^e \zeta^f$. After the $k$ steps of $m = 2$, in the chart $s = t^k s_k$, we have $A = \lambda t^x + s_k^2$ and $B = t^u$. The other charts of these steps are treated as the side cones in Lemma 12.22.19. The unit $\lambda$ is not constant along the curve, but $s = t^k s_k$ with $k \ge 1$, because $k = \lfloor \min(\alpha, \beta) / 2 \rfloor \ge 1$ when $\alpha, \beta \ge 2$. So $\partial \lambda / \partial s_k = 0$ on $\{t = 0\}$. In $S(p)$ every ray $\rho$ with $\alpha(\rho) \ge 2$ has $\beta(\rho) = 3k$. If $k = 0$, then $\rho = e_z$, the state is B0, and $B = 1$ near $D(e_z)$, so there is nothing to prove. Otherwise $\beta \ge 3$, and $k \ge 1$ as above.
+
+In state A0, $A = \lambda + s_k^2$ vanishes only where $s_k \ne 0$, and there $\partial A / \partial s_k = 2 s_k \ne 0$ on $\{t = 0\}$. In state A1, $\partial A / \partial t = \lambda \ne 0$ on $\{t = 0\}$. In states B0, S10 and S00, $B$ is a unit. In state S01, $B = t$, and $A|_{\{t = 0\}} = \lambda|_{\{t = 0\}} + s_k^2$, whose $s_k$-derivative is $2 s_k \ne 0$ at its zeros. In states B1 and S11 the $m = 1$ step blows up $V(t, s_k)$, along which $A$ has order at least 1 and $B$ has order 1. In the chart $s_k = t s'$ the new $B$ is 1. In the chart $t = t_2 s_k$ the pair is $(\lambda t_2^x s_k^{x - 1} + s_k, \ t_2)$, and $A|_{\{t_2 = 0\}} = s_k$ is smooth. $\square$
+
+**Lemma 12.22.22 (phases and locality).** Call a local center $V(\tau)$ *local* if the sum of the rays of $\tau$ has all three coordinates at least 1. A local center lies over the crossing point $P$. All the fixes of Proposition 12.22.26 are local. So the fixes at different crossings are disjoint, they lie over 0, and on a neighbourhood $U_P$ of a crossing $P$ of $D(\rho)$ and $D(\rho')$, with $\operatorname{pos}(\rho) < \operatorname{pos}(\rho')$, the restriction of $S(p)$ is the *local sequence*: the $m = 2$ steps of $D(\rho)$ and of $D(\rho')$, the pre-fix at $P$, the $m = 1$ step of $D(\rho)$, the $m = 1$ step of $D(\rho')$, and the post-fix at $P$. All its centers are regular, they lie in $V(A, B)$, and the local fans stay regular.
+
+Lean: none.
+
+Status: proved here, with the check that each center of the fixes has $\operatorname{ord} A \ge 1$ and $\operatorname{ord} B \ge 1$.
+
+*Proof.* If the sum $n$ of the rays of $\tau$ has $n_1, n_2, n_3 \ge 1$, then $t$, $t'$ and $s$ all vanish on $V(\tau)$, so $V(\tau)$ lies over $P$. Two crossing points are distinct, so their preimages are disjoint. A D curve passes through exactly the two ends, so the only centers of $S(p)$ that meet $U_P$ are the D steps of the two curves through $P$ and the fixes at $P$, in the order of the phases. A D step blows up a whole closed curve. It is regular by Lemma 12.22.17, part 1, and the chart forms above, it lies in $V(A, B)$, and it lies in an exceptional divisor over 0. The orbit closures of a regular fan are regular. $\square$
+
+### The local models
+
+At every end of every D curve, the model after the $m = 2$ steps is a minimal model $M(x, u, y, v)$ at a crossing (Lemma 12.22.19), or a transition model. A *side* $(x, u)$ of a minimal model is in one of the states A0, A1, B0, B1 or S$xu$ of Lemma 12.22.21. A *treatment* of a crossing is a choice of local centers. The three standard treatments are: *std*, which is the $m = 1$ steps only; *AA*, which is std followed by the point $V(ET, ET2, ES)$; and *BB*, which is std followed by the curve $V(ET2, (1, 0, 1))$. We check a treatment by the exact local orbit tests of Lemma 12.22.16 on the final local fan, for all orbits over $P$. By Lemma 12.22.20 the unit $\lambda$ does not change the result.
+
+Some exponents are unbounded. We use parametric certificates.
+
+**Lemma 12.22.23 (parametric certificates).** Let the exponents $x, u, y, v$ (and $\gamma$ at a transition) of a local model be affine functions, with nonnegative slopes, of a vector $\pi$ of integer parameters, and fix a list of local centers. Run the local tests at a base point $\pi_0$, and assume:
+
+- (H1) on every ray of the final local fan, the minimum that defines the strip is attained by a monomial whose exponent on that ray does not depend on the unbounded parameters;
+- (H2) every exponent of $A$ or $B$ on a ray that depends on an unbounded parameter is at least 2 at $\pi_0$;
+- (H3) no decision of the tests depends on a parameter-dependent exponent, and every binomial test uses a difference of exponents that does not depend on the parameters and has absolute value less than $p$.
+
+Then the tests give the same answers for every $\pi \ge \pi_0$ in the unbounded coordinates.
+
+Lean: none.
+
+Status: proved here.
+
+*Proof.* The rays of a local fan have nonnegative coordinates, so the exponent of a monomial on a ray is a nondecreasing function of each parameter. By (H1) the strip on each ray does not depend on the parameters, so the strip-relative exponents are nondecreasing too. By (H2), an exponent that depends on a parameter is at least 2 at $\pi_0$, so it is at least 2 for all larger values. The tests only ask whether an exponent is 0, 1 or at least 2, which monomials are units, and whether a binomial difference is 0 modulo $p$. So all decisions are the same, by (H3). The list of centers is fixed, so the final fan is the same, and the rays of the intermediate fans persist in the final fan, so (H1) and (H2) on the final rays cover them. $\square$
+
+In all certificates below the binomial differences have absolute value at most 1. So they are valid for all $p \ge 17$, and for $p = 13$ we check the models directly.
+
+**Proposition 12.22.24 (the side-state grid).** Consider the minimal models $M(x, u, y, v)$ with the side states of $(x, u)$ and $(y, v)$, where each entry runs through $0, 1, 2, 3$ and "at least 4". Then:
+
+1. std finishes the pairs A0 with A0, A1, S00, S01, S10, S11; A1 with A0, S00, S01, S11; B0 with B0, B1, S00, S10, S11; B1 with B0, S00, S10; S00 with every state; S01 with A0, A1, S00, S01, S10, S11; S10 with A0, B0, B1, S00, S01, S10, S11; S11 with A0, A1, B0, S00, S01, S10;
+2. AA finishes A1A1, A1S10 and S10A1;
+3. BB finishes B1B1, B1S11, S11A1, S11B1 and S11S11;
+4. none of std, AA and BB finishes the twelve mixed pairs A0B0, A0B1, A1B0, A1B1, B0A0, B0A1, B0S01, B1A0, B1A1, B1S01, S01B0 and S01B1.
+
+Here the first state is that of the side of smaller $\operatorname{pos}$, and "finishes" means that the end condition holds at every point over $P$ after the treatment.
+
+Lean: none.
+
+Status: proved here, computer-assisted (exact local orbit tests with parametric certificates, `certify_all.py`).
+
+*Proof.* For each pair of states and each treatment, the program builds the final local fan and runs the tests on all orbits over $P$, with the value "at least 4" as an unbounded parameter certified by Lemma 12.22.23. The lists are its output. The referee of the research note reran the program and got the same lists. $\square$
+
+The mixed pairs, with one side of small $A$-exponent and large $B$-exponent and the other side the reverse, occur in $S(p)$ only in a finite band of the table below.
+
+**Lemma 12.22.25 (the regular levels).** Let $j$ be a regular level, that is, $1 \le j \le q - 1$, or $j = 0$ for $C2$ and $C3$, or $j = q$ for $C1$ and $C2$ when $r = 11$. Put $D = p - 15j$. Then $D \equiv p \pmod{15}$, $\gcd(D, 15) = 1$, $j \equiv D + 1 \pmod 2$, and the minimal models of the crossings of level $j$ depend only on $D$:
+
+- $C1_j = (\mu_j, E3_j)$: the sides have $\alpha - \beta = D$ with $\alpha$ odd and $\beta \equiv j$, and $\alpha - \beta = 2D - 15$ with $\alpha$ even and $\beta$ odd;
+- $C2_j = (E3_j, E9_j)$: $2D - 15$ as above, and $3D - 30$ with $\alpha$ odd and $\beta \equiv j$;
+- $C3_j = (E9_j, \mu_{j+1})$: $3D - 30$ as above, and $D - 15$ with $\alpha$ odd and $\beta \equiv j + 1$.
+
+Here the congruences of $\beta$ are modulo 2.
+
+Lean: none.
+
+Status: proved here.
+
+*Proof.* From the values after Definition 12.22.13: $\alpha(\mu_j) - \beta(\mu_j) = p - 15j$, $\alpha(E3_j) - \beta(E3_j) = 2p - 30j - 15$, $\alpha(E9_j) - \beta(E9_j) = 3p - 45j - 30$, and $\alpha(\mu_{j+1}) - \beta(\mu_{j+1}) = p - 15j - 15$. The numbers $p - 12j$ and $3p - 36j - 24$ are odd, $2p - 24j - 12$ is even, $3j$ and $9j + 6$ have the parity of $j$, and $6j + 3$ is odd. Then $D = p - 15j$ has the parity of $1 + j$, and $\gcd(D, 15) = \gcd(p, 15) = 1$. By Lemma 12.22.18, the minimal model depends only on these data. $\square$
+
+Lemma 12.22.18 then gives the table of the minimal models $(x, u, y, v)$, with the states and the treatment. The entries marked "open" are not finished in this part.
+
+| $D$ | $C1$ | $C2$ | $C3$ |
+|---|---|---|---|
+| $D \le -4$ | $(1, 1 - D, 0, 15 - 2D)$ A1-A0 std | $(0, 15 - 2D, 1, 31 - 3D)$ A0-A1 std | $(1, 31 - 3D, 1, 16 - D)$ A1-A1 AA |
+| $-2$ | $(1, 3, 0, 19)$ std | $(0, 19, 1, 37)$ std | $(1, 37, 1, 18)$ AA |
+| $-1$ | $(1, 2, 0, 17)$ std | $(0, 17, 1, 34)$ std | $(1, 34, 1, 17)$ AA |
+| $1$ | $(1, 0, 0, 13)$ S10-A0 std | $(0, 13, 1, 28)$ std | $(1, 28, 1, 15)$ AA |
+| $2$ | $(3, 1, 0, 11)$ B1-A0 open | $(0, 11, 1, 25)$ std | $(1, 25, 1, 14)$ AA |
+| $4$ | $(5, 1, 0, 7)$ B1-A0 open | $(0, 7, 1, 19)$ std | $(1, 19, 1, 12)$ AA |
+| $7$ | $(7, 0, 0, 1)$ B0-S01 fix F7 | $(0, 1, 1, 10)$ S01-A1 std | $(1, 10, 1, 9)$ AA |
+| $8$ | $(9, 1, 2, 1)$ B1-B1 BB | $(2, 1, 1, 7)$ B1-A1 fix F2 | $(1, 7, 1, 8)$ AA |
+| $11$ | $(11, 0, 8, 1)$ B0-B1 std | $(8, 1, 3, 0)$ B1-B0 std | $(3, 0, 1, 5)$ B0-A1 fix F3 |
+| $13$ | $(13, 0, 12, 1)$ std | $(12, 1, 9, 0)$ std | $(9, 0, 1, 3)$ B0-A1 fix F9 |
+| $14$ | $(15, 1, 14, 1)$ B1-B1 BB | $(14, 1, 13, 1)$ BB | $(13, 1, 1, 2)$ B1-A1 open |
+| $16$ | $(17, 1, 18, 1)$ BB | $(18, 1, 19, 1)$ BB | $(19, 1, 1, 0)$ B1-S10 std |
+| $17, 19$ | B0-B1 std | B1-B0 std | B0-B1 std |
+| $D \ge 19$ | B0-B1 or B1-B1 | B1-B0 or B1-B1 | B0 or B1 with B0 or B1 |
+
+For $D \ge 19$ all sides are in the states B0 or B1, because the $x$-entries are at least $D$, $2D - 14$, $3D - 30$ and $D - 15 \ge 4$, and every pair of B states is finished by std or BB. For $D \le -4$ the states are A1-A0, A0-A1 and A1-A1, finished by std and AA. The values $D \in \{-3, 0, 3, 5, 6, 9, 10, 12, 15, 18\}$ have $\gcd(D, 15) > 1$ and do not occur.
+
+**Proposition 12.22.26 (the local fixes).** The following lists of local centers, written as cones of the local fan with the rays $ET$, $ET2$, $ES$ and new rays named by their coordinates, finish the indicated models.
+
+- F7 for $(7, 0, 0, 1)$, post-fix: $\{ES, ET2, ET\}$, $\{ET2, (1,1,1)\}$, $\{ES, ET2, (1,2,1)\}$, $\{ET2, (1,3,2)\}$, $\{ES, ET2, (1,4,2)\}$, $\{ET2, (1,5,3)\}$. Six centers and 13 final cones.
+- F3 for $(3, 0, 1, 5)$, post-fix: $\{ES, ET2, ET\}$, $\{ES, (1,1,1)\}$, $\{ES, ET, (1,1,2)\}$, $\{(1,1,2), (2,1,3)\}$. Four centers and 9 final cones.
+- F9 for $(9, 0, 1, 3)$, post-fix: $\{ES, ET2, ET\}$, $\{ES, (1,1,1)\}$, $\{ES, ET2, (1,1,2)\}$, $\{ES, ET2, (1,2,3)\}$, $\{ES, (1,3,4)\}$, $\{ES, ET2, (1,3,5)\}$, $\{ES, ET2, (1,4,6)\}$. Seven centers and 15 final cones.
+- F2 for $(2, 1, 1, 7)$, pre-fix, followed by the $m = 1$ step of the first curve: $\{ES, ET2, ET\}$, $\{ES, ET, (1,1,1)\}$, $\{ES, ET, (2,1,2)\}$, $\{ES, ET, (3,1,3)\}$, $\{ES, ET, (4,1,4)\}$, $\{ES, (1,1,1)\}$, $\{ES, (3,1,3)\}$, $\{ES, (5,1,5)\}$, $\{ES, ET, (5,1,6)\}$, $\{ET, (6,1,7)\}$. Ten centers and 22 final cones.
+
+Every center of every fix, and the centers of AA and BB, are local in the sense of Lemma 12.22.22.
+
+Lean: none.
+
+Status: proved here, computer-assisted (exact local orbit tests, `certify_all.py`).
+
+*Proof.* The program checks, for each list, that each center is a face of a cone of the current local fan with $\operatorname{ord} A \ge 1$ and $\operatorname{ord} B \ge 1$, that the final fan is regular, and that every orbit over $P$ passes the tests. The binomial differences are at most 1. Locality is a check of the sums of the rays. The fixes were found by a search, but the certificate is the check of the final fan, which does not depend on how the fix was found. As an independent check, a second program builds the 81 charts of the final local fans of 14 models (the four fixes, three models with AA, one with BB and six with std) in Singular over $\mathbb{F}_p$, removes the common powers of the divisor coordinates, and checks the end condition on each whole chart by Gröbner bases. All 81 charts pass for $p = 37$ and $p = 10007$. As a negative control, the models $(3, 1, 0, 11)$, $(13, 1, 1, 2)$, $(9, 1, 2, 1)$ and $(1, 2, 1, 19)$ with std are all flagged. $\square$
+
+**Proposition 12.22.27 (the base crossings and the transitions).** The following models occur in $S(p)$ besides the regular levels, and they are finished as stated.
+
+1. The crossing $(e_z, E3_0)$, with $\operatorname{pos}(e_z) = 0$, has the minimal model $(p, 0, 2p - 14, 1)$. It is finished by std for all $p \ge 17$, by a parametric certificate with $p$ unbounded, and for $p = 13$ by a direct check.
+2. $r = 5$, $q \ge 2$: the crossings $(\mu_q, K_q)$ and $(K_q, M_q)$ have the models $(1, 3q - 4, 1, 9q + 1)$ and $(1, 9q + 1, 1, 15q + 6)$, finished by AA. The transition at $M_q$ has $(\alpha, \beta, \gamma, \beta') = (1, 15q + 6, 2, 6q + 5)$, with no steps since $\alpha = 1$.
+3. $r = 7$: the crossing $(\mu_q, E3_q)$ has the model $(1, 3q - 6, 0, 6q + 1)$, finished by std for $q \ge 3$. For $q = 2$, that is $p = 31$, it is in the state S10-A0 and covered by Proposition 12.22.24. The transition at $E3_q$ is $(0, 6q + 1, 1, 15q + 10)$ after one $m = 2$ step, $q \ge 2$.
+4. $r = 11$: the crossings $C1_q$ and $C2_q$ are in the table of Lemma 12.22.25 with $D = 11 - 3q$, and the transition at $E9_q$ is $(1, 9q - 2, 1, 3q + 4)$ after four $m = 2$ steps, $q \ge 2$.
+5. $r = 1$: there is no base crossing. The crossing $C3_{q-1}$ has the side $\mu_q$ with $\alpha = 1$, and it is in the table with $D - 15 = 1 - 3q$.
+
+Every transition that occurs has $\alpha = 1$ or $\gamma = 1$.
+
+Lean: none.
+
+Status: proved here, computer-assisted (parametric certificates in $q$ or $p$, `cert_tr.py`).
+
+*Proof.* The models follow from the rays of Definition 12.22.13 and Lemma 12.22.18. For example, in part 1, $\alpha(e_z) = p$ and $\beta(e_z) = 0$, so $\operatorname{red}(p, 0) = (p, 0)$, and $\operatorname{red}(2p - 12, 3) = (2p - 14, 1)$. The program `cert_tr.py` checks each model with the parametric method of Lemma 12.22.23, at the base points $q_0 = 3, 4, 17, 19$, and at $p_0 = 17, 19$ for part 1. For $(1, 3q - 6, 0, 6q + 1)$ the hypothesis (H2) fails at $q = 2$, which is why $p = 31$ is treated separately. $\square$
+
+### The ratio bound and the theorem for $S(p)$
+
+**Lemma 12.22.28 (the ratios of $S(p)$).** Every center of $S(p)$ has $R \le \tfrac{15}{2}$, and every toric center has $R \le 6$. In particular $8 v_c(y) > v_c(H)$ for every component $c$ of every center.
+
+Lean: none.
+
+Status: proved here.
+
+*Proof.* A toric center has a monomial valuation, so $R \le 6$ by Theorem 12.22.4. Let $c$ be a D step or a fix center near a crossing $P$ of $E_\rho$ and $E_{\rho'}$, with $\rho = (a, b, c_\rho)$ and $\rho' = (a', b', c')$ on $\Pi$, or near a point of $E_\rho$ alone, with $n_2 = 0$ below. Its valuation is the monomial valuation of a ray $(n_1, n_2, n_3)$ in the coordinates $(t, t', s)$. The functions $y$ and $w$ are monomials in $u_\rho$, $u_{\rho'}$ and $u_{\rho''}$ with exponents $(a, a', a'')$ and $(b, b', b'')$, and $u_{\rho''}$ is a unit near $P$, because $s = u_{\rho''}^{\pm 1} - 1$. So $v_c(y) = n_1 a + n_2 a'$ and $v_c(w) = n_1 b + n_2 b' = \tfrac{3}{2} v_c(y)$, since both rays are on $\Pi$. By Lemma 12.22.3, part 1, $v_c(H) \le 5 v_c(w) = \tfrac{15}{2} v_c(y)$. It remains to see that $v_c(y) > 0$. The only ray on $\Pi$ with $a = 0$ is $e_z$. It has $\beta(e_z) = 0$, so it carries no D steps, and the crossing $(e_z, E3_0)$ has no fix. So a D step has $n_1 \ge 1$ on a ray $\rho \ne e_z$, with $a \ge 2$, and a fix center has $n_1, n_2 \ge 1$ at a crossing of two rays other than $e_z$. At a transition the only centers are the D steps of $\rho$, with $n_2 = 0$. $\square$
+
+**Theorem 12.22.29 (the uniform sequence finishes).** Let $p$ be a prime with $p \ge 37$ and $p \equiv 1, 7, 8, 11$ or $13 \pmod{15}$, or let $p \in \{13, 23, 31\}$. Then $S(p)$ is a finishing sequence, defined over $\mathbb{F}_p$, of regular centers over 0, and every component of every center has $R \le \tfrac{15}{2}$. So, for every perfect field $k$ of characteristic $p$, K1 holds in the strong form for $(\mathbb{A}^4_k, (F, x^a y^b))$ for all $a \ge 1$ and $b \ge 8$.
+
+Lean: none.
+
+Status: proved here, given Theorem 12.16.27, and computer-assisted: Lemma 12.22.16 and Propositions 12.22.24, 12.22.26 and 12.22.27 use exact computer checks.
+
+*Proof.* Admissibility: the toric centers are covered by Lemma 12.22.16, and the D steps and fixes by Lemma 12.22.22. All centers are defined over $\mathbb{F}_p$. We cover the fibre over 0 of the final variety by four kinds of sets.
+
+(i) The preimages of the toric orbits over 0 that are not D curves and not 1-dimensional orbits of crossings or transitions. Lemma 12.22.16 applies there, and the later centers do not meet them, since every later center lies over a D curve.
+
+(ii) The preimages of the 1-dimensional orbits of crossings and transitions, minus the ends. On a crossing orbit, $A = $ unit $\cdot s^2$ is not 0 off the end. On a transition orbit, the end condition holds by Lemma 12.22.16. No later center meets these sets off the ends.
+
+(iii) The preimages of the open parts of the D curves. For $\alpha \ge 2$, Lemma 12.22.21 applies. For $\alpha = 1$, which happens for $\mu_q$ when $r = 1$ and for $M_q$ when $r = 5$, the curve is not processed, and Lemma 12.22.10, part 2, shows that $A = \lambda t + s^2$ is smooth there.
+
+(iv) The preimages of neighbourhoods $U_P$ of the ends. Lemma 12.22.22 reduces $S(p)$ there to the local sequence, and Lemmas 12.22.19 and 12.22.20 reduce it to the minimal model or the transition model. Then we need that every end model is finished. At the regular levels $D \equiv p \pmod{15}$, so for $p \equiv 1, 7, 8, 11, 13 \pmod{15}$ the band values of $D$ that occur are among $\{1, 16\}$, $\{7, -8\}$, $\{8, -7\}$, $\{11, -4\}$ and $\{13, -2\}$, together with values $D \le -4$ or $D \ge 19$. All of these are finished, by Proposition 12.22.24 and the fixes of Proposition 12.22.26. The open entries $D = 2, 4, 14$ do not occur. The base crossings and the transitions are finished for $q \ge 3$, that is for $p \ge 37$, by Proposition 12.22.27, and the crossing $(e_z, E3_0)$ for $p \ge 17$. The parametric certificates need $p \ge 17$ for the binomial differences, which are at most 1. For $p = 13, 23, 31$ the toric stage and every local model were checked directly at the given $p$.
+
+So the end condition holds at every point over 0, and $S(p)$ is finishing. Lemma 12.22.28 gives the ratios. Corollary 12.22.5, with Remark (1) after it, gives K1. $\square$
+
+*Remarks.* (1) (Independent replay.) The referee of the research note wrote a generator of $S(p)$ from the definitions alone and extended the full-cover engine of Proposition 12.22.12 so that it can express every center of $S(p)$: toric centers as intersections of named divisors, D steps as the intersection of the strict transform of $\{w^2 = y^3\}$ with the newest divisor on the curve, and fix centers through the same translation. The engine replays $S(p)$ in Singular over $\mathbb{F}_p$ on a full chart cover, checks each piece as in Proposition 12.22.12, computes $v(H) = \min(v(f_0), 5 v(w))$ directly, checks $8 v(y) > v(H)$ at each piece, and at the end runs the Jacobian test of $A + x B$ along each exceptional divisor. It shares no code with the programs of the note. The results:
+
+| $p$ | $r$ | centers | pieces | final charts | binomial covers | final test | max $R$ (all / toric) |
+|---|---|---|---|---|---|---|---|
+| 13 | 1 | 19 | 57 | 72 | 3 | pass | 7.5 / 6 |
+| 23 | 11 | 41 | 153 | 179 | 11 | pass | 7.5 / 6 |
+| 37 | 1 | 67 | 282 | 313 | 19 | pass | 7.5 / 6 |
+| 41 | 5 | 81 | 337 | 375 | 24 | pass | 7.5 / 6 |
+| 43 | 7 | 85 | 356 | 398 | 27 | pass | 7.5 / 6 |
+| 97 | 1 | 311 | 1558 | 1636 | 59 | pass | 7.5 / 6 |
+
+So Theorem 12.22.29 is certified independently for $p = 13, 23, 37, 41, 43$ and $97$. These runs use every fix, AA, BB, the level with $N = 13$, and all four base plans. As negative controls, $S(13)$ without the fix F9 fails the final test exactly at the crossing $(E9_0, E7_0)$, and $S(17)$ fails exactly at the crossing $(E7_0, K_1)$. For the other primes of the theorem the proof rests on the hand lemmas and the parametric certificates. (2) The maximum $R = \tfrac{15}{2}$ is attained; the replay above computes $v(H)$ directly. The numbers of centers (toric, D steps, fixes) are $19 = 7 + 5 + 7$ for $p = 13$, $41 = 14 + 16 + 11$ for $p = 23$, $48 = 22 + 24 + 2$ for $p = 31$, $67 = 21 + 37 + 9$ for $p = 37$, $311 = 56 + 241 + 14$ for $p = 97$, and $26173 = 588 + 25502 + 83$ for $p = 1009$. The number of D steps grows like $p^2$, because the $B$-exponents grow linearly with the level and there are about $p/12$ levels. (3) A program builds $S(p)$ for every prime $37 \le p \le 1500$ and checks the toric stage and every local model at the actual $p$. The 143 primes with $p \bmod 15 \in \{1, 7, 8, 11, 13\}$ pass. Each of the 85 primes with $p \bmod 15 \in \{2, 4, 14\}$ meets an open model and passes everywhere else. This is a consistency check, not part of the proof. (4) For $p = 17, 19, 29$ the sequence $S(p)$ is not finishing: $p = 17$ meets the model $(3, 1, 1, 10)$ at the base for $r = 5$, $p = 19$ meets $(5, 1, 0, 7)$, and $p = 29$ meets $(13, 1, 1, 2)$. These primes are covered by Proposition 12.22.12. For $p = 7$ and $11$, $S(p)$ is not defined, and Proposition 12.16.51 covers them.
+
+**The open models.** For $p \ge 47$ with $p \equiv 2, 4, 14 \pmod{15}$, $S(p)$ meets one of three models, which do not depend on $p$:
+
+- $(3, 1, 0, 11)$, state B1-A0, $A = t^3 + s^2$, $B = t \, t'^{11}$: the crossing $C1$ with $D = 2$, for example at $p = 47$ and $p = 107$;
+- $(5, 1, 0, 7)$, state B1-A0, $A = t^5 + s^2$, $B = t \, t'^7$: the crossing $C1$ with $D = 4$, first at $p = 79$;
+- $(13, 1, 1, 2)$, state B1-A1, $A = t^{13} t' + s^2$, $B = t \, t'^2$: the crossing $C3$ with $D = 14$, first at $p = 59$.
+
+In each of them the $m = 1$ step of the B1 side leaves a point over $P$ where $A$ is singular and $B$ has order at least 2, and neither AA nor BB removes it. The first such primes are $47, 59, 79, 89, 107, 109, 137, 139, 149, 167, 179, 197$. Since the rest of the proof of Theorem 12.22.29 does not depend on $p \bmod 15$, a finishing local treatment of these three models would extend the theorem to all $p \ge 37$.
+
 ### Exercises
 
 1. Let $v$ be the monomial valuation with weights $(a, b, c)$ on $(y, w, z)$. Show that $v(f_0) = \min(pc, 4b, 6a)$ and $R \le 6$, and show that $v$ never satisfies condition (3) of Theorem 12.22.4. Hint: the value of a sum of distinct monomials is the minimum of their values, and $2b + 3a \ge \min(4b, 6a)$ by convexity.
@@ -318,12 +643,19 @@ Here "steps" counts the steps of the search program, with the empty steps 4 to 6
 4. Let $p = 13$ and $\nu = (2, 3, 1)$. Use Lemma 12.22.11 to show that the curve $\{Z = 0, \ W'^2 = Y'^3\}$ on $E_\nu$ contains no bad point, and explain why this agrees with Lemma 12.22.10, part 2. Hint: $A = Z + (W'^2 - Y'^3)^2$ has $dA = dZ$ along the curve.
 5. Show that a primitive vector $n \in \mathbb{Z}^2$ gives a character $\chi$ of $\mathbb{G}_m^2$ such that $1 + \chi$ is smooth in every characteristic. Show that this fails for $n = (p, 0)$ in characteristic $p$. Hint: extend $n$ to a basis of $\mathbb{Z}^2$; for $(p, 0)$, $1 + \chi = (1 + t_1)^p$.
 6. Show that the bound $\tfrac{15}{2}$ of Theorem 12.22.4 is attained by a center of the table after Corollary 12.22.9 with $v(y) = 2$, and check that condition (2) of Theorem 12.22.4 fails for it. Explain why this does not contradict the theorem. Hint: step 11 has $v(H) = 15$ and $v(y) = 2$, and $p \nmid 2$; the theorem needs the strict inequality $R > \tfrac{15}{2}$.
+7. Check Lemma 12.22.15 for $\rho = (1, 1, 1)$, $j = 1$ and $p \ge 17$: compute $\operatorname{vf}(p, (3, 4, 1))$ and $\operatorname{bexp}(p, (3, 4, 1))$ directly, and compare them with $\operatorname{vf}(p - 12, (1, 1, 1)) + 12$ and $\operatorname{bexp}(p - 12, (1, 1, 1)) + 3$. Hint: both sides give $\operatorname{vf} = 16$ and $\operatorname{bexp} = 4$.
+8. Show that $S_{\mathrm{tor}}(p)$ has $7q$, $7q + 7$, $7q + 8$ and $7q + 6$ centers for $r = 1, 11, 7, 5$, and compare with the counts in Remark (2) after Theorem 12.22.29. Hint: count the subdivisions of each plan in Definition 12.22.13; for example $p = 41$ gives $21 + 6 = 27$.
+9. Derive the row $D = 7$ of the table after Lemma 12.22.25 from Lemmas 12.22.18 and 12.22.25. Hint: for $C1$ the sides have $\alpha - \beta = 7$ with $\beta$ even and $\alpha - \beta = -1$ with $\alpha$ even, which give $(7, 0)$ and $(0, 1)$.
+10. Let $r = 5$. Show that $K_q = (6q + 2, 9q + 3, 3)$, $M_q = (10q + 4, 15q + 6, 5)$ and $E3_q = (4q + 2, 6q + 3, 2)$. Show that $\alpha(M_q) = 1$, $\beta(M_q) = 15q + 6$, $\alpha(E3_q) = -2$ and $\operatorname{bexp}(p, E3_q) = 6q + 5$, as in Proposition 12.22.27, part 2. Hint: $T^q(a, b, c) = (a + 2qc, b + 3qc, c)$, and use $\operatorname{bexp} = 3k' + \gamma$ for a ray with $\alpha < 0$.
+11. In the model $(3, 1, 0, 11)$, with $A = t^3 + s^2$ and $B = t \, t'^{11}$, blow up $V(t, s)$, and show that the chart $s = t s_1$ contains a bad point over $P$. Hint: there $A = t^2 + t s_1^2$ and $B = t'^{11}$, so at $t = s_1 = t' = 0$ we have $dA = 0$ and $\operatorname{ord} B = 11$.
+12. Let $\rho$ be a ray with $\alpha(\rho) \ge 2$ in state A0 after its $m = 2$ steps, so that $A = \lambda + s_k^2$ near a generic point of the last divisor. Show that the end condition holds there, and explain why the proof needs $\partial \lambda / \partial s_k = 0$ on $\{t = 0\}$. Hint: if $\lambda$ depended on $s_k$ along $\{t = 0\}$, the derivative $\partial A / \partial s_k$ would be $2 s_k + \partial \lambda / \partial s_k$, which could vanish at a zero of $A$.
 
 ### What this section does not prove
 
-- It gives no finishing sequence for a prime $p \ge 37$. Proposition 12.22.12 covers only the primes $13 \le p \le 31$.
+- It gives no finishing sequence for the primes $p \ge 47$ with $p \equiv 2, 4, 14 \pmod{15}$. For them $S(p)$ meets one of the three open models listed after Theorem 12.22.29.
+- For the primes of Theorem 12.22.29 other than $13, 23, 37, 41, 43, 97$, no full chart replay of $S(p)$ was run. The proof rests on the reduction to local models and on the parametric certificates.
 - It gives no result for $b \le 7$, except through Section 12.16 for $p = 7$. By Remark (2) after Corollary 12.22.5, product centers cannot give $b \le 7$.
-- It does not prove that the corner identity of Lemma 12.22.11 gives a terminating recursion. That needs the finishing of each level, which is not done here.
+- It does not prove that the corner identity of Lemma 12.22.11 gives a terminating recursion for every $p$. Theorem 12.22.29 gives one for five classes of $p$ modulo 15.
 - The greedy sequences of Proposition 12.22.12 follow no formula in $p$, and we make no claim that they have one.
 
 ### Status
@@ -331,6 +663,8 @@ Here "steps" counts the steps of the search program, with the empty steps 4 to 6
 - Lemmas 12.22.2, 12.22.3, 12.22.6, 12.22.7, 12.22.8, 12.22.10 and 12.22.11, Theorem 12.22.4 and Corollary 12.22.9 are proved here by hand, for the primes stated in each. Corollary 12.22.5 is proved here, given Theorem 12.16.27.
 - Proposition 12.22.12 is proved here, given Theorem 12.16.27, with a computer verification of the charts. For $p = 13, 17, 19, 23$ two independent programs certify the sequences. For $p = 29$ and $31$ one program certifies them.
 - The results come from a research note of this project on the core of case (R), Section 11, and from its referee report. While we checked it, we corrected these points. (1) In Lemma 12.22.8, part 1, one chart of the third blowup is not a unit near the new divisor at $Y' = 1$. That point lies in the chart of $T_3$. (2) In Lemma 12.22.8, part 4, the exponent of $S_4$ in $B$ is 0 in the last chart, and only the exponent of $Y'$ is at least 2. (3) The note took the base locus after two blowups from the computer runs. Lemma 12.22.6 proves it by hand for every $p \ge 7$. (4) The note said that $\ell_3$ is not a permitted center at $Q$ because it is tangent to $E_2$ there. Theorem 12.16.27 does not ask for normal crossings, so we only say that the sequence does not blow it up at that stage. (5) The note said that the cusp curve on $E_\nu$ is bad whenever $pc > 12k$. It is bad only for $pc \ge 12k + 2$ (Lemma 12.22.10, part 2), and so the curve at the corner of Lemma 12.22.11 is not bad for $p = 13$. (6) The lower bound $b \ge 8$ holds only for sequences of product centers (Remark (2) after Corollary 12.22.5).
+- Lemmas 12.22.15, 12.22.17 to 12.22.23, 12.22.25 and 12.22.28 are proved here by hand. Lemma 12.22.16 and Propositions 12.22.24, 12.22.26 and 12.22.27 are proved here by a hand reduction to an exact finite computer check. Theorem 12.22.29 is proved here, given Theorem 12.16.27, and it is computer-assisted. A second program, which shares no code with the first, replays $S(p)$ on a full chart cover and certifies Theorem 12.22.29 for $p = 13, 23, 37, 41, 43, 97$.
+- The uniform sequence comes from Section 12 of the same research note and from its referee report. While we checked it, we corrected these points. (7) The finite list of the toric check did not contain the level with $N = 13$, which occurs for $p \equiv 1 \pmod{12}$; Lemma 12.22.16, part (b), adds it. (8) The note did not treat the 1-dimensional orbit of a transition; Lemma 12.22.16 now does. (9) The neighbour at a transition is a ray on the cusp plane with $\alpha < 0$, and its $B$-exponent is $3k' + \gamma$, not $3k'$ (Lemma 12.22.17, part 3). (10) That a D curve has two ends depends on $\Pi$-compatibility, which is a checked property with one exception (Lemma 12.22.16). (11) The $m = 2$ steps near a crossing treat the curve of smaller $\operatorname{pos}$ first, so the crossing with $e_z$ has the model $(p, 0, 2p - 14, 1)$, not $(2p - 14, 1, p, 0)$. (12) The unit $\lambda$ is not constant along a D curve; the proof of Lemma 12.22.21 uses that $\partial \lambda / \partial s_k = 0$ on $\{t = 0\}$. (13) The proof of Lemma 12.22.28 needs $v(y) > 0$, which we check. (14) The step counter of the note caps the ratio at $\tfrac{15}{2}$, so the claim that $\tfrac{15}{2}$ is attained rests on the independent replay, which computes $v(H)$ directly. (15) The cover in the proof of Theorem 12.22.29 now contains the orbits of crossings and transitions and the D curves with $\alpha = 1$.
 
 ### Reproducibility
 
@@ -339,12 +673,14 @@ All computations used Singular 4.4.1, installed with micromamba from conda-forge
 - The search: `c14_engine.py` (the chart engine of Proposition 12.16.51, with the path of Singular in the variable `SING`), `c15_script.py` (the driver with the script `try2`: six fixed steps and up to 40 greedy steps) and `c16_longrun.py` (the same driver with the script `try3`, up to 150 greedy steps, used for $p = 29$ and $31$). Usage: `python3 c16_longrun.py 29 try3`, run from the folder of the scripts, because it imports `c15_script`.
 - The first certificate: `c18_fullcover.py` replays the rules of a search log with the engine `ref2_engine.py` of the referee of Proposition 12.16.51. Usage: `python3 c18_fullcover.py 13 c16_try2_p13.log`, with the environment variable `SING` set to the Singular binary. It prints the data of each piece, the final test and the list of problems, and it writes a JSON log. `c17_ratio_check.py` reads a log and prints the number of steps and pieces, the maximal ratio and the centers with $p \mid v(y)$.
 - The second certificate: `indep.py` of the referee of Section 11 of the note, for $p = 13, 17, 19, 23$.
+- The uniform sequence: the pure Python scripts `toric.py` and `run_toric.py` (the toric check of Lemma 12.22.16), `bases.py` (the plans of Definition 12.22.13), `local.py`, `minimal.py` and `enum.py` (local fans and minimal models), `pverify.py` (Lemma 12.22.23), `sides.py` and `certify_all.py` (Propositions 12.22.24 and 12.22.26), `cert_tr.py` (Proposition 12.22.27), `sweep.py` with `sweep_lib.py` (Remark (3) after Theorem 12.22.29; usage `python3 sweep.py 37 1500`, about 30 seconds) and `stepcount.py` (the counts of Remark (2)). They need no Singular. The second check of Proposition 12.22.26 is `mkcharts.py` with `chartcheck.py`, which call Singular, with the outputs `check37.out`, `check10007.out` and `neg37.out`.
+- The independent replay of Theorem 12.22.29: `gen12.py` (the generator of $S(p)$ from the definitions) and `indep12.py` (the full-cover engine), written by the referee of Section 12 of the note, with the environment variable `SING` set to the Singular binary.
 - The logs: `c16_try2_p13.log`, `c16_try2_p17.log`, `c16_try2_p19.log`, `c16_try2_p23.log`, `c16_try3_p29.log` and `c16_try3_p31.log` for the search, and `c18_p13.out` to `c18_p31.out` for the first certificate.
 
 ### Notes and references
 
-The ratio bound and the hand computations of this section are elementary: they use only the Gauss extension of a valuation, monomial valuations and the charts of blowups. The toric language follows [Ful93]. The computer part follows the method of Proposition 12.16.51.
+The ratio bound and the hand computations of this section are elementary: they use only the Gauss extension of a valuation, monomial valuations and the charts of blowups. The toric language follows [Ful93]. The computer part follows the method of Proposition 12.16.51. The uniform sequence $S(p)$, its local models and the parametric certificates are results of this project.
 
-- [Ful93] W. Fulton, Introduction to toric varieties, Annals of Mathematics Studies 131, Princeton University Press (1993). Used: fans, stellar subdivisions and the charts of regular cones, in Lemmas 12.22.10 and 12.22.11.
+- [Ful93] W. Fulton, Introduction to toric varieties, Annals of Mathematics Studies 131, Princeton University Press (1993). Used: fans, stellar subdivisions, orbits and the charts of regular cones, in Lemmas 12.22.10, 12.22.11 and 12.22.15 to 12.22.17.
 - [Mat] H. Matsumura, Commutative ring theory. Used: Theorem 23.7 (a scheme smooth over a perfect field is regular), in Corollary 12.22.5.
 - [Stacks] The Stacks project. Used: Tag 0805 (blowups commute with flat base change), in Corollary 12.22.5.
