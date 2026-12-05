@@ -353,7 +353,7 @@ This statement is not in Lean.
 
 **Question 9.11.21 (existence).** Is cell 4 empty? Is (O) empty? Is there a field of the data of T5-R with $\tau(F) = 1$ and $[\hat F : \hat F^p] = p^{m+2}$? Is there one with $t_1$ Krasner approximable and transcendental over $L_{t_2}$?
 
-Status: open. We know no field in cell 4 and no field in (O).
+Status: open. We know no field in cell 4 and no field in (O). Restricted to data that are not bi-closed, a negative answer to the third part is the statement (CT) of Definition 9.73.1 (Theorem 9.73.11, part 3, and Remark 9.73.13).
 
 This statement is not in Lean.
 
