@@ -1,0 +1,229 @@
+---
+title: "Center reduction, the family C and the question Q_C"
+nodes: []
+sources: [EP, Kap42]
+status: drafted
+drafted_by: writer
+reviewed_by: []
+---
+## Center reduction, the family C and the question Q_C
+
+Section 9.64 studied an explicit family $\mathcal{C}$ of generalized Hahn data. Its first generator is $Y = \varphi(A)$ with $A = \sum_ku^{-e_k}$, and its second generator is $z = \mu_1A + \mu_2A^2 + x'$. Corollary 9.64.14 showed that $A$ lies in $F^h$ and that only the field $h(K_0(A, x'))$ matters. This section makes that step general, and it uses the step to cut down the open part of the class (O2) over the algebraic closure of $\mathbb{F}_p$.
+
+The general step is Theorem 9.67.1, the center reduction. Let $\theta$ be algebraic over the base $B = K_0(Y)$, with $Y \in K_0(\theta)$. If $z/\mu$ is closer to $\theta$ than the other roots of a separable polynomial of $\theta$, then Krasner's lemma puts $\theta$ in $F^h$. Then $F^h$ is the henselization of $K_0(\theta, z - \mu\theta)$, and the true base of the datum is $K_0(\theta)$, not $B$. For the family $\mathcal{C}$ this gives the base $K_0(A)$ (Theorem 9.67.2).
+
+An element $b \in F^h$ with $Y \in h(K_0(b))$ is called a center. Part B applies Corollary 9.60.7 at a center. If the remainder $w = z - b$ has the transcendental type over $K_0(b)$, or $b$ has it over $K_0(w)$, then $(b, w)$ or $(w, b)$ is a henselian good pair, and M holds (Proposition 9.67.4). So a datum of (O2) is tied on both sides at each of its centers. This sharpens Corollary 9.44.9 and Proposition 9.53.20, and it removes the generic members of $\mathcal{C}$ from the search for (O2) (Corollary 9.67.8).
+
+Part C works over $k = \overline{\mathbb{F}}_p$. There the coefficient criterion of Section 9.64 says nothing, because no coefficient is transcendental over $\overline{\mathbb{F}}_p$. Theorem 9.67.10 replaces genericity by counting: $k$ is countable, so $B^{ac}$ is countable, and all but countably many choices of the coefficients in a two-element set give data with a center in $F^h$ and M whenever $\tau = 2$. Part D states the remaining question Q$_C(p)$ for one explicit series $Y_p$, with $p = 2$ and $p = 3$, and it collects the necessary conditions on a positive answer.
+
+This section does not prove that (O2) is empty, and it does not answer Q$_C(p)$. It does not prove $\tau = 2$ for any datum over $\overline{\mathbb{F}}_p$.
+
+### Setting
+
+We use the Setting of Section 9.64. So $p$ is a prime, $k$ is an algebraically closed field of characteristic $p$, $(F, \nu, x, t_1, t_2)$ are data of Target T5, $x = (x_1, \dots, x_m)$, $K_0 = k(x)$ and $\Gamma = \bigoplus_i\mathbb{Z}\nu(x_i)$. We use $H = k((u^\Gamma))$, $\mathbb{M}_\Gamma = k((u^{\mathbb{Q}\Gamma}))$, the monomials $u^g$ of $K_0$, the henselization $h(L)$ and the algebraic closure $L^{ac}$ inside $\mathbb{M}_\Gamma$, the coefficient fields $k_S$, and Lemma 9.9.1 in the form of Remark 9.53.17. We write $\varphi(X) = X^p - X$.
+
+Generalized Hahn data. A generalized Hahn datum $(Y, z)$ is as in Definition 9.37.1. So $Y = \sum_nc_nu^{e_n}$ with $c_n \in k^\times$ and $e_n \in \Gamma$ increasing strictly to $\lambda \le 0$, $\nu(z) > 0$, $Y$ and $z$ are algebraically independent over $K_0$, and $K_0(Y, z)$ is immediate over $K_0$. We put $B = K_0(Y)$, $L = h(B)$, $F^\sharp = K_0(Y, z)$ with the data $(x, Y, z)$, $F^\flat = K_0(\varphi(Y), Y + z)$, and $F^h = h(F^\sharp)$. Theorem 9.37.5, part 4, says that $(x, Y, z)$ are data of Target T5. We write $A(B) = B^{ac} \cap F^h$. The cells, data of T5-R and the class (O2) are as in Section 9.64. By Lemma 9.37.4, (O2) is the class of the fields of data of T5-R with $\tau = 2$ on which M fails.
+
+Closures. The closure $\operatorname{cl}(S)$ is the closure of $K_0(S)^{ac}$ in $\mathbb{M}_\Gamma$ (Definition 9.8.1), and $L_u$ is the closure of $K_0(u)$. By Lemma 9.8.2, $\operatorname{cl}(S)$ is complete and algebraically closed, and $y \in \operatorname{cl}(S)$ if and only if $\operatorname{dist}(y, K_0(S)^{ac}) = \infty$. We say that *exchange fails at* $(y, w)$ if $y \in \operatorname{cl}(w) \setminus \operatorname{cl}(\emptyset)$ and $w \notin \operatorname{cl}(y)$. Question 9.8.24 asks about a different relation, namely "algebraic over $L_u$". So a positive answer to it does not exclude a failure of exchange for $\operatorname{cl}$. Exchange for $\operatorname{cl}$ can fail in general (the paragraph after Question 9.8.24), and it fails in some data of T5-R with $\tau = 1$ (Theorem 9.71.8).
+
+Types. Let $K_0 \subseteq L' \subseteq \mathbb{M}_\Gamma$, and let $y \in \mathbb{M}_\Gamma$ be transcendental over $L'$. Then $y$ is *dense* over $L'$ if it lies in the closure of $L'$. If $y \in F^h$ and $y$ is not dense over $L'$, then $y$ has the transcendental type or the algebraic type over $L'$ (the opening paragraph of Section 9.7). An element is *good* over $L'$ if it is dense or of transcendental type over $L'$. A *henselian good pair* for $N_2 = F^h$ is as in Definition 9.24.17, part 1.
+
+Centers. Let $(Y, z)$ be a generalized Hahn datum. A *center* of the datum is an element $b \in F^h$ with $Y \in h(K_0(b))$. Its *remainder* is $w = z - b$. We put $\Lambda^* = \operatorname{dist}(b, K_0)$. The conditions (a) and (b) of Theorem 9.39.17, part 4, for the center $b$ are
+
+- (a) $\nu(w) \ge \Lambda^*$;
+- (b) $\nu(b - a) < \Lambda^*$ for every $a \in K_0(w)^{ac}$.
+
+For an element $w$ with $d = \operatorname{dist}(w, K_0) < \infty$, the condition (W) of Theorem 9.61.10 reads: $\nu(w - a) < d$ for every $a \in B^{ac}$.
+
+One-class settings. The one-class settings (S1), (S2) and (S3) are those of Section 9.44, with the element $Z$, the number $D$ and the relation (44.1), $Z^p = a_0Y + a_1$ with $a_0 \in K_0^\times$ and $a_1 \in K_0$. In each of them $Z = \sum_nc'_nu^{f_n}$ with $c'_n \in k^\times$ and $f_n \in \Gamma$ increasing strictly to $D$, and $pD = \nu(a_0) + \lambda$. Let $t$ be a monomial of $K_0$ with (44.2) for $\eta = Z$, and let $\theta = tZ + \theta_1$ be the root of Theorem 9.44.2. We write $\theta^{(t)}$ for $\theta$ when the choice of $t$ matters. Theorem 9.44.2 writes $w$ for the number $\nu(t) + \nu(Z)$. We write $\omega = \nu(t) + \nu(Z)$ for it, since $w$ is the remainder here. So $\omega < 0$, $\nu(\theta_1) = \omega/p$ and $\nu(t) + D \le \omega/p$ (Theorem 9.44.2, part 1). Also $\varphi(\theta) = t^p(a_0Y + a_1) \in B$ and $\operatorname{dist}(\theta, L) = \nu(t) + D$ (Corollary 9.44.3).
+
+The family $\mathcal{C}$. Let $e_1 > e_2 > \cdots$ be positive elements of $\Gamma$ with $e_k > pe_{k + 1}$, put $A = \sum_ku^{-e_k}$, $Y = \varphi(A)$ and $B = K_0(Y)$, and let $\mu_1$ and $\mu_2$ be monomials of $K_0$ with $\nu(\mu_1) > e_1$ and $\nu(\mu_2) > \nu(\mu_1) + 2e_1$. For $p \ge 3$, the family $\mathcal{C}$ is that of Definition 9.64.10. Its members are the pairs $(Y, z)$ with $z = \mu_1A + \mu_2A^2 + x'$, $\nu(x') > \nu(\mu_1)$, $x'$ transcendental over $B$ and $K_0(Y, z)$ immediate over $K_0$. For $p = 2$ the same formulas define the family $\mathcal{C}_2$. There $A^2 = A + Y$, so $z = (\mu_1 + \mu_2)A + \mu_2Y + x'$. We write $\mathcal{C}_{\ge}$ for the set of the members of $\mathcal{C}$ with $\nu(x') \ge \nu(\mu_2)$. By Lemma 9.64.12, part 3, these are the members for which the remainder of every center $\mu'A + c$ with $\mu' \in K_0^\times$ and $c \in K_0$ has the distance $\gamma$ of that lemma to $K_0$. Theorem 9.61.13, part 1, gives the basic facts on $A$ for all coefficients: $Y$ satisfies Definition 9.37.1, part 1, with $\lambda = 0$, and $\nu(A - c) < 0$ for each $c \in B$. The base $K_0(\varphi(A))$ also appears in Theorem 9.57.7 and Example 9.57.8, part 1.
+
+We use these results of other sections by number.
+
+- Lemma 2.6.11, Lemma 3.57.1, Definition 3.58.2 and Lemma 3.58.4.
+- Lemma 9.4.5, Lemma 9.5.27 (Krasner's lemma over a henselian field), Lemma 9.6.1, the opening paragraph of Section 9.7, Definition 9.8.1, Lemmas 9.8.2 and 9.8.5, Theorem 9.8.4, Proposition 9.8.6, Question 9.8.24 and Lemma 9.9.1 with Remark 9.53.17.
+- Lemma 9.18.10, Lemma 9.24.15 and Definition 9.24.17.
+- Example 9.33.38, Theorem 9.37.2, Lemma 9.37.4, Theorem 9.37.5, Theorem 9.37.7, Definition 9.37.1 and Theorem 9.39.17.
+- Theorems 9.44.2, 9.44.6 and 9.44.8, Corollary 9.44.3, Example 9.44.4 and Corollary 9.44.9.
+- Lemma 9.53.1, Corollary 9.53.7, Theorems 9.53.18 and 9.53.19, Proposition 9.53.20 and Remark 9.53.21.
+- Theorem 9.57.7 and Example 9.57.8.
+- Lemma 9.60.1 and Corollaries 9.60.6 and 9.60.7.
+- Theorem 9.61.10, Corollary 9.61.12, Theorem 9.61.13 and Corollary 9.61.15.
+- Proposition 9.62.4, Propositions 9.63.6 and 9.63.9 and Corollary 9.63.10.
+- Definition 9.64.10, Proposition 9.64.11, Lemma 9.64.12, Proposition 9.64.13, Corollary 9.64.14, Example 9.64.15 and Questions 9.64.17 and 9.64.18.
+- Corollary 9.65.7 and Theorem 9.71.8.
+
+### Part A. Center reduction
+
+Krasner's lemma moves an algebraic element into a henselian field when some element of the field is close enough to it. Corollary 9.44.9 used it for the Artin-Schreier centers $\mu\theta$, and Corollary 9.64.14 used it for the family $\mathcal{C}$. Here is the common form.
+
+**Theorem 9.67.1 (center reduction).** Let $(Y, z)$ be a generalized Hahn datum. Let $g \in B[X]$ be a separable polynomial, and let $\theta \in B^{ac}$ be a root of $g$ with $Y \in K_0(\theta)$. Put $\delta = \max\nu(\theta' - \theta)$ over the roots $\theta' \ne \theta$ of $g$, with $\delta = -\infty$ if $g$ has degree $1$. Let $\mu \in K_0^\times$, put $w = z - \mu\theta$, and assume $\nu(w) > \nu(\mu) + \delta$.
+
+1. $\theta \in F^h$ and $w \in F^h$. Also $K_0(\theta, w) = K_0(\theta, z)$, $F^\sharp \subseteq K_0(\theta, z) \subseteq F^h$, and $F^h = h(K_0(\theta, z))$.
+2. $\theta$ is transcendental over $K_0$, and $\theta$ and $w$ are algebraically independent over $K_0$. The field $K_0(\theta, w)$ is immediate over $K_0$, and $\tau(K_0(\theta, w)) = \tau(F^\sharp)$.
+3. Let $\tau(F^\sharp) = 2$. Then $(x, \theta, w)$ are data of T5-R for $G = K_0(\theta, w)$, M($F^\sharp$) holds if and only if M($G$) holds, and $F^\sharp$ lies in (O2) if and only if $G$ lies in (O2).
+
+Status: a result of this project from the research notes on the family $\mathcal{C}$, checked by the referee report on them. Part 3 cites Corollary 9.60.6, as the report asks. The notes also give a proof through Lemma 9.37.4, which we do not repeat.
+
+This statement is not in Lean.
+
+*Proof.* (1) Put $y = z/\mu$. Then $y \in F^\sharp \subseteq F^h$, and $\nu(y - \theta) = \nu(w) - \nu(\mu) > \delta \ge \nu(\theta' - \theta)$ for every root $\theta' \ne \theta$ of $g$. The field $F^h$ is henselian, and $B \subseteq F^h$. Lemma 9.5.27, with $\Omega = \mathbb{M}_\Gamma$, $H = F^h$, the polynomial $g$ and the element $y$, gives $\theta \in F^h$. Then $w = z - \mu\theta \in F^h$. Since $\mu \in K_0$, $K_0(\theta, w) = K_0(\theta, z)$. Since $Y \in K_0(\theta)$, $F^\sharp = K_0(Y, z) \subseteq K_0(\theta, z)$, and $K_0(\theta, z) \subseteq F^h$. The henselization $h(K_0(\theta, z))$ is the smallest henselian subfield of $\mathbb{M}_\Gamma$ that contains $K_0(\theta, z)$, so $h(K_0(\theta, z)) \subseteq F^h$. Conversely $F^h = h(F^\sharp) \subseteq h(K_0(\theta, z))$.
+
+(2) The field $F^h$ is algebraic over $F^\sharp$, so it has transcendence degree $2$ over $K_0$. By part 1 it is algebraic over $K_0(\theta, w)$. So $\theta$ and $w$ are algebraically independent over $K_0$, and in particular $\theta$ is transcendental over $K_0$. The field $F^\sharp$ is immediate over $K_0$, and $F^h$ is immediate over $F^\sharp$. So $F^h$ is immediate over $K_0$, and so is every field between $K_0$ and $F^h$, in particular $K_0(\theta, w)$. Both $F^\sharp$ and $K_0(\theta, w)$ lie in $F^h$, and $F^h$ is algebraic over each of them. Lemma 9.60.1 gives, for every $S$: $F^\sharp \subseteq \operatorname{cl}(S)$ if and only if $F^h \subseteq \operatorname{cl}(S)$, if and only if $K_0(\theta, w) \subseteq \operatorname{cl}(S)$. So the two fields have the same $\tau$.
+
+(3) The data $(x, Y, z)$ have $\tau(F^\sharp) = 2$. The elements $\theta, w \in F^h$ satisfy $F^h = h(K_0(\theta, w))$ by part 1. Corollary 9.60.6, part 1, with $t'_1 = \theta$ and $t'_2 = w$, says that $(x, \theta, w)$ are data of Target T5 for $G$, with $\tau(G) = 2$ and finite distances. So they are data of T5-R. Parts 2 and 3 of Corollary 9.60.6 give the two equivalences. $\square$
+
+Theorem 9.67.1 is Lemma 9.5.27 together with Theorem 9.44.8 for $q = 1$ and $\gamma = b = \mu\theta$, and with Theorem 9.39.17, parts 1 and 2. What is new is the point of view. The base $B$ is only a choice. If $z/\mu$ is Krasner close to an algebraic generator $\theta$ of $B$ with $Y \in K_0(\theta)$, then the datum is really a datum over the base $K_0(\theta)$.
+
+For the family $\mathcal{C}$ the root is $A$. The polynomial $X^p - X - Y$ has the roots $A + i$ with $i \in \mathbb{F}_p$. So $\delta = 0$, and the reduction needs only $\nu(z - \mu_1A) > \nu(\mu_1)$.
+
+**Theorem 9.67.2 (the family $\mathcal{C}$ is a family over the base $K_0(A)$).** Let $(Y, z)$ be a member of $\mathcal{C}$ or of $\mathcal{C}_2$, and put $G = K_0(A, x')$.
+
+1. $A \in F^h$, $b = \mu_1A + \mu_2A^2 \in F^h$ and $x' \in F^h$. Also $G = K_0(A, z)$, $F^\sharp \subseteq G \subseteq F^h$, $F^h = h(G)$, and $L(A) \subseteq F^h$.
+2. $\tau(F^\sharp) = \tau(G)$. If $\tau(F^\sharp) = 2$, then M($F^\sharp$) holds if and only if M($G$) holds, and $F^\sharp$ lies in (O2) if and only if $G$, with the data $(x, A, x')$, lies in (O2).
+3. $\tau(F^\sharp) = 2$ if and only if $A \notin \operatorname{cl}(x')$ and $x' \notin \operatorname{cl}(A)$.
+4. $(A, x')$ is a generalized Hahn datum with $\lambda = 0$, and its sharp field is $G$.
+5. Let $(A, w)$ be a generalized Hahn datum, and let $\gamma \in \Gamma$ with $\gamma + \nu(w) > \nu(\mu_1)$. Then $x' = u^\gamma w$ gives a member $(Y, \mu_1A + \mu_2A^2 + x')$ of $\mathcal{C}$, or of $\mathcal{C}_2$ when $p = 2$, with $F^h = h(K_0(A, w))$. If $\tau(F^\sharp) = 2$, then $F^\sharp$ lies in (O2) if and only if $K_0(A, w)$ lies in (O2). If $\gamma + \nu(w) \ge \nu(\mu_2)$, the member lies in $\mathcal{C}_{\ge}$. So, for fixed $\mu_1$ and $\mu_2$, each of the families $\mathcal{C}$, $\mathcal{C}_{\ge}$ and $\mathcal{C}_2$ meets (O2) if and only if some generalized Hahn datum with the first generator $A$ has its sharp field in (O2).
+
+Status: a result of this project from the research notes on the family $\mathcal{C}$, checked by the referee report on them. For $p \ge 3$, parts 1, 2 and 4 and the first claim of part 5 are Corollary 9.64.14. New are the family $\mathcal{C}_2$, part 3, and the subfamily $\mathcal{C}_{\ge}$ in part 5. Part 3 uses Proposition 9.8.6 for $\tau \ge 1$, as the report asks.
+
+This statement is not in Lean.
+
+*Proof.* (1) Apply Theorem 9.67.1 with $\theta = A$, $g = X^p - X - Y$ and $\mu = \mu_1$. The polynomial $g$ is separable, since $g' = -1$, and its roots are $A + i$ with $i \in \mathbb{F}_p$. So $\delta = 0$. Also $Y = \varphi(A) \in K_0(A)$. The remainder is $z - \mu_1A = \mu_2A^2 + x'$, and $\nu(\mu_2A^2) = \nu(\mu_2) - 2e_1 > \nu(\mu_1)$ and $\nu(x') > \nu(\mu_1)$. So $\nu(z - \mu_1A) > \nu(\mu_1) + \delta$. For $p = 2$ the remainder is the same element, $\mu_2(A + Y) + x' = \mu_2A^2 + x'$. Theorem 9.67.1, part 1, gives $A \in F^h$ and $F^h = h(K_0(A, z))$. Then $b \in K_0(A) \subseteq F^h$, and $x' = z - b \in F^h$. Since $b \in K_0(A)$, $K_0(A, z) = K_0(A, x') = G$. Finally $L = h(B) \subseteq F^h$ and $A \in F^h$, so $L(A) \subseteq F^h$.
+
+(2) The remainder $\mu_2A^2 + x'$ differs from $x'$ by an element of $K_0(A)$. So $K_0(A, \mu_2A^2 + x') = G$, and parts 2 and 3 of Theorem 9.67.1 give part 2.
+
+(3) The elements $A$ and $x'$ lie in $F^h$, so they lie in $\operatorname{cl}(F^\sharp)$, and $F^\sharp \subseteq G \subseteq \operatorname{cl}(A, x')$. Lemma 9.8.5, with $s_1 = A$ and $s_2 = x'$, gives: $F^\sharp \subseteq \operatorname{cl}(u)$ for some $u$ if and only if $A \in \operatorname{cl}(x')$ or $x' \in \operatorname{cl}(A)$. By Proposition 9.8.6, $\tau(F^\sharp) \ge 1$. So $\tau(F^\sharp) = 2$ exactly when neither inclusion holds.
+
+(4) We check Definition 9.37.1. The exponents $-e_k$ of $A$ lie in $\Gamma$ and increase strictly to $0$, and the coefficients are $1$. Next $\nu(x') > \nu(\mu_1) > e_1 > 0$. The elements $A$ and $x'$ are algebraically independent over $K_0$, since $F^h$ is algebraic over $G$ and has transcendence degree $2$. Finally $G \subseteq F^h$ is immediate over $K_0$.
+
+(5) Put $x' = u^\gamma w$. Then $\nu(x') = \gamma + \nu(w) > \nu(\mu_1)$. The element $A$ is algebraic over $B$ and $Y \in K_0(A)$, so $K_0(A)^{ac} = B^{ac}$. Since $w \notin K_0(A)^{ac}$, also $x' \notin B^{ac}$, so $x'$ is transcendental over $B$. The field $K_0(Y, \mu_1A + \mu_2A^2 + x')$ is a subfield of $K_0(A, w)$, and $K_0(A, w)$ is immediate over $K_0$. So the pair is a member. By part 1, $F^h = h(K_0(A, x')) = h(K_0(A, w))$, because $K_0(A, x') = K_0(A, w)$. If $\tau(F^\sharp) = 2$, then Corollary 9.60.6, part 3, gives the equivalence for (O2), since the two fields have the same henselization and the same $x$. If $\gamma + \nu(w) \ge \nu(\mu_2)$, then $\nu(x') \ge \nu(\mu_2)$, and the member lies in $\mathcal{C}_{\ge}$. For the last claim, a member of (O2) has $\tau = 2$, and part 2 turns it into the datum $(A, x')$ of part 4. Conversely, a datum $(A, w)$ in (O2) gives, by the first claims of part 5 with a large $\gamma$, a member of $\mathcal{C}_{\ge}$, or of $\mathcal{C}_2$, in (O2). Its $\tau$ is $2$ by Theorem 9.67.1, part 2. $\square$
+
+**Remark 9.67.3 (what the reduction removes).**
+
+1. The shape of $b$ plays no role. Every member of $\mathcal{C}$ has the decomposition $z = \mu_1A + w$ with $w = \mu_2A^2 + x'$, and $Y = Q(\mu_1A)$ with the additive polynomial $Q(X) = \mu_1^{-p}X^p - \mu_1^{-1}X$ (Lemma 9.64.12, part 1, with $\mu' = \mu_1$ and $c = 0$). So it is a decomposition as in Theorem 9.61.10, with $\beta$ the identity. Whether this decomposition has (W) depends on $x'$. For example, let $\operatorname{dist}(x', K_0) < \nu(\mu_2) - e_1$, and let the coefficients of $x'$ along exponents in $\Gamma$ that increase to $\operatorname{dist}(x', K_0)$ be algebraically independent over $k_A$. The partial sums of $A^2$ give $\operatorname{dist}(\mu_2A^2, K_0) \ge \nu(\mu_2) - e_1$, so $\operatorname{dist}(w, K_0) = \operatorname{dist}(x', K_0)$. For $a \in B^{ac} = K_0(A)^{ac}$ we have $a - \mu_2A^2 \in K_0(A)^{ac}$, so Lemma 9.9.1, part 3, with $S = \{A\}$ gives $\nu(w - a) < \operatorname{dist}(w, K_0)$. So $w$ has (W). All decompositions of all members with the same field $h(K_0(A, x'))$ decide (O2) together.
+2. Theorem 9.67.1 applies in the same way to the members $\mu A + mw$ of Theorem 9.61.13, part 3, with $\theta = A$ and $\delta = 0$, whenever $\nu(mw) > \nu(\mu)$. It also applies to the Artin-Schreier centers $\mu\theta$ of Corollary 9.44.9 and Theorem 9.53.18. There $\theta$ is a root of $X^p - X - t^p(a_0Y + a_1)$, whose roots are $\theta + i$ with $i \in \mathbb{F}_p$, so $\delta = 0$. Also $Y \in K_0(\theta)$, since $a_0 \ne 0$. The conclusion $F^h = h(K_0(\theta, w'))$ is Corollary 9.44.9, part 1, because $K_0(z, w') = K_0(\theta, w')$.
+
+### Part B. Henselian good pairs at a center
+
+Corollary 9.60.7 says that a field of (O2) has no henselian good pair. A center $b$ and its remainder $w$ generate $F^h$ over $K_0$ up to the henselization. So each center gives two candidate pairs, $(b, w)$ and $(w, b)$. This part makes that remark precise. It gives necessary conditions on (O2) that hold at every center.
+
+**Proposition 9.67.4 (pairs at a center).** Let $(Y, z)$ be a generalized Hahn datum with $\tau(F^\sharp) = 2$. Let $b$ be a center, with the remainder $w = z - b$, and put $\Lambda^* = \operatorname{dist}(b, K_0)$.
+
+1. $w \in F^h$ and $F^h = h(K_0(b, w))$. The elements $b$ and $w$ are algebraically independent over $K_0$. The element $b$ is algebraic over $B$, so $K_0(b)^{ac} = B^{ac}$. The element $w$ is not dense over $K_0(b)$, and $b$ is not dense over $K_0(w)$. So each of them has the transcendental type or the algebraic type over the other field, with a finite distance.
+2. If $w$ has the transcendental type over $K_0(b)$, then M($F^\sharp$) holds, and $F^\sharp$ does not lie in (O).
+3. If $b$ has the transcendental type over $K_0(w)$, then M($F^\sharp$) holds, and $F^\sharp$ does not lie in (O).
+4. If (b) holds, that is $\nu(b - a) < \Lambda^*$ for every $a \in K_0(w)^{ac}$, then M($F^\sharp$) holds. Condition (a) is not needed.
+5. So, if $F^\sharp$ lies in (O2), then:
+   - (N1) $w$ has the algebraic type over $K_0(b)$;
+   - (N2) $b$ has the algebraic type over $K_0(w)$;
+   - (b) fails.
+
+Status: a result of this project from the research notes on the question Q$_C$, checked by the referee report on them. The sentence on $K_0(b)^{ac}$ in part 1 is added as the report asks.
+
+This statement is not in Lean.
+
+*Proof.* (1) Since $z \in F^h$ and $b \in F^h$, $w \in F^h$. Also $Y \in h(K_0(b)) \subseteq h(K_0(b, w))$ and $z = b + w$, so $F^\sharp \subseteq h(K_0(b, w)) \subseteq F^h$, and so $F^h = h(K_0(b, w))$. The field $F^h$ has transcendence degree $2$ over $K_0$ and is algebraic over $K_0(b, w)$. So $b$ and $w$ are algebraically independent over $K_0$. In particular $b$ is transcendental over $K_0$. The element $Y$ is algebraic over $K_0(b)$ and transcendental over $K_0$. So $K_0(b, Y)$ has transcendence degree $1$ over $K_0$, $b$ is algebraic over $K_0(Y) = B$, and $K_0(b)^{ac} = B^{ac}$.
+
+Suppose that $w$ is dense over $K_0(b)$. Then $w \in \operatorname{cl}(b)$. Also $h(K_0(b))$ lies in the closure of $K_0(b)$ (Lemma 3.57.1, part 1), so $Y \in \operatorname{cl}(b)$. Hence $z = b + w \in \operatorname{cl}(b)$, $F^\sharp \subseteq \operatorname{cl}(b)$, and $\tau(F^\sharp) \le 1$. This is false. Suppose that $b$ is dense over $K_0(w)$. Then $b \in \operatorname{cl}(w)$. Since $\operatorname{cl}(w)$ is complete and algebraically closed (Lemma 9.8.2, part 1), it contains the closure of $K_0(b)$, and so it contains $Y$. Also $z = b + w \in \operatorname{cl}(w)$. Again $\tau(F^\sharp) \le 1$, which is false. Both $b$ and $w$ lie in $F^h$. By the opening paragraph of Section 9.7, each of them has the transcendental type or the algebraic type over the other field. The distances are finite, because neither element is dense.
+
+(2) By Corollary 9.60.6, part 1, with $t'_1 = b$ and $t'_2 = w$, the distances of $F^\sharp$ are finite, so the data $(x, Y, z)$ are data of T5-R with $\tau = 2$. By part 1, $w$ is transcendental over $k(x, b) = K_0(b)$ and $N_2 = F^h = h(k(x, b, w))$. The element $w$ is good over $K_0(b)$, so it is good over $h(K_0(b))$ (Lemma 9.24.15). So $(b, w)$ is a henselian good pair for $N_2$ (Definition 9.24.17, part 1). Corollary 9.60.7, part 1, gives M($F^\sharp$), and $F^\sharp$ does not lie in (O).
+
+(3) The same argument with the pair $(w, b)$. The condition $N_2 = h(k(x, w, b))$ is symmetric.
+
+(4) By part 1, $\lambda_b = \operatorname{dist}(b, K_0(w))$ is finite. Since $K_0 \subseteq K_0(w)$, $\Lambda^* \le \lambda_b$. If (b) holds, then $\nu(b - a) < \Lambda^* \le \lambda_b$ for every $a \in \mathbb{M}_\Gamma$ algebraic over $K_0(w)$. Lemma 9.6.1, part 2, with $\Omega' = \mathbb{M}_\Gamma$, gives the transcendental type of $b$ over $K_0(w)$. Part 3 concludes.
+
+(5) A field of (O2) does not have M. So the hypotheses of parts 2, 3 and 4 fail. By part 1, "not the transcendental type" means "the algebraic type". $\square$
+
+Part 2 is the one-step case of the proof of Proposition 9.63.6, part 2: the center chain stops at once with $V = b$. That proposition is relative to Theorem 4.1.2 through Proposition 9.24.26, but the one-step case does not use Proposition 9.24.26. So Proposition 9.67.4 needs no Theorem 4.1.2. Compare Proposition 9.63.9, which moves the first coordinate of a henselian good pair up along first levels. On (O2), and for $b \in A(B)$, part 2 is also a case of Lemma 9.18.10, part 2, side $E$, with $N = h(K_0(b))$. Parts 2 to 4 sharpen Proposition 9.53.20, parts 1 to 3, which treat the pair $(w, z)$, and Corollary 9.44.9, part 2, whose third condition "(a) and (b)" can be weakened to "(b)". The relation to Corollary 9.61.15, part 5, is this. For a center $b$, the condition (N1) is stronger than the failure of (W): if (W) held for $w$, then $\operatorname{dist}(w, K_0(b)) = \operatorname{dist}(w, K_0)$, every element of $K_0(b)^{ac} = B^{ac}$ would stay below this distance, and $w$ would have the transcendental type over $K_0(b)$ by Lemma 9.6.1, part 2. For decompositions $z = b + w$ with $b \notin F^h$, only Corollary 9.61.15, part 5, applies.
+
+**Corollary 9.67.5 ((W) at a center, and the general exclusion).**
+
+1. Let $(Y, z)$ be a generalized Hahn datum, and let $z = b + w$ with $b \in F^h \cap B^{ac}$ and $Y \in h(K_0(b))$. Assume (W) for $w$: $d = \operatorname{dist}(w, K_0) < \infty$, and $\nu(w - a) < d$ for every $a \in B^{ac}$. Then $F^\sharp$ does not lie in (O2). If $\tau(F^\sharp) = 2$, then M($F^\sharp$) holds.
+2. Let $(Y, z)$, $\theta$, $\mu$ and $w = z - \mu\theta$ satisfy the hypotheses of Theorem 9.67.1, and let $\tau(F^\sharp) = 2$. Assume (T1) $w$ has the transcendental type over $K_0(\theta)$, or (T2) $\theta$ has the transcendental type over $K_0(w)$. Then M($F^\sharp$) holds, and $F^\sharp$ does not lie in (O).
+3. Take the base of Theorem 9.61.13 with any $c_k \in k^\times$, and a monomial $\mu$ of $K_0$ with $\nu(\mu) > e_1$. Let $w = \sum_nr_nu^{l_n} \in H$ with $r_n \in k^\times$ and $l_n \in \Gamma$ increasing strictly to $L_w < \infty$, with $l_1 > \nu(\mu)$, and assume (W): $\nu(w - a) < L_w$ for each $a \in B^{ac}$. Let $m$ be a monomial of $K_0$ with $\nu(m) \ge 0$, and put $z_m = \mu A + mw$. Then $(Y, z_m)$ is a generalized Hahn datum, $K_0(Y, z_m)$ does not lie in (O2), and M holds for it when $\tau = 2$.
+
+Status: part 1 is proved in the referee report on the research notes on the family $\mathcal{C}$, with no second reading. Parts 2 and 3 are results of this project from the research notes on the family $\mathcal{C}$, checked by the referee report on them, in the general form that the report asks for.
+
+This statement is not in Lean.
+
+*Proof.* (1) If $\tau(F^\sharp) \le 1$, then $F^\sharp$ is not in (O2), since (O2) consists of fields with $\tau = 2$. Let $\tau(F^\sharp) = 2$. Then $b$ is a center. By Proposition 9.67.4, part 1, $K_0(b)^{ac} = B^{ac}$. Since $K_0 \subseteq K_0(b)$, $\operatorname{dist}(w, K_0(b)) \ge d$, and (W) gives $\nu(w - a) < d$ for each $a \in K_0(b) \subseteq B^{ac}$. So $\operatorname{dist}(w, K_0(b)) = d$, and every element of $\mathbb{M}_\Gamma$ algebraic over $K_0(b)$ has $\nu(w - a) < d$. Lemma 9.6.1, part 2, gives the transcendental type of $w$ over $K_0(b)$, and Proposition 9.67.4, part 2, gives M($F^\sharp$).
+
+(2) By Theorem 9.67.1, part 1, $b = \mu\theta$ lies in $F^h$, and $Y \in K_0(\theta) = K_0(b)$. So $b$ is a center with the remainder $w$. The types over $K_0(\theta) = K_0(b)$ do not change, and $\theta$ has the transcendental type over $K_0(w)$ if and only if $\mu\theta$ has it, since $\mu \in K_0^\times$. Proposition 9.67.4, parts 2 and 3, concludes.
+
+(3) Theorem 9.61.13, part 3, says that $(Y, z_m)$ is a generalized Hahn datum. The element $A$ is a root of $X^p - X - Y$, with $\delta = 0$, and $Y \in K_0(A)$. Also $\nu(mw) = \nu(m) + l_1 > \nu(\mu)$. So Theorem 9.67.1 applies with $\theta = A$, and $b = \mu A \in F^h \cap B^{ac}$. The partial sums of $w$ lie in $K_0$, so $\operatorname{dist}(w, K_0) \ge L_w$, and (W) gives $\operatorname{dist}(w, K_0) = L_w$. Since $m \in K_0^\times$, the element $mw$ satisfies (W) with $d = \nu(m) + L_w$. Part 1 concludes. $\square$
+
+Part 2 under (T2) is also Theorem 9.39.17, part 3, read through Theorem 9.44.8. Part 3 is the step that Section 9.61 left open in What stays open, item 1($\gamma$): the members with (W) and $\nu(m) + L_w \le \nu(\mu) + \rho_A$ have M whenever $\tau = 2$. Their cell, 3 or 4, stays open, and it does not matter for (O2). The alternative $A \in \operatorname{cl}(w)$ or $A \notin \operatorname{cl}(w)$ of Theorem 9.61.13, part 3, does not matter for (O2) either.
+
+The pairs at a center also constrain the first levels. Corollary 9.63.10 says that on (O2) no coordinate of a pair of generators of $N_2$ has an algebraically maximal first level. A center and its remainder are such coordinates.
+
+**Corollary 9.67.6 (first levels at a center on (O2)).** Let $F^\sharp$ lie in (O2), let $b$ be a center, and let $w = z - b$.
+
+1. Neither $h(K_0(b))$ nor $h(K_0(w))$ is algebraically maximal. Relative to Lemma 2.6.11, neither is separable-algebraically maximal.
+2. Let the base be a one-class base, and let $b = \mu\theta^{(t)}$ with a monomial $\mu$ of $K_0$. Then $h(K_0(b)) = L(\theta)$. Relative to Lemma 2.6.11, $L$ has a finite immediate separable extension of degree at least $p^2$, and $E = L(Z)$ is not separably defectless.
+
+Status: a result of this project from the referee report on the research notes on the question Q$_C$ (its necessary condition (C6)), with no second reading.
+
+This statement is not in Lean.
+
+*Proof.* (1) By Proposition 9.67.4, part 1, $b$ and $w$ are transcendental over $K_0$, and $N_2 = F^h = h(k(x, b, w))$. Apply Corollary 9.63.10, part 1, with $s_1 = b$. If $h(k(x, b))$ were algebraically maximal, or, relative to Lemma 2.6.11, separable-algebraically maximal, then no $s \in N_2$ would satisfy $N_2 = h(k(x, b, s))$. But $s = w$ does. The same argument with $s_1 = w$ and $s = b$ gives the claim for $h(K_0(w))$.
+
+(2) The element $\theta$ is algebraic over $B$, and $Y \in K_0(\theta)$, since $\varphi(\theta) = t^p(a_0Y + a_1)$ with $a_0 \ne 0$. So $K_0(b) = K_0(\theta) = B(\theta)$, and $h(K_0(b)) = h(B(\theta)) = L(\theta)$, because $L(\theta)$ is a finite extension of the henselian field $L$. By part 1, relative to Lemma 2.6.11, $L(\theta)$ is not separable-algebraically maximal. So it has a proper immediate separable algebraic extension, and then also a proper finite one, $L''$. The extension $L(\theta)/L$ is immediate and separable of degree $p$ (Corollary 9.44.3). So $L''/L$ is finite, immediate and separable, of degree $p[L'' : L(\theta)] > p$. By Corollary 9.53.7, part 2, $E$ is not separably defectless. The degree of a finite immediate extension of the henselian field $L$ is a power of $p$, so $[L'' : L] \ge p^2$. $\square$
+
+So a datum of (O2) with a center $\mu\theta^{(t)}$ would answer Section 9.53, What stays open, item 1, relative to Lemma 2.6.11. Without Lemma 2.6.11 it still gives that $L(\theta)$ is not algebraically maximal.
+
+For the Artin-Schreier centers, condition (b) is a condition on $Y$ alone. This is the next lemma. It holds in every one-class setting, with the threshold $\lambda$.
+
+**Lemma 9.67.7 (condition (b) at an Artin-Schreier center).** Take a one-class setting, with any coefficients $c_n \in k^\times$. Let $t$ be a monomial of $K_0$ with (44.2) for $\eta = Z$, let $\theta = \theta^{(t)}$, and let $\mu$ be a monomial of $K_0$. Put $\Lambda^* = \operatorname{dist}(\mu\theta, K_0)$.
+
+1. $\Lambda^* = \nu(\mu) + \nu(t) + D$, and $\nu(\mu\theta_1) \ge \Lambda^*$.
+2. Let $\Omega \subseteq \mathbb{M}_\Gamma$ be a perfect field with $K_0 \subseteq \Omega$. Then $\nu(\mu\theta - a) \ge \Lambda^*$ for some $a \in \Omega$ if and only if $\nu(Y - c) \ge \lambda$ for some $c \in \Omega$.
+3. Let $w \in \mathbb{M}_\Gamma$ with $Y \notin K_0(w)^{ac}$. Then condition (b) for the center $\mu\theta$ and the field $K_0(w)^{ac}$ holds if and only if $\operatorname{dist}(Y, K_0(w)^{ac}) \le \lambda$.
+
+Status: a result of this project from the research notes on the question Q$_C$, checked by the referee report on them. The notes state it in (S1). The form with the threshold $\lambda$ in all one-class settings is the repair R3 of the report.
+
+This statement is not in Lean.
+
+*Proof.* (1) Let $d \in K_0$. Theorem 9.44.2, part 3, with $L = h(B) \supseteq K_0$, gives $\nu(\theta - d) = \nu(t) + \nu(Z - d/t)$, and $d/t$ runs through $K_0$ with $d$. The partial sums of $Z = \sum_nc'_nu^{f_n}$ lie in $K_0$, and $\nu(Z - \sum_{n \le N}c'_nu^{f_n}) = f_{N + 1}$, which tends to $D$. So $\operatorname{dist}(Z, K_0) \ge D$. Also $\operatorname{dist}(Z, K_0) \le \operatorname{dist}(Z, L) = D$. Hence $\operatorname{dist}(\theta, K_0) = \nu(t) + D$, and $\Lambda^* = \nu(\mu) + \nu(t) + D$. By Theorem 9.44.2, part 1, $\nu(\mu\theta_1) = \nu(\mu) + \omega/p \ge \nu(\mu) + \nu(t) + D = \Lambda^*$.
+
+(2) By part 1 and the ultrametric inequality, $\nu(\mu\theta - a) \ge \Lambda^*$ if and only if $\nu(\mu tZ - a) \ge \Lambda^*$. Put $a' = a/(\mu t)$. Since $\mu t \in K_0^\times \subseteq \Omega$, the map $a \mapsto a'$ is a bijection of $\Omega$, and $\nu(\mu tZ - a) \ge \Lambda^*$ if and only if $\nu(Z - a') \ge D$. Since $(Z - a')^p = Z^p - a'^p$, this holds if and only if $\nu(Z^p - a'^p) \ge pD$. By (44.1), $Z^p - a'^p = a_0(Y - c)$ with $c = (a'^p - a_1)/a_0 \in \Omega$, and $pD = \nu(a_0) + \lambda$. So the condition is $\nu(Y - c) \ge \lambda$. The map $a' \mapsto (a'^p - a_1)/a_0$ is a bijection of $\Omega$ onto $\Omega$, because $\Omega$ is perfect and $a_0, a_1 \in K_0 \subseteq \Omega$.
+
+(3) The field $\Omega = K_0(w)^{ac}$ is perfect. By part 2, (b) holds if and only if $\nu(Y - c) < \lambda$ for every $c \in \Omega$. Since $Y \notin \Omega$, Lemma 9.53.1 says that $\operatorname{dist}(Y, \Omega)$ is not attained. So this is the statement $\operatorname{dist}(Y, \Omega) \le \lambda$. $\square$
+
+In (S1) and (S2), $\lambda = 0$. The remainder $w = z - b$ depends on the center. So for each center $\mu\theta^{(t)}$, $\mu Z$ or $\mu'Y$ over a one-class base, condition (b) is the statement $\operatorname{dist}(Y, K_0(w)^{ac}) \le \lambda$ for the remainder $w$ of that center. For $\mu Z$ the proof is the same with $t = 1$ and $\theta_1 = 0$, and for $\mu'Y$ it is direct. Lemma 9.67.7 does not cover condition (b) of Theorem 9.39.17, part 4, for other centers.
+
+**Corollary 9.67.8 (necessary conditions at a center).**
+
+1. Let $F^\sharp$ lie in (O2), let $b$ be a center with the remainder $w$, and put $\Lambda^* = \operatorname{dist}(b, K_0)$.
+   - (3$'$) Condition (b) fails: $\nu(b - a) \ge \Lambda^*$ for some $a \in K_0(w)^{ac}$.
+   - (4$'$) Let the base be a one-class base, and let $b = \mu\theta$ with $t$, $\theta$ and $\mu$ as in Theorem 9.44.6. Then $\operatorname{dist}(Y, K_0(w)^{ac}) > \lambda$ and $\operatorname{trdeg}(k_w(c_n : n \ge 1)/k_w) < \infty$, with no hypothesis on $\nu(w)$. If moreover $\nu(w) > \nu(\mu)$, then (a) holds.
+2. Let $(Y, z)$ be a member of $\mathcal{C}$ or of $\mathcal{C}_2$, and let $w \in F^h$ with $F^h = h(K_0(A, w))$. Assume that $\operatorname{supp}(w) \cap (-\infty, L_w) = \{l_1 < l_2 < \cdots\}$ with $l_n \in \Gamma$ increasing strictly to a real number $L_w$, and that the coefficients of $w$ at the $l_n$ are algebraically independent over $k_A$. Then $\operatorname{dist}(w, K_0(A)) = L_w$, $w$ has the transcendental type over $K_0(A)$, and $F^\sharp$ does not lie in (O2). If $\tau(F^\sharp) = 2$, then M($F^\sharp$) holds.
+3. Let $(Y, z)$ be a member of $\mathcal{C}$ or of $\mathcal{C}_2$ with $F^\sharp$ in (O2), and let $w \in F^h$ with $F^h = h(K_0(A, w))$. Then:
+   1. $w \notin \operatorname{cl}(A)$ and $A \notin \operatorname{cl}(w)$. So $\lambda_w = \operatorname{dist}(w, K_0(A))$ and $\operatorname{dist}(A, K_0(w))$ are finite.
+   2. $w$ does not have the transcendental type over $K_0(A)$. Equivalently, some $a \in K_0(A)^{ac}$ has $\nu(w - a) \ge \lambda_w$, and then $\operatorname{dist}(w, K_0(A)^{ac}) > \lambda_w$.
+   3. $A$ does not have the transcendental type over $K_0(w)$. So $\operatorname{dist}(A, K_0(w)^{ac}) > \operatorname{dist}(A, K_0(w)) \ge 0 = \operatorname{dist}(A, K_0)$.
+   4. (The coefficient tie.) $\operatorname{trdeg}(k_A(w_e : e \in \operatorname{supp}(w), e < \lambda_w)/k_A) < \infty$.
+   5. Condition (b) fails for the center $\mu_1A$ with the remainder $z - \mu_1A$: some $a \in K_0(z - \mu_1A)^{ac}$ has $\nu(\mu_1A - a) \ge \nu(\mu_1)$.
+
+Status: part 1 is a result of this project from the research notes on the question Q$_C$, checked by the referee report on them, in the form of its repair R7. Parts 2 and 3 are results of this project from the research notes on the family $\mathcal{C}$, checked by the referee report on them, with its repairs R6 to R8.
+
+This statement is not in Lean.
+
+*Proof.* (1) Part (3$'$) is Proposition 9.67.4, part 5. For (4$'$), the center $\mu\theta$ has $Y \in K_0(\theta)$, as in the proof of Corollary 9.67.6, part 2. By (3$'$) and Lemma 9.67.7, part 2, with $\Omega = K_0(w)^{ac}$, some $c \in K_0(w)^{ac}$ has $\nu(Y - c) \ge \lambda$. By Proposition 9.67.4, part 1, $b$ is algebraic over $B$ and $b, w$ are algebraically independent, so $Y \notin K_0(w)^{ac}$. Lemma 9.53.1 gives $\operatorname{dist}(Y, K_0(w)^{ac}) > \lambda$. In the proof of Proposition 9.53.20, part 4, the hypothesis $\nu(w) > \nu(\mu)$ is used only to get (a), and (a) is used only to get the failure of (b). The rest of that proof uses only the failure of (b), the value $\Lambda^* = \Lambda_\theta$ of Theorem 9.53.19, part 2, which does not use (Gen), and Lemma 9.9.1, part 3. With (3$'$), the same proof gives the bound on the transcendence degree. Finally, by Lemma 9.67.7, part 1, and Theorem 9.44.2, part 1, $\Lambda^* = \nu(\mu) + \nu(t) + D \le \nu(\mu) + \omega/p < \nu(\mu)$. So $\nu(w) > \nu(\mu)$ gives (a).
+
+(2) Put $w_N = \sum_{n \le N}w_{l_n}u^{l_n} \in K_0$. Since the support of $w$ below $L_w$ is $\{l_n\}$, $\nu(w - w_N) = l_{N + 1}$, so $\operatorname{dist}(w, K_0) \ge L_w$. Lemma 9.9.1, part 3, with $S = \{A\}$, gives $\nu(w - a) < L_w$ for every $a \in K_0(A)^{ac}$. In particular $w$ is transcendental over $K_0(A)$ and $\operatorname{dist}(w, K_0(A)) = L_w$. Lemma 9.6.1, part 2, gives the transcendental type of $w$ over $K_0(A)$. If $\tau(F^\sharp) \le 1$, $F^\sharp$ is not in (O2). Let $\tau(F^\sharp) = 2$. By Theorem 9.67.2, part 1, $A \in F^h$. So $(A, w)$ is a pair of elements of $N_2 = F^h$ with $w$ transcendental over $k(x, A)$, $N_2 = h(k(x, A, w))$ and $w$ good over $k(x, A)$. The data are data of T5-R by Corollary 9.60.6, part 1. So $(A, w)$ is a henselian good pair, and Corollary 9.60.7, part 1, gives M($F^\sharp$).
+
+(3.1) The field $\operatorname{cl}(A)$ is complete and algebraically closed. If $w \in \operatorname{cl}(A)$, then it contains $K_0(A, w)$, its closure, and so $h(K_0(A, w)) = F^h \supseteq F^\sharp$. Then $\tau(F^\sharp) \le 1$, which is false. The case $A \in \operatorname{cl}(w)$ is the same. Lemma 9.8.2, part 3, gives finite distances to $K_0(A)^{ac}$ and to $K_0(w)^{ac}$, so also to $K_0(A)$ and to $K_0(w)$.
+
+(3.2) By part 2 of this corollary, read for the pair $(A, w)$ in its proof, the transcendental type of $w$ over $K_0(A)$ gives M($F^\sharp$). So $w$ does not have it. By Lemma 9.6.1, part 2, some $a$ algebraic over $K_0(A)$ has $\nu(w - a) \ge \lambda_w$. Since $w \notin K_0(A)^{ac}$, Lemma 9.53.1 says that $\operatorname{dist}(w, K_0(A)^{ac})$ is not attained, so it is larger than $\lambda_w$. The converse direction is Lemma 9.6.1, part 1.
+
+(3.3) The same argument with the pair $(w, A)$. Also $\operatorname{dist}(A, K_0(w)) \ge \operatorname{dist}(A, K_0) = 0$ by Proposition 9.64.11, part 1, or Theorem 9.61.13, part 1.
+
+(3.4) Suppose that the transcendence degree is infinite. Choose infinitely many points $e < \lambda_w$ of the support of $w$ whose coefficients are algebraically independent over $k_A$. The support is well ordered, so these points contain a strictly increasing sequence $e'_1 < e'_2 < \cdots$. It is bounded by $\lambda_w$, so it has a limit $\lambda' \le \lambda_w$. Lemma 9.9.1, part 3, with $S = \{A\}$, gives $\nu(w - a) < \lambda'$ for every $a \in K_0(A)^{ac}$. If $\lambda' < \lambda_w$, this contradicts $\operatorname{dist}(w, K_0(A)) = \lambda_w$. If $\lambda' = \lambda_w$, it contradicts part 3.2.
+
+(3.5) The center $b = \mu_1A$ lies in $F^h$ by Theorem 9.67.2, part 1, and $Y \in K_0(A) = K_0(b)$. By Theorem 9.61.13, part 1, $\Lambda^* = \operatorname{dist}(\mu_1A, K_0) = \nu(\mu_1)$. The remainder $\mu_2A^2 + x'$ has a value larger than $\nu(\mu_1)$, so (a) holds. Proposition 9.53.20, part 3, says that (a) or (b) fails. So (b) fails. $\square$
+
+Part 3.3 with $w = z - \mu_1A$ gives some $a \in K_0(w)^{ac}$ with $\nu(A - a) > 0$, which is stronger than part 3.5. Part 2 excludes Example 9.64.15 from (O2). There $w = x' = \sum_n\alpha_nu^{3 - \beta^n}$, the exponents $3 - \beta^n$ lie in $\Gamma$ and increase strictly to $3$, the support of $x'$ is exactly this set, $k_A = \overline{\mathbb{F}}_3$, and the $\alpha_n$ are algebraically independent over it. By Corollary 9.64.14, part 1, $F^h = h(K_0(A, x'))$. The value $\tau$ of that example stays unknown.
+
+By Theorem 9.67.2, the choice of $x'$ in $\mathcal{C}$ is a choice of a generalized Hahn datum $(A, x')$ over the base $K_0(A)$, up to the moves $x' \mapsto u^\gamma x'$ and $x' \mapsto x' + e$ with $e \in h(K_0(A))$. Part 2 removes every $x'$ whose coefficients are generic along a sequence of exponents that tends to its distance to $K_0$. If $x' \in \operatorname{cl}(A)$, for example $x' = a + c$ with $a \in K_0(A)^{ac}$ and $c \in \hat K_0$, then $\tau \le 1$ by Theorem 9.67.2, part 3. An infinite independent family of coefficients of $x'$ below its distance to $K_0(A)$ is impossible on (O2), by part 3.4. What part 3 leaves is a tied $x'$: it has the algebraic type over $K_0(A)$, $A$ has the algebraic type over $K_0(x')$, and the coefficients of $x'$ below $\lambda_{x'}$ have finite transcendence degree over $k_A$. When $k = \overline{\mathbb{F}}_p$, part 3.4 is empty, and no member of $\mathcal{C}$ is excluded by a coefficient argument. Part C treats this case by counting.
