@@ -40,9 +40,9 @@ Lean: `Singularity.T1Proof.localUniformizationDefectOneFinitelyGenerated_holds`,
 
 This is Conjecture 13.11.2, which is Conjecture 2.7.11 and Conjecture 13.9.6.
 
-Status: open for each prime $p$.
+Status: open for each prime $p$, in the sense of the policy of Theorem 13.9.7. Theorems 13.9.7 and 7.14.1 give written proofs of its two parts, and no outside expert has read them.
 
-Lean: `Singularity.LocalUniformizationDefectOneNotFinitelyGenerated p 3`. Lean proves it for each prime $p$ (`Singularity.T3KernelTwo.localUniformizationDefectOneNotFinitelyGenerated_holds`, tamnd/singularity-lean#1094), and it stays open on paper. It is the field `k2` of `Singularity.T6CellTableFour`.
+Lean: `Singularity.LocalUniformizationDefectOneNotFinitelyGenerated p 3`. It is the field `k2` of `Singularity.T6CellTableFour`. Lean proves it for each prime $p$ (`Singularity.T3KernelTwo.localUniformizationDefectOneNotFinitelyGenerated_holds`, tamnd/singularity-lean#1094), and Proposition 14.8.9 shows that it is the statement above.
 
 The targets of this volume that serve kernel K2 are these. By Lemma 13.9.3, K2 has a tame part, with $e(\Gamma) = 3$, and a wild part, with $e(\Gamma) \le 2$. Target T2 (Theorem 5.1.1 with $m = 3$, Theorem 13.9.7) covers the tame part, and it is a claim of this project that no outside expert has read. For a prime $p$ its Lean statement is proved in Lean (tamnd/singularity-lean#698, Section 5.18), as a result of this project. Target T3 (Theorem 7.1.3 with $m = 3$, Theorem 13.9.8) covers the wild part under the hypothesis (UP$_3$), which is open on paper in the sense of the policy of Theorem 13.9.7. Theorem 7.14.1 gives a written proof that no outside expert has read. The Lean form of (UP$_3$), `Singularity.StepByPthRootProblem p 3`, is proved in Lean with no named hypothesis (tamnd/singularity-lean#1035). The Lean line of Problem 6.11.13 says how it relates to (UP$_3$). The Lean form of Target T3 is proved in Lean with no named hypothesis (tamnd/singularity-lean#1065). Proposition 13.9.9 puts the two parts together: Theorem 13.9.7 and Target T3($3$), or Theorem 13.9.7 and (UP$_3$), give K2. Target T7 for $n = 4$ in the cell 4 is equivalent to K2 (Theorem 11.9.3, part 1). So T7 is not a smaller problem than K2. It is the same problem, stated as one step of degree $p$.
 
