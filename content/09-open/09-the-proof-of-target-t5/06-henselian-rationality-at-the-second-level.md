@@ -308,11 +308,11 @@ Three remarks place this example. First, the step is purely inseparable, so it l
 | density, Lemma 4.5.8 | holds | Lemma 9.6.9 |
 | swap, Lemma 4.5.10 (the field part) | holds | Proposition 9.6.10, part 2 |
 | constant representatives | can occur; treated by Theorem 4.1.2 | Proposition 9.6.10, part 1 |
-| dominant index theorem, Theorem 4.4.4 | open | Question 9.6.11 |
+| dominant index theorem, Theorem 4.4.4 | fails in the form of Question 9.6.11 (Corollary 9.28.25); the widened form is open | Definition 9.28.26 |
 | exact grading, Lemma 4.3.5 | fails; approximate form with loss $(q - 1)\kappa$ | Lemma 9.6.12, Proposition 9.6.13 |
 | Corollary 4.3.12 | holds under (H1) and (H2) | Corollary 9.6.17 |
 | Corollary 4.3.11, parts 4 and 5; Theorem 4.4.4, Cases 1 and 2 | part 4 holds unless the step is of the first kind; part 5 and the conclusion of Theorem 4.4.4 fail in general | Question 9.6.18, Corollary 9.26.20, Corollary 9.28.25, Section 9.47 |
-| induction, Proposition 4.5.12; tame descent, Proposition 4.6.2 | open | Remark 9.6.8, Question 9.6.11 |
+| induction, Proposition 4.5.12; tame descent, Proposition 4.6.2 | tame descent proved over a typed base, general form open; induction open | Theorem 9.26.11, Corollaries 9.26.13 and 9.26.14, Section 9.50, Remark 9.26.16, Target statement 9.28.34 |
 
 ### Exercises
 
