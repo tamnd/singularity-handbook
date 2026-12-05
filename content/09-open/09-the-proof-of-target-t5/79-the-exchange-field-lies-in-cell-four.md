@@ -362,7 +362,7 @@ The group $\nu(E'^\times)$ contains $\gamma_2, \dots, \gamma_m$, and $\nu(x_1) =
 1. $p \nmid \alpha_1$, that is, $p$ does not divide $\operatorname{pr}_1(\varepsilon_0)$. Then $\nu(x_1\mathfrak d) = \varepsilon_0$.
 2. $\zeta + \sigma_1 \notin q_1\Gamma$. Then the coefficient of $t^{\zeta + \pi}$ in $x_1\mathfrak d$ is $-\varsigma$, where $\pi = (\zeta + \sigma_1)/q_1$.
 
-Status: a result of this project from the mfex research notes, checked by the referee report on their oblique part, which found it correct.
+Status: a result of this project from the mfex research notes, checked by the referee report on their oblique part, which found it correct. Theorem 9.83.10 shows that $\mathfrak d \ne 0$ for every choice, with the witness $t^{\zeta + \varepsilon_2/Q_1}$. So the two conditions are no longer needed.
 
 This statement is not in Lean.
 
@@ -388,7 +388,7 @@ $$y_i\mathfrak d_i = \sum_{j \ge 1}(-z)^{j-1}\big(\lambda_i(\varepsilon_{j-1}/Q_
 3. If $p \mid \lambda_i(\zeta)$, then $\mathfrak d_i \ne 0$ if and only if $p \nmid \lambda_i(\varepsilon_{j-1}/Q_{j-1})$ for some $j \ge 1$.
 4. If $p \nmid \lambda_i(\zeta)$, then $\mathfrak d_i \ne 0$ when $p \nmid \lambda_i(\varepsilon_0)$, and when $\zeta + \sigma_1 \notin q_1\Gamma$.
 
-Status: a result of this project from the mfex research notes, checked by the referee report on their oblique part, which found it correct. We use its repair R5: the note left the rational rank open in one case, and the report proves part 1.
+Status: a result of this project from the mfex research notes, checked by the referee report on their oblique part, which found it correct. We use its repair R5: the note left the rational rank open in one case, and the report proves part 1. Corollary 9.83.11 gives the exact condition: $\mathfrak d_i \ne 0$ if and only if $\lambda_i$ modulo $p$ does not vanish on the span of the classes of $\zeta$ and of the $\varepsilon_{j-1}/Q_{j-1}$.
 
 This statement is not in Lean.
 
@@ -407,7 +407,7 @@ This statement is not in Lean.
 
 Then $\mathfrak d_i \ne 0$ for every monomial basis $y$ of $K_0$ and every $i$. So Proposition 9.79.23, parts 1 and 2, apply to every monomial oblique base. Example: $p = 2$, $\gamma = (1, \sqrt 2)$, $z = x_1$, $\varepsilon_0 = \sqrt 2 - 1$, and $\varepsilon_1 = 16(a + b\sqrt 2)$ with $b$ odd and $\varepsilon_1 \in (\sqrt 2 - 1, 1)$, for example $(a, b) = (-24, 17)$, with $\varepsilon_1 \approx 0.666$.
 
-Status: a result of this project from the mfex research notes, checked by the referee report on their oblique part, which found it and the example correct. We use its repairs R5 and R7: the rational rank needs no extra case, and the scope is the one of Remark 9.79.25.
+Status: a result of this project from the mfex research notes, checked by the referee report on their oblique part, which found it and the example correct. We use its repairs R5 and R7: the rational rank needs no extra case, and the scope is the one of Remark 9.79.25. Corollary 9.83.11, part 2, shows that (G2) alone is enough.
 
 This statement is not in Lean.
 
@@ -422,7 +422,7 @@ For the example, the set $\{16(a + b\sqrt 2) : b \text{ odd}\}$ is a coset of a 
 
 So the oblique route is closed for Theorems 3.58.7, 9.62.10 and 9.4.6 over the bases $B$ with $B^{ac} = E'^{ac}$ or $B^{ac} = E_i'^{ac}$. The tools of the algebraic type reduce to Question 3.59.15 or to splittings with $E_0 \not\supseteq k(x')$.
 
-Status: a remark of this project from the referee report on the oblique part of the mfex research notes, its repair R7. The case $E_0 \supseteq k(x')$ with $b$ transcendental over $E_0(x_1)$ uses Remark 9.79.4.
+Status: a remark of this project from the referee report on the oblique part of the mfex research notes, its repair R7. The case $E_0 \supseteq k(x')$ with $b$ transcendental over $E_0(x_1)$ uses Remark 9.79.4. Propositions 9.83.21 and 9.83.22 treat all splittings, including those with $E_0 \not\supseteq k(x')$. On $F_{ex}$, H1 and H2 need a base that is not closed, relative to Corollary 9.65.7.
 
 This statement is not in Lean.
 
@@ -471,19 +471,20 @@ These routes are closed:
 - the Frobenius ladder as a source of good pairs (Proposition 9.79.11);
 - the route of Section 9.59 through a first coordinate: no first coordinate of $F_{ex}$ satisfies condition (i) of Section 9.59, because FIN fails at $E$ (Theorem 9.81.13);
 - flags at $m = 2$, and every base with a cyclic value group, for flags and for data of Theorem 9.4.6 (Theorem 9.85.4 and Corollary 9.85.6);
-- the uniform forms of the tower over $U$: one level that resolves all Taylor jumps, and a bounded henselian degree (Theorem 9.85.21).
+- the uniform forms of the tower over $U$: one level that resolves all Taylor jumps, and a bounded henselian degree (Theorem 9.85.21);
+- the closed bases of Section 9.83, for data, for steps of transcendental type, and for H1 and H2, where the last three are relative to Corollary 9.65.7 (Theorem 9.83.19 and Propositions 9.83.21 and 9.83.22). They include $E'$ for every choice (Theorem 9.83.10) and every transverse base $B$ with $F/\tilde B$ separable and $d_{\tilde B} \ne 0$ (Proposition 9.83.17).
 
 These are left:
 
-1. The monomial bases with $\mathfrak d_i = 0$, and the base $x_1$ itself when $p \mid \alpha_1$ and $\zeta + \sigma_1 \in q_1\Gamma$. There $\mathfrak d$ may still be nonzero through later terms.
-2. Transverse bases that are not monomial, with $x$ not algebraic over the base. These include changes of $x$ that are not monomial. At $m = 2$ the bases of data among them have rational rank 2 (Corollary 9.85.6), and no flag of Section 9.84 exists at $m = 2$ (Theorem 9.85.4); for $m \ge 3$ the base of a flag has the shape of Corollary 9.85.7.
-3. The tools of the algebraic type over the bases of Part E: Theorem 3.59.14 with Question 3.59.15, and Theorem 3.59.13 with splittings $E_0 \not\supseteq k(x')$. A positive answer to Question 9.85.25 gives a positive answer to Question 3.59.15 for the fields with a state (Remark 9.85.26).
+1. The monomial bases with $\mathfrak d_i = 0$, and the base $x_1$ itself when $p \mid \alpha_1$ and $\zeta + \sigma_1 \in q_1\Gamma$. There $\mathfrak d$ may still be nonzero through later terms. Theorem 9.83.10 shows that $\mathfrak d \ne 0$ for every choice, and Corollary 9.83.11 decides when $\mathfrak d_i \ne 0$. Part E of Section 9.83 treats the monomial bases with $\mathfrak d_i = 0$: sub-case (a) is closed, the kernel case gives bases that are not closed, and sub-case (b) is open.
+2. Transverse bases that are not monomial, with $x$ not algebraic over the base. These include changes of $x$ that are not monomial. At $m = 2$ the bases of data among them have rational rank 2 (Corollary 9.85.6), and no flag of Section 9.84 exists at $m = 2$ (Theorem 9.85.4); for $m \ge 3$ the base of a flag has the shape of Corollary 9.85.7. Section 9.83 closes those with $d_{\tilde B} \ne 0$ (Proposition 9.83.17). The classes (α) and (β) and the inseparable class of that section are left.
+3. The tools of the algebraic type over the bases of Part E: Theorem 3.59.14 with Question 3.59.15, and Theorem 3.59.13 with splittings $E_0 \not\supseteq k(x')$. These now reduce to bases that are not closed (Propositions 9.83.21 and 9.83.22). A positive answer to Question 9.85.25 gives a positive answer to Question 3.59.15 for the fields with a state (Remark 9.85.26).
 4. Whether $\nu(x_1) \in \nu(E'^\times)$ when $\operatorname{pr}_1(\varepsilon_0) \notin \{0, \pm 1\}$. This affects only the label of the type of $x_1$, not the negative result.
-5. The Frobenius ladder with Question 3.45.16 (Remark 9.71.17, item 3).
+5. The Frobenius ladder with Question 3.45.16 (Remark 9.71.17, item 3). The ladder gives no closed bases beyond Theorem 9.83.5 (Proposition 9.83.20). The instance of Question 3.45.16 needs M($P^{(1)}$) (Remark 9.83.23).
 
 For a field $F_{ex}$ whose choices lie in a direct summand of $\Gamma$ that contains $\gamma_1$, M reduces to the field $F_{ex}$ of the summand (Proposition 9.84.6); the kernel case of item 1 is such a padding when $\theta_n$ and $t_2$ are chosen in the kernel (Corollary 9.84.7). There is no field $F_{ex}$ with $m = 1$ (Proposition 9.84.8). The flag route is closed at $m = 2$ (Theorem 9.85.4), and the tower over $U$ is treated in Section 9.85 (Corollary 9.85.15, Theorem 9.85.21 and Question 9.85.25).
 
-Status: a remark of this project from the referee report on the oblique part of the mfex research notes, its Section 8.
+Status: a remark of this project from the referee report on the oblique part of the mfex research notes, its Section 8. The pointers to Section 9.83 come from the jac research notes and the referee report on them.
 
 This statement is not in Lean.
 
@@ -492,7 +493,7 @@ This statement is not in Lean.
 1. M($F_{ex}$). Remark 9.79.28 lists its equivalent forms and the routes that are left. Theorem 9.81.13, part 6, lists four more statements that imply it. Section 9.84 reduces it for padded fields to a smaller $m$, and shows that a flag gives it. Section 9.85 proves the non-uniform form M$^h$($F_{ex}$) and shows that the uniform forms of the tower over $U$ fail; what is left of the tower route is Question 9.85.25 at $F_{ex}$, which is equivalent to M($F_{ex}$). It also closes the flag route at $m = 2$.
 2. (TERM)$_{\tau=2}$, (TERM)$_{(\mathrm O),\tau=1}$, (SLE$_w$)$_{\tau=2}$ and (WSLE) (Definition 9.79.8 and Proposition 9.79.9).
 3. (HR-R) on the fields of pure Type I with $\tau = 1$. Its reduction through Theorem 9.51.5 has a false hypothesis.
-4. Whether the derivative argument of Part E works for every separating transcendence basis, not only for monomial ones, and what happens when $\mathfrak d = 0$.
+4. Whether the derivative argument of Part E works for every separating transcendence basis, not only for monomial ones, and what happens when $\mathfrak d = 0$. Section 9.83 answers the first part for bases $B$ with $F/B$ separable (Theorem 9.83.5), and it shows that $\mathfrak d \ne 0$ for every choice (Theorem 9.83.10). It studies the bases with $d_B = 0$.
 
 ### Exercises
 
@@ -509,12 +510,12 @@ $$S_{2,0} = X^{4096} + zX^{256} + z^{16}X^{16} + z^2X + zc_2 + c_1 + c_2^{16}.$$
 
 1. It does not decide M($F_{ex}$). So it does not decide whether $F_{ex}$ lies in (O) or in (O1-K), and it does not refute T5-R.
 2. It does not refute (TERM)$_{\tau=2}$, (TERM)$_{(\mathrm O),\tau=1}$, (SLE$_w$)$_{\tau=2}$ or (WSLE).
-3. It does not prove $\mathfrak d \ne 0$ for every choice of Setting 9.71.6, and it does not treat transverse bases that are not monomial.
+3. It does not prove $\mathfrak d \ne 0$ for every choice of Setting 9.71.6, and it does not treat transverse bases that are not monomial. Section 9.83 proves the first (Theorem 9.83.10) and treats the second in part (Proposition 9.83.17).
 4. It does not formalize the failure of the Lean propositions of Remark 9.79.7.
 
 ### The next step
 
-The proof of Theorem 9.79.20 is a Jacobian criterion. The next step is to make it general. Let $B \subseteq F$ with $\operatorname{trdeg}_kB = m + 1$, and let $y \in F$ with $F$ finite over $B(y)$. Let $\mathcal D_B$ be the derivation in the direction of $y$ with $B$ fixed. If the limit $\mathfrak d_B$ of the derivatives of the system $R_n(X) = t_2$, $S_{n,0}(X) = t_1$ is not zero, and if $\mathcal D_B$ lowers values by a bounded amount on the coefficients, then $\operatorname{dist}(y, B^{ac}) = \infty$, and no datum of Theorem 9.4.6 exists over $B$. A proof of this for every separating transcendence basis would close all transverse bases with $\mathfrak d_B \ne 0$ at once. The remaining set $\mathfrak d_B = 0$ needs higher Hasse derivatives. Its first test case is the base $x_1$ with $p \mid \alpha_1$ and $\zeta + \sigma_1 \in q_1\Gamma$. Question 3.59.15 for the pair $F \subseteq F(r_n)$ is no longer needed (Corollary 9.79.15). The descent question that remains is the one of Theorem 3.59.14 over the oblique bases.
+The proof of Theorem 9.79.20 is a Jacobian criterion. The next step is to make it general. Let $B \subseteq F$ with $\operatorname{trdeg}_kB = m + 1$, and let $y \in F$ with $F$ finite over $B(y)$. Let $\mathcal D_B$ be the derivation in the direction of $y$ with $B$ fixed. If the limit $\mathfrak d_B$ of the derivatives of the system $R_n(X) = t_2$, $S_{n,0}(X) = t_1$ is not zero, and if $\mathcal D_B$ lowers values by a bounded amount on the coefficients, then $\operatorname{dist}(y, B^{ac}) = \infty$, and no datum of Theorem 9.4.6 exists over $B$. A proof of this for every separating transcendence basis would close all transverse bases with $\mathfrak d_B \ne 0$ at once. The remaining set $\mathfrak d_B = 0$ needs higher Hasse derivatives. Its first test case is the base $x_1$ with $p \mid \alpha_1$ and $\zeta + \sigma_1 \in q_1\Gamma$. Question 3.59.15 for the pair $F \subseteq F(r_n)$ is no longer needed (Corollary 9.79.15). The descent question that remains is the one of Theorem 3.59.14 over the oblique bases. Section 9.83 carries out this step (Theorem 9.83.5). The boundedness condition is not needed, and the base $x_1$ needs no higher Hasse derivatives (Theorem 9.83.10).
 
 ### Status
 
