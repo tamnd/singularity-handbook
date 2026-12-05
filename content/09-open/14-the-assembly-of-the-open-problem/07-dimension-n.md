@@ -24,7 +24,7 @@ We keep the setting of Sections 14.1 and 14.5. For $n \ge 0$, $\mathrm{Res}(p, n
 
 So $\mathrm{K2}_4$ is (K2) of Section 14.1 (Conjecture 14.4.3), and $\mathrm{K3}_4$ is (K3) (Conjecture 14.4.6). The statement $\mathrm{K2}_m$ is the part of the cell $(m - 1, 1)$ with a value group that is not finitely generated, and $\mathrm{K3}_m$ is the part of the cells $(r, m - r)$ with $s = m - r \ge 2$ outside the complete case.
 
-Status: definitions. $\mathrm{K2}_m(p)$ and $\mathrm{K3}_m(p)$ are open for each $m \ge 4$ and each prime $p$. For $m \le 3$ they hold, because $\mathrm{LU}(p, m)$ holds (Proposition 14.3.5).
+Status: definitions. $\mathrm{K3}_m(p)$ is open for each $m \ge 4$ and each prime $p$. On paper $\mathrm{K2}_m(p)$ is open for each $m \ge 4$: Proposition 14.11.5 gives it from Theorems 5.1.1 and 7.14.1, which this text does not count as proved (Theorem 13.9.7). Lean proves it for each $m$. For $m \le 3$ they hold, because $\mathrm{LU}(p, m)$ holds (Proposition 14.3.5).
 
 Lean: $\mathrm{K2}_m(p)$ is `Singularity.LocalUniformizationDefectOneNotFinitelyGenerated p (m - 1)`, and $\mathrm{K3}_m(p)$ is the family `Singularity.LocalUniformizationNotCompleteCell p r (m - r)` for $1 \le r \le m - 2$. These are definitions on main. Lean proves $\mathrm{K2}_m(p)$ for each prime $p$ and each $m$ (`Singularity.T3KernelTwo.localUniformizationDefectOneNotFinitelyGenerated_holds`, tamnd/singularity-lean#1094), and it stays open on paper. The family $\mathrm{K3}_m(p)$ is the statement only.
 
@@ -47,7 +47,7 @@ Lean: `Singularity.LocalUniformizationDefectOneNotFinitelyGenerated.of_cellAlgCl
 
 Status: part 1 is cited ([KK05, Theorem 1.1] over a perfect field and [Cut20, Theorem 1.1] over each field, Theorem 13.7.8). Part 2 is (R3), Theorem 14.4.2, a result of this project. Part 3 is cited ([KK09, Theorem 1.5], Theorem 13.8.2). Part 4 is Proposition 14.3.5, from (C1) and (C2).
 
-Lean: part 1 over an algebraically closed field is `Singularity.localUniformizationCellAlgClosed_abhyankar_of_completeCase`, proved from the statement `Singularity.LocalUniformizationCompleteCase p`; over each field it is `Singularity.localUniformizationAbhyankarCell_of_abhyankarInseparable`, proved from the statement `Singularity.LocalUniformizationAbhyankarInseparable`. Part 2 is `Singularity.T1Proof.localUniformizationDefectOneFinitelyGenerated_holds p r` with $r = m - 1$. It is proved, with the standard axioms only. Part 3 is the statement `Singularity.LocalUniformizationCompleteCase p`, cited and not proved in Lean.
+Lean: part 1 over an algebraically closed field is `Singularity.localUniformizationCellAlgClosed_abhyankar_of_completeCase`, proved from the statement `Singularity.LocalUniformizationCompleteCase p`, and also `Singularity.localUniformizationCellAlgClosed_abhyankar_holds p m`, proved with no hypothesis (Theorem 13.7.5); over each field it is `Singularity.localUniformizationAbhyankarCell_of_abhyankarInseparable`, proved from the statement `Singularity.LocalUniformizationAbhyankarInseparable`. Part 2 is `Singularity.T1Proof.localUniformizationDefectOneFinitelyGenerated_holds p r` with $r = m - 1$. It is proved, with the standard axioms only. Part 3 is the statement `Singularity.LocalUniformizationCompleteCase p`, cited and not proved in Lean.
 
 Node: SG0000001E · Lean: `Singularity.localUniformization_abhyankar` (the statement only)
 
@@ -140,7 +140,7 @@ Lean: this statement is not in Lean.
 3. The ground field: $\mathrm{G}_m(p)$ for $4 \le m \le n$.
 4. Patching in dimension $n$: $\mathrm{Patch}(p, n)$.
 
-So dimension $n$ has $3(n - 3) + 1$ open statements in this form. The finitely generated part of each cell $(m - 1, 1)$ is not on the list, because Target T1 holds for each $r$ (Proposition 14.7.3, part 2). The cell $(m, 0)$ is not on the list, because of [Cut20]. The complete case in each cell is not on the list, because of [KK09, Theorem 1.5].
+So dimension $n$ has $3(n - 3) + 1$ open statements in this form. The finitely generated part of each cell $(m - 1, 1)$ is not on the list, because Target T1 holds for each $r$ (Proposition 14.7.3, part 2). The cell $(m, 0)$ is not on the list, because of [Cut20]. The complete case in each cell is not on the list, because of [KK09, Theorem 1.5]. Theorem 14.11.10 removes the items $\mathrm{K2}_m(p)$ from the list, given Theorems 5.1.1 and 7.14.1, and leaves $2(n - 3) + 1$ statements.
 
 Status: a consequence of Theorem 14.7.5 and Proposition 14.7.6. It adds no claim.
 
@@ -205,7 +205,7 @@ Status: elementary.
 
 ### Status
 
-- Definition 14.7.1 is a definition. The kernels are open for $m \ge 4$.
+- Definition 14.7.1 is a definition. The kernels are open on paper for $m \ge 4$. Lean proves $\mathrm{K2}_m(p)$ for each $m$, and Section 14.11 removes it from the list of Remark 14.7.9 relative to Theorems 5.1.1 and 7.14.1.
 - Lemma 14.7.2 and Proposition 14.7.6 are elementary.
 - Propositions 14.7.3 and 14.7.4 are results with cited input. Part 2 of Proposition 14.7.3 is Target T1, a result of this project that no outside expert has read.
 - Theorem 14.7.5 and Corollary 14.7.7 are results of this project with cited input. Their hypotheses are open. A form of Theorem 14.7.5 with the cells over each field as hypotheses is proved in Lean.
