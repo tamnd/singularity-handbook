@@ -430,7 +430,7 @@ This statement is not in Lean.
 
 For the last claim, $F' \subseteq \operatorname{cl}(t_1)$, so $\tau(F') \le 1$, and $\tau(F') \ne 0$ in T5-R (Proposition 9.8.6). With the roles of $t_1$ and $t_2$ exchanged, part 3 gives the conditions of (O1-K) in Theorem 9.11.17. $\square$
 
-The field $F'$ of part 3 is built from a tower of $N(U)$. Condition (C) for $F'$ asks whether $u$ is algebraic over $L_t$, and the condition that there is no datum of Theorem 9.4.6 concerns $F'$ itself. The construction controls neither. Proposition 9.5.11 has the same gap. So the question "can FIN fail at $k(x, u)$" is a question on the base $h(k(x, u))$ alone. Its value group is $\Gamma$, which is free of rank $m$, and its residue field is $k$.
+The field $F'$ of part 3 is built from a tower of $N(U)$. Condition (C) for $F'$ asks whether $u$ is algebraic over $L_t$. It fails, and $u$ is transcendental over $L_t$ (Corollary 9.58.3). Cell 4 and the condition that there is no datum of Theorem 9.4.6 concern $F'$ itself, and the construction controls neither. Proposition 9.5.11 has the same gap. So the question "can FIN fail at $k(x, u)$" is a question on the base $h(k(x, u))$ alone. Its value group is $\Gamma$, which is free of rank $m$, and its residue field is $k$.
 
 **Proposition 9.16.25 (towers of constants stay ramified).** Let $u \in \mathbb{M}$ be transcendental over $K_0$ with $K_0(u)/K_0$ immediate, and put $U = k(x, u)$.
 
