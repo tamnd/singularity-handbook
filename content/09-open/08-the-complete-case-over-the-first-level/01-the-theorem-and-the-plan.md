@@ -148,7 +148,7 @@ The table lists the input that this chapter does not prove again. "Proved in thi
 
 - It does not prove local uniformization or resolution of singularities in characteristic $p$ in dimension 4 or more. The open problem $\mathrm{Res}(p, 4)$ of this volume stays open. Theorem 8.1.2 gives local uniformization only for the fields of the setting of Target T4, and it says nothing on the patching statement of Section 2.9.
 - It does not prove that a field of kernel K3 exists among the fields of Theorem 8.1.2. Conjecture 2.7.12 stays open.
-- It does not treat two levels. Theorem 3.57.8, part 3, depends on Hypothesis 3.57.7, which is open, and this chapter does not treat it.
+- It does not treat two levels. Theorem 3.57.8, part 3, uses Hypothesis 3.57.7, which holds by Theorem 4.1.2, part 1 (Section 3.57), and this chapter does not treat it.
 - Its proofs of Theorem 8.1.2 and Corollary 8.1.3 are only pointers to the rest of the chapter.
 
 ### Status

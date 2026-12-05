@@ -211,6 +211,8 @@ This statement is not in Lean.
 
 In Setting G, the Type I gap of part 2 at an element of $F$ is described by Proposition 9.66.5.
 
+Corollary 9.65.4 adds more forms to the list of part 1: (C) for any coordinates whose values form a basis of $\Gamma$, a dense subfield of transcendence degree at most $m + 1$, and a field $K_0(z)$ with $z \in F$ that is dense in $F$. Theorem 9.65.2 is the form of Theorem 9.10.3 in several variables.
+
 The results from Lemma 9.10.1 to Proposition 9.10.8, and Proposition 9.8.6, hold with $\hat F$ replaced by the completion $\hat L$ of any field $L$ with $K_0 \subseteq L \subseteq \tilde\Omega$ that is immediate over $K_0$. This also holds when $\lambda_2 = \infty$, as long as $m \ge 2$ (Proposition 9.51.1). The field $\hat L$ can be finite over $L_u$ and not contained in $\hat F$. Theorem 9.51.2 uses this to treat the finite immediate extensions of $N_2$.
 
 ### The case $\tau = 1$

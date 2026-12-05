@@ -515,7 +515,7 @@ This statement is not in Lean.
 
 **Conjecture 9.20.29 ($\tau$ is the topological transcendence degree minus $m$).** For each datum $(x, t_1, t_2)$ of Target T5, $\tau_x(F) = \operatorname{ttd}_k(F) - m$. In other words: if $F \subseteq \operatorname{cl}_k(T)$ with $|T| = m + 1$, then $F \subseteq \operatorname{cl}_k(x \cup \{u\})$ for some $u \in \mathbb{M}$, and if $F \subseteq \operatorname{cl}_k(T)$ with $|T| = m$, then $F \subseteq \operatorname{cl}_k(x)$.
 
-Status: a conjecture. It comes from the round 15 research notes. It is an exchange statement for the topgebraic closure: replace $m$ elements of $T$ by $x$. The exchange property can fail for the topgebraic closure. [Te], Remark 5.2.6, recalls an example of Matignon and Reversat. That remark rests on Theorems 5.2.2 and 5.2.5 of [Te], which assume a ground field with a nontrivial valuation and positive residue characteristic. So it does not apply over the trivially valued field $k$, but it does apply over $\operatorname{cl}_k(x)$, which is the base over which the conjecture asks for the exchange. The conjecture implies $\operatorname{ttd}_k(F) \ge m + 1$ whenever $\tau_x(F) \ge 1$, for example for the Test 2 family (Proposition 9.20.7). This inequality is itself not proved. If the conjecture holds, then $\tau$ is a property of $F$ alone.
+Status: a conjecture. It comes from the round 15 research notes. It is an exchange statement for the topgebraic closure: replace $m$ elements of $T$ by $x$. The exchange property can fail for the topgebraic closure. [Te], Remark 5.2.6, recalls an example of Matignon and Reversat. That remark rests on Theorems 5.2.2 and 5.2.5 of [Te], which assume a ground field with a nontrivial valuation and positive residue characteristic. So it does not apply over the trivially valued field $k$, but it does apply over $\operatorname{cl}_k(x)$, which is the base over which the conjecture asks for the exchange. The conjecture implies $\operatorname{ttd}_k(F) \ge m + 1$ whenever $\tau_x(F) \ge 1$, for example for the Test 2 family (Proposition 9.20.7). This inequality is itself not proved. If the conjecture holds, then $\tau$ is a property of $F$ alone. Corollary 9.65.4 proves an exchange of this shape for plain closures inside $\hat F$ on the data of T5-R: if $F$ lies in the closure of $k(y, V)$ for coordinates $y$ whose values form a basis of $\Gamma$, then (C) holds for $x$. It says nothing about the algebraic closure or about elements outside $\hat F$, so the conjecture stays open (Remark 9.65.6).
 
 This statement is not in Lean.
 
@@ -560,7 +560,7 @@ For an example take the field of Example 9.9.7. There $\zeta = \varphi(z_0)$ lie
 
 Whether $\tau_{x'}(F) = \tau_x(F)$ is open.
 
-Status: a result of this project. It comes from the round 15 research notes, and the referee report on them checked it. The question whether $t_1 \in \operatorname{cl}_{x'}(t_2)$ is equivalent to $t_1 \in \operatorname{cl}_x(t_2)$ is open. The proof in this section has not had an outside reading.
+Status: a result of this project. It comes from the round 15 research notes, and the referee report on them checked it. The question whether $t_1 \in \operatorname{cl}_{x'}(t_2)$ is equivalent to $t_1 \in \operatorname{cl}_x(t_2)$ is open. For data of T5-R with (C), condition (C) and the value $\tau = 1$ do not depend on the coordinates (Remark 9.65.5, relative to Theorem 4.1.2 and Section 9.10). When (C) fails, the question stays open. The proof in this section has not had an outside reading.
 
 This statement is not in Lean.
 
