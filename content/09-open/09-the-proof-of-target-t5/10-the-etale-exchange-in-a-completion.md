@@ -207,6 +207,8 @@ This statement is not in Lean.
 
 (4) The field $M$ is finite over $L_u$ and lies in $\hat F$. Proposition 9.10.8, part 2, with $W = \eta$ gives the first claim. Then $u \in M$ is algebraic over $L_\eta$. In Question 9.8.24 the elements $u, \eta \in F^h$ are transcendental over $K_0$ with finite distances to $K_0$, so they lie outside $\operatorname{cl}(\emptyset)$ by Proposition 9.8.6. In the inseparable case of Proposition 9.8.22, $u \notin \operatorname{cl}(\emptyset)$ by the proof of part 3, $\eta \notin \operatorname{cl}(\emptyset)$ by its part 3 and Proposition 9.8.6, $M = L_u(\eta) = \hat F$, and $\eta \notin \hat F^p(x)$ by its part 1. $\square$
 
+The results from Lemma 9.10.1 to Proposition 9.10.8, and Proposition 9.8.6, hold with $\hat F$ replaced by the completion $\hat L$ of any field $L$ with $K_0 \subseteq L \subseteq \tilde\Omega$ that is immediate over $K_0$. This also holds when $\lambda_2 = \infty$, as long as $m \ge 2$ (Proposition 9.51.1). The field $\hat L$ can be finite over $L_u$ and not contained in $\hat F$. Theorem 9.51.2 uses this to treat the finite immediate extensions of $N_2$.
+
 ### The case $\tau = 1$
 
 **Proposition 9.10.11 ($\tau = 1$).** Let $\lambda_1 < \infty$ and $\tau(F) = 1$, and let $i \in \{1, 2\}$ with $F \subseteq \operatorname{cl}(t_i)$ (Lemma 9.8.5).
