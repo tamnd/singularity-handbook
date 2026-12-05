@@ -337,7 +337,7 @@ So the isometry type of $\operatorname{cl}(y)$ over $\operatorname{cl}(\emptyset
 1. (EX-O) implies (N1).
 2. (EX-O), together with (TERM) at each field of (O) with $\tau(F) = 1$, implies that (O) has no field with $\tau(F) = 1$. With Corollary 9.60.7, part 3, (EX-O) together with (TERM) on all data of T5-R implies that (O) is empty, and then T5-R holds (Theorem 9.46.5, parts 1 and 3).
 
-Status: a result of this project from the gap1 research notes, checked by the referee report on them, with its repair R3, and with the hypothesis restricted to (EX-O) by the ex research notes and their referee report. (EX-O) is open. The exchange property for all data of T5-R with $\tau = 1$ is false (Theorem 9.71.8).
+Status: a result of this project from the gap1 research notes, checked by the referee report on them, with its repair R3, and with the hypothesis restricted to (EX-O) by the ex research notes and their referee report. (EX-O) is open. The exchange property for all data of T5-R with $\tau = 1$ is false (Theorem 9.71.8). The hypothesis of the second sentence of part 2 is false, because (TERM) fails at the field $F_{ex}$ of Section 9.71 (Corollary 9.79.5). Its proof uses (TERM) only on (O) with $\tau = 1$ and on $\tau = 2$, and Proposition 9.79.9, part 3, states it in this form.
 
 This statement is not in Lean.
 
@@ -378,11 +378,11 @@ This statement is not in Lean.
 ### What stays open
 
 - (EX-O), which under (TERM) is equivalent to the statement that (O) has no field with $\tau = 1$ (Corollary 9.66.14 and the remark after it). (EX-O) implies (N1). The form (N1') of Theorem 9.46.5, part 4, and (N2) also stay open.
-- The exchange property at all pairs of elements of $F^h$ fails for some data of T5-R with $\tau = 1$. A construction with additive polynomials of growing degree gives such data (Theorem 9.71.8). It lies in (O) exactly when M fails for it, and then it lies in (O1-K) (Corollary 9.71.11). Whether it does is open. So the exchange property is asked here only on the fields of (O).
-- Kind (K2), configuration (R\*): M fails there (Corollary 9.77.3), and whether it is empty is Question 9.77.12. Kinds (K3) and (K4) reduce to (TERM) and (SEP) on $\tau = 1$ and to (N1) and (N2) (Theorems 9.74.8 and 9.74.10).
-- The analogue of Theorem 9.60.4, part 2, at $\tau = 1$: does every pair of $(\mathrm O)_G$ with a henselian presentation with M have kind (K1)? Under (TERM) on all data of T5-R with $\tau = 1$, kind (K3) is empty, so this asks whether (K2) is empty (Section 9.74). A pair with M($F$) has kind (K1) (Theorem 9.77.2).
+- The exchange property at all pairs of elements of $F^h$ fails for some data of T5-R with $\tau = 1$. A construction with additive polynomials of growing degree gives such data (Theorem 9.71.8). It lies in (O) exactly when M fails for it, and then it lies in (O1-K) (Corollary 9.71.11). Whether it does is open. It lies in cell 4 (Corollary 9.79.3). So the exchange property is asked here only on the fields of (O).
+- Kind (K2), configuration (R\*): M fails there (Corollary 9.77.3), and whether it is empty is Question 9.77.12. Kinds (K3) and (K4) reduce to (TERM) and (SEP) on $\tau = 1$ and to (N1) and (N2) (Theorems 9.74.8 and 9.74.10). (TERM) on all data of T5-R with $\tau = 1$ is false (Corollary 9.79.5).
+- The analogue of Theorem 9.60.4, part 2, at $\tau = 1$: does every pair of $(\mathrm O)_G$ with a henselian presentation with M have kind (K1)? Under (TERM) on all data of T5-R with $\tau = 1$, kind (K3) is empty, so this asks whether (K2) is empty (Section 9.74). That hypothesis is false (Corollary 9.79.5). A pair with M($F$) has kind (K1) (Theorem 9.77.2).
 - Whether (C), and so the class $(\mathrm O)_G$, depend on $x$ beyond Proposition 9.66.12, part 6. We expect, but do not prove, that $\tau_x(F)$ does not depend on $x$. The topological transcendence degree of Temkin [Te] suggests this.
-- Pure Type I (the text after Corollary 9.10.10, and Theorem 9.10.16, part 4): we do not know whether it occurs.
+- Pure Type I (the text after Corollary 9.10.10, and Theorem 9.10.16, part 4) occurs: the field $F_{ex}$ of Section 9.71 is of pure Type I (Proposition 9.79.13, part 4). We do not know whether it occurs in (O).
 - Whether the failure of the exchange property in Proposition 9.66.13 can occur on (O1-bi, cont). At full $p$-degree a henselian good pair gives a CT field with M whose derivations are both continuous (Corollary 9.73.6). On (O1-bi, cont) the failure occurs if and only if (TERM) holds at $F$. Whether it occurs is open.
 
 ### Exercises

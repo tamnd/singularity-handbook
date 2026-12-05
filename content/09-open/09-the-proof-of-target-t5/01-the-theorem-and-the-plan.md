@@ -176,7 +176,7 @@ Section 9.4 treats a descent by perturbation of one coordinate, which answers Qu
 ### What this section does not prove
 
 - It does not prove Target T5-R or Target T5-HR in any case. Sections 9.2 and 9.3 prove T5-R in cells 1 and 2.
-- It does not prove that cell 4 is not empty. We know no field of the data of Target T5 for which we can prove that no good pair exists.
+- It does not prove that cell 4 is not empty. Section 9.79 proves it: the field $F_{ex}$ of Section 9.71 lies in cell 4 (Corollary 9.79.3).
 - It does not prove the claims on Test 2 again. It uses Propositions 3.58.9 and 3.58.12.
 - It does not prove local uniformization in characteristic $p$ in dimension 4 or more, and it does not prove $\mathrm{Res}(p, 4)$.
 

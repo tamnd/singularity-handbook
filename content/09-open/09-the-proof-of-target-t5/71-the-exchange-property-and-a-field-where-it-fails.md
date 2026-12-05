@@ -381,7 +381,7 @@ We can now place $F_{ex}$.
 
 **Corollary 9.71.11 (where the field lands).** Let $F = F_{ex}$ be the field of Setting 9.71.6.
 
-1. $F$ is not in cell 1 and not in cell 2. The approximation type of $t_2$ over $E$ is algebraic, and $F$ lies in exactly one of the cells 3 and 4. Condition (C) fails for $F$.
+1. $F$ is not in cell 1 and not in cell 2. The approximation type of $t_2$ over $E$ is algebraic, and $F$ lies in exactly one of the cells 3 and 4. It lies in cell 4 (Corollary 9.79.3). Condition (C) fails for $F$.
 2. The following are equivalent: (a) $F$ has a datum of Theorem 9.4.6; (b) $(E, t_2)$ is a datum of Theorem 9.4.6; (c) M($F$) holds.
 3. The following are equivalent: (a) $F$ lies in (O); (b) $F$ lies in (O1-K); (c) M($F$) fails. If they hold, then $F$ lies in cell 4, and its data are not bi-closed. The field $F$ never lies in (O1-W).
 4. Each of the following statements implies M($F$): T5-R; (EX-O); (N1); the statement that the data of each field of (O1-K) are bi-closed.
@@ -449,7 +449,7 @@ for each $n$. This contradicts $Q_n \to \infty$. Now suppose $B$ is algebraic ov
 
 For the last claim, a good pair $(u, v)$ that generates $F$ has $u, v \in F$, $v$ transcendental over $K_0(u)$ and dense or of transcendental type over it, and $F = K_0(u, v)$. Since $\operatorname{trdeg}_kF = m + 2$, the field $B = K_0(u)$ has the transcendence degree $m + 1$. So parts 1 to 4 apply, and part 3 excludes the bases algebraic over $E$ or over $U$. $\square$
 
-So if $F_{ex}$ lies in cell 3, the base $B = K_0(u)$ of a generating good pair has no algebraic gap in $F^h$, unlike $E$ and $U$. It is algebraic over neither $E$ nor $U$, and $t_2 \notin \operatorname{cl}(u) \subseteq \operatorname{cl}(t_2)$. In particular no good pair that generates $F_{ex}$ has the first entry $t_1$, $t_2$ or $a^* \in U$. We do not know whether an element $u \in F$ with the properties of Proposition 9.71.13 exists.
+So if $F_{ex}$ lies in cell 3, the base $B = K_0(u)$ of a generating good pair has no algebraic gap in $F^h$, unlike $E$ and $U$. It is algebraic over neither $E$ nor $U$, and $t_2 \notin \operatorname{cl}(u) \subseteq \operatorname{cl}(t_2)$. In particular no good pair that generates $F_{ex}$ has the first entry $t_1$, $t_2$ or $a^* \in U$. Section 9.79 shows that no element $u \in F$ with the properties of Proposition 9.71.13 exists, so the conditions above are never met: $F_{ex}$ lies in cell 4 (Corollary 9.79.3 and Remark 9.79.4).
 
 ### Part D. Comparison with the literature and with earlier sections
 
@@ -492,10 +492,10 @@ This statement is not in Lean.
 2. Reduced. A step of transcendental type (Theorem 3.58.7) over a base $B$ needs $\eta$ transcendental over $B$, so $\operatorname{trdeg}_kB \le m + 1$. A datum of Theorem 9.4.6 needs the same, and on $F$ a datum is M($F$) itself (Corollary 9.71.11, part 2). If $K_0 \subseteq B \subseteq F$ and $F \subseteq h(B(\eta))$, then $\operatorname{trdeg}_kB = m + 1$. So a good pair $(u, \eta)$ with $u \in F$, $\eta \in F^h$ and $F \subseteq h(K_0(u, \eta))$, and a step of transcendental type over such a base $B$, satisfy the hypotheses of Proposition 9.71.13. The base then has no algebraic gap in $F^h$, and $\operatorname{cl}(\eta) = \operatorname{cl}(t_2)$.
 3. Open.
    - The Frobenius ladder. Since $\partial_1$ is not continuous (Theorem 9.71.8, part 7), the $\partial_1$ case of Proposition 9.62.11 applies: $P_1 = K_0(t_1^p, t_2)$ is dense in $F$, and M($F$) follows from M($P_1$) and a positive answer to Question 3.45.16 for $(P_1, t_1)$. The $\partial_2$ case does not apply, because $\partial_2$ is continuous (Theorem 9.71.9, part 5).
-   - The tower $F(r_n)$. Since $t_2 = R_n(r_n)$, the field $F(r_n) = K_0(t_1, r_n)$ lies in $F^h$ and is finite over $F$. So M($F(r_n)$) for one $n$ and a positive answer to Question 3.59.15 give M($F$). We do not know M($F(r_n)$).
-   - The oblique step. Put $E' = k(x_2, \dots, x_m, t_1, t_2)$. Then $\operatorname{trdeg}_kE' = m + 1$, $K_0 \not\subseteq E'$, and $F = E'(x_1)$. If $\nu(x_1) \in \nu(E'^\times)$, then the value group of $E'$ is $\Gamma$, and Theorem 4.1.3 gives M($E'$). If, in addition, $x_1$ is a limit of a pseudo Cauchy sequence in $E'$ of transcendental type, then Theorem 3.58.7 gives M($F$). Proposition 9.71.13 does not apply to this base. Whether $\nu(x_1) \in \nu(E'^\times)$, and the type of $x_1$ over $E'$, are open for $F$.
+   - The tower $F(r_n)$. Since $t_2 = R_n(r_n)$, the field $F(r_n) = K_0(t_1, r_n)$ lies in $F^h$ and is finite over $F$. M($F(r_n)$) for one $n$ is equivalent to M($F$), by Lemma 3.45.8 and Theorem 9.4.6 with the datum $(E, r_n)$ (Corollary 9.79.15). So this bullet is a form of M($F$), not a route to it.
+   - The oblique step. Put $E' = k(x_2, \dots, x_m, t_1, t_2)$. Then $\operatorname{trdeg}_kE' = m + 1$, $K_0 \not\subseteq E'$, and $F = E'(x_1)$. If $\nu(x_1) \in \nu(E'^\times)$, then the value group of $E'$ is $\Gamma$, and Theorem 4.1.3 gives M($E'$). If, in addition, $x_1$ is a limit of a pseudo Cauchy sequence in $E'$ of transcendental type, then Theorem 3.58.7 gives M($F$). Proposition 9.71.13 does not apply to this base. Proposition 9.79.17 shows that M($E'$) holds without this condition. If a certain derivative $\mathfrak d$ is not zero, then $x_1$ lies in the closure of $E'^{ac}$, so $x_1$ is not good over $E'$, and no datum of Theorem 9.4.6 exists over $E'$ (Theorem 9.79.20). This holds in the example $\varepsilon_0 = \sqrt 2 - 1$ (Example 9.79.22).
 
-Status: a remark of this project from the fex research notes, checked by the referee report on them, with a strengthening from the referee report. We use the repair R4 of the report. It adds the oblique step, which the notes do not treat, and it closes Corollary 9.10.10, part 2, for every $u$ and every $\eta$. A dense subfield $E'$ with $K_0 \not\subseteq E'$ is not treated here: its exclusion rests on research notes of this project that are not in the handbook.
+Status: a remark of this project from the fex research notes, checked by the referee report on them, with a strengthening from the referee report. We use the repair R4 of the report. It adds the oblique step, which the notes do not treat, and it closes Corollary 9.10.10, part 2, for every $u$ and every $\eta$. A dense subfield $E'$ with $K_0 \not\subseteq E'$ and $\operatorname{trdeg}_kE' \le m + 1$ does not exist either, by Corollary 9.65.7, part 1, since (C) fails. The tower bullet of item 3 is corrected in Corollary 9.79.15, and the oblique bullet is extended by Section 9.79.
 
 This statement is not in Lean.
 
@@ -507,12 +507,10 @@ This statement is not in Lean.
 
 ### What stays open
 
-1. M for $F_{ex}$, that is, whether $F_{ex}$ lies in (O), equivalently in (O1-K) (Corollary 9.71.11). The routes of Remark 9.71.17 are:
-   - cell 3 or cell 4, where a cell 3 witness has the shape of Proposition 9.71.13;
-   - the oblique step at $x_1$;
-   - the Frobenius ladder and Question 3.45.16;
-   - the tower $F(r_n)$ and Question 3.59.15.
-2. (EX-O). Under (TERM) it is equivalent to the statement that (O) has no field with $\tau = 1$ (Corollary 9.71.12).
+1. M for $F_{ex}$, that is, whether $F_{ex}$ lies in (O), equivalently in (O1-K) (Corollary 9.71.11). The field lies in cell 4 (Corollary 9.79.3). The routes of Remark 9.71.17 that are left are:
+   - the oblique step at $x_1$ where Theorem 9.79.20 does not apply, and other transverse bases (Remark 9.79.28);
+   - the Frobenius ladder and Question 3.45.16.
+2. (EX-O). Under (TERM) on the fields of (O) with $\tau = 1$, it is equivalent to the statement that (O) has no field with $\tau = 1$ (Corollary 9.71.12). (TERM) on all data of T5-R is false (Corollary 9.79.5).
 3. (EX-cont), that is, (N1') (Proposition 9.71.2, part 1).
 4. Whether exchange can fail at a henselian good pair of a field of (O1-bi) with $\partial_1$ continuous.
 5. Whether every exchange failure in the data of T5-R needs a tower of growing degree. Lemma 9.71.7 shows this only for the scheme of Part B.
@@ -529,16 +527,16 @@ This statement is not in Lean.
 
 ### What this section does not prove
 
-1. It does not decide whether M holds for $F_{ex}$. So it does not decide whether $F_{ex}$ lies in cell 3 or in cell 4, or whether $F_{ex}$ has a datum of Theorem 9.4.6, which is the same as M (Corollary 9.71.11, part 2).
+1. It does not decide whether M holds for $F_{ex}$. So it does not decide whether $F_{ex}$ has a datum of Theorem 9.4.6, which is the same as M (Corollary 9.71.11, part 2). It does not decide whether $F_{ex}$ lies in cell 3 or in cell 4. Section 9.79 shows that it lies in cell 4.
 2. So it does not decide whether $F_{ex}$ lies in (O). It gives no field of (O), and it does not refute T5-R.
 3. It does not prove (EX-O), (N1) or (N1').
 4. No statement of this section is in Lean.
 
 ### The next step
 
-The proved part is this. Exchange for all data of T5-R with $\tau = 1$ is false: the field $F_{ex}$ of Theorem 9.71.8 has $t_1 \in \operatorname{cl}(t_2) \setminus \operatorname{cl}(\emptyset)$ and $t_2 \notin \operatorname{cl}(t_1)$. On $F_{ex}$, (C) fails, FIN fails at both bases (Theorem 9.71.9), and $t_1$ is Krasner approximable over $L_{t_2}$ (Theorem 9.71.10). So $F_{ex}$ lies in (O) exactly when M fails for it, and then it lies in (O1-K) (Corollary 9.71.11). The form of exchange that the case $\tau = 1$ can use is (EX-O), and under (TERM) it is the target on $\tau = 1$ itself (Corollary 9.71.12).
+The proved part is this. Exchange for all data of T5-R with $\tau = 1$ is false: the field $F_{ex}$ of Theorem 9.71.8 has $t_1 \in \operatorname{cl}(t_2) \setminus \operatorname{cl}(\emptyset)$ and $t_2 \notin \operatorname{cl}(t_1)$. On $F_{ex}$, (C) fails, FIN fails at both bases (Theorem 9.71.9), and $t_1$ is Krasner approximable over $L_{t_2}$ (Theorem 9.71.10). So $F_{ex}$ lies in (O) exactly when M fails for it, and then it lies in (O1-K) (Corollary 9.71.11). The form of exchange that the case $\tau = 1$ can use is (EX-O), and under (TERM) on the fields of (O) with $\tau = 1$ it is the target on $\tau = 1$ itself (Corollary 9.71.12).
 
-So the next step is to decide M for $F_{ex}$. Each of (N1), (EX-O) and T5-R implies it. The most concrete test is the oblique step of Remark 9.71.17: the value $\nu(x_1)$ over $k(x_2, \dots, x_m, t_1, t_2)$ and the type of $x_1$ over this field. A proof of M for $F_{ex}$ would show how a proof of (N1) must go past every property that $F_{ex}$ shares with (O1-K). A proof that M fails would give a counterexample to T5-R.
+So the next step is to decide M for $F_{ex}$. Each of (N1), (EX-O) and T5-R implies it. Section 9.79 takes this step. It places $F_{ex}$ in cell 4, shows that (TERM) and (SLE$_w$) fail, and closes the oblique step of Remark 9.71.17 when a derivative $\mathfrak d$ is not zero. M($F_{ex}$) stays open there. A proof of M for $F_{ex}$ would show how a proof of (N1) must go past every property that $F_{ex}$ shares with (O1-K). A proof that M fails would give a counterexample to T5-R.
 
 ### Status
 

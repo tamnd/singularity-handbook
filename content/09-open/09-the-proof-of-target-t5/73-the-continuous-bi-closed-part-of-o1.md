@@ -100,7 +100,7 @@ This statement is not in Lean.
 
 Part 8 is the only quantitative statement that continuity gives. It is not useful for $a \in L^{ac}$ that is purely inseparable over $L$, because then $\kappa_L(a)$ is not defined. This costs nothing, because such an $a$ is a limit of separable elements (Exercise 3).
 
-**Remark 9.73.3 (known fields and emptiness).** No known field lies in (O1-bi, cont). The handbook knows no field of cell 4 at all (Question 9.11.21). The candidate fields fail as follows.
+**Remark 9.73.3 (known fields and emptiness).** No known field lies in (O1-bi, cont). The only known field of cell 4 is the field $F_{ex}$ of Section 9.71 (Corollary 9.79.3). Its data are not bi-closed, so it does not lie in (O1-bi). The candidate fields fail as follows.
 
 - Example 9.55.1. There $t_2$ is algebraic over $L_{t_1}$, so (C) holds by Theorem 9.11.3, part 2. By Theorem 9.11.3, part 3, the $p$-degree is $p^{m+1}$.
 - The bi-closed Krasner limit field of Theorem 9.58.7. Both of its derivations are not continuous.

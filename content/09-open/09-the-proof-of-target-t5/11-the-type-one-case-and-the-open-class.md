@@ -338,7 +338,7 @@ This statement is not in Lean.
 
 **Question 9.11.19 (the class (O1-K)).** Is the class (O1-K) empty? It is empty if no field of cell 4 has $t_1$ Krasner approximable and transcendental over $L_{t_2}$. On every such field FIN fails at $k(x, t_2)$ and (C) fails (Corollary 9.16.4, part 1, and Theorem 9.58.2). So (O1-K) is the set of such fields with no datum of Theorem 9.4.6 (Theorem 9.58.6).
 
-Status: open. A yes to FIN of Question 9.7.4 at $k(x, t_2)$ empties (O1-K) (Corollary 9.16.4, part 1). The fields above that are not in (O1-K) are exactly those with a datum of Theorem 9.4.6. So the question whether there are such fields is not known to be equivalent to this question (Remark 9.58.12, item 3). The field of Theorem 9.71.8 satisfies condition (i) of Theorem 9.58.6 (Theorem 9.71.10) and is not bi-closed. It lies in (O1-K) exactly when M fails for it (Corollary 9.71.11). Then (O1-K) is not empty and M fails on it. The tree of Target T5 needs M on (O1-K), not the emptiness of (O1-K) (Proposition 9.69.2).
+Status: open. A yes to FIN of Question 9.7.4 at $k(x, t_2)$ empties (O1-K) (Corollary 9.16.4, part 1). The fields above that are not in (O1-K) are exactly those with a datum of Theorem 9.4.6. So the question whether there are such fields is not known to be equivalent to this question (Remark 9.58.12, item 3). The field of Theorem 9.71.8 satisfies condition (i) of Theorem 9.58.6 (Theorem 9.71.10) and is not bi-closed. It lies in (O1-K) exactly when M fails for it (Corollary 9.71.11). Then (O1-K) is not empty and M fails on it. The tree of Target T5 needs M on (O1-K), not the emptiness of (O1-K) (Proposition 9.69.2). The field of Theorem 9.71.8 lies in cell 4 (Corollary 9.79.3). So the sufficient condition in the question fails, and (O1-K) is empty only if M holds for that field (Proposition 9.79.13, part 2).
 
 This statement is not in Lean.
 
@@ -353,7 +353,7 @@ This statement is not in Lean.
 
 **Question 9.11.21 (existence).** Is cell 4 empty? Is (O) empty? Is there a field of the data of T5-R with $\tau(F) = 1$ and $[\hat F : \hat F^p] = p^{m+2}$? Is there one with $t_1$ Krasner approximable and transcendental over $L_{t_2}$?
 
-Status: open. We know no field in cell 4 and no field in (O). Restricted to data that are not bi-closed, a negative answer to the third part is the statement (CT) of Definition 9.73.1 (Theorem 9.73.11, part 3, and Remark 9.73.13). A field of the data of T5-R in which each of $t_1$, $t_2$ is a limit of purely inseparable elements over the closure of the other, and transcendental over it, would answer the third part in the positive, relative to [KT18, Lemma 2.4] (Proposition 9.80.7, part 1). No such field is known (Question 9.80.18).
+Status: the first part has the answer no: the field $F_{ex}$ of Section 9.71 lies in cell 4 (Corollary 9.79.3). The fourth part has the answer yes, by the same field (Theorem 9.71.10 and Proposition 9.79.13, part 1). The second and third parts are open. We know no field in (O). Restricted to data that are not bi-closed, a negative answer to the third part is the statement (CT) of Definition 9.73.1 (Theorem 9.73.11, part 3, and Remark 9.73.13). A field of the data of T5-R in which each of $t_1$, $t_2$ is a limit of purely inseparable elements over the closure of the other, and transcendental over it, would answer the third part in the positive, relative to [KT18, Lemma 2.4] (Proposition 9.80.7, part 1). No such field is known (Question 9.80.18).
 
 This statement is not in Lean.
 

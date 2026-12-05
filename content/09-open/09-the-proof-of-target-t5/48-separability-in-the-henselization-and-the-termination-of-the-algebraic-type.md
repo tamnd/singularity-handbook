@@ -251,7 +251,7 @@ Proposition 9.48.9 and Proposition 9.24.18, part 3, lead to the following questi
 - (i) $N'$ is separable-algebraically maximal, and
 - (ii) $N_2 = h(N'(s))$ for some $s \in N_2$?
 
-Status: open. It is a target from the H8 research notes, and the referee report on them accepts it as a sufficient target. A positive answer for all data of T5-R in cell 4 gives (TERM), relative to Lemma 2.6.11, by Proposition 9.48.9, part 2, and Proposition 9.24.18, part 3. The report rates part (ii) at least as hard as the cell 2 case of (SEP) of Definition 9.24.17 for the data $(x, s_1, \cdot)$. Relative to Lemma 2.6.11, the answer is negative for each field of (O2), and a positive answer for all data of cell 4 forces (O2) to be empty (Corollary 9.60.7).
+Status: open. It is a target from the H8 research notes, and the referee report on them accepts it as a sufficient target. A positive answer for all data of T5-R in cell 4 gives (TERM), relative to Lemma 2.6.11, by Proposition 9.48.9, part 2, and Proposition 9.24.18, part 3. The report rates part (ii) at least as hard as the cell 2 case of (SEP) of Definition 9.24.17 for the data $(x, s_1, \cdot)$. Relative to Lemma 2.6.11, the answer is negative for each field of (O2), and a positive answer for all data of cell 4 forces (O2) to be empty (Corollary 9.60.7). Relative to Lemma 2.6.11, the answer is also negative at the field $F_{ex}$ of Section 9.71, which lies in cell 4 and has no henselian good pair (Proposition 9.79.13, part 6). So the question is no route to (TERM) on all data with $\tau = 1$, and (TERM) is false there (Corollary 9.79.5).
 
 This statement is not in Lean.
 
@@ -322,7 +322,7 @@ The section moves the weight of (TERM) to the first level. When $\tau = 2$, each
 - Proposition 9.48.1 is standard. Proposition 9.48.8, part (b), Proposition 9.48.9 in the separable case, the remark after Proposition 9.48.8 in the separable case, and the sufficiency in Question 9.48.12 are relative to Lemma 2.6.11 ([ER2, Lemma 4.6]). The rest uses no outside input beyond the results cited by number and [Kap42].
 - Remark 9.48.13 is the content of Proposition 9.24.34, part 3, and Remark 9.24.35, with the wording of the report. Remark 9.48.14 is a remark on names. Question 9.48.12 is open.
 - Left out: a clause of the notes on the class 1(b) that the report found unproved; the heuristic sections of the notes; a sketch in the report of a proof of Proposition 9.48.8, part (b), in rank one without Lemma 2.6.11, which the report gives only as a sketch; and a table of the notes that the report checked only in part. The examples of this section replace the table.
-- Lean: (TERM) is `Singularity.T5Assembly.AlgebraicTypeTermination` and (PURE) is `Singularity.T5Assembly.PurelyInseparableSecondLevel` (Definition 9.24.17). Both are open. The new results of this section are not in Lean.
+- Lean: (TERM) is `Singularity.T5Assembly.AlgebraicTypeTermination` and (PURE) is `Singularity.T5Assembly.PurelyInseparableSecondLevel` (Definition 9.24.17). (PURE) is open. (TERM) is false on paper (Remark 9.79.7). The new results of this section are not in Lean.
 - None of the statements of this section is in Lean.
 - No outside expert has read this section.
 

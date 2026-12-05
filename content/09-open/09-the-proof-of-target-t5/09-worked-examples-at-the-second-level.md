@@ -339,7 +339,7 @@ The test bed of issue #416 also has fields with a value group of rational rank o
 | 9.9.10, $F_*$ | Setting S, $\tau = 2$; cell 3, pair $(t_2, t_1)$ of transcendental type, Corollary 3.59.11 | Theorem 9.4.6 and Corollary 9.4.9 (cases (B) and (E) of Theorem 9.5.22) |
 | 9.9.11, Cossart and Piltant | cells 1 and 2; $\lambda_2 = \infty$, T5-R empty | Theorem 9.2.4 ([KK09, Theorem 1.5]) |
 
-No example of this section lies in cell 4 by a proof. We know no field of the data of Target T5 that lies in cell 4 (Section 9.1).
+No example of this section lies in cell 4 by a proof. Section 9.79 gives a field of the data of Target T5 in cell 4: the field $F_{ex}$ of Section 9.71 (Corollary 9.79.3).
 
 ### Exercises
 

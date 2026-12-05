@@ -228,7 +228,7 @@ This statement is not in Lean.
 
 *Proof.* By Proposition 9.8.6, $t_1, t_2 \notin \operatorname{cl}(\emptyset)$, because $\lambda_1 < \infty$ and $\lambda_2 < \infty$. The field $F = K_0(t_i)(t_{3-i})$ is algebraic over $L_{t_i}$ if and only if $t_{3-i}$ is. So part 1 is Theorem 9.10.9 with $u = t_i$, and part 2 is Corollary 9.10.10, part 1. $\square$
 
-So for $\tau(F) = 1$ the case that this chapter cannot treat is the case where $F \subseteq \operatorname{cl}(t_i)$ and $F$ is algebraic over no $L_u$ with $u \in \hat F \setminus \operatorname{cl}(\emptyset)$. We call it *pure Type I*. By Proposition 9.8.20, a field with $\tau(F) = 1$ and $[\hat F : \hat F^p] = p^{m+2}$ is of pure Type I. We do not know whether pure Type I occurs.
+So for $\tau(F) = 1$ the case that this chapter cannot treat is the case where $F \subseteq \operatorname{cl}(t_i)$ and $F$ is algebraic over no $L_u$ with $u \in \hat F \setminus \operatorname{cl}(\emptyset)$. We call it *pure Type I*. By Proposition 9.8.20, a field with $\tau(F) = 1$ and $[\hat F : \hat F^p] = p^{m+2}$ is of pure Type I. Pure Type I occurs: the field $F_{ex}$ of Section 9.71 is of pure Type I, and it lies in cell 4 (Proposition 9.79.13, part 4).
 
 ### The root of the polynomial of Setting S
 
@@ -339,7 +339,7 @@ For $\tau(F) = 2$, condition 2 of Definition 9.10.15 always holds (Proposition 9
 3. Is there a field of the data of T5-R, in cell 4 or not, of pure Type I, that is with $\tau(F) = 1$ and $F$ algebraic over no $L_u$ with $u \in \hat F \setminus \operatorname{cl}(\emptyset)$? Does some field of (O) have $\tau(F) = 2$? The second question is a form of Question 9.8.26.
 4. Let $u, \eta \in F^h$ be as in Question 9.8.24, with $\eta \in L_u(\eta)^p(x)$. Is $u$ algebraic over $L_\eta$?
 
-Status: open. We know no field in (O), and we know no field of pure Type I. Theorem 9.7.2 already contains every case that we can prove in cell 4: by Theorem 9.10.16, part 2, the class (O) is the part of cell 4 outside its cases 5 and 6.
+Status: open. We know no field in (O). The first question of part 3 has the answer yes: the field $F_{ex}$ of Section 9.71 is of pure Type I, and it lies in cell 4 (Proposition 9.79.13, part 4). Theorem 9.7.2 already contains every case that we can prove in cell 4: by Theorem 9.10.16, part 2, the class (O) is the part of cell 4 outside its cases 5 and 6.
 
 This statement is not in Lean.
 
