@@ -254,7 +254,7 @@ Lean: this example is not in Lean.
 
 ### Exercises
 
-1. Let $m \ge 3$. List the parts of Definition 14.11.1 in dimension $m$, and show that there are $3m - 2$ of them in the cells $(r, m - r)$ with $1 \le r \le m$, and that exactly one of them is empty. Hint: one part for $s = 0$, three for $s = 1$, three for each of the $m - 2$ cells with $s \ge 2$, and Lemma 14.11.2, part 2.
+1. Let $m \ge 3$. List the parts of Definition 14.11.1 in dimension $m$, and show that there are $3m - 2$ of them in the cells $(r, m - r)$ with $1 \le r \le m$, and that the part $\mathrm{Z}(1, m - 1)$ is empty. For $m = 3$, show that each other part is not empty. For $m \ge 4$, name the parts that this text does not know to be not empty. Hint: one part for $s = 0$, three for $s = 1$, three for each of the $m - 2$ cells with $s \ge 2$, Lemma 14.11.2, part 2, and the paragraph after Proposition 14.11.4.
 2. In Lemma 14.11.3, assume that $(F, \nu)$ is in the complete case. Show that $(F', \nu')$ is in the complete case. Hint: let $F_0 \subseteq F$ be as in Definition 13.8.1. Show that $\nu'$ is an Abhyankar valuation on $F_0(w)$, and that $F_0(w)$ is dense in $F'$: approximate each coefficient of a polynomial in $w$ by an element of $F_0$, and use the formula for $\nu'$.
 3. Show that the data of Target T5 never lie in a cell with $s \ge 3$, and that in dimension 4 they never lie in the cell $(1, 3)$. Hint: Lemma 9.1.2, part 3.
 4. Write out the hypotheses of Theorem 14.11.10 for $n = 5$ in the Lean notation of Definition 14.7.1 and Remark 14.11.9, item 1. Compare them with the fields of `Singularity.T0Statements.T0KernelsInDim p 5`.
