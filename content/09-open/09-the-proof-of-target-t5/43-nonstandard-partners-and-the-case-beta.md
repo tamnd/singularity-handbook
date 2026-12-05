@@ -204,9 +204,9 @@ and $\nu(v - (a'' - a)) \le d < \nu(t_1 - a'')$. By the strict triangle inequali
 
 (4) By Proposition 9.40.12, part 3, $p(\lambda_1 - \lambda_2) \in \Gamma$, so $\lambda_1 - \lambda_2 \in \mathbb{Q}\Gamma$. If $\lambda_1 \notin \mathbb{Q}\Gamma$, then $\lambda_2 \notin \mathbb{Q}\Gamma$, and no nonzero integer multiple of $\lambda_k$ lies in $\Gamma$. Parts 1 and 2 give the last claim. $\square$
 
-The case $\operatorname{dist}(v, h(K_0)) = \lambda_1$ is not decided.
+The case $\operatorname{dist}(v, h(K_0)) = \lambda_1$ is not decided. Proposition 9.54.5 decides it: then $t_2$ is an independent complement of $W_v$.
 
-**Remark 9.43.10 (which candidates remain in (D-aa)).** In (D-aa), the candidates that no tool of this section reaches are the $z$ with no independent complement among $t_1$ and $t_2$. If $(p - 1)\lambda_2 \in \Gamma$, the candidates with the independent complement $t_2$ also remain, for example the $W_v$ with $\operatorname{dist}(v, h(K_0)) > \lambda_1$. If $(p - 1)\lambda_1 \in \Gamma$, the candidates with the independent complement $t_1$ remain. Examples are the linear twists $W = t_1 - ct_2 - d$, with $c, d \in h(K_0)$, $c \ne 0$ and $\nu(c) + \lambda_2 < \lambda_1$, which Corollary 9.43.9, part 2, covers. The $W_v$ with $\operatorname{dist}(v, h(K_0)) < \lambda_1$ are dependent with $t_2$ (Corollary 9.43.9, part 3), and no tool reaches them unless $t_1$ is an independent complement, as for the twists. The case $\operatorname{dist}(v, h(K_0)) = \lambda_1$ is not decided.
+**Remark 9.43.10 (which candidates remain in (D-aa)).** In (D-aa), the candidates that no tool of this section reaches are the $z$ with no independent complement among $t_1$ and $t_2$. If $(p - 1)\lambda_2 \in \Gamma$, the candidates with the independent complement $t_2$ also remain, for example the $W_v$ with $\operatorname{dist}(v, h(K_0)) > \lambda_1$. If $(p - 1)\lambda_1 \in \Gamma$, the candidates with the independent complement $t_1$ remain. Examples are the linear twists $W = t_1 - ct_2 - d$, with $c, d \in h(K_0)$, $c \ne 0$ and $\nu(c) + \lambda_2 < \lambda_1$, which Corollary 9.43.9, part 2, covers. The $W_v$ with $\operatorname{dist}(v, h(K_0)) < \lambda_1$ are dependent with $t_2$ (Corollary 9.43.9, part 3), and no tool reaches them unless $t_1$ is an independent complement, as for the twists. The case $\operatorname{dist}(v, h(K_0)) = \lambda_1$ is not decided. Proposition 9.54.5 decides this case, and Proposition 9.54.6 shows that every $W_v$ with $h(N_1(v)) = N_2$ has an independent standard complement.
 
 We check the facts on the twists. Put $v = ct_2 + d \in B_2$, so $W = W_v$. The map $b \mapsto cb + d$ is a bijection of $N_1$ and of $h(K_0)$. So $\operatorname{dist}(v, h(K_0)) = \nu(c) + \lambda_2$ and $\operatorname{dist}(W, N_1) = \operatorname{dist}(ct_2, N_1) = \nu(c) + \lambda_2$. Since $\nu(c) + \lambda_2 < \lambda_1$, the second bullet of Corollary 9.43.9, part 3, gives $\operatorname{dist}(W, h(K_0)) = \nu(c) + \lambda_2 = \operatorname{dist}(W, N_1)$. So (H) holds for $(t_1, W)$. The element $W$ is a t-element over $N_1$ by Lemma 9.32.2, part 1, in $\mathcal{F}_2$, and $N_2 = h(k(x, t_1, W))$, since $t_2 = (t_1 - d - W)/c$. The element $t_1$ is a t-element over $h(K_0)$ by Lemma 9.28.39, part 2. So $(t_1, W)$ is independent, and $t_1$ is an independent complement of $W$.
 
@@ -272,7 +272,7 @@ This statement is not in Lean.
 
 (3) For $W_v$, Lemma 9.42.10, part 3, and the first bullet of Corollary 9.43.9, part 3, show that $t_2$ is an independent complement. That argument does not use (D-aa). A t-coordinate $z$ of $N_2$ over $N_1$ satisfies $N_2 = h(k(x, t_1, z))$ by Lemma 9.32.2, part 3, in $\mathcal{F}_2$. So $t_1$ is a complement, and it is independent by hypothesis. $\square$
 
-Here the test is stronger than in (D-aa). It needs no condition on $p$ or on the values.
+Here the test is stronger than in (D-aa). It needs no condition on $p$ or on the values. Proposition 9.54.6 extends part 3 to $\operatorname{dist}(v, h(K_0)) \ge \lambda_1$ and to every $W_v$ with $h(N_1(v)) = N_2$.
 
 **Proposition 9.43.15 (the shape of a partner in (D-33) at $0$).** Let $z \in N_2$ be a partner, and let $(E_z, N_2, w)$ be a frame.
 
@@ -363,12 +363,12 @@ This statement is not in Lean.
 ### What stays open
 
 1. Whether a step in (D-aa) exists (Proposition 9.40.12, Question 9.43.12).
-2. The question (Q-aa) for the candidates that are dependent with $t_1$ and with $t_2$, and for the candidates with the independent complement $t_k$ in the coset case $(p - 1)\lambda_k \in \Gamma$ (Question 9.43.12, Corollary 9.43.9, Remark 9.43.10).
+2. The question (Q-aa) for the candidates that are dependent with $t_1$ and with $t_2$, and for the candidates with the independent complement $t_k$ in the coset case $(p - 1)\lambda_k \in \Gamma$ (Question 9.43.12, Corollary 9.43.9, Remark 9.43.10). Propositions 9.54.5 and 9.54.6 give an independent standard complement to more of the $W_v$.
 3. The question (Q-33), and whether (D-33) with $s_g = D_{B_2}(g) = D_{N_1}(g) = 0$ occurs (Question 9.43.17).
-4. A gap lemma without the condition (H). It is needed for the dependent candidates, for example the $W_v$ with $\operatorname{dist}(v, h(K_0)) < \lambda_1$ (Corollary 9.43.9, part 3). The case $\operatorname{dist}(v, h(K_0)) = \lambda_1$ is also open. Theorem 9.45.14 gives a gap lemma without (H) at the loss $\Delta = \operatorname{dist}(t_1, B_2) - \operatorname{dist}(t_1, h(K_0))$, and Corollary 9.45.15 bounds the frame supremum over $E_{W_v}$ for these candidates. It does not decide them.
+4. A gap lemma without the condition (H). It is needed for the dependent candidates, for example the $W_v$ with $\operatorname{dist}(v, h(K_0)) < \lambda_1$ (Corollary 9.43.9, part 3). The case $\operatorname{dist}(v, h(K_0)) = \lambda_1$ is also open. Theorem 9.45.14 gives a gap lemma without (H) at the loss $\Delta = \operatorname{dist}(t_1, B_2) - \operatorname{dist}(t_1, h(K_0))$, and Corollary 9.45.15 bounds the frame supremum over $E_{W_v}$ for these candidates. It does not decide them. Theorem 9.54.1 removes the loss at the price of an alternative, Corollary 9.54.3 gives $D_{E_W}(g) = s_g$ and a coset test, and Proposition 9.54.5 decides the case $\lambda_1$.
 5. The termination of peeling with an error inside (Bal), for the standard frames and for every candidate frame (Proposition 9.42.17, Part F).
 6. The boundary $\rho = \chi$ in (Bal): whether $s_g = D_B(g) = \chi$ with $(A_L)$ failing occurs (Remark 9.42.20, Proposition 9.43.18, part 3).
-7. Pairs of $L_{i + 1}$ in which both generators are new (Remark 9.43.19, items 6 and 7). The twisted pairs of Section 9.45 keep one old generator, so they do not touch this item.
+7. Pairs of $L_{i + 1}$ in which both generators are new (Remark 9.43.19, items 6 and 7). The twisted pairs of Section 9.45 keep one old generator, so they do not touch this item. Lemma 9.54.9 states this item in a form that does not depend on a pair.
 
 ### Exercises
 
@@ -385,7 +385,7 @@ This statement is not in Lean.
 
 1. It does not decide (D-aa) or (D-33) at $s_g = 0$. It gives no example of either.
 2. It does not find a partner outside $\{t_1, t_2\}$, and it does not exclude one. It excludes only the partners with an independent standard complement, in (D-33) at $0$ always and in (D-aa) when $(p - 1)\lambda_k \notin \Gamma$.
-3. It does not prove a gap lemma without (H), and it says nothing about the candidates that are dependent with $t_1$ and with $t_2$. Section 9.45 proves a gap lemma without (H) at a loss (Theorem 9.45.14), and it bounds, but does not decide, these candidates (Corollary 9.45.15).
+3. It does not prove a gap lemma without (H), and it says nothing about the candidates that are dependent with $t_1$ and with $t_2$. Section 9.45 proves a gap lemma without (H) at a loss (Theorem 9.45.14), and it bounds, but does not decide, these candidates (Corollary 9.45.15). Theorem 9.54.1 and Corollary 9.54.3 give the gap lemma at the threshold $s_g$ and the frame supremum $s_g$ for these candidates.
 4. It does not prove that peeling with an error ends, and it does not decide the boundary $\rho = \chi$ in (Bal).
 5. It does not show that the widened question can be replaced by an easier statement. Remark 9.43.19 shows only that (LD) is T5-HR for $L_s$ in a lifted form.
 
