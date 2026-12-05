@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.14.11] - 2026-12-05
+
 ### Added
 
 - Volume 9, Chapter 12 (The patching statement): Section 12.22 (Case (R) in every characteristic), third part. Lemma 12.22.30 finds the bad point that the open models keep after the $m = 1$ step, and Lemma 12.22.31 reduces it to a trinomial on $\mathbb{A}^4$. Definition 12.22.32 gives the post-fixes N2, N4, N14 and N17, and Theorem 12.22.33 proves that they finish their models in every characteristic $p \ge 7$, by an integer certificate for 110 charts and a hand argument for the unit. Definition 12.22.34 adds them to $S(p)$, and Theorem 12.22.35 proves that $S'(p)$ is finishing for every prime $p \ge 13$, with an independent replay for $p = 13, 17, 19, 23, 29, 31, 37, 47, 59, 79, 89, 107$. Theorem 12.22.36 states the main result: K1 in the strong form for $(F, x^a y^b)$, $a \ge 1$, $b \ge 8$, for every prime $p \ge 7$. Four new exercises, an appendix on reproducibility, and updated status, scope and introduction.
