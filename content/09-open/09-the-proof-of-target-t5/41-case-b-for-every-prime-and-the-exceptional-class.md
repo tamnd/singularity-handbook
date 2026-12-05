@@ -369,7 +369,7 @@ If (a) holds, or if (b) holds at $\Delta = \Gamma_0$, then also:
 
 3. the middle case of Remark 9.33.35 does not occur: if $Y_0 \in L$, then $Y_0 \in L^p$.
 
-Status: a result of this project from the research notes of round 30, checked by the referee report on them. In case (b) the hypothesis $D(W_0) = 0$ is a hypothesis at each $\Delta$, and no base is known where it has been checked. The case (b) with $D(W_0) > 0$ is open.
+Status: a result of this project from the research notes of round 30, checked by the referee report on them. In case (b) the hypothesis $D(W_0) = 0$ is a hypothesis at each $\Delta$, and it holds at every admissible $\Delta$ for the bases $\varphi(Y)$ with $Y$ a one-class series and $\rho_0 \ne 0$ (Lemma 9.63.1). The case (b) with $D(W_0) > 0$ is open.
 
 This statement is not in Lean.
 
@@ -432,6 +432,7 @@ Applications.
 - The examples E4, E6 and E7 of Example 9.33.38 ($p = 3$) satisfy (H0) and (H2), since $0 \notin R$ and $|R| \ge 4$. So by Corollary 9.41.5, part 1, no $L_\Delta$ has a proper immediate purely inseparable extension. Before this section the theorems of Section 9.33 gave nothing for them. Their Artin-Schreier half, that is the algebraic maximality of $L$, is open: they fail (H1'), and for E6 the weight lemma fails (Example 9.33.4). By Proposition 9.41.14, it follows from the condition of part 2 at every admissible $\Delta$, and it implies that condition at $\Delta = \Gamma_0$.
 - Sequences with (H0) and (H2) and without (SEP) are in the same position. The inseparable half holds by Corollary 9.41.5, part 1. The Artin-Schreier half is open. By Proposition 9.41.14, it follows from the condition of part 2 at every admissible $\Delta$, and it implies that condition at $\Delta = \Gamma_0$.
 - For bases with $0 \in R$ and $|R| \ge 3$ the inseparable half holds by Theorem 9.41.13, case (a), and Proposition 9.41.14 applies. The Artin-Schreier half is open.
+- For the bases $S = \varphi(Y)$ with $Y$ a one-class series and $\rho_0 \ne 0$, case (b) of Theorem 9.41.13 holds at every admissible $\Delta$ (Lemma 9.63.1), so the inseparable half holds. The Artin-Schreier half fails at $\Delta = \Gamma_0$: $S \in \varphi(H) \cap L \setminus \varphi(L)$, so $L$ is not algebraically maximal (Theorem 9.63.2).
 
 **Remark 9.41.15 (the class $0$ alone).** No base with $R = \{0\}$ fails (NR). By Theorem 9.37.16, (NR) holds for every base with $R = \{0\}$ in the Setting of Section 9.33. For these bases Corollary 9.37.17 gives a nonempty regime (A) with explicit members, and $h(B)$ is not algebraically maximal. Part F uses these bases through a tame change of the value group.
 
@@ -484,7 +485,7 @@ A small instance shows the arithmetic. Let $p = 2$, $\Gamma = \mathbb{Z} + \math
 3. The question of Section 9.34. Theorem 9.41.9 shows that the natural Artin-Schreier companions of $W$ do not answer it. Corollary 9.44.5 answers it: the answer is no.
 4. The cell of $F^\flat$ in regime (A). Regime (A) is empty over every base with (H1'), (H2) and (SEP) (Corollary 9.41.5, part 4). So the question concerns the bases with one recurring class, where the members $\mu W + x'$ exist (Theorems 9.39.21 and 9.41.16), the bases with $R = \{0\}$ (Corollary 9.37.17), and the bases with $0 \in R$ and $|R| \ge 2$ or without (H1') or (SEP), where regime (A) is not decided. By Remark 9.39.10, cell 4 needs the algebraic type of $z$ over $U = K_0(Y + z)$. For the known members $\mu W + x'$ this type is not known. Proposition 9.44.12 shows that it is not transcendental. The first test case is still $z = \mu W + x'$ over E2.
 5. The Artin-Schreier half for the bases with $0 \in R$, and for the bases without (H1') or without (SEP), for example E4, E6 and E7. Proposition 9.41.14 reduces it to the condition $\varphi(H_\Delta) \cap L_\Delta = \varphi(L_\Delta)$. For E4, E6 and E7 the removal lemma holds in $Y$-degree at most $4$ (Proposition 9.44.17).
-6. Case (b) of Theorem 9.41.13 with $D(W_0) > 0$, and a base where $D(W_0) = 0$ is checked.
+6. Case (b) of Theorem 9.41.13 with $D(W_0) > 0$. Section 9.63 checks $D(W_0) = 0$ for the bases $\varphi(Y)$ with $Y$ a one-class series and $\rho_0 \ne 0$ (Lemma 9.63.1).
 7. One-class bases whose classes stabilize modulo every $p^j\Gamma_0$, where (D2) fails for some $\gamma$, and elements of $L(W)$ that are not of the form $su^{-\gamma}W + f$.
 8. Bases of irrational breadth with several recurring classes.
 9. FIN at both bases on (O2), statement (b) of Corollary 9.19.6, M on (O2), and Target T5.
@@ -506,7 +507,7 @@ A small instance shows the arithmetic. Let $p = 2$, $\Gamma = \mathbb{Z} + \math
 1. It does not prove that (O2) is empty, and it does not find a field of (O2). Target T5 stays open.
 2. It does not decide (G2) on either side for any member of regime (A), and it does not decide whether $h(B)$ is separably algebraically maximal over a one-class base. Section 9.44 decides both questions (Corollary 9.44.3 and Theorem 9.44.6).
 3. It does not prove the Artin-Schreier half for the bases with $0 \in R$, or for the bases without (H1') or without (SEP), such as E4, E6 and E7.
-4. It does not treat case (b) of Theorem 9.41.13 with $D(W_0) > 0$, and it does not check the hypothesis $D(W_0) = 0$ for any base.
+4. It does not treat case (b) of Theorem 9.41.13 with $D(W_0) > 0$, and it does not check the hypothesis $D(W_0) = 0$ for any base. Section 9.63 checks $D(W_0) = 0$ for the bases $\varphi(Y)$ with $Y$ a one-class series and $\rho_0 \ne 0$ (Lemma 9.63.1).
 5. It does not answer the question of Section 9.34. It does not treat elements of $L(W)$ outside the form $su^{-\gamma}W + f$, or one-class bases whose classes stabilize modulo every $p^j\Gamma_0$.
 6. It does not treat bases of irrational breadth with several recurring classes, and it does not decide the cell of $F^\flat$ in regime (A).
 
@@ -518,7 +519,7 @@ On the base side, the bases with (H1'), (H2) and (SEP) are now complete for ever
 
 - Lemmas 9.41.1, 9.41.2, 9.41.3, 9.41.7 and 9.41.8, Theorems 9.41.4, 9.41.9, 9.41.13 and 9.41.16, Corollary 9.41.5, Examples 9.41.6 and 9.41.10, Propositions 9.41.11 and 9.41.14, and Remarks 9.41.12 and 9.41.15 are results of this project from the research notes of round 30. The referee report on those notes checked them and found no wrong result.
 - The section applies every repair of the report: the field of $w_M$ in Step 2 of Theorem 9.41.4, the use of (H0) in the remark after that proof, the finite set $P_0$ and the bound $b \le 0$ in Lemma 9.41.7, the wording on necessity in the applications of Proposition 9.41.14, the new sentence of Corollary 9.37.17 cited in Theorem 9.41.16, and the wording of Corollary 9.41.5, part 2.
-- Hypothesis (b) of Theorem 9.41.13, $D(W_0) = 0$, stays explicit, as the report asks.
+- Hypothesis (b) of Theorem 9.41.13, $D(W_0) = 0$, stays explicit, as the report asks. Lemma 9.63.1 checks it for the bases $\varphi(Y)$ with $Y$ a one-class series and $\rho_0 \ne 0$.
 - The notes include scripts that recompute the values of Example 9.41.6 and the instances of Example 9.41.10, and the report reran them with exact arithmetic. No proof rests on them.
 - The heuristic remarks of the notes on side 2 of (G2) and on where a cell 4 type could come from are left out. The open questions of the notes appear in What stays open.
 - None of the statements of this section is in Lean. The bound $\nu(Z - c) \le 0$ that Theorem 9.41.16 takes from Corollary 9.37.17 is the first conjunct of the Lean statement `corollary_9_37_17'`.
