@@ -403,7 +403,7 @@ Status: open.
 
 This statement is not in Lean.
 
-A yes removes the inseparable case of Proposition 9.8.22, by Proposition 9.8.23. For the weaker relation "topologically algebraic" the exchange can fail: [Te, Remark 5.2.6] recalls an example of Matignon and Reversat [MR84] of a maximal topgebraically independent set that does not generate, and Kedlaya and Temkin [KT] study related phenomena. Question 9.8.24 is about a different relation, so these examples serve only as a warning. We make no conjecture.
+A yes removes the inseparable case of Proposition 9.8.22, by Proposition 9.8.23. For the weaker relation "topologically algebraic" the exchange can fail: [Te, Remark 5.2.6] recalls an example of Matignon and Reversat [MR84] of a maximal topgebraically independent set that does not generate, and Kedlaya and Temkin [KT] study related phenomena. Question 9.8.24 is about a different relation, so these examples serve only as a warning. We make no conjecture. The questions on $\tau = 2$ in Sections 9.53, 9.61 and 9.67 are questions of exchange for the closure operator $\operatorname{cl}$, not instances of Question 9.8.24.
 
 The field of Theorem 9.71.8 does not test this question. On it, $t_1$ is transcendental over $L_{t_2}$, and (C) fails (Theorem 9.71.9, part 4).
 
