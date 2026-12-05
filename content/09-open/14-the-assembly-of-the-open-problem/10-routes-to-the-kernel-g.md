@@ -172,7 +172,7 @@ Lean: parts 1, 3 and 5 and the first claim of part 4 are `Singularity.T0GroundRo
 1. The ring $A$ is a uniformizing model over $k$ for $Z$ of $\nu$ if and only if $R_0$ is regular, and this holds if and only if $R'$ is flat over $R_0$.
 2. Assume that there are $g \in F'^\times$ and $x \in R'$ with $gD'(A') \subseteq R'$ such that $gD'(x)$ is a unit of $R'$. Then $R'$ is a free $R_0$-module with the basis $1, x, \dots, x^{p-1}$, and $A$ is a uniformizing model over $k$ for $Z$ of $\nu$.
 
-Status: elementary, given [Mat, Theorem 23.7 (i)] and [Mat, Theorem 23.1]. We do not claim the converse of part 2.
+Status: elementary, given [Mat, Theorem 23.7 (i)] and [Mat, Theorem 23.1]. We do not claim the converse of part 2. Proposition 14.12.5 proves the converse of part 2 when $p \le 3$ or $\kappa(\mathfrak{q}') \ne \kappa(\mathfrak{q})$, and Theorem 14.12.8 proves it at the models that contain a fixed element $\beta$ when the step is monogenic.
 
 Lean: this statement is not in Lean.
 
@@ -357,7 +357,7 @@ Lean: this statement is not in Lean.
 
 - It does not prove $\mathrm{G}(p)$ for any prime $p$, and it does not prove either of its two layers.
 - It does not prove $\mathrm{D}^{\mathrm{ins}}_4(p)$, $\mathrm{D}^{\mathrm{Gal}}_4(p)$, $\mathrm{D}^{\mathrm{sep}}_4(p)$, or the reduced forms of Corollary 14.10.20.
-- It does not prove the converse of Proposition 14.10.10, part 2. We do not know that, when $\nu$ has local uniformization over $k$, there is a regular model over $k'$ on which a scaled vector field is nonsingular at the center, or on which the model is flat over its ring of constants.
+- It does not prove the converse of Proposition 14.10.10, part 2. We do not know that, when $\nu$ has local uniformization over $k$, there is a regular model over $k'$ on which a scaled vector field is nonsingular at the center, or on which the model is flat over its ring of constants. For the monogenic steps of Section 14.12 such a model exists (Theorem 14.12.8, part 3). Section 14.12 also proves the converse at one model in some cases (Proposition 14.12.5).
 - It does not show that $\mathrm{D}^{\mathrm{ins}}_4(p)$ is easier than the descent $\mathrm{D}_4$ of Proposition 13.11.9, or that $\mathrm{D}^{\mathrm{Gal}}_4(p)$ is easier than $\mathrm{G}^{\mathrm{ac} \to \mathrm{perf}}_4(p)$.
 - It gives no method to make an $H$-stable model or a $D'$-stable model regular at the center.
 - Lemma 14.10.7 does not apply to an alteration that is not finite at the center, and the section does not treat that case.
