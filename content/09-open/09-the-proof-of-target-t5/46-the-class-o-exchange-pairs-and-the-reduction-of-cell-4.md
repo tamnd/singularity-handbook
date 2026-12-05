@@ -145,7 +145,7 @@ This statement is not in Lean.
 
 The chain of part 3 reads
 $$(\mathrm{SLE}_w) \implies \text{(O) is empty} \iff (\mathrm{WSLE}) \implies \text{the case of algebraic type of T5-R}.$$
-The gap between the last two statements is exactly the possible fields of (O1-bi) with M. We know no such field. We also know no field of cell 4 (Question 9.11.21). On (O1-bi) neither (C) nor Theorem 9.4.6 can give M, because a field of (O) has neither of them by definition, and Theorem 9.10.9 does not apply, because it gives (C). An exchange pair does not exist there either (Proposition 9.46.1, part 3). So a proof of (N2) needs a method that this handbook does not have.
+The gap between the last two statements is exactly the possible fields of (O1-bi) with M. We know no such field. We also know no field of cell 4 (Question 9.11.21). On (O1-bi) neither (C) at the coordinates $x$ nor Theorem 9.4.6 can give M, because a field of (O) has neither of them by definition, and Theorem 9.10.9 does not apply, because it gives (C) at the coordinates $x$. An exchange pair does not exist there either (Proposition 9.46.1, part 3). On the part of (O1-bi) where both derivations are continuous, no finite chain of the tools of Proposition 9.62.6 gives M, except through the dense purely inseparable case of Question 3.45.16 (Theorem 9.62.12). Where a derivation is not continuous, the completion principle with a dense base of transcendence degree $m + 1$ that does not contain $K_0$ (Theorem 9.62.10), and condition (C) for other coordinates (Lemma 9.62.3), are not excluded. So (N2) is not shown to need a new method.
 
 ### Part C. Move towers on the class (O)
 
@@ -253,12 +253,13 @@ The constant $C$ is a Lipschitz constant for $G$ on the set of the elements of v
 
 1. Whether (O2) is empty (Question 9.11.18).
 2. (N1): whether the data of each field of (O) with $\tau(F) = 1$ are bi-closed. Under FIN at $k(x, t_2)$ on (O1), and relative to [KT18, Lemma 2.4], this is (N1'): whether some field of (O1-W, cont) has $F \not\subseteq \operatorname{cl}(t_1)$.
-3. (N2): whether M holds on (O1-bi). No tool of this handbook can give M there (the remark after Theorem 9.46.5).
+3. (N2): whether M holds on (O1-bi). It splits into (N2-disc), on the part (O1-bi, disc) where $\partial_1$ or $\partial_2$ is not continuous, and (N2-cont), on the rest (Theorem 9.62.12). On (O1-bi, cont) the tools listed in Proposition 9.62.6 give M only through Question 3.45.16. On (O1-bi, disc), and for $m = 2$, M follows from (D3) (Theorem 9.62.10). Under FIN at both bases, relative to [KT18, Lemma 2.4], (O1-bi, disc) is empty (Corollary 9.15.18, part 3).
 4. Whether a field of (O) with bi-closed data exists.
 5. On cell 4 with $\tau(F) = 2$: whether M($F$), or equivalently a datum of Theorem 9.4.6, gives an exchange pair. More generally, whether (WSLE) implies (SLE$_w$).
 6. The cell of the members of Theorem 9.44.6: cell 3 or cell 4.
 7. (GOOD') on (O2), and a passage from a good marked state of kind (α), (β) or (γ) to M($F$) with no exchange pair.
 8. Block (b), the distance condition $\operatorname{dist}(\eta, V_0^{ac}) < \infty$, on (O1).
+9. (D3): for $m = 2$, whether each field of (O1-bi, disc) has a dense subfield of transcendence degree 3 that separably generates it (Section 9.62).
 
 ### Exercises
 
