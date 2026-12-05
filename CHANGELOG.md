@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.14.8] - 2026-12-05
+
 ### Added
 
 - Volume 9, Chapter 9 (The proof of Target T5): Section 9.68 (Attainment decides the partner). Theorem 9.68.1 shows that at a negative frame supremum a t-coordinate in the class forces every polynomial maximizer to have values in $p\Gamma$ at every index of its dominant set above $1$. Corollary 9.68.2 turns this into a criterion for a t-coordinate, Corollary 9.68.3 decides the open cell of (Dom) of Question 9.52.20 negatively, Corollary 9.68.4 shows that attainment decides the partner in every cell of Proposition 9.52.19, and Corollary 9.68.5 gives a necessary condition for a nonstandard partner in (D-aa). Proposition 9.68.6 decides attainment for representatives of degree at most $p$, with Remark 9.68.7, Corollary 9.68.8, Remark 9.68.9 on Question 9.56.16 and Corollary 9.68.10 on Question 9.52.23. Lemma 9.68.11 and Theorem 9.68.12 show that an unattained obstruction in one standard frame gives a gap when the class meets $V_1$ and $V_2$, Theorem 9.68.13 gives attainment in both standard frames for such balanced steps, and Proposition 9.68.14 reduces a failure of attainment in $\mathcal{F}_2$ to the no gap configuration of Theorem 9.56.11. Remarks 9.68.15 and 9.68.16 give a description of the cells and a heuristic. Status notes in Sections 9.28, 9.38, 9.42, 9.52 and 9.56 point to the new results. Nothing is in Lean.
