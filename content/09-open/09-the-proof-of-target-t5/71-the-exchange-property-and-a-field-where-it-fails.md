@@ -512,6 +512,8 @@ This statement is not in Lean.
 1. M for $F_{ex}$, that is, whether $F_{ex}$ lies in (O), equivalently in (O1-K) (Corollary 9.71.11). The field lies in cell 4 (Corollary 9.79.3). The routes of Remark 9.71.17 that are left are:
    - the oblique step at $x_1$ where Theorem 9.79.20 does not apply, and other transverse bases (Remark 9.79.28);
    - the Frobenius ladder and Question 3.45.16.
+
+   Section 9.84 shows that $F_{ex}$ has a full good ring of corank 2, that M($F_{ex}$) for padded choices reduces to a smaller $m$, and that a flag gives M($F_{ex}$).
 2. (EX-O). Under (TERM) on the fields of (O) with $\tau = 1$, it is equivalent to the statement that (O) has no field with $\tau = 1$ (Corollary 9.71.12). (TERM) on all data of T5-R is false (Corollary 9.79.5).
 3. (EX-cont), that is, (N1') (Proposition 9.71.2, part 1).
 4. Whether exchange can fail at a henselian good pair of a field of (O1-bi) with $\partial_1$ continuous.

@@ -133,6 +133,8 @@ Status: result of this project, not in a journal. No outside referee has read th
 
 Part 3 is the analog of Proposition 11.8.3 and Theorem 11.8.7 for each corank. It moves the property M and not a good ring. The case D steps stay open for $s \ge 2$. For $s = 1$ Theorem 11.29.6 gives a good ring above each unobstructed step of case D, and Corollary 11.27.4 gives M above each step over the fields of Corollary 6.10.17, given the claims that it names. The charts of Lemmas 11.29.4 and 11.29.5 work for each corank with the same proofs. They give a good ring of corank $s$ above the step, but by Proposition 11.31.5 such a ring gives M only with M of a rational field $k(x, t)$ with $s$ elements $t$.
 
+The same Steps 1 to 6, with Lemma 3.45.17 and Lemma 6.16.1 in the place of the finite step, show that M goes up along value-transcendental adjunctions in each corank (Theorem 9.84.1).
+
 ### Tame extensions that are not Galois
 
 **Proposition 11.31.8 (tame extensions, up to a descent).** Let $(E, \nu) \in \mathcal{C}(n, k)$ with $m \ge 1$ and M($E$), and let $F/E$ be finite, with an extension of $\nu$, such that $[F^h : E^h]$ is prime to $p$. Then there is a field $G$ with $E \subseteq G \subseteq F^h$ and these properties: $G/E$ is a tower of steps of type (c) of Corollary 3.50.15, M($G$) holds, $G^h = F^h$, and M($FG$) holds for the compositum $FG \subseteq F^h$, which is finite over $F$. So M($F$) holds if Question 3.59.15 has a positive answer for $F \subseteq FG \subseteq F^h$, and in particular if $G \subseteq F$.

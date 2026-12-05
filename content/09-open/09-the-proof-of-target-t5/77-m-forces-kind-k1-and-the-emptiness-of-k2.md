@@ -89,6 +89,8 @@ Step 6 (the data with the given $x$). Definition 9.1.1 uses $x$ only through the
 
 The theorem sharpens Theorem 11.31.12, part 2. In that theorem the hypothesis T5-M($m$) is used only for the direction (c) $\Rightarrow$ (a). The proofs of (a) $\Rightarrow$ (b) $\Rightarrow$ (c) cite only Lemma 11.31.3 and Proposition 11.31.5. So (a) $\Rightarrow$ (c) holds with no hypothesis. What is new in Theorem 9.77.2 is this observation, together with the change of Steps 2 to 4. That change moves the parameters so that $k(x'') = K_0$, so the T5 field contains the given value basis $x$. It is the move $x''_i = x^{\beta_i}$ of Lemma 11.31.2, with units added. Remark 9.74.7, item 4, quoted Theorem 11.31.12, part 2, as it is stated, with T5-M($m$) and with an unknown value basis $x'$. The theorem removes both.
 
+At $F_{ex}$ both conclusions hold for the value basis $x$ of Setting 9.71.6 without assuming M (Proposition 9.84.9), so the theorem gives no obstruction there.
+
 **Corollary 9.77.3 (M fails off kind (K1)).** Let $(F, x)$ be in Setting G, and let it not be of kind (K1). Then M($F$) fails. In particular M fails on each pair of $(\mathrm O)_G$ of kind (K2), (K3), (K4a) or (K4b). Moreover:
 
 1. Let $(F, x)$ have kind (K2), with a normal form $(s, \eta)$. Then M($F$) fails and M($F(\eta)$) holds. So Question 3.59.15 has the answer no for $F \subseteq F(\eta)$, and Question 9.74.6 has the answer no for $(F, x)$. So Question 9.74.6 has the answer no at each instance. An instance exists if and only if kind (K2) is not empty, and that is Question 9.77.12, which is open.
