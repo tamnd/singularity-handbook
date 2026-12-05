@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Chapter 9 (The proof of Target T5): Section 9.38 (The residual configurations of the dominant index question). Proposition 9.38.2 shows that a class over a standard base and the class of the same element over $N_2$ have the same values. Proposition 9.38.3 splits the failure of (Sm) into the cases $(\alpha)$ and $(\beta)$, and Proposition 9.38.5 shows that $(\alpha)$ gives (Alt3) with the coordinate of the frame as the partner. So the configurations (M) and (D) of Section 9.36 reduce to $(M\beta)$ and $(D\beta\beta)$ (Propositions 9.38.7 and 9.38.10), and in $(M\beta)$ neither $t_1$ nor $t_2$ is a partner under a parity condition (Proposition 9.38.8 and Corollary 9.38.9). Theorem 9.38.14 and Corollary 9.38.15 show that $(A_L)$ can fail only on the boundary $\rho = \chi = w_{p + p^s}(F)$, and Example 9.38.16 removes such a failure by one peeling step with an error. Theorem 9.38.18 gives the tables of regions for $\delta$ infinite, $\chi \ge 0$ and $\delta$ attained in every degree, Proposition 9.38.19 decides the Frobenius dominant region when the supremum is attained by some $F_b$, and Remark 9.38.20 lists what the Lean generator step still needs. Part 2 of Lemma 9.38.1 is in Lean; no other statement is.
+
 ## [0.13.19] - 2026-12-05
 
 ### Added
