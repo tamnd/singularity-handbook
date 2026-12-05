@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Chapter 12 (The proof of Target T8): Section 12.16 (Weak principalization in dimension four): product pairs and case (R). Lemma 12.16.39 and Theorem 12.16.40 give $\mathrm{Princ}_4^{\rm bl}$, and so K1, for pairs pulled back from a regular 3-fold up to a relative snc divisor, when the singular locus of one divisor lies in the other, by the isomorphism clause of [CJS20, Theorem 0.3]. Proposition 12.16.41 and Theorem 12.16.42 add the zero section of a line bundle with multiplicity 1. Corollary 12.16.43 settles K1 for the test case with $g_0$ in two variables and the singular surface in a hyperplane, for all exponents, and Example 12.16.44 does this for $g_0 = (w^2 - y^3)^2 + w^5$ and shows that some of these pairs are in Core S. Proposition 12.16.45 shows that case (R) has no product structure, even étale locally, and Proposition 12.16.46 reduces it, for all exponents, to one embedded resolution with a boundary. The status, the open core and the references are updated. K1, the strong form for $b < b_0(g_0)$ and case (R) stay open (#736)
+
 ## [0.13.18] - 2026-12-05
 
 ### Added
