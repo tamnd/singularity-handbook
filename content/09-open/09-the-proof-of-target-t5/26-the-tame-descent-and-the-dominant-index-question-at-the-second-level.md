@@ -525,7 +525,7 @@ The section reduces the second level tame descent to the type of one coordinate,
 - (P1) and (P2) of Proposition 9.26.26 in the cell $\lambda_1 = \infty$, where (P1) holds (Theorem 9.28.10). In general both fail (Theorem 9.28.19), and Question 9.6.11 has a negative answer (Corollary 9.28.25).
 - The case $\mu^* = 0$, the place of (O3).
 - The attainment of $\mu^*$ when $\mu^* < 0$. Attainment fails in general (Theorem 9.32.21 (a), Corollary 9.32.22): there is a defect step over $N_2$ of neither kind with $\mu^* = 1 - \sqrt2 < 0$ not attained. The question is whether such a step is still decided by another pair, as it is there (the partner $t_2$).
-- The hypothesis (H2) of Corollary 9.6.17 without (AM$^*$). By Proposition 9.26.21 it is a statement over $N_1$ about the single element $\theta^*$.
+- The hypothesis (H2) of Corollary 9.6.17 without (AM$^*$). By Proposition 9.26.21 it is a statement over $N_1$ about the single element $\theta^*$. Without (AM$^*$) it fails in general: it fails in the data of Theorem 9.28.23 (Theorem 9.47.7). What stays open is for which steps it holds.
 - Whether (AM$^*$) holds for $N_1$ for some $t_1$ with $\lambda_1 < \infty$ (the negation of (NAM) of Question 9.7.4), and whether (AM$^*$) for $N_1$ passes to $N_1(y)$.
 - The tame descent statement of Remark 9.26.16 in general, and which steps of the chain of Proposition 9.6.7 satisfy the hypotheses of Lemma 9.26.15.
 - All forms of these results over the fields $L_i$ of the chain. They need Proposition 9.6.10 over $L_i$, which is not written.
@@ -547,7 +547,7 @@ Section 9.28 gives a counterexample to Question 9.6.11 (Theorem 9.28.23 and Coro
 - It does not prove T5-HR in any new cell.
 - It does not answer Question 9.6.11. It answers the first half for steps with $\mu^* > 0$, for steps with a representative of degree less than $p$, and, under (P), for steps where $\mu^* < 0$ is attained. Section 9.28 answers the question in the negative.
 - It does not prove (P1), (P2), the case $\mu^* = 0$ or the attainment of $\mu^*$. The attainment of $\mu^*$ fails in general by Corollary 9.32.22.
-- It does not prove (H2) of Corollary 9.6.17 without (AM$^*$), and it does not decide whether (AM$^*$) holds for $N_1$ for some $t_1$.
+- It does not prove (H2) of Corollary 9.6.17 without (AM$^*$), and it does not decide whether (AM$^*$) holds for $N_1$ for some $t_1$. Without (AM$^*$), (H2) fails in the data of Theorem 9.28.23 (Theorem 9.47.7).
 - It does not prove the tame descent statement of Remark 9.26.16 in general. It proves it only when a t-coordinate over a base $B(y)$ with $B \subseteq L$ is given.
 - It proves nothing over the fields $L_i$ of the chain beyond Lemma 9.26.15, and it does not treat the purely inseparable part $L/L_s$ of Lemma 9.6.6.
 - It does not prove M for any new field.
