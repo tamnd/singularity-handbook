@@ -260,7 +260,7 @@ Lemma 4.3.9 holds word for word, because its proof is the Taylor formula and the
 
 Then $\operatorname{dist}(T, N_1^{1/q}) = \mu'/p$, and this supremum is not attained. If $\mu' < 0$, the supremum $\mu'$ is not attained.
 
-Status: a result of this project; the proof in this section has not had an outside reading. The hypotheses (H1) and (H2) are not proved. They are open (Question 9.6.18).
+Status: a result of this project; the proof in this section has not had an outside reading. The corollary is correct as a conditional statement. The hypothesis (H1) holds unless the step is of the first kind (Corollary 9.26.20). The hypothesis (H2) fails in general: it fails in the data of Theorem 9.28.23 (Theorem 9.47.7), and Proposition 9.47.8 gives a sufficient condition for its failure.
 
 This statement is not in Lean.
 
@@ -271,12 +271,12 @@ By Lemma 3.58.5, part 2, and Lemma 9.6.12, part 1, hypothesis (H2) is the same o
 **Question 9.6.18 (the obstructions).** In Definition 9.6.16, with $r$ good:
 
 - (O0) Does (H1), $\mu' \le 0$, hold?
-- (O1) Does (H2) hold? The proof of Corollary 9.6.17 needs less: $\operatorname{dist}(T^p, N_1^{1/q}) = p\operatorname{dist}(T, N_1^{1/q})$, with neither supremum attained. By Lemma 9.6.3, part 1, this is $\operatorname{dist}(T, N_1^{1/pq}) = \operatorname{dist}(T, N_1^{1/q})$ with no supremum attained. The transcendental type implies this, and we do not know whether the converse holds.
+- (O1) Does (H2) hold? The proof of Corollary 9.6.17 needs less: $\operatorname{dist}(T^p, N_1^{1/q}) = p\operatorname{dist}(T, N_1^{1/q})$, with neither supremum attained. By Lemma 9.6.3, part 1, this is $\operatorname{dist}(T, N_1^{1/pq}) = \operatorname{dist}(T, N_1^{1/q})$ with no supremum attained. The transcendental type implies this. Theorem 9.47.7 shows that in the data of Theorem 9.28.23 this weaker condition and (H2) both fail.
 - (O2) Case 1 of the proof of Theorem 4.4.4 ($\mu' < 0$) splits $c_r$ into components $c^a \in y^aK^h[S]$ and uses that the values of the terms $(c^a)^{[l]}(t)^p$ lie in the classes $e_a + p\Gamma$, which are pairwise distinct and differ from $p\Gamma$. At the second level, $c_r$ has components in the directions $\sigma^jy^b$. The $p$-th powers of the terms in the directions $\sigma^j$ can have values in $p\Gamma$ or in the class of an $x$-component, so the class argument gives no contradiction. Is there a form of Theorem 4.4.2 with the approximate grading of Proposition 9.6.13?
 - (O3) Case 2 of the proof of Theorem 4.4.4 ($\mu' = 0$) needs the exact bound $\lambda_{f^0(t)} \ge 0$. The approximate grading gives only $\lambda_{f^0(t)} \ge -(q - 1)\kappa$. There is no margin, and Remark 9.6.15 gives nothing. How can Case 2 be done at the second level?
 - (O4) Corollary 4.3.11, part 5, goes through the map $R$ of Lemma 4.2.20, which reads Hahn supports modulo $p\Gamma_E$. At the second level it has the problem of (O2). Corollary 9.6.17 avoids $R$, but only under (H1) and (H2). Is there a second level form of Corollary 4.3.11, part 5?
 
-Status: open.
+Status: decided in part. (O0) is resolved by Corollary 9.26.20. (O1) has a negative answer (Theorem 9.47.7). The conclusion that (O2) to (O4) aim at, a representative over $N_1$ in the coordinate $t_2$ that is constant or has $M = \{1\}$, is false in general (Corollary 9.28.25 and Corollary 9.47.9). The obstructions (O2) to (O4) are questions about methods, and we do not call them false. What remains of the descent from $N_1^{1/q}$ to $N_1$ is Question 9.47.11.
 
 This statement is not in Lean.
 
@@ -311,7 +311,7 @@ Three remarks place this example. First, the step is purely inseparable, so it l
 | dominant index theorem, Theorem 4.4.4 | open | Question 9.6.11 |
 | exact grading, Lemma 4.3.5 | fails; approximate form with loss $(q - 1)\kappa$ | Lemma 9.6.12, Proposition 9.6.13 |
 | Corollary 4.3.12 | holds under (H1) and (H2) | Corollary 9.6.17 |
-| Corollary 4.3.11, parts 4 and 5; Theorem 4.4.4, Cases 1 and 2 | open | Question 9.6.18 |
+| Corollary 4.3.11, parts 4 and 5; Theorem 4.4.4, Cases 1 and 2 | part 4 holds unless the step is of the first kind; part 5 and the conclusion of Theorem 4.4.4 fail in general | Question 9.6.18, Corollary 9.26.20, Corollary 9.28.25, Section 9.47 |
 | induction, Proposition 4.5.12; tame descent, Proposition 4.6.2 | open | Remark 9.6.8, Question 9.6.11 |
 
 ### Exercises
@@ -326,7 +326,7 @@ Three remarks place this example. First, the step is purely inseparable, so it l
 ### What this section does not prove
 
 - It does not prove T5-HR in any cell. It proves T5-HR only for the two kinds of defect steps over $N_2$ of Proposition 9.6.10, and it recalls the subfamily of Section 3.60 (Example 9.6.19).
-- It does not prove the dominant index theorem at the second level (Question 9.6.11; Section 9.28 shows that it fails in this form), the hypotheses (H1) and (H2) of Corollary 9.6.17, or any of the obstructions (O0) to (O4) (Question 9.6.18).
+- It does not prove the dominant index theorem at the second level (Question 9.6.11; Section 9.28 shows that it fails in this form), the hypotheses (H1) and (H2) of Corollary 9.6.17, or any of the obstructions (O0) to (O4) (Question 9.6.18). Corollary 9.26.20 resolves (O0), and Section 9.47 shows that (H2) and (O1) fail in general and that the conclusion that (O2) to (O4) aim at is false.
 - It does not prove the tame descent at the second level, and it does not treat the purely inseparable part $L/L_s$ beyond Section 3.60.
 - It does not prove that $N_1$ is algebraically maximal or that it is not. Proposition 4.4.5 gives one $t_1$ for which it is not.
 - It does not prove M for the fields between $F$ and $L$, and it does not prove M($F$) in cell 4 (Lemma 9.6.5 and the text after it).
@@ -335,9 +335,9 @@ Three remarks place this example. First, the step is purely inseparable, so it l
 ### Status
 
 - Lemmas 9.6.1, 9.6.3, 9.6.4, 9.6.6, 9.6.9 and 9.6.12 are elementary, and we do not claim that they are new.
-- Lemma 9.6.5, Propositions 9.6.7, 9.6.10 and 9.6.13 and Corollary 9.6.17 are results of this project. Their proofs in this section have not had an outside reading. Proposition 9.6.10, part 1, has the cited input of Theorem 4.1.2. Corollary 9.6.17 is conditional on (H1) and (H2).
+- Lemma 9.6.5, Propositions 9.6.7, 9.6.10 and 9.6.13 and Corollary 9.6.17 are results of this project. Their proofs in this section have not had an outside reading. Proposition 9.6.10, part 1, has the cited input of Theorem 4.1.2. Corollary 9.6.17 is conditional on (H1) and (H2). (H1) holds unless the step is of the first kind (Corollary 9.26.20), and (H2) fails in general (Theorem 9.47.7).
 - Remark 9.6.15 is a principle, not a theorem. Its use in Corollary 4.3.11, parts 3 to 5, was not checked step by step.
-- Question 9.6.11 has a negative answer (Section 9.28, Theorem 9.28.23 and Corollary 9.28.25). Its widened form (Definition 9.28.26) and Question 9.6.18 are open.
+- Question 9.6.11 has a negative answer (Section 9.28, Theorem 9.28.23 and Corollary 9.28.25). Its widened form (Definition 9.28.26) is open. Question 9.6.18 is decided in part: (O0) is resolved by Corollary 9.26.20, (O1) has a negative answer (Theorem 9.47.7), and the conclusion that (O2) to (O4) aim at is false (Corollary 9.28.25 and Corollary 9.47.9). What remains of the descent is Question 9.47.11, which is open.
 - Example 9.6.19 restates results of Section 3.60.
 - None of these statements is in Lean.
 - No outside expert has read this section.
