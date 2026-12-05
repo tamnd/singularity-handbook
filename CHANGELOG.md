@@ -4,6 +4,16 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Chapter 14 (The assembly of the open problem): Section 14.15 (The descent inside the henselization), on statement 2 of Remark 14.14.16. Lemma 14.15.2 builds affine models adapted to a finite extension $F'$ of $F$ inside $h(F)$, for which the local ring of the integral closure at the center of $\nu'$ is flat over the local ring of $A$, with the same residue field and the same regularity. Proposition 14.15.3 proves the ascent of local uniformization from $F$ to $F'$, and Corollary 14.15.4 passes statement 2 to smaller extensions. Proposition 14.15.5 shows that statement 2 is the descent local uniformization of Temkin for $F'/F$. Theorem 14.15.6 descends an ideal of the integral closure with a regular blow-up that meets no other prime over the center, and Corollary 14.15.9 reduces statement 2 to the open isolation statement Iso($F'/F$) of Definition 14.15.8. Example 14.15.10 shows that a regular blow-up upstairs through two primes over the center can have a singular trace downstairs. Remark 14.15.12 reports the literature: [KK05, Lemma 5.1], [KK09, Corollary 1.3, Proposition 3.5 and Lemma 3.7] and [KN13, Theorems 1.8 and 1.9] are ascent results, [Tem13, Section 1.4 and Remark 4.1.3] treat the descent form as a stronger statement, and statement 2 was not found. Statement 2 and Iso($F'/F$) stay open.
+
+### Changed
+
+- Volume 9, Section 14.14: a referee pass. The paragraph after Question 14.14.15 no longer says that Theorem 5.1.1 treats fields with $h(F) = h(B(V))$. It says that the proof finds $w \in F$ with $F \subseteq k(x, w)^h$ (Lemma 5.18.1), through Proposition 5.4.12 and Theorem 5.5.3 for a finite distance and step B3 of Section 5.18 for an infinite one. Remark 14.14.20 gives the steps of the proof of Theorem 5.1.1 in their order: the chain of Proposition 5.4.10, the tame descent of Proposition 5.4.12, and then Theorem 5.5.3. The note on [EP, Theorem 3.2.15] says that it is the Conjugation Theorem for normal extensions, checked through sources that quote it.
+- Volume 9, Section 14.14: Remark 14.14.16, the list of what the section does not prove and the notes point to Section 14.15. The chapter introduction lists Section 14.15.
+- Volume 9, Section 14.8: the ledger gets the rows HD and (Iso), and the paragraph on the rows that split K3 and G names them.
+
 ## [0.14.9] - 2026-12-05
 
 ### Added
