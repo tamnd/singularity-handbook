@@ -11,6 +11,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 ### Changed
 
 - Volume 9, Sections 9.33 and 9.37: the status of Corollary 9.33.53 and of Remark 9.33.55, the last paragraph of Remark 9.33.56, Step 0 of the proof of Theorem 9.33.51, the lists of what stays open and of what Section 9.33 does not prove, and the status of Section 9.33 now point to Corollary 9.39.8, which proves Part G for every prime $p$. The status of Corollary 9.37.9 and item 8 of what stays open in Section 9.37 now say that Corollary 9.39.8 removes the condition $\tau = 2$.
+- Volume 9, Section 7.4 (Rational complete fields and the step by a $p$-th root): the Lean lines of Theorem 7.4.37, Lemma 7.4.39 and Theorem 7.4.41 and the status of box K2. Lean now proves Lemma 7.4.39, parts 1 and 2, and Theorem 7.4.41, part 1, in the Kummer case with no named hypothesis (tamnd/singularity-lean#1050).
 
 ## [0.13.20] - 2026-12-05
 
