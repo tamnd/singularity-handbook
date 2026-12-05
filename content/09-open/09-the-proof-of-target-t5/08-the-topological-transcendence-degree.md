@@ -352,6 +352,8 @@ This statement is not in Lean.
 
 If $F$ is algebraic over $L_u$, then $L_u(F) = L_u(t_1, t_2)$ is finite over $L_u$, so it is complete. It lies in $\hat F$, because $u \in \hat F$, and it contains $F$, so $L_u(F) = \hat F$. Lemma 9.8.18 gives $[\hat F : \hat F^p] = [L_u : L_u^p] \le p^{m+1}$. If (C) holds at $V$, then $\overline{K_0(V)} = \hat F$, and the same count applies to $L_V = \hat F$. $\square$
 
+Theorem 9.85.3 is the same argument for a subfield $K$ of $\hat F$ and finitely many further elements.
+
 **Proposition 9.8.21 (the separability test).** Let $u \in \hat F$, and let $F$ be algebraic over $L_u$. Then:
 
 1. $[L_u : L_u^p] = p^m$ if $u \in L_u^p(x)$, and $[L_u : L_u^p] = p^{m+1}$ otherwise;
