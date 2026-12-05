@@ -503,11 +503,11 @@ This statement is not in Lean. The Lean proposition it describes is open.
 
 ### What stays open
 
-1. The configurations $(M\beta)$ and $(D\beta\beta)$ of Definition 9.38.4. They are the only obstructions left at degree at most $p$ in Setting H with independence. They need a partner outside $\{t_1, t_2\}$ or a counterexample to the widened question. The separated part of $(M\beta)$ is empty, and the separated part of $(D\beta\beta)$ lies inside the case of two ramified classes of Remark 9.28.48 (Remark 9.38.11).
-2. The termination of peeling in the region (Dom), and the case of a supremum $D_B$ that is not attained (the list after Proposition 9.38.19).
-3. The last region of the table (III) of Theorem 9.38.18, with $D_B = 0$.
-4. The boundary $\rho = \chi$ of the region (b) of Theorem 9.36.13, where $(A_L)$ can fail (Corollary 9.38.15, part 2).
-5. The attained obstruction (A4) of Theorem 9.38.18 above degree $p$ with $\chi < 0$: whether $D_B = \chi$.
+1. The configurations $(M\beta)$ and $(D\beta\beta)$ of Definition 9.38.4. They are the only obstructions left at degree at most $p$ in Setting H with independence. They need a partner outside $\{t_1, t_2\}$ or a counterexample to the widened question. The separated part of $(M\beta)$ is empty, and the separated part of $(D\beta\beta)$ lies inside the case of two ramified classes of Remark 9.28.48 (Remark 9.38.11). Section 9.40 settles $(M\beta)$: it is empty for every $p$ (Theorem 9.40.9). It reduces $(D\beta\beta)$, in the case where both standard partners fail, to (D-aa) and to (D-33) with $s_g = 0$ (Corollary 9.40.14), and the case of two ramified classes to the balanced case (Proposition 9.40.15).
+2. The termination of peeling in the region (Dom), and the case of a supremum $D_B$ that is not attained (the list after Proposition 9.38.19). For a defect step without a standard partner this matters only in the balanced case (Proposition 9.40.16).
+3. The last region of the table (III) of Theorem 9.38.18, with $D_B = 0$. At the level of a defect step, Section 9.40 reduces it to the case $s_g = D_B = 0$ (Proposition 9.40.18, part 1).
+4. The boundary $\rho = \chi$ of the region (b) of Theorem 9.36.13, where $(A_L)$ can fail (Corollary 9.38.15, part 2). At the level of a defect step, Section 9.40 reduces it to the balanced case with $s_g = D_B \ge \chi$ (Proposition 9.40.18, part 2).
+5. The attained obstruction (A4) of Theorem 9.38.18 above degree $p$ with $\chi < 0$: whether $D_B = \chi$. Section 9.40 settles it: $D_B = \chi$, and the class contains no t-coordinate, in every degree and for every $\lambda$ (Theorem 9.40.8).
 6. The hypotheses of Remark 9.38.20: Setting H with the embedding into $H$, and the independence with the condition (H).
 
 ### Exercises
