@@ -15,12 +15,12 @@ The main tool is a simple bound. If a subfield $E$ of $F$ is dense in $F$, then 
 We prove five main facts.
 
 1. On a field of full $p$-degree, condition (C) fails for every choice of coordinates, and not only for the fixed coordinates $x$ (Lemma 9.62.3).
-2. On a field of (O) of full $p$-degree, no finite chain of the tools of this handbook that we list gives M, except through the dense purely inseparable case of Question 3.45.16 (Proposition 9.62.6). The proof uses the class $\mathcal H(F)$ of subfields $E$ with $F \subseteq E^h$.
+2. On a field of (O) of full $p$-degree, no finite chain of the tools of this handbook that we list gives M (Proposition 9.62.6). This stays true when a positive answer to Question 3.45.16 is added as a tool, because no field of $\mathcal H(F)$ is the top of a dense purely inseparable step (Section 9.72). The proof uses the class $\mathcal H(F)$ of subfields $E$ with $F \subseteq E^h$.
 3. Where a derivation is not continuous, two routes of the handbook stay open. The completion principle gives M from a dense subfield of transcendence degree $m + 1$ that separably generates $F$; for $m = 2$ this needs no more input (Theorem 9.62.10). Question 3.45.16 gives M from a dense subfield of index $p$ (Proposition 9.62.11).
 4. So (N2) splits into (N2-cont) and (N2-disc) (Theorem 9.62.12). Under FIN at both bases, relative to [KT18, Lemma 2.4], the part (N2-disc) is empty.
 5. On the bi-closed Krasner limit field of Section 9.58, built with small enough multipliers, the derivation $\partial/\partial x_1$ over $k(x_2, \dots, x_m, t_1, t_2)$ is not continuous (Proposition 9.62.13). So the first obstruction to the density of this subfield goes away. For $m = 2$ its density would give M for the field.
 
-These facts correct the remark after Theorem 9.46.5. Its argument excludes (C) at the coordinates $x$, Theorem 9.4.6, Theorem 9.10.9 at the coordinates $x$, and exchange pairs. It excludes nothing else. On the part of (O1-bi) where a derivation is not continuous, the routes of fact 3 and condition (C) for other coordinates are not excluded. On the other part, the claim of the remark holds for the listed tools, modulo Question 3.45.16, but its proof needs Lemma 9.62.3 and Proposition 9.62.6. We correct the remark and item 3 of What stays open of Section 9.46 in place.
+These facts correct the remark after Theorem 9.46.5. Its argument excludes (C) at the coordinates $x$, Theorem 9.4.6, Theorem 9.10.9 at the coordinates $x$, and exchange pairs. It excludes nothing else. On the part of (O1-bi) where a derivation is not continuous, the routes of fact 3 and condition (C) for other coordinates are not excluded. On the other part, the claim of the remark holds for the listed tools, also with a positive answer to Question 3.45.16 as an extra tool (Section 9.72), but its proof needs Lemma 9.62.3 and Proposition 9.62.6. We correct the remark and item 3 of What stays open of Section 9.46 in place.
 
 The section has five parts. Part A bounds the $p$-degree of a completion. Part B studies the subfields of $F$ through which M can come. Part C collects the structure of a field of (O1-bi). Part D splits (N2). Part E tests the route of dimension three on the field of Section 9.58.
 
@@ -86,6 +86,8 @@ Status: a remark of this project from the n2 research notes, checked by the refe
 $$t_2^{p^n} \in \hat F^{p^{n+1}}(x^{p^n}, t_1^{p^n}).$$
 The field on the right is finite over the complete field $\hat F^{p^{n+1}}$, so it is closed. The field $F^{p^{n+1}} = k(x^{p^{n+1}}, t_1^{p^{n+1}}, t_2^{p^{n+1}})$ is dense in $\hat F^{p^{n+1}}$, so the field on the right is the closure of $F^{p^{n+1}}(x^{p^n}, t_1^{p^n})$, which lies in $P_{2, n+1}$. So $t_2^{p^n}$ lies in the closure of $P_{2, n+1}$. Hence $P_{2, n} = P_{2, n+1}(t_2^{p^n})$ lies in the closure of $P_{2, n+1}$, and so does $F$. Each $t_2^{p^n}$ is transcendental over $K_0(t_1)$, so $\operatorname{trdeg}_kP_{2, n} = m + 2$. $\square$
 
+Part 1, from right to left, is a case of the proof of Proposition 9.72.2, part 2.
+
 So the dense fields of part 2 do not have a smaller transcendence degree. Lemma 9.62.1 asks for a dense subfield of transcendence degree at most $m + 1$, and the fields $P_{2, n}$ do not give one.
 
 The next lemma extends Lemma 9.11.11, part 3, from the coordinates $x$ to all coordinates.
@@ -116,6 +118,8 @@ Status: a result of this project from the n2 research notes, checked by the refe
 (2) $F$ is finitely generated and algebraic over $E'$, so it is finite and separable over $E'$. We have $E'^h \subseteq \hat E' = \hat F$ (Theorem 4.2.11, part 3), and $E'$ is dense in $E'^h$, so $\hat F$ is also the completion of $E'^h$. Each element of $F$ is separable algebraic over $E'^h$ and lies in the completion of $E'^h$. By Fact A of Section 9.16, it lies in $E'^h$.
 
 (3) A separably generated extension of transcendence degree $0$ is finite and separable, so $F$ is not separably generated over $E'$. The extension $F/E'_s$ is finite and purely inseparable, so it is a tower of steps of degree $p$ of the stated form. Each field $E''$ of the tower contains $E'$, so it is dense in $F$. $\square$
+
+Case 3 never occurs at full $p$-degree (Proposition 9.72.3).
 
 ### Part B. Subfields and steps
 
@@ -194,7 +198,7 @@ So no $G_i$ lies in $\mathcal H(F)$. Since $F \in \mathcal H(F)$, no $G_i$ is $F
 
 The tools of Sections 3.50 to 3.55 work in the Setting of Section 3.50, where the transcendence degree is $m + 1$. They never conclude M for a field of transcendence degree $m + 2$. In particular Theorem 3.52.13 and Corollary 3.52.14 descend M inside the henselization, but only in that Setting. Section 9.60 adds a descent from the henselization at transcendence defect two when $\tau = 2$ (Theorem 9.60.4 and Corollaries 9.60.6 and 9.60.9), and the separable closure criterion (Proposition 9.60.10). They are not in the list of Proposition 9.62.6. The descent needs $\tau(F) = 2$, so it does not apply on (O1-bi), where $\tau(F) = 1$ (Proposition 9.62.8, part 1). The separable closure criterion makes $F$ algebraic over the closure of $k(x, u)$ with $u \in F^h \subseteq \hat F$, so Lemma 9.62.3, part 2, excludes it at full $p$-degree.
 
-Proposition 9.62.6 does not need the data of $F$ to be bi-closed. It covers each field of (O) of full $p$-degree. The next proposition is the form on (O), with no condition on the $p$-degree, of the descent of transcendental type.
+Proposition 9.62.6 does not need the data of $F$ to be bi-closed. It covers each field of (O) of full $p$-degree. At full $p$-degree part 6 never applies: no $G_i$ in $\mathcal H(F)$ is the top of a dense purely inseparable step (Corollary 9.72.4). The next proposition is the form on (O), with no condition on the $p$-degree, of the descent of transcendental type.
 
 **Proposition 9.62.7 (no step of transcendental type on (O)).** Let $F$ lie in (O). There are no $B$ and $\eta$ with all of the following:
 
@@ -278,7 +282,7 @@ The definition of (O) does not exclude such a base. Let $F$ lie in (O), and let 
 
 The second route is the dense purely inseparable step.
 
-**Proposition 9.62.11 (the dense purely inseparable step).** Assume the data of T5-R, and let $\partial_2$ be not continuous. Then $P_2 = K_0(t_1, t_2^p)$ is dense in $F$, $F = P_2(t_2)$, $t_2^p \in P_2$ and $t_2 \notin P_2$. So M($F$) follows from M($P_2$) and a positive answer to Question 3.45.16 for $(P_2, t_2)$. The same holds for $\partial_1$ with $P_1 = K_0(t_1^p, t_2)$ and $t_1$. Moreover $(x, t_1, t_2^p)$ are data of Target T5 for $P_2$, with $\hat P_2 = \hat F$. If $F$ lies in (O), then (C) fails for $P_2$.
+**Proposition 9.62.11 (the dense purely inseparable step).** Assume the data of T5-R, and let $\partial_2$ be not continuous. Then $P_2 = K_0(t_1, t_2^p)$ is dense in $F$, $F = P_2(t_2)$, $t_2^p \in P_2$ and $t_2 \notin P_2$. So M($F$) follows from M($P_2$) and a positive answer to Question 3.45.16 for $(P_2, t_2)$. The same holds for $\partial_1$ with $P_1 = K_0(t_1^p, t_2)$ and $t_1$. Moreover $(x, t_1, t_2^p)$ are data of Target T5 for $P_2$, and data of T5-R when $F$ lies in (O) (Proposition 9.72.13), with $\hat P_2 = \hat F$. If $F$ lies in (O), then (C) fails for $P_2$.
 
 Status: a result of this project from the n2 research notes, checked by the referee report on them. Not in Lean. The last two claims are the observation of the report. Whether $P_2$ has a datum of Theorem 9.4.6 is open, so M($P_2$) is a real hypothesis.
 
@@ -290,14 +294,14 @@ The field $P_2$ is not in $\mathcal H(F)$: the extension $P_2^h/P_2$ is separabl
 
 1. (N2) holds if and only if (N2-disc) and (N2-cont) hold. Both (O1-bi, disc) and (O1-bi, cont) are invariant under the swap of $t_1$ and $t_2$.
 2. Let $F$ lie in (O1-bi, disc). Then $P_1$ or $P_2$ is dense in $F$ (Remark 9.62.2). If $m = 2$ and $F$ has a dense subfield of transcendence degree at most $3$ over $k$ that separably generates $F$, then M($F$) holds (Theorem 9.62.10). If $\partial_i$ is not continuous, then M($F$) follows from M($P_i$) and a positive answer to Question 3.45.16 for $(P_i, t_i)$ (Proposition 9.62.11). Condition (C) for coordinates other than $x$ is not excluded.
-3. Let $F$ lie in (O) with $[\hat F : \hat F^p] = p^{m+2}$, in particular in (O1-bi, cont). Then (C) fails for all coordinates (Lemma 9.62.3), $F$ has no dense subfield of transcendence degree at most $m + 1$ (Proposition 9.62.4), and no chain of the tools of Proposition 9.62.6 contains M($F$). With a positive answer to Question 3.45.16 as an extra tool, such a chain must use a dense purely inseparable step into a field of $\mathcal H(F)$.
+3. Let $F$ lie in (O) with $[\hat F : \hat F^p] = p^{m+2}$, in particular in (O1-bi, cont). Then (C) fails for all coordinates (Lemma 9.62.3), $F$ has no dense subfield of transcendence degree at most $m + 1$ (Proposition 9.62.4), and no chain of the tools of Proposition 9.62.6 contains M($F$). A positive answer to Question 3.45.16 as an extra tool does not change this, because no field of $\mathcal H(F)$ is the top of a dense purely inseparable step (Corollary 9.72.4).
 4. Let FIN hold at $k(x, t_2)$ and at $k(x, t_1)$ for each field of (O1-bi). Then, relative to [KT18, Lemma 2.4], (O1-bi, disc) is empty. So (N2) is equivalent to (N2-cont), and each field of (O1-bi) lies in (O1-W) with both derivations continuous, for both orders of $t_1$ and $t_2$.
 
 Status: a result of this project from the n2 research notes, checked by the referee report on them. Not in Lean. Part 3 is in the form that the report gives, through Lemma 9.62.3 and Proposition 9.62.6. Part 4 is relative to [KT18, Lemma 2.4].
 
 *Proof.* (1) This is a split of a set. The $p$-degree of $\hat F$ does not depend on the order of the generators, and the swap keeps (O) and bi-closed data (Theorems 9.11.10 and 9.11.17). (2) This collects Remark 9.62.2, Theorem 9.62.10 and Proposition 9.62.11. Lemma 9.62.3 needs the full $p$-degree, so it says nothing here. (3) This collects Lemma 9.62.3, Proposition 9.62.4, part 1, and Proposition 9.62.6, parts 5 and 6. (4) This is Proposition 9.62.8, part 5, or Corollary 9.15.18, part 3, with Corollary 9.16.4, part 2. $\square$
 
-So the claim of the old remark after Theorem 9.46.5 holds on (O1-bi, cont) in this form: no finite chain of the listed tools gives M there, except through the dense purely inseparable case of Question 3.45.16. On (O1-bi, disc), two routes of the handbook stay open. Under FIN at both bases, relative to [KT18, Lemma 2.4], only (O1-bi, cont) is left.
+So the claim of the old remark after Theorem 9.46.5 holds on (O1-bi, cont) in this form: no finite chain of the listed tools gives M there, and a positive answer to Question 3.45.16 added as a tool does not change this (Section 9.72). On (O1-bi, disc), two routes of the handbook stay open. Under FIN at both bases, relative to [KT18, Lemma 2.4], only (O1-bi, cont) is left.
 
 ### Part E. The bi-closed Krasner limit field as a test case for (D3)
 
@@ -344,7 +348,7 @@ Part 2 removes one obstruction. If $x_1$ lies in the closure of $E'$ and $D$ is 
 
 ### What stays open
 
-1. (N2-cont): whether M holds on (O1-bi, cont). By Theorem 9.62.12, part 3, the tools of Proposition 9.62.6 give M there only through Question 3.45.16.
+1. (N2-cont): whether M holds on (O1-bi, cont). By Theorem 9.62.12, part 3, the tools of Proposition 9.62.6 give no M there, also with a positive answer to Question 3.45.16 as an extra tool (Corollary 9.72.4).
 2. (D3), and with it (N2-disc): for $m = 2$, whether each field of (O1-bi, disc) has a dense subfield of transcendence degree $3$ that separably generates it. For general $m$, whether such a subfield of transcendence degree $m + 1$ exists and has M.
 3. Whether (C) holds for other coordinates on some field of (O1-bi, disc), and whether (C) moves between coordinates that are not equivalent (Proposition 9.20.32).
 4. Question 3.45.16 for $(P_i, t_i)$, and M($P_i$), on (O1-bi, disc).
@@ -367,14 +371,14 @@ Part 2 removes one obstruction. If $x_1$ lies in the closure of $E'$ and $D$ is 
 ### What this section does not prove
 
 1. It does not prove (N2), (N2-cont), (N2-disc) or (D3).
-2. It does not prove that (N2) needs a method outside this handbook. It shows only that the listed tools fail on (O1-bi, cont) except through Question 3.45.16.
+2. It does not prove that (N2) needs a method outside this handbook. It shows only that the listed tools fail on (O1-bi, cont), also with a positive answer to Question 3.45.16 as an extra tool (Section 9.72).
 3. It does not decide whether (O1-bi), (O1-bi, cont) or (O1-bi, disc) is empty. The emptiness of (O1-bi, disc) under FIN is relative to [KT18, Lemma 2.4].
 4. It constructs no field of (O1-bi) and no dense subfield of a field of (O). For the field of Section 9.58 it does not decide whether $x_1$ lies in the closure of $k(x_2, \dots, x_m, t_1, t_2)$; it removes only one obstruction (Proposition 9.62.13).
 5. It does not prove M on any field of (O). Target T5 stays open. No statement of this section is in Lean.
 
 ### The next step
 
-On (O1-bi, disc) the next step is to test (D3) on candidate fields, first on the field of Proposition 9.62.13: to find, for $m = 2$, a dense subfield of transcendence degree $3$ that separably generates the field, or to prove that none exists. A second step is Question 3.45.16 for the fields $P_i$, where the base has the same completion as $F$. On (O1-bi, cont) the listed tools give nothing, so a new tool is needed there, or a proof that (O1-bi, cont) is empty.
+On (O1-bi, disc) the next step is to test (D3) on candidate fields, first on the field of Proposition 9.62.13: to find, for $m = 2$, a dense subfield of transcendence degree $3$ that separably generates the field, or to prove that none exists. A second step is Question 3.45.16 for the fields $P_i$, where the base has the same completion as $F$. On (O1-bi, cont) the listed tools give nothing, even with a positive answer to Question 3.45.16 (Section 9.72), so a new tool is needed there, or a proof that (O1-bi, cont) is empty.
 
 ### Status
 
