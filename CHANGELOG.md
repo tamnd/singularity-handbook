@@ -19,6 +19,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 - Volume 9, Section 14.8: the ledger gets the rows HD and (Iso), and the paragraph on the rows that split K3 and G names them.
 - Volume 9, Sections 9.18, 9.27, 9.46, 9.48, 9.62 and 3.45: pointers to Section 9.72. Sections 9.46 and 9.62 no longer say that on (O1-bi, cont) the listed tools give M "through Question 3.45.16": by Corollary 9.72.4 a positive answer gives nothing there. Sections 9.18 and 9.27 no longer point to Question 3.45.16 for the step $K_0(t_1^q, t_2) \subset F$ on (O2), which is not dense (Proposition 9.27.28). Section 9.48 notes that Proposition 9.48.6, part 3, is a case of Proposition 9.72.2. Section 3.45 records the status of Question 3.45.16.
 - Volume 9, Chapter 9: the chapter introduction lists Section 9.72 and corrects the summary of Section 9.62.
+- Volume 9, Chapter 11: the Lean pointers of Sections 11.8, 11.10, 11.28, 11.29 and 11.31 follow tamnd/singularity-lean#1128 and #1133. The ramified step (Theorem 11.31.6, part 1, with $s = 1$ and $\ell = p$) and case R of the form M are proved in Lean with no open Prop. Lemma 11.29.1, statements 1 and 2, Definition 11.29.2, parts 2 to 4, Lemma 11.29.5, parts 2 and 3, and the form M of Theorem 11.29.6 are in Lean. The form M of Target T7 is equivalent in Lean to `Singularity.PropertyMObstructedStep`, the form M of Problem 11.29.17, which is the one open statement.
 
 ## [0.14.9] - 2026-12-05
 

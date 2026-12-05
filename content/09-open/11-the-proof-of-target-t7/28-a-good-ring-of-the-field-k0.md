@@ -203,7 +203,7 @@ Then:
 3. Given the claims of Theorem 11.28.5 and Proposition 11.8.3, (ii) gives (i). So the four statements are equivalent.
 4. Given Proposition 3.50.7, (i) is M($F$) for each $(F, \nu) \in \mathcal{W}_m$, and (iii) is T7$^{\mathrm{M}}$ in $\mathcal{W}_m$.
 
-This statement is not in Lean. The equivalence of T7$^{\mathrm{M}}$ with its case D is `Singularity.T7PropertyMStep.propertyMPthRootStep_iff_defect` (Theorem 11.8.7).
+This statement is not in Lean. The equivalence of T7$^{\mathrm{M}}$ with its case D is `Singularity.T7RadicalStepM.propertyMPthRootStep_iff_defect` (Theorem 11.8.7, tamnd/singularity-lean#1128), with no open Prop.
 
 Status: part 1 is proved in this handbook, with no claim. Part 2 has the status of Proposition 11.8.3, a result of this project with cited input. Proposition 11.8.3 rests on Proposition 3.50.7, and for these wild fields Proposition 3.50.7 uses Theorem 3.47.2 in case (a), which is Theorem 7.5.30, a claim with a written proof. Part 3 is a claim, with the status of Theorem 11.28.5 and Proposition 11.8.3. Part 4 has the status of Proposition 3.50.7, and so also rests on Theorem 7.5.30. Result of this project, not in a journal. No outside referee has read this proof.
 
