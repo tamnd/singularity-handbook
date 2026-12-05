@@ -391,10 +391,10 @@ The members of regime (A) over these bases have the form $z = \mu Z + w$. Those 
 3. The question of Section 9.34: over a base with one recurring class $\rho_0 \ne 0$, is every $b \in B^{ac}$ with $\operatorname{dist}(b, h(B))$ finite and not attained of the form $\beta(Z) + c$, with $\beta$ a Moebius transformation over $K_0$ and $c$ in the completion of $h(B)$? Corollary 9.44.5 answers it with no.
 4. Members of regime (A) for which condition (b) of Theorem 9.37.12 fails for every admissible decomposition. For them M still holds if $Y$ has transcendental type over $K_0(z)$, by (P2).
 5. The cell of the flat field $F^\flat$ in Proposition 9.37.13 and Remark 9.37.14. A cell 4 answer would answer Question 9.8.26.
-6. The bases with $0 \in R$ and $|R| \ge 2$ (Remark 9.33.35). The divisibility argument of Theorem 9.37.16 does not apply, because $Y_0$ is a partial sum of $Y$ and not a function of $Y$. Section 9.41 proves the inseparable half for $|R| \ge 3$, and for $R = \{0, \rho_1\}$ under a hypothesis on $W_0$ (Theorem 9.41.13).
-7. Sequences without (SEP).
+6. The bases with $0 \in R$ and $|R| \ge 2$ (Remark 9.33.35). The divisibility argument of Theorem 9.37.16 does not apply, because $Y_0$ is a partial sum of $Y$ and not a function of $Y$. Section 9.41 proves the inseparable half for $|R| \ge 3$, and for $R = \{0, \rho_1\}$ under a hypothesis on $W_0$ (Theorem 9.41.13). Section 9.57 shows that this hypothesis is necessary (Proposition 9.57.3) and that it holds under the condition (GEN) on the coefficients (Proposition 9.57.4). Under (GEN), $L$ is algebraically maximal (Corollary 9.57.5). For the bases of Theorem 9.57.7 the Artin-Schreier half fails.
+7. Sequences without (SEP). Section 9.57 decides them under (GEN) when $|R| \ge 2$ (Corollary 9.57.5).
 8. Case B for $p \ge 3$ (Remark 9.33.34). Section 9.41 settles it under (H0) and (H2), for every prime (Theorem 9.41.4 and Corollary 9.41.5). The form of Corollary 9.33.53 for $p \ge 3$, which was needed for M on data of Hahn type with $\tau \le 1$ outside regime (A), is Corollary 9.39.8, part 1.
-9. Bases of irrational breadth (Remark 9.37.8): their algebraic maximality and their regime (A). Whether every field of (O2) has a first generator $W$ inside $F^h$ with $\operatorname{dist}(W, K_0) \in \Gamma$.
+9. Bases of irrational breadth (Remark 9.37.8): their algebraic maximality and their regime (A). Section 9.57 computes the distances of the series $W_\rho$ (Proposition 9.57.14) and proves the inseparable half in $Y$-degree at most $1$ when $\lambda \notin \mathbb{Q}\Gamma$ and $|R| \ge 2$ (Theorem 9.57.15). Whether every field of (O2) has a first generator $W$ inside $F^h$ with $\operatorname{dist}(W, K_0) \in \Gamma$.
 10. Whether a field of (O2) has a valued embedding into $H$ over $E$ with $t_1 \mapsto y(t_1)$, the relative form of Question 9.23.11, part 1.
 
 ### Exercises
@@ -415,7 +415,7 @@ The members of regime (A) over these bases have the form $z = \mu Z + w$. Those 
 3. It does not remove the two differences of Remark 9.37.8. It does not prove that $\lambda_1 \in \Gamma$ can be reached, and it does not embed $F^h$ into $H$ over $E$.
 4. It does not decide the cell of $F^\flat$ in Proposition 9.37.13, and so it does not answer Question 9.8.26.
 5. It does not answer the question of Section 9.34, and it does not treat members of regime (A) for which (b) fails for every decomposition.
-6. It does not treat the bases with $0 \in R$ and $|R| \ge 2$, sequences without (SEP), Case B for $p \ge 3$, or bases of irrational breadth. Section 9.41 treats Case B (Theorem 9.41.4) and part of the bases with $0 \in R$ (Theorem 9.41.13).
+6. It does not treat the bases with $0 \in R$ and $|R| \ge 2$, sequences without (SEP), Case B for $p \ge 3$, or bases of irrational breadth. Section 9.41 treats Case B (Theorem 9.41.4) and part of the bases with $0 \in R$ (Theorem 9.41.13). Section 9.57 decides the bases with $|R| \ge 2$ under the condition (GEN) on the coefficients (Corollary 9.57.5), and it treats part of the bases of irrational breadth (Theorem 9.57.15).
 
 ### The next step
 
