@@ -217,7 +217,7 @@ This statement is not in Lean.
 
 ### What stays open
 
-1. (TERM) on cell 4, and whether (O2) is empty. When $\tau = 2$, these two questions are tied by Corollary 9.60.7, part 3.
+1. (TERM) on cell 4, and whether (O2) is empty. When $\tau = 2$, these two questions are tied by Corollary 9.60.7, part 3. At a center in $F^h$, Corollary 9.63.10 gives that a field of (O2) has first levels that are not algebraically maximal (Corollary 9.67.6).
 2. Whether FIN at $E$ and (CN$_E$) hold for some datum of cell 4 off (O2). No datum of cell 4 is known.
 3. Case (b) of Theorem 9.41.13 with $D(W_0) > 0$. Lemma 9.63.1 checks the case $D(W_0) = 0$ only for the bases $\varphi(Y)$.
 4. The Artin-Schreier half for other bases with $0 \in R$ and $|R| = 2$. For the bases $\varphi(Y)$ it fails at $\Gamma_0$ (Theorem 9.63.2, part 3).
