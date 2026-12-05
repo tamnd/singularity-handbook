@@ -12,7 +12,7 @@ Section 9.16 reduces the finiteness FIN at $U = k(x, t_2)$ in one direction to a
 
 The section does not prove FIN on any part of (O), and it gives no field where FIN fails. It ends with an updated map of cell 4 and with the question for the next round (Question 9.17.22).
 
-The tools are Krasner's lemma, Hasse derivatives, Galois theory of profinite groups, and two results of Ax [Ax70]: the density of the separable closure in the algebraic closure, and the theorem of Ax, Sen and Tate. Each statement that uses a result from outside the handbook says so.
+The tools are Krasner's lemma, Hasse derivatives, Galois theory of profinite groups, and the theorem of Ax, Sen and Tate [Ax70]. The density of the separable closure in the algebraic closure, which [Ax70] also proves, has an elementary proof here (Lemma 9.17.8, part 2). Each statement that uses a result from outside the handbook says so.
 
 ### Setting
 
@@ -163,13 +163,13 @@ Theorem 9.16.18 compares $\delta^* = \operatorname{dist}(t_1, K^*)$ with $\delta
 1. Each $a \in U^{ac}$ has $\nu(t_1 - a) < \delta^{ac}$.
 2. $U^{sep}$ is dense in $U^{ac}$. So $\operatorname{dist}(t_1, U^{sep}) = \delta^{ac}$, and for each real $s < \delta^{ac}$ some $a \in U^{sep}$ has $\nu(t_1 - a) \ge s$.
 
-Status: part 1 is Fact C, case (b). Part 2 is the second assertion of the Theorem of [Ax70, p. 417]. The order of the proofs, with this lemma first, is the repair asked for by the referee report on the round 12 research notes.
+Status: part 1 is Fact C, case (b). Part 2 is the second assertion of the Theorem of [Ax70, p. 417]. The elementary proof of part 2 given here comes from the referee report on the round 32 research notes, and it does not use [Ax70]. The order of the proofs, with this lemma first, is the repair asked for by the referee report on the round 12 research notes.
 
 This statement is not in Lean.
 
 *Proof.* (1) If $\delta^{ac} = \infty$, the claim holds, because $t_1$ is transcendental over $U$. Let $\delta^{ac} < \infty$, and suppose that $\gamma = \nu(t_1 - a) = \delta^{ac}$ for some $a \in U^{ac}$. The field $U^{ac}(t_1)$ is algebraic over $F$. So its value group lies in $\mathbb{Q} \otimes \Gamma$, which is the value group of $U^{ac}$, and its residue field is $k$. Take $d \in U^{ac}$ with $\nu(d) = -\gamma$. The residue of $d(t_1 - a)$ is the residue of some $e \in k$, so $\nu(d(t_1 - a) - e) > 0$ and $\nu(t_1 - (a + e/d)) > \gamma$. This is a contradiction.
 
-(2) The field $N(U)$ is henselian for a nontrivial valuation, so [Ax70, p. 417] gives that $U^{ac}$ lies in the closure of $U^{sep}$. Let $s < \delta^{ac}$ be real, and take $a' \in U^{ac}$ with $\nu(t_1 - a') > s$ and $a \in U^{sep}$ with $\nu(a - a') > s$. Then $\nu(t_1 - a) > s$. $\square$
+(2) We first show that $U^{ac}$ lies in the closure of $U^{sep}$. Let $a \in U^{ac}$ be nonzero. Some power $q = p^m$ has $s_0 = a^q \in U^{sep}$. Let $\epsilon \in U$ with $\nu(\epsilon) > (q - 1)\nu(a)$. The monomials of $K_0 \subseteq U$ give such $\epsilon$ of arbitrarily large value. The polynomial $P = X^q - \epsilon X - s_0$ has the derivative $-\epsilon \ne 0$, so it is separable, and its roots are separable over $U(s_0)$, hence lie in $U^{sep}$. Let $y$ be a root. If $\nu(y) < \nu(a)$, then $\nu(\epsilon y) > (q - 1)\nu(a) + \nu(y) > q\nu(y)$ and $\nu(s_0) = q\nu(a) > q\nu(y)$, so $y^q$ alone has the least value in $P(y) = 0$, which is impossible. If $\nu(y) > \nu(a)$, then $\nu(y^q) > \nu(s_0)$ and $\nu(\epsilon y) > q\nu(a) = \nu(s_0)$, so $s_0$ alone has the least value, which is impossible. So $\nu(y) = \nu(a)$. Now $(y - a)^q = y^q - s_0 = \epsilon y$, so $\nu(y - a) = (\nu(\epsilon) + \nu(a))/q$, which is arbitrarily large. Let $s < \delta^{ac}$ be real, and take $a' \in U^{ac}$ with $\nu(t_1 - a') > s$ and $a \in U^{sep}$ with $\nu(a - a') > s$. Then $\nu(t_1 - a) > s$. $\square$
 
 For a real number $s < \delta^{ac}$ let
 $$D_s = \{a \in U^{ac} : \nu(t_1 - a) \ge s\}$$
@@ -183,7 +183,7 @@ $$R = \{\tau \in G : \nu(t_1 - \tau a) = \nu(t_1 - a) \text{ for each } a \in U^
 3. The following are equivalent: (a) $A(U) = N(U)$; (b) $H_s = G$ for each $s < \delta^{ac}$; (c) $\nu(t_1 - a) \le \mu_{N(U)}(a)$ for each $a \in U^{sep} \setminus N(U)$.
 4. For $s < \delta^{ac}$ let $H^*_s$ be the set of $\tau \in G_{K^*}$ with $\tau(D_s) = D_s$, and put $R^* = \{\tau \in G_{K^*} : \nu(t_1 - \tau a) = \nu(t_1 - a) \text{ for each } a \in U^{ac}\}$. Then $R^* = \bigcap_sH^*_s$, and $R^* = \operatorname{Gal}(U^{ac}/\operatorname{IC}(K^*(t_1)/K^*))$. Under the restriction map $G_{K^*} \to G^r$, $H^*_s$ corresponds to $H_s \cap G^r$ and $R^*$ corresponds to $R \cap G^r$.
 
-Status: a result of this project. The argument is the one in the proof of [Kuh10c, Lemma 3.7], written out in the form that we need. It uses [Ax70, p. 417] through Lemma 9.17.8, part 2, in parts 1 to 3 and in the last claim of part 4. It comes from the round 12 research notes, and the referee report on them checked it after two repairs, which we apply: the non-attainment comes first (Lemma 9.17.8), and $F^h$ is the fixed field of the decomposition group in $F^{sep}$. The proof in this section has not had an outside reading.
+Status: a result of this project. The argument is the one in the proof of [Kuh10c, Lemma 3.7], written out in the form that we need. It uses Lemma 9.17.8, part 2, in parts 1 to 3 and in the last claim of part 4. That lemma now has an elementary proof, so the proposition does not use [Ax70]. It comes from the round 12 research notes, and the referee report on them checked it after two repairs, which we apply: the non-attainment comes first (Lemma 9.17.8), and $F^h$ is the fixed field of the decomposition group in $F^{sep}$. The proof in this section has not had an outside reading.
 
 This statement is not in Lean.
 
@@ -207,7 +207,7 @@ So $R = \operatorname{res}(D)$, and $R$ is closed, because it is an intersection
 $$\operatorname{IC}(K^*(t_1)/K^*) = A(U) \cdot K^*, \qquad [A(U) : N(U)] = [\operatorname{IC}(K^*(t_1)/K^*) : K^*],$$
 where both degrees are finite and equal or both are infinite. So FIN at $U$ holds if and only if $\operatorname{IC}(K^*(t_1)/K^*)$ is finite over $K^*$.
 
-Status: a result of this project, relative to [Ax70, p. 417] through Proposition 9.17.9. It comes from the round 12 research notes, and the referee report on them checked it. The proof in this section has not had an outside reading.
+Status: a result of this project. It uses Proposition 9.17.9, and through it the density of Lemma 9.17.8, part 2, which has an elementary proof, so it does not use [Ax70]. It comes from the round 12 research notes, and the referee report on them checked it. The proof in this section has not had an outside reading.
 
 This statement is not in Lean.
 
@@ -224,7 +224,7 @@ Status: a remark.
 3. $A(U) = N(U)$ if and only if $\delta^* = \delta^{ac}$.
 4. On (O2), $A(U) = N(U)$ if and only if $t_1$ has transcendental type over $K^*$. On (O1), with $F \subseteq \operatorname{cl}(t_2)$, $A(U) = N(U)$ if and only if $t_1 \in \widehat{K^*}$.
 
-Status: a result of this project, relative to [Ax70, p. 417] in parts 1, 2 and in the direction "$A(U) = N(U)$ gives $\delta^* = \delta^{ac}$" of part 3. Part 2 agrees with [DG, Proposition 8.4] for our $t_1$ and the base $K^*$. It comes from the round 12 research notes, and the referee report on them checked it after a repair of a citation in part 2 and the addition of the converse in part 4, which we apply. The proof in this section has not had an outside reading.
+Status: a result of this project. Parts 1, 2 and the direction "$A(U) = N(U)$ gives $\delta^* = \delta^{ac}$" of part 3 use the density of Lemma 9.17.8, part 2, which has an elementary proof, so the theorem does not use [Ax70]. Part 2 agrees with [DG, Proposition 8.4] for our $t_1$ and the base $K^*$. It comes from the round 12 research notes, and the referee report on them checked it after a repair of a citation in part 2 and the addition of the converse in part 4, which we apply. The proof in this section has not had an outside reading.
 
 This statement is not in Lean.
 
@@ -272,7 +272,7 @@ This statement is not in Lean.
 2. The numbers $[A(U) : N(U)]$, $[I : K^*]$, the number of elements of the orbit $\{\hat\tau t_1 : \tau \in G_{K^*}\}$ and $[\widehat{K^*}(t_1) : \widehat{K^*}]$ are all equal. If one of them is infinite, all are infinite. Here $[\widehat{K^*}(t_1) : \widehat{K^*}]$ is infinite if $t_1$ is transcendental over $\widehat{K^*}$.
 3. FIN holds at $U$ if and only if $t_1$ is algebraic over $\widehat{K^*}$. Also $A(U) = N(U)$ if and only if $t_1 \in \widehat{K^*}$.
 
-Status: a result of this project, relative to [Ax70, p. 417] (Theorem 9.17.15 and Lemma 9.17.8, part 2). It comes from the round 12 research notes, and the referee report on them checked it. The proof in this section has not had an outside reading.
+Status: a result of this project, relative to [Ax70, p. 417] through Theorem 9.17.15. It also uses Lemma 9.17.8, part 2, which has an elementary proof. It comes from the round 12 research notes, and the referee report on them checked it. The proof in this section has not had an outside reading.
 
 This statement is not in Lean.
 
@@ -293,7 +293,7 @@ The bounded derivation $\partial_1$ of (O1-W, cont) does not give a bound on all
 
 **Proposition 9.17.17 (the derivation on $F \cdot U^{sep}$).** Assume the data of T5-R and $t_1 \in \operatorname{cl}(t_2)$. Let $D$ be the unique extension of $\partial_1$ to the separable algebraic extension $F \cdot U^{sep}$ of $F$. Then there is no real number $C'$ with $\nu(Dg) \ge \nu(g) - C'$ for each $g \in F \cdot U^{sep}$.
 
-Status: a result of this project, relative to [Ax70, p. 417] through Lemma 9.17.8, part 2. It comes from the round 12 research notes, and the referee report on them checked it. The proof in this section has not had an outside reading.
+Status: a result of this project. It uses Lemma 9.17.8, part 2, which has an elementary proof, so it does not use [Ax70]. It comes from the round 12 research notes, and the referee report on them checked it. The proof in this section has not had an outside reading.
 
 This statement is not in Lean.
 
@@ -413,17 +413,17 @@ This statement is not in Lean.
 - It does not decide whether the field of Test 2 lies in cell 4. Section 9.18 shows that $A(U) = N(U)$ for $F_*$ and that $F_*$ lies in cell 3.
 - It does not prove (IT') for any $h(k(x, u))$ with value group $\mathbb{Z}^m$, and it does not exclude the towers of Proposition 9.17.20 with $\limsup_n\mu_n \ge 0$.
 - It does not prove that $\operatorname{dist}(a, K) = \mu_K(a)$ over a henselian base that is not a perfect tame base. Remark 9.17.5 states the supremum form of [Ax70] in general, and we prove it only for perfect tame bases.
-- It does not reprove the theorem of Ax, Sen and Tate or the density of $U^{sep}$ in $U^{ac}$ [Ax70]. It does not check [DG, Proposition 8.4], [Kuh10b, Lemma 2.14(k)] or [Kuh19, Lemma 5.1].
+- It does not reprove the theorem of Ax, Sen and Tate [Ax70]. It does not check [DG, Proposition 8.4], [Kuh10b, Lemma 2.14(k)] or [Kuh19, Lemma 5.1].
 - It does not prove M on any class of cell 4.
 - It does not prove $\mathrm{Res}(p, 4)$, or local uniformization in characteristic $p$ in dimension 4 or more.
 
 ### Status
 
-- Lemma 9.17.1 is standard. We give a full proof. Theorem 9.17.15 is known [Ax70], and part 2 of Lemma 9.17.8 is part of the same theorem of [Ax70].
+- Lemma 9.17.1 is standard. We give a full proof. Theorem 9.17.15 is known [Ax70], and part 2 of Lemma 9.17.8 is part of the same theorem of [Ax70]. We give an elementary proof of it.
 - Lemmas 9.17.2 and 9.17.3, Theorem 9.17.4, Proposition 9.17.13, Proposition 9.17.18 and Proposition 9.17.20 are results of this project with complete proofs. They rest on the statements of other sections that they cite.
-- Proposition 9.17.9, Theorem 9.17.10, Theorem 9.17.12, Theorem 9.17.16 and Proposition 9.17.17 are results of this project relative to [Ax70, p. 417]: the density of the separable closure, and, for Theorem 9.17.16, the theorem of Ax, Sen and Tate. The direction "$\delta^* = \delta^{ac}$ gives $A(U) = N(U)$" of Theorem 9.17.12, part 3, needs neither, and it no longer needs [Kuh10c, Lemma 3.7]. The consequences after Theorem 9.17.16 are relative to [KT18] on (O1-W, disc) and to [Du22, Theorem 6.2] for the statement on $\hat S_L$.
+- Proposition 9.17.9, Theorem 9.17.10, Theorem 9.17.12 and Proposition 9.17.17 are results of this project. They use the density of the separable closure only through Lemma 9.17.8, part 2, which has an elementary proof, so they do not use [Ax70]. Theorem 9.17.16 is a result of this project relative to [Ax70, p. 417] through the theorem of Ax, Sen and Tate (Theorem 9.17.15). The direction "$\delta^* = \delta^{ac}$ gives $A(U) = N(U)$" of Theorem 9.17.12, part 3, needs neither, and it no longer needs [Kuh10c, Lemma 3.7]. The consequences after Theorem 9.17.16 are relative to [KT18] on (O1-W, disc) and to [Du22, Theorem 6.2] for the statement on $\hat S_L$.
 - Examples 9.17.6 and 9.17.7 are computations. Remarks 9.17.5, 9.17.11, 9.17.14, 9.17.19 and 9.17.21 are remarks. Question 9.17.22 is open, and the strategy after it is a plan. Section 9.18 answers its part 2 (Theorem 9.18.1).
-- A reading inside the project (research notes, round 12, with a referee report on them) checked the proofs of these statements in an earlier form. This section makes these repairs. Lemma 9.17.1, part 3, cites [Kuh19, Lemma 5.1] only for the tower of steps of degree $p$, and the normal series of a $p$-group for the Galois property of $N_1$. Remark 9.17.5 says that two statements of [Ax70] are false as printed and that the supremum form holds. Lemma 9.17.8 comes before Proposition 9.17.9. Proposition 9.17.9 takes $F^h$ as the fixed field of the decomposition group in $F^{sep}$ and cites [Ax70] for the density. Theorem 9.17.10 does not use the identity $R \cdot G^r = G$ of the notes. Theorem 9.17.12, part 2, cites Lemma 9.16.11, part 1, and part 4 has the converse on (O2). Propositions 9.17.13 and 9.17.18 use Krasner's lemma in place of [Kuh10c, Lemma 2.21]. Theorem 9.17.16 says "a closed subfield of $\hat F^p(x, t_2)$ transcendental over $L$". Remark 9.17.19 restricts the claim for Test 2. Proposition 9.17.20, part 1, asks for an embedding into $\mathbb{M}$, part 3 cites Remark 9.13.4, part 1, and part 4 says $\limsup_n\mu_n \ge 0$ with its two cases. Remark 9.17.21 drops a summability condition of the notes. Remark 9.17.14 keeps Section 2.6 of the notes only as an orientation. It drops the claim of the notes that a passage from $G_{K^*}$-stable to $G$-stable discs is a further step: by Proposition 9.17.9, part 4, and Theorem 9.17.10, $H_s = G$ holds if and only if $H^*_s = G_{K^*}$, disc by disc.
+- A reading inside the project (research notes, round 12, with a referee report on them) checked the proofs of these statements in an earlier form. This section makes these repairs. Lemma 9.17.1, part 3, cites [Kuh19, Lemma 5.1] only for the tower of steps of degree $p$, and the normal series of a $p$-group for the Galois property of $N_1$. Remark 9.17.5 says that two statements of [Ax70] are false as printed and that the supremum form holds. Lemma 9.17.8 comes before Proposition 9.17.9. Proposition 9.17.9 takes $F^h$ as the fixed field of the decomposition group in $F^{sep}$ and uses the density of Lemma 9.17.8, part 2, which earlier cited [Ax70]. Theorem 9.17.10 does not use the identity $R \cdot G^r = G$ of the notes. Theorem 9.17.12, part 2, cites Lemma 9.16.11, part 1, and part 4 has the converse on (O2). Propositions 9.17.13 and 9.17.18 use Krasner's lemma in place of [Kuh10c, Lemma 2.21]. Theorem 9.17.16 says "a closed subfield of $\hat F^p(x, t_2)$ transcendental over $L$". Remark 9.17.19 restricts the claim for Test 2. Proposition 9.17.20, part 1, asks for an embedding into $\mathbb{M}$, part 3 cites Remark 9.13.4, part 1, and part 4 says $\limsup_n\mu_n \ge 0$ with its two cases. Remark 9.17.21 drops a summability condition of the notes. Remark 9.17.14 keeps Section 2.6 of the notes only as an orientation. It drops the claim of the notes that a passage from $G_{K^*}$-stable to $G$-stable discs is a further step: by Proposition 9.17.9, part 4, and Theorem 9.17.10, $H_s = G$ holds if and only if $H^*_s = G_{K^*}$, disc by disc.
 - No outside expert has read this section.
 - None of these statements is in Lean.
 
@@ -431,7 +431,7 @@ This statement is not in Lean.
 
 The statements of this section come from the twelfth round of research notes on Target T5 and from the referee report on it. Lemmas 9.17.1 to 9.17.3, Theorem 9.17.4, Examples 9.17.6 and 9.17.7, Proposition 9.17.9, Theorems 9.17.10, 9.17.12 and 9.17.16, and Propositions 9.17.13, 9.17.17, 9.17.18 and 9.17.20 are from the notes. The repairs listed in the Status, Remark 9.17.21 and the strategy after Question 9.17.22 are from the referee report. The proofs here were written for this section. Remark 9.17.11, the direct proof of the direction "$\delta^* = \delta^{ac}$ gives $A(U) = N(U)$" and the exercises are new.
 
-- [Ax70] J. Ax, Zeros of polynomials over local fields: the Galois action, J. Algebra 15 (1970), 417-428. Used: the Theorem on p. 417, in Lemma 9.17.8 and Theorem 9.17.15; the bound on p. 421 and the statements of p. 424 and p. 425 in Theorem 9.17.4 and Remark 9.17.5.
+- [Ax70] J. Ax, Zeros of polynomials over local fields: the Galois action, J. Algebra 15 (1970), 417-428. Used: the Theorem on p. 417, in Theorem 9.17.15, and as a comparison for Lemma 9.17.8, part 2; the bound on p. 421 and the statements of p. 424 and p. 425 in Theorem 9.17.4 and Remark 9.17.5.
 - [Kap42] I. Kaplansky, Maximal fields with valuations, Duke Math. J. 9 (1942), 303-321. Used: Lemma 3.58.3, part 3, and Lemma 3.58.4 in Theorem 9.17.12, part 4, and Fact C.
 - [Kuh10b] F.-V. Kuhlmann, A classification of Artin-Schreier defect extensions and characterizations of defectless fields, Illinois J. Math. 54 (2010). Used: Lemma 2.14(k) as a comparison in Lemma 9.17.2, and Corollary 4.3 (over a perfect base each Artin-Schreier defect extension is independent) in Remark 9.17.14. Section 9.25 checks the number of Corollary 4.3 against arXiv 1003.5639.
 - [Kuh10c] F.-V. Kuhlmann, Value groups, residue fields and bad places of rational function fields, Trans. Amer. Math. Soc. 356 (2004), arXiv 1003.5685. Used: the argument of Lemma 3.7 in Proposition 9.17.9. Lemma 2.21 is replaced by Krasner's lemma.
