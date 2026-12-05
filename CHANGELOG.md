@@ -11,6 +11,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ### Changed
 
+- Volume 9, Section 14.12: the Lean lines of Lemmas 14.12.1, 14.12.3, 14.12.4 and 14.12.7, Proposition 14.12.6 and Theorem 14.12.8 name the declarations of `Singularity/Valuation/T0InseparableDescent.lean` (tamnd/singularity-lean#1121), say which parts are not in Lean, and say how the Lean forms differ.
 - Volume 9, Chapter 9: the chapter introduction lists Section 9.59.
 - Volume 9, Sections 9.48 and 9.49: pointers to Section 9.59. A paragraph after Question 9.48.12 says that Section 9.59 removes Lemma 2.6.11 for first levels with a finite distance, and two sentences in Section 9.49 say what an algebraically maximal base does to Theorems 9.49.13 and 9.49.15.
 
