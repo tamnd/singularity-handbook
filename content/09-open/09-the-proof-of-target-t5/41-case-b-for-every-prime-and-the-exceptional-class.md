@@ -313,7 +313,7 @@ Status: a result of this project from the research notes of round 30, checked by
 
 This statement is not in Lean.
 
-What Theorem 9.41.9 decides, and what it does not. The roots $\theta$ are not candidates for a negative answer to the question of Section 9.34. That question needs $b \in B^{ac}$ with $\operatorname{dist}(b, h(B))$ finite and not attained, and by part 1 the distance of $\theta$ to $L$ is attained. The roots are not centers of members of regime (A) inside $F^h$ either. By part 1 they lie in no $F^h$. Independently, $L(\theta)$ contains $W = u^\gamma(\theta^p - \theta - f)/s$, which is purely inseparable over $L$ and not in $L$. So $\theta$ is not separable over $L$, and Proposition 9.41.11, part 4, below excludes it from $A(B)$. Two cases stay open: elements $a$ of $L(W)$ that are not of the form $su^{-\gamma}W + f$, and one-class bases whose classes stabilize modulo $p^j\Gamma_0$ for every $j$. For the second kind (D2) fails for some $\gamma$, and the cleaning can go on without end. E2 and E8 are not of this kind.
+What Theorem 9.41.9 decides, and what it does not. The roots $\theta$ are not candidates for a negative answer to the question of Section 9.34. That question needs $b \in B^{ac}$ with $\operatorname{dist}(b, h(B))$ finite and not attained, and by part 1 the distance of $\theta$ to $L$ is attained. The roots are not centers of members of regime (A) inside $F^h$ either. By part 1 they lie in no $F^h$. Independently, $L(\theta)$ contains $W = u^\gamma(\theta^p - \theta - f)/s$, which is purely inseparable over $L$ and not in $L$. So $\theta$ is not separable over $L$, and Proposition 9.41.11, part 4, below excludes it from $A(B)$. Two cases stay open: elements $a$ of $L(W)$ that are not of the form $su^{-\gamma}W + f$, and one-class bases whose classes stabilize modulo $p^j\Gamma_0$ for every $j$. For the second kind (D2) fails for some $\gamma$, and the cleaning can go on without end. E2 and E8 are not of this kind. For $s = 1$, $f = 0$ and $\gamma$ large enough, the sum of such a root and $u^{-\gamma}W$ is a candidate, and it answers the question with no (Example 9.44.4 and Corollary 9.44.5).
 
 ### Part D. Separability and side 1 of (G2)
 
@@ -340,10 +340,10 @@ This statement is not in Lean.
 
 **Remark 9.41.12 (what this means for (G2)).**
 
-1. The inseparable immediate extensions of $h(B)$ never meet $A(B)$ outside $h(B)$ (Proposition 9.41.11, part 4). So for side 1 of (G2) only the separable immediate extensions of $h(B)$ matter. For the one-class bases $h(B)$ is not algebraically maximal (Proposition 9.33.30). The extension $L(W)$ is purely inseparable over $L$, so it does not meet $A(B)$ outside $h(B)$. Whether $h(B)$ also has a proper immediate separable algebraic extension over these bases is open. So this section does not decide side 1 of (G2) over them.
+1. The inseparable immediate extensions of $h(B)$ never meet $A(B)$ outside $h(B)$ (Proposition 9.41.11, part 4). So for side 1 of (G2) only the separable immediate extensions of $h(B)$ matter. For the one-class bases $h(B)$ is not algebraically maximal (Proposition 9.33.30). The extension $L(W)$ is purely inseparable over $L$, so it does not meet $A(B)$ outside $h(B)$. This section does not decide whether $h(B)$ also has a proper immediate separable algebraic extension over these bases. Corollary 9.44.3 shows that it does: an Artin-Schreier root $\theta$ over $h(B)$ with $\varphi(\theta) = t^pW^p$. For the members of regime (A) of Theorem 9.44.6, $\theta$ lies in $F^h$, so side 1 of (G2) fails for them.
 2. Proposition 9.41.11 applies at every Frobenius level $(Y, z^{p^l})$ of Section 9.39 (Proposition 9.39.12, Lemma 9.39.14, Theorem 9.39.15 and Exercise 5 of Section 9.39). The level changes $z$ and not $B$, and by Lemma 9.39.14, part 1, each level is again a generalized Hahn datum.
 
-Status: a result of this project from the research notes of round 30, checked by the referee report on them. Whether $h(B)$ has a proper immediate separable algebraic extension over a one-class base is open.
+Status: a result of this project from the research notes of round 30, checked by the referee report on them. Whether $h(B)$ has a proper immediate separable algebraic extension over a one-class base was open here. Corollary 9.44.3 shows that it has one.
 
 This statement is not in Lean.
 
@@ -476,10 +476,10 @@ A small instance shows the arithmetic. Let $p = 2$, $\Gamma = \mathbb{Z} + \math
 ### What stays open
 
 1. The property (G2) of Proposition 9.37.10, on either side, for the members of regime (A), and the existence of a member of regime (A) in (O2). By Proposition 9.41.11, side 1 concerns only the separable immediate extensions of $h(B)$.
-2. Whether $h(B)$ has a proper immediate separable algebraic extension over a base with one recurring class. The removal lemma (Theorem 9.33.18) needs (H2). The route of Theorem 9.33.24 through Proposition 9.33.23 is blocked, because $L$ has the immediate purely inseparable extension $L(W)$.
-3. The question of Section 9.34. Theorem 9.41.9 shows that the natural Artin-Schreier companions of $W$ do not answer it.
-4. The cell of $F^\flat$ in regime (A). Regime (A) is empty over every base with (H1'), (H2) and (SEP) (Corollary 9.41.5, part 4). So the question concerns the bases with one recurring class, where the members $\mu W + x'$ exist (Theorems 9.39.21 and 9.41.16), the bases with $R = \{0\}$ (Corollary 9.37.17), and the bases with $0 \in R$ and $|R| \ge 2$ or without (H1') or (SEP), where regime (A) is not decided. By Remark 9.39.10, cell 4 needs the algebraic type of $z$ over $U = K_0(Y + z)$. For the known members $\mu W + x'$ this type is not known. The first test case is still $z = \mu W + x'$ over E2.
-5. The Artin-Schreier half for the bases with $0 \in R$, and for the bases without (H1') or without (SEP), for example E4, E6 and E7. Proposition 9.41.14 reduces it to the condition $\varphi(H_\Delta) \cap L_\Delta = \varphi(L_\Delta)$.
+2. Whether $h(B)$ has a proper immediate separable algebraic extension over a base with one recurring class. Corollary 9.44.3 answers this: it has one. The removal lemma (Theorem 9.33.18) needs (H2). The route of Theorem 9.33.24 through Proposition 9.33.23 is blocked, because $L$ has the immediate purely inseparable extension $L(W)$.
+3. The question of Section 9.34. Theorem 9.41.9 shows that the natural Artin-Schreier companions of $W$ do not answer it. Corollary 9.44.5 answers it: the answer is no.
+4. The cell of $F^\flat$ in regime (A). Regime (A) is empty over every base with (H1'), (H2) and (SEP) (Corollary 9.41.5, part 4). So the question concerns the bases with one recurring class, where the members $\mu W + x'$ exist (Theorems 9.39.21 and 9.41.16), the bases with $R = \{0\}$ (Corollary 9.37.17), and the bases with $0 \in R$ and $|R| \ge 2$ or without (H1') or (SEP), where regime (A) is not decided. By Remark 9.39.10, cell 4 needs the algebraic type of $z$ over $U = K_0(Y + z)$. For the known members $\mu W + x'$ this type is not known. Proposition 9.44.12 shows that it is not transcendental. The first test case is still $z = \mu W + x'$ over E2.
+5. The Artin-Schreier half for the bases with $0 \in R$, and for the bases without (H1') or without (SEP), for example E4, E6 and E7. Proposition 9.41.14 reduces it to the condition $\varphi(H_\Delta) \cap L_\Delta = \varphi(L_\Delta)$. For E4, E6 and E7 the removal lemma holds in $Y$-degree at most $4$ (Proposition 9.44.17).
 6. Case (b) of Theorem 9.41.13 with $D(W_0) > 0$, and a base where $D(W_0) = 0$ is checked.
 7. One-class bases whose classes stabilize modulo every $p^j\Gamma_0$, where (D2) fails for some $\gamma$, and elements of $L(W)$ that are not of the form $su^{-\gamma}W + f$.
 8. Bases of irrational breadth with several recurring classes.
@@ -500,7 +500,7 @@ A small instance shows the arithmetic. Let $p = 2$, $\Gamma = \mathbb{Z} + \math
 ### What this section does not prove
 
 1. It does not prove that (O2) is empty, and it does not find a field of (O2). Target T5 stays open.
-2. It does not decide (G2) on either side for any member of regime (A), and it does not decide whether $h(B)$ is separably algebraically maximal over a one-class base.
+2. It does not decide (G2) on either side for any member of regime (A), and it does not decide whether $h(B)$ is separably algebraically maximal over a one-class base. Section 9.44 decides both questions (Corollary 9.44.3 and Theorem 9.44.6).
 3. It does not prove the Artin-Schreier half for the bases with $0 \in R$, or for the bases without (H1') or without (SEP), such as E4, E6 and E7.
 4. It does not treat case (b) of Theorem 9.41.13 with $D(W_0) > 0$, and it does not check the hypothesis $D(W_0) = 0$ for any base.
 5. It does not answer the question of Section 9.34. It does not treat elements of $L(W)$ outside the form $su^{-\gamma}W + f$, or one-class bases whose classes stabilize modulo every $p^j\Gamma_0$.
@@ -508,7 +508,7 @@ A small instance shows the arithmetic. Let $p = 2$, $\Gamma = \mathbb{Z} + \math
 
 ### The next step
 
-On the base side, the bases with (H1'), (H2) and (SEP) are now complete for every prime, and over the one-class bases the distance of $W$ and the members $\mu W + x'$ of regime (A) are known for every $\lambda$. What remains is regime (A) itself. Three steps are in order. First, decide whether $h(B)$ has a proper immediate separable algebraic extension over a one-class base, for example E2. By Proposition 9.41.11 a negative answer gives side 1 of (G2) for every datum over that base. Second, decide the condition $\varphi(H_\Delta) \cap L_\Delta = \varphi(L_\Delta)$ of Proposition 9.41.14 for E4, E6 and E7. Third, compute the type of $z = \mu W + x'$ over $K_0(Y + z)$ over E2, which decides the cell of $F^\flat$ by Remark 9.39.10.
+On the base side, the bases with (H1'), (H2) and (SEP) are now complete for every prime, and over the one-class bases the distance of $W$ and the members $\mu W + x'$ of regime (A) are known for every $\lambda$. What remains is regime (A) itself. Three steps are in order. First, decide whether $h(B)$ has a proper immediate separable algebraic extension over a one-class base, for example E2. By Proposition 9.41.11 a negative answer gives side 1 of (G2) for every datum over that base. Section 9.44 answers this question: $h(B)$ has such an extension (Corollary 9.44.3). Second, decide the condition $\varphi(H_\Delta) \cap L_\Delta = \varphi(L_\Delta)$ of Proposition 9.41.14 for E4, E6 and E7. Third, compute the type of $z = \mu W + x'$ over $K_0(Y + z)$ over E2, which decides the cell of $F^\flat$ by Remark 9.39.10.
 
 ### Status
 

@@ -252,9 +252,11 @@ What stays open for the members over a one-class base. Let $z$ be any member of 
 
 **Question 9.34.13 (does $Z$ carry the whole defect?).** Let $R = \{\rho_0\}$ with $\rho_0 \ne 0$, and $Z = W_{\rho_0}$. Is every $b \in B^{ac}$ with $\operatorname{dist}(b, h(B))$ finite and not attained of the form $b = \beta(Z) + c$, with $\beta$ a Möbius transform over $K_0$ and $c \in \hat L$? In other words, does $L(Z)$ carry all of the immediate algebraic defect of $L$?
 
-Status: open. A question of this project from the round 27 research notes, checked by the referee report on them.
+Status: a question of this project from the round 27 research notes, checked by the referee report on them. Corollary 9.44.5 answers it with no.
 
 This statement is not in Lean.
+
+Corollary 9.44.5 answers Question 9.34.13 with no, also for $\lambda^{2n}$ and $p = 2$. An Artin-Schreier root $\theta$ with $\varphi(\theta) = t^pu^gY$ has a finite distance to $h(B)$ that is not attained, and it does not lie in $L^{1/p^\infty} + \hat L$. Whether every immediate algebraic extension of $L$ becomes ramified or trivial over $L(Z)$ stays open (Section 9.44).
 
 The class analysis of Section 9.33 does not settle the algebraic maximality of $h(K_0(Z))$. For $\lambda^{2n}$ the exponents $\varepsilon_n$ of $Z$ have the classes $(1, 1)$ and $(0, 0)$ modulo $2\Gamma_0$ in turn: $\varepsilon_1, \dots, \varepsilon_4$ are $-1 + \sqrt2$, $-8 + 6\sqrt2$, $-49 + 35\sqrt2$ and $-288 + 204\sqrt2$. So the class $0$ recurs among them, and the method of Section 9.33, which needs (H0), does not apply to $h(K_0(Z))$.
 
@@ -406,7 +408,7 @@ This statement is not in Lean.
 
 ### What stays open
 
-1. Question 9.34.13: does $L(Z)$ carry all of the immediate algebraic defect of $L$ over a one-class base? Also the members $z = \mu Z + w$ for which condition (b) of Theorem 9.34.9 fails.
+1. Question 9.34.13: does $L(Z)$ carry all of the immediate algebraic defect of $L$ over a one-class base? Corollary 9.44.5 answers it with no. Also the members $z = \mu Z + w$ for which condition (b) of Theorem 9.34.9 fails.
 2. The cell of the fields of this section, in particular of the fields with $\tau(F) = 2$ of Theorem 9.34.8. A field of cell 4 among them would answer Question 9.8.26 with yes (Remark 9.34.12).
 3. Members of regime (A) with $\tau(F) = 2$ when $k$ is the algebraic closure of $\mathbb{F}_p$. Lemma 9.8.13 says nothing there, and we know no such member.
 4. The bases with $0 \in R$ and $|R| \ge 2$ (Remark 9.33.35), and the sequences without (SEP). The bases with $R = \{0\}$ where (NR) fails do not exist (Theorem 9.37.16).
@@ -438,13 +440,13 @@ This statement is not in Lean.
 
 ### The next step
 
-The first task is Question 9.34.13 for $\delta_n = \lambda^{2n}$ and $p = 2$: does $L(Z)$ carry all of the immediate algebraic defect of $L$? A yes would cover every member of regime (A) over this base by Theorems 9.34.4 and 9.34.9, up to the failure of (b). The second task is the cell of the fields of Theorem 9.34.8, which bears on Question 9.8.26. The third is the ties of Case B for the sequence of Example 9.34.16, starting with $c = u^gY^2 + n^3u^{g'}Y$. Section 9.41 settles Case B without these ties (Theorem 9.41.4). The fourth is a base with $0 \in R$ and $|R| \ge 2$, starting with an example where (AI) can be proved.
+The first task is Question 9.34.13 for $\delta_n = \lambda^{2n}$ and $p = 2$: does $L(Z)$ carry all of the immediate algebraic defect of $L$? Corollary 9.44.5 answers it with no. A yes would cover every member of regime (A) over this base by Theorems 9.34.4 and 9.34.9, up to the failure of (b). The second task is the cell of the fields of Theorem 9.34.8, which bears on Question 9.8.26. The third is the ties of Case B for the sequence of Example 9.34.16, starting with $c = u^gY^2 + n^3u^{g'}Y$. Section 9.41 settles Case B without these ties (Theorem 9.41.4). The fourth is a base with $0 \in R$ and $|R| \ge 2$, starting with an example where (AI) can be proved.
 
 ### Status
 
 - Lemma 9.34.1 to Proposition 9.34.19, Example 9.34.21 and Remark 9.34.22 are results of this project from the round 27 research notes, checked by the referee report on them. Several of them carry repairs of the report, named in their Status lines.
 - Remark 9.34.20 and Remark 9.34.23 are results of this project from the referee report on the round 27 research notes. So are the bound $\lambda_1 \le 0$ in Lemma 9.34.1 and the proof of Theorem 9.34.15, part 3.
-- Question 9.34.13 is open. Remark 9.34.17 names open cases, and Part G of Section 9.33 for $p \ge 3$ is a heuristic.
+- Question 9.34.13 was open here. Corollary 9.44.5 answers it with no. Remark 9.34.17 names open cases, and Part G of Section 9.33 for $p \ge 3$ is a heuristic.
 - Definition 9.34.18 is in Lean (tamnd/singularity-lean#1032). Part 3 of Theorem 9.34.19 is in Lean (tamnd/singularity-lean#1046). The conclusion of its part 2 and the first two claims of its part 1 are in Lean without the hypothesis on the depth and without (NR) (tamnd/singularity-lean#1032 and #1051). The Lean lines give the details. None of the other statements of this section is in Lean.
 - No outside expert has read this section.
 
