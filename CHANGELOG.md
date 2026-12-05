@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.14.1] - 2026-12-05
+
 ### Changed
 
 - Volume 9, Section 9.5: a referee check of Definition 9.5.61, Propositions 9.5.62 and 9.5.63, Theorem 9.5.64 and Corollary 9.5.65 found the proofs correct. The text after Definition 9.5.61 and after Proposition 9.5.63 now says that M($U$) is known also for a base in the closure of a field $K_0(w)$ with $K_0(w)|K_0$ immediate (Corollary 3.57.6). It says that good on side 1 is the notion of Section 9.7 when $U = K_0(u)$ and $V = K_0(v)$, and that no start is good in cell 4. Remark 9.5.66 adds the condition $t_1 \in K_0(\eta)$ for a state good on side 1 after the first move. The proof of Proposition 9.5.62, part 2, says why each $\gamma_i$ is real. Remark 9.5.60 and the list of what the section does not prove now say that Corollary 9.5.65 settles the generators $(\alpha u + \beta)/(\gamma u + \delta)$ (#724).
