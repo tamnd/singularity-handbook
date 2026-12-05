@@ -63,7 +63,7 @@ is finite.
 
 Status: a result of this project from the round 25 research notes, checked by two referee reports on them. The proof is elementary.
 
-This statement is not in Lean.
+Lean: `Singularity.T5TestTwoExponents.finite_coincidences` (tamnd/singularity-lean#1012), for every $M \ge 0$. In Lean the exponents $a_t$ can be any natural numbers with $l = 2^{a_1} + \cdots + 2^{a_p}$. The form with the binary digits of $l$ is `Singularity.T5TestTwoExponents.finite_coincidences_bitIndices`, and the form with any weights $w_t \ge 1$ in place of $2^{a_t}$ is `Singularity.T5TestTwoExponents.finite_coincidences_of_weights`.
 
 *Proof.* The right side of $(*)$ is at most $\sum_t2^{a_t}\lambda^{M+1} = l\lambda^{M+1}$, and $\lambda^n > 0$. So $h < l\lambda^{M+1}$, and only finitely many $h \in A$ can occur. Fix one such $h$, and suppose that $(*)$ holds for infinitely many $n$, say $n_1 < n_2 < \cdots$, with tuples $(m^{(j)}_t)_t$. Each coordinate $m^{(j)}_t$ is an integer greater than $M$. So it is bounded, and then constant on a subsequence, or unbounded, and then it tends to infinity on a subsequence. We pass to a subsequence along which each coordinate is constant or tends to infinity. Let $C$ be the set of constant coordinates and $T$ the set of the others.
 
@@ -82,7 +82,7 @@ Then there is an integer $n_* > M$ with this property. For every $M' \ge n_*$ wi
 
 Status: a result of this project from the round 25 research notes, checked by two referee reports on them. One of the reports adds the observation that only part 2 needs a large level, and we state part 1 separately for this reason. The proof rests on Proposition 9.22.7, Lemma 9.22.8 and Sections 9.21 to 9.23, in particular on Proposition 9.23.20, Corollary 9.23.23 and Lemma 9.22.14. The project's referees checked those results, and they have had no outside reading.
 
-This statement is not in Lean.
+This statement is not in Lean. Only the steps of the proof that are about exponents are in Lean, in `Singularity.T5TestTwoExponents` (tamnd/singularity-lean#1012): `weightedSum_pos` and `weightedSum_le` (Step 1), `step_two_bound` (Step 2), `exists_target_index` (Step 3, the choice of $n_*$), and `exists_deeper_level` and `step_four_bound` (Step 4). The finiteness of the set $E_1$ is `finite_coincidences_one`.
 
 *Proof.* We first prove part 2 from part 1, since this shows where (F-a) comes from.
 
@@ -132,7 +132,7 @@ So Conjecture 9.22.35 is true.
 
 Status: a result of this project from the round 25 research notes, checked by two referee reports on them. We apply the repairs of the reports: the degree $0$ case is cited from Lemma 9.23.17, part 2, and the proof notes that "there is no pair" belongs to case (a). The proof rests on Proposition 9.22.7, Lemma 9.22.8 and Sections 9.21 to 9.23. The project's referees checked those results, and they have had no outside reading.
 
-This statement is not in Lean.
+Lean: the statement for one $\Delta$ is `Singularity.T5TestTwoHahn.RemovalLemmaPoly` (tamnd/singularity-lean#1016), and it is open in Lean. `Singularity.T5TestTwoRemoval.removalLemmaPoly_of_negPartReduction` (tamnd/singularity-lean#1028) proves it for $\Delta$ of odd index from the open statement `Singularity.T5TestTwoRemoval.NegPartReduction`, through Lemma 9.22.8. That statement says that for each $c \in K_\Delta[Y] \cap \varphi(H_\Delta)$ there is $b \in B_\Delta$ such that $c - \varphi(b)$ has only finitely many support points below $0$. In the handbook this is the output of the reduction loop of Section 9.23 together with Theorem 9.31.2. In Lean the exponents are real numbers, and $H_\Delta$ is the subfield of `HahnSeries ℝ k` of the series with support in $\Delta$.
 
 *Proof.* The inclusion $\varphi(B_\Delta) + \mathcal O_{B_\Delta} \subseteq \varphi(L_\Delta)$ is Lemma 9.23.17, part 2.
 
@@ -163,7 +163,7 @@ Section 9.23 treats the passage from $K_\Delta[Y]$ to $B_\Delta = K_\Delta(Y)$ a
 
 Status: a result of this project from the round 25 research notes, checked by two referee reports on them. We give the shorter proof of one of the reports. It uses only that $K_\Delta$ contains a monomial of each value in $\Delta$, and it needs no result from outside the handbook.
 
-This statement is not in Lean.
+Lean: `Singularity.T5TestTwoHahn.exists_poly_approx` (tamnd/singularity-lean#1016), for every subgroup $\Delta$ of $\mathbb{R}$ that contains $\Gamma_0$, of odd index or not. In Lean the exponents are real numbers, and $B_\Delta$ is a subfield of `HahnSeries ℝ k`.
 
 *Proof.* Since $Y$ is transcendental over $K_\Delta$, we can write $c = f(Y)/g(Y)$ with $f, g \in K_\Delta[X]$ and $g(Y) \ne 0$. If $f(Y) = 0$, take $P = 0$. The element $g(Y)$ lies in $H_\Delta = k((u^\Delta))$, so it has a leading term $a = \kappa u^\gamma$, with $\kappa \in k^\times$ and $\gamma = \nu(g(Y)) \in \Delta$. Since $K_\Delta = k(u^g : g \in \Delta)$, the monomial $a$ lies in $K_\Delta$. Put
 $$\rho = a^{-1}g(Y) - 1 \in K_\Delta[Y].$$
@@ -178,7 +178,7 @@ $$\varphi(H_\Delta) \cap B_\Delta = \varphi(B_\Delta) + \mathcal O_{B_\Delta}.$$
 
 Status: a result of this project from the round 25 research notes, checked by two referee reports on them. One report notes that the proof needs Corollary 9.31.3 in all degrees, since the degree of the approximation $P$ is not bounded in terms of $c$. The proof rests on Proposition 9.22.7, Lemma 9.22.8 and Sections 9.21 to 9.23. The project's referees checked those results, and they have had no outside reading.
 
-This statement is not in Lean.
+Lean: the statement for one $\Delta$ is `Singularity.T5TestTwoHahn.RemovalLemma`, and the statement for every $k$ and every $\Delta$ of odd index is `Singularity.T5TestTwoHahn.RemovalLemmaStatement` (tamnd/singularity-lean#1016). Both are open in Lean. `Singularity.T5TestTwoHahn.removalLemma_of_poly` proves the theorem from Corollary 9.31.3 (`RemovalLemmaPoly`), as in the proof below, and `Singularity.T5TestTwoHahn.removal_supset` proves the inclusion $\supseteq$ with no further hypothesis. `Singularity.T5TestTwoRemoval.removalLemma_of_negPartReduction` and `Singularity.T5TestTwoRemoval.removalLemmaStatement_of_negPartReduction` (tamnd/singularity-lean#1028) prove the theorem from the open statement `Singularity.T5TestTwoRemoval.NegPartReduction` of Corollary 9.31.3, and from its form `NegPartReductionStatement` for every $k$ and every $\Delta$ of odd index.
 
 *Proof.* First a fact about elements of positive value. Let $o \in H_\Delta$ with $\nu(o) > 0$. The values $2^j\nu(o)$ tend to infinity, so the family $(o^{2^j})_{j \ge 0}$ is summable in $H_\Delta$: a bounded part of the union of the supports meets only finitely many of them, so the union is well ordered and each point lies in finitely many supports. Put $y = \sum_{j \ge 0}o^{2^j}$. In characteristic $2$, $y^2 = \sum_{j \ge 1}o^{2^j}$, so $y^2 + y = o$. So $o \in \varphi(H_\Delta)$.
 
@@ -194,7 +194,7 @@ This also settles the elements that Proposition 9.22.28 leaves open: the element
 
 Status: a result of this project from the round 25 research notes, checked by two referee reports on them. We apply the repairs of the reports: the statement is made for every algebraically closed $k$, Questions 9.20.33 and 9.21.28 are answered only for $k = \overline{\mathbb{F}}_2$, where they are posed, and the chain of results below names Theorem 9.21.9. The proof rests on Proposition 9.22.7, Lemma 9.22.8 and Sections 9.21 to 9.23. The project's referees checked those results, and they have had no outside reading.
 
-This statement is not in Lean.
+Lean: only the statement is in Lean. Item 5 of Theorem 9.21.16 for this $L$ is the open statement `Singularity.T5TestTwoHahn.AlgMaxStatement` (tamnd/singularity-lean#1016): for every algebraically closed $k$ of characteristic $2$, each element of $H$ that is algebraic over $B$ lies in the closure of $B$. Its proof needs henselizations in $H$, Proposition 9.22.7 and Theorem 9.21.16, which are not in Lean.
 
 *Proof.* Theorem 9.31.6 holds for every $\Delta$ of odd index. Proposition 9.22.7, part 6, says that $L$ is algebraically maximal if and only if $\varphi(H_\Delta) \cap B_\Delta = \varphi(B_\Delta) + \mathcal O_{B_\Delta}$ for every such $\Delta$. So $L$ is algebraically maximal, which is item 1 of Theorem 9.21.16. That theorem gives the items 2 to 7. For $k = \overline{\mathbb{F}}_2$, Question 9.21.28 asks for item 6, so its answer is yes. Question 9.20.33 asks whether $h(B) = L$ has an immediate algebraic extension in $\mathbb{M}$ that is not contained in its completion. Such an extension would be a proper immediate algebraic extension, and $L$ has none. So the answer is no. $\square$
 
@@ -285,7 +285,7 @@ Modulo $2\Gamma_0$ this is $\sqrt2(1 + (m + 1)\sqrt2) = \sqrt2 + 2(m + 1) \equiv
 
 Status: a remark of this project from the round 25 research notes, checked by two referee reports on them. Its three claims are proved by the results named in it.
 
-This statement is not in Lean.
+Lean: the identity is `Singularity.T5TestTwoExponents.lam_pow_succ_sub_lam_pow`, and the first reason, $\sqrt2\lambda^m \ne 2^j\lambda^n$ for all $j \ge 0$ and all integers $m$ and $n$, is `Singularity.T5TestTwoExponents.sqrt_two_mul_lam_zpow_ne` (tamnd/singularity-lean#1012). The rest is not in Lean.
 
 The proofs of Theorems 9.31.2 and 9.31.6 use few properties of the exponents $-\lambda^n$ of $Y$: they are distinct and of odd type, sums of a bounded number of the $\lambda^m$ have the finiteness of Lemma 9.23.15, and elements of $K_\Delta$ have the support property of Lemma 9.23.16. One may hope that the same proof gives algebraic maximality for the henselization of $K_0(\sum_nu^{-\delta_n})$ for other sequences $\delta_n$ that decrease to $0$. The next example shows that this is false without a further hypothesis. The Artin-Schreier part may carry over, but algebraic maximality also needs the absence of immediate purely inseparable extensions, which for $Y$ is Theorem 9.21.9.
 
@@ -359,7 +359,8 @@ The Test 2 family is closed: every field of the family lies in cell 3 and has M.
 - Corollary 9.31.8, part 1, for $\vartheta^\circ \ne \vartheta$ also rests on Section 9.30.
 - Conjecture 9.22.35 is true (Corollary 9.31.3). For $k = \overline{\mathbb{F}}_2$, Question 9.21.28 has the answer yes, Question 9.20.33 the answer no, and Question 3.59.23 the answer yes (Corollaries 9.31.7 and 9.31.8). Questions 9.23.27 and 9.22.36 are open in their literal form.
 - Section 9.33 generalizes Example 9.31.12 to every $p$ (Proposition 9.33.30), proves the heuristic part of Remark 9.31.13 for $p = 2$ under (H0), (H2) and (SEP) (Theorem 9.33.36), and sharpens the last two sentences of Remark 9.31.13 (Remark 9.33.44). The results of Section 9.33 come from the round 26 research notes and two referee reports on them.
-- None of the statements of this section is in Lean.
+- Lemma 9.31.1 and Lemma 9.31.5 are in Lean (tamnd/singularity-lean#1012 and #1016). Corollary 9.31.3 and Theorem 9.31.6 are proved in Lean only from the open statement `NegPartReduction` (tamnd/singularity-lean#1028). Corollary 9.31.7 is only stated in Lean. The steps of the proof of Theorem 9.31.2 that are about exponents, and parts of Remark 9.31.11, are in Lean. The Lean lines give the details.
+- Exercises 1 and 2 are in Lean, in `Singularity.T5TestTwoExponents` (tamnd/singularity-lean#1012). Exercise 1 is `lam_pow_three`, `lam_pow_four` and `lam_pow_lt_one_div_fourteen_iff`. Exercise 2 is `infinite_coincidences_one_zero` and `finite_coincidences_one`. None of the other statements of this section is in Lean.
 - No outside expert has read this section.
 
 ### Notes and references

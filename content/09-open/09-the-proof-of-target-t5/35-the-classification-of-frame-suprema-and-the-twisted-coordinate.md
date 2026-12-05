@@ -81,7 +81,7 @@ $$p\operatorname{dist}(\vartheta, L) = \sup_{c \in L}\nu(u - c^p) \le m.$$
 
 Status: a result of this project from the p5 research notes, checked by the referee report on them.
 
-This statement is not in Lean.
+Lean: `Singularity.T5FrameClassification.val_eval_sub_pow_lt` (tamnd/singularity-lean#1047) gives $\nu(U(W) - c^p) < w_i(U)$ for each $i \ge 1$ with $p \nmid i$ and $w_i(U)$ finite, so the first claim. The second claim is `Singularity.T5FrameClassification.nsmul_le_weight`, and `Singularity.T5FrameClassification.nsmul_val_sub_lt` is the form $p\nu(\vartheta - c) < w_i(U)$. The Lean valuation is an abstract `AddValuation` on $\Omega$ with values in `WithTop ℝ`, and the frame axioms are the fields of `IsFrame`.
 
 *Proof.* By Lemma 9.26.10, part 1 (Lemma 4.5.8 over $B$), there is $C \in B[X]$ with $p\nu(c - C(W)) > m$. Put $Q = U - C^p$. By (HD1), $Q^{[i]} = U^{[i]}$ for $p \nmid i$. So $w_i(Q) = w_i(U)$ for these $i$, and $Q$ is not constant, because some $U^{[i]}(W)$ with $p \nmid i$ is not $0$. By (Str), $\nu(Q(W)) < \mu_Q \le m$. Now
 $$U(W) - c^p = Q(W) + (C(W)^p - c^p),$$
@@ -99,7 +99,7 @@ So $D_B(g) = \min(\xi, \chi)$, and it is attained. If $\lambda \in \Gamma$, then
 
 Status: a result of this project from the p5 research notes, checked by the referee report on them. We use the repair on the scope of the t-coordinate exclusion from the report: it needs $\lambda \in \Gamma$.
 
-Lean: `Singularity.T5FrameNormalization.not_value_of_attained`, `Singularity.T5FrameNormalization.frameSup_of_le_of_attained` and `Singularity.T5FrameNormalization.frameSup_eq_min_of_attained` (tamnd/singularity-lean#1003). Part 1 is `Singularity.T5FrameSuprema.frameSup_of_lt`. The Lean valuation is an abstract `AddValuation` on $\Omega$ with values in `WithTop ℝ`, and the frame axioms are the fields of the structure `IsFrame`. Part 0 has the hypothesis `hres` that the residue field is algebraically closed. The t-coordinate exclusion of part 2 is not in Lean.
+Lean: `Singularity.T5FrameNormalization.not_value_of_attained`, `Singularity.T5FrameNormalization.frameSup_of_le_of_attained` and `Singularity.T5FrameNormalization.frameSup_eq_min_of_attained` (tamnd/singularity-lean#1003). Part 1 is `Singularity.T5FrameSuprema.frameSup_of_lt` (tamnd/singularity-lean#994), in this form: $D_B(g) = \xi$, it is attained, and $[g]_L$ contains $F_b(W)$ for some $b \in B$ with $M(F_b) = \{1\}$ and $\mu_{F_b} = \xi$. That $F_{b_0}(W)$ is a t-coordinate is not in Lean. The Lean valuation is an abstract `AddValuation` on $\Omega$ with values in `WithTop ℝ`, and the frame axioms are the fields of the structure `IsFrame`. Part 0 has the hypothesis `hres` that the residue field is algebraically closed. The t-coordinate exclusion of part 2 is not in Lean.
 
 *Proof.* (0) Since $\delta$ is finite, $\vartheta \notin B$, and $\nu(\vartheta - b) \le \delta$ for each $b \in B$. Assume that $\delta \in \Gamma$. Take a monomial $m \in K_0$ with $\nu(m) = \delta$. The residue field of $B(\vartheta)$ is algebraic over $k$, so it is $k$. So there is $c \in k$ with $\nu((\vartheta - b_0)/m - c) > 0$. Then $\nu(\vartheta - b_0 - cm) > \delta$, and $b_0 + cm \in B$. This contradicts the definition of $\delta$. So $\delta \notin \Gamma$. Also $p\delta = \nu(u - b_0^p) \in \Gamma$, and $p\delta \notin p\Gamma$ since $\delta \notin \Gamma$.
 
@@ -145,7 +145,7 @@ Moreover, if $\chi > 0$ and $\xi > 0$, then $[g]_L$ meets $B$. In case (i) with 
 
 Status: a result of this project from the p5 and p6 research notes, checked by the referee reports on them. We use the remark on part 0 from the report on the p6 notes: if $\vartheta + a_1 = 0$, then $\vartheta \in B$.
 
-Lean: `Singularity.T5FrameNormalization.exists_dominant_of_nonneg` and `Singularity.T5FrameNormalization.meets_of_pos` (tamnd/singularity-lean#1003). The first is case (i) for $\chi \ge 0$ and $\xi < 0$. The second is the sentence for $\chi > 0$ and $\xi > 0$. It has the hypothesis `hhens` that the elements of positive value lie in $\wp(L)$, which is Lemma 4.2.19. The Lean valuation is an abstract `AddValuation` on $\Omega$ with values in `WithTop ℝ`, and the frame axioms are the fields of `IsFrame`. The rest of the theorem is not in Lean.
+Lean: `Singularity.T5FrameNormalization.exists_dominant_of_nonneg` and `Singularity.T5FrameNormalization.meets_of_pos` (tamnd/singularity-lean#1003), and `Singularity.T5FrameSuprema.frameSup_of_lt` (tamnd/singularity-lean#994). The first is case (i) for $\chi \ge 0$ and $\xi < 0$, and the third is case (i) for $\chi < 0$. In these cases Lean gives some $b \in B$ such that $F_b(W)$ lies in $[g]_L$, with $M(F_b) = \{1\}$ and $\mu_{F_b} = \xi$. That $F_b(W)$ is a t-coordinate needs Lemma 9.26.10, part 2, which is not in Lean. The second is the sentence for $\chi > 0$ and $\xi > 0$. It has the hypothesis `hhens` that the elements of positive value lie in $\wp(L)$, which is Lemma 4.2.19. The Lean valuation is an abstract `AddValuation` on $\Omega$ with values in `WithTop ℝ`, and the frame axioms are the fields of `IsFrame`. The rest of the theorem is not in Lean.
 
 *Proof.* Let $\delta$ be finite. We showed after Definition 9.35.1 that $\xi \le \chi/p$, with equality exactly when $-a_1$ attains $\delta$.
 
@@ -393,7 +393,7 @@ The number $\gamma_1$ measures how much worse the $p$-th root of $u = at_1 + et_
 
 Status: a result of this project from the p5 research notes, checked by the referee report on them.
 
-This statement is not in Lean.
+Lean: part 1 is `Singularity.T5FrameClassification.nsmul_dist_le` and `Singularity.T5FrameClassification.gamma_nonneg`, and part 2 is `Singularity.T5FrameClassification.gamma_add_pos` (tamnd/singularity-lean#1047). The step of the proof of part 2 that applies (Str) to $Q$ is `Singularity.T5FrameClassification.val_add_lt`. The Lean statements are for two abstract frames $(B_2, N_2, t_1)$ and $(N_1, N_2, t_2)$. The coefficients $a$ and $b$ lie in $N_1 \cap B_2$, and each other coefficient needs to lie only in $B_2$ or in $N_1$, as its frame asks. In part 2 the numbers $\delta_1$ and $\delta_2$ can be any real numbers. The Lean valuation is an abstract `AddValuation` on $\Omega$ with values in `WithTop ℝ`, and the frame axioms are the fields of `IsFrame`.
 
 *Proof.* (1) In $\mathcal{F}_1$, $u = U(t_1)$ with $U = aX + eX^p \in B_2[X]$. Lemma 9.35.2 in $\mathcal{F}_1$ gives $p\operatorname{dist}(u^{1/p}, N_2) \le w_1(U) = \nu(a) + \lambda_1$. Since $N_1 \subseteq N_2$, $\delta_2 \le \operatorname{dist}(u^{1/p}, N_2)$. So $\gamma_1 \ge 0$. In the same way $u' = U'(t_2)$ with $U' = bX + eX^p \in N_1[X]$, and Lemma 9.35.2 in $\mathcal{F}_2$ gives $p\delta_1 \le \nu(b) + \lambda_2$.
 
@@ -426,7 +426,7 @@ So $\delta_2$ and $\delta_1$ are finite. If $\delta_2$ is not attained, then $ax
 
 Status: a result of this project from the p5 research notes, checked by the referee report on them. We use the repairs of the report: the values of $\nu(t_2)$ and $\nu(\tau)$ need $\kappa_1 \ne 0$, and the lemma uses only $\operatorname{dist}(\tau, B_2) = 0$, not attained, which holds for every $\kappa \notin X$.
 
-This statement is not in Lean.
+Lean: the formula and the claims on attainment are proved for every $p$ from the open statement `Singularity.T5FrameClassification.ParitySplit` (tamnd/singularity-lean#1047). For $\eta^p = w + o$, `Singularity.T5FrameClassification.nsmul_dist_eq_min` gives $p\operatorname{dist}(\eta, N) = \min(\operatorname{dist}(w, N^p), \nu(o))$, `Singularity.T5FrameClassification.dist_attained_iff` gives the attainment, and `Singularity.T5FrameClassification.nsmul_dist_eq_of_not_attained` gives the case where the distance is not attained. `ParitySplit` says that $\nu(w + o - c^p) = \min(\nu(w - c^p), \nu(o))$ for each $c \in N$. In $H$ this follows from the supports of $u_{ev}$ and $u_{od}$, but the Hahn field $H$ is not in Lean. The Lean valuation is an abstract `AddValuation` on $\Omega$ with values in `WithTop ℝ`, and the frame axioms are the fields of `IsFrame`. The claims on the data (S2) are not in Lean.
 
 *Proof.* For $c \in N$, $c^2$ has its support in $2\Gamma$, because the Frobenius map of $H$ squares the coefficients and doubles the exponents. So $\nu(u - c^2) = \min(\nu(u_{ev} - c^2), \nu(u_{od}))$, and $\nu(u - c^2) = 2\nu(u^{1/2} - c)$. We take the supremum over $c$. If $\operatorname{dist}(u_{ev}, N^2) > \nu(u_{od})$, some $c$ gives the value $\nu(u_{od})$, which is the maximum. If $\operatorname{dist}(u_{ev}, N^2) < \nu(u_{od})$, the supremum is $\operatorname{dist}(u_{ev}, N^2)$, and it is attained exactly when this distance is attained. If the two are equal and $\operatorname{dist}(u_{ev}, N^2)$ is not attained, each $c$ gives $\nu(u_{ev} - c^2) < \nu(u_{od})$, and the supremum is not attained. If they are equal and the distance is attained, the supremum is attained.
 
@@ -436,7 +436,7 @@ The data. The exponents of $ax_2x^{2\delta_i}$ have the parity of $ax_2$ for all
 
 Status: a result of this project from the p5 research notes, checked by the referee report on them. The report notes that the proof uses Lemma 9.35.16 only for parities, so it holds for every $\kappa \notin X$.
 
-This statement is not in Lean.
+This statement is not in Lean. Only the step where $\gamma_1 = \gamma_2 = 0$ excludes the two obstructions at once is in Lean, as `Singularity.T5FrameClassification.not_double_obstruction` (tamnd/singularity-lean#1047). The case of two unattained distances is `Singularity.T5FrameClassification.not_double_unattained` (Theorem 9.35.21).
 
 *Proof.* By Lemma 9.32.11, parts 4 and 5, $\mathcal{F}_1$ and $\mathcal{F}_2$ are frames. Assume that both are obstructed. If $\delta_2$ is attained, Theorem 9.35.3, part 2, applies in $\mathcal{F}_2$ with $a_0 = 0$, so (Sm) holds, and Lemma 9.35.6 makes $[g]_{N_2}$ ramified. Then $g$ is not a defect step. The same holds if $\delta_1$ is attained, since $a'_0 = 0$. So neither is attained. By Lemma 9.35.16, $ax_2$ is even and $2\delta_2 = \nu(a) + 1 = \nu(a) + \lambda_1$, so $\gamma_1 = 0$. Also $b$ is even and $2\delta_1 = \nu(b) = \nu(b) + \lambda_2$, so $\gamma_2 = 0$. This contradicts Theorem 9.35.15, part 2. $\square$
 
@@ -513,7 +513,7 @@ and $\operatorname{dist}(\vartheta, N_2) = \delta_2$. In the same way, let $u' =
 
 Status: a result of this project from the p7 research notes, checked by the referee report on them.
 
-This statement is not in Lean.
+Lean: `Singularity.T5FrameClassification.nsmul_dist_eq` (tamnd/singularity-lean#1047) proves the first claim from the open statement `Singularity.T5FrameClassification.OddWeightLowerBound`, the lower bound $\nu(a) + \lambda_1 \le p\delta_2$ that the proof gets from Lemma 9.35.19. It gives $a \ne 0$, $p\delta_2 = \nu(a) + \lambda_1$ and $\operatorname{dist}(\vartheta, N_2) = \delta_2$. The upper bound needs no hypothesis (Lemma 9.35.2). The second claim is the same statement in the frame $\mathcal{F}_2$. `Singularity.T5FrameClassification.oddWeightLowerBound_of_parity` gives the lower bound from `ParitySplit` (Lemma 9.35.16). In Lean the coefficients $h$, $a$ and $e$ can lie in $B_2$. The Lean valuation is an abstract `AddValuation` on $\Omega$ with values in `WithTop ℝ`, and the frame axioms are the fields of `IsFrame`.
 
 *Proof.* The lower bound. By Lemma 9.35.19, part 5, $u_{ev} = h_{ev} + (at_1)_{ev} + e_{ev}t_1^p$. By parts 1 and 5, $D_{K_0}(h_{ev}) = \infty$, so $D_{N_1}(h_{ev}) = \infty$. Also $D_{K_0}(e_{ev}) = \infty$. Take $c_n \in K_0$ with $\nu(e_{ev} - c_n^p) \to \infty$. Then $\nu(e_{ev}t_1^p - (c_nt_1)^p) = \nu(e_{ev} - c_n^p) + p\nu(t_1) \to \infty$, and $c_nt_1 \in N_1$. So $D_{N_1}(e_{ev}t_1^p) = \infty$. By parts 2 and 5,
 $$D_{N_1}(u_{ev}) \ge D_{N_1}((at_1)_{ev}) \ge \operatorname{acc}((at_1)_{ev}) \ge \operatorname{acc}(at_1).$$
@@ -529,7 +529,7 @@ In the data (S2), the proof of Theorem 9.35.17 found $\gamma_1 = \gamma_2 = 0$ f
 
 Status: a result of this project from the p7 research notes, checked by the referee report on them.
 
-This statement is not in Lean.
+Lean: `Singularity.T5FrameClassification.not_double_unattained` (tamnd/singularity-lean#1047) proves it from the lower bounds of Theorem 9.35.20 in the two frames, that is from the open statement `Singularity.T5FrameClassification.OddWeightLowerBound` for $\mathcal{F}_1$ and for $\mathcal{F}_2$. The Lean statement uses the coefficients of Theorem 9.35.15. The Lean valuation is an abstract `AddValuation` on $\Omega$ with values in `WithTop ℝ`, and the frame axioms are the fields of `IsFrame`.
 
 *Proof.* In $\mathcal{F}_2$ ($W = t_2$, base $N_1$), $g = a_0 + a_1t_2 + ut_2^p$ with
 $$a_0 = c_{00} + c_{10}t_1 + c_{p0}t_1^p, \quad a_1 = c_{01} + c_{11}t_1 + c_{p1}t_1^p, \quad u = c_{0p} + c_{1p}t_1 + c_{pp}t_1^p.$$
@@ -665,7 +665,7 @@ The next proposition shows that the degree is not the right measure: the indices
 
 Status: a result of this project from the p7 research notes, checked by the referee report on them. We add the condition $0 < i$ in part 1, as the report asks.
 
-This statement is not in Lean.
+Lean: part 1 is `Singularity.T5FrameClassification.mem_dominantSet_eq_pow`, `Singularity.T5FrameClassification.weight_lt_weight_add` and `Singularity.T5FrameClassification.weight_one_lt_weight_natDegree`, and the first claim of part 2 is `Singularity.T5FrameClassification.dominantSet_C_mul_X_pow` (tamnd/singularity-lean#1047). The theorem of Lucas enters through `choose_pow_mul_modEq` and `dvd_choose_pow_mul`. The last sentence of part 2, that $cW^d$ is a t-coordinate, needs Lemma 9.26.10, part 2, and is not in Lean. The Lean valuation is an abstract `AddValuation` on $\Omega$ with values in `WithTop ℝ`, and the frame axioms are the fields of `IsFrame`.
 
 *Proof.* (1) This is Proposition 9.26.18, part 2, for the t-element $W$ over $B$. For $p \nmid d$, $\binom{d}{1} = d$ is not $0$ in $k$.
 
@@ -757,7 +757,7 @@ both in $F'$. Then $F(t_2) = \big(\sum_jG_j(t_2)\theta^j\big)^p$, $F^{[1]}(t_2) 
 
 Status: a result of this project from the p6 research notes, checked by the referee report on them.
 
-This statement is not in Lean.
+Lean: part 1 is `Singularity.T5FrameClassification.hasseDeriv_linPoly_pow_of_lt` and `Singularity.T5FrameClassification.hasseDeriv_p_linPoly_pow`, part 2 is `Singularity.T5FrameClassification.hasseDeriv_sum_pow_mul_linPoly`, and part 3 is `Singularity.T5FrameClassification.eval_sum_pow_mul_linPoly` (tamnd/singularity-lean#1047). In Lean $F_a$ is `linPoly p A C B`, and part 3 has $B = \beta^p$ and $F_a(t_2) = \theta^p$ as hypotheses.
 
 *Proof.* The polynomial $F_a$ has $F_a^{[1]} = C$ and $F_a^{[p]} = B$, and $F_a^{[i]} = 0$ for $1 < i < p$ and for $i > p$, because $\binom{p}{i} = 0$ in $k$ for $0 < i < p$ (Lucas). The Leibniz rule for $j$ factors says that $(F_a^j)^{[n]}$ is the sum, over the ordered tuples $(i_1, \dots, i_j)$ with $i_1 + \dots + i_j = n$, of the products $F_a^{[i_1]}\cdots F_a^{[i_j]}$. Only the tuples with entries in $\{0, 1, p\}$ contribute. (1) For $1 \le i < p$ the entries are $0$ and $1$, with exactly $i$ ones. There are $\binom{j}{i}$ such tuples, and each gives $C^iF_a^{j - i}$. For $n = p$, a tuple of $j < p$ entries from $\{0, 1, p\}$ with the sum $p$ cannot have only zeros and ones, because it has fewer than $p$ entries. So it has exactly one entry $p$ and all other entries $0$. There are $j$ such tuples, and each gives $BF_a^{j - 1}$.
 
@@ -994,7 +994,8 @@ Two lines are now the natural continuation. The first is the double unattained o
 
 - Lemma 9.35.2, Theorem 9.35.3, Proposition 9.35.8, Proposition 9.35.9, Corollary 9.35.10, Theorem 9.35.13, Theorems 9.35.15 to 9.35.17 and Theorem 9.35.34 come from the p5 research notes. Theorem 9.35.4, Lemma 9.35.6 and Corollary 9.35.14 come from the p5 and p6 research notes. Lemma 9.35.5, Corollary 9.35.7, Proposition 9.35.11, Corollary 9.35.12, Theorem 9.35.18, Lemma 9.35.30, Theorem 9.35.31, Proposition 9.35.32, Theorem 9.35.33, Example 9.35.35 and Proposition 9.35.36 come from the p6 research notes. Lemma 9.35.19 to Theorem 9.35.29 come from the p7 research notes. Definition 9.35.1 collects notions from all three. A referee report checked each set of notes, and the section uses every repair of the reports. The Status line of each statement names the repairs it uses.
 - The reports rejected no result of the notes, so no result is dropped. Some proved results of the notes are not stated separately. The cases $p = 2$ of Theorem 9.35.31, Proposition 9.35.32 and Theorem 9.35.33, part 1, are in the p5 notes, and the general statements contain them. A p5 result on double obstructions in a subfamily of the four parameter family is not stated, because Theorem 9.35.17 decides the defect steps of that family. Some facts of the p6 and p7 notes appear only as remarks. The heuristic paragraphs of the notes are not in this section.
-- Parts of Theorem 9.35.3, Theorem 9.35.4, Proposition 9.35.8 and Proposition 9.35.9 are in Lean (tamnd/singularity-lean#1003, the module T5FrameNormalization), as their Lean lines say. None of the other statements of this section is in Lean.
+- Parts of Theorem 9.35.3, Theorem 9.35.4, Proposition 9.35.8 and Proposition 9.35.9 are in Lean (tamnd/singularity-lean#1003 and #994, the modules T5FrameNormalization and T5FrameSuprema), as their Lean lines say.
+- Lemma 9.35.2, Theorem 9.35.15 and Lemma 9.35.30 are in Lean (tamnd/singularity-lean#1047, the module T5FrameClassification). Proposition 9.35.26 is in Lean, except the last sentence of part 2. Lemma 9.35.16 is proved in Lean from the open statement `ParitySplit`, and Theorems 9.35.20 and 9.35.21 from the open statement `OddWeightLowerBound`. One step of Theorem 9.35.17 is in Lean. The fact (Str) of the setting is `Singularity.T5FrameClassification.val_eval_lt_minWeight`. The Lean lines give the details. None of the other statements of this section is in Lean.
 - No outside expert has read this section.
 
 ### Notes and references
