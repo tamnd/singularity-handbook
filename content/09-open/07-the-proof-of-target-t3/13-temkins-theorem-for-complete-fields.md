@@ -616,7 +616,7 @@ Lean: part 1 is `Singularity.T3TameClosureType.isTameClosed_closure` (tamnd/sing
 
 (2) The field $C$ is closed, and it is algebraically closed by (F6). It contains $k_t \subseteq \tilde k$, so it contains $k_m$ and each element of $\Omega$ that is algebraic over $k_m$. So $\tilde k \subseteq \tilde k_m \subseteq C$. Since $\tilde k$ is dense in $C$, the closure of $\tilde k_m$ is $C$. For $x \in \Omega$ we get $\operatorname{dist}(x, \tilde k) \le \operatorname{dist}(x, \tilde k_m) \le \operatorname{dist}(x, C)$. Let $c \in C$ and let $B$ be a real number. There is $a \in \tilde k$ with $\nu(c - a) > B$, and then $\operatorname{dist}(x, \tilde k) \ge \nu(x - a) \ge \min(\nu(x - c), B)$. Since $B$ is arbitrary, $\operatorname{dist}(x, \tilde k) \ge \nu(x - c)$. So $\operatorname{dist}(x, \tilde k) \ge \operatorname{dist}(x, C)$, and the three distances are equal. $\square$
 
-The next lemma is Temkin's first reduction. Step 1 of the proof of [Tem13, Theorem 3.2.3] says that $K_m$ is split over $k_m$ by Corollary 3.1.11 there. That corollary needs that $k_m$ is algebraically closed in $K_m$, and the proof in [Tem13] does not show this. Part 3 below proves the split property directly, from the split property of the finite steps $K_M$.
+The next lemma is Temkin's first reduction. Step 1 of the proof of [Tem13, Theorem 3.2.3] says that $K_m$ is split over $k_m$ by Corollary 3.1.11 there. That corollary needs that $k_m$ is algebraically closed in $K_m$, and we did not find a proof of this in [Tem13]. Part 3 below proves the split property directly, from the split property of the finite steps $K_M$.
 
 **Lemma 7.13.33 (the base change to the tame closure).** Assume (D), and let $z$ be as in Definition 7.13.12, part 3, for $K$ over $k$.
 
@@ -687,7 +687,7 @@ So $\theta$ lies in the closure of $N$, which is $N$. Hence $K_M = N$.
 
 Step 4: the tame descent. We apply Theorem 7.4.41, part 1, with $\kappa = k$, $\mathbb{M} = K$ and $l = M$. The hypotheses are those of Lemma 7.4.39, and we checked them in the proof of Lemma 7.13.33, part 1. Here $\mathbb{M}_l = K_M$ is the closure of $l(Y)$ by Step 3. So there is $T \in K$ such that $K$ is the closure of $k(T)$.
 
-The proof of Theorem 7.4.41 uses two quoted inputs. Theorem 7.4.37 is Proposition 7.13.5. The fact that $G = \operatorname{Gal}(M | k)$ is abelian (Lemma 7.4.39, part 4) holds here by Lemma 7.13.31, part 2, because $M$ is a Kummer field. So no quoted input is left. $\square$
+The proof of Theorem 7.4.41 used two quoted inputs, and both are now proved. Theorem 7.4.37 is Proposition 7.13.5. The fact that $G = \operatorname{Gal}(M | k)$ is abelian (Lemma 7.4.39, part 4) holds here by Lemma 7.13.31, part 2, because $M$ is a Kummer field. So no quoted input is left. $\square$
 
 ### The assembly
 
