@@ -1,7 +1,7 @@
 ---
 title: "The local problem at closed points: a toric obstruction and a toroidal route"
 nodes: [SG000000BV, SG000000CC, SG000000CD, SG000000CE, SG0000001J]
-sources: [KKMS, Kat94, Niz06, CLS11, Har, Mat, Stacks, EGA4]
+sources: [KKMS, Kat94, Niz06, CLS, Har, Mat, Stacks, EGA4]
 status: drafted
 drafted_by: writer
 reviewed_by: []
