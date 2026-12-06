@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.14.26] - 2026-12-06
+
 ### Added
 
 - Volume 9, Chapter 11 (The proof of Target T7): Section 11.48 (Pairs over a field that is not rational), on Problem 11.46.8. The pair condition on one good ring is the equality of a field $L_a$ with the field of the parameters, with a trace form, a Galois form and a form for simple extensions (Theorems 11.48.1 and 11.48.3), and one good ring never suffices over a field that it does not generate (Proposition 11.48.2). The non-rational field of Example 11.46.6 gets good rings of Artin-Schreier type, given only the claim of Corollary 6.10.17 (Proposition 11.48.4), and several classes of steps over it are unobstructed (Corollary 11.48.5, Example 11.48.6). A toric chart shows that the step of case D with $a_1 = x_2^pUW + x_3^pV$ is unobstructed for each choice of the values. A referee check removed the claim that this step is open when $\nu(x_2) > \nu(x_3)$. Problem 11.48.7 asks the question for all steps of case D that come from the surface. Exercises with solutions, and two independent sympy checks. The section of solutions becomes Section 11.49.
