@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Chapter 11 (The proof of Target T7): Section 11.51 (The form F(z) under steps and a field without this form), on Problem 11.49.10. The free rank $h(E)$, the rank of $\operatorname{Hom}(\Gamma_E, \mathbb{Z})$, is at least $m - m_1$ for a field of the form $F(z)$ and does not change under steps (Lemma 11.51.2 and Theorem 11.51.4). With [Kuh10c, Theorem 1.6], the rational field with the value group $\bigoplus_i\mathbb{Z}[1/p]\gamma_i$ is a wild field of the Setting with $m = 3$, a good ring and $h = 0$, so no field of a tower of steps over it has the form of Theorem 11.49.4; this answers Problem 11.49.10, part 3, in the negative with no claim, and also gives a field with $\rho = m - 1$ and $h = 1$ and a field $F_1$ with $m_1 = 2$ and $\rho(F_1) = 0$ for Theorem 11.29.8 (Theorem 11.51.5). Generators linear in one monomial variable keep the form with the same surface field (Theorem 11.51.6 and Corollary 11.51.7); for generators in $F(z^p)$ with independent differentials, as $a_1$, the surface field must change (Proposition 11.51.8, Corollary 11.51.9 and Example 11.51.10). Problem 11.51.13 states what stays open. Solutions to Exercises 11.51.1 to 11.51.7, a sympy script with 9360 checks and a second, independent script with 8267 checks, Status updates of Problems 11.49.10, 11.44.10 and 11.29.17, and entries in Sections 11.9 and 11.10 and the intro. The section of solutions becomes Section 11.52.
+
 ## [0.14.28] - 2026-12-06
 
 ### Added
