@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.14.48] - 2026-12-07
+
 ### Added
 
 - Volume 9, Chapter 9 (The proof of Target T5): Section 9.107 (The bi-closed residue at deficit two), on issue #724. R_bi at deficit two is the class of the fields of (O) with $\delta = 2$ that are Krasner approximable in neither order, split into the types DD, DP and PP. The doubly inseparable case, dense weak orders and their budgets, and Artin-Schreier designs: the depth dichotomy, no design of uniform depth, and (W2) gives Krasner approximability. The field $F_\pi$ is Krasner in the order $(t_1, t_2)$ for every $p$ and every admissible choice, so M($F_\pi$) holds and $F_\pi$ is never in R_bi. At $p = 2$ the budget law and the depth dichotomy are exact, which gives exact laws for the depths of a design, and every design with $\delta = 2$ has data of T5-R. Section 9.105 now records the answers to its open items 3 and 5.
