@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.14.19] - 2026-12-06
+
 ### Added
 
 - Volume 9, Chapter 11 (The proof of Target T7): Section 11.44 (Toric processes over wild fields), on Problem 11.35.11, part 1. Given the claim of Lemma 11.42.11, an infinite toric process forces a finitely generated value group, so each toric Newton process over a field whose value group is not finitely generated stops. A criterion with no claim says when a good ring carries a pair. So, given the claim, a step over such a field is unobstructed if and only if some good ring has parameters $(x, t)$ with $E \cdot da \cap \Omega_{k(x, t)} \ne 0$, and each step over the field of Example 11.29.13 is unobstructed, given also the claim of Corollary 6.10.17. The results are about the method: they give no new case of local uniformization. Section 11.29 now points to this result. Problem 11.44.10 states what stays open. Solutions to the six exercises, pointers in Sections 11.9, 11.10, 11.29 and 11.35 and in the introduction. Checked with sympy (1726 assertions).
