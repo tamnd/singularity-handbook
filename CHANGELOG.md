@@ -4,6 +4,14 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Chapter 14 (The assembly of the open problem): Section 14.19 (The exceptional divisors of a monomialization). It defines the exceptional primes of height one of a regular local ring over a smaller one (Definition 14.19.1) and proves that the denominator ideal of Lemma 14.18.10 contains a monomial in a regular system of parameters exactly when these primes are coordinate hyperplanes (Theorem 14.19.3). So DM is a condition on the exceptional primes of one later state, with no denominator (Corollary 14.19.4). Toric charts keep the condition (Lemma 14.19.5 and Proposition 14.19.6), and a later state of the property M can fail it in rank one (Example 14.19.7). The statement PR of principalization along the valuation gives DM (Proposition 14.19.10), and PR and DM hold in transcendence degree at most 3, given [CJS20, Corollary 0.4] (Theorem 14.19.11). Questions 14.17.6 and 14.18.12 have a positive answer in transcendence degree at most 3 (Corollary 14.19.12) and stay open in general. Question 14.19.14 is their equivalent form in terms of exceptional primes. A new ledger row PR.
+
+### Changed
+
+- Volume 9, Sections 14.16, 14.17 and 14.18, the chapter introduction and the ledger: the status of Questions 14.17.6 and 14.18.12, Remarks 14.16.13 and 14.18.13 and the row DM now point to Section 14.19. The questions stay open, with a positive answer in transcendence degree at most 3. Remark 14.14.16 does not change, because the route does not change.
+
 ## [0.14.19] - 2026-12-06
 
 ### Added

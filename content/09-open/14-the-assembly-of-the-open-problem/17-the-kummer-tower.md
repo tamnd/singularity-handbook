@@ -115,11 +115,11 @@ Lean: not in Lean.
 
 **Question 14.17.6 (does M give DM?).** Let $(K, \nu)$ be a valued function field over $k$ whose value group has rational rank one. Does M($K$) imply DM($K$)?
 
-Status: open.
+Status: open. Section 14.19 answers it positively when $\operatorname{trdeg}_kK \le 3$ (Corollary 14.19.12), given [CJS20, Corollary 0.4].
 
 Lean: not in Lean.
 
-By Proposition 14.17.2, a positive answer would make DM and M equivalent in rational rank one, for fields with a state. Then statement 1 of Remark 14.14.16 for Example 14.9.20 would give DM($F_n$), and Corollary 14.16.10 would give local uniformization of that test valuation without statement 2. Remark 14.16.13 explains why the property M does not give a monomial denominator directly. Section 14.18 does not decide the question. It reduces it to one monomial element of a relative denominator ideal (Proposition 14.18.11), states the form for valuations of rank one (Question 14.18.12), and names the obstruction (Remark 14.18.13).
+By Proposition 14.17.2, a positive answer would make DM and M equivalent in rational rank one, for fields with a state. Then statement 1 of Remark 14.14.16 for Example 14.9.20 would give DM($F_n$), and Corollary 14.16.10 would give local uniformization of that test valuation without statement 2. Remark 14.16.13 explains why the property M does not give a monomial denominator directly. Section 14.18 does not decide the question. It reduces it to one monomial element of a relative denominator ideal (Proposition 14.18.11), states the form for valuations of rank one (Question 14.18.12), and names the obstruction (Remark 14.18.13). Section 14.19 makes the obstruction exact: DM asks that the exceptional prime divisors of the new local ring be coordinate hyperplanes (Corollary 14.19.4). It answers the question in transcendence degree at most 3 (Corollary 14.19.12), and it states the rest as Question 14.19.14, an equivalent form.
 
 ### The Kummer tower
 
@@ -237,7 +237,7 @@ The fields $F_n$ have M$^h$ of Definition 9.85.13 (Proposition 9.86.7). So a pos
 - It does not prove statement 1 of Remark 14.14.16 for either test valuation. Theorem 14.17.10 proves M along the tower with a level shift that depends on the degrees of the data.
 - It does not prove statement 2 of Remark 14.14.16, Iso($F_n/F$), DM($F_n$) or SD($F_N/F$) for any test valuation.
 - It does not prove local uniformization of $\nu$ on $F$ for either test valuation. Corollary 14.17.11 gives it on $F_N$, with $N$ depending on the finite set.
-- It does not decide whether M($K$) implies DM($K$) (Question 14.17.6), or whether local uniformization on $F$ implies DM($F_n$). Section 14.18 does not decide this either.
+- It does not decide whether M($K$) implies DM($K$) (Question 14.17.6), or whether local uniformization on $F$ implies DM($F_n$). Sections 14.18 and 14.19 do not decide this either. Section 14.19 decides the first question in transcendence degree at most 3 (Corollary 14.19.12), and this does not reach the fields $F_n$.
 - It does not decide whether the test valuations are in $\mathcal{D}_3$.
 - Proposition 14.17.2 needs rational rank one. The section does not relate DM and M for Example 14.9.22. Section 14.18 does this: Proposition 14.18.2 holds in each rank, and Corollary 14.18.7 is the analogue of Corollary 14.17.3 for Example 14.9.22.
 - It does not prove kernel K3, kernel G, kernel P or Target T0.
@@ -249,7 +249,7 @@ The fields $F_n$ have M$^h$ of Definition 9.85.13 (Proposition 9.86.7). So a pos
 - Proposition 14.17.2: proved here, given Lemma 14.17.1 and [Mat, Theorem 20.3].
 - Corollary 14.17.3: proved here, given Proposition 14.17.2, Theorem 14.14.13, Lemma 3.45.6, Corollary 14.16.10 and Corollary 14.15.9.
 - Remarks 14.17.4, 14.17.5 and 14.17.15: remarks.
-- Question 14.17.6: open. Section 14.18 does not decide it.
+- Question 14.17.6: open. Section 14.18 does not decide it. Section 14.19 decides it in transcendence degree at most 3 (Corollary 14.19.12).
 - Lemmas 14.17.7 and 14.17.8: proved here, given Lemmas 14.14.9 and 14.14.10 and Theorem 14.14.13.
 - Proposition 14.17.9: proved here, given Lemmas 3.58.4, 3.58.6 and 3.45.17 and the proof of Theorem 3.58.7.
 - Theorem 14.17.10: proved here, given Lemma 14.17.7, Theorem 14.14.13, Theorem 3.48.7, Lemma 3.45.17 and the proof of Theorem 3.58.7. Its use of M($E_N$) has the status of Theorem 3.48.7.
