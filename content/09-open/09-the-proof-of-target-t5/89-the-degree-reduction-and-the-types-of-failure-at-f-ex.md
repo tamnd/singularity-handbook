@@ -24,7 +24,7 @@ We prove the following results.
 
 Part A treats the degree reduction. Part B treats the types of a failure. Part C gives the example, two questions and the exercises. Remark 9.89.12 lists the corrections that this section makes in Sections 9.86 and 9.87.
 
-This section does not decide M($F_{ex}$), and it does not decide the type of a failure.
+This section does not decide M($F_{ex}$), and it does not decide the type of a failure. Section 9.92 proves M($F_{ex}$) for $m = 2$ (Theorem 9.92.5). So for $m = 2$ there is no failure, and the results below that assume a failure have no case there.
 
 ### Setting
 
@@ -240,7 +240,7 @@ Examples. $U' = V_n$ gives $G' = G_n$, which is purely transcendental over $E$ (
    - every fine special state that solves $\Pi$ fails (H1b) or (H1c), by the proof of Proposition 9.89.5, part 3;
    - for every $n \ge n_0(D)$, some special state of $G_n$ is not $F_{ex}$-descendable, by the first two items.
 3. Two known hypotheses exclude a counterexample of Type I at $F_{ex}$. The field $F_{ex} = k(x, t_1, t_2)$ is a purely transcendental field of $\mathcal{P}_m$ (Theorem 9.88.13, part 2). Replace each $x_i$ by $x_i$ or $x_i^{-1}$ so that its value is positive, and replace $t_j$ by $y_j = t_jx^{-a_j} - c_j$ as in Example 9.89.8. Then $F_{ex} = k(y)$ for a transcendence basis $y \subset \mathfrak{m}_{F_{ex}}$. So $F_{ex}$ is an instance base of row E3 of Remark 9.88.23. By Proposition 9.86.18, part 1, the instances $F_{ex} \subseteq G$, $G \in \operatorname{Ext}(F_{ex})$, of row E3 exclude Type I at $F_{ex}$. RAT($m$) (Question 9.88.15) gives M($F_{ex}$) (Theorem 9.88.13, part 2), so it excludes every counterexample at $F_{ex}$. With Theorem 9.88.13, parts 1 and 4, it excludes every counterexample in $\mathcal{P}_m$.
-4. The hypothesis of Corollary 9.87.23, (H1b) and (H1c) for all problems, gives M($F_{ex}$). Then $F_{ex}$ is no counterexample (Proposition 9.86.20, part 1), and the question of the type is empty. A witness of Type I does not help to prove M($F_{ex}$). It is a way for M($F_{ex}$) to fail, and the step from it down to $F_{ex}$ is a negative instance of Question 3.59.15 (Proposition 9.86.18, part 1). The fields $G_n$, where (H1b) and (H1c) live, are purely transcendental over $E$, and under a failure of M($F_{ex}$) they lack M (Corollary 9.79.15 and Proposition 9.86.20, part 2). It is not known whether M($F_{ex}$) implies the hypothesis of Corollary 9.87.23. Under M($F_{ex}$) every special state is descendable (Corollary 9.86.4, statement 4), but the coarse special states are not isolated (Theorem 9.87.8). So descendable does not mean isolated.
+4. The hypothesis of Corollary 9.87.23, (H1b) and (H1c) for all problems, gives M($F_{ex}$). Then $F_{ex}$ is no counterexample (Proposition 9.86.20, part 1), and the question of the type is empty. A witness of Type I does not help to prove M($F_{ex}$). It is a way for M($F_{ex}$) to fail, and the step from it down to $F_{ex}$ is a negative instance of Question 3.59.15 (Proposition 9.86.18, part 1). The fields $G_n$, where (H1b) and (H1c) live, are purely transcendental over $E$, and under a failure of M($F_{ex}$) they lack M (Corollary 9.79.15 and Proposition 9.86.20, part 2). It is not known whether M($F_{ex}$) implies the hypothesis of Corollary 9.87.23. Under M($F_{ex}$) every special state is descendable (Corollary 9.86.4, statement 4), but the coarse special states are not isolated (Theorem 9.87.8). So descendable does not mean isolated. For $m = 2$ the hypothesis of Corollary 9.87.23 holds for all problems (Theorem 9.92.5), so M($F_{ex}$) holds and the question of the type is empty.
 
 Status: a remark of this project from the h4 research notes, checked by the referee report on them, which found it correct after its repairs. We use its repair R10 for item 3. Item 2 rests on Theorem 9.86.15, Proposition 9.87.14, Theorem 9.86.3, Proposition 9.88.27 and the proof of Corollary 9.87.23.
 
@@ -281,6 +281,8 @@ while $\Phi_2(b_2) = 0$.
 9. The Artin-Schreier field. Example 9.89.8 with $p = 2$ gives $G = F(s)$ with $s^2 + s = y_2^3$ and $s = \sum_{i \ge 0}(y_2^3)^{2^i} \in F^h$. Here $[G : F] = 2$, and $G$ is not purely transcendental over $E$. Also $G = U'(t_1)$ with the elliptic function field $U' = K_0(y_2, s)$ over $K_0$, so M$^h$($G$) holds by Proposition 9.89.10.
 10. The compositum. The element $s$ does not lie in $G_2$. Otherwise $G \subseteq G_2 = E(r_2)$ with $r_2 \in F^h$, and Lemma 9.89.6 would make $G$ purely transcendental over $E$. So $X^2 + X - y_2^3$ has no root in $G_2$, it is irreducible over $G_2$, and $[G_2G : F] = 2 \cdot 256 = 512$. The field $G_2G = F(r_2, s) = V_2(s)(t_1)$ is not purely transcendental over $E$, by Lemma 9.89.6, since it contains $G$. The field $V_2(s)$ is finite over $U$ inside $F^h$. So M$^h$($G_2G$) holds by Proposition 9.89.10.
 
+Since $m = 2$ here, M($F_{ex}$) holds for this choice (Theorem 9.92.5). So $F_{ex}$ is not a counterexample, and the fields $G$ and $G_2G$ of items 9 and 10 are not needed as witnesses of Type I. Items 1 to 8 stay correct, and item 6 still shows that DR($1$) is false.
+
 Status: an example of this project from the h4 research notes, checked by the referee report on them, which found it correct after its repairs. We use its repair R4 for item 2. Items 1 to 8 do not use Proposition 9.86.13. They still use the proof of Theorem 9.86.15. It rests on Proposition 9.86.9, Theorem 9.87.9, Proposition 9.87.11, Theorem 9.86.15, Lemma 9.89.1, Krasner's lemma [EP], Example 9.89.8 and Proposition 9.89.10.
 
 This statement is not in Lean.
@@ -295,13 +297,15 @@ This statement is not in Lean.
 
 By Proposition 9.89.5, part 5, the question has content only when M$_{\le d_0}$($F_{ex}$) holds, and then a positive answer gives M($F_{ex}$). By Proposition 9.89.5, part 3, a positive answer together with (H1b) and (H1c) at the one level $n_0(d_0)$ for the problems of degree at most $d_0$ gives M($F_{ex}$).
 
+For $m = 2$, Theorem 9.92.5 proves M($F_{ex}$) without this question. The question stays open.
+
 **Question 9.89.15 (M off the rational fields).** Let $U' = K_0(y_2, s)$ be the field of Example 9.89.8. Does M($U'(t_1)$) hold?
 
 Status: a question of this project from the h4 research notes, checked by the referee report on them.
 
 This statement is not in Lean.
 
-A positive answer together with a failure of M($F_{ex}$) makes $F_{ex}$ a counterexample of Type I (Proposition 9.89.10, part 1). A negative answer makes $U'(t_1)$ a counterexample to Question 9.85.25, since it has M$^h$. So either answer settles something about Question 9.85.25.
+A positive answer together with a failure of M($F_{ex}$) makes $F_{ex}$ a counterexample of Type I (Proposition 9.89.10, part 1). A negative answer makes $U'(t_1)$ a counterexample to Question 9.85.25, since it has M$^h$. So either answer settles something about Question 9.85.25. For $m = 2$, M($F_{ex}$) holds (Theorem 9.92.5), so the first case does not arise there. The question stays open.
 
 ### Exercises
 
@@ -313,17 +317,17 @@ A positive answer together with a failure of M($F_{ex}$) makes $F_{ex}$ a counte
 
 ### What stays open
 
-1. M($F_{ex}$).
-2. Type I or Type II at $F_{ex}$, if M($F_{ex}$) fails. The smallest candidates for a witness of Type I are the fields $G$ and $G_2G$ of Example 9.89.13.
+1. M($F_{ex}$). For $m = 2$ it holds (Theorem 9.92.5). For $m \ge 3$ it holds for the paddings of fields with $m = 2$, and it is conditional otherwise (Remark 9.92.12).
+2. Type I or Type II at $F_{ex}$, if M($F_{ex}$) fails. The smallest candidates for a witness of Type I were the fields $G$ and $G_2G$ of Example 9.89.13. For $m = 2$ there is no failure (Corollary 9.92.7, part 7), so the question is left only for $m \ge 3$.
 3. M($U'(t_1)$) for a field $U'$ of positive genus over $K_0$, such as $U' = K_0(y_2, s)$ (Question 9.89.15). This needs a descent tool for an immediate extension with $\operatorname{dist}(t_1, U'^{ac}) = \infty$ and a base that is not rational.
 4. DR$_F$($d_0$) for some $d_0$ (Question 9.89.14). Heuristic, not a proof: assume M$_{\le d_0}$($F_{ex}$). We expect that the problem $\Pi$ of Theorem 9.89.2 has no problem $\Pi'$ as in DR$_F$($d_0$). This would give a failure of M($F_{ex}$) only if DR$_F$ were also necessary for M($F_{ex}$), and this is not known. So the expectation is about DR$_F$, not about M.
 5. Whether SD($G_n/F_{ex}$) for one $n$ gives M($F_{ex}$). Theorem 9.89.2 shows that the special states of one level that are centered at $b_n$ do not serve all problems. A special state of $G_n$ can have any center $b \in V_n$, and Lemma 9.89.1 does not exclude a center that is not a root of $\Phi_n$. So a proof would need other states of $G_n$.
-6. Whether M($F_{ex}$) implies the hypothesis of Corollary 9.87.23 (Remark 9.89.11, item 4).
+6. Whether M($F_{ex}$) implies the hypothesis of Corollary 9.87.23 (Remark 9.89.11, item 4). For $m = 2$ both hold (Theorem 9.92.5).
 7. The oblique presentation of an Artin-Schreier field. Heuristic, not checked: take $\alpha = x_1y_2^{p+1}$ in place of $y_2^{p+1}$ in Example 9.89.8, and let $s$ be the root of $X^p - X - \alpha$ with $\nu(s) > 0$. Then $x_1 = (s^p - s)/y_2^{p+1}$, so $G = F(s) = B'(s)$ with $B' = k(x_2, \dots, x_m, t_1, y_2)$. This looks like an oblique base of Part E of Section 9.79, but this needs a check against Proposition 9.79.17. If M($G$) holds and M($F_{ex}$) fails, Proposition 9.89.7 gives $\operatorname{dist}(s, B'^{ac}) = \infty$. We have not computed this distance. If it is finite, this field $G$ is not a witness of Type I.
 
 ### What this section does not prove
 
-1. It does not prove M($F_{ex}$), and it does not prove that M($F_{ex}$) fails.
+1. It does not prove M($F_{ex}$), and it does not prove that M($F_{ex}$) fails. Section 9.92 proves M($F_{ex}$) for $m = 2$ (Theorem 9.92.5).
 2. It does not decide the type of a failure of M($F_{ex}$). It does not prove M for any field of $\operatorname{Ext}(F_{ex})$ that is not purely transcendental over $E$.
 3. It does not prove or refute DR$_F$($d_0$) for any $d_0$ with M$_{\le d_0}$($F_{ex}$).
 4. It does not prove that the special states of one level cannot serve all problems. It proves this only for the special states centered at $b_n$.

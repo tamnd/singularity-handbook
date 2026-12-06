@@ -20,7 +20,7 @@ The answer is yes, in each transcendence defect (Theorem 9.84.1). The proof foll
 
 We also show that a value-transcendental datum of Theorem 9.4.6, which we call a flag, gives M (Corollary 9.84.3), and we find the shape of a flag at $m = 2$ (Proposition 9.84.4 and Remark 9.84.5). Remarks 9.84.10 and 9.84.11 record what the results say about other approaches to M($F_{ex}$). Example 9.84.12 treats the smallest choice.
 
-This section does not decide M($F_{ex}$).
+This section does not decide M($F_{ex}$). Section 9.92 proves it for $m = 2$ (Theorem 9.92.5). With Proposition 9.84.6 this gives M($F_{ex}$) for the paddings of fields with $m = 2$ (Remark 9.92.12).
 
 ### Setting
 
@@ -214,7 +214,7 @@ Lean: of part 1, `Singularity.T5MAscent.not_choiceD` proves that no choice (d) e
 
 (4) Proposition 9.84.6, part 2, gives the first claim. Each core has the dimension $m_0$ with $2 \le m_0 < m$, so the repetition stops. $\square$
 
-So an induction on $m$ through padding has this shape. The step holds: M of the core gives M of the padding (Proposition 9.84.6). There is no base case $m = 1$. The base case is $m = 2$, and there it is the question M($F_{ex}$) itself, which is open. A field $F_{ex}$ with $m \ge 3$ whose choices lie in no proper direct summand that contains $\gamma_1$, for example with $\theta_n$ that use all coordinates, or with $t_2$ outside every field $\mathbb{M}_0$, is not reached by Proposition 9.84.6 as stated. Being a padding is a property of a presentation, and such a field might have another presentation that is a padding.
+So an induction on $m$ through padding has this shape. The step holds: M of the core gives M of the padding (Proposition 9.84.6). There is no base case $m = 1$. The base case is $m = 2$, and there it is the question M($F_{ex}$) itself, which is open in this section. Section 9.92 proves it (Theorem 9.92.5), so the induction reaches every padding of a field with $m = 2$. A field $F_{ex}$ with $m \ge 3$ whose choices lie in no proper direct summand that contains $\gamma_1$, for example with $\theta_n$ that use all coordinates, or with $t_2$ outside every field $\mathbb{M}_0$, is not reached by Proposition 9.84.6 as stated. Being a padding is a property of a presentation, and such a field might have another presentation that is a padding.
 
 ### Part E. A full good ring at $F_{ex}$
 
@@ -257,7 +257,7 @@ Status: a remark of this project from the mdir research notes, checked by the re
 
 This statement is not in Lean.
 
-**Remark 9.84.11 (what a proof that M($F_{ex}$) fails must survive).** No obstruction to M($F_{ex}$) is known. The following items narrow where one could be. Each item says whether it is proved or heuristic.
+**Remark 9.84.11 (what a proof that M($F_{ex}$) fails must survive).** No obstruction to M($F_{ex}$) is known. For $m = 2$ there is none, since M($F_{ex}$) holds (Theorem 9.92.5). The following items narrow where one could be. Each item says whether it is proved or heuristic.
 
 1. Frobenius (proved, by Proposition 9.72.7, part 1). M($G$) holds if and only if M($G^p$) holds, for each valued function field $G$ over the perfect field $k$. Apply this to $G = F^{1/p^j}$ inside $\mathbb{M}$, whose $p$-th power is $F^{1/p^{j-1}}$. So M($F$) holds if and only if M($F^{1/p^n}$) holds, for each $n$. An obstruction cannot depend on the Frobenius level, and the Frobenius ladder of Section 9.78 and Proposition 9.79.11 asks the same question at each rung.
 2. Padding (proved, by Proposition 9.84.6). An obstruction for a padding is an obstruction for its core. So it must be visible in the dimension of the core. A value-transcendental adjunction carries no obstruction (Theorem 9.84.1).
@@ -284,7 +284,7 @@ This statement is not in Lean.
 
 ### What stays open
 
-1. M($F_{ex}$). It is open for each admissible choice, also for the smallest choice of Example 9.84.12. The question is asked for each choice of $t_2$, and we do not know whether the answer can depend on the choice.
+1. M($F_{ex}$). For $m = 2$ it holds for each admissible choice, also for the smallest choice of Example 9.84.12 (Theorem 9.92.5). For $m \ge 3$ it holds for the paddings of fields with $m = 2$, and it is conditional otherwise (Remark 9.92.12). The question is asked for each choice of $t_2$, and we do not know whether the answer can depend on the choice.
 2. Flags at $m = 2$. Does some field $F_{ex}$ with $m = 2$ have a flag, that is, a field $K \subseteq F$ of transcendence degree $3$ with a cyclic value group, with $x$ not algebraic over $K$ and $K$ not of the form $k(x^a, t_1, t_2)$, and an element $y \in F^h$, value-transcendental over $K$, with $F \subseteq h(K(y))$? A positive answer gives M for that field (Corollary 9.84.3). No: Theorem 9.85.4.
 3. The converse. Does M($F_{ex}$) imply that $F_{ex}$ has a flag? At $m = 2$ no flag exists, so the implication holds exactly when M($F_{ex}$) fails (Remark 9.85.8); for $m \ge 3$ the base of a flag has the shape of Corollary 9.85.7.
 4. The fields $F_{ex}$ with $m \ge 3$ that are not paddings for any presentation. Proposition 9.84.6 reduces only the choices that lie in a proper direct summand that contains $\gamma_1$, with $t_2$ in the matching Hahn field.
@@ -304,7 +304,7 @@ This statement is not in Lean.
 
 ### What this section does not prove
 
-1. It does not decide M($F_{ex}$) for any choice, also not for the smallest choice of Example 9.84.12.
+1. It does not decide M($F_{ex}$) for any choice, also not for the smallest choice of Example 9.84.12. Section 9.92 decides it for $m = 2$ (Theorem 9.92.5).
 2. It does not prove that M descends along value-transcendental adjunctions.
 3. It does not treat the fields $F_{ex}$ with $m \ge 3$ that are not paddings, and it does not treat the other choices of the kernel case.
 4. It does not decide whether a field $F_{ex}$ has a flag. Section 9.85 shows that no field $F_{ex}$ with $m = 2$ has a flag (Theorem 9.85.4).
@@ -314,7 +314,7 @@ This statement is not in Lean.
 
 ### The next step
 
-The reductions of this section end at the fields $F_{ex}$ with $m = 2$, and there the question is M($F_{ex}$) itself. The step that it needs is item 6 of What stays open: the ascent of M along an infinite immediate tower of algebraic type, which is the form in which the failure of FIN at $E$ meets M. The flag questions, items 2 and 3, are open. Section 9.85 closes item 2 and removes item 3 at $m = 2$, and it treats item 6.
+The reductions of this section end at the fields $F_{ex}$ with $m = 2$, and there the question is M($F_{ex}$) itself. The step that it needs is item 6 of What stays open: the ascent of M along an infinite immediate tower of algebraic type, which is the form in which the failure of FIN at $E$ meets M. The flag questions, items 2 and 3, are open. Section 9.85 closes item 2 and removes item 3 at $m = 2$, and it treats item 6. Section 9.92 proves M($F_{ex}$) for $m = 2$ (Theorem 9.92.5).
 
 ### Status
 
