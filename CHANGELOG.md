@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Chapter 12 (The patching statement): Section 12.38 (Relative uniformization along Abhyankar valuations), on issue #736. A model is good if and only if it is good at the centers of the valuations centered at the closed point with residue field algebraic over $k$ (Lemma 12.38.2). For an Abhyankar valuation that satisfies condition (C), in particular for every Abhyankar valuation of rank 1, every input of $\mathrm{RelPrinc}_{4, \rm closed}$ has a blowup along an $\mathfrak{m}$-primary ideal, an isomorphism over the punctured spectrum, that is regular at the center of $v$ with the ideal principal and monomial there (Theorem 12.38.16 and Corollary 12.38.17). Without (C) the method meets an obstruction when the center of a coarsening has dimension at least 2 (Proposition 12.38.22), toric inputs have a repair (Proposition 12.38.26), and a defect valuation from Kuhlmann's Example 27 is a test case (Example 12.38.29). The patching step and the defect valuations stay open (Problem 12.38.30), so this does not prove $\mathrm{RelPrinc}_{4, \rm closed}$.
+
 ### Fixed
 
 - Volume 9, Sections 14.5, 14.10 and 14.11, and Volume 10, Chapters 0 and 4: the Lean lines now name the parts of the cells (`IsCompletePart`, `IsPartZ`, `IsPartN`), the trichotomy, the counts, the layers of the ground field step and the two descents, with the releases of singularity-lean that hold them (issues #1287 and #1288). Theorem 0.1.4 of Volume 10 states G4 and G7 for every dimension, as Lean does, and names the equivalence with the forms for $m \ge 4$.
