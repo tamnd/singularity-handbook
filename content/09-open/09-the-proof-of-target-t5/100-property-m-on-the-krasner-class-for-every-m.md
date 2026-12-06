@@ -367,7 +367,7 @@ This statement is not in Lean.
 
 1. CP2, that is, whether (O1-K) is empty (Question 9.11.19). Corollary 9.100.17 gives M and bi-closed data on (O1-K), not its emptiness.
 2. The emptiness of (O2), where M fails (Remark 9.19.1).
-3. M on (O1-W, disc), which is CP3' (Remark 9.69.11, item 2). Section 9.101 reduces it to (N1) and M on a class of bi-closed fields (Corollary 9.101.27). M on (O1-W, cont) is open too. Theorem 9.100.10 needs Krasner approximants, so it says nothing on (O1-W) (Proposition 9.100.14).
+3. M on (O1-W, disc), which is CP3' (Remark 9.69.11, item 2). Section 9.101 reduces it to (N1) and M on a class of bi-closed fields (Corollary 9.101.27). M on (O1-W, cont) is open too. Status note: (O1-W, cont) is not a separate leaf. After the swap, each of its fields lies in (O1-K) or in (O1-W, disc) (Corollary 9.93.10, part 2), so M on it follows from CP2' and CP3' (Corollary 9.93.10, part 3). Section 9.105 proves (N1) (Corollary 9.105.51, part 4), so CP3' is M on R_bi (Corollary 9.105.53, part 1). Theorem 9.100.10 needs Krasner approximants, so it says nothing on (O1-W) (Proposition 9.100.14).
 4. The questions of Remark 9.100.19 as questions about presentations: route (A) of Remark 9.96.25, M($K_n$) for general $K_n$, the RKT question of item 5 of What stays open of Section 9.96, and the existence of a field of $\mathcal K_i$ with no RKT and no relative RKT.
 5. An outside reading of Lemma 9.100.5 and of the second route of Chapter 4 on which it rests (Remark 4.6.17).
 6. The Lean form of this section.
@@ -389,16 +389,17 @@ This statement is not in Lean.
 2. It does not prove the emptiness of (O2), and it does not prove M on (O1-W, disc) or on (O1-W, cont). So it does not prove T5-R in cell 4.
 3. It does not treat the case $\operatorname{dist}(t_2, K_0) = \infty$ in Theorem 9.100.10. This case is not needed for the data of T5-R, where $\operatorname{dist}(t_2, K_0) \le \lambda_2 < \infty$.
 4. It does not answer the questions of Remark 9.100.19.
-5. It does not formalize any statement in Lean.
+5. It does not formalize any statement in Lean. Status note: later Lean work states Lemma 9.100.5 and proves Corollary 9.100.17, parts 1 to 4, from named inputs (see the Status below).
 
 ### The next step
 
-With CP2' proved for every $m \ge 2$, the open part of M on the fields of (O) of deficient $p$-degree is CP3', that is, M on (O1-W, disc). Section 9.101 reduces CP3' to (N1) and M on the class R_bi (Corollary 9.101.27), and its first target is the question KR-MOVE (Question 9.101.26). The other open leaves of T5-R are the emptiness of (O2) and M on (O1-W, cont). In Lean, the first targets are Lemmas 9.100.3 and 9.100.4, which are statements about the existing Lean forms of Lemma 4.6.14 and Proposition 4.6.13, and then the residue computation of Step 7 of Lemma 9.100.5.
+With CP2' proved for every $m \ge 2$, the open part of M on the fields of (O) of deficient $p$-degree is CP3', that is, M on (O1-W, disc). Section 9.101 reduces CP3' to (N1) and M on the class R_bi (Corollary 9.101.27), and its first target is the question KR-MOVE (Question 9.101.26). The other open leaves of T5-R are the emptiness of (O2) and M on (O1-W, cont). Status note: M on (O1-W, cont) follows from CP2' and CP3' (Corollary 9.93.10, parts 2 and 3), and (N1) is proved (Corollary 9.105.51, part 4). So the open leaves of T5-R are now the emptiness of (O2) and M on R_bi (Corollary 9.105.53, parts 1 and 2). In Lean, the first targets are Lemmas 9.100.3 and 9.100.4, which are statements about the existing Lean forms of Lemma 4.6.14 and Proposition 4.6.13, and then the residue computation of Step 7 of Lemma 9.100.5.
 
 ### Status
 
 - Definition 9.100.1, Lemma 9.100.2, Remark 9.100.6, Theorem 9.100.10, Remark 9.100.11, items 1 to 3, Theorem 9.100.12, Remark 9.100.13, Proposition 9.100.14 and Corollaries 9.100.9 and 9.100.17 are results of this project from the cp2m3 research notes. Lemma 9.100.5 and Corollary 9.100.9 were checked by the referee report on Lemma QF. The other statements were checked by a second referee report, relative to Lemma QF. Both reports checked the handbook text at commit e1b12c5.
 - Lemma 9.100.5 rests on Theorem 4.6.15, part 1, so it has the reading status of the second route of Chapter 4 (Remark 4.6.17): line by line checks inside the project, and no outside reading.
+- Status note: Lemma 9.100.5 is proved in this section. When a later section says that a statement is "relative to Lemma 9.100.5", it names only this reading status, not an open step. So CP2' and M on (O1-K) are proved for every $m \ge 2$ (Corollary 9.100.17, parts 1 and 2).
 - Lemmas 9.100.3 and 9.100.4 are the proof forms of Lemma 4.6.14 and Proposition 4.6.13 that the first report asks to state as lemmas. They come from its first repair.
 - The repairs of the first report that we apply. The proof forms are stated as lemmas, and the $c_{P,j}$ of the extra polynomials go into $\Sigma_0$ (Lemma 9.100.4). Step 3 lists all four bounds on $\nu(t_2 - a)$, including $\nu(t_2 - a) \ge 0$. The hypothesis of Lemma 9.100.5 is weakened to the data on $U$ alone. The reading status of the second route of Chapter 4 is stated.
 - The repairs of the second report that we apply. Item (f) of the proof of Theorem 9.100.10 lists $\nu(\pi) \ge \kappa$ next to Lemma 9.96.6, part 2. Remark 9.100.13 states the new content of Theorem 9.100.12 over Theorem 9.58.4, part 3. The citations agree with the handbook text at e1b12c5. Remark 9.100.11, item 4, has a full argument. The dependent text of Sections 9.69, 9.96 and 9.98 is updated.
@@ -406,6 +407,7 @@ With CP2' proved for every $m \ge 2$, the open part of M on the fields of (O) of
 - The repairs of the report on Section 9.100 that we apply. The mirror order treats $\lambda_2 = \infty$ first, and the sentence on $m = 1$ is gone from the proof of Corollary 9.100.15. The paragraph after it says that CP2' does not need the mirror order. Part 5 of Corollary 9.100.17 takes the claim on (O) and (O1-K) from Corollary 9.71.11, part 3. Item 4 of Remark 9.100.11 uses the direct bound by $\kappa^*_n$. The last sentence of Proposition 9.100.14 takes $\Omega = \mathbb{M}$ and the order with $F \subseteq \operatorname{cl}(t_2)$. Example 9.100.18 has its four added citations. Part H of Section 9.96 now cites Definition 9.8.1 for $\mathbb{M}$.
 - Written for this section: Remark 9.100.7 (a heuristic), Example 9.100.8, Remark 9.100.16, Example 9.100.18 and Remark 9.100.19.
 - Lean: not formalized. No statement of this section is in Lean.
+- Lean, status note: Corollary 9.100.17, parts 1 to 4, is in Lean as `Singularity.T5CPTwoPrime.propertyMKrasner_of_inputs`, `cpTwoPrime_of_inputs` and `krasnerN_of_inputs`. These theorems take the named statement `CorollaryInputs` as a hypothesis. `Singularity.T5TheoremB.corollaryInputs_of_qf` derives it from `CorollaryInputsQF`, which contains the Lean form `LemmaQFChoices` of Lemma 9.100.5. `LemmaQFChoices` is not proved in Lean. So in Lean, Corollary 9.100.17 is relative to Lemma 9.100.5, but in the handbook Lemma 9.100.5 is proved.
 - No outside expert has read this section.
 
 ### Notes and references

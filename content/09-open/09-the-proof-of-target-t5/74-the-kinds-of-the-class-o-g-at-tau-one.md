@@ -320,7 +320,7 @@ This statement is not in Lean.
 - Case (b) of Theorem 9.74.8: whether a pair of kind (K3) can have a presentation whose field lies outside (O) (Remark 9.74.9).
 - Whether any of the kinds (K2), (K3) and (K4) is non-empty (Proposition 9.74.12).
 - (SEP)$_{\tau=1}$ and (TERM)$_{(\mathrm O),\tau=1}$. (SEP) is the separable statement on cell 2 of Definition 9.24.17, part 5. (TERM)$_{\tau=1}$ is false (Corollary 9.79.5). Corollary 9.76.6, parts 3 and 4, reduces (SEP)$_{\tau=1}$ and (TERM)$_{(\mathrm O),\tau=1}$ to Question 9.59.26 and to (S1) of Section 9.76 on the corresponding data.
-- (N1) and (N2), which carry kinds (K1) and (K4b).
+- (N1) and (N2), which carry kinds (K1) and (K4b). Status note: Section 9.105 proves (N1) (Corollary 9.105.51, part 4).
 
 ### Exercises
 

@@ -337,7 +337,7 @@ This statement is not in Lean.
 1. (DEG-p) for a tower of Theorem 9.59.22, and Questions 9.70.11 and 9.70.12, which together decide it at each step, and Question 9.75.19, which is the two together along a tower.
 2. Questions 9.59.26, 9.59.27 and 9.59.28.
 3. Whether (O2) is empty.
-4. (TERM) at the fields of (O) with $\tau = 1$, and M on the fields of (O) with $\tau = 1$, that is (N1) and (N2).
+4. (TERM) at the fields of (O) with $\tau = 1$, and M on the fields of (O) with $\tau = 1$, that is (N1) and (N2). Status note: Section 9.105 proves (N1) (Corollary 9.105.51, part 4).
 5. (EX-O), and (EX-hgp) at the fields of (O) with $\tau = 1$.
 6. The general statement that a finite tame extension of a separable-algebraically maximal field is separable-algebraically maximal. The proof of Target T5 does not need it.
 7. The converse of Corollary 9.60.7, part 3: whether an empty (O2) gives (TERM) for all data of T5-R in cell 4 with $\tau = 2$.

@@ -1042,7 +1042,7 @@ For a weak design we do not know whether $F$ lies in (O), whether $t_2$ is Krasn
 4. It does not construct or exclude a weak design. Proposition 9.107.65 is a statement about real numbers.
 5. It does not prove exact laws at $p \ge 3$.
 6. It does not decide $\delta(F_\pi)$, or the transcendence of $t_1$ over $L$, for choices that fail (Q).
-7. It does not prove the M parts without Lemma 9.100.5.
+7. It does not prove the M parts without Lemma 9.100.5. Status note: Lemma 9.100.5 is proved in Section 9.100. "Relative to Lemma 9.100.5" names only its reading status: it rests on Theorem 4.6.15, part 1, the second route of Chapter 4, which has had no outside reading (Remark 4.6.17). Only its Lean form `LemmaQFChoices` is open.
 8. It does not edit the sections whose statements it changes, except for two sentences in "What stays open" of Section 9.105.
 9. It does not formalize any statement in Lean.
 
@@ -1055,7 +1055,7 @@ The open part of CP3' is M on R_bi. The field $F_\pi$ is now out of R_bi for eve
 - Every statement of Parts A to F is a result of this project, checked line by line in a separate reading. Each status line above names its outside inputs.
 - The repairs found in that reading, which we apply: a citation repair in Corollary 9.107.5; a notation repair in Proposition 9.107.8; two wording repairs in Proposition 9.107.11; a wording repair in Proposition 9.107.14; two repairs of scope and hypothesis in Corollary 9.107.20; wording repairs in Corollaries 9.107.21 and 9.107.32 and in Proposition 9.107.33; a wording repair in the comment after Corollary 9.107.38; a repair in Proposition 9.107.43; the case $N = 3$ of Lemma 9.107.50, part 3; and the wording of Proposition 9.107.65.
 - Written for this section: the exercises, the comparisons with earlier sections, and the remarks marked as heuristic, which no proof uses.
-- Relativity: the M parts are relative to Lemma 9.100.5, through Corollary 9.100.17. Corollary 9.107.55, part 5, uses Corollary 9.105.27, part 3, which is relative to Proposition 9.102.24, so to Theorem 4.1.2 ([Kuh10]) and Theorem 9.10.9. The rest uses only [BGR], [EP] and [Kuh-book], as named in the status lines.
+- Relativity: the M parts are relative to Lemma 9.100.5, through Corollary 9.100.17. Status note: Lemma 9.100.5 is proved in Section 9.100. "Relative to Lemma 9.100.5" names only its reading status: it rests on Theorem 4.6.15, part 1, the second route of Chapter 4, which has had no outside reading (Remark 4.6.17). Only its Lean form `LemmaQFChoices` is open. Corollary 9.107.55, part 5, uses Corollary 9.105.27, part 3, which is relative to Proposition 9.102.24, so to Theorem 4.1.2 ([Kuh10]) and Theorem 9.10.9. The rest uses only [BGR], [EP] and [Kuh-book], as named in the status lines.
 - No proof uses [KT18, Lemma 2.4], (LOC), (LOC*), Proposition 9.101.8, Proposition 9.101.9, part 1, at $\delta = 2$, Remark 9.86.16, or any statement that Section 9.104 refutes.
 - Lean: not formalized. No statement of this section is in Lean.
 - No outside expert has read this section.

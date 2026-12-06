@@ -343,7 +343,7 @@ Some status lines were not wrong when written, but they are now out of date. The
 ### What stays open
 
 - Question 3.59.15 when $\tau = 1$, in case (ii) of Proposition 9.60.13, part 1 ($t'_2$ transcendental over $L_s$), and in the bi-closed case of part 3. Section 9.66 splits it into the kinds (K1) to (K4), and Section 9.74 reduces (K3) and (K4) to (TERM), (SEP), (N1) and (N2) on $\tau = 1$.
-- Whether (O2) is empty, and the classes (N1) and (N2) of Section 9.46.
+- Whether (O2) is empty, and the classes (N1) and (N2) of Section 9.46. Status note: Section 9.105 proves (N1) (Corollary 9.105.51, part 4).
 - (HR-R) for the data with $\tau = 2$. With T5-R it would give M on the part of $\mathcal{P}_m$ with $\tau = 2$ (Corollary 9.60.8).
 - Question 3.59.15 for all $F'$ when $\tau = 2$, when the parameters of a good ring of $F'$ do not lie in $F$ (the text after Corollary 9.60.9).
 - Whether M on $\mathcal{P}_m$ gives a henselian presentation $F^h = h(k(x, t'))$ with M($k(x, t')$) for every basis $x$ with $\tau_x(F) = 2$.

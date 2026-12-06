@@ -459,7 +459,7 @@ This statement is not in Lean.
 3. (TERM-1), and so (TERM)$_{(\mathrm O),\tau=1}$ on this route.
 4. Questions 9.59.26, 9.59.27 and 9.59.28. Question 9.59.26 stays a separate open question only on (O1-bi) and on (O2). It is equivalent to (PART$\forall$) (Proposition 9.70.9, part 3), which splits into Questions 9.70.11 and 9.70.12. At each defect step it is (C-step) (Theorem 9.75.2). On (O2) a failure is forced for every first coordinate with (i) (Corollary 9.70.13). On (O1-bi) no failure is forced: Proposition 9.59.9 excludes only first coordinates in $F$. On the part of (O) with $\tau = 1$ that is not bi-closed, we expect that the route to (TERM) needs no Artin-Schreier step, so that Question 9.59.26 does not enter there. This is expected, not proved.
 5. (FD) on (O). We expect it to hold automatically wherever the condition (C) of Section 9.10 fails, and so on all of (O). The handbook does not prove this.
-6. (N1), (N2), (EX-O), and the kinds (K2) to (K4) of Section 9.74.
+6. (N1), (N2), (EX-O), and the kinds (K2) to (K4) of Section 9.74. Status note: Section 9.105 proves (N1) (Corollary 9.105.51, part 4).
 
 ### Exercises
 

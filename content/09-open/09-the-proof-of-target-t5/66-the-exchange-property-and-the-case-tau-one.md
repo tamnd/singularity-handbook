@@ -377,7 +377,7 @@ This statement is not in Lean.
 
 ### What stays open
 
-- (EX-O), which under (TERM) is equivalent to the statement that (O) has no field with $\tau = 1$ (Corollary 9.66.14 and the remark after it). (EX-O) implies (N1). The form (N1') of Theorem 9.46.5, part 4, and (N2) also stay open.
+- (EX-O), which under (TERM) is equivalent to the statement that (O) has no field with $\tau = 1$ (Corollary 9.66.14 and the remark after it). (EX-O) implies (N1). The form (N1') of Theorem 9.46.5, part 4, and (N2) also stay open. Status note: Section 9.105 proves (N1) (Corollary 9.105.51, part 4).
 - The exchange property at all pairs of elements of $F^h$ fails for some data of T5-R with $\tau = 1$. A construction with additive polynomials of growing degree gives such data (Theorem 9.71.8). It lies in (O) exactly when M fails for it, and then it lies in (O1-K) (Corollary 9.71.11). Whether it does is open. It lies in cell 4 (Corollary 9.79.3). So the exchange property is asked here only on the fields of (O).
 - Kind (K2), configuration (R\*): M fails there (Corollary 9.77.3), and whether it is empty is Question 9.77.12. Kinds (K3) and (K4) reduce to (TERM) and (SEP) on $\tau = 1$ and to (N1) and (N2) (Theorems 9.74.8 and 9.74.10). (TERM) on all data of T5-R with $\tau = 1$ is false (Corollary 9.79.5).
 - The analogue of Theorem 9.60.4, part 2, at $\tau = 1$: does every pair of $(\mathrm O)_G$ with a henselian presentation with M have kind (K1)? Under (TERM) on all data of T5-R with $\tau = 1$, kind (K3) is empty, so this asks whether (K2) is empty (Section 9.74). That hypothesis is false (Corollary 9.79.5). A pair with M($F$) has kind (K1) (Theorem 9.77.2).
@@ -410,7 +410,7 @@ On the fields of (O) with $\tau = 1$, the open problem now has one shape. A hens
 - Theorem 9.66.1, Propositions 9.66.2, 9.66.5, 9.66.7 and 9.66.12, Lemmas 9.66.3 and 9.66.4, Theorems 9.66.6 and 9.66.8, Corollaries 9.66.9, 9.66.10, 9.66.11 and 9.66.15, and Example 9.66.16 are results of this project from the gap1 research notes. The referee report on those notes checked them and found no wrong result, and we apply its repairs R1 to R6.
 - Proposition 9.66.13, parts 1 and 2, and Corollary 9.66.14 come from the same notes and the same report. The restriction of the hypothesis to (EX-O), the closure form of Proposition 9.66.13, parts 3 and 4, and the remark after Corollary 9.66.14 come from the ex research notes and the referee report on them. (EX-O) is open.
 - Lemma 9.8.3 and Theorem 9.8.4, used in Lemma 9.66.4 and Proposition 9.66.13, are known after [Te]. Theorem 9.66.1 is relative to Theorem 4.1.2, as Theorem 9.10.9 is.
-- In Lean (tamnd/singularity-lean#1187 and #1189): Theorem 9.66.6, part 3, from the named statements (N1) and (N2), which are open; Theorem 9.66.6, parts 1 and 2, in part; and Proposition 9.66.7, parts 1 and 3, in part. The Lean line of each statement gives the details. The other statements of this section are not in Lean.
+- In Lean (tamnd/singularity-lean#1187 and #1189): Theorem 9.66.6, part 3, from the named statements (N1) and (N2), which are open; Theorem 9.66.6, parts 1 and 2, in part; and Proposition 9.66.7, parts 1 and 3, in part. The Lean line of each statement gives the details. The other statements of this section are not in Lean. Status note: Section 9.105 proves (N1) in the handbook (Corollary 9.105.51, part 4), but the Lean statement (N1) has no proof yet, and (N2) stays open.
 - No outside expert has read this section.
 
 ### Notes and references
