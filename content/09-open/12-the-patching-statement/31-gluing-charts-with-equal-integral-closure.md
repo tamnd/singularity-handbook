@@ -568,7 +568,7 @@ A largest element is unique if it exists. So the content of the conjecture is ex
 **Problem 12.31.46 (open problems on gluing).**
 
 1. Let $U$ be a regular quasi-projective 4-fold whose bad set is covered by valid charts. Construct an atlas of valid charts that satisfies (a), (b'') and (c'') of Theorem 12.31.41, or prove Conjecture 12.31.44.
-2. Avoid the gluing: prove the local hypothesis of Corollary 12.16.35, that is, a resolution of an isolated singular point of a complete local ring of dimension 4 and characteristic $p$ by blowups over the closed point, together with a model as in that corollary whose singular set is finite. In the research notes of this project this local problem is called $\mathrm{RelPrinc}_{4, \rm closed}$. It has no number in this handbook.
+2. Avoid the gluing: prove $\mathrm{RelPrinc}_{4, \rm closed}$ (Definition 12.32.20), the repair over $\operatorname{Spec} \mathcal{O}_{X, s}$ of a projective model that is good over the punctured spectrum, without a change there. By Theorem 12.32.22 it implies K1. It is a harder local statement than the local hypothesis of Corollary 12.16.35 (Remark 12.32.46, item 2).
 3. Match (F1) to (F3) with statement numbers in [BM97], [EV98], [Wlo05] or [Kol07].
 4. Treat overlaps of charts with different data, and charts of other types than those of Theorem 12.27.13.
 5. Extend Theorem 12.31.41 to perfect fields that are not algebraically closed.
