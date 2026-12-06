@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.14.42] - 2026-12-06
+
 ### Added
 
 - Volume 10 (Resolution in every dimension), Chapter 13 (How the proof is checked, Appendix A): Sections 13.1 (Reading the status of a claim), 13.2 (Rebuilding a release), 13.3 (Changing a pinned statement), 13.4 (Running the axiom checks and the independent checkers), 13.5 (Reviewing a statement) and 13.6 (Keeping the status file and the handbook in step), item G1-2 of the plan. The chapter gives the procedures behind the guarantees of Chapter 1, at Release 0.10.33 of tamnd/singularity-lean. It records that at the time of writing the weekly trust run on the release had not finished and that the two runs before it failed, that the statement of G5 uses a definition in a file that the manifest does not pin, that the statements of G5.1, G5.2 and G10.8 are in unpinned files, that the second review of a statement change is not enforced, and that each of the 21 Lean lines of Volume 10 that say "not yet in a release" and name a declaration names one that is in Release 0.10.33.
