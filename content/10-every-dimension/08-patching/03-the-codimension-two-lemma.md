@@ -40,7 +40,7 @@ Step 4 (follow the center of $\nu$). The morphism $X_i' \to \operatorname{Spec} 
 
 Step 5 ($\tau^{-1}$ near $\zeta$). Choose affine open sets $\operatorname{Spec} B \ni w$ and $\operatorname{Spec} C \ni \zeta$ with $\tau(\operatorname{Spec} B) \subseteq \operatorname{Spec} C$, so $C \subseteq B$ in the function field. Write $B = C[b_1, \dots, b_t]$, which is possible because $\tau$ is of finite type. Each $b_l$ lies in $S = C_{\mathfrak{p}}$, where $\mathfrak{p}$ is the prime of $\zeta$, so there is $s \in C \setminus \mathfrak{p}$ with $B \subseteq C_s$. Then $B_s = C_s$, and $\tau$ maps $\operatorname{Spec} B_s$ isomorphically onto the neighborhood $\operatorname{Spec} C_s$ of $\zeta$. $\square$
 
-The proof uses the strong condition on the centers only after the base change to $\operatorname{Spec} \mathcal{O}_{U, x}$ for points $x$ of codimension 2. Section 8.5 records this as Proposition 8.5.4.
+The proof uses the strong condition on the centers only after the base change to $\operatorname{Spec} \mathcal{O}_{U, x}$ for points $x$ of codimension 2. Section 8.5 records this as Proposition 8.5.5.
 
 ### Application to the construction
 
@@ -90,7 +90,7 @@ This corrects a description in an earlier plan for G8, which indexed the strata 
 ### What this section does not prove
 
 - It does not control the components of $\Phi$ with $3 \le c \le n - 1$. For $n = 4$ Section 8.4 shows that they can start bad chains.
-- It does not prove that a weak principalization can be made strong in codimension 2 (Problem 8.5.5).
+- It does not prove that a weak principalization can be made strong in codimension 2 (Problem 8.5.6).
 
 ### Status
 
