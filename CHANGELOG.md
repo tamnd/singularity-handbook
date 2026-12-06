@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.14.32] - 2026-12-06
+
 ### Added
 
 - Volume 9, Chapter 12 (The patching statement): Section 12.32 (Projective K1 away from finitely many points), on Remark (3) after Corollary 12.16.35. For an integral regular quasi-projective 4-fold over any field there is a projective blowup $\operatorname{Bl}_J X \to X$, an isomorphism over the invertible locus of $I$, with $I$ invertible and the model regular off finitely many closed points (Theorem A), by a replay of [CP19, Proposition 4.4] over the semilocal 3-fold at the bad curves (Theorem R) and a relative projective extension (Lemma B). K1 follows from the local problem $\mathrm{RelPrinc}_{4,\rm closed}$ at closed points (Theorem C). The snc clause holds off the bad curves, and in full conditionally on the unrefereed preprint arXiv:2611.36073v1.
