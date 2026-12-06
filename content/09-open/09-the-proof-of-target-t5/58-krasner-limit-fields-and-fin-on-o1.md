@@ -302,15 +302,15 @@ Section 9.53 also moves FIN at a one-class base of Section 9.44 to a defect ques
 
 1. $[A(U) : N(U)] \le p$ at $U = k(x, t_2)$, so FIN holds at $U$;
 2. $F$ does not lie in (O1-K) with this $t_2$;
-3. relative to [KT18, Lemma 2.4], if $F$ lies in (O1) with this $t_2$, then $\partial_1$ is continuous, so $F$ does not lie in (O1-W, disc) either.
+3. if $F$ lies in (O1) with this $t_2$ and $\delta(F) = 1$, where $\delta(F)$ is the deficit of Definition 9.78.1, then $\partial_1$ is continuous, so $F$ does not lie in (O1-W, disc) either. At $\delta(F) = 2$ this is open (Section 9.104).
 
 Whether $E$ is separably defectless is open, and the corollary says nothing without it.
 
-Status: a result of this project from the fin-o1 research notes, checked by the referee report on them. Not in Lean. It is conditional on the hypothesis that $E$ is separably defectless, which is open. Item 3 is relative to [KT18, Lemma 2.4].
+Status: a result of this project from the fin-o1 research notes, checked by the referee report on them. Not in Lean. It is conditional on the hypothesis that $E$ is separably defectless, which is open. Item 3 needs no other outside input. Its old form had no hypothesis on $\delta(F)$, and it was relative to [KT18, Lemma 2.4] through Corollary 9.15.18, part 1. That corollary holds at $\delta = 1$ with no outside input (Corollary 9.103.11 with Corollary 9.101.7, part 1). At $\delta = 2$ it is open, because Section 9.104 refutes the direction of [KT18, Lemma 2.4(b)] that its proof used.
 
 This statement is not in Lean.
 
-*Proof.* The field $A(U)$ is separable over $N(U) = L$ (Theorem 9.16.2, part 1). It is algebraic over $L$, and it is immediate over $L$, because it lies in $F^h$, which is immediate over $K_0$. Each finite subextension of $A(U)/L$ is a finite immediate separable extension of $L$, so by Corollary 9.53.7, part 2, it has degree $1$ or $p$. An algebraic extension whose finite subextensions all have degree at most $p$ has degree at most $p$: otherwise finitely many of its elements generate a subextension of degree greater than $p$. This is item 1. Item 2 follows from item 1 and Theorem 9.58.6, or from Corollary 9.16.4, part 1. For item 3, Corollary 9.15.18, part 1, says that FIN fails at $U$ when $\partial_1$ is not continuous on a field of (O), relative to [KT18, Lemma 2.4] (Corollary 9.16.4, part 2). FIN holds at $U$ by item 1. $\square$
+*Proof.* The field $A(U)$ is separable over $N(U) = L$ (Theorem 9.16.2, part 1). It is algebraic over $L$, and it is immediate over $L$, because it lies in $F^h$, which is immediate over $K_0$. Each finite subextension of $A(U)/L$ is a finite immediate separable extension of $L$, so by Corollary 9.53.7, part 2, it has degree $1$ or $p$. An algebraic extension whose finite subextensions all have degree at most $p$ has degree at most $p$: otherwise finitely many of its elements generate a subextension of degree greater than $p$. This is item 1. Item 2 follows from item 1 and Theorem 9.58.6, or from Corollary 9.16.4, part 1. For item 3, let $\partial_1$ be not continuous. Since $\delta(F) = 1$, Corollary 9.103.11 shows that the set of the elements of $\hat F$ that are separable algebraic over $L_{t_2}$ is dense in $\hat F$. Here $L_{t_2}$ is the closure of $K_0(t_2)$, not the field $L$ of the statement. The element $t_1$ is transcendental over $L_{t_2}$ (Theorem 9.10.16, part 4). So Corollary 9.101.7, part 1, shows that FIN fails at $U$. But FIN holds at $U$ by item 1. $\square$
 
 This is the only use of the transfer to $E$ for (O1). It applies only to fields whose second generator is the $Y$ of a one-class base.
 
@@ -343,7 +343,7 @@ This statement is not in Lean.
 3. Question 9.12.10, parts 2 and 3, and the sentences of Question 9.13.13, part 1, on cell 4 and on (O).
 4. Is every field of (O1-K) bi-closed? This is the part of (N1) on (O1-K). Theorem 9.58.7 shows that the additive towers of Theorem 9.5.48 with small multipliers give bi-closed fields. The field $F_{ex}$ of Theorem 9.71.8 satisfies condition (i) and its data are not bi-closed, so this question includes M($F_{ex}$) (Corollary 9.71.11, part 3). Section 9.69 calls it (N1-K) and studies it.
 5. Is the field $E = L(Z)$ of a one-class setting separably defectless? Corollary 9.58.10 needs it.
-6. Does FIN hold at $k(x, t_2)$ on (O1-W)? The Galois bound cannot prove it (Proposition 9.58.9), and (O1-K) empty would not give it. Relative to [KT18, Lemma 2.4], it fails on all of (O1-W, disc) (Corollary 9.101.7, part 2).
+6. Does FIN hold at $k(x, t_2)$ on (O1-W)? The Galois bound cannot prove it (Proposition 9.58.9), and (O1-K) empty would not give it. It fails on the fields of (O1-W, disc) with $\delta(F) = 1$, so on the class Q3 of Section 9.101, with no outside input (Corollary 9.103.16, part 1). On the fields of (O1-W, disc) with $\delta(F) = 2$ it is open, because Section 9.104 refutes the direction of [KT18, Lemma 2.4(b)] that the proof of Corollary 9.101.7, part 2, used.
 
 ### Exercises
 
@@ -387,5 +387,5 @@ The section has one idea. A Krasner limit over a completion $L_u$ lies in $\hat 
 - [Kuh-book] F.-V. Kuhlmann, Valuation Theory, book in preparation. Used: the completeness of finite extensions of a complete field of rank one, in Lemma 9.58.1 and Proposition 9.58.5, and Krasner's lemma and the facts on henselizations, through Theorems 4.2.9 and 4.2.11.
 - [Lan02] S. Lang, Algebra, revised third edition, Springer (2002). Used: the theorem of the primitive element for separable extensions, through the proof of Proposition 9.5.11, and separable and purely inseparable elements in Lemma 9.58.1.
 - [Du] A. Dutta, Extensions of valuations to rational function fields over completions, arXiv 2203.04801. Not used. Proposition 1.5 of [Du] is no longer needed for the statements of Section 9.11 on (O1-K) (Corollary 9.16.4), and this section uses Theorem 9.16.2 in its place.
-- [KT18] K. S. Kedlaya and M. Temkin, Endomorphisms of power series fields and residue fields of Fargues-Fontaine curves, Proc. Amer. Math. Soc. 146 (2018), 489-495, arXiv 1506.00742. Used: Lemma 2.4, through Corollary 9.15.18, in Corollary 9.58.10, item 3. We have not checked the proof of Lemma 2.4.
+- [KT18] K. S. Kedlaya and M. Temkin, Endomorphisms of power series fields and residue fields of Fargues-Fontaine curves, Proc. Amer. Math. Soc. 146 (2018), 489-495, arXiv 1506.00742. Not used. Earlier versions used Lemma 2.4, through Corollary 9.15.18, in Corollary 9.58.10, item 3. That item now has the hypothesis $\delta(F) = 1$ and uses Section 9.103 in its place, and it is open at $\delta = 2$. Section 9.104 shows that the forward direction of Lemma 2.4(b) fails in characteristic $p$ (the reverse direction is elementary and stays true).
 - [Ax70] J. Ax, Zeros of polynomials over local fields: the Galois action, J. Algebra 15 (1970), 417-428. Used: through Theorem 9.17.16, part 3, in Proposition 9.58.9, as the exact criterion for FIN on (O1).

@@ -8,13 +8,13 @@ reviewed_by: []
 ---
 ## The weak part of (O1) and continuity of the derivations
 
-Section 9.46 reduced the case of algebraic type of T5-R to three statements: (O2) is empty, (N1) and (N2) (Theorem 9.46.5, part 2). Under FIN at $k(x, t_2)$ on (O1), and relative to [KT18, Lemma 2.4], the statement (N1) becomes (N1'): no field of (O1-W, cont) has $F \not\subseteq \operatorname{cl}(t_1)$ (Theorem 9.46.5, part 4). This section studies the class (O1-W) from the side of the derivation $\partial_1$. On (O1-W, cont) the derivation $\partial_1$ is continuous, and on (O1-W, disc) it is not.
+Section 9.46 reduced the case of algebraic type of T5-R to three statements: (O2) is empty, (N1) and (N2) (Theorem 9.46.5, part 2). Under FIN at $k(x, t_2)$ on (O1), the statement (N1) becomes (N1'): no field of (O1-W, cont) has $F \not\subseteq \operatorname{cl}(t_1)$ (Theorem 9.46.5, part 4, and Corollary 9.55.6, part 3). This needs no outside input (Remark 9.103.12 and Corollary 9.103.16, part 1). This section studies the class (O1-W) from the side of the derivation $\partial_1$. On (O1-W, cont) the derivation $\partial_1$ is continuous, and on (O1-W, disc) it is not.
 
 The section first repairs an error. Proposition 9.25.38 claimed that $d/dt$ over $U = k(x, u)$ is never continuous when $t \in \operatorname{cl}(U)$. This is false. The proof there uses only the closure $L_u$ of $U$, and not the much larger field $\operatorname{cl}(U)$, the closure of $U^{ac}$. Example 9.55.1 gives a datum of T5-R with $t_2 \in \operatorname{cl}(t_1)$ and $\partial_2$ continuous. The corrected statement asks that $t$ lies in the closure of the elements that are separable algebraic over $L_u$. The old claim, read literally, would have emptied (O1-W, cont), so the correction matters for (N1').
 
 Then the section describes the class of (N1'). A field of cell 4 with $F \subseteq \operatorname{cl}(t_2)$, $F \not\subseteq \operatorname{cl}(t_1)$ and $\partial_1$ continuous lies in (O) exactly when M fails, and such a field has the invariants of (O2) except two (Remark 9.55.2). Bi-closedness is the equality $\operatorname{cl}(t_1) = \operatorname{cl}(t_2)$, and a field that is not bi-closed carries a non-surjective isometric self-embedding of $\operatorname{cl}(t_2)$ (Proposition 9.55.3). So (N1) is an exchange property of the closure operator $u \mapsto \operatorname{cl}(u)$ (Remark 9.55.4). Under FIN at $k(x, t_2)$ a change of generator moves each counterexample to (N1') to one with $A(U) = N(U)$ (Theorem 9.55.5). The hypothesis of Theorem 9.46.5, part 4, can be weakened to FIN on the fields of (O1) that are not bi-closed (Corollary 9.55.6). Section 9.93 shows that the class of (N1') is empty, since full $p$-degree forces $\tau(F) = 2$ (Theorem 9.93.2).
 
-On the discontinuous side, the density of the field $A(U)$ forces $\partial_1$ to be discontinuous with no outside input, and relative to [KT18] the converse holds (Proposition 9.55.7). Under FIN the question whether (O1-W, disc) is empty reduces to a local statement (LOC) about one complete field (Remark 9.55.8).
+On the discontinuous side, the density of the field $A(U)$ forces $\partial_1$ to be discontinuous with no outside input (Proposition 9.55.7). The converse holds when $\delta(F) = 1$ (Corollary 9.103.11), and it is false in general (Section 9.104). Under FIN the question whether (O1-W, disc) is empty reduces to a local statement (LOC) about one complete field (Remark 9.55.8). Section 9.104 shows that (LOC) is false, so this reduction gives no result.
 
 The section proves no case of M. It does not prove (N1'), and it does not decide whether (O1-W, disc) is empty. Section 9.93 later proves (N1') with no hypothesis (Corollary 9.93.9, part 5).
 
@@ -190,19 +190,19 @@ The next corollary weakens the hypothesis of Theorem 9.46.5, part 4. The proof o
 **Corollary 9.55.6 (FIN only off the bi-closed fields).** Assume that FIN holds at $k(x, t_2)$ for each data of T5-R whose field lies in (O1) and whose data are not bi-closed.
 
 1. No field of (O1-K) has $F \not\subseteq \operatorname{cl}(t_1)$.
-2. Relative to [KT18, Lemma 2.4], no field of (O1-W, disc) has $F \not\subseteq \operatorname{cl}(t_1)$.
-3. Relative to [KT18, Lemma 2.4], (N1) is equivalent to (N1').
+2. No field of (O1-W, disc) has $F \not\subseteq \operatorname{cl}(t_1)$.
+3. (N1) is equivalent to (N1').
 4. (N1') is equivalent to (N1'$_N$).
 
-So the conclusion of Theorem 9.46.5, part 4, holds under this weaker hypothesis, and relative to [KT18, Lemma 2.4], (N1) is equivalent to (N1'$_N$).
+So the equivalence of Theorem 9.46.5, part 4, holds under this weaker hypothesis, and (N1) is equivalent to (N1'$_N$).
 
-Status: a result of this project from the o1w research notes, checked by the referee report on them. Parts 2 and 3 are relative to [KT18, Lemma 2.4]. Parts 1 and 4 need no outside input. Not in Lean. Since (N1') holds (Corollary 9.93.9, part 5), part 3 gives (N1) under the hypothesis, relative to [KT18, Lemma 2.4] (Corollary 9.93.11, part 3).
+Status: a result of this project from the o1w research notes, checked by the referee report on them. No part needs outside input. Earlier versions proved part 2 through Corollary 9.15.18, part 1, relative to [KT18, Lemma 2.4]. Section 9.104 refutes the direction of that lemma that this proof used. The proof below uses Section 9.103 instead: the fields of part 2 have $\delta(F) = 1$ (Remark 9.103.12), and Corollary 9.103.16, part 1, applies. Part 3 uses only parts 1 and 2, on data that are not bi-closed. The emptiness of the bi-closed part of (O1-W, disc) under FIN, which Theorem 9.46.5, part 4, also states, is not a part of this corollary. It holds at $\delta(F) = 1$ (Corollary 9.103.16, part 1), and it is open at $\delta(F) = 2$. Not in Lean. Since (N1') holds (Corollary 9.93.9, part 5), part 3 gives (N1) under the hypothesis (Corollary 9.93.11, part 3).
 
 This statement is not in Lean.
 
 *Proof.* (1) FIN fails at $k(x, t_2)$ on each field of (O1-K), with no outside input (Corollary 9.16.4, part 1).
 
-(2) Relative to [KT18, Lemma 2.4], FIN fails at $k(x, t_2)$ on each field of (O) where $\partial_1$ is not continuous (Corollary 9.15.18, part 1, with Corollary 9.16.4, part 2).
+(2) Let $F$ lie in (O1-W, disc) with $F \not\subseteq \operatorname{cl}(t_1)$. Then $\tau(F) = 1$, so $\delta(F) = 1$ by Remark 9.103.12. By Corollary 9.103.16, part 1, FIN fails at $k(x, t_2)$, with no outside input. The data are not bi-closed, so this contradicts the hypothesis.
 
 (3) Let $F$ lie in (O) with $\tau(F) = 1$ and data that are not bi-closed. By Theorem 9.11.10, parts 3 and 5, after a swap if needed, $F$ lies in (O1) with $F \not\subseteq \operatorname{cl}(t_1)$, and its data are still not bi-closed. By parts 1 and 2, $F$ lies in (O1-W, cont). So a counterexample to (N1) gives a counterexample to (N1'). The converse is clear: a field of (O1-W, cont) with $F \not\subseteq \operatorname{cl}(t_1)$ has $\tau(F) = 1$ and data that are not bi-closed.
 
@@ -210,41 +210,45 @@ This statement is not in Lean.
 
 ### Part D. The discontinuous part
 
-The density of $S_L$ in $\hat F$ is the known form of discontinuity (Theorem 9.15.17, part 5). The field $A(U)$ lies inside $F^h$, and it is the field that FIN is about. The next proposition puts the density on $A(U)$.
+The density of $S_L$ in $\hat F$ forces $\partial_1$ to be discontinuous (Proposition 9.16.10, part 1). The converse is false in general (Section 9.104). The field $A(U)$ lies inside $F^h$, and it is the field that FIN is about. The next proposition puts the density on $A(U)$.
 
 **Proposition 9.55.7 (the density of $A(U)$ and the discontinuous part).** Assume the data of T5-R.
 
 1. If $A(U)$ is dense in $\hat F$, then $\partial_1$ is not continuous.
-2. Relative to [KT18, Lemma 2.4]: if $\partial_1$ is not continuous, then $A(U)$ is dense in $\hat F$.
-3. (O1-W, disc) contains each field of (O1-W) in which $A(U)$ is dense. Relative to [KT18, Lemma 2.4], (O1-W, disc) is exactly the set of these fields.
-4. If (O1-W, disc) is empty (Question 9.13.13, part 2), then $t_1$ is Krasner approximable over $L$ for each field of (O1) in which $A(U)$ is dense. Relative to [KT18, Lemma 2.4], the converse holds.
+2. If $\partial_1$ is not continuous, then $A(U)$ is dense in $\hat F$. This is false in general, and true when $\delta(F) = 1$ (see the correction below).
+3. (O1-W, disc) contains each field of (O1-W) in which $A(U)$ is dense. Among the fields of (O1-W) with $\delta(F) = 1$, (O1-W, disc) is exactly the set of these fields.
+4. If (O1-W, disc) is empty (Question 9.13.13, part 2), then $t_1$ is Krasner approximable over $L$ for each field of (O1) in which $A(U)$ is dense. Conversely, if $t_1$ is Krasner approximable over $L$ for each field of (O1) in which $A(U)$ is dense, then (O1-W, disc) has no field with $\delta(F) = 1$.
 
-Status: a result of this project from the o1w research notes, checked by the referee report on them, after repairs of citations and labels, which we apply. Parts 1 and 4, in the direction stated first, need no outside input. Part 2, the equality in part 3 and the converse in part 4 are relative to [KT18, Lemma 2.4]. Not in Lean.
+Status: a result of this project from the o1w research notes, checked by the referee report on them, after repairs of citations and labels, which we apply. Parts 1 and 4, in the direction stated first, need no outside input. Part 2 is false in general (see the correction). Part 2 at $\delta(F) = 1$, the equality in part 3 and the converse in part 4 need no outside input, by Corollary 9.103.11. At $\delta(F) = 2$ the equality in part 3 and the full converse in part 4 (that (O1-W, disc) is empty) are open. Not in Lean.
+
+*Correction.* Part 2 is false. Section 9.104 gives a counterexample: the field $F_\pi$ of Setting 9.80.11 with $q_n = p$, with the data in the order $(t_2, t_1)$. These are data of T5-R, and $\delta(F_\pi) = 2$. In this order the derivation $d/dt_2$ over $K_0(t_1)$ is not continuous, but the closure of $A(K_0(t_1))$ is $L_{t_1}$, which is not dense in $\hat F_\pi$. The proof of part 2 fails at its first step. It uses Theorem 9.15.17, part 5, in the direction "not continuous implies $S_L$ dense". This direction rests on the forward direction of [KT18, Lemma 2.4(b)], and Section 9.104 refutes that direction in characteristic $p$. Part 2 holds with no outside input when $\delta(F) = 1$ (Corollary 9.103.11). Parts 3 and 4 use part 2 only in the equality of part 3 and in the converse of part 4. These are open at $\delta(F) = 2$, and not refuted, because it is not known whether $F_\pi$ lies in (O).
 
 This statement is not in Lean.
 
 *Proof.* (1) By Theorem 9.16.2, part 2, $A(U) \subseteq S_L$, so $S_L$ is dense in $\hat F$. If $\partial_1$ were bounded, Proposition 9.16.10, part 1, would show that $S_L$ is not dense. So $\partial_1$ is not bounded, and it is not continuous (Lemma 9.11.2, part 1). This is the corrected general claim of Proposition 9.25.38 with $u = t_2$ and $t = t_1$.
 
-(2) By Theorem 9.15.17, part 5, relative to [KT18, Lemma 2.4], $S_L$ is dense in $\hat F$. Let $\hat A$ be the closure of $A(U)$ in $\hat F$. It is a field. It contains $U$, so it contains the closure $L$ of $U$. It contains $A(U)$. So it contains $L \cdot A(U) = S_L$ (Theorem 9.16.2, part 2), and hence the closure of $S_L$, which is $\hat F$.
+(2) When $\delta(F) = 1$, this is Corollary 9.103.11. The earlier proof follows. It is not valid in general, because its first step is the direction of Theorem 9.15.17, part 5, that Section 9.104 refutes (see the correction). By Theorem 9.15.17, part 5, $S_L$ is dense in $\hat F$. Let $\hat A$ be the closure of $A(U)$ in $\hat F$. It is a field. It contains $U$, so it contains the closure $L$ of $U$. It contains $A(U)$. So it contains $L \cdot A(U) = S_L$ (Theorem 9.16.2, part 2), and hence the closure of $S_L$, which is $\hat F$.
 
-(3) The inclusion is part 1, and the equality is part 2.
+(3) The inclusion is part 1, and the equality is part 2 at $\delta(F) = 1$ (Corollary 9.103.11).
 
-(4) Let (O1-W, disc) be empty, and let $F$ lie in (O1) with $A(U)$ dense. By part 1, $\partial_1$ is not continuous. So $F$ is not in (O1-W, cont), nor in (O1-W, disc), which is empty. So $F$ lies in (O1-K), and $t_1$ is Krasner approximable over $L$. Conversely, let the statement on (O1) hold, and let $F$ lie in (O1-W, disc). By part 2, $A(U)$ is dense, so $t_1$ is Krasner approximable over $L$, and $F$ lies in (O1-K). This is against $F \in$ (O1-W). So (O1-W, disc) is empty. $\square$
+(4) Let (O1-W, disc) be empty, and let $F$ lie in (O1) with $A(U)$ dense. By part 1, $\partial_1$ is not continuous. So $F$ is not in (O1-W, cont), nor in (O1-W, disc), which is empty. So $F$ lies in (O1-K), and $t_1$ is Krasner approximable over $L$. Conversely, let the statement on (O1) hold, and let $F$ lie in (O1-W, disc) with $\delta(F) = 1$. By Corollary 9.103.11, $A(U)$ is dense, so $t_1$ is Krasner approximable over $L$, and $F$ lies in (O1-K). This is against $F \in$ (O1-W). So (O1-W, disc) has no field with $\delta(F) = 1$. $\square$
 
-On (O1-K), $S_L$ is dense with no outside input (Proposition 9.11.14, part 1), and the argument of part 2 then shows that $A(U)$ is dense. So on (O1-K) the element $t_1$ is a limit of elements of $A(U)$ with no outside input, and on (O1-W, disc) it is so relative to [KT18, Lemma 2.4]. The two classes differ in whether some of these approximants are Krasner approximants (Corollary 9.13.11, part 3). When $\delta(F) = 1$, Proposition 9.55.7, part 2, holds with no outside input (Corollary 9.103.11).
+On (O1-K), $S_L$ is dense with no outside input (Proposition 9.11.14, part 1), and the argument of part 2 then shows that $A(U)$ is dense. So on (O1-K) the element $t_1$ is a limit of elements of $A(U)$ with no outside input. On (O1-W, disc) it is so when $\delta(F) = 1$ (Corollary 9.103.11), and this is open when $\delta(F) = 2$. The two classes differ in whether some of these approximants are Krasner approximants (Corollary 9.13.11, part 3).
 
 Under FIN the question of part 4 becomes a question about one complete field. Write (LOC) for the following statement.
 
 (LOC) Let $L' \subseteq \mathbb{M}$ be a complete subfield with $K_0 \subseteq L'$, let $t \in \mathbb{M}$ be transcendental over $L'$, and let $N$ be the closure of $L'(t)$. Let each element of $N$ that is separable algebraic over $L'$ lie in $L'$. Then $t$ is not in the closure of $L'(t^p)$.
+
+*Correction.* The statement (LOC) is false. Section 9.104 gives a counterexample: the field $F_\pi$ of Setting 9.80.11 with $q_n = p$, with the data in the order $(t_2, t_1)$, $L' = L_{t_1}$, $t = t_2$ and $N = \hat F_\pi$. The element $t_2$ is transcendental over $L_{t_1}$, and the closure of $L_{t_1}(t_2)$ is $\hat F_\pi$. The elements of $\hat F_\pi$ that are separable algebraic over $L_{t_1}$ lie in $L_{t_1}$. The derivation $d/dt_2$ is not continuous, so Lemma 9.13.6, part 3, applied to the data in this order, puts $t_2$ in the closure of $L_{t_1}(t_2^p)$. Also $t_2$ lies in $\operatorname{cl}(t_1)$, which is the closure of $L_{t_1}^{ac}$ (Proposition 9.80.12, part 1). So (LOC) is false also with the extra hypothesis that $t$ lies in the closure of $L'^{ac}$. The special case (LOC*) of Section 9.102 fails on the same data (Theorem 9.102.25 and Corollary 9.102.26).
 
 **Remark 9.55.8 (the discontinuous part under FIN reduces to (LOC)).** Let $F$ lie in (O1), let $\partial_1$ be not continuous, and let FIN hold at $U$. Put $L' = S_L$. Then:
 
 1. $L' = L \cdot A(U)$ is finite and separable over $L$. It is complete, and each element of $\hat F$ that is separable algebraic over $L'$ lies in $L'$.
 2. $\hat F$ is the closure of $L'(t_1)$. The element $t_1$ is transcendental over $L'$. It lies in the closure of $L'^{ac}$, which is $\operatorname{cl}(t_2)$, and in the closure of $L'(t_1^p)$.
 
-So (LOC), with $t = t_1$, excludes $F$. Hence (LOC) implies that FIN at $U$ keeps each field of (O1) out of (O1-W, disc). The statement (LOC) is a case of Theorem 9.15.17, part 3, so it holds relative to [KT18, Lemma 2.4]. An elementary proof of (LOC) is open, also with the extra hypothesis that $t$ lies in the closure of $L'^{ac}$.
+So (LOC), with $t = t_1$, excludes $F$. Hence (LOC) implies that FIN at $U$ keeps each field of (O1) out of (O1-W, disc). This implication stays true, but (LOC) is false (Section 9.104), so it gives no result. The proof below also shows that the forward direction of [KT18, Lemma 2.4(b)] implies (LOC). This implication also stays true, but both sides are false (Section 9.104).
 
-Status: a remark of this project from the o1w research notes, checked by the referee report on them. The reduction needs no outside input, and (LOC) is relative to [KT18, Lemma 2.4]. We do not claim that (LOC) is equivalent to [KT18, Lemma 2.4]. Not in Lean.
+Status: a remark of this project from the o1w research notes, checked by the referee report on them. The reduction needs no outside input. The statement (LOC) is false (Section 9.104), so the reduction gives no result. Not in Lean.
 
 This statement is not in Lean.
 
@@ -252,18 +256,18 @@ This statement is not in Lean.
 
 (2) We have $F = K_0(t_1, t_2) \subseteq L(t_1) \subseteq L'(t_1) \subseteq \hat F$, so the closure of $L'(t_1)$ is $\hat F$. The element $t_1$ is transcendental over $L$ (Corollary 9.13.11, part 2), so it is transcendental over the algebraic extension $L'$ of $L$. The field $L'$ lies in $\hat F \subseteq \operatorname{cl}(t_2)$, and $\operatorname{cl}(t_2)$ is closed and algebraically closed, so the closure of $L'^{ac}$ lies in $\operatorname{cl}(t_2)$. It contains $K_0(t_2)^{ac}$, so it is $\operatorname{cl}(t_2)$, and it contains $t_1$. Since $\partial_1$ is not continuous, Lemma 9.13.6, part 3, puts $t_1$ in the closure of $L(t_1^p)$, which lies in the closure of $L'(t_1^p)$. So $F$, with $L'$ and $t = t_1$, contradicts (LOC).
 
-For (LOC) relative to [KT18], let $L'$, $t$ and $N$ be as there, and let $D$ be the derivation of $L'(t)$ over $L'$ with $Dt = 1$. The local setting of Section 9.15 needs only a complete subfield with a nontrivial valuation and a transcendental element. The set of elements of $N$ that are separable algebraic over $L'$ is $L'$, which is closed and does not contain $t$, so it is not dense in $N$. By Theorem 9.15.17, part 3, $D$ is bounded. By Lemma 9.11.2, part 2, it extends to a continuous derivation of $N$. The extension vanishes on $L'(t^p)$ and on its closure, and $D(t) = 1$. So $t$ is not in the closure of $L'(t^p)$. $\square$
+The next argument derives (LOC) from Theorem 9.15.17, part 3. That part rests on the forward direction of [KT18, Lemma 2.4(b)], which Section 9.104 refutes. So the argument shows only that this direction implies (LOC). Let $L'$, $t$ and $N$ be as there, and let $D$ be the derivation of $L'(t)$ over $L'$ with $Dt = 1$. The local setting of Section 9.15 needs only a complete subfield with a nontrivial valuation and a transcendental element. The set of elements of $N$ that are separable algebraic over $L'$ is $L'$, which is closed and does not contain $t$, so it is not dense in $N$. By Theorem 9.15.17, part 3, $D$ is bounded. By Lemma 9.11.2, part 2, it extends to a continuous derivation of $N$. The extension vanishes on $L'(t^p)$ and on its closure, and $D(t) = 1$. So $t$ is not in the closure of $L'(t^p)$. $\square$
 
-So with FIN at $U$ the outside input [KT18] sits in the same place as in Corollary 9.15.18: the reduction gains a local statement, and not a proof without [KT18].
+So with FIN at $U$ the reduction gains a local statement, but this statement is false. Under FIN at $U$, (O1-W, disc) has no field with $\delta(F) = 1$ (Corollary 9.103.16, part 1). Whether it has a field with $\delta(F) = 2$ is open.
 
-Section 9.102 removes the FIN hypothesis from this reduction. Without FIN, (LOC) still implies Proposition 9.55.7, part 2, for all data of T5-R, and a special case (LOC*) of (LOC) is equivalent to it (Theorem 9.102.25 and Corollary 9.102.26).
+Section 9.102 removes the FIN hypothesis from this reduction. Without FIN, (LOC) still implies Proposition 9.55.7, part 2, for all data of T5-R, and a special case (LOC*) of (LOC) is equivalent to it (Theorem 9.102.25 and Corollary 9.102.26). Section 9.104 shows that (LOC*), (LOC) and Proposition 9.55.7, part 2, are false.
 
 ### What stays open
 
 1. (N1'), in the form of an exchange question: let $F$ be data of T5-R in cell 4 with $t_1 \in \operatorname{cl}(t_2) \setminus \operatorname{cl}(\emptyset)$ and $\partial_1$ continuous; is $t_2 \in \operatorname{cl}(t_1)$? Under FIN at $U$ one may assume $A(U) = N(U)$ (Theorem 9.55.5), and then $t_1$ lies in the completion of $K^*$ (Theorem 9.17.12, part 4). Each tool of this handbook that detects bi-closedness goes through a derivation, the $p$-degree, a datum of Theorem 9.4.6 or (C). By Remark 9.55.2 the first two do not see the difference, and the last two are absent on (O) by definition. Section 9.93 answers this question: yes (Corollary 9.93.9, part 5).
 2. Whether (O1-W, disc) is empty (Question 9.13.13, part 2), in the form of Proposition 9.55.7, part 4: does each field of (O1) in which $A(U)$ is dense have $t_1$ Krasner approximable over $L$? No candidate field is known. Section 9.101 shows that on (O1-W) no generator of $F$ over $k(x, t_2)$ is Krasner approximable over any field between $k(x, t_2)$ and $L$ (Theorem 9.101.13), and it reduces M on (O1-W, disc) to (N1) and M on a class R_bi of bi-closed fields (Corollary 9.101.27).
-3. An elementary proof of (LOC), with or without the hypothesis that $t$ lies in the closure of $L'^{ac}$.
-4. FIN at $k(x, t_2)$ on the fields of (O1) that are not bi-closed. The fields of (O1-W, cont) are bi-closed (Corollary 9.93.10, part 1), so this concerns only (O1-K) and (O1-W, disc). Relative to [KT18, Lemma 2.4], FIN at $k(x, t_2)$ fails on all of (O1-W, disc) (Corollary 9.101.7, part 2), so the hypothesis of Corollary 9.55.6 is equivalent to (N1) (Section 9.101, Part B).
+3. An elementary proof of (LOC), with or without the hypothesis that $t$ lies in the closure of $L'^{ac}$. Section 9.104 settles this item: (LOC) is false, also with this hypothesis.
+4. FIN at $k(x, t_2)$ on the fields of (O1) that are not bi-closed. The fields of (O1-W, cont) are bi-closed (Corollary 9.93.10, part 1), so this concerns only (O1-K) and (O1-W, disc). FIN at $k(x, t_2)$ fails on each field of (O1-W, disc) with $F \not\subseteq \operatorname{cl}(t_1)$, with no outside input (Remark 9.103.12 and Corollary 9.103.16, part 1). So the hypothesis of Corollary 9.55.6 is equivalent to (N1) (Section 9.101, Part B). Whether FIN fails on the bi-closed fields of (O1-W, disc) with $\delta(F) = 2$ (Corollary 9.101.7, part 2) is open, and this equivalence does not need it.
 5. Whether FIN at $k(x, t_2)$ implies (N1'). FIN is not known to be a sufficient condition for (N1'). As a heuristic remark only: we know no invariant that rules out FIN on a counterexample to (N1'). Section 9.93 settles this item: (N1') holds with no hypothesis (Corollary 9.93.9, part 5).
 6. Question 9.25.41, with its corrected last sentence.
 
@@ -280,20 +284,20 @@ Section 9.102 removes the FIN hypothesis from this reduction. Without FIN, (LOC)
 ### What this section does not prove
 
 1. It does not prove (N1') or (N1'$_N$), and it does not decide whether some field of (O1-W, cont) has $F \not\subseteq \operatorname{cl}(t_1)$. Section 9.93 proves (N1'), so no such field exists.
-2. It does not decide whether (O1-W, disc) or (O1-K) is empty, and it does not prove (LOC) without [KT18].
+2. It does not decide whether (O1-W, disc) or (O1-K) is empty. It does not decide (LOC); Section 9.104 shows that (LOC) is false.
 3. It does not prove FIN on any class of fields, and it does not give a change of generator on side 1 for the fields of (O1) that are not bi-closed.
 4. It does not prove M on any field of (O). Target T5 stays open.
 
 ### The next step
 
-By Corollary 9.55.6 and Theorem 9.55.5, under FIN on the fields of (O1) that are not bi-closed, and relative to [KT18, Lemma 2.4], (N1) is the statement (N1'$_N$) about fields with $A(U) = N(U)$. On these fields Theorem 9.17.12, part 4, describes $t_1$ as an element of the completion of $K^*$. The next step is to test (N1'$_N$) against this description: to decide whether an element of the completion of $K^*$ with $\partial_1$ continuous can have $t_2 \notin \operatorname{cl}(t_1)$. Section 9.93 proves (N1') directly (Corollary 9.93.9, part 5). So this step is no longer needed for (N1').
+By Corollary 9.55.6 and Theorem 9.55.5, under FIN on the fields of (O1) that are not bi-closed, (N1) is the statement (N1'$_N$) about fields with $A(U) = N(U)$. On these fields Theorem 9.17.12, part 4, describes $t_1$ as an element of the completion of $K^*$. The next step is to test (N1'$_N$) against this description: to decide whether an element of the completion of $K^*$ with $\partial_1$ continuous can have $t_2 \notin \operatorname{cl}(t_1)$. Section 9.93 proves (N1') directly (Corollary 9.93.9, part 5). So this step is no longer needed for (N1').
 
 ### Status
 
 - Example 9.55.1, Propositions 9.55.3 and 9.55.7, Theorem 9.55.5 and Corollary 9.55.6 are results of this project from the o1w research notes, checked by the referee report on them. Remarks 9.55.2, 9.55.4 and 9.55.8 are remarks from the same notes, checked by the same report.
 - The section applies every repair of the report: the corrected Proposition 9.25.38 and Question 9.25.41 (Part A), the citations in Remark 9.55.2, the converse in Proposition 9.55.3, part 5, the form $L_V = S_L$ in Theorem 9.55.5, part 5, the citations and the split of the outside input in Proposition 9.55.7, and the labels in Remark 9.55.8.
 - The correction of Proposition 9.25.38 and Question 9.25.41 comes from the notes and the report. The report found the second defect of Proposition 9.25.38, the sentence on both derivations.
-- Corollary 9.55.6, parts 2 and 3, Proposition 9.55.7, part 2, the equality in part 3 and the converse in part 4, and (LOC) are relative to [KT18, Lemma 2.4]. Remark 9.55.2, part 7, and Theorem 9.55.5, part 6, no longer need [Ax70]: they use Proposition 9.17.17 and Theorem 9.17.12, part 4, which now have proofs without [Ax70].
+- No statement of this section rests on [KT18, Lemma 2.4]. Corollary 9.55.6, parts 2 and 3, need no outside input (Remark 9.103.12 and Corollary 9.103.16, part 1). Proposition 9.55.7, part 2, is false in general and true when $\delta(F) = 1$ (Corollary 9.103.11). The equality in part 3 and the converse in part 4 hold when $\delta(F) = 1$ and are open when $\delta(F) = 2$. The statement (LOC) is false (Section 9.104), and the reduction of Remark 9.55.8 stays true but gives no result. Remark 9.55.2, part 7, and Theorem 9.55.5, part 6, no longer need [Ax70]: they use Proposition 9.17.17 and Theorem 9.17.12, part 4, which now have proofs without [Ax70].
 - Left out: the open exchange question of the notes, which appears here only as item 1 of What stays open; a heuristic series for a counterexample to (N1'); a summary of what Corollary 9.15.18 and Corollary 9.16.4 give on (O1-W, disc), which is already in Section 9.15 and 9.16; a status list for the discontinuous part; the restatements of the plan of the project; and an unproved bound on the degrees of the approximants of $t_1$.
 - No statement of this section is in Lean.
 - No outside expert has read this section.
@@ -303,6 +307,6 @@ By Corollary 9.55.6 and Theorem 9.55.5, under FIN on the fields of (O1) that are
 The section has two ideas. The first is that the closure of $U$ and the closure of $U^{ac}$ are very different fields, and that a bounded derivation sees only the first, through the separable algebraic elements over it. The second is that bi-closedness is an exchange property of the operator $u \mapsto \operatorname{cl}(u)$, and that under FIN the change of generator of Section 9.19 works on the part of (O1) where exchange may fail.
 
 - [Ax70] J. Ax, Zeros of polynomials over local fields: the Galois action, J. Algebra 15 (1970), 417-428. Not used. Earlier versions used the Theorem on p. 417 through Proposition 9.17.17 in Remark 9.55.2, part 7, and through Theorem 9.17.12, part 4, in Theorem 9.55.5, part 6. Section 9.17 now proves both results without it.
-- [KT18] K. S. Kedlaya and M. Temkin, Endomorphisms of power series fields and residue fields of Fargues-Fontaine curves, Proc. Amer. Math. Soc. 146 (2018), 489-495, arXiv 1506.00742. Used: Lemma 2.4, through Theorem 9.15.17, parts 3 and 5, and Corollary 9.15.18, in Corollary 9.55.6, Proposition 9.55.7 and Remark 9.55.8.
+- [KT18] K. S. Kedlaya and M. Temkin, Endomorphisms of power series fields and residue fields of Fargues-Fontaine curves, Proc. Amer. Math. Soc. 146 (2018), 489-495, arXiv 1506.00742. Earlier versions used Lemma 2.4, through Theorem 9.15.17, parts 3 and 5, and Corollary 9.15.18, in Corollary 9.55.6, Proposition 9.55.7 and Remark 9.55.8. Section 9.104 shows that the forward direction of Lemma 2.4(b) fails in characteristic $p$ (the reverse direction is elementary and stays true). No statement of this section now rests on [KT18].
 - [Lan02] S. Lang, Algebra, revised third edition, Springer (2002). Used: Chapter V, Section 6, for the separability criterion $B(w) = B(w^p)$ and for purely inseparable extensions of degree $p$.
 - [Te] M. Temkin, Topological transcendence degree, arXiv 1610.09162. Used: only as context, in Remark 9.55.4. No result of [Te] is used in a proof.

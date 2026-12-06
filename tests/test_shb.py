@@ -224,6 +224,19 @@ class TestCli(unittest.TestCase):
         self.assertIn("the map is not found", out)
 
 
+class TestGuardScripts(unittest.TestCase):
+    def test_scripts(self):
+        from shb.latex import guard_scripts
+        self.assertEqual(guard_scripts(r"Let \(x_i^2 + y_{jk} + z^\alpha_\times\) be."),
+                         r"Let \(x_{{}i}^{{}2} + y_{{}jk} + z^{{}\alpha}_{{}\times}\) be.")
+        self.assertEqual(guard_scripts(r"\[\sum_{i=1}^n a^*\]"), r"\[\sum_{{}i=1}^{{}n} a^{{}*}\]")
+
+    def test_unchanged(self):
+        from shb.latex import guard_scripts
+        for s in (r"a\_b and \(x_\hat{y}\)", r"\(x_{{}i}\)", r"\begin{Verbatim}\(a_b\)\end{Verbatim}", r"a\\[2pt] b_c \]"):
+            self.assertEqual(guard_scripts(s), s)
+
+
 @unittest.skipUnless(shutil.which("pandoc"), "pandoc is not installed")
 class TestLatex(unittest.TestCase):
     def test_pandoc(self):
