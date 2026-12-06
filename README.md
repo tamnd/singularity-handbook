@@ -24,8 +24,9 @@ The open case is not proved. The handbook does not claim a proof of it. Volume 9
 | 7 | Invariants in positive characteristic |
 | 8 | Alterations |
 | 9 | The open problem |
+| 10 | Resolution in every dimension |
 
-A volume has a release when all its chapters have the status `reviewed`. Volume 9 is the exception: it has a release at each milestone of the project, as a research report. The books are in the [releases](https://github.com/tamnd/singularity-handbook/releases).
+A volume has a release when all its chapters have the status `reviewed`. Volumes 9 and 10 are the exceptions: they have a release at each milestone of the project, as research reports. The books are in the [releases](https://github.com/tamnd/singularity-handbook/releases).
 
 ## The content format
 
