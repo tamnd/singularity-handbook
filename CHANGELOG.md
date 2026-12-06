@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.14.37] - 2026-12-06
+
 ### Added
 
 - Volume 10 (Resolution in every dimension), Chapter 2 (Reductions): Sections 2.1 (The assembly in every dimension), 2.2 (The reduction to rank one and to algebraically closed fields), 2.3 (The Frobenius sandwich) and 2.4 (The discriminant of the Artin-Schreier core). The assembly G2.1 gives $\mathrm{Res}(p, n)$ from the open kernels by strong induction, with its converse on paper (Theorem 2.1.2, Proposition 2.1.3, tamnd/singularity-lean#1113, Release 0.10.5). The two arrows, the case split from the cells and the induction give Layer I from the cells (Theorems 2.2.4 and 2.2.5, G2.2), and the ground field step splits into the inseparable and the Galois descents (Theorem 2.2.10, G2.7, the easy direction in Lean on main, tamnd/singularity-lean#1276, not yet in a release). The Frobenius sandwich G2.3 is stated as a claim of the plan with no written proof in this form (Problem 2.3.1). Its model form is proved given [Tem13] (Theorem 2.3.2), and its easy direction is proved (Proposition 2.3.3). The discriminant of $t^p + at + b$ in characteristic $p$ is $(-1)^{p(p-1)/2} a^p$, so the Artin-Schreier core with monomial data is quasi-ordinary (Proposition 2.4.1, Corollary 2.4.4, G2.6, `Singularity.General.discr_X_pow_char_add`, tamnd/singularity-lean#1256, Release 0.10.31). The introductions of the volume and of Chapter 2 name these sections.
