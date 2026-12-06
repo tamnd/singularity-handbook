@@ -386,7 +386,7 @@ We can now place $F_{ex}$.
 3. The following are equivalent: (a) $F$ lies in (O); (b) $F$ lies in (O1-K); (c) M($F$) fails. If they hold, then $F$ lies in cell 4, and its data are not bi-closed. The field $F$ never lies in (O1-W).
 4. Each of the following statements implies M($F$): T5-R; (EX-O); (N1); the statement that the data of each field of (O1-K) are bi-closed.
 
-Status: a result of this project from the ex and fex research notes, checked by the referee reports on them. We use the repair R2 of the report on the fex notes. Part 2 is a special case of the paragraph after Corollary 9.46.4, with Corollary 9.46.4, part 3. So the condition "cell 3 or a datum" of an earlier form of this corollary adds nothing to M($F$). T5-R at $F$ is M($F$) by Definition 9.1.4, and it was the only open condition on $F$. For $m = 2$, M($F$) holds by Theorem 9.92.5. So in part 2 all three conditions hold, in part 3 none holds, and part 4 lists statements whose conclusion at $F$ is now known (Corollary 9.92.7).
+Status: a result of this project from the ex and fex research notes, checked by the referee reports on them. We use the repair R2 of the report on the fex notes. Part 2 is a special case of the paragraph after Corollary 9.46.4, with Corollary 9.46.4, part 3. So the condition "cell 3 or a datum" of an earlier form of this corollary adds nothing to M($F$). T5-R at $F$ is M($F$) by Definition 9.1.4, and it was the only open condition on $F$. For $m = 2$, M($F$) holds by Theorem 9.92.5, and for every $m \ge 2$ by Corollary 9.96.22. So in part 2 all three conditions hold, in part 3 none holds, and part 4 lists statements whose conclusion at $F$ is now known (Corollary 9.92.7).
 
 This statement is not in Lean.
 

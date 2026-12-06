@@ -339,7 +339,7 @@ This statement is not in Lean.
 ### What stays open
 
 1. Is the class (O1-K) empty (Question 9.11.19)? By Theorem 9.58.6 and Remark 9.58.12, item 1, this asks whether a Krasner limit field over an (IT') base, with a transcendental limit, can lie in cell 4 and have no datum of Theorem 9.4.6. The tree of Target T5 does not need this: it needs M on (O1-K), which is M on all fields of condition (i) (Proposition 9.69.2).
-2. Does the field of Theorem 9.58.7 lie in cell 4? Does it have a datum of Theorem 9.4.6? If it lies in (O), does M($F$) hold? The last question is (N2) for this field.
+2. Does the field of Theorem 9.58.7 lie in cell 4? Does it have a datum of Theorem 9.4.6? If it lies in (O), does M($F$) hold? The last question is (N2) for this field. It is now answered: M($F$) holds for every $m \ge 2$ (Theorem 9.97.2). Whether the field lies in (O) stays open.
 3. Question 9.12.10, parts 2 and 3, and the sentences of Question 9.13.13, part 1, on cell 4 and on (O).
 4. Is every field of (O1-K) bi-closed? This is the part of (N1) on (O1-K). Theorem 9.58.7 shows that the additive towers of Theorem 9.5.48 with small multipliers give bi-closed fields. The field $F_{ex}$ of Theorem 9.71.8 satisfies condition (i) and its data are not bi-closed, so this question includes M($F_{ex}$) (Corollary 9.71.11, part 3). Section 9.69 calls it (N1-K) and studies it.
 5. Is the field $E = L(Z)$ of a one-class setting separably defectless? Corollary 9.58.10 needs it.

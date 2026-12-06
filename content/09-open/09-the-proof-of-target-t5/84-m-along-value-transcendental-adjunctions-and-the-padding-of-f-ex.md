@@ -284,7 +284,7 @@ This statement is not in Lean.
 
 ### What stays open
 
-1. M($F_{ex}$). For $m = 2$ it holds for each admissible choice, also for the smallest choice of Example 9.84.12 (Theorem 9.92.5). For $m \ge 3$ it holds for the paddings of fields with $m = 2$, and it is conditional otherwise (Remark 9.92.12). The question is asked for each choice of $t_2$, and we do not know whether the answer can depend on the choice.
+1. M($F_{ex}$). For $m = 2$ it holds for each admissible choice, also for the smallest choice of Example 9.84.12 (Theorem 9.92.5). For every $m \ge 2$ it holds for each admissible choice (Corollary 9.96.22), so this item is closed. The question is asked for each choice of $t_2$, and we do not know whether the answer can depend on the choice.
 2. Flags at $m = 2$. Does some field $F_{ex}$ with $m = 2$ have a flag, that is, a field $K \subseteq F$ of transcendence degree $3$ with a cyclic value group, with $x$ not algebraic over $K$ and $K$ not of the form $k(x^a, t_1, t_2)$, and an element $y \in F^h$, value-transcendental over $K$, with $F \subseteq h(K(y))$? A positive answer gives M for that field (Corollary 9.84.3). No: Theorem 9.85.4.
 3. The converse. Does M($F_{ex}$) imply that $F_{ex}$ has a flag? At $m = 2$ no flag exists, so the implication holds exactly when M($F_{ex}$) fails (Remark 9.85.8); for $m \ge 3$ the base of a flag has the shape of Corollary 9.85.7.
 4. The fields $F_{ex}$ with $m \ge 3$ that are not paddings for any presentation. Proposition 9.84.6 reduces only the choices that lie in a proper direct summand that contains $\gamma_1$, with $t_2$ in the matching Hahn field.
