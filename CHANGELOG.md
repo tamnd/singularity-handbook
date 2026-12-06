@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Fixed
+
+- Volume 9, Chapter 14: referee pass on Sections 14.37 and 14.38. Lemma 14.37.1, part 3, lists $p + 1$ sets of generators, not four. The remark after Theorem 14.37.3 now gives an explicit element of $F$ outside the closure of $F^p$: for each $f \in F$, $\nu(t - f^p) < 0$ by Example 14.27.3, part 3. The status of Theorem 14.37.2 names Theorem 14.31.6, part 1, which gives $c \notin F^p$. Remark 14.38.11 compares the split descent with five bodies of work, not four, cites [KK09, Theorem 1.2] for the main theorem of Knaf and Kuhlmann (Corollary 1.3 only controls the residue field and the value group of the extension), and says that [Tem13, Theorem 4.1.1] is a simultaneous logarithmic uniformization. No statement changes its truth value, and no status changes.
+
 ## [0.14.43] - 2026-12-06
 
 ### Added
