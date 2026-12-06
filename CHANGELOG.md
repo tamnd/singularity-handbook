@@ -6,10 +6,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ### Added
 
+- Volume 9, Chapter 12 (The patching statement): Section 12.44 (The repair of item 9 in blowup form), on issue #736. A relatively anti-ample divisor $H$ on the tower $W_1$ of three blowups gives $W_1 = \mathrm{NBl}_{\mathcal{L}} X_s$, and the twisted ideal $K'' = (\mathcal{L} J^n \mathcal{O}_Y)(IM \mathcal{O}_Y)^{-n}$ with $n = r m m'$ has its zero set in the closed fibre, by a plane identity of Newton polygons and a table of the coefficients of the twisted divisor (Proposition 12.44.8). So the repair of Section 12.39 is $\mathrm{NBl}_{K''} Y$, and by Lemma 12.40.17 it is in blowup form, over every field and without a hypothesis on $Y$ (Theorem 12.44.10 and Corollary 12.44.11). Proved by hand and by cited results, checked by computer, no Lean.
 - Volume 9, Chapter 14 (The assembly of the open problem): Section 14.42 (Kernel P and the pointwise step at a regular point), on issue #755. Remark 14.42.1 states what the handbook proves about kernel P and what is open: both routes need $\mathrm{RelPrinc}_{4, \rm closed}$ over each field of characteristic $p$. Theorem 14.42.4 shows that punctual local uniformization at the regular local ring $A$ of the base gives the pointwise step of Section 12.38 for every input, with no rank hypothesis, and that under condition (C) the converse holds. Corollary 14.42.6 proves the pointwise step over every field for each valuation of rank one whose quadratic sequence of $A$ reaches the valuation ring, in particular for each discrete valuation, with an explicit level. This is a new case of Problem 12.38.30, part 2 (Example 14.42.9). The pointwise step for rank one with a value group that is not discrete and for rank at least $2$, the patching step, $\mathrm{RelPrinc}_{4, \rm closed}$ and kernel P stay open. No outside expert has read the section.
 
 ### Changed
 
+- Volume 9, Section 12.39 and the introduction of Chapter 12: Problem 12.39.30, part 1, is now marked as solved by Theorem 12.44.10, and the introduction describes Section 12.44.
 - Volume 9, Chapter 14 introduction, the row P of the ledger and the Status line of Problem 12.38.30: they now point to Section 14.42.
 
 ## [0.14.50] - 2026-12-07
