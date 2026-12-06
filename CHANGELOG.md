@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.14.51] - 2026-12-07
+
 ### Added
 
 - Volume 9, Chapter 14 (The assembly of the open problem): Section 14.42 (Kernel P and the pointwise step at a regular point), on issue #755. Remark 14.42.1 states what the handbook proves about kernel P and what is open: both routes need $\mathrm{RelPrinc}_{4, \rm closed}$ over each field of characteristic $p$. Theorem 14.42.4 shows that punctual local uniformization at the regular local ring $A$ of the base gives the pointwise step of Section 12.38 for every input, with no rank hypothesis, and that under condition (C) the converse holds. Corollary 14.42.6 proves the pointwise step over every field for each valuation of rank one whose quadratic sequence of $A$ reaches the valuation ring, in particular for each discrete valuation, with an explicit level. This is a new case of Problem 12.38.30, part 2 (Example 14.42.9). The pointwise step for rank one with a value group that is not discrete and for rank at least $2$, the patching step, $\mathrm{RelPrinc}_{4, \rm closed}$ and kernel P stay open. No outside expert has read the section.
