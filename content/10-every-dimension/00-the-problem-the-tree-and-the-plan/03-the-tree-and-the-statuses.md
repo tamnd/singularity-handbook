@@ -59,6 +59,8 @@ The table gives the sub-targets that carry the arrows of the tree, with their st
 | G9.5(a) | an action of order $p$ reaches (E1) | false for $n = 2$ and $p \ge 5$ (Theorem 9.2.13); replaced by G9.5(a)' |
 | G9.5(b) | reduction of $p$-closed foliations | known for $n \le 3$ in the forms of Theorem 3.6.1; open for $n \ge 4$ (Section 9.3) |
 | G10 | resolution by an invariant that drops | open; known for $n \le 2$ and in the form of Cossart-Piltant for $n = 3$ |
+| G10.3 | the containment $\pi^* I_C \cdot \pi^* \Theta_E(f) \subseteq \Theta_{E'}(\pi^* f)$ | paper, for each $n$ and $p$ (Section 10.4) |
+| G10.5 | the monomial case | open for $n \ge 4$; the case of non-degenerate faces (Theorem B) is paper (Section 10.6) |
 | G11 | invariants of jets and arcs | open |
 
 ### The arrows
