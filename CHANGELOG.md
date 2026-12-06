@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Fixed
+
+- `shb check` reports no faults again: Section 9.103 used the banned word "moreover" three times, and now says "also".
+
 ## [0.14.41] - 2026-12-06
 
 ### Added
