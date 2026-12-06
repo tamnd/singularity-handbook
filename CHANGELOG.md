@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.14.36] - 2026-12-06
+
 ### Added
 
 - Volume 9, Chapter 11 (The proof of Target T7): Section 11.56 (The plane cubic element and Kummer subfields), on Problem 11.54.9. In Theorem 11.54.3 the chart can make given elements of the Abhyankar chart ring into monomials (Lemma 11.56.1). A Kummer chart carries a principal log Jacobian ideal up along $E = E_1(s^{1/n})$ with $n \in \{2, 3\}$ prime to $p$ and $s$ a monomial times a unit (Lemma 11.56.2), so an element of $E_1$ with a nonzero leading vector over an Abhyankar subfield of $E_1$ gives an unobstructed step over $E$ (Theorem 11.56.3). With no claim, each step over the field $E'$ of Section 11.53 whose generator lies in $F'_1(\Phi)$ for a binary form $\Phi$ of degree $n \in \{2, 3\}$ prime to $p$, with nonzero coefficients of $x_2^n$ and $x_3^n$, is unobstructed for all values. So the step for $b_3 = U + (x_2^3 + x_3^3)^pV$ is unobstructed for all values, which answers the first question of Problem 11.54.9, part 1 (Theorem 11.56.4). Example 11.56.5 explains the route by the plane cubic as a cyclic cover of a line, and Problem 11.56.6 states what stays open. Short notes in the Status of Problems 11.51.13, 11.53.10 and 11.54.9, Section 11.9, the table of Section 11.10, the chapter introduction and the solutions file. Results of this project, not in a journal. No outside referee has read these proofs. The section of solutions becomes Section 11.57.
