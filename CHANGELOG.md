@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Chapter 11 (The proof of Target T7): Section 11.53 (Good rings and leading vectors over a field of free rank zero), on Problem 11.51.13. The field $E' = E(a^{1/p})$ of Problem 11.51.13, part 1, gets explicit good rings in the three cases $\nu(t) < \nu(x_1)$, $\nu(t) > \nu(x_1)$ and $\nu(t) = \nu(x_1)$ with no claim (Proposition 11.53.2), so an obstructed step over it with $d = 4$ would be an instance of Problem 11.29.17 with no claim. The surface field $F'_1$ has the rational rank $2$, which gives a tie line (Lemma 11.53.1). For $b_1 = x_2^pUW + x_3^pV$ none of the explicit good rings carries a pair (Proposition 11.53.3). A leading vector on a toric chart extends Proposition 11.49.3 to ties: if it is not $0$, the step is unobstructed, and under a mild condition it vanishes only at a multiple root of a polynomial of one variable (Lemma 11.53.4 and Theorem 11.53.5). Each generator with no ties gives an unobstructed step with no claim (Corollary 11.53.6). Examples 11.53.7 and 11.53.8, Remark 11.53.9, and Problem 11.53.10 on persistent cancellation. No obstructed step is found. Solutions to Exercises 11.53.1 to 11.53.5, a sympy script with 8221 checks and an independent referee script with 8783 checks, Status updates of Problems 11.51.13, 11.44.10 and 11.29.17, and entries in Sections 11.9 and 11.10 and the intro. The section of solutions becomes Section 11.54.
+
 ## [0.14.31] - 2026-12-06
 
 ### Added
