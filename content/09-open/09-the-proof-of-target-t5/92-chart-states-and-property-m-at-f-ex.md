@@ -53,7 +53,7 @@ The order of the choices is: first $(A_V, D_A)$ and $\Sigma_V$; then the finite 
 
 Status: a result of this project from the q65 research notes, checked by the referee report on them, which found it correct after its repairs. We use its repairs R1 (the chart form, Corollary 3.58.15, with the order of the choices) and R8 (M($K_0$) comes from Theorem 3.48.7 for $m = 2$). It rests on Theorem 9.71.9, parts 1 and 2, and the proof of part 2; Lemma 9.5.44; Lemma 3.58.4, part 2; Lemma 3.58.6; Corollary 3.58.15; Lemma 3.45.17; Theorem 3.48.7; Remark 9.85.16; and [Mat, Theorem 15.6].
 
-This statement is not in Lean.
+This statement is not in Lean. The chart form that it uses, Corollary 3.58.15, is in Lean in part (see its Lean line). The pCs with the limit $r_n$ and the field $V$ are not in Lean.
 
 *Proof.* The field $V = K_0(r_n)$ is finitely generated over $k$, and the valuation $\nu$ on it has the value group in $\mathbb{R}$, so $(V, \nu)$ is a valued function field over $k$ of rank one (Remark 9.85.16). The set $\nu(r_n - K_0)$ lies below $\mu_n$, by the Setting. The element $r_n$ has a transcendental approximation type over $K_0$, by Lemma 9.5.44, as in the proof of Theorem 9.71.9, part 2. By Lemma 3.58.4, part 2, there is a pCs $(c_\iota)$ in $K_0$ with the limit $r_n$, and it is of transcendental type. For each $\iota$ we have $\gamma_\iota = \nu(r_n - c_\iota) \in \nu(r_n - K_0)$, so $\gamma_\iota < \mu_n$.
 
@@ -75,7 +75,7 @@ Each nonzero $a_d$ has a positive value, and $a_1 = e_n\mu^{1 - N} \ne 0$. Also 
 
 Status: a result of this project from the q65 research notes, checked by the referee report on them, which found it correct. It rests on Step 8 of the proof of Theorem 9.71.8, Theorem 9.71.9, part 1, and Lemma 9.92.1.
 
-This statement is not in Lean.
+Lean: only the algebraic core, `Singularity.T5ChartState.exists_chartRelation` (tamnd/singularity-lean#1200). For a valuation $\nu$ on a field $K$, an element $\mu \ne 0$ and a finite family of roots $w$ with $\nu(w) > \nu(\mu)$, it proves that $P = \prod_w(X - w)$ gives $P(\mu X) = \mu^N Q$ with $N$ the number of roots and $Q$ monic of degree $N$, where each coefficient of $Q$ has value $\ge 0$ and each coefficient of degree $d < N$ has a positive value. `Singularity.T5ChartState.valuation_coeff_prod_X_sub_C`, `Singularity.T5ChartState.prod_X_sub_C_comp_C_mul_X` and `Singularity.T5ChartState.eval_mul_eq` are the steps. The link with $t_2$, $\alpha$, $R_n$ and $D_n$, the claim $a_1 \ne 0$, the claim $U = K_0(\eta)$ and the claim that $\eta$ is transcendental over $K_0$ are not in Lean.
 
 *Proof.* The polynomial $D_n$ is additive, and $r_n = c + \mu\xi$. So
 $$t_2 - \alpha = R_n(r_n) - R_n(0) - D_n(c) = D_n(r_n) - D_n(c) = D_n(\mu\xi) = \prod_{w \in W}(\mu\xi - w) = \mu^N\prod_{w \in W}\Big(\xi - \frac{w}{\mu}\Big).$$
@@ -95,7 +95,7 @@ The degree of $\eta$ in $\xi$ is $N = [V : U]$, and $\eta$ is congruent to $\xi^
 
 Status: a result of this project from the q65 research notes, checked by the referee report on them, which found it correct. It rests on Lemmas 9.92.1 and 9.92.2, Lemma 9.87.12, the remark after Definition 9.87.13, the rules (C) and (U) of Definition 3.45.2, Proposition 9.86.9, part 1, and [Mat, Theorem 20.3].
 
-This statement is not in Lean.
+Lean: only the algebraic core of parts 2 and 3 (tamnd/singularity-lean#1200). For a commutative ring $A$, a monic polynomial $f$ over $A$ of degree $N > 0$ and an element $t$ transcendental over $A$, `Singularity.T5ChartState.existsUnique_sum_pow_mul_aeval` proves that each element of $A[t]$ is $\sum_{i < N}t^iq_i(f(t))$ for exactly one family of polynomials $q_i$ over $A$. So $A[t]$ is free over $A[f(t)]$ with the basis $1, t, \dots, t^{N-1}$. The steps are `Singularity.T5ChartState.basisSum`, `Singularity.T5ChartState.exists_basisSum_eq` and `Singularity.T5ChartState.eq_zero_of_basisSum_eq_zero`. With $A = R_K$, $t = \xi$ and $f(\xi) = \eta$, this is the first claim of part 2, if the coefficients $a_d$ lie in $R_K$ (part 1). `Singularity.T5ChartState.map_eq_X_pow` proves that a monic polynomial $Q$ of degree $N$ whose coefficients of degree $d < N$ lie in an ideal $I$ is $X^N$ modulo $I$. This is the step of part 3 that gives the fibre $k[\xi]/(\xi^N)$. Part 1, the other claims of parts 2 and 3 (the unique factorization, the integral closure and the localization), and parts 4 and 5 are not in Lean.
 
 *Proof.* 1. By Lemma 9.92.1, part 4, each element of $\Sigma_K$ is comparable with $1$ for divisibility in $R_K$. Each nonzero $a_d$ has a positive value (Lemma 9.92.2), so $a_d \in R_K$ by rule (C), and $a_d \in \mathfrak{m}_K$, since $R_K$ is dominated by $\nu$. The $E_i$ lie in $K_0(\pi) = K_0$ (Lemma 9.87.12), and each has $\nu(E_i) \ge 0$, because $\nu(\pi) \ge \chi_{n-1}$ (the remark after Definition 9.87.13). So each nonzero $E_i$ lies in $R_K$ by rule (C).
 
@@ -301,7 +301,7 @@ This statement is not in Lean.
 2. It does not prove M($F_{ex}$) for $m \ge 3$, except for the paddings of fields with $m = 2$. That case is conditional (Remark 9.92.12).
 3. It does not decide Question 9.90.30, case 3 of Proposition 9.90.23, or Question 9.89.14.
 4. It does not compute $L(r_2)$, the index $\iota_0$ or the polynomial $b_2 - a^*$ in $r_2$ of Example 9.92.11.
-5. It does not formalize any of its statements in Lean. Corollary 3.58.15, which it uses, is not in Lean either.
+5. It formalizes only the algebraic core of Lemma 9.92.2 and of Proposition 9.92.3, parts 2 and 3, in Lean (see their Lean lines). Corollary 3.58.15, which it uses, is in Lean only in part.
 
 ### The next step
 
@@ -313,7 +313,7 @@ The next step is to write out the general $m$ (Remark 9.92.12), and then to test
 - Conditional statements: Remark 9.92.12, for a general $m$ outside the paddings of fields with $m = 2$. Remark 9.92.4, item 2, is a sketch that no proof uses.
 - Left out: the research notes give a plan for the handbook. We follow the corrected plan of the referee report instead. We drop the degree of $b_2 - a^*$ as a polynomial in $r_2$ (Example 9.92.11), which was not checked. We rephrase an exercise of the notes that claimed more than its hint gives.
 - Relativity: Theorem 9.92.5 rests on Theorem 3.48.7, so on [CP19] and [CJS20], for M($K_0$). It rests on the results of Sections 9.71, 9.85, 9.86, 9.87 and 9.90, which are results of this project that no outside expert has read.
-- No statement of this section is in Lean.
+- In Lean (tamnd/singularity-lean#1200): the algebraic core of Lemma 9.92.2 and of Proposition 9.92.3, parts 2 and 3. The Lean line of each statement gives the details. The other statements of this section are not in Lean.
 - No outside expert has read this section.
 
 ### Notes and references

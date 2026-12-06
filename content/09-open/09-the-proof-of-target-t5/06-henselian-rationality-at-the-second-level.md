@@ -28,7 +28,7 @@ The first lemma connects the approximation type with the approximation by algebr
 
 Status: elementary. We give the proof, and we do not claim that it is new.
 
-This statement is not in Lean.
+This statement is not in Lean. Only the conclusion of part 1 in one case is in Lean, for the field $F_{ex}$ of the Lean form of Setting 9.71.6, with $\Omega'$ the Hahn field `HahnSeries ℝ k`, $L = K_0$, $y = t_1$ and $\lambda = 1$. This is the named statement `Singularity.T5ExchangeFailureHahn.FirstLevelAlgebraicDistance` (tamnd/singularity-lean#1188): each element of the Hahn field that is algebraic over $K_0$ has $\nu(t_1 - \beta) < 1$. `Singularity.T5ExchangeFailureHahn.firstLevelAlgebraicDistance_holds` proves it (tamnd/singularity-lean#1191). The Lean proof does not use the approximation type. It uses (M1) of Section 3.55 and the best approximations of Kaplansky ([Kap42], Theorem 3).
 
 *Proof.* (1) The set $\nu(y - L)$ has no largest element, so there are $c_n \in L$ such that $\gamma_n = \nu(y - c_n)$ increases strictly with the limit $\lambda$. Let $a$ be algebraic over $L$, let $f \in L[X]$ be its minimal polynomial, and write $f = u\prod_{i = 1}^d(X - r_i)$ in $\Omega'[X]$, with $u \in L^\times$ and with multiplicity. Let $J$ be the set of the $i$ with $\nu(y - r_i) \ge \lambda$. Let $i \in J$. Then $\nu(y - c_n) = \gamma_n < \lambda \le \nu(y - r_i)$, so $\nu(c_n - r_i) = \gamma_n$. Let $i \notin J$. Then $\gamma_n > \nu(y - r_i)$ for large $n$, and then $\nu(c_n - r_i) = \nu(y - r_i)$. So for large $n$
 $$\nu(f(c_n)) = \nu(u) + |J|\gamma_n + \sum_{i \notin J}\nu(y - r_i).$$
@@ -339,7 +339,7 @@ Three remarks place this example. First, the step is purely inseparable, so it l
 - Remark 9.6.15 is a principle, not a theorem. Its use in Corollary 4.3.11, parts 3 to 5, was not checked step by step.
 - Question 9.6.11 has a negative answer (Section 9.28, Theorem 9.28.23 and Corollary 9.28.25). Its widened form (Definition 9.28.26) is open. Question 9.6.18 is decided in part: (O0) is resolved by Corollary 9.26.20, (O1) has a negative answer (Theorem 9.47.7), and the conclusion that (O2) to (O4) aim at is false (Corollary 9.28.25 and Corollary 9.47.9). What remains of the descent is Question 9.47.11, which is open.
 - Example 9.6.19 restates results of Section 3.60.
-- None of these statements is in Lean.
+- None of these statements is in Lean. The conclusion of Lemma 9.6.1, part 1, is in Lean in one case, for the element $t_1$ of the Lean form of Setting 9.71.6 (tamnd/singularity-lean#1188 and #1191). The text after the lemma gives the details.
 - No outside expert has read this section.
 
 ### Notes and references

@@ -60,9 +60,9 @@ The main result of the section is the next theorem. Theorem 9.11.3, part 2, says
 2. Let $t_{3-i} \notin \operatorname{cl}(\emptyset)$. If $t_i$ is algebraic over $L_{t_{3-i}}$, then (C) holds. The hypothesis $t_{3-i} \notin \operatorname{cl}(\emptyset)$ always holds for $i = 1$, and for $i = 2$ it holds if $\lambda_1 < \infty$.
 3. If $t_i$ is transcendental over $L_{t_{3-i}}$, then (C) fails. If moreover $t_i \notin \operatorname{cl}(\emptyset)$, then $t_{3-i}$ is transcendental over $L_{t_i}$.
 
-Status: a result of this project from the referee report on the fin-o1 research notes. Not in Lean.
+Status: a result of this project from the referee report on the fin-o1 research notes.
 
-This statement is not in Lean.
+Lean: part 1 with $i = 1$ is in Lean only for the field $F_{ex}$ of the Lean form of Setting 9.71.6: `Singularity.T5ExchangeFailureHahn.FexSetting.criterion_first` (tamnd/singularity-lean#1192). In this form, $\hat F$ is the closure of $F$ in `HahnSeries ℝ k`, (C) is the condition $F \subseteq L_V$ for an element $V \in \hat F$, and "finite" means that $L_{t_2}(\hat F)$ is finite over $L_{t_2}$. The proof takes Theorem 9.11.3, part 3, in the parts that it uses, as the named statement `Singularity.T5ExchangeFailureHahn.CriterionPartThree`, which is not proved. The general theorem, part 1 with $i = 2$, and parts 2 and 3 are not in Lean.
 
 *Proof.* The sufficient conditions. Let $t_i$ be Krasner approximable over $L_{t_{3-i}}$, with approximants $a_n$. Lemma 9.11.1, with the complete field $N = \hat F$, the field $L_{t_{3-i}}$ and the element $t_i \in \hat F$, gives $a_n \in \hat F$. So $a_n \in S_{L_{t_{3-i}}}$, and $t_i = \lim a_n$ lies in the closure of $S_{L_{t_{3-i}}}$. By Lemma 9.58.1, part 3, with $u = t_{3-i}$, this closure lies in $\hat F^p(x, t_{3-i})$.
 
@@ -377,7 +377,7 @@ The rest of this paragraph states expectations, not results. The construction is
 - The section uses every repair of the report: the approximants of Theorem 9.58.4, part 3, with the bound $\max(\kappa_L(s), n)$ and the case $s \in L$; the remark on the direction of Proposition 9.58.5, part 1, that needs no Krasner hypothesis; the citation of Theorem 9.10.16, part 3, for $\lambda_1 < \infty$ in Theorem 9.58.6, and the removal of a condition that follows from condition (i), that $t_2$ is transcendental over $L_{t_1}$; the tower of Theorem 9.58.6, not claimed to come from Proposition 9.5.11; the henselization in Proposition 9.58.5, part 2; case B of the candidate, proved through Theorem 9.58.2, in the place of a dichotomy; the datum read as a sufficient condition for M (Remark 9.58.12, item 2); the statement of Question 9.11.19 as a question on cell 4 and the datum; the separation of the dense case and the case of transcendental type in Proposition 9.58.9; "the same two gaps" in Remark 9.58.11; the status of Corollary 9.58.10; and the new wording of Question 9.11.19.
 - Proposition 9.58.9, Corollary 9.58.10 and Remark 9.58.11 use Theorems 9.53.2 and 9.53.5 and Corollaries 9.53.3 and 9.53.7. Corollary 9.58.10 is conditional on an open hypothesis.
 - Left out: the earlier form of the candidate theorem, with a case A in which (C) holds, because case A never occurs (Theorem 9.58.7, part 4); the heuristic for case B, because case B is now proved; the bookkeeping of the notes on the plan of the project; and the remarks of the notes on the open map of the project, which the project has already applied.
-- No statement of this section is in Lean.
+- In Lean (tamnd/singularity-lean#1192): Theorem 9.58.2, part 1, with $i = 1$, only for the field $F_{ex}$ of the Lean form of Setting 9.71.6, and from the named statement `Singularity.T5ExchangeFailureHahn.CriterionPartThree` (Theorem 9.11.3, part 3), which is not proved. The other statements of this section are not in Lean.
 - No outside expert has read this section.
 
 ### Notes and references

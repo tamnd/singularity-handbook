@@ -63,7 +63,7 @@ There is no hypothesis on $\tau_x(F)$, and T5-M($m$) is not assumed.
 
 Status: a result of this project from the k2 research notes, checked by the referee report on them, with its repair R1 in Step 5. It is relative to Lemma 11.31.3 and Proposition 11.31.5, which are results of this project with the cited input [Ful93, Section 2.6], [Mat], [EGA4] and [Stacks].
 
-This statement is not in Lean.
+Lean: the theorem is in Lean in part, with no named hypothesis (tamnd/singularity-lean#1185). The Lean statements take $k$ algebraically closed of characteristic $p$, $F$ finitely generated over $k$ with $\operatorname{trdeg}_kF = m + 2$ and $m > 0$, a valuation of rank one with the residue field $k$, and $x$ with nonzero entries whose values form a basis of $\Gamma_F$. Part 2 is `Singularity.T5FullGoodRing.exists_isFullGoodRingTwo_of_hasPropertyM`, with a full good ring of corank 2 in the form `Singularity.T5KindOne.IsFullGoodRingTwo`. Of part 1, `Singularity.T5FullGoodRing.exists_le_henselization_of_hasPropertyM` gives $t_1, t_2 \in F$ with $F \subseteq h(K_0(t_1, t_2))$, and `Singularity.T5FullGoodRing.isKindOne_of_hasPropertyM` gives kind (K1) (`Singularity.T5ExchangeTauOne.IsKindOne`). On $(\mathrm O)_G$ the claim on the kind is `Singularity.T5FullGoodRing.isKindOne_of_isClassOG_of_hasPropertyM`. These are the results of `Singularity.T5KindOne` (tamnd/singularity-lean#1153) without its named hypothesis `Singularity.T5KindOne.FullGoodRingOfPropertyM`, which is Lemma 11.31.3 with $A = k$ and $s = 2$. `Singularity.T5FullGoodRing.fullGoodRingOfPropertyM` proves this statement (see the Lean line of Lemma 11.31.3). The claims of part 1 that $(x, t_1, t_2)$ are data of Target T5 for $E'$, that $E'$ is a T5 field of $F$, and that $h(E') = F^h$ are not in Lean.
 
 *Proof.* Step 0 (the class). $(F, \nu)$ lies in $\mathcal{C}(m + 2, k)$ (Definition 11.1.1), its rational rank is $m$, and $\Gamma_F \cong \mathbb{Z}^m$ is finitely generated. In the notation of Section 11.31, $s = 2$.
 
@@ -101,7 +101,7 @@ At $F_{ex}$ both conclusions hold for the value basis $x$ of Setting 9.71.6 with
 
 Status: a result of this project from the k2 research notes, checked by the referee report on them, with its repairs R3 and R4. It is relative to Theorem 9.77.2.
 
-This statement is not in Lean.
+Lean: the corollary is in Lean in part, with no named hypothesis, under the hypotheses of the Lean line of Theorem 9.77.2 (tamnd/singularity-lean#1185). The first claim is `Singularity.T5FullGoodRing.not_hasPropertyM_of_not_isKindOne`. The claim on the kinds (K2), (K3) and (K4) is `Singularity.T5FullGoodRing.not_hasPropertyM_of_kinds`, with the kinds `Singularity.T5ExchangeTauOne.IsKindTwo`, `Singularity.T5ExchangeTauOne.IsKindThree` and `Singularity.T5ExchangeTauOne.IsKindFour`. On $(\mathrm O)_G$ it is `Singularity.T5FullGoodRing.not_hasPropertyM_of_isClassOG_of_kinds`. Of part 1, only the failure of M($F$) is in Lean: `Singularity.T5FullGoodRing.not_hasPropertyM_of_isClassOG_of_isKindTwo`, so Question 9.74.6 has the answer no at each instance. Part 3 is `Singularity.T5FullGoodRing.propertyMKindTwo_iff_kindTwoEmptyClassOG`, with Question 9.74.6 as `Singularity.T5KindsTwoToFour.PropertyMKindTwo` and (K2-EMPTY) as `Singularity.T5KindOne.KindTwoEmptyClassOG`. Of part 5, `Singularity.T5FullGoodRing.not_kinds_of_hasPropertyM` proves that a pair with M has none of the kinds (K2), (K3) and (K4). M($F(\eta)$) in part 1, parts 2 and 4, and the link with Theorem 11.31.12 in part 5 are not in Lean.
 
 *Proof.* The first claim is the contrapositive of Theorem 9.77.2, part 1: each pair in Setting G is a pair of $\mathcal{P}_m$ with a value basis $x$. Each of the kinds (K2), (K3) and (K4) requires "not (K1)".
 
@@ -125,7 +125,7 @@ This statement is not in Lean.
 
 Status: a result of this project from the k2 research notes, checked by the referee report on them, relative to Theorem 9.77.2. Parts 2 and 3 are stated without (TERM)$_{\tau=1}$ and (SEP)$_{\tau=1}$. Part 5 keeps (TERM)$_{(\mathrm O),\tau=1}$ as a hypothesis.
 
-This statement is not in Lean.
+Lean: part 4 is `Singularity.T5KindOneM.hasPropertyM_iff_isKindOne_of_isClassOG`, from the named statements (N1), in the form of Definition 9.8.1 (`Singularity.T5TauAlgebraic.ClassONOneCl`), and (N2) (`Singularity.T5ClassO.ClassONTwo`), which are open (tamnd/singularity-lean#1187 and #1189). `Singularity.T5KindOneM.hasPropertyM_iff_isKindOne` is the same result for a pair of $\mathcal{P}_m$ that lies in $(\mathrm O)_G$, and `Singularity.T5FullGoodRing.hasPropertyM_iff_isKindOne` is the form that takes M on the kind (K1) at the pair as a hypothesis (tamnd/singularity-lean#1185). Part 1 is in Lean for all $m$ together: `Singularity.T5KindOneM.propertyMClassOG_iff` proves that GAP$_m$ holds for each $m$ if and only if (N1), (N2) and the named statement `Singularity.T5KindOneM.KindOneClassOG` for each $m$ hold. GAP$_m$ is `Singularity.T5KindsTwoToFour.PropertyMClassOG`. Parts 2, 3 and 5 are not in Lean.
 
 *Proof.* (1) Let GAP$_m$ hold. Proposition 9.66.7, part 3, gives (N1) and (N2). Each pair of $(\mathrm O)_G$ has M, so it has kind (K1) by Theorem 9.77.2. Conversely, let (N1) and (N2) hold and let each pair have kind (K1). Theorem 9.66.6, part 3, gives M on each pair of kind (K1), so GAP$_m$ holds.
 
@@ -343,7 +343,7 @@ The search for a member of kind (K2) is now a question of henselian rationality.
 - Theorem 9.77.7, part 3 (b), and its consequence through FIN$_{(K2)}$ are relative to [KT18, Lemma 2.4], through Theorem 9.15.17, part 5.
 - Corollary 9.77.4, part 5, assumes (TERM)$_{(\mathrm O),\tau=1}$, and Corollary 9.77.6, part 6, assumes (TERM) at one field of (O). These hypotheses are stated, and they are not proved here.
 - Question 9.77.12 is open. Remarks 9.77.10 and 9.77.11 contain heuristics, labelled as such.
-- None of the statements of this section is in Lean. Theorem 9.77.2 is the natural first target: the change of Steps 2 to 4 is elementary.
+- In Lean (tamnd/singularity-lean#1153, #1185, #1187 and #1189): Theorem 9.77.2, in part, and Corollary 9.77.3, the first claim, the claim on the kinds (K2) to (K4), and parts 1, 3 and 5 in part, with no named hypothesis; and Corollary 9.77.4, parts 1 and 4, from (N1) and (N2), which are open. Part 1 is in Lean for all $m$ together. The Lean line of each statement gives the details. The other statements of this section are not in Lean.
 - No outside expert has read this section.
 
 ### Notes and references

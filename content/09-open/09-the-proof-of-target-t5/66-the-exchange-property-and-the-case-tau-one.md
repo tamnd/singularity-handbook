@@ -152,7 +152,7 @@ Section 9.62 shows that (O) is closed under henselian dense subfields of the for
 
 Status: a result of this project from the gap1 research notes, checked by the referee report on them, with the repair R5 of the report: it is the form of Proposition 9.62.5 in Setting G, and the failure of (C) for $K$ is proved as in that proposition.
 
-This statement is not in Lean.
+Lean: the theorem is in Lean in part, for a pair of $(\mathrm O)_G$ (`Singularity.T5KindsTwoToFour.IsClassOG`) with closures in an algebraically closed field $\Omega$, and with $\tau$ as in Definition 9.8.1. Of part 1, `Singularity.T5TauAlgebraic.isClassO_and_isTauOneIn_fieldIn` proves that $K$ lies in (O) and that $\tau(K) = 1$, for $K = K_0(a, b) \subseteq F$ as the field of the henselian presentation $(a, b)$ (`Singularity.T5KindOneM.isHenselianPresentation_of_le`) (tamnd/singularity-lean#1189). The transfer of the data is `Singularity.T5TauAlgebraic.isDescentDatum_of_le`. The swap into (O1) is not in Lean. Of part 2, only the claim that M($K$) gives M($F$) is in Lean: `Singularity.T5KindOneM.hasPropertyM_of_hasPresentationM_of_le`, by Lemma 3.45.8 (tamnd/singularity-lean#1187). Part 3 is `Singularity.T5KindOneM.hasPropertyM_of_isKindOne`, from the two named statements (N1), in the form of Definition 9.8.1 (`Singularity.T5TauAlgebraic.ClassONOneCl`), and (N2) (`Singularity.T5ClassO.ClassONTwo`) (tamnd/singularity-lean#1187 and #1189). Both are open. The bi-closed case is `Singularity.T5KindOneM.hasPropertyM_of_isBiClosedPresentation`, from (N2) alone. The proof does not use Theorem 9.8.4 (`Singularity.T5HenselDescent.TwoAgainstOne`): it gets $\tau = 1$ from Lemma 9.60.1 (`Singularity.T5TauAlgebraic.isTauOneIn_fieldIn`).
 
 *Proof.* (1) We have $K \subseteq F \subseteq K^h \subseteq F^h$, so $K^h = F^h$ by (R6). The field $K$ is dense in $K^h$ (R2), so $\hat K = \hat F$. The field $F$ is algebraic over $K$, so $\operatorname{trdeg}_kK = m + 2$. So $a$ is transcendental over $K_0$, and $b$ is transcendental over $K_0(a)$. The fields $K_0(a)$ and $K$ lie in $F$, which is immediate over $K_0$, so $K$ is immediate over $K_0(a)$. As in the proof of Proposition 9.62.5, part 2, $(x, a, b)$ are data of Target T5 for $K$. We need two transfers.
 
@@ -185,7 +185,7 @@ Configuration (R\*). A pair $(u, v)$ is in *configuration (R\*)* if $u \in F$, $
 
 Status: a result of this project from the gap1 research notes, checked by the referee report on them.
 
-This statement is not in Lean.
+Lean: part 1, without the claim on the kind, is `Singularity.T5TauAlgebraic.isClassOG_of_isClassO_of_isTauOneIn`, with $\tau$ as in Definition 9.8.1 (tamnd/singularity-lean#1189). Of part 3, the first claim is `Singularity.T5TauAlgebraic.classONOneCl_of_propertyMClassOG` for (N1) in the form `Singularity.T5TauAlgebraic.ClassONOneCl`, if GAP$_m$ holds for each $m$, and the second claim is `Singularity.T5KindOneM.hasPropertyM_of_isKindOne` (see the Lean line of Theorem 9.66.6). Parts 2 and 4 are not in Lean.
 
 *Proof.* (1) Cell 4 needs $m \ge 2$, so the data are in Setting G (Section 9.60), and $\tau_x(F) = \tau(F) = 1$. In Setting G, (C) at $V$ is the condition (C) of Section 9.46. By Definition 9.10.15, (C) fails at each $V$, and $F$ has no datum. So $(F, x) \in (\mathrm O)_G$. Kind (K1) holds, because $F = K_0(t_1, t_2) \subseteq h(F)$.
 
@@ -410,7 +410,7 @@ On the fields of (O) with $\tau = 1$, the open problem now has one shape. A hens
 - Theorem 9.66.1, Propositions 9.66.2, 9.66.5, 9.66.7 and 9.66.12, Lemmas 9.66.3 and 9.66.4, Theorems 9.66.6 and 9.66.8, Corollaries 9.66.9, 9.66.10, 9.66.11 and 9.66.15, and Example 9.66.16 are results of this project from the gap1 research notes. The referee report on those notes checked them and found no wrong result, and we apply its repairs R1 to R6.
 - Proposition 9.66.13, parts 1 and 2, and Corollary 9.66.14 come from the same notes and the same report. The restriction of the hypothesis to (EX-O), the closure form of Proposition 9.66.13, parts 3 and 4, and the remark after Corollary 9.66.14 come from the ex research notes and the referee report on them. (EX-O) is open.
 - Lemma 9.8.3 and Theorem 9.8.4, used in Lemma 9.66.4 and Proposition 9.66.13, are known after [Te]. Theorem 9.66.1 is relative to Theorem 4.1.2, as Theorem 9.10.9 is.
-- None of the statements of this section is in Lean.
+- In Lean (tamnd/singularity-lean#1187 and #1189): Theorem 9.66.6, part 3, from the named statements (N1) and (N2), which are open; Theorem 9.66.6, parts 1 and 2, in part; and Proposition 9.66.7, parts 1 and 3, in part. The Lean line of each statement gives the details. The other statements of this section are not in Lean.
 - No outside expert has read this section.
 
 ### Notes and references

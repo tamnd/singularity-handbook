@@ -28,6 +28,8 @@ The chapter uses these facts and does not prove them.
 - (F4) The fundamental inequality: if $L | K$ is a finite extension of valued fields, then $[L : K] \ge e(L | K)f(L | K)$ [Kuh-book]. A dense subfield has the same value group and the same residue field (Lemma 3.45.5, part 2).
 - (F5) The facts (a) and (b) of Section 3.45 on henselizations: a henselization exists and is unique up to a unique isomorphism, a complete field of rank one is henselian, and a finite extension of a henselian field is henselian.
 
+Lean: two forms of (F1), the claim on closed subfields. `Singularity.T5ExchangeFailureHahn.finiteOverClosedIsClosed_holds` (tamnd/singularity-lean#1203) proves the named statement `Singularity.T5ExchangeFailureHahn.FiniteOverClosedIsClosed`: for each field $k$, if $L$ is a closed subfield of the Hahn field `HahnSeries ℝ k` and $y$ is algebraic over $L$, then $L(y)$ is closed. `Singularity.T5PDegreeCompletion.isClosed_of_finiteDimensional` and `Singularity.T5PDegreeCompletion.completeSpace_of_finiteDimensional` (tamnd/singularity-lean#1181) prove: in a field with a nontrivial valuation of rank one, a finite extension of a complete subfield on which the valuation is not trivial is closed and complete. The uniqueness of the extension of the valuation in (F1), and the facts (F2) to (F5), are not in Lean.
+
 ### The wild case
 
 Put $s = \dim_{\mathbb{F}_p}\Gamma_F/p\Gamma_F$. Lemma 3.55.6, part 1, gives $s \le m$. The case $s = m$ is the tame case of Chapter 5. The case $s < m$ is the *wild case*.
@@ -81,7 +83,7 @@ Section 6.5 shows that $d = s$ when $\hat F$ is finite over one of the bases of 
 - Lemmas 6.1.1 and 6.1.3 are elementary. Lemma 6.1.3 had one line by line check inside the project by a reader of the project who did not write it, and no false step was found. Lemma 6.1.1 had no check by a second person.
 - Section 7.2 now gives the full proofs of Lemmas 6.1.1 and 6.1.3.
 - This chapter does not solve Problem 6.1.2. Theorem 7.14.1 solves it, as a result of this project that is not yet in a journal.
-- Nothing in this section is in Lean. The map has no nodes for these statements yet.
+- No statement of this section is in Lean. The map has no nodes for these statements yet. Two forms of the quoted fact (F1) are in Lean (tamnd/singularity-lean#1181 and #1203). The Lean line after the quoted facts gives the details.
 
 ### Notes and references
 
