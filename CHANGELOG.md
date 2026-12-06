@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Fixed
+
+- Volume 9, Section 14.42 (Kernel P and the pointwise step at a regular point), refereed on issue #755. The converse in Theorem 14.42.4, part 2, assumed the pointwise step in blowup form, while the section, the chapter introduction, the row P of the ledger and the Status line of Problem 12.38.30 stated it for the pointwise step with no qualifier. Part 2 now also covers the projective form of Definition 12.38.1: for the inputs $\operatorname{Bl}_J X_s$ the composite to the regular base $X_s$ is an isomorphism off the closed point, so the argument of Lemma 12.7.6 makes the repair a blowup of $X_s$ along a punctual ideal. Part 3 lists both forms. The section no longer says that Corollary 14.42.6 does not apply to Example 12.38.29 (a convergent sum $\sum_i\delta_i$ does not decide this), says that the valuations of rank one with a value group that is not discrete are open in general, not all open, says that the arc valuations of Example 14.42.9 are valuations of Lemma 12.38.2 over every countable field and that each $J_i$ is $\mathfrak{m}$-primary, and names K6 over each field (Definition 12.17.1, part 3) for the route of Chapter 12 over each field. The intro, the ledger and Problem 12.38.30 follow. Kernel P, $\mathrm{RelPrinc}_{4, \rm closed}$, Target T0 and $\mathrm{Res}(p, 4)$ stay open.
+
 ## [0.14.51] - 2026-12-07
 
 ### Added
