@@ -16,7 +16,7 @@ Sections 14.16 and 14.17 studied the route through the controlled monomializatio
 4. For the second test valuation, each field $E_n$ of the Kummer tower and the field $E$ of the step with the full group satisfy the hypotheses of Theorem 5.1.1 (Proposition 14.18.8). Theorem 14.14.13 already gives M($E_n$) from Theorem 3.48.7, which depends on [CP19] and [CJS20]. Theorem 5.1.1 is a result of this project, and its conclusions are proved in Lean. So for this pair, Theorem 14.17.10 and Corollary 14.17.11 no longer need the outside input of Theorem 3.48.7. The class $\mathcal{D}_3$, a coarsening and a fixed level give nothing new (Remark 14.18.9).
 5. The denominators that DM allows form a radical ideal, the denominator ideal. Its zero set is the set where the new model differs from the old one (Lemma 14.18.10). The property M gives DM up to one relative denominator, and DM is transitive (Proposition 14.18.11). Remark 14.18.13 names the obstruction: DM asks that the exceptional set of a regular model lie in a divisor with normal crossings, and the property M does not see the exceptional set.
 
-Question 14.17.6 stays open. We state its form for valuations of rank one, which the second test valuation needs (Question 14.18.12). Statements 1 and 2 of Remark 14.14.16, Iso($F_n/F$), DM($F_n$) and M($F_n$) stay open for both test valuations. The section does not prove local uniformization for either test valuation.
+Question 14.17.6 stays open. We state its form for valuations of rank one, which the second test valuation needs (Question 14.18.12). Section 14.19 answers both questions in transcendence degree at most 3 and states the rest as Question 14.19.14. Statements 1 and 2 of Remark 14.14.16, Iso($F_n/F$), DM($F_n$) and M($F_n$) stay open for both test valuations. The section does not prove local uniformization for either test valuation.
 
 ### The setting
 
@@ -231,7 +231,7 @@ So M gives all of DM except one monomial element of the relative denominator ide
 
 **Question 14.18.12 (does M give DM in rank one?).** Let $(K, \nu)$ be a valued function field over $k$ that has a state, with a valuation of rank one. Does M($K$) imply DM($K$)? Equivalently, by Proposition 14.18.2, does DM$^0$($K$) imply DM($K$)?
 
-Status: open.
+Status: open. Section 14.19 answers it positively when $\operatorname{trdeg}_kK \le 3$ (Corollary 14.19.12), given [CJS20, Corollary 0.4]. Question 14.19.14 is an equivalent form that mentions no denominator.
 
 Lean: not in Lean.
 
@@ -239,7 +239,7 @@ Question 14.17.6 is the case of rational rank one. The second test valuation nee
 
 **Remark 14.18.13 (the obstruction, and what a positive answer would give).**
 
-1. The exceptional set. Let $C \subseteq C_2$ be affine models, let $T_2$ be regular with a regular system of parameters $z$, and let $d \in \mathfrak{d}(C_2/C)$ be a unit times $z^e$ with $e \ge 0$. Let $\mathfrak{P}$ be a prime of $C_2$ inside the center of $\nu$ on $C_2$ at which $C_2$ and $C$ have different local rings. By Lemma 14.18.10, part 2, $d \in \mathfrak{P}$. So the prime $\mathfrak{P}T_2$ contains $z^e$, and it contains some $z_i$ with $e_i \ge 1$. So near the center, the exceptional set of $C_2$ over $C$ lies in the union of the hyperplanes $V(z_i)$ with $z_i \mid d$. With $f$ a monomial in the same $z$, DM asks for a regular model over $C$ whose exceptional set and the set $V(f)$ lie, near the center, in one divisor with normal crossings. In characteristic 0 this is the kind of control that embedded resolution and principalization give. The property M asks of a later state only that $T \subseteq T_2$ and that some elements be monomials (Definition 3.45.2, part 5). It asks nothing about the set where $T_2$ differs from the local rings of $C$. This is the obstruction.
+1. The exceptional set. Let $C \subseteq C_2$ be affine models, let $T_2$ be regular with a regular system of parameters $z$, and let $d \in \mathfrak{d}(C_2/C)$ be a unit times $z^e$ with $e \ge 0$. Let $\mathfrak{P}$ be a prime of $C_2$ inside the center of $\nu$ on $C_2$ at which $C_2$ and $C$ have different local rings. By Lemma 14.18.10, part 2, $d \in \mathfrak{P}$. So the prime $\mathfrak{P}T_2$ contains $z^e$, and it contains some $z_i$ with $e_i \ge 1$. So near the center, the exceptional set of $C_2$ over $C$ lies in the union of the hyperplanes $V(z_i)$ with $z_i \mid d$. With $f$ a monomial in the same $z$, DM asks for a regular model over $C$ whose exceptional set and the set $V(f)$ lie, near the center, in one divisor with normal crossings. In characteristic 0 this is the kind of control that embedded resolution and principalization give. The property M asks of a later state only that $T \subseteq T_2$ and that some elements be monomials (Definition 3.45.2, part 5). It asks nothing about the set where $T_2$ differs from the local rings of $C$. This is the obstruction. Section 14.19 makes it exact: only the exceptional primes of height one of $T_2$ matter (Theorem 14.19.3 and Corollary 14.19.4).
 2. Repeating M does not help. Let $C \subseteq C_1 \subseteq C_2 \subseteq C_3$ be affine models. By Lemma 14.18.10, part 3, $\mathfrak{d}(C_3/C) \subseteq \mathfrak{d}(C_2/C) \subseteq \mathfrak{d}(C_1/C)$. So each further model can only shrink the set of allowed denominators. The monomial denominator must already be a denominator of the first model, and the property M gives no means to choose that model. We do not have a counterexample to Question 14.18.12 either.
 3. A positive answer. Assume that M($F_n$) implies DM($F_n$) for one test valuation and one $n$. Then M($F_n$), which is statement 1 at the level $n$, gives local uniformization of $\nu$ on $F$, by Corollary 14.17.3, part 3, for the first pair, and by Corollary 14.18.7, part 4, for the second. So the test valuation would not need statement 2. Statement 2 for $F_n/F$ would follow from M($F_n$), because its conclusion would hold. With Proposition 14.17.14, local uniformization on $F$ would follow from SD($F_N/F_n$) for all $N > n$. We do not get a converse. Local uniformization on $F$ gives local uniformization on $F_n$ (Proposition 14.15.3), and we do not know whether it gives M($F_n$).
 
@@ -259,7 +259,7 @@ Lean: not in Lean.
 
 - It does not prove statement 1 or statement 2 of Remark 14.14.16 for either test valuation. It does not prove Iso($F_n/F$), DM($F_n$), M($F_n$) or SD($F_N/F_n$) for either test valuation.
 - It does not prove local uniformization of $\nu$ on $F$ for either test valuation.
-- It does not decide Question 14.17.6 or Question 14.18.12, and it gives no counterexample.
+- It does not decide Question 14.17.6 or Question 14.18.12, and it gives no counterexample. Section 14.19 decides them in transcendence degree at most 3.
 - It does not decide whether the second test valuation is in $\mathcal{D}_3$.
 - Theorems 14.18.5 and 14.18.6 need an archimedean group of values, that is, a valuation of rank one. The section does not treat higher rank, where Lemma 14.18.3 fails (Exercise 2).
 - It does not prove kernel K3, kernel G, kernel P or Target T0.
@@ -278,7 +278,7 @@ Lean: not in Lean.
 - Remarks 14.18.9 and 14.18.13: remarks.
 - Lemma 14.18.10: proved here.
 - Proposition 14.18.11: proved here, given Proposition 14.18.2, Lemma 14.18.10 and Lemma 3.48.2.
-- Question 14.18.12: open. Question 14.17.6 stays open.
+- Question 14.18.12: open. Question 14.17.6 stays open. Both have a positive answer in transcendence degree at most 3 (Corollary 14.19.12).
 - An outside expert has not read this section. Nothing is in Lean.
 
 ### Notes and references
