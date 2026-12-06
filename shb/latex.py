@@ -115,6 +115,32 @@ def _prime_sub_sup(m: re.Match) -> str:
     return base + primes + sub + "{}"
 
 
+# Control sequences that stand alone after _ or ^, with no argument: the Greek letters and the symbols of the volumes.
+_SCRIPT_SYMBOLS = set(_GREEK) | set(("varpi varsigma varrho varkappa digamma ell hbar imath jmath infty emptyset varnothing "
+                                     "times circ cdot bullet star ast natural sharp flat vee wedge perp exists forall pm "
+                                     "mp le ge leq geq partial nabla prime dagger ddagger top bot").split())
+_SCRIPT = re.compile(r"(?<!\\)([_^])\s*(?:\{(?!\{\})|\\([A-Za-z]+)|([^\s{}\\&$%#^_']))")
+_MATH_OR_CODE = re.compile(r"(\\begin\{Verbatim\}.*?\\end\{Verbatim\})|(?<!\\)\\\((.*?)\\\)|(?<!\\)\\\[(.*?)\\\]", re.S)
+
+
+def _guard_script(m: re.Match) -> str:
+    op, cmd, ch = m.groups()
+    if cmd is not None:
+        return op + "{{}\\" + cmd + "}" if cmd in _SCRIPT_SYMBOLS else m[0]
+    return op + "{{}" + (ch + "}" if ch is not None else "")
+
+
+def guard_scripts(tex: str) -> str:
+    """Start each subscript and superscript in mathematics with an empty group: `x_i` becomes `x_{{}i}`.
+
+    When a script starts with a character, XeTeX with an OpenType math font makes a glyph node to find the math
+    kerning of the script, and does not release it (make_scripts in xetex-math.c). Each script then keeps about seven words
+    of main memory to the end of the run. Volume 9 has more than 400000 scripts, and Tectonic, with a
+    fixed main memory of 5000000 words, stopped at page 4800. After an empty group XeTeX makes no glyph node.
+    The empty group adds no space in a script, and only the small OpenType kerning of the script is lost."""
+    return _MATH_OR_CODE.sub(lambda m: m[0] if m[1] else _SCRIPT.sub(_guard_script, m[0]), tex)
+
+
 def _math_hats(m: re.Match) -> str:
     s = m.group(0)
     return re.sub(r"([A-Za-z])\u0302", r"\\hat{\1}", s) if "\u0302" in s else s
@@ -179,6 +205,7 @@ def build(book: Book, vol: Volume, md: str, outdir: str, edition: str, date: str
     body = re.sub(r"\\diamond(?![a-zA-Z])", lambda m: r"\mathbin{\text{\hbfbC ⋄}}", body)
     # a combining circumflex (U+0302) after a letter in mathematics, as in N̂, has no glyph there: it is \hat
     body = re.sub(r"\\\((.*?)\\\)|\\\[(.*?)\\\]", _math_hats, body, flags=re.S)
+    body = guard_scripts(body)
     open(os.path.join(outdir, "body.tex"), "w").write(body)
     open(os.path.join(outdir, "main.tex"), "w").write(main_tex(book, vol, edition, date))
     shutil.copy(os.path.join(ROOT, "tex", "handbook.sty"), outdir)
