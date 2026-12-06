@@ -192,7 +192,7 @@ So a regular blow-up of the split model over $k_1$ need not be isolated, and its
 
 Status: proved here, given [Mat, Section 9].
 
-Lean: not in Lean.
+Lean: part 1 is `Singularity.Algebra.isRegularLocalRing_adjoinRoot_X_pow_sub_C_of_forall_pow_ne` and `Singularity.Algebra.maximalIdeal_adjoinRoot_X_pow_sub_C_of_forall_pow_ne`, and it does not need the characteristic $p$. Part 2 is proved (tamnd/singularity-lean#702). `Singularity.T0ExceptionalPrimes.isLocalRing_adjoinRoot_of_residue_eq_pow` proves that $S$ is a local ring, and `Singularity.T0ExceptionalPrimes.maximalIdeal_adjoinRoot_of_residue_eq_pow` proves that its maximal ideal is $(\mathfrak{m}, T - c)S$. `Singularity.T0ExceptionalPrimes.isRegularLocalRing_adjoinRoot_iff` proves that $S$ is regular if and only if $b - c^p \notin \mathfrak{m}^2$, and `Singularity.T0ExceptionalPrimes.sub_pow_mem_sq_iff` proves that this condition does not depend on the choice of $c$. The Lean statements do not name the dimension $e$. `Singularity.Algebra.ringKrullDim_adjoinRoot_X_pow_sub_C` proves that $S$ has the dimension of $R$.
 
 *Proof.* The ring $S$ is a free $R$-module with the basis $1, T, \dots, T^{p-1}$. So $R \to S$ is injective and $S$ is integral over $R$. So $\dim S = e$, and each maximal ideal of $S$ lies over $\mathfrak{m}$ [Mat, Section 9]. So the maximal ideals of $S$ correspond to the maximal ideals of $S/\mathfrak{m}S = K[T]/(T^p - \bar b)$.
 
