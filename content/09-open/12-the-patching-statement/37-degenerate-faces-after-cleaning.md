@@ -365,7 +365,7 @@ Corollary 12.37.11 is the case $G = X + X^2$, with $A_1 = 1/A$, $A_2 = \mu$ and 
 3. Faces with $\varepsilon = 1$ and $d_F \ge 3$.
 4. Faces with $\varepsilon = 0$, as a general statement.
 5. Higher powers of $r$ and a non-monomial $a_1$ (Problem 12.30.40, parts 2 and 3).
-6. The local hidden $p$-th power of rank 1: a singular zero of a face of rank 1 at which all $A_i$ with $i \ge 1$ vanish (after Lemma 12.37.12).
+6. The local hidden $p$-th power of rank 1: a singular zero of a face of rank 1 at which all $A_i$ with $i \ge 1$ vanish (after Lemma 12.37.12). Corollary 12.41.3 shows that this does not occur for the faces of a cleaned polynomial with a monomial $a_1$, because there $A_0 = 0$.
 7. A contact for the stage of order 1 on the route of Remark 12.37.16, and the global Hasse form of maximal contact.
 
 Lean: none.
