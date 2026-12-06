@@ -6,6 +6,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ### Changed
 
+- Volume 9, Chapter 14 (The assembly of the open problem): Lean lines for Definition 14.19.1, Lemma 14.19.2, Theorem 14.19.3 and Lemma 14.20.12. They name the declarations of `Singularity.T0ExceptionalPrimes` in singularity-lean and say how the Lean statements differ.
 - Volume 9, Chapter 9 (The proof of Target T5): Lean lines for Sections 9.79, 9.80, 9.81 and 9.84. The statements that singularity-lean now formalizes, in full or in part, name their Lean declarations, the parts they prove and the named hypotheses they use (tamnd/singularity-lean#1154, #1159, #1160 and #1166). In Section 9.79 these are Theorems 9.79.1, 9.79.2 and 9.79.14, Corollaries 9.79.3, 9.79.5 and 9.79.6 and Remark 9.79.7, item 2. In Section 9.80 they are Lemma 9.80.4, Corollary 9.80.5, Proposition 9.80.12, part 2, and Theorem 9.80.13, parts 1 and 2. In Section 9.81 they are Definition 9.81.1, Lemma 9.81.2 and Theorems 9.81.3, 9.81.5, 9.81.6, 9.81.7 and 9.81.13. In Section 9.84 they are Theorem 9.84.1 for one element, Proposition 9.84.6, part 2, Corollary 9.84.7, part 4, and Proposition 9.84.8, part 1. The lists "What this section does not prove" and the Status lists of these sections, and their rows in the Chapter 9 introduction, now say what is in Lean.
 
 ## [0.14.20] - 2026-12-06
