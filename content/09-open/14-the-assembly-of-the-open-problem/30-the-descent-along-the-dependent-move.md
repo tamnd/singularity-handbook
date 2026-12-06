@@ -39,7 +39,7 @@ With $F^\natural$, $\partial$, (P3) and (P4) in place of $F'$, $D'$ and the prop
 
 **Definition 14.30.1 (the dependent descent).** Let $Z \subseteq \mathcal{O}$ be finite. $\mathrm{D}^\natural(Z)$ is the statement: if $\nu^\natural$ has a uniformizing model for $Z$, then $\nu$ has a uniformizing model for $Z$. $\mathrm{D}^\natural(F, \nu)$ is the statement that $\mathrm{D}^\natural(Z)$ holds for each finite $Z \subseteq \mathcal{O}$, for each dependent step and each choice of $c$ with $\eta \notin F$.
 
-Status: a definition. If $\mathrm{D}^\natural(F, \nu)$ holds and $\nu^\natural$ has local uniformization on $F^\natural$, then $\nu$ has local uniformization on $F$. We know no case of $\mathrm{D}^\natural(F, \nu)$ for a pair $(F, \nu) \in \mathcal{K}_3(k)$.
+Status: a definition. If $\mathrm{D}^\natural(F, \nu)$ holds and $\nu^\natural$ has local uniformization on $F^\natural$, then $\nu$ has local uniformization on $F$. For a pair $(F, \nu) \in \mathcal{K}_3(k)$ on which $\nu$ has local uniformization, $\mathrm{D}^\natural(F, \nu)$ holds for a trivial reason. We know no other case. For the pair of Theorem 14.27.4 the strong form (Par) of Theorem 14.30.5 holds for each finite set (Theorem 14.31.6).
 
 Lean: not in Lean.
 
@@ -221,7 +221,7 @@ Kuhlmann calls an Artin-Schreier defect extension $K(\vartheta)/K$ dependent if 
 
 Cossart and Piltant prove resolution of singularities for threefolds in characteristic $p$ over a field that is differentially finite over a perfect subfield [CP08]. In the second paper they solve the local uniformization problem for a hypersurface singularity of dimension 3 with the equation $X^p - Xg^{p-1} + f$, where $f$ and $g$ lie in the maximal ideal of a regular local ring of dimension 3 essentially of finite type over $k$ [CP09]. For $g = 0$ this is the equation $X^p - f$ of the models $A[\eta] = A[X]/(X^p - c)$ of Theorem 14.30.4, one dimension lower. We read only the abstracts of these two papers. Temkin reduces local uniformization to purely inseparable extensions [Tem13, Theorem 1.3.2], which we use through Theorem 11.1.5, and to hypersurfaces $t^p = f$ [Tem13, Remark 1.3.5], as quoted in the discussion after Volume 5, Example 3.2.3. We did not read [Tem13] again for this section. Theorem 14.30.9 shows that the general purely inseparable step in the cell 5 is as hard as the cell 5. The complete analogue of the descent is Proposition 7.10.33, where the descent goes by steps of index $p$.
 
-**Remark 14.30.13 (where part 1 of Question 14.26.18 stands).** Let $(F, \nu)$ have a dependent step of the degree $p$, and let $\eta \notin F$. Local uniformization on $F$ follows from local uniformization on $F^\natural$ and $\mathrm{D}^\natural(F, \nu)$. The descent $\mathrm{D}^\natural(F, \nu)$ follows from three instances of T7 in the cell 5 (Theorem 14.30.8), and for each finite set $Z$ its conclusion holds in the strong form (Par) exactly when a stable model exists (Theorem 14.30.5). Three questions remain. (a) Does local uniformization on $F$, for each $Z$, give (Par) for each $Z$? (b) Is some element $c - c'^p$ of Remark 14.30.11 a regular parameter of a uniformizing model for $Z$? (c) Does $\nu^\natural$ have local uniformization on $F^\natural$? For (c), Proposition 14.29.6, part 4, shows that $(E^\natural, t)$ is again a step with the full group when $\Gamma$ is $p$-divisible, closer to $t$, and the same question returns on $F^\natural$.
+**Remark 14.30.13 (where part 1 of Question 14.26.18 stands).** Let $(F, \nu)$ have a dependent step of the degree $p$, and let $\eta \notin F$. Local uniformization on $F$ follows from local uniformization on $F^\natural$ and $\mathrm{D}^\natural(F, \nu)$. The descent $\mathrm{D}^\natural(F, \nu)$ follows from three instances of T7 in the cell 5 (Theorem 14.30.8), and for each finite set $Z$ its conclusion holds in the strong form (Par) exactly when a stable model exists (Theorem 14.30.5). Three questions remain. (a) Does local uniformization on $F$, for each $Z$, give (Par) for each $Z$? (b) Is some element $c - c'^p$ of Remark 14.30.11 a regular parameter of a uniformizing model for $Z$? (c) Does $\nu^\natural$ have local uniformization on $F^\natural$? For (c), Proposition 14.29.6, part 4, shows that $(E^\natural, t)$ is again a step with the full group when $\Gamma$ is $p$-divisible, closer to $t$, and the same question returns on $F^\natural$. Section 14.31 answers (a), (b) and (c) for the pair of Theorem 14.27.4, with yes, no and yes (Theorem 14.31.6).
 
 ### Exercises
 
@@ -242,7 +242,7 @@ Cossart and Piltant prove resolution of singularities for threefolds in characte
 
 ### Status
 
-- Definition 14.30.1: a definition. No case is known for a pair of $\mathcal{K}_3(k)$.
+- Definition 14.30.1: a definition. It holds trivially for a pair of $\mathcal{K}_3(k)$ with local uniformization on $F$, and no other case is known. Section 14.31 proves the strong form (Par) for the pair of Theorem 14.27.4.
 - Lemma 14.30.2: proved here, elementary.
 - Lemma 14.30.3: proved here, given the results of Section 14.10 and [Mat, Theorems 23.1 and 23.7 (i)].
 - Theorem 14.30.4: proved here, given Lemma 14.20.12, Lemma 14.30.3 and [Mat, Theorem 23.7 (i)].
