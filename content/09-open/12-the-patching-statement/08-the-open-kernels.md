@@ -103,7 +103,9 @@ K1 is not a small statement. It already contains a resolution problem of full de
 
 Node: SG000000CE · Lean: none yet
 
-*Proof.* By [Har, Theorem II.7.17], $X \cong \mathrm{Bl}_J U$ for a coherent ideal $J$, and in the second case we can take $V(J) \subseteq G$ by Lemma 3.24.8. K1 gives $\sigma \colon W \to U$ with $W$ regular, $J \mathcal{O}_W$ invertible, and $\sigma$ an isomorphism over $U \setminus V(J')$. By the universal property of the blowup, $\sigma$ factors through $\mathrm{Bl}_J U = X$, and $W \to X$ is projective because $W \to U$ is projective and $X \to U$ is separated. In the second case $V(J') \subseteq V(J) \subseteq G$. $\square$
+*Proof.* By Corollary 12.32.14, which is [Har, Theorem II.7.17] over any field, $X \cong \mathrm{Bl}_J U$ for a coherent ideal $J$, and in the second case we can take $V(J) \subseteq G$ by Lemma 3.24.8. K1 gives $\sigma \colon W \to U$ with $W$ regular, $J \mathcal{O}_W$ invertible, and $\sigma$ an isomorphism over $U \setminus V(J')$. By the universal property of the blowup, $\sigma$ factors through $\mathrm{Bl}_J U = X$, and $W \to X$ is projective because $W \to U$ is projective and $X \to U$ is separated. In the second case $V(J') \subseteq V(J) \subseteq G$. $\square$
+
+The proof uses no property of $k$. So Proposition 12.8.7 holds over any field $k$, with $\mathrm{K1}(k)$ of Definition 12.13.15, part 2, in place of K1. Section 12.42 uses it in this form.
 
 So K1 gives a regular modification, a regular variety with a projective birational morphism, of each projective rational 4-fold $X$. Take the closure $\Gamma$ of the graph of a birational map $X \dashrightarrow \mathbb{P}^4$. Then $\Gamma \to \mathbb{P}^4$ is projective and birational, Proposition 12.8.7 gives $W \to \Gamma$, and $W \to \Gamma \to X$ is projective and birational. It need not be an isomorphism over $\mathrm{Reg}\, X$. This is open in characteristic $p$. Section 3.25 also reduces K1 to ideals whose cosupport lies in a divisor with simple normal crossings (Proposition 3.25.5, Node SG000000CD), with [CJS20, Corollary 0.4] as the tool. The reduction does not remove the hard part, as the next example shows.
 

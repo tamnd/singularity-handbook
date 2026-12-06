@@ -22,7 +22,7 @@ The lesson of the section is this. The local statements in dimension 3 are not t
 
 ### Conventions
 
-In this section $k$ is an algebraically closed field of any characteristic, and $K/k$ is a function field of transcendence degree 4. The results that use [CP19] or [CJS20] hold in each characteristic. The results that use K1 or strong K1 are conditional on them.
+In this section $k$ is an algebraically closed field of any characteristic, and $K/k$ is a function field of transcendence degree 4. Propositions 12.20.1 and 12.20.2 and Theorem 12.20.3 hold over any field, with the same proofs: they use separatedness, sections of separated morphisms, [EGA4, 8.13.1], the dimension formula [Har, Chapter II, Exercise 3.20], which Hartshorne states over any field, and Lemma 3.67.2 and Theorem 3.67.4, which do not involve the field (Section 12.42). The results that use [CP19] or [CJS20] hold in each characteristic. The results that use K1 or strong K1 are conditional on them.
 
 We fix a triple $(V_0, V_1, N)$ as in $\mathrm{Fund}_4$ (Definition 12.6.1), with $U_i = \mathrm{Reg}\, V_i$. An admissible pair $(V_2, V_3)$ is as in Definition 3.67.1, with the morphisms $\pi \colon V_2 \to V_0$, $\alpha \colon V_2 \to V_1$ and $\beta \colon V_3 \to V_1$, and with $\gamma \colon V_3 \dashrightarrow V_2$ a morphism on $\beta^{-1}(U_1)$. The pair is *strong* if $\beta^{-1}(U_1) \to U_1$ is a composite of blowups along regular centers. We write $U_2 = \mathrm{Reg}\, V_2$, $\Phi$ for the fundamental locus of $\gamma^{-1} \colon V_2 \dashrightarrow V_3$, $L$ for the set of Lemma 3.67.2, and
 $$W = \beta^{-1}(U_1), \qquad A = \alpha^{-1}(U_1), \qquad B = A \setminus U_2.$$

@@ -4,6 +4,14 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Chapter 12 (The patching statement): Section 12.42 (The local route over an arbitrary field), on issue #736. An audit of every place where the local route of Section 12.36 refers to an algebraically closed field shows that the closure is used only in conventions and in citations of [Har, Chapter II, Theorem 7.17 and Proposition 7.16] (Proposition 12.42.1). So $\mathrm{RelPrinc}_{4, \rm closed}(k)$ implies $\mathrm{Fund}_4(k)$ and Target T8 over $k$ for every field $k$ of characteristic $p$ (Theorem 12.42.2). This does not prove K5. The section also gives the equivariant form of K5.1' (Proposition 12.42.6 and Corollary 12.42.7), the Frobenius twist and a conditional form of K5.2 (Proposition 12.42.9 and Corollary 12.42.10), the reduction of the local statement to a formal statement over the finite extensions of $k$ (Theorem 12.42.13), the reduction at separable closed points (Proposition 12.42.14), and the obstructions (O1) to (O3) (Remark 12.42.16).
+
+### Changed
+
+- Sections 3.24, 12.8, 12.16, 12.20, 12.23, 12.26, 12.32 and 12.36 and the introduction of Chapter 12: the results on the local route are stated over any field, with Corollary 12.32.14 or [Liu, Theorem 8.1.24] in place of [Har, Chapter II, Theorem 7.17] and [Har, Chapter II, Propositions 7.10(b) and 7.13] in place of Proposition 7.16. Corollary 12.16.3, Theorem 12.36.16 and Corollary 12.36.17 are restated for any field, the last sentence of Corollary 12.36.18 now cites Theorems 12.13.17 and 12.13.16, and Remark 12.36.19 and Problem 12.36.24 record what Section 12.42 settles.
+
 ### Fixed
 
 - Volume 9, Chapter 14: referee pass on Sections 14.37 and 14.38. Lemma 14.37.1, part 3, lists $p + 1$ sets of generators, not four. The remark after Theorem 14.37.3 now gives an explicit element of $F$ outside the closure of $F^p$: for each $f \in F$, $\nu(t - f^p) < 0$ by Example 14.27.3, part 3. The status of Theorem 14.37.2 names Theorem 14.31.6, part 1, which gives $c \notin F^p$. Remark 14.38.11 compares the split descent with five bodies of work, not four, cites [KK09, Theorem 1.2] for the main theorem of Knaf and Kuhlmann (Corollary 1.3 only controls the residue field and the value group of the extension), and says that [Tem13, Theorem 4.1.1] is a simultaneous logarithmic uniformization. No statement changes its truth value, and no status changes.
