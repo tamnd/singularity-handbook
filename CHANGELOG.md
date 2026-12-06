@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Chapter 9 (The proof of Target T5): Section 9.103 (Density without outside input at the bases with deficit one), on Proposition 9.55.7, part 2, and Question 9.99.18. The Galois step: a limit of algebraic elements over a complete field that is separably closed in the closure lies in the closed perfect hull (Theorem 9.103.4), with an Ax lemma in characteristic $p$ (Lemma 9.103.3). A complete field of finite $p$-degree whose $p$-basis stays $p$-independent has no purely inseparable limits outside itself (Propositions 9.103.6 and 9.103.7). So $A(U)$ is dense with no outside input when $\delta = 1$ (Theorem 9.103.10 and Corollary 9.103.11). Consequences: (SEP-NG) at the NG bases with $\tau = 1$ and $\delta = 1$ (Corollary 9.103.14), (HR-R) at each datum of T5-R with $\tau = 1$ and $\delta = 1$ (Theorem 9.103.15), and Corollary 9.101.7, part 2, Proposition 9.101.21 and Proposition 9.80.6, part 3, with no outside input at $\delta = 1$ (Corollaries 9.103.16 and 9.103.17). At $\delta = 2$ the only obstruction is an explicit tower of purely inseparable steps (Theorem 9.103.19), stated as Question 9.103.22. One-sentence pointers to Section 9.103 in Sections 9.55, 9.99, 9.101 and 9.102.
+
 ## [0.14.39] - 2026-12-06
 
 ### Added
