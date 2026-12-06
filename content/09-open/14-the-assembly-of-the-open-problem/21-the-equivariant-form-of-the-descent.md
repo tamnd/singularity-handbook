@@ -40,7 +40,7 @@ A *local model* of $\nu'$ is the local ring $C_{\mathfrak{c}}$ of an affine mode
 
 Status: proved here, given fact (a) of Section 3.45, Corollary 14.15.4 and [EP, Theorem 3.1.3].
 
-Lean: not in Lean.
+Lean: part 2 is proved from the values of the roots of $Q$, as `Singularity.T0EquivariantDescent.valuation_etaleGenerator` (tamnd/singularity-lean#702). Let $v$ be a valuation of a field $E$, let $\theta \in E$ with $v(\theta) < 1$, and let $s$ be a multiset of elements of value 1. Then $Q = (X - \theta) \prod_{t \in s} (X - t)$ has $v(Q(0)) < 1$, $v(Q'(0)) = 1$ and $v(Q'(\theta)) = 1$. The values are multiplicative in Lean, so value 1 is value 0 in the additive notation of this section. In the proof $E = \bar F$, $v = \bar\nu$, and $s$ is the multiset of the elements $\tau(\theta)$ for the embeddings $\tau$ that are not the inclusion. These elements have value 0 by part 3. The existence of $\theta$, part 1 and part 3 are not in Lean, because they need the henselization and fact (a) of Section 3.45. The claims that the coefficients of $Q$ lie in $\mathcal{O}_\nu$ and that $Q$ is separable are not stated.
 
 *Proof.* We first prove the first claim of part 3. It does not depend on $\theta$. Let $\tau \colon F' \to \bar F$ be an embedding over $F$ with $\bar\nu \circ \tau = \nu'$. Through $\tau$, the field $(\bar F, \bar\nu)$ is a henselian valued field extension of $(F', \nu')$. The field $h(F)$ is a henselization of $F'$, so fact (a) for $F'$ gives an embedding $\varphi \colon h(F) \to \bar F$ that respects the valuations and restricts to $\tau$ on $F'$. Then $\varphi$ is an embedding of $h(F)$ into $\bar F$ over $F$ that respects the valuations. The inclusion of $h(F)$ in $\bar F$ is another one. By the uniqueness in fact (a) for $F$, $\varphi$ is the inclusion. So $\tau$ is the inclusion.
 
@@ -56,7 +56,7 @@ We fix $\theta$ and $Q$ as in Lemma 14.21.1 for the rest of the section, and we 
 
 Status: proved here, given Lemma 14.21.1 and [Mat, Theorem 23.7 (i) and (ii)].
 
-Lean: not in Lean.
+Lean: the presentation $C[\theta] \cong C[X]/(Q(X))$ is proved (tamnd/singularity-lean#702). `Singularity.T0EquivariantDescent.aeval_eq_zero_iff_dvd` proves that $g(\theta) = 0$ if and only if $Q$ divides $g$, for $g \in C[X]$. `Singularity.T0EquivariantDescent.minpoly_eq` proves that $Q$ is the minimal polynomial of $\theta$ over $C$. `Singularity.T0EquivariantDescent.adjoinEquiv` is the isomorphism $C[X]/(Q) \cong C[\theta]$, and `Singularity.T0EquivariantDescent.adjoinEquiv_root` proves that it sends $X$ to $\theta$. In Lean $C$ is a domain with an injective map to a field $K$, and $Q \in C[X]$ is monic with image the minimal polynomial of $\theta$ over $K$. So $C$ need not be an affine model, and it need not be normal. The claim $C[\theta] \subseteq \mathcal{O}_{\nu'}$, the flatness, the maximal ideal $\mathfrak{c} D$ and the regularity are not in Lean, because they need [Mat, Theorem 23.7].
 
 *Proof.* The element $\theta$ lies in $\mathcal{O}_{\nu'}$, so $C[\theta] \subseteq \mathcal{O}_{\nu'}$. Let $g \in C[X]$ with $g(\theta) = 0$. Division by the monic $Q$ gives $g = Qh + r$ with $h, r \in C[X]$ and $\deg r < d$. Then $r(\theta) = 0$, so $r = 0$, because $Q$ is the minimal polynomial. So $C[\theta] \cong C[X]/(Q(X))$, and $C[\theta]$ is a free $C$-module with basis $1, \theta, \dots, \theta^{d-1}$. Let $\mathfrak{c}_1$ be the center of $\nu'$ on $C[\theta]$. Then $\mathfrak{c}_1 \cap C = \mathfrak{c}$, and $D = C[\theta]_{\mathfrak{c}_1}$ is a localization of the free $C_{\mathfrak{c}}$-module $C_{\mathfrak{c}}[\theta]$. So $C_{\mathfrak{c}} \to D$ is flat and local.
 
@@ -72,7 +72,7 @@ Each normal affine model $B \supseteq A$ of $\nu$ again contains the coefficient
 
 Status: proved here, given Lemmas 14.21.1, 14.21.2, 14.13.5 and 14.15.2 and fact (d) of Section 3.45.
 
-Lean: not in Lean.
+Lean: the inclusion $\Delta A' \subseteq A[\theta]$ of part 1 is `Singularity.T0EquivariantDescent.derivative_mul_mem_adjoin`, proved (tamnd/singularity-lean#702). In Lean $A$ is an integrally closed domain with fraction field $K$, $L/K$ is finite and separable, $\theta \in L$ is integral over $A$ with $L = K(\theta)$, and $\Delta = Q'(\theta)$ for the minimal polynomial $Q$ of $\theta$ over $K$. So $A$ need not be an affine model. The proof is the dual basis argument, with the dual of $A[\theta]$ for the trace form from Mathlib. `Singularity.T0EquivariantDescent.adjoin_insert_inv_integralClosure` proves $A'[1/\Delta] = A[\theta][1/\Delta]$ as subalgebras of $L$, and `Singularity.T0EquivariantDescent.adjoinEquiv` gives $A[T]/(Q) \cong A[\theta]$. The isomorphism with the standard étale algebra is not stated as one isomorphism. In part 2, `Singularity.T0EquivariantDescent.centerLocalization_integralClosure_eq` proves that $A'_{\mathfrak{p}'}$ is the local ring of $A[\theta]$ at the center of $\nu'$. It has the hypothesis $\nu'(\Delta) = 0$, which Lemma 14.21.1, part 2, gives. The local ring at the center is `Singularity.T0GaloisDescent.centerLocalization`, and the general step is `Singularity.T0EquivariantDescent.centerLocalization_eq_of_mul_mem`. The flatness and the regularity in part 2, and part 3, are not in Lean.
 
 *Proof.* 1. The polynomial $Q$ is monic with coefficients in $A$, and $Q(\theta) = 0$. So $\theta$ is integral over $A$, and $\theta \in A'$. In $A[\theta][T]$ write $Q(T) = (T - \theta)(b_0 + b_1 T + \dots + b_{d-1} T^{d-1})$ with $b_j \in A[\theta]$. Let $\tau_1, \dots, \tau_d$ be the embeddings of $F'$ into $\bar F$ over $F$. The roots $\tau_l(\theta)$ of $Q$ are distinct. For $0 \le i \le d - 1$, Lagrange interpolation at these roots gives
 $$T^i = \sum_{l=1}^{d} \tau_l(\theta)^i \, \frac{Q(T)}{(T - \tau_l(\theta)) \, Q'(\tau_l(\theta))},$$
@@ -88,7 +88,7 @@ because both sides have degree less than $d$ and agree at the $d$ roots. We appl
 
 Status: proved here, given Lemma 14.13.5.
 
-Lean: not in Lean.
+Lean: `Singularity.T0EquivariantDescent.centerLocalization_chart_centerLocalization`, proved (tamnd/singularity-lean#702). In Lean $R$ is a subring of a field, $\mu$ is a valuation of the field, and the local ring at the center of $\mu$ is `Singularity.T0GaloisDescent.centerLocalization`. If $R \subseteq \mathcal{O}_\mu$, then this local ring of $R$ is $R_{\mathfrak{c}}$. The ring $\mathcal{O}(R, I, \mu)$ is the local ring at the center of the chart `Singularity.T0GaloisDescent.chart` $R[I/f]$. The Lean statement holds for each $f \in R$. So $R$ need not be Noetherian, and $f$ need not be $\mu$-minimal. `Singularity.T0EquivariantDescent.centerLocalization_chart_eq_of_isMinimal` proves that the local ring does not depend on the choice of a nonzero $\mu$-minimal $f$. `Singularity.T0EquivariantDescent.centerLocalization_chart_eq_of_map_eq` gives the last claim: if $R \subseteq \mathcal{O}_\mu$ and two ideals have the same extension to $R_{\mathfrak{c}}$, then their local rings $\mathcal{O}(R, I, \mu)$ are equal.
 
 *Proof.* Let $f \in I$ be $\mu$-minimal. An element of $I R_{\mathfrak{c}}$ is $g/s$ with $g \in I$ and $s \in R \setminus \mathfrak{c}$, and $\mu(g/s) = \mu(g) \ge \mu(f)$. So $f$ is $\mu$-minimal in $I R_{\mathfrak{c}}$. Let $\mathfrak{c}'$ be the center of $\mu$ on $R[I/f]$. An element $s \in R \setminus \mathfrak{c}$ has the value $0$, so $s \notin \mathfrak{c}'$. So $a/s$ and $(g/s)/f = (g/f) \cdot (1/s)$ lie in $R[I/f]_{\mathfrak{c}'}$ for $a \in R$ and $g \in I$. This gives $R[I/f] \subseteq R_{\mathfrak{c}}[I R_{\mathfrak{c}}/f] \subseteq R[I/f]_{\mathfrak{c}'}$, and Lemma 14.13.5, part 2, gives the claim. $\square$
 
@@ -105,7 +105,7 @@ Then $\mathcal{O}(A', I', \nu') = \mathcal{O}(A', I_0 A', \nu')$. So if $\mathca
 
 Status: proved here, given Lemmas 14.13.5, 14.21.2 and 14.21.4, Proposition 14.21.3, Theorem 14.15.6 and [Eis95, Corollary 13.13].
 
-Lean: not in Lean.
+Lean: parts 1 and 2 and the first claim of part 4 are proved in an abstract form (tamnd/singularity-lean#702). Part 1 is `Singularity.T0EquivariantDescent.isMinimal_map` and `Singularity.T0EquivariantDescent.chart_map`, for subrings $R \subseteq R' \subseteq \mathcal{O}_v$ of a field with a valuation $v$. Part 2 is `Singularity.T0EquivariantDescent.centerLocalization_chart_integralClosure`, with the hypothesis $\nu'(\Delta) = 0$ of Proposition 14.21.3. The general step is `Singularity.T0EquivariantDescent.centerLocalization_chart_map_eq`. The equivalence of the regularity in part 2 is not in Lean. The first claim of part 4 is `Singularity.T0EquivariantDescent.centerLocalization_chart_eq_of_map_eq`. In this statement $A'_{\mathfrak{p}'}$ is the local ring `Singularity.T0GaloisDescent.centerLocalization` of $A'$, any ideal $J$ of $A'$ replaces $I_0 A'$, and the two ideals have nonzero $\nu'$-minimal elements. Part 3, the second claim of part 4 and the implication from (Iso) to (Ext) are not in Lean.
 
 *Proof.* 1. An element of $IA'$ is $\sum_i g_i a_i$ with $g_i \in I$ and $a_i \in A' \subseteq \mathcal{O}_{\nu'}$. Its value is at least $\min_i \nu(g_i) \ge \nu(f)$. So $f$ is $\nu'$-minimal in $IA'$. The ring $A'[IA'/f]$ is generated by $A'$ and the elements $(\sum_i g_i a_i)/f = \sum_i (g_i/f) a_i$. So it is $C \cdot A'$.
 
@@ -157,7 +157,7 @@ Part 3 is Proposition 14.15.5 in the language of descended local models. Corolla
 
 Status: proved here, given Lemma 14.13.5 and [Eis95, Corollary 13.13].
 
-Lean: not in Lean.
+Lean: steps of the proof are proved (tamnd/singularity-lean#702). `Singularity.T0EquivariantDescent.integralClosure_map_algEquiv` proves that the integral closure $B'$ of a ring $B \subseteq F$ in $F'$ is $G$-stable. This is a step of part 1. For part 2, the ring $C^*$ is `Singularity.T0EquivariantDescent.hull`. `Singularity.T0EquivariantDescent.map_hull` proves that $C^*$ is $G$-stable, and `Singularity.T0EquivariantDescent.centerLocalization_hull` proves that $C^*$ has the local ring $T$ at the center. In Lean $G$ is the group of the automorphisms of $F'$ over $F$, and the finite generation of $C^*$ is not stated. The rest of part 1 is not in Lean, because it needs [Eis95, Corollary 13.13].
 
 *Proof.* 1. Assume $T = B'_{\mathfrak{n}'}$ with $B \supseteq A$. The ring $B'$ is the integral closure of $B$ in the Galois extension $F'$, so $g(B') = B'$ for each $g \in G$. It is an affine model of $\nu'$ with $A' \subseteq B'$. Take $C = B'$.
 
@@ -189,7 +189,7 @@ So for a Galois extension inside the henselization, HD asks for one $G$-stable m
 
 Status: proved here.
 
-Lean: not in Lean.
+Lean: `Singularity.T0EquivariantDescent.locAt_locAt_eq_of_dominates`, proved in an abstract form (tamnd/singularity-lean#702). In Lean $B$ is a subring of a field, $T_1 = B_{\mathfrak{q}_1}$ and $T_2 = B_{\mathfrak{q}_2}$ are the localizations `Singularity.T0ExceptionalPrimes.locAt`, and the statement is $(T_1)_{P_1} = (T_2)_{P_2}$. The domination by $V$ is used only in this form: for $x \in T_i$, $x \in P_i$ if and only if $x \in \mathfrak{m}_V$. Domination gives this form. `Singularity.T0EquivariantDescent.map_locAt` proves $g(B_{\mathfrak{q}}) = B_{g(\mathfrak{q})}$ when $g(B) = B$. In the proof $T = B'_{\mathfrak{n}'}$, and `Singularity.T0EquivariantDescent.integralClosure_map_algEquiv` proves that $B'$ is $G$-stable. So the lemma follows with $B'$ in place of $B$. `Singularity.T0EquivariantDescent.locAt_locAt` is the transitivity of localization.
 
 *Proof.* Write $T = B'_{\mathfrak{n}'}$. The ring $B'$ is $G$-stable, so $g(T) = B'_{g(\mathfrak{n}')}$. So $T_P$ and $g(T)_{P_2}$ are localizations of $B'$ at the primes $P \cap B'$ and $P_2 \cap B'$. The ring $V$ dominates both local rings, so $P \cap B' = \mathfrak{m}_V \cap B' = P_2 \cap B'$. So $T_P = B'_{\mathfrak{m}_V \cap B'} = g(T)_{P_2}$. $\square$
 
