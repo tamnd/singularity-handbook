@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.14.50] - 2026-12-07
+
 ### Added
 
 - Volume 9, Chapter 9 (The proof of Target T5): Section 9.108 (First entries for the family at p = 2), on issue #724. The first entry test (if $t_1$ or $t_2$ has algebraic type over $K_0(w)$, then $w$ is the first entry of no henselian good pair), a Newton polygon lower bound for $\operatorname{dist}(t_2, K_0(w)^{ac})$, the residue lemma at one level, and a contraction process show that every first entry $t_1 + \Phi(t_2) + \beta$ with $\Phi$ additive fails, with a bound that does not depend on $\Phi$. The Frobenius forms $t_1^{2^s} + \Phi(t_2) + \beta$ and the elements of $(E \cup U) \setminus K_0$ also fail, and $y_M$ and $z_1$ are not in $F$. The datum of Theorem 9.4.6 is reduced, and the consequences of a member in (O2) are listed. Section 9.106 now points to Section 9.108 in its list of open items.
