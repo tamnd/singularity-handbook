@@ -143,7 +143,7 @@ In Example 6.3.6 the base $K$ has transcendence degree $0$ over $k$, so it is no
 
 ### What this section does not prove
 
-- It does not decide which steps have a perfection word that reaches $\mathrm{I}$, $\mathrm{X}$ or $\mathrm{C}$. Part (c) of target G6.1 said that each step has this property. This was Gap 1 of the plan, and it is false (Example 6.5.3). A replacement statement is open (Section 6.4, Remark 6.4.5).
+- It does not decide which steps have a perfection word that reaches $\mathrm{I}$, $\mathrm{X}$ or $\mathrm{C}$. Part (c) of target G6.1 said that each step has this property. This was Gap 1 of the plan, and it is false (Example 6.5.3). The first repair, G6.1(c'), by a separable limit of the pCs, is also false, and the statement G6.1(c''), which lets the base $E$ change, is open (Remark 6.4.5).
 - It does not treat the letter $\mathrm{H}$. Whether $\mathrm{H}$ can follow $\mathrm{D}$ is Gap 4 of the plan, and it is open.
 - It proves no case of local uniformization. Section 6.4 relates the levels to local uniformization through the Frobenius map.
 

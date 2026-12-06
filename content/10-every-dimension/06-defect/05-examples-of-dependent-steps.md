@@ -75,7 +75,7 @@ So $\gamma_0 = 0$, $\beta_0 = -1/p$, $\gamma_j \in p^{-j}\mathbb{Z}$ and $\beta_
 
 $$\gamma_j < \beta_{j+1} < \gamma_{j+1} < \frac{1}{p - 1},$$
 
-and $(\beta_j)$ is strictly increasing with the limit $1/(p - 1)$. Moreover $p\beta_0 = -1$ and $p\beta_{j+1} = 1 + \beta_j$ for each $j \ge 0$. Indeed $p\gamma_{j+1} = \sum_{i=0}^{j}p^{-i} = 1 + \gamma_j$, so $p\beta_{j+1} = p\gamma_{j+1} - p^{-(j+1)} = 1 + \gamma_j - p^{-(j+1)} = 1 + \beta_j$.
+and $(\beta_j)$ is strictly increasing with the limit $1/(p - 1)$. Also $p\beta_0 = -1$ and $p\beta_{j+1} = 1 + \beta_j$ for each $j \ge 0$. Indeed $p\gamma_{j+1} = \sum_{i=0}^{j}p^{-i} = 1 + \gamma_j$, so $p\beta_{j+1} = p\gamma_{j+1} - p^{-(j+1)} = 1 + \gamma_j - p^{-(j+1)} = 1 + \beta_j$.
 
 **Example 6.5.3 (the word $\mathrm{D}\,\mathrm{D}\,\mathrm{D}\cdots$).** Put
 
