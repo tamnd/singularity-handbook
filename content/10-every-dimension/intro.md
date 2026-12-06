@@ -13,7 +13,7 @@ The chapters come in four groups.
 - Chapters 9 to 11 are three other routes: descent and alterations (Chapter 9), invariants (Chapter 10) and arcs (Chapter 11).
 - Chapter 12 is reserved for other approaches. Chapters 13 and 14 are the two appendices: how the proof is checked, and test singularities and experiments. They treat no target, so they have no G number.
 
-The volume is a research report, as Volume 9 is. It changes with the project. In this edition Chapter 0 has six sections, Sections 0.1 to 0.6, Chapter 1 has Sections 1.1 to 1.6, Chapter 2 has Sections 2.1 to 2.7, Chapter 3 has Sections 3.1 to 3.8, Chapter 4 has Sections 4.1 to 4.4, Chapter 5 has Sections 5.1 and 5.2, Chapter 7 has Sections 7.1 to 7.4, Chapter 8 has Sections 8.1 to 8.5, Chapter 10 has Sections 10.1 to 10.5, Chapter 11 has Sections 11.1 to 11.4, Chapter 14 has Section 14.1, and each other chapter has only its introduction. Each chapter introduction names its target, the status of the target and its milestone.
+The volume is a research report, as Volume 9 is. It changes with the project. In this edition Chapter 0 has six sections, Sections 0.1 to 0.6, Chapter 1 has Sections 1.1 to 1.6, Chapter 2 has Sections 2.1 to 2.7, Chapter 3 has Sections 3.1 to 3.8, Chapter 4 has Sections 4.1 to 4.4, Chapter 5 has Sections 5.1 and 5.2, Chapter 6 has Sections 6.1 to 6.5, Chapter 7 has Sections 7.1 to 7.4, Chapter 8 has Sections 8.1 to 8.5, Chapter 10 has Sections 10.1 to 10.5, Chapter 11 has Sections 11.1 to 11.4, Chapter 14 has Section 14.1, and each other chapter has only its introduction. Each chapter introduction names its target, the status of the target and its milestone.
 
 Reading paths:
 

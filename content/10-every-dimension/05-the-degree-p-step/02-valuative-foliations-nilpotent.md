@@ -403,12 +403,12 @@ Status: parts 1, 3 and 4 are proved here, elementary. Part 2 is computed, with t
 
 ### Open cases
 
-Each item is open. The plan files them as research issues of milestone G5.
+Each item is open, except item 4, which Example 5.3.17 answers. Section 5.3 answers parts of items 1 to 3. The plan files them as research issues of milestone G5.
 
-1. The Jordan chain centre lemma at $m = 4$. For a nilpotent $D_R$ with $e = 1$, is there a finite sequence of blowups along $\nu$, made of point blowups and blowups of invariant surfaces $V(c, d)$ spanned by a Jordan chain $c \mapsto d$ of $L$ with $\nu(c) < \nu(d)$, after which $D$ is logarithmic in a coordinate system, up to translations by residues?
-2. The logarithmic half. Do logarithmic fields satisfy Conjecture 5.2.11 along $\nu$? This is a toric problem plus the residue ties. Lemma 5.2.26 is its first step, and Remark 5.2.28 treats some ties. The ties are where the nature of $\nu$ in the open parts enters: four values in a group of rational rank at most $2$ must tie.
-3. The other starting points. The Jordan types $(3, 1)$, $(2, 2)$ and $(2, 1, 1)$, and nonlinear nilpotent fields. For $(2, 1, 1)$, Example 5.2.24 shows that the side of approach matters. For $J_4$, the branches of the first two steps that Proposition 5.2.27 does not treat (the chart $x$, or a nonzero residue, at $R_1$) are also open.
-4. Dicritical blowups of nilpotent fields with $e = 1$. Can such a blowup give a multiplicative field directly? It can after $e$ has gone up to $2$ (Example 5.2.21 and Proposition 5.2.27).
+1. The Jordan chain centre lemma at $m = 4$. For a nilpotent $D_R$ with $e = 1$, is there a finite sequence of blowups along $\nu$, made of point blowups and blowups of invariant surfaces $V(c, d)$ spanned by a Jordan chain $c \mapsto d$ of $L$ with $\nu(c) < \nu(d)$, after which $D$ is logarithmic in a coordinate system, up to translations by residues? Theorem 5.3.7 gives a positive answer for flag adapted fields.
+2. The logarithmic half. Do logarithmic fields satisfy Conjecture 5.2.11 along $\nu$? This is a toric problem plus the residue ties. Lemma 5.2.26 is its first step, and Remark 5.2.28 treats some ties. The ties are where the nature of $\nu$ in the open parts enters: four values in a group of rational rank at most $2$ must tie. Lemma 5.3.9 and Corollary 5.3.10 answer it for nondegenerate logarithmic fields.
+3. The other starting points. The Jordan types $(3, 1)$, $(2, 2)$ and $(2, 1, 1)$, and nonlinear nilpotent fields. For $(2, 1, 1)$, Example 5.2.24 shows that the side of approach matters. For $J_4$, the branches of the first two steps that Proposition 5.2.27 does not treat (the chart $x$, or a nonzero residue, at $R_1$) are also open. Theorem 5.3.12 ends the linear fields of all types along every valuation with residue field $k$, by a sequence of Jordan chain centres that starts at $R_0$.
+4. Dicritical blowups of nilpotent fields with $e = 1$. Can such a blowup give a multiplicative field directly? It can after $e$ has gone up to $2$ (Example 5.2.21 and Proposition 5.2.27). Example 5.3.17 answers the question: yes, in one step.
 5. The pure quadratic sequence of $J_4$ along `nuC2`. Computed: it ran 30 steps, with $e = 2$ and a dicritical blowup at each step from $R_3$ on, and $\delta$ went down slowly from about $0.386$ to about $0.167$. Whether it ends is open. Proposition 5.2.27 ends the process in 3 steps.
 
 ### What this section does not prove
@@ -427,7 +427,7 @@ Each item is open. The plan files them as research issues of milestone G5.
 - Example 5.2.8 is proved here by hand; the full polynomial is computed.
 - Conjecture 5.2.11 is open. It is target G5.2 at $m = 4$.
 - Theorem 5.2.17 (Theorem A), Corollary 5.2.18 and Theorem 5.2.22 (Theorem B) are proved here. They are results of this project with no outside reading.
-- Proposition 5.2.25 (Proposition C) is proved here. Proposition 5.2.27 (Proposition D) is proved here, part 3 under the hypothesis (H). Remark 5.2.28 is proved here for the case stated.
+- Proposition 5.2.25 (Proposition C) is proved here. Proposition 5.2.27 (Proposition D) is proved here, part 3 under the hypothesis (H). Corollary 5.3.13 proves part 3 with no hypothesis (H) when $\nu$ has rank one, with a smooth or multiplicative ring at a tie. Remark 5.2.28 is proved here for the case stated.
 - Examples 5.2.19, 5.2.20, 5.2.24 and 5.2.29 are proved here by hand, except one value of $\gamma$ in Example 5.2.24, which is computed. Examples 5.2.21 and 5.2.23 are computed, with the fields checkable by hand. Example 5.2.31 is computed, with a proved explanation. Example 5.2.30 gives the test valuations; their parts are open except for `nuB2`.
 - Remark 5.2.32 is proved here, except part 2, which is computed.
 
