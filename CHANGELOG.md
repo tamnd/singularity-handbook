@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.14.38] - 2026-12-06
+
 ### Added
 
 - Volume 10 (Resolution in every dimension), Chapter 1 (Faithful statements and infrastructure): Sections 1.1 (What a faithful statement is), 1.2 (The named targets), 1.3 (Resolution in dimension n in Lean), 1.4 (The statement hash manifest), 1.5 (The comparator and the axiom checks) and 1.6 (The status file formalization.yaml). A faithful statement is defined with a review checklist, and the fidelity checks of `IsResolution` are cited from Lean (Definition 1.1.1, Propositions 1.1.2 and 1.1.3). The Lean forms of G0, G4, G7 and G8 in `Singularity/General/Targets.lean` are given, and G0 is equivalent to its cases with $n \ge 4$ (Definition 1.2.1, Theorem 1.2.3). `Singularity.ResolutionInDim` is read line by line and proved faithful to the statement of Section 0.1 (Theorem 1.3.5). The manifest, the axiom record, the comparator and the weekly checkers are stated as guarantees, with the statements they cover and do not cover at the tag `v0.10.32` of tamnd/singularity-lean (Propositions 1.4.3 and 1.5.5). The comparator entries of tamnd/singularity-lean#1304 have no recorded pass yet. Section 1.6 reads `formalization.yaml`, lists its 19 entries with the key `target`, and records its gaps. The introductions of the volume and of Chapter 1 name these sections.
