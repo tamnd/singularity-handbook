@@ -304,9 +304,15 @@ Status: a remark written for this section from the referee report on the audit o
 
 This statement is not in Lean.
 
+**Remark 9.98.20 (the case $m \ge 3$ and a second proof for $m = 2$).** Section 9.100 proves M on $\mathcal K_i$ and on its mirror class for every $m \ge 2$, with input from the handbook only (Corollary 9.100.15). It also proves CP2', (N1-K) and (N2-K) for every $m \ge 2$, so parts 1 to 4 of Corollary 9.98.12 hold without Theorems CP and CJS (Corollary 9.100.17, part 5). The method is different. Section 9.100 takes a Krasner tower over $U$ (Theorem 9.100.12), a state of each level with a system of parameters in $U$ and with monomial parameters in $K_0$ (Lemma 9.100.5), and the descent of Section 9.96 (Theorem 9.100.10). It needs no captured root, no support condition and no resolution theorem. So for $m = 2$ the present section is now a second proof, relative to Theorems CP and CJS, and SUPP($m$) for $m \ge 3$ is no longer needed for M on $\mathcal K_i$.
+
+Status: a pointer remark added with Section 9.100.
+
+This statement is not in Lean.
+
 ### What stays open
 
-1. SUPP($m$) for $m \ge 3$ (Remark 9.98.17), and with it M on $\mathcal K_i$ for $m \ge 3$ by this method.
+1. SUPP($m$) for $m \ge 3$ (Remark 9.98.17), and with it M on $\mathcal K_i$ for $m \ge 3$ by this method. M on $\mathcal K_i$ itself is no longer open: Section 9.100 proves it for every $m \ge 2$ by another method (Remark 9.98.20).
 2. A proof of Theorem 9.98.11 for $m = 2$ without Theorems CP and CJS. For example, a direct construction of a ring $R$ with (R) and the support condition, which is item 3 of What stays open of Section 9.95.
 3. CP2 for $m = 2$, that is, whether (O1-K) is empty. Corollary 9.98.12 gives M on (O1-K), not its emptiness.
 4. The other leaves of T5-R for $m = 2$: the emptiness of (O2), M on (O1-W, disc) (the statement CP3' of Remark 9.69.11, item 2), and M on (O1-W, cont). Section 9.101 reduces CP3', for every $m \ge 2$, to (N1) and M on a class R_bi of bi-closed fields (Corollary 9.101.27, part 4).
@@ -333,7 +339,7 @@ This statement is not in Lean.
 
 ### The next step
 
-For $m = 2$ the Krasner class is now closed relative to Theorems CP and CJS, so the open leaves of T5-R for $m = 2$ are (O2) and (O1-W). For $m \ge 3$ there are two routes to M on $\mathcal K_i$: the question SUPP($m$) of Remark 9.98.17, and Target T* with rational Krasner towers (Section 9.96 and Remark 9.96.25), which needs no outside theorem. In Lean, the first targets are Lemma 9.98.4, which needs Krasner's lemma and the continuity of roots over a complete field of rank one, and Lemma 9.98.9, which is pure commutative algebra.
+For $m = 2$ the Krasner class is now closed relative to Theorems CP and CJS, so the open leaves of T5-R for $m = 2$ are (O2) and (O1-W). For $m \ge 3$ there were two routes to M on $\mathcal K_i$: the question SUPP($m$) of Remark 9.98.17, and Target T* with rational Krasner towers (Section 9.96 and Remark 9.96.25). Section 9.100 now proves M on $\mathcal K_i$ for every $m \ge 2$ with input from the handbook only (Remark 9.98.20), so SUPP($m$) is of interest only for the method. In Lean, the first targets are Lemma 9.98.4, which needs Krasner's lemma and the continuity of roots over a complete field of rank one, and Lemma 9.98.9, which is pure commutative algebra.
 
 ### Status
 
@@ -342,6 +348,7 @@ For $m = 2$ the Krasner class is now closed relative to Theorems CP and CJS, so 
 - Changed from the referee report: the chart, the separator and the descent are those of Section 9.95, through Theorem 9.95.18 and Corollary 9.95.11, in place of the regular étale envelope and the strictification of the external note. The total order comes from M($E'$), so the combinatorial step of the report for the divisibility order is not needed. The targets are written as $q_fG_{P_1}(u)/G_{P_2}(u)$ (Lemma 9.98.5, part 3). The case $n = 1$ is treated without outside theorems. The deleted sentence of the external note on a residue correction is not used.
 - Rejected as stated: the repair of the part 2 audit that replaces principalization by one blowup and a resolution of singularities. With Section 12.35 it can be completed, but it needs more outside input, and we do not use it (Remark 9.98.16).
 - Written for this section, not yet refereed separately: Examples 9.98.13 to 9.98.15 and Remarks 9.98.16 to 9.98.19.
+- Pointer added later: Remark 9.98.20, What stays open, item 1, and The next step point to Section 9.100, which proves M on $\mathcal K_i$ and CP2', (N1-K) and (N2-K) for every $m \ge 2$ without Theorems CP and CJS (Corollaries 9.100.15 and 9.100.17).
 - Relativity: Lemmas 9.98.6 and 9.98.7, Proposition 9.98.10, Theorem 9.98.11 and Corollary 9.98.12 are relative to Theorems CP and CJS (Theorems 9.98.1 and 9.98.2). Lemmas 9.98.4, 9.98.5, 9.98.8 and 9.98.9 and the case $n = 1$ of Theorem 9.98.11 use no outside resolution theorem. All of them use Target T1 (Theorem 4.8.24) through Lemma 9.98.5, and Target T1 is proved in Lean.
 - Lean: not formalized. No statement of this section is in Lean.
 - No outside expert has read this section.
@@ -359,4 +366,4 @@ The section has one idea. A captured root makes each target an element of the sm
 - [Mat] H. Matsumura, Commutative Ring Theory, Cambridge University Press, 1986. Used: Theorem 15.5 (the dimension inequality), in (G5) and Lemma 9.98.6. Theorem 20.3 (a regular local ring is a unique factorization domain), in (G5) and Lemma 9.98.8.
 - The referee report cites the Stacks project for the composite of projective morphisms. We cite [EGA2] for the same fact.
 
-Cross-references: Section 3.43 (Lemma 3.43.2), Section 3.45 (Definitions 3.45.2 and 3.45.3, fact (a), Lemma 3.45.17), Section 3.48 (Lemmas 3.48.2 and 3.48.4, (S1), (S2), Theorem 3.48.7), Section 4.2 (Theorem 4.2.9), Section 4.8 (Theorems 4.8.1 and 4.8.24), Section 5.9 (Lemma 5.9.3), Section 9.1 (Definition 9.1.1, Lemma 9.1.2), Section 9.8 (Definition 9.8.1), Section 9.19 (Remark 9.19.1), Section 9.58 (Theorem 9.58.6), Section 9.69 (Setting, Definition 9.69.1, Propositions 9.69.2 and 9.69.4, Remark 9.69.11), Section 9.71 (Setting 9.71.6, Theorems 9.71.8 to 9.71.10, Corollary 9.71.11), Section 9.86 (Setting), Section 9.92 (Theorem 9.92.5), Section 9.95 (Setting, Part D, Lemma 9.95.15, Proposition 9.95.16, Theorem 9.95.18, Corollaries 9.95.11 and 9.95.20, Example 9.95.21, Remark 9.95.23), Section 9.96 (Theorem 9.96.14, Corollary 9.96.22, Remark 9.96.25), Section 9.97 (Theorem 9.97.2), Section 12.21 (Theorem 12.21.2), Section 12.35 (Theorems 12.35.1, 12.35.2 and 12.35.5, Corollary 12.35.8), Section 14.13 (Lemma 14.13.5).
+Cross-references: Section 3.43 (Lemma 3.43.2), Section 3.45 (Definitions 3.45.2 and 3.45.3, fact (a), Lemma 3.45.17), Section 3.48 (Lemmas 3.48.2 and 3.48.4, (S1), (S2), Theorem 3.48.7), Section 4.2 (Theorem 4.2.9), Section 4.8 (Theorems 4.8.1 and 4.8.24), Section 5.9 (Lemma 5.9.3), Section 9.1 (Definition 9.1.1, Lemma 9.1.2), Section 9.8 (Definition 9.8.1), Section 9.19 (Remark 9.19.1), Section 9.58 (Theorem 9.58.6), Section 9.69 (Setting, Definition 9.69.1, Propositions 9.69.2 and 9.69.4, Remark 9.69.11), Section 9.71 (Setting 9.71.6, Theorems 9.71.8 to 9.71.10, Corollary 9.71.11), Section 9.86 (Setting), Section 9.92 (Theorem 9.92.5), Section 9.95 (Setting, Part D, Lemma 9.95.15, Proposition 9.95.16, Theorem 9.95.18, Corollaries 9.95.11 and 9.95.20, Example 9.95.21, Remark 9.95.23), Section 9.96 (Theorem 9.96.14, Corollary 9.96.22, Remark 9.96.25), Section 9.97 (Theorem 9.97.2), Section 9.100 (Theorems 9.100.10 and 9.100.12, Lemma 9.100.5, Corollaries 9.100.15 and 9.100.17), Section 12.21 (Theorem 12.21.2), Section 12.35 (Theorems 12.35.1, 12.35.2 and 12.35.5, Corollary 12.35.8), Section 14.13 (Lemma 14.13.5).

@@ -465,14 +465,16 @@ Status: a remark of this project, checked by the referee report on it. Item (B) 
 
 Lean: not yet formalized. A Lean plan exists: not planned.
 
+Route (B) is now proved, in a stronger form. Section 9.100 drops (R0) and (R1) altogether. Lemma 9.100.5 gives, for every finite separable immediate extension $V$ of $U$, a state of $V$ with a system of parameters in $U$ and with monomial parameters in $K_0$, so no strictification is needed. Theorem 9.100.10 then gives M($F$) for every Krasner tower, and Theorem 9.100.12 gives a Krasner tower on every field of $\mathcal K_i$. So CP2' holds for every $m \ge 2$ with input from the handbook only (Corollary 9.100.17).
+
 ### What stays open
 
-1. CP2' for every $m \ge 2$. By Remark 9.96.25 it reduces to route (A) or route (B). Whether every field of $\mathcal K_i$ has a relative RKT with M($K_n$) known is open.
-2. The non-rational form of route (B): whether a local monomialization of $V_n$ can keep a system of parameters in $U$, and a strictification theorem in the handbook for the chart parameters.
+1. Whether every field of $\mathcal K_i$ has a relative RKT with M($K_n$) known (route (A) of Remark 9.96.25). CP2' itself is no longer open: Section 9.100 proves it for every $m \ge 2$ by route (B) (Corollary 9.100.17), so route (A) is now a question about presentations.
+2. The non-rational form of route (B) is proved in Section 9.100. Lemma 9.100.5 gives a state of $V_n$ with a system of parameters in $U$ and with monomial parameters in $K_0$, so no strictification theorem is needed. What stays open here is an outside reading of the second route of Chapter 4 on which Lemma 9.100.5 rests (Remark 4.6.17).
 3. Property M($K_n$) for a subfield $K_n$ of $U$ of transcendence degree $m$ that is not of the form of Theorem 3.47.2 in case V.
 4. The converse of Proposition 9.96.17: whether, for a general state $R_V$, the absence of conjugate places that dominate $T$ makes $T$ isolated.
 5. Which fields built from towers of the steps of Lemma 9.5.45 have an RKT (Theorem 9.92.9 and Remark 9.97.3).
-6. For $m = 2$, the route through captured roots of Remark 9.96.25 covers all of $\mathcal K_i$, relative to two outside resolution theorems and the descent criterion of Section 9.95 (Theorem 9.95.18, Remark 9.95.23). It is refereed separately.
+6. For $m = 2$, the route through captured roots of Remark 9.96.25 covers all of $\mathcal K_i$, relative to two outside resolution theorems and the descent criterion of Section 9.95 (Theorem 9.95.18, Remark 9.95.23). It is refereed separately. Since Section 9.100 proves CP2' for every $m \ge 2$ with input from the handbook only, this route is now a second proof for $m = 2$.
 7. The Lean form of this section.
 
 ### Exercises
@@ -487,15 +489,15 @@ Lean: not yet formalized. A Lean plan exists: not planned.
 
 ### What this section does not prove
 
-1. It does not prove CP2' for any $m$.
+1. It does not prove CP2' for any $m$. Section 9.100 proves it for every $m \ge 2$.
 2. It does not decide whether the field of Theorem 9.58.7 lies in (O). Section 9.97 proves only that the field has an RKT, so it has M.
-3. It does not prove the non-rational form of route (B) of Remark 9.96.25. That form is a CONDITIONAL remark, not a theorem.
+3. It does not prove the non-rational form of route (B) of Remark 9.96.25. That form is a CONDITIONAL remark here, not a theorem. Section 9.100 proves it with no condition (Theorem 9.100.10).
 4. It does not prove M($K_n$) for general subfields $K_n$.
 5. It does not formalize any statement in Lean.
 
 ### The next step
 
-The next step is the existence question of route (A): show that the Krasner approximants of the general shape of (O1-K) in Part C of Section 9.58 can be chosen so that $U(b_n)$ lies in a field $K_n(z)$ with M($K_n$). Section 9.97 does this for the field of Theorem 9.58.7, and its proof is the model. If this fails at a definite field, the next test is the system of parameters in $U$ of route (B) at that field. In Lean, the first targets are the algebraic cores `prod_shift_eq`, `lagrange_shift_identity` and `integral_coeffs_of_lagrange`, then `monomial_descent` and `max_ideal_of_ff`.
+The next step is the existence question of route (A): show that the Krasner approximants of the general shape of (O1-K) in Part C of Section 9.58 can be chosen so that $U(b_n)$ lies in a field $K_n(z)$ with M($K_n$). Section 9.97 does this for the field of Theorem 9.58.7, and its proof is the model. If this fails at a definite field, the next test is the system of parameters in $U$ of route (B) at that field. Route (B) is now proved (Section 9.100), so CP2' no longer needs route (A), and route (A) is a question about presentations. In Lean, the first targets are the algebraic cores `prod_shift_eq`, `lagrange_shift_identity` and `integral_coeffs_of_lagrange`, then `monomial_descent` and `max_ideal_of_ff`.
 
 ### Status
 
@@ -504,6 +506,7 @@ The next step is the existence question of route (A): show that the Krasner appr
 - Added for this section: Lemma 9.96.4, written from the short proof that the report suggests, Example 9.96.5, and the case of Proposition 9.96.24 where $t_1$ is algebraic over $L_{t_2}$. They have not had an outside reading.
 - Relativity: the section rests on Sections 3.47, 3.58, 4.1, 9.85, 9.86 and Part A of Section 9.87, which have internal referee reports. Part 4 of Corollary 9.96.22 and Remark 9.96.23 rest also on Sections 9.87 and 9.90 at a general $m$. No outside resolution theorem is used. Route (B) of Remark 9.96.25 is CONDITIONAL.
 - Pointer added later: Remark 9.96.25 points to Section 9.98, which proves CP2' for $m = 2$ relative to the theorems CP and CJS of Section 9.98.
+- Pointer added later: Remark 9.96.25 and What stays open, items 1, 2 and 6, point to Section 9.100, which proves route (B) without (R0) and (R1), and so CP2' for every $m \ge 2$ (Corollary 9.100.17).
 - Lean: not yet formalized. A Lean plan exists. The algebraic cores are `prod_shift_eq`, `lagrange_shift_identity`, `integral_coeffs_of_lagrange`, `newton_fibre` (reusing `T5ChartState.map_eq_X_pow` and `exists_chartRelation` of tamnd/singularity-lean#1200), `center_iff_dominates`, `monomial_descent` and `max_ideal_of_ff`. The named hypotheses are `ZMT_hyp`, `Iso_9_87_5`, `M_K0`, `Cor_3_58_15` and `Lemma_9_85_12`. The plan states Target T* with these hypotheses and the RKT data, and it does not formalize Route 1 or the false forms. The cores `additive_coeff_bound` and `root_value_bound` serve Section 9.97.
 - No outside expert has read this section.
 
@@ -517,4 +520,4 @@ The section rests on one observation. If an approximant $b$ of $t_1$ lies in a f
 - [EGA4] A. Grothendieck, Éléments de géométrie algébrique IV. Used: 18.12.13 (Zariski's Main Theorem), in Proposition 9.96.10.
 - [Kap42] I. Kaplansky, Maximal fields with valuations, Duke Math. J. 9 (1942), 303-321. Used: the pseudo Cauchy sequences of transcendental type, through Section 3.58, in Lemma 9.96.8.
 
-Cross-references: Section 3.45 (Definitions 3.45.1 to 3.45.3, facts (a) and (b), Proposition 3.45.10, Lemma 3.45.17), Section 3.46 (Definition 3.46.1), Section 3.47 (Theorem 3.47.2), Section 3.48 (Theorem 3.48.7), Section 3.52 (Lemma 3.52.1), Section 3.58 (Lemmas 3.58.5 and 3.58.6, Theorem 3.58.7, Remarks 3.58.8 and 3.58.10, Corollary 3.58.15), Section 4.1 (Theorem 4.1.1), Section 9.1 (Definition 9.1.1, Lemma 9.1.2), Section 9.2 (Theorem 9.2.4), Section 9.10 (Definition 9.10.15), Section 9.58 (Setting, Theorems 9.58.2 and 9.58.6), Section 9.69 (Definition 9.69.1, Proposition 9.69.2), Section 9.71 (Setting 9.71.6, Theorem 9.71.8, Corollary 9.71.11), Section 9.85 (Setting 9.85.11 and the claim after it, Lemma 9.85.12, Theorem 9.85.14), Section 9.86 (Setting, Proposition 9.86.9, Remark 9.86.16), Section 9.87 (Setting, Lemmas 9.87.1, 9.87.3 and 9.87.7, Theorems 9.87.5, 9.87.9 and 9.87.18, Proposition 9.87.14), Section 9.89 (Theorem 9.89.2), Section 9.90 (Theorem 9.90.7, Definition 9.90.8, Theorem 9.90.19, Question 9.90.20), Section 9.92 (Lemma 9.92.1, Proposition 9.92.3, Theorems 9.92.5 and 9.92.9, Corollaries 9.92.6 and 9.92.7, Remark 9.92.12), Section 9.95 (Corollary 9.95.12, Theorem 9.95.18, Remark 9.95.23), Section 9.97 (Theorem 9.97.2, Remark 9.97.3), Section 14.17 (Definition 14.17.13).
+Cross-references: Section 3.45 (Definitions 3.45.1 to 3.45.3, facts (a) and (b), Proposition 3.45.10, Lemma 3.45.17), Section 3.46 (Definition 3.46.1), Section 3.47 (Theorem 3.47.2), Section 3.48 (Theorem 3.48.7), Section 3.52 (Lemma 3.52.1), Section 3.58 (Lemmas 3.58.5 and 3.58.6, Theorem 3.58.7, Remarks 3.58.8 and 3.58.10, Corollary 3.58.15), Section 4.1 (Theorem 4.1.1), Section 9.1 (Definition 9.1.1, Lemma 9.1.2), Section 9.2 (Theorem 9.2.4), Section 9.10 (Definition 9.10.15), Section 9.58 (Setting, Theorems 9.58.2 and 9.58.6), Section 9.69 (Definition 9.69.1, Proposition 9.69.2), Section 9.71 (Setting 9.71.6, Theorem 9.71.8, Corollary 9.71.11), Section 9.85 (Setting 9.85.11 and the claim after it, Lemma 9.85.12, Theorem 9.85.14), Section 9.86 (Setting, Proposition 9.86.9, Remark 9.86.16), Section 9.87 (Setting, Lemmas 9.87.1, 9.87.3 and 9.87.7, Theorems 9.87.5, 9.87.9 and 9.87.18, Proposition 9.87.14), Section 9.89 (Theorem 9.89.2), Section 9.90 (Theorem 9.90.7, Definition 9.90.8, Theorem 9.90.19, Question 9.90.20), Section 9.92 (Lemma 9.92.1, Proposition 9.92.3, Theorems 9.92.5 and 9.92.9, Corollaries 9.92.6 and 9.92.7, Remark 9.92.12), Section 9.95 (Corollary 9.95.12, Theorem 9.95.18, Remark 9.95.23), Section 9.97 (Theorem 9.97.2, Remark 9.97.3), Section 9.100 (Lemma 9.100.5, Theorems 9.100.10 and 9.100.12, Corollary 9.100.17), Section 14.17 (Definition 14.17.13).
