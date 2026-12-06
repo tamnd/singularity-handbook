@@ -4,6 +4,14 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Chapter 12 (The patching statement): Section 12.27 (Re-toricization along binomial faces). It proves the strong form of K1 for $(F, x^\gamma)$ on $\mathbb{A}^4$ when the degenerate faces of $F$ are powers of binomials, under finite checks on faces (Theorem 12.27.13), with a patching lemma for a second procedure (Proposition 12.27.12). It settles case (S), $(z^p + (w^2 - y^3)^2 + w^5, x^a y^b)$, for all $p \ge 7$, $a \ge 1$ and $b \ge 0$ (Theorem 12.27.21), the strong form in Example 12.16.30 for every $b$ (Corollary 12.27.22), and the pairs $(z^p + g_0, x^a)$ with the strong form in Theorem 12.16.58 (Corollary 12.27.23). It gives a second proof of Theorem 12.25.18, a counterexample for one class of faces, and the smallest open cases (Problem 12.27.31).
+
+### Changed
+
+- Volume 9, Section 12.16 and the chapter introduction: Example 12.16.30, the remarks after Theorems 12.16.57 and 12.16.58, the list of what stays open in case (R), Core S and the list of what the section does not prove now point to Section 12.27. The items $a = b = 1$ with $D := X + Y$, the strong form in Theorem 12.16.58 and the pairs $(z^p + g_0, x^a)$ are closed.
+
 ## [0.14.21] - 2026-12-06
 
 ### Added
