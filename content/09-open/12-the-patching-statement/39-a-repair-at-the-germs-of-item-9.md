@@ -537,11 +537,11 @@ We do not know whether $Y$ is $\mathbb{Q}$-factorial along $f^{-1}(q)$. This is 
 
 1. Whether the repair $\rho$ can be chosen in blowup form. By Proposition 12.39.28 it is enough that $Y$ is $\mathbb{Q}$-factorial along $f^{-1}(q)$. Solved: Theorem 12.44.10 proves that $\rho$ itself is in blowup form, without this hypothesis.
 2. Whether $Y$ is regular at its points over $q$, that is, which case of Corollary 12.39.25, part 3, occurs.
-3. Whether the method of this section, a blowup of the surface, point blowups that make the pair toroidal, and one normalized blowup of a product of ideals adapted to both $I$ and the comparison ideal, gives repairs for the germs of item 3 of Problem 12.26.52, where $S$ has a $D_4$, $E_6$ or $E_8$ point.
+3. Whether the method of this section, a blowup of the surface, point blowups that make the pair toroidal, and one normalized blowup of a product of ideals adapted to both $I$ and the comparison ideal, gives repairs for the germs of item 3 of Problem 12.26.52, where $S$ has a $D_4$, $E_6$ or $E_8$ point. Status: Section 12.43 gives a repair in blowup form for these germs by a toric construction (Theorem 12.43.10 and Corollary 12.43.11), and shows that the method of this section does not work at $E_6$ and $E_8$ (Theorem 12.43.20).
 
 Lean: none.
 
-Status: part 1 is solved in Section 12.44. Parts 2 and 3 are open.
+Status: part 1 is solved in Section 12.44. Part 3 is answered in Section 12.43, for the germs of type $D_4$, $E_6$ and $E_8$ over an algebraically closed field. Part 2 is open.
 
 ### Exercises
 
@@ -566,7 +566,7 @@ Status: part 1 is solved in Section 12.44. Parts 2 and 3 are open.
 
 - Lemmas 12.39.1 to 12.39.4, Corollary 12.39.5, Lemmas 12.39.8 to 12.39.11, Propositions 12.39.12 and 12.39.14, Lemmas 12.39.15 and 12.39.16, Proposition 12.39.17, Corollary 12.39.18, Lemmas 12.39.19 and 12.39.20, Propositions 12.39.21 and 12.39.22, and Theorems 12.39.7, 12.39.23 and 12.39.24 are proved here by hand, over every field and in every characteristic. Lemma 12.39.15 uses standard facts on completion and on normalized blowups of monomial ideals [KKMS, Chapter I].
 - Corollary 12.39.25 is proved here. Part 3 uses K1, as Lemma 12.26.43 and Theorem 12.23.6 do, and $k$ is algebraically closed as in Section 12.26.
-- Proposition 12.39.28 is proved here as an implication. Its hypothesis is open. Problem 12.39.30, part 1, is solved in Section 12.44 (Theorem 12.44.10). Parts 2 and 3 are open.
+- Proposition 12.39.28 is proved here as an implication. Its hypothesis is open. Problem 12.39.30, part 1, is solved in Section 12.44 (Theorem 12.44.10). Part 3 is answered in Section 12.43 for the germs of type $D_4$, $E_6$ and $E_8$ (Corollary 12.43.11). Part 2 is open.
 - The computations were checked by computer in two independent ways (Remark 12.39.29). No proof depends on a computer, and no Lean was run.
 - The results come from a research note of this project and from a referee report on it, with verdict "safe with fixes". While we wrote this section we made these corrections. (1) We take $I = \mathcal{O}$ in Step 1, as in Proposition 12.26.32, part 1. (2) We prove that $W$ also repairs the input given by the Step 3 ideal $\mathcal{K}$ (Theorem 12.39.7, part 3). (3) We prove that $v$ is intrinsic, so that the swap $a \leftrightarrow d$ carries it to $v'$ (the paragraph before Lemma 12.39.10). (4) The conclusion of Corollary 12.39.25 is K2 in the wide sense, the equality $Z^{\rm bad} = S^\circ$ and $U_a = U_1$ is proved from $\alpha(L) = \{P\}$, and the hypotheses on the field and on K1 are those of Lemma 12.26.43. (5) The note said that the factor $(x, y, c)$ of $\mathfrak{b}_3$ is redundant. Only $e^3 g$ is redundant, the conifold on $\{S, z, v\}$ is removed by the generators $e^2 g\, \mathfrak{m}$ and not by $g^3$, and $g^3$ is needed for invertibility on $V_T$ and on $G$ (Remark 12.39.27). (6) In Proposition 12.39.28 the push-forward satisfies $\rho_* F \ge 0$, not $\rho_* F = 0$. We replace the negativity lemma by a direct proof that works in every characteristic, and we drop a claim that $Y$ is singular along $f^{-1}(q)$. (7) We renamed the factors of $J$ to $\mathfrak{b}_1$, $\mathfrak{b}_3$, to avoid a clash with the kernels K1 and K2.
 
