@@ -4,6 +4,15 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 10 (Resolution in every dimension), Chapter 2 (Reductions): Sections 2.5 (Alteration reductions), 2.6 (Localization and completion) and 2.7 (Spreading out). Section 2.5 proves that a Galois alteration of de Jong [dJ97, BR19], with resolution of quotients and of normalizations in purely inseparable extensions of degree $p$, gives a regular modification (Theorems 2.5.4 and 2.5.6, Corollaries 2.5.7 and 2.5.8), and keeps G2.4(a) and (b) with a resolution as conclusion open (Problem 2.5.9). Section 2.6 proves that resolution by blowups of quasi-excellent schemes is equivalent to a point problem over local rings, by noetherian induction (Theorem 2.6.4), and to the same problem over complete local rings (Proposition 2.6.6, Corollary 2.6.7); the form of the plan with isolated singular points is open (Remark 2.6.5). Section 2.7 proves that resolution over a perfect field $k$ in dimension $n + d$ gives resolution in dimension $n$ over the fields finitely generated of transcendence degree $d$ over $k$ (Theorem 2.7.1), shows that the step of the plan with a $p$-basis fails over $\mathbb{F}_p((x))$ (Proposition 2.7.4), and keeps the fields of finite $p$-degree open (Problem 2.7.5).
+
+### Changed
+
+- The introductions of Volume 10 and of Chapter 2 name Sections 2.1 to 2.7.
+- Volume 10, Section 0.4: the item on spreading out names the fields for which G2.8 is proved.
+
 ## [0.14.40] - 2026-12-06
 
 ### Added

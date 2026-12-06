@@ -71,7 +71,7 @@ Some general targets have no T target behind them, and some dimension 4 statemen
 - The monomial case in valuative form, G4.5, for valuations of rational rank 1.
 - Principalization in dimension 4 without the theorem of Bertini, for G8.3.
 - The first place where dimension 4 feeds dimension 5: the transcendental steps of G4.6 at $m = 5$ need T0 as a named hypothesis.
-- Spreading out (G2.8) would give T0 over the fields of finite $p$-degree from resolution over perfect fields in each dimension $4 + d$. So it does not reduce T0 to a statement in dimension 4.
+- Spreading out (G2.8) gives T0 over the fields finitely generated of transcendence degree $d$ over a perfect field from resolution over perfect fields in dimension $4 + d$ (Theorem 2.7.1). For the other fields of finite $p$-degree it is open (Problem 2.7.5). So it does not reduce T0 to a statement in dimension 4.
 
 ### Worked example: the cells of dimension 4
 
