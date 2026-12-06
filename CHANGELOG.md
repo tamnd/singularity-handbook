@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Chapter 11 (The proof of Target T7): Section 11.45 (Bounded arcs and the toric process), on Problem 11.42.14, part 1. With no claim, a normal form removes the choices $N_j$ from the leading lines, case A stops below the bound, and a process of height 1 along a bounded arc gives an algebraic approximation of the arc. Given the claim of Lemma 11.42.11, an infinite formal toric process along a bounded arc eventually has a constant height divisible by $p$ and rigid lines of the first kind, so each toric Newton process that starts at a pair of height less than $p$ stops, for each $m$. The rigid case stays open as Problem 11.45.11. Five exercises with solutions. The section of solutions becomes Section 11.46 with no change of file name.
+
 ### Changed
 
 - Volume 9, Chapter 14 (The assembly of the open problem): Lean lines for Definition 14.19.1, Lemma 14.19.2, Theorem 14.19.3 and Lemma 14.20.12. They name the declarations of `Singularity.T0ExceptionalPrimes` in singularity-lean and say how the Lean statements differ.
