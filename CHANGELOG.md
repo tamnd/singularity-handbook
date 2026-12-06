@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.14.27] - 2026-12-06
+
 ### Added
 
 - Volume 9, Chapter 11 (The proof of Target T7): Section 11.49 (Steps over a surface field with monomial variables), on Problem 11.48.7. Over each field $F(z_1, \dots, z_{m-1})$, where $F$ is a surface field in the Setting with a good ring and the values of the $z_j$ are positive and independent modulo $\mathbb{Q}\Gamma_F$, each step is unobstructed, with no claim (Theorem 11.49.4): quadratic transforms make the coefficient ideals monomial on the surface, the terms in $z$ have no ties, and one toric chart that keeps the log Jacobian ideal (Lemma 11.49.1) makes it principal (Proposition 11.49.3). Given the claim of Corollary 6.10.17, this solves Problem 11.48.7 and Problem 11.46.8, part 1, and answers Problem 11.44.10, part 1, for the Hermitian field and the field of Example 11.29.13 (Corollary 11.49.5). New open problem: Problem 11.49.10, on steps that leave these fields. Solutions to Exercises 11.49.1 to 11.49.6, a sympy script with 245 checks, and a referee script with 3883 checks. The section of solutions becomes Section 11.50.
