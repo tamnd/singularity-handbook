@@ -123,6 +123,8 @@ Lean: the commutative algebra of the proof is in tamnd/singularity-lean, for a r
 
 2. If $I' \subseteq \mathfrak{q}$ for another prime $\mathfrak{q}$ over $\mathfrak{p}$, then $\mathfrak{p}' = \sqrt{I'} \subseteq \mathfrak{q}$. This contradicts incomparability [Mat, Theorem 9.3]. So $I'$ has (Iso), and Theorem 14.15.6 applies. $\square$
 
+Proposition 9.86.8 is the form of Theorem 14.15.6 for states. With $I$ and $f$ as constructed in its proof, the local ring $T = \mathcal{O}(A', I', \nu')$ is essentially étale over $B_{\mathfrak{c}}$ with the same residue field, $T \cap F = B_{\mathfrak{c}}$, and a state $(T, D_T)$ of $F'$ whose parameters lie in $T^\times \cdot F$ descends to a state of $F$ that solves the same problems.
+
 ### The isolation statement
 
 **Definition 14.15.8 (the descent statements).** Fix $F'$ as in the setting.

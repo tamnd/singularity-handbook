@@ -295,6 +295,8 @@ Status: open. A question of this project from the k2 research notes, checked by 
 
 This statement is not in Lean.
 
+If a pair of kind (K2) or (K3) has a field with a state, that field is a counterexample of Type I to Question 9.85.25 (Corollary 9.86.19). Whether these fields have a state is open.
+
 We collect what is known.
 
 - (K2-EMPTY) is equivalent to the statement "Question 9.74.6 has a positive answer for each pair of kind (K2)" (Corollary 9.77.3, part 3). It is the last hypothesis of Corollary 9.74.11, part 1.
