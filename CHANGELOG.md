@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.14.31] - 2026-12-06
+
 ### Added
 
 - Volume 9, Chapter 9 (The proof of Target T5): Section 9.93 (Full $p$-degree forces $\tau = 2$). For the data of T5-R, $\tau(F) = 2$ if and only if $[\hat F : \hat F^p] = p^{m+2}$ (Theorem 9.93.2), through a general form of the second half of Theorem 7.2.15 (Theorem 9.93.1). A second proof uses Hasse derivatives and gives an explicit bound on the distance of a generator to the algebraic closure of the others (Theorem 9.93.5). So (CT) holds, (CT$_h$), (CT$_{bi}$) and (N2-cont) hold vacuously, (O1-bi, cont) is empty, (N1') holds and (N2) is equivalent to (N2-disc). Relative to [KT18, Lemma 2.4], parts 2 and 3 of Question 9.80.18 have the answer no.
