@@ -429,7 +429,7 @@ Part 2. At $v$ the weights of $w^2$ and $y^3$ are $6$ and $6$, so $\operatorname
 $$d(s^p + n) = (0, \ -3 y^{2p - 4} w^2 z^p, \ 2 y^{2p - 3} w z^p, \ 0, \ 0), \qquad d(-(w^2 - y^3)) = (0, \ 3 y^2, \ -2 w, \ 0, \ 0).$$
 On the torus the $y$-entries force $\lambda = -y^{2p - 6} w^2 z^p$, and then the $w$-entries agree if and only if $w^2 = y^3$. So the differentials are dependent exactly on $\{w^2 = y^3\}$. There $n = y^{2p} z^p = (y^2 z)^p$, and $s^p + n = (s + y^2 z)^p$. So the common zeros on $\hat T$ are the points with $w^2 = y^3$ and $s = -y^2 z$, and there are such points. At each of them the differentials are dependent, while $t > \operatorname{val}_q(v)$. This contradicts (H4). $\square$
 
-In this example (H4) fails at a face pair whose restriction to $V(\operatorname{in}_v q)$ is a $p$-th power. A second re-embedding with the new coordinate $s' = s + y^2 z$ would be a natural next step. It needs a version of Theorem 12.28.10 whose base is the embedded 4-fold $\widehat W$ instead of $\mathbb{A}^4$, and we do not do this here. We also do not claim that (H4) fails only at $p$-th powers: a dependent pair can also come from a singular point of $V(F)$, as $R_2$ does in Lemma 12.28.15, on a face where $\mu$ or $\operatorname{val}_q$ is not linear.
+In this example (H4) fails at a face pair whose restriction to $V(\operatorname{in}_v q)$ is a $p$-th power. A second re-embedding with the new coordinate $s' = s + y^2 z$ is the natural next step. Theorem 12.30.17 gives a version of Theorem 12.28.10 whose base is an embedded 4-fold such as $\widehat W$ instead of $\mathbb{A}^4$. For this example the global second re-embedding fails (H2) (Proposition 12.30.20), but a local form of it, a change of the coordinate $\beta$ in the chart of Lemma 12.27.8, works (Theorems 12.30.27 and 12.30.28). We also do not claim that (H4) fails only at $p$-th powers: a dependent pair can also come from a singular point of $V(F)$, as $R_2$ does in Lemma 12.28.15, on a face where $\mu$ or $\operatorname{val}_q$ is not linear.
 
 **Question 12.28.24 (one hidden coordinate).** Let $k$ be algebraically closed of characteristic $p \ge 7$, and let $F$ and $x^\gamma$ satisfy (T0). Suppose that there is a non-degenerate polynomial $q$ such that each face $\operatorname{in}_v F$ with a singular zero on the torus is $c \chi^n (\operatorname{in}_v q)^e$ with $e \ge 2$ (where $\operatorname{in}_v q$ can be a binomial or have more terms), or has $v$ in the relative interior of a face of the orthant on which $\mu$ is linear. Does K1 hold in the strong form for $(\mathbb{A}^4_k, (F, x^\gamma))$?
 
@@ -437,7 +437,7 @@ Lean: none.
 
 Status: open.
 
-Example 12.27.28 satisfies this face hypothesis with $q = w^2 - y^3$ and $e = p$ (Proposition 12.28.23, part 1), and K1 for it is open. So the answer can be no. A safer form of the question adds the condition $p \nmid e$. We do not claim that either form is true.
+Example 12.27.28 satisfies this face hypothesis with $q = w^2 - y^3$ and $e = p$ (Proposition 12.28.23, part 1). Theorem 12.30.28 proves K1 in the strong form for it, so it is not a counterexample. A safer form of the question adds the condition $p \nmid e$. We do not claim that either form is true.
 
 What we can prove is the conditional form that the proof of Theorem 12.28.19 uses. Assume (T0) and (H0) to (H4), and let $K_1$ be the union of the images in $\mathbb{A}^4$ of the centers of $\Pi_H$. It is closed, because $\Pi_H$ is proper. Let $K_2 \supseteq B_H \cap Z$ be closed, let $V_2 \supseteq K_2$ be open with $V_2 \cap K_1 = \emptyset$, and let there be a sequence of Lemma 12.16.68 for $V_2$, with its centers over $K_2$, after which $D$ is regular at each point of $\operatorname{Supp} D \cap \operatorname{Supp} G$. Put $V_1 = \mathbb{A}^4 \setminus K_2$. Then Proposition 12.27.12, applied as in the proof of Theorem 12.28.19, gives K1 for $(\mathbb{A}^4_k, (F, x^\gamma))$ in the strong form: over $V_1$ a bad point lies over $B_H \cap Z \subseteq K_2$, which does not meet $V_1$. The existence of the second sequence is a separate check in each case.
 
@@ -463,7 +463,7 @@ The proof of Theorem 12.28.19 relies on the canonical order of Kollár, through 
 
 ### What this section does not prove
 
-- It does not answer Question 12.28.24, and it does not prove K1 for Example 12.27.28.
+- It does not answer Question 12.28.24, and it does not prove K1 for Example 12.27.28 (Theorem 12.30.28 proves it).
 - It does not treat several hidden coordinates $q_1, \dots, q_r$ whose regions meet. A version of Theorem 12.28.10 for them would need the functions $\operatorname{val}_{q_j}$ to be linear together on the cones of $W$, and a condition on the faces of $(P, s_1 - q_1, \dots, s_r - q_r)$.
 - It does not treat polynomials for which (H0) fails, that is, a degenerate $q$.
 - It does not give a general method for the points over $S_{\rm exc}$. In each application we give the second procedure by hand.
