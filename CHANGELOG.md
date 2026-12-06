@@ -15,6 +15,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 ### Fixed
 
 - Volume 9, Section 12.36: the false sentence that the bad locus has finitely many singular points is removed. On issue #1395.
+- Volume 9, Section 14.39 (Punctual local uniformization in rank one), referee pass on issue #755. Theorem 14.39.9 no longer needs an infinite field or Theorem 12.18.43: by [KK05, Theorem 1.1] it holds for each Abhyankar valuation of rank one over a perfect field, finite or infinite, and the open item on finite fields is removed. Corollary 14.39.7, part 4, is stated in dimension $3$ only, as in [HLOST, Example 7.4]. The proof of part 3 now bounds $\dim B_{\mathfrak{b}}$, and the remark says that part 3 holds over each field. Lemma 14.39.2, part 2, now excludes $\mathfrak{c} = 0$ and proves that each $R_i$ is regular. Example 14.39.13 notes when the rank is exactly $2$. The summary in the chapter introduction is updated. No case of $(\mathrm{Pt})$ for the reduced type is proved.
 
 ## [0.14.45] - 2026-12-06
 
