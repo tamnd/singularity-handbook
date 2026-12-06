@@ -385,7 +385,7 @@ This statement is not in Lean.
 
 *Proof.* Assume M($F$). Let $(A_0, D_0)$ and $\Sigma$ be given. M($F$) gives a later state $(S, D)$ of $F$ in which the elements of $D_0$ and $\Sigma$ are monomials and $\Sigma$ is totally ordered by divisibility. Take $G = F$. Then $R'_F = S^h \cap F = S$, as in the proof of Lemma 9.85.23, and the hypotheses of that lemma hold. Conversely, assume the étale form. Then $F$ has a state by hypothesis, and Lemma 9.85.23 gives, for each $(A_0, D_0)$ and $\Sigma$, the later state $(S, D)$ of $F$ that M($F$) asks for. $\square$
 
-The states of Theorem 9.85.14 have the special form $R' = R_V[w]_{(\mathfrak m, w)}$, with $R_V$ a state of $V_J$ and $w = (t - b)/\pi$, where in general $b \in V_J \setminus F$. Whether they can be chosen étale over states of $F$, in the sense of Lemma 9.85.23, is open at $F_{ex}$. By Lemma 9.85.23 such a choice is sufficient for M($F_{ex}$). The converse would need the states that M($F_{ex}$) gives to have the special form of Theorem 9.85.14, and this is not shown. For example, for $G = F$ and $V_J = U$ they would have to be of the form $R_U[w]_{(\mathfrak m, w)}$ with $w = (t_1 - b)/\pi$ and $b \in U$.
+The states of Theorem 9.85.14 have the special form $R' = R_V[w]_{(\mathfrak m, w)}$, with $R_V$ a state of $V_J$ and $w = (t - b)/\pi$, where in general $b \in V_J \setminus F$. Whether they can be chosen étale over states of $F$, in the sense of Lemma 9.85.23, is open at $F_{ex}$. By Lemma 9.85.23 such a choice is sufficient for M($F_{ex}$). The converse would need the states that M($F_{ex}$) gives to have the special form of Theorem 9.85.14, and this is not shown. For example, for $G = F$ and $V_J = U$ they would have to be of the form $R_U[w]_{(\mathfrak m, w)}$ with $w = (t_1 - b)/\pi$ and $b \in U$. Theorem 9.86.3 shows that under M($F$) every state of every finite $G \subseteq F^h$ lies below an étale state $(R'_G, D_S)$ with matching parameters. So the converse holds in the descendable form of Definition 9.86.1 (Corollary 9.86.4, item 4, and Remark 9.86.5); in the strict form it is open.
 
 As a heuristic, here is the obstruction that one can see. For $n \ge 2$ the element $b_n$ does not lie in $F$. Indeed $U$ is relatively algebraically closed in $F = U(t_1)$, since $t_1$ is transcendental over $U$, and $b_n$ is algebraic over $U$ with $Q_n/q_1 > 1$ conjugates over $N(U)$ (Theorem 9.71.10, parts 1 and 3), so $b_n \notin U$. An étale state of $F$ would have to see the approximation $b_n$ of $t_1$ through $S^h$, while $b_n$ has these $Q_n/q_1$ conjugates. This is only a heuristic. It is not a proof that the special states cannot be chosen étale.
 
@@ -416,8 +416,8 @@ This statement is not in Lean.
 
 1. M($F_{ex}$). It is open for each admissible choice. At $m = 2$ the flag route cannot prove it (Theorem 9.85.4), and what is left of the tower route is Question 9.85.25 at $F_{ex}$, which is equivalent to it (Remark 9.85.26).
 2. Flags for $m \ge 3$. Does some field $F_{ex}$ with $m \ge 3$ have a flag? Its base must have the shape of Corollary 9.85.7. Does M($F_{ex}$) imply that $F_{ex}$ has a flag, for $m \ge 3$?
-3. Question 9.85.25 in general, and its relation to Question 3.59.15. Remark 9.85.26 shows one direction for fields with a state.
-4. The étale special states. Can the states of Theorem 9.85.14 at $F_{ex}$ be chosen étale over states of $F_{ex}$, in the sense of Lemma 9.85.23? A positive answer gives M($F_{ex}$).
+3. Question 9.85.25 in general, and its relation to Question 3.59.15. Remark 9.85.26 shows one direction for fields with a state. Question 9.85.25 for $F$ is the descent of states SD($G/F$) for all finite $G \subseteq F^h$ (Proposition 9.86.6). In general it contains statement 1 of Remark 14.14.16 for the Kummer test valuations (Proposition 9.86.7).
+4. The étale special states. Can the states of Theorem 9.85.14 at $F_{ex}$ be chosen étale over states of $F_{ex}$, in the sense of Lemma 9.85.23? A positive answer gives M($F_{ex}$). In the descendable form of Definition 9.86.1 this is equivalent to M($F_{ex}$) (Corollary 9.86.4, item 4).
 5. Towers with $V_J \not\subseteq F^h$, part 5 of Proposition 9.85.9, and the towers that this section does not classify.
 6. A counterexample to M among the valued function fields over $k$. We did not look for one (Remark 9.85.27).
 
@@ -439,7 +439,7 @@ This statement is not in Lean.
 
 ### The next step
 
-At $m = 2$ the question is M($F_{ex}$) itself, and the most precise form of it that this section gives is Question 9.85.25 at $F_{ex}$: the states of Theorem 9.85.14 on the levels $G_j = E(r_1, \dots, r_j)$ must descend to $F_{ex}$. A first test is item 4 of What stays open, for a small finite set $\Sigma$ at the smallest choice of Example 9.84.12. For $m \ge 3$ a flag needs a base of corank two with a Frobenius defect and with M (Corollary 9.85.7). The next step there is to find such a base that is not a padding.
+At $m = 2$ the question is M($F_{ex}$) itself, and the most precise form of it that this section gives is Question 9.85.25 at $F_{ex}$: the states of Theorem 9.85.14 on the levels $G_j = E(r_1, \dots, r_j)$ must descend to $F_{ex}$. A first test is item 4 of What stays open, for a small finite set $\Sigma$ at the smallest choice of Example 9.84.12. For $m \ge 3$ a flag needs a base of corank two with a Frobenius defect and with M (Corollary 9.85.7). The next step there is to find such a base that is not a padding. Section 9.86 takes up the descent at $m = 2$. It writes it as SD($F(r_n)/F_{ex}$), makes the level uniform in the degree of the problem (Theorem 9.86.15), and locates the obstacle at the conjugate places of $F(r_n)/F_{ex}$ (Proposition 9.86.9).
 
 ### Status
 

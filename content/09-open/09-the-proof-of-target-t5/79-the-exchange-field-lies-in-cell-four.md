@@ -460,7 +460,8 @@ This statement is not in Lean.
 - the existence of a datum of Theorem 9.4.6 (Corollary 9.71.11, part 2);
 - $F_{ex} \notin$ (O), and $F_{ex} \notin$ (O1-K) (Corollary 9.71.11, part 3);
 - the instance of (TERM)$_{(\mathrm O),\tau=1}$ at $F_{ex}$ (Corollary 9.79.5, part 3);
-- a positive answer to Question 9.85.25 at $F_{ex}$, or equivalently the étale form of M$^h$($F_{ex}$) (Corollary 9.85.24 and Remark 9.85.26); the non-uniform form M$^h$($F_{ex}$) holds (Corollary 9.85.15).
+- a positive answer to Question 9.85.25 at $F_{ex}$, or equivalently the étale form of M$^h$($F_{ex}$) (Corollary 9.85.24 and Remark 9.85.26); the non-uniform form M$^h$($F_{ex}$) holds (Corollary 9.85.15);
+- SD($F(r_n)/F_{ex}$) for each $n \ge 2$ (Proposition 9.86.6); equivalently, every state of the special form of Theorem 9.85.14 on every $F(r_n)$ is $F_{ex}$-descendable (Corollary 9.86.4).
 
 These routes are closed:
 
@@ -490,7 +491,7 @@ This statement is not in Lean.
 
 ### What stays open
 
-1. M($F_{ex}$). Remark 9.79.28 lists its equivalent forms and the routes that are left. Theorem 9.81.13, part 6, lists four more statements that imply it. Section 9.84 reduces it for padded fields to a smaller $m$, and shows that a flag gives it. Section 9.85 proves the non-uniform form M$^h$($F_{ex}$) and shows that the uniform forms of the tower over $U$ fail; what is left of the tower route is Question 9.85.25 at $F_{ex}$, which is equivalent to M($F_{ex}$). It also closes the flag route at $m = 2$.
+1. M($F_{ex}$). Remark 9.79.28 lists its equivalent forms and the routes that are left. Theorem 9.81.13, part 6, lists four more statements that imply it. Section 9.84 reduces it for padded fields to a smaller $m$, and shows that a flag gives it. Section 9.85 proves the non-uniform form M$^h$($F_{ex}$) and shows that the uniform forms of the tower over $U$ fail; what is left of the tower route is Question 9.85.25 at $F_{ex}$, which is equivalent to M($F_{ex}$). It also closes the flag route at $m = 2$. Section 9.86 writes the step that is left as SD($F(r_n)/F_{ex}$) and makes the level of M$^h$($F_{ex}$) uniform in the degree of the problem (Theorem 9.86.15).
 2. (TERM)$_{\tau=2}$, (TERM)$_{(\mathrm O),\tau=1}$, (SLE$_w$)$_{\tau=2}$ and (WSLE) (Definition 9.79.8 and Proposition 9.79.9).
 3. (HR-R) on the fields of pure Type I with $\tau = 1$. Its reduction through Theorem 9.51.5 has a false hypothesis.
 4. Whether the derivative argument of Part E works for every separating transcendence basis, not only for monomial ones, and what happens when $\mathfrak d = 0$. Section 9.83 answers the first part for bases $B$ with $F/B$ separable (Theorem 9.83.5), and it shows that $\mathfrak d \ne 0$ for every choice (Theorem 9.83.10). It studies the bases with $d_B = 0$.

@@ -222,6 +222,8 @@ Status: a remark. Its claims are proved in Proposition 14.17.14, Lemma 14.17.8 a
 
 Lean: not in Lean.
 
+The fields $F_n$ have M$^h$ of Definition 9.85.13 (Proposition 9.86.7). So a positive answer to Question 9.85.25 would give statement 1 of Remark 14.14.16 for both test valuations. Theorem 9.86.15 is the analogue of Theorem 14.17.10 at the field $F_{ex}$ of Section 9.71.
+
 ### Exercises
 
 1. In Lemma 14.17.1, take $r = 2$, $\nu(z_1) = 2$ and $\nu(z_2) = 3$. Show that $\delta = 1$, that one can take $E = z_2/z_1$ and $W_1 = z_1^3/z_2^2$, and check that $z_1 = E^2W_1$ and $z_2 = E^3W_1$.

@@ -375,7 +375,7 @@ Step 6: the conclusion. By Step 8 of the proof of Theorem 9.71.8, $r_n$ is a roo
 
 Finally $b_n \in A(U)$ (Step 8), $\nu(t_1 - b_n) > \kappa_{N(U)}(b_n)$ by part 2, and $\nu(t_1 - b_n) \to \infty$ by (F2). This is condition (c) of Theorem 9.58.4, part 3, and that theorem gives that $t_1$ is Krasner approximable over $N(U)$ and over $L_{t_2}$. With Theorem 9.71.9, part 4, $t_1$ is also transcendental over $L_{t_2}$, which is condition (i) of Theorem 9.58.6. $\square$
 
-Parts 1, without the word "exactly", and 2 use only $R_n - t_2 \in U[X]$ and the inequalities $\theta_i > \kappa_i$, $\kappa_i < \zeta$ and $\omega_n < \kappa_n$ of the construction. For $n = 2$, $D_2(Y) = Y^{q_2} - (z - m_1)Y$, and each $w \ne 0$ in $W_2$ gives $\nu(P(w)) = \zeta + q_2\theta_1/(q_2 - 1) < 2\zeta$ (Exercise 2).
+Parts 1, without the word "exactly", and 2 use only $R_n - t_2 \in U[X]$ and the inequalities $\theta_i > \kappa_i$, $\kappa_i < \zeta$ and $\omega_n < \kappa_n$ of the construction. For $n = 2$, $D_2(Y) = Y^{q_2} - (z - m_1)Y$, and each $w \ne 0$ in $W_2$ gives $\nu(P(w)) = \zeta + q_2\theta_1/(q_2 - 1) < 2\zeta$ (Exercise 2). The degree of $F(r_n)$ over $F_{ex}$, and the extensions of $\nu$ to it, are computed in Proposition 9.86.9.
 
 We can now place $F_{ex}$.
 
