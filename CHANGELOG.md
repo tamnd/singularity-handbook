@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.14.37] - 2026-12-06
+
 ### Added
 
 - Volume 9, Chapter 12 (The patching statement): Section 12.34 (The local problem at closed points: a toric obstruction and a toroidal route), on Problem 12.32.47. For the pairs $(F, x^a y^b)$ no toroidal modification of the local scheme at a point where a component of $Z$ is singular is an input of $\mathrm{RelPrinc}_{4, \rm closed}$ (Proposition 12.34.1). The monomial finish $Y_\varphi$ pulls back a toric resolution of $(f, x^a y^b)$ along $(F, x, y)$ (Definition 12.34.4 and Lemma 12.34.5), and toroidal data with a transversality condition repair it at finitely many points at once (Theorem 12.34.10, given [KKMS]), with a global projective form (Corollary 12.34.11). For the trinomial instance this gives a second route to K1 in the projective form (Corollaries 12.34.12 to 12.34.14). For case (R) the finish is bad along a curve (Example 12.34.16).
