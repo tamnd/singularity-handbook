@@ -4,6 +4,14 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Chapter 12 (The patching statement): Section 12.28 (Hidden coordinates and a trinomial face). It proves a re-embedding theorem (Theorem 12.28.10, Theorem H): if $F = P(x, q)$ with one non-degenerate polynomial $q$, then Stage M on $\mathbb{A}^4$, the graph of $q$ in a toric variety of dimension 5, and a Kollár sequence there give the strong form of K1 for $(F, x^\gamma)$ away from an explicit set, under finite checks (H0) to (H4) on faces and face pairs. It proves the strong form of K1 for $F = z^p + (w^2 - y^3 - x^6)^2 + w^5$ and $x^a y^b$, for all $p \ge 7$ and all $a, b \ge 0$ not both 0 (Theorem 12.28.19), with a second procedure at one point and the patching of Proposition 12.27.12. It shows that the zeros of the trinomial on the torus form a variety that is not rational (Proposition 12.28.14), gives new proofs of cases (S) and (R) without a β-structure (Corollaries 12.28.21 and 12.28.22), shows that (H4) fails for Example 12.27.28 (Proposition 12.28.23), and states the general case as an open question (Question 12.28.24).
+
+### Changed
+
+- Volume 9, Chapter 12 (The patching statement): the chapter introduction describes Section 12.28.
+
 ## [0.14.25] - 2026-12-06
 
 ### Added
