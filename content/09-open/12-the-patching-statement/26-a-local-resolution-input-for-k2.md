@@ -691,7 +691,7 @@ $\mathrm{H}_{\rm iso}$ is a partial resolution statement for isolated 4-fold sin
 
 1. Does K1 imply (RB$_A^{\rm w}$) for every choice in Step 2? By Lemma 12.26.20 this asks, when $Q_a \ne \emptyset$, for a resolution of $A_a$ that is an isomorphism over $A^\circ$ and whose non-isomorphism locus has a closure that misses $Q_a$.
 2. The local resolution of isolated 4-dimensional singular points by blowups over the point (Remark (4) after Corollary 12.16.35). With Corollaries 12.26.8 and 12.26.19, part 3, it would give (RB) and (RB$_A$) whenever $B^{\rm bad}$ is finite.
-3. A global triple of the shape of the test triple whose surface $S$ has a $D_4$, $E_6$ or $E_8$ point, or a point that is not rational, at a point of $\alpha(B)$.
+3. A global triple of the shape of the test triple whose surface $S$ has a $D_4$, $E_6$ or $E_8$ point, or a point that is not rational, at a point of $\alpha(B)$. The local repair at the $D_4$, $E_6$ and $E_8$ germs is given in Section 12.43 (Corollary 12.43.11), and the global triple is still open.
 4. A triple in which the criteria of Theorem 12.23.6 and Proposition 12.26.22 differ.
 5. Conjecture 12.26.30, with its three unchecked points.
 6. Whether a sequence of preliminary modifications (Lemma 12.26.39) and a choice in Step 2 always removes the configuration. By Proposition 12.26.9, a triple where no such sequence works would disprove $\mathrm{Res}_4^{\rm iso, pr}(k)$.
