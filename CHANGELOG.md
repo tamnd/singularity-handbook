@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Chapter 11 (The proof of Target T7): Section 11.50 (Rigid processes of degree three and four), on Problem 11.47.11. For $p = 2$ and $\deg_t\pi(F_0) \le 4$, no infinite formal toric process along a bounded arc keeps the height $3$ or the height $2$, with no claim (Theorems 11.50.2 and 11.50.3). The proofs use the Tschirnhaus identity of a cubic, a cancellation of initial terms along the leading lines, and a contraction of supports with admissible coefficients (Lemma 11.50.1). So a cubic has the height $1$ from some pair on, with no claim, and given the claim of Lemma 11.42.11 the answer to Problem 11.47.11 is no (Corollaries 11.50.4 and 11.50.5). The Pell arc carries finite rigid processes of a cubic of the heights $2$ and $3$ of any length (Example 11.50.6). For degree $4$ an infinite process must keep the height $4$, and with no claim it cannot do so if $w(a_3) \ne w(\pi(a_4)) + \Lambda$, for example along the Pell arc (Theorem 11.50.7, which uses a second level of the contraction of supports). The boundary case is the new Problem 11.50.8. The results are about the method, since local uniformization is known for $m \le 2$. Exercises with solutions, a sympy check with 21523 checks, an independent referee check with 15270 checks, and a second referee check of Theorem 11.50.7 with 262851 checks. The section of solutions becomes Section 11.51.
+
 ## [0.14.27] - 2026-12-06
 
 ### Added
