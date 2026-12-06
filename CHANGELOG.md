@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.14.49] - 2026-12-07
+
 ### Added
 
 - Volume 10, Chapter 9 (Descent and alterations): Sections 9.1 (The wild-tame splitting), 9.2 (The order p core: the states (E1) and (T)) and 9.3 (The descent route and the walls G5 and G6), on issues #1346, #1343 and #1345, from notes 04 and 41. Theorem 9.1.12 proves the wild-tame splitting G9.4 in full. Theorem 9.2.13 shows that the old G9.5(a) is false for surfaces when $p \ge 5$, Conjecture 9.2.14 states G9.5(a)', and Problem 9.2.15 states its local form, which is the Lean target `Singularity.General.G9`. Example 9.2.6 shows that the state (E1) is not stable under blowups, so Lemma 2.3 of note 41 is false. Theorem 9.3.11 records that the descent route does not bypass G5 and G6.
