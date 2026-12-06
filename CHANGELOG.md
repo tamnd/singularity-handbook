@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.14.44] - 2026-12-06
+
 ### Added
 
 - Volume 9, Chapter 12 (The patching statement): Section 12.42 (The local route over an arbitrary field), on issue #736. An audit of every place where the local route of Section 12.36 refers to an algebraically closed field shows that the closure is used only in conventions and in citations of [Har, Chapter II, Theorem 7.17 and Proposition 7.16] (Proposition 12.42.1). So $\mathrm{RelPrinc}_{4, \rm closed}(k)$ implies $\mathrm{Fund}_4(k)$ and Target T8 over $k$ for every field $k$ of characteristic $p$ (Theorem 12.42.2). This does not prove K5. The section also gives the equivariant form of K5.1' (Proposition 12.42.6 and Corollary 12.42.7), the Frobenius twist and a conditional form of K5.2 (Proposition 12.42.9 and Corollary 12.42.10), the reduction of the local statement to a formal statement over the finite extensions of $k$ (Theorem 12.42.13), the reduction at separable closed points (Proposition 12.42.14), and the obstructions (O1) to (O3) (Remark 12.42.16).
