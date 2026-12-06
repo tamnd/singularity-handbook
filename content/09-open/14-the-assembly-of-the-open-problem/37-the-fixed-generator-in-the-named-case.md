@@ -30,7 +30,7 @@ $$\tau = t^{-1}, \qquad \varphi' = \varphi - \varphi_0, \qquad u' = u\,t^p - 1, 
 
 1. $\nu(u) = 1$, $\nu(w) = 1 - 1/p$, $\nu(\varphi')$ is a positive integer, $\nu(\tau) = 1/p$, and $\nu(u_i) = 1 - i/p$ for $1 \le i \le p - 1$.
 2. $u' = u\,\psi^p$, so $\nu(u') \ge p + 1$, and $u = (1 + u')\,\tau^p$.
-3. Each of the four sets $\{u, w, \varphi', \tau\}$, $\{u_i, w, \varphi', \tau\}$ for $1 \le i \le p - 1$, and $\{u', w, \varphi', \tau\}$ is algebraically independent over $k$ and generates $F$ as a field over $k$.
+3. Each of the $p + 1$ sets $\{u, w, \varphi', \tau\}$, $\{u_i, w, \varphi', \tau\}$ for $1 \le i \le p - 1$, and $\{u', w, \varphi', \tau\}$ is algebraically independent over $k$ and generates $F$ as a field over $k$.
 
 Status: proved here, given Example 14.27.3 and Theorem 14.27.4 and their proofs.
 
@@ -40,7 +40,7 @@ Lean: not in Lean.
 
 (2) We have $t^p = \eta^p + \psi^p = u^{-1} + \psi^p$, so $u\,t^p = 1 + u\psi^p$ and $u' = u\psi^p$. Its value is $1 + p\,\nu(\psi) \ge p + 1$. Multiply $u\,t^p = 1 + u'$ by $\tau^p$.
 
-(3) By the proof of Theorem 14.27.4, $u, w, \varphi, t$ are algebraically independent over $k$, and $F = k(u, w, \varphi, t)$. Each of the four sets generates a field that contains $u$, $w$, $\varphi = \varphi' + \varphi_0$ and $t = \tau^{-1}$: for the second set use $u = u_i\tau^i$, and for the third set use part 2. So each set generates $F$. The field $F$ has the transcendence degree $4$ over $k$, and each set has four elements, so each set is algebraically independent. $\square$
+(3) By the proof of Theorem 14.27.4, $u, w, \varphi, t$ are algebraically independent over $k$, and $F = k(u, w, \varphi, t)$. Each of the $p + 1$ sets generates a field that contains $u$, $w$, $\varphi = \varphi' + \varphi_0$ and $t = \tau^{-1}$: for the second set use $u = u_i\tau^i$, and for the third set use part 2. So each set generates $F$. The field $F$ has the transcendence degree $4$ over $k$, and each set has four elements, so each set is algebraically independent. $\square$
 
 **Theorem 14.37.2 (an explicit chain).** Put
 $$A_0 = k[u, w, \varphi', \tau], \qquad A_i = k[u_i, w, \varphi', \tau] \quad (1 \le i \le p - 1), \qquad A_p = k[u', w, \varphi', \tau],$$
@@ -53,7 +53,7 @@ and let $R_i$ be the local ring of $A_i$ at the center of $\nu$.
 $$dc = -(1 + u')^{-2}\,t^p\,du',$$
 so $dc$ is $p$-monomial at $R_p$, with $\mu = t$. The element $x = c\,\tau^p - 1 = (c - t^p)/t^p = -u'/(1 + u')$ lies in $F^p(c) \setminus F^p$, and it is a regular parameter of $R_p$.
 
-Status: proved here, given Lemma 14.37.1, Proposition 14.31.2 and Corollary 14.36.5.
+Status: proved here, given Lemma 14.37.1, Theorem 14.31.6, part 1, Proposition 14.31.2 and Corollary 14.36.5.
 
 Lean: not in Lean.
 
@@ -86,7 +86,7 @@ Lean: not in Lean.
 
 (4) The value group $\mathbb{Z}[1/p]$ is $p$-divisible, so $\rho = 0$ by Lemma 14.33.1, part 1. By Theorem 14.31.6, part 2, the subfield $k(w, t)$ of $F$ is dense in $F^\natural$, so $F$ is dense in $F^\natural$, and Proposition 14.32.2 gives the case (D). By Corollary 14.35.15, part 1, $\ell(h(F)) = 0$ if and only if the completion of $F$ is perfect. By part 2 it is not, so $\ell(h(F)) = \infty$. $\square$
 
-The proof shows where the named pair differs from a deeply ramified field. The element $\eta$ is a limit of elements of $F$, so $c$ is a limit of $p$-th powers of elements of $F$. But $u^{1/p} = \eta^{-1}$ has no $p$-th root in $\hat F$, so $\eta^{-1}$ is not a limit of $p$-th powers. The density of $F^p$ in $F$ fails at the element $\eta^{-1}$ of $\hat F$, which is not in $F$, and it fails also at elements of $F$, by part 3. We do not compute an explicit element $h \in F$ with $\nu(h - F^p)$ bounded.
+The proof shows where the named pair differs from a deeply ramified field. The element $\eta$ is a limit of elements of $F$, so $c$ is a limit of $p$-th powers of elements of $F$. But $u^{1/p} = \eta^{-1}$ has no $p$-th root in $\hat F$, so $\eta^{-1}$ is not a limit of $p$-th powers. The density of $F^p$ in $F$ fails at the element $\eta^{-1}$ of $\hat F$, which is not in $F$, and it fails also at elements of $F$, by part 3. The element $t$ of $F$ is an explicit example. Let $f \in F$. The proof of part 2 gives $f^p \in \bar K$, and $\psi \in \bar K$, so $t - f^p = \eta - (f^p - \psi)$ with $f^p - \psi \in \bar K$. By Example 14.27.3, part 3, $\nu(t - f^p) < 0$. So $\nu(t - F^p)$ is bounded above by $0$, and $t$ is not in the closure of $F^p$.
 
 **Corollary 14.37.4 (Question 14.36.7 for the named pair).** Let $p$ be a prime, and let $Z \subseteq \mathcal{O}$ be finite.
 
@@ -125,7 +125,7 @@ Lean: not in Lean.
 ### Status
 
 - Lemma 14.37.1: proved here, given Example 14.27.3 and Theorem 14.27.4.
-- Theorem 14.37.2: proved here, given Lemma 14.37.1, Proposition 14.31.2 and Corollary 14.36.5.
+- Theorem 14.37.2: proved here, given Lemma 14.37.1, Theorem 14.31.6, part 1, Proposition 14.31.2 and Corollary 14.36.5.
 - Theorem 14.37.3: proved here, given Example 14.27.3, Theorem 14.27.4, Lemma 14.27.1, Theorem 14.31.6, Lemma 14.33.1, Proposition 14.32.2, Corollary 14.35.15 and [KR23, Theorem 1.2, part 3].
 - Corollary 14.37.4: part 1 proved here. Part 2 has the status of Theorem 3.48.7.
 - Remarks 14.37.5 and 14.37.6: remarks. Question 14.36.7 stays open for the pairs of the classes, and Question 14.26.18 stays open for each prime $p$.
