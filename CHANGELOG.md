@@ -16,6 +16,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 - Volume 9, Chapter 9 (The proof of Target T5): short notes on Section 9.95 after the proof of Proposition 9.86.8, after the proof of Corollary 9.87.23, in Remark 9.87.24, item 4, in What stays open and What this section does not prove of Section 9.87, in The next step of Section 9.92, and in the Status lists of Sections 9.86, 9.87 and 9.92.
 - The status of Question 14.26.18, the introduction of Volume 9, Chapter 14, and the rows K3.$x^{\mathrm{w}}$ and $\mathrm{D}^\natural$ of the ledger now point to Section 14.32.
 
+### Fixed
+
+- Volume 9, Chapter 14 (The assembly of the open problem): a referee pass on Sections 14.28 to 14.32 (issue #755). In Example 14.28.5, part 3, the proof that $q = T(Y - \gamma X) - \bar T(Y - \sigma(\gamma)X)$ is irreducible used the rank of a quadratic form, which needs a definition for $p = 2$. It now uses that $q$ is primitive of the degree $1$ in $T$, which holds in each characteristic. All other numbered statements of Sections 14.28 to 14.32 were found correct.
+
 ## [0.14.32] - 2026-12-06
 
 ### Added
