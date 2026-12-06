@@ -8,6 +8,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 - Volume 10 (Resolution in every dimension), the skeleton. The volume has `volume.yaml`, an introduction, and one chapter for each target G0 to G12 of the tree, each with an introduction that names its target, its status and its milestone. Chapter 12 is reserved. The two appendices, How the proof is checked and Test singularities and experiments, are Chapters 13 and 14, because `shb` reads only chapter folders that start with two digits. Chapter 0 (The problem, the tree and the plan) has Section 0.1 (The statement and the tree): the statement of G0, the known cases $n \le 3$, the main arrow `Singularity.T0OpenInDim.resolutionInDim_of_openKernelsInDim`, which gives G0 from G4, G7 and G8 and cited input, and the top level of the tree with the status of each target. The build of the edition now includes Volume 10.
 
+### Changed
+
+- Volume 9, Section 14.7 (Dimension n): a forward pointer to Volume 10, Section 0.1 (The statement and the tree), and to the Lean statement `Singularity.General.G0` in `Singularity/General/Targets.lean` of singularity-lean.
+
 ## [0.14.33] - 2026-12-06
 
 ### Added
