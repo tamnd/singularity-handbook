@@ -328,6 +328,8 @@ Lean: this statement is not in Lean.
 
 Section 14.13 refines the Galois half. By Proposition 14.13.10, $\mathrm{D}^{\mathrm{Gal},\mathrm{red}}_4(p)$ holds if and only if its inert half and its split half both hold, and by Proposition 14.13.16 the statement $\mathrm{IEU}(p)$ of Definition 14.13.15 can replace $\mathrm{D}^{\mathrm{Gal},\mathrm{red}}_4(p)$ in part 2. These results do not change the status of Corollary 14.10.20 or of row G: the Galois half stays open.
 
+Section 14.20 compares the two halves with the residue field. By Theorem 14.20.7, part 4, given $\mathrm{LU}^{\mathrm{ac}}(p, 4)$, the Galois half is equivalent to the rational descent $\mathrm{D}^{\mathrm{rat},\mathrm{red}}_4(p)$, for valuations with $\kappa_\nu = k$, together with the split descent $\mathrm{D}^{\mathrm{spl},\mathrm{red}}_4(p)$, and by Corollary 14.20.3 the split descent is a descent along extensions of $F$ inside the henselization. When $\kappa_\nu$ is finite over $k$, Corollary 14.20.8 reduces the split step to Iso($F_s/F$) for one extension $F_s/F$ of degree $[\kappa_\nu : k]$. For the inseparable half, Example 14.20.14 gives a residual step with $\bar a \in \kappa^p$ of reduced type. The status of Corollary 14.10.20 and of row G does not change.
+
 **Remark 14.10.21 (the six routes).** The table gives one line for each route.
 
 | Route | What it proves | Where it stops in dimension 4 | What it leaves |

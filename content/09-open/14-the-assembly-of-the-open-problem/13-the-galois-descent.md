@@ -261,6 +261,8 @@ Lean: this statement is not in Lean.
 
 So the open part of the Galois half of $\mathrm{G}(p)$ has two pieces (Proposition 14.13.10). The inert piece $\mathrm{D}^{\mathrm{Gal},\mathrm{in},\mathrm{red}}_4(p)$ is, by Corollary 14.13.8, part 1, local uniformization with a local ring that is stable under a group that fixes the valuation and acts with trivial inertia. The split piece $\mathrm{D}^{\mathrm{spl},\mathrm{red}}_4(p)$ is a descent along an extension of the constants that changes neither the value group nor the residue field, and a sufficient condition for it is local uniformization by a modification that is isolated from finitely many conjugate centers over the same point.
 
+Section 14.20 uses the henselization. By Proposition 14.20.2 and Corollary 14.20.3, the split piece is a descent along the extensions of $F$ inside $h(F)$ that constants generate. By Theorem 14.20.7, the inert piece can be replaced by the rational descent $\mathrm{D}^{\mathrm{rat},\mathrm{red}}_4(p)$, where the field of constants is the residue field. Proposition 14.20.9 extends Corollary 14.13.8, part 3, to ideals whose exceptional divisor maps into the closure of the center, and Example 14.20.10 shows a regular blow-up over $k_2$ that has no (b). Question 14.13.17 stays open.
+
 ### Exercises
 
 1. In Example 14.13.11, show that $P_\beta$ has exactly $\gcd(e, m)$ irreducible factors over $\mathbb{F}_{p^m}$, each of degree $e/\gcd(e, m)$. Hint: the roots of $P_\beta$ are $\beta^{p^i}$, $0 \le i < e$, and the factors over $\mathbb{F}_{p^m}$ correspond to the orbits of the map $z \mapsto z^{p^m}$ on these roots.
@@ -276,7 +278,7 @@ So the open part of the Galois half of $\mathrm{G}(p)$ has two pieces (Propositi
 - It does not prove that the isolation condition (b) or the equivariance condition (a) can be met. $\mathrm{IEU}(p)$ is open (Question 14.13.17).
 - It does not prove that the conditions of Theorem 14.13.6 are necessary, and it does not prove that $\mathrm{D}^{\mathrm{Gal},\mathrm{red}}_4(p)$ implies $\mathrm{IEU}(p)$ (Remark 14.13.14, part 4).
 - It does not prove punctual local uniformization (Remark 14.13.14, part 2).
-- It does not use the henselization. The field $F_{\mathrm{dec}}$ is the decomposition field of $\nu_2$ in $F_2/F$, so it is $F_2 \cap F^h$ for the henselization inside a suitable algebraic closure [EP, Section 5.2]. We do not use this, and we know no descent of local uniformization along finite subextensions of $F^h/F$. Results in the other direction exist: [KN13, Theorem 1.9] moves local uniformization up from a rational function field $K(T)$ to a function field $F$ that lies in the absolute inertia field of $K(T)$.
+- It does not use the henselization. Section 14.20 uses it. The field $F_{\mathrm{dec}}$ is the decomposition field of $\nu_2$ in $F_2/F$, so it is $F_2 \cap F^h$ for the henselization inside a suitable algebraic closure [EP, Section 5.2]. We do not use this, and we know no descent of local uniformization along finite subextensions of $F^h/F$. Results in the other direction exist: [KN13, Theorem 1.9] moves local uniformization up from a rational function field $K(T)$ to a function field $F$ that lies in the absolute inertia field of $K(T)$.
 
 ### Status
 
