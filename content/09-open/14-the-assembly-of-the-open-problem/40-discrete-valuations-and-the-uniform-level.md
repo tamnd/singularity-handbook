@@ -199,14 +199,14 @@ for each $m$, and $\sum_i\delta_i$ converges. But the quadratic sequence reaches
 
 ### Status
 
-- Lemma 14.40.1: proved here, given Lemma 14.13.5. Part 4 uses Volume 1, Theorem 1.10.6, and [Mat, Theorem 19.3], through the proof of Corollary 14.39.7.
+- Lemma 14.40.1: proved here, given Lemma 14.13.5. Part 4 uses Volume 1, Theorem 1.10.6, and [Mat, Theorem 19.3], through the proof of Corollary 14.39.7. By Proposition 14.41.3, part 2 never applies when the rational rank is at least $2$.
 - Proposition 14.40.2: proved here, given Lemma 14.40.1, Lemma 14.39.2, Theorem 14.39.6 and Corollary 14.39.7. Part 5 is a known fact in punctual form, and we do not claim that it is new.
 - Theorem 14.40.3: proved here, given Proposition 14.40.2, Lemma 14.20.1, Proposition 14.20.2, Theorem 14.38.3 and Theorem 14.38.5.
 - Corollary 14.40.4: proved here, given Lemma 14.10.1, Lemma 14.20.5, Theorem 14.39.11, part 1, Proposition 14.40.2 and Theorem 14.40.3. Part 3 also uses Proposition 13.11.8, with its status.
 - Proposition 14.40.5: proved here, given Lemma 3.45.5 and Volume 3, Corollary 2.2.4.
 - Corollary 14.40.6: proved here, given the results above. Part 3 has the hypotheses $\mathrm{LU}^{\mathrm{ac}}(p, 4)$ and $\mathrm{D}^{\mathrm{rat},\mathrm{red}}_4(p)$, which are open.
 - Remark 14.40.7: a description of what is missing.
-- Examples 14.40.8 to 14.40.10: computed here. Example 14.40.9 uses Volume 5, Theorem 1.2.6, and Example 14.40.10 quotes [HLOST, Example 7.4].
+- Examples 14.40.8 to 14.40.10: computed here. Example 14.40.9 uses Volume 5, Theorem 1.2.6, and Example 14.40.10 quotes [HLOST, Example 7.4]. Exercise 2 is proved in Example 14.41.12.
 - The status of row $\mathrm{D}^{\mathrm{spl}}_4$ does not change: it stays open for each prime $p$, because the reduced type contains valuations that are not discrete. The status of Corollary 14.10.20 and of row G does not change. An outside expert has not read this section. Nothing is in Lean.
 
 ### Notes and references
