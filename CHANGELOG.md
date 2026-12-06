@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Fixed
+
+- Volume 9, Chapter 9 (The proof of Target T5): a status sweep on issue #724, so that each leaf of T5 shows its current status. Status notes now say that (N1) is proved (Corollary 9.105.51, part 4) in Sections 9.46, 9.60, 9.66, 9.70, 9.74, 9.75, 9.77, 9.93, 9.94 and 9.100; that Question 9.101.23 is answered (Corollary 9.105.51, part 2) in Section 9.101; that $F_\pi$ at $p = 2$ is settled by Theorem 9.107.54 and Corollaries 9.107.55 and 9.107.56 in Question 9.80.18, Question 9.99.18 and Sections 9.93, 9.102, 9.103 and 9.104; that item 3 of Section 9.105 is closed by Corollary 9.107.39; that Lemma 9.100.5 is proved and only its Lean form `LemmaQFChoices` is open, in Sections 9.100, 9.105 and 9.107; that (O1-W, cont) is not a separate leaf (Corollary 9.93.10) in Sections 9.98, 9.100 and 9.106; and that Lean proves `FullPDegreeTauOneEmpty` and Theorem 9.94.7 and Corollaries 9.94.9 and 9.94.10, part 2, in Sections 9.93 and 9.94. The chapter introduction gets a subsection "The open leaves of T5" with R-CP1, R-CP3, HR-SEP2, HR-NG2 and HR-NG1, and its table shows the new Lean status of Sections 9.93, 9.94 and 9.100. No mathematics changes.
+
 ## [0.14.52] - 2026-12-07
 
 ### Added

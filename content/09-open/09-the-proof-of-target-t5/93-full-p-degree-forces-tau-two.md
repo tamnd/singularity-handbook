@@ -66,7 +66,7 @@ For the data of T5-R this gives the converse of Theorem 9.12.2, part 2.
 
 Status: a result of this project, checked by the referee report on it. The direction from $\tau(F) = 2$ to the full $p$-degree is Theorem 9.12.2, part 2. The other direction rests on Theorem 9.93.1, so on Theorem 7.2.12, and on Lemma 9.8.5. Theorem 9.93.7 gives a second proof that does not use Theorem 7.2.12.
 
-Lean: stated in Lean as `FullPDegreeTauOneEmpty` (in `Singularity.T5ContinuousBiClosed`), proof in progress.
+Lean: stated in Lean as `FullPDegreeTauOneEmpty` (in `Singularity.T5ContinuousBiClosed`), and proved as `Singularity.T5TauOnePDegree.fullPDegreeTauOneEmpty_holds`.
 
 *Proof.* We use Theorem 9.93.1 with $\mathbb{M}$ a big field, $N = m + 2$ and $y = (x_1, \dots, x_m, t_1, t_2)$. Its hypotheses hold. The field $k$ is algebraically closed, so it is perfect. The field $F = K_0(t_1, t_2)$ has transcendence degree $m + 2$ over $k$, so $y$ is algebraically independent over $k$. The valuation of $F$ is not trivial, since its value group $\Gamma$ has rank $m \ge 2$. Here $E = F$ and $\hat E = \hat F$. By Lemma 7.2.2, part 2, $\hat F = \hat F^p(x, t_1, t_2)$, so $[\hat F : \hat F^p] = p^d$ with $d \le m + 2$ (Lemma 7.2.2, part 3).
 
@@ -191,7 +191,7 @@ $$\delta_j \le \nu(t_j) + p(\beta_1 - \nu(t_1)) + p(\beta_2 - \nu(t_2)) \qquad (
 
 Status: a result of this project, checked by the referee report on it. The implication from (b) to (e) has two proofs: Theorem 9.93.1, through Theorem 7.2.12, and Theorem 9.93.5, through Hasse derivatives. The two proofs share only the equivalence of norms over a complete field of $p$-th powers.
 
-This statement is not in Lean. The equivalence of (a) and (b) is stated in Lean as `FullPDegreeTauOneEmpty`, proof in progress.
+This statement is not in Lean. The equivalence of (a) and (b) is stated in Lean as `FullPDegreeTauOneEmpty`, and proved as `fullPDegreeTauOneEmpty_holds`.
 
 *Proof.* (b) $\Leftrightarrow$ (c) is Lemma 9.11.11, part 2. (c) $\Leftrightarrow$ (d) is Proposition 9.24.13, part 1.
 
@@ -226,7 +226,7 @@ We now collect the consequences for Target T5. We sort them by their status. Cor
 
 Status: a result of this project, checked by the referee report on it. Each item rests on Theorem 9.93.2 and on the results cited in its proof. None is relative to [KT18].
 
-This statement is not in Lean. The Lean statements `continuousTemkin_of_fullPDegreeTauOneEmpty` and `classOOneBiContEmpty_of_fullPDegreeTauOneEmpty` (in `Singularity.T5ContinuousBiClosed`) give parts 2 and 3 from `FullPDegreeTauOneEmpty`. They become unconditional once that statement is proved.
+This statement is not in Lean. The Lean statements `continuousTemkin_of_fullPDegreeTauOneEmpty` and `classOOneBiContEmpty_of_fullPDegreeTauOneEmpty` (in `Singularity.T5ContinuousBiClosed`) give parts 2 and 3 from `FullPDegreeTauOneEmpty`. Status note: that statement is now proved, and parts 2 and 3 hold in Lean with no hypothesis as `continuousTemkin_holds` and `classOOneBiContEmpty_holds` (in `Singularity.T5TauOnePDegree`).
 
 *Proof.* (1) This is Theorem 9.93.2, part 3.
 
@@ -307,10 +307,10 @@ By Corollary 9.93.10, part 3, these three statements together are equivalent to 
 ### What stays open
 
 1. Whether (O2) is empty, that is, whether some field of (O) has $\tau(F) = 2$. By Corollary 9.93.9, part 4, these are the fields of (O) with full $p$-degree.
-2. M on (O1-K) and on (O1-W, disc), for all data of T5-R (Remark 9.93.12). In particular, whether some field of (O1-W, disc) has $F \not\subseteq \operatorname{cl}(t_1)$ (Question 9.11.20, part 1). The section on the Krasner class for every m (Section 9.100) proves M on (O1-K). Section 9.101 reduces M on (O1-W, disc): it holds if and only if (N1) holds and M holds on a class R_bi of bi-closed fields (Corollary 9.101.27, part 4).
-3. (N1) without FIN. It is equivalent to the absence of fields of (O1-K) and of (O1-W, disc) with $F \not\subseteq \operatorname{cl}(t_1)$ (Corollary 9.93.9, part 7). Since CP2' holds, the part on (O1-K) holds, and (N1) is the emptiness of the class Q3 of Section 9.101, which equals the class Q3$^\infty$ there (Corollary 9.101.27, parts 2 and 3).
+2. M on (O1-K) and on (O1-W, disc), for all data of T5-R (Remark 9.93.12). In particular, whether some field of (O1-W, disc) has $F \not\subseteq \operatorname{cl}(t_1)$ (Question 9.11.20, part 1). The section on the Krasner class for every m (Section 9.100) proves M on (O1-K). Section 9.101 reduces M on (O1-W, disc): it holds if and only if (N1) holds and M holds on a class R_bi of bi-closed fields (Corollary 9.101.27, part 4). Status note: (N1) is now proved (Corollary 9.105.51, part 4), so M on (O1-W, disc) is M on R_bi (Corollary 9.105.53, part 1).
+3. (N1) without FIN. It is equivalent to the absence of fields of (O1-K) and of (O1-W, disc) with $F \not\subseteq \operatorname{cl}(t_1)$ (Corollary 9.93.9, part 7). Since CP2' holds, the part on (O1-K) holds, and (N1) is the emptiness of the class Q3 of Section 9.101, which equals the class Q3$^\infty$ there (Corollary 9.101.27, parts 2 and 3). Status note: this item is closed. Section 9.105 proves Q3 $=$ Q3$^\infty = \emptyset$ and (N1), with no FIN hypothesis (Corollary 9.105.51, parts 2 and 4).
 4. (N2), now in the form (N2-disc) (Corollary 9.93.10, part 4).
-5. Question 9.80.18, part 2, at $\delta(F) = 2$. Part 3 has the answer no (Corollary 9.93.11, part 2). For $p = 2$ the field $F_\pi$ of Setting 9.80.11 is a candidate for part 2. For $p \ge 3$ it is not an example (Question 9.80.18, status).
+5. Question 9.80.18, part 2, at $\delta(F) = 2$. Part 3 has the answer no (Corollary 9.93.11, part 2). For $p = 2$ the field $F_\pi$ of Setting 9.80.11 is a candidate for part 2. For $p \ge 3$ it is not an example (Question 9.80.18, status). Status note: for $p = 2$ it is not an example either, because $t_1$ is Krasner approximable over $L_{t_2}$ for every admissible choice (Theorem 9.107.54 and Corollary 9.107.56).
 6. A converse of Lemma 9.93.4, part 1: does a bounded decomposition with some constant give the full $p$-degree?
 
 ### Exercises
@@ -326,14 +326,14 @@ By Corollary 9.93.10, part 3, these three statements together are equivalent to 
 ### What this section does not prove
 
 1. It does not prove that (O) is empty, and it does not prove T5-R or T5-HR.
-2. It does not prove (N1) or (N2). It proves (N1'), and it makes (N2-cont), (CT$_h$) and (CT$_{bi}$) vacuous.
+2. It does not prove (N1) or (N2). It proves (N1'), and it makes (N2-cont), (CT$_h$) and (CT$_{bi}$) vacuous. Status note: Section 9.105 proves (N1) (Corollary 9.105.51, part 4).
 3. It does not answer part 2 of Question 9.80.18 at $\delta(F) = 2$.
-4. It does not prove the main theorem in Lean. The Lean statement `FullPDegreeTauOneEmpty` has no proof yet. Theorem 9.93.1 is in Lean through `exists_pos_le_valuation_sub`, but its application to the data of T5-R, with Lemma 9.8.5, is not.
+4. It does not prove the main theorem in Lean. The Lean statement `FullPDegreeTauOneEmpty` had no proof when this section was written. Status note: Lean now proves it as `fullPDegreeTauOneEmpty_holds` (tamnd/singularity-lean#1219). Theorem 9.93.1 is in Lean through `exists_pos_le_valuation_sub`, but its application to the data of T5-R, with Lemma 9.8.5, is not.
 5. It does not change Section 9.5.
 
 ### The next step
 
-The next step is the formal proof of `FullPDegreeTauOneEmpty`. The route is Theorem 9.93.1, which is in Lean, Lemma 9.8.2, part 3, and Lemma 9.8.5 with Theorem 9.8.4. On the side of the open problem, the next step is the class (O1-W, disc) with $F \not\subseteq \operatorname{cl}(t_1)$, which is now the only part of (O1-W) where (N1) can fail.
+The next step is the formal proof of `FullPDegreeTauOneEmpty`. The route is Theorem 9.93.1, which is in Lean, Lemma 9.8.2, part 3, and Lemma 9.8.5 with Theorem 9.8.4. Status note: this formal proof is done (`fullPDegreeTauOneEmpty_holds`, tamnd/singularity-lean#1219). On the side of the open problem, the next step is the class (O1-W, disc) with $F \not\subseteq \operatorname{cl}(t_1)$, which is now the only part of (O1-W) where (N1) can fail. Status note: Section 9.105 proves (N1) (Corollary 9.105.51, part 4).
 
 ### Status
 
@@ -341,7 +341,7 @@ The next step is the formal proof of `FullPDegreeTauOneEmpty`. The route is Theo
 - Corollary 9.93.10 is the corollary that the combined report on the research notes on (N2) numbers 9.93.4. It appears here under a new number, with a proof written for this section.
 - Relativity: no statement of this section rests on [KT18, Lemma 2.4]. In Corollary 9.93.11, parts 2 and 3 and the first claim of part 5 need no outside input. Part 1 is proved at $\delta(F) = 1$ and open at $\delta(F) = 2$. Parts 4 and 6 and the second claim of part 5 are stated relative to cited statements that are open at $\delta(F) = 2$ (Section 9.104).
 - Corrections: the statement "Question 9.80.18 is answered" of the source is corrected here to "part 1 unconditionally and vacuously, part 3 with no outside input (after Section 9.103), part 2 open at $\delta(F) = 2$". The statement "(N1) holds" is not claimed; only (N1') holds unconditionally.
-- In Lean: Theorem 9.93.1 is `Singularity.T3AnalyticBound.exists_pos_le_valuation_sub` (tamnd/singularity-lean#866). Theorem 9.93.2 is stated as `FullPDegreeTauOneEmpty`, proof in progress. The other statements of this section are not in Lean.
+- In Lean: Theorem 9.93.1 is `Singularity.T3AnalyticBound.exists_pos_le_valuation_sub` (tamnd/singularity-lean#866). Theorem 9.93.2 is stated as `FullPDegreeTauOneEmpty` and proved as `Singularity.T5TauOnePDegree.fullPDegreeTauOneEmpty_holds` (tamnd/singularity-lean#1219). The other statements of this section are not in Lean.
 - No outside expert has read this section.
 
 ### Notes and references

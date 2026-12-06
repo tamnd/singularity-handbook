@@ -341,7 +341,7 @@ This statement is not in Lean.
 
 **Question 9.101.23 (the emptiness of Q3$^\infty$).** Is Q3$^\infty$ empty, for all data of T5-R? That is: is there a field $F$ of (O1-W, disc) with $F \not\subseteq \operatorname{cl}(t_1)$ such that $t_1$ is not Krasner approximable over $L \cdot N$ for every finite $N$ with $N(U) \subseteq N \subseteq A(U)$?
 
-Status: open. A question of this project from the cp3 research notes, checked by the referee report on them. Since CP2' holds, Q3$^\infty$ = Q3 (Corollary 9.101.27), so this is the question whether Q3 is empty, which is (N1). The weak constants of a field of Q3$^\infty$ grow without bound along the tower (Proposition 9.101.21).
+Status: answered yes. Section 9.105 proves Q3 $=$ Q3$^\infty = \emptyset$ for all data of T5-R (Corollary 9.105.51, part 2), and so (N1) (Corollary 9.105.51, part 4). The question was open when this section was written. A question of this project from the cp3 research notes, checked by the referee report on them. Since CP2' holds, Q3$^\infty$ = Q3 (Corollary 9.101.27), so this is the question whether Q3 is empty, which is (N1). The weak constants of a field of Q3$^\infty$ grow without bound along the tower (Proposition 9.101.21).
 
 This statement is not in Lean.
 
@@ -442,6 +442,8 @@ This statement is not in Lean.
 
 In the last row $\partial_2$ is continuous, so $\delta = 1$ by Proposition 9.101.9, part 1.
 
+Status note: Section 9.105 shows that the rows "Q3" and "R_bi, swapped cont" are empty (Corollary 9.105.51, part 2). So a field of (O1-W, disc) lies in the row "swapped (O1-K)" or in the row "R_bi, swapped disc", and the open part is M on R_bi (Corollary 9.105.53, part 1).
+
 Status: an example written for this section, not yet refereed separately. It is a summary of the results of this section.
 
 This statement is not in Lean.
@@ -449,7 +451,7 @@ This statement is not in Lean.
 ### What stays open
 
 1. Question 9.101.26 (KR-MOVE) on R_bi, first with the elementary changes $u = t_2 + h(t_1)$. Both of its questions are open for every such $h$.
-2. Question 9.101.23: the emptiness of Q3$^\infty$. Since CP2' holds, this is the emptiness of Q3, which is (N1).
+2. Question 9.101.23: the emptiness of Q3$^\infty$. Since CP2' holds, this is the emptiness of Q3, which is (N1). Status note: this item is closed. Section 9.105 proves Q3 $=$ Q3$^\infty = \emptyset$ and (N1) (Corollary 9.105.51, parts 2 and 4).
 3. Question 9.101.10: whether $\delta = 2$ occurs on (O1-bi, disc).
 4. The conditions (D1), (D1') and (D2) of Remark 9.101.22, for a change of base on R_bi.
 5. Whether one captured root at bounded depth gives M through Theorem 9.95.18 (Remark 9.101.15).

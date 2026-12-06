@@ -1034,9 +1034,9 @@ This statement is not in Lean.
 
 1. M on R_bi. By Corollary 9.105.53, part 1, this is now the whole of CP3'. It contains Question 9.101.10, whether some field of (O1-bi, disc) has $\delta = 2$, and the question whether R_bi is empty. Question 9.101.26 (KR-MOVE) on R_bi would give it.
 2. Whether (O2) is empty. With M on R_bi, this gives M on each field of (O) (Corollary 9.105.53, part 2).
-3. Whether an Artin-Schreier design of uniform depth exists over some $L$. By Theorem 9.105.42 it would have $\delta = 2$. We do not know whether such a design lies in (O). Corollary 9.107.39 shows that no such design exists.
+3. Whether an Artin-Schreier design of uniform depth exists over some $L$. By Theorem 9.105.42 it would have $\delta = 2$. We do not know whether such a design lies in (O). Corollary 9.107.39 shows that no such design exists. So this item is closed.
 4. Whether $F_\pi$ lies in (O). A positive answer would answer Question 9.101.10 with yes, through the row "swapped (O1-K)" of Example 9.101.31.
-5. The field $F_\pi$ at $p = 2$ with $q_n = 2$ when (H$_\theta$) fails for infinitely many $n$, or when $V_n = R_{n-1}$ for infinitely many $n$, and $F_\pi$ at $p = 2$ for other choices of $q_n$. Theorem 9.107.54 and Corollary 9.107.56 show that $t_1$ is Krasner approximable over $L$ for every $p$ and every admissible choice.
+5. The field $F_\pi$ at $p = 2$ with $q_n = 2$ when (H$_\theta$) fails for infinitely many $n$, or when $V_n = R_{n-1}$ for infinitely many $n$, and $F_\pi$ at $p = 2$ for other choices of $q_n$. Theorem 9.107.54 and Corollary 9.107.56 show that $t_1$ is Krasner approximable over $L$ for every $p$ and every admissible choice. So this item is closed for Krasner approximability, M($F_\pi$) and R_bi.
 6. A budget that stays finite at $\delta = 2$ (Remark 9.105.54).
 7. The Lean form of this section.
 
@@ -1056,7 +1056,7 @@ This statement is not in Lean.
 1. It does not prove M on R_bi, so it does not prove CP3'.
 2. It does not decide Question 9.101.10, whether R_bi is empty, or whether $F_\pi$ lies in (O).
 3. It does not prove Krasner approximability of $t_1$ at $\delta = 2$, even for Artin-Schreier designs.
-4. It does not prove (N1), Corollary 9.105.51, part 5, Corollary 9.105.52 for M, or Corollary 9.105.53, parts 1 and 2, without Lemma 9.100.5.
+4. It does not prove (N1), Corollary 9.105.51, part 5, Corollary 9.105.52 for M, or Corollary 9.105.53, parts 1 and 2, without Lemma 9.100.5. Status note: Lemma 9.100.5 is proved in Section 9.100. "Relative to Lemma 9.100.5" names only its reading status: it rests on Theorem 4.6.15, part 1, the second route of Chapter 4, which has had no outside reading (Remark 4.6.17). Only its Lean form `LemmaQFChoices` is open.
 5. It does not treat $F_\pi$ at $p = 2$ outside the hypotheses of Theorem 9.105.26.
 6. It does not edit the sections whose statements this section changes, except for one sentence in Remark 9.104.16, part 1. Question 9.101.23 and the rows of Example 9.101.31 named in Corollary 9.105.51, part 2, are answered here.
 7. It does not formalize any statement in Lean.
@@ -1071,7 +1071,7 @@ The open part of CP3' is M on R_bi, and every field of R_bi has $\delta = 2$. Th
 - The repairs found in that reading, which we apply: a numerical repair in Lemma 9.105.20 and in Theorem 9.105.23; a citation repair in Theorem 9.105.26; citation and wording repairs in Corollary 9.105.27; two repairs in Proposition 9.105.28; the hypothesis (H$_\theta$) carries its own name, so that it does not clash with (H) of Part G; the citation of Lemma 9.8.2 for $t_1 \in C_L$ in the paragraph before Lemma 9.105.46; the title of Corollary 9.105.48 and the comparison after it, which compares with Theorem 9.105.8 only at $p = 2$; the answer to Question 9.101.23 in Corollary 9.105.51, part 2; and the status of $F_\pi$ after Corollary 9.105.53, where R_bi has no known member.
 - Written for this section: the comparisons with earlier sections, the paragraph on towers after Corollary 9.105.52, the last two sentences of Remark 9.105.54, which are an interpretation, and the exercises.
 - Left out: several further claims on the spectrum, on designs and on changes of base, whose proofs were not complete; a statement that the class R_bi contains $F_\pi$; and every use of Proposition 9.101.8. No proof here uses [KT18, Lemma 2.4], (LOC), (LOC*), or Proposition 9.101.9, part 1, at $\delta = 2$.
-- Relativity: the M parts, (N1) and Corollary 9.105.53, parts 1 and 2, are relative to Lemma 9.100.5, through Corollary 9.100.17 or Corollary 9.101.27. Corollary 9.105.27, part 3, is relative to Proposition 9.102.24, so to Theorem 4.1.2 ([Kuh10]) and Theorem 9.10.9. The rest uses only [BGR], [EP] and [Kuh-book], as named in the status lines.
+- Relativity: the M parts, (N1) and Corollary 9.105.53, parts 1 and 2, are relative to Lemma 9.100.5, through Corollary 9.100.17 or Corollary 9.101.27. Status note: Lemma 9.100.5 is proved in Section 9.100. "Relative to Lemma 9.100.5" names only its reading status: it rests on Theorem 4.6.15, part 1, the second route of Chapter 4, which has had no outside reading (Remark 4.6.17). Only its Lean form `LemmaQFChoices` is open. Corollary 9.105.27, part 3, is relative to Proposition 9.102.24, so to Theorem 4.1.2 ([Kuh10]) and Theorem 9.10.9. The rest uses only [BGR], [EP] and [Kuh-book], as named in the status lines.
 - Lean: not formalized. No statement of this section is in Lean.
 - No outside expert has read this section.
 

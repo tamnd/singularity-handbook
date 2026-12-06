@@ -140,7 +140,7 @@ Equivalently: if (C) fails for $F$ and $[\hat F : \hat F^p] < p^{m+2}$, then $N_
 
 Status: a result of this project, checked by the referee report on it, with its three repairs: the split on $\operatorname{dist}(u, K_0) = \infty$ in the proof of part 1, the use of Proposition 9.8.6 in the proof of part 4, and the hypothesis $[\hat F : \hat F^p] < p^{m+2}$ in place of $[\hat F : \hat F^p] = p^{m+1}$. The theorem uses no input on $\tau$.
 
-This statement is not in Lean. The Lean form is planned, in the module `T5GoodPairPDegree.lean`, as `not_isDiscontinuous_of_isHenselianGoodPair`, for the field $k(x, u, v)$. This work is in progress.
+In Lean: `Singularity.T5GoodPairPDegree.not_isDiscontinuous_fieldIn_of_isHenselianGoodPair`, for the field $k(x, u, v)$.
 
 *Proof.* The field $\hat F$ is complete of rank one. By (HC), $N_2 = h(F) \subseteq \hat F$. So $u, v \in \hat F$. The field $N_2$ is immediate over $F$, and $F$ is immediate over $K_0$. So each field between $K_0$ and $N_2$ is immediate over $K_0$. In particular $K_0(u)/K_0$ and $K_0(v)/K_0$ are immediate. So condition (C) at $u$ and at $v$ asks only whether $F \subseteq L_u$, or $F \subseteq L_v$.
 
@@ -180,7 +180,7 @@ The first consequence is the one that the section is for. It combines Theorem 9.
 
 Status: a result of this project, checked by the referee report on it. Parts 1 and 2 are its Corollary D. Parts 1 to 4 rest on Theorem 9.93.2, part 3, and so on Theorem 9.8.4, which is known after [Te]. Parts 3 and 4 add Corollary 9.60.7, part 3, and were written for this section.
 
-This statement is not in Lean. The Lean form is planned, in the module `T5GoodPairPDegree.lean`, as `classOTauOneEmpty_of_algebraicTypeTerminationClassOTauOne` and `algebraicTypeTerminationClassOTauOne_iff_classOTauOneEmpty`, with Theorem 9.8.4 (`TwoAgainstOne`) and Theorem 9.93.2 (`FullPDegreeTauOneEmpty`) as hypotheses. The direction from the emptiness needs no hypothesis. This work is in progress.
+This statement is not in Lean. The Lean form is planned, in the module `T5GoodPairPDegree.lean`, as `classOTauOneEmpty_of_algebraicTypeTerminationClassOTauOne` and `algebraicTypeTerminationClassOTauOne_iff_classOTauOneEmpty`, with Theorem 9.8.4 (`TwoAgainstOne`) and Theorem 9.93.2 (`FullPDegreeTauOneEmpty`) as hypotheses. The direction from the emptiness needs no hypothesis. Status note: parts 1 and 2 are now in Lean. Part 1 at one field is `Singularity.T5GoodPairPDegree.not_exists_isHenselianGoodPair_of_isClassO`. Part 2 is `Singularity.T5TwoAgainstOne.classOTauOneEmpty_of_algebraicTypeTerminationClassOTauOne` and `algebraicTypeTerminationClassOTauOne_iff_classOTauOneEmpty`, with no hypothesis, because Lean proves Theorem 9.8.4 (`twoAgainstOne_holds`) and Theorem 9.93.2 (`fullPDegreeTauOneEmpty_holds`).
 
 *Proof.* (1) The field $F$ lies in (O), so (C) fails for $F$ (Definition 9.10.15). Since $\tau(F) = 1$, Theorem 9.93.2, part 3, gives $[\hat F : \hat F^p] \le p^{m+1}$. By Theorem 9.94.7, $N_2$ has no henselian good pair. The hypothesis of (TERM) holds at $F$: $\lambda_1 < \infty$ by Theorem 9.10.16, part 3, and $F$ lies in cell 4, so $t_2$ has the algebraic type over $E$, and so over $N_1$ (Proposition 9.24.18, part 1). So (TERM) at $F$ asks for a henselian good pair, and it fails.
 
@@ -201,7 +201,7 @@ The second consequence removes two hypotheses from Theorem 9.79.2. It does not n
 
 Status: a result of this project, checked by the referee report on it. Part 2 is Theorem 9.94.7 and uses no input on $\tau$. Part 1 uses Theorem 9.93.2, part 1, and so Theorem 7.2.12. It uses neither Theorem 9.8.4 nor Theorem 9.4.10, part A4.
 
-This statement is not in Lean. The Lean form of part 2 is planned, in the module `T5GoodPairPDegree.lean`, as `not_exists_isHenselianGoodPair_of_isDiscontinuous`, stated for the presentation $(u, v)$ itself. It needs neither `TwoAgainstOne` nor `HenselizationRelAlgClosed`. This work is in progress.
+This statement is not in Lean. The Lean form of part 2 is planned, in the module `T5GoodPairPDegree.lean`, as `not_exists_isHenselianGoodPair_of_isDiscontinuous`, stated for the presentation $(u, v)$ itself. It needs neither `TwoAgainstOne` nor `HenselizationRelAlgClosed`. Status note: part 2 is now in Lean as `Singularity.T5GoodPairPDegree.not_isHenselianGoodPair_of_isDiscontinuous`.
 
 *Proof.* (2) This is the contrapositive of Theorem 9.94.7, part 4.
 
@@ -248,10 +248,10 @@ This statement is not in Lean.
 
 1. Whether (O) has a field with $\tau = 1$. By Corollary 9.94.9 this is the same as (TERM)$_{(\mathrm O),\tau=1}$. It is part of the emptiness of (O), and so of T5-R (Theorem 9.46.5).
 2. Whether (O2) is empty, and (TERM)$_{\tau=2}$. This section does not touch them.
-3. M on (O), (N1), (N2) and T5-R itself.
+3. M on (O), (N1), (N2) and T5-R itself. Status note: Section 9.105 proves (N1) (Corollary 9.105.51, part 4).
 4. The remaining case of Corollary 9.8.10, part 4, with $z$ dense over $K_0(\eta)$ or with $\lambda_1 = \infty$.
 5. Whether a field of the data of T5-R with $\tau = 1$, (C) failing and a henselian good pair can exist outside the data of Target T5, for example in higher rank. The proof of Theorem 9.94.7 needs rank one.
-6. The Lean form of this section, in the module `T5GoodPairPDegree.lean`, and the Lean proof of `FullPDegreeTauOneEmpty`, which Corollaries 9.94.9 and 9.94.11 need.
+6. The Lean form of this section, in the module `T5GoodPairPDegree.lean`, and the Lean proof of `FullPDegreeTauOneEmpty`, which Corollaries 9.94.9 and 9.94.11 need. Status note: Lean now proves `FullPDegreeTauOneEmpty` (`fullPDegreeTauOneEmpty_holds`), and Theorem 9.94.7 and Corollaries 9.94.9, parts 1 and 2, and 9.94.10, part 2, are in Lean (see the Status below).
 
 ### Exercises
 
@@ -269,11 +269,11 @@ This statement is not in Lean.
 2. It does not decide (TERM)$_{\tau=2}$ or the emptiness of (O2).
 3. It does not prove M on any new field of (O). The fields where it gives M, in Corollary 9.94.11, part 2, have $\tau = 2$ and are covered by Corollary 9.8.10, part 1.
 4. It does not treat valuations of higher rank.
-5. It does not formalize any statement in Lean.
+5. It does not formalize any statement in Lean. Status note: later Lean work formalizes some of its statements (see the Status below).
 
 ### The next step
 
-The section closes the route through (TERM) for the fields of (O) with $\tau = 1$: on (O), (TERM) holds only where there is no field. So a proof that this part of (O) is empty needs other tools, such as the descents of Sections 9.62 and 9.66 or FIN, and not a henselian good pair. For $\tau = 2$ the open statement is still (TERM)$_{\tau=2}$, with Corollary 9.60.7. In Lean, the next step is the module `T5GoodPairPDegree.lean`: first Lemma 9.94.1, Proposition 9.94.4, Theorem 9.94.7 and Corollary 9.94.10, part 2, which need no open input, and then Corollary 9.94.9 with `FullPDegreeTauOneEmpty` as a hypothesis.
+The section closes the route through (TERM) for the fields of (O) with $\tau = 1$: on (O), (TERM) holds only where there is no field. So a proof that this part of (O) is empty needs other tools, such as the descents of Sections 9.62 and 9.66 or FIN, and not a henselian good pair. For $\tau = 2$ the open statement is still (TERM)$_{\tau=2}$, with Corollary 9.60.7. In Lean, the next step is the module `T5GoodPairPDegree.lean`: first Lemma 9.94.1, Proposition 9.94.4, Theorem 9.94.7 and Corollary 9.94.10, part 2, which need no open input, and then Corollary 9.94.9 with `FullPDegreeTauOneEmpty` as a hypothesis. Status note: Theorem 9.94.7, Corollary 9.94.9, parts 1 and 2, and Corollary 9.94.10, part 2, are now in Lean, and `FullPDegreeTauOneEmpty` is proved (see the Status below). Lemma 9.94.1 and Proposition 9.94.4 are not stated in Lean under their own names.
 
 ### Status
 
@@ -282,6 +282,7 @@ The section closes the route through (TERM) for the fields of (O) with $\tau = 1
 - Added for this section: Examples 9.94.2, 9.94.3 and 9.94.5, parts 3 and 4 of Corollary 9.94.9, and items 5 and 7 of Remark 9.94.12. They have not had an outside reading.
 - Relativity: Lemma 9.94.1, Proposition 9.94.4, parts 1 to 4, Theorem 9.94.7 and Corollary 9.94.10, part 2, use no input on $\tau$. Proposition 9.94.4, part 5, Corollary 9.94.9 and Corollary 9.94.11 rest on Theorem 9.93.2, and so on Theorem 7.2.12 and Theorem 9.8.4. Corollary 9.94.10, part 1, rests on Theorem 9.93.2, part 1, and does not use Theorem 9.8.4. Proposition 9.8.6 enters through Remark 3.58.10.
 - Lean: the Lean form is planned, in the module `T5GoodPairPDegree.lean`, in progress. No statement of this section is in Lean yet.
+- Lean, status note: Theorem 9.94.7 is `Singularity.T5GoodPairPDegree.not_isDiscontinuous_fieldIn_of_isHenselianGoodPair`. Corollary 9.94.10, part 2, is `not_isHenselianGoodPair_of_isDiscontinuous` in the same module. Corollary 9.94.9, part 1, at one field, is `not_exists_isHenselianGoodPair_of_isClassO` there. Corollary 9.94.9, part 2, is `Singularity.T5TwoAgainstOne.algebraicTypeTerminationClassOTauOne_iff_classOTauOneEmpty`, with no hypothesis.
 - No outside expert has read this section.
 
 ### Notes and references
