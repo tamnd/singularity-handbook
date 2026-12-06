@@ -1,7 +1,7 @@
 ---
 title: "The gap lemma at the class supremum and the candidates without a partner"
 nodes: []
-sources: [Kap42, KV, Kuh-book, Kuh19]
+sources: [Kap42, KV, Kuh-book, ER2]
 status: drafted
 drafted_by: writer
 reviewed_by: []
@@ -255,7 +255,7 @@ So a step with no partner is of one of two kinds.
 
 Whether steps of kind (ii) occur, and whether (LD) can hold at such a step, is open. A proof would need a descent statement: an intermediate henselian field $N$ with $[L' : N] = p$ inside $L' = h(E(s))$ is of the form $h(E(V))$ for one element $V$. This descent is a problem of the same kind as Question 9.28.53 and Question 3.60.42.
 
-The last remark tests a route to T5-HR for $L_s$ that avoids (LD): Kuhlmann's theorem on henselian rationality. We recall it from Section 2.6. A tame field and a separably tame field are those of Definition 2.6.1. A tame field is separably tame, since its separable algebraic extensions are algebraic extensions. A separably tame field with a nontrivial valuation has a $p$-divisible value group (the remark after Definition 2.6.1). Theorem 2.6.6, part 1, is Kuhlmann's theorem [Kuh19, Theorem 1.2]: an immediate function field of transcendence degree $1$ over a tame field is henselian rational (Definition 2.6.2).
+The last remark tests a route to T5-HR for $L_s$ that avoids (LD): Kuhlmann's theorem on henselian rationality. We recall it from Section 2.6. A tame field and a separably tame field are those of Definition 2.6.1. A tame field is separably tame, since its separable algebraic extensions are algebraic extensions. A separably tame field with a nontrivial valuation has a $p$-divisible value group (the remark after Definition 2.6.1). Theorem 2.6.6, part 1, is Kuhlmann's theorem [ER2, Theorem 1.2]: an immediate function field of transcendence degree $1$ over a tame field is henselian rational (Definition 2.6.2).
 
 Let $L$ be as in Definition 9.1.5, and let $L_s$ be as in Lemma 9.6.6. By Lemma 9.6.6, part 1, $L_s$ is a finite separable extension of $N_2$, so $L_s = N_2(\alpha)$ for a primitive element $\alpha$. Put $M = k(x, t_1, t_2, \alpha)$. Then $L_s = h(M)$, because $h(M)$ is henselian and contains $N_2$ and $\alpha$. The field $M$ has the transcendence degree $2$ over $K_0$. For $u \in L_s$ we put $E_u = h(k(x, u))$ inside $L_s$, and $\mathrm{Gen}_x(L_s)$ is the set of the $u \in L_s$ with $L_s = h(k(x, u, V))$ for some $V \in L_s$.
 
@@ -265,7 +265,7 @@ Let $L$ be as in Definition 9.1.5, and let $L_s$ be as in Lemma 9.6.6. By Lemma 
 2. (K1) Let $u \in M$ be transcendental over $K_0$. Let $E_u^{ac}$ be an algebraic closure of $E_u$ in $\tilde\Omega$, with the unique extension of $\nu$, and put $F' = E_u^{ac}(t_1, t_2, \alpha)$. Then there is $T \in F'$ with $F' \subseteq h(E_u^{ac}(T))$. In particular $L_s \subseteq h(E_u^{ac}(T))$.
 3. (K2) Item 2 holds for $u = t_1^p$. But $t_1^p \notin \mathrm{Gen}_x(L_s)$: there is no $V \in L_s$ with $L_s = h(k(x, t_1^p, V))$.
 
-Status: a remark of this project from the p14 research notes, checked by the referee report on them. Not in Lean. Items 1 and 3 are proved here. Item 2 rests on Kuhlmann's Theorem 1.2 [Kuh19], which is Theorem 2.6.6, part 1, a cited result that the handbook does not prove. We use the repairs of the report: item 1 uses that $\Gamma$ is free of finite rank, which is part of the setting, and item 2 gives $T$ in $F'$.
+Status: a remark of this project from the p14 research notes, checked by the referee report on them. Not in Lean. Items 1 and 3 are proved here. Item 2 rests on Kuhlmann's Theorem 1.2 [ER2], which is Theorem 2.6.6, part 1, a cited result that the handbook does not prove. We use the repairs of the report: item 1 uses that $\Gamma$ is free of finite rank, which is part of the setting, and item 2 gives $T$ in $F'$.
 
 *Proof.* (1) By Lemma 9.6.6, $L_s \subseteq L$, and $L/N_2$ is immediate by Definition 9.1.5. By (Imm), $N_2/K_0$ is immediate. So every $E$ with $K_0 \subseteq E \subseteq L_s$ has the value group $\Gamma$. The group $\Gamma$ is free of finite rank $m \ge 1$, so it is not $p$-divisible. A tame or separably tame field with a nontrivial valuation has a $p$-divisible value group. So $E$ is neither.
 
@@ -333,4 +333,4 @@ The section has three ideas. The first is a better case split in the gap lemma: 
 - [Kap42] I. Kaplansky, Maximal fields with valuations, Duke Math. J. 9 (1942), 303-321. Used: pseudo Cauchy sequences and the Hahn embedding over a monomial base, through Proposition 4.5.12 in the normalization of Theorem 9.54.1.
 - [KV] F.-V. Kuhlmann and I. Vlahu, The relative approximation degree in valued function fields, Math. Z. 276 (2014), arXiv 1304.0200. Used: approximation types and t-elements, through Lemma 9.26.10, Lemma 9.28.39 and Lemma 9.32.2.
 - [Kuh-book] F.-V. Kuhlmann, Valuation Theory, book in preparation. Used: Artin-Schreier defect extensions and the kinds of Artin-Schreier classes over a henselian base, through Lemma 9.28.1, in Theorem 9.54.1 and Proposition 9.54.8.
-- [Kuh19] F.-V. Kuhlmann, Elimination of ramification II: henselian rationality, Israel J. Math. 234 (2019), 927-958, arXiv 1701.05508. Used: Theorem 1.2, through Theorem 2.6.6, part 1, in Remark 9.54.10, item 2, as a cited result; and the facts on tame and separably tame fields recalled after Definition 2.6.1, in Remark 9.54.10, item 1.
+- [ER2] F.-V. Kuhlmann, Elimination of ramification II: henselian rationality, Israel J. Math. 234 (2019), 927-958, arXiv 1701.05508. Used: Theorem 1.2, through Theorem 2.6.6, part 1, in Remark 9.54.10, item 2, as a cited result; and the facts on tame and separably tame fields recalled after Definition 2.6.1, in Remark 9.54.10, item 1.

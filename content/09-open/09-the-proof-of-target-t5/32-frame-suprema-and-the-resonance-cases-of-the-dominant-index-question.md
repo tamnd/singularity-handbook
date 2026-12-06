@@ -72,7 +72,7 @@ So in a frame the type condition costs nothing: as soon as one t-coordinate over
 
 1. $D$ is the supremum of $\mu_F$ over the polynomial representatives $F$ of $[g]_L$. If $D$ is attained, it is attained by some $F(W)$ with $F$ a polynomial representative.
 2. If $D > 0$, then $D = \infty$. And $D = \infty$ if and only if $[g]_L$ meets $B$.
-3. Let $[g]_L$ contain a t-coordinate $W'$ of $L$ over $B$ with $\mu' = \operatorname{dist}(W', B) < 0$. Then $D = \mu'$, and $W'$ is a maximizer. If moreover $\mu' \in \Gamma \setminus p\Gamma$, then every maximizer is a t-coordinate of $L$ over $B$, and every polynomial maximizer $F$ has $M(F) = \{1\}$.
+3. Let $[g]_L$ contain a t-coordinate $W'$ of $L$ over $B$ with $\mu' = \operatorname{dist}(W', B) < 0$. Then $D = \mu'$, and $W'$ is a maximizer. If also $\mu' \in \Gamma \setminus p\Gamma$, then every maximizer is a t-coordinate of $L$ over $B$, and every polynomial maximizer $F$ has $M(F) = \{1\}$.
 4. Let $[g]_L$ be a defect class of $L$. Assume that $D < 0$, that $D$ is attained, and the tie hypothesis (P) in this frame: each polynomial maximizer $F$ with $J(F) > 1$ has $\beta_{J(F)}(F) \in p\Gamma$. Then $[g]_L$ contains $F(W)$ with $M(F) = \{1\}$, and $F(W)$ is a t-coordinate of $L$ over $B$.
 5. Let $[g]_L$ be a defect class of $L$, let $\lambda \in \Gamma$, and let $D < 0$. If $D \in p\Gamma$, then $[g]_L$ contains a t-coordinate of $L$ over $B$ if and only if $D$ is attained. If $D \notin p\Gamma$, then $[g]_L$ contains a t-coordinate if and only if $D$ is attained and some (equivalently, every) polynomial maximizer has $M(F) = \{1\}$.
 
@@ -147,7 +147,7 @@ So (Res-r) is the second level form, in the exchanged frame, of the tie theorem 
 
 In all three cases, if $t_2$ is also a t-element over $N_1$, then $[g]_{N_2}$ and $[Y]_{N_2}$ have the same data in the frame $(N_1, N_2, t_2)$: $\operatorname{dist}(A + e, N_1) = \operatorname{dist}(e, N_1)$ for each $e \in N_2$, and $F \mapsto A + F$ is a bijection from the polynomial representatives of $[Y]_{N_2}$ in $N_1[X]$ onto those of $[g]_{N_2}$ that keeps all weights. So $[g]_{N_2}$ meets $N_1$ if and only if $[Y]_{N_2}$ does, and $[g]_{N_2}$ contains a t-coordinate of $N_2$ over $N_1$ if and only if $[Y]_{N_2}$ does.
 
-Moreover:
+Also:
 
 - in (Res-d), $s_Y = \mu_A$, so $D_Y \ge \mu_A$, and (Res-d) is never in case (i);
 - in (iii) with $D_g = \mu_A < 0$, $\lambda_1 \in \Gamma$ and $\mu_A \in p\Gamma$, (Alt3) holds with the partner $t_2$, and Proposition 9.28.44 applies;

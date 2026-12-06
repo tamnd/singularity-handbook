@@ -91,7 +91,7 @@ The theorem sharpens Theorem 11.31.12, part 2. In that theorem the hypothesis T5
 
 At $F_{ex}$ both conclusions hold for the value basis $x$ of Setting 9.71.6 without assuming M (Proposition 9.84.9), so the theorem gives no obstruction there.
 
-**Corollary 9.77.3 (M fails off kind (K1)).** Let $(F, x)$ be in Setting G, and let it not be of kind (K1). Then M($F$) fails. In particular M fails on each pair of $(\mathrm O)_G$ of kind (K2), (K3), (K4a) or (K4b). Moreover:
+**Corollary 9.77.3 (M fails off kind (K1)).** Let $(F, x)$ be in Setting G, and let it not be of kind (K1). Then M($F$) fails. In particular M fails on each pair of $(\mathrm O)_G$ of kind (K2), (K3), (K4a) or (K4b). Also:
 
 1. Let $(F, x)$ have kind (K2), with a normal form $(s, \eta)$. Then M($F$) fails and M($F(\eta)$) holds. So Question 3.59.15 has the answer no for $F \subseteq F(\eta)$, and Question 9.74.6 has the answer no for $(F, x)$. So Question 9.74.6 has the answer no at each instance. An instance exists if and only if kind (K2) is not empty, and that is Question 9.77.12, which is open.
 2. Let $(F, x)$ have kind (K3), and let $t'$ be a henselian presentation of $F^h$ with M. Then Question 3.59.15 has the answer no for $F \subseteq F(t'_1, t'_2)$. So both sides of the equivalence of Theorem 9.74.8, part 5, are false.
@@ -233,7 +233,7 @@ This statement is not in Lean.
 
 **Proposition 9.77.9 ((EX-G), (EX-O), (CT$_h$), and (N1) with (CT$_{bi}$), on kind (K2)).**
 
-1. (EX-G) implies (K2-EMPTY). (EX-G) at the pairs of $(\mathrm O)_G$ of kind (K1) is equivalent to (EX-O). If (K3) $=$ (K4) $= \emptyset$, then (EX-G) is equivalent to (EX-O) together with (K2-EMPTY). If moreover (TERM)$_{(\mathrm O),\tau=1}$ holds, then this is equivalent to $(\mathrm O)_G = \emptyset$.
+1. (EX-G) implies (K2-EMPTY). (EX-G) at the pairs of $(\mathrm O)_G$ of kind (K1) is equivalent to (EX-O). If (K3) $=$ (K4) $= \emptyset$, then (EX-G) is equivalent to (EX-O) together with (K2-EMPTY). If also (TERM)$_{(\mathrm O),\tau=1}$ holds, then this is equivalent to $(\mathrm O)_G = \emptyset$.
 2. Let $(F, x)$ have kind (K2), with a normal form $(s, \eta)$, and let $K = K_0(a, b)$ be a hidden field of (O) of the pair (Definition 9.77.1, part 3). Then:
    - (i) $a$ and $b$ do not both lie in $F$;
    - (ii) (EX-O) fails at $K$;

@@ -196,7 +196,7 @@ We now try to move a state of the base to a state of the top. The tool is the Ta
 2. $g(z) = \sum_{0 \le j < p}g^{[j]}(c)\,\mu^jt^j$ for each $g \in Z$;
 3. for each $g \in Z$: $g(c) \ne 0$, $\nu(g(c)) = \nu(g(z))$, and $\nu(g^{[j]}(c)\mu^j) \ge \nu(g(c))$ for each $j$.
 
-Moreover $G = E(t) = E[t]$, the element $a_t = t^p = (z^p - c^p)/\mu^p$ is a nonzero element of $E$ with $\nu(a_t) = p\nu(t) > 0$, and $T^p - a_t$ is the minimal polynomial of $t$ over $E$. We call $(\mu, c)$ a *Taylor center* for $Z$.
+Also, $G = E(t) = E[t]$, the element $a_t = t^p = (z^p - c^p)/\mu^p$ is a nonzero element of $E$ with $\nu(a_t) = p\nu(t) > 0$, and $T^p - a_t$ is the minimal polynomial of $t$ over $E$. We call $(\mu, c)$ a *Taylor center* for $Z$.
 
 Status: a result of this project from the q34516 research notes, checked by the referee report on them. Not in Lean.
 

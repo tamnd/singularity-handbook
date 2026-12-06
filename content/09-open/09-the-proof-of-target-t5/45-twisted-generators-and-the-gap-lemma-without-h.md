@@ -46,7 +46,7 @@ so the second point of intersection has $X^{p - 1} = (S + a_1)/(S^p - u)$. For $
 
 1. $W^{p - 1}(s^p - u) = s + a_1$, and $s^p \ne u$. So $W^{p - 1} = (s + a_1)/(s^p - u)$ lies in $E(s)$.
 2. $L' = E(s)^h$.
-3. If $E = E_z$ for some $z \in N$, then $L' = h(k(x, z, s))$. If moreover $x_1, \dots, x_m, z$ are algebraically independent over $k$ and $W$ is transcendental over $E_z$, then $x_1, \dots, x_m, z, s$ are algebraically independent over $k$.
+3. If $E = E_z$ for some $z \in N$, then $L' = h(k(x, z, s))$. If also $x_1, \dots, x_m, z$ are algebraically independent over $k$ and $W$ is transcendental over $E_z$, then $x_1, \dots, x_m, z, s$ are algebraically independent over $k$.
 4. If $p = 2$, then $W = (s + a_1)/(s^2 - u)$ and $\theta' = sW$, so $E(W, \theta') = E(s)$.
 
 Status: a result of this project from the research notes p13, checked by the referee report on them.

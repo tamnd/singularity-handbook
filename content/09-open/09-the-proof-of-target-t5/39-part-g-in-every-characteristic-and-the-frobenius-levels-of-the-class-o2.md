@@ -281,7 +281,7 @@ With $D$ in place of $D'$ we put $\delta^{ac}_2 = \operatorname{dist}(Y, K_0(z)^
 3. If $l$ is a transcendental level, then so is every $l' \ge l$. So the transcendental levels are either none or a final segment of $\mathbb{N}$.
 4. Each of the following implies $A(B) = h(B)$, without [Ax70]: some level is transcendental; $\delta^*_1 = \delta^{ac}_1$. Conversely, $A(B) = h(B)$ implies $\delta^*_1 = \delta^{ac}_1$; this converse rests on [Ax70], through Theorem 9.17.12, part 3.
 5. $\delta^*_1 = \sup_{c \in K^*_B}\operatorname{dist}(z - c, B)$.
-6. Let $c \in B^{ac}$. Then $\operatorname{dist}(z - c, B) \le \delta^{ac}_1$, with equality if and only if $z - c$ has transcendental type over $B$. If some $c \in K^*_B$ has $z - c$ of transcendental type over $B$, then $A(B) = h(B)$, without [Ax70]. If moreover $z$ has algebraic type over $B$, then this $c$ does not lie in $F^h$.
+6. Let $c \in B^{ac}$. Then $\operatorname{dist}(z - c, B) \le \delta^{ac}_1$, with equality if and only if $z - c$ has transcendental type over $B$. If some $c \in K^*_B$ has $z - c$ of transcendental type over $B$, then $A(B) = h(B)$, without [Ax70]. If also $z$ has algebraic type over $B$, then this $c$ does not lie in $F^h$.
 
 Status: a result of this project from the round 29 research notes, checked by the referee report on them. Only the converse in part 4 uses [Ax70], through Theorem 9.17.12, part 3. The proof in this section has not had an outside reading.
 
@@ -307,7 +307,7 @@ The equality. The distance is finite, so $z - c$ is not dense over $B$. There ar
 
 So equality holds exactly in the second case.
 
-The consequences. Let $c \in K^*_B$ with $z - c$ of transcendental type over $B$. By the equality and part 5, $\delta^{ac}_1 = \operatorname{dist}(z - c, B) \le \delta^*_1 \le \delta^{ac}_1$. So $\delta^*_1 = \delta^{ac}_1$, and part 4 gives $A(B) = h(B)$ by the elementary direction. Now let $z$ moreover have algebraic type over $B$, and suppose $c \in F^h$. Then $c \in B^{ac} \cap F^h = A(B) = h(B)$. For $b \in B$ we have $c + b \in h(B)$, so $\operatorname{dist}(z, h(B)) \ge \operatorname{dist}(z - c, B) = \delta^{ac}_1$. By Lemma 3.57.1, $h(B)$ lies in the completion of $B$, so $\operatorname{dist}(z, B) = \operatorname{dist}(z, h(B))$. This gives
+The consequences. Let $c \in K^*_B$ with $z - c$ of transcendental type over $B$. By the equality and part 5, $\delta^{ac}_1 = \operatorname{dist}(z - c, B) \le \delta^*_1 \le \delta^{ac}_1$. So $\delta^*_1 = \delta^{ac}_1$, and part 4 gives $A(B) = h(B)$ by the elementary direction. Now let $z$ also have algebraic type over $B$, and suppose $c \in F^h$. Then $c \in B^{ac} \cap F^h = A(B) = h(B)$. For $b \in B$ we have $c + b \in h(B)$, so $\operatorname{dist}(z, h(B)) \ge \operatorname{dist}(z - c, B) = \delta^{ac}_1$. By Lemma 3.57.1, $h(B)$ lies in the completion of $B$, so $\operatorname{dist}(z, B) = \operatorname{dist}(z, h(B))$. This gives
 $$\delta^{ac}_1 \le \operatorname{dist}(z, B) \le \operatorname{dist}(z, B^{ac}) = \delta^{ac}_1.$$
 So $\operatorname{dist}(z, B) = \operatorname{dist}(z, B^{ac}) = \delta^{ac}_1$, and by Lemma 9.17.8, part 1, this supremum is not attained in $B^{ac}$. Lemma 9.6.1, part 2, then makes the type of $z$ over $B$ transcendental, against the hypothesis. $\square$
 
@@ -321,7 +321,7 @@ This statement is not in Lean.
 
 **Lemma 9.39.14 (the levels keep (G2)).** Let $(Y, z)$ be a generalized Hahn datum with $\tau(F^\sharp) = 2$, and let $l \ge 0$.
 
-1. $(Y, z^{p^l})$ is a generalized Hahn datum with the sharp field $F_l$. Moreover $F_l^h \subseteq F^h$ and $\tau(F_l) = 2$.
+1. $(Y, z^{p^l})$ is a generalized Hahn datum with the sharp field $F_l$. Also, $F_l^h \subseteq F^h$ and $\tau(F_l) = 2$.
 2. If $F^\sharp$ has (G2), then $F_l$ has (G2), with $A$ and $N$ computed inside $F_l^h$.
 
 Status: a result of this project from the round 29 research notes, checked by the referee report on them.

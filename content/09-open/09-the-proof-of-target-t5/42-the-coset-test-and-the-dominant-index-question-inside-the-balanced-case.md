@@ -126,7 +126,7 @@ Now we read Theorem 9.42.4 at the level of a step.
 **Proposition 9.42.6 ((A4) with $\chi = 0$ in a step).** Assume (Ind). Let $\wp(\theta) = g$ be a defect step over $N_2$ with a polynomial representative $F(t_1)$, $F \in B_2[X]$, such that $F$ is in the region (A4) of Theorem 9.38.18 in the frame $\mathcal{F}_1$, with $\delta_1$ attained and $\chi_1 = 0$.
 
 1. If $D_{B_2}(g) = \infty$, then (Alt3) holds with the partner $t_1$.
-2. If $D_{B_2}(g) = 0$, then (Alt3) fails with the partner $t_2$, and $D_{N_1}(g) = s_g$. If moreover $s_g < 0$, then (Alt3) holds with the partner $t_1$.
+2. If $D_{B_2}(g) = 0$, then (Alt3) fails with the partner $t_2$, and $D_{N_1}(g) = s_g$. If also $s_g < 0$, then (Alt3) holds with the partner $t_1$.
 3. So the cell matters only when $s_g = D_{N_1}(g) = D_{B_2}(g) = 0$. There the partner $t_2$ is impossible. The partner $t_1$ needs a t-coordinate of $N_2$ over $N_1$ of the distance $0$ in the class, and hence $\lambda_2 \in \Gamma$.
 
 The same holds with $t_1$ and $t_2$ exchanged.
@@ -410,7 +410,7 @@ Region (c) of Theorem 9.36.13 inside (Bal) is open. That region gives $F_b$ with
 
 The boundary $\rho = \chi$ of the region (b) gives one more necessary condition.
 
-**Remark 9.42.20 (the boundary $\rho = \chi$ in the balanced case).** Let $(B, N_2, W)$ be a standard frame of a balanced step, let $F$ be a polynomial representative on the boundary $\rho = \chi$ of the region (b) of Theorem 9.36.13, and let $z$ be the partner with $B_z = B$. By Proposition 9.40.18, part 2, $s_g = D_B \ge \chi$. If (Alt3) holds with the partner $z$, then $D_B$ is attained and $s_g - \lambda \in \Gamma$ (Corollary 9.42.2). If moreover $s_g = \chi$, then
+**Remark 9.42.20 (the boundary $\rho = \chi$ in the balanced case).** Let $(B, N_2, W)$ be a standard frame of a balanced step, let $F$ be a polynomial representative on the boundary $\rho = \chi$ of the region (b) of Theorem 9.36.13, and let $z$ be the partner with $B_z = B$. By Proposition 9.40.18, part 2, $s_g = D_B \ge \chi$. If (Alt3) holds with the partner $z$, then $D_B$ is attained and $s_g - \lambda \in \Gamma$ (Corollary 9.42.2). If also $s_g = \chi$, then
 $$\chi - \lambda = p\delta + (p - 1)\lambda \in \Gamma.$$
 When $p\delta \in \Gamma$, this needs $(p - 1)\lambda \in \Gamma$.
 

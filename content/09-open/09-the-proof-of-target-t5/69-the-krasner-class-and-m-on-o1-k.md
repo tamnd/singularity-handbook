@@ -239,7 +239,7 @@ So $P^{(0)} = F$, $P^{(1)}$ is the field $P_1$ of Proposition 9.62.11, and $P^{(
 2. $P^{(j+1)}$ is dense in $P^{(j)}$, and so in $F$. We have $P^{(j)} = P^{(j+1)}(t_1^{p^j})$, with $(t_1^{p^j})^p \in P^{(j+1)}$ and $t_1^{p^j} \notin P^{(j+1)}$. Also $\hat P^{(j)} = \hat F$.
 3. $\tau(P^{(j)}) = 1$, and the data of $P^{(j)}$ are bi-closed if and only if the data of $F$ are bi-closed.
 4. $P^{(j)}$ lies in (O) if and only if it lies in (O1-K), for the data of part 1.
-5. If $P^{(j)}$ is not in (O), then M($P^{(j)}$) holds. If moreover Question 3.45.16 has a positive answer for the $j$ pairs $(P^{(i)}, t_1^{p^{i-1}})$ with $1 \le i \le j$, then M($F$) holds.
+5. If $P^{(j)}$ is not in (O), then M($P^{(j)}$) holds. If also Question 3.45.16 has a positive answer for the $j$ pairs $(P^{(i)}, t_1^{p^{i-1}})$ with $1 \le i \le j$, then M($F$) holds.
 
 Status: a result of this project from the o1k research notes, checked by the referee report on them, with its repair R6 in the proof of part 2. Proposition 9.72.13 proves parts 1 (data of T5-R), 2 and 5 for the fields of (O) with $\partial_1$ not continuous. The new content here is the whole class $\mathcal K_i$, the Krasner approximability of $t_1^{p^j}$, so that each rung stays in $\mathcal K_i$, and part 4.
 

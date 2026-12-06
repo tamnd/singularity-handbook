@@ -208,7 +208,7 @@ Over a framed field the gap lemma holds by tier (c). It gives a partner at every
 
 1. If $s_g < D_{B_1}(g)$, there is $\theta'$ with $\theta' - \theta \in L_i$ such that $L_{i + 1} = h(k(y, \theta', s_2))$, $(\theta', s_2)$ is independent over $K'$, $L_{i + 1}/K'$ is immediate, and $\operatorname{dist}(\theta', B_2) = \operatorname{dist}(\theta', K') = s_g/p$. So $L_{i + 1}$ is framed by $(\theta', s_2)$.
 2. If $s_g < D_{B_2}(g)$, there is $\theta''$ with $\theta'' - \theta \in L_i$ such that $L_{i + 1}$ is framed by $(s_1, \theta'')$, and $\operatorname{dist}(\theta'', K') = s_g/p$.
-3. In part 1, let $A$ and the normalization $(c, f_1)$ be as in the proof, and let $\mu_A$ be its number. Then $\mu_A = s_A = s_g$. Moreover $D_{B_2}(g) = s_g$ if $s_g < 0$, and $D_{B_2}(g) \in \{0, \infty\}$ if $s_g = 0$.
+3. In part 1, let $A$ and the normalization $(c, f_1)$ be as in the proof, and let $\mu_A$ be its number. Then $\mu_A = s_A = s_g$. Also, $D_{B_2}(g) = s_g$ if $s_g < 0$, and $D_{B_2}(g) \in \{0, \infty\}$ if $s_g = 0$.
 4. If the step is not balanced for $(s_1, s_2)$, then $L_{i + 1}$ is framed, by a pair that contains $s_1$ or $s_2$.
 
 Status: a result of this project from the research notes li, checked by the referee report on them. We use the remark of the report: Step D cites only Proposition 9.32.3, part 3.
@@ -239,7 +239,7 @@ The proof of part 3 does not use the field $L_i$ beyond the frame $\mathcal{F}_1
 
 **Remark 9.49.10 (the gap lemma at $s_g = 0$, and Question 9.28.43).**
 
-1. Assume (Ind), and let $\wp(\theta) = g$ be a defect step over $N_2$ with $s_g < D_{N_1}(g)$, as in Theorem 9.40.3, part 2. Let $A$ be the element of the proof, and let $(c_0, f_1)$ be any normalization of $[A]_{N_1}$. Then $\mu_A = s_A = s_g$, also when $s_g = 0$. Moreover $D_{B_2}(g) = s_g$ if $s_g < 0$, and $D_{B_2}(g) \in \{0, \infty\}$ if $s_g = 0$. Theorem 9.40.3, part 4, states this only for $s_g < 0$. This is an addition to Theorem 9.40.3, part 4, not a correction.
+1. Assume (Ind), and let $\wp(\theta) = g$ be a defect step over $N_2$ with $s_g < D_{N_1}(g)$, as in Theorem 9.40.3, part 2. Let $A$ be the element of the proof, and let $(c_0, f_1)$ be any normalization of $[A]_{N_1}$. Then $\mu_A = s_A = s_g$, also when $s_g = 0$. Also, $D_{B_2}(g) = s_g$ if $s_g < 0$, and $D_{B_2}(g) \in \{0, \infty\}$ if $s_g = 0$. Theorem 9.40.3, part 4, states this only for $s_g < 0$. This is an addition to Theorem 9.40.3, part 4, not a correction.
 2. So the second question of Question 9.28.43 has a positive answer for the classes $[A]_{N_1}$ that the gap lemma produces: $\mu_A = s_A$ for every normalization. The same holds over each framed field $L_i$, for the classes $[A]_{B_1}$ of Theorem 9.49.9.
 
 Status: a remark of this project from the research notes li, checked by the referee report on them. The report proposed part 2.
@@ -263,7 +263,7 @@ Then:
 
 1. $L_{i + 1}$ is framed by a pair that consists of one member of $P$ and one new element $\theta'$, where $\theta' - \theta \in L_i$ for an Artin-Schreier generator $\theta$ of the step.
 
-Let $i + 1 = n$, and let $(u, v)$ be the pair of part 1. Then moreover:
+Let $i + 1 = n$, and let $(u, v)$ be the pair of part 1. Then also:
 
 2. (D) and (t) of Remark 9.43.19 hold for $(s_1, s_2) = (u, v)$ and for $(s_1, s_2) = (v, u)$.
 3. If (G) holds for $s_1 = u$, or for $s_1 = v$, then (LD) holds, and T5-HR holds for $L_s$. If $L$ is separable over $N_2$, then $L = L_s$, and T5-HR holds for $L$.

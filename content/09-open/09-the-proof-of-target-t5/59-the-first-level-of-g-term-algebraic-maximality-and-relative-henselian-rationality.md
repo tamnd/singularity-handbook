@@ -90,7 +90,7 @@ Now Theorem 9.44.2 applies to the henselian field $L = N''$ and to $\eta$: we ha
 
 The extension $N''(\theta)/N'$ is immediate, as a tower of two immediate extensions. Its separable degree is $[N''(\theta) : N'']_s[N'' : N']_s = p \cdot 1 = p$. So the separable closure of $N'$ in $N''(\theta)$ is an immediate separable extension of $N'$ of degree $p$. This contradicts the hypothesis on $N'$. So $\operatorname{dist}(a, N') = \infty$. $\square$
 
-**Lemma 9.59.3 (Kaplansky's argument).** Let $N \subseteq \tilde\Omega$ be an algebraically maximal field, and let $s \in \tilde\Omega$ be transcendental over $N$ with $N(s)/N$ immediate. Then $s$ is good over $N$. If moreover $\operatorname{dist}(s, N) < \infty$, then $s$ is a t-element over $N$.
+**Lemma 9.59.3 (Kaplansky's argument).** Let $N \subseteq \tilde\Omega$ be an algebraically maximal field, and let $s \in \tilde\Omega$ be transcendental over $N$ with $N(s)/N$ immediate. Then $s$ is good over $N$. If also $\operatorname{dist}(s, N) < \infty$, then $s$ is a t-element over $N$.
 
 Status: known in substance [Kap42, Theorem 3]. This is the argument of the proof of Proposition 9.48.8, part (a), stated for any algebraically maximal field.
 
@@ -362,7 +362,7 @@ The conclusion. Suppose that $B_1(y)(\vartheta)/B_1(y)$ is immediate. It has deg
 **Proposition 9.59.20 (steps of degree $p$ form keep the first level).** Let $L \subseteq \tilde\Omega$ be a henselian field that is immediate over $K_0$. Let $z \in L$, and let $(E_z, L, W)$ be a frame. Let $\wp(\theta) = g$ be a defect step over $L$. Assume that $[g]_L$ has a representative $a_0 + a_1W + uW^p$ of degree $p$ form with $a_0, a_1, u \in E_z$, and that this representative has an $E_z$-point $(b, c)$ in the sense of Lemma 9.45.2, for instance $(0, 0)$ when $a_0 = 0$. Replace $W$ by $W - b$ as in Lemma 9.45.2, part 1.
 
 1. Assume that $E_z$ has no proper immediate purely inseparable extension of degree $p$, for instance that $E_z$ is p.i.-maximal. Then $z$ is a partner of the step.
-2. Assume that $E_z$ is algebraically maximal. Then the class $[g]_L$ does not meet $E_z$, and it contains a t-coordinate $V$ of $L$ over $E_z$. Let $\theta'$ satisfy $\theta' - \theta \in L$ and $\wp(\theta') = V$. Then $L(\theta) = h(k(x, z, \theta')) = E_z(\theta')^h$, the element $\theta'$ is a t-element over $E_z$ with $\operatorname{dist}(\theta', E_z) \le 0$, and $(E_z, L(\theta), \theta')$ is a frame with the same first level. Moreover $\operatorname{dist}(V, E_z) = p\operatorname{dist}(\theta', E_z)$.
+2. Assume that $E_z$ is algebraically maximal. Then the class $[g]_L$ does not meet $E_z$, and it contains a t-coordinate $V$ of $L$ over $E_z$. Let $\theta'$ satisfy $\theta' - \theta \in L$ and $\wp(\theta') = V$. Then $L(\theta) = h(k(x, z, \theta')) = E_z(\theta')^h$, the element $\theta'$ is a t-element over $E_z$ with $\operatorname{dist}(\theta', E_z) \le 0$, and $(E_z, L(\theta), \theta')$ is a frame with the same first level. Also, $\operatorname{dist}(V, E_z) = p\operatorname{dist}(\theta', E_z)$.
 3. Parts 1 and 2 hold with $x$ replaced by $y$, $K_0$ by $k(y)$ and $\Gamma$ by $\Gamma'$: for $L$ henselian and immediate over $k(y)$, $E_z = h(k(y, z))$, and frames over $k(y)$.
 
 Status: a result of this project from the G-TERM research notes, checked by the referee report on them, with the repairs R2, R3 and R10 of the report. It is relative to Proposition 9.45.5, read for a henselian field $L$ that is immediate over $K_0$, as explained in the proof. The claim of part 2 that the class contains a t-coordinate needs the algebraic maximality of $E_z$.
@@ -402,7 +402,7 @@ We now put the pieces together. The tame reduction of Section 9.6 turns $N_2$, o
 
 1. (Tame reduction.) There is $n_0 \ge 1$ prime to $p$ such that $N_2(y)$ is the top of a tower
 $$N''(y) = L_0 \subseteq L_1 \subseteq \dots \subseteq L_n = N_2(y)$$
-of defect steps $L_{i + 1} = L_i(\theta_i)$ with $\wp(\theta_i) = g_i \in L_i$. All the $L_i$ have the value group $\Gamma'$ and the residue field $k$. Moreover $N''(y) = h(k(y, s_1, t))$, $E_{s_1}(y) = h(k(y, s_1))$, and $t$ is a t-element over $E_{s_1}(y)$.
+of defect steps $L_{i + 1} = L_i(\theta_i)$ with $\wp(\theta_i) = g_i \in L_i$. All the $L_i$ have the value group $\Gamma'$ and the residue field $k$. Also, $N''(y) = h(k(y, s_1, t))$, $E_{s_1}(y) = h(k(y, s_1))$, and $t$ is a t-element over $E_{s_1}(y)$.
 2. Fix such a tower, and put $B = E_{s_1}(y)$. Assume the following.
    - (AM-tame) $B$ is separable-algebraically maximal. This always holds under (i) (Theorem 9.70.3), and it is trivial if $n_0 = 1$.
    - (DEG-p) For each $i$, if $L_i$ has a t-coordinate over $B$, then for some t-coordinate $W$ of $L_i$ over $B$ the class $[g_i]_{L_i}$ has a representative $a_0 + a_1W + uW^p$ with $a_0, a_1, u \in B$ and a $B$-point.
@@ -428,7 +428,7 @@ On the fields with $\tau(F) = 1$, Theorem 9.59.22 is a sufficient condition for 
 1. Condition (ii) fails for $s_1$.
 2. For each tower as in Theorem 9.59.22, part 1, (DEG-p) fails.
 3. HR$_{\mathrm{sep}}(N')$ fails.
-4. Assume that every field of T5-R in cell 4 with $\tau(F) = 2$ has an element $s_1$ with (i) and $N_2/E_{s_1}$ separable. Assume moreover that Question 9.59.26 has a positive answer. Then (TERM) holds for all data of T5-R in cell 4 with $\tau(F) = 2$, and (O2) is empty.
+4. Assume that every field of T5-R in cell 4 with $\tau(F) = 2$ has an element $s_1$ with (i) and $N_2/E_{s_1}$ separable. Assume also that Question 9.59.26 has a positive answer. Then (TERM) holds for all data of T5-R in cell 4 with $\tau(F) = 2$, and (O2) is empty.
 
 Status: a result of this project from the referee report on the G-TERM research notes, which asks for it in its repair R8.
 

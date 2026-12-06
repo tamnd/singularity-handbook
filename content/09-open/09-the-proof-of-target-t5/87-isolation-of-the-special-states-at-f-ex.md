@@ -403,7 +403,7 @@ So isolation of a fine special state is a statement about the residue along the 
 **Corollary 9.87.19 (Taylor conditions).**
 
 1. (Taylor condition.) Suppose that $\mathfrak{m}_{R_V}$ has generators $y_1, \dots, y_m$ with $y_j = Y_j(b_n)$, $Y_j \in U[X]$, and $Y_j^{[i]}(b_n)\pi^i \in R_V$ for all $i \ge 1$. Then $T$ is isolated.
-2. (Strong Taylor condition.) Suppose moreover that $D_V \subseteq \{y_1, \dots, y_m\}$, and that for each $d \in D_V$, with $d = Y_d(b_n)$, the quotients $Y_d^{[i]}(b_n)\pi^i/d$ lie in $R_V$ for all $i \ge 1$. Then $D_V \subseteq T^\times \cdot F$, and $(T \cap F, \{Y_d(t_1) : d \in D_V\})$ is a state of $F_{ex}$ that solves the problem $(A_0, D_0, \Sigma)$.
+2. (Strong Taylor condition.) Suppose also that $D_V \subseteq \{y_1, \dots, y_m\}$, and that for each $d \in D_V$, with $d = Y_d(b_n)$, the quotients $Y_d^{[i]}(b_n)\pi^i/d$ lie in $R_V$ for all $i \ge 1$. Then $D_V \subseteq T^\times \cdot F$, and $(T \cap F, \{Y_d(t_1) : d \in D_V\})$ is a state of $F_{ex}$ that solves the problem $(A_0, D_0, \Sigma)$.
 
 Status: a result of this project from the iso research notes, checked by the referee report on them, which found it correct. It is a conditional statement: its hypotheses are not known to hold for any fine special state. It rests on Lemma 9.87.15, Theorem 9.87.18 and Proposition 9.86.8, parts 2 and 3.
 

@@ -85,7 +85,7 @@ Part 3. On one ray some generator attains the minimum, so $\dim \tau \ge 2$. By 
 
 Part 4. By Lemma 12.27.3, $\operatorname{Supp} G_\Sigma$ is the union of the $E_\rho$ with $\rho$ G-side, and $E_\rho$ contains $q \in O_\tau$ if and only if $\rho$ is a ray of $\tau$. So $\tau$ has a G-side ray. By part 2 it has no D-side ray, and $M(\tau) \ne \emptyset$. So the only component of $D_\Sigma$ through $q$ is $H_\Sigma$. $\square$
 
-**Lemma 12.27.5 (images of the Stage M centers).** Assume (T0), let $\Sigma$ be reached, and let $\tau \in \Sigma$. Let $x^m$ be a generator of $J$, and let $I(m)$ be the set of the indices $i$ with $m_i > 0$. If each ray of $\tau$ has the entry 0 at each $i \in I(m)$, then $\mu$ is linear on $\tau$. So if $\mu$ is not linear on $\tau$, then for each generator $x^m$ of $J$ some ray of $\tau$ has a positive entry at some $i \in I(m)$. If moreover $x^m = x_i^e$ is a pure power, then the image of $V(\tau)$ in $\mathbb{A}^4$ lies in $\{x_i = 0\}$.
+**Lemma 12.27.5 (images of the Stage M centers).** Assume (T0), let $\Sigma$ be reached, and let $\tau \in \Sigma$. Let $x^m$ be a generator of $J$, and let $I(m)$ be the set of the indices $i$ with $m_i > 0$. If each ray of $\tau$ has the entry 0 at each $i \in I(m)$, then $\mu$ is linear on $\tau$. So if $\mu$ is not linear on $\tau$, then for each generator $x^m$ of $J$ some ray of $\tau$ has a positive entry at some $i \in I(m)$. If also $x^m = x_i^e$ is a pure power, then the image of $V(\tau)$ in $\mathbb{A}^4$ lies in $\{x_i = 0\}$.
 
 Lean: none.
 

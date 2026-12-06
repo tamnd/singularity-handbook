@@ -268,7 +268,7 @@ With one class this is the condition (C) of Theorem 9.39.21.
 **Proposition 9.57.14 (the distances of the $W_\rho$).** Let $\Delta$ be admissible.
 
 1. $K_\Delta[Y]$ is dense in $B_\Delta$. Every accumulation point of the support of $P(Y)$, for $P \in K_\Delta[X]$ of degree $d$, lies in $\bigcup_{1 \le j \le d}(\Delta + j\lambda)$.
-2. Let $\rho \in R$ satisfy (C$_\rho$). Then $\operatorname{dist}(W_\rho, B) = \lambda'_\rho$, and the supremum is not attained. So $W_\rho$ is not in the completion of $B$, and $W_\rho \notin L$. If $\lambda \notin \mathbb{Q}\Gamma$, then (C$_\rho$) holds for every $\rho$, and moreover at every admissible $\Delta$, $\operatorname{dist}(W_\rho, L_\Delta) = \lambda'_\rho$, not attained, and $\lambda'_\rho \notin \Delta$.
+2. Let $\rho \in R$ satisfy (C$_\rho$). Then $\operatorname{dist}(W_\rho, B) = \lambda'_\rho$, and the supremum is not attained. So $W_\rho$ is not in the completion of $B$, and $W_\rho \notin L$. If $\lambda \notin \mathbb{Q}\Gamma$, then (C$_\rho$) holds for every $\rho$, and also at every admissible $\Delta$, $\operatorname{dist}(W_\rho, L_\Delta) = \lambda'_\rho$, not attained, and $\lambda'_\rho \notin \Delta$.
 3. Assume (GEN). Then for every $\rho \in R$, every $\lambda$ and every admissible $\Delta$, $\operatorname{dist}(W_\rho, L_\Delta) = \lambda'_\rho$, not attained.
 4. Let $\rho$ satisfy the conclusion of part 2 or part 3 at $\Delta = \Gamma$. If $W_\rho$ is algebraic over $B$, then $L(W_\rho) \subseteq H$ is a proper immediate algebraic extension of $L$ that is not contained in the completion of $L$. So $L$ is not algebraically maximal, and regime (A) for $B$ is not empty. Equivalently, if $L$ is algebraically maximal, then every such $W_\rho$ is transcendental over $B$.
 

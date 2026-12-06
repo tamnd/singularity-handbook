@@ -77,7 +77,7 @@ Part 3 is the descent at the top of the chain. Its weak point is the hypothesis 
 1. $L/N''$ is finite, separable and immediate.
 2. There is $n_0 \ge 1$ prime to $p$ such that $L(y)$ is the top of a tower
 $$N''(y) = L_0 \subseteq L_1 \subseteq \dots \subseteq L_n = L(y)$$
-of defect steps $L_{i+1} = L_i(\theta_i)$ with $\wp(\theta_i) = g_i \in L_i$. All the $L_i$ have the value group $\Gamma'$ and the residue field $k$. Moreover $L_0 = h(k(y, s_1, t))$, and $t$ is a t-element over $B = N'(y)$.
+of defect steps $L_{i+1} = L_i(\theta_i)$ with $\wp(\theta_i) = g_i \in L_i$. All the $L_i$ have the value group $\Gamma'$ and the residue field $k$. Also, $L_0 = h(k(y, s_1, t))$, and $t$ is a t-element over $B = N'(y)$.
 3. The field $B = N'(y) = h(k(y, s_1))$ is algebraically maximal.
 4. Fix such a tower, and assume (DEG-p) for it, in the form of Theorem 9.59.22, part 2: for each $i$, if $L_i$ has a t-coordinate over $B$, then for some t-coordinate $W$ of $L_i$ over $B$ the class $[g_i]_{L_i}$ has a representative $a_0 + a_1W + uW^p$ with $a_0, a_1, u \in B$ and a $B$-point. By Proposition 9.70.9, part 1, this is the same as: $[g_i]_{L_i}$ contains a t-coordinate of $L_i$ over $B$. Then $L = h(k(x, s_1, s))$ for some $s \in L$. So the conclusion of (SEP) holds for $L$, with $t'_1 = s_1$, and T5-HR holds for $L$.
 
@@ -142,7 +142,7 @@ This statement is not in Lean.
 - (a) $Y$ is a Hahn base whose exponents satisfy (H1'), (H2) and the (SEP) of Section 9.33, for example the series E5 of Example 9.33.38 (Corollary 9.41.5, part 3).
 - (b) The coefficients of $Y$ satisfy (GEN), and $|R| \ge 2$ (Corollary 9.57.5, part 1). This case does not need the (SEP) of Section 9.33.
 
-Assume moreover that $(x, Y, z)$ are data of T5-R, that is, $\operatorname{dist}(z, K_0(Y)) < \infty$. By Theorem 9.37.5, part 4, this holds when $\tau(F^\sharp) = 2$. Then:
+Assume also that $(x, Y, z)$ are data of T5-R, that is, $\operatorname{dist}(z, K_0(Y)) < \infty$. By Theorem 9.37.5, part 4, this holds when $\tau(F^\sharp) = 2$. Then:
 
 1. For the sharp data, $\lambda_1 = \operatorname{dist}(Y, K_0) = \lambda \le 0$ (Theorem 9.37.5, part 4), and $N_1 = h(K_0(Y))$ is algebraically maximal. So Corollary 9.76.4 applies. The sharp data lie in cell 2. For each finite, separable, immediate $L \supseteq N_2$, (DEG-p) on a tower of $L$ gives $L = h(k(x, Y, s))$, and a positive answer to Question 9.59.26 gives (SEP) for $F^\sharp$.
 2. $N_2 = h(F^\sharp) = h(F^\flat)$ (Theorem 9.37.5, part 2). So part 1 is also a statement on the finite, separable, immediate extensions of $(F^\flat)^h$. In cases (a) and (b) the flat field lies in cell 3 (Corollary 9.41.5, part 5, and Corollary 9.57.5, part 2), so (SEP) for $F^\flat$ says nothing. The conclusion for $L$ still holds, because it depends only on $L$.

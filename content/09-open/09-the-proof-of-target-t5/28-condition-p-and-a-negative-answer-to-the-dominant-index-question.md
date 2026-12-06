@@ -457,7 +457,7 @@ This statement is not in Lean.
 - (b) there are $\theta'$ with $\theta' - \theta \in N_2$ and $z \in N_2$ such that $N_2(\theta) = h(k(x, \theta', z))$;
 - (c) (Alt3).
 
-If (b) holds, then $x, \theta', z$ are algebraically independent over $k$, so (b) is T5-HR for $N_2(\theta)$ in a special form. Moreover:
+If (b) holds, then $x, \theta', z$ are algebraically independent over $k$, so (b) is T5-HR for $N_2(\theta)$ in a special form. Also:
 
 1. (Alt2') implies (a).
 2. In Setting H, (Alt1') with $\lambda'_1 < \infty$ implies (a).
@@ -545,7 +545,7 @@ This statement is not in Lean.
 - (D) $\operatorname{dist}(z, h(k(y))) < \infty$;
 - (t) $\theta'$ is a t-element over $B'_1$.
 
-Then there are $u, V \in L$ with $L = h(k(x, u, V))$, so T5-HR holds for $L$. If moreover $w = \wp(\theta')$ is a t-element over $B'_1$ with $\mu = \operatorname{dist}(w, B'_1)$, then (t) holds if and only if $p\operatorname{dist}(\theta', B'_1) = \mu$.
+Then there are $u, V \in L$ with $L = h(k(x, u, V))$, so T5-HR holds for $L$. If also $w = \wp(\theta')$ is a t-element over $B'_1$ with $\mu = \operatorname{dist}(w, B'_1)$, then (t) holds if and only if $p\operatorname{dist}(\theta', B'_1) = \mu$.
 
 Status: a result of this project, from Corollary 9.26.14 and Proposition 9.26.8. A second reader of the project checked the proof and found no error. No outside expert has read it.
 

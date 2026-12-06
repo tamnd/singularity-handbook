@@ -287,7 +287,7 @@ A *repair* of the input is a projective birational morphism $g \colon Y' \to Y$ 
 3. Every input spreads out. The scheme $Y$ is of finite type over $A$, so it is the localization of a projective birational model over a neighbourhood of $s$ [EGA4, 8.8.2 and 8.10.5]. The proof of Theorem 12.32.22 shows that the localization at $s$ of a model of Theorem A is an input.
 4. The local problem is more than principalization, even with (H1). Let $I$ be the ideal of the reduced point $s$. Then $Z = \{s\}$, (H1) says that $f$ is an isomorphism over $X_s^*$, and (H2) holds. So every blowup $\operatorname{Bl}_K X_s$ of an $\mathfrak{m}_s$-primary ideal $K$ is an input, and a repair is a resolution of its singularities by a modification over the closed fibre, on which in addition $\mathfrak{m}_s$ becomes invertible. Without (H1) the inputs would include every model $Y$ that is regular over $X_s^*$, so the problem would only grow.
 
-**Theorem 12.32.22 (Theorem C).** Let $k$ be a field, and assume $\mathrm{RelPrinc}_{4, \rm closed}(k)$. Let $X$ be an integral regular quasi-projective 4-fold over $k$, and let $I \subseteq \mathcal{O}_X$ be a nonzero coherent ideal with invertible locus $U$ and non-invertible locus $Z$. Then there is a projective birational morphism $\sigma \colon W \to X$ with $W$ regular and integral, $\sigma$ an isomorphism over $U$, and $I \mathcal{O}_W$ invertible. Moreover $W \cong \operatorname{Bl}_J X$ with $V(J) \subseteq Z$. In particular, if $k$ is algebraically closed, then K1 (Definition 12.7.10, part 1) holds over $k$.
+**Theorem 12.32.22 (Theorem C).** Let $k$ be a field, and assume $\mathrm{RelPrinc}_{4, \rm closed}(k)$. Let $X$ be an integral regular quasi-projective 4-fold over $k$, and let $I \subseteq \mathcal{O}_X$ be a nonzero coherent ideal with invertible locus $U$ and non-invertible locus $Z$. Then there is a projective birational morphism $\sigma \colon W \to X$ with $W$ regular and integral, $\sigma$ an isomorphism over $U$, and $I \mathcal{O}_W$ invertible. Also, $W \cong \operatorname{Bl}_J X$ with $V(J) \subseteq Z$. In particular, if $k$ is algebraically closed, then K1 (Definition 12.7.10, part 1) holds over $k$.
 
 Lean: none.
 
@@ -370,7 +370,7 @@ The next proposition turns a sequence of Lemma 12.16.68 into an input of Theorem
 2. $Y \to X$ is an isomorphism over $X \setminus Z$, and $Y \times_X (X \setminus B)$ is the output of a finish by Theorem 12.16.14 on $\rho_N^{-1}(X \setminus B)$.
 3. $Y$ is good over $X \setminus B$ for the ideal $J$.
 
-If moreover $\dim B \le 1$, then Theorem 12.32.15 gives a projective birational $W \to Y$, an isomorphism over $X \setminus B$, and a finite set $F \subseteq B$ of closed points such that $W$ is good over $X \setminus F$.
+If also $\dim B \le 1$, then Theorem 12.32.15 gives a projective birational $W \to Y$, an isomorphism over $X \setminus B$, and a finite set $F \subseteq B$ of closed points such that $W$ is good over $X \setminus F$.
 
 Lean: none.
 
@@ -482,7 +482,7 @@ Over the generic points $\eta_i$ of the curves $C_i$ in $B$, nothing controls th
 
 We know no reference for a positive answer. The question asks for an embedded resolution of a surface in a regular 3-fold with an isomorphism clause over the locus where it is already snc. It is close to the embedded resolution with an isomorphism clause in Remark (2) after Theorem 12.16.38. The referee suggested checking whether a variant of [CJS20] with a different initial history, with other old and new components, protects the snc points. We did not check this.
 
-**Proposition 12.32.41 (Theorem $\mathrm{A}^{\log}$ given $\mathrm{SNC}_3^{\rm iso}$).** Assume that Question 12.32.40 has a positive answer. Let $(X, E, D, G)$ be log data over $k$. Then there are a projective birational $\sigma \colon W \to X$ with $W$ integral and a finite set $F \subseteq Z$ of closed points such that $\sigma$ is an isomorphism over $U$, $J \mathcal{O}_W$ is invertible, and $W$ is log good over $X \setminus F$. Moreover, over $X \setminus F$ the ideal $J \mathcal{O}_W$ is $\mathcal{O}_W(-M)$ for an effective divisor $M$ supported in the boundary.
+**Proposition 12.32.41 (Theorem $\mathrm{A}^{\log}$ given $\mathrm{SNC}_3^{\rm iso}$).** Assume that Question 12.32.40 has a positive answer. Let $(X, E, D, G)$ be log data over $k$. Then there are a projective birational $\sigma \colon W \to X$ with $W$ integral and a finite set $F \subseteq Z$ of closed points such that $\sigma$ is an isomorphism over $U$, $J \mathcal{O}_W$ is invertible, and $W$ is log good over $X \setminus F$. Also, over $X \setminus F$ the ideal $J \mathcal{O}_W$ is $\mathcal{O}_W(-M)$ for an effective divisor $M$ supported in the boundary.
 
 Lean: none.
 

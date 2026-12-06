@@ -66,7 +66,7 @@ The first proposition shows what the ladder and the Frobenius map keep.
 
 **Proposition 9.78.2 (invariants).** Let $F$ be a field of the data of T5-R on which $\partial_1$ or $\partial_2$ is not continuous.
 
-1. $\delta(F) \in \{1, 2\}$. Moreover $\delta(F) = 2$ if and only if $t_1, t_2 \in \hat F^p(x)$, if and only if the field $P_{12} = K_0(t_1^p, t_2^p)$ is dense in $F$.
+1. $\delta(F) \in \{1, 2\}$. Also, $\delta(F) = 2$ if and only if $t_1, t_2 \in \hat F^p(x)$, if and only if the field $P_{12} = K_0(t_1^p, t_2^p)$ is dense in $F$.
 2. Let $F$ lie in (O), let $\partial_i$ be not continuous, and let $n \ge 1$. Then the rung $P_{i, n}$ has $\hat P_{i, n} = \hat F$ and $\delta(P_{i, n}) = \delta(F)$, $\operatorname{cl}(t_i^{p^n}) = \operatorname{cl}(t_i)$, and $\tau(P_{i, n}) = 1$ for its data. Its data are bi-closed if and only if the data of $F$ are bi-closed.
 3. The map $\varphi(y) = y^p$ is an isomorphism of fields from $F$ onto $F^p$, with $\nu(\varphi(y)) = p\nu(y)$. The closure of $F^p$ is $\hat F^p$, and $\delta(F^p) = \delta(F)$. Also M($F$) holds if and only if M($F^p$) holds (Proposition 9.72.7, part 1).
 

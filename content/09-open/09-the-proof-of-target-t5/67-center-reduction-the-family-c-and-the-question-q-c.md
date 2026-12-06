@@ -201,7 +201,7 @@ In (S1) and (S2), $\lambda = 0$. The remainder $w = z - b$ depends on the center
 
 1. Let $F^\sharp$ lie in (O2), let $b$ be a center with the remainder $w$, and put $\Lambda^* = \operatorname{dist}(b, K_0)$.
    - (3$'$) Condition (b) fails: $\nu(b - a) \ge \Lambda^*$ for some $a \in K_0(w)^{ac}$.
-   - (4$'$) Let the base be a one-class base, and let $b = \mu\theta$ with $t$, $\theta$ and $\mu$ as in Theorem 9.44.6. Then $\operatorname{dist}(Y, K_0(w)^{ac}) > \lambda$ and $\operatorname{trdeg}(k_w(c_n : n \ge 1)/k_w) < \infty$, with no hypothesis on $\nu(w)$. If moreover $\nu(w) > \nu(\mu)$, then (a) holds.
+   - (4$'$) Let the base be a one-class base, and let $b = \mu\theta$ with $t$, $\theta$ and $\mu$ as in Theorem 9.44.6. Then $\operatorname{dist}(Y, K_0(w)^{ac}) > \lambda$ and $\operatorname{trdeg}(k_w(c_n : n \ge 1)/k_w) < \infty$, with no hypothesis on $\nu(w)$. If also $\nu(w) > \nu(\mu)$, then (a) holds.
 2. Let $(Y, z)$ be a member of $\mathcal{C}$ or of $\mathcal{C}_2$, and let $w \in F^h$ with $F^h = h(K_0(A, w))$. Assume that $\operatorname{supp}(w) \cap (-\infty, L_w) = \{l_1 < l_2 < \cdots\}$ with $l_n \in \Gamma$ increasing strictly to a real number $L_w$, and that the coefficients of $w$ at the $l_n$ are algebraically independent over $k_A$. Then $\operatorname{dist}(w, K_0(A)) = L_w$, $w$ has the transcendental type over $K_0(A)$, and $F^\sharp$ does not lie in (O2). If $\tau(F^\sharp) = 2$, then M($F^\sharp$) holds.
 3. Let $(Y, z)$ be a member of $\mathcal{C}$ or of $\mathcal{C}_2$ with $F^\sharp$ in (O2), and let $w \in F^h$ with $F^h = h(K_0(A, w))$. Then:
    1. $w \notin \operatorname{cl}(A)$ and $A \notin \operatorname{cl}(w)$. So $\lambda_w = \operatorname{dist}(w, K_0(A))$ and $\operatorname{dist}(A, K_0(w))$ are finite.
@@ -371,7 +371,7 @@ The last two conditions say that $F^\sharp$ lies in (O2) (Lemma 9.37.4, or Remar
 **Corollary 9.67.17 (necessary conditions for a positive answer to Q$_C(p)$).** Let $(Y_p, z)$ be a generalized Hahn datum with $F^\sharp$ in (O2). Then the following hold.
 
 - (C1) $Y_p \notin \operatorname{cl}(\emptyset)$, $z \notin \operatorname{cl}(Y_p)$ and $Y_p \notin \operatorname{cl}(z)$.
-- (C2) $z$ has the algebraic type over $B$, so the datum is in regime (A). Moreover, for every $V \in F^h \cap B^{ac}$ with $Y_p \in h(K_0(V))$, $\operatorname{dist}(z, h(K_0(V))) < \operatorname{dist}(z, B^{ac})$.
+- (C2) $z$ has the algebraic type over $B$, so the datum is in regime (A). Also, for every $V \in F^h \cap B^{ac}$ with $Y_p \in h(K_0(V))$, $\operatorname{dist}(z, h(K_0(V))) < \operatorname{dist}(z, B^{ac})$.
 - (C3) For every monomial $t$ with (44.2) and every monomial $\mu$ with $\mu\theta^{(t)} \in F^h$, put $w_t = z - \mu\theta^{(t)}$. Then $w_t$ has the algebraic type over $K_0(\theta^{(t)})$ (N1), $\mu\theta^{(t)}$ has the algebraic type over $K_0(w_t)$ (N2), and $\operatorname{dist}(Y_p, K_0(w_t)^{ac}) > 0$.
 - (C4) The conditions of Corollary 9.67.8, part 3, hold with $A = Y_p$, for every $w \in F^h$ with $F^h = h(K_0(Y_p, w))$, in particular for $w = z$. Its part 3.4 is empty over $\overline{\mathbb{F}}_p$.
 - (C5) $F^\sharp$ has no henselian good pair, and no dense subfield of transcendence degree at most $m + 1 = 3$ over $k$. Every dense subfield $E'$ with $k \subseteq E'$ has $\operatorname{trdeg}_kE' = 4$.

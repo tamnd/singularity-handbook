@@ -221,7 +221,7 @@ For $M \ge 1$ the leading term of $A + A_M$ is $2u^{-e_1}$, and $2 \ne 0$ since 
 
 (3) Let $c \in B$. Then $\nu(b - c) < \nu(\mu_1) < \nu(x')$, so $\nu(z - c) = \nu(b - c) < \nu(\mu_1)$. For $c = b_M$ this value tends to $\nu(\mu_1)$. This gives the distances. Also $\nu(z) = \nu(b) = \nu(\mu_1) - e_1 > 0$. The support of $\mu_2A^2$ lies in $[\nu(\mu_2) - 2e_1, \infty)$, and the support of $x'$ lies in $[\nu(x'), \infty)$. Both bounds exceed $\nu(\mu_1)$. So below $\nu(\mu_1)$ the series $z$ agrees with $\mu_1A = \sum_ku^{\nu(\mu_1) - e_k}$.
 
-The element $Y$ is transcendental over $K_0$ (Theorem 9.37.2, part 3). The element $b$ lies in $K_0(A) \subseteq B^{ac}$, and $x'$ is transcendental over $B$, so $z$ is transcendental over $B$. With $\nu(z) > 0$ and the immediate field $K_0(Y, z)$, the pair $(Y, z)$ is a generalized Hahn datum. Its distance $\operatorname{dist}(z, B) = \nu(\mu_1)$ is finite, so $z$ is not dense over $B$. Moreover $\nu(z - b) = \nu(x') > \operatorname{dist}(z, B)$ with $b \in B^{ac}$. If the type of $z$ over $B$ were transcendental, Lemma 9.6.1, part 1, would give $\nu(z - b) < \operatorname{dist}(z, B)$. So the type is algebraic, and the datum is in regime (A).
+The element $Y$ is transcendental over $K_0$ (Theorem 9.37.2, part 3). The element $b$ lies in $K_0(A) \subseteq B^{ac}$, and $x'$ is transcendental over $B$, so $z$ is transcendental over $B$. With $\nu(z) > 0$ and the immediate field $K_0(Y, z)$, the pair $(Y, z)$ is a generalized Hahn datum. Its distance $\operatorname{dist}(z, B) = \nu(\mu_1)$ is finite, so $z$ is not dense over $B$. Also, $\nu(z - b) = \nu(x') > \operatorname{dist}(z, B)$ with $b \in B^{ac}$. If the type of $z$ over $B$ were transcendental, Lemma 9.6.1, part 1, would give $\nu(z - b) < \operatorname{dist}(z, B)$. So the type is algebraic, and the datum is in regime (A).
 
 (4) Put $Y_0 = 0$ and $Y_i = Y + Y^p + \cdots + Y^{p^{i - 1}}$ for $i \ge 1$. From $A^p = A + Y$ we get $A^{p^i} = A + Y_i$ by induction. So
 $$b^{p^i} = \mu_2^{p^i}A^2 + \big(\mu_1^{p^i} + 2\mu_2^{p^i}Y_i\big)A + \big(\mu_1^{p^i}Y_i + \mu_2^{p^i}Y_i^2\big).$$
@@ -260,7 +260,7 @@ The next proposition shows that the center $b$ lies in the henselization. This m
 1. $A \in F^h$. So $b \in F^h$ and $x' \in F^h$.
 2. $A \in h(K_0(b))$, so $Y \in h(K_0(b))$.
 3. $A$ lies in $A(B) = B^{ac} \cap F^h$ and not in $h(B)$. So side 1 of (G2) fails. Also $b \in A(B)$ and $\nu(z - b) > \operatorname{dist}(z, B)$, so (G3) fails. If $\tau(F^\sharp) = 2$, then by Proposition 9.37.10, part 4, no member of $\mathcal{C}$ is a counterexample to statement (b) of Corollary 9.19.6.
-4. Let $F^\sharp$ lie in (O2). Then some $a \in K_0(x')^{ac}$ has $\nu(b - a) \ge \nu(\mu_1)$. Moreover $z$ does not have the transcendental type over $K_0(x')$, and $x'$ does not have the transcendental type over $K_0(z)$.
+4. Let $F^\sharp$ lie in (O2). Then some $a \in K_0(x')^{ac}$ has $\nu(b - a) \ge \nu(\mu_1)$. Also, $z$ does not have the transcendental type over $K_0(x')$, and $x'$ does not have the transcendental type over $K_0(z)$.
 
 Status: a result of this project from the referee report on the o2 research notes (its repair R4), with no second reading. Part 1 applies Krasner's lemma to $A$ directly. The report applies it to $b$, with the same result.
 

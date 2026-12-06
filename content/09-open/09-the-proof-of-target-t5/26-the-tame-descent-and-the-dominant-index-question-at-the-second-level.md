@@ -129,7 +129,7 @@ In parts 1 to 3, assume that $w$ is a t-element over $B$ with $\mu = \operatorna
 
 1. $p\delta \le \mu$.
 2. The following are equivalent: (a) $\theta_0$ is a t-element over $B$; (b) $p\delta = \mu$; (c) there is no $b \in B$ with $\nu(w - b) > p\delta$.
-3. Let $b \in B$ with $\nu(w - b) > p\delta$, and let $\beta \in \tilde\Omega$ with $\wp(\beta) = b$. Then $\nu(\theta_0 - \beta) \ge \delta$, so $\theta_0$ is not a t-element over $B$. If moreover $\nu(\theta_0 - B)$ has no largest element, then $\beta \notin B$.
+3. Let $b \in B$ with $\nu(w - b) > p\delta$, and let $\beta \in \tilde\Omega$ with $\wp(\beta) = b$. Then $\nu(\theta_0 - \beta) \ge \delta$, so $\theta_0$ is not a t-element over $B$. If also $\nu(\theta_0 - B)$ has no largest element, then $\beta \notin B$.
 
 Status: a result of this project. A second reader of the project checked the proof and found no error. No outside expert has read it.
 
@@ -394,7 +394,7 @@ We keep the setting of Definition 9.26.17. Peeling removes the dominant index of
 
 **Proposition 9.26.23 (the peeling step).** Let $f \in R$ be nonconstant with $\mu = \mu_f < 0$ and $J = J(f) > 1$, and assume that $\beta_J(f) \in p\Gamma$. Then there is $D \in K_0$ with $\nu(f^{[J]}(t_2) - D^p) > \beta_J(f)$. Put
 $$f_{new} = f - D^pS^J + DS^{J/p}.$$
-Then $f_{new}(t_2) = f(t_2) - \wp(Dt_2^{J/p})$, so $f_{new} \in R$. Moreover:
+Then $f_{new}(t_2) = f(t_2) - \wp(Dt_2^{J/p})$, so $f_{new} \in R$. Also:
 
 1. If $M(f) \ne \{J\}$, then $f_{new}$ is nonconstant, $\mu_{f_{new}} = \mu$, and $M(f_{new}) = M(f) \setminus \{J\}$.
 2. If $M(f) = \{J\}$, then $\mu_{f_{new}} > \mu$. Here $f_{new}$ may be constant, and then the step is of the first kind.

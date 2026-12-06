@@ -314,7 +314,7 @@ The condition (Tc) holds when $\varepsilon(c) = 0$. Then $d(c) = \lambda_2$ is f
 $$\nu(t_1 - P(s)) < \lambda_1^0 + \min M(P) \cdot \varepsilon(c).$$
 2. $\Delta(c) \le m(c)\varepsilon(c)$.
 3. If $\varepsilon(c) = 0$, then $\Delta(c) = 0$ and $t_1 \notin E_s$.
-4. Assume moreover that $(E_s, N_2, t_1)$ is a frame. Read the weights of $P \in h(K_0)[X]$ at $t_1$ in the frame $(h(K_0), N_1, t_1)$, and put
+4. Assume also that $(E_s, N_2, t_1)$ is a frame. Read the weights of $P \in h(K_0)[X]$ at $t_1$ in the frame $(h(K_0), N_1, t_1)$, and put
 $$m'(c) = \sup\{\min M(P) : P \in h(K_0)[X] \text{ nonconstant}, \ \nu(s - P(t_1)) > d(c)\},$$
 
    with $\sup\emptyset = 0$. Then $\varepsilon(c) \le m'(c)\Delta(c)$. So $\Delta(c) = 0$ if and only if $\varepsilon(c) = 0$.

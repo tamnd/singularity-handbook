@@ -324,7 +324,7 @@ So a proof of toric $\mathrm{RSF}_3$ in general would prove a case of an open co
 The status of the literature is as follows. Research note 91 checked the sources of note 90 on publisher pages, reviews and abstracts, and corrected several citations. We give the corrected forms.
 
 - *The conjecture.* Oda states the strong factorization problem for toric varieties in his book [Oda88]. In dimension 2 it holds, and Lemma 3.27.9 is its local form. In dimension at least 3 it is open in all cases. The introduction of [DSK11] says so, and no later paper that proves it is known to us.
-- *Weak factorization.* Weak factorization of toric birational maps, with blowups and blowdowns in any order, is proved by Włodarczyk [Wło97] and by Morelli [Mor96], with the completion of the argument of Morelli by Abramovich, Matsuki and Rashid [AMR99]. In dimension 3 it is earlier, by Danilov [Dan83] and Ewald [Ewa87]. In characteristic 0 weak factorization holds for all varieties [AKMW02], [Wło03].
+- *Weak factorization.* Weak factorization of toric birational maps, with blowups and blowdowns in any order, is proved by Włodarczyk [Wło97] and by Morelli [Mor96], with the completion of the argument of Morelli by Abramovich, Matsuki and Rashid [AMR99]. In dimension 3 it is earlier, by Danilov [Dan83] and Ewald [Ewa87]. In characteristic 0 weak factorization holds for all varieties [AKMW02], [Wlo03].
 - *Morelli's strong factorization.* Morelli also claimed strong factorization. The argument has a gap, which K. Karu pointed out, and the gap is recorded in the correction of Matsuki [Mat00]. Research note 90 attributed this remark to [AKMW02] and [AMR99]. Whether [AKMW02] itself states the gap is not checked.
 - *Partial results.* Da Silva and Karu [DSK11] give an algorithm that would give strong factorization if it ends, and they prove that it ends in special cases. Machacek [Mac21] proves strong factorization for fans that are refined by the braid arrangement fan.
 - *The weighted form.* Adiprasito and Pak [AP26] prove the form of the conjecture with weighted stars at rationally smooth centers, together with the conjecture of Alexander on common stellar subdivisions of triangulations. The smooth form, which toric $\mathrm{RSF}_3$ needs, stays open.
@@ -375,4 +375,4 @@ The results are in research note 90, which continues notes 88 and 89, and in res
 - [Mor96] R. Morelli, The birational geometry of toric varieties, J. Algebraic Geom. 5 (1996).
 - [Oda88] T. Oda, Convex Bodies and Algebraic Geometry, Springer, 1988, Section 1.6.
 - [Wło97] J. Włodarczyk, Decomposition of birational toric maps in blow-ups and blow-downs, Trans. Amer. Math. Soc. 349 (1997).
-- [Wło03] J. Włodarczyk, Invent. Math. 154 (2003).
+- [Wlo03] J. Włodarczyk, Invent. Math. 154 (2003).
