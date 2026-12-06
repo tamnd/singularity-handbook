@@ -135,7 +135,7 @@ Status: a remark.
 
 **Remark 14.25.7 (the six halves).** Theorem 14.25.3 and Corollary 14.25.4 decide no half of Definition 14.14.17.
 
-1. K3.a$^{\mathrm{w}}$, K3.b$^{\mathrm{w}}$ and K3.c$^{\mathrm{w}}$. Each pair of these classes has a step with the full group, and by Corollary 14.25.4 each such step has a defect extension of $E^h$ of degree $p^e$, $e \ge 1$, from a first witness of degree $p^e$. A proof of these halves must treat this defect. Neither Section 14.24 nor this section does so. Section 14.26 divides the defect of degree $p$, the case $e = 1$, into dependent and independent defect (Theorem 14.26.5). For an independent step it puts a root of a first witness into $h(F)$ and reduces the step to a finite extension of $F$ inside $h(F)$ and the descent HD (Theorem 14.26.10 and Corollary 14.26.11). It does not prove these halves (Question 14.26.18).
+1. K3.a$^{\mathrm{w}}$, K3.b$^{\mathrm{w}}$ and K3.c$^{\mathrm{w}}$. Each pair of these classes has a step with the full group, and by Corollary 14.25.4 each such step has a defect extension of $E^h$ of degree $p^e$, $e \ge 1$, from a first witness of degree $p^e$. A proof of these halves must treat this defect. Neither Section 14.24 nor this section does so. Section 14.26 divides the defect of degree $p$, the case $e = 1$, into dependent and independent defect (Theorem 14.26.5). For an independent step it puts a root of a first witness into $h(F)$ and reduces the step to a finite extension of $F$ inside $h(F)$ and the descent HD (Theorem 14.26.10 and Corollary 14.26.11). It does not prove these halves (Question 14.26.18). Section 14.27 gives a pair of part 1 with a step of this kind, $e = 1$ and dependent, that lies in $\mathcal{D}_3$ (Theorem 14.27.4), and it does not decide whether the classes of these halves are empty (Remark 14.27.8).
 2. K3.a$^{\mathrm{nf}}$, K3.b$^{\mathrm{nf}}$ and K3.c$^{\mathrm{nf}}$. The pairs have no step with the full group, so Theorem 14.25.3 does not apply. Corollary 14.25.2 applies to the steps of a tower, but the local uniformization of a tame tower is Question 14.14.15, which is open. Section 14.24 answers it for the two test pairs only.
 
 So K3.a, K3.b, K3.c, kernel K3, kernel G, kernel P and Target T0 stay open.
@@ -163,7 +163,7 @@ Status: a remark.
 ### What this section does not prove
 
 - It does not decide whether the test valuations of Examples 14.9.20 and 14.9.22 lie in $\mathcal{D}_3$.
-- It does not give a pair of $\mathcal{K}_3(k)$ whose steps with the full group have a defect, and it does not show that the classes of K3.a$^{\mathrm{w}}$, K3.b$^{\mathrm{w}}$ or K3.c$^{\mathrm{w}}$ are not empty.
+- It does not give a pair of $\mathcal{K}_3(k)$ whose steps with the full group have a defect, and it does not show that the classes of K3.a$^{\mathrm{w}}$, K3.b$^{\mathrm{w}}$ or K3.c$^{\mathrm{w}}$ are not empty. Theorem 14.27.4 gives a pair of $\mathcal{K}_3(\bar{\mathbb{F}}_p)$ with one such step, and this pair lies in $\mathcal{D}_3$.
 - It does not answer Question 14.14.15, and it does not prove statements 1 and 2 of Remark 14.14.16.
 - It does not prove kernel K3, K3.a, K3.b, K3.c, any of the six statements of Definition 14.14.17, kernel G, kernel P or Target T0.
 - Nothing in this section is in Lean.
