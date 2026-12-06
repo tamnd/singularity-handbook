@@ -8,7 +8,7 @@ reviewed_by: []
 ---
 ## Good rings and leading vectors over a field of free rank zero
 
-Problem 11.51.13, part 1, asks about the steps over one explicit field. Let $p \ge 3$, let $E = k(x_1, x_2, x_3, t)$ be the field of Theorem 11.51.5, part 2, with $m = 3$, let $a = (x_1^p + x_1)/(t^{p^2} - t)$, and let $E' = E(a^{1/p})$. The value group of $E'$ is $p$-divisible, so $E'$ is wild and its free rank is $0$. The field $E'$ is not rational (Theorem 11.46.5). Remark 11.51.12, part 3, gives $E'$ a good ring only through the claim of Lemma 11.42.11, and no theorem of this chapter decides if each step over $E'$ is unobstructed. So $E'$ is a natural place to look for an obstructed step, that is, for a negative answer to Problem 11.44.10, part 1, and for an instance of Problem 11.29.17. This section studies the steps over $E'$ with explicit good rings and with a leading vector on a toric chart.
+Problem 11.51.13, part 1, asks about the steps over one explicit field. Let $p \ge 3$, let $E = k(x_1, x_2, x_3, t)$ be the field of Theorem 11.51.5, part 2, with $m = 3$, let $a = (x_1^p + x_1)/(t^{p^2} - t)$, and let $E' = E(a^{1/p})$. The value group of $E'$ is $p$-divisible, so $E'$ is wild and its free rank is $0$. The field $E'$ is not rational (Theorem 11.46.5). Remark 11.51.12, part 3, gave $E'$ a good ring only through the claim of Lemma 11.42.11, which Section 11.57 removes (Corollary 11.57.4), and no theorem of this chapter decides if each step over $E'$ is unobstructed. So $E'$ is a natural place to look for an obstructed step, that is, for a negative answer to Problem 11.44.10, part 1, and for an instance of Problem 11.29.17. This section studies the steps over $E'$ with explicit good rings and with a leading vector on a toric chart.
 
 The results are these.
 
@@ -242,7 +242,7 @@ So a vanishing leading vector says only that the first chart does not see the id
 
 This statement is not in Lean.
 
-Status: result of this project, not in a journal. No outside referee has read this proof. Parts 1, 2 and 3 restate Proposition 11.53.2, Lemma 11.53.1, Theorem 11.53.5, Corollary 11.53.6 and Proposition 11.53.3, with no claim. The equivalence in part 3 uses the claim of Lemma 11.42.11 through Theorem 11.44.6.
+Status: result of this project, not in a journal. No outside referee has read this proof. Parts 1, 2 and 3 restate Proposition 11.53.2, Lemma 11.53.1, Theorem 11.53.5, Corollary 11.53.6 and Proposition 11.53.3, with no claim. The equivalence in part 3 uses Lemma 11.42.11 through Theorem 11.44.6, which holds with no claim by Corollary 11.57.4. It uses no claim.
 
 ### The open problem
 
@@ -272,7 +272,7 @@ Status: open. This statement is not in Lean. The obstructed step is the Prop `Si
 
 ### Status
 
-- Lemmas 11.53.1 and 11.53.4, Propositions 11.53.2 and 11.53.3, Theorem 11.53.5, Corollary 11.53.6 and Examples 11.53.7 and 11.53.8 are results of this project and use no claim. They rest on Theorem 11.51.5, which has the cited input [Kuh10c, Theorem 1.6, Part A], on Theorem 11.11.9, a result of this project, and on Theorem 11.35.3, which uses Theorem 4.4.16 from [Tem13]. Remark 11.53.9, part 3, uses the claim Lemma 11.42.11 for one equivalence. Result of this project, not in a journal. No outside referee has read this proof.
+- Lemmas 11.53.1 and 11.53.4, Propositions 11.53.2 and 11.53.3, Theorem 11.53.5, Corollary 11.53.6 and Examples 11.53.7 and 11.53.8 are results of this project and use no claim. They rest on Theorem 11.51.5, which has the cited input [Kuh10c, Theorem 1.6, Part A], on Theorem 11.11.9, a result of this project, and on Theorem 11.35.3, which uses Theorem 4.4.16 from [Tem13]. Remark 11.53.9, part 3, uses Lemma 11.42.11 for one equivalence, which holds with no claim by Corollary 11.57.4. Result of this project, not in a journal. No outside referee has read this proof.
 - Problem 11.51.13, part 1, stays open, with the partial answers above. Problem 11.53.10 is open. Problems 11.29.17 and 11.44.10 stay open in general.
 - Novelty. The explicit good rings of $E'$ with no claim, the tie line of a surface field of rational rank $2$, the leading vector and its description by multiple roots, and the unobstructed steps over $E'$ with no claim are new in this handbook. They are about the method.
 - The relations of Exercise 1 and of the three cases, the Jacobian condition of Lemma 3.50.3 for the seven rings of Proposition 11.53.2, the forms $dW$, $dV$ and $d\chi$, the values in the three cases on random data, the tie line of Lemma 11.53.1, part 3, the forms and exterior products of Proposition 11.53.3 and the pairs of Exercise 3, the leading vector on random toric charts with the formula of Theorem 11.53.5, part 4, the dichotomy of part 5 on random polynomials, and the ideals of Example 11.53.8, were checked by a computer with sympy, for $p = 3, 5, 7$, 8221 assertions in all, with no failure. The script is `free-rank-zero_check.py`. These checks are part of this project. They are not an outside referee.
