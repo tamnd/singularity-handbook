@@ -128,7 +128,7 @@ The equivalence is not circular: no direction assumes what it proves. But it is 
 1. The descendable reading. A special state lies below an étale state $(R'_G, D_S)$ that solves the same problem, with its parameters units of $S^h$ times monomials of $(S, D_S)$. By Lemma 9.86.2 this is $F_{ex}$-descendability. Theorem 9.86.3, part 2, shows that under M($F_{ex}$) every special state of every $G_n$ is of this kind. So in this reading the converse holds: the special states can be chosen descendable if and only if M($F_{ex}$) holds (Corollary 9.86.4, item 4).
 2. The strict reading. The special state is itself the étale state $(R'_G, D_S)$ for a state $(S, D_S)$ of $F_{ex}$. This implies M($F_{ex}$) by Lemma 9.85.23. The converse is not known in this reading.
 
-Item 4 of What stays open of Section 9.85 asks the question in the strict reading. Its descendable form is equivalent to M($F_{ex}$).
+Item 4 of What stays open of Section 9.85 asks the question in the strict reading. Its descendable form is equivalent to M($F_{ex}$). For $m = 2$ the descendable form holds, since M($F_{ex}$) holds (Theorem 9.92.5). The strict reading stays open.
 
 Status: a remark of this project from the desc research notes, checked by the referee report on them, which found it correct. We use its repair R2: the equivalence holds in the descendable reading only.
 
@@ -403,7 +403,7 @@ This statement is not in Lean.
 
 So, if M($F_{ex}$) fails, the levels $G_n$ and all the fields $E(\eta)$ fail M as well. An obstruction must survive every finite extension of $F_{ex}$ inside $F^h$ that lies in such a field, and in Type II it must survive every field of $\operatorname{Ext}(F_{ex})$.
 
-**Remark 9.86.21 (heuristic: we do not expect a counterexample).** This remark is a heuristic. It is not a proof. A counterexample at $F_{ex}$ would be a function field of transcendence degree $m + 2$ over an algebraically closed field without M. This is against the expectation of Remark 9.84.11, item 6: M is expected to follow from the embedded local uniformization of valuations of rank one. Remark 9.84.11 lists what a proof that M($F_{ex}$) fails must survive. Proposition 9.86.20 adds one item to that list: the obstruction must survive every finite extension inside $F^h$ that lies in a field $E(\eta)$, $\eta \in F^h$, and in Type II every finite extension inside $F^h$. Theorem 9.86.15 says where the problems of $F_{ex}$ are solved, not whether they descend. It gives no bound on the degree of a problem of $F_{ex}$ without a solving state of $F_{ex}$. A failure of M($F_{ex}$) could come from one problem of small degree whose solving states on the levels $G_n$, $n \ge n_0(D)$, are not $F_{ex}$-descendable. We do not expect a counterexample.
+**Remark 9.86.21 (heuristic: we do not expect a counterexample).** This remark is a heuristic. It is not a proof. A counterexample at $F_{ex}$ would be a function field of transcendence degree $m + 2$ over an algebraically closed field without M. This is against the expectation of Remark 9.84.11, item 6: M is expected to follow from the embedded local uniformization of valuations of rank one. Remark 9.84.11 lists what a proof that M($F_{ex}$) fails must survive. Proposition 9.86.20 adds one item to that list: the obstruction must survive every finite extension inside $F^h$ that lies in a field $E(\eta)$, $\eta \in F^h$, and in Type II every finite extension inside $F^h$. Theorem 9.86.15 says where the problems of $F_{ex}$ are solved, not whether they descend. It gives no bound on the degree of a problem of $F_{ex}$ without a solving state of $F_{ex}$. A failure of M($F_{ex}$) could come from one problem of small degree whose solving states on the levels $G_n$, $n \ge n_0(D)$, are not $F_{ex}$-descendable. We do not expect a counterexample. For $m = 2$ there is none: M($F_{ex}$) holds (Theorem 9.92.5), so Proposition 9.86.20 has no case at $m = 2$.
 
 Status: a remark of this project from the desc research notes, checked by the referee report on them, which found it correct as a heuristic. We use its repair R11: the claim that an obstruction of Type II must live in problems of unbounded degree is not supported, and we replace it by the two sentences on Theorem 9.86.15.
 
@@ -438,7 +438,7 @@ A small set of polynomials. Step 2 of the proof of Theorem 9.85.14 depends on a 
 
 ### What stays open
 
-1. M($F_{ex}$). It is open for each admissible choice. By Proposition 9.86.6 it is SD($G_n/F_{ex}$) for all $n \ge 2$.
+1. M($F_{ex}$). By Proposition 9.86.6 it is SD($G_n/F_{ex}$) for all $n \ge 2$. For $m = 2$ it holds for each admissible choice (Theorem 9.92.5 and Corollary 9.92.7). For $m \ge 3$ it holds for the paddings of fields with $m = 2$, and it is conditional otherwise (Remark 9.92.12).
 2. The strict étale form of the special states (Remark 9.86.5). It is sufficient for M($F_{ex}$). We do not know whether it is necessary.
 3. Isolation. The centers of the conjugate places $\nu_w$, $w \ne 0$, on $A'$ differ from the center of $\nu$ (Corollary 9.87.2). There is no lower bound for $\min_{w \ne 0}\nu(P(w))$ that grows with $n$: the minimum is $\zeta + q_2\theta_1/(q_2 - 1)$ at every level (Theorem 9.87.9). A special state with $\nu(\pi) < \max_{w \ne 0}\nu(P(w))$ is not isolated (Theorem 9.87.8); fine special states avoid the conjugate places (Proposition 9.87.14). It is open whether some fine special state that solves a given problem is isolated with $D_V \subseteq T^\times \cdot F$. A positive answer for every problem would give M($F_{ex}$) (Corollary 9.87.23).
 4. The degree reduction over the states of $F_{ex}$ of Remark 9.86.16: a number $d_0$ such that for each problem $\Pi$ of $F_{ex}$ there is a problem $\Pi'$ of degree at most $d_0$, and each state of $F_{ex}$ that solves $\Pi'$ also solves $\Pi$. With SD for the one level $G_{n_0(d_0)}$, it would give M($F_{ex}$). The form that also uses the states of the fields $G \in \operatorname{Ext}(F_{ex})$ is false (Theorem 9.89.2).
@@ -448,9 +448,9 @@ A small set of polynomials. Step 2 of the proof of Theorem 9.85.14 depends on a 
 
 ### What this section does not prove
 
-1. It does not decide M($F_{ex}$) for any choice.
+1. It does not decide M($F_{ex}$) for any choice. Section 9.92 decides it for $m = 2$ (Theorem 9.92.5).
 2. It does not answer Question 9.85.25 or Question 3.59.15.
-3. It does not prove SD($G_n/F_{ex}$) for any $n \ge 2$.
+3. It does not prove SD($G_n/F_{ex}$) for any $n \ge 2$. Section 9.92 proves it for $m = 2$ (Corollary 9.92.7).
 4. It does not show that no level $G_n$ has M, and it does not show that an obstruction must live in problems of unbounded degree.
 5. It does not treat the tower $E(s_n)$ on the side of $E$ of Remark 9.84.11, item 7. That tower does not satisfy Setting 9.85.11 (Remark 9.85.10). The tower over $U$ of Section 9.85 is a different tower. For it the weak form M$^h$ holds (Theorem 9.85.14), with a level uniform in the degree (Theorem 9.86.15). Item 7 is still not covered.
 6. It formalizes only some of its statements in Lean, and some only in part (see their Lean lines). The Lean forms take any ring $H$ with $S \subseteq H$ and $H \cap F \subseteq S$ in place of $S^h$, or a map $S \mapsto S^h$ with the named hypothesis `Singularity.T5DescentStates.IsHenselizationOfStates`. They do not prove that $(R'_G, D_S)$ is a state. The statements of this section on $F_{ex}$ are not in Lean.

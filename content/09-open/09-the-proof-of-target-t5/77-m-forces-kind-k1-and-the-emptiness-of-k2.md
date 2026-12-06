@@ -167,7 +167,7 @@ So the obstacle named in Remark 9.74.13, to keep the absence of a datum under a 
 5. $F_{ex}$ is an M-gap field if and only if M($F_{ex}$) holds, that is, if and only if $F_{ex}$ does not lie in (O). If M($F_{ex}$) holds, then (K2) is not empty as soon as $F_{ex}^h$ has a finitely generated subfield $F \supseteq K_0$ with $h(F) = F_{ex}^h$ such that $(F, x)$ is not of kind (K1). Such an $F$ then lies in $(\mathrm O)_G$, and M($F$) fails.
 6. Let $K$ be a field of (O) with $\tau(K) = 1$, and assume (TERM) at $K$. Then $K^h$ has a henselian good pair $(u, v)$, and $K_0(u, v)$, with the data $(x, u, v)$, is an M-gap field with $h(K_0(u, v)) = K^h$. The only finitely generated subfield with the same henselization that this gives is $K$ itself, and $(K, x)$ has kind (K1). So this gives no member of kind (K2).
 
-Status: a result of this project from the k2 research notes, checked by the referee report on them, with its repair R12 in part 6. Part 6 is conditional on (TERM) at the field $K$ where it is applied.
+Status: a result of this project from the k2 research notes, checked by the referee report on them, with its repair R12 in part 6. Part 6 is conditional on (TERM) at the field $K$ where it is applied. For $m = 2$, M($F_{ex}$) holds (Theorem 9.92.5), so $F_{ex}$ is an M-gap field, and the condition of the second sentence of part 5 is the only open point there (Corollary 9.92.7, part 3).
 
 This statement is not in Lean.
 
@@ -330,7 +330,7 @@ A subfield $F$ that is not of kind (K1) must need three generators over $K_0$ up
 - It does not prove anything on the kinds (K3) and (K4) beyond the failure of M there (Corollary 9.77.3) and the facts of Section 9.74.
 - It does not prove (CT), FIN$_{(K2)}$, (EX-G), (EX-O), (N1), (N2) or Question 3.59.15.
 - It does not use (TERM) on all data of T5-R with $\tau = 1$, and it proves nothing about (TERM).
-- It does not decide whether M($F_{ex}$) holds.
+- It does not decide whether M($F_{ex}$) holds. Section 9.92 proves it for $m = 2$ (Theorem 9.92.5).
 
 ### The next step
 

@@ -8,7 +8,7 @@ reviewed_by: []
 ---
 ## The field of Theorem 9.71.8 lies in cell 4: (TERM) and (SLE$_w$) fail
 
-Section 9.71 builds the field $F_{ex} = K_0(t_1, t_2)$. It is a field of the data of T5-R with $\tau = 1$. On it exchange fails, (C) fails, and FIN fails at both bases. Section 9.71 leaves two questions open: does $F_{ex}$ lie in cell 3 or in cell 4, and does M($F_{ex}$) hold? This section answers the first question. The field $F_{ex}$ lies in cell 4. The second question stays open.
+Section 9.71 builds the field $F_{ex} = K_0(t_1, t_2)$. It is a field of the data of T5-R with $\tau = 1$. On it exchange fails, (C) fails, and FIN fails at both bases. Section 9.71 leaves two questions open: does $F_{ex}$ lie in cell 3 or in cell 4, and does M($F_{ex}$) hold? This section answers the first question. The field $F_{ex}$ lies in cell 4. The second question stays open in this section. Section 9.92 answers it for $m = 2$: M($F_{ex}$) holds (Theorem 9.92.5).
 
 The main tool is a dichotomy of closures (Theorem 9.79.1). Let $u$ be algebraic over $F_{ex}$. Either $u$ is algebraic over $E = k(x, t_1)$, or the closure $\operatorname{cl}(u)$ is all of $\operatorname{cl}(t_2)$. The proof is the theorem "two against one" of Section 9.8 (Theorem 9.8.4), applied to $t_1$ and $u$ with the witness $t_2$. With this dichotomy, a henselian good pair of $F_{ex}^h$ has nowhere to go (Theorem 9.79.2). If its first entry is algebraic over $E$, the infinite algebraic gap of $E$ in $F^h$ (Theorem 9.71.8, part 5) gives a contradiction. If not, the closure of the first entry contains everything, a good element in a closure is dense (Lemma 9.66.3), and then (C) holds, which is false.
 
@@ -104,7 +104,7 @@ This statement is not in Lean.
 2. The field $F_{ex}$ has $\tau = 1$. So it says nothing about (TERM) on the data of T5-R with $\tau = 2$.
 3. The instance of (TERM)$_{(\mathrm O),\tau=1}$ (Definition 9.74.1, part 2) at $F_{ex}$ is equivalent to M($F_{ex}$).
 
-Status: a result of this project from the mfex research notes, checked by the referee report on their core part, which found it correct. We use its repair R1: part 2 states that the part of (TERM) on $\tau = 2$ is not refuted.
+Status: a result of this project from the mfex research notes, checked by the referee report on their core part, which found it correct. For $m = 2$ the instance of part 3 holds, since M($F_{ex}$) holds (Theorem 9.92.5 and Corollary 9.92.7, part 6). We use its repair R1: part 2 states that the part of (TERM) on $\tau = 2$ is not refuted.
 
 Lean: part 1 is `Singularity.T5ExchangeFailure.not_algebraicTypeTermination` and `Singularity.T5ExchangeFailure.not_algebraicTypeTerminationCellFour` (tamnd/singularity-lean#1154). They use three hypotheses: the construction of $F_{ex}$ as `Singularity.T5ExchangeFailure.ExchangeFailureFieldExists`, `Singularity.T5HenselDescent.TwoAgainstOne` and `Singularity.T5ExchangeFailure.HenselizationRelAlgClosed`. The claim of part 1 on (TERM)$_{\tau=1}$ is not stated separately in Lean. The claim $\tau(F_{ex}) = 1$ of part 2 is `Singularity.T5ExchangeFailure.hasTauOne` (tamnd/singularity-lean#1154). Part 3 is `Singularity.T5ExchangeCellFour.terminationInstance_iff_hasPropertyM`, with `Singularity.T5HenselDescent.TwoAgainstOne` and `Singularity.T5ExchangeFailure.HenselizationRelAlgClosed`, and `Singularity.T5ExchangeCellFour.hasPropertyM_of_terminationClassOTauOne` gives M($F_{ex}$) from `Singularity.T5ClassO.AlgebraicTypeTerminationClassOTauOne` (tamnd/singularity-lean#1159). The Lean forms of parts 2 and 3 are for a field with (F1) to (F4) (`Singularity.T5ExchangeFailure.IsExchangeFailureField`).
 
@@ -155,7 +155,7 @@ Status: a result of this project from the referee report on the core part of the
 
 This statement is not in Lean.
 
-*Proof.* (1) $F_{ex}$ has $\tau = 1$. The instance of (TERM)$_{(\mathrm O),\tau=1}$ at $F_{ex}$ is M($F_{ex}$) (Corollary 9.79.5, part 3), which is open. (WSLE) at $F_{ex}$ asks for (C) or a datum of Theorem 9.4.6, and a datum exists if and only if M($F_{ex}$) holds (Corollary 9.71.11, part 2).
+*Proof.* (1) $F_{ex}$ has $\tau = 1$. The instance of (TERM)$_{(\mathrm O),\tau=1}$ at $F_{ex}$ is M($F_{ex}$) (Corollary 9.79.5, part 3), which is open here and holds for $m = 2$ by Theorem 9.92.5. (WSLE) at $F_{ex}$ asks for (C) or a datum of Theorem 9.4.6, and a datum exists if and only if M($F_{ex}$) holds (Corollary 9.71.11, part 2).
 
 (2) This is Corollary 9.60.7, parts 2 and 3.
 
@@ -453,7 +453,7 @@ Status: a remark of this project from the mfex research notes, checked by the re
 
 This statement is not in Lean.
 
-**Remark 9.79.28 (what is left of M($F_{ex}$)).** M($F_{ex}$) is open. Each of the following is equivalent to it:
+**Remark 9.79.28 (what is left of M($F_{ex}$)).** M($F_{ex}$) is open in this section. For $m = 2$ it holds by Theorem 9.92.5, so all the forms below hold, and the routes below are not needed. Each of the following is equivalent to it:
 
 - M($F(r_n)$) for one $n \ge 1$ (Corollary 9.79.15);
 - M($E(\eta)$) for one $\eta \in F^h$ with $F \subseteq E(\eta)$ (Theorem 9.79.14 and Lemma 3.45.8);
@@ -509,7 +509,7 @@ $$S_{2,0} = X^{4096} + zX^{256} + z^{16}X^{16} + z^2X + zc_2 + c_1 + c_2^{16}.$$
 
 ### What this section does not prove
 
-1. It does not decide M($F_{ex}$). So it does not decide whether $F_{ex}$ lies in (O) or in (O1-K), and it does not refute T5-R.
+1. It does not decide M($F_{ex}$). So it does not decide whether $F_{ex}$ lies in (O) or in (O1-K), and it does not refute T5-R. Section 9.92 decides it for $m = 2$ (Theorem 9.92.5): $F_{ex}$ is in neither class.
 2. It does not refute (TERM)$_{\tau=2}$, (TERM)$_{(\mathrm O),\tau=1}$, (SLE$_w$)$_{\tau=2}$ or (WSLE).
 3. It does not prove $\mathfrak d \ne 0$ for every choice of Setting 9.71.6, and it does not treat transverse bases that are not monomial. Section 9.83 proves the first (Theorem 9.83.10) and treats the second in part (Proposition 9.83.17).
 4. It does not formalize the construction of $F_{ex}$, Theorem 9.8.4 or Theorem 9.4.10, part A4. So the Lean proofs that the Lean propositions of Remark 9.79.7 are false take these three statements as hypotheses.

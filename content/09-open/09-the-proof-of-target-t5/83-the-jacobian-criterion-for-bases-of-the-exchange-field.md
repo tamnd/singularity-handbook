@@ -16,7 +16,7 @@ We call such a field $B$ a *base*, and we call it *closed* when $F_{ex}$ lies in
 - The derivative $\mathfrak d$ of Section 9.79 is never zero (Theorem 9.83.10). The coefficient of $x_1\mathfrak d$ at $t^{\zeta + \varepsilon_2/Q_1}$ is $-\varsigma = \mp 1$ for every choice of Setting 9.71.6. So Theorem 9.79.20 holds for every choice, and a monomial oblique base $E'_i$ is closed unless a simple condition modulo $p$ holds (Corollary 9.83.11).
 - Every datum of Theorem 9.4.6 for $F_{ex}$ needs a base that is not closed. Relative to Corollary 9.65.7, so do every step of transcendental type into $F_{ex}$ and every use of the conditions H1 and H2 of Section 3.59 (Theorem 9.83.19, Propositions 9.83.21 and 9.83.22). Let $\tilde B$ be the relative algebraic closure of $B$ in $F_{ex}$. A base that is not closed lies in $E$, or it is transverse with $F/\tilde B$ inseparable, or it is transverse with $d_{\tilde B} = 0$. For $m \ge 3$ there are transverse bases that are not closed (Proposition 9.83.15).
 
-This section does not decide M($F_{ex}$). The base $E$ is never closed, and $(E, t_2)$ is a datum exactly when M($F_{ex}$) holds (Proposition 9.83.2). So closing bases can close routes to M($F_{ex}$), but it cannot show that M($F_{ex}$) fails.
+This section does not decide M($F_{ex}$). The base $E$ is never closed, and $(E, t_2)$ is a datum exactly when M($F_{ex}$) holds (Proposition 9.83.2). So closing bases can close routes to M($F_{ex}$), but it cannot show that M($F_{ex}$) fails. Section 9.92 proves M($F_{ex}$) for $m = 2$ (Theorem 9.92.5), so $(E, t_2)$ is then a datum.
 
 ### Setting
 
@@ -498,7 +498,7 @@ The splittings of Remark 9.79.25 with $E_0 \not\supseteq k(x')$ and item 3 of Re
 
 ### What this section does not prove
 
-1. It does not decide M($F_{ex}$). So it does not decide whether $F_{ex}$ lies in (O1-K), and it does not refute T5-R, (N1), (EX-O) or (N1-K).
+1. It does not decide M($F_{ex}$). So it does not decide whether $F_{ex}$ lies in (O1-K), and it does not refute T5-R, (N1), (EX-O) or (N1-K). Section 9.92 proves M($F_{ex}$) for $m = 2$ (Theorem 9.92.5).
 2. It does not treat the inseparable class of transverse bases.
 3. It does not prove that $B_2$ is closed. Remark 9.83.18 is a heuristic.
 4. It does not treat sub-case (b) of Part E, or the kernel choices outside Corollary 9.84.7.
