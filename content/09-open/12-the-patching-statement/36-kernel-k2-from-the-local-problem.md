@@ -194,7 +194,7 @@ The closure condition is sufficient, and it is not known to be necessary. The co
 
 ### Making the bad image finite by a change of choice
 
-The singular locus $B$ of $A$ can be a curve or a surface, and then $\alpha(B^{\rm bad})$ need not be finite. We now change the choice in Step 2 by a modification of $V_2$ over its singular locus. The modification resolves $V_2$ at the generic points of the components of $B$ of dimension 2 and 1, and so leaves only finitely many singular points over $U_1$. It uses no K1 and no local problem. Its tools are Lipman's resolution of excellent surfaces, Theorem 12.35.1 and Lemma B. First the bookkeeping for a change of choice.
+The singular locus $B$ of $A$ can be a curve or a surface, and then $\alpha(B^{\rm bad})$ need not be finite. We now change the choice in Step 2 by a modification of $V_2$ over its singular locus. The modification resolves $V_2$ at the generic points of the components of $B$ of dimension 2 and 1. So the singular points of the new model over $U_1$ lie over finitely many closed points of $U_1$ (Theorem 12.36.14). The singular locus of the new model over $U_1$ need not be finite, because a fibre over one of these closed points can contain a singular curve or a singular surface. It uses no K1 and no local problem. Its tools are Lipman's resolution of excellent surfaces, Theorem 12.35.1 and Lemma B. First the bookkeeping for a change of choice.
 
 **Lemma 12.36.11 (a change of choice over $\mathrm{Sing}\, V_2$).** Fix a choice in Step 2. Let $h \colon V_2^+ \to V_2$ be projective and birational, with $V_2^+$ normal and $h$ an isomorphism over $U_2$. Put $\pi^+ = \pi \circ h$ and $\alpha^+ = \alpha \circ h$, and mark with a $+$ the objects of Section 12.26 for $V_2^+$.
 

@@ -4,6 +4,18 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 10, Chapter 8 (Patching): Sections 8.6 (The gluing criterion), 8.7 (The residual statement at closed points), 8.8 (Moving a curve into the regular locus), 8.9 (Dimension three), 8.10 (The projective induction) and 8.11 (Dimension four), on issues #1391, #1392, #1393 and #1394, from note 45 with all fixes of referee report 45a. The gluing criterion (Theorem 8.6.7), the statements $\mathrm{H}(p, m)$ and the reduction to closed points (Proposition 8.7.4), $\mathrm{RelRes}_{3, \mathrm{closed}}$ over every field (Theorem 8.7.8), the curve case $\mathrm{SA}^{\mathrm{curve}}_n$ (Theorem 8.8.3), $\mathrm{ISO}^{\mathrm{pr}}_3$ over every field (Theorem 8.9.4), $\mathrm{H}(p, 3)$ (Corollary 8.9.7) with the caveat that [CP19, Theorem 1.1(i)] uses clause (ii) through Proposition 4.8 and that clause (ii) rests on the sketch of Proposition 4.6, Step 4 (statement (M), Remark 8.9.8), $\mathrm{H}$ implies $\mathrm{Res}$ (Theorem 8.10.1), the projective step and the projective induction (Theorem 8.10.6, Corollary 8.10.9), and the reduction of dimension 4 to $\mathrm{RelRes}_{4, \mathrm{closed}}$ and $\mathrm{SA}^{\mathrm{surf, fib}}_4$ (Theorem 8.11.5, Problems 8.11.9 and 8.11.10).
+
+### Changed
+
+- Volume 10, Chapter 8: the introduction and Section 8.5 now give the status after Sections 8.6 to 8.11. Volume 9, Theorem 12.35.5, now states its status with the [CP19] caveat and points to Volume 10, Corollary 8.9.7. Volume 9, Theorem 3.24.20, now points to Volume 10, Remark 8.11.8 (a caution that does not give a counterexample). On issue #1395.
+
+### Fixed
+
+- Volume 9, Section 12.36: the false sentence that the bad locus has finitely many singular points is removed. On issue #1395.
+
 ## [0.14.45] - 2026-12-06
 
 ### Added
