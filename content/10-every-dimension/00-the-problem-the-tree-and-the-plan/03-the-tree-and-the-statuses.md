@@ -26,7 +26,7 @@ The table gives the sub-targets that carry the arrows of the tree, with their st
 
 | Sub-target | Statement (summary) | Status |
 |--|-------|----|
-| G1.1 | the named statement G0, and G0 is equivalent to its cases $n \ge 4$ | the statement is on main (`Singularity.General.G0`); the equivalence is provable |
+| G1.1 | the named statement G0, and G0 is equivalent to its cases $n \ge 4$ | the statement is in Lean (`Singularity.General.G0`, Release 0.10.31); the equivalence is provable |
 | G1.2 | the variants of G0 and their implications (Section 0.2) | provable; the projective variants wait for G1.5 |
 | G1.3 | the bridges B1 to B6; B4 is the converse of the main arrow | provable |
 | G2.1 | the main arrow in dimension $n$ (Theorem 0.1.4) | Lean |
@@ -34,7 +34,7 @@ The table gives the sub-targets that carry the arrows of the tree, with their st
 | G2.3 | the Frobenius sandwich: given inseparable local uniformization, local uniformization on a cell is the ascent along the degree $p$ steps of the cell | paper, a claim with no written proof in the handbook (Section 2.3) |
 | G2.4 | the reductions by alterations | provable or paper, with unchecked steps |
 | G2.5 | localization and completion | provable |
-| G2.6 | the discriminant of the Artin-Schreier core | Lean, on main, not yet in a release |
+| G2.6 | the discriminant of the Artin-Schreier core | Lean (Section 2.4) |
 | G2.7 | the split of the ground field step into an inseparable and a Galois half | paper |
 | G2.8 | spreading out (it is also G7.4) | paper, with an unchecked step |
 | G3 | the cited inputs | known |
@@ -73,7 +73,7 @@ The arrows show one bottleneck. By arrows 1 and 3, the direct path to G0 goes th
 
 ### The Lean index
 
-The Lean file `Singularity/General/Targets.lean` is the index of the tree. It defines the propositions `Singularity.General.G0`, `G4`, `G7` and `G8`, and it lists the other targets with the issues that will state them. The file is on main of tamnd/singularity-lean and not yet in a release.
+The Lean file `Singularity/General/Targets.lean` is the index of the tree. It defines the propositions `Singularity.General.G0`, `G4`, `G7` and `G8`, and it lists the other targets with the issues that will state them. The file is in Release 0.10.31 of tamnd/singularity-lean.
 
 **Definition 0.3.1 (the Lean forms of G0, G4, G7 and G8).** Let $\mathrm{LU}^{\mathrm{ac}}(p, m)$ and $\mathrm{LU}(p, m)$ be as in Section 0.1, and let $\mathrm{PatchInDim}(p, n)$ be the statement: if $\mathrm{LU}(p, m)$ holds for each $m \le n$, then $\mathrm{Res}(p, n)$ holds.
 
@@ -90,7 +90,7 @@ The Lean names are `Singularity.General.G0`, `Singularity.General.G4`, `Singular
 
 Status: proved here, and in Lean. The proof is formal.
 
-Lean: `Singularity.General.G0_of_G4_G7_G8`, on main of tamnd/singularity-lean, not yet in a release.
+Lean: `Singularity.General.G0_of_G4_G7_G8`, in Release 0.10.31 of tamnd/singularity-lean.
 
 *Proof.* Let $p$ be a prime and let $n \ge 0$. For each $m$, G4 gives $\mathrm{LU}^{\mathrm{ac}}(p, m)$, and G7 turns it into $\mathrm{LU}(p, m)$. So the hypothesis of $\mathrm{PatchInDim}(p, n)$ holds, and G8 gives $\mathrm{Res}(p, n)$. $\square$
 
@@ -115,7 +115,7 @@ The umbrella issue of the tree is tamnd/singularity-handbook#1227, with the same
 ### Status
 
 - The second level and the arrows are a summary of the chapters that treat them.
-- Theorem 0.3.2 is proved here and in Lean, on main.
+- Theorem 0.3.2 is proved here and in Lean, in Release 0.10.31.
 - Example 0.3.3 is an elementary count.
 - That the degree $p$ step is the common bottleneck of the routes is a judgement of the project, not a theorem.
 

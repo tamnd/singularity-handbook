@@ -2,4 +2,4 @@
 
 This chapter treats target G2, reductions: the arrows between the general statements that are proved or provable now. They include the main arrow of Section 0.1, the reduction to rank one, the Frobenius sandwich, the reductions by alterations, localization and spreading out. Status: many arrows are proved in Lean, and some are provable. Milestone: "G2. Reductions".
 
-In this edition the chapter has only this introduction. Section 0.1 states the main arrow.
+In this edition the chapter has four sections. Section 2.1 proves the assembly G2.1: the open kernels give resolution in dimension $n$. Section 2.2 proves the reduction to rank one and to the algebraically closed fields, G2.2, and the split of the ground field step into two descents, G2.7. Section 2.3 states the Frobenius sandwich G2.3, which is a claim with no written proof in this form, and proves its model form. Section 2.4 proves the formula for the discriminant of the Artin-Schreier core, G2.6. The reductions by alterations (G2.4), by localization and completion (G2.5) and by spreading out (G2.8) will come in a later edition.
