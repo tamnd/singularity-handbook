@@ -12,6 +12,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 - Volume 9, Section 14.38: the Lean line of Theorem 14.38.3 cites the names of Lemma 14.20.17. Volume 10, Sections 7.2 to 7.4: cross-references to the new Volume 9 statements, the Lean names on main, and Corollary 7.4.9 now uses the exact Theorems 2 and 5 of [KK26] in place of the abstract.
 
+### Fixed
+
+- Volume 9, Section 14.41 (referee pass, on issue #755): the sequences of blow-ups in Theorem 14.41.2 now ask $D_{i+1} \subseteq \mathcal{O}(D_i, I_i, \mu)$; the old condition $D_{i+1} \subseteq R_{i+1}$ was automatic and did not give $R_{i+1} = \mathcal{O}(D_i, I_i, \mu)$. The remark after it now writes out the passage from a global sequence as in [Kol07, Section 1, item 5] to the local one. Remark 14.41.9 no longer combines the two choices of [KK09] (a Galois extension, or a purely inseparable residue extension with a $p$-power value group extension), which are alternatives. The text after Proposition 14.41.7 no longer says that an Abhyankar valuation above the reduced type must be nontrivial on the new constants. The scope of Setting RF ($r \ge 3$ for $n = 4$) is stated after Proposition 14.41.6 and in Remark 14.41.10, the citation for the valuation of Shannon in Remark 14.41.11 is corrected, and the wrong cross references and the claim of an exact obstruction in the introduction of the section are fixed. The chapter introduction and the row $\mathrm{D}^{\mathrm{spl}}_4$ of the ledger now say that the toric chart needs monomial data and that the constants must contain $k$. The other results of the section check out. $(\mathrm{Pt})$ for this type, $\mathrm{D}^{\mathrm{spl},\mathrm{red}}_4(p)$ and kernel G stay open.
+
 ## [0.14.49] - 2026-12-07
 
 ### Added
