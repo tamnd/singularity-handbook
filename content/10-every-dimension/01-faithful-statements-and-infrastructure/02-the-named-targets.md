@@ -71,7 +71,8 @@ The other entries of the index are these.
 - G1 and G2 have no single statement. G1 will be the conjunction of the bridges B1 to B6, and G2 the conjunction of the arrows G2.1 to G2.8. The arrow G2.1 is the Lean theorem `Singularity.T0OpenInDim.resolutionInDim_of_openKernelsInDim` (Section 2.1).
 - G3 is `Singularity.General.G3` in `G3Known/KnownInputs.lean`: the structure `Singularity.General.KnownInputs` of the cited theorems G3.1 to G3.13 has an element. Its fields are statements, and the status of G3 is known (cited). Chapter 3 treats it.
 - G5, the degree $p$ step, has no statement on main. Its model form and the proof that it gives Layer I are issue tamnd/singularity-lean#1305 (G5-1), which is open. This volume states no Lean form of G5 until that work is merged.
-- G6, G9 and G10 have no statement on main. The forms of G10 are an open pull request (tamnd/singularity-lean#1308).
+- G9 is `Singularity.General.G9` in `Targets.lean`: for every prime $p$ and every $n$, the statement `Singularity.General.G9Descent.ZModPReductionInDim p n`, the local valuative form of G9.5(a)' (tamnd/singularity-lean#1360, Release 0.10.36). Its state predicates `IsE1` and `IsTotaroState` are in `G9Descent/Statements.lean`. The status of G9 is open. Chapter 9 treats it, and Problem 9.2.15 states the Lean form.
+- G6 and G10 have no statement on main. The forms of G10 are an open pull request (tamnd/singularity-lean#1308).
 - G11 is `Singularity.General.G11` in `G11Arcs/PthPower.lean`. Its present form is the statement G11.3(a) for the arcs of $z^p = f$, and this form is proved as `Singularity.General.G11Arcs.g11` (Release 0.10.31). The later sub-targets of G11 are open.
 - G12 is reserved.
 

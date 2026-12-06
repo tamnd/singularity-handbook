@@ -53,7 +53,11 @@ The table gives the sub-targets that carry the arrows of the tree, with their st
 | G8.2 | the fundamental theorem from principalization | paper for $n = 4$; open in general |
 | G8.3 | principalization from embedded resolution in one dimension less | known for $n = 3$; open in general |
 | G8.4 | an isomorphism over the regular locus | known for $n = 3$; open in general |
-| G9 | resolution by alteration and descent | open |
+| G9 | resolution by alteration and descent | open; the route does not bypass G5 and G6 (Section 9.3) |
+| G9.4 | the wild-tame splitting | paper, given G9.2 and G9.6 (Section 9.1) |
+| G9.5(a)' | an action of order $p$ reaches (E1) or the state (T) of Totaro | open; Lean `Singularity.General.G9` (Release 0.10.36), in local form (Section 9.2) |
+| G9.5(a) | an action of order $p$ reaches (E1) | false for $n = 2$ and $p \ge 5$ (Theorem 9.2.13); replaced by G9.5(a)' |
+| G9.5(b) | reduction of $p$-closed foliations | known for $n \le 3$ in the forms of Theorem 3.6.1; open for $n \ge 4$ (Section 9.3) |
 | G10 | resolution by an invariant that drops | open; known for $n \le 2$ and in the form of Cossart-Piltant for $n = 3$ |
 | G11 | invariants of jets and arcs | open |
 
