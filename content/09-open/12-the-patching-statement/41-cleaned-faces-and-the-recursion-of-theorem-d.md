@@ -224,7 +224,7 @@ So $H$ is an input that is not cleaned and whose singularity is not isolated. A 
 
 Lean: none.
 
-Status: open.
+Status: open. Section 12.45 gives an invariant that drops in the steps of item 4 that follow one formal curve not in $\operatorname{Supp} G$, under a genericity condition (Theorem 12.45.5 and Corollary 12.45.6), and the items stay open.
 
 ### Exercises
 
