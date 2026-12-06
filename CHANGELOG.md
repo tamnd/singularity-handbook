@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.14.30] - 2026-12-06
+
 ### Added
 
 - Volume 9, Chapter 12 (The patching statement): Remark 12.29.27 in Section 12.29 (The log form of K1), on the preprint of Cossart, Piltant and Schober, arXiv:2611.36073v1. Its Theorem 1.6 gives $\mathrm{K1}^{\log}$, and so K1, from the open hypothesis $\mathrm{HOR}_4$, once the divisorial factor of the ideal is removed. Its Corollary 1.7 gives log principalization in dimension at most 3 at the maximal marking. Its centers can lie where the ideal is already principal, so it does not replace [CP19, Proposition 4.4], and it does not touch K2. New bibliography entries [CPS26] and [CP19] in Section 12.29.
