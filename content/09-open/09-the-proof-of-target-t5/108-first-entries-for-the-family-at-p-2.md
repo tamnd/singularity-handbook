@@ -444,7 +444,7 @@ Next we check the proved statements on the class (O) against the family. A membe
 
 1. Theorem 9.10.16, part 3, says that each field of (O) has $\lambda_1 < \infty$, $\tau \in \{1, 2\}$, $t_1, t_2 \notin \operatorname{cl}(\emptyset)$, and is algebraic over no $L_{u'}$ with $u' \in \hat F \setminus \operatorname{cl}(\emptyset)$. The family has $\lambda_1 = e_0 < \infty$ and $\tau = 2$ (F3), and $\operatorname{dist}(t_i, K_0) < \infty$, so $t_i \notin \operatorname{cl}(\emptyset)$ (Lemma 9.8.2, part 3). The last clause holds since $\tau(F) = 2$: $F$ algebraic over $L_{u'}$ would give $F \subseteq \operatorname{cl}(u')$.
 2. Corollary 9.11.9 and Theorem 9.10.16, part 5, say: if $F$ lies in (O2), then M($K_0(w, \eta)$) fails for all $w \in F$ and $\eta \in F^h$ with $F \subseteq h(K_0(w, \eta))$. This agrees with Proposition 9.108.21. Indeed, Corollary 9.11.9, part 2, says that a datum $(B, \eta)$ of a field of (O) with $\tau = 2$ needs $\operatorname{trdeg}(K_0(B)/K_0) = 2$, and $\operatorname{trdeg}(K_0(w)/K_0) = 1$.
-3. Theorem 9.10.16, part 2, says that no field of (O) satisfies one of the cases 1 to 9 of Theorem 9.7.2. For the family, cases 1 and 2 fail (Corollary 9.106.19). Cases 6 and 7 would put $F$ in the closure of one element, against $\tau(F) = 2$. Cases 3 and 4 are cell 3 and (HGP), and case 5 is a datum of Theorem 9.4.6; all three are open. Case 8 needs a root in $F^h$ of a polynomial of Setting S, and we know none. Case 9 has not been checked.
+3. Theorem 9.10.16, part 2, says that no field of (O) satisfies one of the cases 1 to 9 of Theorem 9.7.2. For the family, cases 1 and 2 fail (Corollary 9.106.19). Cases 6 and 7 would put $F$ in the closure of one element, against $\tau(F) = 2$. Cases 3 and 4 are cell 3 and (HGP), and case 5 is a datum of Theorem 9.4.6; all three are open. Case 8 needs a root in $F^h$ of a polynomial of Setting S, and we know none. Case 9 does not apply: Question 3.59.23 fixes $k = \overline{\mathbb{F}}_2$, while the family has an algebraically closed $k$ with $\operatorname{trdeg}(k/\mathbb{F}_2) = \infty$. For this $k$ the analogue of case 9 is a presentation of $F$ by a datum of Test 2 type (Definition 9.20.1), which would put $F$ in cell 3 (Corollary 9.31.8, part 1); whether one exists is open (Remark 9.109.19).
 4. The routes of Sections 9.100, 9.101 and 9.103 do not apply (Proposition 9.106.21).
 
 Status: a remark of this project from the CP1 research notes, checked by the referee report on them, with its repair, which we apply: the statement from Corollary 9.11.9 is restricted to $w \in F$ and $\eta \in F^h$ with $F \subseteq h(K_0(w, \eta))$; the last clause of Theorem 9.10.16, part 3, holds since $\tau = 2$.
@@ -522,13 +522,13 @@ All margins are at least $0.63$. Theorem 9.108.20 proves $B_s < g_{s+1}$ for eve
 
 ### What stays open
 
-1. First entries that are not additive in $t_1$ and $t_2$, for example $t_1^3$, $t_1^2 + t_1t_2$ and $t_1 + t_2^3$, and general Möbius forms, where only Lemma 9.108.7 is known. For $w = t_1 + \phi(t_2)$ with $\phi$ not additive, products of levels can fall into the residue field $k(\bar Z^{2^{M-1}})$, for example $(\bar Z^{2^{M-2}})^2$, and Lemma 9.108.11, part 4, does not apply directly.
-2. Additive forms $L(t_1) + \Phi(t_2) + \beta$ where $L$ has several terms and (NC) fails.
+1. First entries that are not additive in $t_1$ and $t_2$, for example $t_1^2 + t_1t_2$ and $t_1 + t_2^3$, and general Möbius forms, where only Lemma 9.108.7 is known. For $w = t_1 + \phi(t_2)$ with $\phi$ not additive, products of levels can fall into the residue field $k(\bar Z^{2^{M-1}})$, for example $(\bar Z^{2^{M-2}})^2$, and Lemma 9.108.11, part 4, does not apply directly. The element $t_1^3$ is not open: it lies in $E \setminus K_0$, so it fails by Proposition 9.108.5, part 2. Section 9.109 treats the polynomial first entries with a leading pair (Theorems 9.109.13, 9.109.14 and 9.109.15); in the sample member $t_1t_2$, $t_1^2 + t_1t_2$, $t_1 + t_2^3$, $t_1t_2^2$ and $t_1t_2 + u^{-5}t_2^2$ fail (Example 9.109.16).
+2. Additive forms $L(t_1) + \Phi(t_2) + \beta$ where $L$ has several terms and (NC) fails. Proposition 9.109.17 treats many of them by the leading pair.
 3. Elements of $F^h \setminus F$ as first entries of a henselian good pair. In particular: does $z_1$ lie in $F^h$? If it does, case 8 of Theorem 9.7.2 must be checked for it.
 4. (S') and (HGP) for the family, and so cell 3 against cell 4. Proposition 9.20.6 asks for every $w \in F$.
 5. A datum of Theorem 9.4.6: by Proposition 9.108.21 this is M($B(\eta)$) for a field with $\tau = 2$ and henselization $F^h$, in cell 4 unless (HGP) holds. No such field with an independent proof of M is known.
 6. Whether a member lies in (O2). Corollary 9.108.23 lists what a positive answer would give.
-7. Cases 3, 4, 5 and 8 of Theorem 9.7.2 for the family are open, and case 9 has not been checked.
+7. Cases 3, 4, 5 and 8 of Theorem 9.7.2 for the family are open, and case 9 does not apply (Remark 9.108.22, part 3).
 8. None of the statements of this section is in Lean.
 
 ### Exercises
@@ -551,7 +551,7 @@ All margins are at least $0.63$. Theorem 9.108.20 proves $B_s < g_{s+1}$ for eve
 
 ### The next step
 
-The next step is the first entries that are not additive. The residue argument of Part C works at one level $M$ and one Gauss valuation, and it needs to know the residue field of $K_0^{ac}(W)$ and the residues of $t_2$ modulo it. For $w = t_1^3$ or $w = t_1 + t_2^3$ the polynomial $W$ is not additive, and its residue is a polynomial in several powers $\bar Z^{2^{M-n}}$. One route computes the residue field of $K_0^{ac}(W)$ for such $W$ and checks whether $\bar Z^{2^{M-2}}$ or a lower residue stays outside it. A second route aims at the weaker statement that $F^h$ has no henselian good pair: by Corollary 9.108.23 this alone makes $F$ an NG base with $\tau = 2$, which is new even if M($F$) holds.
+The next step is the first entries that are not additive. The residue argument of Part C works at one level $M$ and one Gauss valuation, and it needs to know the residue field of $K_0^{ac}(W)$ and the residues of $t_2$ modulo it. For $w = t_1^2 + t_1t_2$ or $w = t_1 + t_2^3$ the polynomial $W$ is not additive, and its residue is a polynomial in several powers $\bar Z^{2^{M-n}}$. One route computes the residue field of $K_0^{ac}(W)$ for such $W$ and checks whether $\bar Z^{2^{M-2}}$ or a lower residue stays outside it. A second route aims at the weaker statement that $F^h$ has no henselian good pair: by Corollary 9.108.23 this alone makes $F$ an NG base with $\tau = 2$, which is new even if M($F$) holds. Section 9.109 takes the first route for the polynomial first entries.
 
 ### Status
 
