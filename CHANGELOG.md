@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Changed
+
+- Volume 9, Chapters 3, 6, 9 and 11: Lean lines for the results of singularity-lean on the field $F_{ex}$, the kinds and the $p$-degree of the completion (tamnd/singularity-lean#1181, #1185, #1187, #1188, #1189, #1191, #1192, #1193, #1197, #1198, #1200 and #1203). Each line names the Lean declarations, the parts they prove and the named statements they rest on, and says what is not in Lean. In Section 9.71, Theorem 9.71.8 now has the degrees of the tower, the immediacy of $F/E$ and the tower in the henselization proved in Lean, and Theorem 9.71.9 has part 7 proved and part 4 reduced to four named statements. The existence of $F_{ex}$ in Lean rests on the same four statements: Theorem 9.11.3, part 3, Theorem 9.16.2, part 1 and the first claim of part 3, and a degree claim of the second level. The other new lines are on Corollary 3.58.15, (F1) of Section 6.1, Lemmas 9.6.1 and 9.9.1, Theorems 9.11.3, 9.16.2 and 9.58.2, Lemma 9.60.1, Theorem 9.66.6 and Proposition 9.66.7, Theorem 9.77.2 and Corollaries 9.77.3 and 9.77.4, Section 9.79, Lemmas 9.85.1 and 9.85.2 and Theorems 9.85.3 and 9.85.4, Lemma 9.92.2 and Proposition 9.92.3, and Definition 11.31.1 and Lemma 11.31.3. The lists "What this section does not prove", the Status lists and the rows of the Chapter 9 introduction say what is in Lean.
+
 ## [0.14.29] - 2026-12-06
 
 ### Added

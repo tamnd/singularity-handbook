@@ -71,7 +71,7 @@ This statement is not in Lean.
 
 Status: a result of this project. It needs no hypothesis on $t_1$ over $L$, and it does not use [Du]. It comes from the round 11 research notes, and the referee report on them checked it. The proof in this section has not had an outside reading.
 
-This statement is not in Lean.
+This statement is not in Lean. For the field $F_{ex}$ of the Lean form of Setting 9.71.6, two parts of it are named statements, which are not proved (tamnd/singularity-lean#1203): part 1 is `Singularity.T5ExchangeFailureHahn.AlgebraicPartSeparable`, and the first claim of part 3 is `Singularity.T5ExchangeFailureHahn.AlgebraicPartLinearDisjoint`, in the form that a family of elements of $A(U)$ that is linearly independent over $N(U)$ stays linearly independent over $L$. `Singularity.T5ExchangeFailureHahn.separablePartDegree_of` proves from these two the consequence of part 3 that the Lean proof of Theorem 9.71.9, part 4, uses: if $[A(U) : N(U)] = \infty$, then $L \cdot A(U)$ is infinite over $L$ (the named statement `Singularity.T5ExchangeFailureHahn.SeparablePartDegree`, tamnd/singularity-lean#1197). `AlgebraicPartSeparable` and `AlgebraicPartLinearDisjoint` are two of the four named statements on which the Lean proof that $F_{ex}$ exists rests (see the Lean line of Theorem 9.71.8).
 
 *Proof.* (1) The element $t_1$ is transcendental over $U$, so $F = U(t_1)$ is purely transcendental over $U$, hence separable over $U$. The extension $F^h/F$ is separable algebraic. By the transitivity of separability [Lan02, Chapter VIII, Section 4], $F^h/U$ is separable. So each element of $F^h$ that is algebraic over $U$ is separable algebraic over $U$, hence over $N(U)$.
 
@@ -523,7 +523,7 @@ A secondary target goes the other way. By Proposition 9.16.24, FIN at each $k(x,
 - A reading inside the project (research notes, round 11, with a referee report on them) checked the proofs of these statements in an earlier form. This section makes these repairs. Proposition 9.16.7 uses Dutta's set $\nu(t_1 - U^{ac})$ in place of $\nu(t_1 - U)$, with Fact C, case (b), for the missing step. Corollary 9.16.12 cites Theorem 9.11.10, part 2, and Corollary 9.11.6, part 1, for the types. Proposition 9.16.14, part 1, uses [Du, Theorem 1.1] to compute the induced valuation on $L(Y)$ in $\mathbb{M}$. Proposition 9.16.24, part 1, first passes to the separable field $A_Y$, because $A(U)$ need not be separable over $N(U)$ when $u \ne t_2$. Proposition 9.16.25 covers only the steps in $K_0^{ac} \cdot N(U)$. Remark 9.16.21, item 5, proves that $K^*$ has an infinite separable algebraic extension. Remark 9.16.22, item 6, states the hypotheses of [Kuh19, Theorem 1.4] correctly. The authors of [DG] are A. Dutta and R. Ghosh.
 - The notes contain discussions of the subclasses of (O) and of possible counterexamples (Sections 3 and 4 of the notes). The referee report asks that they stay out of the main text. We keep only the short Remarks 9.16.22 and 9.16.26.
 - No outside expert has read this section.
-- None of these statements is in Lean.
+- None of these statements is in Lean. For the field $F_{ex}$ of the Lean form of Setting 9.71.6, Theorem 9.16.2, part 1, and the first claim of part 3 are named statements in Lean, which are not proved, and Lean proves from them a consequence of part 3 (tamnd/singularity-lean#1197 and #1203).
 
 ### Notes and references
 

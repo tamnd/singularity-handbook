@@ -59,7 +59,7 @@ The invariant $\tau$ measures how many elements are needed to reach $F$ by closu
 
 Status: a result of this project from the a8 research notes, checked by the referee report on them. Part 3 names one big field for $K$ and for $\iota(F)$, and it uses that $\tau$ does not depend on the big field, as the report asks.
 
-This statement is not in Lean.
+Lean: the first claim is `Singularity.T5TauAlgebraic.forall_memClosure_iff_of_isAlgebraic` (tamnd/singularity-lean#1189). In Lean the closures $\operatorname{cl}(B)$ are taken in an algebraically closed field $\Omega$ with a valuation, not in a big field $\mathbb{M}$, and $S$ is a subfield $B$ of $\Omega$. The proof uses only that $\operatorname{cl}(B)$ is algebraically closed in $\Omega$ (Lemma 9.8.2, part 1). `Singularity.T5TauAlgebraic.isInClosure_iff_forall_memClosure` and `Singularity.T5TauAlgebraic.isInClosure_iff_of_isAlgebraic` are the forms for fields $F$ and $G$ with $\Omega$ algebraic over both. The equality $\tau_x(F) = \tau_x(G)$ is in Lean only for the value $1$, with $\tau$ as in Definition 9.8.1: `Singularity.T5TauAlgebraic.isTauOneIn_iff_of_isAlgebraic`. Part 1 follows in this form. Of part 2, Lean has the case of the field $K' = K_0(t'_1, t'_2)$ of a henselian presentation: `Singularity.T5TauAlgebraic.isTauOneIn_fieldIn_iff` proves that $\tau(K') = 1$ if and only if $\tau_x(F) = 1$, and `Singularity.T5TauAlgebraic.isTauOneIn_fieldIn` gives $\tau(K') = 1$ on $(\mathrm O)_G$ with no use of Theorem 9.8.4. Part 3, which compares two big fields, is not in Lean.
 
 *Proof.* If $G \subseteq \operatorname{cl}(S)$, then $F \subseteq \operatorname{cl}(S)$. Conversely, let $F \subseteq \operatorname{cl}(S)$. The field $\operatorname{cl}(S)$ is algebraically closed (R4), so it contains each element of $\mathbb{M}$ that is algebraic over it. Each element of $G$ is algebraic over $F$, so it lies in $\operatorname{cl}(S)$. The invariant is defined by the conditions $F \subseteq \operatorname{cl}(\emptyset)$ and $F \subseteq \operatorname{cl}(u)$ for some $u \in \mathbb{M}$, so $\tau_x(F) = \tau_x(G)$.
 
@@ -378,7 +378,7 @@ The descent problem now sits at $\tau = 1$. Proposition 9.60.13 reduces it, for 
 - Proposition 9.60.3, part 3, is known in substance (Theorem 9.2.4 and [KK09, Theorem 1.5]).
 - Propositions 9.60.10 and 9.60.13 and Corollary 9.60.11 are relative to Theorem 4.1.2, as Theorem 9.5.16 is.
 - The corrections of Part F come from the a8 research notes (E1 and E2) and from the referee report on them (F1 to F4). The report confirmed E1 and E2.
-- None of the statements of this section is in Lean.
+- In Lean (tamnd/singularity-lean#1189): Lemma 9.60.1, with the closures in an algebraically closed field $\Omega$ and $\tau$ compared only at the value $1$, without part 3. The Lean line of the lemma gives the details. The other statements of this section are not in Lean.
 - No outside expert has read this section.
 
 ### Notes and references

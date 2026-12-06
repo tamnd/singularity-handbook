@@ -64,7 +64,7 @@ Corollary 9.10.10 says that (C) holds if and only if $F$ is algebraic over some 
 
 Status: a result of this project, with the cited input of Proposition 9.8.6, Lemmas 9.8.18 and 9.8.19, Lemma 9.10.1, Theorem 9.10.3, Theorem 9.10.9 and Corollary 9.10.10. Through Theorem 9.10.9 it rests on Theorem 4.1.2 and Theorem 3.57.5. The proof in this section has not had an outside reading.
 
-This statement is not in Lean.
+This statement is not in Lean. For the field $F_{ex}$ of the Lean form of Setting 9.71.6, the parts of part 3 that the Lean proof of Theorem 9.71.9, part 4, uses are the named statement `Singularity.T5ExchangeFailureHahn.CriterionPartThree` (tamnd/singularity-lean#1192). It is not proved. It says: if $F \subseteq L_V$ for an element $V \in \hat F$, then $t_1 \notin \hat F^p(x)$ or $t_2 \notin \hat F^p(x)$, and for each such $t_i$ the field $\hat F$ is finite and separable over $L_{t_i}$. It is one of the four named statements on which the Lean proof that $F_{ex}$ exists rests (see the Lean line of Theorem 9.71.8).
 
 *Proof.* (1) The map $y \mapsto y^p$ is a bijection of $\hat F$ onto $\hat F^p$ with $\nu(y^p) = p\nu(y)$. So $\hat F^p$ is complete. The $p$-th powers of $x_1, \dots, x_m, t_1, t_2$ lie in $\hat F^p$, so $\hat F^p(x, t_1, t_2)$ is finite over $\hat F^p$, and it is complete. It contains $k = k^p$, because $k$ is perfect, and it contains $x$, $t_1$ and $t_2$. So it contains $F$. It is closed and $F$ is dense in $\hat F$, so it is $\hat F$.
 
@@ -387,7 +387,7 @@ Section 9.71 transfers the mechanism to the data of T5-R. The field of Theorem 9
 - Corollary 9.11.6, parts 3 and 4, are relative to the definition of the types and to Case A of [Du, Section 4]. Proposition 9.11.14, parts 4 and 5, and the parts of Theorem 9.11.17 that use them, are relative to [Du, Proposition 1.5].
 - Examples 9.11.5, 9.11.7 and 9.11.16 are computations. Theorem 9.11.17 is a description of the open part. Questions 9.11.18 to 9.11.21 are open.
 - A reading inside the project (research notes, round 6, with a referee report on them) checked the proofs of all statements of this section in an earlier form, and found no false statement. Its repairs are in this text. First, the comparison with the types of Dutta needs no hypothesis on the breadth (Corollary 9.11.6, part 3), and an earlier sentence that the two notions can differ at a finite breadth was false and is removed. Second, the swap needs the two lines on $\lambda'_1$ and $\lambda'_2$ (Theorem 9.11.10, part 1). Third, [Du, Proposition 1.5] holds for each extension of the valuation, so the comparison of valuations in Proposition 9.11.14, part 4, is not needed. It also shortened the proof of Theorem 9.11.3, part 3, to one use of Theorem 9.10.3, and it added the reason for Proposition 9.11.15. No outside expert has read this section.
-- None of these statements is in Lean.
+- None of these statements is in Lean. Theorem 9.11.3, part 3, for the field $F_{ex}$ of the Lean form of Setting 9.71.6, is the named statement `Singularity.T5ExchangeFailureHahn.CriterionPartThree` (tamnd/singularity-lean#1192), which is not proved.
 
 ### Notes and references
 
