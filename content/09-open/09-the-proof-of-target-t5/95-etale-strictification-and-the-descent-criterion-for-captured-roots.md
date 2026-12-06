@@ -57,7 +57,7 @@ The map $S \to T$ is local, because $\mathfrak{m}_S = \mathfrak{m}_\nu \cap S \s
 
 1. $\mathfrak{m}_ST = \mathfrak{m}_T$, both residue fields are $k$, and $T$ is faithfully flat over $S$. Hence $T \cap F = S$, $T^\times \cap F = S^\times$, $bT \cap S = bS$ for each $b \in S$, and $\dim S = \dim T$.
 2. $T$ is regular if and only if $S$ is regular. Then each regular system of parameters of $S$ is a regular system of parameters of $T$, and the natural map $\mathfrak{m}_S/\mathfrak{m}_S^2 \to \mathfrak{m}_T/\mathfrak{m}_T^2$ is an isomorphism.
-3. Let $T$ be regular, and let $z$ be a prime element of $T$. Then $zT \cap S = \pi S$ for a prime element $\pi$ of $S$. Moreover $\pi T = \varepsilon q_1 \cdots q_r$ with $\varepsilon \in T^\times$ and pairwise non-associate prime elements $q_i$ of $T$, one of which is associate to $z$. The ideals $q_iT$ are exactly the primes of height one of $T$ over $\pi S$. For each $i$ the discrete valuation $v_{q_i}$ of $G$ restricts on $F$ to $v_\pi$.
+3. Let $T$ be regular, and let $z$ be a prime element of $T$. Then $zT \cap S = \pi S$ for a prime element $\pi$ of $S$. Also, $\pi T = \varepsilon q_1 \cdots q_r$ with $\varepsilon \in T^\times$ and pairwise non-associate prime elements $q_i$ of $T$, one of which is associate to $z$. The ideals $q_iT$ are exactly the primes of height one of $T$ over $\pi S$. For each $i$ the discrete valuation $v_{q_i}$ of $G$ restricts on $F$ to $v_\pi$.
 4. For each prime $\mathfrak{P}$ of height one of $T$, the extension $\kappa(\mathfrak{P})/\kappa(\mathfrak{P} \cap S)$ is finite and separable.
 5. If $T$ is an isolated local ring of $G$, then $(T \cap F, T)$ is an étale pair.
 
@@ -278,7 +278,7 @@ $$P(W) = \frac{Q(a + dW)}{d\,Q'(a)}, \qquad \Phi(X) = \frac{Q(z_0 + dX)}{d\,Q'(z
 
 1. $a \in F^h$. Put $E' = E(a)$ and $F' = F(a)$. Then $F' \in \operatorname{Ext}(F)$, $[F' : F] = n$, $F' = E'(t)$, and $t$ is transcendental over $E'$.
 2. $P(W) = W + \sum_{j=2}^nc_jW^j$ with $c_j \in E'$ and $\nu'(c_j) > 0$. Also $\Phi(X) = P(\ell u + X)/P'(\ell u)$, $\Phi \in \mathcal{O}_F[X]$, its reduction is $X$, and $\Phi(-1) \in \mathcal{O}_F^\times$.
-3. $\beta \in F'$, $F' = F(\beta)$, and $\Psi$ is the minimal polynomial of $\beta$ over $F$. It is monic, $\Psi \in \mathcal{O}_F[X]$, and its reduction is $X^{n-1}(X - 1)$. Moreover $\nu'(\beta - 1) > 0$, and $\bar\nu(\beta') > 0$ for each other root $\beta'$ of $\Psi$. We call $\beta$ the separator.
+3. $\beta \in F'$, $F' = F(\beta)$, and $\Psi$ is the minimal polynomial of $\beta$ over $F$. It is monic, $\Psi \in \mathcal{O}_F[X]$, and its reduction is $X^{n-1}(X - 1)$. Also, $\nu'(\beta - 1) > 0$, and $\bar\nu(\beta') > 0$ for each other root $\beta'$ of $\Psi$. We call $\beta$ the separator.
 
 Status: a result of this project from the audit of an external note, checked by the referee of that audit, not yet refereed separately. The external note treats the degree $p$. The degree $n$ is written for this section. It rests on Lemma 9.5.27.
 

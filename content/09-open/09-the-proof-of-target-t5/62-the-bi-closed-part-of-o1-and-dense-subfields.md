@@ -130,7 +130,7 @@ Part A shows that a dense subfield of smaller transcendence degree needs a deriv
 1. $E'^h = F^h$, $\hat E' = \hat F$, and $F/E'$ is finite.
 2. $(x, u, v)$ are data of T5-R for $E'$, with $\lambda_1(E') < \infty$ and $v$ of algebraic type over $K_0(u)$.
 3. $E'$ lies in (O).
-4. If M($E'$) holds, then M($F$) holds, $E'$ lies in (O1-bi), and $F \subseteq \operatorname{cl}(u) \cap \operatorname{cl}(v)$. If moreover $[\hat F : \hat F^p] = p^{m+2}$, then $E'$ lies in (O1-bi, cont).
+4. If M($E'$) holds, then M($F$) holds, $E'$ lies in (O1-bi), and $F \subseteq \operatorname{cl}(u) \cap \operatorname{cl}(v)$. If also $[\hat F : \hat F^p] = p^{m+2}$, then $E'$ lies in (O1-bi, cont).
 
 Status: a result of this project from the n2 research notes, checked by the referee report on them. Not in Lean. The report notes that the proof needs the form $K_0(u, v)$, and Proposition 9.62.6 treats general subfields.
 
@@ -282,7 +282,7 @@ The definition of (O) does not exclude such a base. Let $F$ lie in (O), and let 
 
 The second route is the dense purely inseparable step.
 
-**Proposition 9.62.11 (the dense purely inseparable step).** Assume the data of T5-R, and let $\partial_2$ be not continuous. Then $P_2 = K_0(t_1, t_2^p)$ is dense in $F$, $F = P_2(t_2)$, $t_2^p \in P_2$ and $t_2 \notin P_2$. So M($F$) follows from M($P_2$) and a positive answer to Question 3.45.16 for $(P_2, t_2)$. The same holds for $\partial_1$ with $P_1 = K_0(t_1^p, t_2)$ and $t_1$. Moreover $(x, t_1, t_2^p)$ are data of Target T5 for $P_2$, and data of T5-R when $F$ lies in (O) (Proposition 9.72.13), with $\hat P_2 = \hat F$. If $F$ lies in (O), then (C) fails for $P_2$.
+**Proposition 9.62.11 (the dense purely inseparable step).** Assume the data of T5-R, and let $\partial_2$ be not continuous. Then $P_2 = K_0(t_1, t_2^p)$ is dense in $F$, $F = P_2(t_2)$, $t_2^p \in P_2$ and $t_2 \notin P_2$. So M($F$) follows from M($P_2$) and a positive answer to Question 3.45.16 for $(P_2, t_2)$. The same holds for $\partial_1$ with $P_1 = K_0(t_1^p, t_2)$ and $t_1$. Also, $(x, t_1, t_2^p)$ are data of Target T5 for $P_2$, and data of T5-R when $F$ lies in (O) (Proposition 9.72.13), with $\hat P_2 = \hat F$. If $F$ lies in (O), then (C) fails for $P_2$.
 
 Status: a result of this project from the n2 research notes, checked by the referee report on them. Not in Lean. The last two claims are the observation of the report. Whether $P_2$ has a datum of Theorem 9.4.6 is open, so M($P_2$) is a real hypothesis.
 
@@ -321,7 +321,7 @@ Since $\nu(m_n) = N_n\zeta$, condition (M4) holds for all large $N_n$. Condition
 
 1. $\operatorname{trdeg}_kE' = m + 1$, and $F = E'(x_1)$ with $x_1$ transcendental over $E'$. In particular $K_0 \not\subseteq E'$.
 2. $D$ is not continuous.
-3. If $x_1$ lies in the closure of $E'$, then $E'$ is dense in $F$, and $\nu(E'^\times) = \Gamma$. If moreover $m = 2$, then M($F$) holds.
+3. If $x_1$ lies in the closure of $E'$, then $E'$ is dense in $F$, and $\nu(E'^\times) = \Gamma$. If also $m = 2$, then M($F$) holds.
 4. If $F$ lies in (O), then it lies in (O1-bi, disc).
 
 Status: a result of this project from the n2 research notes, checked by the referee report on them. Not in Lean. Part 2 is in the form that the report gives: the notes proved only that $D$ is not bounded, and the report showed that the same argument gives that $D$ is not continuous. Whether $x_1$ lies in the closure of $E'$ is open.

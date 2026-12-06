@@ -65,7 +65,7 @@ This statement is not in Lean.
 
 The next lemma is the key fact. Purely inseparable approximation is invisible to the Galois group of a complete field.
 
-**Lemma 9.80.3 (the closed perfect hull meets the separable closure in the field).** Let $L_0 \subseteq \mathbb{M}$ be a complete subfield, and let $L_0^{sep}$ be the separable closure of $L_0$ in $\mathbb{M}$. Then $P(L_0) \cap L_0^{sep} = L_0$. Moreover:
+**Lemma 9.80.3 (the closed perfect hull meets the separable closure in the field).** Let $L_0 \subseteq \mathbb{M}$ be a complete subfield, and let $L_0^{sep}$ be the separable closure of $L_0$ in $\mathbb{M}$. Then $P(L_0) \cap L_0^{sep} = L_0$. Also:
 
 1. If $a \in P(L_0)$ is algebraic over $L_0$, then $a^{p^n} \in L_0$ for some $n \ge 0$.
 2. Let $L_0^r$ be the ramification field of $L_0$ in $\mathbb{M}$. Then the closure of $(L_0^r)^{1/p^\infty}$ meets $L_0^{sep}$ in $L_0^r$.

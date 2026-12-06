@@ -460,7 +460,7 @@ For representatives of degree at most $p$ with middle indices, the region (c) is
 - $\xi < \chi$. Then $[G(W)]_L$ contains a t-coordinate of $L$ over $B$ with the distance $\xi$.
 - $\xi \ge \chi$. Then $[G(W)]_L$ is an unattained obstruction: $D_B(G(W)) = \chi$ is not attained, and the class contains no t-coordinate of $L$ over $B$.
 
-Moreover $\xi < \rho$. If $G$ has no middle index, then $\rho = \infty$, and the corollary is Theorem 9.32.19.
+Also, $\xi < \rho$. If $G$ has no middle index, then $\rho = \infty$, and the corollary is Theorem 9.32.19.
 
 Status: a result of this project from the p8 research notes, checked by the referee report on them. The inequality $\xi < \rho$ is a remark of the report.
 

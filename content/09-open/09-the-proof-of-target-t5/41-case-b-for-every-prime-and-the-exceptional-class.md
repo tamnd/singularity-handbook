@@ -240,7 +240,7 @@ Let $R = \{\rho_0\}$ have one element. Then $L$ has the immediate purely insepar
    - $\nu(a') \ge b$;
    - $\nu(a') < b$ and $\nu(a') \notin p\Gamma_0$.
 
-   Moreover, put $P_0 = \{h/p^j : h \in \operatorname{supp}(a) \cap (-\infty, b),\ j \ge 1,\ h/p^j \in \Gamma_0\}$. Then $a'$ and $a$ have the same coefficient at every exponent outside $(\operatorname{supp}(a) \cap (-\infty, b)) \cup P_0$.
+   Also, put $P_0 = \{h/p^j : h \in \operatorname{supp}(a) \cap (-\infty, b),\ j \ge 1,\ h/p^j \in \Gamma_0\}$. Then $a'$ and $a$ have the same coefficient at every exponent outside $(\operatorname{supp}(a) \cap (-\infty, b)) \cup P_0$.
 
 Status: a result of this project from the research notes of round 30, checked by the referee report on them, after a repair, which we apply: part 2 allows $b \le 0$, and the set $P_0$ contains only the numbers $h/p^j$ that lie in $\Gamma_0$, so that it is finite.
 

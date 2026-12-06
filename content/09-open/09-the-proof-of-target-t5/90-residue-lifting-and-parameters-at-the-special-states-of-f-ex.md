@@ -420,7 +420,7 @@ The next proposition shows that case 1 is rare: it forces $b'$ to be very small.
 
 **Proposition 9.90.24 (the size of $\lambda_c$).** In case 1 of Proposition 9.90.23,
 $$N\lambda_c \le \nu(\pi) < \nu(t_1 - b_n) = n\zeta + \theta_n + \sigma_{n+1}.$$
-At the smallest choice and $n = 2$ this gives $\lambda_c < 2.00783/256 < 1/127$. At the level $n$ the bound is $(n\zeta + \theta_n + \sigma_{n+1})/N_n$, and at the smallest choice it is less than $(n + 1)/256^{n-1}$. For $c = 0$ and $\pi = x_1^2$, case 1 needs $256\varepsilon_0 \le 2$. If moreover $x_1 \in C$, it needs $256\varepsilon_0 \le 1$.
+At the smallest choice and $n = 2$ this gives $\lambda_c < 2.00783/256 < 1/127$. At the level $n$ the bound is $(n\zeta + \theta_n + \sigma_{n+1})/N_n$, and at the smallest choice it is less than $(n + 1)/256^{n-1}$. For $c = 0$ and $\pi = x_1^2$, case 1 needs $256\varepsilon_0 \le 2$. If also $x_1 \in C$, it needs $256\varepsilon_0 \le 1$.
 
 Status: a result of this project from the h1b research notes, checked by the referee report on them, which found it correct. It rests on Setting 9.71.6, (T4), and Propositions 9.90.22 and 9.90.23.
 

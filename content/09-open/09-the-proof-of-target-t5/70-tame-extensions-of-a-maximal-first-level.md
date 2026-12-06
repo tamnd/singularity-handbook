@@ -185,7 +185,7 @@ Over an algebraically maximal $B$, the proof shows that the first item of (BAL) 
 
 **Corollary 9.70.8 (when a representative gives a t-coordinate).** In the setting of Theorem 9.70.7:
 
-1. Assume that for some $b \in B$ the class $[a_0(b)]_B$ is trivial, that is, the representative has a $B$-point, or that it is ramified with a largest value different from $r_b$. Then $[g]_L$ contains a t-coordinate $V$ of $L$ over $B$. If moreover $B = E_z$ with $z \in L$, and $L$ is immediate over $K_0$, then Proposition 9.59.20, part 2, applied to the frame $(E_z, L, V)$ and the representative $V$, gives a frame $(E_z, L(\theta), \theta')$ with $L(\theta) = h(k(x, z, \theta'))$. Over $k(y)$ the same holds by Proposition 9.59.20, part 3.
+1. Assume that for some $b \in B$ the class $[a_0(b)]_B$ is trivial, that is, the representative has a $B$-point, or that it is ramified with a largest value different from $r_b$. Then $[g]_L$ contains a t-coordinate $V$ of $L$ over $B$. If also $B = E_z$ with $z \in L$, and $L$ is immediate over $K_0$, then Proposition 9.59.20, part 2, applied to the frame $(E_z, L, V)$ and the representative $V$, gives a frame $(E_z, L(\theta), \theta')$ with $L(\theta) = h(k(x, z, \theta'))$. Over $k(y)$ the same holds by Proposition 9.59.20, part 3.
 2. If the representative satisfies (Sm) in some frame $(B, L, W_b)$, then $[g]_L$ contains a t-coordinate of $L$ over $B$.
 3. For each $b \in B$, the class $[a_0(b)]_B$ is trivial or ramified. It is never a defect class. Compare Example 9.59.29, part 4, where the base $N_1$ fails (i).
 4. Assume (SHI). Let $\wp(\theta) = g$ be a defect step over $N_2$ whose class meets $V_1$ and $V_2$ and is in the configuration (D-aa) of Section 9.40. If $B_2$ is algebraically maximal, then $[g]_{N_2}$ contains no t-coordinate of $N_2$ over $B_2$, and every representative of degree $p$ form of $[g]_{N_2}$ in every frame $(B_2, N_2, W)$ satisfies (BAL). The same holds with $N_1$ in place of $B_2$. For data of T5-R in cell 4 the hypothesis fails: neither $B_2 = E_{t_2}$ nor $N_1 = E_{t_1}$ is algebraically maximal (Proposition 9.59.8).
@@ -211,7 +211,7 @@ Part 4 answers the last question of the (DEG-p) paragraph of Remark 9.59.24 for 
    - ($\beta$) $[g]_L$ contains a t-coordinate of $L$ over $B$.
    - ($\gamma$) In some frame $(B, L, W')$, the class $[g]_L$ has a representative of degree $p$ form that does not satisfy (BAL).
 
-   If moreover $B = E_z$ with $z \in L$ and $L$ immediate over $K_0$, or $B = h(k(y, z))$ with $z \in L$ and $L$ immediate over $k(y)$, then they are also equivalent to ($\delta$): $z$ is a partner of the step.
+   If also $B = E_z$ with $z \in L$ and $L$ immediate over $K_0$, or $B = h(k(y, z))$ with $z \in L$ and $L$ immediate over $k(y)$, then they are also equivalent to ($\delta$): $z$ is a partner of the step.
 2. Let $s_1 \in N_2$ satisfy (FD) and (i), let $N_2/N'$ be separable, and fix a tower of Theorem 9.59.22, part 1. Then (DEG-p) holds for the tower if and only if (PART) holds for it.
 3. Question 9.59.26, read for bases with the value group $\Gamma'$ and the residue field $k$, has a positive answer if and only if (PART$\forall$) holds.
 

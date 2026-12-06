@@ -1,7 +1,7 @@
 ---
 title: The isomorphism clause and a new case of K2
 nodes: [SG000000BQ, SG000000C1, SG000000C5, SG000000C9, SG000000CC]
-sources: [Har, Liu, Mat, CLS, Hir64, CP08, CP09, CP19, AKMW02, Wło03, AT19, Oda88, Mor96, AMR99, Mat00, Mat00a, Eck01, Kar03, DSK11, Mac21, Cut04]
+sources: [Har, Liu, Mat, CLS, Hir64, CP08, CP09, CP19, AKMW02, Wlo03, AT19, Oda88, Mor96, AMR99, Mat00, Mat00a, Eck01, Kar03, DSK11, Mac21, Cut04]
 status: drafted
 drafted_by: writer
 reviewed_by: []
@@ -410,12 +410,12 @@ Status: a remark. It is proved given the cited results. We did not write out the
 **Remark 12.23.27 (the literature on strong factorization).** We record the status of the factorization results that the research note on item 5 consulted. We read the statements and the abstracts. We did not check the proofs.
 
 - The strong factorization conjecture of Oda [Oda88, Section 1.6] is open. [AKMW02] states it as Conjecture 0.2.1, and Section 0.5 there says that it stands unproven, even in dimension 3. [AT19, Section 1.2] says that strong factorization is not known even for toric threefolds. [DSK11] says that it is open in general in dimension at least 3, and proves some special cases.
-- Morelli [Mor96] proposed proofs of weak and strong toric factorization. Karu found a gap in the strong part. Włodarczyk [Wło03, introduction] and [AKMW02, Section 0.5] record this.
+- Morelli [Mor96] proposed proofs of weak and strong toric factorization. Karu found a gap in the strong part. Włodarczyk [Wlo03, introduction] and [AKMW02, Section 0.5] record this.
 - [AMR99] gives an algorithm for strong toric factorization in its Section 7. The erratum [Mat00], by Matsuki alone, says that Proposition 7.8 of [AMR99] does not preserve the condition $(\ast)$, as Karu pointed out, so the algorithm for strong factorization in Section 7 does not work. The erratum gives a counterexample in dimension 3.
 - Eckl's paper [Eck01] was withdrawn by the author on 7 May 2001, because of a counterexample to its step 6.2 found by Karu. It is not a proof.
 - [Mac21] proves strong factorization for pairs of smooth fans that refine the braid arrangement fan. [Kar03] proves local strong factorization of toric birational maps.
 - [Cut04, Corollary 1.5] shows that the conjecture of Oda for toric 3-folds implies the strong factorization conjecture of Abhyankar and Hironaka for complete 3-folds in characteristic 0.
-- [AKMW02] and [Wło03] prove weak factorization in characteristic 0. [Mat00a] is a set of lectures on the proof of [AKMW02].
+- [AKMW02] and [Wlo03] prove weak factorization in characteristic 0. [Mat00a] is a set of lectures on the proof of [AKMW02].
 
 None of these results gives an isomorphism clause for a resolution of a 4-fold in characteristic $p$.
 
@@ -480,7 +480,7 @@ To sum up, item 5 is still open. This section proves that it is implied by an is
 - [CP09] V. Cossart and O. Piltant, Resolution of singularities of threefolds in positive characteristic II, J. Algebra 321 (2009), 1836-1976. Used: with [CP08], in Remark 12.23.26.
 - [CP19] V. Cossart and O. Piltant, Resolution of singularities of arithmetical threefolds, J. Algebra 529 (2019), 268-535, arXiv:1412.0868. Used: Theorem 1.1 (through Theorem 7.7.19) and Proposition 4.4 (principalization of regular excellent schemes of dimension 3), in Remark 12.23.26.
 - [AKMW02] D. Abramovich, K. Karu, K. Matsuki and J. Włodarczyk, Torification and factorization of birational maps, J. Amer. Math. Soc. 15 (2002), no. 3, 531-572, arXiv:math/9904135. Used: Theorem 0.1.1, Conjecture 0.2.1 and Section 0.5, in Remarks 12.23.23 and 12.23.27.
-- [Wło03] J. Włodarczyk, Toroidal varieties and the weak factorization theorem, Invent. Math. 154 (2003), 223-331, arXiv:math/9904076. Used: the introduction, in Remark 12.23.27.
+- [Wlo03] J. Włodarczyk, Toroidal varieties and the weak factorization theorem, Invent. Math. 154 (2003), 223-331, arXiv:math/9904076. Used: the introduction, in Remark 12.23.27.
 - [AT19] D. Abramovich and M. Temkin, Functorial factorization of birational maps for qe schemes in characteristic 0, Algebra Number Theory 13 (2019), 379-424, arXiv:1606.08414. Used: Theorem 1.2.1, Theorem 1.3.3, part 2, Theorem 1.4.1 and Hypothetical Statements 2.2.13 and 2.3.6, in Remark 12.23.23; Section 1.2, in Remark 12.23.27.
 - [Oda88] T. Oda, Convex Bodies and Algebraic Geometry, Springer, 1988, Section 1.6. Used: the statement of the conjecture, in Remark 12.23.27.
 - [Mor96] R. Morelli, The birational geometry of toric varieties, J. Algebraic Geom. 5 (1996), 751-782. Used: in Remark 12.23.27.

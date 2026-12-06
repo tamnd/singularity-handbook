@@ -59,7 +59,7 @@ The first lemma extends Lemma 9.38.1, part 2, from an element $\vartheta$ with $
 
 **Lemma 9.40.1 (an attained distance of an algebraic element).** Let $(B, L, W)$ be a frame, and let $\eta \in \tilde\Omega$ be algebraic over $L$. Assume that $\delta = \operatorname{dist}(\eta, B)$ is finite and attained at some $b_0 \in B$.
 
-1. (E2') $\delta \notin \Gamma$. If moreover $\eta^p \in L$, then $p\delta \in \Gamma \setminus p\Gamma$.
+1. (E2') $\delta \notin \Gamma$. If also $\eta^p \in L$, then $p\delta \in \Gamma \setminus p\Gamma$.
 2. $(A_L^{att})$ $\nu(\eta - c) \le \delta$ for every $c \in L$.
 
 Status: a result of this project from the research notes p10, checked by the referee report on them. The report notes that part 1 is slightly more general than Lemma 9.38.1, part 2, where $\vartheta^p \in B$.
@@ -379,7 +379,7 @@ So the separated part of $(D\beta\beta)$ of Remark 9.38.11 and the open case of 
 
 Theorem 9.38.18 sorts the polynomial representatives of a class in one frame. At the level of a step we can use both frames at once. The next proposition says where the representatives of a step can lie if the step has no standard partner.
 
-**Proposition 9.40.16 (the cells of a step without a standard partner).** Assume (Ind). Let $\wp(\theta) = g$ be a defect step over $N_2$, and assume that (Alt3) fails with the partner $t_1$ and with the partner $t_2$. Then (Bal) holds: $s_g = D_{N_1}(g) = D_{B_2}(g)$. Moreover:
+**Proposition 9.40.16 (the cells of a step without a standard partner).** Assume (Ind). Let $\wp(\theta) = g$ be a defect step over $N_2$, and assume that (Alt3) fails with the partner $t_1$ and with the partner $t_2$. Then (Bal) holds: $s_g = D_{N_1}(g) = D_{B_2}(g)$. Also:
 
 1. In $\mathcal{F}_1$, no element of $[g]_{N_2}$ has a distance to $B_2$ greater than $s_g$, and $[g]_{N_2}$ contains no t-coordinate of $N_2$ over $B_2$. The same holds in $\mathcal{F}_2$ with $N_1$ in place of $B_2$.
 2. In neither standard frame does a polynomial representative give the conclusion (T) or (Mb) of Definition 9.38.17, or lie in the region (a) of Theorem 9.36.13.
@@ -408,7 +408,7 @@ Termination of peeling. Peeling with an error (Section 9.38, the list after Prop
 
 The attained obstruction gives a clean statement at the level of a step. It needs only (Ind).
 
-**Proposition 9.40.17 ((A4) in a step).** Assume (Ind). Let $\wp(\theta) = g$ be a defect step over $N_2$ with a polynomial representative $F(t_1)$, $F \in B_2[X]$, in the frame $\mathcal{F}_1$, such that $F$ is in the region (A4) of Theorem 9.38.18 with $\delta_1$ attained and $\chi_1 < 0$. Then $D_{B_2}(g) = \chi_1$, it is attained, (Alt3) fails with the partner $t_2$, and $D_{N_1}(g) = s_g \le \chi_1$. Moreover:
+**Proposition 9.40.17 ((A4) in a step).** Assume (Ind). Let $\wp(\theta) = g$ be a defect step over $N_2$ with a polynomial representative $F(t_1)$, $F \in B_2[X]$, in the frame $\mathcal{F}_1$, such that $F$ is in the region (A4) of Theorem 9.38.18 with $\delta_1$ attained and $\chi_1 < 0$. Then $D_{B_2}(g) = \chi_1$, it is attained, (Alt3) fails with the partner $t_2$, and $D_{N_1}(g) = s_g \le \chi_1$. Also:
 
 - if $s_g < \chi_1$, then (Alt3) holds with the partner $t_1$;
 - otherwise $s_g = \chi_1 = D_{N_1}(g) = D_{B_2}(g)$, which is (Bal).

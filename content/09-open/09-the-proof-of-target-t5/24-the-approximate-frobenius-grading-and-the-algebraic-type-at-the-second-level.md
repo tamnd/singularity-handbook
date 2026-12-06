@@ -363,7 +363,7 @@ Part 3 does not leave room for a henselian good pair with its first coordinate f
 - (i) $N_2$ has a henselian good pair, that is, the conclusion of (TERM) holds for $F$.
 - (ii) There are $s_1, s_2 \in N_2$ such that $(x, s_1, s_2)$ are data of T5-R for $k(x, s_1, s_2)$ that lie in cell 2, and $h(k(x, s_1, s_2)) = N_2$.
 
-Moreover, each henselian good pair $(t'_1, t'_2)$ for $N_2$ has $\operatorname{dist}(t'_1, K_0) < \infty$ and $\operatorname{dist}(t'_2, k(x, t'_1)) < \infty$, and $t'_2$ has the transcendental type over $k(x, t'_1)$ and is not dense over it. The implication from (ii) to (i) does not use $\tau(F) = 2$.
+Also, each henselian good pair $(t'_1, t'_2)$ for $N_2$ has $\operatorname{dist}(t'_1, K_0) < \infty$ and $\operatorname{dist}(t'_2, k(x, t'_1)) < \infty$, and $t'_2$ has the transcendental type over $k(x, t'_1)$ and is not dense over it. The implication from (ii) to (i) does not use $\tau(F) = 2$.
 
 Status: a result of this project, elementary. The proof in this section has not had an outside reading.
 
@@ -462,7 +462,7 @@ Let $F'$ be an immediate purely inseparable extension of $N_2$ of degree $p$ ins
 - (a) $F' = h(k(x, V_1, V))$ for some $V_1 \in N_2$ and $V \in F'$.
 - (b) There are $b, s_2 \in N_2$ with $N_2 = h(k(x, b, s_2))$ and $F' = N_2(b^{1/p})$. That is, $F'$ is descended for the pair of generators $(b, s_2)$ of $N_2$, with $b$ the first generator itself.
 
-Moreover:
+Also:
 
 - (c) Relative to Theorem 4.1.2: let $(s_1, s_2)$ be a pair of generators of $N_2$ with $\operatorname{dist}(s_1, K_0) < \infty$, and let $F'$ be descended for $(s_1, s_2)$. Then (a) holds, with $V_1 = s_2$.
 - (d) Let $\lambda_1 < \infty$ or $\lambda_2 < \infty$. Then in (b) one may take $\operatorname{dist}(b, K_0) < \infty$. So (b) is the special case $s_1 = b$ of (c).

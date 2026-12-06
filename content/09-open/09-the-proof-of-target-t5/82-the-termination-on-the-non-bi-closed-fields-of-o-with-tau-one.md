@@ -1,7 +1,7 @@
 ---
 title: "The termination on the non-bi-closed fields of (O) with tau = 1"
 nodes: []
-sources: [Kap42, KV14, Kuh-book, EP, Te]
+sources: [Kap42, KV, Kuh-book, EP, Te]
 status: drafted
 drafted_by: writer
 reviewed_by: []
@@ -46,7 +46,7 @@ Proposition 9.81.8 says that a henselian good pair $(t'_1, t'_2)$ in Setting NB 
 2. there is $V \in N_2$ with $A(E) = h(k(x, V))$, and $t_2$ has the transcendental type over $A(E)$;
 3. there is $V \in N_2$ with $A(E) = h(k(x, V))$, and $(V, t_2)$ is a henselian good pair for $N_2$.
 
-Moreover:
+Also:
 
 - (a) If $A(E) = h(k(x, V))$ for some $V \in N_2$, then $V$ is transcendental over $K_0$ and algebraic over $E$, and FIN holds at $E$. Conversely, if FIN holds at $E$, then there is $V \in A(E)$ with $A(E) = h(k(x, V))$ and $\operatorname{dist}(V, K_0) < \infty$.
 - (b) In 2 and 3, $t_2$ is a t-element over $A(E)$, it is not dense over $A(E)$, and it is a t-coordinate of $N_2$ over $A(E)$.
@@ -366,5 +366,5 @@ The section rests on one observation. In Setting NB every henselian good pair ha
 - [EP] A. J. Engler and A. Prestel, Valued Fields, Springer, 2005. Used: henselizations are immediate and minimal, they embed uniquely into henselian extensions, and a finite extension of a henselian field is henselian, in Theorem 9.82.1 and Proposition 9.82.5.
 - [Kap42] I. Kaplansky, Maximal fields with valuations, Duke Math. J. 9 (1942), 303-321. Used: a pCs of algebraic type without a limit gives a proper immediate algebraic extension, through Proposition 9.48.8, in Remark 9.82.8; Hahn fields over algebraically closed fields with divisible value groups are algebraically closed, through Lemma 9.9.1, in Example 9.82.9 and Remark 9.82.10.
 - [Kuh-book] F.-V. Kuhlmann, Valuation Theory, book in preparation. Used: Ostrowski's defect formula, in Corollary 9.82.4.
-- [KV14] F.-V. Kuhlmann and I. Vlahu, The relative approximation degree in valued function fields, Math. Z. 276 (2014), arXiv 1304.0200. Used: through Theorem 9.4.10, in Theorem 9.82.1, Corollary 9.82.2 and Example 9.82.9.
+- [KV] F.-V. Kuhlmann and I. Vlahu, The relative approximation degree in valued function fields, Math. Z. 276 (2014), arXiv 1304.0200. Used: through Theorem 9.4.10, in Theorem 9.82.1, Corollary 9.82.2 and Example 9.82.9.
 - [Te] M. Temkin, Topological transcendence degree, arXiv 1610.09162. Used: the language of topological closures, through Lemma 9.8.2, throughout.

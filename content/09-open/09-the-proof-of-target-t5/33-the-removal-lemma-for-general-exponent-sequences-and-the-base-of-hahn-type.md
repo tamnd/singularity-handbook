@@ -597,7 +597,7 @@ This statement is not in Lean.
 
 The two halves combine. For $p = 2$ they give algebraic maximality. For $p \ge 3$ they give the Artin-Schreier half and reduce the rest to Case B.
 
-**Theorem 9.33.36 (algebraic maximality for $p = 2$).** Let $p = 2$, and let $(\delta_n)$ satisfy (H0), (H2) and (SEP). Let $c_n \in k^\times$ be arbitrary, and put $Y = \sum_nc_nu^{-\delta_n}$. Then $Y$ is transcendental over $K_0$, and $L = h(K_0(Y))$ is algebraically maximal. Moreover $L$ is relatively algebraically closed in $H$, and every element of $H$ that is algebraic over $K_0(Y)$ lies in the closure of $K_0(Y)$.
+**Theorem 9.33.36 (algebraic maximality for $p = 2$).** Let $p = 2$, and let $(\delta_n)$ satisfy (H0), (H2) and (SEP). Let $c_n \in k^\times$ be arbitrary, and put $Y = \sum_nc_nu^{-\delta_n}$. Then $Y$ is transcendental over $K_0$, and $L = h(K_0(Y))$ is algebraically maximal. Also, $L$ is relatively algebraically closed in $H$, and every element of $H$ that is algebraic over $K_0(Y)$ lies in the closure of $K_0(Y)$.
 
 Status: a result of this project from the round 26 research notes, checked by two referee reports on them.
 

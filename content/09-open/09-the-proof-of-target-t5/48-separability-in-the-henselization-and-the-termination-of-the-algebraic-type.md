@@ -101,7 +101,7 @@ The next corollary gives first levels that are p.i.-maximal. It uses Case B of S
 
 1. $N_1$ is p.i.-maximal.
 2. No immediate purely inseparable step of $N_2$ is descended for $(t_1, t_2)$, and the class 1(b) of Proposition 9.24.34 contains no field $N_2(c^{1/q})$ with $c \in N_1 \setminus N_1^p$.
-3. Assume moreover that the data come from Setting H of Section 3.60, so that $N_1 \subseteq H$. Then condition (S) of Definition 3.60.1, part 5, fails: $N_1 \cap H^p = N_1^p$.
+3. Assume also that the data come from Setting H of Section 3.60, so that $N_1 \subseteq H$. Then condition (S) of Definition 3.60.1, part 5, fails: $N_1 \cap H^p = N_1^p$.
 
 Status: a result of this project from the H8 research notes, checked by the referee report on them, after a repair, which we apply: the conditions $\lambda_1 \in \Gamma$ and, in part 3, Setting H are hypotheses of the statement.
 
@@ -214,7 +214,7 @@ The proposition applies to the pair $(t_1, t_2)$ too. If $\lambda_1 < \infty$ an
 **Proposition 9.48.9 (a reduction of the termination).** Let the data be data of T5-R, and let $(s_1, s_2)$ be a pair of generators of $N_2$ whose first level $N'$ is algebraically maximal, or, relative to Lemma 2.6.11, separable-algebraically maximal.
 
 1. One of $t_1, t_2$, call it $t$, is transcendental over $N'$. Put $N'' = h(k(x, s_1, t))$. Then $N_2 = N''F(s_1)$, and $N_2/N''$ is finite and immediate. The element $t$ is good over $N'$.
-2. Assume moreover that $N_2 = h(N'(s))$ for some $s \in N_2$. Then $(s_1, s)$ is a henselian good pair for $N_2$, and (TERM) holds for $F$.
+2. Assume also that $N_2 = h(N'(s))$ for some $s \in N_2$. Then $(s_1, s)$ is a henselian good pair for $N_2$, and (TERM) holds for $F$.
 
 Status: a result of this project from the H8 research notes, checked by the referee report on them. It is relative to Lemma 2.6.11 when $N'$ is only separable-algebraically maximal.
 

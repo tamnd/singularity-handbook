@@ -28,7 +28,7 @@ A *product sequence* is a sequence of blowups as in Lemma 12.16.68 on $U$ whose 
 
 1. Each $c_i$ lies over the origin of $V$. So Lemma 12.16.49 applies, and $H_i = V(A_i + x B_i)$. The strict transform of $X$ in $U_i$ is $\{0\} \times V_i$, with the coefficient $a$ in $G_i$, and $v_c(x) = 0$ for every center $c$.
 2. Let $v$ be a point of $V_i$, and let $j \ge i$. Assume that none of $c_i, \dots, c_{j-1}$ contains the point over $v$. Then $V_j \to V_i$ is an isomorphism near the point $v_j$ over $v$. So for each point $u$ of $U_i$ over $v$, the map $U_j \to U_i$ is an isomorphism near the point over $u$, and the components of $D_j$ and $G_j$ through that point are the strict transforms of the components of $D_i$ and $G_i$ through $u$, with the same coefficients. If $v = \xi(c)$ for an irreducible curve $c$, then $c_j$ contains $v_j$ if and only if $c_j$ is the strict transform of $c$.
-3. Let $c$ be an irreducible curve in $V_i$ such that $\mathbb{A}^1 \times c$ does not lie in $\operatorname{Supp} G_i$. Then no later center contains the point over $\xi(\{0\} \times c)$. If moreover $H_i$ is not regular at $\xi(\{0\} \times c)$, then the sequence does not have a regular end.
+3. Let $c$ be an irreducible curve in $V_i$ such that $\mathbb{A}^1 \times c$ does not lie in $\operatorname{Supp} G_i$. Then no later center contains the point over $\xi(\{0\} \times c)$. If also $H_i$ is not regular at $\xi(\{0\} \times c)$, then the sequence does not have a regular end.
 4. The first center is $C_0 = L$. It has $v(y) = 1$, $v(H) = 4$ and $\varphi = b - 4$.
 
 Lean: none.

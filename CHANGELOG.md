@@ -14,6 +14,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 - Volume 9, Chapter 14 (The assembly of the open problem): the status of Question 14.26.18, the introduction of the chapter, and the ledger rows K3.$x^{\mathrm{w}}$ and $\mathrm{D}^\natural$ now point to Section 14.33.
 - The introduction of Volume 9, Chapter 14, and the ledger (Table 14.8.1) now point to Section 14.34.
 
+### Fixed
+
+- `shb check` reports no faults again, so the jobs check and build pass. The map tamnd/singularity now has paper records for the 37 sources of Volume 9 that it did not have (tamnd/singularity #448), and `EDITION` pins that map commit. Three pairs of keys named one paper: [KV14] is now [KV], [Kuh19] is now [ER2], and [Wło03] is now [Wlo03], because a key of the map has ASCII letters only. In Section 7.10 the paper of Blaszczok and Kuhlmann on distinct distances (J. Algebra 509 (2018)) is now [BK18], because [BK17] is their paper in Math. Nachr. 290 (2017). The 86 uses of the banned word "moreover" in Chapters 9 and 12 of Volume 9 now say "also".
+
 ## [0.14.34] - 2026-12-06
 
 ### Added

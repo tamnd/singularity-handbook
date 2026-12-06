@@ -390,7 +390,7 @@ This statement is not in Lean.
 
 **Lemma 9.30.21 (four monomial identities).** Put $g_0 = \lambda^4 - \lambda^3 = 24 - 17\sqrt2 \approx -0.04163$. Then
 $$\alpha e_1 = e_3^2, \qquad \alpha e_2^2 = e_3, \qquad \alpha e_2^3 = e_2e_3, \qquad \alpha e_2e_3^2 = u^{g_0}.$$
-Moreover $\nu(\alpha e_2) = \lambda^2 - \lambda^3 > 0$, $\nu(\alpha e_2e_n^2) = \lambda^2 - \lambda^3 - 2\lambda^n \ge \lambda^3 - \lambda^4 > 0$ for $n \ge 4$, and $\nu(\alpha e_3^3) = \lambda - 5\lambda^3 = 34 - 24\sqrt2 > 0$. The point $g_0$ lies in the class of $\sqrt2$, so it is an odd point of every $\Gamma$ of odd index.
+Also, $\nu(\alpha e_2) = \lambda^2 - \lambda^3 > 0$, $\nu(\alpha e_2e_n^2) = \lambda^2 - \lambda^3 - 2\lambda^n \ge \lambda^3 - \lambda^4 > 0$ for $n \ge 4$, and $\nu(\alpha e_3^3) = \lambda - 5\lambda^3 = 34 - 24\sqrt2 > 0$. The point $g_0$ lies in the class of $\sqrt2$, so it is an odd point of every $\Gamma$ of odd index.
 
 Status: a result of this project from the round 24 research notes, checked by the referee report on them. The proof in this section has not had an outside reading.
 

@@ -22,7 +22,7 @@ The classes (O), (O1), (O1-K), (O1-W), (O1-W, disc), (O1-W, cont) and (O1-bi) ar
 
 For $y, w \in \mathbb{M}$, *exchange at $(y, w)$* is the statement: if $y \in \operatorname{cl}(w) \setminus \operatorname{cl}(\emptyset)$, then $w \in \operatorname{cl}(y)$. Exchange *fails* at $(y, w)$ if $y \in \operatorname{cl}(w) \setminus \operatorname{cl}(\emptyset)$ and $w \notin \operatorname{cl}(y)$.
 
-Section 9.66 has the facts on henselian good pairs that Part A uses. For data of T5-R, a henselian good pair of $F^h$ is a henselian good pair for $N_2$ (the Setting of Section 9.66). Let $F$ lie in (O) with $\tau(F) = 1$. Then $(F, x) \in (\mathrm O)_G$ (Proposition 9.66.7, part 1), and each henselian good pair $(t'_1, t'_2)$ for $N_2$ has $t'_1 \in \operatorname{cl}(t'_2) \setminus \operatorname{cl}(\emptyset)$ and $t'_2 \notin \operatorname{cl}(t'_1)$ (Corollary 9.66.11, part 2, whose proof uses Corollary 9.66.9). So exchange fails at each henselian good pair of a field of (O) with $\tau = 1$. If moreover $F \subseteq \operatorname{cl}(t_2)$, it also fails at $(t'_1, t_2)$ (Proposition 9.66.13, parts 1 and 2).
+Section 9.66 has the facts on henselian good pairs that Part A uses. For data of T5-R, a henselian good pair of $F^h$ is a henselian good pair for $N_2$ (the Setting of Section 9.66). Let $F$ lie in (O) with $\tau(F) = 1$. Then $(F, x) \in (\mathrm O)_G$ (Proposition 9.66.7, part 1), and each henselian good pair $(t'_1, t'_2)$ for $N_2$ has $t'_1 \in \operatorname{cl}(t'_2) \setminus \operatorname{cl}(\emptyset)$ and $t'_2 \notin \operatorname{cl}(t'_1)$ (Corollary 9.66.11, part 2, whose proof uses Corollary 9.66.9). So exchange fails at each henselian good pair of a field of (O) with $\tau = 1$. If also $F \subseteq \operatorname{cl}(t_2)$, it also fails at $(t'_1, t_2)$ (Proposition 9.66.13, parts 1 and 2).
 
 ### Part A. Forms of exchange and what they give
 
@@ -51,7 +51,7 @@ Each arrow restricts the set of pairs. For (EX-O) $\Rightarrow$ (EX-N1), let $F$
 **Proposition 9.71.2 (what each form gives).**
 
 1. (EX-N1) is equivalent to (N1), and (EX-cont) is equivalent to (N1').
-2. (EX-O) implies (N1). (EX-O), together with (TERM) at each field of (O) with $\tau = 1$, implies that (O) has no field with $\tau = 1$. If moreover (TERM) holds on all data of T5-R with $\tau = 2$, then (O) is empty, and T5-R holds. This is Corollary 9.66.14.
+2. (EX-O) implies (N1). (EX-O), together with (TERM) at each field of (O) with $\tau = 1$, implies that (O) has no field with $\tau = 1$. If also (TERM) holds on all data of T5-R with $\tau = 2$, then (O) is empty, and T5-R holds. This is Corollary 9.66.14.
 3. (EX-hgp) holds if and only if no field of (O) with $\tau = 1$ has a henselian good pair for $N_2$.
 4. Assume (TERM) at each field of (O) with $\tau = 1$. Then the following are equivalent: (EX-O); (EX-hgp); (O) has no field with $\tau = 1$.
 5. (EX-un) and (EX-all) are false.

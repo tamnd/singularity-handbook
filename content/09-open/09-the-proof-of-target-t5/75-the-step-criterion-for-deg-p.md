@@ -205,7 +205,7 @@ This statement is not in Lean.
 - (F-0) $D = 0$ is attained, and $\lambda \notin \Gamma$. Then $\lambda \in p^{-s}\Gamma \setminus \Gamma$ for some $s \ge 1$ (Proposition 9.75.4, part 5).
 - (F-P) $D < 0$ is attained, and some (equivalently, every) polynomial maximizer $F$ has an index $j \in M(F)$ with $j \ge 2$ and $\beta_j(F) \notin p\Gamma$.
 
-The three conditions do not depend on the coordinate $W$. Moreover:
+The three conditions do not depend on the coordinate $W$. Also:
 
 1. Under (F-u), $[g]_L$ has no representative of degree $p$ form in any frame $(B, L, W')$, so Question 9.70.11 has a negative answer for this class.
 2. A representative of degree $p$ form in case (iii), in some frame $(B, L, W')$, satisfies (BAL), and its class is in (F-0).
@@ -266,7 +266,7 @@ The failure (F-P) and the balanced representatives come from one mechanism. Let 
 
 **Lemma 9.75.11 (the Shadow Lemma).** Let $(B, L, W)$ be a frame as in Theorem 9.70.7, with $B$ algebraically maximal, and let $\wp(\theta) = g$ be a defect step over $L$. Let $F$ be a polynomial representative of $[g]_L$ with $J = J(F) \ge 2$ and $\beta_J(F) \notin p\Gamma$, and put $\mu = \mu_F$. Then there is $\gamma_0 < \lambda$ such that, for every $b \in B$ with $\gamma_b = \nu(W - b) > \gamma_0$:
 
-1. $\nu(F(W) - F(b)) = r_b(F) = \beta_J(F) + J\gamma_b$. Moreover $r_b(F) < \mu \le 0$, and $r_b(F) \in \Gamma \setminus p\Gamma$.
+1. $\nu(F(W) - F(b)) = r_b(F) = \beta_J(F) + J\gamma_b$. Also, $r_b(F) < \mu \le 0$, and $r_b(F) \in \Gamma \setminus p\Gamma$.
 2. The class $[F(b)]_B$ is ramified, and its largest value is exactly $r_b(F)$.
 3. The class $[F(b)]_L$ has the same set of values as $[F(b)]_B$.
 
@@ -363,7 +363,7 @@ A balanced representative is the failure of Question 9.70.12. Attainment does no
 In parts 2 to 4, we are in the Setting, the step is the step $i$ of the tower, and (C-step) holds at step $j$ for every $j < i$.
 
 2. A representative with (BAL) at step $i$ in case (iii) needs $\lambda_i \in \frac1p\Gamma' \setminus \Gamma'$. It needs $\lambda_0 \in \frac1p\Gamma' \setminus \Gamma'$ if $i = 0$, and $\lambda_0 \in \Gamma'$ if $i \ge 1$ (Corollary 9.75.6, part 3).
-3. If $\lambda_0 \notin \mathbb{Z}[1/p]\Gamma'$, only the attained obstruction is possible, and $D_i \equiv p\lambda_i \pmod{\Gamma'}$. If moreover $\lambda_0 \notin \mathbb{Q}\Gamma'$, then $D_i \not\equiv \lambda_i \pmod{\Gamma'}$ (Proposition 9.75.4, part 4(f)).
+3. If $\lambda_0 \notin \mathbb{Z}[1/p]\Gamma'$, only the attained obstruction is possible, and $D_i \equiv p\lambda_i \pmod{\Gamma'}$. If also $\lambda_0 \notin \mathbb{Q}\Gamma'$, then $D_i \not\equiv \lambda_i \pmod{\Gamma'}$ (Proposition 9.75.4, part 4(f)).
 4. In every case $s_{g_i} = D_i$, and for the representative $a_0 + a_1W' + uW'^p$ with (BAL), the classes $[a_0(b)]_B$ are ramified with the largest value $p(\delta + \nu(W' - b))$, for every $b \in B$.
 
 Status: a result of this project from the degp research notes, checked by the referee report on them, with the repairs R8 and R9 of the report.

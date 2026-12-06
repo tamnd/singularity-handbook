@@ -215,7 +215,7 @@ This removes the restriction stated after Theorem 9.39.17, that the theorem does
 
 1. $F^h = h(K_0(z, w'))$, and M($F^\sharp$) holds if and only if M($K_0(z, w')$) holds.
 2. M($F^\sharp$) holds if $z$ has transcendental type over $K_0(w')$, or if $w'$ has transcendental type over $K_0(z)$, or if (a) $\nu(w') \ge \Lambda^*$ and (b) $\nu(\mu\theta - a) < \Lambda^*$ for every $a \in K_0(w')^{ac}$, where $\Lambda^* = \operatorname{dist}(\mu\theta, K_0)$.
-3. $\theta \in A(B) \setminus h(B)$, so the datum does not have (G2). If moreover $\nu(w') > \operatorname{dist}(\mu\theta, B)$, it does not have (G3).
+3. $\theta \in A(B) \setminus h(B)$, so the datum does not have (G2). If also $\nu(w') > \operatorname{dist}(\mu\theta, B)$, it does not have (G3).
 4. If such a datum lay in (O2), it would not have (G2). So by Proposition 9.37.10, part 4, such data are never counterexamples to statement (b) of Corollary 9.19.6.
 
 Under the hypothesis (Gen) of Section 9.53 such data exist, and they have M (Theorems 9.53.18 and 9.53.19). Whether they exist when the $c_n$ lie in the algebraic closure of $\mathbb{F}_p$, for example for the literal E2 and E8, is open.

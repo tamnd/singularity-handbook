@@ -104,7 +104,7 @@ Step 5. Let $b \in A(K)$. Then $b \in L^{sep} \cap F^h$, so $\sigma(b) = g(b) = 
 
 1. If $\operatorname{dist}(z, L') = \Lambda^{ac}$ for some finite extension $L'$ of $L$ inside $K^{ac}$, then FIN holds at $K$, and $[A(K) : L] \le [L' : L]$.
 2. Let $L \subseteq L' \subseteq K^{ac}$. If $z$ has transcendental type over $L'$, or if $z$ lies in the completion of $L'$, then $\operatorname{dist}(z, L') = \Lambda^{ac}$.
-3. Let FIN fail at $K$. Then for every finite extension $L'$ of $L$ inside $K^{ac}$, $\operatorname{dist}(z, L') < \Lambda^{ac}$, and $z$ is not in the completion of $L'$. If moreover $F^\sharp$ is immediate over $K_0$ and $L' \subseteq A(K)$, then $z$ has algebraic type over $L'$.
+3. Let FIN fail at $K$. Then for every finite extension $L'$ of $L$ inside $K^{ac}$, $\operatorname{dist}(z, L') < \Lambda^{ac}$, and $z$ is not in the completion of $L'$. If also $F^\sharp$ is immediate over $K_0$ and $L' \subseteq A(K)$, then $z$ has algebraic type over $L'$.
 4. For the members $z = \mu\theta + x$ of Theorem 9.44.6, $A(B) = L(\theta)$. So $[A(B) : h(B)] = p$, and FIN holds at $B$.
 
 Status: a result of this project from the round 32 research notes, checked by the referee report on them, after a repair, which we apply: part 3 asks that $F^\sharp$ be immediate over $K_0$ for the claim on the algebraic type. This holds for generalized Hahn data and for data of T5-R.
@@ -121,7 +121,7 @@ This statement is not in Lean.
 
 For the E2 member of Example 9.44.7, part 4 gives $A(B) = L(\theta)$ of degree $2$ over $h(B)$. This agrees with Example 9.46.8, which shows (C) and M for these members.
 
-**Remark 9.53.4 (purity without [Kuh10c]).** Take data of T5-R, with $K = U$ and $t_1$ in the role of $z$. Then $F^\sharp = F$, $L = N(U)$, and $\Lambda^{ac} = \delta^{ac}$. Lemma 9.17.8, part 1, replaces Lemma 9.53.1 for the non-attainment of $\delta^{ac}$, and the proof of Theorem 9.53.2 goes through unchanged. Let $K'$ be a finite extension of $N(U)$ inside $U^{ac}$. If $t_1$ has transcendental type over $K'$, or lies in $\hat{K'}$, then Corollary 9.53.3, part 2, gives $\operatorname{dist}(t_1, K') = \delta^{ac}$, and Theorem 9.53.2 gives $[A(U) : N(U)] \le [K' : N(U)]$. This is Proposition 9.16.15 in the case $Y = t_1$. If moreover $K' \subseteq A(U)$, then $A(U) \subseteq K' \cap N(U)^{sep} = K'$, so $A(U) = K'$. This is Corollary 9.16.16, part 2. So these two statements hold without [Kuh10c, Lemma 3.7].
+**Remark 9.53.4 (purity without [Kuh10c]).** Take data of T5-R, with $K = U$ and $t_1$ in the role of $z$. Then $F^\sharp = F$, $L = N(U)$, and $\Lambda^{ac} = \delta^{ac}$. Lemma 9.17.8, part 1, replaces Lemma 9.53.1 for the non-attainment of $\delta^{ac}$, and the proof of Theorem 9.53.2 goes through unchanged. Let $K'$ be a finite extension of $N(U)$ inside $U^{ac}$. If $t_1$ has transcendental type over $K'$, or lies in $\hat{K'}$, then Corollary 9.53.3, part 2, gives $\operatorname{dist}(t_1, K') = \delta^{ac}$, and Theorem 9.53.2 gives $[A(U) : N(U)] \le [K' : N(U)]$. This is Proposition 9.16.15 in the case $Y = t_1$. If also $K' \subseteq A(U)$, then $A(U) \subseteq K' \cap N(U)^{sep} = K'$, so $A(U) = K'$. This is Corollary 9.16.16, part 2. So these two statements hold without [Kuh10c, Lemma 3.7].
 
 Status: a result of this project from the round 32 research notes, checked by the referee report on them.
 
@@ -398,7 +398,7 @@ The cell of these fields is decided in Section 9.61: $F^\sharp$ and $F^\flat$ li
 1. $z$ does not have transcendental type over $K_0(w)$.
 2. $w$ does not have transcendental type over $K_0(z)$.
 3. (a) or (b) of Theorem 9.39.17, part 4, fails for $b$: $\nu(w) < \Lambda^*$, or $\nu(b - a) \ge \Lambda^*$ for some $a \in K_0(w)^{ac}$.
-4. Let moreover $b = \mu\theta$ with $t$, $\theta$ and $\mu$ as in Theorem 9.44.6, and $\nu(w) > \nu(\mu)$. Then (a) holds, so (b) fails, and $\operatorname{trdeg}(k_w(c_n : n \ge 1)/k_w) < \infty$.
+4. Also let $b = \mu\theta$ with $t$, $\theta$ and $\mu$ as in Theorem 9.44.6, and $\nu(w) > \nu(\mu)$. Then (a) holds, so (b) fails, and $\operatorname{trdeg}(k_w(c_n : n \ge 1)/k_w) < \infty$.
 
 Status: a result of this project from the round 32 research notes, checked by the referee report on them, with the sharpening in part 4 that the report adds.
 

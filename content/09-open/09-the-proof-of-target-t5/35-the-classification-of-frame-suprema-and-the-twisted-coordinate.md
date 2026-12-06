@@ -93,7 +93,7 @@ The next theorem is the attained twin of Theorem 9.32.19. When $\delta$ is attai
 
 0. $\delta \in \frac1p\Gamma \setminus \Gamma$, and $p\delta \in \Gamma \setminus p\Gamma$.
 1. If $\xi < \chi$, then $F_{b_0}(W)$ is a t-coordinate of $L$ over $B$ in $[g]_L$ with the distance $\xi$, and $D_B(g) = \xi$ is attained.
-2. If $\xi \ge \chi$, then $D_B(g) = \chi$, it is attained by $F_{b_0}(W)$, and $p \in M(F_{b_0})$. If moreover $\lambda \in \Gamma$, then $[g]_L$ contains no t-coordinate of $L$ over $B$, and no $V$ with $L = B(V)^h$.
+2. If $\xi \ge \chi$, then $D_B(g) = \chi$, it is attained by $F_{b_0}(W)$, and $p \in M(F_{b_0})$. If also $\lambda \in \Gamma$, then $[g]_L$ contains no t-coordinate of $L$ over $B$, and no $V$ with $L = B(V)^h$.
 
 So $D_B(g) = \min(\xi, \chi)$, and it is attained. If $\lambda \in \Gamma$, then $[g]_L$ contains a t-coordinate if and only if $\xi < \chi$.
 
@@ -141,7 +141,7 @@ Let $\delta$ be finite. Then exactly one of the following holds.
 - (iii) $\chi = 0$ and $\xi = 0$. Then $\delta$ is attained at $-a_1$, and $[g]_L$ contains $a_0 + (cW)^p$ with $c = \vartheta + a_1$ and $\nu(c) = \delta$. Also $D_B(g) \ge 0$.
 - (iv) $\chi < 0$ and $\xi \ge \chi$. This is the obstruction of Definition 9.35.1, part 2.
 
-Moreover, if $\chi > 0$ and $\xi > 0$, then $[g]_L$ meets $B$. In case (i) with $\xi > 0$, $[g]_L$ contains a t-coordinate and also meets $B$.
+Also, if $\chi > 0$ and $\xi > 0$, then $[g]_L$ meets $B$. In case (i) with $\xi > 0$, $[g]_L$ contains a t-coordinate and also meets $B$.
 
 Status: a result of this project from the p5 and p6 research notes, checked by the referee reports on them. We use the remark on part 0 from the report on the p6 notes: if $\vartheta + a_1 = 0$, then $\vartheta \in B$.
 
@@ -654,7 +654,7 @@ because $\gamma < \lambda$ and by the bound in (1). So $\nu(\Delta_j) + j\lambda
 
 (4) If $I(F)$ is empty, then $G = F(b) \in B$. $\square$
 
-So in a fixed frame, the degree of the best polynomial representative is at most the largest index of nonpositive weight. In particular, if $w_i(F) > 0$ for every $i > p$, the class has a representative of degree at most $p$ in the coordinate $W - b$ of the same base. If moreover $w_i(F) > 0$ for $1 < i < p$, this representative has the form $a_0 + a_1W' + uW'^p$, and Theorem 9.35.4 applies in the frame $(B, L, W')$. Part D applies only as in (R1a) of Theorem 9.35.29 below.
+So in a fixed frame, the degree of the best polynomial representative is at most the largest index of nonpositive weight. In particular, if $w_i(F) > 0$ for every $i > p$, the class has a representative of degree at most $p$ in the coordinate $W - b$ of the same base. If also $w_i(F) > 0$ for $1 < i < p$, this representative has the form $a_0 + a_1W' + uW'^p$, and Theorem 9.35.4 applies in the frame $(B, L, W')$. Part D applies only as in (R1a) of Theorem 9.35.29 below.
 
 The next proposition shows that the degree is not the right measure: the indices prime to $p$ never compete with the index $1$.
 
@@ -693,7 +693,7 @@ The top index can be lowered when its $p$-th root is well approximated.
 
 **Lemma 9.35.28 (peeling the top index).** Let $F \in B[X]$ have the degree $d$ with $p \mid d$ and the leading coefficient $c_d$, and put
 $$\chi_d = p\operatorname{dist}(c_d^{1/p}, B) + d\lambda.$$
-For $b' \in B$, the polynomial $F_{new} = F - b'^pX^d + b'X^{d/p}$ satisfies $F(W) - F_{new}(W) = \wp(b'W^{d/p})$, $\deg F_{new} \le d$ and $F_{new}^{[d]} = c_d - b'^p$. If $d = p^s$, then moreover $F_{new}^{[i]} = F^{[i]}$ for each $i \ge 1$ not in $\{d, d/p\}$, and $F_{new}^{[d/p]} = F^{[d/p]} + b'$. If $\chi_d > 0$, then $[F(W)]_L$ meets $B$ or has a polynomial representative of degree less than $d$ in a coordinate $W - b$ with $b \in B$.
+For $b' \in B$, the polynomial $F_{new} = F - b'^pX^d + b'X^{d/p}$ satisfies $F(W) - F_{new}(W) = \wp(b'W^{d/p})$, $\deg F_{new} \le d$ and $F_{new}^{[d]} = c_d - b'^p$. If $d = p^s$, then also $F_{new}^{[i]} = F^{[i]}$ for each $i \ge 1$ not in $\{d, d/p\}$, and $F_{new}^{[d/p]} = F^{[d/p]} + b'$. If $\chi_d > 0$, then $[F(W)]_L$ meets $B$ or has a polynomial representative of degree less than $d$ in a coordinate $W - b$ with $b \in B$.
 
 Status: a result of this project from the p7 research notes, checked by the referee report on them. We use the correction of the report: the derivatives of order $i \ge 1$ outside $\{d, d/p\}$ do not change.
 
@@ -734,7 +734,7 @@ The setting of Part F. Assume (T), so $\mathcal{F}_2 = (N_1, N_2, t_2)$ is a fra
 $$a = A + Ct_2 + Bt_2^p, \qquad A, B, C \in N_1, \quad C \ne 0, \quad a \notin N_2^p,$$
 let $\theta^p = a$, and let $F' = N_2(\theta)$, of degree $p$ over $N_2$. Put $\beta = B^{1/p}$, $\delta = \operatorname{dist}(\beta, N_1)$ and
 $$F_a = A + CX + BX^p \in N_1[X],$$
-so that $F_a(t_2) = a = \theta^p$. By Lemma 3.60.25, $a$ is in case (ii) if and only if $\beta \notin N_1$ and $p\delta + (p - 1)\lambda_2 \le \nu(C)$. We say *strict case (ii)* when moreover $p\delta + (p - 1)\lambda_2 < \nu(C)$. In case (ii), $\delta$ is finite, and Lemma 9.32.18 in the frame $\mathcal{F}_2$ gives $\operatorname{dist}(\beta, N_2) = \delta$.
+so that $F_a(t_2) = a = \theta^p$. By Lemma 3.60.25, $a$ is in case (ii) if and only if $\beta \notin N_1$ and $p\delta + (p - 1)\lambda_2 \le \nu(C)$. We say *strict case (ii)* when also $p\delta + (p - 1)\lambda_2 < \nu(C)$. In case (ii), $\delta$ is finite, and Lemma 9.32.18 in the frame $\mathcal{F}_2$ gives $\operatorname{dist}(\beta, N_2) = \delta$.
 
 The elements $1, \theta, \dots, \theta^{p - 1}$ form a basis of $F'$ over $N_2$. So each $V \in F' \setminus N_2$ is
 $$V = \sum_{j = 0}^{p - 1}v_j\theta^j, \qquad v_j \in N_2,$$

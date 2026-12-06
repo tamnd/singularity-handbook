@@ -58,7 +58,7 @@ The main result of the section is the next theorem. Theorem 9.11.3, part 2, says
 
 1. If (C) holds, then $t_{3-i} \notin \hat F^p(x)$, the field $\hat F$ is finite and separable over $L_{t_{3-i}}$, and $t_i$ is algebraic over $L_{t_{3-i}}$.
 2. Let $t_{3-i} \notin \operatorname{cl}(\emptyset)$. If $t_i$ is algebraic over $L_{t_{3-i}}$, then (C) holds. The hypothesis $t_{3-i} \notin \operatorname{cl}(\emptyset)$ always holds for $i = 1$, and for $i = 2$ it holds if $\lambda_1 < \infty$.
-3. If $t_i$ is transcendental over $L_{t_{3-i}}$, then (C) fails. If moreover $t_i \notin \operatorname{cl}(\emptyset)$, then $t_{3-i}$ is transcendental over $L_{t_i}$.
+3. If $t_i$ is transcendental over $L_{t_{3-i}}$, then (C) fails. If also $t_i \notin \operatorname{cl}(\emptyset)$, then $t_{3-i}$ is transcendental over $L_{t_i}$.
 
 Status: a result of this project from the referee report on the fin-o1 research notes.
 
