@@ -621,7 +621,7 @@ By step 1 of the proof of Lemma 12.30.36 each chain stays in a finite set, so it
 
 Lean: none.
 
-Status: open.
+Status: open. Corollary 12.37.11 settles the instance of part 3 given by Example 12.30.38: the strong form of K1 holds for $(\mathbb{A}^4, (h_\varepsilon, x^a t^b \beta^d u^c))$ with $h_\varepsilon = \beta^p + x t^p + x^{p + 2} + \varepsilon x^{p + 1} t u$, $\varepsilon = 0, 1$, for every $p \ge 3$.
 
 **Remark 12.30.41 (computer checks).** No item of this section depends on these runs. Singular zeros on the torus were tested by a Gröbner basis over $\mathbb{F}_p$ of $f$, its partial derivatives (or the $x_i \partial_i f$) and $1 - T \prod_i x_i$, which is $\{1\}$ exactly when $f$ has no singular zero on the torus over the algebraic closure.
 
