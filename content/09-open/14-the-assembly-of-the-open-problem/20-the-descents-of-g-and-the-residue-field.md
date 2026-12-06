@@ -1,7 +1,7 @@
 ---
 title: "The descents of G and the residue field"
 nodes: [SG0000001H]
-sources: [Mat, KK09, Tem13]
+sources: [Mat, KK09, Tem13, Stacks]
 status: drafted
 drafted_by: writer
 reviewed_by: []
@@ -16,6 +16,7 @@ Corollary 14.10.20 reduces kernel G to two descents for the valuations of reduce
 3. The Galois half is a rational descent, over a field of constants that is algebraically closed in the residue field, followed by one split descent (Theorem 14.20.7). For a valuation of reduced type, the rational descent is the case $\kappa_\nu = k$. If $k_\nu$ is finite over $k$, the split descent is the descent of Section 14.15 for one explicit extension $F_s = F[k_s]$ of degree $[k_\nu : k]$, and Iso($F_s/F$) is enough for it (Corollary 14.20.8). Example 14.28.4 shows that $k_\nu$ can be infinite over $k$ for a valuation of reduced type.
 4. An ideal with a regular blow-up descends if, at the center of the blow-up, the center of the valuation lies in the support of the exceptional divisor (Proposition 14.20.9). This extends Corollary 14.15.7, part 2, and Corollary 14.13.8, part 3. Example 14.20.10 shows that a natural regular blow-up in a constant split extension can fail (Iso), and that its trace on the model over $k$ can be singular.
 5. For the inseparable half, adjoining a $p$-th root to a regular local ring keeps it regular exactly when a test modulo $\mathfrak{m}^2$ holds (Lemma 14.20.12). So a uniformizing model over $k'$ that is stable under the vector field $D'$ exists exactly when some uniformizing model over $k$ stays regular after the base change to $k'$ (Proposition 14.20.13). Example 14.20.14 gives a valuation of reduced type with a residual step and $\bar a \in \kappa^p$. For a set $Z$ of two elements, no uniformizing model over $k'$ for $Z$ is stable under $D'$, and the model of Theorem 14.12.8, with $\beta \ne \alpha$, exists. So (Mono) fails if one puts $D'$ in place of $E_\beta$. Section 14.12 left open whether such a step occurs for a valuation of reduced type.
+6. The split descent implies HD($F'/F$) for each extension $F'$ of $F$ inside $h(F)$ that finitely many constants generate, and these statements HD give the split descent for the valuations that have local uniformization over the larger field (Corollary 14.20.16). Along a flat local map with $\mathfrak{m}S = \mathfrak{n}$ and the same residue field, the ideals with radical the maximal ideal correspond, and so do their blow-ups (Lemma 14.20.17). Section 14.38 applies this to the split step.
 
 No case of $\mathrm{D}^{\mathrm{Gal}}_4(p)$ or of $\mathrm{D}^{\mathrm{ins}}_4(p)$ is proved here. The Galois half now rests on two named statements: the rational descent $\mathrm{D}^{\mathrm{rat},\mathrm{red}}_4(p)$ and the split descent $\mathrm{D}^{\mathrm{spl},\mathrm{red}}_4(p)$, and the second one is a descent inside the henselization. The inseparable half still rests on (Mono) and (Sing). Kernel G stays open.
 
@@ -72,7 +73,7 @@ Lean: not in Lean.
 
 2. By part 1, each instance of $\mathrm{D}^{\mathrm{spl}}_n(p)$ is an instance of the statement. Conversely, let $k' \subseteq h(F)$ be finite over $k$. It is separable over $k$. Choose a $k$-embedding of $k'$ into $\bar k$, with image $k_1$. By Lemma 14.20.1, $F \otimes_k k'$ is a field, so the map $F \otimes_k k' \to F[k']$ is an isomorphism. This gives an isomorphism $F_1 \cong F \otimes_k k_1 \cong F[k']$ over $F$. Let $\nu_1$ be the valuation of $F_1$ that corresponds to $w|_{F[k']}$. Each $\lambda \in k'$ lies in $\mathcal{O}_w$, and its residue lies in $\kappa_w = \kappa_\nu$, so $(k, k_1, F, \nu, \nu_1, Z)$ is an instance of $\mathrm{D}^{\mathrm{spl}}_n(p)$. Part 1 applies. The valuation $\nu$ is the same in both statements, so the reduced forms correspond. $\square$
 
-So $\mathrm{D}^{\mathrm{spl}}_n(p)$ is statement 2 of Remark 14.14.16 for one set $Z$ at a time, for the extensions of $F$ inside $h(F)$ that constants generate. For one such extension $F'$, Definition 14.15.8 states the descent for all sets at once, HD($F'/F$), and Corollary 14.15.9 derives it from Iso($F'/F$).
+So $\mathrm{D}^{\mathrm{spl}}_n(p)$ is statement 2 of Remark 14.14.16 for one set $Z$ at a time, for the extensions of $F$ inside $h(F)$ that constants generate. For one such extension $F'$, Definition 14.15.8 states the descent for all sets at once, HD($F'/F$), and Corollary 14.15.9 derives it from Iso($F'/F$). Corollary 14.20.16 makes the relation between $\mathrm{D}^{\mathrm{spl}}_n(p)$ and the statements HD($F'/F$) exact.
 
 ### The full decomposition field
 
@@ -234,6 +235,49 @@ So, for this valuation of reduced type and this set $Z$, the descent holds, (Mon
 
 **Remark 14.20.15 (the two inert halves).** In the inert case of each half the descent is an equivariance problem. For the inseparable half, Corollary 14.12.9 asks for a uniformizing model over $k'$ that is stable under $D'$. For the rational descent, Proposition 14.13.16, part 2, asks for an ideal over $k_2$ that is stable under $H$ and has a regular blow-up. By Exercise 7 of Section 14.12, if $\kappa_\nu/k$ is separable, each step of a tower of $p$-th roots is inert. If $k$ is perfect, $\kappa_\nu/k$ is separable, and the rational descent asks in addition that $k$ be algebraically closed in $\kappa_\nu$. We know no way to produce either kind of stable model from the hypothesis in transcendence degree 4. Example 14.20.14 shows that outside the inert case the stable form must use $E_\beta$ in place of $D'$.
 
+### The split step, HD and ideals at the center
+
+This subsection states two facts about the split half. The first one relates $\mathrm{D}^{\mathrm{spl}}_n(p)$ to the statement HD of Section 14.15. The second one is the local algebra that makes ideals at the center descend along a split step. They are note 32, Proposition 3.3 and Lemma 3.4.
+
+**Corollary 14.20.16 (the split descent and HD).** Let $p$ be a prime and $n \ge 0$. Let $k$ be a perfect field of characteristic $p$, let $F/k$ be a function field of transcendence degree $n$ with $k$ algebraically closed in $F$, let $\nu$ be a valuation of $F/k$, let $k' \subseteq h(F)$ be a field of finite degree over $k$, and put $F' = F[k']$ with the valuation $\nu' = w|_{F'}$.
+
+1. If $\mathrm{D}^{\mathrm{spl}}_n(p)$ holds, then HD($F'/F$) holds. If $n = 4$ and $\nu$ is of reduced type, then $\mathrm{D}^{\mathrm{spl},\mathrm{red}}_4(p)$ is enough.
+2. Assume that HD($F[k']/F$) holds for all data $k$, $F$, $\nu$ and $k'$ as above. Let $(k, k_1, F, \nu, \nu_1, Z)$ be an instance of $\mathrm{D}^{\mathrm{spl}}_n(p)$. If $\nu_1$ has local uniformization over $k_1$, then $\nu$ has local uniformization over $k$.
+3. Iso($F'/F$) implies HD($F'/F$). So the statements Iso($F[k']/F$) for all data as above give the conclusion of part 2.
+
+Status: proved here, given Proposition 14.20.2, Corollary 14.20.3 and Corollary 14.15.9. This is note 32, Proposition 3.3, in an exact form.
+
+Lean: not in Lean.
+
+*Proof.* 1. Assume that $\nu'$ has local uniformization on $F'$, and let $Z \subseteq \mathcal{O}_\nu$ be finite. Then $Z \subseteq \mathcal{O}_{\nu'}$, so $\nu'$ has a uniformizing model for $Z$. By Corollary 14.20.3, part 2, $\mathrm{D}^{\mathrm{spl}}_n(p)$ gives a uniformizing model over $k$ for $Z$ of $\nu$. So $\nu$ has local uniformization on $F$. The valuation $\nu$ is the same in both statements, so the reduced form is enough when $\nu$ is of reduced type.
+
+2. Let $\iota \colon F_1 \to h(F)$ be the embedding of Proposition 14.20.2, and put $k' = \iota(k_1)$, so $F' = \iota(F_1) = F[k']$ and $\nu' \circ \iota = \nu_1$. Let $Z' \subseteq \mathcal{O}_{\nu'}$ be finite. A uniformizing model over $k_1$ for $\iota^{-1}(Z')$ of $\nu_1$ is a finitely generated $k$-algebra, because $k_1$ is finite over $k$, and $\iota$ maps it to a uniformizing model for $Z'$ of $\nu'$ in the sense of Section 14.15. So $\nu'$ has local uniformization on $F'$, and HD($F'/F$) gives local uniformization of $\nu$ on $F$.
+
+3. This is Corollary 14.15.9. $\square$
+
+Part 2 gives $\mathrm{D}^{\mathrm{spl}}_n(p)$ only for the instances in which $\nu_1$ has local uniformization over $k_1$ for all finite sets at once. The proof of Theorem 14.20.7, part 2, applies $\mathrm{D}^{\mathrm{spl}}_n(p)$ to a field $k_1$ that depends on the set $Z$, with a uniformizing model for $Z$ only. So the statements HD($F[k']/F$) do not replace $\mathrm{D}^{\mathrm{spl}}_n(p)$ in that proof. When $k_\nu$ is finite over $k$, Corollary 14.20.8 avoids this with the single extension $F_s$, and then HD($F_s/F$) is enough. With this precision, the split half is an instance of the descent inside the henselization of Section 14.15. Its difficulty is the difficulty of HD, and it is not a separate question about the ground field.
+
+**Lemma 14.20.17 (ideals at the center along a flat local map).** Let $\varphi \colon (R, \mathfrak{m}, \kappa) \to (S, \mathfrak{n}, \kappa')$ be a local homomorphism of local rings. Assume that $S$ is flat over $R$, that $\mathfrak{m}S = \mathfrak{n}$, and that the map $\kappa \to \kappa'$ is onto, so it is an isomorphism.
+
+1. For each $N \ge 1$, the map $R/\mathfrak{m}^N \to S/\mathfrak{n}^N$ is an isomorphism.
+2. $\varphi^{-1}(IS) = I$ for each ideal $I$ of $R$. If $I$ has radical $\mathfrak{m}$, then $IS$ has radical $\mathfrak{n}$. If $J$ is an ideal of $S$ with radical $\mathfrak{n}$, then $\varphi^{-1}(J)$ has radical $\mathfrak{m}$, and if $S$ is Noetherian, then $\varphi^{-1}(J)S = J$. So, if $S$ is Noetherian, $I \mapsto IS$ and $J \mapsto \varphi^{-1}(J)$ are inverse bijections between the ideals of $R$ with radical $\mathfrak{m}$ and the ideals of $S$ with radical $\mathfrak{n}$.
+3. Let $R$ and $S$ be Noetherian, and let $I$ be an ideal of $R$ with radical $\mathfrak{m}$. Then the blow-up of $\operatorname{Spec} S$ along $IS$ is the base change $\operatorname{Bl}_I \operatorname{Spec} R \times_{\operatorname{Spec} R} \operatorname{Spec} S$. The maps between the local rings of corresponding points are flat, and they are essentially étale if $\varphi$ is essentially étale.
+4. The condition $\mathfrak{m}S = \mathfrak{n}$ holds if $\varphi$ is essentially of finite type and formally unramified. So parts 1 to 3 apply to the local map at a point of an étale map with trivial residue extension.
+
+Status: parts 1 and 2 are proved here, given [Mat, Theorem 7.5]. Part 3 is the compatibility of blowing up with flat base change [Stacks, Tag 0805] [U for the tag]. Part 4 is [Stacks, Tag 00UW] [U for the tag]. This is note 32, Lemma 3.4. Theorem 14.38.3, parts 3 and 4, is the case of the map $R \to R'$ for a model with the residue condition.
+
+Lean: parts 1 and 2 are in `Singularity.General.G7GroundField` (tamnd/singularity-lean#1290, merged in tamnd/singularity-lean#1318). Part 1 is `quotientMap_pow_bijective` and `quotientPowEquiv`. Part 2 is `comap_map_eq`, `radical_map_eq`, `radical_comap_eq`, `map_comap_eq` and the bijection `radicalEqEquiv`. Part 4, with its consequences, is `map_maximalIdeal_of_formallyUnramified`, `quotientMap_pow_bijective_of_formallyUnramified` and `radicalEqEquivOfFormallyUnramified`. The Lean proofs do not use that $R$ is Noetherian, and only the bijection of part 2 uses that $S$ is Noetherian. Part 3 is not in Lean.
+
+*Proof.* 1. Since $\mathfrak{m}S = \mathfrak{n}$, we have $\mathfrak{m}^N S = \mathfrak{n}^N$ for each $N$. We show $S = \varphi(R) + \mathfrak{n}^N$ by induction on $N$. For $N = 1$ this holds because $\kappa \to \kappa'$ is onto. Assume it for $N$. Each element of $\mathfrak{n}^N = \mathfrak{m}^N S$ is a sum of products $a s$ with $a \in \mathfrak{m}^N$ and $s \in S$. Write $s = \varphi(r) + t$ with $r \in R$ and $t \in \mathfrak{n}$. Then $a s = \varphi(a r) + \varphi(a) t$ with $\varphi(a) t \in \mathfrak{n}^{N+1}$. So $\mathfrak{n}^N \subseteq \varphi(\mathfrak{m}^N) + \mathfrak{n}^{N+1}$, and $S = \varphi(R) + \mathfrak{n}^{N+1}$. So $R/\mathfrak{m}^N \to S/\mathfrak{n}^N$ is onto. A flat local homomorphism is faithfully flat, so $\varphi^{-1}(\mathfrak{m}^N S) = \mathfrak{m}^N$ [Mat, Theorem 7.5]. So the map is injective.
+
+2. The first claim is [Mat, Theorem 7.5 (ii)], as in part 1. Let $I$ have radical $\mathfrak{m}$. Then $IS \subseteq \mathfrak{m}S = \mathfrak{n}$. Let $y = \sum_{i=1}^m \varphi(a_i) s_i \in \mathfrak{n}$ with $a_i \in \mathfrak{m}$, and choose $M$ with $a_i^M \in I$ for all $i$. In the expansion of $y^{mM}$ each term contains some $\varphi(a_i)^M$, so $y^{mM} \in IS$. So $IS$ has radical $\mathfrak{n}$. For $J$ with radical $\mathfrak{n}$, the radical of $\varphi^{-1}(J)$ is $\varphi^{-1}(\mathfrak{n}) = \mathfrak{m}$, because $\varphi$ is local. Let $S$ be Noetherian. Then $\mathfrak{n}$ is finitely generated, so $\mathfrak{n}^N \subseteq J$ for some $N$. Then $\varphi(\mathfrak{m}^N) \subseteq J$, so $\mathfrak{n}^N = \mathfrak{m}^N S \subseteq \varphi^{-1}(J) S$. For $y \in J$, part 1 gives $y = \varphi(r) + t$ with $r \in R$ and $t \in \mathfrak{n}^N \subseteq J$. So $\varphi(r) \in J$, $r \in \varphi^{-1}(J)$, and $y \in \varphi^{-1}(J) S$. So $\varphi^{-1}(J)S = J$. With the first claim, the two maps are inverse to each other.
+
+3. The morphism $\operatorname{Spec} S \to \operatorname{Spec} R$ is flat, and the inverse image of the closed subscheme $V(I)$ is $V(IS)$. Blowing up commutes with flat base change [Stacks, Tag 0805] [U for the tag]. The local rings of the base change are localizations of tensor products, so the maps between them are flat, and essentially étale if $\varphi$ is.
+
+4. This is [Stacks, Tag 00UW] [U for the tag]. $\square$
+
+Section 14.38 applies the lemma to the split step. Let $(k_1, \nu_1)$ be a split datum and let $A$ be an affine model of $\nu$ over $k$ with the residue condition of Definition 14.38.2. Then the local map from $A$ at the center of $\nu$ to $A[k_1]$ at the center of $\nu_1$ satisfies the hypotheses of the lemma (Theorem 14.38.3, parts 1 and 2). A uniformizing model over $k_1$ that comes from $A[k_1]$ by a blow-up of an ideal with radical the center descends to $k$ (Theorem 14.38.5 and Corollary 14.38.6). The ideals that do not descend in this way are the ideals of branches, such as the two branches of the node in Example 14.13.12 and the curves through two conjugate centers in Remark 14.13.14, part 1. In rank at least $2$, blow-ups at the center are not enough (Proposition 14.39.3 and Example 14.39.13). So this route to $\mathrm{D}^{\mathrm{spl},\mathrm{red}}_4(p)$ needs the statement (Pt) of Corollary 14.38.7 for valuations of rank one. This is note 32, Corollary 3.7.
+
 ### Exercises
 
 1. Show that the embedding $\iota$ of Proposition 14.20.2 is unique. Hint: an embedding with $w \circ \iota = \nu_1$ sends $\theta$ to a root of $P$ in $\mathcal{O}_w$ with residue $\xi$, and a henselian field has only one such root.
@@ -251,7 +295,8 @@ So, for this valuation of reduced type and this set $Z$, the descent holds, (Mon
 - It does not prove $\mathrm{D}^{\mathrm{ins}}_4(p)$, (Mono) or (Sing). Example 14.20.14 refutes only the form of (Mono) with $D'$ in place of $E_\beta$, and the descent holds in that example.
 - It does not use the work of Cossart and Piltant on threefolds over fields that are not algebraically closed. We did not read it for this section.
 - It does not prove kernel K3, kernel G, kernel P or Target T0.
-- Nothing in this section is in Lean.
+- It does not prove HD($F'/F$) from $\mathrm{D}^{\mathrm{spl}}_n(p)$ for one set at a time, and it does not prove that the statements HD($F'/F$) imply $\mathrm{D}^{\mathrm{spl}}_n(p)$ (Corollary 14.20.16 and the paragraph after it).
+- It does not put the blow-up part of Lemma 14.20.17 in Lean. Only parts 1, 2 and 4 of that lemma are in Lean.
 
 ### Status
 
@@ -267,12 +312,15 @@ So, for this valuation of reduced type and this set $Z$, the descent holds, (Mon
 - Lemma 14.20.12 and Proposition 14.20.13: proved here, given [Mat, Section 9], Proposition 14.10.8 and Lemma 14.10.9.
 - Example 14.20.14: elementary, given Proposition 14.12.6, Theorem 14.12.8 and Proposition 14.20.13.
 - Remarks 14.20.11 and 14.20.15: remarks.
-- An outside expert has not read this section. Nothing is in Lean.
+- Corollary 14.20.16: proved here, given Proposition 14.20.2, Corollary 14.20.3 and Corollary 14.15.9. It is note 32, Proposition 3.3, of the research notes, in an exact form.
+- Lemma 14.20.17: parts 1 and 2 are proved here, given [Mat, Theorem 7.5]. Parts 3 and 4 cite [Stacks] [U for the tags]. It is note 32, Lemma 3.4. Parts 1, 2 and 4 are in Lean as `Singularity.General.G7GroundField.quotientMap_pow_bijective`, `quotientPowEquiv`, `radicalEqEquiv`, `radicalEqEquivOfFormallyUnramified` and the related lemmas (tamnd/singularity-lean#1290). Part 3 is not in Lean.
+- An outside expert has not read this section. Apart from Lemma 14.20.17, nothing is in Lean.
 
 ### Notes and references
 
 Proposition 14.20.2 and Lemma 14.20.5 are forms of the classical theory of the decomposition field and the henselization, stated for the constants and proved from Proposition 14.13.3. Lemma 14.20.12 is the classical test for a quotient of a regular local ring by one element. We do not cite a source for these forms, and the proofs are complete.
 
-- [Mat] H. Matsumura, Commutative Ring Theory (1986). Used: Section 9, the theorems of Cohen-Seidenberg, in Lemma 14.20.12; Theorem 9.3, incomparability, in Proposition 14.20.9; Theorem 20.3, a regular local ring is factorial, in Corollary 14.20.3.
+- [Mat] H. Matsumura, Commutative Ring Theory (1986). Used: Theorem 7.5, faithful flatness and the contraction of extended ideals, in Lemma 14.20.17; Section 9, the theorems of Cohen-Seidenberg, in Lemma 14.20.12; Theorem 9.3, incomparability, in Proposition 14.20.9; Theorem 20.3, a regular local ring is factorial, in Corollary 14.20.3.
 - [KK09] H. Knaf and F.-V. Kuhlmann, Every place admits local uniformization in a finite extension of the function field, Adv. Math. 221 (2009), arXiv math/0702856. Used: Section 2, the paragraph after Lemma 2.1, the henselization as the fixed field of the decomposition group, after Proposition 14.20.2, for comparison only.
 - [Tem13] M. Temkin, Inseparable local uniformization, J. Algebra 373 (2013), 65-119, arXiv 0804.1554. Used: Section 1.4, descent local uniformization, its equivalence with equivariant local uniformization for Galois extensions, and the toric example of Abhyankar against simultaneous local uniformization, in Remark 14.20.11; Theorem 4.1.1, simultaneous inseparable log uniformization for valuations of height one, in Remark 14.20.11; Remark 1.3.5, parts (ii) and (iii), after Lemma 14.20.12. All for comparison only.
+- [Stacks] The Stacks Project authors, The Stacks Project, https://stacks.math.columbia.edu. Used: Tag 0805, blowing up commutes with flat base change, and Tag 00UW, a formally unramified local map essentially of finite type has $\mathfrak{m}S = \mathfrak{n}$, in Lemma 14.20.17, parts 3 and 4 [U for the tags].

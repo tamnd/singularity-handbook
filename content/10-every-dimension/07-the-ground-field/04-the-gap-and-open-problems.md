@@ -106,13 +106,13 @@ So for rational places $\mathrm{GF}_m(p)$ is equivalent, given $\mathrm{LU}^{\ma
 
 **Corollary 7.4.9 (a test from model theory).** If $\mathrm{LU}(p, m)$ holds, then every large field $K$ of characteristic $p$ is existentially closed in every function field $F/K$ of transcendence degree $m$ that has a rational place. So a large field $K$ of characteristic $p$ and a function field $F/K$ of transcendence degree 4 with a rational place, such that $K$ is not existentially closed in $F$, would refute $\mathrm{LU}(p, 4)$, and, given $\mathrm{LU}^{\mathrm{ac}}(p, 4)$, it would refute $\mathrm{GF}_4(p)$.
 
-Status: proved here, given [KK26, part 2 of the main theorem as stated in the abstract]. We read the abstract of [KK26] and not the proof, and [KK26] is a preprint, so we mark the input [U]. A field $K$ is *large* if every smooth curve over $K$ with a $K$-point has infinitely many $K$-points.
+Status: proved here, given [KK26, Theorem 5], the implication from (1) to (2). [KK26] is a preprint (arXiv:2606.01310v1). We read the statements and the proofs in that version, but not the results of Pop, Fried and Jarden, Jarden and Roquette, and Kuhlmann that its proofs cite [U for these inputs]. This is Volume 9, Proposition 14.10.23, parts 1 and 2. A field $K$ is *large* if every smooth curve over $K$ with a $K$-rational point has infinitely many $K$-rational points. For a field extension $L/K$, the field $K$ is *existentially closed* in $L$ if each existential sentence in the language of rings with parameters from $K$ that holds in $L$ also holds in $K$.
 
 Lean: not in Lean.
 
-*Proof.* Let $\nu$ be a rational place of $F/K$. By $\mathrm{LU}(p, m)$, $\nu$ admits local uniformization. By [KK26, part 2], $F/K$ has a rational place that admits local uniformization if and only if $K$ is existentially closed in $F$. For the last sentence, $\mathrm{LU}^{\mathrm{ac}}(p, 4)$ and $\mathrm{GF}_4(p)$ give $\mathrm{LU}(p, 4)$. $\square$
+*Proof.* Let $\nu$ be a rational place of $F/K$. By $\mathrm{LU}(p, m)$ with $Z = \emptyset$, $\nu$ has a uniformizing model $A$ over $K$. Then $\operatorname{Spec} A$ is a model of $F/K$ on which the center of $\nu$ is a regular point, so $\nu$ admits local uniformization in the sense of [KK26]. By [KK26, Theorem 5], for a function field $F$ over a large field $K$ the following are equivalent: (1) there exists a rational place admitting local uniformization; (2) $K$ is existentially closed in $F$. So $K$ is existentially closed in $F$. For the last sentence, $\mathrm{LU}^{\mathrm{ac}}(p, 4)$ and $\mathrm{GF}_4(p)$ give $\mathrm{LU}(p, 4)$. $\square$
 
-Part 1 of the main theorem of [KK26] says that, for a large field $K$ and a function field $F/K$ with a rational place, there is a finite purely inseparable extension $K'/K$ such that $K'$ is existentially closed in $F.K'$. In the language of Theorem 7.4.8, the purely inseparable extension $K'$ is the part of the tower that the inseparable descent must remove. The paper [ADF] gives an axiomatization of the existential theory of $\mathbb{F}_q((t))$ that assumes a weak consequence of resolution of singularities. These results show that the ground field step for rational places has consequences in the model theory of fields.
+The other result of [KK26] is Theorem 2: take a large field $K$ and a function field $F/K$ which admits a rational place; then there is a finite purely inseparable extension $K'/K$ such that $K''$ is existentially closed in the compositum $F.K''$ for every algebraic extension $K''/K'$. For perfect $K$ one can take $K' = K$ [KK26, Theorem 1], so a field $K$ as in the second sentence of Corollary 7.4.9 is not perfect. The field $K'$ has a different origin from the tower of Theorem 7.4.8. In the proof of [KK26, Theorem 2], $K'$ is the residue field of a closed point of a smooth model of $F/K$, and the smooth points over it give dense rational points over each $K''$. It does not give a uniformizing model at $\nu$, and it does not descend a model along a step of degree $p$. If some rational place of $F/K$ admits local uniformization, then the proof of [KK26, Theorem 5] gives the conclusion of Theorem 2 with $K' = K$. So, given $\mathrm{LU}(p, m)$, the extension $K'/K$ is not needed, and a case in which it is needed would be a counterexample as in Corollary 7.4.9. Theorem 7.4.8 is note 32, Theorem 5.5, and Volume 9, Proposition 14.10.23 and Remark 14.10.24, give the details of this comparison. We know no direct link between $[K' : K]$ and the length $N$ of the tower in Theorem 7.4.8. The paper [ADF] gives an axiomatization of the existential theory of $\mathbb{F}_q((t))$ that assumes a weak consequence of resolution of singularities. These results show that the ground field step for rational places has consequences in the model theory of fields.
 
 ### Spreading out
 
@@ -159,20 +159,20 @@ We searched the literature from 2010 to 2026 on descent of local uniformization 
 
 - It does not prove $\mathrm{GF}_m(p)$ for any $m \ge 4$, or any of Problems 7.4.1 to 7.4.4.
 - It does not prove the converse of Proposition 7.4.5.
-- It does not prove the theorems of [KK26] or [ADF], or the version of G7.4 for local uniformization.
+- It does not prove the theorems of [KK26] or [ADF], or the version of G7.4 for local uniformization. It does not decide whether a large imperfect field can fail to be existentially closed in a function field of transcendence degree 4 with a rational place.
 
 ### Status
 
 - Problems 7.4.1 to 7.4.4 are open for $m \ge 4$, tracked in tamnd/singularity-handbook#1282 to #1285.
 - Proposition 7.4.5 is proved here, given the cited results of Sections 7.1 to 7.3 and Volume 9, Corollary 14.10.20. Remark 7.4.6 is a remark.
 - Lemma 7.4.7 is proved here, elementary. Theorem 7.4.8 is proved here, given its cited inputs, with [U] for the Stacks tag.
-- Corollary 7.4.9 is proved here, given [KK26], with [U] for the input.
+- Corollary 7.4.9 is proved here, given [KK26, Theorem 5], with its status as a preprint. It is Volume 9, Proposition 14.10.23.
 - Lemma 7.4.10 and Corollary 7.4.11 are proved here. Remark 7.4.12 is proved here for its degree count, and its conclusion for G7.4 is [U].
 - None of these statements is in Lean. Lemma 7.4.7 and Lemma 7.4.10 are planned in tamnd/singularity-lean#1291 and #1293.
 
 ### Notes and references
 
-- [KK26] H. Knaf, F.-V. Kuhlmann, Large imperfect fields are existentially closed in function fields after finite constant extension, arXiv:2606.01310 (2026). Used: parts 1 and 2 of the main theorem, as stated in the abstract, in Corollary 7.4.9. Preprint, not checked beyond the abstract [U].
+- [KK26] H. Knaf, F.-V. Kuhlmann, Large imperfect fields are existentially closed in function fields after finite constant extension, arXiv:2606.01310 (2026). Version 1, 31 May 2026, preprint. Used: Theorems 1, 2 and 5, in Corollary 7.4.9 and the paragraph after it. We read the full text of this version.
 - [ADF] S. Anscombe, P. Dittmann, A. Fehm, Axiomatizing the existential theory of $\mathbb{F}_q((t))$, Algebra Number Theory 17 (2023), 2013-2032, arXiv:2205.05438. Used: the main result, in the comment after Corollary 7.4.9.
 - [Cut20] S. D. Cutkosky, Local uniformization of Abhyankar valuations, Michigan Math. J. 71 (2022), 859-891. Used: Theorem 1.1, in Remark 7.4.6.
 - [Tem13] M. Temkin, Inseparable local uniformization, J. Algebra 373 (2013), arXiv:0804.1554. Used: the main theorem, in the comparison.
@@ -183,4 +183,4 @@ We searched the literature from 2010 to 2026 on descent of local uniformization 
 - [KN82] T. Kimura, H. Niitsuma, On Kunz's conjecture, J. Math. Soc. Japan 34 (1982), 371-378. Used: the Theorem, named SL5.
 - [Mat] H. Matsumura, Commutative Ring Theory, Cambridge University Press (1986). Used: Theorem 23.7.
 - [Stacks] The Stacks project. Used: Tag 00TV, smooth equals regular at a point with separable residue field, in Theorem 7.4.8. Not checked for this edition [U].
-- The other inputs are sections of this handbook: Volume 9, Lemma 14.5.15, Propositions 14.10.8 and 14.13.10, Corollary 14.10.20; Lemma 5.1.2 and Sections 7.1 to 7.3 of this volume.
+- The other inputs are sections of this handbook: Volume 9, Lemma 14.5.15, Propositions 14.10.8, 14.10.23 and 14.13.10, Corollary 14.10.20, Remark 14.10.24; Lemma 5.1.2 and Sections 7.1 to 7.3 of this volume.

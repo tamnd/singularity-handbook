@@ -1,7 +1,7 @@
 ---
 title: "Routes to the kernel G"
 nodes: [SG0000001H]
-sources: [KK05, KK09, Cut20, CP08, CP19, Tem13, Tem17, dJ96, ILO14, RG71, Mat]
+sources: [KK05, KK09, KK26, Cut20, CP08, CP19, Tem13, Tem17, dJ96, ILO14, RG71, Mat]
 status: drafted
 drafted_by: writer
 reviewed_by: []
@@ -9,7 +9,7 @@ reviewed_by: []
 
 ## Routes to the kernel G
 
-The step $\mathrm{G}(p) = \mathrm{G}_4(p)$ of Definition 14.5.2 asks to move local uniformization in transcendence degree 4 from algebraically closed fields to all fields of characteristic $p$. It is Conjecture 13.11.7, and it is open for each prime $p$ (Remark 3.43.13, Remark 14.5.17). This section tests six routes to $\mathrm{G}(p)$. For each route we state what it proves, the step where it stops in transcendence degree 4, and the smaller open statement that it leaves. We also prove some partial results. Given $\mathrm{LU}^{\mathrm{ac}}(p, 4)$, the step $\mathrm{G}(p)$ is equivalent to two descents: one descent along a single $p$-th root of a constant, and one descent along a Galois extension of a perfect field (Theorem 14.10.3, Corollary 14.10.20). A Galois extension of the constants acts freely, so it makes no quotient singularity, tame or wild (Proposition 14.10.4). The descent along a $p$-th root of a constant is the quotient by a vector field. At a fixed regular model it holds if and only if the model is flat over its ring of constants, and it holds if and only if the vector field, after a scaling, does not vanish at the center (Propositions 14.10.10 and 14.12.5). No result of this section proves $\mathrm{G}(p)$ or one of its layers.
+The step $\mathrm{G}(p) = \mathrm{G}_4(p)$ of Definition 14.5.2 asks to move local uniformization in transcendence degree 4 from algebraically closed fields to all fields of characteristic $p$. It is Conjecture 13.11.7, and it is open for each prime $p$ (Remark 3.43.13, Remark 14.5.17). This section tests six routes to $\mathrm{G}(p)$. For each route we state what it proves, the step where it stops in transcendence degree 4, and the smaller open statement that it leaves. We also prove some partial results. Given $\mathrm{LU}^{\mathrm{ac}}(p, 4)$, the step $\mathrm{G}(p)$ is equivalent to two descents: one descent along a single $p$-th root of a constant, and one descent along a Galois extension of a perfect field (Theorem 14.10.3, Corollary 14.10.20). A Galois extension of the constants acts freely, so it makes no quotient singularity, tame or wild (Proposition 14.10.4). The descent along a $p$-th root of a constant is the quotient by a vector field. At a fixed regular model it holds if and only if the model is flat over its ring of constants, and it holds if and only if the vector field, after a scaling, does not vanish at the center (Propositions 14.10.10 and 14.12.5). When the residue field of $\nu$ is separable over $k$, each step of degree $p$ is inert, and this class is stable along the towers of the proof (Lemma 14.10.22). A recent theorem of Knaf and Kuhlmann [KK26] turns local uniformization at rational places into a statement of the model theory of large fields, and so gives a test for $\mathrm{G}(p)$ (Proposition 14.10.23). No result of this section proves $\mathrm{G}(p)$ or one of its layers.
 
 ### Setting
 
@@ -201,7 +201,7 @@ Lean: parts 1 and 2 are `Singularity.T0GroundRoutes.pow_ne_of_inert`, `Singulari
 
 4. A model $A'$ of this kind that contains $Z$ and is regular at its center is a uniformizing model over $k'$ for $Z$ of $\nu'$ that is stable under $D'$. Proposition 14.10.8 applies. $\square$
 
-In the inert case each model over $k'$ lies in a model that is stable under $D'$. The open part is to make such a model regular at the center. This is the same kind of problem as the $H$-stable model in route 1 when $\nu_2 \circ \sigma = \nu_2$ for each $\sigma$. If $\bar a \in \kappa_\nu^p$, then $\mathcal{O}_{\nu'}$ need not be stable under $D'$. In Example 14.10.12 no uniformizing model over $k'$ of $\nu'$ is stable under $D'$. In that case Proposition 14.10.10, part 2, replaces the stability by a scaled vector field.
+In the inert case each model over $k'$ lies in a model that is stable under $D'$. The open part is to make such a model regular at the center. This is the same kind of problem as the $H$-stable model in route 1 when $\nu_2 \circ \sigma = \nu_2$ for each $\sigma$. If $\bar a \in \kappa_\nu^p$, then $\mathcal{O}_{\nu'}$ need not be stable under $D'$. In Example 14.10.12 no uniformizing model over $k'$ of $\nu'$ is stable under $D'$. In that case Proposition 14.10.10, part 2, replaces the stability by a scaled vector field. The inert case holds for each $a$ when $\kappa_\nu$ is separable over $k$ (Lemma 14.10.22), and then Corollary 14.12.9 and Theorem 14.12.14 give the converse of part 4.
 
 ### Examples
 
@@ -330,6 +330,8 @@ Section 14.13 refines the Galois half. By Proposition 14.13.10, $\mathrm{D}^{\ma
 
 Section 14.20 compares the two halves with the residue field. By Theorem 14.20.7, part 4, given $\mathrm{LU}^{\mathrm{ac}}(p, 4)$, the Galois half is equivalent to the rational descent $\mathrm{D}^{\mathrm{rat},\mathrm{red}}_4(p)$, for valuations with $\kappa_\nu = k$, together with the split descent $\mathrm{D}^{\mathrm{spl},\mathrm{red}}_4(p)$, and by Corollary 14.20.3 the split descent is a descent along extensions of $F$ inside the henselization. When $\kappa_\nu$ is finite over $k$, Corollary 14.20.8 reduces the split step to Iso($F_s/F$) for one extension $F_s/F$ of degree $[\kappa_\nu : k]$. For the inseparable half, Example 14.20.14 gives a residual step with $\bar a \in \kappa^p$ of reduced type. The status of Corollary 14.10.20 and of row G does not change.
 
+The end of this section adds two results. Lemma 14.10.22 shows that the instances of $\mathrm{D}^{\mathrm{ins},\mathrm{red}}_4(p)$ with $\kappa_\nu/k$ separable are all inert, so for them part 4 above is an equivalence (Theorem 14.12.14). Proposition 14.10.23 shows that a large imperfect field that is not existentially closed in a function field of transcendence degree 4 with a rational place would refute $\mathrm{G}(p)$, given $\mathrm{LU}^{\mathrm{ac}}(p, 4)$.
+
 **Remark 14.10.21 (the six routes).** The table gives one line for each route.
 
 | Route | What it proves | Where it stops in dimension 4 | What it leaves |
@@ -344,6 +346,71 @@ Section 14.20 compares the two halves with the residue field. By Theorem 14.20.7
 So the smallest open form of $\mathrm{G}(p)$ that this section reaches is Corollary 14.10.20, part 3: given $\mathrm{LU}^{\mathrm{ac}}(p, 4)$, the descent along one $p$-th root of one constant and the Galois descent over a perfect field, both for valuations of rank one with $d = 0$ and $1 \le r \le 3$ outside the complete case with a separable residue field. The inseparable half is the regularity of the quotient by the vector field $D'$ at the center, and Proposition 14.10.10 proves it when the vector field can be made nonsingular there.
 
 Status: a summary of the results of this section. It adds no claim.
+
+Lean: this statement is not in Lean.
+
+### Separable residue fields
+
+The inert case of Proposition 14.10.11 is not rare. It holds for every step when the residue field is separable over $k$, and this class of valuations is stable along the towers of Theorem 14.10.3. The class contains the rational places, with $\kappa_\nu = k$, which Proposition 14.10.23 uses.
+
+Recall that a field extension $L/k$ is *separable* if $L$ and $k^{1/p}$ are linearly disjoint over $k$, that is, if $L \otimes_k k^{1/p}$ is a domain. By the criterion of MacLane this holds if and only if $L \otimes_k k^{1/p^e}$ is a domain for each $e \ge 1$ [Mat, Section 26]. For an algebraic extension this is the usual notion. A finite separable extension of a separable extension is separable [Mat, Section 26]. A subfield of a separable extension is separable. If $L/k$ is separable, then $L \cap k^{1/p} = k$, because an element $c \in L \cap k^{1/p}$ outside $k$ gives the nonzero nilpotent $c \otimes 1 - 1 \otimes c$ of $L \otimes_k k^{1/p}$.
+
+**Lemma 14.10.22 (separable residue fields).** Assume that $\kappa_\nu$ is separable over $k$.
+
+1. $k \cap \kappa_\nu^p = k^p$.
+2. Let $a \in k \setminus k^p$ and $k' = k(\alpha)$ as in the setting. Then $\bar a \notin \kappa_\nu^p$, so the step is in the inert case of Proposition 14.10.11, and $a \notin F^p$. The residue field of $\nu'$ is $\kappa_{\nu'} = \kappa_\nu(\bar\alpha)$, the map $\kappa_\nu \otimes_k k' \to \kappa_{\nu'}$ is an isomorphism, and $\kappa_{\nu'}$ is separable over $k'$.
+3. Let $k_2$ be a finite separable extension of $k$ inside $\bar k$, and let $\nu_2$ be an extension of $\nu$ to $F_2 = F[k_2]$. Then $\kappa_{\nu_2}$ is a finite separable extension of $\kappa_\nu$, and it is separable over $k_2$.
+4. So the class of the valuations whose residue field is separable over the field of constants is stable along each tower of steps of degree $p$ as in the proof of Theorem 14.10.3, part 1, and along each finite separable extension of the constants. Each step of degree $p$ in such a tower is inert.
+
+Status: elementary. Part 2 is note 32, Lemma 4.5, and parts 3 and 4 are note 32, Theorem 4.6 (a). Volume 10, Lemma 7.3.7 and Theorem 7.3.8, part 1, give the same proofs.
+
+Lean: the claim $\bar a \notin \kappa_\nu^p$ of part 2 is `Singularity.T0InseparableDescent.inert_of_isSeparable`, with `Singularity.T0InseparableDescent.pow_ne_of_isSeparable` and `Singularity.T0InseparableDescent.inert_of_isSeparable'` (tamnd/singularity-lean#1121; see Lemma 14.12.1, part 2). The other claims are not in Lean. They are planned in tamnd/singularity-lean#1291.
+
+*Proof.* 1. Let $c \in k$ with $c = b^p$ for some $b \in \kappa_\nu$. Then $b \in \kappa_\nu \cap k^{1/p}$, and this is $k$ because $\kappa_\nu/k$ is separable. So $c \in k^p$. The other inclusion is clear.
+
+2. The residue map is injective on $k$, so $\bar a = a$ in $\kappa_\nu$. By part 1, $a \notin \kappa_\nu^p$, so $\bar a \notin \kappa_\nu^p$. Proposition 14.10.11, part 1, gives $a \notin F^p$, and part 2 gives $\kappa_{\nu'} = \kappa_\nu(\bar\alpha)$, of degree $p$ over $\kappa_\nu$. The polynomial $X^p - a$ is irreducible over $\kappa_\nu$, so $\kappa_\nu \otimes_k k' = \kappa_\nu[X]/(X^p - a)$ is a field of degree $p$ over $\kappa_\nu$, and its map onto $\kappa_\nu(\bar\alpha)$ is an isomorphism. Separability is stable under base change of the ground field: $(\kappa_\nu \otimes_k k') \otimes_{k'} k'^{1/p}$ is a subring of $\kappa_\nu \otimes_k k^{1/p^2}$, because $k'^{1/p} \subseteq k^{1/p^2}$ and $\kappa_\nu$ is flat over $k$, and $\kappa_\nu \otimes_k k^{1/p^2}$ is a domain by the criterion of MacLane. So $\kappa_{\nu'}$ is separable over $k'$.
+
+3. Let $\theta$ be a primitive element of $k_2/k$, and let $f \in k[X]$ be its minimal polynomial. It is separable. Let $F^h$ be a henselization of $(F, \nu)$ inside a henselization of $(F_2, \nu_2)$, with valuation ring $\mathcal{O}^h$ and residue field $\kappa_\nu$. Let $g$ be the minimal polynomial of $\theta$ over $F^h$. It is a monic factor of $f$, and its coefficients are integral over $k$, so $g \in \mathcal{O}^h[X]$. The reduction $\bar g$ divides the reduction of $f$, which is $f$ itself, viewed in $\kappa_\nu[X]$. So $\bar g$ is separable. If $\bar g$ were a product of two monic factors of positive degree, these would be coprime, and Hensel's lemma would factor $g$ over $\mathcal{O}^h$. So $\bar g$ is irreducible, and the residue field of $F^h(\theta)$ contains $\kappa_\nu(\bar\theta)$, which is separable of degree $\deg g = [F^h(\theta) : F^h]$ over $\kappa_\nu$. By the fundamental inequality the residue field of $F^h(\theta)$ is $\kappa_\nu(\bar\theta)$. The field $F^h(\theta)$ is a henselization of $(F_2, \nu_2)$, with the same residue field as $\nu_2$. So $\kappa_{\nu_2} = \kappa_\nu(\bar\theta)$ is finite separable over $\kappa_\nu$. A finite separable extension of a separable extension is separable, so $\kappa_{\nu_2}$ is separable over $k$. Since $k_2/k$ is separable and algebraic, $k_2 = k(k_2^p)$, so $k_2^{1/p} = k_2(k^{1/p})$, and $k_2 \otimes_k k^{1/p} \to k_2^{1/p}$ is an isomorphism, because $k_2/k$ is separable. So $\kappa_{\nu_2} \otimes_{k_2} k_2^{1/p} = \kappa_{\nu_2} \otimes_k k^{1/p}$, and this ring is a domain. So $\kappa_{\nu_2}$ is separable over $k_2$.
+
+4. Apply parts 2 and 3 at each step. In a tower as in the proof of Theorem 14.10.3, part 1, the step from $L_{l-1}$ to $L_l$ is of the form of part 2 over $L_{l-1}$, with $a_l \in L_{l-1} \setminus L_{l-1}^p$. $\square$
+
+Part 2 is the case of Lemma 14.12.1, part 2, in which $\kappa_\nu/k$ is separable, together with the residue field after the step. Exercise 7 of Section 14.12 is the case of part 4 for a tower of steps of degree $p$. Theorem 14.12.14 uses part 4 to show that, on this class, $\mathrm{D}^{\mathrm{ins}}_n(p)$ is the existence of a uniformizing model over $k'$ that is stable under $D'$, and that regular and smooth centers are the same.
+
+### Existential closedness after Knaf and Kuhlmann 2026
+
+A recent preprint of Knaf and Kuhlmann [KK26] links local uniformization at a rational place to the model theory of large fields. We read the full text of the first version on arXiv (31 May 2026). We state their two results, the consequence for $\mathrm{G}(p)$, and the relation to the inseparable descent.
+
+A field $K$ is *large* if each smooth curve over $K$ that has a $K$-rational point has infinitely many $K$-rational points. By [KK26, Section 2], following Pop, this holds if and only if, in each smooth $K$-variety $V$, the set $V(K)$ is empty or Zariski dense. For a field extension $L/K$, the field $K$ is *existentially closed* in $L$ if each existential sentence in the language of rings with parameters from $K$ that holds in $L$ also holds in $K$. A place of a function field $F/K$ is *rational* if it is the identity on $K$ and its residue field is $K$. In the language of this handbook, a rational place is a valuation $\nu$ of $F/K$ with $\kappa_\nu = K$. In [KK26] a rational place *admits local uniformization* if there is a model of $F/K$ (an integral separated $K$-scheme of finite type with function field $F$) on which its center is a regular point. This is the conclusion of local uniformization in the sense of Section 14.5 for the empty set $Z$ only.
+
+The two results are these. We quote them from [KK26, Theorem 2 and Theorem 5], in our notation.
+
+1. [KK26, Theorem 2] Take a large field $K$ and a function field $F/K$ which admits a rational place. Then there is a finite purely inseparable extension $K'/K$ such that $K''$ is existentially closed in the compositum $F.K''$ for every algebraic extension $K''/K'$.
+2. [KK26, Theorem 5] For a function field $F$ over a large field $K$ the following conditions are equivalent: (1) there exists a rational place admitting local uniformization; (2) $K$ is existentially closed in $F$.
+
+By [KK26], the implication from (1) to (2) was stated before in an earlier paper of Kuhlmann (Theorem 19 of the paper that [KK26] cites as Ku20), with a proof that has a gap, and [KK26] gives a new proof. For perfect $K$, the conclusion of result 1 holds with $K' = K$ [KK26, Theorem 1], which [KK26] cites from Theorem 17 of the same paper of Kuhlmann. The proof of result 1 takes a smooth affine model $V = \operatorname{Spec} A$ of $F/K$, which exists because a function field with a rational place is a regular extension [KK26, Lemma 9]. It uses that the perfect hull $K^{1/p^\infty}$ is large and that $K^{1/p^\infty}$ is existentially closed in $F.K^{1/p^\infty}$ by the perfect case. So $V$ has a point $q$ with values in $K^{1/p^\infty}$, and $K'$ is the residue field $A/\mathfrak{p}$ of its image $\mathfrak{p}$ in $V$. The proof of (1) implies (2) shrinks the model to its smooth locus, which contains the regular $K$-rational center, and uses that $K$ is large.
+
+**Proposition 14.10.23 (a test from model theory).** Let $p$ be a prime and let $n \ge 0$.
+
+1. If $\mathrm{LU}(p, n)$ holds, then each large field $K$ of characteristic $p$ is existentially closed in each function field $F/K$ of transcendence degree $n$ that has a rational place.
+2. Let $K$ be a large field of characteristic $p$, and let $F/K$ be a function field of transcendence degree 4 with a rational place such that $K$ is not existentially closed in $F$. Then $\mathrm{LU}(p, 4)$ fails. If $\mathrm{LU}^{\mathrm{ac}}(p, 4)$ holds, then $\mathrm{G}(p)$ fails. If $\mathrm{LU}^{\mathrm{perf}}(p, 4)$ holds, then $\mathrm{D}^{\mathrm{ins}}_4(p)$ fails. Such a field $K$ is not perfect.
+
+Status: a consequence of [KK26, Theorem 5], the implication from (1) to (2), and of [KK26, Theorem 1] for the last claim, with their status. [KK26] is a preprint (arXiv:2606.01310v1). We read the statements and the proofs in that version. The proofs use results of Pop, of Fried and Jarden, of Jarden and Roquette, and of Kuhlmann that [KK26] cites, and we did not read these [U for these inputs].
+
+Lean: this statement is not in Lean.
+
+*Proof.* 1. Let $\nu$ be a rational place of $F/K$. By $\mathrm{LU}(p, n)$ with $Z = \emptyset$, there is a uniformizing model $A$ over $K$ of $\nu$. Then $\operatorname{Spec} A$ is a model of $F/K$ in the sense of [KK26], and the center $\mathfrak{m}_\nu \cap A$ of $\nu$ is a regular point of it. So $\nu$ admits local uniformization in the sense of [KK26], and [KK26, Theorem 5], (1) implies (2), shows that $K$ is existentially closed in $F$.
+
+2. By part 1 with $n = 4$, $\mathrm{LU}(p, 4)$ fails. By Definition 14.5.2, $\mathrm{G}(p)$ and $\mathrm{LU}^{\mathrm{ac}}(p, 4)$ give $\mathrm{LU}(p, 4)$, so $\mathrm{G}(p)$ fails if $\mathrm{LU}^{\mathrm{ac}}(p, 4)$ holds. By Theorem 14.10.3, part 1, $\mathrm{LU}^{\mathrm{perf}}(p, 4)$ and $\mathrm{D}^{\mathrm{ins}}_4(p)$ give $\mathrm{LU}(p, 4)$, so $\mathrm{D}^{\mathrm{ins}}_4(p)$ fails if $\mathrm{LU}^{\mathrm{perf}}(p, 4)$ holds. If $K$ were perfect, [KK26, Theorem 1] would show that $K$ is existentially closed in $F$. $\square$
+
+So a failure of existential closedness over a large imperfect field in transcendence degree 4 would refute the inseparable half of $\mathrm{G}(p)$, given the perfect case. We know no such failure. Part 1 needs only the form of local uniformization with $Z = \emptyset$ at rational places, which is weaker than $\mathrm{LU}(p, n)$.
+
+**Remark 14.10.24 (the field $K'$ and the inseparable descent).** Let $K$ be large, and let $\nu$ be a rational place of $F/K$.
+
+1. Along the tower of the proof of Theorem 14.10.3, part 1, $\nu$ stays a rational place. Its residue field $K$ is separable over $K$, so by Lemma 14.10.22, part 4, each step is inert and the residue field after a step of degree $p$ is the new field of constants. By Corollary 14.12.9, part 3, and Theorem 14.12.14, the descent along each step is the existence of a uniformizing model over the larger field that is stable under the vector field $D'$ of the step. Volume 10, Theorem 7.4.8, writes out this reduction for rational places (note 32, Theorem 5.5), together with the Galois part.
+2. The field $K'$ of [KK26, Theorem 2] has another origin. It is the residue field of a closed point of a smooth model $V$, the image of a point with values in $K^{1/p^\infty}$. Over each algebraic extension $K''$ of $K'$, the points of $V \times_K K''$ over this closed point are smooth and $K''$-rational, and the proof uses them to get dense $K''$-rational points. It does not give a uniformizing model at $\nu$ or at its extension to $F.K'$, and it does not descend a model along a step of degree $p$.
+3. Assume that some rational place of $F/K$ admits local uniformization in the sense of [KK26]. Then the proof of [KK26, Theorem 5], run over each algebraic extension $K''$ of $K$, gives the conclusion of [KK26, Theorem 2] with $K' = K$. Here one uses that $K''$ is large (this is used in the proof of [KK26, Theorem 2], with a reference to Pop) and that a regular $K$-rational point stays smooth and rational after the base change to $K''$. So the extension $K'/K$ of [KK26, Theorem 2] is needed only when no rational place of $F/K$ admits local uniformization in this sense. By Proposition 14.10.23 this does not happen if $\mathrm{LU}(p, n)$ holds. We do not know a direct link between $[K' : K]$ and the length of the tower that Lemma 14.10.1 gives for $\nu$.
+
+Status: a remark. Part 1 is proved by the cited results of this section and Section 14.12. Parts 2 and 3 read the proofs of [KK26, Theorems 2 and 5], with their status.
 
 Lean: this statement is not in Lean.
 
@@ -365,6 +432,7 @@ Lean: this statement is not in Lean.
 - It does not show that $\mathrm{D}^{\mathrm{ins}}_4(p)$ is easier than the descent $\mathrm{D}_4$ of Proposition 13.11.9, or that $\mathrm{D}^{\mathrm{Gal}}_4(p)$ is easier than $\mathrm{G}^{\mathrm{ac} \to \mathrm{perf}}_4(p)$.
 - It gives no method to make an $H$-stable model or a $D'$-stable model regular at the center.
 - Lemma 14.10.7 does not apply to an alteration that is not finite at the center, and the section does not treat that case.
+- It does not prove the theorems of [KK26]. It uses their statements, read in the first arXiv version, and it does not decide whether a large imperfect field can fail to be existentially closed in a function field of transcendence degree 4 with a rational place.
 
 ### Status
 
@@ -372,13 +440,16 @@ Lean: this statement is not in Lean.
 - Lemmas 14.10.1, 14.10.6, 14.10.7 and 14.10.9, Theorem 14.10.3 and Propositions 14.10.4, 14.10.8, 14.10.10 and 14.10.11 are elementary, given the classical results they cite. They are proved here in full. Lemma 14.10.6 is a case of the classical descent theory for purely inseparable extensions, and parts 1 and 2 of Proposition 14.10.4 are classical. We do not claim any of them as new.
 - Proposition 14.10.16 is a consequence of [KK09, Theorem 1.2], with its status.
 - Corollary 14.10.20 is a consequence of Theorem 14.10.3 and Proposition 13.11.8, with the status of the cited input of Proposition 13.11.8.
+- Lemma 14.10.22 is elementary. It is proved here in full.
+- Proposition 14.10.23 is a consequence of [KK26, Theorems 1 and 5], with their status. [KK26] is a preprint. Remark 14.10.24 adds no claim beyond the cited results.
 - Examples 14.10.12 and 14.10.13 are elementary. Remarks 14.10.5, 14.10.14, 14.10.15, 14.10.17, 14.10.18, 14.10.19 and 14.10.21 add no claim beyond the cited results and the results of this section.
-- No statement of this section is in Lean.
+- Definition 14.10.2, one direction of Theorem 14.10.3, part 3, and Proposition 14.10.11, parts 1 and 2, are in Lean, with the names given at each statement. Lemma 14.10.22, part 2, is in Lean for the claim $\bar a \notin \kappa_\nu^p$ (`Singularity.T0InseparableDescent.inert_of_isSeparable`), and the rest of Lemma 14.10.22 is planned in tamnd/singularity-lean#1291. The other statements of this section are not in Lean.
 
 ### Notes and references
 
 - [KK05] H. Knaf and F.-V. Kuhlmann, Abhyankar places admit local uniformization in any characteristic, Ann. Sci. ENS 38 (2005). Cited through Theorem 13.7.8, in Remark 14.10.17.
 - [KK09] H. Knaf and F.-V. Kuhlmann, Every place admits local uniformization in a finite extension of the function field, Adv. Math. 221 (2009). Used: Theorem 1.2, in Proposition 14.10.16; Corollary 1.3 and Theorem 1.5, in Remark 14.10.17.
+- [KK26] H. Knaf and F.-V. Kuhlmann, Large imperfect fields are existentially closed in function fields after finite constant extension, arXiv:2606.01310v1 (31 May 2026), preprint. Used: Theorems 1, 2 and 5, and the definitions of Section 2, in Proposition 14.10.23 and Remark 14.10.24. We read the full text of this version.
 - [Cut20] S. D. Cutkosky, Local uniformization of Abhyankar valuations, Michigan Math. J. 71 (2022). Cited through Theorem 13.7.8, in Remark 14.10.17 and Example 14.10.13.
 - [CP08] V. Cossart and O. Piltant, Resolution of singularities of threefolds in positive characteristic I, J. Algebra 320 (2008). Cited in Remark 14.10.15.
 - [CP19] V. Cossart and O. Piltant, Resolution of singularities of arithmetical threefolds, J. Algebra 529 (2019). Used: Theorem 1.1, through Theorem 13.6.6; Theorem 1.5, as recorded in Remark 3.71.11, in Remark 14.10.15.
@@ -387,4 +458,4 @@ Lean: this statement is not in Lean.
 - [dJ96] A. J. de Jong, Smoothness, semi-stability and alterations, Publ. Math. IHES 83 (1996). Cited through Theorem 2.3.8, in Remark 14.10.19.
 - [ILO14] L. Illusie, Y. Laszlo and F. Orgogozo (eds.), Travaux de Gabber sur l'uniformisation locale et la cohomologie étale des schémas quasi-excellents, Astérisque 363-364 (2014). Cited through Theorem 2.3.9, in Remark 14.10.19.
 - [RG71] M. Raynaud and L. Gruson, Critères de platitude et de projectivité, Invent. Math. 13 (1971). Cited in Remark 14.10.19 for the flattening by blowing up.
-- [Mat] H. Matsumura, Commutative Ring Theory (1986). Used: Theorem 23.7 (i), the descent of regularity along a flat local homomorphism, in Lemmas 14.10.1 and 14.10.7 and Propositions 14.10.8 and 14.10.10; Theorem 23.7 (ii), the ascent of regularity along a flat local homomorphism with a regular closed fibre, in Proposition 14.10.4; Theorem 23.1, the flatness criterion for a Cohen-Macaulay ring over a regular ring, in Lemma 14.10.7 and Proposition 14.10.10; the theorems of Cohen-Seidenberg in Section 9, in Lemmas 14.10.7 and 14.10.9.
+- [Mat] H. Matsumura, Commutative Ring Theory (1986). Used: Theorem 23.7 (i), the descent of regularity along a flat local homomorphism, in Lemmas 14.10.1 and 14.10.7 and Propositions 14.10.8 and 14.10.10; Theorem 23.7 (ii), the ascent of regularity along a flat local homomorphism with a regular closed fibre, in Proposition 14.10.4; Theorem 23.1, the flatness criterion for a Cohen-Macaulay ring over a regular ring, in Lemma 14.10.7 and Proposition 14.10.10; the theorems of Cohen-Seidenberg in Section 9, in Lemmas 14.10.7 and 14.10.9; Section 26, separable field extensions and the criterion of MacLane, in Lemma 14.10.22.

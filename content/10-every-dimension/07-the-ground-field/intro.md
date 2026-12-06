@@ -8,4 +8,6 @@ Section 7.2 treats the Galois half. The Galois step has trivial inertia, so rami
 
 Section 7.3 treats the inseparable half. Its main result, Theorem 7.3.4, proved with the theorem of Kimura-Niitsuma, says that descent at one uniformizing model holds if and only if the saturated derivation of the step does not vanish at the center. For valuations with separable residue field the inseparable half is local uniformization that is equivariant for $\alpha_p$.
 
-Section 7.4 states the gap as four open problems, SL1 to SL4, and proves that they close it in dimension 4, given $\mathrm{LU}^{\mathrm{ac}}(p, 4)$. It treats rational places, a test from the model theory of large fields, spreading out over perfect fields, and the quasi-excellent route.
+Section 7.4 states the gap as four open problems, SL1 to SL4, and proves that they close it in dimension 4, given $\mathrm{LU}^{\mathrm{ac}}(p, 4)$. It treats rational places, a test from the model theory of large fields, spreading out over perfect fields, and the quasi-excellent route. The test is a consequence of Theorem 5 of the preprint [KK26] of Knaf and Kuhlmann, which we read in its first arXiv version.
+
+Volume 9, Sections 14.10, 14.12, 14.13 and 14.20, state the same results in transcendence degree 4, in the language of the descents of $\mathrm{G}(p)$, and give the proofs in full. Each section of this chapter points to the matching statements there.

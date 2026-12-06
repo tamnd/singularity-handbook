@@ -8,7 +8,7 @@ reviewed_by: []
 ---
 ## The inseparable half
 
-This section studies the inseparable descent $\mathrm{D}^{\mathrm{ins}}_m(p)$ of Definition 7.1.5, part 2, in every dimension. The main result is Theorem 7.3.4. At each uniformizing model $A'$ over $k' = k(a^{1/p})$, the ring of constants $A' \cap F$ is a uniformizing model over $k$ if and only if the saturated derivation of $\partial/\partial\alpha$ does not vanish at the center. One direction is elementary. The other direction uses the theorem of Kimura-Niitsuma on $p$-bases [KN82]. So, model by model, the inseparable half is a statement about one foliation of rank one. The theorem is the same as Volume 9, Proposition 14.12.5, in its form after tamnd/singularity-handbook#1297; we give the proof here in the language of the saturated derivation, and we derive its consequences in every dimension. For valuations whose residue field is separable over $k$, every inseparable step is inert, regular is the same as smooth on every model, and the inseparable half is local uniformization that is equivariant for the infinitesimal group $\alpha_p$ (Theorem 7.3.7). A coordinate criterion follows (Proposition 7.3.8). We did not run Lean for this section.
+This section studies the inseparable descent $\mathrm{D}^{\mathrm{ins}}_m(p)$ of Definition 7.1.5, part 2, in every dimension. The main result is Theorem 7.3.4. At each uniformizing model $A'$ over $k' = k(a^{1/p})$, the ring of constants $A' \cap F$ is a uniformizing model over $k$ if and only if the saturated derivation of $\partial/\partial\alpha$ does not vanish at the center. One direction is elementary. The other direction uses the theorem of Kimura-Niitsuma on $p$-bases [KN82]. So, model by model, the inseparable half is a statement about one foliation of rank one. The theorem is the same as Volume 9, Proposition 14.12.5, in its form after tamnd/singularity-handbook#1297; we give the proof here in the language of the saturated derivation, and we derive its consequences in every dimension. For valuations whose residue field is separable over $k$, every inseparable step is inert, regular is the same as smooth on every model, and the inseparable half is local uniformization that is equivariant for the infinitesimal group $\alpha_p$ (Lemma 7.3.7 and Theorem 7.3.8). A coordinate criterion follows (Proposition 7.3.10). Volume 9 proves the same results in Lemma 14.10.22, Theorem 14.12.14, Proposition 14.12.15 and Example 14.12.16. We did not run Lean for this section.
 
 ### Setting
 
@@ -95,7 +95,7 @@ Lean: not in Lean.
 
 *Proof.* Theorem 7.3.4, 3 implies 1. A $D'$-stable model has $g_0 = 1$ and $\delta_0(\alpha) = 1$, so $J = R'$. $\square$
 
-The natural attempt at the converse fails. If $A$ is a uniformizing model over $k$, then $A[\alpha] = A \otimes_k k'$ is $D'$-stable, so its saturated derivation does not vanish at the center, but $A[\alpha]$ need not be regular (Example 7.1.10). So one must find another model upstairs. The converse holds when $\kappa_\nu$ is separable over $k$ (Theorem 7.3.7).
+The natural attempt at the converse fails. If $A$ is a uniformizing model over $k$, then $A[\alpha] = A \otimes_k k'$ is $D'$-stable, so its saturated derivation does not vanish at the center, but $A[\alpha]$ need not be regular (Example 7.1.10). So one must find another model upstairs. The converse holds when $\kappa_\nu$ is separable over $k$ (Theorem 7.3.8).
 
 **Example 7.3.6 (an unstable uniformizing model).** Let $k = \mathbb{F}_p(t)$, $a = t$, $\alpha = t^{1/p}$, $F = k(X, Y)$, and $\nu$ the monomial valuation with $\nu(X) = 1$ and $\nu(Y) = \sqrt 2$. Put $f = XY/(X + \alpha Y) \in F'$. Then $A' = k'[X, f]$ is a uniformizing model over $k'$ for $\{X\}$, $D'(f) = -f^2/X$, and the singular ideal of $A'$ at the center is $J = (X, f^2)$, of height 2. So $A' \cap F$ is not a uniformizing model, although $A'$ is one. The model $k'[X, Y/X] = k[X, Y/X] \otimes_k k'$ is $D'$-stable and uniformizing.
 
@@ -107,9 +107,9 @@ Lean: not in Lean.
 
 **Lemma 7.3.7 (separable residue fields give inert steps).** Assume that $\kappa_\nu$ is separable over $k$. Then $k \cap \kappa_\nu^p = k^p$. So for every $a \in k \setminus k^p$: the residue $\bar a$ is not a $p$-th power in $\kappa_\nu$, so the step is inert in the sense of Volume 9, Proposition 14.10.11; $a \notin F^p$; $\kappa_{\nu'} = \kappa_\nu(\alpha) = \kappa_\nu \otimes_k k'$; and $\kappa_{\nu'}$ is separable over $k'$.
 
-Status: proved here, elementary.
+Status: proved here, elementary. It is Volume 9, Lemma 14.10.22, parts 2 to 4.
 
-Lean: not in Lean. Planned in tamnd/singularity-lean#1291.
+Lean: the claim that $\bar a$ is not a $p$-th power in $\kappa_\nu$ is `Singularity.T0InseparableDescent.inert_of_isSeparable`, with `Singularity.T0InseparableDescent.pow_ne_of_isSeparable` (tamnd/singularity-lean#1121). The other claims are planned in tamnd/singularity-lean#1291.
 
 *Proof.* Separability means that $\kappa_\nu$ and $k^{1/p}$ are linearly disjoint over $k$; in particular $\kappa_\nu \cap k^{1/p} = k$. If $c = b^p \in k$ with $b \in \kappa_\nu$, then $b \in \kappa_\nu \cap k^{1/p} = k$, so $c \in k^p$. If $a = f^p$ with $f \in F$, then $\nu(f) = 0$ and $\bar f^p = \bar a$, so $\bar a \in k \cap \kappa_\nu^p = k^p$, which is false. The residue field of $\nu'$ contains $\kappa_\nu(\alpha)$, which has degree $p$ over $\kappa_\nu$ because $\bar a \notin \kappa_\nu^p$. By the fundamental inequality the residue degree is at most $[F' : F] = p$, so $\kappa_{\nu'} = \kappa_\nu(\alpha)$, and this is $\kappa_\nu \otimes_k k'$. Separability is stable under base change of the ground field, so $\kappa_\nu \otimes_k k'$ is separable over $k'$. $\square$
 
@@ -119,7 +119,7 @@ Lean: not in Lean. Planned in tamnd/singularity-lean#1291.
 2. For every affine model $A \subseteq \mathcal{O}_\nu$ of $F/k$ with center $\mathfrak{q}$, the ring $A_{\mathfrak{q}}$ is regular if and only if $A$ is smooth over $k$ at $\mathfrak{q}$. So on this class local uniformization with regular centers and with smooth centers are the same statement.
 3. For $a \in k \setminus k^p$ and finite $Z \subseteq \mathcal{O}_\nu$, the following are equivalent: $\nu$ has a uniformizing model over $k$ for $Z$; $\nu'$ has a $D'$-stable uniformizing model over $k'$ for $Z$; some uniformizing model over $k'$ for $Z$ has $J = R'$.
 
-Status: proved here, given Theorem 7.3.4, Volume 9, Proposition 14.10.8, and the comparison of regular and smooth points when the residue field is separable [Stacks, Tag 00TV] [U for the tag]. For part 1 we also use that a field $L$ is separable over $k_2$ when it is separable over $k$ and $k_2/k$ is finite separable, because $k_2^{1/p} = k_2k^{1/p}$.
+Status: proved here, given Theorem 7.3.4, Volume 9, Proposition 14.10.8, and the comparison of regular and smooth points when the residue field is separable [Stacks, Tag 00TV] [U for the tag]. For part 1 we also use that a field $L$ is separable over $k_2$ when it is separable over $k$ and $k_2/k$ is finite separable, because $k_2^{1/p} = k_2k^{1/p}$. Volume 9, Lemma 14.10.22, part 4, and Theorem 14.12.14 give the same results, with a model over $k$ that is smooth at its center in part 3.
 
 Lean: not in Lean. Planned in part in tamnd/singularity-lean#1291.
 
@@ -137,7 +137,7 @@ Status: a remark. The cited statements are proved in Volume 9.
 
 **Proposition 7.3.10 (a coordinate criterion).** Let $A'$ be a uniformizing model over $k'$ for $Z$ that is smooth over $k'$ at its center $\mathfrak{q}'$; this holds automatically when $\kappa_\nu$ is separable over $k$. Assume that there are $t_1, \dots, t_m \in A' \cap F$ such that $dt_1, \dots, dt_m$ is a basis of $\Omega_{A'/k'} \otimes \kappa(\mathfrak{q}')$. Then $D'(R') \subseteq R'$, and $A' \cap F$ is a uniformizing model over $k$ for $Z$. When $\kappa_\nu$ is separable over $k$, $\nu$ has a uniformizing model over $k$ for $Z$ if and only if such $A'$ and $t_1, \dots, t_m$ exist. At a center that is rational over $k'$, the hypothesis says that $R'$ has a regular system of parameters $t_1 - c_1, \dots, t_m - c_m$ with $t_i \in F$ and $c_i \in k'$.
 
-Status: proved here, given Theorem 7.3.4 and Theorem 7.3.8.
+Status: proved here, given Theorem 7.3.4 and Theorem 7.3.8. It is Volume 9, Proposition 14.12.15, and Volume 9, Example 14.12.16, works it out for Example 7.3.6.
 
 Lean: not in Lean.
 
@@ -187,7 +187,7 @@ Status: proved here, elementary.
 - Example 7.3.6 is cited from Volume 9, Example 14.12.10.
 - Lemma 7.3.7, Theorem 7.3.8 and Proposition 7.3.10 are proved here, given [Stacks, Tag 00TV] [U for the tag] and Volume 9, Proposition 14.10.8.
 - Remarks 7.3.9, 7.3.11 and 7.3.12 add no claim beyond their cited sources and elementary facts.
-- None of these statements is in Lean. Theorem 7.3.4 and Lemma 7.3.7 are planned in tamnd/singularity-lean#1289 and #1291.
+- Lemma 7.3.7 is in Lean for the claim that $\bar a$ is not a $p$-th power in $\kappa_\nu$ (tamnd/singularity-lean#1121). The rest of Lemma 7.3.7 and Theorem 7.3.4 are planned in tamnd/singularity-lean#1291 and #1289. The other statements are not in Lean.
 
 ### Notes and references
 
@@ -197,4 +197,4 @@ Status: proved here, elementary.
 - [KK05] H. Knaf, F.-V. Kuhlmann, Abhyankar places admit local uniformization in any characteristic, Ann. Sci. ENS 38 (2005). Used: the main theorem, in the discussion of separable residue fields. The page numbers are not checked [U].
 - [Cut20] S. D. Cutkosky, Local uniformization of Abhyankar valuations, Michigan Math. J. 71 (2022), 859-891. Used: Theorem 1.1, local uniformization of Abhyankar valuations over every field.
 - [Tem13] M. Temkin, Inseparable local uniformization, J. Algebra 373 (2013), arXiv:0804.1554. Used: the main theorem, in the comparison with the literature.
-- The other inputs are sections of this handbook: Volume 9, Lemmas 14.10.9 and 14.12.4, Propositions 14.10.8, 14.10.11 and 14.12.5, Theorem 14.12.13, Examples 14.12.10 and 14.12.11; Sections 2.3, 3.4, 7.1 and 7.2 of this volume.
+- The other inputs are sections of this handbook: Volume 9, Lemmas 14.10.9, 14.10.22 and 14.12.4, Propositions 14.10.8, 14.10.11, 14.12.5 and 14.12.15, Theorems 14.12.13 and 14.12.14, Examples 14.12.10, 14.12.11 and 14.12.16; Sections 2.3, 3.4, 7.1 and 7.2 of this volume.
