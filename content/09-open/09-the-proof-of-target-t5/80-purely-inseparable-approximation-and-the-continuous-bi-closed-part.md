@@ -16,12 +16,12 @@ We prove six main facts.
 
 1. Let $L$ be a complete subfield of $\mathbb{M}$, and let $P(L)$ be the closure of $L^{1/p^\infty}$. Then $P(L)$ meets the separable closure of $L$ only in $L$ (Lemma 9.80.3).
 2. A derivation of $B(t)$ over $B$ is bounded with the constant $C$ if and only if $\nu(f(t)) - \nu(f'(t)) \le C$ for all polynomials $f$ over $B$ with $f'(t) \ne 0$ (Lemma 9.80.4). This boundedness test needs no hypothesis on $B$ beyond $K_0 \subseteq B$. A corollary bounds forward approximations of $t_2$ by polynomials in $t_1$ when $\partial_1$ is continuous (Corollary 9.80.5).
-3. If $t_1 \in P(L_{t_2})$ and $t_1$ is transcendental over $L_{t_2}$, then $F$ is not in (O1-K), elementarily, and $\partial_1$ is continuous, relative to [KT18] (Proposition 9.80.6). A pair with this property in both directions would have full $p$-degree and bi-closed data. A pair with it in one direction and $t_2 \notin \operatorname{cl}(t_1)$ would be a CT field, and so it would refute (CT) (Proposition 9.80.7). No such pair is known.
+3. If $t_1 \in P(L_{t_2})$ and $t_1$ is transcendental over $L_{t_2}$, then $F$ is not in (O1-K), elementarily, and $\partial_1$ is continuous, relative to [KT18] (Proposition 9.80.6). A pair with this property in both directions would have full $p$-degree and bi-closed data. A pair with it in one direction and $t_2 \notin \operatorname{cl}(t_1)$ would be a CT field, and so it would refute (CT) (Proposition 9.80.7). No such pair is known. Relative to [KT18, Lemma 2.4], no such pair exists (Corollary 9.93.11, parts 1 and 2).
 4. Purely inseparable approximants of low degree force bi-closedness (Lemma 9.80.8). A datum of Theorem 9.4.6 whose base contains $K_0$ up to algebraic elements is an exchange failure inside $F$ (Proposition 9.80.9). Frobenius roots of $F$ give no new case (Proposition 9.80.10).
 5. We build a field $F_\pi$ in which $t_2$ is a limit of purely inseparable elements over $L_{t_1}$. It is always bi-closed (Proposition 9.80.12). But $\partial_1$ is unbounded on $F_\pi$ for every $p$, so $F_\pi$ never has full $p$-degree (Theorem 9.80.13). We give a criterion for its data to be data of T5-R (Proposition 9.80.14). For $p \ge 3$ the separable elements over $L_{t_2}$ are dense, and $t_1$ is Krasner approximable (Proposition 9.80.15).
 6. If $F_\pi$ is a field of the data of T5-R with both generators transcendental over the closure of the other, it lies in the Krasner class $\mathcal K_i$ for the order $(t_1, t_2)$ when $p \ge 3$, and never for the order $(t_2, t_1)$. If it lies in (O), it is a bi-closed test field for the statement (N2-K) of Section 9.69 in one order only (Corollary 9.80.16).
 
-The section proves no case of M. It does not decide (CT$_{bi}$), and it gives no member of (O1-bi, cont). The field $F_\pi$ is a dead end for (O1-bi, cont), and Lemma 9.80.4 shows why: on a design of this kind the forward relations carry a linear term, and the linear term makes $\partial_1$ unbounded.
+The section proves no case of M. It does not decide (CT$_{bi}$), and it gives no member of (O1-bi, cont). Section 9.93 later shows that (O1-bi, cont) is empty and that (CT$_{bi}$) holds vacuously (Corollary 9.93.9, parts 2 and 3). The field $F_\pi$ is a dead end for (O1-bi, cont), and Lemma 9.80.4 shows why: on a design of this kind the forward relations carry a linear term, and the linear term makes $\partial_1$ unbounded.
 
 ### Setting
 
@@ -144,7 +144,7 @@ On (O1) the same conclusion follows from the handbook by a longer chain. By Lemm
 1. Let $t_1 \in P(L)$ be transcendental over $L$, and let $t_2 \in P(L')$ be transcendental over $L'$. Then $(x, t_2, t_1)$ are also data of T5-R. The data are bi-closed, $\tau(F) = 1$, condition (C) fails, and $[\hat F : \hat F^p] = p^{m+2}$. So $F$ gives a positive answer to the third part of Question 9.11.21. The field $F$ is not in $\mathcal K_i$ in either order. If $F$ lies in (O), then $F$ lies in (O1-bi, cont), and not in (O1-K) in either order.
 2. Let $t_1 \in P(L)$ be transcendental over $L$, and let $t_2 \notin \operatorname{cl}(t_1)$. Then $F$ is a CT field. So the existence of such a pair would refute (CT).
 
-Status: a result of this project from the ctbi research notes, checked by the referee report on them, with the repair R4 of the report: the proof that the swapped data are data of T5-R. Both parts are relative to [KT18, Lemma 2.4], through Proposition 9.80.6, part 3. In part 2 only the continuity of $\partial_1$ uses [KT18]. Both parts are conditional: no pair with the hypotheses of part 1 or of part 2 is known.
+Status: a result of this project from the ctbi research notes, checked by the referee report on them, with the repair R4 of the report: the proof that the swapped data are data of T5-R. Both parts are relative to [KT18, Lemma 2.4], through Proposition 9.80.6, part 3. In part 2 only the continuity of $\partial_1$ uses [KT18]. Both parts are conditional: no pair with the hypotheses of part 1 or of part 2 is known. Relative to [KT18, Lemma 2.4], no such pair exists, since the conclusions contradict Theorem 9.93.2 and (CT) (Corollary 9.93.11, parts 1 and 2).
 
 This statement is not in Lean.
 
@@ -423,13 +423,13 @@ This statement is not in Lean.
 2. Is there a field of the data of T5-R with $t_1 \in P(L_{t_2})$ transcendental over $L_{t_2}$ and $t_2 \in P(L_{t_1})$ transcendental over $L_{t_1}$? Such a field would answer the third part of Question 9.11.21 in the positive, relative to [KT18] (Proposition 9.80.7, part 1).
 3. Is there a field of the data of T5-R with $t_1 \in P(L_{t_2})$ transcendental over $L_{t_2}$ and $t_2 \notin \operatorname{cl}(t_1)$? Such a field would refute (CT), relative to [KT18] (Proposition 9.80.7, part 2).
 
-Status: open. A question of this project from the ctbi research notes, checked by the referee report on them. Corollary 9.80.5 is a necessary condition for part 2, and Lemma 9.80.8 is one for part 3.
+Status: answered in Section 9.93. Part 1 has the answer yes, vacuously (Corollary 9.93.9, part 2). Parts 2 and 3 have the answer no, relative to [KT18, Lemma 2.4] (Corollary 9.93.11, parts 1 and 2). Without [KT18], parts 2 and 3 stay open. A question of this project from the ctbi research notes, checked by the referee report on them. Corollary 9.80.5 is a necessary condition for part 2, and Lemma 9.80.8 is one for part 3.
 
 This statement is not in Lean.
 
 ### What stays open
 
-1. Question 9.80.18: (CT$_{bi}$), the mutual pair of Proposition 9.80.7, part 1, and the pair of Proposition 9.80.7, part 2.
+1. Question 9.80.18: (CT$_{bi}$), the mutual pair of Proposition 9.80.7, part 1, and the pair of Proposition 9.80.7, part 2. Section 9.93 answers part 1, and it answers parts 2 and 3 relative to [KT18, Lemma 2.4] (Corollaries 9.93.9 and 9.93.11). Parts 2 and 3 without [KT18] stay open.
 2. For $F_\pi$: whether $t_1 \notin L_{t_1}^p(x)$, that is, whether $[L_{t_1} : L_{t_1}^p] = p^{m+1}$ (Proposition 9.80.14, part 3). A yes makes $F_\pi$ a field of the data of T5-R.
 3. For $F_\pi$: whether $t_1$ is transcendental over $L_{t_2}$, which Corollary 9.80.16 assumes.
 4. For $F_\pi$: whether it is cl-rigid, whether $F_\pi \cap \hat K_0 = K_0$, and whether it lies in (O). If it lies in (O) and $p \ge 3$, it is a one-sided test field for (N2-K).
@@ -449,16 +449,16 @@ This statement is not in Lean.
 
 ### What this section does not prove
 
-1. It does not prove (CT$_{bi}$), (CT$_h$), (CT) or (N2-cont), and it does not refute them.
-2. It does not construct a member of (O1-bi, cont), and it does not show that this class is empty.
-3. It does not construct a mutual pair or a pair as in Proposition 9.80.7, part 2.
+1. It does not prove (CT$_{bi}$), (CT$_h$), (CT) or (N2-cont), and it does not refute them. Section 9.93 proves (CT), and the other three hold vacuously.
+2. It does not construct a member of (O1-bi, cont), and it does not show that this class is empty. Section 9.93 shows that it is empty.
+3. It does not construct a mutual pair or a pair as in Proposition 9.80.7, part 2. Relative to [KT18, Lemma 2.4], none exists (Corollary 9.93.11, parts 1 and 2).
 4. It does not show that $F_\pi$ is a field of the data of T5-R, and it does not decide whether $F_\pi$ lies in (O).
 5. It proves no case of M.
 6. It does not formalize the construction of $F_\pi$. The Lean forms of Proposition 9.80.12, part 2, and Theorem 9.80.13, part 2, take the relations and the values of $F_\pi$ as hypotheses. Most other statements of this section are not in Lean.
 
 ### The next step
 
-The mechanism of Part C works, and the obstruction is on the forward side. The next step is a design with $t_2 \in P(L_{t_1})$ whose forward relations avoid a linear term of small value, as Corollary 9.80.5 requires, and with $t_1 \in P(L_{t_2})$ as well. A parallel step is to test $F_\pi$ for $p \ge 3$ as a field of (N2-K): decide the transcendence condition of Proposition 9.80.14, part 2, and the tests of Proposition 9.69.7.
+The mechanism of Part C works, and the obstruction is on the forward side. The next step is a design with $t_2 \in P(L_{t_1})$ whose forward relations avoid a linear term of small value, as Corollary 9.80.5 requires, and with $t_1 \in P(L_{t_2})$ as well. Relative to [KT18, Lemma 2.4], Section 9.93 shows that no such design with both generators transcendental exists (Corollary 9.93.11, part 1). A parallel step is to test $F_\pi$ for $p \ge 3$ as a field of (N2-K): decide the transcendence condition of Proposition 9.80.14, part 2, and the tests of Proposition 9.69.7.
 
 ### Status
 

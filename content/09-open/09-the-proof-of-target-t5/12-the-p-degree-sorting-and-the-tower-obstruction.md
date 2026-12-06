@@ -52,7 +52,7 @@ This statement is not in Lean.
 
 (4) Combine parts 2 and 3. $\square$
 
-Part 1 is Lemma 9.4.2 with $l = 1$. Lemma 9.10.1 uses the same bound with the base $K_0$. Here the base is $K_0(t_2)$, of transcendence degree $1$ over $K_0$. For data of T5-R, part 3 has a converse: by Lemma 9.11.11, part 1, $\partial_1$ is not continuous if and only if $t_1 \in \hat F^p(x, t_2)$. We do not use a converse of part 2.
+Part 1 is Lemma 9.4.2 with $l = 1$. Lemma 9.10.1 uses the same bound with the base $K_0$. Here the base is $K_0(t_2)$, of transcendence degree $1$ over $K_0$. For data of T5-R, part 3 has a converse: by Lemma 9.11.11, part 1, $\partial_1$ is not continuous if and only if $t_1 \in \hat F^p(x, t_2)$. We do not use a converse of part 2 here. Theorem 9.93.5 gives a joint converse: if $\partial_1$ and $\partial_2$ are both continuous, then $\delta_1$ and $\delta_2$ are finite (Theorem 9.93.7). Example 9.93.8 shows that the continuity of one derivation is not enough.
 
 ### The $p$-degree and the invariant $\tau$
 
@@ -86,7 +86,7 @@ This statement is not in Lean.
 
 The pair $(u, v)$. The element $u$ is transcendental over $K_0(v)$, because $F = K_0(u, v)$ has the transcendence degree $2$ over $K_0$, and in the same way $v$ is transcendental over $K_0(u)$. Proposition 9.12.1 does not use the data of T5-R, so it holds for $(u, v)$. The field $\hat F^p(x, u, v)$ is finite over the complete field $\hat F^p$, so it is complete. It contains $k = k^p$, $x$, $u$ and $v$, so it contains $F$, and it lies in $\hat F$. So $\hat F = \hat F^p(x, u, v)$, as in Corollary 9.11.4. The proof of Lemma 9.11.11 uses the pair $(t_1, t_2)$ only through $\hat F = \hat F^p(x, t_1, t_2)$ and $F = K_0(t_2)(t_1) = K_0(t_1)(t_2)$, so it holds for $(u, v)$. Lemma 9.8.5 applies with $(s_1, s_2) = (u, v)$, because $u, v \in F \subseteq \operatorname{cl}(F)$ and $F \subseteq \operatorname{cl}(u, v)$, and $F \subseteq \operatorname{cl}(v)$ holds if and only if $u \in \operatorname{cl}(v)$. Proposition 9.8.6 and Lemma 9.8.19 do not depend on the generators. With these replacements the proofs of parts 1 to 5 hold for $(u, v)$. $\square$
 
-Part 2 together with Proposition 9.8.20 shows again that $\tau(F) = 2$ makes $F$ algebraic over no $L_u$, which is Proposition 9.8.8. Part 3 says nothing about the converse of part 2. Whether a datum with $\tau(F) = 1$ and the $p$-degree $p^{m+2}$ exists is part of Question 9.11.21. By the text after Proposition 9.10.11, such a field is of pure Type I.
+Part 2 together with Proposition 9.8.20 shows again that $\tau(F) = 2$ makes $F$ algebraic over no $L_u$, which is Proposition 9.8.8. Part 3 says nothing about the converse of part 2. The converse holds: Theorem 9.93.2 shows that no datum has $\tau(F) = 1$ and the $p$-degree $p^{m+2}$, which answers the third part of Question 9.11.21. By the text after Proposition 9.10.11, such a field is of pure Type I.
 
 Now we apply Theorem 9.12.2 to the class (O). Recall that in Theorem 9.11.17 the classes (O1-K) and (O1-W) are defined with $F \subseteq \operatorname{cl}(t_2)$, after the swap of Theorem 9.11.10, part 5.
 
@@ -109,7 +109,7 @@ This statement is not in Lean.
 
 (4) The first claim is Theorem 9.12.2, part 3. Let $[\hat F : \hat F^p] = p^{m+2}$. By Lemma 9.11.11, part 2, both $\partial_1$ and $\partial_2$ are continuous. By Theorem 9.10.16, part 3, $\tau(F) \in \{1, 2\}$. If $\tau(F) = 2$, then $F$ lies in (O2). Let $\tau(F) = 1$. By Theorem 9.11.10, parts 3 and 5, after a swap $F$ lies in (O) and $F \subseteq \operatorname{cl}(t_2)$. The swap exchanges $\partial_1$ and $\partial_2$, so both are still continuous. By Proposition 9.11.14, part 1, $t_1$ is not Krasner approximable over $L_{t_2}$, because $\partial_1$ is continuous. So $F$ lies in (O1-W). $\square$
 
-So the $p$-degree separates (O2) from (O1-K): every field of (O2) has the $p$-degree $p^{m+2}$, and every field of (O1-K) has a smaller one. The class (O1-W) can have both values $p^{m+1}$ and $p^{m+2}$, and on its part with $F \not\subseteq \operatorname{cl}(t_1)$ the continuity of $\partial_1$ alone decides which. On (O1-W) with $F \not\subseteq \operatorname{cl}(t_1)$, the derivation $\partial_2$ is continuous with no further hypothesis.
+So the $p$-degree separates (O2) from (O1-K): every field of (O2) has the $p$-degree $p^{m+2}$, and every field of (O1-K) has a smaller one. By Theorem 9.93.2 the class (O1-W) has only $p$-degrees at most $p^{m+1}$, so the value $p^{m+2}$ below does not occur. The following describes the situation before that theorem. The class (O1-W) can have both values $p^{m+1}$ and $p^{m+2}$, and on its part with $F \not\subseteq \operatorname{cl}(t_1)$ the continuity of $\partial_1$ alone decides which. On (O1-W) with $F \not\subseteq \operatorname{cl}(t_1)$, the derivation $\partial_2$ is continuous with no further hypothesis.
 
 The $p$-degree has a reading in terms of the defect. We use the defect of Volume 3, Definition 3.2.1, and the theorem of Ostrowski (Volume 3, Theorem 3.1.4).
 
@@ -282,7 +282,7 @@ The link to FIN of Question 9.7.4, part 1, goes through Krasner absorption. A fi
 
 - It does not prove M on any of the classes (O2), (O1-K) and (O1-W), and it does not prove T5-R in cell 4.
 - It does not decide whether (O) or cell 4 is empty, and it gives no field in (O).
-- It does not show that $\tau(F) = 1$ and the $p$-degree $p^{m+2}$ can occur together, and it does not show that they cannot.
+- It does not show that $\tau(F) = 1$ and the $p$-degree $p^{m+2}$ cannot occur together. Theorem 9.93.2 shows this.
 - It does not treat the degenerate case of Theorem 9.12.7, part 2, where $\nu(s_n - b_n) = \nu(\pi)$ for each $n$.
 - It gives no datum of T5-R with $t_1 \in \hat F^p$, and no field of (O) with $t_1 \in \hat F^p(x, t_2)$.
 - It does not prove FIN of Question 9.7.4 at any base.

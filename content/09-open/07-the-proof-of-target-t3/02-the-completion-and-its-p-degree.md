@@ -292,6 +292,8 @@ Let $d = m + 1$. Fix $i$. Lemma 3.52.9 defines $\Lambda_i$ with an algebraic clo
 
 Assume that $\Lambda_i = \infty$. Then $\zeta_i$ lies in the closure $C$ of $\tilde K_i$. The field $C$ is closed and algebraically closed by (F6), so $E = K_i(\zeta_i) \subseteq C$, and $H = h_\Omega(E) \subseteq C$, because $H$ is algebraic over $E$. Let $\Omega_H$ be the closure in $\Omega$ of the algebraic closure of $H$ in $\Omega$, as in the proof of Corollary 7.2.13. Then $\tilde K_i$ is the algebraic closure of $K_i$ in $\Omega_H$, and its closure in $\Omega_H$ is $C$. Theorem 7.2.12, for $H$ and the $m$ elements $\zeta_j$ with $j \ne i$, gives $[\hat H : \hat H^p] \le p^m$. The field $\hat E$ is complete, so it is henselian by (F2), and $H \subseteq \hat E$ by Lemma 3.52.1, part 1. So $\hat H = \hat E$, and $[\hat E : \hat E^p] \le p^m$. This contradicts $d = m + 1$. So each $\Lambda_i$ is finite, and Lemma 3.52.10 gives the bound $\Lambda$. $\square$
 
+The second half of the proof does not use the Setting or the value $m + 1$ of the number of generators. For $N$ algebraically independent elements of a complete algebraically closed field, if one of them lies in the closure of the algebraic closure of the others, then the completion of the field they generate has $p$-degree at most $p^{N-1}$. Theorem 9.93.1 states this general form, and Section 9.93 uses it to show that full $p$-degree forces $\tau = 2$ for the data of Target T5.
+
 So in the open case $d = m + 1$ we have a strong tool: each transcendence basis of $F^h$ can be moved by a small amount without a change of the henselization. The next corollary uses it.
 
 **Corollary 7.2.16 (the perturbation theorem when $d = m + 1$; Corollary 6.8.13).** Let $(F, \nu)$ be in the Setting with $d = m + 1$.

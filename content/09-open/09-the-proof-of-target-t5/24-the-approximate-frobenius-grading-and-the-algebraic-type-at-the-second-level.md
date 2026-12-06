@@ -226,7 +226,7 @@ The "only if" direction of part 1. Let the grading hold with $C$. Extend $\parti
 
 (4) Corollary 9.15.18, part 3, gives that $\partial_1$ and $\partial_2$ are continuous, relative to [KT18, Lemma 2.4] (Corollary 9.16.4, part 2). Apply part 1. $\square$
 
-The converse of part 4 is open: we do not know whether the grading at the second level, that is $[\hat F : \hat F^p] = p^{m+2}$, implies FIN at $U$ or at $E$. On (O2) the grading holds, and FIN on (O2) is open. Theorem 9.24.5 is the part of the grading at the second level that involves only $t_1$. It holds whenever $\lambda_1 < \infty$, because $d/dt_1$ over $K_0$ is bounded by $\lambda_1$. At the second level the corresponding bound is over $K_0(t_2)$, and it can fail (Section 9.12).
+The converse of part 4 is open: we do not know whether the grading at the second level, that is $[\hat F : \hat F^p] = p^{m+2}$, implies FIN at $U$ or at $E$. On (O2) the grading holds, and FIN on (O2) is open. Theorem 9.24.5 is the part of the grading at the second level that involves only $t_1$. It holds whenever $\lambda_1 < \infty$, because $d/dt_1$ over $K_0$ is bounded by $\lambda_1$. At the second level the corresponding bound is over $K_0(t_2)$, and it can fail (Section 9.12). By Theorem 9.93.7 the grading at the second level holds if and only if $\tau(F) = 2$, that is, if and only if the $p$-degree is full.
 
 ### Part B. Three lemmas
 

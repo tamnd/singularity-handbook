@@ -294,7 +294,7 @@ This statement is not in Lean.
 
 *Proof.* Since $\bar K_0 \subseteq \operatorname{cl}(\emptyset)$, one inclusion is clear. Let $y \in F \setminus \bar K_0$. The elements $t_1$ and $t_2$ are algebraically independent over $K_0$, so $F$ is purely transcendental over $K_0$, and $F \cap K_0^{ac} = K_0$. Since $y \notin K_0$, $y$ is transcendental over $K_0$. Since $y \notin \bar K_0$, $\operatorname{dist}(y, K_0) < \infty$. Proposition 9.8.6 gives $y \notin \operatorname{cl}(\emptyset)$. $\square$
 
-So an element of $F$ that lies in $\operatorname{cl}(\emptyset)$ is a limit of elements of $K_0$. This is the shape of Example 9.11.5, where $\zeta = t_1 - t_2^2 - t_2 \in F \cap \bar K_0$. By Lemma 9.11.11, part 3, the $p$-degree $p^{m+2}$ excludes (C). We do not know whether it excludes $\tau(F) = 1$.
+So an element of $F$ that lies in $\operatorname{cl}(\emptyset)$ is a limit of elements of $K_0$. This is the shape of Example 9.11.5, where $\zeta = t_1 - t_2^2 - t_2 \in F \cap \bar K_0$. By Lemma 9.11.11, part 3, the $p$-degree $p^{m+2}$ excludes (C). It also excludes $\tau(F) = 1$ (Theorem 9.93.2).
 
 **Example 9.11.16 (the field $F_*$).** Take the field $F_*$ of Theorem 9.8.15, with $p = 2$, $m = 2$, $\lambda_1 = -2$, $\lambda_2 = -1$ and $\tau(F_*) = 2$.
 
@@ -318,7 +318,7 @@ This statement is not in Lean.
 
 - (O2): $\tau(F) = 2$. Then no datum $(B, \eta)$ with $F \subseteq h(B(\eta))$ and M($B(\eta)$) has $\operatorname{trdeg}(K_0(B)/K_0) \le 1$, each such datum has $\eta$ in the closure of $B^{ac}$, and there is no root of condition H2 on either side.
 - (O1-K): $\tau(F) = 1$, $F \subseteq \operatorname{cl}(t_2)$, and $t_1$ is Krasner approximable over $L = L_{t_2}$. Then $t_1 \notin L^{ac}$, $\partial_1$ is not continuous, $S_L$ is dense in $\hat F$, and $[S_L : L] = \infty$. Also $S_L = L \cdot A(U)$ and $[A(U) : N(U)] = \infty$ for $U = k(x, t_2)$, so FIN fails at $k(x, t_2)$ (Corollary 9.16.4, part 1). Theorem 9.58.6 describes this class exactly. There is no root of condition H2 on side 2 unless also $F \subseteq \operatorname{cl}(t_1)$.
-- (O1-W): $\tau(F) = 1$, $F \subseteq \operatorname{cl}(t_2)$, and $t_1$ is not Krasner approximable over $L = L_{t_2}$. That is, there is a real number $c$ such that each $a$ separable algebraic over $L$ with $\nu(t_1 - a) > c$ has an $L$-conjugate $\sigma a \ne a$ with $\nu(a - \sigma a) \ge \nu(t_1 - a)$. This class contains each field of (O) with $\tau(F) = 1$, $F \subseteq \operatorname{cl}(t_2)$ and $t_1 \notin \hat F^p(x, t_2)$, in particular each such field with $[\hat F : \hat F^p] = p^{m+2}$.
+- (O1-W): $\tau(F) = 1$, $F \subseteq \operatorname{cl}(t_2)$, and $t_1$ is not Krasner approximable over $L = L_{t_2}$. That is, there is a real number $c$ such that each $a$ separable algebraic over $L$ with $\nu(t_1 - a) > c$ has an $L$-conjugate $\sigma a \ne a$ with $\nu(a - \sigma a) \ge \nu(t_1 - a)$. This class contains each field of (O) with $\tau(F) = 1$, $F \subseteq \operatorname{cl}(t_2)$ and $t_1 \notin \hat F^p(x, t_2)$, in particular each such field with $[\hat F : \hat F^p] = p^{m+2}$. By Theorem 9.93.2 there is no field of the last kind.
 
 T5-R holds in cell 4 if and only if M($F$) holds on these three classes. If FIN holds at both $k(x, t_1)$ and $k(x, t_2)$ for every field of cell 4, then (O1-K) and its mirror are empty (Corollary 9.16.4, part 1).
 
@@ -347,13 +347,13 @@ This statement is not in Lean.
 1. Is the part of (O1-W) with $F \not\subseteq \operatorname{cl}(t_1)$ empty? In particular, is there a field of (O) with $\tau(F) = 1$ and $[\hat F : \hat F^p] = p^{m+2}$? M fails on each field of this part (Corollary 9.46.4, part 2). On a field of full $p$-degree, (C) fails for all coordinates, not only for $x$ (Lemma 9.62.3).
 2. Let also $F \subseteq \operatorname{cl}(t_1)$. Does M($F$) hold?
 
-Status: open. An earlier form asked for M on all of (O1-W). On the part with $F \not\subseteq \operatorname{cl}(t_1)$ that question has the answer no for each field (Corollary 9.46.4), so part 1 asks for emptiness there.
+Status: open. An earlier form asked for M on all of (O1-W). On the part with $F \not\subseteq \operatorname{cl}(t_1)$ that question has the answer no for each field (Corollary 9.46.4), so part 1 asks for emptiness there. The question "in particular" of part 1 has the answer no (Theorem 9.93.2), and the part of (O1-W) with $F \not\subseteq \operatorname{cl}(t_1)$ lies in (O1-W, disc) (Corollary 9.93.9, part 6).
 
 This statement is not in Lean.
 
 **Question 9.11.21 (existence).** Is cell 4 empty? Is (O) empty? Is there a field of the data of T5-R with $\tau(F) = 1$ and $[\hat F : \hat F^p] = p^{m+2}$? Is there one with $t_1$ Krasner approximable and transcendental over $L_{t_2}$?
 
-Status: the first part has the answer no: the field $F_{ex}$ of Section 9.71 lies in cell 4 (Corollary 9.79.3). The fourth part has the answer yes, by the same field (Theorem 9.71.10 and Proposition 9.79.13, part 1). The second and third parts are open. We know no field in (O). Restricted to data that are not bi-closed, a negative answer to the third part is the statement (CT) of Definition 9.73.1 (Theorem 9.73.11, part 3, and Remark 9.73.13). A field of the data of T5-R in which each of $t_1$, $t_2$ is a limit of purely inseparable elements over the closure of the other, and transcendental over it, would answer the third part in the positive, relative to [KT18, Lemma 2.4] (Proposition 9.80.7, part 1). No such field is known (Question 9.80.18).
+Status: the first part has the answer no: the field $F_{ex}$ of Section 9.71 lies in cell 4 (Corollary 9.79.3). The fourth part has the answer yes, by the same field (Theorem 9.71.10 and Proposition 9.79.13, part 1). The third part has the answer no (Theorem 9.93.2). The second part is open. We know no field in (O). Restricted to data that are not bi-closed, a negative answer to the third part is the statement (CT) of Definition 9.73.1 (Theorem 9.73.11, part 3, and Remark 9.73.13). A field of the data of T5-R in which each of $t_1$, $t_2$ is a limit of purely inseparable elements over the closure of the other, and transcendental over it, would answer the third part in the positive, relative to [KT18, Lemma 2.4] (Proposition 9.80.7, part 1). Relative to [KT18, Lemma 2.4], no such field exists (Corollary 9.93.11, part 1).
 
 This statement is not in Lean.
 
@@ -375,7 +375,7 @@ Section 9.71 transfers the mechanism to the data of T5-R. The field of Theorem 9
 - It does not prove T5-R in cell 4. It does not prove M on any of the classes (O2), (O1-K) and (O1-W) of Theorem 9.11.17.
 - It does not decide whether cell 4 or the class (O) is empty, and it gives no field in any of the three classes.
 - It does not prove FIN of Question 9.7.4 at any base, and it does not prove [Du, Proposition 1.5]. Parts 4 and 5 of Proposition 9.11.14 are relative to it.
-- It does not show that the $p$-degree $p^{m+2}$ can occur together with $\tau(F) = 1$. It does not show that the two are incompatible.
+- It does not show that the $p$-degree $p^{m+2}$ and $\tau(F) = 1$ are incompatible. Theorem 9.93.2 shows this.
 - It does not transfer the constructions of Temkin [Te] to the data of T5-R.
 - It does not treat the cases where no root of condition H2 exists on either side.
 - It does not prove local uniformization in characteristic $p$ in dimension 4 or more, and it does not prove $\mathrm{Res}(p, 4)$.

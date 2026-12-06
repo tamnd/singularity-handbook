@@ -12,11 +12,11 @@ Section 9.46 reduced the case of algebraic type of T5-R to three statements: (O2
 
 The section first repairs an error. Proposition 9.25.38 claimed that $d/dt$ over $U = k(x, u)$ is never continuous when $t \in \operatorname{cl}(U)$. This is false. The proof there uses only the closure $L_u$ of $U$, and not the much larger field $\operatorname{cl}(U)$, the closure of $U^{ac}$. Example 9.55.1 gives a datum of T5-R with $t_2 \in \operatorname{cl}(t_1)$ and $\partial_2$ continuous. The corrected statement asks that $t$ lies in the closure of the elements that are separable algebraic over $L_u$. The old claim, read literally, would have emptied (O1-W, cont), so the correction matters for (N1').
 
-Then the section describes the class of (N1'). A field of cell 4 with $F \subseteq \operatorname{cl}(t_2)$, $F \not\subseteq \operatorname{cl}(t_1)$ and $\partial_1$ continuous lies in (O) exactly when M fails, and such a field has the invariants of (O2) except two (Remark 9.55.2). Bi-closedness is the equality $\operatorname{cl}(t_1) = \operatorname{cl}(t_2)$, and a field that is not bi-closed carries a non-surjective isometric self-embedding of $\operatorname{cl}(t_2)$ (Proposition 9.55.3). So (N1) is an exchange property of the closure operator $u \mapsto \operatorname{cl}(u)$ (Remark 9.55.4). Under FIN at $k(x, t_2)$ a change of generator moves each counterexample to (N1') to one with $A(U) = N(U)$ (Theorem 9.55.5). The hypothesis of Theorem 9.46.5, part 4, can be weakened to FIN on the fields of (O1) that are not bi-closed (Corollary 9.55.6).
+Then the section describes the class of (N1'). A field of cell 4 with $F \subseteq \operatorname{cl}(t_2)$, $F \not\subseteq \operatorname{cl}(t_1)$ and $\partial_1$ continuous lies in (O) exactly when M fails, and such a field has the invariants of (O2) except two (Remark 9.55.2). Bi-closedness is the equality $\operatorname{cl}(t_1) = \operatorname{cl}(t_2)$, and a field that is not bi-closed carries a non-surjective isometric self-embedding of $\operatorname{cl}(t_2)$ (Proposition 9.55.3). So (N1) is an exchange property of the closure operator $u \mapsto \operatorname{cl}(u)$ (Remark 9.55.4). Under FIN at $k(x, t_2)$ a change of generator moves each counterexample to (N1') to one with $A(U) = N(U)$ (Theorem 9.55.5). The hypothesis of Theorem 9.46.5, part 4, can be weakened to FIN on the fields of (O1) that are not bi-closed (Corollary 9.55.6). Section 9.93 shows that the class of (N1') is empty, since full $p$-degree forces $\tau(F) = 2$ (Theorem 9.93.2).
 
 On the discontinuous side, the density of the field $A(U)$ forces $\partial_1$ to be discontinuous with no outside input, and relative to [KT18] the converse holds (Proposition 9.55.7). Under FIN the question whether (O1-W, disc) is empty reduces to a local statement (LOC) about one complete field (Remark 9.55.8).
 
-The section proves no case of M. It does not prove (N1'), and it does not decide whether (O1-W, disc) is empty.
+The section proves no case of M. It does not prove (N1'), and it does not decide whether (O1-W, disc) is empty. Section 9.93 later proves (N1') with no hypothesis (Corollary 9.93.9, part 5).
 
 ### Setting
 
@@ -66,7 +66,7 @@ This statement is not in Lean.
 
 Second proof. By Lemma 9.11.11, part 1, $\partial_2$ is continuous if and only if $t_2 \notin \hat F^p(x, t_1)$. By Proposition 9.8.21, part 2, the inseparability of $F$ over $L_{t_1}$ means $t_1 \in \hat F^p(x) \setminus L^p(x)$. So $\hat F^p(x, t_1) = \hat F^p(x)$. By Proposition 9.8.22, part 1, $t_2 \notin \hat F^p(x)$. So $t_2 \notin \hat F^p(x, t_1)$. $\square$
 
-This datum is not a field of (O): M($F$) holds and $\tau(F) = 1$ (Proposition 9.34.6). It does not need to be. The general claim was stated for all data of Target T5, and one datum refutes it. The example agrees with the corrected claim: since $\partial_2$ is continuous, $t_2$ is not in the closure of the elements of $\hat F$ that are separable algebraic over $L_{t_1}$.
+This datum is not a field of (O): M($F$) holds and $\tau(F) = 1$ (Proposition 9.34.6). It does not need to be. The general claim was stated for all data of Target T5, and one datum refutes it. The example agrees with the corrected claim: since $\partial_2$ is continuous, $t_2$ is not in the closure of the elements of $\hat F$ that are separable algebraic over $L_{t_1}$. Example 9.93.8 uses this field to show that the equivalences of Theorem 9.93.7 need both derivations.
 
 ### Part B. The class of (N1')
 
@@ -86,7 +86,7 @@ Let now $F$ lie in (O1-W, cont) with $F \not\subseteq \operatorname{cl}(t_1)$. T
 
 A field of (O2) has the invariants of parts 2 to 6 too, but $\delta_1 < \infty$ there (Corollary 9.12.3, part 1), and part 7 needs $t_1 \in \operatorname{cl}(t_2)$, which fails on (O2). So the derivations and the $p$-degree do not tell a counterexample to (N1') from a field of (O2), apart from $\delta_1$ and part 7.
 
-Status: a remark of this project from the o1w research notes, checked by the referee report on them, after repairs of citations in parts 5 and 6 and of the comparison with (O2), which we apply. Part 7 is relative to [Ax70, p. 417]. Not in Lean.
+Status: a remark of this project from the o1w research notes, checked by the referee report on them, after repairs of citations in parts 5 and 6 and of the comparison with (O2), which we apply. Part 7 is relative to [Ax70, p. 417]. Not in Lean. Section 9.93 shows that no field satisfies the hypothesis of this remark: part 2 gives full $p$-degree, which forces $\tau(F) = 2$ (Theorem 9.93.2). So the class of this remark is empty, and (N1') holds (Corollary 9.93.9, part 5).
 
 This statement is not in Lean.
 
@@ -196,7 +196,7 @@ The next corollary weakens the hypothesis of Theorem 9.46.5, part 4. The proof o
 
 So the conclusion of Theorem 9.46.5, part 4, holds under this weaker hypothesis, and relative to [KT18, Lemma 2.4], (N1) is equivalent to (N1'$_N$).
 
-Status: a result of this project from the o1w research notes, checked by the referee report on them. Parts 2 and 3 are relative to [KT18, Lemma 2.4]. Parts 1 and 4 need no outside input. Not in Lean.
+Status: a result of this project from the o1w research notes, checked by the referee report on them. Parts 2 and 3 are relative to [KT18, Lemma 2.4]. Parts 1 and 4 need no outside input. Not in Lean. Since (N1') holds (Corollary 9.93.9, part 5), part 3 gives (N1) under the hypothesis, relative to [KT18, Lemma 2.4] (Corollary 9.93.11, part 3).
 
 This statement is not in Lean.
 
@@ -258,11 +258,11 @@ So with FIN at $U$ the outside input [KT18] sits in the same place as in Corolla
 
 ### What stays open
 
-1. (N1'), in the form of an exchange question: let $F$ be data of T5-R in cell 4 with $t_1 \in \operatorname{cl}(t_2) \setminus \operatorname{cl}(\emptyset)$ and $\partial_1$ continuous; is $t_2 \in \operatorname{cl}(t_1)$? Under FIN at $U$ one may assume $A(U) = N(U)$ (Theorem 9.55.5), and then, relative to [Ax70, p. 417], $t_1$ lies in the completion of $K^*$ (Theorem 9.17.12, part 4). Each tool of this handbook that detects bi-closedness goes through a derivation, the $p$-degree, a datum of Theorem 9.4.6 or (C). By Remark 9.55.2 the first two do not see the difference, and the last two are absent on (O) by definition.
+1. (N1'), in the form of an exchange question: let $F$ be data of T5-R in cell 4 with $t_1 \in \operatorname{cl}(t_2) \setminus \operatorname{cl}(\emptyset)$ and $\partial_1$ continuous; is $t_2 \in \operatorname{cl}(t_1)$? Under FIN at $U$ one may assume $A(U) = N(U)$ (Theorem 9.55.5), and then, relative to [Ax70, p. 417], $t_1$ lies in the completion of $K^*$ (Theorem 9.17.12, part 4). Each tool of this handbook that detects bi-closedness goes through a derivation, the $p$-degree, a datum of Theorem 9.4.6 or (C). By Remark 9.55.2 the first two do not see the difference, and the last two are absent on (O) by definition. Section 9.93 answers this question: yes (Corollary 9.93.9, part 5).
 2. Whether (O1-W, disc) is empty (Question 9.13.13, part 2), in the form of Proposition 9.55.7, part 4: does each field of (O1) in which $A(U)$ is dense have $t_1$ Krasner approximable over $L$? No candidate field is known.
 3. An elementary proof of (LOC), with or without the hypothesis that $t$ lies in the closure of $L'^{ac}$.
-4. FIN at $k(x, t_2)$ on the fields of (O1) that are not bi-closed, and in particular on (O1-W, cont).
-5. Whether FIN at $k(x, t_2)$ implies (N1'). FIN is not known to be a sufficient condition for (N1'). As a heuristic remark only: we know no invariant that rules out FIN on a counterexample to (N1').
+4. FIN at $k(x, t_2)$ on the fields of (O1) that are not bi-closed. The fields of (O1-W, cont) are bi-closed (Corollary 9.93.10, part 1), so this concerns only (O1-K) and (O1-W, disc).
+5. Whether FIN at $k(x, t_2)$ implies (N1'). FIN is not known to be a sufficient condition for (N1'). As a heuristic remark only: we know no invariant that rules out FIN on a counterexample to (N1'). Section 9.93 settles this item: (N1') holds with no hypothesis (Corollary 9.93.9, part 5).
 6. Question 9.25.41, with its corrected last sentence.
 
 ### Exercises
@@ -277,14 +277,14 @@ So with FIN at $U$ the outside input [KT18] sits in the same place as in Corolla
 
 ### What this section does not prove
 
-1. It does not prove (N1') or (N1'$_N$), and it does not decide whether some field of (O1-W, cont) has $F \not\subseteq \operatorname{cl}(t_1)$.
+1. It does not prove (N1') or (N1'$_N$), and it does not decide whether some field of (O1-W, cont) has $F \not\subseteq \operatorname{cl}(t_1)$. Section 9.93 proves (N1'), so no such field exists.
 2. It does not decide whether (O1-W, disc) or (O1-K) is empty, and it does not prove (LOC) without [KT18].
 3. It does not prove FIN on any class of fields, and it does not give a change of generator on side 1 for the fields of (O1) that are not bi-closed.
 4. It does not prove M on any field of (O). Target T5 stays open.
 
 ### The next step
 
-By Corollary 9.55.6 and Theorem 9.55.5, under FIN on the fields of (O1) that are not bi-closed, and relative to [KT18, Lemma 2.4], (N1) is the statement (N1'$_N$) about fields with $A(U) = N(U)$. On these fields Theorem 9.17.12, part 4, describes $t_1$ as an element of the completion of $K^*$, relative to [Ax70, p. 417]. The next step is to test (N1'$_N$) against this description: to decide whether an element of the completion of $K^*$ with $\partial_1$ continuous can have $t_2 \notin \operatorname{cl}(t_1)$.
+By Corollary 9.55.6 and Theorem 9.55.5, under FIN on the fields of (O1) that are not bi-closed, and relative to [KT18, Lemma 2.4], (N1) is the statement (N1'$_N$) about fields with $A(U) = N(U)$. On these fields Theorem 9.17.12, part 4, describes $t_1$ as an element of the completion of $K^*$, relative to [Ax70, p. 417]. The next step is to test (N1'$_N$) against this description: to decide whether an element of the completion of $K^*$ with $\partial_1$ continuous can have $t_2 \notin \operatorname{cl}(t_1)$. Section 9.93 proves (N1') directly (Corollary 9.93.9, part 5). So this step is no longer needed for (N1').
 
 ### Status
 
