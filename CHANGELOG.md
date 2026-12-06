@@ -14,6 +14,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ### Changed
 
+- Volume 9, Chapter 14 (The assembly of the open problem): Sections 14.23 and 14.24 record the Lean proofs of the definition of the key polynomials $Q_n$, the product formula and the claims on the degree and on $Q_0$, $Q_1$ and $Q_2$ in Proposition 14.23.1, of Lemma 14.24.1, and of the two identities of Remark 14.24.2 (tamnd/singularity-lean#702).
 - Volume 9, Chapter 14 (The assembly of the open problem): Sections 14.9, 14.14 and 14.24, the chapter introduction and the rows K3.a and K3.b of the ledger in Section 14.8 point to Section 14.25.
 - Volume 9, Chapter 14 (The assembly of the open problem): Sections 14.14 and 14.23, the chapter introduction and the rows K3.a, K3.b, HD and SK of the ledger in Section 14.8 point to Section 14.24 and record that the test valuations have local uniformization without SK.
 - Volume 9, Chapter 9 (The proof of Target T5): Section 9.88 marks row E6 of Remark 9.88.23 as equivalent to row E4, states the equivalence after Question 9.88.16 in both directions and for the rings $S_y$, adds after the proof of Theorem 9.88.13 that its example gives no field outside the fields of data, and points from What stays open, item 3, and the Status list to Section 9.91. Section 11.31 notes after Problem 11.31.13 that part 2 holds with no hypothesis when $K = k(x', s, f)$ (Example 9.91.17).
