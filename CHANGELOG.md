@@ -4,6 +4,18 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Chapter 9 (The proof of Target T5): Section 9.88 (States of the kinds (K2) and (K3)), on item 5 of What stays open of Section 9.86. A field has a state if and only if it lies in $\operatorname{Frac}(S_y^h)$ for a transcendence basis $y$ of elements of positive value, with $S_y = k[y]_{(y)}$ (Theorem 9.88.2), so a state is an étale coordinate system. A state in which the elements of a value basis are monomials gives kind (K1) (Theorem 9.88.6), so no state of a field of kind (K2), (K3) or (K4) makes the value basis monomial (Corollary 9.88.8). A counterexample to Question 9.85.25 with a state moves to the purely transcendental field $k(y)$ of its parameters (Theorem 9.88.10 and Corollary 9.88.11), and M on the purely transcendental fields of $\mathcal{P}_m$ is equivalent to M on all fields of $\mathcal{P}_m$ with a state (Theorem 9.88.13). For $m = 1$ the kinds (K2) to (K4) are empty (Remark 9.88.14). Part D shows where members must come from, Proposition 9.88.22 shows that the emptiness of kind (K2) leaves kind (K3), and Proposition 9.88.24 shows that the invariants of $F^h$ cannot separate a member from its presentation field. On a field of kind (K2) or (K3) with a state, M$^h$ holds and M fails (Proposition 9.88.26). The section does not decide whether these fields have a state for $m \ge 2$.
+
+### Changed
+
+- Volume 9, Sections 3.59, 9.74, 9.77, 9.86, 11.31 and 14.17 and the Chapter 9 introduction: pointers to Section 9.88. A paragraph after Question 3.59.15 points to Corollary 9.88.11. Proposition 9.74.12, part 4, points to Proposition 9.88.17 for the extensions inside $F^h$. Section 9.77 points to Theorem 9.88.2, Corollary 9.88.8, Corollary 9.88.11 and Proposition 9.88.22 after Question 9.77.12 and in What stays open. Section 9.86 points to Theorem 9.88.2, Theorem 9.88.13, Remark 9.88.14, Proposition 9.88.22 and Proposition 9.88.26 after Corollary 9.86.19 and in item 5 of What stays open. The remark after Theorem 11.31.12 points to Theorems 9.88.6 and 9.88.13. A paragraph after Definition 14.17.13 points to Proposition 9.88.5. The Chapter 9 introduction has a row and a paragraph for Section 9.88.
+
+### Fixed
+
+- Volume 9, Section 9.77: the two sentences of Question 9.77.12 asked opposite things. The question asked whether there is a pair of kind (K2), and then whether (K2-EMPTY) holds. It now asks whether (K2-EMPTY) fails, and it says that the answer no means that kind (K2) is empty, as the other pointers to it read it. The title is now (is there a pair of kind (K2)?).
+
 ## [0.14.23] - 2026-12-06
 
 ### Added

@@ -206,6 +206,8 @@ Status: a definition. SD($F_N/F_n$) is open for the test valuations for each $N 
 
 Lean: not in Lean.
 
+SD($K'/K$) quantifies over the states of $K$. So it holds trivially when $K$ has no state. At a pair of kind (K2) or (K3), with $K'$ the field of Corollary 9.77.3, parts 1 and 2, this is the only way it can hold (Proposition 9.88.5).
+
 **Proposition 14.17.14 (M on the tower and the descent of states).** Let $(F, \nu)$ be the pair of Example 14.9.20 or 14.9.22, and let $n \ge 0$. Then M($F_n$) holds if and only if SD($F_N/F_n$) holds for each $N > n$. In particular, M($F$) holds if and only if SD($F_N/F$) holds for each $N \ge 1$.
 
 Status: proved here, given Theorem 14.17.10 and Corollary 14.17.3, part 1.

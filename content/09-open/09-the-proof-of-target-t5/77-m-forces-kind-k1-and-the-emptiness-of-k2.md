@@ -289,13 +289,13 @@ This statement is not in Lean.
 
 ### Part F. The open question
 
-**Question 9.77.12 (is kind (K2) empty?).** Is there a pair $(F, x) \in (\mathrm O)_G$ of kind (K2)? Equivalently: does (K2-EMPTY) hold?
+**Question 9.77.12 (is there a pair of kind (K2)?).** Is there a pair $(F, x) \in (\mathrm O)_G$ of kind (K2)? Equivalently: does (K2-EMPTY) fail? We say that the question has the answer no if kind (K2) is empty.
 
 Status: open. A question of this project from the k2 research notes, checked by the referee report on them.
 
 This statement is not in Lean.
 
-If a pair of kind (K2) or (K3) has a field with a state, that field is a counterexample of Type I to Question 9.85.25 (Corollary 9.86.19). Whether these fields have a state is open.
+If a pair of kind (K2) or (K3) has a field with a state, that field is a counterexample of Type I to Question 9.85.25 (Corollary 9.86.19). Whether these fields have a state is open. A field has a state if and only if it lies in $\operatorname{Frac}(S_y^h)$ for a transcendence basis $y$ of elements of positive value, with $S_y = k[y]_{(y)}$ (Theorem 9.88.2). No state of a field of kind (K2), (K3) or (K4) makes $x$ monomial (Corollary 9.88.8), and a field of kind (K2) or (K3) with a state makes the purely transcendental field $k(y)$ a counterexample of Type I as well (Corollary 9.88.11). If kind (K2) is empty, the question remains for kind (K3) (Proposition 9.88.22). Section 9.88 studies it.
 
 We collect what is known.
 
@@ -309,7 +309,7 @@ A subfield $F$ that is not of kind (K1) must need three generators over $K_0$ up
 
 ### What stays open
 
-- Question 9.77.12, the emptiness of kind (K2).
+- Question 9.77.12, the emptiness of kind (K2). If kind (K2) is empty, kind (K3) is not known to be empty (Proposition 9.88.22), and whether the fields of kind (K3) have a state stays open (Section 9.88).
 - Whether an M-gap field exists at all without a hypothesis, and whether some M-gap field $K$ has a finitely generated subfield $F \supseteq K_0$ with $h(F) = K^h$ that is not of kind (K1) (Corollary 9.77.6). Under (TERM) at a field of (O) with $\tau = 1$, M-gap fields exist (Corollary 9.77.6, part 6), but they give no member of kind (K2).
 - Whether M($F_{ex}$) holds, so whether $F_{ex}$ is an M-gap field (Corollary 9.77.6, part 5).
 - Whether (EX-O), (N1), (N2), (N2-disc), (CT$_{bi}$) or (CT$_h$) imply (K2-EMPTY) (Remark 9.77.10, item 2).
