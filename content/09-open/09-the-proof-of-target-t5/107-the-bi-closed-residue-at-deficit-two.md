@@ -1016,7 +1016,7 @@ For a weak design we do not know whether $F$ lies in (O), whether $t_2$ is Krasn
 1. M on R_bi, and whether R_bi is empty. By Corollary 9.105.53, part 1, M on R_bi is the whole of CP3'. Every field of R_bi has $\delta = 2$, and by Theorem 9.107.4 it is a field of (O) that is Krasner in neither order.
 2. The doubly inseparable case of Part B. We do not know whether doubly inseparable data exist, or whether such a field can lie in (O).
 3. The statements (WD-2) and (WD-2') of Corollary 9.107.35 and the paragraph after it.
-4. Whether a weak design of growing depth exists over some $L$. At $p = 2$ it must obey the laws of Part F, and if its depths grow linearly, they grow at the rate of half the first depth (Proposition 9.107.64).
+4. Whether a weak design of growing depth exists over some $L$. At $p = 2$ it must obey the laws of Part F, and if its depths grow linearly, they grow at the rate of half the first depth (Proposition 9.107.64). Section 9.110 reduces this question at $p = 2$ to the existence of one design whose depths over $L$ increase strictly to $\infty$, and, for one base $L \subseteq H$, to the seed problem (Question 9.110.28).
 5. Designs at $p \ge 3$. There the budget law is an inequality (Theorem 9.105.41), and the exact laws of Part F are not known.
 6. Orders of kind WD that do not come from designs.
 7. Question 9.101.26 (KR-MOVE) on R_bi.
