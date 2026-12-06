@@ -146,7 +146,7 @@ So dimension $n$ has $3(n - 3) + 1$ open statements in this form. The finitely g
 
 Status: a consequence of Theorem 14.7.5 and Proposition 14.7.6. It adds no claim.
 
-Lean: this statement is not in Lean. `Singularity.T0Assembly.resolutionInDim_of_kernels` takes the cells over each field as its hypotheses, not this list (tamnd/singularity-lean#702).
+Lean: this statement is not in Lean. `Singularity.T0Assembly.resolutionInDim_of_kernels` takes the cells over each field as its hypotheses, not this list (tamnd/singularity-lean#702). The direction from the shorter list of Theorem 14.11.10 to $\mathrm{Res}(p, n)$ is `Singularity.T0OpenInDim.resolutionInDim_of_openKernelsInDim`, proved for each prime $p$ and each $n$ (tamnd/singularity-lean#1113).
 
 **Remark 14.7.10 (patching in the top dimension only).** $\mathrm{Patch}(p, n)$ does not imply $\mathrm{Patch}(p, n - 1)$ by a formal argument. If $\mathrm{Patch}(p, n)$ and Layer I in dimension $n$ hold, then $\mathrm{Res}(p, n)$ holds, and $\mathrm{Res}(p, n)$ contains $\mathrm{Res}(p, n - 1)$. But the premise of $\mathrm{Patch}(p, n - 1)$ is Layer I in dimension $n - 1$ only, and $\mathrm{Patch}(p, n)$ says nothing without Layer I in dimension $n$. So Theorem 14.7.5 asks for patching in the top dimension only, and it obtains the lower dimensions from the conclusion.
 

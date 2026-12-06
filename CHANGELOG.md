@@ -14,6 +14,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 - Volume 9, Chapter 14 (The assembly of the open problem): the status of Question 14.26.18, the introduction of the chapter, and the ledger rows K3.$x^{\mathrm{w}}$ and $\mathrm{D}^\natural$ now point to Section 14.33.
 - The introduction of Volume 9, Chapter 14, and the ledger (Table 14.8.1) now point to Section 14.34.
+- Volume 9, Chapter 14: Theorem 14.11.10 ($\mathrm{Res}(p, n)$ from the reduced list) is in Lean for each $n$. Its Lean line no longer says that there is no Lean theorem for $n \ge 5$. It now names `Singularity.T0OpenInDim.resolutionInDim_of_openKernelsInDim` (tamnd/singularity-lean#1113, first in Release 0.10.5 of singularity-lean) and compares the fields `two`, `three`, `cell`, `ground` and `patch` of `Singularity.T0OpenInDim.T0OpenKernelsInDim p n` with the hypotheses of the theorem. The Status list and Remark 14.11.8 of Section 14.11, Exercise 4 of Section 14.11, Remark 14.7.9, the Lean line of Theorem 14.34.7 and the introduction of Chapter 14 say the same.
 
 ### Fixed
 
