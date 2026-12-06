@@ -11,6 +11,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 ### Changed
 
 - Volume 9, Sections 9.71, 9.86 and 14.16 and the Chapter 9 introduction: pointers to Section 9.87. The introduction and Remark 9.86.16 of Section 9.86 point to Section 9.87, Section 9.71 points to Theorem 9.87.9 for the values $\nu(P(w))$, and Section 14.16 points to Theorem 9.87.5 after Theorem 14.16.3. The Chapter 9 introduction has a row and a paragraph for Section 9.87.
+- Volume 9, Section 14.21: the Lean lines of Lemmas 14.21.1, 14.21.2, 14.21.4 and 14.21.10 and Propositions 14.21.3, 14.21.5 and 14.21.8 name the declarations of `Singularity.T0EquivariantDescent` (tamnd/singularity-lean#702) and say how they differ from the statements. These declarations prove part 2 of Lemma 14.21.1 from the values of the roots, the presentation of Lemma 14.21.2, the inclusion $\Delta A' \subseteq A[\theta]$, the local ring claims of Propositions 14.21.3 and 14.21.5, Lemma 14.21.4, steps of Proposition 14.21.8 and Lemma 14.21.10, in an abstract form. Kernel K3 stays open, and T0 is not proved.
 
 ### Fixed
 
