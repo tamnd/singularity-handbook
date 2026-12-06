@@ -4,6 +4,14 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 10 (Resolution in every dimension), Chapter 5 (The degree p step): Section 5.3 (The Jordan chain centre lemma), item G5.2-8 of the plan. For a nilpotent field with $e = 1$ that is flag adapted, the blowups of $V(z_{r-1}, z_r), \dots, V(z_1, z_2)$ along a Jordan chain keep the saturated field, each tie gives a smooth ring, and the remaining branch gives a logarithmic field (Theorem 5.3.7). The tie lemma (Lemma 5.3.9) says that a tie branch of a logarithmic field can be bad only if its residue vector lies in the kernel of the linear part matrix and a small matrix is nilpotent. So nondegenerate logarithmic fields end (Corollary 5.3.10, Proposition 5.3.11), linear fields of types $(4)$, $(3, 1)$ and $(2, 2)$ end in at most 4, 3 and 3 blowups (Theorem 5.3.12), the hypothesis (H) of Proposition 5.2.27, part 3, is removed (Corollary 5.3.13), and flag adapted fields of type $(4)$ end except for three residue patterns (Theorem 5.3.16). Point blowups alone do not end the logarithmic field of $J_{3,1}$ along an Abhyankar valuation (Example 5.3.14), and a dicritical blowup makes a nilpotent field multiplicative in one step (Example 5.3.17, which answers open case 4 of Section 5.2). Degenerate logarithmic fields, fields that are not flag adapted and the three patterns are open cases. The computed evidence is in experiment X3b of tamnd/singularity-lean. The introduction of Chapter 5 names the section, and the open cases of Section 5.2 point to the answers in Section 5.3.
+
+### Changed
+
+- Volume 10 (Resolution in every dimension), Chapter 5 (The degree p step): the open cases of Section 5.2 point to Section 5.3, which answers item 4 and parts of items 1 to 3. The status of Section 5.2 records that Corollary 5.3.13 proves Proposition 5.2.27, part 3, without the hypothesis (H) when the valuation has rank one. The introduction of Chapter 5 names Sections 5.1 to 5.3.
+
 ### Fixed
 
 - `shb check` reports no faults again: Section 9.103 used the banned word "moreover" three times, and now says "also".
