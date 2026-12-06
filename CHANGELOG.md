@@ -7,10 +7,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 ### Added
 
 - Volume 9, Chapter 14 (The assembly of the open problem): Section 14.33 (The three cases of the move in the classes of K3), on part 1 of Question 14.26.18. The $p$-rank $\dim_{\mathbb{F}_p}\Gamma/p\Gamma$ in the three parts of K3 (Lemma 14.33.1). The ramified case (R) is equivalent to $\nu(c - g^p) \notin p\Gamma$ for some $g \in E(t)$, and it does not occur for $p$-divisible $\Gamma$ (Proposition 14.33.2) or along any chain of moves from such a pair (Corollary 14.33.3). In the case (R) a ramified base change gives a dependent step of degree $p$ with the full group (Proposition 14.33.4). The deformed move of the case (N) is a dependent Artin-Schreier defect extension of $h(F)$ and gives a pair of the same part with a closer step (Proposition 14.33.5), the case (N) does not occur if $h(F)$ has no dependent Artin-Schreier defect extension (Corollary 14.33.6), and the chain of deformed moves keeps all invariants of the class (Proposition 14.33.7). Remark 14.33.11 states the open list.
+- Volume 9, Chapter 14 (The assembly of the open problem): Section 14.34 (What the assembly gives in dimension five and higher). It reads the two arrows for one valuation at a time (Lemma 14.34.2). With no open input, a valuation in transcendence degree $n$ has local uniformization if $r + d = n$, if $d \ge n - 3$, or if its rank is at least $n - 2$ (Proposition 14.34.3). In dimension 5 exactly 10 of the 36 allowed types $(\rho, r, d)$ need open input, against 3 of 21 in dimension 4 (Theorem 14.34.5). Given Layer I in dimension $n - 1$, $\mathrm{Res}(p, n)$ is equivalent to $\mathrm{K2}_n$, $\mathrm{K3}_n$, $\mathrm{G}_n$ and $\mathrm{Patch}(p, n)$ (Theorem 14.34.7 and Corollary 14.34.8). The section audits each target and kernel for its use of $n = 4$ and explains why no unconditional induction on $n$ follows. It proves no case of $\mathrm{Res}(p, n)$ with $n \ge 4$.
 
 ### Changed
 
 - Volume 9, Chapter 14 (The assembly of the open problem): the status of Question 14.26.18, the introduction of the chapter, and the ledger rows K3.$x^{\mathrm{w}}$ and $\mathrm{D}^\natural$ now point to Section 14.33.
+- The introduction of Volume 9, Chapter 14, and the ledger (Table 14.8.1) now point to Section 14.34.
 
 ## [0.14.34] - 2026-12-06
 
