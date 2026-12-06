@@ -111,7 +111,7 @@ Proposition 6.1.6 is the form of the dependent kind that the perfection tower of
 ### What this section does not prove
 
 - It proves no case of local uniformization.
-- It does not decide which letters occur for a given pair. Section 6.5 gives steps of the letters $\mathrm{D}$ and $\mathrm{C}$. This chapter gives no step of the letters $\mathrm{I}$, $\mathrm{X}$ or $\mathrm{H}$.
+- It does not decide which letters occur for a given pair. Section 6.5 gives steps of the letters $\mathrm{D}$ and $\mathrm{C}$, and Section 6.8 gives steps of the letter $\mathrm{H}$. This chapter gives no step of the letters $\mathrm{I}$ or $\mathrm{X}$.
 - It does not show that the letter is an invariant of the pair. It is not: Example 6.5.2 gives one pair with steps of letters $\mathrm{D}$ and $\mathrm{C}$.
 
 ### Status
