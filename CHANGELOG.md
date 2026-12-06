@@ -4,6 +4,14 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Chapter 9 (The proof of Target T5): Section 9.82 (The termination on the non-bi-closed fields of (O) with tau = 1). Theorem 9.82.1 shows that in Setting NB, $N_2$ has a henselian good pair if and only if $A(E) = h(k(x, V))$ for some $V$ and $t_2$ has the transcendental type over $A(E)$, and then $(V, t_2)$ is such a pair. Corollary 9.82.2 makes every element outside $A(E)$ good, Theorem 9.82.3 gives the invariant form with $\Lambda = \operatorname{dist}(t_2, E^{ac})$, and Corollary 9.82.4 gives the picture in cell 4. Proposition 9.82.5 presents the data again with the same $x$ and the first level $A(E)$, and Corollary 9.82.7 shows that (TERM-nbc) is FIN-nbc together with (Q-rac)$_{(\mathrm O)}$ (Definition 9.82.6). Remark 9.82.8 shows that algebraic maximality of $A(E)$ gives (TERM), and Example 9.82.9 gives data of T5-R in cell 2 with (TERM) and FIN at $E$ where $A(E)$ is not algebraically maximal. Remark 9.82.10 gives instances of Example 9.76.5, Remark 9.82.11 records that (NAM) has the answer no in general, and Questions 9.82.12 and 9.82.13 state what stays open.
+
+### Changed
+
+- Volume 9, Chapter 9 (The proof of Target T5): pointers to Section 9.82 in Sections 9.7, 9.9, 9.31, 9.48, 9.59, 9.76, 9.79 and 9.81. The Status of Question 9.7.4 notes that Proposition 9.5.13 rests on (NAM), which is false in general. Definition 9.79.8, part 2, cites Definition 9.74.1, part 2. Question 9.81.14 points to Corollary 9.82.7 for its exact form. The Chapter 9 introduction gets a table row and a paragraph for Section 9.82.
+
 ## [0.14.18] - 2026-12-06
 
 ### Changed

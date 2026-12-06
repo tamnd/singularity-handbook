@@ -76,7 +76,7 @@ So a tower stops if both degrees $[A(U_0) : N(U_0)]$ and $[A(V_0) : N(V_0)]$ are
 1. (FIN) In cell 4, is $[A(U) : N(U)]$ finite for $U = E = k(x, t_1)$ and for $U = k(x, t_2)$? Is it finite for each $U = k(x, u)$ with $u \in F$ and $\operatorname{dist}(u, K_0) < \infty$?
 2. (NAM) Let $V$ be transcendental over $K_0$ with $K_0(V)/K_0$ immediate and $\operatorname{dist}(V, K_0) < \infty$. Does $h(k(x, V))$ always have a proper finite separable immediate extension?
 
-Status: both parts now have the answer no. Part 1 fails at the field $F_{ex}$ of Section 9.71 in each of its three forms (Theorem 9.81.13, part 5). Part 2 fails because the fields $h(k(u_1, u_2, w))$ of Corollary 9.31.7 and $h(K_0(Y))$ of Corollary 9.41.5, part 3, and of Corollary 9.57.5, part 1, are algebraically maximal, while their generators are transcendental over $K_0$, immediate and of finite distance (Section 9.81).
+Status: both parts now have the answer no. Part 1 fails at the field $F_{ex}$ of Section 9.71 in each of its three forms (Theorem 9.81.13, part 5). Part 2 fails because the fields $h(k(u_1, u_2, w))$ of Corollary 9.31.7 and $h(K_0(Y))$ of Corollary 9.41.5, part 3, and of Corollary 9.57.5, part 1, are algebraically maximal, while their generators are transcendental over $K_0$, immediate and of finite distance (Section 9.81). Proposition 9.5.13 assumes (NAM), so it is conditional on a statement that is false in general (Remark 9.82.11).
 
 This statement is not in Lean.
 

@@ -137,7 +137,7 @@ This statement is not in Lean.
 **Definition 9.79.8 (the forms that stay open).**
 
 1. (TERM)$_{\tau=2}$ is the statement: (TERM) holds for all data of T5-R with $\tau = 2$.
-2. (TERM)$'$ is the statement: (TERM)$_{\tau=2}$ and (TERM)$_{(\mathrm O),\tau=1}$ both hold.
+2. (TERM)$'$ is the statement: (TERM)$_{\tau=2}$ and (TERM)$_{(\mathrm O),\tau=1}$ both hold. The statement (TERM)$_{(\mathrm O),\tau=1}$ is that of Definition 9.74.1, part 2.
 3. (SLE$_w$)$_{\tau=2}$ is the statement: (SLE$_w$) holds for all data of T5-R with $\tau = 2$.
 
 Status: a definition of this project from the referee report on the core part of the mfex research notes, its Section 6.
