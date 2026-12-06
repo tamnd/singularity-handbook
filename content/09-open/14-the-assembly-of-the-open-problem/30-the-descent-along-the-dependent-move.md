@@ -97,7 +97,7 @@ Lean: not in Lean. The $p$-th root test that the proof uses is `Singularity.T0Ex
 
 (4) Assume $R' = R_0[\eta]$. As in part 3, $R'$ is free over $R_0$, so it is flat over $R_0$, and $R_0 \to R'$ is a local homomorphism. Since $R'$ is regular, $R_0$ is regular [Mat, Theorem 23.7 (i)]. Now $R' \cong R_0[T]/(T^p - c)$ is regular, so Lemma 14.20.12, part 2, gives $c - a^p \notin \mathfrak{m}_0^2$. The converse is part 3. $\square$
 
-The condition $c - a^p \notin \mathfrak{m}_0^2$ is the condition $c' \notin \mathfrak{m}_0^2$ in the discussion after Volume 5, Example 3.2.3, and part 3 is case 2 of Volume 5, Proposition 4.3.11, in the direction of a descent. Without the condition on $c - a^p$, part 4 fails: a regular $R_0$ and a regular $R'$ do not give $R' = R_0[\eta]$. For instance, outside the setting but with the same algebra, let $F^\natural = k(x, y)$, $F = k(x, y^p)$ and $\eta = xy$, with any valuation centered at the origin of $k[x, y]$. Then $A' = k[x, y]$ contains $\eta$, $A = k[x, y^p]$ is regular, $c = x^py^p \in \mathfrak{m}_0^2$, and $y \notin R_0[\eta]$.
+The condition $c - a^p \notin \mathfrak{m}_0^2$ is the condition $c' \notin \mathfrak{m}_0^2$ in the discussion after Volume 5, Example 3.2.3, and part 3 is case 2 of Volume 5, Proposition 4.3.11, in the direction of a descent. Part 4 needs the condition on $c - a^p$, because a regular $R_0$ and a regular $R'$ alone do not give $R' = R_0[\eta]$. For instance, outside the setting but with the same algebra, let $F^\natural = k(x, y)$, $F = k(x, y^p)$ and $\eta = xy$, with any valuation centered at the origin of $k[x, y]$. Then $A' = k[x, y]$ contains $\eta$, $A = k[x, y^p]$ is regular, $c = x^py^p \in \mathfrak{m}_0^2$, and $y \notin R_0[\eta]$.
 
 ### The criterion at a fixed finite set
 

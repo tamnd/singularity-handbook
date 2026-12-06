@@ -16,6 +16,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 - Volume 9, Chapter 9 (The proof of Target T5): short notes on Section 9.94 in the Status lines of Corollary 9.8.10, Theorem 9.10.16, Definition 9.24.17, Corollary 9.66.9, Proposition 9.66.13, Corollaries 9.66.14 and 9.66.15, Corollary 9.73.6, Theorem 9.73.11, Remark 9.73.12, Definition 9.74.1, Proposition 9.74.4, Proposition 9.76.2, Corollary 9.76.6, Theorem 9.79.2, Proposition 9.79.9 and Example 9.82.9.
 - Volume 9, Chapter 14 (The assembly of the open problem): the status of Question 14.26.18, the status of Definition 14.30.1, Remark 14.30.13, the chapter introduction and the rows K3.a, K3.b, K3.$x^{\mathrm{w}}$ and $\mathrm{D}^\natural$ of the ledger point to Section 14.31. The status of Definition 14.30.1 now says that $\mathrm{D}^\natural(F, \nu)$ holds trivially when $\nu$ has local uniformization on $F$.
 
+### Fixed
+
+- Volume 9, Chapter 14: the remark after Theorem 14.30.4 now says directly that part 4 needs the condition on $c - a^p$.
+
 ## [0.14.31] - 2026-12-06
 
 ### Added
