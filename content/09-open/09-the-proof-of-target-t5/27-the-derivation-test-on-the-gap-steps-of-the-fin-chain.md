@@ -22,8 +22,6 @@ We use the setting and the notation of Section 9.25, and we do not repeat them. 
 
 New notation. For a field $L$ put $L^* = L^{1/p^\infty}$. For a field $L$ with $U^r \subseteq L \subseteq U^{sep}$ put $\Delta_l(L) = \operatorname{dist}(t_1, L^{1/p^l}) = p^{-l}\operatorname{dist}(t_1^{p^l}, L)$. Theorem 9.25.11 calls this number $D_l$ for $L = L'$. We also put $\delta_1 = \delta^{ac}$, $\Lambda_2 = \operatorname{dist}(t_2, K_0)$, $\lambda_2 = \operatorname{dist}(t_2, E)$ and $\delta_2 = \operatorname{dist}(t_2, E^{ac})$.
 
-Results that use Theorem 9.25.11, part 1, for the existence of a gap step are relative to [Ax70, p. 417], as that theorem is. We say this in each status line where it applies.
-
 ### Part A. The question
 
 The proof of Theorem 9.25.11 chooses an element $a \in I$ close to $t_1$ and a chain of Artin-Schreier steps from $U^r$ to a field that contains $a$. The gap step is the first step at which the distance of $t_1$ to the perfect hull jumps. A priori its type can depend on $a$, on the chain, on the top field of the step and on its generator. We first remove all choices except the base.
@@ -37,7 +35,7 @@ A field $L$ is a *gap-step base* if $U^r \subseteq L \subseteq A \cdot U^r$, $[L
 3. If $L \subseteq L'$ are gap-step bases, then $e(L) \le e(L')$. So each gap-step base that contains an independent one is independent, and each gap-step base inside a dependent one is dependent.
 4. For the gap step of a chain of Theorem 9.25.11, $d' = e(L')$.
 
-Status: a result of this project. It comes from the round 20 research notes, and the referee report on them checked it. Parts 1 to 3 do not use [Ax70] for a given gap step. The existence of a gap step is relative to [Ax70, p. 417], through Theorem 9.25.11, part 1. The proof in this section has not had an outside reading.
+Status: a result of this project. It comes from the round 20 research notes, and the referee report on them checked it. It does not use [Ax70]. The existence of a gap step comes from Theorem 9.25.11, part 1, which no longer needs [Ax70]: Step 1 of its proof now uses Theorems 9.17.10 and 9.17.12, part 1, which now have proofs without [Ax70]. The proof in this section has not had an outside reading.
 
 Lean: `Singularity.T5DerivationBound.levelLimit`, `Singularity.T5DerivationBound.tendsto_pow_mul_sub`, `Singularity.T5DerivationBound.levelLimit_eq`, `Singularity.T5DerivationBound.eq_of_eventually_eq`, `Singularity.T5DerivationBound.le_of_forall_le` and `Singularity.T5DerivationBound.eq_zero_and_neg_of_le` (parts 2 and 3, as statements about real sequences), tamnd/singularity-lean#925. The rest is not in Lean.
 
@@ -51,7 +49,7 @@ Lean: `Singularity.T5DerivationBound.levelLimit`, `Singularity.T5DerivationBound
 
 So the choices of the top field $L_+$ and of the generator play no role. What can still depend on the chain is the base. This gives a definition that uses no chain.
 
-**Definition 9.27.2 (the types of the gap).** Let $F$ be data of T5-R with $\delta^{ac} < \infty$ and a gap at $U$. Let $\mathcal{B}(F)$ be the set of gap-step bases. It is nonempty, relative to [Ax70, p. 417], by Theorem 9.25.11, part 1. The gap at $U$ is
+**Definition 9.27.2 (the types of the gap).** Let $F$ be data of T5-R with $\delta^{ac} < \infty$ and a gap at $U$. Let $\mathcal{B}(F)$ be the set of gap-step bases. It is nonempty by Theorem 9.25.11, part 1. The gap at $U$ is
 
 1. *of independent type* if $e(L) = 0$ for some $L \in \mathcal{B}(F)$;
 2. *of dependent type* if $e(L) < 0$ for each $L \in \mathcal{B}(F)$;
@@ -72,7 +70,7 @@ The types can be tested without a chain.
 2. If $\operatorname{dist}(t_1^q, U) = q\delta^*$ for some power $q$ of $p$, then the gap is uniformly independent. If $U^r \in \mathcal{B}(F)$, the converse holds.
 3. The gap is of dependent type if and only if $\operatorname{dist}(t_1^q, L) < q\delta^*$ for each finite extension $L$ of $U^r$ inside $A \cdot U^r$ with $\operatorname{dist}(t_1, L^*) = \delta^*$ and each power $q$ of $p$.
 
-Status: a result of this project. It comes from the round 20 research notes, and the referee report on them checked it. Parts 1 and 3 are relative to [Ax70, p. 417], through Step 1 of the proof of Theorem 9.25.11. Part 2 uses Step 6 of that proof, and it is relative to [Ax70] only through the existence of a gap step. The proof in this section has not had an outside reading.
+Status: a result of this project. It comes from the round 20 research notes, and the referee report on them checked it. Parts 1 and 3 use Step 1 of the proof of Theorem 9.25.11, and part 2 uses Step 6 of that proof. It no longer needs [Ax70]: that Step 1 now uses Theorems 9.17.10 and 9.17.12, part 1, which now have proofs without [Ax70]. The proof in this section has not had an outside reading.
 
 This statement is not in Lean.
 
@@ -336,7 +334,7 @@ On (O2) the constants are fixed only at the two ends: $C(U^r) = \Lambda_2$ and $
 5. If $[N : N(U)] = p$, then $N \cdot U^r/U^r$ is an immediate Artin-Schreier extension of degree $p$, and its distance $d$ satisfies $d \le -(\Lambda(N) - \Lambda_2)/(p - 1)$. So it is dependent as soon as $\operatorname{dist}(V, K_0) + \nu(\partial_Vt_2) > \operatorname{dist}(t_2, K_0)$. If also $\operatorname{dist}(t_1, (N \cdot U^r)^*) > \delta^*$, then $(U^r, N \cdot U^r)$ is a gap step, and $d = e(U^r)$.
 6. If FIN holds at $U$, parts 2 to 4 apply to $N = A(U)$, and $A \cdot U^r = A(U) \cdot U^r$ contains each chain of Theorem 9.25.11.
 
-Status: a result of this project. It comes from the round 20 research notes, and the referee report on them checked it, after repairs, which we apply: part 6 says "contains each chain" and not "is the top of each chain", the heuristic reading of the notes is left out (Lemma 9.27.17 replaces it), and the link with Corollary 9.25.13 below is stated with its citation. Parts 1 to 5 do not need FIN. The cited input is Lemma 9.18.10, Proposition 9.8.6, Lemma 9.4.2 and Corollary 9.12.3, part 1. It does not use [Ax70], except that the clause on the gap step uses its definition. The proof in this section has not had an outside reading.
+Status: a result of this project. It comes from the round 20 research notes, and the referee report on them checked it, after repairs, which we apply: part 6 says "contains each chain" and not "is the top of each chain", the heuristic reading of the notes is left out (Lemma 9.27.17 replaces it), and the link with Corollary 9.25.13 below is stated with its citation. Parts 1 to 5 do not need FIN. The cited input is Lemma 9.18.10, Proposition 9.8.6, Lemma 9.4.2 and Corollary 9.12.3, part 1. It does not use [Ax70]. The proof in this section has not had an outside reading.
 
 This statement is not in Lean.
 
@@ -496,7 +494,7 @@ The derivation test acts at the base of the gap step. The property M acts at the
 5. For each gap, of either type, and each large $q$, there is $b_0 \in A(U)$ with $\nu(t_1^q - b_0) > q\delta^*$.
 6. If $L \in \mathcal{B}(F)$ has $e(L) = 0$ and $L_+$ is a jump extension of $L$, then $C_D(L_+) = C_D(L)$ for each derivation $D$ of $L_+$ with $D(L) \subseteq L$ and finite constants.
 
-Status: a result of this project. It comes from the round 21 research notes, and the referee report on them checked it, after a repair, which we apply: the lemma is stated in the formal sense of this part. Part 5 is the last sentence of Corollary 9.18.11 in a form at each level, and it is relative to [Ax70, p. 417], through Step 1 of the proof of Theorem 9.25.11. Parts 1 to 4 and 6 are relative to [Ax70] only through the existence of a gap step. The proof in this section has not had an outside reading.
+Status: a result of this project. It comes from the round 21 research notes, and the referee report on them checked it, after a repair, which we apply: the lemma is stated in the formal sense of this part. Part 5 is the last sentence of Corollary 9.18.11 in a form at each level, and it uses Step 1 of the proof of Theorem 9.25.11. It no longer needs [Ax70]: that Step 1 and the existence of a gap step (Theorem 9.25.11, part 1) now rest on Theorems 9.17.10 and 9.17.12, part 1, which now have proofs without [Ax70]. The proof in this section has not had an outside reading.
 
 This statement is not in Lean.
 
@@ -566,7 +564,7 @@ This statement is not in Lean.
 
 *Proof.* Proposition 9.27.24, parts 1 and 3, and Remark 9.19.1. $\square$
 
-This locates where a uniform estimate would act. To reach $q\delta^{ac}$ at one level $q$, over one finite piece, already gives M at that level. Relative to [Ax70, p. 417], the numbers $p^{-l}\operatorname{dist}(t_1^{p^l}, A(U))$ increase to $\delta^{ac}$ under FIN (the last sentence of Corollary 9.18.11). So under FIN the first case for all $q$ says that the type of $t_1$ over $A(U)^{1/q}$ stays algebraic at each finite level, and becomes transcendental only over $A(U) \cdot K^*$ (Corollary 9.18.11, part 2).
+This locates where a uniform estimate would act. To reach $q\delta^{ac}$ at one level $q$, over one finite piece, already gives M at that level. The numbers $p^{-l}\operatorname{dist}(t_1^{p^l}, A(U))$ increase to $\delta^{ac}$ under FIN (the last sentence of Corollary 9.18.11). So under FIN the first case for all $q$ says that the type of $t_1$ over $A(U)^{1/q}$ stays algebraic at each finite level, and becomes transcendental only over $A(U) \cdot K^*$ (Corollary 9.18.11, part 2).
 
 The second case of Corollary 9.27.25 asks for a descent of M along the purely inseparable extension $F/F'_q$. We state it as a question on a class that is not defined by the failure of M.
 
@@ -661,7 +659,7 @@ The descent across the purely inseparable step $F'_q \subseteq F$ is the place w
 - Lemma 9.27.17, Corollary 9.27.18, Lemma 9.27.19, Propositions 9.27.20 and 9.27.24, Corollaries 9.27.21 and 9.27.25, Lemmas 9.27.22 and 9.27.23 and Remark 9.27.29 are results of this project from the round 21 research notes. The referee report on those notes checked them, and we apply its repairs. Lemma 9.27.19 is not new: it is the swapped form of a consequence of Proposition 9.18.7.
 - Remark 9.27.30 is a proposition of the round 20 notes, presented as a remark with all the repairs of the referee report.
 - Questions 9.27.15, 9.27.26 and 9.27.27 are open.
-- Results that use the existence of a gap step are relative to [Ax70, p. 417], as said in each status line.
+- No result of this section uses [Ax70]. The existence of a gap step and Lemma 9.27.22, part 5, rest on Theorem 9.25.11, which no longer needs [Ax70].
 - Parts of Lemma 9.27.1, Proposition 9.27.8, Theorem 9.27.11, Corollary 9.27.13 and Lemma 9.27.17 are in Lean, in `Singularity.T5DerivationBound` (tamnd/singularity-lean#925). These are the steps about real numbers and about one derivation on a split polynomial. None of the other statements is in Lean.
 - No outside expert has read this section.
 
@@ -669,7 +667,7 @@ The descent across the purely inseparable step $F'_q \subseteq F$ is the place w
 
 The section takes the derivation test of Section 9.25 to the gap step itself. The step that makes this possible is that the bound is not pushed up through the immediate algebraic extension, but brought down from $\hat F$, where Corollary 9.12.3 gives it on (O2). The test is then a statement about the growth of a best constant (Proposition 9.27.8), and the jump bound (Theorem 9.27.11) is the derivation test of Lemma 9.25.15 read in reverse. The Hasse-Taylor form of Lemma 9.27.17 uses the pseudo Cauchy sequences of Kaplansky [Kap42] through Lemmas 3.58.3 and 3.58.4. Kuhlmann's classification of Artin-Schreier defects [Kuh10b], with the correction [Kuh18], enters through Section 9.25: Proposition 9.25.5 is [Kuh10b, Corollary 4.3] in rank one, and Proposition 9.25.6 rests on [Kuh10b, Proposition 4.2]. The correction [Kuh18] concerns [Kuh10b, Lemma 4.12], which we do not use. A referee of the project checked the round 20 and round 21 notes and asked for the repairs that are in this text. The sharper jump bound of Theorem 9.27.11, part 2, and Proposition 9.27.28 are the referee's own additions.
 
-- [Ax70] J. Ax, Zeros of polynomials over local fields: the Galois action, J. Algebra 15 (1970), 417-428. Used: through Step 1 of the proof of Theorem 9.25.11, for the existence of a gap step and for Lemma 9.27.22, part 5.
+- [Ax70] J. Ax, Zeros of polynomials over local fields: the Galois action, J. Algebra 15 (1970), 417-428. Not used. Earlier versions used it through Step 1 of the proof of Theorem 9.25.11, for the existence of a gap step and for Lemma 9.27.22, part 5. That step uses Theorems 9.17.10 and 9.17.12, part 1, which now have proofs without it.
 - [EP] A. J. Engler and A. Prestel, Valued Fields, Springer, 2005. Used: henselizations, $p$-bases and separable algebraic extensions, and the extension of derivations along them.
 - [Kap42] I. Kaplansky, Maximal fields with valuations, Duke Math. J. 9 (1942), 303-321. Used: pseudo Cauchy sequences and their two types, through Lemmas 3.58.3, 3.58.4 and 3.58.5, in Example 9.27.4 and Lemma 9.27.17.
 - [Kuh10b] F.-V. Kuhlmann, A classification of Artin-Schreier defect extensions and characterizations of defectless fields, Illinois J. Math. 54 (2010), 397-448, arXiv 1003.5639. Used: Proposition 4.2 and Corollary 4.3, through Propositions 9.25.5 and 9.25.6, in Example 9.27.4 and Remark 9.27.30.
