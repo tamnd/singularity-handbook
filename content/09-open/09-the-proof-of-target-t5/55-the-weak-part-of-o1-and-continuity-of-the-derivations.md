@@ -82,11 +82,11 @@ Let now $F$ lie in (O1-W, cont) with $F \not\subseteq \operatorname{cl}(t_1)$. T
 4. There is no root of condition H2 on side 2.
 5. $S_L$ is not dense in $\hat F$, and $A(U)$ is not dense in $\hat F$. The elements of $\hat F$ that are separable algebraic over $L_{t_1}$ are not dense in $\hat F$.
 6. $t_1$ is transcendental over $L$, and $t_2$ is transcendental over $L_{t_1}$.
-7. Relative to [Ax70, p. 417], the extension of $\partial_1$ to $F \cdot U^{sep}$ is not bounded.
+7. The extension of $\partial_1$ to $F \cdot U^{sep}$ is not bounded.
 
 A field of (O2) has the invariants of parts 2 to 6 too, but $\delta_1 < \infty$ there (Corollary 9.12.3, part 1), and part 7 needs $t_1 \in \operatorname{cl}(t_2)$, which fails on (O2). So the derivations and the $p$-degree do not tell a counterexample to (N1') from a field of (O2), apart from $\delta_1$ and part 7.
 
-Status: a remark of this project from the o1w research notes, checked by the referee report on them, after repairs of citations in parts 5 and 6 and of the comparison with (O2), which we apply. Part 7 is relative to [Ax70, p. 417]. Not in Lean. Section 9.93 shows that no field satisfies the hypothesis of this remark: part 2 gives full $p$-degree, which forces $\tau(F) = 2$ (Theorem 9.93.2). So the class of this remark is empty, and (N1') holds (Corollary 9.93.9, part 5).
+Status: a remark of this project from the o1w research notes, checked by the referee report on them, after repairs of citations in parts 5 and 6 and of the comparison with (O2), which we apply. Part 7 uses Proposition 9.17.17, which no longer needs [Ax70]. Not in Lean. Section 9.93 shows that no field satisfies the hypothesis of this remark: part 2 gives full $p$-degree, which forces $\tau(F) = 2$ (Theorem 9.93.2). So the class of this remark is empty, and (N1') holds (Corollary 9.93.9, part 5).
 
 This statement is not in Lean.
 
@@ -155,11 +155,11 @@ Proposition 9.19.3 changes the generator $t_2$ to an element $V$ of $A(U)$ on (O
 3. $F_V \subseteq \operatorname{cl}(V) = \operatorname{cl}(t_2)$ and $F_V \not\subseteq \operatorname{cl}(t_1)$.
 4. M($F_V$) fails, $V$ has algebraic type over $E$, and $F_V$ lies in cell 4 and in (O1) with the data $(x, t_1, V)$, with no swap.
 5. $L_V = L(V) = L \cdot A(U) = S_L$, and this field is the closure of $A(U)$. It equals $L$ if and only if $A(U) = N(U)$. Neither $F$ nor $F_V$ lies in (O1-K). The derivation $\partial_1$ of $F_V$ over $K_0(V)$ is continuous if and only if $\partial_1$ of $F$ over $U$ is continuous. So $F$ and $F_V$ lie in the same one of the classes (O1-W, disc) and (O1-W, cont).
-6. $A_{F_V}(K_0(V)) = A(U) = h(K_0(V)) = N_{F_V}(K_0(V))$. So side 2 of $F_V$ has $A = N$. Relative to [Ax70, p. 417], $t_1$ lies in the completion of $K^*_{K_0(V)}$.
+6. $A_{F_V}(K_0(V)) = A(U) = h(K_0(V)) = N_{F_V}(K_0(V))$. So side 2 of $F_V$ has $A = N$. Also $t_1$ lies in the completion of $K^*_{K_0(V)}$.
 
 So if FIN holds at $k(x, t_2)$ for each field of (O1) that is not bi-closed, then (N1') is equivalent to (N1'$_N$).
 
-Status: a result of this project from the o1w research notes, checked by the referee report on them, after a repair of part 5, which we apply: $L_V = S_L$, which is $L$ only when $A(U) = N(U)$, and the claim on (O1-K) is proved through Corollary 9.16.4, part 1. Part 6 is relative to [Ax70, p. 417] in its last claim. Not in Lean.
+Status: a result of this project from the o1w research notes, checked by the referee report on them, after a repair of part 5, which we apply: $L_V = S_L$, which is $L$ only when $A(U) = N(U)$, and the claim on (O1-K) is proved through Corollary 9.16.4, part 1. The last claim of part 6 uses Theorem 9.17.12, part 4, which no longer needs [Ax70]. Not in Lean.
 
 This statement is not in Lean.
 
@@ -179,7 +179,7 @@ FIN holds at $U$, so $F$ is not in (O1-K) by Corollary 9.16.4, part 1. By part 6
 
 For the continuity, by Lemma 9.11.11, part 1, for both data, it is enough to show $\hat F^p(x, V) = \hat F^p(x, t_2)$. The element $V$ is separable algebraic over $N(U)$ (Theorem 9.16.2, part 1), and $N(U)$ is separable over $U$, so $V$ is separable algebraic over $U$. So $V \in U(V^p)$, and $U(V^p) \subseteq \hat F^p(x, t_2)$, because $U = k(x, t_2)$ and $k = k^p \subseteq \hat F^p$. The element $t_2 \in h(K_0(V))$ is separable algebraic over $K_0(V)$, since a henselization is a separable algebraic extension. So $t_2 \in K_0(V)(t_2^p) \subseteq \hat F^p(x, V)$. So the two fields are equal, and $\partial_1$ is continuous for $F_V$ if and only if it is for $F$.
 
-(6) By Step 0 and part 1, $A_{F_V}(K_0(V)) = K_0(V)^{ac} \cap F_V^h = U^{ac} \cap F^h = A(U) = h(K_0(V))$, and $N_{F_V}(K_0(V)) = h(K_0(V))$ by definition. The data $(x, t_1, V)$ are data of T5-R by part 2, $F_V$ lies in (O1) by part 4, and $F_V \subseteq \operatorname{cl}(V)$. So Theorem 9.17.12, part 4, applies to these data, and it gives the last claim, relative to [Ax70, p. 417].
+(6) By Step 0 and part 1, $A_{F_V}(K_0(V)) = K_0(V)^{ac} \cap F_V^h = U^{ac} \cap F^h = A(U) = h(K_0(V))$, and $N_{F_V}(K_0(V)) = h(K_0(V))$ by definition. The data $(x, t_1, V)$ are data of T5-R by part 2, $F_V$ lies in (O1) by part 4, and $F_V \subseteq \operatorname{cl}(V)$. So Theorem 9.17.12, part 4, applies to these data, and it gives the last claim.
 
 For the last sentence, (N1') implies (N1'$_N$). Conversely, let $F$ lie in (O1-W, cont) with $F \not\subseteq \operatorname{cl}(t_1)$, and let FIN hold at $U$. By parts 3 to 6, $F_V$ lies in (O1-W, cont), $F_V \not\subseteq \operatorname{cl}(t_1)$, and $A = N$ on side 2 of $F_V$. So a counterexample to (N1') gives a counterexample to (N1'$_N$). $\square$
 
@@ -258,7 +258,7 @@ So with FIN at $U$ the outside input [KT18] sits in the same place as in Corolla
 
 ### What stays open
 
-1. (N1'), in the form of an exchange question: let $F$ be data of T5-R in cell 4 with $t_1 \in \operatorname{cl}(t_2) \setminus \operatorname{cl}(\emptyset)$ and $\partial_1$ continuous; is $t_2 \in \operatorname{cl}(t_1)$? Under FIN at $U$ one may assume $A(U) = N(U)$ (Theorem 9.55.5), and then, relative to [Ax70, p. 417], $t_1$ lies in the completion of $K^*$ (Theorem 9.17.12, part 4). Each tool of this handbook that detects bi-closedness goes through a derivation, the $p$-degree, a datum of Theorem 9.4.6 or (C). By Remark 9.55.2 the first two do not see the difference, and the last two are absent on (O) by definition. Section 9.93 answers this question: yes (Corollary 9.93.9, part 5).
+1. (N1'), in the form of an exchange question: let $F$ be data of T5-R in cell 4 with $t_1 \in \operatorname{cl}(t_2) \setminus \operatorname{cl}(\emptyset)$ and $\partial_1$ continuous; is $t_2 \in \operatorname{cl}(t_1)$? Under FIN at $U$ one may assume $A(U) = N(U)$ (Theorem 9.55.5), and then $t_1$ lies in the completion of $K^*$ (Theorem 9.17.12, part 4). Each tool of this handbook that detects bi-closedness goes through a derivation, the $p$-degree, a datum of Theorem 9.4.6 or (C). By Remark 9.55.2 the first two do not see the difference, and the last two are absent on (O) by definition. Section 9.93 answers this question: yes (Corollary 9.93.9, part 5).
 2. Whether (O1-W, disc) is empty (Question 9.13.13, part 2), in the form of Proposition 9.55.7, part 4: does each field of (O1) in which $A(U)$ is dense have $t_1$ Krasner approximable over $L$? No candidate field is known. Section 9.101 shows that on (O1-W) no generator of $F$ over $k(x, t_2)$ is Krasner approximable over any field between $k(x, t_2)$ and $L$ (Theorem 9.101.13), and it reduces M on (O1-W, disc) to (N1) and M on a class R_bi of bi-closed fields (Corollary 9.101.27).
 3. An elementary proof of (LOC), with or without the hypothesis that $t$ lies in the closure of $L'^{ac}$.
 4. FIN at $k(x, t_2)$ on the fields of (O1) that are not bi-closed. The fields of (O1-W, cont) are bi-closed (Corollary 9.93.10, part 1), so this concerns only (O1-K) and (O1-W, disc). Relative to [KT18, Lemma 2.4], FIN at $k(x, t_2)$ fails on all of (O1-W, disc) (Corollary 9.101.7, part 2), so the hypothesis of Corollary 9.55.6 is equivalent to (N1) (Section 9.101, Part B).
@@ -284,14 +284,14 @@ So with FIN at $U$ the outside input [KT18] sits in the same place as in Corolla
 
 ### The next step
 
-By Corollary 9.55.6 and Theorem 9.55.5, under FIN on the fields of (O1) that are not bi-closed, and relative to [KT18, Lemma 2.4], (N1) is the statement (N1'$_N$) about fields with $A(U) = N(U)$. On these fields Theorem 9.17.12, part 4, describes $t_1$ as an element of the completion of $K^*$, relative to [Ax70, p. 417]. The next step is to test (N1'$_N$) against this description: to decide whether an element of the completion of $K^*$ with $\partial_1$ continuous can have $t_2 \notin \operatorname{cl}(t_1)$. Section 9.93 proves (N1') directly (Corollary 9.93.9, part 5). So this step is no longer needed for (N1').
+By Corollary 9.55.6 and Theorem 9.55.5, under FIN on the fields of (O1) that are not bi-closed, and relative to [KT18, Lemma 2.4], (N1) is the statement (N1'$_N$) about fields with $A(U) = N(U)$. On these fields Theorem 9.17.12, part 4, describes $t_1$ as an element of the completion of $K^*$. The next step is to test (N1'$_N$) against this description: to decide whether an element of the completion of $K^*$ with $\partial_1$ continuous can have $t_2 \notin \operatorname{cl}(t_1)$. Section 9.93 proves (N1') directly (Corollary 9.93.9, part 5). So this step is no longer needed for (N1').
 
 ### Status
 
 - Example 9.55.1, Propositions 9.55.3 and 9.55.7, Theorem 9.55.5 and Corollary 9.55.6 are results of this project from the o1w research notes, checked by the referee report on them. Remarks 9.55.2, 9.55.4 and 9.55.8 are remarks from the same notes, checked by the same report.
 - The section applies every repair of the report: the corrected Proposition 9.25.38 and Question 9.25.41 (Part A), the citations in Remark 9.55.2, the converse in Proposition 9.55.3, part 5, the form $L_V = S_L$ in Theorem 9.55.5, part 5, the citations and the split of the outside input in Proposition 9.55.7, and the labels in Remark 9.55.8.
 - The correction of Proposition 9.25.38 and Question 9.25.41 comes from the notes and the report. The report found the second defect of Proposition 9.25.38, the sentence on both derivations.
-- Corollary 9.55.6, parts 2 and 3, Proposition 9.55.7, part 2, the equality in part 3 and the converse in part 4, and (LOC) are relative to [KT18, Lemma 2.4]. Remark 9.55.2, part 7, and Theorem 9.55.5, part 6, are relative to [Ax70, p. 417].
+- Corollary 9.55.6, parts 2 and 3, Proposition 9.55.7, part 2, the equality in part 3 and the converse in part 4, and (LOC) are relative to [KT18, Lemma 2.4]. Remark 9.55.2, part 7, and Theorem 9.55.5, part 6, no longer need [Ax70]: they use Proposition 9.17.17 and Theorem 9.17.12, part 4, which now have proofs without [Ax70].
 - Left out: the open exchange question of the notes, which appears here only as item 1 of What stays open; a heuristic series for a counterexample to (N1'); a summary of what Corollary 9.15.18 and Corollary 9.16.4 give on (O1-W, disc), which is already in Section 9.15 and 9.16; a status list for the discontinuous part; the restatements of the plan of the project; and an unproved bound on the degrees of the approximants of $t_1$.
 - No statement of this section is in Lean.
 - No outside expert has read this section.
@@ -300,7 +300,7 @@ By Corollary 9.55.6 and Theorem 9.55.5, under FIN on the fields of (O1) that are
 
 The section has two ideas. The first is that the closure of $U$ and the closure of $U^{ac}$ are very different fields, and that a bounded derivation sees only the first, through the separable algebraic elements over it. The second is that bi-closedness is an exchange property of the operator $u \mapsto \operatorname{cl}(u)$, and that under FIN the change of generator of Section 9.19 works on the part of (O1) where exchange may fail.
 
-- [Ax70] J. Ax, Zeros of polynomials over local fields: the Galois action, J. Algebra 15 (1970), 417-428. Used: the Theorem on p. 417, through Proposition 9.17.17 in Remark 9.55.2, part 7, and through Theorem 9.17.12, part 4, in Theorem 9.55.5, part 6.
+- [Ax70] J. Ax, Zeros of polynomials over local fields: the Galois action, J. Algebra 15 (1970), 417-428. Not used. Earlier versions used the Theorem on p. 417 through Proposition 9.17.17 in Remark 9.55.2, part 7, and through Theorem 9.17.12, part 4, in Theorem 9.55.5, part 6. Section 9.17 now proves both results without it.
 - [KT18] K. S. Kedlaya and M. Temkin, Endomorphisms of power series fields and residue fields of Fargues-Fontaine curves, Proc. Amer. Math. Soc. 146 (2018), 489-495, arXiv 1506.00742. Used: Lemma 2.4, through Theorem 9.15.17, parts 3 and 5, and Corollary 9.15.18, in Corollary 9.55.6, Proposition 9.55.7 and Remark 9.55.8.
 - [Lan02] S. Lang, Algebra, revised third edition, Springer (2002). Used: Chapter V, Section 6, for the separability criterion $B(w) = B(w^p)$ and for purely inseparable extensions of degree $p$.
 - [Te] M. Temkin, Topological transcendence degree, arXiv 1610.09162. Used: only as context, in Remark 9.55.4. No result of [Te] is used in a proof.

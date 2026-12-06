@@ -279,11 +279,11 @@ With $D$ in place of $D'$ we put $\delta^{ac}_2 = \operatorname{dist}(Y, K_0(z)^
 1. The sequence $(d_l)$ is nondecreasing, and $\lim_ld_l = \sup_ld_l = \delta^*_1 \le \delta^{ac}_1 < \infty$.
 2. Let $q = p^l$. If $z^q$ has algebraic type over $B$, then $d_l < \delta^{ac}_1$. If $z^q$ has transcendental type over $B$, then $d_l = \delta^{ac}_1$.
 3. If $l$ is a transcendental level, then so is every $l' \ge l$. So the transcendental levels are either none or a final segment of $\mathbb{N}$.
-4. Each of the following implies $A(B) = h(B)$, without [Ax70]: some level is transcendental; $\delta^*_1 = \delta^{ac}_1$. Conversely, $A(B) = h(B)$ implies $\delta^*_1 = \delta^{ac}_1$; this converse rests on [Ax70], through Theorem 9.17.12, part 3.
+4. Each of the following implies $A(B) = h(B)$: some level is transcendental; $\delta^*_1 = \delta^{ac}_1$. Conversely, $A(B) = h(B)$ implies $\delta^*_1 = \delta^{ac}_1$, by Theorem 9.17.12, part 3.
 5. $\delta^*_1 = \sup_{c \in K^*_B}\operatorname{dist}(z - c, B)$.
 6. Let $c \in B^{ac}$. Then $\operatorname{dist}(z - c, B) \le \delta^{ac}_1$, with equality if and only if $z - c$ has transcendental type over $B$. If some $c \in K^*_B$ has $z - c$ of transcendental type over $B$, then $A(B) = h(B)$, without [Ax70]. If also $z$ has algebraic type over $B$, then this $c$ does not lie in $F^h$.
 
-Status: a result of this project from the round 29 research notes, checked by the referee report on them. Only the converse in part 4 uses [Ax70], through Theorem 9.17.12, part 3. The proof in this section has not had an outside reading.
+Status: a result of this project from the round 29 research notes, checked by the referee report on them. The converse in part 4 uses Theorem 9.17.12, part 3. It was relative to [Ax70] through that part, and it no longer needs [Ax70], since that part now has a proof without [Ax70]. The proof in this section has not had an outside reading.
 
 This statement is not in Lean.
 
@@ -293,7 +293,7 @@ This statement is not in Lean.
 
 (3) Let $l' \ge l$. By parts 1 and 2, $\delta^{ac}_1 = d_l \le d_{l'} \le \delta^{ac}_1$, so $d_{l'} = \delta^{ac}_1$. By part 2 the type of $z^{p^{l'}}$ over $B$ is not algebraic. It is not dense either, since its distance $p^{l'}\delta^{ac}_1$ is finite. The extension $B(z^{p^{l'}})/B$ is immediate, so $z^{p^{l'}}$ has a type over $B$, and this type is transcendental.
 
-(4) If some level is transcendental, then parts 1 and 3 give $\delta^*_1 = \lim_ld_l = \delta^{ac}_1$. If $\delta^*_1 = \delta^{ac}_1$, then Theorem 9.16.18, part 4, for $D'$ gives $A(B) = h(B)$. This is the elementary direction, which does not use [Ax70] (Remark 9.17.11). The converse is the direction from $A(U) = N(U)$ to $\delta^* = \delta^{ac}$ of Theorem 9.17.12, part 3, for $D'$, and it is relative to [Ax70].
+(4) If some level is transcendental, then parts 1 and 3 give $\delta^*_1 = \lim_ld_l = \delta^{ac}_1$. If $\delta^*_1 = \delta^{ac}_1$, then Theorem 9.16.18, part 4, for $D'$ gives $A(B) = h(B)$. This is the elementary direction (Remark 9.17.11). The converse is the direction from $A(U) = N(U)$ to $\delta^* = \delta^{ac}$ of Theorem 9.17.12, part 3, for $D'$.
 
 (5) Let $c \in K^*_B$ and $b \in B$. Then $c + b \in K^*_B$, so $\nu(z - c - b) \le \delta^*_1$ and $\operatorname{dist}(z - c, B) \le \delta^*_1$. Conversely, $0 \in B$ gives $\operatorname{dist}(z - c, B) \ge \nu(z - c)$, and the supremum of $\nu(z - c)$ over $c \in K^*_B$ is $\delta^*_1$.
 
@@ -363,7 +363,7 @@ For the example after the statement: let $z^{p^l}$ have transcendental type over
    - every $b \in B^{ac}$ with $\nu(z^q - b) \ge \operatorname{dist}(z^q, B)$ lies outside $F^h$, and so does $b^{1/q}$, for every $q = p^l$;
    - if $c \in K^*_B$ and $z - c$ has transcendental type over $B$, then $c \notin F^h$.
 
-Status: a result of this project from the round 29 research notes, checked by the referee report on them, after a repair, which we apply: part 3 proves that $(d_l)$ converges to $\delta^{ac}_1$ from below without attaining it, not that it increases strictly. The statement is relative to [Ax70] in part 3, first claim, only. The proof in this section has not had an outside reading.
+Status: a result of this project from the round 29 research notes, checked by the referee report on them, after a repair, which we apply: part 3 proves that $(d_l)$ converges to $\delta^{ac}_1$ from below without attaining it, not that it increases strictly. Part 3, first claim, uses the converse in Proposition 9.39.12, part 4, which no longer needs [Ax70], so the corollary does not use [Ax70]. The proof in this section has not had an outside reading.
 
 This statement is not in Lean.
 
@@ -371,7 +371,7 @@ This statement is not in Lean.
 
 (2) Suppose that $z^{p^l}$ has transcendental type over $B$. Then Lemma 9.27.23 gives M($F_l$) (for $l = 0$, $F_0 = F^\sharp$), against part 1. The element $z^{p^l}$ is not dense over $B$, since $d_l \le \delta^{ac}_1 < \infty$, and $B(z^{p^l})/B$ is immediate. So the type of $z^{p^l}$ over $B$ is algebraic, and Proposition 9.39.12, part 2, gives $d_l < \delta^{ac}_1$. The other order is the same. This part does not use [Ax70].
 
-(3) First claim. (G2) gives $A(B) = h(B)$. The converse in Proposition 9.39.12, part 4, which rests on [Ax70], gives $\delta^*_1 = \delta^{ac}_1$. Part 1 of that proposition gives that $(d_l)$ is nondecreasing with the limit $\delta^*_1 = \delta^{ac}_1$, and part 2 above gives $d_l < \delta^{ac}_1$ for every $l$. The other side is the same.
+(3) First claim. (G2) gives $A(B) = h(B)$. The converse in Proposition 9.39.12, part 4, gives $\delta^*_1 = \delta^{ac}_1$. Part 1 of that proposition gives that $(d_l)$ is nondecreasing with the limit $\delta^*_1 = \delta^{ac}_1$, and part 2 above gives $d_l < \delta^{ac}_1$ for every $l$. The other side is the same.
 
 Second claim. Let $b \in B^{ac}$ with $\nu(z^q - b) \ge \operatorname{dist}(z^q, B)$, and suppose $b \in F^h$. Then $b \in A(B) = h(B)$. Since $h(B)$ lies in the completion of $B$, $\operatorname{dist}(z^q, h(B)) = \operatorname{dist}(z^q, B)$, so $b$ attains the supremum of $\nu(z^q - h(B))$. But $h(B)(z^q) \subseteq F^h$ is immediate over $h(B)$, and $z^q \notin h(B)$, so by Lemma 9.2.2, part 1, this set has no largest element. This is a contradiction. If $b^{1/q}$ lay in $F^h$, then $b^{1/q} \in A(B) = h(B)$, so $b \in h(B) \subseteq F^h$, which was just excluded. This claim does not use [Ax70].
 
@@ -569,7 +569,7 @@ The base side and the field side now separate cleanly. On the field side, outsid
 
 - Lemmas 9.39.1 and 9.39.2, Proposition 9.39.3, Theorem 9.39.4, Lemma 9.39.5, Theorem 9.39.6, Proposition 9.39.7, Corollary 9.39.8, Remarks 9.39.9 and 9.39.10, Lemma 9.39.11, Proposition 9.39.12, Example 9.39.13, Lemma 9.39.14, Theorem 9.39.15, Corollary 9.39.16, Theorem 9.39.17, Proposition 9.39.18, Lemmas 9.39.19 and 9.39.20 and Theorem 9.39.21 are results of this project from the round 29 research notes, checked by the referee report on them. We apply all of its repairs: the transfer lemma at $\Lambda = \infty$, the wording of Remark 9.39.9, the convergence wording and the [Ax70] marking in Corollary 9.39.16, the superfluous hypothesis in Proposition 9.39.18, and the normalization and the positive exponent in Theorem 9.39.21.
 - Example 9.39.22 is new in this section. It applies Theorem 9.39.21 and has not been checked by a referee.
-- Only Proposition 9.39.12, part 4 (the converse), and Corollary 9.39.16, part 3 (first claim), use [Ax70], through Theorem 9.17.12, part 3.
+- No statement of this section uses [Ax70]. Proposition 9.39.12, part 4 (the converse), and Corollary 9.39.16, part 3 (first claim), were relative to [Ax70] through Theorem 9.17.12, part 3, which now has a proof without [Ax70].
 - The notes include a script that checks the identity $X^p - X = \prod_{i \in \mathbb{F}_p}(X - i)$ for small $p$, and the referee report a script that checks the case list for (C) on random cases. Both facts are proved in the text, and no proof rests on a script.
 - The notes contain heuristic and open remarks on the exceptional case (iii'), on a summary of the members of regime (A) where condition (b) fails, and on separable centers. This section does not state them as results. Section 9.41 settles the case (iii') (Theorem 9.41.16).
 - None of the statements of this section is in Lean.
@@ -579,7 +579,7 @@ The base side and the field side now separate cleanly. On the field side, outsid
 
 The section shows that Part G of Section 9.33 never needed $p = 2$. Two places used it: the identity $Y_1 + z_1 = t_2$ in the perturbation step, and the factorization of $\varphi(z) - \varphi(a)$ in the transfer to $t_1$. A change of sign and the factorization of $X^p - X$ over $\mathbb{F}_p$ remove both. The rest of the argument uses only that the exponents of $Y$ stay below $0$ and that $K_0(Y, z)$ is immediate. So outside regime (A) the flat field of every generalized Hahn datum lies in cell 3 and has M, in every characteristic. For the class (O2) itself this is not new, since $\tau = 2$ there and Section 9.37 had already treated that case. The Frobenius levels of Part C put the remaining question on side 1 of (G2) next to the inseparable descent (MS1) of Section 9.27. The support argument of Part D is a version of the accumulation point method of Sections 9.21 and 9.33 for exponents with an irrational limit. A referee of the project checked the notes and asked for the repairs that are in this text.
 
-- [Ax70] J. Ax, Zeros of polynomials over local fields: the Galois action, J. Algebra 15 (1970), 417-428. Used: through Theorem 9.17.12, part 3, only in the converse of Proposition 9.39.12, part 4, and in Corollary 9.39.16, part 3, first claim.
+- [Ax70] J. Ax, Zeros of polynomials over local fields: the Galois action, J. Algebra 15 (1970), 417-428. Not used. Earlier versions used it through Theorem 9.17.12, part 3, in the converse of Proposition 9.39.12, part 4, and in Corollary 9.39.16, part 3, first claim. That theorem now has a proof without it.
 - [EP] A. J. Engler and A. Prestel, Valued Fields, Springer, 2005. Used: the conjugacy of extensions of a valuation to an algebraic closure, in Step 4 of Theorem 9.39.4; the henselization of an algebraic extension is its compositum with the henselization of the base, and henselizations are separable algebraic, in Lemma 9.39.14.
 - [Kap42] I. Kaplansky, Maximal fields with valuations, Duke Math. J. 9 (1942), 303-321. Used: the facts (K3) and (K4) on pseudo Cauchy sequences, in Theorem 9.39.4 and Proposition 9.39.7; the algebraic closedness of $\mathbb{M}_+$ and of the fields $k'((u^{\mathbb{Q}\Gamma}))$, in Theorem 9.39.4.
 - [Kuh-book] F.-V. Kuhlmann, Valuation Theory, book in preparation. Used: a henselian field of rank one is separably algebraically closed in its completion, in Theorem 9.39.17.
