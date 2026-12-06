@@ -4,6 +4,14 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Chapter 14 (The assembly of the open problem): Section 14.33 (The three cases of the move in the classes of K3), on part 1 of Question 14.26.18. The $p$-rank $\dim_{\mathbb{F}_p}\Gamma/p\Gamma$ in the three parts of K3 (Lemma 14.33.1). The ramified case (R) is equivalent to $\nu(c - g^p) \notin p\Gamma$ for some $g \in E(t)$, and it does not occur for $p$-divisible $\Gamma$ (Proposition 14.33.2) or along any chain of moves from such a pair (Corollary 14.33.3). In the case (R) a ramified base change gives a dependent step of degree $p$ with the full group (Proposition 14.33.4). The deformed move of the case (N) is a dependent Artin-Schreier defect extension of $h(F)$ and gives a pair of the same part with a closer step (Proposition 14.33.5), the case (N) does not occur if $h(F)$ has no dependent Artin-Schreier defect extension (Corollary 14.33.6), and the chain of deformed moves keeps all invariants of the class (Proposition 14.33.7). Remark 14.33.11 states the open list.
+
+### Changed
+
+- Volume 9, Chapter 14 (The assembly of the open problem): the status of Question 14.26.18, the introduction of the chapter, and the ledger rows K3.$x^{\mathrm{w}}$ and $\mathrm{D}^\natural$ now point to Section 14.33.
+
 ## [0.14.34] - 2026-12-06
 
 ### Added
