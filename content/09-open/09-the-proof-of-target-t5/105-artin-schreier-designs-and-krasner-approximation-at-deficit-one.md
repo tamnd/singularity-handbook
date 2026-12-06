@@ -1034,9 +1034,9 @@ This statement is not in Lean.
 
 1. M on R_bi. By Corollary 9.105.53, part 1, this is now the whole of CP3'. It contains Question 9.101.10, whether some field of (O1-bi, disc) has $\delta = 2$, and the question whether R_bi is empty. Question 9.101.26 (KR-MOVE) on R_bi would give it.
 2. Whether (O2) is empty. With M on R_bi, this gives M on each field of (O) (Corollary 9.105.53, part 2).
-3. Whether an Artin-Schreier design of uniform depth exists over some $L$. By Theorem 9.105.42 it would have $\delta = 2$. We do not know whether such a design lies in (O).
+3. Whether an Artin-Schreier design of uniform depth exists over some $L$. By Theorem 9.105.42 it would have $\delta = 2$. We do not know whether such a design lies in (O). Corollary 9.107.39 shows that no such design exists.
 4. Whether $F_\pi$ lies in (O). A positive answer would answer Question 9.101.10 with yes, through the row "swapped (O1-K)" of Example 9.101.31.
-5. The field $F_\pi$ at $p = 2$ with $q_n = 2$ when (H$_\theta$) fails for infinitely many $n$, or when $V_n = R_{n-1}$ for infinitely many $n$, and $F_\pi$ at $p = 2$ for other choices of $q_n$.
+5. The field $F_\pi$ at $p = 2$ with $q_n = 2$ when (H$_\theta$) fails for infinitely many $n$, or when $V_n = R_{n-1}$ for infinitely many $n$, and $F_\pi$ at $p = 2$ for other choices of $q_n$. Theorem 9.107.54 and Corollary 9.107.56 show that $t_1$ is Krasner approximable over $L$ for every $p$ and every admissible choice.
 6. A budget that stays finite at $\delta = 2$ (Remark 9.105.54).
 7. The Lean form of this section.
 
