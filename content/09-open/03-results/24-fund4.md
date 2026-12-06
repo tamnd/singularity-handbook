@@ -282,7 +282,7 @@ Node: SG000000C5 · Lean: none yet
 
 (3) A toric resolution by star subdivisions [Ful93] (Cox, Little and Schenck, Theorem 11.1.9) gives a regular projective $W \to V_0 \to V_1$. $\square$
 
-Part (3) shows that the construction is not a counterexample to $\mathrm{Fund}_4$. It is a counterexample to the method. The next result gives the weakest form of Claim A that Step 6 of the proof needs, and part (2) shows that this form fails too, with the choice $J = \mathcal{O}$ in Step 2. For the other choices in Step 2 part (2) is open.
+Part (3) shows that the construction is not a counterexample to $\mathrm{Fund}_4$. It is a counterexample to the method. The next result gives the weakest form of Claim A that Step 6 of the proof needs, and part (2) shows that this form fails too, with the choice $J = \mathcal{O}$ in Step 2. For the other choices in Step 2 part (2) is open. Part (1) gives a component of the fundamental locus over the generic point of a curve through a singular point of $V_1$. Volume 10, Remark 8.11.8, explains why this is a caution for the residual statement $\mathrm{RelRes}_{4, \mathrm{closed}}$ of Volume 10, Section 8.7. It does not give a counterexample to that statement.
 
 **Proposition 3.24.21.** In the proof of Theorem 3.24.13, replace Claim A by the condition
 
