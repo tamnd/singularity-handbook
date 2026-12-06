@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.14.52] - 2026-12-07
+
 ### Added
 
 - Volume 9, Chapter 9 (The proof of Target T5): Section 9.110 (Weak Artin-Schreier designs and the seed problem), on issue #724. At $p = 2$ a design whose depths over $L$ increase strictly to $\infty$ gives, after new coefficients, a weak design with $\delta(F) = 2$ (Theorems 9.110.2 and 9.110.4), with the numbers of Proposition 9.107.65 for constant gaps (Corollary 9.110.3). The natural candidate has any prescribed depths but is in general ramified (Propositions 9.110.9 and 9.110.11), which shows that the immediacy hypothesis of Theorem 9.107.60 is needed (Corollary 9.110.13). Roots inside $H$ give immediate towers (Lemma 9.110.16), a criterion decides which elements of $H$ have them (Lemma 9.110.18), and for $\Gamma = \mathbb{Z} + \mathbb{Z}\sqrt2$ one seed gives a weak design (Theorem 9.110.22). The seed problem is open (Question 9.110.28).
