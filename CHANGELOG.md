@@ -15,6 +15,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ### Changed
 
+- The introductions of Volume 10 and of Chapter 6 name Sections 6.1 to 6.5.
 - Volume 10, Chapter 4 (Layer I): Example 4.4.12 now records a pair of $\mathrm{Z}(2, 2)$ from the plan of target G6, a claim not checked here, which seems to be the first known valuation in part 3 of Volume 9, Proposition 13.11.5. It lies in the class $\mathcal{D}_3$, so it is not a new case of local uniformization.
 - The introductions of Volume 10 and of Chapter 10 name Sections 10.1 to 10.5.
 - Volume 9, Chapter 12 (The patching statement): the status of Problem 12.32.47, part 6, and of Problem 12.34.17, parts 2 and 3, points to Example 12.40.16 and Theorems 12.40.11 and 12.40.20, and the chapter introduction names Section 12.40.
