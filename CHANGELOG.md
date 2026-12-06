@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.14.39] - 2026-12-06
+
 ### Added
 
 - Volume 10 (Resolution in every dimension), Chapter 7 (The ground field): Sections 7.1 (The statement and its variants), 7.2 (The Galois half), 7.3 (The inseparable half) and 7.4 (The gap and open problems), on issue #1313. Section 7.1 states $\mathrm{GF}_m(p)$ and its variants with their Lean names and splits the step into an inseparable descent and a Galois descent. Section 7.2 shows that the split part of the Galois step is an instance of the henselian descent HD. Section 7.3 proves, with the theorem of Kimura-Niitsuma, that descent at one uniformizing model holds if and only if the saturated derivation of the step does not vanish at the center. Section 7.4 states SL1 to SL4 and proves that they close the gap in dimension 4, given $\mathrm{LU}^{\mathrm{ac}}(p, 4)$.
