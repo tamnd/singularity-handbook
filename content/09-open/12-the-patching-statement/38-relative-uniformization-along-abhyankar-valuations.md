@@ -441,7 +441,7 @@ The basis $T$ also fails condition a) of [KK05, Theorem 3.4], because $vF$ is no
 3. Prove the patching step: a relative form of Theorem 12.19.11 for inputs of $\mathrm{RelPrinc}_{4, \rm closed}(k)$. This needs a form of $\mathrm{LU}^{\rm rel}$ that is uniform on an open neighbourhood of $v$ in the Zariski-Riemann space, not the pointwise form of Definition 12.38.1 (Remark 12.38.3).
 4. Prove a form of Theorem 12.38.16 that keeps the good locus of $Y$ unchanged (Remark 12.38.21).
 
-Status: open. Parts 1 to 3 together would give $\mathrm{RelPrinc}_{4, \rm closed}(k)$, hence $\mathrm{T8}(k)$ by Corollary 12.36.18. Part 4 is a convenience for part 3 and may not be needed.
+Status: open. Parts 1 to 3 together would give $\mathrm{RelPrinc}_{4, \rm closed}(k)$, hence $\mathrm{T8}(k)$ by Corollary 12.36.18. Part 4 is a convenience for part 3 and may not be needed. Section 14.42 proves the case of part 2 in which $v$ has rank one and the quadratic sequence of $A$ along $v$ reaches $\mathcal{O}_v$, in particular each discrete $v$ (Corollary 14.42.6), and shows that under (C) part 2 for $v$ is punctual local uniformization at $A$ (Theorem 14.42.4).
 
 ### Exercises
 
