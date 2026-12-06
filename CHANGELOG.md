@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Changed
+
+- Volume 9, Section 12.36: wording after the fix of issue #1395, from a referee check. Theorem 12.36.14 is now titled "a finite bad image after a change of choice", Example 12.36.22 speaks of a bad image that is a finite set of closed points of $\ell^\circ$, the paragraph before Lemma 12.36.11 describes the curve step at the curves of $h_1(\mathrm{Sing}\, Y) \cap A$ and cites Remark 12.32.46, part 2, and correction (13) records this. No statement changes. On issue #736.
+
 ## [0.14.46] - 2026-12-07
 
 ### Added
