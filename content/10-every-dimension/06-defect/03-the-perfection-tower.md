@@ -64,7 +64,7 @@ Lean: parts (a) and (b) of target G6.1 are the statements `Singularity.General.G
 
 (4) The sequence $(\lambda_i)$ is nondecreasing, so $\lambda_j = \infty$ gives $\lambda_i = \infty$ for $i \ge j$. The field $K_\infty$ is algebraic over $E^h$, so it is henselian (Volume 9, Theorem 4.2.11, part 4). By Lemma 6.3.1, part 3, $K_\infty = \bigcup_j(E^h)^{1/p^j}$, which is perfect. Let $(c_n)$ be a pCs of degree $p$ in $K_\infty$, and let $\eta$ be a limit with $\eta^p \in K_\infty$. Then $\eta \in K_\infty$, but $(c_n)$ has no limit in $K_\infty$. So $(c_n)$ is independent. $\square$
 
-The proof of part 1 shows a little more: at a level of letter $\mathrm{D}$, each limit $\eta$ with $\eta^p \in K_j$ lies in $K_{j+1}$, so the step $(E_{j+1}, t)$ has a distance above $\nu(t - \eta)$. Theorem 6.3.2 says nothing on a level of letter $\mathrm{H}$. Whether a level of letter $\mathrm{H}$ can follow a level of letter $\mathrm{D}$ is Gap 4 of the plan of target G6, and it is open. Proposition 6.7.11 treats the related case of a word $\mathrm{D}\,\mathrm{D}\,\mathrm{D}\cdots$ with the letter $\mathrm{H}$ at the top of the tower.
+The proof of part 1 shows a little more: at a level of letter $\mathrm{D}$, each limit $\eta$ with $\eta^p \in K_j$ lies in $K_{j+1}$, so the step $(E_{j+1}, t)$ has a distance above $\nu(t - \eta)$. Theorem 6.3.2 says nothing on a level of letter $\mathrm{H}$. Lemma 6.8.1 and Corollary 6.8.2 fill part of this gap: after $\mathrm{H}$ comes $\mathrm{H}$, $\mathrm{D}$ or $\mathrm{I}$, and Theorem 6.8.7 gives steps whose words begin with $\mathrm{H}^{J-1}\mathrm{D}$. Whether a level of letter $\mathrm{H}$ can follow a level of letter $\mathrm{D}$ is Gap 4 of the plan of target G6, and it is open (Problem 6.8.16). Proposition 6.7.11 treats the related case of a word $\mathrm{D}\,\mathrm{D}\,\mathrm{D}\cdots$ with the letter $\mathrm{H}$ at the top of the tower.
 
 ### Consequences
 
@@ -144,7 +144,7 @@ In Example 6.3.6 the base $K$ has transcendence degree $0$ over $k$, so it is no
 ### What this section does not prove
 
 - It does not decide which steps have a perfection word that reaches $\mathrm{I}$, $\mathrm{X}$ or $\mathrm{C}$. Part (c) of target G6.1 said that each step has this property. This was Gap 1 of the plan, and it is false (Example 6.5.3). The first repair, G6.1(c'), by a separable limit of the pCs, is also false, and the statement G6.1(c''), which lets the base $E$ change, is open (Remark 6.4.5 and Definition 6.7.4). Section 6.6 gives a pair of the cell $(2, 2)$ whose natural bases give the letter $\mathrm{D}$, and Section 6.7 proves the parts of the dichotomy at the perfect hull that this handbook can check.
-- It does not treat the letter $\mathrm{H}$. Whether $\mathrm{H}$ can follow $\mathrm{D}$ is Gap 4 of the plan, and it is open.
+- It does not treat the letter $\mathrm{H}$. Section 6.8 treats the letters after $\mathrm{H}$ (Corollary 6.8.2). Whether $\mathrm{H}$ can follow $\mathrm{D}$ is Gap 4 of the plan, and it is open (Problem 6.8.16).
 - It proves no case of local uniformization. Section 6.4 relates the levels to local uniformization through the Frobenius map.
 
 ### Status
