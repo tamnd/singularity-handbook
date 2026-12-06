@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Chapter 11 (The proof of Target T7): Section 11.57 (The transcendental type over the henselization), on Problem 11.55.10. With no claim, each nonzero polynomial with coefficients in an algebraic extension of $k(x)$, for example the henselization $K_0^h$, has a constant value along a bounded arc of Section 11.42 from some index on, because no algebraic element is a limit of the arc (Lemma 11.57.1, Proposition 11.57.2, Theorem 11.57.3). So Lemma 11.42.11 holds with no claim (Corollary 11.57.4), and the Status lines of the results of Sections 11.42 to 11.53 whose only claim was this lemma now say that they use no claim. The results on the field of Example 11.29.13 keep the claim Corollary 6.10.17. Bounded pseudo Cauchy sequences in $K_0^h$ (Lemma 11.57.5, Corollary 11.57.6), elements algebraic over $K_0^h$ at large distance (Lemma 11.57.7), another proof that $K_0^h$ is algebraically maximal (Theorem 11.57.8), a long transient on the Pell arc and an unbounded algebraic arc (Examples 11.57.9 and 11.57.10), and Problem 11.57.11 on uniform bounds, whose part 1 on the index has a positive answer with no explicit value and whose part 2 on the number of pairs is open. A referee check corrected the first version, which called part 1 open. The section of solutions becomes Section 11.58.
+
 ## [0.14.38] - 2026-12-06
 
 ### Added
