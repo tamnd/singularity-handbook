@@ -168,7 +168,7 @@ The scheme $S^*$ is not semilocal: it is a regular integral Noetherian scheme of
 
 If $\alpha(B^{\rm bad})$ is not finite, the same method still gives a regular model of $A_a$, but its non-isomorphism locus is controlled only inside $\alpha^{-1}(\alpha(B^{\rm bad}))$.
 
-**Theorem 12.36.9 (any bad image).** Fix a choice in Step 2, assume $\mathrm{RelPrinc}_{4, \rm closed}(k)$, and put $F_0 = \alpha(B^{\rm bad})$. Then there are a regular, integral, quasi-projective variety $Y'$ and a projective birational morphism $f \colon Y' \to A_a$ that is an isomorphism over $A_a \setminus \alpha^{-1}(F_0)$. If moreover $\overline{\alpha^{-1}(F_0)} \cap Q_a = \emptyset$, with the closure in $V_2$, for example if $F_0$ is closed in $V_1$, then (RB$_A^{\rm w}$) holds, and K2 holds for the triple.
+**Theorem 12.36.9 (any bad image).** Fix a choice in Step 2, assume $\mathrm{RelPrinc}_{4, \rm closed}(k)$, and put $F_0 = \alpha(B^{\rm bad})$. Then there are a regular, integral, quasi-projective variety $Y'$ and a projective birational morphism $f \colon Y' \to A_a$ that is an isomorphism over $A_a \setminus \alpha^{-1}(F_0)$. If also $\overline{\alpha^{-1}(F_0)} \cap Q_a = \emptyset$, with the closure in $V_2$, for example if $F_0$ is closed in $V_1$, then (RB$_A^{\rm w}$) holds, and K2 holds for the triple.
 
 Lean: none.
 

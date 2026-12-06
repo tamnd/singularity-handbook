@@ -13,6 +13,11 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 ### Changed
 
 - Volume 9, Chapter 14: the text after Proposition 14.33.7 and Remark 14.33.11 point to Section 14.35. The status of Question 14.26.18, the ledger rows K3.$x^{\mathrm{w}}$ and $\mathrm{D}^\natural$, and the chapter introduction record Section 14.35. Question 14.26.18 stays open.
+- Volume 9, Chapter 14 (The assembly of the open problem): Proposition 14.12.5 is now the full converse of Proposition 14.10.10, part 2, at each uniformizing model over $k'$, item G7-2 (#1277). It is a four way equivalence: the ring of constants $R_0$ is regular, $R'$ is free over $R_0$ with a basis $1, x, \dots, x^{p-1}$, the foliation ideal is principal, and a scaled vector field is defined and nonsingular at the center. The implication from the regularity of $R_0$ uses the theorem of Kimura and Niitsuma [KN82] on Kunz's conjecture, and the hypothesis "$p \le 3$ or $\kappa(\mathfrak{q}') \ne \kappa(\mathfrak{q})$" is gone. The old elementary proof for these two cases is now a remark. Theorem 14.12.13, part 3, now states the equivalence at each model, and the paragraph on (Sing) says that (Sing) is equivalent to the existence of a uniformizing model over $k'$ with a regular ring of constants, and that the converse for an instance is still open. Exercise 4, the list of what Section 14.12 does not prove, the Status list, the notes, the introductions of Section 14.12 and Chapter 14, and Section 14.10 (the introduction, the Status of Proposition 14.10.10 and the list of what it does not prove) say the same.
+
+### Fixed
+
+- `shb check` reports no faults again. Theorem 12.36.9 used the banned word "moreover", and now says "also". The map tamnd/singularity has the paper record KN82 (tamnd/singularity #452), and `EDITION` pins that map commit.
 
 ## [0.14.35] - 2026-12-06
 
