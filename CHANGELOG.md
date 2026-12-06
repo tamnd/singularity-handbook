@@ -4,6 +4,14 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Chapter 9 (The proof of Target T5): Section 9.95 (Étale strictification and the descent criterion for captured roots). Over an étale pair of local rings with residue field $k$, the ideal of derivatives of order less than $s$ of a product of $s$ regular parameters is the ideal of their deepest intersection, and it comes from the ring below (Proposition 9.95.7). At most $s - 1$ blowups along ideals of the ring below put every used parameter in $T^\times \cdot F$ (Theorem 9.95.10). So every state of an isolated regular ring with residue field $k$ descends (Corollary 9.95.11), Corollary 9.87.23 holds without (H1c), and Theorem 9.90.19 holds without its condition (ii) (Corollary 9.95.12). This answers Remark 9.87.24, item 4 (Remark 9.95.13). For a captured root, the separator $\beta$ gives the descent criterion: the chart ring is isolated when $V(h) \subseteq V(\ell)$ (Theorem 9.95.18 and Corollary 9.95.20). Examples show the limits (Examples 9.95.4, 9.95.14, 9.95.21 and 9.95.22).
+
+### Changed
+
+- Volume 9, Chapter 9 (The proof of Target T5): short notes on Section 9.95 after the proof of Proposition 9.86.8, after the proof of Corollary 9.87.23, in Remark 9.87.24, item 4, in What stays open and What this section does not prove of Section 9.87, in The next step of Section 9.92, and in the Status lists of Sections 9.86, 9.87 and 9.92.
+
 ## [0.14.32] - 2026-12-06
 
 ### Added

@@ -305,7 +305,7 @@ This statement is not in Lean.
 
 ### The next step
 
-The next step is to write out the general $m$ (Remark 9.92.12), and then to test the method on other fields of Target T5 with a defect step, using Theorem 9.92.9 for (QF). The open point there is (H1c), which here was free because the parameters lie in $K_0 \subseteq F$. For a field where the base of the chart does not lie in the field $F$, (H1c) needs a new argument.
+The next step is to write out the general $m$ (Remark 9.92.12), and then to test the method on other fields of Target T5 with a defect step, using Theorem 9.92.9 for (QF). Here (H1c) was free, because the parameters lie in $K_0 \subseteq F$. By Corollaries 9.95.11 and 9.95.12, (H1c) is not needed for an isolated chart with residue field $k$, so the open point is isolation, (H1b). Section 9.95 gives a criterion for the isolation of the chart of a captured root (Theorem 9.95.18 and Corollary 9.95.20).
 
 ### Status
 
@@ -314,6 +314,7 @@ The next step is to write out the general $m$ (Remark 9.92.12), and then to test
 - Left out: the research notes give a plan for the handbook. We follow the corrected plan of the referee report instead. We drop the degree of $b_2 - a^*$ as a polynomial in $r_2$ (Example 9.92.11), which was not checked. We rephrase an exercise of the notes that claimed more than its hint gives.
 - Relativity: Theorem 9.92.5 rests on Theorem 3.48.7, so on [CP19] and [CJS20], for M($K_0$). It rests on the results of Sections 9.71, 9.85, 9.86, 9.87 and 9.90, which are results of this project that no outside expert has read.
 - In Lean (tamnd/singularity-lean#1200): the algebraic core of Lemma 9.92.2 and of Proposition 9.92.3, parts 2 and 3. The Lean line of each statement gives the details. The other statements of this section are not in Lean.
+- Section 9.95 shows that (H1c) is not needed for an isolated chart with residue field $k$. We change The next step to say so.
 - No outside expert has read this section.
 
 ### Notes and references
