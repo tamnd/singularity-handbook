@@ -305,7 +305,7 @@ This statement is not in Lean.
 
 ### The next step
 
-The general $m$ is now written out (Remark 9.96.23 and Corollary 9.96.22). The next step is to test the method on other fields of Target T5 with a defect step, using Theorem 9.92.9 for (QF). Here (H1c) was free, because the parameters lie in $K_0 \subseteq F$. By Corollaries 9.95.11 and 9.95.12, (H1c) is not needed for an isolated chart with residue field $k$, so the open point is isolation, (H1b). Section 9.95 gives a criterion for the isolation of the chart of a captured root (Theorem 9.95.18 and Corollary 9.95.20).
+The general $m$ is now written out (Remark 9.96.23 and Corollary 9.96.22). The next step is to test the method on other fields of Target T5 with a defect step, using Theorem 9.92.9 for (QF). Here (H1c) was free, because the parameters lie in $K_0 \subseteq F$. By Corollaries 9.95.11 and 9.95.12, (H1c) is not needed for an isolated chart with residue field $k$, so the open point is isolation, (H1b). Section 9.95 gives a criterion for the isolation of the chart of a captured root (Theorem 9.95.18 and Corollary 9.95.20). For $m = 2$, Section 9.98 gives another proof of M($F_{ex}$), through captured roots and Section 9.95, relative to the theorems CP and CJS of Section 9.98 (Corollary 9.98.12, part 4). It does not use chart states.
 
 ### Status
 
@@ -315,6 +315,7 @@ The general $m$ is now written out (Remark 9.96.23 and Corollary 9.96.22). The n
 - Relativity: as first written, Theorem 9.92.5 rests on Theorem 3.48.7, so on [CP19] and [CJS20], for M($K_0$). Theorem 3.47.2, part 3, in case V, gives M($K_0$) with no outside input, so this dependence can be dropped (Lemma 9.92.1 and Remark 9.96.23). It rests on the results of Sections 9.71, 9.85, 9.86, 9.87 and 9.90, which are results of this project that no outside expert has read.
 - In Lean (tamnd/singularity-lean#1200): the algebraic core of Lemma 9.92.2 and of Proposition 9.92.3, parts 2 and 3. The Lean line of each statement gives the details. The other statements of this section are not in Lean.
 - Section 9.95 shows that (H1c) is not needed for an isolated chart with residue field $k$. We change The next step to say so.
+- Section 9.98 gives another proof of Theorem 9.92.5, through captured roots, relative to Theorems CP and CJS of Section 9.98 (Corollary 9.98.12, part 4). We add a sentence on it to The next step.
 - No outside expert has read this section.
 
 ### Notes and references

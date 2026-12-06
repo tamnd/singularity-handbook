@@ -394,17 +394,17 @@ This statement is not in Lean.
 
 Suppose that $S \subseteq B$ is a local ring of $F$ with $S \to B$ essentially étale. Then $(S, B)$ is an étale pair. Put $\mathfrak{p} = \mathfrak{P} \cap S$. By (E3) and (E5), $S_{\mathfrak p} \to B_{\mathfrak P}$ is flat and local with a fibre of dimension $0$, so $\dim S_{\mathfrak p} = 1$. The ring $S$ is regular by Lemma 9.95.2, part 2, so $S_{\mathfrak p}$ is a discrete valuation ring. It lies in $B_{\mathfrak P} \cap F = \mathcal{O}_w$ and is dominated by it, so $S_{\mathfrak p} = \mathcal{O}_w$, because a valuation ring is maximal for domination. So $\kappa(\mathfrak{p}) = \kappa_w$, and $\kappa(\mathfrak{P})/\kappa(\mathfrak{p})$ is not separable. This contradicts Lemma 9.95.2, part 4. If $B$ were isolated, Theorem 9.87.5 would make $B$ essentially étale over $B \cap F$: the ring $B$ is regular with residue field $k$, and it contains $k[x, X_0, t]$, whose fraction field is $F$. So $B$ is not isolated. $\square$
 
-**Remark 9.95.23 (a forward pointer).** The external note obtains the ring $R$ of hypothesis (R) from property M of the field $E'$, and it gets M($E'$) from the outside resolution theorems [CP19] and [CJS20] through Theorem 3.48.7. That route to the captured roots is being refereed separately, and this section does not use it. Every statement of this section that needs $R$ takes (R) as a hypothesis.
+**Remark 9.95.23 (a forward pointer).** The external note obtains the ring $R$ of hypothesis (R) from property M of the field $E'$, with the help of outside resolution theorems. Section 9.98 carries out this route for $m = 2$, for the fields of the data of Target T5 with $E = K_0(t_j)$ and $t = t_i$. There M($E'$) comes from Target T1 (Lemma 9.98.5, part 2), and (R) with the support condition comes from the theorems CP and CJS of Section 9.98 (Proposition 9.98.10). This section does not use that route. Every statement of this section that needs $R$ takes (R) as a hypothesis.
 
-Status: a remark written for this section.
+Status: a remark written for this section. The pointer to Section 9.98 was added later.
 
 This statement is not in Lean.
 
 ### What stays open
 
 1. The residue field. Lemma 9.95.3 and Proposition 9.95.9 use that the residue field is $k$. Whether Theorem 9.95.10 and Corollary 9.95.11 hold for valued function fields with a larger residue field is open.
-2. Hypothesis (R). This section does not construct a regular local ring $R$ of $E'$ with the required elements. Without property M of $E'$, its existence is open. With M($E'$) it comes from the route of Remark 9.95.23, which is refereed separately.
-3. The support condition. For which captured roots can $R$, $C_0$, $e_0$, the $g_i$ and $h_0$ be chosen so that $V(h) \subseteq V(\ell)$ (Corollary 9.95.20)? Example 9.95.21 shows that a value condition does not give it.
+2. Hypothesis (R). This section does not construct a regular local ring $R$ of $E'$ with the required elements. Without property M of $E'$, its existence is open. With M($E'$) it exists, by Step 1 of the proof of Proposition 9.98.10.
+3. The support condition. For which captured roots can $R$, $C_0$, $e_0$, the $g_i$ and $h_0$ be chosen so that $V(h) \subseteq V(\ell)$ (Corollary 9.95.20)? Example 9.95.21 shows that a value condition does not give it. For the captured roots of Lemma 9.98.5 with $m = 2$, Proposition 9.98.10 gives such a choice, relative to the theorems CP and CJS of Section 9.98. Without these theorems, and for $m \ge 3$, the item stays open.
 4. Whether $B_*$ is isolated when the support condition fails for every choice. Proposition 9.95.19 shows only that the route of Theorem 9.95.18 then does not apply. Example 9.95.22 shows that without the scaling of (Cap) the chart is not isolated.
 5. At $F_{ex}$ with $m \ge 3$, outside the paddings of fields with $m = 2$: condition (H1b), that is, condition (i) of Question 9.90.20. By Corollary 9.95.12 it is now the only condition. Section 9.96 closes this item: M($F_{ex}$) holds for every $m \ge 2$ (Corollary 9.96.22, part 1), and Question 9.90.20 has a positive answer relative to Sections 9.87 and 9.90 at a general $m$ (Corollary 9.96.22, part 4).
 6. The Lean form of this section.
@@ -422,13 +422,13 @@ This statement is not in Lean.
 
 1. It does not prove M($F$) for any new field.
 2. It does not prove (H1b) at any special state of $F_{ex}$, and it does not prove that any special state is isolated.
-3. It does not construct the ring $R$ of hypothesis (R), and it does not prove the support condition for any captured root.
+3. It does not construct the ring $R$ of hypothesis (R), and it does not prove the support condition for any captured root. Section 9.98 does both for $m = 2$, relative to the theorems CP and CJS of Section 9.98.
 4. It does not treat valued function fields whose residue field is not $k$.
 5. It does not formalize any statement in Lean.
 
 ### The next step
 
-At $F_{ex}$ the open condition was (H1b) alone, that is, condition (i) of Theorem 9.90.19 for $m \ge 3$. Section 9.96 now proves M($F_{ex}$) for every $m \ge 2$ (Corollary 9.96.22). For captured roots, the next step is to find, for a given $E$ and $Q$, a ring $R$ with the support condition, without outside resolution theorems. The route through property M of $E'$ (Remark 9.95.23) is refereed separately. In Lean, the first targets are Lemma 9.95.3, Proposition 9.95.7 and Lemma 9.95.8, which are pure commutative algebra.
+At $F_{ex}$ the open condition was (H1b) alone, that is, condition (i) of Theorem 9.90.19 for $m \ge 3$. Section 9.96 now proves M($F_{ex}$) for every $m \ge 2$ (Corollary 9.96.22). For captured roots, the next step is to find, for a given $E$ and $Q$, a ring $R$ with the support condition, without outside resolution theorems. For $m = 2$, Section 9.98 finds such a ring relative to the theorems CP and CJS of Section 9.98 (Proposition 9.98.10), and it gets M on the Krasner class from it (Theorem 9.98.11 and Corollary 9.98.12). In Lean, the first targets are Lemma 9.95.3, Proposition 9.95.7 and Lemma 9.95.8, which are pure commutative algebra.
 
 ### Status
 
@@ -436,6 +436,7 @@ At $F_{ex}$ the open condition was (H1b) alone, that is, condition (i) of Theore
 - Written for this section, not yet refereed separately: Lemmas 9.95.2 and 9.95.3 (standard commutative algebra), Corollaries 9.95.11 and 9.95.12, Remark 9.95.13, Example 9.95.14 for a general $c$, Example 9.95.21 and Remark 9.95.23. The descent step of Corollary 9.95.11 follows the proof of Proposition 9.86.8, part 3.
 - Changed from the external note: the total order on the targets is left out of Theorem 9.95.10, because the proof does not need it. The degree $p$ of the captured root is replaced by any degree $n \ge 2$. The ring $R$ is a hypothesis (R), and it is not derived from property M of $E'$. The residue field $k$ is a hypothesis of the Setting.
 - Relativity: Parts A to D use no outside resolution theorem. Corollary 9.95.12 is a conditional statement, and it is relative to the results of Sections 9.85 to 9.90 that it cites. It uses (T6) only for the fact that $F_{ex}$ has a state.
+- Pointers added later: Remark 9.95.23, items 2 and 3 of What stays open, item 3 of What this section does not prove, and The next step point to Section 9.98. It constructs (R) with the support condition for $m = 2$, relative to the theorems CP and CJS of Section 9.98.
 - Lean: no statement of this section is in Lean.
 - No outside expert has read this section.
 
