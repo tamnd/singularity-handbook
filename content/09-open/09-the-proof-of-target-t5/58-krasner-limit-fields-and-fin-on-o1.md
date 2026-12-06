@@ -343,7 +343,7 @@ This statement is not in Lean.
 3. Question 9.12.10, parts 2 and 3, and the sentences of Question 9.13.13, part 1, on cell 4 and on (O).
 4. Is every field of (O1-K) bi-closed? This is the part of (N1) on (O1-K). Theorem 9.58.7 shows that the additive towers of Theorem 9.5.48 with small multipliers give bi-closed fields. The field $F_{ex}$ of Theorem 9.71.8 satisfies condition (i) and its data are not bi-closed, so this question includes M($F_{ex}$) (Corollary 9.71.11, part 3). Section 9.69 calls it (N1-K) and studies it.
 5. Is the field $E = L(Z)$ of a one-class setting separably defectless? Corollary 9.58.10 needs it.
-6. Does FIN hold at $k(x, t_2)$ on (O1-W)? The Galois bound cannot prove it (Proposition 9.58.9), and (O1-K) empty would not give it.
+6. Does FIN hold at $k(x, t_2)$ on (O1-W)? The Galois bound cannot prove it (Proposition 9.58.9), and (O1-K) empty would not give it. Relative to [KT18, Lemma 2.4], it fails on all of (O1-W, disc) (Corollary 9.101.7, part 2).
 
 ### Exercises
 

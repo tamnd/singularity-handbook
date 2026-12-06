@@ -309,7 +309,7 @@ This statement is not in Lean.
 1. SUPP($m$) for $m \ge 3$ (Remark 9.98.17), and with it M on $\mathcal K_i$ for $m \ge 3$ by this method.
 2. A proof of Theorem 9.98.11 for $m = 2$ without Theorems CP and CJS. For example, a direct construction of a ring $R$ with (R) and the support condition, which is item 3 of What stays open of Section 9.95.
 3. CP2 for $m = 2$, that is, whether (O1-K) is empty. Corollary 9.98.12 gives M on (O1-K), not its emptiness.
-4. The other leaves of T5-R for $m = 2$: the emptiness of (O2), M on (O1-W, disc) (the statement CP3' of Remark 9.69.11, item 2), and M on (O1-W, cont).
+4. The other leaves of T5-R for $m = 2$: the emptiness of (O2), M on (O1-W, disc) (the statement CP3' of Remark 9.69.11, item 2), and M on (O1-W, cont). Section 9.101 reduces CP3', for every $m \ge 2$, to (N1) and M on a class R_bi of bi-closed fields (Corollary 9.101.27, part 4).
 5. The Lean form of this section. The two cited theorems would enter as named hypotheses, not as axioms.
 
 ### Exercises
