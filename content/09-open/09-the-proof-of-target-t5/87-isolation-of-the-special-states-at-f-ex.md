@@ -482,7 +482,7 @@ This statement is not in Lean.
 
 *Proof.* Let a problem be given, and let $(T, D_V)$ be such a state. By Theorem 9.87.18, (H1b) makes $T$ isolated. By Proposition 9.87.21, (H1c) gives $D_V \subseteq T^\times \cdot F$. By Proposition 9.86.8, part 3, the problem is solved by a state of $F_{ex}$. The field $F_{ex}$ has a state (T6). So M($F_{ex}$) holds. Then SD($G_n/F_{ex}$) holds for every $n \ge 2$ by Proposition 9.86.6, part 2. $\square$
 
-With a degree bound $D_0$ as in Remark 9.86.16, only one level is needed. If every problem of $F_{ex}$ is dominated by a problem of degree at most $D_0$, it suffices that every problem of degree at most $D_0$ is solved by a fine special state of the level $n_0(D_0)$ with (H1b) and (H1c). Such states exist at that level by Proposition 9.87.14. Only (H1b) and (H1c) are open.
+A degree reduction would reduce the levels to one, but it does not remove (H1b) and (H1c). The degree reduction over the states of all $G \in \operatorname{Ext}(F_{ex})$ is false for every $d_0$ (Theorem 9.89.2). The degree reduction over the states of $F_{ex}$ is open (Definition 9.89.4). Assume that every problem of degree at most $d_0$ is solved by a fine special state of the level $n_0(d_0)$ with (H1b) and (H1c). Then every problem of degree at most $d_0$ is solved by a state of $F_{ex}$, by the proof of Corollary 9.87.23 (Proposition 9.89.5, part 3). Fine special states exist at that level by Proposition 9.87.14. To get M($F_{ex}$) from this, we also need the degree reduction over the states of $F_{ex}$ (Proposition 9.89.5, part 1), and it is open.
 
 **Remark 9.87.24 (heuristic: why (H1b) and (H1c) are hard).** This remark is a heuristic. It is not a proof.
 
@@ -533,7 +533,7 @@ so $Y(t_1) \in T$ if and only if $Y^{[i]}(b_2)x_1^{2i} \in R_V$ for $1 \le i \le
 2. (H1b) For each problem of $F_{ex}$, a fine special state with $\rho(T \cap F) = R_V$. The smallest case is $n = 2$, the smallest choice, $\mathcal{P} = \{X\}$ and $\pi = x_1^2$ (the worked example).
 3. (H1c) $D_V \subseteq T^\times \cdot F$ at such a state, that is, the condition of Proposition 9.87.21 for each $d \in D_V$.
 4. A problem at which every fine special state of every level fails (H1b) or (H1c). None is known.
-5. The degree reduction, the fields of kind (K2) and (K3), and the question of Type I or Type II stay as in Section 9.86, What stays open, items 4, 5 and 6. Item 2 there, the strict étale form, is also unchanged.
+5. The degree reduction over the states of $F_{ex}$, the fields of kind (K2) and (K3), and the question of Type I or Type II stay as in Section 9.86, What stays open, items 4, 5 and 6. The degree reduction over the states of all $G \in \operatorname{Ext}(F_{ex})$ is false (Theorem 9.89.2). Item 2 there, the strict étale form, is also unchanged.
 
 ### What this section does not prove
 
@@ -553,6 +553,7 @@ Take the smallest choice of Example 9.84.12, the level $n = 2$, $\mathcal{P} = \
 - Relativity: the results on $F_{ex}$ are relative to Theorems 9.71.8 and 9.71.10, Theorem 9.85.14 and Section 9.86. Theorem 9.87.5 rests on Theorem 14.15.6 and Proposition 9.86.8. Corollary 9.87.23 is conditional on (H1b) and (H1c).
 - No statement of this section is in Lean.
 - No outside expert has read this section.
+- The referee report on the h4 research notes found that the paragraph after Corollary 9.87.23 and What stays open, item 5, used the degree reduction of Remark 9.86.16 in a form that is false (Theorem 9.89.2). They are corrected. With the correct form, (H1b) and (H1c) at one level give M only together with the degree reduction over the states of $F_{ex}$, which is open (Proposition 9.89.5).
 
 ### Notes and references
 
