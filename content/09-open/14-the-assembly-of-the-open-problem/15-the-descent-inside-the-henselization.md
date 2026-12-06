@@ -138,7 +138,7 @@ Lean: not in Lean.
 
 **Corollary 14.15.9 (isolation gives the descent).** If $\nu'$ has local uniformization on $F'$ and Iso($F'/F$) holds, then $\nu$ has local uniformization on $F$. So Iso($F'/F$) implies HD($F'/F$).
 
-Status: proved here, given Lemma 14.15.2 and Theorem 14.15.6. We do not know whether HD($F'/F$) implies Iso($F'/F$). Proposition 14.21.5, part 4, gives the descent step of Theorem 14.15.6 under a weaker condition (Ext) in place of (Iso), and Corollary 14.21.9 shows that for Galois $F'/F$ the statement HD($F'/F$) is equivalent to the equivariant statement EqLU($F'/F$).
+Status: proved here, given Lemma 14.15.2 and Theorem 14.15.6. We do not know whether HD($F'/F$) implies Iso($F'/F$). Proposition 14.21.5, part 4, gives the descent step of Theorem 14.15.6 under a weaker condition (Ext) in place of (Iso), and Corollary 14.21.9 shows that for Galois $F'/F$ the statement HD($F'/F$) is equivalent to the equivariant statement EqLU($F'/F$). Theorem 14.22.9 gives HD($F'/F$) from the statement ItIso($F'/F$) of iterated isolation, which Iso($F'/F$) implies.
 
 Lean: not in Lean.
 
