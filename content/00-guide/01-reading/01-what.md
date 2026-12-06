@@ -10,7 +10,7 @@ reviewed_by: []
 
 Resolution of singularities asks for a regular variety that maps properly and birationally onto a given variety. Hironaka proved that each variety over a field of characteristic 0 has a resolution. In characteristic $p > 0$ the problem is solved in dimension at most 3 and open in dimension 4 and higher. Hauser's survey gives the reasons why the methods of characteristic 0 fail in characteristic $p$.
 
-The handbook has ten volumes. Volume 0 is this guide. Volumes 1 to 8 explain the known theory: commutative algebra, characteristic 0, valuations, curves and surfaces, local uniformization, threefolds, the invariants of characteristic $p$, and alterations. Volume 9 reports on the open problem. It changes at each milestone of the project.
+The handbook has eleven volumes. Volume 0 is this guide. Volumes 1 to 8 explain the known theory: commutative algebra, characteristic 0, valuations, curves and surfaces, local uniformization, threefolds, the invariants of characteristic $p$, and alterations. Volume 9 reports on the open problem. It changes at each milestone of the project. Volume 10 states the problem in every dimension, gives the tree of targets G0 to G12 with their status, and changes with the project.
 
 The handbook is a part of a project that states the problem in Lean 4 and works on it. The handbook follows the published proofs. It is not a translation of Lean code. Where a result has a Lean form, the handbook gives the name of the Lean declaration and the status of the proof.
 
