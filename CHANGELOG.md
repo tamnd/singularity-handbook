@@ -4,9 +4,14 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Chapter 14 (The assembly of the open problem): Section 14.23 (Key polynomials for the test valuations). It tests a route to the test valuations of Examples 14.9.20 and 14.9.22 that does not pass through the henselization. The minimal polynomials $Q_n$ of the truncations of $y_\ell$ have coefficients in $k[u]$ and form a complete set of key polynomials of order type $\omega$, with $\nu(Q_n(y_\ell)) = (\ell^{n+1} - \ell^{-n-1})/(\ell + 1)$ (Proposition 14.23.1). For both test valuations the power series ring $k[[x_1, \dots, x_4]]$ embeds into a Hahn field, so the implicit prime ideal is zero, and each step of the tower of coordinates has a complete set of key polynomials with no limit key polynomial (Proposition 14.23.4). Framed sequences defined over the local ring of $k[x_1, \dots, x_4]$ descend by faithful flatness (Lemma 14.23.5). Local uniformization of both test valuations follows from the statement SK, the conclusions of the monomialization theorem of a 2013 preprint of San Saturnino for these data (Definition 14.23.6, Theorem 14.23.7). SK is open, because the preprint is written for characteristic zero and we did not check its proofs in characteristic $p$ (Remark 14.23.8). Kernel K3 and Target T0 stay open.
+
 ### Changed
 
 - Volume 9, Section 14.22 (The equivariant gluing): Lean lines for Lemma 14.22.1, Proposition 14.22.2, Corollary 14.22.3 and Lemma 14.22.8. They name the declarations of `Singularity.T0EquivariantGluing` in singularity-lean, the parts that Lean proves in an abstract form, and the parts that Lean does not prove. The proof in Lean of the incomparability claim of Lemma 14.22.1, part 1, uses the finite order of $g$ in place of [Mat, Theorem 9.3]. Kernel K3, kernel G, kernel P and Target T0 stay open.
+- Volume 9, Chapter 14 (The assembly of the open problem): the introduction, the verdict, the list of what is not proved and the Status of Remark 14.14.16 in Section 14.14, and the ledger rows K3.a, K3.b and HD point to Section 14.23. The ledger has a new row SK for the open statement of Definition 14.23.6 and a reference to the preprint of San Saturnino.
 
 ## [0.14.24] - 2026-12-06
 
