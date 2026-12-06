@@ -96,6 +96,8 @@ Section 12.39 (A repair at the germs of item 9) solves item 9 of Problem 12.26.5
 
 Section 12.40 (Log regular repairs and the blowup form) generalizes the toroidal repair of Section 12.34 to log regular models in the sense of Kato. It proves a resolution of log regular singularities whose centers lie in the singular locus (Lemma 12.40.9), and with it a repair of any input whose ideal is a log ideal on a log regular model near the bad part of the fibre, over any excellent base (Theorem 12.40.11). On normal inputs the repair is a blowup with center over $B$ (Proposition 12.40.18), and the repairs of Theorem 12.34.10 are in blowup form (Theorem 12.40.20), which answers Problem 12.34.17, part 2. Example 12.40.16 shows that a toric principalization that agrees with an input over the punctured spectrum need not map to it, and Proposition 12.40.21 shows that the map $\varphi$ of Section 12.34 is strict but not log smooth.
 
+Section 12.41 (Cleaned faces of rank 1 and the recursion of Theorem D) studies the faces of rank 1 after the cleaning of Section 12.30. At a singular zero of such a face the order is at most $p - 1$, so the order $p$ occurs only at faces that are not cleaned, and item 6 of Problem 12.37.17 does not occur. Proposition 12.37.14 extends to every cleaned face of rank 1, and a variant of Proposition 12.37.10 replaces the faces with a zero weight by a condition at level 0. Two examples show that an invariant of the face alone cannot make the recursion of Theorem D terminate, and that a capped computer run says nothing about it. Termination of the recursion stays open.
+
 Each section has exercises with hints. Each section ends with a list of what it does not prove, its status and its references.
 
 ### The proof of Target T8 at a glance
