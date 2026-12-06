@@ -130,7 +130,7 @@ The next corollary is the form of the density statement that we can prove now. I
 1. Assume the data of T5-R, let $t_1$ be transcendental over $L$, and let $S_L$ be dense in $\hat F$. Then FIN fails at $U$.
 2. Relative to [KT18, Lemma 2.4]: let $F$ lie in (O1-W, disc). Then $A(U)$ and $S_L$ are dense in $\hat F$, and FIN fails at $U$. In particular this holds on Q3.
 
-Status: part 1 is a result of this project from the referee report on the cp3 research notes, which replaces a step of the notes that used [Du22] through Theorem 9.16.8. Part 2 is relative to [KT18, Lemma 2.4], through Proposition 9.55.7, part 2. Neither part uses [Du22] or the external theorem of Remark 9.101.6.
+Status: part 1 is a result of this project from the referee report on the cp3 research notes, which replaces a step of the notes that used [Du22] through Theorem 9.16.8. Part 2 is relative to [KT18, Lemma 2.4], through Proposition 9.55.7, part 2. Neither part uses [Du22] or the external theorem of Remark 9.101.6. On the fields of (O1-W, disc) with $\delta = 1$, so on Q3, part 2 holds with no outside input (Corollary 9.103.16, part 1).
 
 This statement is not in Lean.
 
@@ -321,7 +321,7 @@ On Q3$^\infty$ the weak constants must grow along the tower. The proof needs onl
 
 **Proposition 9.101.21 (the weak constants along the tower).** Relative to [KT18, Lemma 2.4]: let $F$ lie in Q3$^\infty$. For each finite $N$ with $N(U) \subseteq N \subseteq A(U)$, let $c_N$ be the infimum of the weak constants of $t_1$ over $L \cdot N$. Then $\sup_N c_N = \infty$.
 
-Status: a result of this project from the cp3 research notes, checked by the referee report on them. It is relative to [KT18, Lemma 2.4], through Corollary 9.101.7, part 2. As the report notes, it is nearly trivial: it holds for every field in which $A(U)$ is dense and $t_1$ is not Krasner approximable over any $L \cdot N$.
+Status: a result of this project from the cp3 research notes, checked by the referee report on them. It is relative to [KT18, Lemma 2.4], through Corollary 9.101.7, part 2. Since Q3$^\infty$ lies in Q3, where $\delta = 1$, it holds with no outside input (Corollary 9.103.16, part 2). As the report notes, it is nearly trivial: it holds for every field in which $A(U)$ is dense and $t_1$ is not Krasner approximable over any $L \cdot N$.
 
 This statement is not in Lean.
 

@@ -231,7 +231,7 @@ This statement is not in Lean.
 
 (4) Let (O1-W, disc) be empty, and let $F$ lie in (O1) with $A(U)$ dense. By part 1, $\partial_1$ is not continuous. So $F$ is not in (O1-W, cont), nor in (O1-W, disc), which is empty. So $F$ lies in (O1-K), and $t_1$ is Krasner approximable over $L$. Conversely, let the statement on (O1) hold, and let $F$ lie in (O1-W, disc). By part 2, $A(U)$ is dense, so $t_1$ is Krasner approximable over $L$, and $F$ lies in (O1-K). This is against $F \in$ (O1-W). So (O1-W, disc) is empty. $\square$
 
-On (O1-K), $S_L$ is dense with no outside input (Proposition 9.11.14, part 1), and the argument of part 2 then shows that $A(U)$ is dense. So on (O1-K) the element $t_1$ is a limit of elements of $A(U)$ with no outside input, and on (O1-W, disc) it is so relative to [KT18, Lemma 2.4]. The two classes differ in whether some of these approximants are Krasner approximants (Corollary 9.13.11, part 3).
+On (O1-K), $S_L$ is dense with no outside input (Proposition 9.11.14, part 1), and the argument of part 2 then shows that $A(U)$ is dense. So on (O1-K) the element $t_1$ is a limit of elements of $A(U)$ with no outside input, and on (O1-W, disc) it is so relative to [KT18, Lemma 2.4]. The two classes differ in whether some of these approximants are Krasner approximants (Corollary 9.13.11, part 3). When $\delta(F) = 1$, Proposition 9.55.7, part 2, holds with no outside input (Corollary 9.103.11).
 
 Under FIN the question of part 4 becomes a question about one complete field. Write (LOC) for the following statement.
 
