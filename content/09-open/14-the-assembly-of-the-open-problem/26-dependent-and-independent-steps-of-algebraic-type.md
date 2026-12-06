@@ -266,7 +266,7 @@ Status: a remark.
 
 The question does not say whether the classes of K3.a$^{\mathrm{w}}$, K3.b$^{\mathrm{w}}$ and K3.c$^{\mathrm{w}}$ are empty, and this is open too. Section 14.27 tests two routes to emptiness and shows that both fail (Remark 14.27.8). A positive answer to parts 1, 2 and 3 for all such pairs would prove the three halves K3.a$^{\mathrm{w}}$, K3.b$^{\mathrm{w}}$ and K3.c$^{\mathrm{w}}$. In part 2 the local uniformization on $F_m$ has the status of Lemma 14.9.4.
 
-Status: open for each prime $p$.
+Status: open for each prime $p$. Part 2(a) has a positive answer for K3.a$^{\mathrm{w}}$ and K3.b$^{\mathrm{w}}$, and for K3.c$^{\mathrm{w}}$ a negative answer at $F_m$ gives local uniformization on $F_m$ (Proposition 14.29.1). Section 14.29 gives partial results on parts 1, 2(c) and 3 (Propositions 14.29.2 and 14.29.6, Theorem 14.29.4), and Remark 14.29.10 states what remains.
 
 ### Exercises
 
@@ -296,7 +296,7 @@ Status: open for each prime $p$.
 - Corollary 14.26.11: proved here. Part 3 is the definition of HD, which is open.
 - Examples 14.26.12 and 14.26.13: proved here, given Example 14.25.5 and [Kuh10b, Examples 4.17 and 4.20].
 - Remarks 14.26.14 to 14.26.17: remarks.
-- Question 14.26.18: open for each prime $p$.
+- Question 14.26.18: open for each prime $p$. Part 2(a) is answered for K3.a$^{\mathrm{w}}$ and K3.b$^{\mathrm{w}}$ by Proposition 14.29.1, and Remark 14.29.10 states what remains.
 - An outside expert has not read this section. Nothing is in Lean.
 
 ### Notes and references
