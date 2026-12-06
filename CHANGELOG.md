@@ -8,6 +8,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 - Volume 9, Section 12.36: wording after the fix of issue #1395, from a referee check. Theorem 12.36.14 is now titled "a finite bad image after a change of choice", Example 12.36.22 speaks of a bad image that is a finite set of closed points of $\ell^\circ$, the paragraph before Lemma 12.36.11 describes the curve step at the curves of $h_1(\mathrm{Sing}\, Y) \cap A$ and cites Remark 12.32.46, part 2, and correction (13) records this. No statement changes. On issue #736.
 
+### Fixed
+
+- Volume 9, Section 14.40 (Discrete valuations and the uniform level), referee pass on issue #755. Lemma 14.40.1, part 3, now has the missing hypothesis $z \in \mathcal{O}_\mu$ and states the normalization of $\mu(f)$. The remark after Lemma 14.40.1 now says that Volume 5, Theorem 1.2.6, is for rings essentially of finite type over a field, and that the failure of Example 14.39.14 is checked in dimension $3$ only. The remark after Corollary 14.40.4 now points to the uniform level of Theorem 14.39.11, part 4, not part 3. Item 3 of What stays open no longer uses that $\nu^\infty$ is discrete, which the section does not prove. The status lines of Theorem 14.40.3 and Corollary 14.40.4 list Lemma 14.20.1 and Proposition 14.40.2. The main results stand: Lemma 14.40.1, Proposition 14.40.2 over any field, Theorem 14.40.3 for each instance of $\mathrm{D}^{\mathrm{spl}}_n(p)$ with $\Gamma \cong \mathbb{Z}$, Corollary 14.40.4, Proposition 14.40.5, Corollary 14.40.6 and Examples 14.40.8 to 14.40.10 were checked, and [HLOST, Corollary 3.9 and Example 7.4] were checked in the arXiv version. $\mathrm{D}^{\mathrm{spl},\mathrm{red}}_4(p)$, kernel G and Target T0 stay open.
+
 ## [0.14.46] - 2026-12-07
 
 ### Added

@@ -14,7 +14,7 @@ Section 14.39 leaves three questions open for valuations of rank one: the statem
 1. Let $\mu$ have rank one, let $R$ be a Noetherian local domain dominated by $\mu$, and let $\delta_i$ be the smallest value of $\mu$ on the maximal ideal of the $i$-th ring of the quadratic sequence of $R$ along $\mu$. If $\sum_i \delta_i$ diverges, then the quadratic sequence reaches $\mathcal{O}_\mu$. For a discrete valuation the sum always diverges (Lemma 14.40.1). The converse is false (Example 14.40.9), and for the valuation of Shannon the sum converges (Example 14.40.10).
 2. Assume that $\mu$ has rank one and has one affine model whose local ring at the center is regular and whose quadratic sequence reaches $\mathcal{O}_\mu$. Then $\mu$ is punctually uniformized at each affine model, $\mathrm{PLU}(C)$ holds for each affine model $C$, and $\mu$ has local uniformization. So punctual uniformization passes from a model to its punctual blow-ups. For a discrete valuation one regular center is enough (Proposition 14.40.2).
 3. Each instance of $\mathrm{D}^{\mathrm{spl}}_n(p)$ in which $\nu$ has rank one and $\Gamma \cong \mathbb{Z}$ holds, for each $n$ and each perfect field $k$, also when $k_\nu$ is infinite over $k$. More generally an instance with $\nu$ of rank one holds when $\nu_1$ has one model as in point 2 (Theorem 14.40.3). For a discrete valuation the fixed level $k_1$ works at every model, so no uniform level in the sense of Theorem 14.39.11, part 4, is needed: if $\nu_s$ has local uniformization over $k_s$, then $\nu$ has local uniformization over $k$ (Corollary 14.40.4).
-4. A valuation of rank one with $d = 0$ and $\kappa_\nu$ infinite over $k$ is not in the complete case and has $r \le n - 1$. For $n = 4$ it is of reduced type (Proposition 14.40.5). So the discrete valuations with $d = 0$ and $\kappa_\nu$ infinite over $k$ are valuations of reduced type, and they are exactly the discrete valuations of reduced type to which Remark 14.39.12 applies. Example 14.28.4 is one of them. For each discrete valuation of reduced type, the instances of $\mathrm{D}^{\mathrm{spl},\mathrm{red}}_4(p)$ hold, $(\mathrm{Pt})(C)$ holds at each affine model, and $\mathrm{LU}^{\mathrm{ac}}(p, 4)$ with $\mathrm{D}^{\mathrm{rat},\mathrm{red}}_4(p)$ gives local uniformization (Corollary 14.40.6).
+4. A valuation of rank one with $d = 0$ and $\kappa_\nu$ infinite over $k$ is not in the complete case and has $r \le n - 1$. For $n = 4$ it is of reduced type (Proposition 14.40.5). So, for $n = 4$, the discrete valuations with $d = 0$ and $\kappa_\nu$ infinite over $k$ are valuations of reduced type, and they are exactly the discrete valuations of reduced type to which Remark 14.39.12 applies. Example 14.28.4 is one of them. For each discrete valuation of reduced type, the instances of $\mathrm{D}^{\mathrm{spl},\mathrm{red}}_4(p)$ hold, $(\mathrm{Pt})(C)$ holds at each affine model, and $\mathrm{LU}^{\mathrm{ac}}(p, 4)$ with $\mathrm{D}^{\mathrm{rat},\mathrm{red}}_4(p)$ gives local uniformization (Corollary 14.40.6).
 
 The proofs are short. Point 1 is the argument of [HLOST, Corollary 3.9], written with the sum of the values. Points 2 and 3 combine it with Sections 14.38 and 14.39. The section does not prove $(\mathrm{Pt})$ for the valuations of reduced type that are not discrete, that is, for rational rank $1$ with a value group that is not finitely generated, and for rational rank $2$ or $3$. It does not prove local uniformization of a discrete valuation of reduced type: by point 2 that needs one regular center, and we do not know how to find one in general. It does not prove the rational descent for discrete valuations. $\mathrm{D}^{\mathrm{spl},\mathrm{red}}_4(p)$, kernel G, kernel K3, kernel P, Target T0 and $\mathrm{Res}(p, 4)$ stay open.
 
@@ -34,7 +34,7 @@ We say that the quadratic sequence *reaches* $\mathcal{O}_\mu$ if $\bigcup_i R_i
 
 1. Let $j \ge 0$, let $z \in \mathcal{O}_\mu$, and write $z = g/f$ with $f, g \in R_j$ and $f \ne 0$. If $l \ge j$ and $\sum_{i=j}^{l-1}\delta_i \ge \mu(f)$, then $z \in R_l$.
 2. If $\sum_{i \ge 0}\delta_i = \infty$, then the quadratic sequence of $R$ reaches $\mathcal{O}_\mu$.
-3. Let $\mu$ be discrete. Then $\delta_i \ge 1$ for each $i$, and the quadratic sequence of $R$ reaches $\mathcal{O}_\mu$. More precisely, if $z = g/f$ with $f, g \in R$ and $f \ne 0$, then $z \in R_{\mu(f)}$.
+3. Let $\mu$ be discrete. Then $\delta_i \ge 1$ for each $i$, and the quadratic sequence of $R$ reaches $\mathcal{O}_\mu$. More precisely, if $z \in \mathcal{O}_\mu$ and $z = g/f$ with $f, g \in R$ and $f \ne 0$, then $z \in R_{\mu(f)}$. Here $\mu(f) \in \mathbb{N}$ is computed with the normalization $\mu(E^\times) = \mathbb{Z}$.
 4. If $R$ is regular, then each $R_i$ is regular.
 
 Status: proved here, given Lemma 14.13.5. Part 4 is from the proof of Corollary 14.39.7, part 1, which uses Volume 1, Theorem 1.10.6, and [Mat, Theorem 19.3]. Part 3 is the argument of [HLOST, Corollary 3.9].
@@ -45,11 +45,11 @@ Lean: not in Lean.
 
 2. Let $z \in \mathcal{O}_\mu$. Since $E$ is the fraction field of $R$, we can write $z = g/f$ with $f, g \in R$ and $f \ne 0$. Since the sum diverges, there is an $l$ with $\sum_{i=0}^{l-1}\delta_i \ge \mu(f)$. Part 1 with $j = 0$ gives $z \in R_l$.
 
-3. Each $\delta_i$ is a positive element of $\mu(E^\times) = \mathbb{Z}$, so $\delta_i \ge 1$. Then $\sum_{i=0}^{l-1}\delta_i \ge l$, and part 1 with $j = 0$ and $l = \mu(f)$ gives $z \in R_{\mu(f)}$. So the sum diverges, and part 2 applies.
+3. Each $\delta_i$ is a positive element of $\mu(E^\times) = \mathbb{Z}$, so $\delta_i \ge 1$. Then $\sum_{i=0}^{l-1}\delta_i \ge l$, so the sum diverges, and part 2 applies. Let $z \in \mathcal{O}_\mu$ and $z = g/f$ as in part 3. Part 1 with $j = 0$ and $l = \mu(f)$ gives $z \in R_{\mu(f)}$. The hypothesis $z \in \mathcal{O}_\mu$ is needed: for $z = 1/f$ with $f \in \mathfrak{m}_R$ nonzero, $z$ is not in $\mathcal{O}_\mu$, so it lies in no $R_i$.
 
 4. The proof of Corollary 14.39.7, part 1, shows that each $R_i$ is regular when $R_0$ is regular. $\square$
 
-Part 2 has no converse: Example 14.40.9 gives a quadratic sequence that reaches $\mathcal{O}_\mu$ with a convergent sum. In rank one, the quadratic sequence of a regular local ring of dimension $2$ always reaches $\mathcal{O}_\mu$ (Volume 5, Theorem 1.2.6, used in Corollary 14.39.7, part 3). In dimension at least $3$ it need not (Example 14.39.14), and then the sum converges by part 2 (Example 14.40.10).
+Part 2 has no converse: Example 14.40.9 gives a quadratic sequence that reaches $\mathcal{O}_\mu$ with a convergent sum. The quadratic sequence of a regular local ring of dimension $2$ that is essentially of finite type over a field always reaches $\mathcal{O}_\mu$ (Volume 5, Theorem 1.2.6, used in Corollary 14.39.7, part 3). In dimension $3$ it need not, also in rank one (Example 14.39.14), and then the sum converges by part 2 (Example 14.40.10). We did not check an example in higher dimension, as in Section 14.39.
 
 ### One good model gives all models
 
@@ -87,7 +87,7 @@ Part 3 answers the second question of Remark 14.39.12 for the valuations with (Q
 2. Let $\Gamma \cong \mathbb{Z}$. If $\nu_1$ has one affine model over $k_1$ whose local ring at the center is regular, then $\nu$ has local uniformization over $k$. In particular the instance holds.
 3. So $\mathrm{D}^{\mathrm{spl}}_n(p)$ holds for each of its instances with $\Gamma \cong \mathbb{Z}$. No hypothesis on $k_\nu$ is needed.
 
-Status: proved here, given Proposition 14.40.2, Proposition 14.20.2, Theorem 14.38.3 and Theorem 14.38.5.
+Status: proved here, given Proposition 14.40.2, Lemma 14.20.1, Proposition 14.20.2, Theorem 14.38.3 and Theorem 14.38.5.
 
 Lean: not in Lean.
 
@@ -117,7 +117,7 @@ Lean: not in Lean.
 
 3. As in the proof of Theorem 14.20.7, part 3, and of Corollary 14.38.7, part 3: if $\nu_s$ is of reduced type over $k_s$, then $\mathrm{D}^{\mathrm{rat},\mathrm{red}}_4(p)$ gives local uniformization of $\nu_s$ over $k_s$, and otherwise Proposition 13.11.8 gives it. Part 1 applies. $\square$
 
-So, for a discrete valuation, the split step of Theorem 14.20.7 holds without a hypothesis, and only the rational step and $\mathrm{LU}^{\mathrm{ac}}$ remain. Part 1 also shows that the hypothesis of Theorem 14.39.11, part 3, is more than is needed in the discrete case: the finite level comes from Lemma 14.10.1 once, and not from each model.
+So, for a discrete valuation, the split step of Theorem 14.20.7 holds without a hypothesis, and only the rational step and $\mathrm{LU}^{\mathrm{ac}}$ remain. Part 1 also shows that the uniform level in the hypothesis of Theorem 14.39.11, part 4, is more than is needed in the discrete case: the finite level comes from Lemma 14.10.1 once, and not from each model.
 
 ### The reduced type
 
@@ -176,7 +176,7 @@ for each $m$, and $\sum_i\delta_i$ converges. But the quadratic sequence reaches
 
 1. $(\mathrm{Pt})(C)$ for the valuations of reduced type that are not discrete: $r = 1$ with a value group that is not finitely generated, and $r = 2$ or $3$. By Proposition 14.40.2 it is enough to find one model with (Q) at the right level, and by Lemma 14.40.1 a divergent sum is enough. We do not know such a model for any of these valuations with $n \ge 3$.
 2. The passage of punctual uniformization to punctual blow-ups, and a uniform level as in Theorem 14.39.11, part 4, for valuations of rank one that are not discrete and have no model with (Q).
-3. A regular center for a discrete valuation of reduced type. By Proposition 14.40.2, part 5, local uniformization of a discrete valuation over $\bar k$, over $k_s$ or over $k$ is equivalent to one regular center over that field. We do not know how to find one when $F$ has no simple model, as in Example 14.40.8. Over $\bar k$ this is part of $\mathrm{LU}^{\mathrm{ac}}(p, 4)$.
+3. A regular center for a discrete valuation of reduced type. By Proposition 14.40.2, part 5, and Corollary 14.40.4, part 1, local uniformization of a discrete valuation $\nu$ over $k$, or of $\nu_s$ over $k_s$, is equivalent to one regular center over that field. We do not know how to find one when $F$ has no simple model, as in Example 14.40.8. Over $\bar k$ a regular center of $\nu^\infty$ is part of $\mathrm{LU}^{\mathrm{ac}}(p, 4)$. We do not use, and do not prove here, that $\nu^\infty$ is again discrete.
 4. The rational descent $\mathrm{D}^{\mathrm{rat},\mathrm{red}}_4(p)$ for discrete valuations. By Corollary 14.40.4 it is the only descent that remains for them. The method of this section uses the residue condition, which fails for the inert extensions of the rational step.
 5. $\mathrm{D}^{\mathrm{spl},\mathrm{red}}_4(p)$ for the valuations of reduced type that are not discrete, and kernel G.
 
@@ -201,8 +201,8 @@ for each $m$, and $\sum_i\delta_i$ converges. But the quadratic sequence reaches
 
 - Lemma 14.40.1: proved here, given Lemma 14.13.5. Part 4 uses Volume 1, Theorem 1.10.6, and [Mat, Theorem 19.3], through the proof of Corollary 14.39.7.
 - Proposition 14.40.2: proved here, given Lemma 14.40.1, Lemma 14.39.2, Theorem 14.39.6 and Corollary 14.39.7. Part 5 is a known fact in punctual form, and we do not claim that it is new.
-- Theorem 14.40.3: proved here, given Proposition 14.40.2, Proposition 14.20.2, Theorem 14.38.3 and Theorem 14.38.5.
-- Corollary 14.40.4: proved here, given Lemma 14.10.1, Lemma 14.20.5, Theorem 14.39.11, part 1, and Theorem 14.40.3. Part 3 also uses Proposition 13.11.8, with its status.
+- Theorem 14.40.3: proved here, given Proposition 14.40.2, Lemma 14.20.1, Proposition 14.20.2, Theorem 14.38.3 and Theorem 14.38.5.
+- Corollary 14.40.4: proved here, given Lemma 14.10.1, Lemma 14.20.5, Theorem 14.39.11, part 1, Proposition 14.40.2 and Theorem 14.40.3. Part 3 also uses Proposition 13.11.8, with its status.
 - Proposition 14.40.5: proved here, given Lemma 3.45.5 and Volume 3, Corollary 2.2.4.
 - Corollary 14.40.6: proved here, given the results above. Part 3 has the hypotheses $\mathrm{LU}^{\mathrm{ac}}(p, 4)$ and $\mathrm{D}^{\mathrm{rat},\mathrm{red}}_4(p)$, which are open.
 - Remark 14.40.7: a description of what is missing.
