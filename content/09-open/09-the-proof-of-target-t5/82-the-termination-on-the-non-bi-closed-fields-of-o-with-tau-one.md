@@ -235,7 +235,7 @@ $E = K_0(Y')$ and $F = K_0(Y', y)$. Then:
 6. $(Y', y)$ is a henselian good pair for $N_2$, so (TERM) holds at $F$.
 7. $(Y', y)$ is a generalized Hahn datum (Definition 9.37.1), with $\Gamma = \Gamma_0$ and $\mathbb{M}_\Gamma = \mathbb{M}$, and $F$ is its sharp field $F^\sharp$. The datum is not in regime (A).
 
-Status: an example of this project from the tnbc research notes, checked by the referee report on them, with the repair R2 of the report: the big field is $k((u^G))$, and Lemma 9.9.1 replaces a direct proof of part 2. It is relative to Example 9.31.12 and Proposition 9.22.5, which have had no outside reading, to Lemma 9.9.1, whose part 1 cites [Kap42], and, in part 5, to Theorem 9.4.10. We do not decide $\tau(F)$.
+Status: an example of this project from the tnbc research notes, checked by the referee report on them, with the repair R2 of the report: the big field is $k((u^G))$, and Lemma 9.9.1 replaces a direct proof of part 2. It is relative to Example 9.31.12 and Proposition 9.22.5, which have had no outside reading, to Lemma 9.9.1, whose part 1 cites [Kap42], and, in part 5, to Theorem 9.4.10. We do not decide $\tau(F)$. Example 9.94.5, part 2, decides the open questions: (C) fails, $\tau(F) = 2$, and so $F \not\subseteq \operatorname{cl}(t_2)$.
 
 This statement is not in Lean.
 

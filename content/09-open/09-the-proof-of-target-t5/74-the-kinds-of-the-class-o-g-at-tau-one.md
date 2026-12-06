@@ -36,7 +36,7 @@ We use the words of the Setting of Section 9.66: dense and good elements, condit
 4. GAP$_m$ is the statement: M($F$) holds for each pair $(F, x) \in (\mathrm O)_G$ with this $m$. By Proposition 9.66.2, part 2, it is the statement that M holds on all pairs of Setting G with $\tau_x(F) = 1$.
 5. A pair of kind (K4) is of kind (K4a) if $F^h$ has no henselian presentation. It is of kind (K4b) if $F^h$ has a henselian presentation, but none with M.
 
-Status: definitions of this project from the gapk research notes, checked by the referee report on them, with its repairs R10 and R13.
+Status: definitions of this project from the gapk research notes, checked by the referee report on them, with its repairs R10 and R13. By Corollary 9.94.9, part 2, (TERM)$_{(\mathrm O),\tau=1}$ holds if and only if (O) has no field with $\tau = 1$.
 
 This statement is not in Lean.
 
@@ -90,7 +90,7 @@ Cell 2 does occur in this lemma. On $(\mathrm O)_G$, the second coordinate of ea
 2. $u \notin F$. For each $s \in F$ with $\nu(s - v) > \operatorname{dist}(v, K_0(u)^{ac})$, the pair $(s, u)$ is in configuration (R), and so in configuration (R\*).
 3. The pair $(F, x)$ has kind (K1) or kind (K2).
 
-Status: a result of this project from the gapk research notes, checked by the referee report on them, with its repair R2. Parts 1 and 2 are Corollary 9.66.9, part 2, and Corollary 9.66.11, part 2. What is new is the reading as a presentation with M that is not bi-closed, and part 3.
+Status: a result of this project from the gapk research notes, checked by the referee report on them, with its repair R2. Parts 1 and 2 are Corollary 9.66.9, part 2, and Corollary 9.66.11, part 2. What is new is the reading as a presentation with M that is not bi-closed, and part 3. Section 9.94 shows that no pair of $(\mathrm O)_G$ has a henselian good pair, so the hypothesis is never met (Corollary 9.94.11, part 4).
 
 This statement is not in Lean.
 

@@ -56,7 +56,7 @@ The next proposition says which data really need (SEP), and how a single step at
    - If $n_0 = 1$, then $L = h(k(x, \theta', z))$.
    - If $z \in L$, the field $B = h(k(x, z))$ is separable-algebraically maximal, and $L/B$ is separable, then $L = h(k(x, z, V))$ for some $V \in L$.
 
-Status: a result of this project from the sep research notes, checked by the referee report on them, with its repair R5: part 3 names the descent and its three hypotheses. Part 1 rests on Theorem 9.51.2, and so on Section 9.10, which has had no outside reading.
+Status: a result of this project from the sep research notes, checked by the referee report on them, with its repair R5: part 3 names the descent and its three hypotheses. Part 1 rests on Theorem 9.51.2, and so on Section 9.10, which has had no outside reading. Section 9.94 shows that the class of data in part 1 is empty, so (SEP)$_{\tau=1}$ holds (Corollary 9.94.11, part 3).
 
 This statement is not in Lean.
 
@@ -166,7 +166,7 @@ This statement is not in Lean.
    - M($F_{ex}$) holds (Corollary 9.79.5, part 3), so $F_{ex}$ does not lie in (O) (Corollary 9.71.11, part 3);
    - if the hypothesis of part 2 holds too, then (TERM)$'$ of Definition 9.79.8 holds, and with (EX-O) the class (O) is empty and T5-R holds (Proposition 9.79.9, part 3).
 
-Status: a result of this project from the sep research notes, checked by the referee report on them, with its repair R6 in part 2: $s_1$ is transcendental over $K_0$, which Theorem 9.59.4 needs. Part 4 is not the form of the notes. The notes derived (TERM) on all data of T5-R with $\tau = 1$, and the repairs R7 and R8 of the report keep (TERM) on the data of pure Type I with $\tau = 1$. Both forms are refuted by $F_{ex}$, which is of pure Type I, lies in cell 4, and has no henselian good pair (Corollaries 9.79.3 and 9.79.5). So part 4 is restricted to (O) and stated with (TERM)$_{(\mathrm O),\tau=1}$. All parts are relative as Theorem 9.76.3 is.
+Status: a result of this project from the sep research notes, checked by the referee report on them, with its repair R6 in part 2: $s_1$ is transcendental over $K_0$, which Theorem 9.59.4 needs. Part 4 is not the form of the notes. The notes derived (TERM) on all data of T5-R with $\tau = 1$, and the repairs R7 and R8 of the report keep (TERM) on the data of pure Type I with $\tau = 1$. Both forms are refuted by $F_{ex}$, which is of pure Type I, lies in cell 4, and has no henselian good pair (Corollaries 9.79.3 and 9.79.5). So part 4 is restricted to (O) and stated with (TERM)$_{(\mathrm O),\tau=1}$. All parts are relative as Theorem 9.76.3 is. Section 9.94 shows that the conclusion of part 3 holds with no hypothesis, and that the conclusion of part 4 says that (O) has no field with $\tau = 1$ (Corollary 9.94.9, part 2, and Corollary 9.94.11, part 3).
 
 This statement is not in Lean.
 

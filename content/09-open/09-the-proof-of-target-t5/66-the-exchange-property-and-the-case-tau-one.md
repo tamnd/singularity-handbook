@@ -234,7 +234,7 @@ A pair $(u, v)$ is in *configuration (R)* if it satisfies the hypotheses of Theo
    - (2a) If $t'_1 \in F$, then $(K_0(t'_1), t'_2)$ is a datum of Theorem 9.4.6, and M($F$) holds.
    - (2b) Let $t'_1 \notin F$, and let $s \in F$ with $\nu(s - t'_2) > \Lambda$. Then $h(K_0(t'_1, s)) = F^h$, $s$ is good over $K_0(t'_1)$, and M($K_0(t'_1, s)$) holds. The pair $(s, t'_1)$ satisfies conditions 1 to 3 of Definition 9.4.19 in case (b), and it fails condition 4. Case (b1) of Theorem 9.66.8 does not occur for it. So (C) holds at an element of $F$ and M($F$) holds, or $(s, t'_1)$ is in configuration (R).
 
-Status: a result of this project from the gap1 research notes, checked by the referee report on them, with the repair R2 of the report: M($K_0(t'_1, t'_2)$) comes from Step A in Setting G. Part 1 corrects the reason given in the first version of Remark 9.60.14.
+Status: a result of this project from the gap1 research notes, checked by the referee report on them, with the repair R2 of the report: M($K_0(t'_1, t'_2)$) comes from Step A in Setting G. Part 1 corrects the reason given in the first version of Remark 9.60.14. On $(\mathrm O)_G$ part 2 has no instance: no pair of $(\mathrm O)_G$ has a henselian good pair (Corollary 9.94.11, part 4).
 
 This statement is not in Lean.
 
@@ -316,7 +316,7 @@ The property (EX-O). (EX-O) is the statement: for each datum of T5-R whose field
 3. $\operatorname{cl}(t'_1) \subsetneq \operatorname{cl}(t'_2) = \operatorname{cl}(t_2)$. There is an isometric field isomorphism of $\operatorname{cl}(t'_1)$ onto $\operatorname{cl}(t_2)$ that is the identity on $\operatorname{cl}(\emptyset)$. Its inverse $\varphi$ is an isometric field embedding of $\operatorname{cl}(t_2)$ into itself over $\operatorname{cl}(\emptyset)$ with the image $\operatorname{cl}(t'_1)$. So $\varphi$ is not surjective, and $\varphi(t'_2)$ is algebraic over $K_0(t'_1)$.
 4. The closure form of part 3 holds for any pair. Let $y, w \in \mathbb{M}$ with $y \in \operatorname{cl}(w) \setminus \operatorname{cl}(\emptyset)$, and put $\lambda_y = \operatorname{dist}(y, \operatorname{cl}(\emptyset))$. Then $\lambda_y < \infty$, $w$ is transcendental over $K_0$, and there is $a \in K_0(w)^{ac}$ with $\nu(y - a) > \lambda_y$. For each such $a$, $\operatorname{cl}(a) = \operatorname{cl}(w) \supseteq \operatorname{cl}(y)$, and there is an isometric field isomorphism $\hat\psi \colon \operatorname{cl}(y) \to \operatorname{cl}(w)$ with $\hat\psi = \mathrm{id}$ on $\operatorname{cl}(\emptyset)$ and $\hat\psi(y) = a$. Also $w \in \operatorname{cl}(y)$ if and only if $\operatorname{cl}(y) = \operatorname{cl}(w)$. If $w \notin \operatorname{cl}(y)$, then $\varphi = \hat\psi^{-1}$ is an isometric field embedding of $\operatorname{cl}(w)$ into itself over $\operatorname{cl}(\emptyset)$, and it is not surjective. The element $\varphi(w)$ is algebraic over $K_0(y)$ and transcendental over $K_0$.
 
-Status: parts 1 and 2 are a result of this project from the gap1 research notes, checked by the referee report on them, which gives the direct form of part 1. Parts 3 and 4, the closure form, are a result of this project from the ex research notes, checked by the referee report on them. The proof of part 4 is the proof of Proposition 9.55.3, parts 1 to 4, and it uses only $y \in \operatorname{cl}(w) \setminus \operatorname{cl}(\emptyset)$. It has the cited input of Lemma 9.8.3, which is known after [Te].
+Status: parts 1 and 2 are a result of this project from the gap1 research notes, checked by the referee report on them, which gives the direct form of part 1. Parts 3 and 4, the closure form, are a result of this project from the ex research notes, checked by the referee report on them. The proof of part 4 is the proof of Proposition 9.55.3, parts 1 to 4, and it uses only $y \in \operatorname{cl}(w) \setminus \operatorname{cl}(\emptyset)$. It has the cited input of Lemma 9.8.3, which is known after [Te]. Section 9.94 shows that the hypothesis is never met: no field of (O) with $\tau = 1$ has a henselian good pair (Corollary 9.94.9, part 1).
 
 This statement is not in Lean.
 
@@ -337,7 +337,7 @@ So the isometry type of $\operatorname{cl}(y)$ over $\operatorname{cl}(\emptyset
 1. (EX-O) implies (N1).
 2. (EX-O), together with (TERM) at each field of (O) with $\tau(F) = 1$, implies that (O) has no field with $\tau(F) = 1$. With Corollary 9.60.7, part 3, (EX-O) together with (TERM) on all data of T5-R implies that (O) is empty, and then T5-R holds (Theorem 9.46.5, parts 1 and 3).
 
-Status: a result of this project from the gap1 research notes, checked by the referee report on them, with its repair R3, and with the hypothesis restricted to (EX-O) by the ex research notes and their referee report. (EX-O) is open. The exchange property for all data of T5-R with $\tau = 1$ is false (Theorem 9.71.8). The hypothesis of the second sentence of part 2 is false, because (TERM) fails at the field $F_{ex}$ of Section 9.71 (Corollary 9.79.5). Its proof uses (TERM) only on (O) with $\tau = 1$ and on $\tau = 2$, and Proposition 9.79.9, part 3, states it in this form.
+Status: a result of this project from the gap1 research notes, checked by the referee report on them, with its repair R3, and with the hypothesis restricted to (EX-O) by the ex research notes and their referee report. (EX-O) is open. The exchange property for all data of T5-R with $\tau = 1$ is false (Theorem 9.71.8). The hypothesis of the second sentence of part 2 is false, because (TERM) fails at the field $F_{ex}$ of Section 9.71 (Corollary 9.79.5). Its proof uses (TERM) only on (O) with $\tau = 1$ and on $\tau = 2$, and Proposition 9.79.9, part 3, states it in this form. By Corollary 9.94.9, part 2, the hypothesis (TERM) alone is equivalent to the conclusion of part 2, so (EX-O) is superfluous there.
 
 This statement is not in Lean.
 
@@ -355,7 +355,7 @@ The exchange property fails over complete bases, by the construction of Temkin [
 
 **Corollary 9.66.15 (Question 3.59.15 at $\tau = 1$ carries (N1) and (N2)).** Assume that Question 3.59.15 has a positive answer for each field $F$ of the data of T5-R with $\tau(F) = 1$ and each field $F'$ with $F \subseteq F' \subseteq F^h$ and $F'/F$ finite. Assume that (TERM) holds at each field of (O1). Then M holds on each field of (O) with $\tau(F) = 1$, so (N1) and (N2) hold. Conversely, let $F$ be a field of (O1) whose data are not bi-closed, and let $F^h$ have a henselian presentation $t'$ with M. Then Question 3.59.15 has a negative answer for $F \subseteq F(t'_1, t'_2)$.
 
-Status: a result of this project from the gap1 research notes, checked by the referee report on them, in the strong form R4 of the report.
+Status: a result of this project from the gap1 research notes, checked by the referee report on them, in the strong form R4 of the report. By Corollary 9.94.9, part 1, the hypothesis of the first claim holds only if (O1) is empty.
 
 This statement is not in Lean.
 

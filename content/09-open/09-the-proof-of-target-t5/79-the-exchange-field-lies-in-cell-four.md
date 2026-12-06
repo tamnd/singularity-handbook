@@ -61,7 +61,7 @@ Proposition 9.71.13, part 4, gives $\operatorname{cl}(v) = \operatorname{cl}(t_2
 
 Then $F^h$ has no henselian good pair. All four hypotheses hold for $F_{ex}$, by (F1) to (F4).
 
-Status: a result of this project from the mfex research notes, checked by the referee report on their core part, which found it correct.
+Status: a result of this project from the mfex research notes, checked by the referee report on their core part, which found it correct. Corollary 9.94.10 shows that the theorem holds with the hypotheses (i) and (iii) only.
 
 Lean: `Singularity.T5ExchangeFailure.not_isHenselianGoodPair` and `Singularity.T5ExchangeFailure.not_exists_isHenselianGoodPair` (tamnd/singularity-lean#1154). The Lean form takes (i) to (iv), with $\lambda_1 < \infty$, as the predicate `Singularity.T5ExchangeFailure.IsExchangeFailureField`. It states (iii) with the Lean form of (C) at each $t \in \Omega$ (`Singularity.T4ClosureForm.IsCompleteOverFirstLevelIn`), and (iv) as `Singularity.T5ExchangeFailure.IsAlgebraicPartInfinite`. It uses two hypotheses: Theorem 9.8.4 as `Singularity.T5HenselDescent.TwoAgainstOne`, and Theorem 9.4.10, part A4, as `Singularity.T5ExchangeFailure.HenselizationRelAlgClosed`. The named statement `Singularity.T5ExchangeFailure.ExchangeFailureFieldExists` states that a field with (F1) to (F4) exists. The construction of $F_{ex}$ is in Lean in part, in a field of Hahn series (Section 9.71): `Singularity.T5ExchangeFailureHahn.exchangeFailureFieldExists_of_leaves` proves `ExchangeFailureFieldExists` from four named statements, `CriterionPartThree` (Theorem 9.11.3, part 3), `AlgebraicPartSeparable` (Theorem 9.16.2, part 1), `AlgebraicPartLinearDisjoint` (Theorem 9.16.2, part 3, the first claim) and `SecondLevelTowerDegree` (Theorem 9.71.9, part 2), which are not proved (tamnd/singularity-lean#1203). The Lean line of Theorem 9.71.8 gives the steps.
 
@@ -151,7 +151,7 @@ This statement is not in Lean.
 3. (EX-O) and (TERM)$'$ together imply that (O) is empty, and then T5-R holds.
 4. (WSLE) holds if and only if (O) is empty.
 
-Status: a result of this project from the referee report on the core part of the mfex research notes, its repairs R1 and R9 and its Section 6.
+Status: a result of this project from the referee report on the core part of the mfex research notes, its repairs R1 and R9 and its Section 6. By Corollary 9.94.9, part 4, part 3 holds without (EX-O).
 
 This statement is not in Lean.
 
