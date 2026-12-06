@@ -16,7 +16,7 @@ This section states the sub-targets of G10 that are in Lean, and it gives the st
 | G10.2, log-Jacobian theory | not stated as one proposition | parts proved (Section 10.3) |
 | G10.3, the containment | `ContainmentInDim` | proved on paper (Section 10.4), not in Lean |
 | G10.4, the toroidal end case | not stated | open |
-| G10.5, the monomial case | `MonomialCaseInDim` | known for $n \le 3$, open for $n \ge 4$ |
+| G10.5, the monomial case | `MonomialCaseInDim` | known for $n \le 3$, open for $n \ge 4$; Theorem B proved on paper (Section 10.6) |
 | G10.8, kangaroo control | `MohBoundInDim` | proved, in Lean (Section 10.2) |
 | G10.9, degree $p$ covers | `DegreePCoverResolutionInDim` | known for $n \le 3$, open for $n \ge 4$ |
 | G10 | `Singularity.General.G10` | open for $n \ge 3$ |
@@ -89,7 +89,7 @@ Let $\mathrm{LogRes}_n$ be the statement: for each $(Y, E)$ as above of dimensio
 
 **Corollary 10.5.9 (reduction to the monomial case).** Assume $\mathrm{LogRes}_n$. Then for each $(Y, E, f)$ of dimension $n$, with $f$ not a $p$-th power on any open set, there is a sequence of blowups as in Corollary 10.4.9, with centres over $\operatorname{Crit}(f)$, after which the monomial case holds.
 
-Status: proved here, as an implication; project note 39, Corollary 4.5, with the correction of the referee report 39a that $Z$ must be nowhere dense. $\mathrm{LogRes}_n$ is known for $n \le 3$ and is open for $n \ge 4$ in general. Theorem 10.4.5 is not used.
+Status: proved here, as an implication; project note 39, Corollary 4.5, with the correction of the referee report 39a that $Z$ must be nowhere dense. $\mathrm{LogRes}_n$ is known for $n \le 3$ from [CJS20], but we did not check the condition of normal crossings on the centres or the case with a boundary; it is open for $n \ge 4$ in general (Problem 10.6.25). Theorem 10.4.5 is not used.
 
 Lean: not in Lean.
 
@@ -97,17 +97,13 @@ Lean: not in Lean.
 
 So, for $e = 1$, the hard part of G10.5 is after the monomial case is reached. If $\Theta_E(f)$ is principalized by blowups with centres in its zero locus, Corollary 10.4.9 gives the sandwich $x^{\gamma + \mu} \in \Theta_k \subseteq (x^\gamma)$ at each point. The residual ideal $J_k = \Theta_k : x^\gamma$ contains $x^\mu$, and $\mu$ comes only from the centres that are not combinatorial. What remains is to make $J_k$ equal to $(1)$.
 
-The following results of project note 39, Section 5, are not proved in this handbook.
-
-- *Theorem B.* At a point where the boundary has $s$ components through it, write $f = u x^r$ with $u$ a unit and take a clean representative $u_c$ of $u$. If $u_c$ is $\Theta$-non-degenerate (no compact face of the Newton polyhedron of $u_c$ in the boundary variables has an initial form whose log derivatives have a common zero in the torus), then combinatorial blowups make $\Theta$ principal monomial over the point. Status: claimed in project note 39, Theorem B, with [Gow05] as input; not checked here.
-- *Proposition 5.2 and Corollary 5.3* (the converse at points where $s = n$). Status: claimed in project note 39. The referee report 39a finds a gap in the proof of Proposition 5.2 and proposes a repair. We treat both as open.
-- *Proposition 5.4* (degenerate faces). A face with two classes of exponents modulo $p$ is degenerate if and only if the classes are linearly dependent over $\mathbb{F}_p$. Status: claimed in project note 39; not checked here.
+Section 10.6 treats this step. It proves Theorem B of project note 39 (Theorem 10.6.10): if the clean representative $u_c$ of the unit is $\Theta$-non-degenerate at a point, then combinatorial blowups make $\Theta$ principal monomial over a neighbourhood of the point. It also proves the converse at the points where $s = n$ (Proposition 10.6.11 and Corollary 10.6.12), with the repair of the referee report 39a, and the description of degenerate faces (Proposition 10.6.13). All of these are proved on paper, after the fixes F10 to F17 of the referee report 39a.
 
 **Problem 10.5.10 (R1$'$, degenerate faces at $n = 4$).** Let $n = 4$, $e = 1$, and assume the monomial case near $y$. Then there is a finite sequence of blowups with centres in the locus where $\Theta$ is not principal monomial, after which $u_c$ is $\Theta$-non-degenerate at every point over $y$.
 
-Status: open; project note 39, Section 5.4. With Theorem B it would give G10.5 for $n = 4$ and $e = 1$. Two candidates for an invariant fail: the order of $J$ can increase at curve centres when (H2) fails (Example 10.3.16), and the number of degenerate faces is not monotone. The comparison of $\Theta$-non-degeneracy with the strong monomial case of [BenV13, Definition 8.4] and the tight monomial case of [KM16, Definition 7] is open. Kawanoue and Matsuki prove the termination of their monomial case for ambient dimension $3$, that is, $n = 2$ [KM16, Theorem 1].
+Status: open; project note 39, Section 5.4. With Theorem B it would give G10.5 for $n = 4$ and $e = 1$. Two candidates for an invariant fail: the order of $J$ can increase at curve centres when (H2) fails (Example 10.3.16), and the number of degenerate faces is not monotone. The comparison of $\Theta$-non-degeneracy with the strong monomial case of [BenV13, Definition 8.4] and the tight monomial case of [KM16, Definition 7] is open (Problem 10.6.23). Kawanoue and Matsuki prove the termination of their monomial case for ambient dimension $3$, that is, $n = 2$ [KM16, Theorem 1].
 
-The chain of implications is the following. $\mathrm{LogRes}_n$ gives the monomial case (Corollary 10.5.9, proved). After that, G10.5 gives a sequence of $\mathrm{IB}$ centres that ends with $\Theta$ principal monomial. The composite sequence reaches the end condition of $\mathrm{IB}_n$, but its first part need not consist of $\mathrm{IB}$ centres, so it does not give `CossartIBInDim` as stated. Whether all the centres can be chosen as $\mathrm{IB}$ centres, and inside the image of the singular locus of $z^p + g = 0$, is open (project issue G10-21). $\mathrm{IB}_n$ and G10.4 give $\mathrm{PIRes}_n$, and $\mathrm{PIRes}_n$ with the existence of purely inseparable regular alterations ($\mathrm{AO}_n$, target G9.9) gives G0 in dimension $n$. These two steps are claims of the project target tree (project note 20, items G9.9 and G2.4), not proved here.
+The chain of implications is the following. $\mathrm{LogRes}_n$ gives the monomial case (Corollary 10.5.9, proved). After that, G10.5 gives a sequence of $\mathrm{IB}$ centres that ends with $\Theta$ principal monomial. The composite sequence reaches the end condition of $\mathrm{IB}_n$, but its first part need not consist of $\mathrm{IB}$ centres, so it does not give `CossartIBInDim` as stated. Whether all the centres can be chosen as $\mathrm{IB}$ centres is open. They cannot all be chosen inside the image of the singular locus of $z^p + g = 0$: Example 10.6.17 needs a centre outside it, and Example 10.6.18 shows that the effect on $X$ is not an isomorphism over the regular locus. Remark 10.6.19 records the consequence (project issue G10-21). The end form that G10.5 gives is the form $x^r$ or $x^r x_j$ of Proposition 10.3.17, up to a unit and $p$-th powers. $\mathrm{IB}_n$ and G10.4 give $\mathrm{PIRes}_n$, and $\mathrm{PIRes}_n$ with the existence of purely inseparable regular alterations ($\mathrm{AO}_n$, target G9.9) gives G0 in dimension $n$. These two steps are claims of the project target tree (project note 20, items G9.9 and G2.4), not proved here.
 
 ### G10.9: degree $p$ covers
 
@@ -138,7 +134,7 @@ Status: open for $n \ge 3$ in the form with permissible centres; for $n \le 2$ c
 
 - G10.1 ($\mathrm{IB}_n$, `CossartIBInDim`): open for $n \ge 4$; cited for $n \le 3$.
 - G10.3 (`ContainmentInDim`): proved on paper (Section 10.4); not in Lean.
-- G10.5 (`MonomialCaseInDim`): open for $n \ge 4$. Propositions 10.5.6 to 10.5.8 and Corollary 10.5.9: proved here. Theorem B and Propositions 5.2 to 5.4 of project note 39: not checked here; Proposition 5.2 has a gap (referee report 39a), so it is open. R1$'$: open.
+- G10.5 (`MonomialCaseInDim`): open for $n \ge 4$. Propositions 10.5.6 to 10.5.8 and Corollary 10.5.9: proved here. Theorem B and Propositions 5.2 to 5.4 of project note 39: proved on paper in Section 10.6 (Theorem 10.6.10, Proposition 10.6.11, Corollary 10.6.12, Proposition 10.6.13), with the fixes of the referee report 39a. R1$'$: open. The globalization of Theorem B (Problem 10.6.22) and the comparison with [BenV13] and [KM16] (Problem 10.6.23): open.
 - G10.9 (`DegreePCoverResolutionInDim`, `PIResolutionInDim`): open for $n \ge 4$; cited for $n \le 3$.
 - G10.4: open, no Lean statement. G10.8: proved (Section 10.2). G10: open.
 - All the Lean names of this section are on main, not yet in a release.
