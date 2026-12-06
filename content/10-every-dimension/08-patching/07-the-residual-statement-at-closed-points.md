@@ -117,7 +117,7 @@ Status: proved here, given Lemma 8.3.2 and Theorem 8.6.1.
 
 3. This follows from part 2 and Proposition 8.7.10. $\square$
 
-The condition $(\mathrm{C}^4_{\mathrm{rel}})$ is open. Section 8.11 explains why the dimension 3 argument does not reach it, and what Volume 9, Theorem 3.24.20, says about it.
+The condition $(\mathrm{C}^4_{\mathrm{rel}})$ is false in general. Theorem 8.12.14 gives an input in dimension 4, over every field, for which $(\mathrm{C}^4_{\mathrm{rel}})$ fails for every strong $\varphi$. So the hypothesis of part 3 fails for some inputs, and part 3 does not give $\mathrm{RelRes}_{4, \mathrm{closed}}$. That input has a repair, so it is not a counterexample to $\mathrm{RelRes}_{4, \mathrm{closed}}$. We expect that $(\mathrm{C}^n_{\mathrm{rel}})$ also fails for some input when $n \ge 5$, but a product with an affine space is not an input, and we did not check a construction [U]. Section 8.11 explains why the dimension 3 argument does not reach $(\mathrm{C}^4_{\mathrm{rel}})$, and Section 8.12 replaces the condition by the extension problem $\mathrm{Ext}^{\mathrm{c3}}_4$.
 
 ### Exercises
 
@@ -139,7 +139,7 @@ The condition $(\mathrm{C}^4_{\mathrm{rel}})$ is open. Section 8.11 explains why
 - Lemma 8.7.3 and Proposition 8.7.10 are proved here.
 - Proposition 8.7.4 is proved here, given $\mathrm{H}(p, n - 1)$.
 - Theorem 8.7.8 is proved here, given [CP19, Propositions 4.2 and 4.4], over every field.
-- Proposition 8.7.11 is proved here. The condition $(\mathrm{C}^n_{\mathrm{rel}})$ is open for $n \ge 4$.
+- Proposition 8.7.11 is proved here. The condition $(\mathrm{C}^4_{\mathrm{rel}})$ fails for some inputs (Theorem 8.12.14), so the hypothesis of part 3 is false in general for $n = 4$. For $n \ge 5$ we expect the same [U].
 - None of these results is in Lean. The definitions are planned in tamnd/singularity-lean#1320, and the reduction to closed points in tamnd/singularity-lean#1322.
 
 ### Notes and references
