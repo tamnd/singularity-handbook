@@ -356,7 +356,7 @@ This statement is not in Lean.
 **Remark 9.104.16 (the status of T5).**
 
 1. T5-R. The critical path does not change. Corollary 9.101.27 and CP2' (Corollary 9.100.17, part 2) use no [KT18]. CP3' stays equivalent to (N1) together with M on R_bi (Corollary 9.101.27, part 4). If $F_\pi$ lies in (O) and $p = 2$, then Corollary 9.80.16, part 5, allows $F_\pi \in$ (O1-W, disc) with bi-closed data. So $F_\pi$ with $p = 2$ is a candidate for the class R_bi of Definition 9.101.1, part 2. We do not decide this. Section 9.105 supersedes this item: under the hypotheses of Corollary 9.105.27, $F_\pi$ with $p = 2$ is not in R_bi, and R_bi has no known member (Corollary 9.105.53). Status note: Section 9.107 removes the hypotheses: for every $p$ and every admissible choice, $F_\pi$ is not in R_bi (Corollary 9.107.56).
-2. T5-HR. The reduction of T5-HR to (SEP) and (SEP-NG) in Section 9.99 stands. (SEP-NG)$_{\tau=1}$ is proved at $\delta = 1$ (Corollary 9.103.14) and on the Krasner class (Proposition 9.102.24). It is open at the NG bases with $\tau = 1$ and $\delta = 2$ outside the Krasner class. (HR-R)$_{\tau=1}$ is proved at $\delta = 1$ (Theorem 9.103.15) and is open at $\delta = 2$. The remaining gap is the class of Corollary 9.103.20, part 3: the NG bases with $\tau = 1$ and $\delta = 2$ at which the algebraic part is dense in neither order. For $p = 2$, $F_\pi$ is in this class if the density fails in the order $(t_1, t_2)$. (SEP) and the case $\tau = 2$ do not change. Status note: for each choice with (Q) of Definition 9.104.5, which includes each choice with $q_n = 2$, the density holds in the order $(t_1, t_2)$ and (SEP-NG) holds at $F_\pi$ (Corollary 9.107.55, part 5, with Corollary 9.105.27, parts 1 and 3).
+2. T5-HR. The reduction of T5-HR to (SEP) and (SEP-NG) in Section 9.99 stands. (SEP-NG)$_{\tau=1}$ is proved at $\delta = 1$ (Corollary 9.103.14) and on the Krasner class (Proposition 9.102.24). It is open at the NG bases with $\tau = 1$ and $\delta = 2$ outside the Krasner class. (HR-R)$_{\tau=1}$ is proved at $\delta = 1$ (Theorem 9.103.15) and is open at $\delta = 2$. The remaining gap is the class of Corollary 9.103.20, part 3: the NG bases with $\tau = 1$ and $\delta = 2$ at which the algebraic part is dense in neither order. For $p = 2$, $F_\pi$ is in this class if the density fails in the order $(t_1, t_2)$. (SEP) and the case $\tau = 2$ do not change. Status note: for each choice with (Q) of Definition 9.104.5, which includes each choice with $q_n = 2$, the density holds in the order $(t_1, t_2)$ and (SEP-NG) holds at $F_\pi$ (Corollary 9.107.55, part 5, with Corollary 9.105.27, parts 1 and 3). Status note (Section 9.112): (SEP-NG)$_{\tau=1}$ and (HR-R)$_{\tau=1}$ now hold at every $\delta$ (Theorem 9.112.9 and Corollary 9.112.11). The gap of Corollary 9.103.20, part 3, is closed.
 3. Theorem 9.102.17, in its general part, and Corollary 9.102.18 rest on [KT18, Lemma 2.4]. By Remark 9.104.11 they lose this basis. Their claims are true by other proofs at $\delta = 1$ and in the cases listed in Remark 9.104.17, and open otherwise.
 
 Status: a remark of this project from the deficit-two note, checked by this project's referee reports on the deficit-two note.
@@ -375,7 +375,7 @@ This statement is not in Lean.
 | 9.99 and 9.102 | Theorem 9.102.17 at $\delta = 1$, on (O1-K) and its swaps, on the Krasner class and at $F_{ex}$; Corollary 9.102.18 at $\delta = 1$; Proposition 9.102.24, Theorem 9.102.25 and Corollary 9.102.26; Question 9.102.34, first part (yes, Corollary 9.104.14); Question 9.99.18 at $\delta = 1$ | (LOC*) | Theorem 9.102.17 and Corollary 9.102.18 at $\delta = 2$ outside the Krasner class; Question 9.99.18 at $\delta = 2$; Questions 9.102.33 and 9.102.35 |
 | 9.103 | all numbered statements; Question 9.103.22 has the answer yes (Theorem 9.104.8) | the last sentence of Question 9.103.22 and item 1 of "What stays open" (Remark 9.104.15) | none |
 
-Corollary 9.102.27 is vacuous now: its hypothesis (LOC*) is false. Its conclusion is true at $\delta = 1$ and open at $\delta = 2$.
+Corollary 9.102.27 is vacuous now: its hypothesis (LOC*) is false. Its conclusion is true at $\delta = 1$ and open at $\delta = 2$. Status note (Section 9.112): the conclusion of Corollary 9.102.27 now holds at $\delta = 2$ too, and the entries of the column "Open" in the row of Sections 9.99 and 9.102 on Theorem 9.102.17, Corollary 9.102.18 and Question 9.99.18 are closed (Theorem 9.112.9 and Corollary 9.112.11). Questions 9.102.33 and 9.102.35 stay open, but (SEP-NG) no longer needs them.
 
 Status: a remark of this project, from the list of the report on the consequences, which is one of this project's referee reports on the deficit-two note, as its repair R6, which we apply. The classification of each entry is that of the report.
 
@@ -383,11 +383,11 @@ This statement is not in Lean.
 
 ### What stays open
 
-1. (SEP-NG)$_{\tau=1}$ and (HR-R)$_{\tau=1}$ at the NG bases with $\delta = 2$ at which the algebraic part is dense in neither order (Corollary 9.103.20, part 3). For $p = 2$, $F_\pi$ may be such a base. Status note: for each choice with (Q) of Definition 9.104.5, which includes each choice with $q_n = 2$, it is not such a base: $A(U)$ is dense in the order $(t_1, t_2)$, and (SEP-NG) holds at $F_\pi$ (Corollary 9.107.55, part 5, with Corollary 9.105.27, parts 1 and 3). For the choices that fail (Q), see item 4.
+1. (SEP-NG)$_{\tau=1}$ and (HR-R)$_{\tau=1}$ at the NG bases with $\delta = 2$ at which the algebraic part is dense in neither order (Corollary 9.103.20, part 3). For $p = 2$, $F_\pi$ may be such a base. Status note: for each choice with (Q) of Definition 9.104.5, which includes each choice with $q_n = 2$, it is not such a base: $A(U)$ is dense in the order $(t_1, t_2)$, and (SEP-NG) holds at $F_\pi$ (Corollary 9.107.55, part 5, with Corollary 9.105.27, parts 1 and 3). For the choices that fail (Q), see item 4. Status note (Section 9.112): closed for every NG base with $\tau = 1$ by Theorem 9.112.9 and Corollary 9.112.11.
 2. Whether $t_1$ is Krasner approximable over $L$ at $F_\pi$ for $p = 2$, and whether $A(U)$ is dense in the order $(t_1, t_2)$. Status note: the first question has the answer yes for every admissible choice (Theorem 9.107.54), and then $S_L$ is dense in $\hat F_\pi$ (Corollary 9.107.55, part 1). The second question has the answer yes for each choice with (Q) of Definition 9.104.5, which includes each choice with $q_n = 2$ (Corollary 9.107.55, part 5, with Corollary 9.105.27, part 1).
 3. Whether $F_\pi$ lies in (O). A positive answer would answer Question 9.101.10 with yes, and it would refute Corollary 9.15.18, parts 1 and 2, on (O).
 4. The choices that fail (Q), for example $q = (p^2, p, p, \dots)$. We do not know whether $s_1 \in \hat F_\pi$ there.
-5. The entries in the column "Open" of Remark 9.104.17.
+5. The entries in the column "Open" of Remark 9.104.17. Status note (Section 9.112): the entries on Theorem 9.102.17, Corollary 9.102.18 and Question 9.99.18 are closed by Section 9.112.
 6. The Lean form of this section.
 
 ### Exercises
@@ -403,7 +403,7 @@ This statement is not in Lean.
 
 ### What this section does not prove
 
-1. It does not prove (SEP-NG)$_{\tau=1}$ or (HR-R)$_{\tau=1}$ at the NG bases with $\delta = 2$ outside the Krasner class, and it does not refute them.
+1. It does not prove (SEP-NG)$_{\tau=1}$ or (HR-R)$_{\tau=1}$ at the NG bases with $\delta = 2$ outside the Krasner class, and it does not refute them. Status note (Section 9.112): Theorem 9.112.9 and Corollary 9.112.11 prove them.
 2. It does not decide whether $F_\pi$ lies in (O), and it does not answer Question 9.101.10.
 3. It does not decide whether M($F_\pi$) or (SEP-NG) at $F_\pi$ holds for $p = 2$. Status note: for $p = 2$, M($F_\pi$) holds for every admissible choice (Corollary 9.107.55, part 2), and (SEP-NG) holds at $F_\pi$ for each choice with (Q) of Definition 9.104.5, which includes each choice with $q_n = 2$ (Corollary 9.107.55, part 5, with Corollary 9.105.27, part 3).
 4. It does not prove a characterization of $\delta(F_\pi) = 2$ for general admissible choices.
