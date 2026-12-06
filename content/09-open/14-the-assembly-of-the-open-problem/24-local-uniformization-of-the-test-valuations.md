@@ -60,7 +60,7 @@ At $t = 0$ and $X_1 = 0$ we have $R(0) = 1$, because the exponents of $R$ for $i
 
 $$Q_1\big(U^2; U(1 + X_1)\big) = U^2X_1(2 + X_1), \qquad Q_2\big(U^2; U(1 + X_1)\big) = U^4Q_1(U; X_1)\big((X_1 + 2)^2 + U\big).$$
 
-So $E_1 = 2 + X_1$ and $E_2 = (X_1 + 2)^2 + U$, with the constant terms $2$ and $4$. For $p = 3$ these are units of $k$, and the proof below works for $\ell = 2$ and $p = 3$. We checked both identities, and the cases $(\ell, n) = (2, 3), (3, 1), (3, 2)$ and $(5, 1)$, by a computer division over $\mathbb{Z}$. For $\ell = p$ the test valuations do not exist, because $y_p$ is algebraic over $k(u)$ (Remark 14.14.1). The identity fails in the same place: the substitution turns $X^p - u^{p-1}$ into $U^{p(p-1)}\big((1 + X_1)^p - 1\big) = U^{p(p-1)}X_1^p$ in characteristic $p$, so the factor $E_1 = X_1^{p-1}$ vanishes at the origin. The $p$-th root of Lemma 14.24.6, part 5, does not exist either.
+So $E_1 = 2 + X_1$ and $E_2 = (X_1 + 2)^2 + U$, with the constant terms $2$ and $4$. For $p = 3$ these are units of $k$, and the proof below works for $\ell = 2$ and $p = 3$. We checked both identities, and the cases $(\ell, n) = (2, 3), (3, 1), (3, 2)$ and $(5, 1)$, by a computer division over $\mathbb{Z}$. For $\ell = p$ the test valuations do not exist, because $y_p$ is algebraic over $k(u)$ (Remark 14.14.1). The identity itself holds for $\ell = p$, but the unit claim fails: the substitution turns $X^p - u^{p-1}$ into $U^{p(p-1)}\big((1 + X_1)^p - 1\big) = U^{p(p-1)}X_1^p$ in characteristic $p$, so the factor $E_1 = X_1^{p-1}$ vanishes at the origin. The $p$-th root of Lemma 14.24.6, part 5, does not exist either.
 
 ### Regular local rings of $F$ along $\nu$
 
