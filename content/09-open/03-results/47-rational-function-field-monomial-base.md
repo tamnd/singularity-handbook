@@ -24,7 +24,7 @@ The next definition gives the form of monomialization that we prove. In it, $F$ 
 
 **Definition 3.47.1 (states and the property M).** A *state* of $F$ is a pair $(A, D)$. Here $A$ is a regular local ring, essentially of finite type over $k$, with fraction field $F$ and dominated by $\nu$, and $D = \{x_1, \dots, x_r\}$ is a part of a regular system of parameters of $A$. A *monomial* of $(A, D)$ is an element $vx^a$ with $v \in A^\times$ and $a \in \mathbb{Z}^r$. A *later state* of $(A, D)$ is a state $(A', D')$ with $A \subseteq A'$ such that each element of $D$ is a monomial of $(A', D')$. For $s, s' \in F^\times$ we say that $s'$ *divides* $s$ in $A$ if $s/s' \in A$. The field $F$ has the *property M($F$)* if $F$ has a state, and for each state $(A, D)$ and each finite set $\Sigma \subset F^\times$ there is a later state $(A', D')$ such that each element of $\Sigma$ is a monomial of $(A', D')$ and $\Sigma$ is totally ordered by divisibility in $A'$.
 
-This statement is not in Lean.
+Lean: `Singularity.HasPropertyM k V` (on `main`, tamnd/singularity-lean#433), with `Singularity.IsState`, `Singularity.IsMonomial` and `Singularity.IsLaterState` (Definitions 3.45.2 and 3.45.3).
 
 The exponents of a monomial can be negative. A monomial $vx^a$ of $(A, D)$ is in $A$ if $a \ge 0$, and then it is a monomial in the usual sense. Definition 3.47.1 repeats the notions of Section 3.45 (Definitions 3.45.2 and 3.45.3), so that this section can be read alone. By Lemma 3.45.6, the property M($F$) gives local uniformization of $\nu$.
 

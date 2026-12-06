@@ -43,7 +43,7 @@ In item 3 we must show that $E$ is finitely generated over $k$. Let $x = (x_1, \
 4. For $a, b \in F^\times$ we say that $a$ *divides* $b$ in $A$, and we write $a \mid b$, if $b/a \in A$. A set $\Sigma \subseteq F^\times$ is *totally ordered by divisibility* in $A$ if $a \mid b$ or $b \mid a$ in $A$ for all $a, b \in \Sigma$.
 5. A state $(A', D')$ is *later* than a state $(A, D)$ if $A \subseteq A'$ and each element of $D$ is a monomial of $(A', D')$.
 
-This statement is not in Lean.
+Lean: `Singularity.IsState`, `Singularity.IsMonomial`, `Singularity.DividesIn`, `Singularity.IsTotallyOrderedByDivisibility` and `Singularity.IsLaterState` (on `main`, tamnd/singularity-lean#433). A state is a $k$-subalgebra $A$ of $F$ with a finite set $D$, and domination is the condition that $A \subseteq \mathcal{O}_F$ and that each element of $A$ that is not a unit of $A$ has a positive value.
 
 Products and quotients of monomials of $(A, D)$ are monomials of $(A, D)$. We use three rules many times. Let $(A, D)$ be a state of $F$.
 
@@ -53,7 +53,7 @@ Products and quotients of monomials of $(A, D)$ are monomials of $(A, D)$. We us
 
 **Definition 3.45.3 (the property M).** Let $(F, \nu)$ be a valued function field over $k$. The statement M($F$) is: $F$ has a state, and for each state $(A_0, D_0)$ of $F$ and each finite set $\Sigma \subseteq F^\times$ there is a state $(A, D)$ later than $(A_0, D_0)$ such that each element of $\Sigma$ is a monomial of $(A, D)$ and $\Sigma$ is totally ordered by divisibility in $A$.
 
-This statement is not in Lean.
+Lean: `Singularity.HasPropertyM k V` (on `main`, tamnd/singularity-lean#433), for the valuation ring $V$ of $\nu$.
 
 An isomorphism of valued fields over $k$ maps states to states, monomials to monomials and later states to later states. So M is invariant under such an isomorphism.
 
