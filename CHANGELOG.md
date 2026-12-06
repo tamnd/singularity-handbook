@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.14.33] - 2026-12-06
+
 ### Added
 
 - Volume 9, Chapter 11 (The proof of Target T7): Section 11.54 (Abhyankar subfields and the tie line), on Problem 11.53.10. A subfield $K$ of codimension one with $E = K(y)$ in a field with a $p$-divisible value group has the full rational rank when $\nu(y)$ is independent of a space of dimension $m - 1$ in $\mathbb{Q}\Gamma_K$, so $\nu$ is an Abhyankar valuation on $K$ (Theorem 11.54.2). Over such a subfield, with the Abhyankar charts of Lemma 11.54.1, a leading vector with constant coefficients decides the steps, and terms of the same degree in $y$ never tie (Theorem 11.54.3). With no claim, each step over the field $E'$ of Section 11.53 whose generator has its support on one line is unobstructed, with no condition on the tie line, and so is the step for $b_1 = x_2^pUW + x_3^pV$ for all values, which answers Problem 11.53.10, part 3 (Corollary 11.54.5). The element $b_2 = x_2^pU + x_3^pV + (x_2x_3)^pW$ also gives an unobstructed step (Example 11.54.7). The ties of Section 11.53, also with $P = Q^p$, lie in one coefficient over $F'_1(z^{n_0})$ (Proposition 11.54.6). For $p \ge 5$ the element $b_3 = U + (x_2^3 + x_3^3)^pV$ has no one-term element over any such subfield that contains $F'_1$, because a smooth plane cubic is not rational (Proposition 11.54.8). Problem 11.54.9 states what stays open. No obstructed step is found, and the results are about the method. The script `tie-line_check.py` checks 53539 assertions, and an independent referee script `tie-line-referee_check.py` checks 22029 assertions. The section of solutions becomes Section 11.55.
