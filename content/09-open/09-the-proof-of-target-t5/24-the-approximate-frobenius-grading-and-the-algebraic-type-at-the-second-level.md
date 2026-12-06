@@ -267,7 +267,7 @@ This statement is not in Lean.
 
 We say that one of these statements holds for $F$ if it holds for the given data, and that it holds if it holds for all data of T5-R.
 
-Status: definitions of the Lean plan of Target T5 (boxes A4 and H8 of the plan, tamnd/singularity-lean#678), and of this section for (SEP).
+Status: definitions of the Lean plan of Target T5 (boxes A4 and H8 of the plan, tamnd/singularity-lean#678), and of this section for (SEP). Section 9.94 shows that a henselian good pair, where (C) fails, forces $[\hat F : \hat F^p] = p^{m+2}$ (Theorem 9.94.7). So (TERM) fails at each field of (O) (Corollary 9.94.9, part 3).
 
 Lean: (TERM) is `Singularity.T5Assembly.AlgebraicTypeTermination`, (PURE) is `Singularity.T5Assembly.PurelyInseparableSecondLevel`, (HR-R) is `Singularity.T5Assembly.HenselianRationalSecondLevel`, and (SLE$_w$) is `Singularity.T5Assembly.SecondLevelExchange`. The Lean statements work inside an algebraic closure $\Omega$ of $F$. The Lean plan also has `Singularity.T5Assembly.HenselianSkeleton`, which is the implication from the grading, (TERM) and (PURE) to (HR-R). Section 9.79 shows on paper that (TERM) and (SLE$_w$) are false for every prime $p$, at the field $F_{ex}$ of Section 9.71 (Corollaries 9.79.5 and 9.79.6). So `AlgebraicTypeTermination` and `SecondLevelExchange` are false, and `HenselianSkeleton` holds only because its premise is false (Remark 9.79.7). The forms on $\tau = 2$ stay open (Definition 9.79.8).
 

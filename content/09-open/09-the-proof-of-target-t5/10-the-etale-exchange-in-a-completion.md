@@ -305,7 +305,7 @@ This statement is not in Lean.
 5. Let $F$ be in (O) with $\tau(F) = 2$, let $B$ be a field with $k \subseteq B \subseteq F$ and $\operatorname{trdeg}(K_0(B)/K_0) \le 1$, and let $\eta \in F^h$ with $F \subseteq h(B(\eta))$. Then $\operatorname{dist}(\eta, B^{ac}) < \infty$, and M($B(\eta)$) does not hold.
 6. Let $F$ be in (O), and let $g = P(X) - t_1$ have a root $\eta \in F^h$ such that $z = t_2 - \eta$ is dense or of transcendental type over $K_0(\eta)$. Then $\eta \in \operatorname{cl}(t_2)$, $\eta$ is transcendental over $L_{t_2}$, and $\tau(F) = 1$.
 
-Status: a result of this project, with the cited input of Theorems 9.4.6, 9.5.22 and 9.7.2, Theorems 3.47.2, 3.57.5 and 3.58.7, Lemma 9.6.1, Propositions 9.8.6 and 9.8.8, and Theorems 9.10.9 and 9.10.13. Part 1 is a reduction. It does not prove M on (O). For the fields of Test 2 type of Section 9.20 with $P = X^2 + X$ and $\eta = \vartheta^\circ$, part 6 is vacuous: such a field lies in cell 3 (Corollary 9.20.18), and (O) is part of cell 4. The proof in this section has not had an outside reading.
+Status: a result of this project, with the cited input of Theorems 9.4.6, 9.5.22 and 9.7.2, Theorems 3.47.2, 3.57.5 and 3.58.7, Lemma 9.6.1, Propositions 9.8.6 and 9.8.8, and Theorems 9.10.9 and 9.10.13. Part 1 is a reduction. It does not prove M on (O). For the fields of Test 2 type of Section 9.20 with $P = X^2 + X$ and $\eta = \vartheta^\circ$, part 6 is vacuous: such a field lies in cell 3 (Corollary 9.20.18), and (O) is part of cell 4. The proof in this section has not had an outside reading. Section 9.94 shows that no field of (O) meets the hypotheses of part 6, so that part is vacuous on (O) (Corollary 9.94.11, part 1).
 
 This statement is not in Lean.
 

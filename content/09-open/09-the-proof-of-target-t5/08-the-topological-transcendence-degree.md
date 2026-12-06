@@ -172,7 +172,7 @@ This statement is not in Lean.
 3. If $\eta$ is separable algebraic over $L_{t_2}$, then M($F$) holds.
 4. If $\eta \in \operatorname{cl}(t_2)$, then $F \subseteq \operatorname{cl}(t_2)$ and $\tau(F) = 1$. The case that remains is: $\eta \in \operatorname{cl}(t_2)$, and $\eta$ is transcendental over $L_{t_2}$ or inseparable algebraic over $L_{t_2}$.
 
-Status: part 1 is a result of this project, with the cited input of Proposition 9.5.8 (through Theorem 9.4.6) and Theorem 9.8.9. Parts 2 and 3 restate Corollary 9.4.9 and Theorem 9.5.16 at $u = t_2$ in the language of Definition 9.8.1. The proof in this section has not had an outside reading. Whether M($F$) holds in the remaining case of part 4 is open.
+Status: part 1 is a result of this project, with the cited input of Proposition 9.5.8 (through Theorem 9.4.6) and Theorem 9.8.9. Parts 2 and 3 restate Corollary 9.4.9 and Theorem 9.5.16 at $u = t_2$ in the language of Definition 9.8.1. The proof in this section has not had an outside reading. Whether M($F$) holds in the remaining case of part 4 is open. Section 9.94 shows that the remaining case of part 4 needs $z$ dense over $K_0(\eta)$ or $\lambda_1 = \infty$: with $\lambda_1 < \infty$ and $z$ of transcendental type, $\tau(F) = 2$ (Corollary 9.94.11, part 2).
 
 This statement is not in Lean.
 
