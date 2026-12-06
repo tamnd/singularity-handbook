@@ -17,7 +17,7 @@ From this we get the following.
 - M fails on every pair of kind (K2), (K3) or (K4) (Corollary 9.77.3). So Question 9.74.6 has the answer no at each instance. An instance exists if and only if kind (K2) is not empty, and whether it is empty is open (Question 9.77.12).
 - GAP$_m$ holds if and only if (N1) and (N2) hold and each pair of $(\mathrm O)_G$ has kind (K1) (Corollary 9.77.4). No other hypothesis is needed.
 - A member of kind (K2) is the same thing as a finitely generated subfield, not of kind (K1), of the henselization of a field with M of a certain shape (Corollary 9.77.6). Off kind (K1), the absence of a datum of Theorem 9.4.6 is automatic (Proposition 9.77.5).
-- Kind (K2) splits by the $p$-degree of $\hat F$. The part with full $p$-degree is empty under (CT) of Definition 9.73.1. The other part is empty under a finiteness statement FIN$_{(K2)}$ (Theorem 9.77.7).
+- Kind (K2) splits by the $p$-degree of $\hat F$. The part with full $p$-degree is empty under (CT) of Definition 9.73.1. The other part is empty under a finiteness statement FIN$_{(K2)}$ at $\delta = 1$, and this is open at $\delta = 2$ (Theorem 9.77.7).
 - Each pair of kind (K2) breaks the exchange property inside $F^h$ (Lemma 9.77.8). So the exchange property on all of $(\mathrm O)_G$ makes kind (K2) empty (Proposition 9.77.9).
 
 We do not use (TERM) on all data of T5-R with $\tau = 1$ in this section. Where we use (TERM), we assume it at the fields where we apply it, or we assume (TERM)$_{(\mathrm O),\tau=1}$ of Definition 9.74.1, and we state it as a hypothesis.
@@ -201,7 +201,7 @@ Part 1 of Proposition 9.77.5 now gives $(F, x) \in (\mathrm O)_G$. The pair $(t_
    - FIN$_{(K2)}$ implies that (K2-disc) is empty;
    - (CT) and FIN$_{(K2)}$ together imply (K2-EMPTY).
 
-Status: a result of this project from the k2 research notes, checked by the referee report on them, with its repair R7. Part 3 (b) and the second and third items of part 4 are relative to [KT18, Lemma 2.4], through Theorem 9.15.17, part 5. Section 9.93 proves (CT) (Corollary 9.93.9, part 2). So (K2-cont) is empty with no hypothesis (Corollary 9.93.9, part 8), and FIN$_{(K2)}$ alone implies (K2-EMPTY), relative to [KT18, Lemma 2.4] (Corollary 9.93.11, part 4).
+Status: a result of this project from the k2 research notes, checked by the referee report on them, with its repair R7. Part 3 (b) and the second and third items of part 4 used Theorem 9.15.17, part 5. Its first claim is false in general: Section 9.104 refutes the forward direction of [KT18, Lemma 2.4] (b) in characteristic $p$, on which it rested. These parts hold with no outside input at $\delta(K'') = 1$ (Corollary 9.103.11, Corollary 9.101.7, part 1, and Corollary 9.16.4, part 1). They are open at $\delta = 2$: (K2-disc) data with $\delta = 2$ need a new proof. Section 9.93 proves (CT) (Corollary 9.93.9, part 2). So (K2-cont) is empty with no hypothesis (Corollary 9.93.9, part 8). FIN$_{(K2)}$ alone implies (K2-EMPTY) at $\delta = 1$ (Corollary 9.93.11, part 4), and this is open at $\delta = 2$.
 
 This statement is not in Lean.
 
@@ -215,11 +215,11 @@ This statement is not in Lean.
 
 (a) Apply Theorem 9.12.2, part 5, in the form of its last sentence, to the pair $(u, v) = (\eta, s)$ with $K'' = K_0(u, v)$. The derivation in place of $\partial_1$ is the derivation over $K_0(v) = K_0(s)$, which is $\partial_\eta$, and it is not continuous. Also $K'' \not\subseteq \operatorname{cl}(u) = \operatorname{cl}(\eta)$. So $[\hat F : \hat F^p] = p^{m+1}$, and $(x, v) = (x, s)$ is a $p$-basis. Lemma 9.11.11, part 1, for the data $(x, s, \eta)$ says that $\partial_\eta$ is continuous if and only if $\eta \notin \hat F^p(x, s)$. So $\eta \in \hat F^p(x, s)$.
 
-(b) By (F2), $(x, \eta, s)$ are data of T5-R for $K''$. By Proposition 9.74.5, part 3, $\eta$ is transcendental over $L_s$. So we are in the T5 setting of Section 9.15 for these data, with $L = L_s$ and $t = \eta$. Their first derivation is $\partial_\eta$, and it is not continuous. Theorem 9.15.17, part 5, gives that $S_{L_s}$ is dense in $\hat F$ and that $[S_{L_s} : L_s] = \infty$. This is relative to [KT18, Lemma 2.4]. Corollary 9.16.4, part 1, gives $[S_{L_s} : L_s] = [A(U) : N(U)]$ for $U = k(x, t_2) = k(x, s)$, with no hypothesis on the first coordinate. So $[A(U) : N(U)] = \infty$. Question 9.7.4, part 1, is posed in cell 4. Proposition 9.74.5, part 4, places $K''$ in cell 3 or cell 4 only for the order $(x, s, \eta)$. So the equality is a negative instance of Question 9.7.4, part 1, exactly when $K''$ with the data $(x, \eta, s)$ lies in cell 4.
+(b) By (F2), $(x, \eta, s)$ are data of T5-R for $K''$. By Proposition 9.74.5, part 3, $\eta$ is transcendental over $L_s$. So we are in the T5 setting of Section 9.15 for these data, with $L = L_s$ and $t = \eta$. Their first derivation is $\partial_\eta$, and it is not continuous. Theorem 9.15.17, part 5, gives that $S_{L_s}$ is dense in $\hat F$ and that $[S_{L_s} : L_s] = \infty$. Section 9.104 shows that the first claim of Theorem 9.15.17, part 5, is false in general, so this step is open at $\delta = 2$. At $\delta(K'') = 1$, Corollary 9.103.11 gives that $S_{L_s}$ is dense in $\hat F$ with no outside input, and Corollary 9.101.7, part 1, gives that FIN fails at $U$. Corollary 9.16.4, part 1, gives $[S_{L_s} : L_s] = [A(U) : N(U)]$ for $U = k(x, t_2) = k(x, s)$, with no hypothesis on the first coordinate. So $[A(U) : N(U)] = \infty$. Question 9.7.4, part 1, is posed in cell 4. Proposition 9.74.5, part 4, places $K''$ in cell 3 or cell 4 only for the order $(x, s, \eta)$. So the equality is a negative instance of Question 9.7.4, part 1, exactly when $K''$ with the data $(x, \eta, s)$ lies in cell 4.
 
 (4) By part 2, a pair of (K2-cont) gives a CT field, which (CT) excludes. By part 3 (b), a pair of (K2-disc) gives $[A(k(x, s)) : N(k(x, s))] = \infty$ for a normal form, which FIN$_{(K2)}$ excludes. Each pair of kind (K2) lies in exactly one of (K2-cont) and (K2-disc). $\square$
 
-FIN$_{(K2)}$ is a statement of its own. It asks for finiteness at $U = k(x, s)$ with $s \in F$, for the swapped data of a field $K''$ that need not lie in cell 4. So it is not a case of Question 9.7.4, part 1, in general. Corollary 9.15.18 gives the same shape on the class (O): a derivation that is not continuous forces a failure of FIN. Theorem 9.77.7, part 3, is the analogue for the M-gap field $K''$, which does not lie in (O).
+FIN$_{(K2)}$ is a statement of its own. It asks for finiteness at $U = k(x, s)$ with $s \in F$, for the swapped data of a field $K''$ that need not lie in cell 4. So it is not a case of Question 9.7.4, part 1, in general. Corollary 9.15.18 gives the same shape on the class (O) at $\delta = 1$: a derivation that is not continuous forces a failure of FIN. At $\delta = 2$ this is open (Section 9.104). Theorem 9.77.7, part 3, is the analogue for the M-gap field $K''$, which does not lie in (O).
 
 ### Part E. Kind (K2) and the exchange property
 
@@ -291,7 +291,7 @@ This statement is not in Lean.
 
 **Question 9.77.12 (is there a pair of kind (K2)?).** Is there a pair $(F, x) \in (\mathrm O)_G$ of kind (K2)? Equivalently: does (K2-EMPTY) fail? We say that the question has the answer no if kind (K2) is empty.
 
-Status: open. A question of this project from the k2 research notes, checked by the referee report on them.
+Status: open. A question of this project from the k2 research notes, checked by the referee report on them. Its route through (CT) and FIN$_{(K2)}$ (Theorem 9.77.7, part 4) works at $\delta = 1$ and is open at $\delta = 2$ (Section 9.104).
 
 This statement is not in Lean.
 
@@ -301,7 +301,7 @@ We collect what is known.
 
 - (K2-EMPTY) is equivalent to the statement "Question 9.74.6 has a positive answer for each pair of kind (K2)" (Corollary 9.77.3, part 3). It is the last hypothesis of Corollary 9.74.11, part 1.
 - (K2-EMPTY) is necessary for GAP$_m$ (Corollary 9.77.4, part 2) and for M on all of $\mathcal{P}_m$ (Corollary 9.77.3, part 5). So it is a necessary condition of the programme, not an extra hypothesis.
-- Each of the following implies (K2-EMPTY): Q3.59.15$_{\tau=1}$ (Corollary 9.77.3, part 4); (CT) together with FIN$_{(K2)}$, relative to [KT18, Lemma 2.4] (Theorem 9.77.7, part 4); (EX-G) (Proposition 9.77.9, part 1).
+- Each of the following implies (K2-EMPTY): Q3.59.15$_{\tau=1}$ (Corollary 9.77.3, part 4); (CT) together with FIN$_{(K2)}$, at $\delta = 1$ (Theorem 9.77.7, part 4; open at $\delta = 2$, Section 9.104); (EX-G) (Proposition 9.77.9, part 1).
 - Whether (EX-O), (N1), (N2), (N2-disc), (CT$_{bi}$) or (CT$_h$) imply (K2-EMPTY) is open (Remark 9.77.10, item 2).
 - A member of kind (K2) is the same as a finitely generated subfield $F \supseteq K_0$, not of kind (K1), of $K^h$ for an M-gap field $K$, with $h(F) = K^h$ (Corollary 9.77.6, part 3). Such a member would be a counterexample to M on $\mathcal{P}_m$ and to Question 3.59.15.
 
@@ -340,7 +340,7 @@ The search for a member of kind (K2) is now a question of henselian rationality.
 
 - Definition 9.77.1, Theorem 9.77.2, Corollaries 9.77.3, 9.77.4 and 9.77.6, Proposition 9.77.5, Theorem 9.77.7, Lemma 9.77.8, Proposition 9.77.9, Remarks 9.77.10 and 9.77.11 and Question 9.77.12 are results of this project from the k2 research notes. The referee report on those notes checked them and found no wrong result, and we apply its repairs R1 to R14.
 - Theorem 9.77.2 is relative to Lemma 11.31.3 and Proposition 11.31.5. It needs no hypothesis on $\tau$ and no T5-M($m$).
-- Theorem 9.77.7, part 3 (b), and its consequence through FIN$_{(K2)}$ are relative to [KT18, Lemma 2.4], through Theorem 9.15.17, part 5.
+- Theorem 9.77.7, part 3 (b), and its consequence through FIN$_{(K2)}$ hold at $\delta = 1$ with no outside input (Corollary 9.103.11, Corollary 9.101.7, part 1, and Corollary 9.16.4, part 1). They are open at $\delta = 2$, because their old proof used Theorem 9.15.17, part 5, whose first claim Section 9.104 refutes in general.
 - Corollary 9.77.4, part 5, assumes (TERM)$_{(\mathrm O),\tau=1}$, and Corollary 9.77.6, part 6, assumes (TERM) at one field of (O). These hypotheses are stated, and they are not proved here.
 - Question 9.77.12 is open. Remarks 9.77.10 and 9.77.11 contain heuristics, labelled as such.
 - In Lean (tamnd/singularity-lean#1153, #1185, #1187 and #1189): Theorem 9.77.2, in part, and Corollary 9.77.3, the first claim, the claim on the kinds (K2) to (K4), and parts 1, 3 and 5 in part, with no named hypothesis; and Corollary 9.77.4, parts 1 and 4, from (N1) and (N2), which are open. Part 1 is in Lean for all $m$ together. The Lean line of each statement gives the details. The other statements of this section are not in Lean.
@@ -351,7 +351,7 @@ The search for a member of kind (K2) is now a question of henselian rationality.
 The section rests on one observation. A good ring of Lemma 11.31.3 has monomial parameters $x'$ that differ from a given value basis $x$ by a unimodular matrix and by units. A change of the parameters by units moves $x'$ to a system $x''$ with $k(x'') = k(x)$. So M($F$) gives a T5 field that contains the given $x$, and with it kind (K1).
 
 - [EP] A. J. Engler and A. Prestel, Valued Fields, Springer, 2005. Used: henselizations, their minimality, their uniqueness up to a unique valued isomorphism and their density in rank one, through (R2) and (R6), in Theorem 9.77.2 and Corollary 9.77.6.
-- [KT18] K. S. Kedlaya and M. Temkin, Endomorphisms of power series fields and residue fields of Fargues-Fontaine curves, Proc. Amer. Math. Soc. 146 (2018), 489-495, arXiv 1506.00742. Used: Lemma 2.4, through Theorem 9.15.17, part 5, in Theorem 9.77.7, part 3 (b). We have not checked the proof of Lemma 2.4.
+- [KT18] K. S. Kedlaya and M. Temkin, Endomorphisms of power series fields and residue fields of Fargues-Fontaine curves, Proc. Amer. Math. Soc. 146 (2018), 489-495, arXiv 1506.00742. Used: Lemma 2.4, through Theorem 9.15.17, part 5, in Theorem 9.77.7, part 3 (b). We have not checked the proof of Lemma 2.4. Section 9.104 shows that the forward direction of Lemma 2.4(b) fails in characteristic $p$ (the reverse direction is elementary and stays true).
 - [Ful93] W. Fulton, Introduction to Toric Varieties (1993). Used: Section 2.6, through Lemma 11.31.3, in Theorem 9.77.2.
 - [Mat] H. Matsumura, Commutative Ring Theory, Cambridge University Press, 1986. Used: through Proposition 11.31.5, in Theorem 9.77.2.
 - [EGA4] A. Grothendieck, Éléments de géométrie algébrique IV. Used: through Proposition 11.31.5, in Theorem 9.77.2.
