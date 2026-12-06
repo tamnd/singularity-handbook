@@ -17,7 +17,7 @@ Sections 14.14 to 14.22 approach the test valuations of Examples 14.9.20 and 14.
 4. A local framed sequence over $R$ that is defined over the local ring $T$ of $k[x_1, \dots, x_4]$ at the origin, in the sense of [San13, Définition 7.1], descends: each step is faithfully flat over its transform of $T$, and the transforms of $T$ are regular local rings of $F$ (Lemma 14.23.5).
 5. Given the conclusions of [San13, Théorème 7.2 and Corollaire 4.27] for these data (statement SK of Definition 14.23.6), both test valuations have local uniformization (Theorem 14.23.7). This route does not use HD, M or DM.
 
-The route does not close the test valuations. The preprint [San13] is in one arXiv version of 2013, its title restricts it to characteristic zero, its Section 3 on key polynomials assumes residue characteristic zero, and we did not check the proofs of its Théorèmes 5.1 and 7.2 in characteristic $p$ (Remark 14.23.8). So statement SK is open for us, and so is local uniformization of the test valuations. Remark 14.23.9 compares the other results of the literature that we read. Kernel K3, kernel G, kernel P and Target T0 stay open.
+The route does not close the test valuations. The preprint [San13] is in one arXiv version of 2013, its title restricts it to characteristic zero, its Section 3 on key polynomials assumes residue characteristic zero, and we did not check the proofs of its Théorèmes 5.1 and 7.2 in characteristic $p$ (Remark 14.23.8). So statement SK is open for us. Remark 14.23.9 compares the other results of the literature that we read. Section 14.24 proves local uniformization of both test valuations by a direct argument with the key polynomials of Proposition 14.23.1, without SK (Theorem 14.24.11). Kernel K3, kernel G, kernel P and Target T0 stay open.
 
 ### The setting
 
@@ -168,7 +168,7 @@ Step 2. Let $I = (x'^\beta, x'^{\alpha_1}, \dots, x'^{\alpha_q})R'$. Since $f_i 
 
 Step 3. By Lemma 14.23.5, part 2, $f_i \in R'' \cap F = T''$, the transform of $T$. By part 4 of that lemma, $T'' = (A_0)_{\mathfrak{q}}$ with $A_0$ a finitely generated $k$-algebra, $k[x_1, \dots, x_4] \subseteq A_0 \subseteq \mathcal{O}_\nu$ and $\mathfrak{q} = \mathfrak{m}_\nu \cap A_0$. Write $f_i = c'_i/s_i$ with $c'_i \in A_0$ and $s_i \in A_0 \setminus \mathfrak{q}$, and put $A = A_0[1/s_1, \dots, 1/s_q]$. Then $A$ is a finitely generated $k$-algebra with $\operatorname{Frac}A = F$ and $Z \subseteq A$. Each $s_i$ has value $0$, so $A \subseteq \mathcal{O}_\nu$, and $A_{\mathfrak{m}_\nu \cap A} = (A_0)_{\mathfrak{q}} = T''$. This ring is regular by Lemma 14.23.5, part 3. So $A$ is a uniformizing model for $Z$. $\square$
 
-The proof uses no property of the henselization, so it gives no information on HD($F_n/F$) or on the type of $t$ over the field $E$ of Corollary 14.14.5. If SK holds for a test valuation, then local uniformization holds for it on $F$, so the descent HD($F_n/F$) of Section 14.15 holds for its fields $F_n$ trivially.
+The proof uses no property of the henselization, so it gives no information on HD($F_n/F$) or on the type of $t$ over the field $E$ of Corollary 14.14.5. If SK holds for a test valuation, then local uniformization holds for it on $F$, so the descent HD($F_n/F$) of Section 14.15 holds for its fields $F_n$ trivially. Section 14.24 proves local uniformization of both test valuations without SK (Theorem 14.24.11), so this theorem is no longer needed for them.
 
 ### The literature
 
@@ -188,7 +188,7 @@ The proof uses no property of the henselization, so it gives no information on H
 
 So, for the test valuations, the hypothesis of [San13] and [San17] on limit key polynomials holds (Proposition 14.23.4). The open point is a monomialization theorem in characteristic $p$ that turns this hypothesis into a framed sequence.
 
-**Remark 14.23.10 (what is left).** For the test valuations, local uniformization now follows from each of these open statements: statements 1 and 2 of Remark 14.14.16 together, DM($F_n$) (Corollaries 14.17.3 and 14.18.7), SD($F_N/F$) for all $N$ (Remark 14.17.15), and SK (Theorem 14.23.7). SK is a statement about the power series ring and does not mention the henselization. A proof of SK for these two valuations would need a proof of [San13, Théorème 5.1] in characteristic $p$ for $H = 0$ and key polynomials of order type $\omega$, together with its approximation step in Section 7. The rest of the proof of Theorem 14.23.7 is complete here. For a general pair of K3.a or K3.b the key polynomials can have limit indices, and then [San13] gives nothing.
+**Remark 14.23.10 (what is left).** For the test valuations, local uniformization now follows from each of these open statements: statements 1 and 2 of Remark 14.14.16 together, DM($F_n$) (Corollaries 14.17.3 and 14.18.7), SD($F_N/F$) for all $N$ (Remark 14.17.15), and SK (Theorem 14.23.7). SK is a statement about the power series ring and does not mention the henselization. A proof of SK for these two valuations would need a proof of [San13, Théorème 5.1] in characteristic $p$ for $H = 0$ and key polynomials of order type $\omega$, together with its approximation step in Section 7. The rest of the proof of Theorem 14.23.7 is complete here. For a general pair of K3.a or K3.b the key polynomials can have limit indices, and then [San13] gives nothing. Section 14.24 closes the test valuations by a direct proof (Theorem 14.24.11), so none of these open statements is needed for them. SK itself stays open as a statement (Remark 14.24.12).
 
 ### Exercises
 
@@ -201,7 +201,7 @@ So, for the test valuations, the hypothesis of [San13] and [San17] on limit key 
 ### What this section does not prove
 
 - It does not prove SK, [San13, Théorème 5.1] or [San13, Théorème 7.2] in characteristic $p$.
-- It does not prove local uniformization for the pairs of Examples 14.9.20 and 14.9.22. It proves it given SK.
+- It does not prove local uniformization for the pairs of Examples 14.9.20 and 14.9.22. It proves it given SK. Section 14.24 proves it without SK (Theorem 14.24.11).
 - It does not decide whether these pairs lie in $\mathcal{D}_3$, and it does not determine the type of $t$ over the field $E$ of Corollary 14.14.5.
 - It does not prove HD($F'/F$), Iso($F'/F$), DM($F_n$), M($F_n$) or either statement of Remark 14.14.16.
 - It does not prove kernel K3, K3.a, K3.b, kernel G, kernel P or Target T0.

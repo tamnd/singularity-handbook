@@ -4,6 +4,14 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Chapter 14 (The assembly of the open problem): Section 14.24 (Local uniformization of the test valuations). The substitution $u = U^\ell$, $X = U^{\ell - 1}(1 + X_1)$ turns the key polynomial $Q_n$ of Proposition 14.23.1 into $U^{(\ell - 1)\ell^n}Q_{n-1}(U; X_1)E_n$ with $E_n(0, 0) = \ell^{\ell^{n-1}}$, a unit for $\ell \ne p$ (Lemma 14.24.1); for $\ell = p$ the factor is $X_1^{p-1}$ (Remark 14.24.2). Charts, Perron steps and $\ell$-th roots in the completions of regular local rings of $F$ make the first key polynomials of each coordinate into a monomial times a unit (Proposition 14.24.8), and the expansions in key polynomials have pairwise distinct values (Lemma 14.24.9). So both test valuations of Examples 14.9.20 and 14.9.22 have local uniformization, with only the hypotheses of the examples and without SK, HD or the henselization (Theorem 14.24.11). SK as stated stays open (Remark 14.24.12). The section lists the uses of characteristic zero in [San13] (Remark 14.24.13), the consequences for Remark 14.14.16 and Definition 14.14.17 (Remark 14.24.14), and why the method does not extend to K3.a and K3.b (Remark 14.24.15).
+
+### Changed
+
+- Volume 9, Chapter 14 (The assembly of the open problem): Sections 14.14 and 14.23, the chapter introduction and the rows K3.a, K3.b, HD and SK of the ledger in Section 14.8 point to Section 14.24 and record that the test valuations have local uniformization without SK.
+
 ## [0.14.26] - 2026-12-06
 
 ### Added
