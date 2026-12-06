@@ -493,7 +493,7 @@ This statement is not in Lean.
 ### What stays open
 
 1. Cell 3 or cell 4, for the sample member and for every other member. By Theorem 9.106.22, this question decides M($F$) in cell 3, and in cell 4 M($F$) is the question whether $F$ is in (O2). The statement "$F$ is not in (O2)" is equivalent to M($F$) for the family, so no smaller statement is equivalent to M.
-2. The sufficient statement (S') of Remark 9.106.23. A good pair needs $K_0(u) \ne E$ and $K_0(u) \ne U$ (Corollary 9.106.20). Natural candidates are $u = t_1 + \Phi(t_2)$ with $\Phi$ additive over $K_0$, chosen so that the residue obstruction of Step 6 of Theorem 9.106.17 disappears for $K_0(u)$.
+2. The sufficient statement (S') of Remark 9.106.23. A good pair needs $K_0(u) \ne E$ and $K_0(u) \ne U$ (Corollary 9.106.20). Natural candidates are $u = t_1 + \Phi(t_2)$ with $\Phi$ additive over $K_0$, chosen so that the residue obstruction of Step 6 of Theorem 9.106.17 disappears for $K_0(u)$. Section 9.108 shows that no first entry $t_1 + \Phi(t_2) + \beta$ with $\Phi$ additive and $\beta \in K_0$ works, and that the forms $t_1^{2^s} + \Phi(t_2) + \beta$ do not work either (Corollary 9.108.16, Theorem 9.108.20).
 3. If a member lies in cell 4, does it have a datum of Theorem 9.4.6 with an independent proof of M($B(\eta)$)? If not, M fails on it, the member lies in (O2), and Question 9.11.18 has a negative answer.
 4. The exact value of $\operatorname{dist}(y_1, F)$, which lies between the bounds of Proposition 9.106.18.
 5. Condition (ii) of Theorem 9.102.3 for the family.
