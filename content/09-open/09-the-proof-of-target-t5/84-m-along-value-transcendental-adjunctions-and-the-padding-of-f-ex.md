@@ -44,7 +44,7 @@ The idea of the proof is simple. Take a good ring of $K$ in which finitely many 
 
 Status: a result of this project from the mdir research notes, checked by the referee report on them, which found it correct. We use its repairs R1 and R2: the condition $\operatorname{rr}\Gamma_K \ge 1$ is not a hypothesis, $k$ is algebraically closed, and Remark 9.84.2 compares the theorem with the other results on the ascent of M. Its cited input is [Ful93, Section 2.6], through Lemma 3.50.2, in Lemma 11.31.2 and Proposition 11.31.4. It does not use Theorem 3.47.2, Theorem 4.1.2 or any open statement.
 
-This statement is not in Lean.
+Lean: the theorem is in Lean for one element ($r = 1$), with value-transcendence as `Singularity.T5MAscent.IsValueTranscendental`. Part 1 is `Singularity.T5MAscent.transcendental`, `Singularity.T5MAscent.exists_valuation_eq_of_mem_adjoin` and `Singularity.T5MAscent.eq_of_valuation_mul_zpow_eq` (the value group $\Gamma_K \oplus \mathbb{Z}w$), with the core of Lemma 6.16.1 as `Singularity.T5MAscent.eq_of_valuation_mul_pow_eq` and `Singularity.T5MAscent.exists_valuation_aeval_eq` (tamnd/singularity-lean#1159). Part 2 is `Singularity.T5ValueAscent.valueTranscendentalAscent`, which proves the named statement `Singularity.T5MAscent.ValueTranscendentalAscent`, and `Singularity.T5ValueAscent.hasPropertyM_of_isValueTranscendental`, which asks only that the residue field is $k$ (tamnd/singularity-lean#1166). The Lean proof makes one chart, with the lattice part of Lemma 11.31.2 as `Singularity.T5ValueAscent.exists_signChart`, and it does not use Proposition 11.31.4 or MG. Part 2 for $r \ge 2$ follows by induction on $r$, and this induction is not written in Lean. The residue field and the class $\mathcal{C}(n + r, k)$ in part 1, and part 3, are not in Lean.
 
 *Proof.* Step 0 (the class). Lemma 6.16.1, part 4, with $L$ in the place of its field $M$, says that $y$ is algebraically independent over $K$ and that $\nu$ on $K(y)$ is the valuation of part 2 of that lemma. Part 2 gives $\Gamma_F = \Gamma_K \oplus \bigoplus_j\mathbb{Z}w_j$, with a direct sum. Part 3 gives the residue field of $K$, which is $k$. The field $F$ is finitely generated over $k$ of transcendence degree $n + r$. The valuation has real values, and it is not trivial because $\Gamma_K \ne 0$. So it has rank one, and $F \in \mathcal{C}(n + r, k)$. Its rational rank is $m + r$, so its transcendence defect is $n + r - (m + r) = s$. This is part 1. If we replace $y_j$ by $y_j^{-1}$, then $F$ does not change, $w_j$ becomes $-w_j$, and the hypothesis on $w$ still holds. So we may assume $w_j > 0$ for each $j$.
 
@@ -148,7 +148,7 @@ We call $F$ the *padding* of $F_0$ by $\Gamma_1$, and $F_0$ its *core*.
 
 Status: a result of this project from the mdir research notes, checked by the referee report on them, which found it correct. It is relative to Theorem 9.71.8, part 4, and Theorem 9.84.1.
 
-This statement is not in Lean.
+Lean: part 2 is in Lean for a padding by one element ($m - m_0 = 1$). The value-transcendence of $y$ is `Singularity.T5MAscent.isValueTranscendental_of_pow_mem`. The implication M($F_0$) $\Rightarrow$ M($F$) and its second form are `Singularity.T5MAscent.hasPropertyM_of_padding` and `Singularity.T5MAscent.not_hasPropertyM_core`, with `Singularity.T5MAscent.ValueTranscendentalAscent` as a hypothesis (tamnd/singularity-lean#1159), and `Singularity.T5ValueAscent.hasPropertyM_of_padding'` and `Singularity.T5ValueAscent.not_hasPropertyM_core'` without it (tamnd/singularity-lean#1166). The Lean forms take the value condition on $F_0$ and $y$ as a hypothesis. Part 2 for $m - m_0 \ge 2$ and part 1 are not in Lean, because Setting 9.71.6 is not in Lean.
 
 *Proof.* (1) The element $\gamma_1$ is a member of a basis of $\Gamma$, so it is primitive in $\Gamma$. If $\gamma_1 = dg$ with $g \in \Gamma_0$ and $d \in \mathbb{Z}$, then $d = \pm1$. So $\gamma_1$ is primitive in $\Gamma_0$, and $\Gamma_0$ has a basis $\gamma_1, \gamma'_2, \dots, \gamma'_{m_0}$. Together with $\delta$ this is a basis of $\Gamma$ that starts with $\gamma_1$. We check the choices (a) to (h) for $(\Gamma, \gamma_1)$.
 
@@ -177,7 +177,7 @@ The kernel case of the monomial bases of Section 9.79 is a padding. We recall it
 
 Status: a result of this project from the mdir research notes, checked by the referee report on them, with its repair R5: the kernel case needs $m \ge 3$, part 5 shows that the choices exist, the kernel of $\lambda$ is written $H_\lambda$, and the corollary answers only the question of the step from $E'_i$ to $F$ (see below). The description of the kernel case follows a further research note on the Jacobian criterion for bases, checked by the referee report on it, with the repairs R6 and R7 of that report.
 
-This statement is not in Lean.
+Lean: part 4 is `Singularity.T5MAscent.isValueTranscendental_of_coordinate` ($y'_i$ is value-transcendental over $E'_i$) and `Singularity.T5MAscent.hasPropertyM_of_kernelCase` (M($E'_i$) implies M($F$)), with `Singularity.T5MAscent.ValueTranscendentalAscent` as a hypothesis (tamnd/singularity-lean#1159), and `Singularity.T5ValueAscent.hasPropertyM_of_kernelCase'` without it (tamnd/singularity-lean#1166). The Lean form takes the coordinate $\lambda$ as a hypothesis: it vanishes on the values of $E'_i$, and $\lambda(\nu(y'_i)) = 1$. Of part 1, the step that a cyclic subgroup of $\mathbb{R}$ does not contain a strictly increasing sequence in $(0, \zeta)$ is `Singularity.T5MAscent.not_strictMono_mem_zmultiples` (tamnd/singularity-lean#1159). Parts 2, 3 and 5 are not in Lean, because Setting 9.71.6 is not in Lean.
 
 *Proof.* (1) Suppose $m = 2$. Then $H_\lambda$ has the rank $1$, so it is a cyclic subgroup of $\mathbb{R}$, and it meets $(0, \zeta)$ in finitely many points. In the kernel case $\lambda(\varepsilon_j) = Q_j\lambda(\varepsilon_j/Q_j) = 0$, so $H_\lambda$ contains the infinitely many distinct numbers $\varepsilon_j \in (0, \zeta)$. This is a contradiction. This is the last step of the proof of Proposition 9.79.23, part 1.
 
@@ -204,7 +204,7 @@ Proposition 9.84.6 lowers $m$. We ask where it stops.
 
 Status: a result of this project from the mdir research notes, checked by the referee report on them, with its repair R6: the status names Theorem 9.71.8, part 4, and the text after the proof says "not reached by Proposition 9.84.6 as stated". It is relative to Theorem 9.71.8, part 4, Theorem 3.48.7, Proposition 9.84.6 and Corollary 9.84.7.
 
-This statement is not in Lean.
+Lean: of part 1, `Singularity.T5MAscent.not_choiceD` proves that no choice (d) exists for $\Gamma = \mathbb{Z}\gamma_1$, with the step `Singularity.T5MAscent.not_strictMono_mem_zmultiples`, and `Singularity.T5MAscent.not_choiceF` proves that the interval of the choice (f) contains no element of $\mathbb{Z}\gamma_1$ when $2\zeta/(q_n - 1) \le |\gamma_1|$ (tamnd/singularity-lean#1159). Parts 2 to 4 are not in Lean.
 
 *Proof.* (1) Let $\Gamma = \mathbb{Z}\gamma_1$. Since $Q_j$ is an integer, $Q_j\Gamma \subseteq \Gamma$, so the choice (d) asks for a strictly increasing sequence $\varepsilon_0 < \varepsilon_1 < \cdots$ in $\Gamma \cap (0, \zeta)$. This set is finite, so there is no such sequence. Also $\kappa_n = \zeta/(q_n - 1)$ and $\zeta/q_n < \kappa_n$, so the interval $(\kappa_n, \kappa_n + \zeta/q_n)$ lies in $(0, 2\zeta/(q_n - 1))$. It contains no nonzero element of $\mathbb{Z}\gamma_1$ as soon as $2\zeta/(q_n - 1) \le |\gamma_1|$, and $0$ is not in it. So the choice (f) fails for each large $n$.
 
@@ -310,7 +310,7 @@ This statement is not in Lean.
 4. It does not decide whether a field $F_{ex}$ has a flag. Section 9.85 shows that no field $F_{ex}$ with $m = 2$ has a flag (Theorem 9.85.4).
 5. It does not prove that the choice of $t_2$ changes the valued field $F_{ex}$ up to isomorphism, or the answer to M.
 6. It does not check Theorem 9.77.2 at value bases $\tilde x$ with $k(\tilde x) \ne K_0$.
-7. It does not formalize any of its statements in Lean.
+7. It formalizes only some of its statements in Lean, and some only in part (see their Lean lines). Theorem 9.84.1 is in Lean only for one element, and the statements on the choices of Setting 9.71.6 are not in Lean.
 
 ### The next step
 
@@ -322,7 +322,7 @@ The reductions of this section end at the fields $F_{ex}$ with $m = 2$, and ther
 - Left out: the proposition of the research notes on the ball of pseudo-limits, which is Remark 9.71.18 (repair R8). Remark 9.84.10 cites Remark 9.71.18 in its place. The suggested edits of Setting 9.71.6 and of Section 9.71 are not made (repair R11). Proposition 9.84.8, part 1, takes the place of the edit of Setting 9.71.6. The heuristic search for a flag base at the smallest choice is also left out.
 - The description of the kernel case in Corollary 9.84.7 follows a research note on the Jacobian criterion for bases, checked by the referee report on it, with the repairs R6 and R7 of that report.
 - Relativity: Theorem 9.84.1 rests on Lemma 6.16.1, Lemma 3.45.17, Lemma 11.31.2, Lemma 11.31.3 and Proposition 11.31.4, whose cited input is [Ful93, Section 2.6], through Lemma 3.50.2. Corollary 9.84.3, part 2, is relative to Theorem 9.4.6. The results on $F_{ex}$ are relative to Theorem 9.71.8.
-- No statement of this section is in Lean.
+- In Lean: Theorem 9.84.1, parts 1 and 2, for one element (tamnd/singularity-lean#1159 and #1166); Proposition 9.84.6, part 2, for a padding by one element; Corollary 9.84.7, part 4, and a step of part 1; Proposition 9.84.8, part 1; and Exercise 3 (`Singularity.T5MAscent.not_choiceF_of_large`). The results on the padding and the kernel case hold in Lean without a hypothesis, since `Singularity.T5ValueAscent.valueTranscendentalAscent` proves `Singularity.T5MAscent.ValueTranscendentalAscent`. The other statements of this section are not in Lean.
 - No outside expert has read this section.
 
 ### Notes and references

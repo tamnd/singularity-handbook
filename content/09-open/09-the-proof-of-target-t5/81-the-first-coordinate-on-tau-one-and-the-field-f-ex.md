@@ -58,7 +58,7 @@ Theorem 9.59.22 needs three hypotheses on $s_1$. We give them one name. We also 
 
 Status: a definition of this project from the cstep research notes and the s1 research notes, checked by the referee reports on them, with the repair R15 of the report on the cstep notes: the step condition is called (C-step), and the name (C) keeps its meaning of Sections 9.8 and 9.10.
 
-This statement is not in Lean.
+Lean: part 1 is `Singularity.T5FirstCoordinate.IsFirst`, with the separability of $N_2/N'$ in the form $s_1 \notin N_2^p(x)$ of Mac Lane's criterion, and with (FD) as `Singularity.T5FirstCoordinate.HasFiniteDistances`. Part 5 is `Singularity.T5FirstCoordinate.IsAMAt`, at a given $s_1$. Of part 6, Lean has only the weaker condition (NL') `Singularity.T5FirstCoordinate.IsNotAlgebraicOverClosure`: there is no $u \in N_2 \setminus \operatorname{cl}(\emptyset)$ with an element $\eta \in N_2$, dense over $K_0(u)$, such that $F$ is algebraic over $K_0(u, \eta)$. (NL) implies (NL'). All are in tamnd/singularity-lean#1160. Parts 2 to 4 are not in Lean.
 
 By Corollary 9.10.10, part 1, (NL) holds if and only if (C) fails. If $s_1$ satisfies (FIRST) and (ii), then $N'$ is algebraically maximal (Corollary 9.59.5, part 2), and Proposition 9.59.6, part 3, gives a henselian good pair $(s_1, s)$. So (FIRST) is the entry to the route of Section 9.59, and (S1)$_F$ says that the entry is open at $F$.
 
@@ -76,7 +76,7 @@ The next lemma collects the facts on closures that we use. Part 2 says that a fi
 
 Status: a result of this project from the cstep research notes, checked by the referee report on them, with the repairs R4 and R14 of the report. Part 2 rests on Proposition 9.8.6.
 
-This statement is not in Lean.
+Lean: part 2 is `Singularity.T5FirstCoordinate.hasFiniteDistance_iff_not_memClosure`. Part 3(a) is `Singularity.T5FirstCoordinate.not_hasFiniteDistance_firstLevel_iff`, in the form that $t$ is dense over $N'$ if and only if it is dense over $k(x, s_1)$. Part 3(b) is `Singularity.T5FirstCoordinate.hasFiniteDistance_of_not_memClosure`, in a general form for each base field. Part 3(c) is `Singularity.T5FirstCoordinate.not_memClosure_of_isAlgMaximal`, and part 3(d) is `Singularity.T5FirstCoordinate.memClosure_iff_isInClosure` (tamnd/singularity-lean#1160). Part 1 is not in Lean.
 
 *Proof.* (1) By Theorem 9.11.10, part 1, the swapped data have $\lambda'_2 = \sup\nu(t_1 - K_0(t_2)) < \infty$. Since $K_0 \subseteq K_0(t_2)$, we get $\lambda_1 = \sup\nu(t_1 - K_0) \le \lambda'_2 < \infty$. The swapped data lie in cell 4 (Theorem 9.11.10, part 3), so the same argument applies to them.
 
@@ -104,7 +104,7 @@ So every $s_1 \in N_2$ transcendental over $K_0$ satisfies (FD). By Corollary 9.
 
 Status: a result of this project from the s1 research notes, checked by the referee report on them, with the repair R1 of the report. It is relative to Proposition 9.8.6, and the form with (C) is also relative to Corollary 9.10.10, part 1. As the repair R10 of the referee report on the cstep research notes asks, it replaces Corollary 4.6 of those notes.
 
-This statement is not in Lean.
+Lean: with (NL) replaced by the weaker condition (NL') `Singularity.T5FirstCoordinate.IsNotAlgebraicOverClosure`, part 1 is `Singularity.T5FirstCoordinate.hasFiniteDistance_one`, part 2 is `Singularity.T5FirstCoordinate.hasFiniteDistance_first`, part 3 is `Singularity.T5FirstCoordinate.hasFiniteDistance_second`, and the conclusion (FD) is `Singularity.T5FirstCoordinate.hasFiniteDistances` (tamnd/singularity-lean#1160). Part 1 is also `Singularity.T5FirstCoordinate.hasFiniteDistance_one_of_not_isComplete`, from the failure of (C) in its Lean form (`Singularity.T4ClosureForm.IsCompleteOverFirstLevelIn`, at each $t \in \Omega$). These theorems use no named hypothesis. Corollary 9.10.10, part 1, which makes (NL) the failure of (C), is not in Lean.
 
 *Proof.* We have $\operatorname{dist}(t_2, K_0) \le \operatorname{dist}(t_2, E) = \lambda_2 < \infty$, and $t_2$ is transcendental over $K_0$. So $t_2 \notin \operatorname{cl}(\emptyset)$ by Proposition 9.8.6.
 
@@ -158,7 +158,7 @@ From now on the closure of a first coordinate is the main tool. When $F \subsete
 
 Status: a result of this project from the cstep research notes, checked by the referee report on them. The closure part of case (b) agrees with Theorem 9.79.1, part 2, and the proof here is independent of it.
 
-This statement is not in Lean.
+Lean: `Singularity.T5FirstCoordinate.dichotomy`, with Theorem 9.8.4 as the hypothesis `Singularity.T5HenselDescent.TwoAgainstOne` (tamnd/singularity-lean#1160). It proves that $t_1 \in \operatorname{cl}(s_1)$, $s_1 \notin \operatorname{cl}(\emptyset)$ and $\operatorname{dist}(s_1, K_0) < \infty$, and that (a) $s_1$ is algebraic over $E$ and $F \not\subseteq \operatorname{cl}(s_1)$, or (b) $s_1$ is transcendental over $E$ and $F \subseteq \operatorname{cl}(s_1)$. The equalities $\operatorname{cl}(s_1) = \operatorname{cl}(t_1)$ and $\operatorname{cl}(s_1) = \operatorname{cl}(t_2)$ are not in Lean.
 
 *Proof.* (a) The element $s_1$ is transcendental over $K_0$ and algebraic over $E = K_0(t_1)$. So $t_1$ is algebraic over $K_0(s_1)$, and $K_0(s_1)^{ac} = K_0(t_1)^{ac}$. Hence $\operatorname{cl}(s_1) = \operatorname{cl}(t_1)$. Since $t_2 \notin \operatorname{cl}(t_1)$, we get $F \not\subseteq \operatorname{cl}(s_1)$.
 
@@ -186,7 +186,7 @@ Next we read (FD) as a statement about closures. Part 3 shows that (FD) asks not
 
 Status: a result of this project from the cstep research notes, checked by the referee report on them, with the repairs R4 (part 3, second item) and R17 (part 5) of the report.
 
-This statement is not in Lean.
+Lean: part 1 is `Singularity.T5FirstCoordinate.hasFiniteDistances_of_not_isInClosure` (tamnd/singularity-lean#1160). Of part 5, `Singularity.T5FirstCoordinate.isCompleteOverFirstLevelIn_of_isInClosure` proves that $N'$ is dense in $N_2$, in the form that each element of $N_2$ is dense over $k(x, s_1)$, and that (C) holds at $V = s_1$, so (FD) fails (tamnd/singularity-lean#1160). It takes case (b) in the form $F \subseteq \operatorname{cl}(s_1)$. It uses Lemma 9.59.2, part 2, and Corollary 9.59.5, part 1, as the hypotheses `Singularity.T5FirstLevel.DenseImmediateRoot` and `Singularity.T5FirstLevel.CompletionRootClosed`. The claims of part 5 on separability and on $[\hat F : \hat F^p]$, and parts 2 to 4, are not in Lean.
 
 *Proof.* (1) Let $t \in \{t_1, t_2\}$ be transcendental over $k(x, s_1)$. If $t \in \operatorname{cl}(s_1)$, then $F \subseteq \operatorname{cl}(s_1)$ by Lemma 9.81.2, part 3(d), which is excluded. So $t \notin \operatorname{cl}(s_1)$, and Lemma 9.81.2, part 3(b), gives $\operatorname{dist}(t, k(x, s_1)) < \infty$. With $\lambda_1 < \infty$ and $\operatorname{dist}(s_1, K_0) < \infty$ this is (FD).
 
@@ -225,7 +225,7 @@ In particular, in Setting NB, (S1)$_F$, (TERM-1) at $F$ and (AM$_E$) are equival
 
 Status: a result of this project from the s1 research notes, checked by the referee report on them, with the repair R9 of the report, merged with Corollary 4.5 of the cstep research notes, checked by the referee report on them, with the repairs R5 and R17 of that report.
 
-This statement is not in Lean.
+Lean: Setting NB is `Singularity.T5FirstCoordinate.IsSettingNB`, with the failure of (C) in its Lean form (`Singularity.T4ClosureForm.IsCompleteOverFirstLevelIn`, at each $t \in \Omega$). The equivalence of (a) and (b) is `Singularity.T5FirstCoordinate.isFirst_iff_isSepAlgMaximal`. The equivalence of (b) and (c) is `Singularity.T5FirstCoordinate.isSepAlgMaximal_iff_isAMAt`, with `Singularity.T5FirstCoordinate.isAMAt_of_isSepAlgMaximal` for (b) $\Rightarrow$ (c). Part 1, in the form (ii) with $s = t_2$, is `Singularity.T5FirstCoordinate.hasSecondGenerator_of_isAMAt`. Part 5, the henselian good pair $(s_1, t_2)$, is `Singularity.T5FirstCoordinate.isHenselianGoodPair_of_isAMAt`. Of part 6, the claim that FIN holds at $E$ is `Singularity.T5FirstCoordinate.finAtE_of_isAMAt`. The last claim is in Lean for (S1)$_F$ and (AM$_E$), in the form that some first coordinate satisfies (FIRST) if and only if (AM$_E$) holds at some first coordinate (`Singularity.T5FirstCoordinate.exists_isFirst_iff_exists_isAMAt`). All are in tamnd/singularity-lean#1160. The equivalences and the last claim use three hypotheses: `Singularity.T5HenselDescent.TwoAgainstOne` (Theorem 9.8.4), `Singularity.T5FirstLevel.DenseImmediateRoot` (Lemma 9.59.2, part 2) and `Singularity.T5FirstLevel.CompletionRootClosed` (Corollary 9.59.5, part 1). The equivalence of (a) and (b), and the last claim, also use `Singularity.T5FirstCoordinate.SeparableOverFirstLevelOfGenerator` (Proposition 9.59.13, part 1, with Mac Lane's criterion). Parts 1, 5 and 6 use no named hypothesis. Parts 2 to 4, the equality $A(E) = N_1(s_1)$ of part 6, and the claims on (TERM-1) and (TERM) are not in Lean.
 
 *Proof.* By Theorem 9.81.3, $\lambda_1 < \infty$, and every first coordinate satisfies (FD) and has a finite distance to $K_0$. So Theorem 9.81.5 applies to $s_1$.
 
@@ -355,7 +355,7 @@ We now apply the results to the field $F_{ex}$ of Section 9.71. One might expect
 
 Status: a result of this project from the cstep research notes, checked by the referee report on them, with the repairs R12, R16 and R18 of the report, merged with Theorem B of the s1 research notes, checked by the referee report on them, with the repairs R5 and R7 of that report. Parts 1 to 3 rest only on Theorems 9.71.8 and 9.71.9 and on the results above. Parts 4 to 6 also use Corollary 9.79.3. Part 3 removes the relativity to Lemma 2.6.11 of Proposition 9.79.13, part 6.
 
-This statement is not in Lean.
+Lean: for a field with (F1) to (F4) (`Singularity.T5ExchangeFailure.IsExchangeFailureField`), the second claim of part 1, that no $s_1$ satisfies (i), is `Singularity.T5FirstCoordinate.not_isSepAlgMaximal_of_isExchangeFailureField`. The first claim of part 2, that no $s_1$ satisfies (FIRST), is `Singularity.T5FirstCoordinate.not_isFirst_of_isExchangeFailureField`. The first claim of part 3, that no $s_1$ satisfies (i) and (ii), is `Singularity.T5FirstCoordinate.not_isSepAlgMaximal_and_hasSecondGenerator` (tamnd/singularity-lean#1160). They use the hypotheses `Singularity.T5HenselDescent.TwoAgainstOne`, `Singularity.T5FirstLevel.DenseImmediateRoot` and `Singularity.T5FirstLevel.CompletionRootClosed`. The construction of $F_{ex}$ is not in Lean. The claim (FD) of part 1, the other claims of parts 2 and 3, and parts 4 to 6 are not in Lean.
 
 *Proof.* The data are data of T5-R with $\lambda_1 = \zeta < \infty$ (Theorem 9.71.8, part 4). Condition (C) fails (Theorem 9.71.9, part 4). Also $F \subseteq \operatorname{cl}(t_2)$ (Theorem 9.71.8, part 6), and $t_2 \notin \operatorname{cl}(t_1)$ (Theorem 9.71.8, part 3). The closures of Section 9.71 are taken in the big field of Setting 9.71.6, and by Lemma 9.8.2, part 2, they agree with ours. So the data lie in Setting NB.
 
@@ -421,7 +421,7 @@ By Theorem 9.81.3 every first coordinate on (O1-bi) satisfies (FD). So a positiv
 2. It does not prove (TERM-nbc), (AM$_E$) or FIN at $E$ on any field of (O).
 3. It does not decide Question 9.81.15 or Question 9.59.26 on (O1-bi), and it does not study the single steps of the towers of Theorem 9.59.22.
 4. It does not refute (TERM)$_{\tau=2}$ or (TERM) on (O) with $\tau = 1$.
-5. It does not formalize any of its statements in Lean.
+5. It formalizes only some of its statements in Lean, and some only in part. The Lean forms take Theorem 9.8.4, Lemma 9.59.2, part 2, Corollary 9.59.5, part 1, and Proposition 9.59.13, part 1, as named hypotheses, and they use (NL') in place of (NL).
 
 ### The next step
 
@@ -435,7 +435,7 @@ On the part of (O1) that is not bi-closed, one question is left: is $A(E)$ of th
 - Not applied: the repairs R1, R2, R3 and R9 of the report on the cstep notes. They concern the step invariant, tame base change and the change of $t$, which belong to the step condition material, to be added after Section 9.75. The repair R13 of that report asks for an edit of Section 9.6 that the plan of this section does not include. The repair R13 of the report on the s1 notes concerns statuses that Section 9.70 has already changed.
 - Left out: Sections 1, 2, 3 and 5 of the cstep research notes (the step invariant, tame base change, the change of $t$ and the failure modes of (C-step)), which form the step condition material, and the computer check of coset identities in those notes, on which no proof rests.
 - Relativity: Theorem 9.81.3 is relative to Proposition 9.8.6. Every use of Corollary 9.59.5 is relative to Corollary 9.24.8. Proposition 9.81.8 and one direction of Corollary 9.81.9, part 2, are relative to Theorem 9.4.10. One direction of Corollary 9.81.10 is relative to Theorem 4.1.2.
-- No statement of this section is in Lean.
+- In Lean (tamnd/singularity-lean#1160): Definition 9.81.1, parts 1 and 5, and a weaker form of part 6; Lemma 9.81.2, parts 2 and 3; Theorem 9.81.3, with (NL') in place of (NL); Theorem 9.81.5, without the equalities of closures; Theorem 9.81.6, part 1, and a part of part 5; Theorem 9.81.7, the equivalences, parts 1 and 5, a part of part 6, and the last claim for (S1)$_F$ and (AM$_E$); and Theorem 9.81.13, parts 1 to 3, in part. The Lean line of each statement gives the details and the named hypotheses. The other statements of this section are not in Lean.
 - No outside expert has read this section.
 
 ### Notes and references

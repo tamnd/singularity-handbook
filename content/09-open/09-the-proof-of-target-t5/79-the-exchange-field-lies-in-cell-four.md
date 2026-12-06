@@ -44,7 +44,7 @@ If $\nu(v) > \kappa_i$, then $\nu(A_i(v)) = \zeta + \nu(v)$. Finally $\nu(t_2) =
 
 Status: a result of this project from the mfex research notes, checked by the referee report on their core part, which found it correct.
 
-This statement is not in Lean.
+Lean: part 1 is `Singularity.T5ExchangeCellFour.memClosure_of_isAlgebraic_base` (tamnd/singularity-lean#1159). Part 2 is `Singularity.T5ExchangeCellFour.memClosure_of_transcendental`, with Theorem 9.8.4 as the hypothesis `Singularity.T5HenselDescent.TwoAgainstOne` (tamnd/singularity-lean#1159). The Lean form of part 2 takes $u \in F^h$, and it proves $F^h \subseteq \operatorname{cl}(u)$. Part 2 for $u$ outside $F^h$ and the equality $\operatorname{cl}(u) = \operatorname{cl}(t_2)$ are not in Lean.
 
 *Proof.* (1) $K_0(u)^{ac} \subseteq E^{ac}$, so $\operatorname{cl}(u) \subseteq \operatorname{cl}(t_1)$ by Definition 9.8.1.
 
@@ -63,7 +63,7 @@ Then $F^h$ has no henselian good pair. All four hypotheses hold for $F_{ex}$, by
 
 Status: a result of this project from the mfex research notes, checked by the referee report on their core part, which found it correct.
 
-This statement is not in Lean.
+Lean: `Singularity.T5ExchangeFailure.not_isHenselianGoodPair` and `Singularity.T5ExchangeFailure.not_exists_isHenselianGoodPair` (tamnd/singularity-lean#1154). The Lean form takes (i) to (iv), with $\lambda_1 < \infty$, as the predicate `Singularity.T5ExchangeFailure.IsExchangeFailureField`. It states (iii) with the Lean form of (C) at each $t \in \Omega$ (`Singularity.T4ClosureForm.IsCompleteOverFirstLevelIn`), and (iv) as `Singularity.T5ExchangeFailure.IsAlgebraicPartInfinite`. It uses two hypotheses: Theorem 9.8.4 as `Singularity.T5HenselDescent.TwoAgainstOne`, and Theorem 9.4.10, part A4, as `Singularity.T5ExchangeFailure.HenselizationRelAlgClosed`. The construction of $F_{ex}$ with (F1) to (F4) is not in Lean. The named statement `Singularity.T5ExchangeFailure.ExchangeFailureFieldExists` states that such a field exists.
 
 *Proof.* Let $(t'_1, t'_2)$ be a henselian good pair of $F^h$. So $t'_1, t'_2 \in F^h$, $t'_2$ is transcendental over $B = K_0(t'_1)$, $F^h = h(B(t'_2))$, and $t'_2$ is good over $B$ (Lemma 9.24.15). First, $t'_1$ is transcendental over $K_0$. Otherwise $F^h$ is algebraic over $K_0(t'_2)$, and $\operatorname{trdeg}_kF^h \le m + 1 < m + 2$.
 
@@ -84,7 +84,7 @@ Case 2 covers both kinds of goodness at once. Without Lemma 9.66.3 one argues as
 
 Status: a result of this project from the mfex research notes, checked by the referee report on their core part, which found it correct and gave the second proof of Remark 9.79.4.
 
-This statement is not in Lean.
+Lean: for a field with (F1) to (F4) (`Singularity.T5ExchangeFailure.IsExchangeFailureField`), `Singularity.T5ExchangeFailure.not_isGeneratingGoodPair` proves that no good pair generates the field, and `Singularity.T5ExchangeFailure.isCellFour` proves that the field lies in cell 4 (tamnd/singularity-lean#1154). Both use the hypotheses `Singularity.T5HenselDescent.TwoAgainstOne` and `Singularity.T5ExchangeFailure.HenselizationRelAlgClosed`, as in Theorem 9.79.2. The construction of $F_{ex}$ is not in Lean.
 
 *Proof.* Let $(u, v)$ be a good pair that generates $F$. So $u, v \in F$, $F = k(x, u, v)$, and $v$ is transcendental and good over $k(x, u)$. Then $h(k(x, u, v)) = F^h$, and $v$ is good over $h(k(x, u))$ by Lemma 9.24.15. So $(u, v)$ is a henselian good pair of $F^h$. This contradicts Theorem 9.79.2. So no good pair generates $F$, and $F$ lies in cell 4 by Proposition 9.20.6. $\square$
 
@@ -106,7 +106,7 @@ This statement is not in Lean.
 
 Status: a result of this project from the mfex research notes, checked by the referee report on their core part, which found it correct. We use its repair R1: part 2 states that the part of (TERM) on $\tau = 2$ is not refuted.
 
-This statement is not in Lean.
+Lean: part 1 is `Singularity.T5ExchangeFailure.not_algebraicTypeTermination` and `Singularity.T5ExchangeFailure.not_algebraicTypeTerminationCellFour` (tamnd/singularity-lean#1154). They use three hypotheses: the construction of $F_{ex}$ as `Singularity.T5ExchangeFailure.ExchangeFailureFieldExists`, `Singularity.T5HenselDescent.TwoAgainstOne` and `Singularity.T5ExchangeFailure.HenselizationRelAlgClosed`. The claim of part 1 on (TERM)$_{\tau=1}$ is not stated separately in Lean. The claim $\tau(F_{ex}) = 1$ of part 2 is `Singularity.T5ExchangeFailure.hasTauOne` (tamnd/singularity-lean#1154). Part 3 is `Singularity.T5ExchangeCellFour.terminationInstance_iff_hasPropertyM`, with `Singularity.T5HenselDescent.TwoAgainstOne` and `Singularity.T5ExchangeFailure.HenselizationRelAlgClosed`, and `Singularity.T5ExchangeCellFour.hasPropertyM_of_terminationClassOTauOne` gives M($F_{ex}$) from `Singularity.T5ClassO.AlgebraicTypeTerminationClassOTauOne` (tamnd/singularity-lean#1159). The Lean forms of parts 2 and 3 are for a field with (F1) to (F4) (`Singularity.T5ExchangeFailure.IsExchangeFailureField`).
 
 *Proof.* (1) By (F5), the data are data of T5-R with $\lambda_1 = \zeta < \infty$. By (F6), the type of $t_2$ over $E$ is algebraic, so it is algebraic over $N_1$ (Proposition 9.24.18, part 1). So the hypothesis of (TERM) holds. Its conclusion asks for a henselian good pair of $N_2 = F^h$, and there is none (Theorem 9.79.2). In Setting 9.71.6, (b) asks only that $q_1 \ge 16$ is a power of $p$. Since $\tau(F_{ex}) = 1$, the same field refutes (TERM)$_{\tau=1}$.
 
@@ -118,21 +118,21 @@ This statement is not in Lean.
 
 Status: a result of this project from the mfex research notes, checked by the referee report on their core part, which found it correct.
 
-This statement is not in Lean.
+Lean: `Singularity.T5ExchangeCellFour.not_isExchangePair` (tamnd/singularity-lean#1159), for a field with (F1) to (F4) (`Singularity.T5ExchangeFailure.IsExchangeFailureField`), with the hypotheses `Singularity.T5HenselDescent.TwoAgainstOne` and `Singularity.T5ExchangeFailure.HenselizationRelAlgClosed`. The claim that (SLE$_w$) is false is `Singularity.T5ExchangeFailure.not_secondLevelExchange` (tamnd/singularity-lean#1154), with these two hypotheses and `Singularity.T5ExchangeFailure.ExchangeFailureFieldExists`.
 
 *Proof.* Let $(u, v)$ be an exchange pair, with $u \in F$ and $v \in F^h$. Put $K = k(x, u, v)$. By condition 2 of Definition 9.4.19, $F \subseteq h(K) \subseteq F^h$. The field $h(K)$ is henselian and contains $F$, so $h(K) = F^h$ by the minimality of the henselization [EP]. In case (a) of condition 3, $v$ is transcendental and good over $k(x, u)$, so $(u, v)$ is a henselian good pair. In case (b), $u - v$ is transcendental and good over $k(x, v)$. Since $k(x, v, u - v) = K$, the pair $(v, u - v)$ is a henselian good pair. Both cases contradict Theorem 9.79.2. The hypothesis of (SLE$_w$) holds by (F5) and (F6). $\square$
 
 **Remark 9.79.7 (the Lean statements).** The Lean library states (TERM) as `Singularity.T5Assembly.AlgebraicTypeTermination p` (T5Assembly.lean) and (SLE$_w$) as `Singularity.T5Assembly.SecondLevelExchange p`. Its theorem `algebraicTypeTermination_of_secondLevelExchange` (T5Termination.lean) proves the second from the first direction, and `algebraicTypeTermination_iff_cellFour` proves that `AlgebraicTypeTermination p` is equivalent to `AlgebraicTypeTerminationCellFour p`.
 
 1. The vocabulary matches. `IsAlgebraicApproximationType` (TranscendenceDefectTwo.lean) asks that there is no best approximant and that some polynomial takes two values of different valuation on every ball around the element. The algebraic type of Definition 3.58.2 implies this: along a pseudo Cauchy sequence the values of such a polynomial are eventually strictly increasing, and each such ball contains a tail of the sequence. `IsGoodOver` says that the distance is infinite, or that there is no best approximant and the type is not algebraic. On $N_2$ no element has a best approximant, because $N_2$ is immediate, and then this agrees with "good" by Kaplansky's lemma (Lemma 3.58.4). The universe does no harm: build $F_{ex}$ over an algebraically closed $k$ in the given universe.
-2. So the field $F_{ex}$ makes `AlgebraicTypeTermination p`, `AlgebraicTypeTerminationCellFour p` and `SecondLevelExchange p` false for every prime $p$. This is proved on paper. It is not formalized.
+2. So the field $F_{ex}$ makes `AlgebraicTypeTermination p`, `AlgebraicTypeTerminationCellFour p` and `SecondLevelExchange p` false for every prime $p$. This is proved on paper. The Lean proof takes three named statements as hypotheses (see the Lean line of this remark).
 3. The structure `T5Assembly.T5Hypotheses p` and the two structures `T5OpenHypotheses` (in T5AssemblyDischarged.lean and T5FrobeniusGrading.lean) have fields of the types `SecondLevelExchange p` and `AlgebraicTypeTermination p`. So they have no element, and the theorems that take them as hypotheses, such as `propertyMSecondLevel_of_hypotheses`, `henselianRationalSecondLevel_of_hypotheses` and `propertyMSecondLevelTranscendental_of_t5Hypotheses`, are true but give nothing.
 4. `HenselianSkeleton p` is an implication whose second premise is `AlgebraicTypeTermination p`. That premise is false, so the implication is true for a trivial reason, and it carries no content toward T5-HR. The paper route behind it, Theorem 9.51.5, parts 2 and 3, applies (TERM) to new data, so a restriction of (TERM) to (O) does not save it. (HR-R) itself is not refuted at $F_{ex}$: Definition 9.24.17, part 4, asks for no goodness.
 5. `AlgebraicTypeTerminationTauTwo` (T5HenselDescent.lean) is the form on $\tau = 2$, and it is not refuted.
 
-Status: a remark of this project from the referee report on the core part of the mfex research notes, its repairs R2, R3 and R4. The declarations were read on the Lean main branch. Nothing was formalized or built.
+Status: a remark of this project from the referee report on the core part of the mfex research notes, its repairs R2, R3 and R4. The declarations were read on the Lean main branch. Item 2 was formalized later, in tamnd/singularity-lean#1154.
 
-This statement is not in Lean.
+Lean: item 2 is `Singularity.T5ExchangeFailure.not_algebraicTypeTermination`, `Singularity.T5ExchangeFailure.not_algebraicTypeTerminationCellFour` and `Singularity.T5ExchangeFailure.not_secondLevelExchange` (tamnd/singularity-lean#1154). They use three hypotheses: `Singularity.T5ExchangeFailure.ExchangeFailureFieldExists` (the construction of $F_{ex}$), `Singularity.T5HenselDescent.TwoAgainstOne` (Theorem 9.8.4) and `Singularity.T5ExchangeFailure.HenselizationRelAlgClosed` (Theorem 9.4.10, part A4). The other items are not in Lean.
 
 **Definition 9.79.8 (the forms that stay open).**
 
@@ -211,7 +211,7 @@ So the first route of Remark 9.71.17, item 3, the Frobenius ladder, never leaves
 
 Status: a result of this project from the mfex research notes, checked by the referee report on their core part, which found parts 1 and 3 correct. We use its repair R7 for part 2: condition 4 of Definition 9.4.19 is empty for $v \in F$, so for $v \in F$ we use Corollary 9.79.6.
 
-This statement is not in Lean.
+Lean: the first claim of part 2 is `Singularity.T5ExchangeCellFour.memClosure_baseIn_of_transcendental`, with the hypothesis `Singularity.T5HenselDescent.TwoAgainstOne` (tamnd/singularity-lean#1159). It asks only for (F1) and (F2), and it takes part 1, that $u$ is transcendental over $E$, as a hypothesis. It proves that each $v \in F^h$ lies in $\operatorname{cl}(u)$, that is, $\operatorname{dist}(v, K_0(u)^{ac}) = \infty$. The claim on exchange pairs is `Singularity.T5ExchangeCellFour.not_isExchangePair` of Corollary 9.79.6. Part 1, the claim on condition 4 of Definition 9.4.19, and part 3 are not in Lean.
 
 *Proof.* (1) The element $t_2$ is transcendental over $E$, so $E$ is relatively algebraically closed in $F = E(t_2)$. So $u \notin E^{ac}$. Theorem 9.79.1, part 2, gives the rest.
 
@@ -255,7 +255,7 @@ This statement is not in Lean.
 
 Status: a result of this project from the mfex research notes, checked by the referee report on their oblique part, which found it correct.
 
-This statement is not in Lean.
+Lean: `Singularity.T5ExchangeCellFour.transcendental_of_le_sup` ($\eta$ is transcendental over $E$), `Singularity.T5ExchangeCellFour.hasFiniteAlgebraicDistance_of_le_sup` ($\operatorname{dist}(\eta, E^{ac}) < \infty$), `Singularity.T5ExchangeCellFour.isDescentDatum_of_hasPropertyM_sup` (if M($E(\eta)$) holds, then $(E, \eta)$ is a datum) and `Singularity.T5ExchangeCellFour.hasPropertyM_of_hasPropertyM_sup` (M($E(\eta)$) implies M($F$)) (tamnd/singularity-lean#1159). They use (F1), and no named hypothesis. The other direction, from the datum $(E, \eta)$ to M($E(\eta)$), is not stated as a theorem, because M($E(\eta)$) is one of the conditions of a datum.
 
 *Proof.* If $\operatorname{dist}(\eta, E^{ac}) = \infty$, then $\eta \in \operatorname{cl}(t_1)$ by Lemma 9.8.2, part 3. Then $E(\eta) \subseteq \operatorname{cl}(t_1)$, and $t_2 \in \operatorname{cl}(t_1)$, against (F1). This also covers $\eta$ algebraic over $E$. Now $k \subseteq E \subseteq F$, $\eta \in F^h$, and $F \subseteq E(\eta) \subseteq h(E(\eta))$. So the remaining hypothesis of Theorem 9.4.6 for $(E, \eta)$ is M($E(\eta)$), and Theorem 9.4.6 gives M($F$). $\square$
 
@@ -277,7 +277,7 @@ So the tower $F(r_n)$ is not a route to M($F$). It is a reformulation of M($F$).
 
 Status: a result of this project from the mfex research notes, checked by the referee report on their oblique part, which found it correct.
 
-This statement is not in Lean.
+Lean: the first step of the proof, that each element of $B$ is algebraic over $E$, is `Singularity.T5ExchangeCellFour.isAlgebraic_of_isDescentDatum`, with the hypothesis `Singularity.T5HenselDescent.TwoAgainstOne` (tamnd/singularity-lean#1159). The claims $B \subseteq E$ and that $(E, \eta)$ is a datum are not in Lean.
 
 *Proof.* Since $F^h$ is algebraic over $B(\eta)$ and $\eta \notin B^{ac}$, we have $\operatorname{trdeg}_kB = m + 1$. Suppose some $b \in B$ lies outside $E^{ac}$. Then $F^h \subseteq \operatorname{cl}(b)$ by Theorem 9.79.1, part 2. Since $x$ is algebraic over $B$, $K_0(b)^{ac} \subseteq B^{ac}$, so $\operatorname{dist}(\eta, B^{ac}) \ge \operatorname{dist}(\eta, K_0(b)^{ac}) = \infty$. This is a contradiction. So $B \subseteq E^{ac} \cap F = E$, since $E$ is relatively algebraically closed in $F$. The field $E$ is finitely generated and algebraic over $B$, so it is finite over $B$. So $E(\eta)$ is finite over $B(\eta)$, and it lies in $F^h = h(B(\eta))$. Lemma 3.45.8 gives M($E(\eta)$). Also $\operatorname{dist}(\eta, E^{ac}) = \operatorname{dist}(\eta, B^{ac}) < \infty$, since $E^{ac} = B^{ac}$. $\square$
 
@@ -390,7 +390,7 @@ $$y_i\mathfrak d_i = \sum_{j \ge 1}(-z)^{j-1}\big(\lambda_i(\varepsilon_{j-1}/Q_
 
 Status: a result of this project from the mfex research notes, checked by the referee report on their oblique part, which found it correct. We use its repair R5: the note left the rational rank open in one case, and the report proves part 1. Corollary 9.83.11 gives the exact condition: $\mathfrak d_i \ne 0$ if and only if $\lambda_i$ modulo $p$ does not vanish on the span of the classes of $\zeta$ and of the $\varepsilon_{j-1}/Q_{j-1}$.
 
-This statement is not in Lean.
+Lean: the last step of the proof of part 1 for $m = 2$, that a cyclic subgroup of $\mathbb R$ does not contain infinitely many distinct values in $(0, \zeta)$, is `Singularity.T5MAscent.not_strictMono_mem_zmultiples` (tamnd/singularity-lean#1159). The rest of this statement is not in Lean.
 
 *Proof.* (1) The group $\nu(E_i'^\times)$ contains $\ker\lambda_i = \langle \nu(y_j) : j \ne i \rangle$, of rank $m - 1$. So the rational rank is $m$ as soon as some value of $E'_i$ has $\lambda_i \ne 0$. Suppose that every value of $E'_i$ has $\lambda_i = 0$. Then $\lambda_i(\varepsilon_0) = \lambda_i(\nu(t_1)) = 0$. Suppose $\lambda_i(\varepsilon_l) = 0$ for $l < j$. Then each $t^{\varepsilon_l}$ with $l < j$ is a monomial in the $y_{j'}$ with $j' \ne i$, so it lies in $E'_i$. So $t_1 - \sum_{l<j}t^{\varepsilon_l} \in E'_i$, and its value $\varepsilon_j$ has $\lambda_i(\varepsilon_j) = 0$. So $\lambda_i(\varepsilon_j) = 0$ for all $j$, and so $\lambda_i(\varepsilon_{j-1}/Q_{j-1}) = 0$. Also $\lambda_i(\sigma_1) = \lambda_i(\nu(t_2)) = 0$. Now $c_1 \in E'_i$, so the element $w$ of the proof of Proposition 9.79.17 lies in $E'_i$, with $\nu(w) = \zeta + \sigma_1$. So $\lambda_i(\zeta) = 0$. Then every coefficient in the formula for $y_i\mathfrak d_i$ is $0$, and $\mathfrak d_i = 0$. Theorem 4.1.3 then gives M($E'_i$) as in Proposition 9.79.17. For $m = 2$, $\ker\lambda_i$ is a cyclic subgroup of $\mathbb R$, so it meets $(0, \zeta)$ in finitely many points. It cannot contain the infinitely many distinct $\varepsilon_j \in (0, \zeta)$.
 
@@ -512,7 +512,7 @@ $$S_{2,0} = X^{4096} + zX^{256} + z^{16}X^{16} + z^2X + zc_2 + c_1 + c_2^{16}.$$
 1. It does not decide M($F_{ex}$). So it does not decide whether $F_{ex}$ lies in (O) or in (O1-K), and it does not refute T5-R.
 2. It does not refute (TERM)$_{\tau=2}$, (TERM)$_{(\mathrm O),\tau=1}$, (SLE$_w$)$_{\tau=2}$ or (WSLE).
 3. It does not prove $\mathfrak d \ne 0$ for every choice of Setting 9.71.6, and it does not treat transverse bases that are not monomial. Section 9.83 proves the first (Theorem 9.83.10) and treats the second in part (Proposition 9.83.17).
-4. It does not formalize the failure of the Lean propositions of Remark 9.79.7.
+4. It does not formalize the construction of $F_{ex}$, Theorem 9.8.4 or Theorem 9.4.10, part A4. So the Lean proofs that the Lean propositions of Remark 9.79.7 are false take these three statements as hypotheses.
 
 ### The next step
 
@@ -523,7 +523,7 @@ The proof of Theorem 9.79.20 is a Jacobian criterion. The next step is to make i
 - Theorems 9.79.1 and 9.79.2, Corollaries 9.79.3, 9.79.5 and 9.79.6, and Propositions 9.79.11, 9.79.12 and 9.79.13 are results of this project from the mfex research notes. The referee report on the core part of these notes checked them, found them correct, and we apply its repairs R1 to R10. Remark 9.79.4, Remark 9.79.7, Definition 9.79.8, Proposition 9.79.9 and Remark 9.79.10 come from that report.
 - Theorem 9.79.14, Corollary 9.79.15, Propositions 9.79.16, 9.79.17, 9.79.21 and 9.79.23, Lemmas 9.79.18 and 9.79.19, Theorem 9.79.20, Example 9.79.22, Corollary 9.79.24, and Remarks 9.79.26 and 9.79.27 are results of this project from the mfex research notes. The referee report on the oblique part of these notes checked them and we apply its repairs R1 to R10. Remarks 9.79.25 and 9.79.28 come from that report.
 - Left out: the illustration of Proposition 9.79.12 for $u = t_1 + t_2$ by an explicit Newton polygon, which the notes mark as a heuristic; the heuristics of the notes on Section 9.50, on Section 9.57, on bases that are not monomial, on the tower data and on $t_1 \notin \operatorname{cl}(v)$ in Model B; the note's remark that Corollary 9.65.7 was outside the handbook, which is out of date; and the lists of errors and the ledgers of the notes, which this section turns into Remark 9.79.10 and the status notes of other sections. The note calls the tower bullet of Remark 9.71.17 an error. The oblique report calls it a true but weaker sufficient condition, and we follow the report.
-- No statement of this section is in Lean.
+- In Lean (tamnd/singularity-lean#1154 and #1159): Theorem 9.79.1, in part; Theorem 9.79.2; Corollary 9.79.3; Corollary 9.79.5, parts 1 and 3, and the claim $\tau(F_{ex}) = 1$ of part 2; Corollary 9.79.6; Remark 9.79.7, item 2; Theorem 9.79.14, in part; the first claim of Proposition 9.79.12, part 2; and one step each of the proofs of Propositions 9.79.16 and 9.79.23. The Lean line of each statement gives the details and the named hypotheses. The other statements of this section are not in Lean.
 - No outside expert has read this section.
 
 ### Notes and references

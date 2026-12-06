@@ -94,7 +94,7 @@ $$\nu(f(t)) - \nu(f'(t)) \le C \quad \text{for each } f \in B[Y] \text{ with } f
 
 Status: a result of this project, from the referee report on the ctbi research notes. The proof is elementary. It is the computation in the proof of Lemma 9.11.12, part 2, and Lemma 9.11.12, part 2, is the case where $f$ is the minimal polynomial of an element separable over $L$.
 
-This statement is not in Lean.
+Lean: part 1 is `Singularity.T5PurelyInseparableApproximation.isBoundedWith_iff` (tamnd/singularity-lean#1160). The Lean form uses multiplicative values, with a constant $\gamma$ in place of $e^C$, and it asks that $t$ generates $B(t)$ over $B$ as a field. Of part 2, Lean has only the step from the condition over $L$ to the condition over $U$ (`Singularity.T5PurelyInseparableApproximation.boundedness_condition_of_tower`). The step from a bounded $\partial_1$ to the condition over $L$ needs Lemma 9.11.2, part 2, and it is not in Lean.
 
 *Proof.* (1) For $f \in B[Y]$ we have $D(f(t)) = f'(t)$, because $D$ kills the coefficients of $f$. Let $D$ be bounded with the constant $C$, and let $f'(t) \ne 0$. Then $f$ is not constant, so $f(t) \ne 0$, since $t$ is transcendental over $B$. Lemma 9.11.2, part 1, applied to $y = f(t)$ gives $\nu(f'(t)) \ge \nu(f(t)) - C$.
 
@@ -111,7 +111,7 @@ $$p^e\,\nu(t_2 - a) \le \nu(r'(t_1)) + C.$$
 
 Status: a result of this project, from the referee report on the ctbi research notes. The proof is elementary.
 
-This statement is not in Lean.
+Lean: `Singularity.T5PurelyInseparableApproximation.valuation_derivative_le_of_isBoundedWith` (tamnd/singularity-lean#1160), in multiplicative values, for $a$ in the field of the derivation. The case of an element $a \in \mathbb{M}$ outside this field is not in Lean.
 
 *Proof.* Put $y = t_2^{p^e} - r(t_1)$. It lies in $F$, and it is not $0$, because $t_2$ is transcendental over $E = K_0(t_1)$. Also $y = t_2^{p^e} - a^{p^e} = (t_2 - a)^{p^e}$, so $\nu(y) = p^e\nu(t_2 - a)$. The derivation $\partial_1$ kills $t_2^{p^e}$ and the coefficients of $r$, so $\partial_1y = -r'(t_1)$. Lemma 9.11.2, part 1, gives $\nu(r'(t_1)) \ge \nu(y) - C$. $\square$
 
@@ -245,7 +245,7 @@ with $\omega_1 = -\infty$.
 
 Status: a construction of this project from the ctbi research notes, checked by the referee report on them. The element $w_n$ is the element $W_n$ of the report.
 
-This statement is not in Lean.
+Lean: the polynomial $r_n$ is `Singularity.T5PurelyInseparableApproximation.relationPoly` (tamnd/singularity-lean#1160). The construction of $F_\pi$ in the Hahn field is not in Lean. The Lean theorems take the relations and the values of $F_\pi$ as hypotheses.
 
 The setting is consistent. Since $\beta_i \in Q_{i-1}\Gamma \subseteq Q_j\Gamma$ for $i > j$, each exponent $\beta_i/Q_j$ lies in $\Gamma$, so $s_j \in H$. The Frobenius map of $H$ acts on exponents and coefficients, and all coefficients are $1$, so
 $$s_j^{Q_j} = \sum_{i > j}t^{\beta_i} = t_1 - d_j, \qquad \nu(s_j) = \frac{\beta_{j+1}}{Q_j}.$$
@@ -268,7 +268,7 @@ Its derivative is the constant $r_n' = m_{n-1}^{Q_n} \ne 0$.
 
 Status: a result of this project from the ctbi research notes, checked by the referee report on them. The proof is elementary.
 
-This statement is not in Lean.
+Lean: part 2 is in Lean for any choice of the data: `Singularity.T5PurelyInseparableApproximation.pow_sum_eq_aeval` ($a_n^{Q_n} = r_n(t_1)$), `Singularity.T5PurelyInseparableApproximation.sub_aeval_relationPoly_eq` ($w_n = (t_2 - a_n)^{Q_n}$), `Singularity.T5PurelyInseparableApproximation.relationPoly_eq` ($r_n = \Lambda_n - c_n$), `Singularity.T5PurelyInseparableApproximation.derivative_relationPoly_eq` (the derivative is a constant) and `Singularity.T5PurelyInseparableApproximation.monic_relationPoly` ($r_n$ is monic of degree $Q_n/Q_1$). The form for $F_\pi$ is `Singularity.T5PurelyInseparableApproximation.pow_eq_aeval_of_relations` and `Singularity.T5PurelyInseparableApproximation.derivative_relationPoly_of_strictMono` (tamnd/singularity-lean#1160). These theorems take the relations $s_j^{Q_j} = t_1 - d_j$ as hypotheses. The value $\nu(w_n)$, and parts 1 and 3, are not in Lean.
 
 *Proof.* (1) We have $s_j^{Q_j} = t_1 - d_j \in K_0(t_1)$, so $s_j \in L'^{1/p^\infty}$, and $a_n \in L'^{1/p^\infty}$. Since $\nu(t_2 - a_n) = \rho_{n+1} \to \infty$, $t_2 \in P(L')$. Lemma 9.80.2, part 2, gives $t_2 \in \operatorname{cl}(t_1)$.
 
@@ -293,7 +293,7 @@ So $\partial_1$ is not bounded, and it is not continuous.
 
 Status: a result of this project, from the referee report on the ctbi research notes (Proposition N of the report). It replaces the claim of the notes that the full $p$-degree of $F_\pi$ is open for $p = 2$. Part 1 is from the notes. The proof is elementary.
 
-This statement is not in Lean.
+Lean: part 1 is `Singularity.T5PurelyInseparableApproximation.lt_mul_add` and `Singularity.T5PurelyInseparableApproximation.exists_lt_mul_add` (tamnd/singularity-lean#1160). Part 2 is `Singularity.T5PurelyInseparableApproximation.map_sub_aeval_relationPoly` ($\partial_1w_n = -m_{n-1}^{Q_n}$), `Singularity.T5PurelyInseparableApproximation.not_isBoundedWith` and `Singularity.T5PurelyInseparableApproximation.not_isBoundedWith_of_relations` ($\partial_1$ is not bounded) (tamnd/singularity-lean#1160). The Lean form of part 2 takes the relations $s_j^{Q_j} = t_1 - d_j$, the values of the $m_j$ and the values $\nu(t_2 - a_n) = \rho_{n+1}$ as hypotheses, since the construction of $F_\pi$ is not in Lean. The claim that $\partial_1$ is not continuous is not stated separately. Of part 3, the identity of the proof is `Singularity.T5PurelyInseparableApproximation.add_div_eq_of_relations`. The claim of part 3 on the closure, and part 4, are not in Lean.
 
 *Proof.* (1) Since $\beta_{n+2} > 0$ and $Q_n \ge p^n$, we have $V_n > Q_n\theta_n \ge p^n\theta_n$. If $V_n \le C$ for all $n$, then $\theta_n \le Cp^{-n}$, and $\mu_n \le C\sum_{i \ge 1}p^{-i}$ stays bounded. This contradicts $\mu_n \to \infty$.
 
@@ -454,7 +454,7 @@ This statement is not in Lean.
 3. It does not construct a mutual pair or a pair as in Proposition 9.80.7, part 2.
 4. It does not show that $F_\pi$ is a field of the data of T5-R, and it does not decide whether $F_\pi$ lies in (O).
 5. It proves no case of M.
-6. No statement of this section is in Lean.
+6. It does not formalize the construction of $F_\pi$. The Lean forms of Proposition 9.80.12, part 2, and Theorem 9.80.13, part 2, take the relations and the values of $F_\pi$ as hypotheses. Most other statements of this section are not in Lean.
 
 ### The next step
 
@@ -468,7 +468,7 @@ The mechanism of Part C works, and the obstruction is on the forward side. The n
 - Proposition 9.80.7, part 2, is conditional: no pair with its hypotheses is known.
 - Left out: the claim of the notes that full $p$-degree of $F_\pi$ is open for $p = 2$ and that $F_\pi$ for $p = 2$ is a candidate member of (O1-bi, cont), which the report showed to be wrong (Theorem 9.80.13); part 4 of the transcendence criterion of the notes, whose hypothesis never holds; the last sentence of the notes' statement on data of Theorem 9.4.6, which is vacuous since fields of (O) have no datum; and the numerical checks by computer, on which no proof rests.
 - No result of this section uses (TERM).
-- No statement of this section is in Lean.
+- In Lean (tamnd/singularity-lean#1160): Lemma 9.80.4, part 1; one direction of Lemma 9.80.4, part 2; Corollary 9.80.5, for $a$ in the field; Proposition 9.80.12, part 2; Theorem 9.80.13, parts 1 and 2; and the identity of the proof of Theorem 9.80.13, part 3. The Lean line of each statement gives the details. The other statements of this section are not in Lean.
 - No outside expert has read this section.
 
 ### Notes and references
