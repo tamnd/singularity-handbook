@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.14.29] - 2026-12-06
+
 ### Added
 
 - Volume 9, Chapter 14 (The assembly of the open problem): Section 14.27 (The base of a step and the wild halves), on whether the classes of K3.a$^{\mathrm{w}}$, K3.b$^{\mathrm{w}}$ and K3.c$^{\mathrm{w}}$ are empty. The base of a step with the full group is not Abhyankar, so the generalized stability theorem does not apply (Proposition 14.27.2). The example of Kuhlmann [Kuh10b, Example 4.20] is realized in a function field of transcendence degree 2 over $k$ inside $k((u^{\mathbb{Z}[1/p]}))$ (Example 14.27.3). For $k = \bar{\mathbb{F}}_p$ an explicit pair of part 1 of K3 has a dependent step of algebraic type of degree $p$ whose base satisfies M with a henselization that is not defectless, and the pair lies in $\mathcal{D}_3$ (Theorem 14.27.4, Corollary 14.27.5). A closure element of the base gives a witness (Proposition 14.27.6). All six halves of Definition 14.14.17 stay open.
