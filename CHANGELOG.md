@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.14.34] - 2026-12-06
+
 ### Added
 
 - Volume 9, Chapter 12 (The patching statement): Section 12.35 (A projective resolution of excellent schemes of dimension at most three). Every reduced, separated, Noetherian, excellent scheme of dimension at most 3 with an ample invertible sheaf has a projective birational resolution that is an isomorphism over the regular locus (Theorem 12.35.1), from [CP19, Theorem 1.1] by Raynaud and Gruson flattening, removal of the divisorial part, and a CP sequence (Proposition 12.35.7). Corollary 12.35.8 covers reduced excellent quasi-projective schemes of dimension at most 3 over a Noetherian ring. Remark 12.35.11 recovers the snc clause with [CJS20, Corollary 0.4].
