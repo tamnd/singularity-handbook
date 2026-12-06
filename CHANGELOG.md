@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.14.24] - 2026-12-06
+
 ### Added
 
 - Volume 9, Chapter 9 (The proof of Target T5): Section 9.88 (States of the kinds (K2) and (K3)), on item 5 of What stays open of Section 9.86. A field has a state if and only if it lies in $\operatorname{Frac}(S_y^h)$ for a transcendence basis $y$ of elements of positive value, with $S_y = k[y]_{(y)}$ (Theorem 9.88.2), so a state is an étale coordinate system. A state in which the elements of a value basis are monomials gives kind (K1) (Theorem 9.88.6), so no state of a field of kind (K2), (K3) or (K4) makes the value basis monomial (Corollary 9.88.8). A counterexample to Question 9.85.25 with a state moves to the purely transcendental field $k(y)$ of its parameters (Theorem 9.88.10 and Corollary 9.88.11), and M on the purely transcendental fields of $\mathcal{P}_m$ is equivalent to M on all fields of $\mathcal{P}_m$ with a state (Theorem 9.88.13). For $m = 1$ the kinds (K2) to (K4) are empty (Remark 9.88.14). Part D shows where members must come from, Proposition 9.88.22 shows that the emptiness of kind (K2) leaves kind (K3), and Proposition 9.88.24 shows that the invariants of $F^h$ cannot separate a member from its presentation field. On a field of kind (K2) or (K3) with a state, M$^h$ holds and M fails (Proposition 9.88.26). The section does not decide whether these fields have a state for $m \ge 2$.
