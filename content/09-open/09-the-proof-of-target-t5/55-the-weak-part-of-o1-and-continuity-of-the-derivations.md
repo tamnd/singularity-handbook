@@ -256,6 +256,8 @@ For (LOC) relative to [KT18], let $L'$, $t$ and $N$ be as there, and let $D$ be 
 
 So with FIN at $U$ the outside input [KT18] sits in the same place as in Corollary 9.15.18: the reduction gains a local statement, and not a proof without [KT18].
 
+Section 9.102 removes the FIN hypothesis from this reduction. Without FIN, (LOC) still implies Proposition 9.55.7, part 2, for all data of T5-R, and a special case (LOC*) of (LOC) is equivalent to it (Theorem 9.102.25 and Corollary 9.102.26).
+
 ### What stays open
 
 1. (N1'), in the form of an exchange question: let $F$ be data of T5-R in cell 4 with $t_1 \in \operatorname{cl}(t_2) \setminus \operatorname{cl}(\emptyset)$ and $\partial_1$ continuous; is $t_2 \in \operatorname{cl}(t_1)$? Under FIN at $U$ one may assume $A(U) = N(U)$ (Theorem 9.55.5), and then $t_1$ lies in the completion of $K^*$ (Theorem 9.17.12, part 4). Each tool of this handbook that detects bi-closedness goes through a derivation, the $p$-degree, a datum of Theorem 9.4.6 or (C). By Remark 9.55.2 the first two do not see the difference, and the last two are absent on (O) by definition. Section 9.93 answers this question: yes (Corollary 9.93.9, part 5).

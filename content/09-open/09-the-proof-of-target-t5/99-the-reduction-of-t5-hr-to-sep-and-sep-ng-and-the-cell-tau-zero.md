@@ -337,7 +337,7 @@ The two remaining parts of (SEP-NG) are open. We state them as questions.
 
 **Question 9.99.18 ((SEP-NG)$_{\tau=1}$).** Let $F'$ be a datum of T5-R with $\tau(F') = 1$ of pure Type I. Is each finite separable immediate extension of $h(F')$ in $\tilde\Omega$ HR? Equivalently (Theorem 9.99.7), does (HR-R) hold for all data of T5-R with $\tau = 1$?
 
-Status: open. A question of this project from the hr research notes, checked by the referee report on them. The question is not vacuous: $F_{ex}$ is such a base (Example 9.99.5). By Lemma 9.99.3 all such bases lie in cell 4. By Theorem 9.99.7 it is enough to treat the minimal steps. No separable immediate step over $F_{ex}^h$ is known to be HR, and none is known to fail to be HR.
+Status: open. A question of this project from the hr research notes, checked by the referee report on them. The question is not vacuous: $F_{ex}$ is such a base (Example 9.99.5). By Lemma 9.99.3 all such bases lie in cell 4. By Theorem 9.99.7 it is enough to treat the minimal steps. Section 9.102 gives a positive answer relative to [KT18, Lemma 2.4] (Theorem 9.102.17 and Corollary 9.102.18), and relative to Proposition 9.55.7, part 2, equivalently (LOC*), which follows from (LOC) (Corollaries 9.102.26 and 9.102.27). With no outside input beyond Theorem 4.1.2 and Section 9.10, (SEP-NG) holds on the Krasner class, which contains (O1-K) and $F_{ex}$ (Proposition 9.102.24). Whether $F_{ex}^h$ has a proper finite separable immediate extension is Question 9.102.32.
 
 This statement is not in Lean.
 
@@ -351,7 +351,7 @@ This statement is not in Lean.
 
 1. (SEP), on the data of cell 2 with $\lambda_1 < \infty$. All of them have $\tau = 2$. Only minimal steps are needed (Theorem 9.99.7).
 2. (SEP-NG)$_{\tau=2}$ (Question 9.99.19), and whether every NG base with $\tau = 2$ lies in (O2).
-3. (SEP-NG)$_{\tau=1}$ (Question 9.99.18). A first test is an explicit finite separable immediate step over $F_{ex}^h$ that is not of the kinds of Proposition 9.24.34, part 1. Such a step is either HR, or it gives a counterexample to Target T5-HR. The separable towers over $h(E)$ and $h(K_0(t_2))$ of Theorem 9.71.8, part 1, and Theorem 9.71.9, part 2, do not give such a step: they lie in $F_{ex}^h$ (Theorem 9.71.8, part 5, and Step 8 of its proof).
+3. (SEP-NG)$_{\tau=1}$ (Question 9.99.18). A first test is an explicit finite separable immediate step over $F_{ex}^h$ that is not of the kinds of Proposition 9.24.34, part 1. Such a step is either HR, or it gives a counterexample to Target T5-HR. The separable towers over $h(E)$ and $h(K_0(t_2))$ of Theorem 9.71.8, part 1, and Theorem 9.71.9, part 2, do not give such a step: they lie in $F_{ex}^h$ (Theorem 9.71.8, part 5, and Step 8 of its proof). Section 9.102 shows that each such step over $F_{ex}^h$ is HR, relative to Theorem 4.1.2, and descends to $h(K_0(t_2))$ (Corollary 9.102.10 and Proposition 9.102.11). Whether one exists is Question 9.102.32.
 4. A method for (SEP-NG) with a first coordinate whose first level is not separable-algebraically maximal (Proposition 9.99.16).
 5. A proof of Theorem 9.99.7 at $\tau_0 = 1$ without Section 9.10, and an outside reading of Section 9.10.
 6. The Lean form of this section.
