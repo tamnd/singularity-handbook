@@ -307,8 +307,8 @@ By Corollary 9.93.10, part 3, these three statements together are equivalent to 
 ### What stays open
 
 1. Whether (O2) is empty, that is, whether some field of (O) has $\tau(F) = 2$. By Corollary 9.93.9, part 4, these are the fields of (O) with full $p$-degree.
-2. M on (O1-K) and on (O1-W, disc), for all data of T5-R (Remark 9.93.12). In particular, whether some field of (O1-W, disc) has $F \not\subseteq \operatorname{cl}(t_1)$ (Question 9.11.20, part 1).
-3. (N1) without FIN. It is equivalent to the absence of fields of (O1-K) and of (O1-W, disc) with $F \not\subseteq \operatorname{cl}(t_1)$ (Corollary 9.93.9, part 7).
+2. M on (O1-K) and on (O1-W, disc), for all data of T5-R (Remark 9.93.12). In particular, whether some field of (O1-W, disc) has $F \not\subseteq \operatorname{cl}(t_1)$ (Question 9.11.20, part 1). The section on the Krasner class for every m (Section 9.100) proves M on (O1-K). Section 9.101 reduces M on (O1-W, disc): it holds if and only if (N1) holds and M holds on a class R_bi of bi-closed fields (Corollary 9.101.27, part 4).
+3. (N1) without FIN. It is equivalent to the absence of fields of (O1-K) and of (O1-W, disc) with $F \not\subseteq \operatorname{cl}(t_1)$ (Corollary 9.93.9, part 7). Since CP2' holds, the part on (O1-K) holds, and (N1) is the emptiness of the class Q3 of Section 9.101, which equals the class Q3$^\infty$ there (Corollary 9.101.27, parts 2 and 3).
 4. (N2), now in the form (N2-disc) (Corollary 9.93.10, part 4).
 5. Whether parts 2 and 3 of Question 9.80.18 have the answer no without [KT18, Lemma 2.4]. A proof of Proposition 9.80.6, part 3, without [KT18] would give this.
 6. A converse of Lemma 9.93.4, part 1: does a bounded decomposition with some constant give the full $p$-degree?

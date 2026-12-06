@@ -126,7 +126,9 @@ def load_volume(d: str) -> Volume:
         cbase = os.path.basename(cdir)
         title, intro = _intro(os.path.join(cdir, "intro.md"))
         secs = []
-        for sp in sorted(glob.glob(os.path.join(cdir, "[0-9][0-9]-*.md"))):
+        # Section files are numbered 01- to 99-, then 100- and up: sort by the number, not by the name.
+        for sp in sorted(glob.glob(os.path.join(cdir, "[0-9]*-*.md")),
+                         key=lambda p: int(os.path.basename(p).split("-")[0])):
             fm, body = front(read(sp))
             secs.append(Section(sp, fm, body))
         if not secs and not intro and not title:   # a chapter of the plan with nothing written yet

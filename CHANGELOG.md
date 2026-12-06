@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Chapter 9 (The proof of Target T5): Section 9.101 (The reductions of CP3' and the exact obstructions on (O1-W, disc)). The classes Q3, R_bi and Q3$^\infty$ (Definition 9.101.1). Given CP2', CP3' holds if and only if Q3 is empty and M holds on R_bi (Proposition 9.101.2). The pair $(x, t_2)$ is a $p$-basis of $L$, and $\delta(F) = 1$ if and only if it stays $p$-independent in $\hat F$ (Lemmas 9.101.3 and 9.101.4, Corollary 9.101.5). Relative to [KT18], FIN at $k(x, t_2)$ fails on (O1-W, disc), so the hypothesis of Corollary 9.55.6 is (N1) (Corollary 9.101.7), and $d/dt_2$ is not bounded on $S_L$ when $\delta = 2$ (Proposition 9.101.8). On (O1-W) no generator of $F$ over $k(x, t_2)$ is Krasner approximable over any field between $k(x, t_2)$ and $L$ (Theorem 9.101.13), so there is no Krasner tower and captured roots occur only in a bounded window (Corollary 9.101.14). A change of base inside $A(U)$ keeps a field of Q3 in Q3 or moves it to (O1-K) with data that are not bi-closed (Lemma 9.101.18 and Theorem 9.101.19), and a Krasner coordinate pair gives M (Proposition 9.101.24). With CP2' from Section 9.100: Q3 = Q3$^\infty$, Q3 is empty if and only if (N1) holds, and CP3' holds if and only if (N1) holds and M holds on R_bi (Corollary 9.101.27). Three open questions (Questions 9.101.10, 9.101.23 and 9.101.26). Short pointers in Sections 9.55, 9.58, 9.93, 9.95 and 9.98, What stays open. The build now loads section files with three-digit numbers.
+
 ## [0.14.35] - 2026-12-06
 
 ### Added
