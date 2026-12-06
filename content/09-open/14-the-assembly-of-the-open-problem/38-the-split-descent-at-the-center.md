@@ -73,7 +73,7 @@ Some remarks on the definition. The residues of $\theta$ generate the residues o
 
 Status: proved here, given Lemma 14.20.1 and [Mat, Theorems 7.5, 15.1 and 23.7].
 
-Lean: not in Lean.
+Lean: the abstract form of parts 3 and 4, Lemma 14.20.17, parts 1 and 2, is in Lean as `Singularity.General.G7GroundField.quotientMap_pow_bijective`, `quotientPowEquiv` and `radicalEqEquiv` (tamnd/singularity-lean#1290). In Lean the bijection is stated for the ideals with radical the maximal ideal, which are the ideals that contain a power of the maximal ideal when the ring is Noetherian. Parts 1 and 2, and the application of the abstract form to $R \to R'$, are not in Lean.
 
 *Proof.* 1. The field $k_1$ is flat over $k$, so $A \otimes_k k_1 \to F \otimes_k k_1$ is injective, and $F \otimes_k k_1 \to F_1$ is an isomorphism by Lemma 14.20.1. The image of $A \otimes_k k_1$ is $A[k_1] = A_1$. It is a finitely generated $k_1$-algebra, and its fraction field contains $F$ and $k_1$, so it is $F_1$. Each element of $k_1$ is integral over $k \subseteq \mathcal{O}_{\nu_1}$, so $A_1 \subseteq \mathcal{O}_{\nu_1}$. Since $\nu_1$ extends $\nu$, we get $\mathfrak{p}_1 \cap A = \mathfrak{m}_{\nu_1} \cap A = \mathfrak{m}_\nu \cap A = \mathfrak{p}$.
 
@@ -219,7 +219,7 @@ So the split descent is invisible to henselization, to completion at a good cent
 - It does not remove the residue condition, and it does not treat the valuations of reduced type with $k_\nu$ infinite over $k$.
 - It does not prove HD, Iso, EqLU or ItIso for any extension of the constants.
 - It does not prove $\mathrm{D}^{\mathrm{rat},\mathrm{red}}_4(p)$, $\mathrm{D}^{\mathrm{Gal},\mathrm{red}}_4(p)$, $\mathrm{D}^{\mathrm{ins},\mathrm{red}}_4(p)$, kernel G, kernel K3, kernel P, Target T0 or $\mathrm{Res}(p, 4)$.
-- Nothing in this section is in Lean.
+- Nothing in this section is in Lean, apart from the abstract form of Theorem 14.38.3, parts 3 and 4 (Lemma 14.20.17).
 
 ### Status
 
@@ -232,7 +232,7 @@ So the split descent is invisible to henselization, to completion at a good cent
 - Proposition 14.38.10: proved here, given Volume 3, Proposition 3.4.14.
 - Remark 14.38.11: a comparison, with the readings listed below.
 - Section 14.39 treats items 2 and 3 of What stays open. It proves $(\mathrm{Pt})$ in some cases outside the reduced type and refutes it in rank $2$, and it leaves both items open for the reduced type.
-- The status of row $\mathrm{D}^{\mathrm{spl}}_4$, of Corollary 14.10.20 and of row G does not change. An outside expert has not read this section. Nothing is in Lean.
+- The status of row $\mathrm{D}^{\mathrm{spl}}_4$, of Corollary 14.10.20 and of row G does not change. An outside expert has not read this section. Only the abstract form of Theorem 14.38.3, parts 3 and 4, is in Lean (Lemma 14.20.17).
 
 ### Notes and references
 

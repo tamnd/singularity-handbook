@@ -4,6 +4,14 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Chapter 14, and Volume 10, Chapter 7 (The ground field): the Galois and inseparable halves of target G7, on issues #1278, #1279, #1280 and #1281 (tracking issue #1243), from note 32. Section 14.10 gets Lemma 14.10.22 (inert steps for separable residue fields), Proposition 14.10.23 (a test from model theory, from Theorem 5 of the preprint of Knaf and Kuhlmann, arXiv:2606.01310v1, read in full) and Remark 14.10.24 (the field $K'$ of their Theorem 2 and the inseparable descent). Section 14.12 gets Theorem 14.12.14, Proposition 14.12.15 and Example 14.12.16 (note 32, Lemma 4.5, Theorem 4.6 and Proposition 4.8), with a link from Exercise 7. Section 14.13 gets Proposition 14.13.18 (the Galois step is finite étale with trivial inertia), Proposition 14.13.19 (the inert step is equivariant local uniformization), Proposition 14.13.20 (solvable groups), Remark 14.13.21 (Weil restriction) and Question 14.13.22 (coprime degrees, open), and additions to Remark 14.13.14, parts 2 and 3. Section 14.20 gets Corollary 14.20.16 (the split descent and HD) and Lemma 14.20.17 (ideals at the center along a flat local map, in Lean as `Singularity.General.G7GroundField`, tamnd/singularity-lean#1290).
+
+### Changed
+
+- Volume 9, Section 14.38: the Lean line of Theorem 14.38.3 cites the names of Lemma 14.20.17. Volume 10, Sections 7.2 to 7.4: cross-references to the new Volume 9 statements, the Lean names on main, and Corollary 7.4.9 now uses the exact Theorems 2 and 5 of [KK26] in place of the abstract.
+
 ## [0.14.49] - 2026-12-07
 
 ### Added

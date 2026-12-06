@@ -1,7 +1,7 @@
 ---
 title: "The inseparable descent"
 nodes: [SG0000001H]
-sources: [KK09, Mat, Eke87, KN82]
+sources: [KK09, Mat, Eke87, KN82, Stacks]
 status: drafted
 drafted_by: writer
 reviewed_by: []
@@ -13,7 +13,7 @@ The descent $\mathrm{D}^{\mathrm{ins}}_4(p)$ of Definition 14.10.2 asks to move 
 
 The answer is in three parts. First, there are three types: residual ($[\kappa_{\nu'} : \kappa_\nu] = p$), ramified ($(\Gamma' : \Gamma) = p$) and immediate. The inert case is a part of the residual type. All three types occur for valuations of reduced type (Examples 14.12.11 and 14.12.12), so $\mathrm{D}^{\mathrm{ins}}_4(p)$ does not reduce to the inert case, and a tower of $p$-th roots cannot avoid the steps that are not inert (Lemma 14.12.3). Second, for valuations of rank one, a scaled vector field $gD'$ can be nonsingular on the valuation ring $\mathcal{O}_{\nu'}$ exactly in the residual type and in the ramified type with a discrete value group (Proposition 14.12.6). In these *monogenic* types the descent of Proposition 14.10.10 is sharp: at each model over $k'$ that contains a fixed element $\beta$, the model over $k$ is regular if and only if a fixed vector field $E_\beta$ maps the model into itself, and the conclusion of an instance of $\mathrm{D}^{\mathrm{ins}}_4(p)$ holds if and only if some uniformizing model over $k'$ that contains $\beta$ is stable under $E_\beta$ (Theorem 14.12.8). In the inert case this gives the converse of Proposition 14.10.11, part 4. Third, at a single regular model, the hypothesis of Proposition 14.10.10, part 2, is the statement that one fractional ideal, the foliation ideal, is principal (Lemma 14.12.4). By the theorem of Kimura and Niitsuma, it is also necessary (Proposition 14.12.5). So at each uniformizing model over $k'$, the ring of constants is a uniformizing model over $k$ if and only if the saturated vector field does not vanish at the center.
 
-No case of $\mathrm{D}^{\mathrm{ins}}_4(p)$ is proved here. In each type the open step is the same: from a uniformizing model over $k'$, which exists by hypothesis, produce one on which the vector field is nonsingular at the center. Theorem 14.12.13 states what is left.
+No case of $\mathrm{D}^{\mathrm{ins}}_4(p)$ is proved here. In each type the open step is the same: from a uniformizing model over $k'$, which exists by hypothesis, produce one on which the vector field is nonsingular at the center. Theorem 14.12.13 states what is left. When $\kappa/k$ is separable, every step is inert, regular centers are smooth centers, and the descent is equivalent to local uniformization over $k'$ with a model that is stable under $D'$ (Theorem 14.12.14). Proposition 14.12.15 reads this condition in local coordinates.
 
 ### Setting
 
@@ -213,7 +213,7 @@ Lean: this statement is not in Lean.
 
 *Proof.* We have $\bar\alpha \notin \kappa$ by Lemma 14.12.1, part 1, and $\alpha \in k' \subseteq A'$ for each model $A'$ over $k'$. The rank-one hypothesis in Theorem 14.12.8 is used only to choose $\beta$ through Proposition 14.12.6. With $\beta = \alpha$, the facts used are $\mathcal{O}' = \mathcal{O}[\alpha]$ and $D'(\mathcal{O}') \subseteq \mathcal{O}'$, which hold for any rank by Proposition 14.10.11, part 2. Also $R_0[\alpha] = R_0 \otimes_k k'$, because $k' = k[X]/(X^p - a)$ and $1, \dots, \alpha^{p-1}$ are linearly independent over $F$. So part 2 is Theorem 14.12.8, part 1, and part 3 is Theorem 14.12.8, part 3; in its proof one can take $e_1 = 1$ and the other $e_j = 0$, and then $A' = A \otimes_k k'$. For part 1, the map $A \to A \otimes_k k' = A[\alpha]$ is free, the ring $A_{\mathfrak{q}}[\alpha]$ is local with the field $\kappa(\mathfrak{q})[X]/(X^p - \bar a)$ as closed fibre, and it is the local ring of $A[\alpha]$ at its center. [Mat, Theorem 23.7 (i) and (ii)] give both directions. $\square$
 
-So, in the inert case, Proposition 14.10.10, part 2, adds nothing to Proposition 14.10.8: at a model over $k'$, a scaled vector field is nonsingular at the center if and only if $D'$ itself maps the model into itself. The next example shows that a uniformizing model over $k'$ in the inert case need not be stable, so the open step is real.
+So, in the inert case, Proposition 14.10.10, part 2, adds nothing to Proposition 14.10.8: at a model over $k'$, a scaled vector field is nonsingular at the center if and only if $D'$ itself maps the model into itself. The next example shows that a uniformizing model over $k'$ in the inert case need not be stable, so the open step is real. When $\kappa/k$ is separable, each step is inert, and Theorem 14.12.14 gives part 3 with a model over $k$ that is smooth at its center.
 
 **Example 14.12.10 (an unstable uniformizing model in the inert case).** Let $k = \mathbb{F}_p(t)$, $a = t$, $\alpha = t^{1/p}$, $F = k(X, Y)$ with $X, Y$ algebraically independent, and let $\nu$ be the monomial valuation with $\nu(X) = 1$ and $\nu(Y) = \sqrt 2$. Then $\kappa = k$, so the step is inert (Lemma 14.12.1, part 2), and $\nu'$ is the monomial valuation of $F' = k'(X, Y)$ with the same weights. Put $f = XY/(X + \alpha Y) \in F'$.
 
@@ -280,6 +280,71 @@ The smallest open forms that this section reaches are these. (Mono) For each ins
 
 Section 14.20 tests the form of (Mono) with $D'$ in place of $E_\beta$. By Proposition 14.20.13, a uniformizing model over $k'$ that is stable under $D'$ exists exactly when some uniformizing model over $k$ stays regular after the base change to $k'$. Example 14.20.14 gives a valuation of reduced type with a residual step and $\bar a \in \kappa^p$ for which no such model exists for a set $Z$ of two elements, while (Mono) holds. So (Mono) needs $E_\beta$, and (Mono) and (Sing) stay open.
 
+### Separable residue fields and smooth centers
+
+When $\kappa/k$ is separable, every step is inert (Lemma 14.10.22), so Corollary 14.12.9 applies to every step of every tower. Two more facts hold on this class. Regular centers are the same as smooth centers, and the descent can be read off from local coordinates. This subsection proves note 32, Theorem 4.6 (b) and (c), and Proposition 4.8. Volume 10, Theorem 7.3.8 and Proposition 7.3.10, give the same results in the language of the saturated derivation.
+
+Let $A$ be a finitely generated $k$-algebra and $\mathfrak{q}$ a prime ideal of $A$. We say that $A$ is *smooth over $k$ at $\mathfrak{q}$* if $A_g$ is a smooth $k$-algebra for some $g \in A \setminus \mathfrak{q}$. A smooth $k$-algebra stays smooth after each base change of the field $k$, and the local rings of a smooth algebra over a field are regular. If $\kappa(\mathfrak{q})$ is separable over $k$, then $A$ is smooth over $k$ at $\mathfrak{q}$ if and only if $A_{\mathfrak{q}}$ is regular [Stacks, Tag 00TV] [U for the tag].
+
+**Theorem 14.12.14 (separable residue fields).** Assume that $\kappa/k$ is separable. Here we do not assume $a \notin F^p$.
+
+1. $a \notin F^p$, the step is inert, $\kappa' = \kappa \otimes_k k'$, and $\kappa'$ is separable over $k'$. Each step of each tower as in Lemma 14.12.3 is inert, so the hypothesis of Lemma 14.12.3 never holds for $\nu$.
+2. Let $A$ be a finitely generated $k$-algebra with $\operatorname{Frac} A = F$ and $A \subseteq \mathcal{O}$, with center $\mathfrak{q} = \mathfrak{m}_\nu \cap A$. Then $A_{\mathfrak{q}}$ is regular if and only if $A$ is smooth over $k$ at $\mathfrak{q}$. The same holds for models over $k'$ of $\nu'$. So, for this class of valuations, local uniformization with regular centers and local uniformization with smooth centers are the same statement.
+3. Let $Z \subseteq \mathcal{O}$ be finite. The following are equivalent. (a) There is a uniformizing model over $k$ for $Z$ of $\nu$. (b) There is a uniformizing model over $k$ for $Z$ of $\nu$ that is smooth over $k$ at its center. For each such model $A$, the ring $A \otimes_k k'$ is a uniformizing model over $k'$ for $Z$ of $\nu'$ that is stable under $D'$. (c) There is a uniformizing model over $k'$ for $Z$ of $\nu'$ that is stable under $D'$. (d) There is a uniformizing model over $k'$ for $Z$ of $\nu'$ whose foliation ideal at the center is principal, that is, whose singular ideal is $J = R'$.
+
+So, for this class, the conclusion of an instance of $\mathrm{D}^{\mathrm{ins}}_n(p)$ holds if and only if $\nu'$ has a uniformizing model over $k'$ for $Z$ that is stable under the vector field $D'$. In the language of Section 14.10, this is local uniformization that is equivariant for the infinitesimal group scheme of the step.
+
+Status: part 1 is Lemma 14.10.22 and Lemma 14.12.1, part 2. Part 2 is a consequence of [Stacks, Tag 00TV] [U for the tag]. Part 3 is elementary, given part 2, Proposition 14.10.10 and Lemma 14.12.4. It is also a case of Corollary 14.12.9, part 3. This is note 32, Theorem 4.6.
+
+Lean: the inert claim of part 1 is `Singularity.T0InseparableDescent.inert_of_isSeparable` (Lemma 14.12.1, part 2). The rest of part 1 is planned in tamnd/singularity-lean#1291. Parts 2 and 3 are not in Lean.
+
+*Proof.* 1. Lemma 14.10.22, parts 2 and 4. In a tower as in Lemma 14.12.3, each field $\kappa_i$ is separable over $L_i$, by Lemma 14.10.22, part 2, and induction. So each step is inert. By Lemma 14.12.3, the hypothesis of that lemma fails.
+
+2. The field $\kappa(\mathfrak{q})$ is a subfield of $\kappa$ that contains $k$. A subfield of a separable extension is separable, so $\kappa(\mathfrak{q})$ is separable over $k$, and the criterion before the statement applies. For a model over $k'$, the residue field of its center is a subfield of $\kappa'$, which is separable over $k'$ by part 1.
+
+3. (a) implies (b). By part 2, a uniformizing model over $k$ is smooth over $k$ at its center. Let $A$ be such a model and put $A' = A \otimes_k k' = A[\alpha]$. It is a finitely generated $k'$-algebra with $\operatorname{Frac} A' = F'$ and $Z \subseteq A \subseteq A' \subseteq \mathcal{O}'$, because $\alpha$ is integral over $k \subseteq \mathcal{O}'$. Let $g \in A \setminus \mathfrak{q}$ with $A_g$ smooth over $k$. Then $A'_g = A_g \otimes_k k'$ is smooth over $k'$, and $g$ does not lie in the center $\mathfrak{q}'$ of $\nu'$ on $A'$, because $\mathfrak{q}' \cap A = \mathfrak{q}$. So $A'_{\mathfrak{q}'}$ is a local ring of a smooth $k'$-algebra, and it is regular. So $A'$ is a uniformizing model over $k'$ for $Z$. It is stable under $D'$, because $D'(A) = 0$, $D'(\alpha) = 1$ and the Leibniz rule.
+
+(b) implies (c). This is the second sentence of (b).
+
+(c) implies (d). If $D'(A') \subseteq A'$, then $D'(R') \subseteq R'$ by the quotient rule, so $M = R' + R'D'(R') = R'$ is principal.
+
+(d) implies (a). By Lemma 14.12.4, part 2, there are $g$ and $x$ as in Proposition 14.10.10, part 2. That proposition shows that $R_0$ is regular, and by Lemma 14.10.9, $A' \cap F$ is a uniformizing model over $k$ for $Z$. $\square$
+
+The implication from (d) to (a) does not use the theorem of Kimura and Niitsuma. Corollary 14.12.9, part 1, gives (a) implies (c) for every inert step, by another argument: $A$ is regular at its center if and only if $A \otimes_k k'$ is. The new content of part 3 is the smooth model in (b), which part 2 provides.
+
+**Proposition 14.12.15 (a coordinate criterion).** Let $A'$ be a uniformizing model over $k'$ for $Z$ of $\nu'$, with center $\mathfrak{q}'$, and assume that $A'$ is smooth over $k'$ at $\mathfrak{q}'$. This holds when $\kappa/k$ is separable, by Theorem 14.12.14, part 2.
+
+1. Assume that there are $t_1, \dots, t_n \in A' \cap F$ such that $dt_1, \dots, dt_n$ is a basis of the $\kappa(\mathfrak{q}')$-vector space $\Omega_{A'/k'} \otimes_{A'} \kappa(\mathfrak{q}')$. Then $D'(R') \subseteq R'$, and $A' \cap F$ is a uniformizing model over $k$ for $Z$ of $\nu$.
+2. Assume that $\kappa/k$ is separable. Then $\nu$ has a uniformizing model over $k$ for $Z$ if and only if there are $A'$ and $t_1, \dots, t_n$ as in part 1.
+3. If $\kappa(\mathfrak{q}') = k'$, then the hypothesis of part 1 holds if and only if $R'$ has a regular system of parameters $t_1 - c_1, \dots, t_n - c_n$ with $t_i \in A' \cap F$ and $c_i \in k'$.
+
+Status: elementary, given Proposition 14.10.10, Theorem 14.12.14 and two standard facts on étale maps [Stacks] [U for the tags]. This is note 32, Proposition 4.8.
+
+Lean: this statement is not in Lean.
+
+*Proof.* 1. Let $P = k'[T_1, \dots, T_n]$ be a polynomial ring, and let $P \to A'$ map $T_i$ to $t_i$. The algebra $A'$ is smooth over $k'$ at $\mathfrak{q}'$ of relative dimension $n = \operatorname{trdeg}_{k'} F'$, so $\Omega_{A'/k'}$ is free of rank $n$ near $\mathfrak{q}'$. The map $\Omega_{P/k'} \otimes_P A' \to \Omega_{A'/k'}$ sends $dT_i$ to $dt_i$. It is an isomorphism after $\otimes \kappa(\mathfrak{q}')$, so, by Nakayama's lemma, it is an isomorphism near $\mathfrak{q}'$. A map of smooth $k'$-algebras that induces an isomorphism of differentials at a point is étale at that point [Stacks]. So $R'$ is a localization of an étale $P$-algebra. In particular $t_1, \dots, t_n$ are algebraically independent over $k'$, and $F'$ is a finite separable extension of $k'(t_1, \dots, t_n)$.
+
+Let $\delta_P$ be the derivation of $P$ that is the derivation $d/d\alpha$ of $k' = k[X]/(X^p - a)$ on the coefficients and kills each $T_i$. It is a $k$-derivation with $\delta_P(\alpha) = 1$. A $k$-derivation of $P$ into $R'$ extends to a $k$-derivation of each localization of an étale $P$-algebra, because such an algebra is formally étale over $P$ [Stacks]. Let $\delta$ be the extension of $\delta_P$ to $R'$, and extend it to $F' = \operatorname{Frac} R'$ by the quotient rule. The derivations $\delta$ and $D'$ of $F'$ agree on $k' = k(\alpha)$, since both are $k$-derivations with value $1$ at $\alpha$, and on each $t_i$, since $\delta(t_i) = 0$ and $D'(t_i) = 0$ because $t_i \in F$. So they agree on $k'(t_1, \dots, t_n)$. A derivation of a field extends in at most one way to a separable algebraic extension, so $\delta = D'$ on $F'$. So $D'(R') = \delta(R') \subseteq R'$. Then $D'(A') \subseteq R'$ and $D'(\alpha) = 1$, so Proposition 14.10.10, part 2, with $g = 1$ and $x = \alpha$, shows that $R_0$ is regular. By Lemma 14.10.9, $A' \cap F$ is a uniformizing model over $k$ for $Z$.
+
+2. If $A'$ and the $t_i$ exist, part 1 gives the model over $k$. Conversely, let $A$ be a uniformizing model over $k$ for $Z$, with center $\mathfrak{q}$. By Theorem 14.12.14, part 2, $A$ is smooth over $k$ at $\mathfrak{q}$. So $\Omega_{A/k} \otimes_A \kappa(\mathfrak{q})$ has dimension $n$, and it is spanned by the elements $db$ with $b \in A$. Choose $t_1, \dots, t_n \in A$ such that $dt_1, \dots, dt_n$ is a basis. Put $A' = A \otimes_k k'$. By Theorem 14.12.14, part 3, $A'$ is a uniformizing model over $k'$ for $Z$, and it is smooth over $k'$ at its center $\mathfrak{q}'$. We have $\Omega_{A'/k'} = \Omega_{A/k} \otimes_A A'$, so $\Omega_{A'/k'} \otimes_{A'} \kappa(\mathfrak{q}') = (\Omega_{A/k} \otimes_A \kappa(\mathfrak{q})) \otimes_{\kappa(\mathfrak{q})} \kappa(\mathfrak{q}')$, and $dt_1, \dots, dt_n$ is a basis of it. Also $t_i \in A \subseteq A' \cap F$.
+
+3. Let $\kappa(\mathfrak{q}') = k'$. Then $\mathfrak{q}'$ is a maximal ideal, $R'$ has dimension $n$, and the map $\mathfrak{q}'/\mathfrak{q}'^2 \to \Omega_{A'/k'} \otimes_{A'} k'$, $b \mapsto db$, is an isomorphism, because the center is a $k'$-rational point. For $t_i \in A'$ let $c_i \in k'$ be the residue of $t_i$. Then $t_i - c_i \in \mathfrak{q}'$ and $d(t_i - c_i) = dt_i$. So $dt_1, \dots, dt_n$ is a basis if and only if the classes of $t_1 - c_1, \dots, t_n - c_n$ form a basis of $\mathfrak{q}'/\mathfrak{q}'^2$, that is, if and only if they form a regular system of parameters of $R'$. $\square$
+
+So, for separable residue fields, the inseparable descent asks for a uniformizing model over $k'$ whose local coordinates at the center can be chosen in $F$. The next example shows a uniformizing model over $k'$ without such coordinates and one with them.
+
+**Example 14.12.16 (coordinates in Example 14.12.10).** In Example 14.12.10, $\kappa = k$, so $\kappa/k$ is separable.
+
+1. The model $A' = k'[X, f]$ is smooth over $k'$, and its center $(X, f)$ is $k'$-rational. There are no $t_1, t_2 \in A' \cap F$ such that $t_1 - c_1, t_2 - c_2$ is a regular system of parameters of $R'$ for some $c_1, c_2 \in k'$. The coordinates $X, f$ of $A'$ at the center are not both in $F$.
+2. The model $S' = k'[X, Y/X]$ has the coordinates $t_1 = X$ and $t_2 = Y/X$ in $S' \cap F$ at its $k'$-rational center $(X, Y/X)$. Proposition 14.12.15, part 1, applies to it, and it gives the uniformizing model $S' \cap F = k[X, Y/X]$ over $k$.
+
+Status: elementary.
+
+Lean: this statement is not in Lean.
+
+*Proof.* 1. A polynomial ring over $k'$ is smooth, and $A'/(X, f) = k'$. If such $t_1, t_2$ existed, then Proposition 14.12.15, parts 3 and 1, would show that $A' \cap F$ is a uniformizing model over $k$. This contradicts Example 14.12.10, part 2. Since $f \notin F$, the coordinates $X, f$ are not both in $F$.
+
+2. The ring $S'$ is a polynomial ring over $k'$ in $X$ and $Y/X$, and $S'/(X, Y/X) = k'$. The elements $X$ and $Y/X$ lie in $F$, and they form a regular system of parameters at the center. So Proposition 14.12.15, parts 3 and 1, applies. The ring $S' \cap F$ is $k[X, Y/X]$, because $S' = k[X, Y/X] \otimes_k k'$ is free over $k[X, Y/X]$ with the basis $1, \alpha, \dots, \alpha^{p-1}$, and these elements are linearly independent over $F$. $\square$
+
 ### Exercises
 
 1. Prove the inequality $ef \le p$ of Lemma 14.12.2 without the fundamental inequality. Hint: if $y_1, \dots, y_f \in \mathcal{O}'$ have residues that are linearly independent over $\kappa$, and $\gamma_1, \dots, \gamma_e \in F'^\times$ have values in distinct classes modulo $\Gamma$, show that the $ef$ elements $y_i\gamma_j$ are linearly independent over $F$.
@@ -288,7 +353,7 @@ Section 14.20 tests the form of (Mono) with $D'$ in place of $E_\beta$. By Propo
 4. Let $K$ be a field of characteristic $p \ge 5$. Show that $B = K[Y, W]/(YW, Y^{p-2} - W^2)$ is a local ring of dimension $p$ over $K$ with $\dim \mathfrak{n}/\mathfrak{n}^2 = 2$, so that it is not generated by one element. Show that $b^p \in K$ for each $b \in B$. So the elementary proof in the remark after Proposition 14.12.5 does not extend to $p \ge 5$. By Proposition 14.12.5, such a ring is not the fibre $B$ at a uniformizing model $A'$ over $k'$ with $R_0$ regular. Hint: a basis is $1, Y, \dots, Y^{p-2}, W$.
 5. Show directly that, for an immediate step of rank one, $\mathcal{O}' \ne \mathcal{O}[y]$ for each $y \in \mathcal{O}'$. Hint: $\mathfrak{m}_\nu\mathcal{O}' = \mathfrak{m}_{\nu'}$.
 6. In Example 14.12.11, part 2, show that $k[y, z_1, z_2, z_3] \otimes_k k'$ is regular, although $k'$ is purely inseparable over $k$, and compare with Example 14.10.12. Hint: $k'[y] = k'[v]$.
-7. Let $\kappa/k$ be separable and $\nu$ of any rank. Show that each step of each tower as in Lemma 14.12.3 is inert. Hint: by induction and the proof of Lemma 14.12.3, $\kappa_{i-1} \cong \kappa \otimes_k L_{i-1}$, which is separable over $L_{i-1}$; then use Lemma 14.12.1, part 2, over $L_{i-1}$.
+7. Let $\kappa/k$ be separable and $\nu$ of any rank. Show that each step of each tower as in Lemma 14.12.3 is inert. Hint: by induction and the proof of Lemma 14.12.3, $\kappa_{i-1} \cong \kappa \otimes_k L_{i-1}$, which is separable over $L_{i-1}$; then use Lemma 14.12.1, part 2, over $L_{i-1}$. This is a case of Lemma 14.10.22, part 4.
 
 ### What this section does not prove
 
@@ -303,12 +368,14 @@ Section 14.20 tests the form of (Mono) with $D'$ in place of $E_\beta$. By Propo
 - Lemmas 14.12.1, 14.12.2, 14.12.3, 14.12.4 and 14.12.7, Propositions 14.12.5 and 14.12.6, Theorem 14.12.8 and Corollary 14.12.9 are elementary, given the results of Section 14.10 and the classical results they cite. They are proved here in full. Proposition 14.12.5 uses the theorem of Kimura and Niitsuma [KN82, Theorem] in the implication 1 to 2, and its other implications are elementary. Parts of them are close to the classical theory of purely inseparable descent and of $p$-closed foliations. We claim only the form given here.
 - Examples 14.12.10, 14.12.11 and 14.12.12 are elementary, given Propositions 13.8.3 and 13.11.8 with their status.
 - Theorem 14.12.13 is a reformulation. Its two statements are open for each prime $p$.
-- No statement of this section is in Lean. Good targets are Lemma 14.12.4, part 2 (pure algebra over a local domain), Proposition 14.12.6, the implication 1 to 2, which is `Singularity.T0GroundRoutes.free_of_slice` applied to the valuation ring, Lemma 14.12.7, part 2, Lemma 14.12.1, part 2, and Theorem 14.12.8, part 1, the implications between (b) and (c).
+- Theorem 14.12.14 and Proposition 14.12.15 are proved here, given Lemma 14.10.22, Proposition 14.10.10, Lemma 14.12.4 and the facts on smooth and étale algebras that they cite from [Stacks] [U for the tags]. They are note 32, Theorem 4.6 (b) and (c), and Proposition 4.8, of the research notes. Volume 10, Theorem 7.3.8 and Proposition 7.3.10, give shorter forms. Example 14.12.16 is elementary.
+- Lemma 14.12.1, part 2, and Lemma 14.12.4, part 2, are in Lean (tamnd/singularity-lean#1121), with the names in their Lean lines. The inert claim of Theorem 14.12.14, part 1, is Lemma 14.12.1, part 2; the rest of part 1 is planned in tamnd/singularity-lean#1291. The other statements of this section are not in Lean. Good targets are Proposition 14.12.6, the implication 1 to 2, which is `Singularity.T0GroundRoutes.free_of_slice` applied to the valuation ring, Lemma 14.12.7, part 2, and Theorem 14.12.8, part 1, the implications between (b) and (c).
 
 ### Notes and references
 
 - [KK09] H. Knaf and F.-V. Kuhlmann, Every place admits local uniformization in a finite extension of the function field, Adv. Math. 221 (2009). Used: Theorem 1.5, through Proposition 13.11.8, part 3, in Example 14.12.11.
 - [Mat] H. Matsumura, Commutative Ring Theory (1986). Used: Section 7, a finite flat module over a local ring is free, in the remark after Proposition 14.12.5; Section 9, the theorems of Cohen-Seidenberg, in Theorem 14.12.8; Section 14, the graded ring of a regular local ring, in the remark after Proposition 14.12.5; Theorem 20.3, a regular local ring is factorial, in Lemma 14.12.4; Theorem 23.7 (i) and (ii), the descent and the ascent of regularity along a flat local homomorphism, in Theorem 14.12.8 and Corollary 14.12.9.
 - [KN82] T. Kimura and H. Niitsuma, On Kunz's conjecture, J. Math. Soc. Japan 34 (1982), 371-378. Used: the Theorem of Section 3 (a regular local ring of characteristic $p$ that is a finite module over a regular subring that contains its $p$-th powers has a $p$-basis over that subring), in Proposition 14.12.5, the implication 1 to 2. The definition of a $p$-basis is the one of Section 1 of [KN82], and a local ring there is noetherian.
+- [Stacks] The Stacks project. Used: for a finitely generated $k$-algebra and a prime ideal whose residue field is separable over $k$, smooth at the prime is the same as regular at the prime, which we cite as Tag 00TV, in Theorem 14.12.14, part 2; a map of smooth algebras that is an isomorphism on differentials at a point is étale there, and an étale algebra is formally étale, in Proposition 14.12.15. We could not check the tags for this edition, so they are marked [U].
 - [Eke87] T. Ekedahl, Foliations and inseparable morphisms, in Algebraic Geometry, Bowdoin 1985, Proc. Sympos. Pure Math. 46, Part 2, Amer. Math. Soc. (1987). Cited in the remark after Proposition 14.12.5, and not used in a proof.
 - The fundamental inequality is Volume 3, Theorem 3.1.2. The trichotomy of Lemma 14.12.2 is the classical one for an extension of prime degree. Here the residue field $\kappa$ is not perfect, and that is why the residual type occurs.
