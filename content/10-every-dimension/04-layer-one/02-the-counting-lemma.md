@@ -22,7 +22,7 @@ We keep the Setting of Section 4.1.
 
 Status: definitions. It is Volume 9, Definition 14.7.1. $\mathrm{K3}_m(p)$ is open for each $m \ge 4$ and each prime $p$. $\mathrm{K2}_m(p)$ is proved in Lean for each $m$ (Section 4.3). For $m \le 3$ both hold, because local uniformization holds in dimension at most 3 (Volume 9, Proposition 14.3.5).
 
-Lean: $\mathrm{K2}_m(p)$ is `Singularity.LocalUniformizationDefectOneNotFinitelyGenerated p (m - 1)`. Local uniformization on the cell $(r, s)$ outside the complete case is `Singularity.LocalUniformizationNotCompleteCell p r s`, so $\mathrm{K3}_m(p)$ is this statement for $1 \le r \le m - 2$ and $s = m - r$. The named kernels in every dimension are in `Singularity/General/G4LayerI/Kernels.lean` (issue G4-1, tamnd/singularity-lean#1259, on the main branch and not yet in a release): $\mathrm{K2}_m(p)$ is `Singularity.General.KernelTwoInDim p m`, proved for each prime $p$ and each $m$ as `Singularity.General.kernelTwoInDim_holds`, and $\mathrm{K3}_m(p)$ is `Singularity.General.KernelThreeInDim p m`, open. The statement "$\mathrm{K3}_m(p)$ for every prime $p$ and every $m \ge 4$" is `Singularity.General.KernelThreeEveryDim`, open.
+Lean: $\mathrm{K2}_m(p)$ is `Singularity.LocalUniformizationDefectOneNotFinitelyGenerated p (m - 1)`. Local uniformization on the cell $(r, s)$ outside the complete case is `Singularity.LocalUniformizationNotCompleteCell p r s`, so $\mathrm{K3}_m(p)$ is this statement for $1 \le r \le m - 2$ and $s = m - r$. The named kernels in every dimension are in `Singularity/General/G4LayerI/Kernels.lean` (issue G4-1, tamnd/singularity-lean#1259, in Release 0.10.31 of singularity-lean): $\mathrm{K2}_m(p)$ is `Singularity.General.KernelTwoInDim p m`, proved for each prime $p$ and each $m$ as `Singularity.General.kernelTwoInDim_holds`, and $\mathrm{K3}_m(p)$ is `Singularity.General.KernelThreeInDim p m`, open. The statement "$\mathrm{K3}_m(p)$ for every prime $p$ and every $m \ge 4$" is `Singularity.General.KernelThreeEveryDim`, open.
 
 Since $\kappa_\nu = k$ gives $d = 0$, a valuation of $\mathrm{K2}_m(k)$ lies in the cell $(m - 1, 1)$, and a valuation of $\mathrm{K3}_m(k)$ lies in a cell $(r, m - r)$ with $s = m - r \ge 2$. Target G4 is the statement "$\mathrm{K3}_m(p)$ for every prime $p$ and every $m \ge 4$" (Section 0.1, Theorem 0.1.4).
 
@@ -36,7 +36,7 @@ Since $\kappa_\nu = k$ gives $d = 0$, a valuation of $\mathrm{K2}_m(k)$ lies in 
 
 Status: proved, elementary given Theorem 4.1.8. It is Volume 9, Lemma 14.11.2, part 3.
 
-Lean: issue G4-3 of singularity-lean (`Singularity/General/G4LayerI/PartCount.lean`). It is not on the main branch yet.
+Lean: issue G4-3 of singularity-lean (issue #1267, merged in tamnd/singularity-lean#1272, in Release 0.10.31 of singularity-lean), in `Singularity/General/G4LayerI/PartCount.lean`. Part 1 is `Singularity.General.kernelTwoInDim_holds`, which proves $\mathrm{K2}_m(p)$. The tame part and the wild part have no names of their own. Part 2 is `Singularity.General.kernelThreeInDim_iff_parts` (in `Parts.lean`) and `Singularity.General.kernelThreeInDim_iff_openParts`. Part 3 is `Singularity.General.card_openParts` ($2m - 5$ parts) and `Singularity.General.card_cellsInDim` ($m - 2$ cells).
 
 *Proof.* 1. A valuation of $\mathrm{K2}_m(k)$ lies in the cell $(m - 1, 1)$, and its group is not finitely generated. By Theorem 4.1.8, part 1, and Definition 4.1.7, part 2, these are exactly the valuations of the tame part and of the wild part. So the class of valuations in $\mathrm{K2}_m(k)$ is the union of these two parts.
 
@@ -57,7 +57,7 @@ The count does not say that each part of the list is not empty. Each part $\math
 
 Status: proved, elementary given Lemma 4.2.2. It is Volume 9, Lemma 14.11.2, part 4.
 
-Lean: issue G4-3 of singularity-lean (`Singularity/General/G4LayerI/PartCount.lean`). It is not on the main branch yet.
+Lean: issue G4-3 of singularity-lean (issue #1267, merged in tamnd/singularity-lean#1272, in Release 0.10.31 of singularity-lean), in `Singularity/General/G4LayerI/PartCount.lean`. Part 1 is `Singularity.General.card_cellsUpTo` and part 2 is `Singularity.General.card_openPartsUpTo`.
 
 *Proof.* 1. Dimension $m$ has the $m - 2$ cells $(r, m - r)$ with $1 \le r \le m - 2$ and $s \ge 2$. So the number of cells is
 $$\sum_{m = 4}^{n} (m - 2) = \sum_{j = 2}^{n - 2} j = \frac{(n - 2)(n - 1)}{2} - 1.$$
@@ -111,7 +111,7 @@ The totals are $3 = 1 \cdot 3$, $8 = 2 \cdot 4$, $15 = 3 \cdot 5$ and $24 = 4 \c
 - Definition 4.2.1 is a definition. $\mathrm{K3}_m(p)$ is open for each $m \ge 4$.
 - Lemma 4.2.2 and Theorem 4.2.3 are proved here. They are elementary given Theorem 4.1.8.
 - Remark 4.2.4 and Examples 4.2.5 and 4.2.6 add no claim beyond the statements that they cite.
-- Lean: the kernels are on the main branch of singularity-lean (`Singularity.General.KernelTwoInDim`, `Singularity.General.KernelThreeInDim`, tamnd/singularity-lean#1259). The count is issue G4-3 of singularity-lean, and it is not on the main branch yet.
+- Lean: the kernels are on the main branch of singularity-lean (`Singularity.General.KernelTwoInDim`, `Singularity.General.KernelThreeInDim`, tamnd/singularity-lean#1259). The count is in `Singularity/General/G4LayerI/PartCount.lean` (issue G4-3, tamnd/singularity-lean#1272, in Release 0.10.31 of singularity-lean).
 
 ### Notes and references
 

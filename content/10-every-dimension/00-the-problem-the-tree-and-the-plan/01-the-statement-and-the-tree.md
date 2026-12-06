@@ -64,8 +64,11 @@ Lean: `Singularity.T0OpenInDim.resolutionInDim_of_openKernelsInDim`, proved for 
 
 On paper the theorem is Volume 9, Theorem 14.11.10. There it is proved relative to Volume 9, Theorems 5.1.1 and 7.14.1, which give the kernel $\mathrm{K2}_m(p)$ and which no outside expert has read.
 
-In the language of the tree the theorem says this. Let G4 be the statement "$\mathrm{K3}_m(p)$ for every prime $p$ and every $m \ge 4$", let G7 be "$\mathrm{GF}_m(p)$ for every prime $p$ and every $m \ge 4$", and let G8 be "$\mathrm{Patch}(p, n)$ for every prime $p$ and every $n \ge 4$". Then, given the cited inputs of target G3,
+In the language of the tree the theorem says this. Let G4 be the statement "$\mathrm{LU}^{\mathrm{ac}}(p, m)$ for every prime $p$ and every $m$", let G7 be "$\mathrm{GF}_m(p)$ for every prime $p$ and every $m$", and let G8 be "$\mathrm{Patch}(p, n)$ for every prime $p$ and every $n \ge 4$". Then, given the cited inputs of target G3,
 $$\mathrm{G4} \wedge \mathrm{G7} \wedge \mathrm{G8} \Longrightarrow \mathrm{G0}.$$
+
+Lean states G4 and G7 for every $m$, as `Singularity.General.G4` and `Singularity.General.G7` (in `Singularity/General/Targets.lean`, Release 0.10.31 of singularity-lean). The statements for $m \le 3$ hold, so these forms and the forms with $m \ge 4$ are equivalent, given the cited inputs of target G3. For G4 and $\mathrm{K3}_m(p)$ the equivalence is `Singularity.General.G4_iff_kernelThreeEveryDim`, with the complete case and local uniformization in transcendence degree 2 and 3 as cited hypotheses and G7 as a hypothesis. For G7 it is `Singularity.General.G7GroundField.g7_iff_ground` (Release 0.10.32), with local uniformization in transcendence degree 2 and 3 as cited hypotheses.
+
 Conversely, $\mathrm{Res}(p, n)$ implies $\mathrm{K3}_m(p)$ and $\mathrm{GF}_m(p)$ for $4 \le m \le n$, and $\mathrm{Patch}(p, n)$ (Volume 9, Proposition 14.7.6). So the three families are exactly as hard as G0. The converse is elementary on paper. It is not in Lean. Its Lean form is the bridge B4 of target G1.3.
 
 ### The tree
