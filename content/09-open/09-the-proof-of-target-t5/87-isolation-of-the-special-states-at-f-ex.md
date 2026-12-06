@@ -21,7 +21,7 @@ We prove six results.
 
 Part A proves results 1 and 2 for every valued function field. Part B treats the special states with a small $\nu(\pi)$, which we call coarse, and computes the values $\nu(P(w))$. Part C builds the fine special states and their divisor $\omega = 0$. Part D proves the residue criterion and its consequences.
 
-This section does not decide M($F_{ex}$). Section 9.92 decides it for $m = 2$: (H1b) and (H1c) hold for every problem at suitable fine special states (Theorem 9.92.5).
+This section does not decide M($F_{ex}$). Section 9.92 decides it for $m = 2$: (H1b) and (H1c) hold for every problem at suitable fine special states (Theorem 9.92.5). Section 9.96 decides it for every $m \ge 2$, with Theorem 9.87.5 and without (H1b) (Corollary 9.96.22).
 
 ### Setting
 
@@ -165,7 +165,7 @@ We now return to $F = F_{ex}$. Fix $n \ge 2$ and a special state $(T, D_V)$ of l
 2. $\nu_w(\omega) = \nu(P(w)) - \nu(\pi)$.
 3. The following are equivalent: (a) $\nu_w$ has a center on $T$, that is, $\nu_w \ge 0$ on $T$; (b) $\nu_w$ dominates $T$; (c) $\nu(\pi) < \nu(P(w))$.
 
-Status: a result of this project from the iso research notes, checked by the referee report on them, which found it correct. It rests on Proposition 9.86.9, parts 4 and 5.
+Status: a result of this project from the iso research notes, checked by the referee report on them, which found it correct. It rests on Proposition 9.86.9, parts 4 and 5. Proposition 9.96.17 extends it to any rational Krasner tower: a conjugate place has a center on $T$ if and only if it dominates $T$.
 
 This statement is not in Lean.
 
@@ -531,7 +531,7 @@ so $Y(t_1) \in T$ if and only if $Y^{[i]}(b_2)x_1^{2i} \in R_V$ for $1 \le i \le
 
 ### What stays open
 
-1. M($F_{ex}$), and SD($G_n/F_{ex}$) for each $n \ge 2$. Theorem 9.90.19 reduces them to Question 9.90.20. For $m = 2$ this item is closed: Theorem 9.92.5 proves both. For $m \ge 3$ it holds for the paddings of fields with $m = 2$, and it is conditional otherwise (Remark 9.92.12).
+1. M($F_{ex}$), and SD($G_n/F_{ex}$) for each $n \ge 2$. Theorem 9.90.19 reduces them to Question 9.90.20. For $m = 2$ Theorem 9.92.5 proves both. For every $m \ge 2$ they hold for each admissible choice (Corollary 9.96.22), so this item is closed.
 2. (H1b) For each problem of $F_{ex}$, a fine special state with $\rho(T \cap F) = R_V$. (H1b) holds when $R_V$ is quasi-finite over a local ring of $U$ that contains the $E_i$ (Theorem 9.90.7 and Corollary 9.90.9), that is, when $R_V$ has a system of parameters in $U$ (Proposition 9.90.11). Whether (H1b) forces this is Question 9.90.30. The smallest case, $n = 2$, the smallest choice, $\mathcal{P} = \{X\}$ and $\pi = x_1^2$, is solved by a state of $F_{ex}$ (Proposition 9.90.12).
 3. (H1c) $D_V \subseteq T^\times \cdot F$ at such a state, that is, the condition of Proposition 9.87.21 for each $d \in D_V$ that the problem uses. It holds for the parameters in the group $\Lambda$ of Definition 9.90.16 and for their roots (Proposition 9.90.17 and Lemma 9.90.18). It fails at a node (Example 9.87.22 and Proposition 9.90.23, part 2). It is no longer needed: by Corollary 9.95.12, (H1b) alone gives the conclusion of Corollary 9.87.23.
 4. A problem at which every fine special state of every level fails (H1b) or (H1c). None is known. A problem whose elements are, up to factors in $U^\times$, powers of one element $y$ with $F = U(y)$ is not a candidate, because a state of $F_{ex}$ solves it (Proposition 9.90.12).

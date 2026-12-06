@@ -347,7 +347,7 @@ The exponents in (ii) can be read on $R_V$. For $s \in \Sigma'$ we have $s = s_V
 
 **Question 9.90.20 (the hypotheses of Theorem 9.90.19).** For every problem of $F_{ex}$, are there a level $n$, a fine $\pi \in K_0$ and a state $(R_V, D_V)$ of $V_n$ as in Step 3 of the proof of Theorem 9.85.14 that satisfy (i) and (ii) of Theorem 9.90.19?
 
-Status: a question of this project from the h1b research notes, checked by the referee report on them. For $m = 2$ it has a positive answer (Corollary 9.92.7, part 5). For $m \ge 3$ it is open.
+Status: a question of this project from the h1b research notes, checked by the referee report on them. For $m = 2$ it has a positive answer (Corollary 9.92.7, part 5). For every $m \ge 2$ it has a positive answer relative to Sections 9.87 and 9.90 at a general $m$ (Corollary 9.96.22, part 4, and Remark 9.96.23).
 
 This statement is not in Lean.
 
@@ -533,7 +533,7 @@ All of item 4 is conditional on the existence of a monogenic base (Question 9.90
 
 ### What stays open
 
-1. The hypotheses of Theorem 9.90.19 for every problem (Question 9.90.20). For $m = 2$ they hold (Section 9.92). They are open for $m \ge 3$.
+1. The hypotheses of Theorem 9.90.19 for every problem (Question 9.90.20). For $m = 2$ they hold (Section 9.92). For every $m \ge 2$ they hold relative to Sections 9.87 and 9.90 at a general $m$ (Corollary 9.96.22, part 4). M($F_{ex}$) itself holds for every $m \ge 2$ without them (Corollary 9.96.22, part 1).
 2. Whether (H1b) forces (QF) (Question 9.90.30).
 3. Whether $b' \in T^\times \cdot F$ in case 3 of Proposition 9.90.23. Proposition 9.92.10, part 2, reduces it to the prime factors of $\tilde\Pi(b')$.
 4. The existence of monogenic bases (Question 9.90.28).

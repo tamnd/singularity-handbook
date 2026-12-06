@@ -317,7 +317,7 @@ A positive answer together with a failure of M($F_{ex}$) makes $F_{ex}$ a counte
 
 ### What stays open
 
-1. M($F_{ex}$). For $m = 2$ it holds (Theorem 9.92.5). For $m \ge 3$ it holds for the paddings of fields with $m = 2$, and it is conditional otherwise (Remark 9.92.12).
+1. M($F_{ex}$). For $m = 2$ it holds (Theorem 9.92.5). For every $m \ge 2$ it holds for each admissible choice (Corollary 9.96.22), so this item is closed.
 2. Type I or Type II at $F_{ex}$, if M($F_{ex}$) fails. The smallest candidates for a witness of Type I were the fields $G$ and $G_2G$ of Example 9.89.13. For $m = 2$ there is no failure (Corollary 9.92.7, part 7), so the question is left only for $m \ge 3$.
 3. M($U'(t_1)$) for a field $U'$ of positive genus over $K_0$, such as $U' = K_0(y_2, s)$ (Question 9.89.15). This needs a descent tool for an immediate extension with $\operatorname{dist}(t_1, U'^{ac}) = \infty$ and a base that is not rational.
 4. DR$_F$($d_0$) for some $d_0$ (Question 9.89.14). Heuristic, not a proof: assume M$_{\le d_0}$($F_{ex}$). We expect that the problem $\Pi$ of Theorem 9.89.2 has no problem $\Pi'$ as in DR$_F$($d_0$). This would give a failure of M($F_{ex}$) only if DR$_F$ were also necessary for M($F_{ex}$), and this is not known. So the expectation is about DR$_F$, not about M.

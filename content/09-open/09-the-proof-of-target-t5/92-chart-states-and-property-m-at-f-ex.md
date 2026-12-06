@@ -20,7 +20,7 @@ The results are these.
 
 The idea is simple. The proof of Theorem 9.85.14 takes the state $R_V$ of $V_n$ from M($V_n$), with no control over it. Here we choose $R_V$ by hand. The field $V_n = K_0(r_n)$ is a step of transcendental type over $K_0$ (Theorem 9.71.9, part 2), and the proof of Theorem 3.58.7 gives explicit states for such a step, in the form of Corollary 3.58.15. The base is $K_0$, and not $U$. The reason is that $V_n$ is algebraic over $U$. By Lemma 3.58.4, part 3, no element of $V_n$ is a limit of a pCs in $U$ of transcendental type, since such a limit is transcendental over $U$. So there is no chart over $U$. Over $K_0$ there is one, and all its parameters lie in $K_0 \subseteq F_{ex}$. This removes (H1c) at once. The additive equation $t_2 = R_n(0) + D_n(r_n)$ then gives (QF), and Theorem 9.90.7 gives (H1b).
 
-The result is for $m = 2$. Remark 9.92.12 explains what is needed for a general $m$. The result is about the fields $F_{ex}$ only. It does not decide T5-R, T5-HR or the emptiness of (O). For these statements $F_{ex}$ was the sharpest known test, and it now passes. This is evidence, not a proof.
+The result is stated for $m = 2$. Corollary 9.96.22 proves M($F_{ex}$) for every $m \ge 2$, and Remark 9.96.23 shows that the proof of this section works for every $m \ge 2$. The result is about the fields $F_{ex}$ only. It does not decide T5-R, T5-HR or the emptiness of (O). For these statements $F_{ex}$ was the sharpest known test, and it now passes. This is evidence, not a proof.
 
 ### Setting
 
@@ -51,13 +51,13 @@ with these properties.
 
 The order of the choices is: first $(A_V, D_A)$ and $\Sigma_V$; then the finite set $Z \subseteq K_0[X]$ of the polynomials that Step 5 of the proof of Theorem 3.58.7 builds from them, the pCs and $\iota_0$; then $\iota$, $\iota'$, $c$ and $\mu$; then $\Sigma_K$; and last $(R_K, D_K)$. We call $(R_V, D_V)$ a chart state of $V$.
 
-Status: a result of this project from the q65 research notes, checked by the referee report on them, which found it correct after its repairs. We use its repairs R1 (the chart form, Corollary 3.58.15, with the order of the choices) and R8 (M($K_0$) comes from Theorem 3.48.7 for $m = 2$). It rests on Theorem 9.71.9, parts 1 and 2, and the proof of part 2; Lemma 9.5.44; Lemma 3.58.4, part 2; Lemma 3.58.6; Corollary 3.58.15; Lemma 3.45.17; Theorem 3.48.7; Remark 9.85.16; and [Mat, Theorem 15.6].
+Status: a result of this project from the q65 research notes, checked by the referee report on them, which found it correct after its repairs. We use its repairs R1 (the chart form, Corollary 3.58.15, with the order of the choices) and R8 (M($K_0$) comes from Theorem 3.48.7 for $m = 2$). It rests on Theorem 9.71.9, parts 1 and 2, and the proof of part 2; Lemma 9.5.44; Lemma 3.58.4, part 2; Lemma 3.58.6; Corollary 3.58.15; Lemma 3.45.17; Theorem 3.48.7; Remark 9.85.16; and [Mat, Theorem 15.6]. Theorem 3.47.2, part 3, in case V, also gives M($K_0$), with no outside input, and for every $m \ge 2$ (Remark 9.96.23).
 
 This statement is not in Lean. The chart form that it uses, Corollary 3.58.15, is in Lean in part (see its Lean line). The pCs with the limit $r_n$ and the field $V$ are not in Lean.
 
 *Proof.* The field $V = K_0(r_n)$ is finitely generated over $k$, and the valuation $\nu$ on it has the value group in $\mathbb{R}$, so $(V, \nu)$ is a valued function field over $k$ of rank one (Remark 9.85.16). The set $\nu(r_n - K_0)$ lies below $\mu_n$, by the Setting. The element $r_n$ has a transcendental approximation type over $K_0$, by Lemma 9.5.44, as in the proof of Theorem 9.71.9, part 2. By Lemma 3.58.4, part 2, there is a pCs $(c_\iota)$ in $K_0$ with the limit $r_n$, and it is of transcendental type. For each $\iota$ we have $\gamma_\iota = \nu(r_n - c_\iota) \in \nu(r_n - K_0)$, so $\gamma_\iota < \mu_n$.
 
-The field $K_0 = k(x_1, x_2)$ has transcendence degree $2$ over $k$, so M($K_0$) holds by Theorem 3.48.7. So the hypotheses of Corollary 3.58.15 hold with $V$ in place of $F$, $E = K_0$ and $t = r_n$. Let $Z$ be the set of the polynomials of Step 5 of the proof of Theorem 3.58.7 for the state $(A_V, D_A)$ and the set $\Sigma_V$, and let $\iota_0$ be the index of Lemma 3.58.6 for $Z$. Let $\iota_0 \le \iota < \iota'$, and put $c = c_{\iota'}$ and $\mu = c_{\iota'} - c_\iota$. Then $\nu(\mu) = \gamma_\iota$. Let $\Sigma_K$ be given, and apply Corollary 3.58.15 with $\Sigma^* = \Sigma_K \cup \{1\}$ and with any state $(A_1, D_1)$ of $K_0$. It gives the state $(R_K, D_K)$.
+The field $K_0 = k(x_1, x_2)$ has transcendence degree $2$ over $k$, so M($K_0$) holds by Theorem 3.48.7. It also holds by Theorem 3.47.2, part 3, in case V, with the base $k(x_1)$ and $y = x_2$, as in Remark 3.58.10, and this source needs no outside input (Remark 9.96.23). So the hypotheses of Corollary 3.58.15 hold with $V$ in place of $F$, $E = K_0$ and $t = r_n$. Let $Z$ be the set of the polynomials of Step 5 of the proof of Theorem 3.58.7 for the state $(A_V, D_A)$ and the set $\Sigma_V$, and let $\iota_0$ be the index of Lemma 3.58.6 for $Z$. Let $\iota_0 \le \iota < \iota'$, and put $c = c_{\iota'}$ and $\mu = c_{\iota'} - c_\iota$. Then $\nu(\mu) = \gamma_\iota$. Let $\Sigma_K$ be given, and apply Corollary 3.58.15 with $\Sigma^* = \Sigma_K \cup \{1\}$ and with any state $(A_1, D_1)$ of $K_0$. It gives the state $(R_K, D_K)$.
 
 Part 1 is Lemma 3.58.6, parts 1 to 3, together with $\gamma_\iota < \mu_n$. Part 4 is part 1 of Corollary 3.58.15, since $\Sigma^* = \Sigma_K \cup \{1\}$. Part 3 is part 4 of Corollary 3.58.15 for $(A_0, D_0) = (A_V, D_A)$ and $\Sigma = \Sigma_V$, and that part also says that $(R_V, D_V)$ is later than $(A_V, D_A)$. Part 2 of Corollary 3.58.15 says that $(R_V, D_V)$ is a state of $V$ of dimension $\dim R_K + 1$ with the regular system of parameters $(y_1, y_2, \xi)$.
 
@@ -124,7 +124,7 @@ We now put the chart states into Step 3 of the proof of Theorem 9.85.14. The lev
 
 **Theorem 9.92.5 (M($F_{ex}$) for $m = 2$).** Let $m = 2$, and let $F_{ex}$ be the field of Setting 9.71.6 for an admissible choice. Then every problem of $F_{ex}$ is solved by a fine special state $(T, D_V)$ of some level $n \ge 2$, with $(R_V, D_V)$ a chart state, that satisfies (H1b) and (H1c). So M($F_{ex}$) holds, and SD($G_n/F_{ex}$) holds for every $n \ge 2$.
 
-Status: a result of this project from the q65 research notes, checked by the referee report on them, which found it correct after its repairs. We use its repair R1 (the chart form and the remark after Definition 9.87.13) and its check that the level is chosen after the problem. It rests on Theorem 9.85.14 (Steps 1 to 4 of its proof), Lemma 9.85.12, Proposition 9.87.14, Lemma 9.92.1, Proposition 9.92.3, Theorem 9.90.7, Proposition 9.87.21, Corollary 9.87.23, Proposition 9.86.8, part 3, (T6) and Proposition 9.86.6, part 2.
+Status: a result of this project from the q65 research notes, checked by the referee report on them, which found it correct after its repairs. We use its repair R1 (the chart form and the remark after Definition 9.87.13) and its check that the level is chosen after the problem. It rests on Theorem 9.85.14 (Steps 1 to 4 of its proof), Lemma 9.85.12, Proposition 9.87.14, Lemma 9.92.1, Proposition 9.92.3, Theorem 9.90.7, Proposition 9.87.21, Corollary 9.87.23, Proposition 9.86.8, part 3, (T6) and Proposition 9.86.6, part 2. For every $m \ge 2$, M($F_{ex}$) is Corollary 9.96.22, part 1, and the proof of this theorem works for every $m \ge 2$ by Remark 9.96.23.
 
 This statement is not in Lean.
 
@@ -148,7 +148,7 @@ The proof gives the solving state of $F_{ex}$ in closed form.
 $$\Big(y_1,\ y_2,\ L(\xi) = \frac{L(r_n) - c}{\mu},\ f_\omega\Big).$$
 The pair $(S, D_K)$ is a state of $F_{ex}$ that solves the problem, and $A_0 \subseteq S$.
 
-Status: a result of this project from the q65 research notes, checked by the referee report on them, which found it correct. It rests on Theorem 9.87.18 and its last clause, Proposition 9.87.4, Theorem 9.87.5, Lemma 9.87.15, Proposition 9.90.6 and Step 4 of the proof of Theorem 9.85.14.
+Status: a result of this project from the q65 research notes, checked by the referee report on them, which found it correct. It rests on Theorem 9.87.18 and its last clause, Proposition 9.87.4, Theorem 9.87.5, Lemma 9.87.15, Proposition 9.90.6 and Step 4 of the proof of Theorem 9.85.14. For every $m \ge 2$ the same holds with $\dim S = m + 2$, see Remark 9.96.23.
 
 This statement is not in Lean.
 
@@ -170,7 +170,7 @@ The parameters $y_1$ and $y_2$ lie in $K_0$, the parameter $f_\omega$ is the div
 6. The instance of (TERM)$_{(\mathrm O),\tau=1}$ of Definition 9.74.1, part 2, at $F_{ex}$ holds.
 7. The Type I and Type II alternatives of Proposition 9.86.20 do not arise at $F_{ex}$.
 
-Status: a result of this project from the q65 research notes, checked by the referee report on them, which found it correct after its repairs. We use its repair R9 (the list of places that change). It rests on Theorem 9.92.5, Remark 9.85.26, item 2, Corollary 9.71.11, parts 2 and 3, Corollary 9.77.6, part 5, Corollary 9.79.15, Corollary 9.79.5, part 3, Theorem 9.90.19 and Proposition 9.86.20.
+Status: a result of this project from the q65 research notes, checked by the referee report on them, which found it correct after its repairs. We use its repair R9 (the list of places that change). It rests on Theorem 9.92.5, Remark 9.85.26, item 2, Corollary 9.71.11, parts 2 and 3, Corollary 9.77.6, part 5, Corollary 9.79.15, Corollary 9.79.5, part 3, Theorem 9.90.19 and Proposition 9.86.20. Parts 1 to 4, 6 and 7 hold for every $m \ge 2$, see Corollary 9.96.22, part 3, and part 5 holds for every $m \ge 2$ relative to Sections 9.87 and 9.90 at a general $m$, see Corollary 9.96.22, part 4.
 
 This statement is not in Lean.
 
@@ -270,11 +270,11 @@ This statement is not in Lean.
 
 In Test 3, $\Sigma_K$ must make the chart factors of $b_2 - a^*$ monomial. Lemma 9.92.1 does this through the set $Z$, but we did not write the polynomial of $r_2$ that gives $b_2 - a^*$, so we did not compute $\iota_0$.
 
-**Remark 9.92.12 (a general $m$).** Theorem 9.92.5 is stated for $m = 2$. For a general $m \ge 2$ the same proof should give M($F_{ex}$), but we have not written it out. The inputs are these. M($K_0$) for $K_0 = k(x_1, \dots, x_m)$ with its Abhyankar valuation comes from Theorem 3.47.2, part 3, in case V (Proposition 3.47.9), or from Theorem 4.1.1, as in Remark 3.58.10. Sections 9.85 to 9.87 are stated for $m \ge 2$. The proofs of Propositions 9.90.3 and 9.90.6 and of Theorem 9.90.7 do not use $m$. What must be redone are the dimension counts: $\dim R_K = m$, $\dim R_V = m + 1$ and $\dim T = m + 2$, in Lemma 9.92.1, Proposition 9.92.3 and Corollary 9.92.6, and the parts of Section 9.90 that were checked only at $m = 2$.
+**Remark 9.92.12 (a general $m$).** Theorem 9.92.5 is stated for $m = 2$. For a general $m \ge 2$ the same proof gives M($F_{ex}$). Remark 9.96.23 writes out the five places that change, and Corollary 9.96.22 proves M($F_{ex}$) for every $m \ge 2$ by a shorter route. The inputs are these. M($K_0$) for $K_0 = k(x_1, \dots, x_m)$ with its Abhyankar valuation comes from Theorem 3.47.2, part 3, in case V (Proposition 3.47.9), or from Theorem 4.1.1, as in Remark 3.58.10. Sections 9.85 to 9.87 are stated for $m \ge 2$. The proofs of Propositions 9.90.3 and 9.90.6 and of Theorem 9.90.7 do not use $m$. What must be redone are the dimension counts: $\dim R_K = m$, $\dim R_V = m + 1$ and $\dim T = m + 2$, in Lemma 9.92.1, Proposition 9.92.3 and Corollary 9.92.6, and the parts of Section 9.90 that were checked only at $m = 2$.
 
-One family with $m \ge 3$ needs no new work. Let the choices of Setting 9.71.6 lie in a direct summand $\Gamma_0$ of $\Gamma$ of rank $2$ that contains $\gamma_1$. Then $F_{ex}$ is the padding of a field $F_0$ of Setting 9.71.6 with $m = 2$ (Proposition 9.84.6, part 1). M($F_0$) holds by Theorem 9.92.5, so M($F_{ex}$) holds by Proposition 9.84.6, part 2. The fields $F_{ex}$ with $m \ge 3$ that are not such a padding stay conditional.
+One family with $m \ge 3$ needs no new work. Let the choices of Setting 9.71.6 lie in a direct summand $\Gamma_0$ of $\Gamma$ of rank $2$ that contains $\gamma_1$. Then $F_{ex}$ is the padding of a field $F_0$ of Setting 9.71.6 with $m = 2$ (Proposition 9.84.6, part 1). M($F_0$) holds by Theorem 9.92.5, so M($F_{ex}$) holds by Proposition 9.84.6, part 2. For the fields $F_{ex}$ with $m \ge 3$ that are not such a padding, M($F_{ex}$) is Corollary 9.96.22, part 1.
 
-Status: a remark of this project from the q65 research notes, checked by the referee report on them. We use its repairs R7 and R8. The statement for a general $m$ is CONDITIONAL: it is not proved until the dimension counts are written out. The sentence on paddings is not in the referee report. It is Theorem 9.92.5 together with Proposition 9.84.6, part 2, and it is not conditional.
+Status: a remark of this project from the q65 research notes, checked by the referee report on them. We use its repairs R7 and R8. The statement for a general $m$ is no longer conditional. The dimension counts are written out in Remark 9.96.23, relative to Sections 9.87 and 9.90 at a general $m$, and Corollary 9.96.22 proves M($F_{ex}$) for every $m \ge 2$ with less input. The sentence on paddings is not in the referee report. It is Theorem 9.92.5 together with Proposition 9.84.6, part 2, and it is not conditional.
 
 This statement is not in Lean.
 
@@ -288,7 +288,7 @@ This statement is not in Lean.
 
 1. Question 9.90.30, whether (H1b) forces (QF). It is not needed for M($F_{ex}$).
 2. Case 3 of Proposition 9.90.23, when some $\ell_j$ is not in $\beta_cC$: whether $b' \in T^\times \cdot F$. Proposition 9.92.10, part 2, reduces it to the prime factors of $\tilde\Pi(b')$. It is not needed for M($F_{ex}$).
-3. M($F_{ex}$) for $m \ge 3$, when the choices are not a padding of a field with $m = 2$. It is CONDITIONAL (Remark 9.92.12).
+3. M($F_{ex}$) for $m \ge 3$ is no longer open. It is Corollary 9.96.22, part 1, for every $m \ge 2$, and Remark 9.96.23 extends the proof of this section to every $m \ge 2$.
 4. An explicit formula for the lift $L(r_2)$ at the smallest choice, and so for the parameter $L(\xi)$ of Corollary 9.92.6.
 5. Whether Theorem 9.92.9 gives the descent of states, and so M, for other fields of Target T5 built from steps with a far generator. The theorem gives (QF) on $V$ and $U$ only.
 6. The degree reduction DR$_F(d_0)$ over the states of $F_{ex}$ (Question 9.89.14).
@@ -298,21 +298,21 @@ This statement is not in Lean.
 ### What this section does not prove
 
 1. It does not prove T5-R, T5-HR or the emptiness of (O). It does not prove a new case of local uniformization beyond the field $F_{ex}$.
-2. It does not prove M($F_{ex}$) for $m \ge 3$, except for the paddings of fields with $m = 2$. That case is conditional (Remark 9.92.12).
+2. It does not prove M($F_{ex}$) for $m \ge 3$, except for the paddings of fields with $m = 2$. Section 9.96 proves it for every $m \ge 2$ (Corollary 9.96.22 and Remark 9.96.23).
 3. It does not decide Question 9.90.30, case 3 of Proposition 9.90.23, or Question 9.89.14.
 4. It does not compute $L(r_2)$, the index $\iota_0$ or the polynomial $b_2 - a^*$ in $r_2$ of Example 9.92.11.
 5. It formalizes only the algebraic core of Lemma 9.92.2 and of Proposition 9.92.3, parts 2 and 3, in Lean (see their Lean lines). Corollary 3.58.15, which it uses, is in Lean only in part.
 
 ### The next step
 
-The next step is to write out the general $m$ (Remark 9.92.12), and then to test the method on other fields of Target T5 with a defect step, using Theorem 9.92.9 for (QF). Here (H1c) was free, because the parameters lie in $K_0 \subseteq F$. By Corollaries 9.95.11 and 9.95.12, (H1c) is not needed for an isolated chart with residue field $k$, so the open point is isolation, (H1b). Section 9.95 gives a criterion for the isolation of the chart of a captured root (Theorem 9.95.18 and Corollary 9.95.20).
+The general $m$ is now written out (Remark 9.96.23 and Corollary 9.96.22). The next step is to test the method on other fields of Target T5 with a defect step, using Theorem 9.92.9 for (QF). Here (H1c) was free, because the parameters lie in $K_0 \subseteq F$. By Corollaries 9.95.11 and 9.95.12, (H1c) is not needed for an isolated chart with residue field $k$, so the open point is isolation, (H1b). Section 9.95 gives a criterion for the isolation of the chart of a captured root (Theorem 9.95.18 and Corollary 9.95.20).
 
 ### Status
 
 - Lemmas 9.92.1 and 9.92.2, Propositions 9.92.3 and 9.92.10, Theorems 9.92.5 and 9.92.9, Corollaries 9.92.6 and 9.92.7 and Example 9.92.11 are results and examples of this project from the q65 research notes, checked by the referee report on them, which found them correct after its repairs R1 to R9. Remarks 9.92.4, 9.92.8 and 9.92.12 come from the same notes.
-- Conditional statements: Remark 9.92.12, for a general $m$ outside the paddings of fields with $m = 2$. Remark 9.92.4, item 2, is a sketch that no proof uses.
+- Conditional statements: Remark 9.92.4, item 2, is a sketch that no proof uses. Remark 9.92.12 is no longer conditional: Section 9.96 writes out the general $m$ (Remark 9.96.23) and proves M($F_{ex}$) for every $m \ge 2$ (Corollary 9.96.22).
 - Left out: the research notes give a plan for the handbook. We follow the corrected plan of the referee report instead. We drop the degree of $b_2 - a^*$ as a polynomial in $r_2$ (Example 9.92.11), which was not checked. We rephrase an exercise of the notes that claimed more than its hint gives.
-- Relativity: Theorem 9.92.5 rests on Theorem 3.48.7, so on [CP19] and [CJS20], for M($K_0$). It rests on the results of Sections 9.71, 9.85, 9.86, 9.87 and 9.90, which are results of this project that no outside expert has read.
+- Relativity: as first written, Theorem 9.92.5 rests on Theorem 3.48.7, so on [CP19] and [CJS20], for M($K_0$). Theorem 3.47.2, part 3, in case V, gives M($K_0$) with no outside input, so this dependence can be dropped (Lemma 9.92.1 and Remark 9.96.23). It rests on the results of Sections 9.71, 9.85, 9.86, 9.87 and 9.90, which are results of this project that no outside expert has read.
 - In Lean (tamnd/singularity-lean#1200): the algebraic core of Lemma 9.92.2 and of Proposition 9.92.3, parts 2 and 3. The Lean line of each statement gives the details. The other statements of this section are not in Lean.
 - Section 9.95 shows that (H1c) is not needed for an isolated chart with residue field $k$. We change The next step to say so.
 - No outside expert has read this section.

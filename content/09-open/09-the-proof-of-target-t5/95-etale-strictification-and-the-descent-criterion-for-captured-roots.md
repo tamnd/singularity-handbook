@@ -406,7 +406,7 @@ This statement is not in Lean.
 2. Hypothesis (R). This section does not construct a regular local ring $R$ of $E'$ with the required elements. Without property M of $E'$, its existence is open. With M($E'$) it comes from the route of Remark 9.95.23, which is refereed separately.
 3. The support condition. For which captured roots can $R$, $C_0$, $e_0$, the $g_i$ and $h_0$ be chosen so that $V(h) \subseteq V(\ell)$ (Corollary 9.95.20)? Example 9.95.21 shows that a value condition does not give it.
 4. Whether $B_*$ is isolated when the support condition fails for every choice. Proposition 9.95.19 shows only that the route of Theorem 9.95.18 then does not apply. Example 9.95.22 shows that without the scaling of (Cap) the chart is not isolated.
-5. At $F_{ex}$ with $m \ge 3$, outside the paddings of fields with $m = 2$: condition (H1b), that is, condition (i) of Question 9.90.20. By Corollary 9.95.12 it is now the only condition.
+5. At $F_{ex}$ with $m \ge 3$, outside the paddings of fields with $m = 2$: condition (H1b), that is, condition (i) of Question 9.90.20. By Corollary 9.95.12 it is now the only condition. Section 9.96 closes this item: M($F_{ex}$) holds for every $m \ge 2$ (Corollary 9.96.22, part 1), and Question 9.90.20 has a positive answer relative to Sections 9.87 and 9.90 at a general $m$ (Corollary 9.96.22, part 4).
 6. The Lean form of this section.
 
 ### Exercises
@@ -428,7 +428,7 @@ This statement is not in Lean.
 
 ### The next step
 
-At $F_{ex}$ the open condition is now (H1b) alone, that is, condition (i) of Theorem 9.90.19 for $m \ge 3$. For captured roots, the next step is to find, for a given $E$ and $Q$, a ring $R$ with the support condition, without outside resolution theorems. The route through property M of $E'$ (Remark 9.95.23) is refereed separately. In Lean, the first targets are Lemma 9.95.3, Proposition 9.95.7 and Lemma 9.95.8, which are pure commutative algebra.
+At $F_{ex}$ the open condition was (H1b) alone, that is, condition (i) of Theorem 9.90.19 for $m \ge 3$. Section 9.96 now proves M($F_{ex}$) for every $m \ge 2$ (Corollary 9.96.22). For captured roots, the next step is to find, for a given $E$ and $Q$, a ring $R$ with the support condition, without outside resolution theorems. The route through property M of $E'$ (Remark 9.95.23) is refereed separately. In Lean, the first targets are Lemma 9.95.3, Proposition 9.95.7 and Lemma 9.95.8, which are pure commutative algebra.
 
 ### Status
 
