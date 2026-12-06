@@ -199,8 +199,8 @@ So the split descent is invisible to henselization, to completion at a good cent
 ### What stays open
 
 1. $\mathrm{D}^{\mathrm{spl},\mathrm{red}}_4(p)$ for each prime $p$. No case of it beyond the cases of Proposition 13.11.8, where local uniformization over $k$ is already known, is proved here. In particular the Abhyankar case and the complete case with a separable residue field are trivial instances, and the instances of rational rank at least $2$ and rank one with $d = 0$ stay open.
-2. The statement $(\mathrm{Pt})(C)$ of Corollary 14.38.7 for valuations of reduced type, and the punctual local uniformization of Remark 14.13.14, part 2.
-3. The residue condition when $k_\nu$ is infinite over $k$ (Example 14.28.4). Then no affine model satisfies it for all split data, because the residue field at the center of an affine model is finite over $k$ when $d = 0$, while $k_s \cong k_\nu$ is infinite. The finite level $k_1$ that Lemma 14.10.1 gives for a model $A$ may need residues that $\kappa(\mathfrak{p})$ does not contain, and enlarging $A$ can raise the level again. We do not know how to break this circle.
+2. The statement $(\mathrm{Pt})(C)$ of Corollary 14.38.7 for valuations of reduced type, and the punctual local uniformization of Remark 14.13.14, part 2. Section 14.39 shows that $(\mathrm{Pt})$ fails in rank $2$ (Example 14.39.13), that in rank one it reduces to punctual local uniformization on one model above each model (Theorem 14.39.6), and that it holds for $n = 2$ and for rational rank $4$ (Corollary 14.39.7 and Theorem 14.39.9). No valuation of reduced type is monomial on a model (Proposition 14.39.10), so the reduced type stays open.
+3. The residue condition when $k_\nu$ is infinite over $k$ (Example 14.28.4). Then no affine model satisfies it for all split data, because the residue field at the center of an affine model is finite over $k$ when $d = 0$, while $k_s \cong k_\nu$ is infinite. The finite level $k_1$ that Lemma 14.10.1 gives for a model $A$ may need residues that $\kappa(\mathfrak{p})$ does not contain, and enlarging $A$ can raise the level again. We do not know how to break this circle. Theorem 14.39.11 shows that at a fixed finite level the residue condition costs only a punctual blow-up, and that a uniform level would break the circle. Remark 14.39.12 states the two missing statements.
 4. HD($F_s/F$), Iso($F_s/F$), EqLU($F_s/F$) and ItIso($F_s/F$) of Sections 14.15, 14.21 and 14.22 stay open.
 
 ### Exercises
@@ -231,6 +231,7 @@ So the split descent is invisible to henselization, to completion at a good cent
 - Corollary 14.38.7: parts 1 and 2 proved here. Part 3 proved here, given the proof of Theorem 14.20.7 and Proposition 13.11.8, with its status. Its hypotheses $\mathrm{LU}^{\mathrm{ac}}(p, 4)$, $\mathrm{D}^{\mathrm{rat},\mathrm{red}}_4(p)$ and $(\mathrm{Pt})$ are open.
 - Proposition 14.38.10: proved here, given Volume 3, Proposition 3.4.14.
 - Remark 14.38.11: a comparison, with the readings listed below.
+- Section 14.39 treats items 2 and 3 of What stays open. It proves $(\mathrm{Pt})$ in some cases outside the reduced type and refutes it in rank $2$, and it leaves both items open for the reduced type.
 - The status of row $\mathrm{D}^{\mathrm{spl}}_4$, of Corollary 14.10.20 and of row G does not change. An outside expert has not read this section. Nothing is in Lean.
 
 ### Notes and references
