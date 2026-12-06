@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.14.45] - 2026-12-06
+
 ### Added
 
 - Volume 9, Chapter 9 (The proof of Target T5): Section 9.105 (Artin-Schreier designs and Krasner approximation at deficit one). The Galois criterion for Krasner approximability, the gap theorem at deficit one, additive relations, the field $F_\pi$ at $p = 2$ in the Krasner class under (H$_\theta$), and the budget of the defect direction for Artin-Schreier designs. The main result: if $t_1 \in C_L$ and $(x, t_2)$ is a $p$-basis of $\hat F$, then $t_1$ is Krasner approximable over $L_{t_2}$. So $X_1 = \emptyset$, Q3 $=$ Q3$^\infty = \emptyset$ (Question 9.101.23), (N1) holds, and CP3' is equivalent to M on R_bi. Remark 9.104.16, part 1, now points to Section 9.105.
