@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.14.35] - 2026-12-06
+
 ### Added
 
 - Volume 10 (Resolution in every dimension), Chapter 4 (Layer I): Sections 4.1 (Cells and parts), 4.2 (The counting lemma), 4.3 (The proved cells) and 4.4 (The open parts). The cells $(r, s)$ split into parts, and for $s \ge 2$ each valuation lies in exactly one of the complete part, $\mathrm{Z}(r, s)$ and $\mathrm{N}(r, s)$ (Theorem 4.1.8). $\mathrm{K3}_m$ is local uniformization on $2m - 5$ parts, and up to dimension $n$ there are $(n - 3)(n - 1)$ open parts (Lemma 4.2.2, Theorem 4.2.3). The cells with $s \le 1$ by Targets T1, T2 and T3 with their Lean names and their paper status (T2 a claim, T1 and T3 with no outside reading), and the complete part by [KK09, Theorem 1.5] (Section 4.3). The parts $\mathrm{N}$ are not empty (Proposition 4.4.3), with examples in dimensions 4 and 5, and the parts $\mathrm{Z}$ carry a tower of immediate steps (Proposition 4.4.9). The chapter introduction lists the sections.
