@@ -41,7 +41,7 @@ where $\mu_{\ell^n} \subseteq k$ is the group of $\ell^n$-th roots of unity. Put
 
 Status: proved here, given Lemma 14.14.9, Lemma 14.14.10 and Proposition 14.14.11. Part 5 also uses [Nov19, Theorem 1.1].
 
-Lean: not in Lean.
+Lean: the definition of $Q_n$, the product formula and part 1 without the claim on the minimal polynomial are proved (tamnd/singularity-lean#702). The Lean definition `Singularity.T0KummerKeyPolynomials.keyPoly` does not use roots of unity. For each commutative ring $R$ it is the characteristic polynomial of $P_n(C_u)$ over $R[u]$, where $C_u$ is the matrix of the multiplication by $T$ on $R[u][T]/(T^{\ell^n} - u)$. `Singularity.T0KummerKeyPolynomials.keyPoly_map_eq_prod` and `Singularity.T0KummerKeyPolynomials.keyPoly_map_eq_prod_nthRoots` prove the product formula. Let $B$ be a domain that contains a primitive $\ell^n$-th root of unity, and let $t \in B$ be not zero. Then the substitution $u = t^{\ell^n}$ turns $Q_n$ into $\prod_{\zeta \in \mu_{\ell^n}}(X - P_n(\zeta t))$. With $B = H_G$ and $t = u^{\ell^{-n}}$ this is the definition above, so the two definitions agree. `Singularity.T0KummerKeyPolynomials.keyPoly_monic` and `Singularity.T0KummerKeyPolynomials.keyPoly_natDegree` prove that $Q_n$ is monic of degree $\ell^n$. `Singularity.T0KummerKeyPolynomials.keyPoly_zero` and `Singularity.T0KummerKeyPolynomials.keyPoly_one` prove $Q_0 = X$ and $Q_1 = X^\ell - u^{\ell - 1}$, and `Singularity.T0KummerKeyPolynomials.keyPoly_two_two` proves the formula for $Q_2$ with $\ell = 2$ after the proof. The claim that $Q_n$ is the minimal polynomial of $s_n$ over $K$, and parts 2 to 5, are not in Lean.
 
 *Proof.* (1) Since $k$ is algebraically closed and $\ell \ne p$, $\mu_{\ell^n}$ is cyclic of order $\ell^n$. Let $\xi$ be a generator. In $k[T][X]$ put $\tilde Q(T, X) = \prod_{\zeta}(X - P_n(\zeta T))$. The substitution $T \mapsto \xi T$ permutes the factors, so each coefficient $c(T) \in k[T]$ of $\tilde Q$ satisfies $c(\xi T) = c(T)$. So $c(T)$ has only monomials $T^a$ with $\xi^a = 1$, that is, with $\ell^n \mid a$. With $T = t$ and $t^{\ell^n} = u$ we get $Q_n \in k[u][X]$, monic of degree $\ell^n$. For $n = 0$ the sum $P_0$ is empty, so $Q_0 = X$. For $n = 1$ the roots are $\zeta^{-1}t^{\ell - 1}$ with $\zeta^\ell = 1$, so $Q_1 = X^\ell - t^{\ell(\ell - 1)} = X^\ell - u^{\ell - 1}$. Since $t^{\ell^n - \ell^{n-i}} = u^{\gamma_i}$ and $\zeta^{\ell^n} = 1$, the roots are
 
@@ -205,7 +205,7 @@ So, for the test valuations, the hypothesis of [San13] and [San17] on limit key 
 - It does not decide whether these pairs lie in $\mathcal{D}_3$, and it does not determine the type of $t$ over the field $E$ of Corollary 14.14.5.
 - It does not prove HD($F'/F$), Iso($F'/F$), DM($F_n$), M($F_n$) or either statement of Remark 14.14.16.
 - It does not prove kernel K3, K3.a, K3.b, kernel G, kernel P or Target T0.
-- Nothing in this section is in Lean.
+- Only parts of Proposition 14.23.1 are in Lean, as its Lean line states: the definition of $Q_n$, the product formula, the degree $\ell^n$, and the formulas for $Q_0$, $Q_1$ and, for $\ell = 2$, $Q_2$. The other statements of this section are not in Lean.
 
 ### Status
 
@@ -216,7 +216,7 @@ So, for the test valuations, the hypothesis of [San13] and [San17] on limit key 
 - Definition 14.23.6: a definition. SK is open; it is the claim of [San13, Théorème 7.2 and Corollaire 4.27] for these data.
 - Theorem 14.23.7: proved here, given SK, Proposition 14.23.4, Lemma 14.23.5 and [Mat, Theorems 14.2, 14.3 and 20.3].
 - Remarks 14.23.8, 14.23.9 and 14.23.10: remarks.
-- An outside expert has not read this section. Nothing is in Lean.
+- An outside expert has not read this section. Parts of Proposition 14.23.1 are in Lean (tamnd/singularity-lean#702).
 
 ### Notes and references
 

@@ -40,7 +40,7 @@ in $k[U, X_1]$, and $E_n(0, 0) = \ell^{\ell^{n-1}}$. In particular $E_n(0, 0) \n
 
 Status: proved here, given Proposition 14.23.1, part 1.
 
-Lean: not in Lean.
+Lean: proved in a more general form (tamnd/singularity-lean#702). `Singularity.T0KummerKeyPolynomials.exists_reduction_identity` proves the identity over each commutative ring $R$ in place of $k$, for each $\ell \ge 2$ and each $n \ge 1$, with $E_n \in R[U, X_1]$ and $E_n(0, 0) = \ell^{\ell^{n-1}}$. In Lean $\ell$ need not be a prime, and $Q_n$ is the Lean definition of Proposition 14.23.1. `Singularity.T0KummerKeyPolynomials.exists_reduction_identity_isUnit` proves that $E_n(0, 0)$ is a unit of $R$ if $\ell$ is a unit of $R$. `Singularity.T0KummerKeyPolynomials.isUnit_natCast_of_charP` proves that $\ell$ is a unit of $R$ if $R$ has prime characteristic $p$ and $\ell \ne p$ is a prime. So $E_n(0, 0) \ne 0$ in $k$. For $\ell = p$ the identity also holds, but $E_n(0, 0) = 0$ in $k$. The Lean proof does the computation of the proof above in $\mathbb{C}[t, X_1]$. It gets $E_n$ over $\mathbb{Z}$ as the quotient of a division by the monic polynomial $Q_{n-1}$, so it does not use the invariance under $t \mapsto \xi t$. The two identities of Remark 14.24.2 are `Singularity.T0KummerKeyPolynomials.reduction_two_one` and `Singularity.T0KummerKeyPolynomials.reduction_two_two`.
 
 *Proof.* Let $t$ be an indeterminate, and let $P_n$ be as in Proposition 14.23.1. That proposition gives $Q_n(u; X) = \prod_{\zeta \in \mu_{\ell^n}}(X - P_n(\zeta t))$ for $t = u^{\ell^{-n}} \in H_G$. Both sides are polynomials in $t$ and $X$, and $u^{\ell^{-n}}$ is transcendental over $k$, so $Q_n(t^{\ell^n}; X) = \prod_\zeta(X - P_n(\zeta t))$ in $k[t, X]$. Put $U = t^{\ell^{n-1}}$, so $U^\ell = t^{\ell^n}$, and put $D = (\ell - 1)\ell^{n-1}$. The exponents of $P_n(T) = \sum_{i=1}^nT^{\ell^n - \ell^{n-i}}$ are at least $D$, so $P_n(T) = T^DR(T)$ with
 
@@ -259,7 +259,7 @@ A general pair of K3.a or K3.b has none of these properties. Its key polynomials
 - It does not decide whether the pairs of Examples 14.9.20 and 14.9.22 lie in $\mathcal{D}_3$, and it does not determine the type of $t$ over the field $E$ of Corollary 14.14.5.
 - It does not prove local uniformization on the fields $F_n$, M($F_n$), DM($F_n$), Iso($F_n/F$), or statement 1 of Remark 14.14.16.
 - It does not prove kernel K3, K3.a, K3.b, K3.c, any of the six statements of Definition 14.14.17, kernel G, kernel P or Target T0.
-- Nothing in this section is in Lean.
+- Only Lemma 14.24.1 and the two identities of Remark 14.24.2 are in Lean. The other statements of this section are not in Lean.
 
 ### Status
 
@@ -275,7 +275,7 @@ A general pair of K3.a or K3.b has none of these properties. Its key polynomials
 - Lemma 14.24.10: proved here, given Lemma 14.24.4.
 - Theorem 14.24.11: proved here, given the results above and Proposition 14.23.4. It does not use SK, HD, M or DM.
 - Remarks 14.24.12 to 14.24.15: remarks.
-- An outside expert has not read this section. Nothing is in Lean.
+- An outside expert has not read this section. Lemma 14.24.1 and the two identities of Remark 14.24.2 are in Lean (tamnd/singularity-lean#702).
 
 ### Notes and references
 
