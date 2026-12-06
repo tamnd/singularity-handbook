@@ -176,7 +176,7 @@ This statement is not in Lean.
 
 (5) $\xi - u_1w = \sum_n(r_n - 1)u_1\tau_n$, and the first coefficient $r_1 - 1$ is not $0$, because $r_1$ is transcendental over $\mathbb{F}_2$. $\square$
 
-The constants $r_n$ do the work in this example. Over $k_0 = \overline{\mathbb{F}}_2$ all coefficients are algebraic over $\mathbb{F}_2$, Lemma 9.9.1 gives nothing, and we do not know a bound for $\nu(\xi - E)$ of this kind.
+The constants $r_n$ do the work in this example. Over $k_0 = \overline{\mathbb{F}}_2$ all coefficients are algebraic over $\mathbb{F}_2$, Lemma 9.9.1 gives nothing, and we do not know a bound for $\nu(\xi - E)$ of this kind. Example 9.82.9 uses the same device of generic coefficients to give a second coordinate of transcendental type over a base that is not algebraically maximal.
 
 **Example 9.9.7 (Proposition 3.58.13 made explicit).** Let $k = k_*$, take the data of Test 2 with $z = z_0 = \sum_{n \ge 1}r_nu_1^n$, and put $\zeta = z_0^2 + z_0$.
 
