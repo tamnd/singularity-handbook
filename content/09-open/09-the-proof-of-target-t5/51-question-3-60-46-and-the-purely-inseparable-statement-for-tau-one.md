@@ -322,7 +322,7 @@ Both halves are needed. (LV) alone gives only "(O2) is empty, or (MS1)$_p$ fails
 3. Whether pure Type I occurs, and (HR-R) for the fields of pure Type I with no hypothesis.
 4. (TERM) on cell 4, and (SEP), with the open parts named in Remark 9.24.35. Theorem 9.51.5, part 2, applied at the T5 field of a pair of $(\mathrm O)_G$, shows that kind (K4a) needs a failure of (TERM) or (SEP) on $\tau = 1$ (Theorem 9.74.10, part 2).
 5. (MS1)$_p$ and (LV). Whether (O2) is empty (Question 9.11.18).
-6. (HR-R) in the cell $\lambda_1 = \lambda_2 = \infty$ beyond Proposition 3.60.17, part 2. These data have $\tau = 0$, and they never come from data of T5-R (Lemma 9.51.4).
+6. (HR-R) in the cell $\lambda_1 = \lambda_2 = \infty$ beyond Proposition 3.60.17, part 2. These data have $\tau = 0$, and they never come from data of T5-R (Lemma 9.51.4). Theorem 9.99.13 closes this item: every finite immediate extension of $N_2$ lies in $\hat K_0$ and is henselian rational with $x$ kept.
 7. An outside reading of Section 9.10, on which Theorems 9.51.2 and 9.51.5 and Proposition 9.51.11 rest.
 
 ### Exercises
