@@ -301,8 +301,8 @@ Case (R) is settled in another way. Corollary 12.28.22 gives K1 in the strong fo
 **Problem 12.34.17 (open problems).**
 
 1. For which pairs $(F, x^a y^b)$ is the monomial finish $Y_\varphi$ good off a finite set, and when do toroidal data with (TR) exist at the remaining points? Find conditions in terms of the Newton polyhedron and the faces of $F$, as in Sections 12.27 and 12.28.
-2. Can the repairs of Theorem 12.34.10 be chosen in blowup form, with the center over $B$? This would give the fixed-$(W, F)$ statement of Remark 12.32.23, part (b), for these inputs.
-3. Solve Problem 12.32.47, part 6, as it is asked: show that a procedure output that agrees with a given model over $X_s^*$ gives a repair of it, or give a counterexample.
+2. Can the repairs of Theorem 12.34.10 be chosen in blowup form, with the center over $B$? This would give the fixed-$(W, F)$ statement of Remark 12.32.23, part (b), for these inputs. Theorem 12.40.20 answers this question: yes.
+3. Solve Problem 12.32.47, part 6, as it is asked: show that a procedure output that agrees with a given model over $X_s^*$ gives a repair of it, or give a counterexample. Example 12.40.16 gives a counterexample to the question in the form stated, and the question stays open for specific models.
 4. Treat inputs whose finish is not toroidal over any modification of the base that is an isomorphism off $B$, for instance inputs that come from Theorem 12.32.17 with centers that are not monomial in any coordinates.
 
 ### Exercises
