@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.14.46] - 2026-12-07
+
 ### Added
 
 - Volume 10, Chapter 5 (The degree p step): Sections 5.4 (Single chain steps and points that are not flag adapted), 5.5 (The exceptional patterns of type (4)) and 5.6 (Logarithmic extensions, dimension three and the open cases), on issue #1399, from notes 43 and 46 with all fixes of referee reports 43a (F1 to F7) and 46a (items 1 to 6). The single chain step (Lemma 5.4.4), the monomial pencil lemma with the hypothesis of $p$-closedness (Lemma 5.4.6), the cusp field (Theorem 5.4.7), Example 5.3.19 (Corollary 5.4.12, with the reservation on the last step of Theorem 5.4.11), the order $d$ tie lemma (Lemma 5.4.13) and the $p$-closed Sancho and Sanz fields, which admit a single chain step (Proposition 5.4.16). The universal tie field (Proposition 5.5.1), case 3 impossible for $p \ge 7$ (Proposition 5.5.2) and, by the conormal eigenvalue argument, for all $p \ge 5$ (Theorem 5.5.3), the corrected drops to types $(2, 1, 1)$ and $(3, 1)$ (Corollary 5.5.5), the tie field of the perturbed case 1 family (Proposition 5.5.7), one blowup of the $a$ axis (Theorem 5.5.8, with the saturation dichotomy) and the whole family for valuations centred at the origin with residue field $k$, including $d = 0$ (Corollary 5.5.9), and the pipeline through $\Gamma$ as Example 5.5.12 (with fix F6). Logarithmic extensions (Lemma 5.6.4 with fix F2, Remark 5.6.5 with fix F3), the dimension 3 reduction to the residual form with Posva's surface theorem (Theorem 5.6.6, fix F4), the comparison with the literature with the unchecked numbers marked (fix F5), the assembly (Theorem 5.6.8) and the open cases. The chapter introduction is updated.
