@@ -131,7 +131,7 @@ Status: proved here, given Volume 9, Example 14.27.3. It is Corollary 2.5 of the
 
 ### What this section does not prove
 
-- It gives no step of letter $\mathrm{I}$, $\mathrm{X}$ or $\mathrm{H}$. The plan of target G6 has steps of letter $\mathrm{I}$ (with an input of Cutkosky), a step with the word $\mathrm{D}\,\mathrm{I}$, and steps with the word $\mathrm{D}\,\mathrm{D}\,\mathrm{D}\cdots$ in the parts $\mathrm{N}(1, 3)$, $\mathrm{N}(2, 2)$ and $\mathrm{Z}(2, 2)$ of $\mathcal{C}(4, k)$. This edition does not include them.
+- It gives no step of letter $\mathrm{I}$, $\mathrm{X}$ or $\mathrm{H}$. The plan of target G6 has steps of letter $\mathrm{I}$ (with an input of Cutkosky), a step with the word $\mathrm{D}\,\mathrm{I}$, and steps with the word $\mathrm{D}\,\mathrm{D}\,\mathrm{D}\cdots$ in the parts $\mathrm{N}(1, 3)$, $\mathrm{N}(2, 2)$ and $\mathrm{Z}(2, 2)$ of $\mathcal{C}(4, k)$. This edition includes the step of the cell $(2, 2)$ with $\Gamma \cong \mathbb{Z}^2$, in Proposition 6.6.6, and it does not include the others.
 - It proves no new case of local uniformization. Examples 6.5.1, 6.5.3 and 6.5.4 have dimension 3, and Example 6.5.2 has local uniformization by Volume 9, Lemma 14.9.4.
 
 ### Status
