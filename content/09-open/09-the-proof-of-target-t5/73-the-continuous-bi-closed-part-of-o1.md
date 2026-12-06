@@ -8,9 +8,9 @@ reviewed_by: []
 ---
 ## The continuous bi-closed part of (O1)
 
-Section 9.62 split the statement (N2) into two halves (Theorem 9.62.12). The half (N2-disc) concerns the fields of (O1-bi) on which a derivation is not continuous. There a dense subfield of small transcendence degree exists, and two routes of the handbook stay open. The other half, (N2-cont), asks for M on (O1-bi, cont), the fields of (O1-bi) of full $p$-degree. On this half no listed tool gives M. Under FIN at both bases, and relative to [KT18, Lemma 2.4], the class (O1-bi, disc) is empty, so (N2-cont) then carries all of (N2). This section studies (N2-cont).
+Section 9.62 split the statement (N2) into two halves (Theorem 9.62.12). The half (N2-disc) concerns the fields of (O1-bi) on which a derivation is not continuous. There a dense subfield of small transcendence degree exists, and two routes of the handbook stay open. The other half, (N2-cont), asks for M on (O1-bi, cont), the fields of (O1-bi) of full $p$-degree. On this half no listed tool gives M. Under FIN at both bases, and relative to [KT18, Lemma 2.4], the class (O1-bi, disc) is empty, so (N2-cont) then carries all of (N2). This section studies (N2-cont). Section 9.93 later shows that (O1-bi, cont) is empty (Corollary 9.93.9, part 3). So (N2-cont) holds vacuously.
 
-The main new fact is simple. Let $F$ be a field of the data of T5-R with $\tau(F) = 1$ and full $p$-degree. Then every henselian presentation $(a, b)$ of $F^h$ gives again data of T5-R of full $p$-degree, and both derivations of $K_0(a, b)$ are continuous (Lemma 9.73.5). Section 9.66 showed that on the fields of (O) with $\tau = 1$ a henselian good pair breaks the exchange property of the closure operator $u \mapsto \operatorname{cl}(u)$ (Proposition 9.66.13). At full $p$-degree this failure is therefore witnessed by a field of the data of T5-R with M whose two derivations are continuous (Corollary 9.73.6). We call a field of the data of T5-R with $\tau = 1$, full $p$-degree and data that are not bi-closed a *CT field*. The letters stand for "continuous" and "Temkin": Temkin's examples are the known failures of the exchange property. Every known failure has a derivation that is not continuous. So the existence of CT fields is a sharp form of the open problem on (O1-bi, cont).
+The main new fact is simple. Let $F$ be a field of the data of T5-R with $\tau(F) = 1$ and full $p$-degree. Then every henselian presentation $(a, b)$ of $F^h$ gives again data of T5-R of full $p$-degree, and both derivations of $K_0(a, b)$ are continuous (Lemma 9.73.5). Section 9.66 showed that on the fields of (O) with $\tau = 1$ a henselian good pair breaks the exchange property of the closure operator $u \mapsto \operatorname{cl}(u)$ (Proposition 9.66.13). At full $p$-degree this failure is therefore witnessed by a field of the data of T5-R with M whose two derivations are continuous (Corollary 9.73.6). We call a field of the data of T5-R with $\tau = 1$, full $p$-degree and data that are not bi-closed a *CT field*. The letters stand for "continuous" and "Temkin": Temkin's examples are the known failures of the exchange property. Every known failure has a derivation that is not continuous. So the existence of CT fields is a sharp form of the open problem on (O1-bi, cont). Section 9.93 later shows that no field of the data of T5-R has $\tau(F) = 1$ and full $p$-degree (Theorem 9.93.2). So there is no CT field, and the hypothesis of Lemma 9.73.5 holds for no field.
 
 We prove five main facts.
 
@@ -22,7 +22,7 @@ We prove five main facts.
 
 The section has five parts. Part A defines CT fields and describes (O1-bi, cont). Part B proves two lemmas, one on the full $p$-degree and one on henselian presentations. Part C applies them to henselian good pairs and to the full-$p$-degree part of (O) with $\tau = 1$. Part D goes through the tools of the handbook one by one. Part E collects the relations among the open statements.
 
-The section proves no case of M on (O1-bi, cont). It does not show that this class is empty, and it does not show that it is not empty.
+The section proves no case of M on (O1-bi, cont). It does not show that this class is empty, and it does not show that it is not empty. Section 9.93 shows that it is empty.
 
 ### Setting
 
@@ -110,9 +110,9 @@ Part 8 is the only quantitative statement that continuity gives. It is not usefu
 
 On emptiness we know three things.
 
-1. Let FIN hold at $U$ and at $U'$ for each field of (O1-bi). Then, relative to [KT18, Lemma 2.4], (O1-bi) is equal to (O1-bi, cont) (Theorem 9.62.12, part 4). If FIN holds at both bases for each field of (O), then each field of (O) has full $p$-degree, relative to the same lemma (Corollary 9.15.18, part 3). So FIN does not empty (O1-bi, cont). It moves all of (N2) onto this class.
-2. A negative answer to the third part of Question 9.11.21 (no field of the data of T5-R with $\tau = 1$ and full $p$-degree) empties (O1-bi, cont), because each of its fields is such a field (Proposition 9.73.2, (b)). It also makes every statement of Part E vacuous.
-3. Nothing in the handbook decides the third part of Question 9.11.21.
+1. Let FIN hold at $U$ and at $U'$ for each field of (O1-bi). Then, relative to [KT18, Lemma 2.4], (O1-bi) is equal to (O1-bi, cont) (Theorem 9.62.12, part 4). If FIN holds at both bases for each field of (O), then each field of (O) has full $p$-degree, relative to the same lemma (Corollary 9.15.18, part 3). So FIN does not empty (O1-bi, cont). It moves all of (N2) onto this class. Section 9.93 shows that (O1-bi, cont) is empty, so under this hypothesis (O1-bi) is empty (Corollary 9.93.11, part 6).
+2. A negative answer to the third part of Question 9.11.21 (no field of the data of T5-R with $\tau = 1$ and full $p$-degree) empties (O1-bi, cont), because each of its fields is such a field (Proposition 9.73.2, (b)). It also makes every statement of Part E vacuous. Section 9.93 gives this negative answer (Theorem 9.93.2).
+3. Nothing in the handbook decides the third part of Question 9.11.21. Section 9.93 later decides it (Theorem 9.93.2).
 
 Status: a result of this project from the n2cont research notes, checked by the referee report on them, with the repair R10(a) of the report: the citations for the known fields.
 
@@ -191,7 +191,7 @@ Section 9.66 showed that a henselian good pair on a field of (O) with $\tau = 1$
 3. There is an isometric field embedding $\varphi$ of $\operatorname{cl}(t_2)$ into itself over $\operatorname{cl}(\emptyset)$ with the image $\operatorname{cl}(t'_1)$. It is not surjective, and $\varphi(t'_2)$ is algebraic over $K_0(t'_1)$. If $F$ lies in (O1-bi), it is a non-surjective isometric self-embedding of $\operatorname{cl}(F)$ over $\operatorname{cl}(\emptyset)$.
 4. Let $F$ have full $p$-degree, in particular let $F$ lie in (O1-bi, cont). Then $K$ is a CT field with M, and both of its derivations are continuous.
 
-Status: a result of this project from the n2cont research notes, checked by the referee report on them, with the repair R3 of the report: $K$ lies in cell 2, and Theorem 9.3.3 gives M($K$) for each $\lambda_1$. Parts 1 and 3 are Corollary 9.66.11, part 2, and Proposition 9.66.13, parts 1 and 3. Part 4 is new.
+Status: a result of this project from the n2cont research notes, checked by the referee report on them, with the repair R3 of the report: $K$ lies in cell 2, and Theorem 9.3.3 gives M($K$) for each $\lambda_1$. Parts 1 and 3 are Corollary 9.66.11, part 2, and Proposition 9.66.13, parts 1 and 3. Part 4 is new. Part 4 has no instance: no field of (O) with $\tau(F) = 1$ has full $p$-degree (Theorem 9.93.2).
 
 This statement is not in Lean.
 
@@ -207,7 +207,7 @@ Since $t'_1 \in \operatorname{cl}(t'_2)$, $K \subseteq \operatorname{cl}(t'_2)$.
 
 (4) The pair $(t'_1, t'_2)$ is a henselian presentation of $F^h$, and it is not bi-closed by part 1. The field $F$ is a field of the data of T5-R with $\tau(F) = 1$ and full $p$-degree. Lemma 9.73.5, parts 3 and 5, gives the claim. M($K$) holds by part 2. $\square$
 
-What this adds to Section 9.66. Let $F$ lie in (O1-bi, cont). It lies in cell 4, and $\lambda_1 < \infty$ (Theorem 9.10.16, part 3), so the hypothesis of (TERM) holds at $F$ (Proposition 9.24.18, part 1). So $F^h$ has a henselian good pair if and only if (TERM) holds at $F$. Such a pair breaks the exchange property (Corollary 9.73.6, part 1). This reformulates the question at the end of Part F of Section 9.66, whether the failure of the exchange property in Proposition 9.66.13 can occur on (O1-bi, cont). The same reformulation is the paragraph after Corollary 9.66.14. It does not answer the question. The new content is part 4: when the failure occurs, it is witnessed by a CT field with M, and both of its derivations are continuous. So it is never of the kind of the examples of Temkin or of the field of Theorem 9.71.8, where a derivation is not continuous. Whether it occurs is open.
+What this adds to Section 9.66. Let $F$ lie in (O1-bi, cont). It lies in cell 4, and $\lambda_1 < \infty$ (Theorem 9.10.16, part 3), so the hypothesis of (TERM) holds at $F$ (Proposition 9.24.18, part 1). So $F^h$ has a henselian good pair if and only if (TERM) holds at $F$. Such a pair breaks the exchange property (Corollary 9.73.6, part 1). This reformulates the question at the end of Part F of Section 9.66, whether the failure of the exchange property in Proposition 9.66.13 can occur on (O1-bi, cont). The same reformulation is the paragraph after Corollary 9.66.14. It does not answer the question. The new content is part 4: when the failure occurs, it is witnessed by a CT field with M, and both of its derivations are continuous. So it is never of the kind of the examples of Temkin or of the field of Theorem 9.71.8, where a derivation is not continuous. Whether it occurs is open. Section 9.93 shows that (O1-bi, cont) is empty, so this case does not occur.
 
 **Corollary 9.73.7 (the full-$p$-degree part of (O) with $\tau = 1$).** Let $F$ lie in (O) with $\tau(F) = 1$, $F \subseteq \operatorname{cl}(t_2)$ and full $p$-degree. Then $F$ lies in (O1-W, cont), and exactly one of the following holds.
 
@@ -216,13 +216,13 @@ What this adds to Section 9.66. Let $F$ lie in (O1-bi, cont). It lies in cell 4,
 
 Conversely, each field of (O1-W, cont) with $F \not\subseteq \operatorname{cl}(t_1)$ has full $p$-degree.
 
-Status: a result of this project from the n2cont research notes, checked by the referee report on them.
+Status: a result of this project from the n2cont research notes, checked by the referee report on them. Section 9.93 shows that the hypothesis holds for no field, and that the converse has no instance (Corollary 9.93.9, parts 3 and 5).
 
 This statement is not in Lean.
 
 *Proof.* Both derivations are continuous (Lemma 9.11.11, part 2). So $F$ is not in (O1-K) (Proposition 9.11.14, part 1), and it lies in (O1-W) with $\partial_1$ continuous (Theorem 9.11.17). If $F \subseteq \operatorname{cl}(t_1)$, the data are bi-closed, and $F$ lies in (O1-bi, cont). Otherwise $F$ is a field of the data of T5-R with $\tau = 1$, full $p$-degree and data that are not bi-closed, that is, a CT field. Conversely, let $F$ lie in (O1-W, cont) with $F \not\subseteq \operatorname{cl}(t_1)$. Then $\partial_2$ is continuous by Theorem 9.12.2, part 1, and $\partial_1$ is continuous by the definition of (O1-W, cont). Lemma 9.11.11, part 2, gives full $p$-degree. $\square$
 
-So the full-$p$-degree part of (O) with $\tau = 1$ is the union of (O1-bi, cont) and of the CT fields in (O1-W, cont). By Corollary 9.46.4, part 2, M fails on the second set. The statement (N1') of Theorem 9.46.5, part 4, says that the second set is empty.
+So the full-$p$-degree part of (O) with $\tau = 1$ is the union of (O1-bi, cont) and of the CT fields in (O1-W, cont). By Corollary 9.46.4, part 2, M fails on the second set. The statement (N1') of Theorem 9.46.5, part 4, says that the second set is empty. Section 9.93 shows that both sets are empty (Corollary 9.93.9, parts 3 and 5).
 
 ### Part D. The tools of the handbook on (O1-bi, cont)
 
@@ -318,7 +318,7 @@ We now relate (CT), (CT$_h$) and (CT$_{bi}$) to the statements of Sections 9.11,
 6. Assume (TERM) at each field of (O) with $\tau = 1$. Then (CT$_h$) holds if and only if (O) has no field with $\tau = 1$ and full $p$-degree. If moreover FIN holds at both bases for each field of (O), then, relative to [KT18, Lemma 2.4], (CT$_h$) holds if and only if (O) has no field with $\tau = 1$, and if and only if (EX-O) holds.
 7. Assume (CT$_{bi}$), and let $F$ lie in (O1-bi, cont). Then every henselian presentation of $F^h$ with M is bi-closed, so only case (iii) of Remark 9.73.10, item 6, occurs. Every field of (O) with $\tau = 1$ is of kind (K1) (Proposition 9.66.7, part 1), so the kinds of Section 9.66 do not separate these fields. Every route to M($F$) through a henselian presentation with M passes through Question 3.59.15 for $F \subseteq F(a, b)$, with $(a, b)$ bi-closed and M($K_0(a, b)$), or through a presentation inside $F$, which is kind (K1) and circular by Theorem 9.66.6, part 2.
 
-Status: a result of this project from the n2cont research notes, checked by the referee report on them, with the repairs R10(c), R10(f) and R11 of the report: Corollary 9.15.18, part 3, alone gives part 5 under FIN, parts 2 and 6 use the definition of (EX-O) in Section 9.66 and the remark after Corollary 9.66.14, and part 7 is reworded.
+Status: a result of this project from the n2cont research notes, checked by the referee report on them, with the repairs R10(c), R10(f) and R11 of the report: Corollary 9.15.18, part 3, alone gives part 5 under FIN, parts 2 and 6 use the definition of (EX-O) in Section 9.66 and the remark after Corollary 9.66.14, and part 7 is reworded. Section 9.93 gives the negative answer of part 3 (Theorem 9.93.2). So (CT) holds, (CT$_h$) and (CT$_{bi}$) hold vacuously, and (O1-bi, cont) is empty (Corollary 9.93.9, parts 2 and 3). The first claim of part 5 holds without (CT$_h$) and (TERM), and so do the other claims, relative to [KT18, Lemma 2.4] (Corollary 9.93.11, part 5).
 
 This statement is not in Lean.
 
@@ -354,7 +354,7 @@ Then (N2-cont) holds if and only if both hold.
    So in the branch $\neg$T a presentation with M, if any, is a CT presentation or a bi-closed one in cell 4 with a datum, or a bi-closed presentation that is itself a field of (O1-bi, cont) with M.
 3. The following implications hold. If (TERM) holds at each field of (O1-bi, cont), and Question 3.59.15 has a positive answer for each configuration (R) step $F \subseteq F(t'_1)$ of item 1, then (N2-cont) holds. If (TERM) and (CT$_{bi}$) hold on (O1-bi, cont), then this class is empty (Theorem 9.73.11, part 4), and (N2-cont) holds. The second form does not involve Question 3.59.15. It asks for one exchange property on the continuous side and for the termination of the algebraic type.
 
-Status: a result of this project from the n2cont research notes, checked by the referee report on them, with the repair R12 of the report: the exact case split of item 2 replaces a claim that no tool gives M of any presentation.
+Status: a result of this project from the n2cont research notes, checked by the referee report on them, with the repair R12 of the report: the exact case split of item 2 replaces a claim that no tool gives M of any presentation. Section 9.93 shows that (O1-bi, cont) is empty (Corollary 9.93.9, part 3). So both halves of the split hold vacuously.
 
 This statement is not in Lean.
 
@@ -365,9 +365,9 @@ This statement is not in Lean.
 1. (N2-disc). It concerns a disjoint class (Theorem 9.62.12, part 1). It has tools that (N2-cont) lacks: the dense subfields $P_i$ (Remark 9.62.2), the question (D3), and Question 3.45.16 for $(P_i, t_i)$ (Proposition 9.62.11). Under FIN at both bases, and relative to [KT18, Lemma 2.4], it has no instance (Theorem 9.62.12, part 4). It has no analogue of Corollary 9.73.6, part 4, because Lemma 9.73.5 needs full $p$-degree. So the two halves of (N2) need different methods: (N2-disc) needs a tool for a dense step, and (N2-cont) needs an exchange statement or a descent statement.
 2. (EX-O). By Theorem 9.73.11, parts 1 and 2, (EX-O) implies (CT$_h$), which implies (CT$_{bi}$) and (N1'). The statement (CT$_h$) restricts (EX-O) in two ways: to henselian presentations, and to full $p$-degree. Under (TERM) and FIN, and relative to [KT18, Lemma 2.4], the two are equivalent (Theorem 9.73.11, part 6).
 3. Question 3.59.15. On $\tau = 1$, together with (TERM) on (O1), a positive answer gives (N1) and (N2) (Corollary 9.66.15). On (O1-bi, cont) only the configuration (R) steps $F \subseteq F(t'_1)$ of Remark 9.73.12, item 1, are needed. Each such step descends from a field whose henselian presentation is a continuous failure of the exchange property (Corollary 9.73.6).
-4. Question 9.11.21. A negative answer to its third part empties everything in this section. A positive answer witnessed by a CT field is exactly what (CT) forbids. So (CT) is a negative answer to the third part of Question 9.11.21, restricted to data that are not bi-closed.
+4. Question 9.11.21. A negative answer to its third part empties everything in this section. A positive answer witnessed by a CT field is exactly what (CT) forbids. So (CT) is a negative answer to the third part of Question 9.11.21, restricted to data that are not bi-closed. Section 9.93 gives this negative answer (Theorem 9.93.2).
 
-The evidence on (CT) is heuristic. Every known failure of the exchange property has a derivation that is not continuous: the examples of Temkin (Remarks 9.15.20 and 9.55.4) and the field of Theorem 9.71.8. A failure of the exchange property gives a non-surjective isometric self-embedding of a closure $\operatorname{cl}(t_2)$ over $\operatorname{cl}(\emptyset)$ (Proposition 9.55.3, part 4, and Proposition 9.66.13, part 3). Such embeddings exist in Temkin's examples. Nothing in the handbook links the continuity of the derivations to the surjectivity of such an embedding. So we see no reason that (CT) should hold, and none that it should fail.
+The evidence on (CT) is heuristic. Every known failure of the exchange property has a derivation that is not continuous: the examples of Temkin (Remarks 9.15.20 and 9.55.4) and the field of Theorem 9.71.8. A failure of the exchange property gives a non-surjective isometric self-embedding of a closure $\operatorname{cl}(t_2)$ over $\operatorname{cl}(\emptyset)$ (Proposition 9.55.3, part 4, and Proposition 9.66.13, part 3). Such embeddings exist in Temkin's examples. Nothing in the handbook links the continuity of the derivations to the surjectivity of such an embedding. So we see no reason that (CT) should hold, and none that it should fail. Section 9.93 later proves (CT) by another route: full $p$-degree forces $\tau(F) = 2$ (Corollary 9.93.9, part 2).
 
 Status: a result of this project from the n2cont research notes, checked by the referee report on them, with the repair R10(f) of the report: the relations to (EX-O) cite Section 9.66. The last paragraph is a heuristic and is not proved.
 
@@ -377,11 +377,11 @@ This statement is not in Lean.
 
 ### What stays open
 
-- (CT), (CT$_h$) and (CT$_{bi}$). Under (TERM), (CT$_h$) is a reformulation of the statement that (O) has no field with $\tau = 1$ and full $p$-degree (Theorem 9.73.11, part 6). Section 9.80 makes $\partial_1$ continuous by purely inseparable approximation of $t_1$ over $L_{t_2}$ (Proposition 9.80.6), shows that such an approximation together with $t_2 \notin \operatorname{cl}(t_1)$ would give a CT field (Proposition 9.80.7, part 2), and states the open part as Question 9.80.18.
-- (N2-cont, T), that is, Question 3.59.15 for the configuration (R) steps of full $p$-degree, and (N2-cont, $\neg$T).
-- In the branch $\neg$T: whether a field of (O1-bi, cont) has a henselian presentation in cell 4 with a datum of Theorem 9.4.6, of the CT kind or of the bi-closed kind.
-- Whether (TERM) holds on (O1-bi, cont), that is, whether the continuous failure of the exchange property of Corollary 9.73.6 occurs.
-- Whether (O1-bi, cont) is empty, and the third part of Question 9.11.21.
+- (CT), (CT$_h$) and (CT$_{bi}$). Under (TERM), (CT$_h$) is a reformulation of the statement that (O) has no field with $\tau = 1$ and full $p$-degree (Theorem 9.73.11, part 6). Section 9.80 makes $\partial_1$ continuous by purely inseparable approximation of $t_1$ over $L_{t_2}$ (Proposition 9.80.6), shows that such an approximation together with $t_2 \notin \operatorname{cl}(t_1)$ would give a CT field (Proposition 9.80.7, part 2), and states the open part as Question 9.80.18. Section 9.93 settles this item: (CT) holds, and (CT$_h$) and (CT$_{bi}$) hold vacuously (Corollary 9.93.9, part 2).
+- (N2-cont, T), that is, Question 3.59.15 for the configuration (R) steps of full $p$-degree, and (N2-cont, $\neg$T). Both have no instance, since (O1-bi, cont) is empty (Corollary 9.93.9, part 3).
+- In the branch $\neg$T: whether a field of (O1-bi, cont) has a henselian presentation in cell 4 with a datum of Theorem 9.4.6, of the CT kind or of the bi-closed kind. This has no instance (Corollary 9.93.9, part 3).
+- Whether (TERM) holds on (O1-bi, cont), that is, whether the continuous failure of the exchange property of Corollary 9.73.6 occurs. This has no instance (Corollary 9.93.9, part 3).
+- Whether (O1-bi, cont) is empty, and the third part of Question 9.11.21. Section 9.93 settles this item: the class is empty, and the third part has the answer no (Corollary 9.93.9, parts 1 and 3).
 - A descent along a purely inseparable step that is not dense, as Temkin's theorem would need at full $p$-degree.
 - Open item 7 of Section 9.62 on (O1-bi, disc).
 
@@ -396,15 +396,15 @@ This statement is not in Lean.
 
 ### What this section does not prove
 
-- It does not prove M on (O1-bi, cont), that is, (N2-cont).
-- It does not show that (O1-bi, cont) is empty, and it does not show that it is not empty.
-- It does not prove (CT), (CT$_h$) or (CT$_{bi}$), and it does not decide whether (TERM) holds on (O1-bi, cont).
+- It does not prove M on (O1-bi, cont), that is, (N2-cont). Section 9.93 shows that (N2-cont) holds vacuously.
+- It does not show that (O1-bi, cont) is empty, and it does not show that it is not empty. Section 9.93 shows that it is empty.
+- It does not prove (CT), (CT$_h$) or (CT$_{bi}$), and it does not decide whether (TERM) holds on (O1-bi, cont). Section 9.93 proves (CT), and (CT$_h$) and (CT$_{bi}$) hold vacuously.
 - It gives no link between the continuity of the derivations and the surjectivity of the self-embedding of Proposition 9.66.13.
 - It does not answer Question 3.59.15 for any configuration (R) step.
 
 ### The next step
 
-Two directions remain on (O1-bi, cont). The first is an exchange statement on the continuous side: either a proof of (CT$_{bi}$), which with (TERM) empties the class, or a CT field with M, which would show that continuity does not force the exchange property. A test is to look for a CT field among variants of the construction of Theorem 9.71.8 in which $\partial_1$ is continuous. Section 9.80 carries out one such test with a purely inseparable tower. The resulting field is always bi-closed, and $\partial_1$ is unbounded on it for every $p$ (Theorem 9.80.13). The second direction is a descent statement: a tool for purely inseparable steps that are not dense, such as the candidate analogue of Theorem 9.4.6 in Section 9.27. Both derivations are bounded on (O1-bi, cont), so continuity does not exclude this candidate.
+Two directions remain on (O1-bi, cont). The first is an exchange statement on the continuous side: either a proof of (CT$_{bi}$), which with (TERM) empties the class, or a CT field with M, which would show that continuity does not force the exchange property. A test is to look for a CT field among variants of the construction of Theorem 9.71.8 in which $\partial_1$ is continuous. Section 9.80 carries out one such test with a purely inseparable tower. The resulting field is always bi-closed, and $\partial_1$ is unbounded on it for every $p$ (Theorem 9.80.13). The second direction is a descent statement: a tool for purely inseparable steps that are not dense, such as the candidate analogue of Theorem 9.4.6 in Section 9.27. Both derivations are bounded on (O1-bi, cont), so continuity does not exclude this candidate. Section 9.93 later shows that (O1-bi, cont) is empty (Corollary 9.93.9, part 3), so neither direction is needed on this class.
 
 ### Status
 

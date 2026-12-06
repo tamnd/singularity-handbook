@@ -223,7 +223,7 @@ So all natural candidates for a good pair are blocked for one reason. The closur
 
 **Proposition 9.79.13 (answers to questions of the handbook).**
 
-1. Question 9.11.21, first part: cell 4 is not empty, since it contains $F_{ex}$. Its fourth part has the answer yes, by $F_{ex}$ (Theorems 9.71.9, part 4, and 9.71.10). Its second and third parts stay open.
+1. Question 9.11.21, first part: cell 4 is not empty, since it contains $F_{ex}$. Its fourth part has the answer yes, by $F_{ex}$ (Theorems 9.71.9, part 4, and 9.71.10). Its second and third parts stay open. Section 9.93 later answers the third part: no (Theorem 9.93.2).
 2. Question 9.11.19: the sufficient condition for (O1-K) to be empty fails, since $F_{ex}$ is a field of cell 4 with $t_1$ Krasner approximable and transcendental over $L_{t_2}$. So (O1-K) is empty only if M($F_{ex}$) holds.
 3. Question 9.15.21, part 3: yes, $F_{ex}$ is a field of cell 4 with $[A(U) : N(U)] = \infty$.
 4. Question 9.10.17, part 3, first question: yes, $F_{ex}$ is of pure Type I, and it lies in cell 4.

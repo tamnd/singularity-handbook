@@ -201,7 +201,7 @@ Part 1 of Proposition 9.77.5 now gives $(F, x) \in (\mathrm O)_G$. The pair $(t_
    - FIN$_{(K2)}$ implies that (K2-disc) is empty;
    - (CT) and FIN$_{(K2)}$ together imply (K2-EMPTY).
 
-Status: a result of this project from the k2 research notes, checked by the referee report on them, with its repair R7. Part 3 (b) and the second and third items of part 4 are relative to [KT18, Lemma 2.4], through Theorem 9.15.17, part 5.
+Status: a result of this project from the k2 research notes, checked by the referee report on them, with its repair R7. Part 3 (b) and the second and third items of part 4 are relative to [KT18, Lemma 2.4], through Theorem 9.15.17, part 5. Section 9.93 proves (CT) (Corollary 9.93.9, part 2). So (K2-cont) is empty with no hypothesis (Corollary 9.93.9, part 8), and FIN$_{(K2)}$ alone implies (K2-EMPTY), relative to [KT18, Lemma 2.4] (Corollary 9.93.11, part 4).
 
 This statement is not in Lean.
 
@@ -241,7 +241,7 @@ This statement is not in Lean.
    - (iv) if (N1) and (CT$_{bi}$) hold, then $K$ lies in (O1-bi, disc), and the pair lies in (K2-disc).
 3. So (EX-O) implies that no pair of kind (K2) has a hidden field of (O). (CT$_h$) implies that no pair of (K2-cont) has one. Under (N1) and (CT$_{bi}$), each hidden field of (O) of a pair of kind (K2) lies in (O1-bi, disc), and the pair lies in (K2-disc).
 
-Status: a result of this project from the k2 research notes, checked by the referee report on them, with its repair R8 in part 2. Part 1 keeps (TERM)$_{(\mathrm O),\tau=1}$ as a hypothesis, and it does not use (TERM)$_{\tau=1}$ or (SEP)$_{\tau=1}$.
+Status: a result of this project from the k2 research notes, checked by the referee report on them, with its repair R8 in part 2. Part 1 keeps (TERM)$_{(\mathrm O),\tau=1}$ as a hypothesis, and it does not use (TERM)$_{\tau=1}$ or (SEP)$_{\tau=1}$. By Section 9.93, (CT$_{bi}$) holds vacuously and (K2-cont) is empty (Corollary 9.93.9, parts 2 and 8). So item 2 (iii) has no instance, and item 2 (iv) and the last claim of part 3 need only (N1).
 
 This statement is not in Lean.
 
