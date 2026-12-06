@@ -99,7 +99,7 @@ The proof of part 2 uses $\Gamma = \mathbb{Z}$ in one place: a value larger than
 
 Status: a definition. It is Volume 9, Definition 14.11.1. The letter Z stands for $\mathbb{Z}^r$, and the letter N for "not finitely generated".
 
-Lean: Lean has no names for the parts yet. Issue G4-2 of singularity-lean (tamnd/singularity-lean#1262) adds them in `Singularity/General/G4LayerI/Parts.lean`. Local uniformization on the parts is stated as follows: the finitely generated, tame and wild parts of $(m - 1, 1)$ are `Singularity.LocalUniformizationDefectOneFinitelyGenerated p (m - 1)`, `Singularity.LocalUniformizationTameCorankOne p (m - 1)` and `Singularity.LocalUniformizationWildCorankOne p (m - 1)`. The parts $\mathrm{Z}(r, s)$ and $\mathrm{N}(r, s)$ together are `Singularity.LocalUniformizationNotCompleteCell p r s`. The complete parts are in `Singularity.LocalUniformizationCompleteCase p`.
+Lean: the parts of a cell with $s \ge 2$ are `Singularity.General.IsCompletePart`, `Singularity.General.IsPartZ` and `Singularity.General.IsPartN`, in `Singularity/General/G4LayerI/Parts.lean` (issue G4-2, tamnd/singularity-lean#1262, merged in tamnd/singularity-lean#1264, in Release 0.10.31 of singularity-lean). Local uniformization on them is `Singularity.General.LocalUniformizationPartZ p r s` and `Singularity.General.LocalUniformizationPartN p r s`. The parts with $s \le 1$ have no names. Local uniformization on them is stated as follows: the finitely generated, tame and wild parts of $(m - 1, 1)$ are `Singularity.LocalUniformizationDefectOneFinitelyGenerated p (m - 1)`, `Singularity.LocalUniformizationTameCorankOne p (m - 1)` and `Singularity.LocalUniformizationWildCorankOne p (m - 1)`. The parts $\mathrm{Z}(r, s)$ and $\mathrm{N}(r, s)$ together are `Singularity.LocalUniformizationNotCompleteCell p r s`. The complete parts are in `Singularity.LocalUniformizationCompleteCase p`.
 
 **Theorem 4.1.8 (the trichotomy).** Let $F/k$ be a function field of dimension $m \ge 2$, and let $\nu$ be in the cell $(r, s)$.
 
@@ -110,7 +110,7 @@ Lean: Lean has no names for the parts yet. Issue G4-2 of singularity-lean (tamnd
 
 Status: proved, elementary given Lemma 4.1.4 and Proposition 4.1.6. It is Volume 9, Lemma 14.11.2, parts 1 and 2.
 
-Lean: issue G4-2 of singularity-lean (tamnd/singularity-lean#1262, the trichotomy in `Singularity/General/G4LayerI/Parts.lean`). It is not on the main branch yet. For $r = 1$, part 3 is `Singularity.T6CompleteCase.isCompleteCase_iff_finite_of_rationalRank_eq_one`.
+Lean: part 1 is `Singularity.General.trichotomy_of_inCell` and part 2 is `Singularity.General.not_isPartZ_one`, in `Singularity/General/G4LayerI/Parts.lean` (issue G4-2, tamnd/singularity-lean#1262, merged in tamnd/singularity-lean#1264, in Release 0.10.31 of singularity-lean). Part 4 is `Singularity.General.IsPartN.not_isCompleteCase`. For $r = 1$, part 3 is `Singularity.T6CompleteCase.isCompleteCase_iff_finite_of_rationalRank_eq_one`.
 
 *Proof.* 4. If $(F, \nu)$ is in the complete case, then $\Gamma \cong \mathbb{Z}^r$ by Proposition 4.1.6, part 1, so $\Gamma$ is finitely generated. A valuation of $\mathrm{N}(r, s)$ has a group that is not finitely generated, so it is not in the complete case.
 
@@ -153,7 +153,7 @@ These examples are in complete parts. Section 4.4 gives examples in the parts $\
 - Lemmas 4.1.2 and 4.1.4 and Theorem 4.1.8 are proved here, given the Abhyankar inequality [Abh56, Theorem 1] and Proposition 4.1.6.
 - Proposition 4.1.6 is proved in Volume 9, Proposition 13.8.3, and in Lean (tamnd/singularity-lean#716). The proof here of part 1 uses that an Abhyankar valuation of a function field has a finitely generated value group (Volume 3, Corollary 2.2.4).
 - Examples 4.1.9 to 4.1.11 add no claim beyond the statements that they cite.
-- Lean: the parts and the trichotomy are issue G4-2 of singularity-lean (tamnd/singularity-lean#1262). They are not on its main branch yet.
+- Lean: the parts and the trichotomy are in `Singularity/General/G4LayerI/Parts.lean` (issue G4-2, tamnd/singularity-lean#1262, merged in tamnd/singularity-lean#1264, in Release 0.10.31 of singularity-lean).
 
 ### Notes and references
 

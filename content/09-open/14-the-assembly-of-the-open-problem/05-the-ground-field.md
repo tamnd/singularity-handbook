@@ -37,7 +37,7 @@ Lean: `Singularity.LocalUniformizationInDim`, `Singularity.LocalUniformizationPe
 
 Status: definitions. $\mathrm{G}(p)$ is open for each prime $p$. So are both layers for $n = 4$.
 
-Lean: `Singularity.LocalUniformizationOfAlgClosedFour` is $\mathrm{G}(p)$ for all primes $p$ at the same time, the statement only. `Singularity.LocalUniformizationOfPerfectFour` is $\mathrm{G}^{\mathrm{perf} \to \mathrm{all}}_4(p)$ for all primes at the same time, the statement only. The layer $\mathrm{G}^{\mathrm{ac} \to \mathrm{perf}}_n(p)$ and the form $\mathrm{G}_n(p)$ for $n \ne 4$ are not in Lean.
+Lean: `Singularity.LocalUniformizationOfAlgClosedFour` is $\mathrm{G}(p)$ for all primes $p$ at the same time, the statement only. `Singularity.LocalUniformizationOfPerfectFour` is $\mathrm{G}^{\mathrm{perf} \to \mathrm{all}}_4(p)$ for all primes at the same time, the statement only. For each $n$, part 1 is `Singularity.General.G7GroundField.GroundFieldInDim p n`, part 2 is `Singularity.General.G7GroundField.GroundFieldAcPerfInDim p n` and part 3 is `Singularity.General.G7GroundField.GroundFieldPerfAllInDim p n`, in `Singularity/General/G7GroundField/Statements.lean` (tamnd/singularity-lean#1276, in Release 0.10.32 of singularity-lean). The theorem `Singularity.General.G7GroundField.groundFieldInDim_iff_acPerf_and_perfAll` joins the two layers.
 
 **Lemma 14.5.3 (the easy directions).** Let $p$ be a prime, let $n \ge 0$, and let $r \ge 1$ and $s \ge 0$.
 

@@ -24,7 +24,7 @@ We keep the setting of Section 14.7. For $n \ge 0$, $\mathrm{Res}(p, n)$ is Defi
 
 Status: definitions. For $m = 4$ and $s = 1$ the three parts are those of Lemma 13.9.3. For $m = 4$ and $s \ge 2$, the parts $\mathrm{N}(1, 3)$, $\mathrm{N}(2, 2)$ and $\mathrm{Z}(2, 2)$ are parts 1, 2 and 3 of K3 in Proposition 13.11.5.
 
-Lean: Lean has no names for the parts. It states local uniformization on them as follows, with $r = m - 1$ for $s = 1$. The finitely generated part is `Singularity.LocalUniformizationDefectOneFinitelyGenerated p r`, the tame part is `Singularity.LocalUniformizationTameCorankOne p r`, and the wild part is `Singularity.LocalUniformizationWildCorankOne p r`. The parts $\mathrm{Z}(r, s)$ and $\mathrm{N}(r, s)$ together are `Singularity.LocalUniformizationNotCompleteCell p r s`. The complete parts are in `Singularity.LocalUniformizationCompleteCase p`.
+Lean: the parts of a cell with $s \ge 2$ are `Singularity.General.IsCompletePart`, `Singularity.General.IsPartZ` and `Singularity.General.IsPartN`, in `Singularity/General/G4LayerI/Parts.lean` (tamnd/singularity-lean#1264, in Release 0.10.31 of singularity-lean). Local uniformization on them is `Singularity.General.LocalUniformizationPartZ p r s` and `Singularity.General.LocalUniformizationPartN p r s`. The parts with $s \le 1$ have no names. Lean states local uniformization on them as follows, with $r = m - 1$ for $s = 1$. The finitely generated part is `Singularity.LocalUniformizationDefectOneFinitelyGenerated p r`, the tame part is `Singularity.LocalUniformizationTameCorankOne p r`, and the wild part is `Singularity.LocalUniformizationWildCorankOne p r`. The parts $\mathrm{Z}(r, s)$ and $\mathrm{N}(r, s)$ together are `Singularity.LocalUniformizationNotCompleteCell p r s`. The complete parts are in `Singularity.LocalUniformizationCompleteCase p`.
 
 **Lemma 14.11.2 (the parts and their number).** Let $p$, $m$, $k$, $F$ and $\nu$ be as in Definition 14.11.1.
 
@@ -35,7 +35,7 @@ Lean: Lean has no names for the parts. It states local uniformization on them as
 
 Status: elementary, given Lemma 13.9.1 and Proposition 13.8.3. For $m = 4$, parts 1 to 3 are Lemma 13.9.3 and Proposition 13.11.5.
 
-Lean: this statement is not in Lean.
+Lean: part 1 is `Singularity.General.trichotomy_of_inCell`, and part 2 is `Singularity.General.not_isPartZ_one`, in `Singularity/General/G4LayerI/Parts.lean` (tamnd/singularity-lean#1264, in Release 0.10.31 of singularity-lean). The statement of $\mathrm{K3}_m(k)$ in part 3 is `Singularity.General.kernelThreeInDim_iff_parts`, and `Singularity.General.kernelThreeInDim_iff_openParts` and `Singularity.General.card_openParts` (the $2m - 5$ parts) are in `Singularity/General/G4LayerI/PartCount.lean` (tamnd/singularity-lean#1272, in Release 0.10.31). The statement on $\mathrm{K2}_m(k)$ in part 3 has no Lean form as parts. Part 4 is `Singularity.General.card_cellsUpTo` and `Singularity.General.card_openPartsUpTo`, in the same file.
 
 *Proof.* Since $\nu$ has rank one, $\Gamma \ne 0$, and $\Gamma$ is torsion free, so $r \ge 1$. Since $d = 0$ and $k$ is algebraically closed, $\kappa_\nu = k$ (Remark 13.1.6).
 

@@ -45,7 +45,7 @@ The proof of Proposition 14.5.12 uses only that $k_2$ contains $k_1$ and has the
 
 Status: definitions. Both statements are special cases of $\mathrm{D}^{\mathrm{c}}_n(p)$ (Definition 14.5.13). Both hold for $n \le 3$, because $\mathrm{LU}(p, n)$ holds for $n \le 3$ (Theorem 13.6.6) and it gives the conclusion of each instance. For $n = 4$ we know no proof of either statement.
 
-Lean: these statements are not in Lean. The statements `Singularity.LocalUniformizationInseparableStep` and `Singularity.LocalUniformizationGaloisStep` of the file `Singularity/Valuation/DegreePTowers.lean` go in the other direction: they move local uniformization up from a field $E$ to an extension $E'$ of degree $p$.
+Lean: part 1 is `Singularity.General.G7GroundField.DescentInsInDim p n` and part 2 is `Singularity.General.G7GroundField.DescentGalInDim p n`, in `Singularity/General/G7GroundField/Statements.lean` (tamnd/singularity-lean#1276, in Release 0.10.32 of singularity-lean). The statements `Singularity.LocalUniformizationInseparableStep` and `Singularity.LocalUniformizationGaloisStep` of the file `Singularity/Valuation/DegreePTowers.lean` go in the other direction: they move local uniformization up from a field $E$ to an extension $E'$ of degree $p$.
 
 In $\mathrm{D}^{\mathrm{ins}}_n(p)$ only the case $a \notin F^p$ needs a proof. If $a \in F^p$, then $k' \subseteq F$ and $F' = F$, and a uniformizing model over $k'$ is a finitely generated $k$-algebra, because $k'$ is finite over $k$. So it is a uniformizing model over $k$.
 
@@ -57,7 +57,7 @@ In $\mathrm{D}^{\mathrm{ins}}_n(p)$ only the case $a \notin F^p$ needs a proof. 
 
 Status: elementary, given Lemma 14.10.1 and Corollary 14.5.10.
 
-Lean: this statement is not in Lean.
+Lean: the easy direction of part 3 is `Singularity.General.G7GroundField.descentInsInDim_and_descentGalInDim_of_groundFieldInDim`, in `Singularity/General/G7GroundField/Implications.lean` (tamnd/singularity-lean#1276, in Release 0.10.32 of singularity-lean). From $\mathrm{LU}^{\mathrm{ac}}(p, n)$ and $\mathrm{G}_n(p)$ it gives $\mathrm{D}^{\mathrm{ins}}_n(p)$ and $\mathrm{D}^{\mathrm{Gal}}_n(p)$. Parts 1 and 2 and the other direction of part 3 are not in Lean.
 
 *Proof.* 1. Let $k$, $F/k$, $\nu$ and $Z$ be as in $\mathrm{LU}(p, n)$. Let $\nu^{\mathrm{perf}}$ be the extension of $\nu$ to $F^{\mathrm{perf}} = F[k^{\mathrm{perf}}]$. It is the only extension, because $F^{\mathrm{perf}}/F$ is purely inseparable. By Lemma 14.5.9, part 5, $F^{\mathrm{perf}}$ is a function field of transcendence degree $n$ over the perfect field $k^{\mathrm{perf}}$. So $\mathrm{LU}^{\mathrm{perf}}(p, n)$ gives $\nu^{\mathrm{perf}}$ local uniformization over $k^{\mathrm{perf}}$. Lemma 14.10.1 with $k^\infty = k^{\mathrm{perf}}$ gives a finite extension $k_2$ of $k$ inside $k^{\mathrm{perf}}$ and a uniformizing model over $k_2$ for $Z$ of $\nu_2 = \nu^{\mathrm{perf}}|_{F[k_2]}$.
 

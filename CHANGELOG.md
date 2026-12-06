@@ -6,6 +6,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ### Fixed
 
+- Volume 9, Sections 14.5, 14.10 and 14.11, and Volume 10, Chapters 0 and 4: the Lean lines now name the parts of the cells (`IsCompletePart`, `IsPartZ`, `IsPartN`), the trichotomy, the counts, the layers of the ground field step and the two descents, with the releases of singularity-lean that hold them (issues #1287 and #1288). Theorem 0.1.4 of Volume 10 states G4 and G7 for every dimension, as Lean does, and names the equivalence with the forms for $m \ge 4$.
+- Volume 9, Section 12.34: the title in the front matter has quotes, so the file loads as YAML and `python -m shb check` runs.
 - Volume 9, Chapter 9 (The proof of Target T5): the repairs of the referee report on Section 9.100. Corollary 9.100.15 treats $\lambda_2 = \infty$ first in the mirror order, drops the sentence on $m = 1$, and notes that CP2' does not need the mirror order, because the swapped data of a field in cell 4 are data of T5-R (Theorem 9.11.10, part 1). Part 5 of Corollary 9.100.17 takes the claim on (O) and (O1-K) from Corollary 9.71.11, part 3, with Corollary 9.96.22 as a second proof. Remark 9.100.11, item 4, uses the direct bound by $\kappa^*_n$. The last sentence of Proposition 9.100.14 takes $\Omega = \mathbb{M}$ and the order with $F \subseteq \operatorname{cl}(t_2)$. Example 9.100.18 has four added citations. The Status lines of the mirror order, of part 5 and of item 4 now cite this report. Part H of Section 9.96 cites Definition 9.8.1 for the big field, in place of Section 9.58.
 
 ## [0.14.37] - 2026-12-06
