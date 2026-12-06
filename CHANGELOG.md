@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Changed
+
+- Volume 9, Section 14.22 (The equivariant gluing): Lean lines for Lemma 14.22.1, Proposition 14.22.2, Corollary 14.22.3 and Lemma 14.22.8. They name the declarations of `Singularity.T0EquivariantGluing` in singularity-lean, the parts that Lean proves in an abstract form, and the parts that Lean does not prove. The proof in Lean of the incomparability claim of Lemma 14.22.1, part 1, uses the finite order of $g$ in place of [Mat, Theorem 9.3]. Kernel K3, kernel G, kernel P and Target T0 stay open.
+
 ## [0.14.24] - 2026-12-06
 
 ### Added
