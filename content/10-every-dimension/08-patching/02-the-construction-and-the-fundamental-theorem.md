@@ -46,7 +46,7 @@ Step 3. Put $A = \alpha^{-1}(U_1) = \mathrm{Bl}_{\mathcal{K}|_{U_1}} U_1$. Apply
 
 Step 4. Put $U_2 = \mathrm{Reg}\, V_2$, let $L = \{c_{V_2}(\nu) : \nu \in N,\ c_{V_1}(\nu) \in \mathrm{Sing}\, V_1\}$, let $\Phi \subseteq V_2$ be the fundamental locus of $\gamma^{-1} \colon V_2 \dashrightarrow V_3$, and put $B = A \setminus U_2$, the singular points of $V_2$ over $\mathrm{Reg}\, V_1$.
 
-Lean: the data of the construction for $n = 4$ is `Singularity.T8KernelsQP.IsCutkoskyDataProj` and its relatives (Volume 9, Theorem 12.7.13). The form for every $n$ is planned in tamnd/singularity-lean#1284.
+Lean: the data of the construction for $n = 4$ is `Singularity.T8KernelsQP.IsCutkoskyDataProjective`, with all models projective (Volume 9, Theorem 12.7.13). The form for every $n$ is planned in tamnd/singularity-lean#1284.
 
 The construction has four properties that the rest of the chapter uses.
 
