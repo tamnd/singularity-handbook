@@ -61,7 +61,7 @@ Lemma 9.85.23 brings a state down from $G \in \operatorname{Ext}(F)$ to $F$ when
 
 Status: a definition of this project from the desc research notes, checked by the referee report on them, which found it correct.
 
-This statement is not in Lean.
+Lean: `Singularity.T5DescentStates.IsDescendableBy` (tamnd/singularity-lean#1169), with any $k$-subalgebra $H$ of $\Omega$ in place of $S^h$: $R \subseteq H$, and each $d \in D$ is $d = u\,y$ with $u \ne 0$, $u, u^{-1} \in H$ and $y$ a monomial of $(S, D_S)$. `Singularity.T5DescentStates.IsDescendable` is the second part, with `hens S` in place of $S^h$ for a map `hens` (see the Lean line of Corollary 9.85.24). The Lean definitions are for any field $G$ between $F$ and $\Omega$. The paragraph after the definition is not in Lean: Lean does not prove that $(R'_G, D_S)$ is a state of $G$.
 
 Let $(R, D)$ be $F$-descendable by $(S, D_S)$. Then $G$, the fraction field of $R$, lies in the fraction field of $S^h$. So the ring $R'_G$ of Lemma 3.45.7 for $S$ and $G$ is defined. By part 4 of that lemma, $R'_G = S^h \cap G$. By parts 2 and 5, $(R'_G, D_S)$ is a state of $G$, since $S$ is regular. This is the étale state of Lemma 9.85.23.
 
@@ -69,7 +69,7 @@ Let $(R, D)$ be $F$-descendable by $(S, D_S)$. Then $G$, the fraction field of $
 
 Status: a result of this project from the desc research notes, checked by the referee report on them, which found it correct. It rests on Lemma 3.45.7, parts 2, 4 and 5.
 
-This statement is not in Lean.
+Lean: `Singularity.T5DescentStates.isDescendableBy_iff` (tamnd/singularity-lean#1169), with any $k$-subalgebra $H$ of $\Omega$ with $S \subseteq H$ in place of $S^h$, and with the elements of $D$ and of $D_S$ not zero. It states that $(R, D)$ is $F$-descendable by $(S, D_S)$ if and only if $R \subseteq R'_G = H \cap G$ and each element of $D$ is a monomial of $(R'_G, D_S)$. The form with states is `Singularity.T5DescentStates.isDescendableBy_iff_isLaterState`. It takes the claim that $(R'_G, D_S)$ is a state of $G$ as a hypothesis.
 
 *Proof.* Write $x$ for the family of the elements of $D_S$. Let $(R, D)$ be $F$-descendable by $(S, D_S)$. Then $R \subseteq S^h \cap G = R'_G$. Let $d \in D$, with $d = u\,y$, $u \in (S^h)^\times$ and $y$ a monomial of $(S, D_S)$. Then $y \in F \subseteq G$, so $u = d/y \in G$. Both $u$ and $u^{-1}$ lie in $S^h \cap G = R'_G$, so $u \in (R'_G)^\times$. Write $y = v\,x^a$ with $v \in S^\times$. Then $v$ and $v^{-1}$ lie in $S \subseteq R'_G$. So $d = (uv)\,x^a$ is a monomial of $(R'_G, D_S)$. So $(R'_G, D_S)$ is later than $(R, D)$.
 
@@ -84,7 +84,7 @@ The next theorem is the main result of Part A. Part 1 says that a descendable st
 
 Status: a result of this project from the desc research notes, checked by the referee report on them, which found it correct. We use its repair R3 in the proof of part 2. Part 1 rests on Lemma 9.85.23. Part 2 rests on Lemma 3.45.7, parts 1 and 4, its proof, and Steps 1 to 3 of the proof of Lemma 3.45.8.
 
-This statement is not in Lean.
+Lean: part 1 is `Singularity.T5DescentStates.solves_of_isDescendableBy` (tamnd/singularity-lean#1169), with any $k$-subalgebra $H$ of $\Omega$ with $S \subseteq H$ and $H \cap F \subseteq S$ in place of $S^h$, and for any field $G$ between $F$ and $\Omega$. Its form with $S^h$ is `Singularity.T5DescentStates.exists_solves_of_isDescendable`, with the named hypothesis `Singularity.T5DescentStates.IsHenselizationOfStates` (see the Lean line of Corollary 9.85.24). Part 2 is `Singularity.T5DescentStates.exists_isDescendableBy`, with the named hypothesis `IsHenselizationOfStates`, $G \subseteq F^h$, M($F$), and the hypothesis `himm` that each $z \in G$ with $z \ne 0$ has $c \in F$ with $\nu(z - c) > \nu(z)$ (the immediacy of $F^h/F$ that Step 1 uses). In rank one, `Singularity.T5DescentStates.exists_valuation_sub_lt_of_rankOne` gives `himm` (Lemma 4.5.1).
 
 *Proof.* 1. By Lemma 9.86.2, $(R'_G, D_S)$ is later than $(R, D)$. Both $R$ and $R'_G$ are dominated by $\nu$ (Definition 3.45.2 and Lemma 3.45.7, part 2). So by rule (D) each monomial of $(R, D)$ is a monomial of $(R'_G, D_S)$. Also $A_0 \subseteq R \subseteq R'_G$, and if $s$ divides $s'$ in $R$, then $s'/s \in R \subseteq R'_G$. So $(R'_G, D_S)$ solves the problem. These are the hypotheses of Lemma 9.85.23 for $S$, $G$, $(A_0, D_0)$ and $\Sigma$. That lemma gives that $(S, D_S)$ is later than $(A_0, D_0)$, that the elements of $\Sigma$ are monomials of $(S, D_S)$, and that $\Sigma$ is totally ordered by divisibility in $S$. The elements of $D_0$ are monomials of $(S, D_S)$, because $(S, D_S)$ is later than $(A_0, D_0)$. So $(S, D_S)$ solves the problem.
 
@@ -113,7 +113,7 @@ Let $F = F_{ex}$ for an admissible choice of Setting 9.71.6. Call a state of $G_
 
 Status: a result of this project from the desc research notes, checked by the referee report on them, which found it correct. We use its repairs R1 (rank one, as in Definition 9.85.13) and R2 (the equivalence of 1 and 3 is Corollary 9.85.24; statements 2 and 4 are new).
 
-This statement is not in Lean.
+Lean: the equivalence of statements 1 and 2 is `Singularity.T5DescentStates.hasPropertyM_iff_forall_isDescendable`, and the equivalence of statements 1 and 3 is `Singularity.T5DescentStates.hasPropertyM_iff_exists_isDescendable` (tamnd/singularity-lean#1169). Both take M$^h$($F$), the named hypothesis `Singularity.T5DescentStates.IsHenselizationOfStates` and the hypothesis `himm` for all of $F^h$ (see the Lean line of Theorem 9.86.3) as hypotheses. They do not assume rank one. In rank one, `Singularity.T5DescentStates.exists_valuation_sub_lt_of_rankOne` gives `himm`. Statements 4 and 5 are not in Lean.
 
 A special state is a state of $G_n$. Indeed $\omega$ is transcendental over $V_n$ by (T1), $V_n(\omega) = V_n(t_1) = G_n$, and Lemma 3.45.17, with the base $V_n$, $s = 1$ and $t_1 = \omega$, gives the state.
 
@@ -145,13 +145,15 @@ Definition 14.17.13 gives a name to the descent that we need. For a valued funct
 
 Status: a result of this project from the desc research notes, checked by the referee report on them, which found it correct. We use its repair R1: part 1 is for rank one, as Definition 9.85.13 is, and the family form holds in general.
 
-This statement is not in Lean.
+Lean: the family form is `Singularity.T5DescentStates.hasPropertyM_iff_forall_stateDescent` (tamnd/singularity-lean#1169), with SD($G/F$) as `Singularity.T5DescentStates.StateDescent`, for any family of fields between $F$ and $\Omega$. Its hypothesis `Singularity.T5DescentStates.HasPropertyMIn` is that $F$ has a state and each problem of $F$ is solved by a state of some field of the family. Part 1 is `Singularity.T5DescentStates.hasPropertyM_iff_forall_stateDescent_of_hasPropertyMh`, with M$^h$($F$) as a hypothesis, and it does not assume rank one. The last sentence of part 1 and part 2 are not in Lean. The Lean form of Corollary 9.85.15 gives M$^h$($F_{ex}$), not that each problem of $F_{ex}$ is solved by a state of some $G_n$.
 
 *Proof.* Assume M($F$). Then each problem of $F$ is solved by a state of $F$, so SD($G/F$) holds for each $G \in \operatorname{Ext}(F)$. Conversely, assume SD($G/F$) for each $G \in \mathcal{G}$. Let a problem of $F$ be given. It is solved by a state of some $G \in \mathcal{G}$, and SD($G/F$) gives a state of $F$ that solves it. Since $F$ has a state, M($F$) holds.
 
 Part 1 is the case $\mathcal{G} = \operatorname{Ext}(F)$, which is allowed by M$^h$($F$). Part 2 is the case $\mathcal{G} = \{G_n : n \ge 2\}$. It is allowed: $F_{ex}$ has a state by (T6), each $G_n$ lies in $\operatorname{Ext}(F_{ex})$ by (T7), and the proof of Corollary 9.86.4, (4 ⇒ 5), gives for each problem of $F_{ex}$ a solving state of $G_n$ for every large $n$, so for some $n \ge 2$. The level $n = 1$ is not needed. It would add nothing, since $G_1 = F$ by (T5) and SD($F/F$) holds trivially. $\square$
 
 By Theorem 9.86.3, part 1, SD($G/F$) holds as soon as each state of $G$ that solves a problem of $F$ is $F$-descendable.
+
+Lean: this is `Singularity.T5DescentStates.stateDescent_of_forall_isDescendable`, with the named hypothesis `Singularity.T5DescentStates.IsHenselizationOfStates` (tamnd/singularity-lean#1169).
 
 Proposition 9.86.6 is the analogue of Proposition 14.17.14 for the Kummer tower. Like that proposition, it is a reformulation. It does not make the problem smaller, because M($F$) gives SD trivially. It says where the difficulty sits. The two situations differ in two ways. First, the extension $F_N/F_n$ of Section 14.17 is a tame Kummer extension of degree a power of a prime $\ell \ne p$. The extension $G_n/F_{ex}$ is separable of degree $Q_n/q_1$, a power of $p$ (Proposition 9.86.9). Second, Section 14.17 has an explicit level $N = n + m$ with $\ell^m$ larger than the degree of the data (Theorem 14.17.10). At $F_{ex}$ the level of Theorem 9.86.15 below also depends only on the degree, but it comes from a compactness bound (Lemma 9.14.9).
 
@@ -451,7 +453,7 @@ A small set of polynomials. Step 2 of the proof of Theorem 9.85.14 depends on a 
 3. It does not prove SD($G_n/F_{ex}$) for any $n \ge 2$.
 4. It does not show that no level $G_n$ has M, and it does not show that an obstruction must live in problems of unbounded degree.
 5. It does not treat the tower $E(s_n)$ on the side of $E$ of Remark 9.84.11, item 7. That tower does not satisfy Setting 9.85.11 (Remark 9.85.10). The tower over $U$ of Section 9.85 is a different tower. For it the weak form M$^h$ holds (Theorem 9.85.14), with a level uniform in the degree (Theorem 9.86.15). Item 7 is still not covered.
-6. It does not formalize any of its statements in Lean.
+6. It formalizes only some of its statements in Lean, and some only in part (see their Lean lines). The Lean forms take any ring $H$ with $S \subseteq H$ and $H \cap F \subseteq S$ in place of $S^h$, or a map $S \mapsto S^h$ with the named hypothesis `Singularity.T5DescentStates.IsHenselizationOfStates`. They do not prove that $(R'_G, D_S)$ is a state. The statements of this section on $F_{ex}$ are not in Lean.
 
 ### The next step
 
@@ -463,7 +465,7 @@ The smallest test of Proposition 9.86.8 at $F_{ex}$ is the isolation of a fine s
 - The referee report on the iso research notes found that Remark 9.86.10 draws the wrong conclusion for isolation and that the worked example, What stays open, item 3, and The next step rested on it. They are corrected, with pointers to Section 9.87 (Corollary 9.87.2, Theorems 9.87.8 and 9.87.9, Remark 9.87.10, Proposition 9.87.11).
 - Left out: the summary, Section 2.3 and the error list of the research notes, and their plan for the handbook, which the referee report replaces (repair R13). The sentence "With this reading the equivalence is correct" is left out, because the equivalence holds only in the descendable reading (repair R2). The sentence that an obstruction of Type II would have to live in problems of unbounded degree is left out, because it is not supported (repair R11). The hedge on the residue field of the test valuations and the misquoted value groups are left out (repair R4). The note's point that Theorem 9.86.15 covers the tower of Remark 9.84.11, item 7, is left out, because that is a different tower (repair R12). The parenthesis on the use of Lemma 9.14.9 is replaced by the direct citation (repair R8).
 - Relativity: the results on $F_{ex}$ are relative to Theorems 9.71.8, 9.71.9 and 9.71.10, Corollary 9.85.15 and Corollary 9.79.15. Proposition 9.86.13 rests on Lemma 9.14.9, which has had no outside reading. Proposition 9.86.7 rests on Section 14.17. Corollary 9.86.19 is relative to Corollary 9.77.3, parts 1 and 2. Theorem 9.86.3 and Proposition 9.86.18 use Lemma 3.45.8, which an outside expert has not read.
-- No statement of this section is in Lean.
+- In Lean (tamnd/singularity-lean#1169): Definition 9.86.1; Lemma 9.86.2, in part; Theorem 9.86.3; Corollary 9.86.4, statements 1 to 3; Proposition 9.86.6, except part 2 and the last sentence of part 1; and the remark after Proposition 9.86.6. The Lean line of each statement gives the details and the named hypotheses. The other statements of this section are not in Lean.
 - No outside expert has read this section.
 
 ### Notes and references

@@ -212,6 +212,8 @@ The field $B$ is finitely generated over $k$, as a subfield of a finitely genera
 
 *Claim: in Setting 9.85.11, $\Gamma_B \ne 0$, and $F$ has a state.* Suppose that $\Gamma_B = 0$. Each $V_j$ is algebraic over $B$, so $\Gamma_{V_j}/\Gamma_B$ is a torsion group, and $\Gamma_{V_j}$ is a torsion subgroup of $\mathbb{R}$. So $\Gamma_{V_j} = 0$, and $\bigcup_jV_j$ is trivially valued. A trivially valued field is closed in $\hat F$: if $\nu(t - a) > 0$ and $\nu(t - a') > 0$ for $a, a'$ in it, then $\nu(a - a') > 0$, so $a = a'$, and a sequence in it that converges is constant from some index on. So $t \in \bigcup_jV_j$, and $t$ is algebraic over $B$. This is false. So $\Gamma_B \ne 0$. Pick $\pi \in B^\times$ with $\nu(\pi) < \nu(t)$. Then $w = t/\pi$ has $\nu(w) > 0$, it is transcendental over $B$, and $B(w) = F$. M($B$) = M($V_0$) gives a state $(R_B, D_B)$ of $B$. Lemma 3.45.17 (with the base $B$, $s = 1$ and $t_1 = w$) gives the state $(R_B[w]_{(\mathfrak m, w)}, D_B)$ of $F$, where $\mathfrak m$ is the maximal ideal of $R_B$. $\square$
 
+Lean: the claim that $F$ has a state is `Singularity.T5DenseTower.exists_isState_of_transcendental` (tamnd/singularity-lean#1176). It proves that $F$ has a state if $t$ is transcendental over $B$ with $F = B(t)$, $B$ has a state, and $B$ has elements $\pi \ne 0$ of arbitrarily small value. It takes the state of $B$ and the elements of small value as hypotheses, and it does not prove $\Gamma_B \ne 0$. In rank one, `Singularity.T5DenseTower.exists_valuation_lt_of_rankOne` gives the elements of small value from one $e \in B^\times$ with $\nu(e) > 0$.
+
 At $F_{ex}$. Take $B = U = k(x, t_2)$, $t = t_1$, and $V_j = U(r_1, \dots, r_j)$. Then $F = U(t_1)$, and $t_1$ is transcendental over $U$, since $\operatorname{trdeg}_kF = m + 2$ and $\operatorname{trdeg}_kU = m + 1$. Each $r_j$ lies in $A(U) \subseteq F^h$ (Step 8 of the proof of Theorem 9.71.8). So $V_j$ is finite over $U$, and it lies in $F^h$. From $K_0 \subseteq V_j \subseteq F^h$ we get $\Gamma \subseteq \Gamma_{V_j} \subseteq \Gamma_{F^h} = \Gamma$, and the residue field of $V_j$ is $k$. So each step $V_{j+1}/V_j$ is finite and immediate: the tower is immediate and of algebraic type. M($V_j$) holds: $\operatorname{trdeg}_kV_j = m + 1$; for $m = 2$ Theorem 3.48.7 applies, and for every $m \ge 2$ Theorem 4.1.1 (a value group of corank one) applies, since $V_j$ has rank one, the residue field $k$ and the value group $\Gamma \cong \mathbb{Z}^m$. The element $b_j = S_{j,0}(r_j)$ lies in $V_j$, because $S_{j,0} \in K_0[X]$. By Theorem 9.71.8, part 6, $\nu(t_1 - b_j) \to \infty$. So $t_1$ lies in the closure of $\bigcup_jV_j$. Finally, for $j \ge 2$, $h(V_j)$ contains $h(K_0(r_j)) = N(U)(r_j)$, which has the degree $Q_j/q_1$ over $N(U)$ (Theorem 9.71.9, part 2). So $[h(V_j) : N(U)] \to \infty$. Note that $r_1 = t_2$, since $R_1 = X$ (Step 10 of the proof of Theorem 9.71.8). So $V_1 = U$ and $G_1 = F$.
 
 **Lemma 9.85.12 (the approximation step).** Let $V \subseteq G$ be valued function fields over $k$, and let $t \in G$ be transcendental over $V$ with $G = V(t)$. Let $\mathcal{P} \subseteq V[X]$ be a finite set of nonzero polynomials. Let $b \in V$ and $\pi \in V^\times$ be such that for every $P \in \mathcal{P}$:
@@ -224,7 +226,7 @@ Put $w = (t - b)/\pi$, and $c_{P,i} = P^{[i]}(b)\pi^i/P(b)$ for $P^{[i]}(b) \ne 
 
 Status: a result of this project from the masc research notes, checked by the referee report on them, which found it correct. It is the one-variable form of Steps 2 to 4 of the proof of Proposition 3.45.10, and it rests on Lemma 3.45.17.
 
-This statement is not in Lean.
+Lean: `Singularity.T5DenseTower.exists_isState_approx` (tamnd/singularity-lean#1176), for fields $V \subseteq G$ over $k$ with $t$ transcendental over $V$ and $G = V(t)$. It takes $b \in V$, $\pi \in V$ with $\pi \ne 0$ and $\nu(t - b) > \nu(\pi)$ (item 3), and a state $(R_V, D_V)$ of $V$. It gives a state $(R', D')$ of $G$ with $R_V \subseteq R'$, in which the elements of $D_V$ are monomials. For each $P \in V[X]$ with $P(b) \ne 0$ and with all $c_{P,i}$ for $i \ge 1$ in $R_V$, the element $u_P = P(t)/P(b)$ is a unit of $R'$. The statement does not give $D' = D_V$ (the proof takes $D' = D_V \cup \{w\}$), and it does not state $u_P \in 1 + wR'$. Items 1 and 2 are `Singularity.T5DenseTower.IsApprox`, and $c_{P,i}$ is `Singularity.T5DenseTower.approxCoeff`.
 
 *Proof.* We have $\nu(w) = \nu(t - b) - \nu(\pi) > 0$ by item 3. The element $w$ is transcendental over $V$, and $V(w) = V(t) = G$. Lemma 3.45.17 (with the base $V$, the field $G$, $s = 1$ and $t_1 = w$) gives the state $(R', D_V)$ of $G$ with $R_V \subseteq R'$ and $w$ in the maximal ideal of $R'$. The defining identity of the Hasse derivatives with $X = b$ and $W = \pi w$ gives
 $$P(t) = P(b + \pi w) = \sum_{i \ge 0}P^{[i]}(b)\pi^iw^i.$$
@@ -238,13 +240,13 @@ The clause "$F$ has a state" matches Definition 3.45.3. Without it a field with 
 
 Status: a definition of this project from the masc research notes, checked by the referee report on them, in the form of its repair R9.
 
-This statement is not in Lean.
+Lean: `Singularity.T5DescentStates.HasPropertyMh` (tamnd/singularity-lean#1169). It is `Singularity.T5DescentStates.HasPropertyMIn` for the set `Singularity.T5DescentStates.henselExt` of the fields $G \subseteq F^h$ that are finite over $F$. The Lean definition does not assume rank one.
 
 **Theorem 9.85.14 (the limit step).** In Setting 9.85.11, M$^h$($F$) holds. More precisely, for every state $(A_0, D_0)$ of $F$ and every finite $\Sigma \subseteq F^\times$ there are an index $J$ and a state $(R', D)$ of $G_J$ such that $A_0 \subseteq R'$, each element of $D_0$ and of $\Sigma$ is a monomial of $(R', D)$, and $\Sigma$ is totally ordered by divisibility in $R'$. The state has the special form $R' = R_V[w]_{(\mathfrak m, w)}$ of Lemma 9.85.12, with $R_V$ a state of $V_J$, $w = (t - b)/\pi$, $b \in V_J$ and $\pi \in B^\times$.
 
 Status: a result of this project from the masc research notes, checked by the referee report on them, which found it correct. We use its repair R9 (the definition of M$^h$ and the claim that $F$ has a state).
 
-This statement is not in Lean.
+Lean: `Singularity.T5DenseTower.hasPropertyMh_of_isDenseTower` proves M$^h$($F$) (tamnd/singularity-lean#1176). It takes $t$ transcendental over $B$ with $F = B(t)$, a state of $B$, elements $\pi \ne 0$ of $B$ of arbitrarily small value, and the named hypothesis `Singularity.T5DenseTower.IsDenseTower` on the fields of `Singularity.T5DescentStates.henselExt`. A level (`Singularity.T5DenseTower.IsLevel`) of a field $G$ is a field $V \subseteq G$ with $B \subseteq V$, $G = V(t)$, $t$ transcendental over $V$ and M($V$). The levels need not form a chain, and they need not be finite over $B$. The form for any family of fields with a dense tower is `Singularity.T5DenseTower.hasPropertyMIn_of_isDenseTower`, with the hypothesis that $F$ has a state. Steps 3 and 4 of the proof are `Singularity.T5DenseTower.exists_isState_of_approx`. The Lean statements do not assume rank one or the residue field $k$. In rank one, `Singularity.T5DenseTower.exists_valuation_lt_of_rankOne` gives the elements of small value from one $e \in B^\times$ with $\nu(e) > 0$. The index $J$ and the special form of the state $R'$ are not in the Lean statements.
 
 *Proof.* By the claim after Setting 9.85.11, $F$ has a state. Fix a state $(A_0, D_0)$ of $F$ and a finite set $\Sigma \subseteq F^\times$.
 
@@ -269,7 +271,7 @@ $$G_j = F(r_1, \dots, r_j) = E(r_1, \dots, r_j) \subseteq F^h.$$
 
 Status: a result of this project from the masc research notes, checked by the referee report on them, which found it correct. It rests on Theorem 9.85.14, Theorem 9.71.8, part 6, Step 8 of the proof of Theorem 9.71.8, and Theorem 3.48.7 or Theorem 4.1.1 (a value group of corank one) (repair R13).
 
-This statement is not in Lean.
+Lean: `Singularity.T5DenseTower.hasPropertyMh_of_isFexTower` (tamnd/singularity-lean#1176), in the form of Remark 9.85.16, with the fields $F(r_n)$ in place of $E(r_1, \dots, r_j)$. It is for data $x, t_1, t_2$ of `Singularity.IsRationalSecondLevel` with $m \ge 1$, and for a valuation of rank one with $k$ in its valuation ring. It takes M($U$) for $U = k(x, t_2)$ (`Singularity.T5DenseTower.fexBase`) as a hypothesis, and the named hypothesis `Singularity.T5DenseTower.IsFexTower` on fields $G_n$ and $L_n$ that stand for $F(r_n)$ and $K_0(r_n)$. The fields of this structure are the facts that the proof uses: $G_n \subseteq F^h$ with $G_n/F$ finite and $t_2 \in L_n$ (Step 8 of the proof of Theorem 9.71.8), M($L_n$) (Theorem 3.48.7 or Theorem 4.1.1), the elements of $L_n$ that converge to $t_1$ (Theorem 9.71.8, part 6), $K_0 \subseteq L_n \subseteq G_n \subseteq L_n(t_1)$, and $t_1$ transcendental over $L_n$. `Singularity.T5DenseTower.IsFexTower.isDenseTower` gives the dense tower of Theorem 9.85.14. The construction of the $r_n$ is not in Lean.
 
 *Proof.* The paragraph "At $F_{ex}$" after Setting 9.85.11 shows that $U$, $t_1$ and the tower $V_j = U(r_1, \dots, r_j)$ satisfy Setting 9.85.11. Theorem 9.85.14 gives M$^h$($F_{ex}$) with the levels $G_j = V_j(t_1) = K_0(t_1, t_2, r_1, \dots, r_j)$. Since $t_2 = r_1$, this is $E(r_1, \dots, r_j)$. $\square$
 
@@ -279,7 +281,7 @@ So the limit step is not the problem. Each finite problem of monomialization of 
 
 Status: a remark of this project from the masc research notes, checked by the referee report on them, which found it correct. It rests on Step 8 of the proof of Theorem 9.71.8, Theorem 3.48.7 or Theorem 4.1.1, and Corollary 9.79.15 (repair R13).
 
-This statement is not in Lean.
+Lean: `Singularity.T5DenseTower.isLevel_of_le` gives a level of a field $G$ from a subfield $L \subseteq G$ of $\Omega$ with $B \subseteq L$, $t$ transcendental over $L$, $G \subseteq L(t)$ and M($L$) (tamnd/singularity-lean#1176). The levels of `Singularity.T5DenseTower.IsDenseTower` need not form a chain. M$^h$($F_{ex}$) from the levels $F(r_n)$ is `Singularity.T5DenseTower.hasPropertyMh_of_isFexTower` (see the Lean line of Corollary 9.85.15). Its statement gives a finite extension of $F_{ex}$ in $F_{ex}^h$ for each problem, not a field $F(r_n)$. The link to Corollary 9.79.15 and Remark 9.79.28 is not in Lean.
 
 ### Part D. The uniform condition
 
@@ -371,7 +373,7 @@ The tower route reduces M($F_{ex}$) to a descent from the directed family $G_1 \
 
 Status: a result of this project from the masc research notes, checked by the referee report on them, which found it correct. It rests on Lemma 3.45.7, parts 1, 2, 4 and 5.
 
-This statement is not in Lean.
+Lean: `Singularity.T5DescentStates.solves_of_etale`, with `Singularity.T5DescentStates.isMonomial_of_isMonomial_etaleRing` for the monomials (tamnd/singularity-lean#1169). In place of $S^h$ it takes any $k$-subalgebra $H$ of $\Omega$ with $S \subseteq H$ and $H \cap F \subseteq S$, and $R'_G$ is the ring $H \cap G$ (`Singularity.T5DescentStates.etaleRing`), for any field $G$ between $F$ and $\Omega$. It does not use the hypothesis that $G$ lies in the fraction field of $S^h$, and it does not prove that $(R'_G, D)$ is a state.
 
 *Proof.* The ring $S$ is a regular local ring, so it is normal, and the integral closure of $S$ in $F$ is $S$. Lemma 3.45.7, part 4, for the extension $F$ of $F$ itself, gives $S^h \cap F = S$. By Lemma 3.45.7, part 2, $R'_G \subseteq S^h$. So $R'_G \cap F \subseteq S$.
 
@@ -381,7 +383,7 @@ Let $s \in F$ be a monomial of $(R'_G, D)$. Then $s = v\,z^a$, where $z$ is the 
 
 Status: a result of this project from the masc research notes, checked by the referee report on them, which found it correct. We use its repairs R9 (the hypothesis that $F$ has a state) and R11 (the special states below are only sufficient).
 
-This statement is not in Lean.
+Lean: `Singularity.T5DescentStates.hasPropertyM_iff_etale` (tamnd/singularity-lean#1169), with the hypothesis that $F$ has a state and the named hypothesis `Singularity.T5DescentStates.IsHenselizationOfStates` on a map `hens` that stands for $S \mapsto S^h$. The fields of this structure are $S \subseteq S^h$ and $S^h \cap F \subseteq S$ for a state $S$ (Lemma 3.45.7, part 4), that an element of $S^h$ of value $0$ is a unit of $S^h$, and the finite sets of Steps 1 and 3 of the proof of Lemma 3.45.8. The ring $R'_G$ is $S^h \cap G$, and the condition that $G$ lies in the fraction field of $S^h$ is not in the statement. The Lean statement does not assume rank one. The henselization of a state is not in Lean.
 
 *Proof.* Assume M($F$). Let $(A_0, D_0)$ and $\Sigma$ be given. M($F$) gives a later state $(S, D)$ of $F$ in which the elements of $D_0$ and $\Sigma$ are monomials and $\Sigma$ is totally ordered by divisibility. Take $G = F$. Then $R'_F = S^h \cap F = S$, as in the proof of Lemma 9.85.23, and the hypotheses of that lemma hold. Conversely, assume the étale form. Then $F$ has a state by hypothesis, and Lemma 9.85.23 gives, for each $(A_0, D_0)$ and $\Sigma$, the later state $(S, D)$ of $F$ that M($F$) asks for. $\square$
 
@@ -395,7 +397,7 @@ The descent can be asked as a question about general fields.
 
 Status: a question of this project from the masc research notes, checked by the referee report on them, in the form of its repair R9. It is open.
 
-This statement is not in Lean.
+Lean: the question is the named proposition `Singularity.T5DescentStates.DescentFromHenselization` (tamnd/singularity-lean#1169), for $k$ algebraically closed of characteristic $p$, a function field $F$ over $k$, and a valuation of rank one with the residue field $k$. It is open, and no Lean theorem uses it as a hypothesis. `Singularity.T5DescentStates.QuestionAt` is the question at one field $F$.
 
 **Remark 9.85.26 (the place of Question 9.85.25).**
 
@@ -404,7 +406,7 @@ This statement is not in Lean.
 
 Status: a remark of this project from the masc research notes, checked by the referee report on them, which found it correct. We use its repair R9 (item 1 is for fields with a state).
 
-This statement is not in Lean.
+Lean: item 1 is `Singularity.T5DescentStates.hasPropertyMh_of_hasPropertyM`, through `Singularity.T5DescentStates.hasPropertyMIn_singleton_of_hasPropertyM`, and its consequence for Question 3.59.15 is `Singularity.T5DescentStates.hasPropertyM_of_questionAt` (tamnd/singularity-lean#1169). Item 2 is `Singularity.T5DescentStates.questionAt_iff_hasPropertyM`, with M$^h$($F$) as a hypothesis. At $F_{ex}$ it is `Singularity.T5DenseTower.questionAt_iff_hasPropertyM_of_isFexTower` (tamnd/singularity-lean#1176), under the hypotheses of the Lean form of Corollary 9.85.15, and `Singularity.T5DenseTower.questionAt_iff_hasPropertyM_of_isDenseTower` is its form under the hypotheses of the Lean form of Theorem 9.85.14. The last two sentences of item 2 are not in Lean.
 
 **Remark 9.85.27 (counterexamples).** A counterexample to the ascent in the form of Setting 9.85.11, among the valued function fields over the algebraically closed field $k$, would be a field $F$ without M, since M($V_j$) holds for each $j$. M is a strong form of local monomialization, and it is expected to hold for all such fields; Theorem 3.48.7 and Theorem 4.1.1 (a value group of corank one) prove it in the known cases. So a counterexample of this kind would refute an expected theorem, and we did not look for one. This paragraph is a heuristic. What is proved is narrower: at $F_{ex}$ the two uniform conditions of Part D fail (Theorem 9.85.21), so a proof of M($F_{ex}$) from the states of Theorem 9.85.14 must descend them to $F_{ex}$ without a uniform level.
 
@@ -435,7 +437,7 @@ This statement is not in Lean.
 2. It does not show that M($F_{ex}$) fails because there is no flag. A flag is one route to M, and its absence at $m = 2$ closes only that route.
 3. It does not prove M($G_J$) for any level $G_J$ of the tower over $U$.
 4. It does not answer Question 3.59.15 or Question 9.85.25.
-5. It does not formalize any of its statements in Lean.
+5. It formalizes only some of its statements in Lean, and some only in part (see their Lean lines). The Lean forms take the henselization of the states of $F$ (`Singularity.T5DescentStates.IsHenselizationOfStates`), the tower $F(r_n)$ at $F_{ex}$ (`Singularity.T5DenseTower.IsFexTower`) and M($U$) as named hypotheses.
 
 ### The next step
 
@@ -447,7 +449,7 @@ At $m = 2$ the question is M($F_{ex}$) itself, and the most precise form of it t
 - Lemma 9.85.2, Theorems 9.85.3, 9.85.4, 9.85.14 and 9.85.21, Corollaries 9.85.5, 9.85.6, 9.85.7, 9.85.15, 9.85.20 and 9.85.24, Propositions 9.85.9, 9.85.18 and 9.85.19, Lemmas 9.85.12 and 9.85.23, Definitions 9.85.13 and 9.85.17, Question 9.85.25, and Remarks 9.85.8, 9.85.10, 9.85.16, 9.85.22, 9.85.26 and 9.85.27 are results of this project from the masc research notes, checked by the referee report on them, which found them correct after its repairs. We apply the repairs R1 (Theorem 9.85.3), R2 (every use of Theorem 4.2.11), R3 (Corollary 9.85.6), R4 (Corollary 9.85.7), R5, R6 and R16 (Remark 9.85.8), R7 (Proposition 9.85.9), R8 (Remark 9.85.10), R9 (Definition 9.85.13, the claim after Setting 9.85.11, Corollary 9.85.24, Question 9.85.25 and Remark 9.85.26), R10 (the start of Part E and Remark 9.85.27), R11 (the paragraph after Corollary 9.85.24), R12 (the second proof of Theorem 9.85.21), R13 (Corollary 9.85.15, Remarks 9.85.16 and 9.85.22, and the label "a value group of corank one" of Theorem 4.1.1), R14 and R15 (the pointers of What stays open and the plan of this section).
 - Left out: the summary and the error list of the research notes, and their plan for the handbook, which the referee report replaces (repair R15). The claims "every uniform version of the ascent fails" and "no level works for all $\Sigma$" are left out, because the first overstates Theorem 9.85.21 and the second would refute M($F_{ex}$) (repair R10). The claim that the étale choice of the special states is equivalent to M($F_{ex}$) is left out; only "sufficient" is proved (repair R11).
 - Relativity: the results on $F_{ex}$ are relative to Theorems 9.71.8 and 9.71.9. Theorem 9.85.4 and Corollaries 9.85.5 to 9.85.7 also use Proposition 9.84.4 and Theorem 9.84.1, part 1. Corollary 9.85.15 uses Theorem 3.48.7 or Theorem 4.1.1. The second proof of Theorem 9.85.21 rests on [Kuh10] and Section 9.10, through Corollary 9.65.7; the first proof does not.
-- No statement of this section is in Lean.
+- In Lean (tamnd/singularity-lean#1169 and #1176): the claim after Setting 9.85.11 that $F$ has a state; Lemma 9.85.12, in part; Definition 9.85.13; Theorem 9.85.14, in part; Corollary 9.85.15, in the form of Remark 9.85.16; Remark 9.85.16, in part; Lemma 9.85.23, with any ring $H$ in place of $S^h$; Corollary 9.85.24; and Remark 9.85.26, in part. Question 9.85.25 is a named proposition in Lean, not proved. The Lean line of each statement gives the details and the named hypotheses. The other statements of this section are not in Lean.
 - No outside expert has read this section.
 
 ### Notes and references
