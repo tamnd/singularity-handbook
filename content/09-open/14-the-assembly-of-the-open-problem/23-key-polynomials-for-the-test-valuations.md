@@ -65,7 +65,7 @@ The coefficients add up to $\ell^n$, and $\sum_{m=1}^n(\ell^m - \ell^{m-1})\ell^
 
 (5) Let $\bar K$ be the algebraic closure of $K$ in $\Omega$, and put $\mu(g) = \bar\nu(g(y))$ for $g \in \bar K[X]$. Since $y$ is transcendental over $K$ by part 3, it is transcendental over $\bar K$, so $\mu$ is a valuation that extends $\mu'$ on $K[X]$. By the computation of part 2, the largest value $\mu(X - a)$ over the roots $a$ of $Q_n$ is $\delta(Q_n) = \gamma_{n+1}$, attained at $a = s_n$. Let $b \in \bar K$ with $\bar\nu(b - s_n) \ge \gamma_{n+1}$. Then $\bar\nu(y - b) \ge \gamma_{n+1} > \gamma_n$, and Proposition 14.14.11 with $m = n$ gives $[K(b) : K] \ge \ell^n = [K(s_n) : K]$. So $(s_n, \delta(Q_n))$ is a minimal pair for $\mu'$ in the sense of [Nov19, Section 1], and $Q_n$ is a key polynomial by [Nov19, Theorem 1.1]. For the last claim, let $f = \sum_{i < \ell}p_iQ_n^i$ be the $Q_n$-expansion, with $\deg p_i < \ell^n$. The expansion of part 3 of $f$ is the union of the expansions of the terms $p_iQ_n^i$, so $\mu'(f)$ is the least value of a term, and this is $\min_i\mu'(p_iQ_n^i) = \mu'_{Q_n}(f)$. $\square$
 
-For $\ell = 2$ and $n = 2$ the roots are $\pm t^2 \pm t^3$ with the signs of $\zeta \in \{\pm 1\}$ and $-t^2 \pm it^3$ for $\zeta = \pm i$. A short computation gives $Q_2 = X^4 - 2uX^2 - 4u^2X + u^2 - u^3$, and $\beta_2 = 21/8$.
+For $\ell = 2$ and $n = 2$ the roots are $t^2 \pm t^3$ for $\zeta = \pm 1$ and $-t^2 \mp it^3$ for $\zeta = \pm i$. A short computation gives $Q_2 = X^4 - 2uX^2 - 4u^2X + u^2 - u^3$, and $\beta_2 = 21/8$.
 
 ### Hahn fields and power series
 

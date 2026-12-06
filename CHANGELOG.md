@@ -21,6 +21,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ### Fixed
 
+- Volume 9, Sections 14.23 and 14.24: the roots of $Q_2$ for $\ell = 2$ after Proposition 14.23.1 are $t^2 \pm t^3$ and $-t^2 \mp it^3$. The text gave a wrong sign for $t^2$. Remark 14.24.2 now says that the identity of Lemma 14.24.1 holds for $\ell = p$ and that only the unit claim on $E_n(0,0)$ fails. The Lean work found both points.
 - Volume 9, Section 9.87: Remark 9.87.24, items 1 and 2, expected the bound on the Taylor coefficients only up to small terms and said that their values depend on the output of M($V_n$). The bound is exact for the representatives of degree less than $N_n$, and the values do not obstruct (H1b) (Proposition 9.90.5). The items are corrected. What stays open, items 1 to 4, the paragraph after Corollary 9.87.23 and The next step now point to Section 9.90, and the Status list records the change.
 
 ## [0.14.26] - 2026-12-06
