@@ -189,13 +189,13 @@ This statement is not in Lean.
 
 1. Each field of the class (O) has $\lambda_1 < \infty$ (Theorem 9.10.16, part 3). So Theorem 9.24.5 holds on (O), in particular on (O2), (O1-K) and (O1-W).
 2. The grading of Definition 9.24.1 is a statement about $x$ and $N_1$ alone. FIN at $E$ is a statement about $A(E)$, which depends on $t_2$. So no statement about $N_1$ alone decides FIN at $E$.
-3. On each field of (O1-K) the grading holds, and FIN fails at $U$ (Corollary 9.16.4, part 1). Relative to [KT18, Lemma 2.4]: on each field of (O) on which $\partial_2$ is not continuous the grading holds, and FIN fails at $E$ (Corollary 9.15.18, part 2). We know no field of (O1-K) (Question 9.11.19) and no field of (O) with a discontinuous derivation (Question 9.12.10). So these are conditional counterexamples to "the grading implies FIN".
+3. On each field of (O1-K) the grading holds, and FIN fails at $U$ (Corollary 9.16.4, part 1). Let $\delta(F) = m + 2 - \log_p[\hat F : \hat F^p]$ be the deficit of Definition 9.78.1. At $\delta(F) = 1$: on each field of (O) on which $\partial_2$ is not continuous the grading holds, and FIN fails at $E$ (Corollary 9.15.18, part 2). We know no field of (O1-K) (Question 9.11.19) and no field of (O) with a discontinuous derivation (Question 9.12.10). So these are conditional counterexamples to "the grading implies FIN".
 
-Status: a result of this project. Part 3, second statement, is relative to [KT18, Lemma 2.4] through Corollaries 9.15.18 and 9.16.4, part 2.
+Status: a result of this project. Part 3, second statement, needs no outside input. At $\delta(F) = 1$, Corollary 9.15.18, part 2, holds by Corollary 9.103.11 and Corollary 9.101.7, part 1, after the swap of $t_1$ and $t_2$. At $\delta = 2$ the second statement is open, because Section 9.104 refutes the direction of [KT18, Lemma 2.4(b)] that the old proof used.
 
 This statement is not in Lean.
 
-*Proof.* Part 1 is Theorem 9.10.16, part 3, with Theorem 9.24.5. Part 2 is a reading of Definition 9.24.1. Part 3 is part 1 with the cited corollaries. $\square$
+*Proof.* Part 1 is Theorem 9.10.16, part 3, with Theorem 9.24.5. Part 2 is a reading of Definition 9.24.1. Part 3 is part 1 with the cited corollaries, which hold at $\delta(F) = 1$ as the status line says. $\square$
 
 The grading at the second level is the one that sees the open class.
 
@@ -212,9 +212,9 @@ By Lemma 9.6.6, part 3, $(x, t_1, t_2)$ is a $p$-basis of $N_2$, so each element
 1. $F$ has the grading at the second level if and only if $\partial_1$ and $\partial_2$ are both continuous, and so (Lemma 9.11.11, part 2) if and only if $[\hat F : \hat F^p] = p^{m+2}$.
 2. If $\partial_1$ and $\partial_2$ are bounded with the constants $\delta_1$ and $\delta_2$ (Lemma 9.11.2, part 1), then $C = (p - 1)(\delta_1 - \nu(t_1)) + (p - 1)(\delta_2 - \nu(t_2))$ is admissible.
 3. The grading at the second level holds on (O2), with $\delta_1 = \operatorname{dist}(t_1, K_0(t_2)^{ac})$ and $\delta_2 = \operatorname{dist}(t_2, K_0(t_1)^{ac})$. It fails on each field of (O1-K) and of (O1-W, disc).
-4. Relative to [KT18, Lemma 2.4]: let $F$ lie in (O), and let FIN hold at $U$ and at $E$. Then $F$ has the grading at the second level.
+4. Let $F$ lie in (O) with $\delta(F) \le 1$, and let FIN hold at $U$ and at $E$. Then $F$ has the grading at the second level. At $\delta(F) = 2$ this is open (Section 9.104).
 
-Status: a result of this project. Part 4 is relative to [KT18, Lemma 2.4] through Corollary 9.15.18, part 3, and Corollary 9.16.4, part 2. The proof in this section has not had an outside reading.
+Status: a result of this project. Part 4 needs no outside input. It uses Corollary 9.15.18, parts 1 and 2, at $\delta(F) = 1$, where they hold by Corollary 9.103.11 and Corollary 9.101.7, part 1. The old form of part 4 had no hypothesis on $\delta(F)$, and it was relative to [KT18, Lemma 2.4] through Corollary 9.15.18, part 3. At $\delta = 2$ it is open, because Section 9.104 refutes the direction of [KT18, Lemma 2.4(b)] that the old proof used. The proof in this section has not had an outside reading.
 
 This statement is not in Lean.
 
@@ -224,7 +224,7 @@ The "only if" direction of part 1. Let the grading hold with $C$. Extend $\parti
 
 (3) On (O2), Corollary 9.12.3, part 1, gives the bounds, and part 2 applies. On (O1-K), $t_1$ is Krasner approximable over $L_{t_2}$, so $\partial_1$ is not continuous (Proposition 9.11.14, part 1). On (O1-W, disc), $\partial_1$ is not continuous by definition. In both cases part 1 shows that the grading fails.
 
-(4) Corollary 9.15.18, part 3, gives that $\partial_1$ and $\partial_2$ are continuous, relative to [KT18, Lemma 2.4] (Corollary 9.16.4, part 2). Apply part 1. $\square$
+(4) If $\delta(F) = 0$, then $[\hat F : \hat F^p] = p^{m+2}$, and part 1 applies. Let $\delta(F) = 1$. Then $\partial_1$ or $\partial_2$ is not continuous (Lemma 9.11.11, part 2). At $\delta(F) = 1$, Corollary 9.15.18, parts 1 and 2, hold with no outside input (Corollary 9.103.11 and Corollary 9.101.7, part 1). So FIN fails at $U$ or at $E$. This is against the hypothesis. $\square$
 
 The converse of part 4 is open: we do not know whether the grading at the second level, that is $[\hat F : \hat F^p] = p^{m+2}$, implies FIN at $U$ or at $E$. On (O2) the grading holds, and FIN on (O2) is open. Theorem 9.24.5 is the part of the grading at the second level that involves only $t_1$. It holds whenever $\lambda_1 < \infty$, because $d/dt_1$ over $K_0$ is bounded by $\lambda_1$. At the second level the corresponding bound is over $K_0(t_2)$, and it can fail (Section 9.12). By Theorem 9.93.7 the grading at the second level holds if and only if $\tau(F) = 2$, that is, if and only if the $p$-degree is full.
 
@@ -618,7 +618,7 @@ Last, (TERM) on cell 4. Section 9.79 found a field of cell 4, the field $F_{ex}$
 
 - Lemmas 9.24.3, 9.24.14 and 9.24.15, Corollary 9.24.4 and Proposition 9.24.30 are elementary.
 - Theorem 9.24.5 is Proposition 9.6.13 for $q = p$, transported by the Frobenius, and Proposition 9.24.9 is Proposition 9.6.13 in general. Proposition 9.24.7 and Corollary 9.24.8 are results of this project. Proposition 9.6.13 and Lemma 3.57.3 have had no outside reading.
-- Proposition 9.24.11, part 3, second statement, and Proposition 9.24.13, part 4, are relative to [KT18, Lemma 2.4].
+- Proposition 9.24.11, part 3, second statement, and Proposition 9.24.13, part 4, need no outside input at $\delta = 1$ (Corollaries 9.103.11 and 9.101.7, part 1). At $\delta = 2$ they are open, because Section 9.104 refutes the direction of [KT18, Lemma 2.4(b)] that their old proofs used.
 - Corollary 9.24.22, part 4, Proposition 9.24.24, parts 1, 2, 4 and the facts on $F_N$ and $F^{(j)}$ in part 5, Proposition 9.24.26, parts 2 and 3, Corollary 9.24.27, Proposition 9.24.28 (c), and Proposition 9.24.34, parts 1(b) and 1(d), are relative to Theorem 4.1.2. The chain of Proposition 9.19.11 in Proposition 9.24.24 no longer needs [Ax70].
 - All other results are results of this project, with full proofs here. Their proofs have not had an outside reading.
 - Remark 9.24.25 is a statement about what we checked, not a theorem. Question 9.24.36 is open.
@@ -633,5 +633,5 @@ The grading of Theorem 9.24.5 is the kind of control of values that the proof of
 
 - [Ax70] J. Ax, Zeros of polynomials over local fields: the Galois action, J. Algebra 15 (1970), 417-428. Not used. Earlier versions used the Theorem on p. 417 through Proposition 9.19.11, in Proposition 9.24.24. That proposition now has a proof without it.
 - [BGR] S. Bosch, U. Güntzer and R. Remmert, Non-Archimedean Analysis, Springer, 1984. Used: through Lemma 9.8.2, part 1, the completion of an algebraically closed field is algebraically closed, in Lemma 9.24.16, Proposition 9.24.20 and Proposition 9.24.28.
-- [KT18] K. S. Kedlaya and M. Temkin, Endomorphisms of power series fields and residue fields of Fargues-Fontaine curves, Proc. Amer. Math. Soc. 146 (2018), 489-495, arXiv 1506.00742. Used: Lemma 2.4, through Corollaries 9.15.18 and 9.16.4, in Propositions 9.24.11 and 9.24.13.
+- [KT18] K. S. Kedlaya and M. Temkin, Endomorphisms of power series fields and residue fields of Fargues-Fontaine curves, Proc. Amer. Math. Soc. 146 (2018), 489-495, arXiv 1506.00742. Not used. Earlier versions used Lemma 2.4, through Corollaries 9.15.18 and 9.16.4, in Propositions 9.24.11 and 9.24.13. These statements now hold at $\delta = 1$ through Section 9.103, and they are open at $\delta = 2$. Section 9.104 shows that the forward direction of Lemma 2.4(b) fails in characteristic $p$ (the reverse direction is elementary and stays true).
 - [Kuh-book] F.-V. Kuhlmann, Valuation Theory, book in preparation. Used: on a finite dimensional vector space over a complete field of rank one all norms are equivalent, so the space is complete, in Corollary 9.24.8.

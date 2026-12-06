@@ -8,7 +8,7 @@ reviewed_by: []
 ---
 ## Density without outside input at the bases with deficit one
 
-Section 9.102 reduced (SEP-NG)$_{\tau=1}$ to one density statement. Let $(x, t_1, t_2)$ be data of T5-R such that $\partial_1$ is not continuous. Then the field $A(U)$ of the elements of $F^h$ that are algebraic over $U = K_0(t_2)$ should be dense in $\hat F$. This is Proposition 9.55.7, part 2, and Corollary 9.102.26 shows that it is the same statement as the local statement (LOC*). Up to now its only proof was relative to [KT18, Lemma 2.4]. This section proves it with no outside input when the deficit $\delta(F)$ of Definition 9.78.1 is $1$. When $\partial_1$ is not continuous, the deficit is $1$ or $2$. At deficit two we reduce the statement to the exclusion of one explicit tower of purely inseparable steps.
+Section 9.102 reduced (SEP-NG)$_{\tau=1}$ to one density statement. Let $(x, t_1, t_2)$ be data of T5-R such that $\partial_1$ is not continuous. Then the field $A(U)$ of the elements of $F^h$ that are algebraic over $U = K_0(t_2)$ should be dense in $\hat F$. This is Proposition 9.55.7, part 2, and Corollary 9.102.26 shows that it is the same statement as the local statement (LOC*). Its earlier proof used [KT18, Lemma 2.4]. This section proves it with no outside input when the deficit $\delta(F)$ of Definition 9.78.1 is $1$. When $\partial_1$ is not continuous, the deficit is $1$ or $2$. At deficit two we show that the statement fails only through one explicit tower of purely inseparable steps. Section 9.104 shows that this tower occurs, so the statement is false at deficit two.
 
 The idea is short. Let $L'$ be the closure of $A(U)$. It is complete, and it is separably closed in $\hat F$ (Lemma 9.102.20). Suppose that $L' \ne \hat F$. Then $t_1 \notin L'$, but $t_1$ is a limit of elements that are algebraic over $L'$. A Galois argument shows that $t_1$ is then a limit of elements that are purely inseparable over $L'$. So $t_1$ lies in the closed perfect hull $P(L')$ of Definition 9.80.1. At deficit one, the $p$-basis $(x, t_2)$ of $L'$ stays $p$-independent in $\hat F$. A bound on the coordinates over $\hat F^p$ then shows that $L'$ is closed under purely inseparable limits inside $\hat F$. So $t_1 \in L'$, and this is a contradiction.
 
@@ -18,7 +18,7 @@ We prove these things.
 - Purely inseparable limits (Propositions 9.103.6 and 9.103.7). Let $E \subseteq N$ be complete fields of finite $p$-degree with $E \cap N^p = E^p$. Then $N \cap P(E) = E$. This holds if a finite $p$-basis of $E$ stays $p$-independent in $N$.
 - Density at deficit one (Theorem 9.103.10 and Corollary 9.103.11). If $F \subseteq \operatorname{cl}(t_2)$ and $(x, t_2)$ stays $p$-independent in $\hat F$, then $A(U)$ and $S_L$ are dense in $\hat F$. So Proposition 9.55.7, part 2, holds with no outside input when $\delta(F) = 1$. For data with $F \subseteq \operatorname{cl}(t_2)$, the only obstruction to the density of $A(U)$ is $t_1 \in P(L') \setminus L'$ (Corollary 9.103.13).
 - Consequences (Part E). (SEP-NG) holds at each NG base with $\tau = 1$ and $\delta = 1$, so Question 9.99.18 has a positive answer at these bases (Corollary 9.103.14). (HR-R) holds at each datum of T5-R with $\tau = 1$ and $\delta = 1$ (Theorem 9.103.15). Corollary 9.101.7, part 2, holds with no outside input at $\delta = 1$, Proposition 9.101.21 holds with no outside input, and Theorem 9.103.10 replaces the external theorem of Remark 9.101.6 (Corollary 9.103.16). Proposition 9.80.6, part 3, holds with no outside input at $\delta = 1$ (Corollary 9.103.17).
-- Deficit two (Part F). If $\partial_1$ is not continuous, $\delta(F) = 2$ and $A(U)$ is not dense, then $\hat F$ is the closure of an infinite tower of purely inseparable steps of degree $p$ over $L'$ (Theorem 9.103.19). This must happen in both orders of the coordinates (Corollary 9.103.20). We state its exclusion as Question 9.103.22.
+- Deficit two (Part F). If $\partial_1$ is not continuous, $\delta(F) = 2$ and $A(U)$ is not dense, then $\hat F$ is the closure of an infinite tower of purely inseparable steps of degree $p$ over $L'$ (Theorem 9.103.19). If the density fails in both orders, the tower occurs in both orders (Corollary 9.103.20). Question 9.103.22 asks whether the tower occurs. Section 9.104 answers it: the swapped data of the field $F_\pi$ give the tower.
 
 None of these results uses [KT18], FIN, [Du22], or the transcendence of $t_1$ over $L$.
 
@@ -162,7 +162,7 @@ We do not claim that the hypotheses of completeness or of finite $p$-degree can 
 
 1. Let $s$ be transcendental over $k$, let $E = k((s))$ with the $s$-adic valuation inside a suitable $\mathbb{M}$, and let $t = \sum_{i \ge 1}s^{i + 1/p^i}$. Then $E$ is complete with the $p$-basis $\{s\}$, and $t \in P(E) \setminus E$. Let $N$ be the closure of $E(t)$. By Proposition 9.103.7, either $N$ has infinite $p$-degree, or $s \in N^p$.
 2. Keep Setting 9.80.11, and write $L_{t_1}$ for the closure of $K_0(t_1)$ (Section 9.80 calls it $L'$). Then $t_1 \in \hat F_\pi^p(x)$. This is Theorem 9.80.13, part 3, without the hypothesis that $t_1$ and $t_2$ are algebraically independent over $K_0$.
-3. In Setting 9.80.11 the following are equivalent: $t_1 \notin L_{t_1}^p(x)$; $t_2 \notin L_{t_1}$; $t_2$ is transcendental over $L_{t_1}$. This does not decide which case holds. So the sentence after Proposition 9.80.14 that the transcendence of $t_2$ is open stays accurate.
+3. In Setting 9.80.11 the following are equivalent: $t_1 \notin L_{t_1}^p(x)$; $t_2 \notin L_{t_1}$; $t_2$ is transcendental over $L_{t_1}$. This does not decide which case holds. So the sentence after Proposition 9.80.14 that the transcendence of $t_2$ is open was accurate when written. For $q_n = p$, Section 9.104 shows that $t_2$ is transcendental over $L_{t_1}$.
 
 Status: a remark of this project from the density note, checked by this project's referee report on the density note. Parts 2 and 3 are in the form of its repair R2, which we apply: the transcendence of $t_2$ over $L_{t_1}$ comes from Proposition 9.80.14, part 2, and the $p$-basis of $L_{t_1}$ from Proposition 9.80.14, part 3. It needs no outside input.
 
@@ -202,7 +202,7 @@ The hypothesis that $\partial_1$ is not continuous is not used. It follows: unde
 
 **Corollary 9.103.11 (Proposition 9.55.7, part 2, at deficit one).** Assume the data of T5-R, let $\partial_1$ be not continuous, and let $\delta(F) = 1$. Then $A(U)$ and $S_L$ are dense in $\hat F$.
 
-Status: a result of this project from the density note, checked by this project's referee report on the density note. It uses Theorem 9.103.10, Theorem 9.12.2, part 3, and Lemma 9.101.4, with the status given there. It needs no outside input. So Proposition 9.55.7, part 2, needs no outside input when $\delta(F) = 1$, and it stays relative to [KT18, Lemma 2.4] when $\delta(F) = 2$.
+Status: a result of this project from the density note, checked by this project's referee report on the density note. It uses Theorem 9.103.10, Theorem 9.12.2, part 3, and Lemma 9.101.4, with the status given there. It needs no outside input. So Proposition 9.55.7, part 2, needs no outside input when $\delta(F) = 1$. When $\delta(F) = 2$ it is false (Section 9.104).
 
 This statement is not in Lean.
 
@@ -228,7 +228,7 @@ So the obstruction of Proposition 9.80.6, part 1, with $L'$ in place of $L$, is 
 
 ### Part E. Consequences at deficit one
 
-The density of Corollary 9.103.11 was the input that Section 9.102 took from [KT18, Lemma 2.4], through Proposition 9.55.7, part 2. We now remove this input at $\delta = 1$. The deficit does not depend on the order of the coordinates, since it depends only on $\hat F$ and $m$ (Proposition 9.101.9, part 3).
+The density of Corollary 9.103.11 was the input that Section 9.102 first took from [KT18, Lemma 2.4], through Proposition 9.55.7, part 2. We now remove this input at $\delta = 1$. At $\delta = 2$ the input is false (Section 9.104). The deficit does not depend on the order of the coordinates, since it depends only on $\hat F$ and $m$ (Proposition 9.101.9, part 3).
 
 **Corollary 9.103.14 ((SEP-NG) at the NG bases with $\tau = 1$ and $\delta = 1$).** Let $F' = k(x, s_1, s_2)$ be an NG base with $\tau(F') = 1$ and $\delta(F') = 1$, and put $N' = h(F')$.
 
@@ -292,7 +292,7 @@ This statement is not in Lean.
 1. Assume the data of T5-R, and let $t_1 \in P(L)$ be transcendental over $L$. Then $t_2 \in \hat F^p(x)$. If also $\partial_1$ is not continuous, then $\delta(F) = 2$. So under the hypotheses of Proposition 9.80.6, $\delta(F) = 1$ implies that $\partial_1$ is continuous. That is, Proposition 9.80.6, part 3, holds with no outside input when $\delta(F) = 1$.
 2. Assume the data of T5-R, let $F \subseteq \operatorname{cl}(t_2)$, and let $\partial_1$ be continuous. This holds on (O1-W, cont). Then $t_2 \in \hat F^p(x)$, $(x, t_1)$ is a $p$-basis of $\hat F$, $[\hat F : \hat F^p] = p^{m+1}$, and $\partial_2$ is not continuous.
 
-Status: a result of this project from the density note, checked by this project's referee report on the density note. Part 1 uses Proposition 9.103.7, Lemma 9.101.3, Lemma 9.103.9, Lemma 9.11.11, part 1, and Proposition 9.101.9, part 2. Part 2 uses Theorem 9.103.10, Proposition 9.55.7, part 1, Lemma 9.11.11, part 1, and Lemma 9.103.9. It needs no outside input. At $\delta = 2$, Proposition 9.80.6, part 3, stays relative to [KT18, Lemma 2.4].
+Status: a result of this project from the density note, checked by this project's referee report on the density note. Part 1 uses Proposition 9.103.7, Lemma 9.101.3, Lemma 9.103.9, Lemma 9.11.11, part 1, and Proposition 9.101.9, part 2. Part 2 uses Theorem 9.103.10, Proposition 9.55.7, part 1, Lemma 9.11.11, part 1, and Lemma 9.103.9. It needs no outside input. At $\delta = 2$, the earlier proof of Proposition 9.80.6, part 3, used the direction of [KT18, Lemma 2.4](b) that Section 9.104 refutes, and Section 9.104 shows that it is false there.
 
 This statement is not in Lean.
 
@@ -333,7 +333,7 @@ This statement is not in Lean.
 3. For every $j \ge 0$: $F_j \cap N^p \ne F_j^p$, $F_j = F_{j+1}^p(x)$, and $[F_{j+1} : F_j] = p$. So $F_\infty = \bigcup_jF_j$ is an infinite purely inseparable extension of $L'$.
 4. $\hat F$ is the closure of $F_\infty$. In particular $\hat F \subseteq P(L')$, and $x$ is a $p$-basis of the closure of $F_\infty$.
 
-Status: a result of this project from the density note, checked by this project's referee report on the density note. It uses Propositions 9.103.6 and 9.103.7, Corollary 9.103.13, Lemma 9.103.18, and Steps 1 and 3 of the proof of Theorem 9.102.25, with the status given there. It needs no outside input. It describes the only possible counterexample to Proposition 9.55.7, part 2. It does not claim that such a counterexample exists.
+Status: a result of this project from the density note, checked by this project's referee report on the density note. It uses Propositions 9.103.6 and 9.103.7, Corollary 9.103.13, Lemma 9.103.18, and Steps 1 and 3 of the proof of Theorem 9.102.25, with the status given there. It needs no outside input. It describes the only possible counterexample to Proposition 9.55.7, part 2. It does not claim that such a counterexample exists. Section 9.104 gives one: the field $F_\pi$ with $q_n = p$, in the order $(t_2, t_1)$.
 
 This statement is not in Lean.
 
@@ -370,24 +370,24 @@ This statement is not in Lean.
 1. The deficit depends only on the base. Let $F''$ be data of Target T5 with $h(F'') = h(F')$. Then $\hat F'' = \hat F'$, so $\delta(F'') = \delta(F')$ (Proposition 9.101.9, part 3). So no change of presentation moves a base with $\delta = 2$ to $\delta = 1$. At $\delta = 1$ a change of presentation is not needed (Corollary 9.103.14). At $\delta = 2$ it can help only if it reaches the Krasner class, or a presentation in which the tower of Theorem 9.103.19 does not occur. The tower depends on the presentation, since $L'$ does. Whether a change of presentation can reach the Krasner class is Question 9.102.35. Step 1 of the proof of Theorem 9.103.15 shows that the deficit does not change along the reduction of Theorem 9.99.7 either.
 2. (LOC) in general is not proved. Theorem 9.103.4 and Proposition 9.103.6 give only this partial form. Let $L_0 \supseteq K_0$ be a complete subfield of $\mathbb{M}$, let $t \in C(L_0) \setminus L_0$, let $N$ be the closure of $L_0(t)$, and let $L_0$ be separably closed in $N$. Then $t \in P(L_0)$. If also $L_0$ and $N$ have finite $p$-degree and $L_0 \cap N^p = L_0^p$, then no such $t$ exists, since $N \cap P(L_0) = L_0$. So (LOC) holds for these data, because its hypotheses never hold. (LOC) for $t \notin C(L_0)$, or with $L_0 \cap N^p \ne L_0^p$, is not treated.
 
-Status: a remark of this project from the density note, checked by this project's referee report on the density note. It needs no outside input.
+Status: a remark of this project from the density note, checked by this project's referee report on the density note. It needs no outside input. Section 9.104 shows that (LOC) is false in general, so part 2 gives a class of data where it holds, not a step toward a proof of it.
 
 This statement is not in Lean.
 
-**Question 9.103.22 (the exceptional tower).** Are there data of T5-R with $\partial_1$ not continuous, $\delta(F) = 2$, and $A(U)$ not dense in $\hat F$? Equivalently, are there data of T5-R with $\partial_1$ not continuous and $\delta(F) = 2$ for which (1) to (4) of Theorem 9.103.19 hold? By Corollary 9.103.20 it is enough to exclude the case where (1) to (4) hold in both orders.
+**Question 9.103.22 (the exceptional tower).** Are there data of T5-R with $\partial_1$ not continuous, $\delta(F) = 2$, and $A(U)$ not dense in $\hat F$? Equivalently, are there data of T5-R with $\partial_1$ not continuous and $\delta(F) = 2$ for which (1) to (4) of Theorem 9.103.19 hold? By Corollary 9.103.20, part 3, for (SEP-NG) it is enough to exclude the case where (1) to (4) hold in both orders.
 
-Status: open. A question of this project from the density note, checked by this project's referee report on the density note. A negative answer proves Proposition 9.55.7, part 2, with no outside input, so (SEP-NG)$_{\tau=1}$ (Corollary 9.102.27) and (HR-R)$_{\tau=1}$ relative only to the inputs of Theorem 9.103.15. A proof that $\delta = 2$ does not occur at these data also answers it. On (O1-bi, disc) this is Question 9.101.10.
+Status: answered. A question of this project from the density note, checked by this project's referee report on the density note. The answer is yes: the field $F_\pi$ of Setting 9.80.11 with $q_n = p$, in the order $(t_2, t_1)$, has $\partial_1$ not continuous, $\delta = 2$, and $A(U)$ not dense (Section 9.104). So Proposition 9.55.7, part 2, is false at $\delta = 2$, and a negative answer cannot occur. Also $\delta = 2$ does occur at these data, so the question cannot be closed by excluding $\delta = 2$. On (O1-bi, disc) the question is Question 9.101.10, which stays open, since it is not known whether $F_\pi$ lies in (O).
 
 This statement is not in Lean.
 
-In the exceptional case, $\hat F \subseteq P(L')$, and $\hat F$ is the closure of $L'(t_1)$ with $t_1$ transcendental over $L'$. An elementary proof of a negative answer would have to show that a tower $F_j = F_{j+1}^p(x)$ of steps of degree $p$ cannot be topologically generated over $L'$ by one element $t_1$ that lies in the closure of $L(t_1^p)$. We have not carried this out.
+In the exceptional case, $\hat F \subseteq P(L')$, and $\hat F$ is the closure of $L'(t_1)$ with $t_1$ transcendental over $L'$. Section 9.104 shows that such a tower $F_j = F_{j+1}^p(x)$ of steps of degree $p$ can be topologically generated over $L'$ by one element $t_1$ that lies in the closure of $L(t_1^p)$.
 
 ### What stays open
 
-1. The exceptional tower at deficit two (Question 9.103.22). It is the only part of Proposition 9.55.7, part 2, and of (LOC*), that stays open. It occurs only at $\delta = 2$, and there it must occur in both orders and at every presentation as an NG base outside the Krasner class.
+1. The NG bases with $\tau = 1$ and $\delta = 2$ outside the Krasner class, where (SEP-NG) can fail only if the exceptional tower occurs in both orders (Corollary 9.103.20, part 3). The tower itself occurs (Section 9.104), so Proposition 9.55.7, part 2, and (LOC*) are false. One order is not enough for a failure of (SEP-NG): for $p \ge 3$ the field $F_\pi$ has the tower in the order $(t_2, t_1)$, but it lies in the Krasner class (Proposition 9.80.15, parts 2 and 3, and Corollary 9.80.16, part 4), so (SEP-NG) holds at it (Proposition 9.102.24). For $p = 2$ it is open whether $F_\pi$ has the tower in both orders (Question 9.80.18).
 2. Whether $\delta = 2$ occurs at all on (O1-bi, disc) (Question 9.101.10).
 3. (HR-R) for all data of T5-R with $\tau = 1$, and Question 9.99.18 in its "equivalently" form, at the data with $\delta = 2$.
-4. (LOC) in general. Remark 9.103.21, part 2, gives only a partial form.
+4. The data where (LOC) holds. (LOC) is false in general (Section 9.104), and Remark 9.103.21, part 2, gives one class where it holds.
 5. Whether $F_{ex}^h$ has a proper finite separable immediate extension (Question 9.102.32).
 6. (SEP-NG)$_{\tau=2}$ and (SEP). This section gives nothing there.
 7. An outside reading of Theorem 4.1.2, of Section 9.10, and of the handbook results that the proofs here use (Theorem 9.12.2, Theorem 9.16.2 and Lemma 9.102.20).
@@ -408,17 +408,17 @@ In the exceptional case, $\hat F \subseteq P(L')$, and $\hat F$ is the closure o
 
 ### What this section does not prove
 
-1. It does not prove Proposition 9.55.7, part 2, at $\delta = 2$. There it stays relative to [KT18, Lemma 2.4].
-2. It does not prove (LOC), and it does not claim that (LOC) and (LOC*) have the same strength in general.
-3. It does not prove or refute the existence of the exceptional tower of Theorem 9.103.19, and it does not decide whether $\delta = 2$ occurs.
+1. It does not prove Proposition 9.55.7, part 2, at $\delta = 2$. There it is false (Section 9.104).
+2. It does not prove (LOC), and it does not claim that (LOC) and (LOC*) have the same strength in general. Section 9.104 shows that both are false in general.
+3. It does not prove or refute the existence of the exceptional tower of Theorem 9.103.19, and it does not decide whether $\delta = 2$ occurs. Section 9.104 shows that both occur.
 4. It does not prove (HR-R) for all data of T5-R with $\tau = 1$, and it does not answer Question 9.99.18 at the bases with $\delta = 2$ outside the Krasner class.
-5. It does not decide which case of the equivalence of Remark 9.103.8, part 3, holds on $F_\pi$.
+5. It does not decide which case of the equivalence of Remark 9.103.8, part 3, holds on $F_\pi$. For $q_n = p$, Section 9.104 shows that $t_2$ is transcendental over $L_{t_1}$.
 6. It does not treat (SEP-NG)$_{\tau=2}$ or (SEP).
 7. It does not formalize any statement in Lean.
 
 ### The next step
 
-The most concrete next step is Question 9.103.22. In the exceptional case, the field $L'$ has the $p$-basis $(x, t_2)$, and $F_1 = L'(\beta_1)$ for an element $\beta_1$ with $\beta_1^p \in L'$. Then $(x, \beta_1^p)$ is again a $p$-basis of $L'$, so $\beta_1^p$ can replace $t_2$, and the tower behaves like $t_2^{1/p^\infty}$ up to corrections. One should test whether the property of Step 1 of the proof of Theorem 9.102.25, that $t_1$ lies in the closure of $L(t_1^{p^e})$ for every $e$, is compatible with this tower. A proof that $\delta = 2$ does not occur on (O1-bi, disc), which is Question 9.101.10, would also close the question. In Lean, the first targets are Lemma 9.103.3 and Proposition 9.103.6, which need only Hasse derivatives, Lucas's theorem and the equivalence of norms.
+Question 9.103.22 is answered (Section 9.104). The most concrete next step is the case of Corollary 9.103.20, part 3, where the exceptional tower occurs in both orders. The first test is $F_\pi$ with $p = 2$: is $S_L$ dense in the order $(t_1, t_2)$ (Question 9.80.18)? In the exceptional case, the field $L'$ has the $p$-basis $(x, t_2)$, and $F_1 = L'(\beta_1)$ for an element $\beta_1$ with $\beta_1^p \in L'$. Then $(x, \beta_1^p)$ is again a $p$-basis of $L'$, so $\beta_1^p$ can replace $t_2$, and the tower behaves like $t_2^{1/p^\infty}$ up to corrections. One should test whether the property of Step 1 of the proof of Theorem 9.102.25, that $t_1$ lies in the closure of $L(t_1^{p^e})$ for every $e$, is compatible with this tower in both orders at once. In Lean, the first targets are Lemma 9.103.3 and Proposition 9.103.6, which need only Hasse derivatives, Lucas's theorem and the equivalence of norms.
 
 ### Status
 
@@ -427,6 +427,7 @@ The most concrete next step is Question 9.103.22. In the exceptional case, the f
 - Written for this section, not yet refereed separately: Remark 9.103.5, the converse direction in Remark 9.103.12, the text after Question 9.103.22, and the exercises.
 - Left out: the consequences of the density note for two statements of another note on (O1-W, disc), which are not handbook statements. Corollary 9.103.16, part 1, contains their content on Q3. Also left out: the heuristic comparison with the proof of [KT18, Lemma 2.4], beyond Remark 9.103.5, part 3.
 - Relativity: Lemmas 9.103.1, 9.103.2, 9.103.3, 9.103.9 and 9.103.18, Theorem 9.103.4, Propositions 9.103.6 and 9.103.7, Remark 9.103.8, Theorem 9.103.10, Corollaries 9.103.11, 9.103.13, 9.103.16 and 9.103.17, Theorem 9.103.19, parts 1 and 2 of Corollary 9.103.20, and Remark 9.103.21 need no outside input, beyond the cited handbook statements with their status. Corollary 9.103.14 and part 3 of Corollary 9.103.20 are relative to Theorem 4.1.2, so to [Kuh10], and to Theorem 9.11.3, through Corollary 9.11.6. Theorem 9.103.15 is relative to these and to Theorem 9.99.7, with the status of that theorem. No statement of this section uses [KT18], (LOC), FIN, [Du22], or the external theorem of Remark 9.101.6.
+- Changes after Section 9.104, which gives the exceptional tower at the swapped data of $F_\pi$ with $q_n = p$. Question 9.103.22 is answered yes. The text that called the tower the only open part, or said that it must occur in both orders, now says that (SEP-NG) can fail only if it occurs in both orders. Proposition 9.55.7, part 2, is false at $\delta = 2$, (LOC*) and (LOC) are false in general, and the results of this section are not affected.
 - Lean: not formalized. No statement of this section is in Lean.
 - No outside expert has read this section.
 
@@ -439,6 +440,6 @@ The section has one idea. Let $L'$ be the closure of the algebraic part $A(U)$. 
 - [Neu] J. Neukirch, Algebraic Number Theory, Springer, 1999. Used: Chapter II, Proposition 4.9 (all norms on a finite dimensional vector space over a complete field are equivalent), in Lemma 9.103.1 and Proposition 9.103.6.
 - [Kuh-book] F.-V. Kuhlmann, Valuation Theory, book in preparation. Used: a complete field of rank one is henselian, and a finite extension of it is complete, in (H).
 - [Kuh10] F.-V. Kuhlmann, Elimination of ramification I: the generalized stability theorem, Trans. Amer. Math. Soc. 362 (2010), 5697-5727. Used: through Theorem 4.1.2, in Corollary 9.103.14, Theorem 9.103.15 and Corollary 9.103.20, part 3.
-- [KT18] K. S. Kedlaya and M. Temkin, Endomorphisms of power series fields and residue fields of Fargues-Fontaine curves, Proc. Amer. Math. Soc. 146 (2018), 489-495, arXiv 1506.00742. Not used. Named in Remark 9.103.5 and in the status lines, because the results of this section remove Lemma 2.4 of it from Proposition 9.55.7, part 2, at $\delta = 1$.
+- [KT18] K. S. Kedlaya and M. Temkin, Endomorphisms of power series fields and residue fields of Fargues-Fontaine curves, Proc. Amer. Math. Soc. 146 (2018), 489-495, arXiv 1506.00742. Not used. Named in Remark 9.103.5 and in the status lines, because the results of this section remove Lemma 2.4 of it from Proposition 9.55.7, part 2, at $\delta = 1$. Section 9.104 shows that the forward direction of Lemma 2.4(b) fails in characteristic $p$ (the reverse direction is elementary and stays true).
 
-Cross-references: Section 3.57 (Theorem 3.57.5), Section 4.1 (Theorem 4.1.2), Section 9.1 (Definition 9.1.1), Section 9.2 (Theorem 9.2.4), Section 9.8 (Definition 9.8.1, Lemma 9.8.19), Section 9.10, Section 9.11 (Theorem 9.11.3, Corollary 9.11.6, Lemma 9.11.11), Section 9.12 (Theorem 9.12.2), Section 9.13 (the class (O1)), Section 9.16 (Theorem 9.16.2), Section 9.24 (Definition 9.24.17, Proposition 9.24.31), Section 9.51 (Theorem 9.51.2), Section 9.55 (Proposition 9.55.7, (LOC)), Section 9.62 (Lemma 9.62.1), Section 9.73 (Lemma 9.73.4), Section 9.78 (Definition 9.78.1), Section 9.80 (Definition 9.80.1, Proposition 9.80.6, Setting 9.80.11, Propositions 9.80.12 and 9.80.14, Theorem 9.80.13), Section 9.93 (Theorem 9.93.7), Section 9.99 ((T4), Definition 9.99.1, Lemma 9.99.3, Theorem 9.99.7, Remark 9.99.10, Question 9.99.18), Section 9.101 ((F1), (F4), (F5), Definition 9.101.1, Lemmas 9.101.3 and 9.101.4, Corollaries 9.101.5 and 9.101.7, Remark 9.101.6, Proposition 9.101.9, Question 9.101.10, Proposition 9.101.21), Section 9.102 ((P), (H), Theorem 9.102.3, Theorem 9.102.17, Lemma 9.102.20, Corollary 9.102.22, Proposition 9.102.24, Theorem 9.102.25, Corollaries 9.102.26 and 9.102.27, Questions 9.102.32 and 9.102.35).
+Cross-references: Section 3.57 (Theorem 3.57.5), Section 4.1 (Theorem 4.1.2), Section 9.1 (Definition 9.1.1), Section 9.2 (Theorem 9.2.4), Section 9.8 (Definition 9.8.1, Lemma 9.8.19), Section 9.10, Section 9.11 (Theorem 9.11.3, Corollary 9.11.6, Lemma 9.11.11), Section 9.12 (Theorem 9.12.2), Section 9.13 (the class (O1)), Section 9.16 (Theorem 9.16.2), Section 9.24 (Definition 9.24.17, Proposition 9.24.31), Section 9.51 (Theorem 9.51.2), Section 9.55 (Proposition 9.55.7, (LOC)), Section 9.62 (Lemma 9.62.1), Section 9.73 (Lemma 9.73.4), Section 9.78 (Definition 9.78.1), Section 9.80 (Definition 9.80.1, Proposition 9.80.6, Setting 9.80.11, Propositions 9.80.12, 9.80.14 and 9.80.15, Theorem 9.80.13, Corollary 9.80.16, Question 9.80.18), Section 9.93 (Theorem 9.93.7), Section 9.99 ((T4), Definition 9.99.1, Lemma 9.99.3, Theorem 9.99.7, Remark 9.99.10, Question 9.99.18), Section 9.101 ((F1), (F4), (F5), Definition 9.101.1, Lemmas 9.101.3 and 9.101.4, Corollaries 9.101.5 and 9.101.7, Remark 9.101.6, Proposition 9.101.9, Question 9.101.10, Proposition 9.101.21), Section 9.102 ((P), (H), Theorem 9.102.3, Theorem 9.102.17, Lemma 9.102.20, Corollary 9.102.22, Proposition 9.102.24, Theorem 9.102.25, Corollaries 9.102.26 and 9.102.27, Questions 9.102.32 and 9.102.35), Section 9.104.
