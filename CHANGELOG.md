@@ -4,6 +4,14 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Chapter 12 (The patching statement): Section 12.46 (The patching statement under the hypothesis of T8), on issue #1434. The chain of Theorem 12.42.2 uses the hypothesis of T8 only through Theorem 12.3.9 and calls the open statements only at data with the function field $K$ of $X$ (Lemma 12.46.3). In rank one, the pointwise step at every regular closed center is equivalent to punctual local uniformization there and implies $(\mathrm{Pt})$ at every affine model, and under local uniformization all these statements are equivalent (Theorem 12.46.6). The valuation of Example 14.39.13 has punctual local uniformization at a regular center with (C), but $(\mathrm{Pt})$ fails (Example 12.46.10). Under local uniformization for every valuation of $K/k$, $\mathrm{RelPrinc}(K)$ is equivalent to $(\mathrm{Pt})$ in rank one, the pointwise step in rank at least 2 and a patching statement (Theorem 12.46.11). Problem 12.46.13 sorts the open cases by class and names the class of Abhyankar valuations that fail (C) with $\dim R_w = 1$.
+
+### Changed
+
+- Volume 9, Section 12.38 and the introduction of Chapter 12: the Status of Problem 12.38.30 now points to Section 12.46 and names the missing class, and the introduction describes Section 12.46.
+
 ## [0.14.53] - 2026-12-07
 
 ### Added
