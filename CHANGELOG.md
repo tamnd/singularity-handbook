@@ -4,8 +4,19 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.14.62] - 2026-12-07
+
+### Added
+
+- Volume 10, Chapter 1 (Resolution of singularities): Sections 1.1 to 1.9, with the forms of the problem, characteristic zero, what fails in characteristic p, what is known, the main theorem in its conditional form, the plan of the book, notes and exercises.
+- Volume 10, Chapter 2 (A tour of the method): Sections 2.1 to 2.8, from valuations to seminorms, the three local statements, patching, a complete example and the running examples E1 to E6.
+- Volume 10, Chapter 3 (Algebra in characteristic p): Sections 3.1 to 3.8, on the Frobenius map, p-bases, derivations, F-finite rings, complete local rings and extensions of degree p.
+- Volume 10, Chapter 8 (The reduction to local statements): Sections 8.1 to 8.7, with the one blowup form of resolution, first reductions, Statements M, F and C, property (R) at a point and the reduction theorem.
+- Volume 10, Section 6.1 (Blowups), Sections 12.1 and 12.2 (one normalized blowup from global control, honest blowups and descent) and Sections 14.1 and 14.2 (function fields in a big field, terminal pairs).
+
 ### Changed
 
+- Volume 10, Section 8.3: Statement M has the same form as in Section 1.6, a monomial in the first r parameters, and a remark says that the reduction uses only the weaker form.
 - Volume 10: the chapter introductions follow the revised outline. Chapter 16 is now The one variable step II: wild cases and defect, and its folder is renamed to match. The introductions of Chapters 9 to 25 preview the new sections, the main theorem covers reduced separated schemes and no longer claims embedded resolution, Part IV proves Statement M over perfect fields from Statements O, X and T, and Parts IV and V are linked through Statement T, which Chapter 19 outlines from Statement F.
 - Volume 0, Section 1.1: the description of Volume 10 is the one of the new textbook, which reduces resolution in every dimension over F-finite fields to three local statements and a patching theorem, in place of the tree of targets G0 to G12.
 - Volume 9, Section 14.7: the paragraph on Volume 10 describes the new book and points to its Chapters 1 (Resolution of singularities) and 8 (The reduction to local statements); the Lean statement `Singularity.General.G0` stays.
