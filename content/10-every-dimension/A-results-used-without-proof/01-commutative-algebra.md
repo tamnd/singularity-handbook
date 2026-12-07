@@ -28,7 +28,7 @@ Rings are commutative and Noetherian unless the contrary is said, and $p$ is a p
 
 **A.1.4 (separating transcendence bases).** Let $K/k$ be a finitely generated field extension. If $K/k$ is separable, it has a separating transcendence basis: a transcendence basis $t_1, \dots, t_n$ such that $K/k(t_1, \dots, t_n)$ is finite separable. In particular this holds whenever $k$ is perfect.
 
-*Reference:* [Mac39]; [Mat, Theorem 26.2] and [Mat, Section 26]. *Used in:* Proposition 13.4.2; Sections 13.4 and 17.1. Section 3.2 mentions the result and does not use it.
+*Reference:* [Mac39]; [Mat, Theorem 26.2] and [Mat, Section 26]. *Used in:* Proposition 13.4.2 and Theorem 20.4.1; Sections 13.4, 17.1 and 20.4. Section 3.2 mentions the result and does not use it.
 
 **A.1.5 (differentials of a field extension).** Let $K/k$ be a finitely generated field extension. Then $\dim_K\Omega_{K/k} \ge \operatorname{trdeg}_kK$, with equality if and only if $K/k$ is separably generated. If $W_1, \dots, W_s$ is a separating transcendence basis of $K/k$, then $dW_1, \dots, dW_s$ is a basis of $\Omega_{K/k}$.
 
@@ -78,7 +78,7 @@ In particular every scheme of finite type over a field, and every scheme of fini
 
 **A.1.13 (local structure of étale maps).** Let $A \to B$ be an étale ring homomorphism and $\mathfrak q$ a prime of $B$. Then there is $g \in B \setminus \mathfrak q$ such that $B_g$ is standard étale over $A$: $B_g \cong (A[X]/(G))_h$ with $G \in A[X]$ monic and the derivative $G'$ invertible in $(A[X]/(G))_h$. In particular a local ring that is essentially étale over $A$ is a localization of $A[\theta]$ for an element $\theta$ that is a simple root of a monic polynomial over $A$.
 
-*Reference:* [EGA4, Théorème 18.4.6], [Stacks, Tag 00UE]. *Used in:* Lemma 13.3.3; Section 13.3.
+*Reference:* [EGA4, Théorème 18.4.6], [Stacks, Tag 00UE]. *Used in:* Lemma 13.3.3; Sections 13.3 and 21.3.
 
 **A.1.14 (Rees valuations are minimal).** Let $A$ be a quasi-excellent Noetherian domain and $I \neq 0$ an ideal with Rees valuations $v_1, \dots, v_s$. No proper subset of $\{v_1, \dots, v_s\}$ has the property that $f \in \overline{I^n}$ if and only if $v_j(f) \ge n\,v_j(I)$ for all $j$.
 
