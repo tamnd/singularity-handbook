@@ -7,12 +7,15 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 ### Added
 
 - Volume 10, Section 5.9: a subsection "A point of type (4) with no flag", on issue #1461, from research note 51 with the fixes of its referee report 51a. The degree $2$ obstruction to a flag at a point of type $(4)$ (Lemma 5.9.17). The point $D_7$ at $p = 7$: $p$-closed, saturated, of type $(4)$, with singular locus the point alone and no flag, algebraic or formal, with obstruction $-3[z_1z_3]$ (Example 5.9.18). At $p = 5$ the degree $2$ obstruction vanishes at every point of type $(4)$ (Proposition 5.9.19). The blowups of $D_7$ and the open point $Q$ of type $(2, 1, 1)$ with no flag (Remark 5.9.20).
+- Volume 9, Chapter 12 (The patching statement): Section 12.53 (Reduction of punctual uniformization to rank one), on issues #1434 and #736. Under condition (C), punctual local uniformization of a valuation of rank at least 2 at a regular closed center is equivalent to punctual local uniformization of its coarsest nontrivial coarsening, and of any nontrivial proper coarsening (Theorem 12.53.5). The proof adds to the classical reduction one chart that blows up the center of the coarsening over a denominator of value zero (Lemmas 12.53.3 and 12.53.4). The pointwise step follows when the quadratic sequence along the coarsening reaches its valuation ring (Corollary 12.53.7), when the residue field of the coarsening has transcendence degree 2 (Corollary 12.53.8), and for Gauss extensions (Proposition 12.53.10). Without (C), punctual local uniformization makes the coarsening a discrete valuation ring of the model (Proposition 12.53.11). Two examples of rank 2 (Examples 12.53.12 and 12.53.13), the Abhyankar case with an inseparable residue field (Remark 12.53.14) and the open case of transcendence degree 1 (Problem 12.53.15).
 
 ### Changed
 
 - Volume 10, Section 5.9, Remark 5.9.15: after referee 51a, the failure of the pair $\operatorname{inv}$ at $D_7$ depends on a block convention that note 48 does not fix, so it is not a proved failure; whether the pair drops in general is open. Problem 5.9.16, the lists at the end of the section and the notes are updated.
 - Volume 10, Section 5.6, open case 5: the refutation of the conjecture is confirmed by referee 51a, with the counterexample of Example 5.9.18.
 - Volume 10, the introduction of Chapter 5 describes the new part of Section 5.9.
+- Volume 9, Section 12.46: Remark 12.46.12, item 3, Problem 12.46.13, items 2 to 6, its status paragraph, the list of what the section does not prove and the status of Problem 12.46.13 now point to Section 12.53.
+- Volume 9, Chapter 12: the introduction has a paragraph on Section 12.53.
 
 ## [0.14.56] - 2026-12-07
 
