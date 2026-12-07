@@ -177,9 +177,9 @@ Since $1 - a$ is a unit, $F = (a, u_2, c)$, a coordinate ideal $(u_A)$ with $A =
 
 So the strong form of G5.2 (resolution by blowups of regular invariant centres along every valuation with residue field $k$) holds for the whole family $D_d$. No invariant repeats: after the blowup of $\Gamma_a$ every point over the tie point is already smooth or multiplicative.
 
-**Remark 5.5.10 (the $p$-closed vectors).** The scans `e5.py` and `r1_pclosed.py` show that the $97$ vectors $d \in \mathbb{F}_5^4$ with $D_d$ $p$-closed are $d = 0$ and the $96 = 4 \cdot 4 \cdot 3 \cdot 2$ vectors with $d_1 \ne 0$ and $d_1, d_2, d_3, d_4$ pairwise distinct. This is a complete enumeration of a finite set, so it is proved for $d \in \mathbb{F}_5^4$. We have no conceptual proof, and we do not know the $p$-closed $d \in k^4$ in general. Corollary 5.5.9 does not need this description.
+**Remark 5.5.10 (the $p$-closed vectors).** The scans `e5.py` and `r1_pclosed.py` show that the $97$ vectors $d \in \mathbb{F}_5^4$ with $D_d$ $p$-closed are $d = 0$ and the $96 = 4 \cdot 4 \cdot 3 \cdot 2$ vectors with $d_1 \ne 0$ and $d_1, d_2, d_3, d_4$ pairwise distinct. This is a complete enumeration of a finite set, so it is proved for $d \in \mathbb{F}_5^4$. Lemma 5.7.1 proves this description for every $p \ge 5$ and every $k$: the $p$-closed $d \in k^4$ are $d = 0$ and the $d$ with $d_1 \ne 0$ and $d_1, \dots, d_4$ pairwise distinct in $d_1\mathbb{F}_p$. For $p = 2, 3$ no $D_d$ is $p$-closed. Corollary 5.5.9 does not need this description.
 
-Status: computed, by a complete enumeration of $\mathbb{F}_5^4$; open over $k$.
+Status: computed, by a complete enumeration of $\mathbb{F}_5^4$; proved for every $p$ and $k$ in Lemma 5.7.1.
 
 ### A tie point that is not flag adapted
 
@@ -254,7 +254,7 @@ Status: proved here. The identity is also checked by `e2.py` (note 46). Note 43 
 $$H(x) = x(y_2 + x\psi_1), \quad H(y_2) = (t_2 + y_2)(y_3 + x\psi'_2), \quad H(y_3) = y_3(y_2 - y_3 + y_4 + x\psi'_3), \quad H(y_4) = y_4(y_2 - y_4 + x\psi'_4),$$
 with $\psi'_w = \psi_w - \psi_1$. So the line $\Gamma_a = V(x, y_3, y_4)$ lies in the singular locus for every field of case 1, and its blowup has division exponent $1$ in the chart $x$. In the family $D_d$ the $\psi$ are constants and the linear parts in the chart $x$ are triangular. In general the linear terms of the $\psi$ enter the rows of $a$, $B$ and $C$, and the triangular form is lost, so the proof of Theorem 5.5.8 does not apply. Along $\Gamma_a$ the conormal action is $y_2 \cdot \operatorname{Id}$, which gives no condition of the kind used in Theorem 5.5.3.
 
-Status: proved here for the formulas. Whether the blowup of $\Gamma_a$ ends every case 1 tie point is open (Section 5.6, open case 1).
+Status: proved here for the formulas. Theorem 5.7.3 answers the question of Section 5.6, open case 1, in part: one blowup of $\Gamma_a$ leaves at most an (S1) point of type $(4)$ and an (S2) point of type $(3, 1)$. Sections 5.7 and 5.9 end these points in two larger families at $p = 5$; in general they are open.
 
 ### Exercises
 
@@ -269,7 +269,7 @@ Status: proved here for the formulas. Whether the blowup of $\Gamma_a$ ends ever
 ### What this section does not prove
 
 - It does not prove that every case 1 or case 2 tie point ends. It proves this for the pure family (with the computed checks of Proposition 5.5.6 for case 2) and for the perturbed case 1 family $D_d$ at $p = 5$, $K = 4$.
-- It does not decide which $d \in k^4$ give a $p$-closed $D_d$.
+- It does not decide which $d \in k^4$ give a $p$-closed $D_d$; Lemma 5.7.1 does this.
 - It does not give an invariant that drops along the routes of Corollary 5.5.9 and Example 5.5.12.
 - It gives no Lean proof.
 
@@ -278,9 +278,9 @@ Status: proved here for the formulas. Whether the blowup of $\Gamma_a$ ends ever
 - Proposition 5.5.1, Proposition 5.5.2, Theorem 5.5.3, Corollaries 5.5.4 and 5.5.5, and Proposition 5.5.6 are proved here.
 - Proposition 5.5.7 is proved here, and the symbolic run `e4.py` also proves it.
 - Theorem 5.5.8 and Corollary 5.5.9 are proved here, for every valuation centred at the origin with residue field $k$.
-- Remark 5.5.10 is a complete enumeration over $\mathbb{F}_5$, open over $k$.
+- Remark 5.5.10 is a complete enumeration over $\mathbb{F}_5$, proved over $k$ in Lemma 5.7.1.
 - Example 5.5.11 is proved here. Example 5.5.12 is proved here by hand and by the exact computation `r2.py`.
-- Remark 5.5.13 is proved here, with computed evidence for the routes of note 43. Remark 5.5.14 is proved here for the formulas, and its question is open.
+- Remark 5.5.13 is proved here, with computed evidence for the routes of note 43. Remark 5.5.14 is proved here for the formulas, and its question is answered in part by Theorem 5.7.3 and Sections 5.7 and 5.9.
 
 ### Notes and references
 
