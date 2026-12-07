@@ -346,7 +346,7 @@ Lean: none.
 
 1. Lemmas 12.57.1, 12.57.2, 12.57.10 and 12.57.12, Corollary 12.57.3, Theorem 12.57.4 and Proposition 12.57.15 hold over every field. In Proposition 12.57.15 the field enters only through the setting of Theorem 12.57.13.
 2. Theorems 12.57.5, 12.57.6 and 12.57.13, Corollary 12.57.7 and Lemma 12.57.11 use Theorem 12.18.61, or its proof. The Setting of Section 12.18 takes $k$ algebraically closed, and its proofs use that $k$ is perfect and infinite, through [KK05, Corollary 2.2] in Step 0 and through Lemma 12.18.54. We expect the same proofs to work over a perfect infinite field once the conventions of Section 12.18 are checked. We have not checked this.
-3. Over an imperfect field the question is open. Example 13.6.9 shows that the conclusion of [KK05] can fail there. Section 12.55 uses the theorem of Cutkosky [Cut20] over every field, but only for valuations of rank 1, and the handbook has no analogue of it in rank 2. So the route of this section is blocked at Theorem 12.18.61. The layers below $v_2$ are not the problem: they enter only through Theorem 12.57.4, which holds over every field.
+3. Over an imperfect field the question is open. Example 13.6.9 shows that the conclusion of [KK05] can fail there. Section 12.55 uses the theorem of Cutkosky [Cut20] over every field for valuations of rank 1. [Cut20, Theorems 1.1 and 1.3] hold in every rank and over every field, but they are local statements: they give no $\mathrm{LU}^{\rm iso}$ off a given closed set, so they do not replace Theorem 12.18.61 here (Remark 12.61.14). An earlier version of this item said that [Cut20] is a result of rank 1 only. That was wrong. So the route of this section is blocked at Theorem 12.18.61. The layers below $v_2$ are not the problem: they enter only through Theorem 12.57.4, which holds over every field.
 
 Status: a summary of the dependencies; item 3 is a claim about the literature as cited here.
 
@@ -362,11 +362,11 @@ Lean: none.
 
 Also prove Theorems 12.57.5, 12.57.6 and 12.57.13 over an imperfect field, and settle every case of the problem there. Problem 12.47.18 asks for these cases over an algebraically closed field of characteristic $p > 0$.
 
-Status: open.
+Status: cases 1 to 3 are solved over an algebraically closed field by Corollary 12.61.6, part 1, given Theorems 12.18.61 and 12.18.102. The imperfect case is open.
 
 Lean: none.
 
-By Proposition 12.57.15 a solution must avoid $\mathrm{PLU}$ at every model above $c_{Y_1}(v)$. A natural next step is a relative form of Theorem 12.57.4: a rank reduction from $v$ to $v_2$ that uses $\mathrm{LU}^{\rm iso}$ of $v_2$ at its own center $c_{Y_1}(v_2)$, not $\mathrm{PLU}$ at $c_{Y_1}(v)$. The proof of Theorem 12.18.102 is the template. No instance outside toric methods has been computed.
+By Proposition 12.57.15 a solution must avoid $\mathrm{PLU}$ at every model above $c_{Y_1}(v)$. A natural next step is a relative form of Theorem 12.57.4: a rank reduction from $v$ to $v_2$ that uses $\mathrm{LU}^{\rm iso}$ of $v_2$ at its own center $c_{Y_1}(v_2)$, not $\mathrm{PLU}$ at $c_{Y_1}(v)$. The proof of Theorem 12.18.102 is the template. Section 12.61 carries out this step. Theorem 12.61.5 repairs $v_2, \dots, v_h$ one layer at a time, each by $\mathrm{LU}^{\rm iso}$ on a projective model, and Examples 12.61.9 and 12.61.12 are inputs outside toric methods.
 
 ### Exercises
 
@@ -381,10 +381,10 @@ By Proposition 12.57.15 a solution must avoid $\mathrm{PLU}$ at every model abov
 
 ### What this section does not prove
 
-- It does not prove $\mathrm{LU}^{\rm rel}(v, Y)$ in the cases of Problem 12.57.19.
+- It does not prove $\mathrm{LU}^{\rm rel}(v, Y)$ in the cases of Problem 12.57.19. Corollary 12.61.6, part 1, proves them over an algebraically closed field.
 - It does not prove Theorems 12.57.5, 12.57.6 and 12.57.13 or Corollary 12.57.7 over a field that is not algebraically closed. Over a perfect infinite field we expect them, but we have not checked the conventions of Section 12.18. Over an imperfect field the question is open.
 - It does not show that $\mathrm{LU}^{\rm iso}(v; \bar M)$ is necessary for $\mathrm{LU}^{\rm rel}(v, Y)$. Proposition 12.57.15 is an obstruction to a method only.
-- It gives no example outside toric methods. Examples 12.57.8 and 12.57.14 are toric inputs, and the method of Proposition 12.38.26 repairs them.
+- It gives no example outside toric methods. Examples 12.57.8 and 12.57.14 are toric inputs, and the method of Proposition 12.38.26 repairs them. Examples 12.61.9 and 12.61.12 are not toric: $v$ and the blown up ideal are not monomial in common coordinates (Example 12.61.9, part 4).
 - It does not treat the inputs with $d \ge 2$ (Problem 12.47.18, parts 1 and 3), or the valuations that are not Abhyankar beyond Corollary 12.57.7.
 - It does not remove the dependence on Theorem 12.18.61, which has one internal referee and no outside reader.
 - Nothing in this section is in Lean.
@@ -409,7 +409,7 @@ By Proposition 12.57.15 a solution must avoid $\mathrm{PLU}$ at every model abov
 - Remark 12.57.16: items 1 and 2 given Theorem 12.47.11; items 3 and 4 elementary.
 - Example 12.57.17: computed here.
 - Remark 12.57.18: a summary of the dependencies.
-- Problem 12.57.19: open.
+- Problem 12.57.19: cases 1 to 3 solved over an algebraically closed field by Corollary 12.61.6, part 1; the imperfect case is open.
 - The results come from a research note of this project and a referee report on it. The handbook contains only what the referee accepts. While we wrote this section we made these corrections to the note. (1) The note read as if the field did not matter. Theorems 12.57.5, 12.57.6 and 12.57.13, Corollary 12.57.7 and Lemma 12.57.11 are proved only for $k$ algebraically closed, through Theorem 12.18.61, and the imperfect case is open (Remark 12.57.18). (2) The note said that only its main theorem for height at least two reaches its second example. That example is a toric input, like the first, and the method of Proposition 12.38.26 extends to it. Both examples are illustrations only. (3) The note said that $\mathrm{LU}^{\rm rel}(v, Y)$ needs $\mathrm{LU}^{\rm iso}(v; \bar M)$ when $\ell \ge 3$. Only "suffices" is proved, and we say so after Proposition 12.57.15. (4) The note named the layer index $j$, the letter of the morphism of Proposition 12.47.7. We call it $\ell$. (5) In Lemma 12.57.10, part 1, the note applied the radical test without an affine model over the right base. We clear the denominators by a unit outside the center, which does not change the radical. (6) In Lemma 12.57.10, part 2, the note did not write out the ring over $C$. We write out $B^\circ = C[L_1/h_1][L_2/h_2]$ and the element $H$, and we drop the hypothesis that $R^*$ is normal, which the proof does not use. (7) Lemma 12.57.11 does not assume that the center is a closed point. In Theorem 12.57.13 it is applied at $c_{M_1}(v_2)$, which need not be closed. (8) The bound $\operatorname{trdeg}_k \kappa(v_2) \le 2$ holds for every $v$, not only for Abhyankar valuations, and the proof of Lemma 12.57.1, part 3, uses the residue valuation of $v$ on $\kappa(v_2)$, not a valuation of $\kappa_w$. (9) The note proposed to update Problem 12.47.18, part 1. The case $d = 1$ in ranks 3 and 4 is part 2, and we update part 2. (10) In the example after Corollary 12.57.7, $\bar u$ must be centered at the image of $s$. (11) "Only if" in Theorem 12.57.6, part 3, is proved through Proposition 12.38.22, part 4, which holds over every field, and not only through Proposition 12.53.11, part 4, which Section 12.53 states in characteristic $p > 0$.
 - An outside expert has not read this section. Nothing is in Lean.
 
