@@ -304,6 +304,38 @@ class TestHighlight(HighlightVolume):
         self.assertEqual(md.count("| Tag | Kind |"), 1)
         self.assertIn("```\n<!-- shb:node-table -->\n```", md)   # not in a code block
 
+    def test_node_table_v10(self):
+        # the nodes of Volume 10 have tags V10.*: the map reads them, and the table shows them like SG nodes;
+        # with no name in the head, the title of the node in the map
+        nodes = os.path.join(self.map, "blueprint", "nodes")
+        with open(os.path.join(nodes, "V10.RED.ONE.yaml"), "w") as f:
+            f.write("tag: V10.RED.ONE\nkind: theorem\ntitle: One blowup resolves\nlean:\n"
+                    "  statement: Singularity.isResolution_id\n  proof: Singularity.isResolution_id\n")
+        with open(os.path.join(nodes, "V10.STMT.F.yaml"), "w") as f:
+            f.write("kind: statement\ntitle: Approximate additive flows\n")
+        smap = Map.load(self.map)
+        self.assertEqual(smap.nodes["V10.STMT.F"].title, "Approximate additive flows")
+        self.assertEqual(smap.status("V10.RED.ONE"), "proved")
+        self.write("00-test/02-second/03-v10.md", "---\ntitle: V10\nnodes: [V10.RED.ONE, V10.STMT.F]\n"
+                   "status: drafted\ndrafted_by: writer\n---\n## V10\n\n**Theorem (one blowup).** A claim.\n\n"
+                   "Node: V10.RED.ONE · Lean: `Singularity.isResolution_id`\n\n**Statement F.** Flows exist.\n\n"
+                   "Node: V10.STMT.F · Lean: none\n\n**Definition.** A word.\n\nNode: V10.STMT.F · Lean: none\n")
+        self.write("00-test/03-appendix/01-table.md", TABLE_SECTION)
+        md = self.markdown()
+        self.assertIn("| [V10.RED.ONE](https://singularity.tamnd.com/node/V10.RED.ONE/) | Theorem | "
+                      "[2.3.1](#v0-c2-st-3-1) | one blowup | proved |", md)
+        self.assertIn("| [V10.STMT.F](https://singularity.tamnd.com/node/V10.STMT.F/) | Statement | "
+                      "[F](#v0-c2-st-3-f) | Approximate additive flows | [planned]{.unproved", md)
+        self.assertIn("| Definition | [2.3.2](#v0-c2-st-3-2) | Approximate additive flows | planned |", md)
+        # shb check takes the V10 tags of the map, with Lean: none
+        faults, _ = check(load(self.content), smap, self.tmp)
+        self.assertEqual(faults, [])
+        # a V10 tag with no node file in the map is a fault, as for any tag
+        self.write("00-test/02-second/04-v10.md", "---\ntitle: V10 bis\nstatus: drafted\ndrafted_by: writer\n---\n"
+                   "## V10 bis\n\n**Statement C.** Charts exist.\n\nNode: V10.STMT.C · Lean: none\n")
+        faults, _ = check(load(self.content), smap, self.tmp)
+        self.assertEqual(faults, ["fixture/content/00-test/02-second/04-v10.md:10: the node V10.STMT.C is not in the map"])
+
     def test_check(self):
         # Lean: none and the kind Statement, with and without a letter, are accepted
         faults, warns = check(load(self.content), Map.load(self.map), self.tmp)
