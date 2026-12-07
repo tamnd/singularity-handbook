@@ -25,7 +25,9 @@ By (V2), and because the interior of an intersection of two sets is the intersec
 - $\mathrm{Pt}(i, k)$ (filling near one level fibre). For every saturated $K$ with $k$ independent levels and every $w \in K$ there is $\Psi \in \Phi_\emptyset$ such that for every box $B$, every $\Xi \in M_{i+1}$ and every $\lambda \in \Phi_\emptyset$: if $\Xi$ sees $\lambda$ and $\Psi$ on $\partial\mathrm{Box}_{i+1}(\mathrm{Fib}(w), B)$, then some $\Xi' \in M_{i+1}$ sees $\lambda$ on $\mathrm{Box}_{i+1}(\mathrm{Fib}(w), B)$ and $\Xi' \approx \Xi$ on $\partial\mathrm{Box}_{i+1}(\mathrm{Fib}(w), B)$.
 - $\mathrm{Glob}(k)$ (global models). For every saturated $K$ with $k$ independent levels and every $\lambda \in \Phi_\emptyset$, some $s \in M_\emptyset$ sees $\lambda$ on $K$. In addition, for every $\psi \in \mathrm{PL}_\emptyset$, all reals $a' < a$ and every $s_0 \in M_\emptyset$ that sees $\lambda$ and $\psi$ on $K \cap \{\psi \le a\}$, some $s \in M_\emptyset$ sees $\lambda$ on $K$ and has $s \approx s_0$ on $K \cap \{\psi \le a'\}$.
 
-Node: SG0V10100J · Lean: `Singularity.Patching.PatchingSystem.SphereFilling`, `Singularity.Patching.PatchingSystem.HypersurfaceJoin`, `Singularity.Patching.PatchingSystem.PointFilling`, `Singularity.Patching.PatchingSystem.GlobalModels`
+Node: SG0V10100J · Lean: `Singularity.Patching.PatchingSystem.SphereFilling`
+
+Lean: the other three statements are `Singularity.Patching.PatchingSystem.HypersurfaceJoin`, `Singularity.Patching.PatchingSystem.PointFilling` and `Singularity.Patching.PatchingSystem.GlobalModels`.
 
 The models in $\mathrm{Sph}(i, k)$ and $\mathrm{Pt}(i, k)$ live on $L_{i+1}$, that is, they are $(i+1)$-parameter families over a box, and the hypothesis concerns the boundary of the box: these are statements about filling a sphere of dimension $i$. In $\mathrm{Hyp}(i, k)$ the models are $i$-parameter families, and the conclusion joins them across the level set $\{\psi = c\}$ for some $c$ between $x$ and $y$, keeping $s$ below and $t$ above and on the boundary of the box. For $i = 0$ the boundary condition in $\mathrm{Hyp}(0, k)$ is empty, and $\mathrm{Hyp}(0, k)$ joins arbitrary models across a level of $\psi$. In $\mathrm{Pt}(i, k)$ the function $\Psi$ depends on $w$ and $K$ but not on the box, the model or $\lambda$: it is an auxiliary log function that the given boundary model must also see.
 
@@ -33,7 +35,7 @@ The models in $\mathrm{Sph}(i, k)$ and $\mathrm{Pt}(i, k)$ live on $L_{i+1}$, th
 
 **Proposition 10.4.2 (spheres give joins).** Let $i, k \in \mathbb N$. If $\mathcal G$ satisfies P1 and P2, then $\mathrm{Sph}(i, k+1)$ implies $\mathrm{Hyp}(i, k)$.
 
-Node: SG0V10100K · Lean: none
+Node: SG0V10100K · Lean: `Singularity.Patching.HypersurfaceJoinOfSphereFilling`, `Singularity.Patching.hypersurfaceJoinOfSphereFilling`
 
 The idea is to cut along a generic level $\psi = c$, which has one more independent level than $K$. Over this level the two models $s$ and $t$, pulled back to $L_{i+1}$ and glued in the new coordinate $\ell_i$, form a model on the boundary of a box of dimension $i + 1$ that is $s$ at the bottom face $\ell_i = lo_i$ and $t$ at the top face $\ell_i = hi_i$. The induction hypothesis $\mathrm{Sph}(i, k+1)$ fills it: this is a cobordism from $s$ to $t$ over the level. Compactness thickens the cobordism to a band $|\psi - c| \le d$. A PL function $m$ that runs from the bottom face to the top face as $\psi$ crosses the band defines a graph, and slicing the cobordism along this graph gives an $i$-parameter family that is $s$ below the band and $t$ above it. Two gluings finish.
 
@@ -71,7 +73,7 @@ When $K \cap \{\psi = c\}$ is empty, the cobordism of Step 1 is over the empty s
 
 **Proposition 10.4.3 (point fillings and joins give spheres).** Let $i, k \in \mathbb N$. If $\mathcal G$ satisfies P1 and P7 on $L_{i+1}$, then $\mathrm{Pt}(i, k)$ and $\mathrm{Hyp}(i+1, k)$ imply $\mathrm{Sph}(i, k)$.
 
-Node: SG0V10100M · Lean: none
+Node: SG0V10100M · Lean: `Singularity.Patching.SphereFillingOfPointFilling`, `Singularity.Patching.sphereFillingOfPointFilling`
 
 The idea is to fill near each level fibre by $\mathrm{Pt}(i, k)$, cover $K$ by finitely many bumps, and join the local fillings one bump at a time by $\mathrm{Hyp}(i+1, k)$. Two difficulties are handled by collars and cutoffs. The local filling needs a boundary model that also sees the auxiliary function $\Psi$, which the given $\Xi$ need not do; a cutoff of $\Psi$ along a collar and P7 produce such a model without changing $\Xi$ near the boundary. And the joins must keep the boundary values, so they take place on a smaller box inside the collar, with a model $t_0$ that matches $\Xi$ near the boundary.
 
@@ -107,7 +109,7 @@ P4, P5, P6 and P2 produce plain visible and matching sets, which are neither ope
 
 **Proposition 10.4.4 (filling near a level fibre).** Let $i, k \in \mathbb N$ with $i + 1 \le k$. If $\mathcal G$ satisfies P1, P2, P4, P5 and P6, then $\mathrm{Pt}(i, k)$ holds.
 
-Node: SG0V10100N · Lean: none
+Node: SG0V10100N · Lean: `Singularity.Patching.PointFillingHolds`, `Singularity.Patching.pointFillingHolds`
 
 *Proof.* Let $K$ be saturated with $k$ independent levels and $w \in K$. Since $i + 2 \le k + 1$, Lemma 10.3.1(d) gives $\lambda_0, \dots, \lambda_{i+1} \in \Phi_\emptyset$ whose values at $w$ are linearly independent over $\mathbb Q$. Put $\Psi = \lambda_0 + \dots + \lambda_{i+1}$; it depends only on $K$ and $w$. Let $B$, $\Xi \in M_{i+1}$ and $\lambda$ be given with $\partial\mathcal A \subseteq \mathrm{Vis}^\circ_\Xi(\lambda) \cap \mathrm{Vis}^\circ_\Xi(\Psi)$, where $\mathcal A = \mathrm{Box}_{i+1}(\mathrm{Fib}(w), B)$. Put $R = [i+1]$, $J_0 = \lambda + \Psi$ and $N = \mathrm{Vis}^\circ_\Xi(J_0)$, an open set that contains $\partial\mathcal A$ by (V2). Since each $\lambda_l$ is a log function, it is constant on $\mathrm{Fib}(w)$, so $\lambda_l(z) = \lambda_l(w)$ at every point $z$ of every $L_T$ that lies over $\mathrm{Fib}(w)$. For a finite set $T \supseteq R$ we write $\ell_R(z) = (\ell_l(z))_{l \le i}$ for $z \in L_T$.
 

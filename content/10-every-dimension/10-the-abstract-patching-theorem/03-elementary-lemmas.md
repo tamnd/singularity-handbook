@@ -20,7 +20,9 @@ The proof of the abstract patching theorem uses a small set of tools, and this s
 - (d) If $K \subseteq L_\emptyset$ has $k$ independent levels and $w \in K$, there are $\lambda_0, \dots, \lambda_k \in \Phi_\emptyset$ whose values at $w$ are linearly independent over $\mathbb Q$.
 - (e) (bumps) For $w \in L_\emptyset$ and an open set $N \supseteq \mathrm{Fib}(w)$ there is $\beta \in \mathrm{PL}_\emptyset$ with $\beta < 0$ on $\mathrm{Fib}(w)$ and $\{\beta \le 0\} \subseteq N$.
 
-Node: SG0V10100D · Lean: `Singularity.Patching.PatchingSystem.exists_pos_sublevel_subset`, `Singularity.Patching.PatchingSystem.eq_empty_of_indepLevels_ge`, `Singularity.Patching.PatchingSystem.exists_level_indep`, `Singularity.Patching.PatchingSystem.exists_indep_values`, `Singularity.Patching.PatchingSystem.exists_bump`
+Node: SG0V10100D · Lean: `Singularity.Patching.PatchingSystem.exists_bump`
+
+Lean: parts (a) to (d) are `Singularity.Patching.exists_pos_sublevel_subset`, `Singularity.Patching.PatchingSystem.eq_empty_of_indepLevels_ge`, `Singularity.Patching.PatchingSystem.exists_level_indep` and `Singularity.Patching.PatchingSystem.exists_indep_values`.
 
 *Proof.* (a) The set $A \smallsetminus N$ is closed in the compact set $A$, hence compact. If it is empty, every $d > 0$ works. Otherwise $f > 0$ on it by hypothesis, so the continuous function $f$ attains a minimum $d_1 > 0$ on it, and $d = d_1/2$ works: a point of $A$ with $f \le d < d_1$ is not in $A \smallsetminus N$.
 
@@ -123,7 +125,9 @@ Then some $r \in M_S$ has $K \cap \{\psi \le c\} \subseteq \mathrm{Mt}^\circ(r, 
 $$C \cap \{\theta \le f_0\} \subseteq \mathrm{Val}^\circ(s), \qquad C \cap \{\theta \ge f\} \subseteq \mathrm{Val}^\circ(t), \qquad C \cap \{\theta = f\} \subseteq \mathrm{Mt}^\circ(s, t).$$
 Then some $r \in M_S$ has $C \cap \{\theta \le f\} \subseteq \mathrm{Mt}^\circ(r, s)$ and $C \cap \{\theta \ge f\} \subseteq \mathrm{Mt}^\circ(r, t)$.
 
-Node: SG0V10100G · Lean: `Singularity.Patching.PatchingSystem.glue_interior`, `Singularity.Patching.PatchingSystem.glue_collar`
+Node: SG0V10100G · Lean: `Singularity.Patching.PatchingSystem.glue_interior`
+
+Lean: part (b) is `Singularity.Patching.PatchingSystem.glue_collar`.
 
 In (a) the first two hypotheses say that $s$ sees $\psi$ on a neighbourhood of each point of $K \cap \{\psi \le c\}$ and $t$ on a neighbourhood of each point of $K \cap \{\psi \ge b\}$. In (b) the band of (a) shrinks to the single level $\theta = f$, and compactness supplies the band; the price is that $\theta$ must be universally seen and $C$ compact. Part (b) is the form used with collars.
 
@@ -155,7 +159,9 @@ If $U = \{v\}$ has one element, (ii) holds with the condition $w \in \mathrm{Vis
 - (a) for continuous functions $g_u : L_S \to \mathbb R$ ($u \in U$) and an open set $N \subseteq L_T$, the set of $w \in L_S$ such that every $z \in p_{ST}^{-1}(w)$ with $\ell_u(z) = g_u(w)$ for all $u$ lies in $N$ is open;
 - (b) (interior form) let $K \subseteq L_S$ be a set with $-N_u < m_u < 0$ on $K$ for all $u$ and $\Gamma_w \subseteq \mathrm{Vis}^\circ_\Xi(p_{ST}^*\lambda)$ for all $w \in K$; then $K \subseteq \mathrm{Vis}^\circ_Z(\lambda)$; and if $C \subseteq K$ satisfies $C \subseteq \mathrm{Vis}^\circ_{s_j}(\lambda)$ and $\Gamma_w \subseteq \mathrm{Mt}^\circ(\Xi, s_j|_T)$ for all $w \in C$, then $C \subseteq \mathrm{Mt}^\circ(Z, s_j)$.
 
-Node: SG0V10100H · Lean: none
+Node: SG0V10100H · Lean: `Singularity.Patching.PatchingSystem.slice`
+
+Lean: part (a) is `Singularity.Patching.PatchingSystem.isOpen_sliceSet_subset` and part (b) is `Singularity.Patching.PatchingSystem.slice_interior`.
 
 *Proof.* If $U = \emptyset$, then $T = S$, $\Gamma_w = \{w\}$, and we take $Z = \Xi$. Statement (i) is the hypothesis. For (ii), $w \in \mathrm{Mt}(\Xi, s_j|_S)$ by hypothesis, and $w \in \mathrm{Vis}_{s_j}(\lambda) \subseteq \mathrm{Val}(s_j)$, so $s_j|_S$ and $s_j$ match at $w$ by Lemma 10.1.3(5); by (10.1), $w \in \mathrm{Mt}(\Xi, s_j) = \mathrm{Mt}(Z, s_j)$.
 

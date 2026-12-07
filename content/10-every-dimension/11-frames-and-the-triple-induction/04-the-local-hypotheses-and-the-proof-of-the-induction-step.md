@@ -14,7 +14,9 @@ It remains to discuss the hypotheses P4 to P8 for the patching system of a frame
 
 **Proposition 11.4.1 (P4 and P8 at valuative fibres).** Let $A$ be a link frame over an F-finite field $k$, and let $w \in \mathcal L(A) = L_\emptyset$ be a valuative point at which $A$ has property (R) (Definition 8.4.1). Then P4 and P8 hold at $w$ for $\mathcal G(A)$: their conclusions hold for this $w$ and all choices of the other data.
 
-Node: SG0V10110Q · Lean: none
+Node: SG0V10110Q · Lean: `Singularity.LinkFrame.FrameSystem.localBoxAt_of_hasPropertyRAt`
+
+Lean: P8 is `Singularity.LinkFrame.FrameSystem.chartsNearFibreAt_of_hasPropertyRAt`.
 
 *Proof.* P8. Let $\lambda \in \Phi_\emptyset$, say $\lambda = q\log|J|$ with $q > 0$ and $J$ stable. Clause (R1) gives a stable ideal $I$ and an open set $N \supseteq \operatorname{Fib}(w)$ with $I \rhd_{w'} J$ for all $w' \in N$. By Proposition 11.3.2(1), $N \subseteq \mathrm{Vis}_I(\lambda)$, and since $N$ is open, $\operatorname{Fib}(w) \subseteq N \subseteq \mathrm{Vis}^\circ_I(\lambda)$. The level fibre of $w$ in the sense of Definition 10.1.7 is the level fibre of Definition 11.1.6, because $\Phi_\emptyset$ consists of the positive multiples of the functions $\log|J|$. So P8 holds with $s = I$.
 
@@ -34,7 +36,7 @@ The proof is a translation, and the work lies in the formulation of Definition 8
 
 **Question 11.4.2 (P4 and P8 at non-valuative fibres).** Let $A$ be a link frame over an F-finite field $k$ such that every member of $\mathcal B_{\mathrm{cl}}(A)$ has property (R) at every valuative point of its link and has global property (R). Do P4 and P8 hold for $\mathcal G(A)$ at every point of $\mathcal L(A)$ that is not valuative?
 
-Node: SG0V10110R · Lean: none
+Node: SG0V10110R · Lean: `Singularity.LinkFrame.FrameSystem.NonValuative`
 
 This is part (d) of Statement P. Let $w$ be a non-valuative point with centre $x$ and support point $\xi$. Then $\xi$ is not the generic point of $X$, and $\xi \notin V(\pi)$, because $|\pi|_w = e^{-1} > 0$. Property (R) at $w$ is not defined, so Proposition 11.4.1 does not apply. The expected argument passes to the closure $Y = \overline{\{\xi\}}$. If $Y$ is $T$-stable, the closure frame $Z$ of $A$ along $Y$ (Definition 11.4.8) has $n(Z) \le n(A)$ and $n(Z) + j(Z) < n(A) + j(A)$ by Proposition 11.2.3(2), and $w$ induces a valuative point $\bar w$ of the link of $Z$, after the rescaling that makes $|\pi_Z|_{\bar w} = e^{-1}$. If also $m(Z) \le m(A)$, then $Z \in \mathcal B_{\mathrm{cl}}(A)$, and property (R) of $Z$ at $\bar w$ gives models on $Z$. A model $I_Z$ on $Z$ is to be lifted to $A$ as $I + I_Y^N$, where $I$ is a stable ideal of $A$ whose restriction to $Y$ is $I_Z$ and $I_Y$ is the ideal of $Y$, and one would show that the lift controls $J$ near $\operatorname{Fib}(w)$. None of these steps is proved in general: the lift need not be stable, its control has not been compared with control on $Z$, $m(Z) \le m(A)$ is open, and if $Y$ is not $T$-stable its $T$-stable closure may be all of $X$.
 
@@ -106,7 +108,7 @@ At a link point $z$ with $|t|_z = s$ the new flow satisfies $|\phi_m(g)|_z r^m =
 
 **Question 11.4.6 (P5 and P7 from round frames).** Let $A$ be a link frame over an F-finite field with $m(A) \ge 1$ that has property (R) at every valuative point of $\mathcal L(A)$, and assume that every member of $\mathcal B_{\mathrm{rd}}(A)$ has global property (R). Does $\mathcal G(A)$ satisfy P5 and P7?
 
-Node: SG0V10110V · Lean: none
+Node: SG0V10110V · Lean: `Singularity.LinkFrame.FrameSystem.Round`
 
 This is part (e) of Statement P. The expected proof has five steps. (1) At a valuative point $z$ with $\operatorname{cod}_c(z) \ge 1$, clause (R3) gives a flow $\theta$ and a radius $\Lambda$ such that appending $(\theta, \Lambda)$ to the chain gives a chain and the orbit rank of the centre rises. (2) Expand the models at hand along $\theta$ and take a radius $r$ below their critical radii (Definition 11.4.3), so that they are stable for the round frame $A(\theta, r)$, or for the round frame of the cube frame $A_S$ when the data live on $L_S$. (3) Global property (R) of the round frame gives one model that controls the given ideals uniformly in the radius coordinate $t$, and its extension clause keeps the old model where $|t|$ is close to $1$. (4) For P5, read the result as a model $X$ on $S \cup \{v\}$ with $\ell_v = \log|t_v|$: clause (ii) of P5 is the extension clause near $\ell_v \ge -1$, clause (iii) is the relation $\rho(t, W; z)$ at the radii of the band $[l_0, l_1]$, and clause (i) is control of $\lambda_t$. (5) For P7, run the construction for the family $s_0, \dots, s_n$ at once, using the extension clause to keep $t_l \sim t_0$ on $\{\psi \le a'\}$.
 
@@ -116,7 +118,7 @@ Two of these steps are open. Step 3 needs the round frame, or some other frame t
 
 **Question 11.4.7 (codimension zero).** Let $A$ be a link frame over an F-finite field with $m(A) = 0$ that has property (R) at every valuative point of $\mathcal L(A)$. Does $\mathcal G(A)$ satisfy P5 and P7?
 
-Node: SG0V10110W · Lean: none
+Node: SG0V10110W · Lean: `Singularity.LinkFrame.FrameSystem.CodimZero`
 
 This is part (f) of Statement P. When $m(A) = 0$, every point $z \in V(\pi)$ has $\dim\mathcal O_{X,z} \le o_c(z) + b(z)$: the torus, the flows and the boundary characters account for all directions at $z$. The expected statement is that every stable ideal controlled by a stable $s$ near a fibre becomes, after a stable log refinement of $s$, the integral closure of an ideal generated by boundary sections near the centre. Then the models needed by P5 and P7 come from the toric calculus of Sections 6.4 and 6.5: subdivisions of fans, which can be chosen compatibly in families. For E6 this holds in the strongest form, since every stable ideal of every cube frame is monomial, and P5 and P7 hold (the example in Section 11.3). For the frame of $(\mathbb A^2, (x))$ with the translation of $y$ of radius $\Lambda \le e^{-1}$, which also has $m = 0$ (Section 11.1), the ideal $(x, y)$ is stable and is not generated by boundary sections at the origin; after the blowup of $(x, y)$, itself a stable ideal, it pulls back to $(x)$ or $(y)$, both boundary sections. In general neither the existence of a stable refinement nor the toric description of the controlled ideals is known; the first is the question, left open in Section 11.1, whether the refinements of Chapter 9 are stable.
 
@@ -136,7 +138,7 @@ A flow $\theta_i$ as in the third clause maps $I_{Y,y}$ into $I_{Y,y}[[\varepsil
 
 **Question 11.4.9 (P6 from closure frames).** Let $A$ be a link frame over an F-finite field such that every member of $\mathcal B_{\mathrm{cl}}(A)$ has global property (R). Does $\mathcal G(A)$ satisfy P6?
 
-Node: SG0V10110Y · Lean: none
+Node: SG0V10110Y · Lean: `Singularity.LinkFrame.FrameSystem.Closure`
 
 This is part (g) of Statement P. One step of the expected proof can be carried out. Let $Z \in M_S$, $\psi \in \Phi_S$ and $C \subseteq \mathrm{Vis}_Z(\psi)$ be as in P6, and $z \in C$, with support point $\xi$ and centre $x'$ on $X_S$. As in the proof of Proposition 11.3.3, applied to $A_S$, the values at $z$ of log functions lie in $\mathbb Q\Gamma_z$, where $\Gamma_z$ is the value group of the valuation that $z$ induces on $\kappa(\xi)$. By the hypothesis of P6, $\operatorname{rr}(\Gamma_z) \ge |S| + 1$. This valuation dominates the local ring $R = \mathcal O_{\overline{\{\xi\}}, x'}$, so Theorem 4.3.2 gives
 $$

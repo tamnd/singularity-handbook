@@ -14,7 +14,7 @@ This section states what the book proves, and on what it depends. The main theor
 
 **Definition 1.6.1 (F-finite field).** A field $k$ of characteristic $p > 0$ is *F-finite* if $[k : k^p] < \infty$.
 
-Node: SG0V10010F · Lean: none
+Node: SG0V10010F · Lean: `Singularity.IsFFiniteField`
 
 Every perfect field is F-finite, with $[k : k^p] = 1$. The field $\mathbb F_p(t_1, \dots, t_r)$ is F-finite with $[k : k^p] = p^r$, and a finitely generated extension of an F-finite field is F-finite (Section 3.4). The field $\mathbb F_p(t_1, t_2, \dots)$ in infinitely many variables is not F-finite (Exercise 1.9.10). F-finiteness is the finiteness condition under which the method works: over an F-finite field the absolute derivations of a function field form a finite-dimensional vector space (Chapter 3), and F-finite Noetherian rings are excellent (Section 3.4), so normalization is finite and singular loci are closed.
 
@@ -38,19 +38,19 @@ The method of the book, outlined in Chapter 2, works on a compact space of rank 
 
 **Statement M (monomialization of rank one valuations).** For every function field $K/k$ with $\operatorname{trdeg}_k K \le n$, every valuation ring $V$ of $K$ of rank one with $k \subseteq V$, every finitely generated $k$-subalgebra $A \subseteq V$ with fraction field $K$ and every finite set $\Psi \subseteq K^\times$, there are a finitely generated $A$-subalgebra $B \subseteq V$ and a regular system of parameters $x_1, \dots, x_d$ of the regular local ring $R = B_{\mathfrak m_V \cap B}$ such that every $\psi \in \Psi$ is a unit of $R$ times a Laurent monomial in $x_1, \dots, x_r$, where $r = \operatorname{rr}(V)$.
 
-Node: SG0V10010H · Lean: none
+Node: SG0V10010H · Lean: `Singularity.RankOneMonomializationOver`
 
 With $\Psi = \emptyset$, Statement M asserts that $V$ admits local uniformization (Definition 1.5.8): given a finite set $S \subseteq V$, choose $A$ containing $S$. The finite set $\Psi$ makes the statement stronger, and the strength is what the patching needs. A small case shows the shape of the conclusion. Let $v$ be the order of vanishing at the origin on $K = k(x, y)$, so $v(f)$ is the least degree of a monomial of $f \in k[x, y]$; it has rank one and $r = 1$. Take $A = k[x, y]$ and $\Psi = \{y\}$. At the centre $(x, y)$ of $v$ on $A$, the element $y$ is not a unit times a power of one parameter. Put $B = A[y/x] = k[x, y_1]$ with $y_1 = y/x$. Then $v(y_1) = 0$ and the residue of $y_1$ is transcendental over $k$, so the centre of $v$ on $B$ is the prime $(x)$, the local ring $R = k[x, y_1]_{(x)}$ is a discrete valuation ring with parameter $x_1 = x$, and $y = x_1 \cdot y_1$ with $y_1$ a unit of $R$. Here $d = 1$, although $K$ has transcendence degree $2$: the centre need not be a closed point. When $v$ is an Abhyankar valuation, Statement M is proved in Chapter 13, with the theorem of Knaf and Kuhlmann [KK05] as a model; Example 2.3.2 works one such case by hand.
 
 **Statement F (approximate additive flows).** Let $K/k$ be a function field with $\operatorname{trdeg}_k K = m \le n$, and $v$ a valuation of $K$ of rank one, trivial on $k$, such that $\operatorname{rr}(v) + \operatorname{trdeg}_k \kappa_v < m$ (so $v$ is not an Abhyankar valuation) and $v$ is *absolutely thick*: for every additive derivation $D$ of $K$ there is a constant $C$ with $|Dg|_v \le C |g|_v$ for all $g \in K$. Then there is an *approximate additive flow* at $v$ with a positive radius: a ring homomorphism $\theta \colon K \to K[[T]]$ with constant term the identity that moves $v$ in a controlled way for $|T|$ below a radius $\Lambda > 0$.
 
-Node: SG0V10010J · Lean: none
+Node: SG0V10010J · Lean: `Singularity.ApproximateAdditiveFlowOver`
 
 The precise conditions on $\theta$ are in Section 8.3 and Chapter 18. In characteristic zero a derivation $D$ gives such a map directly, the exponential $\exp(TD) = \sum_{i \ge 0} T^i D^i / i!$, which is a ring homomorphism $K \to K[[T]]$ by the Leibniz rule. In characteristic $p$ the factorials $i!$ vanish for $i \ge p$, the exponential does not exist, and Statement F asks for an approximate replacement where it is needed.
 
 **Statement C (stable charts).** Let $L$ be a subfield of transcendence degree at most $n$ over $k$ of a Hahn field $\kappa((t^{\mathbb R}))$ containing $k$ (Chapter 5). Suppose that $L$ has local monomialization at all its embeddings into the Hahn field (Definition 20.1.5), a property that Statement M is not known to give, and that generic flows with group laws are given over a Gauss extension of $L$. Then, after a further Gauss extension by a generic point of a polydisc, there is a monomial chart that monomializes a given finite set of elements and at which the flows are stable.
 
-Node: SG0V10010K · Lean: none
+Node: SG0V10010K · Lean: `Singularity.StableChartOver`
 
 In words: Statement M gives, at one valuation, a chart in which given elements are monomials; Statement C asks that such a chart can be chosen so that it keeps working at all nearby valuations reached by the flows of Statement F. Over an imperfect field $k$, stability means stability under flows that are near the identity on $k$ (Definition 20.3.6). The Hahn field model and the exact form are in Chapter 20 and Section 8.3.
 

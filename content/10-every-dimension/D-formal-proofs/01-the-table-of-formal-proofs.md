@@ -51,7 +51,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Theorem 3.3.6 | SG0V10030K | none | missing |
 | Proposition 3.3.7 | SG0V10030M | none | missing |
 | Proposition 3.4.2 | SG0V10030P | none | missing |
-| Theorem 3.4.3 | SG0000000N | `Singularity.Algebra.isRegularRing_iff_flat_frobenius` | proved |
+| Theorem 3.4.3 | SG0000000N | `Singularity.Algebra.isRegularLocalRing_iff_flat_frobenius` | proved |
 | Theorem 3.4.4 | SG0V10030Q | none | missing |
 | Theorem 3.4.5 | SG0V10030R | none | missing |
 | Theorem 3.5.2 | SG0000000P | `Singularity.cohen_structure` | proved |
@@ -159,7 +159,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Lemma 8.4.5 | SG0V10080M | none | missing |
 | Lemma 8.4.7 | SG0V10080Q | none | missing |
 | Proposition 8.4.8 | SG0V10080R | none | missing |
-| Theorem 8.5.1 | SG0V10080N | none | missing |
+| Theorem 8.5.1 | SG0V10080N | `Singularity.ReductionFFiniteInDim`, `Singularity.oneBlowup_of_propertyRAt` | proved from named hypotheses |
 | Corollary 8.5.2 | SG0V10080P | none | missing |
 | Proposition 9.1.2 | SG0V100902 | none | missing |
 | Theorem 9.1.4 | SG0V100904 | none | missing |
@@ -181,17 +181,17 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 9.4.5 | SG0V10090Q | none | missing |
 | Lemma 10.1.3 | SG0V101003 | `Singularity.Patching.PatchingSystem.mt_trans` | proved |
 | Lemma 10.1.5 | SG0V101005 | none | missing |
-| Theorem 10.2.1 | SG0V10100A | `Singularity.Patching.AbstractPatchingTheorem` | stated |
+| Theorem 10.2.1 | SG0V10100A | `Singularity.Patching.AbstractPatchingTheorem`, `Singularity.Patching.abstractPatchingTheorem` | proved |
 | Corollary 10.2.2 | SG0V10100B | none | missing |
 | Proposition 10.2.4 | SG0V10100C | none | missing |
-| Lemma 10.3.1 | SG0V10100D | `Singularity.Patching.PatchingSystem.exists_pos_sublevel_subset`, `Singularity.Patching.PatchingSystem.eq_empty_of_indepLevels_ge`, `Singularity.Patching.PatchingSystem.exists_level_indep`, `Singularity.Patching.PatchingSystem.exists_indep_values`, `Singularity.Patching.PatchingSystem.exists_bump` | proved |
+| Lemma 10.3.1 | SG0V10100D | `Singularity.Patching.PatchingSystem.exists_bump` | proved |
 | Lemma 10.3.2 | SG0V10100E | `Singularity.Patching.PatchingSystem.exists_cutoff` | proved |
 | Lemma 10.3.4 | SG0V10100F | `Singularity.Patching.PatchingSystem.exists_collar` | proved |
-| Lemma 10.3.5 | SG0V10100G | `Singularity.Patching.PatchingSystem.glue_interior`, `Singularity.Patching.PatchingSystem.glue_collar` | proved |
-| Lemma 10.3.6 | SG0V10100H | none | missing |
-| Proposition 10.4.2 | SG0V10100K | none | missing |
-| Proposition 10.4.3 | SG0V10100M | none | missing |
-| Proposition 10.4.4 | SG0V10100N | none | missing |
+| Lemma 10.3.5 | SG0V10100G | `Singularity.Patching.PatchingSystem.glue_interior` | proved |
+| Lemma 10.3.6 | SG0V10100H | `Singularity.Patching.PatchingSystem.slice` | proved |
+| Proposition 10.4.2 | SG0V10100K | `Singularity.Patching.HypersurfaceJoinOfSphereFilling`, `Singularity.Patching.hypersurfaceJoinOfSphereFilling` | proved |
+| Proposition 10.4.3 | SG0V10100M | `Singularity.Patching.SphereFillingOfPointFilling`, `Singularity.Patching.sphereFillingOfPointFilling` | proved |
+| Proposition 10.4.4 | SG0V10100N | `Singularity.Patching.PointFillingHolds`, `Singularity.Patching.pointFillingHolds` | proved |
 | Proposition 10.4.5 | SG0V10100P | `Singularity.Patching.PatchingSystem.globalModels_of_hypersurfaceJoin` | proved |
 | Lemma 11.1.2 | SG0V101102 | none | missing |
 | Proposition 11.1.5 | SG0V101104 | none | missing |
@@ -199,19 +199,19 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Corollary 11.1.12 | SG0V10110B | `Singularity.LinkFrame.HasGlobalR.exists_controls_univ` | proved |
 | Lemma 11.2.1 | SG0V10110C | `Singularity.lex_induction` | proved |
 | Proposition 11.2.3 | SG0V10110E | none | missing |
-| Theorem 11.2.4 | SG0V10110F | none | missing |
+| Theorem 11.2.4 | SG0V10110F | `Singularity.GlobalROfPropertyRAtFFiniteInDim`, `Singularity.hasGlobalR_of_hasPropertyRAt` | proved from named hypotheses |
 | Proposition 11.3.2 | SG0V10110J | none | missing |
-| Proposition 11.3.3 | SG0V10110K | none | missing |
-| Proposition 11.3.6 | SG0V10110P | none | missing |
-| Proposition 11.4.1 | SG0V10110Q | none | missing |
+| Proposition 11.3.3 | SG0V10110K | `Singularity.LinkFrame.FrameSystem.rationalRank` | proved |
+| Proposition 11.3.6 | SG0V10110P | `Singularity.LinkFrame.FrameSystem.hasGlobalR` | proved |
+| Proposition 11.4.1 | SG0V10110Q | `Singularity.LinkFrame.FrameSystem.localBoxAt_of_hasPropertyRAt` | proved |
 | Proposition 12.1.2 | SG0V101202 | none | missing |
 | Theorem 12.1.3 | SG0V101203 | none | missing |
 | Proposition 12.1.4 | SG0V101204 | none | missing |
 | Lemma 12.2.1 | SG0V101205 | none | missing |
 | Lemma 12.2.2 | SG0V101206 | none | missing |
 | Lemma 12.2.4 | SG0V101207 | none | missing |
-| Lemma 12.2.5 | SG0V101208 | none | missing |
-| Proposition 12.2.6 | SG0V101209 | none | missing |
+| Lemma 12.2.5 | SG0V101208 | `Singularity.IsBlowup.of_mul` | proved |
+| Proposition 12.2.6 | SG0V101209 | `Singularity.OneBlowup.strongResolution_of_resolution_X1` | proved from named hypotheses |
 | Theorem 12.3.1 | SG0V10120A | `Singularity.StrongResolutionOfGlobalRFFiniteInDim` | stated |
 | Lemma 12.3.2 | SG0V10120B | none | missing |
 | Lemma 12.3.3 | SG0V100802 | none | missing |
@@ -382,11 +382,11 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 5 | 15 | 0 | 0 | 0 | 15 |
 | 6 | 27 | 0 | 0 | 0 | 27 |
 | 7 | 24 | 0 | 0 | 1 | 23 |
-| 8 | 13 | 2 | 0 | 0 | 11 |
+| 8 | 13 | 2 | 1 | 0 | 10 |
 | 9 | 18 | 0 | 0 | 0 | 18 |
-| 10 | 14 | 6 | 0 | 1 | 7 |
-| 11 | 11 | 2 | 0 | 0 | 9 |
-| 12 | 11 | 0 | 0 | 1 | 10 |
+| 10 | 14 | 11 | 0 | 0 | 3 |
+| 11 | 11 | 5 | 1 | 0 | 5 |
+| 12 | 11 | 1 | 1 | 1 | 8 |
 | 13 | 23 | 0 | 0 | 0 | 23 |
 | 14 | 12 | 0 | 0 | 0 | 12 |
 | 15 | 16 | 0 | 0 | 0 | 16 |
@@ -400,4 +400,4 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 23 | 15 | 0 | 0 | 0 | 15 |
 | 24 | 11 | 2 | 0 | 4 | 5 |
 | 25 | 3 | 0 | 0 | 0 | 3 |
-| all | 354 | 23 | 0 | 10 | 321 |
+| all | 354 | 32 | 3 | 9 | 310 |

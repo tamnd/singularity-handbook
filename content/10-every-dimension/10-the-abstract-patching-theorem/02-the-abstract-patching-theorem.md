@@ -16,7 +16,7 @@ With the axioms in place we can state the theorem. It has a relative form, and t
 $$\{\alpha - \beta \le x\} \subseteq \mathrm{Vis}^\circ_{s_0}(\lambda) \cap \mathrm{Vis}^\circ_{s_0}(\alpha) \cap \mathrm{Vis}^\circ_{s_0}(\beta).$$
 Then some $s \in M_\emptyset$ has $\mathrm{Vis}_s(\lambda) = L_\emptyset$ and $\{\alpha - \beta \le x'\} \subseteq \mathrm{Mt}^\circ(s, s_0)$.
 
-Node: SG0V10100A · Lean: `Singularity.Patching.AbstractPatchingTheorem`
+Node: SG0V10100A · Lean: `Singularity.Patching.AbstractPatchingTheorem`, `Singularity.Patching.abstractPatchingTheorem`
 
 The proof occupies Section 10.4, which ends with the assembly of the induction. In words: if a model sees $\lambda$ near every point of a sublevel set of a PL function, then some model sees $\lambda$ everywhere and matches the given one near a smaller sublevel set. The two thresholds $x' < x$ cannot be merged: the new model is built by gluing across the band $\{x' \le \alpha - \beta \le x\}$, and gluing needs room.
 

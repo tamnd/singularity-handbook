@@ -103,7 +103,7 @@ The point of a monomial chart is that some elements become monomials in it, and 
 
 (c) The chart $C$ has *monomial denominators over* a subring $A \subseteq L$ if $A \subseteq R$ and every $f \in R$ has a monomial $b$ of $C$ with $b \in A$ and $fb \in A$.
 
-Node: SG0V102004 · Lean: none
+Node: SG0V102004 · Lean: `Singularity.Charts.IsMonomial`
 
 These are Definitions 13.1.5 and 13.1.6. By Lemma 13.1.8 (e), a monomial $ez^m$ lies in $R$ exactly when $m \ge 0$, so it is adapted exactly when $m = 0$, or all $m_i \ge 1$, or $|ez^m| > 1$. Monomials are units times Laurent monomials in the monomial coordinates alone: the non-monomial and residue coordinates never occur.
 
@@ -119,7 +119,7 @@ Local monomialization asks that every finite set of functions can be made adapte
 
 (b) Let $\Omega$ be a field containing $k$ with a real absolute value trivial on $k$, and let $L_0$ be a field finitely generated over $k$. Then $L_0$ has *LM at all embeddings into $\Omega$* if for every $k$-embedding $Q \colon L_0 \to \Omega$, isometric or not, the field $Q(L_0)$ with the absolute value restricted from $\Omega$ has LM. The restricted absolute value may be trivial.
 
-Node: SG0V102005 · Lean: none
+Node: SG0V102005 · Lean: `Singularity.Charts.HasLMAtAllEmbeddings`
 
 Part (a) is Definition 13.1.7. In part (b) the field $L_0$ need not carry an absolute value, and when it does, the embeddings $Q$ need not respect it. From Section 20.2 on, $\Omega$ is the Hahn field $\hat\Omega$ of Definition 20.2.1, and we say "LM at all embeddings" without naming it. Remark 21.1.4 explains why embeddings that are not isometric occur in the proof outlined in Chapter 21.
 
@@ -142,7 +142,7 @@ where $\partial'_1, \dots, \partial'_n$ are the derivations of Lemma 20.1.3 (c) 
 (c) $L$ is *full* if it has a monomial chart $C$ such that
 $$\inf\{\lvert\operatorname{logJac}(C, C')\rvert : C' \text{ a monomial chart of } L \text{ dominating } C\} > 0.$$
 
-Node: SG0V102006 · Lean: none
+Node: SG0V102006 · Lean: `Singularity.Charts.IsFull`
 
 By Lemma 20.1.3 (c) for $C'$, $d\xi_l/n_l = \sum_m\bigl(n'_m\partial'_m(\xi_l)/n_l\bigr)\,d\xi'_m/n'_m$, so $\operatorname{logJac}(C, C')$ is the determinant of the matrix that expresses the logarithmic basis of $C$ in the logarithmic basis of $C'$. In particular it is nonzero, $\operatorname{logJac}(C, C) = \pm1$, and $\operatorname{logJac}(C, C'') = \pm\operatorname{logJac}(C, C')\operatorname{logJac}(C', C'')$. When $k$ is F-finite but not perfect, we fix a $p$-basis $B_k$ of $k$, admit in (b) and (c) only charts whose coordinates together with $B_k$ form a $p$-basis of $L$, and let $\partial'_m$ be the derivations dual to the coordinates that vanish on $B_k$; for perfect $k$, $B_k$ is empty (Proposition 3.2.5) and this is the definition above.
 
@@ -180,7 +180,7 @@ together with a number $\operatorname{cap}(\alpha) \in (0, 1)$, its *cap*. We wr
 
 (d) $\alpha$ is *tight at* $\rho$ if it is norm-nonincreasing at $\rho$ and $|\operatorname{coeff}_e\alpha(f)|\rho^e = |f|$ for some $f \ne 0$ and some $e \ge 1$.
 
-Node: SG0V102007 · Lean: none
+Node: SG0V102007 · Lean: `Singularity.Charts.IsRegularLocalChart`
 
 Sections 8.3 and 21.1 write $s$ for the number $\rho$; here $s$ is the number of residue coordinates. Every monomial chart is a regular local chart: (C1) puts the $z_i$ and $y_j$ into $\mathfrak m_R$, so their absolute values are less than $1$, and $z_i \ne 0$ because $|z_i|$ is part of a multiplicatively independent family. The cap plays no role in this chapter; Statement C uses it to bound the radii of new variables. In terms of the Gauss norm of Definition 18.3.1, $\alpha$ is norm-nonincreasing at $\rho$ exactly when $\lVert\alpha(f)\rVert_\rho \le |f|$ for all $f \in L$, and then $\lVert\alpha(f)\rVert_\rho = |f|$, since the constant term of $\alpha(f)$ is $f$.
 

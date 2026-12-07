@@ -46,7 +46,7 @@ Two properties of $\hat\Omega$ are used again and again. The first lets us move 
 
 (b) Let $\Omega \supseteq k$ be a field with a real absolute value trivial on $k$. Then $\Omega$ is *large over $k$* if, for every field $F$ with $k \subseteq F \subseteq \Omega$ and $\operatorname{trdeg}_kF \le \aleph_0$, (i) every isometric embedding $F \to \Omega$, whether or not it fixes $k$, extends to an isometric automorphism of $\Omega$, and (ii) for every $N \ge 1$ and every $c \in \mathbb R_{>0}^N$ there is a Gauss tuple of radii $c$ over $F$ in $\Omega^N$.
 
-Node: SG0V10200B · Lean: none
+Node: SG0V10200B · Lean: `Singularity.Charts.IsGaussTuple`
 
 A Gauss tuple $a$ of radii $c$ over $F$ has $|a^d| = c^d$ for every $d \in \mathbb N^N$, and its entries are algebraically independent over $F$, since $P(a) \ne 0$ for $P \ne 0$. The absolute value it induces on $F(a)$ is the Gauss absolute value of radii $c$. A Gauss tuple over $F$ is a Gauss tuple over every subfield of $F$. In part (b), the bound on the transcendence degree cannot be dropped from (i): Remark 5.2.8 (2) gives an isometric $k$-embedding of $\kappa$ into itself that is not onto, and it does not extend.
 
@@ -102,7 +102,7 @@ A flow moves the local ring $R$ of a chart out of $R$. Already the torus flow $x
 
 (d) For a monomial chart $C$ of a subfield $L$, with local ring $R$, and a Gauss tuple $a$ of radius $1$ over $L$, we put $H(C, a) = \operatorname{Hens}(R[a])$.
 
-Node: SG0V10200D · Lean: none
+Node: SG0V10200D · Lean: `Singularity.Charts.henselization`
 
 The ring $\mathcal O$ is Hensel closed: the inverse of an element of absolute value $1$ has absolute value $1$, and a Hensel root $\vartheta$ over $\mathcal O$ has $|\vartheta| \le \max(|\vartheta_0|, |\vartheta - \vartheta_0|) \le 1$. So the intersection in (c) is over a nonempty family, and $D \subseteq \operatorname{Hens}(D) \subseteq \mathcal O$. In (d), $R$ is dominated by the valuation ring of $L$, so $R \subseteq \mathcal O$, and $|a_i| = 1$, so $R[a] \subseteq \mathcal O$. The units of $R$ are the elements of $R$ of absolute value $1$, because $\mathfrak m_R = R \cap \mathfrak m_L$. Lemma 20.2.6 (e) below shows that $\operatorname{Hens}(D)$ lies in the henselization of the field of fractions of $D$, so the Hensel closure is a ring version of the henselization, small enough to remember the chart. Section 4.5 defines the henselization of a valued field abstractly; Exercise 20.6.5 shows that $F^h$ is a henselization of $F$ in that sense, and we do not use this.
 
@@ -154,7 +154,7 @@ The flows of Chapter 18 are Hasse-Schmidt maps $\theta : L \to L[[X]]$, formal p
 
 (e) Let $L = L_0(T_1, \dots, T_j)$ with a subfield $L_0$ and $T_1, \dots, T_j \in L^\times$. A generic flow $g$ over $(L, a)$ is a *torus flow for $T_i$ over $L_0$* if it fixes every element of $L_0$ and every $T_{i'}$ with $i' \ne i$, and $g(T_i) = T_i(1 + a_l)$ for some $l \le N$.
 
-Node: SG0V10200F · Lean: none
+Node: SG0V10200F · Lean: `Singularity.Charts.IsGenericFlow`
 
 Over a perfect field an isometric automorphism near the identity on $k$ fixes $k$ (Lemma 20.3.7), and Definition 20.3.6 discusses the condition over an F-finite field. The constant $c = 0$ gives the additive law $a' + a''$, and $c = e_l$, the $l$-th unit vector, gives the multiplicative law $(1 + a'_l)(1 + a''_l) - 1$ in the $l$-th entry and the additive law in the others.
 
