@@ -4,6 +4,28 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.2] - 2026-12-08
+
+### Added
+
+- Volume 10, Chapter 13 (Monomialization statements and the Abhyankar case): Sections 13.5 to 13.7, with rank one and local uniformization, notes and exercises. The chapter is complete.
+- Volume 10, Chapter 19 (The flow theorem): Sections 19.3 to 19.5, with the obstacle, Questions 19.3.4 to 19.3.6, notes and exercises. The chapter is complete.
+- Volume 10, Chapter 25 (Consequences and open problems): Sections 25.1 to 25.3, with Table 25.1.1 of what is proved and the open problems. The chapter is complete.
+- Volume 10, Sections 7.4 (compactness of the link), 9.3 (refinement, the step and transitivity) and 20.1 and 20.2 (charts at a point of the link and the model over a Hahn field).
+- Volume 10, Sections 8.4 and 8.5 completed: Question 8.4.3 has parts (a), (b) and (c), one for each clause of property (R), with the cases that are proved (Lemma 8.4.7, Proposition 8.4.8), and the proof of Theorem 8.5.1 is printed in full.
+
+### Changed
+
+- Volume 10, Definition 8.4.1 and Definition 10.1.9: clause (R2) and hypothesis P4 ask for points in the interior of the set where the model controls the given ideal, not in the interior of its good locus. Proposition 10.4.4, Section 10.5 and Proposition 11.4.1 follow. Corollary 8.5.2 assumes positive answers to parts (a), (b) and (c) of Question 8.4.3.
+- Volume 10, Proposition 9.1.2 has two more clauses, labelled (a) to (c).
+
+### Fixed
+
+- Volume 10, Definition 8.4.1: the old clause (R2) fails for the trivial frame of the plane with boundary $x$ and the ideal $(x, y)$, which is now a printed non-example.
+- Volume 10, Definition 20.1.6(b) and Section 8.3: the log Jacobian is the matrix of the old log basis in the new one; the other direction makes fullness hold for every chart.
+- Volume 10, Remark 10.5.4: Chapter 11 proves P3 for frames, and P1 and P2 come from Statement P.
+- Volume 10, Question 11.3.4, Step 1: Proposition 9.3.8 does not give refinements with the same centres.
+
 ## [0.15.1] - 2026-12-08
 
 ### Added
