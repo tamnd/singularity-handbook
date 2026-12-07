@@ -10,14 +10,14 @@ reviewed_by: []
 
 The patching step of Problem 12.38.30, part 3, asks how to pass from local uniformization at each valuation to a repair of one input of $\mathrm{RelPrinc}_{4, \rm closed}(k)$. Section 12.46 states a global form of it, $(\mathrm{PATCH})(K)$, and leaves it open. This section works with one input $Y$ at a time and makes the patching step precise in three parts.
 
-The first part is relative patching. Theorem 12.19.11 and Theorem 12.7.13 have relative forms over the closed fibre of an input. They need a weak form of strong principalization over the closed fibre, which we call $\mathrm{SP}^{\rm w}$, and the relative form of the closure condition (A$^{\rm w}$). The second part is the regress. $\mathrm{SP}^{\rm w}$ at any datum reduces, by Theorem A, to repairs in blowup form at finitely many new inputs. The relative closure condition reduces in the same way, given a relative form of Theorem 12.36.14 that we state as a conjecture. So a repair of one input reduces to repairs of finitely many descendants, and the question is whether the tree of descendants is finite. The third part is an induction scheme for this tree. We state axioms (A1) to (A5) for an invariant $\iota$, prove that they give a repair, and test them on three examples.
+The first part is relative patching. Theorem 12.19.11 and Theorem 12.7.13 have relative forms over the closed fibre of an input. They need a weak form of strong principalization over the closed fibre, which we call $\mathrm{SP}^{\rm w}$, and the relative form of the closure condition (A$^{\rm w}$). The second part is the regress. $\mathrm{SP}^{\rm w}$ at any datum reduces, by Theorem A, to repairs in blowup form at finitely many new inputs. The relative closure condition reduces in the same way, given a relative form of Theorem 12.36.14 that we state as a conjecture. Section 12.54 proves this conjecture (Theorem 12.54.5). So a repair of one input reduces to repairs of finitely many descendants, and the question is whether the tree of descendants is finite. The third part is an induction scheme for this tree. We state axioms (A1) to (A5) for an invariant $\iota$, prove that they give a repair, and test them on three examples.
 
 The results are these.
 
 1. Relative patching: local uniformization in blowup form at the closed points of $\mathcal{V}_s$ and two-model patching give a repair in blowup form (Theorem 12.50.5). Two-model patching follows from $\mathrm{SP}^{\rm w}$ and the relative closure condition (Theorem 12.50.8).
 2. Under $\mathrm{SP}^{\rm w}$ every projective repair can be put in blowup form (Proposition 12.50.11).
 3. $\mathrm{SP}^{\rm w}$ follows from Theorem A and repairs in blowup form at finitely many explicit inputs (Theorem 12.50.13). Projective $\mathrm{RelPrinc}_{4, \rm closed}(k)$ implies $\mathrm{SP}^{\rm w}$ over $k$. So the projective form and the blowup form of $\mathrm{RelPrinc}_{4, \rm closed}(k)$ are equivalent, given the theorem of Raynaud and Gruson (Theorem 12.50.14). This settles the global form of Remark 12.32.27.
-4. The relative closure condition follows from repairs in blowup form at finitely many explicit inputs, if a bad image is finite (Theorem 12.50.17). The finiteness is Conjecture 12.50.18, the relative form of Theorem 12.36.14.
+4. The relative closure condition follows from repairs in blowup form at finitely many explicit inputs, if a bad image is finite (Theorem 12.50.17). The finiteness is Conjecture 12.50.18, the relative form of Theorem 12.36.14, which Theorem 12.54.5 proves.
 5. A repair of one input reduces to repairs of finitely many descendants, whose base rings strictly dominate the base ring of the input (Theorem 12.50.19).
 6. The $\iota$-induction theorem (Theorem 12.50.23) and the equivalence of a global invariant with termination (Proposition 12.50.24). No invariant with the locality axiom (A3) is known in dimension 4 (Remark 12.50.25).
 7. Tests: the repair of item 9 is an instance of the induction (Example 12.50.26). The invariant $\Psi_C$ of Section 12.45 and the recursion of Theorem D give no such invariant (Remarks 12.50.27 and 12.50.28).
@@ -174,7 +174,7 @@ Status: proved here.
 
 *Proof.* Theorem 12.50.8 gives $\mathrm{Fund}^{\rm rel}$, and Theorem 12.50.5, part 1, gives the repair. $\square$
 
-**Remark 12.50.10 ($\mathrm{SP}^{\rm w}$ and local uniformization are not known to suffice).** $\mathrm{SP}^{\rm w}$ controls a modification of $M$ over $\mathrm{Good}(M)$ only. In Construction 12.50.6 this is enough for Steps 2, 3 and 5. It also gives a model that dominates $M_0$ and $M_1$ and is good on $G(M_0)$: take $V_2$ and Lemma 12.50.1, part 3. The two-sided conclusion of $\mathrm{Fund}^{\rm rel}$ needs case (c) of Step 6, and case (c) needs (A$^{\rm w}$)$^{\rm rel}$ or its weaker form. No form of $\mathrm{SP}^{\rm w}$ says how the closure of the fundamental locus over $\mathrm{Good}(V_2)$ meets $A_1$, and Remark 12.36.10 shows that the closure condition can fail for a given choice. So the statement "$\mathrm{SP}^{\rm w}$ and $\mathrm{LU}^{\rm rel}$ give $\mathrm{RelPrinc}$" is open. Under $\mathrm{RelPrinc}^{\rm bl}(k)$ its conclusion holds, so it cannot be refuted without refuting $\mathrm{RelPrinc}^{\rm bl}(k)$. The relative closure condition is the relative form of the kernel K2, and Theorem 12.50.17 reduces it to repairs at new inputs.
+**Remark 12.50.10 ($\mathrm{SP}^{\rm w}$ and local uniformization are not known to suffice).** $\mathrm{SP}^{\rm w}$ controls a modification of $M$ over $\mathrm{Good}(M)$ only. In Construction 12.50.6 this is enough for Steps 2, 3 and 5. It also gives a model that dominates $M_0$ and $M_1$ and is good on $G(M_0)$: take $V_2$ and Lemma 12.50.1, part 3. The two-sided conclusion of $\mathrm{Fund}^{\rm rel}$ needs case (c) of Step 6, and case (c) needs (A$^{\rm w}$)$^{\rm rel}$ or its weaker form. No form of $\mathrm{SP}^{\rm w}$ says how the closure of the fundamental locus over $\mathrm{Good}(V_2)$ meets $A_1$, and Remark 12.36.10 shows that the closure condition can fail for a given choice. So the statement "$\mathrm{SP}^{\rm w}$ and $\mathrm{LU}^{\rm rel}$ give $\mathrm{RelPrinc}$" is open. Under $\mathrm{RelPrinc}^{\rm bl}(k)$ its conclusion holds, so it cannot be refuted without refuting $\mathrm{RelPrinc}^{\rm bl}(k)$. The relative closure condition is the relative form of the kernel K2, and Theorem 12.50.17 reduces it to repairs at new inputs. Section 12.54 makes this precise. Over one function field $K$, the statement is equivalent to the statement that $\mathrm{SP}^{\rm w}(K)$ and $\mathrm{PS}^{\rm bl}(K)$ give the agreement condition $\mathrm{AG}(K)$ of Definition 12.54.9 (Theorem 12.54.12). At one datum, AG is equivalent to repairs at the inputs $E_t$, and the stronger claim that every output of $\mathrm{SP}^{\rm w}$ agrees is false (Proposition 12.54.10). The statement stays open.
 
 **Proposition 12.50.11 (from projective form to blowup form).** Assume $\mathrm{SP}^{\rm w}(Y)$. Let $M$ be an input over $Y$, projective over $Y$ and not necessarily in blowup form. Then there is an input $M'''$ over $Y$ in blowup form that dominates $M$, such that the preimage of $\mathrm{Good}(M)$ in $M'''$ is good. So $G(M''') \supseteq G(M)$, and $\mathrm{Bad}(M''')$ lies over $\mathrm{Bad}(M)$. In particular:
 
@@ -276,31 +276,31 @@ This follows the pattern of Theorem 12.36.5, part 4. It does not need the route 
 
 Lean: none.
 
-Status: open. We expect a routine transfer of the proof of Theorem 12.36.14, along the six steps below. It would use neither K1 nor $\mathrm{RelPrinc}(k)$ in steps 1 to 5.
+Status: proved, by Theorem 12.54.5, in a stronger form: $V_2^+$ is normal, and $h$ is an isomorphism over all of $\operatorname{Reg}(V_2)$. Step 4 of the plan below is not needed (Lemma 12.54.1). The proof uses neither K1, nor $\mathrm{RelPrinc}(k)$, nor $\mathrm{SP}^{\rm w}$. It rests on Theorem 12.35.1, so on clause 2 of Theorem 12.35.5, which its source proves only by a sketch.
 
-Given the conjecture, $V_2^+$ dominates $M_0$ and $M_1$, and it is good over $\pi^{-1}(U_0)$, because $h$ is an isomorphism over $\mathrm{Good}(V_2)$. Proposition 12.50.11, applied to $V_2^+$, gives an input in blowup form with the same properties, whose bad points lie over $\mathrm{Bad}(V_2^+)$. So it is a choice in Step 2 in the wide sense with a finite bad image $F_1$, and Theorem 12.50.17 applies to it.
+Given the conjecture, $V_2^+$ dominates $M_0$ and $M_1$, and it is good over $\pi^{-1}(U_0)$, because $h$ is an isomorphism over $\mathrm{Good}(V_2)$. Proposition 12.50.11, applied to $V_2^+$, gives an input in blowup form with the same properties, whose bad points lie over $\mathrm{Bad}(V_2^+)$. So it is a choice in Step 2 in the wide sense with a finite bad image $F_1$, and Theorem 12.50.17 applies to it. This is Corollary 12.54.6.
 
-The proof of Theorem 12.36.14 has to be rewritten in the relative setting in six steps.
+The proof of Theorem 12.36.14 has to be rewritten in the relative setting in six steps. Theorem 12.54.5 does this, and Remark 12.54.7 compares the steps. One step of the proof of Theorem 12.36.14 fails as written: a point closed in an open subset of $V_2$ need not be a closed point, since $V_2$ is not a Jacobson scheme. Lemma 12.54.2 replaces it.
 
 1. *Normalize.* $V_2$, or its part $A_1$, can have singular components of codimension 1, and Proposition 12.36.13 uses the condition $R_1$ of a normal scheme to bound the dimension of the bad set by 2. Replace $V_2$ by its normalization. It is finite over $V_2$, because $V_2$ is excellent, it is an isomorphism over the regular set $\mathrm{Good}(V_2)$, and it still dominates $M_0$ and $M_1$. The blowup form is lost here. Step 6 restores it.
 2. *Bad equals singular on $A_1$.* Over $U_1$ the ideal $I$ is invertible, so on the part over $U_1$ the bad locus is the singular locus. This is what lets Propositions 12.36.12 and 12.36.13, which are about singular loci, apply.
 3. *Heights.* For a point $x$ of $V_2$ over $s$, $\dim \mathcal{O}_{V_2, x} = 4 - \dim \overline{\{x\}}$, where the closure is taken in the closed fibre. This follows from the dimension formula over the universally catenary ring $A$ [Mat, Theorem 15.6], since $V_2$ is integral, of finite type and birational over $A$. The dimension counts of Proposition 12.36.13 and of Proposition 12.36.12 need it: the generic points of the 2-dimensional components of the bad set have height 2, and those of its 1-dimensional components have height 3.
-4. *Spread out before Lemma B.* Lemma 12.32.13 and Lemma 12.36.15 assume that the base is an integral quasi-projective scheme over $k$. So spread $V_2$ out to $V_2^\circ$ over $X^\circ$ as in Lemma 12.50.12, part 1, apply the two lemmas there, and localize at $s$. After localization the part that the lemmas do not control lies over $\mathrm{Bad}(V_2) \subseteq V_{2, s}$.
+4. *Spread out before Lemma B (not needed).* Lemma 12.54.1 proves Lemma 12.32.13 and Lemma 12.36.15 over a base with an ample invertible sheaf, so this step can be omitted. Lemma 12.32.13 and Lemma 12.36.15 assume that the base is an integral quasi-projective scheme over $k$. So spread $V_2$ out to $V_2^\circ$ over $X^\circ$ as in Lemma 12.50.12, part 1, apply the two lemmas there, and localize at $s$. After localization the part that the lemmas do not control lies over $\mathrm{Bad}(V_2) \subseteq V_{2, s}$.
 5. *Theorem 12.35.1 is used unchanged.* It is stated for reduced, separated, Noetherian, excellent schemes of dimension at most 3 with an ample invertible sheaf, so it applies to the semilocalization at the curves directly. Theorem 12.5.7 applies to the 2-dimensional semilocalization at the surfaces, as in Proposition 12.36.13.
 6. *Restore blowup form.* Apply Proposition 12.50.11 to the model of steps 1 to 5. This uses $\mathrm{SP}^{\rm w}$ at one SP-datum. By Theorem 12.50.13 it is a call of the regress, and its inputs $D_t$ count among the descendants in Theorem 12.50.19.
 
-**Theorem 12.50.19 (the regress for one input).** Let $Y$ be an input over $k$. Assume $\mathrm{LU}^{\rm rel}_{\rm bl}(\nu, Y)$ for every closed $\nu \in \mathcal{V}_s$, and assume Conjecture 12.50.18 for every construction below. Then there is a finite set $\mathcal{D}(Y)$ of inputs over $k$, the *descendants* of $Y$, such that if every member of $\mathcal{D}(Y)$ has a repair in blowup form, then $Y$ has a repair in blowup form. The descendants are:
+**Theorem 12.50.19 (the regress for one input).** Let $Y$ be an input over $k$. Assume $\mathrm{LU}^{\rm rel}_{\rm bl}(\nu, Y)$ for every closed $\nu \in \mathcal{V}_s$,. Then there is a finite set $\mathcal{D}(Y)$ of inputs over $k$, the *descendants* of $Y$, such that if every member of $\mathcal{D}(Y)$ has a repair in blowup form, then $Y$ has a repair in blowup form. The descendants are:
 
-1. the inputs $D_t$ of Theorem 12.50.13 for the $\mathrm{SP}^{\rm w}$ calls in Steps 2 and 5 of each of the $r - 1$ applications of Theorem 12.50.8, and for the call of Proposition 12.50.11 in step 6 of Conjecture 12.50.18;
+1. the inputs $D_t$ of Theorem 12.50.13 for the $\mathrm{SP}^{\rm w}$ calls in Steps 2 and 5 of each of the $r - 1$ applications of Theorem 12.50.8, and for the call of Proposition 12.50.11 in step 6 of the plan after Conjecture 12.50.18 (Corollary 12.54.6);
 2. the inputs $E_t$ of Theorem 12.50.17.
 
 The base ring of every descendant is a regular local ring $\mathcal{O}_{N, t}$ of dimension 4 with fraction field $K$, for an input $N$ over $Y$ and a closed point $t$ of $\mathrm{Good}(N) \cap N_s$. It strictly dominates $A$.
 
 Lean: none.
 
-Status: proved here, given Conjecture 12.50.18.
+Status: proved here, given Theorem 12.54.5 and Corollary 12.54.6. It is a proved reduction in $\mathrm{SP}^{\rm w}$ form, given cited results. It keeps $\mathrm{LU}^{\rm rel}_{\rm bl}$ at the closed points of $\mathcal{V}_s$ as a hypothesis, and through Theorem 12.54.5 it depends on Theorem 12.35.1, so on the sketched clause 2 of Theorem 12.35.5 (Remark 12.54.8).
 
-*Proof.* Follow the proof of Theorem 12.50.5, part 1, with $r$ models $M_1, \dots, M_r$. For each of the $r - 1$ uses of $\mathrm{Fund}^{\rm rel}$, run Construction 12.50.6, with $V_2$ replaced by the model in blowup form of Conjecture 12.50.18 and with $W_1$ chosen by Theorem 12.50.17. Then Theorem 12.50.8 gives $\mathrm{Fund}^{\rm rel}$, with Theorem 12.50.13 at every $\mathrm{SP}^{\rm w}$ call. Each call contributes finitely many descendants, and there are finitely many calls. The last claim is part of Theorems 12.50.13 and 12.50.17. $\square$
+*Proof.* Follow the proof of Theorem 12.50.5, part 1, with $r$ models $M_1, \dots, M_r$. For each of the $r - 1$ uses of $\mathrm{Fund}^{\rm rel}$, run Construction 12.50.6, with $V_2$ replaced by the model in blowup form of Corollary 12.54.6 and with $W_1$ chosen by Theorem 12.50.17. Then Theorem 12.50.8 gives $\mathrm{Fund}^{\rm rel}$, with Theorem 12.50.13 at every $\mathrm{SP}^{\rm w}$ call. Each call contributes finitely many descendants, and there are finitely many calls. The last claim is part of Theorems 12.50.13 and 12.50.17. $\square$
 
 The same argument applies to a descendant, whose base ring $R$ plays the role of $A$. So every descendant of a descendant has a base ring that strictly dominates $R$.
 
@@ -308,7 +308,7 @@ The same argument applies to a descendant, whose base ring $R$ plays the role of
 
 1. Applying Theorem 12.50.19 to each descendant gives a rooted tree of inputs over $k$ with finite branching. Along a branch the base rings form a chain $A \subsetneq R_1 \subsetneq R_2 \subsetneq \dots$ of regular local rings of dimension 4 with fraction field $K$, each strictly dominating the previous one. By König's lemma the tree is finite if and only if every branch is finite. If every leaf has a repair in blowup form, so does $Y$.
 2. The union of an infinite chain $R_1 \subsetneq R_2 \subsetneq \dots$ is a local ring that dominates $A$, and it is dominated by some $\nu_\infty \in \mathcal{V}_s$. It need not be a valuation ring. $\mathrm{LU}^{\rm rel}(\nu_\infty)$ gives an input that is good at the center of $\nu_\infty$. It does not stop the branch, because the descendants come from patching, which is a global operation over $\mathcal{V}_s$. This is Example 12.19.15 again. We know no argument that turns local uniformization at limit valuations into the finiteness of the tree.
-3. So a repair of $Y$ in blowup form follows from three things: Conjecture 12.50.18, $\mathrm{LU}^{\rm rel}_{\rm bl}$ at the closed points of $\mathcal{V}_s$ for every input that occurs, and the finiteness of the tree. The spreading out, the gluing at finitely many points and the relative patching are proved.
+3. So a repair of $Y$ in blowup form follows from two things: $\mathrm{LU}^{\rm rel}_{\rm bl}$ at the closed points of $\mathcal{V}_s$ for every input that occurs, and the finiteness of the tree. Conjecture 12.50.18 was a third condition, and it is now Theorem 12.54.5. The spreading out, the gluing at finitely many points and the relative patching are proved.
 
 ### An induction scheme
 
@@ -318,7 +318,7 @@ The same argument applies to a descendant, whose base ring $R$ plays the role of
 - (R0') *Projective modification.* The same with $Y_1$ any input over $Y$. It is proj-sound. It is bl-sound under $\mathrm{SP}^{\rm w}(Y)$, by Proposition 12.50.11.
 - (R1) *Point blowup of the base.* Let $X' = \mathrm{Bl}_s X^\circ$ for an affine open $X^\circ \ni s$, with exceptional divisor $E$, and put $X'_s = X' \times_{X^\circ} X_s$. The join $Y_1 = \mathrm{Bl}_{\mathfrak{m}_s \mathcal{O}_Y} Y$ of $Y$ and $X'_s$ is an input over $Y$ in blowup form. By Corollary 12.32.14, $Y_1 = \mathrm{Bl}_{\mathfrak{b}} X'_s$ for a coherent ideal $\mathfrak{b}$, and we spread $\mathfrak{b}$ out to a coherent ideal on an open neighbourhood $X''$ of $E$ in $X'$ [EGA4, 8.8.2]. If the bad image $F_1 \subseteq E$ of $Y_1 \to X'_s$ is a finite set of closed points, the descendants are $(X'', I \mathcal{O}_{X''} \cdot \mathfrak{b}, t', Y_1 \times_{X''} \operatorname{Spec} \mathcal{O}_{X'', t'})$ for $t' \in F_1$. (H1) holds, because $\mathrm{Bl}_{\mathfrak{b}}$ is an isomorphism where $\mathfrak{b}$ is invertible, and $\mathfrak{b}$ is invertible where $I \mathfrak{b}$ is, by Lemma 12.50.1, part 1. (H2) holds, because the punctured spectrum at $t'$ lies in $X'_s$ off $F_1$. A repair for $I \mathfrak{b}$ makes $I$ invertible, by Lemma 12.50.1, part 1. It is bl-sound, by the gluing of Remark 12.32.23(b) and (F2).
 - (R2) *Change of ideal and model at the same point.* $\mathbf{Y} \mapsto (X, I_1, s, Y_1)$ for another input at $s$, provided every repair of the new input has a morphism to $Y$ over $X_s$ that is a repair of $\mathbf{Y}$. It is proj-sound by definition. Example 12.50.26 uses it.
-- (R3) *Patching.* $\mathbf{Y} \mapsto \mathcal{D}(Y)$ of Theorem 12.50.19, given $\mathrm{LU}^{\rm rel}_{\rm bl}$ at the closed points of $\mathcal{V}_s$ and Conjecture 12.50.18. It is bl-sound. It is not known to be proj-sound, because the gluing of Remark 12.32.23(b) needs blowup form.
+- (R3) *Patching.* $\mathbf{Y} \mapsto \mathcal{D}(Y)$ of Theorem 12.50.19, given $\mathrm{LU}^{\rm rel}_{\rm bl}$ at the closed points of $\mathcal{V}_s$. Its use of Conjecture 12.50.18 is now covered by Theorem 12.54.5. It is bl-sound. It is not known to be proj-sound, because the gluing of Remark 12.32.23(b) needs blowup form.
 
 So (R0) has both types, (R0') and (R2) are proj-sound, and (R1) and (R3) are bl-sound.
 
@@ -405,10 +405,10 @@ In positive characteristic the classical resolution invariants are not monotone.
 
 1. *Termination (node N3c).* Find a class $\mathcal{C}$ of inputs that contains every input over $k$, or every input of a given kind together with its descendants, and an invariant $\iota$ on $\mathcal{C}$ that satisfies (A1) to (A5) with (A3) in at least the weak form. Equivalently, by Proposition 12.50.24, find a strategy of reductions whose trees are finite and prove it by a local invariant. Example 12.50.26 shows that the reductions must allow preparatory point blowups.
 2. *Relative local uniformization.* Prove $\mathrm{LU}^{\rm rel}_{\rm bl}(\nu, Y)$ at the closed points $\nu$ of $\mathcal{V}_s$ for every input $Y$ that occurs in the regress. Section 12.38 proves it for Abhyankar valuations with condition (C), and Section 12.47 treats some cases without (C).
-3. *The relative form of Theorem 12.36.14.* Prove Conjecture 12.50.18, along its six steps.
+3. *The relative form of Theorem 12.36.14.* Prove Conjecture 12.50.18, along its six steps. Solved by Theorem 12.54.5. What remains of Remark 12.50.10 is the agreement condition AG (Problem 12.54.15).
 4. *The per-input blowup form.* Decide whether every input that has a repair has a repair in blowup form (Remark 12.50.15, part 1).
 
-Status: open. Parts 1 and 2 are open in general. Part 3 is expected to be routine. Part 4 holds under $\mathrm{SP}^{\rm w}(Y)$ by Proposition 12.50.11.
+Status: open. Parts 1 and 2 are open in general. Part 3 is solved by Theorem 12.54.5. Part 4 holds under $\mathrm{SP}^{\rm w}(Y)$ by Proposition 12.50.11.
 
 ### Exercises
 
@@ -421,9 +421,9 @@ Status: open. Parts 1 and 2 are open in general. Part 3 is expected to be routin
 
 ### What this section does not prove
 
-- It does not prove $\mathrm{RelPrinc}(k)$ or the patching step of Problem 12.38.30, part 3. It reduces a repair of one input to three open statements, listed in Problem 12.50.29.
-- It does not prove that $\mathrm{SP}^{\rm w}$ and $\mathrm{LU}^{\rm rel}$ give $\mathrm{RelPrinc}(k)$ (Remark 12.50.10).
-- It does not prove Conjecture 12.50.18. The six steps are a plan, not a proof.
+- It does not prove $\mathrm{RelPrinc}(k)$ or the patching step of Problem 12.38.30, part 3. It reduces a repair of one input to open statements, listed in Problem 12.50.29. Of these, part 3 is solved by Theorem 12.54.5.
+- It does not prove that $\mathrm{SP}^{\rm w}$ and $\mathrm{LU}^{\rm rel}$ give $\mathrm{RelPrinc}(k)$ (Remark 12.50.10). Theorem 12.54.12 reduces this statement to the agreement condition AG.
+- It does not prove Conjecture 12.50.18. The six steps are a plan. Theorem 12.54.5 proves it.
 - It does not prove that the tree of descendants is finite, and it gives no invariant that satisfies (A3) and (A5) in dimension 4 (Remark 12.50.25).
 - It does not prove the per-input form of Remark 12.32.27. Only the global form is settled (Theorem 12.50.14).
 - It gives no termination statement for the recursion of Theorem D. Remark 12.50.27 claims only Corollary 12.45.6.
@@ -437,7 +437,7 @@ Status: open. Parts 1 and 2 are open in general. Part 3 is expected to be routin
 - Theorem 12.50.5: proved here, given Lemma 12.50.2.
 - Construction 12.50.6 and Definition 12.50.7: constructions and definitions.
 - Theorem 12.50.8 and Corollary 12.50.9: proved here, with $\mathrm{SP}^{\rm w}$, $\mathrm{LU}^{\rm rel}_{\rm bl}$ and (A$^{\rm w}$)$^{\rm rel}$ as hypotheses. The hypotheses are open.
-- Remark 12.50.10: the statement "$\mathrm{SP}^{\rm w}$ and $\mathrm{LU}^{\rm rel}$ give $\mathrm{RelPrinc}$" is open.
+- Remark 12.50.10: the statement "$\mathrm{SP}^{\rm w}$ and $\mathrm{LU}^{\rm rel}$ give $\mathrm{RelPrinc}$" is open. Per function field it is equivalent to "$\mathrm{SP}^{\rm w}(K)$ and $\mathrm{PS}^{\rm bl}(K)$ give $\mathrm{AG}(K)$" (Theorem 12.54.12).
 - Proposition 12.50.11: proved here, given Theorem 12.35.2.
 - Lemma 12.50.12: proved here, given [EGA4, 8.8.2 and 8.10.5].
 - Theorem 12.50.13: proved here, given Theorem 12.32.17 and Remark 12.32.23(b).
@@ -445,15 +445,15 @@ Status: open. Parts 1 and 2 are open in general. Part 3 is expected to be routin
 - Remark 12.50.15: the per-input form of Remark 12.32.27 is open.
 - Lemma 12.50.16: proved here.
 - Theorem 12.50.17: proved here, given Remark 12.32.23(b).
-- Conjecture 12.50.18: open, expected to be routine.
-- Theorem 12.50.19: proved here, given Conjecture 12.50.18.
+- Conjecture 12.50.18: proved by Theorem 12.54.5, given Theorem 12.35.1.
+- Theorem 12.50.19: proved here, given Theorem 12.54.5 and Corollary 12.54.6. A proved reduction in $\mathrm{SP}^{\rm w}$ form, given cited results. It keeps $\mathrm{LU}^{\rm rel}_{\rm bl}$ at the closed points of $\mathcal{V}_s$ as a hypothesis (node N2) and depends on Theorem 12.35.1.
 - Remark 12.50.20: part 1 is proved here; the finiteness of the tree is open.
-- Definitions 12.50.21 and 12.50.22: definitions. The soundness of (R0), (R0') and (R2) is proved here; (R1) is proved here, given [EGA4, 8.8.2] and Remark 12.32.23(b); (R3) is proved here, given Conjecture 12.50.18.
+- Definitions 12.50.21 and 12.50.22: definitions. The soundness of (R0), (R0') and (R2) is proved here; (R1) is proved here, given [EGA4, 8.8.2] and Remark 12.32.23(b); (R3) is proved here, given Theorem 12.54.5.
 - Theorem 12.50.23 and Proposition 12.50.24: proved here.
 - Remark 12.50.25: the existence of a local invariant in dimension 4 (node N3c) is open.
 - Example 12.50.26: proved here, given Section 12.39 and Theorem 12.44.10.
 - Remarks 12.50.27 and 12.50.28: the claims are those of Sections 12.41 and 12.45. A local invariant for the recursion of Theorem D is open.
-- Problem 12.50.29: open.
+- Problem 12.50.29: open. Part 3 is solved by Theorem 12.54.5.
 - The results come from a research note of this project and a referee report on it. The handbook contains only what the referee accepts. While we wrote this section we made these corrections to the note. (1) The converse of Theorem 12.50.5 is stated for repairs at all inputs over $Y$ in blowup form; a repair of $Y$ alone gives only the local uniformization half. (2) $\mathrm{SP}^{\rm w}(Y)$ covers SP-data on all inputs over $Y$, so that Proposition 12.50.11 applies. (3) The note said that a descendant can sit at the same point as its parent. This is false: the base rings strictly dominate, since $\mathcal{O}_{M, t} \ne A$ (Theorem 12.50.13). (4) The plan for Conjecture 12.50.18 now has six steps: normalization, bad equals singular, the height count, spreading out before Lemma B, Theorem 12.35.1 unchanged, and the blowup form restored by Proposition 12.50.11 as a counted call of the regress. (5) In Proposition 12.50.24, $\Lambda_0$ is a down-set and descent is asked for every strategy reduction outside $\mathcal{C}_0$; König's lemma is used in (1) implies (2). (6) Theorem 12.50.23 uses one soundness type per run, or a counted conversion at each node. (7) In Example 12.50.26, $\mathbf{Y}_0$ has the value $\top$, the base status is claimed only because $\mathbf{Y}_3$ is good, the step $\mathrm{Bl}_{(f, T)}$ is attributed to Theorem A on the base $N_2$ and placed outside (R0) to (R3), and the Type 1 pieces are checked. (8) For $\Psi_C$ only Corollary 12.45.6 is claimed, with no termination and no König's lemma. (9) Citations: Remark 12.32.19 for what Theorem A does to non-closed points, Corollary 12.32.14 for projective modifications, Theorem 12.35.2 for Raynaud and Gruson, an inline proof of (F1), and Theorem 12.3.2 for quasi-compactness. (10) Theorem 12.50.14 is new in the report: projective $\mathrm{RelPrinc}(k)$ gives $\mathrm{SP}^{\rm w}(k)$ through Theorem C, which settles the global form of Remark 12.32.27.
 
 ### Notes and references
@@ -463,6 +463,6 @@ Theorem 12.50.5 and Theorem 12.50.8 follow the pattern of Theorem 12.19.11 and T
 - [Stacks] The Stacks project authors, *The Stacks project*. Used: Tag 080L for composites of admissible blowups (F2), Tag 0805 for flat base change (F3), and Tag 081T through Theorem 12.35.2.
 - [RG71] M. Raynaud and L. Gruson, Critères de platitude et de projectivité, Invent. Math. 13 (1971), 1 to 89. Used: through Theorem 12.35.2.
 - [EGA4] A. Grothendieck, Éléments de géométrie algébrique IV, Publ. Math. IHÉS 20, 24, 28, 32 (1964 to 1967). Used: 8.8.2 and 8.10.5 for spreading out in Lemma 12.50.12 and in (R1).
-- [Mat] H. Matsumura, *Commutative ring theory*, Cambridge University Press, 1986. Used: Theorem 20.3 for factorial local rings in Lemma 12.7.9, and Theorem 15.6 for the dimension formula in Conjecture 12.50.18.
+- [Mat] H. Matsumura, *Commutative ring theory*, Cambridge University Press, 1986. Used: Theorem 20.3 for factorial local rings in Lemma 12.7.9, and Theorem 15.6 for the dimension formula in step 3 of the plan after Conjecture 12.50.18.
 - [ZS2] O. Zariski and P. Samuel, *Commutative algebra*, Volume II, Van Nostrand, 1960. Used: Chapter VI, Section 17, Theorem 40, through Theorem 12.3.2.
 - [Har] R. Hartshorne, *Algebraic geometry*, Springer, 1977. Used: Chapter II, Proposition 7.14 and Exercise 4.2.
