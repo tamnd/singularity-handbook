@@ -42,7 +42,7 @@ The arc valuation suggests what makes a derivation unbounded: the coordinate $y$
 
 Node: SG0V101703 · Lean: none
 
-Since $\Omega$ is complete, $\varrho_i$ is also the distance from $t_i$ to the closure of $C_i$. For the arc valuation, with $t = (x, y)$, the truncations $f_N$ lie in $k[x] \subseteq C_y$ and $|y - f_N| \to 0$, so $\varrho_y = 0$: this is the non-example. For E4 both distances are positive, $\varrho_x = |x|$ and $\varrho_y = |y|$; we prove this in the worked example below. The distances depend on the basis; for the arc valuation $\varrho_x$ can be positive or zero according to $f$ (Exercise 17.8.5).
+Since $\Omega$ is complete, $\varrho_i$ is also the distance from $t_i$ to the closure of $C_i$. For the arc valuation, with $t = (x, y)$, the truncations $f_N$ lie in $k[x] \subseteq C_y$ and $|y - f_N| \to 0$, so $\varrho_y = 0$: this is the non-example. For E4 both distances are positive, $\varrho_x = |x|$ and $\varrho_y = |y|$; we prove this in the worked example below. For the arc valuation $\varrho_x = 0$ as well, since $x$ is a limit of elements algebraic over $k(y)$ (Exercise 17.8.5).
 
 **Lemma 17.1.4 (logarithmic derivative bound).** Let $C \subseteq \Omega$ be an algebraically closed subfield and $T \in \Omega$ with $\rho = \operatorname{dist}(T, C) > 0$. Then $T$ is transcendental over $C$, and the derivation $D = d/dT$ of $C(T)$ over $C$ satisfies $\rho\,|Dg| \le |g|$ for every $g \in C(T)$.
 
