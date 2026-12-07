@@ -127,7 +127,7 @@ Node: SG0V10230J · Lean: none
 
 *Proof.* The "only if" direction is clear. For "if", by Proposition 23.3.2(d) it suffices to prove $\mathrm{Res}_n(E)$ for every own-hull field $E$. If $[E : E^p] = \infty$ this is the assumption. Otherwise $E$ is F-finite and $\mathrm{Res}_n(E)$ is the hypothesis of the theorem. The last sentence is Theorem 23.3.3(c). $\square$
 
-By Theorem 1.6.4(2), which is Theorem 22.1.1(2), the hypothesis of Theorem 23.3.7 holds if Statements $\mathrm M_n(k)$, $\mathrm F_n(k)$ and $\mathrm C_n(k)$ hold for every F-finite field $k$. So under these Statements, resolution by one blowup over all fields of characteristic $p$ in dimension at most $n$ is equivalent to resolution over the countable own-hull fields of infinite $p$-degree. This is the sense in which the book proves its main theorem over every field of class (FU) and not over every field.
+By Theorem 1.6.4(2), which is Theorem 22.1.1(2), the hypothesis of Theorem 23.3.7 holds if Statements $\mathrm M_n(k)$, $\mathrm F_n(k)$, $\mathrm C_n(k)$ and $\mathrm P_n(k)$ hold and Question 8.4.3 has a positive answer for every F-finite field $k$. So under these hypotheses, resolution by one blowup over all fields of characteristic $p$ in dimension at most $n$ is equivalent to resolution over the countable own-hull fields of infinite $p$-degree. This is the sense in which the book proves its main theorem over every field of class (FU) and not over every field.
 
 **Question 23.3.8 (resolution over own-hull fields of infinite $p$-degree).** Let $K$ be an own-hull field of characteristic $p$ with $[K : K^p] = \infty$, for instance $C_K(\{s, a_0\})$ of Theorem 23.3.3, and let $n \ge 2$. Does $\mathrm{Res}_n(K)$ hold?
 
