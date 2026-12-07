@@ -24,7 +24,7 @@ Control is useful because of the *step* (Proposition 9.3.5). For admissible $I$ 
 
 Property (R) comes in two forms, and the book keeps them apart.
 
-*Property (R) at a point* (Definition 8.4.1) is the conclusion of Section 2.3: for every ideal $J$ in play, some admissible $I$ controls $J$ on a neighbourhood of $w$, with two further clauses about charts over boxes and new flows. It is local. Proposition 8.4.3 says that Statements M, F and C give it at every valuative point.
+*Property (R) at a point* (Definition 8.4.1) is the conclusion of Section 2.3: for every ideal $J$ in play, some admissible $I$ controls $J$ on a neighbourhood of $w$, with two further clauses about charts over boxes and new flows. It is local. Whether Statements M, F and C give it at every valuative point is Question 8.4.3, which the book leaves open.
 
 *Global property (R)* (Definition 11.1.9) is a statement about extending control from one region of the link to a slightly smaller part of it while making it hold everywhere. Regions are cut out by inequalities $\lvert a\rvert_w \le x\lvert b\rvert_w$ between two ideals $a, b$ and a real number $x$. The statement is: let $J, a, b, I_0$ be ideals and $0 < x' < x$, and assume that every $w$ with $\lvert a\rvert_w \le x\lvert b\rvert_w$ has a neighbourhood on which $I_0$ controls $J$, $a$ and $b$; then there is an ideal $I$ that controls $J$ at every point of $\mathcal L$ and agrees with $I_0$, in the sense of control, on a neighbourhood of the smaller region $\{\lvert a\rvert_w \le x'\lvert b\rvert_w\}$. The gap between $x'$ and $x$ is the room the construction needs to change $I_0$ near the edge of the region.
 

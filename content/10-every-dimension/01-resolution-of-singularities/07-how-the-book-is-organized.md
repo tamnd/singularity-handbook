@@ -34,7 +34,7 @@ Part III depends only on Part II. Chapter 10 contains no algebraic geometry: it 
 
 ### Where the Statements enter
 
-In the proof of the main theorem, Statements M, F and C are used in two places only. Proposition 8.4.3 shows that they give property (R) at every valuative point of the link, and Chapter 22 assembles the main theorem from them. Chapter 23 uses them only through Theorem 22.1.1. The rest of Part III does not use the Statements. Its interface is property (R): Theorem 8.5.1 assumes property (R) at every valuative point and gives one blowup that resolves, and Chapters 9 to 12 prove it with no other input. So Part III is a theorem as it stands, and it would apply to any other proof of property (R).
+In the proof of the main theorem, Statements M, F and C are used in two places only. Question 8.4.3 asks whether they give property (R) at every valuative point of the link; the book does not answer it, and the main theorem assumes a positive answer. Chapter 22 assembles the main theorem from the Statements and this answer. Chapter 23 uses them only through Theorem 22.1.1. The rest of Part III does not use the Statements. Its interface is property (R): Theorem 8.5.1 assumes property (R) at every valuative point and gives one blowup that resolves, and Chapters 9 to 12 prove it with no other input. So Part III is a theorem as it stands, and it would apply to any other proof of property (R).
 
 Statements O, X and T enter in Part IV: O and X in Chapter 16, as the parts of the two wild cases of the one variable step that are not yet proved, and T in Chapter 17. Theorem 17.5.1 assumes all three and proves Statement M over perfect fields, and Theorem 22.1.3 states the main theorem over perfect fields with O, X and T in place of M. Statements F and C are stated and studied in Part V, in Chapters 19 and 21; their known cases are proved there.
 
@@ -43,7 +43,7 @@ Statements O, X and T enter in Part IV: O and X in Chapter 16, as the parts of t
 The preface suggests three paths.
 
 1. *The whole book*, in order. This is the path of the proof.
-2. *The architecture*: Parts I to III. A reader who wants to see why resolution follows from the three local statements, and how one blowup arises from local data by compactness, can stop after Chapter 12, treating the Statements as black boxes. Of Part II this path needs Sections 3.2 to 3.4, Sections 4.1 to 4.3, Section 5.1, and Chapters 6 and 7.
+2. *The architecture*: Parts I to III. A reader who wants to see why resolution follows from property (R), what the three local statements are meant to supply, and how one blowup arises from local data by compactness, can stop after Chapter 12, treating the Statements as black boxes. Of Part II this path needs Sections 3.2 to 3.4, Sections 4.1 to 4.3, Section 5.1, and Chapters 6 and 7.
 3. *Local uniformization*: Parts I, II and IV. A reader interested in monomialization of valuations in characteristic $p$, and in how defect enters it, can read Chapters 3 and 4, Sections 5.1 to 5.3 and Sections 6.3 to 6.5, look up the form of Statement M in Section 8.3, and then read Chapters 13 to 17.
 
 Appendix A states the results used without proof, with exact references, and Appendix C gives hints and solutions for the exercises.
