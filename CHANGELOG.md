@@ -4,6 +4,15 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.14.63] - 2026-12-07
+
+### Added
+
+- Volume 10, Chapter 5 (Hahn fields and non-archimedean analysis): Sections 5.1 to 5.6, with Hahn series, the Kaplansky embedding, discs and roots, additive polynomials and additive power series, notes and exercises.
+- Volume 10, Chapter 12 (One blowup from property (R)): Sections 12.3 to 12.6, with the one blowup theorem, the proof of Theorem 8.5.1, the surface E2 compared with its toric resolution, notes and exercises.
+- Volume 10, Chapter 14 (Induction on transcendence degree): Sections 14.3 to 14.6, with one variable states, the relative statement, the induction, notes and exercises.
+- Volume 10, Sections 4.1 and 4.2 (valuations), Sections 10.1 and 10.2 (patching systems and the abstract patching theorem), Sections 15.1 to 15.4 (states, discs, resolving charts, barycentres and power approximations), Sections 16.1 to 16.3 (where the tame step fails, open disc witnesses and the q-adic count) and Sections 17.1 and 17.2 (derivations along a valuation and the dichotomy).
+
 ## [0.14.62] - 2026-12-07
 
 ### Added
