@@ -4,6 +4,28 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.0] - 2026-12-08
+
+This release closes milestone M0 of the new Volume 10: Chapters 1, 2 and 8 state the main theorem in its conditional form and reduce it to three local statements, and Chapters 6 and 7 give the blowups and the normalized link that the reduction uses. The Lean side is release 0.11.0 of tamnd/singularity-lean.
+
+### Added
+
+- Volume 10, Chapter 4 (Valuations): Sections 4.6 to 4.9, with immediate extensions, defect in characteristic p with Kuhlmann's dependent example, notes and exercises. The chapter is complete.
+- Volume 10, Chapter 18 (Approximate additive flows): Sections 18.4 to 18.7, with flows and derivations, thick valuations, examples, notes and exercises. The chapter is complete, and Example 18.4.8 proves that the corank one point is thick over every F-finite field.
+- Volume 10, Chapter 23 (From F-finite fields to all fields): Sections 23.3 to 23.5, with own-hull fields, the witness field, Question 23.3.8, notes and exercises. The chapter is complete.
+- Volume 10, Sections 7.1 to 7.3 (multiplicative seminorms, monomial and Gauss seminorms and the normalized link), Sections 11.2 to 11.4 (Statement P, the patching system of a frame, Propositions 11.3.3 and 11.3.6, the local hypotheses and Theorem 11.2.4 from Statement P), Sections 13.3 and 13.4 (étale charts and Abhyankar valuations), Sections 16.4 to 16.6 (thick valuations and p-th powers, Statements O and X), Sections 19.1 and 19.2 (Statement F and its known cases), Sections 21.1 and 21.2 (Statement C and its known cases) and Sections 24.3 to 24.5 (special classes, arcs and alterations).
+
+### Changed
+
+- Volume 10, Chapter 23: Theorem 23.2.2(b) and the remark after Theorem 23.3.7 assume Statement P and a positive answer to Question 8.4.3.
+- Volume 10, Section 8.3: the example after Definition 8.3.3 is thick by Example 17.2.6.
+- Volume 10, Definition 2.2.3: a seminorm has $|0| = 0$.
+
+### Fixed
+
+- Volume 10, Section 17.3: the degree $p$ of the extension in the dependent defect example is proved in Example 16.1.5, and the claim that Exercise 16.8.10 gives a W-out step to a unit start is dropped.
+- Volume 10, Lemma 15.5.2, Step 5: the descent ring is $R_C[Z]$, as in Proposition 13.3.4(c), and not $R_C[a]$, which can fail to be regular.
+
 ## [0.14.64] - 2026-12-07
 
 ### Added
