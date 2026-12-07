@@ -1,6 +1,6 @@
 ---
 title: Henselization and ramification
-nodes: [SG0V10040K, SG0V10040L, SG0V10040M, SG0V10040N, SG0V10040G]
+nodes: [SG0V10040K, SG0V10040Q, SG0V10040M, SG0V10040N, SG0V10040G]
 sources: [EP, Kuh-book]
 status: drafted
 drafted_by: writer
@@ -34,7 +34,7 @@ $$G^T = \{\sigma \in G^Z : w(\sigma a - a) > 0 \text{ for all } a \in \mathcal O
 $$G^V = \{\sigma \in G^Z : w(\sigma a - a) > w(a) \text{ for all } a \in L^\times\}.$$
 Their fixed fields $K^Z \subseteq K^T \subseteq K^V$ are the *decomposition field*, the *inertia field* and the *ramification field*. If $(K, v)$ is henselian, the extension $L/K$ is *tame* if $G^V = 1$, that is, $L = K^V$, and *wild* otherwise.
 
-Node: SG0V10040L · Lean: none
+Node: SG0V10040Q · Lean: none
 
 The groups are subgroups of $G$, and $G^V \subseteq G^T$: for $a \in \mathcal O_w$, $w(\sigma a - a) > w(a) \ge 0$. If $(K, v)$ is henselian, then $G^Z = G$. The condition defining $G^V$ says that $\sigma a/a$ has residue $1$ for every $a \ne 0$.
 
