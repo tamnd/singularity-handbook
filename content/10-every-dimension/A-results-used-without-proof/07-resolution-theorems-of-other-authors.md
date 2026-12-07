@@ -18,7 +18,7 @@ The book proves its main theorem in every dimension from Statements M, F, C and 
 
 (b) Let $X$ be a regular excellent scheme of dimension three and $D \subseteq X$ a reduced divisor. There is a proper birational morphism $X' \to X$ with $X'$ regular that is an isomorphism over $X \setminus D$ and such that the preimage of $D$, with its reduced structure, is an snc divisor.
 
-*Reference:* (a) [[CJS20, Theorem 0.3]]{.unproved latex-cmd="hbwarn"}; (b) [[CJS20, Corollary 0.4]]{.unproved latex-cmd="hbwarn"}. *Used in:* (a) in Proposition 22.3.2, (b) in Remark 22.3.3; Section 22.3.
+*Reference:* (a) [CJS20, Theorem 0.3 and Corollary 0.4]; (b) [CJS20, Corollary 0.4]. *Used in:* (a) in Proposition 22.3.2, (b) in Remark 22.3.3; Section 22.3.
 
 **A.7.3 (resolution of threefolds).** Every reduced separated scheme of finite type and of dimension at most three over a field of characteristic $p > 0$ has a resolution, and so does every reduced quasi-excellent scheme of dimension three.
 
@@ -39,4 +39,4 @@ The book proves its main theorem in every dimension from Statements M, F, C and 
 | Theorems 1.5.9(4) and 24.6.1 | local uniformization after a purely inseparable extension | [Tem13] |
 | Theorem 24.7.3 | local uniformization in transcendence degree three | [CP08], [CP09], [CP19] |
 | Theorem 6.5.7 | a multiple of every lattice polytope has a unimodular triangulation (Knudsen, Mumford and Waterman) | [KKMS, Chapter III], [HPPS21] |
-| Section 3.4 | an F-finite Noetherian ring is a quotient of a regular F-finite ring | [[Gab04, Remark 13.6]]{.unproved latex-cmd="hbwarn"} |
+| Section 3.4 | an F-finite Noetherian ring is a quotient of a regular F-finite ring | [Gab04, Remark 13.6] |
