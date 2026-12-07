@@ -4,6 +4,21 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.5] - 2026-12-08
+
+### Added
+
+- Volume 10, Chapter 20 (Stable charts): Sections 20.3 to 20.6, with stability, the known cases, notes and exercises. The chapter is complete.
+- Volume 10, Appendix A: the results that Chapters 20 and 21 cite without proof, and entries for Sections 7.5, 7.6 and 9.4.
+- Volume 10, Appendix B: the notation of Sections 20.3 and 20.4 and of Chapter 21.
+
+### Changed
+
+- Volume 10, Section 1.6: the status of Statement C after Chapters 20 and 21.
+- Volume 10, Chapter 21 claims only what is proved.
+- Volume 10, Definition 11.1.4: (C2) follows from (C3).
+- Volume 10, Appendix A.3.2 states only what Kato (7.1) and (11.6) give, and flags the open neighbourhood.
+
 ### Fixed
 
 - The PDF of Volume 10 builds again. XeTeX stopped with "bad native font flag" on `\not\rhd` in Section 9.5, because `\rhd` comes from amssymb and unicode-math's `\not` cannot negate it; the builder now sets `\not` before `\rhd`, `\lhd`, `\unrhd` and `\unlhd` with `\centernot`, as it already did for `\leadsto`.
