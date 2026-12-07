@@ -75,7 +75,7 @@ Part 2. The map $x \mapsto (x_1, x' )$ is an automorphism of $k[[x_1, \dots, x_n
 
 Part 3. A preparation does not change $x_1$, so along $C$ the toric coordinate still has the order $e \ge 2$. Let $j$ be an index with $\operatorname{ord}_s x_j(s) = 1$, so $j \ge 2$. For a preparation with $f_j \in k[[u]]$ and $f_j(0) = 0$, the series $f_j(x_1(s))$ has the order at least $e \ge 2$, so $x'_j(s) = x_j(s) - f_j(x_1(s))$ has the order 1 and is not 0. So $C$ is not contained in the $u$-axis. $\square$
 
-If $C$ is a curve of singular points of $V(H)$ that is transversal to $\{u = 0\}$, part 2 makes it harmless for the recursion: it lies outside $\operatorname{Supp} G$ away from the origin, and no step at the prepared node has a chart point over it. If $u$ has the order $e \ge 2$ on $C$, only Theorem 12.45.5 applies, and it needs (H') at every node. The series $f_j$ of part 1 are formal in general, so caveat (i) of Remark 12.52.1 applies to them.
+If $C$ is a curve of singular points of $V(H)$ that is transversal to $\{u = 0\}$, part 2 makes it harmless for the recursion: it lies outside $\operatorname{Supp} G$ away from the origin, and no step at the prepared node has a chart point over it. If $u$ has the order $e \ge 2$ on $C$, only Theorem 12.45.5 applies, and it needs (H') at every node. The series $f_j$ of part 1 are formal in general, so caveat (i) of Remark 12.52.1 applies to them. Section 12.60 shows that, after the release of a toric coordinate of weight 0 (Definition 12.60.13), part 2 applies at the chain nodes with $r = 2$ of the runs of Remark 12.45.12, and Lemma 12.60.17 handles the formal series by truncation.
 
 ### A cusp family
 
