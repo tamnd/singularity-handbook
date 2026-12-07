@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.14.56] - 2026-12-07
+
 ### Added
 
 - Volume 9, Chapter 9 (The proof of Target T5): Section 9.114 (Weakly dense orders and coordinate changes on R_bi), on issue #724. Tame-admissible fields and tame invariance (Lemma 9.114.3, Proposition 9.114.4), the tame Sylow reduction of each level of a dense order to a chain of immediate Artin-Schreier steps (Theorem 9.114.5), the upper budget law (Theorem 9.114.7) and one polynomial for a chain (Theorem 9.114.8), budget laws for every dense order (Corollary 9.114.9), designs at $p = 3$ (Corollary 9.114.12, Proposition 9.114.13, Example 9.114.14), Krasner invariance under finite base changes and R_bi$^\infty$ = R_bi (Proposition 9.114.15, Corollary 9.114.16), orbit reduction for de Jonquières moves through Jung and van der Kulk (Theorem 9.114.23) with the open Question 9.114.24 (EI-J), the inseparable obstruction (Proposition 9.114.25), additive changes and Kaplansky transport (Lemmas 9.114.27 and 9.114.28), and the cocycle condition (C) (Theorem 9.114.30). The section ends with the sharp open forms of R-CP3.
