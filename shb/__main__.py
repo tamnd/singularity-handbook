@@ -2,7 +2,7 @@
 
     python -m shb check   [--volume N|all]
     python -m shb number  [--write]
-    python -m shb build   [--volume N|all] [--formats tex,pdf,epub] [--out build]
+    python -m shb build   [--volume N|all] [--formats tex,pdf,epub] [--out build] [--cache DIR [--prune]]
 
 Each command takes --map PATH (default ../singularity, or the environment variable SHB_MAP) and --content PATH
 (default content/).
@@ -12,6 +12,8 @@ from __future__ import annotations
 
 import argparse
 import datetime
+import glob
+import hashlib
 import json
 import os
 import shutil
@@ -72,6 +74,28 @@ def cmd_number(args):
     return 0
 
 
+def builder_hash() -> str:
+    """A hash of the builder: the code of shb, the TeX style, the EPUB style and the Lua filter, and the
+    versions of the tools that the environment names in SHB_TOOLS."""
+    h = hashlib.sha256(os.environ.get("SHB_TOOLS", "").encode())
+    for pat in ("shb/*.py", "tex/*", "filters/*", "pyproject.toml"):
+        for f in sorted(glob.glob(os.path.join(ROOT, pat))):
+            h.update(os.path.relpath(f, ROOT).encode())
+            h.update(open(f, "rb").read())
+    return h.hexdigest()
+
+
+def volume_key(v, md: str, fmts: set[str], builder: str) -> str:
+    """The cache key of a volume: everything its books depend on except the edition, the date and the map commit.
+    Two builds with the same key give the same books up to those three stamps."""
+    h = hashlib.sha256()
+    for part in (builder, ",".join(sorted(fmts)), str(v.number), v.dirname, v.title, v.subtitle,
+                 json.dumps(v.squares), md):
+        h.update(part.encode())
+        h.update(b"\0")
+    return h.hexdigest()[:20]
+
+
 def cmd_build(args):
     from . import epub, latex
     book = load(args)
@@ -79,17 +103,38 @@ def cmd_build(args):
     date = args.date or datetime.date.today().isoformat()
     fmts = set(args.formats.split(","))
     os.makedirs(args.out, exist_ok=True)
+    cache = args.cache if "tex" not in fmts else ""   # the cache keeps books, not TeX sources
+    builder = builder_hash() if cache else ""
+    used = set()
     report = {}
     for v in pick(book, args.volume):
         md, st = book.markdown(v)
         d = os.path.join(args.out, v.dirname)
         os.makedirs(d, exist_ok=True)
+        name = out_name(v, version)
         info = dict(st)
+        cdir = ""
+        if cache:
+            key = f"{v.dirname}-{volume_key(v, md, fmts, builder)}"
+            cdir = os.path.join(cache, key)
+            used.add(key)
+            meta = os.path.join(cdir, "info.json")
+            if os.path.exists(meta) and all(os.path.exists(os.path.join(cdir, f"main.{e}"))
+                                            for e in ("pdf", "epub") if e in fmts):
+                info = json.load(open(meta))
+                info["cached"] = key
+                for ext in ("pdf", "epub"):
+                    if ext in fmts:
+                        dst = os.path.join(args.out, f"{name}.{ext}")
+                        shutil.copy(os.path.join(cdir, f"main.{ext}"), dst)
+                        info[ext] = dst
+                report[v.number] = info
+                print(f"volume {v.number} {v.title}: unchanged, from the cache {key}", file=sys.stderr)
+                continue
         if fmts & {"tex", "pdf"}:
             info.update(latex.build(book, v, md, d, version, date, pdf="pdf" in fmts))
         if "epub" in fmts:
             info.update(epub.build(book, v, md, d, version, date))
-        name = out_name(v, version)
         for ext in ("pdf", "epub"):
             src = os.path.join(d, f"main.{ext}")
             if ext in fmts and os.path.exists(src):
@@ -101,6 +146,17 @@ def cmd_build(args):
         print(f"volume {v.number} {v.title}: " + json.dumps(info), file=sys.stderr)
         if err:
             print(err, file=sys.stderr)
+        if cdir and info.get("ok") is not False and info.get("epub_ok") is not False:
+            os.makedirs(cdir, exist_ok=True)
+            for ext in ("pdf", "epub"):
+                if ext in fmts:
+                    shutil.copy(os.path.join(d, f"main.{ext}"), cdir)
+            json.dump({k: x for k, x in info.items() if k not in ("pdf", "epub")} | {"edition": version, "date": date},
+                      open(os.path.join(cdir, "info.json"), "w"), indent=1)
+    if cache and args.prune and os.path.isdir(cache):   # keep only the entries of this build
+        for e in os.listdir(cache):
+            if e not in used:
+                shutil.rmtree(os.path.join(cache, e), ignore_errors=True)
     json.dump(report, open(os.path.join(args.out, "report.json"), "w"), indent=1)
     bad = [n for n, i in report.items() if i.get("ok") is False or i.get("epub_ok") is False]
     return 1 if bad else 0
@@ -122,6 +178,9 @@ def main(argv=None):
     b.add_argument("--formats", default="pdf,epub")
     b.add_argument("--out", default=os.path.join(ROOT, "build"))
     b.add_argument("--date", default="")
+    b.add_argument("--cache", default="", help="a folder of books from earlier builds: a volume whose key is there is "
+                   "copied, not built, and a volume that is built is stored there")
+    b.add_argument("--prune", action="store_true", help="remove the entries of the cache that this build did not use")
     args = ap.parse_args(argv)
     if not hasattr(args, "map"):
         args.map = os.environ.get("SHB_MAP") or os.path.join(ROOT, "..", "singularity")
