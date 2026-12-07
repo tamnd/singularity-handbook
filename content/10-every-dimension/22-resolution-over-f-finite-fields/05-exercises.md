@@ -52,7 +52,7 @@ The label after the number says what kind of exercise it is: *check* exercises v
 
 **Exercise 22.5.11 (computation).** Keep the notation of Worked example 22.3.4, and let $K'' = K(z)$ with $z^2 = y$, the function field of $X = V(z^2 - y) \cong \mathbb A^2_k$. Show that $v$ has exactly one extension $v''$ to $K''$, with $v''(z) = \frac14$, that $\operatorname{cork}(v'') = 1$, and that $v''$ is thick. Show that the centre of $v''$ on $X$ is a regular point. What does this say about the points at which the method of the book needs a flow?
 
-*Hint.* $\frac14 \notin G$, and Steps 3 and 4 of Worked example 22.3.4 apply with $xy$ replaced by $y$. The method asks for property (R) at every valuative point of the link of every frame, and the centre being regular does not remove the point from the link of a pair such as $(X, V(xz))$.
+*Hint.* $\frac14 \notin G$, and Steps 3 and 4 of Worked example 22.3.4 apply with $xy$ replaced by $y$. The method asks for property (R) at every valuative point of the link of every frame, and the centre being regular does not remove the point from the link of a pair. Compare the pairs $(X, V(x))$ and $(X, V(xz))$: compute the codimension of Definition 11.1.10 at the centre in each case, and decide from clause (R3) of Definition 8.4.1 in which case a flow is asked for.
 
 **Exercise 22.5.12 (check).** In Worked example 22.3.4, show that the chart of $X_1$ with coordinates $y$, $z'' = z/y$ is $\operatorname{Spec}k[y, z'']$ with $x = yz''^2$, so that $K' = k(y, z'')$. Show that $v'(y) = \frac12$, $v'(z'') = \frac14$, and that $\Gamma_{v'} = G + \frac14\mathbb Z$. Check the computation of the codimension in Step 6 with Definition 11.1.10.
 
