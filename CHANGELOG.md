@@ -4,6 +4,16 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 10, Section 5.9: a subsection "A point of type (4) with no flag", on issue #1461, from research note 51 with the fixes of its referee report 51a. The degree $2$ obstruction to a flag at a point of type $(4)$ (Lemma 5.9.17). The point $D_7$ at $p = 7$: $p$-closed, saturated, of type $(4)$, with singular locus the point alone and no flag, algebraic or formal, with obstruction $-3[z_1z_3]$ (Example 5.9.18). At $p = 5$ the degree $2$ obstruction vanishes at every point of type $(4)$ (Proposition 5.9.19). The blowups of $D_7$ and the open point $Q$ of type $(2, 1, 1)$ with no flag (Remark 5.9.20).
+
+### Changed
+
+- Volume 10, Section 5.9, Remark 5.9.15: after referee 51a, the failure of the pair $\operatorname{inv}$ at $D_7$ depends on a block convention that note 48 does not fix, so it is not a proved failure; whether the pair drops in general is open. Problem 5.9.16, the lists at the end of the section and the notes are updated.
+- Volume 10, Section 5.6, open case 5: the refutation of the conjecture is confirmed by referee 51a, with the counterexample of Example 5.9.18.
+- Volume 10, the introduction of Chapter 5 describes the new part of Section 5.9.
+
 ## [0.14.56] - 2026-12-07
 
 ### Added
