@@ -1,6 +1,6 @@
 ---
 title: The triple induction
-nodes: [SG0V10110C, SG0V10110D, SG0V10110E, SG0V10110F]
+nodes: [SG0V10110C, SG0V10110D, SG0V10110E, SG0V10110G, SG0V10110F]
 sources: [Kat94, Mat]
 status: drafted
 drafted_by: writer
@@ -8,7 +8,7 @@ reviewed_by: []
 ---
 ## The triple induction
 
-The abstract patching theorem of Chapter 10 turns eight hypotheses on a patching system into one global model. For the patching system of a frame, built in Section 11.3, some of these hypotheses are local and follow from property (R) at points. Others, P5, P6 and P7, are global statements themselves, but about other frames: P5 and P7 extend a model across a new variable, which is global property (R) of a frame with one more flow and one more torus coordinate, and P6 thickens control near a stratum of the boundary, which is global property (R) of the closure of the stratum. So the proof of global property (R) for a frame $A$ assumes it for frames that are larger in one respect (one more coordinate) and smaller in another. This section sets up the induction that makes the argument well founded: an invariant with values in $\mathbb N^3$ that drops lexicographically at each of these passages.
+The abstract patching theorem of Chapter 10 turns eight hypotheses on a patching system into one global model. For the patching system of a frame, built in Section 11.3, some of these hypotheses are local and follow from property (R) at points. Others, P5, P6 and P7, are global statements themselves, but about other frames: P5 and P7 extend a model across a new variable, which is global property (R) of a frame with one more flow and one more torus coordinate, and P6 thickens control near a stratum of the boundary, which is global property (R) of the closure of the stratum. So the proof of global property (R) for a frame $A$ assumes it for frames that are larger in one respect (one more coordinate) and smaller in another. This section sets up the induction that makes the argument well founded: an invariant with values in $\mathbb N^3$ that drops lexicographically at each of these passages. Several of the hypotheses are not proved for frames in this book, and one passage, to round frames, does not lower the invariant in the form one would first write down. We collect what is missing in one statement, Statement P, which is open, and Theorem 11.2.4 deduces global property (R) from property (R) at points under the assumption of Statement P.
 
 ### Lexicographic induction
 
@@ -38,7 +38,7 @@ Node: SG0V10110D · Lean: none
 
 By Definition 11.1.10 and Lemma 11.1.2(4), $0 \le m(A) \le n(A) + j(A) = \dim X$.
 
-The order of the three entries is the point. The effective dimension comes first because no passage in the induction raises it. The codimension comes second because the passage to a round frame lowers it, at the price of a new torus coordinate. The torus rank comes last: it may rise when the codimension falls. Ordering by $\dim X = n + j$ would not work, because a round frame has dimension one more than $A$.
+The order of the three entries is the point. The effective dimension comes first because no passage in the induction raises it. The codimension comes second because the passage to a round frame is meant to lower it, at the price of a new torus coordinate (part (e) of Statement P below). The torus rank comes last: it may rise when the codimension falls. Ordering by $\dim X = n + j$ would not work, because a round frame has dimension one more than $A$.
 
 *Examples.* (1) For E6 with the bidegree torus and the empty chain, $\mu = (0, 0, 2)$ (the examples after Definitions 11.1.1 and 11.1.10). (2) For the trivial frame of $(\mathbb A^2, (x))$, $\mu = (2, 1, 0)$; with the translation $y \mapsto y + \varepsilon$ added to the chain, $\mu = (2, 0, 0)$ (the second example after Definition 11.1.10). (3) Let $A$ be $\mathbb A^2$ with $\mathbb G_m$ acting by scalars, $\pi = (x)$ and the empty chain. Then $n = 1$ and $j = 1$, with $K^T = k(y/x)$ (example (2) after Definition 11.1.1). For the codimension, the invariant closed sets are the $T$-stable ones. The origin is fixed, so $Y_0 = \{0\}$, $o_c(0) = 0$, and $B_0$ has basis $x$, so $\operatorname{cod}_c(0) = 2 - 0 - 1 = 1$. A closed point $(0, c)$ with $c \ne 0$ has orbit closure $V(x)$, so $o_c = 1$, $b = 1$ and $\operatorname{cod}_c = 0$; at the generic point of $V(x)$, $\operatorname{cod}_c = 1 - 0 - 1 = 0$. So $\mu(A) = (1, 1, 1)$.
 
@@ -46,13 +46,13 @@ The order of the three entries is the point. The effective dimension comes first
 
 **Proposition 11.2.3 (accounting).** Let $A = (X, \pi, c)$ be a link frame.
 
-1. For every finite set $S$ of variables, the cube frame $A_S$ of Definition 11.1.7 has $n(A_S) = n(A)$ and $j(A_S) = j(A) + |S|$.
+1. Let $S$ be a finite set of variables. Every link frame whose graded pair is $(X_S, \pi\mathcal O_{X_S})$ with the torus $T \times \mathbb G_m^S$ of Definition 11.1.7, whatever its chain, has $n = n(A)$ and $j = j(A) + |S|$. This applies to the cube frame $A_S$ and to the round frames of Definition 11.4.5, for which $|S| = 1$.
 2. Let $Z \subseteq X$ be an integral $T$-stable closed subset, with $n(Z)$ and $j(Z)$ computed from $k(Z)$ as after Lemma 11.1.2. Then $j(Z) \le j(A)$ and $n(Z) \le n(A)$. If $Z \ne X$, then $n(Z) + j(Z) = \dim Z < n(A) + j(A)$.
 3. Let $A'$ be a link frame. If $n(A') = n(A)$ and $m(A') < m(A)$, then $\mu(A') <_{\mathrm{lex}} \mu(A)$, whatever $j(A')$ is. If $n(A') \le n(A)$, $m(A') \le m(A)$ and $n(A') + j(A') < n(A) + j(A)$, then $\mu(A') <_{\mathrm{lex}} \mu(A)$.
 
 Node: SG0V10110E · Lean: none
 
-*Proof.* Part 1 was proved after Definition 11.1.7, from Lemma 11.1.2(5).
+*Proof.* Part 1 was proved after Definition 11.1.7, from Lemma 11.1.2(5). That computation uses only the torus action, and $n$ and $j$ are defined from the torus action alone (Definition 11.1.1), so it applies to every chain.
 
 Part 2. Let $\operatorname{Spec} B$ be a $T$-stable affine open set of $X$ that meets $Z$, and $P \subseteq B$ the prime of $Z \cap \operatorname{Spec} B$. Since $Z$ is $T$-stable, $P$ is a graded ideal, and $B/P = \bigoplus_\nu B_\nu/P_\nu$ is a graded domain with fraction field $k(Z)$. Every nonzero homogeneous element of $B/P$ is the image of a nonzero homogeneous element of $B$ of the same weight, so by Lemma 11.1.2(5), for $Z$ and for $X$, the lattice $M_Z$ is generated by weights that lie in $M_X$; hence $M_Z \subseteq M_X$ and $j(Z) \le j(A)$.
 
@@ -64,7 +64,23 @@ Now $C$ is spanned by semi-invariant elements of $K$ with weights in $M_Z$. Choo
 
 Part 3. In the first case the first entries agree and the second entry of $\mu(A')$ is smaller. In the second case, if $n(A') < n(A)$ we are done. If $n(A') = n(A)$, then $j(A') < j(A)$; either $m(A') < m(A)$, or $m(A') = m(A)$ and the third entry decides. $\square$
 
-Part 3 is the accounting the induction needs, and parts 1 and 2 give the entries $n$ and $j$ of the frames that the induction uses. What remains are the codimension counts. For a round frame (Definition 11.4.5) one has to show that the new flow and the new torus coordinate lower the codimension, which is how clause (R3) of Definition 8.4.1 enters. For a closure frame (Definition 11.4.8) one has to show that the codimension does not rise. Both counts depend on how these frames are built, and Section 11.4 states precisely what is proved there. The following table records which hypotheses of Chapter 10 use other frames and how $\mu$ compares.
+Parts 1 and 2 give the entries $n$ and $j$ of the frames that the induction uses, and part 3 says when a frame is smaller. What is missing are the codimension counts. One would like a round frame (Definition 11.4.5), built from a new flow and a new torus coordinate, to have invariant $(n, m - 1, j + 1)$, and a closure frame (Definition 11.4.8) to have $m(Z) \le m(A)$. Neither count is proved, and the first is false for the round frame in its simplest form, as the next example shows.
+
+*Example (a round frame that raises the codimension).* Let $A$ be the trivial frame of $(\mathbb A^2, (x))$, so $\mu(A) = (2, 1, 0)$ (Section 11.1), and let $\theta(f)(x, y) = f(x, y + \varepsilon)$ be the translation of $y$, which satisfies (C1) to (C3) with radius $1$ (the example after Definition 11.1.4). For $0 < r \le 1$ the round frame $A' = A(\theta, r)$ of Definition 11.4.5 is $X' = \mathbb A^3 = \operatorname{Spec} k[x, y, t]$ with $\mathbb G_m$ acting on $t$ with weight one and trivially on $x$ and $y$, the boundary $\pi = (x)$, and the one flow $\phi(f)(x, y, t) = f(x, y + t\varepsilon, t)$ with radius $r$, whose coefficients are $\phi_m = t^m\partial_y^{(m)}$. By part 1, $n(A') = 2$ and $j(A') = 1$. We show $m(A') = 2$.
+
+Let $q = (0, b, 0)$ with $b \in k$. The ideal $(x, y - b, t)$ is homogeneous, so $\{q\}$ is $T$-stable. The Hasse derivatives $\partial_y^{(m)}$ preserve the local ring $\mathcal O_{X',q}$ (the argument of the example after Definition 11.1.4), hence so does $\phi_m$, and for $h \in \mathcal O_{X',q}$
+$$
+\phi_m(xh) = x\,\phi_m(h), \qquad \phi_m(th) = t\,\phi_m(h), \qquad \phi_m((y - b)h) = (y - b)\,\phi_m(h) + t\,\phi_{m-1}(h) ,
+$$
+because $\phi(y - b) = (y - b) + t\varepsilon$. All three lie in the ideal $(x, y - b, t)\mathcal O_{X',q}$, so $\{q\}$ is invariant, $Y_q = \{q\}$ and $o_c(q) = 0$. The only prime divisor of $\operatorname{Spec}\mathcal O_{X',q}$ in $V(x)$ is $V(x)$ itself, and $x$ vanishes on it to order one, so $B_q$ is generated by $x$ and $b(q) = 1$. Hence $\operatorname{cod}_c(q) = 3 - 0 - 1 = 2$. Every point $z \in V(x)$ has $b(z) \ge 1$, since $x$ is not a unit at $z$, so $\operatorname{cod}_c(z) \le \dim\mathcal O_{X',z} - 1 \le 2$, and $m(A') = 2$. Therefore
+$$
+\mu(A') = (2, 2, 1) >_{\mathrm{lex}} (2, 1, 0) = \mu(A) .
+$$
+At a closed point $q' = (0, b, c)$ with $c \ne 0$ the count is different. There $t$ is a unit, so an invariant $Y \ni q'$ has every $\partial_y^{(m)}f$, $f \in I_{Y,q'}$, vanishing at $q'$; then $f(0, b + \varepsilon, c) = 0$, so $f$ vanishes on the line $\{x = 0, t = c\}$, and since $Y$ is $T$-stable it contains $V(x)$. So $Y_{q'} = V(x)$, $o_c = 2$ and $\operatorname{cod}_c(q') = 0$. The flow $\phi$ moves points only where $t \ne 0$. But the link points at which the round frame records radii smaller than $r$ have $|t|_w < 1$ (the remark after Definition 11.4.5), so $t$ lies in the maximal ideal of their centre, and their centres lie on $V(x, t)$, where the codimension is $1$ at the generic point and $2$ at the closed points.
+
+So the accounting $\mu(A(\theta, r)) = (n, m - 1, j + 1)$ fails, and part 1 is all that we can prove about round frames in general. By contrast, appending $\theta$ to the chain of $A$, with no new coordinate, never raises the codimension: a closed set that is invariant for the longer chain is invariant for the shorter one, so $Y_z$ can only grow, and $o_c(z)$ with it, while $b(z)$ does not change. Here it lowers $m$ from $1$ to $0$ (Section 11.1). What the induction needs is that the extension of models in a new variable, hypotheses P5 and P7, can be obtained from global property (R) of frames with the same effective dimension and smaller codimension, whatever their construction. This is part (e) of Statement P below; Question 11.4.6 discusses it.
+
+The following table records which hypotheses of Chapter 10 use other frames and how $\mu$ must compare.
 
 **Figure 11.2.2 (where other frames enter).**
 
@@ -72,23 +88,39 @@ Part 3 is the accounting the induction needs, and parts 1 and 2 give the entries
 |---|---|---|---|
 | P1, P2, P3 | none | none | Chapters 7 and 9 |
 | P4, P8 at valuative fibres | none | none | clauses (R1) and (R2) at points |
-| P4, P8 at other fibres | closure frames | $n' \le n$, $n' + j' < n + j$, $m' \le m$ | property (R) at points of the closure frame |
-| P5, P7 | round frames | $n' = n$, $m' < m$ | clause (R3) |
-| P6 | closure frames | as above | none |
+| P4, P8 at other fibres | closure frames, class $\mathcal B_{\mathrm{cl}}(A)$ | $n' \le n$, $n' + j' < n + j$, $m' \le m$ | property (R) at points of the closure frame |
+| P5, P7 | round frames, class $\mathcal B_{\mathrm{rd}}(A)$ | $n' = n$, $m' < m$ | clause (R3) |
+| P6 | closure frames, class $\mathcal B_{\mathrm{cl}}(A)$ | as above | none |
 
-### The theorem
+### Statement P and the theorem
 
-**Theorem 11.2.4 (global property (R) for all frames).** Let $k$ be an F-finite field and $n \ge 0$. Assume that every link frame $A$ over $k$ with $n(A) \le n$ has property (R) at every valuative point of $\mathcal L(A)$ (Definition 8.4.1). Then every link frame $A$ over $k$ with $n(A) \le n$ has global property (R).
+The hypotheses P1 to P8 of Chapter 10 have to be checked for the patching system of a frame (Definition 11.3.1). For some of them Sections 11.3 and 11.4 give complete proofs: the axioms of a patching system other than (V5) (Proposition 11.3.2), P3 (Proposition 11.3.3), and P4 and P8 at the fibres of valuative points (Proposition 11.4.1). The others are open, and we collect them in one statement. Its two classes of frames encode what the induction needs from round frames and from closure frames.
+
+**Statement P (frame patching).** Let $k$ be an F-finite field and $n \ge 0$. For a link frame $A$ over $k$, let $\mathcal G(A)$ be the data of Definition 11.3.1, let $\mathcal B_{\mathrm{rd}}(A)$ be the class of link frames $B$ over $k$ with $n(B) = n(A)$ and $m(B) < m(A)$, and let $\mathcal B_{\mathrm{cl}}(A)$ be the class of link frames $B$ over $k$ with $n(B) \le n(A)$, $n(B) + j(B) < n(A) + j(A)$ and $m(B) \le m(A)$. Statement $\mathrm P_n(k)$ asserts that every link frame $A$ over $k$ with $n(A) \le n$ has the following properties.
+
+- (a) (base change) $\mathcal G(A)$ satisfies axiom (V5) of Definition 10.1.2.
+- (b) (gluing) $\mathcal G(A)$ satisfies P1 of Definition 10.1.9.
+- (c) (slice gluing) $\mathcal G(A)$ satisfies P2.
+- (d) (non-valuative fibres) If every $B \in \mathcal B_{\mathrm{cl}}(A)$ has property (R) at every valuative point of $\mathcal L(B)$ and has global property (R), then P4 and P8 hold at every point of $\mathcal L(A)$ that is not valuative.
+- (e) (round frames) If $m(A) \ge 1$, $A$ has property (R) at every valuative point of $\mathcal L(A)$, and every $B \in \mathcal B_{\mathrm{rd}}(A)$ has global property (R), then $\mathcal G(A)$ satisfies P5 and P7.
+- (f) (codimension zero) If $m(A) = 0$ and $A$ has property (R) at every valuative point of $\mathcal L(A)$, then $\mathcal G(A)$ satisfies P5 and P7.
+- (g) (closure frames) If every $B \in \mathcal B_{\mathrm{cl}}(A)$ has global property (R), then $\mathcal G(A)$ satisfies P6.
+
+Node: SG0V10110G · Lean: none
+
+Here P4 and P8 *hold at* a point $w \in \mathcal L(A) = L_\emptyset$ if their conclusions hold for this $w$ and all choices of the other data. Parts (b) to (g) are Questions 11.3.4, 11.3.5, 11.4.2, 11.4.6, 11.4.7 and 11.4.9, where each part is discussed with the construction that is expected to prove it. Statement P is open: no part of it is proved in this book, and we take no view on it beyond what those discussions say. By Proposition 11.2.3(3), every member of $\mathcal B_{\mathrm{rd}}(A)$ or $\mathcal B_{\mathrm{cl}}(A)$ has invariant smaller than $\mu(A)$, and this is all the induction uses about the two classes. The round frames of Definition 11.4.5 are meant to be members of $\mathcal B_{\mathrm{rd}}(A)$, and the example after Proposition 11.2.3 shows that in their simplest form they are not; the closure frames of Definition 11.4.8 are meant to be members of $\mathcal B_{\mathrm{cl}}(A)$, which by Proposition 11.2.3(2) comes down to $m(Z) \le m(A)$.
+
+**Theorem 11.2.4 (global property (R) for all frames).** Let $k$ be an F-finite field and $n \ge 0$, and assume Statement $\mathrm P_n(k)$. If every link frame $A$ over $k$ with $n(A) \le n$ has property (R) at every valuative point of $\mathcal L(A)$ (Definition 8.4.1), then every link frame $A$ over $k$ with $n(A) \le n$ has global property (R).
 
 Node: SG0V10110F · Lean: none
 
-The hypothesis is about property (R) at points, the local property of Definition 8.4.1, and the conclusion is global property (R) of Definition 11.1.9. Question 8.4.3 and its discussion in Chapter 8 explain how property (R) at points is to follow from Statements M, F and C, and Chapter 12 deduces the one blowup theorem from the conclusion (Section 12.3). The proof is given at the end of Section 11.4, after the hypotheses P1 to P8 have been checked for the patching system of a frame; it uses nothing from Chapter 12. Its shape is as follows. Let $\mathcal F$ be the class of link frames $A$ over $k$ with $n(A) \le n$, and $P(A)$ the statement that $A$ has global property (R). Round frames and closure frames of members of $\mathcal F$ lie in $\mathcal F$, since they do not raise $n$ (Proposition 11.2.3(2) and Section 11.4). Lemma 11.2.1 reduces the theorem to the induction step: if every $B \in \mathcal F$ with $\mu(B) <_{\mathrm{lex}} \mu(A)$ has global property (R), so does $A$. In the induction step the hypotheses of Chapter 10 are checked for $A$, using property (R) at the valuative points of $A$ and of its closure frames and global property (R) of the round and closure frames of $A$, which are smaller by Proposition 11.2.3(3), and Theorem 10.2.1 gives global property (R) of $A$.
+The hypothesis is about property (R) at points, the local property of Definition 8.4.1, and the conclusion is global property (R) of Definition 11.1.9. Question 8.4.3 and its discussion in Chapter 8 explain how property (R) at points is to follow from Statements M, F and C, and Chapter 12 deduces the one blowup theorem from the conclusion (Section 12.3). The proof is given at the end of Section 11.4; it uses nothing from Chapter 12. Its shape is as follows. Let $\mathcal F$ be the class of link frames $A$ over $k$ with $n(A) \le n$, and $P(A)$ the statement that $A$ has global property (R). Lemma 11.2.1 reduces the theorem to the induction step: if every $B \in \mathcal F$ with $\mu(B) <_{\mathrm{lex}} \mu(A)$ has global property (R), so does $A$. The members of $\mathcal B_{\mathrm{rd}}(A)$ and $\mathcal B_{\mathrm{cl}}(A)$ lie in $\mathcal F$ and are smaller than $A$, so the induction hypothesis and the hypothesis of the theorem apply to them, and Statement P together with the proved parts of Sections 11.3 and 11.4 gives P1 to P8 for $\mathcal G(A)$. Theorem 10.2.1 then gives global property (R) of $A$.
 
 ### A lattice path
 
-**Example 11.2.5 (a lattice path).** We follow the invariant through frames of the two kinds the induction uses, starting from the trivial frame $A$ of $(\mathbb A^2, (x))$, for which $\mu(A) = (2, 1, 0)$ (Section 11.1).
+**Example 11.2.5 (a lattice path).** We follow the invariant through frames of the two kinds the induction is meant to use, members of the classes $\mathcal B_{\mathrm{rd}}$ and $\mathcal B_{\mathrm{cl}}$ of Statement P, starting from the trivial frame $A$ of $(\mathbb A^2, (x))$, for which $\mu(A) = (2, 1, 0)$ (Section 11.1).
 
-*A frame with one more flow and one more coordinate.* Let $A_1$ be $A$ with the translation $\theta(y) = y + \varepsilon$ of radius $\Lambda \le e^{-1}$ added to the chain, and let $A' = (A_1)_{\{v\}}$ be its cube frame for one variable $v$ with bound $N_v$, on $\mathbb A^3$ with coordinates $x, y, t = t_v$. This is the shape of a round frame: one new flow and one new torus coordinate. By Proposition 11.2.3(1), $n(A') = 2$ and $j(A') = 1$. For the codimension, the chain of $A'$ consists of the translations of $y$ and of $t$, so an invariant closed set is stable under the Hasse derivatives in $y$ and in $t$. The set $V(x)$ is invariant, since $x$ is fixed by both translations. Let $z$ be a point of $V(x)$ and $Y$ an invariant closed set containing it. Let $q = (0, b, c)$, with $b, c \in k$, be a $k$-rational point of $\overline{\{z\}}$ (if there is none, pass to $\bar k$; the argument is the same). If $f$ lies in the ideal of $Y$ at $q$, then by invariance all the iterated Hasse derivatives of $f$ in $y$ and $t$ lie in this ideal and vanish at $q$, so $f(0, b + \varepsilon_1, c + \varepsilon_2) = 0$ and $f(0, y, t) = 0$, that is $f \in (x)$. So $Y$ contains a neighbourhood of $q$ in the irreducible surface $V(x)$, hence all of $V(x)$, and $Y_z = V(x)$ for every $z \in V(x)$, and $o_c(z) = \dim\mathcal O_{V(x), z} = \dim\mathcal O_{X,z} - 1$. The boundary characters at $z$ are the powers of $x$, so $b(z) = 1$ and $\operatorname{cod}_c(z) = 0$. Hence $\mu(A') = (2, 0, 1)$, below $(2, 1, 0)$ although $j$ and $\dim X$ went up.
+*A frame with one more flow and one more coordinate.* Let $A_1$ be $A$ with the translation $\theta(y) = y + \varepsilon$ of radius $\Lambda \le e^{-1}$ added to the chain, and let $A' = (A_1)_{\{v\}}$ be its cube frame for one variable $v$ with bound $N_v$, on $\mathbb A^3$ with coordinates $x, y, t = t_v$. Like a round frame it has one new flow and one new torus coordinate; unlike the round frame of the example after Proposition 11.2.3, its new flow does not vanish along $V(t)$, and this is why the codimension drops here. By Proposition 11.2.3(1), $n(A') = 2$ and $j(A') = 1$. For the codimension, the chain of $A'$ consists of the translations of $y$ and of $t$, so an invariant closed set is stable under the Hasse derivatives in $y$ and in $t$. The set $V(x)$ is invariant, since $x$ is fixed by both translations. Let $z$ be a point of $V(x)$ and $Y$ an invariant closed set containing it. Let $q = (0, b, c)$, with $b, c \in k$, be a $k$-rational point of $\overline{\{z\}}$ (if there is none, pass to $\bar k$; the argument is the same). If $f$ lies in the ideal of $Y$ at $q$, then by invariance all the iterated Hasse derivatives of $f$ in $y$ and $t$ lie in this ideal and vanish at $q$, so $f(0, b + \varepsilon_1, c + \varepsilon_2) = 0$ and $f(0, y, t) = 0$, that is $f \in (x)$. So $Y$ contains a neighbourhood of $q$ in the irreducible surface $V(x)$, hence all of $V(x)$, and $Y_z = V(x)$ for every $z \in V(x)$, and $o_c(z) = \dim\mathcal O_{V(x), z} = \dim\mathcal O_{X,z} - 1$. The boundary characters at $z$ are the powers of $x$, so $b(z) = 1$ and $\operatorname{cod}_c(z) = 0$. Hence $\mu(A') = (2, 0, 1)$, below $(2, 1, 0)$ although $j$ and $\dim X$ went up.
 
 *The closure of a stratum.* The line $V(x) \subseteq \mathbb A^2$ is a closed stratum of $V(\pi)$. Take for its frame the trivial frame of the curve $(\mathbb A^1, (y))$. Then $n = 1$ and $j = 0$; the only point of the boundary is the origin, where $\operatorname{cod}_c = 1 - 0 - 1 = 0$. So $\mu = (1, 0, 0)$. The origin of this line, a point with the trivial torus and the unit boundary ideal, has $\mu = (0, 0, 0)$, its boundary being empty.
 
