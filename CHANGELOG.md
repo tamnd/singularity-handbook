@@ -4,6 +4,27 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.14.64] - 2026-12-07
+
+### Added
+
+- Volume 10, Chapter 10 (The abstract patching theorem): Sections 10.3 to 10.7, with the elementary lemmas, the proof, examples showing that the hypotheses are needed, notes and exercises.
+- Volume 10, Chapter 15 (The one variable step I: the tame case): Sections 15.5 to 15.7, with the tame step, notes and exercises.
+- Volume 10, Chapter 17 (Statement M over perfect fields): Sections 17.3 to 17.8, with the measure induction, the one variable step, Theorem 17.5.1, F-finite ground fields, notes and exercises.
+- Volume 10, Sections 4.3 to 4.5 (Abhyankar's inequality, extensions and ramification), Sections 6.2 and 6.3 (normalized blowups, regular schemes and simple normal crossings), Sections 9.1 and 9.2 (log regular points, log Taylor maps and control), Sections 11.1 and 11.2 (frames and the triple induction), Sections 13.1 and 13.2 (monomialization of a valuation and toric charts), Sections 18.1 to 18.3 (approximate additive flows), Sections 22.1 and 22.2 (the proof of the main theorem and its corollaries), Sections 23.1 and 23.2 (fields of definition, the separable hull and the class (FU)) and Sections 24.1 and 24.2 (other approaches).
+
+### Changed
+
+- Volume 10: the step from Statements M, F and C to property (R) is Question 8.4.3, which is open, and the main theorem assumes a positive answer to it. The preface and the status statements say so.
+- Volume 10: Theorem 11.2.4, and through it Theorem 8.5.1 and the main theorem, assume Statement P, which collects the open inputs of the frame patching in Chapter 11. The preface and Chapters 1, 2, 8 and 12 say so. Clause (R2) of Definition 8.4.1 says which boundary is used on a cube frame.
+- Volume 10, Chapter 12: the one blowup step is stated and proved over every F-finite field.
+- Volume 10, Section 15.4: Proposition 15.4.7 is retitled and its remark points to Lemma 15.4.4(b).
+
+### Fixed
+
+- Volume 10, Sections 4.4 and 4.5: two node tags used letters outside the tag alphabet and are renamed.
+- Volume 10, Section 17.1: for the arc valuation the invariant $\varrho_x$ is always 0, and the sentence that said otherwise is corrected.
+
 ## [0.14.63] - 2026-12-07
 
 ### Added
