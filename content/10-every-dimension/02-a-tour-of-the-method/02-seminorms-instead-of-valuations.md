@@ -30,7 +30,7 @@ We compute some values. We have $v_2(x) = (1, 0)$ and $v_2(y) = v_2(xy_1) = (1, 
 
 A rank one valuation can be written as $f \mapsto e^{-v(f)}$, a real valued function on $K$ that is multiplicative and satisfies the ultrametric inequality. On a ring of functions on a model, we also want to allow the value $0$ on a nonzero element, because the limits of such functions, as we shall see, can vanish on a prime ideal. This leads to the following notion.
 
-**Definition 2.2.3 (multiplicative seminorm).** Let $A$ be a $k$-algebra. A *multiplicative seminorm* on $A$ is a map $\lvert\cdot\rvert \colon A \to [0, \infty)$ with $\lvert 1\rvert = 1$, $\lvert fg\rvert = \lvert f\rvert\lvert g\rvert$ and $\lvert f + g\rvert \le \max(\lvert f\rvert, \lvert g\rvert)$ for all $f, g \in A$, and $\lvert c\rvert = 1$ for all $c \in k^\times$. It is *bounded* if $\lvert f\rvert \le 1$ for all $f \in A$. Its *kernel* is $\{f \in A : \lvert f\rvert = 0\}$.
+**Definition 2.2.3 (multiplicative seminorm).** Let $A$ be a $k$-algebra. A *multiplicative seminorm* on $A$ is a map $\lvert\cdot\rvert \colon A \to [0, \infty)$ with $\lvert 0\rvert = 0$, $\lvert 1\rvert = 1$, $\lvert fg\rvert = \lvert f\rvert\lvert g\rvert$ and $\lvert f + g\rvert \le \max(\lvert f\rvert, \lvert g\rvert)$ for all $f, g \in A$, and $\lvert c\rvert = 1$ for all $c \in k^\times$. It is *bounded* if $\lvert f\rvert \le 1$ for all $f \in A$. Its *kernel* is $\{f \in A : \lvert f\rvert = 0\}$.
 
 Node: SG0V100204 · Lean: none
 
