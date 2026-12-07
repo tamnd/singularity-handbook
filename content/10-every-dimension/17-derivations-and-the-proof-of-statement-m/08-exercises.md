@@ -74,7 +74,7 @@ The exercises are of three kinds: checks of statements in the text, computations
 
 *Hint.* The residue field is $k[x]/(x^p - \lambda)$. By Cohen's theorem $\hat K \cong \kappa((\pi))$ with $\kappa = k(\lambda^{1/p})$ and $\pi = x^p - \lambda$, and $\operatorname{pdeg}\kappa = 1$ by Theorem 3.2.4(b). So $[\hat K : \hat K^p] = p^2 = [K : K^p]$.
 
-**Exercise 17.8.17 (check).** Let $L$ be as in Question 17.2.11. (a) Suppose that $L = l(T)$ for a function field $l$ in $\Omega$ with $\operatorname{rr}(l) = 1$ and $s(l) = 0$. Show that $(l, T)$ is a terminal pair for $L$. (b) Suppose that for some separating transcendence basis $t_1, t_2$ of $L/k$ one of the coordinate distances is $0$. Show that $L$ has a terminal pair. So Question 17.2.11 is about fields of neither kind.
+**Exercise 17.8.17 (check).** Let $L$ be as in Question 17.2.11. (a) Suppose that $L = l(T)$ for a function field $l$ in $\Omega$ with $\operatorname{rr}(l) = 1$ and $s(l) = 0$, and with $T$ transcendental over $l$. Show that $(l, T)$ is a terminal pair for $L$. (b) Suppose that for some separating transcendence basis $t_1, t_2$ of $L/k$ one of the coordinate distances is $0$. Show that $L$ has a terminal pair. So Question 17.2.11 is about fields of neither kind.
 
 *Hint.* (a) Check Definition 14.2.1 with $l(T) = L$; $T$ is transcendental over $l$ by transcendence degree. (b) Proposition 17.2.2.
 
@@ -94,7 +94,7 @@ The exercises are of three kinds: checks of statements in the text, computations
 
 *Hint.* By (D1), $D\alpha = -g^D(\alpha)/g'(\alpha)$, and the coefficients of $g^D$ have absolute value at most $B$.
 
-**Exercise 17.8.22 (check).** (a) Let $(a, 0)$ be a Krasner pair for a state $(l, U)$ with $|U| < 1$, and suppose that the first measure entry does not change in the step to $(l(a), U - a)$. Show that the root degree sum drops. (b) Suppose that a step in case W-in, given by Statement X, leads from a state with measure $(n, m)$ to a state $(l', U')$ with polynomial $\psi'$ and $\mathrm{rds}(l', \psi') > m$. Show that the measure still drops. Which parts of Lemma 17.3.1 are used?
+**Exercise 17.8.22 (check).** (a) Let $(a, 0)$ be a Krasner pair for a state $(l, U)$ with $|U| < 1$ whose first measure entry $n$ is positive, as in Lemma 17.3.1, and suppose that the first measure entry does not change in the step to $(l(a), U - a)$. Show that the root degree sum drops. (b) Suppose that a step in case W-in, given by Statement X, leads from a state with measure $(n, m)$, where $n > 0$, to a state $(l', U')$ with polynomial $\psi'$ and $\mathrm{rds}(l', \psi') > m$. Show that the measure still drops. Which parts of Lemma 17.3.1 are used? Show by an example that both parts fail without the hypothesis $n > 0$.
 
 *Hint.* (a) is the second half of the proof of Lemma 17.3.1(c). (b) Lemma 17.3.1(b), since $|U'| < 1$ and $p\,\mathrm{pot}(l', U', \psi') \le \mathrm{pot}(l, U, \psi)$; then Exercise 17.8.11.
 
