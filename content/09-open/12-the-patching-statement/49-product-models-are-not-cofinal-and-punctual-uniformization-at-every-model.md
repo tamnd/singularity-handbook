@@ -206,16 +206,16 @@ Lean: none.
 
 **Problem 12.49.9 (beyond the product valuations).** Let $k$ be a field of characteristic $p > 0$.
 
-1. *Rational rank $1$, not discrete.* Decide $\mathrm{PLU}(A, v)$, or $(\mathrm{Pt})(C)$ at every affine model $C$, for one valuation $v$ of rank one and rational rank $1$ at a closed point of $\mathbb{A}^4_k$, with residue field $k$ and a value group that is not discrete (Problem 12.48.11, item 5). Such a valuation has no product decomposition with $r \ge 1$ directions. Indeed, $vF/vE' \cong \mathbb{Z}^r$ as in the proof of Proposition 12.49.1, so $r \ge 1$ would force $vE' = 0$ and $vF \cong \mathbb{Z}$. So Theorem 12.49.5 does not apply.
+1. *Rational rank $1$, not discrete.* Decide $\mathrm{PLU}(A, v)$, or $(\mathrm{Pt})(C)$ at every affine model $C$, for one valuation $v$ of rank one and rational rank $1$ at a closed point of $\mathbb{A}^4_k$, with residue field $k$ and a value group that is not discrete (Problem 12.48.11, item 5). Such a valuation has no product decomposition with $r \ge 1$ directions. Indeed, $vF/vE' \cong \mathbb{Z}^r$ as in the proof of Proposition 12.49.1, so $r \ge 1$ would force $vE' = 0$ and $vF \cong \mathbb{Z}$. So Theorem 12.49.5 does not apply. Section 12.51 proves $\mathrm{PLU}(A, v)$ and the pointwise step when $F$ is generated over a subfield of transcendence degree $2$ by two dense elements as in Corollary 12.51.5, in particular when a coordinate plane is dense (Corollary 12.51.6) or the restriction to a coordinate $3$-space is discrete (Corollary 12.51.8). The remaining valuations of rank one with residue field $k$ are Problem 12.51.15, and $(\mathrm{Pt})(C)$ at every affine model is Problem 12.51.15, item 4.
 2. *Products with a factor of transcendence degree $3$ without (★).* Let $n = 4$ and $m = 3$, and let $v_E$ have a value group that is not discrete. Theorem 12.49.5 gives $\mathrm{PLU}$ at every affine model as soon as the factor has property (★), and (★) is open here (Remark 12.48.9, item 3, and Problem 12.48.11, item 4). Prove (★) for such a factor, or decide $\mathrm{PLU}$ at every affine model for one such product by another route.
 3. *Reduced type without a product structure.* Decide $(\mathrm{Pt})(C)$ at every affine model for one valuation of reduced type with $n = 4$, of rational rank $2$ or $3$, that has no product decomposition with $r \ge 1$ directions (Problem 12.48.11, item 6).
 4. *Patching.* Theorem 12.49.4 and Corollary 12.49.7 are statements about one valuation at a time. Prove the patching step for the inputs over $\mathbb{A}^4_k$ (Problem 12.38.30, part 3, Remark 14.42.8 and Problem 12.46.13, item 7).
 
-Status: open.
+Status: open. Item 1 is answered in Section 12.51 for the valuations of Corollary 12.51.5.
 
 Lean: none.
 
-Item 1 is the real test for kernel P and kernel G in dimension $4$. A research note of this project treats it, and it is still under review, so we record item 1 as open. Item 2 of Problem 12.48.11, on the quadratic sequence of $A$, also stays open, but Corollary 12.49.7 does not need it. Item 3 of Problem 12.48.11 asked for an iteration of Theorem 12.48.6 above the charts. Theorem 12.49.4 covers every affine model, so this iteration is no longer needed for $\mathrm{PLU}$.
+Item 1 is the real test for kernel P and kernel G in dimension $4$. Section 12.51 answers it for the valuations of Corollary 12.51.5, and the rest of item 1 is Problem 12.51.15. Item 2 of Problem 12.48.11, on the quadratic sequence of $A$, also stays open, but Corollary 12.49.7 does not need it. Item 3 of Problem 12.48.11 asked for an iteration of Theorem 12.48.6 above the charts. Theorem 12.49.4 covers every affine model, so this iteration is no longer needed for $\mathrm{PLU}$.
 
 ### Exercises
 
