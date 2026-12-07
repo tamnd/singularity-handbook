@@ -1,0 +1,79 @@
+---
+title: The known cases
+nodes: [SG0V102107]
+sources: []
+status: drafted
+drafted_by: writer
+reviewed_by: []
+---
+## The known cases
+
+Statement C is proved today in one case only: when there is no translation and every flow is a torus flow. This section proves that case, computes it on a field where the chart is not the obvious one, and then records the corank one example of Chapter 20 as a solution of one tuple, checking the clause on radii explicitly. It ends with the two cases that are closest to a proof, corank $0$ and corank $1$ with torus flows, and says which of their steps are missing. Throughout, $k$ is perfect, so that generic flows fix $k$ (Proposition 21.1.3).
+
+### Torus flows without translations
+
+The idea is that torus flows are compatible with the way charts of $K_0(T)$ are built. If $T$ is a Gauss tuple over $K_0$, then a chart of $K_0(T)$ can be taken to be a chart of $K_0$ times a toric chart in $T$, followed by a toric refinement; all its coordinates are then products of elements of $K_0$ and Laurent monomials in $T$. A torus flow fixes $K_0$ and multiplies a Laurent monomial in $T$ by an integer power of some $1 + a_l$, which is a unit of $H(C, a)$. So the flow preserves the chart.
+
+We use Theorem 20.4.1 in the form in which its proof constructs the chart. For a subfield $K_0$ with local monomialization, a Gauss tuple $T$ over $K_0$, an affine model $A$ of $K = K_0(T)$ and a finite $\Psi \subseteq K^\times$, it gives a monomial chart $C = (R; z; y; w)$ of $K$ with monomial denominators over $A$ in which every $\psi \in \Psi$ is an adapted monomial, and with the following property.
+
+- (P) $R$ is the localization of a ring $D = R_0[\xi_1, \dots, \xi_M]$ at $D \cap \mathfrak m_R$, where $R_0$ is the ring of a monomial chart of $K_0$, and each $\xi_i$ and each monomial coordinate $z_i$ of $C$ has the form $\lambda T^\beta$ with $\lambda \in K_0^\times$ and $\beta \in \mathbb Z^j$.
+
+Indeed, the proof adjoins the variables one at a time: a variable whose value is not torsion over the value group becomes a new monomial coordinate, a variable $T_i$ with $|T_i|^e = |\lambda|$ for some $\lambda \in K_0^\times$ and some least $e \ge 1$ gives the residue coordinate $T_i^e/\lambda$ together with new monomial coordinates that are Laurent monomials in $T_i$ and the old ones, and the final toric refinement replaces monomial coordinates by Laurent monomials in them. All of these have the form $\lambda T^\beta$.
+
+**Proposition 21.2.1 (torus flows, no translations).** Let $k$ be perfect, and let $K_0 \subseteq \hat\Omega$ be a subfield finitely generated over $k$ that has local monomialization. Let $T_1, \dots, T_j \in \hat\Omega$ be algebraically independent over $K_0$ and $K = K_0(T)$, let $a \in \hat\Omega^N$ with $N \ge 1$ be a Gauss tuple of radius $1$ over $K$, and let $g_1, \dots, g_q$ be generic flows over $(K, a)$, each a torus flow for some $T_i$ over $K_0$, such that for every $i \le j$ some $g_t$ is a torus flow for $T_i$. Let $m = 0$, $\gamma > 1$, $A$ an affine model of $K$ and $\Psi \subseteq K^\times$ finite. Then this tuple has a solution with $d = 0$ and $g'_t = g_t$ for all $t$. That is, there is a monomial chart $C$ of $K$ with monomial denominators over $A$, in which every $\psi \in \Psi$ is an adapted monomial, at which every $g_t$ is stable.
+
+Node: SG0V102107 · Lean: none
+
+*Proof.* By Lemma 20.2.9 (c), $T$ is a Gauss tuple over $K_0$. Theorem 20.4.1 gives a chart $C = (R; z; y; w)$ of $K$ with monomial denominators over $A$, with every $\psi \in \Psi$ adapted, and with property (P). Write $H = H(C, a)$.
+
+Let $g$ be one of the $g_t$, a torus flow for $T_i$ with $g(T_i) = T_i(1 + a_l)$. Since $a_l$ is Gauss of radius $1$ over $K$, $|1 + a_l| = 1$; and $1 + a_l \in R[a]$, so every integer power of $1 + a_l$ lies in $H$. The flow $g$ fixes $K_0$, hence $R_0$, and for $\lambda \in K_0^\times$ and $\beta \in \mathbb Z^j$
+$$g(\lambda T^\beta) = \lambda T^\beta(1 + a_l)^{\beta_i}.$$
+By (P) this shows $g(\xi_i) \in \xi_iH \subseteq H$ for every $i$, so $g(D) \subseteq H$, and $g(z_i)/z_i = (1 + a_l)^{\beta_i} \in H$ for every monomial coordinate $z_i$. The inverse $g^{-1}$ fixes $K_0$, $a$ and the $T_{i'}$ with $i' \ne i$, and $g^{-1}(T_i) = T_i(1 + a_l)^{-1}$, since $g$ maps $T_i(1 + a_l)^{-1}$ to $T_i$. The same computation gives $g^{-1}(D) \subseteq H$. By Lemma 21.1.7 (d), $g(H) = H$, so $g$ is stable at $C$.
+
+Now take $d = 0$, so that $u$ is empty, $K(u) = K$, $A[u] = A$ and there are no $\theta_b$; take $g'_t = g_t$. Clause (1) is the choice of $C$, clause (2) was just shown, and clause (3) is empty because $m = 0$. $\square$
+
+The proof uses neither fullness of $K$ nor local monomialization of $K_0$ at embeddings other than the inclusion, and it does not use $\gamma$. It also covers the case in which some $|T_i|^e$ with $e$ divisible by $p$ is the first power of $|T_i|$ in the value group of $K_0$, where $K$ is inseparable over the field generated by $K_0$ and the residue coordinate: the chart is built from Laurent monomials in $T$, and inseparability plays no role. The next example shows this case for $p = 2$.
+
+The proposition does not extend to flows that are only near the identity. Remark 20.3.4 gives, for every toric refinement $C'$ of the standard chart of E4, a flow $g$ with $|g(f) - f| < |f|$ on $K$ that is not stable at $C'$ (Exercise 21.5.7). A chart that is stable under such flows must be chosen after the flows, which is what Statement C allows and what the proof of Proposition 21.2.1 does not provide.
+
+**Example 21.2.2 (a residue-transcendental torus).** Let $k$ be perfect and $K_0 = k(x)$ with $x = t$, so $|x| = e^{-1}$. Let $\omega \in \kappa$ be transcendental over $k$ and $y = \omega t^{1/2}$. The leading coefficients of the nonzero elements of $k(x)$ lie in $k$, so by Theorem 5.2.6, $y$ is a Gauss element of radius $e^{-1/2}$ over $K_0$. Let $K = k(x, y)$, $a = a_1$ a Gauss element of radius $1$ over $K$ (Theorem 5.2.6), and $g_1$ the torus flow for $y$ over $K_0$ with $g_1(y) = y(1 + a_1)$, which exists by Lemma 21.1.7 (c). Let $A = k[x, y]$ and $\Psi = \{x\}$. Here $K_0$ has local monomialization by Corollary 14.4.3, so Proposition 21.2.1 applies; we find the chart by hand.
+
+*Step 1: invariants.* For $P = \sum_iP_i(x)Y^i$ with $P_i \in k(x)$ we have $|P(y)| = \max_i|P_i(x)|\,e^{-i/2}$, and $|P_i(x)| \in e^{\mathbb Z}$. So the value group of $K$ is $e^{\frac12\mathbb Z}$ and $\operatorname{rr}(K) = 1$. The element $w = y^2/x$ has $|w| = 1$. For a nonzero $Q = \sum_ic_iW^i \in k[W]$ the element $Q(w) = \sum_ic_ix^{-i}y^{2i}$ has $|Q(w)| = \max_{c_i \ne 0}|x^{-i}|\,e^{-i} = 1$, so the residue $\bar w$ is transcendental over $k$. Hence $\operatorname{trdeg}_k\kappa_K \ge 1$, and by Abhyankar's inequality (Theorem 4.3.2) $\operatorname{rr}(K) + \operatorname{trdeg}_k\kappa_K \le 2$, so $\operatorname{trdeg}_k\kappa_K = 1$ and $\operatorname{cork}(K) = 0$.
+
+*Step 2: the chart.* Since $x = y^2/w$, we have $K = k(y, w)$, and $y, w$ are algebraically independent. Let $f = \sum_if_i(w)y^i \in k[y, w]$ with $f_i \in k[W]$, and let $i_0$ be the least $i$ with $f_i \ne 0$. Expanding $f_i(w) = \sum_jc_{ij}x^{-j}y^{2j}$, the term $c_{ij}x^{-j}y^{2j + i}$ has absolute value $e^{j}e^{-(2j + i)/2} = e^{-i/2}$, and distinct pairs $(i, j)$ give distinct monomials $x^{-j}y^{2j + i}$ in the Gauss element $y$ over $k(x)$. Grouping by the power of $y$ and using the Gauss property, $|f| = e^{-i_0/2} = |y|^{i_0}$. So $|f| < 1$ if and only if $y$ divides $f$, the centre of the affine model $A' = k[y, w]$ is the prime ideal $(y)$, and
+$$C = (k[y, w]_{(y)};\ y;\ ;\ w)$$
+is a monomial chart of $K$: (C1) $\mathfrak m_R = (y)$; (C2) $r = 1 = \operatorname{rr}(K)$; (C3) the residue field $k(\bar w)$ is generated by the residue coordinate, and $s = 1$; (C4) $1 + 0 + 1 = 2$.
+
+*Step 3: clause (1).* The model $A = k[x, y]$ lies in $R$, because $x = y^2w^{-1}$ and $w$ is a unit of $R$. Let $f = g/h \in R$ with $g, h \in k[y, w]$ and $h \notin (y)$, and let $N$ be at least the degrees of $g$ and $h$ in $w$. For a term $y^iw^j$ with $j \le N$ we have $x^Ny^iw^j = x^{N - j}y^{i + 2j} \in A$. So $b = x^Nh$ and $fb = x^Ng$ lie in $A$, and $b = (w^{-N}h)\,y^{2N}$ is a monomial of $C$, since $w^{-N}h$ is a unit of $R$. Thus $C$ has monomial denominators over $A$. Finally $x = w^{-1}y^2$ is a monomial, $x \in R$ and $x/y = y/w \in R$, so $x$ is adapted.
+
+*Step 4: clause (2).* The flow $g_1$ fixes $k(x)$ and $a$, and
+$$g_1(y) = y(1 + a_1), \qquad g_1(w) = \frac{y^2(1 + a_1)^2}{x} = w(1 + a_1)^2,$$
+while $g_1^{-1}(y) = y(1 + a_1)^{-1}$ and $g_1^{-1}(w) = w(1 + a_1)^{-2}$. These lie in $H(C, a)$, and $g_1(y)/y = 1 + a_1 \in H(C, a)$. By Lemma 21.1.7 (d) with $D = k[y, w]$, $g_1$ is stable at $C$. With $d = 0$ and $g'_1 = g_1$ this is a solution.
+
+The coordinates $y = T_1$ and $w = x^{-1}T_1^2$ have the form of property (P). For $p = 2$ the field $K$ is purely inseparable of degree $2$ over $k(x, w) = k(y^2, w)$, and a chart built from a chart of $K_0$ and the residue coordinate $w$ alone, such as $k[x, w]_{(x)}$, is a chart of the wrong field. The chart above is built from $y$ and $w$ directly, and nothing in Steps 2 to 4 depends on $p$ (Exercise 21.5.8 asks the reader to check this for $p = 2$).
+
+### A solution at a point of corank one
+
+The next example is the main example of Chapter 20, read in the vocabulary of Definition 21.1.2. Let $\ell_1 < \ell_2 < \cdots$ be the primes different from $p$ and $q_m = 1 - 1/\ell_m$, and let $K = k(x, y)$ with $x = t$ and $y = \sum_{m \ge 1}t^{q_m}$, the point of corank $1$ of Example 18.3.9. Put $\rho_m = |x|^{q_m} = e^{-q_m}$; these numbers decrease to $|x| = e^{-1}$, and $\rho_1 = |y|$. By Worked example 20.1.10 the translation $\alpha$ along the non-monomial coordinate $y$ of the chart $(k[x, y]_{(x, y)}; x; y;)$, that is $\alpha(y) = y + X$ and $\alpha(x) = x$, has radius $r(\alpha) = |x|$ and is not tight at it.
+
+**Example 21.2.3 (a solution at a point of corank one).** Consider the tuple with $K_0 = K$, $j = 0$, $N = 1$ and $a$ a Gauss element of radius $1$ over $K$, no flows ($q = 0$), $m = 1$ with $\alpha_1 = \alpha$ and a cap $\operatorname{cap}(\alpha) \in (|x|, 1)$, some $\gamma > 1$, $A = k[x, y]$ and $\Psi = \{x\}$.
+
+*Clause (3a).* By Remark 21.1.6 (a), clause (3a) asks for a radius $c$ of the new variable with
+$$c \le c_{\max} = \min(\operatorname{cap}(\alpha), \gamma|x|).$$
+Since $\gamma > 1$ and $\operatorname{cap}(\alpha) > |x|$, we have $c_{\max} > |x|$, so radii $c > r(\alpha)$ are allowed. We also take $\log c/\log|x| \notin \mathbb Q$, so that $c$ differs from every $\rho_m$ and $|u|$ is independent of $|x|$.
+
+*The level.* The radius $c$ selects a level: level $0$ if $c > \rho_1 = |y|$, and level $m \ge 1$ if $\rho_{m + 1} < c < \rho_m$. The level $m$ is the index of the key polynomial $P_m$ of the point (with $P_0 = y$) for which $|P_{m+1}/\partial_yP_{m+1}| = \rho_{m+1} < c < \rho_m = |P_m/\partial_yP_m|$ (Worked example 20.1.10). A level $m \ge 1$ can be selected, by a radius $c$ that satisfies clause (3a), if and only if the open interval $(\rho_{m+1}, \rho_m)$ meets $(0, c_{\max}]$, that is, if and only if $\rho_{m+1} < c_{\max}$; level $0$ can be selected if and only if $\rho_1 < c_{\max}$. Since $\rho_m \to |x| < c_{\max}$, every level from some point on can be selected. The condition $\rho_{m+1} < \gamma|x|$ reads $e^{1/\ell_{m+1}} < \gamma$. So when $\gamma$ is close to $1$ the first levels are excluded, and the chart lives at a high level (Exercise 21.5.9).
+
+*The solution.* Worked example 20.4.6 computes the chart at levels $0$ and $1$. Suppose that $c$ satisfies clause (3a) and selects level $0$ or $1$, and let $u$ be a Gauss element of radius $c$ over $K(a)$ (Theorem 5.2.6). In the vocabulary of Definition 21.1.2 the solution is: $d = 1$, $\ell(1) = 1$, the monomial chart $C$ of $K(u)$ of the level, there followed by a toric refinement that makes $x$ and $u$ adapted, and $\theta_1$ the torus flow of $u$ over $K$ (Lemma 21.1.7 (c)). At level $0$ the chart has the monomial coordinates $x, u$ and the non-monomial coordinate $w = y/u$, with $|w| = |y|/c < 1$; the rescaled translation fixes $x$ and $u$ and sends $y$ to $y + uX$, that is, $w$ to $w + X$. It is integral, which is clause (3b) by Lemma 21.1.8 (b), and its coefficient of $X$ at $w$ is $1$, which is clause (3c). The torus flow $\theta_1$ fixes $x$ and $y$, and sends $u$ to $u(1 + a_1)$ and $w$ to $w(1 + a_1)^{-1}$, so it is stable by Lemma 21.1.7 (d). By Lemma 21.1.8 (c) and Lemma 20.3.3, clauses (2) and (3) survive the toric refinement. At level $1$ the chart is built from $z = x/y$, $v = u/z^{\ell_1 - 1}$ and $w = P_1/(u\,\partial_yP_1)$, and Worked example 20.4.6 checks the three clauses in the same way.
+
+The tuple satisfies (H3) to (H6). Hypothesis (H1) for $K$ holds if Statement M holds in transcendence degree $2$ (Proposition 20.4.5), while (H2), fullness of $K$, is not decided in this book. So the example is a solution of one tuple, not a case of Statement C. Its lessons are the ones that a proof must follow. The radius $r(\alpha)$ is an infimum over the levels and is not attained by a tight element, so a proof must handle translations that are not tight. The chart is the one of the key polynomial whose ratio lies just below $c$. And adjoining $u$ turns the immediate direction $y$ into the direction $w$, on which the rescaled translation acts as an additive translation; Section 21.3 calls this the push.
+
+### Corank zero and corank one with torus flows
+
+Two cases of Statement C over a perfect field are close to the known results, and a proof of Statement C would most likely establish them first. Neither is proved in this book, and we state them only in words.
+
+The first is the case of corank $0$: every datum whose field $K_0$ has corank $0$ should have a solution. A proof would go in five steps. First, at its working radius $\min(\operatorname{cap}(\alpha_l), r(\alpha_l))$ every translation should be tight or cut by its cap; this tightness lemma is not proved. Second, the model $A$ is enlarged by finitely many elements of absolute value at most $1$ that witness tightness, and a chart with monomial denominators over $A[u]$ is chosen in which $\Psi$ and $u$ are adapted and whose ring is essentially étale over $k[z, w]_{(z)}$; this is Proposition 20.4.4, which is proved. Third, Theorem 20.4.1 gives local monomialization for $K(u)$, which is proved. Fourth, a toric refinement of the chart at which all the given flows are stable is needed; Remark 20.3.4 shows that such a refinement must depend on the flows, and its existence is Question 21.3.3. Fifth, the rescaled translations must be integral and visible in the refined chart, which is not proved. For torus flows alone, the fourth step is Proposition 21.2.1.
+
+The second is the case of corank $1$ with torus flows only. Here the point is described by one chain of key polynomials, as in Example 21.2.3, and the radius of a new variable selects a level of the chain. Adjoining the new variable turns the limit point into one with a new direction on which the rescaled translation acts additively, as Worked example 20.4.6 shows at levels $0$ and $1$; at a general level this computation is not written. The torus flows commute with the construction, and Proposition 21.2.1 gives their stability on the new chart. What remains is the corank $0$ case for the field obtained after the push. When flows other than torus flows are present, the additive cover of Section 21.3, Part 5, is needed already in corank $1$.
+
+The section has given one proved case of Statement C (torus flows, no translations), one hand computation of it, and one computed solution at a point of positive corank, and it has located the two next cases on the route to a proof. Section 21.3 describes that route in full.
