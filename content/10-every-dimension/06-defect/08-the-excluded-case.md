@@ -57,7 +57,7 @@ Lean: not in Lean.
 
 *Proof.* The sequence $(\lambda_j)$ is nondecreasing. If $\lambda_{j+1} > \lambda_j$, Lemma 6.8.1 with $r = 1$ gives $\ell_j = \mathrm{D}$, which is false. So $\lambda_{j+1} = \lambda_j$, and $\lambda_j < \infty$ since $\ell_j \ne \mathrm{C}$. A limit $y$ of degree $d_j$ at the level $j$ is a limit at the level $j + 1$. So the type there is algebraic by Lemma 6.1.2, part 4, and $d_{j+1} \le d_j$ as in the proof of Lemma 6.8.1, part 4. An algebraic type with a finite distance has the letter $\mathrm{H}$, $\mathrm{D}$ or $\mathrm{I}$. For the last claim, let $\ell_j \in \{\mathrm{X}, \mathrm{C}\}$ with $j \ge 1$ be the first such letter. Then $\ell_{j-1} \notin \{\mathrm{X}, \mathrm{C}\}$, $\ell_{j-1} \ne \mathrm{H}$ by the first part, and $\ell_{j-1} \ne \mathrm{I}$ by Theorem 6.3.2, part 2. So $\ell_{j-1} = \mathrm{D}$. $\square$
 
-The corollary fills part of the gap that Section 6.3 leaves on the letter $\mathrm{H}$: it says what can come after $\mathrm{H}$. It does not say what can come after $\mathrm{D}$. Whether $\mathrm{H}$ can follow $\mathrm{D}$ is Gap 4 of the plan of target G6, and it stays open (Problem 6.8.16).
+The corollary fills part of the gap that Section 6.3 leaves on the letter $\mathrm{H}$: it says what can come after $\mathrm{H}$. It does not say what can come after $\mathrm{D}$. Whether $\mathrm{H}$ can follow $\mathrm{D}$ is Gap 4 of the plan of target G6 (Problem 6.8.16). Section 6.9 shows that it can, at finite levels (Theorem 6.9.14).
 
 ### The blocks and the index J
 
@@ -265,11 +265,11 @@ Lean: not in Lean.
 
 ### What the method does not reach
 
-**Remark 6.8.13 (the heuristic of Remark 6.6.15, the letter H and the levels after the jump).** (1) The heuristic of Remark 6.6.15 predicts $\lambda'_j \in p^{-j}\Gamma + \alpha p^{-j-1}$ and the word $\mathrm{D}\,\mathrm{D}\,\mathrm{D}\cdots$. Problem 6.6.16 asks this only for $(p + 1)g_1 \ne pg_2$, so there is no contradiction with Section 6.6. In the excluded case the heuristic fails: the word begins with $\mathrm{H}$, $\lambda'_0 = a_J \notin \Gamma + \alpha/p$ for $J \ge 2$, and $\lambda'_1 = a_J \notin p^{-1}\Gamma + \alpha/p^2$ for $J \ge 3$. In both claims the coefficient of $\alpha$ differs, and $\sqrt3 \notin \mathbb{Q}(\sqrt2)$.
+**Remark 6.8.13 (the heuristic of Remark 6.6.15, the letter H and the levels after the jump).** (1) The heuristic of Remark 6.6.15 predicts $\lambda'_j \in p^{-j}\Gamma + \alpha p^{-j-1}$ and the word $\mathrm{D}\,\mathrm{D}\,\mathrm{D}\cdots$. Problem 6.6.16 asks this only for $(p + 1)g_1 \ne pg_2$, so there is no contradiction with Section 6.6. Example 6.9.13 shows that the heuristic fails also for some data with $(p + 1)g_1 \ne pg_2$. In the excluded case the heuristic fails: the word begins with $\mathrm{H}$, $\lambda'_0 = a_J \notin \Gamma + \alpha/p$ for $J \ge 2$, and $\lambda'_1 = a_J \notin p^{-1}\Gamma + \alpha/p^2$ for $J \ge 3$. In both claims the coefficient of $\alpha$ differs, and $\sqrt3 \notin \mathbb{Q}(\sqrt2)$.
 
-(2) Theorem 6.8.7 gives explicit steps with the letter $\mathrm{H}$ at the levels $0, \dots, J - 2$, and each of these levels is followed by $\mathrm{H}$ or $\mathrm{D}$, as Corollary 6.8.2 demands. Gap 4 of the plan of target G6 asks whether $\mathrm{H}$ can follow $\mathrm{D}$. In these steps $\mathrm{H}$ comes before $\mathrm{D}$, so they do not touch Gap 4.
+(2) Theorem 6.8.7 gives explicit steps with the letter $\mathrm{H}$ at the levels $0, \dots, J - 2$, and each of these levels is followed by $\mathrm{H}$ or $\mathrm{D}$, as Corollary 6.8.2 demands. Gap 4 of the plan of target G6 asks whether $\mathrm{H}$ can follow $\mathrm{D}$. At the levels $0$ to $J - 1$ of these steps $\mathrm{H}$ comes before $\mathrm{D}$. Section 6.9 computes later levels: for the data of Example 6.8.11 the levels $2$ and $3$ have the letters $\mathrm{D}$ and $\mathrm{H}$, and this answers Problem 6.8.16 (Example 6.9.11 and Theorem 6.9.14).
 
-(3) The method of the proof works up to the first jump and stops there. At the level $J$ the point $a_J$ lies in $G_J$, and elements of $M_J$ reach it; this is how $c_J$ is built. The next accumulation points of $Y^\circ$ can lie in $G_j$ for some $j \ge J$, so case (b) of the claim in the proof of part 1 no longer excludes them. This is the obstruction that Remark 6.6.15 names for the term $-x^{pg_1}\tau$. The points of $Y^\circ$ are not the only candidates. The correction term $x^{\theta_J}\tau^{1/p^J}$ of $w - c_J$ has the accumulation point $\theta_J + (g_1 + \alpha/p)/p^J \in \Gamma + \alpha p^{-J-1}$, by (F2) and (F3). This point lies below $N_J$ in the two cases of Remark 6.8.12 (about $9.187943 < N_3 \approx 9.245944$ for $J = 3$, $p = 2$, and about $7.874636 < N_2 \approx 7.968696$ for $J = 2$, $p = 3$), and above $N_2$ in Example 6.8.11. It lies in $p^{-J}\Gamma + \alpha p^{-J-1}$, the form that the heuristic of Remark 6.6.15 predicts for $\lambda'_J$.
+(3) The method of the proof works up to the first jump and stops there. At the level $J$ the point $a_J$ lies in $G_J$, and elements of $M_J$ reach it; this is how $c_J$ is built. The next accumulation points of $Y^\circ$ can lie in $G_j$ for some $j \ge J$, so case (b) of the claim in the proof of part 1 no longer excludes them. This is the obstruction that Remark 6.6.15 names for the term $-x^{pg_1}\tau$. The points of $Y^\circ$ are not the only candidates. The correction term $x^{\theta_J}\tau^{1/p^J}$ of $w - c_J$ has the accumulation point $\theta_J + (g_1 + \alpha/p)/p^J \in \Gamma + \alpha p^{-J-1}$, by (F2) and (F3). This point lies below $N_J$ in the two cases of Remark 6.8.12 (about $9.187943 < N_3 \approx 9.245944$ for $J = 3$, $p = 2$, and about $7.874636 < N_2 \approx 7.968696$ for $J = 2$, $p = 3$), and above $N_2$ in Example 6.8.11. It lies in $p^{-J}\Gamma + \alpha p^{-J-1}$, the form that the heuristic of Remark 6.6.15 predicts for $\lambda'_J$. Section 6.9 goes past this obstruction: Theorem 6.9.9 gives $\lambda'_J = \min(P_J, A_{J+1})$ outside a resonant case, where $P_J$ is this point, so $\lambda'_J = P_J$ in the two cases of Remark 6.8.12 and in Example 6.8.11.
 
 Status: part 1 is proved here, elementary given Theorem 6.8.7. Part 2 is a comment. Part 3 proves the location of the accumulation point and describes an obstruction to the method.
 
@@ -279,9 +279,13 @@ Lean: not in Lean.
 
 **Problem 6.8.14 (the levels after the jump).** For all admissible data, compute $\lambda'_j$ for $j \ge J$, in particular $\lambda'_J$, and decide whether the perfection word of $(E', w)$ lies in $\{\mathrm{H}, \mathrm{D}\}^\omega$. For $J = 1$ this is Problem 6.6.16. If some letter of the word is $\mathrm{I}$, $\mathrm{X}$ or $\mathrm{C}$, then $(E', w)$ is a step of $(F, \nu)$ itself of the kind that the property (A) of Definition 6.7.4 asks for.
 
-**Problem 6.8.15 (the degrees at the low levels).** For $J \ge 3$, compute the degrees $d'_i$ of $(E', w)$ for $i \le J - 3$. For example, for $J = 3$, is $d'_0 = p^2$ or $d'_0 = p^3$?
+Status: partly solved in Section 6.9. Theorem 6.9.9 computes $\lambda'_J$ for all admissible data outside a resonant case, and Theorem 6.9.10 computes the levels $J + 1$ to $2J$ under the inequalities (C1) and (C2). The rest is Problem 6.9.17.
+
+**Problem 6.8.15 (the degrees at the low levels).** For $J \ge 3$, compute the degrees $d'_i$ of $(E', w)$ for $i \le J - 3$. For example, for $J = 3$, is $d'_0 = p^2$ or $d'_0 = p^3$? Problem 6.9.19 asks the same question at the level $J + 1$.
 
 **Problem 6.8.16 (Gap 4).** Is there a step $(E, t)$ of a pair of $\mathcal{C}(m, k)$ and a level $j$ with $\ell_j = \mathrm{D}$ and $\ell_{j+1} = \mathrm{H}$? This is Gap 4 of the plan of target G6.
+
+Status: solved at finite levels in Section 6.9, with a positive answer for $m = 4$ (Theorem 6.9.14). The step of Example 6.9.13 has degree $p$ and the letters $\mathrm{D}$, $\mathrm{H}$ at the levels $0$ and $1$, and the step of Example 6.8.11 has the letters $\mathrm{D}$, $\mathrm{H}$ at the levels $2$ and $3$ (Example 6.9.11). The variant at the top of the tower, the letter $\mathrm{H}$ at infinity after the word $\mathrm{D}\,\mathrm{D}\,\mathrm{D}\cdots$, stays open (Problem 6.7.13 and Remark 6.9.15).
 
 ### Exercises
 
@@ -294,9 +298,9 @@ Lean: not in Lean.
 
 ### What this section does not prove
 
-- It does not compute $\lambda'_j$ for $j \ge J$, the exact value of $\lambda'_J$, or the rest of the perfection word of $(E', w)$ (Problem 6.8.14).
+- It does not compute $\lambda'_j$ for $j \ge J$, the exact value of $\lambda'_J$, or the rest of the perfection word of $(E', w)$ (Problem 6.8.14). Section 6.9 computes the levels $J$ to $2J$ for many data.
 - It does not compute the degrees $d'_i$ for $i \le J - 3$ (Problem 6.8.15).
-- It does not decide Gap 4 of the plan, whether $\mathrm{H}$ can follow $\mathrm{D}$ (Problem 6.8.16).
+- It does not decide Gap 4 of the plan, whether $\mathrm{H}$ can follow $\mathrm{D}$ (Problem 6.8.16). Section 6.9 decides it at finite levels (Theorem 6.9.14).
 - It excludes only generators of $F$ over $E'$. A step $(E', t')$ with $t' \in h(F)$ and $E'(t') \ne F$ is not treated.
 - It does not decide whether the pair of Proposition 6.6.6 lies in $\mathcal{D}_3$ (Problem 6.6.19), and it proves or refutes none of the forms (A), (B) and (0) of G6.1(c'') (Definition 6.7.4).
 - It proves no new case of local uniformization.
@@ -310,10 +314,10 @@ Lean: not in Lean.
 - Proposition 6.8.10 is proved here.
 - Example 6.8.11 is proved here, with the exact value $\nu(w - c_2) = V_2$, and computed by the scripts `n50check.py` (project note 50) and `~/ref50/r50check.py` (referee report 50a) on server1. Remark 6.8.12 is proved here for its formulas and values and computed by the same scripts; one level $0$ value there is computed only.
 - Remark 6.8.13, part 1, is proved here. Parts 2 and 3 are comments.
-- Problems 6.8.14 to 6.8.16 are open.
+- Problem 6.8.14 is partly solved in Section 6.9 (Theorems 6.9.9 and 6.9.10). Problem 6.8.15 is open. Problem 6.8.16 is solved at finite levels in Section 6.9 (Theorem 6.9.14); the letter $\mathrm{H}$ at infinity after the word $\mathrm{D}\,\mathrm{D}\,\mathrm{D}\cdots$ stays open (Problem 6.7.13).
 
 ### Notes and references
 
 - The section follows project note 50 of the plan of target G6, revised after its referee report (project note 50a), which checked the note line by line and applied seven fixes: the scope of the word "false" in Remark 6.8.9, the word "first" in Corollary 6.8.2, the bound $\lambda'_J \ge \min(V_J, N_J)$, the proof of the exact values in Example 6.8.11 and Remark 6.8.12, the role of $\zeta$ and $\psi$ in $c_J$, the accumulation point of the correction term in Remark 6.8.13, and the dependence of $\ell^\circ$ on $a'$.
-- The value $\lambda'_0 = a_J$ and the index $J$ are from an addendum to the plan, used in Remark 6.6.14. Gap 4 is from the plan of target G6.
+- The value $\lambda'_0 = a_J$ and the index $J$ are from an addendum to the plan, used in Remark 6.6.14. Gap 4 is from the plan of target G6. Section 6.9 continues this section, from project note 52 of the plan and its referee report 52a.
 - The other inputs are sections of this handbook: Volume 9, Definition 14.9.3 and Lemma 3.58.4; Sections 6.1, 6.3, 6.6 and 6.7 of this volume.
