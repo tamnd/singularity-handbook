@@ -4,6 +4,15 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Chapter 9 (The proof of Target T5): Section 9.136 (Frobenius alignment and algebraically maximal coordinates), on issue #724, from the q9826j research notes with the repairs of their referee report. The candidate base of Proposition 9.132.12 has a coordinate outside the three balls with an algebraically maximal first level, so it is of kind (O-a) for generic coefficients (Theorem 9.136.1). Frobenius alignment gives the same for the generic data of Theorem 9.61.13 at every $p$, outside one exceptional pattern (Theorem 9.136.3). For the data of Theorem 9.53.18, $L(\theta)$ and $h(K_0(z))$ are valued-isomorphic to $E$ over $K_0$, so they are algebraically maximal for E2 and E8 (Theorem 9.136.6, Corollary 9.136.7). In case (b) with generic coefficients only the separable half is open for $E$ (Corollary 9.136.11), and an aligned tail gives an explicit algebraically maximal first entry (Theorem 9.136.12). For the family of Sections 9.106 and 9.115, Conjecture 9.136.17 on its coordinates is a necessary condition for a member to lie in cell 4 (Proposition 9.136.18). Question 9.8.26 stays open, and no statement is in Lean.
+
+### Changed
+
+- Volume 9, Chapter 9: the introduction has a row and a paragraph for Section 9.136, and its paragraph on Section 9.132 points to Section 9.136 for the kind of the candidate base.
+- Volume 9, Section 9.132: the introduction, the Status line of Proposition 9.132.12, Remark 9.132.13, the paragraph after Proposition 9.132.14, open items 2, 3 and 5, items 2 and 4 of "What this section does not prove" and The next step point to Section 9.136 in place of a later analysis.
+
 ## [0.14.60] - 2026-12-07
 
 ### Added
