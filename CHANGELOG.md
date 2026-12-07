@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.14.54] - 2026-12-07
+
 ### Added
 
 - Volume 9, Chapter 12 (The patching statement): Section 12.49 (Product models are not cofinal, and punctual uniformization at every model), on issues #1434 and #736. It answers Problem 12.48.11, item 1: the product models of the valuation of Example 12.38.29 are not cofinal (Proposition 12.49.1). A radical test for punctual local rings (Lemma 12.49.2) shows that the toric charts in all four parameters are punctual for every affine model they contain. So $\mathrm{PLU}(C)$ holds at every affine model $C$ of this valuation (Theorem 12.49.4) and of the product valuations of Section 12.48 (Theorem 12.49.5), and $(\mathrm{Pt})$ and the pointwise step hold at every model and every regular closed center without local uniformization (Corollary 12.49.7). Example 12.49.6 computes one chart for $p = 2$, and Problem 12.49.9 lists what stays open.
