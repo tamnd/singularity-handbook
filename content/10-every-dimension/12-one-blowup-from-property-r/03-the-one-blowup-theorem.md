@@ -74,13 +74,13 @@ Node: SG0V100802 · Lean: none
 
 ### The proof of Theorem 8.5.1
 
-Recall Theorem 8.5.1: let $k$ be an F-finite field of characteristic $p$ and $n \ge 0$, and assume that every link frame $A$ over $k$ with $n(A) \le n$ has property (R) at every valuative point of $\mathcal L(A)$. Then $\mathrm{OB}_n(k)$ holds. In addition, for every pair $(X, B)$ over $k$ with $\dim X \le n$ and every coherent ideal $\mathcal J$ (there called $I$) with $V(\mathcal J) \subseteq B$, the strong resolution can be chosen so that $\mathcal J\mathcal O_W$ is invertible and generated at every point by a monomial in local equations of the components of the preimage of $B$.
+Recall Theorem 8.5.1: let $k$ be an F-finite field of characteristic $p$ and $n \ge 0$, assume Statement $\mathrm P_n(k)$ (Section 11.2), and assume that every link frame $A$ over $k$ with $n(A) \le n$ has property (R) at every valuative point of $\mathcal L(A)$. Then $\mathrm{OB}_n(k)$ holds. In addition, for every pair $(X, B)$ over $k$ with $\dim X \le n$ and every coherent ideal $\mathcal J$ (there called $I$) with $V(\mathcal J) \subseteq B$, the strong resolution can be chosen so that $\mathcal J\mathcal O_W$ is invertible and generated at every point by a monomial in local equations of the components of the preimage of $B$.
 
 *Proof of Theorem 8.5.1.* Let $(X, B)$ be a pair over $k$ with $\dim X \le n$, and let $\mathcal J$ be a coherent ideal with $V(\mathcal J) \subseteq B$; for the first assertion take $\mathcal J = \mathcal O_X$.
 
 Step 1 (the trivial frames are in range). Proposition 8.2.2 gives $\tilde X$, $\pi$ and $X_1$, and by its item 4 every connected component $X_{1,i}$ of $X_1$ has $\dim X_{1,i} \le \dim X$. Each trivial frame $A_i$ of $(X, B)$ has $n(A_i) = \dim X_{1,i}$ (Definition 12.1.1 and Exercise 12.6.1), so $n(A_i) \le n$.
 
-Step 2 (global property (R)). The hypothesis of Theorem 8.5.1 is the hypothesis of Theorem 11.2.4 for this $n$. So every link frame $A$ over $k$ with $n(A) \le n$ has global property (R), and in particular each $A_i$ has it.
+Step 2 (global property (R)). The hypotheses of Theorem 8.5.1, Statement $\mathrm P_n(k)$ and property (R) at every valuative point, are those of Theorem 11.2.4 for this $n$. So every link frame $A$ over $k$ with $n(A) \le n$ has global property (R), and in particular each $A_i$ has it.
 
 Step 3 (one blowup). Theorem 12.3.1 gives a coherent ideal $\mathfrak a$ with $V(\mathfrak a) = B$ which is a strong resolution of $(X, B)$ by one blowup, with $\mathcal J\mathcal O_W$ invertible and monomial along the preimage of $B$. With $\mathcal J = \mathcal O_X$ this is $\mathrm{OB}_n(k)$, and the general case is the second assertion. $\square$
 
@@ -127,4 +127,4 @@ Two remarks complete the example. First, $P_3$ alone does not suffice. The Newto
 
 ### What has been proved
 
-Theorem 8.5.1 is now proved from Theorem 11.2.4, with the monomial form of principalization, and Proposition 8.1.10 was proved in Section 12.2. Combined with Corollary 8.1.6, Theorem 8.5.1 gives resolution by one blowup in dimension at most $n$ over every F-finite field for which its hypothesis holds. Corollary 8.5.2 is the conditional form of this conclusion: it assumes Statements $\mathrm M_n(k)$, $\mathrm F_n(k)$ and $\mathrm C_n(k)$ together with a positive answer to Question 8.4.3, which turns the three Statements into property (R) at every valuative point. Neither those hypotheses nor the answer to Question 8.4.3 is proved here. The book claims one blowup only in this conditional form, and it never claims embedded resolution.
+Theorem 8.5.1 is now proved from Theorem 11.2.4, with the monomial form of principalization, and Proposition 8.1.10 was proved in Section 12.2. Combined with Corollary 8.1.6, Theorem 8.5.1 gives resolution by one blowup in dimension at most $n$ over every F-finite field for which its hypotheses hold. Corollary 8.5.2 is the conditional form of this conclusion: it assumes Statements $\mathrm M_n(k)$, $\mathrm F_n(k)$, $\mathrm C_n(k)$ and $\mathrm P_n(k)$ together with a positive answer to Question 8.4.3, which turns the three Statements into property (R) at every valuative point. Neither those hypotheses nor the answer to Question 8.4.3 is proved here. The book claims one blowup only in this conditional form, and it never claims embedded resolution.
