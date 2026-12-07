@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.14.58] - 2026-12-07
+
 ### Added
 
 - Volume 9, Chapter 11 (The proof of Target T7): Section 11.63 (Choosing the valuation and the second order tie), on Problem 11.62.10. The valuation in Target T7 is arbitrary, since the Lean statements quantify over each valuation that satisfies their hypotheses before the element, so a choice of one valuation does not by itself prove them (Proposition 11.63.1). Monomial twists $t \mapsto x^nt$ move the valuations of Theorem 11.51.5, part 1, and shift $\tau$ by $\mathbb{Z}\gamma_1 + \mathbb{Z}\gamma_2 + \mathbb{Z}\gamma_3$ (Lemma 11.63.2). So a valuation with $\tau \notin \mathbb{Q}\gamma_1$ and $\ell \ne \mathbb{Q}(0, 1)$ exists, the step for $b_5$ is unobstructed for it, and for a given valuation all twists except at most one class avoid the exceptional tie; this does not settle Problems 11.51.13, part 1, or 11.53.10, part 1 (Theorem 11.63.3). Another generator of $E'^p(b)$ does not change whether the log Jacobian ideal is principal (Lemma 11.63.4). On a natural ring the ideal of $U + \Phi^pV$ is $\delta_jV(\Phi^p - \rho, \Delta)$, principal exactly when one generator divides the other, and under condition (b) of Problem 11.62.10 both have values larger than $p^2\gamma_3$ (Proposition 11.63.5). Problem 11.63.9 states the second order tie that stays open, and `Singularity.PropertyMObstructedStep` stays open. The section of solutions becomes Section 11.64.
