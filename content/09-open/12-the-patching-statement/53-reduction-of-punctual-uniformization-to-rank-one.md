@@ -135,7 +135,7 @@ Step 4: the extra chart. Put $H_1 = h\prod_{z \in Z} h_z \in C'$. Then $v'(H_1) 
 
 3. Under (C) each nontrivial coarsening of $v$ is centered at $s$. Parts 1 and 2 give $\mathrm{PLU}(A, v) \Leftrightarrow \mathrm{PLU}(A, v'')$ for each nontrivial proper coarsening $v''$. If $r \ge 2$, then $v_1$ is one of them. The valuation $v_1$ has rank one and is centered at $s$, so it satisfies (C) (Lemma 12.38.15). Theorem 14.42.4, part 3, for $v$ and for $v_1$ makes the pointwise step at each of them equivalent to $\mathrm{PLU}(A, v)$ and to $\mathrm{PLU}(A, v_1)$. $\square$
 
-The proof uses (C) in two places: to read $\mathrm{PLU}(A, v')$ on $B_0$ in Step 1, and in Lemma 12.53.4. It does not use that $v_1$ or any other coarsening has rank one.
+The proof uses (C) in two places: to read $\mathrm{PLU}(A, v')$ on $B_0$ in Step 1, and in Lemma 12.53.4. It does not use that $v_1$ or any other coarsening has rank one. Both uses need only that $v'$ is centered at the center of the model. So part 2 holds without (C), at every affine model $C$ of $v$ with $\mathfrak{m}_{v'} \cap C = \mathfrak{c}$, and over every field (Theorem 12.57.4).
 
 **Remark 12.53.6 (why the classical reduction is not enough).** We compare the proof with Proposition 13.5.5.
 
