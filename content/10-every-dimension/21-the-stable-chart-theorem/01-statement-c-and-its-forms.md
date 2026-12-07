@@ -62,7 +62,7 @@ Over a perfect field the condition "near the identity on $k$" in the definition 
 
 **Definition 21.1.1 (the perfect form).** $\mathrm C^{\mathrm{perf}}_n$ is the assertion that $\mathrm C_n(k)$ holds for every perfect field $k$ of characteristic $p$, where in the hypotheses and in the conclusion a generic flow is required to fix $k$.
 
-Node: SG0V102101 · Lean: none
+Node: SG0V102101 · Lean: `Singularity.StableChartPerfectInDim`
 
 *Example.* For $k = \overline{\mathbb F}_p$, the assertion $\mathrm C^{\mathrm{perf}}_n$ contains $\mathrm C_n(\overline{\mathbb F}_p)$ with flows that fix $\overline{\mathbb F}_p$. Proposition 21.1.3 shows that this is $\mathrm C_n(\overline{\mathbb F}_p)$ itself.
 
@@ -72,7 +72,7 @@ The next definition gives a name to one instance of Statement C.
 
 **Definition 21.1.2 (data and solutions).** A *datum* of Statement C over $k$ in transcendence degree $n$ is a tuple $\mathcal D = (K_0, T, a, (g_t)_{t \le q}, (\alpha_l, \operatorname{cap}(\alpha_l))_{l \le m}, \gamma, A, \Psi)$ that satisfies (H1) to (H6). A *solution* of $\mathcal D$ is a tuple $(u, c, \ell, C, (g'_t)_{t \le q}, (\theta_b)_{b \le d})$ that satisfies (1) to (3). The clauses (1) to (3) make sense for every tuple of the same shape in which $a$ is a Gauss tuple of radius $1$ over $K$, the $g_t$ are generic flows over $(K, a)$ and the $\alpha_l$ are coordinate translations of $K$ with caps, and we speak of solutions of such tuples in the same way. The *corank* of $\mathcal D$ is $\operatorname{cork}(K_0)$.
 
-Node: SG0V102102 · Lean: none
+Node: SG0V102102 · Lean: `Singularity.Charts.Datum`
 
 So $\mathrm C_n(k)$ says that every datum over $k$ in transcendence degree $n$ has a solution. By (H4) and Lemma 20.2.9 (c), $T$ is a Gauss tuple over $K_0$, so the corank of $\mathcal D$ is also $\operatorname{cork}(K)$ (Lemma 20.2.9 (a), applied once for each $T_i$).
 
@@ -82,7 +82,7 @@ So $\mathrm C_n(k)$ says that every datum over $k$ in transcendence degree $n$ h
 
 **Proposition 21.1.3 (Statement C gives its perfect form).** $\mathrm C_n$ implies $\mathrm C^{\mathrm{perf}}_n$. More precisely, for a perfect field $k$ the assertion $\mathrm C_n(k)$ and the instance of $\mathrm C^{\mathrm{perf}}_n$ for $k$ are the same assertion.
 
-Node: SG0V102103 · Lean: none
+Node: SG0V102103 · Lean: `Singularity.StableChartFFiniteInDim.perfect`
 
 *Proof.* Let $k$ be perfect. Then $k$ is F-finite, since $k = k^p$ (Definition 3.4.1), so $\mathrm C_n(k)$ is defined. The two assertions differ only in the meaning of "generic flow": in $\mathrm C_n(k)$ it is an isometric automorphism near the identity on $k$, in the perfect form one that fixes $k$; the other conditions (fixing $a$, preserving $L(a)^h$) are the same. The $k$-embeddings in (H1) and the coordinate translations in (H5) fix $k$ in both. An automorphism that fixes $k$ is near the identity on $k$. Conversely, let $g$ be an isometric automorphism with $|g(c) - c| \le \vartheta$ for all $c \in k$, where $\vartheta < 1$. Let $c \in k$ and $e \ge 0$. Since $k$ is perfect, $c = d^{p^e}$ for some $d \in k$, and $g(c) - c = (g(d) - d)^{p^e}$ because the $p^e$-th power map is additive. So $|g(c) - c| = |g(d) - d|^{p^e} \le \vartheta^{p^e}$. Letting $e \to \infty$ gives $g(c) = c$. Hence the two classes of generic flows coincide, in the hypotheses and in the conclusion, and the two assertions coincide. $\square$
 
