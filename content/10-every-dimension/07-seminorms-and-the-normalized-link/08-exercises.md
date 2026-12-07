@@ -52,7 +52,7 @@ The label after the number says what kind of exercise it is: *check* exercises v
 
 **Exercise 7.8.11 (computation).** In E6, find the limit of $w_a$ as $a \to 1$ and its centre. Deduce that $\operatorname{red}_X$ is not continuous on the link.
 
-*Hint.* For $f = \sum c_{ij}x^iy^j$, $\lvert f\rvert_{w_a} = \max e^{-(ai + (1 - a)j)}$ tends to $e^{-\operatorname{ord}_xf} = \lvert f\rvert_{w_1}$. The centre of $w_a$ is the origin for $a < 1$, and that of $w_1$ is the generic point of $D_1 = \{x = 0\}$.
+*Hint.* For $f = \sum c_{ij}x^iy^j$, $\lvert f\rvert_{w_a} = \max e^{-(ai + (1 - a)j)}$ tends to $e^{-\operatorname{ord}_xf} = \lvert f\rvert_{w_1}$. The centre of $w_a$ is the origin for $0 < a < 1$, and that of $w_1$ is the generic point of $D_1 = \{x = 0\}$.
 
 **Exercise 7.8.12 (extension).** In E6, let $c \in k^\times$. Show that the point $u_\infty$ of Example 7.4.6 is the only point of the link with kernel $(y - c)$, and that $f \mapsto e^{-\operatorname{ord}_tf(t, t)/2}$ is the only point of the link with kernel $(y - x)$. Show that the latter is the limit, as $s \to \infty$, of the monomial points in $(x, y - x)$ with weights $(1/2, s)$, $s \ge 1/2$, which lie in the link and have kernel zero.
 
