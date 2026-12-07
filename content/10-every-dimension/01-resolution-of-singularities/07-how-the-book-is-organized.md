@@ -25,10 +25,10 @@ The book has seven parts, and their order is the order of the proof of Theorem 1
 | Chapter 3 $\to$ Chapter 4 $\to$ Chapter 5 | inside Part II; Chapter 4 needs Sections 3.1, 3.2 and 3.6 |
 | Chapters 3 and 4 $\to$ Chapter 6 | only Sections 3.4 and 3.5, and Sections 4.1 and 4.2 |
 | Chapters 4 and 6 $\to$ Chapter 7 | Sections 4.1 and 4.2, and Sections 6.1 to 6.4 |
-| Chapter 17 $\to$ Chapter 20 | Proposition 20.4.5 uses Statement M |
+| Chapter 17 $\to$ Chapter 20 | Proposition 20.4.5 uses Corollary 17.4.2 |
 | Chapter 19 $\dashrightarrow$ Chapter 17 | dashed: Statement F implies Statement T (outline) |
 
-The dashed arrow is different in kind from the others. As text, Part IV does not use Part V: Chapter 17 states Statement T as an input (Statement 17.2.9) and proves Statement M over perfect fields from Statements O, X and T (Theorem 17.5.1). As mathematics, the two parts are not independent. Chapter 19 explains how the method would obtain Statement T from Statement F; this is an outline, not a proof (Question 25.2.2). So in the present state of knowledge Statement M comes from Statement T, and Statement T is expected from Statement F. The arrow from Chapter 17 to Chapter 20 records the one place where Part V uses Part IV as text: Proposition 20.4.5 derives from Statement M the monomialization at all embeddings that Statement C assumes, so the known cases of Statement C in Chapter 21 carry the hypotheses of Theorem 17.5.1.
+The dashed arrow is different in kind from the others. As text, Part IV does not use Part V: Chapter 17 states Statement T as an input (Statement 17.2.9) and proves Statement M over perfect fields from Statements O, X and T (Theorem 17.5.1). As mathematics, the two parts are not independent. Chapter 19 explains how the method would obtain Statement T from Statement F; this is an outline, not a proof (Question 25.2.2). So in the present state of knowledge Statement M comes from Statement T, and Statement T is expected from Statement F. The arrow from Chapter 17 to Chapter 20 records the one place where Part V uses Part IV as text: Proposition 20.4.5 derives from Corollary 17.4.2, that is from Statements O, X and T, the monomialization at all embeddings that Statement C assumes, so the known cases of Statement C in Chapter 21 carry the hypotheses of Theorem 17.5.1.
 
 Part III depends only on Part II. Chapter 10 contains no algebraic geometry: it proves an abstract patching theorem on a compact space and can be read alone, after Chapter 9 has shown what it is for.
 
