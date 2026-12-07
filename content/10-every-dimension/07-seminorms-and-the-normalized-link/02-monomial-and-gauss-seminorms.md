@@ -84,6 +84,8 @@ It remains to compute $F_0$. Let $\Lambda = \{\gamma \in \mathbb Z^P : \langle\a
 
 Node: SG0V100709 · Lean: none
 
+Lean: only the weaker form `Singularity.gaussSeminorm_mul`, for polynomials.
+
 *Proof.* Polynomials have finitely many terms, so $A[T] \subseteq A\langle T\rangle_r$, and we work in $A\langle T\rangle_r$. Let $f = \sum a_\beta T^\beta$ and $g = \sum b_\gamma T^\gamma$ be in $A\langle T\rangle_r$, with Gauss seminorms $\lvert f\rvert_r$ and $\lvert g\rvert_r$. The set $A\langle T\rangle_r$ is closed under sums, since $\lvert a_\beta + b_\beta\rvert r^\beta \le \max(\lvert a_\beta\rvert r^\beta, \lvert b_\beta\rvert r^\beta)$; this also gives $\lvert f + g\rvert_r \le \max(\lvert f\rvert_r, \lvert g\rvert_r)$. The coefficient of $T^\delta$ in $fg$ is the finite sum $c_\delta = \sum_{\beta + \gamma = \delta}a_\beta b_\gamma$, and
 $$\lvert c_\delta\rvert r^\delta \le \max_{\beta + \gamma = \delta}\lvert a_\beta\rvert r^\beta\,\lvert b_\gamma\rvert r^\gamma. \tag{$*$}$$
 So $\lvert fg\rvert_r \le \lvert f\rvert_r\lvert g\rvert_r$. If $\lvert c_\delta\rvert r^\delta \ge \varepsilon > 0$, then some $\beta + \gamma = \delta$ has $\lvert a_\beta\rvert r^\beta \ge \varepsilon/\lvert g\rvert_r$ and $\lvert b_\gamma\rvert r^\gamma \ge \varepsilon/\lvert f\rvert_r$, and there are finitely many such $\beta$ and $\gamma$; so $fg \in A\langle T\rangle_r$. Constants have Gauss seminorm equal to their value, so $\lvert 1\rvert_r = 1$, $\lvert c\rvert_r = 1$ for $c \in k^\times$, and the restriction to $A$ is $\lvert\cdot\rvert$.

@@ -61,6 +61,8 @@ $$\mathrm{Mt}(r, s) \cap \mathrm{Mt}(s, t) \subseteq \mathrm{Mt}(r, t), \qquad \
 
 Node: SG0V101003 · Lean: `Singularity.Patching.PatchingSystem.mt_trans`
 
+Lean: the other parts are `Singularity.Patching.PatchingSystem.mt_self`, `Singularity.Patching.PatchingSystem.mt_comm`, `Singularity.Patching.PatchingSystem.mt_subset_val_left`, `Singularity.Patching.PatchingSystem.mt_subset_val_right`, `Singularity.Patching.PatchingSystem.vis_of_mt`, `Singularity.Patching.PatchingSystem.interior_mt_self`, `Singularity.Patching.PatchingSystem.mem_interior_mt_symm`, `Singularity.Patching.PatchingSystem.interior_mt_subset_val_left`, `Singularity.Patching.PatchingSystem.interior_mt_subset_val_right`, `Singularity.Patching.PatchingSystem.interior_mt_trans`, `Singularity.Patching.PatchingSystem.interior_vis_of_mt`, `Singularity.Patching.PatchingSystem.preimage_mt_subset`, `Singularity.Patching.PatchingSystem.mem_mt_of_logFn_eq` and `Singularity.Patching.PatchingSystem.mem_mt_res_res`.
+
 Item 5 is how the proof copes with the absence of functoriality: restricting in two steps and restricting at once give models that need not be equal, but they match wherever the original model was valid.
 
 *Proof.* (1) By (V1), $\mathrm{Vis}_s(\lambda_s) \subseteq \mathrm{Val}(s) \subseteq \mathrm{Vis}_s(\lambda_s)$, so $\mathrm{Mt}(s, s) = \mathrm{Vis}_s(\lambda_s) = \mathrm{Val}(s)$. The definition of $\mathrm{Mt}$ is symmetric in $s$ and $t$, and $\mathrm{Vis}_s(\lambda_t) \subseteq \mathrm{Val}(s)$, $\mathrm{Vis}_t(\lambda_s) \subseteq \mathrm{Val}(t)$ by (V1).

@@ -14,6 +14,8 @@ With the local hypothesis fixed, we can state the theorem that Part III proves. 
 
 Node: SG0V10080N · Lean: `Singularity.ReductionFFiniteInDim`, `Singularity.oneBlowup_of_propertyRAt`
 
+Lean: the form with the inputs of Theorem 12.3.1 as hypotheses is `Singularity.oneBlowup_of_propertyRAt_of_inputs`.
+
 *Proof.* Let $(X, B)$ be a pair over $k$ with $\dim X \le n$, and let $I \subseteq \mathcal O_X$ be a coherent ideal with $V(I) \subseteq B$. For the first assertion take $I = \mathcal O_X$.
 
 Step 1 (the trivial frames are in range). Proposition 8.2.2 gives the normalization $\tilde X$, the ideal $\pi = \mathcal I_B\mathcal O_{\tilde X}$ and the normalized blowup $X_1$, and by its item 4 every connected component $X_{1,i}$ of $X_1$ has $\dim X_{1,i} \le \dim X \le n$. The trivial frame $A_i$ of $(X, B)$ on $X_{1,i}$ (Definition 12.1.1) has $n(A_i) = \dim X_{1,i}$ (Exercise 12.6.1), so $n(A_i) \le n$.
@@ -29,6 +31,8 @@ The hypotheses of Theorem 8.5.1 make no reference to Statements M, F and C. Prop
 **Corollary 8.5.2.** Let $k$ be an F-finite field and $n \ge 0$. Assume Statements $\mathrm M_n(k)$, $\mathrm F_n(k)$, $\mathrm C_n(k)$ and $\mathrm P_n(k)$, and assume that parts (a), (b) and (c) of Question 8.4.3 have positive answers for $k$ and $n$. Then $\mathrm{OB}_n(k)$ holds, and every reduced separated scheme $X$ of finite type over $k$ with $\dim X \le n$ has a resolution by one blowup $\operatorname{Bl}_J X \to X$ with $V(J) = \operatorname{Sing} X$, in which the preimage of $\operatorname{Sing} X$ is an snc divisor.
 
 Node: SG0V10080P · Lean: none
+
+Lean: only the weaker form `Singularity.oneBlowup_of_statements`, which also assumes `Singularity.RegularLocalRingsFactorial` and `Singularity.OneBlowup.OneBlowupInputsFFiniteInDim`. With these, `Singularity.exists_isStrongResolution_of_statements` gives $V(J) \subseteq \operatorname{Sing} X$ in place of equality, and `Singularity.linkPatchingInDim_of_statements` gives Statement P for links.
 
 *Proof.* By Definition 8.4.1, property (R) at a point is the conjunction of clauses (R1), (R2) and (R3). So the positive answers to parts (a), (b) and (c) of Question 8.4.3, applied with the three Statements, say that every link frame $A$ over $k$ with $n(A) \le n$ has property (R) at every valuative point. Theorem 8.5.1, with Statement $\mathrm P_n(k)$, gives $\mathrm{OB}_n(k)$, and Corollary 8.1.6 gives the resolution. $\square$
 

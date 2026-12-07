@@ -64,6 +64,8 @@ A *positive answer* to Question 8.4.3 for $k$ and $n$ is a positive answer to (a
 
 Node: SG0V10080J · Lean: `Singularity.PropertyRAtOfLinkInputsFFiniteInDim`
 
+Lean: (R2) for $i = 0$ is `Singularity.LinkFrame.chartsOverBoxesAtDepth_zero`, and (R3) in codimension 0 is `Singularity.LinkFrame.newFlowAt_of_codim_nonpos` and `Singularity.LinkFrame.newFlowAt_of_m_eq_zero`.
+
 The book does not answer the question. The intended argument has five steps. Steps 1 and 2 are proved. Step 3 is about part (c), Step 4 about part (a) and Step 5 about part (b), and for each of them we say what is proved and which part of the question remains open.
 
 1. *Torus reduction.* The norms of stable ideals at a valuative point $w$ depend only on a point $w^T$ of the same level fibre, which is Gauss in the torus coordinates over its restriction to $K^T$, a field of transcendence degree $n(A) \le n$. This is Lemma 8.4.4 below, with a complete proof.
@@ -161,6 +163,8 @@ The second result produces the input of Lemma 8.4.7 from local monomialization (
 2. If $\kappa_w$ is algebraic over $k$, then $A$ satisfies clause (R1) at $w$.
 
 Node: SG0V10080R · Lean: none
+
+Lean: only the weaker forms `Singularity.LinkFrame.exists_controlsAt_of_hasChartsAt`, which takes the charts of part (1) as a hypothesis, and `Singularity.LinkFrame.chartNearFibreAt_of_hasClosedChartsAt`, which assumes Proposition 7.3.8(1) and Lemma 8.4.5.
 
 *Proof.* Part 1. Let $x$ be the centre of $w$ on $X$ and $U = \operatorname{Spec} B$ an affine open neighbourhood of $x$ with $\pi B = hB$. Then $B$ is an affine model in $\mathcal O_w$ (Definition 8.3.1). The ideal $J$ contains a power of $\pi$, so it is nonzero; let $\varphi_1, \dots, \varphi_m \in B$ be nonzero generators of $J$ on $U$. Local monomialization, applied to $B$ and $\Psi = \{h, \varphi_1, \dots, \varphi_m\}$, gives a monomial chart $C = (R; z_1, \dots, z_r; y_1, \dots, y_c; w_1, \dots, w_s)$ of $K$ with monomial denominators over $B$ in which $h$ and every $\varphi_j$ are adapted monomials.
 

@@ -42,7 +42,9 @@ The equivalence in the definition holds because a $k^p$-independent family $(e_i
 
 (c) If $B$ is a $p$-basis, then for every $e \ge 1$ the monomials $b^\alpha$ with $0 \le \alpha_b < p^e$ form a basis of $K$ over $K^{p^e}$, and $K = K^{p^e}(B)$. If $B$ is finite, $[K : K^p] = p^{\lvert B\rvert}$.
 
-Node: SG0V100307 · Lean: `Singularity.Algebra.IsPIndependent.exists_isPBasis_superset`
+Node: SG0V100307 · Lean: none
+
+Lean: only the weaker form `Singularity.Algebra.IsPIndependent.exists_isPBasis_superset`, for finite $p$-bases.
 
 *Idea of the proof.* The operator $S \mapsto K^p(S)$ behaves like linear span: adjoining one element raises the degree by $1$ or $p$, and this gives an exchange property. The $p$-independent sets are the sets with no redundant element, and the statements are those of the basis theorem for such an operator.
 
@@ -92,7 +94,9 @@ The inequality in (e) can be strict: $\mathbb F_p(t)^{\mathrm{perf}}$ is algebra
 
 **Proposition 3.2.5 (perfect ground fields).** Let $k$ be a perfect field. Then $k$ is F-finite with empty $p$-basis. If $L/k$ is finitely generated, a subset of $L$ is a $p$-basis of $L$ if and only if it is a separating transcendence basis of $L/k$. In particular $L/k$ has a separating transcendence basis, and $\operatorname{pdeg}L = \operatorname{trdeg}_kL$.
 
-Node: SG0V100309 · Lean: `Singularity.Algebra.exists_isPBasis_of_perfectField`
+Node: SG0V100309 · Lean: none
+
+Lean: only the weaker form `Singularity.Algebra.exists_isPBasis_of_perfectField`, the existence part for a finitely generated extension.
 
 *Proof.* Since $k = k^p$, the empty set is a $p$-basis. Let $d = \operatorname{trdeg}_kL$; by Theorem 3.2.4(c), $\operatorname{pdeg}L = d$ and $[L : L^p] = p^d$.
 

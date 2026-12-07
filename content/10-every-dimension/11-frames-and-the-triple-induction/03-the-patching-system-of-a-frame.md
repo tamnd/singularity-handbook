@@ -90,7 +90,9 @@ Axiom (V5) asks that $p_{ST}^{-1}\mathrm{Vis}_s(\lambda) \subseteq \mathrm{Vis}_
 
 **Proposition 11.3.3 (P3 for frames).** Let $A$ be a link frame and $D = \max(1, n(A) + j(A))$. For every $w \in L_\emptyset = \mathcal L(A)$, the $\mathbb Q$-vector space $\{\psi(w) : \psi \in \mathrm{PL}_\emptyset\}$ has dimension at most $D$. So $\mathcal G(A)$ satisfies P3 with this $D$.
 
-Node: SG0V10110K · Lean: `Singularity.LinkFrame.FrameSystem.rationalRank`
+Node: SG0V10110K · Lean: none
+
+Lean: only the weaker form `Singularity.LinkFrame.FrameSystem.rationalRank`, with the bound $\operatorname{trdeg}_k K$ in place of $\max(1, n(A) + j(A))$.
 
 *Proof.* Let $w \in \mathcal L(A)$ with centre $x$ and support point $\xi$, and let $\mathfrak p \subseteq \mathcal O_{X,x}$ be the kernel of $|\cdot|_w$. The seminorm induces an absolute value on $\kappa(\xi) = \operatorname{Frac}(\mathcal O_{X,x}/\mathfrak p)$, trivial on $k$ (Section 11.1), and $v = -\log|\cdot|_w$ is a valuation of $\kappa(\xi)$ with values in $\mathbb R$, trivial on $k$. Let $\Gamma \subseteq \mathbb R$ be its value group. Let $J$ be a stable ideal with generators $f_1, \dots, f_r$ at $x$. Then $|J|_w = \max_i|f_i|_w = |f_i|_w$ for some $i$ (Proposition 7.1.6), and $|J|_w > 0$ because $J$ contains a power of $\pi$ and $|\pi|_w = e^{-1}$. So $f_i \notin \mathfrak p$, its image in $\kappa(\xi)$ is nonzero, and $\log|J|_w = -v(f_i) \in \Gamma$. Every $\psi = \alpha - \beta \in \mathrm{PL}_\emptyset$ is a difference of rational multiples of such logarithms, so $\psi(w)$ lies in the $\mathbb Q$-span $\mathbb Q\Gamma \subseteq \mathbb R$, whose dimension is the rational rank $\operatorname{rr}(v)$. The field $\kappa(\xi)$ is finitely generated over $k$, because $X$ is of finite type, so Abhyankar's inequality (Theorem 4.3.2) gives
 $$
