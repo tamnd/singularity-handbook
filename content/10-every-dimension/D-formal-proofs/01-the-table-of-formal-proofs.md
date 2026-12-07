@@ -39,9 +39,9 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 2.2.5 | SG0V100206 | none | missing |
 | Proposition 2.5.2 | SG0V100207 | none | missing |
 | Proposition 3.1.4 | SG0V100304 | none | missing |
-| Theorem 3.2.3 | SG0V100307 | `Singularity.Algebra.IsPIndependent.exists_isPBasis_superset` | proved |
+| Theorem 3.2.3 | SG0V100307 | none | missing |
 | Theorem 3.2.4 | SG0V100308 | none | missing |
-| Proposition 3.2.5 | SG0V100309 | `Singularity.Algebra.exists_isPBasis_of_perfectField` | proved |
+| Proposition 3.2.5 | SG0V100309 | none | missing |
 | Lemma 3.2.6 | SG0V10030A | none | missing |
 | Theorem 3.2.7 | SG0V10030B | none | missing |
 | Corollary 3.2.10 | SG0V10030C | none | missing |
@@ -127,7 +127,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 7.1.3 | SG0V100702 | none | missing |
 | Proposition 7.1.4 | SG0V100703 | none | missing |
 | Proposition 7.1.5 | SG0V100704 | none | missing |
-| Proposition 7.1.6 | SG0V100705 | `Singularity.BethPoint.idealNorm` | stated |
+| Proposition 7.1.6 | SG0V100705 | none | missing |
 | Theorem 7.2.3 | SG0V100708 | none | missing |
 | Theorem 7.2.4 | SG0V100709 | none | missing |
 | Proposition 7.2.5 | SG0V10070A | none | missing |
@@ -149,8 +149,8 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 7.6.5 | SG0V100712 | none | missing |
 | Proposition 7.6.6 | SG0V100713 | none | missing |
 | Lemma 8.1.2 | SG0V100801 | none | missing |
-| Proposition 8.1.4 | SG0V100805 | `Singularity.IsStrongResolution.isResolution` | proved |
-| Corollary 8.1.6 | SG0V100806 | `Singularity.StrongResolutionInDim.resolutionInDim` | proved |
+| Proposition 8.1.4 | SG0V100805 | none | missing |
+| Corollary 8.1.6 | SG0V100806 | none | missing |
 | Corollary 8.1.7 | SG0V100807 | none | missing |
 | Proposition 8.1.10 | SG0V100808 | none | missing |
 | Proposition 8.2.2 | SG0V10080A | none | missing |
@@ -182,26 +182,26 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Lemma 10.1.3 | SG0V101003 | `Singularity.Patching.PatchingSystem.mt_trans` | proved |
 | Lemma 10.1.5 | SG0V101005 | none | missing |
 | Theorem 10.2.1 | SG0V10100A | `Singularity.Patching.AbstractPatchingTheorem`, `Singularity.Patching.abstractPatchingTheorem` | proved |
-| Corollary 10.2.2 | SG0V10100B | none | missing |
-| Proposition 10.2.4 | SG0V10100C | none | missing |
+| Corollary 10.2.2 | SG0V10100B | `Singularity.Patching.exists_visible_univ` | proved |
+| Proposition 10.2.4 | SG0V10100C | `Singularity.Patching.rankOne_patching` | proved |
 | Lemma 10.3.1 | SG0V10100D | `Singularity.Patching.PatchingSystem.exists_bump` | proved |
 | Lemma 10.3.2 | SG0V10100E | `Singularity.Patching.PatchingSystem.exists_cutoff` | proved |
 | Lemma 10.3.4 | SG0V10100F | `Singularity.Patching.PatchingSystem.exists_collar` | proved |
 | Lemma 10.3.5 | SG0V10100G | `Singularity.Patching.PatchingSystem.glue_interior` | proved |
 | Lemma 10.3.6 | SG0V10100H | `Singularity.Patching.PatchingSystem.slice` | proved |
-| Proposition 10.4.2 | SG0V10100K | `Singularity.Patching.HypersurfaceJoinOfSphereFilling`, `Singularity.Patching.hypersurfaceJoinOfSphereFilling` | proved |
-| Proposition 10.4.3 | SG0V10100M | `Singularity.Patching.SphereFillingOfPointFilling`, `Singularity.Patching.sphereFillingOfPointFilling` | proved |
-| Proposition 10.4.4 | SG0V10100N | `Singularity.Patching.PointFillingHolds`, `Singularity.Patching.pointFillingHolds` | proved |
+| Proposition 10.4.2 | SG0V10100K | none | missing |
+| Proposition 10.4.3 | SG0V10100M | none | missing |
+| Proposition 10.4.4 | SG0V10100N | none | missing |
 | Proposition 10.4.5 | SG0V10100P | `Singularity.Patching.PatchingSystem.globalModels_of_hypersurfaceJoin` | proved |
 | Lemma 11.1.2 | SG0V101102 | none | missing |
 | Proposition 11.1.5 | SG0V101104 | none | missing |
 | Lemma 11.1.11 | SG0V10110A | none | missing |
-| Corollary 11.1.12 | SG0V10110B | `Singularity.LinkFrame.HasGlobalR.exists_controls_univ` | proved |
+| Corollary 11.1.12 | SG0V10110B | none | missing |
 | Lemma 11.2.1 | SG0V10110C | `Singularity.lex_induction` | proved |
 | Proposition 11.2.3 | SG0V10110E | none | missing |
 | Theorem 11.2.4 | SG0V10110F | `Singularity.GlobalROfPropertyRAtFFiniteInDim`, `Singularity.hasGlobalR_of_hasPropertyRAt` | proved from named hypotheses |
 | Proposition 11.3.2 | SG0V10110J | none | missing |
-| Proposition 11.3.3 | SG0V10110K | `Singularity.LinkFrame.FrameSystem.rationalRank` | proved |
+| Proposition 11.3.3 | SG0V10110K | none | missing |
 | Proposition 11.3.6 | SG0V10110P | `Singularity.LinkFrame.FrameSystem.hasGlobalR` | proved |
 | Proposition 11.4.1 | SG0V10110Q | `Singularity.LinkFrame.FrameSystem.localBoxAt_of_hasPropertyRAt` | proved |
 | Proposition 12.1.2 | SG0V101202 | none | missing |
@@ -212,8 +212,8 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Lemma 12.2.4 | SG0V101207 | none | missing |
 | Lemma 12.2.5 | SG0V101208 | `Singularity.IsBlowup.of_mul` | proved |
 | Proposition 12.2.6 | SG0V101209 | `Singularity.OneBlowup.strongResolution_of_resolution_X1` | proved from named hypotheses |
-| Theorem 12.3.1 | SG0V10120A | `Singularity.StrongResolutionOfGlobalRFFiniteInDim` | stated |
-| Lemma 12.3.2 | SG0V10120B | none | missing |
+| Theorem 12.3.1 | SG0V10120A | none | missing |
+| Lemma 12.3.2 | SG0V10120B | `Singularity.OneBlowup.principal_of_controls_everywhere` | proved from named hypotheses |
 | Lemma 12.3.3 | SG0V100802 | none | missing |
 | Lemma 13.1.8 | SG0V101307 | none | missing |
 | Proposition 13.1.9 | SG0V101308 | none | missing |
@@ -359,7 +359,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 24.1.2 | SG00000018 | `Singularity.Examples.narasimhan` | proved |
 | Theorem 24.2.2 | SG00000015 | `Singularity.moh_bound` | proved |
 | Theorem 24.3.1 | SG0000001T | `Singularity.toric_resolution` | missing |
-| Proposition 24.4.2 | SG0V102403 | `Singularity.General.G11Arcs.arc_lift_iff` | missing |
+| Proposition 24.4.2 | SG0V102403 | `Singularity.General.G11Arcs.arc_lift_iff` | proved |
 | Theorem 24.5.2 | SG0000001K | `Singularity.deJongAlteration` | stated |
 | Theorem 24.5.3 | SG0000001M | `Singularity.exists_regular_alteration_coprime` | missing |
 | Theorem 24.5.4 | SG0000001N | `Singularity.exists_regular_p_alteration` | missing |
@@ -377,16 +377,16 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 |---|---|---|---|---|---|
 | 1 | 18 | 4 | 0 | 3 | 11 |
 | 2 | 4 | 0 | 0 | 0 | 4 |
-| 3 | 22 | 4 | 0 | 0 | 18 |
+| 3 | 22 | 2 | 0 | 0 | 20 |
 | 4 | 22 | 1 | 0 | 0 | 21 |
 | 5 | 15 | 0 | 0 | 0 | 15 |
 | 6 | 27 | 0 | 0 | 0 | 27 |
-| 7 | 24 | 0 | 0 | 1 | 23 |
-| 8 | 13 | 2 | 1 | 0 | 10 |
+| 7 | 24 | 0 | 0 | 0 | 24 |
+| 8 | 13 | 0 | 1 | 0 | 12 |
 | 9 | 18 | 0 | 0 | 0 | 18 |
-| 10 | 14 | 11 | 0 | 0 | 3 |
-| 11 | 11 | 5 | 1 | 0 | 5 |
-| 12 | 11 | 1 | 1 | 1 | 8 |
+| 10 | 14 | 10 | 0 | 0 | 4 |
+| 11 | 11 | 3 | 1 | 0 | 7 |
+| 12 | 11 | 1 | 2 | 0 | 8 |
 | 13 | 23 | 0 | 0 | 0 | 23 |
 | 14 | 12 | 0 | 0 | 0 | 12 |
 | 15 | 16 | 0 | 0 | 0 | 16 |
@@ -398,6 +398,6 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 21 | 5 | 1 | 0 | 0 | 4 |
 | 22 | 9 | 0 | 0 | 0 | 9 |
 | 23 | 15 | 0 | 0 | 0 | 15 |
-| 24 | 11 | 2 | 0 | 4 | 5 |
+| 24 | 11 | 3 | 0 | 4 | 4 |
 | 25 | 3 | 0 | 0 | 0 | 3 |
-| all | 354 | 32 | 3 | 9 | 310 |
+| all | 354 | 26 | 4 | 7 | 317 |

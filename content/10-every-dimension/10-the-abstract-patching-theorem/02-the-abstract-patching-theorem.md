@@ -22,7 +22,7 @@ The proof occupies Section 10.4, which ends with the assembly of the induction. 
 
 **Corollary 10.2.2 (absolute form).** Let $\mathcal G$ be a patching system that satisfies P1 to P8. For every $\lambda \in \Phi_\emptyset$ some model $s \in M_\emptyset$ has $\mathrm{Vis}_s(\lambda) = L_\emptyset$.
 
-Node: SG0V10100B · Lean: none
+Node: SG0V10100B · Lean: `Singularity.Patching.exists_visible_univ`
 
 *Proof.* Take $\alpha = \beta = 0$, reals $x' < x < 0$, and any $s_0 \in M_\emptyset$, which exists because $M_\emptyset$ is nonempty. The set $\{\alpha - \beta \le x\} = \{0 \le x\}$ is empty, so the hypothesis of Theorem 10.2.1 holds, and the theorem gives $s$. $\square$
 
@@ -40,7 +40,9 @@ When P3 holds with $D = 1$, every PL function takes rational values, and the lev
 
 **Proposition 10.2.4 (the case $D = 1$).** Let $\mathcal G$ be a patching system that satisfies P1, P3 with $D = 1$, P7 on $L_\emptyset$ with $n = 0$, and P8. Then the conclusion of Theorem 10.2.1 holds.
 
-Node: SG0V10100C · Lean: none
+Node: SG0V10100C · Lean: `Singularity.Patching.rankOne_patching`
+
+Lean: the absolute form is `Singularity.Patching.exists_visible_univ_of_rankOne`.
 
 *Idea of the proof.* Choose models that work near each level fibre (P8), cut out by bump functions, and take finitely many of them by compactness. Make them see the bump functions (P7). Join them one at a time across irrational levels of the bumps, where nothing has to be glued because those levels are empty. Finally join the global model to $s_0$ across an irrational level of $\alpha - \beta$.
 

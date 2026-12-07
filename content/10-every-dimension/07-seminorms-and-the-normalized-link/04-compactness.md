@@ -18,6 +18,8 @@ Throughout, $X$ is a separated scheme of finite type over $k$ and $\pi$ is a coh
 
 Node: SG0V10070M · Lean: none
 
+Lean: only the weaker form `Singularity.LinkPoint.compactSpace`, compactness of the link.
+
 The affine case is Proposition 2.2.5. We first prove it again in the form in which the general case uses it.
 
 **Lemma 7.4.2 (the affine case).** Let $A$ be a $k$-algebra and $\pi_1, \dots, \pi_r \in A$ with $r \ge 1$. Give $[0, 1]^A$ the product topology, and write a point of it as a family $t = (t_f)_{f \in A}$.
@@ -26,6 +28,8 @@ The affine case is Proposition 2.2.5. We first prove it again in the form in whi
 2. If $A$ is of finite type over $k$ and $X = \operatorname{Spec}A$, the map $\Phi \colon X^\beth \to [0, 1]^A$, $\Phi(w) = (\lvert f\rvert_w)_{f \in A}$, is a homeomorphism onto $\Sigma$, and it maps $\mathcal L(X, (\pi_1, \dots, \pi_r))$ onto $\Sigma_\pi$.
 
 Node: SG0V10070N · Lean: none
+
+Lean: part (1) is `Singularity.isCompact_range_coe_boundedSeminorm`.
 
 *Proof.* (1) The cube $[0, 1]^A$ is compact by Tychonoff's theorem and Hausdorff as a product of Hausdorff spaces. For each $f \in A$ the coordinate $t \mapsto t_f$ is continuous on $[0, 1]^A$. A family $t$ lies in $\Sigma$ if and only if it satisfies the conditions
 $$t_0 = 0, \qquad t_1 = 1, \qquad t_c = 1 \ (c \in k^\times), \qquad t_{fg} = t_ft_g, \qquad t_{f+g} \le \max(t_f, t_g) \ (f, g \in A),$$
