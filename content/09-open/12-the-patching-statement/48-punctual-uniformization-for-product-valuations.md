@@ -228,10 +228,10 @@ Lean: none.
 2. *The quadratic sequence of $A$.* Does the quadratic sequence of $A$ along the valuation of Example 12.38.29 reach $\mathcal{O}_v$?
 3. *Iteration.* The ring $R'$ of Theorem 12.48.6 has a regular system of parameters that mixes the parameters of $E$ with the product coordinates. Is $R'$ the local ring of a product model $D[y']$ at its center, for some affine model $D$ of $v_E$ and some product coordinates $y'$? A positive answer would let us apply Theorem 12.48.6 again above $R'$.
 4. *Factors of transcendence degree $3$.* Prove (★) for a valuation of rank one of a function field of transcendence degree $3$ with value group $\Gamma_p$ and residue field $k$, or find one for which it fails.
-5. *Rational rank $1$.* Decide $\mathrm{PLU}(A, v)$ for one valuation $v$ of rank one and rational rank $1$ at a closed point of $\mathbb{A}^4_k$, with residue field $k$ and a value group that is not finitely generated. Such a valuation has no product coordinates, because each product coordinate adds $1$ to the rational rank. One candidate embeds $k(u_1, \dots, u_4)$ in $k((\Gamma_p))$, with $u_1 = 1/\theta$, $u_2 = z$, and two further series $u_3, u_4$ of positive value such that $u_1, \dots, u_4$ are algebraically independent.
+5. *Rational rank $1$.* Decide $\mathrm{PLU}(A, v)$ for one valuation $v$ of rank one and rational rank $1$ at a closed point of $\mathbb{A}^4_k$, with residue field $k$ and a value group that is not finitely generated. Such a valuation has no product coordinates, because each product coordinate adds $1$ to the rational rank. One candidate embeds $k(u_1, \dots, u_4)$ in $k((\Gamma_p))$, with $u_1 = 1/\theta$, $u_2 = z$, and two further series $u_3, u_4$ of positive value such that $u_1, \dots, u_4$ are algebraically independent. Section 12.51 answers this item for a large class. If $F$ is generated over a subfield $E$ of transcendence degree $2$ by two elements that are dense over $E$, with the coordinates polynomial in them over a finitely generated subring of $\mathcal{O}_{v_E}$, then $\mathrm{PLU}(A, v)$, $\mathrm{PMon}$ and the pointwise step hold (Theorem 12.51.3 and Corollary 12.51.5). This covers every valuation with a dense coordinate plane (Corollary 12.51.6) and every valuation whose restriction to a coordinate $3$-space is discrete (Corollary 12.51.8). For the valuation of Corollary 12.51.12, with value group $\mathbb{Z}[1/p]$, the quadratic sequence of $A$ does not reach $\mathcal{O}_v$, yet $\mathrm{PLU}(A, v)$ holds. The rest of item 5 is Problem 12.51.15.
 6. *Rational rank $2$ or $3$ without a product structure.* Decide $\mathrm{PLU}(A, v)$ for a valuation of rank one, rational rank $2$ or $3$ and residue field $k$ at a closed point of $\mathbb{A}^4_k$ that is not a product valuation over any subfield.
 
-Status: item 1 is answered in Section 12.49 (Proposition 12.49.1 and Theorem 12.49.4). Items 2 to 6 are open.
+Status: item 1 is answered in Section 12.49 (Proposition 12.49.1 and Theorem 12.49.4). Item 5 is answered in Section 12.51 for the valuations of Corollary 12.51.5, and the rest of it is Problem 12.51.15. Items 2, 3, 4 and 6 are open.
 
 Lean: none.
 
@@ -250,7 +250,7 @@ Item 5 is the real test for kernel P and kernel G in dimension $4$. Dimension $2
 - It does not decide whether the quadratic sequence of $A$ reaches $\mathcal{O}_v$, and it does not use Corollary 14.42.6.
 - It does not prove the pointwise step at other regular points, for example at the center of $v$ on the model $\operatorname{Spec} R'$ of a toric chart.
 - It does not touch the patching step (Problem 12.38.30, part 3, and Remark 14.42.8), $\mathrm{RelPrinc}_{4, \rm closed}(k)$, kernel P or T8 beyond the pointwise statement of Corollary 12.48.7.
-- It proves nothing for valuations of rank one in dimension $4$ that are not product valuations, in particular those of rational rank $1$.
+- It proves nothing for valuations of rank one in dimension $4$ that are not product valuations, in particular those of rational rank $1$. Section 12.51 treats a class of the latter (Corollary 12.51.5).
 
 ### Status
 
