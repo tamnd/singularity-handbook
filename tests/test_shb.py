@@ -8,6 +8,7 @@ skipped without it.
 from __future__ import annotations
 
 import io
+import json
 import os
 import shutil
 import sys
@@ -18,7 +19,7 @@ from contextlib import redirect_stderr, redirect_stdout
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.dirname(HERE))
 
-from shb import number  # noqa: E402
+from shb import formal, number  # noqa: E402
 from shb.__main__ import main  # noqa: E402
 from shb.book import Book, out_name  # noqa: E402
 from shb.check import check  # noqa: E402
@@ -86,6 +87,21 @@ class TestStatus(unittest.TestCase):
             m = Map.load(root)
             self.assertEqual(set(m.records), {"Singularity.isResolution_id"})
             self.assertEqual(m.status("SG0000000A"), "proved-mod")
+
+    def test_theorem_records(self):
+        # A statement that is a theorem is its own proof, if it uses only the standard axioms; sorryAx is not one.
+        with tempfile.TemporaryDirectory() as d:
+            root = os.path.join(d, "map")
+            shutil.copytree(MAP, root)
+            with open(os.path.join(root, "blueprint", "nodes", "SG0000000C.yaml"), "a") as f:
+                f.write("lean:\n  statement: Singularity.domain\n")
+            for axioms, want in ((["propext", "Quot.sound"], "proved"), (["propext", "sorryAx"], "stated")):
+                with open(os.path.join(root, "records", "lean.json"), "w") as f:
+                    f.write('{"decls": {"Singularity.domain": {"kind": "theorem", "axioms": %s},'
+                            ' "Singularity.isResolution_id": {"axioms": %s}}}' % (json.dumps(axioms), json.dumps(axioms)))
+                m = Map.load(root)
+                self.assertEqual(m.status("SG0000000C"), want)
+                self.assertEqual(m.status("SG0000000A"), want)
 
     def test_without_records(self):
         with tempfile.TemporaryDirectory() as d:
@@ -440,6 +456,29 @@ class TestCli(unittest.TestCase):
         code, out = self.run_cli(["check", "--map", os.path.join(HERE, "nowhere"), "--content", CONTENT])
         self.assertEqual(code, 1)
         self.assertIn("the map is not found", out)
+
+
+class TestFormal(Tmp):
+    """The table of formal proofs of Appendix D."""
+
+    def test_rows(self):
+        (v,) = load(self.content)
+        self.assertEqual(formal.rows(v, Map.load(self.map)), [
+            ("1", "Theorem 1.1.1", "SG0000000A", "`Singularity.isResolution_id`", "proved"),
+            ("2", "Lemma 2.1.1", "SG0000000C", "none", "missing")])
+
+    def test_write(self):
+        argv = ["formal", "--map", self.map, "--content", self.content, "--volume", "0"]
+        with redirect_stdout(io.StringIO()), redirect_stderr(io.StringIO()):
+            self.assertEqual(main(argv), 1)              # no table yet
+            self.assertEqual(main(argv + ["--write"]), 0)
+            self.assertEqual(main(argv), 0)              # up to date
+        text = read(os.path.join(self.content, "00-test", formal.FILE))
+        self.assertIn("| Theorem 1.1.1 | SG0000000A | `Singularity.isResolution_id` | proved |", text)
+        self.assertIn("| 1 | 1 | 1 | 0 | 0 | 0 |", text)
+        self.assertIn("| all | 2 | 1 | 0 | 0 | 1 |", text)
+        faults, _ = check(load(self.content), Map.load(self.map), self.tmp)
+        self.assertEqual(faults, [])
 
 
 class TestGuardScripts(unittest.TestCase):

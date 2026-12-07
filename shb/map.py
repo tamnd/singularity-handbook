@@ -12,8 +12,10 @@ statement is not in it, the status is "planned". records/lean.json is read in on
     {"Singularity.foo": {...}, ...}
     [{"name": "Singularity.foo", ...}, ...]
 
-A record is a status string, or an object that can have "status" (used as it is) and "sorry" (true when the
-proof is not finished).
+A record is a status string, or an object that can have "status" (used as it is), "sorry" (true when the
+proof is not finished), "axioms" and "kind". A node is proved when its lean.proof, or its lean.statement if that is
+a theorem, has a record with no sorry and no axiom beyond propext, Classical.choice and Quot.sound (sorryAx is
+not one of them).
 
 A node file can have any tag that a Node line accepts: SG0000000A for the nodes of the map, V10.PATCH.ABSTRACT for
 the nodes of Volume 10. The tag is the field `tag`, or the name of the file without .yaml.
@@ -122,11 +124,21 @@ class Map:
             return rec
         if isinstance(rec, dict) and rec.get("status"):
             return str(rec["status"])
-        if n.proof and n.proof in self.records:
-            prec = self.records[n.proof]
-            if not (isinstance(prec, dict) and prec.get("sorry")):
-                return "proved-mod" if n.hypotheses else "proved"
+        # a proof, or a statement that is itself a theorem, with no sorry and only the standard axioms
+        if (n.proof and n.proof in self.records and _sound(self.records[n.proof])) or \
+                (isinstance(rec, dict) and rec.get("kind") == "theorem" and _sound(rec)):
+            return "proved-mod" if n.hypotheses else "proved"
         return "open" if n.kind == "conjecture" else "stated"
+
+
+AXIOMS = {"propext", "Classical.choice", "Quot.sound"}   # the standard axioms of Lean
+
+
+def _sound(rec) -> bool:
+    """A record of a finished proof: not marked sorry, and with no axiom beyond the standard three."""
+    if not isinstance(rec, dict):
+        return True
+    return not rec.get("sorry") and set(rec.get("axioms") or ()) <= AXIOMS
 
 
 def _records(data) -> dict:
