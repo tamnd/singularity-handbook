@@ -398,6 +398,8 @@ Status: open.
 
 Lean: none.
 
+Section 12.64 takes up this problem. A call tree of a supply has finitely many nodes exactly when the supply respects a finite set of exceptional valuations of $K$ fixed at the root (Theorem 12.64.11), and a property of nodes that is invariant under lattice isomorphisms and forces finite trees must fail at $Q'$ for $S_{\rm 2pt}$ (Proposition 12.64.15). For part 2, the witnesses of Theorem 12.38.16 with explicit toric choices do not follow the path of Theorem 12.58.13 at depth 1 (Example 12.64.23).
+
 ### Exercises
 
 1. Check that $w_{G'} = (2, 2, 3, 1)$, $u_{G'} = (2, 2, 2, 1)$, $w_{G''} = (2, 3, 3, 5)$ and $u_{G''} = (1, 2, 2, 3)$. Hint: $w_G = u_G + g_4$, and $u = (1, 1, 1, 1)$, $w = (1, 1, 1, 2)$.
