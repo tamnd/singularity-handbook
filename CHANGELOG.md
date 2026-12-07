@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.14.61] - 2026-12-07
+
 ### Added
 
 - `shb build --cache DIR` keeps the books of each volume under a key of everything they depend on, and copies a volume whose key did not change in place of typesetting it again. `--prune` drops the keys a build did not use. The build on GitHub keeps the cache between runs, so a push to main or a release typesets only the volumes that changed, and the books of every push to main are in the artifact of its run.
