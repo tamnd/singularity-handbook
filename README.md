@@ -30,7 +30,7 @@ A volume has a release when all its chapters have the status `reviewed`. Volumes
 
 ## The content format
 
-A volume is a folder `content/<NN-slug>/`, for example `content/00-guide/`. It has a file `volume.yaml` with `number`, `title` and `subtitle`. It can have an `intro.md`.
+A volume is a folder `content/<NN-slug>/`, for example `content/00-guide/`. It has a file `volume.yaml` with `number`, `title` and `subtitle`, and optionally `highlight_unproved: true` (see below). It can have an `intro.md`.
 
 A chapter is a folder `content/<NN-volume>/<NN-chapter>/`. It has an optional `intro.md`, whose `#` heading is the title of the chapter, and one file `NN-<slug>.md` for each section. The number of the chapter is the `NN` of its folder.
 
@@ -59,9 +59,13 @@ Node: SG0000000A · Lean: `Singularity.Residual.moh_bound`
 - `status` is `drafted`, `checked` or `reviewed`. The status of a chapter is the lowest status of its sections. A chapter that is not `reviewed` is a draft: the PDF has a Draft mark on its first page, and the EPUB has a Draft mark at its start.
 - `reviewed_by` lists the people who have read the section. A section at status `reviewed` must have at least one name.
 
-The text of a section starts with a `##` heading. A statement starts with a bold head: `**Definition.**`, `**Theorem (Name).**`, and so on. The build numbers each `##` heading (2.3) and each statement (Theorem 2.3.1). `shb number --write` writes the same numbers into the source files, so that the source on GitHub reads as the book does.
+The text of a section starts with a `##` heading. A statement starts with a bold head: `**Definition.**`, `**Theorem (Name).**`, and so on. The build numbers each `##` heading (2.3) and each statement (Theorem 2.3.1). `shb number --write` writes the same numbers into the source files, so that the source on GitHub reads as the book does. The kind `Statement` is a named local statement that a proof uses as a hypothesis until it is proved. A head can give a capital letter in place of the number, as in `**Statement M (monomialization).**`: the letter stays, and the statement takes no number.
 
-A statement that has a node has a line ``Node: <TAG> · Lean: `<Name>` `` under it. At build time `shb` reads the status of the node and adds it to the line, for example "(status: proved)". The tag becomes a link to `https://singularity.tamnd.com/node/<TAG>/` in the PDF and in the EPUB. A status that is written in the source is replaced.
+A statement that has a node has a line ``Node: <TAG> · Lean: `<Name>` `` under it. At build time `shb` reads the status of the node and adds it to the line, for example "(status: proved)". The tag becomes a link to `https://singularity.tamnd.com/node/<TAG>/` in the PDF and in the EPUB. A status that is written in the source is replaced. A statement with no formal counterpart yet has the line `Node: <TAG> · Lean: none`.
+
+In a volume with `highlight_unproved: true`, the build highlights each statement that is not formally proved: a theorem, proposition, lemma or corollary whose status is not "proved", and every Statement, Conjecture and Question. Its head and the status in its `Node:` line are in a dark amber, and a thin amber bar runs along its left margin from the head to the `Node:` line, in the PDF and in the EPUB. When the status of the node becomes "proved", the next build shows the statement in the normal style, with no change to the source.
+
+A line `<!-- shb:node-table -->` in a section becomes a table of all `Node:` lines of the volume, in the order of the book, with the tag, the kind, the number, the title and the status of each.
 
 ## The status of a node
 

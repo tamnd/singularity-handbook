@@ -77,3 +77,6 @@ div.draft { border: 1px solid #C08A8A; background: #FBF3F3; color: #6B1F1F; font
 div.draft p { text-indent: 0; margin: 0; }
 /* the Node line and the Lean line under a statement */
 span.node { display: block; font-family: sans-serif; font-size: 0.8em; color: #6B7280; margin: 0.2em 0 0.6em; text-indent: 0; }
+/* a statement that is not formally proved: a thin bar at the left, its head and the status of its node in amber */
+div.unproved { border-left: 1.5px solid #B45309; padding-left: 0.7em; margin: 0.7em 0; }
+span.unproved { color: #B45309; }

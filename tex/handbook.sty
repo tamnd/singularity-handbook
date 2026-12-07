@@ -41,6 +41,7 @@
 \colorlet{hbaccentdark}{hbaccent!75!black}
 \colorlet{hbtint}{hbaccent!6!white}
 \colorlet{hbtintgray}{black!3!white}
+\definecolor{hbwarn}{HTML}{B45309}   % not formally proved: a dark amber, a middle grey in print
 \color{hbink}
 
 % ------------------------------------------------------------------ packages
@@ -263,6 +264,15 @@
 \newcommand\hblean[1]{{\raggedright\footnotesize\sffamily\color{hbmuted}#1\par}\smallskip}
 \newcommand\hbsthead[1]{{\upshape\sffamily\bfseries\color{hbaccentdark}#1}}
 \newcommand\hbstnote[1]{{\upshape #1}}
+% A statement that is not formally proved (a theorem whose node is not proved, every Statement, Conjecture and
+% Question, in a volume with highlight_unproved): from its head to its Node line, a thin bar in hbwarn at the
+% left; its head and the status of its node in hbwarn.
+\newcommand\hbstwarn[1]{{\upshape\sffamily\bfseries\color{hbwarn}#1}}
+\newcommand\hbwarn[1]{{\color{hbwarn}#1}}
+\newtcolorbox{hbunprovedbox}{enhanced,breakable,colback=white,colframe=white,boxrule=0pt,arc=0pt,
+  left=7pt,right=0pt,top=1pt,bottom=1pt,borderline west={0.8pt}{0pt}{hbwarn},before skip=7pt,after skip=7pt}
+\newenvironment{hbunproved}{\begin{hbunprovedbox}\setlength{\parindent}{1.2em}\hbnoindentnext}%
+  {\end{hbunprovedbox}\aftergroup\hbnoindentnext}
 % the end of a proof: the square at the right of the last line, or alone on a new line if it does not fit
 \newcommand\hbqed[1]{\ifhmode\unskip\nobreak\hfil\penalty50\hskip1em\null\nobreak\hfil{\upshape#1}%
   {\parfillskip=0pt\finalhyphendemerits=0\par}\else\hfill{\upshape#1}\par\fi}

@@ -1,7 +1,8 @@
 """The content of the handbook: content/<NN-volume>/<NN-chapter>/ with an optional intro.md and one file
 NN-<slug>.md per section.
 
-A volume folder has a volume.yaml with title, subtitle and number. A section file has YAML front matter (title,
+A volume folder has a volume.yaml with title, subtitle and number, and optionally highlight_unproved: true (the
+book highlights each statement that is not formally proved). A section file has YAML front matter (title,
 nodes, sources, status, drafted_by, reviewed_by), and its text starts with a ## heading.
 """
 
@@ -90,6 +91,7 @@ class Volume:
     subtitle: str
     intro: str
     chapters: list[Chapter] = field(default_factory=list)
+    highlight: bool = False   # highlight_unproved in volume.yaml
 
     @property
     def slug(self) -> str:
@@ -119,7 +121,7 @@ def load_volume(d: str) -> Volume:
     base = os.path.basename(d)
     _, vintro = _intro(os.path.join(d, "intro.md"))
     vol = Volume(int(v.get("number", base[:2])), base, d, str(v.get("title") or base[3:].title()),
-                 str(v.get("subtitle") or ""), vintro)
+                 str(v.get("subtitle") or ""), vintro, highlight=bool(v.get("highlight_unproved")))
     for cdir in sorted(glob.glob(os.path.join(d, "[0-9][0-9]-*"))):
         if not os.path.isdir(cdir):
             continue

@@ -8,6 +8,8 @@
 --   Div  latex-env=NAME             LaTeX: \begin{NAME}[{latex-arg}] ... \end{NAME}
 --                                   (the Draft mark of a chapter is the Div .draft, latex-env=hbdraft)
 --   Span latex-cmd=NAME             LaTeX: \NAME{...} (the Node line is the Span .node, latex-cmd=hblean)
+--   Div  .unproved                  a statement that is not formally proved (latex-env=hbunproved); its head
+--                                   is the Span .unproved, latex-cmd=hbstwarn, which is bold in EPUB
 --   Span .ref                       LaTeX: \hbref{...}, the number of a target after a link
 -- In EPUB a heading with a number gets the number in front of its text.
 
@@ -106,6 +108,7 @@ function Span(el)
   if not is_latex then
     el.attributes["latex-cmd"] = nil
     if cmd == "hbsthead" then return pandoc.Strong(el.content) end
+    if cmd == "hbstwarn" then el.content = { pandoc.Strong(el.content) } end
     if has(el, "ref") then
       return { pandoc.Str("\u{2009}"), pandoc.Span(el.content, { class = "ref" }) }
     end

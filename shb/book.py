@@ -2,7 +2,9 @@
 
 A volume is content/<NN-slug>/. Its Markdown is the volume intro.md (if any), then each chapter: a # heading with
 the number of the chapter, a Draft mark when the chapter is not reviewed, the chapter intro.md, its sections with
-numbered headings and statements, and the list of the papers that its sections cite.
+numbered headings and statements, and the list of the papers that its sections cite. A line
+<!-- shb:node-table --> in a chapter becomes the table of all Node lines of the volume: tag, kind, number, title
+and status.
 """
 
 from __future__ import annotations
@@ -12,7 +14,7 @@ import re
 from . import content
 from .content import Chapter, Volume
 from .map import Map
-from .md import Converter
+from .md import _TABLE_MARK, Converter
 
 
 class Book:
@@ -26,7 +28,7 @@ class Book:
         return next(v for v in self.volumes if v.number == n)
 
     def markdown(self, v: Volume) -> tuple[str, dict]:
-        conv = Converter(self.map)
+        conv = Converter(self.map, highlight=v.highlight)
         out = []
         pre = f"v{v.number}"
         if v.intro.strip():
@@ -35,6 +37,8 @@ class Book:
         for ch in v.chapters:
             out.append(self._chapter(v, ch, conv))
         md = "\n\n".join(out)
+        if _TABLE_MARK in md:   # the table of the Node lines, now that all of them are read
+            md = md.replace(_TABLE_MARK, "\n" + conv.node_table() + "\n")
         stats = {"words": len(re.findall(r"\b\w+\b", md)), "nodes": len(conv.nodes),
                  "chapters": len(v.chapters), "drafts": sum(1 for c in v.chapters if c.draft)}
         return md, stats
