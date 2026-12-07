@@ -14,9 +14,10 @@ Section 5.7 ended every $p$-closed member of the families of Examples 5.7.9 and 
 2. For $6$ of the $10$ classes ($120$ members) the flag is linear, for every $p \ge 5$, and the point ends after at most $p + 7$ blowups in all (Theorem 5.9.8).
 3. For the other $4$ classes ($80$ members) the flag is non linear, and it is found and checked by computer (Theorem 5.9.9).
 4. All $200$ members end after at most $12$ blowups of regular invariant centres, so every $p$-closed member of both families ends (Theorem 5.9.10, Corollary 5.9.11).
-5. A pair (Jordan type, $\Delta$) is defined, with $\Delta \in \{0, 1\}$ recording whether the point has a good flag. In the families of Section 5.7 it drops at every block, but research note 51 reports that it does not drop in general. We record it only as a proposal that fails in general (Definition 5.9.13, Remark 5.9.15), and we list the open points (Problem 5.9.16).
+5. A pair (Jordan type, $\Delta$) is defined, with $\Delta \in \{0, 1\}$ recording whether the point has a good flag. In the families of Section 5.7 it drops at every block. Whether it drops in general is open (Definition 5.9.13, Remark 5.9.15), and we list the open points (Problem 5.9.16).
+6. A point of type $(4)$ at $p = 7$ with no flag, algebraic or formal, whose singular locus is the point alone (Example 5.9.18). It refutes the conjecture of open case 5 of Section 5.6. At $p = 5$ the degree $2$ obstruction to a flag vanishes at every point of type $(4)$ (Proposition 5.9.19).
 
-As in Section 5.5, a claim is proved here, cited, computed, or open. The scripts of research note 48 and of its referee report, note 48a, are not in a repository at the time of writing. An exact identity over a finite field and a complete enumeration of a finite set prove what they compute. Other runs are evidence only. We did not run Lean for this section.
+As in Section 5.5, a claim is proved here, cited, computed, or open. The scripts of research notes 48 and 51 and of their referee reports, notes 48a and 51a, are not in a repository at the time of writing. An exact identity over a finite field and a complete enumeration of a finite set prove what they compute. Other runs are evidence only. We did not run Lean for this section.
 
 ### Setting
 
@@ -275,20 +276,79 @@ Status: proved here, with the lists of the families computed. The comparison in 
 
 *Proof.* 1. Normalize the flag by Lemma 5.9.1 and apply Theorem 5.3.16, parts 1 and 2. 2. This is Proposition 5.8.7. 3. The (S1) points of the families are those of Examples 5.7.9 and 5.7.14, and the results named give the flags. A flag with $K = \infty$ or $K = 1$ is good. 4. By Corollary 5.9.4 every flag has $K \le 1$, so $K = 1$, which is not a pattern. By Lemma 5.9.2, part 2, the trace along $\Sigma$ does not depend on the parameters. 5. These are the results named. $\square$
 
-**Remark 5.9.15 (the proposal fails in general).** Research note 48 proposed $\operatorname{inv}$ as an invariant that drops strictly at the end points of every block, as a candidate for the invariant asked for in open case 5 of Section 5.6. Proposition 5.9.14 proves the drop only for the type $(4)$ blocks of the families of Section 5.7. Research note 51, which is still under referee, reports that the drop fails in general. At a nilpotent $p$-closed point of type $(3, 1)$ that is not flag adapted, the second point blowup gives a point with $\operatorname{inv} = ((4), 0)$, so $\operatorname{inv}$ goes up. For $5$ classes of a linear family of type $(3, 1)$ at $p = 5$, the block "chain sequence and one logarithmic centre" has tie end points of type $(3, 1)$, so $\operatorname{inv}$ does not drop strictly. So we present $\operatorname{inv}$ only as a proposal that fails in general, and not as a conjecture. We use no result of note 51 in a proof.
+**Remark 5.9.15 (does the pair drop in general?).** Research note 48 proposed $\operatorname{inv}$ as an invariant that drops strictly at the end points of every block, as a candidate for the invariant asked for in open case 5 of Section 5.6. Proposition 5.9.14 proves the drop only for the type $(4)$ blocks of the families of Section 5.7. Definition 5.9.13 fixes $\operatorname{inv}$ at every point, but note 48 fixes the blocks only at flag adapted points of type $(4)$. Research note 51 tests the natural extension to other points, with two choices of blocks. Its referee report, note 51a, finds that neither test is a proved failure.
 
-Status: open. The failure is reported by research note 51, which is not yet refereed.
+1. At the point $D_7$ of Example 5.9.18, take the single point blowup at the point $P_1$ of Remark 5.9.20 as a block. Then $\operatorname{inv}$ goes up, from $(3, 1)$ at $P_1$ to $((4), 0)$ at the points of the line $C$. But note 48 does not fix this block. The point blowup is not the only regular invariant centre at $P_1$, since centres need not lie in the singular locus. If the two point blowups at $D_7$ form one block, then $\operatorname{inv}$ drops, from $((4), 1)$ at $D_7$ to $((4), 0)$ on $C$ and $(2, 1, 1)$ at $Q$.
+2. For $5$ classes of a linear family of type $(3, 1)$ at $p = 5$, the block "chain sequence and the logarithmic centre chosen by the resolver script" has tie end points of type $(3, 1)$, so $\operatorname{inv}$ does not drop strictly. This block is also a choice of the script.
+
+So whether $\operatorname{inv}$, with suitable blocks at the points that are not flag adapted, drops at the end points of every block is open. A variant of note 51 that also records a good flag at type $(3, 1)$ drops in the computed cases, except at the point $Q$ of Remark 5.9.20 and at $10$ classes of the linear family where a good flag at the tie points is not checked. Proposition 5.9.14 uses no result of note 51.
+
+Status: open. Part 1 depends on a block convention that note 48 does not fix, so it is not a proved failure. Part 2 is computed (`t31rest.py` of note 51) for one choice of block.
 
 **Problem 5.9.16 (the open points).** The following questions remain open.
 
 1. Is every nilpotent (S1) point of Theorem 5.7.3, for arbitrary higher terms, flag adapted with $\Delta = 0$? By Proposition 5.9.14, part 4, it would be enough to find any flag when $\operatorname{ord}_\Sigma\operatorname{tr} = 1$. In the computed data the order is $1$ (class B with $e_3 \ne 0$) or $\infty$ (class A and the class $(4, 0, 1, 1, 1)$).
 2. A theorem for type $(3, 1)$ points of $p$-closed fields: the analogue of Theorem 5.3.16 with an invariant chain surface, which can be non linear (Remark 5.8.6), and a coordinate logarithmic ideal. Every type $(3, 1)$ point computed in Sections 5.5, 5.7 and 5.8 ends in this way.
-3. Points that are not flag adapted, in general: the cusp field (Theorem 5.4.7), Example 5.3.19 and Example 5.5.11 are examples.
-4. An invariant that drops at the end points of every block. By Remark 5.9.15, the pair $\operatorname{inv}$ of Definition 5.9.13 is not such an invariant in general.
+3. Points that are not flag adapted, in general: the cusp field (Theorem 5.4.7), Example 5.3.19, Example 5.5.11 and the point $D_7$ of Example 5.9.18 are examples. In particular: does the point $Q$ of Remark 5.9.20 end, and is there a bound for the number of blowups after which a point of type $(4)$ becomes flag adapted? For $D_7$ the number is $2$.
+4. An invariant that drops at the end points of every block. By Remark 5.9.15, for the pair $\operatorname{inv}$ of Definition 5.9.13 this is open, and it first needs a choice of blocks at points that are not flag adapted.
 5. Closed formulas for the non linear flags of Theorem 5.9.9 for every $p \ge 5$. The shape of $f$ (a term $w^2$ when $\gamma_2 = 0$ and $\varepsilon, b_2, b_3$ are not all equal, a cubic when $\gamma_2 \ne 0$) suggests that they exist.
 6. The cases $p = 2, 3$ beyond the tie point problem (Remark 5.8.10).
 
 Status: open.
+
+### A point of type (4) with no flag
+
+Open case 5 of Section 5.6 proposes a first centre at a point that is not flag adapted: a curve or a surface in the singular locus, or in the zero set of the degree $2$ obstruction. Here is a point of type $(4)$ with no flag whose singular locus is the point alone, and where the conjecture of that case fails. It comes from research note 51 and its referee report, note 51a. First we name the obstruction.
+
+Let $P$ be a nilpotent singular point of type $(4)$ of a field $D$ on a regular local ring of dimension $4$. Take $z_1$ with $L^3\bar z_1 \ne 0$, where $L$ is the linear part acting on the cotangent space, and put $z_{i+1} = D(z_i)$ for $i = 1, 2, 3$. These are *companion parameters*, and
+$$D = z_2\partial_1 + z_3\partial_2 + z_4\partial_3 + \varphi\,\partial_4, \qquad \varphi \in \mathfrak{m}^2.$$
+Let $V = \langle z_1, \dots, z_4\rangle$, let $\bar L$ be the derivation of $\operatorname{Sym}^2V$ with $z_i \mapsto z_{i+1}$ for $i \le 3$ and $z_4 \mapsto 0$, and put
+$$\mathrm{Ob}_2 = \operatorname{Sym}^2V \big/ \big(z_4V + \bar L\operatorname{Sym}^2V\big).$$
+The *degree $2$ obstruction* of $D$ at $P$ is the class of the quadratic part $\varphi_2$ of $\varphi$ in $\mathrm{Ob}_2$.
+
+**Lemma 5.9.17 (the degree 2 obstruction).** Let $p \ge 3$. The space $\mathrm{Ob}_2$ has dimension $2$, with basis $[z_1^2]$ and $[z_1z_3]$, and $[z_1z_2] = [z_2z_3] = [z_3^2] = 0$, $[z_2^2] = -[z_1z_3]$. So the obstruction of $\varphi_2 = \sum_{i \le j}c_{ij}z_iz_j$ is $c_{11}[z_1^2] + (c_{13} - c_{22})[z_1z_3]$. If $D$ is flag adapted at $P$, for algebraic or formal parameters, then the obstruction is $0$.
+
+Node: SG000000BR · Lean: none
+
+Status: proved here.
+
+*Proof.* Modulo $z_4V$ the space $\operatorname{Sym}^2V$ is spanned by the $6$ monomials in $z_1, z_2, z_3$, and $\bar L\operatorname{Sym}^2V$ is spanned by $\bar L(z_1^2) = 2z_1z_2$, $\bar L(z_1z_2) = z_2^2 + z_1z_3$, $\bar L(z_1z_3) \equiv z_2z_3$, $\bar L(z_2z_3) \equiv z_3^2$; the other monomials give nothing new. These $4$ vectors are independent since $p \ne 2$, which gives the basis. Let $(z'_1, \dots, z'_4)$ be a flag. Then $D(z'_4) = a z'_4$ with $a(0) = 0$, so the linear part of $z'_4$ lies in the kernel $\langle \bar z_4\rangle$ of $L$. After scaling, $z'_4 = z_4 + q$ with $q \in \mathfrak{m}^2$. The quadratic part of $D(z'_4)$ is $\varphi_2 + \bar L(q_2)$, where $q_2$ is the quadratic part of $q$, and it lies in $z_4V$ because $a \in \mathfrak{m}$. So $\varphi_2 \in z_4V + \bar L\operatorname{Sym}^2V$. $\square$
+
+**Example 5.9.18 (the point $D_7$).** Let $k$ be algebraically closed of characteristic $p = 7$, and let
+$$D_7 = z_2\partial_1 + z_3\partial_2 + z_4\partial_3 + (z_1z_3 + 4z_2^2 + 2z_1^3)\partial_4$$
+on $\mathbb{A}^4_k$, at the origin. Then:
+
+1. $D_7$ is $p$-closed: $D_7^7 = 0$.
+2. $D_7$ is saturated: the coefficients $z_2, z_3, z_4, \varphi$ have no common factor.
+3. The linear part is $J_4$, so the point has type $(4)$.
+4. The singular locus is $V(z_2, z_3, z_4, 2z_1^3) = \{0\}$.
+5. The degree $2$ obstruction is $(1 - 4)[z_1z_3] = -3[z_1z_3] \ne 0$. So $D_7$ has no flag, algebraic or formal (Lemma 5.9.17).
+
+Node: SG000000BR · Lean: none
+
+Status: proved here, with the identity $D_7^7 = 0$ over $\mathbb{F}_7$ computed (`t4obs.py` of note 51, and `check51.py` of note 51a).
+
+*Proof.* Part 1 is an exact identity over $\mathbb{F}_7$, so it holds over $k$. Parts 2 to 4 are read off the coefficients; $z_2$ and $z_3$ already have no common factor. Part 5: $c_{11} = 0$, $c_{13} = 1$ and $c_{22} = 4$, and $-3 \ne 0$ in $\mathbb{F}_7$. $\square$
+
+So the conjecture of open case 5 of Section 5.6 is false as stated: the singular locus of $D_7$ contains no curve, and $-3[z_1z_3]$ is not a product of kernel parameters. Read on the cotangent space, the kernel of $L$ is $\langle\bar z_4\rangle$ and $[z_4^2] = 0$; read on tangent vectors, the kernel parameter is $z_1$ and $[z_1^2]$ is independent of $[z_1z_3]$. The conjecture was open, so this refutes a conjecture, not a proved result.
+
+**Proposition 5.9.19 (no degree 2 obstruction at p = 5).** Let $k$ be algebraically closed of characteristic $5$, and let $D$ be saturated and $p$-closed at a nilpotent point of type $(4)$. Then the degree $2$ obstruction of $D$ at the point is $0$. At $p = 7$ the $p$-closed fields $J_4 + (c_{13}z_1z_3 + c_{22}z_2^2 + ez_1^3)\partial_4$ are those with $c_{22} = -3c_{13}$ and $e = 2c_{13}^2$, so their obstruction $4c_{13}[z_1z_3]$ is nonzero when $c_{13} \ne 0$.
+
+Node: SG000000BR · Lean: none
+
+Status: proved here, with three computed facts over $\mathbb{F}_p$: the fields of steps 1 and 2 of the proof are not $p$-closed (`t4obs.py` of note 51, and `check51.py`), and the Groebner bases of step 3 (`check51.py` of note 51a).
+
+*Proof.* Use companion parameters. Give $z_i$ the weight $w_i$ with $w_{i+1} = w_i + 1$ and $w_1 \ge 1$, so that $J_4$ is homogeneous of degree $1$, and let $D_0$ be the part of $D$ of degree $1$. Since the weights are positive, the part of lowest weight of $D^p \wedge D$ is $D_0^p \wedge D_0$, so $D_0$ is $p$-closed. 1. With the weights $(4, 5, 6, 7)$, $D_0 = J_4 + c_{11}z_1^2\partial_4$. The change $z_i \mapsto s^iz_i$, $D \mapsto sD$ keeps $J_4$ and multiplies $c_{11}$ by $s^3$, so if $c_{11} \ne 0$ we may take $c_{11} = 1$. That field is not $p$-closed for $p = 5, 7$, so $c_{11} = 0$. 2. With the weights $(3, 4, 5, 6)$, $D_0 = J_4 + c_{12}z_1z_2\partial_4$, and in the same way $c_{12} = 0$. 3. With the weights $(2, 3, 4, 5)$, $D_0 = J_4 + (c_{13}z_1z_3 + c_{22}z_2^2 + ez_1^3)\partial_4$. The $p$-closed condition is a system of polynomial equations over $\mathbb{F}_p$ in $(c_{13}, c_{22}, e)$. Its reduced lexicographic Groebner basis is $\{e, c_{22}, c_{13}\}$ at $p = 5$ and $\{e - 2c_{13}^2, c_{22} + 3c_{13}\}$ at $p = 7$. A Groebner basis over $\mathbb{F}_p$ is one over $k$, so at $p = 5$ the only solution over $k$ is $0$. By Lemma 5.9.17 the obstruction is $c_{11}[z_1^2] + (c_{13} - c_{22})[z_1z_3] = 0$. At $p = 7$, $c_{13} - c_{22} = 4c_{13}$. $\square$
+
+Lemma 5.9.17 gives only a necessary condition, so a zero degree $2$ obstruction does not give a flag. For types other than $(4)$ the test on the tail is one sided: the head of the flag can fail to exist when the tail exists. The point $Q$ of Remark 5.9.20 is an example. The field $D_7$ is the member $(c_{13}, c_{22}, e) = (1, 4, 2)$ of the curve at $p = 7$.
+
+**Remark 5.9.20 (the blowups of $D_7$).** Research note 51 and note 51a compute the following. The computations are over $\mathbb{F}_7$, with a symbolic parameter for the points of a curve, so they hold over $k$.
+
+1. The blowup of the origin gives one singular point $P_1$ over the origin. It has type $(3, 1)$ and no flag: in the chart $z_1 = x$, $z_i = xy_i$, the chain tail $y_4$ has the degree $2$ obstruction $2[x^2]$.
+2. The blowup of $P_1$ gives a line $C \cong \mathbb{P}^1$ of singular points over the origin. Every point of $C$ but one has type $(4)$ and an algebraic flag with $K = \infty$, so $\Delta = 0$, and it ends by Proposition 5.9.14, part 1. So $D_7$ is flag adapted after $2$ point blowups at all its points of type $(4)$.
+3. The remaining point $Q$ of $C$ has type $(2, 1, 1)$. The tail of its chain exists, but $Q$ has no flag, algebraic or formal: no head parameter exists, already to degree $2$. The blowup of $C$ gives over $Q$ a line of points of type $(2, 1, 1)$, all with a nonzero degree $2$ obstruction except one point where the linear part is $0$. None of $10$ regular invariant coordinate centres through $Q$ gives, after one blowup, only points that end or have type smaller than $(2, 1, 1)$.
+
+Status: computed (`t4blow2.py`, `t4curve.py` and `t4inf.py` of note 51, and `check51.py` of note 51a). The absence of a flag at $Q$ is also proved by hand in note 51a. Whether $Q$ ends is open.
 
 ### Exercises
 
@@ -303,7 +363,8 @@ Status: open.
 
 - It does not prove that every (S1) point of an arbitrary case 1 tie point ends.
 - It does not give the flags of Theorem 5.9.9 for $p \ne 5$.
-- It does not give an invariant that drops at every block; the pair $\operatorname{inv}$ fails in general (Remark 5.9.15).
+- It does not give an invariant that drops at every block; for the pair $\operatorname{inv}$ this is open (Remark 5.9.15).
+- It does not end the point $Q$ of Remark 5.9.20.
 - It gives no Lean proof.
 
 ### Status
@@ -313,10 +374,12 @@ Status: open.
 - Theorem 5.9.9 is proved here with computer-checked flags: `flagB.py`, `verifyE.py` and the referee's `check48.py`, all on the $200$ members.
 - Theorem 5.9.10, Corollary 5.9.11 and Proposition 5.9.14 are proved here, with the lists computed. Remark 5.9.12 is computed evidence.
 - Remark 5.9.15 and Problem 5.9.16 are open.
+- Lemma 5.9.17 is proved here. Example 5.9.18 is proved here, with the identity $D_7^7 = 0$ computed. Proposition 5.9.19 is proved here, with three computed facts over $\mathbb{F}_p$ (`t4obs.py`, `check51.py`). Remark 5.9.20 is computed, and whether $Q$ ends is open.
 
 ### Notes and references
 
 - [Mat] H. Matsumura, Commutative Ring Theory (1986). Used: regular systems of parameters, regular sequences and completions.
 - [Jac] N. Jacobson, Lectures in Abstract Algebra III. Used: Hochschild's formula $(hD)^p = h^pD^p + (hD)^{p-1}(h)\,D$ for derivations in characteristic $p$.
-- The results come from research note 48, with the fixes F1 to F11 of its referee report, note 48a. From note 48a we use: the saturation and $p$-closedness hypotheses in Corollary 5.9.4; the normalization of Lemma 5.9.1; the chain centres as the original functions in the chart that continues; the family for every $p \ge 5$ and the bound $p + 7$ in Theorem 5.9.8; the hypothesis that $k$ is algebraically closed; the algebraic flags in Definition 5.9.13; and the independent check `check48.py`. Remark 5.9.15 uses research note 51, which is under referee.
+- The results come from research note 48, with the fixes F1 to F11 of its referee report, note 48a. From note 48a we use: the saturation and $p$-closedness hypotheses in Corollary 5.9.4; the normalization of Lemma 5.9.1; the chain centres as the original functions in the chart that continues; the family for every $p \ge 5$ and the bound $p + 7$ in Theorem 5.9.8; the hypothesis that $k$ is algebraically closed; the algebraic flags in Definition 5.9.13; and the independent check `check48.py`. Remark 5.9.15 and Lemma 5.9.17 to Remark 5.9.20 come from research note 51, with the fixes F1 to F12 of its referee report, note 51a. From note 51a we use: the dependence of the failure at $D_7$ on the block convention (F8), the gap at the $10$ mixed classes (F10), Proposition 5.9.19 over $k$ (F11), and the absence of a flag at $Q$ (F12).
 - The scripts `wp.py`, `fld.py`, `flag1.py`, `reps.py`, `run1.py`, `flagB.py`, `verifyE.py`, `traceB.py`, `resB.py` and `genlin.py` of note 48 and the list `out_e9b.txt` are kept in the working folder `g52b/flag`, with copies of the libraries of note 47. The referee's script `check48.py` is kept in the folder `ref48`, and its output in `out_check48.txt`; it is run as `nice python3 -I -B check48.py out_e9b.txt`. All are pure Python 3 with exact arithmetic over $\mathbb{F}_5$, or over $\mathbb{Z}$ for `genlin.py`, and are not in a repository at the time of writing.
+- The scripts `t4obs.py`, `t4blow2.py`, `t4curve.py`, `t4inf.py`, `obs2.py` and `t31rest.py` of note 51 are kept in the working folder `g52-51`. They are pure Python 3 over $\mathbb{F}_p$. The referee's script `check51.py` is kept in the folder `ref51`, with its output `out_check51.txt`. It has its own polynomial code over $\mathbb{F}_p$, imports no module of note 51, uses `sympy` 1.14.0 for the Groebner bases, and is run as `nice python3 -I -B check51.py`. None of them is in a repository at the time of writing.
