@@ -4,6 +4,24 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.3] - 2026-12-08
+
+### Added
+
+- Volume 10, Chapter 7 (Seminorms and the normalized link): Sections 7.5 to 7.8, with links of snc pairs, blowups and the link, notes and exercises. The chapter is complete.
+- Volume 10, Sections 6.4 and 6.5 (toric varieties and toric resolution) and 9.4 and 9.5 (valid loci are closed, and examples on E6).
+- Volume 10, Appendix C: hints and solutions for the exercises of Chapters 1 to 8, 10 to 17 and 22 to 24.
+
+### Changed
+
+- Volume 10, Statement M is no longer said to give log monomialization at every embedding; Proposition 20.4.5 gives it under the hypotheses of Corollary 17.4.2.
+- Volume 10, Remark 10.5.4 and the notes of Chapter 10: Chapter 11 proves only P3, and P1 and P2 are Statement P.
+
+### Fixed
+
+- Volume 10, Exercises 14.6.17, 15.7.17, 17.8.17, 17.8.22, 21.5.7 and 24.9.9 were false as stated and now carry the missing hypotheses, with the counterexamples asked for. Section 24.4 has the hypothesis of Exercise 24.9.9.
+- Volume 10, the hints of Exercises 12.6.6, 13.7.15 and 22.5.11.
+
 ## [0.15.2] - 2026-12-08
 
 ### Added
