@@ -4,6 +4,15 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Chapter 9 (The proof of Target T5): Section 9.121 (Artin-Schreier steps with the root outside the henselization of the base), on Question 9.8.26, from the q9826d and q9826e research notes with the repairs of their referee reports. An algebraically maximal first entry makes every second entry good in an immediate extension (Lemma 9.121.2), and the transfer along $\varphi$ back from $\varphi(y)$ to $y$ fails only over a base whose henselization is not algebraically maximal (Proposition 9.121.6). A step with the root in the henselization of a base of cell at most 3 with $\tau = 2$ has a henselian good pair (Proposition 9.121.10, Corollary 9.121.9). The root radius, the twist and the steps over an algebraically maximal first entry (Theorem 9.121.15, Lemma 9.121.16, Theorem 9.121.18), with the application to data of Test 2 type (Corollary 9.121.19). The model step $f = cws^2$ and conic steps lie in cell at most 3 (Theorem 9.121.21, Proposition 9.121.20), and so does $f = ct_2t_1^3$ for $\nu(c) \le 5\sqrt2 + 2$ (Proposition 9.121.23); the value $\nu(c) = 8 + \sqrt2$ is open (Example 9.121.24). The single-step dichotomy (O-a)/(O-b) (Theorem 9.121.25). The four steps of an (O2) datum and the three pairs that remain (Propositions 9.121.27 to 9.121.30, Example 9.121.31). A step with the root outside the henselization over a one-class base, in cell at most 3 (Example 9.121.34). Question 9.8.26, R-CP1 and $\mathrm{Res}(p, 4)$ are not proved.
+
+### Changed
+
+- Volume 9, Chapter 9: the introduction has a paragraph and a table row on Section 9.121.
+- Volume 9, Section 9.8: the remark after Question 9.8.26 points to Section 9.121.
+
 ## [0.14.57] - 2026-12-07
 
 ### Added
