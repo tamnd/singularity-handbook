@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Fixed
+
+- The PDF of Volume 10 builds again. XeTeX stopped with "bad native font flag" on `\not\rhd` in Section 9.5, because `\rhd` comes from amssymb and unicode-math's `\not` cannot negate it; the builder now sets `\not` before `\rhd`, `\lhd`, `\unrhd` and `\unlhd` with `\centernot`, as it already did for `\leadsto`.
+
 ## [0.15.4] - 2026-12-08
 
 ### Added
