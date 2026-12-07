@@ -4,6 +4,17 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Chapter 12 (The patching statement): Section 12.61 (The layered repair of Abhyankar valuations without condition (C)), on issues #1434 and #736, from research note Q22 with the fixes of its referee report. The proofs of Theorems 12.18.61, 12.18.66 and 12.18.102 give a center of KK form with the right residue field (Lemma 12.61.4), so they chain over the coarsenings $v_{e+1}, \dots, v_h$. Over an algebraically closed field this gives $\mathrm{LU}^{\rm rel}(v, Y)$ when $d = 1$ in every rank, and when $d \ge 2$ under (H$_w$) with $e = 1$ or (H$^+_w$) with $e \ge 2$ (Theorem 12.61.5). This solves Problem 12.57.19 over an algebraically closed field and Problem 12.47.18, part 2. Theorem 12.61.13 gives $\mathrm{PLU}$ under (C) at any affine model over any field. Four worked examples, two outside toric methods.
+
+### Changed
+
+- Volume 9, Section 12.57: Problem 12.57.19 and its Status, the text after it, what the section does not prove, and the Status point to Section 12.61. Remark 12.57.18, item 3, no longer says that [Cut20] is a result of rank 1 only.
+- Volume 9, Section 12.47: the introduction, Remark 12.47.12, item 1, Problem 12.47.18, parts 2 and 3, and its Status, the discussion after it, what the section does not prove, and the Status point to Section 12.61. Part 3 now asks for the cases where the hypotheses of Theorems 12.61.5 and 12.47.11 both fail.
+- Volume 9, Section 12.18: the text after Lemma 12.18.38, after Proposition 12.18.58 and after Theorem 12.18.102 records the residue field of the repaired center and points to Lemma 12.61.4.
+- Volume 9, Chapter 12: the introduction has a paragraph on Section 12.61.
+
 ## [0.14.59] - 2026-12-07
 
 ### Added
