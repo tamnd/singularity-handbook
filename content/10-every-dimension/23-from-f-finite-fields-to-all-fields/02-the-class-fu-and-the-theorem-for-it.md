@@ -22,15 +22,15 @@ This is Definition 1.6.2. Every F-finite field is in class (FU), with $K_0 = K$;
 
 (a) Assume $\mathrm{Res}_n(k)$ for every F-finite subfield $k \subseteq K$ such that $K/k$ is separable. Then $\mathrm{Res}_n(K)$ holds.
 
-(b) Assume $\mathrm M_n(k)$, $\mathrm F_n(k)$ and $\mathrm C_n(k)$ for every F-finite subfield $k \subseteq K$ such that $K/k$ is separable. Then every reduced separated scheme of finite type over $K$ of dimension at most $n$ has a strong resolution by one blowup.
+(b) Assume $\mathrm M_n(k)$, $\mathrm F_n(k)$, $\mathrm C_n(k)$ and $\mathrm P_n(k)$, and a positive answer to Question 8.4.3 for $k$ and $n$, for every F-finite subfield $k \subseteq K$ such that $K/k$ is separable. Then every reduced separated scheme of finite type over $K$ of dimension at most $n$ has a strong resolution by one blowup.
 
 Node: SG0V10010P · Lean: none
 
 *Proof.* (a) Let $X$ be a reduced separated scheme of finite type over $K$ with $\dim X \le n$. Proposition 23.1.3 gives a finite set $S \subseteq K$. Since $K$ is in class (FU), $S$ lies in an F-finite subfield $K_0$ with $K/K_0$ separable, and by Proposition 23.1.3 there is a scheme $X_0$ of finite type over $K_0$ with $X_0 \times_{K_0}K \cong X$, which is reduced and separated, of dimension $\dim X \le n$. By the hypothesis $\mathrm{Res}_n(K_0)$, $X_0$ has a strong resolution $J_0$. By Theorem 23.1.4(2), $J_0\mathcal O_X$ is a strong resolution of $X$.
 
-(b) For each F-finite $k$ as in the statement, Theorem 1.6.4(2), which is Theorem 22.1.1(2), gives $\mathrm{Res}_n(k)$ under Statements M, F and C. Part (a) applies. $\square$
+(b) For each F-finite $k$ as in the statement, Theorem 1.6.4(2), which is Theorem 22.1.1(2), gives $\mathrm{Res}_n(k)$ under Statements M, F, C and P and a positive answer to Question 8.4.3. Part (a) applies. $\square$
 
-This is Theorem 1.6.6. The hypothesis is needed only for F-finite subfields of $K$ over which $K$ is separable, and for a given $X$ only for one of them, the field $K_0$ of the proof; this is why it is stated subfield by subfield. Part (b) rests on Statements M, F and C, and is proved only to the extent that they are. Separability of $K/K_0$ cannot be dropped from the definition of class (FU): Example 23.1.5 is a regular scheme over a subfield that acquires a singularity after an inseparable base change. The rest of the section studies the class.
+This is Theorem 1.6.6. The hypothesis is needed only for F-finite subfields of $K$ over which $K$ is separable, and for a given $X$ only for one of them, the field $K_0$ of the proof; this is why it is stated subfield by subfield. Part (b) rests on Statements M, F, C and P and on Question 8.4.3, and is proved only to the extent that they are. Separability of $K/K_0$ cannot be dropped from the definition of class (FU): Example 23.1.5 is a regular scheme over a subfield that acquires a singularity after an inseparable base change. The rest of the section studies the class.
 
 ### The closure of a $p$-independent set
 
