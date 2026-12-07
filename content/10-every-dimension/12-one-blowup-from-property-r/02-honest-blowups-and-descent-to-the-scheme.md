@@ -29,7 +29,7 @@ When $X$ is normal, $\mathfrak e = \mathcal O_X$ and $N = 0$. Three examples on 
 
 *A conductor that is not radical.* Let $A_0 = k[t^2, t^5] = k[x, y]/(y^2 - x^5)$ with $x = t^2$, $y = t^5$. The semigroup $\langle 2, 5\rangle$ contains $0$, $2$ and every integer $m \ge 4$, but not $1$ or $3$. The ideals of $k[t]$ are the $t^ck[t]$, and $t^ck[t] \subseteq A_0$ exactly when $c \ge 4$. So $\mathfrak e = t^4k[t]$. Since $t^4 = x^2$, $t^5 = y$, $t^6 = x^3$ and $t^7 = xy$, and every $t^m$ with $m \ge 4$ is a monomial multiple of one of these, $\mathfrak e = (x^2, y)A_0$. With $B$ the origin, $\mathcal I_B = (x, y)$ is not contained in $\mathfrak e$, since $x = t^2$, while $\mathcal I_B^2 = (t^4, t^7, t^{10})A_0 \subseteq \mathfrak e$. So $N = 2$. Here $\sqrt{\mathfrak e} = (x, y) \ne \mathfrak e$: the conductor defines the non-normal locus as a set, but not with its reduced structure.
 
-*The running example E2.* For $A_0 = k[x, y, z]/(z^2 - x^3y^3)$ in characteristic $2$, Worked example 8.2.5 computes $\tilde A = k[x, y, w]/(w^2 - xy)$ with $w = z/(xy)$, and $\mathfrak e = (xy, z)A_0 = xy\tilde A$. This is the ideal of $\operatorname{Sing} X_0 = V(z, xy)$, so $N = 1$.
+*The running example E2.* For $A_0 = k[x, y, z]/(z^2 - x^3y^3)$ in characteristic $2$, Example 8.2.5 computes $\tilde A = k[x, y, w]/(w^2 - xy)$ with $w = z/(xy)$, and $\mathfrak e = (xy, z)A_0 = xy\tilde A$. This is the ideal of $\operatorname{Sing} X_0 = V(z, xy)$, so $N = 1$.
 
 ### Normalized blowups are honest blowups
 
