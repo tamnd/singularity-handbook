@@ -62,7 +62,7 @@ and that the radius is attained at $g = x$. Conclude that $\theta$ is not an app
 
 **Exercise 19.5.9 (computation).** At the corank one point, with the flow $\theta$ of Example 19.2.7, let $g = y^2 - x$. Compute $\theta_m(g)$ for all $m$, and show that $v(g) = q_1 + q_2$ if $p \ne 2$, which is $7/6$ for $p \ge 5$ and $13/10$ for $p = 3$, while $v(g) = 1$ if $p = 2$. Verify (F1) for $g$ at $e^{-1}$, and compute the upper bound $\min_m(|g|/|\theta_mg|)^{1/m}$ on $r(\theta)$ that $g$ gives.
 
-*Hint.* $\theta(g) = g + 2yt + t^2$. For $p \ne 2$ we have $\ell_1 = 2$, $2q_1 = 1$, and the leading term of $y^2 - x$ is $2x^{q_1 + q_2}$. For $p = 2$, $y^2 = \sum_mx^{2q_m}$ with $2q_1 = 4/3$. The bounds are $e^{-2/3}$, $e^{-4/5}$ and $e^{-1/2}$ for $p \ge 5$, $p = 3$ and $p = 2$; the radius $e^{-1}$ is approached only by the elements built in Step 5 of the proof of Theorem 19.2.6.
+*Hint.* $\theta(g) = g + 2yt + t^2$. For $p \ne 2$ we have $\ell_1 = 2$, $2q_1 = 1$, and the leading term of $y^2 - x$ is $2x^{q_1 + q_2}$. For $p = 2$, $y^2 = \sum_mx^{2q_m}$ with $2q_1 = 4/3$. The bounds are $e^{-2/3}$, $e^{-4/5}$ and $e^{-1/2}$ for $p \ge 5$, $p = 3$ and $p = 2$; the radius $e^{-1}$ is approached by the elements built in Step 5 of the proof of Theorem 19.2.6.
 
 **Exercise 19.5.10 (extension).** Let $(E, v)$ be a henselian valued field of characteristic $p$ whose value group is divisible and whose residue field is algebraically closed. Show that every finite extension of $E$ is immediate of degree a power of $p$, that every finite Galois extension $N/E$ has a $p$-group as Galois group, and that $N$ is reached from $E$ by a tower of Artin-Schreier extensions, each of them immediate.
 
