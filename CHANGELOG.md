@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.14.55] - 2026-12-07
+
 ### Added
 
 - Volume 9, Chapter 11 (The proof of Target T7): Section 11.61 (Rulings and pluricanonical forms), on Problem 11.60.8. A one-term element over a ruling makes $E(b^{1/p})$ a ruled field, and ruled fields have no regular pluricanonical forms. For $b_* = (x_3^p + x_3)/(x_2^{p^2} - x_2)$ the field $E'(b_*^{1/p})$ is the function field of $S \times S$ with $S$ the Hermitian surface, so the ruling question has a negative answer, while the step for $b_*$ is unobstructed by Theorem 11.53.5. The step for $U + \Phi^pV$ is unobstructed when the least term of $\Phi$ is unique and off the tie line, also when condition (D) fails. For $b_5$ this gives the step on $\mathbb{Q}(p - 1, 1)$ and $\mathbb{Q}(1, -1)$ for all values, and on $\mathbb{Q}(0, 1)$ except in one case. New open Problem 11.61.9. Results of this project, not in a journal. The section of solutions becomes Section 11.62.
