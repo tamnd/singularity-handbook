@@ -126,7 +126,7 @@ For $M \ge 1$, only finitely many $q \in Q$ satisfy $e^q \notin \mathfrak m^M$ (
 
 Part 2 replaces a formula that one might expect, $\partial^{(\beta)}\partial^{(\alpha)} = \binom{\alpha + \beta}{\alpha}\partial^{(\alpha+\beta)}$, which holds for the additive directions alone but not for the multiplicative ones: for $r = 1$ and $f = e_1$, $\partial^{(1)}\partial^{(1)}f = e_1$ while $\binom{2}{1}\partial^{(2)}f = 0$. The integer combination is what the proof gives, and it is all that is needed. Characteristic $p$ enters part 3 through the projection onto the classes modulo $p^n$: the operators $\partial^{(\alpha)}$ in the boundary directions cannot separate two monomials whose exponents agree modulo $p^n$, and the proof has to let $n$ go to infinity.
 
-**Example (E1 in characteristic 2 and 3).** Let $k$ be perfect, $R = k[x, y]_{(x,y)}$, $\pi = (x)$ and $J = (y^2 - x^3)$, with $\tau(f) = f(x(1 + X), y + Y)$ as in the example after Definition 9.1.3. In characteristic $2$, where $-1 = 1$, $2 = 0$ and $\binom{3}{1} = \binom{3}{2} = 3 = 1$,
+**Example 9.1.7 (E1 in characteristic 2 and 3).** Let $k$ be perfect, $R = k[x, y]_{(x,y)}$, $\pi = (x)$ and $J = (y^2 - x^3)$, with $\tau(f) = f(x(1 + X), y + Y)$ as in the example after Definition 9.1.3. In characteristic $2$, where $-1 = 1$, $2 = 0$ and $\binom{3}{1} = \binom{3}{2} = 3 = 1$,
 $$\tau(y^2 - x^3) = y^2 + Y^2 + x^3(1 + X)^3 = (y^2 + x^3) + Y^2 + x^3X + x^3X^2 + x^3X^3.$$
 In characteristic $3$, where $(1 + X)^3 = 1 + X^3$,
 $$\tau(y^2 - x^3) = (y^2 - x^3) + 2yY + Y^2 - x^3X^3.$$
