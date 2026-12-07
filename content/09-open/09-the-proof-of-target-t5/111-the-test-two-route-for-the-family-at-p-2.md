@@ -445,6 +445,8 @@ Status: a remark of this project from the CP1 research notes, checked by the ref
 
 This statement is not in Lean.
 
+Section 9.115 proves the conclusion of (C4) at each first entry that is blocked (Proposition 9.115.15), for example at the failing entries of Theorems 9.115.8 and 9.115.12 and at $w_0 = t_1^2 + t_2^3$ in the sample member. It does not prove (C4) in full, and the state above does not change.
+
 ### What stays open
 
 1. Condition (C3) in general: a henselian good pair of $F^h$ whose first entry $w$ is transcendental over $K_0$ with $h(K_0(w))$ algebraically maximal, but not of $\vartheta$-type. In particular, elements of $F^h$ close to a series of Theorem 9.33.36 with arbitrary coefficients $c_n \in k^\times$ (Remark 9.111.18).

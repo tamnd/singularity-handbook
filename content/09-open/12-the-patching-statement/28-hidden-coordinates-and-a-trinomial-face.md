@@ -296,6 +296,8 @@ Part 4. $V(q) \cap T \cong C^\circ \times \mathbb{G}_m^2$ is irreducible. If it 
 
 Theorem H does not change the torus of $\mathbb{A}^4$. It adds the coordinate $s$, so that $q$ becomes the character $s$ of a torus of dimension 5 on the graph.
 
+Example 12.52.4 meets a face of the same kind at a node of the recursion of Theorem D. In $H = (a^2 - u m - m^3)^2 + u m^5$ the face at $w = (4, 3, 2)$ is $(a^2 - u m - m^3)^2$, and its singular zeros on the orbit of $w$ form a curve that is not a coset. Corollary 12.52.6 shows that Theorem H applies there, with $q = a^2 - u m - m^3$ and no exceptional face, and Question 12.28.24 is part of Problem 12.52.9, part 2.
+
 ### Theorem H for the instance
 
 **Lemma 12.28.15 ((H0) to (H4) for the instance).** Let $P = z^p + s^2 + w^5$ and $L = s - q$.
