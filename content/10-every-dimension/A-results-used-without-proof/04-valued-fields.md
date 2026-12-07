@@ -28,11 +28,11 @@ Notation is that of Chapter 4: $(K, v)$ is a valued field with valuation ring $\
 
 **A.4.5 (the fundamental inequality).** Let $(K, v)$ be a valued field and $L/K$ a finite extension. Then $v$ has finitely many extensions $w_1, \dots, w_g$ to $L$, and $\sum_{i=1}^g e(w_i/v)f(w_i/v) \le [L : K]$. Equality holds if $v$ is discrete of rank one and the integral closure of $\mathcal O_v$ in $L$ is a finite $\mathcal O_v$-module, which is the case when $v$ is discrete of rank one and $L/K$ is separable.
 
-*Reference:* [EP, Theorem 3.3.4]; for the case of equality, [[Ser79, Chapter I, Section 4, Propositions 8 and 10]]{.unproved latex-cmd="hbwarn"}. *Used in:* Theorem 4.4.3; Sections 4.4, 4.7, 5.1, 5.2, 15.1, 17.1, 17.2, 17.6, 18.3, 19.1, 19.2, 19.3 and 22.3.
+*Reference:* [EP, Theorem 3.3.4]; for the case of equality, [Ser79, Chapter I, Section 4, Propositions 8 and 10]. *Used in:* Theorem 4.4.3; Sections 4.4, 4.7, 5.1, 5.2, 15.1, 17.1, 17.2, 17.6, 18.3, 19.1, 19.2, 19.3 and 22.3.
 
 **A.4.6 (complete discretely valued fields).** Let $K$ be complete for a discrete valuation $v$ and $L/K$ a finite separable extension. Then $v$ has exactly one extension to $L$, and $L$ is complete and discretely valued.
 
-*Reference:* [[Ser79, Chapter II, Section 2, Proposition 3]]{.unproved latex-cmd="hbwarn"}. *Used in:* Section 4.4.
+*Reference:* [Ser79, Chapter II, Section 2, Proposition 3]. *Used in:* Section 4.4.
 
 **A.4.7 (extension of valuations).** Every valuation of a field $K$ extends to every field extension of $K$.
 

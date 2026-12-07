@@ -32,7 +32,7 @@ Rings are commutative and Noetherian unless the contrary is said, and $p$ is a p
 
 **A.1.5 (differentials of a field extension).** Let $K/k$ be a finitely generated field extension. Then $\dim_K\Omega_{K/k} \ge \operatorname{trdeg}_kK$, with equality if and only if $K/k$ is separably generated. If $W_1, \dots, W_s$ is a separating transcendence basis of $K/k$, then $dW_1, \dots, dW_s$ is a basis of $\Omega_{K/k}$.
 
-*Reference:* [[Mat, Theorem 26.5]]{.unproved latex-cmd="hbwarn"}. *Used in:* Lemma 13.3.3; Section 13.3.
+*Reference:* [Eis95, Corollary 16.17(a)] for the inequality and the case of equality; [Eis95, Theorem 16.14] for the basis. *Used in:* Lemma 13.3.3; Section 13.3.
 
 **A.1.6 (separable extensions are $0$-smooth).** A separably generated field extension $\kappa/k$ is $0$-smooth. Consequently, for a local $k$-algebra $(R, \mathfrak m_R, \kappa)$ whose residue field is separably generated over $k$, the second fundamental sequence
 $$0 \to \mathfrak m_R/\mathfrak m_R^2 \to \Omega_{R/k} \otimes_R \kappa \to \Omega_{\kappa/k} \to 0$$

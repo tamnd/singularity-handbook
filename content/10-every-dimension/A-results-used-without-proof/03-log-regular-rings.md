@@ -1,7 +1,7 @@
 ---
 title: Log regular rings and toric geometry
 nodes: []
-sources: [Kat94, Niz06, Ful93, CLS]
+sources: [Kat94, Niz06, ILO14, Ful93, CLS]
 status: drafted
 drafted_by: writer
 reviewed_by: []
@@ -16,7 +16,7 @@ The book works with log regular local rings in the chart form of Definition 9.1.
 
 (b) Let $W$ be a scheme of finite type over an F-finite field and $\pi$ a coherent ideal on $W$. The set of points of $W$ at which $W$ is log regular for $\pi$ is open in $W$.
 
-*Reference:* [Kat94, Theorem 4.1] for (a); for (b), [Kat94] and [[Niz06, Section 4]]{.unproved latex-cmd="hbwarn"}. *Used in:* Theorem 6.3.5 and Proposition 9.1.2(a), (b); Sections 6.3 and 9.1.
+*Reference:* [Kat94, Theorem 4.1] for (a). For (b), [Kat94, (7.1)] shows that the log regular locus is stable under generization; [ILO14, Exposé VI, 1.3] notes that the proof given there is incomplete and refers to Gabber and Ramero for a complete one. [No numbered statement of the openness itself was found in Kato or Nizioł; Section 4 of Nizioł treats log blowups.]{.unproved latex-cmd="hbwarn"} *Used in:* Theorem 6.3.5 and Proposition 9.1.2(a), (b); Sections 6.3 and 9.1.
 
 **A.3.2 (charts spread out).** Let $W$ be a normal integral scheme of finite type over an F-finite field and $\pi$ a nonzero coherent ideal on $W$. If $\mathcal O_{W,x}$ is log regular for $\pi$ with chart $(Q, e)$, then there is an open neighbourhood $V$ of $x$ such that for every $z \in V$ the ring $\mathcal O_{W,z}$ is log regular for $\pi$ and every boundary section of $\mathcal O_{W,z}$ has the form $u\,e^a$ with $u$ a unit of $\mathcal O_{W,z}$ and $a \in Q$.
 

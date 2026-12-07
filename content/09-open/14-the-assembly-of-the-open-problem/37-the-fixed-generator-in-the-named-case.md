@@ -133,6 +133,6 @@ Lean: not in Lean.
 
 ### Notes and references
 
-The explicit chain is a computation with the relation $t^p = u^{-1} + \psi^p$ of Theorem 14.27.4. We know no source that treats the $p$-monomial form of $dc$ for this pair. The example of Kuhlmann behind the pair is [Kuh10b, Example 4.20], as in Section 14.27.
+The explicit chain is a computation with the relation $t^p = u^{-1} + \psi^p$ of Theorem 14.27.4. We know no source that treats the $p$-monomial form of $dc$ for this pair. The example of Kuhlmann behind the pair is [Kuh10b, Example 4.19], as in Section 14.27.
 
 - [KR23] F.-V. Kuhlmann and A. Rzepka, The valuation theory of deeply ramified fields and its connection with defect extensions, Trans. Amer. Math. Soc. 376 (2023), arXiv 1811.04396. Used, with the numbering of the arXiv version: Theorem 1.2, part 3, a field of characteristic $p$ is deeply ramified if and only if its completion is perfect, and if and only if its subfield of $p$-th powers is dense in it, in Theorem 14.37.3, directly and through Corollary 14.35.15.
