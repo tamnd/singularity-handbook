@@ -152,7 +152,7 @@ The proof does not use the inertia group of the normal closure. It shows that th
 
 A state $(l, U)$ is immediate if $l(U)/l$ is an immediate extension, that is, if it adds neither values nor residues. These are the states in which the defect of Chapter 16 lives. The following facts are short consequences of what we have proved.
 
-**Proposition 15.4.7 (immediate states).** Let $(l, U)$ be a state with $\delta > 0$ and $(a, j)$ a Krasner pair.
+**Proposition 15.4.7 (Krasner pairs and values).** Let $(l, U)$ be a state with $\delta > 0$ and $(a, j)$ a Krasner pair.
 
 (a) If $l(U)/l$ is immediate, then $|U| < 1$.
 
@@ -168,7 +168,7 @@ Node: SG0V10150Q · Lean: none
 
 (c) In case W-out some $c \in l(a)$ has $|U - c| \notin |l(a)^\times|$, while $U - c \in l(a)(U)$. So the value group of $l(a)(U)$ is larger than that of $l(a)$. $\square$
 
-Part (b) is used in Lemma 15.4.4(b) through the degree $[l^h(a) : l^h] \ge 2$: the tame step adjoins a genuinely new element. Part (c) says that W-out is visible in the values, and that W-in is the case in which the step does not change the value group of $l(a)$.
+Part (b) is the fact behind the degree bound of Lemma 15.4.4(b), which reads $[l^h(a) : l^h] \ge 2$: the tame step adjoins a genuinely new element. Part (c) says that W-out is visible in the values, and that W-in is the case in which the step does not change the value group of $l(a)$.
 
 ### The three cases side by side
 
