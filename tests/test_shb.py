@@ -483,5 +483,52 @@ class TestPartsOutput(PartsVolume):
         self.assertIn('<h2 id="v0-app-a-notation">A.1 Notation</h2>', r.stdout)
 
 
+class TestBuildCache(Tmp):
+    """shb build --cache copies a volume whose inputs did not change, and builds it again when they did. The builders
+    are replaced by stubs that write a small file, so the test needs neither pandoc nor Tectonic."""
+
+    def setUp(self):
+        super().setUp()
+        from shb import epub, latex
+        self.calls = []
+
+        def fake(ext, ok):
+            def build(book, vol, md, outdir, edition, date, pdf=True):
+                self.calls.append((vol.number, ext))
+                open(os.path.join(outdir, f"main.{ext}"), "w").write(f"{ext} {edition}")
+                return {ok: True}
+            return build
+        self.saved = latex.build, epub.build
+        latex.build, epub.build = fake("pdf", "ok"), fake("epub", "epub_ok")
+        self.cache = os.path.join(self.tmp, "cache")
+        self.out = os.path.join(self.tmp, "out")
+
+    def tearDown(self):
+        from shb import epub, latex
+        latex.build, epub.build = self.saved
+        super().tearDown()
+
+    def build(self, *extra):
+        with redirect_stderr(io.StringIO()):
+            return main(["build", "--map", self.map, "--content", self.content, "--out", self.out,
+                         "--cache", self.cache, "--date", "2026-01-01", *extra])
+
+    def test_cache(self):
+        self.assertEqual(self.build(), 0)
+        self.assertEqual(self.calls, [(0, "pdf"), (0, "epub")])
+        (entry,) = os.listdir(self.cache)
+        self.build()
+        self.assertEqual(len(self.calls), 2)   # the second build copied both books
+        report = open(os.path.join(self.out, "report.json")).read()
+        self.assertIn(entry, report)
+        # a change of the text makes a new key, and --prune drops the old entry
+        intro = os.path.join(self.content, "00-test", "intro.md")
+        open(intro, "a").write("\n\nOne more sentence.\n")
+        self.build("--prune")
+        self.assertEqual(len(self.calls), 4)
+        self.assertEqual(len(os.listdir(self.cache)), 1)
+        self.assertNotIn(entry, os.listdir(self.cache))
+
+
 if __name__ == "__main__":
     unittest.main()

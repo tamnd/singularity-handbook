@@ -103,6 +103,8 @@ python -m unittest discover -s tests
 
 The books go to `build/singularity-handbook-<NN-slug>-<version>.pdf` and `.epub`. The version is in the first line of `EDITION`, and the second line gives the commit of tamnd/singularity that the edition describes. The pipeline is that of [The Riemann Handbook](https://github.com/tamnd/riemann-handbook): Markdown, then pandoc with `filters/shb.lua`, then LaTeX with `tex/handbook.sty`, then Tectonic. The EPUB is EPUB 3 with MathML.
 
+With `--cache DIR`, `shb build` keeps the books of each volume in `DIR` under a key made from everything the books depend on: the Markdown of the volume after the map is read, its title and cover, the code of `shb`, the style files and the filter. A volume whose key is already in `DIR` is copied, not built again, so a build after a change to one volume typesets only that volume. A copied book keeps the edition and the date of the build that made it. `--prune` removes the keys that the build did not use. The build on GitHub keeps this folder in the Actions cache, so each push to main and each release typesets only the volumes that changed.
+
 ## Licence
 
 The text is licensed under [CC BY 4.0](LICENSE-CONTENT). The builder `shb`, the filter and the style files are licensed under the [MIT licence](LICENSE).
