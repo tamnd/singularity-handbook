@@ -68,7 +68,7 @@ Condition (F1) says that $\theta$ moves every function by less than its size on 
 
 Node: SG0V10010J · Lean: `Singularity.ApproximateAdditiveFlowOver`
 
-The two hypotheses on $v$ divide the work among the parts of the book. At an Abhyankar valuation no flow is needed: Statement M holds there over a perfect field (Chapter 13), and the coordinates of a monomial chart carry exact translations. At a valuation that is not thick, an unbounded derivation separates a direction, and Part IV uses it directly (Chapter 17); the non-example after Definition 8.3.2 is such a valuation. Statement F is about the remaining valuations, and the example after Definition 8.3.3 is one of them (Chapter 18 shows that it is not Abhyankar; whether it is thick is not decided in this book).
+The two hypotheses on $v$ divide the work among the parts of the book. At an Abhyankar valuation no flow is needed: Statement M holds there over a perfect field (Chapter 13), and the coordinates of a monomial chart carry exact translations. At a valuation that is not thick, an unbounded derivation separates a direction, and Part IV uses it directly (Chapter 17); the non-example after Definition 8.3.2 is such a valuation. Statement F is about the remaining valuations, and the example after Definition 8.3.3 is one of them (Section 18.3 shows that it is not Abhyankar, and Example 17.2.6 shows that it is thick, so Statement F applies to it).
 
 ### Statement C
 
