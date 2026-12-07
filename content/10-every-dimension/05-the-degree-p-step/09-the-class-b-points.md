@@ -15,7 +15,7 @@ Section 5.7 ended every $p$-closed member of the families of Examples 5.7.9 and 
 3. For the other $4$ classes ($80$ members) the flag is non linear, and it is found and checked by computer (Theorem 5.9.9).
 4. All $200$ members end after at most $12$ blowups of regular invariant centres, so every $p$-closed member of both families ends (Theorem 5.9.10, Corollary 5.9.11).
 5. A pair (Jordan type, $\Delta$) is defined, with $\Delta \in \{0, 1\}$ recording whether the point has a good flag. In the families of Section 5.7 it drops at every block. Whether it drops in general is open (Definition 5.9.13, Remark 5.9.15), and we list the open points (Problem 5.9.16).
-6. A point of type $(4)$ at $p = 7$ with no flag, algebraic or formal, whose singular locus is the point alone (Example 5.9.18). It refutes the conjecture of open case 5 of Section 5.6. At $p = 5$ the degree $2$ obstruction to a flag vanishes at every point of type $(4)$ (Proposition 5.9.19).
+6. A point of type $(4)$ at $p = 7$ with no flag, algebraic or formal, whose singular locus is the point alone (Example 5.9.18). It refutes the conjecture of open case 5 of Section 5.6. At $p = 5$ the degree $2$ obstruction to a flag vanishes at every point of type $(4)$ (Proposition 5.9.19). Section 5.10 ends this point.
 
 As in Section 5.5, a claim is proved here, cited, computed, or open. The scripts of research notes 48 and 51 and of their referee reports, notes 48a and 51a, are not in a repository at the time of writing. An exact identity over a finite field and a complete enumeration of a finite set prove what they compute. Other runs are evidence only. We did not run Lean for this section.
 
@@ -281,7 +281,7 @@ Status: proved here, with the lists of the families computed. The comparison in 
 1. At the point $D_7$ of Example 5.9.18, take the single point blowup at the point $P_1$ of Remark 5.9.20 as a block. Then $\operatorname{inv}$ goes up, from $(3, 1)$ at $P_1$ to $((4), 0)$ at the points of the line $C$. But note 48 does not fix this block. The point blowup is not the only regular invariant centre at $P_1$, since centres need not lie in the singular locus. If the two point blowups at $D_7$ form one block, then $\operatorname{inv}$ drops, from $((4), 1)$ at $D_7$ to $((4), 0)$ on $C$ and $(2, 1, 1)$ at $Q$.
 2. For $5$ classes of a linear family of type $(3, 1)$ at $p = 5$, the block "chain sequence and the logarithmic centre chosen by the resolver script" has tie end points of type $(3, 1)$, so $\operatorname{inv}$ does not drop strictly. This block is also a choice of the script.
 
-So whether $\operatorname{inv}$, with suitable blocks at the points that are not flag adapted, drops at the end points of every block is open. A variant of note 51 that also records a good flag at type $(3, 1)$ drops in the computed cases, except at the point $Q$ of Remark 5.9.20 and at $10$ classes of the linear family where a good flag at the tie points is not checked. Proposition 5.9.14 uses no result of note 51.
+So whether $\operatorname{inv}$, with suitable blocks at the points that are not flag adapted, drops at the end points of every block is open. A variant of note 51 that also records a good flag at type $(3, 1)$ drops in the computed cases, except at the point $Q$ of Remark 5.9.20 and at $10$ classes of the linear family where a good flag at the tie points is not checked. Section 5.10 removes the first exception: there the block at $Q$ is the weighted blowup, realized by two regular invariant centres, followed by the flag block at the one point that is left, and all its end points are smooth or multiplicative (Theorem 5.10.17). So the variant drops at $Q$, by the definition of this block (Remark 5.10.21). The type goes up inside the block, from $(2, 1, 1)$ to $(3, 1)$. Proposition 5.9.14 uses no result of note 51.
 
 Status: open. Part 1 depends on a block convention that note 48 does not fix, so it is not a proved failure. Part 2 is computed (`t31rest.py` of note 51) for one choice of block.
 
@@ -289,7 +289,7 @@ Status: open. Part 1 depends on a block convention that note 48 does not fix, so
 
 1. Is every nilpotent (S1) point of Theorem 5.7.3, for arbitrary higher terms, flag adapted with $\Delta = 0$? By Proposition 5.9.14, part 4, it would be enough to find any flag when $\operatorname{ord}_\Sigma\operatorname{tr} = 1$. In the computed data the order is $1$ (class B with $e_3 \ne 0$) or $\infty$ (class A and the class $(4, 0, 1, 1, 1)$).
 2. A theorem for type $(3, 1)$ points of $p$-closed fields: the analogue of Theorem 5.3.16 with an invariant chain surface, which can be non linear (Remark 5.8.6), and a coordinate logarithmic ideal. Every type $(3, 1)$ point computed in Sections 5.5, 5.7 and 5.8 ends in this way.
-3. Points that are not flag adapted, in general: the cusp field (Theorem 5.4.7), Example 5.3.19, Example 5.5.11 and the point $D_7$ of Example 5.9.18 are examples. In particular: does the point $Q$ of Remark 5.9.20 end, and is there a bound for the number of blowups after which a point of type $(4)$ becomes flag adapted? For $D_7$ the number is $2$.
+3. Points that are not flag adapted, in general: the cusp field (Theorem 5.4.7), Example 5.3.19, Example 5.5.11 and the point $D_7$ of Example 5.9.18 are examples. In particular: is there a bound for the number of blowups after which a point of type $(4)$ becomes flag adapted? For $D_7$ the number is $2$. (The point $Q$ of Remark 5.9.20 ends by Theorem 5.10.17, and Problem 5.10.34 lists what stays open for points with no flag.)
 4. An invariant that drops at the end points of every block. By Remark 5.9.15, for the pair $\operatorname{inv}$ of Definition 5.9.13 this is open, and it first needs a choice of blocks at points that are not flag adapted.
 5. Closed formulas for the non linear flags of Theorem 5.9.9 for every $p \ge 5$. The shape of $f$ (a term $w^2$ when $\gamma_2 = 0$ and $\varepsilon, b_2, b_3$ are not all equal, a cubic when $\gamma_2 \ne 0$) suggests that they exist.
 6. The cases $p = 2, 3$ beyond the tie point problem (Remark 5.8.10).
@@ -348,7 +348,7 @@ Lemma 5.9.17 gives only a necessary condition, so a zero degree $2$ obstruction 
 2. The blowup of $P_1$ gives a line $C \cong \mathbb{P}^1$ of singular points over the origin. Every point of $C$ but one has type $(4)$ and an algebraic flag with $K = \infty$, so $\Delta = 0$, and it ends by Proposition 5.9.14, part 1. So $D_7$ is flag adapted after $2$ point blowups at all its points of type $(4)$.
 3. The remaining point $Q$ of $C$ has type $(2, 1, 1)$. The tail of its chain exists, but $Q$ has no flag, algebraic or formal: no head parameter exists, already to degree $2$. The blowup of $C$ gives over $Q$ a line of points of type $(2, 1, 1)$, all with a nonzero degree $2$ obstruction except one point where the linear part is $0$. None of $10$ regular invariant coordinate centres through $Q$ gives, after one blowup, only points that end or have type smaller than $(2, 1, 1)$.
 
-Status: computed (`t4blow2.py`, `t4curve.py` and `t4inf.py` of note 51, and `check51.py` of note 51a). The absence of a flag at $Q$ is also proved by hand in note 51a. Whether $Q$ ends is open.
+Status: computed (`t4blow2.py`, `t4curve.py` and `t4inf.py` of note 51, and `check51.py` of note 51a). The absence of a flag at $Q$ is also proved by hand in note 51a. The point $Q$ ends after at most $5$ blowups, and $D_7$ after at most $7$, along each valuation with residue field $k$ (Theorem 5.10.17, Corollary 5.10.18).
 
 ### Exercises
 
@@ -364,7 +364,7 @@ Status: computed (`t4blow2.py`, `t4curve.py` and `t4inf.py` of note 51, and `che
 - It does not prove that every (S1) point of an arbitrary case 1 tie point ends.
 - It does not give the flags of Theorem 5.9.9 for $p \ne 5$.
 - It does not give an invariant that drops at every block; for the pair $\operatorname{inv}$ this is open (Remark 5.9.15).
-- It does not end the point $Q$ of Remark 5.9.20.
+- It does not end the point $Q$ of Remark 5.9.20. Section 5.10 ends it (Theorem 5.10.17).
 - It gives no Lean proof.
 
 ### Status
@@ -374,7 +374,7 @@ Status: computed (`t4blow2.py`, `t4curve.py` and `t4inf.py` of note 51, and `che
 - Theorem 5.9.9 is proved here with computer-checked flags: `flagB.py`, `verifyE.py` and the referee's `check48.py`, all on the $200$ members.
 - Theorem 5.9.10, Corollary 5.9.11 and Proposition 5.9.14 are proved here, with the lists computed. Remark 5.9.12 is computed evidence.
 - Remark 5.9.15 and Problem 5.9.16 are open.
-- Lemma 5.9.17 is proved here. Example 5.9.18 is proved here, with the identity $D_7^7 = 0$ computed. Proposition 5.9.19 is proved here, with three computed facts over $\mathbb{F}_p$ (`t4obs.py`, `check51.py`). Remark 5.9.20 is computed, and whether $Q$ ends is open.
+- Lemma 5.9.17 is proved here. Example 5.9.18 is proved here, with the identity $D_7^7 = 0$ computed. Proposition 5.9.19 is proved here, with three computed facts over $\mathbb{F}_p$ (`t4obs.py`, `check51.py`). Remark 5.9.20 is computed. The point $Q$ ends by Theorem 5.10.17 of Section 5.10.
 
 ### Notes and references
 

@@ -7,6 +7,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 ### Added
 
 - Volume 9, Chapter 12 (The patching statement): Section 12.61 (The layered repair of Abhyankar valuations without condition (C)), on issues #1434 and #736, from research note Q22 with the fixes of its referee report. The proofs of Theorems 12.18.61, 12.18.66 and 12.18.102 give a center of KK form with the right residue field (Lemma 12.61.4), so they chain over the coarsenings $v_{e+1}, \dots, v_h$. Over an algebraically closed field this gives $\mathrm{LU}^{\rm rel}(v, Y)$ when $d = 1$ in every rank, and when $d \ge 2$ under (H$_w$) with $e = 1$ or (H$^+_w$) with $e \ge 2$ (Theorem 12.61.5). This solves Problem 12.57.19 over an algebraically closed field and Problem 12.47.18, part 2. Theorem 12.61.13 gives $\mathrm{PLU}$ under (C) at any affine model over any field. Four worked examples, two outside toric methods.
+- Volume 10, Chapter 5 (The degree p step): Section 5.10 (Points with no flag: the point Q and the weighted blowup), on issue #1491, from research note 53 with the fixes F1 to F10 of its referee report 53a. The point $Q$ of $D_7$ has no flag, but $D_7$ is weighted homogeneous for the weights $(2, 3, 4, 5)$. The blowups of $Q$ and of a surface $\Pi$ in the singular locus resolve the weighted blowup with the weights $(1, 1, 1, 2)$, and after them only one point $Q'$ of type $(3, 1)$ is left, with an algebraic flag. So $Q$ ends after at most $5$ blowups and $D_7$ after at most $7$, along each valuation with residue field $k$ (Theorem 5.10.17, Corollary 5.10.18). The section also gives the higher weight lemma, the trace class modulo $(g)$ and no smaller ideal, the mixed case with $\det B(\tau)$, and conjectures for $D_7 + E$ and for points of type $(3, 1)$ with no flag.
 
 ### Changed
 
@@ -14,6 +15,9 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 - Volume 9, Section 12.47: the introduction, Remark 12.47.12, item 1, Problem 12.47.18, parts 2 and 3, and its Status, the discussion after it, what the section does not prove, and the Status point to Section 12.61. Part 3 now asks for the cases where the hypotheses of Theorems 12.61.5 and 12.47.11 both fail.
 - Volume 9, Section 12.18: the text after Lemma 12.18.38, after Proposition 12.18.58 and after Theorem 12.18.102 records the residue field of the repaired center and points to Lemma 12.61.4.
 - Volume 9, Chapter 12: the introduction has a paragraph on Section 12.61.
+- Volume 10, Section 5.9: the introduction, Remark 5.9.15, Problem 5.9.16, item 3, the Status of Remark 5.9.20, what the section does not prove, and the Status point to Section 5.10, where the point $Q$ ends.
+- Volume 10, Section 5.6: open case 5 records that $Q$ ends (Section 5.10).
+- Volume 10, Chapter 5: the introduction has ten sections and a paragraph on Section 5.10.
 
 ## [0.14.59] - 2026-12-07
 
