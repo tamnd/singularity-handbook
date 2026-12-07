@@ -30,8 +30,9 @@ The table sorts the main results of the book into three kinds. A result is *prov
 | Statements O, X and T | open | Statements 16.5.6, 16.6.4, 17.2.9; Item 25.2.1 |
 | Statement F implies Statement T | open | Remark 17.2.10, Section 19.3, Question 25.2.2 |
 | Statement M over the other F-finite fields, $n \ge 3$ | open | Remark 17.6.5, Question 25.2.4 |
-| Statement F | proved in transcendence degree $1$, at discrete value groups and at points with a tame coordinate; open in general | Propositions 19.2.1 and 19.2.2, Theorem 19.2.6; Questions 19.3.4 to 19.3.6 |
-| Statement C | proved for torus flows without translations; open in general | Proposition 21.2.1, Section 21.3 |
+| Statement F | proved in transcendence degree $1$, at discrete value groups and at points with a tame coordinate; reduced over fields finitely generated over a perfect field to the perfect field; open in general | Propositions 19.2.1 and 19.2.2, Theorems 19.2.5 and 19.2.6; Questions 19.3.4 to 19.3.6 |
+| Local monomialization at all embeddings, the first hypothesis of Statement C | proved over perfect fields under the hypotheses of Corollary 17.4.2; not known from Statement M | Proposition 20.4.5 |
+| Statement C | proved over perfect fields for torus flows without translations, by a proof that uses Theorem 20.4.1; open in general | Proposition 21.2.1, Section 21.3 |
 | Strong resolution by one blowup in dimension at most $n$ | proved under $\mathrm M_n(k)$, $\mathrm F_n(k)$, $\mathrm C_n(k)$, $\mathrm P_n(k)$ and Question 8.4.3 | Theorems 1.6.4 and 22.1.1 |
 | The same, in dimension at most $1$ | proved, with no hypothesis | Theorem 1.5.1, Exercise 22.5.6 |
 | The same over perfect $k$, with Statements O, X, T in place of M | proved under these, F, C, P and Question 8.4.3 | Theorem 22.1.3 |
