@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.14.57] - 2026-12-07
+
 ### Added
 
 - Volume 9, Chapter 9 (The proof of Target T5): Section 9.120 (The additive class on cell two for every prime and the frame supremum zero), on issue #724, from the sep2d research notes with the repairs of their referee report. The arithmetic of $\mathbb{Z}[\sqrt2]$ and the split of the $t_1$ side (Lemmas 9.120.1 and 9.120.2). The odd part below $v^*$ (Lemmas 9.120.3 and 9.120.4). On the data of Theorem 9.28.23, for every prime, the peeling stops outside (N1), and every defect step in the class of $r_1t_1^p + r_2t_2^p$ is HR (Theorem 9.120.5). The case $p = 2$ (Corollary 9.120.7) and the case $p$ odd without (ZG) (Corollary 9.120.8). Coincidence of supports inside (N1) (Example 9.120.9). Theorem 9.52.4 and Corollary 9.52.5 over $k(y)$ (Remark 9.120.11). Homogeneous t-coordinates at $D = 0$ (Proposition 9.120.12), the frame line of Q-EG (Corollary 9.120.13) and the case $D = \infty$ in Setting H (Proposition 9.120.14). (SEP) on cell 2 and $\mathrm{Res}(p, 4)$ are not proved.
