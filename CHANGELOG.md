@@ -25,6 +25,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 - Volume 9, Chapter 9: the introduction has a row and a paragraph for Section 9.136, and its paragraph on Section 9.132 points to Section 9.136 for the kind of the candidate base.
 - Volume 9, Section 9.132: the introduction, the Status line of Proposition 9.132.12, Remark 9.132.13, the paragraph after Proposition 9.132.14, open items 2, 3 and 5, items 2 and 4 of "What this section does not prove" and The next step point to Section 9.136 in place of a later analysis.
 
+### Fixed
+
+- `shb check` passes again on the main branch: the map pin in `EDITION` moves to the commit that adds the six works Volume 9 cites in Sections 9.113 to 9.130 (Ig51, Sa53, JvdK, Mat86, Sil09 and Sti), and Section 9.132 drops a word the style check does not allow.
+
 ## [0.14.60] - 2026-12-07
 
 ### Added
