@@ -169,6 +169,11 @@ class TestNumber(Tmp):
                 "**Construction 1.1.4.** u\n\n**Convention 1.1.5.** v\n\n**Lemma 1.1.6.** w")
         self.assertEqual(number.stamp(text, 1, 0), (text, 1))
 
+    def test_worked_example_counts(self):
+        # a worked example takes a number in the same sequence, so the proposition after it is the third
+        text = "## A\n\n**Lemma 1.1.1.** x\n\n**Worked example 1.1.2 (a case).** y\n\n**Proposition 1.1.3.** z"
+        self.assertEqual(number.stamp(text, 1, 0), (text, 1))
+
 
 class TestCheck(Tmp):
     def faults(self):

@@ -125,7 +125,7 @@ Node: SG0V102306 · Lean: none
 
 The construction of Step 3 is the one used in computations: one adjoins, again and again, the $p$-th roots that linear disjointness forces. The hull is monotone in $S$, and $C_K(S) = K$ when $S$ generates $K$. If $K$ is perfect, then $K^p = K$, and Step 1 shows that a subfield is separably placed exactly when it is perfect; so $C_K(S)$ is the perfect closure of $\mathbb F_p(S)$ in $K$ (Exercise 23.5.5).
 
-**Worked example 23.1.8 (a hull in $\mathbb F_p((s))$).** Let $K = \mathbb F_p((s))$, so $K^p = \mathbb F_p((s^p))$ and $K = K^p \oplus K^ps \oplus \dots \oplus K^ps^{p-1}$. Every $z \in K$ has a unique expansion
+**Worked example 23.1.8 (a hull in a Laurent series field).** Let $K = \mathbb F_p((s))$, so $K^p = \mathbb F_p((s^p))$ and $K = K^p \oplus K^ps \oplus \dots \oplus K^ps^{p-1}$. Every $z \in K$ has a unique expansion
 $$z = \sum_{i=0}^{p-1}C_i(z)^ps^i, \qquad C_i(z) \in K;$$
 explicitly, if $z = \sum_nz_ns^n$ with $z_n \in \mathbb F_p$, then $C_i(z) = \sum_mz_{pm+i}s^m$, because $z_n^p = z_n$. The maps $C_i \colon K \to K$ are additive and carry $\mathbb F_p[[s]]$ into itself. For a word $\omega = (i_1, \dots, i_l)$ in the letters $0, \dots, p-1$ put $C_\omega = C_{i_1} \circ \dots \circ C_{i_l}$, with $C_\omega$ the identity for the empty word. Let $y \in \mathbb F_p[[s]]$ be transcendental over $\mathbb F_p(s)$; such $y$ exist because $\mathbb F_p[[s]]$ is uncountable while the algebraic closure of $\mathbb F_p(s)$ in $K$ is countable. We compute $C_K(\{s, y\})$.
 

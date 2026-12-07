@@ -120,7 +120,7 @@ Thuillier proves this for toroidal embeddings, a class that contains snc pairs a
 
 ### E6 computed in full
 
-**Example 7.5.6 (E6: the link of $(\mathbb A^2, (xy))$).** Let $X = \mathbb A^2_k$, $\pi = (xy)$, and use the notation of Example (1) after Definition 7.5.1. We prove the facts listed in Example 2.6.6.
+**Example 7.5.6 (E6: the link of the coordinate cross in $\mathbb A^2$).** Let $X = \mathbb A^2_k$, $\pi = (xy)$, and use the notation of Example (1) after Definition 7.5.1. We prove the facts listed in Example 2.6.6.
 
 (1) *Skeleton and retraction.* The skeleton is $\{w_a : 0 \le a \le 1\}$, homeomorphic to $[0, 1]$ by Theorem 7.5.3(1). For $w$ in the link, $\alpha_1(w) = -\log\lvert x\rvert_w$ and $\alpha_2(w) = -\log\lvert y\rvert_w = 1 - \alpha_1(w)$, so
 $$r(w) = w_{a(w)}, \qquad a(w) = -\log\lvert x\rvert_w,$$

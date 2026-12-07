@@ -350,12 +350,12 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Corollary 23.2.5 | SG0V102309 | none | missing |
 | Proposition 23.2.6 | SG0V10230A | none | missing |
 | Proposition 23.2.7 | SG0V10230B | none | missing |
-| Proposition 23.2.8 | SG0V10230C | none | missing |
-| Proposition 23.2.9 | SG0V10230D | none | missing |
+| Proposition 23.2.9 | SG0V10230C | none | missing |
+| Proposition 23.2.10 | SG0V10230D | none | missing |
 | Proposition 23.3.2 | SG0V10230F | none | missing |
 | Theorem 23.3.3 | SG0V10230G | none | missing |
-| Proposition 23.3.4 | SG0V10230H | none | missing |
-| Theorem 23.3.6 | SG0V10230J | none | missing |
+| Proposition 23.3.5 | SG0V10230H | none | missing |
+| Theorem 23.3.7 | SG0V10230J | none | missing |
 | Proposition 24.1.2 | SG00000018 | `Singularity.Examples.narasimhan` | proved |
 | Theorem 24.2.2 | SG00000015 | `Singularity.moh_bound` | proved |
 | Theorem 24.3.1 | SG0000001T | `Singularity.toric_resolution` | missing |
@@ -366,10 +366,10 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Theorem 24.6.1 | SG0000001G | `Singularity.localUniformization_inseparable` | stated |
 | Theorem 24.6.2 | SG0000001E | `Singularity.localUniformization_abhyankar` | stated |
 | Proposition 24.7.1 | SG0V102404 | none | missing |
-| Theorem 24.7.2 | SG0000001F | `Singularity.localUniformization_three` | stated |
+| Theorem 24.7.3 | SG0000001F | `Singularity.localUniformization_three` | stated |
 | Corollary 25.1.1 | SG0V102501 | none | missing |
 | Corollary 25.1.2 | SG0V102502 | none | missing |
-| Proposition 25.2.3 | SG0V102505 | none | missing |
+| Proposition 25.2.5 | SG0V102505 | none | missing |
 
 **Table D.1.2 (the states by chapter).**
 

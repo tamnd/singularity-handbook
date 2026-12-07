@@ -82,7 +82,7 @@ The proposition needs neither completeness nor the Henselian property: part (a) 
 
 ### Worked example
 
-**Example 3.6.5 (Artin-Schreier towers over $k((x))$).** Let $k$ be a perfect field of characteristic $p$, $K = k((x))$ and $v$ the $x$-adic valuation, with $v(x) = 1$.
+**Example 3.6.5 (Artin-Schreier towers over a Laurent series field).** Let $k$ be a perfect field of characteristic $p$, $K = k((x))$ and $v$ the $x$-adic valuation, with $v(x) = 1$.
 
 *The first level.* Let $a = x^{-1}$, so $m = 1$, and let $\vartheta^p - \vartheta = x^{-1}$. By Proposition 3.6.4(a), $L = K(\vartheta)$ has degree $p$ over $K$, and its valuation $w$, which is unique because $K$ is complete, has $w(\vartheta) = -1/p$ and value group $\frac1p\mathbb Z$. So $L/K$ is totally ramified of degree $p$, and $\vartheta^{-1}$, of value $1/p$, is a uniformizer of $L$. Multiplying the equation by $x$ gives
 $$x\vartheta^p = 1 + x\vartheta,$$
