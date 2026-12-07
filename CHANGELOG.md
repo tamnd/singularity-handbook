@@ -4,6 +4,20 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.1] - 2026-12-08
+
+### Added
+
+- Volume 10, Chapter 11 (Frames and one blowup): Sections 11.5 and 11.6, with the triple induction, notes and exercises. The chapter is complete.
+- Volume 10, Chapter 16 (Defect and thick valuations): Sections 16.7 and 16.8, notes and exercises. The chapter is complete.
+- Volume 10, Chapter 21 (Statement C): Sections 21.3 to 21.5, with the obstacle over imperfect fields, notes and exercises. The chapter is complete.
+- Volume 10, Chapter 24 (Other approaches): Sections 24.6 to 24.9. The chapter is complete.
+- Volume 10, Chapter 22 (Proof of the main theorem): Sections 22.3 to 22.5, with small dimensions, notes and exercises. The chapter is complete.
+
+### Changed
+
+- Volume 10, Chapter 22: Theorem 22.1.1 and its corollaries assume Statement P and a positive answer to Question 8.4.3, and Section 22.1 says that the obstacle to Question 21.3.2 is (H1) and the charts, not the flows.
+
 ## [0.15.0] - 2026-12-08
 
 This release closes milestone M0 of the new Volume 10: Chapters 1, 2 and 8 state the main theorem in its conditional form and reduce it to three local statements, and Chapters 6 and 7 give the blowups and the normalized link that the reduction uses. The Lean side is release 0.11.0 of tamnd/singularity-lean.
