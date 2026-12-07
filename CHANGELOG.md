@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Chapter 9 (The proof of Target T5): Section 9.113 (The reduction of T5 to M at tau = 2 and the class R_bi), on issue #724. It shows that R-CP1, HR-SEP2 and HR-NG2 together are property M at $\tau = 2$, so that T5 is equivalent to M at $\tau = 2$ and M on R_bi for each $m \ge 2$. It also describes the NG bases with $\tau = 2$, proves that a dense henselian subfield of full $p$-degree is relatively algebraically closed with the dense pair criterion at $\tau = 2$, and gives a criterion for the first entries of henselian good pairs.
+
 ## [0.14.54] - 2026-12-07
 
 ### Added
