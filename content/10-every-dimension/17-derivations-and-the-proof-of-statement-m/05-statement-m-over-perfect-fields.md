@@ -1,0 +1,61 @@
+---
+title: Statement M over perfect fields
+nodes: [SG0V10170N, SG0V10170P]
+sources: [NS14, CP08, CP09]
+status: drafted
+drafted_by: writer
+reviewed_by: []
+---
+## Statement M over perfect fields
+
+We now put the pieces together. Corollary 17.4.2 gives local monomialization of every function field in $\Omega$ of transcendence degree at most $n$, and of every field finitely generated over $k$ with a real absolute value trivial on $k$. Theorem 13.1.11 turns local monomialization into the conclusion of Statement M. The result is Statement M over perfect fields, under Statements O, X and T. Recall from Section 8.3 that $\mathrm M_n(k)$ denotes Statement M for function fields of transcendence degree at most $n$ over $k$. A perfect field is F-finite, so Statement M makes sense over it.
+
+### The main theorem of Part IV
+
+**Theorem 17.5.1 (Statement M over perfect fields).** Let $k$ be a perfect field of characteristic $p$, and let $\Omega$ be the field of Chapter 14 for $k$. Assume Statements O and X in every transcendence degree $d \ge 1$, and Statement T. Then Statement M holds over $k$: $\mathrm M_n(k)$ holds for every $n \ge 0$.
+
+Node: SG0V10170N · Lean: none
+
+*Proof.* Let $K/k$ be a function field of transcendence degree $m \le n$, $V$ a valuation ring of $K$ of rank one with $k \subseteq V$, $A \subseteq V$ a finitely generated $k$-algebra with fraction field $K$, and $\Psi \subseteq K^\times$ finite.
+
+*The absolute value.* Since $V$ has rank one, its value group is order isomorphic to a subgroup of $(\mathbb R, +)$ by Hölder's theorem (Section 4.1: archimedean groups embed in $\mathbb R$). Fix such an embedding $v$ of the valuation and put $|g| = e^{-v(g)}$ for $g \in K^\times$ and $|0| = 0$. This is a real absolute value on $K$ with valuation ring $V$. It is trivial on $k$, since $k^\times \subseteq V^\times$, and it is nontrivial, since $V \ne K$. In particular $K$ is not algebraic over $k$: a valuation ring containing $k$ of a field algebraic over $k$ contains every element, because each element is integral over $k$. So $1 \le m \le n$, and $\mathrm M_0(k)$ holds vacuously.
+
+*Local monomialization.* Corollary 17.4.2, applied with $n$, uses Statements O and X in transcendence degree $d$ for $1 \le d \le n - 1$ and Statement $\mathrm T_n$, all of which are assumed. Its last assertion says that $(K, |\cdot|)$ has LM.
+
+*Statement M.* By Theorem 13.1.11, LM of $(K, |\cdot|)$ for an absolute value with valuation ring $V$ gives the conclusion of Statement M for $(K, V)$, the model $A$ and the set $\Psi$: an affine model $B \subseteq V$ containing $A$, whose local ring at the centre $\mathfrak m_V \cap B$ is regular with a regular system of parameters $x_1, \dots, x_r, y_1, \dots, y_c$, where $r = \operatorname{rr}(V)$, such that every element of $\Psi$ is a unit times a Laurent monomial in $x_1, \dots, x_r$. $\square$
+
+The passage from the abstract valued field $(K, |\cdot|)$ to a function field in $\Omega$ is the last sentence of Theorem 14.4.1: an isometric $k$-embedding into $\Omega$ (Proposition 14.1.1(b)), and the invariance of LM under isometric isomorphisms (Proposition 13.1.10(b)). Theorem 17.5.1 is stated, and later used, in this conditional form. Chapter 22 uses it in Theorem 22.1.3, the main theorem over perfect fields with Statements O, X and T in place of Statement M. For a single $n$ the proof uses fewer instances of the Statements; Exercise 17.8.13 asks for the exact list.
+
+### Local uniformization
+
+Statement M with $\Psi = \emptyset$ is local uniformization of rank one valuations. With the reduction to rank one we obtain all valuations.
+
+**Corollary 17.5.2 (local uniformization).** Let $k$ be a perfect field, and assume Statements O, X and T as in Theorem 17.5.1. Let $K/k$ be a function field.
+
+(a) Every valuation ring $V$ of $K$ of rank one with $k \subseteq V$ has local uniformization: every finite subset $S \subseteq V$ lies in a finitely generated $k$-subalgebra $B \subseteq V$ with fraction field $K$ whose local ring at the centre $\mathfrak m_V \cap B$ is regular.
+
+(b) Every valuation ring $V$ of $K$ with $k \subseteq V$ has local uniformization, in the same sense.
+
+Node: SG0V10170P · Lean: none
+
+*Proof.* (a) Write $K = k(\gamma_1, \dots, \gamma_s)$ with all $\gamma_i \ne 0$, and let $\gamma_i' \in \{\gamma_i, \gamma_i^{-1}\}$ be an element lying in $V$, which exists because $V$ is a valuation ring. The algebra $A = k[S, \gamma'_1, \dots, \gamma'_s]$ is finitely generated over $k$, lies in $V$ and has fraction field $K$. Theorem 17.5.1 with this $A$ and $\Psi = \emptyset$ gives a finitely generated $A$-subalgebra $B \subseteq V$ with fraction field $K$ whose local ring at the centre is regular. It contains $S$. This is Corollary 13.1.12, with Corollary 17.4.2 as its hypothesis.
+
+(b) By Theorem 17.5.1, every rank one valuation of every function field over $k$ has local uniformization in the form in which a given finite set of elements of $K^\times$ is made a unit times a monomial in a regular system of parameters. This is the hypothesis of the reduction to rank one, Theorem 13.5.2 of Novacoski and Spivakovsky [NS14], whose conclusion is local uniformization of every valuation of every function field over $k$. $\square$
+
+Part (b) rests on Theorem 13.5.2, which this book cites and does not prove. The residue fields met in the reduction are finitely generated over $k$, so they are function fields over the same perfect field $k$, and Theorem 17.5.1 applies to them.
+
+### What is unconditional
+
+Theorem 17.5.1 is conditional on three Statements. Some cases need none of them.
+
+**Remark 17.5.3 (what is unconditional).** (a) Every function field in $\Omega$ of corank $0$ has LM, in every transcendence degree (Theorem 13.4.5). With Theorem 13.1.11 this gives the conclusion of Statement M for every Abhyankar valuation of a function field over a perfect field, with no Statement assumed.
+
+(b) Every function field of transcendence degree $1$ has LM (Corollary 14.4.3). Here every valuation is discrete, and Statement M is classical.
+
+(c) Fix $d$ and assume $\mathrm{LM}_d(\Omega)$. The proof of Theorem 17.3.2 uses Statements O and X only when a state in case W-out or W-in is reached. If, for a given state, every state that the induction reaches is in case T or has first measure entry $0$, then the proof gives its resolving charts without the Statements. The cases that are met are not known in advance, so we do not state this as a theorem.
+
+(d) For function fields of transcendence degree at most $3$, resolution of singularities of threefolds over perfect fields is known by Cossart and Piltant [CP08, CP09] (Section 1.5), and local uniformization in transcendence degree at most $3$ follows. Theorem 17.5.1 does not reprove it: for $n = 3$ it still uses Statements O and X over bases of transcendence degree $1$ and $2$, and Statement T in transcendence degree $3$.
+
+Statement T is not known through Part IV. As Remark 17.2.10 says, the only approach to it is through Statement F, and Section 19.3 outlines how Statement F should give Statement T (Question 25.2.2). So Statement M over perfect fields, as proved here, depends on Part V as mathematics, even though Part IV uses no result of Part V as text.
+
+There is no new example in this section. The examples of Section 17.4 and the logical chart of Figure 17.4.1 show the whole route: the arc valuation reaches Theorem 15.2.3 in one step, and Figure 17.4.1 shows which inputs a general field needs.
