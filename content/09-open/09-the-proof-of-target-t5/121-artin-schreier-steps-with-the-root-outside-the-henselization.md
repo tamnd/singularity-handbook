@@ -495,14 +495,14 @@ The root $\theta$ lies in $F^h$: its only conjugate is $\theta + 1$, and $\nu(\t
 
 - $h(K_0(Y))$ is not algebraically maximal (Corollary 9.44.3).
 - $h(K_0(\varrho))$ is algebraically maximal, but $h(K_0(\varrho^2))$ is not. Indeed, $\varrho$ is purely inseparable over $K_0(\varrho^2)$, so it is not in the separable extension $L' = h(K_0(\varrho^2))$, and $L'(\varrho) \subseteq H$ is a proper immediate extension of $L'$. So algebraic maximality of a first entry is not stable under the Frobenius map.
-- $h(K_0(z)) = h(K_0(\zeta))$, by the Hensel argument of Corollary 9.121.29. Whether this field is algebraically maximal is open. No current tool decides it.
+- $h(K_0(z)) = h(K_0(\zeta))$, by the Hensel argument of Corollary 9.121.29. This field is algebraically maximal (Corollary 9.129.6, part 1). The proof there uses a base change by $u^{1/2}$ and a descent lemma, and not the criteria of Section 9.33 for the generator $z$.
 
 ### What stays open
 
 1. The one-step reduction. Is every field of (O2), or every field of cell 4 with $\tau = 2$, a step of degree two over a base of cell at most 3 with $\tau = 2$? By Proposition 9.121.30 the question for an (O2) datum is whether $h(K_0(t_1, z))$ or $h(K_0(t_2, \varphi(t_1)))$ contains a field of cell at most 3.
 2. The three pairs $(t_1, \zeta)$, $(z, t_1)$ and $(t_2, \varphi(t_1))$ of an (O2) datum: can one of them be good? Is $Y \in h(K_0(t_1, z))$?
 3. The existence of a base of kind (O-b) with $\tau = 2$.
-4. Whether $h(K_0(z)) = h(K_0(\zeta))$ is algebraically maximal for the fields of Theorem 9.34.8.
+4. Whether $h(K_0(z)) = h(K_0(\zeta))$ is algebraically maximal for the fields of Theorem 9.34.8. Settled: it is algebraically maximal (Corollary 9.129.6).
 5. The step $f = ct_2t_1^3$ over a datum of Test 2 type with $\nu(c) > 5\sqrt2 + 2$, for example $\nu(c) = 8 + \sqrt2$, and with $\nu(c) \ge 7\sqrt2$. An HGP is known, but the cell is not.
 6. Steps of kind (O-a) that are not rational over $K_0(w)$: positive genus, conics with no $K$-point, and extensions that are not conservative.
 7. Whether an immediate model step $f = ct_2t_1^2$ with $\operatorname{osc}_{\Lambda_0}(f) \le 0$ exists. Its cell is settled by Theorem 9.121.21.
@@ -526,7 +526,7 @@ The root $\theta$ lies in $F^h$: its only conjugate is $\theta + 1$, and $\nu(\t
 3. It does not decide whether the three pairs of Proposition 9.121.30 can be good, or whether $Y \in h(K_0(t_1, z))$.
 4. It does not find a base of kind (O-b), and it does not show that none exists.
 5. It does not decide the cell of the step $f = ct_2t_1^3$ for $\nu(c) > 5\sqrt2 + 2$, or of the steps of kind (O-a) that are not rational over $K_0(w)$.
-6. It does not decide whether $h(K_0(z))$ is algebraically maximal for the fields of Theorem 9.34.8.
+6. It does not decide whether $h(K_0(z))$ is algebraically maximal for the fields of Theorem 9.34.8. Section 9.129 decides it: the field is algebraically maximal (Corollary 9.129.6).
 7. It does not use twists of higher degree or an independent defect, and it does not claim that they help.
 8. It does not formalize any statement in Lean.
 
