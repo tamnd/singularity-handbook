@@ -138,7 +138,7 @@ The patching argument of Chapter 10 works with families of models parametrized b
 
 Put $L_S = \{z \in \mathcal L(A_S) : |t_v|_z \ge e^{-N_v} \text{ for all } v \in S\}$. For $S \subseteq S'$ let $p_{S'S} : L_{S'} \to L_S$ be the restriction of the map induced by the projection $X_{S'} \to X_S$. For $v \in S$ let $\ell_v = \log|(t_v) + \pi^{N_v}|$.
 
-Node: SG0V101106 · Lean: none
+Node: SG0V101106 · Lean: `Singularity.LinkFrame.CubeFrame`
 
 We check that $A_S$ is a link frame and compute its invariants. Write $K_S = K(t_v : v \in S)$ for the function field of $X_S$.
 
@@ -180,7 +180,7 @@ $$
 W\hat R = \sigma(\Xi_{x'})\hat R, \qquad \sigma(f) = \Phi(f)|_{\varepsilon_l = b_l}.
 $$
 
-Node: SG0V101107 · Lean: none
+Node: SG0V101107 · Lean: `Singularity.LinkFrame.StableChartRel`
 
 The substitution $\varepsilon_l \mapsto b_l$ is a continuous ring homomorphism $R[[\varepsilon_1, \dots, \varepsilon_q]] \to \hat R$, because the $b_l$ lie in $\mathfrak m_R\hat R$. In words, near the centre of $z$ the ideal $W$ is a translate of $\Xi$ along the flows, by amounts smaller than their radii. The case $q = 0$ gives $\rho(\Xi, \Xi; z)$ for every $z$ at which $\Xi$ is good.
 

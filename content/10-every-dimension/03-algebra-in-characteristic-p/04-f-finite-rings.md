@@ -51,7 +51,9 @@ The first theorem of Kunz characterizes regularity by Frobenius. It is the reaso
 
 **Theorem 3.4.3 (Kunz [Kunz69, Theorem 2.1]).** A Noetherian ring $A$ of characteristic $p$ is regular if and only if $F_A$ is flat.
 
-Node: SG0000000N · Lean: `Singularity.Algebra.isRegularRing_iff_flat_frobenius`
+Node: SG0000000N · Lean: `Singularity.Algebra.isRegularLocalRing_iff_flat_frobenius`
+
+Lean: for a Noetherian ring that need not be local, `Singularity.Algebra.isRegularRing_iff_flat_frobenius`.
 
 For F-finite regular local rings the next theorem proves the flatness directly and gives an explicit basis. It is the form in which the theorem is used in this book: Frobenius of a regular F-finite local ring is free, with a basis of monomials in a regular system of parameters and in lifts of a $p$-basis of the residue field.
 

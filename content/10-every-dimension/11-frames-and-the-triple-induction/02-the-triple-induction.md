@@ -34,7 +34,7 @@ $$
 $$
 where $n(A)$ is the effective dimension and $j(A)$ the torus rank (Definition 11.1.1), and $m(A)$ the codimension (Definition 11.1.10).
 
-Node: SG0V10110D · Lean: none
+Node: SG0V10110D · Lean: `Singularity.LinkFrame.mu`
 
 By Definition 11.1.10 and Lemma 11.1.2(4), $0 \le m(A) \le n(A) + j(A) = \dim X$.
 
@@ -106,13 +106,13 @@ The hypotheses P1 to P8 of Chapter 10 have to be checked for the patching system
 - (f) (codimension zero) If $m(A) = 0$ and $A$ has property (R) at every valuative point of $\mathcal L(A)$, then $\mathcal G(A)$ satisfies P5 and P7.
 - (g) (closure frames) If every $B \in \mathcal B_{\mathrm{cl}}(A)$ has global property (R), then $\mathcal G(A)$ satisfies P6.
 
-Node: SG0V10110G · Lean: none
+Node: SG0V10110G · Lean: `Singularity.FramePatchingInDim`
 
 Here P4 and P8 *hold at* a point $w \in \mathcal L(A) = L_\emptyset$ if their conclusions hold for this $w$ and all choices of the other data. Parts (b) to (g) are Questions 11.3.4, 11.3.5, 11.4.2, 11.4.6, 11.4.7 and 11.4.9, where each part is discussed with the construction that is expected to prove it. Statement P is open: no part of it is proved in this book, and we take no view on it beyond what those discussions say. By Proposition 11.2.3(3), every member of $\mathcal B_{\mathrm{rd}}(A)$ or $\mathcal B_{\mathrm{cl}}(A)$ has invariant smaller than $\mu(A)$, and this is all the induction uses about the two classes. The round frames of Definition 11.4.5 are meant to be members of $\mathcal B_{\mathrm{rd}}(A)$, and the example after Proposition 11.2.3 shows that in their simplest form they are not; the closure frames of Definition 11.4.8 are meant to be members of $\mathcal B_{\mathrm{cl}}(A)$, which by Proposition 11.2.3(2) comes down to $m(Z) \le m(A)$.
 
 **Theorem 11.2.4 (global property (R) for all frames).** Let $k$ be an F-finite field and $n \ge 0$, and assume Statement $\mathrm P_n(k)$. If every link frame $A$ over $k$ with $n(A) \le n$ has property (R) at every valuative point of $\mathcal L(A)$ (Definition 8.4.1), then every link frame $A$ over $k$ with $n(A) \le n$ has global property (R).
 
-Node: SG0V10110F · Lean: none
+Node: SG0V10110F · Lean: `Singularity.GlobalROfPropertyRAtFFiniteInDim`, `Singularity.hasGlobalR_of_hasPropertyRAt`
 
 The hypothesis is about property (R) at points, the local property of Definition 8.4.1, and the conclusion is global property (R) of Definition 11.1.9. Question 8.4.3 and its discussion in Chapter 8 explain how property (R) at points is to follow from Statements M, F and C, and Chapter 12 deduces the one blowup theorem from the conclusion (Section 12.3). The proof is given at the end of Section 11.4; it uses nothing from Chapter 12. Its shape is as follows. Let $\mathcal F$ be the class of link frames $A$ over $k$ with $n(A) \le n$, and $P(A)$ the statement that $A$ has global property (R). Lemma 11.2.1 reduces the theorem to the induction step: if every $B \in \mathcal F$ with $\mu(B) <_{\mathrm{lex}} \mu(A)$ has global property (R), so does $A$. The members of $\mathcal B_{\mathrm{rd}}(A)$ and $\mathcal B_{\mathrm{cl}}(A)$ lie in $\mathcal F$ and are smaller than $A$, so the induction hypothesis and the hypothesis of the theorem apply to them, and Statement P together with the proved parts of Sections 11.3 and 11.4 gives P1 to P8 for $\mathcal G(A)$. Theorem 10.2.1 then gives global property (R) of $A$.
 

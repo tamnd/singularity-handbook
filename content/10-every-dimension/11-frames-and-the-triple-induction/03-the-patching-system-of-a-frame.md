@@ -39,7 +39,7 @@ $$
 $$
 - $\rho$ is the stable chart relation of Definition 11.1.8.
 
-Node: SG0V10110H · Lean: none
+Node: SG0V10110H · Lean: `Singularity.LinkFrame.FrameSystem`
 
 The point $\tilde\eta_s(z)$ is the Gauss point of $z$ on the normalized blowup of $s$, scaled back to the normalization $|\pi| = e^{-1}$ of $L_S$; Proposition 11.3.2(1) shows that it lies in $L_S$, so the condition $\lambda(\tilde\eta_s(z)) = \lambda(z)$ makes sense, and that for $\lambda = q\log|J|$ it says $s \rhd_z J$. We define $\mathrm{Vis}$ through the function $\lambda$ and not through the ideal $J$ because one function has many presentations: $\log|J| = \frac12\log|J^2|$, and $\log|J| = \log|\bar J|$ for the integral closure $\bar J$ when $\bar J$ is stable. With the definition above, $\mathrm{Vis}_s(\lambda)$ depends only on $\lambda$, and nothing has to be checked. The rational multiples are in $\Phi_S$ because (D2) asks for them; the logarithms of norms of stable ideals alone are closed only under positive integer multiples, $\log|J^m| = m\log|J|$. By (D2) and Definition 10.1.2 the set $\mathrm{Val}(s)$ should be $\mathrm{Vis}_s(0)$, and it is, since the condition is empty for $\lambda = 0$. For $S = \emptyset$ we have $L_\emptyset = \mathcal L(A)$, and $\mathrm{Vis}_s(q\log|J|)$ is the set of points of the link at which $s$ controls $J$ in the sense of Definition 9.2.3.
 
@@ -90,7 +90,7 @@ Axiom (V5) asks that $p_{ST}^{-1}\mathrm{Vis}_s(\lambda) \subseteq \mathrm{Vis}_
 
 **Proposition 11.3.3 (P3 for frames).** Let $A$ be a link frame and $D = \max(1, n(A) + j(A))$. For every $w \in L_\emptyset = \mathcal L(A)$, the $\mathbb Q$-vector space $\{\psi(w) : \psi \in \mathrm{PL}_\emptyset\}$ has dimension at most $D$. So $\mathcal G(A)$ satisfies P3 with this $D$.
 
-Node: SG0V10110K · Lean: none
+Node: SG0V10110K · Lean: `Singularity.LinkFrame.FrameSystem.rationalRank`
 
 *Proof.* Let $w \in \mathcal L(A)$ with centre $x$ and support point $\xi$, and let $\mathfrak p \subseteq \mathcal O_{X,x}$ be the kernel of $|\cdot|_w$. The seminorm induces an absolute value on $\kappa(\xi) = \operatorname{Frac}(\mathcal O_{X,x}/\mathfrak p)$, trivial on $k$ (Section 11.1), and $v = -\log|\cdot|_w$ is a valuation of $\kappa(\xi)$ with values in $\mathbb R$, trivial on $k$. Let $\Gamma \subseteq \mathbb R$ be its value group. Let $J$ be a stable ideal with generators $f_1, \dots, f_r$ at $x$. Then $|J|_w = \max_i|f_i|_w = |f_i|_w$ for some $i$ (Proposition 7.1.6), and $|J|_w > 0$ because $J$ contains a power of $\pi$ and $|\pi|_w = e^{-1}$. So $f_i \notin \mathfrak p$, its image in $\kappa(\xi)$ is nonzero, and $\log|J|_w = -v(f_i) \in \Gamma$. Every $\psi = \alpha - \beta \in \mathrm{PL}_\emptyset$ is a difference of rational multiples of such logarithms, so $\psi(w)$ lies in the $\mathbb Q$-span $\mathbb Q\Gamma \subseteq \mathbb R$, whose dimension is the rational rank $\operatorname{rr}(v)$. The field $\kappa(\xi)$ is finitely generated over $k$, because $X$ is of finite type, so Abhyankar's inequality (Theorem 4.3.2) gives
 $$
@@ -125,7 +125,7 @@ This is part (c) of Statement P. In P2 a model $\Xi$ of $A_{S \sqcup \{v\}}$ is 
 
 **Proposition 11.3.6 (global property (R) from patching).** Let $A$ be a link frame. If $\mathcal G(A)$ is a patching system and satisfies P1 to P8 for some $D \ge 1$, then $A$ has global property (R).
 
-Node: SG0V10110P · Lean: none
+Node: SG0V10110P · Lean: `Singularity.LinkFrame.FrameSystem.hasGlobalR`
 
 *Proof.* Let $J$, $a$, $b$, $I_0$ and $0 < x' < x$ be as in Definition 11.1.9. Put $\lambda = \log|J|$, $\alpha = \log|a|$ and $\beta = \log|b|$, elements of $\Phi_\emptyset$, and $s_0 = I_0 \in M_\emptyset$. The set $\{w : |a|_w \le x|b|_w\}$ is $\{\alpha - \beta \le \log x\}$. By hypothesis, each of its points has an open neighbourhood on which $I_0$ controls $J$, $a$ and $b$, that is, an open neighbourhood contained in $\mathrm{Vis}_{s_0}(\lambda) \cap \mathrm{Vis}_{s_0}(\alpha) \cap \mathrm{Vis}_{s_0}(\beta)$ (Proposition 11.3.2(1) with $S = \emptyset$). Hence
 $$

@@ -12,7 +12,7 @@ With the local hypothesis fixed, we can state the theorem that Part III proves. 
 
 **Theorem 8.5.1 (reduction theorem).** Let $k$ be an F-finite field of characteristic $p$ and $n \ge 0$, and assume Statement $\mathrm P_n(k)$ (Section 11.2). Assume further that every link frame $A$ over $k$ with $n(A) \le n$ has property (R) at every valuative point of $\mathcal L(A)$. Then $\mathrm{OB}_n(k)$ holds. In addition, for every pair $(X, B)$ over $k$ with $\dim X \le n$ and every coherent ideal $I \subseteq \mathcal O_X$ with $V(I) \subseteq B$, the strong resolution $J$ can be chosen so that, with $\sigma \colon W = \operatorname{Bl}_J X \to X$, the ideal $I\mathcal O_W$ is invertible and is generated at every point of $W$ by a monomial in local equations of the components of $\sigma^{-1}(B)$.
 
-Node: SG0V10080N · Lean: none
+Node: SG0V10080N · Lean: `Singularity.ReductionFFiniteInDim`, `Singularity.oneBlowup_of_propertyRAt`
 
 *Proof.* Let $(X, B)$ be a pair over $k$ with $\dim X \le n$, and let $I \subseteq \mathcal O_X$ be a coherent ideal with $V(I) \subseteq B$. For the first assertion take $I = \mathcal O_X$.
 
