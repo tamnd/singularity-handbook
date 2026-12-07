@@ -24,11 +24,11 @@ Rings are commutative and Noetherian unless the contrary is said, and $p$ is a p
 
 (b) If $A$ is regular of dimension $m$ and $x_1, \dots, x_m$ is a regular system of parameters, this map is an isomorphism for every coefficient field $C$, so $A \cong \kappa[[X_1, \dots, X_m]]$.
 
-*Reference:* [Coh46]; [Mat, Theorem 28.3] for the existence of coefficient fields, and [Mat, Sections 28 and 29] for the rest. In characteristic $p$ the existence of a coefficient field is also proved in the text, as Theorem 3.5.3(a). The notes to Chapter 21 cite part (b) as [[Mat86, Theorem 29.7]]{.unproved latex-cmd="hbwarn"}. *Used in:* Theorem 3.5.2; Sections 3.4, 3.5, 4.4, 7.2, 9.1, 16.4, 17.6, 18.4 and 19.2.
+*Reference:* [Coh46]; [Mat, Theorem 28.3] for the existence of coefficient fields, and [Mat, Sections 28 and 29] for the rest. In characteristic $p$ the existence of a coefficient field is also proved in the text, as Theorem 3.5.3(a). The notes to Chapter 21 cite part (b) as [Mat86, Theorem 29.7]. *Used in:* Theorem 3.5.2; Sections 3.4, 3.5, 4.4, 7.2, 9.1, 16.4, 17.6, 18.4 and 19.2.
 
 **A.1.4 (separating transcendence bases).** Let $K/k$ be a finitely generated field extension. If $K/k$ is separable, it has a separating transcendence basis: a transcendence basis $t_1, \dots, t_n$ such that $K/k(t_1, \dots, t_n)$ is finite separable. In particular this holds whenever $k$ is perfect.
 
-*Reference:* [Mac39]; [[Mat, Theorem 26.2]]{.unproved latex-cmd="hbwarn"} and [Mat, Section 26]. *Used in:* Proposition 13.4.2; Sections 13.4 and 17.1. Section 3.2 mentions the result and does not use it.
+*Reference:* [Mac39]; [Mat, Theorem 26.2] and [Mat, Section 26]. *Used in:* Proposition 13.4.2; Sections 13.4 and 17.1. Section 3.2 mentions the result and does not use it.
 
 **A.1.5 (differentials of a field extension).** Let $K/k$ be a finitely generated field extension. Then $\dim_K\Omega_{K/k} \ge \operatorname{trdeg}_kK$, with equality if and only if $K/k$ is separably generated. If $W_1, \dots, W_s$ is a separating transcendence basis of $K/k$, then $dW_1, \dots, dW_s$ is a basis of $\Omega_{K/k}$.
 
@@ -38,7 +38,7 @@ Rings are commutative and Noetherian unless the contrary is said, and $p$ is a p
 $$0 \to \mathfrak m_R/\mathfrak m_R^2 \to \Omega_{R/k} \otimes_R \kappa \to \Omega_{\kappa/k} \to 0$$
 is exact.
 
-*Reference:* [[Mat, Theorem 26.9]]{.unproved latex-cmd="hbwarn"} for the first statement; the second then follows from [Mat, Theorem 25.2]. *Used in:* Lemma 13.3.3; Section 13.3.
+*Reference:* [Mat, Theorem 26.9] for the first statement; the second then follows from [Mat, Theorem 25.2]. *Used in:* Lemma 13.3.3; Section 13.3.
 
 **A.1.7 (quasi-excellent schemes).** Let $X$ be a quasi-excellent Noetherian scheme.
 
@@ -50,7 +50,7 @@ is exact.
 
 In particular every scheme of finite type over a field, and every scheme of finite type over an F-finite Noetherian ring (by A.1.2), has these properties. For schemes of finite type over a field, (b) is the classical finiteness theorem of Emmy Noether.
 
-*Reference:* [EGA4-7, Scholie 7.8.3], [Mat, Section 32]; Sections 8.1 and 22.1 cite (a) as [EGA4, 7.8.3], and Section 12.2 cites (b) as [EGA4-7, 7.8.3]. For Noether's theorem, [[Eis95, Corollary 13.13]]{.unproved latex-cmd="hbwarn"}. *Used in:* Theorem 6.2.4; Sections 1.1, 6.2, 7.3, 8.1, 8.2, 12.2, 22.1 and 22.3.
+*Reference:* [EGA4-7, Scholie 7.8.3], [Mat, Section 32]; Sections 8.1 and 22.1 cite (a) as [EGA4, 7.8.3], and Section 12.2 cites (b) as [EGA4-7, 7.8.3]. For Noether's theorem, [Eis95, Corollary 13.13]. *Used in:* Theorem 6.2.4; Sections 1.1, 6.2, 7.3, 8.1, 8.2, 12.2, 22.1 and 22.3.
 
 **A.1.8 (miracle flatness).** Let $(A, \mathfrak m_A) \to (B, \mathfrak m_B)$ be a local homomorphism of Noetherian local rings, with $A$ regular and $B$ Cohen-Macaulay. If $\dim B = \dim A + \dim B/\mathfrak m_AB$, then $B$ is flat over $A$.
 
@@ -62,7 +62,7 @@ In particular every scheme of finite type over a field, and every scheme of fini
 
 (b) If $A$ and the closed fibre $B/\mathfrak m_AB$ are regular, then $B$ is regular.
 
-*Reference:* [Mat, Theorem 23.7]; see also [[Stacks, Tags 031E and 07NG]]{.unproved latex-cmd="hbwarn"}. *Used in:* (a) in Proposition 6.4.4; Sections 6.4, 13.3 and 23.1.
+*Reference:* [Mat, Theorem 23.7]; see also [Stacks, Tags 031E and 07NG]. *Used in:* (a) in Proposition 6.4.4; Sections 6.4, 13.3 and 23.1.
 
 **A.1.10 (Serre's criterion).** A Noetherian ring is normal if and only if it satisfies Serre's conditions $(\mathrm R_1)$ and $(\mathrm S_2)$. In particular a Cohen-Macaulay ring, for example a hypersurface, that is regular in codimension one is normal.
 
@@ -70,15 +70,15 @@ In particular every scheme of finite type over a field, and every scheme of fini
 
 **A.1.11 (normality under flat maps with normal fibres).** Let $A \to B$ be a flat homomorphism of Noetherian rings. If $A$ is normal and the fibre ring $B \otimes_A \kappa(\mathfrak p)$ is normal for every prime $\mathfrak p$ of $A$, then $B$ is normal. In particular a scheme smooth over a normal scheme is normal, and a polynomial ring over a normal Noetherian domain is normal.
 
-*Reference:* [[Mat, Theorem 23.9 and the Corollary to it]]{.unproved latex-cmd="hbwarn"}. *Used in:* Sections 6.2 and 11.1.
+*Reference:* [Mat, Theorem 23.9 and the Corollary to it]. *Used in:* Sections 6.2 and 11.1.
 
 **A.1.12 (a criterion for étale maps).** Let $(A, \mathfrak m_A) \to (B, \mathfrak m_B)$ be a flat local homomorphism of Noetherian local rings, essentially of finite type, such that $\mathfrak m_AB = \mathfrak m_B$ and the residue field extension is finite and separable. Then $B$ is essentially étale over $A$.
 
-*Reference:* [[EGA4, Théorème 17.6.1]]{.unproved latex-cmd="hbwarn"}. *Used in:* Lemma 13.3.3; Section 13.3.
+*Reference:* [EGA4, Théorème 17.6.1]. *Used in:* Lemma 13.3.3; Section 13.3.
 
 **A.1.13 (local structure of étale maps).** Let $A \to B$ be an étale ring homomorphism and $\mathfrak q$ a prime of $B$. Then there is $g \in B \setminus \mathfrak q$ such that $B_g$ is standard étale over $A$: $B_g \cong (A[X]/(G))_h$ with $G \in A[X]$ monic and the derivative $G'$ invertible in $(A[X]/(G))_h$. In particular a local ring that is essentially étale over $A$ is a localization of $A[\theta]$ for an element $\theta$ that is a simple root of a monic polynomial over $A$.
 
-*Reference:* [[EGA4, Théorème 18.4.6]]{.unproved latex-cmd="hbwarn"}, [[Stacks, Tag 00UE]]{.unproved latex-cmd="hbwarn"}. *Used in:* Lemma 13.3.3; Section 13.3.
+*Reference:* [EGA4, Théorème 18.4.6], [Stacks, Tag 00UE]. *Used in:* Lemma 13.3.3; Section 13.3.
 
 **A.1.14 (Rees valuations are minimal).** Let $A$ be a quasi-excellent Noetherian domain and $I \neq 0$ an ideal with Rees valuations $v_1, \dots, v_s$. No proper subset of $\{v_1, \dots, v_s\}$ has the property that $f \in \overline{I^n}$ if and only if $v_j(f) \ge n\,v_j(I)$ for all $j$.
 
@@ -86,16 +86,16 @@ In particular every scheme of finite type over a field, and every scheme of fini
 
 **A.1.15 (integral closure of graded rings).** Let $A \subseteq B$ be rings graded by $\mathbb N$, with $A$ a graded subring of $B$. Then the integral closure of $A$ in $B$ is a graded subring of $B$.
 
-*Reference:* [[HS, Proposition 5.2.1]]{.unproved latex-cmd="hbwarn"}. *Used in:* Section 12.2.
+*Reference:* [HS, Theorem 2.3.2]. *Used in:* Section 12.2.
 
 **A.1.16 (dominating discrete valuation rings).** Let $R$ be a Noetherian local domain that is not a field. Then there is a discrete valuation ring of the fraction field of $R$ that dominates $R$.
 
-*Reference:* [[EGA2, (7.1.7)]]{.unproved latex-cmd="hbwarn"}. *Used in:* Sections 6.2 and 8.2.
+*Reference:* [EGA2, (7.1.7)]. *Used in:* Sections 6.2 and 8.2.
 
 **A.1.17 (Zariski's product theorem).** Let $A$ be a two-dimensional regular local ring. A product of integrally closed ideals of $A$ is integrally closed.
 
-*Reference:* [ZS2, Appendix 5]; [[HS, Theorem 14.4.4]]{.unproved latex-cmd="hbwarn"}. *Used in:* Proposition 6.4.6, part 3; Section 6.4.
+*Reference:* [ZS2, Appendix 5]; [HS, Theorem 14.4.4]. *Used in:* Proposition 6.4.6, part 3; Section 6.4.
 
 **A.1.18 (polynomial rings over normal domains).** If $A$ is a normal domain, then every polynomial ring $A[x_1, \dots, x_n]$ and every localization of it is a normal domain.
 
-*Reference:* [[Stacks, Tag 00H1]]{.unproved latex-cmd="hbwarn"}. *Used in:* Proposition 6.4.4, part 3; Section 6.4.
+*Reference:* [Stacks, Tag 00H1]. *Used in:* Proposition 6.4.4, part 3; Section 6.4.

@@ -36,7 +36,7 @@ Rings are Noetherian, and $(A, \mathfrak m, \kappa)$ is a local ring.
 | the dimension formula for a domain finitely generated over a field | [Mat, Theorem 15.6] | 9.1, 22.3 |
 | a regular sequence in a local ring stays regular after permutation | [Mat, Theorem 16.3] | 6.3 |
 | in a Cohen-Macaulay local ring, $\operatorname{ht}I + \dim A/I = \dim A$ for every ideal $I$ | [Mat, Theorem 17.4] | 3.3, 6.3, 7.2 |
-| a regular local ring is Cohen-Macaulay | [[Mat, Theorem 17.8]]{.unproved latex-cmd="hbwarn"} | 6.3, 7.2 |
+| a regular local ring is Cohen-Macaulay | [Mat, Theorem 17.8] | 6.3, 7.2 |
 | a localization of a regular local ring at a prime is regular | [Mat, Theorem 19.3] | 6.3 |
 | a regular local ring is integrally closed | [Mat, Theorem 19.4] | 1.1 |
 | a polynomial ring over a regular ring is regular | [Mat, Theorem 19.5] | 6.3, 11.1 |

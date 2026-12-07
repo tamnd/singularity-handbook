@@ -8,7 +8,7 @@ reviewed_by: []
 ---
 ## Log regular rings and toric geometry
 
-The book works with log regular local rings in the chart form of Definition 9.1.1, which is Kato's definition [[Kat94, (2.1)]]{.unproved latex-cmd="hbwarn"} written with a chart $(Q, e)$. In Kato's language the log structure of a log regular scheme is the sheaf of functions that are units off the boundary [[Kat94, (11.6)]]{.unproved latex-cmd="hbwarn"}, so the two definitions describe the same rings. Section 6.3 uses the same notion for a local ring and an ideal $\pi$. The first four entries below are the results of Kato and Nizioł that the book takes from this theory; the last two are facts on monoids and cones from toric geometry.
+The book works with log regular local rings in the chart form of Definition 9.1.1, which is Kato's definition [Kat94, (2.1)] written with a chart $(Q, e)$. In Kato's language the log structure of a log regular scheme is the sheaf of functions that are units off the boundary [Kat94, (11.6)], so the two definitions describe the same rings. Section 6.3 uses the same notion for a local ring and an ideal $\pi$. The first four entries below are the results of Kato and Nizioł that the book takes from this theory; the last two are facts on monoids and cones from toric geometry.
 
 **A.3.1 (Kato's theorem on log regular rings).** Let $R$ be a Noetherian local ring that is log regular for an ideal $\pi$.
 
@@ -20,19 +20,19 @@ The book works with log regular local rings in the chart form of Definition 9.1.
 
 **A.3.2 (charts spread out).** Let $W$ be a normal integral scheme of finite type over an F-finite field and $\pi$ a nonzero coherent ideal on $W$. If $\mathcal O_{W,x}$ is log regular for $\pi$ with chart $(Q, e)$, then there is an open neighbourhood $V$ of $x$ such that for every $z \in V$ the ring $\mathcal O_{W,z}$ is log regular for $\pi$ and every boundary section of $\mathcal O_{W,z}$ has the form $u\,e^a$ with $u$ a unit of $\mathcal O_{W,z}$ and $a \in Q$.
 
-*Reference:* [[Niz06, Section 4]]{.unproved latex-cmd="hbwarn"}, [[Kat94, (11.6)]]{.unproved latex-cmd="hbwarn"}. *Used in:* Proposition 9.1.2(a); Sections 9.1, 9.3, 12.1 and 12.3.
+*Reference:* [Niz06, Proposition 2.6], [Kat94, (11.6)]. *Used in:* Proposition 9.1.2(a); Sections 9.1, 9.3, 12.1 and 12.3.
 
 **A.3.3 (normalized blowups of boundary ideals).** Let $R = \mathcal O_{W,x}$ be as in A.3.2, log regular for $\pi$ with chart $(Q, e)$. Let $\mathfrak a$ be a coherent ideal on a neighbourhood of $x$ generated at $x$ by boundary sections, and $R'$ the local ring of a point of the normalized blowup $\operatorname{Bl}^\nu_{\mathfrak a}W$ over $x$. Then $R'$ is log regular for $\pi R'$, every boundary section of $R'$ has the form $u\,e^c$ with $u$ a unit of $R'$ and $c \in Q^{\mathrm{gp}}$, and $R'$ is a localization of the subring $R[e^c : c \in Q^{\mathrm{gp}},\ e^c \in R']$ of the function field.
 
-*Reference:* [[Kat94, (10.3)]]{.unproved latex-cmd="hbwarn"}. *Used in:* Proposition 9.1.2(c); Sections 9.1, 9.3, 12.1 and 12.3.
+*Reference:* [Kat94, (10.3)]; the normalized blowup is identified with the log blowup in [Niz06, Proposition 4.3 and Theorem 4.7]. *Used in:* Proposition 9.1.2(c); Sections 9.1, 9.3, 12.1 and 12.3.
 
 **A.3.4 (the toric step).** Let $Y$ be a scheme of finite type over a field $k$ whose connected components are integral, and $\pi$ an invertible ideal on $Y$ such that $Y$ is log regular for $\pi$ at every point of $V(\pi)$ and regular at every other point. Then there is a coherent ideal $I'$ on $Y$, generated near every point by boundary sections, with $\pi \subseteq \sqrt{I'}$, such that $Y' = \operatorname{Bl}^\nu_{I'}Y$ is regular and $V(\pi\mathcal O_{Y'})$ with its reduced structure is an snc divisor in the sense of Definition 8.1.1.
 
-*Reference:* [[Kat94, Sections 9 and 10]]{.unproved latex-cmd="hbwarn"}, [[Niz06, Section 5]]{.unproved latex-cmd="hbwarn"}. The text states the general form, for a Noetherian scheme log regular for $\pi$ at every point, as Theorem 6.5.6, and proves it for a toric variety with its boundary as Corollary 6.5.4. *Used in:* Theorem 12.1.3; Sections 6.5, 12.1, 12.3, 22.1 and 24.3.
+*Reference:* [Kat94, Sections 9 and 10], [Niz06, Section 5]. The text states the general form, for a Noetherian scheme log regular for $\pi$ at every point, as Theorem 6.5.6, and proves it for a toric variety with its boundary as Corollary 6.5.4. *Used in:* Theorem 12.1.3; Sections 6.5, 12.1, 12.3, 22.1 and 24.3.
 
 **A.3.5 (normal monoid algebras).** Let $Q$ be a finitely generated submonoid of a lattice $\mathbb Z^n$ that is saturated, that is, $Q = Q^{\mathrm{gp}} \cap \sigma$ for a rational polyhedral cone $\sigma$. Then the monoid algebra $k[Q]$ over a field $k$ is a normal domain.
 
-*Reference:* [[Ful93, Section 2.1]]{.unproved latex-cmd="hbwarn"}. For the monoids $S_\sigma$ of Definition 6.4.1, and over a normal domain, this is proved in Proposition 6.4.4, part 3. *Used in:* Section 9.3, in a worked example.
+*Reference:* [Ful93, Section 2.1]. For the monoids $S_\sigma$ of Definition 6.4.1, and over a normal domain, this is proved in Proposition 6.4.4, part 3. *Used in:* Section 9.3, in a worked example.
 
 **A.3.6 (rational polyhedral cones).** Let $N$ be a lattice, $M$ its dual, and $\sigma \subseteq N_{\mathbb R}$ a rational polyhedral cone.
 
