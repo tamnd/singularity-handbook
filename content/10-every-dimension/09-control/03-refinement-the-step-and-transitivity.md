@@ -1,6 +1,6 @@
 ---
 title: Refinement, the step and transitivity
-nodes: [SG0V10090D, SG0V10090E, SG0V10090F, SG0V10090G, SG0V10090H, SG0V10090I, SG0V10090J]
+nodes: [SG0V10090D, SG0V10090E, SG0V10090F, SG0V10090G, SG0V10090H, SG0V10090R, SG0V10090J]
 sources: [Kat94, Ful93]
 status: drafted
 drafted_by: writer
@@ -112,7 +112,7 @@ The lemma does not ask $\varphi$ to be local or injective. We use it for inclusi
 
 **Proposition 9.3.7 (transitivity).** Let $t$, $s$ and $J$ be admissible and $w \in \mathcal L$. If $t \rhd_w s$ and $s \rhd_w J$, then $t \rhd_w J$.
 
-Node: SG0V10090I · Lean: none
+Node: SG0V10090R · Lean: none
 
 *Proof.* The local ring $R_t$ is log regular because $t \rhd_w s$, and $R_s$ is log regular because $s \rhd_w J$. Let $t' = \operatorname{step}(t, s)$. By Proposition 9.3.5, $sR_{t'}$ is principal, so $s\mathcal O_{X_{t'}}$ is invertible on an open neighbourhood $W$ of the centre of $w$ on $X_{t'}$. The scheme $W$ is normal and integral and $W \to X$ is birational, so by Proposition 6.2.5(2) it factors through $X_s$, and as at the start of the section we get an inclusion $R_s \subseteq R_{t'}$ to which Lemma 9.3.6 applies. Hence
 $$\lvert\mathrm{Tc}_t(J)\rvert_w = \lvert\mathrm{Tc}_{t'}(J)\rvert_w \le \lvert\mathrm{Tc}_s(J)\rvert_w \le \lvert J\rvert_w,$$
