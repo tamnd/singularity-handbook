@@ -1,0 +1,55 @@
+---
+title: Base change and descent
+nodes: []
+sources: [Stacks, EGA4, RegSm, Pop86, Sil09, Har]
+status: drafted
+drafted_by: writer
+reviewed_by: []
+---
+## Base change and descent
+
+Chapter 23 passes from F-finite ground fields to other fields by writing a field as a union of finitely generated subfields and descending schemes and morphisms to one of them. The entries below are the facts about limits, base change and separable field extensions that this uses, together with the comparison of regular and smooth schemes and the facts about elliptic curves used in an example.
+
+**A.6.1 (schemes over a filtered union of rings).** Let $K = \operatorname{colim}_iK_i$ be a filtered colimit of rings and $X$ a scheme of finite presentation over $K$. Then there are an index $i$ and a scheme $X_i$ of finite presentation over $K_i$ with $X \cong X_i \times_{K_i}K$, and morphisms of finite presentation, and finite collections of them, descend in the same way. In particular, if $k \subseteq K$ are fields, a scheme of finite type over $K$ is defined over a subfield of $K$ that is finitely generated over $k$.
+
+*Reference:* [[Stacks, Tag 01ZM]]{.unproved latex-cmd="hbwarn"}; [[EGA4, Section 8]]{.unproved latex-cmd="hbwarn"}, in particular [[EGA4, 8.8.2 and 8.10.5]]{.unproved latex-cmd="hbwarn"}. *Used in:* Proposition 23.1.3; Sections 1.6 and 23.1.
+
+**A.6.2 (properties local for the fpqc topology).** Let $S' \to S$ be faithfully flat and quasi-compact and $X \to S$ a morphism. If $X \times_SS' \to S'$ is separated, of finite type, smooth or proper, then so is $X \to S$.
+
+*Reference:* [[Stacks, Tags 02KU, 02KZ, 02VL and 02L1]]{.unproved latex-cmd="hbwarn"}. *Used in:* Sections 23.1 and 23.3.
+
+**A.6.3 (separable extensions are geometrically regular).** Let $K/K_0$ be a field extension. Then $K/K_0$ is separable, that is, $K \otimes_{K_0}K_0^{1/p}$ is reduced, if and only if the ring map $K_0 \to K$ is regular, which means that $K \otimes_{K_0}L$ is regular for every finite extension $L$ of $K_0$. Consequently, if $X$ is a locally Noetherian $K_0$-scheme and $K/K_0$ is separable, then $X_K \to X$ is flat with regular fibres, and the base change $X_K \to X$ preserves regularity, the singular locus and the snc condition.
+
+*Reference:* [[Stacks, Tags 0322, 07BZ, 07EQ, 0381 and 0382]]{.unproved latex-cmd="hbwarn"}; [[EGA4, Section 6]]{.unproved latex-cmd="hbwarn"}. Together with A.1.9 this gives the statement on base change. *Used in:* Theorem 23.1.4; Sections 1.6, 23.1 and 23.2.
+
+**A.6.4 (reducedness and dimension under field extension).** Let $E \subseteq K$ be fields. If $A$ is a reduced $E$-algebra and $K/E$ is separable, then $A \otimes_EK$ is reduced. If $A$ is a finitely generated $E$-algebra, then $\dim(A \otimes_EK) = \dim A$.
+
+*Reference:* [[Stacks, Tag 030U]]{.unproved latex-cmd="hbwarn"} and [[Stacks, Tag 00P3]]{.unproved latex-cmd="hbwarn"}. *Used in:* Proposition 23.1.3 and Theorem 23.1.4; Sections 23.1 and 23.3.
+
+**A.6.5 (blowups and flat base change).** Let $X$ be a scheme, $J$ a quasi-coherent ideal of finite type on $X$ and $X' \to X$ a flat morphism. Then $\operatorname{Bl}_{J\mathcal O_{X'}}X' \cong \operatorname{Bl}_JX \times_XX'$.
+
+*Reference:* [[Stacks, Tag 0805]]{.unproved latex-cmd="hbwarn"}. The text also states this as part of Theorem 6.1.3. *Used in:* Theorem 23.1.4; Section 23.1.
+
+**A.6.6 (Popescu's theorem).** A regular homomorphism of Noetherian rings is a filtered colimit of smooth ring homomorphisms.
+
+*Reference:* [Pop86], [[Stacks, Tag 07GC]]{.unproved latex-cmd="hbwarn"}. *Used in:* Section 23.2, in a remark on why the reduction to F-finite fields does not reach all fields; no proof uses it.
+
+**A.6.7 (regular and smooth).** A scheme locally of finite type over a perfect field $k$ is smooth over $k$ if and only if it is regular. Over every field, a scheme smooth over $k$ is regular.
+
+*Reference:* [RegSm]. *Used in:* Sections 1.1, 1.3, 1.6, 22.2 and 25.1.
+
+**A.6.8 (curves over an algebraically closed field).** Let $\bar k$ be an algebraically closed field. A connected scheme of finite type over $\bar k$ is geometrically connected; more generally a connected scheme over a field $k$ with a $k$-rational point is geometrically connected. A proper scheme of dimension one over $\bar k$ is projective. For a proper scheme $D$ over $\bar k$ and a field extension $\Omega/\bar k$, $\dim_\Omega H^1(D_\Omega, \mathcal O) = \dim_{\bar k}H^1(D, \mathcal O_D)$.
+
+*Reference:* [[Stacks, Tag 04KV]]{.unproved latex-cmd="hbwarn"}, [[Stacks, Tag 0A26]]{.unproved latex-cmd="hbwarn"}, and flat base change [Har, Proposition III.9.3]. *Used in:* Section 23.3.
+
+**A.6.9 (Weierstrass equations).** Let $F$ be a field.
+
+(a) For $j \in F$ with $j \ne 0, 1728$, the curve $W(j)$ with affine equation $y^2 + xy = x^3 - \frac{36}{j - 1728}x - \frac{1}{j - 1728}$ has discriminant $\Delta = j^2/(j - 1728)^3$ and $j$-invariant $j$.
+
+(b) A Weierstrass equation with $\Delta \ne 0$ defines a nonsingular cubic, an elliptic curve with base point the point at infinity. Two elliptic curves over an algebraically closed field that are isomorphic have the same $j$-invariant.
+
+(c) Every elliptic curve has a Weierstrass equation, and an isomorphism of elliptic curves that preserves the base points is a change of Weierstrass coordinates.
+
+(d) A translation of an elliptic curve is an automorphism of the underlying curve.
+
+*Reference:* (a) [Sil09, proof of Proposition III.1.4(c)]; (b) [Sil09, Proposition III.1.4(a) and (b)]; (c) [Sil09, Proposition III.3.1(a) and (b)]; (d) [[Sil09, Section III.4]]{.unproved latex-cmd="hbwarn"}. *Used in:* Section 23.3.
