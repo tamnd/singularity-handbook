@@ -1,0 +1,5 @@
+# The reduction to local statements
+
+This chapter says exactly what the book proves and reduces it to local statements. It formulates resolution in its one blowup form for pairs and proves that this form implies resolution, log resolution, embedded resolution and principalization. It then reduces the problem to normal, quasi-projective, integral schemes over an F-finite field and to a neighbourhood of the exceptional locus.
+
+The three local statements are stated here: Statement M on monomialization of rank one valuations, Statement F on approximate additive flows and Statement C on stable charts. Proposition 8.4.3 shows that together they give property (R) at every point of the normalized link, and Theorem 8.5.1 says that property (R) at every point gives one blowup that resolves. Statement M is the subject of Part IV, and Statements F and C of Part V; the book does not prove them in general. Proposition 8.4.3 assumes the three statements, while Theorem 8.5.1 uses none of them, and its proof occupies Chapters 9 to 12. The chapter needs Chapters 6 and 7.

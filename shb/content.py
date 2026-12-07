@@ -2,8 +2,24 @@
 NN-<slug>.md per section.
 
 A volume folder has a volume.yaml with title, subtitle and number, and optionally highlight_unproved: true (the
-book highlights each statement that is not formally proved). A section file has YAML front matter (title,
-nodes, sources, status, drafted_by, reviewed_by), and its text starts with a ## heading.
+book highlights each statement that is not formally proved) and parts. A section file has YAML front matter
+(title, nodes, sources, status, drafted_by, reviewed_by), and its text starts with a ## heading.
+
+Three kinds of chapter folder have their own rules:
+- 00-preface/ is the preface: its heading is its title with no number, and its statements take no number;
+- <L>-<slug>/, with a capital letter L, is an appendix: it comes after the numbered chapters, its heading is
+  "Appendix L. <title>", and its sections and statements are numbered L.1 and L.1.2;
+- every other folder NN-<slug>/ is chapter NN.
+
+The list parts in volume.yaml groups the chapters into parts. Each part has a title, the chapters it holds
+(numbers, or letters for appendices) and optionally intro, a Markdown file of the volume folder:
+
+    parts:
+      - title: Part I. The problem
+        chapters: [1, 2]
+        intro: part-1.md
+
+The book puts the heading of a part (and its intro) before the first of its chapters.
 """
 
 from __future__ import annotations
@@ -58,12 +74,22 @@ class Section:
 
 @dataclass
 class Chapter:
-    num: int          # the NN of the folder
+    num: int          # the NN of the folder (0 for an appendix)
     slug: str
     dir: str
     title: str
     intro: str        # intro.md without its # title line
     sections: list[Section] = field(default_factory=list)
+    letter: str = ""  # the letter of an appendix
+
+    @property
+    def label(self) -> str:
+        """The number of the chapter in the book: 3, or A for an appendix."""
+        return self.letter or str(self.num)
+
+    @property
+    def preface(self) -> bool:
+        return self.num == 0 and self.slug == "preface" and not self.letter
 
     @property
     def status(self) -> str:
@@ -83,6 +109,14 @@ class Chapter:
 
 
 @dataclass
+class Part:
+    title: str
+    chapters: list[str]   # the labels of its chapters: "1", "2", "A"
+    intro: str = ""       # the text of its intro file, without its # title line
+    intro_path: str = ""
+
+
+@dataclass
 class Volume:
     number: int
     dirname: str      # 00-guide
@@ -92,6 +126,11 @@ class Volume:
     intro: str
     chapters: list[Chapter] = field(default_factory=list)
     highlight: bool = False   # highlight_unproved in volume.yaml
+    parts: list[Part] = field(default_factory=list)
+
+    def part_of(self, ch: Chapter) -> int | None:
+        """The index of the part that holds the chapter, if any."""
+        return next((i for i, p in enumerate(self.parts) if ch.label in p.chapters), None)
 
     @property
     def slug(self) -> str:
@@ -122,10 +161,18 @@ def load_volume(d: str) -> Volume:
     _, vintro = _intro(os.path.join(d, "intro.md"))
     vol = Volume(int(v.get("number", base[:2])), base, d, str(v.get("title") or base[3:].title()),
                  str(v.get("subtitle") or ""), vintro, highlight=bool(v.get("highlight_unproved")))
-    for cdir in sorted(glob.glob(os.path.join(d, "[0-9][0-9]-*"))):
+    for p in v.get("parts") or []:
+        ip = os.path.join(d, str(p["intro"])) if p.get("intro") else ""
+        vol.parts.append(Part(str(p.get("title") or ""), [str(c) for c in p.get("chapters") or []],
+                              _intro(ip)[1] if ip else "", ip))
+    # the numbered chapters, then the appendices A-, B-, ...
+    dirs = sorted(glob.glob(os.path.join(d, "[0-9][0-9]-*"))) + sorted(glob.glob(os.path.join(d, "[A-Z]-*")))
+    for cdir in dirs:
         if not os.path.isdir(cdir):
             continue
         cbase = os.path.basename(cdir)
+        letter = cbase[0] if cbase[0].isalpha() else ""
+        slug = cbase[2:] if letter else cbase[3:]
         title, intro = _intro(os.path.join(cdir, "intro.md"))
         secs = []
         # Section files are numbered 01- to 99-, then 100- and up: sort by the number, not by the name.
@@ -136,8 +183,8 @@ def load_volume(d: str) -> Volume:
         if not secs and not intro and not title:   # a chapter of the plan with nothing written yet
             continue
         if not title:
-            title = cbase[3:].replace("-", " ").capitalize()
-        vol.chapters.append(Chapter(int(cbase[:2]), cbase[3:], cdir, title, intro, secs))
+            title = slug.replace("-", " ").capitalize()
+        vol.chapters.append(Chapter(0 if letter else int(cbase[:2]), slug, cdir, title, intro, secs, letter))
     return vol
 
 

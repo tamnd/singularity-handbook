@@ -2,6 +2,7 @@
 -- Handbook of Algorithms (hb.lua), with headings that carry their numbers. One Markdown source serves LaTeX and
 -- EPUB.
 --   Header level 1, attribute num   LaTeX: \hbchapter{num}{title}{id}; with no num, \hbintro{title}{id}
+--   Header level 1, class part      LaTeX: \hbpart{title}{id}, a part of the volume (Part I. The problem)
 --   Header level 2, attribute num   LaTeX: \hbsection{num}{title}{id}
 --   Header level 3                  LaTeX: \hbsubsection{title}{id}
 --   class html-only                 the element is dropped from LaTeX
@@ -57,6 +58,9 @@ function Header(el)
   end
   local id = el.identifier
   if el.level == 1 then
+    if has(el, "part") then
+      return pandoc.RawBlock("latex", "\\hbpart{" .. title .. "}{" .. id .. "}")
+    end
     if num then
       return pandoc.RawBlock("latex", "\\hbchapter{" .. num .. "}{" .. title .. "}{" .. id .. "}")
     end

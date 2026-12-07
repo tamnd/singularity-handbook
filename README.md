@@ -24,7 +24,7 @@ The open case is not proved. The handbook does not claim a proof of it. Volume 9
 | 7 | Invariants in positive characteristic |
 | 8 | Alterations |
 | 9 | The open problem |
-| 10 | Resolution in every dimension |
+| 10 | Resolution of singularities in positive characteristic |
 
 A volume has a release when all its chapters have the status `reviewed`. Volumes 9 and 10 are the exceptions: they have a release at each milestone of the project, as research reports. The books are in the [releases](https://github.com/tamnd/singularity-handbook/releases).
 
@@ -33,6 +33,21 @@ A volume has a release when all its chapters have the status `reviewed`. Volumes
 A volume is a folder `content/<NN-slug>/`, for example `content/00-guide/`. It has a file `volume.yaml` with `number`, `title` and `subtitle`, and optionally `highlight_unproved: true` (see below). It can have an `intro.md`.
 
 A chapter is a folder `content/<NN-volume>/<NN-chapter>/`. It has an optional `intro.md`, whose `#` heading is the title of the chapter, and one file `NN-<slug>.md` for each section. The number of the chapter is the `NN` of its folder.
+
+Two kinds of folder are not numbered chapters. The folder `00-preface/` is the preface: the book shows it first, before the introduction of the volume, with its title and no number, and its sections have no numbered statements (`shb check` reports one). A folder `<L>-<slug>/` with a capital letter `L`, for example `A-results-used-without-proof/`, is an appendix: it comes after the numbered chapters, its heading is "Appendix A. Results used without proof", and its sections and statements are numbered A.1 and A.1.2, also by `shb number`.
+
+A volume can group its chapters into parts with a list `parts` in `volume.yaml`. Each part has a `title`, the `chapters` it holds (numbers, or letters for appendices), and optionally `intro`, a Markdown file in the volume folder whose text follows the heading of the part:
+
+```yaml
+parts:
+  - title: Part I. The problem
+    chapters: [1, 2]
+    intro: part-1.md
+  - title: Appendices
+    chapters: [A, B]
+```
+
+The heading of a part comes before the first of its chapters, on a page of its own in the PDF, and in the contents of the PDF and the EPUB. `shb check` reports a part with no title, a part that names a chapter the volume does not have, and an intro file that does not exist.
 
 A section file starts with YAML front matter:
 

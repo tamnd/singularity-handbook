@@ -3,7 +3,8 @@
 A statement head **Theorem (Name).** becomes **Theorem 3.2.4 (Name).**: chapter 3 of its volume (the NN of the
 chapter folder), section 2 of the chapter (the second ## heading, counted over the section files in order),
 statement 4 of the section. So the source on GitHub reads as the book does. A head with a letter in place of a
-number (**Statement M.**) is left as it is and takes no number.
+number (**Statement M.**) is left as it is and takes no number. In appendix A the numbers are A.2.4, and the
+statements of the preface take no number.
 
     python -m shb number           # list the files that would change
     python -m shb number --write   # change them
@@ -16,10 +17,10 @@ import re
 from .content import read
 from .md import _FENCE, _STMT, KINDS
 
-_HEAD = re.compile(r"^(\*\*(?:" + KINDS + r")(?: [a-z]+)?)(?: [0-9]+(?:\.[0-9]+)*)?")
+_HEAD = re.compile(r"^(\*\*(?:" + KINDS + r")(?: [a-z]+)?)(?: (?:[A-Z]\.)?[0-9]+(?:\.[0-9]+)*)?")
 
 
-def stamp(text: str, ci: int, sec: int) -> tuple[str, int]:
+def stamp(text: str, ci: int | str, sec: int) -> tuple[str, int]:
     """Number the statement heads of one section file. `sec` is the number of ## headings before it in the
     chapter; the new count is returned."""
     out, fence = [], None
@@ -43,13 +44,15 @@ def run(volumes, write: bool) -> list[str]:
     changed = []
     for v in volumes:
         for ch in v.chapters:
+            if ch.preface:
+                continue
             sec = 0
             for s in ch.sections:
                 src = read(s.path)
                 fm_end = 0
                 if src.startswith("---\n"):
                     fm_end = src.index("\n---\n", 4) + 5
-                body, sec = stamp(src[fm_end:], ch.num, sec)
+                body, sec = stamp(src[fm_end:], ch.label, sec)
                 new = src[:fm_end] + body
                 if new != src:
                     changed.append(s.path)

@@ -1,3 +1,21 @@
 number: 10
-title: Resolution in every dimension
-subtitle: The targets for each prime and each dimension, their status and the plan
+title: Resolution of singularities in positive characteristic
+subtitle: Resolution in every dimension through three local statements and patching on the normalized link
+highlight_unproved: true
+parts:
+  - title: Part I. The problem
+    chapters: [1, 2]
+  - title: Part II. Foundations
+    chapters: [3, 4, 5, 6, 7]
+  - title: Part III. From local to global
+    chapters: [8, 9, 10, 11, 12]
+  - title: Part IV. Local monomialization
+    chapters: [13, 14, 15, 16, 17]
+  - title: Part V. Flows and stable charts
+    chapters: [18, 19, 20, 21]
+  - title: Part VI. The main theorem
+    chapters: [22, 23]
+  - title: Part VII. Perspective
+    chapters: [24, 25]
+  - title: Appendices
+    chapters: [A, B, C, D]

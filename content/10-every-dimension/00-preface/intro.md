@@ -1,0 +1,5 @@
+# Preface
+
+This book is written for a graduate student, or a mathematician from a neighbouring field, who knows commutative algebra and the language of schemes and wants to learn how resolution of singularities can be approached in characteristic $p > 0$ in every dimension. It explains one method from the beginning. The method reduces resolution to three local statements on a compact space of seminorms, proves that the reduction is complete, and then develops the local theory. Small dimensions appear as examples, and every theorem is stated and proved in dimension $n$.
+
+What is proved and what is open is said plainly here, and again in Section 1.6 and in Chapter 25. The reduction of resolution over F-finite fields to Statements M, F and C is a theorem of this book. The three statements are not proved in general: the proof of Statement M is the aim of Part IV, and Statements F and C are open beyond the cases treated in Chapters 19 and 21. The main theorems of Chapters 22 and 23 therefore carry these statements as hypotheses. Resolution over fields outside the class (FU) of Chapter 23 is open.
