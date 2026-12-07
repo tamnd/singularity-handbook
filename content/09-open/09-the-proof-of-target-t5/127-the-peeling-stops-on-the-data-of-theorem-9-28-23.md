@@ -474,6 +474,8 @@ Status: proved here, as a reading of the proofs of Parts B to E and of the cited
 7. Carried from Section 9.120. Q-EG for partners or frame coordinates that are not homogeneous. For the frame supremum $D$ of Part D of Section 9.120: its attainment at $D = 0$ (Question 9.52.23), and the criterion of Corollary 9.68.2 at $D < 0$. The case $D = \infty$ outside Setting H. The twisted classes with $q = p^a$ and $a \ge 2$ (item 7 of Section 9.116).
 8. Whether $t_\kappa$ with all $\kappa_i = 1$, or with any explicit $\kappa$, has the properties (E). Only then do the model computations of Part H describe real steps.
 
+Section 9.133 proves HR for every class $ct_1^m + E$ with $p \nmid m$ of item 1, on any data (Corollary 9.133.5), so for these classes only the question whether the peeling stops stays open.
+
 ### Exercises
 
 1. Check that $\varepsilon^{-1} = \varepsilon + 2$, and deduce that $\varepsilon^n \equiv \varepsilon^{-n}$ modulo $2\Gamma$ for every $n$. *Hint:* Lemma 9.127.2, part 1.
