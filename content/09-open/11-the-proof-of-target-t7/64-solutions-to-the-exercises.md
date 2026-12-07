@@ -8,7 +8,7 @@ reviewed_by: []
 ---
 ## Solutions to the exercises
 
-This section gives full solutions to the exercises of Sections 11.1 to 11.62. The solution to Exercise $j$ of Section 11.$N$ is called the solution to Exercise 11.$N$.$j$. Each solution uses the statements of the chapter, the statements of other chapters and volumes that it cites by number, and the standard facts that the chapter quotes.
+This section gives full solutions to the exercises of Sections 11.1 to 11.63. The solution to Exercise $j$ of Section 11.$N$ is called the solution to Exercise 11.$N$.$j$. Each solution uses the statements of the chapter, the statements of other chapters and volumes that it cites by number, and the standard facts that the chapter quotes.
 
 ### Exercises of Section 11.1
 
@@ -1155,9 +1155,25 @@ We have $\gamma_0 = \sqrt2 - 1$, $\gamma_1 = 2 - \sqrt2$, $\gamma_2 = 4\sqrt2 - 
 
 **Solution to Exercise 11.62.5.** We have $\Phi_2 = x_3x_2^{p-1} + x_3^p$, and in characteristic $p$ the $p$-th power of a sum is the sum of the $p$-th powers. So $\Phi_2^p = x_3^px_2^{p(p-1)} + x_3^{p^2}$. Proposition 11.62.6 does not apply exactly when $d$ divides $p(p - 1)$. For $p = 3$, $p(p - 1) = 6$, and $d \in \{1, 2, 3, 6\}$. For $p = 5$, $p(p - 1) = 20$, and $d \in \{1, 2, 4, 5, 10, 20\}$. In each case $d$ divides $p - 1$, or $d = pd'$ with $d'$ dividing $p - 1$. In the first case the two degrees are congruent modulo $pd$, and in the second case they are not.
 
+### Exercises of Section 11.63
+
+**Solution to Exercise 11.63.1.** For $p = 3$ and $n = (0, 0, 1)$ we have $x^n = x_3$, so
+$$a_n = \frac{x_1^3 + x_1}{(x_3t)^9 - x_3t} = \frac{x_1^3 + x_1}{x_3t(x_3^8t^8 - 1)}.$$
+The map $\phi_{-n}$ sends $t$ to $x_3^{-1}t$, and $\phi_n$ sends $x_3^{-1}t$ to $x_3^{-1}x_3t = t$. Both maps fix $x_1, x_2, x_3$. So $\phi_n \circ \phi_{-n}$ fixes the generators $x_1, x_2, x_3, t$ of $E$, and it is the identity.
+
+**Solution to Exercise 11.63.2.** Here $(c_1, c_2, c_3) = (2, -1, 3)$. By Theorem 11.63.3, part 1, $\tau_n \in \mathbb{Q}\gamma_1$ if and only if $(n_2, n_3) = (1, -3)$. Then $\tau_n = (2 + n_1)\gamma_1$, which is positive if and only if $n_1 \ge -1$. So the answer is the set of $n = (n_1, 1, -3)$ with $n_1 \ge -1$. For $n = 0$, $\tau \notin \mathbb{Q}\gamma_1$, and Theorem 11.63.3, part 2, gives $\ell = \mathbb{Q}(-1, 3)$.
+
+**Solution to Exercise 11.63.3.** If $\alpha/\beta \in R$, then $\alpha \in \beta R$ and $(\alpha, \beta)R = \beta R$. If $\beta/\alpha \in R$, the module is $\alpha R$. Conversely, let $(\alpha, \beta)R = eR$. Then $\alpha = e\alpha'$ and $\beta = e\beta'$ with $\alpha', \beta' \in R$, and $e = \alpha r + \beta s$ with $r, s \in R$. Since $e \ne 0$, we get $1 = \alpha'r + \beta's$. The ring $R$ is local, so $\alpha'$ or $\beta'$ is not in the maximal ideal, that is, it is a unit. If $\beta'$ is a unit, then $\alpha/\beta = \alpha'/\beta' \in R$. If $\alpha'$ is a unit, then $\beta/\alpha \in R$. In $R = k[y_1, y_2]_{(y_1, y_2)}$ take $\alpha = y_1$ and $\beta = y_2$. The quotients $y_1/y_2$ and $y_2/y_1$ are not in $R$, because $y_1$ and $y_2$ are distinct primes of the factorial ring $R$. So $(y_1, y_2)R$ is the maximal ideal, which needs two generators.
+
+**Solution to Exercise 11.63.4.** We have $g = c_1^pb + c_2^pb^2$ with $c_0 = 0$, $c_1 = c$ and $c_2 = 1$, and $c_j = 0$ for $j \ge 3$. So $\phi_g = c^p + 2b$. If $2b + c^p = 0$, then $b = -c^p/2$. Since $2 \in \mathbb{F}_p$, $2^p = 2$, so $b = (-c/2)^p \in K^p$, which is false. So $\phi_g \ne 0$. For a derivation $\delta$ we get $\delta g = 2b\,\delta b + c^p\,\delta b$, because $\delta(c^p) = 0$. So $\delta g = (2b + c^p)\delta b$ for each $\delta \in \mathcal{D}$, and $J_{\mathcal{D}}(g) = (2b + c^p)J_{\mathcal{D}}(b)$.
+
+**Solution to Exercise 11.63.5.** As in the proof of Proposition 11.63.5, part 4, write $\delta_lU = u^{\kappa_U}w_{U,l}$ and $\delta_lV = u^{\kappa_V}w_{V,l}$. Then
+$$\Delta = u^{\kappa_U - \kappa_V}\,\frac{w_{U,j'}w_{V,j} - w_{V,j'}w_{U,j}}{w_{V,j}^2}.$$
+The denominator is a unit of $R_i$ by the choice of $j$. The residue of the numerator is $\bar w_{U,j'}\bar w_{V,j} - \bar w_{V,j'}\bar w_{U,j}$, which is $\pm\det(\omega_U, \omega_V)$. It is not $0$, because $\omega_U$ and $\omega_V$ are independent. So the numerator is a unit of $R_i$, and $\Delta = \varepsilon u^{\kappa_U - \kappa_V}$ with $\varepsilon \in R_i^\times$. Then Proposition 11.63.5, part 2, gives $J_Y(b) = \delta_jV(\Phi^p - \rho, \varepsilon u^{\kappa_U - \kappa_V})R = \delta_jV(\Phi^p - \rho, u^{\kappa_U - \kappa_V})R$.
+
 ### What this section does not prove
 
-- It does not prove any new numbered statement. It solves the exercises from the statements of Sections 11.1 to 11.62 and from the cited statements of other chapters and volumes.
+- It does not prove any new numbered statement. It solves the exercises from the statements of Sections 11.1 to 11.63 and from the cited statements of other chapters and volumes.
 - It does not prove Target T7 in any cell where the chapter does not prove it. The solution to Exercise 11.8.2 assumes T7$^{\mathrm{M}}$($m + 1, k$), which is not proved in general.
 - It does not remove the dependence on claims. The solution to Exercise 11.7.4 uses Theorem 11.7.5, which rests on Theorem 4.1.3, except for the good ring of $M_1'$ by hand. The solution to Exercise 11.9.5 uses Corollary 6.10.17, a claim, and Theorem 7.1.3, part 3.
 - It does not prove that the complete case is closed under steps, and it does not prove that it is not closed (Exercise 11.9.1).
