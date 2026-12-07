@@ -64,7 +64,7 @@ Lemma 5.1.3 is what makes infinite sums of Hahn series meaningful. A family $(b_
 
 ### The field structure
 
-**Theorem 5.1.4 (Hahn).** Let $\Gamma$ be an ordered abelian group and $\kappa$ a field. Then $\kappa((t^\Gamma))$ is a field, $v$ is a valuation on it with value group $\Gamma$, and the residue field of $v$ is $\kappa$, the residue of an element of value $0$ being its constant coefficient. Moreover $\operatorname{lc}(ab) = \operatorname{lc}(a)\operatorname{lc}(b)$ for $a, b \ne 0$.
+**Theorem 5.1.4 (Hahn).** Let $\Gamma$ be an ordered abelian group and $\kappa$ a field. Then $\kappa((t^\Gamma))$ is a field, $v$ is a valuation on it with value group $\Gamma$, and the residue field of $v$ is $\kappa$, the residue of an element of value $0$ being its constant coefficient. Also $\operatorname{lc}(ab) = \operatorname{lc}(a)\operatorname{lc}(b)$ for $a, b \ne 0$.
 
 Node: SG0V100504 · Lean: none
 

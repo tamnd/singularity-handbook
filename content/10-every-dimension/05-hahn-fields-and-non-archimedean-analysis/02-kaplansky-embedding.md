@@ -60,7 +60,7 @@ Let $(L, w)/(K, v)$ be an extension of valued fields. We use two elementary fact
 
 ### Kaplansky's theorem
 
-**Theorem 5.2.4 (Kaplansky [Kap42, Theorem 5]).** Let $(E, v)$ be a valued field of characteristic $p$ satisfying hypothesis A. Then any two maximal immediate extensions of $E$ are isomorphic over $E$ as valued fields. Moreover every immediate extension of $E$ embeds over $E$, as a valued field, into every maximal immediate extension of $E$.
+**Theorem 5.2.4 (Kaplansky [Kap42, Theorem 5]).** Let $(E, v)$ be a valued field of characteristic $p$ satisfying hypothesis A. Then any two maximal immediate extensions of $E$ are isomorphic over $E$ as valued fields, and every immediate extension of $E$ embeds over $E$, as a valued field, into every maximal immediate extension of $E$.
 
 Node: SG0V10050A · Lean: none
 
