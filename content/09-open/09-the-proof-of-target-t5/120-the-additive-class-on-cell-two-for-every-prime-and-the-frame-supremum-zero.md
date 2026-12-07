@@ -301,6 +301,8 @@ Status: proved here, from Corollaries 9.120.7, 9.120.8 and 9.120.13 and Proposit
 5. The case $D = \infty$ outside Setting H. Only the route of Proposition 9.116.40, part 2, relative to Theorem 4.1.2, is known there.
 6. The twisted classes with $q = p^a$ and $a \ge 2$ (item 7 of Section 9.116). Part D is for degree $p$ only.
 
+Section 9.127 settles item 1, and the additive part of item 2, on the data of Theorem 9.28.23: there the peeling stops for every additive separated class (Theorem 9.127.16).
+
 ### Exercises
 
 1. Check that $N(\varepsilon) = -1$ and $\varepsilon^{-1} = \sqrt2 + 1$, and show that $\varepsilon^k \ne 2$ for every integer $k$. *Hint:* $N(2) = 4$.
