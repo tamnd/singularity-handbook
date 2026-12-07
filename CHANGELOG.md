@@ -4,6 +4,25 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.4] - 2026-12-08
+
+### Added
+
+- Volume 10, Chapters 6 and 9 are complete, with Sections 6.6, 6.7, 9.6 and 9.7 (notes and exercises).
+- Volume 10, Appendix A (results used without proof), Appendix B (notation) and Appendix D (the table of formal proofs, generated from the map by `shb formal`).
+- Volume 10, Appendix C: hints and solutions for Chapters 6, 7, 9, 18, 19 and 21.
+- Volume 10, Section 1.6: the status of Statements M, F and C.
+
+### Changed
+
+- Volume 10, the Node lines follow the Lean names of the map. A result that Lean proves only in a weaker form is no longer shown as proved, and its Node line names the weaker Lean result.
+- Volume 10, the printed statement numbers count worked examples, so they match the source.
+
+### Fixed
+
+- Volume 10, eight cited numbers in Appendix A and the text, checked against the sources. Four citations that could not be checked are flagged.
+- Volume 10, the hints of Exercises 7.8.11, 9.7.9 and 19.5.9.
+
 ## [0.15.3] - 2026-12-08
 
 ### Added
