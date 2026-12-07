@@ -2,7 +2,8 @@
 
 A statement head **Theorem (Name).** becomes **Theorem 3.2.4 (Name).**: chapter 3 of its volume (the NN of the
 chapter folder), section 2 of the chapter (the second ## heading, counted over the section files in order),
-statement 4 of the section. So the source on GitHub reads as the book does.
+statement 4 of the section. So the source on GitHub reads as the book does. A head with a letter in place of a
+number (**Statement M.**) is left as it is and takes no number.
 
     python -m shb number           # list the files that would change
     python -m shb number --write   # change them
@@ -31,7 +32,7 @@ def stamp(text: str, ci: int, sec: int) -> tuple[str, int]:
             if re.match(r"^## ", ln):
                 sec += 1
                 stmt = 0
-            elif _STMT.match(ln):
+            elif (sm := _STMT.match(ln)) and not sm.group(3):   # Statement M keeps its letter
                 stmt += 1
                 ln = _HEAD.sub(lambda m: f"{m.group(1)} {ci}.{sec}.{stmt}", ln, count=1)
         out.append(ln)

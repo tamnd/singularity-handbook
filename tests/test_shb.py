@@ -208,6 +208,114 @@ class TestCheck(Tmp):
         self.assertTrue(faults[0].startswith("the map is not found"))
 
 
+NEW_SECTION = ("---\ntitle: New\nnodes: [SG0000000C, SG0000000A]\nstatus: drafted\ndrafted_by: writer\n---\n"
+               "## New\n\n**Statement M (monomialization).** Each valuation is monomial.\n\n"
+               "Node: SG0000000C · Lean: none\n\n**Lemma.** A claim.\n\nNode: SG0000000A · Lean: "
+               "`Singularity.isResolution_id`\n\n*Proof.* Clear. $\\square$\n\n**Statement (a name).** Another.\n\n"
+               "Node: SG0000000C · Lean: none\n\n**Theorem.** With no Node line.\n\n*Proof.* Clear.\n\n"
+               "**Definition.** A word.\n\nNode: SG0000000C · Lean: none\n")
+TABLE_SECTION = ("---\ntitle: Table\nstatus: drafted\ndrafted_by: writer\n---\n## The table\n\n"
+                 "<!-- shb:node-table -->\n\n```\n<!-- shb:node-table -->\n```\n")
+
+
+class HighlightVolume(Tmp):
+    """The fixture with highlight_unproved in its volume.yaml and a section with Statements."""
+
+    def setUp(self):
+        super().setUp()
+        self.write("00-test/volume.yaml", "number: 0\ntitle: Test\nsubtitle: A small volume for the tests\n"
+                   "highlight_unproved: true\n")
+        self.write("00-test/02-second/02-new.md", NEW_SECTION)
+
+    def markdown(self, highlight=True):
+        book = Book(self.content, self.map)
+        book.volume(0).highlight = highlight
+        return book.markdown(book.volume(0))[0]
+
+
+class TestHighlight(HighlightVolume):
+    """The highlight of what is not formally proved, the kind Statement and the table of the Node lines."""
+
+    def test_off(self):
+        md = self.markdown(highlight=False)
+        self.assertNotIn("unproved", md)
+        self.assertIn("[Statement M (monomialization).]{latex-cmd=\"hbsthead\"}", md)
+
+    def test_on(self):
+        md = self.markdown()
+        # proved: the normal style
+        self.assertIn("[Theorem 1.1.1 (identity).]{latex-cmd=\"hbsthead\"}", md)
+        self.assertIn("`Singularity.isResolution_id` (status: proved)]{.node", md)
+        # a conjecture is highlighted whatever its status, a lemma whose node is planned too
+        self.assertIn("[Conjecture 1.2.1 (dimension 4).]{.unproved latex-cmd=\"hbstwarn\"}", md)
+        self.assertIn("(status: [open]{.unproved latex-cmd=\"hbwarn\"})]{.node", md)
+        self.assertIn("[Lemma 2.1.1.]{.unproved latex-cmd=\"hbstwarn\"}", md)
+        # the Div goes from the head to the Node line, and the proof is outside it
+        i = md.index("[Statement M (monomialization).]")
+        self.assertEqual(md.rindex(":::", 0, i), md.rindex("::: {.unproved latex-env=\"hbunproved\"}", 0, i))
+        j = md.index("Node: [SG0000000C]", i)
+        self.assertEqual(md[md.index("\n", j):md.index("\n", j) + 6], "\n\n:::\n")
+        # a theorem with no Node line: only its head paragraph
+        k = md.index("[Theorem 2.2.3.]{.unproved")
+        self.assertLess(md.index(":::", k), md.index("*Proof.* Clear.\n", k))
+        # a definition is never highlighted
+        self.assertIn("[Definition 2.2.4.]{latex-cmd=\"hbsthead\"}", md)
+        self.assertEqual(md.count("::: {.unproved"), md.count("\n:::\n") - md.count("::: {.draft"))
+
+    def test_statement(self):
+        md = self.markdown()
+        self.assertIn("[Statement M (monomialization).]{.unproved latex-cmd=\"hbstwarn\"}", md)
+        self.assertIn("[]{#v0-c2-st-2-m}", md)
+        self.assertIn("Lean: none (status: [planned]{.unproved latex-cmd=\"hbwarn\"})", md)
+        # a Statement is highlighted even when its node is proved; a lettered one takes no number
+        self.assertIn("[Lemma 2.2.1.]{latex-cmd=\"hbsthead\"}", md)
+        self.assertIn("[Statement 2.2.2 (a name).]{.unproved", md)
+        text, _ = number.stamp(NEW_SECTION.split("---\n", 2)[2], 2, 1)
+        self.assertIn("**Statement M (monomialization).**", text)
+        self.assertIn("**Lemma 2.2.1.**", text)
+        self.assertIn("**Statement 2.2.2 (a name).**", text)
+
+    def test_proved_again(self):
+        # when the map records a proof, the next build shows the lemma in the normal style
+        with open(os.path.join(self.map, "blueprint", "nodes", "SG0000000C.yaml"), "a") as f:
+            f.write("lean:\n  statement: Singularity.lemmaC\n  proof: Singularity.lemmaC\n")
+        with open(os.path.join(self.map, "records", "lean.json"), "w") as f:
+            f.write('{"declarations": {"Singularity.isResolution_id": {}, "Singularity.lemmaC": {}}}')
+        md = self.markdown()
+        self.assertIn("[Lemma 2.1.1.]{latex-cmd=\"hbsthead\"}", md)
+        self.assertIn("[Statement M (monomialization).]{.unproved", md)
+
+    def test_volume_yaml(self):
+        (v,) = load(self.content)
+        self.assertTrue(v.highlight)
+        (v,) = load(CONTENT)
+        self.assertFalse(v.highlight)
+
+    def test_node_table(self):
+        self.write("00-test/03-appendix/01-table.md", TABLE_SECTION)
+        md = self.markdown()
+        self.assertIn("| Tag | Kind | Number | Title | Status |", md)
+        self.assertIn("| [SG0000000A](https://singularity.tamnd.com/node/SG0000000A/) | Theorem | "
+                      "[1.1.1](#v0-c1-st-1-1) | identity | proved |", md)
+        self.assertIn("| Conjecture | [1.2.1](#v0-c1-st-2-1) | dimension 4 | [open]{.unproved", md)
+        self.assertIn("| Statement | [M](#v0-c2-st-2-m) | monomialization | [planned]{.unproved", md)
+        # with no name, the title of the node in the map
+        self.assertIn("| Definition | [2.2.4](#v0-c2-st-2-4) | A lemma with no Lean statement yet | planned |", md)
+        self.assertEqual(md.count("| Tag | Kind |"), 1)
+        self.assertIn("```\n<!-- shb:node-table -->\n```", md)   # not in a code block
+
+    def test_check(self):
+        # Lean: none and the kind Statement, with and without a letter, are accepted
+        faults, warns = check(load(self.content), Map.load(self.map), self.tmp)
+        self.assertEqual(faults, [])
+        self.assertEqual(warns, ["fixture/content/00-test/02-second/02-new.md:23: Theorem with no Node line"])
+        self.write("00-test/02-second/03-bare.md", "---\ntitle: Bare\nstatus: drafted\ndrafted_by: writer\n---\n"
+                   "## Bare\n\n**Statement F.** A claim.\n")
+        faults, warns = check(load(self.content), Map.load(self.map), self.tmp)
+        self.assertEqual(faults, [])
+        self.assertIn("03-bare.md:8: Statement with no Node line", "\n".join(warns))
+
+
 class TestCli(unittest.TestCase):
     def run_cli(self, argv):
         with redirect_stdout(io.StringIO()) as out, redirect_stderr(io.StringIO()):
@@ -249,6 +357,31 @@ class TestLatex(unittest.TestCase):
         self.assertIn(r"\href{https://singularity.tamnd.com/node/SG0000000A/}{SG0000000A}", tex)
         self.assertIn(r"\hblean{", tex)
         self.assertEqual(tex.count(r"\begin{hbdraft}"), 1)
+
+
+@unittest.skipUnless(shutil.which("pandoc"), "pandoc is not installed")
+class TestHighlightOutput(HighlightVolume):
+    """The highlight in LaTeX and in the XHTML of the EPUB."""
+
+    def test_latex(self):
+        from shb.latex import pandoc_latex
+        tex = pandoc_latex(self.markdown())
+        self.assertIn(r"\begin{hbunproved}", tex)
+        self.assertIn(r"\hbstwarn{Statement M (monomialization).}", tex)
+        self.assertIn(r"\hbwarn{planned}", tex)
+        self.assertIn(r"\hbsthead{Theorem 1.1.1 (identity).}", tex)
+        self.assertEqual(tex.count(r"\begin{hbunproved}"), tex.count(r"\end{hbunproved}"))
+
+    def test_html(self):
+        import subprocess
+        from shb.paths import ROOT
+        r = subprocess.run(["pandoc", "-f", "markdown-auto_identifiers-raw_tex", "-t", "html5", "--wrap=none", "--lua-filter",
+                            os.path.join(ROOT, "filters", "shb.lua")], input=self.markdown(), capture_output=True,
+                           text=True, check=True)
+        self.assertIn('<div class="unproved">', r.stdout)
+        self.assertIn('<span class="unproved"><strong>Statement M (monomialization).</strong></span>', r.stdout)
+        self.assertIn('<span class="unproved">planned</span>', r.stdout)
+        self.assertNotIn("latex-", r.stdout)
 
 
 if __name__ == "__main__":

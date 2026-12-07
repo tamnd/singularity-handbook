@@ -16,7 +16,9 @@ A fault fails the check:
 A warning does not fail the check:
 - a tag on a Node line is not in the `nodes` of its section;
 - the Lean name on a Node line is not the lean.statement or lean.proof of the node;
-- a theorem, proposition, lemma or corollary has no Node line and no Lean line under it.
+- a theorem, proposition, lemma, corollary or Statement has no Node line and no Lean line under it.
+
+A Node line can say that the statement has no formal counterpart yet: `Node: TAG · Lean: none`.
 """
 
 from __future__ import annotations
@@ -62,7 +64,7 @@ def _body(rel: str, body: str, offset: int, fm_nodes: set, smap: Map, faults: li
             if open_stmt:
                 warns.append(f"{rel}:{open_stmt[0]}: {open_stmt[1]} with no Node line")
             open_stmt = (i, sm.group(1)) if sm and sm.group(1) in ("Theorem", "Proposition", "Lemma",
-                                                                    "Corollary") else None
+                                                                    "Corollary", "Statement") else None
             continue
         if re.match(r"^\*?Lean:", ln):
             open_stmt = None
