@@ -74,6 +74,6 @@ The exercises are of three kinds: checks of statements in the text, computations
 
 *Hint.* The support of an element of $l$ has only finitely many elements below any bound, while the support of $U$ has infinitely many below $3$. The partial sums of $U$ lie in $l$.
 
-**Exercise 15.7.17 (computation).** In Example 15.5.4 show that $\zeta' \equiv -2\zeta$ modulo the maximal ideal of $R_{C'}$, and that $R_{C'}$ is the local ring at the centre of $R_C[t]$. Conclude that the two charts have the same henselization.
+**Exercise 15.7.17 (computation).** In Example 15.5.4 show that $\zeta' \equiv -2\zeta$ modulo the maximal ideal of $R_{C'}$, and that $R_{C'}$ is the local ring at the centre of $R_C[t/U]$, and that the local ring of $R_C[t]$ at its centre is not regular. Conclude that the two charts have the same henselization.
 
-*Hint.* $\eta - 1 = -2f + O(f^2)$. Work with $t/U$: it is a root of $Y^2 - (1 + U^{2m}\zeta')$ with residue $1$, so $R_C[t] = R_C[t/U]$ is étale over $R_C$ at the centre, and $U - t = -U^{2m+1}\zeta'/(1 + t/U)$.
+*Hint.* $\eta - 1 = -2f + O(f^2)$. Work with $t/U$: it is a root of $Y^2 - (1 + U^{2m}\zeta')$ with residue $1$, so $R_C[t/U]$ is étale over $R_C$ at the centre, while $R_C[t] = R_C[T]/(T^2 - U^2(1 + U^{2m}\zeta'))$ has its equation in the square of the maximal ideal, and $U - t = -U^{2m+1}\zeta'/(1 + t/U)$.
