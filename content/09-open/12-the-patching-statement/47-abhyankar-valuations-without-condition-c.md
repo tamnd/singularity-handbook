@@ -249,6 +249,8 @@ Step 6 (part 3). The $w(T'_i)$ generate $wK$ (Step 3), and $w(T'_i) = 0$ for $i 
 
 For the last sentence, $S = \mathcal{O}_{M, c_M(v)}$ is essentially of finite type over $k$, has fraction field $K$, is dominated by $v$, and has $S_{P'} = R_w$ by Lemma 12.47.4, part 2. $\square$
 
+The proof uses that $k$ is perfect only in Step 2, to see that $\kappa(S)$ is separable over $k$. Since $\kappa(S) \subseteq \kappa_v$, it is enough that $\kappa_v / k$ is separable (Remark 12.62.11). When $\kappa_v / k$ is not separable, Proposition 12.62.10 applies.
+
 **Corollary 12.47.14 (the case $t = 0$).** Let $k$ be algebraically closed. Let $v$ be an Abhyankar valuation of rank 2 centered at $s$ that fails (C), let $Y$ be an input, and assume that $t = 0$. Then the following are equivalent.
 
 1. There is $g \colon M \to Y$, projective and birational with $M$ integral and an isomorphism over $Y^*$, such that $\mathcal{O}_{M, c_M(v)}$ has KK form.
@@ -276,6 +278,8 @@ Status: proved here.
 Part 2. The first claim is Proposition 12.47.13, part 2, and $d = \operatorname{rr}(w) + t > \operatorname{rr}(w)$ by Remark 12.38.25. A nonzero element of $k[T'_{S'^c}]$ has $w$-value 0 by Step 3 of that proof. Write $f \in k(T'_{S'^c})[T'_{S'}]$ as $f = \sum_b c_b T'^b_{S'}$ with $c_b \in k(T'_{S'^c})$, and clear the denominators by an element of $k[T'_{S'^c}]$. Step 3 then gives $w(f) = \min \{ \sum_{i \in S'} b_i w(T'_i) : c_b \ne 0 \}$. The $d$ weights lie in $wK$, which has rank $\operatorname{rr}(w) < d$, so they are linearly dependent over $\mathbb{Q}$. $\square$
 
 So, when $t = 0$ and (H$_w$) fails, the route of Remark 12.38.27 is blocked at its first item. When $t \ge 1$ a center of KK form is not excluded, but $w$ must then be monomial on $R_w$, up to an étale map, with weights that are linearly dependent over $\mathbb{Q}$. Example 12.38.23 is of this kind (Example 12.47.17).
+
+Corollary 12.47.15 uses that $k$ is perfect only through Proposition 12.47.13. So it also holds when $\kappa_v / k$ is separable, in place of $k$ perfect (Remark 12.62.11).
 
 ### Examples
 
@@ -329,7 +333,7 @@ In part 2 the toric inputs have a repair (Proposition 12.38.26), and an input $Y
 
 **Problem 12.47.18 (the fixed coarsening).** Let $k$ be an algebraically closed field of characteristic $p > 0$. Let $v$ be an Abhyankar valuation centered at $s$ that fails (C), let $Y$ be an input, and assume that $Y_1$ (Lemma 12.47.6) is singular at $c_{Y_1}(v)$. Prove $\mathrm{LU}^{\rm rel}(v, Y)$ in each of these cases.
 
-1. $v$ has rank 2, $d \ge 2$, and (H$_w$) fails. This contains every case with $t \ge 1$, because (H$_w$) needs $d = \operatorname{rr}(w)$. It also contains the inputs of Example 12.47.16 that are singular at the center of $v$.
+1. $v$ has rank 2, $d \ge 2$, and (H$_w$) fails. This contains every case with $t \ge 1$, because (H$_w$) needs $d = \operatorname{rr}(w)$. It also contains the inputs of Example 12.47.16 that are singular at the center of $v$. Remark 12.62.12 states this part precisely, and Proposition 12.62.13 splits it into five cases by the numbers $(d, \operatorname{rr}(w), t)$.
 2. $v$ has rank 3 or 4, $d = 1$, $\operatorname{ht}\mathfrak{p}_w \ge 2$, the layer index $\ell$ of Definition 12.57.9 is at least 3, and the hypothesis of Theorem 12.47.11 fails. This is Problem 12.57.19. Theorem 12.57.6 settles the case $\operatorname{ht}\mathfrak{p}_w = 1$, and Theorem 12.57.13 settles the case $\ell = 2$. Problem 12.38.30, part 1, omits this case. Corollary 12.61.6, part 1, solves this part, given Theorem 12.61.5.
 3. $v$ has rank 3 or 4, $d \ge 2$, the hypothesis of Theorem 12.61.5 fails ((H$_w$) when $e = 1$, (H$^+_w$) when $e \ge 2$) and the hypothesis of Theorem 12.47.11 also fails. Here $e$ is the index with $w = v_e$, where $v_i$ is the coarsening of $v$ of rank $i$ (Section 12.61, Conventions). An earlier version of this part asked only that the hypothesis of Theorem 12.47.11 fails. Theorem 12.61.5 solves the other cases of that version.
 
