@@ -1,6 +1,6 @@
 ---
 title: Extensions of valuations
-nodes: [SG0V10040E, SG00000010, SG0V10040F, SG0V10040G, SG0V10040H, SG0V10040I, SG0V10040J]
+nodes: [SG0V10040E, SG00000010, SG0V10040F, SG0V10040G, SG0V10040H, SG0V10040P, SG0V10040J]
 sources: [EP, Ser79, Kuh-book]
 status: drafted
 drafted_by: writer
@@ -86,7 +86,7 @@ The proof of Step 1 of Theorem 4.3.2 gives more than an inequality: when $ef$ eq
 **Lemma 4.4.7 (valuation independence).** Let $(L, w)/(K, v)$ be an extension of valued fields with $[L : K] = n$ finite and $e(w/v)f(w/v) = n$. Choose $a_1 = 1, a_2, \dots, a_e \in L^\times$ whose values represent the cosets of $\Gamma_v$ in $\Gamma_w$, and $b_1 = 1, b_2, \dots, b_f \in \mathcal O_w$ whose residues form a basis of $\kappa_w$ over $\kappa_v$. Then the products $a_ib_j$ form a basis of $L$ over $K$, and
 $$w\Bigl(\sum_{i,j}c_{ij}a_ib_j\Bigr) = \min_{i,j}\bigl(v(c_{ij}) + w(a_i)\bigr) \quad \text{for all } c_{ij} \in K.$$
 
-Node: SG0V10040I · Lean: none
+Node: SG0V10040P · Lean: none
 
 *Proof.* The formula is the last display of Step 1 of the proof of Theorem 4.3.2, which also shows that the $ef = n$ products are linearly independent over $K$. So they form a basis. $\square$
 
