@@ -4,6 +4,15 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Chapter 9 (The proof of Target T5): Section 9.115 (The reduction to closed first entries for the family), on issue #724. Lemma M passes the algebraic type down along algebraic extensions, and the first entry test works with any witness. Cell 3 and (HGP) reduce to closed entries that are not blocked (Theorem 9.115.5). The entry $t_1^2 + t_2^3$ is a closed entry that is not of class I (Proposition 9.115.7). Frobenius polynomial entries and rational entries fail under conditions on values (Theorems 9.115.8 and 9.115.12), and $t_1^2 + t_2^3$ fails in the sample member. The section proves the conclusion of (C4) at each blocked entry, but not (C4) in full.
+
+### Changed
+
+- Volume 9, Section 9.111: a note after Remark 9.111.30 points to Section 9.115.
+- Volume 9, the introduction of Chapter 9 describes Section 9.115.
+
 ## [0.14.54] - 2026-12-07
 
 ### Added
