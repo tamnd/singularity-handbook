@@ -22,8 +22,8 @@ import re
 from .content import anchor
 from .map import SITE, Map, node_url
 
-KINDS = ("Definition|Theorem|Proposition|Lemma|Corollary|Example|Counterexample|Remark|Conjecture|Hypothesis"
-         "|Problem|Question|Construction|Convention|Statement")
+KINDS = ("Definition|Theorem|Proposition|Lemma|Corollary|Example|Worked example|Counterexample|Remark|Conjecture"
+         "|Hypothesis|Problem|Question|Construction|Convention|Statement")
 # the kinds that are highlighted until their node is proved, and the kinds that are highlighted always
 UNPROVED_KINDS = ("Theorem", "Proposition", "Lemma", "Corollary")
 OPEN_KINDS = ("Statement", "Conjecture", "Question")
