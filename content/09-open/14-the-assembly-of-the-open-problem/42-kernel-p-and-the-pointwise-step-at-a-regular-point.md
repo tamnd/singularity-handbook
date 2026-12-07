@@ -118,7 +118,7 @@ Lean: not in Lean.
 
 3. By Lemma 14.40.1, part 3, applied to $R = A$, we get $c_l = f_l/g_0 \in R_{v(g_0)}$ and $\varphi_j/\varphi_{j_0} \in R_{v(\varphi_{j_0})}$. The $R_i$ increase. $\square$
 
-By Lemma 12.38.2 the pointwise step concerns the valuations centered at $s$ with $\kappa_v$ algebraic over $k$. A discrete valuation of this kind has rational rank $1$ and residue transcendence degree $0$. So it is not an Abhyankar valuation, and it is not divisorial. Section 12.38 does not treat it, and over an algebraically closed field it is in the class of Problem 12.38.30, part 2. Such valuations exist (Example 14.42.9). The valuation of Example 12.38.29 has rational rank $3$, so for it $\sum_i\delta_i$ converges on each regular model (Proposition 14.41.3), and Lemma 14.40.1, part 2, does not apply. We do not know whether the quadratic sequence of $A$ along it reaches $\mathcal{O}_v$, so we do not know whether Corollary 14.42.6 applies to it.
+By Lemma 12.38.2 the pointwise step concerns the valuations centered at $s$ with $\kappa_v$ algebraic over $k$. A discrete valuation of this kind has rational rank $1$ and residue transcendence degree $0$. So it is not an Abhyankar valuation, and it is not divisorial. Section 12.38 does not treat it, and over an algebraically closed field it is in the class of Problem 12.38.30, part 2. Such valuations exist (Example 14.42.9). The valuation of Example 12.38.29 has rational rank $3$, so for it $\sum_i\delta_i$ converges on each regular model (Proposition 14.41.3), and Lemma 14.40.1, part 2, does not apply. We do not know whether the quadratic sequence of $A$ along it reaches $\mathcal{O}_v$, so we do not know whether Corollary 14.42.6 applies to it. Section 12.48 proves $\mathrm{PLU}(A, v)$ for this valuation by another route, through the quadratic sequence of a surface ring and a punctual toric chart (Corollary 12.48.7). So the pointwise step holds for it, and the question about the quadratic sequence of $A$ stays open (Problem 12.48.11, item 2).
 
 **Remark 14.42.7 (the closed points of Lemma 12.38.2, and kernel G).** Let $v$ be centered at $s$ with $\kappa_v$ algebraic over $k$. By Abhyankar's inequality, $\operatorname{rr}(v) \le 4$, and the rank of $v$ is at most $\operatorname{rr}(v)$. We sort these valuations.
 
@@ -154,7 +154,7 @@ So, for each input $Y$ at the origin, Corollary 14.42.6 gives the repair $\opera
 
 ### What stays open
 
-1. $\mathrm{PLU}(A, v)$ for the valuations of rank one centered at $s$ with $\kappa_v$ algebraic over $k$ and a value group that is not discrete: rational rank $1$ with a value group that is not finitely generated, and rational rank $2$ or $3$. By Theorem 14.42.4, part 3, this is the pointwise step for them. Theorem 14.41.2 and Proposition 14.41.6 give two sufficient conditions, and neither is known for $n = 4$. Decide it first for the valuation of Example 12.38.29.
+1. $\mathrm{PLU}(A, v)$ for the valuations of rank one centered at $s$ with $\kappa_v$ algebraic over $k$ and a value group that is not discrete: rational rank $1$ with a value group that is not finitely generated, and rational rank $2$ or $3$. By Theorem 14.42.4, part 3, this is the pointwise step for them. Theorem 14.41.2 and Proposition 14.41.6 give two sufficient conditions. Section 12.48 proves $\mathrm{PLU}(A, v)$ for the product valuations whose factor has a reaching quadratic sequence, in particular for the valuation of Example 12.38.29 (Theorem 12.48.6 and Corollary 12.48.7). The valuations of rational rank $1$, and those of rational rank $2$ or $3$ that are not product valuations, stay open (Problem 12.48.11).
 2. $\mathrm{PLU}(A, v)$ for the valuations of rank at least $2$ that satisfy (C) and are not Abhyankar valuations.
 3. The pointwise step for the Abhyankar valuations that fail (C) with $\dim R_w \ge 2$. There $\mathrm{PLU}(A, v)$ fails (Remark 14.42.5), so a repair must use ideals that do not come from $A$ (Problem 12.38.30, part 1).
 4. The patching step (Problem 12.38.30, part 3, and Remark 14.42.8).
@@ -191,7 +191,7 @@ So, for each input $Y$ at the origin, Corollary 14.42.6 gives the repair $\opera
 - Remark 14.42.7: a comparison. Its item 1 gives a second proof of a case of Corollary 12.38.17, given [KK05, Theorem 1.1] through Theorem 14.39.9.
 - Remark 14.42.8: a description of what is missing.
 - Examples 14.42.9 and 14.42.10: computed here.
-- The row P of the ledger stays open for each prime $p$. Problem 12.38.30 stays open: Corollary 14.42.6 proves the case of its part 2 in which $v$ has rank one and the quadratic sequence of $A$ reaches $\mathcal{O}_v$, in particular each discrete valuation, over every field. An outside expert has not read this section. Nothing is in Lean.
+- The row P of the ledger stays open for each prime $p$. Problem 12.38.30 stays open: Corollary 14.42.6 proves the case of its part 2 in which $v$ has rank one and the quadratic sequence of $A$ reaches $\mathcal{O}_v$, in particular each discrete valuation, over every field. Corollary 12.48.7 proves part 2 for the valuation of Example 12.38.29. An outside expert has not read this section. Nothing is in Lean.
 
 ### Notes and references
 
