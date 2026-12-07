@@ -4,6 +4,17 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Chapter 12 (The patching statement): Section 12.57 (Punctual uniformization through the second coarsening), on issues #1434 and #736, from research note Q19 with the fixes of its referee report. For an Abhyankar valuation that fails (C), the coarsening $v_2$ next finer than $w$ is centered at the point, and the exponent of Theorem 14.42.4, part 2, exists when $\operatorname{ht}\mathfrak{p}_w = 1$ (Lemmas 12.57.1 and 12.57.2, Corollary 12.57.3, over every field). Theorem 12.53.5, part 2, holds at every affine model without (C) (Theorem 12.57.4). Over an algebraically closed field, $\mathrm{PLU}(A, v)$ and $\mathrm{LU}^{\rm rel}(v, Y)$ in blowup form hold when $\operatorname{ht}\mathfrak{p}_w = 1$ (Theorems 12.57.5 and 12.57.6, Corollary 12.57.7), and $\mathrm{LU}^{\rm rel}(v, Y)$ holds when $d = 1$, $\operatorname{ht}\mathfrak{p}_w \ge 2$ and the layer index $\ell$ is 2 (Theorem 12.57.13, through Lemmas 12.57.10 and 12.57.11). For $\ell \ge 3$, $\mathrm{PLU}$ fails at every model above the center (Proposition 12.57.15), and the rest is Problem 12.57.19. The toric Examples 12.57.8 and 12.57.14 and Example 12.57.17 are illustrations. The imperfect case is open.
+
+### Changed
+
+- Volume 9, Section 12.47: Remark 12.47.12, item 1, Problem 12.47.18, part 2, the introduction, the discussion after Problem 12.47.18, what the section does not prove, and the Status point to Section 12.57. Part 2 is now the cases of Problem 12.57.19.
+- Volume 9, Section 14.42: Remark 14.42.5 records that part 2 of Theorem 14.42.4 holds when $\operatorname{ht}\mathfrak{p}_w = 1$ (Corollary 12.57.3).
+- Volume 9, Section 12.53: the text after Theorem 12.53.5 notes that part 2 holds without (C) at every affine model (Theorem 12.57.4).
+- Volume 9, Chapter 12: the introduction has a paragraph on Section 12.57.
+
 ## [0.14.58] - 2026-12-07
 
 ### Added
