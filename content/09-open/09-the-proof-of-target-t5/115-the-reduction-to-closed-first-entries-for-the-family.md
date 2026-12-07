@@ -377,7 +377,7 @@ Cross-references: Section 9.1 (good pairs, cells 3 and 4), Section 9.4 (the tric
 3. Whether every closed entry $g$ has a partner $v \in F^h$ with $h(K_0(g, v)) = F^h$.
 4. Rational entries with deep even poles, and odd poles with a tie $x - \rho = \mu_0$ and cancellation in $q_1(t_2)$ (Proposition 9.115.13).
 5. The inequality $\operatorname{dist}(t_2, K_0(t_1, z_1)) < \Sigma^*$ when $\nu(\theta_2) \ge 0$, and case 8 of Theorem 9.7.2 with $z_1$.
-6. The genus of $F$ over $K_0(w)$, and whether $F$ is rational over $K_0(w)$, for $w = t_1^2 + t_2^5$ and $w = t_1^4 + t_2^3$.
-7. Mixed entries whose rest $S'$ has a leading pair of even weight, and entries with ties between values.
+6. The genus of $F$ over $K_0(w)$, and whether $F$ is rational over $K_0(w)$, for $w = t_1^2 + t_2^5$ and $w = t_1^4 + t_2^3$. Section 9.122 settles this (Propositions 9.122.14 and 9.122.15).
+7. Mixed entries whose rest $S'$ has a leading pair of even weight, and entries with ties between values. Section 9.122 treats the polynomial entries of this kind, except the open cases listed there.
 8. Conditions (C1), (C2), (C3) and (C5) of Proposition 9.111.29 in general, and (C4) in full.
 9. No statement of this section is in Lean.
