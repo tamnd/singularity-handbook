@@ -62,7 +62,7 @@ Node: SG0V10040T · Lean: none
 
 ### Kaplansky's theorems
 
-**Theorem 4.6.4 (Kaplansky [Kap42, Theorems 1, 2 and 3 and Lemma 8]).** Let $(K, v)$ be a valued field.
+**Theorem 4.6.4 (Kaplansky [Kap42, Theorems 1, 2 and 3 and Lemmas 5 and 8]).** Let $(K, v)$ be a valued field.
 
 (a) Let $(L, w)/(K, v)$ be immediate and $a \in L \setminus K$. Then $w(a - K)$ has no largest element, and $a$ is a limit of a pseudo-Cauchy sequence in $K$ that has no limit in $K$.
 

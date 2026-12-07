@@ -36,7 +36,7 @@ $$w = \sum_{i \ge 1}u^ia_i, \qquad E_0 = k(u, w), \qquad \eta = u^{-1/p}.$$
 
 Volume 9, Example 14.27.3, proves the following facts.
 
-1. $a_i \in H$, $\nu(a_i) = -p^{-i}$ and $a_i^p - a_i = -a_{i-1}$ for $i \ge 1$; this is the tower of Artin-Schreier extensions of [Kuh10b, Example 4.20].
+1. $a_i \in H$, $\nu(a_i) = -p^{-i}$ and $a_i^p - a_i = -a_{i-1}$ for $i \ge 1$; this is the tower of Artin-Schreier extensions of [Kuh10b, Example 4.19].
 2. $w \in H$ is transcendental over $k(u)$, so $\operatorname{trdeg}_kE_0 = 2$; the value group of $E_0$ is $\mathbb Z[1/p]$ and its residue field is $k$. So $\operatorname{rr}(E_0) = 1$, $s(E_0) = 0$ and $\operatorname{cork}(E_0) = 1$.
 3. The henselization $E_0^h$ lies in $H$. (Here this also follows from Proposition 13.3.2 (H2), since $H$ is complete of rank one, hence henselian.)
 4. $\eta \notin E_0^h$, the extension $E_0^h(\eta)/E_0^h$ is purely inseparable, immediate and of degree $p$, every $c \in E_0^h$ has $\nu(\eta - c) < 0$, and $\sup\nu(\eta - E_0^h) = 0$.
