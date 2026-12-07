@@ -1,7 +1,7 @@
 ---
 title: "Kernel P and the pointwise step at a regular point"
 nodes: [SG0000001J]
-sources: [AM69, Har, KK05, CP19]
+sources: [AM69, Har, KK05, CP19, Cut20]
 status: drafted
 drafted_by: writer
 reviewed_by: []
@@ -122,7 +122,7 @@ By Lemma 12.38.2 the pointwise step concerns the valuations centered at $s$ with
 
 **Remark 14.42.7 (the closed points of Lemma 12.38.2, and kernel G).** Let $v$ be centered at $s$ with $\kappa_v$ algebraic over $k$. By Abhyankar's inequality, $\operatorname{rr}(v) \le 4$, and the rank of $v$ is at most $\operatorname{rr}(v)$. We sort these valuations.
 
-1. *Abhyankar valuations.* Theorem 12.38.16 and Remark 12.38.20 give the pointwise step under (C) with $\kappa_v$ separable over $k$. In rank one there is a second proof through the punctual theory, if $k$ is perfect and algebraically closed in $K$: Theorem 14.39.9 shows that $v$ is punctually uniformized at each affine model, Theorem 14.39.6, part 3, gives $\mathrm{PLU}(B)$ for the model $B$ of Lemma 14.42.3, and Theorem 14.42.4, part 1, gives $\mathrm{LU}^{\rm rel}(v, Y)$. Both proofs rest on [KK05, Theorem 1.1].
+1. *Abhyankar valuations.* Theorem 12.38.16 and Remark 12.38.20 give the pointwise step under (C) with $\kappa_v$ separable over $k$. In rank one there is a second proof through the punctual theory, if $k$ is perfect and algebraically closed in $K$: Theorem 14.39.9 shows that $v$ is punctually uniformized at each affine model, Theorem 14.39.6, part 3, gives $\mathrm{PLU}(B)$ for the model $B$ of Lemma 14.42.3, and Theorem 14.42.4, part 1, gives $\mathrm{LU}^{\rm rel}(v, Y)$. Both proofs rest on [KK05, Theorem 1.1]. Theorem 12.55.2 removes the hypotheses on $k$ and on $\kappa_v$ in rank one, from [Cut20], and Corollary 12.55.3 gives $\mathrm{PLU}(A, v)$ and the pointwise step for every Abhyankar valuation with (C), in every rank.
 2. *Rank one, rational rank at most $3$.* Then $d = 0$, and the value group is $\mathbb{Z}$, or it has rational rank $1$ and is not finitely generated, or it has rational rank $2$ or $3$. The first case is Corollary 14.42.6. In the other cases the pointwise step is equivalent to $\mathrm{PLU}(A, v)$ (Theorem 14.42.4, part 3), and it is open in general. For rational rank $2$ or $3$ the sum $\sum_i\delta_i$ converges (Proposition 14.41.3), so Lemma 14.40.1, part 2, does not apply. If the quadratic sequence of $A$ reaches $\mathcal{O}_v$ with a convergent sum, as in Example 14.40.9 in dimension $2$, Corollary 14.42.6 still applies.
 3. *Rank at least $2$, not Abhyankar.* Under (C), the pointwise step is again equivalent to $\mathrm{PLU}(A, v)$, and it is open. Sections 14.39 to 14.41 treat rank one only. Without (C), see Remark 14.42.5.
 
@@ -200,5 +200,6 @@ Theorem 14.42.4 joins the relative setting of Section 12.38 to the punctual theo
 - [AM69] M. F. Atiyah and I. G. Macdonald, Introduction to Commutative Algebra, Addison-Wesley, 1969. Used: Proposition 3.11 (every ideal of a ring of fractions is extended), in Lemma 14.42.3, and Proposition 7.14 (in a Noetherian ring an ideal contains a power of its radical), in Theorem 14.42.4.
 - [Har] R. Hartshorne, Algebraic Geometry, Springer 1977. Used: Chapter II, Exercise 4.9 (a composite of projective morphisms is projective), in Theorem 14.42.4, part 2.
 - [KK05] H. Knaf and F.-V. Kuhlmann, Abhyankar places admit local uniformization in any characteristic, Ann. Sci. École Norm. Sup. (4) 38 (2005), 833-846. Cited for Theorem 1.1, through Theorem 12.38.4 and Theorem 14.39.9, in Remark 14.42.7.
+- [Cut20] S. D. Cutkosky, Local uniformization of Abhyankar valuations, Michigan Math. J. 71 (2022), no. 4, 859 to 891, doi 10.1307/mmj/20205888, arXiv:2003.06374. Cited through Theorem 12.55.2 and Corollary 12.55.3, in Remark 14.42.7, item 1.
 - [CP19] V. Cossart and O. Piltant, Resolution of singularities of arithmetical threefolds, J. Algebra 529 (2019), 268-535. Cited through Volume 10, Corollary 8.10.9, in Remark 14.42.1.
 - [HLOST] W. Heinzer, K. A. Loper, B. Olberding, H. Schoutens and M. Toeniskoetter, Ideal theory of infinite directed unions of local quadratic transforms, J. Algebra 474 (2017), 213-239, arXiv 1505.06445. Cited for Corollary 3.9, through Lemma 14.40.1. It is not in the map of the project.
