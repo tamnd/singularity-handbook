@@ -166,7 +166,7 @@ The tuple of the example satisfies (H3) to (H6) of Statement C. Its hypothesis (
 - The interval $(0, q_1)$ labelled "level $0$: $x, u$ monomial, $w = y/u$", the interval $(q_1, q_2)$ labelled "level $1$: $z, v$ monomial, $w = P_1/(uP'_1)$", and the intervals $(q_m, q_{m+1})$ labelled "level $m$".
 - A point $\vartheta = -\log c$ inside the admissible bracket, with an arrow to the level whose interval contains it.
 
-When $\gamma$ is close to $1$, the bracket starts close to $1$, the first levels are excluded, and the chart lives at a high level.
+When $\gamma$ is close to $1$, the bracket starts close to $1$, the first levels cannot be selected, and every admissible radius above $|x|$ lies at a level higher than those computed in this book.
 
 The example teaches three things, which a proof of Statement C must respect. First, the radius $r(\alpha) = |x|$ is an infimum over the levels and is attained by no element, so the corank step must handle translations that are not tight. Second, the chart depends on the level of $c$, the index of the key polynomial whose ratio $|P_m(y)/P'_m(y)|$ lies just below $c$, so it depends on $c$, hence on $\gamma$ and the cap, and not only on the point. Third, adjoining $u$ turns the immediate direction $y$, along which no element of $K$ moves at the radius, into the coordinate $w$, along which the rescaled translation moves by a unit; Section 21.3 calls this the push, and the example is its simplest case.
 
