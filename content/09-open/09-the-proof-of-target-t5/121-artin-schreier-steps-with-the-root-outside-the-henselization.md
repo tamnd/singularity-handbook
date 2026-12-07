@@ -501,7 +501,7 @@ The root $\theta$ lies in $F^h$: its only conjugate is $\theta + 1$, and $\nu(\t
 
 1. The one-step reduction. Is every field of (O2), or every field of cell 4 with $\tau = 2$, a step of degree two over a base of cell at most 3 with $\tau = 2$? By Proposition 9.121.30 the question for an (O2) datum is whether $h(K_0(t_1, z))$ or $h(K_0(t_2, \varphi(t_1)))$ contains a field of cell at most 3.
 2. The three pairs $(t_1, \zeta)$, $(z, t_1)$ and $(t_2, \varphi(t_1))$ of an (O2) datum: can one of them be good? Is $Y \in h(K_0(t_1, z))$?
-3. The existence of a base of kind (O-b) with $\tau = 2$.
+3. The existence of a base of kind (O-b) with $\tau = 2$. Section 9.132 gives an algebraically maximal coordinate for the data of Theorems 9.53.18 and 9.61.13 when the tail passes a criterion of Section 9.33 (Corollaries 9.132.3 and 9.132.5), and the data of a candidate base with $\tau = 2$ in cell 3 where the center and the tail both have one class (Proposition 9.132.12). Its kind is decided later.
 4. Whether $h(K_0(z)) = h(K_0(\zeta))$ is algebraically maximal for the fields of Theorem 9.34.8. Settled: it is algebraically maximal (Corollary 9.129.6).
 5. The step $f = ct_2t_1^3$ over a datum of Test 2 type with $\nu(c) > 5\sqrt2 + 2$, for example $\nu(c) = 8 + \sqrt2$, and with $\nu(c) \ge 7\sqrt2$. An HGP is known, but the cell is not.
 6. Steps of kind (O-a) that are not rational over $K_0(w)$: positive genus, conics with no $K$-point, and extensions that are not conservative.
