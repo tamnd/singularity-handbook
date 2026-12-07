@@ -187,6 +187,6 @@ So the pair of Theorem 14.27.4 answers the three questions of Remark 14.30.13. (
 The proof of Theorem 14.31.4 follows the proof of Proposition 3.45.10 and adds one derivation to it. The test of Proposition 14.31.2 is the computation of the log Jacobian ideal of Section 4.4 for one monomial, in the form of Lemma 4.4.1. We know no source that treats the parameters of the move of a dependent step.
 
 - [Mat] H. Matsumura, Commutative Ring Theory (1986). Used: Theorem 20.3, as recalled in Section 3.45, in Proposition 14.31.2; Sections 25 and 26, only through Lemma 4.4.1.
-- [Kuh10b] F.-V. Kuhlmann, A classification of Artin-Schreier defect extensions and characterizations of defectless fields, Illinois J. Math. 54 (2010), arXiv 1003.5639. Used: Example 4.20, only through Example 14.27.3, where its claims are proved, in Theorem 14.31.6.
+- [Kuh10b] F.-V. Kuhlmann, A classification of Artin-Schreier defect extensions and characterizations of defectless fields, Illinois J. Math. 54 (2010), arXiv 1003.5639. Used: Example 4.19, only through Example 14.27.3, where its claims are proved, in Theorem 14.31.6.
 - [CP19] V. Cossart and O. Piltant, Resolution of singularities of arithmetical threefolds, J. Algebra 529 (2019), 268-535. Used: only through Theorem 3.48.7, in Theorems 14.31.4 and 14.31.6.
 - [CJS20] V. Cossart, U. Jannsen and S. Saito, Canonical embedded and non-embedded resolution of singularities for excellent two-dimensional schemes, Lecture Notes in Math. 2270. Used: only through Theorem 3.48.7, in Theorems 14.31.4 and 14.31.6.

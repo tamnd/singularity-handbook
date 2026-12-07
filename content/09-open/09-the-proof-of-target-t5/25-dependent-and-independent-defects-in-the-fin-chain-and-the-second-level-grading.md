@@ -103,7 +103,7 @@ This statement is not in Lean.
 
 **Proposition 9.25.5 (every step over a perfect base is independent).** Let $K'$ be a henselian perfect valued field of rank one with residue field $k$. Then every immediate Artin-Schreier extension of $K'$ of degree $p$ is independent. In particular each step of a chain of Galois extensions of degree $p$ over a perfect tame base, for example the chains in the proofs of Propositions 9.17.13 and 9.19.12, is an independent defect extension.
 
-Status: standard. It is the rank one case of [Kuh10b, Corollary 4.3], with [Kuh10b, Proposition 4.2] for the form by distances. Remark 9.17.14 uses it. We give the proof.
+Status: standard. It is the rank one case of the statement after [Kuh10b, Proposition 4.2], with [Kuh10b, Proposition 4.2] for the form by distances. Remark 9.17.14 uses it. We give the proof.
 
 This statement is not in Lean.
 
@@ -155,7 +155,7 @@ The value of $\sigma b - b$. Let $\sigma\theta = \theta + j$ with $j \in \mathbb
 $$\operatorname{dist}(b, L) = \operatorname{dist}(b, K') + \operatorname{dist}(\theta, L), \qquad \kappa_L(b) = \kappa_{K'}(b) = \operatorname{dist}(b, K').$$
 So $L(\theta)/L$ is independent if and only if $\operatorname{dist}(b, L) = \operatorname{dist}(b, K')$ for one, or equivalently for each, $b \in L(\theta) \setminus L$. It is dependent if and only if $\operatorname{dist}(b, L) < \operatorname{dist}(b, K')$.
 
-Status: a result of this project. It comes from the round 19 research notes, and the referee report on them checked it after a repair, which we apply: the direction "independent gives equal distances" is [Kuh10b, Proposition 4.5 and (4.8)], and we cite it. The proof in this section has not had an outside reading.
+Status: a result of this project. It comes from the round 19 research notes, and the referee report on them checked it after a repair, which we apply: the direction "independent gives equal distances" is [Kuh10b, Proposition 4.4 and (4.8)], and we cite it. The proof in this section has not had an outside reading.
 
 This statement is not in Lean.
 
@@ -673,6 +673,6 @@ Part A applies Kuhlmann's classification of Artin-Schreier defect extensions [Ku
 - [Kap42] I. Kaplansky, Maximal fields with valuations, Duke Math. J. 9 (1942), 303-321. Used: pseudo Cauchy sequences and their types, through the facts (K0) to (K5) of Section 9.23, in Part B and Part C.
 - [KT18] K. S. Kedlaya and M. Temkin, Endomorphisms of power series fields and residue fields of Fargues-Fontaine curves, Proc. Amer. Math. Soc. 146 (2018), 489-495, arXiv 1506.00742. Not used. Earlier versions used Lemma 2.4, through Corollaries 9.15.18 and 9.16.4, after Definition 9.25.32 and in Theorem 9.25.42, part 4. These statements now hold where $\delta \le 1$ through Section 9.103, and they are open at $\delta = 2$. Section 9.104 shows that the forward direction of Lemma 2.4(b) fails in characteristic $p$ (the reverse direction is elementary and stays true).
 - [Kuh10] F.-V. Kuhlmann, Elimination of ramification I: the generalized stability theorem, Trans. Amer. Math. Soc. 362 (2010), 5697-5727. Used: Theorem 1.1, through Proposition 9.23.10, in Part C.
-- [Kuh10b] F.-V. Kuhlmann, A classification of Artin-Schreier defect extensions and characterizations of defectless fields, Illinois J. Math. 54 (2010), 397-448, arXiv 1003.5639. Used: dependent and independent defects (Section 4, (4.1) and (4.2)), Lemma 4.1, Proposition 4.2, Corollary 4.3, Lemma 2.14 and Corollary 2.30, in Definition 9.25.3, Proposition 9.25.5 and Proposition 9.25.6.
+- [Kuh10b] F.-V. Kuhlmann, A classification of Artin-Schreier defect extensions and characterizations of defectless fields, Illinois J. Math. 54 (2010), 397-448, arXiv 1003.5639. Used: dependent and independent defects (Section 4, (4.1) and (4.2)), Lemma 4.1, Proposition 4.2 and the statement after it, Lemma 2.14 and Corollary 2.30, in Definition 9.25.3, Proposition 9.25.5 and Proposition 9.25.6.
 - [Kuh18] F.-V. Kuhlmann, Correction and notes to the paper "A classification of Artin-Schreier defect extensions and characterizations of defectless fields", Illinois J. Math. 63 (2019), 463-468, arXiv 1812.01836. Used: to confirm that the facts of [Kuh10b] used here are not affected.
 - [Kuh-book] F.-V. Kuhlmann, Valuation Theory, book in preparation. Used: the defect, the fundamental equality, tame extensions and the absolute ramification field.

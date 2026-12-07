@@ -12,7 +12,7 @@ reviewed_by: []
 Sections 14.25 and 14.26 study a step with the full group of a pair in the classes of K3.a$^{\mathrm{w}}$, K3.b$^{\mathrm{w}}$ and K3.c$^{\mathrm{w}}$, but they do not say whether these classes contain a pair. This section asks whether the classes are empty. A pair of these classes is outside $\mathcal{D}_3$, and it has a step with the full group $(E, t)$. By Corollary 14.14.8, part 3, the henselization $E^h$ is then not algebraically maximal. So the classes are empty if the base $E$ of each step has a defectless henselization. We test this route, and we test the converse route, which looks for an explicit pair. The results are these.
 
 1. The base $E$ of a step with the full group is a valued function field of transcendence degree $3$ with the value group $\Gamma$ and the residue field $k$. Its transcendence defect is $3 - r \ge 1$, so it is not an Abhyankar valuation, and the generalized stability theorem of Kuhlmann does not apply to $E$ over $k$ (Proposition 14.27.2).
-2. Over the Hahn field $H_G$ with $G = \mathbb{Z}[1/p]$ we realize the example of Kuhlmann [Kuh10b, Example 4.20] inside a valued function field $E_0 = k(u, w)$ of transcendence degree $2$. Its henselization has an immediate purely inseparable extension of degree $p$, at the distance $0$ (Example 14.27.3). We prove all the claims of the example that we use.
+2. Over the Hahn field $H_G$ with $G = \mathbb{Z}[1/p]$ we realize the example of Kuhlmann [Kuh10b, Example 4.19] inside a valued function field $E_0 = k(u, w)$ of transcendence degree $2$. Its henselization has an immediate purely inseparable extension of degree $p$, at the distance $0$ (Example 14.27.3). We prove all the claims of the example that we use.
 3. For $k = \bar{\mathbb{F}}_p$ we give an explicit pair $(F, \nu)$ in part 1 of $\mathcal{K}_3(k)$ with a step with the full group $(E, t)$ of algebraic type. The step has the degree $p$, and it is dependent. The pair still lies in $\mathcal{D}_3$, through another witness (Theorem 14.27.4). So the property M of $E$ does not make $E^h$ defectless, and the approximation type of one step does not decide whether a pair lies in $\mathcal{D}_3$ (Corollary 14.27.5).
 4. If the base of a step contains an element of the closure of a subfield of transcendence degree $2$ that generates the base up to the henselization, then the pair lies in $\mathcal{D}_3$ (Proposition 14.27.6). So no step of a pair of the w classes has such a base (Corollary 14.27.7).
 
@@ -65,13 +65,13 @@ $$w = \sum_{i \ge 1}u^ia_i \quad\text{and}\quad E_0 = k(u, w).$$
 
 Then:
 
-1. Each $a_i$ lies in $H$, with a support in $\{-p^{-m} : m \ge i\}$ and $\nu(a_i) = -p^{-i}$, and $a_i^p - a_i = -a_{i-1}$ for $i \ge 1$. So $a_1$ is a root of $X^p - X - 1/u$, and $a_{i+1}$ is a root of $X^p - X + a_i$, as in [Kuh10b, Example 4.20] with $u$ in place of $t$.
+1. Each $a_i$ lies in $H$, with a support in $\{-p^{-m} : m \ge i\}$ and $\nu(a_i) = -p^{-i}$, and $a_i^p - a_i = -a_{i-1}$ for $i \ge 1$. So $a_1$ is a root of $X^p - X - 1/u$, and $a_{i+1}$ is a root of $X^p - X + a_i$, as in [Kuh10b, Example 4.19] with $u$ in place of $t$.
 2. $\Gamma_{K_i} = p^{-i}\mathbb{Z}$ and $[K_i : K_{i-1}] = p$ for $i \ge 1$. So $\Gamma_K = \mathbb{Z}[1/p]$.
 3. $\nu(\eta - c_i) = -p^{-i}$ for $i \ge 1$, and $\nu(\eta - c) \le -p^{-i}$ for each $c \in K_{i-1}$. So $\nu(\eta - c) < 0$ for each $c \in K$, and $\nu(\eta - z) < 0$ for each $z$ in the closure $\bar K$ of $K$ in $H$.
 4. $w \in H$ and $w \in \bar K$. The element $w$ is transcendental over $k(u)$, so $\operatorname{trdeg}_kE_0 = 2$. The henselization $E_0^h$ contains $K$, and $K \subseteq E_0^h \subseteq \bar K$. The field $E_0$ has the value group $\mathbb{Z}[1/p]$, which is not finitely generated, and the residue field $k$.
 5. $\eta \notin E_0^h$, and $E_0^h(\eta)/E_0^h$ is a purely inseparable immediate extension of degree $p$. The set $\nu(\eta - E_0^h)$ consists of negative numbers and contains $-p^{-i}$ for each $i$, so its supremum is $0$, and it has no largest element. So $E_0^h$ is not defectless and not algebraically maximal.
 
-Status: proved here. Parts 1 to 3 are the claims of [Kuh10b, Example 4.20] that we use, with the proof of Kuhlmann for part 3, realized in $H$. Parts 4 and 5 are new in this form. The proof uses Theorems 4.2.9 to 4.2.11 and Lemma 14.27.1.
+Status: proved here. Parts 1 to 3 are the claims of [Kuh10b, Example 4.19] that we use, with the proof of Kuhlmann for part 3, realized in $H$. Parts 4 and 5 are new in this form. The proof uses Theorems 4.2.9 to 4.2.11 and Lemma 14.27.1.
 
 Lean: not in Lean.
 
@@ -203,7 +203,7 @@ Status: a remark.
 
 - Lemma 14.27.1: known. We give the proof.
 - Proposition 14.27.2: elementary, given Definitions 14.9.1 and 14.14.3.
-- Example 14.27.3: proved here. Parts 1 to 3 are the claims of [Kuh10b, Example 4.20] that we use, with a complete proof.
+- Example 14.27.3: proved here. Parts 1 to 3 are the claims of [Kuh10b, Example 4.19] that we use, with a complete proof.
 - Theorem 14.27.4 and Corollary 14.27.5: proved here, given Example 14.27.3 and the results of Sections 3.58, 4.2, 14.9, 14.14, 14.25 and 14.26 cited in the proof. The claims M($E$) and local uniformization have the status of Theorem 3.48.7 and Lemma 14.9.4.
 - Proposition 14.27.6 and Corollary 14.27.7: proved here, given Lemma 8.2.5.
 - Remarks 14.27.8 to 14.27.10: remarks. The six statements of Definition 14.14.17 stay open for each prime $p$.
@@ -211,8 +211,8 @@ Status: a remark.
 
 ### Notes and references
 
-The tower of Artin-Schreier roots and the dependent purely inseparable extension of Example 14.27.3 are from [Kuh10b, Example 4.20]. We put the tower into the Hahn field $H_{\mathbb{Z}[1/p]}$ and pack it into one transcendental element $w$, so that the base is a function field of transcendence degree $2$. The pair of Theorem 14.27.4 then adds a closure element and a small perturbation of the $p$-th root, in the style of Examples 14.9.19 to 14.9.22.
+The tower of Artin-Schreier roots and the dependent purely inseparable extension of Example 14.27.3 are from [Kuh10b, Example 4.19]. We put the tower into the Hahn field $H_{\mathbb{Z}[1/p]}$ and pack it into one transcendental element $w$, so that the base is a function field of transcendence degree $2$. The pair of Theorem 14.27.4 then adds a closure element and a small perturbation of the $p$-th root, in the style of Examples 14.9.19 to 14.9.22.
 
-- [Kuh10b] F.-V. Kuhlmann, A classification of Artin-Schreier defect extensions and characterizations of defectless fields, Illinois J. Math. 54 (2010), arXiv 1003.5639. Used: Example 4.20, in Example 14.27.3.
+- [Kuh10b] F.-V. Kuhlmann, A classification of Artin-Schreier defect extensions and characterizations of defectless fields, Illinois J. Math. 54 (2010), arXiv 1003.5639. Used: Example 4.19, in Example 14.27.3.
 - [Kuh10] F.-V. Kuhlmann, Elimination of ramification I: the generalized stability theorem, Trans. Amer. Math. Soc. 362 (2010), 5697-5727. Used: Theorem 1.1, through Volume 5, Theorem 2.2.2, in Proposition 14.27.2, to show that it does not apply.
 - [Kuh-def] F.-V. Kuhlmann, The defect, arXiv 1004.2135. Used: the problem (HR) after Theorem 5.10, through Remark 14.26.15, in Remark 14.27.9.
