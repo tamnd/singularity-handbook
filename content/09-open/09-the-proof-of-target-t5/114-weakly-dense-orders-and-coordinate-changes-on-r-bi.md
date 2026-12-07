@@ -405,7 +405,7 @@ So a move can give a Krasner pair only through the other order: $a$ over $L_{b'}
 1. Some pair of the orbit of $(t_1, t_2)$ has an order of kind K.
 2. There are a bi-weak pair $(a, b)$ in the orbit and a de Jonquières move $(a, b')$ such that $a$ is Krasner approximable over $L_{b'}$.
 
-If they hold, then M($F$) holds, relative to Lemma 9.100.5. Every pair $(u, v)$ of polynomial coordinates, that is, with $K_0[u, v] = K_0[t_1, t_2]$, lies in the orbit, and so does $g(t_1, t_2)$ for every $g \in \mathrm{PGL}_3(K_0)$. Moreover, some pair of polynomial coordinates has an order of kind K if and only if there are a bi-weak pair $(a, b)$ of polynomial coordinates, $c \in K_0^\times$ and $h \in K_0[X]$ such that $a$ is Krasner approximable over $L_{cb + h(a)}$.
+If they hold, then M($F$) holds, relative to Lemma 9.100.5. Every pair $(u, v)$ of polynomial coordinates, that is, with $K_0[u, v] = K_0[t_1, t_2]$, lies in the orbit, and so does $g(t_1, t_2)$ for every $g \in \mathrm{PGL}_3(K_0)$. Also, some pair of polynomial coordinates has an order of kind K if and only if there are a bi-weak pair $(a, b)$ of polynomial coordinates, $c \in K_0^\times$ and $h \in K_0[X]$ such that $a$ is Krasner approximable over $L_{cb + h(a)}$.
 
 Status: a result of this project from the cp3km research notes, checked by the referee report on them, with the sharper form for polynomial coordinates and the word for $\mathrm{PGL}_3(K_0)$ from that report. The claim on polynomial coordinates uses the theorem of Jung and van der Kulk [JvdK], which holds over every field. M($F$) is relative to Lemma 9.100.5 through (F7).
 
