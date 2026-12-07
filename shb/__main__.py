@@ -2,6 +2,7 @@
 
     python -m shb check   [--volume N|all]
     python -m shb number  [--write]
+    python -m shb formal  [--volume N] [--write]
     python -m shb build   [--volume N|all] [--formats tex,pdf,epub] [--out build] [--cache DIR [--prune]]
 
 Each command takes --map PATH (default ../singularity, or the environment variable SHB_MAP) and --content PATH
@@ -72,6 +73,12 @@ def cmd_number(args):
     book = load(args)
     number.run(book.volumes, args.write)
     return 0
+
+
+def cmd_formal(args):
+    from . import formal
+    book = load(args)
+    return 0 if all([formal.run(v, book.map, args.write) for v in pick(book, args.volume)]) else 1
 
 
 def builder_hash() -> str:
@@ -173,6 +180,9 @@ def main(argv=None):
     c.add_argument("--volume", default="all")
     nb = sub.add_parser("number", parents=[common])
     nb.add_argument("--write", action="store_true")
+    fo = sub.add_parser("formal", parents=[common], help="the table of formal proofs of Appendix D")
+    fo.add_argument("--volume", default="10")
+    fo.add_argument("--write", action="store_true")
     b = sub.add_parser("build", parents=[common])
     b.add_argument("--volume", default="all")
     b.add_argument("--formats", default="pdf,epub")
@@ -186,7 +196,7 @@ def main(argv=None):
         args.map = os.environ.get("SHB_MAP") or os.path.join(ROOT, "..", "singularity")
     if not hasattr(args, "content"):
         args.content = os.path.join(ROOT, "content")
-    return {"check": cmd_check, "build": cmd_build, "number": cmd_number}[args.cmd](args)
+    return {"check": cmd_check, "build": cmd_build, "number": cmd_number, "formal": cmd_formal}[args.cmd](args)
 
 
 if __name__ == "__main__":

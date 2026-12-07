@@ -1,0 +1,117 @@
+"""The table of formal proofs: one row for each theorem, proposition, lemma and corollary of a volume.
+
+    python -m shb formal [--volume 10]           # say whether the committed table is up to date
+    python -m shb formal [--volume 10] --write   # write it
+
+A row has the number of the result, its tag, its Lean names and its state. The Lean names are those of its Node
+line, or the lean.statement of its node when the Node line has none. The state comes from Map.status:
+
+    proved                         the Lean proof exists and uses only the standard axioms
+    proved from named hypotheses   the same, for a node with hypotheses
+    stated                         the Lean statement exists, its proof does not
+    missing                        no Lean statement, or one that the Lean records do not have
+
+Under it a second table counts the states in each chapter. The file is written to the appendix D-formal-proofs of
+the volume, as its section 01-the-table-of-formal-proofs.md.
+"""
+
+from __future__ import annotations
+
+import os
+import re
+from collections import Counter
+
+from .content import Volume, read
+from .map import Map
+from .md import _FENCE, _STMT, UNPROVED_KINDS, _flip, _node_after, NODE
+
+STATES = ("proved", "proved from named hypotheses", "stated", "missing")
+FILE = os.path.join("D-formal-proofs", "01-the-table-of-formal-proofs.md")
+
+
+def state(smap: Map, tag: str | None) -> str:
+    s = smap.status(tag) if tag else "planned"
+    return {"proved": STATES[0], "proved-mod": STATES[1], "planned": STATES[3]}.get(s, STATES[2])
+
+
+def rows(vol: Volume, smap: Map) -> list[tuple[str, str, str, str, str]]:
+    """(chapter, number, tag, Lean names, state) for each result of the volume, in the order of the book. The
+    numbers are counted as `shb number` counts them."""
+    out = []
+    for ch in vol.chapters:
+        if ch.preface:
+            continue
+        sec = 0
+        for s in ch.sections:
+            lines = s.body.split("\n")
+            fence, stmt = None, 0
+            for i, ln in enumerate(lines):
+                if _FENCE.match(ln):
+                    fence = _flip(fence, ln)
+                    continue
+                if fence:
+                    continue
+                if ln.startswith("## "):
+                    sec, stmt = sec + 1, 0
+                    continue
+                m = _STMT.match(ln)
+                if not m or m.group(3):   # Statement M keeps its letter and takes no number
+                    continue
+                stmt += 1
+                if m.group(1) not in UNPROVED_KINDS:
+                    continue
+                j, tag = _node_after(lines, i)
+                names = re.findall(r"`([^`]+)`", NODE.match(lines[j]).group(2) or "") if tag else []
+                if not names and tag in smap.nodes and smap.nodes[tag].statement:
+                    names = [smap.nodes[tag].statement]
+                out.append((ch.label, f"{m.group(1)} {ch.label}.{sec}.{stmt}", tag or "",
+                            ", ".join(f"`{n}`" for n in names) or "none", state(smap, tag)))
+    return out
+
+
+def _table(head: list[str], body: list[list[str]]) -> list[str]:
+    return ["| " + " | ".join(head) + " |", "|" + "---|" * len(head)] + ["| " + " | ".join(r) + " |" for r in body]
+
+
+def markdown(vol: Volume, smap: Map) -> str:
+    rs = rows(vol, smap)
+    counts: dict[str, Counter] = {}
+    for ch, _, _, _, st in rs:
+        counts.setdefault(ch, Counter())[st] += 1
+    total = Counter(st for *_, st in rs)
+    per = [[ch, str(sum(c.values()))] + [str(c[s]) for s in STATES] for ch, c in counts.items()]
+    per.append(["all", str(len(rs))] + [str(total[s]) for s in STATES])
+    return "\n".join([
+        "---", "title: The table of formal proofs", "nodes: []", "sources: []", "status: drafted",
+        "drafted_by: shb formal", "reviewed_by: []", "---", "## The table of formal proofs", "",
+        "<!-- Written by python -m shb formal --write from the map and its Lean records. Do not edit by hand. -->", "",
+        "Table D.1.1 has one row for each theorem, proposition, lemma and corollary of the book, in the order of "
+        "the book. It gives the node of the result, the names of its formal statements, and the state of the formal "
+        "proof. A result is *proved* if its formal proof is complete and uses no axioms beyond the three standard "
+        "ones, propositional extensionality, the axiom of choice and the soundness of quotients. It is *proved from "
+        "named hypotheses* if the same holds for a formal statement that assumes hypotheses which its node names, "
+        "such as one of the Statements. It is *stated* if the formal statement exists and its proof does not, and "
+        "*missing* if there is no formal statement yet. Table D.1.2 counts the states in each chapter.", "",
+        "**Table D.1.1 (the formal proofs).**", "",
+        *_table(["Result", "Node", "Lean", "State"], [[n, t, l, s] for _, n, t, l, s in rs]), "",
+        "**Table D.1.2 (the states by chapter).**", "",
+        *_table(["Chapter", "Results", *STATES], per), "",
+    ])
+
+
+def run(vol: Volume, smap: Map, write: bool) -> bool:
+    """Write the table, or say whether it would change. True if the file is up to date or was written."""
+    path = os.path.join(vol.dir, FILE)
+    new = markdown(vol, smap)
+    old = read(path) if os.path.exists(path) else None
+    if old == new:
+        print(f"{path} is up to date")
+        return True
+    if write:
+        os.makedirs(os.path.dirname(path), exist_ok=True)
+        with open(path, "w", encoding="utf-8") as f:
+            f.write(new)
+        print(f"wrote {path}")
+        return True
+    print(f"{path} would change")
+    return False

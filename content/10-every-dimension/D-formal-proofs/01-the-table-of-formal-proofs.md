@@ -1,0 +1,403 @@
+---
+title: The table of formal proofs
+nodes: []
+sources: []
+status: drafted
+drafted_by: shb formal
+reviewed_by: []
+---
+## The table of formal proofs
+
+<!-- Written by python -m shb formal --write from the map and its Lean records. Do not edit by hand. -->
+
+Table D.1.1 has one row for each theorem, proposition, lemma and corollary of the book, in the order of the book. It gives the node of the result, the names of its formal statements, and the state of the formal proof. A result is *proved* if its formal proof is complete and uses no axioms beyond the three standard ones, propositional extensionality, the axiom of choice and the soundness of quotients. It is *proved from named hypotheses* if the same holds for a formal statement that assumes hypotheses which its node names, such as one of the Statements. It is *stated* if the formal statement exists and its proof does not, and *missing* if there is no formal statement yet. Table D.1.2 counts the states in each chapter.
+
+**Table D.1.1 (the formal proofs).**
+
+| Result | Node | Lean | State |
+|---|---|---|---|
+| Proposition 1.1.5 | SG00000022 | `Singularity.Algebra.isRegularLocalRing_iff_isIntegrallyClosed` | proved |
+| Theorem 1.1.6 | SG0V100102 | none | missing |
+| Proposition 1.2.8 | SG0V100107 | none | missing |
+| Proposition 1.2.10 | SG0V100108 | none | missing |
+| Proposition 1.3.3 | SG0V10010C | none | missing |
+| Theorem 1.3.5 | SG0V10010B | none | missing |
+| Proposition 1.4.2 | SG00000018 | `Singularity.Examples.narasimhan` | proved |
+| Proposition 1.4.6 | SG00000015 | `Singularity.moh_bound` | proved |
+| Theorem 1.5.1 | SG0000001A | `Singularity.Curves.resolutionInDim_one` | proved |
+| Theorem 1.5.2 | SG0000001B | `Singularity.ResolutionInDim` | stated |
+| Theorem 1.5.4 | SG0000001D | `Singularity.ResolutionInDim` | stated |
+| Theorem 1.5.5 | SG0000001K | `Singularity.deJongAlteration` | stated |
+| Theorem 1.5.6 | SG0000001M | `Singularity.exists_regular_alteration_coprime` | missing |
+| Theorem 1.5.7 | SG0000001N | `Singularity.exists_regular_p_alteration` | missing |
+| Theorem 1.5.9 | SG0V10010E | none | missing |
+| Theorem 1.6.4 | SG0V10010M | none | missing |
+| Corollary 1.6.5 | SG0V10010N | none | missing |
+| Theorem 1.6.6 | SG0V10010P | none | missing |
+| Proposition 2.1.3 | SG0000004E | none | missing |
+| Proposition 2.2.1 | SG0V100203 | none | missing |
+| Proposition 2.2.5 | SG0V100206 | none | missing |
+| Proposition 2.5.2 | SG0V100207 | none | missing |
+| Proposition 3.1.4 | SG0V100304 | none | missing |
+| Theorem 3.2.3 | SG0V100307 | `Singularity.Algebra.IsPIndependent.exists_isPBasis_superset` | proved |
+| Theorem 3.2.4 | SG0V100308 | none | missing |
+| Proposition 3.2.5 | SG0V100309 | `Singularity.Algebra.exists_isPBasis_of_perfectField` | proved |
+| Lemma 3.2.6 | SG0V10030A | none | missing |
+| Theorem 3.2.7 | SG0V10030B | none | missing |
+| Corollary 3.2.10 | SG0V10030C | none | missing |
+| Lemma 3.2.11 | SG0V10030D | none | missing |
+| Theorem 3.3.4 | SG0V10030H | none | missing |
+| Theorem 3.3.5 | SG0V10030J | none | missing |
+| Theorem 3.3.6 | SG0V10030K | none | missing |
+| Proposition 3.3.7 | SG0V10030M | none | missing |
+| Proposition 3.4.2 | SG0V10030P | none | missing |
+| Theorem 3.4.3 | SG0000000N | `Singularity.Algebra.isRegularRing_iff_flat_frobenius` | proved |
+| Theorem 3.4.4 | SG0V10030Q | none | missing |
+| Theorem 3.4.5 | SG0V10030R | none | missing |
+| Theorem 3.5.2 | SG0000000P | `Singularity.cohen_structure` | proved |
+| Theorem 3.5.3 | SG0V10030T | none | missing |
+| Proposition 3.5.4 | SG0V10030V | none | missing |
+| Theorem 3.6.2 | SG0V10030X | none | missing |
+| Proposition 3.6.3 | SG0V10030Y | none | missing |
+| Proposition 3.6.4 | SG0V10030Z | none | missing |
+| Proposition 4.1.4 | SG0V100404 | none | missing |
+| Theorem 4.1.5 | SG0V100405 | none | missing |
+| Theorem 4.2.3 | SG0V100408 | none | missing |
+| Proposition 4.2.4 | SG0V100409 | none | missing |
+| Proposition 4.2.5 | SG0V10040A | none | missing |
+| Theorem 4.2.6 | SG0000000X | `Singularity.ZariskiRiemann.compactSpace` | proved |
+| Theorem 4.3.2 | SG0V10040C | none | missing |
+| Theorem 4.3.3 | SG0V10040D | none | missing |
+| Theorem 4.4.3 | SG0V10040F | none | missing |
+| Theorem 4.4.4 | SG0V10040G | none | missing |
+| Proposition 4.4.5 | SG0V10040H | none | missing |
+| Lemma 4.4.7 | SG0V10040P | none | missing |
+| Corollary 4.4.8 | SG0V10040J | none | missing |
+| Theorem 4.5.3 | SG0V10040M | none | missing |
+| Corollary 4.5.4 | SG0V10040N | none | missing |
+| Corollary 4.5.5 | SG0V10040G | none | missing |
+| Theorem 4.6.4 | SG0V10040V | none | missing |
+| Corollary 4.6.5 | SG0V10040W | none | missing |
+| Proposition 4.6.7 | SG0V10040X | none | missing |
+| Theorem 4.7.3 | SG0V100410 | none | missing |
+| Proposition 4.7.4 | SG0V100411 | none | missing |
+| Proposition 4.7.5 | SG0V100412 | none | missing |
+| Lemma 5.1.3 | SG0V100503 | none | missing |
+| Theorem 5.1.4 | SG0V100504 | none | missing |
+| Theorem 5.1.5 | SG0V100505 | none | missing |
+| Theorem 5.1.6 | SG0V100506 | none | missing |
+| Theorem 5.2.4 | SG0V10050A | none | missing |
+| Theorem 5.2.5 | SG0V10050B | none | missing |
+| Theorem 5.2.6 | SG0V10050C | none | missing |
+| Theorem 5.3.3 | SG0V10050F | none | missing |
+| Theorem 5.3.4 | SG0V10050G | none | missing |
+| Theorem 5.3.5 | SG0V10050H | none | missing |
+| Theorem 5.3.6 | SG0V10050J | none | missing |
+| Theorem 5.3.7 | SG0V10050K | none | missing |
+| Theorem 5.4.2 | SG0V10050N | none | missing |
+| Theorem 5.4.4 | SG0V10050Q | none | missing |
+| Theorem 5.4.5 | SG0V10050R | none | missing |
+| Theorem 6.1.3 | SG0V100602 | none | missing |
+| Proposition 6.1.4 | SG0V100603 | none | missing |
+| Proposition 6.1.5 | SG0V100604 | none | missing |
+| Proposition 6.1.6 | SG0V100605 | none | missing |
+| Proposition 6.1.7 | SG0V100606 | none | missing |
+| Corollary 6.1.8 | SG0V100607 | none | missing |
+| Proposition 6.1.9 | SG0V100608 | none | missing |
+| Theorem 6.2.4 | SG0V10060C | none | missing |
+| Proposition 6.2.5 | SG0V10060D | none | missing |
+| Theorem 6.2.6 | SG0V10060E | none | missing |
+| Corollary 6.2.7 | SG0V10060F | none | missing |
+| Theorem 6.2.8 | SG0V10060G | none | missing |
+| Proposition 6.2.9 | SG0V10060H | none | missing |
+| Proposition 6.2.10 | SG0V10060J | none | missing |
+| Proposition 6.2.11 | SG0V10060K | none | missing |
+| Proposition 6.3.4 | SG0V10060P | none | missing |
+| Theorem 6.3.5 | SG0V10060Q | none | missing |
+| Proposition 6.3.6 | SG0V10060R | none | missing |
+| Proposition 6.3.7 | SG0V10060S | none | missing |
+| Proposition 6.4.4 | SG0V10060X | none | missing |
+| Theorem 6.4.5 | SG0V10060Y | none | missing |
+| Proposition 6.4.6 | SG0V10060Z | none | missing |
+| Theorem 6.5.3 | SG0V100612 | none | missing |
+| Corollary 6.5.4 | SG0V100613 | none | missing |
+| Theorem 6.5.5 | SG0V100614 | none | missing |
+| Theorem 6.5.6 | SG0V100615 | none | missing |
+| Theorem 6.5.7 | SG0V100616 | none | missing |
+| Proposition 7.1.3 | SG0V100702 | none | missing |
+| Proposition 7.1.4 | SG0V100703 | none | missing |
+| Proposition 7.1.5 | SG0V100704 | none | missing |
+| Proposition 7.1.6 | SG0V100705 | `Singularity.BethPoint.idealNorm` | stated |
+| Theorem 7.2.3 | SG0V100708 | none | missing |
+| Theorem 7.2.4 | SG0V100709 | none | missing |
+| Proposition 7.2.5 | SG0V10070A | none | missing |
+| Proposition 7.2.6 | SG0V10070B | none | missing |
+| Proposition 7.3.4 | SG0V10070F | none | missing |
+| Theorem 7.3.5 | SG0V10070G | none | missing |
+| Proposition 7.3.6 | SG0V10070H | none | missing |
+| Theorem 7.3.7 | SG0V10070J | none | missing |
+| Proposition 7.3.8 | SG0V10070K | none | missing |
+| Theorem 7.4.1 | SG0V10070M | none | missing |
+| Lemma 7.4.2 | SG0V10070N | none | missing |
+| Corollary 7.4.3 | SG0V10070P | none | missing |
+| Corollary 7.4.5 | SG0V10070R | none | missing |
+| Theorem 7.5.3 | SG0V10070V | none | missing |
+| Proposition 7.5.4 | SG0V10070W | none | missing |
+| Theorem 7.5.5 | SG0V10070X | none | missing |
+| Theorem 7.6.3 | SG0V100710 | none | missing |
+| Proposition 7.6.4 | SG0V100711 | none | missing |
+| Proposition 7.6.5 | SG0V100712 | none | missing |
+| Proposition 7.6.6 | SG0V100713 | none | missing |
+| Lemma 8.1.2 | SG0V100801 | none | missing |
+| Proposition 8.1.4 | SG0V100805 | `Singularity.IsStrongResolution.isResolution` | proved |
+| Corollary 8.1.6 | SG0V100806 | `Singularity.StrongResolutionInDim.resolutionInDim` | proved |
+| Corollary 8.1.7 | SG0V100807 | none | missing |
+| Proposition 8.1.10 | SG0V100808 | none | missing |
+| Proposition 8.2.2 | SG0V10080A | none | missing |
+| Lemma 8.2.4 | SG0V10080B | none | missing |
+| Lemma 8.4.4 | SG0V10080K | none | missing |
+| Lemma 8.4.5 | SG0V10080M | none | missing |
+| Lemma 8.4.7 | SG0V10080Q | none | missing |
+| Proposition 8.4.8 | SG0V10080R | none | missing |
+| Theorem 8.5.1 | SG0V10080N | none | missing |
+| Corollary 8.5.2 | SG0V10080P | none | missing |
+| Proposition 9.1.2 | SG0V100902 | none | missing |
+| Theorem 9.1.4 | SG0V100904 | none | missing |
+| Lemma 9.1.5 | SG0V100905 | none | missing |
+| Lemma 9.1.6 | SG0V100906 | none | missing |
+| Lemma 9.1.8 | SG0V100907 | none | missing |
+| Proposition 9.2.2 | SG0V100909 | none | missing |
+| Proposition 9.2.4 | SG0V10090B | none | missing |
+| Proposition 9.2.5 | SG0V10090C | none | missing |
+| Lemma 9.3.1 | SG0V10090D | none | missing |
+| Proposition 9.3.3 | SG0V10090F | none | missing |
+| Proposition 9.3.5 | SG0V10090G | none | missing |
+| Lemma 9.3.6 | SG0V10090H | none | missing |
+| Proposition 9.3.7 | SG0V10090R | none | missing |
+| Proposition 9.3.8 | SG0V10090J | none | missing |
+| Proposition 9.4.2 | SG0V10090M | none | missing |
+| Lemma 9.4.3 | SG0V10090N | none | missing |
+| Lemma 9.4.4 | SG0V10090P | none | missing |
+| Proposition 9.4.5 | SG0V10090Q | none | missing |
+| Lemma 10.1.3 | SG0V101003 | `Singularity.Patching.PatchingSystem.mt_trans` | proved |
+| Lemma 10.1.5 | SG0V101005 | none | missing |
+| Theorem 10.2.1 | SG0V10100A | `Singularity.Patching.AbstractPatchingTheorem` | stated |
+| Corollary 10.2.2 | SG0V10100B | none | missing |
+| Proposition 10.2.4 | SG0V10100C | none | missing |
+| Lemma 10.3.1 | SG0V10100D | `Singularity.Patching.PatchingSystem.exists_pos_sublevel_subset`, `Singularity.Patching.PatchingSystem.eq_empty_of_indepLevels_ge`, `Singularity.Patching.PatchingSystem.exists_level_indep`, `Singularity.Patching.PatchingSystem.exists_indep_values`, `Singularity.Patching.PatchingSystem.exists_bump` | proved |
+| Lemma 10.3.2 | SG0V10100E | `Singularity.Patching.PatchingSystem.exists_cutoff` | proved |
+| Lemma 10.3.4 | SG0V10100F | `Singularity.Patching.PatchingSystem.exists_collar` | proved |
+| Lemma 10.3.5 | SG0V10100G | `Singularity.Patching.PatchingSystem.glue_interior`, `Singularity.Patching.PatchingSystem.glue_collar` | proved |
+| Lemma 10.3.6 | SG0V10100H | none | missing |
+| Proposition 10.4.2 | SG0V10100K | none | missing |
+| Proposition 10.4.3 | SG0V10100M | none | missing |
+| Proposition 10.4.4 | SG0V10100N | none | missing |
+| Proposition 10.4.5 | SG0V10100P | `Singularity.Patching.PatchingSystem.globalModels_of_hypersurfaceJoin` | proved |
+| Lemma 11.1.2 | SG0V101102 | none | missing |
+| Proposition 11.1.5 | SG0V101104 | none | missing |
+| Lemma 11.1.11 | SG0V10110A | none | missing |
+| Corollary 11.1.12 | SG0V10110B | `Singularity.LinkFrame.HasGlobalR.exists_controls_univ` | proved |
+| Lemma 11.2.1 | SG0V10110C | `Singularity.lex_induction` | proved |
+| Proposition 11.2.3 | SG0V10110E | none | missing |
+| Theorem 11.2.4 | SG0V10110F | none | missing |
+| Proposition 11.3.2 | SG0V10110J | none | missing |
+| Proposition 11.3.3 | SG0V10110K | none | missing |
+| Proposition 11.3.6 | SG0V10110P | none | missing |
+| Proposition 11.4.1 | SG0V10110Q | none | missing |
+| Proposition 12.1.2 | SG0V101202 | none | missing |
+| Theorem 12.1.3 | SG0V101203 | none | missing |
+| Proposition 12.1.4 | SG0V101204 | none | missing |
+| Lemma 12.2.1 | SG0V101205 | none | missing |
+| Lemma 12.2.2 | SG0V101206 | none | missing |
+| Lemma 12.2.4 | SG0V101207 | none | missing |
+| Lemma 12.2.5 | SG0V101208 | none | missing |
+| Proposition 12.2.6 | SG0V101209 | none | missing |
+| Theorem 12.3.1 | SG0V10120A | `Singularity.StrongResolutionOfGlobalRFFiniteInDim` | stated |
+| Lemma 12.3.2 | SG0V10120B | none | missing |
+| Lemma 12.3.3 | SG0V100802 | none | missing |
+| Lemma 13.1.8 | SG0V101307 | none | missing |
+| Proposition 13.1.9 | SG0V101308 | none | missing |
+| Proposition 13.1.10 | SG0V101309 | none | missing |
+| Theorem 13.1.11 | SG0V10130A | none | missing |
+| Corollary 13.1.12 | SG0V10130B | none | missing |
+| Lemma 13.2.1 | SG0V10130C | none | missing |
+| Proposition 13.2.2 | SG0V10130D | none | missing |
+| Proposition 13.2.3 | SG0V10130E | none | missing |
+| Proposition 13.2.4 | SG0V10130F | none | missing |
+| Lemma 13.2.5 | SG0V10130G | none | missing |
+| Proposition 13.3.2 | SG0V10130J | none | missing |
+| Lemma 13.3.3 | SG0V10130K | none | missing |
+| Proposition 13.3.4 | SG0V10130M | none | missing |
+| Lemma 13.3.5 | SG0V10130N | none | missing |
+| Lemma 13.3.6 | SG0V10130P | none | missing |
+| Theorem 13.3.7 | SG0V10130Q | none | missing |
+| Proposition 13.4.2 | SG0V10130S | none | missing |
+| Theorem 13.4.3 | SG0V10130T | none | missing |
+| Corollary 13.4.4 | SG0V10130V | none | missing |
+| Theorem 13.4.5 | SG0V10130W | none | missing |
+| Proposition 13.5.1 | SG0V10130X | none | missing |
+| Theorem 13.5.2 | SG0V10130Y | none | missing |
+| Corollary 13.5.3 | SG0V10130Z | none | missing |
+| Proposition 14.1.1 | SG0V101401 | none | missing |
+| Lemma 14.1.2 | SG0V101402 | none | missing |
+| Lemma 14.1.3 | SG0V101403 | none | missing |
+| Proposition 14.1.4 | SG0V101404 | none | missing |
+| Lemma 14.2.2 | SG0V101407 | none | missing |
+| Lemma 14.2.3 | SG0V101408 | none | missing |
+| Lemma 14.2.4 | SG0V101409 | none | missing |
+| Lemma 14.3.4 | SG0V10140C | none | missing |
+| Proposition 14.3.5 | SG0V10140D | none | missing |
+| Theorem 14.4.1 | SG0V10140E | none | missing |
+| Corollary 14.4.2 | SG0V10140F | none | missing |
+| Corollary 14.4.3 | SG0V10140G | none | missing |
+| Lemma 15.1.3 | SG0V101503 | none | missing |
+| Lemma 15.1.4 | SG0V101504 | none | missing |
+| Proposition 15.1.5 | SG0V101505 | none | missing |
+| Theorem 15.2.3 | SG0V101508 | none | missing |
+| Lemma 15.2.4 | SG0V101509 | none | missing |
+| Proposition 15.3.4 | SG0V10150D | none | missing |
+| Theorem 15.3.5 | SG0V10150E | none | missing |
+| Corollary 15.3.6 | SG0V10150F | none | missing |
+| Proposition 15.3.7 | SG0V10150G | none | missing |
+| Lemma 15.4.4 | SG0V10150M | none | missing |
+| Theorem 15.4.5 | SG0V10150N | none | missing |
+| Proposition 15.4.6 | SG0V10150P | none | missing |
+| Proposition 15.4.7 | SG0V10150Q | none | missing |
+| Lemma 15.5.1 | SG0V10150R | none | missing |
+| Lemma 15.5.2 | SG0V10150S | none | missing |
+| Theorem 15.5.3 | SG0V10150T | none | missing |
+| Proposition 16.1.3 | SG0V101603 | none | missing |
+| Theorem 16.2.1 | SG0V101604 | none | missing |
+| Corollary 16.2.3 | SG0V101605 | none | missing |
+| Theorem 16.3.2 | SG0V101607 | none | missing |
+| Corollary 16.3.3 | SG0V101608 | none | missing |
+| Theorem 16.4.2 | SG0V10160A | none | missing |
+| Proposition 16.4.3 | SG0V10160B | none | missing |
+| Proposition 16.4.5 | SG0V10160D | none | missing |
+| Theorem 16.4.6 | SG0V10160E | none | missing |
+| Lemma 16.5.1 | SG0V10160J | none | missing |
+| Lemma 16.5.2 | SG0V10160K | none | missing |
+| Proposition 16.6.3 | SG0V10160R | none | missing |
+| Lemma 17.1.2 | SG0V101702 | none | missing |
+| Lemma 17.1.4 | SG0V101704 | none | missing |
+| Lemma 17.1.5 | SG0V101705 | none | missing |
+| Theorem 17.1.6 | SG0V101706 | none | missing |
+| Proposition 17.1.7 | SG0V101707 | none | missing |
+| Lemma 17.2.1 | SG0V101708 | none | missing |
+| Proposition 17.2.2 | SG0V101709 | none | missing |
+| Theorem 17.2.3 | SG0V10170A | none | missing |
+| Corollary 17.2.4 | SG0V10170B | none | missing |
+| Lemma 17.3.1 | SG0V10170H | none | missing |
+| Theorem 17.3.2 | SG0V10170J | none | missing |
+| Theorem 17.4.1 | SG0V10170K | none | missing |
+| Corollary 17.4.2 | SG0V10170M | none | missing |
+| Theorem 17.5.1 | SG0V10170N | none | missing |
+| Corollary 17.5.2 | SG0V10170P | none | missing |
+| Proposition 17.6.2 | SG0V10170R | none | missing |
+| Theorem 17.6.3 | SG0V10170S | none | missing |
+| Corollary 17.6.4 | SG0V10170T | none | missing |
+| Lemma 18.2.3 | SG0V101803 | none | missing |
+| Theorem 18.2.4 | SG0V101804 | none | missing |
+| Corollary 18.2.6 | SG0V101806 | none | missing |
+| Lemma 18.3.3 | SG0V101809 | none | missing |
+| Lemma 18.3.5 | SG0V10180B | none | missing |
+| Proposition 18.3.6 | SG0V10180C | none | missing |
+| Lemma 18.3.7 | SG0V10180D | none | missing |
+| Lemma 18.3.8 | SG0V10180E | none | missing |
+| Proposition 18.4.1 | SG0V10180H | none | missing |
+| Corollary 18.4.2 | SG0V10180J | none | missing |
+| Proposition 18.4.4 | SG0V10170R | none | missing |
+| Proposition 18.4.5 | SG0V10180K | none | missing |
+| Proposition 18.5.4 | SG0V10180N | none | missing |
+| Proposition 19.1.2 | SG0V101902 | `Singularity.ApproximateAdditiveFlowFFiniteInDim.perfect` | proved |
+| Proposition 19.2.1 | SG0V101903 | none | missing |
+| Proposition 19.2.2 | SG0V101904 | none | missing |
+| Proposition 19.2.4 | SG0V101906 | none | missing |
+| Theorem 19.2.5 | SG0V101907 | none | missing |
+| Theorem 19.2.6 | SG0V101908 | none | missing |
+| Proposition 19.2.9 | SG0V101909 | none | missing |
+| Proposition 19.3.1 | SG0V10190A | none | missing |
+| Proposition 19.3.2 | SG0V10190B | none | missing |
+| Proposition 19.3.3 | SG0V10190C | none | missing |
+| Lemma 20.1.3 | SG0V102003 | none | missing |
+| Lemma 20.1.8 | SG0V102008 | none | missing |
+| Lemma 20.1.9 | SG0V102009 | none | missing |
+| Proposition 20.2.2 | SG0V10200A | none | missing |
+| Proposition 20.2.4 | SG0V10200C | none | missing |
+| Lemma 20.2.6 | SG0V10200E | none | missing |
+| Lemma 20.2.8 | SG0V10200G | none | missing |
+| Lemma 20.2.9 | SG0V10200H | none | missing |
+| Proposition 21.1.3 | SG0V102103 | `Singularity.StableChartFFiniteInDim.perfect` | proved |
+| Corollary 21.1.5 | SG0V102104 | none | missing |
+| Lemma 21.1.7 | SG0V102105 | none | missing |
+| Lemma 21.1.8 | SG0V102106 | none | missing |
+| Proposition 21.2.1 | SG0V102107 | none | missing |
+| Theorem 22.1.1 | SG0V10010M | none | missing |
+| Theorem 22.1.3 | SG0V102201 | none | missing |
+| Theorem 22.1.4 | SG0V102202 | none | missing |
+| Corollary 22.2.1 | SG0V102203 | none | missing |
+| Corollary 22.2.2 | SG0V102204 | none | missing |
+| Corollary 22.2.3 | SG0V10010N | none | missing |
+| Corollary 22.2.5 | SG0V102205 | none | missing |
+| Proposition 22.3.1 | SG0V102206 | none | missing |
+| Proposition 22.3.2 | SG0V102207 | none | missing |
+| Lemma 23.1.2 | SG0V102302 | none | missing |
+| Proposition 23.1.3 | SG0V102303 | none | missing |
+| Theorem 23.1.4 | SG0V102304 | none | missing |
+| Proposition 23.1.7 | SG0V102306 | none | missing |
+| Theorem 23.2.2 | SG0V10010P | none | missing |
+| Proposition 23.2.4 | SG0V102308 | none | missing |
+| Corollary 23.2.5 | SG0V102309 | none | missing |
+| Proposition 23.2.6 | SG0V10230A | none | missing |
+| Proposition 23.2.7 | SG0V10230B | none | missing |
+| Proposition 23.2.8 | SG0V10230C | none | missing |
+| Proposition 23.2.9 | SG0V10230D | none | missing |
+| Proposition 23.3.2 | SG0V10230F | none | missing |
+| Theorem 23.3.3 | SG0V10230G | none | missing |
+| Proposition 23.3.4 | SG0V10230H | none | missing |
+| Theorem 23.3.6 | SG0V10230J | none | missing |
+| Proposition 24.1.2 | SG00000018 | `Singularity.Examples.narasimhan` | proved |
+| Theorem 24.2.2 | SG00000015 | `Singularity.moh_bound` | proved |
+| Theorem 24.3.1 | SG0000001T | `Singularity.toric_resolution` | missing |
+| Proposition 24.4.2 | SG0V102403 | `Singularity.General.G11Arcs.arc_lift_iff` | missing |
+| Theorem 24.5.2 | SG0000001K | `Singularity.deJongAlteration` | stated |
+| Theorem 24.5.3 | SG0000001M | `Singularity.exists_regular_alteration_coprime` | missing |
+| Theorem 24.5.4 | SG0000001N | `Singularity.exists_regular_p_alteration` | missing |
+| Theorem 24.6.1 | SG0000001G | `Singularity.localUniformization_inseparable` | stated |
+| Theorem 24.6.2 | SG0000001E | `Singularity.localUniformization_abhyankar` | stated |
+| Proposition 24.7.1 | SG0V102404 | none | missing |
+| Theorem 24.7.2 | SG0000001F | `Singularity.localUniformization_three` | stated |
+| Corollary 25.1.1 | SG0V102501 | none | missing |
+| Corollary 25.1.2 | SG0V102502 | none | missing |
+| Proposition 25.2.3 | SG0V102505 | none | missing |
+
+**Table D.1.2 (the states by chapter).**
+
+| Chapter | Results | proved | proved from named hypotheses | stated | missing |
+|---|---|---|---|---|---|
+| 1 | 18 | 4 | 0 | 3 | 11 |
+| 2 | 4 | 0 | 0 | 0 | 4 |
+| 3 | 22 | 4 | 0 | 0 | 18 |
+| 4 | 22 | 1 | 0 | 0 | 21 |
+| 5 | 15 | 0 | 0 | 0 | 15 |
+| 6 | 27 | 0 | 0 | 0 | 27 |
+| 7 | 24 | 0 | 0 | 1 | 23 |
+| 8 | 13 | 2 | 0 | 0 | 11 |
+| 9 | 18 | 0 | 0 | 0 | 18 |
+| 10 | 14 | 6 | 0 | 1 | 7 |
+| 11 | 11 | 2 | 0 | 0 | 9 |
+| 12 | 11 | 0 | 0 | 1 | 10 |
+| 13 | 23 | 0 | 0 | 0 | 23 |
+| 14 | 12 | 0 | 0 | 0 | 12 |
+| 15 | 16 | 0 | 0 | 0 | 16 |
+| 16 | 12 | 0 | 0 | 0 | 12 |
+| 17 | 18 | 0 | 0 | 0 | 18 |
+| 18 | 13 | 0 | 0 | 0 | 13 |
+| 19 | 10 | 1 | 0 | 0 | 9 |
+| 20 | 8 | 0 | 0 | 0 | 8 |
+| 21 | 5 | 1 | 0 | 0 | 4 |
+| 22 | 9 | 0 | 0 | 0 | 9 |
+| 23 | 15 | 0 | 0 | 0 | 15 |
+| 24 | 11 | 2 | 0 | 4 | 5 |
+| 25 | 3 | 0 | 0 | 0 | 3 |
+| all | 354 | 23 | 0 | 10 | 321 |
