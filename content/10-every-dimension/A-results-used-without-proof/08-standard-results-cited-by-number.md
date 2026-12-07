@@ -26,6 +26,7 @@ Rings are Noetherian, and $(A, \mathfrak m, \kappa)$ is a local ring.
 | integral closure commutes with localization | [Mat, Theorem 9.1 and Section 9] | 1.1 |
 | going up and incomparability for integral extensions | [Mat, Theorem 9.4] | 1.1 |
 | going down for flat homomorphisms | [Mat, Theorem 9.5] | 23.2 |
+| a valuation ring of a field $K$ is maximal for domination among the local subrings of $K$; in particular so is a discrete valuation ring | [Mat, Section 10] | 20.3 |
 | a one-dimensional local domain is regular if and only if it is integrally closed, if and only if it is a discrete valuation ring | [Mat, Theorem 11.2] | 1.1 |
 | a normal domain is the intersection of its localizations at primes of height one, which are discrete valuation rings | [Mat, Theorem 11.5] | 6.2, 9.1 |
 | $\dim_\kappa\mathfrak m/\mathfrak m^2 \ge \dim A$ | [Mat, Theorem 13.4] | 1.1 |
@@ -40,7 +41,7 @@ Rings are Noetherian, and $(A, \mathfrak m, \kappa)$ is a local ring.
 | a localization of a regular local ring at a prime is regular | [Mat, Theorem 19.3] | 6.3 |
 | a regular local ring is integrally closed | [Mat, Theorem 19.4] | 1.1 |
 | a polynomial ring over a regular ring is regular | [Mat, Theorem 19.5] | 6.3, 11.1 |
-| a regular local ring is a unique factorization domain | [Mat, Theorem 20.3] | 1.2, 1.4, 6.3, 8.1, 12.3, 13.1, 22.2, 22.3 |
+| a regular local ring is a unique factorization domain | [Mat, Theorem 20.3] | 1.2, 1.4, 6.3, 8.1, 12.3, 13.1, 20.1, 20.3, 22.2, 22.3 |
 | the local criterion of flatness: for a local homomorphism $A \to B$ and $x \in \mathfrak m_B$ a nonzerodivisor on $B/\mathfrak m_AB$, if $B/xB$ is flat over $A$ then $B$ is flat over $A$ | [Mat, Theorem 22.5 and its Corollary] | 13.3 |
 | the first fundamental sequence $\Omega_{B/A} \otimes_BC \to \Omega_{C/A} \to \Omega_{C/B} \to 0$ | [Mat, Theorem 25.1] | 13.3 |
 | the second fundamental sequence $I/I^2 \to \Omega_{B/A} \otimes_BB/I \to \Omega_{(B/I)/A} \to 0$ | [Mat, Theorem 25.2] | 3.3, 3.4, 13.3 |
@@ -75,7 +76,9 @@ The valuative criteria [Har, Theorems II.4.3 and II.4.7] and [Har, Exercise II.4
 | Result | Reference | Used in |
 |---|---|---|
 | the elements of a ring integral over a subring form a subring, and integrality is transitive | [AM69, Corollaries 5.3 and 5.4] | 6.2 |
+| Zariski's lemma: a field that is finitely generated as an algebra over a field $F$ is finite over $F$ | [AM69, Corollary 5.24] | 21.3 |
 | the Hilbert-Samuel function of a Noetherian local ring is a polynomial of degree $\dim A$ for large arguments | [AM69, Theorem 11.14] | 4.3 |
+| over an algebraically closed field of characteristic $p > 0$, the closed subgroups of $\mathbb G_a^e$ are the common zero sets of additive polynomials $\sum_{i, j}c_{ij}X_i^{p^j}$ | Demazure and Gabriel, *Groupes algébriques*, Tome I (Masson, 1970), [Chapter IV, §3]{.unproved latex-cmd="hbwarn"} | 21.3 |
 | Fitting ideals: definition by minors of a presentation, independence of the presentation, compatibility with base change | [Eis95, Section 20.2] | 3.3 |
 | a finite extension has a primitive element if and only if it has finitely many intermediate fields | [Lan02, Chapter V, Theorem 4.6] | 3.1 |
 | Artin's theorem on the independence of characters | [Lan02, Chapter VI, Theorem 4.1] | 3.6 |

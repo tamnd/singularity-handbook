@@ -6,4 +6,4 @@ Sections A.1 to A.6 contain the results on which proofs in the book depend: comm
 
 A reference printed in the warning colour, the colour of the open statements in the text, is one whose theorem or section number has not been checked against the printed source. The attribution of the result is not in doubt, but the number may be.
 
-The appendix covers the sections of the book that are written. Entries for Sections 6.6, 6.7 and 7.5 to 7.8, for the sections of Chapter 9 after Section 9.3 and for the sections of Chapter 20 after Section 20.2 will be added with those sections.
+The appendix covers the sections of the book that are written. Entries for Sections 6.6, 6.7 and 7.5 to 7.8 and for the sections of Chapter 9 after Section 9.3 will be added with those sections.
