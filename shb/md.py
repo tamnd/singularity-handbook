@@ -1,7 +1,7 @@
 """The conversion of the Markdown of a chapter into the Markdown of a volume.
 
 Each ## heading of a chapter gets a number (2.3) and each bold statement head the number of its section and its
-place there: **Theorem (Moh).** becomes Theorem 2.3.1 (Moh). A line `Node: SG... · Lean: `Name`` under a
+place there: **Theorem (Moh).** becomes Theorem 2.3.1 (Moh). A line `Node: TAG · Lean: `Name`` under a
 statement gets a link to the node on the site and the status of the node: "(status: proved)". A link to a path
 of the site (/node/SG.../) becomes a link to https://singularity.tamnd.com.
 

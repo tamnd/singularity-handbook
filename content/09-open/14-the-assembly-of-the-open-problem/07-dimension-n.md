@@ -10,7 +10,7 @@ reviewed_by: []
 
 The proof of Theorem 14.6.2 does not use the number 4 in an essential way. This section runs the same assembly in each dimension $n \ge 4$. Layer I in dimension $n$ is proved by induction on $m$ from 4 to $n$, and each step $m$ needs three open statements: two kernels over algebraically closed fields and the step $\mathrm{G}_m(p)$ from Section 14.5. Then $\mathrm{Patch}(p, n)$ gives $\mathrm{Res}(p, n)$. The section proves which parts of each cell are theorems: the Abhyankar cell, the complete case, and the finitely generated part of the cell $(m - 1, 1)$, which is Target T1 for each $r$. It names the new kernels exactly. It ends with the literature that holds in every dimension. Nothing here proves $\mathrm{Res}(p, n)$ for any $n \ge 4$ and any prime $p$.
 
-Volume 10 treats the problem in every dimension. Its Chapter 0 starts with Volume 10, Section 0.1 (The statement and the tree), which states G0, that is $\mathrm{Res}(p, n)$ for every prime $p$ and every $n$, and gives the tree of targets G0 to G12 with the status of each target. The Lean form of G0 is the statement `Singularity.General.G0` in `Singularity/General/Targets.lean` of singularity-lean.
+Volume 10 treats the problem in every dimension by another method. Its main theorem gives resolution in every dimension over an F-finite field from three local statements, Statements M, F and C, and a patching theorem on the normalized link (Volume 10, Chapter 1, Resolution of singularities, and Chapter 8, The reduction to local statements). The statement $\mathrm{Res}(p, n)$ for every prime $p$ and every $n$ is the target G0 of the project. Its Lean form is the statement `Singularity.General.G0` in `Singularity/General/Targets.lean` of singularity-lean.
 
 ### Setting
 

@@ -4,6 +4,17 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Changed
+
+- Volume 0, Section 1.1: the description of Volume 10 is the one of the new textbook, which reduces resolution in every dimension over F-finite fields to three local statements and a patching theorem, in place of the tree of targets G0 to G12.
+- Volume 9, Section 14.7: the paragraph on Volume 10 describes the new book and points to its Chapters 1 (Resolution of singularities) and 8 (The reduction to local statements); the Lean statement `Singularity.General.G0` stays.
+- Volume 9, Sections 3.24 and 12.35, the introduction of Chapter 14 and Section 14.42: the results of the old Volume 10 that they cite (Corollaries 8.9.7, 8.10.8 and 8.10.9, Theorems 8.9.6 and 8.11.5, Remarks 8.7.7, 8.9.8, 8.9.9 and 8.11.8, Definition 8.7.6 and Problem 8.11.10) are cited as results of the earlier edition of Volume 10, kept under the tag `archive/vol10-2026-12-07`, since the new Volume 10 does not contain them. Section 3.24 also says in a sentence why its construction is a caution and not a counterexample for $\mathrm{RelRes}_{4, \mathrm{closed}}$.
+- Volume 9, Sections 14.10 and 14.12: the sentences that pointed to the same proofs in the old Volume 10, Chapter 7, are dropped, since these sections prove the results themselves.
+
+### Fixed
+
+- The map loader reads every node file of `blueprint/nodes`, not only the files `SG*.yaml`, so a node with a tag such as `V10.PATCH.ABSTRACT` has its kind, title and status, and the table of `<!-- shb:node-table -->` shows it like any other node. A test covers the table and `shb check` with `V10.` tags.
+
 ## [0.14.61] - 2026-12-07
 
 ### Added

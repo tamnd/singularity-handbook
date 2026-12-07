@@ -1,6 +1,6 @@
 """The map of tamnd/singularity: the nodes of the blueprint, the paper records and the Lean records.
 
-    blueprint/nodes/SG*.yaml   tag, kind, title, lean.statement, lean.proof
+    blueprint/nodes/<TAG>.yaml tag, kind, title, lean.statement, lean.proof
     papers/<Key>.yaml          key, title, authors, year, arxiv
     records/lean.json          the Lean declarations that exist (optional)
 
@@ -14,6 +14,9 @@ statement is not in it, the status is "planned". records/lean.json is read in on
 
 A record is a status string, or an object that can have "status" (used as it is) and "sorry" (true when the
 proof is not finished).
+
+A node file can have any tag that a Node line accepts: SG0000000A for the nodes of the map, V10.PATCH.ABSTRACT for
+the nodes of Volume 10. The tag is the field `tag`, or the name of the file without .yaml.
 """
 
 from __future__ import annotations
@@ -89,7 +92,7 @@ class Map:
     @classmethod
     def load(cls, root: str) -> "Map":
         m = cls(root)
-        for p in sorted(glob.glob(os.path.join(root, "blueprint", "nodes", "SG*.yaml"))):
+        for p in sorted(glob.glob(os.path.join(root, "blueprint", "nodes", "*.yaml"))):
             y = yaml.safe_load(read(p)) or {}
             lean = y.get("lean") or {}
             tag = str(y.get("tag") or os.path.basename(p)[:-5])
