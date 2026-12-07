@@ -28,7 +28,7 @@ Chapter 23 passes from F-finite ground fields to other fields by writing a field
 
 **A.6.5 (blowups and flat base change).** Let $X$ be a scheme, $J$ a quasi-coherent ideal of finite type on $X$ and $X' \to X$ a flat morphism. Then $\operatorname{Bl}_{J\mathcal O_{X'}}X' \cong \operatorname{Bl}_JX \times_XX'$.
 
-*Reference:* [Stacks, Tag 0805]. The text also states this as part of Theorem 6.1.3. *Used in:* Theorem 23.1.4; Section 23.1.
+*Reference:* [Stacks, Tag 0805]. The text also states this as part of Theorem 6.1.3. *Used in:* Theorem 23.1.4; Sections 7.6 and 23.1.
 
 **A.6.6 (Popescu's theorem).** A regular homomorphism of Noetherian rings is a filtered colimit of smooth ring homomorphisms.
 

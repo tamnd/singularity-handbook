@@ -8,7 +8,7 @@ reviewed_by: []
 ---
 ## Log regular rings and toric geometry
 
-The book works with log regular local rings in the chart form of Definition 9.1.1, which is Kato's definition [Kat94, (2.1)] written with a chart $(Q, e)$. In Kato's language the log structure of a log regular scheme is the sheaf of functions that are units off the boundary [Kat94, (11.6)], so the two definitions describe the same rings. Section 6.3 uses the same notion for a local ring and an ideal $\pi$. The first four entries below are the results of Kato and Nizioł that the book takes from this theory; the last two are facts on monoids and cones from toric geometry.
+The book works with log regular local rings in the chart form of Definition 9.1.1, which is Kato's definition [Kat94, (2.1)] written with a chart $(Q, e)$. In Kato's language the log structure of a log regular scheme is the sheaf of functions that are units off the boundary [Kat94, (11.6)], so the two definitions describe the same rings. Section 6.3 uses the same notion for a local ring and an ideal $\pi$. The first four entries below are the results of Kato and Nizioł that the book takes from this theory; the last three are facts on monoids, cones and the orbits of a toric variety from toric geometry.
 
 **A.3.1 (Kato's theorem on log regular rings).** Let $R$ be a Noetherian local ring that is log regular for an ideal $\pi$.
 
@@ -44,4 +44,8 @@ The book works with log regular local rings in the chart form of Definition 9.1.
 
 (d) If two rational polyhedral cones $\sigma, \sigma'$ meet in a common face, there is $m \in \sigma^\vee \cap (-\sigma')^\vee \cap M$ with $\sigma \cap m^\perp = \sigma' \cap m^\perp = \sigma \cap \sigma'$.
 
-*Reference:* [Ful93, Section 1.2]; [CLS, Section 1.2]. These are the facts (C1) to (C4) of Section 6.4. *Used in:* Sections 6.4 and 6.5.
+*Reference:* [Ful93, Section 1.2]; [CLS, Section 1.2]. These are the facts (C1) to (C4) of Section 6.4. *Used in:* Proposition 7.5.4(2); Sections 6.4, 6.5 and 7.5.
+
+**A.3.7 (orbits of a toric variety).** Let $\Sigma$ be a fan in $N_{\mathbb R}$ and $X_\Sigma$ the toric variety over a field $k$. Then $X_\Sigma$ is the disjoint union of the orbits $O(\tau)$ of the torus, one for each $\tau \in \Sigma$, and $O(\tau)$ has dimension $n - \dim\tau$. The closure of $O(\tau)$ is the closed set $V(\tau)$ of Proposition 6.4.4, part 5; it is irreducible of codimension $\dim\tau$ and is the union of the orbits $O(\tau')$ with $\tau \subseteq \tau'$. If every cone of $\Sigma$ is regular, the complement of the torus is an snc divisor whose components are the $V(\rho)$ for the rays $\rho$ of $\Sigma$, and its strata are the $V(\tau)$ with $\tau \ne 0$.
+
+*Reference:* [Ful93, Section 3.1]. *Used in:* Proposition 7.5.4(3); Section 7.5.

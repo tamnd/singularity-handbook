@@ -24,7 +24,7 @@ Rings are commutative and Noetherian unless the contrary is said, and $p$ is a p
 
 (b) If $A$ is regular of dimension $m$ and $x_1, \dots, x_m$ is a regular system of parameters, this map is an isomorphism for every coefficient field $C$, so $A \cong \kappa[[X_1, \dots, X_m]]$.
 
-*Reference:* [Coh46]; [Mat, Theorem 28.3] for the existence of coefficient fields, and [Mat, Sections 28 and 29] for the rest. In characteristic $p$ the existence of a coefficient field is also proved in the text, as Theorem 3.5.3(a). The notes to Chapter 21 cite part (b) as [Mat86, Theorem 29.7]. *Used in:* Theorem 3.5.2; Sections 3.4, 3.5, 4.4, 7.2, 9.1, 16.4, 17.6, 18.4 and 19.2.
+*Reference:* [Coh46]; [Mat, Theorem 28.3] for the existence of coefficient fields, and [Mat, Sections 28 and 29] for the rest. In characteristic $p$ the existence of a coefficient field is also proved in the text, as Theorem 3.5.3(a). The notes to Chapter 21 cite part (b) as [Mat86, Theorem 29.7]. *Used in:* Theorem 3.5.2; Sections 3.4, 3.5, 4.4, 7.2, 7.5, 9.1, 16.4, 17.6, 18.4 and 19.2.
 
 **A.1.4 (separating transcendence bases).** Let $K/k$ be a finitely generated field extension. If $K/k$ is separable, it has a separating transcendence basis: a transcendence basis $t_1, \dots, t_n$ such that $K/k(t_1, \dots, t_n)$ is finite separable. In particular this holds whenever $k$ is perfect.
 
