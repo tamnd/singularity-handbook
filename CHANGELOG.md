@@ -7,6 +7,15 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 ### Added
 
 - Volume 9, Chapter 9 (The proof of Target T5): Section 9.113 (The reduction of T5 to M at tau = 2 and the class R_bi), on issue #724. It shows that R-CP1, HR-SEP2 and HR-NG2 together are property M at $\tau = 2$, so that T5 is equivalent to M at $\tau = 2$ and M on R_bi for each $m \ge 2$. It also describes the NG bases with $\tau = 2$, proves that a dense henselian subfield of full $p$-degree is relatively algebraically closed with the dense pair criterion at $\tau = 2$, and gives a criterion for the first entries of henselian good pairs.
+- Volume 9, Chapter 12 (The patching statement): Section 12.51 (Punctual uniformization for rational rank one valuations with a dense coordinate subspace), on issues #1434 and #736. If a valuation of rank one is generated over a subfield $E$ by elements that are dense over $E$, an approximation by elements of $E$ reduces each polynomial to an element of $E$ times a unit. When the quadratic sequence of a regular model of $E$ reaches the valuation ring, $\mathrm{PLU}(C)$ and $\mathrm{PMon}(C)$ hold at every affine model $C$ inside the polynomial model (Theorem 12.51.3). In dimension $4$ this gives $\mathrm{PLU}(A, v)$ and the pointwise step for the valuations with residue field $k$ that are dense over a subfield of transcendence degree $2$ (Corollary 12.51.5), in particular when a coordinate plane is dense (Corollary 12.51.6) or the restriction to a coordinate $3$-space is discrete (Corollary 12.51.8). An explicit valuation of $k(x, y)$ with value group $\mathbb{Z}[1/p]$ and $\sum_i\delta_i = p/(p - 1)$ (Lemma 12.51.10) gives a valuation of $k(x_1, \dots, x_4)$ in characteristic $p$ for which the quadratic sequence of $A$ does not reach $\mathcal{O}_v$ while $\mathrm{PLU}(A, v)$ holds (Proposition 12.51.11 and Corollary 12.51.12). Lemma 12.51.14 sorts one element over a subfield into three types, and Problem 12.51.15 states the open cases: value-algebraic chains and pseudo limits with bounded approximation.
+
+### Changed
+
+- Volume 9, Section 12.48: Problem 12.48.11, item 5, its status line and the last item of what the section does not prove now point to Section 12.51.
+- Volume 9, Section 12.49: Problem 12.49.9, item 1, and the paragraph after it now point to Section 12.51 and Problem 12.51.15, in place of the research note under review.
+- Volume 9, Section 12.46: Problem 12.46.13, item 1, now records the rational rank $1$ cases of Section 12.51.
+- Volume 9, Section 14.42: the remark after Corollary 14.42.6 now says that its hypothesis is not necessary, by Corollary 12.51.12.
+- Volume 9, Chapter 12: the introduction has a paragraph on Section 12.51.
 
 ## [0.14.54] - 2026-12-07
 
