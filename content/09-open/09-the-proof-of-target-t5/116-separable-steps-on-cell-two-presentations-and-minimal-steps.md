@@ -850,6 +850,8 @@ The scope is narrow. The frame must have a homogeneous coordinate, and the partn
 7. The twisted Theorem 9.28.27 for $q = p^a$ with $a \ge 2$. Then $\wp_{c,q}$ is only $\mathbb{F}_q$-linear, the step over $N_2(y)$ has degree $q$, and Proposition 4.5.12 and the frame results of Lemma 9.116.52 are stated for degree $p$ only.
 8. An infinite joint peeling with $D$ outside $K_0[t_1]$. A first test: is there $D \in N_1$ with $R_H(D) = -R_H(x_1^{-1}t_2)$ below $-1/2$, on the data of Example 9.116.37? Also the converse of Proposition 9.116.29, part 1, without the frame condition of part 2.
 
+Section 9.120 answers items 1 and 2 for HR, and item 3 at $D = 0$ for homogeneous frames (Remark 9.120.15).
+
 ### Exercises
 
 1. Show that $\wp_{c,q}(v) = cv^q - v$ is $\mathbb{F}_q$-linear on $N_2$, and that $X \mapsto X + v$ turns $cX^q - X = u$ into $cX^q - X = u + \wp_{c,q}(v)$. *Hint:* $i^q = i$ for $i \in \mathbb{F}_q$.
