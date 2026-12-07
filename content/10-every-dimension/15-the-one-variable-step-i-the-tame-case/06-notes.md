@@ -1,0 +1,21 @@
+---
+title: Notes
+nodes: []
+sources: [EP, Kap42, Zar40, Mac36, Kuh10b, NS14, Vaq07, BGR]
+status: drafted
+drafted_by: writer
+reviewed_by: []
+---
+## Notes
+
+*Krasner's lemma and the isolation radius.* The approximation step of Section 15.4 rests on Krasner's lemma: over a henselian field, an element closer to a separable algebraic element $a$ than all conjugates of $a$ are to $a$ generates a field containing $a$. Krasner proved it in his work on extensions of complete valued fields in the 1940s; the textbook form we use, for henselian fields of any rank, is in Engler and Prestel [EP]. The Hasse bounds of Definition 15.4.1 are the quantitative form of the same fact, and they are what makes a chart over $l(a)$ come down to $l$ in Lemma 15.5.2.
+
+*Distances and immediate extensions.* The distance $\delta$ of a state and the alternative between attained and non attained distances go back to Ostrowski's theory of pseudo-convergent sequences in his 1935 memoir on the arithmetic theory of fields, and to Kaplansky [Kap42], who separated pseudo-Cauchy sequences of algebraic type from those of transcendental type and described immediate extensions through them. A state with $\delta > 0$ not attained corresponds to a pseudo-Cauchy sequence in $l$ without limit in $l$. A zero $\tau$ of $\psi$ with $|U - \tau| < \delta$ is an algebraic limit of such a sequence, which is then of algebraic type, and Theorem 15.4.5 turns this limit into a Krasner pair.
+
+*The tame barycentre.* In residue characteristic $0$ the mean of the roots of a polynomial lies in the base field and is at least as close to $U$ as the farthest root; this is Corollary 15.3.6 without the degree hypothesis (Exercise 15.7.14). It is the argument behind Zariski's local uniformization in characteristic $0$ [Zar40], and in a different language behind MacLane's key polynomials [Mac36]. In characteristic $p$ the mean is not available when $p$ divides the degree, and Corollary 15.3.6 fails for elements of degree $p$ (Exercise 15.7.5). This failure is where the theory of defect starts; Kuhlmann's classification of Artin-Schreier defect extensions [Kuh10b] shows which configurations of roots occur, and Section 16.1 matches them with the three cases of Definition 15.4.3.
+
+*The Frobenius barycentre and the measure.* The Frobenius barycentre of Proposition 15.3.4, the Krasner pairs, the potential, the root degree sum and the measure $\mu$ belong to the method of this book. The estimate of Proposition 15.3.4 is elementary, and estimates of the same kind, comparing a power of $U$ with symmetric functions of nearby roots, appear in the theory of key polynomials and their relation to pseudo-convergent sequences (Vaquié [Vaq07], Novacoski and Spivakovsky [NS14]); we have not found the statement in this form there. The proof of Proposition 15.4.6 given in Section 15.4 works with the residues of the conjugates and does not use the inertia group of a normal closure.
+
+*Discs.* The open and closed discs, the Gauss norms of Proposition 14.1.4 (H10) and the counting of zeros by Newton polygons are standard in non-Archimedean analysis; Bosch, Güntzer and Remmert [BGR] is the reference. In the language of Berkovich spaces, the disc $B_l(U)$ determines a point of the Berkovich affine line over the completion of $l$; we do not use this.
+
+*Which hypotheses are needed.* Lemma 15.5.2 needs $|U^q - a| < \rho$, where $\rho$ is the isolation radius of $a$: then the Hasse ratios at $U^q$ have absolute value less than $1$, Newton's method for $f$ started at $U^q$ converges to $a$, and $a$ lies in the henselization of $l(U)$. If $a$ is a multiple root, as for $f = Y^p - x$, or if $U^q$ is as far from $a$ as from another root, nothing of this kind holds. Lemma 15.4.4(b), and so the drop of the measure in Theorem 15.5.3, needs condition (K4): without it the element $a$ could lie outside $l^h(\tau)$ for a zero $\tau$ in the new disc, and the degree of $\tau$ need not drop. The theorem uses $\mathrm{LM}_d(\Omega)$ only for the base $l$, in the descent; Remark 14.4.6 explains why the induction nevertheless carries the hypothesis for all fields of transcendence degree $d$. Example 15.5.5 shows that the potential alone is not a measure for the tame step, which is why $\mu$ has a second entry.
