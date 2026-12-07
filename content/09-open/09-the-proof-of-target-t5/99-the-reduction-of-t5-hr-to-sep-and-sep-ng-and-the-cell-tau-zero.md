@@ -289,7 +289,7 @@ This statement is not in Lean.
 
 So Target T5-HR has exactly three open parts:
 
-1. (SEP), which is (SEP)$_{\tau=2}$ (Corollary 9.94.11, part 3). It is about the data of cell 2 with $\lambda_1 < \infty$. All of them have full $p$-degree and $\tau = 2$.
+1. (SEP), which is (SEP)$_{\tau=2}$ (Corollary 9.94.11, part 3). It is about the data of cell 2 with $\lambda_1 < \infty$. All of them have full $p$-degree and $\tau = 2$. Status note (Section 9.116): still open. Section 9.116 shows that at $\tau = 2$ HR is a density condition, that a minimal step is an Artin-Schreier step exactly when it is Galois, and that the other minimal steps are $cX^q - X = u$ over $N_2$. For the Galois minimal steps every known sufficient condition reduces to (Alt1') for some presentation (Theorem 9.116.14). For the non-Galois steps of degree $p$ in Setting H the twisted Theorem 9.28.27 holds with no tame descent (Corollary 9.116.54). The open case is Question 9.116.41.
 2. (SEP-NG)$_{\tau=2}$. It is about the bases of cell 4 with $\tau = 2$ and no henselian good pair. These bases contain (O2). The statement holds if (TERM)$_{\tau=2}$ holds (Remark 9.99.6, part 1).
 3. (SEP-NG)$_{\tau=1}$. It is about the bases of pure Type I with $\tau = 1$, all in cell 4. $F_{ex}$ is one of them.
 
@@ -349,7 +349,7 @@ This statement is not in Lean.
 
 ### What stays open
 
-1. (SEP), on the data of cell 2 with $\lambda_1 < \infty$. All of them have $\tau = 2$. Only minimal steps are needed (Theorem 9.99.7).
+1. (SEP), on the data of cell 2 with $\lambda_1 < \infty$. All of them have $\tau = 2$. Only minimal steps are needed (Theorem 9.99.7). Status note (Section 9.116): still open. Section 9.116 shows that at $\tau = 2$ HR is a density condition, that a minimal step is an Artin-Schreier step exactly when it is Galois, and that the other minimal steps are $cX^q - X = u$ over $N_2$. For the Galois minimal steps every known sufficient condition reduces to (Alt1') for some presentation (Theorem 9.116.14). For the non-Galois steps of degree $p$ in Setting H the twisted Theorem 9.28.27 holds with no tame descent (Corollary 9.116.54). The open case is Question 9.116.41.
 2. (SEP-NG)$_{\tau=2}$ (Question 9.99.19), and whether every NG base with $\tau = 2$ lies in (O2).
 3. (SEP-NG)$_{\tau=1}$ (Question 9.99.18). A first test is an explicit finite separable immediate step over $F_{ex}^h$ that is not of the kinds of Proposition 9.24.34, part 1. Such a step is either HR, or it gives a counterexample to Target T5-HR. The separable towers over $h(E)$ and $h(K_0(t_2))$ of Theorem 9.71.8, part 1, and Theorem 9.71.9, part 2, do not give such a step: they lie in $F_{ex}^h$ (Theorem 9.71.8, part 5, and Step 8 of its proof). Section 9.102 shows that each such step over $F_{ex}^h$ is HR, relative to Theorem 4.1.2, and descends to $h(K_0(t_2))$ (Corollary 9.102.10 and Proposition 9.102.11). Whether one exists is Question 9.102.32. Status note (Section 9.112): closed by Theorem 9.112.9 and Corollary 9.112.11.
 4. A method for (SEP-NG) with a first coordinate whose first level is not separable-algebraically maximal (Proposition 9.99.16).

@@ -4,6 +4,15 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Chapter 9 (The proof of Target T5): Section 9.116 (Separable steps on cell 2: presentations and minimal steps), on issue #724. At $\tau = 2$ HR is a density condition (Theorem 9.116.2), and the first order condition always holds (Proposition 9.116.5). A minimal step is an Artin-Schreier step exactly when it is Galois, and the other minimal steps are $cX^q - X = u$ over $N_2$ (Theorems 9.116.9, 9.116.15 and 9.116.17). For the Galois minimal steps the known sufficient conditions reduce to (Alt1') for some presentation (Theorem 9.116.14). Part F shows that the class of $r_1t_1^p + r_2t_2^p$ is never a defect class for monomial coefficients outside $p\Gamma$ (Corollary 9.116.44), that it is HR in two regions (Proposition 9.116.46) and, for $p$ odd under (ZG), on the data of Theorem 9.28.23 (Theorem 9.116.49), and it proves the twisted Theorem 9.28.27 in degree $p$ with no tame descent (Theorems 9.116.51 and 9.116.53, Corollary 9.116.54, Proposition 9.116.55). (SEP) on cell 2 stays open (Question 9.116.41).
+
+### Changed
+
+- Volume 9, Section 9.99: the two items (SEP) on cell 2 in the lists of open statements carry a status note that points to Section 9.116.
+- Volume 9, the introduction of Chapter 9 describes Section 9.116.
+
 ## [0.14.54] - 2026-12-07
 
 ### Added
