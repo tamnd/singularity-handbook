@@ -1,5 +1,0 @@
-# Layer I
-
-This chapter treats target G4, Layer I: $\mathrm{LU}^{\mathrm{ac}}(p, m)$ for every prime $p$ and every $m$, that is $\mathrm{K3}_m(p)$ for every $m \ge 4$. Status: open for $m \ge 4$. The kernel K2 is proved in Lean for every $m$. Milestone: "G4. Layer I".
-
-In this edition the chapter has four sections. Section 4.1 defines the cells $(r, s)$ and their parts, and it proves the trichotomy: for $s \ge 2$ each valuation lies in the complete part, in $\mathrm{Z}(r, s)$ or in $\mathrm{N}(r, s)$. Section 4.2 proves the counting lemma: $\mathrm{K3}_m$ has $2m - 5$ parts, and up to dimension $n$ there are $(n - 3)(n - 1)$ open parts. Section 4.3 gives the parts that are known or proved: the cells with $s \le 1$ by Targets T1, T2 and T3, with their Lean names, and the complete part by Knaf and Kuhlmann [KK09, Theorem 1.5]. Section 4.4 treats the open parts $\mathrm{Z}$ and $\mathrm{N}$, with worked examples and the sub-targets of the plan. Later sections will treat the towers of the parts $\mathrm{Z}$, the parts $\mathrm{N}$ and the other sub-targets of G4 in more detail. Section 0.1 states the main arrow, in which $\mathrm{K3}_m(p)$ is a hypothesis.

@@ -157,6 +157,20 @@
   \vspace{28pt}%
   \@afterheading}
 
+% \hbpart{title}{label}: a part of a volume (Part I. The problem), on a new page, in the contents
+\newcommand\hbpart[2]{%
+  \cleardoublepage\global\hb@freshtrue\global\hb@afterentryfalse
+  \thispagestyle{hbplain}%
+  \phantomsection\label{#2}%
+  \addcontentsline{toc}{part}{#1}%
+  \markboth{#1}{#1}%
+  \vspace*{1.6in}%
+  {\noindent\color{hbaccent}\rule{\textwidth}{1.2pt}\par}
+  \vspace{12pt}%
+  {\noindent\raggedright\sffamily\bfseries\color{hbaccent}\fontsize{30}{36}\selectfont #1\par}
+  \vspace{28pt}%
+  \@afterheading}
+
 % Each entry starts a page (\hbentrypagetrue, the default; \hbentrypagefalse runs them on). The first entry after a group heading stays
 % under it, and a group heading that follows an entry starts a page of its own.
 \newif\ifhbentrypage \hbentrypagetrue
@@ -347,6 +361,11 @@
   {\noindent\sffamily\bfseries\normalsize\color{hbaccentdark}%
    \setlength\@tempdima{3em}\leftskip\z@\rightskip\@pnumwidth plus 1fil\parfillskip -\@pnumwidth
    \let\numberline\hb@tocnum #1\nobreak\hfill\nobreak\hb@pnum{#2}\par}\nobreak}
+\renewcommand*\l@part[2]{%
+  \addpenalty{-\@highpenalty}\vskip 18pt plus 2pt
+  {\noindent\sffamily\bfseries\large\color{hbaccent}%
+   \leftskip\z@\rightskip\@pnumwidth plus 1fil\parfillskip -\@pnumwidth
+   #1\nobreak\hfill\nobreak\hb@pnum{#2}\par}\nobreak}
 \def\hb@tocnum#1{\makebox[3em][l]{#1}}
 \def\hb@pnum#1{\hb@to\@pnumwidth{\hss #1}}
 \def\hb@to{\hbox to}

@@ -316,6 +316,84 @@ class TestHighlight(HighlightVolume):
         self.assertIn("03-bare.md:8: Statement with no Node line", "\n".join(warns))
 
 
+APPENDIX_SECTION = ("---\ntitle: Notation\nnodes: [SG0000000A]\nstatus: drafted\ndrafted_by: writer\n---\n"
+                    "## Notation\n\n**Definition.** A word.\n\n**Theorem (a name).** A claim.\n\n"
+                    "Node: SG0000000A · Lean: `Singularity.isResolution_id`\n")
+
+
+class PartsVolume(Tmp):
+    """The fixture with two parts, a preface and an appendix."""
+
+    def setUp(self):
+        super().setUp()
+        self.write("00-test/volume.yaml", "number: 0\ntitle: Test\nsubtitle: A small volume for the tests\nparts:\n"
+                   "  - title: Part I. The start\n    chapters: [1]\n    intro: part-1.md\n"
+                   "  - title: Part II. The rest\n    chapters: [2]\n  - title: Appendices\n    chapters: [A]\n")
+        self.write("00-test/part-1.md", "# Part I\n\nThis part has one chapter.\n")
+        self.write("00-test/intro.md", "# Introduction\n\nWhat the volume does.\n")
+        self.write("00-test/00-preface/intro.md", "# Preface\n\nWhat the book does.\n")
+        self.write("00-test/A-notation/intro.md", "# Notation\n\nThe symbols of the book.\n")
+        self.write("00-test/A-notation/01-notation.md", APPENDIX_SECTION)
+
+    def markdown(self):
+        book = Book(self.content, self.map)
+        return book.markdown(book.volume(0))[0]
+
+
+class TestParts(PartsVolume):
+    def test_load(self):
+        (v,) = load(self.content)
+        self.assertEqual([c.label for c in v.chapters], ["0", "1", "2", "A"])
+        pre, app = v.chapters[0], v.chapters[-1]
+        self.assertTrue(pre.preface)
+        self.assertEqual((app.letter, app.slug, app.title, app.preface), ("A", "notation", "Notation", False))
+        self.assertEqual([(p.title, p.chapters) for p in v.parts],
+                         [("Part I. The start", ["1"]), ("Part II. The rest", ["2"]), ("Appendices", ["A"])])
+        self.assertEqual(v.parts[0].intro, "This part has one chapter.")
+        self.assertEqual([v.part_of(c) for c in v.chapters], [None, 0, 1, 2])
+
+    def test_markdown(self):
+        md = self.markdown()
+        self.assertIn("# Preface {#v0-preface}", md)
+        self.assertIn("# Part I. The start {#v0-part-1 .part}\n\n\nThis part has one chapter.", md)
+        self.assertIn("# Appendices {#v0-part-3 .part}", md)
+        self.assertIn("# Appendix A. Notation {#v0-app-a}", md)
+        self.assertIn('## Notation {#v0-app-a-notation num="A.1"}', md)
+        self.assertIn("[Definition A.1.1.]", md)
+        self.assertIn("[Theorem A.1.2 (a name).]", md)
+        # each part heading comes once, just before its first chapter, and the preface is before all parts
+        order = [md.index(s) for s in ("# Preface", "# Introduction", "# Part I.", "# The first chapter", "# Part II.", "# Second",
+                                       "# Appendices", "# Appendix A.")]
+        self.assertEqual(order, sorted(order))
+        self.assertEqual(md.count(".part}"), 3)
+
+    def test_number(self):
+        self.write("00-test/00-preface/01-why.md", "---\ntitle: Why\nstatus: drafted\ndrafted_by: writer\n---\n"
+                   "## Why\n\n**Remark.** A remark.\n")
+        with redirect_stdout(io.StringIO()):
+            changed = number.run(load(self.content), write=True)
+        self.assertNotIn("01-why.md", "\n".join(changed))
+        t = read(os.path.join(self.content, "00-test", "A-notation", "01-notation.md"))
+        self.assertIn("**Definition A.1.1.**", t)
+        self.assertIn("**Theorem A.1.2 (a name).**", t)
+        with redirect_stdout(io.StringIO()):
+            self.assertEqual(number.run(load(self.content), write=True), [])   # a second run changes nothing
+        self.assertIn("[Theorem A.1.2 (a name).]", self.markdown())
+
+    def test_check(self):
+        faults, warns = check(load(self.content), Map.load(self.map), self.tmp)
+        self.assertEqual((faults, warns), ([], []))
+        self.write("00-test/volume.yaml", "number: 0\ntitle: Test\nparts:\n  - chapters: [1, 7]\n    intro: nope.md\n")
+        self.write("00-test/00-preface/01-why.md", "---\ntitle: Why\nstatus: drafted\ndrafted_by: writer\n---\n"
+                   "## Why\n\n**Theorem.** A claim.\n\nNode: SG0000000A · Lean: `Singularity.isResolution_id`\n")
+        faults, _ = check(load(self.content), Map.load(self.map), self.tmp)
+        text = "\n".join(faults)
+        self.assertIn("part 1 has no title", text)
+        self.assertIn("part 1 names chapter 7, which the volume does not have", text)
+        self.assertIn("the intro of part 1 is not found", text)
+        self.assertIn("01-why.md: a numbered statement in the preface", text)
+
+
 class TestCli(unittest.TestCase):
     def run_cli(self, argv):
         with redirect_stdout(io.StringIO()) as out, redirect_stderr(io.StringIO()):
@@ -382,6 +460,27 @@ class TestHighlightOutput(HighlightVolume):
         self.assertIn('<span class="unproved"><strong>Statement M (monomialization).</strong></span>', r.stdout)
         self.assertIn('<span class="unproved">planned</span>', r.stdout)
         self.assertNotIn("latex-", r.stdout)
+
+
+@unittest.skipUnless(shutil.which("pandoc"), "pandoc is not installed")
+class TestPartsOutput(PartsVolume):
+    def test_latex(self):
+        from shb.latex import pandoc_latex
+        tex = pandoc_latex(self.markdown())
+        self.assertIn(r"\hbpart{Part I. The start}{v0-part-1}", tex)
+        self.assertIn(r"\hbintro{Preface}{v0-preface}", tex)
+        self.assertIn(r"\hbintro{Appendix A. Notation}{v0-app-a}", tex)
+        self.assertIn(r"\hbsection{A.1}{Notation}{v0-app-a-notation}", tex)
+
+    def test_html(self):
+        import subprocess
+        from shb.paths import ROOT
+        r = subprocess.run(["pandoc", "-f", "markdown-auto_identifiers-raw_tex", "-t", "html5", "--wrap=none", "--lua-filter",
+                            os.path.join(ROOT, "filters", "shb.lua")], input=self.markdown(), capture_output=True,
+                           text=True, check=True)
+        self.assertIn('<h1 class="part" id="v0-part-1">Part I. The start</h1>', r.stdout)
+        self.assertIn('<h1 id="v0-app-a">Appendix A. Notation</h1>', r.stdout)
+        self.assertIn('<h2 id="v0-app-a-notation">A.1 Notation</h2>', r.stdout)
 
 
 if __name__ == "__main__":

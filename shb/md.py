@@ -6,8 +6,10 @@ statement gets a link to the node on the site and the status of the node: "(stat
 of the site (/node/SG.../) becomes a link to https://singularity.tamnd.com.
 
 A head can carry a letter in place of a number: **Statement M (monomialization).** keeps its letter and takes
-no number. In a volume with `highlight_unproved: true` in its volume.yaml, a theorem, proposition, lemma or
-corollary whose node is not proved, and every statement, conjecture and question, is set in a Div .unproved
+no number. In an appendix the numbers start with its letter: Section A.1, Theorem A.1.2.
+
+In a volume with `highlight_unproved: true` in its volume.yaml, a theorem, proposition, lemma or corollary whose
+node is not proved, and every statement, conjecture and question, is set in a Div .unproved
 (LaTeX: the environment hbunproved, a thin bar at the left) from its head to its Node line, with its head and
 the status in the warning colour. The line <!-- shb:node-table --> becomes the table of the Node lines of the
 volume (Book.markdown).
@@ -31,7 +33,7 @@ _FENCE = re.compile(r"^(`{3,}|~{3,})")
 _MATH = re.compile(r"\$\$.*?\$\$|(?<![\\$])\$[^$\n]+\$", re.S)
 _LINK = re.compile(r"(?<!!)\[((?:[^\[\]]|\[[^\]]*\])*)\]\(([^)\s]+)\)")
 # groups: the kind, a lower case word after it, a letter in place of the number (Statement M), the name
-_STMT = re.compile(r"^\*\*(" + KINDS + r")((?: [a-z]+)?)(?: ([A-Z][0-9]*'*)| [0-9]+(?:\.[0-9]+)*)?"
+_STMT = re.compile(r"^\*\*(" + KINDS + r")((?: [a-z]+)?)(?: ([A-Z][0-9]*'*)| (?:[A-Z]\.)?[0-9]+(?:\.[0-9]+)*)?"
                    r"((?: \((?:[^()]|\([^()]*\))*\))?)\.\*\*")
 # Node: SG0000000A · Lean: `Singularity.foo` (status: proved)
 NODE = re.compile(r"^Node:\s*(\S+?)(?:\s*·\s*(.*?))?(?:\s*\(status: [a-z-]+\))?\s*$")

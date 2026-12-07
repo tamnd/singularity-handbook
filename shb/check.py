@@ -3,6 +3,9 @@
 A fault fails the check:
 - the map (tamnd/singularity) is not found;
 - a volume has no volume.yaml, or the file has no title;
+- a part in volume.yaml has no title, names a chapter that the volume does not have, or names an intro file that
+  does not exist;
+- a section of the preface has a numbered statement (a preface has none);
 - a section has no title, no status, a status that is not drafted, checked or reviewed, no drafted_by, or the
   status reviewed with an empty reviewed_by;
 - a section does not open with a ## heading;
@@ -117,6 +120,17 @@ def check(volumes: list[Volume], smap: Map, root: str) -> tuple[list[str], list[
         p = os.path.join(v.dir, "intro.md")
         if os.path.exists(p):
             _style(os.path.relpath(p, root), read(p), faults)
+        labels = {ch.label for ch in v.chapters}
+        for i, part in enumerate(v.parts, 1):
+            if not part.title:
+                faults.append(f"{vrel}/volume.yaml: part {i} has no title")
+            for c in part.chapters:
+                if c not in labels:
+                    faults.append(f"{vrel}/volume.yaml: part {i} names chapter {c}, which the volume does not have")
+            if part.intro_path and not os.path.exists(part.intro_path):
+                faults.append(f"{vrel}/volume.yaml: the intro of part {i} is not found")
+            elif part.intro_path:
+                _style(os.path.relpath(part.intro_path, root), read(part.intro_path), faults)
         for ch in v.chapters:
             ip = os.path.join(ch.dir, "intro.md")
             if os.path.exists(ip):
@@ -137,6 +151,8 @@ def check(volumes: list[Volume], smap: Map, root: str) -> tuple[list[str], list[
                     faults.append(f"{rel}: the status is reviewed and reviewed_by is empty")
                 if not re.match(r"\s*## ", body):
                     faults.append(f"{rel}: a section must open with a ## heading")
+                if ch.preface and any((m := _STMT.match(ln)) and not m.group(3) for ln in body.split("\n")):
+                    faults.append(f"{rel}: a numbered statement in the preface")
                 fm_nodes = {str(t) for t in fm.get("nodes") or []}
                 for t in sorted(fm_nodes):
                     if smap.exists and t not in smap.nodes:
