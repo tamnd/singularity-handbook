@@ -1,7 +1,7 @@
 ---
 title: Ordered abelian groups and Hahn series
 nodes: [SG0V100501, SG0V100502, SG0V100503, SG0V100504, SG0V100505, SG0V100506]
-sources: [Hah07, Neu49, Hig52, Kru32, Kap42, Mac39, Poo93]
+sources: [Hah07, Neu49, Hig52, Kru32, Kap42, Mac39b, Poo93]
 status: drafted
 drafted_by: writer
 reviewed_by: []
