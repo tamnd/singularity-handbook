@@ -4,6 +4,15 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+### Added
+
+- Volume 9, Chapter 9 (The proof of Target T5): Section 9.117 (An elliptic degree-two step lies in cell three), on issue #724. A field lies in cell 4 if and only if no coordinate is a good first entry (Proposition 9.117.3). A construction gives degree-two steps with $\tau = 2$ whose coordinates avoid $K_0(g)$ (Theorem 9.117.6), among them $F_{ell}$: $Y^2 + Y = X^3 + g$ over $F_*$ (Corollary 9.117.8). A root radius (Lemma 9.117.11) and a perturbation result (Proposition 9.117.12) decide when $Y$ is good, with one edge case open (Theorem 9.117.15), and the twists $u_m$ are good for large $m$ (Theorem 9.117.17), so $F_{ell}$ lies in cell 3 (Corollary 9.117.19, Theorem 9.117.20). Over every datum of Test 2 type in regime (b1): the steps with $Y \in F'^h$ split into Cases A and B (Proposition 9.117.22), twists by elements of $B$ keep good first entries good (Theorem 9.117.24), and every step $Y^2 + Y = a + \varepsilon t_2$ with $a \in E$ lies in cell 3, has M, is not in (O) and has $\tau(F) = \tau(F')$ (Theorem 9.117.26). Naive twists can fail in cell 3 (Proposition 9.117.28, Example 9.117.29). The cell and M carry over to data of Hahn type (Theorem 9.117.30). Question 9.8.26 and Question 9.117.31 stay open.
+
+### Changed
+
+- Volume 9, Section 9.8: the remark after Question 9.8.26 points to Corollary 9.117.19 and Theorems 9.117.26 and 9.117.30.
+- Volume 9, Chapter 9 introduction: a paragraph on Section 9.117.
+
 ## [0.14.54] - 2026-12-07
 
 ### Added

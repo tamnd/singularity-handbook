@@ -430,7 +430,7 @@ Status: open.
 
 This statement is not in Lean.
 
-If every field with $\tau = 2$ has a good pair of transcendental type, then cell 4 lies in the class $\tau = 1$, and Proposition 9.8.25, part 2, describes it. If not, cell 4 contains fields on which (C), (D) and (F) fail for every element, and for those Theorem 9.8.9 with Theorem 9.4.6 is the available route. The field $F_*$ is no test for this, because it lies in cell 3 (Corollary 9.18.2).
+If every field with $\tau = 2$ has a good pair of transcendental type, then cell 4 lies in the class $\tau = 1$, and Proposition 9.8.25, part 2, describes it. If not, cell 4 contains fields on which (C), (D) and (F) fail for every element, and for those Theorem 9.8.9 with Theorem 9.4.6 is the available route. The field $F_*$ is no test for this, because it lies in cell 3 (Corollary 9.18.2). Section 9.117 shows that the elliptic degree-two step $F_{ell}$ over $F_*$, which has $\tau = 2$ and hides the good first entry of $F_*$ from its coordinates, also lies in cell 3 (Corollary 9.117.19). More generally, every degree-two step $Y^2 + Y = a + \varepsilon t_2$ with $a \in E$ and $Y \in F'^h$ over a datum of Test 2 type in regime (b1) lies in cell 3 (Theorem 9.117.26), and the same holds over data of Hahn type (Theorem 9.117.30).
 
 ### Exercises
 
