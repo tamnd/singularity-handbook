@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.8] - 2026-12-08
+
+### Changed
+
+- Volume 10, Chapters 1 to 5: the Lean status follows singularity-lean v0.11.7. Theorem 3.3.5 and Proposition 4.1.4 are proved in Lean and no longer highlighted. Theorems 3.4.4, 3.4.5, 4.4.4 and 5.2.4 are stated in Lean as named inputs. Definitions 3.2.1 and 3.4.1 point to the general Lean forms, and Lean lines name what Lean proves of the other results of the five chapters.
+
 ## [0.15.7] - 2026-12-08
 
 ### Changed
