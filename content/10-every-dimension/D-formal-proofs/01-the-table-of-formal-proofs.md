@@ -90,9 +90,9 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Theorem 5.2.5 | SG0V10050B | none | missing |
 | Theorem 5.2.6 | SG0V10050C | `Singularity.Charts.isGaussTuple_single` | proved |
 | Theorem 5.3.3 | SG0V10050F | `Singularity.Monomialization.card_roots_filter_le` | proved |
-| Theorem 5.3.4 | SG0V10050G | none | missing |
+| Theorem 5.3.4 | SG0V10050G | `Singularity.T1CompleteCase.mem_adjoin_of_valuation_sub_lt` | proved |
 | Theorem 5.3.5 | SG0V10050H | `Singularity.Monomialization.rel_roots_of_gaussNorm_sub_le` | proved |
-| Theorem 5.3.6 | SG0V10050J | none | missing |
+| Theorem 5.3.6 | SG0V10050J | `Singularity.Monomialization.frobeniusBarycentre_estimate`, `Singularity.Monomialization.exists_frobeniusBarycentre` | proved |
 | Theorem 5.3.7 | SG0V10050K | none | missing |
 | Theorem 5.4.2 | SG0V10050N | `Singularity.isAdditivePoly_iff_isPPolynomial`, `Singularity.prod_X_sub_C_mem_lifts` | proved |
 | Theorem 5.4.4 | SG0V10050Q | `Singularity.IsPPolynomial.image_closedDisc` | proved |
@@ -103,7 +103,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 6.1.6 | SG0V100605 | none | missing |
 | Proposition 6.1.7 | SG0V100606 | none | missing |
 | Corollary 6.1.8 | SG0V100607 | none | missing |
-| Proposition 6.1.9 | SG0V100608 | none | missing |
+| Proposition 6.1.9 | SG0V100608 | `Singularity.ProjectiveBirationalIsBlowup` | stated |
 | Theorem 6.2.4 | SG0V10060C | none | missing |
 | Proposition 6.2.5 | SG0V10060D | none | missing |
 | Theorem 6.2.6 | SG0V10060E | `Singularity.isIntegralOverIdeal_iff_forall_valuation` | proved |
@@ -394,8 +394,8 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 2 | 4 | 0 | 0 | 0 | 4 |
 | 3 | 22 | 6 | 0 | 1 | 15 |
 | 4 | 22 | 5 | 6 | 2 | 9 |
-| 5 | 15 | 6 | 0 | 1 | 8 |
-| 6 | 27 | 3 | 0 | 0 | 24 |
+| 5 | 15 | 8 | 0 | 1 | 6 |
+| 6 | 27 | 3 | 0 | 1 | 23 |
 | 7 | 24 | 17 | 0 | 3 | 4 |
 | 8 | 13 | 3 | 1 | 0 | 9 |
 | 9 | 18 | 3 | 8 | 1 | 6 |
@@ -415,4 +415,4 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 23 | 15 | 6 | 3 | 0 | 6 |
 | 24 | 11 | 3 | 0 | 4 | 4 |
 | 25 | 3 | 0 | 1 | 0 | 2 |
-| all | 369 | 161 | 45 | 18 | 145 |
+| all | 369 | 163 | 45 | 19 | 142 |

@@ -18,7 +18,7 @@ The conventions of Section 19.1 stay in force: $k$ is F-finite, $K/k$ is a funct
 
 Node: SG0V101903 · Lean: `Singularity.approximateAdditiveFlowFFiniteInDim_one`
 
-Lean: for every field $k$, F-finite or not, it is `Singularity.approximateAdditiveFlowOver_one`.
+Lean: for every field $k$, F-finite or not, it is `Singularity.approximateAdditiveFlowOver_one`, and the equality $\operatorname{rr}(v) + s(v) = \operatorname{trdeg}_kK$ for nontrivial $v$ is `Singularity.rank_add_trdeg_eq_of_trdeg_le_one`.
 
 *Proof.* If $\operatorname{trdeg}_kK = 0$, the corank is $0 - \operatorname{rr}(v) - s(v) \le 0$. Let $\operatorname{trdeg}_kK = 1$ and $v$ nontrivial. Then $\Gamma_v$ is a nonzero torsion-free group, so $\operatorname{rr}(v) \ge 1$, and Abhyankar's inequality $\operatorname{rr}(v) + s(v) \le 1$ (Theorem 4.3.2) gives $\operatorname{rr}(v) = 1$ and $s(v) = 0$. So $\operatorname{cork}(v) = 0$. In both cases the hypothesis $\operatorname{rr}(v) + s(v) < \operatorname{trdeg}_kK$ of Statement F fails, and $\mathrm F_1(k)$ holds because there is nothing to prove. $\square$
 

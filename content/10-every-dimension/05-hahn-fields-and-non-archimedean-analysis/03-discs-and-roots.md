@@ -28,7 +28,9 @@ The Newton polygon reads off the absolute values of the roots without solving, a
 
 **Definition 5.3.2 (discs).** For $a \in \hat\Omega$ and a real number $r \ge 0$, the *closed disc* and, for $r > 0$, the *open disc* of centre $a$ and radius $r$ are $$D(a, r) = \{z \in \hat\Omega : \lvert z - a\rvert \le r\}, \qquad D^-(a, r) = \{z \in \hat\Omega : \lvert z - a\rvert < r\}.$$
 
-Node: SG0V10050E · Lean: none
+Node: SG0V10050E · Lean: `Singularity.Monomialization.closedDisc`
+
+Lean: `Singularity.Monomialization.closedDisc` and `Singularity.Monomialization.openDisc`, with every point a centre, `Singularity.Monomialization.closedDisc_eq_of_mem` and `Singularity.Monomialization.openDisc_eq_of_mem`.
 
 Two facts are used without comment. Every point of a disc is a centre: if $b \in D(a, r)$, then $D(b, r) = D(a, r)$, since $\lvert z - b\rvert \le \max(\lvert z - a\rvert, \lvert a - b\rvert)$ and symmetrically; the same holds for open discs. Two discs are disjoint or nested: if they meet in a point $b$, both are discs centred at $b$, and the one with the smaller radius, or the open one if the radii agree, lies in the other. The radius of a disc in $\hat\Omega$ is determined by the disc, because the value group of $\hat\Omega$ is $\mathbb R$.
 
@@ -68,7 +70,9 @@ Step 6: (d). The inequality is the ultrametric inequality applied to $\sum_ia_iu
 
 **Theorem 5.3.4 (Krasner's lemma).** Let $(K, v)$ be a Henselian valued field, $\bar K$ an algebraic closure with the unique extension of $v$, again written $v$, and $\alpha \in \bar K$ separable over $K$ with distinct conjugates $\alpha = \alpha_1, \alpha_2, \dots, \alpha_m$ over $K$. If $\beta \in \bar K$ satisfies $v(\beta - \alpha) > v(\alpha - \alpha_i)$ for $i = 2, \dots, m$, then $K(\alpha) \subseteq K(\beta)$.
 
-Node: SG0V10050G · Lean: none
+Node: SG0V10050G · Lean: `Singularity.T1CompleteCase.mem_adjoin_of_valuation_sub_lt`
+
+Lean: inside any algebraically closed field with a valuation whose restriction to $K$ is henselian, with $\beta$ algebraic over $K$; an algebraic closure of $K$ is the case of the theorem.
 
 *Proof.* Let $\sigma$ be an automorphism of $\bar K$ over $K(\beta)$. Then $v \circ \sigma$ is a valuation of $\bar K$ that extends $v|_K$, so $v \circ \sigma = v$ because $K$ is Henselian (Definition 4.5.1). Hence $$v(\beta - \sigma\alpha) = v(\sigma(\beta - \alpha)) = v(\beta - \alpha),$$ and $v(\alpha - \sigma\alpha) \ge \min(v(\alpha - \beta), v(\beta - \sigma\alpha)) = v(\beta - \alpha)$. Since $\sigma\alpha$ is a conjugate $\alpha_i$ and $v(\beta - \alpha) > v(\alpha - \alpha_i)$ for $i \ge 2$, we get $\sigma\alpha = \alpha$. So $\alpha$ is fixed by every automorphism of $\bar K$ over $K(\beta)$, and therefore purely inseparable over $K(\beta)$. It is also separable over $K(\beta)$, being separable over $K$. Hence $\alpha \in K(\beta)$. $\square$
 
@@ -102,7 +106,9 @@ In characteristic $0$ the average of the roots of a polynomial over $E$ lies in 
 
 (b) Suppose $\rho = \operatorname{dist}(U, E) > 0$ and all $\tau_i$ lie in $D^-(U, \rho)$. Then $j \ge 1$, and there is $b \in E$ with $\lvert U^q - b\rvert < \rho^q$. In particular this applies when $g$ is the minimal polynomial over $E$ of an element $\tau$ all of whose $E$-conjugates lie in $D^-(U, \rho)$.
 
-Node: SG0V10050J · Lean: none
+Node: SG0V10050J · Lean: `Singularity.Monomialization.frobeniusBarycentre_estimate`, `Singularity.Monomialization.exists_frobeniusBarycentre`
+
+Lean: part (a) is `Singularity.Monomialization.frobeniusBarycentre_estimate`, and part (b) is `Singularity.Monomialization.exists_frobeniusBarycentre`, with $j \ge 1$ from `Singularity.Monomialization.not_isOpenDiscWitness`.
 
 For $q = 1$ the element of (a) is $b = \frac1m\sum_i\tau_i$, the barycentre of the roots, and (a) says $\lvert U - b\rvert \le \rho'$. For $j \ge 1$ the element $b$ is the *Frobenius barycentre* of $g$ at $c$. Section 15.3 uses the theorem in a form adapted to states $(E, U)$: a monic $g \in E[Y]$ with all roots in $D^-(U, \operatorname{dist}(U, E))$ is called there an open disc witness, and an element $b \in E$ with $\lvert U^q - b\rvert < \operatorname{dist}(U, E)^q$ a level $j$ approximant. Proposition 15.3.4 is part (a), and Theorem 15.3.5 is part (b): an open disc witness of degree $p^jm'$ produces a level $j$ approximant. The case $j = 0$ of (b) says that there is no open disc witness of degree prime to $p$.
 

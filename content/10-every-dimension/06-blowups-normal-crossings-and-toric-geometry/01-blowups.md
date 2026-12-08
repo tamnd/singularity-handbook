@@ -178,9 +178,11 @@ The converse direction, that a projective birational morphism is a blowup, is cl
 
 **Proposition 6.1.9 (projective birational morphisms are blowups; see [Liu, Section 8.1] and, for varieties over an algebraically closed field, [Har, Chapter II, Theorem 7.17]).** Let $X$ be an integral scheme which is quasi-projective over a Noetherian ring, $Y$ an integral scheme and $f \colon Y \to X$ a projective birational morphism. Then there is a coherent ideal $J \neq 0$ on $X$ and an isomorphism $Y \cong \operatorname{Bl}_J X$ over $X$.
 
-Node: SG0V100608 · Lean: none
+Node: SG0V100608 · Lean: `Singularity.ProjectiveBirationalIsBlowup`
 
-Proposition 6.1.9 is not used in the proofs of this book; we cite it to show that Corollary 6.1.8 loses nothing in generality.
+Lean: stated, not proved, as the cited input `Singularity.ProjectiveBirationalIsBlowup`, with projective in the sense of a closed immersion into $\mathbb P^n_X$ followed by the projection, `Singularity.IsProjectiveHom`.
+
+Apart from Proposition 6.2.11(3), Proposition 6.1.9 is not used in the proofs of this book; we cite it to show that Corollary 6.1.8 loses nothing in generality.
 
 ### Two point blowups of the plane
 
