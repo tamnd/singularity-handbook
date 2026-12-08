@@ -223,7 +223,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Lemma 13.2.1 | SG0V10130C | `Singularity.Monomialization.hasMonomialDenominators_trans` | proved |
 | Proposition 13.2.2 | SG0V10130D | `Singularity.Monomialization.exists_toricRefinement` | proved |
 | Proposition 13.2.3 | SG0V10130E | none | missing |
-| Proposition 13.2.4 | SG0V10130F | none | missing |
+| Proposition 13.2.4 | SG0V10130F | `Singularity.Monomialization.hasLM_adjoinOne_of_isGaussTuple` | proved |
 | Lemma 13.2.5 | SG0V10130G | `Singularity.Monomialization.hasLM_of_oneModel` | proved |
 | Proposition 13.3.2 | SG0V10130J | none | missing |
 | Lemma 13.3.3 | SG0V10130K | none | missing |
@@ -274,7 +274,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Theorem 16.4.2 | SG0V10160A | none | missing |
 | Proposition 16.4.3 | SG0V10160B | none | missing |
 | Proposition 16.4.5 | SG0V10160D | none | missing |
-| Theorem 16.4.6 | SG0V10160E | `Singularity.Monomialization.PPowerCriterion` | stated |
+| Theorem 16.4.6 | SG0V10160E | none | missing |
 | Lemma 16.5.1 | SG0V10160J | none | missing |
 | Lemma 16.5.2 | SG0V10160K | none | missing |
 | Proposition 16.6.3 | SG0V10160R | none | missing |
@@ -395,10 +395,10 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 10 | 14 | 10 | 0 | 0 | 4 |
 | 11 | 11 | 4 | 1 | 0 | 6 |
 | 12 | 11 | 1 | 1 | 1 | 8 |
-| 13 | 23 | 4 | 0 | 2 | 17 |
+| 13 | 23 | 5 | 0 | 2 | 16 |
 | 14 | 12 | 1 | 0 | 0 | 11 |
 | 15 | 16 | 6 | 0 | 3 | 7 |
-| 16 | 12 | 0 | 0 | 1 | 11 |
+| 16 | 12 | 0 | 0 | 0 | 12 |
 | 17 | 18 | 3 | 3 | 1 | 11 |
 | 18 | 13 | 7 | 0 | 0 | 6 |
 | 19 | 10 | 1 | 0 | 1 | 8 |
@@ -408,4 +408,4 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 23 | 15 | 6 | 3 | 0 | 6 |
 | 24 | 11 | 3 | 0 | 4 | 4 |
 | 25 | 3 | 0 | 1 | 0 | 2 |
-| all | 362 | 66 | 19 | 22 | 255 |
+| all | 362 | 67 | 19 | 21 | 255 |
