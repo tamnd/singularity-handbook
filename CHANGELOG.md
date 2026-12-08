@@ -4,6 +4,16 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.14] - 2026-12-08
+
+### Added
+
+- Volume 10: map nodes for Steps 1 to 5 of the proof of Theorem 12.3.1, which Lean proves only in part, and for the cited results A.1.16, A.2.7, A.3.2, A.4.14, A.6.1 to A.6.5, A.7.1 and A.7.2 that Lean states as named inputs.
+
+### Changed
+
+- Volume 10: Theorems 1.6.4, 1.6.6, 6.2.6 and 22.1.1 and Corollaries 22.2.1, 22.2.2, 22.2.5 and 25.1.1 are proved in Lean from named hypotheses, which include Steps 1 to 5 of the proof of Theorem 12.3.1; Appendix D shows this dependence.
+
 ## [0.15.13] - 2026-12-08
 
 ### Changed
