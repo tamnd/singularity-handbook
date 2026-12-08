@@ -20,9 +20,9 @@ Lean: only the case of fields is stated, as the named input `Singularity.SchemeO
 
 **A.6.2 (properties local for the fpqc topology).** Let $S' \to S$ be faithfully flat and quasi-compact and $X \to S$ a morphism. If $X \times_SS' \to S'$ is separated, of finite type, smooth or proper, then so is $X \to S$.
 
-Node: SG0V10A602 · Lean: none
+Node: SG0V10A602 · Lean: `Singularity.FpqcDescentSeparated`, `Singularity.fpqcDescentSeparated_holds`
 
-Lean: only the descent of separatedness is stated, as the named input `Singularity.FpqcDescentSeparated`.
+Lean: separatedness, `Singularity.fpqcDescentSeparated_holds` (`Singularity.isSeparated_descendsAlong`); finite type, through quasi-compactness, `Singularity.quasiCompact_descendsAlong`, and local finite type, which Mathlib gives; smoothness, which Mathlib gives; and properness, `Singularity.isProper_descendsAlong`.
 
 *Reference:* [Stacks, Tags 02KU, 02KZ, 02VL and 02L1]. *Used in:* Sections 23.1 and 23.3.
 

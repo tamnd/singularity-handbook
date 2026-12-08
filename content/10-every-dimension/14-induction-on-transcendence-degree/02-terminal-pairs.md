@@ -28,7 +28,9 @@ In the language of Definition 14.1.5, $k \subset l \subset l(T)$ is a tower lyin
 
 **Lemma 14.2.2 (terminal pairs force positive corank).** If $(l, T)$ is a terminal pair for $K$, then $\operatorname{cork}(l) = \operatorname{cork}(K) - 1$. In particular $\operatorname{cork}(K) \ge 1$, and $\operatorname{trdeg}_kK \ge 2$.
 
-Node: SG0V101407 · Lean: none
+Node: SG0V101407 · Lean: `Singularity.Monomialization.IsTerminalPair.corank_add_one`
+
+Lean: also `Singularity.Monomialization.IsTerminalPair.corank_pos` and, for $\operatorname{trdeg}_kK \ge 2$, `Singularity.Monomialization.IsTerminalPair.trdeg_eq_sub_one`.
 
 *Proof.* By conditions 1 and 3, $\operatorname{cork}(l) = \operatorname{trdeg}_kl - \operatorname{rr}(l) - s(l) = \operatorname{trdeg}_kK - 1 - \operatorname{rr}(K) - s(K) = \operatorname{cork}(K) - 1$. Abhyankar's inequality for the function field $l$ (Section 4.3) says $\operatorname{cork}(l) \ge 0$, so $\operatorname{cork}(K) \ge 1$. Lemma 14.1.2(b) gives $\operatorname{trdeg}_kl \ge 1$, so $\operatorname{trdeg}_kK \ge 2$. $\square$
 

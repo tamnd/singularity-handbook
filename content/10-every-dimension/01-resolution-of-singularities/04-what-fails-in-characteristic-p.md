@@ -82,9 +82,9 @@ The increase is bounded. The following theorem is due to Moh [Moh87]; see [Hau10
 
 **Proposition 1.4.6 (Moh's bound).** Let $k$ be perfect of characteristic $p$, $q = p^e$ with $e \ge 1$, and $f = z^q + F$ with $F$ clean (with $p$-th powers replaced by $q$-th powers in Definition 1.4.4) and $\operatorname{ord}_0 F \ge q$. Blow up the origin, take as the new exceptional divisor the exceptional component of the blowup together with the strict transforms of the components of $E$, and let $a'$ be a point over the origin at which the strict transform of $f$ still has order $q$. Then the residual order at $a'$ is at most the residual order at the origin plus $q/p$. In particular, for $q = p$ the residual order increases by at most $1$.
 
-Node: SG0V10010R · Lean: none
+Node: SG0V10010R · Lean: `Singularity.seriesResidualOrderAlong_pointChart_map_le`
 
-Lean: for polynomials, at every closed point over the origin with this convention, over any field of characteristic $p$, `Singularity.residualOrderAlong_pointChart_map_le`, from `Singularity.residualOrderAlong_pointChart_le` and the invariance under base change `Singularity.residualOrderAlong_map`. Power series are not in Lean.
+Lean: at every closed point over the origin with this convention, over any field of characteristic $p$: for power series, `Singularity.seriesResidualOrderAlong_pointChart_map_le`, with the residual order of Definition 1.4.4 for power series `Singularity.seriesResidualOrderAlong` and `Singularity.seriesResidualOrderAlong_pointChart_le`, and for polynomials, `Singularity.residualOrderAlong_pointChart_map_le`, from `Singularity.residualOrderAlong_pointChart_le` and the invariance under base change `Singularity.residualOrderAlong_map`.
 
 Example 1.4.5 attains the bound for $q = p = 2$. A bounded increase is not enough for an induction: it allows the invariant to oscillate, and the many programmes for resolution in characteristic $p$ that are based on such invariants differ in how they control the oscillation (Chapter 24).
 

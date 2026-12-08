@@ -18,7 +18,7 @@ Throughout, $K$ is a field of characteristic $p$, and from Definition 5.4.3 on w
 
 Node: SG0V10050M · Lean: `Singularity.IsAdditivePoly`
 
-Lean: `Singularity.IsAdditivePoly` and `Singularity.IsPPolynomial`. The ring $K\{\tau\}$ is not in Lean.
+Lean: `Singularity.IsAdditivePoly` and `Singularity.IsPPolynomial`. The ring $K\{\tau\}$ is `Singularity.pPolynomials`, with $\tau$ as `Singularity.pPolynomials.tau` and the rule $\tau a = a^p\tau$ as `Singularity.pPolynomials.tau_mul_const`.
 
 A $p$-polynomial is additive because $(X + Y)^{p^i} = X^{p^i} + Y^{p^i}$, and it is $\mathbb F_p$-linear: $A(cX) = cA(X)$ for $c \in \mathbb F_p$, since $c^{p^i} = c$. Composition of additive polynomials is additive, and $K\{\tau\}$ is a noncommutative ring: $\tau \circ a = (aT)^p = a^pT^p$, while $a \circ \tau = aT^p$. The derivative of $A = \sum_ia_iT^{p^i}$ is the constant $a_0$. So a separable $p$-polynomial has no multiple roots.
 
@@ -52,7 +52,9 @@ By (b) and (c), $W \mapsto P_W$ is a bijection between finite $\mathbb F_p$-subs
 
 **Definition 5.4.3 (additive power series).** An *additive power series* over $\hat\Omega$ is a formal series $S = \sum_{i \ge 0}a_iT^{p^i}$ with $a_i \in \hat\Omega$. It *converges on* $D(0, r)$, $r > 0$, if $\lvert a_i\rvert r^{p^i} \to 0$, and *on* $D^-(0, R)$ if it converges on $D(0, r)$ for every $r < R$. Its *radius function* is $\rho_S(r) = \max_i\lvert a_i\rvert r^{p^i}$, defined for those $r$ for which $S$ converges on $D(0, r)$. For a $p$-polynomial $A$, $\rho_A(r) = \max_i\lvert a_i\rvert r^{p^i}$ is defined for all $r > 0$.
 
-Node: SG0V10050P · Lean: none
+Node: SG0V10050P · Lean: `Singularity.AdditiveSeries.ConvergesOn`
+
+Lean: the definition, `Singularity.AdditiveSeries.ConvergesOn`, with $\rho_S$ as `Singularity.AdditiveSeries.radius` and $S(z)$ as `Singularity.AdditiveSeries.eval`; additivity and $\lvert S(z)\rvert \le \rho_S(\lvert z\rvert)$ are `Singularity.AdditiveSeries.ConvergesOn.eval_add` and `Singularity.AdditiveSeries.ConvergesOn.absVal_eval_le`. The convexity and the continuity of $\rho_S$ are not in Lean.
 
 If $S$ converges on $D(0, r)$ and $\lvert z\rvert \le r$, the terms $a_iz^{p^i}$ tend to $0$, so $S(z) = \sum_ia_iz^{p^i}$ converges in the complete field $\hat\Omega$ (Theorem 5.1.5(b)); the maximum defining $\rho_S(r)$ exists for the same reason. The partial sums are $p$-polynomials, so $S(z + w) = S(z) + S(w)$ and $S(cz) = cS(z)$ for $z, w \in D(0, r)$ and $c \in \mathbb F_p$, and $\lvert S(z)\rvert \le \rho_S(\lvert z\rvert)$. The function $\log\rho_S(r)$ is a convex, piecewise linear function of $\log r$ with slopes in $\{p^i\}$; the radii at which the slope changes are the *break radii* of $S$. If $a_0 \ne 0$, then $\rho_S$ is strictly increasing on the radii where $S$ converges, and it is continuous there: if $S$ converges on $D(0, r)$ and $0 < s_0 < r$, only finitely many $i$ have $\lvert a_i\rvert r^{p^i} \ge \lvert a_0\rvert s_0$, the other terms are smaller than $\lvert a_0\rvert s$ for all $s \in [s_0, r]$, and so on $[s_0, r]$ the function $\rho_S$ is the maximum of finitely many continuous functions.
 

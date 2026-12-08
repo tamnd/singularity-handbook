@@ -20,9 +20,9 @@ A Gauss tuple behaves like a tuple of monomial variables: the absolute value of 
 
 (P) $R$ is the localization of a ring $D = R_0[\xi_1, \dots, \xi_M]$ at $D \cap \mathfrak m_R$, where $R_0$ is the ring of a monomial chart of $L$, and each $\xi_i$ and each monomial coordinate $z_i$ of $C$ has the form $\lambda b^\beta$ with $\lambda \in L^\times$ and $\beta \in \mathbb Z^N$.
 
-Node: SG0V10200Q · Lean: none
+Node: SG0V10200Q · Lean: `Singularity.Charts.hasLMWith_gaussExtension`
 
-Lean: that $L(b)$ has LM, for a finite Gauss tuple with positive radii, `Singularity.Charts.hasLM_gaussExtension`. Property (P) is `Singularity.Charts.HasGaussShape`, and Lean proves that the steps of the proof keep it, `Singularity.Charts.HasGaussShape.of_adjoin`, `Singularity.Charts.HasGaussShape.toricChart` and `Singularity.Charts.HasGaussShape.gaussChart`, but not the theorem with property (P).
+Lean: with property (P), `Singularity.Charts.HasGaussShape`, for a finite Gauss tuple with positive radii; without it, `Singularity.Charts.hasLM_gaussExtension`.
 
 Property (P) is the precise form of the statement that the chart is a chart of $L$ times a toric chart in $b$, followed by a toric refinement. The ring is generated over the ring of a chart of $L$ by Laurent monomials in $b$ with coefficients in $L$, and so are the monomial coordinates. The residue coordinates and the non-monomial coordinates need not have this form; they are elements of $R$. The radii are arbitrary. In Chapter 21 the theorem is applied to the tuple $T$ of a datum of Statement C, whose radii are $|T_i|$, and to the new variables $u$, whose radii lie in $(0, 1)$.
 
@@ -88,9 +88,9 @@ At a point of corank $0$ there are no non-monomial coordinates (Lemma 20.1.3), a
 
 (b) there is $\theta \in R$, a root of a monic polynomial $G$ with coefficients in $k[z, w]$ and $|G'(\theta)| = 1$, such that $R$ is the localization of $D = k[z, w, \theta]$ at $D \cap \mathfrak m_R$.
 
-Node: SG0V10200S · Lean: none
+Node: SG0V10200S · Lean: `Singularity.Charts.corankZero_model_etale`
 
-Lean: without property (P), with Theorem 13.4.5 as a hypothesis, `Singularity.Charts.corankZero_model`, and with parts (a) and (b), from Lemma 13.3.3(b), (c), the named input `Singularity.Monomialization.StandardEtalePresentation`, `Singularity.Charts.corankZero_model_etale`. Property (P) is not in Lean.
+Lean: with Theorem 13.4.5, `Singularity.Monomialization.LMOfCorankZero`, and Lemma 13.3.3(b), (c), `Singularity.Monomialization.StandardEtalePresentation`, which are not proved, as hypotheses; the first assertions are `Singularity.Charts.corankZero_model`.
 
 *Proof.* The field $K$ has LM: by Proposition 13.1.9 if its absolute value is trivial, and by Theorem 13.4.5 otherwise. By (G1) and (G2), as in Step 1 of the proof of Theorem 20.4.1, each $b_i$ is a Gauss element of radius $c_i$ over $K(b_1, \dots, b_{i-1})$, so Lemma 20.2.9 (a), applied $N$ times, gives $\operatorname{cork}(K(b)) = \operatorname{cork}(K) = 0$. The algebra $A[b]$ is finitely generated over $k$, its fraction field is $K(b)$, and its generators have absolute value at most $1$, since $|b_i| = c_i \le 1$; so it is an affine model. Theorem 20.4.1, applied to $L = K$, the model $A[b]$ and the finite set $\Psi \cup \{b_1, \dots, b_N\}$, gives a monomial chart $C_0$ of $K(b)$ with monomial denominators over $A[b]$, in which all these elements are adapted monomials, with property (P). Its number of non-monomial coordinates is $\operatorname{cork}(K(b)) = 0$ by Lemma 20.1.3, so $C_0 = (R; z;\,; w)$. Lemma 13.3.3 (b), for this chart, says that $R$ contains $k[z, w]_{(z)}$ and is essentially étale over it, which is (a). Lemma 13.3.3 (c) gives $\theta \in R$ whose minimal polynomial $G$ over $k(z, w)$ is monic with coefficients in $k[z, w]$, with $|G'(\theta)| = 1$, such that $R$ is the local ring of $D = k[z, w, \theta]$ at its centre, which is $D \cap \mathfrak m_R$. This is (b). $\square$
 
@@ -104,7 +104,7 @@ The radii must be at most $1$ for $A[b]$ to be an affine model; this is the case
 
 Node: SG0V10200T · Lean: `Singularity.Charts.hasLMAtAllEmbeddings_of_statements`
 
-Lean: with Theorem 13.4.5, Theorem 13.3.7, Proposition 17.2.2 and the inputs from Chapters 13 and 15 as hypotheses, `Singularity.Charts.hasLMAtAllEmbeddings_of_statements`.
+Lean: with Theorem 13.4.5, Theorem 13.3.7 and the inputs from Chapters 13 and 15 as hypotheses, `Singularity.Charts.hasLMAtAllEmbeddings_of_statements`.
 
 *Proof.* Let $Q \colon K_0 \to \hat\Omega$ be a $k$-embedding and $L = Q(K_0)$ with the restricted absolute value. It is a valued function field over $k$ with $\operatorname{trdeg}_kL \le n$. If the absolute value of $L$ is trivial, $L$ has LM by Proposition 20.4.2. Otherwise Corollary 17.4.2, under the hypotheses assumed, gives LM for every field finitely generated over $k$ of transcendence degree at most $n$ with a real absolute value trivial on $k$, and in particular for $L$. $\square$
 

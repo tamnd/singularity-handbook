@@ -34,7 +34,7 @@ The field $K = \mathbb F_p(t_1, t_2, \dots)$ is not an own-hull field. A finite 
 
 Node: SG0V10230F · Lean: `Singularity.resolution_of_ownHull`
 
-Lean: part (d), with the cited results A.6.1 to A.6.5 as hypotheses. Part (a) is `Singularity.isOwnHull_sepHull` and `Singularity.countable_sepHull_finset`, part (b) is `Singularity.resolution_of_sepHull`, and part (c) is `Singularity.isFU_iff_isFFiniteField_of_isOwnHull`.
+Lean: part (d), with the cited results A.6.1 and A.6.3 to A.6.5 as hypotheses. Part (a) is `Singularity.isOwnHull_sepHull` and `Singularity.countable_sepHull_finset`, part (b) is `Singularity.resolution_of_sepHull`, and part (c) is `Singularity.isFU_iff_isFFiniteField_of_isOwnHull`.
 
 *Proof.* (a) $C_{C_K(S)}(S) = C_K(S)$ by Proposition 23.1.7(c), so $C_K(S)$ is an own-hull field, and it is countable by Proposition 23.1.7(b) since $S$ is finite.
 
@@ -99,7 +99,7 @@ Its discriminant is $\Delta = j^2/(j - 1728)^3 \ne 0$ and its $j$-invariant is $
 
 Node: SG0V10230H · Lean: none
 
-Lean: only Steps 4 and 5 in coordinates, `Singularity.InfLaurent.not_weierstrassModels`, with `Singularity.j_eq_of_variableChange_map` and `Singularity.isAlgebraic_of_variableChange_map`, the conclusion drawn from Step 5, `Singularity.InfLaurent.not_isAlgebraic_s_a`, and the facts on $W(j)$, `Singularity.isElliptic_weierstrassJ` and `Singularity.weierstrassJ_j`. Steps 1 to 3 and the first half of Step 4 are not in Lean.
+Lean: only Step 1, `Singularity.smooth_isProper_of_isPullback`, Steps 4 and 5 in coordinates, `Singularity.InfLaurent.not_weierstrassModels`, with `Singularity.j_eq_of_variableChange_map` and `Singularity.isAlgebraic_of_variableChange_map`, the conclusion drawn from Step 5, `Singularity.InfLaurent.not_isAlgebraic_s_a`, and the facts on $W(j)$, `Singularity.isElliptic_weierstrassJ` and `Singularity.weierstrassJ_j`. Steps 2 and 3 and the first half of Step 4 are not in Lean.
 
 The curve is well defined: $s \ne 0, 1728$ because $s$ is transcendental over $\mathbb F_p$, and $a_0 \ne 0, 1728$ because the constant term of $a_0$ is $t_1^p \notin \mathbb F_p$.
 
@@ -131,7 +131,7 @@ Proposition 23.3.2 and Theorem 23.3.3 together determine what is left.
 
 Node: SG0V10230J · Lean: `Singularity.resolution_iff_ownHull_infinite`
 
-Lean: the equivalence, with the cited results A.6.1 to A.6.5 as hypotheses, is `Singularity.resolution_iff_ownHull_infinite`, and the last sentence is `Singularity.exists_isOwnHull_not_isFFiniteField`.
+Lean: the equivalence, with the cited results A.6.1 and A.6.3 to A.6.5 as hypotheses, is `Singularity.resolution_iff_ownHull_infinite`, and the last sentence is `Singularity.exists_isOwnHull_not_isFFiniteField`.
 
 *Proof.* The "only if" direction is clear. For "if", by Proposition 23.3.2(d) it suffices to prove $\mathrm{Res}_n(E)$ for every own-hull field $E$. If $[E : E^p] = \infty$ this is the assumption. Otherwise $E$ is F-finite and $\mathrm{Res}_n(E)$ is the hypothesis of the theorem. The last sentence is Theorem 23.3.3(c). $\square$
 

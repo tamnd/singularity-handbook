@@ -16,7 +16,9 @@ Throughout, $X$ is a separated scheme of finite type over $k$. For a closed subs
 
 **Definition 7.3.1 (pair, model).** A *pair* $(X, \pi)$ consists of a reduced separated scheme $X$ of finite type over $k$ and a coherent ideal $\pi \subseteq \mathcal O_X$ such that $V(\pi)$ is nowhere dense in $X$ and contains the singular locus $\operatorname{Sing}X$. The closed set $V(\pi)$ is the *boundary*. A *model* of $(X, \pi)$ is a proper morphism $p \colon W \to X$ such that $W$ is reduced, $p$ restricts to an isomorphism $p^{-1}(X \setminus V(\pi)) \to X \setminus V(\pi)$, and $p^{-1}(X \setminus V(\pi))$ is dense in $W$.
 
-Node: SG0V10070C · Lean: none
+Node: SG0V10070C · Lean: `Singularity.IsPair`
+
+Lean: a pair is `Singularity.IsPair` and a model is `Singularity.IsModel`.
 
 If $p \colon W \to X$ is a model, then $(W, \pi\mathcal O_W)$ is a pair. Indeed $W$ is separated and of finite type over $k$, being proper over $X$. The closed set $V(\pi\mathcal O_W) = p^{-1}(V(\pi))$ is the complement of the dense open set $p^{-1}(X \setminus V(\pi))$, so it is nowhere dense. Outside it $W$ is isomorphic to $X \setminus V(\pi)$, which is regular, so $\operatorname{Sing}W \subseteq V(\pi\mathcal O_W)$. If $(X, \pi)$ is a pair and $J$ is a coherent ideal with $V(J) \subseteq V(\pi)$, the blowup $W = \operatorname{Bl}_JX$ is a model. It is proper and an isomorphism over $X \setminus V(J) \supseteq X \setminus V(\pi)$ by Proposition 6.1.4. It is reduced, because the Rees algebra of $J$ is a subring of $\mathcal O_X[t]$. The exceptional locus $E = V(J\mathcal O_W)$ is locally the zero set of a nonzerodivisor, so it contains no generic point of an irreducible component of $W$; hence these generic points lie in $W \setminus E \cong X \setminus V(J)$, where they are generic points of components of $X$, which are not in the nowhere dense set $V(\pi)$. So every component of $W$ meets $p^{-1}(X \setminus V(\pi))$, which is therefore dense. The normalized blowup of Definition 6.2.2 is a model as well: the normalization of $W$ is finite by Theorem 6.2.4, reduced, birational on each component, and an isomorphism over the normal open set $p^{-1}(X \setminus V(\pi))$.
 
@@ -62,6 +64,8 @@ By the functoriality paragraph after Proposition 7.1.5, $p(\operatorname{red}_W(
 
 Node: SG0V10070F · Lean: none
 
+Lean: part (1), `Singularity.LinkPoint.range_sectionValue_top` and `Singularity.LinkPoint.isEmbedding_sectionValue_top`, also for an affine open set $U$. Parts (2) and (3) are not in Lean.
+
 *Proof.* (1) By Proposition 7.1.3(3) the points of $X^\beth$ correspond to the bounded seminorms. For $w \in X^\beth$ with centre $x$ the images of $\pi_1, \dots, \pi_r$ generate the stalk $\pi_x$, so $\lvert\pi\rvert_w = \max_i\lvert\pi_i\rvert_w$ by Proposition 7.1.6. The topology of $X^{\mathrm{an}}$ is the topology of pointwise convergence by Proposition 7.1.3(4), and $\mathcal L(X, \pi)$ carries the subspace topology, which is again the topology of pointwise convergence on $A$.
 
 (2) Let $U = \operatorname{Spec}A$ and $w \in X^\beth \setminus U^\beth$. We find a neighbourhood of $w$ in $X^{\mathrm{an}}$ that does not meet $U^\beth$.
@@ -90,7 +94,7 @@ In particular this holds for every model of a pair.
 
 Node: SG0V10070G · Lean: none
 
-Lean: part (3), for the topology given by the norms of ideal sheaves, is `Singularity.LinkPoint.comapHomeomorph`.
+Lean: part (3) for a model of a pair, for the topology given by the norms of ideal sheaves, `Singularity.IsModel.comapHomeomorph`, with `Singularity.IsModel.comap_bijective`. Parts (1) and (2) are not in Lean.
 
 *Proof.* Put $U = X \setminus V(\pi)$ and $U' = p^{-1}(U) = W \setminus V(\pi\mathcal O_W)$, and let $q \colon U' \to U$ be the isomorphism induced by $p$. The scheme $W$ is separated and of finite type over $k$, being proper over $X$.
 
