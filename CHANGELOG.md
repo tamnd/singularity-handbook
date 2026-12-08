@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.12] - 2026-12-08
+
+### Changed
+
+- Volume 10, Chapters 22 to 25: the Lean status follows singularity-lean v0.11.8. Proposition 23.2.4, Corollary 23.2.5 and Proposition 23.2.6 are proved in Lean and no longer highlighted. The questions of Chapters 23 and 25 that Lean states are marked stated. Lean lines name the Lean forms of the main theorems of Chapters 22 and 25 and the inputs they assume.
+
 ## [0.15.11] - 2026-12-08
 
 ### Changed
