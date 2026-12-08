@@ -96,7 +96,9 @@ Over a perfect field there is no purely inseparable extension, so (iii) of Theor
 
 **Proposition 4.7.4 (perfect fields have only independent defect).** Let $(K, v)$ be a henselian perfect field of characteristic $p$. Then every Artin-Schreier defect extension of $K$ is independent. If $v$ has rank one, its distance is $0^-$.
 
-Node: SG0V100411 · Lean: none
+Node: SG0V100411 · Lean: `Singularity.Monomialization.IsArtinSchreierDefectExtension.isIndependentDefectExtension_of_perfectRing`, `Singularity.Monomialization.IsArtinSchreierDefectExtension.distanceCut_eq_Iio_of_perfectRing`
+
+Lean: the first statement is `Singularity.Monomialization.IsArtinSchreierDefectExtension.isIndependentDefectExtension_of_perfectRing`, with $\eta \in K$ as `Singularity.Monomialization.mem_range_of_pow_mem`, and the distance $0^-$ in rank one is `Singularity.Monomialization.IsArtinSchreierDefectExtension.distanceCut_eq_Iio_of_perfectRing`.
 
 *Proof.* If $\eta \in \overline K$ and $\eta^p \in K$, then $\eta^p = c^p$ for some $c \in K$ since $K$ is perfect, and $\eta = c \in K$. So condition (iii) of Theorem 4.7.3(b) never holds, and every Artin-Schreier defect extension is independent. If $v$ has rank one, an independent extension has distance $0^-$, as noted after Definition 4.7.2. $\square$
 

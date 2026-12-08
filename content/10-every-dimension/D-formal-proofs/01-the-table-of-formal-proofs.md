@@ -80,7 +80,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Corollary 4.6.5 | SG0V10040W | `Singularity.Monomialization.exists_isMaximalImmediateExtension` | proved from named hypotheses |
 | Proposition 4.6.7 | SG0V10040X | `Singularity.Monomialization.IsAlgebraicallyMaximal.isHenselian`, `Singularity.Monomialization.IsDefectless.isAlgebraicallyMaximal` | proved from named hypotheses |
 | Theorem 4.7.3 | SG0V100410 | `Singularity.Monomialization.IsArtinSchreierDefectExtension.tfae`, `Singularity.Monomialization.isDependentDefectExtension_of_pow_mem` | proved from named hypotheses |
-| Proposition 4.7.4 | SG0V100411 | none | missing |
+| Proposition 4.7.4 | SG0V100411 | `Singularity.Monomialization.IsArtinSchreierDefectExtension.isIndependentDefectExtension_of_perfectRing`, `Singularity.Monomialization.IsArtinSchreierDefectExtension.distanceCut_eq_Iio_of_perfectRing` | proved |
 | Proposition 4.7.5 | SG0V100412 | none | missing |
 | Lemma 5.1.3 | SG0V100503 | none | missing |
 | Theorem 5.1.4 | SG0V100504 | none | missing |
@@ -171,7 +171,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 9.2.5 | SG0V10090C | `Singularity.GaussPointOnLink.controlsAt_mul_iff` | proved from named hypotheses |
 | Lemma 9.3.1 | SG0V10090D | `Singularity.controlsAt_of_pullbackIdealAt_eq_span` | proved from named hypotheses |
 | Proposition 9.3.3 | SG0V10090F | `Singularity.controlsAt_of_isLogRefinement` | proved from named hypotheses |
-| Proposition 9.3.5 | SG0V10090G | none | missing |
+| Proposition 9.3.5 | SG0V10090G | `Singularity.exists_step_taylorIdeal`, `Singularity.exists_isLogRefinement_step` | proved from named hypotheses |
 | Lemma 9.3.6 | SG0V10090H | `Singularity.taylorCoeffIdeal_map_le_of_finiteType` | proved from named hypotheses |
 | Proposition 9.3.7 | SG0V10090R | none | missing |
 | Proposition 9.3.8 | SG0V10090J | none | missing |
@@ -393,12 +393,12 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 1 | 18 | 4 | 3 | 3 | 8 |
 | 2 | 4 | 0 | 0 | 0 | 4 |
 | 3 | 22 | 6 | 0 | 1 | 15 |
-| 4 | 22 | 7 | 6 | 2 | 7 |
+| 4 | 22 | 8 | 6 | 2 | 6 |
 | 5 | 15 | 8 | 2 | 1 | 4 |
 | 6 | 27 | 3 | 0 | 1 | 23 |
 | 7 | 24 | 17 | 0 | 3 | 4 |
 | 8 | 13 | 3 | 1 | 0 | 9 |
-| 9 | 18 | 3 | 8 | 1 | 6 |
+| 9 | 18 | 3 | 9 | 1 | 5 |
 | 10 | 14 | 10 | 0 | 0 | 4 |
 | 11 | 11 | 5 | 1 | 0 | 5 |
 | 12 | 11 | 3 | 3 | 1 | 4 |
@@ -415,4 +415,4 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 23 | 15 | 6 | 3 | 0 | 6 |
 | 24 | 11 | 3 | 0 | 4 | 4 |
 | 25 | 3 | 0 | 1 | 0 | 2 |
-| all | 369 | 166 | 48 | 19 | 136 |
+| all | 369 | 167 | 49 | 19 | 134 |
