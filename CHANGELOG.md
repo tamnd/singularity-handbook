@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.22] - 2026-12-08
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.16. Lemmas 12.2.2 and 20.2.9 and Proposition 16.4.5 are proved. Theorem 12.3.1 stays partial: Lean proves a weaker form over one field from named inputs, among them TaylorIdealOnLocusOver, which is not proved. Proposition 9.3.5 records part (1) from named inputs, Proposition 14.1.4 records all of (H11), and Example 18.3.9 records Step 4; these results stay partial and highlighted.
+
 ## [0.15.21] - 2026-12-08
 
 ### Changed
