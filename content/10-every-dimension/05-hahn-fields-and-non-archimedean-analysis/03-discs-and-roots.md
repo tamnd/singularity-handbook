@@ -126,7 +126,9 @@ Over $\mathbb C_p$ the theorem of Ax, Sen and Tate says that an element moved li
 
 **Theorem 5.3.7 (Ax, Sen and Tate in characteristic $p$).** Let $M \subseteq \hat\Omega$ be a subfield containing $k$ with $\operatorname{trdeg}_kM \le \aleph_0$, for example finite, let $\tau \in \hat\Omega$ and $r > 0$, and assume that $\lvert g(\tau) - \tau\rvert \le r$ for every isometric automorphism $g$ of $\hat\Omega$ that fixes $M$ pointwise. Then $\operatorname{dist}(\tau, M^{\mathrm{perf}}) \le r$.
 
-Node: SG0V10050K · Lean: none
+Node: SG0V10050K · Lean: `Singularity.Charts.distance_perfectClosure_le`
+
+Lean: `Singularity.Charts.distance_perfectClosure_le`, for $r \ge 0$, with the two named inputs of (I1) as hypotheses, Kaplansky uniqueness `Singularity.Monomialization.KaplanskyUniqueness` (Theorem 5.2.4) and the conjugation theorem `Singularity.Charts.ConjugationTheorem` (A.4.8). Step 1 of the proof is `Singularity.Charts.distance_algebraicClosure_le`, Step 3 is `Singularity.Charts.mem_limitClosure_of_pow_mem`, Step 4 is `Singularity.Charts.isConjRoot_of_isConjRoot_inf` and `Singularity.Charts.exists_isIsometricEmbedding_adjoinOne_of_isConjRoot`, and Step 5 is `Singularity.Charts.not_isOpenDiscWitness_of_pow_mem`. The converse inequality and the formula for the distance below are `Singularity.Charts.absVal_sub_le_distance_perfectClosure` and `Singularity.Charts.isLUB_distance_perfectClosure`.
 
 The converse inequality holds trivially: if $g$ fixes $M$, it fixes $M^{\mathrm{perf}}$, because $p$-th roots are unique, and for $c \in M^{\mathrm{perf}}$ we get $\lvert g(\tau) - \tau\rvert \le \max(\lvert g(\tau) - g(c)\rvert, \lvert c - \tau\rvert) = \lvert\tau - c\rvert$. Together with the theorem, applied to every $r$ larger than the supremum, $$\operatorname{dist}(\tau, M^{\mathrm{perf}}) = \sup_g\lvert g(\tau) - \tau\rvert,$$ the supremum over the isometric automorphisms $g$ of $\hat\Omega$ fixing $M$.
 
