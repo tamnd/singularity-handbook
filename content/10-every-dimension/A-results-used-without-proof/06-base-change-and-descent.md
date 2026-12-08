@@ -68,6 +68,8 @@ Lean: stated for locally Noetherian schemes, as the named input `Singularity.Blo
 
 (d) Let $D$ be a nonsingular projective curve over $\bar k$, that is, an integral nonsingular projective scheme of dimension $1$ over $\bar k$. The genus of $D$ is $\dim_{\bar k}H^1(D, \mathcal O_D)$, and Serre duality gives $\dim_{\bar k}H^0(D, \Omega^1_{D/\bar k}) = \dim_{\bar k}H^1(D, \mathcal O_D)$, so the genus is also $\dim_{\bar k}H^0(D, \Omega^1_{D/\bar k})$.
 
+Lean: (a), in the form with a rational point, (b), and the first equality of (c) are stated as the named inputs `Singularity.ConnectedRationalPointGeometricallyConnected`, `Singularity.ProperDimOneIsProjective` and `Singularity.GenusBaseChange`. Mathlib has no coherent cohomology, so the genus in Lean is $\dim_kH^0(D, \Omega^1_{D/k})$, `Singularity.genus`, which is the genus of (d) for a nonsingular projective curve by (d). Part (d) is not in Lean.
+
 *Reference:* (a) [Stacks, Tag 04KV]; (b) [Stacks, Tag 0A26]; (c) flat base change [Har, Proposition III.9.3], applied to $\Omega^1_{D/\bar k}$, whose pullback to $D_\Omega$ is $\Omega^1_{D_\Omega/\Omega}$, and to $\mathcal O_D$; (d) [Har, Corollary III.7.7], with the canonical sheaf as dualizing sheaf by [Har, Corollary III.7.12]. *Used in:* Section 23.3.
 
 **A.6.9 (Weierstrass equations).** Let $F$ be a field.
@@ -83,5 +85,7 @@ Lean: stated for locally Noetherian schemes, as the named input `Singularity.Blo
 (e) An isomorphism between the curves of two Weierstrass equations over an algebraically closed field that carries the point at infinity to the point at infinity is a change of Weierstrass coordinates.
 
 (f) A translation of an elliptic curve is an automorphism of the underlying curve.
+
+Lean: (a) is `Singularity.isElliptic_weierstrassJ`, `Singularity.weierstrassJ_Δ` and `Singularity.weierstrassJ_j`; part (b) is not in Lean in this form. Part (c), in the form that $C$ is integral of dimension $1$ with $\dim_{\bar F}H^0(C, \Omega^1_{C/\bar F}) = 1$, part (d), with the genus $\dim H^0(\Omega^1)$, part (e), and part (f), in the form that some automorphism over $F$ carries a given rational point to the point at infinity, are stated as the named inputs `Singularity.WeierstrassGenusOneCurve`, `Singularity.GenusOneWeierstrassModel`, `Singularity.WeierstrassIsoVariableChange` and `Singularity.WeierstrassTranslation`. The point at infinity is `Singularity.weierstrassInfinity`.
 
 *Reference:* (a) [Sil09, proof of Proposition III.1.4(c)]; (b) [Sil09, Proposition III.1.4(a) and (b)]; (c) [Sil09, Proposition III.3.1(c)], where a curve is a projective variety of dimension one [Sil09, Chapter II], so irreducible, and the genus $g$ satisfies $\dim_{\bar F}H^0(C, \Omega^1_{C/\bar F}) = g$ [Sil09, Theorem II.5.4(a)]; the cubic is irreducible because a reducible plane cubic is singular where its components meet; (d) [Sil09, Proposition III.3.1(a)]; (e) [Sil09, Proposition III.3.1(b)]; (f) [Sil09, Example III.4.7]. *Used in:* Section 23.3.

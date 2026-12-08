@@ -86,7 +86,9 @@ Valuation rings exist in abundance. Recall that a local ring $(B, \mathfrak m_B)
 
 **Theorem 4.1.5 (Chevalley's extension theorem).** Let $K$ be a field and $R \subseteq K$ a local subring. There is a valuation ring of $K$ that dominates $R$. A local subring of $K$ is a valuation ring of $K$ if and only if it is maximal for domination among the local subrings of $K$.
 
-Node: SG0V100405 · Lean: none
+Node: SG0V100405 · Lean: `Singularity.Monomialization.chevalley_extension`
+
+Lean: domination in the form of the book is `Singularity.Monomialization.localSubring_le_iff`, and Step 3 is `Singularity.Monomialization.ValuationSubring.eq_of_toLocalSubring_le`. The two consequences after the proof are `Singularity.exists_valuationSubring_of_isPrime` and `Singularity.ValuationSubring.exists_comap_eq`.
 
 *Proof.* Step 1: a maximal element. Let $\Sigma$ be the set of local subrings of $K$ that dominate $R$, ordered by domination. It contains $R$. Let $(A_i)$ be a chain in $\Sigma$ and $A = \bigcup_iA_i$, a subring of $K$. The set $\mathfrak m = \bigcup_i\mathfrak m_{A_i}$ is an ideal of $A$. If $a \in A \setminus \mathfrak m$, then $a \in A_i$ for some $i$, and $a \notin \mathfrak m_{A_j}$ for every $A_j \supseteq A_i$ in the chain, so $a$ is a unit of $A_j$ and of $A$. So $A$ is local with maximal ideal $\mathfrak m$, and $\mathfrak m \cap A_i = \mathfrak m_{A_i}$ because domination is preserved along the chain. Hence $A \in \Sigma$ is an upper bound, and by Zorn's lemma $\Sigma$ has a maximal element $(\mathcal O, \mathfrak m)$. Since domination is transitive, $\mathcal O$ is maximal for domination among all local subrings of $K$ that dominate $\mathcal O$.
 
