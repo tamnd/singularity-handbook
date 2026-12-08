@@ -34,7 +34,7 @@ with the topology induced from $X^{\mathrm{an}}$, where $\lvert\pi\rvert_w$ is t
 
 Node: SG0V10070D · Lean: `Singularity.LinkPoint`
 
-Lean: the link is `Singularity.LinkPoint`, with the topology from $X^\beth$ given by the norms of ideal sheaves, which is finer than the topology induced from $X^{\mathrm{an}}$, `Singularity.BethPoint.continuous_toAnPoint`. That the two topologies agree is stated as `Singularity.BethTopologyEqInduced` and is not proved.
+Lean: the link is `Singularity.LinkPoint`, with the topology from $X^\beth$ given by the norms of ideal sheaves. For $X$ separated, quasi-compact and locally Noetherian this is the topology induced from $X^{\mathrm{an}}$, `Singularity.BethPoint.topology_eq_induced`, and for $X$ affine it is the topology of pointwise convergence, `Singularity.LinkPoint.isEmbedding_sectionValue_top`.
 
 By Proposition 7.1.6(4) every point $w$ of the link has its centre in $V(\pi)$, since $\lvert\pi\rvert_w < 1$, and $\xi_w \notin V(\pi)$, since $\lvert\pi\rvert_w > 0$. On an integral $X$, the points of the link over the generic point are, by Proposition 7.1.4 and the paragraph after Proposition 7.1.5, the valuations of $k(X)$ of rank one with a centre on $X$ lying in $V(\pi)$, each scaled so that $v(\pi) = 1$. The other points are such valuations of the function fields of the subvarieties of $X$ not contained in $V(\pi)$.
 
@@ -64,9 +64,9 @@ By the functoriality paragraph after Proposition 7.1.5, $p(\operatorname{red}_W(
 2. For every affine open $U \subseteq X$, the subset $U^\beth$ is closed in $X^\beth$.
 3. For an open $V \subseteq X$ and a coherent ideal $J$ on $V$, the map $V^\beth \to [0, 1]$, $w \mapsto \lvert J\rvert_w$, is continuous. In particular $\lvert\pi\rvert$ is continuous on $X^\beth$, and $\mathcal L(X, \pi)$ is closed in $X^\beth$.
 
-Node: SG0V10070F · Lean: none
+Node: SG0V10070F · Lean: `Singularity.BethPoint.topology_eq_induced`
 
-Lean: part (1), `Singularity.LinkPoint.range_sectionValue_top` and `Singularity.LinkPoint.isEmbedding_sectionValue_top`, also for an affine open set $U$. Parts (2) and (3) only for the topology given by the norms of ideal sheaves: (2) for every open set, `Singularity.BethPoint.isClosed_setOf_centre_mem`; (3) `Singularity.BethPoint.continuous_idealNorm`, with the link closed by `Singularity.LinkPoint.isClosedEmbedding_toBethPoint`. This topology is finer than the topology of the book, since the map to $X^{\mathrm{an}}$, `Singularity.BethPoint.toAnPoint`, is continuous, `Singularity.BethPoint.continuous_toAnPoint`. That the two topologies agree, which would give parts (2) and (3) as stated, is stated as `Singularity.BethTopologyEqInduced` and is not proved.
+Lean: part (1), `Singularity.LinkPoint.range_sectionValue_top` and `Singularity.LinkPoint.isEmbedding_sectionValue_top`, also for an affine open set $U$. Part (2), for $X$ separated and locally Noetherian, `Singularity.BethPoint.exists_isOpen_preimage_eq_setOf_centre_notMem`. With a finite affine cover it gives `Singularity.BethPoint.topology_eq_induced`: for $X$ separated, quasi-compact and locally Noetherian, the topology that Lean puts on $X^\beth$, given by the norms of ideal sheaves, is the topology induced from $X^{\mathrm{an}}$. Part (3), `Singularity.BethPoint.continuous_idealNorm`, applied to the scheme $V$.
 
 *Proof.* (1) By Proposition 7.1.3(3) the points of $X^\beth$ correspond to the bounded seminorms. For $w \in X^\beth$ with centre $x$ the images of $\pi_1, \dots, \pi_r$ generate the stalk $\pi_x$, so $\lvert\pi\rvert_w = \max_i\lvert\pi_i\rvert_w$ by Proposition 7.1.6. The topology of $X^{\mathrm{an}}$ is the topology of pointwise convergence by Proposition 7.1.3(4), and $\mathcal L(X, \pi)$ carries the subspace topology, which is again the topology of pointwise convergence on $A$.
 
@@ -94,9 +94,9 @@ Part (2) is the place where separatedness of $X$ enters the topology. Section 7.
 
 In particular this holds for every model of a pair.
 
-Node: SG0V10070G · Lean: none
+Node: SG0V10070G · Lean: `Singularity.LinkPoint.comapHomeomorph`
 
-Lean: parts (1) to (3) for the topology given by the norms of ideal sheaves: (1) `Singularity.BethPoint.comapHomeomorph`, for a model `Singularity.IsModel.bethHomeomorph`; (2) `Singularity.BethPoint.idealNorm_comap`, for any morphism; (3) `Singularity.IsModel.comapHomeomorph` with `Singularity.IsModel.comap_bijective`. That this topology is the topology of the book is stated as `Singularity.BethTopologyEqInduced` and is not proved.
+Lean: (1) `Singularity.BethPoint.comapHomeomorph`, for a model `Singularity.IsModel.bethHomeomorph`; (2) `Singularity.BethPoint.idealNorm_comap`, for any morphism; (3) `Singularity.LinkPoint.comapHomeomorph`, for a model `Singularity.IsModel.comapHomeomorph`, with `Singularity.IsModel.comap_bijective`. These are for the topology given by the norms of ideal sheaves, which is the topology of the book by `Singularity.BethPoint.topology_eq_induced`, since $W$ and $X$ are separated and of finite type over $k$.
 
 *Proof.* Put $U = X \setminus V(\pi)$ and $U' = p^{-1}(U) = W \setminus V(\pi\mathcal O_W)$, and let $q \colon U' \to U$ be the isomorphism induced by $p$. The scheme $W$ is separated and of finite type over $k$, being proper over $X$.
 
@@ -122,7 +122,7 @@ $$B = \{w \in X^\beth : 0 < \lvert\pi\rvert_w < 1\} = \operatorname{red}_X^{-1}(
 
 Node: SG0V10070H · Lean: none
 
-Lean: parts (1) to (3) on $X^\beth$, for the topology given by the norms of ideal sheaves: (1) `Singularity.BethPoint.rpowPos`, with `Singularity.BethPoint.rpowPos_centre`, `Singularity.BethPoint.idealNorm_rpowPos` and `Singularity.BethPoint.continuous_rpowPos`; (2) `Singularity.BethPoint.mem_band_iff`; (3) `Singularity.BethPoint.rpowPos_mem_band`, `Singularity.BethPoint.existsUnique_rpowPos_mem_link` and the retraction `Singularity.BethPoint.linkRetraction`, with `Singularity.BethPoint.continuous_linkRetraction` and `Singularity.BethPoint.linkRetraction_toBethPoint`. Part (4) is `Singularity.IsPair.range_centre`, from Appendix A.1.16 (`Singularity.DominatingDVR`, which is not proved). The points of $X^{\mathrm{an}}$ outside $X^\beth$ are not in Lean, and that the topology given by the norms of ideal sheaves is the topology of the book is stated as `Singularity.BethTopologyEqInduced` and is not proved.
+Lean: parts (1) to (3) on $X^\beth$, for the topology given by the norms of ideal sheaves, which is the topology of the book by `Singularity.BethPoint.topology_eq_induced`: (1) `Singularity.BethPoint.rpowPos`, with `Singularity.BethPoint.rpowPos_centre`, `Singularity.BethPoint.idealNorm_rpowPos` and `Singularity.BethPoint.continuous_rpowPos`; (2) `Singularity.BethPoint.mem_band_iff`; (3) `Singularity.BethPoint.rpowPos_mem_band`, `Singularity.BethPoint.existsUnique_rpowPos_mem_link` and the retraction `Singularity.BethPoint.linkRetraction`, with `Singularity.BethPoint.continuous_linkRetraction` and `Singularity.BethPoint.linkRetraction_toBethPoint`. Part (4) is `Singularity.IsPair.range_centre`, from Appendix A.1.16 (`Singularity.DominatingDVR`, which is not proved). The points of $X^{\mathrm{an}}$ outside $X^\beth$ are not in Lean.
 
 *Proof.* (1) The valuation ring of $\lvert\cdot\rvert_w^t$ on $\kappa(\xi_w)$ is the same as that of $\lvert\cdot\rvert_w$, and so is its maximal ideal $\{\lvert\cdot\rvert < 1\}$. The definition of $X^\beth$ and of the centre involve only this valuation ring, so the first two claims hold. The third follows from Proposition 7.1.6, since $\max_i\lvert f_i\rvert^t = (\max_i\lvert f_i\rvert)^t$. For continuity, the preimage of $V^{\mathrm{an}}$ is $\mathbb R_{>0} \times V^{\mathrm{an}}$, and on it $(t, w) \mapsto \lvert f\rvert_{w^t} = \lvert f\rvert_w^t$ is continuous for $f \in \mathcal O_X(V)$, because $(s, t) \mapsto s^t$ is continuous on $[0, \infty) \times (0, \infty)$.
 
@@ -159,9 +159,9 @@ The proof uses the ideals $E_M$ only at one point, but these ideals are global: 
 1. For a closed subset $F \subseteq W$ and any coherent ideal $I_F$ on $W$ with $V(I_F) = F$, the tube $\{w \in \mathcal L(X, \pi) : \operatorname{red}_W(w) \in F\}$ equals $\{w : \lvert I_F\rvert_{\tilde w} < 1\}$ and is open in $\mathcal L(X, \pi)$.
 2. For an open subset $V \subseteq W$, the tube $\{w \in \mathcal L(X, \pi) : \operatorname{red}_W(w) \in V\}$ is closed in $\mathcal L(X, \pi)$.
 
-Node: SG0V10070K · Lean: none
+Node: SG0V10070K · Lean: `Singularity.LinkPoint.isOpen_setOf_liesOver_centre_mem`
 
-Lean: the openness in part (1) is `Singularity.LinkPoint.isOpen_setOf_liesOver_centre_mem` and part (2) is `Singularity.LinkPoint.isClosed_setOf_liesOver_centre_mem`, for the topology given by the norms of ideal sheaves.
+Lean: the openness in part (1) is `Singularity.LinkPoint.isOpen_setOf_liesOver_centre_mem`, with the description by $\lvert I_F\rvert < 1$ from `Singularity.BethPoint.idealNorm_lt_one_iff` on $W$, and part (2) is `Singularity.LinkPoint.isClosed_setOf_liesOver_centre_mem`, for the topology given by the norms of ideal sheaves, which is the topology of the book by `Singularity.BethPoint.topology_eq_induced`.
 
 *Proof.* By Theorem 7.3.5, $w \mapsto \tilde w$ is a homeomorphism $\mathcal L(X, \pi) \to \mathcal L(W, \pi\mathcal O_W)$, and $\operatorname{red}_W(w) = \operatorname{red}_W(\tilde w)$ by definition. By Proposition 7.1.6(4), applied on $W$, the centre of $\tilde w$ lies in $F = V(I_F)$ if and only if $\lvert I_F\rvert_{\tilde w} < 1$. By Proposition 7.3.4(3), applied to the separated scheme $W$ of finite type, $\tilde w \mapsto \lvert I_F\rvert_{\tilde w}$ is continuous on $W^\beth$, so the set where it is less than $1$ is open in $W^\beth$, and its intersection with $\mathcal L(W, \pi\mathcal O_W)$ is open there. Transporting by the homeomorphism gives (1). The tube of $V$ is the complement of the tube of the closed set $W \setminus V$, so it is closed by (1). $\square$
 

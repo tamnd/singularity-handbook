@@ -126,9 +126,9 @@ Every computation with Statement C needs flows on fields of the form $K(u)$, and
 
 (d) Let $L$ be a subfield, $a$ a Gauss tuple of radius $1$ over $L$, and $C$ a monomial chart of $L$ whose ring $R$ is the localization of a subring $D \subseteq R$ at $D \cap \mathfrak m_R$. Let $g$ be an isometric automorphism of $\hat\Omega$ that fixes every $a_i$, with $g(D) \subseteq H(C, a)$ and $g^{-1}(D) \subseteq H(C, a)$. Then $g(H(C, a)) = H(C, a)$.
 
-Node: SG0V102105 · Lean: none
+Node: SG0V102105 · Lean: `Singularity.Charts.IsGenericFlow.exists_extend`
 
-Lean: part (a), `Singularity.Charts.IsGaussTuple.sumElim`, `Singularity.Charts.IsGaussTuple.of_sumElim` and `Singularity.Charts.IsGaussTuple.of_sumElim_henselization`, and part (d), `Singularity.Charts.image_chartHensel_eq_of_le_localRing`. Parts (b) and (c) are not in Lean.
+Lean: for $\hat\Omega$ large over $k$ (Definition 20.2.3(b), `Singularity.Charts.IsLarge`) as a hypothesis, which is Proposition 20.2.4. Part (a), `Singularity.Charts.IsGaussTuple.sumElim`, `Singularity.Charts.IsGaussTuple.of_sumElim` and `Singularity.Charts.IsGaussTuple.of_sumElim_henselization`; part (b), `Singularity.Charts.IsGenericFlow.exists_extend`; part (c), `Singularity.Charts.exists_isTorusFlow_of_isGaussTuple`, `Singularity.Charts.IsGenericFlow.exists_extend_fixing` and `Singularity.Charts.exists_isTorusFlow`; part (d), `Singularity.Charts.image_chartHensel_eq_of_le_localRing`.
 
 *Proof.* (a) Write a polynomial over $F$ as $P = \sum_e Q_e(Y)Z^e$ with $Q_e = \sum_d P_{d,e}Y^d \in F[Y]$. Since $a$ is Gauss over $F(b)$ and $b$ is Gauss over $F$,
 $$|P(b, a)| = \max_e|Q_e(b)|\,c'^e = \max_e\max_d|P_{d,e}|\,c^dc'^e,$$

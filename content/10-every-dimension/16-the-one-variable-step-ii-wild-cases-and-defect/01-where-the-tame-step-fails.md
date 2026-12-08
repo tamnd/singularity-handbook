@@ -61,7 +61,9 @@ Let $(E, U)$ be a state and let $\vartheta$ generate an Artin-Schreier defect ex
 
 (d) every Krasner pair $(a, j)$ of $(E, U)$ has $j = 0$ and $E^h(a) = E^h(\vartheta)$; in particular $(E, U)$ has a Krasner pair, and it is in case T.
 
-Node: SG0V101603 · Lean: none
+Node: SG0V101603 · Lean: `Singularity.Monomialization.IsKrasnerPair.of_isIndependentDefect`
+
+Lean: in the big field, part by part: (a) `Singularity.Monomialization.isIndependentDefect_disc`; (b) `Singularity.Monomialization.isIndependentDefect_roots`; (c) `Singularity.Monomialization.lt_absVal_pow_sub_of_isIndependentDefect`, `Singularity.Monomialization.not_isPowerApproximant_of_isIndependentDefect` and, for $\Omega$ algebraically closed, `Singularity.Monomialization.not_exists_isOpenDiscWitness_of_isIndependentDefect`; (d) `Singularity.Monomialization.IsKrasnerPair.of_isIndependentDefect` and, for $\Omega$ algebraically closed, `Singularity.Monomialization.exists_isKrasnerPair_of_isIndependentDefect`.
 
 *Proof.* Since the extension is independent and has defect, $\lvert\vartheta - c\rvert > 1$ for every $c \in E^h$, and $\inf_{c \in E^h}\lvert\vartheta - c\rvert = 1$. Write $U = g\vartheta + w$ with $\lvert w\rvert < \lvert g\rvert$.
 

@@ -86,7 +86,9 @@ Form (ii) shows that thickness is a property of the valued field $L$, independen
 
 **Proposition 16.4.3 (discrete valuations).** Let $L$ be a valued function field over $k$ of transcendence degree $r$ whose absolute value is discrete, that is, $\lvert L^\times\rvert$ is cyclic, and let $s$ be the transcendence degree over $k$ of its residue field $\kappa$. Then $L$ is thick if and only if $s = r - 1$.
 
-Node: SG0V10160B · Lean: none
+Node: SG0V10160B · Lean: `Singularity.Monomialization.isThickValuation_iff_residueTrdeg_add_one_eq`
+
+Lean: in the big field, for a finite $p$-basis $B$ and thickness for $B$; Step 1 is `Singularity.Monomialization.exists_isPBasis_residueField`, and the basis of the completion over its $p$-th powers is `Singularity.Monomialization.linearIndependent_residueMonomial_completion` and `Singularity.Monomialization.span_residueMonomial_completion`.
 
 *Proof.* Let $\mathcal O$ be the valuation ring, a discrete valuation ring, and $\pi$ a uniformizer. Its completion $\hat{\mathcal O}$ is a complete discrete valuation ring of characteristic $p$, so by Cohen's structure theorem (Theorem 3.5.2, [Coh46], [Mat, Theorem 28.3]) it contains a coefficient field, and $\hat{\mathcal O} \cong \kappa[[\pi]]$. Hence $\hat L \cong \kappa((\pi))$ as valued fields.
 
@@ -105,6 +107,8 @@ The divisorial valuations are the discrete ones with $s = r - 1$, so they are th
 **Example 16.4.4 (a valuation that is not thick).** Let $f \in x\mathbb F_p[[x]]$ be transcendental over $k(x)$; such $f$ exist by Remark 14.1.7. Let $L = k(x, y)$ with the arc valuation $\lvert g\rvert = e^{-\operatorname{ord}_xg(x, f(x))}$, so that $L$ embeds isometrically into $k((x))$ by $y \mapsto f$. Then $\hat L = k((x))$, $[\hat L : \hat L^p] = p < p^2$, and $L$ is not thick. The derivation $\partial_y$ dual to the $p$-basis $x, y$ is unbounded.
 
 Node: SG0V10160C · Lean: none
+
+Lean: for every $L$ in the big field that contains $x = t$ and a nonzero series $y$ with coefficients in $\mathbb F_p$: $L$ is not thick for any finite set containing $x$ and $y$, `Singularity.Monomialization.not_isThickValuation_of_coeff_natCast`, and the derivations dual to a $p$-basis containing $x$ and $y$ are not all bounded, `Singularity.Monomialization.not_bounded_derivation_of_coeff_natCast`. The completion $\hat L = k((x))$ with $[\hat L : \hat L^p] = p$, and the unboundedness of $\partial_y$ itself, are not stated.
 
 The map $g \mapsto g(x, f)$ is injective on $k[x, y]$ because $f$ is transcendental over $k(x)$, so it defines an isometric embedding of $L$ into $k((x))$. The image contains $k(x)$, which is dense in $k((x))$, so $\hat L = k((x))$. Since $k$ is perfect, $k((x))^p = k((x^p))$ and $[k((x)) : k((x^p))] = p$. The pair $x, y$ is a separating transcendence basis of $L/k$, hence a $p$-basis (Proposition 3.2.5), and $[L : L^p] = p^2$. By Theorem 16.4.2(ii), $L$ is not thick. The failure is visible directly. Let $f_N \in \mathbb F_p[x]$ be the truncation of $f$ in degrees at most $N$ and $a_N = y - f_N$. Then $\lvert a_N\rvert = \lvert f - f_N\rvert \le e^{-N-1}$. The $p$-expansion of $a_N$ contains the term $y$, of absolute value $\lvert f\rvert$, which does not depend on $N$; so no constant $C$ satisfies the inequality of Definition 16.4.1. And $\partial_y(a_N) = 1$ while $a_N \to 0$, so $\partial_y$ is unbounded. In the language of Theorem 16.4.2(iii), the relation $y - f = 0$ in $\hat L$ is a linear relation between $1$ and $y$ over $\hat L^p$ (take the $p$-expansion of $f$ in $k((x))$ over $k((x^p))$). Example 14.4.7 is an arc valuation of this kind, and Section 17.2 sends it to the branch of the dichotomy where some derivation is unbounded.
 
@@ -160,13 +164,17 @@ Both hypotheses of the theorem are needed in the form stated. The next example s
 
 **Example 16.4.7 (a perfect ground field is needed).** Let $k_0 = \mathbb F_p(\lambda)$ with $\lambda$ transcendental, let $l = k_0(x)$ with the $x$-adic absolute value, trivial on $k_0$, and let $a = \lambda$. Every $k_0$-derivation of $l$ kills $a$, but $\operatorname{dist}(a, l^p) = 1$.
 
-Node: SG0V10160F · Lean: none
+Node: SG0V10160F · Lean: `Singularity.Monomialization.pPowerDistance_algebraMap_eq_one`
+
+Lean: for any $\lambda$ in the ground field that is not a $p$-th power there, with $l = k(t)$ in the big field, from `Singularity.Monomialization.pPowerDistance_eq_one`.
 
 Let $b \in l$. If $\lvert b\rvert \le 1$, the residue of $\lambda - b^p$ in the residue field $k_0$ is $\lambda - \bar b^p$, which is nonzero because $\lambda \notin k_0^p = \mathbb F_p(\lambda^p)$; so $\lvert\lambda - b^p\rvert = 1$. If $\lvert b\rvert > 1$, then $\lvert\lambda - b^p\rvert = \lvert b\rvert^p > 1$. So $\operatorname{dist}(\lambda, l^p) = 1$, while $D(\lambda) = 0$ for every $k_0$-derivation $D$. The field $l$ has the absolute $p$-basis $\lambda, x$ over $\mathbb F_p$, and the derivation $\partial/\partial\lambda$, which is not $k_0$-linear, sees $a$: $\partial a/\partial\lambda = 1$. So over an F-finite field that is not perfect, the criterion has to be stated with absolute derivations. Section 17.6 does this, and Exercise 16.8.18 asks for the corresponding inequality on this field.
 
 **Example 16.4.8 (one-sidedness without thickness).** Let $h \in x\mathbb F_p[[x]]$ be transcendental over $k(x)$ (Remark 14.1.7), put $f = x + xh$, and let $l = k(x, y)$ with the arc valuation $y \mapsto f$, as in Example 16.4.4. Let $f_N$ be the truncation of $f$ in degrees at most $N$ and $a_N = y - f_N$. Then, for the $p$-basis $x, y$, $\lvert d_y(a_N)\rvert = \lvert x\rvert$ for every $N$, while $\operatorname{dist}(a_N, l^p) \le \lvert a_N\rvert \le \lvert x\rvert^{N+1}$. So no inequality $\max_i\lvert d_i(a)\rvert \le C'\operatorname{dist}(a, l^p)$ holds on $l$.
 
-Node: SG0V10160G · Lean: none
+Node: SG0V10160G · Lean: `Singularity.Monomialization.not_forall_le_pPowerDistance_of_coeff_natCast`
+
+Lean: the conclusion, for every $L$ in the big field that contains $x = t$ and a nonzero series $y$ with coefficients in $\mathbb F_p$, with the elements $a_N$ in the proof.
 
 The series $f$ is transcendental over $k(x)$ because $h = f/x - 1$ is, and $\lvert f\rvert = \lvert x\rvert$ since $\lvert xh\rvert \le \lvert x\rvert^2$. The derivation $d_y = y\,\partial_y$ gives $d_y(a_N) = y$, of absolute value $\lvert f\rvert = \lvert x\rvert$. And $\lvert a_N\rvert = \lvert f - f_N\rvert \le \lvert x\rvert^{N + 1}$. By Theorem 16.4.6 the reverse inequality does hold on thick fields, so the one-sidedness is a phenomenon of valuations that are not thick. The first inequality of Theorem 16.4.6, which is the one the exchange needs, survives on this field, as we show after the next question.
 

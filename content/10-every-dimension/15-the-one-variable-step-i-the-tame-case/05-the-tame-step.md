@@ -44,7 +44,7 @@ The base change from $l$ to $l(a)$ is undone by Proposition 13.3.4(c), descent a
 
 Node: SG0V10150S · Lean: `Singularity.Monomialization.resolvingChartsExist_of_adjoin`
 
-Lean: from Proposition 13.3.4(c) as the named input `Singularity.Monomialization.RescaledRootDescent`, which is not proved.
+Lean: in the big field, for $\Omega$ algebraically closed, from Proposition 13.3.4(c), `Singularity.Monomialization.exists_isMonomialChart_rescaledRoot`.
 
 *Proof.* Fix $h \in l[Y]$ small integral at $U$, an affine model $A$ of $l$ and a finite $\Psi \subseteq l^\times$.
 
@@ -71,7 +71,7 @@ In words: $a$ is the Hensel root of $f$ near the point $U^q$, so $l(a)(U)$ and $
 
 Node: SG0V10150T · Lean: none
 
-Lean: only the final conclusion RC(l, U, psi), with Proposition 13.3.4(c) as the named input `Singularity.Monomialization.RescaledRootDescent`, which is not proved, `Singularity.Monomialization.IsKrasnerPair.resolvingChartsExist_of_tame`.
+Lean: only the final conclusion $\mathrm{RC}(l, U, \psi)$, for $\kappa$ algebraically closed, `Singularity.Monomialization.IsKrasnerPair.resolvingChartsExist_of_tame`. The claim on small resolving charts over $l(a)$ with $U - a = \beta r$ is not stated.
 
 *Proof.* Krasner pairs are defined only for states with $\delta > 0$ (Definition 15.4.2), and by (K3), $|U - a| < \delta \le 1$.
 

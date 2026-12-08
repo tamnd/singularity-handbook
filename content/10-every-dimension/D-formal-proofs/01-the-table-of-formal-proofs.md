@@ -91,7 +91,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Theorem 5.2.6 | SG0V10050C | none | missing |
 | Theorem 5.3.3 | SG0V10050F | `Singularity.Monomialization.card_roots_filter_le` | proved |
 | Theorem 5.3.4 | SG0V10050G | none | missing |
-| Theorem 5.3.5 | SG0V10050H | none | missing |
+| Theorem 5.3.5 | SG0V10050H | `Singularity.Monomialization.rel_roots_of_gaussNorm_sub_le` | proved |
 | Theorem 5.3.6 | SG0V10050J | none | missing |
 | Theorem 5.3.7 | SG0V10050K | none | missing |
 | Theorem 5.4.2 | SG0V10050N | `Singularity.isAdditivePoly_iff_isPPolynomial`, `Singularity.prod_X_sub_C_mem_lifts` | proved |
@@ -132,15 +132,15 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Theorem 7.2.4 | SG0V100709 | none | missing |
 | Proposition 7.2.5 | SG0V10070A | none | missing |
 | Proposition 7.2.6 | SG0V10070B | none | missing |
-| Proposition 7.3.4 | SG0V10070F | none | missing |
-| Theorem 7.3.5 | SG0V10070G | none | missing |
+| Proposition 7.3.4 | SG0V10070F | `Singularity.BethPoint.topology_eq_induced` | proved |
+| Theorem 7.3.5 | SG0V10070G | `Singularity.LinkPoint.comapHomeomorph` | proved |
 | Proposition 7.3.6 | SG0V10070H | none | missing |
 | Theorem 7.3.7 | SG0V10070J | `Singularity.LinkPoint.eq_of_idealNorm_eq` | proved |
-| Proposition 7.3.8 | SG0V10070K | none | missing |
-| Theorem 7.4.1 | SG0V10070M | none | missing |
+| Proposition 7.3.8 | SG0V10070K | `Singularity.LinkPoint.isOpen_setOf_liesOver_centre_mem` | proved |
+| Theorem 7.4.1 | SG0V10070M | `Singularity.BethPoint.compactSpace` | proved |
 | Lemma 7.4.2 | SG0V10070N | none | missing |
-| Corollary 7.4.3 | SG0V10070P | none | missing |
-| Corollary 7.4.5 | SG0V10070R | none | missing |
+| Corollary 7.4.3 | SG0V10070P | `Singularity.LinkPoint.isInducing_idealNorm_support_le` | proved |
+| Corollary 7.4.5 | SG0V10070R | `Singularity.LinkPoint.exists_finite_cover` | proved |
 | Theorem 7.5.3 | SG0V10070V | none | missing |
 | Proposition 7.5.4 | SG0V10070W | none | missing |
 | Theorem 7.5.5 | SG0V10070X | none | missing |
@@ -264,15 +264,15 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 15.4.6 | SG0V10150P | none | missing |
 | Proposition 15.4.7 | SG0V10150Q | none | missing |
 | Lemma 15.5.1 | SG0V10150R | `Singularity.Monomialization.resolvingChart_isSmallFor` | proved |
-| Lemma 15.5.2 | SG0V10150S | `Singularity.Monomialization.resolvingChartsExist_of_adjoin` | proved from named hypotheses |
+| Lemma 15.5.2 | SG0V10150S | `Singularity.Monomialization.resolvingChartsExist_of_adjoin` | proved |
 | Theorem 15.5.3 | SG0V10150T | none | missing |
-| Proposition 16.1.3 | SG0V101603 | none | missing |
+| Proposition 16.1.3 | SG0V101603 | `Singularity.Monomialization.IsKrasnerPair.of_isIndependentDefect` | proved |
 | Theorem 16.2.1 | SG0V101604 | `Singularity.Monomialization.levelZeroDependence_tfae` | proved |
 | Corollary 16.2.3 | SG0V101605 | `Singularity.Monomialization.exists_isPowerApproximant_iff_isOpenDiscWitness` | proved |
 | Theorem 16.3.2 | SG0V101607 | none | missing |
 | Corollary 16.3.3 | SG0V101608 | none | missing |
 | Theorem 16.4.2 | SG0V10160A | `Singularity.Monomialization.isThickValuation_tfae` | proved |
-| Proposition 16.4.3 | SG0V10160B | none | missing |
+| Proposition 16.4.3 | SG0V10160B | `Singularity.Monomialization.isThickValuation_iff_residueTrdeg_add_one_eq` | proved |
 | Proposition 16.4.5 | SG0V10160D | `Singularity.Monomialization.isThicknessConstant_gaussPBasis` | proved |
 | Theorem 16.4.6 | SG0V10160E | `Singularity.Monomialization.PPowerCriterion`, `Singularity.Monomialization.pPowerCriterion` | proved |
 | Lemma 16.5.1 | SG0V10160J | none | missing |
@@ -282,11 +282,11 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Lemma 17.1.4 | SG0V101704 | `Singularity.Monomialization.distance_mul_absVal_derivation_le` | proved |
 | Lemma 17.1.5 | SG0V101705 | `Singularity.Monomialization.exists_coeff_bound` | proved |
 | Theorem 17.1.6 | SG0V101706 | `Singularity.Monomialization.hasBoundedDerivations_of_coordinateDistance_pos` | proved |
-| Proposition 17.1.7 | SG0V101707 | none | missing |
+| Proposition 17.1.7 | SG0V101707 | `Singularity.Monomialization.hasBoundedDerivations_iff_exists_isThickValuation` | proved |
 | Lemma 17.2.1 | SG0V101708 | `Singularity.Monomialization.exists_separableDescent` | proved |
 | Proposition 17.2.2 | SG0V101709 | `Singularity.Monomialization.exists_isTerminalPair_of_coordinateDistance_eq_zero` | proved |
 | Theorem 17.2.3 | SG0V10170A | `Singularity.Monomialization.exists_isTerminalPair_of_not_hasBoundedDerivations` | proved |
-| Corollary 17.2.4 | SG0V10170B | none | missing |
+| Corollary 17.2.4 | SG0V10170B | `Singularity.Monomialization.hasBoundedDerivations_of_corank_eq_zero` | proved |
 | Proposition 17.2.12 | SG0V10170V | none | missing |
 | Proposition 17.2.13 | SG0V10170W | none | missing |
 | Corollary 17.2.14 | SG0V10170X | none | missing |
@@ -342,7 +342,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 20.4.7 | SG0V10200V | none | missing |
 | Proposition 21.1.3 | SG0V102103 | `Singularity.StableChartFFiniteInDim.perfect` | proved |
 | Corollary 21.1.5 | SG0V102104 | `Singularity.Charts.radius_pos_of_stableChartOver` | proved from named hypotheses |
-| Lemma 21.1.7 | SG0V102105 | none | missing |
+| Lemma 21.1.7 | SG0V102105 | `Singularity.Charts.IsGenericFlow.exists_extend` | proved from named hypotheses |
 | Lemma 21.1.8 | SG0V102106 | none | missing |
 | Proposition 21.2.1 | SG0V102107 | none | missing |
 | Theorem 22.1.1 | SG0V10010M | `Singularity.resolution_of_statements` | proved from named hypotheses |
@@ -394,9 +394,9 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 2 | 4 | 0 | 0 | 0 | 4 |
 | 3 | 22 | 4 | 0 | 1 | 17 |
 | 4 | 22 | 3 | 2 | 0 | 17 |
-| 5 | 15 | 4 | 0 | 1 | 10 |
+| 5 | 15 | 5 | 0 | 1 | 9 |
 | 6 | 27 | 2 | 1 | 0 | 24 |
-| 7 | 24 | 4 | 0 | 0 | 20 |
+| 7 | 24 | 10 | 0 | 0 | 14 |
 | 8 | 13 | 2 | 1 | 0 | 10 |
 | 9 | 18 | 1 | 0 | 1 | 16 |
 | 10 | 14 | 10 | 0 | 0 | 4 |
@@ -404,15 +404,15 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 12 | 11 | 2 | 4 | 1 | 4 |
 | 13 | 23 | 7 | 0 | 3 | 13 |
 | 14 | 12 | 2 | 0 | 0 | 10 |
-| 15 | 16 | 8 | 1 | 1 | 6 |
-| 16 | 12 | 5 | 0 | 0 | 7 |
-| 17 | 23 | 8 | 2 | 0 | 13 |
+| 15 | 16 | 9 | 0 | 1 | 6 |
+| 16 | 12 | 7 | 0 | 0 | 5 |
+| 17 | 23 | 10 | 2 | 0 | 11 |
 | 18 | 13 | 7 | 0 | 0 | 6 |
 | 19 | 10 | 2 | 0 | 0 | 8 |
 | 20 | 16 | 8 | 2 | 0 | 6 |
-| 21 | 5 | 1 | 1 | 0 | 3 |
+| 21 | 5 | 1 | 2 | 0 | 2 |
 | 22 | 11 | 1 | 5 | 0 | 5 |
 | 23 | 15 | 6 | 3 | 0 | 6 |
 | 24 | 11 | 3 | 0 | 4 | 4 |
 | 25 | 3 | 0 | 1 | 0 | 2 |
-| all | 369 | 97 | 26 | 15 | 231 |
+| all | 369 | 109 | 26 | 15 | 219 |
