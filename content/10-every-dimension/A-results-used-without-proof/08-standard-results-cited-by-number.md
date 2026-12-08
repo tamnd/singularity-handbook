@@ -70,7 +70,7 @@ Rings are Noetherian, and $(A, \mathfrak m, \kappa)$ is a local ring.
 | for a projective morphism $f$ and a coherent sheaf $F$, the sheaves $R^if_*F$ are coherent | [Har, Theorem III.8.8] | 6.1, 6.2 |
 | a birational morphism of nonsingular projective surfaces over an algebraically closed field is a composite of blowups of points | [Har, Section V.5] | 25.2 |
 
-The valuative criteria [Har, Theorems II.4.3 and II.4.7] and [Har, Exercise II.4.5] are A.2.1; [Har, Theorem II.7.17] is part of A.2.2; [Har, Proposition III.9.3] is part of A.6.8.
+The valuative criteria [Har, Theorems II.4.3 and II.4.7] and [Har, Exercise II.4.5] are A.2.1; [Har, Theorem II.7.17] is part of A.2.2; [Har, Proposition III.9.3] is A.6.8(c), and [Har, Corollaries III.7.7 and III.7.12] give A.6.8(d).
 
 ### Other textbooks
 
