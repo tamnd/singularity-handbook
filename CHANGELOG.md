@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.31] - 2026-12-08
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.25 and v0.11.26. Proposition 7.3.4 is proved, so Lean's topology on $X^\beth$ is the book's, and with it Proposition 7.3.5, Proposition 7.3.8, Theorem 7.4.1 and Corollaries 7.4.3 and 7.4.5; Theorem 5.3.5 is proved in the form of the book. Lemma 9.1.6(3) and Proposition 13.3.4(c) are proved and leave the lists of open inputs, so Theorem 12.3.1 rests on six named inputs, four of them cited, and Lemma 15.5.2 is proved. Propositions 16.1.3, 16.4.3 and 17.1.7, Corollary 17.2.4, Examples 16.4.7, 16.4.8 and 18.3.9 are proved, and Lemma 21.1.7 is proved on Proposition 20.2.4. The Lean lines of 5.2.5, 7.1.5, 7.3.6, 7.4.2, 9.1.2, 9.1.6, 9.2.2, 9.2.4, 9.2.5, 11.3.2, 13.2.3, 13.3.4, 13.3.6, 15.5.3, 16.4.4 and 20.2.4 record the new partial results.
+
 ## [0.15.30] - 2026-12-08
 
 ### Changed
