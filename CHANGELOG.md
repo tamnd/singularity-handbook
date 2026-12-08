@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.43] - 2026-12-09
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.38. Proposition 7.2.5, Theorem 7.6.3 (for the blowup and the normalized blowup) and Proposition 17.6.2 (with part (b)) are proved. Corollary 4.5.4 is proved modulo the cited Theorem 4.5.3, and Proposition 4.6.7 modulo the properties of the henselization cited in Definition 4.5.1; its part (b) holds for every defectless field. Theorem 4.3.3 is stated in Lean. Theorem 7.2.3 has parts (1) and (2) in Lean, and Proposition 8.2.2 part (3) and the isomorphism claims; both stay partial.
+
 ## [0.15.42] - 2026-12-09
 
 ### Changed
