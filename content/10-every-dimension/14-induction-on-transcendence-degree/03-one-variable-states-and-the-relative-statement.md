@@ -41,7 +41,7 @@ The relative property must be stated with some care. The proofs of Chapters 15 a
 
 Node: SG0V10140B · Lean: `Singularity.Monomialization.OneVariableProperty`
 
-*Example.* By Proposition 14.3.5 below, $\mathrm{OV}_d$ is equivalent to LM for all fields $l(U)$ with $(l, U)$ a state, $\operatorname{trdeg}_kl = d$ and $\lvert U\rvert < 1$, under the hypothesis $\mathrm{LM}_d(\Omega)$. For $d = 1$ the hypothesis $\mathrm{LM}_1(\Omega)$ holds unconditionally (Corollary 14.4.3), so $\mathrm{OV}_1$ asserts that the arc valuation of $k(x, y)$, and every other function field of transcendence degree $2$ with a terminal pair, has LM.
+*Example.* By Proposition 14.3.5 below, $\mathrm{OV}_d$ is equivalent to LM for all fields $l(U)$ with $(l, U)$ a state, $\operatorname{trdeg}_kl = d$ and $\lvert U\rvert < 1$, under the hypothesis $\mathrm{LM}_d(\Omega)$. For $d = 1$ the hypothesis $\mathrm{LM}_1(\Omega)$ holds unconditionally (Corollary 14.4.3), so $\mathrm{OV}_1$ asserts that the arc valuation of $k(x, y)$, and every other function field of transcendence degree $2$ with a terminal pair, has LM. This is proved: $\mathrm{OV}_1$ follows from Proposition 22.3.4, which gives LM for every function field of transcendence degree $2$ in $\Omega$ from the resolution of surfaces.
 
 *Non-example.* The assertion "if $l$ has LM, then $l(T)$ has LM for every terminal pair $(l, T)$ of $l(T)$" is not $\mathrm{OV}_d$. It is stronger, and it is not what Chapters 15 to 17 prove: their proof uses LM of fields other than $l$.
 

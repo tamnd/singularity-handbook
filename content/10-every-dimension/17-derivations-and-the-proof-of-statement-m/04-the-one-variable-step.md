@@ -69,7 +69,7 @@ Lean: only the conclusion in the big field, with Theorem 13.4.5, Theorem 13.3.7 
 
 *Proof.* We check the hypotheses of Corollary 14.4.2. By Theorem 17.4.1, $\mathrm{OV}_d$ holds for $1 \le d \le n - 1$. Let $L$ be a function field in $\Omega$ of positive corank and transcendence degree at most $n$. If $L$ does not have bounded derivations, it has a terminal pair by Theorem 17.2.3. If it has bounded derivations, it has a terminal pair by Statement $\mathrm T_n$ (Statement 17.2.9). So every function field in $\Omega$ of positive corank and transcendence degree at most $n$ has a terminal pair, and Corollary 14.4.2 gives the conclusion. $\square$
 
-For $n = 1$ the corollary assumes nothing, since there are no $d$ with $1 \le d \le 0$ and every function field in $\Omega$ of transcendence degree $1$ has corank $0$; it is Corollary 14.4.3. For $n = 2$ it uses Statements O and X over bases of transcendence degree $1$, and Statement T for fields of transcendence degree $2$ and corank $1$, the fields of Question 17.2.11.
+For $n = 1$ the corollary assumes nothing, since there are no $d$ with $1 \le d \le 0$ and every function field in $\Omega$ of transcendence degree $1$ has corank $0$; it is Corollary 14.4.3. For $n = 2$ it uses Statements O and X over bases of transcendence degree $1$, and Statement T for fields of transcendence degree $2$ and corank $1$, the fields of Question 17.2.11. All three are proved over a perfect field, by Corollary 22.3.5 and Corollary 17.2.14, which cite the resolution of surfaces; for $n = 2$ the conclusion is also Proposition 22.3.4.
 
 **Figure 17.4.1 (the logical chart).** The proof of Corollary 17.4.2, with the result that supplies each arrow. Statements, which this book does not prove, are marked as such.
 
