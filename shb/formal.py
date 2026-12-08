@@ -8,6 +8,8 @@ line, or the lean.statement of its node when the Node line has none. The state c
 
     proved                         the Lean proof exists and uses only the standard axioms
     proved from named hypotheses   the same, for a node with hypotheses
+    partial                        no Lean statement of the whole result, but the Lean paragraph after the Node
+                                   line names declarations that the Lean records have; the row lists those names
     stated                         the Lean statement exists, its proof does not
     missing                        no Lean statement, or one that the Lean records do not have
 
@@ -25,13 +27,22 @@ from .content import Volume, read
 from .map import Map
 from .md import _FENCE, _STMT, UNPROVED_KINDS, _flip, _node_after, NODE
 
-STATES = ("proved", "proved from named hypotheses", "stated", "missing")
+STATES = ("proved", "proved from named hypotheses", "partial", "stated", "missing")
 FILE = os.path.join("D-formal-proofs", "01-the-table-of-formal-proofs.md")
 
 
 def state(smap: Map, tag: str | None) -> str:
     s = smap.status(tag) if tag else "planned"
-    return {"proved": STATES[0], "proved-mod": STATES[1], "planned": STATES[3]}.get(s, STATES[2])
+    return {"proved": STATES[0], "proved-mod": STATES[1], "planned": STATES[4]}.get(s, STATES[3])
+
+
+def _partial(lines: list[str], j: int, smap: Map) -> list[str]:
+    """The names of the Lean paragraph that follows the Node line j, when the Lean records have them: the parts
+    of a result that Lean proves when the whole result has no formal statement."""
+    k = next((k for k in range(j + 1, len(lines)) if lines[k].strip()), None)
+    if k is None or not lines[k].startswith("Lean:") or not smap.records:
+        return []
+    return list(dict.fromkeys(n for n in re.findall(r"`([^`]+)`", lines[k]) if n in smap.records))
 
 
 def rows(vol: Volume, smap: Map) -> list[tuple[str, str, str, str, str]]:
@@ -64,8 +75,12 @@ def rows(vol: Volume, smap: Map) -> list[tuple[str, str, str, str, str]]:
                 names = re.findall(r"`([^`]+)`", NODE.match(lines[j]).group(2) or "") if tag else []
                 if not names and tag in smap.nodes and smap.nodes[tag].statement:
                     names = [smap.nodes[tag].statement]
+                st = state(smap, tag)
+                if tag and not names and st == STATES[4]:
+                    names = _partial(lines, j, smap)
+                    st = STATES[2] if names else st
                 out.append((ch.label, f"{m.group(1)} {ch.label}.{sec}.{stmt}", tag or "",
-                            ", ".join(f"`{n}`" for n in names) or "none", state(smap, tag)))
+                            ", ".join(f"`{n}`" for n in names) or "none", st))
     return out
 
 
@@ -90,7 +105,9 @@ def markdown(vol: Volume, smap: Map) -> str:
         "proof. A result is *proved* if its formal proof is complete and uses no axioms beyond the three standard "
         "ones, propositional extensionality, the axiom of choice and the soundness of quotients. It is *proved from "
         "named hypotheses* if the same holds for a formal statement that assumes hypotheses which its node names, "
-        "such as one of the Statements. It is *stated* if the formal statement exists and its proof does not, and "
+        "such as one of the Statements. It is *partial* if there is no formal statement of the whole result, but "
+        "the Lean paragraph after its Node line names formal declarations for some of its parts; the row lists "
+        "those declarations. It is *stated* if the formal statement exists and its proof does not, and "
         "*missing* if there is no formal statement yet. Table D.1.2 counts the states in each chapter.", "",
         "**Table D.1.1 (the formal proofs).**", "",
         *_table(["Result", "Node", "Lean", "State"], [[n, t, l, s] for _, n, t, l, s in rs]), "",

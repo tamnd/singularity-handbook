@@ -472,6 +472,16 @@ class TestFormal(Tmp):
             ("1", "Theorem 1.1.1", "SG0000000A", "`Singularity.isResolution_id`", "proved"),
             ("2", "Lemma 2.1.1", "SG0000000C", "none", "missing")])
 
+    def test_partial(self):
+        """A Lean paragraph after the Node line of a result with no formal statement makes the row partial, with
+        the names that the Lean records have."""
+        p = os.path.join(self.content, "00-test", "02-second", "01-only.md")
+        self.write(os.path.join("00-test", "02-second", "01-only.md"), read(p) + "\nLean: part (a) is "
+                   "`Singularity.ResolutionDimFourCharP`, from `Mathlib.foo`; the rest is not in Lean.\n")
+        (v,) = load(self.content)
+        self.assertEqual(formal.rows(v, Map.load(self.map))[1],
+                         ("2", "Lemma 2.1.1", "SG0000000C", "`Singularity.ResolutionDimFourCharP`", "partial"))
+
     def test_write(self):
         argv = ["formal", "--map", self.map, "--content", self.content, "--volume", "0"]
         with redirect_stdout(io.StringIO()), redirect_stderr(io.StringIO()):
@@ -480,8 +490,8 @@ class TestFormal(Tmp):
             self.assertEqual(main(argv), 0)              # up to date
         text = read(os.path.join(self.content, "00-test", formal.FILE))
         self.assertIn("| Theorem 1.1.1 | SG0000000A | `Singularity.isResolution_id` | proved |", text)
-        self.assertIn("| 1 | 1 | 1 | 0 | 0 | 0 |", text)
-        self.assertIn("| all | 2 | 1 | 0 | 0 | 1 |", text)
+        self.assertIn("| 1 | 1 | 1 | 0 | 0 | 0 | 0 |", text)
+        self.assertIn("| all | 2 | 1 | 0 | 0 | 0 | 1 |", text)
         faults, _ = check(load(self.content), Map.load(self.map), self.tmp)
         self.assertEqual(faults, [])
 
