@@ -20,7 +20,9 @@ The map $\lvert\cdot\rvert_\alpha$ is the *monomial seminorm* with weights $\alp
 $$\lvert f\rvert_\alpha = \max\{e^{-\langle\alpha, \beta\rangle} : c_\beta \ne 0\};$$
 for $f \in R$ the same formula holds with the expansion of $f$ in $\hat R = K_0[[z_1, \dots, z_d]]$ for a coefficient field $K_0$ of $\hat R$.
 
-Node: SG0V100706 · Lean: none
+Node: SG0V100706 · Lean: `Singularity.monomialNorm`
+
+Lean: for any family $z_i$ in any ring, with `Singularity.monomialIdeal` for $I_t$ and `Singularity.monomialOrder` for the order. The expansion formula is not in Lean.
 
 The monomials $z_i$ with $\alpha_i = 0$ have size $1$ and are invisible to $\lvert\cdot\rvert_\alpha$; this is why the definition takes place in $S$, where they are units. A function in $R$ may have many expansions $\sum a_\beta z^\beta$ with coefficients $a_\beta \in R$, and the ideals $I_t$ make the definition independent of all choices.
 

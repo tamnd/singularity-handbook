@@ -152,7 +152,9 @@ The second lemma concerns translations. For a series $G = \sum_eG_eX^e \in \hat\
 
 (c) Let $C$ be as in (b), with $\beta_v(R) \subseteq R[[X]]$ and $\beta_v(z_i)/z_i \in R[[X]]$ for every monomial coordinate $z_i$. Let $C' = (R'; z'; y; w')$ be a toric refinement of $C$ (Definition 20.3.2). Then $\beta_v(R') \subseteq R'[[X]]$ and $\beta_v(z'_j)/z'_j \in R'[[X]]$ for every $j$.
 
-Node: SG0V102106 · Lean: none
+Node: SG0V102106 · Lean: `Singularity.Charts.IsNormNonincreasingAt.adjoinTuple`
+
+Lean: part (a): the first claim is Lemma 20.1.9(b), `Singularity.HasseSchmidtMap.isIsometricAt_of_isFractionRing`, and the extension fixing a Gauss tuple is `Singularity.Charts.IsNormNonincreasingAt.adjoinTuple`; part (b), for $R$ the local ring of an affine model $k[S]$ of a chart and any $v \in L$, is `Singularity.Charts.rescaled_mem_ring`; part (c) is `Singularity.Charts.IsToricRefinement.rescaled_mem_ring`.
 
 *Proof.* (a) Let $f = P/Q$ with $P, Q \in D$ and $Q \ne 0$. Write $\beta(Q) = Q(1 + G)$ with $G = \sum_{e \ge 1}Q^{-1}\operatorname{coeff}_e\beta(Q)\,X^e$; by hypothesis $\|G\|_s \le 1$. The inverse $(1 + G)^{-1} = \sum_{i \ge 0}(-G)^i$ converges in $L[[X]]$ because $G$ has no constant term, and its coefficient of $X^e$ is the coefficient of $X^e$ in $\sum_{i \le e}(-G)^i$, so $\|(1 + G)^{-1}\|_s \le \max_i\|G\|_s^i \le 1$. Hence $\|\beta(f)\|_s = \|\beta(P)\,Q^{-1}(1 + G)^{-1}\|_s \le |P|/|Q| = |f|$. For the second assertion let $c$ be the radii of $u$ and $f = \sum_df_du^d \in L[u]$. Then $\operatorname{coeff}_e\beta'(f) = \sum_d\operatorname{coeff}_e\beta(f_d)\,u^d$, so
 $$|\operatorname{coeff}_e\beta'(f)|\,s^e \le \max_d|\operatorname{coeff}_e\beta(f_d)|\,s^e\,c^d \le \max_d|f_d|\,c^d = |f|$$

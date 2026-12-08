@@ -18,7 +18,9 @@ Throughout, $(X, \pi)$ is a pair, and for a model $p \colon W \to X$ we identify
 $$w_E = \exp\Big(-\frac{\operatorname{ord}_E}{\operatorname{ord}_E(\pi)}\Big),$$
 where $\operatorname{ord}_E(\pi)$ is the order of a generator of $\pi\mathcal O_{W,\eta_E}$. A point of $\mathcal L(X, \pi)$ is *divisorial* if it is $w_E$ for some model and some such $E$.
 
-Node: SG0V10070Y · Lean: none
+Node: SG0V10070Y · Lean: `Singularity.LinkPoint.IsDivisorial`
+
+Lean: with `Singularity.LinkPoint.IsDivisorialPoint` on a model. That $w_E$ is the only point with its centre is not in Lean.
 
 The integer $c = \operatorname{ord}_E(\pi)$ is at least $1$, because $\eta_E \in V(\pi\mathcal O_W)$, and finite, because $\pi\mathcal O_W$ is nonzero at the generic point of every component of $W$, which lies in the dense open set $p^{-1}(X \setminus V(\pi))$. The absolute value $e^{-\operatorname{ord}_E/c}$ is bounded on $\mathcal O_{W,\eta_E}$ with maximal ideal $\{\lvert\cdot\rvert < 1\}$, so by Propositions 7.1.4 and 7.1.5 it is a point of $W^\beth$ with centre $\eta_E$, and $\lvert\pi\mathcal O_W\rvert = e^{-1}$. So $w_E$ is a point of the link. Conversely $w_E$ is the only point of the link centred at $\eta_E$: such a point is a bounded seminorm on the discrete valuation ring $\mathcal O_{W,\eta_E}$ with the value $e^{-1/c}$ on a uniformizer, and Proposition 7.2.6 with one parameter shows it is $w_E$. So the tube of $\eta_E$ is the single point $w_E$.
 
@@ -30,7 +32,9 @@ The integer $c = \operatorname{ord}_E(\pi)$ is at least $1$, because $\eta_E \in
 
 **Definition 7.6.2 (the action of a model on the link).** Let $p \colon W \to X$ be a model of $(X, \pi)$. The model acts on the link through the identification $\mathcal L(W, \pi\mathcal O_W) = \mathcal L(X, \pi)$ of Theorem 7.3.5 and the reduction map $\operatorname{red}_W \colon \mathcal L(X, \pi) \to W$ of Definition 7.3.3. The *tube partition* of $W$ is the partition of $\mathcal L(X, \pi)$ into the nonempty tubes $\operatorname{red}_W^{-1}(y)$, $y \in W$.
 
-Node: SG0V10070Z · Lean: none
+Node: SG0V10070Z · Lean: `Singularity.LinkPoint.reduction`
+
+Lean: with `Singularity.LinkPoint.tubeOver` and `Singularity.LinkPoint.tubePartition`. The relation $\operatorname{red}_W = q \circ \operatorname{red}_{W'}$ is not in Lean.
 
 If $q \colon W' \to W$ is a morphism with $p \circ q = p'$ for models $p$, $p'$, then
 $$\operatorname{red}_W = q \circ \operatorname{red}_{W'}$$
@@ -54,6 +58,8 @@ Parts (2) and (3) hold for every model.
 
 Node: SG0V100710 · Lean: none
 
+Lean: the homeomorphism, for the blowup, `Singularity.IsBlowup.isHomeomorph_comap`, and for the normalized blowup of an integral $X$ with integrally closed local rings, `Singularity.IsNormalizedBlowup.isHomeomorph_comap`. The other two claims are not in Lean.
+
 *Proof.* (1) By the paragraph after Definition 7.3.1, $\operatorname{Bl}_JX$ and $\operatorname{Bl}^\nu_JX$ are models when $V(J) \subseteq V(\pi)$. Theorem 7.3.5(3) gives the homeomorphism. (2) This is the functoriality of centres stated after Definition 7.3.3. (3) Let $x = \operatorname{red}_X(w)$ and $y = \operatorname{red}_W(w)$, so $p(y) = x$ by (2), and let $f_1, \dots, f_m$ generate $J'_x$. Their pullbacks generate $(J'\mathcal O_W)_y$, and $\lvert p^*f_l\rvert_w = \lvert f_l\rvert_w$ by the definition of $p^{\mathrm{an}}$ (the paragraph after Proposition 7.1.5). Taking the maximum over $l$ gives (3). Only (2) and the identification of links were used, so (2) and (3) hold for every model. $\square$
 
 **Proposition 7.6.4 (centres are reached).** Let $p \colon W \to X$ be a model of $(X, \pi)$.
@@ -61,7 +67,9 @@ Node: SG0V100710 · Lean: none
 1. $\operatorname{red}_W(\mathcal L(X, \pi)) = p^{-1}(V(\pi))$: every point of the boundary of $W$ is the centre of a point of the link.
 2. If $J$ is a coherent ideal on $X$ such that $J\mathcal O_W$ is invertible, for instance $W = \operatorname{Bl}_JX$ or $\operatorname{Bl}^\nu_JX$, and $w$ is a point of the link with $J\mathcal O_{W,\operatorname{red}_W(w)} = (g)$, then $\lvert J\rvert_w = \lvert g\rvert_w$.
 
-Node: SG0V100711 · Lean: none
+Node: SG0V100711 · Lean: `Singularity.LinkPoint.range_reduction`
+
+Lean: with the cited input A.1.16, `Singularity.DominatingDVR`, as a hypothesis. The second claim is `Singularity.LinkPoint.idealNorm_comap_eq_of_stalkIdeal_eq_span`, with no hypothesis.
 
 *Proof.* (1) The pair condition holds for $(W, \pi\mathcal O_W)$: $W$ is reduced, separated and of finite type over $k$, being proper over $X$; $V(\pi\mathcal O_W) = p^{-1}(V(\pi))$ is nowhere dense, since its complement $p^{-1}(X \setminus V(\pi))$ is dense; and the singular locus of $W$ is contained in $p^{-1}(V(\pi))$, since $p^{-1}(X \setminus V(\pi)) \cong X \setminus V(\pi)$ is regular. Proposition 7.3.6(4) applied to this pair gives $\operatorname{red}_W(\mathcal L(W, \pi\mathcal O_W)) = V(\pi\mathcal O_W)$. (2) By Theorem 7.6.3(3), $\lvert J\rvert_w = \lvert J\mathcal O_W\rvert_w$, and the latter is $\lvert g\rvert_w$ by Proposition 7.1.6. The ideal $J\mathcal O_W$ is invertible on $\operatorname{Bl}_JX$ by the universal property of the blowup, and on $\operatorname{Bl}^\nu_JX$ as the pullback of an invertible ideal. $\square$
 
@@ -77,7 +85,9 @@ For an snc pair we can now compare the skeleta of $X$ and of the blowup of a str
 2. Under the identification of links, $r_W = r_X$. In particular $\operatorname{Sk}(W, \pi\mathcal O_W) = \operatorname{Sk}(X, \pi)$.
 3. $w_E = \Phi_S(b)$, where $b_i = 1/m_E$ for $i \in T$. For a stratum $S''$ of $X$ contained in $S$ and $i_0 \in T$, let $C_{i_0} = \{\alpha \in \Delta_{S''} : \alpha_{i_0} = \min_{i \in T}\alpha_i\}$; it is the cone with vertex $b$ over the face $\{\alpha_{i_0} = 0\}$ of $\Delta_{S''}$, and $\Phi_{S''}(C_{i_0})$ is a cell $\Phi'_{S'}(\Delta'_{S'})$ of $W$, the identification of $C_{i_0}$ with $\Delta'_{S'}$ being linear. Cells of strata not contained in $S$ are cells of $W$. So the cell decomposition of the skeleton given by $W$ is the star subdivision of that given by $X$ at $w_E$.
 
-Node: SG0V100712 · Lean: none
+Node: SG0V100712 · Lean: `Singularity.StratumBlowupSubdivides`
+
+Lean: stated, not proved. The star subdivision of the cells is not stated.
 
 Here $\Phi'$ and $\Delta'$ denote the cells of $W$, and $r_X$, $r_W$ the two retractions.
 
@@ -111,7 +121,9 @@ The values of an ideal on the link determine the ideal up to integral closure. T
 
 **Proposition 7.6.6 (normalized blowups are seen by the link).** Let $(X, \pi)$ be a pair with $X$ integral, and let $I$, $J$ be coherent ideals with $V(I), V(J) \subseteq V(\pi)$. If $\lvert I\rvert_w = \lvert J\rvert_w$ for every $w \in \mathcal L(X, \pi)$, then $\bar I = \bar J$ and $\operatorname{Bl}^\nu_IX \cong \operatorname{Bl}^\nu_JX$ over $X$. Conversely, if $\bar I = \bar J$ then $\lvert I\rvert = \lvert J\rvert$ on the link.
 
-Node: SG0V100713 · Lean: none
+Node: SG0V100713 · Lean: `Singularity.IsPair.exists_iso_of_idealNorm_eq`
+
+Lean: with the cited input A.1.16, `Singularity.DominatingDVR`, as a hypothesis; the integral closures agree by `Singularity.IsPair.isIntegralOverIdeal_of_idealNorm_eq`. The converse is `Singularity.BethPoint.idealNorm_eq_of_isIntegralOverIdeal`, with no hypothesis.
 
 *Proof.* Let $K$ be the function field of $X$, $x \in X$, and $v$ a discrete valuation of $K$ whose valuation ring dominates $\mathcal O_{X,x}$. If $x \notin V(\pi)$, then $I_x = J_x = \mathcal O_{X,x}$ and $v(I_x) = v(J_x) = 0$. If $x \in V(\pi)$, then $\pi_x \subseteq \mathfrak m_x$ and $\pi_x \ne 0$, since $V(\pi)$ is nowhere dense in the integral scheme $X$, so $c = v(\pi_x) = \min_lv(\pi_l)$ over generators of $\pi_x$ lies in $(0, \infty)$. The absolute value $w = e^{-v/c}$ is a point of $X^{\mathrm{an}}$ over the generic point (Proposition 7.1.4); it is bounded on $\mathcal O_{X,x}$ with $\mathfrak m_x = \{\lvert\cdot\rvert_w < 1\}$, because $v$ dominates $\mathcal O_{X,x}$, so its centre is $x$ by Proposition 7.1.5; and $\lvert\pi\rvert_w = e^{-1}$. So $w$ lies in the link, and $e^{-v(I_x)/c} = \lvert I\rvert_w = \lvert J\rvert_w = e^{-v(J_x)/c}$. Hence $v(I_x) = v(J_x)$ for all $x$ and $v$, and Corollary 6.2.7 gives $\bar I = \bar J$. Since $X$ is of finite type over $k$, it is quasi-excellent (Theorem 6.2.4), and Corollary 6.2.7 also gives $\operatorname{Bl}^\nu_IX \cong \operatorname{Bl}^\nu_JX$. The converse is Proposition 7.1.6(3). $\square$
 
