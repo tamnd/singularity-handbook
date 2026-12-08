@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.48] - 2026-12-09
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.43. Corollary 3.2.10, Theorem 18.2.4 and Proposition 19.2.1 are proved. Theorem 4.7.3 is proved with the main theorem of ramification theory as a hypothesis for (c). The isometric embedding of Theorem 5.2.5 and Proposition 13.1.10(a) is proved from Kaplansky's uniqueness theorem and Krull's bound for K finitely generated in characteristic p, so 13.1.12, 14.4.1, 14.4.3 and 22.3.4 now rest on those two inputs; 5.2.5, 13.1.10 and 14.1.1 stay partial. Definition 16.5.3 gets its Lean names, and part (3) of Proposition 7.5.4 is stated in Lean. The Lean lines of 18.2.6, 18.3.6 and 19.2.4 are refreshed; all three stay partial.
+
 ## [0.15.47] - 2026-12-09
 
 ### Changed
