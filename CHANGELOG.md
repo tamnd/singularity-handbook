@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.13] - 2026-12-08
+
+### Changed
+
+- Volume 10, Chapters 3 to 9: the Lean status follows singularity-lean v0.11.8. Definition 6.2.1 names its Lean form. The Lean lines of 3.2.4, 6.1.6, 6.1.7, 6.2.5, 6.2.6, 6.2.9, 6.2.10 and 8.5.2 name the new partial Lean results; these results stay highlighted.
+
 ## [0.15.12] - 2026-12-08
 
 ### Changed
