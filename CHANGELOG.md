@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.27] - 2026-12-08
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.21. Definition 4.5.2 is formalized; Theorem 13.4.3 is stated as a cited input and highlighted as unproved; Statement P(a) is now the base change of control between cube frames, from which (V5) of Proposition 11.3.2 follows; the main theorems take the five inputs of the proof of Theorem 12.3.1 as hypotheses in place of Steps 1 to 5; and the Lean lines of 5.1.4, 5.1.6, 7.1.3, 7.1.4, 13.3.3, 13.3.4, 13.4.4, 19.2.4, 20.4.1, 20.4.4, 21.1.7 and 23.3.5 record the new partial results.
+
 ## [0.15.26] - 2026-12-08
 
 ### Changed
