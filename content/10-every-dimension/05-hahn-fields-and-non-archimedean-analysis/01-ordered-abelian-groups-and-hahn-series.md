@@ -48,6 +48,8 @@ We show in Theorem 5.1.4 that $\operatorname{lc}(ab) = \operatorname{lc}(a)\oper
 
 Node: SG0V100503 · Lean: none
 
+Lean: the lemma is in Mathlib. Part (a) is `Set.IsPWO.add`, and the representations of an element of $A + B$ form the finite set `Finset.addAntidiagonal`. That the submonoid of part (b) is well ordered is `Set.IsPWO.addSubmonoid_closure`.
+
 *Idea of the proof.* Part (a) follows from the existence of non-decreasing subsequences. Part (b) is harder when $\Gamma$ has rank greater than one, since then the number of summands of an element of $\langle A\rangle$ below a given bound need not be bounded (in $\mathbb Z^2$ with $A = \{(0,1)\}$, all the multiples of $(0,1)$ lie below $(1,0)$). We prove a combinatorial statement about finite words over $A$, a case of Higman's lemma, by the minimal bad sequence argument, and deduce (b) from it.
 
 *Proof.* (a) Suppose that $\alpha_n + \beta_n$, with $\alpha_n \in A$ and $\beta_n \in B$, is a strictly decreasing sequence. Passing to a subsequence we may assume that $(\alpha_n)$ is non-decreasing. Then $\beta_n = (\alpha_n + \beta_n) - \alpha_n$ is strictly decreasing, which is impossible in $B$. So $A + B$ is well ordered. Suppose that $\gamma$ has infinitely many representations $\gamma = \alpha_n + \beta_n$ with pairwise distinct $\alpha_n$. Passing to a subsequence, $(\alpha_n)$ is non-decreasing and hence strictly increasing, so $\beta_n = \gamma - \alpha_n$ is strictly decreasing, again impossible.

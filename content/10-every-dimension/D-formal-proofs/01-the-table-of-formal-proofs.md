@@ -19,7 +19,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 1.1.5 | SG00000022 | `Singularity.Algebra.isRegularLocalRing_iff_isIntegrallyClosed` | proved |
 | Theorem 1.1.6 | SG0V100102 | none | missing |
 | Proposition 1.2.8 | SG0V100107 | none | missing |
-| Proposition 1.2.10 | SG0V100108 | none | missing |
+| Proposition 1.2.10 | SG0V100108 | `Singularity.OneBlowup.exists_eq_unit_mul_prod_pow_of_radical_eq` | proved |
 | Proposition 1.3.3 | SG0V10010C | none | missing |
 | Theorem 1.3.5 | SG0V10010B | none | missing |
 | Proposition 1.4.2 | SG00000018 | `Singularity.Examples.narasimhan` | proved |
@@ -35,10 +35,10 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Corollary 1.6.5 | SG0V10010N | `Singularity.resolution_of_perfect` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
 | Theorem 1.6.6 | SG0V10010P | `Singularity.resolution_of_FU_of_statements` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
 | Proposition 2.1.3 | SG0000004E | none | missing |
-| Proposition 2.2.1 | SG0V100203 | none | missing |
+| Proposition 2.2.1 | SG0V100203 | `Singularity.ZariskiRiemann.mem_of_le_of_mem_isOpen`, `Singularity.ZariskiRiemann.not_t2Space_of_lt` | proved |
 | Proposition 2.2.5 | SG0V100206 | none | missing |
 | Proposition 2.5.2 | SG0V100207 | none | missing |
-| Proposition 3.1.4 | SG0V100304 | none | missing |
+| Proposition 3.1.4 | SG0V100304 | `Singularity.Algebra.injective_frobenius_iff_isReduced` | partial |
 | Theorem 3.2.3 | SG0V100307 | `Singularity.IsPIndependentSet.exists_isPBasisSet_superset`, `Singularity.IsPBasisSet.cardinalMk_eq`, `Singularity.finrank_frobenius_range_eq` | partial |
 | Theorem 3.2.4 | SG0V100308 | `Singularity.pDegree_eq_of_finite`, `Singularity.pDegree_eq_trdeg_add`, `Singularity.pDegree_le_of_isAlgebraic`, `Singularity.pDegree_eq_ringKrullDim_add`, `Singularity.isPBasis_union_of_algebraicIndependent` | partial |
 | Proposition 3.2.5 | SG0V100309 | `Singularity.isPBasis_iff_isTranscendenceBasis_and_isSeparable` | proved |
@@ -99,10 +99,10 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Theorem 5.4.5 | SG0V10050R | `Singularity.AdditiveSeries.ConvergesOn.image_closedDisc` | proved |
 | Theorem 6.1.3 | SG0V100602 | none | missing |
 | Proposition 6.1.4 | SG0V100603 | `Singularity.IsBlowup.isLocallyProjective`, `Singularity.IsLocallyProjective.isProper`, `Singularity.IsBlowup.isIso_restrict_supportCompl`, `Singularity.IsBlowup.dense_preimage`, `Singularity.IsBlowup.isReduced`, `Singularity.IsBlowup.isIntegral`, `Singularity.isProjOver_blowupSchemeToSpec_of_fg` | partial |
-| Proposition 6.1.5 | SG0V100604 | none | missing |
+| Proposition 6.1.5 | SG0V100604 | `Singularity.map_idealChart_eq_span`, `Singularity.algebraMap_mem_nonZeroDivisors_idealChart`, `Singularity.idealChartPresentation_surjective`, `Singularity.idealChartPresentation_eq_zero_iff` | proved |
 | Proposition 6.1.6 | SG0V100605 | `Singularity.IsBlowup.comp`, `Singularity.IsBlowup.pow` | partial |
 | Proposition 6.1.7 | SG0V100606 | `Singularity.IsBlowup.exists_comap_compositeIdeal_eq`, `Singularity.IsBlowup.exists_isBlowup_comp`, `Singularity.map_compositeIdeal_ideal`, `Singularity.IsBlowup.map_compositeIdeal_ideal`, `Singularity.IsBlowup.bijective_app` | partial |
-| Corollary 6.1.8 | SG0V100607 | none | missing |
+| Corollary 6.1.8 | SG0V100607 | `Singularity.IsBlowupSequenceIn.exists_isBlowup` | proved |
 | Proposition 6.1.9 | SG0V100608 | `Singularity.ProjectiveBirationalIsBlowup` | stated |
 | Theorem 6.2.4 | SG0V10060C | `Singularity.exists_isNormalization_of_locallyOfFiniteType` | partial |
 | Proposition 6.2.5 | SG0V10060D | `Singularity.IsNormalizedBlowup.universalProperty`, `Singularity.IsNormalizedBlowup.exists_iso_comp`, `Singularity.isNormalizedBlowup_id`, `Singularity.IsNormalizedBlowup.mul_left` | partial |
@@ -114,7 +114,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 6.2.11 | SG0V10060K | `Singularity.exists_iso_blowupScheme_subalgebra`, `Singularity.IsBlowup`, `Singularity.isBlowup_spec_subalgebra`, `Singularity.isBlowup_spec_integralClosure`, `Singularity.isIntegrallyClosed_localization_iff`, `Singularity.IsNormalization.exists_isBlowup`, `Singularity.ProjectiveBirationalIsBlowup`, `Singularity.FiniteIsProjectiveHom`, `Singularity.IsProjectiveHom` | partial |
 | Proposition 6.3.4 | SG0V10060P | none | missing |
 | Theorem 6.3.5 | SG0V10060Q | none | missing |
-| Proposition 6.3.6 | SG0V10060R | none | missing |
+| Proposition 6.3.6 | SG0V10060R | `Singularity.OneBlowup.isMonomialIn_of_le_radical` | proved |
 | Proposition 6.3.7 | SG0V10060S | none | missing |
 | Proposition 6.4.4 | SG0V10060X | none | missing |
 | Theorem 6.4.5 | SG0V10060Y | `Singularity.starSubdivisionIsFan` | partial |
@@ -175,12 +175,12 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Lemma 9.3.6 | SG0V10090H | `Singularity.taylorCoeffIdeal_map_le_of_finiteType` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
 | Proposition 9.3.7 | SG0V10090R | `Singularity.KatoBoundarySections`, `Singularity.KatoLogRefinement`, `Singularity.KatoChartNear`, `Singularity.controlsAt_trans_of_finiteType` | partial |
 | Proposition 9.3.8 | SG0V10090J | `Singularity.exists_commonLogRefinement` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
-| Proposition 9.4.2 | SG0V10090M | `Singularity.KatoChartNear`, `Singularity.isOpen_logRegularLocus_comap`, `Singularity.validLocus_eq_setOf_liesOver`, `Singularity.isClosed_validLocus`, `Singularity.originPoint_notMem_logRegularLocus`, `Singularity.validLocus_top_threeLines_subset`, `Singularity.planePoint_zero_notMem_interior_validLocus` | partial |
+| Proposition 9.4.2 | SG0V10090M | `Singularity.isOpen_logRegularLocus_comap`, `Singularity.validLocus_eq_setOf_liesOver`, `Singularity.isClosed_validLocus`, `Singularity.validLocus_top_threeLines`, `Singularity.planePoint_zero_mem_validLocus`, `Singularity.planePoint_zero_notMem_interior_validLocus`, `Singularity.not_isOpen_validLocus_top_threeLines` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
 | Lemma 9.4.3 | SG0V10090N | `Singularity.isOpen_setOf_liesOver_idealNorm_lt_one` | proved |
 | Lemma 9.4.4 | SG0V10090P | `Singularity.setOf_liesOver_centre_mem_subset_interior_visibleSet` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
 | Proposition 9.4.5 | SG0V10090Q | `Singularity.GaussPointOnLink.visibleSet_eq_of_idealNorm_eq` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
 | Lemma 10.1.3 | SG0V101003 | `Singularity.Patching.PatchingSystem.mt_trans` | proved |
-| Lemma 10.1.5 | SG0V101005 | none | missing |
+| Lemma 10.1.5 | SG0V101005 | `Singularity.Patching.PatchingSystem.plSubmodule`, `Singularity.Patching.PatchingSystem.max_mem_plSubmodule`, `Singularity.Patching.PatchingSystem.min_mem_plSubmodule`, `Singularity.Patching.PatchingSystem.continuous_of_mem_plSubmodule`, `Singularity.Patching.PatchingSystem.const_mem_plSubmodule`, `Singularity.Patching.PatchingSystem.PLFun.eval_add`, `Singularity.Patching.PatchingSystem.PLFun.eval_smul`, `Singularity.Patching.PatchingSystem.PLFun.eval_negate`, `Singularity.Patching.PatchingSystem.PLFun.eval_sup`, `Singularity.Patching.PatchingSystem.PLFun.eval_inf`, `Singularity.Patching.PatchingSystem.PLFun.eval_const`, `Singularity.Patching.PatchingSystem.visPL_add`, `Singularity.Patching.PatchingSystem.visPL_smul`, `Singularity.Patching.PatchingSystem.visPL_negate`, `Singularity.Patching.PatchingSystem.visPL_sup`, `Singularity.Patching.PatchingSystem.visPL_inf`, `Singularity.Patching.PatchingSystem.val_subset_visPL_const` | proved |
 | Theorem 10.2.1 | SG0V10100A | `Singularity.Patching.AbstractPatchingTheorem`, `Singularity.Patching.abstractPatchingTheorem` | proved |
 | Corollary 10.2.2 | SG0V10100B | `Singularity.Patching.exists_visible_univ` | proved |
 | Proposition 10.2.4 | SG0V10100C | `Singularity.Patching.rankOne_patching` | proved |
@@ -198,7 +198,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Lemma 11.1.11 | SG0V10110A | `Singularity.exists_hasseSchmidt_of_pBasis` | partial |
 | Corollary 11.1.12 | SG0V10110B | `Singularity.LinkFrame.HasGlobalR.exists_controls_univ` | partial |
 | Lemma 11.2.1 | SG0V10110C | `Singularity.lex_induction` | proved |
-| Proposition 11.2.3 | SG0V10110E | `Singularity.LinkFrame.CubeFrame.n_eq`, `Singularity.LinkFrame.CubeFrame.j_eq`, `Singularity.LinkFrame.n_roundFrame`, `Singularity.LinkFrame.j_roundFrame`, `Singularity.LinkFrame.mu_lt_of_mem_roundClass`, `Singularity.LinkFrame.mu_lt_of_mem_closureClass`, `Singularity.LinkFrame.ClosureFrame`, `Singularity.LinkFrame.ClosureFrame.n_le`, `Singularity.LinkFrame.ClosureFrame.n_add_j_lt` | partial |
+| Proposition 11.2.3 | SG0V10110E | `Singularity.LinkFrame.CubeFrame.n_eq`, `Singularity.LinkFrame.CubeFrame.j_eq`, `Singularity.LinkFrame.n_roundFrame`, `Singularity.LinkFrame.j_roundFrame`, `Singularity.LinkFrame.mu_lt_of_mem_roundClass`, `Singularity.LinkFrame.mu_lt_of_mem_closureClass`, `Singularity.LinkFrame.ClosureFrame`, `Singularity.LinkFrame.ClosureFrame.n_le`, `Singularity.LinkFrame.ClosureFrame.n_add_j_lt`, `Singularity.LinkFrame.ClosureFrame.j_le` | partial |
 | Theorem 11.2.4 | SG0V10110F | `Singularity.GlobalROfPropertyRAtFFiniteInDim`, `Singularity.hasGlobalR_of_hasPropertyRAt` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
 | Proposition 11.3.2 | SG0V10110J | `Singularity.GaussPointOnLink`, `Singularity.LinkFrame.CubeFrame.gaussPoint_mem_cubeLink`, `Singularity.LinkFrame.CubeFrame.idealNorm_le_gaussBeth`, `Singularity.LinkFrame.CubeFrame.controlsAt_iff_gaussBeth`, `Singularity.LinkFrame.CubeFrame.Restricts.isStable`, `Singularity.GaussPointOnLink.ofFiniteType`, `Singularity.KatoBoundarySections`, `Singularity.LinkFrame.framePatchingSystemOf`, `Singularity.LinkFrame.framePatchingSystem`, `Singularity.LinkFrame.frameGaussPoints`, `Singularity.LinkFrame.CubeFrame.gaussPointOnLink`, `Singularity.TaylorValueTransfer`, `Singularity.LinkFrame.CubeControlBaseChange`, `Singularity.LinkFrame.frameVis_res` | partial |
 | Proposition 11.3.3 | SG0V10110K | `Singularity.LinkFrame.FrameSystem.rationalRank_le_max` | proved |
@@ -214,7 +214,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 12.2.6 | SG0V101209 | `Singularity.OneBlowup.strongResolution_of_resolution_X1` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
 | Theorem 12.3.1 | SG0V10120A | `Singularity.HasGlobalRTrivialFrames.oneBlowupMonomial` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
 | Lemma 12.3.2 | SG0V10120B | `Singularity.OneBlowup.principal_of_controls_everywhere`, `Singularity.OneBlowup.exists_boundarySection_of_controls_everywhere` | partial |
-| Lemma 12.3.3 | SG0V100802 | none | missing |
+| Lemma 12.3.3 | SG0V100802 | `Singularity.OneBlowup.isMonomialIn_of_le_radical`, `Singularity.OneBlowup.exists_span_eq_prod_pow` | partial |
 | Lemma 13.1.8 | SG0V101307 | `Singularity.Monomialization.IsRegularLocalChart.isRegularLocalRing`, `Singularity.Monomialization.IsRegularLocalChart.ringKrullDim_ring`, `Singularity.Monomialization.IsRegularLocalChart.isRegularSystemOfParameters`, `Singularity.Algebra.uniqueFactorizationMonoid_of_isRegularLocalRing`, `Singularity.Monomialization.isUnitIn_localRing_iff`, `Singularity.Monomialization.not_isUnitIn_localRing_iff`, `Singularity.Monomialization.IsRegularLocalChart.prime_z`, `Singularity.Monomialization.IsMonomialChart.not_associated_z`, `Singularity.Monomialization.isMonomial_of_mul_isMonomial`, `Singularity.Monomialization.IsMonomialChart.mul_prod_zpow_mem_ring_iff`, `Singularity.Monomialization.IsMonomialChart.mul_prod_zpow_div_prod_mem_ring_iff`, `Singularity.Monomialization.IsMonomialChart.absVal_mul_prod_zpow_eq_one_iff`, `Singularity.Monomialization.IsMonomialChart.isAdapted_mul_prod_zpow_iff` | proved |
 | Proposition 13.1.9 | SG0V101308 | `Singularity.Monomialization.hasLM_of_isTranscendenceBasis` | proved |
 | Proposition 13.1.10 | SG0V101309 | `Singularity.Monomialization.HasIsometricEmbeddings`, `Singularity.Monomialization.IsBigFieldConstants.hasIsometricEmbeddings`, `Singularity.Monomialization.hasLM_iff_of_isIsometricEquiv`, `Singularity.Monomialization.isAffineModelIn_transferSubalgebra`, `Singularity.Monomialization.isMonomialChart_transferChart`, `Singularity.Monomialization.isAdapted_transferChart`, `Singularity.Monomialization.hasMonomialDenominators_transferChart` | partial |
@@ -333,7 +333,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Lemma 20.2.8 | SG0V10200G | `Singularity.Charts.IsTorusFlow.hasGroupLaw` | proved |
 | Lemma 20.2.9 | SG0V10200H | `Singularity.Charts.isGaussTuple_of_isGenericFlow` | proved |
 | Lemma 20.3.3 | SG0V10200M | `Singularity.Charts.IsStableAt.toricRefinement` | proved |
-| Lemma 20.3.7 | SG0V10200P | none | missing |
+| Lemma 20.3.7 | SG0V10200P | `Singularity.Charts.fixesGround_iff_isNearIdentityOn`, `Singularity.Charts.groundFixingFlows_eq_nearIdentityFlows`, `Singularity.map_eq_C_of_perfectRing`, `Singularity.HasseSchmidtMap.map_perfect` | partial |
 | Theorem 20.4.1 | SG0V10200Q | `Singularity.Charts.hasLMWith_gaussExtension` | proved |
 | Proposition 20.4.2 | SG0V101308 | `Singularity.Monomialization.hasLM_of_isTranscendenceBasis` | proved |
 | Proposition 20.4.3 | SG0V10200R | `Singularity.Charts.HasLMAtAllEmbeddings.image` | proved |
@@ -390,18 +390,18 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 
 | Chapter | Results | proved | proved from named hypotheses | partial | stated | missing |
 |---|---|---|---|---|---|---|
-| 1 | 18 | 4 | 3 | 0 | 3 | 8 |
-| 2 | 4 | 0 | 0 | 0 | 0 | 4 |
-| 3 | 22 | 6 | 0 | 9 | 1 | 6 |
+| 1 | 18 | 5 | 3 | 0 | 3 | 7 |
+| 2 | 4 | 1 | 0 | 0 | 0 | 3 |
+| 3 | 22 | 6 | 0 | 10 | 1 | 5 |
 | 4 | 22 | 9 | 6 | 4 | 2 | 1 |
 | 5 | 15 | 8 | 2 | 3 | 1 | 1 |
-| 6 | 27 | 3 | 0 | 11 | 1 | 12 |
+| 6 | 27 | 6 | 0 | 11 | 1 | 9 |
 | 7 | 24 | 17 | 0 | 3 | 3 | 1 |
 | 8 | 13 | 3 | 2 | 8 | 0 | 0 |
-| 9 | 18 | 3 | 10 | 4 | 1 | 0 |
-| 10 | 14 | 10 | 0 | 3 | 0 | 1 |
+| 9 | 18 | 3 | 11 | 3 | 1 | 0 |
+| 10 | 14 | 11 | 0 | 3 | 0 | 0 |
 | 11 | 11 | 5 | 1 | 5 | 0 | 0 |
-| 12 | 11 | 3 | 3 | 3 | 1 | 1 |
+| 12 | 11 | 3 | 3 | 4 | 1 | 0 |
 | 13 | 23 | 15 | 3 | 2 | 1 | 2 |
 | 14 | 12 | 4 | 2 | 6 | 0 | 0 |
 | 15 | 16 | 16 | 0 | 0 | 0 | 0 |
@@ -409,13 +409,13 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 17 | 23 | 16 | 1 | 5 | 1 | 0 |
 | 18 | 13 | 9 | 0 | 4 | 0 | 0 |
 | 19 | 10 | 6 | 0 | 3 | 0 | 1 |
-| 20 | 16 | 10 | 4 | 0 | 0 | 2 |
+| 20 | 16 | 10 | 4 | 1 | 0 | 1 |
 | 21 | 5 | 3 | 2 | 0 | 0 | 0 |
 | 22 | 11 | 1 | 8 | 2 | 0 | 0 |
 | 23 | 15 | 6 | 4 | 5 | 0 | 0 |
 | 24 | 11 | 3 | 0 | 0 | 4 | 4 |
 | 25 | 3 | 0 | 1 | 1 | 0 | 1 |
-| all | 369 | 172 | 52 | 81 | 19 | 45 |
+| all | 369 | 178 | 53 | 83 | 19 | 36 |
 
 []{#v10-app-d-named-hypotheses}**Table D.1.3 (named hypotheses).**
 
@@ -442,6 +442,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 9.3.5 | Lemma 9.1.8, A.3.2, Proposition 9.1.2 |
 | Lemma 9.3.6 | Lemma 9.1.8 |
 | Proposition 9.3.8 | Lemma 9.1.8, A.3.2, Proposition 9.1.2 |
+| Proposition 9.4.2 | A.3.2 |
 | Lemma 9.4.4 | Lemma 9.1.8 |
 | Proposition 9.4.5 | Lemma 9.1.8 |
 | Theorem 11.2.4 | Statement P (open) |
