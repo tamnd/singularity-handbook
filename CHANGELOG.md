@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.59] - 2026-12-09
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.56. Proposition 2.2.5 is proved in parts, Lemma 12.3.3 (Lemma 8.1.2, part 2) is proved, and Definition 2.2.4 has its Lean name. Proposition 1.3.3 gets a Lean line for parts (1) to (3) and is now partial, not missing. Theorem 13.1.11 cites the Lean form with $\operatorname{rr}(V)$ parameters, Theorem 19.2.6 adds Steps 1 and 2 to its Lean line, and Worked example 20.4.6 gets a Lean line for level 1.
+
 ## [0.15.58] - 2026-12-09
 
 ### Added
