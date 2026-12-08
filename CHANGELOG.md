@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.10] - 2026-12-08
+
+### Changed
+
+- Volume 10, Chapters 11 to 13: the Lean status follows singularity-lean v0.11.8. Propositions 11.1.5, 13.1.9 and 13.2.2 and Lemmas 13.2.1 and 13.2.5 are proved in Lean and no longer highlighted. Theorems 12.1.3, 13.3.7 and 13.4.5 are stated in Lean. Lemma 12.3.2 is now partial, because its Lean proof assumes the cited input A.1.16. Lean lines name what Lean proves of the other results of the three chapters.
+
 ## [0.15.9] - 2026-12-08
 
 ### Changed
