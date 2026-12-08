@@ -103,6 +103,8 @@ A minimal power approximation $(a, j)$ with $j \ge 1$ says more than that lower 
 
 Node: SG0V10150G · Lean: none
 
+Lean: part (2), `Singularity.Monomialization.IsMinimalPowerApproximation.le_absVal_sub_pow`, with `Singularity.Monomialization.IsMinimalPowerApproximation.ne_pow`: $a$ is not a $p$-th power in $E$. Parts (1) and (3) are not in Lean.
+
 *Proof.* (3) The equality $\mathrm{dist}(U, E^h) = \rho$ is Proposition 13.3.2 (H1). The element $a \in E \subseteq E^h$ is a level $j$ approximant over $E^h$. Suppose $c \in E^h$ is a level $i$ approximant over $E^h$ with $i < j$, so that $|U^{p^i} - c| < \rho^{p^i}$. By (H1), $E^h$ lies in the closure of $E$, so there is $c' \in E$ with $|c - c'| < \rho^{p^i}$, and then $|U^{p^i} - c'| < \rho^{p^i}$. This contradicts the minimality of $(a, j)$ over $E$.
 
 (1) Suppose $|U - \tau| < \rho$, and let $g$ be the minimal polynomial of $\tau$ over $E^h$, of degree $n < q$. Let $\sigma$ be an $E^h$-automorphism of the algebraic closure of $E^h$ in $\Omega$; it is an isometry by (H3). Since $|U^q - \tau^q| = |U - \tau|^q < \rho^q$ and $|U^q - a| < \rho^q$, we have $|\tau^q - a| < \rho^q$. As $a \in E^h$, $\sigma a = a$, and so $|\sigma\tau^q - a| = |\sigma(\tau^q - a)| < \rho^q$. Hence $|U - \sigma\tau|^q = |U^q - \sigma\tau^q| < \rho^q$, that is, $|U - \sigma\tau| < \rho$. Every root of $g$ is of the form $\sigma\tau$, so $g$ is an open disc witness for $U$ over $E^h$, of degree $n = p^in'$ with $p \nmid n'$ and $p^i \le n < q$, so $i < j$. Theorem 15.3.5 over $E^h$ gives a level $i$ approximant in $E^h$, which contradicts (3).

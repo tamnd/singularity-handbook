@@ -141,13 +141,13 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Lemma 7.4.2 | SG0V10070N | none | missing |
 | Corollary 7.4.3 | SG0V10070P | `Singularity.LinkPoint.isInducing_idealNorm_support_le` | proved |
 | Corollary 7.4.5 | SG0V10070R | `Singularity.LinkPoint.exists_finite_cover` | proved |
-| Theorem 7.5.3 | SG0V10070V | none | missing |
-| Proposition 7.5.4 | SG0V10070W | none | missing |
-| Theorem 7.5.5 | SG0V10070X | none | missing |
+| Theorem 7.5.3 | SG0V10070V | `Singularity.SncLinkTheorem` | stated |
+| Proposition 7.5.4 | SG0V10070W | `Singularity.ToricLink` | stated |
+| Theorem 7.5.5 | SG0V10070X | `Singularity.SncLinkDeformationRetract` | stated |
 | Theorem 7.6.3 | SG0V100710 | none | missing |
-| Proposition 7.6.4 | SG0V100711 | none | missing |
-| Proposition 7.6.5 | SG0V100712 | none | missing |
-| Proposition 7.6.6 | SG0V100713 | none | missing |
+| Proposition 7.6.4 | SG0V100711 | `Singularity.LinkPoint.range_reduction` | proved from named hypotheses |
+| Proposition 7.6.5 | SG0V100712 | `Singularity.StratumBlowupSubdivides` | stated |
+| Proposition 7.6.6 | SG0V100713 | `Singularity.IsPair.exists_iso_of_idealNorm_eq` | proved from named hypotheses |
 | Lemma 8.1.2 | SG0V100801 | none | missing |
 | Proposition 8.1.4 | SG0V100805 | none | missing |
 | Corollary 8.1.6 | SG0V100806 | none | missing |
@@ -275,9 +275,9 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 16.4.3 | SG0V10160B | `Singularity.Monomialization.isThickValuation_iff_residueTrdeg_add_one_eq` | proved |
 | Proposition 16.4.5 | SG0V10160D | `Singularity.Monomialization.isThicknessConstant_gaussPBasis` | proved |
 | Theorem 16.4.6 | SG0V10160E | `Singularity.Monomialization.PPowerCriterion`, `Singularity.Monomialization.pPowerCriterion` | proved |
-| Lemma 16.5.1 | SG0V10160J | none | missing |
-| Lemma 16.5.2 | SG0V10160K | none | missing |
-| Proposition 16.6.3 | SG0V10160R | none | missing |
+| Lemma 16.5.1 | SG0V10160J | `Singularity.Monomialization.absVal_sub_eq_distance_of_not_mem_valueSet` | proved |
+| Lemma 16.5.2 | SG0V10160K | `Singularity.Monomialization.exists_unitMonomial` | proved |
+| Proposition 16.6.3 | SG0V10160R | `Singularity.Monomialization.pot_chain_of_pot_eq_mul` | proved from named hypotheses |
 | Lemma 17.1.2 | SG0V101702 | `Singularity.Monomialization.hasBoundedDerivations_iff` | proved |
 | Lemma 17.1.4 | SG0V101704 | `Singularity.Monomialization.distance_mul_absVal_derivation_le` | proved |
 | Lemma 17.1.5 | SG0V101705 | `Singularity.Monomialization.exists_coeff_bound` | proved |
@@ -343,7 +343,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 21.1.3 | SG0V102103 | `Singularity.StableChartFFiniteInDim.perfect` | proved |
 | Corollary 21.1.5 | SG0V102104 | `Singularity.Charts.radius_pos_of_stableChartOver` | proved from named hypotheses |
 | Lemma 21.1.7 | SG0V102105 | `Singularity.Charts.IsGenericFlow.exists_extend` | proved from named hypotheses |
-| Lemma 21.1.8 | SG0V102106 | none | missing |
+| Lemma 21.1.8 | SG0V102106 | `Singularity.Charts.IsNormNonincreasingAt.adjoinTuple` | proved |
 | Proposition 21.2.1 | SG0V102107 | none | missing |
 | Theorem 22.1.1 | SG0V10010M | `Singularity.resolution_of_statements` | proved from named hypotheses |
 | Theorem 22.1.3 | SG0V102201 | none | missing |
@@ -396,7 +396,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 4 | 22 | 3 | 2 | 0 | 17 |
 | 5 | 15 | 5 | 0 | 1 | 9 |
 | 6 | 27 | 2 | 1 | 0 | 24 |
-| 7 | 24 | 10 | 0 | 0 | 14 |
+| 7 | 24 | 10 | 2 | 4 | 8 |
 | 8 | 13 | 2 | 1 | 0 | 10 |
 | 9 | 18 | 1 | 0 | 1 | 16 |
 | 10 | 14 | 10 | 0 | 0 | 4 |
@@ -405,14 +405,14 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 13 | 23 | 7 | 0 | 3 | 13 |
 | 14 | 12 | 2 | 0 | 0 | 10 |
 | 15 | 16 | 11 | 0 | 1 | 4 |
-| 16 | 12 | 7 | 0 | 0 | 5 |
+| 16 | 12 | 9 | 1 | 0 | 2 |
 | 17 | 23 | 10 | 2 | 0 | 11 |
 | 18 | 13 | 7 | 0 | 0 | 6 |
 | 19 | 10 | 2 | 0 | 0 | 8 |
 | 20 | 16 | 8 | 2 | 0 | 6 |
-| 21 | 5 | 1 | 2 | 0 | 2 |
+| 21 | 5 | 2 | 2 | 0 | 1 |
 | 22 | 11 | 1 | 5 | 0 | 5 |
 | 23 | 15 | 6 | 3 | 0 | 6 |
 | 24 | 11 | 3 | 0 | 4 | 4 |
 | 25 | 3 | 0 | 1 | 0 | 2 |
-| all | 369 | 111 | 26 | 15 | 217 |
+| all | 369 | 114 | 29 | 19 | 207 |

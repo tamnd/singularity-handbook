@@ -20,7 +20,9 @@ Throughout, $(l, U)$ is a state with distance $\delta > 0$, $(a, j)$ is a Krasne
 
 $$T = \frac{U - c}{b}, \qquad \tilde a = \frac{a - c^q}{b^q}, \qquad \sigma = \lvert T^q - \tilde a\rvert.$$
 
-Node: SG0V10160P · Lean: none
+Node: SG0V10160P · Lean: `Singularity.Monomialization.normalizedVar`
+
+Lean: with `Singularity.Monomialization.normalizedApprox` and `Singularity.Monomialization.normalizedGap`. The properties after the definition are proved: $b$ exists in case W-in, `Singularity.Monomialization.IsCaseWIn.exists_absVal_eq`; (1) `Singularity.Monomialization.absVal_normalizedVar` and `Singularity.Monomialization.adjoinOne_normalizedVar`; (2) `Singularity.Monomialization.normalizedGap_eq` and `Singularity.Monomialization.normalizedGap_lt_one`; (3) `Singularity.Monomialization.distance_normalizedVar` and `Singularity.Monomialization.IsMinimalPowerApproximation.normalized`; (4) `Singularity.Monomialization.IsMinimalPowerApproximation.le_absVal_normalizedApprox_sub_pow`; (5) `Singularity.Monomialization.isState_normalizedVar` and `Singularity.Monomialization.not_isState_normalizedVar`.
 
 The element $b$ exists for every $c \in F$. Indeed $U - c \ne 0$, since $U$ is transcendental over $l$, and $|U - c| \in |F^\times|$ because the pair is in case W-in. This is the only place where the hypothesis of case W-in enters the definition, and it is what fails in case W-out: by Lemma 16.5.1, the element $c_0$ of case W-out has $|U - c_0| \notin |F^\times|$, so no $b$ exists for it.
 
@@ -54,6 +56,8 @@ To choose the coordinate to exchange we use a chart of $F$ and its logarithmic d
 
 Node: SG0V10160Q · Lean: none
 
+Lean: part (a), `Singularity.Monomialization.IsExchangeDirection`, for a regular local chart; over a perfect field $k$ an exchange direction exists, `Singularity.Monomialization.exists_isExchangeDirection_normalizedApprox`. Parts (b) to (d) are not in Lean.
+
 The definition needs some checks. An exchange direction exists, because $\tilde a \notin F^p$ by property (4), so some $d_j(\tilde a)$ is nonzero. For (b), the field $F(T) = F(U) = l(a)(U)$ is generated over $k$ by the $d + 1$ elements $z_1, \dots, z_d, T$ and has transcendence degree $d + 1$; so these elements are algebraically independent. Hence $l'_i$ has transcendence degree $d$, $z_i$ is transcendental over $l'_i$, and $l'_i(z_i) = F(U)$. For (c), $c$, $b$ and the coefficients of $\psi$ lie in $k(z)$, so $\psi(c + bT)$ is a polynomial in $T$ with coefficients in $k(z)$, and a common denominator $D$ gives $N$. The factor $D(z)$ is an element of the base $F$; only $\Phi_i(z_i)$ involves $U$. For (d), write $\tilde a(z_1, \dots, Y, \dots, z_d) = A(Y)/B(Y)$ with $A, B$ polynomials over $k(z_j : j \ne i)$. Since $d_i(\tilde a) \ne 0$, the function $A/B$ is not constant. The numerator $A - T^qB$ of $A/B - T^q$ is then a nonconstant polynomial over $l'_i$: its coefficients are $A_n - T^qB_n$, and since $T^q$ is transcendental over $k(z)$ they are all constant in $Y$ only if $A$ and $B$ both are, which would make $A/B$ constant. So zeros exist in the algebraically closed field $\Omega$, and an exchange point is algebraic over $l'_i$.
 
 The exchange point is where $z_i$ would sit if the relation $T^q = \tilde a$ held exactly. Its distance from $z_i$ is controlled by Newton's method on the $z_i$-line: the value of $\tilde a - T^q$ at $Y = z_i$ has absolute value $\sigma$, and its derivative there is $\partial\tilde a/\partial z_i$, which is nonzero in an exchange direction and, when the base is thick, bounded below (Remark 16.6.6). When the chart needs an étale generator $\theta$, so that $F = k(z)(\theta)$, the field $l'_i(z_i) = k(z)(T)$ is smaller than $F(U)$, and the exchanged field has to be a subfield of $F(U)^h$ that contains a lift of $\theta$; this is part of the sixth claim after Statement 16.6.4.
@@ -74,7 +78,9 @@ $$p\,\mathrm{pot}(l', U', \psi') \le q\,\mathrm{pot}(l', U', \psi') \le qm = \ma
 
 If also $|U'| < 1$ and the first measure entry $n = 2\,\mathrm{pot}(l, U, \psi) + [\,|U| = 1\,]$ is positive, then the first measure entry $2\,\mathrm{pot}(l', U', \psi')$ of $(l', U', \psi')$ is less than $n$.
 
-Node: SG0V10160R · Lean: none
+Node: SG0V10160R · Lean: `Singularity.Monomialization.pot_chain_of_pot_eq_mul`
+
+Lean: with the count $\mathrm{pot}(l(a), U, \psi) = qm$ of Corollary 16.3.3(b) as a hypothesis. The last claim is `Singularity.Monomialization.fst_measure_lt_of_pot_eq_mul`.
 
 *Proof.* As noted at the start of the section, $(F, U)$ is a state, $\mathrm{dist}(U, F) = \delta$, and $(a, j)$ is a minimal power approximation of $U$ over $F$ with $j \ge 1$. Since $\delta$ is attained in $F$, Corollary 16.3.3(b) gives $\mathrm{pot}(F, U, \psi) = qm$ for every $r$ in its range; in particular $m$ does not depend on $r$ there. Proposition 15.1.5(d) gives $\mathrm{pot}(F, U, \psi) \le \mathrm{pot}(l, U, \psi)$. The other inequalities follow from $p \le q$ and $\mathrm{pot}(l', U', \psi') \le m$. For the last statement put $\pi = \mathrm{pot}(l, U, \psi)$ and $d' = \mathrm{pot}(l', U', \psi')$, so that $p\,d' \le \pi$. If $\pi \ge 1$, then $2d' \le p\,d' \le \pi < 2\pi \le n$. If $\pi = 0$, then $d' = 0$ and $2d' = 0 < n$. $\square$
 
