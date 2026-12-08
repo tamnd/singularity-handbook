@@ -66,7 +66,7 @@ Part IV does not prove Statement M. It reduces it, over perfect fields, to three
 
 Node: SG0V102201 · Lean: none
 
-Lean: the form with the named inputs `Singularity.Monomialization.MonomializationInputs`, results of Chapters 13, 14 and 15, and `Singularity.OneBlowup.OneBlowupInputs`, the inputs of the proof of Theorem 12.3.1, as hypotheses is `Singularity.resolution_of_perfect_of_statements`.
+Lean: the form with the named inputs `Singularity.Monomialization.MonomializationInputs`, results of Chapters 13 and 14, and `Singularity.OneBlowup.OneBlowupInputs`, the inputs of the proof of Theorem 12.3.1, as hypotheses is `Singularity.resolution_of_perfect_of_statements`.
 
 *Proof.* Step 1 ($k$ is F-finite). A perfect field is F-finite with empty $p$-basis (Proposition 3.2.5).
 
@@ -84,7 +84,7 @@ Over a field that is not perfect, Part IV reaches Statement M only through a per
 
 Node: SG0V102202 · Lean: none
 
-Lean: the form with the named inputs `Singularity.Monomialization.MonomializationInputs`, results of Chapters 13, 14 and 15, and `Singularity.OneBlowup.OneBlowupInputs`, the inputs of the proof of Theorem 12.3.1, as hypotheses is `Singularity.resolution_of_finiteType_over_perfect`.
+Lean: the form with the named inputs `Singularity.Monomialization.MonomializationInputs`, results of Chapters 13 and 14, and `Singularity.OneBlowup.OneBlowupInputs`, the inputs of the proof of Theorem 12.3.1, as hypotheses is `Singularity.resolution_of_finiteType_over_perfect`.
 
 *Proof.* Step 1 ($k$ is F-finite). By Proposition 3.2.5, $k$ has a $p$-basis of $r$ elements.
 

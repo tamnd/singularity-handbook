@@ -167,12 +167,12 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Lemma 9.1.6 | SG0V100906 | none | missing |
 | Lemma 9.1.8 | SG0V100907 | `Singularity.KatoBoundarySections` | stated |
 | Proposition 9.2.2 | SG0V100909 | none | missing |
-| Proposition 9.2.4 | SG0V10090B | none | missing |
-| Proposition 9.2.5 | SG0V10090C | none | missing |
-| Lemma 9.3.1 | SG0V10090D | none | missing |
+| Proposition 9.2.4 | SG0V10090B | `Singularity.GaussPointOnLink.controlsAt_iff_exists` | proved from named hypotheses |
+| Proposition 9.2.5 | SG0V10090C | `Singularity.GaussPointOnLink.controlsAt_mul_iff` | proved from named hypotheses |
+| Lemma 9.3.1 | SG0V10090D | `Singularity.controlsAt_of_pullbackIdealAt_eq_span` | proved from named hypotheses |
 | Proposition 9.3.3 | SG0V10090F | none | missing |
 | Proposition 9.3.5 | SG0V10090G | none | missing |
-| Lemma 9.3.6 | SG0V10090H | none | missing |
+| Lemma 9.3.6 | SG0V10090H | `Singularity.taylorCoeffIdeal_map_le_of_logPBasisAt` | proved from named hypotheses |
 | Proposition 9.3.7 | SG0V10090R | none | missing |
 | Proposition 9.3.8 | SG0V10090J | none | missing |
 | Proposition 9.4.2 | SG0V10090M | none | missing |
@@ -219,10 +219,10 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 13.1.9 | SG0V101308 | `Singularity.Monomialization.hasLM_of_isTranscendenceBasis` | proved |
 | Proposition 13.1.10 | SG0V101309 | none | missing |
 | Theorem 13.1.11 | SG0V10130A | none | missing |
-| Corollary 13.1.12 | SG0V10130B | none | missing |
+| Corollary 13.1.12 | SG0V10130B | `Singularity.Monomialization.hasLocalUniformization_of_lmInDim` | proved from named hypotheses |
 | Lemma 13.2.1 | SG0V10130C | `Singularity.Monomialization.hasMonomialDenominators_trans` | proved |
 | Proposition 13.2.2 | SG0V10130D | `Singularity.Monomialization.exists_toricRefinement` | proved |
-| Proposition 13.2.3 | SG0V10130E | none | missing |
+| Proposition 13.2.3 | SG0V10130E | `Singularity.Monomialization.exists_adjChart` | proved |
 | Proposition 13.2.4 | SG0V10130F | `Singularity.Monomialization.hasLM_adjoinOne_of_isGaussTuple` | proved |
 | Lemma 13.2.5 | SG0V10130G | `Singularity.Monomialization.hasLM_of_oneModel` | proved |
 | Proposition 13.3.2 | SG0V10130J | none | missing |
@@ -253,12 +253,12 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Lemma 15.1.3 | SG0V101503 | `Singularity.Monomialization.IsState.disc_henselizationIn` | proved |
 | Lemma 15.1.4 | SG0V101504 | `Singularity.Monomialization.measure_wellFounded` | proved |
 | Proposition 15.1.5 | SG0V101505 | `Singularity.Monomialization.IsState.adjoin_algebraic` | proved |
-| Theorem 15.2.3 | SG0V101508 | `Singularity.Monomialization.ResolvingChartOfPotentialZero` | stated |
+| Theorem 15.2.3 | SG0V101508 | `Singularity.Monomialization.exists_resolvingChart_of_potential_eq_zero` | proved |
 | Lemma 15.2.4 | SG0V101509 | `Singularity.Monomialization.resolvingChart_recentre` | proved |
 | Proposition 15.3.4 | SG0V10150D | `Singularity.Monomialization.frobeniusBarycentre_estimate` | proved |
 | Theorem 15.3.5 | SG0V10150E | `Singularity.Monomialization.exists_frobeniusBarycentre` | proved |
 | Corollary 15.3.6 | SG0V10150F | `Singularity.Monomialization.not_isOpenDiscWitness` | proved |
-| Proposition 15.3.7 | SG0V10150G | none | missing |
+| Proposition 15.3.7 | SG0V10150G | `Singularity.Monomialization.IsMinimalPowerApproximation.distance_le_absVal_sub` | proved |
 | Lemma 15.4.4 | SG0V10150M | `Singularity.Monomialization.rootDegreeSum_lt` | proved |
 | Theorem 15.4.5 | SG0V10150N | `Singularity.Monomialization.exists_krasnerPair` | proved |
 | Proposition 15.4.6 | SG0V10150P | none | missing |
@@ -291,9 +291,9 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 17.2.13 | SG0V10170W | none | missing |
 | Corollary 17.2.14 | SG0V10170X | none | missing |
 | Lemma 17.3.1 | SG0V10170H | `Singularity.Monomialization.IsKrasnerPair.measure_comp_X_add_C_lt` | proved |
-| Theorem 17.3.2 | SG0V10170J | `Singularity.Monomialization.resolvingChartsExist_of_statements` | proved from named hypotheses |
-| Proposition 17.3.4 | SG0V10170Y | none | missing |
-| Corollary 17.3.5 | SG0V10170Z | none | missing |
+| Theorem 17.3.2 | SG0V10170J | `Singularity.Monomialization.resolvingChartsExist_of_statements` | proved |
+| Proposition 17.3.4 | SG0V10170Y | `Singularity.Monomialization.exists_isResolvingChart_of_hasLM` | proved |
+| Corollary 17.3.5 | SG0V10170Z | `Singularity.Monomialization.statementOIn_of_lmInDim_succ` | proved |
 | Theorem 17.4.1 | SG0V10170K | `Singularity.Monomialization.oneVariableProperty_of_statementO_X` | proved from named hypotheses |
 | Corollary 17.4.2 | SG0V10170M | none | missing |
 | Theorem 17.5.1 | SG0V10170N | none | missing |
@@ -344,7 +344,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Corollary 21.1.5 | SG0V102104 | `Singularity.Charts.radius_pos_of_stableChartOver` | proved from named hypotheses |
 | Lemma 21.1.7 | SG0V102105 | `Singularity.Charts.IsGenericFlow.exists_extend` | proved from named hypotheses |
 | Lemma 21.1.8 | SG0V102106 | `Singularity.Charts.IsNormNonincreasingAt.adjoinTuple` | proved |
-| Proposition 21.2.1 | SG0V102107 | none | missing |
+| Proposition 21.2.1 | SG0V102107 | `Singularity.Charts.solution_of_torusFlows` | proved |
 | Theorem 22.1.1 | SG0V10010M | `Singularity.resolution_of_statements` | proved from named hypotheses |
 | Theorem 22.1.3 | SG0V102201 | none | missing |
 | Theorem 22.1.4 | SG0V102202 | none | missing |
@@ -398,21 +398,21 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 6 | 27 | 2 | 1 | 0 | 24 |
 | 7 | 24 | 10 | 2 | 4 | 8 |
 | 8 | 13 | 2 | 1 | 0 | 10 |
-| 9 | 18 | 1 | 0 | 1 | 16 |
+| 9 | 18 | 1 | 4 | 1 | 12 |
 | 10 | 14 | 10 | 0 | 0 | 4 |
 | 11 | 11 | 3 | 1 | 0 | 7 |
 | 12 | 11 | 2 | 4 | 1 | 4 |
-| 13 | 23 | 7 | 0 | 3 | 13 |
+| 13 | 23 | 8 | 1 | 3 | 11 |
 | 14 | 12 | 2 | 0 | 0 | 10 |
-| 15 | 16 | 11 | 0 | 1 | 4 |
+| 15 | 16 | 13 | 0 | 0 | 3 |
 | 16 | 12 | 9 | 1 | 0 | 2 |
-| 17 | 23 | 10 | 2 | 0 | 11 |
+| 17 | 23 | 13 | 1 | 0 | 9 |
 | 18 | 13 | 7 | 0 | 0 | 6 |
 | 19 | 10 | 2 | 0 | 0 | 8 |
 | 20 | 16 | 8 | 2 | 0 | 6 |
-| 21 | 5 | 2 | 2 | 0 | 1 |
+| 21 | 5 | 3 | 2 | 0 | 0 |
 | 22 | 11 | 1 | 5 | 0 | 5 |
 | 23 | 15 | 6 | 3 | 0 | 6 |
 | 24 | 11 | 3 | 0 | 4 | 4 |
 | 25 | 3 | 0 | 1 | 0 | 2 |
-| all | 369 | 114 | 29 | 19 | 207 |
+| all | 369 | 121 | 33 | 18 | 197 |

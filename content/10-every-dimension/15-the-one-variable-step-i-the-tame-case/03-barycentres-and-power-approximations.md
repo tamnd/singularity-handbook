@@ -101,9 +101,9 @@ A minimal power approximation $(a, j)$ with $j \ge 1$ says more than that lower 
 
 (3) $\mathrm{dist}(U, E^h) = \rho$, and $(a, j)$ is a minimal power approximation of $U$ over $E^h$.
 
-Node: SG0V10150G · Lean: none
+Node: SG0V10150G · Lean: `Singularity.Monomialization.IsMinimalPowerApproximation.distance_le_absVal_sub`
 
-Lean: part (2), `Singularity.Monomialization.IsMinimalPowerApproximation.le_absVal_sub_pow`, with `Singularity.Monomialization.IsMinimalPowerApproximation.ne_pow`: $a$ is not a $p$-th power in $E$. Parts (1) and (3) are not in Lean.
+Lean: part (1) is `Singularity.Monomialization.IsMinimalPowerApproximation.distance_le_absVal_sub`, part (2) is `Singularity.Monomialization.IsMinimalPowerApproximation.le_absVal_sub_pow`, with `Singularity.Monomialization.IsMinimalPowerApproximation.ne_pow`: $a$ is not a $p$-th power in $E$, and part (3) is `Singularity.Monomialization.IsMinimalPowerApproximation.toHenselizationIn`.
 
 *Proof.* (3) The equality $\mathrm{dist}(U, E^h) = \rho$ is Proposition 13.3.2 (H1). The element $a \in E \subseteq E^h$ is a level $j$ approximant over $E^h$. Suppose $c \in E^h$ is a level $i$ approximant over $E^h$ with $i < j$, so that $|U^{p^i} - c| < \rho^{p^i}$. By (H1), $E^h$ lies in the closure of $E$, so there is $c' \in E$ with $|c - c'| < \rho^{p^i}$, and then $|U^{p^i} - c'| < \rho^{p^i}$. This contradicts the minimality of $(a, j)$ over $E$.
 

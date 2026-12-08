@@ -155,6 +155,8 @@ The notions of Definitions 13.1.3 to 13.1.7 make sense for every valued function
 
 Node: SG0V101309 · Lean: none
 
+Lean: part (a) is stated as the named input `Singularity.Monomialization.HasIsometricEmbeddings`, which is not proved. Part (b) is not stated.
+
 *Proof.* (a) This is Theorem 5.2.5(a), applied to the field $\Omega$ of Definition 5.2.2; Proposition 14.1.1 gives the proof again in the form used in Part IV. In outline: one extends the absolute value to an algebraic closure $\bar K$, finds a maximal trivially valued subfield of $\bar K$ containing $k$ and a cross-section of the value group, and embeds $\bar K$ into a Hahn field over this subfield by Kaplansky's uniqueness of maximal immediate extensions [Kap42, Theorem 5]; the constants then go into $\kappa$, which has infinite transcendence degree over $k$. An isometric isomorphism $K \to \sigma(K)$ preserves the value group and induces a $k$-isomorphism of residue fields, so the invariants agree; and $\sigma(K)$ is finitely generated over $k$.
 
 (b) The map $\sigma$ is a $k$-isomorphism with $|\sigma(a)| = |a|$. It maps finitely generated $k$-subalgebras with fraction field $K$ to those with fraction field $K'$, and preserves the condition $|b| \le 1$, so it maps affine models to affine models and centres to centres, and $\sigma(R_B) = R_{\sigma(B)}$. It maps maximal ideals to maximal ideals and induces a $k$-isomorphism $\kappa(R_B) \to \kappa(R_{\sigma(B)})$, which preserves algebraic independence over $k$ and separability. The value groups of $K$ and $K'$ are equal, and so are their residue transcendence degrees. Hence (C1) to (C4) hold for $\sigma(C)$ if they hold for $C$. Units, monomials, products, the conditions $|f| \le 1$ and $|f| < 1$, and membership in subrings are all preserved, so adapted monomials, multiples of the full monomial and monomial denominators are preserved as well. Applying the same to $\sigma^{-1}$ gives the converse. $\square$
@@ -167,7 +169,7 @@ A chart with monomial denominators over $A$ contains $A$, and its ring is the lo
 
 Node: SG0V10130A · Lean: none
 
-Lean: the conclusion of Statement M, a regular local ring with each element of Psi a unit times a Laurent monomial in a regular system of parameters, is `Singularity.Monomialization.statementM_of_hasLM`.
+Lean: the conclusion of Statement M, a regular local ring with each element of Psi a unit times a Laurent monomial in a regular system of parameters, is `Singularity.Monomialization.statementM_of_hasLM`. For all function fields of transcendence degree at most $n$, from $\mathrm{LM}_m(\Omega)$ for $1 \le m \le n$ and Proposition 13.1.10(a), it is `Singularity.Monomialization.rankOneMonomializationOver_of_lmInDim`.
 
 *Proof.* *Step 1: the absolute value.* Since $V$ has rank one, its value group embeds into $(\mathbb R, +)$ as an ordered group (Section 4.1), and composing a valuation $v$ of $V$ with such an embedding gives $|\cdot|_V = e^{-v}$; so an absolute value as in the theorem exists. It is trivial on $k$, because $k^\times \subseteq V^\times$: for $a \in k^\times$ both $a$ and $a^{-1}$ lie in $k \subseteq V$.
 
@@ -185,9 +187,9 @@ The proof used the monomial denominators only through $A \subseteq R_C$, and it 
 
 **Corollary 13.1.12 (local uniformization of rank one valuations).** Let $n \ge 1$ and assume that every function field in $\Omega$ of transcendence degree at most $n$ has LM. Let $K/k$ be a function field with $\operatorname{trdeg}_kK \le n$ and $V$ a valuation ring of $K$ of rank one with $k \subseteq V$. Then every finite subset $S \subseteq V$ lies in a finitely generated $k$-subalgebra $B \subseteq V$ with fraction field $K$ whose local ring $B_{\mathfrak m_V \cap B}$ is regular.
 
-Node: SG0V10130B · Lean: none
+Node: SG0V10130B · Lean: `Singularity.Monomialization.hasLocalUniformization_of_lmInDim`
 
-Lean: with Statement $\mathrm M_n(k)$, in the weaker form `Singularity.RankOneMonomializationOver`, as the hypothesis in place of LM in $\Omega$, `Singularity.RankOneMonomializationOver.hasLocalUniformization`, with the affine model `Singularity.exists_isAffineModel_subset_of_mem`.
+Lean: with Proposition 13.1.10(a) as the named input `Singularity.Monomialization.HasIsometricEmbeddings`, `Singularity.Monomialization.hasLocalUniformization_of_lmInDim`, through `Singularity.Monomialization.rankOneMonomializationOver_of_lmInDim`, with the affine model `Singularity.exists_isAffineModel_subset_of_mem`.
 
 *Proof.* Let $|\cdot|_V$ be as in Step 1 of the proof of Theorem 13.1.11. It is nontrivial, since $V$ has rank one. By Proposition 13.1.10(a) there is an isometric $k$-embedding $\sigma$ of $(K, |\cdot|_V)$ into $\Omega$, and $\sigma(K)$ is a function field in $\Omega$ of transcendence degree at most $n$; it has LM by hypothesis, and by Proposition 13.1.10(b) so has $(K, |\cdot|_V)$. Choose nonzero generators $\gamma_1, \dots, \gamma_m$ of $K$ as a field over $k$, and for each $i$ let $\gamma'_i$ be $\gamma_i$ if $\gamma_i \in V$ and $\gamma_i^{-1}$ otherwise; then $\gamma'_i \in V$ because $V$ is a valuation ring. The ring $A = k[S, \gamma'_1, \dots, \gamma'_m]$ is a finitely generated $k$-subalgebra of $V$ with fraction field $K$. Theorem 13.1.11 with this $A$ and $\Psi = \emptyset$ gives $B \supseteq A \supseteq S$ with the required properties. $\square$
 

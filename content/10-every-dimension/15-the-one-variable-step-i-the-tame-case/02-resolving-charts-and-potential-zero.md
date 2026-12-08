@@ -56,7 +56,9 @@ Suppose that $(l, U)$ is a state with $|U| < 1$ and that no zero of $\psi$ lies 
 
 **Theorem 15.2.3 (potential zero).** Let $(l, U)$ be a state with $|U| < 1$, let $\psi \in l[Y]$ be nonzero with $\mathrm{pot}(l, U, \psi) = 0$, and assume that $l$ has LM. Then for every affine model $A$ of $l$ and every finite $\Psi \subseteq l^\times$ there is a resolving chart for $(l, U, \psi; A, \Psi)$.
 
-Node: SG0V101508 · Lean: `Singularity.Monomialization.ResolvingChartOfPotentialZero`
+Node: SG0V101508 · Lean: `Singularity.Monomialization.exists_resolvingChart_of_potential_eq_zero`
+
+Lean: for $k$ perfect and $\Omega$ algebraically closed; the case $c \ne 0$ is Lemma 15.2.4, `Singularity.Monomialization.resolvingChart_recentre`.
 
 *Idea of the proof.* We choose $c \in l$ as close to $U$ as the zeros of $\psi$ require and put $u = U - c$. All zeros $\sigma$ of $\varphi(Y) = \psi(Y + c)$ satisfy $|u - \sigma| = \max(|u|, |\sigma|)$, and the Gauss norm then computes $|\varphi(u)|$ as the largest $|\varphi_i||u|^i$. LM of $l$ makes the coefficients $\varphi_i$ monomials of a chart of $l$, and toric adjunction of $u$ makes every term $\varphi_iu^i$ a monomial of a chart of $l(U)$, with the dominant terms differing by units. The rest is bookkeeping of denominators and one toric refinement.
 

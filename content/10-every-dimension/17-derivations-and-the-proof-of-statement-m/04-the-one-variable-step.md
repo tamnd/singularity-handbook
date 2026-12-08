@@ -16,6 +16,8 @@ Theorem 17.3.2 makes one polynomial at a time into a monomial. Local monomializa
 
 Node: SG0V10170K · Lean: `Singularity.Monomialization.oneVariableProperty_of_statementO_X`
 
+Lean: with Theorem 13.3.7 as the hypothesis `Singularity.Monomialization.HenselizationInvariance`.
+
 *Proof.* By Definition 14.3.2, $\mathrm{OV}_d$ is an implication whose hypothesis is $\mathrm{LM}_d(\Omega)$; so assume $\mathrm{LM}_d(\Omega)$. By Proposition 14.3.5(b) it is enough to show that $l(U)$ has LM for every state $(l, U)$ with $\operatorname{trdeg}_kl = d$ and $|U| < 1$. Fix such a state.
 
 *Step 1: one model.* Write $l = k(b_1, \dots, b_s)$ with $b_i \ne 0$, and replace $b_i$ by $b_i^{-1}$ when $|b_i| > 1$. Then $A = k[b_1, \dots, b_s]$ is a finitely generated $k$-algebra with fraction field $l$ and $|b| \le 1$ for all $b \in A$, so it is an affine model of $l$. Since $|U| < 1$, the ring $A_0 = A[U]$ is an affine model of $l(U)$. By Lemma 13.2.5 it suffices to show: for every finite $\Psi \subseteq l(U)^\times$ there is a monomial chart of $l(U)$ with monomial denominators over $A_0$ of which every element of $\Psi$ is a monomial.
@@ -65,7 +67,7 @@ With Theorem 17.4.1, the three inputs of Theorem 14.4.1 are accounted for: coran
 
 Node: SG0V10170M · Lean: none
 
-Lean: only the conclusion in the big field, with Theorem 13.4.5, Theorem 13.3.7 and the Chapter 15 inputs as hypotheses, `Singularity.Monomialization.lm_of_statements`. The conclusion for fields finitely generated over $k$, as LM at all embeddings, is `Singularity.Charts.hasLMAtAllEmbeddings_of_statements`.
+Lean: only the conclusion in the big field, with Theorem 13.4.5 and Theorem 13.3.7 as hypotheses, `Singularity.Monomialization.lm_of_statements`. The conclusion for fields finitely generated over $k$, as LM at all embeddings, is `Singularity.Charts.hasLMAtAllEmbeddings_of_statements`.
 
 *Proof.* We check the hypotheses of Corollary 14.4.2. By Theorem 17.4.1, $\mathrm{OV}_d$ holds for $1 \le d \le n - 1$. Let $L$ be a function field in $\Omega$ of positive corank and transcendence degree at most $n$. If $L$ does not have bounded derivations, it has a terminal pair by Theorem 17.2.3. If it has bounded derivations, it has a terminal pair by Statement $\mathrm T_n$ (Statement 17.2.9). So every function field in $\Omega$ of positive corank and transcendence degree at most $n$ has a terminal pair, and Corollary 14.4.2 gives the conclusion. $\square$
 
