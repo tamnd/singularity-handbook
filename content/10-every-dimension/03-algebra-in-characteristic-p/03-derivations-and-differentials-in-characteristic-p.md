@@ -55,6 +55,8 @@ $$\Omega_K = \bigoplus_{b \in B}K\,db,\qquad \dim_K\Omega_K = \operatorname{pdeg
 
 Node: SG0V10030H · Lean: none
 
+Lean: part (a) for a finite $p$-basis $B$. The $db$ form a basis of $\Omega_K$ (`Singularity.IsPBasis.kaehlerBasis`), $D \mapsto (D(b))_b$ is an isomorphism $\operatorname{Der}(K, M) \cong M^B$ (`Singularity.IsPBasis.derivationEquiv`), the derivation with given values on $B$ exists and is unique (`Singularity.IsPBasis.existsUnique_derivation`), and $\dim_K\Omega_K = |B| = \operatorname{pdeg}K$ (`Singularity.IsPBasis.finrank_kaehlerDifferential` and `Singularity.IsPBasis.pDegree_eq_finrank_kaehlerDifferential`). Part (a) for an infinite $p$-basis, and parts (b) and (c), are not in Lean.
+
 *Proof.* (a) Every element of $B$ is nonzero, since $0 \in K^p$. *Uniqueness.* A derivation is $K^p$-linear, and $K$ is spanned over $K^p$ by the monomials $b^\alpha$, so by the Leibniz rule $D$ is determined by the values $D(b)$. *Existence.* Using the unique expansion $f = \sum_\alpha f_\alpha^pb^\alpha$ of Theorem 3.2.3, define
 $$D(f) = \sum_\alpha f_\alpha^p\sum_{b \in B}\alpha_b\,b^\alpha b^{-1}c_b.$$
 This is additive and $K^p$-linear. Both sides of $D(xy) = xD(y) + yD(x)$ are biadditive in $(x, y)$, so it suffices to check it for $x = u^pb^\alpha$ and $y = w^pb^\gamma$. Write $\alpha + \gamma = p\varepsilon + \sigma$ with $0 \le \sigma_b < p$. Then $xy = (uwb^\varepsilon)^pb^\sigma$ and
