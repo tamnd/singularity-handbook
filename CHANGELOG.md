@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.60] - 2026-12-09
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.57. Propositions 1.2.8, 6.3.4, 7.2.6 and 8.1.4 are proved in parts, and Theorem 13.1.11 is proved, with the monomial chart. Theorem 1.1.6 gets a Lean line for integral curves of finite type over a field and Proposition 2.1.3 a Lean line for the whole proposition; both are now partial, not missing. Proposition 7.2.5 also cites the form with vanishing weights.
+
 ## [0.15.59] - 2026-12-09
 
 ### Changed
