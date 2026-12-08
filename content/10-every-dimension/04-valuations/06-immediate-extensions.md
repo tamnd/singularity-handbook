@@ -114,9 +114,9 @@ Part (a) says that the elements of an immediate extension are invisible to value
 
 (c) $(K, v)$ has a maximal immediate extension: an immediate extension $(M, u)$ that is maximal.
 
-Node: SG0V10040W · Lean: none
+Node: SG0V10040W · Lean: `Singularity.Monomialization.exists_isMaximalImmediateExtension`
 
-Lean: parts (a) and (b) are `Singularity.Monomialization.isMaximallyComplete_iff` and `Singularity.Monomialization.isAlgebraicallyMaximal_iff`, and the form of part (c) with the cited input `Singularity.Monomialization.KrullBound` as a hypothesis is `Singularity.Monomialization.exists_isMaximalImmediateExtension`.
+Lean: parts (a) and (b) are `Singularity.Monomialization.isMaximallyComplete_iff` and `Singularity.Monomialization.isAlgebraicallyMaximal_iff`, and part (c) is `Singularity.Monomialization.exists_isMaximalImmediateExtension`, with Krull's bound (Appendix A.4.14), the named input `Singularity.Monomialization.KrullBound`, as a hypothesis.
 
 *Proof.* (a) If $(L, w)/(K, v)$ is a proper immediate extension, Theorem 4.6.4(a) applied to some $a \in L \setminus K$ gives a pseudo-Cauchy sequence in $K$ without a limit in $K$. Conversely, let $(a_\rho)$ be pseudo-Cauchy in $K$ without a limit in $K$. If it is of transcendental type, Theorem 4.6.4(c) gives the proper immediate extension $K(T)$. If it is of algebraic type, Theorem 4.6.4(d) gives an immediate extension $K(a)$ in which $a$ is a limit; then $a \notin K$, so the extension is proper.
 

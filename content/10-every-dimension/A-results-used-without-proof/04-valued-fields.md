@@ -80,6 +80,8 @@ Node: SG0V10A40E · Lean: `Singularity.Monomialization.KrullBound`
 
 **A.4.15 (Kaplansky's uniqueness theorem).** Let $(E, v)$ be a valued field of characteristic $p$ that satisfies hypothesis A (Definition 5.2.1): $\Gamma_v$ is $p$-divisible, and every equation $X^{p^n} + b_{n-1}X^{p^{n-1}} + \cdots + b_0X + b = 0$ with coefficients in $\kappa_v$ has a root in $\kappa_v$. Then any two maximal immediate extensions of $E$ are isomorphic over $E$ as valued fields, and every immediate extension of $E$ embeds over $E$, as a valued field, into every maximal immediate extension of $E$.
 
+Lean: the first statement is the named input `Singularity.Monomialization.KaplanskyUniqueness`, which Lean does not prove. The second is proved from it and A.4.14 as `Singularity.Monomialization.KaplanskyUniqueness.exists_algHom`, through Corollary 4.6.5(c).
+
 *Reference:* [Kap42, Theorem 5]. *Used in:* Theorem 5.2.4; Sections 4.6, 5.2 and 20.2.
 
 **A.4.16 (Artin-Schreier defect extensions).** Let $(K, v)$ be a henselian field of characteristic $p$, with the unique extension $w$ of $v$ to an algebraic closure, and let $\operatorname{dist}$ be the distance of Section 4.7.

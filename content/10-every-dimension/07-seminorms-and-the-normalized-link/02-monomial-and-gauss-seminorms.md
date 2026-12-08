@@ -102,6 +102,8 @@ A bounded point $w$ with $\lvert z_i\rvert_w = e^{-\alpha_i}$ knows the sizes of
 
 Node: SG0V10070A · Lean: none
 
+Lean: only the form with $\lvert f\rvert_\alpha$ computed with the ideals $I_t^R$ of $R$, `Singularity.apply_le_monomialNorm`, which is the statement when all $\alpha_i$ are positive. The equality $I_t \cap R = I_t^R$ of Theorem 7.2.3(1), needed when some $\alpha_i$ vanish, is not in Lean.
+
 *Proof.* We may assume $f \ne 0$. Let $t = \nu_\alpha(f)$. By Theorem 7.2.3(1) the supremum is attained, so $f \in I_t$, and $f \in I_t^R$ by the same theorem. Write $f = \sum_\beta a_\beta z^\beta$, a finite sum with $a_\beta \in R$ and $\langle\alpha, \beta\rangle \ge t$. Since $\lvert a_\beta\rvert_w \le 1$,
 $$\lvert f\rvert_w \le \max_\beta\lvert a_\beta\rvert_w\lvert z\rvert_w^\beta \le \max_\beta e^{-\langle\alpha, \beta\rangle} \le e^{-t} = \lvert f\rvert_\alpha. \qquad \square$$
 
