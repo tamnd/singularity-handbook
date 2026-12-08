@@ -32,6 +32,8 @@ This is Definition 5.2.2, repeated so that the chapter can be read on its own. F
 
 Node: SG0V10200A · Lean: none
 
+Lean: (a), `Singularity.Charts.isAlgClosed_model`, and (b), with the value group `Singularity.Charts.exists_absVal_eq` and the residue field `Singularity.Charts.residueRingHom_surjective`. Part (c) is not in Lean.
+
 *Proof.* (a) The group $\mathbb R$ is divisible and $\kappa$ is algebraically closed, so $\hat\Omega$ is algebraically closed by Theorem 5.1.6 (a). (b) By Theorem 5.1.4, $\hat\Omega$ is a valued field with value group $\mathbb R$ and residue field $\kappa$, and the residue of an element of value $0$ is its constant coefficient. By Theorem 5.1.5 (a) it is maximal, and by Theorem 5.1.5 (b) it is complete, since $\mathbb R \subseteq \mathbb R$. (c) This is Theorem 5.2.5 (a), applied to the valuation $-\log|\cdot|$ of $K$. A valued function field is finitely generated over $k$, so its transcendence degree is finite. $\square$
 
 The proof of (c) in Chapter 5 is where characteristic $p$ needs care. Kaplansky's uniqueness theorem for maximal immediate extensions (Theorem 5.2.4) needs his hypothesis A, which a valued function field need not satisfy (Remark 5.2.8 (3)). Chapter 5 therefore first passes to an algebraic closure and applies the theorem only to a subfield with divisible value group and algebraically closed residue field, where hypothesis A holds. Part (c) is used to place every valued function field of the book inside $\hat\Omega$. By Proposition 20.2.4 (a) below, two isometric $k$-embeddings of the same field differ by an isometric automorphism, so nothing depends on the choice.
@@ -48,7 +50,7 @@ Two properties of $\hat\Omega$ are used again and again. The first lets us move 
 
 Node: SG0V10200B · Lean: `Singularity.Charts.IsGaussTuple`
 
-Lean: `Singularity.Charts.IsGaussTuple`, and largeness of the model in (b) is `Singularity.Charts.IsLarge`.
+Lean: `Singularity.Charts.IsGaussTuple`, and largeness of the model in (b) is `Singularity.Charts.IsLarge`. Of the operations below, (G1) is `Singularity.Charts.IsGaussTuple.comp` and `Singularity.Charts.IsGaussTuple.mul_add`, and (G3) is `Singularity.Charts.IsGaussTuple.of_limit`; (G2) is not in Lean.
 
 A Gauss tuple $a$ of radii $c$ over $F$ has $|a^d| = c^d$ for every $d \in \mathbb N^N$, and its entries are algebraically independent over $F$, since $P(a) \ne 0$ for $P \ne 0$. The absolute value it induces on $F(a)$ is the Gauss absolute value of radii $c$. A Gauss tuple over $F$ is a Gauss tuple over every subfield of $F$. In part (b), the bound on the transcendence degree cannot be dropped from (i): Remark 5.2.8 (2) gives an isometric $k$-embedding of $\kappa$ into itself that is not onto, and it does not extend.
 
@@ -126,9 +128,9 @@ The ring $\mathcal O$ is Hensel closed: the inverse of an element of absolute va
 
 (e) Let $F$ be the field of fractions of $D$. Then $\operatorname{Hens}(D) \subseteq F^h \cap \mathcal O$.
 
-Node: SG0V10200E · Lean: none
+Node: SG0V10200E · Lean: `Singularity.Charts.hensClosure_le_henselization`
 
-Lean: only (a) to (c), `Singularity.Charts.hensClosure_mono`, `Singularity.Charts.map_hensClosure` and `Singularity.Charts.isHenselClosed_hensClosure`.
+Lean: (a) to (c) are `Singularity.Charts.hensClosure_mono`, `Singularity.Charts.map_hensClosure` and `Singularity.Charts.isHenselClosed_hensClosure`, (d) is `Singularity.Charts.henselizationField` with `Singularity.Charts.image_henselization` and `Singularity.Charts.henselization_eq_of_le`, and (e) is `Singularity.Charts.hensClosure_le_henselization`.
 
 *Proof.* (a) Every Hensel closed subring that contains $D'$ contains $D$, so the intersection defining $\operatorname{Hens}(D)$ is taken over a larger family than the one defining $\operatorname{Hens}(D')$.
 
@@ -201,6 +203,8 @@ Part (a) is the reason for the constant $c$: torus flows are the multiplicative 
 (c) Let $K_0$ be a subfield with $\operatorname{trdeg}_kK_0 \le \aleph_0$, let $T_1, \dots, T_j \in \hat\Omega^\times$ and $K = K_0(T_1, \dots, T_j)$, and let $a \in \hat\Omega^N$ be a Gauss tuple of radius $1$ over $K$. Suppose that for every $i \le j$ some generic flow over $(K, a)$ is a torus flow for $T_i$ over $K_0$. Then $T = (T_1, \dots, T_j)$ is a Gauss tuple of radii $(|T_1|, \dots, |T_j|)$ over $K_0$.
 
 Node: SG0V10200H · Lean: none
+
+Lean: only (b), `Singularity.Charts.gaussNorm_bind₁_add`.
 
 *Proof.* (a) Since $b$ is Gauss over $L$, it is transcendental over $L$, which gives the first equality. The extension $L(b)/L$ has transcendence degree $1$, so by fact (ii) of Section 5.2, $\operatorname{rr}(L(b)) - \operatorname{rr}(L) + s(L(b)) - s(L) \le 1$. It therefore suffices to show that one of the two differences is at least $1$; the formula for the corank then follows from its definition. The Gauss property for $P = Y$ gives $|b| = c$. If no positive power of $c$ lies in $|L^\times|$, then $|b|$ has infinite order modulo $|L^\times|$, and $\operatorname{rr}(L(b)) \ge \operatorname{rr}(L) + 1$. Otherwise $c^m = |z|$ for some $m \ge 1$ and $z \in L^\times$. Put $w = b^m/z$, so $|w| = 1$. Let $\Phi = \sum_d\Phi_dW^d$ be a polynomial with coefficients in the valuation ring of $L$, not all of absolute value less than $1$. Then $\Phi(w) = \sum_d\Phi_dz^{-d}b^{md}$, and the Gauss property of $b$ gives $|\Phi(w)| = \max_d|\Phi_d|\,|z|^{-d}c^{md} = \max_d|\Phi_d| = 1$. So the residue of $\Phi(w)$, which is $\bar\Phi(\bar w)$, is not $0$. Every nonzero polynomial over $\kappa_L$ is such a $\bar\Phi$, so $\bar w$ is transcendental over $\kappa_L$, and $s(L(b)) \ge s(L) + 1$.
 

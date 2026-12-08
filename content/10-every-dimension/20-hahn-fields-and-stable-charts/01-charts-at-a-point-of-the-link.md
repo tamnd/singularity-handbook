@@ -184,7 +184,7 @@ together with a number $\operatorname{cap}(\alpha) \in (0, 1)$, its *cap*. We wr
 
 Node: SG0V102007 · Lean: `Singularity.Charts.IsRegularLocalChart`
 
-Lean: `Singularity.Charts.IsRegularLocalChart`, with the coordinate translations `Singularity.Charts.IsCoordinateTranslation` and their radius `Singularity.Charts.IsCoordinateTranslation.radius`.
+Lean: `Singularity.Charts.IsRegularLocalChart`, with the coordinate translations `Singularity.Charts.IsCoordinateTranslation`, their radius `Singularity.Charts.IsCoordinateTranslation.radius` and tightness `Singularity.Charts.IsTightAt`.
 
 Sections 8.3 and 21.1 write $s$ for the number $\rho$; here $s$ is the number of residue coordinates. Every monomial chart is a regular local chart: (C1) puts the $z_i$ and $y_j$ into $\mathfrak m_R$, so their absolute values are less than $1$, and $z_i \ne 0$ because $|z_i|$ is part of a multiplicatively independent family. The cap plays no role in this chapter; Statement C uses it to bound the radii of new variables. In terms of the Gauss norm of Definition 18.3.1, $\alpha$ is norm-nonincreasing at $\rho$ exactly when $\lVert\alpha(f)\rVert_\rho \le |f|$ for all $f \in L$, and then $\lVert\alpha(f)\rVert_\rho = |f|$, since the constant term of $\alpha(f)$ is $f$.
 
@@ -224,9 +224,9 @@ In particular $r(\alpha) = 1$ is possible only for a monomial or residue coordin
 
 (b) Let $D \subseteq L$ be a subring with $\operatorname{Frac}D = L$, and $\rho > 0$. If $|\operatorname{coeff}_e\alpha(f)|\rho^e \le |f|$ for all $f \in D$ and $e \ge 0$, then $\alpha$ is norm-nonincreasing at $\rho$.
 
-Node: SG0V102009 · Lean: none
+Node: SG0V102009 · Lean: `Singularity.Charts.IsCoordinateTranslation.isNormNonincreasingAt_iff`
 
-Lean: (a) without the tightness clause, `Singularity.Charts.IsCoordinateTranslation.isNormNonincreasingAt_iff` and `Singularity.Charts.IsCoordinateTranslation.radius_le`, and (b), `Singularity.Charts.IsCoordinateTranslation.isNormNonincreasingAt_of_isFractionRing`.
+Lean: (a) is `Singularity.Charts.IsCoordinateTranslation.isNormNonincreasingAt_iff` and `Singularity.Charts.IsCoordinateTranslation.radius_le`, with the clause on tightness `Singularity.Charts.IsCoordinateTranslation.radius_eq_of_isTightAt`, and (b) is `Singularity.Charts.IsCoordinateTranslation.isNormNonincreasingAt_of_isFractionRing`.
 
 *Proof.* (a) The coordinate $\xi_l$ is nonzero: otherwise $\alpha(\xi_l) = \alpha(0) = 0$, while $\xi_l + n_lX$ has the nonzero coefficient $n_l$ at $X$ (for a monomial coordinate $n_l = z_l \ne 0$). So $\alpha$ is not the identity. By Lemma 18.3.3 the set in question is empty, or $(0, \infty)$, or $(0, \sigma(\alpha)^{-1}]$, and the second case happens only for the identity. If $\alpha$ is norm-nonincreasing at $\rho$, the element $f = \xi_l$ and $e = 1$ give $|n_l|\rho \le |\xi_l|$. So the set is bounded by $|\xi_l|/|n_l|$, and when it is nonempty it equals $(0, r(\alpha)]$. The bound is $|z_l|/|z_l| = 1$ for a monomial coordinate, $|y_j| < 1$ for a non-monomial coordinate, and $|w_l| = 1$ for a residue coordinate, whose residue is transcendental and so nonzero. If $\alpha$ is tight at $\rho$ with witnesses $f \ne 0$ and $e \ge 1$, then $\operatorname{coeff}_e\alpha(f) \ne 0$, and for every $\rho' > \rho$ we get $|\operatorname{coeff}_e\alpha(f)|\rho'^e > |f|$; so $\alpha$ is not norm-nonincreasing at any $\rho' > \rho$, and $\rho = r(\alpha)$.
 

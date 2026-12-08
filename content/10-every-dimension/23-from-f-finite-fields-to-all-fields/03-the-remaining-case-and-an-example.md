@@ -99,6 +99,8 @@ Its discriminant is $\Delta = j^2/(j - 1728)^3 \ne 0$ and its $j$-invariant is $
 
 Node: SG0V10230H · Lean: none
 
+Lean: only Step 5 and the conclusion drawn from it, `Singularity.InfLaurent.not_isAlgebraic_s_a`, and the facts on $W(j)$, `Singularity.isElliptic_weierstrassJ` and `Singularity.weierstrassJ_j`. Steps 1 to 4 are not in Lean.
+
 The curve is well defined: $s \ne 0, 1728$ because $s$ is transcendental over $\mathbb F_p$, and $a_0 \ne 0, 1728$ because the constant term of $a_0$ is $t_1^p \notin \mathbb F_p$.
 
 *Idea of the proof.* If $X$ came from $X_0$ over $k_0$, then over an algebraic closure the two components of $X$ would come from two elliptic curves over the algebraic closure of $k_0$, whose $j$-invariants are $s$ and $a_0$. So $s$ and $a_0$ would be algebraic over $k_0$, and adjoining them to $k_0$ would give an F-finite separably placed subfield containing $s$ and $a_0$, which Theorem 23.3.3 forbids.

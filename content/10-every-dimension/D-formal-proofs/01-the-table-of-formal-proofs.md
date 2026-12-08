@@ -52,7 +52,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 3.3.7 | SG0V10030M | none | missing |
 | Proposition 3.4.2 | SG0V10030P | none | missing |
 | Theorem 3.4.3 | SG0000000N | `Singularity.Algebra.isRegularLocalRing_iff_flat_frobenius` | proved |
-| Theorem 3.4.4 | SG0V10030Q | `Singularity.KunzFreeness` | stated |
+| Theorem 3.4.4 | SG0V10030Q | none | missing |
 | Theorem 3.4.5 | SG0V10030R | `Singularity.Algebra.KunzExcellence` | stated |
 | Theorem 3.5.2 | SG0000000P | `Singularity.cohen_structure` | proved |
 | Theorem 3.5.3 | SG0V10030T | none | missing |
@@ -321,10 +321,10 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 19.3.3 | SG0V10190C | none | missing |
 | Lemma 20.1.3 | SG0V102003 | none | missing |
 | Lemma 20.1.8 | SG0V102008 | none | missing |
-| Lemma 20.1.9 | SG0V102009 | none | missing |
+| Lemma 20.1.9 | SG0V102009 | `Singularity.Charts.IsCoordinateTranslation.isNormNonincreasingAt_iff` | proved |
 | Proposition 20.2.2 | SG0V10200A | none | missing |
 | Proposition 20.2.4 | SG0V10200C | none | missing |
-| Lemma 20.2.6 | SG0V10200E | none | missing |
+| Lemma 20.2.6 | SG0V10200E | `Singularity.Charts.hensClosure_le_henselization` | proved |
 | Lemma 20.2.8 | SG0V10200G | `Singularity.Charts.IsTorusFlow.hasGroupLaw` | proved |
 | Lemma 20.2.9 | SG0V10200H | none | missing |
 | Lemma 20.3.3 | SG0V10200M | `Singularity.Charts.IsStableAt.toricRefinement` | proved |
@@ -385,7 +385,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 |---|---|---|---|---|---|
 | 1 | 18 | 4 | 2 | 3 | 9 |
 | 2 | 4 | 0 | 0 | 0 | 4 |
-| 3 | 22 | 3 | 0 | 2 | 17 |
+| 3 | 22 | 3 | 0 | 1 | 18 |
 | 4 | 22 | 2 | 0 | 2 | 18 |
 | 5 | 15 | 0 | 0 | 1 | 14 |
 | 6 | 27 | 2 | 1 | 0 | 24 |
@@ -402,10 +402,10 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 17 | 18 | 3 | 3 | 1 | 11 |
 | 18 | 13 | 7 | 0 | 0 | 6 |
 | 19 | 10 | 1 | 0 | 1 | 8 |
-| 20 | 16 | 4 | 0 | 0 | 12 |
+| 20 | 16 | 6 | 0 | 0 | 10 |
 | 21 | 5 | 1 | 1 | 0 | 3 |
 | 22 | 9 | 1 | 5 | 0 | 3 |
 | 23 | 15 | 6 | 3 | 0 | 6 |
 | 24 | 11 | 3 | 0 | 4 | 4 |
 | 25 | 3 | 0 | 1 | 0 | 2 |
-| all | 362 | 67 | 19 | 21 | 255 |
+| all | 362 | 69 | 19 | 20 | 254 |
