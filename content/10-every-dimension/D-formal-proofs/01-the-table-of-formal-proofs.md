@@ -44,7 +44,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 3.2.5 | SG0V100309 | `Singularity.isPBasis_iff_isTranscendenceBasis_and_isSeparable` | proved |
 | Lemma 3.2.6 | SG0V10030A | none | missing |
 | Theorem 3.2.7 | SG0V10030B | none | missing |
-| Corollary 3.2.10 | SG0V10030C | none | missing |
+| Corollary 3.2.10 | SG0V10030C | `Singularity.preservesPIndep_of_algebraicIndependent` | proved |
 | Lemma 3.2.11 | SG0V10030D | none | missing |
 | Theorem 3.3.4 | SG0V10030H | none | missing |
 | Theorem 3.3.5 | SG0V10030J | `Singularity.IsRingPBasis.existsUnique_ringHom_mvPowerSeries` | proved |
@@ -79,7 +79,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Theorem 4.6.4 | SG0V10040V | none | missing |
 | Corollary 4.6.5 | SG0V10040W | `Singularity.Monomialization.exists_isMaximalImmediateExtension` | proved from named hypotheses |
 | Proposition 4.6.7 | SG0V10040X | `Singularity.Monomialization.IsAlgebraicallyMaximal.isHenselian`, `Singularity.Monomialization.IsDefectless.isAlgebraicallyMaximal` | proved from named hypotheses |
-| Theorem 4.7.3 | SG0V100410 | none | missing |
+| Theorem 4.7.3 | SG0V100410 | `Singularity.Monomialization.IsArtinSchreierDefectExtension.tfae`, `Singularity.Monomialization.isDependentDefectExtension_of_pow_mem` | proved from named hypotheses |
 | Proposition 4.7.4 | SG0V100411 | none | missing |
 | Proposition 4.7.5 | SG0V100412 | none | missing |
 | Lemma 5.1.3 | SG0V100503 | none | missing |
@@ -302,7 +302,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Theorem 17.6.3 | SG0V10170S | none | missing |
 | Corollary 17.6.4 | SG0V10170T | none | missing |
 | Lemma 18.2.3 | SG0V101803 | `Singularity.map_eq_C_of_perfectRing` | proved |
-| Theorem 18.2.4 | SG0V101804 | none | missing |
+| Theorem 18.2.4 | SG0V101804 | `Singularity.IsPBasisSet.existsUnique_ringHom_mvPowerSeries` | proved |
 | Corollary 18.2.6 | SG0V101806 | none | missing |
 | Lemma 18.3.3 | SG0V101809 | `Singularity.HasseSchmidtMap.isIsometricAt_iff` | proved |
 | Lemma 18.3.5 | SG0V10180B | `Singularity.HasseSchmidtMap.isApproxFlow_radius_iff` | proved |
@@ -315,7 +315,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 18.4.5 | SG0V10180K | none | missing |
 | Proposition 18.5.4 | SG0V10180N | `Singularity.HasseSchmidtMap.hasseSchmidt_extend_artinSchreier` | proved |
 | Proposition 19.1.2 | SG0V101902 | `Singularity.ApproximateAdditiveFlowFFiniteInDim.perfect` | proved |
-| Proposition 19.2.1 | SG0V101903 | none | missing |
+| Proposition 19.2.1 | SG0V101903 | `Singularity.approximateAdditiveFlowFFiniteInDim_one` | proved |
 | Proposition 19.2.2 | SG0V101904 | none | missing |
 | Proposition 19.2.4 | SG0V101906 | none | missing |
 | Theorem 19.2.5 | SG0V101907 | `Singularity.ApproximateAdditiveFlowOver.shift` | proved |
@@ -392,8 +392,8 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 |---|---|---|---|---|---|
 | 1 | 18 | 4 | 3 | 3 | 8 |
 | 2 | 4 | 0 | 0 | 0 | 4 |
-| 3 | 22 | 5 | 0 | 1 | 16 |
-| 4 | 22 | 5 | 5 | 2 | 10 |
+| 3 | 22 | 6 | 0 | 1 | 15 |
+| 4 | 22 | 5 | 6 | 2 | 9 |
 | 5 | 15 | 6 | 0 | 1 | 8 |
 | 6 | 27 | 3 | 0 | 0 | 24 |
 | 7 | 24 | 17 | 0 | 3 | 4 |
@@ -407,12 +407,12 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 15 | 16 | 16 | 0 | 0 | 0 |
 | 16 | 12 | 12 | 0 | 0 | 0 |
 | 17 | 23 | 16 | 1 | 1 | 5 |
-| 18 | 13 | 8 | 0 | 0 | 5 |
-| 19 | 10 | 2 | 0 | 0 | 8 |
+| 18 | 13 | 9 | 0 | 0 | 4 |
+| 19 | 10 | 3 | 0 | 0 | 7 |
 | 20 | 16 | 10 | 3 | 0 | 3 |
 | 21 | 5 | 3 | 2 | 0 | 0 |
 | 22 | 11 | 1 | 8 | 0 | 2 |
 | 23 | 15 | 6 | 3 | 0 | 6 |
 | 24 | 11 | 3 | 0 | 4 | 4 |
 | 25 | 3 | 0 | 1 | 0 | 2 |
-| all | 369 | 157 | 44 | 18 | 150 |
+| all | 369 | 160 | 45 | 18 | 146 |

@@ -72,9 +72,9 @@ Recall (Definition 3.2.1) that a $p$-basis of $K$ is a subset $B$ such that the 
 
 **Theorem 18.2.4 (Hasse-Schmidt maps along a $p$-basis).** Let $B$ be a $p$-basis of $K$, let $A = K[[X_1, \dots, X_r]]$ with maximal ideal $\mathfrak m = (X_1, \dots, X_r)$, and for each $b \in B$ let $P_b \in A$ have constant term $b$. There is exactly one ring homomorphism $\phi : K \to A$ with $\phi(g) \equiv g \bmod \mathfrak m$ for all $g \in K$ and $\phi(b) = P_b$ for all $b \in B$.
 
-Node: SG0V101804 · Lean: none
+Node: SG0V101804 · Lean: `Singularity.IsPBasisSet.existsUnique_ringHom_mvPowerSeries`
 
-Lean: only for a finite $p$-basis, `Singularity.IsRingPBasis.existsUnique_ringHom_mvPowerSeries`. For a $p$-basis of any cardinality, the bijectivity of the relative Frobenius that starts the proof is `Singularity.IsPBasisSet.bijective_relativeFrobenius`.
+Lean: for a $p$-basis of any cardinality. The bijectivity of the relative Frobenius that starts the proof is `Singularity.IsPBasisSet.bijective_relativeFrobenius`. For a finite $p$-basis the theorem is also `Singularity.IsRingPBasis.existsUnique_ringHom_mvPowerSeries`.
 
 *Idea of the proof.* Modulo $\mathfrak m^{p^e}$ every admissible map is the identity on $K^{p^e}$, and over $K^{p^e}$ the field $K$ is a truncated polynomial ring in $B$. So modulo $\mathfrak m^{p^e}$ the map exists and is unique for each $e$, and the maps for different $e$ fit together.
 
@@ -109,7 +109,7 @@ $$\theta_{b,\lambda}(g) = \sum_{m \ge 0}\lambda^mD_B^{(me_b)}(g)\,t^m.$$
 
 Node: SG0V101806 · Lean: none
 
-Lean: (a) is `Singularity.IsRingPBasis.taylor_comp`, (b) is `Singularity.HasseSchmidtMap.isIterative_of_isRingPBasis`, and the first half of (c) is `Singularity.IsRingPBasis.coeff_single_taylor`.
+Lean: (a) is `Singularity.IsRingPBasis.taylor_comp`, in the binomial form `Singularity.IsRingPBasis.coeff_taylor_coeff_taylor`, (b) is `Singularity.HasseSchmidtMap.isIterative_of_isRingPBasis`, and the first half of (c) is `Singularity.IsRingPBasis.coeff_single_taylor`. The derivations $\partial_b$ are `Singularity.IsRingPBasis.derivation`, dual to $B$ by `Singularity.IsRingPBasis.derivation_coord`, and the $db$ form a basis of the differentials of $K$ by `Singularity.IsRingPBasis.kaehlerBasis`; that the $\partial_b$ form a basis of the derivations of $K$ is not stated in Lean.
 
 *Proof.* (a) Both sides are ring maps $K \to K[[X, Y]]$ with constant term the identity: the left side is $T_B$ followed by the coefficientwise extension of $T_B$, the right side is $T_B$ followed by the substitution $X \mapsto X + Y$. Both send $b \in B$ to $b + X_b + Y_b$, the left side because $T_B^{(Y)}(b + X_b) = b + Y_b + X_b$. By the uniqueness in Theorem 18.2.4, with $2|B|$ variables, they are equal. The coefficient of $X^IY^J$ is $D_B^{(J)}D_B^{(I)}(g)$ on the left and $\binom{I + J}{I}D_B^{(I+J)}(g)$ on the right. This is Theorem 3.3.5(b).
 

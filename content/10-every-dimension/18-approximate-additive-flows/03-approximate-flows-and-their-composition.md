@@ -103,7 +103,7 @@ Write $\theta^{(s)}\theta^{(t)}(g)$ for the series obtained by applying $\theta^
 
 Node: SG0V10180C · Lean: none
 
-Lean: (a) only for series of finite Gauss norm, `Singularity.HasseSchmidtMap.IsIsometricAt.gaussNorm_extendCoeffwise`, (b) is `Singularity.HasseSchmidtMap.gaussNorm_sub_C_lt` and (c) is `Singularity.HasseSchmidtMap.IsIsometricAt.approxFlow_groupLaw_iff`.
+Lean: the first claim of (a) is `Singularity.HasseSchmidtMap.IsIsometricAt.gaussNorm_eq`, and the second only for series of finite Gauss norm, `Singularity.HasseSchmidtMap.IsIsometricAt.gaussNorm_extendCoeffwise`; (b) is `Singularity.HasseSchmidtMap.gaussNorm_sub_C_lt` and (c) is `Singularity.HasseSchmidtMap.IsIsometricAt.approxFlow_groupLaw_iff`. For (a) and (c) Lean assumes only $|\theta_mg|\,\Lambda^m \le |g|$, which (F1) implies.
 
 *Proof.* (a) The coefficient of $t^0$ in $\theta(g)$ is $g$, and by (F1) the others satisfy $|\theta_mg|\Lambda^m < |g|$; so the supremum is $|g|$. For $h = \sum_Ih_Is^I$, the coefficient of $s^It^m$ in $\theta(h)$ is $\theta_m(h_I)$, and $|\theta_m(h_I)|\Lambda^{|I| + m} \le |h_I|\Lambda^{|I|}$, with equality for $m = 0$; so $\lVert\theta(h)\rVert_\Lambda = \sup_I|h_I|\Lambda^{|I|} = \lVert h\rVert_\Lambda$.
 

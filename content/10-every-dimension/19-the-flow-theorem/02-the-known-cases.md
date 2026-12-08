@@ -16,7 +16,9 @@ The conventions of Section 19.1 stay in force: $k$ is F-finite, $K/k$ is a funct
 
 **Proposition 19.2.1 (transcendence degree one).** $\mathrm F_1(k)$ holds for every F-finite field $k$. More precisely, if $\operatorname{trdeg}_kK \le 1$, no nontrivial valuation of $K$ trivial on $k$ has positive corank.
 
-Node: SG0V101903 · Lean: none
+Node: SG0V101903 · Lean: `Singularity.approximateAdditiveFlowFFiniteInDim_one`
+
+Lean: for every field $k$, F-finite or not, it is `Singularity.approximateAdditiveFlowOver_one`.
 
 *Proof.* If $\operatorname{trdeg}_kK = 0$, the corank is $0 - \operatorname{rr}(v) - s(v) \le 0$. Let $\operatorname{trdeg}_kK = 1$ and $v$ nontrivial. Then $\Gamma_v$ is a nonzero torsion-free group, so $\operatorname{rr}(v) \ge 1$, and Abhyankar's inequality $\operatorname{rr}(v) + s(v) \le 1$ (Theorem 4.3.2) gives $\operatorname{rr}(v) = 1$ and $s(v) = 0$. So $\operatorname{cork}(v) = 0$. In both cases the hypothesis $\operatorname{rr}(v) + s(v) < \operatorname{trdeg}_kK$ of Statement F fails, and $\mathrm F_1(k)$ holds because there is nothing to prove. $\square$
 
@@ -68,7 +70,7 @@ The name is explained by Proposition 19.2.4: $p^{\delta(v)}$ is the defect of th
 
 Node: SG0V101906 · Lean: none
 
-Lean: parts (a) and (c), `Singularity.frobeniusValueNumber_le` and `Singularity.frobeniusDefect_pos_iff`, without the assumption of rank one. Of part (b), the defect formula is `Singularity.defect_frobenius`, with $\kappa_v$ F-finite and $\Gamma_v/p\Gamma_v$ finite as hypotheses, which the proof of (a) gives; the uniqueness of the extension of $v$ from $K^p$ to $K$ is not in Lean.
+Lean: part (a) is `Singularity.frobeniusValueNumber_le` for the value group and `Singularity.pDegree_le_trdeg_add` for the residue field, and part (c) is `Singularity.sub_le_frobeniusDefect` and `Singularity.frobeniusDefect_pos_iff`, without the assumption of rank one. Of part (b), the defect formula is `Singularity.defect_frobenius`, with $\kappa_v$ F-finite and $\Gamma_v/p\Gamma_v$ finite as hypotheses, which the proof of (a) gives. The uniqueness of the extension of $v$ from $K^p$ to $K$ is not stated in Lean; the fact it rests on, that $a^p \in \mathcal O_v$ implies $a \in \mathcal O_v$, is `Singularity.mem_valuationSubring_of_pow_mem`.
 
 *Proof.* (a) Let $r = \operatorname{rr}(v)$ and let $\gamma_0, \dots, \gamma_r \in \Gamma_v$. They are linearly dependent over $\mathbb Q$, so there are integers $a_i$, not all $0$, with $\sum_ia_i\gamma_i = 0$. Since $\Gamma_v$ is torsion-free, we may divide the relation by the largest power of $p$ that divides all $a_i$, and then some $a_i$ is prime to $p$. Reducing modulo $p$ gives a nontrivial relation among the images of the $\gamma_i$ in $\Gamma_v/p\Gamma_v$. So any $r + 1$ elements of $\Gamma_v/p\Gamma_v$ are dependent, and $e'(v) \le r$. The second inequality was shown in the proof of Proposition 19.2.2: with a transcendence basis $z_1, \dots, z_s$ of $\kappa_v/k$, Theorem 3.2.4(a) and (e) give $\operatorname{pdeg}\kappa_v \le \operatorname{pdeg}k(z_1, \dots, z_s) = s(v) + \operatorname{pdeg}k$.
 

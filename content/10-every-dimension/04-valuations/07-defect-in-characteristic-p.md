@@ -62,9 +62,9 @@ For the classification we fix an algebraic closure $\overline K$ of $K$; since $
 
 (c) Let $K(\eta)/K$ be an immediate purely inseparable extension of degree $p$, let $\varepsilon = \operatorname{dist}(\eta, K)$, and let $b \in K^\times$ with $(p - 1)v(b) + w(\eta) > p\varepsilon$. Let $\vartheta \in \overline K$ be a root of $T^p - T - (\eta/b)^p$. Then $K(\vartheta)/K$ is a dependent Artin-Schreier defect extension, $w(\vartheta) = w(\eta) - v(b)$, $\operatorname{dist}(\vartheta, K) = \varepsilon - v(b)$, and $w(\vartheta - \eta/b) > \operatorname{dist}(\vartheta, K)$.
 
-Node: SG0V100410 · Lean: none
+Node: SG0V100410 · Lean: `Singularity.Monomialization.IsArtinSchreierDefectExtension.tfae`, `Singularity.Monomialization.isDependentDefectExtension_of_pow_mem`
 
-Lean: part (a), `Singularity.Monomialization.IsArtinSchreierDefectExtension.hullVal_sub_neg`, `Singularity.Monomialization.IsArtinSchreierDefectExtension.exists_hullVal_sub_lt` and `Singularity.Monomialization.IsArtinSchreierDefectExtension.distanceCut_le_Iio`. Parts (b) and (c) are not in Lean.
+Lean: part (a), `Singularity.Monomialization.IsArtinSchreierDefectExtension.hullVal_sub_neg`, `Singularity.Monomialization.IsArtinSchreierDefectExtension.exists_hullVal_sub_lt` and `Singularity.Monomialization.IsArtinSchreierDefectExtension.distanceCut_le_Iio`. Part (b), for $w$ on an algebraically closed field containing $K$, is `Singularity.Monomialization.IsArtinSchreierDefectExtension.tfae`, with the lemma on $H^-$ as `Singularity.Monomialization.cutNSMul_eq_iff`. Part (c), with the main theorem of ramification theory (Theorem 4.5.3) as a hypothesis, is `Singularity.Monomialization.isDependentDefectExtension_of_pow_mem`.
 
 Condition (iii) says that $\vartheta$ is closer to the purely inseparable element $\eta$ than to any element of $K$; this is how dependence is defined in [Kuh10b], and (b) shows that it agrees with Definition 4.7.2. Part (c) produces a dependent extension from every immediate purely inseparable extension of degree $p$ whose distance is not $\infty$: an element $b$ as in (c) exists exactly when the upper set of $\varepsilon$ is nonempty, because $(p - 1)\Gamma_v$ is cofinal in $\tilde\Gamma$.
 
