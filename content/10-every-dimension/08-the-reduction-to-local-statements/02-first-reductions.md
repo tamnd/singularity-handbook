@@ -61,7 +61,7 @@ The last result of the section says where the regularity of a blowup is decided.
 
 Node: SG0V10080B · Lean: none
 
-Lean: part (2) is `Singularity.IsBlowup.isRegularScheme_iff`, and the form of part (3) with A.1.16, which Lean proves, as a hypothesis, for an invertible inverse image of pi, is `Singularity.DominatingDVR.exists_linkPoint_centre`.
+Lean: part (1) is `Singularity.IsBoundaryPair.blowup`, with $\sigma$ locally projective, part (2) is `Singularity.IsBlowup.isRegularScheme_iff`, and the form of part (3) with A.1.16, which Lean proves, as a hypothesis, for an invertible inverse image of pi, is `Singularity.DominatingDVR.exists_linkPoint_centre`.
 
 *Proof.* Part 1 is Proposition 6.1.4, since $V(J) \subseteq V(\pi)$ is nowhere dense and $Y \smallsetminus V(\pi) \subseteq Y \smallsetminus V(J)$. For part 2, the open set $W \smallsetminus V(\pi\mathcal O_W)$ is isomorphic to $Y \smallsetminus V(\pi)$, which is regular, so the regularity of $W$ is decided at the points of $V(\pi\mathcal O_W)$.
 
