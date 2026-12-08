@@ -4,6 +4,13 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.6] - 2026-12-08
+
+### Changed
+
+- Volume 10, Chapters 6 and 7: the Lean status follows singularity-lean v0.11.7. Theorems 6.5.3, 6.5.5 and 7.3.7 are proved in Lean and no longer highlighted, and Lean lines name the parts that Lean proves of Propositions 6.1.7, 6.2.5, 6.2.10, 7.1.6 and 7.3.8 and Theorems 6.2.4, 6.4.5, 7.3.5 and 7.4.1.
+- Volume 10, Appendix D: regenerated, with the rows of Chapter 20.
+
 ## [0.15.5] - 2026-12-08
 
 ### Added
