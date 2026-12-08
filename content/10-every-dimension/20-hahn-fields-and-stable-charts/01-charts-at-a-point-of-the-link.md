@@ -67,9 +67,9 @@ The next lemma collects what the four conditions say about the ring and the coor
 
 (c) Let $B_k$ be a $p$-basis of $k$; it is finite, since $k$ is F-finite. Then $B_k \cup \{\xi_1, \dots, \xi_n\}$ is a $p$-basis of $L$ with $\lvert B_k\rvert + n$ elements, $L/k$ is separable, and $\xi_1, \dots, \xi_n$ is a separating transcendence basis of $L/k$. Consequently there are unique derivations $\partial_1, \dots, \partial_n$ of $L$ with $\partial_l(\xi_m) = 1$ for $l = m$, $\partial_l(\xi_m) = 0$ for $l \ne m$, and $\partial_l(b) = 0$ for $b \in B_k$. They vanish on $k$, they are the only $k$-derivations of $L$ with these values on $\xi$, so they do not depend on the choice of $B_k$, they form a basis of $\operatorname{Der}_k(L)$, the differentials $d\xi_1, \dots, d\xi_n$ form a basis of $\Omega_{L/k}$, and $df = \sum_l\partial_l(f)\,d\xi_l$ in $\Omega_{L/k}$ for every $f \in L$. If $k$ is perfect, then $B_k$ is empty, $\xi$ is a $p$-basis of $L$, $\operatorname{Der}_k(L) = \operatorname{Der}(L)$ and $\Omega_{L/k} = \Omega_L$.
 
-Node: SG0V102003 · Lean: none
+Node: SG0V102003 · Lean: `Singularity.Charts.IsMonomialChart.isRegularLocalRing`
 
-Lean: part (a), `Singularity.Charts.IsMonomialChart.card_y_eq_cork`, and part (b), `Singularity.Charts.IsMonomialChart.isRegularLocalRing`, `Singularity.Charts.IsMonomialChart.ringKrullDim_ring`, `Singularity.Charts.IsMonomialChart.isRegularSystemOfParameters`, `Singularity.Charts.IsMonomialChart.uniqueFactorizationMonoid` and `Singularity.Charts.IsMonomialChart.isUnit_iff`. Part (c) is not in Lean.
+Lean: part (a) is `Singularity.Charts.IsMonomialChart.card_y_eq_cork`; part (b) is `Singularity.Charts.IsMonomialChart.isRegularLocalRing`, `Singularity.Charts.IsMonomialChart.ringKrullDim_ring`, `Singularity.Charts.IsMonomialChart.isRegularSystemOfParameters`, `Singularity.Charts.IsMonomialChart.uniqueFactorizationMonoid` and `Singularity.Charts.IsMonomialChart.isUnit_iff`; part (c), for every regular local chart, is `Singularity.Charts.IsRegularLocalChart.isPBasis_union_coord`, `Singularity.derivation_algebraMap_eq_zero_of_isPBasis` and `Singularity.Charts.IsRegularLocalChart.existsUnique_derivation_dual`, with the separating transcendence basis of Lemma 13.3.3(a), `Singularity.Monomialization.IsRegularLocalChart.isTranscendenceBasis_coord`, and the expansion of a $k$-derivation in the dual derivations of Lemma 13.3.6, `Singularity.Monomialization.IsRegularLocalChart.derivation_eq_sum_logDual`.
 
 *Proof.* (a) By (C2) and (C3), $r = \operatorname{rr}(L)$ and $s = s(L)$, so (C4) gives $c = \operatorname{trdeg}_kL - \operatorname{rr}(L) - s(L) = \operatorname{cork}(L)$.
 
@@ -212,7 +212,9 @@ Over every F-finite field the coordinate translations exist and are unique, and 
 
 Here $\alpha^{(Y)} \circ \alpha^{(X)}$ means $\alpha$ followed by $\alpha$ with variable $Y$ applied coefficientwise, and $\alpha^{(X + Y + XY)}(f)$ is $\alpha(f)$ with $X + Y + XY$ substituted for $X$, as in Definition 18.2.2.
 
-Node: SG0V102008 · Lean: none
+Node: SG0V102008 · Lean: `Singularity.Charts.IsRegularLocalChart.existsUnique_isCoordinateTranslation`
+
+Lean: part (a) is `Singularity.Charts.IsRegularLocalChart.isPBasis_union_coord`, with the separating transcendence basis of Lemma 13.3.3(a), `Singularity.Monomialization.IsRegularLocalChart.isTranscendenceBasis_coord`; part (b) is `Singularity.Charts.IsRegularLocalChart.existsUnique_isCoordinateTranslation`, with `Singularity.map_algebraMap_eq_C_of_isPBasis` (a map that fixes $B_k$ fixes $k$); part (c) is `Singularity.Charts.IsCoordinateTranslation.isIterative` for non-monomial and residue coordinates and `Singularity.Charts.IsCoordinateTranslation.extendCoeffwise_eq_subst` for monomial coordinates.
 
 *Proof.* (a) The proof of Lemma 20.1.3 (c) used only (C1), the residue condition of (C3) and the count (C4), and all of these hold for $\sigma$. If $k$ is perfect, $B_k$ is empty.
 

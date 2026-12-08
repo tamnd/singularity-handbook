@@ -265,7 +265,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 15.4.7 | SG0V10150Q | none | missing |
 | Lemma 15.5.1 | SG0V10150R | `Singularity.Monomialization.resolvingChart_isSmallFor` | proved |
 | Lemma 15.5.2 | SG0V10150S | `Singularity.Monomialization.resolvingChartsExist_of_adjoin` | proved |
-| Theorem 15.5.3 | SG0V10150T | none | missing |
+| Theorem 15.5.3 | SG0V10150T | `Singularity.Monomialization.IsKrasnerPair.resolvingChartsExist_of_tame` | proved |
 | Proposition 16.1.3 | SG0V101603 | `Singularity.Monomialization.IsKrasnerPair.of_isIndependentDefect` | proved |
 | Theorem 16.2.1 | SG0V101604 | `Singularity.Monomialization.levelZeroDependence_tfae` | proved |
 | Corollary 16.2.3 | SG0V101605 | `Singularity.Monomialization.exists_isPowerApproximant_iff_isOpenDiscWitness` | proved |
@@ -324,8 +324,8 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 19.3.1 | SG0V10190A | none | missing |
 | Proposition 19.3.2 | SG0V10190B | none | missing |
 | Proposition 19.3.3 | SG0V10190C | none | missing |
-| Lemma 20.1.3 | SG0V102003 | none | missing |
-| Lemma 20.1.8 | SG0V102008 | none | missing |
+| Lemma 20.1.3 | SG0V102003 | `Singularity.Charts.IsMonomialChart.isRegularLocalRing` | proved |
+| Lemma 20.1.8 | SG0V102008 | `Singularity.Charts.IsRegularLocalChart.existsUnique_isCoordinateTranslation` | proved |
 | Lemma 20.1.9 | SG0V102009 | `Singularity.Charts.IsCoordinateTranslation.isNormNonincreasingAt_iff` | proved |
 | Proposition 20.2.2 | SG0V10200A | none | missing |
 | Proposition 20.2.4 | SG0V10200C | none | missing |
@@ -404,15 +404,15 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 12 | 11 | 2 | 4 | 1 | 4 |
 | 13 | 23 | 8 | 1 | 3 | 11 |
 | 14 | 12 | 2 | 0 | 0 | 10 |
-| 15 | 16 | 13 | 0 | 0 | 3 |
+| 15 | 16 | 14 | 0 | 0 | 2 |
 | 16 | 12 | 9 | 1 | 0 | 2 |
 | 17 | 23 | 13 | 1 | 0 | 9 |
 | 18 | 13 | 7 | 0 | 0 | 6 |
 | 19 | 10 | 2 | 0 | 0 | 8 |
-| 20 | 16 | 8 | 2 | 0 | 6 |
+| 20 | 16 | 10 | 2 | 0 | 4 |
 | 21 | 5 | 3 | 2 | 0 | 0 |
 | 22 | 11 | 1 | 5 | 0 | 5 |
 | 23 | 15 | 6 | 3 | 0 | 6 |
 | 24 | 11 | 3 | 0 | 4 | 4 |
 | 25 | 3 | 0 | 1 | 0 | 2 |
-| all | 369 | 121 | 33 | 18 | 197 |
+| all | 369 | 124 | 33 | 18 | 194 |

@@ -69,9 +69,9 @@ In words: $a$ is the Hensel root of $f$ near the point $U^q$, so $l(a)(U)$ and $
 
 **Theorem 15.5.3 (the tame step).** Let $(l, U)$ be a state, with $l$ of transcendence degree $d$, let $\psi \in l[Y]$ be nonzero, and suppose the first measure entry $n = 2\,\mathrm{pot}(l, U, \psi) + [\,|U| = 1\,]$ is positive and $(a, 0)$ is a Krasner pair for $(l, U)$. Assume $\mathrm{LM}_d(\Omega)$, and assume $\mathrm{RC}(l', U', \psi')$ for every state $(l', U')$ with $l'$ of transcendence degree $d$ and every nonzero $\psi' \in l'[Y]$ with $\mu(l', U', \psi') < \mu(l, U, \psi)$. Then for every $h \in l(a)[Y]$ small integral at $U$, every affine model $A'$ of $l(a)$ and every finite $\Psi' \subseteq l(a)^\times$, there is a resolving chart for $(l(a), U, \psi; A', \Psi')$, small for $h$, with $U - a = \beta r$, where $\beta$ is a monomial with $|\beta| < \delta$ and $r \in R$. Consequently $\mathrm{RC}(l, U, \psi)$ holds.
 
-Node: SG0V10150T · Lean: none
+Node: SG0V10150T · Lean: `Singularity.Monomialization.IsKrasnerPair.resolvingChartsExist_of_tame`
 
-Lean: only the final conclusion $\mathrm{RC}(l, U, \psi)$, for $\kappa$ algebraically closed, `Singularity.Monomialization.IsKrasnerPair.resolvingChartsExist_of_tame`. The claim on small resolving charts over $l(a)$ with $U - a = \beta r$ is not stated.
+Lean: in the big field, for $\kappa$ algebraically closed: the small resolving charts over $l(a)$ with $U - a = \beta r$ are `Singularity.Monomialization.IsKrasnerPair.exists_resolvingChart_isSmallFor_of_tame`, and the conclusion $\mathrm{RC}(l, U, \psi)$ is `Singularity.Monomialization.IsKrasnerPair.resolvingChartsExist_of_tame`.
 
 *Proof.* Krasner pairs are defined only for states with $\delta > 0$ (Definition 15.4.2), and by (K3), $|U - a| < \delta \le 1$.
 
