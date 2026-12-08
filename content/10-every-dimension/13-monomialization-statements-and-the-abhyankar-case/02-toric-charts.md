@@ -108,9 +108,9 @@ When an element $a$ adds a new value or a new residue, and does so in the simple
 $$\Bigl|\sum_iG_ia^i\Bigr| = \max_i|G_i||a|^i \qquad\text{for all finitely many } G_i \in F.$$
 Then $a$ is transcendental over $F$ and $F(a)$ has LM.
 
-Node: SG0V10130F · Lean: none
+Node: SG0V10130F · Lean: `Singularity.Monomialization.hasLM_adjoinOne_of_isGaussTuple`
 
-Lean: Case 1 is `Singularity.Monomialization.hasLM_adjoinOne_caseOne`, with steps of the proof such as `Singularity.Monomialization.ratRank_adjoinOne_of_isGaussTuple` and the Case 1 chart `Singularity.Monomialization.exists_chart_isMonomial_aeval_caseOne`. Of Case 2 Lean proves only the chart, `Singularity.Monomialization.isMonomialChart_gaussChartTwo`.
+Lean: the claim that $a$ is transcendental is `Singularity.Monomialization.transcendental_of_isGaussTuple`, Case 1 is `Singularity.Monomialization.hasLM_adjoinOne_caseOne` and Case 2 is `Singularity.Monomialization.hasLM_adjoinOne_caseTwo`.
 
 *Proof.* *Idea of the proof.* Either no power of $|a|$ is a value of $F$, and then $a$ becomes a new monomial coordinate; or a power $a^N$ has the value of some $c \in F$, and then $a^N/c$ has transcendental residue and becomes a new residue coordinate. In both cases a toric refinement on the lattice of exponents of $(a, x)$ makes the given polynomials in $a$ monomials, with the dominant terms controlled by the Gauss property.
 

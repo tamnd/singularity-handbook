@@ -120,7 +120,7 @@ are multiples of the full monomial. Put $Z = 1$ if $a = \tau$, and $Z = f'(\tau)
 
 Node: SG0V10130M · Lean: none
 
-Lean: only Step 1 of the proof, without the monic condition, `Singularity.Algebra.EtalePair.instEtale` and `Singularity.Algebra.EtalePair.flat`.
+Lean: only Step 1 of the proof, without the monic condition, `Singularity.Algebra.EtalePair.instEtale` and `Singularity.Algebra.EtalePair.flat`, and the Newton iterates used in Step 4, `Singularity.Monomialization.exists_newton_iterate`.
 
 *Proof.* *Idea of the proof.* In all three parts the ring $R'$ is identified with the localization $S$ of $R[X]/(H)$ at $(\mathfrak m_R, X)$. This ring is flat over $R$ with residue field $\kappa(R)$, because $X$ is a simple root of $H$ modulo $\mathfrak m_R$. For ascent, regularity of $S$ and a dimension count give $S \cong R'$. For descent, the ring $R$ is not given; it is built from approximations of the data of $C'$, obtained by replacing $Z$ by a Newton iterate $Z_n \in K$ with $n$ large. Newton's lemma makes the error divisible by a high power of the full monomial, which is enough to recover $R_{C'}$ from $R[Z]$; faithful flatness then transports regularity and the monomial structure down to $K$. Part (c) is reduced to (b) by an explicit rescaling.
 
