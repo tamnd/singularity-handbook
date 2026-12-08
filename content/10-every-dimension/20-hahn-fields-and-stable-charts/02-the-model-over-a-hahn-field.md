@@ -106,7 +106,7 @@ A flow moves the local ring $R$ of a chart out of $R$. Already the torus flow $x
 
 Node: SG0V10200D · Lean: `Singularity.Charts.henselization`
 
-Lean: `Singularity.Charts.henselization`, with the Hensel closure `Singularity.Charts.hensClosure`.
+Lean: `Singularity.Charts.henselization`, with the Hensel closure `Singularity.Charts.hensClosure`. For $\Omega$ algebraically closed it agrees with the henselization of Definition 4.5.1, `Singularity.Charts.henselization_eq_henselizationIn`.
 
 The ring $\mathcal O$ is Hensel closed: the inverse of an element of absolute value $1$ has absolute value $1$, and a Hensel root $\vartheta$ over $\mathcal O$ has $|\vartheta| \le \max(|\vartheta_0|, |\vartheta - \vartheta_0|) \le 1$. So the intersection in (c) is over a nonempty family, and $D \subseteq \operatorname{Hens}(D) \subseteq \mathcal O$. In (d), $R$ is dominated by the valuation ring of $L$, so $R \subseteq \mathcal O$, and $|a_i| = 1$, so $R[a] \subseteq \mathcal O$. The units of $R$ are the elements of $R$ of absolute value $1$, because $\mathfrak m_R = R \cap \mathfrak m_L$. Lemma 20.2.6 (e) below shows that $\operatorname{Hens}(D)$ lies in the henselization of the field of fractions of $D$, so the Hensel closure is a ring version of the henselization, small enough to remember the chart. Section 4.5 defines the henselization of a valued field abstractly; Exercise 20.6.5 shows that $F^h$ is a henselization of $F$ in that sense, and we do not use this.
 

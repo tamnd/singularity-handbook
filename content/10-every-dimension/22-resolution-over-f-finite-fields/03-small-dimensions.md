@@ -18,7 +18,7 @@ In transcendence degree one every valuation of the kind that Statements M and F 
 
 Node: SG0V102206 · Lean: `Singularity.rankOneMonomializationRatRankOver_one`
 
-Lean: M_1(k) for every field $k$. F_1(k) is `Singularity.statementM_one_and_statementF_one`, and the more precise claim is `Singularity.isAffineModel_integralClosureModel`, `Singularity.integralClosureModel_le`, `Singularity.isDedekindDomain_of_trdeg_le_one` and `Singularity.centerLocalRing_eq_and_isDiscreteValuationRing`.
+Lean: M_1(k) for every field $k$. F_1(k) is `Singularity.statementM_one_and_statementF_one`, and the more precise claim is `Singularity.isAffineModel_integralClosureModel`, `Singularity.integralClosureModel_le`, `Singularity.isDedekindDomain_of_trdeg_le_one` and `Singularity.centerLocalRing_eq_and_isDiscreteValuationRing`. Over F-finite fields, $\mathrm{M}_1$ and $\mathrm{F}_1$ in the form of Section 22.1 are `Singularity.rankOneMonomializationFFiniteInDim_one` and `Singularity.approximateAdditiveFlowFFiniteInDim_one`.
 
 *Proof.* Step 1 (Statement F). This is Proposition 19.2.1.
 

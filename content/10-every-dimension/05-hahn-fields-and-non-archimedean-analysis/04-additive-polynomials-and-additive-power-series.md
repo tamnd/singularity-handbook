@@ -16,7 +16,9 @@ Throughout, $K$ is a field of characteristic $p$, and from Definition 5.4.3 on w
 
 **Definition 5.4.1 (additive polynomial, $p$-polynomial).** A polynomial $A \in K[T]$ is *additive* if $A(X + Y) = A(X) + A(Y)$ in $K[X, Y]$. A *$p$-polynomial* is a polynomial of the form $A = \sum_{i=0}^na_iT^{p^i}$ with $a_i \in K$; it is *separable* if $a_0 \ne 0$. The $p$-polynomials form a ring $K\{\tau\}$ under addition and composition, in which $\tau = T^p$ and the constant $a$ stands for $aT$; composition gives the rule $\tau \circ a = a^p\tau$.
 
-Node: SG0V10050M · Lean: none
+Node: SG0V10050M · Lean: `Singularity.IsAdditivePoly`
+
+Lean: `Singularity.IsAdditivePoly` and `Singularity.IsPPolynomial`. The ring $K\{\tau\}$ is not in Lean.
 
 A $p$-polynomial is additive because $(X + Y)^{p^i} = X^{p^i} + Y^{p^i}$, and it is $\mathbb F_p$-linear: $A(cX) = cA(X)$ for $c \in \mathbb F_p$, since $c^{p^i} = c$. Composition of additive polynomials is additive, and $K\{\tau\}$ is a noncommutative ring: $\tau \circ a = (aT)^p = a^pT^p$, while $a \circ \tau = aT^p$. The derivative of $A = \sum_ia_iT^{p^i}$ is the constant $a_0$. So a separable $p$-polynomial has no multiple roots.
 
@@ -31,6 +33,8 @@ A $p$-polynomial is additive because $(X + Y)^{p^i} = X^{p^i} + Y^{p^i}$, and it
 (c) Conversely, let $W \subseteq \bar K$ be a finite additive subgroup. Then $W$ is an $\mathbb F_p$-vector space, and $P_W = \prod_{w \in W}(T - w)$ is a separable $p$-polynomial of degree $\lvert W\rvert$. If $W$ lies in the separable closure $K^{\mathrm{sep}}$ of $K$ and is stable under $\operatorname{Gal}(K^{\mathrm{sep}}/K)$, then $P_W \in K[T]$.
 
 Node: SG0V10050N · Lean: none
+
+Lean: only part (a), `Singularity.isAdditivePoly_iff_isPPolynomial`, with the form over an infinite field `Singularity.isAdditivePoly_iff_eval_add`.
 
 The theorem is due to Ore [Ore33]; a modern account is in [Gos96, Chapter 1]. The condition $W \subseteq K^{\mathrm{sep}}$ in (c) cannot be dropped. Over $K = \mathbb F_p(s)$ the group $W = \mathbb F_p\,s^{1/p}$ is fixed pointwise by every automorphism of $\bar K$ over $K$, but $P_W = T^p - s^{(p-1)/p}T$, by the formula $\prod_{c \in \mathbb F_p}(T - cu) = T^p - u^{p-1}T$ proved below, and $s^{(p-1)/p} \notin K$.
 

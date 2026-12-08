@@ -69,7 +69,7 @@ The next lemma collects what the four conditions say about the ring and the coor
 
 Node: SG0V102003 · Lean: none
 
-Lean: only part (a), `Singularity.Charts.IsMonomialChart.card_y_eq_cork`.
+Lean: part (a), `Singularity.Charts.IsMonomialChart.card_y_eq_cork`, and part (b), `Singularity.Charts.IsMonomialChart.isRegularLocalRing`, `Singularity.Charts.IsMonomialChart.ringKrullDim_ring`, `Singularity.Charts.IsMonomialChart.isRegularSystemOfParameters`, `Singularity.Charts.IsMonomialChart.uniqueFactorizationMonoid` and `Singularity.Charts.IsMonomialChart.isUnit_iff`. Part (c) is not in Lean.
 
 *Proof.* (a) By (C2) and (C3), $r = \operatorname{rr}(L)$ and $s = s(L)$, so (C4) gives $c = \operatorname{trdeg}_kL - \operatorname{rr}(L) - s(L) = \operatorname{cork}(L)$.
 

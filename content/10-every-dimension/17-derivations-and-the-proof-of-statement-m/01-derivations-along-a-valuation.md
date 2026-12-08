@@ -81,7 +81,9 @@ The proof does not ask whether $F(g)/F$ has defect: it uses only that conjugates
 $$B_i = K_g\max\big(\varrho_i^{-1}\max_{0 \le j < d}|g|^j,\ \max_{1 \le j < d}|g|^{j-1}|\partial_ig|\big).$$
 In particular, if $\varrho_i > 0$ for every $i$, then $L$ has bounded derivations.
 
-Node: SG0V101706 · Lean: `Singularity.Monomialization.BoundedOfPositiveDistances`
+Node: SG0V101706 · Lean: none
+
+Lean: the bound for one coordinate, without the explicit constant $B_i$, is `Singularity.Monomialization.exists_bound_partialDerivative`, and the last claim is `Singularity.Monomialization.hasBoundedDerivations_of_coordinateDistance_pos`.
 
 *Idea of the proof.* On the field $C_i(t_i)$, which contains $k(t)$, Lemma 17.1.4 bounds $d/dt_i$ by $\varrho_i^{-1}$. A bounded derivation extends by continuity to the closure, which contains the henselization $k(t)^h$. Over the henselian field $k(t)^h$, Lemma 17.1.5 carries the bound to $k(t)^h(g) \supseteq L$. Uniqueness of extensions of derivations along separable extensions identifies every derivation that appears with $\partial_i$.
 
