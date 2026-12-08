@@ -38,6 +38,8 @@ Their fixed fields $K^Z \subseteq K^T \subseteq K^V$ are the *decomposition fiel
 
 Node: SG0V10040Q · Lean: none
 
+Lean: only $G^V$ and $K^V$, `Singularity.Monomialization.ramificationGroup` and `Singularity.Monomialization.ramificationField`. The groups $G^Z$ and $G^T$ and their fixed fields are not defined in the Lean project.
+
 The groups are subgroups of $G$, and $G^V \subseteq G^T$: for $a \in \mathcal O_w$, $w(\sigma a - a) > w(a) \ge 0$. If $(K, v)$ is henselian, then $G^Z = G$. The condition defining $G^V$ says that $\sigma a/a$ has residue $1$ for every $a \ne 0$.
 
 *Example.* Let $K = k((x))$ with $k$ of characteristic $p$, and $L = K(\vartheta)$ with $\vartheta^p - \vartheta = x^{-1}$, the finite level of E3. Then $G = G^V \cong \mathbb Z/p$ and $L/K$ is wild (Example 4.5.6).
@@ -62,6 +64,8 @@ The three layers of a Galois extension of a henselian field are described by the
 
 Node: SG0V10040M · Lean: none
 
+Lean: only the parts that Corollary 4.5.5 uses, stated as the named input `Singularity.Monomialization.RamificationTheory`, which is not proved.
+
 In words: the inertia field collects the separable part of the residue extension without changing the value group; the ramification field adds the part of the value group extension of order prime to $p$ without changing the residue field; and what remains has $p$-power degree, $p$-power index and purely inseparable residue extension. In residue characteristic $0$ the last layer is trivial. In residue characteristic $p$ the defect, if any, sits in $L/K^V$, as the next two corollaries make precise.
 
 **Corollary 4.5.4 (tame extensions are defectless).** Let $(K, v)$ be henselian and $L/K$ a finite tame Galois extension. Then $[L : K] = ef$, the ramification index $e$ is prime to the residue characteristic, and $\kappa_w/\kappa_v$ is separable.
@@ -72,7 +76,7 @@ Node: SG0V10040N · Lean: none
 
 **Corollary 4.5.5 (Ostrowski).** Theorem 4.4.4 holds: if $(K, v)$ is henselian with residue characteristic exponent $p$ and $L/K$ is finite, then $d(L/K)$ is a power of $p$.
 
-Node: SG0V10040G · Lean: `Singularity.Monomialization.OstrowskiLemma`
+Node: SG0V10040G · Lean: `Singularity.Monomialization.exists_defect_eq_pow_of_isHenselian`
 
 *Proof.* Recall that $d(L/K) \ge 1$ for every finite extension, and that a rational number at least $1$ that is a quotient of two powers of $p$ is itself a power $p^\nu$ with $\nu \ge 0$. If $p = 1$, then $K$ has characteristic $0$, Step 1 below is empty, and every power of $p$ equals $1$.
 
