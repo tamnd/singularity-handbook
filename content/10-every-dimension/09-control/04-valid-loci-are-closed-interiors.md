@@ -18,7 +18,9 @@ We keep the setting of Section 9.2: $(X, \pi)$ is a boundary pair over an F-fini
 $$\mathrm{Val}(I) = \{w \in \mathcal L : I \rhd_w \mathcal O_X\}, \qquad \mathrm{Vis}_I(J) = \{w \in \mathcal L : I \rhd_w J\}.$$
 For a subset $S \subseteq \mathcal L$ we write $S^\circ$ for its interior in $\mathcal L$.
 
-Node: SG0V10090K · Lean: none
+Node: SG0V10090K · Lean: `Singularity.validLocus`
+
+Lean: the valid locus is `Singularity.validLocus` and the visible set is `Singularity.visibleSet`, with $\mathrm{Vis}_I(\mathcal O_X) = \mathrm{Val}(I)$ and $\mathrm{Vis}_I(J) \subseteq \mathrm{Val}(I)$ as `Singularity.visibleSet_top` and `Singularity.visibleSet_subset_validLocus`.
 
 By Proposition 9.2.5(4), $\mathrm{Val}(I)$ is the set of points whose centre on $X_I$ is log regular, and $\mathrm{Val}(I) = \mathrm{Vis}_I(\mathcal O_X)$. By Proposition 9.2.5(5), $\mathrm{Vis}_I(J) \subseteq \mathrm{Val}(I)$ for every admissible $J$: a model sees nothing at a point where it is not log regular. The words come from the patching argument, where a model is "valid" where it can be used at all, and "sees" an ideal where it has done all the work that the ideal needs.
 
@@ -33,6 +35,8 @@ By Proposition 9.2.5(4), $\mathrm{Val}(I)$ is the set of points whose centre on 
 (b) $\mathrm{Val}(I)$ need not be open in $\mathcal L$. For $(X, \pi) = (\mathbb A^2, (xy(x + y)))$ and $I = \mathcal O$, the set $\mathrm{Val}(\mathcal O)$ is the set of points of $\mathcal L$ not centred at the origin, and the point $w_0 = e^{-\operatorname{ord}_x}$, centred at the generic point of the line $V(x)$, lies in $\mathrm{Val}(\mathcal O)$ but not in its interior.
 
 Node: SG0V10090M · Lean: none
+
+Lean: part (a), given `Singularity.KatoChartNear` (Appendix A.3.2) and `Singularity.LogPBasisAt` (Step 2 of the proof of Theorem 9.1.4): $U$ is open, `Singularity.isOpen_logRegularLocus_comap`, $\mathrm{Val}(I) = \operatorname{red}_{X_I}^{-1}(U)$, `Singularity.validLocus_eq_setOf_liesOver`, and $\mathrm{Val}(I)$ is closed, `Singularity.isClosed_validLocus`. Part (b) is not in Lean.
 
 *Proof.* (a) The scheme $X_I$ is normal, integral and of finite type over $k$, so $U$ is open by Proposition 9.1.2(a). By Proposition 9.2.5(4), $w \in \mathrm{Val}(I)$ if and only if the local ring of $\operatorname{red}_{X_I}(w)$ is log regular, that is, $\operatorname{red}_{X_I}(w) \in U$. The tube of the open set $U$ is closed in $\mathcal L$ by Proposition 7.3.8(2), applied to the model $X_I \to X$.
 

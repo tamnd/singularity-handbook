@@ -152,6 +152,8 @@ Then $(l, T)$ is a terminal pair for $K$, $l \subseteq K^h$, and $\operatorname{
 
 Node: SG0V10170V · Lean: none
 
+Lean: for $\Omega$ algebraically closed, a terminal pair $(l, y_c)$ with $l = k(x, y_1, \dots, y_{c-1}, W, \theta_0)$ for some $\theta_0 \in K^h$, $l \subseteq K^h$ and $\operatorname{cork}(l) = c - 1$, `Singularity.Monomialization.exists_isTerminalPair_of_isMonomialChart`. That $\theta_0$ is the Hensel root of $G_0$ near $\theta$ and separable algebraic over $k(W)$ is not stated.
+
 *Proof.* Let $n = \operatorname{trdeg}_kK$ and $z = (z_1, \dots, z_n) = (x, y, W)$. By (C4), $c = \operatorname{cork}(K) \ge 1$, so the coordinate $y_c$ exists. The elements of $R$ have absolute value at most $1$, because $R$ is dominated by $\mathcal O_K$ (Definition 13.1.3), and $z_1, \dots, z_n, \theta \in R$.
 
 Step 1 (two estimates). Let $h \in k[z]$ be a coefficient of $G$ and $h_0 = h(0, 0, W)$ the coefficient of $G_0$ in the same degree. Then $h - h_0$ lies in the ideal $(x, y)k[z]$, so it is a finite sum of products of one of the $x_i$ or $y_j$ with an element of $k[z]$. Each $x_i$ and $y_j$ lies in $\mathfrak m_R$ by (C1), so it has absolute value less than $1$, and each element of $k[z]$ has absolute value at most $1$. By the ultrametric inequality $|h - h_0| < 1$. The coefficients of $G' - G_0'$ are integer multiples of those of $G - G_0$, so they also have absolute value less than $1$. Hence for every $u \in \Omega$ with $|u| \le 1$:

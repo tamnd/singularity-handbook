@@ -174,6 +174,8 @@ has leading term $(1 - \zeta_j^{-1})x^{q_j}$, with $1 - \zeta_j^{-1} \ne 0$ in $
 $$G = \sum_{m \ge 1}\tfrac{1}{\ell_m}\mathbb Z \subseteq \mathbb Q,$$
 the group of rationals $a/b$ with $b$ a product of distinct primes different from $p$. We show $\Gamma_v = G$, and then compute the Frobenius numbers.
 
+Lean: for the corank one point in $\kappa((x^{\mathbb R}))$ with $\kappa$ algebraically closed, $\Gamma_v = G$ is `Singularity.CorankOne.values_eq`, with $\Gamma_v \subseteq G$ as `Singularity.CorankOne.order_ev_mem` and $G \subseteq \Gamma_v$ through `Singularity.CorankOne.expo_mem_values`, and $\kappa_v = k$ is `Singularity.CorankOne.leadingCoeff_ev_mem`, which says that every nonzero element of $K$ has its leading coefficient in $k$. The invariants computed from these, $G/pG \cong \mathbb F_p$, $e'(v) = 1$, $\delta(v) = 1$ and the defect of $K/K^p$, are not in Lean.
+
 *$\Gamma_v \subseteq G$.* Since $G$ is a subgroup of $\mathbb R$, the Hahn field $k((x^G))$ is a field with value group $G$ and residue field $k$ (Theorem 5.1.4). It contains $x$ and $y$, whose exponents $1$ and $q_m$ lie in $G$. So $K \subseteq k((x^G))$, and $\Gamma_v \subseteq G$. The same inclusion shows $\kappa_v = k$.
 
 *$G \subseteq \Gamma_v$.* We show by induction on $N \ge 0$ that $\frac{1}{\ell_1}, \dots, \frac{1}{\ell_N} \in \Gamma_v$; together with $v(x) = 1$ this gives $G \subseteq \Gamma_v$. For $N = 0$ there is nothing to show. Assume the claim for $N$. From the distances computed in Example 19.2.7,
