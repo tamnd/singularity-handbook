@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.19] - 2026-12-08
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.13. Proposition 13.2.4 is proved in Lean. Both inequalities of Theorem 16.4.6 are proved, and its last sentence on monomial charts is not, so the node is partial. Theorem 5.4.2 is proved except the claim that P_W lies in K[T] for a Galois stable W. The Lean lines of 6.2.11, 13.3.4, 16.4.2 and 17.4.2 name the new partial Lean results; these results stay highlighted.
+
 ## [0.15.18] - 2026-12-08
 
 ### Changed
