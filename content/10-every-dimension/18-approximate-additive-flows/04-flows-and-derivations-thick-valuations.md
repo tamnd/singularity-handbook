@@ -22,7 +22,9 @@ Throughout, $K$ is a field of characteristic $p$ with a nontrivial rank one abso
 
 (c) if $\theta$ is iterative, $m_0$ is a power of $p$.
 
-Node: SG0V10180H · Lean: none
+Node: SG0V10180H · Lean: `Singularity.HasseSchmidtMap.leadingDerivation_ne_zero`
+
+Lean: the bound is `Singularity.HasseSchmidtMap.leadingDerivation_le` and the iterative case is `Singularity.HasseSchmidtMap.IsIterative.leadingIndex_eq_pow`.
 
 *Proof.* (a) The map $\theta_{m_0}$ is additive. In the Leibniz formula
 $$\theta_{m_0}(gh) = \sum_{i + j = m_0}\theta_i(g)\theta_j(h)$$
@@ -39,6 +41,8 @@ The leading coefficient need not be $\theta_1$. The Frobenius twist of Lemma 18.
 **Corollary 18.4.2 (flows give bounded derivations).** Let $\theta$ be an approximate flow of radius $\Lambda$ on $K$, and let $m_0$ be its leading index. Then $D = \theta_{m_0}$ is a nonzero derivation of $K$ with $|Dg| < \Lambda^{-m_0}|g|$ for all $g \in K^\times$. If $\theta$ is iterative, $m_0$ is a power of $p$.
 
 Node: SG0V10180J · Lean: none
+
+Lean: only the form with an unnamed index m0, `Singularity.exists_boundedDerivation_of_approxFlow`.
 
 *Proof.* The identity fails (F3), so $\theta \ne \mathrm{id}$, and $m_0$ is defined. By Proposition 18.4.1, $D$ is a nonzero derivation, and (F1) at $m = m_0$ is the bound. The last claim is Proposition 18.4.1(c). $\square$
 

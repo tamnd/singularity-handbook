@@ -215,7 +215,7 @@ At the corank one point the outline is visible. The flow is the translation alon
 
 **Question 19.3.4 (positive distance).** Let $k$ be F-finite, let $K/k$ be a separable function field of transcendence degree $n \ge 2$ with a valuation $v$ to which Statement F applies, embedded isometrically in $\hat\Omega$ (Theorem 5.2.5(a)). Is there a separating transcendence basis $x_1, \dots, x_{n-1}, y$ of $K/k$ with $\operatorname{dist}(y, C) > 0$, where $C$ is the closure of the algebraic closure of $k(x_1, \dots, x_{n-1})$ in $\hat\Omega$?
 
-Node: SG0V10190D · Lean: none
+Node: SG0V10190D · Lean: `Singularity.QuestionPositiveDistance`
 
 For $n = 2$ a positive answer gives hypotheses (a) and (b) of Theorem 19.2.6, by part (iii) of the remark after it, and leaves only the descent of item 2. The answer is yes for the corank one point (Example 19.2.7).
 
@@ -223,11 +223,13 @@ We call an approximate additive flow $\theta$ of radius $\Lambda$ on a function 
 
 **Question 19.3.5 (overconvergence).** Let $k$ be perfect, and let $K/k$ be a function field with a valuation $v$ to which Statement F applies. Is every approximate additive flow on $K$ overconvergent?
 
-Node: SG0V10190E · Lean: none
+Node: SG0V10190E · Lean: `Singularity.QuestionOverconvergent`
 
 **Question 19.3.6 (no flows at Abhyankar points).** Let $v$ be a thick rank one valuation of a function field $K/k$, trivial on $k$, with $\operatorname{cork}(v) = 0$. Is it true that $K$ has no approximate additive flow of any radius?
 
-Node: SG0V10190F · Lean: none
+Node: SG0V10190F · Lean: `Singularity.QuestionAbhyankarNoFlow`
+
+Lean: stated as `Singularity.QuestionAbhyankarNoFlow`, for F-finite k.
 
 The evidence is of two kinds. In transcendence degree one, for $(k(x), \operatorname{ord}_x)$ with $k$ perfect, the translation has an attained radius (Example 18.5.1), and so does every Hasse-Schmidt map with $\theta(x) \in k(x)[t]$ (Exercise 19.5.8); such a map is determined by $\theta(x)$, by Theorem 18.2.4 and Lemma 18.2.3, so this covers the maps that satisfy (F5) for the $p$-basis $\{x\}$. In every dimension, an Abhyankar point has an orthogonal $p$-basis, and no translation along one of its members is an approximate flow (the example after Proposition 19.3.3). A proof would have to treat Hasse-Schmidt maps that are not translations along an orthogonal $p$-basis, and we know no way to reduce to them.
 

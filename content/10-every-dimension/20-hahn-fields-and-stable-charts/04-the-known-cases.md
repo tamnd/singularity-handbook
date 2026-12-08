@@ -66,7 +66,9 @@ The next proposition is formal, and its point is that the hypothesis of Statemen
 
 **Proposition 20.4.3 (images inherit LM at all embeddings).** Let $K_0$ be a field finitely generated over $k$ that has LM at all embeddings, and let $Q \colon K_0 \to \hat\Omega$ be a $k$-embedding. Then $Q(K_0)$ is finitely generated over $k$, $\operatorname{trdeg}_kQ(K_0) = \operatorname{trdeg}_kK_0$, and $Q(K_0)$ has LM at all embeddings.
 
-Node: SG0V10200R · Lean: none
+Node: SG0V10200R · Lean: `Singularity.Charts.HasLMAtAllEmbeddings.image`
+
+Lean: the other parts are `Singularity.Charts.fg_fieldRange` and `Singularity.Charts.trdeg_fieldRange`.
 
 *Proof.* The map $Q$ is a $k$-isomorphism of $K_0$ onto $Q(K_0)$, so $Q(K_0)$ is generated over $k$ by the images of generators of $K_0$, and the transcendence degrees agree. Let $Q' \colon Q(K_0) \to \hat\Omega$ be a $k$-embedding. Then $Q' \circ Q$ is a $k$-embedding of $K_0$, so its image $Q'(Q(K_0))$, with the restricted absolute value, has LM by the hypothesis on $K_0$. As $Q'$ was arbitrary, $Q(K_0)$ has LM at all embeddings. $\square$
 

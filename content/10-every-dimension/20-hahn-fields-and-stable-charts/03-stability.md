@@ -40,7 +40,9 @@ A toric refinement replaces the monomial coordinates of a chart by Laurent monom
 
 The matrix $M$ is the *exponent matrix* of $C'$, and $N = M^{-1}$, which has integer entries because $\det M = \pm1$, gives $z'_j = \prod_iz_i^{N_{ji}}$.
 
-Node: SG0V10200K · Lean: none
+Node: SG0V10200K · Lean: `Singularity.Charts.IsToricRefinement`
+
+Lean: `Singularity.Charts.IsToricRefinement`, with the refined chart `Singularity.Charts.Chart.refine`.
 
 In row notation $z^m = z'^{mM}$ for $m \in \mathbb Z^r$, so $M$ is a change of basis of the lattice of exponents. Lemma 20.3.3 (a) shows that $\kappa(R') = \kappa(R)$, so $w' = w$ always satisfies (T3); the other choices of $w'$ are allowed so that the residue coordinates can be changed together with the ring. For $M$ the identity matrix and $w' = w$ we get $C' = C$, since then $R[z'] = R$ and its centre is $\mathfrak m_R$.
 
@@ -58,7 +60,9 @@ In row notation $z^m = z'^{mM}$ for $m \in \mathbb Z^r$, so $M$ is a change of b
 
 (d) If a generic flow $g$ over $(L, a)$ is stable at $C$, then it is stable at $C'$.
 
-Node: SG0V10200M · Lean: none
+Node: SG0V10200M · Lean: `Singularity.Charts.IsStableAt.toricRefinement`
+
+Lean: (a) is `Singularity.Charts.IsToricRefinement.isMonomialChart` with the other parts in the same file, (b) is `Singularity.Charts.IsStableAt.symm_isGenericFlow` and (c) is `Singularity.Charts.IsToricRefinement.isStableAt`.
 
 *Proof.* (a) Let $B$ be an affine model with $R = R_B$. Then $B' = B[z']$ is an affine model of $L$: it is finitely generated over $k$, its elements have absolute value at most $1$ because $|z'_j| < 1$, and its fraction field is $L$. Every element of $R[z']$ is $f/v$ with $f \in B[z']$ and $v \in B$, $|v| = 1$, so $R' = \{f/u : f, u \in B',\ |u| = 1\} = R_{B'}$, the local ring at the centre of an affine model.
 

@@ -43,7 +43,7 @@ The open steps concern the radius as a function of the field and of the embeddin
 
 **Question 21.3.1 (positive radii).** Let $k$ be F-finite and let $K \subseteq \hat\Omega$ be a subfield finitely generated over $k$, full, with local monomialization at all embeddings. Does every coordinate translation of a regular local chart of $K$ have positive radius?
 
-Node: SG0V102108 · Lean: none
+Node: SG0V102108 · Lean: `Singularity.QuestionRadiusPos`
 
 The field of Worked example 18.4.6 shows that the radius can be $0$ (Section 21.1). Whether that field is full is not decided in this book, so it is not known to be a counterexample.
 
@@ -118,7 +118,9 @@ The flows cause no difficulty in this direction. A generic flow over $k$ is near
 
 **Question 21.3.2 (from perfect to F-finite).** Let $k$ be finitely generated of transcendence degree $r$ over a perfect field $F$. Does $\mathrm C^{\mathrm{perf}}_{n + r}$ imply $\mathrm C_n(k)$? Does $\mathrm C^{\mathrm{perf}}_n$ imply $\mathrm C_n$?
 
-Node: SG0V102109 · Lean: none
+Node: SG0V102109 · Lean: `Singularity.QuestionShift`
+
+Lean: stated as `Singularity.QuestionShift` and `Singularity.QuestionPerfectToFFinite`.
 
 For this reason Chapter 22 assumes $\mathrm C_n(k)$ for the given F-finite field $k$ and not for its perfect subfield.
 
@@ -128,7 +130,7 @@ The question raised in Part 3, about the refinement step in corank $0$, is the f
 
 **Question 21.3.3 (stable refinement at an Abhyankar point).** Let $K \subseteq \hat\Omega$ be a subfield finitely generated over $k$ of corank $0$, let $a$ be a Gauss tuple of radius $1$ over $K$, let $C$ be a monomial chart of $K$, and let $g_1, \dots, g_q$ be generic flows over $(K, a)$, each with a group law. Is there a monomial chart $C'$ of $K$ dominating $C$ at which every $g_t$ is stable?
 
-Node: SG0V10210A · Lean: none
+Node: SG0V10210A · Lean: `Singularity.QuestionStableRefinement`
 
 For torus flows the answer is yes, with $C'$ given by Theorem 20.4.1 (Proposition 21.2.1).
 

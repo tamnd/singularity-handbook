@@ -48,6 +48,8 @@ Two properties of $\hat\Omega$ are used again and again. The first lets us move 
 
 Node: SG0V10200B · Lean: `Singularity.Charts.IsGaussTuple`
 
+Lean: `Singularity.Charts.IsGaussTuple`, and largeness of the model in (b) is `Singularity.Charts.IsLarge`.
+
 A Gauss tuple $a$ of radii $c$ over $F$ has $|a^d| = c^d$ for every $d \in \mathbb N^N$, and its entries are algebraically independent over $F$, since $P(a) \ne 0$ for $P \ne 0$. The absolute value it induces on $F(a)$ is the Gauss absolute value of radii $c$. A Gauss tuple over $F$ is a Gauss tuple over every subfield of $F$. In part (b), the bound on the transcendence degree cannot be dropped from (i): Remark 5.2.8 (2) gives an isometric $k$-embedding of $\kappa$ into itself that is not onto, and it does not extend.
 
 *Examples.* Let $L = k(x)$ with $x = t$. An element $\omega \in \kappa$ transcendental over $k$ is a Gauss tuple of radius $1$ over $L$, by Theorem 5.2.6, since the leading coefficients of the elements of $L$ lie in $k$. The element $t^{\sqrt 2}$ is a Gauss tuple of radius $e^{-\sqrt 2}$ over $L$: for $P = \sum_dP_dY^d$ over $L$, the terms $P_dt^{d\sqrt 2}$ have the values $v(P_d) + d\sqrt 2$, which are pairwise distinct because $v(P_d) \in \mathbb Z$ and $\sqrt 2$ is irrational, so $|P(t^{\sqrt 2})| = \max_d|P_d|e^{-d\sqrt 2}$. By Proposition 20.2.4 below, $\hat\Omega$ is large over $k$.
@@ -104,6 +106,8 @@ A flow moves the local ring $R$ of a chart out of $R$. Already the torus flow $x
 
 Node: SG0V10200D · Lean: `Singularity.Charts.henselization`
 
+Lean: `Singularity.Charts.henselization`, with the Hensel closure `Singularity.Charts.hensClosure`.
+
 The ring $\mathcal O$ is Hensel closed: the inverse of an element of absolute value $1$ has absolute value $1$, and a Hensel root $\vartheta$ over $\mathcal O$ has $|\vartheta| \le \max(|\vartheta_0|, |\vartheta - \vartheta_0|) \le 1$. So the intersection in (c) is over a nonempty family, and $D \subseteq \operatorname{Hens}(D) \subseteq \mathcal O$. In (d), $R$ is dominated by the valuation ring of $L$, so $R \subseteq \mathcal O$, and $|a_i| = 1$, so $R[a] \subseteq \mathcal O$. The units of $R$ are the elements of $R$ of absolute value $1$, because $\mathfrak m_R = R \cap \mathfrak m_L$. Lemma 20.2.6 (e) below shows that $\operatorname{Hens}(D)$ lies in the henselization of the field of fractions of $D$, so the Hensel closure is a ring version of the henselization, small enough to remember the chart. Section 4.5 defines the henselization of a valued field abstractly; Exercise 20.6.5 shows that $F^h$ is a henselization of $F$ in that sense, and we do not use this.
 
 *Example.* Let $p \ne 2$, $x = t$ and $D = k[x]_{(x)}$. The binomial series $\vartheta = \sum_{n \ge 0}\binom{1/2}{n}x^n$ has coefficients in $\mathbb Z[\frac12]$, which maps to $\mathbb F_p$, and it satisfies $\vartheta^2 = 1 + x$ in $k[[x]] \subseteq \hat\Omega$, because the identity $(\sum_n\binom{1/2}{n}X^n)^2 = 1 + X$ holds in $\mathbb Z[\frac12][[X]]$. So $\vartheta$ is a root of the monic $G = Z^2 - (1 + x) \in D[Z]$, with $|\vartheta - 1| = e^{-1} < 1$ and $|G'(\vartheta)| = |2\vartheta| = 1$. Hence $\sqrt{1 + x} = \vartheta$ is a Hensel root over $D$ and lies in $\operatorname{Hens}(D)$.
@@ -123,6 +127,8 @@ The ring $\mathcal O$ is Hensel closed: the inverse of an element of absolute va
 (e) Let $F$ be the field of fractions of $D$. Then $\operatorname{Hens}(D) \subseteq F^h \cap \mathcal O$.
 
 Node: SG0V10200E · Lean: none
+
+Lean: only (a) to (c), `Singularity.Charts.hensClosure_mono`, `Singularity.Charts.map_hensClosure` and `Singularity.Charts.isHenselClosed_hensClosure`.
 
 *Proof.* (a) Every Hensel closed subring that contains $D'$ contains $D$, so the intersection defining $\operatorname{Hens}(D)$ is taken over a larger family than the one defining $\operatorname{Hens}(D')$.
 
@@ -176,7 +182,9 @@ Over a perfect field an isometric automorphism near the identity on $k$ fixes $k
 
 (b) Let $g$ be a generic flow over $(L, a)$ with $|g(f) - f| \le \vartheta|f|$ for all $f \in L$, for some $\vartheta < 1$. Then $g$ has the group law with constant $0$, and in fact with every constant $c \in L^N$ with $|c_i| \le 1$.
 
-Node: SG0V10200G · Lean: none
+Node: SG0V10200G · Lean: `Singularity.Charts.IsTorusFlow.hasGroupLaw`
+
+Lean: (a) is also `Singularity.Charts.IsTorusFlow.moves_eqOn`, and (b) is `Singularity.Charts.hasGroupLaw_of_near` and `Singularity.Charts.areNear_of_moves`.
 
 *Proof.* (a) Let $j_1, j_2, j_3$ be the automorphisms used for $Q_1$, $Q_2$ and $Q_3$: $j_1|_L$ and $j_3|_L$ are the identity, $j_2|_L = Q_1$, $j_1(a) = a'$, $j_2(a) = a''$ and $j_3(a) = a' *_{e_l} a''$. Let $f \in L_0$ or $f = T_{i'}$ with $i' \ne i$. Then $g(f) = f$, so $Q_1(f) = j_1(f) = f$, $Q_2(f) = j_2(f) = Q_1(f) = f$ and $Q_3(f) = j_3(f) = f$. For $T_i$, $$Q_1(T_i) = j_1(T_i(1 + a_l)) = T_i(1 + a'_l), \qquad Q_2(T_i) = j_2(T_i)\,j_2(1 + a_l) = Q_1(T_i)(1 + a''_l) = T_i(1 + a'_l)(1 + a''_l),$$ and $Q_3(T_i) = T_i(1 + a'_l + a''_l + a'_la''_l)$, which is the same element. The field embeddings $Q_2$ and $Q_3$ agree on $L_0$ and on $T_1, \dots, T_j$, so they agree on $L$.
 
