@@ -59,7 +59,9 @@ $$a_i = \sum_{m \ge 0}t_{i+m+1}^{p^{m+1}}\,s^{(p^m - 1)/(p - 1)} \in L[[s]].$$
 
 (c) $C_K(\{s, a_0\})$ is an own-hull field of infinite $p$-degree, and $K$ is not in class (FU).
 
-Node: SG0V10230G · Lean: none
+Node: SG0V10230G · Lean: `Singularity.not_isFU_laurent`
+
+Lean: part (a) is `Singularity.InfLaurent.a_eq`, part (b) is `Singularity.InfLaurent.mem_of_isSeparablyPlaced` and `Singularity.InfLaurent.not_isFFiniteField_of_isSeparablyPlaced`, and part (c) is `Singularity.InfLaurent.isOwnHull_sepHull`, `Singularity.InfLaurent.not_isFFiniteField_sepHull` and `Singularity.not_isFU_laurent`.
 
 *Proof.* The exponents $(p^m - 1)/(p - 1) = 1 + p + \dots + p^{m-1}$ are nonnegative integers that increase strictly with $m$, so $a_i$ is a well defined power series.
 
@@ -125,9 +127,9 @@ Proposition 23.3.2 and Theorem 23.3.3 together determine what is left.
 
 **Theorem 23.3.7 (the exact gap).** Let $n \ge 0$ and assume $\mathrm{Res}_n(k)$ for every F-finite field $k$ of characteristic $p$. Then $\mathrm{Res}_n(K)$ holds for every field $K$ of characteristic $p$ if and only if it holds for every own-hull field $K$ of characteristic $p$ with $[K : K^p] = \infty$. Such fields exist: $C_K(\{s, a_0\})$ of Theorem 23.3.3 is one.
 
-Node: SG0V10230J · Lean: none
+Node: SG0V10230J · Lean: `Singularity.resolution_iff_ownHull_infinite`
 
-Lean: the equivalence, with the cited results A.6.1 to A.6.5 as hypotheses, is `Singularity.resolution_iff_ownHull_infinite`. The last sentence, that such fields exist, is not in Lean.
+Lean: the equivalence, with the cited results A.6.1 to A.6.5 as hypotheses, is `Singularity.resolution_iff_ownHull_infinite`, and the last sentence is `Singularity.exists_isOwnHull_not_isFFiniteField`.
 
 *Proof.* The "only if" direction is clear. For "if", by Proposition 23.3.2(d) it suffices to prove $\mathrm{Res}_n(E)$ for every own-hull field $E$. If $[E : E^p] = \infty$ this is the assumption. Otherwise $E$ is F-finite and $\mathrm{Res}_n(E)$ is the hypothesis of the theorem. The last sentence is Theorem 23.3.3(c). $\square$
 

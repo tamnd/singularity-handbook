@@ -138,9 +138,9 @@ The proposition does not say that every finitely generated extension of a field 
 **Worked example 23.2.8 (computing $K_{B_0}$).** Let $L = \mathbb F_p(t_1, t_2, \dots)$, $K = L((s))$, $N \ge 0$ and $B_0 = \{s, t_1, \dots, t_N\}$. We show that
 $$K_{B_0} = \mathbb F_p(t_1, \dots, t_N)((s)).$$
 
-Node: SG0V10230M · Lean: none
+Node: SG0V10230M · Lean: `Singularity.InfLaurent.pClosure_closureBasis`
 
-Lean: parts (ii) and (iii) and the equality $K_{B_0} = \mathbb F_p(t_1, \dots, t_N)((s))$ are `Singularity.InfLaurent.closure_pow_eq`, `Singularity.InfRatFun.iInf_closure_pow_eq` and `Singularity.InfLaurent.pClosure_closureBasis`. Part (i) is proved only for $N = 0$, `Singularity.InfLaurent.isPIndependent_s`.
+Lean: part (i) is `Singularity.InfLaurent.isPIndependent_closureBasis`, parts (ii) and (iii) are `Singularity.InfLaurent.closure_pow_eq` and `Singularity.InfRatFun.iInf_closure_pow_eq`, and the equality $K_{B_0} = \mathbb F_p(t_1, \dots, t_N)((s))$ is `Singularity.InfLaurent.pClosure_closureBasis`.
 
 *(i) $B_0$ is $p$-independent in $K$.* We have $K^p = L^p((s^p))$. Consider a relation $\sum_{j,\beta}g_{j\beta}^ps^jt^\beta = 0$ with $g_{j\beta} \in K$, where $0 \le j < p$ and $\beta$ runs over the exponents in $t_1, \dots, t_N$ with entries less than $p$. Write $g_{j\beta}^p = \sum_mc_{j\beta m}^ps^{pm}$ with $c_{j\beta m} \in L$. The coefficient of $s^{pm+j}$ in the relation is $\sum_\beta c_{j\beta m}^pt^\beta = 0$, an identity in $L$. By Theorem 3.2.4(a), $t_1, \dots, t_N$ are $p$-independent in $L$, so all $c_{j\beta m}$ vanish, and all $g_{j\beta} = 0$.
 
