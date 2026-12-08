@@ -98,7 +98,9 @@ If $p \ne 2$ the polygon has slopes $0$, $1$ and $2$, with breaks at $\log\rho =
 - the boundary ideal is $\pi\mathcal O_{X'}$;
 - the chain consists of the extensions $\theta'_i$ of the flows of $c$ with $\theta'_i(t) = t$, with the radii $\Lambda_i$, followed by the flow $\phi$ with $\phi(t) = t$ and $\phi(g) = \theta(g)|_{\varepsilon \mapsto t\varepsilon}$ for $g \in K$, that is $\phi_m(g) = t^m\theta_m(g)$, with radius $r$.
 
-Node: SG0V10110T · Lean: none
+Node: SG0V10110T · Lean: `Singularity.LinkFrame.roundFrame`, `Singularity.LinkFrame.isStable_roundFrame_of_le_criticalRadius`
+
+Lean: the round frame is `Singularity.LinkFrame.roundFrame`, on $X \times \mathbb A^1$ written as the cube frame of one variable, with the flow $\phi$ as `Singularity.LinkFrame.roundFlow`. The stability of $J\mathcal O_{X'}$ when $r \le \rho_J(z_0)$ everywhere, in the paragraph after the check below, is `Singularity.LinkFrame.isStable_roundFrame_of_le_criticalRadius`.
 
 We check that $A(\theta, r)$ is a link frame. The graded pair is that of the cube frame $A_{\{v\}}$ for one variable, so it is a graded pair with invertible boundary (Definition 11.1.7), and by Proposition 11.2.3(1), $n(A(\theta, r)) = n(A)$ and $j(A(\theta, r)) = j(A) + 1$. The flows $\theta'_i$ are those of $A_{\{v\}}$, and (C1) to (C3) hold for them by the argument after Definition 11.1.7, which does not use the later flows. The map $\phi$ is the composite of the extension of $\theta$ to $K[t]$ fixing $t$ with the substitution $\varepsilon \mapsto t\varepsilon$, a ring homomorphism $K[t] \to K[t][[\varepsilon]]$ that sends a nonzero $h$ to a series with constant term $h$; so it extends to $K(t)$, as in Definition 11.1.7. Condition (C1): for $g \in K_\ell$, $\phi_m(gt^a) = \theta_m(g)t^{a + m} \in K_{\ell + m\chi}t^{a + m}$, so $\phi$ has character $(\chi, 1)$. For (C2) and (C3) let $z$ be a link point of $A(\theta, r)$ with centre $x'$ over $x \in X$, and $z_0$ the restriction of $z$ to $\mathcal O_{X,x}$, a point of $\mathcal L(A)$. For $P = \sum_ap_at^a$ with $p_a \in \mathcal O_{X,x}$,
 $$
@@ -134,9 +136,11 @@ This is part (f) of Statement P. When $m(A) = 0$, every point $z \in V(\pi)$ has
 - $\pi_Z$ is a $T$-stable invertible ideal on $\tilde Y$ such that $\tilde Y \smallsetminus V(\pi_Z)$ is regular, and, if $Y \not\subseteq V(\pi)$, such that $V(\pi_Z) \supseteq \nu^{-1}V(\pi)$.
 - The flows of $c_Z$ are induced by flows $\theta_i$ of $c$ that preserve the local rings $\mathcal O_{X,y}$ for $y \in Y$ and leave $Y$ invariant in the sense of Section 11.1, with radii at most $\Lambda_i$.
 
-Node: SG0V10110X · Lean: none
+Node: SG0V10110X · Lean: `Singularity.LinkFrame.ClosureFrame`, `Singularity.LinkFrame.ClosureFrame.n_add_j_lt`
 
 A flow $\theta_i$ as in the third clause maps $I_{Y,y}$ into $I_{Y,y}[[\varepsilon]]$ and $\mathcal O_{X,y}$ into $\mathcal O_{X,y}[[\varepsilon]]$, so it induces a Hasse-Schmidt map of $\mathcal O_{Y,y}$ and of $k(Y) = k(\tilde Y)$; the radii have to be chosen so that (C2) and (C3) hold on $\tilde Y$, which is a condition because $\mathcal O_{\tilde Y}$ is larger than $\mathcal O_Y$. The empty chain is always allowed. If $Y \not\subseteq V(\pi)$ and $\tilde Y \smallsetminus \nu^{-1}V(\pi)$ is regular, the natural choice is $\pi_Z = \pi\mathcal O_{\tilde Y}$, which is invertible since $\pi$ is and $Y \not\subseteq V(\pi)$. If $Y \subseteq V(\pi)$, the ideal $\pi\mathcal O_{\tilde Y}$ is zero, and the boundary of $Z$ has to be chosen: a natural candidate is the ideal of the traces on $\tilde Y$ of the components of $V(\pi)$ that do not contain $Y$, together with the singular locus, but the definition does not fix it. By Proposition 11.2.3(2), every closure frame has $n(Z) \le n(A)$ and $n(Z) + j(Z) = \dim Y < n(A) + j(A)$, so $Z \in \mathcal B_{\mathrm{cl}}(A)$ if and only if $m(Z) \le m(A)$. Whether some closure frame along $Y$ satisfies this is open.
+
+Lean: a closure frame is `Singularity.LinkFrame.ClosureFrame`, and $n(Z) + j(Z) < n(A) + j(A)$ is `Singularity.LinkFrame.ClosureFrame.n_add_j_lt`; the bound $n(Z) \le n(A)$ is not proved in Lean.
 
 *Examples.* Let $A$ be the trivial frame of $(\mathbb A^2, (x))$, with $\mu(A) = (2, 1, 0)$. Along $Y = V(y)$, which is not contained in $V(\pi)$, the natural choice gives the trivial frame of $(\mathbb A^1, (x))$, with $\mu = (1, 0, 0)$. Along $Y = V(x) \subseteq V(\pi)$ no other component of $V(\pi)$ meets $Y$ and $Y$ is regular, so the candidate above is $\pi_Z = \mathcal O$, and the link of the resulting frame is empty. The choice $\pi_Z = (y)$ gives instead the trivial frame of $(\mathbb A^1, (y))$ of Example 11.2.5, with $\mu = (1, 0, 0)$. The choice matters for what the closure frame can control.
 

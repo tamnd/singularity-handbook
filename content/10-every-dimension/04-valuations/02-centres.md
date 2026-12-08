@@ -54,7 +54,9 @@ Centres are morphisms in disguise. Let $X$ be a model and let $\eta \colon \oper
 
 More generally, if $f \colon Y \to X$ is a proper morphism of noetherian schemes, $\mathcal O$ is a valuation ring of a field $L$, and $\operatorname{Spec}L \to Y$ and $\operatorname{Spec}\mathcal O \to X$ form a commutative square with $f$, then there is exactly one morphism $\operatorname{Spec}\mathcal O \to Y$ that makes both triangles commute.
 
-Node: SG0V100408 · Lean: none
+Node: SG0V100408 · Lean: `Singularity.Monomialization.subsingleton_isCenter_of_isSeparated`, `Singularity.Monomialization.existsUnique_isCenter_of_isProper_spec`
+
+Lean: (a) is `Singularity.Monomialization.subsingleton_isCenter_of_isSeparated`, for $X$ separated over any separated base, and (b) is `Singularity.Monomialization.existsUnique_isCenter_of_isProper_spec`, the case of $\operatorname{Spec}k$ of `Singularity.Monomialization.existsUnique_isCenter_of_isProper`. The last sentence is `Singularity.Monomialization.valuativeCriterion_of_isProper`, without the noetherian hypothesis. The discussion before the theorem is `Singularity.Monomialization.isCenter_iff_exists_fac`.
 
 *Proof.* The cited criteria say: for a morphism $f \colon Y \to S$ with $Y$ noetherian, $f$ is separated if and only if every commutative square as above, with $S$ in place of $X$, has at most one lift [Har, Theorem II.4.3], and if $f$ is of finite type, $f$ is proper if and only if every such square has exactly one lift [Har, Theorem II.4.7]. The last sentence of the theorem is the second criterion. For (a) and (b), take $S = \operatorname{Spec}k$, $L = K$, $\mathcal O = \mathcal O_v$ with the structure morphism $\operatorname{Spec}\mathcal O_v \to \operatorname{Spec}k$ given by $k \subseteq \mathcal O_v$, and the square formed by $\eta$. Its lifts are the $k$-morphisms $\operatorname{Spec}\mathcal O_v \to X$ extending $\eta$, which are the centres of $v$ by the discussion before the theorem. $\square$
 

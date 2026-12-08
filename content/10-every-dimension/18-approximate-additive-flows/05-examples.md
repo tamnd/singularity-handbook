@@ -36,6 +36,8 @@ Since $|z| > 1$, the right side decreases to $e^{-(p+1)}$ as $j \to \infty$, and
 
 The choice of $h$ matters. With $h = y/x^2$ one has $v(h)/p = -(\ell_1 + 1)/(p\ell_1)$, which lies in $\mathbb Z_{(p)}$ when $p$ divides $\ell_1 + 1$, and the argument above does not decide whether $Z^p - Z - h$ is irreducible. Any $h$ with $v(h) < 0$ and $v(h)/p \notin \mathbb Z_{(p)}$ works in the same way.
 
+Lean: the example is proved for $h$ = `Singularity.CorankOne.asElement`, when no $\ell_m$ is zero in $k$. The degree is `Singularity.CorankOne.irreducible_asElement`, the size of $z$ is `Singularity.CorankOne.valuation_root_asElement`, the coefficients $\Theta_m(z)$ are `Singularity.HasseSchmidtMap.coeff_artinSchreierExtend_root` and `Singularity.HasseSchmidtMap.coeff_artinSchreierExtend_root_of_ne`, and the drop of the radius is `Singularity.CorankOne.radius_artinSchreierExtend_asElement`.
+
 **Proposition 18.5.4 (Hasse-Schmidt maps through Artin-Schreier extensions).** Let $\theta$ be a Hasse-Schmidt map of a field $K$ of characteristic $p$, let $h \in K$ be such that $Z^p - Z - h$ is irreducible over $K$, and let $L = K(z)$ with $z^p - z = h$. Put $\delta = \theta(h) - h \in tK[[t]]$. Then the series
 $$\Lambda = -\sum_{j \ge 0}\delta^{p^j}$$
 converges $t$-adically and satisfies $\Lambda^p - \Lambda = \delta$, and $\theta$ has exactly one extension to a Hasse-Schmidt map $\Theta$ of $L$, given by $\Theta(z) = z + \Lambda$. For $\lambda \in L$ we have $\Theta(z) = z + \lambda t$ if and only if $\theta(h) = h - \lambda t + \lambda^pt^p$.
