@@ -194,7 +194,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 10.4.4 | SG0V10100N | none | missing |
 | Proposition 10.4.5 | SG0V10100P | `Singularity.Patching.PatchingSystem.globalModels_of_hypersurfaceJoin` | proved |
 | Lemma 11.1.2 | SG0V101102 | none | missing |
-| Proposition 11.1.5 | SG0V101104 | none | missing |
+| Proposition 11.1.5 | SG0V101104 | `Singularity.LinkFrame.IsStable.mul` | proved |
 | Lemma 11.1.11 | SG0V10110A | none | missing |
 | Corollary 11.1.12 | SG0V10110B | none | missing |
 | Lemma 11.2.1 | SG0V10110C | `Singularity.lex_induction` | proved |
@@ -205,7 +205,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 11.3.6 | SG0V10110P | `Singularity.LinkFrame.FrameSystem.hasGlobalR` | proved |
 | Proposition 11.4.1 | SG0V10110Q | `Singularity.LinkFrame.FrameSystem.localBoxAt_of_hasPropertyRAt` | proved |
 | Proposition 12.1.2 | SG0V101202 | none | missing |
-| Theorem 12.1.3 | SG0V101203 | none | missing |
+| Theorem 12.1.3 | SG0V101203 | `Singularity.ToricResolutionOfLogRegular` | stated |
 | Proposition 12.1.4 | SG0V101204 | none | missing |
 | Lemma 12.2.1 | SG0V101205 | none | missing |
 | Lemma 12.2.2 | SG0V101206 | none | missing |
@@ -213,28 +213,28 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Lemma 12.2.5 | SG0V101208 | `Singularity.IsBlowup.of_mul` | proved |
 | Proposition 12.2.6 | SG0V101209 | `Singularity.OneBlowup.strongResolution_of_resolution_X1` | proved from named hypotheses |
 | Theorem 12.3.1 | SG0V10120A | none | missing |
-| Lemma 12.3.2 | SG0V10120B | `Singularity.OneBlowup.principal_of_controls_everywhere` | proved from named hypotheses |
+| Lemma 12.3.2 | SG0V10120B | none | missing |
 | Lemma 12.3.3 | SG0V100802 | none | missing |
 | Lemma 13.1.8 | SG0V101307 | none | missing |
-| Proposition 13.1.9 | SG0V101308 | none | missing |
+| Proposition 13.1.9 | SG0V101308 | `Singularity.Monomialization.hasLM_of_isTranscendenceBasis` | proved |
 | Proposition 13.1.10 | SG0V101309 | none | missing |
 | Theorem 13.1.11 | SG0V10130A | none | missing |
 | Corollary 13.1.12 | SG0V10130B | none | missing |
-| Lemma 13.2.1 | SG0V10130C | none | missing |
-| Proposition 13.2.2 | SG0V10130D | none | missing |
+| Lemma 13.2.1 | SG0V10130C | `Singularity.Monomialization.hasMonomialDenominators_trans` | proved |
+| Proposition 13.2.2 | SG0V10130D | `Singularity.Monomialization.exists_toricRefinement` | proved |
 | Proposition 13.2.3 | SG0V10130E | none | missing |
 | Proposition 13.2.4 | SG0V10130F | none | missing |
-| Lemma 13.2.5 | SG0V10130G | none | missing |
+| Lemma 13.2.5 | SG0V10130G | `Singularity.Monomialization.hasLM_of_oneModel` | proved |
 | Proposition 13.3.2 | SG0V10130J | none | missing |
 | Lemma 13.3.3 | SG0V10130K | none | missing |
 | Proposition 13.3.4 | SG0V10130M | none | missing |
 | Lemma 13.3.5 | SG0V10130N | none | missing |
 | Lemma 13.3.6 | SG0V10130P | none | missing |
-| Theorem 13.3.7 | SG0V10130Q | none | missing |
+| Theorem 13.3.7 | SG0V10130Q | `Singularity.Monomialization.HenselizationInvariance` | stated |
 | Proposition 13.4.2 | SG0V10130S | none | missing |
 | Theorem 13.4.3 | SG0V10130T | none | missing |
 | Corollary 13.4.4 | SG0V10130V | none | missing |
-| Theorem 13.4.5 | SG0V10130W | none | missing |
+| Theorem 13.4.5 | SG0V10130W | `Singularity.Monomialization.LMOfCorankZero` | stated |
 | Proposition 13.5.1 | SG0V10130X | none | missing |
 | Theorem 13.5.2 | SG0V10130Y | none | missing |
 | Corollary 13.5.3 | SG0V10130Z | none | missing |
@@ -330,7 +330,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Lemma 20.3.3 | SG0V10200M | none | missing |
 | Lemma 20.3.7 | SG0V10200P | none | missing |
 | Theorem 20.4.1 | SG0V10200Q | none | missing |
-| Proposition 20.4.2 | SG0V101308 | none | missing |
+| Proposition 20.4.2 | SG0V101308 | `Singularity.Monomialization.hasLM_of_isTranscendenceBasis` | proved |
 | Proposition 20.4.3 | SG0V10200R | none | missing |
 | Proposition 20.4.4 | SG0V10200S | none | missing |
 | Proposition 20.4.5 | SG0V10200T | none | missing |
@@ -393,19 +393,19 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 8 | 13 | 1 | 1 | 0 | 11 |
 | 9 | 18 | 1 | 0 | 1 | 16 |
 | 10 | 14 | 10 | 0 | 0 | 4 |
-| 11 | 11 | 3 | 1 | 0 | 7 |
-| 12 | 11 | 1 | 2 | 0 | 8 |
-| 13 | 23 | 0 | 0 | 0 | 23 |
+| 11 | 11 | 4 | 1 | 0 | 6 |
+| 12 | 11 | 1 | 1 | 1 | 8 |
+| 13 | 23 | 4 | 0 | 2 | 17 |
 | 14 | 12 | 0 | 0 | 0 | 12 |
 | 15 | 16 | 5 | 0 | 3 | 8 |
 | 16 | 12 | 0 | 0 | 1 | 11 |
 | 17 | 18 | 3 | 3 | 2 | 10 |
 | 18 | 13 | 0 | 0 | 0 | 13 |
 | 19 | 10 | 1 | 0 | 0 | 9 |
-| 20 | 16 | 0 | 0 | 0 | 16 |
+| 20 | 16 | 1 | 0 | 0 | 15 |
 | 21 | 5 | 1 | 0 | 0 | 4 |
 | 22 | 9 | 0 | 0 | 0 | 9 |
 | 23 | 15 | 0 | 0 | 0 | 15 |
 | 24 | 11 | 3 | 0 | 4 | 4 |
 | 25 | 3 | 0 | 0 | 0 | 3 |
-| all | 362 | 41 | 7 | 19 | 295 |
+| all | 362 | 47 | 6 | 22 | 287 |

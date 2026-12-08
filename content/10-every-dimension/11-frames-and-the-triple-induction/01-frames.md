@@ -20,6 +20,8 @@ Let $\Gamma \cong \mathbb Z^r$ be a lattice and $T = \operatorname{Spec} k[\Gamm
 
 Node: SG0V101101 · Lean: none
 
+Lean: no separate definition, the data are fields of `Singularity.LinkFrame`, with `Singularity.LinkFrame.n` and `Singularity.LinkFrame.j`.
+
 The map $\alpha^*$ is defined on $K$ because the coaction $B \to k[\Gamma] \otimes_k B \subseteq K[\Gamma]$ is injective (the component of weight $\ell$ of $\sum_\ell\chi^\ell \otimes b_\ell$ is $b_\ell$), and $K = \operatorname{Frac} B$. It is the comorphism of $\alpha$, so it does not depend on the choice of $U$.
 
 *Examples.* (1) The running example E6: $X = \mathbb A^2 = \operatorname{Spec} k[x, y]$ with $T = \mathbb G_m^2$ acting by bidegree and $\pi = (xy)$. Here $B_{(a, b)} = k\,x^ay^b$ for $a, b \ge 0$, every monomial has its own weight, $K^T = k$, $n = 0$ and $j = 2$. (2) $X = \mathbb A^2$ with $\mathbb G_m$ acting with weights $(1, 1)$ and $\pi = (x)$. A rational function of weight $0$ is a quotient of two forms of the same degree, so $K^T = k(y/x)$; the weights are all of $\mathbb Z$; $n = 1$ and $j = 1$. (3) A boundary pair $(Y, \pi)$ in the sense of Definition 8.2.1 with the trivial torus ($r = 0$) is a graded pair with $K^T = K$, $n = \dim Y$ and $j = 0$.
@@ -37,6 +39,8 @@ The next lemma says that a $T$-variety is, birationally, a family of tori of dim
 5. If $\operatorname{Spec} B \subseteq X$ is a nonempty $T$-stable affine open set, every $f \in K_\ell$ is a quotient $a/b$ with $a \in B_{\ell + \nu}$ and $0 \ne b \in B_\nu$ for some $\nu \in \Gamma$.
 
 Node: SG0V101102 · Lean: none
+
+Lean: parts (3) and (4) for link frames, `Singularity.LinkFrame.mem_span_weights_iff`, `Singularity.LinkFrame.algebraicIndependent_of_mem_weight` and `Singularity.LinkFrame.isTranscendenceBasis_of_mem_weight`.
 
 *Proof.* Fix a nonempty $T$-stable affine open set $\operatorname{Spec} B$; then $B$ is a graded domain with $\operatorname{Frac} B = K$, and $B_\ell \subseteq K_\ell$ because $\alpha^*(b) = \chi^\ell b$ for $b \in B_\ell$.
 
@@ -100,7 +104,9 @@ Stability is a condition on norms at link points, and the next proposition colle
 2. The ideals $\pi$ and $\mathcal O_X$ are stable.
 3. If $J$ and $J'$ are stable, then so are $J + J'$ and $JJ'$. In particular every power of a stable ideal is stable.
 
-Node: SG0V101104 · Lean: none
+Node: SG0V101104 · Lean: `Singularity.LinkFrame.IsStable.mul`
+
+Lean: the other parts are `Singularity.LinkFrame.IsStable.sup`, `Singularity.LinkFrame.isStable_top` and `Singularity.LinkFrame.isStable_boundary`.
 
 *Proof.* Part 1. Admissible means coherent with $\pi \subseteq \sqrt J$ (Section 9.2), and $(X, \pi)$ is a boundary pair because $X$ is normal and $X \smallsetminus V(\pi)$ is regular.
 
@@ -241,6 +247,8 @@ The flows that the induction adjoins come from Statements F and C, or, at Abhyan
 3. If $R \subseteq K$ is a subring with $\mathcal B \subseteq R$ and $R = R^p[\mathcal B]$, then $\theta(R) \subseteq R[[\varepsilon]]$. In particular $|\theta_m(g)|_w \le 1$ for every $g \in R$, every $m$, and every multiplicative seminorm $w$ on $R$ bounded by $1$.
 
 Node: SG0V10110A · Lean: none
+
+Lean: only part (1), `Singularity.exists_hasseSchmidt_of_pBasis`.
 
 *Proof.* We first note that for every $e \ge 1$ the monomials $b^\alpha = \prod_b b^{\alpha_b}$ with $0 \le \alpha_b < p^e$ form a basis of $K$ over $K^{p^e}$. For $e = 1$ this is the definition. The Frobenius map is an isomorphism $K^{p^{e-1}} \to K^{p^e}$ that carries the basis $\{b^\alpha : \alpha_b < p\}$ of $K$ over $K^p$ to a basis $\{b^{p^{e-1}\alpha}\}$ of $K^{p^{e-1}}$ over $K^{p^e}$, and the products of the two bases give the claim by induction. In particular $K = K^{p^e}(\mathcal B) = K^{p^e}[\mathcal B]$.
 

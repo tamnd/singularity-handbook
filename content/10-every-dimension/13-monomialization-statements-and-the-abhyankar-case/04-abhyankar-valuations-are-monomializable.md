@@ -15,7 +15,7 @@ When the corank is $0$, the values and residues of $K$ account for its whole tra
 **Definition 13.4.1 (Abhyankar valuation).** A function field $K$ in $\Omega$ is *Abhyankar*, and its absolute value is an *Abhyankar valuation*, if $\operatorname{cork}(K) = 0$, that is, if equality holds in Abhyankar's inequality:
 $$\operatorname{rr}(K) + s(K) = \operatorname{trdeg}_kK.$$
 
-Node: SG0V10130R · Lean: none
+Node: SG0V10130R · Lean: `Singularity.Monomialization.IsAbhyankarIn`
 
 This is Definition 4.3.1 for the absolute value of a function field in $\Omega$. By Theorem 4.3.2, the value group of an Abhyankar valuation is free of rank $r = \operatorname{rr}(K)$, and its residue field is finitely generated over $k$. Since $|\cdot|$ is not trivial on a function field in $\Omega$, $r \ge 1$. Corank $0$ is invariant under finite extensions inside $\Omega$, because the rational rank and the residue transcendence degree do not change under algebraic extensions (Exercise 13.7.1).
 
@@ -39,6 +39,8 @@ $$\Bigl|\sum_ac_ax^a\Bigr| = \max_a|x^a| \qquad\text{for all finitely many nonze
 (d) The field $K_0 = \kappa_0(x_1, \dots, x_r)$ lies in $K^h$, and $K^h/K_0$ is algebraic and immediate.
 
 Node: SG0V10130S · Lean: none
+
+Lean: part (a), the values, is `Singularity.Monomialization.exists_basis_valueGroup`, and the Gauss formula is `Singularity.Monomialization.absVal_aeval_eq_sup` with `Singularity.Monomialization.isGaussTuple_of_linearIndependent`.
 
 *Proof.* Here $k$ is perfect. By Theorem 4.3.2 the group $|K^\times|$ is free of rank $r$ and $\kappa_K$ is finitely generated over $k$; since $k$ is perfect, $\kappa_K$ has a separating transcendence basis over $k$ [Mat, Theorem 26.2], of $s$ elements. This is where the perfectness of $k$ is used, and Exercise 13.7.12 shows what goes wrong without it.
 
@@ -80,7 +82,7 @@ Node: SG0V10130V · Lean: none
 
 **Theorem 13.4.5 (Abhyankar valuations have LM).** Every function field in $\Omega$ of corank $0$ has LM. In particular, for every $n \ge 1$, every function field in $\Omega$ of transcendence degree $n$ with $\operatorname{rr}(K) + s(K) = n$ has LM.
 
-Node: SG0V10130W · Lean: none
+Node: SG0V10130W · Lean: `Singularity.Monomialization.LMOfCorankZero`
 
 *Proof.* Let $K$ have corank $0$, and let $x$, $W$, $\theta$, $\kappa_0$ and $K_0$ be as in Proposition 13.4.2, with $r = \operatorname{rr}(K) \ge 1$.
 

@@ -22,7 +22,9 @@ Charts are compared through their rings and their monomials. The next lemma coll
 
 (c) *Subcharts.* Let $S$ be a monomial chart of a valued subfield $l \subseteq K$ and $C$ a monomial chart of $K$ with $R_S \subseteq R_C$, and assume that the monomial coordinates of $S$ are monomials of $C$. Then every monomial of $S$ is a monomial of $C$.
 
-Node: SG0V10130C · Lean: none
+Node: SG0V10130C · Lean: `Singularity.Monomialization.hasMonomialDenominators_trans`
+
+Lean: part (b) is `Singularity.Monomialization.isMonomial_of_dominates`, `Singularity.Monomialization.div_prod_mem_of_dominates`, `Singularity.Monomialization.isAdapted_of_dominates` and `Singularity.Monomialization.hasMonomialDenominators_of_dominates`, and part (c) is `Singularity.Monomialization.isMonomial_of_subchart`.
 
 *Proof.* (a) The ring $A$ lies in $R_C$ by hypothesis. Let $f \in R_C$. There is a monomial $b_1 \in D$ with $fb_1 \in D$. Choose monomials $b_2, b_3 \in A$ of $C$ with $b_2b_1 \in A$ and $b_3fb_1 \in A$. Then $b = b_1b_2b_3$ is a monomial of $C$, since products of monomials are monomials; it lies in $A$, being the product of $b_2b_1$ and $b_3$; and $fb = (b_3fb_1)b_2 \in A$.
 
@@ -42,7 +44,9 @@ The first construction makes finitely many given monomials adapted without chang
 2. $C'$ has monomial denominators over $R_C$, hence over every ring over which $C$ has monomial denominators;
 3. every $\psi \in \Psi$ and every quotient $\psi/\varphi$ with $\psi, \varphi \in \Psi$ and $|\psi/\varphi| \le 1$ is an adapted monomial of $C'$.
 
-Node: SG0V10130D · Lean: none
+Node: SG0V10130D · Lean: `Singularity.Monomialization.exists_toricRefinement`
+
+Lean: part (a) is `Singularity.Monomialization.exists_basis_one_le_repr`.
 
 *Proof.* (a) Identify $\Lambda$ with $\mathbb Z^r$ and extend $\omega$ to a linear form on $\mathbb R^r$, an element of the dual space $(\mathbb R^r)^*$, which contains the dual lattice $(\mathbb Z^r)^*$. Enlarging $S^+$ does no harm, so we may assume that $S^+$ is nonempty. The injectivity of $\omega$ on $\mathbb Z^r$ says that $\omega$ lies on no hyperplane $\{\lambda : \lambda(a) = 0\}$ with $a \in \mathbb Z^r \setminus \{0\}$, and hence in no proper subspace of $(\mathbb R^r)^*$ spanned by rational vectors: such a subspace is the common kernel of the evaluations at the nonzero integral vectors of its annihilator, which is a nonzero rational subspace of $\mathbb R^r$.
 
@@ -76,6 +80,8 @@ In the one variable step of Chapters 15 and 16 a chart of a field $l$ is extende
 
 Node: SG0V10130E · Lean: none
 
+Lean: parts (a) and (b) are `Singularity.Monomialization.exists_ker_adjOrder` and `Singularity.Monomialization.isAlgebraic_residue_adjMonomial`, and the chart C' is `Singularity.Monomialization.adjChart` with (C1) `Singularity.Monomialization.adjChart_maximalIdeal` and (C2) `Singularity.Monomialization.linearIndependent_order_adjChart`.
+
 *Proof.* *Idea of the proof.* Since $|U|$ is a value of $l$ up to a power, the exponent lattice $\mathbb Z^{1 + r}$ has a rank one kernel, spanned by $\nu$. The cone argument of Proposition 13.2.2(a) is applied on the quotient lattice; lifting the resulting basis and adding $\nu$ gives coordinates $x'$ and $\zeta$. The centre of $R_C[x', \zeta]$ is then computed from the minimal polynomial of $\bar\zeta$.
 
 *Step 1: the kernel.* If $r = 0$ the value group of $l$ is trivial, while $|U| < 1$ gives $\operatorname{rr}(l(U)) \ge 1$; so $r \ge 1$. The values $|x_1|, \dots, |x_r|$ form a basis of $|l^\times| \otimes \mathbb Q$ by (C2), and $|U|$ lies in $|l(U)^\times| \otimes \mathbb Q = |l^\times| \otimes \mathbb Q$ because the rational ranks agree. So there are $N \ge 1$ and $\gamma \in \mathbb Z^r$ with $|U|^N = |x^\gamma|$. Let $\omega(a) = -\log|(U, x)^a|$ on $\Lambda = \mathbb Z^{1 + r}$. Its restriction to $0 \times \mathbb Z^r$ is injective by (C2), and $(N, -\gamma)$ lies in its kernel, so the kernel has rank exactly one. The kernel of a homomorphism to $\mathbb R$ is saturated, so it is $\mathbb Z\nu$ for a primitive $\nu$, and $\nu_0 \ne 0$ by the injectivity on $0 \times \mathbb Z^r$; we choose the sign with $\nu_0 > 0$. This proves (a).
@@ -104,6 +110,8 @@ Then $a$ is transcendental over $F$ and $F(a)$ has LM.
 
 Node: SG0V10130F · Lean: none
 
+Lean: only steps of the proof, such as `Singularity.Monomialization.ratRank_adjoinOne_of_isGaussTuple` and the Case 1 chart `Singularity.Monomialization.isMonomialChart_gaussChart`.
+
 *Proof.* *Idea of the proof.* Either no power of $|a|$ is a value of $F$, and then $a$ becomes a new monomial coordinate; or a power $a^N$ has the value of some $c \in F$, and then $a^N/c$ has transcendental residue and becomes a new residue coordinate. In both cases a toric refinement on the lattice of exponents of $(a, x)$ makes the given polynomials in $a$ monomials, with the dominant terms controlled by the Gauss property.
 
 *Step 1: reductions.* If $\sum_iG_ia^i = 0$ then $\max_i|G_i||a|^i = 0$, so all $G_i = 0$; hence $a$ is transcendental over $F$. The element $a^{-1}$ also has the Gauss property, since $\sum_{i \le n}G_ia^{-i} = a^{-n}\sum_iG_ia^{n - i}$, and $F(a) = F(a^{-1})$. So we may assume $|a| \le 1$. If the absolute value is trivial on $F(a)$, then $F(a)$ has LM by Proposition 13.1.9. The Gauss property gives $|F(a)^\times| = |F^\times|\cdot|a|^{\mathbb Z}$, because every nonzero element of $F(a)$ is a quotient of two polynomials in $a$.
@@ -130,7 +138,7 @@ The Gauss property is the condition that $a$ is a generic point of a closed disc
 
 **Lemma 13.2.5 (one model suffices).** Let $K$ be a valued function field and $A_0$ an affine model of $K$. Assume that for every finite set $\Psi \subseteq K^\times$ there is a monomial chart of $K$ with monomial denominators over $A_0$ in which every element of $\Psi$ is a monomial, not necessarily adapted. Then $K$ has LM.
 
-Node: SG0V10130G · Lean: none
+Node: SG0V10130G · Lean: `Singularity.Monomialization.hasLM_of_oneModel`
 
 *Proof.* Let $A$ be an affine model of $K$ and $\Psi \subseteq K^\times$ finite. Write $A = k[a_1, \dots, a_n]$ and $A_0 = k[g_1, \dots, g_m]$. Since $\operatorname{Frac}A = K$, each $g_j$ is a quotient $p_j/q_j$ with $p_j, q_j \in A$ and $q_j \ne 0$. Let $\Psi'$ be the union of $\Psi$ with the nonzero elements among $a_1, \dots, a_n$, $p_1, \dots, p_m$ and $q_1, \dots, q_m$. By hypothesis there is a chart $C$ with monomial denominators over $A_0$ in which every element of $\Psi'$ is a monomial. Proposition 13.2.2(b) gives a chart $C'$ dominating $C$, with monomial denominators over $R_C$ and hence over $A_0$, in which every element of $\Psi'$ is an adapted monomial.
 

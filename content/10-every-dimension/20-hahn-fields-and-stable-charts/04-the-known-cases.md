@@ -54,7 +54,7 @@ Perfectness of $k$ enters through Part IV: it gives the separating transcendence
 
 **Proposition 20.4.2 (trivial absolute value).** Let $k$ be perfect and $L$ a field finitely generated over $k$ with the trivial absolute value. Then $L/k$ has a separating transcendence basis, and for every separating transcendence basis $w$ of $L/k$ the tuple $(L;\,;\,;w)$ is a monomial chart of $L$ that has monomial denominators over every affine model and in which every element of $L^\times$ is an adapted monomial. In particular $L$ has LM.
 
-Node: SG0V101308 · Lean: none
+Node: SG0V101308 · Lean: `Singularity.Monomialization.hasLM_of_isTranscendenceBasis`
 
 *Proof.* This is Proposition 13.1.9, whose proof does not use any embedding into $\Omega$; there the finite set $\Psi$ is arbitrary, and every element of $L^\times$ is a unit of $R = L$. $\square$
 
