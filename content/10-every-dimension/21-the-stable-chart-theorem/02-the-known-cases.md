@@ -22,7 +22,9 @@ Indeed, the proof adjoins the variables one at a time: a variable whose value is
 
 **Proposition 21.2.1 (torus flows, no translations).** Let $k$ be perfect, and let $K_0 \subseteq \hat\Omega$ be a subfield finitely generated over $k$ that has local monomialization. Let $T_1, \dots, T_j \in \hat\Omega$ be algebraically independent over $K_0$ and $K = K_0(T)$, let $a \in \hat\Omega^N$ with $N \ge 1$ be a Gauss tuple of radius $1$ over $K$, and let $g_1, \dots, g_q$ be generic flows over $(K, a)$, each a torus flow for some $T_i$ over $K_0$, such that for every $i \le j$ some $g_t$ is a torus flow for $T_i$. Let $m = 0$, $\gamma > 1$, $A$ an affine model of $K$ and $\Psi \subseteq K^\times$ finite. Then this tuple has a solution with $d = 0$ and $g'_t = g_t$ for all $t$. That is, there is a monomial chart $C$ of $K$ with monomial denominators over $A$, in which every $\psi \in \Psi$ is an adapted monomial, at which every $g_t$ is stable.
 
-Node: SG0V102107 · Lean: none
+Node: SG0V102107 · Lean: `Singularity.Charts.solution_of_torusFlows`
+
+Lean: the step $g(\lambda T^\beta) = \lambda T^\beta(1 + a_l)^{\beta_i}$ is `Singularity.Charts.IsLaurentIn.map_eq`.
 
 *Proof.* By Lemma 20.2.9 (c), $T$ is a Gauss tuple over $K_0$. Theorem 20.4.1 gives a chart $C = (R; z; y; w)$ of $K$ with monomial denominators over $A$, with every $\psi \in \Psi$ adapted, and with property (P). Write $H = H(C, a)$.
 

@@ -128,7 +128,7 @@ The radii must be at most $1$ for $A[b]$ to be an affine model; this is the case
 
 Node: SG0V10200T · Lean: `Singularity.Charts.hasLMAtAllEmbeddings_of_statements`
 
-Lean: with Theorem 13.4.5, Theorem 13.3.7 and the inputs from Chapters 13 and 15 as hypotheses, `Singularity.Charts.hasLMAtAllEmbeddings_of_statements`.
+Lean: with Theorem 13.4.5 and Theorem 13.3.7 as hypotheses, `Singularity.Charts.hasLMAtAllEmbeddings_of_statements`.
 
 *Proof.* Let $Q \colon K_0 \to \hat\Omega$ be a $k$-embedding and $L = Q(K_0)$ with the restricted absolute value. It is a valued function field over $k$ with $\operatorname{trdeg}_kL \le n$. If the absolute value of $L$ is trivial, $L$ has LM by Proposition 20.4.2. Otherwise Corollary 17.4.2, under the hypotheses assumed, gives LM for every field finitely generated over $k$ of transcendence degree at most $n$ with a real absolute value trivial on $k$, and in particular for $L$. $\square$
 

@@ -78,9 +78,9 @@ In the one variable step of Chapters 15 and 16 a chart of a field $l$ is extende
 
 (d) every monomial of $C$ is a monomial of $C'$, and if $C$ has monomial denominators over a ring $A$, then $C'$ has monomial denominators over $A[U]$.
 
-Node: SG0V10130E · Lean: none
+Node: SG0V10130E · Lean: `Singularity.Monomialization.exists_adjChart`
 
-Lean: parts (a), (c) and (d) together are `Singularity.Monomialization.exists_adjChart`, for $k$ perfect, with $h$ only a monic polynomial over $R_C$; that $h$ lifts the minimal polynomial of $\bar\zeta$, the choice of the proof (`Singularity.Monomialization.exists_monic_isInCoordIdeal_lift`), is not part of the statement, and neither is $r \ge 1$. Part (b) is `Singularity.Monomialization.isAlgebraic_residue_adjMonomial`, part (c) alone is `Singularity.Monomialization.exists_isMonomialChart_adjChart`, and part (d) is `Singularity.Monomialization.isMonomial_adjMonomial_adjChart`, `Singularity.Monomialization.isMonomial_adjChart` and `Singularity.Monomialization.hasMonomialDenominators_adjChart`.
+Lean: all of it, for $k$ perfect, is `Singularity.Monomialization.exists_adjChart`. Part (b) alone is `Singularity.Monomialization.isAlgebraic_residue_adjMonomial`, part (c) alone is `Singularity.Monomialization.exists_isMonomialChart_adjChart`, and part (d) is `Singularity.Monomialization.isMonomial_adjMonomial_adjChart`, `Singularity.Monomialization.isMonomial_adjChart` and `Singularity.Monomialization.hasMonomialDenominators_adjChart`.
 
 *Proof.* *Idea of the proof.* Since $|U|$ is a value of $l$ up to a power, the exponent lattice $\mathbb Z^{1 + r}$ has a rank one kernel, spanned by $\nu$. The cone argument of Proposition 13.2.2(a) is applied on the quotient lattice; lifting the resulting basis and adding $\nu$ gives coordinates $x'$ and $\zeta$. The centre of $R_C[x', \zeta]$ is then computed from the minimal polynomial of $\bar\zeta$.
 

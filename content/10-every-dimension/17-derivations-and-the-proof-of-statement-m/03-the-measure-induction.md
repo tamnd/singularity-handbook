@@ -118,7 +118,9 @@ Statements O and X ask for charts of the field $l(U)$, which has transcendence d
 
 **Proposition 17.3.4 (resolving charts from LM of $l(U)$).** Let $l$ be a function field in $\Omega$ and let $U \in \Omega$ be transcendental over $l$ with $|U| \le 1$. Assume that $l(U)$ has LM. Then $\mathrm{RC}(l, U, \psi)$ holds for every nonzero $\psi \in l[Y]$, in the following stronger form. Let $\psi \in l[Y]$ be nonzero, $h \in l[Y]$ small integral at $U$, $A$ an affine model of $l$, $\Psi \subseteq l^\times$ finite, $a \in l$, $j \ge 0$ and $q = p^j$. Then there is a resolving chart for $(l, U, \psi; A, \Psi)$ that is small for $h$ and in which $U^q - a$ is an adapted monomial.
 
-Node: SG0V10170Y · Lean: none
+Node: SG0V10170Y · Lean: `Singularity.Monomialization.exists_isResolvingChart_of_hasLM`
+
+Lean: the first claim is `Singularity.Monomialization.resolvingChartsExist_of_hasLM`.
 
 *Proof.* The ring $A[U]$ is a finitely generated $k$-subalgebra of $l(U)$ with fraction field $l(U)$. Its elements have absolute value at most $1$, because the elements of $A$ and $U$ have this property and the absolute value is ultrametric. So $A[U]$ is an affine model of $l(U)$ (Definition 13.1.3). Let $\Psi_1$ be the union of $\Psi$ with the elements $\psi(U)$, $U$ and $U^q - a$, and with $h(U)$ if $h(U) \ne 0$. Since $U$ is transcendental over $l$ and $\psi$, $Y$ and $Y^q - a$ are nonzero polynomials over $l$, these elements are nonzero. So $\Psi_1$ is a finite subset of $l(U)^\times$. Since $l(U)$ has LM, there is a monomial chart $C$ of $l(U)$ with monomial denominators over $A[U]$ in which every element of $\Psi_1$ is an adapted monomial.
 
@@ -132,7 +134,9 @@ The Proposition does not use that $(l, U)$ is a state, and it uses nothing about
 
 (b) If $(a, j)$ is a Krasner pair for $(l, U)$ with $j \ge 1$, then the conclusion of Statement 16.6.4 holds, with $l' = l$, $U' = cU$ for some $c \in l$ with $0 < |c| < 1$, and $\psi' = 1$. The hypothesis $\mathrm{LM}_d(\Omega)$ and the case condition W-in are not used.
 
-Node: SG0V10170Z · Lean: none
+Node: SG0V10170Z · Lean: `Singularity.Monomialization.statementOIn_of_lmInDim_succ`
+
+Lean: Statement X is `Singularity.Monomialization.statementXIn_of_lmInDim_succ`.
 
 *Proof.* By Definition 14.3.1, $U$ is transcendental over $l$ and $|U| \le 1$. So $l(U)$ is a function field in $\Omega$ of transcendence degree $d + 1$, and it has LM by $\mathrm{LM}_{d+1}(\Omega)$. Proposition 17.3.4 applies to $l$ and $U$. Put $q = p^j$.
 
