@@ -140,6 +140,8 @@ $$\Bigl|\sum_I\tau^Ia_I^p\Bigr| = \max_I|\tau^Ia_I^p|.$$
 
 Node: SG0V10190B · Lean: none
 
+Lean: (a) is `Singularity.exists_isInitialFormPBasis`, (b) is `Singularity.valuation_sum_initialMonomial`, and the $p$-independence in (c) is `Singularity.linearIndependent_initialMonomial`, for `Singularity.IsInitialFormPBasis`. The extension to a $p$-basis in (c), and (d) and (e), are not in Lean.
+
 *Idea of the proof.* A component $\tau^Ia_I^p$ has a value whose class modulo $p\Gamma_v$ is determined by the first $e'$ entries of $I$; components with different classes cannot cancel. Components in the same class are compared after division by the largest one, and then their residues cannot cancel because the residues of the last $s'$ elements form a $p$-basis of $\kappa_v$. For (e) the same two counts bound the number of components that an orthogonal $p$-basis can have.
 
 *Proof.* We write $e' = e'(v)$, $s' = s'(v)$, and split $I = (I', I'')$ with $I' \in \{0, \dots, p - 1\}^{e'}$ and $I'' \in \{0, \dots, p - 1\}^{s'}$; similarly $\tau = (\tau', \tau'')$.

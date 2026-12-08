@@ -30,7 +30,9 @@ Let $v$ be a valuation of a field $K$. A *coarsening* of $v$ is a valuation $w$ 
 
 (d) $\operatorname{trdeg}_k\kappa_w \le \operatorname{trdeg}_kK - 1$.
 
-Node: SG0V10130X · Lean: none
+Node: SG0V10130X · Lean: `Singularity.Monomialization.valuation_composite`
+
+Lean: (a) is `Singularity.Monomialization.exists_rank_of_ne_top` with `Singularity.Monomialization.exists_smallest_prime_ne_bot`, and (b), (c) and (d) are `Singularity.Monomialization.valuation_composite`, with $(\mathcal O_v)_{\mathfrak q}$ as `ValuationSubring.ofPrime` and $\mathcal O_v/\mathfrak q$ as `Singularity.ValuationSubring.reductionOfLE`.
 
 *Proof.* (a) By Proposition 4.1.4(c) and Theorem 4.3.2, $r = \operatorname{rk}v \le \operatorname{rr}(v) \le \operatorname{rr}(v) + s(v) \le \operatorname{trdeg}_kK$. By Proposition 4.1.4(a) the ideals of $\mathcal O_v$ form a chain, and by Proposition 4.1.4(b) the number of nonzero prime ideals is $\dim\mathcal O_v = r$, which is finite. So there is a smallest nonzero prime $\mathfrak q$.
 
