@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.26] - 2026-12-08
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.20. Theorems 5.4.2, 16.4.2 and 19.2.5 are proved, and Proposition 20.4.5 is proved from named hypotheses. Section 1.4 states that the residual order at a closed point with a larger residue field is computed after base change; Proposition 1.4.6 stays partial, since Lean proves the bound only for polynomials. Theorem 22.1.4 and Corollary 22.2.3 no longer take Theorem 19.2.5 and Lemma 8.1.2(1) as hypotheses. Theorem 7.4.1, Lemmas 8.1.2 and 13.3.3, and Propositions 7.1.3, 9.2.2, 9.2.4 and 20.4.4 record more steps and stay partial.
+
 ## [0.15.25] - 2026-12-08
 
 ### Changed
