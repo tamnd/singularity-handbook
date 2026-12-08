@@ -14,7 +14,7 @@ The input of the link is a scheme with a distinguished ideal that cuts out every
 
 **Definition 8.2.1 (boundary pair).** A *boundary pair* over $k$ is a pair $(Y, \pi)$ in which $Y$ is a normal integral separated scheme of finite type over $k$ and $\pi \subseteq \mathcal O_Y$ is a nonzero coherent ideal such that $Y \smallsetminus V(\pi)$ is regular. We call $\pi$ the *boundary ideal* and $V(\pi)$ the *boundary*.
 
-Node: SG0V100809 · Lean: none
+Node: SG0V100809 · Lean: `Singularity.IsBoundaryPair`
 
 A boundary pair is a pair in the sense of Definition 7.3.1: the boundary is nowhere dense because $\pi \ne 0$ and $Y$ is integral, and it contains $\operatorname{Sing} Y$. It is also the simplest instance of a graded pair (Definition 11.1.1), the one with the trivial torus, and Chapter 11 starts its induction from it.
 
@@ -58,6 +58,8 @@ The last result of the section says where the regularity of a blowup is decided.
 3. every point $y \in V(\pi\mathcal O_W)$ is the centre on $W$ of a point of $\mathcal L(Y, \pi)$, viewed as a point of $\mathcal L(W, \pi\mathcal O_W)$ by Theorem 7.3.5.
 
 Node: SG0V10080B · Lean: none
+
+Lean: part (2) is `Singularity.IsBlowup.isRegularScheme_iff`, and the form of part (3) with the cited input A.1.16 as a hypothesis, for an invertible inverse image of pi, is `Singularity.DominatingDVR.exists_linkPoint_centre`.
 
 *Proof.* Part 1 is Proposition 6.1.4, since $V(J) \subseteq V(\pi)$ is nowhere dense and $Y \smallsetminus V(\pi) \subseteq Y \smallsetminus V(J)$. For part 2, the open set $W \smallsetminus V(\pi\mathcal O_W)$ is isomorphic to $Y \smallsetminus V(\pi)$, which is regular, so the regularity of $W$ is decided at the points of $V(\pi\mathcal O_W)$.
 
