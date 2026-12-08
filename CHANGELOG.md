@@ -4,6 +4,16 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.58] - 2026-12-09
+
+### Added
+
+- Volume 10: a result that Lean proves as separate declarations, one for each part, now counts as proved. The map lists the parts of such a node in a new `lean.parts` field, Table D.1.1 lists their declarations, and `shb check` requires the Lean paragraph after the Node line to name every part. Lemma 13.1.8 is the first such result and is now proved.
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.55. Propositions 1.2.10 and 6.3.6 and Corollary 6.1.8 are proved. Propositions 2.2.1 and 6.1.5 and Lemma 10.1.5 are proved in parts. Proposition 9.4.2 is proved in parts from the named hypothesis A.3.2. Proposition 3.1.4, Lemma 12.3.3 and Lemma 20.3.7 get Lean lines and are now partial, not missing. Lemma 5.1.3 gets a Lean line with its Mathlib names, and Proposition 11.2.3 adds $j(Z) \le j(A)$ for closure frames to its Lean line.
+
 ## [0.15.57] - 2026-12-09
 
 ### Added
