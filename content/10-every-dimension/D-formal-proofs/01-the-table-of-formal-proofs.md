@@ -62,7 +62,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 3.6.4 | SG0V10030Z | none | missing |
 | Proposition 4.1.4 | SG0V100404 | `Singularity.Monomialization.ringKrullDim_eq_valuationRank` | proved |
 | Theorem 4.1.5 | SG0V100405 | `Singularity.Monomialization.chevalley_extension` | proved |
-| Theorem 4.2.3 | SG0V100408 | none | missing |
+| Theorem 4.2.3 | SG0V100408 | `Singularity.Monomialization.subsingleton_isCenter_of_isSeparated`, `Singularity.Monomialization.existsUnique_isCenter_of_isProper_spec` | proved |
 | Proposition 4.2.4 | SG0V100409 | none | missing |
 | Proposition 4.2.5 | SG0V10040A | none | missing |
 | Theorem 4.2.6 | SG0000000X | `Singularity.ZariskiRiemann.compactSpace` | proved |
@@ -157,7 +157,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Lemma 8.2.4 | SG0V10080B | none | missing |
 | Lemma 8.4.4 | SG0V10080K | `Singularity.LinkFrame.torusValuation_gauss` | proved |
 | Lemma 8.4.5 | SG0V10080M | `Singularity.LinkFrame.levelFibre_eq_singleton` | proved |
-| Lemma 8.4.7 | SG0V10080Q | none | missing |
+| Lemma 8.4.7 | SG0V10080Q | `Singularity.LinkFrame.exists_isStable_stalkIso_chartRing`, `Singularity.LinkFrame.exists_isStable_controlsAt_chartRing` | proved from named hypotheses |
 | Proposition 8.4.8 | SG0V10080R | none | missing |
 | Theorem 8.5.1 | SG0V10080N | `Singularity.ReductionFFiniteInDim`, `Singularity.oneBlowup_of_propertyRAt` | proved from named hypotheses |
 | Corollary 8.5.2 | SG0V10080P | none | missing |
@@ -174,7 +174,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 9.3.5 | SG0V10090G | `Singularity.exists_step_taylorIdeal`, `Singularity.exists_isLogRefinement_step` | proved from named hypotheses |
 | Lemma 9.3.6 | SG0V10090H | `Singularity.taylorCoeffIdeal_map_le_of_finiteType` | proved from named hypotheses |
 | Proposition 9.3.7 | SG0V10090R | none | missing |
-| Proposition 9.3.8 | SG0V10090J | none | missing |
+| Proposition 9.3.8 | SG0V10090J | `Singularity.exists_commonLogRefinement` | proved from named hypotheses |
 | Proposition 9.4.2 | SG0V10090M | none | missing |
 | Lemma 9.4.3 | SG0V10090N | `Singularity.isOpen_setOf_liesOver_idealNorm_lt_one` | proved |
 | Lemma 9.4.4 | SG0V10090P | `Singularity.setOf_liesOver_centre_mem_subset_interior_visibleSet` | proved from named hypotheses |
@@ -393,12 +393,12 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 1 | 18 | 4 | 3 | 3 | 8 |
 | 2 | 4 | 0 | 0 | 0 | 4 |
 | 3 | 22 | 6 | 0 | 1 | 15 |
-| 4 | 22 | 8 | 6 | 2 | 6 |
+| 4 | 22 | 9 | 6 | 2 | 5 |
 | 5 | 15 | 8 | 2 | 1 | 4 |
 | 6 | 27 | 3 | 0 | 1 | 23 |
 | 7 | 24 | 17 | 0 | 3 | 4 |
-| 8 | 13 | 3 | 1 | 0 | 9 |
-| 9 | 18 | 3 | 9 | 1 | 5 |
+| 8 | 13 | 3 | 2 | 0 | 8 |
+| 9 | 18 | 3 | 10 | 1 | 4 |
 | 10 | 14 | 10 | 0 | 0 | 4 |
 | 11 | 11 | 5 | 1 | 0 | 5 |
 | 12 | 11 | 3 | 3 | 1 | 4 |
@@ -415,4 +415,4 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 23 | 15 | 6 | 3 | 0 | 6 |
 | 24 | 11 | 3 | 0 | 4 | 4 |
 | 25 | 3 | 0 | 1 | 0 | 2 |
-| all | 369 | 169 | 49 | 19 | 132 |
+| all | 369 | 170 | 51 | 19 | 129 |
