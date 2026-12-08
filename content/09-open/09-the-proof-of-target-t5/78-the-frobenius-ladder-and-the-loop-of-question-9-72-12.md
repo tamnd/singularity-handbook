@@ -262,11 +262,11 @@ Status: a result of this project from the n2disc research notes, checked by the 
 
 *Proof.* Apply Theorem 9.78.9 with $E_1 = k(u)$. The element $w^p$ is transcendental over $k(u)$, and $E = k(u)(w^p)$ (Example 3.45.14, part 2). The element $w$ lies in $k((u))$, the closure of $k(u)$ (Example 3.45.13, part 2). M($k(u)$) holds, and each state of $k(u)$ has the ring $k[u]_{(u)}$ (Example 3.45.13, part 3). Each element of $k(u)^\times$ is a unit of $k[u]_{(u)}$ times a power of $u$, and divisibility follows the value. So in Step 7 we may take $(R_1, D_1) = (k[u]_{(u)}, \{u\})$, and in Step 4 we may take $\pi = u^K$ with $K \ge 0$. Then $R_E = k[u, s]_{(u, s)}$ and $s = a_t/u^{pK}$. $\square$
 
-**Example.** We follow Corollary 9.78.10 for $Z = \{1\}$. Then $\Sigma_E = \{1\}$. Let $N \ge 1$, let $c_N = \sum_{n \le N}u^{n!} \in k[u]$, and take $\mu = u$ and $c = c_N$. Then $\nu(w - c_N) = (N + 1)! > \nu(\mu)$, so $(u, c_N)$ is a Taylor center for $Z$, with $t = (w - c_N)/u$ and $\nu(a_t) = p((N + 1)! - 1)$. Put $K = (N + 1)! - 2$ and $s = a_t/u^{pK}$, so that $\nu(s) = p$. Since $w^p = c_N^p + u^{p(K+1)}s$, we have $E = k(u, s)$, and $s$ is transcendental over $k(u)$. The state $(k[u, s]_{(u, s)}, \{u, s\})$ has property (i), because $1 \mid u^{pK}s = a_t$, and property (ii), because $a_t$ has the exponent $(pK, 1)$. Step 1 of the proof of Theorem 9.72.10 now gives $t' = t/u^K = (w - c_N)/u^{(N+1)! - 1}$ with $t'^p = s$ and $\nu(t') = 1$, and the state $(k[u, t']_{(u, t')}, \{u, t'\})$ of $G$. This is a state of the kind that Proposition 3.45.10 builds from the base $k(u)$. A state $(R, \{u\})$ as in Proposition 9.78.8 has no second parameter, and it cannot see $s$.
+**Example 9.78.11.** We follow Corollary 9.78.10 for $Z = \{1\}$. Then $\Sigma_E = \{1\}$. Let $N \ge 1$, let $c_N = \sum_{n \le N}u^{n!} \in k[u]$, and take $\mu = u$ and $c = c_N$. Then $\nu(w - c_N) = (N + 1)! > \nu(\mu)$, so $(u, c_N)$ is a Taylor center for $Z$, with $t = (w - c_N)/u$ and $\nu(a_t) = p((N + 1)! - 1)$. Put $K = (N + 1)! - 2$ and $s = a_t/u^{pK}$, so that $\nu(s) = p$. Since $w^p = c_N^p + u^{p(K+1)}s$, we have $E = k(u, s)$, and $s$ is transcendental over $k(u)$. The state $(k[u, s]_{(u, s)}, \{u, s\})$ has property (i), because $1 \mid u^{pK}s = a_t$, and property (ii), because $a_t$ has the exponent $(pK, 1)$. Step 1 of the proof of Theorem 9.72.10 now gives $t' = t/u^K = (w - c_N)/u^{(N+1)! - 1}$ with $t'^p = s$ and $\nu(t') = 1$, and the state $(k[u, t']_{(u, t')}, \{u, t'\})$ of $G$. This is a state of the kind that Proposition 3.45.10 builds from the base $k(u)$. A state $(R, \{u\})$ as in Proposition 9.78.8 has no second parameter, and it cannot see $s$.
 
 The mechanism of Theorem 9.78.9 never occurs on the ladder of a field of (O), and the reason is condition (C).
 
-**Proposition 9.78.11 (no such base when (C) fails).** Let $F$ be a field of the data of T5-R on which (C) fails, for example a field of (O). Let $\partial_i$ be not continuous, and let $j \ge 0$. Then the step $S_{i, j}$ has no field $E_1 \subseteq P_{i, j+1}$ with the hypotheses of Theorem 9.78.9. Already for $j = 0$ the step $(P_i, t_i, F)$ has no such field.
+**Proposition 9.78.12 (no such base when (C) fails).** Let $F$ be a field of the data of T5-R on which (C) fails, for example a field of (O). Let $\partial_i$ be not continuous, and let $j \ge 0$. Then the step $S_{i, j}$ has no field $E_1 \subseteq P_{i, j+1}$ with the hypotheses of Theorem 9.78.9. Already for $j = 0$ the step $(P_i, t_i, F)$ has no such field.
 
 Status: a result of this project from the n2disc research notes, checked by the referee report on them, with its repair: the proof uses Corollary 9.65.7, part 1, and is Remark 9.65.12 read on the ladder steps. It has the dependence of Corollary 9.65.7: it rests on Theorem 4.1.2, part 1 ([Kuh10]), and on Section 9.10. Not in Lean.
 
@@ -280,7 +280,7 @@ So Corollary 9.78.10 answers part 3 of Question 9.72.12, but the answer does not
 
 We record the routes to (N2-disc) that we tried and that fail, each with the step that fails. These are failing steps, not theorems.
 
-**Remark 9.78.12 (routes that fail).**
+**Remark 9.78.13 (routes that fail).**
 
 1. Termination of the loop by an invariant made of the deficit and the defect. The deficit $\delta(G)$ and the defect $p$ of $G/E$ (Proposition 9.72.6, part 1) depend only on the step $(E, G)$. The loop changes only the center and the state, so these numbers are constant along it. Under the universal reading, no invariant at all can force every run to stop: Example 3.45.14 has a run that never stops (Proposition 9.78.8), and (T) holds there (Corollary 9.78.10). The failing step: a strict decrease of "deficit plus defect" at an improvement step. The change is always zero.
 2. (T) through a dense base of smaller transcendence degree. Theorem 9.78.9 holds in general, but on the ladder of a field without (C) its base would be a dense subfield of transcendence degree $m + 1$, and Proposition 9.78.11 excludes it. The failing step: "$z$ lies in the closure of $E_1$" for a field $E_1 \subseteq P_{i, j+1}$ of transcendence degree $m + 1$.
@@ -294,7 +294,7 @@ Status: a remark of this project from the n2disc research notes, checked by the 
 
 The open part of this section is a question in three parts.
 
-**Question 9.78.13 (the ladder questions).**
+**Question 9.78.14 (the ladder questions).**
 
 1. (EXIT-all): does every field $F$ of (O1-bi, disc) have, for some $i$ with $\partial_i$ not continuous, a rung $P_{i, n}$ with $n \ge 1$ outside (O)?
 2. (T|M-lad): let $F$ lie in (O1-bi, disc), let $\partial_i$ be not continuous, and let $j \ge 0$. If M($P_{i, j+1}$) holds, does (T) hold at the step $S_{i, j}$?

@@ -579,7 +579,7 @@ This statement is not in Lean.
 
 ### The value $\mu^*$
 
-**Proposition 9.28.35 (the range of $\mu^*$).** Let $\wp(\theta) = g$ be a defect step over $N_2$. Then $\mu^* \in (-\infty, 0]$ or $\mu^* = \infty$, and $\mu^* = \infty$ if and only if the step is of the first kind.
+**Proposition 9.28.34 (the range of $\mu^*$).** Let $\wp(\theta) = g$ be a defect step over $N_2$. Then $\mu^* \in (-\infty, 0]$ or $\mu^* = \infty$, and $\mu^* = \infty$ if and only if the step is of the first kind.
 
 Status: a result of this project, from Theorem 9.26.25, part 1. A second reader of the project checked the proof and found no error. No outside expert has read it.
 
@@ -587,7 +587,7 @@ This statement is not in Lean.
 
 *Proof.* The set $R$ is not empty (Lemma 9.6.9). For a nonconstant $f \in R$ the top Hasse derivative is a nonzero constant, so $\mu_f$ is a real number. So $\mu^* > -\infty$. If $R$ contains a constant, then $\mu^* = \infty$. If $R$ contains no constant, then no $f \in R$ has $\mu_f > 0$: the proof of Theorem 9.26.25, part 1, turns such an $f$ into a constant element of $R$. So $\mu^* \le 0$. $\square$
 
-**Remark 9.28.36 (what Theorem 9.28.19 says about $\mu^*$).** In the families of Theorem 9.28.19, $\mu^* = \mu_0 < 0$ is attained by $f_0$. So the hypotheses $\mu^* < 0$ and attainment of Theorem 9.26.25, part 2, hold there, and (P1) in part 1, or (P2) in part 2, fails. So (P) is false for these steps, and not only unproved. Neither (P1) nor (P2) holds in general.
+**Remark 9.28.35 (what Theorem 9.28.19 says about $\mu^*$).** In the families of Theorem 9.28.19, $\mu^* = \mu_0 < 0$ is attained by $f_0$. So the hypotheses $\mu^* < 0$ and attainment of Theorem 9.26.25, part 2, hold there, and (P1) in part 1, or (P2) in part 2, fails. So (P) is false for these steps, and not only unproved. Neither (P1) nor (P2) holds in general.
 
 The boundary $\mu_0 \ge 0$. If $\mu_0 > 0$, then $f_0$ has $\mu_{f_0} > 0$, and the step is of the first kind by Theorem 9.26.25, part 1. If $\mu_0 = 0$, the proof of Theorem 9.28.19, part 1, fails at one place. In Case A the term $-h^{[pj]}$ can have the weight exactly $0$ and a value in $\beta + p\Gamma$, and then it can cancel $\kappa(w^{[j]})^p$ at the index $pj$. Case B still gives $\mu_f \le p\mu_h < 0$. So for $\mu_0 = 0$ either the step is of the first kind, or $\mu^* = 0$ and it is attained by $f_0$. For $w = S$, Theorem 9.28.51 decides it: $\mu^* = 0$, attained by $f_0$.
 
@@ -595,7 +595,7 @@ The general attainment of $\mu^*$ when $\mu^* < 0$ is not decided here. Theorem 
 
 This statement is not in Lean.
 
-**Question 9.28.37 (the boundary $\mu_0 = 0$).** Let $\mu_0 = 0$ in Theorem 9.28.19, part 1, for example $g = t_1 + \kappa t_2^p$ with $\nu(\kappa) = -p\lambda_2 \notin p\Gamma$. This needs $p\lambda_2 \in \Gamma$ and $\lambda_2 \notin \Gamma$, and $\lambda_2 < 1$, so that $\nu(\kappa) > -p = \lambda_1$ and the step is a defect step by Proposition 9.28.16 (with $\nu(t_2) = 0$). An instance is $\lambda_2 = 1/p$ and $\kappa = x_1^{-1}$ in the other data of Theorem 9.28.23. For $p = 2$ this is the data of Theorem 9.28.23 with $x_1^{-1}$ in the place of $\kappa_0$. Is there $c \in N_2$ with $\kappa t_2^p - \wp(c) \in N_1$?
+**Question 9.28.36 (the boundary $\mu_0 = 0$).** Let $\mu_0 = 0$ in Theorem 9.28.19, part 1, for example $g = t_1 + \kappa t_2^p$ with $\nu(\kappa) = -p\lambda_2 \notin p\Gamma$. This needs $p\lambda_2 \in \Gamma$ and $\lambda_2 \notin \Gamma$, and $\lambda_2 < 1$, so that $\nu(\kappa) > -p = \lambda_1$ and the step is a defect step by Proposition 9.28.16 (with $\nu(t_2) = 0$). An instance is $\lambda_2 = 1/p$ and $\kappa = x_1^{-1}$ in the other data of Theorem 9.28.23. For $p = 2$ this is the data of Theorem 9.28.23 with $x_1^{-1}$ in the place of $\kappa_0$. Is there $c \in N_2$ with $\kappa t_2^p - \wp(c) \in N_1$?
 
 A positive answer makes the step of the first kind. A negative answer gives $\mu^* = 0$, attained by $f_0 = t_1 + \kappa S^p$ with $M(f_0) = \{p\}$.
 
@@ -607,7 +607,7 @@ This statement is not in Lean.
 
 The steps of Theorem 9.28.23 are henselian rational over $h(k(x, t_2))$. To use the tame descent of Section 9.26 for them, we need the type of $t_1$ and of $\theta$ over $h(k(y, t_2))$. The next lemma gives the type of $t_1$ from one condition on $t_2$. In this part and the next ones, $h(E)$ is the henselization of a subfield $E \subseteq \tilde\Omega$ inside $\tilde\Omega$, and $h(E) = h(E')$ when $E \subseteq E' \subseteq h(E)$ (Lemma 3.52.1).
 
-**Definition 9.28.38 (independent pairs).** Let $A \subseteq \tilde\Omega$ be a subfield, and let $s_1, s_2 \in \tilde\Omega$. The pair $(s_1, s_2)$ is *independent* over $A$ if:
+**Definition 9.28.37 (independent pairs).** Let $A \subseteq \tilde\Omega$ be a subfield, and let $s_1, s_2 \in \tilde\Omega$. The pair $(s_1, s_2)$ is *independent* over $A$ if:
 
 - $s_1$ is a t-element over $A$;
 - $s_2$ is a t-element over $h(A(s_1))$;
@@ -615,7 +615,7 @@ The steps of Theorem 9.28.23 are henselian rational over $h(k(x, t_2))$. To use 
 
 This statement is not in Lean.
 
-**Lemma 9.28.39 (symmetry of independent pairs).** Let $(s_1, s_2)$ be independent over $A$, and put $\delta_1 = \operatorname{dist}(s_1, A)$ and $\delta_2 = \operatorname{dist}(s_2, h(A(s_1)))$.
+**Lemma 9.28.38 (symmetry of independent pairs).** Let $(s_1, s_2)$ be independent over $A$, and put $\delta_1 = \operatorname{dist}(s_1, A)$ and $\delta_2 = \operatorname{dist}(s_2, h(A(s_1)))$.
 
 1. $s_2$ is a t-element over $A$, and $\operatorname{dist}(s_2, A) = \delta_2$.
 2. $s_1$ is a t-element over $h(A(s_2))$, and $\operatorname{dist}(s_1, h(A(s_2))) = \delta_1$.
@@ -648,7 +648,7 @@ Step 5: comparison. By Step 3 the coefficients of $\Phi(s_2, Y)$ and of $\Phi(a,
 
 By part 1 and part 2, $s_2$ is a t-element over $A$, $s_1$ is a t-element over $h(A(s_2))$, and $\operatorname{dist}(s_1, A) = \delta_1 = \operatorname{dist}(s_1, h(A(s_2)))$. This is the independence of $(s_2, s_1)$. $\square$
 
-**Example 9.28.40 (the condition (H) is needed).** Let $t_1$ and $t_2$ be as in Theorem 9.28.23, so that $\nu(t_2) = 0$, and put $t'_2 = t_1 + t_2$. By Lemma 9.26.7, part 2, $t'_2$ is a t-element over $N_1$ with $\operatorname{dist}(t'_2, N_1) = \lambda_2 = 1/2$. The element $t_1$ is a t-element over $h(K_0)$ (Example 9.26.4, part 1), and $N_1 = h(h(K_0)(t_1))$. But (H) fails for $(t_1, t'_2)$ over $h(K_0)$. For $a \in h(K_0)$ we have $\nu(t_1 - a) \le \lambda_1 = -p < 0 = \nu(t_2)$, so $\nu(t'_2 - a) = \nu(t_1 - a)$, and $\operatorname{dist}(t'_2, h(K_0)) = \operatorname{dist}(t_1, h(K_0)) = -p$ by Lemma 4.5.1. The conclusion of Lemma 9.28.39, part 2, fails too: $\nu(t_1 - t'_2) = \nu(t_2) = 0$, so $\operatorname{dist}(t_1, h(k(x, t'_2))) \ge 0 > -p = \operatorname{dist}(t_1, h(K_0))$.
+**Example 9.28.39 (the condition (H) is needed).** Let $t_1$ and $t_2$ be as in Theorem 9.28.23, so that $\nu(t_2) = 0$, and put $t'_2 = t_1 + t_2$. By Lemma 9.26.7, part 2, $t'_2$ is a t-element over $N_1$ with $\operatorname{dist}(t'_2, N_1) = \lambda_2 = 1/2$. The element $t_1$ is a t-element over $h(K_0)$ (Example 9.26.4, part 1), and $N_1 = h(h(K_0)(t_1))$. But (H) fails for $(t_1, t'_2)$ over $h(K_0)$. For $a \in h(K_0)$ we have $\nu(t_1 - a) \le \lambda_1 = -p < 0 = \nu(t_2)$, so $\nu(t'_2 - a) = \nu(t_1 - a)$, and $\operatorname{dist}(t'_2, h(K_0)) = \operatorname{dist}(t_1, h(K_0)) = -p$ by Lemma 4.5.1. The conclusion of Lemma 9.28.39, part 2, fails too: $\nu(t_1 - t'_2) = \nu(t_2) = 0$, so $\operatorname{dist}(t_1, h(k(x, t'_2))) \ge 0 > -p = \operatorname{dist}(t_1, h(K_0))$.
 
 Status: elementary. We give the computation, and we do not claim that it is new.
 
@@ -656,7 +656,7 @@ This statement is not in Lean.
 
 ### Condition (t) for the counterexample
 
-**Theorem 9.28.41 (condition (t) holds for the counterexample).** Take the data of Theorem 9.28.23, let $n_0 \ge 1$ be prime to $p$, let $y = (y_1, y_2)$ with $y_i^{n_0} = x_i$, and put $K' = h(k(y))$ and $B' = h(k(y, t_2))$. The case $n_0 = 1$, with $y = x$ and $K' = h(K_0)$, is allowed.
+**Theorem 9.28.40 (condition (t) holds for the counterexample).** Take the data of Theorem 9.28.23, let $n_0 \ge 1$ be prime to $p$, let $y = (y_1, y_2)$ with $y_i^{n_0} = x_i$, and put $K' = h(k(y))$ and $B' = h(k(y, t_2))$. The case $n_0 = 1$, with $y = x$ and $K' = h(K_0)$, is allowed.
 
 1. The pair $(t_1, t_2)$ is independent over $K'$, and so is $(t_2, t_1)$. In particular $t_1$ is a t-element over $B'$ with $\operatorname{dist}(t_1, B') = \lambda_1 = -p$.
 2. The element $\theta$ with $\wp(\theta) = g = t_1 + \kappa_0t_2^p$ is a t-element over $B'$ with $\operatorname{dist}(\theta, B') = -1$.
@@ -688,7 +688,7 @@ The exchanged weights. For $F \in B_2[X]$ and $i \ge 1$ put $w'_i(F) = \nu(F^{[i
 
 Normalizations. Let $\lambda_1 < \infty$, let $A \in N_1$, and let $[A]_{N_1}$ be a defect class with the supremum $s_A$. Let $\wp(\zeta) = A$. By Lemma 9.28.2, $N_1(\zeta)/N_1$ is a defect step. Proposition 4.5.12 with the base $h(K_0)$, the coordinate $t_1$ and $L = N_1$ gives $c_0 \in N_1$ and $f_1 \in h(K_0)[X]$ with $A - \wp(c_0) = f_1(t_1)$ and $J_{t_1}(f_1) = 1$, such that $\zeta - c_0$ is a coordinate of $N_1(\zeta)$ over $h(K_0)$. Since $J$ is the largest element of the dominant set, $M(f_1) = \{1\}$. We call such a pair $(c_0, f_1)$ a *normalization* of $[A]_{N_1}$, and we put $\mu_A = w_1(f_1) = \nu(f_1^{[1]}(t_1)) + \lambda_1$, the weight at $t_1$ over $h(K_0)$. The number $\mu_A$ may depend on the normalization. Each statement below is for one fixed normalization.
 
-**Lemma 9.28.42 (the normalized defect part).** Let $\lambda_1 < \infty$, let $[A]_{N_1}$ be a defect class with the supremum $s_A$, let $(c_0, f_1)$ be a normalization, and let $\zeta' = \zeta - c_0$, so that $\wp(\zeta') = f_1(t_1)$.
+**Lemma 9.28.41 (the normalized defect part).** Let $\lambda_1 < \infty$, let $[A]_{N_1}$ be a defect class with the supremum $s_A$, let $(c_0, f_1)$ be a normalization, and let $\zeta' = \zeta - c_0$, so that $\wp(\zeta') = f_1(t_1)$.
 
 1. $\zeta'$ is a t-element over $h(K_0)$, and $\operatorname{dist}(\zeta', h(K_0)) = \mu_A/p$.
 2. $\mu_A \le 0$.
@@ -709,7 +709,7 @@ This statement is not in Lean.
 
 (4) The polynomial $X$ has $M(X) = \{1\}$ and $w_1(X) = \lambda_1 = -p$. Let $\sigma = x_1^{-2}s$, so that $\wp(\sigma) = t_1$. The element $\sigma$ is transcendental over $h(K_0)$, because $t_1$ is. The field $h(h(K_0)(\sigma))$ contains $t_1$ and $\sigma$, so it is $N_1(\sigma)$. The extension $N_1(\sigma)/h(K_0)$ is immediate (Setting H), and $\operatorname{dist}(\sigma, h(K_0)) = \operatorname{dist}(\sigma, K_0) = -1$ by Lemma 4.5.1. So $\sigma - 0$ is a coordinate of $N_1(\sigma)$ over $h(K_0)$, and $(0, X)$ is a normalization. By Lemma 9.28.14, $s_{t_1} = -p$. $\square$
 
-**Question 9.28.43 (the number $\mu_A$).** Does $\mu_A$ depend on the normalization? Is $\mu_A = s_A$ for each defect class $[A]_{N_1}$ and each normalization?
+**Question 9.28.42 (the number $\mu_A$).** Does $\mu_A$ depend on the normalization? Is $\mu_A = s_A$ for each defect class $[A]_{N_1}$ and each normalization?
 
 By Lemma 9.28.42, part 4, the answer to the second question is yes for $A = t_1$. A positive answer in general would make the cases (Res-r) and (Res-d) of Proposition 9.28.47 statements about the suprema of the two classes, with no choice. Remark 9.49.10 gives a positive answer for the classes $[A]_{N_1}$ that the gap lemma produces (Theorem 9.40.3, part 2, under (Ind)): $\mu_A = s_A = s_g$ for every normalization. The same holds over the framed fields of the chain. It is also positive for the classes $[a_0(b)]_{N_1}$ of a no gap configuration in $\mathcal{F}_2$ (Proposition 9.68.14, part 2), if such a configuration exists.
 
@@ -717,7 +717,7 @@ Status: open.
 
 This statement is not in Lean.
 
-**Proposition 9.28.44 (the second kind for the exchanged pair gives (Alt3)).** Let $(t_1, t_2)$ be independent over $h(K_0)$, and let $\wp(\theta) = g$ be a defect step over $N_2$. Assume that $[g]_{N_2}$ contains $F(t_1)$ with $F \in B_2[X]$ nonconstant and $M'(F) = \{1\}$.
+**Proposition 9.28.43 (the second kind for the exchanged pair gives (Alt3)).** Let $(t_1, t_2)$ be independent over $h(K_0)$, and let $\wp(\theta) = g$ be a defect step over $N_2$. Assume that $[g]_{N_2}$ contains $F(t_1)$ with $F \in B_2[X]$ nonconstant and $M'(F) = \{1\}$.
 
 1. $F(t_1)$ is a t-coordinate of $N_2$ over $B_2$ with $\operatorname{dist}(F(t_1), B_2) = \mu'_F$. So $N_2 = h(k(x, t_2, F(t_1)))$.
 2. Let $c \in N_2$ with $g - \wp(c) = F(t_1)$, and put $\theta' = \theta - c$. Then $N_2(\theta) = h(k(x, t_2, \theta'))$, the elements $x, t_2, \theta'$ are algebraically independent over $k$, and (Alt3) holds for the pair $(F(t_1), t_2)$.
@@ -733,7 +733,7 @@ This statement is not in Lean.
 
 (3) By Proposition 9.26.6 over $B_2$, $F(t_1)$ is a t-element over $B_2$ with the distance $\mu'_F$. Apply Proposition 9.26.8 with $B = B_2$, $\theta_0 = \theta'$ and $w = F(t_1)$. Its part 0, with $N_2$ as the henselian field that contains $w$, applies because $\theta' \notin N_2$, and gives $\operatorname{dist}(\theta', B_2) \le 0$. Its part 2 gives the equivalence. $\square$
 
-**Proposition 9.28.45 (a dominant first level defect part gives (Alt3)).** Let $(t_1, t_2)$ be independent over $h(K_0)$. Let $\wp(\theta) = g$ be a defect step over $N_2$ with $g = A + Y$, where $A \in N_1$, $[A]_{N_1}$ is a defect class, and $Y \in N_2$. Assume that for some normalization of $[A]_{N_1}$, with the number $\mu_A$, the following holds:
+**Proposition 9.28.44 (a dominant first level defect part gives (Alt3)).** Let $(t_1, t_2)$ be independent over $h(K_0)$. Let $\wp(\theta) = g$ be a defect step over $N_2$ with $g = A + Y$, where $A \in N_1$, $[A]_{N_1}$ is a defect class, and $Y \in N_2$. Assume that for some normalization of $[A]_{N_1}$, with the number $\mu_A$, the following holds:
 
 - (R') some $e \in [Y]_{N_2}$ has $\operatorname{dist}(e, B_2) > \mu_A$.
 
@@ -763,7 +763,7 @@ The last term has a positive value, so it lies in $\wp(N_2)$ by Lemma 4.2.19. So
 
 Case (a) with $Y \in B_2$ gives again the separated steps of Corollary 9.28.30 with $[D]_{N_1}$ a defect class, now with the representative $F(t_1)$ of the exchanged second kind, whose type over $B_2$ Proposition 9.28.44, part 3, decides. Case (c) contains steps that are not linear in $t_1$ over $B_2$.
 
-**Example 9.28.46 (a step of neither kind that is not linear in $t_1$).** Take the data of Theorem 9.28.23, with $\beta = \nu(\kappa_0)$. Let $\eta$ be an integer with $\eta \ge 3p$ if $p$ is odd and $\eta \ge 6$ if $p = 2$. Put
+**Example 9.28.45 (a step of neither kind that is not linear in $t_1$).** Take the data of Theorem 9.28.23, with $\beta = \nu(\kappa_0)$. Let $\eta$ be an integer with $\eta \ge 3p$ if $p$ is odd and $\eta \ge 6$ if $p = 2$. Put
 $$B = \kappa_0(1 + x_1^\eta t_1^2), \qquad g = t_1 + Bt_2^p.$$
 
 1. $B \in N_1$ and $B \notin B_2$.
@@ -787,7 +787,7 @@ This statement is not in Lean.
 
 The example also satisfies (R') of Proposition 9.28.45 in the form (c), with $A = t_1$, the normalization $(0, X)$, $\mu_A = -p$ and $E = 0$. In the first test of the widened question on steps $A + Bt_2^p$ with $B \notin B_2$, the step has no representative of either kind for the pair $(t_1, t_2)$, and it has one of the second kind for the exchanged pair $(t_2, t_1)$.
 
-**Proposition 9.28.47 (what is left at one step).** Let $(t_1, t_2)$ be independent over $h(K_0)$, and let $\wp(\theta) = g = A + Y$ be a defect step over $N_2$ as in Proposition 9.28.45, with a fixed normalization of $[A]_{N_1}$ and its number $\mu_A$. Assume that (R') fails for this normalization: $\operatorname{dist}(e, B_2) \le \mu_A$ for each $e \in [Y]_{N_2}$. Then $[Y]_{N_2}$ does not meet $B_2$, each $e \in [Y]_{N_2}$ has $\nu(e) \le \mu_A$, and exactly one of the following holds:
+**Proposition 9.28.46 (what is left at one step).** Let $(t_1, t_2)$ be independent over $h(K_0)$, and let $\wp(\theta) = g = A + Y$ be a defect step over $N_2$ as in Proposition 9.28.45, with a fixed normalization of $[A]_{N_1}$ and its number $\mu_A$. Assume that (R') fails for this normalization: $\operatorname{dist}(e, B_2) \le \mu_A$ for each $e \in [Y]_{N_2}$. Then $[Y]_{N_2}$ does not meet $B_2$, each $e \in [Y]_{N_2}$ has $\nu(e) \le \mu_A$, and exactly one of the following holds:
 
 - (Res-r) $[Y]_{N_2}$ is a ramified class whose largest value $\gamma$ is $\mu_A = s_A$. Here $\gamma \notin p\Gamma$.
 - (Res-d) $[Y]_{N_2}$ is a defect class with the supremum $s_Y = \mu_A$.
@@ -799,7 +799,7 @@ This statement is not in Lean.
 
 *Proof.* An element of $B_2$ has the distance $\infty$ to $B_2$, and $\nu(e) \le \operatorname{dist}(e, B_2)$. So the first two claims hold. In particular $0 \notin [Y]_{N_2}$, so the class is not trivial (Lemma 9.28.1, part 3, over $N_2$). Let it be ramified, with the largest value $\gamma$, attained at $e$. Then $\gamma < 0$, $\gamma \notin p\Gamma$, and $\gamma \le \mu_A$. Assume that $\gamma < s_A$. By Lemma 9.28.3, part 3, $[A]_{N_2}$ is a defect class with the supremum $s_A$, so it contains $a$ with $\nu(a) > \gamma$. Then $a + e \in [g]_{N_2}$ has the value $\gamma$, which is negative and not in $p\Gamma$. By Lemma 9.28.1, part 3, $[g]_{N_2}$ is then ramified. But it is a defect class by Lemma 9.28.2. So $\gamma \ge s_A$, and $s_A \le \gamma \le \mu_A \le s_A$ by Lemma 9.28.42, part 3. This is (Res-r). If $[Y]_{N_2}$ is a defect class, then $s_Y = \sup_e\nu(e) \le \mu_A$, which is (Res-d) or (Y-dom). The three cases exclude each other. $\square$
 
-**Remark 9.28.48 (the open cases for steps with a first level defect part).** Let $(t_1, t_2)$ be independent over $h(K_0)$.
+**Remark 9.28.47 (the open cases for steps with a first level defect part).** Let $(t_1, t_2)$ be independent over $h(K_0)$.
 
 - For $A = t_1$ with the normalization $(0, X)$ in the data of Lemma 9.28.14, the case (Res-r) is empty, because it needs $\gamma = \mu_A \notin p\Gamma$, and $\mu_A = -p \in p\Gamma$. So only (Res-d) and (Y-dom) remain there.
 - Linear steps do not need Proposition 9.28.47. If $[g]_{N_2}$ contains $ut_1 + v$ with $u, v \in B_2$ and $u \ne 0$, then (Alt3) holds by Proposition 9.28.17, in each of the three cases. For example, let $g = t_1 + c(t_1t_2)^p$ with $c = d^p$ and $d \in K_0$. Then $c(t_1t_2)^p = (dt_1t_2)^p \equiv dt_1t_2$ modulo $\wp(N_2)$, so $g \equiv t_1(1 + dt_2)$. The condition $c = d^p$ cannot be replaced by $\nu(c) \in p\Gamma$: the element $1 + x_1$ has the value $0$, and it is not a $p$-th power in $H$.
@@ -813,7 +813,7 @@ This statement is not in Lean.
 
 Let $K' = h(k(y))$ be the henselian monomial base of Proposition 9.6.7, and let $N_2(y) = L_0 \subseteq L_1 \subseteq \dots \subseteq L_n = L_s(y)$ be the chain of defect steps there. The value group is $\Gamma'$. The next theorem keeps an independent pair along one step, with the second member fixed.
 
-**Theorem 9.28.49 (an independent pair passes through one step).** Let $L_i = h(k(y, s_1, s_2))$ with $(s_1, s_2)$ independent over $K'$ and $L_i/K'$ immediate. Put $B_1 = h(K'(s_1))$, $B_2 = h(K'(s_2))$ and $\delta_1 = \operatorname{dist}(s_1, K')$. Let $L_{i + 1} = L_i(\theta)$ with $\wp(\theta) = g$ be a defect step over $L_i$, with $g = w + Y$, where $w \in B_1$, $\wp(\zeta) = w$ is a defect step over $B_1$, and $Y \in L_i$. Let $(c, f_1)$ be given by Proposition 4.5.12 with the base $K'$, the coordinate $s_1$ and $L = B_1$: $w - \wp(c) = f_1(s_1)$ with $c \in B_1$, $f_1 \in K'[X]$ and $M_{s_1}(f_1) = \{1\}$, and $\zeta - c$ is a coordinate of $B_1(\zeta)$ over $K'$. Put $\mu' = \nu(f_1^{[1]}(s_1)) + \delta_1$. Assume:
+**Theorem 9.28.48 (an independent pair passes through one step).** Let $L_i = h(k(y, s_1, s_2))$ with $(s_1, s_2)$ independent over $K'$ and $L_i/K'$ immediate. Put $B_1 = h(K'(s_1))$, $B_2 = h(K'(s_2))$ and $\delta_1 = \operatorname{dist}(s_1, K')$. Let $L_{i + 1} = L_i(\theta)$ with $\wp(\theta) = g$ be a defect step over $L_i$, with $g = w + Y$, where $w \in B_1$, $\wp(\zeta) = w$ is a defect step over $B_1$, and $Y \in L_i$. Let $(c, f_1)$ be given by Proposition 4.5.12 with the base $K'$, the coordinate $s_1$ and $L = B_1$: $w - \wp(c) = f_1(s_1)$ with $c \in B_1$, $f_1 \in K'[X]$ and $M_{s_1}(f_1) = \{1\}$, and $\zeta - c$ is a coordinate of $B_1(\zeta)$ over $K'$. Put $\mu' = \nu(f_1^{[1]}(s_1)) + \delta_1$. Assume:
 
 - (R*) some $e \in [Y]_{L_i}$ has $\nu(e) > \mu'$.
 
@@ -849,7 +849,7 @@ The condition (R*) is stronger than the condition (R') of Proposition 9.28.45 in
 
 In the separated case $Y = E \in B_2$, (R*) holds if $\nu(E - \wp(b)) > \mu'$ for some $b \in B_2$. This is so if $E \in \wp(B_2)$, if $\wp(X) = E$ is a defect step over $B_2$ whose class has a supremum $s_E > \mu'$, or if the class $[E]_{B_2}$ has an element of value greater than $\mu'$. We use only this direction. When $\wp(X) = E$ is a defect step over $B_2$, the theorem with the roles of $s_1$ and $s_2$ exchanged applies with the partner $s_1$ if the supremum $s_w$ of $[w]_{B_1}$ is larger than the number $\mu_E$ of a normalization of $[E]_{B_2}$. Lemma 9.28.42, part 3, holds over $K'$ with the same proof, so $\mu' \le s_w$ and $\mu_E \le s_E$. So both forms fail only if $s_E \le \mu' \le s_w \le \mu_E \le s_E$, that is, only if the four numbers are equal.
 
-**Corollary 9.28.50 (T5-HR for $L_s$ along a chain that keeps $t_2$).** Let $L$ be as in Definition 9.1.5 with $L = L_s$, and let $(t_1, t_2)$ be independent over $K'$, for example in the data of Theorem 9.28.23 (Theorem 9.28.41, part 1). Let $N_2(y) = L_0 \subseteq \dots \subseteq L_n = L(y)$ be the chain of Proposition 9.6.7 with $n \ge 1$. Put $s_1^{(0)} = t_1$. Assume that for each $i < n$ the step $L_{i + 1}/L_i$, with some Artin-Schreier generator, satisfies the hypotheses of Theorem 9.28.49 with $s_1 = s_1^{(i)}$ and $s_2 = t_2$, and let $s_1^{(i + 1)}$ be the element $\theta'$ that the theorem gives. Then:
+**Corollary 9.28.49 (T5-HR for $L_s$ along a chain that keeps $t_2$).** Let $L$ be as in Definition 9.1.5 with $L = L_s$, and let $(t_1, t_2)$ be independent over $K'$, for example in the data of Theorem 9.28.23 (Theorem 9.28.41, part 1). Let $N_2(y) = L_0 \subseteq \dots \subseteq L_n = L(y)$ be the chain of Proposition 9.6.7 with $n \ge 1$. Put $s_1^{(0)} = t_1$. Assume that for each $i < n$ the step $L_{i + 1}/L_i$, with some Artin-Schreier generator, satisfies the hypotheses of Theorem 9.28.49 with $s_1 = s_1^{(i)}$ and $s_2 = t_2$, and let $s_1^{(i + 1)}$ be the element $\theta'$ that the theorem gives. Then:
 
 1. $L(y) = h(k(y, s_1^{(n)}, t_2))$, and $s_1^{(n)}$ is a t-element over $h(k(y, t_2))$;
 2. the conditions (G), (D) and (t) of Proposition 9.28.32 hold with $z = t_2$ and $\theta' = s_1^{(n)}$;
@@ -867,7 +867,7 @@ So the type condition (t), which Proposition 9.28.32 needs as a hypothesis, foll
 
 ### The boundary $\mu^* = 0$
 
-**Theorem 9.28.51 ($\mu^* = 0$ with a step of neither kind).** Let $t_2$ be a t-element over $N_1$, let $D \in N_1$, and let $\kappa \in N_1$ with $\beta = \nu(\kappa) \notin p\Gamma$ and $\mu_0 = \beta + p\lambda_2 = 0$. Let $g = D + \kappa t_2^p$.
+**Theorem 9.28.50 ($\mu^* = 0$ with a step of neither kind).** Let $t_2$ be a t-element over $N_1$, let $D \in N_1$, and let $\kappa \in N_1$ with $\beta = \nu(\kappa) \notin p\Gamma$ and $\mu_0 = \beta + p\lambda_2 = 0$. Let $g = D + \kappa t_2^p$.
 
 1. Each $f \in R$ is nonconstant, has $\mu_f \le 0$, and has $1 \notin M(f)$. The polynomial $f_0 = D + \kappa S^p$ lies in $R$, with $\mu_{f_0} = 0$ and $M(f_0) = \{p\}$. So no element of $[g]_{N_2}$ lies in $N_1$, no element is $f_1(t_2)$ with $M(f_1) = \{1\}$, and $\mu^* = 0$ is attained by $f_0$.
 2. An instance. Let $p$ be any prime and $k$ any algebraically closed field of characteristic $p$. In the data of Theorem 9.28.23 replace $\lambda_2 = 1/2$ by $\lambda_2 = 1/p$, keep $\zeta_1 = 0$, so that $\nu(t_2) = 0$, take $t_2$ from Lemma 9.28.22, part 2, and put $D = t_1$ and $\kappa = x_1^{-1}$. Then $\wp(\theta) = t_1 + x_1^{-1}t_2^p$ is a defect step over $N_2$ of neither kind of Definition 9.26.17, with $\mu^* = 0$ attained by $f_0 = t_1 + x_1^{-1}S^p$. It is linear in $t_1$ over $h(k(x, t_2))$, so $N_2(\theta) = h(k(x, \theta, t_2))$ by Proposition 9.28.17.
@@ -900,7 +900,7 @@ By Lemma 9.6.6, part 2, $L/L_s$ is a tower of steps $L^{(i + 1)} = L^{(i)}(b_i^{
 
 Let $M$ be a field with $N_2 \subseteq M \subseteq \tilde\Omega$ and $[M : N_2] < \infty$. Then $M$ is henselian and has the transcendence degree $m + 2$ over $k$. Put $\mathrm{Gen}^2(M) = \{(u', V') \in M^2 : M = h(k(x, u', V'))\}$.
 
-**Proposition 9.28.52 (one inseparable step).** Let $M$ be as above, and let $b \in M \setminus M^p$. The following are equivalent:
+**Proposition 9.28.51 (one inseparable step).** Let $M$ be as above, and let $b \in M \setminus M^p$. The following are equivalent:
 
 - (a') there is $(u', V') \in \mathrm{Gen}^2(M)$ with $b \in M^p[V']$, that is, $b = \sum_{i < p}a_i^pV'^i$ with $a_i \in M$;
 - (b') $M(b^{1/p}) = h(k(x, u', W))$ for some $u' \in M$ and some $W \in M(b^{1/p})$ with $W^p \in M$.
@@ -927,7 +927,7 @@ So $M = M''$, and $(u', V') \in \mathrm{Gen}^2(M)$. Also $M(b^{1/p}) = M''(W) = 
 
 The field $M(b^{1/p})$ has the transcendence degree $m + 2$ over $k$, and it is algebraic over $k(x, u', V'^{1/p})$. So the $m + 2$ elements $x, u', V'^{1/p}$ are algebraically independent. If $b = a^pV' + d^p$ with $a \ne 0$, then $b \in M^p[V']$. The example is the case $b = V$. $\square$
 
-**Question 9.28.53 (the inseparable analogue of the widened question).** In the setting of Proposition 9.28.52, let $b \in M \setminus M^p$ with $M(b^{1/p})/M$ immediate. Is there $(u', V') \in \mathrm{Gen}^2(M)$ with $b \in M^p[V']$? Equivalently, by the last claim of Proposition 9.28.52: is some element of $M^p[b] \setminus M^p$ the second member of a generating pair of $M$? The first test is $V' = b$: is there $u' \in M$ with $M = h(k(x, u', b))$?
+**Question 9.28.52 (the inseparable analogue of the widened question).** In the setting of Proposition 9.28.52, let $b \in M \setminus M^p$ with $M(b^{1/p})/M$ immediate. Is there $(u', V') \in \mathrm{Gen}^2(M)$ with $b \in M^p[V']$? Equivalently, by the last claim of Proposition 9.28.52: is some element of $M^p[b] \setminus M^p$ the second member of a generating pair of $M$? The first test is $V' = b$: is there $u' \in M$ with $M = h(k(x, u', b))$?
 
 A positive answer at each step of the tower of Lemma 9.6.6, part 2, gives T5-HR for $L$ from a generating pair of $L_s$: by Proposition 9.28.52, $L^{(i)} = h(k(x, u_i, V_i))$ gives $L^{(i + 1)} = h(k(x, u_{i + 1}, V_{i + 1}))$. This is part 3 of Target statement 9.28.34 in an exact form. For one step, a positive answer implies the henselian rational part of Question 3.60.42. It is not the same question: Question 3.60.42 allows generators of any form, and Proposition 9.28.52 asks for generators of a special form ($u' \in M$ and $W^p \in M$). So a negative answer would not decide Question 3.60.42.
 

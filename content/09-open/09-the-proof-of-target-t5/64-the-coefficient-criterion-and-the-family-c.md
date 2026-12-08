@@ -298,7 +298,7 @@ This statement is not in Lean.
 
 So the question whether $\mathcal{C}$ meets (O2) is the question whether some generalized Hahn datum with the first generator $A$ has its sharp field in (O2). By Corollary 9.64.14, part 2, the passage from $(A, w)$ to the member of $\mathcal{C}$ changes neither M nor the membership in (O2) when $\tau = 2$. The family adds no new fields up to the henselization. What it adds is explicit coordinates: the generator $Y$ with coefficients $\pm1$, the center $b$ in $F^h$, and the remainder $x'$. Question 9.64.18 states the problem over the base $K_0(A)$. Theorem 9.61.13, parts 3 and 4, treats the data $\mu A + mw$ over the bases $\varphi(A)$ under (W). With generic coefficients $c_k$ and $r_n$ it puts them in cell 3, and for $c_k = 1$ it leaves open whether $A \notin \operatorname{cl}(w)$ (What stays open, item 2, of Section 9.61). Theorem 9.67.2, part 5, adds that the subfamily $\mathcal{C}_{\ge}$ of the members with $\nu(x') \ge \nu(\mu_2)$, to which Lemma 9.64.12, part 3, applies, meets (O2) if and only if $\mathcal{C}$ does. For the data $\mu A + mw$ of Theorem 9.61.13 over $\overline{\mathbb{F}}_p$, Theorem 9.67.10, part 5, gives (W) for uncountably many $w$ with $c_k = 1$, and these data satisfy M when $\tau = 2$.
 
-**Example 9.64.15 (a member over the base E8).** Let $p = 3$, $m = 2$, $\nu(x_1) = 1$ and $\nu(x_2) = \sqrt2$, so $\Gamma = \mathbb{Z} + \mathbb{Z}\sqrt2$. Put $\beta = 3 - 2\sqrt2$ and $e_k = \beta^{4k}$. Let $k$ be the algebraic closure of $\mathbb{F}_3(\alpha_n : n \ge 1)$ with independent indeterminates $\alpha_n$. Put $\mu_1 = x_1$, $\mu_2 = x_1^2$ and
+**Example 9.64.14 (a member over the base E8).** Let $p = 3$, $m = 2$, $\nu(x_1) = 1$ and $\nu(x_2) = \sqrt2$, so $\Gamma = \mathbb{Z} + \mathbb{Z}\sqrt2$. Put $\beta = 3 - 2\sqrt2$ and $e_k = \beta^{4k}$. Let $k$ be the algebraic closure of $\mathbb{F}_3(\alpha_n : n \ge 1)$ with independent indeterminates $\alpha_n$. Put $\mu_1 = x_1$, $\mu_2 = x_1^2$ and
 $$x' = \sum_{n \ge 1}\alpha_nu^{3 - \beta^n} \in H.$$
 
 1. $e_k/e_{k + 1} = 577 + 408\sqrt2 > 3$, and every $e_k$ lies in the class of $1$ in $\Gamma/3\Gamma$. So $A$ is the series E8 of Example 9.44.4 with all coefficients $1$, and its base $K_0(A)$ is a base of the setting (S1) with $R = \{[1]\}$.
@@ -324,7 +324,7 @@ Whatever $\tau$ is, this member does not lie in (O2). Its remainder $x'$ has the
 
 We collect what the handbook proves about a field of (O2). By Theorem 9.37.7, part 1, every field of (O2) is valued isomorphic over $K_0$ to the sharp field $F^\sharp$ of a generalized Hahn datum $(Y, z)$, and both $F^\sharp$ and $F^\flat$ lie in (O2). Whether a field lies in (O2) is a property of the valued field (Lemma 9.39.11, part 3), and for a fixed $x$ with $\tau = 2$ it depends only on $F^h$ (Corollary 9.60.6, part 3).
 
-**Remark 9.64.16 (necessary conditions on (O2)).** Let $F$ lie in (O2), and let $(Y, z)$ be a generalized Hahn datum as above. Then the following hold.
+**Remark 9.64.15 (necessary conditions on (O2)).** Let $F$ lie in (O2), and let $(Y, z)$ be a generalized Hahn datum as above. Then the following hold.
 
 1. $\tau(F) = 2$, $F$ lies in cell 4, and M($F$) fails. So $F$ lies in (O), and (SLE$_w$) fails at $F$ (Remark 9.19.1, Lemma 9.37.4, Corollary 9.46.2, part 3).
 2. Condition (C) fails at every $V$ (Proposition 9.8.8, part 2).
@@ -355,7 +355,7 @@ This statement is not in Lean.
 
 The items other than item 18 do not mention coefficients. Item 18 is the only condition that sees them, and Proposition 9.64.9 shows that it is automatic over $k = \overline{\mathbb{F}}_p$. Every exclusion argument of the handbook for a generalized Hahn datum violates one of these conditions. The next question asks whether they are contradictory.
 
-**Question 9.64.17 (the coefficient-tied form of (O2)).** Is M($F^\sharp$) true for every generalized Hahn datum $(Y, z)$ with $\tau(F^\sharp) = 2$ that has the following properties?
+**Question 9.64.16 (the coefficient-tied form of (O2)).** Is M($F^\sharp$) true for every generalized Hahn datum $(Y, z)$ with $\tau(F^\sharp) = 2$ that has the following properties?
 
 1. The datum is in regime (A) in both orders of $Y$ and $z$.
 2. Neither $h(B)$ nor $h(K_0(z))$ is algebraically maximal. For a series of the Setting of Section 9.33 with coefficients algebraically independent over $\mathbb{F}_p$, this needs $|R| = 1$ (Remark 9.64.8).
@@ -370,7 +370,7 @@ This statement is not in Lean.
 
 The family $\mathcal{C}$ meets conditions 2 to 4 of Question 9.64.17 in part: $h(B)$ is not algebraically maximal (Proposition 9.64.11, part 5), the coefficient tie holds (Proposition 9.64.9, part 2), and Proposition 9.53.20 applies to its center (Proposition 9.64.13). By Corollary 9.64.14 the family is the set of data over the base $K_0(A)$. So the following question is the concrete open case.
 
-**Question 9.64.18 (the case (S1) over the base $K_0(A)$).** Take a series $A = \sum_ku^{-e_k}$ of the setting (S1) of Section 9.44 with all coefficients $1$, and its base $K_0(A)$. Is there a generalized Hahn datum $(A, w)$ with $\tau = 2$ whose sharp field $K_0(A, w)$ lies in (O2)?
+**Question 9.64.17 (the case (S1) over the base $K_0(A)$).** Take a series $A = \sum_ku^{-e_k}$ of the setting (S1) of Section 9.44 with all coefficients $1$, and its base $K_0(A)$. Is there a generalized Hahn datum $(A, w)$ with $\tau = 2$ whose sharp field $K_0(A, w)$ lies in (O2)?
 
 When $p \ge 3$ and $e_k > pe_{k + 1}$ for all $k$, Corollary 9.64.14 shows that this is the same as a member of $\mathcal{C}$ in (O2). Example 9.64.15 is an instance over the literal series E8.
 

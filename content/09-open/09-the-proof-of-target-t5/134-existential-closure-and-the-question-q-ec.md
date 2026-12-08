@@ -53,7 +53,7 @@ $$S_A = \{c \in H : Ac^{p^2} \in \mathrm{AS}_a(H)\}.$$
 
 This part collects the facts from model theory that the section uses. All of them are standard. We state them for valued fields, with proofs or exact references, so that the later proofs can cite them.
 
-**Definition 9.134.1 (the language and existential closure).**
+**Definition 9.133.1 (the language and existential closure).**
 
 1. The language $\mathcal L_{\rm div}$ of valued fields is the language of rings, with the symbols $+$, $-$, $\cdot$, $0$ and $1$, together with a binary predicate $\mathrm{Div}$. A valued field $(L, \nu)$ is an $\mathcal L_{\rm div}$-structure, with $\mathrm{Div}(x, y)$ interpreted as $\nu(x) \le \nu(y)$, where $\nu(0) = \infty$.
 2. A formula is *existential* if it has the form $\exists y_1 \cdots \exists y_n\,\varphi$, where $\varphi$ has no quantifiers. A sentence with parameters in a subset $S$ of $L$ is a formula whose free variables are replaced by elements of $S$.
@@ -65,7 +65,7 @@ This statement is not in Lean.
 
 The language with a unary predicate $\mathcal O$ for the valuation ring is also common. The next lemma shows that the two languages give the same notion of existential closure.
 
-**Lemma 9.134.2 (the predicates $\mathrm{Div}$ and $\mathcal O$).** In every valued field the following equivalences hold.
+**Lemma 9.133.2 (the predicates $\mathrm{Div}$ and $\mathcal O$).** In every valued field the following equivalences hold.
 
 1. $\mathcal O(z)$ holds if and only if $\mathrm{Div}(1, z)$ holds.
 2. $\mathrm{Div}(x, y)$ holds if and only if there is $z$ with $xz = y$ and $\mathcal O(z)$.
@@ -82,7 +82,7 @@ This statement is not in Lean.
 
 For the last claim, write the quantifier-free part of an existential formula in disjunctive normal form. Each literal is an atomic formula or its negation. Replace each literal of one language by the existential formula of parts 1 to 4 in the other language, with new bound variables. Atomic ring formulas stay the same. Then move the new existential quantifiers to the front, which is allowed because they pass through $\wedge$ and $\vee$. $\square$
 
-**Lemma 9.134.3 (transfer of existential sentences).** Let $L \subseteq L' \subseteq L''$ be valued fields, each with the restriction of the valuation of $L''$.
+**Lemma 9.133.3 (transfer of existential sentences).** Let $L \subseteq L' \subseteq L''$ be valued fields, each with the restriction of the valuation of $L''$.
 
 1. Let $\iota : L' \to M$ be an embedding of valued fields, that is, a field embedding with $\nu(\iota(x)) \le \nu(\iota(y))$ if and only if $\nu(x) \le \nu(y)$. If an existential sentence with parameters $c_1, \dots, c_r \in L'$ holds in $L'$, then the same sentence with the parameters $\iota(c_1), \dots, \iota(c_r)$ holds in $M$.
 2. If $L$ is existentially closed in $L''$, then $L$ is existentially closed in $L'$.
@@ -97,7 +97,7 @@ This statement is not in Lean.
 
 We now recall compactness and saturation, in the form that the proof of Theorem 9.134.7 uses.
 
-**Remark 9.134.4 (compactness, saturation and henselian fields).** Let $L$ be a valued field.
+**Remark 9.133.4 (compactness, saturation and henselian fields).** Let $L$ be a valued field.
 
 - A *type* over $L$ in one variable is a set $\Sigma(X)$ of formulas of $\mathcal L_{\rm div}$ with one free variable $X$ and parameters in $L$. It is *finitely satisfiable* in $L$ if each finite subset of $\Sigma(X)$ has a common solution in $L$.
 - Compactness. If $\Sigma(X)$ is finitely satisfiable in $L$, then some elementary extension $L^*$ of $L$ contains an element $c^*$ that satisfies all formulas of $\Sigma(X)$. To see this, add a new constant $c$, and take the elementary diagram of $L$ (all sentences with parameters in $L$ that hold in $L$) together with $\Sigma(c)$. Each finite subset has a model, namely $L$ with $c$ interpreted by a common solution. By the compactness theorem the whole set has a model $L^*$. Then $L$ embeds elementarily in $L^*$, and $c^*$, the interpretation of $c$, satisfies $\Sigma$ [Mar02, Theorem 2.1.4 and Section 2.3].
@@ -113,7 +113,7 @@ This statement is not in Lean.
 
 The first-order tests of Sections 9.124 and 9.128 compare a value $\nu(g(y))$ for $y \in N$ with the values $\nu(g(c))$ for $c \in H$. Under (b) such a comparison has a simple form. Near $y$, every polynomial over $H$ has the same value at a point of $H$ as at $y$, up to a $1$-unit.
 
-**Lemma 9.134.5 (the approximation principle).** Assume that $u$ satisfies (b). Let $y \in N \setminus H$, and let $g_1, \dots, g_r \in H[X]$ be nonzero. Then there is $\gamma < \operatorname{dist}(y, H)$ such that each $c \in H$ with $\nu(y - c) > \gamma$ satisfies, for each $l$: $g_l(c) \ne 0$, $g_l(y) \ne 0$, and $g_l(c)/g_l(y)$ is a $1$-unit. In particular $\nu(g_l(c)) = \nu(g_l(y))$.
+**Lemma 9.133.5 (the approximation principle).** Assume that $u$ satisfies (b). Let $y \in N \setminus H$, and let $g_1, \dots, g_r \in H[X]$ be nonzero. Then there is $\gamma < \operatorname{dist}(y, H)$ such that each $c \in H$ with $\nu(y - c) > \gamma$ satisfies, for each $l$: $g_l(c) \ne 0$, $g_l(y) \ne 0$, and $g_l(c)/g_l(y)$ is a $1$-unit. In particular $\nu(g_l(c)) = \nu(g_l(y))$.
 
 Status: a restatement of Lemma 9.6.1, parts 1 and 2, with a refinement: the ratio is a $1$-unit, not only a unit. The same $1$-unit argument is the core of Lemma 9.124.25, and the claim is also part 1 of Lemma 3.58.4. From the mg2h research notes, checked by the referee report on them, which found the proof correct, with its repair R2, which we apply: we cite Lemma 9.6.1 for the bound on the roots.
 
@@ -123,7 +123,7 @@ This statement is not in Lean.
 $$\frac{c - r}{y - r} = 1 + \frac{c - y}{y - r}, \qquad \nu(c - y) > \gamma \ge \nu(y - r),$$
 so $(c - r)/(y - r)$ is a $1$-unit. In particular $c \ne r$, and $g_l(c) \ne 0$. The quotient $g_l(c)/g_l(y)$ is the product of these $1$-units, so it is a $1$-unit. $\square$
 
-**Corollary 9.134.6 (the one-variable test).** Assume that $u$ satisfies (b). For each $y \in N$ and each $g \in H[X]$,
+**Corollary 9.133.6 (the one-variable test).** Assume that $u$ satisfies (b). For each $y \in N$ and each $g \in H[X]$,
 $$\nu(g(y)) \le \sup_{c \in H}\nu(g(c)),$$
 and equality holds only if the supremum is attained.
 
@@ -139,7 +139,7 @@ The scope of this remark is narrow. Corollary 9.134.6 contains the tests that ap
 
 Corollary 9.134.6 is a statement about one variable. The next theorem is the same statement for all existential sentences. It is a lemma of Kuhlmann.
 
-**Theorem 9.134.7 (Kuhlmann's lemma at the first level).** Assume that $u$ satisfies (b). Then for each $y \in N \setminus H$ the first level $H$ is existentially closed in $h(H(y))$, in the language $\mathcal L_{\rm div}$.
+**Theorem 9.133.7 (Kuhlmann's lemma at the first level).** Assume that $u$ satisfies (b). Then for each $y \in N \setminus H$ the first level $H$ is existentially closed in $h(H(y))$, in the language $\mathcal L_{\rm div}$.
 
 Status: known, and not new. This is Lemma 26 of Kuhlmann [Kuh01] (preprint numbering; Section 2.6 cites this paper as [EP]), which the handbook quotes in the proof of Proposition 2.6.24: if $(L, \nu)$ is henselian and $L(y)/L$ is immediate, with $y$ a limit of a pseudo Cauchy sequence of transcendental type in $L$, then $L$ is existentially closed in $h(L(y))$. We apply it with $L = H$. The extension $H(y)/H$ is immediate by (I), and $y$ is a limit of a pseudo Cauchy sequence of transcendental type in $H$ by (TT) and Lemma 3.58.4, part 2. The proof below is the standard proof by saturation. It is from the mg2h research notes, checked by the referee report on them, which found it correct, with its repair R1, which we apply: Theorem 9.134.7 is attributed to [Kuh01], and the saturation proof is kept as a check.
 
@@ -160,7 +160,7 @@ Extension to the henselization. $H$ is henselian, so $H^*$ is henselian by Remar
 
 Transfer. Let an existential sentence with parameters in $H$ hold in $h(H(y))$. By Lemma 9.134.3, part 1, it holds in $H^*$, with the same parameters, since the embedding is the identity on $H$. By Lemma 9.134.3, part 4, it holds in $H$. $\square$
 
-**Remark 9.134.8 (the role of algebraic maximality in Proposition 2.6.24).** The proof of Proposition 2.6.24 uses the algebraic maximality of the base only once: by Kaplansky's Theorem 3 [Kap42], it makes the pseudo Cauchy sequence of $y$ of transcendental type. Then Lemma 26 of [Kuh01] needs only the transcendental type. Proposition 9.59.13, part 3, uses the same argument. Under (b) the transcendental type comes from (TT) instead, at every $y \in N \setminus H$, whether or not $D(H)$ is empty. So (b) gives the hypothesis of Lemma 26 at every element of $N \setminus H$, even when $H$ is not algebraically maximal.
+**Remark 9.133.8 (the role of algebraic maximality in Proposition 2.6.24).** The proof of Proposition 2.6.24 uses the algebraic maximality of the base only once: by Kaplansky's Theorem 3 [Kap42], it makes the pseudo Cauchy sequence of $y$ of transcendental type. Then Lemma 26 of [Kuh01] needs only the transcendental type. Proposition 9.59.13, part 3, uses the same argument. Under (b) the transcendental type comes from (TT) instead, at every $y \in N \setminus H$, whether or not $D(H)$ is empty. So (b) gives the hypothesis of Lemma 26 at every element of $N \setminus H$, even when $H$ is not algebraically maximal.
 
 Status: a remark of this project from the mg2h research notes, rewritten as the repair R1 of the referee report on them asks.
 
@@ -168,7 +168,7 @@ This statement is not in Lean.
 
 Corollary 9.134.6 is the one-variable case of Theorem 9.134.7 in this sense. If $\nu(g(y)) \ge \nu(h)$ with $h \in H$, then the sentence "there is $X$ with $\mathrm{Div}(h, g(X))$" holds in $h(H(y))$, so it holds in $H$, and the supremum is at least $\nu(h)$.
 
-**Corollary 9.134.9 (simple henselian subfields).** Assume that $u$ satisfies (b).
+**Corollary 9.133.9 (simple henselian subfields).** Assume that $u$ satisfies (b).
 
 1. If $N = h(H(T))$ for some $T \in N$, then $H$ is existentially closed in $N$. In particular, this holds if $u$ has a partner $v'$, since then $N = h(K_0(u, v')) = h(H(v'))$.
 2. Let $N'$ be a field with $H \subseteq N' \subseteq N$, and assume that $H$ is not existentially closed in $N'$. Then no field $N''$ with $N' \subseteq N'' \subseteq N$ has the form $h(H(T))$ with $T \in N''$. In particular $N'$ is not of this form.
@@ -181,7 +181,7 @@ This statement is not in Lean.
 
 Existential closure also gives a simple necessary condition. If $H$ is existentially closed in a field $N'$, then $H$ is relatively algebraically closed in $N'$ (Exercise 2). Under (b) this is (AC), and Theorem 9.134.7 is much more.
 
-**Corollary 9.134.10 (reduction to finitely generated subfields).** Assume that $u$ satisfies (b). Each subfield $H(z_1, \dots, z_n)$ of $N$ other than $H$ is an immediate function field of transcendence degree $1$ over $H$. $H$ is existentially closed in $N$ if and only if it is existentially closed in each of these function fields.
+**Corollary 9.133.10 (reduction to finitely generated subfields).** Assume that $u$ satisfies (b). Each subfield $H(z_1, \dots, z_n)$ of $N$ other than $H$ is an immediate function field of transcendence degree $1$ over $H$. $H$ is existentially closed in $N$ if and only if it is existentially closed in each of these function fields.
 
 Status: a result of this project from the referee report on the mg2h research notes, which states it in its repair R7.
 
@@ -193,7 +193,7 @@ This statement is not in Lean.
 
 We now show that each open configuration of Section 9.128 comes with an existential sentence that holds in $N$ and fails in $H$.
 
-**Proposition 9.134.11 (Case II).** Let $u$ be in Case II of Proposition 9.124.24, so $u = \sum_ix^iw_i^p$ with $w_i \in N$. Then the existential sentence
+**Proposition 9.133.11 (Case II).** Let $u$ be in Case II of Proposition 9.124.24, so $u = \sum_ix^iw_i^p$ with $w_i \in N$. Then the existential sentence
 $$\exists (Y_i)_{i \in \{0, \dots, p-1\}^m}\ \ u = \sum_ix^iY_i^p,$$
 with the parameters $u, x_1, \dots, x_m \in H$, holds in $N$ and fails in $H$. So $H$ is not existentially closed in $N$, already in the language of rings. This does not use (b).
 
@@ -203,7 +203,7 @@ This statement is not in Lean.
 
 *Proof.* The sentence holds in $N$ with $Y_i = w_i$. The field $k(x, u)$ is purely transcendental over the perfect field $k$, so $(x, u)$ is a $p$-basis of it. $H$ is a separable algebraic extension of $k(x, u)$, so by Lemma 3.60.3, part 3, $(x, u)$ is a $p$-basis of $H$, as in the proof of Proposition 9.128.18. So $u \notin H^p(x)$. A solution $(Y_i)$ in $H$ would put $u$ in $H^p(x)$. $\square$
 
-**Example 9.134.12 (the smallest Case II sentence).** Let $m = 1$ and $p = 2$, and let $u = w_0^2 + x_1w_1^2$ with $w_0, w_1 \in N$. The sentence of Proposition 9.134.11 is "there are $Y_0, Y_1$ with $u = Y_0^2 + x_1Y_1^2$". It holds in $N$. It fails in $H$, because $\{1, x_1, u, x_1u\}$ is a basis of $H$ over $H^2$, so $u$ is not in $H^2 + x_1H^2$. By Theorem 9.128.19, if $u$ satisfies (b), then $\delta_0 = \delta_1 + \nu(x_1)/2$. Theorem 9.134.7 says that no single element $y \in N \setminus H$ sees this sentence: it fails in each $h(H(y))$. So a solution in $N$ needs both $w_0$ and $w_1$, and they do not lie in one field $h(H(y))$.
+**Example 9.133.12 (the smallest Case II sentence).** Let $m = 1$ and $p = 2$, and let $u = w_0^2 + x_1w_1^2$ with $w_0, w_1 \in N$. The sentence of Proposition 9.134.11 is "there are $Y_0, Y_1$ with $u = Y_0^2 + x_1Y_1^2$". It holds in $N$. It fails in $H$, because $\{1, x_1, u, x_1u\}$ is a basis of $H$ over $H^2$, so $u$ is not in $H^2 + x_1H^2$. By Theorem 9.128.19, if $u$ satisfies (b), then $\delta_0 = \delta_1 + \nu(x_1)/2$. Theorem 9.134.7 says that no single element $y \in N \setminus H$ sees this sentence: it fails in each $h(H(y))$. So a solution in $N$ needs both $w_0$ and $w_1$, and they do not lie in one field $h(H(y))$.
 
 Status: an example written for this section. It is an instance of Proposition 9.134.11 and Theorem 9.134.7, and it does not claim that such a $u$ with (b) exists.
 
@@ -211,7 +211,7 @@ This statement is not in Lean.
 
 For the linear shape, Corollary 9.128.7 already handles the constant terms $E \in W$. The rest is a sentence.
 
-**Proposition 9.134.13 (constant terms outside $W$).** Let $N' = L'(\psi) \subseteq N$ be a step with $\psi^p - a\psi = f(s)$, where $f(X) = AX^p + BX + E$ and $A, B, E \in H$.
+**Proposition 9.133.13 (constant terms outside $W$).** Let $N' = L'(\psi) \subseteq N$ be a step with $\psi^p - a\psi = f(s)$, where $f(X) = AX^p + BX + E$ and $A, B, E \in H$.
 
 1. For each $c \in H$, $f(c) - (A'c^p + E) = -\mathrm{AS}_a((B/a)c)$. So $f(c) \in \mathrm{AS}_a(H)$ for some $c \in H$ if and only if $E \in W$.
 2. If $E \notin W$, then the existential sentence
@@ -237,7 +237,7 @@ For $N' = N$ the case $E \in W$ would give a partner, by (HF). So, at a witness 
 
 The boundary of the shape (C) needs a new argument. Its core is a rigidity statement: on the boundary, no $c \in H$ with $Ac^{p^2} \in \mathrm{AS}_a(H)$ is closer to $s$ than $0$ is.
 
-**Theorem 9.134.14 (rigidity of the boundary).** Let $(F, u)$ be a witness of $X^{\rm b}$, let (C) hold, and let $\rho_A$ be finite.
+**Theorem 9.133.14 (rigidity of the boundary).** Let $(F, u)$ be a witness of $X^{\rm b}$, let (C) hold, and let $\rho_A$ be finite.
 
 1. $S_A$ is an $\mathbb F_p$-subspace of $H$. It contains each $c \in H$ with $\nu(c) > \Theta$.
 2. Each $c \in S_A$ satisfies $\nu(s - c) = \nu(s)$. Equivalently, each $c \in S_A$ has $\nu(c) \ge \nu(s)$, and if $\nu(c) = \nu(s)$, the residue of $c/s$ is not in $\mathbb F_p^\times$.
@@ -261,7 +261,7 @@ The equivalent form. If $\nu(c) < \nu(s)$, then $\nu(s - c) = \nu(c) \ne \nu(s)$
 $$\nu(D_1 - e_1^p + D_2s^{p(p-1)}) > \rho_1, \qquad \nu(D_1 - e_1^p + D_2s'^{p(p-1)}) > \rho_1.$$
 Subtract: $\nu(D_2) + \nu(s^{p(p-1)} - s'^{p(p-1)}) > \rho_1 = \nu(D_2) + p(p - 1)\nu(s)$. So $(s'/s)^{p(p-1)}$ is a $1$-unit. Let $r$ be the residue of $c/s$. The residue of $s'/s = 1 - c/s$ is $1 - r$, so $(1 - r)^{p(p-1)} = 1$ in $k$. This is $((1 - r)^{p-1})^p = 1$, and the Frobenius map of $k$ is injective, so $(1 - r)^{p-1} = 1$. The roots of $X^{p-1} - 1$ in $k$ are the elements of $\mathbb F_p^\times$. So $1 - r \in \mathbb F_p^\times$, and $r \in \mathbb F_p$. Also $r \ne 0$, since $\nu(c) = \nu(s)$. So $r \in \mathbb F_p^\times$, against part 2. Hence no element of $S_A$ has the value $\nu(s)$, and with part 2 each nonzero $c \in S_A$ has $\nu(c) > \nu(s)$. $\square$
 
-**Corollary 9.134.15 (the boundary is a failure of existential closure).** Let $(F, u)$ be a witness of $X^{\rm b}$, and let (C) hold. Then $\rho_A$ is finite, the conclusions of Theorem 9.134.14 hold, and $H$ is not existentially closed in $N$. More precisely:
+**Corollary 9.133.15 (the boundary is a failure of existential closure).** Let $(F, u)$ be a witness of $X^{\rm b}$, and let (C) hold. Then $\rho_A$ is finite, the conclusions of Theorem 9.134.14 hold, and $H$ is not existentially closed in $N$. More precisely:
 
 1. Take $c_0 \in H$ with $\nu(s - c_0) > \nu(s)$, and $d \in H$ with $\nu(d) = \nu(s - c_0)$. The existential sentence
 $$\exists X_0\,\exists X_1\ \ \big(X_0^p - aX_0 = AX_1^{p^2}\ \wedge\ \mathrm{Div}(d, X_1 - c_0)\big)$$
@@ -282,7 +282,7 @@ This statement is not in Lean.
 
 Why do the values alone not decide whether $S_A$ has elements of value between $\nu(s)$ and $\Theta$? The next identity shows where the threshold $\Theta$ comes from.
 
-**Remark 9.134.16 (the linear term).** Let $q_0, q_1 \in H$, and put $D_2 = A - q_1^p$, $D_1 = aq_1$ and $D_1' = D_1 - q_0^p$. Then for each $c \in H$,
+**Remark 9.133.16 (the linear term).** Let $q_0, q_1 \in H$, and put $D_2 = A - q_1^p$, $D_1 = aq_1$ and $D_1' = D_1 - q_0^p$. Then for each $c \in H$,
 $$Ac^{p^2} = \mathrm{AS}_a(q_1c^p + q_0c) + D_2c^{p^2} + D_1'c^p + aq_0c.$$
 Let $q_0^p$ approximate $D_1$, so that $\nu(q_0) = \nu(D_1)/p$. Then the linear term $aq_0c$ has the value $\nu(a) + \nu(D_1)/p + \nu(c)$, and this exceeds $\kappa$ if and only if $\nu(c) > \Theta$. So the argument of Theorem 9.134.14, part 1, produces no element of $S_A$ with value at most $\Theta$. Whether a $c$ of smaller value lies in $S_A$ depends on the class of $aq_0c$ modulo $\mathrm{AS}_a(H)$, not only on values. This last sentence is a heuristic, not a theorem.
 
@@ -294,7 +294,7 @@ This statement is not in Lean.
 
 If $H$ were existentially closed in $N$, every additive step could be moved to a coordinate as close to $s$ as we like, with the constant term removed. For the shape (C), Theorem 9.134.14 says exactly that this move is impossible.
 
-**Proposition 9.134.17 (the move under existential closure).** Assume that $H$ is existentially closed in $N$. Let $N' = L'(\psi) \subseteq N$ be a step with $\mathrm{AS}_a(\psi) = f_0(s) + E$, where $f_0 = \sum_iD_iX^{p^i}$ is additive with $D_i \in H$, and $E \in H$. Then for each $\gamma < \delta$ there are $c, e \in H$ with $\nu(s - c) \ge \gamma$ and $\mathrm{AS}_a(\psi - e) = f_0(s - c)$.
+**Proposition 9.133.17 (the move under existential closure).** Assume that $H$ is existentially closed in $N$. Let $N' = L'(\psi) \subseteq N$ be a step with $\mathrm{AS}_a(\psi) = f_0(s) + E$, where $f_0 = \sum_iD_iX^{p^i}$ is additive with $D_i \in H$, and $E \in H$. Then for each $\gamma < \delta$ there are $c, e \in H$ with $\nu(s - c) \ge \gamma$ and $\mathrm{AS}_a(\psi - e) = f_0(s - c)$.
 
 Status: a result of this project from the mg2h research notes, checked by the referee report on them, which found the proof correct. It is conditional on the hypothesis that $H$ is existentially closed in $N$, which is open.
 
@@ -304,7 +304,7 @@ This statement is not in Lean.
 
 ### Part D. The structural statement and the question (Q-EC)
 
-**Theorem 9.134.18 (the common obstruction).** Let $(F, u)$ be a witness of $X^{\rm b}$.
+**Theorem 9.133.18 (the common obstruction).** Let $(F, u)$ be a witness of $X^{\rm b}$.
 
 1. $H$ is existentially closed in $h(H(y))$ for each $y \in N \setminus H$. Also $N \ne h(H(y))$ for each $y \in N$.
 2. If $u$ is in Case II, then $H$ is not existentially closed in $N$. By Theorem 9.128.19, part 2, the expansion of $u$ then has a tie.
@@ -321,7 +321,7 @@ This statement is not in Lean.
 
 So the three configurations that Section 9.128 leaves open on $X^{\rm b}$ are one configuration. At a witness of $X^{\rm b}$ in any of them, existential closure of $H$ in $N$ fails, and by part 1 the failure cannot be seen inside one field $h(H(y))$.
 
-**Question 9.134.19 ((Q-EC)).** Let $F$ be a datum of T5-R in cell 4 with $\tau(F) = 2$, and let $u \in N$ satisfy (b). Is $H = h(K_0(u))$ existentially closed in $N$, in the language $\mathcal L_{\rm div}$?
+**Question 9.133.19 ((Q-EC)).** Let $F$ be a datum of T5-R in cell 4 with $\tau(F) = 2$, and let $u \in N$ satisfy (b). Is $H = h(K_0(u))$ existentially closed in $N$, in the language $\mathcal L_{\rm div}$?
 
 Status: open. A question of this project from the mg2h research notes, checked by the referee report on them. When $D(H)$ is empty, it is the first question of Question 9.59.27 at $s_1 = u$ (Proposition 9.134.20). When $D(H)$ is not empty, $u$ does not satisfy condition (i) of Section 9.59, and (Q-EC) is a new question, not recorded before in the handbook. No known general theorem gives a positive answer. Kuhlmann's theorems that a tame field is existentially closed in each extension with a torsion-free quotient of value groups and a separable residue extension [Kuh16], and the analogue for separably tame fields and separable extensions [KP16], need a $p$-divisible value group, and $\Gamma \cong \mathbb Z^m$ is not $p$-divisible. A positive answer is a reformulation that collects three configurations, not a reduction to an easier statement. The converse is also open: under (b), if $H$ is existentially closed in $N$, does $u$ have a partner? Corollary 9.134.9 proves only that a partner gives existential closure.
 
@@ -329,7 +329,7 @@ This statement is not in Lean.
 
 A positive answer to (Q-EC) at a witness of $X^{\rm b}$ excludes Case II, with or without a tie, the shape (C) in both subcases of the boundary, and every one-step representative $As^p + Bs + E$ of $N$ (Theorem 9.134.18). It does not exclude $X^{\rm b}$ by itself: the general representatives of item 5 of "What stays open" remain.
 
-**Proposition 9.134.20 (empty $D(H)$ and Question 9.59.27).** Let $(F, u)$ be a witness of $X^{\rm b}$ with $D(H)$ empty. Then $u$ satisfies (FD) and (i) (Proposition 9.128.17, part 1), so $s_1 = u$ is admissible in Question 9.59.27, with $E_{s_1} = H$ and $N_2 = N$. Also:
+**Proposition 9.133.20 (empty $D(H)$ and Question 9.59.27).** Let $(F, u)$ be a witness of $X^{\rm b}$ with $D(H)$ empty. Then $u$ satisfies (FD) and (i) (Proposition 9.128.17, part 1), so $s_1 = u$ is admissible in Question 9.59.27, with $E_{s_1} = H$ and $N_2 = N$. Also:
 
 1. If $u$ is in Case II, or $N$ has the shape (C), or $N$ has a one-step representative $As^p + Bs + E$, then the first question of Question 9.59.27 has a negative answer at $s_1 = u$.
 2. If $u$ is in Case I, then $F$ gives a positive answer to Question 9.59.28 at $F$ and a negative answer to Question 9.59.26 (Proposition 9.128.17, part 3).
@@ -343,7 +343,7 @@ This statement is not in Lean.
 
 *Proof.* Proposition 9.128.17, part 1, gives (FD) and (i) for $s_1 = u$. Then $E_{s_1} = h(k(x, u)) = H$, and $N_2 = N$. Part 1 is Theorem 9.134.18, parts 2 to 4. For Case II only Proposition 9.134.11 is needed. Part 2 is Proposition 9.128.17, part 3, which applies because $F \in X_x$. Part 3 combines parts 1 and 2. $\square$
 
-**Remark 9.134.21 (the second question of Question 9.59.27).** When $D(H)$ is empty, $H$ is algebraically maximal (Theorem 9.124.28), and $s_1 = u$ is admissible in Question 9.59.27. The second question there asks whether $E_{s_1} = H$ is existentially closed in each immediate function field of transcendence degree $1$ over it. Its Status says that it is the question after Proposition 2.6.24, with $E_{s_1}$ as the base in place of $K_0^h$. By Corollary 9.134.10, $H$ is existentially closed in $N$ if and only if it is existentially closed in each finitely generated subfield $H(z_1, \dots, z_n)$ of $N$, and these are immediate function fields of transcendence degree $1$ over $H$ or $H$ itself. So a positive answer to the second question of Question 9.59.27 at $s_1 = u$ implies (Q-EC) at $u$. When $D(H)$ is not empty, Theorem 9.134.7 is the strongest form proved here: it gives existential closure in each $h(H(y))$, but not in $N$.
+**Remark 9.133.21 (the second question of Question 9.59.27).** When $D(H)$ is empty, $H$ is algebraically maximal (Theorem 9.124.28), and $s_1 = u$ is admissible in Question 9.59.27. The second question there asks whether $E_{s_1} = H$ is existentially closed in each immediate function field of transcendence degree $1$ over it. Its Status says that it is the question after Proposition 2.6.24, with $E_{s_1}$ as the base in place of $K_0^h$. By Corollary 9.134.10, $H$ is existentially closed in $N$ if and only if it is existentially closed in each finitely generated subfield $H(z_1, \dots, z_n)$ of $N$, and these are immediate function fields of transcendence degree $1$ over $H$ or $H$ itself. So a positive answer to the second question of Question 9.59.27 at $s_1 = u$ implies (Q-EC) at $u$. When $D(H)$ is not empty, Theorem 9.134.7 is the strongest form proved here: it gives existential closure in each $h(H(y))$, but not in $N$.
 
 Status: a remark of this project from the mg2h research notes, checked by the referee report on them, with its repair R7, which we apply: the remark refers to the second question of Question 9.59.27, and it adds the reduction to finitely generated subfields.
 
@@ -353,7 +353,7 @@ This statement is not in Lean.
 
 Kuhlmann divides Artin-Schreier defect extensions into dependent and independent ones. The next theorem gives the twisted form for the steps of $N$. The dichotomy is about the distance $\mu$ from the generator to $L'$.
 
-**Theorem 9.134.22 (the twisted dichotomy).** Let $N' = L'(\psi) \subseteq N$ be a step with $\psi^p - a\psi = b \in L'$ and $a \in K_0^\times$. Put $\mu = \operatorname{dist}(\psi, L')$.
+**Theorem 9.133.22 (the twisted dichotomy).** Let $N' = L'(\psi) \subseteq N$ be a step with $\psi^p - a\psi = b \in L'$ and $a \in K_0^\times$. Put $\mu = \operatorname{dist}(\psi, L')$.
 
 1. $\mu \le \nu(a)/(p - 1)$, and $\mu$ is not attained.
 2. (Dependent.) Let $\mu < \nu(a)/(p - 1)$. Let $c \in L'$ with $g = \nu(\psi - c) > p\mu - \nu(a)$, and such $c$ exist. Put $\eta_c = (b + ac)^{1/p}$. Then $\eta_c$ is purely inseparable of degree $p$ over $L'$, $\operatorname{dist}(\eta_c, L') = \mu$ is not attained, so $\eta_c$ is a defect center of $L'$ (Definition 9.124.1), and $\nu(\psi - \eta_c) = (\nu(a) + g)/p > \mu$. So $\psi$ lies in a purely inseparable defect ball of $L'$.
@@ -374,7 +374,7 @@ This statement is not in Lean.
 
 For a Galois step, Lemma 9.128.15 gives $\lambda \in H$ with $\lambda^{p-1} = a$, and $\varphi = \psi/\lambda$ satisfies $\wp(\varphi) = b/\lambda^p$, with $N' = L'(\varphi)$. Then $\operatorname{dist}(\varphi, L') = \mu - \nu(\lambda) = \mu - \nu(a)/(p - 1)$, and the case $a = 1$ applied to $\varphi$ gives $D = p(\mu - \nu(a)/(p - 1))$. $\square$
 
-**Remark 9.134.23 (the first-order tests as rescaled centers).** In the shape (C), take $c = 0$ in Theorem 9.134.22, part 2. Then $\eta_0 = (As^{p^2})^{1/p} = A^{1/p}s^p$, and for $y = \psi/s^p$, the element after Lemma 9.128.4, we have
+**Remark 9.133.23 (the first-order tests as rescaled centers).** In the shape (C), take $c = 0$ in Theorem 9.134.22, part 2. Then $\eta_0 = (As^{p^2})^{1/p} = A^{1/p}s^p$, and for $y = \psi/s^p$, the element after Lemma 9.128.4, we have
 $$y - A^{1/p} = \frac{\psi - \eta_0}{s^p}.$$
 The center $A^{1/p}$ lies in $H^{1/p}$. So the test of $y$ against $A$ in Section 9.128 is a dependent center of $L'$, rescaled by a power of $s$ to a center over $H$. This identity is exact. The reading that the tests of Theorem 9.128.9 and Proposition 9.128.16 all arise in this way, and that the boundary is where the best rescaled center sits exactly at its radius, is an interpretation, not a theorem.
 
@@ -382,7 +382,7 @@ Status: the identity is from the mg2h research notes, checked by the referee rep
 
 This statement is not in Lean.
 
-**Proposition 9.134.24 (independence does not give a generator by itself).** Assume that $u$ satisfies (b). Let $N' = L'(\psi)$ be a step with $\wp(\psi) = b$, and let it be independent, so $D = 0$. Then $\psi + L'$ contains some $T$ with $N' = h(H(T))$ if and only if $D = 0$ is attained and $\delta \in \Gamma$. When $D(H)$ is empty, the only ways in which an independent step can fail to have such a $T$ are (F-u), $D$ not attained, and (F-0), $D = 0$ attained and $\delta \notin \Gamma$.
+**Proposition 9.133.24 (independence does not give a generator by itself).** Assume that $u$ satisfies (b). Let $N' = L'(\psi)$ be a step with $\wp(\psi) = b$, and let it be independent, so $D = 0$. Then $\psi + L'$ contains some $T$ with $N' = h(H(T))$ if and only if $D = 0$ is attained and $\delta \in \Gamma$. When $D(H)$ is empty, the only ways in which an independent step can fail to have such a $T$ are (F-u), $D$ not attained, and (F-0), $D = 0$ attained and $\delta \notin \Gamma$.
 
 Status: a result of this project from the mg2h research notes, checked by the referee report on them, which found the proof correct, relative to Proposition 9.128.14 and Theorems 9.75.2 and 9.75.8.
 
@@ -396,7 +396,7 @@ So independence, $\mu = \nu(a)/(p - 1)$, is the twisted form of $D = 0$, and it 
 
 Theorem 9.128.19 shows that in Case II with (b) the minimum $m_0$ is attained at two or more indices. Its proof uses one test element $h'$, built from the expansion with one index removed. The next proposition shows that the analogous test elements give no contradiction when the minimum is attained at exactly two indices.
 
-**Proposition 9.134.25 (the test elements in a two-index tie).** Assume that $u$ satisfies (b) and is in Case II. Let the minimum $m_0$ be attained at exactly two indices $i \ne j$. For $l \notin \{i, j\}$ fix $c_l \in H$ with $\nu(x^l) + p\nu(w_l - c_l) > m_0$, and put
+**Proposition 9.133.25 (the test elements in a two-index tie).** Assume that $u$ satisfies (b) and is in Case II. Let the minimum $m_0$ be attained at exactly two indices $i \ne j$. For $l \notin \{i, j\}$ fix $c_l \in H$ with $\nu(x^l) + p\nu(w_l - c_l) > m_0$, and put
 $$h' = \frac{u - \sum_{l \notin \{i, j\}}x^lc_l^p}{x^i} \in H.$$
 For $c_j \in H$ put $h'' = h' - x^{j-i}c_j^p$ and $r_j = \nu(x^{j-i}) + p\nu(w_j - c_j)$. Then:
 

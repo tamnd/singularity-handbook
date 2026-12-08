@@ -156,7 +156,7 @@ Each $g_n$ lies in $H$: for $j \ge n$ we have $\varepsilon_j/Q_n \in (Q_j/Q_n)\G
 
 For example, let $p = 2$, $q_1 = 16$, $\gamma = (1, \sqrt2)$ and $z = x_1$, so $\zeta = 1$. Then $q_2 = 256$, $\kappa_1 = 1/15$ and $\kappa_2 = 1/255$, and $\theta_1$ is an element of $\mathbb{Z} + \mathbb{Z}\sqrt2$ between $1/15$ and $1/15 + 1/16$. The first step of the tower is $s_1^{16} - x_1s_1 = t_1 - c_1$, and Theorem 9.71.8, part 8, says that $a^* = t_2^{16} - x_1t_2 + c_1$ satisfies $\nu(t_1 - a^*) = 1 + \theta_1 + \sigma_2$.
 
-**Lemma 9.71.7 (the arithmetic of the scheme).** Let $q_n$ be powers of $p$, let $z_n \in K_0$ with $\nu(z_n) > 0$, and put $A_n = X^{q_n} - z_nX$ and $\kappa_n = \nu(z_n)/(q_n - 1)$. Let $\sigma_n > 0$, let $m_n \in K_0$ with $m_0 = 1$, and put $\theta_n = \nu(m_n) - \nu(m_{n-1})$ and $\rho_n = \nu(m_n) + \sigma_{n+1}$ for $n \ge 1$.
+**Lemma 9.71.6 (the arithmetic of the scheme).** Let $q_n$ be powers of $p$, let $z_n \in K_0$ with $\nu(z_n) > 0$, and put $A_n = X^{q_n} - z_nX$ and $\kappa_n = \nu(z_n)/(q_n - 1)$. Let $\sigma_n > 0$, let $m_n \in K_0$ with $m_0 = 1$, and put $\theta_n = \nu(m_n) - \nu(m_{n-1})$ and $\rho_n = \nu(m_n) + \sigma_{n+1}$ for $n \ge 1$.
 
 1. Assume $\rho_n > \nu(m_{n-1}) + \kappa_n$ for each $n \ge 1$ (the Krasner margin of Step 4 below), and $\sum_n\sigma_n < \infty$. If $\sup_n\rho_n < \infty$, then $\sum_n\kappa_n < \infty$.
 2. Let $n \ge 1$ and $v_n \in \mathbb{M}$, and assume the slope condition
@@ -178,7 +178,7 @@ So a bound on $\rho_n$ bounds the partial sums of the positive numbers $\kappa_j
 
 With $q_n = p$ and $z_n = z$ fixed, as in Theorems 9.5.48 and 9.58.7, we get $\sum\kappa_n = \infty$, so the radius tends to $\infty$ (Exercise 3). If the degree is fixed and $\nu(z_n)$ shrinks, the reverse approximation is lost. Growing degrees with a fixed $z$ give both properties. In Setting 9.71.6 we have $\nu(z_i) = \zeta > \kappa_i$ for every $i$, so the slope condition holds as soon as $\nu(v_n) > \kappa_n$.
 
-**Theorem 9.71.8 (exchange fails in data of T5-R).** In Setting 9.71.6 the following hold.
+**Theorem 9.71.7 (exchange fails in data of T5-R).** In Setting 9.71.6 the following hold.
 
 1. (Tower.) For $n \ge 0$ and $d \in K_0$ we have $\nu(s_n - d) = \nu(g_n - d) < \mu_n$, and $s_n$ has the transcendental approximation type over $K_0$. Also $\nu(s_n) = \sigma_n$. For $n \ge 1$, $K^{(n)} = K^{(n-1)}(s_n)$ is separable and immediate of degree $q_n$ over $K^{(n-1)}$, the conjugates of $s_n$ over $K^{(n-1)}$ are the elements $s_n + w$ with $w \in W_n^A$, and $[K^{(n)} : K^{(0)}] = Q_n$.
 2. (Radii.) $\rho_0 = \sigma_1$, and $\rho_n = \theta_1 + \dots + \theta_n + \sigma_{n+1}$ for $n \ge 1$. The sequence $(\rho_n)$ is strictly increasing, with the finite limit $\rho = \sum_{j \ge 1}\theta_j < \zeta/4$. For $n \ge 1$, $\rho_n > \nu(m_{n-1}) + \kappa_n$. The sequence $(a_n)$ has a pseudo-limit $t_2 \in \mathbb{M}$, and each pseudo-limit has $\nu(t_2 - a_n) = \rho_n$ for each $n \ge 0$.
@@ -298,7 +298,7 @@ The field $F_{ex}$ is a test field for (O). To place it, we need condition (C) o
 
 *A remark on Lemma 9.5.45.* The proof of Lemma 9.5.45 uses that $A$ is isoclinic only once: in part 1, to get $\nu(s + w - d) = \nu(s - d)$ for $d \in K$ and a root $w \ne 0$ of $A$, from $\nu(s - d) < \kappa = \nu(w)$. The set $W$ of the roots of $A$ is a group with $q$ elements because $A$ is additive and separable (proof of Lemma 9.5.31, part 1), and the separability of the minimal polynomial uses only $a_0 \ne 0$. So the proof of Lemma 9.5.45, parts 1 to 3, holds for each monic additive polynomial $A = X^q + a_{e-1}X^{p^{e-1}} + \dots + a_0X$ over $K$ with $q = p^e \ge p$ and $a_0 \ne 0$, if $\nu(s - d) < \nu(w)$ for each $d \in K$ and each root $w \ne 0$ of $A$. We use it in this form.
 
-**Theorem 9.71.9 ((C) and FIN fail on the field).** In Setting 9.71.6, let $W_n$ be the group of the roots of $D_n$ (Step 8 of the proof of Theorem 9.71.8).
+**Theorem 9.71.8 ((C) and FIN fail on the field).** In Setting 9.71.6, let $W_n$ be the group of the roots of $D_n$ (Step 8 of the proof of Theorem 9.71.8).
 
 1. For $n \ge 2$, each $w \in W_n \setminus \{0\}$ has $\nu(w) > \mu_n$.
 2. For $n \ge 2$, $h(K_0(r_n)) = N(U)(r_n)$, and this extension of $N(U) = h(U)$ is separable and immediate of degree $Q_n/q_1$.
@@ -335,7 +335,7 @@ Each $s_j$ lies in $F^h \subseteq \hat F$ (Theorem 9.71.8, part 5), and $q_j$ is
 
 The approximants $b_n$ of Step 8 do more than put $t_1$ into $\operatorname{cl}(t_2)$. They are Krasner approximants of $t_1$ over $N(U)$. The tool is a count of the roots of the additive polynomial $A_1 \circ \dots \circ A_n$.
 
-**Theorem 9.71.10 ($t_1$ is Krasner approximable over $L_{t_2}$).** In Setting 9.71.6, let $n \ge 1$, put $P = A^{(0,n)} = A_1 \circ \dots \circ A_n$, and let $b_n = S_{n,0}(r_n) \in A(U)$ and $W_n$ be as in Step 8 of the proof of Theorem 9.71.8.
+**Theorem 9.71.9 ($t_1$ is Krasner approximable over $L_{t_2}$).** In Setting 9.71.6, let $n \ge 1$, put $P = A^{(0,n)} = A_1 \circ \dots \circ A_n$, and let $b_n = S_{n,0}(r_n) \in A(U)$ and $W_n$ be as in Step 8 of the proof of Theorem 9.71.8.
 
 1. $b_n$ is separable algebraic over $N(U)$. Its $N(U)$-conjugates are the elements $b_n + P(w)$ with $w \in W_n$, and distinct $w$ give distinct conjugates.
 2. $\kappa_{N(U)}(b_n) < \nu(t_1 - b_n) = n\zeta + \theta_n + \sigma_{n+1}$.
@@ -379,7 +379,7 @@ Parts 1, without the word "exactly", and 2 use only $R_n - t_2 \in U[X]$ and the
 
 We can now place $F_{ex}$.
 
-**Corollary 9.71.11 (where the field lands).** Let $F = F_{ex}$ be the field of Setting 9.71.6.
+**Corollary 9.71.10 (where the field lands).** Let $F = F_{ex}$ be the field of Setting 9.71.6.
 
 1. $F$ is not in cell 1 and not in cell 2. The approximation type of $t_2$ over $E$ is algebraic, and $F$ lies in exactly one of the cells 3 and 4. It lies in cell 4 (Corollary 9.79.3). Condition (C) fails for $F$.
 2. The following are equivalent: (a) $F$ has a datum of Theorem 9.4.6; (b) $(E, t_2)$ is a datum of Theorem 9.4.6; (c) M($F$) holds.
@@ -406,7 +406,7 @@ Section 9.81 adds four statements to the list of part 4. Each of them implies M(
 
 The next corollary states what the exchange property can do for the case $\tau = 1$.
 
-**Corollary 9.71.12 (the form of exchange that the case $\tau = 1$ can use).**
+**Corollary 9.71.11 (the form of exchange that the case $\tau = 1$ can use).**
 
 1. The unrestricted form (EX-un) is false, and so is (EX-all).
 2. The reduction of Proposition 9.71.2, part 2, uses exchange only at pairs of $F^h$ for fields $F$ of (O) with $\tau(F) = 1$. So (EX-O) is the form it needs, and (EX-O) is open.
@@ -422,7 +422,7 @@ So a proof of (EX-O), or of (N1), must prove M for $F_{ex}$ (Corollary 9.71.11, 
 
 The last statement of this part is an obstruction to cell 3 for $F_{ex}$. By Proposition 9.20.6, $F_{ex}$ lies in cell 3 if and only if some good pair generates it. Both natural bases $E$ and $U$ have an infinite algebraic gap in $F^h$ (Theorem 9.71.8, part 5, and Theorem 9.71.9, part 3). The next proposition shows that no base of a good pair can have such a gap.
 
-**Proposition 9.71.13 (the gap obstruction).** Let $F = F_{ex}$ be the field of Setting 9.71.6. Let $B$ be a field with $K_0 \subseteq B \subseteq F$ and $\operatorname{trdeg}_kB = m + 1$. Let $v \in F^h$ be transcendental over $B$, with $F \subseteq h(B(v))$, and let $v$ be dense or of transcendental type over $B$. Then:
+**Proposition 9.71.12 (the gap obstruction).** Let $F = F_{ex}$ be the field of Setting 9.71.6. Let $B$ be a field with $K_0 \subseteq B \subseteq F$ and $\operatorname{trdeg}_kB = m + 1$. Let $v \in F^h$ be transcendental over $B$, with $F \subseteq h(B(v))$, and let $v$ be dense or of transcendental type over $B$. Then:
 
 1. $v$ is not dense over $B$, $\operatorname{dist}(v, B^{ac}) < \infty$, and $v \notin \operatorname{cl}(B)$.
 2. $h(B)$ is relatively algebraically closed in $F^h$.
@@ -455,7 +455,7 @@ So if $F_{ex}$ lies in cell 3, the base $B = K_0(u)$ of a generating good pair h
 
 ### Part D. Comparison with the literature and with earlier sections
 
-**Remark 9.71.14 (relation to Temkin's examples).** Temkin [Te] studies the topological transcendence degree over a complete base field $k$.
+**Remark 9.71.13 (relation to Temkin's examples).** Temkin [Te] studies the topological transcendence degree over a complete base field $k$.
 
 1. In [Te, Section 2.1.5], an extension of *type 4* has an algebraic residue extension and a torsion extension of value groups. It need not be immediate: it may add $p$-power torsion to the value group. Definition 9.1.1 asks for $F/K_0$ immediate. So [Te, Theorem 5.2.2], as it is stated, does not give data of Target T5, and Part B builds the field by hand.
 2. [Te, Theorem 5.1.12] builds a tower $t_{n+1}^{p^{d_n}} - \pi t_{n+1} = t_n$ with $d_n \to \infty$ over an analytic field. The tower of Setting 9.71.6 has the same shape: $A_n = X^{q_n} - zX$ with $q_n \to \infty$ and $z$ fixed. In both, the growing degree is essential (Lemma 9.71.7).
@@ -469,7 +469,7 @@ Status: a remark of this project from the ex research notes, checked by the refe
 
 This statement is not in Lean.
 
-**Remark 9.71.15 (relation to Theorems 9.12.7 and 9.58.7).**
+**Remark 9.71.14 (relation to Theorems 9.12.7 and 9.58.7).**
 
 1. Theorem 9.12.7, part 2, concerns towers $s_n^{q_{n-1}} - \pi s_n = s_{n-1}$ with $\nu(s_0) = 0$ and no constants. The towers of $F_{ex}$ have constants $c_n \ne 0$, and $\nu(s_0) = \varepsilon_0 > 0$, with $\nu(s_n) = \sigma_n > 0$. So Theorem 9.12.7, part 2, does not apply, and there is no conflict. This is the case of towers of other polynomials of Remark 9.12.9, part 3.
 2. Example 9.12.8 has Temkin's pattern and $t_2 \notin \operatorname{cl}(t_1)$, but it is not immediate over $K_0$, so it is not a datum of Target T5.
@@ -480,7 +480,7 @@ Status: a remark of this project from the ex research notes, checked by the refe
 
 This statement is not in Lean.
 
-**Remark 9.71.16 (Question 9.12.10, part 1, with $F \not\subseteq \operatorname{cl}(t_1)$).** Choose $\varepsilon_0 \in \Gamma \setminus p\Gamma$ in Setting 9.71.6. Then $F_{ex}$ is a field of the data of T5-R with $\lambda_1 = \zeta < \infty$ in which (C) fails, and
+**Remark 9.71.15 (Question 9.12.10, part 1, with $F \not\subseteq \operatorname{cl}(t_1)$).** Choose $\varepsilon_0 \in \Gamma \setminus p\Gamma$ in Setting 9.71.6. Then $F_{ex}$ is a field of the data of T5-R with $\lambda_1 = \zeta < \infty$ in which (C) fails, and
 $$t_1 \in \hat F^p(x) \setminus \hat F^p \subseteq \hat F^p(x, t_2) \setminus \hat F^p$$
 (Theorem 9.71.9, parts 4, 7 and 8). This is a second answer yes to Question 9.12.10, part 1, after Corollary 9.58.8, and the first with $F \not\subseteq \operatorname{cl}(t_1)$. If M fails for $F_{ex}$, then $F_{ex}$ lies in (O1-K) (Corollary 9.71.11), and it answers Question 9.12.10, parts 2 and 3(a), with yes.
 
@@ -488,7 +488,7 @@ Status: a remark of this project from the referee report on the ex research note
 
 This statement is not in Lean.
 
-**Remark 9.71.17 (the routes to M for the field of Theorem 9.71.8).** Let $F = F_{ex}$. We sort the tools of the handbook that give M into three kinds.
+**Remark 9.71.16 (the routes to M for the field of Theorem 9.71.8).** Let $F = F_{ex}$. We sort the tools of the handbook that give M into three kinds.
 
 1. Closed. A dense subfield $E'$ of $F$ with $K_0 \subseteq E'$ and $\operatorname{trdeg}_kE' \le m + 1$, as in Theorem 9.62.10, does not exist. Indeed, as in the proof of Proposition 9.71.13, part 1, $F$ would lie in $\operatorname{cl}(\emptyset)$ or be algebraic over $L_u$ for some $u \in E' \setminus \operatorname{cl}(\emptyset)$. The first case contradicts Theorem 9.71.8, part 6, and the second gives (C) (Corollary 9.10.10, part 1), against Theorem 9.71.9, part 4. Corollary 9.10.10, part 2, gives nothing on $F$, for every $u$ as in Theorem 9.5.16 and every $\eta$. There $\hat N = L_u$ (Lemma 9.8.2, part 4), and $\eta$ algebraic over $L_u$ makes $F$ algebraic over $L_u$, with the same contradiction.
 2. Reduced. A step of transcendental type (Theorem 3.58.7) over a base $B$ needs $\eta$ transcendental over $B$, so $\operatorname{trdeg}_kB \le m + 1$. A datum of Theorem 9.4.6 needs the same, and on $F$ a datum is M($F$) itself (Corollary 9.71.11, part 2). If $K_0 \subseteq B \subseteq F$ and $F \subseteq h(B(\eta))$, then $\operatorname{trdeg}_kB = m + 1$. So a good pair $(u, \eta)$ with $u \in F$, $\eta \in F^h$ and $F \subseteq h(K_0(u, \eta))$, and a step of transcendental type over such a base $B$, satisfy the hypotheses of Proposition 9.71.13. The base then has no algebraic gap in $F^h$, and $\operatorname{cl}(\eta) = \operatorname{cl}(t_2)$.
@@ -501,7 +501,7 @@ Status: a remark of this project from the fex research notes, checked by the ref
 
 This statement is not in Lean.
 
-**Remark 9.71.18 (a family of test fields).** Theorems 9.71.8 to 9.71.10, Corollary 9.71.11 and Proposition 9.71.13 hold for every choice that Setting 9.71.6 allows and for every pseudo-limit $t_2$ of $(a_n)$. The pseudo-limits form the ball $\nu(t'_2 - t_2) \ge \rho$, because the radii $\rho_n$ increase strictly to $\rho$. Each field of this family tests the statement that the data of each field of (O1-K) are bi-closed. This statement follows from (N1), by the definition of (N1) in Section 9.46 and by Theorem 9.58.6, since each field of (O1-K) has $\tau = 1$. And (N1) follows from (EX-O) (Corollary 9.66.14, part 1). So an argument for any of these statements must prove M($F_{ex}$) (Corollary 9.71.11, part 4). It cannot use Krasner approximability, $\tau = 1$, the failure of (C) or of FIN, the density of $A(U)$, the $p$-degree or the discontinuity of $\partial_1$, because $F_{ex}$ has all of these properties.
+**Remark 9.71.17 (a family of test fields).** Theorems 9.71.8 to 9.71.10, Corollary 9.71.11 and Proposition 9.71.13 hold for every choice that Setting 9.71.6 allows and for every pseudo-limit $t_2$ of $(a_n)$. The pseudo-limits form the ball $\nu(t'_2 - t_2) \ge \rho$, because the radii $\rho_n$ increase strictly to $\rho$. Each field of this family tests the statement that the data of each field of (O1-K) are bi-closed. This statement follows from (N1), by the definition of (N1) in Section 9.46 and by Theorem 9.58.6, since each field of (O1-K) has $\tau = 1$. And (N1) follows from (EX-O) (Corollary 9.66.14, part 1). So an argument for any of these statements must prove M($F_{ex}$) (Corollary 9.71.11, part 4). It cannot use Krasner approximability, $\tau = 1$, the failure of (C) or of FIN, the density of $A(U)$, the $p$-degree or the discontinuity of $\partial_1$, because $F_{ex}$ has all of these properties.
 
 Status: a remark of this project from the fex research notes, checked by the referee report on them. We use the repair R6 of the report. We do not claim that distinct choices give distinct fields. The conditional variant with varying $z_n$ and the heuristic on (O1-W, disc) of the notes are left out.
 

@@ -178,7 +178,7 @@ Step 3 needs less than Lemma 3.58.6 gives. The weak inequality $\nu(g^{[i]}(c)\m
 
 The proof gives more than the statement. It gives an explicit state of $E(t)$, built from any state of $E$ in which a certain finite set is monomial. Section 9.92 needs this explicit form, with more elements in the set and with a scale $\mu$ that is not $c_\sigma - c_\rho$. We state it as a corollary. It takes the next free number of this section, so it comes after Corollary 3.58.14 in the numbering but stands here, next to the proof it reads.
 
-**Corollary 3.58.15 (the chart form of Theorem 3.58.7).** Let $(F, \nu)$, $E$ and $t$ be as in Theorem 3.58.7, let $(c_\rho)$ be a pCs in $E$ of transcendental type with the limit $t$, and assume M($E$). Let $Z \subseteq E[X] \setminus \{0\}$ be finite, and let $\rho_0$ be the index of Lemma 3.58.6 for $Z$. Let $\rho_0 \le \rho < \sigma$, put $c = c_\sigma$, let $\mu \in E^\times$ be any element with $\nu(\mu) = \gamma_\rho$, and put $t' = (t - c)/\mu$. Let $\Sigma_E$ be the set of $\mu$ and of the nonzero elements $g^{[i]}(c)\mu^i$ with $g \in Z$ and $i \ge 0$. Let $\Sigma^* \subseteq E^\times$ be finite. It may depend on $c$ and $\mu$. Let $(A_1, D_1)$ be a state of $E$. Then there is a state $(R_E, D_E)$ of $E$, later than $(A_1, D_1)$, with these properties. Let $\mathfrak{m}_E$ be its maximal ideal.
+**Corollary 3.58.8 (the chart form of Theorem 3.58.7).** Let $(F, \nu)$, $E$ and $t$ be as in Theorem 3.58.7, let $(c_\rho)$ be a pCs in $E$ of transcendental type with the limit $t$, and assume M($E$). Let $Z \subseteq E[X] \setminus \{0\}$ be finite, and let $\rho_0$ be the index of Lemma 3.58.6 for $Z$. Let $\rho_0 \le \rho < \sigma$, put $c = c_\sigma$, let $\mu \in E^\times$ be any element with $\nu(\mu) = \gamma_\rho$, and put $t' = (t - c)/\mu$. Let $\Sigma_E$ be the set of $\mu$ and of the nonzero elements $g^{[i]}(c)\mu^i$ with $g \in Z$ and $i \ge 0$. Let $\Sigma^* \subseteq E^\times$ be finite. It may depend on $c$ and $\mu$. Let $(A_1, D_1)$ be a state of $E$. Then there is a state $(R_E, D_E)$ of $E$, later than $(A_1, D_1)$, with these properties. Let $\mathfrak{m}_E$ be its maximal ideal.
 
 1. Each element of $\Sigma_E \cup \Sigma^*$ is a monomial of $(R_E, D_E)$, and $\Sigma_E \cup \Sigma^*$ is totally ordered by divisibility in $R_E$.
 2. The ring $R' = R_E[t']_{(\mathfrak{m}_E, t')}$ with $D' = D_E$ is a state of $E(t)$ of dimension $\dim R_E + 1$. A regular system of parameters of $R_E$ that contains $D_E$, together with $t'$, is a regular system of parameters of $R'$.
@@ -197,7 +197,7 @@ The element $\mu$ enters the proof only through $\nu(\mu) = \gamma_\rho$. Lemma 
 
 Part 4 contains Theorem 3.58.7: given $(A_0, D_0)$ and $\Sigma$, take $Z$ as in Step 5, $\mu = c_\sigma - c_\rho$, $\Sigma^* = \emptyset$, and any state $(A_1, D_1)$ of $E$. The corollary adds three freedoms: the scale $\mu$ is any element of the right value, the set $\Sigma^*$ may be any finite set chosen after $c$ and $\mu$, and the state of $E$ may be refined first. Section 9.92 uses all three.
 
-**Remark 3.58.8 (the dense case is a special case).** Let $(E(y), \nu)$ be a valued field of rank one, with $y$ transcendental over $E$ and $E$ dense in $E(y)$. Choose $c_n \in E$ with $\nu(y - c_n)$ strictly increasing and unbounded. This is possible: $y \notin E$, and density gives, for each $n$, an element $c_{n+1}$ with $\nu(y - c_{n+1}) > \max(\nu(y - c_n), n)$. For $m > n$ we get $\nu(c_m - c_n) = \nu(y - c_n)$, so $(c_n)$ is a pCs with the limit $y$. Let $f \in E[X]$ be nonzero. Then $f(y) \ne 0$. The Taylor formula at $y$ gives $f(c_n) - f(y) = \sum_{i \ge 1} f^{[i]}(y)(c_n - y)^i$. Its coefficients do not depend on $n$, so its value tends to $\infty$, and $\nu(f(c_n)) = \nu(f(y))$ for large $n$. So $(c_n)$ is of transcendental type, and Theorem 3.58.7 contains Proposition 3.45.10 for $s = 1$. A dense step in several variables at once is a tower of dense steps in one variable, so Corollary 3.58.14 covers it too.
+**Remark 3.58.9 (the dense case is a special case).** Let $(E(y), \nu)$ be a valued field of rank one, with $y$ transcendental over $E$ and $E$ dense in $E(y)$. Choose $c_n \in E$ with $\nu(y - c_n)$ strictly increasing and unbounded. This is possible: $y \notin E$, and density gives, for each $n$, an element $c_{n+1}$ with $\nu(y - c_{n+1}) > \max(\nu(y - c_n), n)$. For $m > n$ we get $\nu(c_m - c_n) = \nu(y - c_n)$, so $(c_n)$ is a pCs with the limit $y$. Let $f \in E[X]$ be nonzero. Then $f(y) \ne 0$. The Taylor formula at $y$ gives $f(c_n) - f(y) = \sum_{i \ge 1} f^{[i]}(y)(c_n - y)^i$. Its coefficients do not depend on $n$, so its value tends to $\infty$, and $\nu(f(c_n)) = \nu(f(y))$ for large $n$. So $(c_n)$ is of transcendental type, and Theorem 3.58.7 contains Proposition 3.45.10 for $s = 1$. A dense step in several variables at once is a tower of dense steps in one variable, so Corollary 3.58.14 covers it too.
 
 Status: elementary. The fact that a dense element has a transcendental approximation type is the second case of [KK09, Lemma 2.17].
 
@@ -222,7 +222,7 @@ Let $w = \sum_{n \ge 1}\tau_n \in H$, a series with the support $\{s_n : n \ge 1
 $$f = X^2 + \tau_1X + \tau_1\tau_2 \in K_0[X].$$
 In characteristic 2 its Hasse derivatives are $f^{[1]} = 2X + \tau_1 = \tau_1$ and $f^{[2]} = 1$.
 
-**Proposition 3.58.9 (Test 1).** In this situation:
+**Proposition 3.58.10 (Test 1).** In this situation:
 
 1. $\nu(w - c) < 1$ for every $c \in K_0$, and $\nu(w - c_N) = s_{N+1}$. So $(c_N)$ is a pCs in $K_0$ with the limit $w$ and with $\gamma_N = s_{N+1}$. The family $(\gamma_N)$ is cofinal in $\nu(w - K_0)$, and $w$ does not lie in the closure of $K_0$ in $H$.
 2. The pCs $(c_N)$ is of transcendental type over $K_0$, and also over the henselization $K_0^h \subseteq H$.
@@ -260,7 +260,7 @@ The exponents increase in each coordinate, so $\Sigma_E$ is totally ordered by d
 
 Proviso for part 7. Proposition 3.47.8 chooses $\beta = \nu(\psi)$ larger than the numbers $\alpha_f$ of Proposition 3.46.16, which are not explicit. It chooses the basis $x_j = u^{\beta_j}$ by Lemma 3.47.4 for its own set of vectors. We cannot check that $\alpha_f < s_4$, or that $(v_4, v_5)$ is a basis that Lemma 3.47.4 can return. So part 7 says only this: the two constructions have the same form, and they agree for the choice $\psi = y - c_3$, $\psi'' = y - c_4$ when that choice is allowed. Lemma 3.58.3 gives the explicit index $\rho_0 = 3$ where Proposition 3.47.8 has the numbers $\alpha_f$.
 
-**Remark 3.58.10 (which fields of Setting RF the theorem reaches).** Let $E = K_0(y)$ be in Setting RF. Then the following are equivalent: (i) $E|K_0$ is immediate; (ii) $S(1) = \nu(y - K_0)$ has no maximum, that is, (P) at level $0$; (iii) $y$ is a limit of a pCs in $K_0$ of transcendental type. So Theorem 3.58.7 with the base $K_0$ gives a second proof of Theorem 3.47.2, part 3, exactly in case (b) at level $0$, and in no other case. Here M($K_0$) is an input. For $m \ge 2$ it comes from Theorem 3.47.2, part 3, in case V (Proposition 3.47.9), with the base $k(u_1, \dots, u_{m-1})$ and $y = u_m$, as in the proof of Proposition 3.58.9, part 4. For $m = 1$ the field $K_0 = k(u_1)$ has the discrete valuation ring $k[u_1]_{(u_1)}$, or $k[u_1^{-1}]_{(u_1^{-1})}$ if $\nu(u_1) < 0$, as a state in which each element of $K_0^\times$ is a unit times a power of the parameter. This gives M($K_0$) directly, as in Example 3.45.13, part 3. So the second proof does not use case (b) of Theorem 3.47.2. Section 9.92 uses this case of the theorem in the chart form of Corollary 3.58.15, with $E = K_0$ and $t = r_n$, to build explicit states of the field $V_n$ of Setting 9.71.6.
+**Remark 3.58.11 (which fields of Setting RF the theorem reaches).** Let $E = K_0(y)$ be in Setting RF. Then the following are equivalent: (i) $E|K_0$ is immediate; (ii) $S(1) = \nu(y - K_0)$ has no maximum, that is, (P) at level $0$; (iii) $y$ is a limit of a pCs in $K_0$ of transcendental type. So Theorem 3.58.7 with the base $K_0$ gives a second proof of Theorem 3.47.2, part 3, exactly in case (b) at level $0$, and in no other case. Here M($K_0$) is an input. For $m \ge 2$ it comes from Theorem 3.47.2, part 3, in case V (Proposition 3.47.9), with the base $k(u_1, \dots, u_{m-1})$ and $y = u_m$, as in the proof of Proposition 3.58.9, part 4. For $m = 1$ the field $K_0 = k(u_1)$ has the discrete valuation ring $k[u_1]_{(u_1)}$, or $k[u_1^{-1}]_{(u_1^{-1})}$ if $\nu(u_1) < 0$, as a state in which each element of $K_0^\times$ is a unit times a power of the parameter. This gives M($K_0$) directly, as in Example 3.45.13, part 3. So the second proof does not use case (b) of Theorem 3.47.2. Section 9.92 uses this case of the theorem in the chart form of Corollary 3.58.15, with $E = K_0$ and $t = r_n$, to build explicit states of the field $V_n$ of Setting 9.71.6.
 
 Status: a result of this project, with cited input (Volume 5, Corollary 4.5.6; Theorem 3.46.15; for M($K_0$) with $m \ge 2$, Theorem 3.47.2 in case V). The proof is new, and it is not yet in a journal.
 
@@ -270,7 +270,7 @@ This statement is not in Lean.
 
 ### Three polynomials
 
-**Example 3.58.11 (three polynomials at once).** Keep the data of Test 1, and let $Z = \{f, g, h\}$ with
+**Example 3.58.12 (three polynomials at once).** Keep the data of Test 1, and let $Z = \{f, g, h\}$ with
 $$f = X^2 + \tau_1X + \tau_1\tau_2, \qquad g = X^2 + \tau_1X + \tau_1\tau_2 + \tau_1\tau_3, \qquad h = X + \tau_1 + \tau_2.$$
 A direct computation gives the following.
 
@@ -301,7 +301,7 @@ $$\vartheta = u_1^{-2}w, \qquad t_1 = \vartheta^2 + \vartheta, \qquad E = K_0(t_
 The field $K_0(\vartheta) = K_0(w)$ is countable, because $k$ is countable. So the algebraic closure of $K_0(\vartheta)$ in $H$ is countable. The field $H$ contains $k((u_1))$, which is uncountable. Choose $z \in H$ transcendental over $K_0(\vartheta)$, and multiply it by a power of $u_1$ so that $\nu(z) > 0$. Put
 $$t_2 = \vartheta + z, \qquad c'_N = u_1^{-2}c_N \in K_0 \subseteq E.$$
 
-**Proposition 3.58.12 (Test 2).** In this situation:
+**Proposition 3.58.13 (Test 2).** In this situation:
 
 1. $\vartheta$ is a limit of the pCs $(c'_N)$ in $K_0$, with $\nu(\vartheta - c'_N) = s_{N+1} - 2$, and this pCs is of transcendental type over $K_0$. The element $t_1$ is a limit of the pCs $(c_N'^2 + c'_N)$ in $K_0$ of transcendental type. M($E$) holds.
 2. $t_2$ is transcendental over $E$, $E(t_2)|E$ is immediate, and $t_2$ is a limit of the pCs $(c'_N)$ in $E$, with $\nu(t_2 - c'_N) = s_{N+1} - 2 \in [s_2 - 2, -1) \approx [-1.1716, -1)$.
@@ -333,7 +333,7 @@ What the next case needs. This is not solved here. Linear polynomials have fixed
 
 The field $F = K_0(t_1, t_2)$ of Test 2 is reached from $K_0$ in two orders. Over $K_0(t_1)$ the element $t_2$ has algebraic type. The next proposition shows that, for a suitable $z$, the other order has only steps of transcendental type. So the obstruction of Test 2 is to the method, not to the property M.
 
-**Proposition 3.58.13 (the other order).** In Test 2, choose $z \in u_1k[[u_1]] \subseteq H$ transcendental over $K_0(\vartheta)$. Put $\zeta = z^2 + z$ and $F = K_0(t_1, t_2) = E(t_2)$. Then:
+**Proposition 3.58.14 (the other order).** In Test 2, choose $z \in u_1k[[u_1]] \subseteq H$ transcendental over $K_0(\vartheta)$. Put $\zeta = z^2 + z$ and $F = K_0(t_1, t_2) = E(t_2)$. Then:
 
 1. Such a $z$ exists, $\nu(z) > 0$, and $z$ lies in the closure of $K_0$ in $H$. All statements of Proposition 3.58.12 hold for this $z$. In particular $t_2$ has algebraic type over $E$, and $E^h(\vartheta)|E^h$ is a defect extension of degree 2.
 2. $t_1 = t_2^2 + t_2 + \zeta$, $F = K_0(t_2, \zeta)$, $F$ has transcendence degree 2 over $K_0$, and $t_1$ is transcendental over $K_0(t_2)$.
@@ -356,7 +356,7 @@ So for this $z$ the step $E \subseteq E(t_2)$ has algebraic type, the defect ext
 
 ### Towers
 
-**Corollary 3.58.14 (towers of transcendental type).** Let $(F, \nu)$ be a valued function field over $k$ of rank one, let $E$ be a field with $k \subseteq E \subseteq F$ and M($E$), and let $t_1, t_2 \in F$. Assume that $t_1$ is a limit of a pCs in $E$ of transcendental type, and that $t_2$ is a limit of a pCs in $E(t_1)$ of transcendental type. Then:
+**Corollary 3.58.15 (towers of transcendental type).** Let $(F, \nu)$ be a valued function field over $k$ of rank one, let $E$ be a field with $k \subseteq E \subseteq F$ and M($E$), and let $t_1, t_2 \in F$. Assume that $t_1$ is a limit of a pCs in $E$ of transcendental type, and that $t_2$ is a limit of a pCs in $E(t_1)$ of transcendental type. Then:
 
 1. M($E(t_1)$) and M($E(t_1, t_2)$) hold, and $E(t_1, t_2)|E$ is immediate and purely transcendental of transcendence degree 2.
 2. Let $K = E(t_1, t_2)$, and let $F'$ be a valued function field over $k$ with $K \subseteq F' \subseteq K^h$ and the restriction of the valuation of $K^h$. Then M($F'$) holds, and the valuation of $F'$ has local uniformization: for each finite $Z \subseteq \mathcal{O}_{F'}$ there is an affine model $B'$ of $F'/k$ with $Z \subseteq B' \subseteq \mathcal{O}_{F'}$ such that $B'_{\mathfrak{m} \cap B'}$ is regular.

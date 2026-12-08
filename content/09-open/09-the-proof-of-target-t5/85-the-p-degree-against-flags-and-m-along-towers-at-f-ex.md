@@ -218,7 +218,7 @@ Lean: the claim that $F$ has a state is `Singularity.T5DenseTower.exists_isState
 
 At $F_{ex}$. Take $B = U = k(x, t_2)$, $t = t_1$, and $V_j = U(r_1, \dots, r_j)$. Then $F = U(t_1)$, and $t_1$ is transcendental over $U$, since $\operatorname{trdeg}_kF = m + 2$ and $\operatorname{trdeg}_kU = m + 1$. Each $r_j$ lies in $A(U) \subseteq F^h$ (Step 8 of the proof of Theorem 9.71.8). So $V_j$ is finite over $U$, and it lies in $F^h$. From $K_0 \subseteq V_j \subseteq F^h$ we get $\Gamma \subseteq \Gamma_{V_j} \subseteq \Gamma_{F^h} = \Gamma$, and the residue field of $V_j$ is $k$. So each step $V_{j+1}/V_j$ is finite and immediate: the tower is immediate and of algebraic type. M($V_j$) holds: $\operatorname{trdeg}_kV_j = m + 1$; for $m = 2$ Theorem 3.48.7 applies, and for every $m \ge 2$ Theorem 4.1.1 (a value group of corank one) applies, since $V_j$ has rank one, the residue field $k$ and the value group $\Gamma \cong \mathbb{Z}^m$. The element $b_j = S_{j,0}(r_j)$ lies in $V_j$, because $S_{j,0} \in K_0[X]$. By Theorem 9.71.8, part 6, $\nu(t_1 - b_j) \to \infty$. So $t_1$ lies in the closure of $\bigcup_jV_j$. Finally, for $j \ge 2$, $h(V_j)$ contains $h(K_0(r_j)) = N(U)(r_j)$, which has the degree $Q_j/q_1$ over $N(U)$ (Theorem 9.71.9, part 2). So $[h(V_j) : N(U)] \to \infty$. Note that $r_1 = t_2$, since $R_1 = X$ (Step 10 of the proof of Theorem 9.71.8). So $V_1 = U$ and $G_1 = F$. Section 9.92 proves M($F_{ex}$) for $m = 2$ (Theorem 9.92.5), with states of $V_n = K_0(r_n)$ built from a chart over $K_0$.
 
-**Lemma 9.85.12 (the approximation step).** Let $V \subseteq G$ be valued function fields over $k$, and let $t \in G$ be transcendental over $V$ with $G = V(t)$. Let $\mathcal{P} \subseteq V[X]$ be a finite set of nonzero polynomials. Let $b \in V$ and $\pi \in V^\times$ be such that for every $P \in \mathcal{P}$:
+**Lemma 9.85.11 (the approximation step).** Let $V \subseteq G$ be valued function fields over $k$, and let $t \in G$ be transcendental over $V$ with $G = V(t)$. Let $\mathcal{P} \subseteq V[X]$ be a finite set of nonzero polynomials. Let $b \in V$ and $\pi \in V^\times$ be such that for every $P \in \mathcal{P}$:
 
 1. $P(b) \ne 0$;
 2. $\nu(P^{[i]}(b)) + i\nu(\pi) \ge \nu(P(b))$ for every $i \ge 1$ with $P^{[i]}(b) \ne 0$;
@@ -236,7 +236,7 @@ So $P(t)/P(b) = 1 + \sum_{i \ge 1}c_{P,i}w^i$, the sum over the $i$ with $P^{[i]
 
 The property that the limit step gives needs a name. It is M for $F$, except that the later state may live on a finite extension of $F$ inside $F^h$, which may depend on the problem.
 
-**Definition 9.85.13 (the property M$^h$).** Let $(F, \nu)$ be a valued function field over $k$ of rank one. We say that M$^h$($F$) holds if $F$ has a state, and for every state $(A_0, D_0)$ of $F$ and every finite set $\Sigma \subseteq F^\times$ there are a finite extension $G \subseteq F^h$ of $F$ and a state $(R, D)$ of $G$ with $A_0 \subseteq R$, in which the elements of $D_0$ and of $\Sigma$ are monomials and $\Sigma$ is totally ordered by divisibility.
+**Definition 9.85.12 (the property M$^h$).** Let $(F, \nu)$ be a valued function field over $k$ of rank one. We say that M$^h$($F$) holds if $F$ has a state, and for every state $(A_0, D_0)$ of $F$ and every finite set $\Sigma \subseteq F^\times$ there are a finite extension $G \subseteq F^h$ of $F$ and a state $(R, D)$ of $G$ with $A_0 \subseteq R$, in which the elements of $D_0$ and of $\Sigma$ are monomials and $\Sigma$ is totally ordered by divisibility.
 
 The clause "$F$ has a state" matches Definition 3.45.3. Without it a field with no state would satisfy M$^h$ trivially (repair R9 of the referee report). M($F$) implies M$^h$($F$), with $G = F$.
 
@@ -244,7 +244,7 @@ Status: a definition of this project from the masc research notes, checked by th
 
 Lean: `Singularity.T5DescentStates.HasPropertyMh` (tamnd/singularity-lean#1169). It is `Singularity.T5DescentStates.HasPropertyMIn` for the set `Singularity.T5DescentStates.henselExt` of the fields $G \subseteq F^h$ that are finite over $F$. The Lean definition does not assume rank one.
 
-**Theorem 9.85.14 (the limit step).** In Setting 9.85.11, M$^h$($F$) holds. More precisely, for every state $(A_0, D_0)$ of $F$ and every finite $\Sigma \subseteq F^\times$ there are an index $J$ and a state $(R', D)$ of $G_J$ such that $A_0 \subseteq R'$, each element of $D_0$ and of $\Sigma$ is a monomial of $(R', D)$, and $\Sigma$ is totally ordered by divisibility in $R'$. The state has the special form $R' = R_V[w]_{(\mathfrak m, w)}$ of Lemma 9.85.12, with $R_V$ a state of $V_J$, $w = (t - b)/\pi$, $b \in V_J$ and $\pi \in B^\times$.
+**Theorem 9.85.13 (the limit step).** In Setting 9.85.11, M$^h$($F$) holds. More precisely, for every state $(A_0, D_0)$ of $F$ and every finite $\Sigma \subseteq F^\times$ there are an index $J$ and a state $(R', D)$ of $G_J$ such that $A_0 \subseteq R'$, each element of $D_0$ and of $\Sigma$ is a monomial of $(R', D)$, and $\Sigma$ is totally ordered by divisibility in $R'$. The state has the special form $R' = R_V[w]_{(\mathfrak m, w)}$ of Lemma 9.85.12, with $R_V$ a state of $V_J$, $w = (t - b)/\pi$, $b \in V_J$ and $\pi \in B^\times$.
 
 Status: a result of this project from the masc research notes, checked by the referee report on them, which found it correct. We use its repair R9 (the definition of M$^h$ and the claim that $F$ has a state).
 
@@ -268,7 +268,7 @@ Step 4 (the conclusion). For $s \in \Sigma'$ we have $s = s_V\cdot u_{P_s}/u_{Q_
 
 Step 5 of the proof of Proposition 3.45.10 needs the products $ab'$ and $a'b$ of numerators and denominators. The proof above does not need them. It monomializes the quotients $s_V$ themselves, and the factors $u_{P_s}/u_{Q_s}$ are units of $R'$.
 
-**Corollary 9.85.15 (the non-uniform ascent at $F_{ex}$).** For every admissible choice of Setting 9.71.6, M$^h$($F_{ex}$) holds, with the levels
+**Corollary 9.85.14 (the non-uniform ascent at $F_{ex}$).** For every admissible choice of Setting 9.71.6, M$^h$($F_{ex}$) holds, with the levels
 $$G_j = F(r_1, \dots, r_j) = E(r_1, \dots, r_j) \subseteq F^h.$$
 
 Status: a result of this project from the masc research notes, checked by the referee report on them, which found it correct. It rests on Theorem 9.85.14, Theorem 9.71.8, part 6, Step 8 of the proof of Theorem 9.71.8, and Theorem 3.48.7 or Theorem 4.1.1 (a value group of corank one) (repair R13).
@@ -279,7 +279,7 @@ Lean: `Singularity.T5DenseTower.hasPropertyMh_of_isFexTower` (tamnd/singularity-
 
 So the limit step is not the problem. Each finite problem of monomialization of $F_{ex}$ is solved in some finite extension $G_j \subseteq F^h$, by a state that contains the given state of $F$. What is missing is a single level.
 
-**Remark 9.85.16 (the levels $F(r_n)$).** The proof of Theorem 9.85.14 uses the tower only through one field $V$ that contains an element $b$ close enough to $t$, with $V$ finite over $B$, $V \subseteq F^h$ and M($V$). It does not use that the $V_j$ form a chain. At $F_{ex}$ we may take $V = K_0(r_n)$ instead of $U(r_1, \dots, r_n)$. This field contains $t_2 = R_n(r_n)$ (Step 8 of the proof of Theorem 9.71.8). So $V = U(r_n)$, it is finite over $U$, and it lies in $F^h$. M($V$) holds by Theorem 3.48.7 for $m = 2$, or by Theorem 4.1.1 (a value group of corank one), as in the paragraph "At $F_{ex}$". Also $b_n = S_{n,0}(r_n) \in V$. So for every state $(A_0, D_0)$ of $F_{ex}$ and every finite $\Sigma$ there is $n$ such that the problem is solved by a state of $V(t_1) = K_0(t_1, r_n) = F(r_n)$ (Corollary 9.79.15). By Corollary 9.79.15, M($F(r_n)$) holds for one $n$ if and only if M($F_{ex}$) holds. So the levels are the fields of the first bullet of Remark 9.79.28. Theorem 9.85.14 gives the weak form "each finite problem is solved at some level $n$". The bullet needs M($F(r_n)$) for one fixed $n$, which solves all finite problems at that $n$, and also those that start from a state of $F(r_n)$ instead of a state of $F$.
+**Remark 9.85.15 (the levels $F(r_n)$).** The proof of Theorem 9.85.14 uses the tower only through one field $V$ that contains an element $b$ close enough to $t$, with $V$ finite over $B$, $V \subseteq F^h$ and M($V$). It does not use that the $V_j$ form a chain. At $F_{ex}$ we may take $V = K_0(r_n)$ instead of $U(r_1, \dots, r_n)$. This field contains $t_2 = R_n(r_n)$ (Step 8 of the proof of Theorem 9.71.8). So $V = U(r_n)$, it is finite over $U$, and it lies in $F^h$. M($V$) holds by Theorem 3.48.7 for $m = 2$, or by Theorem 4.1.1 (a value group of corank one), as in the paragraph "At $F_{ex}$". Also $b_n = S_{n,0}(r_n) \in V$. So for every state $(A_0, D_0)$ of $F_{ex}$ and every finite $\Sigma$ there is $n$ such that the problem is solved by a state of $V(t_1) = K_0(t_1, r_n) = F(r_n)$ (Corollary 9.79.15). By Corollary 9.79.15, M($F(r_n)$) holds for one $n$ if and only if M($F_{ex}$) holds. So the levels are the fields of the first bullet of Remark 9.79.28. Theorem 9.85.14 gives the weak form "each finite problem is solved at some level $n$". The bullet needs M($F(r_n)$) for one fixed $n$, which solves all finite problems at that $n$, and also those that start from a state of $F(r_n)$ instead of a state of $F$.
 
 Status: a remark of this project from the masc research notes, checked by the referee report on them, which found it correct. It rests on Step 8 of the proof of Theorem 9.71.8, Theorem 3.48.7 or Theorem 4.1.1, and Corollary 9.79.15 (repair R13).
 
@@ -289,7 +289,7 @@ Lean: `Singularity.T5DenseTower.isLevel_of_le` gives a level of a field $G$ from
 
 Theorem 9.85.14 lets the level $J$ depend on the problem. A uniform form would fix one level $J$ that serves every problem. The natural candidate is the following condition. It asks that the approximation of Step 2 can be done inside $V_J$ for every finite set of polynomials over $V_J$.
 
-**Definition 9.85.17 (the condition (TR$_J$)).** In Setting 9.85.11, we say that (TR$_J$) holds if for every finite set $\mathcal{P}$ of nonzero polynomials in $V_J[X]$ there are $b \in V_J$ and $\pi \in V_J^\times$ with the properties 1 to 3 of Lemma 9.85.12 for every $P \in \mathcal{P}$.
+**Definition 9.85.16 (the condition (TR$_J$)).** In Setting 9.85.11, we say that (TR$_J$) holds if for every finite set $\mathcal{P}$ of nonzero polynomials in $V_J[X]$ there are $b \in V_J$ and $\pi \in V_J^\times$ with the properties 1 to 3 of Lemma 9.85.12 for every $P \in \mathcal{P}$.
 
 In words: at the level $J$ every Taylor jump of every polynomial over $V_J$ is resolved inside $V_J$. Step 2 of the proof of Theorem 9.85.14 shows that a sliding form of this condition always holds in Setting 9.85.11: there the level may depend on $\mathcal{P}$, and the polynomials have coefficients in $B$.
 
@@ -297,7 +297,7 @@ Status: a definition of this project from the masc research notes, checked by th
 
 This statement is not in Lean.
 
-**Proposition 9.85.18 (the uniform condition gives M at one level).** In Setting 9.85.11:
+**Proposition 9.85.17 (the uniform condition gives M at one level).** In Setting 9.85.11:
 
 1. If (TR$_J$) holds, then M($G_J$) holds.
 2. If $t$ lies in the closure of $V_J$, then (TR$_J$) holds, and M($G_J$) also follows from Proposition 3.45.10.
@@ -310,7 +310,7 @@ This statement is not in Lean.
 
 (2) Let $\mathcal{P} \subseteq V_J[X]$ be finite. Step 2 of the proof of Theorem 9.85.14 with $V_J$ in the place of $B$ needs an element $b$ close to $t$, and now we may take it in $V_J$, because $t$ lies in the closure of $V_J$. The element $\pi_1$ may be taken in $B \subseteq V_J$. So (TR$_J$) holds. Also the closure of $V_J$ is a field that contains $t$, so $V_J$ is dense in $V_J(t) = G_J$. Proposition 3.45.10, with the base $V_J$, the element $y = t$ and the function field $G_J$, gives M($G_J$). $\square$
 
-**Proposition 9.85.19 (the obstruction to (TR)).** Let $V \subseteq G$ be valued fields, let $t \in G$ with $\delta = \sup_{a \in V}\nu(t - a) < \infty$, and let $c \in G$ be algebraic over $V$ with $\nu(t - c) > \delta$. Let $f$ be the minimal polynomial of $c$ over $V$. Then there are no $b \in V$ and $\pi \in V^\times$ with $f(b) \ne 0$, with $\nu(f^{[i]}(b)) + i\nu(\pi) \ge \nu(f(b))$ for all $i \ge 1$ with $f^{[i]}(b) \ne 0$, and with $\nu(\pi) < \nu(t - b)$.
+**Proposition 9.85.18 (the obstruction to (TR)).** Let $V \subseteq G$ be valued fields, let $t \in G$ with $\delta = \sup_{a \in V}\nu(t - a) < \infty$, and let $c \in G$ be algebraic over $V$ with $\nu(t - c) > \delta$. Let $f$ be the minimal polynomial of $c$ over $V$. Then there are no $b \in V$ and $\pi \in V^\times$ with $f(b) \ne 0$, with $\nu(f^{[i]}(b)) + i\nu(\pi) \ge \nu(f(b))$ for all $i \ge 1$ with $f^{[i]}(b) \ne 0$, and with $\nu(\pi) < \nu(t - b)$.
 
 Status: a result of this project from the masc research notes, checked by the referee report on them, which found it correct.
 
@@ -320,7 +320,7 @@ This statement is not in Lean.
 $$0 = f(c) = f(b) + \sum_{i \ge 1}f^{[i]}(b)(c - b)^i.$$
 Let $i \ge 1$ with $f^{[i]}(b) \ne 0$. The term $f^{[i]}(b)(c - b)^i$ has the value $\nu(f^{[i]}(b)) + i\nu(c - b)$, which is strictly larger than $\nu(f^{[i]}(b)) + i\nu(\pi) \ge \nu(f(b))$. So $\nu(f(c)) = \nu(f(b)) < \infty$. This contradicts $f(c) = 0$. $\square$
 
-**Corollary 9.85.20 (the uniform conditions are one condition).** In Setting 9.85.11, let $J \ge 0$. Then (TR$_J$) holds if and only if $t$ lies in the closure of $V_J$. If $\sup_j[h(V_j) : h(B)] < \infty$, then $t$ lies in the closure of $V_J$ for some $J$. In each of these cases M($G_J$) holds.
+**Corollary 9.85.19 (the uniform conditions are one condition).** In Setting 9.85.11, let $J \ge 0$. Then (TR$_J$) holds if and only if $t$ lies in the closure of $V_J$. If $\sup_j[h(V_j) : h(B)] < \infty$, then $t$ lies in the closure of $V_J$ for some $J$. In each of these cases M($G_J$) holds.
 
 Status: a result of this project from the masc research notes, checked by the referee report on them, which found it correct. It uses Theorem 4.2.11, part 3 (known, [EP]; we use it for subfields of $\mathbb{M}$, as Chapter 9 does in Theorem 9.4.6).
 
@@ -334,7 +334,7 @@ So the natural uniform bounds, one level that resolves all Taylor jumps and a bo
 
 At $F_{ex}$ the single condition fails at every level.
 
-**Theorem 9.85.21 (the uniform condition fails at $F_{ex}$).** Let $F = F_{ex}$ for an admissible choice of Setting 9.71.6, with any $m \ge 2$, and let $V \subseteq \mathbb{M}$ be a field that is finite over $U = k(x, t_2)$. Then the closure of $V$ is $L_{t_2}(V)$, and $t_1$ does not lie in it. In particular, for the tower $V_j = U(r_1, \dots, r_j)$ of Corollary 9.85.15, and for every tower over $U$ as in Setting 9.85.11:
+**Theorem 9.85.20 (the uniform condition fails at $F_{ex}$).** Let $F = F_{ex}$ for an admissible choice of Setting 9.71.6, with any $m \ge 2$, and let $V \subseteq \mathbb{M}$ be a field that is finite over $U = k(x, t_2)$. Then the closure of $V$ is $L_{t_2}(V)$, and $t_1$ does not lie in it. In particular, for the tower $V_j = U(r_1, \dots, r_j)$ of Corollary 9.85.15, and for every tower over $U$ as in Setting 9.85.11:
 
 1. (TR$_J$) fails for every $J$. Explicitly, let $J$ be fixed and let $n$ be such that $\nu(t_1 - b_n) > \sup_{a \in V_J}\nu(t_1 - a)$. Then the minimal polynomial of $b_n$ over $V_J$ has a Taylor jump that is not resolved in $V_J$.
 2. $\sup_j[h(V_j) : N(U)] = \infty$.
@@ -353,7 +353,7 @@ The first step of this proof, that the closure of a field finite over $K_0(u)$ i
 
 Here is a second proof of the first claim for $V \subseteq \hat F$, for example $V \subseteq F^h$, which is the case of the towers. By Theorem 9.71.8, part 4, the data of T5-R hold for $F$, and (C) fails by Theorem 9.71.9, part 4. The field $V$ is finitely generated over $k$, with $\operatorname{trdeg}_kV = m + 1$. If $t_1$ lay in the closure of $V$, then $F = U(t_1)$ would lie in the closure of $V$, since $U \subseteq V$. Corollary 9.65.7, part 2, forbids this. This proof rests on Theorem 4.1.2, part 1 ([Kuh10]) and on Section 9.10, through Corollary 9.65.7. The first proof needs neither.
 
-**Remark 9.85.22 (the $p$-degree does not block the tower).** Let $V \subseteq F^h$ be a field that is finite over $U$, at $F = F_{ex}$. By Theorem 9.85.21 the closure $\hat V$ of $V$ is $L_{t_2}(V)$, a finite extension of $L_{t_2}$. We claim that $[\hat V : \hat V^p] = p^{m+1} = [\hat F : \hat F^p]$.
+**Remark 9.85.21 (the $p$-degree does not block the tower).** Let $V \subseteq F^h$ be a field that is finite over $U$, at $F = F_{ex}$. By Theorem 9.85.21 the closure $\hat V$ of $V$ is $L_{t_2}(V)$, a finite extension of $L_{t_2}$. We claim that $[\hat V : \hat V^p] = p^{m+1} = [\hat F : \hat F^p]$.
 
 A finite extension keeps the $p$-degree. Let $L'/L$ be a finite extension of fields of characteristic $p$ with $[L : L^p]$ finite. The map $y \mapsto y^p$ is an isomorphism from $L'$ onto $L'^p$ that maps $L$ onto $L^p$, so $[L'^p : L^p] = [L' : L]$. We compute $[L' : L^p]$ in two ways:
 $$[L' : L'^p]\,[L'^p : L^p] = [L' : L^p] = [L' : L]\,[L : L^p].$$
@@ -371,7 +371,7 @@ This statement is not in Lean.
 
 The tower route reduces M($F_{ex}$) to a descent from the directed family $G_1 \subseteq G_2 \subseteq \cdots \subseteq F^h$ to $F$, in which the level depends on the finite set $\Sigma$. For a single level this descent is known at $F_{ex}$: M($G$) implies M($F$) for $G = F(r_n)$ (Corollary 9.79.15), and more generally for $G = E(\eta) \supseteq F$ (Theorem 9.79.14). But Theorem 9.85.14 does not give M($G_j$) for any $j$. It gives only the states needed for $F$, at a level that grows with $\Sigma$. Theorem 9.85.21 shows that the approximation of Step 2 of the proof of Theorem 9.85.14 cannot be made inside one $V_J$ for all $\Sigma$: (TR$_J$) fails for every $J$. Part E describes what a descent must do.
 
-**Lemma 9.85.23 (descent of étale states).** Let $(F, \nu)$ be a valued function field over $k$, and let $F \subseteq G \subseteq F^h$ with $G/F$ finite. Let $(S, D)$ be a state of $F$. View $S^h$ inside $\mathcal{O}_{F^h}$ (Lemma 3.45.7, part 1), and assume that $G$ lies in the fraction field of $S^h$. Let $R'_G$ be the ring $R'$ of Lemma 3.45.7 for $S$ and the finite extension $G$ of $F$, so that $(R'_G, D)$ is a state of $G$ (Lemma 3.45.7, parts 2 and 5). Let $(A_0, D_0)$ be a state of $F$ and let $\Sigma \subseteq F^\times$ be finite. Assume that $A_0 \subseteq R'_G$, that the elements of $D_0$ and of $\Sigma$ are monomials of $(R'_G, D)$, and that $\Sigma$ is totally ordered by divisibility in $R'_G$. Then $(S, D)$ is a state of $F$ later than $(A_0, D_0)$, the elements of $\Sigma$ are monomials of $(S, D)$, and $\Sigma$ is totally ordered by divisibility in $S$.
+**Lemma 9.85.22 (descent of étale states).** Let $(F, \nu)$ be a valued function field over $k$, and let $F \subseteq G \subseteq F^h$ with $G/F$ finite. Let $(S, D)$ be a state of $F$. View $S^h$ inside $\mathcal{O}_{F^h}$ (Lemma 3.45.7, part 1), and assume that $G$ lies in the fraction field of $S^h$. Let $R'_G$ be the ring $R'$ of Lemma 3.45.7 for $S$ and the finite extension $G$ of $F$, so that $(R'_G, D)$ is a state of $G$ (Lemma 3.45.7, parts 2 and 5). Let $(A_0, D_0)$ be a state of $F$ and let $\Sigma \subseteq F^\times$ be finite. Assume that $A_0 \subseteq R'_G$, that the elements of $D_0$ and of $\Sigma$ are monomials of $(R'_G, D)$, and that $\Sigma$ is totally ordered by divisibility in $R'_G$. Then $(S, D)$ is a state of $F$ later than $(A_0, D_0)$, the elements of $\Sigma$ are monomials of $(S, D)$, and $\Sigma$ is totally ordered by divisibility in $S$.
 
 Status: a result of this project from the masc research notes, checked by the referee report on them, which found it correct. It rests on Lemma 3.45.7, parts 1, 2, 4 and 5.
 
@@ -381,7 +381,7 @@ Lean: `Singularity.T5DescentStates.solves_of_etale`, with `Singularity.T5Descent
 
 Let $s \in F$ be a monomial of $(R'_G, D)$. Then $s = v\,z^a$, where $z$ is the family of the elements of $D$, which lie in $S$, and $v \in R'^\times_G$. So $v = s\,z^{-a} \in F$, and $v, v^{-1} \in R'_G \cap F \subseteq S$. So $v \in S^\times$, and $s$ is a monomial of $(S, D)$. This applies to the elements of $D_0$ and of $\Sigma$. Next, $A_0 \subseteq R'_G \cap F \subseteq S$. Finally, let $s, s' \in \Sigma$ with $s \mid s'$ in $R'_G$. Then $s'/s \in R'_G \cap F \subseteq S$, so $s \mid s'$ in $S$. $\square$
 
-**Corollary 9.85.24 (M as an étale form of M$^h$).** Let $(F, \nu)$ be a valued function field over $k$ of rank one that has a state. Then M($F$) holds if and only if the following étale form of M$^h$($F$) holds. For each state $(A_0, D_0)$ of $F$ and each finite $\Sigma \subseteq F^\times$ there are a finite extension $G \subseteq F^h$ of $F$ and a state $(S, D)$ of $F$ such that $G$ lies in the fraction field of $S^h$ and the ring $R'_G$ of Lemma 9.85.23 satisfies the hypotheses of that lemma for $(A_0, D_0)$ and $\Sigma$.
+**Corollary 9.85.23 (M as an étale form of M$^h$).** Let $(F, \nu)$ be a valued function field over $k$ of rank one that has a state. Then M($F$) holds if and only if the following étale form of M$^h$($F$) holds. For each state $(A_0, D_0)$ of $F$ and each finite $\Sigma \subseteq F^\times$ there are a finite extension $G \subseteq F^h$ of $F$ and a state $(S, D)$ of $F$ such that $G$ lies in the fraction field of $S^h$ and the ring $R'_G$ of Lemma 9.85.23 satisfies the hypotheses of that lemma for $(A_0, D_0)$ and $\Sigma$.
 
 Status: a result of this project from the masc research notes, checked by the referee report on them, which found it correct. We use its repairs R9 (the hypothesis that $F$ has a state) and R11 (the special states below are only sufficient).
 
@@ -395,13 +395,13 @@ As a heuristic, here is the obstruction that one can see. For $n \ge 2$ the elem
 
 The descent can be asked as a question about general fields.
 
-**Question 9.85.25 (descent from the henselization).** Let $(F, \nu)$ be a valued function field over $k$ of rank one with the residue field $k$. Does M$^h$($F$) imply M($F$)?
+**Question 9.85.24 (descent from the henselization).** Let $(F, \nu)$ be a valued function field over $k$ of rank one with the residue field $k$. Does M$^h$($F$) imply M($F$)?
 
 Status: a question of this project from the masc research notes, checked by the referee report on them, in the form of its repair R9. It is open. At $F_{ex}$ with $m = 2$ it has a positive answer (Corollary 9.92.7, part 1).
 
 Lean: the question is the named proposition `Singularity.T5DescentStates.DescentFromHenselization` (tamnd/singularity-lean#1169), for $k$ algebraically closed of characteristic $p$, a function field $F$ over $k$, and a valuation of rank one with the residue field $k$. It is open, and no Lean theorem uses it as a hypothesis. `Singularity.T5DescentStates.QuestionAt` is the question at one field $F$.
 
-**Remark 9.85.26 (the place of Question 9.85.25).**
+**Remark 9.85.25 (the place of Question 9.85.25).**
 
 1. Let $F$ have a state. A positive answer to Question 9.85.25 for $F$ gives a positive answer to Question 3.59.15 for every field $F'$ with $F \subseteq F' \subseteq F^h$ and $F'/F$ finite. Indeed, let M($F'$) hold. Let $(A_0, D_0)$ be a state of $F$, and let $\Sigma \subseteq F^\times$ be finite. Write $A_0 = C_{\mathfrak q}$ with $C = k[g_1, \dots, g_l]$ as in Step 1 of the proof of Theorem 9.85.14. Take a state of $F'$, and apply M($F'$) to it and to the finite set made of $\Sigma$, $D_0$, the nonzero $g_i$ and $1$. Rules (C) and (U) put $A_0$ into the later state, as in Step 6 of the proof of Lemma 3.45.8. So M$^h$($F$) holds with $G = F'$, and a positive answer to Question 9.85.25 gives M($F$). So Question 9.85.25 is at least as strong as Question 3.59.15, for fields with a state.
 2. At $F_{ex}$, M$^h$($F_{ex}$) holds (Corollary 9.85.15). So a positive answer to Question 9.85.25 at $F_{ex}$ is equivalent to M($F_{ex}$). This is a reformulation of M($F_{ex}$), not a reduction of it. What it adds is the information of Theorem 9.85.14: the states that must descend are known, and they live on the fields $G_j$. For $m = 2$, M($F_{ex}$) holds (Theorem 9.92.5), so the answer at $F_{ex}$ is positive.
@@ -410,7 +410,7 @@ Status: a remark of this project from the masc research notes, checked by the re
 
 Lean: item 1 is `Singularity.T5DescentStates.hasPropertyMh_of_hasPropertyM`, through `Singularity.T5DescentStates.hasPropertyMIn_singleton_of_hasPropertyM`, and its consequence for Question 3.59.15 is `Singularity.T5DescentStates.hasPropertyM_of_questionAt` (tamnd/singularity-lean#1169). Item 2 is `Singularity.T5DescentStates.questionAt_iff_hasPropertyM`, with M$^h$($F$) as a hypothesis. At $F_{ex}$ it is `Singularity.T5DenseTower.questionAt_iff_hasPropertyM_of_isFexTower` (tamnd/singularity-lean#1176), under the hypotheses of the Lean form of Corollary 9.85.15, and `Singularity.T5DenseTower.questionAt_iff_hasPropertyM_of_isDenseTower` is its form under the hypotheses of the Lean form of Theorem 9.85.14. The last two sentences of item 2 are not in Lean.
 
-**Remark 9.85.27 (counterexamples).** A counterexample to the ascent in the form of Setting 9.85.11, among the valued function fields over the algebraically closed field $k$, would be a field $F$ without M, since M($V_j$) holds for each $j$. M is a strong form of local monomialization, and it is expected to hold for all such fields; Theorem 3.48.7 and Theorem 4.1.1 (a value group of corank one) prove it in the known cases. So a counterexample of this kind would refute an expected theorem, and we did not look for one. This paragraph is a heuristic. What is proved is narrower: at $F_{ex}$ the two uniform conditions of Part D fail (Theorem 9.85.21), so a proof of M($F_{ex}$) from the states of Theorem 9.85.14 must descend them to $F_{ex}$ without a uniform level.
+**Remark 9.85.26 (counterexamples).** A counterexample to the ascent in the form of Setting 9.85.11, among the valued function fields over the algebraically closed field $k$, would be a field $F$ without M, since M($V_j$) holds for each $j$. M is a strong form of local monomialization, and it is expected to hold for all such fields; Theorem 3.48.7 and Theorem 4.1.1 (a value group of corank one) prove it in the known cases. So a counterexample of this kind would refute an expected theorem, and we did not look for one. This paragraph is a heuristic. What is proved is narrower: at $F_{ex}$ the two uniform conditions of Part D fail (Theorem 9.85.21), so a proof of M($F_{ex}$) from the states of Theorem 9.85.14 must descend them to $F_{ex}$ without a uniform level.
 
 Status: a remark of this project from the masc research notes, checked by the referee report on them. We use its repair R10.
 

@@ -47,7 +47,7 @@ are frames. Their weights agree with those of Definition 4.2.3 that Section 9.13
 
 ### Part A. Odd accumulation
 
-**Proposition 9.137.1 (odd accumulation gives a maximizer).** Let $L$ be $N_1$ or $E_2$, and let $u_0 \in L$ have $A = \operatorname{acc}(u_0) < 0$ and satisfy (OA). Then $\operatorname{acc}(u_0 - \wp(y)) \le A$ for every $y \in H$. Hence:
+**Proposition 9.136.1 (odd accumulation gives a maximizer).** Let $L$ be $N_1$ or $E_2$, and let $u_0 \in L$ have $A = \operatorname{acc}(u_0) < 0$ and satisfy (OA). Then $\operatorname{acc}(u_0 - \wp(y)) \le A$ for every $y \in H$. Hence:
 1. $D_{h(K_0)}(u_0) = A = \operatorname{dist}(u_0, h(K_0))$, and $u_0$ is a maximizer of $[u_0]_L$;
 2. $[u_0]_L$ does not meet $h(K_0)$.
 
@@ -63,7 +63,7 @@ Case 2: otherwise. Then $a > A$ and $pa > A$. Indeed, if $a \ge 0$, then $pa \ge
 
 The class $[u_0]_L$ is the set of the $u_0 - \wp(y)$ with $y \in L \subseteq H$, and $\operatorname{dist}(u, h(K_0)) = \operatorname{acc}(u)$ by Lemma 4.2.15, parts 2 and 5. So every element of the class has a distance at most $A$, and $u_0$ has the distance $A$. This gives part 1. The elements of $h(K_0)$ have the distance $\infty$, and this gives part 2. $\square$
 
-**Lemma 9.137.2 (the accumulation of the candidates).** Let $c \in h(K_0)$ be nonzero, and write $c = c_0x^{\nu(c)} + c'$ with $c_0 \in k^\times$ and $\nu(c') > \nu(c)$.
+**Lemma 9.136.2 (the accumulation of the candidates).** Let $c \in h(K_0)$ be nonzero, and write $c = c_0x^{\nu(c)} + c'$ with $c_0 \in k^\times$ and $\nu(c') > \nu(c)$.
 1. $p$ odd. $\operatorname{acc}(t_1^{2p}) = -p^2(1 + \sqrt2)$. The points of $\operatorname{supp}(t_1^{2p})$ below it are exactly $-p^2(1 + \sqrt2) - p^2\varepsilon^{k+1}$ with $k \ge 0$. The coefficient is $1$ for $k = 0$ and $2$ for $k \ge 1$. So $\operatorname{acc}(ct_1^{2p}) = A_D$, and $ct_1^{2p}$ satisfies (OA) if $c$ is odd.
 2. $p = 2$. $\operatorname{acc}(t_1^6) = -4 - 8\sqrt2$. The points below it are exactly $-4 - 8\sqrt2 - 4\varepsilon^{k+1}$ with $k \ge 0$, each with the coefficient $1$. So $\operatorname{acc}(ct_1^6) = A_D$, and $ct_1^6$ satisfies (OA) if $c$ is odd.
 3. $p$ odd. $\operatorname{acc}(t_2^{2p}) = p/2$, and up to finitely many points the points of $\operatorname{supp}(t_2^{2p})$ just below $p/2$ are the $p\zeta_j$. So $\operatorname{acc}(ct_2^{2p}) = A_E$, which lies in $\Gamma + 1/2$, and $ct_2^{2p}$ satisfies (OA) if $c$ is odd.
@@ -88,7 +88,7 @@ So $\operatorname{acc}(t_1^2) = -p - p\sqrt2$, and the points below it are the $
 
 ### Part B. Sharp thresholds
 
-**Theorem 9.137.3 (sharp thresholds for odd coefficients).** Let $c_1, c_2 \in h(K_0)$ be odd.
+**Theorem 9.136.3 (sharp thresholds for odd coefficients).** Let $c_1, c_2 \in h(K_0)$ be odd.
 1. $p$ odd. $[c_1t_1^{2p}]_{N_1}$ has (S1) if and only if $\nu(c_1) > p^2(1 + \sqrt2)$.
 2. $p = 2$. $[c_1t_1^6]_{N_1}$ has (S1) if and only if $\nu(c_1) > 4 + 8\sqrt2$.
 3. $p$ odd. $[c_2t_2^{2p}]_{E_2}$ has (S2) if and only if $\nu(c_2) > -p/2$.
@@ -112,14 +112,14 @@ So $M(F) = \{2\}$, $\mu_F = A_D$, and $\beta_2 = \nu(c_1) - 8\sqrt2 \notin 2\Gam
 
 Parts 3 and 4 are the same in the frame $(h(K_0), E_2, t_2)$ with $\lambda = 1/2$ and $\nu(t_2) = 0$. For $F = c_2X^{2p}$ we get $w_p = \nu(c_2) + p/2 < w_{2p} = \nu(c_2) + p$ and $\beta_p = \nu(c_2) \notin p\Gamma$. For $F = c_2X^6$ we get $w_2 = \nu(c_2) + 1 < w_4 = \nu(c_2) + 2 < w_6 = \nu(c_2) + 3$ and $\beta_2 = \nu(c_2) \notin 2\Gamma$. Lemma 9.137.2, parts 3 and 4, and Proposition 9.137.1 make $F$ a polynomial maximizer with $\mu_F = A_E < 0$. $\square$
 
-**Remark 9.137.4 (a second route, and the meaning of the thresholds).**
+**Remark 9.136.4 (a second route, and the meaning of the thresholds).**
 1. In parts 1 and 2 of Theorem 9.137.3 there is a second proof through Proposition 9.32.3, part 3. Let $W'$ be a t-coordinate in $[D]_{N_1}$. Its distance $\mu'$ to $h(K_0)$ is at most $A_D < 0$. Part 3 of Proposition 9.32.3 then gives $D_{h(K_0)}(D) = \mu' = A_D$. Since $A_D \in \Gamma \setminus p\Gamma$, every polynomial maximizer has $M = \{1\}$. But $F$ is a polynomial maximizer with $M(F) = \{p\}$, resp. $\{2\}$. This route fails in part 3, because $A_E \notin \Gamma$. In part 4 it works only when $A_E \notin 2\Gamma$. For instance $\nu(c_2) = -3$ is odd and gives $A_E = -2 \in 2\Gamma$. So Theorem 9.68.1 is needed on the $E$ side.
 2. The thresholds of Corollary 9.133.20 are exactly $A_D = 0$ and $A_E = 0$. Above them, $\operatorname{dist}(D, h(K_0)) = A_D > 0$, so $D_{h(K_0)}(D) > 0$, and by Proposition 9.32.3, part 2, the class meets $h(K_0)$. Below them, the bare representative is a maximizer whose dominant index is $p$, resp. $2$, with $\beta \notin p\Gamma$.
 3. The method applies on any data in Setting H. Let $[u_0]_L$ satisfy (OA) with $A < 0$, and let the bare polynomial $F$ of $u_0$ have an index $j \ge 2$ in $M(F)$ with $\beta_j(F) \notin p\Gamma$. Then the class has no t-coordinate. This is the converse of the shift test of Lemma 9.133.19.
 
 Status: a reading of the proofs, checked by the referee report on the sep2g research notes, which gives the route of part 1.
 
-**Corollary 9.137.5 (two-term normal form).** Let $c_1, d \in h(K_0)$ with $d \ne 0$. Put $c'' = c_1 - d^p$, $\gamma' = \nu(c'')$ and $\delta = \nu(d)$. Assume that $c''$ is odd, and that $\gamma' < p^2(1 + \sqrt2)$ if $p$ is odd, resp. $\gamma' < 4 + 8\sqrt2$ if $p = 2$. Then
+**Corollary 9.136.5 (two-term normal form).** Let $c_1, d \in h(K_0)$ with $d \ne 0$. Put $c'' = c_1 - d^p$, $\gamma' = \nu(c'')$ and $\delta = \nu(d)$. Assume that $c''$ is odd, and that $\gamma' < p^2(1 + \sqrt2)$ if $p$ is odd, resp. $\gamma' < 4 + 8\sqrt2$ if $p = 2$. Then
 $$[c_1t_1^{2p}]_{N_1} = [c''t_1^{2p} + dt_1^2]_{N_1} \quad (p \text{ odd}), \qquad [c_1t_1^6]_{N_1} = [c''t_1^6 + dt_1^3]_{N_1} \quad (p = 2),$$
 and:
 1. if $\gamma' - \delta > p(p - 1)(1 + \sqrt2)$, resp. $> 2 + 4\sqrt2$, then (S1) holds;
@@ -143,7 +143,7 @@ At the equality $\gamma' - \delta = p(p - 1)(1 + \sqrt2)$, resp. $2 + 4\sqrt2$, 
 
 ### Part C. Pairs of odd candidates
 
-**Theorem 9.137.6 (pairs of odd candidates are not defect steps).** Let $c_1, c_2 \in h(K_0)$ be odd. Assume $\nu(c_1) < p^2(1 + \sqrt2)$ and $\nu(c_2) < -p/2$ if $p$ is odd, resp. $\nu(c_1) < 4 + 8\sqrt2$ and $\nu(c_2) < -1$ if $p = 2$. Put $D = c_1t_1^{2p}$ and $E = c_2t_2^{2p}$, resp. $D = c_1t_1^6$ and $E = c_2t_2^6$. Then $[D + E]_{N_2}$ is not a defect class.
+**Theorem 9.136.6 (pairs of odd candidates are not defect steps).** Let $c_1, c_2 \in h(K_0)$ be odd. Assume $\nu(c_1) < p^2(1 + \sqrt2)$ and $\nu(c_2) < -p/2$ if $p$ is odd, resp. $\nu(c_1) < 4 + 8\sqrt2$ and $\nu(c_2) < -1$ if $p = 2$. Put $D = c_1t_1^{2p}$ and $E = c_2t_2^{2p}$, resp. $D = c_1t_1^6$ and $E = c_2t_2^6$. Then $[D + E]_{N_2}$ is not a defect class.
 
 Status: a result of this project from the sep2g research notes, checked by the referee report on them, which found it correct and checked Step 4 on truncations for $p \in \{3, 5\}$. We use the repair of the report: the sentence in Step 4 on why the support of $R_H(u)$ below $A - \eta$ is finite.
 
@@ -165,7 +165,7 @@ Step 5, $p$ odd. By Steps 3 and 4, $A_D = v^* = A_E$. But $A_D \in \Gamma$, and 
 
 Step 5, $p = 2$. Now $A_D = A_E = v^* =: A$. The sum $R_H(D) + R_H(E)$ has no points below $v^*$, so $R_H(D)$ and $R_H(E)$ have the same points below $A$. By Step 4, $D$ and $E$ then have the same points in $(A - \eta, A)$ up to finitely many. By Lemma 9.137.2, part 2, the points of $D$ there are $A - 4\varepsilon^{l+1}$ for large $l$, up to finitely many. By part 4, the points of $E$ there are $A - (1 - 2\zeta_i)$ for large $i$, up to finitely many. So $4\varepsilon^{l+1} = 1 - 2\zeta_i$ for some $l$ and $i$, that is, $1 = 2\zeta_i + 4\varepsilon^{l+1} \in 2\Gamma$. But $2\Gamma = 2\mathbb{Z} + 2\mathbb{Z}\sqrt2$ does not contain $1$. This is a contradiction. $\square$
 
-**Corollary 9.137.7 (HR for the odd pairs).** Let $\wp(\theta) = g$ be a defect step over $N_2$ whose class contains $c_1t_1^{2p} + c_2t_2^{2p}$ (resp. $c_1t_1^6 + c_2t_2^6$ for $p = 2$), with $c_1, c_2 \in h(K_0)$ odd, and with $\nu(c_2) \ne -1$ when $p = 2$. Then (S1) or (S2) holds for this separated form, and $N_2(\theta)$ is HR in the form (b) of Theorem 9.28.27.
+**Corollary 9.136.7 (HR for the odd pairs).** Let $\wp(\theta) = g$ be a defect step over $N_2$ whose class contains $c_1t_1^{2p} + c_2t_2^{2p}$ (resp. $c_1t_1^6 + c_2t_2^6$ for $p = 2$), with $c_1, c_2 \in h(K_0)$ odd, and with $\nu(c_2) \ne -1$ when $p = 2$. Then (S1) or (S2) holds for this separated form, and $N_2(\theta)$ is HR in the form (b) of Theorem 9.28.27.
 
 Status: a result of this project from the sep2g research notes, checked by the referee report on them, which found it correct. It is relative to Corollary 9.28.28, through Theorem 9.133.12, part 1.
 
@@ -177,7 +177,7 @@ With Theorem 9.137.3, this closes the candidates of Remark 9.133.22 for odd coef
 
 ### Part D. The tie class
 
-**Theorem 9.137.8 (the tie class has (S1)).** Let $p$ be any prime, let $a \in h(K_0)$, and put $D = t_1^{p+1} - a^pt_1$ and $l = \nu(t_1 - a)$. Then $l < -p$, and $[D]_{N_1}$ contains $F(t_1)$ with $F \in h(K_0)[X]$ and $M(F) = \{1\}$. So (S1) holds, and every defect step whose class contains $D + E$ with $E \in E_2$ is HR in the form (b) of Theorem 9.28.27. More exactly:
+**Theorem 9.136.8 (the tie class has (S1)).** Let $p$ be any prime, let $a \in h(K_0)$, and put $D = t_1^{p+1} - a^pt_1$ and $l = \nu(t_1 - a)$. Then $l < -p$, and $[D]_{N_1}$ contains $F(t_1)$ with $F \in h(K_0)[X]$ and $M(F) = \{1\}$. So (S1) holds, and every defect step whose class contains $D + E$ with $E \in E_2$ is HR in the form (b) of Theorem 9.28.27. More exactly:
 1. if $l < -p - \varepsilon$, the bare polynomial $X^{p+1} - a^pX$ has $M = \{1\}$;
 2. if $l = -p - \varepsilon$, it has $M = \{1, p\}$, and if $-p - \varepsilon < l < -p$, it has $M = \{p\}$;
 3. if $l \ge -p - \varepsilon$, let $J \ge 1$ be the number of $j$ with $pe_j < l$, and put $y = t_1 - a$, $\tau' = \sum_{j < J}x^{e_j} \in K_0$ and $r = a - \tau'^p \in h(K_0)$. Then $\nu(r) \ge l$,
@@ -213,7 +213,7 @@ So the bare representative has the dominant index $p$ with $\beta_p \in p\Gamma$
 
 ### Part E. The structure of an infinite peeling
 
-**Lemma 9.137.9 (the exact supremum of an infinite peeling).** Work in Setting H. Let $\wp(\theta) = D + E$ be a defect step over $N_2$ with $D \in N_1$, $E \in E_2$, and $[D]_{N_1}$ and $[E]_{E_2}$ both ramified. Assume that the peeling never stops, with the limit $v^*$. Then:
+**Lemma 9.136.9 (the exact supremum of an infinite peeling).** Work in Setting H. Let $\wp(\theta) = D + E$ be a defect step over $N_2$ with $D \in N_1$, $E \in E_2$, and $[D]_{N_1}$ and $[E]_{E_2}$ both ramified. Assume that the peeling never stops, with the limit $v^*$. Then:
 1. $\operatorname{acc}(R_H(D)) = v^*$;
 2. for each $y \in N_1$, $\operatorname{dist}(D - \wp(y), K_0) = \min(v^*, p\operatorname{acc}(h_D - y))$;
 3. $\sup_{y \in N_1}\operatorname{acc}(h_D - y) = \delta_D$, so $s_1(D) = \min(v^*, p\delta_D)$;
@@ -240,7 +240,7 @@ Lemma 4.2.15, part 2, turns $\operatorname{acc}$ into $\operatorname{dist}$.
 
 Lemma 9.137.9 complements Lemma 9.133.13. That lemma gives $s_1(D) \le v^*$ and $v^* \le p\delta_D$, the second through Theorem 9.127.6. Lemma 9.137.9 adds the equality $s_1(D) = v^*$, the formula of part 2, and a second proof of $v^* \le p\delta_D$ from Proposition 9.116.12, part 3, alone.
 
-**Lemma 9.137.10 (distances lie in $\Gamma$ or in $\Gamma + 1/2$).** Let $u \in N_1$ with $\operatorname{dist}(u, K_0) < \infty$. Then $\operatorname{dist}(u, K_0) \in \Gamma$. Let $u \in E_2$ with $\operatorname{dist}(u, K_0) < \infty$. Then $\operatorname{dist}(u, K_0) = \beta + p^e/2$ with $\beta \in \Gamma$ and $e \ge 0$. So it lies in $\Gamma + 1/2$ if $p$ is odd.
+**Lemma 9.136.10 (distances lie in $\Gamma$ or in $\Gamma + 1/2$).** Let $u \in N_1$ with $\operatorname{dist}(u, K_0) < \infty$. Then $\operatorname{dist}(u, K_0) \in \Gamma$. Let $u \in E_2$ with $\operatorname{dist}(u, K_0) < \infty$. Then $\operatorname{dist}(u, K_0) = \beta + p^e/2$ with $\beta \in \Gamma$ and $e \ge 0$. So it lies in $\Gamma + 1/2$ if $p$ is odd.
 
 Status: a result of this project from the sep2g research notes, checked by the referee report on them, which found it correct.
 
@@ -248,7 +248,7 @@ This statement is not in Lean.
 
 *Proof.* Let $u \in N_1$. By Lemma 4.2.29 there is $f \in K_0[X]$ with $\nu(u - f(t_1)) > \operatorname{dist}(u, K_0)$. By Lemma 4.2.15, part 4, $\operatorname{dist}(f(t_1), K_0) = \operatorname{dist}(u, K_0)$. So $f$ is not constant. By Lemma 4.2.26 this distance is $\min_j(\beta_j(f) + j\lambda_1)$, with $\beta_j(f) \in \Gamma$ and $\lambda_1 = -p \in \Gamma$. For $u \in E_2$ the same argument gives $\beta_j(f) + j/2$ at an index $j \in M(f)$, and $j$ is a power $p^e$ by Lemma 4.2.27. The pair $(K_0, t_2)$ is admissible by Lemma 4.2.28, so these lemmas apply. $\square$
 
-**Theorem 9.137.11 (one side is a boundary case).** Let $p$ be odd. Let $\wp(\theta) = D + E$ be as in Lemma 9.137.9, with an infinite peeling and the limit $v^*$. Then $s_1(D)$ or $s_1(E)$ is not attained. So that side is a boundary case: for instance on the $E$ side, $v^* = p\delta_E$ and $\operatorname{acc}(h_E - y) < \delta_E$ for every $y \in E_2$. If $D$ satisfies (OA) with $\operatorname{acc}(D) < 0$, then $s_1(D)$ is attained, $v^* = \operatorname{acc}(D) \in \Gamma$, and the $E$ side is the boundary side.
+**Theorem 9.136.11 (one side is a boundary case).** Let $p$ be odd. Let $\wp(\theta) = D + E$ be as in Lemma 9.137.9, with an infinite peeling and the limit $v^*$. Then $s_1(D)$ or $s_1(E)$ is not attained. So that side is a boundary case: for instance on the $E$ side, $v^* = p\delta_E$ and $\operatorname{acc}(h_E - y) < \delta_E$ for every $y \in E_2$. If $D$ satisfies (OA) with $\operatorname{acc}(D) < 0$, then $s_1(D)$ is attained, $v^* = \operatorname{acc}(D) \in \Gamma$, and the $E$ side is the boundary side.
 
 Status: a result of this project from the sep2g research notes, checked by the referee report on them, which found it correct.
 
@@ -264,7 +264,7 @@ By Theorems 9.137.3, 9.137.6 and 9.137.8, the candidates of Section 9.133 that r
 
 (O-sep-odd) $D = c_1t_1^{2p}$ with $c_1 \in h(K_0)$ odd and $\nu(c_1) < p^2(1 + \sqrt2)$, resp. $D = c_1t_1^6$ with $\nu(c_1) < 4 + 8\sqrt2$ for $p = 2$. So (S1) fails by Theorem 9.137.3. And $E \in E_2$ such that $\wp(\theta) = D + E$ is a defect step over $N_2$ and (S2) fails.
 
-**Proposition 9.137.12 (necessary conditions for (O-sep-odd)).** Let $D$ and $E$ be as in (O-sep-odd), and write $c_1 = c_{1,0}x^{\nu(c_1)} + c'$ with $c_{1,0} \in k^\times$ and $\nu(c') > \nu(c_1)$. Then:
+**Proposition 9.136.12 (necessary conditions for (O-sep-odd)).** Let $D$ and $E$ be as in (O-sep-odd), and write $c_1 = c_{1,0}x^{\nu(c_1)} + c'$ with $c_{1,0} \in k^\times$ and $\nu(c') > \nu(c_1)$. Then:
 1. for every $a \in h(K_0)$ the classes $[D - a]_{N_1}$ and $[E + a]_{E_2}$ are ramified, and the peeling never stops;
 2. $v^* = A_D$, which lies in $\Gamma \setminus p\Gamma$;
 3. $R_H(E)$ agrees with $-R_H(D)$ below $A_D$. So $R_H(E)$ has the points $A_D - p^2\varepsilon^{k+1}$ for all large $k$, with the coefficient $-2c_{1,0}$, for $p$ odd, resp. the points $A_D - 4\varepsilon^{k+1}$ with the coefficient $-c_{1,0}$ for $p = 2$;
@@ -292,7 +292,7 @@ This statement is not in Lean.
 
 For $p = 2$ the case $E \equiv c_2t_2^6$ with $\nu(c_2) = -1$ is not excluded. There $A_E = 0$, and Proposition 9.137.1 does not apply.
 
-**Remark 9.137.13 (a test on supports).** Part 3 of Proposition 9.137.12 asks $R_H(E)$ to copy the points $A_D - p^2\varepsilon^{k+1}$ of $R_H(D)$. One may ask whether the parity argument of Theorem 9.137.6 already excludes this for $E$ of degree two in $t_2$. It does not, by support arithmetic alone. For $E$ a polynomial in $t_2$, the points of $E$ just below a non-least accumulation point of $\operatorname{supp}(E)$ can have the form of that point minus a sum $\eta_a + \eta_b$, where $\eta_i = 1/2 - \zeta_i$. For instance $\nu(c) + 1 = \nu(c) + 1/2 + 1/2$ is approached by sums of two $\eta$. A computation for $p = 3$ builds $16$ distinct values $\zeta$ in $\Gamma$ with $0 < \zeta < 1/2$, increasing, such that each $9\varepsilon^{k+1}$ with $3 \le k \le 13$ equals $\eta_a + \eta_b$ for some $a, b$. When $k + 1$ is even, one $\eta$ equals $9\varepsilon^{k+1}/2$, which lies in $\Gamma$. When $k + 1$ is odd, the pair is $(9\varepsilon^{k+1} \pm \sqrt2\varepsilon^{k+2})/2$. So the points of $\Gamma \setminus p\Gamma$ that part 3 asks for are compatible with the supports of $t_2$.
+**Remark 9.136.13 (a test on supports).** Part 3 of Proposition 9.137.12 asks $R_H(E)$ to copy the points $A_D - p^2\varepsilon^{k+1}$ of $R_H(D)$. One may ask whether the parity argument of Theorem 9.137.6 already excludes this for $E$ of degree two in $t_2$. It does not, by support arithmetic alone. For $E$ a polynomial in $t_2$, the points of $E$ just below a non-least accumulation point of $\operatorname{supp}(E)$ can have the form of that point minus a sum $\eta_a + \eta_b$, where $\eta_i = 1/2 - \zeta_i$. For instance $\nu(c) + 1 = \nu(c) + 1/2 + 1/2$ is approached by sums of two $\eta$. A computation for $p = 3$ builds $16$ distinct values $\zeta$ in $\Gamma$ with $0 < \zeta < 1/2$, increasing, such that each $9\varepsilon^{k+1}$ with $3 \le k \le 13$ equals $\eta_a + \eta_b$ for some $a, b$. When $k + 1$ is even, one $\eta$ equals $9\varepsilon^{k+1}/2$, which lies in $\Gamma$. When $k + 1$ is odd, the pair is $(9\varepsilon^{k+1} \pm \sqrt2\varepsilon^{k+2})/2$. So the points of $\Gamma \setminus p\Gamma$ that part 3 asks for are compatible with the supports of $t_2$.
 
 The test models only a non-least accumulation point of $\operatorname{supp}(E)$. It does not model the folding of $R_H$, the coefficient condition $-2c_{1,0}$ of part 3, or the strict inequality of part 5. It does not produce a defect step, and it says nothing on the existence of $E$.
 
@@ -302,7 +302,7 @@ Status: a computation of this project from the sep2g research notes, checked by 
 
 Section 9.116 calls a pair $(a, b)$ with $N_2 = h(k(x, a, b))$ a presentation of $N_2$. A class is separated in the presentation $(a, b)$ if it contains $D' + E'$ with $D' \in h(k(x, a))$ and $E' \in h(k(x, b))$.
 
-**Proposition 9.137.14 (separation at total degree two).** Let $p$ be odd, and let $[g]_{N_2}$ contain $G(t_1, t_2)$ with $G \in h(K_0)[T_1, T_2]$ of total degree at most $2$. Then $g$ is separated in a presentation $(s_1, s_2)$ that comes from $(t_1, t_2)$ by an invertible linear change over $h(K_0)$.
+**Proposition 9.136.14 (separation at total degree two).** Let $p$ be odd, and let $[g]_{N_2}$ contain $G(t_1, t_2)$ with $G \in h(K_0)[T_1, T_2]$ of total degree at most $2$. Then $g$ is separated in a presentation $(s_1, s_2)$ that comes from $(t_1, t_2)$ by an invertible linear change over $h(K_0)$.
 
 Status: a result of this project from the sep2g research notes, checked by the referee report on them, which found it correct and checked the identities over $\mathbb{F}_p$ for $p \in \{3, 5, 7, 11, 13\}$ on random coefficients.
 
@@ -317,7 +317,7 @@ In each case $G(t_1, t_2) = D'(s_1) + E'(s_2)$ with polynomials $D'$, $E'$ over 
 
 For defect steps the separation is already known. A representative of total degree at most $2$ has degree at most $2 < p$ in $t_2$ over $N_1$. So Proposition 9.26.18 says that the step is of the first or the second kind (Definition 9.26.17). The first kind puts an element of $N_1$ in the class, which is separated with $E' = 0$. The second kind gives (a), and Proposition 9.133.26, part 1, then gives a separated form with (S1) in some presentation. Proposition 9.137.14 adds two things: the explicit linear change, and a statement for every class, not only for defect classes. It does not use the t-element property of $t_2$. The background fact that every class contains some $G(t_1, t_2)$ with $G$ over $K_0$ is Proposition 9.133.24, and that fact does need $t_2$ to be a t-element over $N_1$.
 
-**Remark 9.137.15 (what each result uses).**
+**Remark 9.136.15 (what each result uses).**
 - Proposition 9.137.1, Lemma 9.137.9 and Lemma 9.137.10 hold on any data in Setting H. Lemma 9.137.9 needs an infinite peeling and no t-element hypothesis. Lemma 9.137.10 needs only the admissible pairs and Lemmas 4.2.26 to 4.2.29.
 - Lemma 9.137.2 uses the explicit $t_1$ and $t_2$ of Theorem 9.28.23. So do the numbers in Theorems 9.137.3, 9.137.6 and 9.137.8.
 - Theorem 9.137.3 and Corollary 9.137.5 use Proposition 9.137.1, Lemma 9.137.2, Theorem 9.68.1 (any frame), Lemma 9.32.2, part 2, and Lemma 9.133.11. On other data in Setting H the same proof decides (S1) for every class with (OA), $A < 0$ and a bare polynomial with an index $j \ge 2$ in $M$ and $\beta_j \notin p\Gamma$.
@@ -332,7 +332,7 @@ Status: a reading of the proofs, checked by the referee report on the sep2g rese
 
 ### Worked examples
 
-**Example 9.137.16 (the threshold for $p = 3$ on the $N_1$ side).** Let $p = 3$. The threshold of Theorem 9.137.3, part 1, is $9 + 9\sqrt2 \approx 21.728$.
+**Example 9.136.16 (the threshold for $p = 3$ on the $N_1$ side).** Let $p = 3$. The threshold of Theorem 9.137.3, part 1, is $9 + 9\sqrt2 \approx 21.728$.
 - $c_1 = x_1^{20}$. Then $\nu(c_1) = 20 \notin 3\Gamma$, so $c_1$ is odd, and $20 < 21.728$. So (S1) fails for $[x_1^{20}t_1^6]_{N_1}$. The accumulation point is $A_D = 20 - 9 - 9\sqrt2 \approx -1.728$.
 - $c_1 = x_1^{21} = (x_1^7)^3$. This coefficient is even. The class contains $x_1^7t_1^2$, since $x_1^{21}t_1^6 = \wp(x_1^7t_1^2) + x_1^7t_1^2$. The weights of $X^2$ at $t_1$ give $M = \{1\}$, so (S1) holds, as in Lemma 9.133.19.
 - $c_1 = x_1^{21} + x_1^{20}$. Take $d = x_1^7$. Then $c'' = x_1^{20}$, $\gamma' = 20$ and $\delta = 7$. So $\gamma' - \delta = 13 < 6 + 6\sqrt2 \approx 14.485$, and Corollary 9.137.5, part 2, says that (S1) fails.
@@ -340,16 +340,16 @@ Status: a reading of the proofs, checked by the referee report on the sep2g rese
 
 The last two cases have the same odd part $x_1^{20}$. The even part decides the answer.
 
-**Example 9.137.17 (the $E$ side, and a pair).** Let $p = 3$ and $c_2 = x_1^{-2}$. Then $\nu(c_2) = -2$ is odd and $-2 < -3/2$, so (S2) fails for $[x_1^{-2}t_2^6]_{E_2}$, with $A_E = -2 + 3/2 = -1/2$. Now put $D = x_1^{20}t_1^6$ and $E = x_1^{-2}t_2^6$. Both are odd candidates below their thresholds. By Theorem 9.137.6, $[D + E]_{N_2}$ is not a defect class. Here the obstruction is visible: $A_D \approx -1.728$ lies in $\Gamma$, and $A_E = -1/2$ does not.
+**Example 9.136.17 (the $E$ side, and a pair).** Let $p = 3$ and $c_2 = x_1^{-2}$. Then $\nu(c_2) = -2$ is odd and $-2 < -3/2$, so (S2) fails for $[x_1^{-2}t_2^6]_{E_2}$, with $A_E = -2 + 3/2 = -1/2$. Now put $D = x_1^{20}t_1^6$ and $E = x_1^{-2}t_2^6$. Both are odd candidates below their thresholds. By Theorem 9.137.6, $[D + E]_{N_2}$ is not a defect class. Here the obstruction is visible: $A_D \approx -1.728$ lies in $\Gamma$, and $A_E = -1/2$ does not.
 
-**Example 9.137.18 (the tie at the endpoint, $p = 2$).** Let $p = 2$, so $pe_0 = -2\sqrt2$ and $pe_1 = -2 - 2\varepsilon^2 = -8 + 4\sqrt2 \approx -2.343$. Put $a = x_2^{-2} + x_1^{-1}x_2^{-1}$. The series $t_1$ starts with $x^{pe_0} = x_2^{-2}$, and its next term lies at $pe_1 \approx -2.343$. The term $x_1^{-1}x_2^{-1}$ sits at $-1 - \sqrt2 \approx -2.414$, below $pe_1$. So $l = \nu(t_1 - a) = -1 - \sqrt2 = -p - \varepsilon$, which is the endpoint of Theorem 9.137.8, part 2.
+**Example 9.136.18 (the tie at the endpoint, $p = 2$).** Let $p = 2$, so $pe_0 = -2\sqrt2$ and $pe_1 = -2 - 2\varepsilon^2 = -8 + 4\sqrt2 \approx -2.343$. Put $a = x_2^{-2} + x_1^{-1}x_2^{-1}$. The series $t_1$ starts with $x^{pe_0} = x_2^{-2}$, and its next term lies at $pe_1 \approx -2.343$. The term $x_1^{-1}x_2^{-1}$ sits at $-1 - \sqrt2 \approx -2.414$, below $pe_1$. So $l = \nu(t_1 - a) = -1 - \sqrt2 = -p - \varepsilon$, which is the endpoint of Theorem 9.137.8, part 2.
 - The bare weights are $w_1 = pl - p = -4 - 2\sqrt2$, $w_2 = -2\sqrt2 - 4$ and $w_3 = -6$. So $M = \{1, 2\}$.
 - Here $J = 1$, $\tau' = x^{e_0} = x_2^{-1}$, and $r = a - \tau'^2 = x_1^{-1}x_2^{-1}$, with $\nu(r) = l$.
 - After recentering, $w_1 = -4 - 2\sqrt2 \approx -6.83$. Next, $y + r = t_1 - x_2^{-2}$ has the value $pe_1 = -8 + 4\sqrt2$, so $w_2 = -8 + 4\sqrt2 - 4 = -12 + 4\sqrt2 \approx -6.34$. Finally $w_3 = -6$. So $M = \{1\}$, and (S1) holds.
 
-**Example 9.137.19 (total degree two, $p = 3$).** Let $p = 3$ and $G = T_1^2 + T_1T_2 + T_2^2$. Then $\alpha = 1$ and $\beta/2\alpha = 1/2 = 2 = -1$ in $\mathbb{F}_3$. So $s_1 = t_1 - t_2$, and $\gamma - \beta^2/4\alpha = 1 - 1/4 = 1 - 1 = 0$. Indeed $t_1^2 + t_1t_2 + t_2^2 = (t_1 - t_2)^2$ in characteristic $3$, and the class of $G(t_1, t_2)$ lies in $h(k(x, s_1))$. For $G = T_1T_2$ the third case gives $t_1t_2 = (s_1^2 - s_2^2)/4 = s_1^2 - s_2^2$, since $4 = 1$ in $\mathbb{F}_3$.
+**Example 9.136.19 (total degree two, $p = 3$).** Let $p = 3$ and $G = T_1^2 + T_1T_2 + T_2^2$. Then $\alpha = 1$ and $\beta/2\alpha = 1/2 = 2 = -1$ in $\mathbb{F}_3$. So $s_1 = t_1 - t_2$, and $\gamma - \beta^2/4\alpha = 1 - 1/4 = 1 - 1 = 0$. Indeed $t_1^2 + t_1t_2 + t_2^2 = (t_1 - t_2)^2$ in characteristic $3$, and the class of $G(t_1, t_2)$ lies in $h(k(x, s_1))$. For $G = T_1T_2$ the third case gives $t_1t_2 = (s_1^2 - s_2^2)/4 = s_1^2 - s_2^2$, since $4 = 1$ in $\mathbb{F}_3$.
 
-**Example 9.137.20 (the threshold for $p = 5$).** For $p = 5$ the threshold is $25(1 + \sqrt2) \approx 60.355$. The coefficient $x_1^{59}$ is odd, since $59 \notin 5\Gamma$, and it lies below the threshold. So $[x_1^{59}t_1^{10}]_{N_1}$ has no (S1). The coefficient $x_1^{61}$ is odd and lies above the threshold, so $[x_1^{61}t_1^{10}]_{N_1}$ has (S1) by Corollary 9.133.20. The coefficient $x_1^{60} = (x_1^{12})^5$ is even, and Corollary 9.137.5 applies to it only after a choice of $d$.
+**Example 9.136.20 (the threshold for $p = 5$).** For $p = 5$ the threshold is $25(1 + \sqrt2) \approx 60.355$. The coefficient $x_1^{59}$ is odd, since $59 \notin 5\Gamma$, and it lies below the threshold. So $[x_1^{59}t_1^{10}]_{N_1}$ has no (S1). The coefficient $x_1^{61}$ is odd and lies above the threshold, so $[x_1^{61}t_1^{10}]_{N_1}$ has (S1) by Corollary 9.133.20. The coefficient $x_1^{60} = (x_1^{12})^5$ is even, and Corollary 9.137.5 applies to it only after a choice of $d$.
 
 ### What stays open
 
