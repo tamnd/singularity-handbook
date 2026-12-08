@@ -281,7 +281,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Lemma 17.1.2 | SG0V101702 | `Singularity.Monomialization.hasBoundedDerivations_iff` | proved |
 | Lemma 17.1.4 | SG0V101704 | `Singularity.Monomialization.distance_mul_absVal_derivation_le` | proved |
 | Lemma 17.1.5 | SG0V101705 | none | missing |
-| Theorem 17.1.6 | SG0V101706 | `Singularity.Monomialization.BoundedOfPositiveDistances` | stated |
+| Theorem 17.1.6 | SG0V101706 | none | missing |
 | Proposition 17.1.7 | SG0V101707 | none | missing |
 | Lemma 17.2.1 | SG0V101708 | none | missing |
 | Proposition 17.2.2 | SG0V101709 | `Singularity.Monomialization.TerminalPairOfZeroDistance` | stated |
@@ -399,7 +399,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 14 | 12 | 1 | 0 | 0 | 11 |
 | 15 | 16 | 6 | 0 | 3 | 7 |
 | 16 | 12 | 0 | 0 | 1 | 11 |
-| 17 | 18 | 3 | 3 | 2 | 10 |
+| 17 | 18 | 3 | 3 | 1 | 11 |
 | 18 | 13 | 7 | 0 | 0 | 6 |
 | 19 | 10 | 1 | 0 | 1 | 8 |
 | 20 | 16 | 4 | 0 | 0 | 12 |
@@ -408,4 +408,4 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 23 | 15 | 5 | 2 | 0 | 8 |
 | 24 | 11 | 3 | 0 | 4 | 4 |
 | 25 | 3 | 0 | 1 | 0 | 2 |
-| all | 362 | 65 | 18 | 23 | 256 |
+| all | 362 | 65 | 18 | 22 | 257 |

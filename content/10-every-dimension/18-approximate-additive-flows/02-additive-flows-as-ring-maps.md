@@ -74,6 +74,8 @@ Recall (Definition 3.2.1) that a $p$-basis of $K$ is a subset $B$ such that the 
 
 Node: SG0V101804 · Lean: none
 
+Lean: only for a finite $p$-basis, `Singularity.IsRingPBasis.existsUnique_ringHom_mvPowerSeries`.
+
 *Idea of the proof.* Modulo $\mathfrak m^{p^e}$ every admissible map is the identity on $K^{p^e}$, and over $K^{p^e}$ the field $K$ is a truncated polynomial ring in $B$. So modulo $\mathfrak m^{p^e}$ the map exists and is unique for each $e$, and the maps for different $e$ fit together.
 
 *Proof.* Fix $e \ge 1$ and put $A_e = A/\mathfrak m^{p^e}$. Let $\phi : K \to A_e$ be any ring homomorphism with $\phi(g) \equiv g \bmod \mathfrak m$ for all $g$. For $a \in K$ write $\phi(a) = a + \mu$ with $\mu \in \mathfrak m/\mathfrak m^{p^e}$; then $\phi(a^{p^e}) = a^{p^e} + \mu^{p^e} = a^{p^e}$ in $A_e$. So $\phi$ is the identity on $K^{p^e}$ (that is, it is the inclusion of $K^{p^e} \subseteq K$ into $A_e$ as constants). Since $K$ is spanned over $K^{p^e}$ by the monomials $B^I$, $\phi$ is determined by the values $\phi(b)$, $b \in B$. This proves uniqueness modulo $\mathfrak m^{p^e}$.
