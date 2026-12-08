@@ -36,7 +36,9 @@ The monomials $z_i$ with $\alpha_i = 0$ have size $1$ and are invisible to $\lve
 $$\Bigl\lvert\sum_\beta a_\beta T^\beta\Bigr\rvert_r = \max_\beta\lvert a_\beta\rvert r^\beta.$$
 Let $A\langle T\rangle_r \subseteq A[[T_1, \dots, T_N]]$ be the set of power series $\sum_\beta a_\beta T^\beta$ with $\lvert a_\beta\rvert r^\beta \to 0$, that is, for every $\varepsilon > 0$ only finitely many $\beta$ have $\lvert a_\beta\rvert r^\beta \ge \varepsilon$. On $A\langle T\rangle_r$ the Gauss seminorm is given by the same formula; the maximum exists, since if some $\lvert a_\beta\rvert r^\beta$ is positive, only finitely many terms come within a factor $2$ of the supremum.
 
-Node: SG0V100707 · Lean: none
+Node: SG0V100707 · Lean: `Singularity.gaussRestrictedSeminorm`
+
+Lean: on $A[T]$ the Gauss seminorm is `Singularity.gaussSeminorm`. The ring $A\langle T\rangle_r$ is `Singularity.gaussRestricted`, defined by `Singularity.IsGaussRestricted`, and the Gauss seminorm on it is `Singularity.gaussRestrictedSeminorm`, which attains its maximum by `Singularity.IsGaussRestricted.finite_attained`.
 
 If $\lvert\cdot\rvert$ is bounded and all $r_i \le 1$, then $A\langle T\rangle_r$ contains every power series whose coefficients have values tending to $0$, and the Gauss seminorm is bounded. If $\lvert\cdot\rvert$ is the trivial absolute value on a field $A$ and all $r_i < 1$, then $A\langle T\rangle_r = A[[T]]$, and with $r_i = e^{-\alpha_i}$ the Gauss seminorm is the monomial seminorm of the regular local ring $A[[T]]$ with weights $\alpha$ in the parameters $T_1, \dots, T_N$, by the expansion form of Definition 7.2.1; with one variable, $\lvert f\rvert_r = r^{\operatorname{ord}_Tf}$. The new feature of Definition 7.2.2 is that the coefficients are measured too.
 
@@ -84,9 +86,9 @@ It remains to compute $F_0$. Let $\Lambda = \{\gamma \in \mathbb Z^P : \langle\a
 
 **Theorem 7.2.4 (Gauss lemma).** The Gauss seminorm of Definition 7.2.2 is a multiplicative seminorm on $A[T_1, \dots, T_N]$, trivial on $k$, whose restriction to $A$ is $\lvert\cdot\rvert$. The set $A\langle T\rangle_r$ is a subring of $A[[T_1, \dots, T_N]]$ containing $A[T_1, \dots, T_N]$, and the Gauss seminorm is a multiplicative seminorm on it. It is bounded if $\lvert\cdot\rvert$ is bounded and $r_i \le 1$ for all $i$.
 
-Node: SG0V100709 · Lean: none
+Node: SG0V100709 · Lean: `Singularity.gaussNorm_mul_of_isGaussRestricted`
 
-Lean: only the weaker form `Singularity.gaussSeminorm_mul`, for polynomials.
+Lean: on $A[T]$ the Gauss seminorm is `Singularity.gaussSeminorm`, multiplicative by `Singularity.gaussSeminorm_mul`, with restriction to $A$ given by `Singularity.gaussSeminorm_C`. The subring $A\langle T\rangle_r$ is `Singularity.gaussRestricted`, which contains $A[T]$ by `Singularity.coe_mem_gaussRestricted`, the Gauss lemma on it is `Singularity.gaussNorm_mul_of_isGaussRestricted`, with the seminorm `Singularity.gaussRestrictedSeminorm`, and boundedness is `Singularity.gaussNorm_le_one_of_le_one`.
 
 *Proof.* Polynomials have finitely many terms, so $A[T] \subseteq A\langle T\rangle_r$, and we work in $A\langle T\rangle_r$. Let $f = \sum a_\beta T^\beta$ and $g = \sum b_\gamma T^\gamma$ be in $A\langle T\rangle_r$, with Gauss seminorms $\lvert f\rvert_r$ and $\lvert g\rvert_r$. The set $A\langle T\rangle_r$ is closed under sums, since $\lvert a_\beta + b_\beta\rvert r^\beta \le \max(\lvert a_\beta\rvert r^\beta, \lvert b_\beta\rvert r^\beta)$; this also gives $\lvert f + g\rvert_r \le \max(\lvert f\rvert_r, \lvert g\rvert_r)$. The coefficient of $T^\delta$ in $fg$ is the finite sum $c_\delta = \sum_{\beta + \gamma = \delta}a_\beta b_\gamma$, and
 $$\lvert c_\delta\rvert r^\delta \le \max_{\beta + \gamma = \delta}\lvert a_\beta\rvert r^\beta\,\lvert b_\gamma\rvert r^\gamma. \tag{$*$}$$

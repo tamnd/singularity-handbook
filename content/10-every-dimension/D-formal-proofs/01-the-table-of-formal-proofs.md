@@ -129,12 +129,12 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 7.1.5 | SG0V100704 | `Singularity.AnPoint.exists_isExtension_iff_isCentre` | proved |
 | Proposition 7.1.6 | SG0V100705 | `Singularity.BethPoint.exists_idealNorm_eq` | proved |
 | Theorem 7.2.3 | SG0V100708 | none | missing |
-| Theorem 7.2.4 | SG0V100709 | none | missing |
+| Theorem 7.2.4 | SG0V100709 | `Singularity.gaussNorm_mul_of_isGaussRestricted` | proved |
 | Proposition 7.2.5 | SG0V10070A | none | missing |
 | Proposition 7.2.6 | SG0V10070B | none | missing |
 | Proposition 7.3.4 | SG0V10070F | `Singularity.BethPoint.topology_eq_induced` | proved |
 | Theorem 7.3.5 | SG0V10070G | `Singularity.LinkPoint.comapHomeomorph` | proved |
-| Proposition 7.3.6 | SG0V10070H | none | missing |
+| Proposition 7.3.6 | SG0V10070H | `Singularity.IsPair.range_centre` | proved from named hypotheses |
 | Theorem 7.3.7 | SG0V10070J | `Singularity.LinkPoint.eq_of_idealNorm_eq` | proved |
 | Proposition 7.3.8 | SG0V10070K | `Singularity.LinkPoint.isOpen_setOf_liesOver_centre_mem` | proved |
 | Theorem 7.4.1 | SG0V10070M | `Singularity.BethPoint.compactSpace` | proved |
@@ -396,7 +396,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 4 | 22 | 3 | 3 | 0 | 16 |
 | 5 | 15 | 6 | 0 | 1 | 8 |
 | 6 | 27 | 2 | 1 | 0 | 24 |
-| 7 | 24 | 11 | 2 | 4 | 7 |
+| 7 | 24 | 12 | 3 | 4 | 5 |
 | 8 | 13 | 2 | 1 | 0 | 10 |
 | 9 | 18 | 2 | 8 | 1 | 7 |
 | 10 | 14 | 10 | 0 | 0 | 4 |
@@ -415,4 +415,4 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 23 | 15 | 6 | 3 | 0 | 6 |
 | 24 | 11 | 3 | 0 | 4 | 4 |
 | 25 | 3 | 0 | 1 | 0 | 2 |
-| all | 369 | 133 | 41 | 18 | 177 |
+| all | 369 | 134 | 42 | 18 | 175 |
