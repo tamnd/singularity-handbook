@@ -22,7 +22,7 @@ an *equation of integral dependence* of $f$ over $I$. The *integral closure* $\b
 
 Node: SG0V100609 · Lean: `Singularity.IsIntegralOverIdeal`
 
-Lean: the closure is the ideal `Singularity.Algebra.integralClosurePow I 1`. Properties (a), (b) and (e) to (g) are proved, and (d) only for powers of one ideal.
+Lean: the closure is the ideal `Singularity.Algebra.integralClosurePow I 1`, and on a scheme the closure of a power of an ideal sheaf is `Singularity.integralClosurePowSheaf`. Properties (a), (b), (c) and (e) to (g) are proved, (c) as `Singularity.Algebra.integralClosurePow_le_radical`, and (d) only for powers of one ideal.
 
 The motivating problem is to find the largest ideal that behaves like $I$ under every valuation; property (f) below says that $\bar I$ has the same values as $I$, and Theorem 6.2.6 says that it is the largest such ideal. We collect the properties of $\bar I$ that we use, with proofs.
 
@@ -133,6 +133,8 @@ For a scheme $X$ and a valuation $v$ of a function field of $X$, we say that $v$
 
 Node: SG0V10060F · Lean: none
 
+Lean: the second claim with the cited input A.1.16 (`Singularity.DominatingDVR`) as a hypothesis is `Singularity.IsNormalizedBlowup.exists_iso_of_dominatingDVR`. Without it Lean proves both claims for all dominating valuation rings, `Singularity.isIntegralOverIdeal_stalkIdeal_of_hasSameValuations` and `Singularity.IsNormalizedBlowup.exists_iso_of_hasSameValuations`.
+
 *Proof.* By property (e) of Definition 6.2.1 it suffices to compare the stalks $\overline{I_x}$ and $\overline{J_x}$ at every $x \in X$. By Theorem 6.2.6 for $R = \mathcal O_{X,x}$, an element $f \in R$ lies in $\overline{I_x}$ if and only if $v(f) \ge v(I_x)$ for all $v$ dominating $R$, if and only if $v(f) \ge v(J_x)$ for all such $v$, if and only if $f \in \overline{J_x}$.
 
 Now let $X$ be quasi-excellent and $Y = \operatorname{Bl}^\nu_J X$, normal, integral and Noetherian (Theorem 6.2.4). Let $y \in Y$, $x = \rho(y)$ and $R = \mathcal O_{Y,y}$, a Noetherian integrally closed local domain containing $\mathcal O_{X,x}$ (both are subrings of $K$). By Proposition 6.2.5 (1), $JR = hR$ with $h \neq 0$. A discrete valuation $v$ dominating $R$ dominates $\mathcal O_{X,x}$, because $\mathcal O_{X,x} \to R$ is local; and $v(IR) = v(I_x)$, $v(JR) = v(J_x)$, because generators of $I_x$ generate $IR$. By hypothesis and Theorem 6.2.6, applied in $R$, $\overline{IR} = \overline{JR} = \overline{hR}$, and $\overline{hR} = hR$ by property (g). So $\overline{IR} = hR$, and property (g) again gives $IR = hR$. Thus $I\mathcal O_Y$ is invertible, and since $\rho$ preserves generic points (Proposition 6.2.5 (1)), Proposition 6.2.5 (2) gives $\alpha \colon Y \to \operatorname{Bl}^\nu_I X$ over $X$. By symmetry there is $\beta \colon \operatorname{Bl}^\nu_I X \to Y$ over $X$. The composites $\beta \circ \alpha$ and $\alpha \circ \beta$ are morphisms over $X$ from a normalized blowup to itself, hence identities by the uniqueness in Proposition 6.2.5 (2). $\square$
@@ -167,7 +169,7 @@ $$\operatorname{Bl}_{\overline{J^d}}X \cong \operatorname{Bl}^\nu_J X.$$
 
 Node: SG0V10060H · Lean: none
 
-Lean: only algebraic steps: the normality of the chart in part (1), `Singularity.Algebra.isIntegrallyClosed_idealChart`, a local form of part (2), `Singularity.Algebra.map_integralClosurePow_eq_span_pow`, and the bound $e$ of part (3) for a domain of finite type over a field, `Singularity.Algebra.exists_integralClosurePow_succ_eq` with `Singularity.Algebra.finite_integralClosure_reesAlgebra`.
+Lean: part (3) for an integral normal Noetherian scheme of finite type over a field is `Singularity.IsNormalizedBlowup.exists_isBlowup_integralClosurePowSheaf`, with the bound $e$ on an affine cover `Singularity.exists_integralClosurePow_succ_eq_of_isNowhereDense`. Part (2) at a point with an integrally closed local domain is `Singularity.pullbackIdealAt_integralClosurePowSheaf`, and for part (1) Lean proves only the normality of the chart, `Singularity.Algebra.isIntegrallyClosed_idealChart`.
 
 *Idea of the proof.* The integral closures of the powers form a graded ring $\bigoplus_n \overline{J^n}t^n$, the integral closure of the Rees algebra in $A[t]$, and its charts are the normalizations of the charts of the blowup. When $X$ is quasi-excellent this ring is finite over the Rees algebra, so it is generated in bounded degree, and from that degree on its graded pieces are the powers of one of them. That piece is the ideal whose honest blowup is normal, and the universal properties identify it with $Y$.
 
@@ -200,7 +202,7 @@ Statement 4 can fail for $d = d_0$ (Example 6.2.12).
 
 Node: SG0V10060J · Lean: none
 
-Lean: only the support statement of part (1), `Singularity.support_compositeIdeal_subset`, the analogue of part (1) for an ordinary blowup, `Singularity.IsBlowup.exists_comap_compositeIdeal_eq_of_comap_eq_pow`, and part (3) for $X$ locally of finite type over a field and an ideal with the properties of part (1), `Singularity.IsNormalizedBlowup.comp_of_comap_eq`.
+Lean: only the support statement of part (1), `Singularity.support_compositeIdeal_subset`, the analogue of part (1) for an ordinary blowup, `Singularity.IsBlowup.exists_comap_compositeIdeal_eq_of_comap_eq_pow`, and part (3) for $X$ locally of finite type over a field and an ideal with the properties of part (1), `Singularity.IsNormalizedBlowup.comp_of_comap_eq`. For part (4) Lean proves the comparison of normalized blowups along ideals with equal inverse images along a modification, `Singularity.IsNormalizedBlowup.exists_iso_of_pullbackIdealAt_eq`.
 
 *Proof.* As in the proof of Proposition 6.2.9 we may assume that $X$ is integral, with function field $K$. The morphism $p$ is proper (Theorem 6.2.4), and $p_*\mathcal O_{X_J}$ is coherent: it is the direct image under the projective morphism $\operatorname{Bl}_J X \to X$ of the coherent sheaf $\nu_*\mathcal O_{X_J}$ [Har, Chapter III, Theorem 8.8]. It is a coherent $\mathcal O_X$-algebra contained in the constant sheaf $K$, hence integral over $\mathcal O_X$, hence equal to $\mathcal O_X$ because $X$ is normal.
 

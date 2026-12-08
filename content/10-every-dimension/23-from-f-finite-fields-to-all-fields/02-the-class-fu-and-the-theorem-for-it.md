@@ -1,6 +1,6 @@
 ---
 title: The class (FU) and the theorem for it
-nodes: [SG0V10010G, SG0V10010P, SG0V102307, SG0V102308, SG0V102309, SG0V10230A, SG0V10230B, SG0V10230C, SG0V10230D]
+nodes: [SG0V10010G, SG0V10010P, SG0V102307, SG0V102308, SG0V102309, SG0V10230A, SG0V10230B, SG0V10230C, SG0V10230D, SG0V10230M]
 sources: [Stacks, Mat, Mac39, Pop86]
 status: drafted
 drafted_by: writer
@@ -138,6 +138,10 @@ The proposition does not say that every finitely generated extension of a field 
 **Worked example 23.2.8 (computing $K_{B_0}$).** Let $L = \mathbb F_p(t_1, t_2, \dots)$, $K = L((s))$, $N \ge 0$ and $B_0 = \{s, t_1, \dots, t_N\}$. We show that
 $$K_{B_0} = \mathbb F_p(t_1, \dots, t_N)((s)).$$
 
+Node: SG0V10230M · Lean: none
+
+Lean: parts (ii) and (iii) and the equality $K_{B_0} = \mathbb F_p(t_1, \dots, t_N)((s))$ are `Singularity.InfLaurent.closure_pow_eq`, `Singularity.InfRatFun.iInf_closure_pow_eq` and `Singularity.InfLaurent.pClosure_closureBasis`. Part (i) is proved only for $N = 0$, `Singularity.InfLaurent.isPIndependent_s`.
+
 *(i) $B_0$ is $p$-independent in $K$.* We have $K^p = L^p((s^p))$. Consider a relation $\sum_{j,\beta}g_{j\beta}^ps^jt^\beta = 0$ with $g_{j\beta} \in K$, where $0 \le j < p$ and $\beta$ runs over the exponents in $t_1, \dots, t_N$ with entries less than $p$. Write $g_{j\beta}^p = \sum_mc_{j\beta m}^ps^{pm}$ with $c_{j\beta m} \in L$. The coefficient of $s^{pm+j}$ in the relation is $\sum_\beta c_{j\beta m}^pt^\beta = 0$, an identity in $L$. By Theorem 3.2.4(a), $t_1, \dots, t_N$ are $p$-independent in $L$, so all $c_{j\beta m}$ vanish, and all $g_{j\beta} = 0$.
 
 *(ii) The fields $K^{p^e}(B_0)$.* Fix $e \ge 1$ and let $L_e = \mathbb F_p(t_1, \dots, t_N, t_{N+1}^{p^e}, t_{N+2}^{p^e}, \dots) = L^{p^e}(t_1, \dots, t_N)$. We claim $K^{p^e}(B_0) = L_e((s))$. The field $L_e((s))$ contains $B_0$ and $K^{p^e} = L^{p^e}((s^{p^e}))$, so it contains $K^{p^e}(B_0)$. Conversely let $f = \sum_nf_ns^n \in L_e((s))$. Writing $n = p^em + j$ with $0 \le j < p^e$, we get $f = \sum_js^jf_j'$ with $f_j' = \sum_mf_{p^em+j}s^{p^em}$. Since $t_i^{p^e} \in L^{p^e}$, the field $L_e$ is spanned over $L^{p^e}$ by the finitely many monomials $t^\beta$ with $0 \le \beta_i < p^e$; so for each $m$ we can write $f_{p^em+j} = \sum_\beta d_{m\beta}^{p^e}t^\beta$ with $d_{m\beta} \in L$, and $d_{m\beta} = 0$ when $f_{p^em+j} = 0$. Then
@@ -160,9 +164,9 @@ The classical way to pass from a field to a smaller one is to spread out over a 
 
 **Proposition 23.2.9 (finitely generated fields of definition do not suffice).** Let $L = \mathbb F_p(t_1, t_2, \dots)$, $K = L((s))$, and let $y \in \mathbb F_p[[s]]$ be transcendental over $\mathbb F_p(s)$. There is no subfield $K_1 \subseteq K$, finitely generated over $\mathbb F_p$, with $s, y \in K_1$ and $K/K_1$ separable. But $\{s, y\} \subseteq K_{\{s\}}$, so Theorem 23.2.2(a) covers every scheme over $K$ defined by equations with coefficients in $\mathbb F_p(s, y)$.
 
-Node: SG0V10230C · Lean: none
+Node: SG0V10230C · Lean: `Singularity.not_exists_finiteType_separablyPlaced`
 
-Lean: both claims without the equality of K_{s} with F_p((s)), `Singularity.not_exists_finiteType_separablyPlaced` and `Singularity.InfLaurent.subset_pClosure`.
+Lean: the first claim. The second claim is `Singularity.InfLaurent.subset_pClosure`, with $K_{\{s\}}$ F-finite and $K/K_{\{s\}}$ separable by Proposition 23.2.4 and `Singularity.InfLaurent.isPIndependent_s`, and $K_{\{s\}} = \mathbb F_p((s))$ is Worked example 23.2.8 with $N = 0$, `Singularity.InfLaurent.pClosure_closureBasis`.
 
 *Proof.* Suppose $K_1$ is such a field. By Worked example 23.2.8(i), with $N = 0$, the set $\{s\}$ is $p$-independent in $K$. For $z \in K$ let $z = \sum_{i<p}C_i(z)^ps^i$ be its expansion with $C_i(z) \in K$; for $z \in \mathbb F_p((s))$ the $C_i(z)$ lie in $\mathbb F_p((s))$ and are given by the formula of Worked example 23.1.8.
 
