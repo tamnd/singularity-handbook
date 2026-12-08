@@ -18,7 +18,7 @@ A function field $K$ of corank $0$ is determined, up to henselization, by its va
 
 Neither $l \subseteq K$ nor $T \in K$ is required.
 
-Node: SG0V101406 · Lean: none
+Node: SG0V101406 · Lean: `Singularity.Monomialization.IsTerminalPair`
 
 In the language of Definition 14.1.5, $k \subset l \subset l(T)$ is a tower lying over $K$ (Lemma 14.2.3 below shows that $T$ is transcendental over $l$) whose base has all the invariants of $K$. The condition on henselizations, rather than $l(T) = K$, is what makes terminal pairs exist in the cases that occur: Section 13.3 shows that LM depends only on the henselization (Theorem 13.3.7), and Section 17.2 constructs pairs whose base lies in $K^h$.
 
@@ -40,6 +40,8 @@ In particular $l$, $l(T)$, $K$ and $K^h$ have the same rational rank and the sam
 
 Node: SG0V101408 · Lean: none
 
+Lean: only the transcendence of T, `Singularity.Monomialization.IsTerminalPair.transcendental`, and the equalities of rational rank and residue transcendence degree for l(T), `Singularity.Monomialization.IsTerminalPair.ratRank_adjoinOne` and `Singularity.Monomialization.IsTerminalPair.residueTrdeg_adjoinOne`.
+
 *Proof.* The field $K^h = l(T)^h$ is algebraic over $l(T)$ by (H1), so $K$ is algebraic over $l(T)$ and $\operatorname{trdeg}_kl(T) \ge \operatorname{trdeg}_kK = \operatorname{trdeg}_kl + 1$. Hence $T$ is transcendental over $l$, and $\operatorname{trdeg}_kl(T) = \operatorname{trdeg}_kK$. The field $l(T)$ is finitely generated over $k$, and $\lvert\cdot\rvert$ is nontrivial on it because it is nontrivial on $l$; so $l(T)$ is a function field in $\Omega$. By (H1) the extensions $K^h/K$ and $l(T)^h/l(T)$ are immediate, and $K^h = l(T)^h$; this gives the displayed equalities. The rational rank and residue transcendence degree of $l$ equal those of $K$ by condition 3 of Definition 14.2.1. $\square$
 
 The value groups of $l(T)$ and $K$ are equal, but that of $l$ may be smaller, and $\kappa_l$ may be a proper subfield of $\kappa_K$: Definition 14.2.1 compares the rational rank and the residue transcendence degree, not the value groups and residue fields (Exercise 14.6.6). Finally, the variable $T$ can be moved by elements of $l$ without changing anything. This freedom is used to put $T$ in the form required in Section 14.3.
@@ -47,6 +49,8 @@ The value groups of $l(T)$ and $K$ are equal, but that of $l$ may be smaller, an
 **Lemma 14.2.4 (normalizing the variable).** Let $(l, T)$ be a terminal pair for $K$. There is $c \in l$ with $0 < \lvert c\rvert < 1$. For every such $c$ and every integer $N$ with $\lvert c\rvert^N\lvert T\rvert < 1$, the element $U = c^NT$ satisfies $\lvert U\rvert < 1$ and $l(U) = l(T)$, and $(l, U)$ is a terminal pair for $K$.
 
 Node: SG0V101409 · Lean: none
+
+Lean: only the existence of a state (l, U) with |U| < 1 and l(U) = l(T), `Singularity.Monomialization.IsTerminalPair.exists_isState`.
 
 *Proof.* Since $l$ is a function field in $\Omega$, $\lvert\cdot\rvert$ is nontrivial on $l$, so some $a \in l^\times$ has $\lvert a\rvert \ne 1$; one of $a$ and $a^{-1}$ is the required $c$. By Lemma 14.2.3, $T \ne 0$, and $\lvert c\rvert^N\lvert T\rvert < 1$ for all large $N$. Since $c^N \in l^\times$, $l(U) = l(T)$, so $l(U)^h = K^h$ and conditions 1 and 3 do not involve $T$. $\square$
 

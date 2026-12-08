@@ -14,7 +14,7 @@ Theorem 17.3.2 makes one polynomial at a time into a monomial. Local monomializa
 
 **Theorem 17.4.1 (the one variable property).** Fix $d \ge 1$, and assume Statements O and X in transcendence degree $d$. Then $\mathrm{OV}_d$ holds.
 
-Node: SG0V10170K · Lean: none
+Node: SG0V10170K · Lean: `Singularity.Monomialization.oneVariableProperty_of_statementO_X`
 
 *Proof.* By Definition 14.3.2, $\mathrm{OV}_d$ is an implication whose hypothesis is $\mathrm{LM}_d(\Omega)$; so assume $\mathrm{LM}_d(\Omega)$. By Proposition 14.3.5(b) it is enough to show that $l(U)$ has LM for every state $(l, U)$ with $\operatorname{trdeg}_kl = d$ and $|U| < 1$. Fix such a state.
 
@@ -64,6 +64,8 @@ With Theorem 17.4.1, the three inputs of Theorem 14.4.1 are accounted for: coran
 **Corollary 17.4.2 (local monomialization in transcendence degree $n$).** Fix $n \ge 1$. Assume Statements O and X in transcendence degree $d$ for $1 \le d \le n - 1$, and Statement $\mathrm T_n$. Then $\mathrm{LM}_m(\Omega)$ holds for $1 \le m \le n$, and every field finitely generated over $k$ of transcendence degree at most $n$, with a real absolute value trivial on $k$, has LM.
 
 Node: SG0V10170M · Lean: none
+
+Lean: only the conclusion in the big field, with Corollary 14.4.2, Theorems 13.3.7 and 17.1.6, Proposition 17.2.2 and the Chapter 15 inputs as hypotheses, `Singularity.Monomialization.lm_of_statements`.
 
 *Proof.* We check the hypotheses of Corollary 14.4.2. By Theorem 17.4.1, $\mathrm{OV}_d$ holds for $1 \le d \le n - 1$. Let $L$ be a function field in $\Omega$ of positive corank and transcendence degree at most $n$. If $L$ does not have bounded derivations, it has a terminal pair by Theorem 17.2.3. If it has bounded derivations, it has a terminal pair by Statement $\mathrm T_n$ (Statement 17.2.9). So every function field in $\Omega$ of positive corank and transcendence degree at most $n$ has a terminal pair, and Corollary 14.4.2 gives the conclusion. $\square$
 

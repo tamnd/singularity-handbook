@@ -20,7 +20,9 @@ The property $\mathrm{RC}$ asks for charts that are small for a given small inte
 
 (b) Let $\rho \le 1$, let $(a, j)$ be a minimal power approximation of $U$ over $l$ at radius $\rho$, and $q = p^j$; if $|U| = 1$, assume $\rho = 1$. Suppose that for every $A$ and $\Psi$ there is a resolving chart $C$ for $(l, U, \psi; A, \Psi)$ with $U^q - a = \beta r$, where $\beta$ is a monomial of $C$ with $|\beta| < \rho^q$ and $r \in R_C$. Then for every $h \in l[Y]$ small integral at $U$, every $A$ and every $\Psi$ there is such a chart that is also small for $h$. In particular $\mathrm{RC}(l, U, \psi)$ holds.
 
-Node: SG0V10150R · Lean: none
+Node: SG0V10150R · Lean: `Singularity.Monomialization.resolvingChart_isSmallFor`
+
+Lean: part (a) is `Singularity.Monomialization.resolvingChartsExist_of_absVal_lt_one`.
 
 *Proof.* We first note how charts can be improved. Let $C$ be a resolving chart for $(l, U, \psi; A, \Psi)$ and $\Theta$ a finite set of monomials of $C$. Toric refinement (Proposition 13.2.2) gives a chart $C_1$ in which the elements of $\Theta$ are adapted; it dominates $C$ in the sense of Lemma 13.2.1(b) and has monomial denominators over $R_C$, hence over $A[U]$ by Lemma 13.2.1(a). So $C_1$ is again a resolving chart for $(l, U, \psi; A, \Psi)$, a factorization $U^q - a = \beta r$ in $C$ remains one in $C_1$, and an adapted monomial of $C_1$ of absolute value less than $1$ is a multiple of the full monomial (Lemma 13.1.8(e)). Fix $h = \sum_i h_iY^i$ small integral at $U$, $A$ and $\Psi$, and let $\Psi_h$ be the set of nonzero coefficients of $h$.
 
@@ -40,7 +42,7 @@ The base change from $l$ to $l(a)$ is undone by Proposition 13.3.4(c), descent a
 
 **Lemma 15.5.2 (descent from $l(a)$).** Let $(l, U)$ be a state such that $l$ has LM, and $\psi \in l[Y]$ nonzero. Let $a \in \Omega$ be separable over $l$, with the same minimal polynomial $f$ over $l$ and over $l^h$. Let $\rho \le 1$ be such that $a$ is an isolated simple root of $f$ at radius $\rho$, and let $q$ be a power of $p$ with $|U^q - a| < \rho$. Assume that for every $h \in l[Y]$ small integral at $U$, every affine model $A'$ of $l(a)$ and every finite $\Psi' \subseteq l(a)^\times$ there is a resolving chart $C'$ for $(l(a), U, \psi; A', \Psi')$, small for $h$, with $U^q - a = \beta r$, where $\beta$ is a monomial of $C'$ with $|\beta| < \rho$ and $r \in R_{C'}$. Then $\mathrm{RC}(l, U, \psi)$ holds.
 
-Node: SG0V10150S · Lean: none
+Node: SG0V10150S · Lean: `Singularity.Monomialization.DescentFromAdjoin`
 
 *Proof.* Fix $h \in l[Y]$ small integral at $U$, an affine model $A$ of $l$ and a finite $\Psi \subseteq l^\times$.
 
@@ -66,6 +68,8 @@ In words: $a$ is the Hensel root of $f$ near the point $U^q$, so $l(a)(U)$ and $
 **Theorem 15.5.3 (the tame step).** Let $(l, U)$ be a state, with $l$ of transcendence degree $d$, let $\psi \in l[Y]$ be nonzero, and suppose the first measure entry $n = 2\,\mathrm{pot}(l, U, \psi) + [\,|U| = 1\,]$ is positive and $(a, 0)$ is a Krasner pair for $(l, U)$. Assume $\mathrm{LM}_d(\Omega)$, and assume $\mathrm{RC}(l', U', \psi')$ for every state $(l', U')$ with $l'$ of transcendence degree $d$ and every nonzero $\psi' \in l'[Y]$ with $\mu(l', U', \psi') < \mu(l, U, \psi)$. Then for every $h \in l(a)[Y]$ small integral at $U$, every affine model $A'$ of $l(a)$ and every finite $\Psi' \subseteq l(a)^\times$, there is a resolving chart for $(l(a), U, \psi; A', \Psi')$, small for $h$, with $U - a = \beta r$, where $\beta$ is a monomial with $|\beta| < \delta$ and $r \in R$. Consequently $\mathrm{RC}(l, U, \psi)$ holds.
 
 Node: SG0V10150T · Lean: none
+
+Lean: only the final conclusion RC(l, U, psi), with Lemma 15.5.2 as a hypothesis, `Singularity.Monomialization.IsKrasnerPair.resolvingChartsExist_of_tame`.
 
 *Proof.* Krasner pairs are defined only for states with $\delta > 0$ (Definition 15.4.2), and by (K3), $|U - a| < \delta \le 1$.
 

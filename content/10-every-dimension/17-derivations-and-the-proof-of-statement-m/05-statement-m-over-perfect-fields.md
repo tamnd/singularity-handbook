@@ -16,6 +16,8 @@ We now put the pieces together. Corollary 17.4.2 gives local monomialization of 
 
 Node: SG0V10170N · Lean: none
 
+Lean: only the weaker form of Statement M recorded by `Singularity.RankOneMonomializationOver`, with the inputs `Singularity.Monomialization.MonomializationInputs` as a hypothesis, `Singularity.Monomialization.monomialization_of_perfect`.
+
 *Proof.* Let $K/k$ be a function field of transcendence degree $m \le n$, $V$ a valuation ring of $K$ of rank one with $k \subseteq V$, $A \subseteq V$ a finitely generated $k$-algebra with fraction field $K$, and $\Psi \subseteq K^\times$ finite.
 
 *The absolute value.* Since $V$ has rank one, its value group is order isomorphic to a subgroup of $(\mathbb R, +)$ by Hölder's theorem (Section 4.1: archimedean groups embed in $\mathbb R$). Fix such an embedding $v$ of the valuation and put $|g| = e^{-v(g)}$ for $g \in K^\times$ and $|0| = 0$. This is a real absolute value on $K$ with valuation ring $V$. It is trivial on $k$, since $k^\times \subseteq V^\times$, and it is nontrivial, since $V \ne K$. In particular $K$ is not algebraic over $k$: a valuation ring containing $k$ of a field algebraic over $k$ contains every element, because each element is integral over $k$. So $1 \le m \le n$, and $\mathrm M_0(k)$ holds vacuously.

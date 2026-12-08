@@ -92,7 +92,7 @@ In general the step needs the exchange point, a new polynomial over a field of t
 
 In particular, if $\mathrm{RC}(l', U', \psi')$ holds, then $\mathrm{RC}(l, U, \psi)$ holds.
 
-Node: SG0V10160S · Lean: none
+Node: SG0V10160S · Lean: `Singularity.Monomialization.StatementX`
 
 The last sentence follows from (ii) and Definition 15.2.2(c), and it is the form in which Section 17.3 uses the Statement. We say that Statement X holds in transcendence degree $d$ if the assertion holds for all states of transcendence degree $d$. The Statement is about the state $(l, U)$ over $l$ itself; the passage through $l(a)$ is part of what it asserts. Unlike Statement O it carries no hypothesis about states of smaller potential: the new state is produced, and the measure induction of Section 17.3 decides whether $\mathrm{RC}$ is known for it.
 

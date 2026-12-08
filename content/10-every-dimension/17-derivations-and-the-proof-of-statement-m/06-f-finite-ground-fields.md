@@ -84,6 +84,8 @@ A field finitely generated over a perfect field $F$ is F-finite, with $p$-degree
 
 Node: SG0V10170S · Lean: none
 
+Lean: only the shift for the weaker form of Statement M recorded by `Singularity.RankOneMonomializationOver`, `Singularity.Monomialization.monomialization_shift`.
+
 *Proof.* Let $K/k$ be a function field with $\operatorname{trdeg}_kK \le n$, $V$ a valuation ring of $K$ of rank one with $k \subseteq V$, $A \subseteq V$ an affine model of $K/k$, and $\Psi \subseteq K^\times$ finite.
 
 *Step 1: the field over $F$.* The field $K$ is finitely generated over $F$, by generators of $k$ over $F$ together with generators of $K$ over $k$, and $\operatorname{trdeg}_FK = \operatorname{trdeg}_kK + e \le n + e$. The ring $V$ contains $F$. The rational rank $r = \operatorname{rr}(V)$ depends only on $V$.
@@ -101,6 +103,8 @@ The perfectness of $F$ is used only through $\mathrm M_{n+e}(F)$, and the F-fini
 **Corollary 17.6.4 (Statement M over fields of finite type over a perfect field).** Let $k$ be a field finitely generated over a perfect field $F$. Assume, for $F$ and its field $\Omega$, Statements O and X in every transcendence degree and Statement T, as in Theorem 17.5.1. Then Statement M holds over $k$: $\mathrm M_n(k)$ holds for every $n \ge 0$.
 
 Node: SG0V10170T · Lean: none
+
+Lean: only the weaker form of Statement M recorded by `Singularity.RankOneMonomializationOver`, with the inputs `Singularity.Monomialization.MonomializationInputs` as a hypothesis, `Singularity.Monomialization.monomialization_of_finiteType_over_perfect`.
 
 *Proof.* Let $e = \operatorname{trdeg}_Fk$ and $n \ge 0$. Theorem 17.5.1 gives $\mathrm M_{n+e}(F)$, and Theorem 17.6.3 gives $\mathrm M_n(k)$. $\square$
 

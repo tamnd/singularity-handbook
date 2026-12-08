@@ -20,7 +20,7 @@ Descent along $a$ in Section 15.5 uses Proposition 13.3.4(c), which asks that th
 $$f(a + X) = f'(a)\,X\prod_{a' \ne a}\Big(1 + \frac{X}{a - a'}\Big), \qquad |f^{[i]}(a)|\,\rho^{i-1} \le |f'(a)| \quad (i \ge 2),$$
 where the product runs over the other roots of $f$ with multiplicity.
 
-Node: SG0V10150H · Lean: none
+Node: SG0V10150H · Lean: `Singularity.Monomialization.IsIsolatedSimpleRoot`
 
 *Proof of the formulas.* Write $f = \lambda\prod_{a'}(Y - a')$, where $a$ occurs once because $f'(a) \ne 0$. Then $f(a + X) = \lambda X\prod_{a' \ne a}(X + a - a')$, and comparing the coefficients of $X$ gives $f'(a) = \lambda\prod_{a' \ne a}(a - a')$; this is the factorization. The coefficient of $X^i$ in $X\prod_{a' \ne a}(1 + X/(a - a'))$ is the elementary symmetric function of degree $i - 1$ in the numbers $1/(a - a')$, each of absolute value at most $\rho^{-1}$; so it has absolute value at most $\rho^{-(i-1)}$. $\square$
 
@@ -38,7 +38,7 @@ The next definition collects everything that Section 15.5 and Chapter 16 need fr
 
 (K4) $a \in l^h(\tau')$ for every $\tau' \in \Omega$ algebraic over $l$ with $|U - \tau'| < \delta$.
 
-Node: SG0V10150J · Lean: none
+Node: SG0V10150J · Lean: `Singularity.Monomialization.IsKrasnerPair`
 
 In the square root example, $(x^{1/2}, 0)$ is a Krasner pair. (K1) holds because $Y^2 - x$ is separable for $p \ne 2$ and irreducible over $l^h$, whose value group is $|x|^{\mathbb Z}$. (K2) was checked above. (K3) holds because $|U - x^{1/2}| < \delta$ and there is no level below $0$. For (K4), an element $\tau'$ with $|U - \tau'| < \delta$ has $|\tau' - x^{1/2}| < \delta = |x^{1/2} - (-x^{1/2})|$, and Krasner's lemma gives $x^{1/2} \in l^h(\tau')$. In the $p$-th root example, $(x, 1)$ is a Krasner pair: $f = Y - x$ has no other root, $(x, 1)$ is a minimal power approximation over $l(x) = l$ (Example 15.3.8), and $x \in l$. For a non-example, $(-x^{1/2}, 0)$ satisfies (K1) and (K2) in the square root example, but not (K3), since $|U + x^{1/2}| = \delta$.
 
@@ -56,7 +56,9 @@ Over the larger base $l(a)$, a pair with $j = 0$ gives an element closer to $U$ 
 
 (W-in) if $j \ge 1$ and $|U - c| \in |l(a)^\times|$ for every $c \in l(a)$.
 
-Node: SG0V10150K · Lean: none
+Node: SG0V10150K · Lean: `Singularity.Monomialization.IsCaseT`
+
+Lean: the other cases are `Singularity.Monomialization.IsCaseWOut` and `Singularity.Monomialization.IsCaseWIn`.
 
 The three cases exclude each other and cover all Krasner pairs. Example 15.4.8 gives one state in each case. The case is attached to the pair, not to the state: Theorem 15.4.5 constructs a particular pair, and Proposition 15.4.6 shows that for a unit start all pairs lie in the same case. For a non-example, in the $p$-th root example the pair $(x^p, 2)$ is in none of the three cases, because it is not a Krasner pair: (K3) fails, since $x$ is an approximant of lower level. Section 16.5 treats case W-out under Statement O, and Section 16.6 treats case W-in under Statement X.
 
@@ -80,6 +82,8 @@ Two facts drive the construction and the measure. The first says that a zero at 
 
 Node: SG0V10150M · Lean: none
 
+Lean: part (b) is `Singularity.Monomialization.rootDegreeSum_lt`, and part (a) is stated as `Singularity.Monomialization.CloserAlgebraicExists`.
+
 *Proof.* (a) The field $l(U)$ is a function field in $\Omega$ that contains $l$, with $\mathrm{rr}(l(U)) = \mathrm{rr}(l)$ and $s(l(U)) = s(l)$, because $(l, U)$ is a state. The element $z = U - \tau$ is algebraic over $l(U)$ and nonzero, because $U$ is transcendental over $l$. Lemma 14.1.3, applied to $F = l$, $F' = l(U)$ and $z$, gives $c \in \Omega$ algebraic over $l$ with $|z - c| < |z|$. Put $\tau' = \tau + c$. Then $|U - \tau'| = |z - c| < |z| \le \delta$.
 
 (b) By Proposition 15.1.5(e) and Proposition 13.3.2 (H5),
@@ -96,7 +100,7 @@ The construction runs inside the henselization $E_0 = l^h$. A zero $\tau$ near $
 
 **Theorem 15.4.5 (Krasner approximation).** Let $(l, U)$ be a state with $\delta > 0$, and let $\tau \in \Omega$ be algebraic over $l$ with $|U - \tau| < \delta$. Then $(l, U)$ has a Krasner pair.
 
-Node: SG0V10150N · Lean: none
+Node: SG0V10150N · Lean: `Singularity.Monomialization.KrasnerPairExists`
 
 *Idea of the proof.* The subgroup $H$ of the Galois group of the normal closure of $l^h(\tau^r)$ that keeps $\tau^r$ within $\delta^r$ cuts out a henselian field $E'$ over which all conjugates of $\tau$ stay in the disc $D^-(U, \delta)$. Theorem 15.3.5 gives a power approximant $a_0 \in E'$ of least level $j$. Density and continuity of roots replace $a_0$ by an element $a$ with minimal polynomial over $l$ and the same field over $l^h$. Isolation holds because a conjugate of $a$ that is close to $a$ comes from an element of $H$, and the last condition is Krasner's lemma applied to $U^q$.
 
@@ -133,6 +137,8 @@ If $|U| = 1$, then $\delta = 1$ by Lemma 15.1.3(a), and the residue $\bar U$ dec
 (c) No Krasner pair for $(l, U)$ is in case W-out.
 
 Node: SG0V10150P · Lean: none
+
+Lean: only the claim that case W-out does not occur, `Singularity.Monomialization.IsKrasnerPair.not_isCaseWOut`.
 
 *Proof.* *The residue.* The residue field of $l(U)$ contains $\kappa_l(\bar U)$ and has the same transcendence degree $s(l)$ over $k$ as $\kappa_l$, because $(l, U)$ is a state; so $\bar U$ is algebraic over $\kappa_l$. If $\bar U = \bar c$ with $c \in l$ and $|c| \le 1$, then $|U - c| < 1$, against the state condition. So $\bar U \notin \kappa_l$.
 

@@ -21,7 +21,7 @@ The first idea is to take the open disc $D^-(U, \delta)$: it contains the points
 **Definition 15.1.1 (disc of a state).** Let $(l, U)$ be a state. Its disc is
 $$B_l(U) = \{z \in \Omega : |U - z| < |U - c| \text{ for every } c \in l\}.$$
 
-Node: SG0V101501 · Lean: none
+Node: SG0V101501 · Lean: `Singularity.Monomialization.disc`
 
 The point $U$ itself lies in $B_l(U)$, because $U \notin l$. In the example that runs through this chapter (Example 15.1.6), $l = k(x)$ and $U = x^{1/2}(1 + f)$ with $f$ a power series, and the disc is the open disc $D^-(U, |x|^{1/2})$. For a non-example of the naive definition, Section 16.1 gives a state in which $\delta$ is not attained and $p$ zeros of the relevant polynomial lie on the sphere $|z - U| = \delta$: they lie in $B_l(U)$ but not in $D^-(U, \delta)$, and they are exactly the zeros that carry the independent defect of that example. Lemma 15.1.3 below shows that $B_l(U)$ is always one of the two discs of radius $\delta$. The formula of the definition makes sense for every subfield $F \subseteq \Omega$ and every $U \in \Omega$, and we write $B_F(U)$ in this generality; it is needed when $F = l(a)$ for an element $a$ close to $U$, where $(F, U)$ is not always a state.
 
@@ -35,7 +35,9 @@ where $\tau$ runs over all zeros of $\psi$ in $\Omega$, counted with multiplicit
 $$\mu(l, U, \psi) = \big(2\,\mathrm{pot}(l, U, \psi) + [\,|U| = 1\,],\ \mathrm{rds}(l, \psi)\big) \in \mathbb N^2,$$
 where $[\,|U| = 1\,]$ is $1$ if $|U| = 1$ and $0$ otherwise, and $\mathbb N^2$ is ordered lexicographically. We call $2\,\mathrm{pot}(l, U, \psi) + [\,|U| = 1\,]$ the first measure entry.
 
-Node: SG0V101502 · Lean: none
+Node: SG0V101502 · Lean: `Singularity.Monomialization.measure`
+
+Lean: the potential is `Singularity.Monomialization.pot` and the root degree sum is `Singularity.Monomialization.rootDegreeSum`.
 
 Some remarks explain the shape of $\mu$. The root degree sum counts all zeros of $\psi$, not only those in the disc, because a later step changes the disc. It counts the full degree, because in the purely inseparable case the separable degree does not drop (Lemma 15.4.4(b) uses the full degree). The potential alone does not always drop in the tame step (Example 15.5.5), which is why the root degree sum is needed at all. The flag $[\,|U| = 1\,]$ separates the unit start from states with $|U| < 1$; Section 17.3 uses it, and the parity of the first entry tells the two kinds of state apart. In Example 15.1.6 we find $\mu = (2, 4)$. For a non-example, counting zeros without multiplicity would give potential $1$ for $\psi = Y^p - x$ in Example 15.3.8, where the multiplicity count gives $p$; Chapter 16 needs the potential to be a multiple of the level $q$ (Corollary 16.3.3), and only the count with multiplicity has this property (Exercise 15.7.4).
 
@@ -51,7 +53,9 @@ Some remarks explain the shape of $\mu$. The root degree sum counts all zeros of
 
 (d) If some $c \in l$ has $|U - c| = \delta$, then $B_l(U) = D^-(U, \delta)$. Otherwise $B_l(U) = D(U, \delta)$.
 
-Node: SG0V101503 · Lean: none
+Node: SG0V101503 · Lean: `Singularity.Monomialization.IsState.disc_henselizationIn`
+
+Lean: the other parts are `Singularity.Monomialization.distance_le_absVal`, `Singularity.Monomialization.IsState.absVal_le_one`, `Singularity.Monomialization.IsState.distance_eq_one`, `Singularity.Monomialization.distance_henselizationIn`, `Singularity.Monomialization.disc_eq_of_attained` and `Singularity.Monomialization.disc_eq_of_not_attained`.
 
 *Proof.* (a) Since $0 \in l$, $\delta \le |U - 0| = |U|$, and $|U| \le 1$ by the definition of a state. If $|U| = 1$, the state condition says $|U - c| \ge 1$ for all $c \in l$, so $\delta \ge 1$ and hence $\delta = 1$.
 
@@ -73,7 +77,7 @@ When $\delta = 0$ the infimum is not attained, because $U \notin l$, and (d) giv
 
 **Lemma 15.1.4 (the measure is a well-order).** The set $\mathbb N^2$ with the lexicographic order is well ordered.
 
-Node: SG0V101504 · Lean: none
+Node: SG0V101504 · Lean: `Singularity.Monomialization.measure_wellFounded`
 
 *Proof.* Let $S \subseteq \mathbb N^2$ be nonempty. Let $n_0$ be the least first entry of an element of $S$, and $m_0$ the least second entry of an element of $S$ with first entry $n_0$. Then $(n_0, m_0) \in S$, and every $(n, m) \in S$ has $n > n_0$, or $n = n_0$ and $m \ge m_0$; so $(n_0, m_0)$ is the least element of $S$. $\square$
 
@@ -95,7 +99,9 @@ Each step of the induction replaces $l$ by $l(a)$ for an element $a$ algebraic o
 
 (e) $B_{l(a)}(U - a) = B_{l(a)}(U) - a$, $\mathrm{pot}(l(a), U - a, \psi(Y + a)) = \mathrm{pot}(l(a), U, \psi)$ and $\mathrm{rds}(l(a), \psi(Y + a)) = \mathrm{rds}(l(a), \psi)$.
 
-Node: SG0V101505 · Lean: none
+Node: SG0V101505 · Lean: `Singularity.Monomialization.IsState.adjoin_algebraic`
+
+Lean: the other parts are `Singularity.Monomialization.isFunctionFieldIn_adjoinOne`, `Singularity.Monomialization.trdeg_adjoinOne_of_isAlgebraic`, `Singularity.Monomialization.IsState.ratRank_adjoinOne_adjoinOne`, `Singularity.Monomialization.IsState.residueTrdeg_adjoinOne_adjoinOne`, `Singularity.Monomialization.IsState.adjoin_algebraic_sub`, `Singularity.Monomialization.disc_anti`, `Singularity.Monomialization.pot_map_inclusion_le`, `Singularity.Monomialization.disc_sub`, `Singularity.Monomialization.pot_comp_X_add_C` and `Singularity.Monomialization.rootDegreeSum_comp_X_add_C`.
 
 *Proof.* (a) The field $l(a)$ is finitely generated over $k$ and contains $l$, so $|\cdot|$ is nontrivial on it, and $a$ is algebraic over $l$, so the transcendence degree does not change. A finite extension $F'/F$ of valued fields has $[|F'^\times| : |F^\times|]$ and $[\kappa_{F'} : \kappa_F]$ finite, by the fundamental inequality (Section 4.4). Applied to $l(a)/l$ and to $l(a)(U) = l(U)(a)$ over $l(U)$ it gives $\mathrm{rr}(l(a)) = \mathrm{rr}(l)$, $s(l(a)) = s(l)$, $\mathrm{rr}(l(a)(U)) = \mathrm{rr}(l(U))$ and $s(l(a)(U)) = s(l(U))$. Since $(l, U)$ is a state, the four numbers agree in pairs as claimed.
 

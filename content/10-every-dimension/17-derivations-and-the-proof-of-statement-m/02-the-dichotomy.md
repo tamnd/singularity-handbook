@@ -34,7 +34,7 @@ The field $l$ need not be contained in $K$; it is contained in $K^h$. Definition
 
 **Proposition 17.2.2 (a zero distance gives a terminal pair).** Let $L$ be a function field in $\Omega$ of transcendence degree $n$, $t_1, \dots, t_n$ a separating transcendence basis of $L/k$, and $M_i$, $C_i$, $\varrho_i$ as in Definition 17.1.3. If $\varrho_i = 0$, there is a field $l$, finitely generated over $k$, with $M_i \subseteq l \subseteq M_i^s \cap L^h$, such that $(l, t_i)$ is a terminal pair for $L$.
 
-Node: SG0V101709 · Lean: none
+Node: SG0V101709 · Lean: `Singularity.Monomialization.TerminalPairOfZeroDistance`
 
 *Proof.* Write $x = t_i$, $M = M_i$, $C = C_i$, and let $M^s \subseteq C$ be the separable closure of $M$ in $\Omega$.
 
@@ -48,7 +48,7 @@ Step 4: the invariants. Henselization is immediate (H1), so $l(x)$, $L^h$ and $L
 
 **Theorem 17.2.3 (unbounded derivations give a terminal pair).** Let $L$ be a function field in $\Omega$. If $L$ does not have bounded derivations, then $L$ has a terminal pair.
 
-Node: SG0V10170A · Lean: none
+Node: SG0V10170A · Lean: `Singularity.Monomialization.exists_isTerminalPair_of_not_hasBoundedDerivations`
 
 *Proof.* Choose a separating transcendence basis $t_1, \dots, t_n$ of $L/k$ (Lemma 17.1.2). By Theorem 17.1.6 some coordinate distance $\varrho_i$ is $0$, and Proposition 17.2.2 gives a terminal pair. $\square$
 
@@ -124,7 +124,7 @@ So the difficulty of the one variable step depends on the terminal pair, while i
 
 **Statement 17.2.9 (Statement T, terminal pairs under bounded derivations).** Let $n \ge 1$. Every function field $L$ in $\Omega$ with $\operatorname{trdeg} L \le n$, $\operatorname{cork}(L) > 0$ and bounded derivations has a terminal pair.
 
-Node: SG0V10170F · Lean: none
+Node: SG0V10170F · Lean: `Singularity.Monomialization.StatementT`
 
 We write $\mathrm T_n$ for the Statement with a given $n$ (over a given perfect field $k$), and Statement T for all $n$ and all perfect $k$. By Theorem 17.2.3, Statement T is equivalent to the assertion that every function field in $\Omega$ of positive corank has a terminal pair, which is hypothesis (iii) of Theorem 14.4.1.
 

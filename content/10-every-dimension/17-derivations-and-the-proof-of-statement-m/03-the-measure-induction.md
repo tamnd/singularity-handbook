@@ -44,7 +44,9 @@ The wild steps lower the potential by a factor $p$, but they may change the flag
 
 (c) If $(a, 0)$ is a Krasner pair for $(l, U)$, then $(l(a), U - a)$ is a state and $\mu(l(a), U - a, \psi(Y + a)) < \mu(l, U, \psi)$.
 
-Node: SG0V10170H · Lean: none
+Node: SG0V10170H · Lean: `Singularity.Monomialization.IsKrasnerPair.measure_comp_X_add_C_lt`
+
+Lean: the other parts are `Singularity.Monomialization.fst_measure_lt_of_absVal_lt` and `Singularity.Monomialization.fst_measure_lt_of_absVal_lt'`.
 
 *Proof.* (a) Here $n = 2\pi$. If $d'' = 0$, then $n'' \le 1 < 2 \le 2\pi = n$. If $d'' \ge 1$, then $2d'' \le p\,d'' \le \pi$, so $\pi \ge 2$ and
 $$n'' \le 2d'' + 1 \le \pi + 1 < 2\pi = n,$$
@@ -62,7 +64,7 @@ Part (c) is the bookkeeping inside the proof of Theorem 15.5.3; we record it her
 
 **Theorem 17.3.2 (the measure induction).** Fix $d \ge 1$. Assume $\mathrm{LM}_d(\Omega)$, and assume Statements O and X in transcendence degree $d$. Then $\mathrm{RC}(l, U, \psi)$ holds for every state $(l, U)$ of transcendence degree $d$ and every nonzero $\psi \in l[Y]$.
 
-Node: SG0V10170J · Lean: none
+Node: SG0V10170J · Lean: `Singularity.Monomialization.resolvingChartsExist_of_statements`
 
 *Proof.* Suppose the theorem fails. By Lemma 15.1.4 there is a counterexample $(l, U, \psi)$ whose measure $\mu = (n, m)$ is least among all counterexamples. Then $\mathrm{RC}(l', U', \psi')$ holds for every state $(l', U')$ of transcendence degree $d$ and every nonzero $\psi' \in l'[Y]$ with $\mu(l', U', \psi') < \mu$. We derive a contradiction by proving $\mathrm{RC}(l, U, \psi)$. Let $\delta$ be the distance of $(l, U)$ and $\pi = \mathrm{pot}(l, U, \psi)$. Every field $l(a)$ with $a$ algebraic over $l$ has transcendence degree $d$ (Proposition 15.1.5(a)), hence has LM by $\mathrm{LM}_d(\Omega)$; in particular $l$ has LM.
 

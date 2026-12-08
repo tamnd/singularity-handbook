@@ -138,7 +138,7 @@ In general the step needs the residual polynomial to come from a polynomial over
 
 **Statement 16.5.6 (Statement O, the outside step).** Let $(l, U)$ be a state of transcendence degree $d$, let $\psi \in l[Y]$ be nonzero, let $j \ge 1$ and $q = p^j$, and let $(a, j)$ be a minimal power approximation of $U$ over $l$ at radius $\delta$. Assume that $l$ has LM, that some $c_0 \in l$ has $|U - c_0| \notin |l^\times|$, and that $\mathrm{RC}(l', U', \psi')$ holds for every state $(l', U')$ of transcendence degree $d$ and every nonzero $\psi' \in l'[Y]$ with $p\,\mathrm{pot}(l', U', \psi') \le \mathrm{pot}(l, U, \psi)$. Then for every affine model $A$ of $l$ and every finite $\Psi \subseteq l^\times$ there are a resolving chart $C$ for $(l, U, \psi; A, \Psi)$ and a monomial $\beta$ of $C$ with $|\beta| < \delta^q$ and $(U^q - a)/\beta \in R_C$.
 
-Node: SG0V10160N · Lean: none
+Node: SG0V10160N · Lean: `Singularity.Monomialization.StatementO`
 
 We say that Statement O holds in transcendence degree $d$ if the assertion holds for all states of transcendence degree $d$. The book does not prove Statement O. By Lemma 16.5.1 the hypotheses make $\delta$ attained at $c_0$ and $|a - c_0^q| = \delta^q$, and Lemma 16.5.2 and Definition 16.5.3 produce the unit monomial, the new coordinate and the residual polynomial in any chart of $l$ adapted to $(\psi, c_0, a)$. A proof along the lines of Examples 16.5.4 and 16.5.5 still needs the following four claims. Their proofs are not complete.
 

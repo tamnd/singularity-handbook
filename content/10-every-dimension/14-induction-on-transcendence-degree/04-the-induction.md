@@ -24,6 +24,8 @@ Then $\mathrm{LM}_d(\Omega)$ holds for $1 \le d \le n$, and every field $K$ fini
 
 Node: SG0V10140E · Lean: none
 
+Lean: only the conclusion in the big field, `Singularity.Monomialization.lm_of_corankZero_oneVariable_terminal`.
+
 *Proof.* We prove $\mathrm{LM}_d(\Omega)$ by induction on $d$, for $1 \le d \le n$.
 
 *Base, $d = 1$.* Let $K$ be a function field in $\Omega$ of transcendence degree $1$. The absolute value is nontrivial on $K$, so $\lvert K^\times\rvert$ is a nontrivial subgroup of $\mathbb R_{>0}$ and $\operatorname{rr}(K) \ge 1$. Hence $\operatorname{cork}(K) = 1 - \operatorname{rr}(K) - s(K) \le 0$, and $\operatorname{cork}(K) = 0$ by Abhyankar's inequality. By (i), $K$ has LM.
@@ -37,6 +39,8 @@ The induction is on the transcendence degree alone, not on the corank, and the s
 **Corollary 14.4.2 (the induction with Chapter 13).** Fix $n \ge 1$. If $\mathrm{OV}_d$ holds for $1 \le d \le n - 1$ and every function field in $\Omega$ of positive corank and transcendence degree at most $n$ has a terminal pair, then $\mathrm{LM}_d(\Omega)$ holds for $1 \le d \le n$, and every field finitely generated over $k$ of transcendence degree at most $n$ with a real absolute value trivial on $k$ has LM.
 
 Node: SG0V10140F · Lean: none
+
+Lean: only the conclusion in the big field, with Theorem 13.4.5 as a hypothesis, `Singularity.Monomialization.lm_of_oneVariable_terminal`.
 
 *Proof.* Hypothesis (i) of Theorem 14.4.1 holds for every $n$ by Theorem 13.4.5. $\square$
 
