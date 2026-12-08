@@ -16,9 +16,9 @@ Throughout, $X$ is a separated scheme of finite type over $k$ and $\pi$ is a coh
 
 **Theorem 7.4.1 (compactness).** Let $X$ be a separated scheme of finite type over $k$ and $\pi$ a coherent ideal on $X$. Then $X^\beth$ is compact and Hausdorff, and $\mathcal L(X, \pi)$ is a closed subset of $X^\beth$. In particular $\mathcal L(X, \pi)$ is compact and Hausdorff for every pair $(X, \pi)$.
 
-Node: SG0V10070M · Lean: none
+Node: SG0V10070M · Lean: `Singularity.BethPoint.compactSpace`
 
-Lean: for the topology given by the norms of ideal sheaves, `Singularity.BethPoint.compactSpace`, `Singularity.BethPoint.t2Space` and `Singularity.LinkPoint.isClosedEmbedding_toBethPoint`. That this is the topology of Definition 7.1.2 is stated as `Singularity.BethTopologyEqInduced` and is not proved.
+Lean: `Singularity.BethPoint.compactSpace`, `Singularity.BethPoint.t2Space` and `Singularity.LinkPoint.isClosedEmbedding_toBethPoint`, with `Singularity.LinkPoint.compactSpace` and `Singularity.LinkPoint.t2Space`, for the topology given by the norms of ideal sheaves. For $X$ separated, quasi-compact and locally Noetherian this is the topology of Definition 7.1.2, `Singularity.BethPoint.topology_eq_induced`.
 
 The affine case is Proposition 2.2.5. We first prove it again in the form in which the general case uses it.
 
@@ -29,7 +29,7 @@ The affine case is Proposition 2.2.5. We first prove it again in the form in whi
 
 Node: SG0V10070N · Lean: none
 
-Lean: part (1) is `Singularity.isCompact_range_coe_boundedSeminorm`.
+Lean: part (1) for $\Sigma$, `Singularity.isClosed_range_coe_boundedSeminorm` and `Singularity.isCompact_range_coe_boundedSeminorm`; that $\Sigma_\pi$ is closed is not stated. Part (2), for $A$ Noetherian, `Singularity.BethPoint.isEmbedding_sectionValue_top` and `Singularity.BethPoint.range_sectionValue_top`, and for the link `Singularity.LinkPoint.isEmbedding_sectionValue_top` and `Singularity.LinkPoint.range_sectionValue_top`; on an affine scheme the topology of `Singularity.BethPoint` is thus the topology of pointwise convergence.
 
 *Proof.* (1) The cube $[0, 1]^A$ is compact by Tychonoff's theorem and Hausdorff as a product of Hausdorff spaces. For each $f \in A$ the coordinate $t \mapsto t_f$ is continuous on $[0, 1]^A$. A family $t$ lies in $\Sigma$ if and only if it satisfies the conditions
 $$t_0 = 0, \qquad t_1 = 1, \qquad t_c = 1 \ (c \in k^\times), \qquad t_{fg} = t_ft_g, \qquad t_{f+g} \le \max(t_f, t_g) \ (f, g \in A),$$
@@ -66,7 +66,9 @@ The topology of the link was defined through all regular functions on all open s
 1. For every model $p \colon W \to X$ and every open $V \subseteq W$, the tube $\{w \in \mathcal L(X, \pi) : \operatorname{red}_W(w) \in V\}$ is compact.
 2. The topology of $\mathcal L(X, \pi)$ is the coarsest topology for which the maps $w \mapsto \lvert J\rvert_w$, for all coherent ideals $J$ on $X$ with $V(J) \subseteq V(\pi)$, are continuous.
 
-Node: SG0V10070P · Lean: none
+Node: SG0V10070P · Lean: `Singularity.LinkPoint.isInducing_idealNorm_support_le`
+
+Lean: (1) for every morphism from a quasi-compact locally Noetherian scheme, `Singularity.LinkPoint.isCompact_setOf_liesOver_centre_mem`, with `Singularity.LinkPoint.isCompact_tube_of_isOpen`; (2) `Singularity.LinkPoint.isInducing_idealNorm_support_le`. Both are for the topology given by the norms of ideal sheaves, which is the topology of Definition 7.3.2 by `Singularity.BethPoint.topology_eq_induced`.
 
 *Proof.* (1) By Proposition 7.3.8(2) the tube of an open set is closed in $\mathcal L(X, \pi)$, and a closed subset of a compact space is compact by Theorem 7.4.1.
 
@@ -80,7 +82,9 @@ Part (2) gives a basis of the topology made of conditions that a blowup along th
 $$\{w \in \mathcal L(X, \pi) : \lvert J_i\rvert_w \in U_i \text{ for } i = 1, \dots, s\},$$
 where $s \ge 0$, the $J_i$ are coherent ideals on $X$ with $V(J_i) \subseteq V(\pi)$, and the $U_i$ are open intervals of $\mathbb R$. For $s = 0$ it is the whole link.
 
-Node: SG0V10070Q · Lean: none
+Node: SG0V10070Q · Lean: `Singularity.LinkPoint.IsBasicOpen`
+
+Lean: the ideals are indexed by a finite set and the intervals are bounded, which gives the same sets. The basic open sets are open, `Singularity.LinkPoint.IsBasicOpen.isOpen`, and form a basis, `Singularity.LinkPoint.isTopologicalBasis_isBasicOpen`, for the topology given by the norms of ideal sheaves, which is the topology of Definition 7.3.2 by `Singularity.BethPoint.topology_eq_induced`.
 
 By Corollary 7.4.3(2) the sets $\{w : \lvert J\rvert_w \in U\}$ form a subbasis of the topology, so the basic open sets, their finite intersections, form a basis: every open subset of the link is a union of basic open sets, and every basic open set is open.
 
@@ -94,7 +98,9 @@ In a compact metric space every open cover has a Lebesgue number. The link has n
 $$C_j = \{w \in \mathcal L(X, \pi) : \lvert J_{j,i}\rvert_w \in [a_{j,i}, b_{j,i}] \text{ for } i = 1, \dots, s_j\}, \qquad j = 1, \dots, m,$$
 with coherent ideals $J_{j,i}$ on $X$ such that $V(J_{j,i}) \subseteq V(\pi)$, and real numbers $a_{j,i} < b_{j,i}$, such that each $C_j$ is compact and contained in some $N_\lambda$, and the interiors of $C_1, \dots, C_m$ cover $\mathcal L(X, \pi)$.
 
-Node: SG0V10070R · Lean: none
+Node: SG0V10070R · Lean: `Singularity.LinkPoint.exists_finite_cover`
+
+Lean: `Singularity.LinkPoint.exists_finite_cover`, with the sets $C_j$ as `Singularity.LinkPoint.IsBasicClosed`, for the topology given by the norms of ideal sheaves, which is the topology of Definition 7.3.2 by `Singularity.BethPoint.topology_eq_induced`.
 
 *Proof.* Let $w \in \mathcal L(X, \pi)$ and choose $\lambda$ with $w \in N_\lambda$. By Definition 7.4.4 and the remark after it, there is a basic open set $B = \{\lvert J_i\rvert \in (a_i, b_i), i = 1, \dots, s\}$ with $w \in B \subseteq N_\lambda$. Choose real numbers $a'_i < b'_i$ with $a_i < a'_i < \lvert J_i\rvert_w < b'_i < b_i$, and put $C_w = \{\lvert J_i\rvert \in [a'_i, b'_i], i = 1, \dots, s\}$. Then $C_w \subseteq B \subseteq N_\lambda$. The set $C_w$ is closed, as an intersection of preimages of closed intervals under continuous maps (Proposition 7.3.4(3)), hence compact by Theorem 7.4.1. Its interior contains the basic open set $\{\lvert J_i\rvert \in (a'_i, b'_i), i = 1, \dots, s\}$, which contains $w$. So the interiors of the sets $C_w$, $w \in \mathcal L(X, \pi)$, form an open cover of the link, and by compactness finitely many of them cover it. $\square$
 

@@ -99,7 +99,9 @@ Perfectness of $k$ was used for the existence of a separating transcendence basi
 
 **Proposition 17.1.7 (bounded derivations and thickness).** Let $L$ be a function field in $\Omega$. Then $L$ has bounded derivations if and only if its valuation is thick (Definition 16.4.1).
 
-Node: SG0V101707 · Lean: none
+Node: SG0V101707 · Lean: `Singularity.Monomialization.hasBoundedDerivations_iff_exists_isThickValuation`
+
+Lean: over a perfect field of characteristic $p$, with thickness for some finite $p$-basis, which by Theorem 16.4.2 (`Singularity.Monomialization.isThick_iff_isThickValuation`) is thickness for every finite $p$-basis.
 
 *Proof.* As noted in the conventions, $\operatorname{Der}_k(L) = \operatorname{Der}(L)$ because $k$ is perfect. So $L$ has bounded derivations if and only if every derivation $L \to L$ is bounded, which is form (vi) of Theorem 16.4.2; form (i) is thickness. $\square$
 

@@ -78,9 +78,9 @@ In $\hat\Omega$ we use the lemma in the following form. Let $K \subseteq \hat\Om
 
 (b) If $C$ is an algebraically closed subfield of $\hat\Omega$, then its closure $\hat C$ in $\hat\Omega$ is algebraically closed.
 
-Node: SG0V10050H · Lean: none
+Node: SG0V10050H · Lean: `Singularity.Monomialization.rel_roots_of_gaussNorm_sub_le`
 
-Lean: (a) over any valued field, for polynomials that split, with $\varepsilon = \delta^n$: `Singularity.Monomialization.rel_roots_of_gaussNorm_sub_le`. (b) in the form that, for a complete valued field such as $\hat\Omega$ (`Singularity.Charts.exists_limit_absVal`) and an algebraically closed subfield $C$, every monic polynomial of positive degree with coefficients in the closure (`Singularity.Monomialization.valuationClosure`) has a root in the closure: `Singularity.Monomialization.exists_isRoot_mem_valuationClosure`. That the closure is a subfield is not stated in Lean.
+Lean: (a) over any valued field, for polynomials that split, with $\varepsilon = \delta^n$: `Singularity.Monomialization.rel_roots_of_gaussNorm_sub_le`; in $\hat\Omega$ every polynomial splits, `Singularity.T5HahnAlgClosed.instIsAlgClosedHahnSeries`. (b) for a complete valued field such as $\hat\Omega$ (`Singularity.Charts.exists_limit_absVal`): the closure of a subfield is a subfield, `Singularity.Monomialization.valuationClosureSubfield`, and it is algebraically closed when the subfield is, `Singularity.Monomialization.isAlgClosed_valuationClosureSubfield`, through `Singularity.Monomialization.exists_isRoot_mem_valuationClosure`.
 
 The exponent $1/n$ cannot be improved: $T^n$ and $T^n - e$ with $\lvert e\rvert = \varepsilon$ have roots $0$ and the $n$-th roots of $e$, of absolute value $\varepsilon^{1/n}$. In characteristic $p$ with $n = p$, the polynomial $T^p - e$ even has a single root $e^{1/p}$ of multiplicity $p$, so the roots do not separate either. Estimates linear in $\varepsilon$ are therefore never available. Unlike Krasner's lemma, continuity of roots needs no separability. A cited form is [BGR, Section 3.4.1]; we give the proof.
 

@@ -84,7 +84,7 @@ Hence $\hat\Omega$ is large over $k$.
 
 Node: SG0V10200C · Lean: none
 
-Lean: only Step 1 of the proof of (a), the extension of an isometric embedding of $F$ to the algebraic closure of $F$ in $\hat\Omega$, with the conjugation theorem A.4.8 as the named input `Singularity.Charts.ConjugationTheorem`: `Singularity.Charts.exists_isIsometricEmbedding_algebraicClosure`.
+Lean: only Step 1 of the proof of (a), the extension of an isometric embedding of $F$ to the algebraic closure of $F$ in $\hat\Omega$, with the conjugation theorem A.4.8 as the named input `Singularity.Charts.ConjugationTheorem`: `Singularity.Charts.exists_isIsometricEmbedding_algebraicClosure`; and the first step of the proof of (c), the isometric embedding of $F(a)$ with $\tau|_F = \sigma$ and $\tau(a) = a'$: `Singularity.Charts.exists_isIsometricEmbedding_adjoinTuple`. The rest of (a), (b), and the extension of $\tau$ to an automorphism are not in Lean.
 
 *Proof.* (b) This is Theorem 5.2.6.
 

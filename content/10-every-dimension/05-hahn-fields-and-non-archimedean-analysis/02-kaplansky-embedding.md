@@ -82,7 +82,7 @@ The proof of uniqueness rests on Theorem 4.6.4. Given an immediate extension and
 
 Node: SG0V10050B · Lean: none
 
-Lean: only Step 1 of the proof of (b), extension and correction, under the conjugation theorem (Appendix A.4.8), which is stated as `Singularity.Charts.ConjugationTheorem` and not proved: `Singularity.Charts.exists_isIsometricEmbedding_algebraicClosure`, for $\kappa$ algebraically closed and embeddings that need not fix $k$, with `Singularity.Charts.exists_ringHom_valuation_eq` and `Singularity.Charts.eq_of_isEquiv_of_isAlgebraic`. Parts (a) and (c) and the rest of (b) are not in Lean.
+Lean: parts of the proof of (b). Step 1, extension and correction, under the conjugation theorem (Appendix A.4.8), which is stated as `Singularity.Charts.ConjugationTheorem` and not proved: `Singularity.Charts.exists_isIsometricEmbedding_algebraicClosure`, for $\kappa$ algebraically closed and embeddings that need not fix $k$, with `Singularity.Charts.exists_ringHom_valuation_eq` and `Singularity.Charts.eq_of_isEquiv_of_isAlgebraic`. The extension step of Steps 2 and 3, along a Gauss tuple of positive radii to a tuple with the same Gauss property over the image: `Singularity.Charts.exists_isIsometricEmbedding_adjoinTuple`. The choice of the tuples in Steps 2 and 3, Step 4, and parts (a) and (c) are not in Lean.
 
 Property (I1) is the largeness of $\hat\Omega$ that Parts IV and V use, and (I2) says that every positive real number is an absolute value. A subfield of finite transcendence degree over $k$ is in particular covered by (b).
 

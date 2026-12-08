@@ -80,7 +80,7 @@ In the one variable step of Chapters 15 and 16 a chart of a field $l$ is extende
 
 Node: SG0V10130E · Lean: none
 
-Lean: parts (a) and (b) are `Singularity.Monomialization.exists_ker_adjOrder` and `Singularity.Monomialization.isAlgebraic_residue_adjMonomial`, the monic lift h is `Singularity.Monomialization.exists_monic_isInCoordIdeal_lift`, and the chart C' is `Singularity.Monomialization.adjChart` with (C1) `Singularity.Monomialization.adjChart_maximalIdeal`, for the centre h(zeta) `Singularity.Monomialization.exists_adjChart_maximalIdeal`, and (C2) `Singularity.Monomialization.linearIndependent_order_adjChart`. Part (d) is not proved.
+Lean: parts (a), (c) and (d) together are `Singularity.Monomialization.exists_adjChart`, for $k$ perfect, with $h$ only a monic polynomial over $R_C$; that $h$ lifts the minimal polynomial of $\bar\zeta$, the choice of the proof (`Singularity.Monomialization.exists_monic_isInCoordIdeal_lift`), is not part of the statement, and neither is $r \ge 1$. Part (b) is `Singularity.Monomialization.isAlgebraic_residue_adjMonomial`, part (c) alone is `Singularity.Monomialization.exists_isMonomialChart_adjChart`, and part (d) is `Singularity.Monomialization.isMonomial_adjMonomial_adjChart`, `Singularity.Monomialization.isMonomial_adjChart` and `Singularity.Monomialization.hasMonomialDenominators_adjChart`.
 
 *Proof.* *Idea of the proof.* Since $|U|$ is a value of $l$ up to a power, the exponent lattice $\mathbb Z^{1 + r}$ has a rank one kernel, spanned by $\nu$. The cone argument of Proposition 13.2.2(a) is applied on the quotient lattice; lifting the resulting basis and adding $\nu$ gives coordinates $x'$ and $\zeta$. The centre of $R_C[x', \zeta]$ is then computed from the minimal polynomial of $\bar\zeta$.
 
