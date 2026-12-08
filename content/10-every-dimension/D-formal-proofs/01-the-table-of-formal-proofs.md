@@ -240,7 +240,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Corollary 13.5.3 | SG0V10130Z | none | missing |
 | Proposition 14.1.1 | SG0V101401 | none | missing |
 | Lemma 14.1.2 | SG0V101402 | none | missing |
-| Lemma 14.1.3 | SG0V101403 | none | missing |
+| Lemma 14.1.3 | SG0V101403 | `Singularity.Monomialization.exists_isAlgebraic_absVal_sub_lt` | proved |
 | Proposition 14.1.4 | SG0V101404 | none | missing |
 | Lemma 14.2.2 | SG0V101407 | none | missing |
 | Lemma 14.2.3 | SG0V101408 | none | missing |
@@ -259,7 +259,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Theorem 15.3.5 | SG0V10150E | none | missing |
 | Corollary 15.3.6 | SG0V10150F | none | missing |
 | Proposition 15.3.7 | SG0V10150G | none | missing |
-| Lemma 15.4.4 | SG0V10150M | none | missing |
+| Lemma 15.4.4 | SG0V10150M | `Singularity.Monomialization.rootDegreeSum_lt` | proved |
 | Theorem 15.4.5 | SG0V10150N | `Singularity.Monomialization.KrasnerPairExists` | stated |
 | Proposition 15.4.6 | SG0V10150P | none | missing |
 | Proposition 15.4.7 | SG0V10150Q | none | missing |
@@ -358,7 +358,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Corollary 23.2.5 | SG0V102309 | `Singularity.isFU_iff_exists_pClosure` | proved |
 | Proposition 23.2.6 | SG0V10230A | `Singularity.isFU_iff_sepHull_fFinite` | proved |
 | Proposition 23.2.7 | SG0V10230B | none | missing |
-| Proposition 23.2.9 | SG0V10230C | none | missing |
+| Proposition 23.2.9 | SG0V10230C | `Singularity.not_exists_finiteType_separablyPlaced` | proved |
 | Proposition 23.2.10 | SG0V10230D | none | missing |
 | Proposition 23.3.2 | SG0V10230F | none | missing |
 | Theorem 23.3.3 | SG0V10230G | none | missing |
@@ -396,8 +396,8 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 11 | 11 | 4 | 1 | 0 | 6 |
 | 12 | 11 | 1 | 1 | 1 | 8 |
 | 13 | 23 | 4 | 0 | 2 | 17 |
-| 14 | 12 | 0 | 0 | 0 | 12 |
-| 15 | 16 | 5 | 0 | 3 | 8 |
+| 14 | 12 | 1 | 0 | 0 | 11 |
+| 15 | 16 | 6 | 0 | 3 | 7 |
 | 16 | 12 | 0 | 0 | 1 | 11 |
 | 17 | 18 | 3 | 3 | 2 | 10 |
 | 18 | 13 | 6 | 0 | 0 | 7 |
@@ -405,7 +405,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 20 | 16 | 4 | 0 | 0 | 12 |
 | 21 | 5 | 1 | 1 | 0 | 3 |
 | 22 | 9 | 0 | 4 | 0 | 5 |
-| 23 | 15 | 3 | 1 | 0 | 11 |
+| 23 | 15 | 4 | 1 | 0 | 10 |
 | 24 | 11 | 3 | 0 | 4 | 4 |
 | 25 | 3 | 0 | 1 | 0 | 2 |
-| all | 362 | 59 | 16 | 23 | 264 |
+| all | 362 | 62 | 16 | 23 | 261 |

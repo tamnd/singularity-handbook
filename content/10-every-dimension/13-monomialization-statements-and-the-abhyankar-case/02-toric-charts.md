@@ -80,7 +80,7 @@ In the one variable step of Chapters 15 and 16 a chart of a field $l$ is extende
 
 Node: SG0V10130E · Lean: none
 
-Lean: parts (a) and (b) are `Singularity.Monomialization.exists_ker_adjOrder` and `Singularity.Monomialization.isAlgebraic_residue_adjMonomial`, and the chart C' is `Singularity.Monomialization.adjChart` with (C1) `Singularity.Monomialization.adjChart_maximalIdeal` and (C2) `Singularity.Monomialization.linearIndependent_order_adjChart`.
+Lean: parts (a) and (b) are `Singularity.Monomialization.exists_ker_adjOrder` and `Singularity.Monomialization.isAlgebraic_residue_adjMonomial`, the monic lift h is `Singularity.Monomialization.exists_monic_isInCoordIdeal_lift`, and the chart C' is `Singularity.Monomialization.adjChart` with (C1) `Singularity.Monomialization.adjChart_maximalIdeal`, for the centre h(zeta) `Singularity.Monomialization.exists_adjChart_maximalIdeal`, and (C2) `Singularity.Monomialization.linearIndependent_order_adjChart`. Part (d) is not proved.
 
 *Proof.* *Idea of the proof.* Since $|U|$ is a value of $l$ up to a power, the exponent lattice $\mathbb Z^{1 + r}$ has a rank one kernel, spanned by $\nu$. The cone argument of Proposition 13.2.2(a) is applied on the quotient lattice; lifting the resulting basis and adding $\nu$ gives coordinates $x'$ and $\zeta$. The centre of $R_C[x', \zeta]$ is then computed from the minimal polynomial of $\bar\zeta$.
 
@@ -110,7 +110,7 @@ Then $a$ is transcendental over $F$ and $F(a)$ has LM.
 
 Node: SG0V10130F · Lean: none
 
-Lean: only steps of the proof, such as `Singularity.Monomialization.ratRank_adjoinOne_of_isGaussTuple` and the Case 1 chart `Singularity.Monomialization.isMonomialChart_gaussChart`.
+Lean: only steps of the proof, such as `Singularity.Monomialization.ratRank_adjoinOne_of_isGaussTuple`, the Case 1 chart `Singularity.Monomialization.isMonomialChart_gaussChart` and its monomial denominators `Singularity.Monomialization.hasMonomialDenominators_gaussChart`.
 
 *Proof.* *Idea of the proof.* Either no power of $|a|$ is a value of $F$, and then $a$ becomes a new monomial coordinate; or a power $a^N$ has the value of some $c \in F$, and then $a^N/c$ has transcendental residue and becomes a new residue coordinate. In both cases a toric refinement on the lattice of exponents of $(a, x)$ makes the given polynomials in $a$ monomials, with the dominant terms controlled by the Gauss property.
 

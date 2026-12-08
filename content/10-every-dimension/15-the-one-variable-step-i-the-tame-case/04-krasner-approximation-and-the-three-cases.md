@@ -80,9 +80,9 @@ Two facts drive the construction and the measure. The first says that a zero at 
 
 (b) Let $a \in \Omega$ be algebraic over $l$ with $|U - a| < \delta$, such that $a \in l^h(\tau')$ for every $\tau'$ algebraic over $l$ with $|U - \tau'| < \delta$. If $\mathrm{pot}(l(a), U, \psi) > 0$, then $\mathrm{rds}(l(a), \psi(Y + a)) < \mathrm{rds}(l, \psi)$.
 
-Node: SG0V10150M · Lean: none
+Node: SG0V10150M · Lean: `Singularity.Monomialization.rootDegreeSum_lt`
 
-Lean: part (b) is `Singularity.Monomialization.rootDegreeSum_lt`, and part (a) is stated as `Singularity.Monomialization.CloserAlgebraicExists`.
+Lean: part (a) is `Singularity.Monomialization.IsState.exists_isAlgebraic_absVal_sub_lt`, from Lemma 14.1.3.
 
 *Proof.* (a) The field $l(U)$ is a function field in $\Omega$ that contains $l$, with $\mathrm{rr}(l(U)) = \mathrm{rr}(l)$ and $s(l(U)) = s(l)$, because $(l, U)$ is a state. The element $z = U - \tau$ is algebraic over $l(U)$ and nonzero, because $U$ is transcendental over $l$. Lemma 14.1.3, applied to $F = l$, $F' = l(U)$ and $z$, gives $c \in \Omega$ algebraic over $l$ with $|z - c| < |z|$. Put $\tau' = \tau + c$. Then $|U - \tau'| = |z - c| < |z| \le \delta$.
 

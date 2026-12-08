@@ -64,7 +64,7 @@ The next lemma is the reason why the definitions of Section 14.2 compare rationa
 
 **Lemma 14.1.3 (approximants).** Let $F \subseteq F'$ be function fields in $\Omega$ with $\operatorname{rr}(F) = \operatorname{rr}(F')$ and $s(F) = s(F')$, and let $z \in \Omega^\times$ be algebraic over $F'$. Then there is $c \in \Omega$, algebraic over $F$, with $\lvert z - c\rvert < \lvert z\rvert$.
 
-Node: SG0V101403 · Lean: none
+Node: SG0V101403 · Lean: `Singularity.Monomialization.exists_isAlgebraic_absVal_sub_lt`
 
 *Proof.* *Step 1: the value.* Since $z$ is algebraic over $F'$, the group $\lvert F'(z)^\times\rvert/\lvert F'^\times\rvert$ is finite (Section 4.4), so $\lvert z\rvert^m \in \lvert F'^\times\rvert$ for some $m \ge 1$. The $\mathbb Q$-vector spaces $\lvert F^\times\rvert \otimes \mathbb Q \subseteq \lvert F'^\times\rvert \otimes \mathbb Q$ have the same finite dimension, so they are equal, and some power of every element of $\lvert F'^\times\rvert$ lies in $\lvert F^\times\rvert$. Hence $\lvert z\rvert^N = \lvert b\rvert$ for some $N \ge 1$ and $b \in F^\times$. Let $c_1 \in \Omega$ be a root of $Y^N - b$; it is algebraic over $F$ and $\lvert c_1\rvert = \lvert b\rvert^{1/N} = \lvert z\rvert$.
 

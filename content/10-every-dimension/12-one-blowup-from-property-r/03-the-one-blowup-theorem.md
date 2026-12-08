@@ -22,7 +22,7 @@ We keep the notation of the previous sections: $(X, B)$ is a pair over $k$, $\nu
 
 Node: SG0V10120A · Lean: none
 
-Lean: only the weaker form `Singularity.OneBlowup.strongResolutionOfGlobalR_of_inputs`, which assumes global property (R) for trivial frames, leaves out the factorization and takes Steps 1 to 5 of the proof, `Singularity.OneBlowup.OneBlowupInputsFFiniteInDim`, as its only hypothesis. The core for one pair is `Singularity.OneBlowup.strongResolution_of_hasGlobalR`.
+Lean: only the weaker form `Singularity.OneBlowup.strongResolutionOfGlobalR_of_inputs`, which assumes global property (R) for trivial frames, leaves out the factorization and takes Steps 1 to 5 of the proof, `Singularity.OneBlowup.OneBlowupInputsFFiniteInDim`, as its only hypothesis. The core for one pair is `Singularity.OneBlowup.strongResolution_of_hasGlobalR`, and the normalization of a reducible variety is `Singularity.exists_isNormalization_sigmaDesc`.
 
 *Idea of the proof.* Global property (R), applied to the pullback $J$ of $\mathcal J$, gives a model on which $J$ is controlled everywhere. The step of Chapter 9 makes $J$ principal while keeping the model log regular, the toric step makes the model regular, and Section 12.2 descends the result to $X$. That the generator of $J$ is a monomial is unique factorization in a regular local ring.
 

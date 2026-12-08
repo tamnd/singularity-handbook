@@ -40,6 +40,8 @@ In particular condition (i) does not depend on the $p$-basis.
 
 Node: SG0V10170R · Lean: none
 
+Lean: the equivalence of forms (i), (v) and (vi) of part (a), relative to a subfield $k$ with a finite $p$-basis of $K$ over $k$, is `Singularity.isThick_tfae`. For $k = \mathbb F_p$ it is the absolute form. The forms about the completion and part (b) are not in Lean.
+
 For perfect $k$, part (a) is Theorem 16.4.2 for function fields over $k$, and part (b) is the case of transcendence degree $1$ of Proposition 16.4.3. Over imperfect $k$ the forms (v) and (vi) must be read with the absolute $p$-basis and absolute derivations; with derivations over $k$ they would say less.
 
 *Idea of the proof.* In (a) the operators $x_i\partial_i$ act on the term $c_\alpha^px^\alpha$ as multiplication by $\alpha_i$, so a polynomial in them extracts each term, and bounded derivations bound the terms. The forms (ii) and (iii) say that the monomials $x^\alpha$ stay a basis over the completion, and the equivalence of norms on a finite dimensional space over a complete field connects this with (i). In (b) the valuation is discrete, Cohen's theorem writes the completion as a field of Laurent series, and the $p$-degrees agree.

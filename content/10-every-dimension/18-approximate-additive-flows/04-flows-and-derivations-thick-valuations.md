@@ -78,6 +78,8 @@ In addition $\hat K = K\hat K^p = \hat K^p[B]$ for every $|\cdot|$, thick or not
 
 Node: SG0V10170R · Lean: none
 
+Lean: forms (i), (ii) and (iii), relative to a subfield $k$ with a finite $p$-basis of $K$ over $k$, are equivalent by `Singularity.isThick_tfae`. For $k = \mathbb F_p$ this is the absolute form. Forms (iv) to (vii), about the completion, are not in Lean.
+
 *Proof.* In the numbering of Proposition 17.6.2(a), form (i) here is (vi) there, (ii) is (v), (v) is (ii), (vi) is (iii) and (vii) is (iv). Form (iii) here is (i) there: if $|g_I^pB^I| \le C|g|$, then $|\sum_Ic_I^pB^I| \ge C^{-1}\max_I|c_I^pB^I|$ for every family $(c_I)$ in $K$, because the $c_I$ are the components of the sum, and conversely. The proof of Proposition 17.6.2(a) shows that the monomials $B^I$ span $\hat K$ over $\hat K^p$, by the completeness of $\hat K^p$ and the density of $K$. So $\hat K = \hat K^p[B] \subseteq K\hat K^p$, which is the last assertion. By Definition 3.2.1, $B$ is $p$-independent in $\hat K$ exactly when the $p^{|B|}$ monomials $B^I$ are linearly independent over $\hat K^p$. Since they span $\hat K$, this happens exactly when $[\hat K : \hat K^p] = p^{|B|} = [K : K^p]$, so (iv) is equivalent to (v). $\square$
 
 The last assertion is not a form of thickness: $\hat K = K\hat K^p$ holds for every rank one absolute value, while (vi) can fail (Example 18.4.6). Form (iii) is the one used to estimate a function through its $p$-th power components, and form (v) is the one used to decide thickness, because $\hat K$ is often known explicitly. Over a perfect field $k$ the forms (i) to (iii) and (v) to (vii) are Theorem 16.4.2.
