@@ -63,7 +63,9 @@ The Rees valuations are the finitely many valuations that the normalized blowup 
 
 **Definition 6.2.3 (Rees valuations).** Let $X$ be an integral Noetherian scheme with function field $K$, $I \neq 0$ a coherent ideal, and assume that $Y = \operatorname{Bl}^\nu_I X$ is Noetherian (by Theorem 6.2.4 this holds when $X$ is quasi-excellent). Let $E_1, \dots, E_s$ be the irreducible components of $V(I\mathcal O_Y)$, with generic points $\eta_j$. Each $\mathcal O_{Y,\eta_j}$ is a discrete valuation ring of $K$; let $\operatorname{ord}_{E_j}$ be its normalized valuation. The *Rees valuations* of $I$ are $\operatorname{ord}_{E_1}, \dots, \operatorname{ord}_{E_s}$.
 
-Node: SG0V10060B · Lean: none
+Node: SG0V10060B · Lean: `Singularity.IsReesPoint`
+
+Lean: the generic points $\eta_j$ are `Singularity.IsReesPoint`, and the claim that $\mathcal O_{Y,\eta_j}$ is a discrete valuation ring is `Singularity.IsReesPoint.isDiscreteValuationRing`.
 
 The claim in the definition holds because $V(I\mathcal O_Y)$ is locally the zero set of one nonzero element, so each $\eta_j$ has codimension one by Krull's principal ideal theorem [Mat, Theorem 13.5]; then $\mathcal O_{Y,\eta_j}$ is a one-dimensional integrally closed Noetherian local domain, hence a discrete valuation ring (Proposition 1.1.5). Every prime divisor of $Y$ lying over $V(I)$ is contained in $V(I\mathcal O_Y)$ and has codimension one, so it is one of the $E_j$. The motivating problem is to replace the infinitely many valuations of Theorem 6.2.6 below by finitely many; Theorem 6.2.8 says that the Rees valuations suffice.
 
