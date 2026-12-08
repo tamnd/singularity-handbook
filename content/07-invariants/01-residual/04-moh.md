@@ -16,7 +16,9 @@ In characteristic $0$, the residual order does not increase under a permissible 
 $$d' \le d + p^{e-1}.$$
 If $q$ does not divide $\operatorname{ord} F$, then $d' \le d$.
 
-Node: SG00000015 · Lean: `Singularity.residualOrderAlong_pointChart_le`, `Singularity.residualOrderAlong_pointChart_le_of_not_dvd`, `Singularity.moh_bound_holds`
+Node: SG00000015 · Lean: `Singularity.residualOrderAlong_pointChart_le`
+
+Lean: the bound is `Singularity.residualOrderAlong_pointChart_le`, and the case where $q$ does not divide $\operatorname{ord} F$ is `Singularity.residualOrderAlong_pointChart_le_of_not_dvd`.
 
 The theorem is from [Moh87], and [HP19a, Section 3] states it in this form. The papers measure the residual order in coordinates that the resolution chooses. Theorem 1.4.1 measures it after cleaning in the given coordinates, and it needs no hypothesis on them. By Proposition 1.3.5 this number does not depend on the choice of the coordinates $x$ that keep $E$. It does not need the hypothesis $\operatorname{ord} F' \ge q$, and $K$ need not be perfect or algebraically closed. The Lean proposition `Singularity.moh_bound` is the statement with these extra hypotheses, and `Singularity.moh_bound_holds` proves it. The Lean theorems are for polynomials and for point blowups. A blowup with a larger permissible center is not treated here.
 

@@ -54,7 +54,7 @@ Since there is no hypersurface of maximal contact, the characteristic $p$ approa
 
 **Definition 1.4.4 (residual order).** Let $k$ be perfect, $f = z^p + F$ with $F \in k[[x_1, \dots, x_m]]$, and let $E = V(x_1 \cdots x_r)$, $0 \le r \le m$, be the exceptional divisor of the earlier blowups. Call $F$ *clean* if no monomial of $F$ has its exponent in $p\mathbb N^m$. Every $F$ can be cleaned: the monomials $c\,x^{p\beta}$ of $F$ form a series $\sum c_\beta x^{p\beta} = u^p$ with $u = \sum c_\beta^{1/p} x^\beta$, and the change $z \mapsto z + u$ replaces $F$ by $F - u^p$, which is clean. Write the cleaned $F$ as $x_1^{a_1} \cdots x_r^{a_r} G$, where $G$ is divisible by none of $x_1, \dots, x_r$. The *residual order* of $f$ is $\operatorname{ord}_0 G$.
 
-Node: SG00000013 · Lean: `Singularity.residualOrder`
+Node: SG00000013 · Lean: `Singularity.residualOrderAlong`
 
 The cleaned series is unique: every change $z \mapsto z + v(x)$ adds $v^p$ to $F$, and $v^p$ has all its exponents in $p\mathbb N^m$, so it does not change the clean part of $F$. Hence the residual order depends only on $f$ and $E$. The monomial factor $x^a$ is set aside because, along the exceptional divisor, the earlier blowups have already put $F$ in a normal form; $G$ is the part that is still to be resolved. For example, $f = z^2 + x^2 + y^3$ with $E = \emptyset$ has cleaned $F = y^3$ and residual order $3$. For a non-example of the naive measure, $\operatorname{ord}_0 F$ for $F = x^2 + y^3$ is $2$, but this number changes under $z \mapsto z + x$ and so is not an invariant of $f$.
 
@@ -80,7 +80,9 @@ The increase is bounded. The following theorem is due to Moh [Moh87]; see [Hau10
 
 **Proposition 1.4.6 (Moh's bound).** Let $k$ be perfect of characteristic $p$, $q = p^e$ with $e \ge 1$, and $f = z^q + F$ with $F$ clean (with $p$-th powers replaced by $q$-th powers in Definition 1.4.4) and $\operatorname{ord}_0 F \ge q$. Blow up the origin, take as the new exceptional divisor the exceptional component of the blowup together with the strict transforms of the components of $E$, and let $a'$ be a point over the origin at which the strict transform of $f$ still has order $q$. Then the residual order at $a'$ is at most the residual order at the origin plus $q/p$. In particular, for $q = p$ the residual order increases by at most $1$.
 
-Node: SG00000015 · Lean: `Singularity.moh_bound`
+Node: SG00000015 · Lean: `Singularity.residualOrderAlong_pointChart_le`
+
+Lean: for polynomials and the point charts with translations in $k$, over any field of characteristic $p$, `Singularity.residualOrderAlong_pointChart_le`.
 
 Example 1.4.5 attains the bound for $q = p = 2$. A bounded increase is not enough for an induction: it allows the invariant to oscillate, and the many programmes for resolution in characteristic $p$ that are based on such invariants differ in how they control the oscillation (Chapter 24).
 

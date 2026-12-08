@@ -63,9 +63,9 @@ For F-finite regular local rings the next theorem proves the flatness directly a
 $$u^\alpha\tilde b^\beta,\qquad 0 \le \alpha_i < p,\ 0 \le \beta_j < p,$$
 form a basis of $R$ over $R^p$. In particular $F_R$ is flat, $[\operatorname{Frac}R : (\operatorname{Frac}R)^p] = p^{N + \varepsilon}$, and $\Omega_R$ is a free $R$-module with basis $du_1, \dots, du_N, d\tilde b_1, \dots, d\tilde b_\varepsilon$.
 
-Node: SG0V10030Q · Lean: none
+Node: SG0V10030Q · Lean: `Singularity.isRingPBasis_sumElim_of_isFFinite`
 
-Lean: the basis of $R$ over $R^p$, for a finite $p$-basis of $\kappa$, is `Singularity.isRingPBasis_sumElim_of_isFFinite`, and the flatness of $F_R$ is Theorem 3.4.3. The degree of $\operatorname{Frac}R$ and the basis of $\Omega_R$ are not in Lean.
+Lean: the basis of $R$ over $R^p$, for a finite $p$-basis of $\kappa$, is `Singularity.isRingPBasis_sumElim_of_isFFinite`. The flatness of $F_R$ is `Singularity.flat_frobeniusPushforward_of_isFFinite`, the degree of $\operatorname{Frac}R$ is `Singularity.finrank_frobenius_fieldRange_eq_of_isFFinite`, and the basis of $\Omega_R$ is `Singularity.exists_kaehlerBasis_of_isFFinite`.
 
 The residue field $\kappa = R/\mathfrak n$ is F-finite by Proposition 3.4.2(a), so its $p$-basis is finite.
 

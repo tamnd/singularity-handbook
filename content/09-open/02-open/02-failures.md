@@ -44,7 +44,7 @@ The proof shows more. The curve $C$ has embedding dimension 4 at the origin, so 
 
 On a hypersurface of maximal contact, the second entry of the invariant of characteristic 0 is the order of the residual factor of the coefficient ideal. It does not go up under a permissible blowup at the points where the order stays the same. Volume 7, Section 1.3, defines the analogue for the purely inseparable equations $z^q + F$, the residual order. Volume 7, Section 1.4, shows that it can go up. Theorem 1.4.1 there, of Moh, bounds the increase in one blowup by $p^{e-1}$, where $q = p^e$.
 
-Node: SG00000015 · Lean: `Singularity.moh_bound_holds` (for point blowups, in the given coordinates)
+Node: SG00000015 · Lean: `Singularity.residualOrderAlong_pointChart_le` (for point blowups, in the given coordinates)
 
 Example 1.4.2 of Volume 7 is a point blowup in characteristic 2 along which the residual order goes from 5 to 7. The cycles of Hauser and Perlega [HP19a], Theorem 1.4.3 of Volume 7, are infinite sequences of point blowups along which the residual order goes to infinity.
 
