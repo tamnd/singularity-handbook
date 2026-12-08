@@ -40,7 +40,7 @@ The induction is on the transcendence degree alone, not on the corank, and the s
 
 Node: SG0V10140F · Lean: none
 
-Lean: only the conclusion in the big field, with Theorem 13.4.3 and Theorem 13.3.7 as hypotheses, `Singularity.Monomialization.lm_of_oneVariable_terminal`.
+Lean: only the conclusion in the big field, with Theorem 13.4.3 as a hypothesis, `Singularity.Monomialization.lm_of_oneVariable_terminal`.
 
 *Proof.* Hypothesis (i) of Theorem 14.4.1 holds for every $n$ by Theorem 13.4.5. $\square$
 
@@ -48,7 +48,7 @@ Lean: only the conclusion in the big field, with Theorem 13.4.3 and Theorem 13.3
 
 Node: SG0V10140G · Lean: none
 
-Lean: the first sentence, with Theorem 13.4.3 and Theorem 13.3.7 as hypotheses, is `Singularity.Monomialization.lmInDim_one`. The second sentence, read through an isometric embedding into $\Omega$ and with Proposition 13.1.10(a), A.7.1 and A.7.2 as further hypotheses, follows from `Singularity.Monomialization.exists_hasLM_of_trdeg_le_two`.
+Lean: the first sentence, with Theorem 13.4.3 as a hypothesis, is `Singularity.Monomialization.lmInDim_one`. The second sentence, read through an isometric embedding into $\Omega$ and with Proposition 13.1.10(a), A.7.1 and A.7.2 as further hypotheses, follows from `Singularity.Monomialization.exists_hasLM_of_trdeg_le_two`.
 
 *Proof.* Take $n = 1$ in Corollary 14.4.2. Hypothesis (ii) is empty. Hypothesis (iii) is empty as well: by the base step of Theorem 14.4.1 a function field in $\Omega$ of transcendence degree $1$ has corank $0$. $\square$
 

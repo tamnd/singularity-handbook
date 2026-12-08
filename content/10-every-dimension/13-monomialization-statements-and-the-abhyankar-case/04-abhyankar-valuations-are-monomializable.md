@@ -38,9 +38,9 @@ $$\Bigl|\sum_ac_ax^a\Bigr| = \max_a|x^a| \qquad\text{for all finitely many nonze
 
 (d) The field $K_0 = \kappa_0(x_1, \dots, x_r)$ lies in $K^h$, and $K^h/K_0$ is algebraic and immediate.
 
-Node: SG0V10130S · Lean: none
+Node: SG0V10130S · Lean: `Singularity.Monomialization.exists_isNormalForm`
 
-Lean: parts (a) and (b) are `Singularity.Monomialization.exists_isNormalForm`, for the normal form `Singularity.Monomialization.IsNormalForm`, in a weaker form: $\kappa_0$ is a finitely generated trivially valued subfield of $K^h$ with residue field $\kappa_K$, not $k(W, \theta)$ with $W$ in $K$. The Gauss formula of (c) is `Singularity.Monomialization.isGaussTuple_of_linearIndependent`, and (d) is `Singularity.Monomialization.IsNormalForm.gaussTower_le_henselizationIn`, `Singularity.Monomialization.IsNormalForm.valueGroup_gaussTower`, `Singularity.Monomialization.IsNormalForm.residueField_gaussTower` and `Singularity.Monomialization.IsNormalForm.isAlgebraic_of_le`.
+Lean: parts (a) and (b) are `Singularity.Monomialization.exists_isNormalForm`, for the normal form `Singularity.Monomialization.IsNormalForm` with $\kappa_0 = k(W, \theta)$ as in the book, from `Singularity.Monomialization.exists_basis_valueGroup` and `Singularity.Monomialization.exists_trivial_residueField_eq`. Part (c) is `Singularity.Monomialization.isGaussTuple_of_linearIndependent` with `Singularity.Monomialization.algebraicIndependent_of_linearIndependent_order`, and (d) is `Singularity.Monomialization.IsNormalForm.gaussTower_le_henselizationIn`, `Singularity.Monomialization.IsNormalForm.valueGroup_gaussTower`, `Singularity.Monomialization.IsNormalForm.residueField_gaussTower` and `Singularity.Monomialization.IsNormalForm.isAlgebraic_of_le`, with `Singularity.Monomialization.valueGroup_henselizationIn` and `Singularity.Monomialization.residueField_henselizationIn`.
 
 *Proof.* Here $k$ is perfect. By Theorem 4.3.2 the group $|K^\times|$ is free of rank $r$ and $\kappa_K$ is finitely generated over $k$; since $k$ is perfect, $\kappa_K$ has a separating transcendence basis over $k$ [Mat, Theorem 26.2], of $s$ elements. This is where the perfectness of $k$ is used, and Exercise 13.7.12 shows what goes wrong without it.
 
@@ -88,7 +88,7 @@ Lean: with Theorem 13.4.3 as the hypothesis `Singularity.Monomialization.General
 
 Node: SG0V10130W · Lean: `Singularity.Monomialization.lm_of_corank_eq_zero`
 
-Lean: with Theorem 13.4.3 as the hypothesis `Singularity.Monomialization.GeneralizedStability` and Theorem 13.3.7 as the hypothesis `Singularity.Monomialization.HenselizationInvariance`. Steps 1 to 3 of the proof are `Singularity.Monomialization.hasLM_gaussTower`.
+Lean: for $\Omega$ algebraically closed, with Theorem 13.4.3 as the hypothesis `Singularity.Monomialization.GeneralizedStability`. Theorem 13.3.7 is `Singularity.Monomialization.henselizationInvariance`, and Steps 1 to 3 of the proof are `Singularity.Monomialization.hasLM_gaussTower`.
 
 *Proof.* Let $K$ have corank $0$, and let $x$, $W$, $\theta$, $\kappa_0$ and $K_0$ be as in Proposition 13.4.2, with $r = \operatorname{rr}(K) \ge 1$.
 

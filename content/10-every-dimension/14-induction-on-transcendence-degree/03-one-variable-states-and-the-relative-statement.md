@@ -65,7 +65,7 @@ Lean: only the existence of a state (l, U) with |U| < 1 and l(U) = l(T), `Singul
 
 Node: SG0V10140D · Lean: none
 
-Lean: only the direction of part (b) that is used, with Theorem 13.3.7 as a hypothesis, `Singularity.Monomialization.oneVariableProperty_of_states`.
+Lean: only the direction of part (b) that is used, `Singularity.Monomialization.oneVariableProperty_of_states`, which takes Theorem 13.3.7 as a hypothesis, proved for $\Omega$ algebraically closed as `Singularity.Monomialization.henselizationInvariance`.
 
 *Proof.* (a) The fields $K$ and $l(T)$ are function fields in $\Omega$ with the same henselization, so by Theorem 13.3.7, applied in both directions, one has LM if and only if the other does. And $l(U) = l(T)$.
 

@@ -16,7 +16,7 @@ Theorem 17.3.2 makes one polynomial at a time into a monomial. Local monomializa
 
 Node: SG0V10170K · Lean: `Singularity.Monomialization.oneVariableProperty_of_statementO_X`
 
-Lean: with Theorem 13.3.7 as the hypothesis `Singularity.Monomialization.HenselizationInvariance`.
+Lean: in one big field $\Omega$, with Theorem 13.3.7 from `Singularity.Monomialization.henselizationInvariance`.
 
 *Proof.* By Definition 14.3.2, $\mathrm{OV}_d$ is an implication whose hypothesis is $\mathrm{LM}_d(\Omega)$; so assume $\mathrm{LM}_d(\Omega)$. By Proposition 14.3.5(b) it is enough to show that $l(U)$ has LM for every state $(l, U)$ with $\operatorname{trdeg}_kl = d$ and $|U| < 1$. Fix such a state.
 
@@ -67,7 +67,7 @@ With Theorem 17.4.1, the three inputs of Theorem 14.4.1 are accounted for: coran
 
 Node: SG0V10170M · Lean: none
 
-Lean: only the conclusion in the big field, with Theorem 13.4.3 and Theorem 13.3.7 as hypotheses, `Singularity.Monomialization.lm_of_statements`. The conclusion for fields finitely generated over $k$, as LM at all embeddings, is `Singularity.Charts.hasLMAtAllEmbeddings_of_statements`. For $n = 3$ and $p > 0$, $\mathrm{LM}_m(\Omega)$ for $m \le 3$ from Statements O and X in transcendence degree $2$ alone, with $\mathrm T_3$ from Corollary 17.2.14(b), is `Singularity.Monomialization.lmInDim_le_three_of_statementOIn_two`, which also takes Proposition 17.2.13 and the cited resolution theorems as hypotheses.
+Lean: only the conclusion in the big field, with Theorem 13.4.3 as a hypothesis, `Singularity.Monomialization.lm_of_statements`. The conclusion for fields finitely generated over $k$, as LM at all embeddings, is `Singularity.Charts.hasLMAtAllEmbeddings_of_statements`. For $n = 3$ and $p > 0$, $\mathrm{LM}_m(\Omega)$ for $m \le 3$ from Statements O and X in transcendence degree $2$ alone, with $\mathrm T_3$ from Corollary 17.2.14(b), is `Singularity.Monomialization.lmInDim_le_three_of_statementOIn_two`, which also takes Proposition 17.2.13 and the cited resolution theorems as hypotheses.
 
 *Proof.* We check the hypotheses of Corollary 14.4.2. By Theorem 17.4.1, $\mathrm{OV}_d$ holds for $1 \le d \le n - 1$. Let $L$ be a function field in $\Omega$ of positive corank and transcendence degree at most $n$. If $L$ does not have bounded derivations, it has a terminal pair by Theorem 17.2.3. If it has bounded derivations, it has a terminal pair by Statement $\mathrm T_n$ (Statement 17.2.9). So every function field in $\Omega$ of positive corank and transcendence degree at most $n$ has a terminal pair, and Corollary 14.4.2 gives the conclusion. $\square$
 
