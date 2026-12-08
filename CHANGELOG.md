@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.16] - 2026-12-08
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.10. Propositions 18.5.4, 22.3.1 and 23.1.7 are proved in Lean, and Propositions 22.3.2 and 23.3.2 are proved from named hypotheses, the cited results of Appendix A.7 and A.6. Statement M names the Lean statement in the book's form. The Lean lines of 4.5.1, 6.2.10, 6.2.11, 9.3.5, 11.3.2, 12.1.4, 12.3.1, 13.2.4, 13.3.2, 13.3.4, 14.1.4, 16.4.2 and 23.3.7 name the new partial Lean results; these results stay highlighted.
+
 ## [0.15.15] - 2026-12-08
 
 ### Changed
