@@ -1,6 +1,6 @@
 ---
 title: What fails in characteristic p
-nodes: [SG0V10010D, SG00000018, SG00000013, SG00000015, SG00000010]
+nodes: [SG0V10010D, SG00000018, SG00000013, SG0V10010R, SG00000010]
 sources: [Nar83, Moh87, Hau03, Hau10, HP19a, Kuh-def, Kuh-book, Mat]
 status: drafted
 drafted_by: writer
@@ -80,9 +80,9 @@ The increase is bounded. The following theorem is due to Moh [Moh87]; see [Hau10
 
 **Proposition 1.4.6 (Moh's bound).** Let $k$ be perfect of characteristic $p$, $q = p^e$ with $e \ge 1$, and $f = z^q + F$ with $F$ clean (with $p$-th powers replaced by $q$-th powers in Definition 1.4.4) and $\operatorname{ord}_0 F \ge q$. Blow up the origin, take as the new exceptional divisor the exceptional component of the blowup together with the strict transforms of the components of $E$, and let $a'$ be a point over the origin at which the strict transform of $f$ still has order $q$. Then the residual order at $a'$ is at most the residual order at the origin plus $q/p$. In particular, for $q = p$ the residual order increases by at most $1$.
 
-Node: SG00000015 · Lean: `Singularity.residualOrderAlong_pointChart_le`
+Node: SG0V10010R · Lean: none
 
-Lean: for polynomials and the point charts with translations in $k$, over any field of characteristic $p$, `Singularity.residualOrderAlong_pointChart_le`.
+Lean: only the points given by point charts with translations in $k$, for polynomials, over any field of characteristic $p$, `Singularity.residualOrderAlong_pointChart_le`. The other points over the origin, whose residue field is larger than $k$, are not in Lean.
 
 Example 1.4.5 attains the bound for $q = p = 2$. A bounded increase is not enough for an induction: it allows the invariant to oscillate, and the many programmes for resolution in characteristic $p$ that are based on such invariants differ in how they control the oscillation (Chapter 24).
 

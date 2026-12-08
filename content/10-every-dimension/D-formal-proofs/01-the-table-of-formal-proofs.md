@@ -23,7 +23,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 1.3.3 | SG0V10010C | none | missing |
 | Theorem 1.3.5 | SG0V10010B | none | missing |
 | Proposition 1.4.2 | SG00000018 | `Singularity.Examples.narasimhan` | proved |
-| Proposition 1.4.6 | SG00000015 | `Singularity.residualOrderAlong_pointChart_le` | proved |
+| Proposition 1.4.6 | SG0V10010R | none | missing |
 | Theorem 1.5.1 | SG0000001A | `Singularity.Curves.resolutionInDim_one` | proved |
 | Theorem 1.5.2 | SG0000001B | `Singularity.ResolutionInDim` | stated |
 | Theorem 1.5.4 | SG0000001D | `Singularity.ResolutionInDim` | stated |
@@ -264,7 +264,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 15.4.6 | SG0V10150P | none | missing |
 | Proposition 15.4.7 | SG0V10150Q | none | missing |
 | Lemma 15.5.1 | SG0V10150R | `Singularity.Monomialization.resolvingChart_isSmallFor` | proved |
-| Lemma 15.5.2 | SG0V10150S | `Singularity.Monomialization.DescentFromAdjoin` | stated |
+| Lemma 15.5.2 | SG0V10150S | `Singularity.Monomialization.resolvingChartsExist_of_adjoin` | proved from named hypotheses |
 | Theorem 15.5.3 | SG0V10150T | none | missing |
 | Proposition 16.1.3 | SG0V101603 | none | missing |
 | Theorem 16.2.1 | SG0V101604 | none | missing |
@@ -383,7 +383,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 
 | Chapter | Results | proved | proved from named hypotheses | stated | missing |
 |---|---|---|---|---|---|
-| 1 | 18 | 4 | 2 | 3 | 9 |
+| 1 | 18 | 3 | 2 | 3 | 10 |
 | 2 | 4 | 0 | 0 | 0 | 4 |
 | 3 | 22 | 4 | 0 | 1 | 17 |
 | 4 | 22 | 2 | 0 | 2 | 18 |
@@ -397,7 +397,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 12 | 11 | 2 | 1 | 1 | 7 |
 | 13 | 23 | 5 | 0 | 2 | 16 |
 | 14 | 12 | 1 | 0 | 0 | 11 |
-| 15 | 16 | 6 | 1 | 3 | 6 |
+| 15 | 16 | 6 | 2 | 2 | 6 |
 | 16 | 12 | 1 | 0 | 0 | 11 |
 | 17 | 18 | 3 | 3 | 1 | 11 |
 | 18 | 13 | 7 | 0 | 0 | 6 |
@@ -408,4 +408,4 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 23 | 15 | 6 | 3 | 0 | 6 |
 | 24 | 11 | 3 | 0 | 4 | 4 |
 | 25 | 3 | 0 | 1 | 0 | 2 |
-| all | 362 | 73 | 20 | 20 | 249 |
+| all | 362 | 72 | 21 | 19 | 250 |

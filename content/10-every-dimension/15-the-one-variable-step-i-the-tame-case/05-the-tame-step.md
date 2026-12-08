@@ -42,7 +42,9 @@ The base change from $l$ to $l(a)$ is undone by Proposition 13.3.4(c), descent a
 
 **Lemma 15.5.2 (descent from $l(a)$).** Let $(l, U)$ be a state such that $l$ has LM, and $\psi \in l[Y]$ nonzero. Let $a \in \Omega$ be separable over $l$, with the same minimal polynomial $f$ over $l$ and over $l^h$. Let $\rho \le 1$ be such that $a$ is an isolated simple root of $f$ at radius $\rho$, and let $q$ be a power of $p$ with $|U^q - a| < \rho$. Assume that for every $h \in l[Y]$ small integral at $U$, every affine model $A'$ of $l(a)$ and every finite $\Psi' \subseteq l(a)^\times$ there is a resolving chart $C'$ for $(l(a), U, \psi; A', \Psi')$, small for $h$, with $U^q - a = \beta r$, where $\beta$ is a monomial of $C'$ with $|\beta| < \rho$ and $r \in R_{C'}$. Then $\mathrm{RC}(l, U, \psi)$ holds.
 
-Node: SG0V10150S · Lean: `Singularity.Monomialization.DescentFromAdjoin`
+Node: SG0V10150S · Lean: `Singularity.Monomialization.resolvingChartsExist_of_adjoin`
+
+Lean: from Proposition 13.3.4(c) as the named input `Singularity.Monomialization.RescaledRootDescent`, which is not proved.
 
 *Proof.* Fix $h \in l[Y]$ small integral at $U$, an affine model $A$ of $l$ and a finite $\Psi \subseteq l^\times$.
 
@@ -69,7 +71,7 @@ In words: $a$ is the Hensel root of $f$ near the point $U^q$, so $l(a)(U)$ and $
 
 Node: SG0V10150T · Lean: none
 
-Lean: only the final conclusion RC(l, U, psi), with Lemma 15.5.2 as a hypothesis, `Singularity.Monomialization.IsKrasnerPair.resolvingChartsExist_of_tame`.
+Lean: only the final conclusion RC(l, U, psi), with Proposition 13.3.4(c) as the named input `Singularity.Monomialization.RescaledRootDescent`, which is not proved, `Singularity.Monomialization.IsKrasnerPair.resolvingChartsExist_of_tame`.
 
 *Proof.* Krasner pairs are defined only for states with $\delta > 0$ (Definition 15.4.2), and by (K3), $|U - a| < \delta \le 1$.
 
