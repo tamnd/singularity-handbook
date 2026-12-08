@@ -63,9 +63,9 @@ To pass from $k(t)$ to $L$ we need to control derivations along finite separable
 **Lemma 17.1.5 (coefficient bound over a henselian field).** Let $F \subseteq \Omega$ be a henselian subfield and $g \in \Omega$ separable algebraic over $F$ of degree $d$. There is a constant $K_g \ge 1$, depending only on $g$ and $F$, such that $|P_j| \le K_g|P(g)|$ for every $P = \sum_{j < d}P_jX^j \in F[X]$ and every $j$. Consequently, if $D : F(g) \to \Omega$ is a derivation with $|Dc| \le B|c|$ for all $c \in F$, then $|Dz| \le B'|z|$ for all $z \in F(g)$, where
 $$B' = K_g\max\big(B\max_{0 \le j < d}|g|^j,\ \max_{1 \le j < d}|g|^{j-1}|Dg|\big).$$
 
-Node: SG0V101705 · Lean: none
+Node: SG0V101705 · Lean: `Singularity.Monomialization.exists_coeff_bound`
 
-Lean: the coefficient bound with equal absolute values of conjugates as a hypothesis in place of F henselian, `Singularity.Monomialization.exists_coeff_bound`, and the bound on the derivation, `Singularity.Monomialization.absVal_derivation_le_of_coeff_bound`.
+Lean: with the equality of the absolute values of conjugates, which (H3) gives for $F$ henselian, as the hypothesis, `Singularity.Monomialization.exists_coeff_bound`, and the bound on the derivation with the explicit $B'$, `Singularity.Monomialization.absVal_derivation_le_of_coeff_bound`.
 
 *Proof.* Let $g_1 = g, g_2, \dots, g_d$ be the conjugates of $g$ over $F$ in $\Omega$; they are distinct because $g$ is separable. For $P \in F[X]$ of degree less than $d$, Lagrange interpolation at the $g_i$ gives
 $$P(X) = \sum_{i=1}^d P(g_i)\prod_{l \ne i}\frac{X - g_l}{g_i - g_l}.$$
@@ -81,9 +81,9 @@ The proof does not ask whether $F(g)/F$ has defect: it uses only that conjugates
 $$B_i = K_g\max\big(\varrho_i^{-1}\max_{0 \le j < d}|g|^j,\ \max_{1 \le j < d}|g|^{j-1}|\partial_ig|\big).$$
 In particular, if $\varrho_i > 0$ for every $i$, then $L$ has bounded derivations.
 
-Node: SG0V101706 · Lean: none
+Node: SG0V101706 · Lean: `Singularity.Monomialization.hasBoundedDerivations_of_coordinateDistance_pos`
 
-Lean: the bound for one coordinate, without the explicit constant $B_i$, is `Singularity.Monomialization.exists_bound_partialDerivative`, and the last claim is `Singularity.Monomialization.hasBoundedDerivations_of_coordinateDistance_pos`.
+Lean: the bound for one coordinate with the explicit constant $B_i$, `Singularity.Monomialization.absVal_partialDerivative_le`, and for some constant, `Singularity.Monomialization.exists_bound_partialDerivative`.
 
 *Idea of the proof.* On the field $C_i(t_i)$, which contains $k(t)$, Lemma 17.1.4 bounds $d/dt_i$ by $\varrho_i^{-1}$. A bounded derivation extends by continuity to the closure, which contains the henselization $k(t)^h$. Over the henselian field $k(t)^h$, Lemma 17.1.5 carries the bound to $k(t)^h(g) \supseteq L$. Uniqueness of extensions of derivations along separable extensions identifies every derivation that appears with $\partial_i$.
 

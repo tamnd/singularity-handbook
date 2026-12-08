@@ -23,7 +23,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 1.3.3 | SG0V10010C | none | missing |
 | Theorem 1.3.5 | SG0V10010B | none | missing |
 | Proposition 1.4.2 | SG00000018 | `Singularity.Examples.narasimhan` | proved |
-| Proposition 1.4.6 | SG0V10010R | none | missing |
+| Proposition 1.4.6 | SG0V10010R | `Singularity.seriesResidualOrderAlong_pointChart_map_le` | proved |
 | Theorem 1.5.1 | SG0000001A | `Singularity.Curves.resolutionInDim_one` | proved |
 | Theorem 1.5.2 | SG0000001B | `Singularity.ResolutionInDim` | stated |
 | Theorem 1.5.4 | SG0000001D | `Singularity.ResolutionInDim` | stated |
@@ -124,10 +124,10 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Theorem 6.5.5 | SG0V100614 | `Singularity.PerronZariskiBases`, `Singularity.perronZariskiBases` | proved |
 | Theorem 6.5.6 | SG0V100615 | none | missing |
 | Theorem 6.5.7 | SG0V100616 | none | missing |
-| Proposition 7.1.3 | SG0V100702 | none | missing |
-| Proposition 7.1.4 | SG0V100703 | none | missing |
+| Proposition 7.1.3 | SG0V100702 | `Singularity.AnPoint.bijective_toSeminorm` | proved |
+| Proposition 7.1.4 | SG0V100703 | `Singularity.AnPoint.exists_isEquiv_valuation_of_isTrivialOn` | proved |
 | Proposition 7.1.5 | SG0V100704 | none | missing |
-| Proposition 7.1.6 | SG0V100705 | none | missing |
+| Proposition 7.1.6 | SG0V100705 | `Singularity.BethPoint.exists_idealNorm_eq` | proved |
 | Theorem 7.2.3 | SG0V100708 | none | missing |
 | Theorem 7.2.4 | SG0V100709 | none | missing |
 | Proposition 7.2.5 | SG0V10070A | none | missing |
@@ -229,7 +229,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Lemma 13.3.3 | SG0V10130K | none | missing |
 | Proposition 13.3.4 | SG0V10130M | none | missing |
 | Lemma 13.3.5 | SG0V10130N | none | missing |
-| Lemma 13.3.6 | SG0V10130P | none | missing |
+| Lemma 13.3.6 | SG0V10130P | `Singularity.Monomialization.IsRegularLocalChart.logDual`, `Singularity.Monomialization.IsRegularLocalChart.eq_logDual` | proved |
 | Theorem 13.3.7 | SG0V10130Q | `Singularity.Monomialization.HenselizationInvariance` | stated |
 | Proposition 13.4.2 | SG0V10130S | none | missing |
 | Theorem 13.4.3 | SG0V10130T | `Singularity.Monomialization.GeneralizedStability` | stated |
@@ -242,7 +242,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Lemma 14.1.2 | SG0V101402 | none | missing |
 | Lemma 14.1.3 | SG0V101403 | `Singularity.Monomialization.exists_isAlgebraic_absVal_sub_lt` | proved |
 | Proposition 14.1.4 | SG0V101404 | none | missing |
-| Lemma 14.2.2 | SG0V101407 | none | missing |
+| Lemma 14.2.2 | SG0V101407 | `Singularity.Monomialization.IsTerminalPair.corank_add_one` | proved |
 | Lemma 14.2.3 | SG0V101408 | none | missing |
 | Lemma 14.2.4 | SG0V101409 | none | missing |
 | Lemma 14.3.4 | SG0V10140C | none | missing |
@@ -280,12 +280,12 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 16.6.3 | SG0V10160R | none | missing |
 | Lemma 17.1.2 | SG0V101702 | `Singularity.Monomialization.hasBoundedDerivations_iff` | proved |
 | Lemma 17.1.4 | SG0V101704 | `Singularity.Monomialization.distance_mul_absVal_derivation_le` | proved |
-| Lemma 17.1.5 | SG0V101705 | none | missing |
-| Theorem 17.1.6 | SG0V101706 | none | missing |
+| Lemma 17.1.5 | SG0V101705 | `Singularity.Monomialization.exists_coeff_bound` | proved |
+| Theorem 17.1.6 | SG0V101706 | `Singularity.Monomialization.hasBoundedDerivations_of_coordinateDistance_pos` | proved |
 | Proposition 17.1.7 | SG0V101707 | none | missing |
 | Lemma 17.2.1 | SG0V101708 | `Singularity.Monomialization.exists_separableDescent` | proved |
-| Proposition 17.2.2 | SG0V101709 | `Singularity.Monomialization.TerminalPairOfZeroDistance` | stated |
-| Theorem 17.2.3 | SG0V10170A | `Singularity.Monomialization.exists_isTerminalPair_of_not_hasBoundedDerivations` | proved from named hypotheses |
+| Proposition 17.2.2 | SG0V101709 | none | missing |
+| Theorem 17.2.3 | SG0V10170A | `Singularity.Monomialization.exists_isTerminalPair_of_not_hasBoundedDerivations` | proved |
 | Corollary 17.2.4 | SG0V10170B | none | missing |
 | Lemma 17.3.1 | SG0V10170H | `Singularity.Monomialization.IsKrasnerPair.measure_comp_X_add_C_lt` | proved |
 | Theorem 17.3.2 | SG0V10170J | `Singularity.Monomialization.resolvingChartsExist_of_statements` | proved from named hypotheses |
@@ -329,10 +329,10 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Lemma 20.2.9 | SG0V10200H | `Singularity.Charts.isGaussTuple_of_isGenericFlow` | proved |
 | Lemma 20.3.3 | SG0V10200M | `Singularity.Charts.IsStableAt.toricRefinement` | proved |
 | Lemma 20.3.7 | SG0V10200P | none | missing |
-| Theorem 20.4.1 | SG0V10200Q | none | missing |
+| Theorem 20.4.1 | SG0V10200Q | `Singularity.Charts.hasLMWith_gaussExtension` | proved |
 | Proposition 20.4.2 | SG0V101308 | `Singularity.Monomialization.hasLM_of_isTranscendenceBasis` | proved |
 | Proposition 20.4.3 | SG0V10200R | `Singularity.Charts.HasLMAtAllEmbeddings.image` | proved |
-| Proposition 20.4.4 | SG0V10200S | none | missing |
+| Proposition 20.4.4 | SG0V10200S | `Singularity.Charts.corankZero_model_etale` | proved from named hypotheses |
 | Proposition 20.4.5 | SG0V10200T | `Singularity.Charts.hasLMAtAllEmbeddings_of_statements` | proved from named hypotheses |
 | Proposition 20.4.7 | SG0V10200V | none | missing |
 | Proposition 21.1.3 | SG0V102103 | `Singularity.StableChartFFiniteInDim.perfect` | proved |
@@ -383,29 +383,29 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 
 | Chapter | Results | proved | proved from named hypotheses | stated | missing |
 |---|---|---|---|---|---|
-| 1 | 18 | 3 | 2 | 3 | 10 |
+| 1 | 18 | 4 | 2 | 3 | 9 |
 | 2 | 4 | 0 | 0 | 0 | 4 |
 | 3 | 22 | 4 | 0 | 1 | 17 |
 | 4 | 22 | 3 | 2 | 0 | 17 |
 | 5 | 15 | 1 | 0 | 1 | 13 |
 | 6 | 27 | 2 | 1 | 0 | 24 |
-| 7 | 24 | 1 | 0 | 0 | 23 |
+| 7 | 24 | 4 | 0 | 0 | 20 |
 | 8 | 13 | 1 | 1 | 0 | 11 |
 | 9 | 18 | 1 | 0 | 1 | 16 |
 | 10 | 14 | 10 | 0 | 0 | 4 |
 | 11 | 11 | 4 | 1 | 0 | 6 |
 | 12 | 11 | 2 | 1 | 1 | 7 |
-| 13 | 23 | 5 | 0 | 3 | 15 |
-| 14 | 12 | 1 | 0 | 0 | 11 |
+| 13 | 23 | 6 | 0 | 3 | 14 |
+| 14 | 12 | 2 | 0 | 0 | 10 |
 | 15 | 16 | 6 | 2 | 2 | 6 |
 | 16 | 12 | 2 | 0 | 0 | 10 |
-| 17 | 18 | 4 | 3 | 1 | 10 |
+| 17 | 18 | 7 | 2 | 0 | 9 |
 | 18 | 13 | 7 | 0 | 0 | 6 |
 | 19 | 10 | 2 | 0 | 0 | 8 |
-| 20 | 16 | 7 | 1 | 0 | 8 |
+| 20 | 16 | 8 | 2 | 0 | 6 |
 | 21 | 5 | 1 | 1 | 0 | 3 |
 | 22 | 9 | 1 | 5 | 0 | 3 |
 | 23 | 15 | 6 | 3 | 0 | 6 |
 | 24 | 11 | 3 | 0 | 4 | 4 |
 | 25 | 3 | 0 | 1 | 0 | 2 |
-| all | 362 | 77 | 24 | 17 | 244 |
+| all | 362 | 87 | 24 | 16 | 235 |

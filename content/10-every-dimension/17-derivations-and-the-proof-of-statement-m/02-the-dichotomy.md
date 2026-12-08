@@ -34,7 +34,9 @@ The field $l$ need not be contained in $K$; it is contained in $K^h$. Definition
 
 **Proposition 17.2.2 (a zero distance gives a terminal pair).** Let $L$ be a function field in $\Omega$ of transcendence degree $n$, $t_1, \dots, t_n$ a separating transcendence basis of $L/k$, and $M_i$, $C_i$, $\varrho_i$ as in Definition 17.1.3. If $\varrho_i = 0$, there is a field $l$, finitely generated over $k$, with $M_i \subseteq l \subseteq M_i^s \cap L^h$, such that $(l, t_i)$ is a terminal pair for $L$.
 
-Node: SG0V101709 · Lean: `Singularity.Monomialization.TerminalPairOfZeroDistance`
+Node: SG0V101709 · Lean: none
+
+Lean: without the inclusion $k(t_j : j \ne i) \subseteq l$, `Singularity.Monomialization.exists_isTerminalPair_of_coordinateDistance_eq_zero`.
 
 *Proof.* Write $x = t_i$, $M = M_i$, $C = C_i$, and let $M^s \subseteq C$ be the separable closure of $M$ in $\Omega$.
 

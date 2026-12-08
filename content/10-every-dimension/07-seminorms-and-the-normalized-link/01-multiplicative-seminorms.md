@@ -62,9 +62,9 @@ The next proposition says that on an affine scheme the two languages agree: a po
 3. Under this bijection $X^\beth$ corresponds to the bounded seminorms, and the centre of a bounded seminorm is the prime ideal $\{f \in A : \lvert f\rvert < 1\}$.
 4. The topology of $X^{\mathrm{an}}$ is the topology of pointwise convergence: the coarsest topology for which $w \mapsto \lvert f\rvert_w$ is continuous for every $f \in A$.
 
-Node: SG0V100702 · Lean: none
+Node: SG0V100702 · Lean: `Singularity.AnPoint.bijective_toSeminorm`
 
-Lean: parts (1), (2) and (4), without the field $k$, `Singularity.existsUnique_absoluteValue_residueField`, `Singularity.AnPoint.bijective_toSeminorm` and `Singularity.AnPoint.topology_eq_induced`. Of part (3), only that a bounded seminorm gives a point of $X^\beth$ with the stated centre, `Singularity.BethPoint.ofSeminorm`.
+Lean: without the field $k$, part (1), `Singularity.existsUnique_absoluteValue_residueField`, part (2), `Singularity.AnPoint.bijective_toSeminorm`, part (3), `Singularity.BethPoint.range_sectionValue_top` with `Singularity.BethPoint.mem_primeIdealOf_iff`, and part (4), `Singularity.AnPoint.topology_eq_induced`.
 
 *Proof.* (1) Since $\lvert 1\rvert = 1$, $1 \notin \mathfrak p$. If $f, g \in \mathfrak p$ and $a \in A$, then $\lvert f + g\rvert \le \max(0, 0) = 0$ and $\lvert af\rvert = \lvert a\rvert \cdot 0 = 0$, so $\mathfrak p$ is an ideal, and $\lvert fg\rvert = \lvert f\rvert\lvert g\rvert = 0$ forces $f \in \mathfrak p$ or $g \in \mathfrak p$, so it is prime. If $f - f' \in \mathfrak p$, then $\lvert f\rvert \le \max(\lvert f'\rvert, \lvert f - f'\rvert) = \lvert f'\rvert$ and by symmetry $\lvert f\rvert = \lvert f'\rvert$; so $\lvert\cdot\rvert$ is the composite of a function $\lvert\cdot\rvert$ on $A/\mathfrak p$, which is a multiplicative seminorm with kernel zero. Put $\lvert a/b\rvert = \lvert a\rvert/\lvert b\rvert$ for $a, b \in A/\mathfrak p$ with $b \ne 0$. This is well defined, since $a/b = a'/b'$ means $ab' = a'b$ and then $\lvert a\rvert\lvert b'\rvert = \lvert a'\rvert\lvert b\rvert$. It is multiplicative, it sends $1$ to $1$ and $k^\times$ to $1$, and it is ultrametric:
 $$\Bigl\lvert\frac ab + \frac{a'}{b'}\Bigr\rvert = \frac{\lvert ab' + a'b\rvert}{\lvert b\rvert\lvert b'\rvert} \le \frac{\max(\lvert a\rvert\lvert b'\rvert, \lvert a'\rvert\lvert b\rvert)}{\lvert b\rvert\lvert b'\rvert} = \max\Bigl(\Bigl\lvert\frac ab\Bigr\rvert, \Bigl\lvert\frac{a'}{b'}\Bigr\rvert\Bigr).$$
@@ -90,9 +90,9 @@ In particular the affine space $(\operatorname{Spec}A)^{\mathrm{an}}$ is homeomo
 
 Hence $w \mapsto \mathcal O_w$ induces a bijection from the set of orbits of the action $\lvert\cdot\rvert \mapsto \lvert\cdot\rvert^t$ of $\mathbb R_{>0}$ on the points over $\eta$ onto the set of valuation rings of $K$ containing $k$ of rank at most one. The orbit of the trivial absolute value is a single point.
 
-Node: SG0V100703 · Lean: none
+Node: SG0V100703 · Lean: `Singularity.AnPoint.exists_isEquiv_valuation_of_isTrivialOn`
 
-Lean: the three parts without the field $k$: part (1), `Singularity.absValuation` and `Singularity.mem_valuationSubring_absValuation`, part (2), `Singularity.AnPoint.exists_isEquiv_valuation`, and part (3), `Singularity.valuationSubring_absValuation_eq_iff`. That the point of part (2) is trivial on $k$ is not stated in Lean.
+Lean: part (1), `Singularity.absValuation` and `Singularity.mem_valuationSubring_absValuation`, part (2), with the point trivial on $k$, `Singularity.AnPoint.exists_isEquiv_valuation_of_isTrivialOn`, and part (3), `Singularity.valuationSubring_absValuation_eq_iff`.
 
 *Proof.* (1) We saw before Definition 7.1.2 that $\mathcal O_w$ is a valuation ring of $K$ containing $k$. The map $v_w \colon K \to \mathbb R \cup \{\infty\}$ satisfies $v_w(a) = \infty$ only for $a = 0$, $v_w(ab) = v_w(a) + v_w(b)$ and $v_w(a + b) \ge \min(v_w(a), v_w(b))$. By the converse statement after Definition 4.1.1, applied to $v_w$ as a surjective map onto the subgroup $\Delta = v_w(K^\times)$ of $\mathbb R$, the set $\{a : v_w(a) \ge 0\} = \mathcal O_w$ is a valuation ring whose valuation is $v_w$ with value group $\Delta$. A subgroup of $\mathbb R$ is archimedean, so it has rank $0$ (if $\Delta = 0$) or one (the paragraph after Definition 4.1.2).
 
@@ -119,6 +119,8 @@ The definition of $X^\beth$ asks for a morphism. The following criterion replace
 5. For an open $U \subseteq X$ we have $U^\beth = \operatorname{red}_X^{-1}(U)$, and $\operatorname{red}_U$ is the restriction of $\operatorname{red}_X$.
 
 Node: SG0V100704 · Lean: none
+
+Lean: part (2), `Singularity.AnPoint.IsExtension.eq` and `Singularity.AnPoint.red_eq`, part (3), `Singularity.AnPoint.isBeth_of_universallyClosed`, and part (5) for morphisms out of $\operatorname{Spec}\kappa(\xi_w)^\circ$, `Singularity.AnPoint.exists_lift_of_red_mem`. Parts (1) and (4) are the form in which Lean records a point of $X^\beth$, `Singularity.BethPoint`, and on an affine open set part (4) is `Singularity.BethPoint.range_sectionValue`.
 
 *Proof.* Write $\kappa = \kappa(\xi_w)$, and let $s$ and $g$ be the closed and the generic point of $\operatorname{Spec}\kappa^\circ$. Let $h \colon \operatorname{Spec}\kappa^\circ \to X$ be any morphism and $U = \operatorname{Spec}B$ an affine open set containing $h(s)$. Every point of $\operatorname{Spec}\kappa^\circ$ specializes to $s$, since every prime of $\kappa^\circ$ lies in its maximal ideal; a continuous map sends generizations to generizations, and open sets are stable under generization, so $h^{-1}(U)$ is all of $\operatorname{Spec}\kappa^\circ$. Hence $h$ factors through $U$ and is given by a ring homomorphism $\varphi \colon B \to \kappa^\circ$ [Har, Exercise II.2.4], and $h(s)$ is the prime $\varphi^{-1}(\kappa^{\circ\circ})$ of $B$.
 
@@ -151,9 +153,9 @@ The method compares ideals, not functions. A point of $X^\beth$ gives every cohe
 3. If $f \in \mathcal O_{X,x}$ is integral over $J_x$, then $\lvert f\rvert_w \le \lvert J\rvert_w$. Hence $\lvert\bar J\rvert_w = \lvert J\rvert_w$, where $\bar J$ is the integral closure of $J$.
 4. $\lvert J\rvert_w < 1$ if and only if $x \in V(J)$, and $\lvert J\rvert_w = 0$ if and only if $\xi_w \in V(J)$.
 
-Node: SG0V100705 · Lean: none
+Node: SG0V100705 · Lean: `Singularity.BethPoint.exists_idealNorm_eq`
 
-Lean: part (1) is `Singularity.BethPoint.exists_idealNorm_eq`, part (2) is `Singularity.BethPoint.idealNorm_mul`, `Singularity.BethPoint.idealNorm_sup`, `Singularity.BethPoint.idealNorm_pow` and `Singularity.BethPoint.idealNorm_mono`, part (3) for one integral equation is `Singularity.seminormIdeal_le_of_integral`, and part (4) is `Singularity.BethPoint.idealNorm_lt_one_iff` and `Singularity.BethPoint.idealNorm_eq_zero_iff_kernelPoint_mem`.
+Lean: part (1) is `Singularity.BethPoint.exists_idealNorm_eq`, part (2) is `Singularity.BethPoint.idealNorm_mul`, `Singularity.BethPoint.idealNorm_sup`, `Singularity.BethPoint.idealNorm_pow` and `Singularity.BethPoint.idealNorm_mono`, part (3) is `Singularity.BethPoint.seminorm_le_idealNorm_of_isIntegralOverIdeal` and `Singularity.BethPoint.idealNorm_integralClosurePowSheaf`, and part (4) is `Singularity.BethPoint.idealNorm_lt_one_iff` and `Singularity.BethPoint.idealNorm_eq_zero_iff_kernelPoint_mem`.
 
 *Proof.* (1) Each $f_i$ lies in $J_x$. An element $f \in J_x$ is $f = \sum_ia_if_i$ with $a_i \in \mathcal O_{X,x}$, and $\lvert a_i\rvert_w \le 1$ by Proposition 7.1.5, so $\lvert f\rvert_w \le \max_i\lvert a_i\rvert_w\lvert f_i\rvert_w \le \max_i\lvert f_i\rvert_w$. Hence the supremum is attained at a generator and equals $\lvert J\rvert_w$. The ideal $\mathcal O_X$ is generated by $1$.
 
