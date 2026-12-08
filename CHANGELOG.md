@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.29] - 2026-12-08
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.23. Proposition 5.3.3, Lemmas 5.4.4 and 5.4.5 and Proposition 8.1.10, over any field, are formalized; Definitions 5.3.1 and 8.1.3 are recorded, and the convexity and continuity of $\rho_S$ in Definition 5.4.3 are proved. Theorem 12.3.1 is proved with its seven named inputs as hypotheses, part (3) holding on the piece over each component of the normalization, and Theorems 16.2.1 and 16.2.3 are proved with Theorem 15.3.5 as a hypothesis. Statement P now asks for the patching system $\mathcal G(A)$ up to isomorphism at every level, recorded in Section 11.3; Proposition 11.4.1 becomes partial, since P4 is a field of that system. The Lean lines of 7.3.5, 7.3.6, 12.3.1 (Steps), 13.1.12, 13.3.3, 17.2.4, 17.5.2 and 21.1.7 record the new partial results. Chapter 20 states Lemma 20.1.8 and Proposition 20.4.2 over F-finite fields: a trivially valued $L$ has a chart, equivalently LM, exactly when $L/k$ is separable, and Definition 20.3.6 is matched with Section 8.3.
+
 ## [0.15.28] - 2026-12-08
 
 ### Changed
