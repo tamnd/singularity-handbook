@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.52] - 2026-12-09
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.49. Proposition 4.7.4 and Definition 11.4.3 are proved, and Proposition 9.3.5 is proved in the form of the book from the named inputs of Lemma 9.1.8, A.3.2 and Proposition 9.1.2(c). Example 21.1.9 gets Steps 1 to 7 in Lean, with the construction of the datum not formalized. Question 11.4.7 gets the reading of m(A) = 0 in Lean, and Proposition 23.3.5, which stays partial, the base change of the Weierstrass cubic.
+
 ## [0.15.51] - 2026-12-09
 
 ### Changed
