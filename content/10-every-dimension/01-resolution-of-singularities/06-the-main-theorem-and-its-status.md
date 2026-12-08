@@ -68,7 +68,7 @@ Recall from Remark 1.2.9 that a *pair* $(X, B)$ over $k$ is a reduced separated 
 
 Node: SG0V10010M · Lean: `Singularity.resolution_of_statements`
 
-Lean: proved with the inputs of the proof of Theorem 12.3.1, `Singularity.OneBlowup.OneBlowupInputs` (A.3.2, Step 2 of the proof of Theorem 9.1.4, Lemma 9.1.8, Proposition 9.1.2(c), A.1.16 and Theorem 12.1.3), as a further hypothesis. The three conclusions are `Singularity.ResolutionConclusionsOver`.
+Lean: proved with the inputs of the proof of Theorem 12.3.1, `Singularity.OneBlowup.OneBlowupInputs` (A.3.2, Step 2 of the proof of Theorem 9.1.4, Lemma 9.1.8, Proposition 9.1.2(c), A.1.16 and Theorem 12.1.3), as a further hypothesis. The three conclusions are `Singularity.ResolutionConclusionsOver`. The case $n = 2$ is `Singularity.resolution_two_of_statements`: there $\mathrm{M}_2(k)$ comes from Proposition 22.3.2, with the cited inputs A.7.1 and A.7.2(a), and the other hypotheses are $\mathrm{F}_2(k)$, $\mathrm{C}_2(k)$, $\mathrm{P}_2(k)$, Question 8.4.3 for $k$ and $n = 2$, and the same inputs of Theorem 12.3.1.
 
 $$\mathrm M_n(k) \wedge \mathrm F_n(k) \wedge \mathrm C_n(k) \wedge \mathrm P_n(k) \wedge \text{(a positive answer to Question 8.4.3)} \Longrightarrow \text{every reduced separated } X \text{ of finite type over } k \text{ with } \dim X \le n \text{ has a strong resolution } \operatorname{Bl}_J X \to X.$$
 

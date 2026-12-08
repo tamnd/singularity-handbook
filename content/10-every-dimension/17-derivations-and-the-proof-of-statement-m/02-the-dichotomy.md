@@ -152,7 +152,7 @@ Then $(l, T)$ is a terminal pair for $K$, $l \subseteq K^h$, and $\operatorname{
 
 Node: SG0V10170V · Lean: none
 
-Lean: for $\Omega$ algebraically closed, a terminal pair $(l, y_c)$ with $l = k(x, y_1, \dots, y_{c-1}, W, \theta_0)$ for some $\theta_0 \in K^h$, $l \subseteq K^h$ and $\operatorname{cork}(l) = c - 1$, `Singularity.Monomialization.exists_isTerminalPair_of_isMonomialChart`. That $\theta_0$ is the Hensel root of $G_0$ near $\theta$ and separable algebraic over $k(W)$ is not stated.
+Lean: for $\Omega$ algebraically closed and for one choice of $\theta$ and $G$ as in Lemma 13.3.3(c), which the statement provides, `Singularity.Monomialization.exists_isTerminalPair_of_isMonomialChart`: $G_0$ has a Hensel root $\theta_0 \in K^h$ near $\theta$ with $|\theta_0 - \theta| < 1$, separable algebraic over $k(W)$, and $(l, y_c)$ is a terminal pair with $l \subseteq K^h$ and $\operatorname{cork}(l) = c - 1$. The statement for every choice of $\theta$ and $G$ is not in Lean.
 
 *Proof.* Let $n = \operatorname{trdeg}_kK$ and $z = (z_1, \dots, z_n) = (x, y, W)$. By (C4), $c = \operatorname{cork}(K) \ge 1$, so the coordinate $y_c$ exists. The elements of $R$ have absolute value at most $1$, because $R$ is dominated by $\mathcal O_K$ (Definition 13.1.3), and $z_1, \dots, z_n, \theta \in R$.
 

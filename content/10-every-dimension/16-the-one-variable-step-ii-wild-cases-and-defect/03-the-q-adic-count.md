@@ -26,7 +26,9 @@ The expansion exists and is unique because $X^q - a$ is monic: divide $\psi$ by 
 
 **Theorem 16.3.2 ($q$-adic count).** Let $\psi \in F[X]$, $\psi \ne 0$, with $q$-adic expansion $\sum_kP_k(X^q - a)^k$, and let $r > 0$. Assume that every root $\tau$ of every nonzero $P_k$ satisfies $\lvert\tau - b_0\rvert > r$. Then the number of roots of $\psi$ in the closed disc $D(b_0, r)$, counted with multiplicity, is $q\,m(\psi, a, r)$. Also, for every $k$ there is $n_k \in F$, the constant term of $P_k^q$ as a polynomial in $X^q - a$, with $P_k(b_0)^q = n_k$; in particular $\lvert P_k(b_0)\rvert = \lvert n_k\rvert^{1/q}$.
 
-Node: SG0V101607 · Lean: none
+Node: SG0V101607 · Lean: `Singularity.Monomialization.card_roots_filter_absVal_sub_le`
+
+Lean: the last claim, $P_k(b_0)^q \in F$, is `Singularity.Monomialization.exists_aeval_pow_eq`.
 
 *Proof.* Substitute $X = b_0 + Z$. In characteristic $p$,
 
@@ -62,7 +64,9 @@ The hypothesis on the roots of the $P_k$ is exactly what a minimal power approxi
 
 (b) There is $r_0 < \rho$ such that for every $r$ with $\max(r_0, \lvert U^q - a\rvert^{1/q}) \le r < \rho$ the number of roots of $\psi$ in the open disc $D^-(U, \rho)$, with multiplicity, is $q\,m(\psi, a, r)$. In particular, if $(F, U)$ is a state and $\rho$ is attained, then $\operatorname{pot}(F, U, \psi) = q\,m(\psi, a, r)$ for these $r$.
 
-Node: SG0V101608 · Lean: none
+Node: SG0V101608 · Lean: `Singularity.Monomialization.IsMinimalPowerApproximation.exists_pot_eq`
+
+Lean: part (a) is `Singularity.Monomialization.IsMinimalPowerApproximation.card_roots_filter_le_eq`, and the count in the open disc $D^-(U, \rho)$ of part (b) is `Singularity.Monomialization.IsMinimalPowerApproximation.exists_card_roots_filter_lt_eq`.
 
 *Proof.* (a) $\lvert U - b_0\rvert = \lvert U^q - a\rvert^{1/q} \le r$, so the discs $D(U, r)$ and $D(b_0, r)$ coincide. Let $\tau$ be a root of a nonzero $P_k$. Then $[F^h(\tau) : F^h] \le \deg P_k < q$, and Proposition 15.3.7(1) gives $\lvert U - \tau\rvert \ge \rho > r \ge \lvert U - b_0\rvert$; hence $\lvert\tau - b_0\rvert = \lvert U - \tau\rvert > r$. Theorem 16.3.2 applies.
 

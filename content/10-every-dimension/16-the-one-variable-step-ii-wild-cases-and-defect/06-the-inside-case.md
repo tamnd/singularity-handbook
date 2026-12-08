@@ -56,7 +56,7 @@ To choose the coordinate to exchange we use a chart of $F$ and its logarithmic d
 
 Node: SG0V10160Q · Lean: none
 
-Lean: part (a), `Singularity.Monomialization.IsExchangeDirection`, for a regular local chart; over a perfect field $k$ an exchange direction exists, `Singularity.Monomialization.exists_isExchangeDirection_normalizedApprox`. Parts (b) to (d) are not in Lean.
+Lean: part (a) is `Singularity.Monomialization.IsExchangeDirection`, for a regular local chart, and over a perfect field $k$ an exchange direction exists, `Singularity.Monomialization.exists_isExchangeDirection_normalizedApprox`. For $F = k(z)$, part (b) is `Singularity.Monomialization.insideExchangedField`, with $l'_i(z_i) = F(U)$, `Singularity.Monomialization.adjoin_insert_insideExchangedField`, part (c) is `Singularity.Monomialization.exchangePoly`, with $\psi(U) = \Phi_i(z_i)/D(z)$, `Singularity.Monomialization.eval_eq_aeval_exchangePoly_div`, and part (d) is `Singularity.Monomialization.IsExchangePoint`, which exists when the numerator $A - T^qB$ is not constant, `Singularity.Monomialization.exists_isExchangePoint`. That $z_i$ is transcendental over $l'_i$ and that the numerator is not constant are not in Lean.
 
 The definition needs some checks. An exchange direction exists, because $\tilde a \notin F^p$ by property (4), so some $d_j(\tilde a)$ is nonzero. For (b), the field $F(T) = F(U) = l(a)(U)$ is generated over $k$ by the $d + 1$ elements $z_1, \dots, z_d, T$ and has transcendence degree $d + 1$; so these elements are algebraically independent. Hence $l'_i$ has transcendence degree $d$, $z_i$ is transcendental over $l'_i$, and $l'_i(z_i) = F(U)$. For (c), $c$, $b$ and the coefficients of $\psi$ lie in $k(z)$, so $\psi(c + bT)$ is a polynomial in $T$ with coefficients in $k(z)$, and a common denominator $D$ gives $N$. The factor $D(z)$ is an element of the base $F$; only $\Phi_i(z_i)$ involves $U$. For (d), write $\tilde a(z_1, \dots, Y, \dots, z_d) = A(Y)/B(Y)$ with $A, B$ polynomials over $k(z_j : j \ne i)$. Since $d_i(\tilde a) \ne 0$, the function $A/B$ is not constant. The numerator $A - T^qB$ of $A/B - T^q$ is then a nonconstant polynomial over $l'_i$: its coefficients are $A_n - T^qB_n$, and since $T^q$ is transcendental over $k(z)$ they are all constant in $Y$ only if $A$ and $B$ both are, which would make $A/B$ constant. So zeros exist in the algebraically closed field $\Omega$, and an exchange point is algebraic over $l'_i$.
 
@@ -78,9 +78,9 @@ $$p\,\mathrm{pot}(l', U', \psi') \le q\,\mathrm{pot}(l', U', \psi') \le qm = \ma
 
 If also $|U'| < 1$ and the first measure entry $n = 2\,\mathrm{pot}(l, U, \psi) + [\,|U| = 1\,]$ is positive, then the first measure entry $2\,\mathrm{pot}(l', U', \psi')$ of $(l', U', \psi')$ is less than $n$.
 
-Node: SG0V10160R · Lean: `Singularity.Monomialization.pot_chain_of_pot_eq_mul`
+Node: SG0V10160R · Lean: `Singularity.Monomialization.IsMinimalPowerApproximation.exists_pot_chain`
 
-Lean: with the count $\mathrm{pot}(l(a), U, \psi) = qm$ of Corollary 16.3.3(b) as a hypothesis. The last claim is `Singularity.Monomialization.fst_measure_lt_of_pot_eq_mul`.
+Lean: the last claim is `Singularity.Monomialization.IsMinimalPowerApproximation.exists_fst_measure_lt`.
 
 *Proof.* As noted at the start of the section, $(F, U)$ is a state, $\mathrm{dist}(U, F) = \delta$, and $(a, j)$ is a minimal power approximation of $U$ over $F$ with $j \ge 1$. Since $\delta$ is attained in $F$, Corollary 16.3.3(b) gives $\mathrm{pot}(F, U, \psi) = qm$ for every $r$ in its range; in particular $m$ does not depend on $r$ there. Proposition 15.1.5(d) gives $\mathrm{pot}(F, U, \psi) \le \mathrm{pot}(l, U, \psi)$. The other inequalities follow from $p \le q$ and $\mathrm{pot}(l', U', \psi') \le m$. For the last statement put $\pi = \mathrm{pot}(l, U, \psi)$ and $d' = \mathrm{pot}(l', U', \psi')$, so that $p\,d' \le \pi$. If $\pi \ge 1$, then $2d' \le p\,d' \le \pi < 2\pi \le n$. If $\pi = 0$, then $d' = 0$ and $2d' = 0 < n$. $\square$
 
