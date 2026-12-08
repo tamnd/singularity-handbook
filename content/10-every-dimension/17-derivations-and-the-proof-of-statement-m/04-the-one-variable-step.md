@@ -82,7 +82,7 @@ For $n = 1$ the corollary assumes nothing, since there are no $d$ with $1 \le d 
 | step in case W-in | Statement X (Statement 16.6.4) | Theorem 17.3.2 |
 | $\mathrm{OV}_d$ | Theorem 17.4.1, with Proposition 14.3.5 and Lemma 13.2.5 | Theorem 14.4.1(ii) |
 | terminal pairs, some derivation unbounded | Theorem 17.2.3 | Theorem 14.4.1(iii) |
-| terminal pairs, all derivations bounded | Statement T (Statement 17.2.9) | Theorem 14.4.1(iii) |
+| terminal pairs, all derivations bounded | Statement T (Statement 17.2.9); Corollary 17.2.14 in transcendence degree $\le 3$ | Theorem 14.4.1(iii) |
 | $\mathrm{LM}_m(\Omega)$, $m \le n$ | Theorem 14.4.1, Corollary 14.4.2 | Theorem 17.5.1 |
 
 The chart refines the induction tree of Figure 14.4.1: each edge of the tree is labelled with the result that supplies it. Three rows are Statements; every other row is a result proved in Chapters 13 to 17.
