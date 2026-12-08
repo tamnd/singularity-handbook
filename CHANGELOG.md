@@ -4,6 +4,13 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.9] - 2026-12-08
+
+### Changed
+
+- Volume 10, Chapters 14 to 17: the Lean status follows singularity-lean v0.11.8. Lemmas 15.1.3, 15.1.4, 15.2.4, 15.5.1, 17.1.2, 17.1.4 and 17.3.1 and Proposition 15.1.5 are proved in Lean and no longer highlighted. Theorems 17.2.3, 17.3.2 and 17.4.1 are proved in Lean from named hypotheses. The Statements and cited theorems of the four chapters that Lean states are marked stated, and Lean lines name what Lean proves of the other results.
+- Volumes 4 and 9: the printed numbers of remarks and examples follow the source order.
+
 ## [0.15.8] - 2026-12-08
 
 ### Changed
