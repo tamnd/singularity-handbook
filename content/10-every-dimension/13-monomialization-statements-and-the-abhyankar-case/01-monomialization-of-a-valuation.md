@@ -187,6 +187,8 @@ The proof used the monomial denominators only through $A \subseteq R_C$, and it 
 
 Node: SG0V10130B · Lean: none
 
+Lean: with Statement $\mathrm M_n(k)$, in the weaker form `Singularity.RankOneMonomializationOver`, as the hypothesis in place of LM in $\Omega$, `Singularity.RankOneMonomializationOver.hasLocalUniformization`, with the affine model `Singularity.exists_isAffineModel_subset_of_mem`.
+
 *Proof.* Let $|\cdot|_V$ be as in Step 1 of the proof of Theorem 13.1.11. It is nontrivial, since $V$ has rank one. By Proposition 13.1.10(a) there is an isometric $k$-embedding $\sigma$ of $(K, |\cdot|_V)$ into $\Omega$, and $\sigma(K)$ is a function field in $\Omega$ of transcendence degree at most $n$; it has LM by hypothesis, and by Proposition 13.1.10(b) so has $(K, |\cdot|_V)$. Choose nonzero generators $\gamma_1, \dots, \gamma_m$ of $K$ as a field over $k$, and for each $i$ let $\gamma'_i$ be $\gamma_i$ if $\gamma_i \in V$ and $\gamma_i^{-1}$ otherwise; then $\gamma'_i \in V$ because $V$ is a valuation ring. The ring $A = k[S, \gamma'_1, \dots, \gamma'_m]$ is a finitely generated $k$-subalgebra of $V$ with fraction field $K$. Theorem 13.1.11 with this $A$ and $\Psi = \emptyset$ gives $B \supseteq A \supseteq S$ with the required properties. $\square$
 
 With a nonempty $\Psi$ the same argument gives more: the elements of $\Psi$ become monomials in a regular system of parameters, which is the embedded form of local uniformization used in Section 13.5.

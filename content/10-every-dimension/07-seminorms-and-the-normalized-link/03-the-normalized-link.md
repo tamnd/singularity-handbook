@@ -94,7 +94,7 @@ In particular this holds for every model of a pair.
 
 Node: SG0V10070G · Lean: none
 
-Lean: part (3) for a model of a pair, for the topology given by the norms of ideal sheaves, `Singularity.IsModel.comapHomeomorph`, with `Singularity.IsModel.comap_bijective`. Parts (1) and (2) are not in Lean.
+Lean: parts (1) to (3) for the topology given by the norms of ideal sheaves: (1) `Singularity.BethPoint.comapHomeomorph`, for a model `Singularity.IsModel.bethHomeomorph`; (2) `Singularity.BethPoint.idealNorm_comap`, for any morphism; (3) `Singularity.IsModel.comapHomeomorph` with `Singularity.IsModel.comap_bijective`. That this topology is the topology of the book is not proved.
 
 *Proof.* Put $U = X \setminus V(\pi)$ and $U' = p^{-1}(U) = W \setminus V(\pi\mathcal O_W)$, and let $q \colon U' \to U$ be the isomorphism induced by $p$. The scheme $W$ is separated and of finite type over $k$, being proper over $X$.
 
@@ -119,6 +119,8 @@ $$B = \{w \in X^\beth : 0 < \lvert\pi\rvert_w < 1\} = \operatorname{red}_X^{-1}(
 4. If $(X, \pi)$ is a pair, then $\operatorname{red}_X(\mathcal L(X, \pi)) = V(\pi)$: every point of the boundary is the centre of a point of the link.
 
 Node: SG0V10070H · Lean: none
+
+Lean: parts (1) to (3) on $X^\beth$, for the topology given by the norms of ideal sheaves: (1) `Singularity.BethPoint.rpowPos`, with `Singularity.BethPoint.rpowPos_centre`, `Singularity.BethPoint.idealNorm_rpowPos` and `Singularity.BethPoint.continuous_rpowPos`; (2) `Singularity.BethPoint.mem_band_iff`; (3) `Singularity.BethPoint.rpowPos_mem_band`, `Singularity.BethPoint.existsUnique_rpowPos_mem_link` and the retraction `Singularity.BethPoint.linkRetraction`, with `Singularity.BethPoint.continuous_linkRetraction` and `Singularity.BethPoint.linkRetraction_toBethPoint`. The points of $X^{\mathrm{an}}$ outside $X^\beth$ and part (4) are not in Lean.
 
 *Proof.* (1) The valuation ring of $\lvert\cdot\rvert_w^t$ on $\kappa(\xi_w)$ is the same as that of $\lvert\cdot\rvert_w$, and so is its maximal ideal $\{\lvert\cdot\rvert < 1\}$. The definition of $X^\beth$ and of the centre involve only this valuation ring, so the first two claims hold. The third follows from Proposition 7.1.6, since $\max_i\lvert f_i\rvert^t = (\max_i\lvert f_i\rvert)^t$. For continuity, the preimage of $V^{\mathrm{an}}$ is $\mathbb R_{>0} \times V^{\mathrm{an}}$, and on it $(t, w) \mapsto \lvert f\rvert_{w^t} = \lvert f\rvert_w^t$ is continuous for $f \in \mathcal O_X(V)$, because $(s, t) \mapsto s^t$ is continuous on $[0, \infty) \times (0, \infty)$.
 

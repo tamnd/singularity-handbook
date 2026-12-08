@@ -128,7 +128,7 @@ Every computation with Statement C needs flows on fields of the form $K(u)$, and
 
 Node: SG0V102105 · Lean: none
 
-Lean: part (a), `Singularity.Charts.IsGaussTuple.sumElim`, `Singularity.Charts.IsGaussTuple.of_sumElim` and `Singularity.Charts.IsGaussTuple.of_sumElim_henselization`. Parts (b) to (d) are not in Lean.
+Lean: part (a), `Singularity.Charts.IsGaussTuple.sumElim`, `Singularity.Charts.IsGaussTuple.of_sumElim` and `Singularity.Charts.IsGaussTuple.of_sumElim_henselization`, and part (d), `Singularity.Charts.image_chartHensel_eq_of_le_localRing`. Parts (b) and (c) are not in Lean.
 
 *Proof.* (a) Write a polynomial over $F$ as $P = \sum_e Q_e(Y)Z^e$ with $Q_e = \sum_d P_{d,e}Y^d \in F[Y]$. Since $a$ is Gauss over $F(b)$ and $b$ is Gauss over $F$,
 $$|P(b, a)| = \max_e|Q_e(b)|\,c'^e = \max_e\max_d|P_{d,e}|\,c^dc'^e,$$

@@ -16,7 +16,9 @@ Throughout, $\hat\Omega$ is the field of Definition 5.2.2, with $\lvert a\rvert 
 
 **Definition 5.3.1 (Newton polygon, Gauss norm).** Let $f = \sum_{i=0}^na_iT^i \in \hat\Omega[T]$ be nonzero. The *Newton polygon* $\operatorname{NP}(f)$ is the lower boundary of the convex hull of the points $(i, v(a_i))$ with $a_i \ne 0$ in $\mathbb R^2$. For a real number $r > 0$, the *Gauss norm* of $f$ at radius $r$ is $$\lVert f\rVert_r = \max_i\lvert a_i\rvert r^i,$$ and $I_r(f)$ and $i_r(f)$ denote the largest and the smallest index $i$ with $\lvert a_i\rvert r^i = \lVert f\rVert_r$. We write $\lVert f\rVert = \lVert f\rVert_1$, and $\lVert f\rVert_0 = \lvert a_0\rvert$.
 
-Node: SG0V10050D · Lean: none
+Node: SG0V10050D · Lean: `Singularity.Monomialization.IsNewtonEdge`
+
+Lean: an edge of the Newton polygon is `Singularity.Monomialization.IsNewtonEdge`, the Gauss norm is `Singularity.Monomialization.gaussNorm`, and $I_r$ and $i_r$ are `Singularity.Monomialization.gaussIndex` and `Singularity.Monomialization.gaussIndexMin`; the edges are read off the Gauss norms by `Singularity.Monomialization.isNewtonEdge_iff`.
 
 The Newton polygon reads off the absolute values of the roots without solving, and the Gauss norm does the same one radius at a time. The two are related as follows. For $\sigma \in \mathbb R$ and $r = e^{-\sigma}$ we have $-\log(\lvert a_i\rvert r^i) = v(a_i) + i\sigma$. So the indices $i$ with $\lvert a_i\rvert r^i = \lVert f\rVert_r$ are those for which $(i, v(a_i))$ lies on the lowest line of slope $-\sigma$ that meets the point set, the supporting line of slope $-\sigma$. All points lie on or above it, the lower convex hull meets it in the segment from abscissa $i_r(f)$ to abscissa $I_r(f)$, and this segment is an edge of $\operatorname{NP}(f)$ of slope $-\sigma$ when $i_r(f) < I_r(f)$, and a vertex otherwise. Every edge of $\operatorname{NP}(f)$ arises in this way.
 
@@ -44,7 +46,9 @@ Two facts are used without comment. Every point of a disc is a centre: if $b \in
 
 (d) For every $u \in \hat\Omega$, $\lvert f(u)\rvert \le \lVert f\rVert_{\lvert u\rvert}$. If $f = c\prod_{i=1}^n(T - \tau_i)$ and $\lvert u - \tau_i\rvert = \max(\lvert u\rvert, \lvert\tau_i\rvert)$ for all $i$, then $\lvert f(u)\rvert = \lVert f\rVert_{\lvert u\rvert}$.
 
-Node: SG0V10050F · Lean: none
+Node: SG0V10050F · Lean: `Singularity.Monomialization.card_roots_filter_le`
+
+Lean: over any valued field, for polynomials that split: (a) `Singularity.Monomialization.gaussNorm_mul`, `Singularity.Monomialization.gaussIndex_mul` and `Singularity.Monomialization.gaussIndexMin_mul`; (b) `Singularity.Monomialization.card_roots_filter_le` and `Singularity.Monomialization.card_roots_filter_lt`; (c) `Singularity.Monomialization.IsNewtonEdge.card_roots`, with `Singularity.Monomialization.exists_isNewtonEdge`; (d) `Singularity.Monomialization.valuation_eval_le_gaussNorm` and `Singularity.Monomialization.valuation_eval_eq_gaussNorm`.
 
 Part (d) is the form in which Gauss norms are used for states in Part IV, and (b) is the zero count used there. Part (c) is the classical theorem on Newton polygons (compare [Neu, Chapter II, Proposition 6.3]); here it follows from the Gauss lemma.
 

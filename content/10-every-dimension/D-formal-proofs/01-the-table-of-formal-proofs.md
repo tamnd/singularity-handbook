@@ -89,14 +89,14 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Theorem 5.2.4 | SG0V10050A | `Singularity.Monomialization.KaplanskyUniqueness` | stated |
 | Theorem 5.2.5 | SG0V10050B | none | missing |
 | Theorem 5.2.6 | SG0V10050C | none | missing |
-| Theorem 5.3.3 | SG0V10050F | none | missing |
+| Theorem 5.3.3 | SG0V10050F | `Singularity.Monomialization.card_roots_filter_le` | proved |
 | Theorem 5.3.4 | SG0V10050G | none | missing |
 | Theorem 5.3.5 | SG0V10050H | none | missing |
 | Theorem 5.3.6 | SG0V10050J | none | missing |
 | Theorem 5.3.7 | SG0V10050K | none | missing |
 | Theorem 5.4.2 | SG0V10050N | `Singularity.isAdditivePoly_iff_isPPolynomial`, `Singularity.prod_X_sub_C_mem_lifts` | proved |
-| Theorem 5.4.4 | SG0V10050Q | none | missing |
-| Theorem 5.4.5 | SG0V10050R | none | missing |
+| Theorem 5.4.4 | SG0V10050Q | `Singularity.IsPPolynomial.image_closedDisc` | proved |
+| Theorem 5.4.5 | SG0V10050R | `Singularity.AdditiveSeries.ConvergesOn.image_closedDisc` | proved |
 | Theorem 6.1.3 | SG0V100602 | none | missing |
 | Proposition 6.1.4 | SG0V100603 | none | missing |
 | Proposition 6.1.5 | SG0V100604 | none | missing |
@@ -152,7 +152,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 8.1.4 | SG0V100805 | none | missing |
 | Corollary 8.1.6 | SG0V100806 | none | missing |
 | Corollary 8.1.7 | SG0V100807 | none | missing |
-| Proposition 8.1.10 | SG0V100808 | none | missing |
+| Proposition 8.1.10 | SG0V100808 | `Singularity.NormalOneBlowupInDim.oneBlowupInDim` | proved |
 | Proposition 8.2.2 | SG0V10080A | none | missing |
 | Lemma 8.2.4 | SG0V10080B | none | missing |
 | Lemma 8.4.4 | SG0V10080K | none | missing |
@@ -203,7 +203,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 11.3.2 | SG0V10110J | none | missing |
 | Proposition 11.3.3 | SG0V10110K | none | missing |
 | Proposition 11.3.6 | SG0V10110P | `Singularity.LinkFrame.FrameSystem.hasGlobalR` | proved |
-| Proposition 11.4.1 | SG0V10110Q | `Singularity.LinkFrame.FrameSystem.localBoxAt_of_hasPropertyRAt` | proved |
+| Proposition 11.4.1 | SG0V10110Q | none | missing |
 | Proposition 12.1.2 | SG0V101202 | none | missing |
 | Theorem 12.1.3 | SG0V101203 | `Singularity.ToricResolutionOfLogRegular` | stated |
 | Proposition 12.1.4 | SG0V101204 | none | missing |
@@ -212,7 +212,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Lemma 12.2.4 | SG0V101207 | none | missing |
 | Lemma 12.2.5 | SG0V101208 | `Singularity.IsBlowup.of_mul` | proved |
 | Proposition 12.2.6 | SG0V101209 | `Singularity.OneBlowup.strongResolution_of_resolution_X1` | proved from named hypotheses |
-| Theorem 12.3.1 | SG0V10120A | none | missing |
+| Theorem 12.3.1 | SG0V10120A | `Singularity.HasGlobalRTrivialFrames.oneBlowupMonomial` | proved from named hypotheses |
 | Lemma 12.3.2 | SG0V10120B | none | missing |
 | Lemma 12.3.3 | SG0V100802 | none | missing |
 | Lemma 13.1.8 | SG0V101307 | none | missing |
@@ -267,8 +267,8 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Lemma 15.5.2 | SG0V10150S | `Singularity.Monomialization.resolvingChartsExist_of_adjoin` | proved from named hypotheses |
 | Theorem 15.5.3 | SG0V10150T | none | missing |
 | Proposition 16.1.3 | SG0V101603 | none | missing |
-| Theorem 16.2.1 | SG0V101604 | none | missing |
-| Corollary 16.2.3 | SG0V101605 | none | missing |
+| Theorem 16.2.1 | SG0V101604 | `Singularity.Monomialization.levelZeroDependence_tfae` | proved from named hypotheses |
+| Corollary 16.2.3 | SG0V101605 | `Singularity.Monomialization.exists_isPowerApproximant_iff_isOpenDiscWitness` | proved from named hypotheses |
 | Theorem 16.3.2 | SG0V101607 | none | missing |
 | Corollary 16.3.3 | SG0V101608 | none | missing |
 | Theorem 16.4.2 | SG0V10160A | `Singularity.Monomialization.isThickValuation_tfae` | proved |
@@ -387,18 +387,18 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 2 | 4 | 0 | 0 | 0 | 4 |
 | 3 | 22 | 4 | 0 | 1 | 17 |
 | 4 | 22 | 3 | 2 | 0 | 17 |
-| 5 | 15 | 1 | 0 | 1 | 13 |
+| 5 | 15 | 4 | 0 | 1 | 10 |
 | 6 | 27 | 2 | 1 | 0 | 24 |
 | 7 | 24 | 4 | 0 | 0 | 20 |
-| 8 | 13 | 1 | 1 | 0 | 11 |
+| 8 | 13 | 2 | 1 | 0 | 10 |
 | 9 | 18 | 1 | 0 | 1 | 16 |
 | 10 | 14 | 10 | 0 | 0 | 4 |
-| 11 | 11 | 4 | 1 | 0 | 6 |
-| 12 | 11 | 2 | 1 | 1 | 7 |
+| 11 | 11 | 3 | 1 | 0 | 7 |
+| 12 | 11 | 2 | 2 | 1 | 6 |
 | 13 | 23 | 6 | 0 | 3 | 14 |
 | 14 | 12 | 2 | 0 | 0 | 10 |
 | 15 | 16 | 6 | 2 | 2 | 6 |
-| 16 | 12 | 2 | 0 | 0 | 10 |
+| 16 | 12 | 2 | 2 | 0 | 8 |
 | 17 | 18 | 7 | 2 | 0 | 9 |
 | 18 | 13 | 7 | 0 | 0 | 6 |
 | 19 | 10 | 2 | 0 | 0 | 8 |
@@ -408,4 +408,4 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 23 | 15 | 6 | 3 | 0 | 6 |
 | 24 | 11 | 3 | 0 | 4 | 4 |
 | 25 | 3 | 0 | 1 | 0 | 2 |
-| all | 362 | 87 | 24 | 16 | 235 |
+| all | 362 | 90 | 27 | 16 | 229 |
