@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.11] - 2026-12-08
+
+### Changed
+
+- Volume 10, Chapters 18 to 21: the Lean status follows singularity-lean v0.11.8. Lemmas 18.2.3, 18.3.3, 18.3.5, 18.3.7, 18.3.8, 20.2.8 and 20.3.3 and Propositions 18.4.1 and 20.4.3 are proved in Lean and no longer highlighted. Corollary 21.1.5 is proved in Lean from Statement C. Theorem 19.2.5 and the statements and questions of Chapters 19 and 21 are stated in Lean, and Lean lines name what Lean proves of the other results of the four chapters.
+
 ## [0.15.10] - 2026-12-08
 
 ### Changed
