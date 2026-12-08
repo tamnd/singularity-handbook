@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.17] - 2026-12-08
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.11. Theorem 17.2.3 is proved from Proposition 17.2.2 alone, and Theorem 17.1.6 is marked partial: Lean proves both of its claims, but not the explicit constant $B_i$, and the named statement it showed before is gone. Definition 5.4.1 names its Lean definition. The Lean lines of 5.4.2, 6.2.10, 6.2.11, 17.4.2, 18.2.4, 20.1.3, 20.2.5 and 22.3.1 name the new partial Lean results; these results stay highlighted.
+
 ## [0.15.16] - 2026-12-08
 
 ### Changed
