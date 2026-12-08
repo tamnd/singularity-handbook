@@ -62,9 +62,9 @@ The local statements of Section 8.3 were formulated with Definition 8.4.1 in vie
 
 A *positive answer* to Question 8.4.3 for $k$ and $n$ is a positive answer to (a), (b) and (c) for all such $A$ and $w$: every link frame $A$ over $k$ with $n(A) \le n$ has property (R) at every valuative point of $\mathcal L(A)$.
 
-Node: SG0V10080J · Lean: `Singularity.PropertyRAtOfLinkInputsFFiniteInDim`
+Node: SG0V10080J · Lean: `Singularity.ChartNearFibreOfLinkInputsFFiniteInDim`
 
-Lean: (R2) for $i = 0$ is `Singularity.LinkFrame.chartsOverBoxesAtDepth_zero`, and (R3) in codimension 0 is `Singularity.LinkFrame.newFlowAt_of_codim_nonpos` and `Singularity.LinkFrame.newFlowAt_of_m_eq_zero`.
+Lean: parts (a), (b) and (c) are stated as `Singularity.ChartNearFibreOfLinkInputsFFiniteInDim`, `Singularity.ChartsOverBoxesOfLinkInputsFFiniteInDim` and `Singularity.NewFlowOfLinkInputsFFiniteInDim`.
 
 The book does not answer the question. The intended argument has five steps. Steps 1 and 2 are proved. Step 3 is about part (c), Step 4 about part (a) and Step 5 about part (b), and for each of them we say what is proved and which part of the question remains open.
 
@@ -112,7 +112,7 @@ For the trivial frame the level fibres are points. This is the case in which the
 
 **Lemma 8.4.5 (the level fibre of a point).** Let $A$ be a link frame with the trivial torus and the empty chain. Then $\operatorname{Fib}(w) = \{w\}$ for every $w \in \mathcal L(A)$.
 
-Node: SG0V10080M · Lean: none
+Node: SG0V10080M · Lean: `Singularity.LinkFrame.levelFibre_eq_singleton`
 
 *Proof.* With the trivial torus every coherent ideal is $T$-stable, and with the empty chain the condition on the flows is empty. So the stable ideals on $X$ are the coherent ideals $J$ with $\pi \subseteq \sqrt J$, that is, with $V(J) \subseteq V(\pi)$. If $w' \in \operatorname{Fib}(w)$, then $|J|_{w'} = |J|_w$ for all of them, and $w' = w$ by the separation theorem (Theorem 7.3.7). $\square$
 
@@ -164,7 +164,7 @@ The second result produces the input of Lemma 8.4.7 from local monomialization (
 
 Node: SG0V10080R · Lean: none
 
-Lean: only the weaker forms `Singularity.LinkFrame.exists_controlsAt_of_hasChartsAt`, which takes the charts of part (1) as a hypothesis, and `Singularity.LinkFrame.chartNearFibreAt_of_hasClosedChartsAt`, which assumes Proposition 7.3.8(1) and Lemma 8.4.5.
+Lean: only the forms that take the charts as hypotheses, `Singularity.LinkFrame.exists_controlsAt_of_hasChartsAt` and `Singularity.LinkFrame.chartNearFibreAt_of_hasClosedChartsAt`.
 
 *Proof.* Part 1. Let $x$ be the centre of $w$ on $X$ and $U = \operatorname{Spec} B$ an affine open neighbourhood of $x$ with $\pi B = hB$. Then $B$ is an affine model in $\mathcal O_w$ (Definition 8.3.1). The ideal $J$ contains a power of $\pi$, so it is nonzero; let $\varphi_1, \dots, \varphi_m \in B$ be nonzero generators of $J$ on $U$. Local monomialization, applied to $B$ and $\Psi = \{h, \varphi_1, \dots, \varphi_m\}$, gives a monomial chart $C = (R; z_1, \dots, z_r; y_1, \dots, y_c; w_1, \dots, w_s)$ of $K$ with monomial denominators over $B$ in which $h$ and every $\varphi_j$ are adapted monomials.
 

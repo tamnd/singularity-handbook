@@ -156,16 +156,16 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 8.2.2 | SG0V10080A | none | missing |
 | Lemma 8.2.4 | SG0V10080B | none | missing |
 | Lemma 8.4.4 | SG0V10080K | none | missing |
-| Lemma 8.4.5 | SG0V10080M | none | missing |
+| Lemma 8.4.5 | SG0V10080M | `Singularity.LinkFrame.levelFibre_eq_singleton` | proved |
 | Lemma 8.4.7 | SG0V10080Q | none | missing |
 | Proposition 8.4.8 | SG0V10080R | none | missing |
 | Theorem 8.5.1 | SG0V10080N | `Singularity.ReductionFFiniteInDim`, `Singularity.oneBlowup_of_propertyRAt` | proved from named hypotheses |
 | Corollary 8.5.2 | SG0V10080P | none | missing |
 | Proposition 9.1.2 | SG0V100902 | none | missing |
 | Theorem 9.1.4 | SG0V100904 | none | missing |
-| Lemma 9.1.5 | SG0V100905 | none | missing |
+| Lemma 9.1.5 | SG0V100905 | `Singularity.taylorCoeffIdeal_eq_span_generators` | proved |
 | Lemma 9.1.6 | SG0V100906 | none | missing |
-| Lemma 9.1.8 | SG0V100907 | none | missing |
+| Lemma 9.1.8 | SG0V100907 | `Singularity.KatoBoundarySections` | stated |
 | Proposition 9.2.2 | SG0V100909 | none | missing |
 | Proposition 9.2.4 | SG0V10090B | none | missing |
 | Proposition 9.2.5 | SG0V10090C | none | missing |
@@ -390,8 +390,8 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 5 | 15 | 0 | 0 | 0 | 15 |
 | 6 | 27 | 2 | 0 | 0 | 25 |
 | 7 | 24 | 1 | 0 | 0 | 23 |
-| 8 | 13 | 0 | 1 | 0 | 12 |
-| 9 | 18 | 0 | 0 | 0 | 18 |
+| 8 | 13 | 1 | 1 | 0 | 11 |
+| 9 | 18 | 1 | 0 | 1 | 16 |
 | 10 | 14 | 10 | 0 | 0 | 4 |
 | 11 | 11 | 3 | 1 | 0 | 7 |
 | 12 | 11 | 1 | 2 | 0 | 8 |
@@ -408,4 +408,4 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 23 | 15 | 0 | 0 | 0 | 15 |
 | 24 | 11 | 3 | 0 | 4 | 4 |
 | 25 | 3 | 0 | 0 | 0 | 3 |
-| all | 362 | 29 | 4 | 7 | 322 |
+| all | 362 | 31 | 4 | 8 | 319 |
