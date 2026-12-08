@@ -296,15 +296,15 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 17.6.2 | SG0V10170R | none | missing |
 | Theorem 17.6.3 | SG0V10170S | none | missing |
 | Corollary 17.6.4 | SG0V10170T | none | missing |
-| Lemma 18.2.3 | SG0V101803 | none | missing |
+| Lemma 18.2.3 | SG0V101803 | `Singularity.map_eq_C_of_perfectRing` | proved |
 | Theorem 18.2.4 | SG0V101804 | none | missing |
 | Corollary 18.2.6 | SG0V101806 | none | missing |
-| Lemma 18.3.3 | SG0V101809 | none | missing |
-| Lemma 18.3.5 | SG0V10180B | none | missing |
+| Lemma 18.3.3 | SG0V101809 | `Singularity.HasseSchmidtMap.isIsometricAt_iff` | proved |
+| Lemma 18.3.5 | SG0V10180B | `Singularity.HasseSchmidtMap.isApproxFlow_radius_iff` | proved |
 | Proposition 18.3.6 | SG0V10180C | none | missing |
-| Lemma 18.3.7 | SG0V10180D | none | missing |
-| Lemma 18.3.8 | SG0V10180E | none | missing |
-| Proposition 18.4.1 | SG0V10180H | none | missing |
+| Lemma 18.3.7 | SG0V10180D | `Singularity.HasseSchmidtMap.IsIsometricAt.approxFlow_iterate` | proved |
+| Lemma 18.3.8 | SG0V10180E | `Singularity.IsApproximateFlow.frobeniusTwist` | proved |
+| Proposition 18.4.1 | SG0V10180H | `Singularity.HasseSchmidtMap.leadingDerivation_ne_zero` | proved |
 | Corollary 18.4.2 | SG0V10180J | none | missing |
 | Proposition 18.4.4 | SG0V10170R | none | missing |
 | Proposition 18.4.5 | SG0V10180K | none | missing |
@@ -313,7 +313,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 19.2.1 | SG0V101903 | none | missing |
 | Proposition 19.2.2 | SG0V101904 | none | missing |
 | Proposition 19.2.4 | SG0V101906 | none | missing |
-| Theorem 19.2.5 | SG0V101907 | none | missing |
+| Theorem 19.2.5 | SG0V101907 | `Singularity.FlowShift` | stated |
 | Theorem 19.2.6 | SG0V101908 | none | missing |
 | Proposition 19.2.9 | SG0V101909 | none | missing |
 | Proposition 19.3.1 | SG0V10190A | none | missing |
@@ -325,18 +325,18 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 20.2.2 | SG0V10200A | none | missing |
 | Proposition 20.2.4 | SG0V10200C | none | missing |
 | Lemma 20.2.6 | SG0V10200E | none | missing |
-| Lemma 20.2.8 | SG0V10200G | none | missing |
+| Lemma 20.2.8 | SG0V10200G | `Singularity.Charts.IsTorusFlow.hasGroupLaw` | proved |
 | Lemma 20.2.9 | SG0V10200H | none | missing |
-| Lemma 20.3.3 | SG0V10200M | none | missing |
+| Lemma 20.3.3 | SG0V10200M | `Singularity.Charts.IsStableAt.toricRefinement` | proved |
 | Lemma 20.3.7 | SG0V10200P | none | missing |
 | Theorem 20.4.1 | SG0V10200Q | none | missing |
 | Proposition 20.4.2 | SG0V101308 | `Singularity.Monomialization.hasLM_of_isTranscendenceBasis` | proved |
-| Proposition 20.4.3 | SG0V10200R | none | missing |
+| Proposition 20.4.3 | SG0V10200R | `Singularity.Charts.HasLMAtAllEmbeddings.image` | proved |
 | Proposition 20.4.4 | SG0V10200S | none | missing |
 | Proposition 20.4.5 | SG0V10200T | none | missing |
 | Proposition 20.4.7 | SG0V10200V | none | missing |
 | Proposition 21.1.3 | SG0V102103 | `Singularity.StableChartFFiniteInDim.perfect` | proved |
-| Corollary 21.1.5 | SG0V102104 | none | missing |
+| Corollary 21.1.5 | SG0V102104 | `Singularity.Charts.radius_pos_of_stableChartOver` | proved from named hypotheses |
 | Lemma 21.1.7 | SG0V102105 | none | missing |
 | Lemma 21.1.8 | SG0V102106 | none | missing |
 | Proposition 21.2.1 | SG0V102107 | none | missing |
@@ -400,12 +400,12 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 15 | 16 | 5 | 0 | 3 | 8 |
 | 16 | 12 | 0 | 0 | 1 | 11 |
 | 17 | 18 | 3 | 3 | 2 | 10 |
-| 18 | 13 | 0 | 0 | 0 | 13 |
-| 19 | 10 | 1 | 0 | 0 | 9 |
-| 20 | 16 | 1 | 0 | 0 | 15 |
-| 21 | 5 | 1 | 0 | 0 | 4 |
+| 18 | 13 | 6 | 0 | 0 | 7 |
+| 19 | 10 | 1 | 0 | 1 | 8 |
+| 20 | 16 | 4 | 0 | 0 | 12 |
+| 21 | 5 | 1 | 1 | 0 | 3 |
 | 22 | 9 | 0 | 0 | 0 | 9 |
 | 23 | 15 | 0 | 0 | 0 | 15 |
 | 24 | 11 | 3 | 0 | 4 | 4 |
 | 25 | 3 | 0 | 0 | 0 | 3 |
-| all | 362 | 47 | 6 | 22 | 287 |
+| all | 362 | 56 | 7 | 23 | 276 |

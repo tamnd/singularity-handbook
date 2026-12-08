@@ -20,6 +20,8 @@ In several variables, $\lVert\sum_Ih_It^I\rVert_\Lambda = \sup_I|h_I|\Lambda^{|I
 
 Node: SG0V101807 · Lean: none
 
+Lean: only one variable, products `Singularity.PowerSeries.gaussNorm_mul_le` and multiplicativity `Singularity.PowerSeries.gaussNorm_mul`.
+
 For a polynomial this is the Gauss norm of Definition 5.3.1. The properties we use are the following.
 
 (i) $K[[t]]_\Lambda$ is a subring of $K[[t]]$, and $\lVert\cdot\rVert_\Lambda$ is an ultrametric norm on it: $\lVert h + h'\rVert_\Lambda \le \max(\lVert h\rVert_\Lambda, \lVert h'\rVert_\Lambda)$, $\lVert ch\rVert_\Lambda = |c|\lVert h\rVert_\Lambda$ for $c \in K$, and $\lVert h\rVert_\Lambda = 0$ only for $h = 0$. It is submultiplicative: the coefficient of $t^n$ in $hh'$ is $\sum_{i+j=n}h_ih'_j$, and $|h_ih'_j|\Lambda^n = |h_i|\Lambda^i\cdot|h'_j|\Lambda^j \le \lVert h\rVert_\Lambda\lVert h'\rVert_\Lambda$. The same holds in several variables.
@@ -38,7 +40,7 @@ A Hasse-Schmidt map $\theta$ does not change the valuation at radius $\Lambda$ i
 $$r(\theta) = \sup\{\Lambda > 0 : |\theta_mg|\,\Lambda^m \le |g| \text{ for all } g \in K \text{ and } m \ge 0\},$$
 with $\sup\emptyset = 0$.
 
-Node: SG0V101808 · Lean: none
+Node: SG0V101808 · Lean: `Singularity.HasseSchmidtMap.radius`
 
 So $\Lambda$ belongs to the set in the definition exactly when $\lVert\theta(g)\rVert_\Lambda = |g|$ for every $g$, that is, when $\theta$ is an isometry of $K$ into $K[[t]]_\Lambda$.
 
@@ -46,7 +48,7 @@ So $\Lambda$ belongs to the set in the definition exactly when $\lVert\theta(g)\
 $$\sigma(\theta) = \sup_{g \ne 0,\ m \ge 1}\Bigl(\frac{|\theta_mg|}{|g|}\Bigr)^{1/m} \in [0, \infty].$$
 Then $S$ is empty if $\sigma(\theta) = \infty$, $S = (0, \infty)$ if $\sigma(\theta) = 0$, and $S = (0, \sigma(\theta)^{-1}]$ otherwise. The case $S = (0, \infty)$ occurs exactly when $\theta$ is the identity. In particular, if $0 < r(\theta) < \infty$, then $r(\theta)^{-1} = \sigma(\theta)$ and $r(\theta) \in S$.
 
-Node: SG0V101809 · Lean: none
+Node: SG0V101809 · Lean: `Singularity.HasseSchmidtMap.isIsometricAt_iff`
 
 *Proof.* The condition for $m = 0$ is an equality, and for $g = 0$ it is empty. For $g \ne 0$ and $m \ge 1$, $|\theta_mg|\Lambda^m \le |g|$ is equivalent to $(|\theta_mg|/|g|)^{1/m} \le \Lambda^{-1}$. So $\Lambda \in S$ if and only if $\sigma(\theta) \le \Lambda^{-1}$, which gives the three cases. Finally $\sigma(\theta) = 0$ means $\theta_m = 0$ for all $m \ge 1$, that is $\theta(g) = g$ for all $g$. $\square$
 
@@ -81,7 +83,7 @@ The next lemma says that (F1) and (F3) together are a statement about the radius
 
 **Lemma 18.3.5 ((F1) and (F3) say: the radius is $\Lambda$ and it is not attained).** For a Hasse-Schmidt map $\theta$ of $K$ and $\Lambda > 0$, conditions (F1) and (F3) hold if and only if $r(\theta) = \Lambda$ and no pair $(g, m)$ with $g \ne 0$ and $m \ge 1$ attains the supremum $\sigma(\theta)$ of Lemma 18.3.3.
 
-Node: SG0V10180B · Lean: none
+Node: SG0V10180B · Lean: `Singularity.HasseSchmidtMap.isApproxFlow_radius_iff`
 
 *Proof.* Write $\sigma = \sigma(\theta)$ and $\sigma_{g,m} = (|\theta_mg|/|g|)^{1/m}$ for $g \ne 0$, $m \ge 1$. Condition (F1) says $\sigma_{g,m} < \Lambda^{-1}$ for all $(g, m)$. Condition (F3) says that for every $\Lambda_1 > \Lambda$ some $\sigma_{g,m} \ge \Lambda_1^{-1}$, that is, $\sigma \ge \Lambda^{-1}$. If both hold, then $\sigma = \Lambda^{-1}$ and no $\sigma_{g,m}$ equals $\sigma$; by Lemma 18.3.3, $r(\theta) = \Lambda$. Conversely, if $r(\theta) = \Lambda$ then $\sigma = \Lambda^{-1}$ by Lemma 18.3.3; non-attainment gives $\sigma_{g,m} < \Lambda^{-1}$, which is (F1), and $\sigma = \Lambda^{-1}$ gives, for each $\Lambda_1 > \Lambda$, some $\sigma_{g,m} > \Lambda_1^{-1}$, which is (F3). $\square$
 
@@ -101,6 +103,8 @@ Write $\theta^{(s)}\theta^{(t)}(g)$ for the series obtained by applying $\theta^
 
 Node: SG0V10180C · Lean: none
 
+Lean: (a) only for series of finite Gauss norm, `Singularity.HasseSchmidtMap.IsIsometricAt.gaussNorm_extendCoeffwise`, (b) is `Singularity.HasseSchmidtMap.gaussNorm_sub_C_lt` and (c) is `Singularity.HasseSchmidtMap.IsIsometricAt.approxFlow_groupLaw_iff`.
+
 *Proof.* (a) The coefficient of $t^0$ in $\theta(g)$ is $g$, and by (F1) the others satisfy $|\theta_mg|\Lambda^m < |g|$; so the supremum is $|g|$. For $h = \sum_Ih_Is^I$, the coefficient of $s^It^m$ in $\theta(h)$ is $\theta_m(h_I)$, and $|\theta_m(h_I)|\Lambda^{|I| + m} \le |h_I|\Lambda^{|I|}$, with equality for $m = 0$; so $\lVert\theta(h)\rVert_\Lambda = \sup_I|h_I|\Lambda^{|I|} = \lVert h\rVert_\Lambda$.
 
 (b) $\lVert\theta(g) - g\rVert_\Lambda = \sup_{m \ge 1}|\theta_mg|\Lambda^m$. By (F4) the terms tend to $0$, so the supremum is a maximum, or $0$, and by (F1) each term is less than $|g|$.
@@ -115,7 +119,9 @@ In words: under (F1) and (F2), $\theta$ is an isometric action of the closed dis
 $$\bigl\lVert\Phi_j(g) - \theta^{(t_1 + \dots + t_j)}(g)\bigr\rVert_\Lambda \le c_0|g| \qquad \text{for all } g \in K.$$
 In particular the $p$-fold composite $\theta^{(t)}\circ\cdots\circ\theta^{(t)}$ satisfies $\lVert\theta^{(t)}\circ\cdots\circ\theta^{(t)}(g) - g\rVert_\Lambda \le c_0|g|$.
 
-Node: SG0V10180D · Lean: none
+Node: SG0V10180D · Lean: `Singularity.HasseSchmidtMap.IsIsometricAt.approxFlow_iterate`
+
+Lean: the p-fold form is `Singularity.IsApproximateFlow.gaussNorm_iterate_sub_C_le`.
 
 *Proof.* For $j = 1$ there is nothing to prove. Suppose the claim holds for $j$, and put $u = t_1 + \dots + t_j$. By definition $\Phi_{j+1}(g) = \sum_l\Phi_j(\theta_lg)\,t_{j+1}^l$. By the induction hypothesis $\Phi_j(\theta_lg) = \theta^{(u)}(\theta_lg) + E_l$ with $\lVert E_l\rVert_\Lambda \le c_0|\theta_lg|$, so
 $$\Phi_{j+1}(g) = \sum_l\theta^{(u)}(\theta_lg)\,t_{j+1}^l + \sum_lE_l\,t_{j+1}^l.$$
@@ -133,9 +139,11 @@ Two operations produce new flows from old ones. Substituting $t^p$ for $t$ keeps
 
 (b) Let $\theta$ satisfy (F1) and (F2) at $\Lambda$ with constant $c_0$, and let $\theta'$ be a Hasse-Schmidt map with $|\theta'_mg - \theta_mg|\,\Lambda^m \le \varepsilon|g|$ for all $g \in K$ and $m \ge 0$, where $\varepsilon < 1$. Then $\theta'$ satisfies (F1) and (F2) at $\Lambda$, with constant $\max(c_0, \varepsilon)$.
 
-Node: SG0V10180E · Lean: none
+Node: SG0V10180E · Lean: `Singularity.IsApproximateFlow.frobeniusTwist`
 
-Node: SG0V10180F · Lean: none
+Lean: the additive case is `Singularity.IsApproximateAdditiveFlow.frobeniusTwist`.
+
+Node: SG0V10180F · Lean: `Singularity.approximateFlow_of_near`
 
 *Proof.* (a) The map $\theta^{[p]}$ is $\theta$ followed by the ring map $t \mapsto t^p$ of $K[[t]]$, so it is a Hasse-Schmidt map. Its coefficients are $\theta^{[p]}_{pm} = \theta_m$ and $\theta^{[p]}_n = 0$ for $p \nmid n$; in particular $\theta^{[p]}_1 = 0$. Put $\Lambda' = \Lambda^{1/p}$. (F1): for $m \ge 1$, $|\theta^{[p]}_{pm}g|\Lambda'^{pm} = |\theta_mg|\Lambda^m < |g|$, and the other coefficients vanish. (F3): if $\Lambda_1 > \Lambda'$, then $\Lambda_1^p > \Lambda$, and (F3) for $\theta$ at $\Lambda_1^p$ gives $g$ and $m$ with $|\theta^{[p]}_{pm}g|\Lambda_1^{pm} = |\theta_mg|(\Lambda_1^p)^m \ge |g|$. (F2): let $a, c \ge 0$. If $a = pm$ and $c = pl$, then by Lucas' theorem $\binom{pm + pl}{pl} \equiv \binom{m+l}{l} \pmod p$, so
 $$\Bigl|\theta^{[p]}_a\theta^{[p]}_cg - \binom{a+c}{c}\theta^{[p]}_{a+c}g\Bigr|\Lambda'^{a+c} = \Bigl|\theta_m\theta_lg - \binom{m+l}{l}\theta_{m+l}g\Bigr|\Lambda^{m+l} \le c_0|g|.$$

@@ -20,7 +20,9 @@ Example 18.1.1 showed that the substitution $g \mapsto g(x + t)$ is a ring homom
 $$\theta_m(gh) = \sum_{i + j = m}\theta_i(g)\theta_j(h) \qquad (g, h \in K,\ m \ge 0).$$
 For variables $t_1, \dots, t_r$, a ring homomorphism $\theta : K \to K[[t_1, \dots, t_r]]$ whose constant term is the identity is a *Hasse-Schmidt map in $r$ variables*.
 
-Node: SG0V101801 · Lean: none
+Node: SG0V101801 · Lean: `Singularity.HasseSchmidtMap`
+
+Lean: the one variable form `Singularity.HasseSchmidtMap`, with the Leibniz formula `Singularity.HasseSchmidtMap.coeff_mul`.
 
 The coefficient $\theta_1$ is a derivation of $K$: the formula for $m = 1$ is the Leibniz rule. So a Hasse-Schmidt map is a derivation together with a coherent choice of higher terms, coherent in the sense that the whole series is multiplicative. Since the constant term of $\theta(g)$ is $g$, the map $\theta$ is injective, and $\theta(g)$ is a unit of $K[[t]]$ for $g \ne 0$. A Hasse-Schmidt map in $r$ variables gives one in one variable by any substitution $t_i \mapsto c_it$ with $c_i \in K$.
 
@@ -34,7 +36,9 @@ The additive group acts on itself by translation, and the translation by $s + t$
 $$\theta_m \circ \theta_l = \binom{m + l}{l}\theta_{m+l} \qquad \text{for all } m, l \ge 0.$$
 Equivalently, $\theta^{(s)} \circ \theta^{(t)} = \theta^{(s + t)}$ as maps $K \to K[[s, t]]$, where $\theta^{(s)}$ is applied coefficientwise to $\theta^{(t)}(g)$: $\theta$ is a coaction of the additive formal group.
 
-Node: SG0V101802 · Lean: none
+Node: SG0V101802 · Lean: `Singularity.HasseSchmidtMap.IsIterative`
+
+Lean: the equivalent form is `Singularity.HasseSchmidtMap.isIterative_iff`.
 
 The equivalence is a comparison of coefficients. For $g \in K$,
 $$\theta^{(s)}\bigl(\theta^{(t)}(g)\bigr) = \sum_l\theta^{(s)}(\theta_lg)\,t^l = \sum_{m, l}\theta_m\theta_l(g)\,s^mt^l, \qquad \theta^{(s+t)}(g) = \sum_n\theta_n(g)(s + t)^n = \sum_{m, l}\binom{m + l}{l}\theta_{m+l}(g)\,s^mt^l.$$
@@ -52,7 +56,9 @@ A ring homomorphism into $K[[t]]$ with constant term the identity cannot move a 
 
 **Lemma 18.2.3 (ring maps fix perfect subfields).** Let $F \subseteq K$ be a perfect subfield and $\theta$ a Hasse-Schmidt map of $K$, in any number of variables. Then $\theta(c) = c$ for every $c \in F$. In particular a Hasse-Schmidt map of a field $K$ containing a perfect field $k$ is $k$-linear.
 
-Node: SG0V101803 · Lean: none
+Node: SG0V101803 · Lean: `Singularity.map_eq_C_of_perfectRing`
+
+Lean: the one variable forms are `Singularity.HasseSchmidtMap.map_perfect` and `Singularity.HasseSchmidtMap.map_smul_of_perfectRing`.
 
 *Proof.* Let $\theta$ have variables $t_1, \dots, t_r$, and let $\mathfrak m = (t_1, \dots, t_r)$. Let $c \in F$ and $e \ge 0$. Since $F$ is perfect, $c = d^{p^e}$ for some $d \in F$. Write $\theta(d) = d + \mu$ with $\mu \in \mathfrak m$. Since the $p^e$-th power map is a ring homomorphism in characteristic $p$,
 $$\theta(c) = \theta(d)^{p^e} = d^{p^e} + \mu^{p^e} \in c + \mathfrak m^{p^e}.$$
@@ -100,6 +106,8 @@ $$\theta_{b,\lambda}(g) = \sum_{m \ge 0}\lambda^mD_B^{(me_b)}(g)\,t^m.$$
 (c) The coefficient of $X_b$ in $T_B$ is the derivation $\partial_b$, and $(\partial_b)_{b \in B}$ is the basis of $\operatorname{Der}(K)$ dual to $B$.
 
 Node: SG0V101806 · Lean: none
+
+Lean: (a) is `Singularity.IsRingPBasis.taylor_comp`, (b) is `Singularity.HasseSchmidtMap.isIterative_of_isRingPBasis`, and the first half of (c) is `Singularity.IsRingPBasis.coeff_single_taylor`.
 
 *Proof.* (a) Both sides are ring maps $K \to K[[X, Y]]$ with constant term the identity: the left side is $T_B$ followed by the coefficientwise extension of $T_B$, the right side is $T_B$ followed by the substitution $X \mapsto X + Y$. Both send $b \in B$ to $b + X_b + Y_b$, the left side because $T_B^{(Y)}(b + X_b) = b + Y_b + X_b$. By the uniqueness in Theorem 18.2.4, with $2|B|$ variables, they are equal. The coefficient of $X^IY^J$ is $D_B^{(J)}D_B^{(I)}(g)$ on the left and $\binom{I + J}{I}D_B^{(I+J)}(g)$ on the right. This is Theorem 3.3.5(b).
 

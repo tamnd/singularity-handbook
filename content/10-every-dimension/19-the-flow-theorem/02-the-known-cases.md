@@ -84,7 +84,9 @@ The next theorem is the transfer between ground fields announced in Remark 19.1.
 
 **Theorem 19.2.5 (dimension shift).** Let $F$ be a perfect field and $k \supseteq F$ a field finitely generated over $F$, with $r = \operatorname{trdeg}_Fk$. For every $m \ge 0$, if $\mathrm F_{m + r}(F)$ holds, then $\mathrm F_m(k)$ holds. In particular $\mathrm F^{\mathrm{perf}}_{m + r}$ implies $\mathrm F_m(k)$.
 
-Node: SG0V101907 · Lean: none
+Node: SG0V101907 · Lean: `Singularity.FlowShift`
+
+Lean: stated as `Singularity.FlowShift`, not proved.
 
 *Proof.* By Theorem 3.2.4(c) and Proposition 3.2.5, $k$ is F-finite with $\operatorname{pdeg}k = r$, so $\mathrm F_m(k)$ makes sense. Let $K/k$ be a function field with $\operatorname{trdeg}_kK \le m$ and $v$ a valuation of $K$ as in Statement F over $k$: nontrivial, of rank one, trivial on $k$, thick, and with $\operatorname{rr}(v) + \operatorname{trdeg}_k\kappa_v < \operatorname{trdeg}_kK$. We check the hypotheses of Statement F over $F$.
 
