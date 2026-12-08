@@ -128,6 +128,8 @@ Every computation with Statement C needs flows on fields of the form $K(u)$, and
 
 Node: SG0V102105 · Lean: none
 
+Lean: part (a), `Singularity.Charts.IsGaussTuple.sumElim`, `Singularity.Charts.IsGaussTuple.of_sumElim` and `Singularity.Charts.IsGaussTuple.of_sumElim_henselization`. Parts (b) to (d) are not in Lean.
+
 *Proof.* (a) Write a polynomial over $F$ as $P = \sum_e Q_e(Y)Z^e$ with $Q_e = \sum_d P_{d,e}Y^d \in F[Y]$. Since $a$ is Gauss over $F(b)$ and $b$ is Gauss over $F$,
 $$|P(b, a)| = \max_e|Q_e(b)|\,c'^e = \max_e\max_d|P_{d,e}|\,c^dc'^e,$$
 which is the first assertion. For the converse, polynomials in $Z$ alone show that $a$ is Gauss over $F$. Let $P = \sum_dP_dY^d$ with $P_d \in F(a)$. Choose $0 \ne D \in F[Z]$ with $DP_d = Q_d(a)$ for polynomials $Q_d \in F[Z]$. Then $D(a)P(b) = \sum_dQ_d(a)b^d$, and the Gauss property of $(b, a)$, applied to $\sum_dQ_d(Z)Y^d$ and grouped by $d$, gives $|D(a)P(b)| = \max_d|Q_d(a)|\,c^d$, because $|Q_d(a)| = \max_e|Q_{d,e}|c'^e$ by the Gauss property of $a$. Dividing by $|D(a)|$ gives $|P(b)| = \max_d|P_d|\,c^d$. Finally let $P_d \in F(a)^h$, not all $0$, and put $\mu = \max_d|P_d|c^d$. Every element of $F(a)^h$ is a limit of elements of $F(a)$, so we can choose $P'_d \in F(a)$ with $P'_d = 0$ if $P_d = 0$ and $|P_d - P'_d|\,c^d < \min(\mu, |P_d|c^d)$ otherwise. Then $|P'_d| = |P_d|$, so $|P'(b)| = \mu$ by the case just proved, and $|P(b) - P'(b)| \le \max_d|P_d - P'_d|\,c^d < \mu$ since $|b^d| = c^d$. Hence $|P(b)| = \mu$.

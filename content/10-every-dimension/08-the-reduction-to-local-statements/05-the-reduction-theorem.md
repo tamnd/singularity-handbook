@@ -32,7 +32,7 @@ The hypotheses of Theorem 8.5.1 make no reference to Statements M, F and C. Prop
 
 Node: SG0V10080P · Lean: none
 
-Lean: only the weaker form `Singularity.oneBlowup_of_statements`, which also assumes the inputs of Theorem 12.3.1 as `Singularity.OneBlowup.OneBlowupInputsFFiniteInDim`. With these and the openness of regular loci, `Singularity.exists_isStrongResolution_of_statements` gives $V(J) \subseteq \operatorname{Sing} X$ in place of equality, and `Singularity.linkPatchingInDim_of_statements` gives Statement P for links.
+Lean: only the weaker form `Singularity.oneBlowup_of_statements`, which also assumes the inputs of Theorem 12.3.1 as `Singularity.OneBlowup.OneBlowupInputs`. With these and the openness of regular loci, `Singularity.exists_isStrongResolution_of_statements` gives $V(J) \subseteq \operatorname{Sing} X$ in place of equality, and `Singularity.linkPatchingInDim_of_statements` gives Statement P for links.
 
 *Proof.* By Definition 8.4.1, property (R) at a point is the conjunction of clauses (R1), (R2) and (R3). So the positive answers to parts (a), (b) and (c) of Question 8.4.3, applied with the three Statements, say that every link frame $A$ over $k$ with $n(A) \le n$ has property (R) at every valuative point. Theorem 8.5.1, with Statement $\mathrm P_n(k)$, gives $\mathrm{OB}_n(k)$, and Corollary 8.1.6 gives the resolution. $\square$
 

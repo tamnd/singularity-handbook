@@ -36,9 +36,9 @@ $$G^T = \{\sigma \in G^Z : w(\sigma a - a) > 0 \text{ for all } a \in \mathcal O
 $$G^V = \{\sigma \in G^Z : w(\sigma a - a) > w(a) \text{ for all } a \in L^\times\}.$$
 Their fixed fields $K^Z \subseteq K^T \subseteq K^V$ are the *decomposition field*, the *inertia field* and the *ramification field*. If $(K, v)$ is henselian, the extension $L/K$ is *tame* if $G^V = 1$, that is, $L = K^V$, and *wild* otherwise.
 
-Node: SG0V10040Q · Lean: none
+Node: SG0V10040Q · Lean: `Singularity.Monomialization.ramificationGroup`
 
-Lean: only $G^V$ and $K^V$, `Singularity.Monomialization.ramificationGroup` and `Singularity.Monomialization.ramificationField`. The groups $G^Z$ and $G^T$ and their fixed fields are not defined in the Lean project.
+Lean: the definition. The groups $G^T$ and $G^V$ are `Singularity.Monomialization.inertiaGroup` and `Singularity.Monomialization.ramificationGroup`, $G^Z$ is the decomposition subgroup of Mathlib, and the fields $K^Z$, $K^T$ and $K^V$ are `Singularity.Monomialization.decompositionField`, `Singularity.Monomialization.inertiaField` and `Singularity.Monomialization.ramificationField`. The inclusions are `Singularity.Monomialization.ramificationGroup_le_inertiaGroup`, `Singularity.Monomialization.inertiaGroup_le_decompositionSubgroup`, `Singularity.Monomialization.decompositionField_le_inertiaField` and `Singularity.Monomialization.inertiaField_le_ramificationField`.
 
 The groups are subgroups of $G$, and $G^V \subseteq G^T$: for $a \in \mathcal O_w$, $w(\sigma a - a) > w(a) \ge 0$. If $(K, v)$ is henselian, then $G^Z = G$. The condition defining $G^V$ says that $\sigma a/a$ has residue $1$ for every $a \ne 0$.
 

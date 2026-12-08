@@ -68,6 +68,8 @@ Lemma 5.1.3 is what makes infinite sums of Hahn series meaningful. A family $(b_
 
 Node: SG0V100504 · Lean: none
 
+Lean: the value group, `Singularity.HahnField.addVal_single`, and the residue field with the residue of an element of value $0$ its constant coefficient, `Singularity.HahnField.residueEquiv` and `Singularity.HahnField.residueEquiv_symm_residue`. That $\operatorname{lc}$ is multiplicative is not stated in Lean.
+
 *Proof.* Step 1: ring structure. The support of $a + b$ lies in $\operatorname{supp} a \cup \operatorname{supp} b$, which is well ordered. In the product, the coefficient of $t^\gamma$ is a sum over the representations $\gamma = \alpha + \beta$ with $\alpha \in \operatorname{supp} a$, $\beta \in \operatorname{supp} b$, which are finitely many by Lemma 5.1.3(a), and $\operatorname{supp}(ab) \subseteq \operatorname{supp} a + \operatorname{supp} b$ is well ordered. Commutativity and distributivity are immediate from the formulas. For associativity, both $(ab)c$ and $a(bc)$ have as coefficient of $t^\gamma$ the sum of $a_\alpha b_\beta c_\delta$ over the triples with $\alpha + \beta + \delta = \gamma$, and these are finitely many by two applications of Lemma 5.1.3(a). The unit is $t^0$.
 
 Step 2: the valuation. Let $a, b \ne 0$, $\alpha_0 = v(a)$, $\beta_0 = v(b)$. A representation $\gamma = \alpha + \beta$ with $\alpha \in \operatorname{supp} a$ and $\beta \in \operatorname{supp} b$ has $\alpha \ge \alpha_0$ and $\beta \ge \beta_0$, so $\gamma \ge \alpha_0 + \beta_0$, with equality only for $(\alpha, \beta) = (\alpha_0, \beta_0)$. Hence $(ab)_\gamma = 0$ for $\gamma < \alpha_0 + \beta_0$ and $(ab)_{\alpha_0 + \beta_0} = a_{\alpha_0}b_{\beta_0} \ne 0$. This proves that $\kappa((t^\Gamma))$ is a domain, that $v(ab) = v(a) + v(b)$, and that $\operatorname{lc}(ab) = \operatorname{lc}(a)\operatorname{lc}(b)$. The inequality $v(a + b) \ge \min(v(a), v(b))$ holds since $\operatorname{supp}(a + b) \subseteq \operatorname{supp} a \cup \operatorname{supp} b$.
@@ -102,7 +104,7 @@ Part (a) gives the field that Section 5.2 needs: every valued field with value g
 
 Node: SG0V100506 · Lean: none
 
-Lean: only the first claim for $\Gamma = \mathbb R$, `Singularity.T5HahnAlgClosed.isAlgClosed_hahnSeries`.
+Lean: part (a), `Singularity.HahnField.isAlgClosed`, and for $\Gamma = \mathbb R$ also `Singularity.T5HahnAlgClosed.isAlgClosed_hahnSeries`. Part (b) is not in Lean.
 
 *Proof.* (a) Write $K = \kappa((t^\Gamma))$ and let $L/K$ be a finite extension. Extend $v$ to a valuation $w$ of $L$ (Theorem 4.1.5). By the fundamental inequality (Theorem 4.4.3) the ramification index $e = (\Gamma_w : \Gamma)$ and the inertia degree $f = [\kappa_w : \kappa]$ are finite. If $\delta \in \Gamma_w$, then $e\delta \in \Gamma$; as $\Gamma$ is divisible there is $\gamma \in \Gamma$ with $e\gamma = e\delta$, and $\gamma = \delta$ since $\Gamma_w$ is torsion free. So $\Gamma_w = \Gamma$. The residue field $\kappa_w$ is a finite extension of the algebraically closed field $\kappa$, so $\kappa_w = \kappa$. Thus $(L, w)/(K, v)$ is immediate, and $L = K$ by Theorem 5.1.5(a). A field without proper finite extensions is algebraically closed.
 
