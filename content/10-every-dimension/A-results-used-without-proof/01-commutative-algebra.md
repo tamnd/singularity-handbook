@@ -90,7 +90,9 @@ In particular every scheme of finite type over a field, and every scheme of fini
 
 **A.1.16 (dominating discrete valuation rings).** Let $R$ be a Noetherian local domain that is not a field. Then there is a discrete valuation ring of the fraction field of $R$ that dominates $R$.
 
-Node: SG0V10A10G · Lean: `Singularity.DominatingDVR`
+Node: SG0V10A10G · Lean: `Singularity.DominatingDVR`, `Singularity.exists_dominating_isDiscreteValuationRing`
+
+Lean: proved, `Singularity.exists_dominating_isDiscreteValuationRing`, whose statement is that of `Singularity.DominatingDVR`; a valuation ring that dominates a Noetherian local domain of dimension at most one is discrete by `Singularity.isDiscreteValuationRing_of_krullDimLE_one`.
 
 *Reference:* [EGA2, (7.1.7)]. *Used in:* Sections 6.2 and 8.2.
 

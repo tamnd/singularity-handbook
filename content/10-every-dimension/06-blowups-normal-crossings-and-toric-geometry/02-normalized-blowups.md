@@ -117,7 +117,7 @@ The next theorem is the bridge between ideals and the points of the link: integr
 
 Node: SG0V10060E · Lean: `Singularity.isIntegralOverIdeal_iff_forall_valuation`
 
-Lean: proved with the cited input A.1.16, `Singularity.DominatingDVR`, as a hypothesis. Without it Lean proves the criterion for all dominating valuation rings, of any rank, `Singularity.isIntegralOverIdeal_iff_forall_valuationSubring`.
+Lean: proved from A.1.16, `Singularity.DominatingDVR`, which Lean proves as `Singularity.exists_dominating_isDiscreteValuationRing`. Without it Lean proves the criterion for all dominating valuation rings, of any rank, `Singularity.isIntegralOverIdeal_iff_forall_valuationSubring`.
 
 Here $\mathcal O_v$ *dominates* $R$ if $R \subseteq \mathcal O_v$ and $\mathfrak m_v \cap R = \mathfrak m_R$. The element $f$ must lie in $R$: for the cusp $R = k[t^2, t^3]_{(t^2, t^3)}$, the element $t \in K$ has $v(t) \ge 0 = v(R)$ for every $v$ dominating $R$, but $t \notin \bar R = R$.
 
@@ -135,7 +135,7 @@ For a scheme $X$ and a valuation $v$ of a function field of $X$, we say that $v$
 
 Node: SG0V10060F · Lean: none
 
-Lean: the second claim with the cited input A.1.16 (`Singularity.DominatingDVR`) as a hypothesis is `Singularity.IsNormalizedBlowup.exists_iso_of_dominatingDVR`. Without it Lean proves both claims for all dominating valuation rings, `Singularity.isIntegralOverIdeal_stalkIdeal_of_hasSameValuations` and `Singularity.IsNormalizedBlowup.exists_iso_of_hasSameValuations`.
+Lean: the second claim from A.1.16 (`Singularity.DominatingDVR`), which Lean proves, is `Singularity.IsNormalizedBlowup.exists_iso_of_dominatingDVR`. Without it Lean proves both claims for all dominating valuation rings, `Singularity.isIntegralOverIdeal_stalkIdeal_of_hasSameValuations` and `Singularity.IsNormalizedBlowup.exists_iso_of_hasSameValuations`.
 
 *Proof.* By property (e) of Definition 6.2.1 it suffices to compare the stalks $\overline{I_x}$ and $\overline{J_x}$ at every $x \in X$. By Theorem 6.2.6 for $R = \mathcal O_{X,x}$, an element $f \in R$ lies in $\overline{I_x}$ if and only if $v(f) \ge v(I_x)$ for all $v$ dominating $R$, if and only if $v(f) \ge v(J_x)$ for all such $v$, if and only if $f \in \overline{J_x}$.
 

@@ -106,7 +106,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 6.1.9 | SG0V100608 | none | missing |
 | Theorem 6.2.4 | SG0V10060C | none | missing |
 | Proposition 6.2.5 | SG0V10060D | none | missing |
-| Theorem 6.2.6 | SG0V10060E | `Singularity.isIntegralOverIdeal_iff_forall_valuation` | proved from named hypotheses |
+| Theorem 6.2.6 | SG0V10060E | `Singularity.isIntegralOverIdeal_iff_forall_valuation` | proved |
 | Corollary 6.2.7 | SG0V10060F | none | missing |
 | Theorem 6.2.8 | SG0V10060G | none | missing |
 | Proposition 6.2.9 | SG0V10060H | none | missing |
@@ -134,7 +134,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 7.2.6 | SG0V10070B | none | missing |
 | Proposition 7.3.4 | SG0V10070F | `Singularity.BethPoint.topology_eq_induced` | proved |
 | Theorem 7.3.5 | SG0V10070G | `Singularity.LinkPoint.comapHomeomorph` | proved |
-| Proposition 7.3.6 | SG0V10070H | `Singularity.IsPair.range_centre` | proved from named hypotheses |
+| Proposition 7.3.6 | SG0V10070H | `Singularity.IsPair.range_centre` | proved |
 | Theorem 7.3.7 | SG0V10070J | `Singularity.LinkPoint.eq_of_idealNorm_eq` | proved |
 | Proposition 7.3.8 | SG0V10070K | `Singularity.LinkPoint.isOpen_setOf_liesOver_centre_mem` | proved |
 | Theorem 7.4.1 | SG0V10070M | `Singularity.BethPoint.compactSpace` | proved |
@@ -145,9 +145,9 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 7.5.4 | SG0V10070W | none | missing |
 | Theorem 7.5.5 | SG0V10070X | `Singularity.SncLinkDeformationRetract` | stated |
 | Theorem 7.6.3 | SG0V100710 | `Singularity.IsPair.link_of_isBlowup`, `Singularity.IsPair.link_of_isNormalizedBlowup` | proved |
-| Proposition 7.6.4 | SG0V100711 | `Singularity.LinkPoint.range_reduction` | proved from named hypotheses |
+| Proposition 7.6.4 | SG0V100711 | `Singularity.LinkPoint.range_reduction` | proved |
 | Proposition 7.6.5 | SG0V100712 | `Singularity.StratumBlowupSubdivides` | stated |
-| Proposition 7.6.6 | SG0V100713 | `Singularity.IsPair.exists_iso_of_idealNorm_eq` | proved from named hypotheses |
+| Proposition 7.6.6 | SG0V100713 | `Singularity.IsPair.exists_iso_of_idealNorm_eq` | proved |
 | Lemma 8.1.2 | SG0V100801 | none | missing |
 | Proposition 8.1.4 | SG0V100805 | none | missing |
 | Corollary 8.1.6 | SG0V100806 | none | missing |
@@ -204,7 +204,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 11.3.3 | SG0V10110K | `Singularity.LinkFrame.FrameSystem.rationalRank_le_max` | proved |
 | Proposition 11.3.6 | SG0V10110P | `Singularity.LinkFrame.FrameSystem.hasGlobalR` | proved |
 | Proposition 11.4.1 | SG0V10110Q | none | missing |
-| Proposition 12.1.2 | SG0V101202 | `Singularity.LinkFrame.exists_logRegular_model_of_trivialFrame` | proved from named hypotheses |
+| Proposition 12.1.2 | SG0V101202 | `Singularity.LinkFrame.exists_logRegular_model_of_trivialFrame` | proved |
 | Theorem 12.1.3 | SG0V101203 | `Singularity.ToricResolutionOfLogRegular` | stated |
 | Proposition 12.1.4 | SG0V101204 | `Singularity.HasGlobalRTrivialFrames.exists_isNormalizedBlowup_regular` | proved from named hypotheses |
 | Lemma 12.2.1 | SG0V101205 | none | missing |
@@ -247,9 +247,9 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Lemma 14.2.4 | SG0V101409 | none | missing |
 | Lemma 14.3.4 | SG0V10140C | `Singularity.Monomialization.IsTerminalPair.exists_isState` | proved |
 | Proposition 14.3.5 | SG0V10140D | `Singularity.Monomialization.hasLM_iff_hasLM_adjoinOne` | proved |
-| Theorem 14.4.1 | SG0V10140E | none | missing |
+| Theorem 14.4.1 | SG0V10140E | `Singularity.Monomialization.lm_of_corankZero_oneVariable_terminal`, `Singularity.Monomialization.exists_hasLM_of_lmInDim` | proved from named hypotheses |
 | Corollary 14.4.2 | SG0V10140F | none | missing |
-| Corollary 14.4.3 | SG0V10140G | none | missing |
+| Corollary 14.4.3 | SG0V10140G | `Singularity.Monomialization.lmInDim_one`, `Singularity.Monomialization.exists_hasLM_of_trdeg_le_one` | proved from named hypotheses |
 | Lemma 15.1.3 | SG0V101503 | `Singularity.Monomialization.IsState.disc_henselizationIn` | proved |
 | Lemma 15.1.4 | SG0V101504 | `Singularity.Monomialization.measure_wellFounded` | proved |
 | Proposition 15.1.5 | SG0V101505 | `Singularity.Monomialization.IsState.adjoin_algebraic` | proved |
@@ -395,15 +395,15 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 3 | 22 | 4 | 0 | 1 | 17 |
 | 4 | 22 | 5 | 5 | 2 | 10 |
 | 5 | 15 | 6 | 0 | 1 | 8 |
-| 6 | 27 | 2 | 1 | 0 | 24 |
-| 7 | 24 | 14 | 3 | 3 | 4 |
+| 6 | 27 | 3 | 0 | 0 | 24 |
+| 7 | 24 | 17 | 0 | 3 | 4 |
 | 8 | 13 | 2 | 1 | 0 | 10 |
 | 9 | 18 | 2 | 8 | 1 | 7 |
 | 10 | 14 | 10 | 0 | 0 | 4 |
 | 11 | 11 | 4 | 1 | 0 | 6 |
-| 12 | 11 | 2 | 4 | 1 | 4 |
+| 12 | 11 | 3 | 3 | 1 | 4 |
 | 13 | 23 | 13 | 3 | 1 | 6 |
-| 14 | 12 | 4 | 0 | 0 | 8 |
+| 14 | 12 | 4 | 2 | 0 | 6 |
 | 15 | 16 | 16 | 0 | 0 | 0 |
 | 16 | 12 | 12 | 0 | 0 | 0 |
 | 17 | 23 | 16 | 1 | 1 | 5 |
@@ -415,4 +415,4 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 23 | 15 | 6 | 3 | 0 | 6 |
 | 24 | 11 | 3 | 0 | 4 | 4 |
 | 25 | 3 | 0 | 1 | 0 | 2 |
-| all | 369 | 149 | 45 | 18 | 157 |
+| all | 369 | 154 | 42 | 18 | 155 |

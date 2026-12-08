@@ -12,7 +12,7 @@ The book proves its main theorem in every dimension from Statements M, F, C and 
 
 **A.7.1 (resolution of excellent surfaces).** Every reduced excellent Noetherian scheme of dimension at most two has a resolution: a proper birational morphism from a regular scheme that is an isomorphism over the regular locus.
 
-Node: SG0V10A701 · Lean: none
+Node: SG0V10A701 · Lean: `Singularity.LipmanSurfaceResolution`
 
 Lean: stated for varieties over a field, as the named input `Singularity.LipmanSurfaceResolution`.
 
@@ -22,7 +22,7 @@ Lean: stated for varieties over a field, as the named input `Singularity.LipmanS
 
 (b) Let $X$ be a regular excellent scheme of dimension three and $D \subseteq X$ a reduced divisor. There is a proper birational morphism $X' \to X$ with $X'$ regular that is an isomorphism over $X \setminus D$ and such that the preimage of $D$, with its reduced structure, is an snc divisor.
 
-Node: SG0V10A702 · Lean: none
+Node: SG0V10A702 · Lean: `Singularity.EmbeddedResolutionOfDivisors`
 
 Lean: part (a), for integral varieties over a field, is stated as the named input `Singularity.EmbeddedResolutionOfCurves`. Part (b), for integral varieties over a field and without the condition that $X' \to X$ is an isomorphism over $X \setminus D$, is stated as the named input `Singularity.EmbeddedResolutionOfDivisors`.
 
