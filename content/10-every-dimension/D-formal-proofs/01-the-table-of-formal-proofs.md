@@ -23,7 +23,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 1.3.3 | SG0V10010C | none | missing |
 | Theorem 1.3.5 | SG0V10010B | none | missing |
 | Proposition 1.4.2 | SG00000018 | `Singularity.Examples.narasimhan` | proved |
-| Proposition 1.4.6 | SG00000015 | `Singularity.moh_bound` | proved |
+| Proposition 1.4.6 | SG00000015 | `Singularity.residualOrderAlong_pointChart_le` | proved |
 | Theorem 1.5.1 | SG0000001A | `Singularity.Curves.resolutionInDim_one` | proved |
 | Theorem 1.5.2 | SG0000001B | `Singularity.ResolutionInDim` | stated |
 | Theorem 1.5.4 | SG0000001D | `Singularity.ResolutionInDim` | stated |
@@ -52,7 +52,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 3.3.7 | SG0V10030M | none | missing |
 | Proposition 3.4.2 | SG0V10030P | none | missing |
 | Theorem 3.4.3 | SG0000000N | `Singularity.Algebra.isRegularLocalRing_iff_flat_frobenius` | proved |
-| Theorem 3.4.4 | SG0V10030Q | none | missing |
+| Theorem 3.4.4 | SG0V10030Q | `Singularity.isRingPBasis_sumElim_of_isFFinite` | proved |
 | Theorem 3.4.5 | SG0V10030R | `Singularity.Algebra.KunzExcellence` | stated |
 | Theorem 3.5.2 | SG0000000P | `Singularity.cohen_structure` | proved |
 | Theorem 3.5.3 | SG0V10030T | none | missing |
@@ -256,11 +256,11 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Theorem 15.2.3 | SG0V101508 | `Singularity.Monomialization.ResolvingChartOfPotentialZero` | stated |
 | Lemma 15.2.4 | SG0V101509 | `Singularity.Monomialization.resolvingChart_recentre` | proved |
 | Proposition 15.3.4 | SG0V10150D | none | missing |
-| Theorem 15.3.5 | SG0V10150E | none | missing |
+| Theorem 15.3.5 | SG0V10150E | `Singularity.Monomialization.FrobeniusBarycentre` | stated |
 | Corollary 15.3.6 | SG0V10150F | none | missing |
 | Proposition 15.3.7 | SG0V10150G | none | missing |
 | Lemma 15.4.4 | SG0V10150M | `Singularity.Monomialization.rootDegreeSum_lt` | proved |
-| Theorem 15.4.5 | SG0V10150N | `Singularity.Monomialization.KrasnerPairExists` | stated |
+| Theorem 15.4.5 | SG0V10150N | `Singularity.Monomialization.exists_krasnerPair` | proved from named hypotheses |
 | Proposition 15.4.6 | SG0V10150P | none | missing |
 | Proposition 15.4.7 | SG0V10150Q | none | missing |
 | Lemma 15.5.1 | SG0V10150R | `Singularity.Monomialization.resolvingChart_isSmallFor` | proved |
@@ -365,7 +365,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 23.3.5 | SG0V10230H | none | missing |
 | Theorem 23.3.7 | SG0V10230J | `Singularity.resolution_iff_ownHull_infinite` | proved from named hypotheses |
 | Proposition 24.1.2 | SG00000018 | `Singularity.Examples.narasimhan` | proved |
-| Theorem 24.2.2 | SG00000015 | `Singularity.moh_bound` | proved |
+| Theorem 24.2.2 | SG00000015 | `Singularity.residualOrderAlong_pointChart_le` | proved |
 | Theorem 24.3.1 | SG0000001T | `Singularity.toric_resolution` | missing |
 | Proposition 24.4.2 | SG0V102403 | `Singularity.General.G11Arcs.arc_lift_iff` | proved |
 | Theorem 24.5.2 | SG0000001K | `Singularity.deJongAlteration` | stated |
@@ -385,7 +385,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 |---|---|---|---|---|---|
 | 1 | 18 | 4 | 2 | 3 | 9 |
 | 2 | 4 | 0 | 0 | 0 | 4 |
-| 3 | 22 | 3 | 0 | 1 | 18 |
+| 3 | 22 | 4 | 0 | 1 | 17 |
 | 4 | 22 | 2 | 0 | 2 | 18 |
 | 5 | 15 | 0 | 0 | 1 | 14 |
 | 6 | 27 | 2 | 1 | 0 | 24 |
@@ -397,7 +397,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 12 | 11 | 2 | 1 | 1 | 7 |
 | 13 | 23 | 5 | 0 | 2 | 16 |
 | 14 | 12 | 1 | 0 | 0 | 11 |
-| 15 | 16 | 6 | 0 | 3 | 7 |
+| 15 | 16 | 6 | 1 | 3 | 6 |
 | 16 | 12 | 1 | 0 | 0 | 11 |
 | 17 | 18 | 3 | 3 | 1 | 11 |
 | 18 | 13 | 7 | 0 | 0 | 6 |
@@ -408,4 +408,4 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 23 | 15 | 6 | 3 | 0 | 6 |
 | 24 | 11 | 3 | 0 | 4 | 4 |
 | 25 | 3 | 0 | 1 | 0 | 2 |
-| all | 362 | 72 | 19 | 20 | 251 |
+| all | 362 | 73 | 20 | 20 | 249 |

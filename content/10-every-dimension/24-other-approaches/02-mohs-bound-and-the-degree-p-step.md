@@ -20,7 +20,7 @@ A coordinate change $z \mapsto z + h(x)$ with $h \in k[x]$ replaces $z^q + F$ by
 $$d_\Delta(F) = \operatorname{ord} G.$$
 If $C_q(F) = 0$, we put $d_\Delta(F) = \infty$.
 
-Node: SG00000013 · Lean: `Singularity.residualOrder`
+Node: SG00000013 · Lean: `Singularity.residualOrderAlong`
 
 Here $\Delta$ records the coordinate hyperplanes $V(x_i)$, $i \in \Delta$, that are components of the exceptional divisor of earlier blowups, and the factor $x^r$ is the part of $F$ that is already monomial along them. The residual order does not change if $k$ is replaced by an extension field, since neither the support of $F$ nor the factorization changes. If $k$ is perfect and $q = p$, then $d_\Delta(F)$ is the residual order of Definition 1.4.4 for the divisor $E = V(\prod_{i \in \Delta} x_i)$ (Exercise 24.9.3).
 
@@ -40,7 +40,9 @@ A monomial $x^\beta$ is sent to $x_j^{|\beta|} \prod_{i \ne j} (x_i + t_i)^{\bet
 $$d' \le d + p^{e-1}.$$
 If in addition $q$ does not divide $\operatorname{ord} F$, then $d' \le d$.
 
-Node: SG00000015 · Lean: `Singularity.moh_bound`
+Node: SG00000015 · Lean: `Singularity.residualOrderAlong_pointChart_le`
+
+Lean: the bound is `Singularity.residualOrderAlong_pointChart_le`, and the case where $q$ does not divide $\operatorname{ord} F$ is `Singularity.residualOrderAlong_pointChart_le_of_not_dvd`.
 
 *Idea of the proof.* A diagonal operator multiplies each monomial by a weight. We choose one whose weight vanishes on $q\mathbb N^m$, so that it only sees the clean part, and is nonzero on a term of lowest degree of $F$: an Euler operator $\Theta^{(h)}$ when $q \nmid \operatorname{ord} F$, a Hasse derivative $x_i^h D_i^{(h)}$ otherwise, with $h$ a power of $p$ less than $q$. The operator commutes with the chart up to a power of $x_j$ and, in the second case, a factor $(x_i + t_i)^h$. Applied to $F'$ it gives a nonzero element of the clean part of $F'$ whose order is bounded by the order of the transform of a series of order $d$, which is at most $2d$ plus the monomial factors. Comparing orders bounds $d'$. The loss of $h$ in the second case is the factor $(x_i + t_i)^h$, which has order $0$ when $t_i \ne 0$.
 

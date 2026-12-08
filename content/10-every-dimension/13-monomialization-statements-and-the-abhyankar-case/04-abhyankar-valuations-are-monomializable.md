@@ -40,7 +40,7 @@ $$\Bigl|\sum_ac_ax^a\Bigr| = \max_a|x^a| \qquad\text{for all finitely many nonze
 
 Node: SG0V10130S · Lean: none
 
-Lean: part (a), the values, is `Singularity.Monomialization.exists_basis_valueGroup`, and the Gauss formula is `Singularity.Monomialization.absVal_aeval_eq_sup` with `Singularity.Monomialization.isGaussTuple_of_linearIndependent`.
+Lean: part (a), the values, is `Singularity.Monomialization.exists_basis_valueGroup`, part (b) is `Singularity.Monomialization.exists_trivial_residueField_eq`, and the Gauss formula is `Singularity.Monomialization.absVal_aeval_eq_sup` with `Singularity.Monomialization.isGaussTuple_of_linearIndependent`. Part (d) is not in Lean.
 
 *Proof.* Here $k$ is perfect. By Theorem 4.3.2 the group $|K^\times|$ is free of rank $r$ and $\kappa_K$ is finitely generated over $k$; since $k$ is perfect, $\kappa_K$ has a separating transcendence basis over $k$ [Mat, Theorem 26.2], of $s$ elements. This is where the perfectness of $k$ is used, and Exercise 13.7.12 shows what goes wrong without it.
 

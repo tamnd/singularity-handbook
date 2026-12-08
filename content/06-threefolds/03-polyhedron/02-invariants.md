@@ -80,7 +80,7 @@ Let $f^{\mathrm{cl}}$ be the clean part of $f$ for $q = p$ (Volume 7, Definition
 4. $\epsilon(x) = \operatorname{ord} f^{\mathrm{cl}} - \sum_{j = 1}^{e} r_j = \operatorname{ord} G$, the residual order of $Z^p + f^{\mathrm{cl}}$ for $E$ in Volume 7, Definition 1.3.3.
 5. The numbers $\operatorname{ord} f^{\mathrm{cl}}$, $r_j$ and $\epsilon(x)$ do not change if we replace $u$ by another regular system of parameters $u'$ with $\operatorname{div}(u'_j) = \operatorname{div}(u_j)$ for $j \le e$, and compute the clean part in an expansion in $u'$.
 
-Node: SG00000013 · Lean: `Singularity.residualOrder` (the definition of the residual order); the inclusion of part 1 is Volume 7, Proposition 1.2.7(1), which has a Lean proof, and the rest of Proposition 3.2.4 has no Lean proof
+Node: SG00000013 · Lean: `Singularity.residualOrderAlong` (the definition of the residual order); the inclusion of part 1 is Volume 7, Proposition 1.2.7(1), which has a Lean proof, and the rest of Proposition 3.2.4 has no Lean proof
 
 *Proof.* Part 1. Let $\varphi \in S$ and $\chi = \varphi - g$. Then $f + \varphi^p = f^{\mathrm{cl}} - g^p + \varphi^p = f^{\mathrm{cl}} + \chi^p$. If $\chi = \sum_b c_b u^b$, then $\chi^p = \sum_b c_b^p u^{p b}$, because the Frobenius map is additive and continuous. So the support of $\chi^p$ lies in $p \mathbb{N}^n$, and the support of $f^{\mathrm{cl}}$ does not meet $p \mathbb{N}^n$. Thus no cancellation occurs, and $\operatorname{supp}(f + \varphi^p) \supseteq \operatorname{supp} f^{\mathrm{cl}}$. So $N(f + \varphi^p) \supseteq N(f^{\mathrm{cl}})$, which proves the inclusion. The minimum over $\varphi \in \hat S = S$ is attained at $\varphi = g$, so this is the characteristic polyhedron. Its vertices are points $a/p$ with $a \in \operatorname{supp} f^{\mathrm{cl}}$ (Volume 7, Lemma 1.2.2). Since $a \notin p \mathbb{N}^n$, $a/p \notin \mathbb{N}^n$.
 
@@ -131,7 +131,7 @@ This is [CP19, Theorem 2.81]. Its proof is combinatorial, as in characteristic 0
 
 Theorem 3.2.6 explains why Cossart and Piltant use $\omega$ and not $\epsilon$. By Proposition 3.2.4(4), $\epsilon$ is the residual order. Moh's bound, Theorem 1.4.1 of Volume 7 with $q = p$, says that a point blowup can increase the residual order by at most $p^0 = 1$.
 
-Node: SG00000015 · Lean: `Singularity.moh_bound_holds` (for point blowups of polynomials)
+Node: SG00000015 · Lean: `Singularity.residualOrderAlong_pointChart_le` (for point blowups of polynomials)
 
 The residual order can increase by $1$ (Section 3.3). Since $\omega \in \{\epsilon - 1, \epsilon\}$, an increase of $\epsilon$ by $1$ can leave $\omega$ unchanged. Theorem 3.2.6 says that this is what happens: under its hypotheses, $\omega$ does not increase. For $q = p^e$ with $e \ge 2$ the increase of the residual order can be larger (Volume 7, Example 1.4.2 and Theorem 1.4.3). The reduction of Chapter 2 needs only equations of degree $p$, so this case does not occur in [CP19]. Cossart and Piltant know no analogue of $\omega$ with the properties of Theorem 3.2.6 for the equations $X^{p^e} + f$ with $e \ge 2$, and they refer to the work of Moh [Moh14] and of Hauser and Perlega [HP19a] on these equations [CP19, Section 1].
 

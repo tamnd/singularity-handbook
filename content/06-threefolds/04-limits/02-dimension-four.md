@@ -53,7 +53,7 @@ Node: SG00000017 · Lean: none yet (one cycle is certified, Example 1.4.5 of Vol
 
 For $q = p$, Moh's bound, Theorem 1.4.1 of Volume 7, allows an increase of the residual order by at most $1$ under a point blowup, and Example 3.3.1 shows such an increase. Proposition 3.2.4 shows that, for $X^p + f$ over a perfect field, the residual order is the invariant $\epsilon$ of Cossart and Piltant, and Theorem 3.2.6 shows that $\omega \in \{\epsilon - 1, \epsilon\}$ does not increase under its hypotheses. Both facts hold for each $n$, but Theorem 3.2.6 assumes condition (E), and for $n = 3$ Cossart and Piltant reach condition (E) with theorems on regular schemes of dimension 3 (Section 2.2). So for the equations $z^p + g(x_1, \dots, x_4)$ two things are missing: a way to reach condition (E), and a proof that the invariant decreases.
 
-Node: SG00000015 · Lean: `Singularity.moh_bound_holds` (for point blowups of polynomials)
+Node: SG00000015 · Lean: `Singularity.residualOrderAlong_pointChart_le` (for point blowups of polynomials)
 
 Proposition 4.2.1 below says what Theorem 3.2.6 gives along a sequence of point blowups. It is a consequence of Theorem 3.2.6, and it holds for each $n$.
 

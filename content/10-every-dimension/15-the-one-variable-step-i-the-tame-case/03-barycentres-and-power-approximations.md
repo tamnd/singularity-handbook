@@ -61,7 +61,9 @@ The proof uses nothing about $E$ beyond the fact that it is a field of character
 
 **Theorem 15.3.5 (Frobenius barycentre).** Let $\rho = \mathrm{dist}(U, E) > 0$, and let $g$ be an open disc witness for $U$ over $E$ of degree $m = qm'$, where $q = p^j$ and $p \nmid m'$. Then $E$ contains a level $j$ approximant of $U$: there is $b \in E$ with $|U^q - b| < \rho^q$.
 
-Node: SG0V10150E · Lean: none
+Node: SG0V10150E · Lean: `Singularity.Monomialization.FrobeniusBarycentre`
+
+Lean: stated as `Singularity.Monomialization.FrobeniusBarycentre`, which is not proved. Theorem 15.4.5 is proved from it.
 
 *Proof.* The roots $\tau_i$ of $g$ lie in $D^-(U, \rho)$ and are finitely many, so $\rho' = \max_i |U - \tau_i|$ satisfies $\rho' < \rho$. If $q = 1$, take any $c \in E$; then $R = |U - c| \ge \rho > \rho'$, and Proposition 15.3.4 gives $b \in E$ with $|U - b| \le \rho' < \rho$. Let $q > 1$. If $\rho' = 0$, take any $c \in E$ and get $|U^q - b| \le 0$. If $\rho' > 0$, the number $\rho(\rho/\rho')^{1/(q-1)}$ is larger than $\rho$, and since $\rho$ is the infimum of the $|U - c|$, there is $c \in E$ with
 $$\rho \le R = |U - c| < \rho\,(\rho/\rho')^{1/(q-1)}.$$

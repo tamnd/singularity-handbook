@@ -38,7 +38,9 @@ The resolution process keeps a normal crossings divisor $E$, the union of the ex
 $$F = \prod_{i \in \Delta} x_i^{r_i} \cdot G.$$
 The *residual order* of $f$ for $E$ is $\operatorname{ord}_E^{\mathrm{res}} f = \operatorname{ord} G$. For a general $f = z^q + F$, the residual order is the residual order after cleaning, that is, $\operatorname{ord} G$ for $F^{\mathrm{cl}}$.
 
-Node: SG00000013 · Lean: Singularity.residualOrderAlong, Singularity.residualOrder_eq_ord_cleanPart
+Node: SG00000013 · Lean: `Singularity.residualOrderAlong`
+
+Lean: the residual order with no divisor is `Singularity.residualOrder`, and over a perfect ring `Singularity.residualOrder_eq_ord_cleanPart` proves that it is the order of the clean part.
 
 The power series $G$ is unique, because $K[[x]]$ is a domain. The residual order measures how far $F$ is from a monomial times a unit: it is $0$ if and only if $F^{\mathrm{cl}}$ is a monomial in the $x_i$, $i \in \Delta$, times a unit. In characteristic $0$, the analogue is the order of the residual factor of the coefficient ideal, the second component of the invariant of the proofs of Villamayor, Bierstone and Milman, and Encinas and Hauser [Hau03]. The term *residual order* is from Hironaka [HP19a, Section 2].
 
