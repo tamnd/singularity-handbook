@@ -22,9 +22,9 @@ The pieces of the previous sections now fit into one induction on transcendence 
 
 Then $\mathrm{LM}_d(\Omega)$ holds for $1 \le d \le n$, and every field $K$ finitely generated over $k$ of transcendence degree at most $n$, with a real absolute value trivial on $k$, has LM.
 
-Node: SG0V10140E · Lean: none
+Node: SG0V10140E · Lean: `Singularity.Monomialization.lm_of_corankZero_oneVariable_terminal`, `Singularity.Monomialization.exists_hasLM_of_lmInDim`
 
-Lean: only the conclusion in the big field, `Singularity.Monomialization.lm_of_corankZero_oneVariable_terminal`.
+Lean: the conclusion in the big field, `Singularity.Monomialization.lm_of_corankZero_oneVariable_terminal`; the last sentence, read through an isometric embedding into $\Omega$ whose image has LM, with Proposition 13.1.10(a) as a hypothesis, `Singularity.Monomialization.exists_hasLM_of_lmInDim`.
 
 *Proof.* We prove $\mathrm{LM}_d(\Omega)$ by induction on $d$, for $1 \le d \le n$.
 
@@ -46,9 +46,9 @@ Lean: only the conclusion in the big field, with Theorem 13.4.3 as a hypothesis,
 
 **Corollary 14.4.3 (transcendence degree one).** Every function field in $\Omega$ of transcendence degree $1$ has LM, and so does every field of transcendence degree at most $1$ over $k$ with a real absolute value trivial on $k$.
 
-Node: SG0V10140G · Lean: none
+Node: SG0V10140G · Lean: `Singularity.Monomialization.lmInDim_one`, `Singularity.Monomialization.exists_hasLM_of_trdeg_le_one`
 
-Lean: the first sentence, with Theorem 13.4.3 as a hypothesis, is `Singularity.Monomialization.lmInDim_one`. The second sentence, read through an isometric embedding into $\Omega$ and with Proposition 13.1.10(a), A.7.1 and A.7.2 as further hypotheses, follows from `Singularity.Monomialization.exists_hasLM_of_trdeg_le_two`.
+Lean: the first sentence, with Theorem 13.4.3 as a hypothesis, is `Singularity.Monomialization.lmInDim_one`. The second sentence, read through an isometric embedding into $\Omega$ whose image has LM, with Proposition 13.1.10(a) as a further hypothesis, is `Singularity.Monomialization.exists_hasLM_of_trdeg_le_one`.
 
 *Proof.* Take $n = 1$ in Corollary 14.4.2. Hypothesis (ii) is empty. Hypothesis (iii) is empty as well: by the base step of Theorem 14.4.1 a function field in $\Omega$ of transcendence degree $1$ has corank $0$. $\square$
 
