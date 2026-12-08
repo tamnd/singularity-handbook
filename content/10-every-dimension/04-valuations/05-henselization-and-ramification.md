@@ -18,7 +18,7 @@ Over $k(x)$ with the $x$-adic valuation and $p \ne 2$, the polynomial $T^2 - (1 
 
 Node: SG0V10040K · Lean: `Singularity.Monomialization.IsHenselian`
 
-Lean: `Singularity.Monomialization.IsHenselian` and `Singularity.henselizationOver`.
+Lean: `Singularity.Monomialization.IsHenselian` and `Singularity.henselizationOver`. The cited properties of the henselization that Proposition 4.6.7(a) uses are the named input `Singularity.Monomialization.HenselizationProperties`, which is not proved.
 
 An algebraic extension $L$ of a henselian field $K$ is henselian: an extension of the valuation of $L$ to an algebraic extension $M$ of $L$ is an extension of $v$ to $M$, and there is only one. In particular the unique extension $w$ of $v$ to a finite extension $L$ is henselian, and the defect $d(L/K)$ of Definition 4.4.2 is always defined over a henselian field.
 
@@ -64,13 +64,15 @@ The three layers of a Galois extension of a henselian field are described by the
 
 Node: SG0V10040M · Lean: none
 
-Lean: only the parts that Corollary 4.5.5 uses, stated as the named input `Singularity.Monomialization.RamificationTheory`, which is not proved.
+Lean: only the parts that Corollaries 4.5.4 and 4.5.5 use, stated as the named input `Singularity.Monomialization.RamificationTheory`, which is not proved.
 
 In words: the inertia field collects the separable part of the residue extension without changing the value group; the ramification field adds the part of the value group extension of order prime to $p$ without changing the residue field; and what remains has $p$-power degree, $p$-power index and purely inseparable residue extension. In residue characteristic $0$ the last layer is trivial. In residue characteristic $p$ the defect, if any, sits in $L/K^V$, as the next two corollaries make precise.
 
 **Corollary 4.5.4 (tame extensions are defectless).** Let $(K, v)$ be henselian and $L/K$ a finite tame Galois extension. Then $[L : K] = ef$, the ramification index $e$ is prime to the residue characteristic, and $\kappa_w/\kappa_v$ is separable.
 
-Node: SG0V10040N · Lean: none
+Node: SG0V10040N · Lean: `Singularity.Monomialization.IsTame.finrank_eq`
+
+Lean: $[L : K] = ef$ is `Singularity.Monomialization.IsTame.finrank_eq`, $e$ prime to $p$ is `Singularity.Monomialization.IsTame.coprime_ramificationIndex` and the separability of $\kappa_w/\kappa_v$ is `Singularity.Monomialization.IsTame.isSeparable_residueField`, all from the parts of Theorem 4.5.3 stated as the named input `Singularity.Monomialization.RamificationTheory`.
 
 *Proof.* Since $L = K^V$, Theorem 4.5.3(c) and (d) and Proposition 4.4.5 give $d(L/K) = d(L/K^T)d(K^T/K) = 1$, that is, $[L : K] = ef$. By (d), $\Gamma_w = \Gamma_{K^V}$ and $\Gamma_w/\Gamma_v$ is its own prime to $p$ part, so $e$ is prime to $p$. By (c) and (d), $\kappa_w = \kappa_v^{\mathrm{sep}}$ is separable over $\kappa_v$. $\square$
 
