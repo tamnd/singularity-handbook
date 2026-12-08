@@ -58,18 +58,30 @@ Lean: stated for locally Noetherian schemes, as the named input `Singularity.Blo
 
 *Reference:* [RegSm]. *Used in:* Sections 1.1, 1.3, 1.6, 22.2 and 25.1.
 
-**A.6.8 (curves over an algebraically closed field).** Let $\bar k$ be an algebraically closed field. A connected scheme of finite type over $\bar k$ is geometrically connected; more generally a connected scheme over a field $k$ with a $k$-rational point is geometrically connected. A proper scheme of dimension one over $\bar k$ is projective. For a proper scheme $D$ over $\bar k$ and a field extension $\Omega/\bar k$, $\dim_\Omega H^1(D_\Omega, \mathcal O) = \dim_{\bar k}H^1(D, \mathcal O_D)$.
+**A.6.8 (curves over an algebraically closed field).** Let $\bar k$ be an algebraically closed field.
 
-*Reference:* [Stacks, Tag 04KV], [Stacks, Tag 0A26], and flat base change [Har, Proposition III.9.3]. *Used in:* Section 23.3.
+(a) A connected scheme of finite type over $\bar k$ is geometrically connected. More generally, a connected scheme over a field $k$ with a $k$-rational point is geometrically connected.
+
+(b) A proper scheme of dimension one over $\bar k$ is projective.
+
+(c) Let $D$ be a proper scheme over $\bar k$ and $\Omega/\bar k$ a field extension. Then $\dim_\Omega H^0(D_\Omega, \Omega^1_{D_\Omega/\Omega}) = \dim_{\bar k}H^0(D, \Omega^1_{D/\bar k})$ and $\dim_\Omega H^1(D_\Omega, \mathcal O) = \dim_{\bar k}H^1(D, \mathcal O_D)$.
+
+(d) For a nonsingular projective curve $D$ over $\bar k$, Serre duality gives $\dim_{\bar k}H^0(D, \Omega^1_{D/\bar k}) = \dim_{\bar k}H^1(D, \mathcal O_D)$; this number is the genus of $D$.
+
+*Reference:* (a) [Stacks, Tag 04KV]; (b) [Stacks, Tag 0A26]; (c) flat base change [Har, Proposition III.9.3], applied to $\Omega^1_{D/\bar k}$, whose pullback to $D_\Omega$ is $\Omega^1_{D_\Omega/\Omega}$, and to $\mathcal O_D$; (d) [Har, Corollary III.7.7], with the canonical sheaf as dualizing sheaf by [Har, Corollary III.7.12]. *Used in:* Section 23.3.
 
 **A.6.9 (Weierstrass equations).** Let $F$ be a field.
 
 (a) For $j \in F$ with $j \ne 0, 1728$, the curve $W(j)$ with affine equation $y^2 + xy = x^3 - \frac{36}{j - 1728}x - \frac{1}{j - 1728}$ has discriminant $\Delta = j^2/(j - 1728)^3$ and $j$-invariant $j$.
 
-(b) A Weierstrass equation with $\Delta \ne 0$ defines a nonsingular cubic, an elliptic curve with base point the point at infinity. Two elliptic curves over an algebraically closed field that are isomorphic have the same $j$-invariant.
+(b) A Weierstrass equation with $\Delta \ne 0$ defines a nonsingular plane cubic. Two elliptic curves over an algebraically closed field that are isomorphic have the same $j$-invariant.
 
-(c) Every elliptic curve has a Weierstrass equation, and an isomorphism of elliptic curves that preserves the base points is a change of Weierstrass coordinates.
+(c) A nonsingular plane cubic given by a Weierstrass equation over an algebraically closed field is a curve of genus $1$, hence an elliptic curve with base point the point at infinity.
 
-(d) A translation of an elliptic curve is an automorphism of the underlying curve.
+(d) Let $D$ be a nonsingular projective curve of genus $1$ over an algebraically closed field, and $O$ a point of $D$. Then $D$ is isomorphic to the curve of a Weierstrass equation, by an isomorphism carrying $O$ to the point at infinity.
 
-*Reference:* (a) [Sil09, proof of Proposition III.1.4(c)]; (b) [Sil09, Proposition III.1.4(a) and (b)]; (c) [Sil09, Proposition III.3.1(a) and (b)]; (d) [Sil09, Example III.4.7]. *Used in:* Section 23.3.
+(e) An isomorphism between the curves of two Weierstrass equations over an algebraically closed field that carries the point at infinity to the point at infinity is a change of Weierstrass coordinates.
+
+(f) A translation of an elliptic curve is an automorphism of the underlying curve.
+
+*Reference:* (a) [Sil09, proof of Proposition III.1.4(c)]; (b) [Sil09, Proposition III.1.4(a) and (b)]; (c) [Sil09, Proposition III.3.1(c)]; (d) [Sil09, Proposition III.3.1(a)]; (e) [Sil09, Proposition III.3.1(b)]; (f) [Sil09, Example III.4.7]. *Used in:* Section 23.3.
