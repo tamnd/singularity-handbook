@@ -202,9 +202,9 @@ Part (a) is the reason for the constant $c$: torus flows are the multiplicative 
 
 (c) Let $K_0$ be a subfield with $\operatorname{trdeg}_kK_0 \le \aleph_0$, let $T_1, \dots, T_j \in \hat\Omega^\times$ and $K = K_0(T_1, \dots, T_j)$, and let $a \in \hat\Omega^N$ be a Gauss tuple of radius $1$ over $K$. Suppose that for every $i \le j$ some generic flow over $(K, a)$ is a torus flow for $T_i$ over $K_0$. Then $T = (T_1, \dots, T_j)$ is a Gauss tuple of radii $(|T_1|, \dots, |T_j|)$ over $K_0$.
 
-Node: SG0V10200H · Lean: none
+Node: SG0V10200H · Lean: `Singularity.Charts.isGaussTuple_of_isGenericFlow`
 
-Lean: only (b), `Singularity.Charts.gaussNorm_bind₁_add`.
+Lean: (a) is `Singularity.Charts.IsGaussTuple.trdeg_adjoinOne`, `Singularity.Charts.IsGaussTuple.corank_adjoinOne`, `Singularity.Charts.IsGaussTuple.ratRank_residueTrdeg_adjoinOne_of_forall` and `Singularity.Charts.IsGaussTuple.ratRank_residueTrdeg_adjoinOne_of_exists`, (b) is `Singularity.Charts.gaussNorm_bind₁_add`, and (c) is `Singularity.Charts.isGaussTuple_of_isGenericFlow`.
 
 *Proof.* (a) Since $b$ is Gauss over $L$, it is transcendental over $L$, which gives the first equality. The extension $L(b)/L$ has transcendence degree $1$, so by fact (ii) of Section 5.2, $\operatorname{rr}(L(b)) - \operatorname{rr}(L) + s(L(b)) - s(L) \le 1$. It therefore suffices to show that one of the two differences is at least $1$; the formula for the corank then follows from its definition. The Gauss property for $P = Y$ gives $|b| = c$. If no positive power of $c$ lies in $|L^\times|$, then $|b|$ has infinite order modulo $|L^\times|$, and $\operatorname{rr}(L(b)) \ge \operatorname{rr}(L) + 1$. Otherwise $c^m = |z|$ for some $m \ge 1$ and $z \in L^\times$. Put $w = b^m/z$, so $|w| = 1$. Let $\Phi = \sum_d\Phi_dW^d$ be a polynomial with coefficients in the valuation ring of $L$, not all of absolute value less than $1$. Then $\Phi(w) = \sum_d\Phi_dz^{-d}b^{md}$, and the Gauss property of $b$ gives $|\Phi(w)| = \max_d|\Phi_d|\,|z|^{-d}c^{md} = \max_d|\Phi_d| = 1$. So the residue of $\Phi(w)$, which is $\bar\Phi(\bar w)$, is not $0$. Every nonzero polynomial over $\kappa_L$ is such a $\bar\Phi$, so $\bar w$ is transcendental over $\kappa_L$, and $s(L(b)) \ge s(L) + 1$.
 

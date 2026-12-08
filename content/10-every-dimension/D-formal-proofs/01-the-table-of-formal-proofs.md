@@ -208,7 +208,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Theorem 12.1.3 | SG0V101203 | `Singularity.ToricResolutionOfLogRegular` | stated |
 | Proposition 12.1.4 | SG0V101204 | none | missing |
 | Lemma 12.2.1 | SG0V101205 | none | missing |
-| Lemma 12.2.2 | SG0V101206 | none | missing |
+| Lemma 12.2.2 | SG0V101206 | `Singularity.IsNormalizedBlowup.exists_isBlowup_integralClosurePowSheaf` | proved |
 | Lemma 12.2.4 | SG0V101207 | none | missing |
 | Lemma 12.2.5 | SG0V101208 | `Singularity.IsBlowup.of_mul` | proved |
 | Proposition 12.2.6 | SG0V101209 | `Singularity.OneBlowup.strongResolution_of_resolution_X1` | proved from named hypotheses |
@@ -273,7 +273,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Corollary 16.3.3 | SG0V101608 | none | missing |
 | Theorem 16.4.2 | SG0V10160A | none | missing |
 | Proposition 16.4.3 | SG0V10160B | none | missing |
-| Proposition 16.4.5 | SG0V10160D | none | missing |
+| Proposition 16.4.5 | SG0V10160D | `Singularity.Monomialization.isThicknessConstant_gaussPBasis` | proved |
 | Theorem 16.4.6 | SG0V10160E | none | missing |
 | Lemma 16.5.1 | SG0V10160J | none | missing |
 | Lemma 16.5.2 | SG0V10160K | none | missing |
@@ -326,7 +326,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 20.2.4 | SG0V10200C | none | missing |
 | Lemma 20.2.6 | SG0V10200E | `Singularity.Charts.hensClosure_le_henselization` | proved |
 | Lemma 20.2.8 | SG0V10200G | `Singularity.Charts.IsTorusFlow.hasGroupLaw` | proved |
-| Lemma 20.2.9 | SG0V10200H | none | missing |
+| Lemma 20.2.9 | SG0V10200H | `Singularity.Charts.isGaussTuple_of_isGenericFlow` | proved |
 | Lemma 20.3.3 | SG0V10200M | `Singularity.Charts.IsStableAt.toricRefinement` | proved |
 | Lemma 20.3.7 | SG0V10200P | none | missing |
 | Theorem 20.4.1 | SG0V10200Q | none | missing |
@@ -394,18 +394,18 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 9 | 18 | 1 | 0 | 1 | 16 |
 | 10 | 14 | 10 | 0 | 0 | 4 |
 | 11 | 11 | 4 | 1 | 0 | 6 |
-| 12 | 11 | 1 | 1 | 1 | 8 |
+| 12 | 11 | 2 | 1 | 1 | 7 |
 | 13 | 23 | 5 | 0 | 2 | 16 |
 | 14 | 12 | 1 | 0 | 0 | 11 |
 | 15 | 16 | 6 | 0 | 3 | 7 |
-| 16 | 12 | 0 | 0 | 0 | 12 |
+| 16 | 12 | 1 | 0 | 0 | 11 |
 | 17 | 18 | 3 | 3 | 1 | 11 |
 | 18 | 13 | 7 | 0 | 0 | 6 |
 | 19 | 10 | 1 | 0 | 1 | 8 |
-| 20 | 16 | 6 | 0 | 0 | 10 |
+| 20 | 16 | 7 | 0 | 0 | 9 |
 | 21 | 5 | 1 | 1 | 0 | 3 |
 | 22 | 9 | 1 | 5 | 0 | 3 |
 | 23 | 15 | 6 | 3 | 0 | 6 |
 | 24 | 11 | 3 | 0 | 4 | 4 |
 | 25 | 3 | 0 | 1 | 0 | 2 |
-| all | 362 | 69 | 19 | 20 | 254 |
+| all | 362 | 72 | 19 | 20 | 251 |

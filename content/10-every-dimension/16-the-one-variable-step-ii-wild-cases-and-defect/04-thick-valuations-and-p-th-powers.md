@@ -116,7 +116,9 @@ $$\Big\lvert\sum_ng_nz^n\Big\rvert = \max_n\lvert g_n\rvert\gamma^n \qquad (g_n 
 
 extended to $L(z)$ by multiplicativity. Then $x_1, \dots, x_r, z$ is a $p$-basis of $L(z)$, and $C$ is a thickness constant for it. In particular the valuation of $L(z)$ is thick.
 
-Node: SG0V10160D · Lean: none
+Node: SG0V10160D · Lean: `Singularity.Monomialization.isThicknessConstant_gaussPBasis`
+
+Lean: the thickness constant is `Singularity.Monomialization.isThicknessConstant_gaussPBasis`, the $p$-basis is `Singularity.Monomialization.isPBasis_gaussPBasis`, and thickness of $L(z)$ is `Singularity.Monomialization.IsThickValuation.adjoinOne_of_isGaussTuple`, for a Gauss element $z$ in the big field.
 
 *Proof.* The Gauss absolute value is multiplicative on $L[z]$ (Theorem 5.3.3(a)), so it extends to $L(z)$, and $L(z)$ is a valued function field of transcendence degree $r + 1$. The elements $x_1, \dots, x_r, z$ form a separating transcendence basis of $L(z)/k$, hence a $p$-basis (Proposition 3.2.5). Let $c_{\alpha, i} \in L(z)$ for $\alpha \in \{0, \dots, p - 1\}^r$ and $0 \le i < p$, and put $F = \sum_{\alpha, i}c_{\alpha, i}^px^\alpha z^i$. Choose $h \in L[z]$, $h \ne 0$, with $hc_{\alpha, i} \in L[z]$ for all $(\alpha, i)$. Replacing $c_{\alpha, i}$ by $hc_{\alpha, i}$ multiplies $F$ and every term by $h^p$, and both sides of the desired inequality by $\lvert h\rvert^p$; so we may assume $c_{\alpha, i} = \sum_nc_{\alpha, i, n}z^n \in L[z]$. Then $c_{\alpha, i}^p = \sum_nc_{\alpha, i, n}^pz^{pn}$ and
 

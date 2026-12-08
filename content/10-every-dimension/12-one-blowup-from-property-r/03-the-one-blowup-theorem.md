@@ -22,7 +22,7 @@ We keep the notation of the previous sections: $(X, B)$ is a pair over $k$, $\nu
 
 Node: SG0V10120A · Lean: none
 
-Lean: only the weaker form `Singularity.OneBlowup.strongResolutionOfGlobalR_of_inputs`, which assumes global property (R) for trivial frames, leaves out the factorization and takes Steps 1 to 5 of the proof, `Singularity.OneBlowup.OneBlowupInputsFFiniteInDim`, as its only hypothesis. The core for one pair is `Singularity.OneBlowup.strongResolution_of_hasGlobalR`, and the normalization of a reducible variety is `Singularity.exists_isNormalization_sigmaDesc`.
+Lean: only weaker forms, which assume global property (R) for every trivial frame over $k$ of dimension at most $n$ and leave out the factorization. Over one field this is `Singularity.GlobalRTrivialInDim.oneBlowupMonomialInDim`, from the named inputs `Singularity.TaylorIdealOnLocusOver`, `Singularity.DominatingDVR` and `Singularity.ToricResolutionOfLogRegular`, which are not proved; over every F-finite field it is `Singularity.OneBlowup.strongResolutionOfGlobalR_of_inputs`, from Steps 1 to 5, `Singularity.OneBlowup.OneBlowupInputsFFiniteInDim`. The core for one pair is `Singularity.OneBlowup.strongResolution_of_hasGlobalR`.
 
 *Idea of the proof.* Global property (R), applied to the pullback $J$ of $\mathcal J$, gives a model on which $J$ is controlled everywhere. The step of Chapter 9 makes $J$ principal while keeping the model log regular, the toric step makes the model regular, and Section 12.2 descends the result to $X$. That the generator of $J$ is a monomial is unique factorization in a regular local ring.
 
@@ -42,7 +42,7 @@ This is the chain of Proposition 12.1.4, Step 2, with $I_1$ in place of $I$, and
 
 Node: SG0V10120C · Lean: none
 
-Lean: Steps 1 to 5 are stated as the named input `Singularity.OneBlowup.OneBlowupInputsOver`. Lean proves parts of Steps 1, 3, 4 and 5: the normalization $\tilde X$ and the first normalized blowup $X_1$ for an integral variety, `Singularity.exists_normalization_model` and `Singularity.exists_normalizedBlowup_model`; the invertibility of $J$ on $X_{1,I_1}$ in Step 3, with Proposition 6.2.10(1), Proposition 9.3.5(1) and A.1.16 as hypotheses, `Singularity.OneBlowup.exists_step_isInvertibleInverseImage`; Step 4 on one component, `Singularity.GlobalRTrivialInDim.exists_regular_model`; and Step 5 on one component, `Singularity.GlobalRTrivialInDim.exists_oneNormalizedBlowup`. The stability of $J$ in Step 1 and Step 2 are not proved in Lean.
+Lean: Steps 1 to 5 are stated as the named input `Singularity.OneBlowup.OneBlowupInputsOver`. On one component they are proved, without the stable ideal in the conclusion, as `Singularity.GlobalRTrivialInDim.exists_isBlowup_of_isIntegral`, from the named inputs `Singularity.TaylorIdealOnLocusOver`, `Singularity.DominatingDVR` and `Singularity.ToricResolutionOfLogRegular`, which are not proved. The parts used there include the first normalized blowup $X_1$, `Singularity.exists_normalizedBlowup_model`, the invertibility of $J$ in Step 3, `Singularity.OneBlowup.exists_step_isInvertibleInverseImage`, Step 4, `Singularity.GlobalRTrivialInDim.exists_regular_model`, and Step 5, `Singularity.GlobalRTrivialInDim.exists_oneNormalizedBlowup`.
 
 Step 6 (descent). Proposition 12.2.6 applies to $J'$: it gives a coherent ideal $\mathfrak a \subseteq \mathcal O_X$ with $V(\mathfrak a) = B$ and $\operatorname{Bl}_{\mathfrak a} X \cong Y'$ over $X$. Put $W = Y'$. Then $W$ is regular, and $D = \sigma^{-1}(B) = V(\pi\mathcal O_W)_{\mathrm{red}}$ is an snc divisor. This proves (1).
 

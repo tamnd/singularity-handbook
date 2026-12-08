@@ -40,7 +40,7 @@ For a coherent ideal $J$ on a normal integral scheme $Y$ we write $\overline J$ 
 **Lemma 12.2.2 (normalized blowups are honest blowups).** Let $Y$ be a normal integral scheme of finite type over a field and $J \ne 0$ a coherent ideal on $Y$. There is an integer $d_0 \ge 1$ such that for every $d \ge d_0$
 $$\operatorname{Bl}_{\overline{J^d}} Y = \operatorname{Bl}^\nu_J Y \quad\text{over } Y.$$
 
-Node: SG0V101206 · Lean: none
+Node: SG0V101206 · Lean: `Singularity.IsNormalizedBlowup.exists_isBlowup_integralClosurePowSheaf`
 
 The idea is that the normalized blowup is the Proj of the integral closure of the Rees algebra, which is $\bigoplus_m \overline{J^m}$. This algebra is finite over the Rees algebra, so it is generated in bounded degrees, and a high Veronese subalgebra of it is the Rees algebra of the single ideal $\overline{J^d}$. Proj does not see Veronese subalgebras.
 
