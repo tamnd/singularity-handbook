@@ -26,8 +26,10 @@ The table sorts the main results of the book into three kinds. A result is *prov
 | Property (R) at every valuative point from $\mathrm M_n(k)$, $\mathrm F_n(k)$, $\mathrm C_n(k)$ | open (Question 8.4.3); its first step, the torus reduction, is proved | Section 8.4, Lemma 8.4.4, Problem 25.2.3 |
 | Statement M for Abhyankar valuations over perfect fields | proved | Theorems 13.4.5 and 13.1.11 |
 | Statement M in transcendence degree at most $2$ | proved over every F-finite field | Propositions 22.3.1 and 22.3.2 |
+| Local monomialization in transcendence degree at most $2$ | proved over perfect fields, citing A.7.1 and A.7.2(a) | Proposition 22.3.4 |
+| Statements O and X from local monomialization one transcendence degree higher | proved over perfect fields; circular inside the induction of Chapter 14 | Corollary 17.3.5, Remark 17.3.6 |
 | Statement M from Statements O, X and T | proved over perfect fields and over fields finitely generated over a perfect field | Theorem 17.5.1, Theorem 17.6.3, Corollary 17.6.4 |
-| Statements O and X | open | Statements 16.5.6, 16.6.4; Problem 25.2.1 |
+| Statements O and X | proved in transcendence degree $1$ over perfect fields, citing A.7.1 and A.7.2(a); open in transcendence degree at least $2$ | Statements 16.5.6, 16.6.4; Corollary 22.3.5; Problem 25.2.1 |
 | Statement $\mathrm T_n$ over a perfect field | proved for $n \le 2$, and for $n = 3$ citing A.7.2(b) and A.7.3; open for $n \ge 4$ | Statement 17.2.9, Corollary 17.2.14, Remark 17.2.15; Problem 25.2.1 |
 | Statement $\mathrm F_n$ implies Statement $\mathrm T_n$, for $n \ge 4$ | open | Remark 17.2.10, Section 19.3, Question 25.2.2 |
 | Statement M over the other F-finite fields, $n \ge 3$ | open | Remark 17.6.5, Question 25.2.4 |
