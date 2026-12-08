@@ -89,7 +89,9 @@ The definition asks nothing of $\pi$ directly: it is proper, and Proposition 1.2
 3. $V(J) = \operatorname{Sing} X$ as sets;
 4. $\pi$ is a resolution of $X$ and a log resolution of $X$.
 
-Node: SG0V100107 · Lean: none
+Node: SG0V100107 · Lean: in parts, below
+
+Lean: for every locally Noetherian scheme $X$, reduced or not. Part (1) is the field `Singularity.IsStrongResolution.proper` with `Singularity.IsBlowup.isIso_restrict_supportCompl`, part (2) is `Singularity.IsBlowup.dense_preimage_supportCompl`, part (3) is `Singularity.IsStrongResolution.support_eq_compl_regularLocus`, and part (4) is `Singularity.IsStrongResolution.isResolution` with `Singularity.IsStrongResolution.exists_isSncDivisor_preimage_singularLocus`.
 
 *Proof.* (1) This is the recollection before Definition 1.2.5.
 
