@@ -292,6 +292,8 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Corollary 17.2.14 | SG0V10170X | none | missing |
 | Lemma 17.3.1 | SG0V10170H | `Singularity.Monomialization.IsKrasnerPair.measure_comp_X_add_C_lt` | proved |
 | Theorem 17.3.2 | SG0V10170J | `Singularity.Monomialization.resolvingChartsExist_of_statements` | proved from named hypotheses |
+| Proposition 17.3.4 | SG0V10170Y | none | missing |
+| Corollary 17.3.5 | SG0V10170Z | none | missing |
 | Theorem 17.4.1 | SG0V10170K | `Singularity.Monomialization.oneVariableProperty_of_statementO_X` | proved from named hypotheses |
 | Corollary 17.4.2 | SG0V10170M | none | missing |
 | Theorem 17.5.1 | SG0V10170N | none | missing |
@@ -352,6 +354,8 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Corollary 22.2.5 | SG0V102205 | `Singularity.localUniformization_of_statements` | proved from named hypotheses |
 | Proposition 22.3.1 | SG0V102206 | `Singularity.rankOneMonomializationRatRankOver_one` | proved |
 | Proposition 22.3.2 | SG0V102207 | `Singularity.rankOneMonomializationRatRankOver_two` | proved from named hypotheses |
+| Proposition 22.3.4 | SG0V102208 | none | missing |
+| Corollary 22.3.5 | SG0V102209 | none | missing |
 | Lemma 23.1.2 | SG0V102302 | none | missing |
 | Proposition 23.1.3 | SG0V102303 | none | missing |
 | Theorem 23.1.4 | SG0V102304 | none | missing |
@@ -402,13 +406,13 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 14 | 12 | 2 | 0 | 0 | 10 |
 | 15 | 16 | 8 | 1 | 1 | 6 |
 | 16 | 12 | 5 | 0 | 0 | 7 |
-| 17 | 21 | 8 | 2 | 0 | 11 |
+| 17 | 23 | 8 | 2 | 0 | 13 |
 | 18 | 13 | 7 | 0 | 0 | 6 |
 | 19 | 10 | 2 | 0 | 0 | 8 |
 | 20 | 16 | 8 | 2 | 0 | 6 |
 | 21 | 5 | 1 | 1 | 0 | 3 |
-| 22 | 9 | 1 | 5 | 0 | 3 |
+| 22 | 11 | 1 | 5 | 0 | 5 |
 | 23 | 15 | 6 | 3 | 0 | 6 |
 | 24 | 11 | 3 | 0 | 4 | 4 |
 | 25 | 3 | 0 | 1 | 0 | 2 |
-| all | 365 | 97 | 26 | 15 | 227 |
+| all | 369 | 97 | 26 | 15 | 231 |
