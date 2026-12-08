@@ -70,9 +70,9 @@ Proposition 22.3.2 gives Statement M in the form of Section 8.3. Part IV uses th
 
 **Proposition 22.3.4 (local monomialization in transcendence degree two).** Let $k$ be a perfect field. Then $\mathrm{LM}_2(\Omega)$ holds: every function field in $\Omega$ of transcendence degree $2$ has LM. Hence every field finitely generated over $k$ of transcendence degree at most $2$, with a real absolute value trivial on $k$, has LM. The proof uses [Lip78] and [CJS20, Theorem 0.3].
 
-Node: SG0V102208 · Lean: none
+Node: SG0V102208 · Lean: `Singularity.Monomialization.lmInDim_two`
 
-Lean: Steps 2 to 6 of the proof, with the cited inputs A.7.1 and A.7.2 as hypotheses: Step 2 is `Singularity.exists_isRegularScheme_affineModel`, Step 4 is `Singularity.IsBlowupSequence.exists_affineOpen_dvdPow`, and Steps 3 to 6 with the denominators of Step 8 are `Singularity.exists_unitsMulZPowers_of_isRegularScheme`. The conclusion $\mathrm{LM}_2(\Omega)$ is not yet in Lean.
+Lean: $\mathrm{LM}_2(\Omega)$ is `Singularity.Monomialization.lmInDim_two`, given the cited inputs A.7.1 and A.7.2(a), `Singularity.LipmanSurfaceResolution` and `Singularity.EmbeddedResolutionOfCurves`, and Theorems 13.4.3 and 13.3.7, `Singularity.Monomialization.GeneralizedStability` and `Singularity.Monomialization.HenselizationInvariance`. Steps 3 to 6 are `Singularity.exists_unitsMulZPowers_of_isRegularScheme`, and Steps 7 and 8 are `Singularity.Monomialization.isMonomialChart_twoChart` and `Singularity.Monomialization.hasMonomialDenominators_twoChart`. Step 9 is `Singularity.Monomialization.exists_hasLM_of_trdeg_le_two`, which also takes Proposition 13.1.10(a), `Singularity.Monomialization.HasIsometricEmbeddings`, and reads LM of $K$ through an isometric embedding into $\Omega$.
 
 *Idea of the proof.* Fix one regular affine model. For a finite set $\Psi$, an embedded resolution by blowups of closed points makes the numerators and denominators of $\Psi$ monomial at the centre. If two parameters occur, the Euclidean algorithm of Proposition 22.3.2 removes one of them. Each blowup and each step of the algorithm adjoins fractions whose denominator is a monomial of the final chart. This gives monomial denominators over the fixed model, and Lemma 13.2.5 gives LM.
 
@@ -110,7 +110,9 @@ The proof needs $k$ perfect only in (C3) and through the conventions of Part IV.
 
 **Corollary 22.3.5 (Statements O and X in transcendence degree one).** Let $k$ be a perfect field. Then Statements O and X hold in transcendence degree $1$, and $\mathrm{RC}(l, U, \psi)$ holds for every state $(l, U)$ of transcendence degree $1$ and every nonzero $\psi \in l[Y]$. The proof uses [Lip78] and [CJS20, Theorem 0.3].
 
-Node: SG0V102209 · Lean: none
+Node: SG0V102209 · Lean: `Singularity.Monomialization.statementO_one`
+
+Lean: Statements O and X in transcendence degree $1$ are `Singularity.Monomialization.statementO_one` and `Singularity.Monomialization.statementX_one`, and $\mathrm{RC}(l, U, \psi)$ is `Singularity.Monomialization.resolvingChartsExist_of_trdeg_eq_one`, from `Singularity.Monomialization.lmInDim_two`, given A.7.1, A.7.2(a) and Theorems 13.4.3 and 13.3.7.
 
 *Proof.* For a state $(l, U)$ of transcendence degree $1$, the field $l(U)$ is a function field in $\Omega$ of transcendence degree $2$, so it has LM by Proposition 22.3.4. Proposition 17.3.4 gives $\mathrm{RC}(l, U, \psi)$. Proposition 22.3.4 gives $\mathrm{LM}_2(\Omega)$, and Corollary 17.3.5 with $d = 1$ gives Statements O and X in transcendence degree $1$. $\square$
 

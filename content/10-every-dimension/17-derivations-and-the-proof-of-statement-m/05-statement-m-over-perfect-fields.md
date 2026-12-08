@@ -16,7 +16,7 @@ We now put the pieces together. Corollary 17.4.2 gives local monomialization of 
 
 Node: SG0V10170N · Lean: none
 
-Lean: only the weaker form of Statement M recorded by `Singularity.RankOneMonomializationOver`, with the inputs `Singularity.Monomialization.MonomializationInputs` as a hypothesis, `Singularity.Monomialization.monomialization_of_perfect`.
+Lean: only the weaker form of Statement M recorded by `Singularity.RankOneMonomializationOver`, with the inputs `Singularity.Monomialization.MonomializationInputs` as a hypothesis, `Singularity.Monomialization.monomialization_of_perfect`. For $n = 3$ and $p > 0$, $\mathrm M_3(k)$ in this form from Statements O and X in transcendence degree $2$ alone, with $\mathrm T_3$ from Corollary 17.2.14(b), is `Singularity.Monomialization.monomialization_three_of_statementO_two`, which also takes these inputs, Proposition 17.2.13 and the cited resolution theorems as hypotheses.
 
 *Proof.* Let $K/k$ be a function field of transcendence degree $m \le n$, $V$ a valuation ring of $K$ of rank one with $k \subseteq V$, $A \subseteq V$ a finitely generated $k$-algebra with fraction field $K$, and $\Psi \subseteq K^\times$ finite.
 

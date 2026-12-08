@@ -188,7 +188,9 @@ So Statement T in transcendence degree $n$ follows from the existence of monomia
 
 Then every function field $K$ in $\Omega$ of transcendence degree $n$ has a monomial chart. If $\operatorname{rr}(K) = 1$, property (a) alone suffices.
 
-Node: SG0V10170W · Lean: none
+Node: SG0V10170W · Lean: `Singularity.Monomialization.MonomialChartsFromResolution`
+
+Lean: stated, not proved, as the named input `Singularity.Monomialization.MonomialChartsFromResolution`, with properties (a) and (b) as `Singularity.Monomialization.ResolvesIntegralAffine` and `Singularity.Monomialization.ResolvesDivisors`, (b) for integral varieties over $k$.
 
 *Proof.* Let $r = \operatorname{rr}(K)$, $s = s(K)$ and $c = \operatorname{cork}(K)$, so that $r + c + s = n$. As in Step 3 of the proof of Proposition 17.2.12, $r \ge 1$.
 
@@ -207,6 +209,8 @@ Step 5 (the residue coordinates). The field $\kappa(R)$ is finitely generated ov
 (b) Let $p > 0$. Every function field in $\Omega$ of transcendence degree $3$ and positive corank has a terminal pair, so $\mathrm T_3$ holds over every perfect field $k$. The proof uses resolution of threefolds, A.7.3 [CP08, CP09], and embedded resolution on regular threefolds, A.7.2(b) [CJS20, Corollary 0.4].
 
 Node: SG0V10170X · Lean: none
+
+Lean: $\mathrm T_2$ over every perfect field is `Singularity.Monomialization.statementT_two` and, for $p > 0$, $\mathrm T_3$ is `Singularity.Monomialization.statementT_three`, with A.7.1 `Singularity.LipmanSurfaceResolution`, A.7.3 `Singularity.ThreefoldResolution`, A.7.2(b) `Singularity.EmbeddedResolutionOfDivisors` and Proposition 17.2.13 `Singularity.Monomialization.MonomialChartsFromResolution` as hypotheses. They keep the hypothesis of bounded derivations of Statement T, which the proofs do not use.
 
 *Proof.* By Proposition 17.2.12 it suffices to show that the fields in question have a monomial chart, and by Proposition 17.2.13 it suffices to check its hypotheses.
 
