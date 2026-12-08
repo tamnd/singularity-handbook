@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.35] - 2026-12-08
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.30. Theorem 15.5.3, Example 16.4.4 and Lemmas 20.1.3 and 20.1.8 are proved, and Definition 9.4.1 has its formal definition. The Lean lines of Theorem 5.2.5, Propositions 7.1.5, 9.4.2, 17.2.12 and 19.3.1 record the new partial results: Step 3 of the proof of 5.2.5(b), part (4) of 7.1.5 for a separated scheme, part (a) of 9.4.2 with named inputs, the terminal pair of 17.2.12 for some $\theta_0$, and all of 19.3.1(b). Examples 19.2.8 and 21.1.9 get a Lean line: the value group $\Gamma_v = G$ of the corank one point, and Step 8 of the example datum.
+
 ## [0.15.34] - 2026-12-08
 
 ### Changed
