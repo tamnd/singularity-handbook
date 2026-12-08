@@ -198,7 +198,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Lemma 11.1.11 | SG0V10110A | `Singularity.exists_hasseSchmidt_of_pBasis` | partial |
 | Corollary 11.1.12 | SG0V10110B | `Singularity.LinkFrame.HasGlobalR.exists_controls_univ` | partial |
 | Lemma 11.2.1 | SG0V10110C | `Singularity.lex_induction` | proved |
-| Proposition 11.2.3 | SG0V10110E | none | missing |
+| Proposition 11.2.3 | SG0V10110E | `Singularity.LinkFrame.mu_lt_of_mem_roundClass`, `Singularity.LinkFrame.mu_lt_of_mem_closureClass`, `Singularity.LinkFrame.ClosureFrame`, `Singularity.LinkFrame.ClosureFrame.n_le`, `Singularity.LinkFrame.ClosureFrame.n_add_j_lt` | partial |
 | Theorem 11.2.4 | SG0V10110F | `Singularity.GlobalROfPropertyRAtFFiniteInDim`, `Singularity.hasGlobalR_of_hasPropertyRAt` | proved from named hypotheses |
 | Proposition 11.3.2 | SG0V10110J | `Singularity.GaussPointOnLink`, `Singularity.LinkFrame.CubeFrame.gaussPoint_mem_cubeLink`, `Singularity.LinkFrame.CubeFrame.idealNorm_le_gaussBeth`, `Singularity.LinkFrame.CubeFrame.controlsAt_iff_gaussBeth`, `Singularity.LinkFrame.CubeFrame.Restricts.isStable`, `Singularity.GaussPointOnLink.ofFiniteType`, `Singularity.KatoBoundarySections`, `Singularity.LinkFrame.framePatchingSystemOf`, `Singularity.LinkFrame.framePatchingSystem`, `Singularity.LinkFrame.frameGaussPoints`, `Singularity.LinkFrame.CubeFrame.gaussPointOnLink`, `Singularity.TaylorValueTransfer`, `Singularity.LinkFrame.CubeControlBaseChange`, `Singularity.LinkFrame.frameVis_res` | partial |
 | Proposition 11.3.3 | SG0V10110K | `Singularity.LinkFrame.FrameSystem.rationalRank_le_max` | proved |
@@ -369,7 +369,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 23.2.10 | SG0V10230D | `Singularity.regularMap_factors_fFinite` | partial |
 | Proposition 23.3.2 | SG0V10230F | `Singularity.resolution_of_ownHull` | proved from named hypotheses |
 | Theorem 23.3.3 | SG0V10230G | `Singularity.not_isFU_laurent` | proved |
-| Proposition 23.3.5 | SG0V10230H | `Singularity.smooth_isProper_of_isPullback`, `Singularity.InfLaurent.not_weierstrassModels`, `Singularity.j_eq_of_variableChange_map`, `Singularity.isAlgebraic_of_variableChange_map`, `Singularity.InfLaurent.not_isAlgebraic_s_a`, `Singularity.isElliptic_weierstrassJ`, `Singularity.weierstrassJ_j`, `Singularity.weierstrassProj`, `Singularity.isProper_weierstrassToSpec`, `Singularity.smooth_weierstrassToSpec`, `Singularity.exists_isPullback_of_isClosed_range`, `Singularity.isOpen_connectedComponent_of_noetherianSpace`, `Singularity.exists_variableChange_of_isPullback`, `Singularity.genus`, `Singularity.weierstrassInfinity`, `Singularity.isPullback_weierstrassBaseChange`, `Singularity.isPullback_projToSpec`, `Singularity.quotientGrading`, `Singularity.projDehomogenizeEquiv`, `Singularity.smooth_of_span_pderiv` | partial |
+| Proposition 23.3.5 | SG0V10230H | `Singularity.InfLaurent.not_descends_ellipticPair` | proved from named hypotheses |
 | Theorem 23.3.7 | SG0V10230J | `Singularity.resolution_iff_ownHull_infinite` | proved from named hypotheses |
 | Proposition 24.1.2 | SG00000018 | `Singularity.Examples.narasimhan` | proved |
 | Theorem 24.2.2 | SG00000015 | `Singularity.residualOrderAlong_pointChart_le` | proved |
@@ -400,7 +400,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 8 | 13 | 3 | 2 | 8 | 0 | 0 |
 | 9 | 18 | 3 | 10 | 4 | 1 | 0 |
 | 10 | 14 | 10 | 0 | 3 | 0 | 1 |
-| 11 | 11 | 5 | 1 | 4 | 0 | 1 |
+| 11 | 11 | 5 | 1 | 5 | 0 | 0 |
 | 12 | 11 | 3 | 3 | 3 | 1 | 1 |
 | 13 | 23 | 14 | 3 | 3 | 1 | 2 |
 | 14 | 12 | 4 | 2 | 6 | 0 | 0 |
@@ -412,7 +412,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 20 | 16 | 10 | 4 | 0 | 0 | 2 |
 | 21 | 5 | 3 | 2 | 0 | 0 | 0 |
 | 22 | 11 | 1 | 8 | 2 | 0 | 0 |
-| 23 | 15 | 6 | 3 | 6 | 0 | 0 |
+| 23 | 15 | 6 | 4 | 5 | 0 | 0 |
 | 24 | 11 | 3 | 0 | 0 | 4 | 4 |
 | 25 | 3 | 0 | 1 | 1 | 0 | 1 |
-| all | 369 | 171 | 51 | 80 | 19 | 48 |
+| all | 369 | 171 | 52 | 80 | 19 | 47 |
