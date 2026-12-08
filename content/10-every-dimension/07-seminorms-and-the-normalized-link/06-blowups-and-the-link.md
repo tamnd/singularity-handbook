@@ -20,7 +20,7 @@ where $\operatorname{ord}_E(\pi)$ is the order of a generator of $\pi\mathcal O_
 
 Node: SG0V10070Y · Lean: `Singularity.LinkPoint.IsDivisorial`
 
-Lean: with `Singularity.LinkPoint.IsDivisorialPoint` on a model. That $w_E$ is the only point with its centre is not in Lean.
+Lean: with `Singularity.LinkPoint.IsDivisorialPoint` on a model. That $w_E$ is the only point of the link with its centre is `Singularity.LinkPoint.IsDivisorialPoint.eq_of_centre_eq`.
 
 The integer $c = \operatorname{ord}_E(\pi)$ is at least $1$, because $\eta_E \in V(\pi\mathcal O_W)$, and finite, because $\pi\mathcal O_W$ is nonzero at the generic point of every component of $W$, which lies in the dense open set $p^{-1}(X \setminus V(\pi))$. The absolute value $e^{-\operatorname{ord}_E/c}$ is bounded on $\mathcal O_{W,\eta_E}$ with maximal ideal $\{\lvert\cdot\rvert < 1\}$, so by Propositions 7.1.4 and 7.1.5 it is a point of $W^\beth$ with centre $\eta_E$, and $\lvert\pi\mathcal O_W\rvert = e^{-1}$. So $w_E$ is a point of the link. Conversely $w_E$ is the only point of the link centred at $\eta_E$: such a point is a bounded seminorm on the discrete valuation ring $\mathcal O_{W,\eta_E}$ with the value $e^{-1/c}$ on a uniformizer, and Proposition 7.2.6 with one parameter shows it is $w_E$. So the tube of $\eta_E$ is the single point $w_E$.
 
@@ -34,7 +34,7 @@ The integer $c = \operatorname{ord}_E(\pi)$ is at least $1$, because $\eta_E \in
 
 Node: SG0V10070Z · Lean: `Singularity.LinkPoint.reduction`
 
-Lean: with `Singularity.LinkPoint.tubeOver` and `Singularity.LinkPoint.tubePartition`. The relation $\operatorname{red}_W = q \circ \operatorname{red}_{W'}$ is not in Lean.
+Lean: with `Singularity.LinkPoint.tubeOver` and `Singularity.LinkPoint.tubePartition`. The relation $\operatorname{red}_W = q \circ \operatorname{red}_{W'}$ is `Singularity.LinkPoint.reduction_eq_apply_reduction`.
 
 If $q \colon W' \to W$ is a morphism with $p \circ q = p'$ for models $p$, $p'$, then
 $$\operatorname{red}_W = q \circ \operatorname{red}_{W'}$$
@@ -58,7 +58,7 @@ Parts (2) and (3) hold for every model.
 
 Node: SG0V100710 · Lean: none
 
-Lean: the homeomorphism, for the blowup, `Singularity.IsBlowup.isHomeomorph_comap`, and for the normalized blowup of an integral $X$ with integrally closed local rings, `Singularity.IsNormalizedBlowup.isHomeomorph_comap`. The other two claims are not in Lean.
+Lean: the homeomorphism, for the blowup, `Singularity.IsBlowup.isHomeomorph_comap`, and for the normalized blowup of an integral $X$ with integrally closed local rings, `Singularity.IsNormalizedBlowup.isHomeomorph_comap`. Parts (2) and (3) for every model are `Singularity.LinkPoint.apply_reduction` and `Singularity.LinkPoint.idealNorm_lift`. That $p$ is a model is not in Lean.
 
 *Proof.* (1) By the paragraph after Definition 7.3.1, $\operatorname{Bl}_JX$ and $\operatorname{Bl}^\nu_JX$ are models when $V(J) \subseteq V(\pi)$. Theorem 7.3.5(3) gives the homeomorphism. (2) This is the functoriality of centres stated after Definition 7.3.3. (3) Let $x = \operatorname{red}_X(w)$ and $y = \operatorname{red}_W(w)$, so $p(y) = x$ by (2), and let $f_1, \dots, f_m$ generate $J'_x$. Their pullbacks generate $(J'\mathcal O_W)_y$, and $\lvert p^*f_l\rvert_w = \lvert f_l\rvert_w$ by the definition of $p^{\mathrm{an}}$ (the paragraph after Proposition 7.1.5). Taking the maximum over $l$ gives (3). Only (2) and the identification of links were used, so (2) and (3) hold for every model. $\square$
 
