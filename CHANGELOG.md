@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.33] - 2026-12-08
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.28. Lemmas 16.5.1, 16.5.2 and 21.1.8 are proved. Proposition 16.6.3 is proved with the count of Corollary 16.3.3(b) as a hypothesis, and Propositions 7.6.4 and 7.6.6 with the cited result A.1.16 as a hypothesis. Definitions 7.2.1, 7.5.1, 7.5.2, 7.6.1, 7.6.2 and 16.6.1 are formalized. Theorems 7.5.3 and 7.5.5 and Propositions 7.5.4 and 7.6.5 are stated in Lean but not proved, and stay highlighted as unproved. The Lean lines of 5.2.5, 7.6.3, 15.3.7, 16.5.3 and 16.6.2 record the new partial results: Step 2 of the proof of Theorem 5.2.5(b), Theorem 7.6.3(1), Proposition 15.3.7(2), parts (a) to (c) of Definition 16.5.3 and part (a) of Definition 16.6.2.
+
 ## [0.15.32] - 2026-12-08
 
 ### Changed
