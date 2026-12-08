@@ -16,7 +16,7 @@ The terminal pair in the first branch is built from separable algebraic elements
 
 **Lemma 17.2.1 (separable descent of henselizations).** Let $K$ and $M$ be subfields of $\Omega$ finitely generated over $k$, let $M^s$ be the separable closure of $M$ in $\Omega$, and let $T \in \Omega$. Assume $M \subseteq K^h$, $T \in K^h$ and $K \subseteq (M^s(T))^h$. Then there is a field $l$, finitely generated over $k$, with $M \subseteq l \subseteq M^s \cap K^h$ and $(l(T))^h = K^h$.
 
-Node: SG0V101708 · Lean: none
+Node: SG0V101708 · Lean: `Singularity.Monomialization.exists_separableDescent`
 
 *Proof.* Step 1: a henselian field between. Put $H = K^h$, $E = M^s \cap H$ and $F = (E(T))^h$. Since $E \subseteq H$, $T \in H$ and $H$ is henselian, (H2) gives $F \subseteq H$. Also $M \subseteq E$, since $M \subseteq H$ and $M \subseteq M^s$.
 

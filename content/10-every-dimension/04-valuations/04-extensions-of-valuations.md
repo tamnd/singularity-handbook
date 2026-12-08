@@ -60,14 +60,16 @@ The next theorem is the reason why defect is a phenomenon of positive residue ch
 $$[L : K] = d\,e\,f \quad \text{with } d = d(L/K) = p^\nu \text{ for some integer } \nu \ge 0.$$
 In particular, if $\kappa_v$ has characteristic $0$, every finite extension of $K$ is defectless.
 
-Node: SG0V10040G · Lean: `Singularity.Monomialization.OstrowskiLemma`
+Node: SG0V10040G · Lean: `Singularity.Monomialization.exists_defect_eq_pow_of_isHenselian`
 
-Lean: stated as the named input `Singularity.Monomialization.OstrowskiLemma`. Step 1, for purely inseparable extensions, is `Singularity.Monomialization.exists_defect_eq_pow_of_isPurelyInseparable`.
+Lean: from the parts of Theorem 4.5.3 that the proof uses, stated as the named input `Singularity.Monomialization.RamificationTheory`, which is not proved. Residue characteristic $0$ is `Singularity.Monomialization.isDefectless_of_charZero`, and Step 1, for purely inseparable extensions, is `Singularity.Monomialization.exists_defect_eq_pow_of_isPurelyInseparable`.
 
 **Proposition 4.4.5 (multiplicativity).** Let $M/L/K$ be finite extensions and let $v$ be a valuation of $K$ with exactly one extension $u$ to $M$. Then $v$ has exactly one extension $w$ to $L$, $w$ has exactly one extension to $M$, namely $u$, and
 $$e(M/K) = e(M/L)e(L/K), \qquad f(M/K) = f(M/L)f(L/K), \qquad d(M/K) = d(M/L)d(L/K).$$
 
-Node: SG0V10040H · Lean: none
+Node: SG0V10040H · Lean: `Singularity.Monomialization.defect_mul`
+
+Lean: the products are `Singularity.Monomialization.ramificationIndex_mul`, `Singularity.Monomialization.inertiaDegree_mul` and `Singularity.Monomialization.defect_mul`, for every valuation of $M$, and the uniqueness is `Singularity.Monomialization.HasUniqueExtension.tower`.
 
 *Proof.* Every extension of $v$ to $L$ extends further to $M$ (Theorem 4.1.5), and the extension to $M$ restricts back to it; since there is only one extension to $M$, there is only one to $L$, namely $w = u|_L$. Every extension of $w$ to $M$ is an extension of $v$, hence equal to $u$. The group indices in $\Gamma_v \subseteq \Gamma_w \subseteq \Gamma_u$ and the field degrees in $\kappa_v \subseteq \kappa_w \subseteq \kappa_u$ multiply, and so do the degrees in $K \subseteq L \subseteq M$. The formula for $d$ follows by division. $\square$
 
