@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.30] - 2026-12-08
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.24. Lemma 13.3.3 is formalized, with its flatness, so Proposition 20.4.4 rests only on Theorem 13.4.5; Theorem 15.3.5 is proved, and with it Proposition 15.4.5, Theorem 16.2.1 and Corollary 16.2.3; Theorem 16.4.6 and Proposition 17.2.2 are formalized; Propositions 12.1.2 and 12.1.4 are proved in the form of the book from A.1.16 and the cited Theorem 12.1.3. Statement P no longer has a clause (a), which is part of the patching system. Proposition 7.3.4(2) is stated in Lean and highlighted as unproved; Proposition 7.3.6(4), Proposition 13.3.4(b), Theorem 5.3.5(a) and Proposition 15.3.6(a) are proved, and the Lean lines of 5.2.5, 8.2.2, 8.3.1, 8.3.4, 8.3.5, 9.2.2, 9.2.4, 9.2.5, 15.3.4, 18.3.9, 20.2.4 and 23.3.5 record the new partial results. Section 17.2 adds monomial charts and Statement T in transcendence degree at most three, using cited results of Appendix A.7, and the book derives Statements O and X from local monomialization one dimension up.
+
 ## [0.15.29] - 2026-12-08
 
 ### Changed
