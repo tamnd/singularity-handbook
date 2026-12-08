@@ -269,15 +269,15 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 16.1.3 | SG0V101603 | `Singularity.Monomialization.IsKrasnerPair.of_isIndependentDefect` | proved |
 | Theorem 16.2.1 | SG0V101604 | `Singularity.Monomialization.levelZeroDependence_tfae` | proved |
 | Corollary 16.2.3 | SG0V101605 | `Singularity.Monomialization.exists_isPowerApproximant_iff_isOpenDiscWitness` | proved |
-| Theorem 16.3.2 | SG0V101607 | none | missing |
-| Corollary 16.3.3 | SG0V101608 | none | missing |
+| Theorem 16.3.2 | SG0V101607 | `Singularity.Monomialization.card_roots_filter_absVal_sub_le` | proved |
+| Corollary 16.3.3 | SG0V101608 | `Singularity.Monomialization.IsMinimalPowerApproximation.exists_pot_eq` | proved |
 | Theorem 16.4.2 | SG0V10160A | `Singularity.Monomialization.isThickValuation_tfae` | proved |
 | Proposition 16.4.3 | SG0V10160B | `Singularity.Monomialization.isThickValuation_iff_residueTrdeg_add_one_eq` | proved |
 | Proposition 16.4.5 | SG0V10160D | `Singularity.Monomialization.isThicknessConstant_gaussPBasis` | proved |
 | Theorem 16.4.6 | SG0V10160E | `Singularity.Monomialization.PPowerCriterion`, `Singularity.Monomialization.pPowerCriterion` | proved |
 | Lemma 16.5.1 | SG0V10160J | `Singularity.Monomialization.absVal_sub_eq_distance_of_not_mem_valueSet` | proved |
 | Lemma 16.5.2 | SG0V10160K | `Singularity.Monomialization.exists_unitMonomial` | proved |
-| Proposition 16.6.3 | SG0V10160R | `Singularity.Monomialization.pot_chain_of_pot_eq_mul` | proved from named hypotheses |
+| Proposition 16.6.3 | SG0V10160R | `Singularity.Monomialization.IsMinimalPowerApproximation.exists_pot_chain` | proved |
 | Lemma 17.1.2 | SG0V101702 | `Singularity.Monomialization.hasBoundedDerivations_iff` | proved |
 | Lemma 17.1.4 | SG0V101704 | `Singularity.Monomialization.distance_mul_absVal_derivation_le` | proved |
 | Lemma 17.1.5 | SG0V101705 | `Singularity.Monomialization.exists_coeff_bound` | proved |
@@ -405,7 +405,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 13 | 23 | 8 | 3 | 2 | 10 |
 | 14 | 12 | 2 | 0 | 0 | 10 |
 | 15 | 16 | 16 | 0 | 0 | 0 |
-| 16 | 12 | 9 | 1 | 0 | 2 |
+| 16 | 12 | 12 | 0 | 0 | 0 |
 | 17 | 23 | 13 | 1 | 1 | 8 |
 | 18 | 13 | 7 | 0 | 0 | 6 |
 | 19 | 10 | 2 | 0 | 0 | 8 |
@@ -415,4 +415,4 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 23 | 15 | 6 | 3 | 0 | 6 |
 | 24 | 11 | 3 | 0 | 4 | 4 |
 | 25 | 3 | 0 | 1 | 0 | 2 |
-| all | 369 | 127 | 41 | 18 | 183 |
+| all | 369 | 130 | 40 | 18 | 181 |
