@@ -166,19 +166,19 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Lemma 9.1.5 | SG0V100905 | `Singularity.taylorCoeffIdeal_eq_span_generators` | proved |
 | Lemma 9.1.6 | SG0V100906 | none | missing |
 | Lemma 9.1.8 | SG0V100907 | `Singularity.KatoBoundarySections` | stated |
-| Proposition 9.2.2 | SG0V100909 | none | missing |
+| Proposition 9.2.2 | SG0V100909 | `Singularity.GaussChoice.gaussBeth_eq` | proved from named hypotheses |
 | Proposition 9.2.4 | SG0V10090B | `Singularity.GaussPointOnLink.controlsAt_iff_exists` | proved from named hypotheses |
 | Proposition 9.2.5 | SG0V10090C | `Singularity.GaussPointOnLink.controlsAt_mul_iff` | proved from named hypotheses |
 | Lemma 9.3.1 | SG0V10090D | `Singularity.controlsAt_of_pullbackIdealAt_eq_span` | proved from named hypotheses |
-| Proposition 9.3.3 | SG0V10090F | none | missing |
+| Proposition 9.3.3 | SG0V10090F | `Singularity.controlsAt_of_isLogRefinement` | proved from named hypotheses |
 | Proposition 9.3.5 | SG0V10090G | none | missing |
 | Lemma 9.3.6 | SG0V10090H | `Singularity.taylorCoeffIdeal_map_le_of_logPBasisAt` | proved from named hypotheses |
 | Proposition 9.3.7 | SG0V10090R | none | missing |
 | Proposition 9.3.8 | SG0V10090J | none | missing |
 | Proposition 9.4.2 | SG0V10090M | none | missing |
-| Lemma 9.4.3 | SG0V10090N | none | missing |
-| Lemma 9.4.4 | SG0V10090P | none | missing |
-| Proposition 9.4.5 | SG0V10090Q | none | missing |
+| Lemma 9.4.3 | SG0V10090N | `Singularity.isOpen_setOf_liesOver_idealNorm_lt_one` | proved |
+| Lemma 9.4.4 | SG0V10090P | `Singularity.setOf_liesOver_centre_mem_subset_interior_visibleSet` | proved from named hypotheses |
+| Proposition 9.4.5 | SG0V10090Q | `Singularity.GaussPointOnLink.visibleSet_eq_of_idealNorm_eq` | proved from named hypotheses |
 | Lemma 10.1.3 | SG0V101003 | `Singularity.Patching.PatchingSystem.mt_trans` | proved |
 | Lemma 10.1.5 | SG0V101005 | none | missing |
 | Theorem 10.2.1 | SG0V10100A | `Singularity.Patching.AbstractPatchingTheorem`, `Singularity.Patching.abstractPatchingTheorem` | proved |
@@ -234,7 +234,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 13.4.2 | SG0V10130S | none | missing |
 | Theorem 13.4.3 | SG0V10130T | `Singularity.Monomialization.GeneralizedStability` | stated |
 | Corollary 13.4.4 | SG0V10130V | none | missing |
-| Theorem 13.4.5 | SG0V10130W | `Singularity.Monomialization.LMOfCorankZero` | stated |
+| Theorem 13.4.5 | SG0V10130W | `Singularity.Monomialization.lm_of_corank_eq_zero` | proved from named hypotheses |
 | Proposition 13.5.1 | SG0V10130X | none | missing |
 | Theorem 13.5.2 | SG0V10130Y | none | missing |
 | Corollary 13.5.3 | SG0V10130Z | none | missing |
@@ -261,8 +261,8 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 15.3.7 | SG0V10150G | `Singularity.Monomialization.IsMinimalPowerApproximation.distance_le_absVal_sub` | proved |
 | Lemma 15.4.4 | SG0V10150M | `Singularity.Monomialization.rootDegreeSum_lt` | proved |
 | Theorem 15.4.5 | SG0V10150N | `Singularity.Monomialization.exists_krasnerPair` | proved |
-| Proposition 15.4.6 | SG0V10150P | none | missing |
-| Proposition 15.4.7 | SG0V10150Q | none | missing |
+| Proposition 15.4.6 | SG0V10150P | `Singularity.Monomialization.IsState.exists_isKrasnerPair_of_absVal_eq_one` | proved |
+| Proposition 15.4.7 | SG0V10150Q | `Singularity.Monomialization.IsState.absVal_lt_one_of_isImmediate` | proved |
 | Lemma 15.5.1 | SG0V10150R | `Singularity.Monomialization.resolvingChart_isSmallFor` | proved |
 | Lemma 15.5.2 | SG0V10150S | `Singularity.Monomialization.resolvingChartsExist_of_adjoin` | proved |
 | Theorem 15.5.3 | SG0V10150T | `Singularity.Monomialization.IsKrasnerPair.resolvingChartsExist_of_tame` | proved |
@@ -398,13 +398,13 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 6 | 27 | 2 | 1 | 0 | 24 |
 | 7 | 24 | 10 | 2 | 4 | 8 |
 | 8 | 13 | 2 | 1 | 0 | 10 |
-| 9 | 18 | 1 | 4 | 1 | 12 |
+| 9 | 18 | 2 | 8 | 1 | 7 |
 | 10 | 14 | 10 | 0 | 0 | 4 |
 | 11 | 11 | 3 | 1 | 0 | 7 |
 | 12 | 11 | 2 | 4 | 1 | 4 |
-| 13 | 23 | 8 | 1 | 3 | 11 |
+| 13 | 23 | 8 | 2 | 2 | 11 |
 | 14 | 12 | 2 | 0 | 0 | 10 |
-| 15 | 16 | 14 | 0 | 0 | 2 |
+| 15 | 16 | 16 | 0 | 0 | 0 |
 | 16 | 12 | 9 | 1 | 0 | 2 |
 | 17 | 23 | 13 | 1 | 0 | 9 |
 | 18 | 13 | 7 | 0 | 0 | 6 |
@@ -415,4 +415,4 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 23 | 15 | 6 | 3 | 0 | 6 |
 | 24 | 11 | 3 | 0 | 4 | 4 |
 | 25 | 3 | 0 | 1 | 0 | 2 |
-| all | 369 | 124 | 33 | 18 | 194 |
+| all | 369 | 127 | 38 | 17 | 187 |

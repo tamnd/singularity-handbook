@@ -72,6 +72,8 @@ Proposition 22.3.2 gives Statement M in the form of Section 8.3. Part IV uses th
 
 Node: SG0V102208 · Lean: none
 
+Lean: Steps 2 to 6 of the proof, with the cited inputs A.7.1 and A.7.2 as hypotheses: Step 2 is `Singularity.exists_isRegularScheme_affineModel`, Step 4 is `Singularity.IsBlowupSequence.exists_affineOpen_dvdPow`, and Steps 3 to 6 with the denominators of Step 8 are `Singularity.exists_unitsMulZPowers_of_isRegularScheme`. The conclusion $\mathrm{LM}_2(\Omega)$ is not yet in Lean.
+
 *Idea of the proof.* Fix one regular affine model. For a finite set $\Psi$, an embedded resolution by blowups of closed points makes the numerators and denominators of $\Psi$ monomial at the centre. If two parameters occur, the Euclidean algorithm of Proposition 22.3.2 removes one of them. Each blowup and each step of the algorithm adjoins fractions whose denominator is a monomial of the final chart. This gives monomial denominators over the fixed model, and Lemma 13.2.5 gives LM.
 
 *Proof.* Step 1 (reduction). Let $K$ be a function field in $\Omega$ of transcendence degree $2$, and put $r = \operatorname{rr}(K)$, $s = s(K)$ and $c = \operatorname{cork}(K)$, so that $r + c + s = 2$. If $c = 0$, then $K$ has LM by Theorem 13.4.5. Let $c \ge 1$. The absolute value is not trivial on $K$ (Definition 13.1.1), so $r \ge 1$. Hence $r = 1$, $c = 1$ and $s = 0$, and the residue field $\kappa_K$ is algebraic over $k$.

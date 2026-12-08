@@ -86,7 +86,9 @@ Lean: a weaker form, with Theorem 13.4.3 as the hypothesis `Singularity.Monomial
 
 **Theorem 13.4.5 (Abhyankar valuations have LM).** Every function field in $\Omega$ of corank $0$ has LM. In particular, for every $n \ge 1$, every function field in $\Omega$ of transcendence degree $n$ with $\operatorname{rr}(K) + s(K) = n$ has LM.
 
-Node: SG0V10130W · Lean: `Singularity.Monomialization.LMOfCorankZero`
+Node: SG0V10130W · Lean: `Singularity.Monomialization.lm_of_corank_eq_zero`
+
+Lean: with Theorem 13.4.3 as the hypothesis `Singularity.Monomialization.GeneralizedStability` and Theorem 13.3.7 as the hypothesis `Singularity.Monomialization.HenselizationInvariance`. Steps 1 to 3 of the proof are `Singularity.Monomialization.hasLM_gaussTower`.
 
 *Proof.* Let $K$ have corank $0$, and let $x$, $W$, $\theta$, $\kappa_0$ and $K_0$ be as in Proposition 13.4.2, with $r = \operatorname{rr}(K) \ge 1$.
 

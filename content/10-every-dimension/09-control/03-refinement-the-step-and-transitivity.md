@@ -36,9 +36,9 @@ A refinement of a model replaces $X_I$ by a model that maps to it. To keep the l
 
 **Definition 9.3.2 (log refinement).** Let $I$ and $I'$ be admissible. We say that $I'$ is a *log refinement* of $I$ if $X_{I'} \to X$ factors through a morphism $q \colon X_{I'} \to X_I$ over $X$, and there is a coherent ideal $\mathfrak a$ on the log regular locus $U$ of $X_I$, generated at each point $z \in U$ by boundary sections of $\mathcal O_{X_I,z}$, such that $q^{-1}(U) \to U$ is isomorphic over $U$ to $\operatorname{Bl}^\nu_{\mathfrak a}U \to U$.
 
-Node: SG0V10090E · Lean: none
+Node: SG0V10090E · Lean: `Singularity.IsLogRefinement`
 
-Lean: only the narrower form `Singularity.IsLogRefinement`, with the ideal $\mathfrak a$ on all of $X_I$ and $X_{I'}$ its normalized blowup over all of $X_I$, not only over the log regular locus $U$.
+Lean: `Singularity.IsLogRefinement`, with the boundary sections of $\mathcal O_{X_I,z}$ taken as the elements $g$ with $\pi\mathcal O_{X_I,z} \subseteq \sqrt{g\mathcal O_{X_I,z}}$, which are the boundary sections of the book by Lemma 9.1.8.
 
 The set $U$ is open by Proposition 9.1.2(a). By Proposition 6.2.5(2), the factorization exists if and only if $I\mathcal O_{X_{I'}}$ is invertible, and then $q$ is unique. Boundary sections are nonzero and their zero sets lie in $V(\pi)$, so $V(\mathfrak a)$ is nowhere dense in $U$.
 
@@ -50,9 +50,9 @@ The set $U$ is open by Proposition 9.1.2(a). By Proposition 6.2.5(2), the factor
 $$\mathrm{Tc}_{R'}(JR') = \mathrm{Tc}_R(J)R' \quad\text{for every ideal } J \text{ of } R.$$
 In particular $\lvert\mathrm{Tc}_{I'}(J)\rvert_w = \lvert\mathrm{Tc}_I(J)\rvert_w$ for every coherent ideal $J$ on $X$, and $I \rhd_w J$ implies $I' \rhd_w J$.
 
-Node: SG0V10090F · Lean: none
+Node: SG0V10090F · Lean: `Singularity.controlsAt_of_isLogRefinement`
 
-Lean: for the narrower log refinements of `Singularity.IsLogRefinement`, the proposition is `Singularity.controlsAt_of_isLogRefinement`, and the local statement that $R'$ is log regular with $\mathrm{Tc}_{R'}(JR') = \mathrm{Tc}_R(J)R'$ is `Singularity.exists_logChart_taylorCoeffIdeal_map_eq`, both from `Singularity.KatoBoundarySections`, `Singularity.LogPBasisAt` and `Singularity.KatoLogRefinement`, which are not proved. The algebraic form along a log refinement map, with `Singularity.KatoBoundarySections` and the lifting property of both rings as hypotheses, is `Singularity.taylorCoeffIdeal_map_eq_of_isLogRefinementMap`.
+Lean: the proposition is `Singularity.controlsAt_of_isLogRefinement`, and the local statement that $R'$ is log regular with $\mathrm{Tc}_{R'}(JR') = \mathrm{Tc}_R(J)R'$ is `Singularity.exists_logChart_taylorCoeffIdeal_map_eq`, both from `Singularity.KatoBoundarySections`, `Singularity.LogPBasisAt` and `Singularity.KatoLogRefinement`, which are not proved. The algebraic form along a log refinement map, with `Singularity.KatoBoundarySections` and the lifting property of both rings as hypotheses, is `Singularity.taylorCoeffIdeal_map_eq_of_isLogRefinementMap`.
 
 *Proof.* The centre $x$ of $w$ on $X_I$ lies in the log regular locus $U$, and near $x$ the morphism $X_{I'} \to X_I$ is the normalized blowup of an ideal generated at $x$ by boundary sections. By Proposition 9.1.2(c), applied to a chart $(Q, e)$ of $R$, the ring $R'$ is log regular for $\pi R'$, every boundary section of $R'$ has the form $u\,e^c$ with $u \in R'^\times$ and $c \in Q^{\mathrm{gp}}$, and $R'$ is a localization of the ring $B = R[e^c : c \in Q^{\mathrm{gp}},\ e^c \in R']$.
 

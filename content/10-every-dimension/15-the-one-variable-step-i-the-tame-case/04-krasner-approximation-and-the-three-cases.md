@@ -138,9 +138,9 @@ If $|U| = 1$, then $\delta = 1$ by Lemma 15.1.3(a), and the residue $\bar U$ dec
 
 (c) No Krasner pair for $(l, U)$ is in case W-out.
 
-Node: SG0V10150P · Lean: none
+Node: SG0V10150P · Lean: `Singularity.Monomialization.IsState.exists_isKrasnerPair_of_absVal_eq_one`
 
-Lean: only the claim that case W-out does not occur, `Singularity.Monomialization.IsKrasnerPair.not_isCaseWOut`.
+Lean: the other parts are `Singularity.Monomialization.IsState.isAlgebraic_residue` and `Singularity.Monomialization.IsState.residue_not_mem_residueField` for the residue, `Singularity.Monomialization.IsKrasnerPair.isCaseT_of_isSeparable_residue` with the lift `Singularity.Monomialization.IsState.isKrasnerPair_of_lift` for (a), `Singularity.Monomialization.IsKrasnerPair.isCaseWIn_of_not_isSeparable_residue` for (b) and `Singularity.Monomialization.IsKrasnerPair.not_isCaseWOut` for (c).
 
 *Proof.* *The residue.* The residue field of $l(U)$ contains $\kappa_l(\bar U)$ and has the same transcendence degree $s(l)$ over $k$ as $\kappa_l$, because $(l, U)$ is a state; so $\bar U$ is algebraic over $\kappa_l$. If $\bar U = \bar c$ with $c \in l$ and $|c| \le 1$, then $|U - c| < 1$, against the state condition. So $\bar U \notin \kappa_l$.
 
@@ -168,7 +168,9 @@ A state $(l, U)$ is immediate if $l(U)/l$ is an immediate extension, that is, if
 
 (c) In case W-out, the extension $l(a)(U)/l(a)$ is not immediate. So in a wild step in which $l(a)(U)/l(a)$ is immediate, the pair is in case W-in.
 
-Node: SG0V10150Q · Lean: none
+Node: SG0V10150Q · Lean: `Singularity.Monomialization.IsState.absVal_lt_one_of_isImmediate`
+
+Lean: the other parts are `Singularity.Monomialization.IsKrasnerPair.not_mem_henselizationIn` for (b) and `Singularity.Monomialization.IsKrasnerPair.not_isImmediate_of_isCaseWOut` with its consequence `Singularity.Monomialization.IsKrasnerPair.isCaseWIn_of_isImmediate` for (c). Part (a) uses Theorem 4.6.4(a) in $\Omega$, `Singularity.Monomialization.exists_absVal_sub_lt_of_isImmediate`.
 
 *Proof.* (a) If $|U| = 1$, then $\bar U \notin \kappa_l$ by Proposition 15.4.6, while $\bar U$ lies in the residue field of $l(U)$; so $l(U)/l$ is not immediate.
 
