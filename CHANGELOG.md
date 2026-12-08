@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.47] - 2026-12-09
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.42. Proposition 3.2.5, Lemma 8.4.4 and Theorem 9.1.4 are proved. Step 2 of the proof of Theorem 9.1.4 has left the bundle of inputs of Theorem 12.3.1, which now has five named inputs, of which Lean proves A.1.16. Corollary 22.2.3 is proved with the inputs of Theorem 12.3.1 as a hypothesis. Definitions 4.7.1 and 4.7.2 get Lean lines. Lemma 4.7.3 gets part (a), Lemma 11.1.2 parts (2) and (5), and Lemma 18.2.4 and Proposition 19.2.4 further pieces; all four stay partial. A.7.3 gets a node for its named input, which Theorem 17.2.14 uses.
+
 ## [0.15.46] - 2026-12-09
 
 ### Changed
