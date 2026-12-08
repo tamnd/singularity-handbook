@@ -35,9 +35,11 @@ The word *simple* refers to the components. Suppose that $D$ is snc at $x \in D$
 
 Node: SG0V100801 · Lean: none
 
-Lean: only the regularity of the components of a divisor that is snc everywhere, `Singularity.isRegularScheme_subscheme_of_isSncDivisor`.
+Lean: of part 1, only the regularity of the components of a divisor that is snc everywhere, `Singularity.isRegularScheme_subscheme_of_isSncDivisor`; the neighbourhood $U$ is not in Lean. Part 2 is `Singularity.existsUnique_span_prod_pow_of_isSncAt`, below.
 
-Node: SG0V100802 · Lean: none
+Node: SG0V100802 · Lean: `Singularity.existsUnique_span_prod_pow_of_isSncAt`
+
+Lean: part 2 is `Singularity.existsUnique_span_prod_pow_of_isSncAt`, on a locally Noetherian $W$. The inclusion $V(\mathfrak g) \subseteq D$ near $x$ puts $z_1 \cdots z_r$ in the radical of $\mathfrak g_x$ by `Singularity.stalkIdeal_le_radical_of_support_inter_subset`, and the exponents are unique by `Singularity.IsRegularSystemOfParameters.eq_of_span_prod_pow_eq`.
 
 *Proof.* Idea of the proof: the conditions in Definition 8.1.1 are statements about finitely many coherent sheaves and finitely many closed subschemes at one point, and each of them spreads to a neighbourhood. The only point that needs care is that the $z_i$ stay part of a regular system of parameters at nearby points, which we get from a dimension count. Part 2 is unique factorization.
 

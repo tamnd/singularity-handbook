@@ -45,6 +45,8 @@ In this definition the transform of $f$ on $U_{i+1}$ is $f$ divided by the $d$-t
 
 Node: SG0V10010C · Lean: none
 
+Lean: parts (1) to (3), in every characteristic. Part (1) is `Singularity.notMem_pow_succ_of_iterate_pderiv_notMem` and part (3) is `Singularity.iterate_pred_pderiv_mem_of_mem_pow`, over every commutative ring. For part (2), $H$ passes through the origin by `Singularity.eval_iterate_pred_pderiv_eq_zero`, $g$ is not a constant by `Singularity.iterate_pred_pderiv_ne_C`, and $V(g)$ is regular at every closed point of $H$ by `Singularity.isRegularLocalRing_maximalContact`, without the Jacobian criterion. The regularity of $H$ at its points that are not closed, a localization of the closed case, and part (4) are not in Lean.
+
 *Proof of (1) to (3).* (1) If $f$ had order at least $d + 1$ at a point $a \in U$ with prime ideal $\mathfrak p_a$, then $f \in \mathfrak p_a^{d+1}$, and applying the derivation $\partial/\partial z$ $d$ times would give $h \in \mathfrak p_a$, that is, $h(a) = 0$, contradicting $a \in U$.
 
 (2) Since $f \in \mathfrak m_0^d$, the same argument gives $g \in \mathfrak m_0$, so $0 \in H$. At every point $a \in H$ we have $\partial g/\partial z = h$, and $h(a) \ne 0$. By the Jacobian criterion $H$ is smooth over $k$ at $a$, hence regular [RegSm], and it has codimension one in $\mathbb A^n_k$ because $g$ is not a constant.
