@@ -33,6 +33,8 @@ The first proposition is the reduction itself. We call its output the trivial fr
 
 Node: SG0V10080A · Lean: none
 
+Lean: in pieces, over any field. Part (1): a variety has a normalization that is the disjoint union of normalizations of its irreducible components, `Singularity.exists_isNormalization_sigmaDesc`; for an integral variety whose boundary contains the singular locus and has empty interior, the normalization is integral, of no larger dimension and regular off the inverse image of the boundary, `Singularity.exists_normalization_model`. Parts (2) and (4), for an integral variety with integrally closed local rings and an ideal with nowhere dense support off which it is regular: the normalized blowup makes the inverse image of the ideal invertible and is again such a variety, of no larger dimension, `Singularity.exists_normalizedBlowup_model`. Part (3), the projectivity of $\rho$ and the isomorphism claims are not part of these statements.
+
 *Proof.* Idea of the proof: normalization and normalized blowup are both isomorphisms where nothing needs to be done, and the hypothesis $\operatorname{Sing} X \subseteq B$ says that nothing needs to be done off $B$. We give the steps.
 
 Step 1. Since $X$ is Noetherian and reduced, it has finitely many irreducible components $X_1', \dots, X_s'$, each integral with its reduced structure, and its normalization is the disjoint union of the normalizations $\tilde X_i'$ of the $X_i'$ [Har, Exercise II.3.8]. Each $\tilde X_i'$ is normal and integral, and $\nu$ is finite by Theorem 6.2.4. A finite morphism is separated and of finite type, so $\tilde X$ is separated and of finite type over $k$.

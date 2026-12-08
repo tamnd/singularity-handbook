@@ -99,7 +99,7 @@ Its discriminant is $\Delta = j^2/(j - 1728)^3 \ne 0$ and its $j$-invariant is $
 
 Node: SG0V10230H · Lean: none
 
-Lean: only Step 1, `Singularity.smooth_isProper_of_isPullback`, Steps 4 and 5 in coordinates, `Singularity.InfLaurent.not_weierstrassModels`, with `Singularity.j_eq_of_variableChange_map` and `Singularity.isAlgebraic_of_variableChange_map`, the conclusion drawn from Step 5, `Singularity.InfLaurent.not_isAlgebraic_s_a`, and the facts on $W(j)$, `Singularity.isElliptic_weierstrassJ` and `Singularity.weierstrassJ_j`. Steps 2 and 3 and the first half of Step 4 are not in Lean.
+Lean: only Step 1, `Singularity.smooth_isProper_of_isPullback`, Steps 4 and 5 in coordinates, `Singularity.InfLaurent.not_weierstrassModels`, with `Singularity.j_eq_of_variableChange_map` and `Singularity.isAlgebraic_of_variableChange_map`, the conclusion drawn from Step 5, `Singularity.InfLaurent.not_isAlgebraic_s_a`, and the facts on $W(j)$, `Singularity.isElliptic_weierstrassJ` and `Singularity.weierstrassJ_j`. Steps 2 and 3 and the first half of Step 4 are not in Lean; for them Lean has the base change of Proj, `Singularity.isPullback_projToSpec`, and the grading of a quotient by a homogeneous ideal, `Singularity.quotientGrading`.
 
 The curve is well defined: $s \ne 0, 1728$ because $s$ is transcendental over $\mathbb F_p$, and $a_0 \ne 0, 1728$ because the constant term of $a_0$ is $t_1^p \notin \mathbb F_p$.
 

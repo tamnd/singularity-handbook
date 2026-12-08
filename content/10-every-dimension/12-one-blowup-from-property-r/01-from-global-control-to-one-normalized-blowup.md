@@ -34,9 +34,9 @@ Recall from the Remark after Definition 11.1.9 the absolute form of global prope
 
 **Proposition 12.1.2 (log regular model).** Let $A$ be a trivial frame of a pair over an F-finite field $k$, on the component $Y = X_{1,i}$ with boundary ideal $\pi$, and assume that $A$ has global property (R). Then there is a stable ideal $I$ of $A$ such that $Y_I = \operatorname{Bl}^\nu_I Y$ is log regular for $\pi\mathcal O_{Y_I}$ at every point of $V(\pi\mathcal O_{Y_I})$ and regular at every other point.
 
-Node: SG0V101202 · Lean: none
+Node: SG0V101202 · Lean: `Singularity.LinkFrame.exists_logRegular_model_of_trivialFrame`
 
-Lean: the form with the cited input A.1.16 as a hypothesis is `Singularity.GlobalRTrivialInDim.exists_logRegular_model`.
+Lean: over any field, for the trivial frame on a normal integral variety, with the cited input A.1.16, `Singularity.DominatingDVR`, as a hypothesis.
 
 *Proof.* Step 1 (control of the unit ideal). The unit ideal $\mathcal O$ is stable. The absolute form of global property (R) with $J = \mathcal O$ gives a stable ideal $I$ with $I \rhd_w \mathcal O$ for every $w \in \mathcal L(A)$. By Definition 9.2.3, or Proposition 9.2.5(4), this says that the centre on $Y_I$ of every point $w$ of the link is a log regular local ring for $\pi$.
 
@@ -67,9 +67,9 @@ $$V(J_3) \subseteq V(J_1) \cup p(V(J_2)). \tag{12.1.1}$$
 
 **Proposition 12.1.4 (one normalized blowup of the normalization).** Let $(X, B)$ be a pair over an F-finite field $k$, and assume that every trivial frame of $(X, B)$ has global property (R). Then there is a coherent ideal $J$ on $\tilde X$ with $V(J) \subseteq V(\pi)$ such that $W = \operatorname{Bl}^\nu_J\tilde X$ is regular, $W \to \tilde X$ factors through $X_1$, and $V(\pi\mathcal O_W)$, with its reduced structure, is an snc divisor.
 
-Node: SG0V101204 · Lean: none
+Node: SG0V101204 · Lean: `Singularity.HasGlobalRTrivialFrames.exists_isNormalizedBlowup_regular`
 
-Lean: Step 1 on one component, in the form with the cited input A.1.16 and Theorem 12.1.3 as hypotheses, is `Singularity.GlobalRTrivialInDim.exists_toric_model`, and Step 2 for a normal variety is `Singularity.IsNormalizedBlowup.exists_comp_of_support_subset`.
+Lean: over any field, with the cited input A.1.16, `Singularity.DominatingDVR`, and Theorem 12.1.3, `Singularity.ToricResolutionOfLogRegular`, as hypotheses. Step 1 for one trivial frame is `Singularity.LinkFrame.exists_toric_model_of_trivialFrame`, Steps 1 and 2 on one component are `Singularity.TrivialFramesHaveGlobalR.exists_isBlowup_toric`, glued by `Singularity.exists_isBlowup_sigma`, and Step 2 for a normal variety is also `Singularity.IsNormalizedBlowup.exists_comp_of_support_subset`.
 
 *Proof.* Step 1 (the log regular model). For each trivial frame $A_i$, Proposition 12.1.2 gives a stable ideal $I_i$ on $X_{1,i}$. Let $I$ be the ideal on $X_1$ equal to $I_i$ on $X_{1,i}$. Then $V(I) \subseteq V(\pi)$, and $Y = X_{1,I} = \operatorname{Bl}^\nu_I X_1$ is log regular for $\pi$ along $V(\pi\mathcal O_Y)$ and regular elsewhere. Its connected components are integral, being normal and connected. Theorem 12.1.3 applied to $Y$ gives an ideal $I'$ on $Y$ with $V(I') \subseteq V(\pi\mathcal O_Y)$ such that $Y' = \operatorname{Bl}^\nu_{I'} Y$ is regular and $V(\pi\mathcal O_{Y'})_{\mathrm{red}}$ is an snc divisor.
 

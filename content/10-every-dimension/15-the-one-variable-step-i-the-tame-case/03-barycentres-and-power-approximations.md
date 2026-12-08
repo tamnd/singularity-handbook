@@ -49,6 +49,8 @@ $$|U^q - b| \le R^{q-1}\rho'.$$
 
 Node: SG0V10150D · Lean: none
 
+Lean: the estimate for some $b \in E$, not named as the barycentre of the statement, `Singularity.Monomialization.frobeniusBarycentre_estimate`, with `Singularity.Monomialization.choose_pow_mul_pow_eq` and `Singularity.Monomialization.absVal_prod_sub_pow_mul_le`.
+
 *Proof.* In $\mathbb F_p[X]$ we have $(1 + X)^{m} = ((1 + X)^q)^{m'} = (1 + X^q)^{m'}$, and the coefficient of $X^q$ on the right is $m'$. Hence $\binom{m}{q} \equiv m' \not\equiv 0 \pmod p$, so $\binom{m}{q}$ is a nonzero element of $\mathbb F_p \subseteq k$, of absolute value $1$. The numbers $\tau_i - c$ are the roots of the monic polynomial $g(Y + c) \in E[Y]$, so $e_q(\tau_1 - c, \ldots, \tau_m - c)$ is up to sign one of its coefficients and lies in $E$. Thus $b \in E$.
 
 Put $y = U - c$ and $t_i = \tau_i - c$. Then $|y| = R$ and $|t_i - y| = |\tau_i - U| \le \rho' < R$, so $|t_i| = R$ for all $i$. For a subset $I = \{i_1 < \cdots < i_q\}$ of $\{1, \ldots, m\}$ put $t_I = t_{i_1}\cdots t_{i_q}$. Then
@@ -61,9 +63,9 @@ The proof uses nothing about $E$ beyond the fact that it is a field of character
 
 **Theorem 15.3.5 (Frobenius barycentre).** Let $\rho = \mathrm{dist}(U, E) > 0$, and let $g$ be an open disc witness for $U$ over $E$ of degree $m = qm'$, where $q = p^j$ and $p \nmid m'$. Then $E$ contains a level $j$ approximant of $U$: there is $b \in E$ with $|U^q - b| < \rho^q$.
 
-Node: SG0V10150E · Lean: `Singularity.Monomialization.FrobeniusBarycentre`
+Node: SG0V10150E · Lean: `Singularity.Monomialization.exists_frobeniusBarycentre`
 
-Lean: stated as `Singularity.Monomialization.FrobeniusBarycentre`, which is not proved. Theorem 15.4.5 is proved from it.
+Lean: in the big field, from Proposition 15.3.4, `Singularity.Monomialization.frobeniusBarycentre_estimate`. Theorem 15.4.5 and Section 16.2 are proved from it.
 
 *Proof.* The roots $\tau_i$ of $g$ lie in $D^-(U, \rho)$ and are finitely many, so $\rho' = \max_i |U - \tau_i|$ satisfies $\rho' < \rho$. If $q = 1$, take any $c \in E$; then $R = |U - c| \ge \rho > \rho'$, and Proposition 15.3.4 gives $b \in E$ with $|U - b| \le \rho' < \rho$. Let $q > 1$. If $\rho' = 0$, take any $c \in E$ and get $|U^q - b| \le 0$. If $\rho' > 0$, the number $\rho(\rho/\rho')^{1/(q-1)}$ is larger than $\rho$, and since $\rho$ is the infimum of the $|U - c|$, there is $c \in E$ with
 $$\rho \le R = |U - c| < \rho\,(\rho/\rho')^{1/(q-1)}.$$
@@ -78,6 +80,8 @@ When $q = 1$ the theorem gives an element of $E$ closer to $U$ than the distance
 (b) Let $z \in \Omega \setminus E$ with $z^p \in E$, and let $\tau \in \Omega$ be algebraic over $E$ with $[E(\tau) : E] < p$. Then $\mathrm{dist}(z, E) \le |z - \tau|$.
 
 Node: SG0V10150F · Lean: none
+
+Lean: part (a), `Singularity.Monomialization.not_isOpenDiscWitness`. Part (b) is not in Lean.
 
 *Proof.* (a) A witness of degree $m$ with $p \nmid m$ has $j = 0$, and Theorem 15.3.5 gives $b \in E$ with $|U - b| < \rho$, against the definition of $\rho$.
 

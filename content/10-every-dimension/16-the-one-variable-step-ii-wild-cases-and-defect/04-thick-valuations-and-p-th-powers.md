@@ -140,9 +140,9 @@ $$\operatorname{dist}(a, l^p) \le C_0^{-1}\max_i\lvert d_i(a)\rvert \qquad\text{
 
 where $\operatorname{dist}(a, l^p) = \inf_{b \in l}\lvert a - b^p\rvert$. In particular this applies when $x_1, \dots, x_r$ are the coordinates of a monomial chart of $l$.
 
-Node: SG0V10160E · Lean: none
+Node: SG0V10160E · Lean: `Singularity.Monomialization.PPowerCriterion`, `Singularity.Monomialization.pPowerCriterion`
 
-Lean: only the two inequalities, in the big field, `Singularity.Monomialization.pPowerCriterion`, not the last sentence on monomial charts.
+Lean: in the big field; the last sentence, for the coordinates of every regular local chart, `Singularity.Monomialization.IsRegularLocalChart.isPBasis_coordIn` and `Singularity.Monomialization.IsRegularLocalChart.pPowerCriterion_coordIn`.
 
 *Proof.* Let $a = \sum_\alpha c_\alpha^px^\alpha$ be the $p$-expansion. Then
 
