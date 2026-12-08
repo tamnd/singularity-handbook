@@ -21,7 +21,9 @@ A subdivision $\Sigma'$ of $\Sigma$ gives a proper birational morphism $X_{\Sigm
 1. $\Sigma'$ is *regular* if every cone of $\Sigma'$ is regular.
 2. $\Sigma'$ is *projective over* $\Sigma$ if there is a function $\varphi \colon \lvert\Sigma\rvert \to \mathbb R_{\ge0}$ with the following property: for every $\sigma \in \Sigma$ and every $\sigma' \in \Sigma'$ with $\sigma' \subseteq \sigma$ there is $m \in M_{\mathbb Q}$ with $m \ge \varphi$ on $\sigma$ and $\{u \in \sigma : m(u) = \varphi(u)\} = \sigma'$. We call $\varphi$ a *support function* of $\Sigma'$ over $\Sigma$.
 
-Node: SG0V100610 · Lean: none
+Node: SG0V100610 · Lean: `Singularity.Toric.IsProjectiveOver`
+
+Lean: part (1) is `Singularity.Toric.IsRegularFan`.
 
 If $\varphi$ is a support function, then on each $\sigma \in \Sigma$ it is the minimum of the finitely many linear forms $m = m_{\sigma'}$ attached to the cones $\sigma' \subseteq \sigma$ of $\Sigma'$: each of them is $\ge \varphi$ on $\sigma$, and each $u \in \sigma$ lies in some $\sigma'$ (Theorem 6.4.5(2)), where $m_{\sigma'}(u) = \varphi(u)$. So $\varphi$ is concave and piecewise linear with rational slopes on each cone of $\Sigma$, and the cones of $\Sigma'$ inside $\sigma$ are its domains of linearity. The condition $\varphi \ge 0$ is a normalization: for one cone $\sigma$ and a function $\varphi$ satisfying the other conditions, $\varphi + cm_0$ with $m_0$ in the interior of $\sigma^\vee$ and $c \gg 0$ satisfies all of them, since $\varphi$ is a minimum of linear forms and $m_0$ is positive on $\sigma \setminus \{0\}$. It ensures that the exponents $m_{\sigma'}$ lie in $\sigma^\vee$, so that they are exponents of regular functions on $U_\sigma$.
 
@@ -59,7 +61,9 @@ Its elements represent the classes of $N_\sigma$ modulo $\Lambda = \mathbb Zv_1 
 2. If $\Sigma_1$ is projective over $\Sigma$ and $\Sigma_2$ is projective over $\Sigma_1$, then $\Sigma_2$ is projective over $\Sigma$.
 3. There is a finite sequence $\Sigma = \Sigma_0, \Sigma_1, \dots, \Sigma_n$ with $\Sigma_i = \Sigma_{i-1}^*(v_i)$, where each $v_i$ is a primitive vector in the relative interior of a cone of $\Sigma_{i-1}$ that is not regular, such that $\Sigma_n$ is regular. For every such sequence, $\Sigma_n$ is a regular subdivision of $\Sigma$, projective over $\Sigma$, and every regular cone of $\Sigma$ is a cone of every $\Sigma_i$.
 
-Node: SG0V100612 · Lean: none
+Node: SG0V100612 · Lean: `Singularity.RegularSubdivisionExists`, `Singularity.regularSubdivisionExists`
+
+Lean: the other parts are `Singularity.starSubdivisionProjective` and `Singularity.projectiveOverTrans`.
 
 *Idea of the proof.* Part 1 perturbs the linear forms $m_F$ of Theorem 6.4.5(1) by a small multiple of a form that cuts out the required face; part 2 adds a large multiple of the first support function to the second, so that the first one decides between the cones of $\Sigma_1$ and the second one between the cones of $\Sigma_2$ inside them. Part 3 is the two stage construction described above, with an invariant that decreases at each step. In all three parts a linear inequality on a cone is checked at the generators of the cone, which is legitimate because the cone consists of the nonnegative combinations of its generators.
 
@@ -127,7 +131,7 @@ The dual form of Theorem 6.5.3 concerns a single real linear form instead of a f
 2. $\lambda(b_j) < 1$ for $1 \le j \le r'$;
 3. every $a \in S$ is $a = \sum_{j \le r'}c_jb_j + n_0$ with integers $c_j \ge 1$ and $n_0 \in N_0$.
 
-Node: SG0V100614 · Lean: none
+Node: SG0V100614 · Lean: `Singularity.PerronZariskiBases`, `Singularity.perronZariskiBases`
 
 *Proof.* Let $\ell = -\log\lambda \colon \mathbb Z^m \to \mathbb R$, an additive homomorphism with kernel $N_0$; the hypothesis on $S$ says $\ell(a) > 0$ for $a \in S$. The group $\bar N = \mathbb Z^m/N_0$ is torsion free, since $ka \in N_0$ with $k \ge 1$ gives $k\ell(a) = 0$; it is isomorphic to $\ell(\mathbb Z^m)$, so it is free of rank $r'$, and $N_0$ is a direct summand of $\mathbb Z^m$. If $r' = 0$, then $\ell = 0$, so $S$ is empty and any basis of $N_0 = \mathbb Z^m$ works. Let $r' \ge 1$, and let $L = \operatorname{Hom}(\bar N, \mathbb Z)$, a lattice of rank $r'$ with dual $\bar N$. The form $\ell$ induces an injective homomorphism $\bar\ell \colon \bar N \to \mathbb R$, an element of $L_{\mathbb R}$. It lies in no hyperplane $\bar a^\perp \subseteq L_{\mathbb R}$ with $0 \ne \bar a \in \bar N$, because $\bar\ell(\bar a) \ne 0$; since every hyperplane of $L_{\mathbb R}$ spanned by vectors of $L$ has this form, $\bar\ell$ lies in no such hyperplane.
 

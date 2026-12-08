@@ -180,7 +180,7 @@ $$
 W\hat R = \sigma(\Xi_{x'})\hat R, \qquad \sigma(f) = \Phi(f)|_{\varepsilon_l = b_l}.
 $$
 
-Node: SG0V101107 · Lean: `Singularity.LinkFrame.StableChartRel`
+Node: SG0V101107 · Lean: `Singularity.LinkFrame.CubeFrame.StableChartRel`
 
 The substitution $\varepsilon_l \mapsto b_l$ is a continuous ring homomorphism $R[[\varepsilon_1, \dots, \varepsilon_q]] \to \hat R$, because the $b_l$ lie in $\mathfrak m_R\hat R$. In words, near the centre of $z$ the ideal $W$ is a translate of $\Xi$ along the flows, by amounts smaller than their radii. The case $q = 0$ gives $\rho(\Xi, \Xi; z)$ for every $z$ at which $\Xi$ is good.
 

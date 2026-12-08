@@ -73,6 +73,8 @@ The claim in the definition holds because $V(I\mathcal O_Y)$ is locally the zero
 
 Node: SG0V10060C · Lean: none
 
+Lean: only the special case of an integral scheme of finite type over a field, `Singularity.exists_isNormalization_of_locallyOfFiniteType`.
+
 For schemes of finite type over a field the finiteness is the classical theorem of Emmy Noether, see [Eis95, Corollary 13.13]; F-finite Noetherian rings are excellent by Theorem 3.4.5. We record the consequence for normalized blowups. If $X$ is reduced and quasi-excellent and $V(J)$ is nowhere dense, then $\operatorname{Bl}_J X$ is of finite type over $X$, hence quasi-excellent, so $\operatorname{Bl}^\nu_J X$ is finite over $\operatorname{Bl}_J X$. Hence $\operatorname{Bl}^\nu_J X$ is Noetherian, and $\rho$ is proper, as the composite of a finite morphism and a projective one (Proposition 6.1.4).
 
 ### The universal property
@@ -86,6 +88,8 @@ The normalized blowup has the universal property of the blowup, restricted to no
 3. Let $I$ be a second coherent ideal with $V(I)$ nowhere dense, and $p \colon X_1 = \operatorname{Bl}^\nu_I X \to X$. Then $V(J\mathcal O_{X_1})$ is nowhere dense in $X_1$, and $\operatorname{Bl}^\nu_{IJ}X \cong \operatorname{Bl}^\nu_{J\mathcal O_{X_1}}X_1$ over $X$. If $X$ is normal and $L$ is an invertible ideal, then $\operatorname{Bl}^\nu_L X = X$ and $\operatorname{Bl}^\nu_{LK}X \cong \operatorname{Bl}^\nu_K X$ for every coherent $K$ with $V(K)$ nowhere dense.
 
 Node: SG0V10060D · Lean: none
+
+Lean: parts (1) and (2) are `Singularity.IsNormalizedBlowup.universalProperty`.
 
 *Proof.* We write $Z = \operatorname{Bl}_J X$ and $\nu \colon Y \to Z$ for the normalization.
 
@@ -189,6 +193,8 @@ is a coherent ideal of $\mathcal O_X$, where $J^dJ'$ means $(J\mathcal O_{X_J})^
 Statement 4 can fail for $d = d_0$ (Example 6.2.12).
 
 Node: SG0V10060J · Lean: none
+
+Lean: only the support statement of part (1), `Singularity.support_compositeIdeal_subset`, and the analogue of part (1) for an ordinary blowup, `Singularity.IsBlowup.exists_comap_compositeIdeal_eq_of_comap_eq_pow`.
 
 *Proof.* As in the proof of Proposition 6.2.9 we may assume that $X$ is integral, with function field $K$. The morphism $p$ is proper (Theorem 6.2.4), and $p_*\mathcal O_{X_J}$ is coherent: it is the direct image under the projective morphism $\operatorname{Bl}_J X \to X$ of the coherent sheaf $\nu_*\mathcal O_{X_J}$ [Har, Chapter III, Theorem 8.8]. It is a coherent $\mathcal O_X$-algebra contained in the constant sheaf $K$, hence integral over $\mathcal O_X$, hence equal to $\mathcal O_X$ because $X$ is normal.
 

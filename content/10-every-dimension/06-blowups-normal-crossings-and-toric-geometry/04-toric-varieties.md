@@ -151,6 +151,8 @@ $$X_{\Sigma^*(v)} \cong \operatorname{Bl}_{I_\tau}X_\Sigma.$$
 
 Node: SG0V10060Y · Lean: none
 
+Lean: the first claim of part (1) is `Singularity.starSubdivisionIsFan`.
+
 *Idea of the proof.* For part 1 we cut each cone $\sigma$ containing $v$ along the domains of linearity of $\varphi_v$, which is the minimum of finitely many linear forms; the pieces are the pyramids $\langle F, v\rangle$, and the pieces of different cones agree on common faces because $\varphi_v$ is well defined. For part 2 we compute preimages of the affine charts and check properness with the valuative criterion, where a discrete valuation of the function field becomes a lattice point of $N$. Part 3 is a comparison of charts: both sides are glued from the same subrings of $A[M]$.
 
 *Proof of part 1.* Step 1: one cone. Let $\sigma \in \Sigma$ contain $v$. Then $\dim\sigma \ge 1$, and not every facet contains $v$, since the intersection of all facets is the face $\{0\}$ by (C3). For a facet $F$ we have $n_F(v) = 0$ if $v \in F$ and $n_F(v) > 0$ otherwise. By (C3), for $u \in \sigma$ and $t \ge 0$ we have $u - tv \in \sigma$ if and only if $n_F(u) - tn_F(v) \ge 0$ for every facet $F$, and only the facets $F \not\ni v$ give a condition. Hence
