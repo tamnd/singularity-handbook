@@ -100,9 +100,9 @@ The inequality in (e) can be strict: $\mathbb F_p(t)^{\mathrm{perf}}$ is algebra
 
 **Proposition 3.2.5 (perfect ground fields).** Let $k$ be a perfect field. Then $k$ is F-finite with empty $p$-basis. If $L/k$ is finitely generated, a subset of $L$ is a $p$-basis of $L$ if and only if it is a separating transcendence basis of $L/k$. In particular $L/k$ has a separating transcendence basis, and $\operatorname{pdeg}L = \operatorname{trdeg}_kL$.
 
-Node: SG0V100309 · Lean: none
+Node: SG0V100309 · Lean: `Singularity.isPBasis_iff_isTranscendenceBasis_and_isSeparable`
 
-Lean: the first claim is `Singularity.isPBasis_empty_iff`, and the existence part for a finitely generated extension is `Singularity.Algebra.exists_isPBasis_of_perfectField`.
+Lean: the first claim is `Singularity.isPBasis_empty_iff`. For $L/k$ finitely generated, the comparison of $p$-bases with separating transcendence bases is `Singularity.isPBasis_iff_isTranscendenceBasis_and_isSeparable`, for finite subsets of $L$, which is no restriction since both kinds of bases are finite here; the last sentence is `Singularity.exists_isPBasis_card_eq_trdeg` and `Singularity.pDegree_eq_trdeg_of_perfectField`.
 
 *Proof.* Since $k = k^p$, the empty set is a $p$-basis. Let $d = \operatorname{trdeg}_kL$; by Theorem 3.2.4(c), $\operatorname{pdeg}L = d$ and $[L : L^p] = p^d$.
 

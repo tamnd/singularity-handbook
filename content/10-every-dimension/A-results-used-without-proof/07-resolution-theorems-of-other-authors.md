@@ -1,6 +1,6 @@
 ---
 title: Resolution theorems of other authors
-nodes: [SG0V10A701, SG0V10A702]
+nodes: [SG0V10A701, SG0V10A702, SG0V10A703]
 sources: [Lip78, CJS20, CP08, CP09, CP19, Abh56s, Abh66, Cut09, Hir64, Moh87, dJ96, ILO14, Tem17, Zar40, KK05, KK09, Tem13, Gab04, KKMS, HPPS21]
 status: drafted
 drafted_by: writer
@@ -29,6 +29,10 @@ Lean: part (a), for integral varieties over a field, is stated as the named inpu
 *Reference:* (a) [CJS20, Theorem 0.3 and Corollary 0.4]; (b) [CJS20, Corollary 0.4]. *Used in:* (a) in Propositions 22.3.2 and 22.3.4 and Corollary 22.3.5, (b) in Corollary 17.2.14 and Remark 22.3.3; Section 22.3.
 
 **A.7.3 (resolution of threefolds).** Every reduced separated scheme of finite type and of dimension at most three over a field of characteristic $p > 0$ has a resolution, and so does every reduced quasi-excellent scheme of dimension three.
+
+Node: SG0V10A703 · Lean: `Singularity.ThreefoldResolution`
+
+Lean: the first part, for varieties over a field, is stated as the named input `Singularity.ThreefoldResolution`.
 
 *Reference:* [CP08] and [CP09] over fields $k$ with $[k : k^p] < \infty$, [CP19] in general; for $k$ algebraically closed and $p > 5$, first [Abh66], with a shorter proof in [Cut09]. *Used in:* Theorem 1.5.4, Corollary 17.2.14 and Remark 22.3.3; Section 22.3. Section 23.3 mentions it in a discussion.
 

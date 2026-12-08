@@ -55,7 +55,7 @@ The first consequence is a compactification theorem. Nagata's theorem embeds eve
 
 Node: SG0V102501 · Lean: `Singularity.regularCompactification_of_statements`
 
-Lean: proved with Nagata's compactification theorem over a field, `Singularity.NagataCompactification`, and the inputs of the proof of Theorem 12.3.1, `Singularity.OneBlowup.OneBlowupInputs` (A.3.2, Step 2 of the proof of Theorem 9.1.4, Lemma 9.1.8, Proposition 9.1.2(c), A.1.16 and Theorem 12.1.3, of which Lean proves A.1.16), as further hypotheses.
+Lean: proved with Nagata's compactification theorem over a field, `Singularity.NagataCompactification`, and the inputs of the proof of Theorem 12.3.1, `Singularity.OneBlowup.OneBlowupInputs` (A.3.2, Lemma 9.1.8, Proposition 9.1.2(c), A.1.16 and Theorem 12.1.3, of which Lean proves A.1.16), as further hypotheses.
 
 *Proof.* Step 1 (a compactification). By Nagata's compactification theorem [Con07, Theorem 4.1] there is an open immersion $U \to \bar U$ into a scheme $\bar U$ proper over $k$; we regard $U$ as an open subscheme of $\bar U$. Let $Z$ be the closure of $U$ in $\bar U$ with its reduced structure. Since $U$ is regular, it is reduced, and an open subscheme of $\bar U$ whose underlying set lies in $Z$ and which is reduced is an open subscheme of $Z$. So $U$ is a dense open subscheme of $Z$. The scheme $Z$ is closed in $\bar U$, so it is proper over $k$, in particular separated and of finite type, and it is reduced. Every irreducible component of $Z$ is the closure of an irreducible component of $U$, and the two have the same function field, so $\dim Z = \dim U \le n$.
 

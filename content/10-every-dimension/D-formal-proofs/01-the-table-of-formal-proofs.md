@@ -32,7 +32,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Theorem 1.5.7 | SG0000001N | `Singularity.exists_regular_p_alteration` | missing |
 | Theorem 1.5.9 | SG0V10010E | none | missing |
 | Theorem 1.6.4 | SG0V10010M | `Singularity.resolution_of_statements` | proved from named hypotheses |
-| Corollary 1.6.5 | SG0V10010N | none | missing |
+| Corollary 1.6.5 | SG0V10010N | `Singularity.resolution_of_perfect` | proved from named hypotheses |
 | Theorem 1.6.6 | SG0V10010P | `Singularity.resolution_of_FU_of_statements` | proved from named hypotheses |
 | Proposition 2.1.3 | SG0000004E | none | missing |
 | Proposition 2.2.1 | SG0V100203 | none | missing |
@@ -41,7 +41,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 3.1.4 | SG0V100304 | none | missing |
 | Theorem 3.2.3 | SG0V100307 | none | missing |
 | Theorem 3.2.4 | SG0V100308 | none | missing |
-| Proposition 3.2.5 | SG0V100309 | none | missing |
+| Proposition 3.2.5 | SG0V100309 | `Singularity.isPBasis_iff_isTranscendenceBasis_and_isSeparable` | proved |
 | Lemma 3.2.6 | SG0V10030A | none | missing |
 | Theorem 3.2.7 | SG0V10030B | none | missing |
 | Corollary 3.2.10 | SG0V10030C | none | missing |
@@ -155,14 +155,14 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 8.1.10 | SG0V100808 | `Singularity.NormalOneBlowupInDim.oneBlowupInDim` | proved |
 | Proposition 8.2.2 | SG0V10080A | none | missing |
 | Lemma 8.2.4 | SG0V10080B | none | missing |
-| Lemma 8.4.4 | SG0V10080K | none | missing |
+| Lemma 8.4.4 | SG0V10080K | `Singularity.LinkFrame.torusValuation_gauss` | proved |
 | Lemma 8.4.5 | SG0V10080M | `Singularity.LinkFrame.levelFibre_eq_singleton` | proved |
 | Lemma 8.4.7 | SG0V10080Q | none | missing |
 | Proposition 8.4.8 | SG0V10080R | none | missing |
 | Theorem 8.5.1 | SG0V10080N | `Singularity.ReductionFFiniteInDim`, `Singularity.oneBlowup_of_propertyRAt` | proved from named hypotheses |
 | Corollary 8.5.2 | SG0V10080P | none | missing |
 | Proposition 9.1.2 | SG0V100902 | none | missing |
-| Theorem 9.1.4 | SG0V100904 | none | missing |
+| Theorem 9.1.4 | SG0V100904 | `Singularity.existsUnique_isLogTaylorMap_stalk` | proved |
 | Lemma 9.1.5 | SG0V100905 | `Singularity.taylorCoeffIdeal_eq_span_generators` | proved |
 | Lemma 9.1.6 | SG0V100906 | none | missing |
 | Lemma 9.1.8 | SG0V100907 | `Singularity.KatoBoundarySections` | stated |
@@ -172,7 +172,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Lemma 9.3.1 | SG0V10090D | `Singularity.controlsAt_of_pullbackIdealAt_eq_span` | proved from named hypotheses |
 | Proposition 9.3.3 | SG0V10090F | `Singularity.controlsAt_of_isLogRefinement` | proved from named hypotheses |
 | Proposition 9.3.5 | SG0V10090G | none | missing |
-| Lemma 9.3.6 | SG0V10090H | `Singularity.taylorCoeffIdeal_map_le_of_logPBasisAt` | proved from named hypotheses |
+| Lemma 9.3.6 | SG0V10090H | `Singularity.taylorCoeffIdeal_map_le_of_finiteType` | proved from named hypotheses |
 | Proposition 9.3.7 | SG0V10090R | none | missing |
 | Proposition 9.3.8 | SG0V10090J | none | missing |
 | Proposition 9.4.2 | SG0V10090M | none | missing |
@@ -350,7 +350,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Theorem 22.1.4 | SG0V102202 | none | missing |
 | Corollary 22.2.1 | SG0V102203 | `Singularity.logResolution_of_statements` | proved from named hypotheses |
 | Corollary 22.2.2 | SG0V102204 | `Singularity.monomialPrincipalization_of_statements` | proved from named hypotheses |
-| Corollary 22.2.3 | SG0V10010N | none | missing |
+| Corollary 22.2.3 | SG0V10010N | `Singularity.resolution_of_perfect` | proved from named hypotheses |
 | Corollary 22.2.5 | SG0V102205 | `Singularity.localUniformization_of_statements` | proved from named hypotheses |
 | Proposition 22.3.1 | SG0V102206 | `Singularity.rankOneMonomializationRatRankOver_one` | proved |
 | Proposition 22.3.2 | SG0V102207 | `Singularity.rankOneMonomializationRatRankOver_two` | proved from named hypotheses |
@@ -390,15 +390,15 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 
 | Chapter | Results | proved | proved from named hypotheses | stated | missing |
 |---|---|---|---|---|---|
-| 1 | 18 | 4 | 2 | 3 | 9 |
+| 1 | 18 | 4 | 3 | 3 | 8 |
 | 2 | 4 | 0 | 0 | 0 | 4 |
-| 3 | 22 | 4 | 0 | 1 | 17 |
+| 3 | 22 | 5 | 0 | 1 | 16 |
 | 4 | 22 | 5 | 5 | 2 | 10 |
 | 5 | 15 | 6 | 0 | 1 | 8 |
 | 6 | 27 | 3 | 0 | 0 | 24 |
 | 7 | 24 | 17 | 0 | 3 | 4 |
-| 8 | 13 | 2 | 1 | 0 | 10 |
-| 9 | 18 | 2 | 8 | 1 | 7 |
+| 8 | 13 | 3 | 1 | 0 | 9 |
+| 9 | 18 | 3 | 8 | 1 | 6 |
 | 10 | 14 | 10 | 0 | 0 | 4 |
 | 11 | 11 | 4 | 1 | 0 | 6 |
 | 12 | 11 | 3 | 3 | 1 | 4 |
@@ -411,8 +411,8 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 19 | 10 | 2 | 0 | 0 | 8 |
 | 20 | 16 | 10 | 3 | 0 | 3 |
 | 21 | 5 | 3 | 2 | 0 | 0 |
-| 22 | 11 | 1 | 7 | 0 | 3 |
+| 22 | 11 | 1 | 8 | 0 | 2 |
 | 23 | 15 | 6 | 3 | 0 | 6 |
 | 24 | 11 | 3 | 0 | 4 | 4 |
 | 25 | 3 | 0 | 1 | 0 | 2 |
-| all | 369 | 154 | 42 | 18 | 155 |
+| all | 369 | 157 | 44 | 18 | 150 |
