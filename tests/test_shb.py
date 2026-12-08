@@ -482,6 +482,40 @@ class TestFormal(Tmp):
         self.assertEqual(formal.rows(v, Map.load(self.map))[1],
                          ("2", "Lemma 2.1.1", "SG0000000C", "`Singularity.ResolutionDimFourCharP`", "partial"))
 
+    def hypotheses(self):
+        """Theorem 1.1.1 proved from three named hypotheses: Conjecture 1.2.1, the item A.1.1 of an appendix,
+        and a tag that the book does not have."""
+        p = os.path.join(self.map, "blueprint", "nodes", "SG0000000A.yaml")
+        with open(p, "a", encoding="utf-8") as f:
+            f.write("hypotheses: [SG0000000B, SG0000000D, SG0000000Z]\n")
+        self.write("00-test/A-facts/01-facts.md", "---\ntitle: Facts\nnodes: []\nsources: []\nstatus: drafted\n"
+                   "drafted_by: writer\nreviewed_by: []\n---\n## Facts\n\n**A.1.1 (a fact).** A fact.\n\n"
+                   "Node: SG0000000D · Lean: none\n")
+
+    def test_labels(self):
+        self.hypotheses()
+        (v,) = load(self.content)
+        lab = formal.labels(v)
+        self.assertEqual(lab["SG0000000A"], ("Theorem 1.1.1", "Theorem"))
+        self.assertEqual(lab["SG0000000B"], ("Conjecture 1.2.1", "Conjecture"))
+        self.assertEqual(lab["SG0000000D"], ("A.1.1", ""))
+
+    def test_hypotheses(self):
+        """A result proved from named hypotheses has a row in Table D.1.3 that gives them by their numbers in the
+        book, with a mark on each that is open, and its state in Table D.1.1 links to that table."""
+        self.hypotheses()
+        (v,) = load(self.content)
+        smap = Map.load(self.map)
+        self.assertEqual(formal.rows(v, smap)[0][4], "proved from named hypotheses")
+        self.assertEqual(formal.hypotheses(v, smap),
+                         [("Theorem 1.1.1", "Conjecture 1.2.1 (open), A.1.1, SG0000000Z")])
+        text = formal.markdown(v, smap)
+        self.assertIn("| Theorem 1.1.1 | SG0000000A | `Singularity.isResolution_id` | "
+                      "[proved from named hypotheses](#v0-app-d-named-hypotheses) |", text)
+        self.assertIn("[]{#v0-app-d-named-hypotheses}**Table D.1.3 (named hypotheses).**", text)
+        self.assertIn("| Theorem 1.1.1 | Conjecture 1.2.1 (open), A.1.1, SG0000000Z |", text)
+        self.assertIn("| all | 2 | 0 | 1 | 0 | 0 | 1 |", text)
+
     def test_write(self):
         argv = ["formal", "--map", self.map, "--content", self.content, "--volume", "0"]
         with redirect_stdout(io.StringIO()), redirect_stderr(io.StringIO()):
@@ -492,6 +526,7 @@ class TestFormal(Tmp):
         self.assertIn("| Theorem 1.1.1 | SG0000000A | `Singularity.isResolution_id` | proved |", text)
         self.assertIn("| 1 | 1 | 1 | 0 | 0 | 0 | 0 |", text)
         self.assertIn("| all | 2 | 1 | 0 | 0 | 0 | 1 |", text)
+        self.assertTrue(text.endswith("**Table D.1.3 (named hypotheses).**\n\n| Result | Hypotheses |\n|---|---|\n"))
         faults, _ = check(load(self.content), Map.load(self.map), self.tmp)
         self.assertEqual(faults, [])
 
