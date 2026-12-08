@@ -4,6 +4,16 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.41] - 2026-12-09
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.36. Theorem 13.3.7, Propositions 13.3.4 and 13.4.2 and Theorem 17.4.1 are proved, and Theorem 13.3.7 is no longer a named input of Theorem 13.4.5, Propositions 20.4.4, 20.4.5 and 22.3.4 and Corollary 22.3.5, which keep their other inputs. Definition 16.6.2 is in Lean with the checks that follow it. Proposition 7.5.4 has parts (1) and (2) in Lean, and Lemma 8.4.4 parts (1) to (3). Part (a) of Proposition 17.6.2 is now complete, which the Lean line of Proposition 18.4.4 also records.
+
+### Fixed
+
+- The edition paragraph of 0.15.40 no longer repeats the word "Version".
+
 ## [0.15.40] - 2026-12-08
 
 ### Changed
