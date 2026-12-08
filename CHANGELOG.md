@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.38] - 2026-12-08
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.33. Theorem 16.3.2, Corollary 16.3.3 and Proposition 16.6.3 are proved, the last one no longer with the count of Corollary 16.3.3(b) as a hypothesis. The Lean lines of Theorems 22.1.1 and 22.1.3 record the cases of dimensions two and three, derived from the statements that remain open there, and Section 22.3 says so where it lists what the method still needs. The Lean lines of Lemma 13.3.5, Definitions 16.5.3 and 16.6.2, Proposition 17.2.12 and Example 19.2.8 record the new partial results, among them part (b) of 13.3.5, part (d) of 16.5.3, parts (b) to (d) of 16.6.2 for F = k(z), and e'(v) = 1 in 19.2.8.
+
 ## [0.15.37] - 2026-12-08
 
 ### Changed
