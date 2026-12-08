@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.46] - 2026-12-09
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.41. The cited result A.1.16 is proved in Lean. Theorem 6.2.6, Proposition 7.3.6, Propositions 7.6.4 and 7.6.6 and Proposition 12.1.2 depended only on A.1.16 and are now proved. A.1.16 is also dropped from the hypotheses of the other nodes. Definition 8.3.4 is proved for any field with a rank one absolute value. The last sentences of Theorem 14.4.1 and Corollary 14.4.3 are proved, with Proposition 13.1.10(a) as a hypothesis. A.2.3 gets a node for its named input, and Proposition 8.2.2 records the projectivity of rho under it; 8.2.2 stays partial. A.7.1 and A.7.2 name the inputs that Lean uses. Definition 20.1.6 gets a Lean line for the logarithmic Jacobian.
+
 ## [0.15.45] - 2026-12-09
 
 ### Changed
