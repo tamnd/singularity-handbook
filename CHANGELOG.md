@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.55] - 2026-12-09
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.52. Proposition 13.5.1 is proved. Proposition 19.3.2 gets a Lean line for (a), (b) and the p-independence in (c), and stays partial: the extension to a p-basis, (d) and (e) are open. Example 16.5.4 gets a Lean line for its computations, and Worked example 20.4.6 gets a Lean line for Steps 2 to 4 at level 0; the higher levels are open.
+
 ## [0.15.54] - 2026-12-09
 
 ### Changed
