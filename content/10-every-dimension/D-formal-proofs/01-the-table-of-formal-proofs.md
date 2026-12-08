@@ -287,9 +287,9 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 17.2.2 | SG0V101709 | `Singularity.Monomialization.exists_isTerminalPair_of_coordinateDistance_eq_zero` | proved |
 | Theorem 17.2.3 | SG0V10170A | `Singularity.Monomialization.exists_isTerminalPair_of_not_hasBoundedDerivations` | proved |
 | Corollary 17.2.4 | SG0V10170B | `Singularity.Monomialization.hasBoundedDerivations_of_corank_eq_zero` | proved |
-| Proposition 17.2.12 | SG0V10170V | none | missing |
+| Proposition 17.2.12 | SG0V10170V | `Singularity.Monomialization.exists_isTerminalPair_of_isMonomialChart_of_root` | proved |
 | Proposition 17.2.13 | SG0V10170W | `Singularity.Monomialization.MonomialChartsFromResolution` | stated |
-| Corollary 17.2.14 | SG0V10170X | none | missing |
+| Corollary 17.2.14 | SG0V10170X | `Singularity.Monomialization.exists_isTerminalPair_of_trdeg_le_two`, `Singularity.Monomialization.exists_isTerminalPair_of_trdeg_le_three` | proved from named hypotheses |
 | Lemma 17.3.1 | SG0V10170H | `Singularity.Monomialization.IsKrasnerPair.measure_comp_X_add_C_lt` | proved |
 | Theorem 17.3.2 | SG0V10170J | `Singularity.Monomialization.resolvingChartsExist_of_statements` | proved |
 | Proposition 17.3.4 | SG0V10170Y | `Singularity.Monomialization.exists_isResolvingChart_of_hasLM` | proved |
@@ -406,7 +406,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 14 | 12 | 4 | 0 | 0 | 8 |
 | 15 | 16 | 16 | 0 | 0 | 0 |
 | 16 | 12 | 12 | 0 | 0 | 0 |
-| 17 | 23 | 15 | 0 | 1 | 7 |
+| 17 | 23 | 16 | 1 | 1 | 5 |
 | 18 | 13 | 8 | 0 | 0 | 5 |
 | 19 | 10 | 2 | 0 | 0 | 8 |
 | 20 | 16 | 10 | 3 | 0 | 3 |
@@ -415,4 +415,4 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 23 | 15 | 6 | 3 | 0 | 6 |
 | 24 | 11 | 3 | 0 | 4 | 4 |
 | 25 | 3 | 0 | 1 | 0 | 2 |
-| all | 369 | 148 | 44 | 18 | 159 |
+| all | 369 | 149 | 45 | 18 | 157 |
