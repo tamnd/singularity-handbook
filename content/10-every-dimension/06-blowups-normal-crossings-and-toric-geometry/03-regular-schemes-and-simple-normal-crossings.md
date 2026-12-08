@@ -79,7 +79,9 @@ The two notions agree when the monoid is free.
 
 So a point $x$ of a scheme $W$ is log regular for $\pi$ with a free monoid if and only if $W$ is regular at $x$ and $V(\pi)$ is snc at $x$.
 
-Node: SG0V10060P · Lean: none
+Node: SG0V10060P · Lean: in parts, below
+
+Lean: part 1 is `Singularity.exists_logChart_free_of_span_eq_maximalIdeal`, with the chart `Singularity.LogChart.ofOrthant`, $e^a = z_1^{a_1}\cdots z_r^{a_r}$. In part 2, $R$ is regular by `Singularity.LogChart.isRegularLocalRing_of_free`, the $e_i$ and lifts of a regular system of parameters of $R/I_Q$ generate $\mathfrak m_R$ by `Singularity.LogChart.span_freeMono_sup_eq_maximalIdeal`, each $e_i$ is prime by `Singularity.LogChart.prime_freeMono`, and $\sqrt{\pi R} = (e_1\cdots e_r)$ is `Singularity.LogChart.radical_eq_span_prod_freeMono`. The last sentence, in local form at a point, is `Singularity.exists_logChart_free_iff`.
 
 *Proof.* Part 1. The monoid $\mathbb N^r$ is toric. The ring $R$ is a domain, so each $z^a$ is a nonzerodivisor, and it lies in $\mathfrak m_R$ for $a \neq 0$. The ideal $I_Q$ is $(z_1, \dots, z_r)$, because every $z^a$ with $a \neq 0$ is a multiple of some $z_i$, and $R/(z_1, \dots, z_r)$ is regular of dimension $d - r$ [Mat, Theorem 14.2]. The element $a_0 = (1, \dots, 1)$ is interior, with $e^{a_0} = z_1\cdots z_r$, so condition 3 is the hypothesis.
 

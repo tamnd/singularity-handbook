@@ -80,6 +80,8 @@ In particular $\nu$ is a resolution of $X$. Every reduced scheme of finite type 
 
 Node: SG0V100102 · Lean: none
 
+Lean: for $X$ integral and locally of finite type over a field. There $\nu$ is finite by `Singularity.Curves.isFinite_normalizationHom`, $\tilde X$ is regular by `Singularity.Curves.isRegularScheme_normalization`, $\nu$ is an isomorphism over the normal locus by `Singularity.Curves.isIso_normalizationHom_restrict_normalLocus`, and the normal locus is $\operatorname{Reg} X$ by `Singularity.Curves.coe_normalLocus`; so $\nu$ is a resolution, `Singularity.Curves.isResolution_normalizationHom`. The last sentence, for $X$ separated, is `Singularity.Curves.resolutionInDim_one`, through the reduction to integral schemes `Singularity.Reduction.reductionToIntegral`. Excellent rings are not yet defined in Lean, so the theorem for reduced excellent Noetherian schemes is not in Lean.
+
 *Proof.* We may check every assertion on an affine open $U = \operatorname{Spec} A$ of $X$, because the normalization is compatible with restriction to open subschemes. Let $\mathfrak p_1, \dots, \mathfrak p_s$ be the minimal primes of $A$ and $A_i = A/\mathfrak p_i$, with integral closure $A_i'$ in its fraction field $K_i$. By the discussion after Definition 1.1.4, $A' = \prod_i A_i'$.
 
 *Step 1: $\nu$ is finite and proper.* Each $A_i$ is excellent, being a quotient of an excellent ring, and is a domain. The integral closure of an excellent domain in its fraction field is a finite module [Mat, Section 32], [EGA4-7, Scholie 7.8.3]. So each $A_i'$ is a finite $A_i$-module, hence a finite $A$-module, and $A' = \prod_i A_i'$ is a finite $A$-module. A finite morphism is proper [Har, Exercise II.4.1].
