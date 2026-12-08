@@ -18,7 +18,7 @@ Throughout, $k$ is an F-finite field of characteristic $p > 0$ and $n \ge 0$. A 
 
 Node: SG0V102203 · Lean: `Singularity.logResolution_of_statements`
 
-Lean: proved with the inputs of the proof of Theorem 12.3.1, `Singularity.OneBlowup.OneBlowupInputs` (A.3.2, Step 2 of the proof of Theorem 9.1.4, Lemma 9.1.8, Proposition 9.1.2(c), A.1.16 and Theorem 12.1.3, of which Lean proves A.1.16), as a further hypothesis.
+Lean: proved with the inputs of the proof of Theorem 12.3.1, `Singularity.OneBlowup.OneBlowupInputs` (A.3.2, Lemma 9.1.8, Proposition 9.1.2(c), A.1.16 and Theorem 12.1.3, of which Lean proves A.1.16), as a further hypothesis.
 
 *Proof.* The set $\operatorname{Sing} X$ is closed and nowhere dense (Step 3 of the proof of Theorem 22.1.1), so $B = \operatorname{Sing} X \cup E$ is closed and nowhere dense and contains $\operatorname{Sing} X$: the pair $(X, B)$ is a pair in the sense of Definition 8.1.3. By Theorem 22.1.1(1) it has a strong resolution $J$. Then $V(J) \subseteq B$ by condition (a), $\operatorname{Sing} X \subseteq V(J)$ by Proposition 8.1.4(3), $W$ is regular by (b) and $\sigma^{-1}(B)$ is an snc divisor by (c). By Proposition 8.1.4(1), $\sigma$ is an isomorphism over $X \smallsetminus V(J)$, which contains $X \smallsetminus B$. This is Remark 8.1.8. $\square$
 
@@ -43,7 +43,7 @@ The pair form of Theorem 22.1.1 with a boundary containing the zero set of an id
 
 Node: SG0V102204 · Lean: `Singularity.monomialPrincipalization_of_statements`
 
-Lean: proved with the inputs of the proof of Theorem 12.3.1, `Singularity.OneBlowup.OneBlowupInputs` (A.3.2, Step 2 of the proof of Theorem 9.1.4, Lemma 9.1.8, Proposition 9.1.2(c), A.1.16 and Theorem 12.1.3, of which Lean proves A.1.16), as a further hypothesis.
+Lean: proved with the inputs of the proof of Theorem 12.3.1, `Singularity.OneBlowup.OneBlowupInputs` (A.3.2, Lemma 9.1.8, Proposition 9.1.2(c), A.1.16 and Theorem 12.1.3, of which Lean proves A.1.16), as a further hypothesis.
 
 *Proof.* Step 1 (the pair). The set $B$ is a finite union of closed nowhere dense subsets, so it is closed and nowhere dense, and it contains $\operatorname{Sing} X$; so $(X, B)$ is a pair, and $V(I) \subseteq B$.
 
@@ -86,7 +86,9 @@ Over a perfect field a regular scheme of finite type is smooth, and the conclusi
 
 **Corollary 22.2.3 (perfect ground fields).** Let $k$ be a perfect field of characteristic $p > 0$ and $n \ge 0$. Assume Statements $\mathrm M_n(k)$, $\mathrm F_n(k)$, $\mathrm C_n(k)$ and $\mathrm P_n(k)$, and assume that Question 8.4.3 has a positive answer for $k$ and $n$. Then the conclusions of Theorem 22.1.1 and of Corollaries 22.2.1 and 22.2.2 hold over $k$, and in each of them the scheme $W$ is smooth over $k$ and every irreducible component of the snc divisor is smooth over $k$.
 
-Node: SG0V10010N · Lean: none
+Node: SG0V10010N · Lean: `Singularity.resolution_of_perfect`
+
+Lean: proved with the inputs of the proof of Theorem 12.3.1, `Singularity.OneBlowup.OneBlowupInputs`, as a further hypothesis: `Singularity.resolution_of_perfect` gives the conclusions of Theorem 22.1.1, from which Corollaries 22.2.1 and 22.2.2 follow, and the smoothness over $k$ of every regular scheme proper over a variety over $k$ and of the irreducible components of every snc divisor on it.
 
 *Proof.* A perfect field is F-finite (Proposition 3.2.5), so Theorem 22.1.1 and Corollaries 22.2.1 and 22.2.2 apply. In each, $W = \operatorname{Bl}_J X$ is projective over $X$, hence of finite type over $k$, and it is regular. The irreducible components of an snc divisor on $W$, with their reduced structure, are regular (Lemma 8.1.2(1)) and of finite type over $k$. A regular scheme of finite type over a perfect field is smooth over it [RegSm]. $\square$
 
@@ -113,7 +115,7 @@ Statement M with $\Psi = \emptyset$ is local uniformization for valuations of ra
 
 Node: SG0V102205 · Lean: `Singularity.localUniformization_of_statements`
 
-Lean: parts (1) and (2) together, proved with the inputs of the proof of Theorem 12.3.1, `Singularity.OneBlowup.OneBlowupInputs` (A.3.2, Step 2 of the proof of Theorem 9.1.4, Lemma 9.1.8, Proposition 9.1.2(c), A.1.16 and Theorem 12.1.3, of which Lean proves A.1.16), as a further hypothesis.
+Lean: parts (1) and (2) together, proved with the inputs of the proof of Theorem 12.3.1, `Singularity.OneBlowup.OneBlowupInputs` (A.3.2, Lemma 9.1.8, Proposition 9.1.2(c), A.1.16 and Theorem 12.1.3, of which Lean proves A.1.16), as a further hypothesis.
 
 *Idea of the proof.* Resolve $\operatorname{Spec} A$ by one blowup that also makes the numerators and denominators of the elements of $\Psi$ monomial (Corollary 22.2.2), find the centre of $V$ on the blowup by the valuative criterion, and take for $B$ the affine chart of the blowup that contains it.
 

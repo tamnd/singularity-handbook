@@ -74,7 +74,7 @@ Recall (Definition 3.2.1) that a $p$-basis of $K$ is a subset $B$ such that the 
 
 Node: SG0V101804 · Lean: none
 
-Lean: only for a finite $p$-basis, `Singularity.IsRingPBasis.existsUnique_ringHom_mvPowerSeries`.
+Lean: only for a finite $p$-basis, `Singularity.IsRingPBasis.existsUnique_ringHom_mvPowerSeries`. For a $p$-basis of any cardinality, the bijectivity of the relative Frobenius that starts the proof is `Singularity.IsPBasisSet.bijective_relativeFrobenius`.
 
 *Idea of the proof.* Modulo $\mathfrak m^{p^e}$ every admissible map is the identity on $K^{p^e}$, and over $K^{p^e}$ the field $K$ is a truncated polynomial ring in $B$. So modulo $\mathfrak m^{p^e}$ the map exists and is unique for each $e$, and the maps for different $e$ fit together.
 

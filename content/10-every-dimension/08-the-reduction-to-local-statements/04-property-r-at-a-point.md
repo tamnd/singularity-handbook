@@ -96,9 +96,9 @@ Then:
 3. $w^T$ is a valuative point of $\mathcal L(A)$, and $w^T \in \operatorname{Fib}(w)$;
 4. with $t_1, \dots, t_j$ as in the preview of graded pairs, the extension of $w^T$ to $K$ is the Gauss norm over the restriction of $w$ to $K^T$ with radii $|t_1|_w, \dots, |t_j|_w$: for $f = \sum_a g_a t^a$ with $g_a \in K^T$, $|f|_{w^T} = \max_a |g_a|_w\,|t|_w^a$.
 
-Node: SG0V10080K · Lean: none
+Node: SG0V10080K · Lean: `Singularity.LinkFrame.torusValuation_gauss`
 
-Lean: parts (1) to (3), for the torus stable affine open set $U_x$ of the frame at the centre $x$ of $w$: $w^T$ is `Singularity.LinkFrame.torusSeminorm`, multiplicative by `Singularity.gradedValue_mul`, with `Singularity.LinkFrame.torusSeminorm_le_one` and `Singularity.LinkFrame.eq_zero_of_torusSeminorm_eq_zero`, part (2) is `Singularity.LinkFrame.idealNorm_torusPoint` and part (3) is `Singularity.LinkFrame.isValuative_torusLink` and `Singularity.LinkFrame.torusLink_mem_levelFibre`. Part (4) is not in Lean.
+Lean: parts (1) to (3), for the torus stable affine open set $U_x$ of the frame at the centre $x$ of $w$: $w^T$ is `Singularity.LinkFrame.torusSeminorm`, multiplicative by `Singularity.gradedValue_mul`, with `Singularity.LinkFrame.torusSeminorm_le_one` and `Singularity.LinkFrame.eq_zero_of_torusSeminorm_eq_zero`, part (2) is `Singularity.LinkFrame.idealNorm_torusPoint` and part (3) is `Singularity.LinkFrame.isValuative_torusLink` and `Singularity.LinkFrame.torusLink_mem_levelFibre`. Part (4) is `Singularity.LinkFrame.torusValuation_gauss`, from `Singularity.LinkFrame.torusValuation_of_mem` and `Singularity.LinkFrame.torusValuation_sum`; by it the extension of $w^T$ to $K$ does not depend on $U$, so the case $U = U_x$ gives the others.
 
 *Proof.* Recall that $w$ is a non-archimedean multiplicative seminorm on $B$, trivial on $k$, with $|f|_w \le 1$ for $f \in B$ because its centre lies in $U$ (Section 7.1), and $|f|_w > 0$ for $f \ne 0$ because $w$ is valuative.
 
