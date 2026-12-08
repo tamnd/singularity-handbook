@@ -4,6 +4,13 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.51] - 2026-12-09
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.48. Theorem 4.1.5 and Definition 16.6.2 are proved. Theorem 5.2.5 and Proposition 20.2.2 are proved modulo Kaplansky's uniqueness theorem and Krull's bound, and Theorem 5.2.5 also modulo the conjugation theorem. Part (1) of Proposition 6.2.11 is in Lean for any ring; the proposition stays partial. Definition 11.3.1 gets the patching system of a frame in Lean, given two inputs that are not proved, and Definition 11.4.3 the critical radius and the two facts on the longer chain. A.6.8 and A.6.9 and Proposition 23.3.5 name the cited results that Lean states as named inputs, with the genus and the point at infinity.
+- Volume 10: the proof of part (2) of Proposition 6.2.11 now shows that the total ring of fractions is the product of the fraction fields of the minimal primes, and that each localization at a prime of the non-normal locus that is not in V(c) is a domain.
+
 ## [0.15.50] - 2026-12-09
 
 ### Changed
