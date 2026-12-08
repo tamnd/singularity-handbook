@@ -48,7 +48,9 @@ A rank one valuation $v$ and its multiples $cv$, $c > 0$, have the same valuatio
 
 **Definition 2.2.4 (normalized link, affine case).** Let $X = \operatorname{Spec}A$ be an affine scheme of finite type over $k$, and let $\pi = (\pi_1, \dots, \pi_r)$ be an ideal of $A$. The *normalized link* $\mathcal L(X, \pi)$ is the set of bounded multiplicative seminorms $w$ on $A$, written $f \mapsto \lvert f\rvert_w$, with $\max_i\lvert\pi_i\rvert_w = e^{-1}$. It carries the topology of pointwise convergence, the coarsest topology for which every map $w \mapsto \lvert f\rvert_w$, $f \in A$, is continuous.
 
-Node: SG0V100205 · Lean: none
+Node: SG0V100205 · Lean: `Singularity.affineNormalizedLink`
+
+Lean: the link is `Singularity.affineNormalizedLink`, a set of functions $A \to \mathbb R$ with the product topology, which is the topology of pointwise convergence, for a finite nonempty set of generators of $\pi$. That $\lvert c\rvert_w = 1$ for $c \in k^\times$ holds for every bounded seminorm is `Singularity.affineNormalizedLink_eq`.
 
 The condition does not depend on the generators: if $f = \sum_ia_i\pi_i$ then $\lvert f\rvert_w \le \max_i\lvert a_i\rvert_w\lvert\pi_i\rvert_w \le \max_i\lvert\pi_i\rvert_w$, so $\max_i\lvert\pi_i\rvert_w$ is the largest value of $w$ on $\pi$. Every point of the link has $\lvert\pi_i\rvert_w < 1$ for all $i$, so its centre lies in $V(\pi)$, and a rank one valuation $v$ with a centre on $X$ lying in $V(\pi)$ gives exactly one point of the link, namely $\lvert f\rvert = e^{-v(f)/c}$ with $c = \min_iv(\pi_i) > 0$. We write $\lvert J\rvert_w = \max_j\lvert g_j\rvert_w$ for an ideal $J = (g_1, \dots, g_s)$; by the same argument it does not depend on the generators.
 
@@ -60,7 +62,9 @@ In the affine case the reason for compactness can be seen in a few lines, and we
 
 **Proposition 2.2.5 (compactness, affine case).** In the situation of Definition 2.2.4, the space $\mathcal L(X, \pi)$ is compact and Hausdorff.
 
-Node: SG0V100206 · Lean: none
+Node: SG0V100206 · Lean: in parts, below
+
+Lean: compactness is `Singularity.compactSpace_affineNormalizedLink`, through `Singularity.isClosed_affineNormalizedLink` and `Singularity.isCompact_affineNormalizedLink`, and the Hausdorff property is `Singularity.t2Space_affineNormalizedLink`. The proof is the one below, and it does not use that $A$ is of finite type over $k$.
 
 *Proof.* Send $w$ to the family $(\lvert f\rvert_w)_{f \in A}$ in the product $P = [0, 1]^A$. This map is injective, and the topology of pointwise convergence is by definition the topology induced from the product topology, so $\mathcal L(X, \pi)$ is homeomorphic to its image. The space $P$ is compact by Tychonoff's theorem and Hausdorff as a product of Hausdorff spaces. The image is the set of points $(t_f)_{f \in A}$ of $P$ that satisfy $t_1 = 1$, $t_{fg} = t_ft_g$ and $t_{f+g} \le \max(t_f, t_g)$ for all $f, g \in A$, $t_c = 1$ for all $c \in k^\times$, and $\max_it_{\pi_i} = e^{-1}$; boundedness is built into $P$. Each condition involves finitely many coordinates and is given by an equality or a non-strict inequality between continuous functions of these coordinates, so each defines a closed subset of $P$. The image is the intersection of these closed sets, hence closed in the compact Hausdorff space $P$, hence compact and Hausdorff. $\square$
 
