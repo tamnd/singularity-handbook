@@ -113,7 +113,9 @@ The last implication we prove here is the reason why condition 2 of Definition 1
 
 $$L_y = (u\, z_1^{a_1} \cdots z_r^{a_r}) = (z_1^{a_1} \cdots z_r^{a_r}).$$
 
-Node: SG0V100108 · Lean: none
+Node: SG0V100108 · Lean: `Singularity.OneBlowup.exists_eq_unit_mul_prod_pow_of_radical_eq`
+
+Lean: the statement at $y$, for $R = \mathcal O_{W,y}$ regular local with $z_1, \dots, z_d$ a regular system of parameters and $L_y = gR$ with $\sqrt{gR} = (z_1 \cdots z_r)$, is `Singularity.OneBlowup.exists_eq_unit_mul_prod_pow_of_radical_eq`. That $z_i$ does not divide $z_j$ for $i \ne j$ is `Singularity.IsRegularSystemOfParameters.not_dvd_of_ne`.
 
 *Proof.* Let $R = \mathcal O_{W,y}$, a regular local ring. Then $R$ is a unique factorization domain [Mat, Theorem 20.3]. Each $z_i$ is a prime element, because $R/z_iR$ is a regular local ring [Mat, Theorem 14.2], hence a domain. For $i \ne j$ the elements $z_i$ and $z_j$ are not associate, since their classes in $\mathfrak m/\mathfrak m^2$ are linearly independent. Since $L$ is invertible, $L_y = gR$ for some $g \ne 0$. The ideal of $V(L)$ at $y$, with its reduced structure, is the radical of $gR$, so $\sqrt{gR} = (z_1 \cdots z_r)$. Write $g = u q_1^{b_1} \cdots q_s^{b_s}$ with $u$ a unit, $q_j$ pairwise non-associate primes and $b_j \ge 1$. Then $\sqrt{gR} = (q_1 \cdots q_s)$, because a product of pairwise non-associate primes generates a radical ideal in a unique factorization domain. So $(q_1 \cdots q_s) = (z_1 \cdots z_r)$, and by unique factorization $s = r$ and, after renumbering, $q_i$ is associate to $z_i$. Absorbing the units into $u$ gives $g = u z_1^{a_1} \cdots z_r^{a_r}$ with $a_i \ge 1$. $\square$
 

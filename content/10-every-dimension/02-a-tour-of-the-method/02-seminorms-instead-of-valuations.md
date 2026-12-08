@@ -16,7 +16,9 @@ Let $k$ be a field and $K$ a finitely generated field extension of $k$. Two valu
 
 **Proposition 2.2.1 (the Zariski-Riemann space is not Hausdorff).** Let $\mathcal O_2 \subsetneq \mathcal O_1$ be two points of $\operatorname{ZR}(K/k)$. Then every open set that contains $\mathcal O_2$ contains $\mathcal O_1$. In particular, if $\operatorname{ZR}(K/k)$ has two points with $\mathcal O_2 \subsetneq \mathcal O_1$, then it is not Hausdorff.
 
-Node: SG0V100203 · Lean: none
+Node: SG0V100203 · Lean: in parts, below
+
+Lean: for $\operatorname{ZR}(K/A)$ with $A$ any ring with a map to $K$, every open set that contains $\mathcal O_2$ contains $\mathcal O_1$, `Singularity.ZariskiRiemann.mem_of_le_of_mem_isOpen`, so $\mathcal O_1$ specializes to $\mathcal O_2$, `Singularity.ZariskiRiemann.specializes_of_le`, and the space is not Hausdorff, `Singularity.ZariskiRiemann.not_t2Space_of_lt`.
 
 *Proof.* Let $U$ be an open set with $\mathcal O_2 \in U$. By Definition 2.1.2 there is a basic open set $U(a_1, \dots, a_m)$ with $\mathcal O_2 \in U(a_1, \dots, a_m) \subseteq U$. Then $a_1, \dots, a_m \in \mathcal O_2 \subseteq \mathcal O_1$, so $\mathcal O_1 \in U(a_1, \dots, a_m) \subseteq U$. If $U_1$ and $U_2$ are open sets containing $\mathcal O_1$ and $\mathcal O_2$, then $\mathcal O_1 \in U_2$ by what we just proved, so $U_1 \cap U_2 \ne \emptyset$, and the two points are not separated. $\square$
 

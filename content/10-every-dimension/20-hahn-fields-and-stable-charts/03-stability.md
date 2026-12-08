@@ -165,6 +165,8 @@ By Proposition 20.2.4 (a), an isometric embedding near the identity on $k$ of a 
 
 Node: SG0V10200P · Lean: none
 
+Lean: part (a) for $F = \hat\Omega$ and $\sigma$ an automorphism: it fixes $k$ if and only if it is near the identity on $k$, `Singularity.Charts.fixesGround_iff_isNearIdentityOn`, so the two classes of generic flows agree, `Singularity.Charts.groundFixingFlows_eq_nearIdentityFlows`. Part (b) for $D = D'$ a field and $k$ a perfect subfield, `Singularity.map_eq_C_of_perfectRing`, with one variable as `Singularity.HasseSchmidtMap.map_perfect`. Part (a) for a proper subfield $F$, and part (b) for rings, are not in Lean.
+
 *Proof.* (a) Let $c \in k$ and $e \ge 0$. Since $k$ is perfect, $c = d^{p^e}$ with $d \in k$. In characteristic $p$, $$\sigma(c) - c = \sigma(d)^{p^e} - d^{p^e} = (\sigma(d) - d)^{p^e},$$ so $|\sigma(c) - c| = |\sigma(d) - d|^{p^e} \le \vartheta^{p^e}$. As $e$ is arbitrary and $\vartheta < 1$, $\sigma(c) = c$.
 
 (b) This is the proof of Lemma 18.2.3: with $c = d^{p^e}$ and $\theta(d) = d + \nu$, $\nu \in (X_1, \dots, X_r)$, we get $\theta(c) = c + \nu^{p^e}$, so $\theta(c) - c$ has no terms of total degree less than $p^e$, for every $e$. $\square$

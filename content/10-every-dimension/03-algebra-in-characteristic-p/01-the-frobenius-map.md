@@ -64,6 +64,8 @@ For example $\mathbb F_p(t^{1/p^2})/\mathbb F_p(t)$ is purely inseparable of exp
 
 Node: SG0V100304 · Lean: none
 
+Lean: part (a) is `Singularity.Algebra.injective_frobenius_iff_isReduced`. Parts (b) and (c) and the minimal polynomial of part (d) are in Mathlib: part (b) is `PerfectField` with `X_pow_sub_C_irreducible_of_prime`, part (c) is `perfectClosure.perfectRing` with `PerfectClosure.lift`, and the minimal polynomial is `IsPurelyInseparable.minpoly_eq`. The Lean files name no declaration for the two claims of part (d) on degrees.
+
 *Proof.* (a) For $a, b \in A$ the binomial theorem gives $(a + b)^p = a^p + b^p + \sum_{0 < i < p}\binom{p}{i}a^ib^{p-i}$, and $p$ divides $\binom{p}{i} = p!/(i!(p-i)!)$ for $0 < i < p$, because $p$ divides the numerator and not the denominator. So $F_A$ is additive; it is multiplicative and sends $1$ to $1$. Its kernel is $\{a : a^p = 0\}$. If $A$ is reduced this is zero. Conversely, if $F_A$ is injective and $a^n = 0$ with $n \ge 1$, choose $e$ with $p^e \ge n$; then $F_A^e(a) = a^{p^e} = 0$, and injectivity of $F_A^e$ gives $a = 0$.
 
 (b) Suppose $K$ is perfect and let $g \in K[T]$ be irreducible and inseparable, that is, with a repeated root in $\overline K$. Then $g$ and $g'$ have a common factor of positive degree, and since $g$ is irreducible, $g$ divides $g'$; as $\deg g' < \deg g$, this forces $g' = 0$. In characteristic $p$ this means $g = \sum_i c_iT^{pi}$. Write $c_i = d_i^p$ with $d_i \in K$, which is possible because $K = K^p$. Then $g = (\sum_i d_iT^i)^p$ by part (a) applied to $K[T]$, so $g$ is not irreducible, a contradiction. Hence every irreducible polynomial over $K$ is separable, and every algebraic extension of $K$ is separable.
