@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.37] - 2026-12-08
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.32. Proposition 22.3.4 is proved with A.7.1, A.7.2, Theorems 13.4.3 and 13.3.7 and Proposition 13.1.10(a) as named inputs, Corollary 22.3.5 with A.7.1, A.7.2 and Theorems 13.4.3 and 13.3.7, and Corollary 13.4.4 with Theorem 13.4.3. Proposition 17.2.13 is stated in Lean as a named input and is marked as not proved. The Lean lines of Propositions 9.4.2 and 13.4.2, Corollaries 14.4.3, 17.2.14 and 17.4.2, Definition 15.4.1, Theorem 17.5.1, Proposition 20.4.5 and Appendix A.7.2 record the new partial results, among them part (d) of 13.4.2, Statements T_2 and T_3 in 17.2.14, the case n = 3 of 17.4.2 and 17.5.1 from Statements O and X in transcendence degree 2, and the case n = 2 of 20.4.5.
+
 ## [0.15.36] - 2026-12-08
 
 ### Changed
