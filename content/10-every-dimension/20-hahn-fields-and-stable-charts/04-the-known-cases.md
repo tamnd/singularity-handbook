@@ -114,7 +114,7 @@ At a point of corank $0$ there are no non-monomial coordinates (Lemma 20.1.3), a
 
 Node: SG0V10200S · Lean: `Singularity.Charts.corankZero_model_etale`
 
-Lean: with Theorem 13.4.5, `Singularity.Monomialization.LMOfCorankZero`, which is not proved, as a hypothesis; Lemma 13.3.3(b), (c) is `Singularity.Monomialization.IsRegularLocalChart.standardEtalePresentation`, and the first assertions are `Singularity.Charts.corankZero_model`.
+Lean: with Theorem 13.4.3 and Theorem 13.3.7 as the hypotheses `Singularity.Monomialization.GeneralizedStability` and `Singularity.Monomialization.HenselizationInvariance`, which give Theorem 13.4.5, `Singularity.Monomialization.lm_of_corank_eq_zero`; Lemma 13.3.3(b), (c) is `Singularity.Monomialization.IsRegularLocalChart.standardEtalePresentation`, and the first assertions are `Singularity.Charts.corankZero_model`.
 
 *Proof.* The field $K$ has LM: by Proposition 13.1.9 if its absolute value is trivial, and by Theorem 13.4.5 otherwise. By (G1) and (G2), as in Step 1 of the proof of Theorem 20.4.1, each $b_i$ is a Gauss element of radius $c_i$ over $K(b_1, \dots, b_{i-1})$, so Lemma 20.2.9 (a), applied $N$ times, gives $\operatorname{cork}(K(b)) = \operatorname{cork}(K) = 0$. The algebra $A[b]$ is finitely generated over $k$, its fraction field is $K(b)$, and its generators have absolute value at most $1$, since $|b_i| = c_i \le 1$; so it is an affine model. Theorem 20.4.1, applied to $L = K$, the model $A[b]$ and the finite set $\Psi \cup \{b_1, \dots, b_N\}$, gives a monomial chart $C_0$ of $K(b)$ with monomial denominators over $A[b]$, in which all these elements are adapted monomials, with property (P). Its number of non-monomial coordinates is $\operatorname{cork}(K(b)) = 0$ by Lemma 20.1.3, so $C_0 = (R; z;\,; w)$. Lemma 13.3.3 (b), for this chart, says that $R$ contains $k[z, w]_{(z)}$ and is essentially étale over it, which is (a). Lemma 13.3.3 (c) gives $\theta \in R$ whose minimal polynomial $G$ over $k(z, w)$ is monic with coefficients in $k[z, w]$, with $|G'(\theta)| = 1$, such that $R$ is the local ring of $D = k[z, w, \theta]$ at its centre, which is $D \cap \mathfrak m_R$. This is (b). $\square$
 
@@ -128,7 +128,7 @@ The radii must be at most $1$ for $A[b]$ to be an affine model; this is the case
 
 Node: SG0V10200T · Lean: `Singularity.Charts.hasLMAtAllEmbeddings_of_statements`
 
-Lean: with Theorem 13.4.5 and Theorem 13.3.7 as hypotheses, `Singularity.Charts.hasLMAtAllEmbeddings_of_statements`.
+Lean: with Theorem 13.4.3 and Theorem 13.3.7 as hypotheses, `Singularity.Charts.hasLMAtAllEmbeddings_of_statements`.
 
 *Proof.* Let $Q \colon K_0 \to \hat\Omega$ be a $k$-embedding and $L = Q(K_0)$ with the restricted absolute value. It is a valued function field over $k$ with $\operatorname{trdeg}_kL \le n$. If the absolute value of $L$ is trivial, $L$ has LM by Proposition 20.4.2. Otherwise Corollary 17.4.2, under the hypotheses assumed, gives LM for every field finitely generated over $k$ of transcendence degree at most $n$ with a real absolute value trivial on $k$, and in particular for $L$. $\square$
 

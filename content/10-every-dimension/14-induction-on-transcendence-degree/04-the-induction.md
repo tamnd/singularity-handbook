@@ -40,7 +40,7 @@ The induction is on the transcendence degree alone, not on the corank, and the s
 
 Node: SG0V10140F · Lean: none
 
-Lean: only the conclusion in the big field, with Theorem 13.4.5 as a hypothesis, `Singularity.Monomialization.lm_of_oneVariable_terminal`.
+Lean: only the conclusion in the big field, with Theorem 13.4.3 and Theorem 13.3.7 as hypotheses, `Singularity.Monomialization.lm_of_oneVariable_terminal`.
 
 *Proof.* Hypothesis (i) of Theorem 14.4.1 holds for every $n$ by Theorem 13.4.5. $\square$
 
