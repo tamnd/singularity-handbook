@@ -255,9 +255,9 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 15.1.5 | SG0V101505 | `Singularity.Monomialization.IsState.adjoin_algebraic` | proved |
 | Theorem 15.2.3 | SG0V101508 | `Singularity.Monomialization.ResolvingChartOfPotentialZero` | stated |
 | Lemma 15.2.4 | SG0V101509 | `Singularity.Monomialization.resolvingChart_recentre` | proved |
-| Proposition 15.3.4 | SG0V10150D | none | missing |
+| Proposition 15.3.4 | SG0V10150D | `Singularity.Monomialization.frobeniusBarycentre_estimate` | proved |
 | Theorem 15.3.5 | SG0V10150E | `Singularity.Monomialization.exists_frobeniusBarycentre` | proved |
-| Corollary 15.3.6 | SG0V10150F | none | missing |
+| Corollary 15.3.6 | SG0V10150F | `Singularity.Monomialization.not_isOpenDiscWitness` | proved |
 | Proposition 15.3.7 | SG0V10150G | none | missing |
 | Lemma 15.4.4 | SG0V10150M | `Singularity.Monomialization.rootDegreeSum_lt` | proved |
 | Theorem 15.4.5 | SG0V10150N | `Singularity.Monomialization.exists_krasnerPair` | proved |
@@ -404,7 +404,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 12 | 11 | 2 | 4 | 1 | 4 |
 | 13 | 23 | 7 | 0 | 3 | 13 |
 | 14 | 12 | 2 | 0 | 0 | 10 |
-| 15 | 16 | 9 | 0 | 1 | 6 |
+| 15 | 16 | 11 | 0 | 1 | 4 |
 | 16 | 12 | 7 | 0 | 0 | 5 |
 | 17 | 23 | 10 | 2 | 0 | 11 |
 | 18 | 13 | 7 | 0 | 0 | 6 |
@@ -415,4 +415,4 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 23 | 15 | 6 | 3 | 0 | 6 |
 | 24 | 11 | 3 | 0 | 4 | 4 |
 | 25 | 3 | 0 | 1 | 0 | 2 |
-| all | 369 | 109 | 26 | 15 | 219 |
+| all | 369 | 111 | 26 | 15 | 217 |

@@ -82,7 +82,7 @@ The proof of uniqueness rests on Theorem 4.6.4. Given an immediate extension and
 
 Node: SG0V10050B · Lean: none
 
-Lean: parts of the proof of (b). Step 1, extension and correction, under the conjugation theorem (Appendix A.4.8), which is stated as `Singularity.Charts.ConjugationTheorem` and not proved: `Singularity.Charts.exists_isIsometricEmbedding_algebraicClosure`, for $\kappa$ algebraically closed and embeddings that need not fix $k$, with `Singularity.Charts.exists_ringHom_valuation_eq` and `Singularity.Charts.eq_of_isEquiv_of_isAlgebraic`. The extension step of Steps 2 and 3, along a Gauss tuple of positive radii to a tuple with the same Gauss property over the image: `Singularity.Charts.exists_isIsometricEmbedding_adjoinTuple`. The choice of the tuples in Steps 2 and 3, Step 4, and parts (a) and (c) are not in Lean.
+Lean: parts of the proof of (b). Step 1, extension and correction, under the conjugation theorem (Appendix A.4.8), which is stated as `Singularity.Charts.ConjugationTheorem` and not proved: `Singularity.Charts.exists_isIsometricEmbedding_algebraicClosure`, for $\kappa$ algebraically closed and embeddings that need not fix $k$, with `Singularity.Charts.exists_ringHom_valuation_eq` and `Singularity.Charts.eq_of_isEquiv_of_isAlgebraic`. The extension step of Steps 2 and 3, along a Gauss tuple of positive radii to a tuple with the same Gauss property over the image: `Singularity.Charts.exists_isIsometricEmbedding_adjoinTuple`. On the image side, Step 2 uses the Gauss formula of radius 1 under a map of fields $\sigma$ that need not fix $k$, `Singularity.Charts.absVal_eval₂_C`. The choice of the tuples in Steps 2 and 3, Step 4, and parts (a) and (c) are not in Lean.
 
 Property (I1) is the largeness of $\hat\Omega$ that Parts IV and V use, and (I2) says that every positive real number is an absolute value. A subfield of finite transcendence degree over $k$ is in particular covered by (b).
 
@@ -120,7 +120,7 @@ The proof of (b) used the size of $\kappa$ only in Step 2, and only to know that
 
 Node: SG0V10050C · Lean: none
 
-Lean: only the case of radius 1, `Singularity.Charts.isGaussTuple_C`.
+Lean: only the case of radius 1, `Singularity.Charts.isGaussTuple_C`, and the same case under a map of fields $\sigma$ into $\hat\Omega$ that need not fix $k$, `Singularity.Charts.absVal_eval₂_C` and `Singularity.Charts.absVal_eval₂_C_eq_one`.
 
 *Proof.* Step 1: the size of $\Lambda$. Let $\kappa_F \subseteq \kappa$ be the residue field of $F$, that is, the set of constant coefficients of the elements of $F$ of value $0$ together with $0$, and choose $a_i \in F^\times$, $i \in I$, whose values form a $\mathbb Q$-basis of $\mathbb Q\Gamma_F$. Let $a \in F^\times$. There are $n \ge 1$ and integers $n_i$, almost all zero, with $nv(a) = \sum_in_iv(a_i)$. The element $b = a^n\prod_ia_i^{-n_i} \in F$ has value $0$, so $\operatorname{lc}(b) \in \kappa_F$, and by the multiplicativity of leading coefficients (Theorem 5.1.4) $\operatorname{lc}(a)^n = \operatorname{lc}(b)\prod_i\operatorname{lc}(a_i)^{n_i}$. So $\Lambda$ is algebraic over $\kappa_F(\operatorname{lc}(a_i) : i \in I)$, and by fact (ii) $$\operatorname{trdeg}_k\Lambda \le \operatorname{trdeg}_k\kappa_F + \operatorname{rr}(\Gamma_F) \le \operatorname{trdeg}_kF \le \aleph_0.$$ Since $\operatorname{trdeg}_k\kappa > \aleph_0$, elements $\omega_1, \dots, \omega_N \in \kappa$ algebraically independent over $\Lambda$ exist.
 
