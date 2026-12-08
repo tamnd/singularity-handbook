@@ -20,7 +20,7 @@ where $\operatorname{ord}_E(\pi)$ is the order of a generator of $\pi\mathcal O_
 
 Node: SG0V10070Y · Lean: `Singularity.LinkPoint.IsDivisorial`
 
-Lean: with `Singularity.LinkPoint.IsDivisorialPoint` on a model. That $w_E$ is the only point of the link with its centre is `Singularity.LinkPoint.IsDivisorialPoint.eq_of_centre_eq`.
+Lean: with `Singularity.LinkPoint.IsDivisorialPoint` on a model. That $w_E$ is the only point of the link with its centre is `Singularity.LinkPoint.IsDivisorialPoint.eq_of_centre_eq`. That $w_E$ is a point of the link, with $1 \le \operatorname{ord}_E(\pi) < \infty$, is not in Lean: the Lean definition is a property of a given point.
 
 The integer $c = \operatorname{ord}_E(\pi)$ is at least $1$, because $\eta_E \in V(\pi\mathcal O_W)$, and finite, because $\pi\mathcal O_W$ is nonzero at the generic point of every component of $W$, which lies in the dense open set $p^{-1}(X \setminus V(\pi))$. The absolute value $e^{-\operatorname{ord}_E/c}$ is bounded on $\mathcal O_{W,\eta_E}$ with maximal ideal $\{\lvert\cdot\rvert < 1\}$, so by Propositions 7.1.4 and 7.1.5 it is a point of $W^\beth$ with centre $\eta_E$, and $\lvert\pi\mathcal O_W\rvert = e^{-1}$. So $w_E$ is a point of the link. Conversely $w_E$ is the only point of the link centred at $\eta_E$: such a point is a bounded seminorm on the discrete valuation ring $\mathcal O_{W,\eta_E}$ with the value $e^{-1/c}$ on a uniformizer, and Proposition 7.2.6 with one parameter shows it is $w_E$. So the tube of $\eta_E$ is the single point $w_E$.
 
@@ -32,9 +32,9 @@ The integer $c = \operatorname{ord}_E(\pi)$ is at least $1$, because $\eta_E \in
 
 **Definition 7.6.2 (the action of a model on the link).** Let $p \colon W \to X$ be a model of $(X, \pi)$. The model acts on the link through the identification $\mathcal L(W, \pi\mathcal O_W) = \mathcal L(X, \pi)$ of Theorem 7.3.5 and the reduction map $\operatorname{red}_W \colon \mathcal L(X, \pi) \to W$ of Definition 7.3.3. The *tube partition* of $W$ is the partition of $\mathcal L(X, \pi)$ into the nonempty tubes $\operatorname{red}_W^{-1}(y)$, $y \in W$.
 
-Node: SG0V10070Z · Lean: `Singularity.LinkPoint.reduction`
+Node: SG0V10070Z · Lean: `Singularity.LinkPoint.reduction`, `Singularity.LinkPoint.reduction_eq_apply_reduction`
 
-Lean: with `Singularity.LinkPoint.tubeOver` and `Singularity.LinkPoint.tubePartition`. The relation $\operatorname{red}_W = q \circ \operatorname{red}_{W'}$ is `Singularity.LinkPoint.reduction_eq_apply_reduction`.
+Lean: with `Singularity.LinkPoint.tubeOver` and `Singularity.LinkPoint.tubePartition`. For a model the tube of $y$ is the fibre $\operatorname{red}_W^{-1}(y)$, `Singularity.LinkPoint.mem_tubeOver_iff`.
 
 If $q \colon W' \to W$ is a morphism with $p \circ q = p'$ for models $p$, $p'$, then
 $$\operatorname{red}_W = q \circ \operatorname{red}_{W'}$$
