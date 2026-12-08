@@ -84,7 +84,7 @@ Hence $\hat\Omega$ is large over $k$.
 
 Node: SG0V10200C · Lean: none
 
-Lean: only Step 1 of the proof of (a), the extension of an isometric embedding of $F$ to the algebraic closure of $F$ in $\hat\Omega$, with the conjugation theorem A.4.8 as the named input `Singularity.Charts.ConjugationTheorem`: `Singularity.Charts.exists_isIsometricEmbedding_algebraicClosure`; and the first step of the proof of (c), the isometric embedding of $F(a)$ with $\tau|_F = \sigma$ and $\tau(a) = a'$: `Singularity.Charts.exists_isIsometricEmbedding_adjoinTuple`. The rest of (a), (b), and the extension of $\tau$ to an automorphism are not in Lean.
+Lean: (a) is `Singularity.Charts.exists_isIsometric_of_trdeg_le` (Theorem 5.2.5(b)), for $\kappa$ of characteristic $p$, with the conjugation theorem A.4.8 and Kaplansky's uniqueness theorem A.4.15 as the named inputs `Singularity.Charts.ConjugationTheorem` and `Singularity.Monomialization.KaplanskyUniqueness`. (b) is `Singularity.Charts.exists_isGaussTuple` (Theorem 5.2.6). Of (c) only the first step, the isometric embedding of $F(a)$ with $\tau|_F = \sigma$ and $\tau(a) = a'$: `Singularity.Charts.exists_isIsometricEmbedding_adjoinTuple`. The extension of $\tau$ to an automorphism, which follows from (a), and the conclusion that $\hat\Omega$ is large (`Singularity.Charts.IsLarge`) are not in Lean.
 
 *Proof.* (b) This is Theorem 5.2.6.
 

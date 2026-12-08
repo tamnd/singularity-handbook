@@ -155,7 +155,7 @@ The notions of Definitions 13.1.3 to 13.1.7 make sense for every valued function
 
 Node: SG0V101309 · Lean: none
 
-Lean: part (a) is stated as the named input `Singularity.Monomialization.HasIsometricEmbeddings`, which is not proved. Part (b) is not stated.
+Lean: part (a) is stated as the named input `Singularity.Monomialization.HasIsometricEmbeddings`, which is not proved. Part (b), for function fields inside $\Omega$, is `Singularity.Monomialization.hasLM_iff_of_isIsometricEquiv`, with the parts `Singularity.Monomialization.isAffineModelIn_transferSubalgebra`, `Singularity.Monomialization.isMonomialChart_transferChart`, `Singularity.Monomialization.isAdapted_transferChart` and `Singularity.Monomialization.hasMonomialDenominators_transferChart`.
 
 *Proof.* (a) This is Theorem 5.2.5(a), applied to the field $\Omega$ of Definition 5.2.2; Proposition 14.1.1 gives the proof again in the form used in Part IV. In outline: one extends the absolute value to an algebraic closure $\bar K$, finds a maximal trivially valued subfield of $\bar K$ containing $k$ and a cross-section of the value group, and embeds $\bar K$ into a Hahn field over this subfield by Kaplansky's uniqueness of maximal immediate extensions [Kap42, Theorem 5]; the constants then go into $\kappa$, which has infinite transcendence degree over $k$. An isometric isomorphism $K \to \sigma(K)$ preserves the value group and induces a $k$-isomorphism of residue fields, so the invariants agree; and $\sigma(K)$ is finitely generated over $k$.
 

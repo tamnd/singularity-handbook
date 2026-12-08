@@ -94,7 +94,7 @@ The proof of Step 1 of Theorem 4.3.2 gives more than an inequality: when $ef$ eq
 **Lemma 4.4.7 (valuation independence).** Let $(L, w)/(K, v)$ be an extension of valued fields with $[L : K] = n$ finite and $e(w/v)f(w/v) = n$. Choose $a_1 = 1, a_2, \dots, a_e \in L^\times$ whose values represent the cosets of $\Gamma_v$ in $\Gamma_w$, and $b_1 = 1, b_2, \dots, b_f \in \mathcal O_w$ whose residues form a basis of $\kappa_w$ over $\kappa_v$. Then the products $a_ib_j$ form a basis of $L$ over $K$, and
 $$w\Bigl(\sum_{i,j}c_{ij}a_ib_j\Bigr) = \min_{i,j}\bigl(v(c_{ij}) + w(a_i)\bigr) \quad \text{for all } c_{ij} \in K.$$
 
-Node: SG0V10040P · Lean: none
+Node: SG0V10040P · Lean: `Singularity.Monomialization.exists_basis_valuation_sum_eq`
 
 *Proof.* The formula is the last display of Step 1 of the proof of Theorem 4.3.2, which also shows that the $ef = n$ products are linearly independent over $K$. So they form a basis. $\square$
 
@@ -102,7 +102,9 @@ A basis with this property is a *valuation basis*. An element $c_0 \in K$ is a *
 
 **Corollary 4.4.8 (best approximation).** Let $(K, v)$ be a valued field and $L/K$ a finite extension such that $v$ has exactly one extension $w$ to $L$ and $L/K$ is defectless. Then every $a \in L$ has a best approximation in $K$: the set $\{w(a - c) : c \in K\}$ has a largest element in $\Gamma_w \cup \{\infty\}$.
 
-Node: SG0V10040J · Lean: none
+Node: SG0V10040J · Lean: `Singularity.Monomialization.exists_forall_valuation_sub_le_of_isDefectlessExtension`
+
+Lean: `Singularity.Monomialization.exists_forall_valuation_sub_le_of_isDefectlessExtension`, for each extension $w$ of $v$ to $L$ with defect $1$, without the assumption that $v$ has exactly one extension.
 
 *Proof.* Since $d(L/K) = 1$, Lemma 4.4.7 gives a valuation basis $a_ib_j$ containing $a_1b_1 = 1$. Write $a = \sum_{i,j}c_{ij}a_ib_j$ and put $a' = a - c_{11}$, the sum of the terms with $(i, j) \ne (1, 1)$. For $c \in K$, $a - c = (c_{11} - c) \cdot 1 + a'$, and by the lemma
 $$w(a - c) = \min\bigl(v(c_{11} - c), w(a')\bigr) \le w(a') = w(a - c_{11}).$$
