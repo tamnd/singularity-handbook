@@ -22,6 +22,8 @@ A Gauss tuple behaves like a tuple of monomial variables: the absolute value of 
 
 Node: SG0V10200Q · Lean: none
 
+Lean: only that $L(b)$ has LM, for a finite Gauss tuple with positive radii, `Singularity.Charts.hasLM_gaussExtension`. Property (P) is not in Lean.
+
 Property (P) is the precise form of the statement that the chart is a chart of $L$ times a toric chart in $b$, followed by a toric refinement. The ring is generated over the ring of a chart of $L$ by Laurent monomials in $b$ with coefficients in $L$, and so are the monomial coordinates. The residue coordinates and the non-monomial coordinates need not have this form; they are elements of $R$. The radii are arbitrary. In Chapter 21 the theorem is applied to the tuple $T$ of a datum of Statement C, whose radii are $|T_i|$, and to the new variables $u$, whose radii lie in $(0, 1)$.
 
 *Proof.* *Idea of the proof.* We adjoin the $b_i$ one at a time, and each time we run the proof of Proposition 13.2.4 and Lemma 13.2.5, starting from a chart of the smaller field that already has property (P). Every ring that these proofs build is generated over the previous one by Laurent monomials in $b_i$ and in the old monomial coordinates, and is then localized at its centre. A localization at the centre does not see which intermediate ring one starts from, and this keeps property (P).
