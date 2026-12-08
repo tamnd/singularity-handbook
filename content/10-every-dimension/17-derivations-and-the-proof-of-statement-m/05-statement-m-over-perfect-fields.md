@@ -40,6 +40,8 @@ Statement M with $\Psi = \emptyset$ is local uniformization of rank one valuatio
 
 Node: SG0V10170P · Lean: none
 
+Lean: part (a) for each $n$, `Singularity.Monomialization.localUniformization_of_perfect`, with the inputs of Theorem 17.5.1, `Singularity.Monomialization.MonomializationInputs`, as a hypothesis; they include Corollary 17.4.2 and Proposition 14.1.1(b), which are not proved. Part (b), which rests on the cited Theorem 13.5.2, is not in Lean.
+
 *Proof.* (a) Write $K = k(\gamma_1, \dots, \gamma_s)$ with all $\gamma_i \ne 0$, and let $\gamma_i' \in \{\gamma_i, \gamma_i^{-1}\}$ be an element lying in $V$, which exists because $V$ is a valuation ring. The algebra $A = k[S, \gamma'_1, \dots, \gamma'_s]$ is finitely generated over $k$, lies in $V$ and has fraction field $K$. Theorem 17.5.1 with this $A$ and $\Psi = \emptyset$ gives a finitely generated $A$-subalgebra $B \subseteq V$ with fraction field $K$ whose local ring at the centre is regular. It contains $S$. This is Corollary 13.1.12, with Corollary 17.4.2 as its hypothesis.
 
 (b) By Theorem 17.5.1, every rank one valuation of every function field over $k$ has local uniformization in the form in which a given finite set of elements of $K^\times$ is made a unit times a monomial in a regular system of parameters. This is the hypothesis of the reduction to rank one, Theorem 13.5.2 of Novacoski and Spivakovsky [NS14], whose conclusion is local uniformization of every valuation of every function field over $k$. $\square$

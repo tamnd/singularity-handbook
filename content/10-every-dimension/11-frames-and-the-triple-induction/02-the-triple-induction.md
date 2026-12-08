@@ -108,7 +108,7 @@ The hypotheses P1 to P8 of Chapter 10 have to be checked for the patching system
 
 Node: SG0V10110G · Lean: `Singularity.FramePatchingInDim`
 
-Lean: the statement only. Part (a) is `Singularity.LinkFrame.CubeControlBaseChange`, and (V5) for $\mathcal G(A)$ follows from it as `Singularity.LinkFrame.frameVis_res`; `Singularity.FramePatchingOver` asks for part (a) together with the patching system of the frame.
+Lean: the statement only. Part (a) is `Singularity.LinkFrame.CubeControlBaseChange`, and (V5) for $\mathcal G(A)$ follows from it as `Singularity.LinkFrame.frameVis_res`; `Singularity.FramePatchingOver` asks for part (a) together with $\mathcal G(A)$ up to isomorphism at every level, `Singularity.LinkFrame.FrameSystem`.
 
 Here P4 and P8 *hold at* a point $w \in \mathcal L(A) = L_\emptyset$ if their conclusions hold for this $w$ and all choices of the other data. Parts (b) to (g) are Questions 11.3.4, 11.3.5, 11.4.2, 11.4.6, 11.4.7 and 11.4.9, where each part is discussed with the construction that is expected to prove it. Statement P is open: no part of it is proved in this book, and we take no view on it beyond what those discussions say. By Proposition 11.2.3(3), every member of $\mathcal B_{\mathrm{rd}}(A)$ or $\mathcal B_{\mathrm{cl}}(A)$ has invariant smaller than $\mu(A)$, and this is all the induction uses about the two classes. The round frames of Definition 11.4.5 are meant to be members of $\mathcal B_{\mathrm{rd}}(A)$, and the example after Proposition 11.2.3 shows that in their simplest form they are not; the closure frames of Definition 11.4.8 are meant to be members of $\mathcal B_{\mathrm{cl}}(A)$, which by Proposition 11.2.3(2) comes down to $m(Z) \le m(A)$.
 

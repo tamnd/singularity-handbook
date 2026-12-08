@@ -58,6 +58,8 @@ Node: SG0V10170A · Lean: `Singularity.Monomialization.exists_isTerminalPair_of_
 
 Node: SG0V10170B · Lean: none
 
+Lean: bounded derivations, `Singularity.Monomialization.hasBoundedDerivations_of_corank_eq_zero`. The equivalence with thickness, Proposition 17.1.7, is not in Lean.
+
 *Proof.* Otherwise Theorem 17.2.3 gives a terminal pair, and Lemma 14.2.2 gives $\operatorname{cork}(L) \ge 1$. $\square$
 
 Corollary 17.2.4 extends Proposition 16.4.3, which treats discrete valuations, to all valuations of corank $0$; E4 is an instance that is not discrete.

@@ -71,7 +71,7 @@ For $n \ge 0$, $\mathrm{OB}_n(k)$ is the assertion that every pair $(X, B)$ over
 
 Node: SG0V100803 · Lean: `Singularity.IsStrongResolutionOfPair`
 
-Node: SG0V100804 · Lean: `Singularity.StrongResolutionInDim`
+Node: SG0V100804 · Lean: `Singularity.OneBlowupInDim`
 
 A pair in this sense gives a pair $(X, \mathcal I_B)$ in the sense of Definition 7.3.1, with boundary ideal $\mathcal I_B$. In this section we keep the letter $\sigma$ for the blowup map, because from Section 8.2 on the letter $\pi$ denotes a boundary ideal, as in Chapter 7.
 
@@ -140,9 +140,9 @@ The proof of the one blowup theorem works on normal integral schemes with an inv
 
 **Proposition 8.1.10 (descent from the normalization).** Let $k$ be an F-finite field and $n \ge 0$. Assume that every pair $(Y, C)$ over $k$ with $Y$ normal and integral and $\dim Y \le n$ has a strong resolution. Then $\mathrm{OB}_n(k)$ holds.
 
-Node: SG0V100808 · Lean: none
+Node: SG0V100808 · Lean: `Singularity.NormalOneBlowupInDim.oneBlowupInDim`
 
-Lean: only the weaker form `Singularity.OneBlowup.oneBlowup_of_integral`, which is Step 4 for one pair and takes Steps 1 to 3 as hypotheses.
+Lean: over any field, with the hypothesis `Singularity.NormalOneBlowupInDim`. Steps 1 to 3 on a component of the normalization are `Singularity.NormalOneBlowupInDim.exists_isBlowup_of_isIntegral`, glued by `Singularity.exists_isBlowup_sigma`, and Step 4 is `Singularity.OneBlowup.strongResolution_of_resolution_X1`.
 
 *Outline of the proof.* The complete proof is Proposition 12.2.6 with the argument after it. Let $(X, B)$ be a pair with $\dim X \le n$. Proposition 8.2.2 gives the normalization $\nu \colon \tilde X \to X$, the ideal $\pi = \mathcal I_B\mathcal O_{\tilde X}$, and the normalized blowup $X_1 = \operatorname{Bl}^\nu_\pi \tilde X$, whose connected components $Y$ are normal and integral, with $\pi\mathcal O_Y$ invertible and $Y \smallsetminus V(\pi\mathcal O_Y)$ regular. A strong resolution of each pair $(Y, V(\pi\mathcal O_Y))$ gives a regular $W$ over $X_1$ in which the preimage of $B$ is an snc divisor. The map $X_1 \to \tilde X$ is an honest blowup (Proposition 6.2.9), so $W \to \tilde X$ is one blowup $\operatorname{Bl}_K \tilde X$ by Proposition 6.1.7, with $V(K) \subseteq \nu^{-1}(B)$. The conductor $\mathfrak c$ of $\nu$ is an ideal of both $\mathcal O_X$ and $\nu_*\mathcal O_{\tilde X}$, cosupported in the non-normal locus, which lies in $B$; hence $\pi^s \subseteq \mathfrak c\mathcal O_{\tilde X}$ for some $s$. Replace $K$ by $K\pi^s$. Since $\pi\mathcal O_W$ is invertible, Proposition 6.1.6 shows that this does not change the blowup, and now $K\pi^s \subseteq \mathfrak c$ is also an ideal $\mathfrak a$ of $\mathcal O_X$, with $\mathfrak a^m = (K\pi^s)^m$ for all $m \ge 1$, so that $\operatorname{Bl}_{\mathfrak a} X = W$. This is the reason for passing through $X_1$: on $\tilde X$ the ideal $\pi$ need not be invertible, and multiplying the centre by $\pi^s$ would change the blowup.
 

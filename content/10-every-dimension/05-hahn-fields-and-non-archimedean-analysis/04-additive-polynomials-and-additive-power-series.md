@@ -54,7 +54,7 @@ By (b) and (c), $W \mapsto P_W$ is a bijection between finite $\mathbb F_p$-subs
 
 Node: SG0V10050P · Lean: `Singularity.AdditiveSeries.ConvergesOn`
 
-Lean: the definition, `Singularity.AdditiveSeries.ConvergesOn`, with $\rho_S$ as `Singularity.AdditiveSeries.radius` and $S(z)$ as `Singularity.AdditiveSeries.eval`; additivity and $\lvert S(z)\rvert \le \rho_S(\lvert z\rvert)$ are `Singularity.AdditiveSeries.ConvergesOn.eval_add` and `Singularity.AdditiveSeries.ConvergesOn.absVal_eval_le`. The convexity and the continuity of $\rho_S$ are not in Lean.
+Lean: the definition, `Singularity.AdditiveSeries.ConvergesOn`, with $\rho_S$ as `Singularity.AdditiveSeries.radius` and $S(z)$ as `Singularity.AdditiveSeries.eval`; additivity and $\lvert S(z)\rvert \le \rho_S(\lvert z\rvert)$ are `Singularity.AdditiveSeries.ConvergesOn.eval_add` and `Singularity.AdditiveSeries.ConvergesOn.absVal_eval_le`. The convexity of $\log\rho_S$ in $\log r$ is `Singularity.AdditiveSeries.ConvergesOn.radius_rpow_mul_rpow_le`, and for $a_0 \ne 0$ the continuity and strict monotonicity of $\rho_S$ are `Singularity.AdditiveSeries.ConvergesOn.continuousOn_radius` and `Singularity.AdditiveSeries.ConvergesOn.radius_lt`.
 
 If $S$ converges on $D(0, r)$ and $\lvert z\rvert \le r$, the terms $a_iz^{p^i}$ tend to $0$, so $S(z) = \sum_ia_iz^{p^i}$ converges in the complete field $\hat\Omega$ (Theorem 5.1.5(b)); the maximum defining $\rho_S(r)$ exists for the same reason. The partial sums are $p$-polynomials, so $S(z + w) = S(z) + S(w)$ and $S(cz) = cS(z)$ for $z, w \in D(0, r)$ and $c \in \mathbb F_p$, and $\lvert S(z)\rvert \le \rho_S(\lvert z\rvert)$. The function $\log\rho_S(r)$ is a convex, piecewise linear function of $\log r$ with slopes in $\{p^i\}$; the radii at which the slope changes are the *break radii* of $S$. If $a_0 \ne 0$, then $\rho_S$ is strictly increasing on the radii where $S$ converges, and it is continuous there: if $S$ converges on $D(0, r)$ and $0 < s_0 < r$, only finitely many $i$ have $\lvert a_i\rvert r^{p^i} \ge \lvert a_0\rvert s_0$, the other terms are smaller than $\lvert a_0\rvert s$ for all $s \in [s_0, r]$, and so on $[s_0, r]$ the function $\rho_S$ is the maximum of finitely many continuous functions.
 
@@ -70,7 +70,9 @@ If $S$ converges on $D(0, r)$ and $\lvert z\rvert \le r$, the terms $a_iz^{p^i}$
 
 (c) If $\lvert a_0\rvert r > \lvert a_i\rvert r^{p^i}$ for all $i \ge 1$, then $\lvert A(z) - A(w)\rvert = \lvert a_0\rvert\lvert z - w\rvert$ for $z, w \in D(0, r)$, and $A$ maps $D(0, r)$ bijectively onto $D(0, \lvert a_0\rvert r)$.
 
-Node: SG0V10050Q · Lean: none
+Node: SG0V10050Q · Lean: `Singularity.IsPPolynomial.image_closedDisc`
+
+Lean: (a) `Singularity.IsPPolynomial.image_closedDisc` and `Singularity.IsPPolynomial.image_openDisc`; (b) `Singularity.IsPPolynomial.ncard_zeros` and `Singularity.IsPPolynomial.exists_eq_image_add`; (c) `Singularity.IsPPolynomial.absVal_eval_sub_eval` and `Singularity.IsPPolynomial.bijOn_closedDisc`. That $\rho_A(r)$ is the Gauss norm $\lVert A\rVert_r$ is `Singularity.IsPPolynomial.gaussNorm_eq_radius`.
 
 The nonzero roots of $A$ have absolute values equal to break radii of $\rho_A$: by Theorem 5.3.3(c), applied to the Newton polygon of $A$, whose vertices are among the points $(p^i, v(a_i))$, the absolute values of the roots are the radii $r$ at which two terms $\lvert a_i\rvert r^{p^i}$ of maximal size meet. The hypothesis of (c) says that $r$ is smaller than the first break radius.
 
@@ -86,7 +88,9 @@ The nonzero roots of $A$ have absolute values equal to break radii of $\rho_A$: 
 
 (b) the zeros of $S$ in $D(0, r)$ form an $\mathbb F_p$-vector space of $p^N$ elements, and for $c \in D(0, \rho_S(r))$ the solutions of $S(z) = c$ in $D(0, r)$ form a coset of it.
 
-Node: SG0V10050R · Lean: none
+Node: SG0V10050R · Lean: `Singularity.AdditiveSeries.ConvergesOn.image_closedDisc`
+
+Lean: the images, `Singularity.AdditiveSeries.ConvergesOn.image_closedDisc` and `Singularity.AdditiveSeries.ConvergesOn.image_openDisc`; the zeros, `Singularity.AdditiveSeries.ConvergesOn.exists_addSubgroup` and `Singularity.AdditiveSeries.ConvergesOn.ncard_zeros`; the cosets, `Singularity.AdditiveSeries.ConvergesOn.exists_eq_image_add`.
 
 For the zeros of general power series over a complete algebraically closed field, the theory of Lazard [Laz62] gives the count by Newton polygons. Here only the additive case is needed, and we reduce it to Theorem 5.4.4 by truncating the series and correcting the truncation error on a small disc where the linear term dominates.
 
