@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.50] - 2026-12-09
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.45. Proposition 19.2.4 is proved. Theorem 3.2.7 gets the equivalence of (i) and (ii) for every extension, Proposition 6.1.7 its last clause, and Proposition 18.4.5 a restricted form over a perfect field; all three stay partial. Propositions 8.1.4(1) and 8.2.2(2) and Lemma 8.2.4(1) now say that the blowup is projective over every affine open subset, in particular proper, which is what Proposition 6.1.4(1) gives and what Lean proves; the recaps in Sections 1.2, 1.6, 12.1, 22.2, 23.1 and 25.1 follow. Corollary 25.1.2(a), where projectivity over all of X is needed, gets it from an ample invertible sheaf on the projective X.
+
 ## [0.15.49] - 2026-12-09
 
 ### Changed
