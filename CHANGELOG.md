@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.32] - 2026-12-08
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.27. Proposition 15.3.4 is proved for the explicit Frobenius barycentre and Corollary 15.3.6 is proved in both parts. Proposition 9.3.5(3) is proved in both directions, given the named inputs of the step. Definition 17.6.1 is formalized, with absolute thickness equal to thickness over a perfect subfield. The Lean lines of 5.2.5, 5.2.6, 9.3.5, 17.6.2, 18.4.4 and 19.3.1 record the new partial results: forms (i), (v) and (vi) of Proposition 17.6.2(a) in the absolute form, and parts (a), (b) for (F1), (F3), (F4) and iterativity, and the first criterion of (c) of Proposition 19.3.1.
+
 ## [0.15.31] - 2026-12-08
 
 ### Changed
