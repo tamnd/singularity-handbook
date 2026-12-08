@@ -150,9 +150,9 @@ A terminal pair can also be read off from a monomial chart, whether or not the d
 $$l = k(x_1, \dots, x_r, y_1, \dots, y_{c - 1}, W_1, \dots, W_s, \theta_0), \qquad T = y_c.$$
 Then $(l, T)$ is a terminal pair for $K$, $l \subseteq K^h$, and $\operatorname{cork}(l) = c - 1$.
 
-Node: SG0V10170V · Lean: none
+Node: SG0V10170V · Lean: `Singularity.Monomialization.exists_isTerminalPair_of_isMonomialChart_of_root`
 
-Lean: for $\Omega$ algebraically closed and for one choice of $\theta$ and $G$ as in Lemma 13.3.3(c), which the statement provides, `Singularity.Monomialization.exists_isTerminalPair_of_isMonomialChart`: $G_0$ has a Hensel root $\theta_0 \in K^h$ near $\theta$ with $|\theta_0 - \theta| < 1$, separable algebraic over $k(W)$, and $(l, y_c)$ is a terminal pair with $l \subseteq K^h$ and $\operatorname{cork}(l) = c - 1$. The statement for every choice of $\theta$ and $G$ is not in Lean.
+Lean: for $\Omega$ algebraically closed and every $\theta$ and $G$ as in Lemma 13.3.3(c), `Singularity.Monomialization.exists_isTerminalPair_of_isMonomialChart_of_root`: $G_0$ has a Hensel root $\theta_0 \in K^h$ near $\theta$ with $|\theta_0 - \theta| < 1$, separable algebraic over $k(W)$, and $(l, y_c)$ is a terminal pair with $l \subseteq K^h$ and $\operatorname{cork}(l) = c - 1$.
 
 *Proof.* Let $n = \operatorname{trdeg}_kK$ and $z = (z_1, \dots, z_n) = (x, y, W)$. By (C4), $c = \operatorname{cork}(K) \ge 1$, so the coordinate $y_c$ exists. The elements of $R$ have absolute value at most $1$, because $R$ is dominated by $\mathcal O_K$ (Definition 13.1.3), and $z_1, \dots, z_n, \theta \in R$.
 
@@ -208,9 +208,9 @@ Step 5 (the residue coordinates). The field $\kappa(R)$ is finitely generated ov
 
 (b) Let $p > 0$. Every function field in $\Omega$ of transcendence degree $3$ and positive corank has a terminal pair, so $\mathrm T_3$ holds over every perfect field $k$. The proof uses resolution of threefolds, A.7.3 [CP08, CP09], and embedded resolution on regular threefolds, A.7.2(b) [CJS20, Corollary 0.4].
 
-Node: SG0V10170X · Lean: none
+Node: SG0V10170X · Lean: `Singularity.Monomialization.exists_isTerminalPair_of_trdeg_le_two`, `Singularity.Monomialization.exists_isTerminalPair_of_trdeg_le_three`
 
-Lean: $\mathrm T_2$ over every perfect field is `Singularity.Monomialization.statementT_two` and, for $p > 0$, $\mathrm T_3$ is `Singularity.Monomialization.statementT_three`, with A.7.1 `Singularity.LipmanSurfaceResolution`, A.7.3 `Singularity.ThreefoldResolution`, A.7.2(b) `Singularity.EmbeddedResolutionOfDivisors` and Proposition 17.2.13 `Singularity.Monomialization.MonomialChartsFromResolution` as hypotheses. They keep the hypothesis of bounded derivations of Statement T, which the proofs do not use.
+Lean: for every function field of positive corank, (a) is `Singularity.Monomialization.exists_isTerminalPair_of_trdeg_le_two` over every perfect field and (b) is `Singularity.Monomialization.exists_isTerminalPair_of_trdeg_le_three` for $p > 0$, with A.7.1 `Singularity.LipmanSurfaceResolution`, A.7.3 `Singularity.ThreefoldResolution`, A.7.2(b) `Singularity.EmbeddedResolutionOfDivisors` and Proposition 17.2.13 `Singularity.Monomialization.MonomialChartsFromResolution` as hypotheses. With them $\mathrm T_2$ is `Singularity.Monomialization.statementT_two` and $\mathrm T_3$ is `Singularity.Monomialization.statementT_three`.
 
 *Proof.* By Proposition 17.2.12 it suffices to show that the fields in question have a monomial chart, and by Proposition 17.2.13 it suffices to check its hypotheses.
 
