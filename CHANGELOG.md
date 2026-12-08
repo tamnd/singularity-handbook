@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.23] - 2026-12-08
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.17. Theorem 3.4.4 is proved, with its consequences. Theorem 15.4.5 is proved from Theorem 15.3.5, which Lean states as FrobeniusBarycentre and does not prove, so 15.3.5 is highlighted as unproved. Propositions 13.3.4 and 13.4.2 and Theorem 9.1.4 record more steps and stay partial. The Node lines of the residual order and of Moh's bound in Volumes 6, 7, 9 and 10 now point to the residual order along a divisor and to the bound for point charts over any field of characteristic p.
+
 ## [0.15.22] - 2026-12-08
 
 ### Changed
