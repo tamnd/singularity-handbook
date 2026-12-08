@@ -76,13 +76,15 @@ so the strict transform is $f' = z_1^2 + F'$ with $F' = x^2 y_1 (1 + y_1)^2$. In
 
 So the residual order goes up from $2$ to $3$ at the point $y_1 = 1$. Before the blowup, that point is the direction of the line $x + y = 0$, the zero set of the factor $(x + y)^2$ of $G$; it is not the direction of either exceptional plane, and nothing in the numerical data at the origin marks it. The increase has two causes: the square $x^2u^2$ that appears after the blowup and is cleaned away, and the loss of the exceptional component $V(y)$, which no longer passes through the point and so no longer absorbs the factor $1 + u$ of $F'$. The second cause is essential. If only $V(x)$ is exceptional before the blowup, then $F = x \cdot y(x + y)^2$, the residual order at the origin is $\operatorname{ord}\, y(x+y)^2 = 3$, and after the blowup it is $3$ at $y_1 = 1$, at most $1$ at the other points of the line (at $y_1 = 0$, $V(y_1)$ is now not exceptional and $G' = y_1(1+y_1)^2$), and the invariant does not increase.
 
+At a closed point $a'$ whose residue field is a finite extension $L$ of $k$, the residual order is computed after the base change from $k$ to $L$: over $L$ there is an $L$-rational point over $a'$, and the residual order at $a'$ is that of Definition 1.4.4 in coordinates centred at it. Example 1.4.5 did the same over the algebraic closure at the points $y_1 = c$.
+
 The increase is bounded. The following theorem is due to Moh [Moh87]; see [Hau10] for a discussion in the language used here.
 
 **Proposition 1.4.6 (Moh's bound).** Let $k$ be perfect of characteristic $p$, $q = p^e$ with $e \ge 1$, and $f = z^q + F$ with $F$ clean (with $p$-th powers replaced by $q$-th powers in Definition 1.4.4) and $\operatorname{ord}_0 F \ge q$. Blow up the origin, take as the new exceptional divisor the exceptional component of the blowup together with the strict transforms of the components of $E$, and let $a'$ be a point over the origin at which the strict transform of $f$ still has order $q$. Then the residual order at $a'$ is at most the residual order at the origin plus $q/p$. In particular, for $q = p$ the residual order increases by at most $1$.
 
 Node: SG0V10010R · Lean: none
 
-Lean: only the points given by point charts with translations in $k$, for polynomials, over any field of characteristic $p$, `Singularity.residualOrderAlong_pointChart_le`. The other points over the origin, whose residue field is larger than $k$, are not in Lean.
+Lean: for polynomials, at every closed point over the origin with this convention, over any field of characteristic $p$, `Singularity.residualOrderAlong_pointChart_map_le`, from `Singularity.residualOrderAlong_pointChart_le` and the invariance under base change `Singularity.residualOrderAlong_map`. Power series are not in Lean.
 
 Example 1.4.5 attains the bound for $q = p = 2$. A bounded increase is not enough for an induction: it allows the invariant to oscillate, and the many programmes for resolution in characteristic $p$ that are based on such invariants differ in how they control the oscillation (Chapter 24).
 

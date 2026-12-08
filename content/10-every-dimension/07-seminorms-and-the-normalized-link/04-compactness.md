@@ -18,7 +18,7 @@ Throughout, $X$ is a separated scheme of finite type over $k$ and $\pi$ is a coh
 
 Node: SG0V10070M · Lean: none
 
-Lean: only the weaker form `Singularity.LinkPoint.compactSpace` and `Singularity.LinkPoint.t2Space`, that the link is compact and Hausdorff.
+Lean: for the topology given by the norms of ideal sheaves, `Singularity.BethPoint.compactSpace`, `Singularity.BethPoint.t2Space` and `Singularity.LinkPoint.isClosedEmbedding_toBethPoint`. That this is the topology of Definition 7.1.2 is not in Lean.
 
 The affine case is Proposition 2.2.5. We first prove it again in the form in which the general case uses it.
 

@@ -78,7 +78,7 @@ This is Theorem 22.1.1. Part (2) follows from part (1) for the pair $(X, \operat
 
 Node: SG0V10010N · Lean: none
 
-Lean: the conclusions of Theorem 1.6.4 with the smoothness of $W$ and of the components of the snc divisor, with Steps 1 to 5 of the proof of Theorem 12.3.1 and part (1) of Lemma 8.1.2 as further hypotheses, are `Singularity.resolution_of_perfect`. Corollaries 22.2.1 and 22.2.2 over a perfect field are not part of it.
+Lean: the conclusions of Theorem 1.6.4 with the smoothness of $W$ and of the components of the snc divisor, with Steps 1 to 5 of the proof of Theorem 12.3.1 as a further hypothesis, are `Singularity.resolution_of_perfect`. Corollaries 22.2.1 and 22.2.2 over a perfect field are not part of it.
 
 *Proof.* A perfect field is F-finite, so Theorem 1.6.4 applies. The scheme $W = \operatorname{Bl}_J X$ is projective over $X$, hence of finite type over $k$, and it is regular. A regular scheme of finite type over a perfect field is smooth over it [RegSm]. $\square$
 
