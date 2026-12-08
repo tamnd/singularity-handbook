@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.34] - 2026-12-08
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.29. Propositions 13.2.3, 15.3.7, 17.3.4 and 21.2.1, Theorems 15.2.3 and 17.3.2 and Corollary 17.3.5 are proved, so Section 15.3 is complete and the measure induction has no named input left. Propositions 9.2.4, 9.2.5 and 9.3.1 and Lemma 9.3.6 are proved with Lemma 9.1.8 and Step 2 of the proof of Theorem 9.1.4 as named inputs, and Corollary 13.1.12 with Proposition 13.1.10(a) as a named input. Theorem 17.4.1 now rests only on Theorem 13.3.7. The Lean lines of 9.2.2, 9.3.2, 9.3.3, 9.3.5, 13.1.10, 13.1.11, 17.4.2, 17.5.1, 17.5.2, 22.1.3 and 22.1.4 record the new partial results, among them the generization claim of Proposition 9.2.2(3), all of Proposition 9.3.5(3), and Definition 9.3.2 and Proposition 9.3.3 for a narrower notion of log refinement.
+
 ## [0.15.33] - 2026-12-08
 
 ### Changed
