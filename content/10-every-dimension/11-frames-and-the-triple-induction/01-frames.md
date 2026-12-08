@@ -40,7 +40,7 @@ The next lemma says that a $T$-variety is, birationally, a family of tori of dim
 
 Node: SG0V101102 · Lean: none
 
-Lean: part (2), `Singularity.LinkFrame.mem_weight_iff_exists_mul`, parts (3) and (4) for link frames, `Singularity.LinkFrame.mem_span_weights_iff`, `Singularity.LinkFrame.algebraicIndependent_of_mem_weight` and `Singularity.LinkFrame.isTranscendenceBasis_of_mem_weight`, and part (5), for the torus stable affine open set $U_x$ of the frame, `Singularity.LinkFrame.exists_mul_eq_of_mem_weight`. Part (1) and the directness of the sum are part of the definition of a link frame in Lean, and the Laurent polynomial ring of part (3) is not stated.
+Lean: part (2), `Singularity.LinkFrame.mem_weight_iff_exists_mul`, parts (3) and (4) for link frames, `Singularity.LinkFrame.mem_span_weights_iff`, `Singularity.LinkFrame.algebraicIndependent_of_mem_weight` and `Singularity.LinkFrame.isTranscendenceBasis_of_mem_weight`, the Laurent polynomial ring of part (3), `Singularity.LinkFrame.laurentMap` with `Singularity.LinkFrame.laurentMap_injective` and `Singularity.LinkFrame.range_laurentMap`, and part (5), for every torus stable affine open set, `Singularity.LinkFrame.exists_mul_eq_of_mem_weight_of_isTorusStable`. Part (1) and the directness of the sum are part of the definition of a link frame in Lean, not proved from a torus action.
 
 *Proof.* Fix a nonempty $T$-stable affine open set $\operatorname{Spec} B$; then $B$ is a graded domain with $\operatorname{Frac} B = K$, and $B_\ell \subseteq K_\ell$ because $\alpha^*(b) = \chi^\ell b$ for $b \in B_\ell$.
 
