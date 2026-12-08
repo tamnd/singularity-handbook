@@ -20,7 +20,9 @@ the two minima agree because $v(\sum_i a_ig_i) \ge \min_i v(g_i)$ for $a_i \in A
 $$f^N + a_1f^{N-1} + \dots + a_{N-1}f + a_N = 0,$$
 an *equation of integral dependence* of $f$ over $I$. The *integral closure* $\bar I$ of $I$ is the set of elements of $A$ integral over $I$, and $I$ is *integrally closed* if $\bar I = I$.
 
-Node: SG0V100609 · Lean: none
+Node: SG0V100609 · Lean: `Singularity.IsIntegralOverIdeal`
+
+Lean: the closure is the ideal `Singularity.Algebra.integralClosurePow I 1`. Properties (a), (b) and (e) to (g) are proved, and (d) only for powers of one ideal.
 
 The motivating problem is to find the largest ideal that behaves like $I$ under every valuation; property (f) below says that $\bar I$ has the same values as $I$, and Theorem 6.2.6 says that it is the largest such ideal. We collect the properties of $\bar I$ that we use, with proofs.
 
@@ -89,7 +91,7 @@ The normalized blowup has the universal property of the blowup, restricted to no
 
 Node: SG0V10060D · Lean: none
 
-Lean: parts (1) and (2) are `Singularity.IsNormalizedBlowup.universalProperty`.
+Lean: parts (1) and (2) are `Singularity.IsNormalizedBlowup.universalProperty`, and part (3) is `Singularity.IsNormalizedBlowup.exists_iso_comp` and `Singularity.isNormalizedBlowup_id`, with the invertible factor only for integral $X$, `Singularity.IsNormalizedBlowup.mul_left`.
 
 *Proof.* We write $Z = \operatorname{Bl}_J X$ and $\nu \colon Y \to Z$ for the normalization.
 
@@ -112,6 +114,8 @@ The next theorem is the bridge between ideals and the points of the link: integr
 **Theorem 6.2.6 (dominating valuative criterion).** Let $R$ be a Noetherian local domain with fraction field $K$, $I = (g_1, \dots, g_m) \neq 0$ an ideal and $f \in R$. Then $f \in \bar I$ if and only if $v(f) \ge \min_i v(g_i)$ for every discrete valuation $v$ of $K$ whose valuation ring dominates $R$.
 
 Node: SG0V10060E · Lean: none
+
+Lean: the form with the cited input A.1.16 (`Singularity.DominatingDVR`) as a hypothesis is `Singularity.isIntegralOverIdeal_iff_forall_valuation`. Without it Lean proves the criterion for all dominating valuation rings, `Singularity.isIntegralOverIdeal_iff_forall_valuationSubring`.
 
 Here $\mathcal O_v$ *dominates* $R$ if $R \subseteq \mathcal O_v$ and $\mathfrak m_v \cap R = \mathfrak m_R$. The element $f$ must lie in $R$: for the cusp $R = k[t^2, t^3]_{(t^2, t^3)}$, the element $t \in K$ has $v(t) \ge 0 = v(R)$ for every $v$ dominating $R$, but $t \notin \bar R = R$.
 
@@ -163,6 +167,8 @@ $$\operatorname{Bl}_{\overline{J^d}}X \cong \operatorname{Bl}^\nu_J X.$$
 
 Node: SG0V10060H · Lean: none
 
+Lean: only algebraic steps: the normality of the chart in part (1), `Singularity.Algebra.isIntegrallyClosed_idealChart`, a local form of part (2), `Singularity.Algebra.map_integralClosurePow_eq_span_pow`, and the bound $e$ of part (3) for a domain of finite type over a field, `Singularity.Algebra.exists_integralClosurePow_succ_eq` with `Singularity.Algebra.finite_integralClosure_reesAlgebra`.
+
 *Idea of the proof.* The integral closures of the powers form a graded ring $\bigoplus_n \overline{J^n}t^n$, the integral closure of the Rees algebra in $A[t]$, and its charts are the normalizations of the charts of the blowup. When $X$ is quasi-excellent this ring is finite over the Rees algebra, so it is generated in bounded degree, and from that degree on its graded pieces are the powers of one of them. That piece is the ideal whose honest blowup is normal, and the universal properties identify it with $Y$.
 
 *Proof.* The connected components of a normal Noetherian scheme are integral (they are irreducible because a point of a normal scheme lies on one component, and finitely many components that are pairwise disjoint are open), and all constructions are compatible with disjoint unions. So we may assume that $X$ is integral. Then every affine open is $\operatorname{Spec} A$ with $A$ an integrally closed Noetherian domain, and $J \neq 0$.
@@ -194,7 +200,7 @@ Statement 4 can fail for $d = d_0$ (Example 6.2.12).
 
 Node: SG0V10060J · Lean: none
 
-Lean: only the support statement of part (1), `Singularity.support_compositeIdeal_subset`, and the analogue of part (1) for an ordinary blowup, `Singularity.IsBlowup.exists_comap_compositeIdeal_eq_of_comap_eq_pow`.
+Lean: only the support statement of part (1), `Singularity.support_compositeIdeal_subset`, the analogue of part (1) for an ordinary blowup, `Singularity.IsBlowup.exists_comap_compositeIdeal_eq_of_comap_eq_pow`, and part (3) for $X$ locally of finite type over a field and an ideal with the properties of part (1), `Singularity.IsNormalizedBlowup.comp_of_comap_eq`.
 
 *Proof.* As in the proof of Proposition 6.2.9 we may assume that $X$ is integral, with function field $K$. The morphism $p$ is proper (Theorem 6.2.4), and $p_*\mathcal O_{X_J}$ is coherent: it is the direct image under the projective morphism $\operatorname{Bl}_J X \to X$ of the coherent sheaf $\nu_*\mathcal O_{X_J}$ [Har, Chapter III, Theorem 8.8]. It is a coherent $\mathcal O_X$-algebra contained in the constant sheaf $K$, hence integral over $\mathcal O_X$, hence equal to $\mathcal O_X$ because $X$ is normal.
 

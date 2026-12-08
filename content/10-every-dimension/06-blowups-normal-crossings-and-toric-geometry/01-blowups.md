@@ -113,6 +113,8 @@ We now show that blowups can be combined. The first step is that blowing up a pr
 
 Node: SG0V100605 · Lean: none
 
+Lean: for locally Noetherian schemes only, `Singularity.IsBlowup.comp`, with the powers `Singularity.IsBlowup.pow`.
+
 *Proof.* We use two facts about invertible ideals.
 
 (a) If $L$ is an invertible ideal on a scheme $V$ and $q \colon V' = \operatorname{Bl}_K V \to V$ is a blowup, then $L\mathcal O_{V'}$ is invertible. Indeed, on a chart $B[K/g] \subseteq B_g$ of an affine open $\operatorname{Spec} B$ on which $L = (h)$ with $h$ a nonzerodivisor, $h$ stays a nonzerodivisor in $B_g$ (if $h \cdot b/g^n = 0$ then $g^Nhb = 0$, so $g^Nb = 0$), hence in the subring $B[K/g]$.
@@ -138,7 +140,7 @@ If $\mathcal O_X \to p_*\mathcal O_{X_1}$ is an isomorphism (for instance if $X$
 
 Node: SG0V100606 · Lean: none
 
-Lean: part (1) is `Singularity.IsBlowup.exists_comap_compositeIdeal_eq`.
+Lean: parts (1) and (2) are `Singularity.IsBlowup.exists_comap_compositeIdeal_eq` and `Singularity.IsBlowup.exists_isBlowup_comp`. The last clause, for $\mathcal O_X = p_*\mathcal O_{X_1}$, is not in Lean.
 
 *Idea of the proof.* On $X_1$ the ideal $J\mathcal O_{X_1}$ plays the role of $\mathcal O(1)$, and $J^dJ'$ is the twist of $J'$ by $\mathcal O(d)$. A coherent ideal on a Proj is cut out by a graded ideal of the Rees algebra, and since the Rees algebra is Noetherian the graded ideal is generated in bounded degree. In degrees beyond this bound, the elements of $A$ of degree $d$ in the graded ideal generate $J^dJ'$ on $X_1$. Once $K_d\mathcal O_{X_1} = J^dJ'$, Proposition 6.1.6 turns the blowup of $J'$ on $X_1$ into the blowup of $JK_d$ on $X$, because the factor $J^d$ is invertible on $X_1$.
 

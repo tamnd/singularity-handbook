@@ -82,7 +82,7 @@ $$\operatorname{pdeg}K = \dim\mathcal O_{X,x} + \operatorname{pdeg}\kappa(x).$$
 
 Node: SG0V100308 · Lean: none
 
-Lean: parts (b), (c) and (e) are `Singularity.pDegree_eq_of_finite`, `Singularity.pDegree_eq_trdeg_add` and `Singularity.pDegree_le_of_isAlgebraic`, part (a) only for a finite p-basis, as `Singularity.isPBasis_union_of_algebraicIndependent`, and part (d) is not proved.
+Lean: parts (b), (c) and (e) are `Singularity.pDegree_eq_of_finite`, `Singularity.pDegree_eq_trdeg_add` and `Singularity.pDegree_le_of_isAlgebraic`, part (d) for the local rings of $X$ is `Singularity.pDegree_eq_ringKrullDim_add`, and part (a) only for a finite p-basis, as `Singularity.isPBasis_union_of_algebraicIndependent`.
 
 *Proof.* (a) By induction on $d$ it suffices to treat one variable $x$ transcendental over $k$. We have $k(x)^p = k^p(x^p)$. *Spanning.* An element of $k(x)$ is $f/g = fg^{p-1}/g^p$ with $f, g \in k[x]$, and $g^p \in k(x)^p$. Since $k = k^p[B]$, the ring $k[x]$ is spanned over $k^p[x^p]$ by the elements $b^\alpha x^i$ with $0 \le i < p$. So $k(x) = k(x)^p(B \cup \{x\})$. *Independence.* Suppose $\sum_{\alpha, i}c_{\alpha,i}b^\alpha x^i = 0$ with $c_{\alpha,i} \in k^p(x^p)$, finitely many nonzero, $0 \le i < p$. Multiplying by a common denominator, which is a $p$-th power of a polynomial and lies in $k^p[x^p]$, we may assume $c_{\alpha,i} = \sum_jc_{\alpha,i,j}x^{pj}$ with $c_{\alpha,i,j} \in k^p$. The relation reads $\sum_{i,j}\big(\sum_\alpha c_{\alpha,i,j}b^\alpha\big)x^{pj+i} = 0$ in $k[x]$. The exponents $pj + i$ are pairwise distinct, so $\sum_\alpha c_{\alpha,i,j}b^\alpha = 0$ for all $i, j$, and $p$-independence of $B$ in $k$ gives $c_{\alpha,i,j} = 0$. So $B \cup \{x\}$ is a $p$-basis of $k(x)$.
 
