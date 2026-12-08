@@ -40,7 +40,9 @@ The choice of $h$ matters. With $h = y/x^2$ one has $v(h)/p = -(\ell_1 + 1)/(p\e
 $$\Lambda = -\sum_{j \ge 0}\delta^{p^j}$$
 converges $t$-adically and satisfies $\Lambda^p - \Lambda = \delta$, and $\theta$ has exactly one extension to a Hasse-Schmidt map $\Theta$ of $L$, given by $\Theta(z) = z + \Lambda$. For $\lambda \in L$ we have $\Theta(z) = z + \lambda t$ if and only if $\theta(h) = h - \lambda t + \lambda^pt^p$.
 
-Node: SG0V10180N · Lean: none
+Node: SG0V10180N · Lean: `Singularity.HasseSchmidtMap.hasseSchmidt_extend_artinSchreier`
+
+Lean: the existence and uniqueness, for $L = K[Z]/(Z^p - Z - h)$ without irreducibility. The equation $\Lambda^p - \Lambda = \delta$ is `Singularity.artinSchreierCorrection_pow_sub`, the formula $\Theta(z) = z + \Lambda$ is `Singularity.HasseSchmidtMap.artinSchreierExtend_root`, and the last claim is `Singularity.HasseSchmidtMap.artinSchreierExtend_root_eq_iff`.
 
 *Proof.* Convergence and the equation. Since $\delta \in tK[[t]]$, the term $\delta^{p^j}$ lies in $t^{p^j}K[[t]]$, so the series converges $t$-adically, and $\Lambda \in tK[[t]]$. Raising to the $p$-th power is additive in characteristic $p$ and continuous for the $t$-adic topology, so $\Lambda^p = -\sum_{j \ge 1}\delta^{p^j}$ and $\Lambda^p - \Lambda = \delta$.
 

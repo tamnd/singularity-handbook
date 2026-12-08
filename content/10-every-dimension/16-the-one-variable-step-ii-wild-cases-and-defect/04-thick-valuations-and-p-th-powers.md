@@ -50,6 +50,8 @@ If $C$ is a thickness constant for the $p$-basis, then $\lvert x_i\partial_iz\rv
 
 Node: SG0V10160A · Lean: none
 
+Lean: only (i) is equivalent to (vi), for $k$ perfect, `Singularity.Monomialization.isThick_iff_isThickValuation`.
+
 *Idea of the proof.* The completion $\hat L$ is a vector space over the complete field $\hat L^p$, and it is spanned by the monomials $x^\alpha$, because their span is closed and contains the dense subfield $L$. So (ii) and (iii) say the same thing, and (iv) is a restatement of (iii). On a finite dimensional space over a complete field all norms are equivalent, and this turns (iii) into the inequality (i). The derivations enter because $x_i\partial_i$ multiplies the term $c_\alpha^px^\alpha$ by $\alpha_i$. So a bound on the terms bounds the derivations, and a bounded derivation extends to $\hat L$ and kills a relation among the monomials.
 
 *Proof.* Two facts about the completion are used throughout. First, Frobenius $z \mapsto z^p$ is injective, satisfies $\lvert z^p\rvert = \lvert z\rvert^p$, and maps Cauchy sequences to Cauchy sequences; so $\hat L^p$ is a complete subfield of $\hat L$, and it is the closure of $L^p$. Second, the absolute value of $\hat L^p$ is nontrivial, since that of $L$ is.

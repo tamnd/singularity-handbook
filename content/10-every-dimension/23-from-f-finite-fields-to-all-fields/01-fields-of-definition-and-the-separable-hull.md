@@ -119,9 +119,9 @@ the $K^p$-space of linear relations among the $e_i$. It depends on $e$ and $K$, 
 
 (c) $C_{C_K(S)}(S) = C_K(S)$.
 
-Node: SG0V102306 · Lean: none
+Node: SG0V102306 · Lean: `Singularity.sepHull_spec`
 
-Lean: only part (a), `Singularity.isSeparablyPlaced_sInf` and `Singularity.sepHull_spec`.
+Lean: part (a), with `Singularity.isSeparablyPlaced_sInf`. Part (b) is `Singularity.countable_sepHull` and part (c) is `Singularity.sepHull_sepHull`.
 
 *Proof.* *Step 1: a criterion.* A subfield $E \subseteq K$ is separably placed in $K$ if and only if for every finite family $e$ in $E$ the reduced row echelon basis of $W_e$ has all its entries in $E^p$. By the remark before the proposition, the condition says that each $W_e$ is spanned by vectors in $(E^p)^m$. Suppose $E$ is separably placed and $e = (e_1, \dots, e_m)$. Renumbering, let $e_1, \dots, e_k$ be a maximal subfamily that is linearly independent over $E^p$, and write $e_j = \sum_{i \le k}c_{ji}e_i$ with $c_{ji} \in E^p$ for $j > k$. By linear disjointness $e_1, \dots, e_k$ are independent over $K^p$, so $\dim W_e = m - k$, and the $m - k$ relations $e_j - \sum_{i \le k}c_{ji}e_i = 0$, which have entries in $E^p$ and are independent, span $W_e$. Conversely, suppose each $W_e$ is spanned by vectors in $(E^p)^m$. If $e$ is linearly independent over $E^p$, then $W_e \cap (E^p)^m = 0$, so $W_e = 0$ and $e$ is independent over $K^p$; thus $E$ is separably placed.
 

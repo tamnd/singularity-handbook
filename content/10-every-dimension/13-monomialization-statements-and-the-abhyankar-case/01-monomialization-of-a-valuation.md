@@ -40,7 +40,7 @@ We restate Statement M of Section 8.3 without change; an affine model in $V$ is 
 
 **Statement 13.1.2 (Statement M, restated from Section 8.3).** Let $k$ be an F-finite field of characteristic $p$. For $n \ge 0$, $\mathrm M_n(k)$ is the following assertion. Let $K/k$ be a function field with $\operatorname{trdeg}_k K \le n$, let $V$ be a valuation ring of $K$ of rank one with $k \subseteq V$, let $A \subseteq V$ be an affine model, and let $\Psi \subseteq K^\times$ be finite. Then there are an affine model $B \subseteq V$ with $A \subseteq B$ and a regular system of parameters $x_1, \dots, x_d$ of the local ring $B_{\mathfrak p}$ at the centre $\mathfrak p = \mathfrak m_V \cap B$, such that $B_{\mathfrak p}$ is regular and every $\psi \in \Psi$ is a unit of $B_{\mathfrak p}$ times a Laurent monomial in $x_1, \dots, x_r$, where $r = \operatorname{rr}(V)$ is the rational rank of $V$.
 
-Node: SG0V10010H · Lean: `Singularity.RankOneMonomializationOver`
+Node: SG0V10010H · Lean: `Singularity.RankOneMonomializationRatRankOver`
 
 The statement asks for one regular local ring dominated by $V$ in which finitely many functions are monomials. It says nothing about how this ring sits over a given model, and this is what an induction on transcendence degree cannot do without. The rest of this section introduces a stronger and more rigid form.
 

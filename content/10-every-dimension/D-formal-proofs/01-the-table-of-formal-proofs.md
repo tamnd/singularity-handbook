@@ -308,7 +308,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Corollary 18.4.2 | SG0V10180J | none | missing |
 | Proposition 18.4.4 | SG0V10170R | none | missing |
 | Proposition 18.4.5 | SG0V10180K | none | missing |
-| Proposition 18.5.4 | SG0V10180N | none | missing |
+| Proposition 18.5.4 | SG0V10180N | `Singularity.HasseSchmidtMap.hasseSchmidt_extend_artinSchreier` | proved |
 | Proposition 19.1.2 | SG0V101902 | `Singularity.ApproximateAdditiveFlowFFiniteInDim.perfect` | proved |
 | Proposition 19.2.1 | SG0V101903 | none | missing |
 | Proposition 19.2.2 | SG0V101904 | none | missing |
@@ -347,12 +347,12 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Corollary 22.2.2 | SG0V102204 | `Singularity.monomialPrincipalization_of_statements` | proved from named hypotheses |
 | Corollary 22.2.3 | SG0V10010N | none | missing |
 | Corollary 22.2.5 | SG0V102205 | `Singularity.localUniformization_of_statements` | proved from named hypotheses |
-| Proposition 22.3.1 | SG0V102206 | none | missing |
-| Proposition 22.3.2 | SG0V102207 | none | missing |
+| Proposition 22.3.1 | SG0V102206 | `Singularity.rankOneMonomializationRatRankOver_one` | proved |
+| Proposition 22.3.2 | SG0V102207 | `Singularity.rankOneMonomializationRatRankOver_two` | proved from named hypotheses |
 | Lemma 23.1.2 | SG0V102302 | none | missing |
 | Proposition 23.1.3 | SG0V102303 | none | missing |
 | Theorem 23.1.4 | SG0V102304 | none | missing |
-| Proposition 23.1.7 | SG0V102306 | none | missing |
+| Proposition 23.1.7 | SG0V102306 | `Singularity.sepHull_spec` | proved |
 | Theorem 23.2.2 | SG0V10010P | `Singularity.resolution_of_FU_of_statements` | proved from named hypotheses |
 | Proposition 23.2.4 | SG0V102308 | `Singularity.pClosure_spec` | proved |
 | Corollary 23.2.5 | SG0V102309 | `Singularity.isFU_iff_exists_pClosure` | proved |
@@ -360,7 +360,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 23.2.7 | SG0V10230B | none | missing |
 | Proposition 23.2.9 | SG0V10230C | `Singularity.not_exists_finiteType_separablyPlaced` | proved |
 | Proposition 23.2.10 | SG0V10230D | none | missing |
-| Proposition 23.3.2 | SG0V10230F | none | missing |
+| Proposition 23.3.2 | SG0V10230F | `Singularity.resolution_of_ownHull` | proved from named hypotheses |
 | Theorem 23.3.3 | SG0V10230G | none | missing |
 | Proposition 23.3.5 | SG0V10230H | none | missing |
 | Theorem 23.3.7 | SG0V10230J | none | missing |
@@ -400,12 +400,12 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 15 | 16 | 6 | 0 | 3 | 7 |
 | 16 | 12 | 0 | 0 | 1 | 11 |
 | 17 | 18 | 3 | 3 | 2 | 10 |
-| 18 | 13 | 6 | 0 | 0 | 7 |
+| 18 | 13 | 7 | 0 | 0 | 6 |
 | 19 | 10 | 1 | 0 | 1 | 8 |
 | 20 | 16 | 4 | 0 | 0 | 12 |
 | 21 | 5 | 1 | 1 | 0 | 3 |
-| 22 | 9 | 0 | 4 | 0 | 5 |
-| 23 | 15 | 4 | 1 | 0 | 10 |
+| 22 | 9 | 1 | 5 | 0 | 3 |
+| 23 | 15 | 5 | 2 | 0 | 8 |
 | 24 | 11 | 3 | 0 | 4 | 4 |
 | 25 | 3 | 0 | 1 | 0 | 2 |
-| all | 362 | 62 | 16 | 23 | 261 |
+| all | 362 | 65 | 18 | 23 | 256 |
