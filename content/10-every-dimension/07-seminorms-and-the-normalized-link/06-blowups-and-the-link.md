@@ -56,9 +56,9 @@ on the link. Indeed, the unique lift of $w$ to $W'$ maps under $q^{\mathrm{an}}$
 
 Parts (2) and (3) hold for every model.
 
-Node: SG0V100710 · Lean: none
+Node: SG0V100710 · Lean: `Singularity.IsPair.link_of_isBlowup`, `Singularity.IsPair.link_of_isNormalizedBlowup`
 
-Lean: the homeomorphism, for the blowup, `Singularity.IsBlowup.isHomeomorph_comap`, and for the normalized blowup of an integral $X$ with integrally closed local rings, `Singularity.IsNormalizedBlowup.isHomeomorph_comap`. Parts (2) and (3) for every model are `Singularity.LinkPoint.apply_reduction` and `Singularity.LinkPoint.idealNorm_lift`. That $p$ is a model is not in Lean.
+Lean: for the blowup, `Singularity.IsPair.link_of_isBlowup`, and for the normalized blowup, `Singularity.IsPair.link_of_isNormalizedBlowup`: $p$ is a model, the restriction map of links is a homeomorphism, $p(\operatorname{red}_W(w)) = \operatorname{red}_X(w)$ and $\lvert J'\mathcal O_W\rvert_w = \lvert J'\rvert_w$. The last two statements for every model are `Singularity.IsPair.link_of_isModel`.
 
 *Proof.* (1) By the paragraph after Definition 7.3.1, $\operatorname{Bl}_JX$ and $\operatorname{Bl}^\nu_JX$ are models when $V(J) \subseteq V(\pi)$. Theorem 7.3.5(3) gives the homeomorphism. (2) This is the functoriality of centres stated after Definition 7.3.3. (3) Let $x = \operatorname{red}_X(w)$ and $y = \operatorname{red}_W(w)$, so $p(y) = x$ by (2), and let $f_1, \dots, f_m$ generate $J'_x$. Their pullbacks generate $(J'\mathcal O_W)_y$, and $\lvert p^*f_l\rvert_w = \lvert f_l\rvert_w$ by the definition of $p^{\mathrm{an}}$ (the paragraph after Proposition 7.1.5). Taking the maximum over $l$ gives (3). Only (2) and the identification of links were used, so (2) and (3) hold for every model. $\square$
 

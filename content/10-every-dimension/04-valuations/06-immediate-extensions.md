@@ -150,7 +150,9 @@ The two notions of this section sit between the henselian fields and the defectl
 
 **Proposition 4.6.7 (algebraic maximality).** (a) Every algebraically maximal field is henselian. (b) Every henselian defectless field is algebraically maximal.
 
-Node: SG0V10040X · Lean: none
+Node: SG0V10040X · Lean: `Singularity.Monomialization.IsAlgebraicallyMaximal.isHenselian`, `Singularity.Monomialization.IsDefectless.isAlgebraicallyMaximal`
+
+Lean: (a) is `Singularity.Monomialization.IsAlgebraicallyMaximal.isHenselian`, from the properties of the henselization cited in Definition 4.5.1, the named input `Singularity.Monomialization.HenselizationProperties`. (b) is `Singularity.Monomialization.IsDefectless.isAlgebraicallyMaximal`, for every defectless field, henselian or not.
 
 *Proof.* (a) Let $(K, v)$ be algebraically maximal. By Definition 4.5.1, $K^h/K$ is algebraic and immediate, so $K^h = K$, and $K$ is henselian.
 

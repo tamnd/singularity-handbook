@@ -40,9 +40,9 @@ In particular condition (i) does not depend on the $p$-basis.
 
 (b) Let $k$ be an F-finite field and $K/k$ a function field of transcendence degree $1$. Every valuation of $K$ of rank one that is trivial on $k$ is absolutely thick.
 
-Node: SG0V10170R · Lean: none
+Node: SG0V10170R · Lean: `Singularity.Monomialization.isAbsolutelyThick_tfae_completion`, `Singularity.Monomialization.Curve.isAbsolutelyThick_of_trdeg_eq_one`
 
-Lean: part (a), all six forms, is `Singularity.Monomialization.isAbsolutelyThick_tfae_completion`, for a finite $p$-basis of $K$ over a perfect subfield such as $\mathbb F_p$. Forms (i), (v) and (vi) are also `Singularity.Monomialization.isAbsolutelyThick_tfae`, and relative to any subfield `Singularity.isThick_tfae`. Part (b) is not in Lean.
+Lean: part (a), all six forms, is `Singularity.Monomialization.isAbsolutelyThick_tfae_completion`, for a finite $p$-basis of $K$ over a perfect subfield such as $\mathbb F_p$. Forms (i), (v) and (vi) are also `Singularity.Monomialization.isAbsolutelyThick_tfae`, and relative to any subfield `Singularity.isThick_tfae`. Part (b) is `Singularity.Monomialization.Curve.isAbsolutelyThick_of_trdeg_eq_one`, through form (i) with $C = 1$ for the $p$-basis made of a uniformizer and lifts of a $p$-basis of the residue field, where the proof below goes through the completion and form (ii).
 
 For perfect $k$, part (a) is Theorem 16.4.2 for function fields over $k$, and part (b) is the case of transcendence degree $1$ of Proposition 16.4.3. Over imperfect $k$ the forms (v) and (vi) must be read with the absolute $p$-basis and absolute derivations; with derivations over $k$ they would say less.
 

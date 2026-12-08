@@ -76,7 +76,7 @@ Thickness has several equivalent forms. One is a norm inequality for the expansi
 
 In addition $\hat K = K\hat K^p = \hat K^p[B]$ for every $|\cdot|$, thick or not.
 
-Node: SG0V10170R · Lean: none
+Node: SG0V10170R · Lean: `Singularity.Monomialization.isAbsolutelyThick_tfae_completion`, `Singularity.Monomialization.Curve.isAbsolutelyThick_of_trdeg_eq_one`
 
 Lean: forms (i), (ii) and (iii), relative to a subfield $k$ with a finite $p$-basis of $K$ over $k$, are equivalent by `Singularity.isThick_tfae`. For $k = \mathbb F_p$ this is the absolute form, which over a perfect subfield $k$ is `Singularity.Monomialization.isAbsolutelyThick_tfae`. Forms (iv) to (vii), about the completion, are in `Singularity.Monomialization.isAbsolutelyThick_tfae_completion`: (iv) and (vi) are its form (iii), (v) is its form (ii) and (vii) is its form (iv). The last assertion, $\hat K = \hat K^p[B]$, is `Singularity.Monomialization.ValuedCompletion.span_pMonomial`.
 

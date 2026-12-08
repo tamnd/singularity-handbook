@@ -22,7 +22,7 @@ for $f \in R$ the same formula holds with the expansion of $f$ in $\hat R = K_0[
 
 Node: SG0V100706 · Lean: `Singularity.monomialNorm`
 
-Lean: for any family $z_i$ in any ring, with `Singularity.monomialIdeal` for $I_t$ and `Singularity.monomialOrder` for the order. The expansion formula is not in Lean.
+Lean: for any family $z_i$ in any ring, with `Singularity.monomialIdeal` for $I_t$ and `Singularity.monomialOrder` for the order. The expansion formula, for a regular system of parameters of a regular local ring containing a field, is `Singularity.mem_monomialIdeal_iff_coeff` (Theorem 7.2.3(1)).
 
 The monomials $z_i$ with $\alpha_i = 0$ have size $1$ and are invisible to $\lvert\cdot\rvert_\alpha$; this is why the definition takes place in $S$, where they are units. A function in $R$ may have many expansions $\sum a_\beta z^\beta$ with coefficients $a_\beta \in R$, and the ideals $I_t$ make the definition independent of all choices.
 
@@ -56,6 +56,8 @@ If $\lvert\cdot\rvert$ is bounded and all $r_i \le 1$, then $A\langle T\rangle_r
 4. The residue field $\kappa_{v_\alpha}$ is a purely transcendental extension of $\kappa(\mathfrak p_\alpha)$ of transcendence degree $e - r$. Hence $\operatorname{rr}(v_\alpha) + \operatorname{trdeg}_{\kappa(\mathfrak p_\alpha)}\kappa_{v_\alpha} = e = \dim S$: equality holds in Abhyankar's inequality (Theorem 4.3.2) for $v_\alpha$ and $S$.
 
 Node: SG0V100708 · Lean: none
+
+Lean: parts (1) and (2), for a regular system of parameters of a regular local ring containing a field. In (1), $f \in I_t$ if and only if $f \in I_t^R$ is `Singularity.algebraMap_mem_monomialIdeal_iff`, and the condition on the expansion in $\hat R$ is `Singularity.mem_monomialIdeal_iff_coeff`. In (2), the seminorm is `Singularity.monomialSeminorm` and the absolute value `Singularity.monomialAbsoluteValue`. Parts (3) and (4), the value group and the residue field, are not in Lean.
 
 *Idea of the proof.* In a power series ring the statement is about exponents: the terms of least weight of a product are the products of the terms of least weight, because $K_0[[z]]$ is a domain, and the residue field is the field of rational functions of weight zero. The only work is to show that membership in $I_t$, which is defined in $R$ and its localization, can be read off from the expansion in $\hat R$. This uses the faithful flatness of $\hat R$ over $R$ and, when some weights are zero, the fact that an element of $R \setminus \mathfrak p_\alpha$ has a nonzero part of weight zero.
 
@@ -102,9 +104,9 @@ A bounded point $w$ with $\lvert z_i\rvert_w = e^{-\alpha_i}$ knows the sizes of
 
 **Proposition 7.2.5 (maximality of monomial points).** In the situation of Definition 7.2.1, let $\lvert\cdot\rvert_w$ be a bounded multiplicative seminorm on $R$ with $\lvert z_i\rvert_w = e^{-\alpha_i}$ for $1 \le i \le d$. Then $\lvert f\rvert_w \le \lvert f\rvert_\alpha$ for every $f \in R$.
 
-Node: SG0V10070A · Lean: none
+Node: SG0V10070A · Lean: `Singularity.apply_le_monomialNorm`, `Singularity.monomialNorm_algebraMap`
 
-Lean: only the form with $\lvert f\rvert_\alpha$ computed with the ideals $I_t^R$ of $R$, `Singularity.apply_le_monomialNorm`, which is the statement when all $\alpha_i$ are positive. The equality $I_t \cap R = I_t^R$ of Theorem 7.2.3(1), needed when some $\alpha_i$ vanish, is not in Lean.
+Lean: `Singularity.apply_le_monomialNorm`, with $\lvert f\rvert_\alpha$ computed with the ideals $I_t^R$ of $R$, for a bounded ultrametric multiplicative seminorm with $\lvert z_i\rvert_w \le e^{-\alpha_i}$. By `Singularity.monomialNorm_algebraMap`, from $I_t \cap R = I_t^R$ (`Singularity.algebraMap_mem_monomialIdeal_iff`), this is $\lvert f\rvert_\alpha$ computed in $S$.
 
 *Proof.* We may assume $f \ne 0$. Let $t = \nu_\alpha(f)$. By Theorem 7.2.3(1) the supremum is attained, so $f \in I_t$, and $f \in I_t^R$ by the same theorem. Write $f = \sum_\beta a_\beta z^\beta$, a finite sum with $a_\beta \in R$ and $\langle\alpha, \beta\rangle \ge t$. Since $\lvert a_\beta\rvert_w \le 1$,
 $$\lvert f\rvert_w \le \max_\beta\lvert a_\beta\rvert_w\lvert z\rvert_w^\beta \le \max_\beta e^{-\langle\alpha, \beta\rangle} \le e^{-t} = \lvert f\rvert_\alpha. \qquad \square$$
