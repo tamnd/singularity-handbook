@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.53] - 2026-12-09
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.50. Propositions 19.2.2 and 19.2.9 are proved, and Proposition 18.4.4 cites the Lean proof of all seven forms of thickness. Propositions 4.2.4 and 4.7.5 get Lean lines and stay partial: 4.2.4(b) is in Lean only for the charts as subrings of the function field, and 4.7.5 is proved from hypotheses on the fields that are not constructed. Proposition 9.3.8 gets a Lean line and stays partial, since the factorizations in (a) are not stated. Proposition 23.3.5, which stays partial, gets Steps 2 to 4 for one component.
+
 ## [0.15.52] - 2026-12-09
 
 ### Changed
