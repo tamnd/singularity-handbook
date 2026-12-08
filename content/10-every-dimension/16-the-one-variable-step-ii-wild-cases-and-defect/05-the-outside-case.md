@@ -102,6 +102,8 @@ is regular with fraction field $k(U, \zeta_2) = k(U, \zeta) = k(x, U)$. With $U$
 $$\psi(U) = U^p - x = \frac{U^{p + p^2m}\zeta_2}{1 + U^{p^2m}\zeta_2},$$
 a monomial. Since $\zeta_2 = (U^p - x)/(xU^{p^2m})$, the denominators of the generators of $R$ are products of $x$ and $U$, and $C$ has monomial denominators over $k[x, U]$. Condition (iv) of Definition 15.2.1 holds with $\beta = U$. Finally $U^p - a = \psi(U) = \beta'r$ with $\beta' = U^{p + p^2m}$ and $r$ a unit, and $|\beta'| < |x| = \delta^p$. This is the conclusion of Statement O for this state, for $A = k[x]$ and $\Psi = \{x\}$.
 
+Lean: the computations of the example, in the Hahn field, for any $f$ of positive integer order: $U^p = x(1 + f^p)$ is `Singularity.Monomialization.pow_eq_mul_one_add_pow`, $|\zeta - 1| = |U|^{p^2m}$ is `Singularity.Monomialization.absVal_div_sub_one`, $\zeta_2$ is `Singularity.Monomialization.secondCoord_eq`, its residue $f_m^p$ is `Singularity.Monomialization.residue_secondCoord`, and the three identities of the chart are `Singularity.Monomialization.eq_pow_mul_inv_of_secondCoord`. The residual polynomial, the new state and the regularity of $R$ are not in Lean.
+
 **Example 16.5.5 (ramified Artin-Schreier, case W-out).** This is the main example of the section. Let $k$ be algebraically closed, $l = k(x)$ with $|x| = e^{-1}$, and
 $$\tau = \sum_{n \ge 1}x^{-1/p^n}, \qquad \tau^p = x^{-1} + \tau,$$
 so that $\tau^p - \tau = x^{-1}$. Let $f \in xk[[x]]$ be transcendental over $k(x)$, $m = \operatorname{ord}_xf$, $f_m$ its leading coefficient, and

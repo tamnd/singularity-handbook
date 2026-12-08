@@ -235,7 +235,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Theorem 13.4.3 | SG0V10130T | `Singularity.Monomialization.GeneralizedStability` | stated |
 | Corollary 13.4.4 | SG0V10130V | `Singularity.Monomialization.IsNormalForm.henselizationIn_gaussTower_eq` | proved from named hypotheses |
 | Theorem 13.4.5 | SG0V10130W | `Singularity.Monomialization.lm_of_corank_eq_zero` | proved from named hypotheses |
-| Proposition 13.5.1 | SG0V10130X | none | missing |
+| Proposition 13.5.1 | SG0V10130X | `Singularity.Monomialization.valuation_composite` | proved |
 | Theorem 13.5.2 | SG0V10130Y | none | missing |
 | Corollary 13.5.3 | SG0V10130Z | none | missing |
 | Proposition 14.1.1 | SG0V101401 | none | missing |
@@ -402,7 +402,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 10 | 14 | 10 | 0 | 0 | 4 |
 | 11 | 11 | 5 | 1 | 0 | 5 |
 | 12 | 11 | 3 | 3 | 1 | 4 |
-| 13 | 23 | 13 | 3 | 1 | 6 |
+| 13 | 23 | 14 | 3 | 1 | 5 |
 | 14 | 12 | 4 | 2 | 0 | 6 |
 | 15 | 16 | 16 | 0 | 0 | 0 |
 | 16 | 12 | 12 | 0 | 0 | 0 |
@@ -415,4 +415,4 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 23 | 15 | 6 | 3 | 0 | 6 |
 | 24 | 11 | 3 | 0 | 4 | 4 |
 | 25 | 3 | 0 | 1 | 0 | 2 |
-| all | 369 | 170 | 51 | 19 | 129 |
+| all | 369 | 171 | 51 | 19 | 128 |
