@@ -1,6 +1,6 @@
 ---
 title: Log regular rings and toric geometry
-nodes: []
+nodes: [SG0V10A302]
 sources: [Kat94, Niz06, ILO14, Ful93, CLS]
 status: drafted
 drafted_by: writer
@@ -19,6 +19,10 @@ The book works with log regular local rings in the chart form of Definition 9.1.
 *Reference:* [Kat94, Theorem 4.1] for (a). For (b), [Kat94, (7.1)] shows that the log regular locus is stable under generization; [ILO14, Exposé VI, 1.3] notes that the proof given there is incomplete and refers to Gabber and Ramero for a complete one. [No numbered statement of the openness itself was found in Kato or Nizioł; Section 4 of Nizioł treats log blowups.]{.unproved latex-cmd="hbwarn"} *Used in:* Theorem 6.3.5 and Proposition 9.1.2(a), (b); Sections 6.3 and 9.1.
 
 **A.3.2 (charts spread out).** Let $W$ be a normal integral scheme of finite type over an F-finite field and $\pi$ a nonzero coherent ideal on $W$. Let $\mathcal O_{W,x}$ be log regular for $\pi$ with chart $(Q, e)$, let $V_0$ be an open neighbourhood of $x$ on which every $e^a$ with $a \in Q$ is a regular function and $\sqrt{\pi\mathcal O_{V_0}} = \sqrt{e^{a_0}\mathcal O_{V_0}}$ for an interior $a_0 \in Q$, and let $N$ be the log structure on $V_0$ associated with $a \mapsto e^a$. If $(V_0, N)$ is log regular at $z \in V_0$, then $\mathcal O_{W,z}$ is log regular for $\pi$ and every boundary section of $\mathcal O_{W,z}$ has the form $u\,e^a$ with $u$ a unit of $\mathcal O_{W,z}$ and $a \in Q$. The set of such $z$ contains $x$, so if it is open, as in A.3.1(b) for the log structure $N$, there is an open neighbourhood $V$ of $x$ such that every $z \in V$ has these two properties.
+
+Node: SG0V10A302 · Lean: none
+
+Lean: stated together with the openness of the log regular locus of A.3.1(b), as the named input `Singularity.KatoChartNear`.
 
 *Reference:* by [Kat94, (7.1)], $(V_0, N)$ is log regular at every point of $\operatorname{Spec}\mathcal O_{W,z}$, and [Kat94, (11.6)], applied there, identifies $N$ with the sheaf of functions that are units off $V(\pi)$, the trivial locus of $N$; [Niz06, Proposition 2.6] is the étale form. [The open neighbourhood $V$ rests on the openness of the log regular locus of $(V_0, N)$, for which, as in A.3.1(b), no numbered source was found.]{.unproved latex-cmd="hbwarn"} *Used in:* Proposition 9.1.2(a); Sections 9.1, 9.3, 12.1 and 12.3.
 

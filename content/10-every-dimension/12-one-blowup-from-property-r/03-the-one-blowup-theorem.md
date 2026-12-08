@@ -1,6 +1,6 @@
 ---
 title: The one blowup theorem and the proof of Theorem 8.5.1
-nodes: [SG0V10120A, SG0V10120B, SG0V100802]
+nodes: [SG0V10120A, SG0V10120B, SG0V100802, SG0V10120C]
 sources: [Mat86]
 status: drafted
 drafted_by: writer
@@ -39,6 +39,10 @@ Step 4 (the toric step). Apply Theorem 12.1.3 to $Y = X_{1,I_1}$, whose connecte
 Step 5 (one normalized blowup of $\tilde X$). The ideal $I_1$ is admissible on $X_1$, so $X_{1,I_1} = \operatorname{Bl}^\nu_{I_1}X_1$, and we have the chain
 $$\tilde X \longleftarrow X_1 = \operatorname{Bl}^\nu_\pi\tilde X \longleftarrow X_{1,I_1} = \operatorname{Bl}^\nu_{I_1}X_1 \longleftarrow Y' = \operatorname{Bl}^\nu_{I'}X_{1,I_1}.$$
 This is the chain of Proposition 12.1.4, Step 2, with $I_1$ in place of $I$, and the same two applications of Proposition 6.2.10 give a coherent ideal $J'$ on $\tilde X$ with $V(J') \subseteq V(\pi)$ and $\operatorname{Bl}^\nu_{J'}\tilde X = Y'$ over $\tilde X$. The morphism $Y' \to \tilde X$ factors through $X_1$.
+
+Node: SG0V10120C · Lean: none
+
+Lean: Steps 1 to 5 are stated as the named input `Singularity.OneBlowup.OneBlowupInputsOver`. Lean proves parts of Steps 1, 3 and 4: the normalization $\tilde X$ and the first normalized blowup $X_1$ for an integral variety, `Singularity.exists_normalization_model` and `Singularity.exists_normalizedBlowup_model`; the invertibility of $J$ on $X_{1,I_1}$ in Step 3, with Proposition 6.2.10(1), Proposition 9.3.5(1) and A.1.16 as hypotheses, `Singularity.OneBlowup.exists_step_isInvertibleInverseImage`; and Step 4 on one component, `Singularity.GlobalRTrivialInDim.exists_regular_model`. The stability of $J$ in Step 1, Step 2 and Step 5 are not proved in Lean.
 
 Step 6 (descent). Proposition 12.2.6 applies to $J'$: it gives a coherent ideal $\mathfrak a \subseteq \mathcal O_X$ with $V(\mathfrak a) = B$ and $\operatorname{Bl}_{\mathfrak a} X \cong Y'$ over $X$. Put $W = Y'$. Then $W$ is regular, and $D = \sigma^{-1}(B) = V(\pi\mathcal O_W)_{\mathrm{red}}$ is an snc divisor. This proves (1).
 

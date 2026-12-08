@@ -113,9 +113,9 @@ The next theorem is the bridge between ideals and the points of the link: integr
 
 **Theorem 6.2.6 (dominating valuative criterion).** Let $R$ be a Noetherian local domain with fraction field $K$, $I = (g_1, \dots, g_m) \neq 0$ an ideal and $f \in R$. Then $f \in \bar I$ if and only if $v(f) \ge \min_i v(g_i)$ for every discrete valuation $v$ of $K$ whose valuation ring dominates $R$.
 
-Node: SG0V10060E · Lean: none
+Node: SG0V10060E · Lean: `Singularity.isIntegralOverIdeal_iff_forall_valuation`
 
-Lean: the form with the cited input A.1.16 (`Singularity.DominatingDVR`) as a hypothesis is `Singularity.isIntegralOverIdeal_iff_forall_valuation`. Without it Lean proves the criterion for all dominating valuation rings, `Singularity.isIntegralOverIdeal_iff_forall_valuationSubring`.
+Lean: proved with the cited input A.1.16, `Singularity.DominatingDVR`, as a hypothesis. Without it Lean proves the criterion for all dominating valuation rings, of any rank, `Singularity.isIntegralOverIdeal_iff_forall_valuationSubring`.
 
 Here $\mathcal O_v$ *dominates* $R$ if $R \subseteq \mathcal O_v$ and $\mathfrak m_v \cap R = \mathfrak m_R$. The element $f$ must lie in $R$: for the cusp $R = k[t^2, t^3]_{(t^2, t^3)}$, the element $t \in K$ has $v(t) \ge 0 = v(R)$ for every $v$ dominating $R$, but $t \notin \bar R = R$.
 

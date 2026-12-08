@@ -50,9 +50,9 @@ The first consequence is a compactification theorem. Nagata's theorem embeds eve
 
 **Corollary 25.1.1 (regular compactification).** Let $k$ be an F-finite field of characteristic $p$ and $n \ge 0$. Assume Statements $\mathrm M_n(k)$, $\mathrm F_n(k)$, $\mathrm C_n(k)$ and $\mathrm P_n(k)$, and assume that Question 8.4.3 has a positive answer for $k$ and $n$. Let $U$ be a regular separated scheme of finite type over $k$ with $\dim U \le n$. Then there is an open immersion $U \subseteq W$ into a regular scheme $W$ proper over $k$ such that $U$ is dense in $W$ and $W \smallsetminus U$ is an snc divisor of $W$. If $k$ is perfect, $W$ is smooth over $k$.
 
-Node: SG0V102501 · Lean: none
+Node: SG0V102501 · Lean: `Singularity.regularCompactification_of_statements`
 
-Lean: the form with the cited inputs `Singularity.NagataCompactification` and `Singularity.OneBlowup.OneBlowupInputsOver` (Steps 1 to 5 of the proof of Theorem 12.3.1) as hypotheses is `Singularity.regularCompactification_of_statements`.
+Lean: proved with Nagata's compactification theorem over a field, `Singularity.NagataCompactification`, and Steps 1 to 5 of the proof of Theorem 12.3.1, `Singularity.OneBlowup.OneBlowupInputsOver`, as further hypotheses.
 
 *Proof.* Step 1 (a compactification). By Nagata's compactification theorem [Con07, Theorem 4.1] there is an open immersion $U \to \bar U$ into a scheme $\bar U$ proper over $k$; we regard $U$ as an open subscheme of $\bar U$. Let $Z$ be the closure of $U$ in $\bar U$ with its reduced structure. Since $U$ is regular, it is reduced, and an open subscheme of $\bar U$ whose underlying set lies in $Z$ and which is reduced is an open subscheme of $Z$. So $U$ is a dense open subscheme of $Z$. The scheme $Z$ is closed in $\bar U$, so it is proper over $k$, in particular separated and of finite type, and it is reduced. Every irreducible component of $Z$ is the closure of an irreducible component of $U$, and the two have the same function field, so $\dim Z = \dim U \le n$.
 
@@ -78,7 +78,7 @@ Over a perfect field a regular scheme of finite type is smooth, and Corollary 22
 
 Node: SG0V102502 · Lean: none
 
-Lean: the form with the cited inputs `Singularity.NagataCompactification` and `Singularity.OneBlowup.OneBlowupInputsOver` (Steps 1 to 5 of the proof of Theorem 12.3.1) as hypotheses is `Singularity.smoothCompactification_of_statements` for part (b), and part (a) with a proper model in place of a projective one is `Singularity.smoothProperModel_of_statements`.
+Lean: with the cited input `Singularity.NagataCompactification` and the named input `Singularity.OneBlowup.OneBlowupInputsOver`, Steps 1 to 5 of the proof of Theorem 12.3.1, as hypotheses, part (b) is `Singularity.smoothCompactification_of_statements`, and part (a) with a proper model in place of a projective one is `Singularity.smoothProperModel_of_statements`.
 
 *Proof.* (a) Choose generators, $K = k(a_1, \dots, a_m)$, and let $A = k[a_1, \dots, a_m] \subseteq K$. Then $X_0 = \operatorname{Spec} A$ is an integral affine scheme of finite type over $k$ with function field $K$, and the surjection $k[T_1, \dots, T_m] \to A$, $T_i \mapsto a_i$, embeds it as a closed subscheme of $\mathbb A^m_k$. Let $X$ be the closure of $X_0$ in $\mathbb P^m_k \supseteq \mathbb A^m_k$ with its reduced structure. It is irreducible, as the closure of an irreducible set, and reduced, so it is integral; it is projective over $k$; it contains $X_0$ as a dense open subscheme, so its function field is $K$ and $\dim X = \operatorname{trdeg}_k K \le n$. By Corollary 22.2.3, which is Corollary 1.6.5, $X$ has a strong resolution $\sigma \colon W = \operatorname{Bl}_J X \to X$ with $W$ smooth over $k$. Since $X$ is integral, $W$ is integral and $\sigma$ is birational (Proposition 8.1.4(4)), so $W$ has function field $K$. The morphism $\sigma$ is projective (Proposition 8.1.4(1)) and $X$ is projective over $k$, so $W$ is projective over $k$, since a composite of projective morphisms is projective [Har, Exercise II.4.9].
 

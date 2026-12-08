@@ -31,9 +31,9 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Theorem 1.5.6 | SG0000001M | `Singularity.exists_regular_alteration_coprime` | missing |
 | Theorem 1.5.7 | SG0000001N | `Singularity.exists_regular_p_alteration` | missing |
 | Theorem 1.5.9 | SG0V10010E | none | missing |
-| Theorem 1.6.4 | SG0V10010M | none | missing |
+| Theorem 1.6.4 | SG0V10010M | `Singularity.resolution_of_statements` | proved from named hypotheses |
 | Corollary 1.6.5 | SG0V10010N | none | missing |
-| Theorem 1.6.6 | SG0V10010P | none | missing |
+| Theorem 1.6.6 | SG0V10010P | `Singularity.resolution_of_FU_of_statements` | proved from named hypotheses |
 | Proposition 2.1.3 | SG0000004E | none | missing |
 | Proposition 2.2.1 | SG0V100203 | none | missing |
 | Proposition 2.2.5 | SG0V100206 | none | missing |
@@ -106,7 +106,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 6.1.9 | SG0V100608 | none | missing |
 | Theorem 6.2.4 | SG0V10060C | none | missing |
 | Proposition 6.2.5 | SG0V10060D | none | missing |
-| Theorem 6.2.6 | SG0V10060E | none | missing |
+| Theorem 6.2.6 | SG0V10060E | `Singularity.isIntegralOverIdeal_iff_forall_valuation` | proved from named hypotheses |
 | Corollary 6.2.7 | SG0V10060F | none | missing |
 | Theorem 6.2.8 | SG0V10060G | none | missing |
 | Proposition 6.2.9 | SG0V10060H | none | missing |
@@ -340,20 +340,20 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Lemma 21.1.7 | SG0V102105 | none | missing |
 | Lemma 21.1.8 | SG0V102106 | none | missing |
 | Proposition 21.2.1 | SG0V102107 | none | missing |
-| Theorem 22.1.1 | SG0V10010M | none | missing |
+| Theorem 22.1.1 | SG0V10010M | `Singularity.resolution_of_statements` | proved from named hypotheses |
 | Theorem 22.1.3 | SG0V102201 | none | missing |
 | Theorem 22.1.4 | SG0V102202 | none | missing |
-| Corollary 22.2.1 | SG0V102203 | none | missing |
-| Corollary 22.2.2 | SG0V102204 | none | missing |
+| Corollary 22.2.1 | SG0V102203 | `Singularity.logResolution_of_statements` | proved from named hypotheses |
+| Corollary 22.2.2 | SG0V102204 | `Singularity.monomialPrincipalization_of_statements` | proved from named hypotheses |
 | Corollary 22.2.3 | SG0V10010N | none | missing |
-| Corollary 22.2.5 | SG0V102205 | none | missing |
+| Corollary 22.2.5 | SG0V102205 | `Singularity.localUniformization_of_statements` | proved from named hypotheses |
 | Proposition 22.3.1 | SG0V102206 | none | missing |
 | Proposition 22.3.2 | SG0V102207 | none | missing |
 | Lemma 23.1.2 | SG0V102302 | none | missing |
 | Proposition 23.1.3 | SG0V102303 | none | missing |
 | Theorem 23.1.4 | SG0V102304 | none | missing |
 | Proposition 23.1.7 | SG0V102306 | none | missing |
-| Theorem 23.2.2 | SG0V10010P | none | missing |
+| Theorem 23.2.2 | SG0V10010P | `Singularity.resolution_of_FU_of_statements` | proved from named hypotheses |
 | Proposition 23.2.4 | SG0V102308 | `Singularity.pClosure_spec` | proved |
 | Corollary 23.2.5 | SG0V102309 | `Singularity.isFU_iff_exists_pClosure` | proved |
 | Proposition 23.2.6 | SG0V10230A | `Singularity.isFU_iff_sepHull_fFinite` | proved |
@@ -375,7 +375,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Theorem 24.6.2 | SG0000001E | `Singularity.localUniformization_abhyankar` | stated |
 | Proposition 24.7.1 | SG0V102404 | none | missing |
 | Theorem 24.7.3 | SG0000001F | `Singularity.localUniformization_three` | stated |
-| Corollary 25.1.1 | SG0V102501 | none | missing |
+| Corollary 25.1.1 | SG0V102501 | `Singularity.regularCompactification_of_statements` | proved from named hypotheses |
 | Corollary 25.1.2 | SG0V102502 | none | missing |
 | Proposition 25.2.5 | SG0V102505 | none | missing |
 
@@ -383,12 +383,12 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 
 | Chapter | Results | proved | proved from named hypotheses | stated | missing |
 |---|---|---|---|---|---|
-| 1 | 18 | 4 | 0 | 3 | 11 |
+| 1 | 18 | 4 | 2 | 3 | 9 |
 | 2 | 4 | 0 | 0 | 0 | 4 |
 | 3 | 22 | 3 | 0 | 2 | 17 |
 | 4 | 22 | 2 | 0 | 2 | 18 |
 | 5 | 15 | 0 | 0 | 1 | 14 |
-| 6 | 27 | 2 | 0 | 0 | 25 |
+| 6 | 27 | 2 | 1 | 0 | 24 |
 | 7 | 24 | 1 | 0 | 0 | 23 |
 | 8 | 13 | 1 | 1 | 0 | 11 |
 | 9 | 18 | 1 | 0 | 1 | 16 |
@@ -404,8 +404,8 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 19 | 10 | 1 | 0 | 1 | 8 |
 | 20 | 16 | 4 | 0 | 0 | 12 |
 | 21 | 5 | 1 | 1 | 0 | 3 |
-| 22 | 9 | 0 | 0 | 0 | 9 |
-| 23 | 15 | 3 | 0 | 0 | 12 |
+| 22 | 9 | 0 | 4 | 0 | 5 |
+| 23 | 15 | 3 | 1 | 0 | 11 |
 | 24 | 11 | 3 | 0 | 4 | 4 |
-| 25 | 3 | 0 | 0 | 0 | 3 |
-| all | 362 | 59 | 7 | 23 | 273 |
+| 25 | 3 | 0 | 1 | 0 | 2 |
+| all | 362 | 59 | 16 | 23 | 264 |

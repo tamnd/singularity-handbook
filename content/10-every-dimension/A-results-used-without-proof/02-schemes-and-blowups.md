@@ -1,6 +1,6 @@
 ---
 title: Schemes, morphisms and blowups
-nodes: []
+nodes: [SG0V10A207]
 sources: [Har, Liu, EGA2, EGA4, Stacks, Con07, RG71]
 status: drafted
 drafted_by: writer
@@ -35,6 +35,10 @@ The entries of this section are general facts about morphisms of schemes and abo
 *Reference:* [Stacks, Tag 080A]. *Used in:* Sections 2.1 and 2.5.
 
 **A.2.7 (Nagata's compactification theorem).** Let $S$ be a quasi-compact and quasi-separated scheme. Every separated morphism of finite type $U \to S$ factors as an open immersion $U \to \bar U$ followed by a proper morphism $\bar U \to S$. In particular every separated scheme of finite type over a field $k$ is an open subscheme of a scheme proper over $k$.
+
+Node: SG0V10A207 · Lean: none
+
+Lean: only the case of a field, the one that Corollary 25.1.1 uses, is stated, as the named input `Singularity.NagataCompactification`.
 
 *Reference:* [Con07, Theorem 4.1]. *Used in:* Section 25.1.
 

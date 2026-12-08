@@ -16,9 +16,9 @@ Throughout, $k$ is an F-finite field of characteristic $p > 0$ and $n \ge 0$. A 
 
 **Corollary 22.2.1 (log resolution).** Let $k$ be an F-finite field of characteristic $p > 0$ and $n \ge 0$. Assume Statements $\mathrm M_n(k)$, $\mathrm F_n(k)$, $\mathrm C_n(k)$ and $\mathrm P_n(k)$, and assume that Question 8.4.3 has a positive answer for $k$ and $n$. Let $X$ be a reduced separated scheme of finite type over $k$ with $\dim X \le n$, and let $E \subseteq X$ be a closed nowhere dense subset. Then there is a coherent ideal $J \subseteq \mathcal O_X$ with $\operatorname{Sing} X \subseteq V(J) \subseteq \operatorname{Sing} X \cup E$ such that, with $\sigma \colon W = \operatorname{Bl}_J X \to X$, the scheme $W$ is regular, $\sigma$ is an isomorphism over $X \smallsetminus (\operatorname{Sing} X \cup E)$, and $\sigma^{-1}(\operatorname{Sing} X \cup E)$ is an snc divisor of $W$.
 
-Node: SG0V102203 · Lean: none
+Node: SG0V102203 · Lean: `Singularity.logResolution_of_statements`
 
-Lean: the form with the cited input `Singularity.OneBlowup.OneBlowupInputsOver` (Steps 1 to 5 of the proof of Theorem 12.3.1) as a hypothesis is `Singularity.logResolution_of_statements`.
+Lean: proved with Steps 1 to 5 of the proof of Theorem 12.3.1, `Singularity.OneBlowup.OneBlowupInputsOver`, as a further hypothesis.
 
 *Proof.* The set $\operatorname{Sing} X$ is closed and nowhere dense (Step 3 of the proof of Theorem 22.1.1), so $B = \operatorname{Sing} X \cup E$ is closed and nowhere dense and contains $\operatorname{Sing} X$: the pair $(X, B)$ is a pair in the sense of Definition 8.1.3. By Theorem 22.1.1(1) it has a strong resolution $J$. Then $V(J) \subseteq B$ by condition (a), $\operatorname{Sing} X \subseteq V(J)$ by Proposition 8.1.4(3), $W$ is regular by (b) and $\sigma^{-1}(B)$ is an snc divisor by (c). By Proposition 8.1.4(1), $\sigma$ is an isomorphism over $X \smallsetminus V(J)$, which contains $X \smallsetminus B$. This is Remark 8.1.8. $\square$
 
@@ -41,9 +41,9 @@ The pair form of Theorem 22.1.1 with a boundary containing the zero set of an id
 1. $W$ is regular, $D$ is an snc divisor, and $\sigma$ is an isomorphism over $X \smallsetminus B$;
 2. $I\mathcal O_W$ is invertible, and for every $w \in W$ there are a regular system of parameters $z_1, \dots, z_d$ of $\mathcal O_{W, w}$, an integer $0 \le r \le d$ and integers $a_1, \dots, a_r \ge 0$ such that $\mathcal I_{D, w} = (z_1 \cdots z_r)$ and $I\mathcal O_{W, w} = (z_1^{a_1} \cdots z_r^{a_r})$.
 
-Node: SG0V102204 · Lean: none
+Node: SG0V102204 · Lean: `Singularity.monomialPrincipalization_of_statements`
 
-Lean: the form with the cited input `Singularity.OneBlowup.OneBlowupInputsOver` (Steps 1 to 5 of the proof of Theorem 12.3.1) as a hypothesis is `Singularity.monomialPrincipalization_of_statements`.
+Lean: proved with Steps 1 to 5 of the proof of Theorem 12.3.1, `Singularity.OneBlowup.OneBlowupInputsOver`, as a further hypothesis.
 
 *Proof.* Step 1 (the pair). The set $B$ is a finite union of closed nowhere dense subsets, so it is closed and nowhere dense, and it contains $\operatorname{Sing} X$; so $(X, B)$ is a pair, and $V(I) \subseteq B$.
 
@@ -111,9 +111,9 @@ Statement M with $\Psi = \emptyset$ is local uniformization for valuations of ra
 1. There is a finitely generated $A$-algebra $B \subseteq V$ with fraction field $K$ whose local ring $B_{\mathfrak m_V \cap B}$ at the centre of $V$ is regular.
 2. For every finite set $\Psi \subseteq K^\times$, the algebra $B$ in (1) can be chosen so that, for some regular system of parameters $z_1, \dots, z_d$ of $R = B_{\mathfrak m_V \cap B}$, every $\psi \in \Psi$ is a unit of $R$ times a Laurent monomial in $z_1, \dots, z_d$.
 
-Node: SG0V102205 · Lean: none
+Node: SG0V102205 · Lean: `Singularity.localUniformization_of_statements`
 
-Lean: the form with the cited input `Singularity.OneBlowup.OneBlowupInputsOver` (Steps 1 to 5 of the proof of Theorem 12.3.1) as a hypothesis is `Singularity.localUniformization_of_statements`.
+Lean: parts (1) and (2) together, proved with Steps 1 to 5 of the proof of Theorem 12.3.1, `Singularity.OneBlowup.OneBlowupInputsOver`, as a further hypothesis.
 
 *Idea of the proof.* Resolve $\operatorname{Spec} A$ by one blowup that also makes the numerators and denominators of the elements of $\Psi$ monomial (Corollary 22.2.2), find the centre of $V$ on the blowup by the valuative criterion, and take for $B$ the affine chart of the blowup that contains it.
 

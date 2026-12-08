@@ -1,6 +1,6 @@
 ---
 title: Base change and descent
-nodes: []
+nodes: [SG0V10A601, SG0V10A602, SG0V10A603, SG0V10A604, SG0V10A605]
 sources: [Stacks, EGA4, RegSm, Pop86, Sil09, Har]
 status: drafted
 drafted_by: writer
@@ -12,21 +12,41 @@ Chapter 23 passes from F-finite ground fields to other fields by writing a field
 
 **A.6.1 (schemes over a filtered union of rings).** Let $K = \operatorname{colim}_iK_i$ be a filtered colimit of rings and $X$ a scheme of finite presentation over $K$. Then there are an index $i$ and a scheme $X_i$ of finite presentation over $K_i$ with $X \cong X_i \times_{K_i}K$, and morphisms of finite presentation, and finite collections of them, descend in the same way. In particular, if $k \subseteq K$ are fields, a scheme of finite type over $K$ is defined over a subfield of $K$ that is finitely generated over $k$.
 
+Node: SG0V10A601 · Lean: none
+
+Lean: only the case of fields is stated, as the named input `Singularity.SchemeOverFilteredUnion`.
+
 *Reference:* [Stacks, Tag 01ZM]; [EGA4, Section 8], in particular [EGA4, 8.8.2 and 8.10.5]. *Used in:* Proposition 23.1.3; Sections 1.6 and 23.1.
 
 **A.6.2 (properties local for the fpqc topology).** Let $S' \to S$ be faithfully flat and quasi-compact and $X \to S$ a morphism. If $X \times_SS' \to S'$ is separated, of finite type, smooth or proper, then so is $X \to S$.
+
+Node: SG0V10A602 · Lean: none
+
+Lean: only the descent of separatedness is stated, as the named input `Singularity.FpqcDescentSeparated`.
 
 *Reference:* [Stacks, Tags 02KU, 02KZ, 02VL and 02L1]. *Used in:* Sections 23.1 and 23.3.
 
 **A.6.3 (separable extensions are geometrically regular).** Let $K/K_0$ be a field extension. Then $K/K_0$ is separable, that is, $K \otimes_{K_0}K_0^{1/p}$ is reduced, if and only if the ring map $K_0 \to K$ is regular, which means that $K \otimes_{K_0}L$ is regular for every finite extension $L$ of $K_0$. Consequently, if $X$ is a locally Noetherian $K_0$-scheme and $K/K_0$ is separable, then $X_K \to X$ is flat with regular fibres, and the base change $X_K \to X$ preserves regularity, the singular locus and the snc condition.
 
+Node: SG0V10A603 · Lean: none
+
+Lean: only the consequence for schemes, that the singular locus and the snc condition pull back along the base change, is stated, as the named input `Singularity.SeparableGeometricallyRegular`.
+
 *Reference:* [Stacks, Tags 0322, 07BZ, 07EQ, 0381 and 0382]; [EGA4, Section 6]. Together with A.1.9 this gives the statement on base change. *Used in:* Theorem 23.1.4; Sections 1.6, 23.1 and 23.2.
 
 **A.6.4 (reducedness and dimension under field extension).** Let $E \subseteq K$ be fields. If $A$ is a reduced $E$-algebra and $K/E$ is separable, then $A \otimes_EK$ is reduced. If $A$ is a finitely generated $E$-algebra, then $\dim(A \otimes_EK) = \dim A$.
 
+Node: SG0V10A604 · Lean: none
+
+Lean: the two claims are stated as the named inputs `Singularity.ReducedBaseChangeSeparable` and `Singularity.KrullDimBaseChangeField`.
+
 *Reference:* [Stacks, Tag 030U] and [Stacks, Tag 00P3]. *Used in:* Proposition 23.1.3 and Theorem 23.1.4; Sections 23.1 and 23.3.
 
 **A.6.5 (blowups and flat base change).** Let $X$ be a scheme, $J$ a quasi-coherent ideal of finite type on $X$ and $X' \to X$ a flat morphism. Then $\operatorname{Bl}_{J\mathcal O_{X'}}X' \cong \operatorname{Bl}_JX \times_XX'$.
+
+Node: SG0V10A605 · Lean: none
+
+Lean: stated for locally Noetherian schemes, as the named input `Singularity.BlowupFlatBaseChange`.
 
 *Reference:* [Stacks, Tag 0805]. The text also states this as part of Theorem 6.1.3. *Used in:* Theorem 23.1.4; Sections 7.6 and 23.1.
 
