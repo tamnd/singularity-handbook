@@ -171,7 +171,7 @@ a Hahn series whose support $\{q_1 < q_2 < \cdots\}$ is well ordered with suprem
 
 Node: SG0V10180G · Lean: none
 
-Lean: only parts (2) and (3), for the translation `Singularity.RatFuncTranslation.translation` of $F(Y)$ at a point farther than $\rho$ from all roots: `Singularity.RatFuncTranslation.translation_isIterative`, `Singularity.RatFuncTranslation.exists_isDominated`, `Singularity.RatFuncTranslation.translation_lt` and `Singularity.RatFuncTranslation.translation_tendsto`. Parts (1), (4) and (5) are not in Lean.
+Lean: only parts (2) to (4) for the translation `Singularity.RatFuncTranslation.translation` of $F(Y)$ at a point farther than $\rho$ from all roots, with (F3) from polynomials that have a root strictly nearest to $y$: `Singularity.RatFuncTranslation.translation_isIterative`, `Singularity.RatFuncTranslation.exists_isDominated`, `Singularity.RatFuncTranslation.translation_lt`, `Singularity.RatFuncTranslation.translation_tendsto` and `Singularity.RatFuncTranslation.translation_isApproximateFlow`. Part (1) and (F5) are not in Lean.
 
 *Proof.* For $N \ge 0$ put $c_N = \sum_{m \le N}x^{q_m}$ and $L_N = \ell_1\cdots\ell_N$. Then $c_N \in k(x^{1/L_N}) \subseteq C$, and $y - c_N = x^{q_{N+1}} + (\text{terms of larger exponent})$, so $|y - c_N| = e^{-q_{N+1}}$, which decreases to $\rho$.
 
