@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.54] - 2026-12-09
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.51. Theorem 4.2.3 is proved, without the noetherian hypothesis. Lemma 8.4.7 is proved from Lemma 9.1.8, and Proposition 9.3.8 is proved from the three Kato inputs, now with the factorizations in (a). Definitions 11.4.5 and 11.4.8 get Lean lines, with the bound n(Z) + j(Z) < n(A) + j(A) for closure frames; Questions 11.4.6 and 11.4.9 stay open. Example 18.5.3 gets a Lean line, and the Lean line of Proposition 20.2.4 now asks only that k have characteristic p.
+
 ## [0.15.53] - 2026-12-09
 
 ### Changed
