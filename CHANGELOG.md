@@ -4,6 +4,13 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.56] - 2026-12-09
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.53. Proposition 23.3.5 is proved from named hypotheses, the cited results A.6.4, A.6.8 and A.6.9. Proposition 11.2.3 gets a Lean line for part 3 and for part 2 for closure frames, and stays partial. Example 16.5.5 gets a Lean line for its computations.
+- Volume 10: the table of formal proofs in Appendix D has a new state, partial, for a result with no formal statement of the whole whose Lean line names formal declarations for some of its parts. The row lists those declarations, and 80 results that were shown as missing now show as partial.
+
 ## [0.15.55] - 2026-12-09
 
 ### Changed
