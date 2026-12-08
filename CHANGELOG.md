@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.28] - 2026-12-08
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.22. Propositions 7.1.3, 7.1.4 and 7.1.6, Lemma 13.3.6, Proposition 14.2.2, Lemmas 17.1.5 and 17.1.6, Theorem 17.2.3, Theorem 20.4.1 with property (P), the power series form of 1.4.6 and Appendix A.6.2 are formalized; Definition 7.3.1 and Definitions 5.4.1 and 5.4.3 are recorded; Proposition 20.4.4 is proved with Theorem 13.4.5 and Lemma 13.3.3(b), (c) as hypotheses. A.6.2 leaves the hypotheses of Theorems 1.6.6, 23.3.2 and 23.3.7, and Step 1 of the proof of Proposition 23.3.5 is done. Proposition 17.2.2 leaves the hypotheses of Proposition 20.4.5; it stays partial, since Lean omits the inclusion of the field of the other coordinates in the base. Theorem 12.3.1 now has the hypothesis of the book for parts (1) and (2), and part (3) holds on each component; Proposition 9.1.2(c) and Lemma 9.1.6(3) are among its inputs and are highlighted as unproved. Lemma 13.3.3(a) is complete, and the Lean lines of 7.1.5, 7.3.4, 7.3.5, 9.3.5, 13.3.4 and 23.1.3 record the new partial results.
+
 ## [0.15.27] - 2026-12-08
 
 ### Changed
