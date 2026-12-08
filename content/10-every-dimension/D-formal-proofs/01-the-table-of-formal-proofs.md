@@ -61,7 +61,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 3.6.3 | SG0V10030Y | none | missing |
 | Proposition 3.6.4 | SG0V10030Z | none | missing |
 | Proposition 4.1.4 | SG0V100404 | `Singularity.Monomialization.ringKrullDim_eq_valuationRank` | proved |
-| Theorem 4.1.5 | SG0V100405 | none | missing |
+| Theorem 4.1.5 | SG0V100405 | `Singularity.Monomialization.chevalley_extension` | proved |
 | Theorem 4.2.3 | SG0V100408 | none | missing |
 | Proposition 4.2.4 | SG0V100409 | none | missing |
 | Proposition 4.2.5 | SG0V10040A | none | missing |
@@ -87,7 +87,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Theorem 5.1.5 | SG0V100505 | none | missing |
 | Theorem 5.1.6 | SG0V100506 | none | missing |
 | Theorem 5.2.4 | SG0V10050A | `Singularity.Monomialization.KaplanskyUniqueness` | stated |
-| Theorem 5.2.5 | SG0V10050B | none | missing |
+| Theorem 5.2.5 | SG0V10050B | `Singularity.Charts.exists_algHom_absVal_eq` | proved from named hypotheses |
 | Theorem 5.2.6 | SG0V10050C | `Singularity.Charts.isGaussTuple_single` | proved |
 | Theorem 5.3.3 | SG0V10050F | `Singularity.Monomialization.card_roots_filter_le` | proved |
 | Theorem 5.3.4 | SG0V10050G | `Singularity.T1CompleteCase.mem_adjoin_of_valuation_sub_lt` | proved |
@@ -327,7 +327,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Lemma 20.1.3 | SG0V102003 | `Singularity.Charts.IsMonomialChart.isRegularLocalRing` | proved |
 | Lemma 20.1.8 | SG0V102008 | `Singularity.Charts.IsRegularLocalChart.existsUnique_isCoordinateTranslation` | proved |
 | Lemma 20.1.9 | SG0V102009 | `Singularity.Charts.IsCoordinateTranslation.isNormNonincreasingAt_iff` | proved |
-| Proposition 20.2.2 | SG0V10200A | none | missing |
+| Proposition 20.2.2 | SG0V10200A | `Singularity.Charts.exists_algHom_absVal_eq` | proved from named hypotheses |
 | Proposition 20.2.4 | SG0V10200C | `Singularity.Charts.isLarge_model`, `Singularity.Charts.exists_isIsometric_of_isGaussTuple` | proved from named hypotheses |
 | Lemma 20.2.6 | SG0V10200E | `Singularity.Charts.hensClosure_le_henselization` | proved |
 | Lemma 20.2.8 | SG0V10200G | `Singularity.Charts.IsTorusFlow.hasGroupLaw` | proved |
@@ -393,8 +393,8 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 1 | 18 | 4 | 3 | 3 | 8 |
 | 2 | 4 | 0 | 0 | 0 | 4 |
 | 3 | 22 | 6 | 0 | 1 | 15 |
-| 4 | 22 | 6 | 6 | 2 | 8 |
-| 5 | 15 | 8 | 1 | 1 | 5 |
+| 4 | 22 | 7 | 6 | 2 | 7 |
+| 5 | 15 | 8 | 2 | 1 | 4 |
 | 6 | 27 | 3 | 0 | 1 | 23 |
 | 7 | 24 | 17 | 0 | 3 | 4 |
 | 8 | 13 | 3 | 1 | 0 | 9 |
@@ -409,10 +409,10 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 17 | 23 | 16 | 1 | 1 | 5 |
 | 18 | 13 | 9 | 0 | 0 | 4 |
 | 19 | 10 | 4 | 0 | 0 | 6 |
-| 20 | 16 | 10 | 3 | 0 | 3 |
+| 20 | 16 | 10 | 4 | 0 | 2 |
 | 21 | 5 | 3 | 2 | 0 | 0 |
 | 22 | 11 | 1 | 8 | 0 | 2 |
 | 23 | 15 | 6 | 3 | 0 | 6 |
 | 24 | 11 | 3 | 0 | 4 | 4 |
 | 25 | 3 | 0 | 1 | 0 | 2 |
-| all | 369 | 165 | 46 | 19 | 139 |
+| all | 369 | 166 | 48 | 19 | 136 |

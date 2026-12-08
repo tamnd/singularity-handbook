@@ -56,6 +56,8 @@ The *critical radius* of $J$ at $z$ is $\rho_J(z) = \max\{\rho \in (0, \Lambda] 
 
 Node: SG0V10110S · Lean: none
 
+Lean: the critical radius is `Singularity.LinkFrame.criticalRadius`, with $N_{J,z}(\rho) = |J|_z$ as `Singularity.LinkFrame.FlowBounded`. The interval $(0, \rho_J(z)]$ is `Singularity.LinkFrame.flowBounded_iff_le_criticalRadius`, the bound $\rho_J(z) \ge \Lambda|J|_z$ is `Singularity.LinkFrame.mul_idealNorm_le_criticalRadius`, the longer chain is `Singularity.LinkFrame.snocFlow`, and the answers below to the two questions about the longer chain are `Singularity.LinkFrame.isChainExtension_iff` and `Singularity.LinkFrame.isStable_snocFlow_iff_le_criticalRadius`.
+
 We check that the maximum exists and collect the properties used below. The term $d = 0$ gives $N_{J,z}(\rho) \ge \sup_f|f|_z = |J|_z$ (Proposition 7.1.6), and $|J|_z > 0$ because $J$ contains a power of $\pi$. For $d \ge 1$, (C2) gives $|\theta_d(f)|_z\rho^d \le |\theta_d(f)|_z\Lambda^d \le 1$, so $N_{J,z} \le 1$. Hence $N_{J,z}(\rho) = |J|_z$ if and only if $|\theta_d(f)|_z\rho^d \le |J|_z$ for all $f \in J_x$ and $d \ge 1$, and the set of such $\rho$ is
 $$
 (0, \Lambda] \cap \bigcap_{f, d \ge 1}\bigl(0, (|J|_z/|\theta_d(f)|_z)^{1/d}\bigr],
