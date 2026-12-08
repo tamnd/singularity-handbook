@@ -48,6 +48,8 @@ Lean: only the conclusion in the big field, with Theorem 13.4.3 and Theorem 13.3
 
 Node: SG0V10140G · Lean: none
 
+Lean: the first sentence, with Theorem 13.4.3 and Theorem 13.3.7 as hypotheses, is `Singularity.Monomialization.lmInDim_one`. The second sentence, read through an isometric embedding into $\Omega$ and with Proposition 13.1.10(a), A.7.1 and A.7.2 as further hypotheses, follows from `Singularity.Monomialization.exists_hasLM_of_trdeg_le_two`.
+
 *Proof.* Take $n = 1$ in Corollary 14.4.2. Hypothesis (ii) is empty. Hypothesis (iii) is empty as well: by the base step of Theorem 14.4.1 a function field in $\Omega$ of transcendence degree $1$ has corank $0$. $\square$
 
 Corollary 14.4.3 goes no further than corank $0$, since in transcendence degree $1$ every function field in $\Omega$ has corank $0$. The first field for which the one variable property is needed is a function field of transcendence degree $2$ and corank $1$, such as the arc valuation of $k(x, y)$. Over a perfect field these fields have LM by Proposition 22.3.4, which cites the resolution of surfaces; the one variable property gives a second route only under Statements O and X in transcendence degree $1$, and Corollary 22.3.5 deduces those from Proposition 22.3.4.

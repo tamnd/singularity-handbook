@@ -233,7 +233,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Theorem 13.3.7 | SG0V10130Q | `Singularity.Monomialization.HenselizationInvariance` | stated |
 | Proposition 13.4.2 | SG0V10130S | none | missing |
 | Theorem 13.4.3 | SG0V10130T | `Singularity.Monomialization.GeneralizedStability` | stated |
-| Corollary 13.4.4 | SG0V10130V | none | missing |
+| Corollary 13.4.4 | SG0V10130V | `Singularity.Monomialization.IsNormalForm.henselizationIn_gaussTower_eq` | proved from named hypotheses |
 | Theorem 13.4.5 | SG0V10130W | `Singularity.Monomialization.lm_of_corank_eq_zero` | proved from named hypotheses |
 | Proposition 13.5.1 | SG0V10130X | none | missing |
 | Theorem 13.5.2 | SG0V10130Y | none | missing |
@@ -288,7 +288,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Theorem 17.2.3 | SG0V10170A | `Singularity.Monomialization.exists_isTerminalPair_of_not_hasBoundedDerivations` | proved |
 | Corollary 17.2.4 | SG0V10170B | `Singularity.Monomialization.hasBoundedDerivations_of_corank_eq_zero` | proved |
 | Proposition 17.2.12 | SG0V10170V | none | missing |
-| Proposition 17.2.13 | SG0V10170W | none | missing |
+| Proposition 17.2.13 | SG0V10170W | `Singularity.Monomialization.MonomialChartsFromResolution` | stated |
 | Corollary 17.2.14 | SG0V10170X | none | missing |
 | Lemma 17.3.1 | SG0V10170H | `Singularity.Monomialization.IsKrasnerPair.measure_comp_X_add_C_lt` | proved |
 | Theorem 17.3.2 | SG0V10170J | `Singularity.Monomialization.resolvingChartsExist_of_statements` | proved |
@@ -354,8 +354,8 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Corollary 22.2.5 | SG0V102205 | `Singularity.localUniformization_of_statements` | proved from named hypotheses |
 | Proposition 22.3.1 | SG0V102206 | `Singularity.rankOneMonomializationRatRankOver_one` | proved |
 | Proposition 22.3.2 | SG0V102207 | `Singularity.rankOneMonomializationRatRankOver_two` | proved from named hypotheses |
-| Proposition 22.3.4 | SG0V102208 | none | missing |
-| Corollary 22.3.5 | SG0V102209 | none | missing |
+| Proposition 22.3.4 | SG0V102208 | `Singularity.Monomialization.lmInDim_two` | proved from named hypotheses |
+| Corollary 22.3.5 | SG0V102209 | `Singularity.Monomialization.statementO_one` | proved from named hypotheses |
 | Lemma 23.1.2 | SG0V102302 | none | missing |
 | Proposition 23.1.3 | SG0V102303 | none | missing |
 | Theorem 23.1.4 | SG0V102304 | none | missing |
@@ -402,17 +402,17 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 10 | 14 | 10 | 0 | 0 | 4 |
 | 11 | 11 | 3 | 1 | 0 | 7 |
 | 12 | 11 | 2 | 4 | 1 | 4 |
-| 13 | 23 | 8 | 2 | 2 | 11 |
+| 13 | 23 | 8 | 3 | 2 | 10 |
 | 14 | 12 | 2 | 0 | 0 | 10 |
 | 15 | 16 | 16 | 0 | 0 | 0 |
 | 16 | 12 | 9 | 1 | 0 | 2 |
-| 17 | 23 | 13 | 1 | 0 | 9 |
+| 17 | 23 | 13 | 1 | 1 | 8 |
 | 18 | 13 | 7 | 0 | 0 | 6 |
 | 19 | 10 | 2 | 0 | 0 | 8 |
 | 20 | 16 | 10 | 2 | 0 | 4 |
 | 21 | 5 | 3 | 2 | 0 | 0 |
-| 22 | 11 | 1 | 5 | 0 | 5 |
+| 22 | 11 | 1 | 7 | 0 | 3 |
 | 23 | 15 | 6 | 3 | 0 | 6 |
 | 24 | 11 | 3 | 0 | 4 | 4 |
 | 25 | 3 | 0 | 1 | 0 | 2 |
-| all | 369 | 127 | 38 | 17 | 187 |
+| all | 369 | 127 | 41 | 18 | 183 |

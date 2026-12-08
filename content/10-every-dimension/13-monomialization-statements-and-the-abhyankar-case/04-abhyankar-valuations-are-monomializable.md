@@ -40,7 +40,7 @@ $$\Bigl|\sum_ac_ax^a\Bigr| = \max_a|x^a| \qquad\text{for all finitely many nonze
 
 Node: SG0V10130S · Lean: none
 
-Lean: part (a), the values, is `Singularity.Monomialization.exists_basis_valueGroup`, part (b) is `Singularity.Monomialization.exists_trivial_residueField_eq`, and the Gauss formula is `Singularity.Monomialization.absVal_aeval_eq_sup` with `Singularity.Monomialization.isGaussTuple_of_linearIndependent`. Part (d) is not in Lean.
+Lean: parts (a) and (b) are `Singularity.Monomialization.exists_isNormalForm`, for the normal form `Singularity.Monomialization.IsNormalForm`, in a weaker form: $\kappa_0$ is a finitely generated trivially valued subfield of $K^h$ with residue field $\kappa_K$, not $k(W, \theta)$ with $W$ in $K$. The Gauss formula of (c) is `Singularity.Monomialization.isGaussTuple_of_linearIndependent`, and (d) is `Singularity.Monomialization.IsNormalForm.gaussTower_le_henselizationIn`, `Singularity.Monomialization.IsNormalForm.valueGroup_gaussTower`, `Singularity.Monomialization.IsNormalForm.residueField_gaussTower` and `Singularity.Monomialization.IsNormalForm.isAlgebraic_of_le`.
 
 *Proof.* Here $k$ is perfect. By Theorem 4.3.2 the group $|K^\times|$ is free of rank $r$ and $\kappa_K$ is finitely generated over $k$; since $k$ is perfect, $\kappa_K$ has a separating transcendence basis over $k$ [Mat, Theorem 26.2], of $s$ elements. This is where the perfectness of $k$ is used, and Exercise 13.7.12 shows what goes wrong without it.
 
@@ -76,9 +76,9 @@ Kuhlmann's proof does not analyse approximations one element at a time. It works
 
 **Corollary 13.4.4 (henselization of the normal form).** In Proposition 13.4.2, $K^h = K_0^h$.
 
-Node: SG0V10130V · Lean: none
+Node: SG0V10130V · Lean: `Singularity.Monomialization.IsNormalForm.henselizationIn_gaussTower_eq`
 
-Lean: a weaker form, with Theorem 13.4.3 as the hypothesis `Singularity.Monomialization.GeneralizedStability`: some field $\kappa_0(x_1, \dots, x_r)$, with $\kappa_0$ trivially valued and the values of the $x_i$ independent, has the same henselization as $K$, `Singularity.Monomialization.exists_henselizationIn_gaussTower_eq`. That it is the field $K_0$ of Proposition 13.4.2 is not part of the statement.
+Lean: with Theorem 13.4.3 as the hypothesis `Singularity.Monomialization.GeneralizedStability`, for every normal form `Singularity.Monomialization.IsNormalForm` of $K$, `Singularity.Monomialization.IsNormalForm.henselizationIn_gaussTower_eq`.
 
 *Proof.* Since $K_0 \subseteq K^h$ and $K^h$ is henselian, $K_0^h \subseteq K^h$ by (H2) of Proposition 13.3.2. The value groups satisfy $|K_0^\times| \subseteq |K_0^{h\times}| \subseteq |K^{h\times}| = |K_0^\times|$, and likewise the residue fields, by Proposition 13.4.2(d); so $K^h/K_0^h$ is immediate, and it is algebraic. Let $a \in K^h$ and $L = K_0^h(a)$, a finite extension of $K_0^h$ inside $K^h$. It is immediate, so $e(L/K_0^h) = f(L/K_0^h) = 1$, and by Theorem 13.4.3, $[L : K_0^h] = ef = 1$. So $a \in K_0^h$, and $K^h = K_0^h$. $\square$
 

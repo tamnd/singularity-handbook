@@ -24,7 +24,7 @@ Lean: stated for varieties over a field, as the named input `Singularity.LipmanS
 
 Node: SG0V10A702 · Lean: none
 
-Lean: part (a), for integral varieties over a field, is stated as the named input `Singularity.EmbeddedResolutionOfCurves`. Part (b) is not in Lean.
+Lean: part (a), for integral varieties over a field, is stated as the named input `Singularity.EmbeddedResolutionOfCurves`. Part (b), for integral varieties over a field and without the condition that $X' \to X$ is an isomorphism over $X \setminus D$, is stated as the named input `Singularity.EmbeddedResolutionOfDivisors`.
 
 *Reference:* (a) [CJS20, Theorem 0.3 and Corollary 0.4]; (b) [CJS20, Corollary 0.4]. *Used in:* (a) in Propositions 22.3.2 and 22.3.4 and Corollary 22.3.5, (b) in Corollary 17.2.14 and Remark 22.3.3; Section 22.3.
 

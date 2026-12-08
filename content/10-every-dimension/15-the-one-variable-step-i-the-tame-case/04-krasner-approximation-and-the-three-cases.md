@@ -22,6 +22,8 @@ where the product runs over the other roots of $f$ with multiplicity.
 
 Node: SG0V10150H · Lean: `Singularity.Monomialization.IsIsolatedSimpleRoot`
 
+Lean: the definition is `Singularity.Monomialization.IsIsolatedSimpleRoot`, the product formula is `Singularity.Monomialization.IsIsolatedSimpleRoot.taylor_eq` and the Hasse bounds are `Singularity.Monomialization.IsIsolatedSimpleRoot.absVal_hasseDeriv_mul_pow_le`, for $\Omega$ algebraically closed.
+
 *Proof of the formulas.* Write $f = \lambda\prod_{a'}(Y - a')$, where $a$ occurs once because $f'(a) \ne 0$. Then $f(a + X) = \lambda X\prod_{a' \ne a}(X + a - a')$, and comparing the coefficients of $X$ gives $f'(a) = \lambda\prod_{a' \ne a}(a - a')$; this is the factorization. The coefficient of $X^i$ in $X\prod_{a' \ne a}(1 + X/(a - a'))$ is the elementary symmetric function of degree $i - 1$ in the numbers $1/(a - a')$, each of absolute value at most $\rho^{-1}$; so it has absolute value at most $\rho^{-(i-1)}$. $\square$
 
 In the square root example, $f = Y^2 - x$ and $a = x^{1/2}$: the other root is $-x^{1/2}$, at distance $|2x^{1/2}| = |x|^{1/2}$, so $a$ is an isolated simple root at radius $|x|^{1/2}$, and indeed $|f^{[2]}(a)|\,|x|^{1/2} = |x|^{1/2} = |f'(a)|$. For non-examples: no root of $Y^p - x$ is simple, since its derivative vanishes; and for $f = (Y - a)(Y - a - \varepsilon)$ with $0 < |\varepsilon| < \rho$, the root $a$ is simple but not isolated at radius $\rho$.
