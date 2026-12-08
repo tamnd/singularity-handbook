@@ -24,7 +24,7 @@ Then $\mathrm{LM}_d(\Omega)$ holds for $1 \le d \le n$, and every field $K$ fini
 
 Node: SG0V10140E · Lean: `Singularity.Monomialization.lm_of_corankZero_oneVariable_terminal`, `Singularity.Monomialization.exists_hasLM_of_lmInDim`
 
-Lean: the conclusion in the big field, `Singularity.Monomialization.lm_of_corankZero_oneVariable_terminal`; the last sentence, read through an isometric embedding into $\Omega$ whose image has LM, with Proposition 13.1.10(a) as a hypothesis, `Singularity.Monomialization.exists_hasLM_of_lmInDim`.
+Lean: the conclusion in the big field, `Singularity.Monomialization.lm_of_corankZero_oneVariable_terminal`; the last sentence, read through an isometric embedding into $\Omega$ whose image has LM, with Proposition 13.1.10(a) as a hypothesis, `Singularity.Monomialization.exists_hasLM_of_lmInDim`. For $k$ of characteristic $p$, Lean proves the first sentence of Proposition 13.1.10(a), in the form `Singularity.Monomialization.HasIsometricEmbeddings`, from Kaplansky's uniqueness theorem and Krull's bound (Appendix A.4.15 and A.4.14), as `Singularity.Monomialization.IsBigFieldConstants.hasIsometricEmbeddings`.
 
 *Proof.* We prove $\mathrm{LM}_d(\Omega)$ by induction on $d$, for $1 \le d \le n$.
 
@@ -48,7 +48,7 @@ Lean: only the conclusion in the big field, with Theorem 13.4.3 as a hypothesis,
 
 Node: SG0V10140G · Lean: `Singularity.Monomialization.lmInDim_one`, `Singularity.Monomialization.exists_hasLM_of_trdeg_le_one`
 
-Lean: the first sentence, with Theorem 13.4.3 as a hypothesis, is `Singularity.Monomialization.lmInDim_one`. The second sentence, read through an isometric embedding into $\Omega$ whose image has LM, with Proposition 13.1.10(a) as a further hypothesis, is `Singularity.Monomialization.exists_hasLM_of_trdeg_le_one`.
+Lean: the first sentence, with Theorem 13.4.3 as a hypothesis, is `Singularity.Monomialization.lmInDim_one`. The second sentence, read through an isometric embedding into $\Omega$ whose image has LM, with Proposition 13.1.10(a) as a further hypothesis, is `Singularity.Monomialization.exists_hasLM_of_trdeg_le_one`. For $k$ of characteristic $p$, Lean proves the first sentence of Proposition 13.1.10(a), in the form `Singularity.Monomialization.HasIsometricEmbeddings`, from Kaplansky's uniqueness theorem and Krull's bound (Appendix A.4.15 and A.4.14), as `Singularity.Monomialization.IsBigFieldConstants.hasIsometricEmbeddings`.
 
 *Proof.* Take $n = 1$ in Corollary 14.4.2. Hypothesis (ii) is empty. Hypothesis (iii) is empty as well: by the base step of Theorem 14.4.1 a function field in $\Omega$ of transcendence degree $1$ has corank $0$. $\square$
 

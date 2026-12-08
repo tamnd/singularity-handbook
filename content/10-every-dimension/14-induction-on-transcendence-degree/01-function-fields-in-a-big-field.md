@@ -24,7 +24,7 @@ The field $\Omega$ must contain a copy of every residue field that occurs, and t
 
 Node: SG0V101401 · Lean: none
 
-Lean: only the algebraic closedness `Singularity.Monomialization.IsBigFieldConstants.isAlgClosed` and the completeness `Singularity.Monomialization.IsBigFieldConstants.exists_limit_absVal`. The embedding claim is the named hypothesis `Singularity.Monomialization.HasIsometricEmbeddings`.
+Lean: (a) is the algebraic closedness `Singularity.Monomialization.IsBigFieldConstants.isAlgClosed`, the completeness `Singularity.Monomialization.IsBigFieldConstants.exists_limit_absVal` and the triviality on $\kappa$ `Singularity.Charts.absVal_C`. The embedding of (b) is the named hypothesis `Singularity.Monomialization.HasIsometricEmbeddings`, which Lean proves for $k$ of characteristic $p$, from Kaplansky's uniqueness theorem and Krull's bound (Appendix A.4.15 and A.4.14), as `Singularity.Monomialization.IsBigFieldConstants.hasIsometricEmbeddings`. The last sentence of (b), on the invariants of $\sigma(K)$, is not in Lean.
 
 Proposition 13.1.10(a) states part (b) for the field $\Omega$ of the standing conventions. We now fix $\Omega$ to be the field of Proposition 14.1.1 and give the proof in full, since all of Part IV takes place in it.
 
