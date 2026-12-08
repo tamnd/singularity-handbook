@@ -71,8 +71,8 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Theorem 4.4.3 | SG0V10040F | none | missing |
 | Theorem 4.4.4 | SG0V10040G | `Singularity.Monomialization.exists_defect_eq_pow_of_isHenselian` | proved from named hypotheses |
 | Proposition 4.4.5 | SG0V10040H | `Singularity.Monomialization.defect_mul` | proved |
-| Lemma 4.4.7 | SG0V10040P | none | missing |
-| Corollary 4.4.8 | SG0V10040J | none | missing |
+| Lemma 4.4.7 | SG0V10040P | `Singularity.Monomialization.exists_basis_valuation_sum_eq` | proved |
+| Corollary 4.4.8 | SG0V10040J | `Singularity.Monomialization.exists_forall_valuation_sub_le_of_isDefectlessExtension` | proved |
 | Theorem 4.5.3 | SG0V10040M | none | missing |
 | Corollary 4.5.4 | SG0V10040N | none | missing |
 | Corollary 4.5.5 | SG0V10040G | `Singularity.Monomialization.exists_defect_eq_pow_of_isHenselian` | proved from named hypotheses |
@@ -201,7 +201,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 11.2.3 | SG0V10110E | none | missing |
 | Theorem 11.2.4 | SG0V10110F | `Singularity.GlobalROfPropertyRAtFFiniteInDim`, `Singularity.hasGlobalR_of_hasPropertyRAt` | proved from named hypotheses |
 | Proposition 11.3.2 | SG0V10110J | none | missing |
-| Proposition 11.3.3 | SG0V10110K | none | missing |
+| Proposition 11.3.3 | SG0V10110K | `Singularity.LinkFrame.FrameSystem.rationalRank_le_max` | proved |
 | Proposition 11.3.6 | SG0V10110P | `Singularity.LinkFrame.FrameSystem.hasGlobalR` | proved |
 | Proposition 11.4.1 | SG0V10110Q | none | missing |
 | Proposition 12.1.2 | SG0V101202 | `Singularity.LinkFrame.exists_logRegular_model_of_trivialFrame` | proved from named hypotheses |
@@ -225,7 +225,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 13.2.3 | SG0V10130E | `Singularity.Monomialization.exists_adjChart` | proved |
 | Proposition 13.2.4 | SG0V10130F | `Singularity.Monomialization.hasLM_adjoinOne_of_isGaussTuple` | proved |
 | Lemma 13.2.5 | SG0V10130G | `Singularity.Monomialization.hasLM_of_oneModel` | proved |
-| Proposition 13.3.2 | SG0V10130J | none | missing |
+| Proposition 13.3.2 | SG0V10130J | `Singularity.Monomialization.mem_henselizationIn_iff` | proved |
 | Lemma 13.3.3 | SG0V10130K | `Singularity.Monomialization.IsRegularLocalChart.standardEtalePresentation` | proved |
 | Proposition 13.3.4 | SG0V10130M | `Singularity.Monomialization.isMonomialChart_rootChart` | proved |
 | Lemma 13.3.5 | SG0V10130N | `Singularity.Monomialization.hasLM_adjoinOne_of_hasLM` | proved |
@@ -245,8 +245,8 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Lemma 14.2.2 | SG0V101407 | `Singularity.Monomialization.IsTerminalPair.corank_add_one` | proved |
 | Lemma 14.2.3 | SG0V101408 | none | missing |
 | Lemma 14.2.4 | SG0V101409 | none | missing |
-| Lemma 14.3.4 | SG0V10140C | none | missing |
-| Proposition 14.3.5 | SG0V10140D | none | missing |
+| Lemma 14.3.4 | SG0V10140C | `Singularity.Monomialization.IsTerminalPair.exists_isState` | proved |
+| Proposition 14.3.5 | SG0V10140D | `Singularity.Monomialization.hasLM_iff_hasLM_adjoinOne` | proved |
 | Theorem 14.4.1 | SG0V10140E | none | missing |
 | Corollary 14.4.2 | SG0V10140F | none | missing |
 | Corollary 14.4.3 | SG0V10140G | none | missing |
@@ -393,17 +393,17 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 1 | 18 | 4 | 2 | 3 | 9 |
 | 2 | 4 | 0 | 0 | 0 | 4 |
 | 3 | 22 | 4 | 0 | 1 | 17 |
-| 4 | 22 | 3 | 3 | 0 | 16 |
+| 4 | 22 | 5 | 3 | 0 | 14 |
 | 5 | 15 | 6 | 0 | 1 | 8 |
 | 6 | 27 | 2 | 1 | 0 | 24 |
 | 7 | 24 | 12 | 3 | 3 | 6 |
 | 8 | 13 | 2 | 1 | 0 | 10 |
 | 9 | 18 | 2 | 8 | 1 | 7 |
 | 10 | 14 | 10 | 0 | 0 | 4 |
-| 11 | 11 | 3 | 1 | 0 | 7 |
+| 11 | 11 | 4 | 1 | 0 | 6 |
 | 12 | 11 | 2 | 4 | 1 | 4 |
-| 13 | 23 | 12 | 3 | 1 | 7 |
-| 14 | 12 | 2 | 0 | 0 | 10 |
+| 13 | 23 | 13 | 3 | 1 | 6 |
+| 14 | 12 | 4 | 0 | 0 | 8 |
 | 15 | 16 | 16 | 0 | 0 | 0 |
 | 16 | 12 | 12 | 0 | 0 | 0 |
 | 17 | 23 | 14 | 0 | 1 | 8 |
@@ -415,4 +415,4 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 23 | 15 | 6 | 3 | 0 | 6 |
 | 24 | 11 | 3 | 0 | 4 | 4 |
 | 25 | 3 | 0 | 1 | 0 | 2 |
-| all | 369 | 138 | 41 | 16 | 174 |
+| all | 369 | 144 | 41 | 16 | 168 |
