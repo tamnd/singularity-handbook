@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.39] - 2026-12-08
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.34. Proposition 7.1.5, Lemma 13.3.5 and Theorem 5.2.6 are proved, Corollary 4.6.5 is proved with Krull's bound A.4.14 as a named input, and Definition 5.2.3 is in Lean. Theorem 5.2.4 and A.4.15 now say that Lean states only the first statement, Kaplansky's uniqueness theorem, as a named input and proves the second from it. The Lean lines of Theorem 5.2.5, Propositions 7.2.5, 7.6.3, 9.4.2 and 13.3.4 and Definitions 7.6.1 and 7.6.2 record the new partial results, among them part (c) of 5.2.5, parts (2) and (3) of 7.6.3, part (b) of 9.4.2 at the origin and $w_0$, and part (a) of 13.3.4.
+
 ## [0.15.38] - 2026-12-08
 
 ### Changed
