@@ -1,6 +1,6 @@
 ---
 title: Valuations and valued fields
-nodes: [SG0V10A40E]
+nodes: [SG0V10A408, SG0V10A40E]
 sources: [ZS2, Abh56, KK05, Cut20, EP, Ser79, Kap42, Kru32, Kuh10, Kuh10b, NS14]
 status: drafted
 drafted_by: writer
@@ -39,6 +39,8 @@ Notation is that of Chapter 4: $(K, v)$ is a valued field with valuation ring $\
 *Reference:* [EP, Theorem 3.1.2]. *Used in:* Section 13.3.
 
 **A.4.8 (the conjugation theorem).** Let $L/K$ be a normal algebraic extension and $v$ a valuation of $K$. Any two extensions of $v$ to $L$ are conjugate: if $w$ and $w'$ extend $v$, there is $\sigma \in \operatorname{Aut}(L/K)$ with $w' = w \circ \sigma$.
+
+Node: SG0V10A408 · Lean: `Singularity.Charts.ConjugationTheorem`
 
 *Reference:* [EP, Theorem 3.2.15]. *Used in:* Sections 5.2, 13.3 and 20.2.
 

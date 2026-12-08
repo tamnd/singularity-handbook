@@ -73,7 +73,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 4.4.5 | SG0V10040H | `Singularity.Monomialization.defect_mul` | proved |
 | Lemma 4.4.7 | SG0V10040P | `Singularity.Monomialization.exists_basis_valuation_sum_eq` | proved |
 | Corollary 4.4.8 | SG0V10040J | `Singularity.Monomialization.exists_forall_valuation_sub_le_of_isDefectlessExtension` | proved |
-| Theorem 4.5.3 | SG0V10040M | none | missing |
+| Theorem 4.5.3 | SG0V10040M | `Singularity.Monomialization.RamificationTheory` | stated |
 | Corollary 4.5.4 | SG0V10040N | `Singularity.Monomialization.IsTame.finrank_eq` | proved from named hypotheses |
 | Corollary 4.5.5 | SG0V10040G | `Singularity.Monomialization.exists_defect_eq_pow_of_isHenselian` | proved from named hypotheses |
 | Theorem 4.6.4 | SG0V10040V | none | missing |
@@ -328,7 +328,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Lemma 20.1.8 | SG0V102008 | `Singularity.Charts.IsRegularLocalChart.existsUnique_isCoordinateTranslation` | proved |
 | Lemma 20.1.9 | SG0V102009 | `Singularity.Charts.IsCoordinateTranslation.isNormNonincreasingAt_iff` | proved |
 | Proposition 20.2.2 | SG0V10200A | none | missing |
-| Proposition 20.2.4 | SG0V10200C | none | missing |
+| Proposition 20.2.4 | SG0V10200C | `Singularity.Charts.isLarge_model`, `Singularity.Charts.exists_isIsometric_of_isGaussTuple` | proved from named hypotheses |
 | Lemma 20.2.6 | SG0V10200E | `Singularity.Charts.hensClosure_le_henselization` | proved |
 | Lemma 20.2.8 | SG0V10200G | `Singularity.Charts.IsTorusFlow.hasGroupLaw` | proved |
 | Lemma 20.2.9 | SG0V10200H | `Singularity.Charts.isGaussTuple_of_isGenericFlow` | proved |
@@ -393,7 +393,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 1 | 18 | 4 | 2 | 3 | 9 |
 | 2 | 4 | 0 | 0 | 0 | 4 |
 | 3 | 22 | 4 | 0 | 1 | 17 |
-| 4 | 22 | 5 | 5 | 1 | 11 |
+| 4 | 22 | 5 | 5 | 2 | 10 |
 | 5 | 15 | 6 | 0 | 1 | 8 |
 | 6 | 27 | 2 | 1 | 0 | 24 |
 | 7 | 24 | 14 | 3 | 3 | 4 |
@@ -409,10 +409,10 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 17 | 23 | 15 | 0 | 1 | 7 |
 | 18 | 13 | 8 | 0 | 0 | 5 |
 | 19 | 10 | 2 | 0 | 0 | 8 |
-| 20 | 16 | 10 | 2 | 0 | 4 |
+| 20 | 16 | 10 | 3 | 0 | 3 |
 | 21 | 5 | 3 | 2 | 0 | 0 |
 | 22 | 11 | 1 | 7 | 0 | 3 |
 | 23 | 15 | 6 | 3 | 0 | 6 |
 | 24 | 11 | 3 | 0 | 4 | 4 |
 | 25 | 3 | 0 | 1 | 0 | 2 |
-| all | 369 | 148 | 43 | 17 | 161 |
+| all | 369 | 148 | 44 | 18 | 159 |

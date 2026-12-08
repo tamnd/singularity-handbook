@@ -18,9 +18,9 @@ The output of monomialization is a regular local ring through which the valuatio
 
 **Definition 8.3.1 (affine model; monomial up to a unit).** Let $K/k$ be a function field and $V$ a valuation ring of $K$ with $k \subseteq V$. An *affine model in $V$* is a finitely generated $k$-subalgebra $A \subseteq V$ with fraction field $K$; its *centre* is the prime $\mathfrak m_V \cap A$. Let $R$ be a regular local ring with fraction field $K$ and regular system of parameters $u_1, \dots, u_N$. An element $\psi \in K^\times$ is a *unit times a Laurent monomial* in $u_1, \dots, u_N$ if $\psi = e\, u_1^{a_1} \cdots u_N^{a_N}$ with $e \in R^\times$ and $a \in \mathbb Z^N$.
 
-Node: SG0V10080C · Lean: none
+Node: SG0V10080C · Lean: `Singularity.IsAffineModel`, `Singularity.T7RamifiedStep.IsUnitMonomial`
 
-Lean: an affine model is `Singularity.IsAffineModel`, over any field extension $K/k$, with the centre `Singularity.valuationCenter` when $A \subseteq V$ and the local ring at the centre `Singularity.centerLocalRing`. A unit times a Laurent monomial is `Singularity.T7RamifiedStep.IsUnitMonomial`, only for a $k$-subalgebra $R$.
+Lean: an affine model is `Singularity.IsAffineModel`, over any field extension $K/k$, with the centre `Singularity.valuationCenter` when $A \subseteq V$ and the local ring at the centre `Singularity.centerLocalRing`. A unit times a Laurent monomial is `Singularity.T7RamifiedStep.IsUnitMonomial`, for any commutative ring $R$ with a map to $K$, so in particular for the regular local ring of the definition.
 
 *Example.* In $R = k[x,y]_{(x,y)}$ with the regular system of parameters $x, y$, the element $x^2y^{-1}(1 + x)$ is a unit times a Laurent monomial, since $1 + x$ is a unit of $R$.
 
