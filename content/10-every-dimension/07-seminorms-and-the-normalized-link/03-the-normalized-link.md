@@ -90,6 +90,8 @@ In particular this holds for every model of a pair.
 
 Node: SG0V10070G · Lean: none
 
+Lean: part (3), for the topology given by the norms of ideal sheaves, is `Singularity.LinkPoint.comapHomeomorph`.
+
 *Proof.* Put $U = X \setminus V(\pi)$ and $U' = p^{-1}(U) = W \setminus V(\pi\mathcal O_W)$, and let $q \colon U' \to U$ be the isomorphism induced by $p$. The scheme $W$ is separated and of finite type over $k$, being proper over $X$.
 
 (1) The source and the target are $W^\beth \cap U'^{\mathrm{an}}$ and $X^\beth \cap U^{\mathrm{an}}$. By the functoriality paragraph after Proposition 7.1.5, $q^{\mathrm{an}} \colon U'^{\mathrm{an}} \to U^{\mathrm{an}}$ and $(q^{-1})^{\mathrm{an}}$ are continuous, and they are inverse to each other, because $q$ identifies the residue fields $\kappa(q(\xi)) \cong \kappa(\xi)$. So $q^{\mathrm{an}}$ is a homeomorphism. The open subsets $U'^{\mathrm{an}}$ and $U^{\mathrm{an}}$ carry the subspace topologies, and $p^{\mathrm{an}}$ agrees with $q^{\mathrm{an}}$ on $U'^{\mathrm{an}}$. Since $p^{\mathrm{an}}$ maps $W^\beth$ into $X^\beth$, it remains to show that every $u \in X^\beth \cap U^{\mathrm{an}}$ is $p^{\mathrm{an}}(w)$ for some $w \in W^\beth$. Let $w = (q^{\mathrm{an}})^{-1}(u)$, a point of $U'^{\mathrm{an}}$ with $\xi_w = q^{-1}(\xi_u)$, and let $\kappa = \kappa(\xi_w) \cong \kappa(\xi_u)$. Since $u \in X^\beth$, there is a morphism $h \colon \operatorname{Spec}\kappa^\circ \to X$ extending the canonical $\operatorname{Spec}\kappa \to X$, and this canonical morphism is the composite of $\iota \colon \operatorname{Spec}\kappa \to W$, the canonical morphism of $\xi_w$, with $p$. By the valuative criterion of properness [Har, Theorem II.4.7] there is a morphism $\operatorname{Spec}\kappa^\circ \to W$ that restricts to $\iota$ on $\operatorname{Spec}\kappa$ (and lies over $h$). So $w \in W^\beth$.
@@ -130,7 +132,7 @@ The method compares ideals cosupported in the boundary, and the next theorem say
 
 **Theorem 7.3.7 (separation).** Let $X$ be a separated scheme of finite type over $k$ and $\pi$ a coherent ideal on $X$. If $w, w' \in \mathcal L(X, \pi)$ satisfy $\lvert J\rvert_w = \lvert J\rvert_{w'}$ for every coherent ideal $J$ on $X$ with $V(J) \subseteq V(\pi)$, then $w = w'$.
 
-Node: SG0V10070J · Lean: none
+Node: SG0V10070J · Lean: `Singularity.LinkPoint.eq_of_idealNorm_eq`
 
 *Proof.* *Step 1: the centres agree.* Let $x = \operatorname{red}_X(w)$ and $x' = \operatorname{red}_X(w')$, let $Z$ be the closure of $x$ with its reduced structure, and let $I_Z$ be its ideal. The ideal $J = I_Z + \pi$ is coherent with $V(J) = Z \cap V(\pi) \subseteq V(\pi)$. By Proposition 7.1.6(2) and (4), $\lvert J\rvert_w = \max(\lvert I_Z\rvert_w, \lvert\pi\rvert_w) < 1$, because $x \in Z$ and $\lvert\pi\rvert_w = e^{-1}$. So $\lvert J\rvert_{w'} < 1$, and $x' \in V(J) \subseteq Z$ by Proposition 7.1.6(4): $x'$ is a specialization of $x$. By symmetry $x$ is a specialization of $x'$. Then $x$ and $x'$ have the same closure, and since an irreducible closed subset of a scheme has exactly one generic point [Har, Exercise II.2.9], $x = x'$.
 
@@ -150,6 +152,8 @@ The proof uses the ideals $E_M$ only at one point, but these ideals are global: 
 2. For an open subset $V \subseteq W$, the tube $\{w \in \mathcal L(X, \pi) : \operatorname{red}_W(w) \in V\}$ is closed in $\mathcal L(X, \pi)$.
 
 Node: SG0V10070K · Lean: none
+
+Lean: the openness in part (1) is `Singularity.LinkPoint.isOpen_setOf_liesOver_centre_mem` and part (2) is `Singularity.LinkPoint.isClosed_setOf_liesOver_centre_mem`, for the topology given by the norms of ideal sheaves.
 
 *Proof.* By Theorem 7.3.5, $w \mapsto \tilde w$ is a homeomorphism $\mathcal L(X, \pi) \to \mathcal L(W, \pi\mathcal O_W)$, and $\operatorname{red}_W(w) = \operatorname{red}_W(\tilde w)$ by definition. By Proposition 7.1.6(4), applied on $W$, the centre of $\tilde w$ lies in $F = V(I_F)$ if and only if $\lvert I_F\rvert_{\tilde w} < 1$. By Proposition 7.3.4(3), applied to the separated scheme $W$ of finite type, $\tilde w \mapsto \lvert I_F\rvert_{\tilde w}$ is continuous on $W^\beth$, so the set where it is less than $1$ is open in $W^\beth$, and its intersection with $\mathcal L(W, \pi\mathcal O_W)$ is open there. Transporting by the homeomorphism gives (1). The tube of $V$ is the complement of the tube of the closed set $W \setminus V$, so it is closed by (1). $\square$
 

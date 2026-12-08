@@ -138,6 +138,8 @@ If $\mathcal O_X \to p_*\mathcal O_{X_1}$ is an isomorphism (for instance if $X$
 
 Node: SG0V100606 · Lean: none
 
+Lean: part (1) is `Singularity.IsBlowup.exists_comap_compositeIdeal_eq`.
+
 *Idea of the proof.* On $X_1$ the ideal $J\mathcal O_{X_1}$ plays the role of $\mathcal O(1)$, and $J^dJ'$ is the twist of $J'$ by $\mathcal O(d)$. A coherent ideal on a Proj is cut out by a graded ideal of the Rees algebra, and since the Rees algebra is Noetherian the graded ideal is generated in bounded degree. In degrees beyond this bound, the elements of $A$ of degree $d$ in the graded ideal generate $J^dJ'$ on $X_1$. Once $K_d\mathcal O_{X_1} = J^dJ'$, Proposition 6.1.6 turns the blowup of $J'$ on $X_1$ into the blowup of $JK_d$ on $X$, because the factor $J^d$ is invertible on $X_1$.
 
 *Proof.* The sheaf $p_*(\mathcal O_{X_1}/J^dJ')$ is quasi-coherent ($p$ is quasi-compact and separated), so $K_d$ is quasi-coherent, and coherent because $X$ is Noetherian. Since $X$ is quasi-compact and $K_d$ is formed locally on $X$, it suffices to find $d_0$ over each member of a finite affine open cover; we then take the largest. So let $X = \operatorname{Spec} A$ with $A$ Noetherian, $J = (g_1, \dots, g_m)$, $S = A[Jt]$, $B_i = A[J/g_i]$ and $J'_i = J'(\operatorname{Spec} B_i)$, an ideal of $B_i$. Recall $J^n B_i = g_i^nB_i$.

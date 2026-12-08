@@ -119,9 +119,9 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 6.4.4 | SG0V10060X | none | missing |
 | Theorem 6.4.5 | SG0V10060Y | none | missing |
 | Proposition 6.4.6 | SG0V10060Z | none | missing |
-| Theorem 6.5.3 | SG0V100612 | none | missing |
+| Theorem 6.5.3 | SG0V100612 | `Singularity.RegularSubdivisionExists`, `Singularity.regularSubdivisionExists` | proved |
 | Corollary 6.5.4 | SG0V100613 | none | missing |
-| Theorem 6.5.5 | SG0V100614 | none | missing |
+| Theorem 6.5.5 | SG0V100614 | `Singularity.PerronZariskiBases`, `Singularity.perronZariskiBases` | proved |
 | Theorem 6.5.6 | SG0V100615 | none | missing |
 | Theorem 6.5.7 | SG0V100616 | none | missing |
 | Proposition 7.1.3 | SG0V100702 | none | missing |
@@ -135,7 +135,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 7.3.4 | SG0V10070F | none | missing |
 | Theorem 7.3.5 | SG0V10070G | none | missing |
 | Proposition 7.3.6 | SG0V10070H | none | missing |
-| Theorem 7.3.7 | SG0V10070J | none | missing |
+| Theorem 7.3.7 | SG0V10070J | `Singularity.LinkPoint.eq_of_idealNorm_eq` | proved |
 | Proposition 7.3.8 | SG0V10070K | none | missing |
 | Theorem 7.4.1 | SG0V10070M | none | missing |
 | Lemma 7.4.2 | SG0V10070N | none | missing |
@@ -327,6 +327,14 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Lemma 20.2.6 | SG0V10200E | none | missing |
 | Lemma 20.2.8 | SG0V10200G | none | missing |
 | Lemma 20.2.9 | SG0V10200H | none | missing |
+| Lemma 20.3.3 | SG0V10200M | none | missing |
+| Lemma 20.3.7 | SG0V10200P | none | missing |
+| Theorem 20.4.1 | SG0V10200Q | none | missing |
+| Proposition 20.4.2 | SG0V101308 | none | missing |
+| Proposition 20.4.3 | SG0V10200R | none | missing |
+| Proposition 20.4.4 | SG0V10200S | none | missing |
+| Proposition 20.4.5 | SG0V10200T | none | missing |
+| Proposition 20.4.7 | SG0V10200V | none | missing |
 | Proposition 21.1.3 | SG0V102103 | `Singularity.StableChartFFiniteInDim.perfect` | proved |
 | Corollary 21.1.5 | SG0V102104 | none | missing |
 | Lemma 21.1.7 | SG0V102105 | none | missing |
@@ -380,8 +388,8 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 3 | 22 | 2 | 0 | 0 | 20 |
 | 4 | 22 | 1 | 0 | 0 | 21 |
 | 5 | 15 | 0 | 0 | 0 | 15 |
-| 6 | 27 | 0 | 0 | 0 | 27 |
-| 7 | 24 | 0 | 0 | 0 | 24 |
+| 6 | 27 | 2 | 0 | 0 | 25 |
+| 7 | 24 | 1 | 0 | 0 | 23 |
 | 8 | 13 | 0 | 1 | 0 | 12 |
 | 9 | 18 | 0 | 0 | 0 | 18 |
 | 10 | 14 | 10 | 0 | 0 | 4 |
@@ -394,10 +402,10 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 17 | 18 | 0 | 0 | 0 | 18 |
 | 18 | 13 | 0 | 0 | 0 | 13 |
 | 19 | 10 | 1 | 0 | 0 | 9 |
-| 20 | 8 | 0 | 0 | 0 | 8 |
+| 20 | 16 | 0 | 0 | 0 | 16 |
 | 21 | 5 | 1 | 0 | 0 | 4 |
 | 22 | 9 | 0 | 0 | 0 | 9 |
 | 23 | 15 | 0 | 0 | 0 | 15 |
 | 24 | 11 | 3 | 0 | 4 | 4 |
 | 25 | 3 | 0 | 0 | 0 | 3 |
-| all | 354 | 26 | 4 | 7 | 317 |
+| all | 362 | 29 | 4 | 7 | 322 |
