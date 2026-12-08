@@ -4,6 +4,17 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.57] - 2026-12-09
+
+### Added
+
+- Volume 10: Appendix D has a new Table D.1.3, the named hypotheses. Each of the 52 results that are proved from named hypotheses gets a row that lists its hypotheses by their numbers in the book, and each Statement, Conjecture or Question among them is marked open. The state of such a result in Table D.1.1 links to the new table.
+- Volume 10: the cited results A.6.8 and A.6.9 have map nodes and Node lines. Together with A.6.4 they are the named hypotheses of Proposition 23.3.5.
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.54. Theorem 3.3.4 (part (a) for a finite p-basis) and Theorem 19.2.6 (the case K = M(y)) get Lean lines and are now partial, not missing. Proposition 11.2.3 adds part 1 to its Lean line, Lemma 13.1.8 adds part (e), and Example 15.3.8 gets a Lean line. All of these stay partial.
+
 ## [0.15.56] - 2026-12-09
 
 ### Changed
