@@ -1,6 +1,6 @@
 ---
 title: Resolution theorems of other authors
-nodes: []
+nodes: [SG0V10A701, SG0V10A702]
 sources: [Lip78, CJS20, CP08, CP09, CP19, Abh56s, Abh66, Cut09, Hir64, Moh87, dJ96, ILO14, Tem17, Zar40, KK05, KK09, Tem13, Gab04, KKMS, HPPS21]
 status: drafted
 drafted_by: writer
@@ -12,11 +12,19 @@ The book proves its main theorem in every dimension from Statements M, F, C and 
 
 **A.7.1 (resolution of excellent surfaces).** Every reduced excellent Noetherian scheme of dimension at most two has a resolution: a proper birational morphism from a regular scheme that is an isomorphism over the regular locus.
 
+Node: SG0V10A701 · Lean: none
+
+Lean: stated for varieties over a field, as the named input `Singularity.LipmanSurfaceResolution`.
+
 *Reference:* [Lip78]; for surfaces over an algebraically closed field, first [Abh56s]; a canonical form is in [CJS20]. *Used in:* Theorem 1.5.2 and Proposition 22.3.2; Section 22.3. Sections 23.3, 25.1 and 25.2 mention it in discussions.
 
 **A.7.2 (embedded resolution on regular surfaces and threefolds).** (a) Let $X$ be a regular excellent scheme of dimension two and $D \subseteq X$ a closed subset of dimension at most one. There is a proper birational morphism $X' \to X$, a composite of blowups of closed points, with $X'$ regular and the preimage of $D$, with its reduced structure, an snc divisor.
 
 (b) Let $X$ be a regular excellent scheme of dimension three and $D \subseteq X$ a reduced divisor. There is a proper birational morphism $X' \to X$ with $X'$ regular that is an isomorphism over $X \setminus D$ and such that the preimage of $D$, with its reduced structure, is an snc divisor.
+
+Node: SG0V10A702 · Lean: none
+
+Lean: part (a), for integral varieties over a field, is stated as the named input `Singularity.EmbeddedResolutionOfCurves`. Part (b) is not in Lean.
 
 *Reference:* (a) [CJS20, Theorem 0.3 and Corollary 0.4]; (b) [CJS20, Corollary 0.4]. *Used in:* (a) in Proposition 22.3.2, (b) in Remark 22.3.3; Section 22.3.
 

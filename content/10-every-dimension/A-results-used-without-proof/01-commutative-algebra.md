@@ -1,6 +1,6 @@
 ---
 title: Commutative algebra
-nodes: []
+nodes: [SG0V10A10G]
 sources: [Kunz69, Kunz76, Coh46, Mat, Mat86, Mac39, EGA4, EGA4-7, EGA2, Eis95, Stacks, HS, ZS2]
 status: drafted
 drafted_by: writer
@@ -89,6 +89,8 @@ In particular every scheme of finite type over a field, and every scheme of fini
 *Reference:* [HS, Theorem 2.3.2]. *Used in:* Section 12.2.
 
 **A.1.16 (dominating discrete valuation rings).** Let $R$ be a Noetherian local domain that is not a field. Then there is a discrete valuation ring of the fraction field of $R$ that dominates $R$.
+
+Node: SG0V10A10G · Lean: `Singularity.DominatingDVR`
 
 *Reference:* [EGA2, (7.1.7)]. *Used in:* Sections 6.2 and 8.2.
 

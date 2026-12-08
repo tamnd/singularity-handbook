@@ -20,7 +20,7 @@ We keep the notation of Chapter 8. For an F-finite field $k$ and $n \ge 0$, $\ma
 2. every reduced separated scheme $X$ of finite type over $k$ with $\dim X \le n$ has a resolution $\sigma \colon W = \operatorname{Bl}_J X \to X$ in the sense of Definition 8.1.5, along a coherent ideal $J$ with $V(J) = \operatorname{Sing} X$, such that $W$ is regular, $\sigma$ is an isomorphism over $X \smallsetminus \operatorname{Sing} X$, and $\sigma^{-1}(\operatorname{Sing} X)$ is an snc divisor of $W$;
 3. for every pair $(X, B)$ over $k$ with $\dim X \le n$ and every coherent ideal $I \subseteq \mathcal O_X$ with $V(I) \subseteq B$, the strong resolution $J$ of $(X, B)$ can be chosen so that, with $\sigma \colon W = \operatorname{Bl}_J X \to X$, the ideal $I\mathcal O_W$ is invertible and is generated at every point of $W$ by a monomial in local equations of the components of $\sigma^{-1}(B)$ through that point.
 
-Node: SG0V10010M · Lean: none
+Node: SG0V10010M · Lean: `Singularity.resolution_of_statements`
 
 The five hypotheses are of different kinds. Statements M, F and C are assertions about valued function fields over $k$: they mention no scheme, no link and no blowup. Question 8.4.3 is the bridge from them to property (R) at points, which is an assertion about link frames. Statement P is of a third kind: it is about link frames too, but it is not a property of single points; it supplies the steps of the induction of Chapter 11 that pass from property (R) at points to global property (R). The theorem is stated with all five because that is the shape of the method: the local statements are what Parts IV and V study, the bridge is what Section 8.4 describes, and Statement P is what Chapter 11 leaves open. Logically Statements M, F and C and the answer to Question 8.4.3 enter only through their consequence, property (R) at every valuative point of every link frame $A$ over $k$ with $n(A) \le n$, and the proof below shows that this consequence together with Statement P gives the three conclusions; that is the content of Theorem 8.5.1.
 
@@ -66,7 +66,7 @@ Part IV does not prove Statement M. It reduces it, over perfect fields, to three
 
 Node: SG0V102201 · Lean: none
 
-Lean: the form with the cited inputs `Singularity.Monomialization.MonomializationInputs` and `Singularity.OneBlowup.OneBlowupInputsOver` (Steps 1 to 5 of the proof of Theorem 12.3.1) as hypotheses is `Singularity.resolution_of_perfect_of_statements`.
+Lean: the form with the named inputs `Singularity.Monomialization.MonomializationInputs`, results of Chapters 14, 15 and 17, and `Singularity.OneBlowup.OneBlowupInputsOver`, Steps 1 to 5 of the proof of Theorem 12.3.1, as hypotheses is `Singularity.resolution_of_perfect_of_statements`.
 
 *Proof.* Step 1 ($k$ is F-finite). A perfect field is F-finite with empty $p$-basis (Proposition 3.2.5).
 
@@ -84,7 +84,7 @@ Over a field that is not perfect, Part IV reaches Statement M only through a per
 
 Node: SG0V102202 · Lean: none
 
-Lean: the form with the cited inputs `Singularity.Monomialization.MonomializationInputs` and `Singularity.OneBlowup.OneBlowupInputsOver` (Steps 1 to 5 of the proof of Theorem 12.3.1) and Theorem 19.2.5 as hypotheses is `Singularity.resolution_of_finiteType_over_perfect`.
+Lean: the form with the named inputs `Singularity.Monomialization.MonomializationInputs`, results of Chapters 14, 15 and 17, and `Singularity.OneBlowup.OneBlowupInputsOver`, Steps 1 to 5 of the proof of Theorem 12.3.1, and Theorem 19.2.5 as hypotheses is `Singularity.resolution_of_finiteType_over_perfect`.
 
 *Proof.* Step 1 ($k$ is F-finite). By Proposition 3.2.5, $k$ has a $p$-basis of $r$ elements.
 

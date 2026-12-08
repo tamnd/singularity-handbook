@@ -1,6 +1,6 @@
 ---
 title: Valuations and valued fields
-nodes: []
+nodes: [SG0V10A40E]
 sources: [ZS2, Abh56, KK05, Cut20, EP, Ser79, Kap42, Kru32, Kuh10, Kuh10b, NS14]
 status: drafted
 drafted_by: writer
@@ -73,6 +73,8 @@ Notation is that of Chapter 4: $(K, v)$ is a valued field with valuation ring $\
 *Reference:* [Kap42, Theorem 3]. Parts (a) to (c) of Theorem 4.6.4, which come from [Kap42, Theorems 1 and 2] and [Kap42, Lemmas 5 and 8], are proved in the text, and so is Corollary 4.6.5, attributed to [Kap42, Theorem 4], apart from A.4.14. *Used in:* Theorem 4.6.4(d); Section 4.6, and through Corollary 4.6.5 wherever maximal immediate extensions occur.
 
 **A.4.14 (Krull's bound for immediate extensions).** For every valued field $(K, v)$ there is a cardinal $\Theta$ such that every immediate extension of $(K, v)$ has cardinality at most $\Theta$.
+
+Node: SG0V10A40E · Lean: `Singularity.Monomialization.KrullBound`
 
 *Reference:* [Kru32]. *Used in:* Corollary 4.6.5(c), the existence of maximal immediate extensions; Section 4.6, and through it Sections 5.1, 5.2, 13.1, 14.1 and 20.2.
 

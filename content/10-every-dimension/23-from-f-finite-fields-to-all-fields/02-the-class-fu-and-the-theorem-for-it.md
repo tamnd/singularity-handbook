@@ -24,7 +24,7 @@ This is Definition 1.6.2. Every F-finite field is in class (FU), with $K_0 = K$;
 
 (b) Assume $\mathrm M_n(k)$, $\mathrm F_n(k)$, $\mathrm C_n(k)$ and $\mathrm P_n(k)$, and a positive answer to Question 8.4.3 for $k$ and $n$, for every F-finite subfield $k \subseteq K$ such that $K/k$ is separable. Then every reduced separated scheme of finite type over $K$ of dimension at most $n$ has a strong resolution by one blowup.
 
-Node: SG0V10010P · Lean: none
+Node: SG0V10010P · Lean: `Singularity.resolution_of_FU_of_statements`
 
 *Proof.* (a) Let $X$ be a reduced separated scheme of finite type over $K$ with $\dim X \le n$. Proposition 23.1.3 gives a finite set $S \subseteq K$. Since $K$ is in class (FU), $S$ lies in an F-finite subfield $K_0$ with $K/K_0$ separable, and by Proposition 23.1.3 there is a scheme $X_0$ of finite type over $K_0$ with $X_0 \times_{K_0}K \cong X$, which is reduced and separated, of dimension $\dim X \le n$. By the hypothesis $\mathrm{Res}_n(K_0)$, $X_0$ has a strong resolution $J_0$. By Theorem 23.1.4(2), $J_0\mathcal O_X$ is a strong resolution of $X$.
 
