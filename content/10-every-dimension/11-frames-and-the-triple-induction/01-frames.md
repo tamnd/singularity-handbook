@@ -224,9 +224,9 @@ $$
 $$
 The codimension of $A$ is $m(A) = \max_{z \in V(\pi)}\operatorname{cod}_c(z)$, with $m(A) = 0$ if $V(\pi)$ is empty. For a link point $w$, $\operatorname{cod}_c(w) = \operatorname{cod}_c(x)$ for the centre $x$ of $w$ on $X$.
 
-Node: SG0V101109 · Lean: `Singularity.LinkFrame.codim`
+Node: SG0V101109 · Lean: `Singularity.LinkFrame.codim`, `Singularity.LinkFrame.m_le_n_add_j`
 
-Lean: the codimension is `Singularity.LinkFrame.codim`, in the form $\max(0, \operatorname{trdeg}_kK - \omega_c(z))$, the orbit rank is `Singularity.LinkFrame.orbitRank` and $m(A)$ is `Singularity.LinkFrame.m`, with $Y_z$, $o_c(z)$ and $b(z)$ as `Singularity.LinkFrame.invariantHull`, `Singularity.LinkFrame.orbitDim` and `Singularity.LinkFrame.boundaryRank`. The bound $m(A) \le n(A) + j(A)$ is not in Lean.
+Lean: the codimension is `Singularity.LinkFrame.codim`, in the form $\max(0, \operatorname{trdeg}_kK - \omega_c(z))$, the orbit rank is `Singularity.LinkFrame.orbitRank` and $m(A)$ is `Singularity.LinkFrame.m`, with $Y_z$, $o_c(z)$ and $b(z)$ as `Singularity.LinkFrame.invariantHull`, `Singularity.LinkFrame.orbitDim` and `Singularity.LinkFrame.boundaryRank`. The bound $m(A) \le n(A) + j(A)$ is `Singularity.LinkFrame.m_le_n_add_j`.
 
 The two expressions agree because $\dim\overline{\{z\}} + \dim\mathcal O_{X,z} = \dim X = \operatorname{trdeg}_k K$ for a variety. Since $o_c$ and $b$ are nonnegative, $0 \le \operatorname{cod}_c(z) \le \dim X = n(A) + j(A)$ by Lemma 11.1.2(4), so $0 \le m(A) \le n(A) + j(A)$. The orbit rank is what the preview in Section 8.4 calls the transcendence degree of the orbit field: it counts the directions of $\overline{\{z\}}$ itself, the directions in which the torus and the flows move $z$, and the independent boundary characters at $z$. Clause (R3) of Definition 8.4.1 asks that a new flow raise this number, that is, lower $\operatorname{cod}_c$. The truncation at $0$ matters only for chains whose flows cross the boundary: on $(\mathbb A^2, (x))$ the translation $x \mapsto x + \varepsilon$ with radius $e^{-1}$ satisfies (C1) to (C3), since $\theta_m(xh) = x\theta_m(h) + \theta_{m-1}(h)$; no proper closed subset containing the generic point $z$ of $V(x)$ is invariant, because $\theta_1(x) = 1$, so $Y_z = \mathbb A^2$ and $\dim\mathcal O_{X,z} - o_c(z) - b(z) = 1 - 1 - 1 = -1$.
 

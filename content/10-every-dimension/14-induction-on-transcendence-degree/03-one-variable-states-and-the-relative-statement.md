@@ -51,9 +51,9 @@ Node: SG0V10140B · Lean: `Singularity.Monomialization.OneVariableProperty`
 
 **Lemma 14.3.4 (states from terminal pairs).** Let $(l, T)$ be a terminal pair for a function field $K$ in $\Omega$. Then there is $U \in \Omega$ such that $(l, U)$ is a state with $\lvert U\rvert < 1$, $l(U) = l(T)$ and $l(U)^h = K^h$. Conversely, if $(l, U)$ is a state, then $(l, U)$ is a terminal pair for $l(U)$.
 
-Node: SG0V10140C · Lean: none
+Node: SG0V10140C · Lean: `Singularity.Monomialization.IsTerminalPair.exists_isState`
 
-Lean: only the existence of a state (l, U) with |U| < 1 and l(U) = l(T), `Singularity.Monomialization.IsTerminalPair.exists_isState`.
+Lean: the first claim is `Singularity.Monomialization.IsTerminalPair.exists_isState`, which gives $l(U) = l(T)$, so $l(U)^h = l(T)^h = K^h$ by the definition of a terminal pair; the converse is `Singularity.Monomialization.IsState.isTerminalPair`.
 
 *Proof.* Lemma 14.2.4 gives $U = c^NT$ with $\lvert U\rvert < 1$, $l(U) = l(T)$ and $(l, U)$ a terminal pair for $K$. By Lemma 14.2.3, $U$ is transcendental over $l$ and $l(U)$ has the rational rank and residue transcendence degree of $l$. So $(l, U)$ is a state, by condition 1, and $l(U)^h = l(T)^h = K^h$. Conversely, let $(l, U)$ be a state. Since $U$ is transcendental over $l$, $\operatorname{trdeg}_kl(U) = \operatorname{trdeg}_kl + 1$, which is condition 1 of Definition 14.2.1 for $K = l(U)$; condition 2 holds because $l(U) = K$; and condition 3 holds by definition of a state. $\square$
 
@@ -63,9 +63,9 @@ Lean: only the existence of a state (l, U) with |U| < 1 and l(U) = l(T), `Singul
 
 (b) $\mathrm{OV}_d$ holds if and only if $l(U)$ has LM for every state $(l, U)$ with $\operatorname{trdeg}_kl = d$ and $\lvert U\rvert < 1$.
 
-Node: SG0V10140D · Lean: none
+Node: SG0V10140D · Lean: `Singularity.Monomialization.hasLM_iff_hasLM_adjoinOne`
 
-Lean: only the direction of part (b) that is used, `Singularity.Monomialization.oneVariableProperty_of_states`, which takes Theorem 13.3.7 as a hypothesis, proved for $\Omega$ algebraically closed as `Singularity.Monomialization.henselizationInvariance`.
+Lean: part (a) is `Singularity.Monomialization.hasLM_iff_hasLM_adjoinOne` and part (b) is `Singularity.Monomialization.oneVariableProperty_iff_states`, for $\Omega$ algebraically closed, from Theorem 13.3.7 (`Singularity.Monomialization.henselizationInvariance`).
 
 *Proof.* (a) The fields $K$ and $l(T)$ are function fields in $\Omega$ with the same henselization, so by Theorem 13.3.7, applied in both directions, one has LM if and only if the other does. And $l(U) = l(T)$.
 

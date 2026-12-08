@@ -60,9 +60,9 @@ For a subfield $F \subseteq \Omega$ we take as henselization the one inside $\Om
 
 (H8) Assume $F$ is finitely generated over $k$. Every finite subset of $F^h$ lies in $F(\theta)$ for a Hensel root $\theta$ over a finitely generated $k$-subalgebra $A \subseteq F$ with $|A| \le 1$, of a monic polynomial $G \in A[X]$ with $\deg G = [F(\theta) : F]$.
 
-Node: SG0V10130J · Lean: none
+Node: SG0V10130J · Lean: `Singularity.Monomialization.mem_henselizationIn_iff`
 
-Lean: for algebraically closed $\Omega$, (H1) and (H8), `Singularity.Monomialization.mem_henselizationIn_iff` and `Singularity.Monomialization.exists_isHenselRootNear_of_subset_henselizationIn`, (H2), `Singularity.Monomialization.henselizationIn_le_of_isHenselianIn`, `Singularity.Monomialization.isHenselianIn_of_isAlgebraic` and `Singularity.Monomialization.isHenselianIn_of_isClosed`, (H5), `Singularity.Monomialization.henselizationIn_adjoinOne`, and one half of (H3) for the henselization, `Singularity.Monomialization.absVal_aeval_eq_of_isConjRoot_henselizationIn`.
+Lean: for algebraically closed $\Omega$, (H1) and (H8), `Singularity.Monomialization.mem_henselizationIn_iff` and `Singularity.Monomialization.exists_isHenselRootNear_of_subset_henselizationIn`, (H2), `Singularity.Monomialization.henselizationIn_le_of_isHenselianIn`, `Singularity.Monomialization.isHenselianIn_of_isAlgebraic` and `Singularity.Monomialization.isHenselianIn_of_isClosed`, (H5), `Singularity.Monomialization.henselizationIn_adjoinOne`, and (H3), `Singularity.Monomialization.isHenselianIn_iff_absVal_eq` and `Singularity.Monomialization.absVal_algHom_apply_of_isHenselianIn`. That $F^h/F$ is immediate is `Singularity.Monomialization.valueGroup_henselizationIn` and `Singularity.Monomialization.residueField_henselizationIn`.
 
 *Proof.* *Idea of the proof.* Facts (H1) to (H5) follow from the universal property of the henselization and from the uniqueness of extensions over a henselian field (Definition 4.5.1); the only point is that all embeddings take place inside the one field $\Omega$, where uniqueness forces them to be inclusions. Fact (H8) combines (H1) with the primitive element theorem: a primitive element is approximated by an element of $F$ so closely that, after an affine change of variable, its minimal polynomial satisfies the hypothesis of Newton's lemma.
 
