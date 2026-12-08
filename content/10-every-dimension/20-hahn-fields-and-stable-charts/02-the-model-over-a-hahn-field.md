@@ -50,7 +50,7 @@ Two properties of $\hat\Omega$ are used again and again. The first lets us move 
 
 Node: SG0V10200B · Lean: `Singularity.Charts.IsGaussTuple`
 
-Lean: `Singularity.Charts.IsGaussTuple`, and largeness of the model in (b) is `Singularity.Charts.IsLarge`. Of the operations below, (G1) is `Singularity.Charts.IsGaussTuple.comp` and `Singularity.Charts.IsGaussTuple.mul_add`, and (G3) is `Singularity.Charts.IsGaussTuple.of_limit`; (G2) is not in Lean.
+Lean: `Singularity.Charts.IsGaussTuple`, and largeness of the model in (b) is `Singularity.Charts.IsLarge`, which Proposition 20.2.4 proves. Of the operations below, (G1) is `Singularity.Charts.IsGaussTuple.comp` and `Singularity.Charts.IsGaussTuple.mul_add`, (G2) is `Singularity.Charts.IsGaussTuple.sumElim` with the converse `Singularity.Charts.IsGaussTuple.of_sumElim`, and (G3) is `Singularity.Charts.IsGaussTuple.of_limit`.
 
 A Gauss tuple $a$ of radii $c$ over $F$ has $|a^d| = c^d$ for every $d \in \mathbb N^N$, and its entries are algebraically independent over $F$, since $P(a) \ne 0$ for $P \ne 0$. The absolute value it induces on $F(a)$ is the Gauss absolute value of radii $c$. A Gauss tuple over $F$ is a Gauss tuple over every subfield of $F$. In part (b), the bound on the transcendence degree cannot be dropped from (i): Remark 5.2.8 (2) gives an isometric $k$-embedding of $\kappa$ into itself that is not onto, and it does not extend.
 
@@ -82,9 +82,9 @@ We need three operations on Gauss tuples. Let $F \subseteq \hat\Omega$ be a fiel
 
 Hence $\hat\Omega$ is large over $k$.
 
-Node: SG0V10200C · Lean: none
+Node: SG0V10200C · Lean: `Singularity.Charts.isLarge_model`, `Singularity.Charts.exists_isIsometric_of_isGaussTuple`
 
-Lean: (a) is `Singularity.Charts.exists_isIsometric_of_trdeg_le` (Theorem 5.2.5(b)), for $\kappa$ of characteristic $p$, with the conjugation theorem A.4.8 and Kaplansky's uniqueness theorem A.4.15 as the named inputs `Singularity.Charts.ConjugationTheorem` and `Singularity.Monomialization.KaplanskyUniqueness`. (b) is `Singularity.Charts.exists_isGaussTuple` (Theorem 5.2.6). Of (c) only the first step, the isometric embedding of $F(a)$ with $\tau|_F = \sigma$ and $\tau(a) = a'$: `Singularity.Charts.exists_isIsometricEmbedding_adjoinTuple`. The extension of $\tau$ to an automorphism, which follows from (a), and the conclusion that $\hat\Omega$ is large (`Singularity.Charts.IsLarge`) are not in Lean.
+Lean: (a) and (b), that $\hat\Omega$ is large (`Singularity.Charts.IsLarge`), are `Singularity.Charts.isLarge_model`, and (c) is `Singularity.Charts.exists_isIsometric_of_isGaussTuple`, for $\kappa$ of characteristic $p$ as in Definition 5.2.2, with Kaplansky's uniqueness theorem A.4.15 and the conjugation theorem A.4.8 as the named inputs `Singularity.Monomialization.KaplanskyUniqueness` and `Singularity.Charts.ConjugationTheorem`. Part (a) is `Singularity.Charts.exists_isIsometric_of_trdeg_le` (Theorem 5.2.5(b)) and (b) is `Singularity.Charts.exists_isGaussTuple` (Theorem 5.2.6); for any large model, (c) is `Singularity.Charts.IsLarge.exists_isIsometric_of_isGaussTuple`.
 
 *Proof.* (b) This is Theorem 5.2.6.
 

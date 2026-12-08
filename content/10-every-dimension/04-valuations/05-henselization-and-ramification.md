@@ -62,7 +62,7 @@ The three layers of a Galois extension of a henselian field are described by the
 
 (e) $[L : K^V] = \lvert G^V\rvert$ is a power of $p$, $\Gamma_w/\Gamma_{K^V}$ is a $p$-group, and $\kappa_w/\kappa_v^{\mathrm{sep}}$ is purely inseparable.
 
-Node: SG0V10040M · Lean: none
+Node: SG0V10040M · Lean: `Singularity.Monomialization.RamificationTheory`
 
 Lean: only the parts that Corollaries 4.5.4 and 4.5.5 use, stated as the named input `Singularity.Monomialization.RamificationTheory`, which is not proved.
 

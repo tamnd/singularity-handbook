@@ -18,9 +18,9 @@ Throughout, $(X, \pi)$ is a pair, and for a model $p \colon W \to X$ we identify
 $$w_E = \exp\Big(-\frac{\operatorname{ord}_E}{\operatorname{ord}_E(\pi)}\Big),$$
 where $\operatorname{ord}_E(\pi)$ is the order of a generator of $\pi\mathcal O_{W,\eta_E}$. A point of $\mathcal L(X, \pi)$ is *divisorial* if it is $w_E$ for some model and some such $E$.
 
-Node: SG0V10070Y · Lean: `Singularity.LinkPoint.IsDivisorial`
+Node: SG0V10070Y · Lean: `Singularity.LinkPoint.IsDivisorial`, `Singularity.LinkPoint.exists_isDivisorialPoint`
 
-Lean: with `Singularity.LinkPoint.IsDivisorialPoint` on a model. That $w_E$ is the only point of the link with its centre is `Singularity.LinkPoint.IsDivisorialPoint.eq_of_centre_eq`. That $w_E$ is a point of the link, with $1 \le \operatorname{ord}_E(\pi) < \infty$, is not in Lean: the Lean definition is a property of a given point.
+Lean: with `Singularity.LinkPoint.IsDivisorialPoint` on a model. That $w_E$ is a point of the link of $W$ centred at the generic point $\eta$ of $E$ is `Singularity.LinkPoint.exists_isDivisorialPoint`, with the seminorm $\exp(-\operatorname{ord}_E/c)$ as `Singularity.ordSeminorm`, and that its restriction is a divisorial point of $\mathcal L(X, \pi)$ with reduction $\eta$ is `Singularity.LinkPoint.exists_isDivisorial`. Both ask that $\pi$ be nonzero at $\eta$, which is $\operatorname{ord}_E(\pi) < \infty$. That $w_E$ is the only point of the link with its centre is `Singularity.LinkPoint.IsDivisorialPoint.eq_of_centre_eq`.
 
 The integer $c = \operatorname{ord}_E(\pi)$ is at least $1$, because $\eta_E \in V(\pi\mathcal O_W)$, and finite, because $\pi\mathcal O_W$ is nonzero at the generic point of every component of $W$, which lies in the dense open set $p^{-1}(X \setminus V(\pi))$. The absolute value $e^{-\operatorname{ord}_E/c}$ is bounded on $\mathcal O_{W,\eta_E}$ with maximal ideal $\{\lvert\cdot\rvert < 1\}$, so by Propositions 7.1.4 and 7.1.5 it is a point of $W^\beth$ with centre $\eta_E$, and $\lvert\pi\mathcal O_W\rvert = e^{-1}$. So $w_E$ is a point of the link. Conversely $w_E$ is the only point of the link centred at $\eta_E$: such a point is a bounded seminorm on the discrete valuation ring $\mathcal O_{W,\eta_E}$ with the value $e^{-1/c}$ on a uniformizer, and Proposition 7.2.6 with one parameter shows it is $w_E$. So the tube of $\eta_E$ is the single point $w_E$.
 
