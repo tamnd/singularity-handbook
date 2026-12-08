@@ -21,7 +21,7 @@ Lemma 14.2.4 shows that the variable of a terminal pair can be taken with $\lver
 
 The *distance* of the state is $\delta = \operatorname{dist}(U, l) = \inf_{c \in l}\lvert U - c\rvert$.
 
-Node: SG0V10140A · Lean: none
+Node: SG0V10140A · Lean: `Singularity.Monomialization.IsState`
 
 Condition 2 says that the residue $\bar U$ is not the residue of an element of $l$, that is, $\bar U \notin \kappa_l$: for $c \in l$ with $\lvert c\rvert > 1$ the inequality $\lvert U - c\rvert = \lvert c\rvert > 1$ is automatic, and for $\lvert c\rvert \le 1$ it says $\bar c \ne \bar U$. Since $s(l(U)) = s(l)$, the residue $\bar U$ is algebraic over $\kappa_l$ (Exercise 14.6.9). The distance satisfies $0 \le \delta \le \lvert U\rvert$, because $0 \in l$, and $\delta = 1$ in case 2. Every element $U$ transcendental over $l$ with $\operatorname{rr}(l(U)) = \operatorname{rr}(l)$ and $s(l(U)) = s(l)$ can be brought to a state by one of the moves $U \mapsto 1/U$ (if $\lvert U\rvert > 1$) and $U \mapsto U - c$ with $c \in l$ (if $\lvert U\rvert = 1$ and $\lvert U - c\rvert < 1$); these moves do not change $l(U)$ (Exercise 14.6.10).
 
@@ -39,7 +39,7 @@ The relative property must be stated with some care. The proofs of Chapters 15 a
 
 **Definition 14.3.2 (the one variable property).** Let $d \ge 1$. The *one variable property* $\mathrm{OV}_d$ is the following assertion: if $\mathrm{LM}_d(\Omega)$ holds, then every function field $K$ in $\Omega$ that has a terminal pair $(l, T)$ with $\operatorname{trdeg}_kl = d$ has LM.
 
-Node: SG0V10140B · Lean: none
+Node: SG0V10140B · Lean: `Singularity.Monomialization.OneVariableProperty`
 
 *Example.* By Proposition 14.3.5 below, $\mathrm{OV}_d$ is equivalent to LM for all fields $l(U)$ with $(l, U)$ a state, $\operatorname{trdeg}_kl = d$ and $\lvert U\rvert < 1$, under the hypothesis $\mathrm{LM}_d(\Omega)$. For $d = 1$ the hypothesis $\mathrm{LM}_1(\Omega)$ holds unconditionally (Corollary 14.4.3), so $\mathrm{OV}_1$ asserts that the arc valuation of $k(x, y)$, and every other function field of transcendence degree $2$ with a terminal pair, has LM.
 
@@ -53,6 +53,8 @@ Node: SG0V10140B · Lean: none
 
 Node: SG0V10140C · Lean: none
 
+Lean: only the existence of a state (l, U) with |U| < 1 and l(U) = l(T), `Singularity.Monomialization.IsTerminalPair.exists_isState`.
+
 *Proof.* Lemma 14.2.4 gives $U = c^NT$ with $\lvert U\rvert < 1$, $l(U) = l(T)$ and $(l, U)$ a terminal pair for $K$. By Lemma 14.2.3, $U$ is transcendental over $l$ and $l(U)$ has the rational rank and residue transcendence degree of $l$. So $(l, U)$ is a state, by condition 1, and $l(U)^h = l(T)^h = K^h$. Conversely, let $(l, U)$ be a state. Since $U$ is transcendental over $l$, $\operatorname{trdeg}_kl(U) = \operatorname{trdeg}_kl + 1$, which is condition 1 of Definition 14.2.1 for $K = l(U)$; condition 2 holds because $l(U) = K$; and condition 3 holds by definition of a state. $\square$
 
 **Proposition 14.3.5 (the relative statement).** Let $d \ge 1$ and assume $\mathrm{LM}_d(\Omega)$.
@@ -62,6 +64,8 @@ Node: SG0V10140C · Lean: none
 (b) $\mathrm{OV}_d$ holds if and only if $l(U)$ has LM for every state $(l, U)$ with $\operatorname{trdeg}_kl = d$ and $\lvert U\rvert < 1$.
 
 Node: SG0V10140D · Lean: none
+
+Lean: only the direction of part (b) that is used, with Theorem 13.3.7 as a hypothesis, `Singularity.Monomialization.oneVariableProperty_of_states`.
 
 *Proof.* (a) The fields $K$ and $l(T)$ are function fields in $\Omega$ with the same henselization, so by Theorem 13.3.7, applied in both directions, one has LM if and only if the other does. And $l(U) = l(T)$.
 

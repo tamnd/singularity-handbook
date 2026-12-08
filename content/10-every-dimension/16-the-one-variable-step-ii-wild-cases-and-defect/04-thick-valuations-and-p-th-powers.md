@@ -26,7 +26,9 @@ $$\Big\lvert\sum_\alpha c_\alpha^px^\alpha\Big\rvert \ge C\max_\alpha\lvert c_\a
 
 for every family $(c_\alpha)$ of elements of $L$ indexed by $\alpha \in \{0, \dots, p - 1\}^r$. We call such a $C$ a *thickness constant* for the $p$-basis.
 
-Node: SG0V101609 · Lean: none
+Node: SG0V101609 · Lean: `Singularity.Monomialization.IsThickValuation`
+
+Lean: a thickness constant is `Singularity.Monomialization.IsThicknessConstant`.
 
 A thickness constant satisfies $C \le 1$, as one sees by taking a single nonzero term. The definition refers to a $p$-basis, but Theorem 16.4.2 shows that thickness does not depend on the choice: form (ii) there does not mention a $p$-basis. The constant does depend on the $p$-basis. For an example, let $L = k(x)$ with the $x$-adic absolute value, $\lvert x\rvert = e^{-1}$, and the $p$-basis $x$. The term $c_i^px^i$ has additive value $p\,v(c_i) + i$, and for $0 \le i < p$ these values lie in distinct classes modulo $p$. So the values of the nonzero terms are distinct, the absolute value of the sum is the largest absolute value of a term, and $C = 1$ is a thickness constant. For a non-example, Example 16.4.4 below is a valued function field of transcendence degree $2$ in which a sum of two terms of absolute value $\lvert x\rvert$ can be arbitrarily small.
 
@@ -134,7 +136,7 @@ $$\operatorname{dist}(a, l^p) \le C_0^{-1}\max_i\lvert d_i(a)\rvert \qquad\text{
 
 where $\operatorname{dist}(a, l^p) = \inf_{b \in l}\lvert a - b^p\rvert$. In particular this applies when $x_1, \dots, x_r$ are the coordinates of a monomial chart of $l$.
 
-Node: SG0V10160E · Lean: none
+Node: SG0V10160E · Lean: `Singularity.Monomialization.PPowerCriterion`
 
 *Proof.* Let $a = \sum_\alpha c_\alpha^px^\alpha$ be the $p$-expansion. Then
 

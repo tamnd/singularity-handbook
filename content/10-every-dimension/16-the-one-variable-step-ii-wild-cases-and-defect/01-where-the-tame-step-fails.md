@@ -20,7 +20,9 @@ If $F(\vartheta)/F$ has defect, then $\nu(\vartheta - c) < 0$ for every $c \in F
 
 **Definition 16.1.1 (dependent and independent Artin-Schreier defect).** Let $F \subseteq \Omega$ be henselian and $F(\vartheta)/F$ an Artin-Schreier extension with defect, $\wp(\vartheta) \in F$. The extension is *independent* if $\sup\nu(\vartheta - F) = 0$, and *dependent* if $\sup\nu(\vartheta - F) < 0$.
 
-Node: SG0V101601 · Lean: none
+Node: SG0V101601 · Lean: `Singularity.Monomialization.IsDependentDefect`
+
+Lean: the independent case is `Singularity.Monomialization.IsIndependentDefect`.
 
 The definition does not depend on the choice of the generator. If $\vartheta_1$ is another element with $F(\vartheta_1) = F(\vartheta)$ and $\wp(\vartheta_1) \in F$, let $\sigma$ be the generator of the Galois group with $\sigma\vartheta = \vartheta + 1$. Then $\sigma\vartheta_1$ is a root of the same Artin-Schreier polynomial as $\vartheta_1$, so $\sigma\vartheta_1 = \vartheta_1 + j$ with $j \in \mathbb F_p^\times$, and $\vartheta_1 - j\vartheta$ is fixed by $\sigma$. So $\vartheta_1 = j\vartheta + c$ with $c \in F$, and $\nu(\vartheta_1 - F) = \nu(\vartheta - F)$ because $\nu(j) = 0$. In both cases the supremum is not attained, by the previous paragraph. Kuhlmann [Kuh10b] states the distinction through the distance of $\vartheta$ to $F$, a cut in the value group; for valuations of rank one, which are all we use, the two formulations agree (Exercise 16.8.2).
 

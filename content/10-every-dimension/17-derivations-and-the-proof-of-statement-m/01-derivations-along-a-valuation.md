@@ -24,13 +24,15 @@ For $F' = F(a)$ this is the computation $0 = D'(f(a)) = f^D(a) + f'(a)D'(a)$, wh
 
 **Definition 17.1.1 (bounded derivations).** Let $L$ be a function field in $\Omega$. A derivation $D \in \operatorname{Der}_k(L)$ is *bounded* if there is a constant $B \ge 0$ with $|Dg| \le B|g|$ for every $g \in L$. The field $L$ has *bounded derivations* if every $D \in \operatorname{Der}_k(L)$ is bounded.
 
-Node: SG0V101701 · Lean: none
+Node: SG0V101701 · Lean: `Singularity.Monomialization.HasBoundedDerivations`
 
 A bounded derivation is uniformly continuous, since $|Dg - Dg'| \le B|g - g'|$. An unbounded one moves some elements of small absolute value a long way. The model is the arc valuation of Example 16.4.4: $L = k(x, y)$ with $y \mapsto f(x)$, where $f \in xk[[x]]$ is transcendental over $k(x)$ and $|x| = e^{-1}$. If $f_N \in k[x]$ is the truncation of $f$ at degree $N$, then $|y - f_N| \le e^{-N-1}$ while $\partial_y(y - f_N) = 1$; no constant $B$ bounds $\partial_y$. The monomial valuation of E4, on the other hand, has bounded derivations, as we compute at the end of this section. The bound must hold on all of $L$; it does not suffice to check it on generators (Exercise 17.8.18).
 
 **Lemma 17.1.2 (reduction to partial derivatives).** Let $L$ be a function field in $\Omega$ of transcendence degree $n$ and $t_1, \dots, t_n$ a separating transcendence basis of $L/k$. The derivations $\partial/\partial t_i$ of $k(t_1, \dots, t_n)$ extend uniquely to derivations $\partial_i : L \to L$, and $\partial_1, \dots, \partial_n$ is a basis of the $L$-vector space $\operatorname{Der}_k(L)$, with $D = \sum_i D(t_i)\partial_i$. Hence $L$ has bounded derivations if and only if $\partial_1, \dots, \partial_n$ are bounded.
 
-Node: SG0V101702 · Lean: none
+Node: SG0V101702 · Lean: `Singularity.Monomialization.hasBoundedDerivations_iff`
+
+Lean: the other parts are `Singularity.Monomialization.exists_partialDerivative`, `Singularity.Monomialization.derivation_eq_zero_of_map_eq_zero` and `Singularity.Monomialization.derivation_eq_sum_partialDerivative`.
 
 *Proof.* A separating transcendence basis exists because $k$ is perfect [Mat, §26]. On $k(t) = k(t_1, \dots, t_n)$ the partial derivatives $\partial/\partial t_i$ are $k$-derivations with values in $k(t)$. Since $L/k(t)$ is finite and separable, (D1) extends each of them uniquely to a derivation $\partial_i : L \to L$. Let $D \in \operatorname{Der}_k(L)$ and $D_0 = D - \sum_i D(t_i)\partial_i$. Then $D_0$ is a $k$-derivation that vanishes on $t_1, \dots, t_n$, hence on $k[t]$ and on its fraction field $k(t)$; by the uniqueness in (D1), applied to the zero derivation of $k(t)$, $D_0 = 0$. So the $\partial_i$ span $\operatorname{Der}_k(L)$, and they are independent since $\partial_i(t_j)$ is $1$ for $i = j$ and $0$ otherwise. If $|\partial_i g| \le B_i|g|$ for all $i$ and $g$, then $|Dg| \le \max_i |D(t_i)|B_i \cdot |g|$, so $D$ is bounded. The converse is clear. $\square$
 
@@ -40,13 +42,15 @@ The arc valuation suggests what makes a derivation unbounded: the coordinate $y$
 
 **Definition 17.1.3 (coordinate distances).** Let $L$ and $t_1, \dots, t_n$ be as in Lemma 17.1.2. For each $i$ put $M_i = k(t_j : j \ne i)$, let $C_i$ be the algebraic closure of $M_i$ in $\Omega$, and define the $i$-th *coordinate distance* $\varrho_i = \operatorname{dist}(t_i, C_i)$.
 
-Node: SG0V101703 · Lean: none
+Node: SG0V101703 · Lean: `Singularity.Monomialization.coordinateDistance`
 
 Since $\Omega$ is complete, $\varrho_i$ is also the distance from $t_i$ to the closure of $C_i$. For the arc valuation, with $t = (x, y)$, the truncations $f_N$ lie in $k[x] \subseteq C_y$ and $|y - f_N| \to 0$, so $\varrho_y = 0$: this is the non-example. For E4 both distances are positive, $\varrho_x = |x|$ and $\varrho_y = |y|$; we prove this in the worked example below. For the arc valuation $\varrho_x = 0$ as well, since $x$ is a limit of elements algebraic over $k(y)$ (Exercise 17.8.5).
 
 **Lemma 17.1.4 (logarithmic derivative bound).** Let $C \subseteq \Omega$ be an algebraically closed subfield and $T \in \Omega$ with $\rho = \operatorname{dist}(T, C) > 0$. Then $T$ is transcendental over $C$, and the derivation $D = d/dT$ of $C(T)$ over $C$ satisfies $\rho\,|Dg| \le |g|$ for every $g \in C(T)$.
 
-Node: SG0V101704 · Lean: none
+Node: SG0V101704 · Lean: `Singularity.Monomialization.distance_mul_absVal_derivation_le`
+
+Lean: the transcendence of T is `Singularity.Monomialization.transcendental_of_distance_pos`.
 
 *Proof.* Since $\rho > 0$, $T \notin C$, and $T$ is transcendental over $C$ because $C$ is algebraically closed. Let $P \in C[X]$ be nonzero of degree $m$. If $m = 0$, then $DP(T) = 0$. Otherwise $P = a\prod_{j=1}^m(X - c_j)$ with $a, c_j \in C$, and
 $$\frac{P'(T)}{P(T)} = \sum_{j=1}^m \frac{1}{T - c_j}, \qquad \Big|\frac{P'(T)}{P(T)}\Big| \le \max_j |T - c_j|^{-1} \le \rho^{-1}.$$
@@ -60,6 +64,8 @@ To pass from $k(t)$ to $L$ we need to control derivations along finite separable
 $$B' = K_g\max\big(B\max_{0 \le j < d}|g|^j,\ \max_{1 \le j < d}|g|^{j-1}|Dg|\big).$$
 
 Node: SG0V101705 · Lean: none
+
+Lean: the coefficient bound with equal absolute values of conjugates as a hypothesis in place of F henselian, `Singularity.Monomialization.exists_coeff_bound`, and the bound on the derivation, `Singularity.Monomialization.absVal_derivation_le_of_coeff_bound`.
 
 *Proof.* Let $g_1 = g, g_2, \dots, g_d$ be the conjugates of $g$ over $F$ in $\Omega$; they are distinct because $g$ is separable. For $P \in F[X]$ of degree less than $d$, Lagrange interpolation at the $g_i$ gives
 $$P(X) = \sum_{i=1}^d P(g_i)\prod_{l \ne i}\frac{X - g_l}{g_i - g_l}.$$
@@ -75,7 +81,7 @@ The proof does not ask whether $F(g)/F$ has defect: it uses only that conjugates
 $$B_i = K_g\max\big(\varrho_i^{-1}\max_{0 \le j < d}|g|^j,\ \max_{1 \le j < d}|g|^{j-1}|\partial_ig|\big).$$
 In particular, if $\varrho_i > 0$ for every $i$, then $L$ has bounded derivations.
 
-Node: SG0V101706 · Lean: none
+Node: SG0V101706 · Lean: `Singularity.Monomialization.BoundedOfPositiveDistances`
 
 *Idea of the proof.* On the field $C_i(t_i)$, which contains $k(t)$, Lemma 17.1.4 bounds $d/dt_i$ by $\varrho_i^{-1}$. A bounded derivation extends by continuity to the closure, which contains the henselization $k(t)^h$. Over the henselian field $k(t)^h$, Lemma 17.1.5 carries the bound to $k(t)^h(g) \supseteq L$. Uniqueness of extensions of derivations along separable extensions identifies every derivation that appears with $\partial_i$.
 

@@ -24,6 +24,8 @@ The field $\Omega$ must contain a copy of every residue field that occurs, and t
 
 Node: SG0V101401 · Lean: none
 
+Lean: only the algebraic closedness `Singularity.Monomialization.IsBigFieldConstants.isAlgClosed` and the completeness `Singularity.Monomialization.IsBigFieldConstants.exists_limit_absVal`. The embedding claim is the named hypothesis `Singularity.Monomialization.HasIsometricEmbeddings`.
+
 Proposition 13.1.10(a) states part (b) for the field $\Omega$ of the standing conventions. We now fix $\Omega$ to be the field of Proposition 14.1.1 and give the proof in full, since all of Part IV takes place in it.
 
 *Proof.* *Idea of the proof.* The Hahn field is maximally complete, so it has no proper immediate extension, and this makes it algebraically closed. For the embedding we pass to an algebraic closure of $K$, find inside it a subfield of constants that maps isomorphically onto the residue field, and use Kaplansky's uniqueness of maximal immediate extensions to embed the algebraic closure in a Hahn field over these constants. The constants then go into $\kappa$, which has room for them because its transcendence degree is infinite.
@@ -49,6 +51,8 @@ The first lemma says that a function field in $\Omega$ is never algebraic over $
 **Lemma 14.1.2 (no algebraic function fields).** (a) Let $E$ be a field with a real absolute value and $F \subseteq E$ a subfield on which the absolute value is trivial. Then $\lvert b\rvert = 1$ for every nonzero $b \in E$ algebraic over $F$. (b) Every function field in $\Omega$ has transcendence degree at least $1$ over $k$.
 
 Node: SG0V101402 · Lean: none
+
+Lean: the first claim only for the subfield k of the big field, `Singularity.Monomialization.absVal_eq_one_of_isAlgebraic`, and the second claim, `Singularity.Monomialization.IsFunctionFieldIn.trdeg_ne_zero`.
 
 *Proof.* (a) Let $b^m + c_{m-1}b^{m-1} + \dots + c_0 = 0$ be the minimal equation of $b \ne 0$ over $F$, so $c_0 \ne 0$ and $\lvert c_i\rvert \in \{0, 1\}$. If $\lvert b\rvert > 1$, then $\lvert c_ib^i\rvert \le \lvert b\rvert^i < \lvert b\rvert^m$ for $i < m$, so the sum has absolute value $\lvert b\rvert^m \ne 0$, which is impossible. If $\lvert b\rvert < 1$, then $\lvert c_ib^i\rvert < 1 = \lvert c_0\rvert$ for $i \ge 1$ (with $c_m = 1$), so the sum has absolute value $1$, which is again impossible. So $\lvert b\rvert = 1$.
 
@@ -91,6 +95,8 @@ Proposition 13.3.2 recalled the facts (H1), (H2), (H3), (H5) and (H8) on henseli
 (H11) *The inertia field.* Let $E \subseteq \Omega$ be henselian and $N \subseteq \Omega$ a finite Galois extension of $E$ with group $G$. The inertia group $I = \{\sigma \in G : \lvert\sigma(a) - a\rvert < 1 \text{ for all } a \in \mathcal O_N\}$ is a normal subgroup of $G$; its fixed field $T$ has $\lvert T^\times\rvert = \lvert E^\times\rvert$, its residue field is the separable closure of $\kappa_E$ in $\kappa_N$, and $[T : E] = [\kappa_T : \kappa_E]$.
 
 Node: SG0V101404 · Lean: none
+
+Lean: only Newton's lemma (H6) without the henselization claim, `Singularity.Monomialization.existsUnique_newton`, and (H10), `Singularity.Monomialization.gaussNorm_mul`, `Singularity.Monomialization.gaussIndex_mul` and `Singularity.Monomialization.gaussIndex_C_mul_prod`.
 
 *Proof.* (H4) Put $H = E(\beta)^h$. It is henselian and contains $E$ and $\beta$. The minimal polynomial of $\alpha$ over $H$ divides that over $E$, so the $H$-conjugates of $\alpha$ are among the $\alpha_i$. Suppose $\alpha \notin H$. Then $\alpha$, being separable over $H$, has an $H$-conjugate $\alpha_i \ne \alpha$, with $i \ge 2$, and there is an $H$-automorphism $\sigma$ of the normal closure of $H(\alpha)$ in $\Omega$ with $\sigma(\alpha) = \alpha_i$. By (H3) $\sigma$ is an isometry, so $\lvert\beta - \alpha_i\rvert = \lvert\sigma(\beta - \alpha)\rvert = \lvert\beta - \alpha\rvert$. Then $\lvert\alpha - \alpha_i\rvert \le \max(\lvert\alpha - \beta\rvert, \lvert\beta - \alpha_i\rvert) = \lvert\beta - \alpha\rvert < \lvert\alpha - \alpha_i\rvert$, a contradiction. So $\alpha \in H$. If $\beta$ is algebraic over $E$, then $E(\beta)$ is an algebraic extension of the henselian field $E$, hence henselian (H2), so $H = E(\beta)$.
 

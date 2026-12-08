@@ -250,21 +250,21 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Theorem 14.4.1 | SG0V10140E | none | missing |
 | Corollary 14.4.2 | SG0V10140F | none | missing |
 | Corollary 14.4.3 | SG0V10140G | none | missing |
-| Lemma 15.1.3 | SG0V101503 | none | missing |
-| Lemma 15.1.4 | SG0V101504 | none | missing |
-| Proposition 15.1.5 | SG0V101505 | none | missing |
-| Theorem 15.2.3 | SG0V101508 | none | missing |
-| Lemma 15.2.4 | SG0V101509 | none | missing |
+| Lemma 15.1.3 | SG0V101503 | `Singularity.Monomialization.IsState.disc_henselizationIn` | proved |
+| Lemma 15.1.4 | SG0V101504 | `Singularity.Monomialization.measure_wellFounded` | proved |
+| Proposition 15.1.5 | SG0V101505 | `Singularity.Monomialization.IsState.adjoin_algebraic` | proved |
+| Theorem 15.2.3 | SG0V101508 | `Singularity.Monomialization.ResolvingChartOfPotentialZero` | stated |
+| Lemma 15.2.4 | SG0V101509 | `Singularity.Monomialization.resolvingChart_recentre` | proved |
 | Proposition 15.3.4 | SG0V10150D | none | missing |
 | Theorem 15.3.5 | SG0V10150E | none | missing |
 | Corollary 15.3.6 | SG0V10150F | none | missing |
 | Proposition 15.3.7 | SG0V10150G | none | missing |
 | Lemma 15.4.4 | SG0V10150M | none | missing |
-| Theorem 15.4.5 | SG0V10150N | none | missing |
+| Theorem 15.4.5 | SG0V10150N | `Singularity.Monomialization.KrasnerPairExists` | stated |
 | Proposition 15.4.6 | SG0V10150P | none | missing |
 | Proposition 15.4.7 | SG0V10150Q | none | missing |
-| Lemma 15.5.1 | SG0V10150R | none | missing |
-| Lemma 15.5.2 | SG0V10150S | none | missing |
+| Lemma 15.5.1 | SG0V10150R | `Singularity.Monomialization.resolvingChart_isSmallFor` | proved |
+| Lemma 15.5.2 | SG0V10150S | `Singularity.Monomialization.DescentFromAdjoin` | stated |
 | Theorem 15.5.3 | SG0V10150T | none | missing |
 | Proposition 16.1.3 | SG0V101603 | none | missing |
 | Theorem 16.2.1 | SG0V101604 | none | missing |
@@ -274,22 +274,22 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Theorem 16.4.2 | SG0V10160A | none | missing |
 | Proposition 16.4.3 | SG0V10160B | none | missing |
 | Proposition 16.4.5 | SG0V10160D | none | missing |
-| Theorem 16.4.6 | SG0V10160E | none | missing |
+| Theorem 16.4.6 | SG0V10160E | `Singularity.Monomialization.PPowerCriterion` | stated |
 | Lemma 16.5.1 | SG0V10160J | none | missing |
 | Lemma 16.5.2 | SG0V10160K | none | missing |
 | Proposition 16.6.3 | SG0V10160R | none | missing |
-| Lemma 17.1.2 | SG0V101702 | none | missing |
-| Lemma 17.1.4 | SG0V101704 | none | missing |
+| Lemma 17.1.2 | SG0V101702 | `Singularity.Monomialization.hasBoundedDerivations_iff` | proved |
+| Lemma 17.1.4 | SG0V101704 | `Singularity.Monomialization.distance_mul_absVal_derivation_le` | proved |
 | Lemma 17.1.5 | SG0V101705 | none | missing |
-| Theorem 17.1.6 | SG0V101706 | none | missing |
+| Theorem 17.1.6 | SG0V101706 | `Singularity.Monomialization.BoundedOfPositiveDistances` | stated |
 | Proposition 17.1.7 | SG0V101707 | none | missing |
 | Lemma 17.2.1 | SG0V101708 | none | missing |
-| Proposition 17.2.2 | SG0V101709 | none | missing |
-| Theorem 17.2.3 | SG0V10170A | none | missing |
+| Proposition 17.2.2 | SG0V101709 | `Singularity.Monomialization.TerminalPairOfZeroDistance` | stated |
+| Theorem 17.2.3 | SG0V10170A | `Singularity.Monomialization.exists_isTerminalPair_of_not_hasBoundedDerivations` | proved from named hypotheses |
 | Corollary 17.2.4 | SG0V10170B | none | missing |
-| Lemma 17.3.1 | SG0V10170H | none | missing |
-| Theorem 17.3.2 | SG0V10170J | none | missing |
-| Theorem 17.4.1 | SG0V10170K | none | missing |
+| Lemma 17.3.1 | SG0V10170H | `Singularity.Monomialization.IsKrasnerPair.measure_comp_X_add_C_lt` | proved |
+| Theorem 17.3.2 | SG0V10170J | `Singularity.Monomialization.resolvingChartsExist_of_statements` | proved from named hypotheses |
+| Theorem 17.4.1 | SG0V10170K | `Singularity.Monomialization.oneVariableProperty_of_statementO_X` | proved from named hypotheses |
 | Corollary 17.4.2 | SG0V10170M | none | missing |
 | Theorem 17.5.1 | SG0V10170N | none | missing |
 | Corollary 17.5.2 | SG0V10170P | none | missing |
@@ -397,9 +397,9 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 12 | 11 | 1 | 2 | 0 | 8 |
 | 13 | 23 | 0 | 0 | 0 | 23 |
 | 14 | 12 | 0 | 0 | 0 | 12 |
-| 15 | 16 | 0 | 0 | 0 | 16 |
-| 16 | 12 | 0 | 0 | 0 | 12 |
-| 17 | 18 | 0 | 0 | 0 | 18 |
+| 15 | 16 | 5 | 0 | 3 | 8 |
+| 16 | 12 | 0 | 0 | 1 | 11 |
+| 17 | 18 | 3 | 3 | 2 | 10 |
 | 18 | 13 | 0 | 0 | 0 | 13 |
 | 19 | 10 | 1 | 0 | 0 | 9 |
 | 20 | 16 | 0 | 0 | 0 | 16 |
@@ -408,4 +408,4 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 23 | 15 | 0 | 0 | 0 | 15 |
 | 24 | 11 | 3 | 0 | 4 | 4 |
 | 25 | 3 | 0 | 0 | 0 | 3 |
-| all | 362 | 33 | 4 | 13 | 312 |
+| all | 362 | 41 | 7 | 19 | 295 |

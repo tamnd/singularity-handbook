@@ -18,7 +18,7 @@ A zero of $\psi$ near $U$ comes with its conjugates, and some of them may be far
 
 **Definition 15.3.1 (open disc witness).** Let $\rho = \mathrm{dist}(U, E)$ and assume $\rho > 0$. An open disc witness of degree $m$ for $U$ over $E$ is a monic polynomial $g \in E[Y]$ of degree $m \ge 1$ all of whose roots lie in the open disc $D^-(U, \rho)$.
 
-Node: SG0V10150A · Lean: none
+Node: SG0V10150A · Lean: `Singularity.Monomialization.IsOpenDiscWitness`
 
 In the $p$-th root example below (Example 15.3.8), $g = Y^p - x$ is a witness of degree $p$: its only root $x^{1/p}$, of multiplicity $p$, lies in the disc. For a non-example, $Y^2 - x$ in the square root example (Example 15.1.6) is not a witness, because its root $-x^{1/2}$ lies on the boundary of $D^-(U, |x|^{1/2})$. If the characteristic is $2$, the same polynomial is $(Y - x^{1/2})^2$, and for $U = x^{1/2}(1 + f)$ it is a witness of degree $2$. The polynomial of the independent defect of Section 16.1 is a non-example of another kind: there the disc $B_l(U)$ is closed and all roots lie on its boundary sphere, so none lies in the open disc of radius $\delta$.
 
@@ -28,11 +28,11 @@ When a witness exists, $U$ may still have no approximation from $E$ better than 
 $$|U^q - a| < \rho^q.$$
 When $\rho = \mathrm{dist}(U, E)$ we omit the words "at radius $\rho$".
 
-Node: SG0V10150B · Lean: none
+Node: SG0V10150B · Lean: `Singularity.Monomialization.IsPowerApproximant`
 
 **Definition 15.3.3 (minimal power approximation).** Let $\rho > 0$. A minimal power approximation of $U$ over $E$ at radius $\rho$ is a pair $(a, j)$ in which $a$ is a level $j$ approximant of $U$ over $E$ at radius $\rho$, and no level $i$ approximant at radius $\rho$ exists in $E$ for any $i < j$. Again we omit "at radius $\rho$" when $\rho = \mathrm{dist}(U, E)$.
 
-Node: SG0V10150C · Lean: none
+Node: SG0V10150C · Lean: `Singularity.Monomialization.IsMinimalPowerApproximation`
 
 A level $0$ approximant at radius $\rho$ is an element $a \in E$ with $|U - a| < \rho$. If $\rho \le \mathrm{dist}(U, E)$, there is none, and a minimal power approximation has $j \ge 1$. Level $0$ occurs when the radius is the distance of a smaller field: for a Krasner pair $(a, 0)$ of Section 15.4, $a$ is a level $0$ approximant over $l(a)$ at radius $\delta = \mathrm{dist}(U, l)$. Level $j$ approximants are level $j + 1$ approximants, since $|U^{pq} - a^p| = |U^q - a|^p < \rho^{pq}$; so the level of a minimal power approximation is the least level that occurs.
 

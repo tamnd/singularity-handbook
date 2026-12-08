@@ -26,7 +26,7 @@ In a step of the induction the base changes from $l$ to $l(a)$ with $a$ close to
 
 (iv) if $|U| < 1$, some monomial $\beta$ of $C$ has $|\beta| = |U|$ and $U/\beta \in R_C$.
 
-Node: SG0V101506 · Lean: none
+Node: SG0V101506 · Lean: `Singularity.Monomialization.IsResolvingChart`
 
 In (iv) the element $U/\beta$ has absolute value $1$, so it is a unit of $R_C$ by Lemma 13.1.8(b); thus (iv) says that $U$ is a monomial of $C$, and $\beta$ names its monomial part. Condition (i) contains $A[U] \subseteq R_C$, so $U \in R_C$. Condition (ii) is what lets the induction on transcendence degree go on: when $\Psi$ contains the elements of the base that a later step needs as monomials, they stay monomials of the chart of $l(U)$.
 
@@ -44,7 +44,9 @@ A chart over $l(a)$ comes down to $l$ along the element $a$ only if certain rati
 
 (c) For $\psi \in l[Y]$ nonzero, $\mathrm{RC}(l, U, \psi)$ is the property: for every $h \in l[Y]$ small integral at $U$, every affine model $A$ of $l$ and every finite $\Psi \subseteq l^\times$ there is a resolving chart for $(l, U, \psi; A, \Psi)$ that is small for $h$.
 
-Node: SG0V101507 · Lean: none
+Node: SG0V101507 · Lean: `Singularity.Monomialization.ResolvingChartsExist`
+
+Lean: the other notions are `Singularity.Monomialization.IsSmallIntegral` and `Singularity.Monomialization.IsSmallFor`.
 
 When $|U| < 1$, the polynomial $h = Y$ is small integral, and a resolving chart is small for it exactly when $U$ is a multiple of the full monomial, that is, when the monomial $\beta$ of Definition 15.2.1(iv) is a multiple of the full monomial. For a non-example, $h = Y - 1$ at $|U| < 1$ is not small integral, since $|h(U)| = 1$; no chart can make the unit $U - 1$ a multiple of the full monomial. Taking $h = 0$ shows that $\mathrm{RC}(l, U, \psi)$ contains the existence of resolving charts for all $A$ and $\Psi$.
 
@@ -54,7 +56,7 @@ Suppose that $(l, U)$ is a state with $|U| < 1$ and that no zero of $\psi$ lies 
 
 **Theorem 15.2.3 (potential zero).** Let $(l, U)$ be a state with $|U| < 1$, let $\psi \in l[Y]$ be nonzero with $\mathrm{pot}(l, U, \psi) = 0$, and assume that $l$ has LM. Then for every affine model $A$ of $l$ and every finite $\Psi \subseteq l^\times$ there is a resolving chart for $(l, U, \psi; A, \Psi)$.
 
-Node: SG0V101508 · Lean: none
+Node: SG0V101508 · Lean: `Singularity.Monomialization.ResolvingChartOfPotentialZero`
 
 *Idea of the proof.* We choose $c \in l$ as close to $U$ as the zeros of $\psi$ require and put $u = U - c$. All zeros $\sigma$ of $\varphi(Y) = \psi(Y + c)$ satisfy $|u - \sigma| = \max(|u|, |\sigma|)$, and the Gauss norm then computes $|\varphi(u)|$ as the largest $|\varphi_i||u|^i$. LM of $l$ makes the coefficients $\varphi_i$ monomials of a chart of $l$, and toric adjunction of $u$ makes every term $\varphi_iu^i$ a monomial of a chart of $l(U)$, with the dominant terms differing by units. The rest is bookkeeping of denominators and one toric refinement.
 
@@ -91,7 +93,7 @@ The tame step of Section 15.5 produces a resolving chart for $U - a$ over $l(a)$
 $$|U - a| < \rho \le |U| \le 1.$$
 Suppose that for every affine model $A$ of $l$ and every finite $\Psi \subseteq l^\times$ there is a resolving chart for $(l, U - a, \psi(Y + a); A, \Psi)$. Then for every $A$ and $\Psi$ there are a resolving chart $C$ for $(l, U, \psi; A, \Psi)$ and a monomial $\beta$ of $C$ with $|\beta| < \rho$ and $(U - a)/\beta \in R_C$.
 
-Node: SG0V101509 · Lean: none
+Node: SG0V101509 · Lean: `Singularity.Monomialization.resolvingChart_recentre`
 
 *Proof.* Since $|U - a| < |U|$, we have $|a| = |U| > 0$, so $a \ne 0$. Fix $A$ and $\Psi$, and write $a = a_1/a_2$ with $a_1, a_2 \in A$ and $a_2 \ne 0$. Let $C_0$ be a resolving chart for $(l, U - a, \psi(Y + a); A, \Psi \cup \{a, a_2\})$. Since $|U - a| < 1$, Definition 15.2.1(iv) gives a monomial $\beta$ of $C_0$ with $|\beta| = |U - a| < \rho$ and $(U - a)/\beta \in R_{C_0}$.
 
