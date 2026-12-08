@@ -47,9 +47,9 @@ $$b = \binom{m}{q}^{-1} e_q(\tau_1 - c, \ldots, \tau_m - c) + c^q$$
 lies in $E$ and satisfies
 $$|U^q - b| \le R^{q-1}\rho'.$$
 
-Node: SG0V10150D · Lean: none
+Node: SG0V10150D · Lean: `Singularity.Monomialization.frobeniusBarycentre_estimate`
 
-Lean: the estimate for some $b \in E$, not named as the barycentre of the statement, `Singularity.Monomialization.frobeniusBarycentre_estimate`, with `Singularity.Monomialization.choose_pow_mul_pow_eq` and `Singularity.Monomialization.absVal_prod_sub_pow_mul_le`.
+Lean: in the big field, for $\Omega$ algebraically closed, with the barycentre $b$ as `Singularity.Monomialization.frobeniusBarycentre`; the congruence for $\binom mq$ is `Singularity.Monomialization.choose_pow_mul_pow_eq` and the telescoping bound is `Singularity.Monomialization.absVal_prod_sub_pow_mul_le`.
 
 *Proof.* In $\mathbb F_p[X]$ we have $(1 + X)^{m} = ((1 + X)^q)^{m'} = (1 + X^q)^{m'}$, and the coefficient of $X^q$ on the right is $m'$. Hence $\binom{m}{q} \equiv m' \not\equiv 0 \pmod p$, so $\binom{m}{q}$ is a nonzero element of $\mathbb F_p \subseteq k$, of absolute value $1$. The numbers $\tau_i - c$ are the roots of the monic polynomial $g(Y + c) \in E[Y]$, so $e_q(\tau_1 - c, \ldots, \tau_m - c)$ is up to sign one of its coefficients and lies in $E$. Thus $b \in E$.
 
@@ -79,9 +79,9 @@ When $q = 1$ the theorem gives an element of $E$ closer to $U$ than the distance
 
 (b) Let $z \in \Omega \setminus E$ with $z^p \in E$, and let $\tau \in \Omega$ be algebraic over $E$ with $[E(\tau) : E] < p$. Then $\mathrm{dist}(z, E) \le |z - \tau|$.
 
-Node: SG0V10150F · Lean: none
+Node: SG0V10150F · Lean: `Singularity.Monomialization.not_isOpenDiscWitness`
 
-Lean: part (a), `Singularity.Monomialization.not_isOpenDiscWitness`. Part (b) is not in Lean.
+Lean: in the big field, for $\Omega$ algebraically closed: part (a) is `Singularity.Monomialization.not_isOpenDiscWitness`, and part (b), without the hypothesis $z \notin E$, is `Singularity.Monomialization.distance_le_absVal_sub_of_pow_mem`.
 
 *Proof.* (a) A witness of degree $m$ with $p \nmid m$ has $j = 0$, and Theorem 15.3.5 gives $b \in E$ with $|U - b| < \rho$, against the definition of $\rho$.
 

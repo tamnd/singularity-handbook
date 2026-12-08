@@ -16,7 +16,9 @@ In this section a valued field is a field $K$ with a valuation of rank one, writ
 
 **Definition 17.6.1 (absolute thickness).** Let $K$ be a valued field of characteristic $p$ with a finite $p$-basis. The valuation of $K$ is *absolutely thick* if every $D \in \operatorname{Der}(K)$ is bounded: there is $B \ge 0$ with $|Dg| \le B|g|$ for every $g \in K$.
 
-Node: SG0V10170Q · Lean: none
+Node: SG0V10170Q · Lean: `Singularity.IsAbsolutelyThick`
+
+Lean: over a perfect subfield $k$ of $K$, thickness over $k$ is absolute thickness, `Singularity.Monomialization.isThick_iff_isAbsolutelyThick`.
 
 If $k$ is perfect and $L$ is a function field in $\Omega$, then $\operatorname{Der}(L) = \operatorname{Der}_k(L)$, so $L$ is absolutely thick if and only if it has bounded derivations (Definition 17.1.1), that is, if and only if it is thick (Proposition 17.1.7). The arc valuation over $\mathbb F_p$ is not absolutely thick: $\partial_y$ is unbounded (Example 17.2.5). The field $l = \mathbb F_p(\lambda)(x)$ of Example 16.4.7 is absolutely thick, by Proposition 17.6.2(b) below, and here absolute derivations see what derivations over $k_0$ miss. The $p$-basis of $l$ is $\{\lambda, x\}$ (Theorem 3.2.4(a)), and the absolute derivation $\partial_\lambda$ satisfies $|\partial_\lambda g| \le |g|$ for all $g \in l$ (Exercise 17.8.19) and $|\partial_\lambda\lambda| = 1 = \operatorname{dist}(\lambda, l^p)$.
 
@@ -40,7 +42,7 @@ In particular condition (i) does not depend on the $p$-basis.
 
 Node: SG0V10170R · Lean: none
 
-Lean: the equivalence of forms (i), (v) and (vi) of part (a), relative to a subfield $k$ with a finite $p$-basis of $K$ over $k$, is `Singularity.isThick_tfae`. For $k = \mathbb F_p$ it is the absolute form. The forms about the completion and part (b) are not in Lean.
+Lean: the equivalence of forms (i), (v) and (vi) of part (a), relative to a subfield $k$ with a finite $p$-basis of $K$ over $k$, is `Singularity.isThick_tfae`, and in the absolute form, over a perfect subfield $k$, it is `Singularity.Monomialization.isAbsolutelyThick_tfae`. The forms about the completion and part (b) are not in Lean.
 
 For perfect $k$, part (a) is Theorem 16.4.2 for function fields over $k$, and part (b) is the case of transcendence degree $1$ of Proposition 16.4.3. Over imperfect $k$ the forms (v) and (vi) must be read with the absolute $p$-basis and absolute derivations; with derivations over $k$ they would say less.
 
