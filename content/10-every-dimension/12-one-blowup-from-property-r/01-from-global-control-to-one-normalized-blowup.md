@@ -69,7 +69,7 @@ $$V(J_3) \subseteq V(J_1) \cup p(V(J_2)). \tag{12.1.1}$$
 
 Node: SG0V101204 · Lean: none
 
-Lean: Step 1 on one component, in the form with the cited input A.1.16 and Theorem 12.1.3 as hypotheses, is `Singularity.GlobalRTrivialInDim.exists_toric_model`.
+Lean: Step 1 on one component, in the form with the cited input A.1.16 and Theorem 12.1.3 as hypotheses, is `Singularity.GlobalRTrivialInDim.exists_toric_model`, and Step 2 for a normal variety is `Singularity.IsNormalizedBlowup.exists_comp_of_support_subset`.
 
 *Proof.* Step 1 (the log regular model). For each trivial frame $A_i$, Proposition 12.1.2 gives a stable ideal $I_i$ on $X_{1,i}$. Let $I$ be the ideal on $X_1$ equal to $I_i$ on $X_{1,i}$. Then $V(I) \subseteq V(\pi)$, and $Y = X_{1,I} = \operatorname{Bl}^\nu_I X_1$ is log regular for $\pi$ along $V(\pi\mathcal O_Y)$ and regular elsewhere. Its connected components are integral, being normal and connected. Theorem 12.1.3 applied to $Y$ gives an ideal $I'$ on $Y$ with $V(I') \subseteq V(\pi\mathcal O_Y)$ such that $Y' = \operatorname{Bl}^\nu_{I'} Y$ is regular and $V(\pi\mathcal O_{Y'})_{\mathrm{red}}$ is an snc divisor.
 

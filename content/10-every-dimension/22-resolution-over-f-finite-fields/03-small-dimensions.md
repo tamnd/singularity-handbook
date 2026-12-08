@@ -16,9 +16,9 @@ In transcendence degree one every valuation of the kind that Statements M and F 
 
 **Proposition 22.3.1 (dimension one).** Let $k$ be an F-finite field of characteristic $p > 0$. Then $\mathrm M_1(k)$ and $\mathrm F_1(k)$ hold. More precisely, in $\mathrm M_1(k)$ with $\operatorname{trdeg}_kK = 1$ one can take for $B$ the integral closure of $A$ in $K$, and then $B_{\mathfrak p} = V$.
 
-Node: SG0V102206 · Lean: none
+Node: SG0V102206 · Lean: `Singularity.rankOneMonomializationRatRankOver_one`
 
-Lean: only F_1(k) and the weaker form of M_1(k), `Singularity.statementM_one_and_statementF_one`.
+Lean: M_1(k) for every field $k$. F_1(k) is `Singularity.statementM_one_and_statementF_one`, and the more precise claim is `Singularity.isAffineModel_integralClosureModel`, `Singularity.integralClosureModel_le`, `Singularity.isDedekindDomain_of_trdeg_le_one` and `Singularity.centerLocalRing_eq_and_isDiscreteValuationRing`.
 
 *Proof.* Step 1 (Statement F). This is Proposition 19.2.1.
 
@@ -42,9 +42,9 @@ In transcendence degree two, Statement M follows from the resolution of excellen
 
 **Proposition 22.3.2 (dimension two: Statement M).** Let $k$ be an F-finite field of characteristic $p > 0$. Then $\mathrm M_2(k)$ holds, in the form of Section 8.3: the elements of $\Psi$ become units times Laurent monomials in $\operatorname{rr}(V)$ members of a regular system of parameters. The proof uses [Lip78] and [CJS20, Theorem 0.3].
 
-Node: SG0V102207 · Lean: none
+Node: SG0V102207 · Lean: `Singularity.rankOneMonomializationRatRankOver_two`
 
-Lean: the weaker form of M_2(k), with the cited inputs `Singularity.LipmanSurfaceResolution` and `Singularity.EmbeddedResolutionOfCurves` as hypotheses, is `Singularity.rankOneMonomializationOver_two`.
+Lean: M_2(k) for every field $k$, with the cited inputs A.7.1 and A.7.2 as hypotheses. The weaker form of Steps 1 to 3 is `Singularity.rankOneMonomializationOver_two`, and Steps 4 to 6 are `Singularity.RankOneMonomializationOver.ratRank`.
 
 *Idea of the proof.* Resolve $\operatorname{Spec}A$, make the zero set of the numerators and denominators of $\Psi$ a divisor with simple normal crossings, and take an affine neighbourhood of the centre of $V$. Unique factorization in the regular local ring at the centre makes every $\psi$ monomial in a regular system of parameters. If $\operatorname{rr}(V) = 1$ and two parameters occur, the ratio of their values is rational, and the Euclidean algorithm on this ratio, carried out by monomial blowups, removes one of them.
 

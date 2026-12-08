@@ -26,7 +26,7 @@ Node: SG0V10080C · Lean: none
 
 **Statement M (monomialization of rank one valuations).** For $n \ge 0$, $\mathrm M_n(k)$ is the following assertion. Let $K/k$ be a function field with $\operatorname{trdeg}_k K \le n$, let $V$ be a valuation ring of $K$ of rank one with $k \subseteq V$, let $A \subseteq V$ be an affine model, and let $\Psi \subseteq K^\times$ be finite. Then there are an affine model $B \subseteq V$ with $A \subseteq B$ and a regular system of parameters $x_1, \dots, x_d$ of the local ring $B_{\mathfrak p}$ at the centre $\mathfrak p = \mathfrak m_V \cap B$, such that $B_{\mathfrak p}$ is regular and every $\psi \in \Psi$ is a unit of $B_{\mathfrak p}$ times a Laurent monomial in $x_1, \dots, x_r$, where $r = \operatorname{rr}(V)$ is the rational rank of $V$.
 
-Node: SG0V10010H · Lean: `Singularity.RankOneMonomializationOver`
+Node: SG0V10010H · Lean: `Singularity.RankOneMonomializationRatRankOver`
 
 This is the form of Statement M given in Section 1.6, and it is the form that Part IV works with. Chapters 8 to 12 use only a weaker consequence: every $\psi \in \Psi$ is a unit of $B_{\mathfrak p}$ times a Laurent monomial in the whole regular system of parameters $x_1, \dots, x_d$. Whenever we apply Statement M in the reduction, this weaker form is all we use, so the reduction theorem of Section 8.5 holds with the weaker statement in place of $\mathrm M_n(k)$.
 

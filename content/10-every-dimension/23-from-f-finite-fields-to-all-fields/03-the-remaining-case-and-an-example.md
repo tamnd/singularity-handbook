@@ -32,7 +32,9 @@ The field $K = \mathbb F_p(t_1, t_2, \dots)$ is not an own-hull field. A finite 
 
 (d) If $\mathrm{Res}_n(E)$ holds for every own-hull field $E$ of characteristic $p$, then $\mathrm{Res}_n(K)$ holds for every field $K$ of characteristic $p$.
 
-Node: SG0V10230F · Lean: none
+Node: SG0V10230F · Lean: `Singularity.resolution_of_ownHull`
+
+Lean: part (d), with the cited results A.6.1 to A.6.5 as hypotheses. Part (a) is `Singularity.isOwnHull_sepHull` and `Singularity.countable_sepHull_finset`, part (b) is `Singularity.resolution_of_sepHull`, and part (c) is `Singularity.isFU_iff_isFFiniteField_of_isOwnHull`.
 
 *Proof.* (a) $C_{C_K(S)}(S) = C_K(S)$ by Proposition 23.1.7(c), so $C_K(S)$ is an own-hull field, and it is countable by Proposition 23.1.7(b) since $S$ is finite.
 
@@ -124,6 +126,8 @@ Proposition 23.3.2 and Theorem 23.3.3 together determine what is left.
 **Theorem 23.3.7 (the exact gap).** Let $n \ge 0$ and assume $\mathrm{Res}_n(k)$ for every F-finite field $k$ of characteristic $p$. Then $\mathrm{Res}_n(K)$ holds for every field $K$ of characteristic $p$ if and only if it holds for every own-hull field $K$ of characteristic $p$ with $[K : K^p] = \infty$. Such fields exist: $C_K(\{s, a_0\})$ of Theorem 23.3.3 is one.
 
 Node: SG0V10230J · Lean: none
+
+Lean: the equivalence, with the cited results A.6.1 to A.6.5 as hypotheses, is `Singularity.resolution_iff_ownHull_infinite`. The last sentence, that such fields exist, is not in Lean.
 
 *Proof.* The "only if" direction is clear. For "if", by Proposition 23.3.2(d) it suffices to prove $\mathrm{Res}_n(E)$ for every own-hull field $E$. If $[E : E^p] = \infty$ this is the assumption. Otherwise $E$ is F-finite and $\mathrm{Res}_n(E)$ is the hypothesis of the theorem. The last sentence is Theorem 23.3.3(c). $\square$
 

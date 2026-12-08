@@ -96,7 +96,7 @@ Proposition 13.3.2 recalled the facts (H1), (H2), (H3), (H5) and (H8) on henseli
 
 Node: SG0V101404 · Lean: none
 
-Lean: only Newton's lemma (H6) without the henselization claim, `Singularity.Monomialization.existsUnique_newton`, and (H10), `Singularity.Monomialization.gaussNorm_mul`, `Singularity.Monomialization.gaussIndex_mul` and `Singularity.Monomialization.gaussIndex_C_mul_prod`.
+Lean: only Newton's lemma (H6) without the henselization claim, `Singularity.Monomialization.existsUnique_newton`, (H10), `Singularity.Monomialization.gaussNorm_mul`, `Singularity.Monomialization.gaussIndex_mul` and `Singularity.Monomialization.gaussIndex_C_mul_prod`, and part of (H11), `Singularity.Monomialization.inertiaGroup_normal` and `Singularity.Monomialization.isSeparable_and_finrank_residueField_inertiaField_of_isHenselian`.
 
 *Proof.* (H4) Put $H = E(\beta)^h$. It is henselian and contains $E$ and $\beta$. The minimal polynomial of $\alpha$ over $H$ divides that over $E$, so the $H$-conjugates of $\alpha$ are among the $\alpha_i$. Suppose $\alpha \notin H$. Then $\alpha$, being separable over $H$, has an $H$-conjugate $\alpha_i \ne \alpha$, with $i \ge 2$, and there is an $H$-automorphism $\sigma$ of the normal closure of $H(\alpha)$ in $\Omega$ with $\sigma(\alpha) = \alpha_i$. By (H3) $\sigma$ is an isometry, so $\lvert\beta - \alpha_i\rvert = \lvert\sigma(\beta - \alpha)\rvert = \lvert\beta - \alpha\rvert$. Then $\lvert\alpha - \alpha_i\rvert \le \max(\lvert\alpha - \beta\rvert, \lvert\beta - \alpha_i\rvert) = \lvert\beta - \alpha\rvert < \lvert\alpha - \alpha_i\rvert$, a contradiction. So $\alpha \in H$. If $\beta$ is algebraic over $E$, then $E(\beta)$ is an algebraic extension of the henselian field $E$, hence henselian (H2), so $H = E(\beta)$.
 
