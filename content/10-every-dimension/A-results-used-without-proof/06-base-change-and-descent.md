@@ -66,7 +66,7 @@ Lean: stated for locally Noetherian schemes, as the named input `Singularity.Blo
 
 (c) Let $D$ be a proper scheme over $\bar k$ and $\Omega/\bar k$ a field extension. Then $\dim_\Omega H^0(D_\Omega, \Omega^1_{D_\Omega/\Omega}) = \dim_{\bar k}H^0(D, \Omega^1_{D/\bar k})$ and $\dim_\Omega H^1(D_\Omega, \mathcal O) = \dim_{\bar k}H^1(D, \mathcal O_D)$.
 
-(d) For a nonsingular projective curve $D$ over $\bar k$, Serre duality gives $\dim_{\bar k}H^0(D, \Omega^1_{D/\bar k}) = \dim_{\bar k}H^1(D, \mathcal O_D)$; this number is the genus of $D$.
+(d) Let $D$ be a nonsingular projective curve over $\bar k$, that is, an integral nonsingular projective scheme of dimension $1$ over $\bar k$. The genus of $D$ is $\dim_{\bar k}H^1(D, \mathcal O_D)$, and Serre duality gives $\dim_{\bar k}H^0(D, \Omega^1_{D/\bar k}) = \dim_{\bar k}H^1(D, \mathcal O_D)$, so the genus is also $\dim_{\bar k}H^0(D, \Omega^1_{D/\bar k})$.
 
 *Reference:* (a) [Stacks, Tag 04KV]; (b) [Stacks, Tag 0A26]; (c) flat base change [Har, Proposition III.9.3], applied to $\Omega^1_{D/\bar k}$, whose pullback to $D_\Omega$ is $\Omega^1_{D_\Omega/\Omega}$, and to $\mathcal O_D$; (d) [Har, Corollary III.7.7], with the canonical sheaf as dualizing sheaf by [Har, Corollary III.7.12]. *Used in:* Section 23.3.
 
@@ -76,7 +76,7 @@ Lean: stated for locally Noetherian schemes, as the named input `Singularity.Blo
 
 (b) A Weierstrass equation with $\Delta \ne 0$ defines a nonsingular plane cubic. Two elliptic curves over an algebraically closed field that are isomorphic have the same $j$-invariant.
 
-(c) A nonsingular plane cubic given by a Weierstrass equation over an algebraically closed field is a curve of genus $1$, hence an elliptic curve with base point the point at infinity.
+(c) Let $C$ be a nonsingular plane cubic given by a Weierstrass equation over an algebraically closed field $\bar F$. Then $C$ is a curve in the sense of [Sil09], that is, an integral projective scheme of dimension $1$ over $\bar F$; in particular $C$ is connected. Its genus in the sense of [Sil09] is $\dim_{\bar F}H^0(C, \Omega^1_{C/\bar F}) = 1$, which by A.6.8(d) is its genus $\dim_{\bar F}H^1(C, \mathcal O_C)$. Hence $C$ is an elliptic curve with base point the point at infinity.
 
 (d) Let $D$ be a nonsingular projective curve of genus $1$ over an algebraically closed field, and $O$ a point of $D$. Then $D$ is isomorphic to the curve of a Weierstrass equation, by an isomorphism carrying $O$ to the point at infinity.
 
@@ -84,4 +84,4 @@ Lean: stated for locally Noetherian schemes, as the named input `Singularity.Blo
 
 (f) A translation of an elliptic curve is an automorphism of the underlying curve.
 
-*Reference:* (a) [Sil09, proof of Proposition III.1.4(c)]; (b) [Sil09, Proposition III.1.4(a) and (b)]; (c) [Sil09, Proposition III.3.1(c)]; (d) [Sil09, Proposition III.3.1(a)]; (e) [Sil09, Proposition III.3.1(b)]; (f) [Sil09, Example III.4.7]. *Used in:* Section 23.3.
+*Reference:* (a) [Sil09, proof of Proposition III.1.4(c)]; (b) [Sil09, Proposition III.1.4(a) and (b)]; (c) [Sil09, Proposition III.3.1(c)], where a curve is a projective variety of dimension one [Sil09, Chapter II], so irreducible, and the genus $g$ satisfies $\dim_{\bar F}H^0(C, \Omega^1_{C/\bar F}) = g$ [Sil09, Theorem II.5.4(a)]; the cubic is irreducible because a reducible plane cubic is singular where its components meet; (d) [Sil09, Proposition III.3.1(a)]; (e) [Sil09, Proposition III.3.1(b)]; (f) [Sil09, Example III.4.7]. *Used in:* Section 23.3.
