@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.18] - 2026-12-08
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.12. Theorem 23.3.3 and Worked example 23.2.8 are proved in Lean, and Theorem 23.3.7 is proved from the cited results of Appendix A.6, its last sentence included. The local inequality of Theorem 4.3.2 is proved, and its case of equality is still a named input. The Lean lines of 9.1.4, 13.2.4, 13.3.2 and 14.1.4 name the new partial Lean results; these results stay highlighted.
+
 ## [0.15.17] - 2026-12-08
 
 ### Changed
