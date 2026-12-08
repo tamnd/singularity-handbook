@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.20] - 2026-12-08
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.14. Lemmas 20.1.9 and 20.2.6 are proved, the main claim of Theorem 3.4.4 is proved while the theorem stays partial, Proposition 20.2.2(a), (b), Lemma 20.2.9(b) and (G1), (G3) of Definition 20.2.3 are recorded, and Step 5 of Proposition 23.3.5 is recorded. Propositions 9.2.2, 9.2.4, 9.2.5 and 11.3.2 note that the named input GaussPointOnLink is not proved.
+
 ## [0.15.19] - 2026-12-08
 
 ### Changed
