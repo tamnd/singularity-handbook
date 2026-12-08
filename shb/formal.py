@@ -13,7 +13,9 @@ line, or the lean.statement of its node when the Node line has none. The state c
     stated                         the Lean statement exists, its proof does not
     missing                        no Lean statement, or one that the Lean records do not have
 
-Under it a second table counts the states in each chapter. The file is written to the appendix D-formal-proofs of
+Under it a second table counts the states in each chapter, and a third lists, for each result proved from named
+hypotheses, those hypotheses by their numbers in the book, with a mark on each that is open in the book: a
+Statement, a Conjecture or a Question. The state of such a result in the first table links to the third. The file is written to the appendix D-formal-proofs of
 the volume, as its section 01-the-table-of-formal-proofs.md.
 """
 
@@ -25,10 +27,16 @@ from collections import Counter
 
 from .content import Volume, read
 from .map import Map
-from .md import _FENCE, _STMT, UNPROVED_KINDS, _flip, _node_after, NODE
+from .md import _FENCE, _STMT, OPEN_KINDS, UNPROVED_KINDS, _flip, _node_after, label_id, NODE
 
 STATES = ("proved", "proved from named hypotheses", "partial", "stated", "missing")
 FILE = os.path.join("D-formal-proofs", "01-the-table-of-formal-proofs.md")
+_ITEM = re.compile(r"^\*\*([A-Z](?:\.[0-9]+)+)[ .*]")   # the head of an item of an appendix: **A.6.4 (title).**
+
+
+def anchor(vol: Volume) -> str:
+    """The identifier of Table D.1.3 in the book, as shb build gives identifiers in Appendix D."""
+    return label_id(f"v{vol.number}-app-d", "named-hypotheses")
 
 
 def state(smap: Map, tag: str | None) -> str:
@@ -84,12 +92,72 @@ def rows(vol: Volume, smap: Map) -> list[tuple[str, str, str, str, str]]:
     return out
 
 
+def labels(vol: Volume) -> dict[str, tuple[str, str]]:
+    """The number in the book and the kind of each tag that a Node line names under a statement: ("Theorem
+    1.6.4", "Theorem"), ("Statement M", "Statement"), or ("A.6.4", "") for an item of an appendix. The numbers
+    are counted as rows() counts them."""
+    out: dict[str, tuple[str, str]] = {}
+    for ch in vol.chapters:
+        if ch.preface:
+            continue
+        sec, cur = 0, None
+        for s in ch.sections:
+            fence, stmt = None, 0
+            for ln in s.body.split("\n"):
+                if _FENCE.match(ln):
+                    fence = _flip(fence, ln)
+                    continue
+                if fence:
+                    continue
+                if ln.startswith("#"):
+                    if ln.startswith("## "):
+                        sec, stmt = sec + 1, 0
+                    cur = None
+                    continue
+                m = _STMT.match(ln)
+                if m:
+                    if m.group(3):
+                        cur = (f"{m.group(1)} {m.group(3)}", m.group(1))
+                    else:
+                        stmt += 1
+                        cur = (f"{m.group(1)} {ch.label}.{sec}.{stmt}", m.group(1))
+                    continue
+                m = _ITEM.match(ln)
+                if m:
+                    cur = (m.group(1), "")
+                    continue
+                nm = NODE.match(ln)
+                if nm and cur:
+                    out.setdefault(nm.group(1), cur)
+                    cur = None
+    return out
+
+
+def hypotheses(vol: Volume, smap: Map, rs: list | None = None) -> list[tuple[str, str]]:
+    """(number, hypotheses) for each result proved from named hypotheses: the hypotheses of its node by their
+    numbers in the book, each marked "(open)" when it is a Statement, a Conjecture or a Question."""
+    rs = rows(vol, smap) if rs is None else rs
+    lab = labels(vol)
+    out = []
+    for _, num, tag, _, st in rs:
+        if st != STATES[1]:
+            continue
+        hs = []
+        for h in smap.nodes[tag].hypotheses:
+            name, kind = lab.get(h, (h, ""))
+            hs.append(f"{name} (open)" if kind in OPEN_KINDS else name)
+        out.append((num, ", ".join(hs) or "none"))
+    return out
+
+
 def _table(head: list[str], body: list[list[str]]) -> list[str]:
     return ["| " + " | ".join(head) + " |", "|" + "---|" * len(head)] + ["| " + " | ".join(r) + " |" for r in body]
 
 
 def markdown(vol: Volume, smap: Map) -> str:
     rs = rows(vol, smap)
+    hyp = hypotheses(vol, smap, rs)
+    link = anchor(vol)
     counts: dict[str, Counter] = {}
     for ch, _, _, _, st in rs:
         counts.setdefault(ch, Counter())[st] += 1
@@ -108,11 +176,16 @@ def markdown(vol: Volume, smap: Map) -> str:
         "such as one of the Statements. It is *partial* if there is no formal statement of the whole result, but "
         "the Lean paragraph after its Node line names formal declarations for some of its parts; the row lists "
         "those declarations. It is *stated* if the formal statement exists and its proof does not, and "
-        "*missing* if there is no formal statement yet. Table D.1.2 counts the states in each chapter.", "",
+        "*missing* if there is no formal statement yet. Table D.1.2 counts the states in each chapter. Table D.1.3 "
+        "gives, for each result proved from named hypotheses, those hypotheses by their numbers in the book, and "
+        "marks as open each that the book does not prove: a Statement, a Conjecture or a Question. In Table "
+        "D.1.1 the state of such a result links to Table D.1.3.", "",
         "**Table D.1.1 (the formal proofs).**", "",
-        *_table(["Result", "Node", "Lean", "State"], [[n, t, l, s] for _, n, t, l, s in rs]), "",
+        *_table(["Result", "Node", "Lean", "State"], [[n, t, l, f"[{s}](#{link})" if s == STATES[1] else s] for _, n, t, l, s in rs]), "",
         "**Table D.1.2 (the states by chapter).**", "",
         *_table(["Chapter", "Results", *STATES], per), "",
+        f"[]{{#{link}}}**Table D.1.3 (named hypotheses).**", "",
+        *_table(["Result", "Hypotheses"], [list(r) for r in hyp]), "",
     ])
 
 
