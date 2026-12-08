@@ -190,7 +190,7 @@ Then every function field $K$ in $\Omega$ of transcendence degree $n$ has a mono
 
 Node: SG0V10170W · Lean: `Singularity.Monomialization.MonomialChartsFromResolution`
 
-Lean: stated, not proved, as the named input `Singularity.Monomialization.MonomialChartsFromResolution`, with properties (a) and (b) as `Singularity.Monomialization.ResolvesIntegralAffine` and `Singularity.Monomialization.ResolvesDivisors`, (b) for integral varieties over $k$.
+Lean: stated, not proved, as the named input `Singularity.Monomialization.MonomialChartsFromResolution`, with properties (a) and (b) as `Singularity.Monomialization.ResolvesIntegralAffine` and `Singularity.Monomialization.ResolvesDivisors`, (b) for integral varieties over $k$. Steps 2 and 3 of the proof are `Singularity.Monomialization.exists_monomial_of_resolves`, for a valuation ring of any rank, and Steps 4 and 5 are `Singularity.Monomialization.exists_isMonomialChart_of_isRegularSystemOfParameters`; Step 1 and the assembly are not in Lean.
 
 *Proof.* Let $r = \operatorname{rr}(K)$, $s = s(K)$ and $c = \operatorname{cork}(K)$, so that $r + c + s = n$. As in Step 3 of the proof of Proposition 17.2.12, $r \ge 1$.
 
