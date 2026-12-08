@@ -20,7 +20,7 @@ We use the setting of Section 5.4 and the words of Section 5.15, "The convention
 
 We recall the statement.
 
-**Theorem 5.1.1 (the tame case of corank one).** Let $k$ be an algebraically closed field of characteristic $p > 0$, and let $m \ge 1$. Let $(F, \nu)$ be a valued function field over $k$ with $\operatorname{trdeg}_kF = m + 1$, with a valuation of rank one and the residue field $k$. Let $G = \Gamma_F$ be its value group, and assume that $G$ has the rational rank $m$ and that $\dim_{\mathbb{F}_p}G/pG = m$. Then M($F$) holds (Definition 3.45.3), and $\nu$ has local uniformization on $F$.
+**Theorem 5.18.1 (the tame case of corank one).** Let $k$ be an algebraically closed field of characteristic $p > 0$, and let $m \ge 1$. Let $(F, \nu)$ be a valued function field over $k$ with $\operatorname{trdeg}_kF = m + 1$, with a valuation of rank one and the residue field $k$. Let $G = \Gamma_F$ be its value group, and assume that $G$ has the rational rank $m$ and that $\dim_{\mathbb{F}_p}G/pG = m$. Then M($F$) holds (Definition 3.45.3), and $\nu$ has local uniformization on $F$.
 
 Status: a result of this project, proved in this section from the cited sections, and proved in Lean for each prime $p$ (#698). A reader outside the project has not checked the proof or the Lean proof.
 
@@ -35,7 +35,7 @@ Remark 5.15.1 gives the map of the formal proof. We recall its shape. The Lean s
 
 Both theorems split on whether $G$ is finitely generated. Both use one lemma on the rational subfield, which is steps (ii) to (v) of the proof of Theorem 5.1.1 in Section 5.5.
 
-**Lemma 5.18.1 (the rational subfield).** Assume B1 to B11. Let $x_1, \dots, x_m \in F$ have values that are linearly independent modulo $p$, and let $\varphi$ be a monomial map. Then there is $w \in F$ such that $x_1, \dots, x_m, w$ are algebraically independent over $k$, $F \subseteq k(x, w)^h$, and $w$ has a full support.
+**Lemma 5.18.2 (the rational subfield).** Assume B1 to B11. Let $x_1, \dots, x_m \in F$ have values that are linearly independent modulo $p$, and let $\varphi$ be a monomial map. Then there is $w \in F$ such that $x_1, \dots, x_m, w$ are algebraically independent over $k$, $F \subseteq k(x, w)^h$, and $w$ has a full support.
 
 Status: a result of this project. The proof is the Lean proof `T2Assembly.exists_rationalSubfield`.
 
@@ -87,7 +87,7 @@ For a prime $p$ all fourteen fields hold: this is `T2Proof.t2Hypotheses_holds` (
 
 ### The final deduction
 
-**Proposition 5.18.2 (the two conclusions from the inputs).** Let $p$ and $m$ be natural numbers, and let $k$, $(F, \nu)$ and $G$ be as in Theorem 5.1.1, with $k$ of characteristic $p$.
+**Proposition 5.18.3 (the two conclusions from the inputs).** Let $p$ and $m$ be natural numbers, and let $k$, $(F, \nu)$ and $G$ be as in Theorem 5.1.1, with $k$ of characteristic $p$.
 
 1. If B1 to B14 hold, then M($F$) holds.
 2. If M($F$) holds, then $\nu$ has local uniformization on $F$.
@@ -104,9 +104,9 @@ Now $E'$ has the transcendence degree $m + 1$ over $k$, as $F$ has. So $F | E'$ 
 
 (2) Lemma 3.45.6 (`hasLocalUniformization_of_hasPropertyM`, #683). $\square$
 
-**Remark 5.18.3 (the role of Target T1).** The Lean theorem `T2Assembly.localUniformizationTameCorankOne_of_hypotheses` was written before Lemma 3.45.6 was in Lean. It proves local uniformization directly. If $G$ is finitely generated, it uses B0. If not, B12 gives local uniformization on $E'$, and the étale lift of Lemma 4.6.14 (`T1EtaleLift.hasLocalUniformization_of_denseSubfield`) moves it to $F$. Part 2 of Proposition 5.18.2 gives a second route, and this route does not use B0. The theorem `T2Proof.localUniformizationTameCorankOne_of_propertyMTameCorankOne` states this route in Lean. It holds for each $p$, also for $p = 0$. So for local uniformization in the setting of Theorem 5.1.1, Target T1 is not needed. The first route remains in Lean as `T2Proof.localUniformizationTameCorankOne_holds`.
+**Remark 5.18.4 (the role of Target T1).** The Lean theorem `T2Assembly.localUniformizationTameCorankOne_of_hypotheses` was written before Lemma 3.45.6 was in Lean. It proves local uniformization directly. If $G$ is finitely generated, it uses B0. If not, B12 gives local uniformization on $E'$, and the étale lift of Lemma 4.6.14 (`T1EtaleLift.hasLocalUniformization_of_denseSubfield`) moves it to $F$. Part 2 of Proposition 5.18.2 gives a second route, and this route does not use B0. The theorem `T2Proof.localUniformizationTameCorankOne_of_propertyMTameCorankOne` states this route in Lean. It holds for each $p$, also for $p = 0$. So for local uniformization in the setting of Theorem 5.1.1, Target T1 is not needed. The first route remains in Lean as `T2Proof.localUniformizationTameCorankOne_holds`.
 
-**Remark 5.18.4 (the case $p \ne 0$ not prime).** The characteristic of a field is $0$ or a prime. So if $p \ne 0$ is not a prime, no field $k$ has the characteristic $p$, and the Lean statements for this $p$ hold with no content (`CharP.char_is_prime_or_zero`). The theorems `T2Proof.localUniformizationTameCorankOne_of_ne_zero` and `T2Proof.propertyMTameCorankOne_of_ne_zero` state the two conclusions for each $p \ne 0$ in this way. In the setting of Theorem 5.1.1 the number $p$ is the characteristic of $k$ and $p > 0$, so it is a prime.
+**Remark 5.18.5 (the case $p \ne 0$ not prime).** The characteristic of a field is $0$ or a prime. So if $p \ne 0$ is not a prime, no field $k$ has the characteristic $p$, and the Lean statements for this $p$ hold with no content (`CharP.char_is_prime_or_zero`). The theorems `T2Proof.localUniformizationTameCorankOne_of_ne_zero` and `T2Proof.propertyMTameCorankOne_of_ne_zero` state the two conclusions for each $p \ne 0$ in this way. In the setting of Theorem 5.1.1 the number $p$ is the characteristic of $k$ and $p > 0$, so it is a prime.
 
 *Proof of Theorem 5.1.1.* The characteristic $p$ of $k$ is a prime. For a prime $p$, each of B1 to B14 holds: the paragraphs of the section "The hypotheses" name the handbook proof of each, and `T2Proof.t2Hypotheses_holds` checks the fourteen statements in Lean. Proposition 5.18.2, part 1, gives M($F$). Part 2 gives local uniformization on $F$. $\square$
 

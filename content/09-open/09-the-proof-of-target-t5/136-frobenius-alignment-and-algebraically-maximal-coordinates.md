@@ -54,7 +54,7 @@ The three balls. The natural coordinates $Y$, $z$ and $v$ lie in three balls who
 By the ball lemma, no element of these three balls has an algebraically maximal first level. So a coordinate with an algebraically maximal first level must lie outside all three. Put
 $$w^* = Y + u_1^{-2}z^2 + (u_1^{-2} + u_1^{-4})v^2 \in K', \qquad B_\varrho = u^{-2}\varrho = \sum_nr_nu^{-\beta^n}, \qquad x = A + B_\varrho^2 = \sum_kc_ku^{-\beta^k} + \sum_nr_n^2u^{-2\beta^n}.$$
 
-**Theorem 9.136.1 (an algebraically maximal coordinate of the candidate base).** In this situation:
+**Theorem 9.135.1 (an algebraically maximal coordinate of the candidate base).** In this situation:
 
 1. $w^* = A + u_1^{-4}\varrho^2 + (u_1^{-4} + u_1^{-6})\varrho^4$.
 2. $K' = K_0(w^*, v)$. So $w^*$ is a coordinate of $K'$.
@@ -88,7 +88,7 @@ Here $(A + B_\varrho)^2 = \sum_n(c_n^2 + r_n^2)u^{-2\beta^n}$, and every coeffic
 
 So the one-class pattern in the center and the tail is not an obstruction for generic coefficients. The first level of $w^*$ is that of the series $x$, whose second class $0$ comes from the square $B_\varrho^2$ of the tail. The next remark shows that a coordinate far from the three balls can also fail. What decides is the class set of its leading series.
 
-**Remark 9.136.2 (a far coordinate that fails).** Put $w_0 = z/u + (1 + u^{-1})v/u \in K'$. In characteristic $2$, with $b = \varrho/u$ and $v/u = b + b^2$, we get
+**Remark 9.135.2 (a far coordinate that fails).** Put $w_0 = z/u + (1 + u^{-1})v/u \in K'$. In characteristic $2$, with $b = \varrho/u$ and $v/u = b + b^2$, we get
 $$w_0 = A + b + (1 + u^{-1})(b + b^2) = A + B_\varrho + (u^{-2} + u^{-3})\varrho^2.$$
 The error term has the value $-3 + 2(2 - \beta) = 1 - 2\beta > 0$. The series $A + B_\varrho = \sum_n(c_n + r_n)u^{-\beta^n}$ has nonzero coefficients, exponents increasing to $0$, and the single class $(1, 0)$. So $h(K_0(A + B_\varrho))$ is not algebraically maximal (Proposition 9.132.6), and the ball lemma gives the same for $h(K_0(w_0))$. Also $K' = K_0(w_0, v)$, by the argument of Theorem 9.136.3, part 1, below. So $w_0$ is a coordinate with the value $-\beta$, far from the three balls, whose first level is not algebraically maximal.
 
@@ -108,7 +108,7 @@ Then $\nu(b) = l_1 + \nu(m) - \nu(\mu) > 0$ and $L_b > \nu(b)$. Also $R = \varph
 $$w_{0,J}(\kappa) = Q + (1 - \kappa)\sum_{i=0}^{J}R^{p^i}, \qquad w_{j,J}(\kappa) = (Q^p - P) + \sum_{i=1}^{j-1}R^{p^i} + (1 - \kappa)\sum_{i=j}^{J}R^{p^i} \quad (j \ge 1).$$
 For each $j$ with $p^jL_\varrho \in \Gamma$, put $\kappa_j = u^{-p^jL_b}$ and $x_j = A + \kappa_jb^{p^j}$. Let $R_A$ be the set of recurring classes of $(e_k)$ modulo $p\Gamma$. If $L_\varrho \in \Gamma$, let $R_\varrho = R^{(0)}$ be the set of recurring classes of $(L_\varrho - l_n)$. For $j \ge 1$ with $p^jL_\varrho \in \Gamma$, put $R^{(j)} = \{[p^jL_\varrho]\}$.
 
-**Theorem 9.136.3 (Frobenius alignment).** In this situation, for every $p$:
+**Theorem 9.135.3 (Frobenius alignment).** In this situation, for every $p$:
 
 1. $w_{j,J}(\kappa) = A + \kappa b^{p^j} + (1 - \kappa)b^{p^{J+1}}$, and $K'_m = K_0(w_{j,J}(\kappa), R) = K_0(w_{j,J}(\kappa), v_m)$ for every $\kappa \in K_0$.
 2. Let $p^jL_\varrho \in \Gamma$. Then $\kappa_j \in K_0$, and $\nu(w_{j,J}(\kappa_j) - x_j) = -p^jL_b + p^{J+1}\nu(b)$, which is at least $0$ for $J$ large. The series $x_j$ has exponents in $\Gamma$ that increase strictly to $0$, and its recurring classes modulo $p\Gamma$ form the set $R_A \cup R^{(j)}$.
@@ -133,7 +133,7 @@ which lie in $\Gamma$ and increase strictly to $0$. The gaps $p^j(L_\varrho - l_
 
 (4) First let $j_0 \ge 1$. Then $p^{j_0}L_\varrho$ lies in $\Gamma$ but not in $p\Gamma$: if $p^{j_0}L_\varrho = p\gamma$ with $\gamma \in \Gamma$, then $p^{j_0 - 1}L_\varrho = \gamma \in \Gamma$, against the choice of $j_0$. So $R^{(j_0)} = \{c\}$ with a nonzero class $c$, and $R^{(j_0+1)} = \{0\}$. The set $R_A$ is not empty, and it cannot be both $\{c\}$ and $\{0\}$. So $j = j_0$ or $j = j_0 + 1$ gives $|R_A \cup R^{(j)}| \ge 2$. Next let $j_0 = 0$. For $j \ge 1$, $R^{(j)} = \{0\}$, and $|R_A \cup \{0\}| \ge 2$ unless $R_A = \{0\}$. For $j = 0$, $|R_A \cup R_\varrho| \ge 2$ unless $R_A \cup R_\varrho$ has one element. Both fail exactly when $R_A = R_\varrho = \{0\}$. In the other cases part 3 and part 1 give the presentation $(w, v_m)$. For the last claim, Theorem 9.61.13, part 4, gives $\tau(K'_m) = 2$ and puts $K'_m$ in cell 3 under the same hypothesis on the coefficients. The pair $(Y, z_m)$ is a generalized Hahn datum (Theorem 9.61.13, part 3), so $K'_m$ is a field of data of T5-R (Theorem 9.37.5, part 4). For $p = 2$ and $\Gamma = \Gamma_0$, Theorem 9.121.25 applies. $\square$
 
-**Remark 9.136.4 (the cases of Theorem 9.136.3).**
+**Remark 9.135.4 (the cases of Theorem 9.136.3).**
 
 1. Theorem 9.136.1 is the case $p = 2$, $\mu = u_1$, $m = 1$, $L_\varrho = 2$, $j = 1$ and $J = 1$. There $L_b = 1$, $\kappa_1 = u^{-2}$, and $w^* = w_{1,1}(u^{-2})$: indeed $Q^2 - P = u_1^{-2}z^2 + Y$ and $R = v/u_1$, so $(1 - \kappa_1)R^2 = (u_1^{-2} + u_1^{-4})v^2$. Here $R_A = R_\varrho = \{(1, 0)\}$. The choice $j = 0$ gives one class, and the element $w_{0,0}(u^{-1})$ is the coordinate $w_0$ of Remark 9.136.2. The choice $j = 1$ gives the classes $\{(1, 0), 0\}$.
 2. In the exceptional pattern, with $L_\varrho \in \Gamma$ and $R_A = R_\varrho = \{0\}$, every aligned element $w_{j,J}(\kappa_j)$ with $J$ large has a first level that is not algebraically maximal. This follows from Proposition 9.132.6 and the ball lemma, since $x_j$ has the single class $0$. Whether some other coordinate of such a base has an algebraically maximal first level is open.
@@ -143,7 +143,7 @@ Status: a remark of this project from the q9826j research notes, checked by the 
 
 This statement is not in Lean.
 
-**Example 9.136.5 (alignment for $p = 3$).** Let $p = 3$, $\Gamma = \mathbb{Z} + \mathbb{Z}\sqrt2$ and $\beta_3 = 577 - 408\sqrt2$. This is a unit of norm $577^2 - 2 \cdot 408^2 = 1$, and $0 < \beta_3 < \frac13$. Take $e_k = \beta_3^k$, $l_n = 2 - \beta_3^n$, $\mu = u$ and $m = 1$, with the $c_k$ and the $r_n$ together algebraically independent over $\mathbb{F}_3$. Then $e_k > 3e_{k+1}$, $e_1 < 1 = \nu(\mu) < l_1$, $L_\varrho = 2$ and $L_b = 1$. Since $577 \equiv 1$ and $408 \equiv 0$ modulo $3$, every $\beta_3^n$ lies in the class $(1, 0)$ modulo $3\Gamma$. So $R_A = R_\varrho = \{(1, 0)\}$ and $j_0 = 0$. The choice $j = 0$ gives one class. The choice $j = 1$ gives $R^{(1)} = \{[6]\} = \{0\}$, so the classes $\{(1, 0), 0\}$, with $\kappa_1 = u^{-3}$. The error of part 2 has the value $-3 + 3^{J+1}(1 - \beta_3)$, which is about $5.99$ for $J = 1$. So
+**Example 9.135.5 (alignment for $p = 3$).** Let $p = 3$, $\Gamma = \mathbb{Z} + \mathbb{Z}\sqrt2$ and $\beta_3 = 577 - 408\sqrt2$. This is a unit of norm $577^2 - 2 \cdot 408^2 = 1$, and $0 < \beta_3 < \frac13$. Take $e_k = \beta_3^k$, $l_n = 2 - \beta_3^n$, $\mu = u$ and $m = 1$, with the $c_k$ and the $r_n$ together algebraically independent over $\mathbb{F}_3$. Then $e_k > 3e_{k+1}$, $e_1 < 1 = \nu(\mu) < l_1$, $L_\varrho = 2$ and $L_b = 1$. Since $577 \equiv 1$ and $408 \equiv 0$ modulo $3$, every $\beta_3^n$ lies in the class $(1, 0)$ modulo $3\Gamma$. So $R_A = R_\varrho = \{(1, 0)\}$ and $j_0 = 0$. The choice $j = 0$ gives one class. The choice $j = 1$ gives $R^{(1)} = \{[6]\} = \{0\}$, so the classes $\{(1, 0), 0\}$, with $\kappa_1 = u^{-3}$. The error of part 2 has the value $-3 + 3^{J+1}(1 - \beta_3)$, which is about $5.99$ for $J = 1$. So
 $$w = w_{1,1}(u^{-3}) = (Q^3 - Y) + (1 - u^{-3})R^3, \qquad Q = z_1/u, \quad R = \varphi(Q) - Y,$$
 has an algebraically maximal first level, and $(w, v_1)$ is a presentation of $K'_1$ with an algebraically maximal first entry. Since $p = 3$, this is a statement about presentations only. The exponents of $x_1$ do not coincide, since $\beta_3^k = 3\beta_3^n$ would make $3$ a unit, and $3$ has the norm $9$.
 
@@ -177,7 +177,7 @@ The ball lemma with $\omega_0 = tZ$ and $\omega = \theta$ gives a valued isomorp
 
 The proof of part 3 is the argument of Proposition 9.129.10, part 3, but that proposition is stated only for data of Hahn type, with $z \in H$ (Definition 9.33.45). The data of Theorem 9.53.18 are not of Hahn type: for E2 and E8 with $t = u^{-1}$, the value $\nu(\theta_1) = w/p$ is not in $\Gamma$, so $\theta \notin H$ and $z \notin H$. Section 9.129, open item 2, records this. Part 3 is the analogue, for a separable center, of Proposition 9.126.28, which treats the field $h(K_0(z))$ of Theorem 9.34.8 with a purely inseparable center (see also Proposition 9.126.27, Lemma 9.126.29 and Remark 9.126.30).
 
-**Corollary 9.136.7 (the algebraically maximal bases).** In the situation of Theorem 9.136.6:
+**Corollary 9.135.6 (the algebraically maximal bases).** In the situation of Theorem 9.136.6:
 
 1. $L(\theta)$ and $h(K_0(z))$ are algebraically maximal for E2 and E8 (Corollary 9.129.5), and more generally for every (S1) base with (H2-bc) and (SEP) (Theorem 9.129.3), for every admissible monomial $t$ and with no hypothesis on the coefficients. This rests on Theorem 9.33.36 and Corollary 9.41.5, part 3.
 2. $L(\theta)$ and $h(K_0(z))$ are not algebraically maximal whenever $E$ is not, for example when $(\delta_n)$ has the $p$-adic depth $a \ge 2$ (Theorem 9.132.7, part 2, with $j = 1$).
@@ -191,7 +191,7 @@ This statement is not in Lean.
 
 For E8 with $t = u^{-1}$ the same computation gives $\nu(\theta_1) = w/3$, about $-0.222$, which is at least $-\frac23$. Since $p = 3$ there, part 3 has only the form of a statement about presentations: $(z, Y)$ has an algebraically maximal first entry. Corollary 9.132.3, part 7, showed that the coordinate $v$ of the literal tails of E2 and E8 fails. Corollary 9.136.7 shows that the coordinate $z$ of the same bases does not fail.
 
-**Remark 9.136.8 (the field $E(\theta)$).** By Proposition 9.132.14, part 2, $E(\theta) = h(K_0(\theta_1))$ for E2 and E8. For the bases of Corollary 9.136.7, part 1, $E(\theta)$ is a ramified extension of degree $p$ of the algebraically maximal field $E$ (Proposition 9.53.8). Algebraic maximality does not ascend in general (Remark 9.129.2). So whether $E(\theta)$ is algebraically maximal stays open, also for E2 and E8. For other (S1) bases $E$ itself need not be algebraically maximal. The descent of Lemma 9.129.1 goes only from $E(\theta)$ to $L(\theta)$, and $L(\theta)$ is now known for these bases. So the descent gives nothing new here. Proposition 9.132.14, part 2, shows only that $E(\theta)$ algebraically maximal implies $L(\theta)$ algebraically maximal. The two questions are not known to be equivalent.
+**Remark 9.135.7 (the field $E(\theta)$).** By Proposition 9.132.14, part 2, $E(\theta) = h(K_0(\theta_1))$ for E2 and E8. For the bases of Corollary 9.136.7, part 1, $E(\theta)$ is a ramified extension of degree $p$ of the algebraically maximal field $E$ (Proposition 9.53.8). Algebraic maximality does not ascend in general (Remark 9.129.2). So whether $E(\theta)$ is algebraically maximal stays open, also for E2 and E8. For other (S1) bases $E$ itself need not be algebraically maximal. The descent of Lemma 9.129.1 goes only from $E(\theta)$ to $L(\theta)$, and $L(\theta)$ is now known for these bases. So the descent gives nothing new here. Proposition 9.132.14, part 2, shows only that $E(\theta)$ algebraically maximal implies $L(\theta)$ algebraically maximal. The two questions are not known to be equivalent.
 
 Status: a remark of this project from the q9826j research notes, checked by the referee report on them, with its repair J7 ($E$ is called algebraically maximal only for the bases of Corollary 9.136.7, part 1).
 
@@ -203,7 +203,7 @@ Case (b) is part 3 of Example 9.132.9: $p = 2$, $\Gamma = \mathbb{Z} + \mathbb{Z
 
 We first treat the inseparable half. Theorem 9.57.15 proves it in $Y$-degree at most $1$ for series of irrational breadth. We show that its proof works at every breadth under (GEN).
 
-**Proposition 9.136.9 (the inseparable half at every breadth).** Take the Setting of Part E of Section 9.57, for any $p$: $Y = \sum_nc_nu^{e_n}$ with $c_n \in k^\times$ and $e_n \in \Gamma$ increasing strictly to a real number $\lambda$, and $L = h(K_0(Y))$. Assume (GEN) and $|R| \ge 2$, where $R$ is the set of recurring classes of the $e_n$ modulo $p\Gamma$ and the class $0$ is allowed.
+**Proposition 9.135.8 (the inseparable half at every breadth).** Take the Setting of Part E of Section 9.57, for any $p$: $Y = \sum_nc_nu^{e_n}$ with $c_n \in k^\times$ and $e_n \in \Gamma$ increasing strictly to a real number $\lambda$, and $L = h(K_0(Y))$. Assume (GEN) and $|R| \ge 2$, where $R$ is the set of recurring classes of the $e_n$ modulo $p\Gamma$ and the class $0$ is allowed.
 
 1. The conclusion of Theorem 9.57.15 holds for every $\lambda$, in $\mathbb{Q}\Gamma$ or not. So for every admissible $\Delta$ and every $c \in L_\Delta \setminus L_\Delta^p$ of $Y$-degree at most $1$, the extension $L_\Delta(c^{1/p})/L_\Delta$ is ramified.
 2. If $p = 2$, then $L_\Delta$ has no proper immediate purely inseparable algebraic extension.
@@ -216,13 +216,13 @@ This statement is not in Lean.
 
 (2) For $p = 2$ the $p$-basis $u^{\gamma_1}, \dots, u^{\gamma_r}, Y$ gives every $c \in L_\Delta$ the form $\sum_\tau(a_\tau^2 + b_\tau^2Y)u^{g_\tau}$. So every $c$ has $Y$-degree at most $1$. Let $N$ be a proper immediate purely inseparable algebraic extension of $L_\Delta$. Take $y \in N \setminus L_\Delta$, and let $i \ge 0$ be the largest integer with $x = y^{2^i} \notin L_\Delta$. Then $x^2 \in L_\Delta$, and $c = x^2 \notin L_\Delta^2$. The field $L_\Delta(x)$ lies in $N$, so it is immediate over $L_\Delta$. This contradicts part 1. $\square$
 
-**Remark 9.136.10 (open item 3 of Section 9.57 for $p = 2$).** Let $p = 2$ and $\lambda \notin \mathbb{Q}\Gamma$. Every element of $L_\Delta$ has $Y$-degree at most $1$, so Theorem 9.57.15 already covers every $c$, without (GEN), and the argument of Proposition 9.136.9, part 2, applies. So for $p = 2$ the inseparable half of open item 3 of Section 9.57, in $Y$-degree at least $2$, is empty. Only the Artin-Schreier half and the transcendence of the $W_\rho$ remain there.
+**Remark 9.135.9 (open item 3 of Section 9.57 for $p = 2$).** Let $p = 2$ and $\lambda \notin \mathbb{Q}\Gamma$. Every element of $L_\Delta$ has $Y$-degree at most $1$, so Theorem 9.57.15 already covers every $c$, without (GEN), and the argument of Proposition 9.136.9, part 2, applies. So for $p = 2$ the inseparable half of open item 3 of Section 9.57, in $Y$-degree at least $2$, is empty. Only the Artin-Schreier half and the transcendence of the $W_\rho$ remain there.
 
 Status: a remark of this project from the q9826j research notes, checked by the referee report on them, which found it correct.
 
 This statement is not in Lean.
 
-**Corollary 9.136.11 (case (b) with generic coefficients).** In case (b), assume that the $c_n$ are algebraically independent over $\mathbb{F}_2$. Then $E$ has no proper immediate purely inseparable algebraic extension. So $E$ is algebraically maximal if and only if it has no proper immediate separable algebraic extension.
+**Corollary 9.135.10 (case (b) with generic coefficients).** In case (b), assume that the $c_n$ are algebraically independent over $\mathbb{F}_2$. Then $E$ has no proper immediate purely inseparable algebraic extension. So $E$ is algebraically maximal if and only if it has no proper immediate separable algebraic extension.
 
 Status: a result of this project from the q9826j research notes, checked by the referee report on them, with its repair J8 (the separable half is the analogue of open item 3 of Section 9.57 at $\lambda = \frac12$). The classes were checked by exact computation. The proof in this section has not had an outside reading.
 
@@ -241,7 +241,7 @@ with the basis $(\frac12, \sqrt3)$ of $\Gamma''$. Since $\varphi(\theta) = t^2Z^
 - (T1) $\Lambda_w \in \frac12 + \Gamma$.
 - (T2) For infinitely many $n$, the $\sqrt3$-coordinate of $\Lambda_w - l_n - \frac12 \in \Gamma$ is odd. Equivalently, the gaps $\Lambda_w - l_n$ have a recurring class modulo $2\Gamma''$ other than the class $(1, 0)$ of $\frac12$.
 
-**Theorem 9.136.12 (an aligned tail over case (b)).** Assume (Gen), (T1) and (T2). Put $\kappa = u^{1/2 - \Lambda_w}$, which lies in $K_0$, and for $J \ge 0$
+**Theorem 9.135.11 (an aligned tail over case (b)).** Assume (Gen), (T1) and (T2). Put $\kappa = u^{1/2 - \Lambda_w}$, which lies in $K_0$, and for $J \ge 0$
 $$w_J = Q + (1 - \kappa)\sum_{i=0}^{J}R^{2^i} = \theta + \kappa b + (1 - \kappa)b^{2^{J+1}}.$$
 Then $K' = K_0(w_J, R)$, and $h(K_0(w_J))$ is algebraically maximal for $J$ large. So $K'$ has a presentation with an algebraically maximal first entry.
 
@@ -259,7 +259,7 @@ The ball. We have $w_J - \omega_0 = \theta_1 + (1 - \kappa)b^{2^{J+1}}$. By Theo
 $$\nu((1 - \kappa)b^{2^{J+1}}) = \tfrac12 - \Lambda_w + 2^{J+1}(l_1 - 1),$$
 which is at least $D_0$ for $J$ large, since $l_1 > 1$. The ball lemma with $\omega = w_J$ shows that $h(K_0(w_J))$ is valued-isomorphic to $N$, so it is algebraically maximal. $\square$
 
-**Example 9.136.13 (an aligned tail).** Take $\Lambda_w = \frac32$ and $l_n = \frac32 - \varepsilon_n$ with $\varepsilon_n = \beta^n(1 + 2\sqrt3)/2$. With $\beta^n = a_n + b_n\sqrt3$ as above, $\beta^n(1 + 2\sqrt3) = (a_n + 6b_n) + (2a_n + b_n)\sqrt3$, where $a_n + 6b_n$ is odd and $2a_n + b_n$ is even. So $\varepsilon_n \in \frac12 + \Gamma$ and $l_n \in \Gamma$. The $\varepsilon_n$ decrease strictly to $0$, so the $l_n$ increase strictly to $\frac32$. Also $\beta(1 + 2\sqrt3) = -17 + 10\sqrt3$, so $\varepsilon_1$ is about $0.160$ and $l_1$ is about $1.340$, which is above $1$. (T1) holds. In the basis $(\frac12, \sqrt3)$ the gap $\varepsilon_n$ has the coordinates $(a_n + 6b_n, a_n + b_n/2)$, and $a_n + b_n/2$ is odd. So every $\varepsilon_n$ lies in the class $(1, 1)$, and (T2) holds. No $\varepsilon_n$ equals some $\beta^m/2$, since $1 + 2\sqrt3$ has the norm $-11$ and is not a unit. Here $\kappa = u^{-1}$, and for $J = 0$ the error has the value $-1 + 2(l_1 - 1)$, about $-0.32$, which is at least $-\frac12$. So
+**Example 9.135.12 (an aligned tail).** Take $\Lambda_w = \frac32$ and $l_n = \frac32 - \varepsilon_n$ with $\varepsilon_n = \beta^n(1 + 2\sqrt3)/2$. With $\beta^n = a_n + b_n\sqrt3$ as above, $\beta^n(1 + 2\sqrt3) = (a_n + 6b_n) + (2a_n + b_n)\sqrt3$, where $a_n + 6b_n$ is odd and $2a_n + b_n$ is even. So $\varepsilon_n \in \frac12 + \Gamma$ and $l_n \in \Gamma$. The $\varepsilon_n$ decrease strictly to $0$, so the $l_n$ increase strictly to $\frac32$. Also $\beta(1 + 2\sqrt3) = -17 + 10\sqrt3$, so $\varepsilon_1$ is about $0.160$ and $l_1$ is about $1.340$, which is above $1$. (T1) holds. In the basis $(\frac12, \sqrt3)$ the gap $\varepsilon_n$ has the coordinates $(a_n + 6b_n, a_n + b_n/2)$, and $a_n + b_n/2$ is odd. So every $\varepsilon_n$ lies in the class $(1, 1)$, and (T2) holds. No $\varepsilon_n$ equals some $\beta^m/2$, since $1 + 2\sqrt3$ has the norm $-11$ and is not a unit. Here $\kappa = u^{-1}$, and for $J = 0$ the error has the value $-1 + 2(l_1 - 1)$, about $-0.32$, which is at least $-\frac12$. So
 $$w_0 = z/u + (1 + u^{-1})R$$
 is an explicit coordinate of $K'$ with an algebraically maximal first level.
 
@@ -273,7 +273,7 @@ Scope. The group $\mathbb{Z} + \mathbb{Z}\sqrt3$ lies outside the Setting of Sec
 
 In this part $p = 2$ and $\Gamma = \Gamma_0$. We use the family of Definition 9.106.1: $t_2 = y_0$, $y_n = \sum_{j \ge n}a_j^{1/2^n}u^{\gamma_j/2^n}$, $s_n = a_n^{1/2^n}u^{\gamma_n/2^n}$, $\mu_n = \nu_n - \gamma_n/2^n$, $c_n = b_nu^{\mu_n}$, $t_1 = \sum_nc_ny_n$, $R_N = \sum_{n \ge N}c_ny_n$, $U = K_0(t_2)$ and $F = K_0(t_1, t_2)$. The relation $y_{n-1} = s_{n-1} + y_n^2$ holds for $n \ge 1$. Section 9.106 writes $E$ for $K_0(t_1)$. In this section $E$ is the field $h(B)(Z)$ of Parts C and D, so we write $h(K_0(t_1))$ and do not use the letter $E$ for it. By Corollary 9.106.13, every member $F$ of the family is a field of data of T5-R with $\tau(F) = 2$.
 
-**Proposition 9.136.14 (the first level of $t_1$).** For every member of the family, $h(K_0(t_1))$ is valued-isomorphic over $K_0$ to $h(U)$. So it is not algebraically maximal.
+**Proposition 9.135.13 (the first level of $t_1$).** For every member of the family, $h(K_0(t_1))$ is valued-isomorphic over $K_0$ to $h(U)$. So it is not algebraically maximal.
 
 Status: a result of this project from the q9826j research notes, checked by the referee report on them, with its repair J10: the second claim is Remark 9.132.19, part 1, and only the isomorphism is new. The proof in this section has not had an outside reading.
 
@@ -283,7 +283,7 @@ This statement is not in Lean.
 
 This is consistent with Corollary 9.106.20, which shows that no good pair of a member starts with $K_0(t_1)$ or with $U$. So the coordinates $t_1$ and $t_2$ of $F$ both have first levels that are not algebraically maximal.
 
-**Proposition 9.136.15 (the squares of the blocks).** For every $n \ge 1$,
+**Proposition 9.135.14 (the squares of the blocks).** For every $n \ge 1$,
 $$u^{\mu_{n-1} - 2\mu_n}(c_ny_n)^2 = \frac{b_n^2}{b_{n-1}}\left(c_{n-1}y_{n-1} - c_{n-1}s_{n-1}\right).$$
 So the square of block $n$ of $t_1$ is, up to an element of $K_0$, the multiple $(b_n^2/b_{n-1})u^{2\mu_n - \mu_{n-1}}$ of block $n - 1$.
 
@@ -293,13 +293,13 @@ This statement is not in Lean.
 
 *Proof.* We have $(c_ny_n)^2 = b_n^2u^{2\mu_n}y_n^2$ and $y_n^2 = y_{n-1} - s_{n-1}$. So the left side is $b_n^2u^{\mu_{n-1}}(y_{n-1} - s_{n-1})$, and $u^{\mu_{n-1}} = c_{n-1}/b_{n-1}$. $\square$
 
-**Remark 9.136.16 (a common mechanism, as a heuristic).** In every case of Parts A to D where we find an algebraically maximal first entry, the entry is a combination, with coefficients in $K_0$, of elements of the field whose leading series contains two series that accumulate at the same point with different classes. The second series has one of two sources. It is a Frobenius image $\kappa b^{p^j}$ of a tail $b$ whose coefficients are independent of those of the center, aligned by a monomial $\kappa$ (Theorems 9.136.1, 9.136.3 and 9.136.12). Or it is a tail that already accumulates at the point of the center with another class (Corollaries 9.132.3 and 9.132.5). This much is a summary of what is proved. The rest of this remark is a heuristic, not a proof. One may expect that the one-class obstruction of Proposition 9.132.6 is broken exactly when such a second series exists, and that this needs two things: (i) a second series with independent coefficients that enters additively, and (ii) alignment of the accumulation points modulo $\Gamma$. Only the "if" direction is proved, and only in the listed cases. In case (b), (ii) fails inside $E$, and Theorem 9.136.12 supplies both from an aligned tail. The family seems to fail (i). The $b_n$ are independent, but they enter as block multipliers, not as a separate additive series. The only Frobenius relations in $F$ are the purely inseparable relations $y_{n-1} = s_{n-1} + y_n^2$, and by Proposition 9.136.15 they move block $n$ onto block $n - 1$ with a multiplier that depends on $n$. So no single $\kappa \in K_0$ aligns a Frobenius image of $t_1$ with $t_1$ in all blocks, and the blocks accumulate at the distinct points $e_n$. This does not show that no coordinate of $F$ has an algebraically maximal first level.
+**Remark 9.135.15 (a common mechanism, as a heuristic).** In every case of Parts A to D where we find an algebraically maximal first entry, the entry is a combination, with coefficients in $K_0$, of elements of the field whose leading series contains two series that accumulate at the same point with different classes. The second series has one of two sources. It is a Frobenius image $\kappa b^{p^j}$ of a tail $b$ whose coefficients are independent of those of the center, aligned by a monomial $\kappa$ (Theorems 9.136.1, 9.136.3 and 9.136.12). Or it is a tail that already accumulates at the point of the center with another class (Corollaries 9.132.3 and 9.132.5). This much is a summary of what is proved. The rest of this remark is a heuristic, not a proof. One may expect that the one-class obstruction of Proposition 9.132.6 is broken exactly when such a second series exists, and that this needs two things: (i) a second series with independent coefficients that enters additively, and (ii) alignment of the accumulation points modulo $\Gamma$. Only the "if" direction is proved, and only in the listed cases. In case (b), (ii) fails inside $E$, and Theorem 9.136.12 supplies both from an aligned tail. The family seems to fail (i). The $b_n$ are independent, but they enter as block multipliers, not as a separate additive series. The only Frobenius relations in $F$ are the purely inseparable relations $y_{n-1} = s_{n-1} + y_n^2$, and by Proposition 9.136.15 they move block $n$ onto block $n - 1$ with a multiplier that depends on $n$. So no single $\kappa \in K_0$ aligns a Frobenius image of $t_1$ with $t_1$ in all blocks, and the blocks accumulate at the distinct points $e_n$. This does not show that no coordinate of $F$ has an algebraically maximal first level.
 
 Status: a remark of this project from the q9826j research notes, checked by the referee report on them, with its repair J11: the "exactly when" sentence and the paragraph on the family are labelled as heuristic.
 
 This statement is not in Lean.
 
-**Conjecture 9.136.17 (the coordinates of the family).** For every member $F$ of the family, every coordinate $w$ of $F$ (Definition 9.117.1, part 2) has $h(K_0(w))$ not algebraically maximal.
+**Conjecture 9.135.16 (the coordinates of the family).** For every member $F$ of the family, every coordinate $w$ of $F$ (Definition 9.117.1, part 2) has $h(K_0(w))$ not algebraically maximal.
 
 Status: a conjecture of this project from the q9826j research notes. The referee report on them calls it honestly labelled and plausible, but supported only by Propositions 9.136.14 and 9.136.15 and the heuristic of Remark 9.136.16.
 
@@ -307,7 +307,7 @@ This statement is not in Lean.
 
 The next proposition shows what an algebraically maximal coordinate of a member would mean. Here a member $F$ is the candidate field of (O2) itself, not a base of a step, so the dichotomy of Theorem 9.121.25 does not apply to it directly. Proposition 9.126.21 applies instead.
 
-**Proposition 9.136.18 (an algebraically maximal coordinate of a member).** Let $F$ be a member of the family, and let $w$ be a coordinate of $F$ with $h(K_0(w))$ algebraically maximal. Then $\operatorname{dist}(w, K_0)$ is finite, $w$ has transcendental type over $K_0$, $F$ does not lie in (O2), and $F$ does not lie in cell 4. So $F$ lies in cell 3, and M($F$) holds.
+**Proposition 9.135.17 (an algebraically maximal coordinate of a member).** Let $F$ be a member of the family, and let $w$ be a coordinate of $F$ with $h(K_0(w))$ algebraically maximal. Then $\operatorname{dist}(w, K_0)$ is finite, $w$ has transcendental type over $K_0$, $F$ does not lie in (O2), and $F$ does not lie in cell 4. So $F$ lies in cell 3, and M($F$) holds.
 
 Status: a result of this project from the q9826j research notes, checked by the referee report on them, with its repair J12: the step that makes the distance finite. The proof in this section has not had an outside reading.
 
@@ -315,7 +315,7 @@ This statement is not in Lean.
 
 *Proof.* Let $F = K_0(w, s)$. Since $F$ has transcendence degree $2$ over $K_0$, $w$ is transcendental over $K_0$. Suppose that $\operatorname{dist}(w, K_0) = \infty$. Then $w$ lies in the closure of $K_0$, so $w \in \operatorname{cl}(s)$ (Definition 9.8.1). Lemma 9.8.5 with $(s_1, s_2) = (w, s)$ gives $\tau(F) \le 1$. This is false by Corollary 9.106.13. So $D = \operatorname{dist}(w, K_0)$ is finite. By Theorem 9.37.2, part 1, $w$ has transcendental type over $K_0$. Now apply Proposition 9.126.21 with $\omega_0 = \omega = w \in F \subseteq F^h$. If $F$ lay in (O2), part 2 there would say that $w$ is not a coordinate of $F$, which is false. So $F$ is not in (O2). Part 3 there says that $F$ is not in cell 4. By Corollary 9.106.19, part 3, $F$ lies in cell 3 or in cell 4, so it lies in cell 3. By Theorem 9.106.22, M($F$) holds, since $F$ is not in (O2). $\square$
 
-**Remark 9.136.19 (what the conjecture decides).** Proposition 9.136.18 gives the exact relation between Conjecture 9.136.17 and Question 9.8.26. Let $F$ be a member of the family. If $F$ lies in cell 4, or if $F$ lies in (O2), then Conjecture 9.136.17 holds at $F$. So the conjecture at a member is a necessary condition for that member to answer Question 9.8.26 positively, and also for that member to lie in (O2), which is the subject of Question 9.11.18. Conversely, if the conjecture fails at every member, then no member lies in cell 4 or in (O2), and the family gives no answer to these questions. The conjecture does not decide leaf R-CP1 by itself. A proof of the conjecture would not put any member in cell 4: Corollary 9.106.19, part 3, would still leave each member in cell 3 or cell 4, and some other argument would have to exclude cell 3. A disproof at one member would place that member in cell 3, and it would say nothing about the other members or about fields outside the family. So the conjecture is a test that the family must pass before it can give a field of cell 4. It is not a proof of R-CP1, and it is not a reduction of R-CP1.
+**Remark 9.135.18 (what the conjecture decides).** Proposition 9.136.18 gives the exact relation between Conjecture 9.136.17 and Question 9.8.26. Let $F$ be a member of the family. If $F$ lies in cell 4, or if $F$ lies in (O2), then Conjecture 9.136.17 holds at $F$. So the conjecture at a member is a necessary condition for that member to answer Question 9.8.26 positively, and also for that member to lie in (O2), which is the subject of Question 9.11.18. Conversely, if the conjecture fails at every member, then no member lies in cell 4 or in (O2), and the family gives no answer to these questions. The conjecture does not decide leaf R-CP1 by itself. A proof of the conjecture would not put any member in cell 4: Corollary 9.106.19, part 3, would still leave each member in cell 3 or cell 4, and some other argument would have to exclude cell 3. A disproof at one member would place that member in cell 3, and it would say nothing about the other members or about fields outside the family. So the conjecture is a test that the family must pass before it can give a field of cell 4. It is not a proof of R-CP1, and it is not a reduction of R-CP1.
 
 Status: a remark of this project from the q9826j research notes, checked by the referee report on them, with its repair J12. The notes read the conjecture as consistent with the hope that a member lies in cell 4. We state only the necessary condition that Proposition 9.136.18 proves.
 

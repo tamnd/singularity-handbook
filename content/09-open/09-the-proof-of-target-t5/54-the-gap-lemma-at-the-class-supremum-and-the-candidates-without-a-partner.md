@@ -201,7 +201,7 @@ A consequence. The candidates $W_v$ of Remark 9.43.10 that no tool reaches are n
 
 Under the hypothesis of Proposition 9.54.6 the number $d$ is not arbitrary. It is the distance of the t-coordinate $W_v$ over $N_1$, so Lemma 9.40.5 in $\mathcal{F}_2$ gives $d - \lambda_2 \in \Gamma$. The next example uses this.
 
-**Example 9.54.7 (the independent complements on numbers).** Take the numbers of Example 9.43.11: $p = 2$, $\Gamma = \mathbb{Z} + \mathbb{Z}\sqrt2$, $p\delta_1 = 1$, $p\delta_2 = \sqrt2$ and $\lambda_k = s_g/2 - \delta_k$. Then $\lambda_1 - \lambda_2 = (\sqrt2 - 1)/2 \notin \Gamma$. Let $v \in B_2$ with $N_2 = h(N_1(v))$, and put $d = \operatorname{dist}(v, h(K_0))$. Then $d \in \lambda_2 + \Gamma$, so $d \ne \lambda_1$, and exactly one of $t_1$ and $t_2$ is an independent complement of $W_v$ (Proposition 9.54.6, part 3).
+**Example 9.54.6 (the independent complements on numbers).** Take the numbers of Example 9.43.11: $p = 2$, $\Gamma = \mathbb{Z} + \mathbb{Z}\sqrt2$, $p\delta_1 = 1$, $p\delta_2 = \sqrt2$ and $\lambda_k = s_g/2 - \delta_k$. Then $\lambda_1 - \lambda_2 = (\sqrt2 - 1)/2 \notin \Gamma$. Let $v \in B_2$ with $N_2 = h(N_1(v))$, and put $d = \operatorname{dist}(v, h(K_0))$. Then $d \in \lambda_2 + \Gamma$, so $d \ne \lambda_1$, and exactly one of $t_1$ and $t_2$ is an independent complement of $W_v$ (Proposition 9.54.6, part 3).
 
 1. Let $s_g = -10$, so $\lambda_1 = -11/2$ and $\lambda_2 = -5 - \sqrt2/2$. For $d = \lambda_2 - 3$ the independent complement is $t_1$, and for $d = \lambda_2 + 3$ it is $t_2$. Neither $\lambda_1$ nor $\lambda_2$ lies in $\Gamma$. So, by Proposition 9.54.6, part 5, a step in (D-aa) with these values has no partner $W_v$ with $N_2 = h(N_1(v))$, and no partner $W_v$ with $d \ge \lambda_1$.
 2. Let $s_g = -9$, so $\lambda_1 = -5 \in \Gamma$ and $\lambda_2 = -9/2 - \sqrt2/2 \notin \Gamma$. Here a $W_v$ with $N_2 = h(N_1(v))$ and $d < \lambda_1$ passes the test of part 5, and a $W_v$ with $d > \lambda_1$ fails it.
@@ -210,7 +210,7 @@ Status: an example written for this section. It checks only the arithmetic of th
 
 We turn to separated representatives. Proposition 9.42.16 treats a step $g = D + E$ with $D \in N_1$ and $E \in B_2$ under (SHI) and with no partner at all. Its proof uses only the two standard partners. So it holds under weaker hypotheses. We write the shifts with the opposite sign: $S$ here is $-c$ there.
 
-**Proposition 9.54.8 (separated representatives without a standard partner).** Assume (Ind). Let $\wp(\theta) = g$ be a defect step over $N_2$ in which neither $t_1$ nor $t_2$ is a partner, and let $g = D + E$ with $D \in N_1$ and $E \in B_2$. For $S \in N_1 \cap B_2$ put $D_S = D - S$ and $E_S = E + S$, so that $g = D_S + E_S$.
+**Proposition 9.54.7 (separated representatives without a standard partner).** Assume (Ind). Let $\wp(\theta) = g$ be a defect step over $N_2$ in which neither $t_1$ nor $t_2$ is a partner, and let $g = D + E$ with $D \in N_1$ and $E \in B_2$. For $S \in N_1 \cap B_2$ put $D_S = D - S$ and $E_S = E + S$, so that $g = D_S + E_S$.
 
 1. For every $S$, the classes $[D_S]_{N_1}$ and $[E_S]_{B_2}$ are ramified, with a common largest value $m(S) < s_g$.
 2. The number $m^* = \sup_S m(S)$ satisfies $m^* \le s_g$, and the supremum is not attained.
@@ -234,7 +234,7 @@ The last two results look at the chain of Proposition 9.6.7 and at the route thr
 
 Let $L_i \subseteq L_{i + 1} = L_i(\theta_i)$, with $\wp(\theta_i) = g_i \in L_i$, be a step of the chain of Proposition 9.6.7. A *partner* of the step is an element $z \in L_i$ with $L_{i + 1} = h(k(y, \theta', z))$ for some $\theta'$ with $\theta' - \theta_i \in L_i$. The set $\mathrm{Gen}_y(L_{i + 1})$ is that of Definition 9.28.26, part 1. We also allow the step $N_2 \subseteq N_2(\theta)$ over $N_2$. There we read $k(x)$ in the place of $k(y)$, and $\mathrm{Gen}(N_2(\theta))$ is the set of the $w \in N_2(\theta)$ with $N_2(\theta) = h(k(x, w, w'))$ for some $w' \in N_2(\theta)$.
 
-**Lemma 9.54.9 (generators of $L_{i + 1}$ inside $L_i$).** Let $L_i \subseteq L_{i + 1}$ be a step as above.
+**Lemma 9.54.8 (generators of $L_{i + 1}$ inside $L_i$).** Let $L_i \subseteq L_{i + 1}$ be a step as above.
 
 1. If $z \in L_i$ is a partner, then $z \in \mathrm{Gen}_y(L_{i + 1}) \cap L_i$.
 2. If $\mathrm{Gen}_y(L_{i + 1}) \cap L_i = \emptyset$, then the step has no partner, and both generators of every generating pair of $L_{i + 1}$ lie outside $L_i$.
@@ -259,7 +259,7 @@ The last remark tests a route to T5-HR for $L_s$ that avoids (LD): Kuhlmann's th
 
 Let $L$ be as in Definition 9.1.5, and let $L_s$ be as in Lemma 9.6.6. By Lemma 9.6.6, part 1, $L_s$ is a finite separable extension of $N_2$, so $L_s = N_2(\alpha)$ for a primitive element $\alpha$. Put $M = k(x, t_1, t_2, \alpha)$. Then $L_s = h(M)$, because $h(M)$ is henselian and contains $N_2$ and $\alpha$. The field $M$ has the transcendence degree $2$ over $K_0$. For $u \in L_s$ we put $E_u = h(k(x, u))$ inside $L_s$, and $\mathrm{Gen}_x(L_s)$ is the set of the $u \in L_s$ with $L_s = h(k(x, u, V))$ for some $V \in L_s$.
 
-**Remark 9.54.10 (the route through Kuhlmann's theorem).**
+**Remark 9.54.9 (the route through Kuhlmann's theorem).**
 
 1. (K0) No field $E$ with $K_0 \subseteq E \subseteq L_s$ is tame or separably tame.
 2. (K1) Let $u \in M$ be transcendental over $K_0$. Let $E_u^{ac}$ be an algebraic closure of $E_u$ in $\tilde\Omega$, with the unique extension of $\nu$, and put $F' = E_u^{ac}(t_1, t_2, \alpha)$. Then there is $T \in F'$ with $F' \subseteq h(E_u^{ac}(T))$. In particular $L_s \subseteq h(E_u^{ac}(T))$.

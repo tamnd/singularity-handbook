@@ -260,7 +260,7 @@ $$\rho_{j+1} - \rho_j = \theta_j + \frac{\beta_{j+2}}{Q_{j+1}} - \frac{\beta_{j+
 
 The first fact is that $F_\pi$ is bi-closed, whatever the choices.
 
-**Proposition 9.80.12 ($F_\pi$ is bi-closed).** Keep Setting 9.80.11.
+**Proposition 9.80.11 ($F_\pi$ is bi-closed).** Keep Setting 9.80.11.
 
 1. $t_2 \in P(L')$, so $t_2 \in \operatorname{cl}(t_1)$.
 2. For each $n \ge 1$, $a_n^{Q_n} = r_n(t_1)$, and $w_n = (t_2 - a_n)^{Q_n}$, so $\nu(w_n) = Q_n\rho_{n+1}$. The polynomial $r_n$ lies in $K_0[T]$, it is monic of degree $Q_n/Q_1$, and $r_n = \Lambda_n - c_n$ with $c_n \in K_0$ and the additive polynomial
@@ -284,7 +284,7 @@ So $t_1 \in \operatorname{cl}(t_2)$. With part 1 this gives $F_\pi \subseteq \op
 
 So $F_\pi$ could only be a member of (O1-bi, cont), never a CT field. The next theorem rules this out. The derivative $r_n' = m_{n-1}^{Q_n}$ is exactly the linear term that Corollary 9.80.5 warns about.
 
-**Theorem 9.80.13 ($\partial_1$ is unbounded on $F_\pi$).** Keep Setting 9.80.11, with any $p$ and any admissible choices.
+**Theorem 9.80.12 ($\partial_1$ is unbounded on $F_\pi$).** Keep Setting 9.80.11, with any $p$ and any admissible choices.
 
 1. $V_n > Q_n\theta_n \ge p^n\theta_n$, and $\sup_nV_n = \infty$.
 2. Assume that $t_1$ and $t_2$ are algebraically independent over $K_0$, and let $\partial_1$ be the derivation of $F_\pi$ over $K_0(t_2)$ with $\partial_1t_1 = 1$. Then $w_n \in F_\pi$, $\partial_1w_n = -m_{n-1}^{Q_n}$, and
@@ -313,7 +313,7 @@ Part 3 also gives a second proof of part 2, through Lemma 9.11.11, part 1, when 
 
 Next we give a criterion for $F_\pi$ to be a field of the data of T5-R.
 
-**Proposition 9.80.14 (the transcendence criterion).** Keep Setting 9.80.11.
+**Proposition 9.80.13 (the transcendence criterion).** Keep Setting 9.80.11.
 
 1. $t_2$ is algebraic over $L'$ if and only if $t_2^{p^e} \in L'$ for some $e \ge 0$.
 2. If $t_1 \notin L'^p(x)$, then $t_2$ is transcendental over $L'$. Then $t_1$ and $t_2$ are algebraically independent over $K_0$, and $(x, t_1, t_2)$ are data of T5-R for $F_\pi$.
@@ -337,7 +337,7 @@ The hypothesis of part 2 is about the one-generator field $L' = L_{t_1}$ alone, 
 
 For $p \ge 3$ the same coset argument as in Step 8 of the proof of Theorem 9.71.8 gives more: the separable elements over $L$ are dense in $\hat F_\pi$. This is a second proof of Theorem 9.80.13, part 2, for $p \ge 3$, and it places $F_\pi$ in the Krasner class.
 
-**Proposition 9.80.15 (separable density for $p \ge 3$).** Keep Setting 9.80.11.
+**Proposition 9.80.14 (separable density for $p \ge 3$).** Keep Setting 9.80.11.
 
 1. Let $n \ge 1$ with $V_n > \omega_n$. Then there is $\xi_n \in \hat F_\pi$, separable algebraic over $U$, with $\nu(t_1 - \xi_n) = V_n$ and $\kappa_U(\xi_n) \le \omega_n$. So $\xi_n \in S_L$.
 2. Let the set of $n$ with $V_n > \omega_n$ be infinite, and let $V_n$ be unbounded on it. Then $S_L$ is dense in $\hat F_\pi$. If $t_1$ is transcendental over $L$, then $t_1$ is Krasner approximable over $L$.
@@ -377,7 +377,7 @@ For $p = 2$ the bound $(2^k - 1)/(p^k - 1) \le 1/2$ fails, since the quotient is
 
 We now place $F_\pi$ among the classes of the handbook.
 
-**Corollary 9.80.16 (the place of $F_\pi$).** Keep Setting 9.80.11, let $(x, t_1, t_2)$ be data of T5-R, and let $t_1$ be transcendental over $L$ and $t_2$ transcendental over $L'$.
+**Corollary 9.80.15 (the place of $F_\pi$).** Keep Setting 9.80.11, let $(x, t_1, t_2)$ be data of T5-R, and let $t_1$ be transcendental over $L$ and $t_2$ transcendental over $L'$.
 
 1. The data are bi-closed, $\tau(F_\pi) = 1$, (C) fails, and $\partial_1$ is not continuous.
 2. $(x, t_2, t_1)$ are also data of T5-R. In the order $(t_2, t_1)$, $S_{L'} = L'$ is not dense in $\hat F_\pi$, $t_2$ is not Krasner approximable over $L'$, and $F_\pi$ is not in $\mathcal K_i$ and not in (O1-K).
@@ -410,7 +410,7 @@ So $F_\pi$, if it lies in (O), is a test field for (N2-K) in one order only. The
 
 ### Part F. The routes and the open question
 
-**Remark 9.80.17 (the status of four routes to (CT$_{bi}$)).**
+**Remark 9.80.16 (the status of four routes to (CT$_{bi}$)).**
 
 1. Route (a): from full $p$-degree and continuity to a datum of Theorem 9.4.6. The invariants that this route can use are the same for all henselian presentations of $F^h$ (Lemma 9.73.5, parts 1 and 3) and do not change across the closure operator (Proposition 9.71.4). By Proposition 9.80.9, a non-oblique datum with $b \notin \operatorname{cl}(\emptyset)$ is an exchange failure inside $F$, and these invariants do not see such a failure. So we regard the route as closed in its non-oblique form. This is a heuristic, not a theorem. Two branches stay open: oblique data, which are the only data on cl-rigid fields (Proposition 9.69.7, part 2), and non-oblique data with $b \in \operatorname{cl}(\emptyset)$, where $F \subseteq \operatorname{cl}(\eta)$ (Proposition 9.80.9, part 4).
 2. Route (b): the Frobenius case of Temkin's theorem (Proposition 9.73.9, relative to Volume 5, Theorem 4.1.1 [Tem13]). Frobenius roots of $F$ give no new case (Proposition 9.80.10). The route stops at the descent along a purely inseparable step that is not dense, as in the paragraph after Proposition 9.73.9. The completion of the lower field has full $p$-degree again. We regard the route as blocked at this step. This is a heuristic.
@@ -421,7 +421,7 @@ Status: a remark of this project from the ctbi research notes, checked by the re
 
 This statement is not in Lean.
 
-**Question 9.80.18 ((CT$_{bi}$) and the mutual pair).**
+**Question 9.80.17 ((CT$_{bi}$) and the mutual pair).**
 
 1. Does (CT$_{bi}$) hold?
 2. Is there a field of the data of T5-R with $t_1 \in P(L_{t_2})$ transcendental over $L_{t_2}$ and $t_2 \in P(L_{t_1})$ transcendental over $L_{t_1}$? As first proved, Proposition 9.80.7, part 1, said that such a field would answer the third part of Question 9.11.21 in the positive. That proof used Proposition 9.80.6, part 3, which is false in general.

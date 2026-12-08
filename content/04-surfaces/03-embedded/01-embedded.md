@@ -200,7 +200,7 @@ The first component is the exceptional curve. The others are the strict transfor
 $$F = \Bigl(\prod_{a_i/x \notin Q} (a_i/x)^{e_i}\Bigr) \cdot x^{e_1 + \dots + e_r} \prod_{a_i/x \in Q} (a_i/x)^{e_i},$$
 that is, a unit times the total transform of the blowup germ.
 
-**Lemma 1.** Let $R$, $\mathfrak{m} = (x, y)$, $B$ and $Q$ be as above, and let $a \in \mathfrak{m} \setminus \mathfrak{m}^2$ with $a/x \in Q$.
+**Lemma 3.1.9.** Let $R$, $\mathfrak{m} = (x, y)$, $B$ and $Q$ be as above, and let $a \in \mathfrak{m} \setminus \mathfrak{m}^2$ with $a/x \in Q$.
 
 1. $\mathfrak{m} = (x, a)$.
 2. $B_Q$ is a regular local ring of dimension 2, and $Q = (x, a/x)$.
@@ -215,7 +215,7 @@ that is, a unit times the total transform of the blowup germ.
 
 4. By part 1 we can take $y = a$, and then $t = a/x$. This is the drop of the contact of Step 3, the equality of `Singularity.Algebra.blowupChart_atPrime_contact_add_one`. $\square$
 
-**Lemma 2.** Assume that the germ does not have simple normal crossings. Then $\mu$ of the blowup germ at $Q$ is less than $\mu$ of the germ.
+**Lemma 3.1.10.** Assume that the germ does not have simple normal crossings. Then $\mu$ of the blowup germ at $Q$ is less than $\mu$ of the germ.
 
 *Proof.* By Lemma 1, part 2, the blowup germ is again a curve germ: $B_Q$ is regular of dimension 2, and $x$ and each $a_i/x$ through $Q$ are part of a regular system of parameters, so they do not lie in $\mathfrak{m}_{B_Q}^2$. Let $s$ be the number of strict transforms through $Q$.
 
@@ -223,7 +223,7 @@ If $s \le 1$, then the blowup germ has at most two components. If it has two, $x
 
 If $s \ge 2$, the pairs of components of the blowup germ are of two kinds. A pair $x, a_i/x$ has contact 1 by Lemma 1, part 3, so it adds 0 to the new $\tau$. A pair $a_i/x, a_j/x$ has contact $\ell(a_i, a_j) - 1$ by Lemma 1, part 4. This contact is at least 1, so $\ell(a_i, a_j) \ge 2$ and the term of the pair goes down by exactly 1. The pairs with $a_i/x \notin Q$ or $a_j/x \notin Q$ disappear, and their terms in $\tau$ are at least 0. Since $s \ge 2$, there is at least one pair of the second kind. Thus the new $\tau$ is at most $\tau - 1$, and the new $\mu$ is at most $\tau < \mu$. $\square$
 
-**Proposition 3 (Steps 3 and 4).** Let $G_0$ be a curve germ, and let $G_0, G_1, G_2, \dots$ be a sequence in which $G_{i+1}$ is the blowup germ of $G_i$ at a closed point of the exceptional curve, as long as $G_i$ does not have simple normal crossings. Then the sequence stops after at most $\mu(G_0)$ blowups, at a germ $G_n$ with simple normal crossings. The image of the total transform of $G_0$ in the local ring of $G_n$ is a unit times $a^e$ or $a^e b^f$, where $a$, or $a$ and $b$, are part of a regular system of parameters, or it is a unit.
+**Proposition 3.1.11 (Steps 3 and 4).** Let $G_0$ be a curve germ, and let $G_0, G_1, G_2, \dots$ be a sequence in which $G_{i+1}$ is the blowup germ of $G_i$ at a closed point of the exceptional curve, as long as $G_i$ does not have simple normal crossings. Then the sequence stops after at most $\mu(G_0)$ blowups, at a germ $G_n$ with simple normal crossings. The image of the total transform of $G_0$ in the local ring of $G_n$ is a unit times $a^e$ or $a^e b^f$, where $a$, or $a$ and $b$, are part of a regular system of parameters, or it is a unit.
 
 *Proof.* The relation "$G'$ is the blowup germ of $G$ at a closed point of $E$, and $G$ does not have simple normal crossings" is contained in the relation $\mu(G') < \mu(G)$, by Lemma 2. The relation $<$ on $\mathbb{N}$ is well founded, so this relation is well founded too, and we can use well-founded induction on $\mu$. If $G$ has simple normal crossings, there is nothing to do. Otherwise each blowup germ $G'$ of $G$ has $\mu(G') \le \mu(G) - 1$, and by induction each sequence that starts at $G'$ stops after at most $\mu(G')$ blowups. So each sequence that starts at $G$ stops after at most $\mu(G)$ blowups. For the total transform, the image of $F$ in the local ring of each blowup germ is a unit times its total transform, as shown above. Compose these maps along the sequence, and use the form of $F$ for a germ with simple normal crossings. $\square$
 
@@ -242,7 +242,7 @@ Lean: `Singularity.Algebra.SurfaceGerm` (the curve germ), `Singularity.Algebra.c
 
 *The local rings of the germs are the stalks of the blowup.* Proposition 3 works with the ring $B_Q$, the localization of the chart $B = R[\mathfrak{m}/x]$ at $Q$. Steps 3 and 4 on the surface use the local ring of the blown up surface at a point of $E$. We now show that the two rings are the same, with the same maps from $R$. Then we state the result of the induction in the form of Definition 3.1.2 at each point. This is the link between the algebra of Proposition 3 and the geometry of the blowup.
 
-**Proposition 4 (the stalks of the blowup).** Let $A$ be a ring, let $I \subseteq A$ be an ideal, and let $\pi : X' = \operatorname{Proj} S \to \operatorname{Spec} A$ be the blowup along $I$. Let $x \in I$, let $j_x : \operatorname{Spec} A[I/x] \to X'$ be the chart of $x$, let $P$ be a prime ideal of $A[I/x]$, and let $p = j_x(P)$.
+**Proposition 3.1.12 (the stalks of the blowup).** Let $A$ be a ring, let $I \subseteq A$ be an ideal, and let $\pi : X' = \operatorname{Proj} S \to \operatorname{Spec} A$ be the blowup along $I$. Let $x \in I$, let $j_x : \operatorname{Spec} A[I/x] \to X'$ be the chart of $x$, let $P$ be a prime ideal of $A[I/x]$, and let $p = j_x(P)$.
 
 1. The chart $j_x$ gives an isomorphism of rings $\mathcal{O}_{X',p} \cong A[I/x]_P$. Under this isomorphism, the image of $a \in A$ in $\mathcal{O}_{X',p}$ goes to the image of $a$ in $A[I/x]_P$.
 2. If $p$ is a closed point of $X'$, then $P$ is a maximal ideal of $A[I/x]$.
@@ -253,7 +253,7 @@ Lean: `Singularity.Algebra.SurfaceGerm` (the curve germ), `Singularity.Algebra.c
 
 Not every point of $E$ is closed. For example, the prime $xB$ of $B = R[\mathfrak{m}/x]$ is a point of $E$ that is not closed (Exercise 10). Proposition 4 only uses that the chart is an open immersion, so it holds for every chart of every blowup of an affine scheme.
 
-**Corollary 5 (node SG0000000V at the points of $E$).** Let $G$ be a curve germ on a regular local ring $R$ of dimension 2, and let $X' = \operatorname{Proj} S \to \operatorname{Spec} R$ be the blowup at $\mathfrak{m}$.
+**Corollary 3.1.13 (node SG0000000V at the points of $E$).** Let $G$ be a curve germ on a regular local ring $R$ of dimension 2, and let $X' = \operatorname{Proj} S \to \operatorname{Spec} R$ be the blowup at $\mathfrak{m}$.
 
 1. Let $q$ be a closed point of $X'$ in $E$. Then there is a blowup germ $G'$ of $G$ at a closed point of $E$ and an isomorphism of rings $\mathcal{O}_{X',q} \cong R'$, where $R'$ is the local ring of $G'$. Under this isomorphism, the image of the total transform $F$ of $G$ in $\mathcal{O}_{X',q}$ goes to a unit times the total transform of $G'$.
 2. Let $G_0, G_1, G_2, \dots$ be curve germs, on the rings $R_0, R_1, R_2, \dots$, such that each $G_{i+1}$ is obtained from $G_i$ as in part 1, at a closed point $q_i$ of the exceptional curve of the blowup $X'_i$ of $\operatorname{Spec} R_i$ at its closed point. Then there is an $n \le \mu(G_0)$ such that $G_n$ has simple normal crossings. Let $a_1, \dots, a_r$ be the components of $G_n$. Then the ideal $(a_1 \cdots a_r)$ of $R_n$ is generated by the product of some members of a regular system of parameters of $R_n$. If $n \ge 1$, the same holds in the stalk $\mathcal{O}_{X'_{n-1}, q_{n-1}}$ for the inverse image of $a_1 \cdots a_r$.
@@ -275,7 +275,7 @@ So at $p_2$ one more blowup is needed, as in the worked example, and at all othe
 Lean: `Singularity.Algebra.blowupSchemeStalkIso`, `Singularity.Algebra.blowupSchemeStalkEquiv` and `Singularity.Algebra.blowupSchemeStalkEquiv_toStalk` (Proposition 4, part 1, for every ring $A$ and ideal $I$), `Singularity.Algebra.blowupSchemeToStalk` (the map from $A$ to the stalk), `Singularity.Algebra.isMaximal_of_isClosed_singleton_blowupSchemeChartι` (Proposition 4, part 2), `Singularity.Algebra.SurfaceGerm.exists_stalk` (Corollary 5, part 1), `Singularity.Algebra.SurfaceGerm.IsStalkBlowupOf`, `Singularity.Algebra.SurfaceGerm.exists_isStalkBlowupOf` and `Singularity.Algebra.SurfaceGerm.measure_lt_of_isStalkBlowupOf` (the step of the chain in part 2), `Singularity.IsSncAt.map_ringEquiv`, `Singularity.Algebra.SurfaceGerm.reducedTotal`, `Singularity.Algebra.SurfaceGerm.isSncAt_reducedTotal` and `Singularity.Algebra.SurfaceGerm.exists_isSncAt_of_chain` (Corollary 5, part 2, with the condition `Singularity.IsSncAt` of node SG0000000V). The blowup of a surface that is not affine, the comparison of its local rings with the stalks of the blowup of $\operatorname{Spec} \mathcal{O}_{S,P}$, the finiteness of the set of points without simple normal crossings, and the conclusion that $D_n$ is a divisor with simple normal crossings in the sense of `Singularity.IsSncDivisor` are not in Lean yet.
 
 
-**Corollary 3.1.9.** Let $C \subseteq S$ and $P$ be as above. Run Step 1 of the proof only at $P$ and at the points over $P$. Then $\delta_P(C) = \sum_Q m_Q(m_Q - 1)/2$, where $Q$ runs over the centers of the blowups, and $m_Q$ is the multiplicity of the strict transform of $C$ at $Q$.
+**Corollary 3.1.14.** Let $C \subseteq S$ and $P$ be as above. Run Step 1 of the proof only at $P$ and at the points over $P$. Then $\delta_P(C) = \sum_Q m_Q(m_Q - 1)/2$, where $Q$ runs over the centers of the blowups, and $m_Q$ is the multiplicity of the strict transform of $C$ at $Q$.
 
 Lean: `Singularity.delta_eq_sum_add`, `Singularity.delta_eq_sum_of_blowups`, `Singularity.cuspPair_delta` (with Lemma 3.1.7 (5) as a hypothesis), `Singularity.length_quotient_eq_sum_choose_add`, `Singularity.length_quotient_eq_sum_of_blowups` (the formula for lengths, for a chain of submodules whose steps have length $m_Q(m_Q - 1)/2$).
 
@@ -283,7 +283,7 @@ Lean: `Singularity.delta_eq_sum_add`, `Singularity.delta_eq_sum_of_blowups`, `Si
 
 The cusp of Section 1.1 is the simplest case. There $m = 2$ and $\delta = 1$, one blowup makes the curve regular, and two more blowups give simple normal crossings. Example 3.1.11 below gives this run in full. Example 3.1.10 is a longer run of the same kind.
 
-**Example 3.1.10.** Let $k$ be an algebraically closed field of any characteristic. Let $C_1 = V(y^2 - x^3)$ and $C_2 = V(y^2 - x^5)$, and let $C = C_1 \cup C_2 = V(f)$ with $f = (y^2 - x^3)(y^2 - x^5)$. Let $S = \mathbb{A}^2_k \setminus V(1 - x^2)$.
+**Example 3.1.15.** Let $k$ be an algebraically closed field of any characteristic. Let $C_1 = V(y^2 - x^3)$ and $C_2 = V(y^2 - x^5)$, and let $C = C_1 \cup C_2 = V(f)$ with $f = (y^2 - x^3)(y^2 - x^5)$. Let $S = \mathbb{A}^2_k \setminus V(1 - x^2)$.
 
 1. In $S$ the curve $C$ is regular outside the origin, and $C_1 \cap C_2$ is the origin. At the origin $m = 4$ and $\delta = 9$.
 2. Two blowups make the strict transform regular. Three more blowups give simple normal crossings. Thus the process of the proof of Theorem 3.1.8 uses five blowups, and each of them is at a point where the conditions fail.
@@ -334,7 +334,7 @@ The values agree with the count of the blowups. A blowup at a point of a regular
 
 We use three facts in the proofs. First, let $s, t$ be the variables of a polynomial ring $k[s, t]$ over a field. The local ring at the origin is regular of dimension 2 with maximal ideal $(s, t)$, so $s, t$ is a regular system of parameters there. Second, by the last paragraph of the proof of Theorem 3.1.8, at a point on exactly one regular component, the local equation of the component is part of a regular system of parameters. Third, a regular local ring of dimension 2 has regular systems of parameters with exactly two members. So three components through one point never satisfy Definition 3.1.2. As in Example 1.1.13, part 2, if the pullback of a polynomial $g$ to a chart is $s^e h$, where $s$ is a prime element that is the equation of the new exceptional curve and $s \nmid h$, then the strict transform of $V(g)$ in the chart is $V(h)$. If the pullback is $s^e$ times a unit, the strict transform does not meet the chart.
 
-**Example 3.1.11 (the cusp).** Let $k$ be a field of any characteristic, let $f = y^2 - x^3$, let $S_0 = \mathbb{A}^2_k$, let $C = V(f)$, and let $p_0$ be the origin. Let $S_1 \to S_0$ be the blowup at $p_0$, let $S_2 \to S_1$ be the blowup at the point $p_1$ of part 2, and let $S_3 \to S_2$ be the blowup at the point $p_2$ of part 3. Let $E_i$ be the exceptional curve of $S_i \to S_{i-1}$. We use the same name $E_i$ for its strict transforms in $S_j$ for $j > i$, and $C_i$ is the strict transform of $C$ in $S_i$.
+**Example 3.1.16 (the cusp).** Let $k$ be a field of any characteristic, let $f = y^2 - x^3$, let $S_0 = \mathbb{A}^2_k$, let $C = V(f)$, and let $p_0$ be the origin. Let $S_1 \to S_0$ be the blowup at $p_0$, let $S_2 \to S_1$ be the blowup at the point $p_1$ of part 2, and let $S_3 \to S_2$ be the blowup at the point $p_2$ of part 3. Let $E_i$ be the exceptional curve of $S_i \to S_{i-1}$. We use the same name $E_i$ for its strict transforms in $S_j$ for $j > i$, and $C_i$ is the strict transform of $C$ in $S_i$.
 
 1. The curve $C$ is regular outside $p_0$, and its multiplicity at $p_0$ is 2. If $k$ is algebraically closed, then $\delta_{p_0}(C) = 1$.
 2. In the chart $\operatorname{Spec} k[x, y_1]$ of $S_1$, with $y = x y_1$, we have $f = x^2 (y_1^2 - x)$. The curve $C_1 = V(y_1^2 - x)$ is regular. It meets $E_1 = V(x)$ only at the origin $p_1$ of this chart, with contact $\ell_{p_1} = 2$. On $S_1$ we have $\operatorname{div}(f) = C_1 + 2E_1$, and this divisor does not have simple normal crossings at $p_1$.
@@ -374,7 +374,7 @@ So $E_1 \cdot E_1 = -3$, $E_2 \cdot E_2 = -2$ and $E_3 \cdot E_3 = -1$. $\square
 
 The coefficients $2, 3, 6$ follow the rule of Example 3.1.10, part 4. The first center $p_0$ is a point of multiplicity 2 of $C$, so $E_1$ gets $2$. The point $p_1$ lies on $E_1$ and on the regular curve $C_1$, so $E_2$ gets $2 + 1 = 3$. The point $p_2$ lies on $E_1$, $E_2$ and $C_2$, so $E_3$ gets $2 + 3 + 1 = 6$. The self-intersections agree with the count of the blowups after Example 3.1.10: $E_1$ contains $p_1$ and $p_2$, so it ends with $-1 - 2 = -3$, and $E_2$ contains $p_2$, so it ends with $-2$. The dual graph is the chain $E_1, E_3, E_2$, and $C_3$ meets the middle curve $E_3$.
 
-**Example 3.1.12 (the node).** Let $k$ be a field of characteristic different from 2, let $g = y^2 - x^2(x + 1) = y^2 - x^2 - x^3$, let $N = V(g) \subseteq \mathbb{A}^2_k$, and let $p_0$ be the origin. Let $S_1 \to \mathbb{A}^2_k$ be the blowup at $p_0$, with exceptional curve $E$, and let $N'$ be the strict transform of $N$.
+**Example 3.1.17 (the node).** Let $k$ be a field of characteristic different from 2, let $g = y^2 - x^2(x + 1) = y^2 - x^2 - x^3$, let $N = V(g) \subseteq \mathbb{A}^2_k$, and let $p_0$ be the origin. Let $S_1 \to \mathbb{A}^2_k$ be the blowup at $p_0$, with exceptional curve $E$, and let $N'$ be the strict transform of $N$.
 
 1. The curve $N$ is regular outside $p_0$, and its multiplicity at $p_0$ is 2. Its tangent cone at $p_0$ is the pair of distinct lines $V(y - x)$ and $V(y + x)$.
 2. In the chart $\operatorname{Spec} k[x, y_1]$, with $y = x y_1$, we have $g = x^2(y_1^2 - 1 - x)$. The curve $N' = V(y_1^2 - 1 - x)$ is regular, and it meets $E = V(x)$ at the two points $(x, y_1) = (0, 1)$ and $(0, -1)$, transversally at each.

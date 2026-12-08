@@ -42,7 +42,7 @@ The condition O5. O5 is the converse transfer, item 4 of "What stays open" in Se
 
 A captured root has a depth and a conjugate distance. Krasner approximability asks only that the depth beats the conjugate distance. The proofs of Part F need a little more room, so we measure the gap.
 
-**Definition 9.135.1 ($s$-Krasner elements).** Let $B$ be complete, let $s \ge 0$, and let $t \in \mathbb{M}$ be transcendental over $B$. Then $t$ is *$s$-Krasner* over $B$ if it has captured roots $\alpha$ over $B$ of unbounded depth $\gamma$ with $\gamma - \kappa_B(\alpha) > s$. It is *uniformly Krasner* over $B$ if it is $s$-Krasner for some $s > 0$.
+**Definition 9.134.1 ($s$-Krasner elements).** Let $B$ be complete, let $s \ge 0$, and let $t \in \mathbb{M}$ be transcendental over $B$. Then $t$ is *$s$-Krasner* over $B$ if it has captured roots $\alpha$ over $B$ of unbounded depth $\gamma$ with $\gamma - \kappa_B(\alpha) > s$. It is *uniformly Krasner* over $B$ if it is $s$-Krasner for some $s > 0$.
 
 Status: a definition of this project from the cp3ac research notes, checked by the referee report on them.
 
@@ -50,7 +50,7 @@ This statement is not in Lean.
 
 So $t$ is $0$-Krasner if and only if it is Krasner approximable. An $s$-Krasner element lies in $C_B$.
 
-**Lemma 9.135.2 (the level form).** Let $B$ be complete, let $t \in C_B$ be transcendental over $B$, and let $s \ge 0$. Then $t$ is $s$-Krasner over $B$ if and only if for unboundedly many real $D$ there is $a \in M^t_D$ with $\nu(t - a) > D + s$.
+**Lemma 9.134.2 (the level form).** Let $B$ be complete, let $t \in C_B$ be transcendental over $B$, and let $s \ge 0$. Then $t$ is $s$-Krasner over $B$ if and only if for unboundedly many real $D$ there is $a \in M^t_D$ with $\nu(t - a) > D + s$.
 
 Status: a result of this project from the cp3ac research notes, checked by the referee report on them, which found it correct.
 
@@ -62,7 +62,7 @@ since $\hat\sigma$ is an isometry. So $\sigma\alpha = \alpha$, and $\alpha \in M
 
 "If". Let $a \in M^t_D$ with $\nu(t - a) > D + s$. Then $a \in B^{sep}$. If $\sigma \in G_B$ moves $a$, then $\sigma \notin H^t_D$, so $d_t(\sigma) < D$. In $\sigma a - a = (\sigma a - \hat\sigma t) + (\hat\sigma t - t) + (t - a)$ the two outer terms have value $\nu(t - a) > D$, and the middle term has value $d_t(\sigma) < D$. So $\nu(\sigma a - a) = d_t(\sigma) < D$. Hence $\kappa_B(a) < D < \nu(t - a) - s$, and $a$ is a captured root of depth greater than $D + s$ with gap greater than $s$. $\square$
 
-**Lemma 9.135.3 (affine maps and Frobenius).** Let $B$ be complete, and let $t \in C_B$ be transcendental over $B$.
+**Lemma 9.134.3 (affine maps and Frobenius).** Let $B$ be complete, and let $t \in C_B$ be transcendental over $B$.
 
 1. For $c \in B^\times$ and $b \in B$, $t$ is $s$-Krasner over $B$ if and only if $ct + b$ is.
 2. $d_{t^p} = p\,d_t$. So $H^{t^p}_D = H^t_{D/p}$ and $M^{t^p}_D = M^t_{D/p}$. If $t$ is $s$-Krasner over $B$, then $t^p$ is $ps$-Krasner over $B$. In particular, if $t$ is Krasner approximable over $B$, then so is $t^p$.
@@ -73,7 +73,7 @@ This statement is not in Lean.
 
 *Proof.* (1) The map $\alpha \mapsto c\alpha + b$ sends captured roots of $t$ to captured roots of $ct + b$. It adds $\nu(c)$ to the depth and to the conjugate distance, so it keeps the gap. The inverse map does the same. (2) $\hat\sigma(t^p) - t^p = (\hat\sigma t - t)^p$, so $d_{t^p} = p\,d_t$, and the two equalities follow. If $a \in M^t_D$ has $\nu(t - a) > D + s$, then $a^p \in M^t_D = M^{t^p}_{pD}$ and $\nu(t^p - a^p) = p\,\nu(t - a) > pD + ps$. Lemma 9.135.2 applies to $t^p$. $\square$
 
-**Lemma 9.135.4 (ascent and two descents).** Let $B$ be complete, let $t \in C_B$ be transcendental over $B$, and let $B'/B$ be a finite extension inside $B^{sep}$. Then $B'$ is complete, and:
+**Lemma 9.134.4 (ascent and two descents).** Let $B$ be complete, let $t \in C_B$ be transcendental over $B$, and let $B'/B$ be a finite extension inside $B^{sep}$. Then $B'$ is complete, and:
 
 1. (ascent) $\kappa_{B'}(\alpha) \le \kappa_B(\alpha)$ for every $\alpha \in B^{sep}$. So if $t$ is $s$-Krasner over $B$, then $t$ is $s$-Krasner over $B'$.
 2. (descent when the levels see $B'$) If $H^t_{D_0} \subseteq G_{B'}$ for some $D_0$, then $t$ is Krasner approximable over $B$ if and only if it is Krasner approximable over $B'$.
@@ -97,7 +97,7 @@ Part 1 is uniform, but part 3 is not. The average keeps the depth $D$ and loses 
 
 In the attained case the stabilizer $T$ of $g(v)$ moves $v$. A captured root $\alpha$ of $v$ gives the root $g(\alpha)$ of $g(v)$, but the conjugates of $g(\alpha)$ can come too close. The first lemma decides when this happens, root by root.
 
-**Lemma 9.135.5 (the additive partner criterion).** Let $B$ be a subfield of $\mathbb{M}$, and let $g \in B[X]$ be additive with $e_0 \ne 0$ and kernel $V$. Let $v \in \mathbb{M}$, let $\alpha \in \mathbb{M}$ be separable algebraic over $B$, and assume that $R_V < \gamma = \nu(v - \alpha) < \infty$.
+**Lemma 9.134.5 (the additive partner criterion).** Let $B$ be a subfield of $\mathbb{M}$, and let $g \in B[X]$ be additive with $e_0 \ne 0$ and kernel $V$. Let $v \in \mathbb{M}$, let $\alpha \in \mathbb{M}$ be separable algebraic over $B$, and assume that $R_V < \gamma = \nu(v - \alpha) < \infty$.
 
 1. $g = e_{\rm top}\prod_{r' \in V}(X - r')$ and $e_0 = e_{\rm top}\prod_{r' \ne 0}(-r')$. For every $\delta \in \mathbb{M}$ with $\nu(\delta) > R_V$, $\nu(g(\delta)) = \nu(e_0) + \nu(\delta)$. In particular $\nu(g(v) - g(\alpha)) = \nu(e_0) + \gamma$.
 2. The conjugates of $g(\alpha)$ over $B$ are the elements $g(\alpha')$, for the conjugates $\alpha'$ of $\alpha$. We have $g(\alpha') = g(\alpha)$ if and only if $\Delta = \alpha' - \alpha \in V$. If $\Delta \notin V$, then $\nu(g(\alpha') - g(\alpha)) \le \nu(e_0) + m_V(\Delta)$.
@@ -117,7 +117,7 @@ Since $V$ is a group, the last sum is $\sum_{r'' \ne 0}\nu(r'')$. By part 1 the 
 
 Lemma 9.135.5 needs no capture hypothesis on $\alpha$, and it holds for every $p$ and every additive separable $g$. Proposition 9.119.21, part 2, is the case $p = 2$ with $V = \{0, \rho\}$ for a captured $\alpha$.
 
-**Lemma 9.135.6 (Artin-Schreier roots are at negative distance).** Let $B$ be a henselian subfield of $\mathbb{M}$ with $k \subseteq B$ and residue field $k$. Let $a \in B$, and let $\theta \notin B$ be a root of $Y^p - Y - a$. Then $\nu(\theta - b) < 0$ for every $b \in B$. So $\operatorname{dist}(\theta, B) \le 0$, and the value $0$ is never attained.
+**Lemma 9.134.6 (Artin-Schreier roots are at negative distance).** Let $B$ be a henselian subfield of $\mathbb{M}$ with $k \subseteq B$ and residue field $k$. Let $a \in B$, and let $\theta \notin B$ be a root of $Y^p - Y - a$. Then $\nu(\theta - b) < 0$ for every $b \in B$. So $\operatorname{dist}(\theta, B) \le 0$, and the value $0$ is never attained.
 
 Status: a result of this project from the cp3ab research notes, checked by the referee report on them, which found it correct.
 
@@ -135,7 +135,7 @@ Setting of designs. Let $B$ be complete. Fix the following data.
 
 Put $v = \sum_nc_n\theta'_n$, which lies in $C_B$, and $\Phi = \{\sum_ni_nc_n : i \in \mathbb F_p^{\mathbb N}\} \subseteq B$. We call $v$ a *design element* over $B$. The values $\omega_n$ play the role of the $w_n$ of Definition 9.105.30. Here (AS2) is not assumed, and the base need not be of the form $L$.
 
-**Lemma 9.135.7 (the facts of a design).** In the Setting of designs:
+**Lemma 9.134.7 (the facts of a design).** In the Setting of designs:
 
 0. $\omega_n \to \infty$.
 1. For $\sigma \in G_B$ there is a vector $i(\sigma) \in \mathbb F_p^{\mathbb N}$ with $\sigma\theta_n = \theta_n + i_n(\sigma)$ for all $n$. Every vector occurs.
@@ -162,7 +162,7 @@ This statement is not in Lean.
 
 For Theorem 9.135.8 we need some bookkeeping. In part 4, for $r \in V \setminus W$ put $R_r = \sup\{\nu(r - \varphi) : \varphi \in \Phi\}$. It is finite, since $\Phi$ is closed and $r \notin \Phi$. Put $R_* = \max(R_V, \max_{r \in V \setminus W}R_r)$. Fix a basis $r_1, \dots, r_d$ of $W$, with $r_j = \sum_ne^{(j)}_nc_n$. The vectors $e^{(j)}$ are linearly independent, by the injectivity in part 2. For a set $J_0 = \{m_1 < \dots < m_d\}$ of indices let $\mathcal E_{J_0}$ be the $d \times d$ matrix over $\mathbb F_p$ with entries $(\mathcal E_{J_0})_{lj} = e^{(j)}_{m_l}$. Some $J_0$ makes $\mathcal E_{J_0}$ invertible. When it is invertible, let $\varepsilon(J_0)$ be the least value of $\operatorname{dist}(\xi, B)$ over the nonzero $\mathbb F_p$-combinations $\xi$ of $\theta_{m_1}, \dots, \theta_{m_d}$. Such a $\xi$ is a root of $\wp(Y) = b$ for some $b \in B \setminus \wp(B)$, by (D1), so $\varepsilon(J_0)$ is finite (Lemma 9.105.32, part 3). If $W = 0$, then $J_0 = \emptyset$ and $\varepsilon(\emptyset) = \infty$.
 
-**Theorem 9.135.8 (O5 for design elements with a depth margin).** In the Setting of designs, let $g$, $V$, $W$ and $T$ be as in Lemma 9.135.7, part 4. Suppose that there are infinitely many $N$ with a set $J_0 \subseteq \{1, \dots, N\}$ such that $\mathcal E_{J_0}$ is invertible and
+**Theorem 9.134.8 (O5 for design elements with a depth margin).** In the Setting of designs, let $g$, $V$, $W$ and $T$ be as in Lemma 9.135.7, part 4. Suppose that there are infinitely many $N$ with a set $J_0 \subseteq \{1, \dots, N\}$ such that $\mathcal E_{J_0}$ is invertible and
 
 - (M1) $\inf_{n > N}(\omega_n + \varepsilon_n) > \omega_N$,
 - (M2) $\omega_{N+1} + \varepsilon(J_0) > \omega_N$.
@@ -199,7 +199,7 @@ Since there are infinitely many such $N$, $\gamma_N > \omega_N \to \infty$. $\sq
 
 The roots of Theorem 9.135.8 satisfy the equivariance condition of Corollary 9.130.8, part 4, as they must.
 
-**Corollary 9.135.9 (bounded depths).** In the Setting of designs, let $\Lambda \ge 0$ satisfy $\varepsilon_n \ge -\Lambda$ for all $n \ge 1$, and let $\omega_{N+1} - \omega_N > \Lambda$ for infinitely many $N$. Then the hypotheses of Theorem 9.135.8 hold for every additive separable $g \in B[X]$. So $v$ and every $g(v)$ are Krasner approximable over $B$, with $T$-equivariant captured roots.
+**Corollary 9.134.9 (bounded depths).** In the Setting of designs, let $\Lambda \ge 0$ satisfy $\varepsilon_n \ge -\Lambda$ for all $n \ge 1$, and let $\omega_{N+1} - \omega_N > \Lambda$ for infinitely many $N$. Then the hypotheses of Theorem 9.135.8 hold for every additive separable $g \in B[X]$. So $v$ and every $g(v)$ are Krasner approximable over $B$, with $T$-equivariant captured roots.
 
 Status: a result of this project from the cp3ab research notes, checked by the referee report on them, which found it correct.
 
@@ -209,7 +209,7 @@ This statement is not in Lean.
 
 Three remarks. For $g = X$, Corollary 9.135.9 is the conclusion of Theorem 9.105.33, part 5, over any complete base, with the bound for all $n$. What is new is the conclusion for every additive image $g(v)$ in the attained case. If $\varepsilon_n \ge -\Lambda$ holds only for large $n$, the same proof works as soon as infinitely many gaps exceed $\max(\Lambda, -\varepsilon(J_0))$ for one fixed $J_0$. By Lemma 9.135.6, when $B$ contains $k$ and has residue field $k$, each $\varepsilon_n$ is negative or is an unattained $0$. The proof uses only distances, so this changes nothing.
 
-**Example 9.135.10 (an explicit attained instance).** Replace $x_1$ by $1/x_1$ if needed, so that $\nu_1 := \nu(x_1) > 0$. Let $B = \operatorname{clos}(K_0)$. Choose $u_1, u_2, \dots \in k$ linearly independent over $\mathbb F_p$, put $a_n = u_nx_1^{-1}$, and let $\theta_n$ be a root of $\wp(Y) = a_n$. Put $c_n = x_1^n$, $l_n = 0$ and $v = \sum_{n \ge 1}x_1^n\theta_n$.
+**Example 9.134.10 (an explicit attained instance).** Replace $x_1$ by $1/x_1$ if needed, so that $\nu_1 := \nu(x_1) > 0$. Let $B = \operatorname{clos}(K_0)$. Choose $u_1, u_2, \dots \in k$ linearly independent over $\mathbb F_p$, put $a_n = u_nx_1^{-1}$, and let $\theta_n$ be a root of $\wp(Y) = a_n$. Put $c_n = x_1^n$, $l_n = 0$ and $v = \sum_{n \ge 1}x_1^n\theta_n$.
 
 1. These data satisfy the Setting of designs, with $\omega_n = n\nu_1$ and $\varepsilon_n = -\nu_1/p$, attained at $b = 0$. Corollary 9.135.9 applies with $\Lambda = \nu_1/p$. So $v$ is transcendental and Krasner approximable over $B$, and so is $g(v)$ for every additive separable $g \in B[X]$.
 2. Put $\rho = \sum_{n \ge 1}x_1^n = x_1/(1 - x_1) \in K_0$. Then $\rho \in \Phi$. For $g = X^p - \rho^{p-1}X$ the kernel is $V = \mathbb F_p\rho = W$, so we are in the attained case, and $v \notin \operatorname{clos}(B(g(v)))$.
@@ -232,7 +232,7 @@ Setting of Part C. Let $B$ be complete, let $v \in C_B$ be transcendental over $
 
 - (HB) $\varphi(T) \subseteq B$.
 
-**Theorem 9.135.11 (reduction to Artin-Schreier steps).** In the Setting of Part C, assume (HB).
+**Theorem 9.134.11 (reduction to Artin-Schreier steps).** In the Setting of Part C, assume (HB).
 
 1. $\varphi$ is a homomorphism on $T$, $W = \varphi(T)$ is an $\mathbb F_p$-subspace of $V \cap B$, and $S$ is its kernel.
 2. Let $r_1, \dots, r_k$ be a basis of $W$, put $W_j = \operatorname{span}(r_1, \dots, r_j)$ and $P_j = \prod_{r \in W_j}(X - r)$, so $P_0 = X$. Then $\rho_j = P_{j-1}(r_j) \in B^\times$, and $P_j = Q_j \circ P_{j-1}$ with $Q_j = X^p - \rho_j^{p-1}X$. Each $P_j$ is additive. Also $g = g_1 \circ P_k$ with $g_1 \in B[X]$ additive and separable.
@@ -256,7 +256,7 @@ This statement is not in Lean.
 
 The hypothesis of part 5 holds by Theorem 9.135.21, part 2. This gives Theorem 9.135.23, part 1.
 
-**Remark 9.135.12 (Artin-Schreier steps satisfy (HB)).** If $\sigma \in G_B$ fixes $\wp(y)$, then $\hat\sigma y - y$ is a root of $\wp$, so it lies in $\mathbb F_p \subseteq B$. So O5-AS needs no extra hypothesis. Over a fixed complete $B$, O5-AS for all $v$ implies, by Theorem 9.135.11, part 4, additive O5 under (HB) for all $v$, and the converse is the case $g = \wp$. Without (HB), the cocycle $\varphi$ takes values in $V$ outside $B$, and the flag of part 2 is not defined over $B$.
+**Remark 9.134.12 (Artin-Schreier steps satisfy (HB)).** If $\sigma \in G_B$ fixes $\wp(y)$, then $\hat\sigma y - y$ is a root of $\wp$, so it lies in $\mathbb F_p \subseteq B$. So O5-AS needs no extra hypothesis. Over a fixed complete $B$, O5-AS for all $v$ implies, by Theorem 9.135.11, part 4, additive O5 under (HB) for all $v$, and the converse is the case $g = \wp$. Without (HB), the cocycle $\varphi$ takes values in $V$ outside $B$, and the flag of part 2 is not defined over $B$.
 
 Status: a result of this project from the cp3ac research notes, checked by the referee report on them, which found it correct.
 
@@ -266,7 +266,7 @@ This statement is not in Lean.
 
 Setting of Part D. Let $B$ be complete, let $v \in C_B$ be transcendental over $B$, and put $w = \wp(v)$, $T = \operatorname{Stab}(w)$ and $S = \operatorname{Stab}(v)$. Assume $T \ne S$. Then $\varphi(\sigma) = \hat\sigma v - v$ is a homomorphism from $T$ onto $\mathbb F_p$ with kernel $S$ (Remark 9.135.12). Fix $\tau_0 \in T$ with $\varphi(\tau_0) = 1$. Let $D_1$ be the constant of Theorem 9.130.7, part 2, for $y = v$, $b = w$ and $P = Y - \wp(X)$. Here $P_X = P_Y = 1$, so $\theta = 0$, and $H^w_D = T\cdot H^v_D$ for $D \ge D_1$. Put $D_* = \max(D_1, 1)$.
 
-**Proposition 9.135.13 (the structure of the levels).** In the Setting of Part D, let $D \ge D_*$.
+**Proposition 9.134.13 (the structure of the levels).** In the Setting of Part D, let $D \ge D_*$.
 
 1. $T$ normalizes $H^v_D$, and $T \cap H^v_D = S$.
 2. Put $A_D = M^v_D$ and let $E_D = A_D^T$ be the fixed field of $T$ in $A_D$. Then $E_D = M^w_D$, and $A_D/E_D$ is cyclic of degree $p$, generated by the restriction of $\tau_0$.
@@ -285,7 +285,7 @@ This statement is not in Lean.
 
 (4) $\hat\sigma Y = v + \varphi(\sigma) - \Theta - \varphi(\sigma) = Y$. Also $v$ is separable algebraic over $B(w)$, since $\wp' = -1$, and $\Theta \in B^{sep}$. So $Y$ is separable algebraic over $N$, and Lemma 9.130.2 with $b = w$ puts $Y$ in $N$. $\square$
 
-**Proposition 9.135.14 (the correspondence).** In the Setting of Part D, let $\Theta$ be admissible, let $D \ge D_0$, and let $\mu > 0$.
+**Proposition 9.134.14 (the correspondence).** In the Setting of Part D, let $\Theta$ be admissible, let $D \ge D_0$, and let $\mu > 0$.
 
 1. If $z \in E_D$ has $\nu(Y - z) = \mu$, then $b = \wp(z + \Theta)$ lies in $M^w_D$ and $\nu(w - b) = \mu$.
 2. If $b \in M^w_D$ has $\nu(w - b) = \mu$, then there is $z \in E_D$ with $\nu(Y - z) = \mu$ and $\wp(z + \Theta) = b$.
@@ -305,7 +305,7 @@ This statement is not in Lean.
 
 The equivalences follow from Corollary 9.105.3, part 1, applied to $w$ and to $v$. The values are finite, since $v$, $w$ and $Y$ are transcendental over $B$. $\square$
 
-**Theorem 9.135.15 (O5-AS is a descent along one Artin-Schreier extension).** In the Setting of Part D, let $\Theta$ be admissible, and put $B_0 = B(c_\Theta)$ and $B_1 = B(\Theta) = B_0(\Theta)$. Then $B_1/B_0$ is an Artin-Schreier extension of degree $p$, and:
+**Theorem 9.134.15 (O5-AS is a descent along one Artin-Schreier extension).** In the Setting of Part D, let $\Theta$ be admissible, and put $B_0 = B(c_\Theta)$ and $B_1 = B(\Theta) = B_0(\Theta)$. Then $B_1/B_0$ is an Artin-Schreier extension of degree $p$, and:
 
 1. $v$ is Krasner approximable over $B$ if and only if $Y$ is Krasner approximable over $B_1$.
 2. $w$ is Krasner approximable over $B$ if and only if $Y$ is Krasner approximable over $B_0$.
@@ -325,7 +325,7 @@ This statement is not in Lean.
 
 For designs the descent compares one element over $B$ and over one Artin-Schreier extension of $B$.
 
-**Corollary 9.135.16 (designs).** Take the Setting of designs, and assume that $1 \in \Phi$, say $1 = \sum_ne_nc_n$ with $e \in \mathbb F_p^{\mathbb N}$. Then $T = \{\sigma : i(\sigma) \in \mathbb F_pe\}$, and $T \ne S$. Choose $m_0$ with $e_{m_0} \ne 0$, put $\vartheta_n = \theta_n - e_ne_{m_0}^{-1}\theta_{m_0}$, and
+**Corollary 9.134.16 (designs).** Take the Setting of designs, and assume that $1 \in \Phi$, say $1 = \sum_ne_nc_n$ with $e \in \mathbb F_p^{\mathbb N}$. Then $T = \{\sigma : i(\sigma) \in \mathbb F_pe\}$, and $T \ne S$. Choose $m_0$ with $e_{m_0} \ne 0$, put $\vartheta_n = \theta_n - e_ne_{m_0}^{-1}\theta_{m_0}$, and
 $$Y = \sum_{n \ne m_0}c_n(\vartheta_n - l_n) - c_{m_0}l_{m_0}.$$
 1. For $D > \omega_{m_0}$, $H^v_D$ fixes $\theta_{m_0}$. The element $\Theta = e_{m_0}^{-1}\theta_{m_0}$ is admissible, and $Y = v - \Theta$. Also $c_\Theta = e_{m_0}^{-1}a_{m_0} \in B$, so $B_0 = B$ and $B_1 = B(\theta_{m_0})$.
 2. $Y + c_{m_0}l_{m_0}$ is a design element over $B$, with the roots $\vartheta_n$ ($n \ne m_0$) of $\wp(X) = a_n - e_ne_{m_0}^{-1}a_{m_0}$. It is also a design element over $B_1$. For it over $B$ and $g = \wp$ we have $W = 0$, which is the dense case.
@@ -353,7 +353,7 @@ The descent of Theorem 9.135.15 asks how far an element of $B_1$ that is nearly 
 
 Setting of Part E. Let $E$ be a complete subfield of $\mathbb{M}$, let $\Theta$ be algebraic over $E$ with $\wp(\Theta) \in E$ and $\Theta \notin E$, put $A = E(\Theta)$, and let $\tau \in \operatorname{Gal}(A/E)$ have $\tau\Theta = \Theta + 1$. Put $\ell = -\operatorname{dist}(\Theta, E)$, the *loss* of $A/E$. The fields $E$ and $A$ are henselian, so every $E$-automorphism is an isometry. For $e \in E$, $\tau(\Theta - e) - (\Theta - e) = 1$, so $\nu(\Theta - e) \le 0$. Hence $0 \le \ell \le -\nu(\Theta)$. For a polynomial $f$ we write $f^{[j]}$ for its $j$-th Hasse derivative, so $f(X + h) = \sum_jf^{[j]}(X)h^j$.
 
-**Lemma 9.135.17 (the root lemma).** In the Setting of Part E, every $\rho$ separable algebraic over $E$ of degree $n < p$ satisfies $\nu(\Theta - \rho) \le -\ell$.
+**Lemma 9.134.17 (the root lemma).** In the Setting of Part E, every $\rho$ separable algebraic over $E$ of degree $n < p$ satisfies $\nu(\Theta - \rho) \le -\ell$.
 
 Status: a result of this project from the cp3ac research notes, checked by the referee report on them, which found it correct, including the defect case.
 
@@ -361,7 +361,7 @@ This statement is not in Lean.
 
 *Proof.* Let $f$ be the minimal polynomial of $\rho$ over $E$. Since $[A : E] = p$ and $n < p$ are coprime, $[A(\rho) : E] = pn$, so $f$ is irreducible over $A$. Its roots $\rho_1, \dots, \rho_n$ are conjugate over $A$. The automorphisms over $A$ fix $\Theta$ and are isometries, so $\nu(\Theta - \rho_i) = \nu(\Theta - \rho)$ for all $i$. The mean $\bar\rho = n^{-1}\sum_i\rho_i$ lies in $E$, since $n$ is a unit. And $\nu(\Theta - \bar\rho) \ge \min_i\nu(\Theta - \rho_i) = \nu(\Theta - \rho)$. So $\nu(\Theta - \rho) \le \nu(\Theta - \bar\rho) \le -\ell$. $\square$
 
-**Lemma 9.135.18 (the loss lemma).** In the Setting of Part E:
+**Lemma 9.134.18 (the loss lemma).** In the Setting of Part E:
 
 1. Let $f \in E[X]$ be nonzero of degree $d \le p - 1$. Then $\nu(f^{[j]}(\Theta)) \ge \nu(f(\Theta)) + j\ell$ for $0 \le j \le d$.
 2. For every $x \in A$, $\operatorname{dist}(x, E) \ge \nu(\tau x - x) - \ell$. Equality holds for $x = \Theta$.
@@ -387,7 +387,7 @@ Let $\eta > 0$, and pick $e \in E$ with $\nu(\Theta - e) \ge -\ell - \eta$. Tayl
 
 No step of this proof uses that $A/E$ is defectless. So the lemma holds in the defect case.
 
-**Proposition 9.135.19 (the loss and the defect).** In the Setting of Part E, let $x \in A$ and $\delta = \nu(\tau x - x)$.
+**Proposition 9.134.19 (the loss and the defect).** In the Setting of Part E, let $x \in A$ and $\delta = \nu(\tau x - x)$.
 
 1. $\operatorname{dist}(x, E) \le \delta$. So $\delta - \ell \le \operatorname{dist}(x, E) \le \delta$.
 2. If $\ell = 0$, then $\operatorname{dist}(x, E) = \delta$.
@@ -405,7 +405,7 @@ This statement is not in Lean.
 
 So a positive loss needs an imperfect $E$. It occurs for ramified extensions and for defect extensions with dependent defect. On R_bi the relevant fields are imperfect. Indeed, let $B$ be a complete field with $K_0 \subseteq B \subseteq \hat F$, for example $B = L_u$ with $u \in F$. By Lemma 9.1.2, part 2, $F$ is immediate over $K_0$, so $B$ has value group $\Gamma$. If a finite separable extension $E$ of $B$ were perfect, then $x_1^{1/p}$ would lie in $E$. It is purely inseparable over $B$ and separable over $B$, so it would lie in $B$. But it has value $\nu(x_1)/p \notin \Gamma$. So every finite separable extension of $B$ is imperfect, and the levels $E_D$ of Part F over such a base can have positive loss.
 
-**Example 9.135.20 (the two-level loss in a ramified model).** Let $E = \mathbb F_p((t))$ and $E' = \mathbb F_p((t^{1/p}))$, with the $t$-adic valuation. Let $m \ge 1$ be prime to $p$, and let $\wp(\Theta) = t^{-m}$. Put $c = t^{-m/p} \in E'$ and $\Theta' = \Theta - c$.
+**Example 9.134.20 (the two-level loss in a ramified model).** Let $E = \mathbb F_p((t))$ and $E' = \mathbb F_p((t^{1/p}))$, with the $t$-adic valuation. Let $m \ge 1$ be prime to $p$, and let $\wp(\Theta) = t^{-m}$. Put $c = t^{-m/p} \in E'$ and $\Theta' = \Theta - c$.
 
 1. $\ell = m/p$, and for $x = \sum_{k=0}^{p-1}r_k\Theta^k$ with $r_k \in E$, $\operatorname{dist}(x, E) = \min_{k \ge 1, r_k \ne 0}(\nu(r_k) - km/p)$.
 2. $\wp(\Theta') = c$, $\Theta \notin E'$, and $\ell' = m/p^2$.
@@ -432,7 +432,7 @@ We return to the Setting of Part D, with an admissible $\Theta \in A_{D_0}$. For
 $$\ell_D = -\operatorname{dist}(\Theta, E_D), \qquad K_\Theta = -\nu(\Theta).$$
 By Part E, $0 \le \ell_D \le K_\Theta$. Since $E_D$ grows with $D$, $\ell_D$ is nonincreasing. For large $D$ it does not depend on the choice of $\Theta$ (Exercise 5).
 
-**Theorem 9.135.21 (O5-AS with a margin).** In the Setting of Part D:
+**Theorem 9.134.21 (O5-AS with a margin).** In the Setting of Part D:
 
 1. If for unboundedly many $D \ge D_0$ some $a \in M^v_D$ has $\nu(v - a) > D + \ell_D$, then $w = \wp(v)$ is Krasner approximable over $B$.
 2. If $v$ is $s$-Krasner over $B$ with $s > 0$, then $w$ is $s'$-Krasner over $B$ for every $s' < s$.
@@ -458,7 +458,7 @@ Summing over $i = 1, \dots, k$ gives $(p - 1)K_\Theta \ge (p - 1)(\ell_{D_{(1)}}
 
 The proof of part 2 works with any finite constant in place of $p - 1$. Part 1 has the following consequence.
 
-**Corollary 9.135.22 (zero loss gives O5-AS).** In the Setting of Part D, if $\ell_{D'} = 0$ for some $D' \ge D_0$ and $v$ is Krasner approximable over $B$, then $w = \wp(v)$ is Krasner approximable over $B$. So O5-AS can fail for $(B, v)$ only if $\ell_D > 0$ for every $D \ge D_0$. By Proposition 9.135.19, part 3, this needs every $E_D$ to be imperfect.
+**Corollary 9.134.22 (zero loss gives O5-AS).** In the Setting of Part D, if $\ell_{D'} = 0$ for some $D' \ge D_0$ and $v$ is Krasner approximable over $B$, then $w = \wp(v)$ is Krasner approximable over $B$. So O5-AS can fail for $(B, v)$ only if $\ell_D > 0$ for every $D \ge D_0$. By Proposition 9.135.19, part 3, this needs every $E_D$ to be imperfect.
 
 Status: a result of this project from the referee report on the cp3ac research notes, which proves it.
 
@@ -466,7 +466,7 @@ This statement is not in Lean.
 
 *Proof.* $\ell_D$ is nonincreasing and nonnegative, so $\ell_D = 0$ for $D \ge D'$. Lemma 9.135.2 with $s = 0$ gives, for unboundedly many $D$, some $a \in M^v_D$ with $\nu(v - a) > D = D + \ell_D$. Theorem 9.135.21, part 1, applies. $\square$
 
-**Theorem 9.135.23 (additive O5 in the uniform case).** In the Setting of Part C, let $v$ be $s$-Krasner over $B$ with $s > 0$.
+**Theorem 9.134.23 (additive O5 in the uniform case).** In the Setting of Part C, let $v$ be $s$-Krasner over $B$ with $s > 0$.
 
 1. Under (HB), $g(v)$ is $s'$-Krasner over $B$ for every $s' < s$.
 2. If $[B(V) : B]$ is prime to $p$, then $g(v)$ is Krasner approximable over $B$. This holds in particular when $\deg g = p$, since then $\operatorname{Gal}(B(V)/B)$ embeds in $\mathbb F_p^\times$.
@@ -481,7 +481,7 @@ This statement is not in Lean.
 
 Part 2 gives Krasner approximability and not $s'$-Krasner, because Lemma 9.135.4, part 3, is not uniform.
 
-**Corollary 9.135.24 (the quadratic move at every ratio, in the uniform case).** Take the hypotheses of Proposition 9.125.31: $p = 2$, data $(x, t_1, t_2)$ of T5-R with $\delta(F) = 2$, $e, f, c \in K_0^\times$, $h = eX^2 + fX$, $u = ct_2 + h(t_1)$ and $\rho = f/e$. If $t_1$ is $s$-Krasner over $L_u$ with $s > 0$, then $t_2$ is $s'$-Krasner over $L_u$ for every $s' < s$. This holds at every ratio $\rho$, also when $\rho \in \varphi(G_L)$. Then $u$ is a Krasner direction of $F$, and both $t_1$ and $t_2$ are Krasner approximable over $L_u$. The converse, that $t_2$ Krasner approximable over $L_u$ makes $t_1$ Krasner approximable over $L_u$, is Lemma 9.125.2.
+**Corollary 9.134.24 (the quadratic move at every ratio, in the uniform case).** Take the hypotheses of Proposition 9.125.31: $p = 2$, data $(x, t_1, t_2)$ of T5-R with $\delta(F) = 2$, $e, f, c \in K_0^\times$, $h = eX^2 + fX$, $u = ct_2 + h(t_1)$ and $\rho = f/e$. If $t_1$ is $s$-Krasner over $L_u$ with $s > 0$, then $t_2$ is $s'$-Krasner over $L_u$ for every $s' < s$. This holds at every ratio $\rho$, also when $\rho \in \varphi(G_L)$. Then $u$ is a Krasner direction of $F$, and both $t_1$ and $t_2$ are Krasner approximable over $L_u$. The converse, that $t_2$ Krasner approximable over $L_u$ makes $t_1$ Krasner approximable over $L_u$, is Lemma 9.125.2.
 
 Status: a result of this project from the cp3ac research notes, checked by the referee report on them, which found it correct, with its repair of the wording, which we apply: what is proved is that a uniformly Krasner $t_1$ makes $t_2$ $s'$-Krasner at every ratio, and the converse direction is Lemma 9.125.2. The sentence on the Krasner direction has the status of Proposition 9.125.31.
 
@@ -491,7 +491,7 @@ This statement is not in Lean.
 
 This answers the exceptional ratios of item 4 of "What stays open" in Section 9.125 in the uniform case only. The same argument applies to the Artin-Schreier pencils of Proposition 9.130.21, which are item 2 of "What stays open" in Section 9.130. There $p = 2$, the base is $L_s$, and $X^2 + aX$ has kernel $\{0, a\} \subseteq K_0 \subseteq L_s$. So if $t_1$ is uniformly Krasner over $L_s$, then $G = t_1^2 + at_1$ is Krasner approximable over $L_s$, and so is $w = \beta(t_2)$ by Theorem 9.130.18, part 0. This adds nothing to the direction question there, since by Proposition 9.130.21, part 1, $s$ is already a direction when $t_1$ is Krasner approximable over $L_s$. Corollary 9.135.24 does not contradict Proposition 9.125.31, part 3. At an exceptional ratio $K_0(t_2, u)$ is not dense in $F$, so $t_2$ is still not a witness for $u$, even when it is Krasner approximable over $L_u$.
 
-**Remark 9.135.25 (the witness $t_1$ in (KD-AS)).** Let $s_a = t_1^p - at_1 + \beta(t_2)$ be as in Theorem 9.125.19, let $B = L_{s_a}$, and let $t_1$ be transcendental and $s$-Krasner over $B$ with $s > 0$. Then $g_a(t_1) = t_1^p - at_1$ is Krasner approximable over $B$ by Theorem 9.135.23, part 2, since $\deg g_a = p$. So $\beta(t_2) = s_a - g_a(t_1)$ is Krasner approximable over $B$, by Lemma 9.101.12 for the map $X \mapsto s_a - X$. The element $t_2$ is transcendental over $B$, since otherwise $\beta(t_2)$, then $g_a(t_1)$, then $t_1$ would be algebraic over $B$. Since $\beta' \ne 0$, Lemma 9.125.2 makes $t_2$ Krasner approximable over $B$.
+**Remark 9.134.25 (the witness $t_1$ in (KD-AS)).** Let $s_a = t_1^p - at_1 + \beta(t_2)$ be as in Theorem 9.125.19, let $B = L_{s_a}$, and let $t_1$ be transcendental and $s$-Krasner over $B$ with $s > 0$. Then $g_a(t_1) = t_1^p - at_1$ is Krasner approximable over $B$ by Theorem 9.135.23, part 2, since $\deg g_a = p$. So $\beta(t_2) = s_a - g_a(t_1)$ is Krasner approximable over $B$, by Lemma 9.101.12 for the map $X \mapsto s_a - X$. The element $t_2$ is transcendental over $B$, since otherwise $\beta(t_2)$, then $g_a(t_1)$, then $t_1$ would be algebraic over $B$. Since $\beta' \ne 0$, Lemma 9.125.2 makes $t_2$ Krasner approximable over $B$.
 
 Status: a result of this project from the cp3ac research notes, checked by the referee report on them, which found it correct.
 
@@ -501,7 +501,7 @@ Corollary 9.130.8, part 2, already settles the non-additive $\beta$ in the dense
 
 The uniform case is not everything. The next example is Krasner approximable but not uniformly so, and Theorem 9.135.21, part 1, still applies to it.
 
-**Example 9.135.26 (a marginal element with a margin).** Let $B = \operatorname{clos}(K_0)$. Its value group $\Gamma$ has rank $m \ge 2$ and is dense in $\mathbb R$, and each coset of $p\Gamma$ in $\Gamma$ is dense. Choose $\omega_n \in \Gamma$ strictly increasing to $\infty$ with gaps $\delta_n = \omega_{n+1} - \omega_n \to 0$, for instance $\omega_n \in \Gamma \cap (\sqrt n, \sqrt n + 1/n^2)$ for $n \ge 2$. Choose $\zeta_n \in \Gamma \setminus p\Gamma$, positive, strictly decreasing to $0$, with $\zeta_n + \zeta_{n+1} < p\delta_n$ for all $n$. Let $a_n = 1/m_n$ with $m_n$ a monomial in $x$ of value $\zeta_n$, let $\theta_n$ be a root of $\wp(X) = a_n$, let $c_n$ be a monomial of value $\omega_n$, and put $v = \sum_nc_n\theta_n$.
+**Example 9.134.26 (a marginal element with a margin).** Let $B = \operatorname{clos}(K_0)$. Its value group $\Gamma$ has rank $m \ge 2$ and is dense in $\mathbb R$, and each coset of $p\Gamma$ in $\Gamma$ is dense. Choose $\omega_n \in \Gamma$ strictly increasing to $\infty$ with gaps $\delta_n = \omega_{n+1} - \omega_n \to 0$, for instance $\omega_n \in \Gamma \cap (\sqrt n, \sqrt n + 1/n^2)$ for $n \ge 2$. Choose $\zeta_n \in \Gamma \setminus p\Gamma$, positive, strictly decreasing to $0$, with $\zeta_n + \zeta_{n+1} < p\delta_n$ for all $n$. Let $a_n = 1/m_n$ with $m_n$ a monomial in $x$ of value $\zeta_n$, let $\theta_n$ be a root of $\wp(X) = a_n$, let $c_n$ be a monomial of value $\omega_n$, and put $v = \sum_nc_n\theta_n$.
 
 1. These data satisfy the Setting of designs with $l_n = 0$. We have $\nu(\theta_n) = -\zeta_n/p$, and $\nu(c_n\theta_n) = \omega_n - \zeta_n/p$ increases strictly to $\infty$. So $v \in C_B$, and $v$ is transcendental over $B$.
 2. For $D \in (\omega_N, \omega_{N+1}]$, $M^v_D = B_N = B(\theta_1, \dots, \theta_N)$.
@@ -535,7 +535,7 @@ We fix $\beta \in K_0[Y]$ of degree $q$ prime to $p$, with $q \ge 2$, as in Theo
 $$s_a = t_1^p - at_1 + \beta(t_2), \qquad G_a = t_1^p - at_1, \qquad w = \beta(t_2), \qquad E' = K_0(t_1, w).$$
 For $a \ne 0$ this is the pencil of Theorem 9.125.19 and Part D of Section 9.130. The field $E'$ does not depend on $a$. A de Jonquières move $(a, b) \mapsto (a, b')$ of Definition 9.114.21 is *linear* if $b' = \mu b + \lambda a + c$ with $\lambda, \mu \in K_0^\times$ and $c \in K_0$. The move $(G, w) \mapsto (G, G + w)$ of Theorem 9.130.20 is linear.
 
-**Lemma 9.135.27 (the symmetric form of a linear move).** Let $a, b \in \mathbb{M}$ be algebraically independent over $K_0$. Let $u = \lambda a + \mu b + c$ with $\lambda, \mu \in K_0^\times$ and $c \in K_0$, and assume that $a$ is transcendental over $L_u$. Then $b$ is transcendental over $L_u$, and $a$ is Krasner approximable over $L_u$ if and only if $b$ is.
+**Lemma 9.134.27 (the symmetric form of a linear move).** Let $a, b \in \mathbb{M}$ be algebraically independent over $K_0$. Let $u = \lambda a + \mu b + c$ with $\lambda, \mu \in K_0^\times$ and $c \in K_0$, and assume that $a$ is transcendental over $L_u$. Then $b$ is transcendental over $L_u$, and $a$ is Krasner approximable over $L_u$ if and only if $b$ is.
 
 Status: a result of this project from the cp3ab research notes, checked by the referee report on them, which found it correct.
 
@@ -545,7 +545,7 @@ This statement is not in Lean.
 
 So the linear case of Question 9.114.24 at a bi-weak pair $(a, b)$ asks about the pencil $K_0(u)$ alone: is $a$, or equivalently $b$, weak over $L_u$?
 
-**Proposition 9.135.28 (the Artin-Schreier pencils of one $\beta$ form a linear system).** Let $a, a' \in K_0^\times$ with $a \ne a'$.
+**Proposition 9.134.28 (the Artin-Schreier pencils of one $\beta$ form a linear system).** Let $a, a' \in K_0^\times$ with $a \ne a'$.
 
 1. $s_a - s_{a'} = (a' - a)t_1$. So $K_0(s_a, s_{a'}) = K_0(s_a, t_1) = E'$.
 2. For $\lambda, \mu \in K_0$ with $\lambda + \mu \ne 0$, $\lambda s_a + \mu s_{a'} = (\lambda + \mu)s_{a''}$ with $a'' = (\lambda a + \mu a')/(\lambda + \mu)$. For $\lambda + \mu = 0$, $\lambda s_a + \mu s_{a'} = \lambda(a' - a)t_1$.
@@ -564,7 +564,7 @@ Consequences. Let $F$ lie in R_bi, and let $E'$ be dense in $F$. By Theorem 9.13
 
 The new pencil $s_0 = t_1^p + \beta(t_2)$ is of a different nature. The field $F$ is purely inseparable of degree $p$ over $K_0(s_0, t_2) = K_0(t_1^p, t_2)$, so $(s_0, t_2)$ is not a generating pair, and Theorem 9.125.19 does not cover $s_0$. We put $\kappa(0) = \mathrm K$ if $t_1$ is Krasner approximable over $L_{s_0}$, and $\kappa(0) = \mathrm W$ otherwise.
 
-**Proposition 9.135.29 (the pencil $s_0$).** Let $B = L_{s_0}$, and assume that $t_1$ is transcendental over $B$.
+**Proposition 9.134.29 (the pencil $s_0$).** Let $B = L_{s_0}$, and assume that $t_1$ is transcendental over $B$.
 
 1. $t_2$ is transcendental over $B$.
 2. If $\kappa(0) = \mathrm K$, then $t_1^p$, $\beta(t_2)$ and $t_2$ are Krasner approximable over $B$.

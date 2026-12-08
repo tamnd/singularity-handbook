@@ -80,19 +80,19 @@ Node: SG000000BS · Lean: none yet
 
 *Proof.* The premise of Conjecture 3.21.8 is $\mathrm{LU}_4^-$, and Theorem 3.24.4 applies. $\square$
 
-**Remark (the patching hypothesis of the main reduction).** The main reduction toward resolution in dimension 4 in Lean has a patching hypothesis `Singularity.resolution_of_localUniformization_four`: local uniformization in each dimension at most 4 over all fields of characteristic $p$ gives resolution of varieties of dimension at most 4 over all fields of characteristic $p$. This is not $\mathrm{Fund}_4$, and $\mathrm{Fund}_4$ does not imply it in an obvious way. The module `Singularity/Valuation/OpenCasePatchFund4.lean` proves that the patching hypothesis is equivalent to two statements. The first is patching over algebraically closed fields, and it follows from $\mathrm{Fund}_4$, the first half of Theorem 3.24.4 and a statement `Singularity.StrongResolutionOfRegularModificationFour`. This statement turns regular modifications into resolutions that are isomorphisms over the regular locus. The patching hypothesis implies it. The second is `Singularity.ResolutionBaseChangeFour`, which moves resolution from algebraically closed fields to all fields of characteristic $p$. The split is a step of logic only: for a field that is not algebraically closed, the second statement asks for all of the patching hypothesis. The main reduction in this form is `Singularity.resolutionDimFourCharP_of_problemW_fund4`. In Lean the first half of Theorem 3.24.4 is a hypothesis. We know no proof of the two new statements. For `Singularity.StrongResolutionOfRegularModificationFour`, the known proofs of the isomorphism over the regular locus in dimension at most 3 use inputs of embedded type, and in dimension 4 these inputs, for example $\mathrm{Princ}_4$ (Conjecture 3.24.7), are open. For `Singularity.ResolutionBaseChangeFour`, we know no descent of a resolution that is not canonical, and over an imperfect field a regular point need not stay regular after the change of the base field. The change of the base field cannot go into the hypothesis on local uniformization over perfect fields, because the step that is missing is global and not local.
+**Remark 3.24.7 (the patching hypothesis of the main reduction).** The main reduction toward resolution in dimension 4 in Lean has a patching hypothesis `Singularity.resolution_of_localUniformization_four`: local uniformization in each dimension at most 4 over all fields of characteristic $p$ gives resolution of varieties of dimension at most 4 over all fields of characteristic $p$. This is not $\mathrm{Fund}_4$, and $\mathrm{Fund}_4$ does not imply it in an obvious way. The module `Singularity/Valuation/OpenCasePatchFund4.lean` proves that the patching hypothesis is equivalent to two statements. The first is patching over algebraically closed fields, and it follows from $\mathrm{Fund}_4$, the first half of Theorem 3.24.4 and a statement `Singularity.StrongResolutionOfRegularModificationFour`. This statement turns regular modifications into resolutions that are isomorphisms over the regular locus. The patching hypothesis implies it. The second is `Singularity.ResolutionBaseChangeFour`, which moves resolution from algebraically closed fields to all fields of characteristic $p$. The split is a step of logic only: for a field that is not algebraically closed, the second statement asks for all of the patching hypothesis. The main reduction in this form is `Singularity.resolutionDimFourCharP_of_problemW_fund4`. In Lean the first half of Theorem 3.24.4 is a hypothesis. We know no proof of the two new statements. For `Singularity.StrongResolutionOfRegularModificationFour`, the known proofs of the isomorphism over the regular locus in dimension at most 3 use inputs of embedded type, and in dimension 4 these inputs, for example $\mathrm{Princ}_4$ (Conjecture 3.24.7), are open. For `Singularity.ResolutionBaseChangeFour`, we know no descent of a resolution that is not canonical, and over an imperfect field a regular point need not stay regular after the change of the base field. The change of the base field cannot go into the hypothesis on local uniformization over perfect fields, because the step that is missing is global and not local.
 
 ### Two lemmas on ideals
 
 The proof of Cutkosky uses principalization of ideals. In dimension 4 this is an open statement.
 
-**Conjecture 3.24.7 ($\mathrm{Princ}_4$).** Let $U$ be a regular quasi-projective variety of dimension 4 and $I \subseteq \mathcal{O}_U$ a nonzero coherent ideal. Then there is a sequence $U_r \to \dots \to U_0 = U$ of blowups along regular centers $C_i$, with $C_i$ contained in the locus where $I \mathcal{O}_{U_i}$ is not invertible, such that $I \mathcal{O}_{U_r}$ is invertible.
+**Conjecture 3.24.8 ($\mathrm{Princ}_4$).** Let $U$ be a regular quasi-projective variety of dimension 4 and $I \subseteq \mathcal{O}_U$ a nonzero coherent ideal. Then there is a sequence $U_r \to \dots \to U_0 = U$ of blowups along regular centers $C_i$, with $C_i$ contained in the locus where $I \mathcal{O}_{U_i}$ is not invertible, such that $I \mathcal{O}_{U_r}$ is invertible.
 
 Node: SG000000BV · Lean: none yet
 
 In dimension 3 this is [Cut09, Theorem 1.3] and [CP19, Proposition 4.4]. Cutkosky derives it from order reduction for weak transforms of ideals [Cut09, Theorem 5.6]. In dimension 4 that method contains the problem of multiplicity drop for hypersurfaces of 4-folds. Note that $\mathrm{Princ}_4$ is not known to follow from $\mathrm{Res}_4^{\rm pr}$: it is a statement of embedded type. So a route to $\mathrm{Fund}_4$ through $\mathrm{Princ}_4$ can use a hypothesis that is stronger than the goal.
 
-**Lemma 3.24.8.** Let $X$ be a regular quasi-projective variety, let $G \subset X$ be closed of codimension at least 2, and let $f \colon X' \to X$ be a projective birational morphism that is an isomorphism over $X \setminus G$. Then $X' \cong \mathrm{Bl}_J X$ over $X$ for a coherent ideal $J$ with $V(J) \subseteq G$.
+**Lemma 3.24.9.** Let $X$ be a regular quasi-projective variety, let $G \subset X$ be closed of codimension at least 2, and let $f \colon X' \to X$ be a projective birational morphism that is an isomorphism over $X \setminus G$. Then $X' \cong \mathrm{Bl}_J X$ over $X$ for a coherent ideal $J$ with $V(J) \subseteq G$.
 
 Node: SG000000BW · Lean: none yet
 
@@ -100,13 +100,13 @@ Node: SG000000BW · Lean: none yet
 
 The proof uses no property of $k$: regular local rings are factorial by the theorem of Auslander and Buchsbaum (Volume 1, Section 1.3), with no condition on the field. So Lemma 3.24.8 holds for a regular quasi-projective variety over any field, as Section 12.42 uses it.
 
-**Lemma 3.24.9.** Let $V$ be a Noetherian scheme, $j \colon \tilde U \to V$ an open immersion, $G$ a closed subset of $\tilde U$, $\bar G$ its closure in $V$ with ideal $I_{\bar G}$, and $H \subseteq \mathcal{O}_{\tilde U}$ a coherent ideal with $V(H) \subseteq G$. For $n$ large, the ideal $H' = (\mathcal{O}_V \cap j_* H) + I_{\bar G}^n$ is coherent, $H'|_{\tilde U} = H$, and $H' = \mathcal{O}_V$ on $V \setminus \bar G$.
+**Lemma 3.24.10.** Let $V$ be a Noetherian scheme, $j \colon \tilde U \to V$ an open immersion, $G$ a closed subset of $\tilde U$, $\bar G$ its closure in $V$ with ideal $I_{\bar G}$, and $H \subseteq \mathcal{O}_{\tilde U}$ a coherent ideal with $V(H) \subseteq G$. For $n$ large, the ideal $H' = (\mathcal{O}_V \cap j_* H) + I_{\bar G}^n$ is coherent, $H'|_{\tilde U} = H$, and $H' = \mathcal{O}_V$ on $V \setminus \bar G$.
 
 Node: SG000000BX · Lean: none yet
 
 *Proof.* The sheaf $\mathcal{O}_V \cap j_* H$ is a quasi-coherent subsheaf of $\mathcal{O}_V$, so it is coherent, and its restriction to $\tilde U$ is $H$. Since $V(H) \subseteq G$, the radical of $H$ contains the ideal $I_G$ of $G$ in $\tilde U$, and $I_G^n \subseteq H$ for $n$ large, because $\tilde U$ is Noetherian. So $H'|_{\tilde U} = H + I_G^n = H$. Off $\bar G$ we have $I_{\bar G} = \mathcal{O}_V$. $\square$
 
-**Definition 3.24.10 (fundamental locus).** Let $\phi \colon V \dashrightarrow V'$ be a rational map from a normal variety to a projective variety. The *fundamental locus* of $\phi$ is the complement of the largest open set on which $\phi$ is a morphism.
+**Definition 3.24.11 (fundamental locus).** Let $\phi \colon V \dashrightarrow V'$ be a rational map from a normal variety to a projective variety. The *fundamental locus* of $\phi$ is the complement of the largest open set on which $\phi$ is a morphism.
 
 Node: SG000000C1 · Lean: none yet
 
@@ -114,7 +114,7 @@ The fundamental locus is closed, and it has codimension at least 2. A normal var
 
 ### Faithfulness in codimension two
 
-**Lemma 3.24.11.** Let $U$ be a regular variety of dimension 4, $K \subseteq \mathcal{O}_U$ a nonzero ideal, $\alpha \colon Z \to U$ the normalized blowup of $K$, and $\sigma \colon W \to U$ a principalization of $K$ by blowups along regular centers in the locus where $K$ is not invertible. Since $K \mathcal{O}_W$ is invertible and $W$ is normal, $\sigma$ factors through a morphism $\tau \colon W \to Z$. Let $\zeta \in Z$ such that $S = \mathcal{O}_{Z,\zeta}$ is regular of dimension 2 and $R = \mathcal{O}_{U,\alpha(\zeta)}$ has dimension 2. Then $\tau$ is a local isomorphism over $\zeta$.
+**Lemma 3.24.12.** Let $U$ be a regular variety of dimension 4, $K \subseteq \mathcal{O}_U$ a nonzero ideal, $\alpha \colon Z \to U$ the normalized blowup of $K$, and $\sigma \colon W \to U$ a principalization of $K$ by blowups along regular centers in the locus where $K$ is not invertible. Since $K \mathcal{O}_W$ is invertible and $W$ is normal, $\sigma$ factors through a morphism $\tau \colon W \to Z$. Let $\zeta \in Z$ such that $S = \mathcal{O}_{Z,\zeta}$ is regular of dimension 2 and $R = \mathcal{O}_{U,\alpha(\zeta)}$ has dimension 2. Then $\tau$ is a local isomorphism over $\zeta$.
 
 Node: SG000000BY · Lean: none yet
 
@@ -132,13 +132,13 @@ The morphism $\tau$ induces an isomorphism $\mathcal{O}_{Z,\zeta} \to \mathcal{O
 
 The next definition isolates the one place where the proof of Cutkosky needs more than principalization in dimension 4.
 
-**Definition 3.24.12 ($\mathrm{Fac}_3$ and $\mathrm{Fac}_3^L$).** Let $U$, $K$, $\alpha \colon Z \to U$ and $\tau$ be as in Lemma 3.24.11, with $U$ quasi-projective. $\mathrm{Fac}_3$ is the statement: for each such $(U, K)$ there is a principalization $\sigma \colon W \to U$ of $K$ such that $\tau$ is a local isomorphism over each $\zeta \in \mathrm{Reg}\, Z$ with $\dim \overline{\alpha(\zeta)} = 1$ and $\dim \mathcal{O}_{Z,\zeta} \ge 2$. For a triple $(V_0, V_1, N)$ as in Conjecture 3.24.3, let $K$, $Z$, $U_1$ and $L$ be as in Steps 2 to 4 of the proof of Theorem 3.24.13 below. $\mathrm{Fac}_3^L$ for $(V_0, V_1, N)$ is the statement: there is a principalization $W_1 \to U_1$ of $K|_{U_1}$ such that $\tau$ is a local isomorphism over each $\zeta$ as above with, in addition, $\overline{\{\zeta\}} \cap L \ne \emptyset$.
+**Definition 3.24.13 ($\mathrm{Fac}_3$ and $\mathrm{Fac}_3^L$).** Let $U$, $K$, $\alpha \colon Z \to U$ and $\tau$ be as in Lemma 3.24.11, with $U$ quasi-projective. $\mathrm{Fac}_3$ is the statement: for each such $(U, K)$ there is a principalization $\sigma \colon W \to U$ of $K$ such that $\tau$ is a local isomorphism over each $\zeta \in \mathrm{Reg}\, Z$ with $\dim \overline{\alpha(\zeta)} = 1$ and $\dim \mathcal{O}_{Z,\zeta} \ge 2$. For a triple $(V_0, V_1, N)$ as in Conjecture 3.24.3, let $K$, $Z$, $U_1$ and $L$ be as in Steps 2 to 4 of the proof of Theorem 3.24.13 below. $\mathrm{Fac}_3^L$ for $(V_0, V_1, N)$ is the statement: there is a principalization $W_1 \to U_1$ of $K|_{U_1}$ such that $\tau$ is a local isomorphism over each $\zeta$ as above with, in addition, $\overline{\{\zeta\}} \cap L \ne \emptyset$.
 
 Node: SG000000BZ · Lean: none yet
 
 Clearly $\mathrm{Fac}_3$ implies $\mathrm{Princ}_4$, and $\mathrm{Fac}_3$ implies $\mathrm{Fac}_3^L$ for each triple. Lemma 3.24.11 is the part of $\mathrm{Fac}_3$ at the points $\zeta$ with $\dim \mathcal{O}_{U,\alpha(\zeta)} = 2$, and it holds for each principalization.
 
-**Theorem 3.24.13.** Assume $\mathrm{Princ}_4$. Let $(V_0, V_1, N)$ be as in Conjecture 3.24.3, and assume $\mathrm{Fac}_3^L$ for $(V_0, V_1, N)$. Then the conclusion of $\mathrm{Fund}_4$ holds for $(V_0, V_1, N)$. In particular, $\mathrm{Fac}_3$ implies $\mathrm{Fund}_4$.
+**Theorem 3.24.14.** Assume $\mathrm{Princ}_4$. Let $(V_0, V_1, N)$ be as in Conjecture 3.24.3, and assume $\mathrm{Fac}_3^L$ for $(V_0, V_1, N)$. Then the conclusion of $\mathrm{Fund}_4$ holds for $(V_0, V_1, N)$. In particular, $\mathrm{Fac}_3$ implies $\mathrm{Fund}_4$.
 
 Node: SG000000C1 · Lean: none yet
 
@@ -174,17 +174,17 @@ So $W = V_5$ has the property of $\mathrm{Fund}_4$. $\square$
 
 If $V_1$ is regular, then $L$ is empty, Claim A has no content, $G$ is empty, and the proof uses only $\mathrm{Princ}_4$. In this case $\mathrm{Fund}_4$ is easy for other reasons too.
 
-**Remark (on the text of Cutkosky).** In his proof of Theorem 15.1 Cutkosky applies the factorization theorem of Abhyankar to $\mathcal{O}_{V_1,\eta_1}$, and this needs $\eta_1$ to be regular. When the curve $\overline{\{\eta_1\}}$ lies in $\mathrm{Sing}\, V_1$, his conclusion $\alpha(\Gamma_2) = p_1$ does not follow. The form of Claim A above is the repair: it is all that the rest of the proof uses, and it is trivial when $\eta_1$ is singular. His final case analysis has three cases, and the two cases of Step 6 cover them, because the only property of $G$ that Step 6 uses is $\bar G \subseteq \alpha^{-1}(\mathrm{Sing}\, V_1)$. In dimension 3 the component $\Gamma_2$ has dimension at most 1. So $d = 1$ means that a curve maps onto a curve, both local rings have dimension 2, and Abhyankar's theorem gives Claim A. The case $d = 2$ does not occur. In dimension 4 the case $d = 2$ is Lemma 3.24.11, which is Abhyankar's theorem again, and the case $d = 1$ needs a statement about regular local rings of dimension 3. The rest of this section shows that this statement is false.
+**Remark 3.24.15 (on the text of Cutkosky).** In his proof of Theorem 15.1 Cutkosky applies the factorization theorem of Abhyankar to $\mathcal{O}_{V_1,\eta_1}$, and this needs $\eta_1$ to be regular. When the curve $\overline{\{\eta_1\}}$ lies in $\mathrm{Sing}\, V_1$, his conclusion $\alpha(\Gamma_2) = p_1$ does not follow. The form of Claim A above is the repair: it is all that the rest of the proof uses, and it is trivial when $\eta_1$ is singular. His final case analysis has three cases, and the two cases of Step 6 cover them, because the only property of $G$ that Step 6 uses is $\bar G \subseteq \alpha^{-1}(\mathrm{Sing}\, V_1)$. In dimension 3 the component $\Gamma_2$ has dimension at most 1. So $d = 1$ means that a curve maps onto a curve, both local rings have dimension 2, and Abhyankar's theorem gives Claim A. The case $d = 2$ does not occur. In dimension 4 the case $d = 2$ is Lemma 3.24.11, which is Abhyankar's theorem again, and the case $d = 1$ needs a statement about regular local rings of dimension 3. The rest of this section shows that this statement is false.
 
 ### Factorization of regular local rings of dimension three
 
-**Definition 3.24.14 (factorization).** Let $R \subseteq S$ be regular local rings of the same dimension with a common fraction field, with $S$ dominating $R$, and let $\nu$ be a valuation that dominates $S$. A *monoidal transform* of $R$ is a localization $R_1$ of the blowup of $\operatorname{Spec} R$ along a prime $P$ with $R/P$ regular, such that $R_1$ dominates $R$. The pair $(R, S)$ has *direct factorization* if $S$ is an iterated monoidal transform of $R$. It has *local strong factorization* along $\nu$ if there is a regular local ring $T$, dominated by $\nu$, that is an iterated monoidal transform of both $R$ and $S$. It has *local weak factorization* if $R$ and $S$ are joined by a finite chain of monoidal transforms and their inverses, all dominated by $\nu$.
+**Definition 3.24.16 (factorization).** Let $R \subseteq S$ be regular local rings of the same dimension with a common fraction field, with $S$ dominating $R$, and let $\nu$ be a valuation that dominates $S$. A *monoidal transform* of $R$ is a localization $R_1$ of the blowup of $\operatorname{Spec} R$ along a prime $P$ with $R/P$ regular, such that $R_1$ dominates $R$. The pair $(R, S)$ has *direct factorization* if $S$ is an iterated monoidal transform of $R$. It has *local strong factorization* along $\nu$ if there is a regular local ring $T$, dominated by $\nu$, that is an iterated monoidal transform of both $R$ and $S$. It has *local weak factorization* if $R$ and $S$ are joined by a finite chain of monoidal transforms and their inverses, all dominated by $\nu$.
 
 Node: SG000000C0 · Lean: none yet
 
 Direct factorization implies local strong factorization, with $T = S$, and local strong factorization implies local weak factorization. In dimension 2 all three hold, by Abhyankar. Karu calls the toric form of direct factorization "directly factorizable" [Kar03, Section 1].
 
-**Lemma 3.24.15.** Suppose that $\mathrm{Fac}_3$ holds for $(U, K)$. Then each regular local ring $S = \mathcal{O}_{Z,\zeta}$, with $\zeta$ as in $\mathrm{Fac}_3$, is an iterated monoidal transform of $R = \mathcal{O}_{U,\alpha(\zeta)}$. Conversely, each regular local ring $S$, essentially of finite type over $R$, that birationally dominates $R$ is $\mathcal{O}_{Z,\zeta}$ for some ideal $K$ on $U$ and some $\zeta \in \mathrm{Reg}\, Z$.
+**Lemma 3.24.17.** Suppose that $\mathrm{Fac}_3$ holds for $(U, K)$. Then each regular local ring $S = \mathcal{O}_{Z,\zeta}$, with $\zeta$ as in $\mathrm{Fac}_3$, is an iterated monoidal transform of $R = \mathcal{O}_{U,\alpha(\zeta)}$. Conversely, each regular local ring $S$, essentially of finite type over $R$, that birationally dominates $R$ is $\mathcal{O}_{Z,\zeta}$ for some ideal $K$ on $U$ and some $\zeta \in \mathrm{Reg}\, Z$.
 
 Node: SG000000C0 · Lean: none yet
 
@@ -194,7 +194,7 @@ So $\mathrm{Fac}_3$ is a form of direct factorization, and not of strong factori
 
 Let $F$ be a field and $R = F[x,y,z]_{(x,y,z)}$. A regular cone $\sigma \subseteq \mathbb{R}^3_{\ge 0}$ gives a regular local ring $S_\sigma$: the local ring of $F[\sigma^\vee \cap \mathbb{Z}^3]$ at its maximal monomial ideal. It birationally dominates $R$ if $\sigma$ meets the interior of the octant.
 
-**Proposition 3.24.16.** Let $\sigma_0 \subset \mathbb{R}^3_{\ge 0}$ be the cone spanned by $g_1 = (0,1,3)$, $g_2 = (1,1,1)$ and $g_3 = (2,1,0)$, and put $S_0 = S_{\sigma_0}$. Then:
+**Proposition 3.24.18.** Let $\sigma_0 \subset \mathbb{R}^3_{\ge 0}$ be the cone spanned by $g_1 = (0,1,3)$, $g_2 = (1,1,1)$ and $g_3 = (2,1,0)$, and put $S_0 = S_{\sigma_0}$. Then:
 
 1. $\sigma_0$ is regular, and $S_0$ is a regular local ring of dimension 3 that birationally dominates $R$;
 2. for each of the torus-invariant regular primes $(x,y)$, $(x,z)$, $(y,z)$ and $(x,y,z)$ of $R$, the ideal $P S_0$ is not principal. So $S_0$ is not an iterated monoidal transform of $R$ with torus-invariant centers.
@@ -207,7 +207,7 @@ Node: SG000000C2 · Lean: none yet
 
 **Computation.** The research notes enumerate all regular cones in the octant whose generators have entries at most $B$, and test whether a sequence of torus-invariant smooth star subdivisions, at a 2-face or at the whole cone, reaches them. For $B = 2$ all 337 regular cones are reached. For $B = 3$, 144 of the 2515 regular cones are not reached, and for $B = 4$, 900 of the 8860 are not reached. The referee report in note 82 confirmed these numbers with independent code. So 3 is the smallest bound for an unreached cone, and $\sigma_0$ is one of them.
 
-**Theorem 3.24.17.** Let $F$ be a field. There is no prime $P \subseteq \mathfrak{m}_R$ of height at least 2 with $R/P$ regular such that $P S_0$ is principal. Hence $S_0$ is not an iterated monoidal transform of $R$ for any choice of regular centers, and $\mathfrak{m}_R S_0$ is not principal.
+**Theorem 3.24.19.** Let $F$ be a field. There is no prime $P \subseteq \mathfrak{m}_R$ of height at least 2 with $R/P$ regular such that $P S_0$ is principal. Hence $S_0$ is not an iterated monoidal transform of $R$ for any choice of regular centers, and $\mathfrak{m}_R S_0$ is not principal.
 
 Node: SG000000C3 · Lean: none yet
 
@@ -230,7 +230,7 @@ So $P S_0$ is never principal. Finally, take a chain $R = T_0 \subset T_1 \subse
 
 The theorem covers the centers $(x + a y, z + b x)$ with $a, b \in F$, $(x - y^2, z)$ and $(y - x^2, z - x^3)$, which research note 77 proposed as test cases.
 
-**Corollary 3.24.18.** $\mathrm{Fac}_3$ is false, over each field and in each characteristic.
+**Corollary 3.24.20.** $\mathrm{Fac}_3$ is false, over each field and in each characteristic.
 
 Node: SG000000C4 · Lean: none yet
 
@@ -244,7 +244,7 @@ The referee report in note 82 uses the vertex $(3,3,3)$ and the ideal $(x^3 y^3 
 
 Let $N = \mathbb{Z}^4$ with coordinates $(t, x, y, z)$, and let $t, x, y, z$ also denote the characters of the dual basis. We use the toric geometry of [Ful93] (Volume 0 and Section 3.22 use the same conventions). The scripts of research note 83 check each number in the construction with exact integer arithmetic.
 
-**Construction 3.24.19.** The construction has four parts.
+**Construction 3.24.21.** The construction has four parts.
 
 *The model $V_1$.* Put $f = (2,1,1,1)$, let $e_x, e_y, e_z$ be the unit vectors of the last three coordinates, and put $v_5 = (-1,-1,-1,-1)$. Then
 $$f + e_x + e_y + e_z + 2 v_5 = 0,$$
@@ -266,7 +266,7 @@ the sum of the generators of $D$. It is a divisorial valuation, and $w$ is in th
 
 Node: SG000000C5 · Lean: none yet
 
-**Theorem 3.24.20.** Run the proof of Theorem 3.24.13 on the triple $(V_0, V_1, N)$ of Construction 3.24.19, with any principalization $W_1$ in Step 3. Then:
+**Theorem 3.24.22.** Run the proof of Theorem 3.24.13 on the triple $(V_0, V_1, N)$ of Construction 3.24.19, with any principalization $W_1$ in Step 3. Then:
 
 1. $\eta_2$ is in the fundamental locus $\Phi$ of $\gamma^{-1} \colon V_2 \dashrightarrow V_3$. The component of $\Phi$ through $\eta_2$ meets $L$ at $p_2$, and it is not contained in $\alpha^{-1}(\mathrm{Sing}\, V_1)$. So Claim A fails, through its case $d = 1$, and $\mathrm{Fac}_3^L$ is false for this triple, over each field and in each characteristic. This holds for each choice of the principalization in Step 2.
 2. Take in Step 2 the choice $J = \mathcal{O}$, so that $X_1 = V_2 = V_0$. For each open set $\tilde U_2$ with $L \subseteq \tilde U_2 \subseteq U_2$, the closure of $\Phi \cap \tilde U_2$ contains the point $z$, which is in $\alpha^{-1}(\mathrm{Reg}\, V_1) \setminus U_2$.
@@ -284,7 +284,7 @@ Node: SG000000C5 · Lean: none yet
 
 Part (3) shows that the construction is not a counterexample to $\mathrm{Fund}_4$. It is a counterexample to the method. The next result gives the weakest form of Claim A that Step 6 of the proof needs, and part (2) shows that this form fails too, with the choice $J = \mathcal{O}$ in Step 2. For the other choices in Step 2 part (2) is open. Part (1) gives a component of the fundamental locus over the generic point of a curve through a singular point of $V_1$. So components over the generic points of curves through bad points occur in practice. This is a caution for the residual statement $\mathrm{RelRes}_{4, \mathrm{closed}}$ in its global form, whose local form is Definition 12.36.2. It does not give a counterexample to that statement: $\Phi$ is the fundamental locus of a birational map, and the construction does not give an input of the statement. The earlier edition of Volume 10, kept under the tag `archive/vol10-2026-12-07`, gives the details in its Remark 8.11.8.
 
-**Proposition 3.24.21.** In the proof of Theorem 3.24.13, replace Claim A by the condition
+**Proposition 3.24.23.** In the proof of Theorem 3.24.13, replace Claim A by the condition
 
 (A$^{\rm w}$) there is an open set $\tilde U_2$ with $L \subseteq \tilde U_2 \subseteq U_2$ such that $\overline{\Phi \cap \tilde U_2} \cap \alpha^{-1}(U_1) \subseteq \tilde U_2$.
 
@@ -300,7 +300,7 @@ The mechanism is a curve $\Gamma$ in $\Phi$ that maps onto a curve of $V_1$ thro
 
 ### Why dimension four breaks the step of Abhyankar
 
-**Proposition 3.24.22.** In dimension 3, at the generic point $\xi$ of a curve in the fundamental locus that maps onto a curve, the proofs of Cutkosky and of Cossart and Piltant need one of two statements about regular local rings $R \subseteq S$ of the same dimension with $S$ birationally dominating $R$: that $S$ is an iterated monoidal transform of $R$ (Cutkosky), or that $\mathfrak{m}_R S$ is principal when $S \ne R$ (Cossart and Piltant). In dimension 3 these rings have dimension 2, and both statements hold. In dimension 4 the rings have dimension 3 over the field $\kappa(\xi)$, which is not perfect, and both statements fail. Let $R = k(t)[x,y,z]_{(x,y,z)}$. The first statement fails for $S = S_0$ over $k(t)$. The second statement fails already for the monoidal transform $S = R[y/x]_{(x, y/x, z)}$ along the curve $V(x,y)$, where $\mathfrak{m}_R S = (x, z) S$.
+**Proposition 3.24.24.** In dimension 3, at the generic point $\xi$ of a curve in the fundamental locus that maps onto a curve, the proofs of Cutkosky and of Cossart and Piltant need one of two statements about regular local rings $R \subseteq S$ of the same dimension with $S$ birationally dominating $R$: that $S$ is an iterated monoidal transform of $R$ (Cutkosky), or that $\mathfrak{m}_R S$ is principal when $S \ne R$ (Cossart and Piltant). In dimension 3 these rings have dimension 2, and both statements hold. In dimension 4 the rings have dimension 3 over the field $\kappa(\xi)$, which is not perfect, and both statements fail. Let $R = k(t)[x,y,z]_{(x,y,z)}$. The first statement fails for $S = S_0$ over $k(t)$. The second statement fails already for the monoidal transform $S = R[y/x]_{(x, y/x, z)}$ along the curve $V(x,y)$, where $\mathfrak{m}_R S = (x, z) S$.
 
 Node: SG000000C7 · Lean: none yet
 
@@ -310,7 +310,7 @@ For Cutkosky the step is the case $d = 1$ of Claim A, and Theorem 3.24.20 shows 
 
 What does hold locally is strong factorization.
 
-**Theorem 3.24.23 (Karu).** Let $\sigma$ be a regular cone in $\mathbb{R}^n_{\ge 0}$ and let $\nu$ be a valuation vector in the interior of $\sigma$ with rationally independent coordinates. Then there is a regular cone that contains $\nu$ and is obtained from both $\sigma$ and $\mathbb{R}^n_{\ge 0}$ by smooth star subdivisions [Kar03, Theorem 0.2]. In characteristic 0, each pair $R \subseteq S$ of regular local rings, essentially of finite type, with $S$ birationally dominating $R$, has local strong factorization along each valuation [Kar03, Theorem 0.1].
+**Theorem 3.24.25 (Karu).** Let $\sigma$ be a regular cone in $\mathbb{R}^n_{\ge 0}$ and let $\nu$ be a valuation vector in the interior of $\sigma$ with rationally independent coordinates. Then there is a regular cone that contains $\nu$ and is obtained from both $\sigma$ and $\mathbb{R}^n_{\ge 0}$ by smooth star subdivisions [Kar03, Theorem 0.2]. In characteristic 0, each pair $R \subseteq S$ of regular local rings, essentially of finite type, with $S$ birationally dominating $R$, has local strong factorization along each valuation [Kar03, Theorem 0.1].
 
 Node: SG000000C7 · Lean: none yet
 
@@ -322,7 +322,7 @@ The toric statement is combinatorial, so it holds in each characteristic. Karu e
 2. $\mathrm{Princ}_4$ (Conjecture 3.24.7). It is not known to follow from $\mathrm{Res}_4^{\rm pr}$. Section 3.25 gives the known cases and a weak form that is sufficient for most steps of the proof of Theorem 3.24.13. Section 3.29 proves that embedded resolution of 3-folds with an isomorphism clause gives this weak form (Theorem 3.29.11), and that the strong form is needed only in Lemma 3.24.11, where it stays open.
 3. Regular reachability of toric rings.
 
-**Conjecture 3.24.24.** Let $\sigma \subseteq \mathbb{R}^3_{\ge 0}$ be a regular cone. If $S_\sigma$ is an iterated monoidal transform of $R = F[x,y,z]_{(x,y,z)}$ with arbitrary regular centers, then $\sigma$ is reached from $\mathbb{R}^3_{\ge 0}$ by smooth star subdivisions at 2-faces or at the whole cone.
+**Conjecture 3.24.26.** Let $\sigma \subseteq \mathbb{R}^3_{\ge 0}$ be a regular cone. If $S_\sigma$ is an iterated monoidal transform of $R = F[x,y,z]_{(x,y,z)}$ with arbitrary regular centers, then $\sigma$ is reached from $\mathbb{R}^3_{\ge 0}$ by smooth star subdivisions at 2-faces or at the whole cone.
 
 Node: SG000000C8 · Lean: none yet
 
@@ -330,7 +330,7 @@ The converse is clear. Research note 83 reduces the conjecture to a game on tori
 
 4. Patching along curves.
 
-**Conjecture 3.24.25 (patching along curves).** Let $\alpha \colon V_2 \to V_1$ and $\beta \colon V_3 \to V_1$ be projective birational morphisms of normal 4-folds, with $\beta^{-1}(\mathrm{Reg}\, V_1)$ regular, and let $\Gamma \subseteq V_2$ be an irreducible curve in the fundamental locus of $V_2 \dashrightarrow V_3$ such that $\alpha(\Gamma)$ is a curve that meets $\mathrm{Sing}\, V_1$. Then there are projective birational morphisms $V_2' \to V_2$, a composite of blowups along regular centers over $\mathrm{Reg}\, V_2$ near $\alpha^{-1}(\mathrm{Sing}\, V_1)$, and $V_3' \to V_3$, a composite of blowups along regular centers over $\beta^{-1}(\mathrm{Reg}\, V_1)$, both isomorphisms off a neighborhood of $\Gamma$, such that $V_2' \dashrightarrow V_3'$ is a morphism near the generic point of $\Gamma$.
+**Conjecture 3.24.27 (patching along curves).** Let $\alpha \colon V_2 \to V_1$ and $\beta \colon V_3 \to V_1$ be projective birational morphisms of normal 4-folds, with $\beta^{-1}(\mathrm{Reg}\, V_1)$ regular, and let $\Gamma \subseteq V_2$ be an irreducible curve in the fundamental locus of $V_2 \dashrightarrow V_3$ such that $\alpha(\Gamma)$ is a curve that meets $\mathrm{Sing}\, V_1$. Then there are projective birational morphisms $V_2' \to V_2$, a composite of blowups along regular centers over $\mathrm{Reg}\, V_2$ near $\alpha^{-1}(\mathrm{Sing}\, V_1)$, and $V_3' \to V_3$, a composite of blowups along regular centers over $\beta^{-1}(\mathrm{Reg}\, V_1)$, both isomorphisms off a neighborhood of $\Gamma$, such that $V_2' \dashrightarrow V_3'$ is a morphism near the generic point of $\Gamma$.
 
 Node: SG000000C9 · Lean: none yet
 

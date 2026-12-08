@@ -42,7 +42,7 @@ From Part E on, $p = 2$ and $\Gamma = \Gamma_0 = \mathbb{Z} + \mathbb{Z}\sqrt2$,
 
 Let $z = b + w'$, where $b$ is algebraic over $K_0(Y)$ in an Artin-Schreier way and $w'$ is a tail of large value. The map $X \mapsto \mu\varphi(X/\mu)$ is additive. It sends $b$ to an element $c$ of the base field, and $z$ to $c$ plus the image of the tail. So the difference of $c$ and the image of $z$ depends only on the tail. This difference is the new coordinate.
 
-**Theorem 9.132.1 (the Artin-Schreier coordinate).** Let $Y, z \in \mathbb{M}$, and let $K' = K_0(Y, z)$ have transcendence degree $2$ over $K_0$. Let $z = b + w'$ with $b, w' \in \mathbb{M}$. Let $\mu \in K_0^\times$, and assume that $c = \mu\varphi(b/\mu)$ lies in $K'$, that $Y \in K_0(z, c)$, and that $\nu(w') > \nu(\mu)$. Put
+**Theorem 9.131.1 (the Artin-Schreier coordinate).** Let $Y, z \in \mathbb{M}$, and let $K' = K_0(Y, z)$ have transcendence degree $2$ over $K_0$. Let $z = b + w'$ with $b, w' \in \mathbb{M}$. Let $\mu \in K_0^\times$, and assume that $c = \mu\varphi(b/\mu)$ lies in $K'$, that $Y \in K_0(z, c)$, and that $\nu(w') > \nu(\mu)$. Put
 $$v = c - \mu\varphi(z/\mu).$$
 
 1. $v = w' - \mu^{1-p}w'^p = -\mu\varphi(w'/\mu)$.
@@ -87,7 +87,7 @@ So $\nu(v - a) < \Lambda$ for every $a \in K_0^{ac}$. In particular $\operatorna
 
 For $p = 2$ and $\mu = 1$, part 3 is the Hensel argument in the proof of Example 9.121.34, part 3. In the Setting of Section 9.121, when $K'$ is a field of data of T5-R with $\tau(K') = 2$, part 2 says that $v$ is a coordinate of $K'$ (Definition 9.121.1, part 2).
 
-**Remark 9.132.2 (the exchange theorem and Example 9.121.31).**
+**Remark 9.131.2 (the exchange theorem and Example 9.121.31).**
 
 1. Let $K'$ be a field of data of T5-R, and let $c = g(Y)$ with $g \in K_0(X)$ of degree $1$. Then parts 2 and 5 of Theorem 9.132.1 are parts 2 and 1 of Theorem 9.126.7 with $c_0 = Y$, $y = z$, $a = b$, $Q(X) = \mu^{1-p}X^p - X = \mu\varphi(X/\mu)$ and $d = 1$. Its element $w$ is $w'$, and its element $\xi = Q(w')$ is $-v$. The conditions (b1) and (b2) together are (Ex), and (b3) gives (A*) by Remark 9.126.8, part 2. Parts 1 and 2 of Theorem 9.126.7 use only the additivity of $Q$, Lemma 9.6.1 and the transcendence degree, so they hold for every $p$. Theorem 9.132.1, part 5, is a little more general: it needs only $c \in K'$ and $Y \in K_0(z, c)$.
 2. Example 9.121.31 is the case $\mu = 1$, $b = A$ and $c = \varphi(A) = Y$, as Remark 9.126.8, part 1, records. Example 9.121.31 writes $v$ for $A + \varrho$. Its coordinate $\varphi(\varrho)$ is $-v$ in the notation of Theorem 9.132.1, which is $v$ again since $p = 2$. Theorem 9.132.1 allows every monomial $\mu$ with $\nu(w') > \nu(\mu)$. This covers the data $z_m = \mu A + m\varrho$ of Theorem 9.61.13, where $\nu(\mu) > e_1 > 0$.
@@ -100,7 +100,7 @@ This statement is not in Lean.
 
 We take the data of Theorem 9.53.18. So we are in a one-class setting with $Z^p = a_0Y + a_1$ as in (44.1), where $a_0 \in K_0^\times$ and $a_1 \in K_0$, and with $D = \operatorname{dist}(Z, L)$, $L = h(B)$. The coefficients satisfy (Gen) (Definition 9.53.16): the $c_n$ and the $\alpha_n$ together are algebraically independent over $\mathbb{F}_p$. The element $t$ is a monomial of $K_0$ with (44.2) for $\eta = Z$, $\theta = tZ + \theta_1$ with $\varphi(\theta_1) = tZ$, and $w = \nu(t) + \nu(Z) < 0$. The element $\mu$ is a monomial of $K_0$ with $\nu(\mu) > -w$, and $\Lambda_\theta = \nu(\mu) + \nu(t) + D$. The tail is $w' = \sum_n\alpha_nu^{l_n}$ with $l_n \in \Gamma$ increasing strictly to $\Lambda_w < \infty$ and $l_1 > \nu(\mu)$. Finally $z = \mu\theta + w'$ and $K' = F^\sharp = K_0(Y, z)$. Here $w$ is a value and $w'$ is the tail, as in Theorem 9.53.18.
 
-**Corollary 9.132.3 (a coordinate for the data of Theorem 9.53.18).** Put $v = w' - \mu^{1-p}w'^p$.
+**Corollary 9.131.3 (a coordinate for the data of Theorem 9.53.18).** Put $v = w' - \mu^{1-p}w'^p$.
 
 1. $K' = K_0(v, z)$, and $h(K_0(v)) = h(K_0(w'))$.
 2. $\operatorname{dist}(v, K_0) = \Lambda_w$, it is not attained, and $v$ has transcendental type over $K_0$.
@@ -130,7 +130,7 @@ Also $Y = (c/(\mu t^p) - a_1)/a_0 \in K_0(c)$, and $\nu(w') = l_1 > \nu(\mu)$. T
 
 (7) Since $\beta = 1 + 2(1 - \sqrt2) \equiv 1$ modulo $2\Gamma$, every $\beta^n \equiv 1$, and $2 - \beta^n \equiv -1 \equiv 1$ modulo $2\Gamma$. For E8, $577 \equiv 1$ and $408 \equiv 0$ modulo $3$, so $577 - 408\sqrt2 \equiv 1$ modulo $3\Gamma$, and $2 - (577 - 408\sqrt2)^n \equiv 1$ modulo $3\Gamma$. In both cases $w' \in H$ is transcendental over $K_0$ (Theorem 9.37.2, part 3), and its exponents lie in one class. Proposition 9.132.6 below, with $\Delta = \Gamma$, gives that $h(K_0(w'))$ is not algebraically maximal. Part 1 gives the same for $h(K_0(v))$. $\square$
 
-**Remark 9.132.4 (the values in part 6).** In the instance of Corollary 9.132.3, part 6, the exponents of $Z$ increase to $D = \frac12$, $\nu(Z) = f_1 = \sqrt2 - 1$ and $w = \sqrt2 - 2$. So $\Lambda_\theta = 1 - 1 + \frac12 = \frac12$, and
+**Remark 9.131.4 (the values in part 6).** In the instance of Corollary 9.132.3, part 6, the exponents of $Z$ increase to $D = \frac12$, $\nu(Z) = f_1 = \sqrt2 - 1$ and $w = \sqrt2 - 2$. So $\Lambda_\theta = 1 - 1 + \frac12 = \frac12$, and
 $$\Lambda_\theta = \tfrac12 < \nu(\mu) = 1 < l_1 = 3 - \sqrt2, \qquad \nu(v - w') = \nu(u^{-1}w'^2) = 2l_1 - 1 = 5 - 2\sqrt2 > l_1.$$
 So the new coordinate $v$ is close to the tail and far from the center.
 
@@ -142,7 +142,7 @@ This statement is not in Lean.
 
 We take the data of Theorem 9.61.13, part 3. So $e_1 > e_2 > \cdots$ are positive elements of $\Gamma$ with $e_k > pe_{k+1}$, $c_k \in k^\times$, $A = \sum_kc_ku^{-e_k}$ and $Y = \varphi(A)$. The element $\mu$ is a monomial of $K_0$ with $\nu(\mu) > e_1$. The tail is $\varrho = \sum_nr_nu^{l_n}$ with $r_n \in k^\times$ and $l_n \in \Gamma$ increasing strictly to $L_\varrho < \infty$, with $l_1 > \nu(\mu)$. Theorem 9.61.13 calls this series $w$ and its limit $L_w$. We write $L_\varrho$, since $L$ is the field $h(B)$ in Part B. We assume (W), and $A \notin \operatorname{cl}(\varrho)$. For a monomial $m$ of $K_0$ with $\nu(m) \ge 0$ we put $z_m = \mu A + m\varrho$ and $K'_m = K_0(Y, z_m)$. By Theorem 9.61.13, part 3 (ii), $\tau(K'_m) = 2$, so $K'_m$ has transcendence degree $2$.
 
-**Corollary 9.132.5 (a coordinate for the data of Theorem 9.61.13).** Put $v_m = m\varrho - \mu^{1-p}m^p\varrho^p$.
+**Corollary 9.131.5 (a coordinate for the data of Theorem 9.61.13).** Put $v_m = m\varrho - \mu^{1-p}m^p\varrho^p$.
 
 1. $K'_m = K_0(v_m, z_m)$, and $h(K_0(v_m)) = h(K_0(\varrho))$.
 2. $\operatorname{dist}(v_m, K_0) = \nu(m) + L_\varrho$, it is not attained, and $v_m$ has transcendental type over $K_0$.
@@ -173,7 +173,7 @@ So for both families an algebraically maximal coordinate exists as soon as the t
 
 A series whose exponents lie, from some point on, in one class modulo $p$ times the value group is a $p$-th power up to a monomial and a finite sum. This always gives a proper immediate extension of its first level. When the exponents fall into one class modulo $p\Gamma$ but split modulo $p^2\Gamma$, one can go one level deeper. We measure how deep the single class goes.
 
-**Proposition 9.132.6 (one class gives a defect).** Let $\Delta$ be a free subgroup of $\mathbb{Q}\Gamma$ with a basis of positive elements. Put $K_\Delta = k(u^\delta : \delta \in \Delta)$ and $H_\Delta = k((u^\Delta)) \subseteq \mathbb{M}$. Let $x \in H_\Delta$ be transcendental over $K_\Delta$, and assume that all but finitely many exponents of $x$ lie in one class $c + p\Delta$, with $c \in \Delta$. Let $x_1$ be $x$ without the finitely many other terms. Then $W = (u^{-c}x_1)^{1/p}$ lies in $H_\Delta$, and $N(W)/N$ is a proper immediate purely inseparable extension of degree $p$, where $N = h(K_\Delta(x))$. So $N$ is not algebraically maximal. No limit of the exponents is assumed, and the class $c \in p\Delta$ is allowed.
+**Proposition 9.131.6 (one class gives a defect).** Let $\Delta$ be a free subgroup of $\mathbb{Q}\Gamma$ with a basis of positive elements. Put $K_\Delta = k(u^\delta : \delta \in \Delta)$ and $H_\Delta = k((u^\Delta)) \subseteq \mathbb{M}$. Let $x \in H_\Delta$ be transcendental over $K_\Delta$, and assume that all but finitely many exponents of $x$ lie in one class $c + p\Delta$, with $c \in \Delta$. Let $x_1$ be $x$ without the finitely many other terms. Then $W = (u^{-c}x_1)^{1/p}$ lies in $H_\Delta$, and $N(W)/N$ is a proper immediate purely inseparable extension of degree $p$, where $N = h(K_\Delta(x))$. So $N$ is not algebraically maximal. No limit of the exponents is assumed, and the class $c \in p\Delta$ is allowed.
 
 Status: a result of this project from the q9826i research notes, checked by the referee report on them, which found it correct as stated. It is the argument of Proposition 9.33.30 for an arbitrary series. The proof in this section has not had an outside reading.
 
@@ -185,7 +185,7 @@ Now take a sequence $(\delta_n)$ in $\Gamma$ that decreases strictly to $0$, coe
 $$Z_j = \sum_nc_n^{1/p^j}u^{(G - \delta_n)/p^j}, \qquad Z_j^{p^j} = u^GY, \qquad E_j = h(K_0(Z_j)).$$
 The exponents of $Z_j$ lie in $\Gamma$ and increase strictly to $G/p^j$. Another representative $G + p^j\gamma$ multiplies $Z_j$ by $u^\gamma$, so $E_j$ does not depend on the choice of $G$. For $j = 1$, $E_1 = E$. The element $Z_j$ is transcendental over $K_0$, since $Z_j^{p^j} = u^GY$ is.
 
-**Theorem 9.132.7 (the iterated base change).** In this situation:
+**Theorem 9.131.7 (the iterated base change).** In this situation:
 
 1. Assume that at least two classes of $\Gamma/(p^{j+1}\Gamma + \mathbb{Z}pG)$ contain $\delta_n$ for infinitely many $n$, and that $(\delta_n)$ satisfies (SEP). Then $E_j$ is algebraically maximal, for all coefficients $c_n \in k^\times$.
 2. If all but finitely many $\delta_n$ lie in one class modulo $p^{j+1}\Gamma$, then $E_j$ is not algebraically maximal.
@@ -219,7 +219,7 @@ Step 8. Lemma 9.129.1 with $N = E_j$ and $N' = E'_j$ shows that $E_j$ is algebra
 
 Take (S1) with its nonzero class. Let $a$ be the largest $j \ge 1$ such that all but finitely many $\delta_n$ lie in one class modulo $p^j\Gamma$, or $a = \infty$ if there is no largest one. We call $a$ the *$p$-adic depth* of $(\delta_n)$. For each $j \le a$ let $G_j$ be a representative of that class. Then $G_j \equiv g$ modulo $p\Gamma$, so $G_j \notin p\Gamma$, and Theorem 9.132.7 applies at the level $j$. For the class $0$ the analogous number is the depth of Proposition 9.33.42.
 
-**Corollary 9.132.8 (the depth classification).** Take (S1), and let $a$ be the $p$-adic depth of $(\delta_n)$.
+**Corollary 9.131.8 (the depth classification).** Take (S1), and let $a$ be the $p$-adic depth of $(\delta_n)$.
 
 1. Let $a$ be finite. Then $E_j$ is not algebraically maximal for $1 \le j < a$. At the level $a$, if at least two classes of $\Gamma/(p^{a+1}\Gamma + \mathbb{Z}pG_a)$ recur and $(\delta_n)$ satisfies (SEP), then $E_a$ is algebraically maximal. Otherwise $E_a$ is decided neither by Theorem 9.132.7 nor by Proposition 9.132.6.
 2. Let $a = \infty$. Then no $E_j$ is algebraically maximal. No (SEP) is needed.
@@ -237,7 +237,7 @@ This statement is not in Lean.
 
 In the next example we write $(a, b)$ for the class of $a + b\sqrt d$, and the class of $a + b\sqrt d$ modulo $n\Gamma + \mathbb{Z}m$ with $m \mid n$ is $(a \bmod m, b \bmod n)$.
 
-**Example 9.132.9 (three depths).** Let $p = 2$.
+**Example 9.131.9 (three depths).** Let $p = 2$.
 
 1. E2: $\Gamma = \mathbb{Z} + \mathbb{Z}\sqrt2$ and $\delta_n = \beta^n$ with $\beta = 3 - 2\sqrt2$. All $\delta_n$ lie in the class $(1, 0)$ modulo $2\Gamma$. Modulo $4\Gamma$ the classes alternate between $(3, 2)$ and $(1, 0)$. So $a = 1$ and $G_1 = 1$. Modulo $4\Gamma + 2\mathbb{Z}$ the classes are $(1, 2)$ and $(1, 0)$, two classes. So $E = E_1$ is algebraically maximal (Theorem 9.129.3 and Corollary 9.129.5).
 2. Case (c): $\Gamma = \mathbb{Z} + \mathbb{Z}\sqrt2$ and $\delta_n = (17 - 12\sqrt2)^n = \beta^{2n}$. All $\delta_n$ lie in the class $(1, 0)$ modulo $4\Gamma$. Modulo $8\Gamma$ the classes alternate between $(1, 4)$ and $(1, 0)$. So $a = 2$ and $G_2 = 1$. The field $E_1$ is not algebraically maximal: the exponents $(1 - \delta_n)/2$ of $Z_1$ all lie in $2\Gamma$. Modulo $8\Gamma + 2\mathbb{Z}$ there are two classes, $(1, 4)$ and $(1, 0)$. In the basis $(\frac14, \sqrt2)$ of $\Gamma_2$, the numbers $\delta_n/4$ alternate between the classes $(1, 1)$ and $(1, 0)$ modulo $2\Gamma_2$, and the class $0$ never occurs: $\delta_1/4 = 17 \cdot \frac14 - 3\sqrt2$ and $\delta_2/4 = 577 \cdot \frac14 - 102\sqrt2$. The sequence satisfies (SEP) by Lemma 9.33.5 with $\kappa = 1$, since $17 - 12\sqrt2$ is a unit of norm $1$ in $(0, 1)$ with conjugate $17 + 12\sqrt2 > 1$. So $E_2$ is algebraically maximal, conditional on Theorem 9.33.36. Here $Z_2^2 = Z_1$, and $E_2 = E_1(Z_2)$ is the immediate purely inseparable extension of $E_1$ that Proposition 9.132.6 produces.
@@ -255,7 +255,7 @@ This statement is not in Lean.
 
 So the one-class fields can fail to be algebraically maximal at the first level and become algebraically maximal at the second. In case (b) the base change stops, in this sense.
 
-**Proposition 9.132.10 (no base change through the limit decides case (b)).** Take (S1), and assume that (H2-bc) fails: all but finitely many $f_n$ lie in one class modulo $p\Gamma + \mathbb{Z}g$. Let $\Delta$ be a finitely generated subgroup of $\mathbb{Q}\Gamma$ that contains $\Gamma + \mathbb{Z}g/p$.
+**Proposition 9.131.10 (no base change through the limit decides case (b)).** Take (S1), and assume that (H2-bc) fails: all but finitely many $f_n$ lie in one class modulo $p\Gamma + \mathbb{Z}g$. Let $\Delta$ be a finitely generated subgroup of $\mathbb{Q}\Gamma$ that contains $\Gamma + \mathbb{Z}g/p$.
 
 1. Over $\Delta$, the series $Y^{1/p} = u^{-g/p}Z$ has one recurring class modulo $p\Delta$. So (H2) fails for it over $\Delta$.
 2. $h(K_\Delta(Z))$ is not algebraically maximal.
@@ -272,7 +272,7 @@ Theorem 9.129.8 needs the shift by the limit of the series, and for $Z$ that lim
 
 The center $\mu\theta$ of Part B is separable over $B$. A purely inseparable center behaves in another way.
 
-**Proposition 9.132.11 (Frobenius coordinates).** Let $q = p^j$ with $j \ge 1$. Let $K' = K_0(Y, z) \subseteq \mathbb{M}$ have transcendence degree $2$, and let $z = \mu Z' + w'$ with $\mu \in K_0^\times$, $Z' \in \mathbb{M}$, $Z'^q = a_0Y + a_1$ for some $a_0 \in K_0^\times$ and $a_1 \in K_0$, and $w' \in H$. Then $K' = K_0(w'^q, z)$, and $h(K_0(w'^q))$ is not algebraically maximal.
+**Proposition 9.131.11 (Frobenius coordinates).** Let $q = p^j$ with $j \ge 1$. Let $K' = K_0(Y, z) \subseteq \mathbb{M}$ have transcendence degree $2$, and let $z = \mu Z' + w'$ with $\mu \in K_0^\times$, $Z' \in \mathbb{M}$, $Z'^q = a_0Y + a_1$ for some $a_0 \in K_0^\times$ and $a_1 \in K_0$, and $w' \in H$. Then $K' = K_0(w'^q, z)$, and $h(K_0(w'^q))$ is not algebraically maximal.
 
 Status: a result of this project from the q9826i research notes, checked by the referee report on them, in the form with $p^j$ of its repair R8. The identity $z^q = \mu^q Z'^q + w'^q$ was checked over $\mathbb{F}_2$ and $\mathbb{F}_3$ for $q = p^2$. The proof in this section has not had an outside reading.
 
@@ -286,7 +286,7 @@ So a purely inseparable center gives the Frobenius coordinate $w'^q$, and it is 
 
 From now on $p = 2$ and $\Gamma = \Gamma_0 = \mathbb{Z} + \mathbb{Z}\sqrt2$. Parts B and C give algebraically maximal coordinates when the tail, or the center, passes a criterion of Section 9.33. The next proposition gives a base of Theorem 9.61.13 where neither does: the center and the tail both have one class. Here $\tau$ and the cell are known. The base is a candidate for kind (O-b), and this section does not decide whether it is of kind (O-a) or of kind (O-b).
 
-**Proposition 9.132.12 (a base with one class in the center and in the tail).** Let $\beta = 3 - 2\sqrt2$, and let the $c_k$ and the $r_n$ together be algebraically independent over $\mathbb{F}_2$. Put
+**Proposition 9.131.12 (a base with one class in the center and in the tail).** Let $\beta = 3 - 2\sqrt2$, and let the $c_k$ and the $r_n$ together be algebraically independent over $\mathbb{F}_2$. Put
 $$A = \sum_kc_ku^{-\beta^k}, \qquad Y = \varphi(A), \qquad \varrho = \sum_nr_nu^{2 - \beta^n}, \qquad z = u_1A + \varrho, \qquad K' = K_0(Y, z),$$
 and $v = \varrho + u_1^{-1}\varrho^2$.
 
@@ -306,7 +306,7 @@ This statement is not in Lean.
 
 (3) By part 2, the series $A$ and $u^{-2}\varrho$ lie in $H$, are transcendental over $K_0$ (Theorem 9.37.2, part 3), and have all their exponents in one class modulo $2\Gamma$. Proposition 9.132.6 with $\Delta = \Gamma$ shows that $h(K_0(A))$ and $h(K_0(u^{-2}\varrho)) = h(K_0(\varrho))$ are not algebraically maximal. Theorem 9.132.1, part 3, with $b = u_1A$, $\mu = u_1$ and $w' = \varrho$, gives $h(K_0(v)) = h(K_0(\varrho))$. $\square$
 
-**Remark 9.132.13 (the status of the candidate).** The base $K'$ of Proposition 9.132.12 is of kind (O-b) if and only if no coordinate of $K'$ has an algebraically maximal first level. The tools of this section do not decide this. Corollary 9.132.5 gives an algebraically maximal coordinate when the center exponents $(e_k)$, or the tail exponents $(2 - l_n)$, satisfy (H0), (H2) and (SEP), with the tail limit in $\Gamma$, or in $\mathbb{Q}\Gamma$ through Theorem 9.129.8. For $K'$ both sequences have one class, so Corollary 9.132.5 gives nothing. The first levels of the coordinates $Y$ (Theorem 9.61.13, part 1), $z$ (Corollary 9.132.5, part 5, and part 3 above) and $v$ (part 3 above) are not algebraically maximal. We do not call this pattern an obstruction. A coordinate that is not of the form of Theorem 9.132.1 can still have an algebraically maximal first level, and Theorem 9.136.1 finds one for generic coefficients.
+**Remark 9.131.13 (the status of the candidate).** The base $K'$ of Proposition 9.132.12 is of kind (O-b) if and only if no coordinate of $K'$ has an algebraically maximal first level. The tools of this section do not decide this. Corollary 9.132.5 gives an algebraically maximal coordinate when the center exponents $(e_k)$, or the tail exponents $(2 - l_n)$, satisfy (H0), (H2) and (SEP), with the tail limit in $\Gamma$, or in $\mathbb{Q}\Gamma$ through Theorem 9.129.8. For $K'$ both sequences have one class, so Corollary 9.132.5 gives nothing. The first levels of the coordinates $Y$ (Theorem 9.61.13, part 1), $z$ (Corollary 9.132.5, part 5, and part 3 above) and $v$ (part 3 above) are not algebraically maximal. We do not call this pattern an obstruction. A coordinate that is not of the form of Theorem 9.132.1 can still have an algebraically maximal first level, and Theorem 9.136.1 finds one for generic coefficients.
 
 Status: a remark of this project from the q9826i research notes, checked by the referee report on them. The sentence of the notes that names the one-class pattern as an obstruction, also in the narrowed wording of repair R10, is not used.
 
@@ -314,7 +314,7 @@ This statement is not in Lean.
 
 For the data of Theorem 9.53.18 the coordinate $z$ is the remaining natural coordinate. Its first level is a finite extension of $L = h(B)$.
 
-**Proposition 9.132.14 (the first level of $z$ for the data of Theorem 9.53.18).** Take the data of Part B, for any $p$.
+**Proposition 9.131.14 (the first level of $z$ for the data of Theorem 9.53.18).** Take the data of Part B, for any $p$.
 
 1. $h(K_0(z))$ is valued-isomorphic over $K_0$ to $L(\theta) = h(K_0(\theta))$.
 2. For E2 and E8 with $t = cu^\gamma$ as in Proposition 9.53.8, $E(\theta) = h(K_0(\theta_1))$, where $\theta = \theta_1^p$. Also $[E(\theta) : L(\theta)] = e(E(\theta)/L(\theta)) = p$. So if $E(\theta)$ is algebraically maximal, then $L(\theta)$ is algebraically maximal.
@@ -333,7 +333,7 @@ For E2 and E8 the field $E$ is algebraically maximal (Corollary 9.129.5). Algebr
 
 We return to the bases of Parts B and C, with $p = 2$ and $\Gamma = \Gamma_0$, and assume that the tail has an algebraically maximal first level. Then the tools of Sections 9.121 and 9.126 apply to every step in (O2) over such a base.
 
-**Proposition 9.132.15 (steps over the new bases).** Let $K'$ be a base of Corollary 9.132.3, part 4, or of Corollary 9.132.5, part 4, with $h(K_0(v))$ algebraically maximal, where $v$ stands for $v$ or $v_m$, and with the presentation $(v, z)$, where $z$ stands for $z$ or $z_m$. Let $D = \Lambda_w$ in the first case and $D = \nu(m) + L_\varrho$ in the second. Let $F = K'(y)$ be a step that lies in (O2), with $\varphi(y) = f$.
+**Proposition 9.131.15 (steps over the new bases).** Let $K'$ be a base of Corollary 9.132.3, part 4, or of Corollary 9.132.5, part 4, with $h(K_0(v))$ algebraically maximal, where $v$ stands for $v$ or $v_m$, and with the presentation $(v, z)$, where $z$ stands for $z$ or $z_m$. Let $D = \Lambda_w$ in the first case and $D = \nu(m) + L_\varrho$ in the second. Let $F = K'(y)$ be a step that lies in (O2), with $\varphi(y) = f$.
 
 1. $y \notin K'^h$. The element $z$ has transcendental type over $K = K_0(v)$, it is not dense, and its distance is $\Lambda_\theta$ or $\nu(\mu)$. Every $g \in (f + \varphi(K'^h)) \cap K(z)$ lies outside $K$ and satisfies the five conditions of Theorem 9.121.18, part 5. The field $K$ is relatively algebraically closed in $F$, and $F$ is not rational over $K$.
 2. Every coordinate $\omega$ of $F$ satisfies $\nu(\omega - v) < D$, and so does every $\omega \in F^h$ with $F^h = h(K_0(\omega, s'))$ for some $s'$. The same holds with $v$ replaced by the tail $w'$ or $m\varrho$, which lies in $K'^h$.
@@ -351,7 +351,7 @@ This statement is not in Lean.
 
 The next statement is conditional. It names what remains of (O2) at $\tau = 2$ if the bases of kind (O-b) do not exist.
 
-**Proposition 9.132.16 (a conditional reduction).** Assume these two statements.
+**Proposition 9.131.16 (a conditional reduction).** Assume these two statements.
 
 - (i) No base of kind (O-b) exists: every field $K'$ of data of T5-R with $\tau(K') = 2$ in cell at most 3 over which some step lies in (O2) has a coordinate with an algebraically maximal first level.
 - (ii) The one-step reduction (open item 1 of Section 9.121): every field of (O2) is a step of degree two over a field of data of T5-R with $\tau = 2$ in cell at most 3.
@@ -370,7 +370,7 @@ The proposition adds nothing that closes (O2). It is the dichotomy of Remark 9.1
 
 Theorem 9.129.3 used a base change and a descent from an algebraically maximal field. One may ask whether the same tools give a contradiction from the centers of case (i) of Theorem 9.126.19. They do not, for this reason: every field they reach lies above $h(B)$, which is not algebraically maximal on (O2).
 
-**Proposition 9.132.17 (purely ramified extensions of $h(B)$).** Let $(Y, z)$ be an (O2) datum, with $B = K_0(Y)$. Let $N'$ be a finite extension of $h(B)$ with $[N' : h(B)] = e(N'/h(B))$. Then $N'$ is not algebraically maximal. For instance, let $\gamma \in \mathbb{Q}\Gamma$ have order $m$ modulo $\Gamma$, and put $N' = h(B)(u^\gamma)$. Then $[N' : h(B)] = e(N'/h(B)) = m$, and $N'$ is not algebraically maximal. The same holds for $h(K_0(y'))(u^\gamma)$ for every twin $y'$ of $Y$, that is, every $y' \in \mathbb{M}$ with $\nu(Y - y') \ge \ell = \operatorname{dist}(Y, K_0)$.
+**Proposition 9.131.17 (purely ramified extensions of $h(B)$).** Let $(Y, z)$ be an (O2) datum, with $B = K_0(Y)$. Let $N'$ be a finite extension of $h(B)$ with $[N' : h(B)] = e(N'/h(B))$. Then $N'$ is not algebraically maximal. For instance, let $\gamma \in \mathbb{Q}\Gamma$ have order $m$ modulo $\Gamma$, and put $N' = h(B)(u^\gamma)$. Then $[N' : h(B)] = e(N'/h(B)) = m$, and $N'$ is not algebraically maximal. The same holds for $h(K_0(y'))(u^\gamma)$ for every twin $y'$ of $Y$, that is, every $y' \in \mathbb{M}$ with $\nu(Y - y') \ge \ell = \operatorname{dist}(Y, K_0)$.
 
 Status: a result of this project from the q9826i research notes, checked by the referee report on them, with its repair R14 (the extension to twins is valued because the valuation extends uniquely). The proof in this section has not had an outside reading.
 
@@ -380,7 +380,7 @@ This statement is not in Lean.
 
 For a twin $y'$, Proposition 9.129.18 gives a valued isomorphism $\sigma : h(K_0(y')) \to h(B)$ over $K_0$. The field $h(K_0(y'))$ also has the value group $\Gamma$, so $X^m - u^{m\gamma}$ is irreducible over it too. Since $u^{m\gamma} \in K_0$ is fixed by $\sigma$, the map $\sigma$ extends to a field isomorphism $\sigma' : h(K_0(y'))(u^\gamma) \to h(B)(u^\gamma)$ with $u^\gamma \mapsto u^\gamma$. The map $\nu \circ \sigma'$ is a valuation that extends $\nu$ on the henselian field $h(K_0(y'))$, and such an extension is unique. So $\sigma'$ is valued, and the first part applies. $\square$
 
-**Remark 9.132.18 (no contradiction from case (i) by base change).** Base change plus descent cannot give a contradiction from the centers of case (i). The descent of Lemma 9.129.1 carries algebraic maximality downward only. Every field that it reaches from the centers that case (i) produces lies above $h(B)$ or above a twin of $Y$, and Proposition 9.132.17 shows that these fields are not algebraically maximal. Theorem 9.129.3 worked because $E = h(B)(Z)$ is a different field: a purely inseparable extension of $h(B)$, not a field of a twin of $Y$. On (O2) nothing is known that puts $Z$ near a coordinate of $F$. So no contradiction follows, and no construction either. Proposition 9.129.18 stays in its narrow form: the centers that case (i) produces are twins of $Y$, and an algebraically maximal center elsewhere is not excluded.
+**Remark 9.131.18 (no contradiction from case (i) by base change).** Base change plus descent cannot give a contradiction from the centers of case (i). The descent of Lemma 9.129.1 carries algebraic maximality downward only. Every field that it reaches from the centers that case (i) produces lies above $h(B)$ or above a twin of $Y$, and Proposition 9.132.17 shows that these fields are not algebraically maximal. Theorem 9.129.3 worked because $E = h(B)(Z)$ is a different field: a purely inseparable extension of $h(B)$, not a field of a twin of $Y$. On (O2) nothing is known that puts $Z$ near a coordinate of $F$. So no contradiction follows, and no construction either. Proposition 9.129.18 stays in its narrow form: the centers that case (i) produces are twins of $Y$, and an algebraically maximal center elsewhere is not excluded.
 
 Status: a remark of this project from the q9826i research notes, checked by the referee report on them, which kept the narrow wording.
 
@@ -390,7 +390,7 @@ This statement is not in Lean.
 
 We check the results above against the family of Definition 9.106.1. Its exponents $\gamma_j$ lie in $2^j\Gamma_0$, so they converge $2$-adically to $0$.
 
-**Remark 9.132.19 (the family is consistent with these results).**
+**Remark 9.131.19 (the family is consistent with these results).**
 
 1. Let $U = K_0(t_2)$. For $j \ge 1$ the exponents $\gamma_j$ of $t_2$ lie in $2\Gamma_0$, so all but one exponent lie in the class $0$. The element $t_2$ is transcendental over $K_0$ (Lemma 9.106.2, part 4). So $h(U)$ is not algebraically maximal (Proposition 9.132.6 with $\Delta = \Gamma_0$ and $c = 0$). The witness is $W = (t_2 - a_0u^{\gamma_0})^{1/2} = y_1$, by identity (1) of Section 9.106: $y_1^2 = t_2 - S_1$. The same argument, with the identity $y_n = s_n + y_{n+1}^2$, shows that no $h(K_0(y_n))$ is algebraically maximal. This agrees with the purely inseparable tower $y_n$ of the family.
 2. Theorem 9.132.1 does not apply to the family in its given form. The approximants of $t_1$ over $U$ are purely inseparable over $U$ ($T_N \in U^{1/2^N}$, Lemma 9.106.2, part 3). They are not Artin-Schreier centers with $\mu\varphi(b/\mu)$ in the field. Proposition 9.132.11 then says only that a Frobenius coordinate built from such a center is not algebraically maximal.

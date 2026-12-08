@@ -59,7 +59,7 @@ So $\nu(\sigma) = -\sqrt2$, $\nu(t_1) = -p\sqrt2$, $\lambda_1 = -p$ and $\Delta_
 
 The test rests on one fact about binomial coefficients modulo $p$.
 
-**Lemma 9.133.1 (a Lucas fact).** Let $m \ge 1$, and write $m = p^em'$ with $p \nmid m'$. If $1 \le i \le m$ and $\binom mi \not\equiv 0 \pmod p$, then $p^e$ divides $i$, so $p^e \le i$. Also $\binom m{p^e} \not\equiv 0 \pmod p$.
+**Lemma 9.132.1 (a Lucas fact).** Let $m \ge 1$, and write $m = p^em'$ with $p \nmid m'$. If $1 \le i \le m$ and $\binom mi \not\equiv 0 \pmod p$, then $p^e$ divides $i$, so $p^e \le i$. Also $\binom m{p^e} \not\equiv 0 \pmod p$.
 
 Status: proved here. It is elementary.
 
@@ -67,7 +67,7 @@ This statement is not in Lean.
 
 *Proof.* Write $m = \sum_km_kp^k$ and $i = \sum_ki_kp^k$ in base $p$. By Lucas' theorem, $\binom mi \equiv \prod_k\binom{m_k}{i_k} \pmod p$, and $\binom{m_k}{i_k} = 0$ when $i_k > m_k$. The digits $m_k$ with $k < e$ are $0$. So the product is not $0$ only if $i_k = 0$ for every $k < e$, that is, only if $p^e$ divides $i$. For $i = p^e$ the only nonzero digit is $i_e = 1$, and $m_e \ge 1$ because $m_e$ is the last digit of $m'$ and $p \nmid m'$. So every factor is $\binom{m_k}{0} = 1$ or $\binom{m_e}{1} = m_e \not\equiv 0$. $\square$
 
-**Proposition 9.133.2 (the monomial test).** Let $M \subseteq \tilde\Omega$ be a henselian field with $K_0 \subseteq M$. Let $s \in \tilde\Omega$ with $(K_0, s)$ admissible and $\nu(s - a) \in \Gamma$ for every $a \in K_0$. Note that $\Gamma \subseteq \nu(M^\times)$, since $K_0 \subseteq M$. Let $F = \sum_{m=0}^nb_mX^m \in M[X]$ be nonconstant with $F(s) \in M$, and assume that $F$ satisfies (MT) at $s$. Then $s \in M$.
+**Proposition 9.132.2 (the monomial test).** Let $M \subseteq \tilde\Omega$ be a henselian field with $K_0 \subseteq M$. Let $s \in \tilde\Omega$ with $(K_0, s)$ admissible and $\nu(s - a) \in \Gamma$ for every $a \in K_0$. Note that $\Gamma \subseteq \nu(M^\times)$, since $K_0 \subseteq M$. Let $F = \sum_{m=0}^nb_mX^m \in M[X]$ be nonconstant with $F(s) \in M$, and assume that $F$ satisfies (MT) at $s$. Then $s \in M$.
 
 Status: a result of this project from the sep2f research notes, checked by the referee report on them, which found it correct after a change of wording in the hypothesis on value groups. It is proved here from Lemma 9.116.27.
 
@@ -94,11 +94,11 @@ Only finitely many $m$ and $i$ occur. So for all large $r$, every surviving term
 $$\nu(P'(a_r)) + \gamma_r < \nu(P^{[i]}(a_r)) + i\gamma_r \quad \text{for each } i \ge 2,$$
 where the right side is $\infty$ if $P^{[i]}(a_r) = 0$. Fix such an $r$. The element $T_0 = a_r$ lies in $K_0 \subseteq M$, and $\gamma_r = \nu(s - T_0)$ lies in $\Gamma \subseteq \nu(M^\times)$. Lemma 9.116.27 gives $s \in M$. $\square$
 
-**Remark 9.133.3 (the same technique as Corollary 9.116.28).** Corollary 9.116.28 and Proposition 9.127.19 also apply Lemma 9.116.27 at a point $T_0 \in K_0$. Proposition 9.133.2 extends them in two ways. It allows any nonadditive $F$. And it reads its hypothesis from the values of the coefficients alone, with no evaluation at $s$. It uses no Kaplansky theory, no henselian monomial base, no independence of a pair, and no Setting H. The control case shows why $p \nmid m_0$ is needed: if the unique minimizer $m_0$ is divisible by $p$, its term vanishes in $F'$, and the index $1$ quantity does not see $\omega_{m_0}$.
+**Remark 9.132.3 (the same technique as Corollary 9.116.28).** Corollary 9.116.28 and Proposition 9.127.19 also apply Lemma 9.116.27 at a point $T_0 \in K_0$. Proposition 9.133.2 extends them in two ways. It allows any nonadditive $F$. And it reads its hypothesis from the values of the coefficients alone, with no evaluation at $s$. It uses no Kaplansky theory, no henselian monomial base, no independence of a pair, and no Setting H. The control case shows why $p \nmid m_0$ is needed: if the unique minimizer $m_0$ is divisible by $p$, its term vanishes in $F'$, and the index $1$ quantity does not see $\omega_{m_0}$.
 
 Status: a reading of the proofs.
 
-**Corollary 9.133.4 (an (MT) representative gives a generator).** Let $\wp(\theta) = g$ be a defect step over $N_2$. Assume that $[g]_{N_2}$ contains $w = F(t_1) = \sum_mb_mt_1^m$ with $F \in E_2[X]$, and that $F$ satisfies (MT) at $t_1$.
+**Corollary 9.132.4 (an (MT) representative gives a generator).** Let $\wp(\theta) = g$ be a defect step over $N_2$. Assume that $[g]_{N_2}$ contains $w = F(t_1) = \sum_mb_mt_1^m$ with $F \in E_2[X]$, and that $F$ satisfies (MT) at $t_1$.
 1. $N_2 = h(k(x, w, t_2))$. So $w \in \mathrm{Gen}(N_2)$ with the partner $t_2$.
 2. Let $c \in N_2$ with $g - \wp(c) = w$. Then $N_2(\theta) = h(k(x, \theta - c, t_2))$. So (a), (b) and (c) of Theorem 9.28.27 hold.
 3. (Alt1') holds for the presentation $(w, t_2)$.
@@ -117,7 +117,7 @@ This statement is not in Lean.
 
 For the exchanged form, $(K_0, t_2)$ is admissible (Setting), and the same proof applies with $M = h(k(x, F(t_2), t_1))$. $\square$
 
-**Corollary 9.133.5 (leading monomials prime to $p$).** Let $\wp(\theta) = g$ be a defect step over $N_2$ whose class contains $ct_1^m + E$, with $c \in h(K_0)$ nonzero, $m \ge 1$, $p \nmid m$ and $E \in E_2$ arbitrary. Then the conclusions of Corollary 9.133.4 hold. In particular they hold for $ct_1^{p+1} + E$. The same holds for $ct_2^m + D$ with $D \in N_1$.
+**Corollary 9.132.5 (leading monomials prime to $p$).** Let $\wp(\theta) = g$ be a defect step over $N_2$ whose class contains $ct_1^m + E$, with $c \in h(K_0)$ nonzero, $m \ge 1$, $p \nmid m$ and $E \in E_2$ arbitrary. Then the conclusions of Corollary 9.133.4 hold. In particular they hold for $ct_1^{p+1} + E$. The same holds for $ct_2^m + D$ with $D \in N_1$.
 
 Status: a result of this project from the sep2f research notes, checked by the referee report on them, which found it correct. It holds on any data of the Setting.
 
@@ -127,7 +127,7 @@ This statement is not in Lean.
 
 So HR for the class $ct_1^{p+1} + E$ of item 1 of the list "What stays open" of Section 9.127 is known on any data. On the data of Theorem 9.28.23 it also follows from Proposition 9.28.44: there $(t_1, t_2)$ is independent over $h(K_0)$ (Theorem 9.28.41, part 1), and $M'(cX^{p+1} + E) = \{1\}$ (Example 9.133.10 and Lemma 9.133.8). What stays open for this class is only the question whether its peeling stops.
 
-**Corollary 9.133.6 (a leading monomial with an additive part).** Let
+**Corollary 9.132.6 (a leading monomial with an additive part).** Let
 $$f = cX^m + a_1X + \sum_{l=1}^{L}c_lX^{p^l}$$
 with $c, a_1, c_l \in h(K_0)$, $m > 1$ and $p \nmid m$, and let $E \in E_2$. For the nonzero coefficients put
 $$\omega_m = \nu(c) + m\nu(t_1) + \Delta_1, \qquad \omega_1 = \nu(a_1) + \lambda_1, \qquad \omega_{p^l} = \nu(c_l) + p^l\lambda_1.$$
@@ -141,7 +141,7 @@ This statement is not in Lean.
 
 For $c = 0$ the condition says that $a_1 \ne 0$ and $\omega_1 < \omega_{p^l}$ for each $l$ with $c_l \ne 0$. This is $(\nu(a_1) - \nu(c_l))/(p^l - 1) < \lambda_1$, the condition (N1') of Proposition 9.127.19 with $r_l = c_l$. So for $c = 0$, Corollary 9.133.6 is Proposition 9.127.19 in the $t_1$ direction. For $c \ne 0$ it adds a leading term $ct_1^m$ with $p \nmid m$.
 
-**Corollary 9.133.7 (monomial classes).** Let $\wp(\theta) = g$ be a defect step over $N_2$, and assume that $[g]_{N_2}$ contains $ct_1^it_2^j$ with $c \in h(K_0)$ nonzero, $i, j \ge 0$ and $(i, j) \ne (0, 0)$.
+**Corollary 9.132.7 (monomial classes).** Let $\wp(\theta) = g$ be a defect step over $N_2$, and assume that $[g]_{N_2}$ contains $ct_1^it_2^j$ with $c \in h(K_0)$ nonzero, $i, j \ge 0$ and $(i, j) \ne (0, 0)$.
 1. If $p \nmid i$, Corollary 9.133.4 applies to $F = (ct_2^j)X^i$. If $p \nmid j$, its exchanged form applies to $F = (ct_1^i)X^j$. This holds on any data of the Setting.
 2. In Setting H, for every such $(i, j)$, the step satisfies (a), hence (b) and (c), and (Alt1') holds for some presentation.
 
@@ -163,7 +163,7 @@ The proof of part 2 gives a general principle: in Setting H, a class that meets 
 
 Proposition 9.28.44 needs an independent pair and the condition $M'(F) = \{1\}$. The test (MT) implies this condition.
 
-**Lemma 9.133.8 ((MT) gives $M'(F) = \{1\}$).** Let $F \in E_2[X]$ be nonconstant and satisfy (MT) at $t_1$. Then $M'(F) = \{1\}$, and $\mu'_F = w'_1(F) = \omega_{m_0}$.
+**Lemma 9.132.8 ((MT) gives $M'(F) = \{1\}$).** Let $F \in E_2[X]$ be nonconstant and satisfy (MT) at $t_1$. Then $M'(F) = \{1\}$, and $\mu'_F = w'_1(F) = \omega_{m_0}$.
 
 Status: a result of this project from the sep2f research notes, checked by the referee report on them, which found it correct.
 
@@ -173,7 +173,7 @@ This statement is not in Lean.
 
 So on the data of Theorem 9.28.23, where $(t_1, t_2)$ is independent over $h(K_0)$, Corollary 9.133.4 is contained in Proposition 9.28.44. It adds two things. It needs neither independence nor the value of $\operatorname{dist}(t_1, E_2)$, and the open list of Section 9.28 asks whether $(t_1, t_2 - c)$ can be made independent for every t-element $t_2$ over $N_1$. And it is a termwise test on the values of the coefficients.
 
-**Example 9.133.9 (Example 9.28.46 without independence).** Take the data of Theorem 9.28.23, and let $\kappa_0 = x_1^{1-p}$ if $p$ is odd and $\kappa_0 = x_1x_2^{-2}$ if $p = 2$. Let $\eta$ be an integer with $\eta \ge 3p$ if $p$ is odd and $\eta \ge 6$ if $p = 2$, and put $g = t_1 + \kappa_0(1 + x_1^\eta t_1^2)t_2^p$, as in Example 9.28.46. Then $g = F(t_1)$ with
+**Example 9.132.9 (Example 9.28.46 without independence).** Take the data of Theorem 9.28.23, and let $\kappa_0 = x_1^{1-p}$ if $p$ is odd and $\kappa_0 = x_1x_2^{-2}$ if $p = 2$. Let $\eta$ be an integer with $\eta \ge 3p$ if $p$ is odd and $\eta \ge 6$ if $p = 2$, and put $g = t_1 + \kappa_0(1 + x_1^\eta t_1^2)t_2^p$, as in Example 9.28.46. Then $g = F(t_1)$ with
 $$F = X + \kappa_0t_2^p + \kappa_0x_1^\eta t_2^pX^2 \in E_2[X],$$
 and $F$ satisfies (MT) at $t_1$ with $m_0 = 1$. So Corollary 9.133.4 gives $N_2(\theta) = h(k(x, \theta, t_2))$, which is Example 9.28.46, part 4, with no use of Theorem 9.28.41, part 1.
 
@@ -187,7 +187,7 @@ This statement is not in Lean.
 
 So $\omega_2 > \omega_1$, and (MT) holds with $m_0 = 1$. Since $g = F(t_1)$, we take $c = 0$ in Corollary 9.133.4, part 2. $\square$
 
-**Example 9.133.10 (the weights of $cX^{p+1}$).** Let $c \in h(K_0)$ be nonzero, and let $f = cX^{p+1}$, with the weights at $t_1$. The indices $j \ge 1$ with $f^{[j]} \ne 0$ are $1$, $p$ and $p + 1$. The weight at the index $p$ exceeds the weight at the index $1$ by $(p - 1)\Delta_1$, and the weight at the index $p + 1$ exceeds it by $p\Delta_1$. So $M(f) = \{1\}$, and the least weight is $\nu(c) + p\nu(t_1) + \lambda_1$. On the data of Theorem 9.28.23 it is $\nu(c) - p - p^2\sqrt2$.
+**Example 9.132.10 (the weights of $cX^{p+1}$).** Let $c \in h(K_0)$ be nonzero, and let $f = cX^{p+1}$, with the weights at $t_1$. The indices $j \ge 1$ with $f^{[j]} \ne 0$ are $1$, $p$ and $p + 1$. The weight at the index $p$ exceeds the weight at the index $1$ by $(p - 1)\Delta_1$, and the weight at the index $p + 1$ exceeds it by $p\Delta_1$. So $M(f) = \{1\}$, and the least weight is $\nu(c) + p\nu(t_1) + \lambda_1$. On the data of Theorem 9.28.23 it is $\nu(c) - p - p^2\sqrt2$.
 
 Status: a result of this project from the sep2f research notes, checked by the referee report on them, which found it correct and checked it by exact computation.
 
@@ -199,7 +199,7 @@ This statement is not in Lean.
 
 We now turn to a separated form $D + E$. Lemma 9.133.11 puts (S1) in polynomial form, and Theorem 9.133.12 shows which separated steps (S1) and (S2) cover.
 
-**Lemma 9.133.11 ((S1) in polynomial form).** Let $D \in N_1$.
+**Lemma 9.132.11 ((S1) in polynomial form).** Let $D \in N_1$.
 1. (S1) holds for $D$ if and only if $[D]_{N_1}$ contains $f(t_1)$ for some nonconstant $f \in h(K_0)[X]$ with $M(f) = \{1\}$.
 2. (S1) for $D$ is equivalent to (S1) for $D + a$, for each $a \in h(K_0)$.
 3. If $[D]_{N_1}$ contains $F(t_1)$ for some $F \in h(K_0)[X]$ that satisfies (MT) at $t_1$, then (S1) holds.
@@ -224,7 +224,7 @@ So $t_1$ and $u$ are both coordinates of $N_1$ over $B$ in the sense of Section 
 
 For $E_2$ the same proofs apply, because $(K_0, t_2)$ is admissible and $\operatorname{dist}(t_2, K_0) < \infty$. $\square$
 
-**Theorem 9.133.12 (separated steps).** Let $\wp(\theta) = g = D + E$ be a defect step over $N_2$ with $D \in N_1$ and $E \in E_2$.
+**Theorem 9.132.12 (separated steps).** Let $\wp(\theta) = g = D + E$ be a defect step over $N_2$ with $D \in N_1$ and $E \in E_2$.
 1. On any data of the Setting: if (S1) or (S2) holds, then $[g]_{N_2}$ meets $\mathrm{Gen}(N_2)$, $N_2(\theta)$ is HR in the form (b) of Theorem 9.28.27, and (Alt1') holds for some presentation. This covers the case where $D + a$ is congruent to some $f(t_1)$ with $M(f) = \{1\}$ for some $a \in h(K_0)$, and the case where $[D]_{N_1}$ contains an (MT) polynomial in $t_1$ over $h(K_0)$, for instance $D = ct_1^{p+1}$, for any $E \in E_2$.
 2. In Setting H with $t_2$ a t-element over $N_1$: if the peeling of $D + E$ stops, then (S1) or (S2) holds. Here the peeling may stop at stage $0$, where one of the two classes is not ramified.
 3. In the same setting as part 2: if neither (S1) nor (S2) holds, then for every $a \in h(K_0)$ the classes $[D + a]_{N_1}$ and $[E - a]_{E_2}$ are both ramified, and the peeling of $D + E$ never stops.
@@ -254,7 +254,7 @@ In this part we bound the limit $v^*$ of an infinite peeling from both sides. Fo
 $$s_1(D) = \sup\{\operatorname{dist}(D', K_0) : D' \in [D]_{N_1}\}, \qquad s_1(E) = \sup\{\operatorname{dist}(E', K_0) : E' \in [E]_{E_2}\}.$$
 We write $\hat K_0$ for the closure of $K_0$ in $H$.
 
-**Lemma 9.133.13 (two bounds for $v^*$).** Work in Setting H. Let $\wp(\theta) = D + E$ be a defect step over $N_2$ with $D \in N_1$, $E \in E_2$, and $[D]_{N_1}$ and $[E]_{E_2}$ both ramified. Assume that the peeling of Proposition 9.116.12 never stops, with $v_n \uparrow v^* \le 0$.
+**Lemma 9.132.13 (two bounds for $v^*$).** Work in Setting H. Let $\wp(\theta) = D + E$ be a defect step over $N_2$ with $D \in N_1$, $E \in E_2$, and $[D]_{N_1}$ and $[E]_{E_2}$ both ramified. Assume that the peeling of Proposition 9.116.12 never stops, with $v_n \uparrow v^* \le 0$.
 1. $\nu(D' - a) < v^*$ for every $D' \in [D]_{N_1}$ and every $a \in \hat K_0$, and $\nu(E' - a) < v^*$ for every $E' \in [E]_{E_2}$ and every $a \in \hat K_0$.
 2. $s_1(D) \le v^*$ and $s_1(E) \le v^*$.
 3. $v^* \le p\delta_D$ and $v^* \le p\delta_E$.
@@ -276,7 +276,7 @@ This statement is not in Lean.
 
 (3) Let $n \ge 0$. By Proposition 9.116.12, part 3, the class $[D - P_n]_{N_1}$ is ramified with the supremum $v_n$, and $P_n$ is a finite sum of terms $cx^v$ with $c \in k$, $v < 0$ and $v \notin p\Gamma$. If $R_H(D) = P_n$, then $D - P_n \in \wp(H)$ (Lemma 9.116.33, parts 2 and 4), every element of the class has a value in $p\Gamma$ or a value at least $0$ (Lemma 9.28.1, part 4), and the class is not ramified. So $R_H(D) \ne P_n$. Theorem 9.127.6, part 1, with $P = P_n$ says that the class is ramified only if $u_0 = \min\operatorname{supp}(R_H(D) - P_n)$ is less than $p\delta_D$, and that the supremum is then $u_0$. So $v_n = u_0 < p\delta_D$. This holds for every $n$, so $v^* \le p\delta_D$. The bound $v^* \le p\delta_E$ follows in the same way from Theorem 9.127.6, part 2, and the class $[E + P_n]_{E_2}$. Finally $v^* \le 0$ because every $v_n$ is negative. $\square$
 
-**Corollary 9.133.14 (a quantitative stop).** In Setting H, let $\wp(\theta) = D + E$ be a defect step over $N_2$ with $D \in N_1$ and $E \in E_2$. If $s_1(D) > \min(p\delta_D, p\delta_E, 0)$ or $s_1(E) > \min(p\delta_D, p\delta_E, 0)$, then the peeling of $D + E$ stops. This contains the case of Corollary 9.116.35 in which $[D]_{N_1}$ or $[E]_{E_2}$ contains an element of $\hat K_0$, where $s_1 = \infty$.
+**Corollary 9.132.14 (a quantitative stop).** In Setting H, let $\wp(\theta) = D + E$ be a defect step over $N_2$ with $D \in N_1$ and $E \in E_2$. If $s_1(D) > \min(p\delta_D, p\delta_E, 0)$ or $s_1(E) > \min(p\delta_D, p\delta_E, 0)$, then the peeling of $D + E$ stops. This contains the case of Corollary 9.116.35 in which $[D]_{N_1}$ or $[E]_{E_2}$ contains an element of $\hat K_0$, where $s_1 = \infty$.
 
 Status: a result of this project from the sep2f research notes, checked by the referee report on them, with the repair of Lemma 9.133.13, part 3.
 
@@ -286,7 +286,7 @@ This statement is not in Lean.
 
 The next theorem restates Theorem 9.127.14 with its hypotheses written out. The proof of Theorem 9.127.14 uses the infinite peeling only through three facts, and we name them. We use the notation of Section 9.127: reduced forms (Part A there), the elements $A$, $A'$, $U$, the numbers $a = \nu(A)$ and $b_0 = \nu(U)$, the odd part $V$ and the coefficients $C_l$ of Lemma 9.127.8, and the resonance (RES).
 
-**Theorem 9.133.15 (Theorem 9.127.14 under explicit hypotheses).** Take the data of Theorem 9.28.23. Let
+**Theorem 9.132.15 (Theorem 9.127.14 under explicit hypotheses).** Take the data of Theorem 9.28.23. Let
 $$D = a_1t_1 + \sum_{l=1}^{L}r_lt_1^{p^l}, \qquad E = a_2t_2 + \sum_{k=1}^{K}d_kt_2^{p^k} + c$$
 be reduced forms in the sense of Section 9.127, with $a_1, a_2, r_l, d_k, c \in K_0$ and every $r_l$ and every $d_k$ odd. Let $v^* \le 0$ be a real number, and assume:
 - (F1) $\operatorname{supp}(R_H(D) + R_H(E)) \subseteq [v^*, 0)$;
@@ -314,7 +314,7 @@ Now let the separated form be any polynomial form. Let $f_1, f_2 \in K_0[T]$ and
 $$\nu_i = \operatorname{dist}(f_i^{\rm na}(t_i), K_0),$$
 which is $\infty$ if $f_i^{\rm na}$ is constant. If $f_i^{\rm na}$ is not constant, Lemma 4.2.26 gives $\nu_i = \min_{j \ge 1}(\beta_j(f_i^{\rm na}) + j\delta_{t_i})$.
 
-**Theorem 9.133.16 (separated forms that are not additive).** Take the data of Theorem 9.28.23, and let $D$, $E$, $\nu_1$, $\nu_2$ be as above. Let $\wp(\theta) = D + E$ be a defect step over $N_2$ with $[D]_{N_1}$ and $[E]_{E_2}$ both ramified. If the peeling of $D + E$ never stops, with the limit $v^*$, then $\min(\nu_1, \nu_2) \le v^*$. In particular:
+**Theorem 9.132.16 (separated forms that are not additive).** Take the data of Theorem 9.28.23, and let $D$, $E$, $\nu_1$, $\nu_2$ be as above. Let $\wp(\theta) = D + E$ be a defect step over $N_2$ with $[D]_{N_1}$ and $[E]_{E_2}$ both ramified. If the peeling of $D + E$ never stops, with the limit $v^*$, then $\min(\nu_1, \nu_2) \le v^*$. In particular:
 1. If $\nu_1 > \min(p\delta_D, p\delta_E, 0)$ and $\nu_2 > \min(p\delta_D, p\delta_E, 0)$, the peeling stops.
 2. If $\nu_1 > 0$ and $\nu_2 > 0$, the peeling stops, $[D + E]_{N_2}$ contains an additive class $f_1^{\rm add}(t_1) + f_2^{\rm add}(t_2) + c'$ with $c' \in K_0$, and Theorem 9.127.16 applies to it.
 3. The same holds for every choice of polynomial representatives $f_1(t_1)$ of $[D]_{N_1}$ and $f_2(t_2) + c$ of $[E]_{E_2}$. So an infinite peeling has $v^* \ge \min(\nu_1, \nu_2)$ for each such choice.
@@ -349,7 +349,7 @@ So $(D'', E'', v^*)$ satisfies (F1) to (F3) with $v^* \le 0$. This contradicts T
 
 (3) For other representatives $D_1 = f'_1(t_1) \in [D]_{N_1}$ and $E_1 = f'_2(t_2) + c_1 \in [E]_{E_2}$, the classes $[D_1 - P]_{N_1}$ and $[E_1 + P]_{E_2}$ agree with $[D - P]_{N_1}$ and $[E + P]_{E_2}$ for every $P \in K_0$. So the peeling of $D_1 + E_1$, for the step $\wp(\theta - z) = D_1 + E_1$ with $z \in N_2$, has the same $v_n$ and the same $v^*$. Apply the main claim to it. $\square$
 
-**Remark 9.133.17 (the reach of Theorem 9.133.16, and other data).**
+**Remark 9.132.17 (the reach of Theorem 9.133.16, and other data).**
 1. For $D = ct_1^{p+1}$, Example 9.133.10 gives $\nu_1 = \nu(c) - p - p^2\sqrt2$. This is far below $0$ unless $\nu(c)$ is large. So Theorem 9.133.16 says little about this class. HR for it comes from Corollary 9.133.5 instead. Theorem 9.133.16 is useful for classes whose non-additive part is close to $K_0$, for example a small multiple of a monomial of high value.
 2. Theorem 9.133.16 holds with the same proof on the data of Remark 9.127.25: Setting H, the facts (i) to (vi) listed there, and $t_2$ a t-element over $N_1$ where the peeling or Theorem 9.133.12, parts 2 and 3, need it. Theorem 9.133.16 adds nothing to that list, because the first fact in the proof of Lemma 9.133.13, Corollary 9.116.35 and Lemma 9.28.1 hold in all of Setting H.
 
@@ -359,7 +359,7 @@ Status: a reading of the proofs, checked by the referee report on the sep2f rese
 
 By Theorem 9.133.12 the open separated case is (O-sep). To find candidates for it, one looks for classes whose obvious representatives have no index prime to $p$ as their dominant index. Such a representative does not decide (S1), because (S1) asks about every element of the class. This part shows that a shift by an element of $\wp(N_1)$ often gives a representative with $M = \{1\}$, and it gives the exact ranges where a simple shift works.
 
-**Example 9.133.18 (a tie at the index $p$).** Take the data of Theorem 9.28.23. Choose $a \in K_0$ with $\nu(t_1 - a) \in (-p - \varepsilon, -p)$. Such $a$ exists, because $\lambda_1 = -p$ is a supremum that is not attained. Let $f = X^{p+1} - a^pX$, and put $b = \nu(t_1^p - a^p) = p\nu(t_1 - a)$, so $b \in (-p^2 - p\varepsilon, -p^2)$. Then:
+**Example 9.132.18 (a tie at the index $p$).** Take the data of Theorem 9.28.23. Choose $a \in K_0$ with $\nu(t_1 - a) \in (-p - \varepsilon, -p)$. Such $a$ exists, because $\lambda_1 = -p$ is a supremum that is not attained. Let $f = X^{p+1} - a^pX$, and put $b = \nu(t_1^p - a^p) = p\nu(t_1 - a)$, so $b \in (-p^2 - p\varepsilon, -p^2)$. Then:
 - $f^{[1]} = X^p - a^p$, so $\beta_1 = b$;
 - $f^{[p]} = X$, so $\beta_p = \nu(t_1) = -p\sqrt2$, which lies in $p\Gamma$;
 - $f^{[p+1]} = 1$, and $f^{[j]} = 0$ for $2 \le j \le p - 1$.
@@ -372,7 +372,7 @@ This statement is not in Lean.
 
 *Proof.* We have $\nu(a) = \nu(t_1)$, since $\nu(t_1 - a) > -p - \varepsilon > -p\sqrt2$. The Hasse derivatives follow from $\binom{p+1}j$, as in Example 9.133.10, and the $X$ term contributes only to $f^{[1]}$. With $\lambda_1 = -p$ the weights are $\beta_1 - p$, $\beta_p - p^2$ and $-(p + 1)p$. Since $b > -p^2 - p\varepsilon$, we get $b - p > -p^2 - p - p\varepsilon$. In the coordinate $y$, we have $\operatorname{dist}(y, K_0) = \lambda_1$, so $\Delta_y = -p - \nu(y)$, $\omega_{p+1} = p\nu(y) - p$ and $\omega_p = \nu(a) + p\lambda_1 = -p\sqrt2 - p^2$. Since $\nu(y) > -p - \varepsilon$, $\omega_{p+1} > -p^2 - p\varepsilon - p = \omega_p$. $\square$
 
-**Lemma 9.133.19 (the shift test).** Take the data of Theorem 9.28.23. Let $c_1, d \in K_0$ with $d \ne 0$, and put $\gamma' = \nu(c_1 - d^p)$, which is $\infty$ if $c_1 = d^p$, and $\delta = \nu(d)$.
+**Lemma 9.132.19 (the shift test).** Take the data of Theorem 9.28.23. Let $c_1, d \in K_0$ with $d \ne 0$, and put $\gamma' = \nu(c_1 - d^p)$, which is $\infty$ if $c_1 = d^p$, and $\delta = \nu(d)$.
 1. Let $p$ be odd. Then $c_1t_1^{2p} - \wp(dt_1^2) = f(t_1)$ with $f = (c_1 - d^p)X^{2p} + dX^2$. The weights of $f$ at $t_1$ are
 $$W_1 = \delta - p\sqrt2 - p, \quad W_2 = \delta - 2p, \quad W_p = \gamma' - p^2\sqrt2 - p^2, \quad W_{2p} = \gamma' - 2p^2,$$
 and no other index has $f^{[j]} \ne 0$. So $M(f) = \{1\}$ if and only if $\gamma' - \delta > p(p - 1)(1 + \sqrt2)$.
@@ -391,7 +391,7 @@ This statement is not in Lean.
 
 (3) The same Hasse derivatives at $t_2$, with $\nu(t_2) = 0$ and $\delta_{t_2} = 1/2$. For $p$ odd the weights are $W_1 = \delta + 1/2$, $W_2 = \delta + 1$, $W_p = \gamma' + p/2$ and $W_{2p} = \gamma' + p$. So $M(f) = \{1\}$ if and only if $\delta + 1/2 < \gamma' + p/2$. For $p = 2$ they are $W_1 = \delta + 1/2$, $W_3 = \delta + 3/2$, $W_4 = \gamma' + 2$, $W_6 = \gamma' + 3$, and $W_2 = \min(\gamma', \delta) + 1$ unless $\gamma' = \delta$. If $\gamma' - \delta > -1/2$, then $W_2 > W_1$ and $W_4 > W_1$, so $M(f) = \{1\}$. If $\gamma' - \delta \le -1/2$, then $\gamma' < \delta$, $W_2 = \gamma' + 1 \le W_1$, and $M(f) \ne \{1\}$. $\square$
 
-**Corollary 9.133.20 (where (S1) and (S2) hold).** Take the data of Theorem 9.28.23, and let $c_1, c_2 \in K_0$.
+**Corollary 9.132.20 (where (S1) and (S2) hold).** Take the data of Theorem 9.28.23, and let $c_1, c_2 \in K_0$.
 1. Let $p$ be odd. If $\nu(c_1) > p^2(1 + \sqrt2)$, then $[c_1t_1^{2p}]_{N_1}$ has (S1). If $\nu(c_2) > -p/2$, then $[c_2t_2^{2p}]_{E_2}$ has (S2).
 2. Let $p = 2$. If $\nu(c_1) > 4 + 8\sqrt2$, then $[c_1t_1^6]_{N_1}$ has (S1). If $\nu(c_2) > -1$, then $[c_2t_2^6]_{E_2}$ has (S2).
 
@@ -405,7 +405,7 @@ This statement is not in Lean.
 
 These ranges contain ramified classes. A class with an element of negative value outside $p\Gamma$ is ramified (Lemma 9.28.1, parts 2 and 3), and then neither Proposition 9.28.29 nor Corollary 9.28.30 applies to it.
 
-**Example 9.133.21 (ramified classes with (S1) or (S2)).** Take the data of Theorem 9.28.23.
+**Example 9.132.21 (ramified classes with (S1) or (S2)).** Take the data of Theorem 9.28.23.
 1. $p = 3$, $c_1 = x_1^{22}$ and $d = x_1^{-11}x_2^{13}$. Here $c_1$ is not a cube, $\delta = -11 + 13\sqrt2 \approx 7.385$ and $3\delta \approx 22.154 > 22$, so $\gamma' = 22$. Then $\gamma' - \delta \approx 14.615 > 6 + 6\sqrt2 \approx 14.485$. The weights at the indices $1, 2, 3, 6$ are about $0.142$, $1.385$, $0.272$ and $4$, so $M(f) = \{1\}$. The element $f(t_1)$ has the value $22 - 18\sqrt2 \approx -3.456$, which is negative and not in $3\Gamma$. So $[c_1t_1^6]_{N_1}$ is ramified and has (S1).
 2. $p = 2$, $c_1 = x_1^{-1}x_2^{12}$ and $d = x_1^4x_2^3$. Here $c_1$ is not a square, $\gamma' = -1 + 12\sqrt2 \approx 15.971$ and $\delta = 4 + 3\sqrt2 \approx 8.243$. The weights at the indices $1, 2, 3, 4, 6$ are about $0.586$, $0.657$, $2.243$, $2.314$ and $3.971$, so $M(f) = \{1\}$. The element $f(t_1)$ has the value $-1$, which is not in $2\Gamma$. So $[c_1t_1^6]_{N_1}$ is ramified and has (S1).
 3. More generally, let $p$ be odd, and let $a$ be an integer with $p^2(1 + \sqrt2) < a < 2p^2\sqrt2$ and $p \nmid a$. Then $[x_1^at_1^{2p}]_{N_1}$ is ramified and has (S1). For $p = 3$ the possible $a$ are $22$, $23$ and $25$.
@@ -421,7 +421,7 @@ This statement is not in Lean.
 
 (4) For $p = 3$, $\nu(d^3) \approx -0.515 > -1$, so $\gamma' = -1$ and $\gamma' - \delta \approx -0.828 > -1$. For $p = 2$, $\nu(d^2) = -6 + 4\sqrt2 \approx -0.343 > 1 - \sqrt2$, so $\gamma' = 1 - \sqrt2$ and $\gamma' - \delta = 4 - 3\sqrt2 \approx -0.243 > -1/2$. For $p = 5$, $\nu(d^5) \approx -0.858 > -2$, so $\gamma' = -2$ and $\gamma' - \delta \approx -1.828 > -2$. Lemma 9.133.19, part 3, gives $M(f) = \{1\}$. Since $\nu(t_2) = 0$, $\nu(f(t_2)) = \min(\gamma', \delta) = \gamma'$, and $-1 \notin 3\Gamma$, $1 - \sqrt2 \notin 2\Gamma$ and $-2 \notin 5\Gamma$. So the classes are ramified, and Lemma 9.133.11, part 1, gives (S2). $\square$
 
-**Remark 9.133.22 (the open range).** The bare representative $c_1t_1^{2p}$ has $M = \{p\}$ for $p$ odd, and $c_1t_1^6$ has $M = \{2\}$ for $p = 2$ (Lemma 4.2.27 and Lemma 9.133.1). One might expect that such a class has no (S1) when $c_1$ is not a $p$-th power. Example 9.133.21 shows that this is false. The class $[c_1t_1^{2p}]_{N_1}$ (resp. $[c_1t_1^6]_{N_1}$) is a candidate for (O-sep) only if $c_1$ satisfies:
+**Remark 9.132.22 (the open range).** The bare representative $c_1t_1^{2p}$ has $M = \{p\}$ for $p$ odd, and $c_1t_1^6$ has $M = \{2\}$ for $p = 2$ (Lemma 4.2.27 and Lemma 9.133.1). One might expect that such a class has no (S1) when $c_1$ is not a $p$-th power. Example 9.133.21 shows that this is false. The class $[c_1t_1^{2p}]_{N_1}$ (resp. $[c_1t_1^6]_{N_1}$) is a candidate for (O-sep) only if $c_1$ satisfies:
 
 (C1) no $f \in h(K_0)[X]$ with $f(t_1) \in [c_1t_1^{2p}]_{N_1}$ (resp. $[c_1t_1^6]_{N_1}$) has $M(f) = \{1\}$.
 
@@ -435,7 +435,7 @@ Status: proved here from Lemma 9.133.19, Corollary 9.133.20 and Example 9.133.21
 
 ### Part F. Polynomial representatives and separation
 
-**Proposition 9.133.23 (polynomial representatives in one coordinate).** Let $(K_0, t)$ be admissible, and put $N = h(k(x, t)) = h(K_0(t))$. Every $D \in N$ is congruent modulo $\wp(N)$ to $f(t)$ for some $f \in K_0[X]$. In particular, every $D \in N_1$, including rational functions of $t_1$ and elements of the henselization, is congruent to some $f_1(t_1)$, and every $E \in E_2$ is congruent to some $f_2(t_2)$.
+**Proposition 9.132.23 (polynomial representatives in one coordinate).** Let $(K_0, t)$ be admissible, and put $N = h(k(x, t)) = h(K_0(t))$. Every $D \in N$ is congruent modulo $\wp(N)$ to $f(t)$ for some $f \in K_0[X]$. In particular, every $D \in N_1$, including rational functions of $t_1$ and elements of the henselization, is congruent to some $f_1(t_1)$, and every $E \in E_2$ is congruent to some $f_2(t_2)$.
 
 Status: a result of this project from the sep2f research notes, checked by the referee report on them, which found it correct. It holds on any data of the Setting.
 
@@ -445,7 +445,7 @@ This statement is not in Lean.
 
 The peeling of Proposition 9.116.12 depends only on the classes $[D - P]_{N_1}$ and $[E + P]_{E_2}$ with $P \in K_0$. The series $R_H(D)$ and the number $\delta_D$ depend only on $[D]_{N_1}$, by Lemma 9.116.33, part 2, and the rule $h_{D - \wp(y)} = h_D - y$. The conditions (S1), (S2) and (MT) concern elements of the classes. So the question of an infinite peeling for separated forms reduces to $D = f_1(t_1)$ and $E = f_2(t_2) + c$ with $f_1, f_2 \in K_0[X]$ and $c \in K_0$. This answers the first half of item 8 of the list "What stays open" of Section 9.116 as a reduction: an infinite joint peeling with $D$ outside $K_0[t_1]$ exists if and only if one exists with $D \in K_0[t_1]$.
 
-**Proposition 9.133.24 (polynomial representatives in two coordinates).** Let $t_2$ be a t-element over $N_1$. Then every class $[g]_{N_2}$ contains $G(t_1, t_2)$ for some $G \in K_0[T_1, T_2]$.
+**Proposition 9.132.24 (polynomial representatives in two coordinates).** Let $t_2$ be a t-element over $N_1$. Then every class $[g]_{N_2}$ contains $G(t_1, t_2)$ for some $G \in K_0[T_1, T_2]$.
 
 Status: a result of this project from the sep2f research notes, checked by the referee report on them, which found it correct.
 
@@ -455,7 +455,7 @@ This statement is not in Lean.
 
 Write $G = \sum_mb_m(T_2)T_1^m$ with $b_m \in K_0[T_2]$. The class is *separated in $(t_1, t_2)$* if some such $G$ has no mixed monomials, up to $\wp(N_2)$.
 
-**Corollary 9.133.25 (an (MT) representative in either variable).** Let $\wp(\theta) = g$ be a defect step over $N_2$, and assume that $[g]_{N_2}$ contains $G(t_1, t_2)$ with $G \in K_0[T_1, T_2]$ such that one of these holds:
+**Corollary 9.132.25 (an (MT) representative in either variable).** Let $\wp(\theta) = g$ be a defect step over $N_2$, and assume that $[g]_{N_2}$ contains $G(t_1, t_2)$ with $G \in K_0[T_1, T_2]$ such that one of these holds:
 - $G$, as a polynomial in $T_1$ with the coefficients $b_m(t_2) \in E_2$, satisfies (MT) at $t_1$;
 - $G$, as a polynomial in $T_2$ with coefficients in $N_1$, satisfies (MT) at $t_2$.
 
@@ -469,7 +469,7 @@ This statement is not in Lean.
 
 For a presentation $(t'_1, t'_2)$ of $N_2$ we put $N'_1 = h(k(x, t'_1))$, $E'_2 = h(k(x, t'_2))$, and $\mathrm{Gen}(N'_1) = \{u \in N'_1 : N'_1 = h(k(x, u))\}$, and likewise $\mathrm{Gen}(E'_2)$.
 
-**Proposition 9.133.26 (separation and (a)).** Let $\wp(\theta) = g$ be a defect step over $N_2$.
+**Proposition 9.132.26 (separation and (a)).** Let $\wp(\theta) = g$ be a defect step over $N_2$.
 1. If (a) holds, then $g$ has a separated form with (S1) in some presentation: there are a presentation $(t'_1, t'_2)$ and $g' \in [g]_{N_2}$ with $g' \in \mathrm{Gen}(N'_1)$.
 2. Conversely, assume that for some presentation $(t'_1, t'_2)$ the class $[g]_{N_2}$ contains $D' + E'$ with $D' \in N'_1$, $E' \in E'_2$, and $[D']_{N'_1}$ meets $\mathrm{Gen}(N'_1)$, or $[E']_{E'_2}$ meets $\mathrm{Gen}(E'_2)$. Then (a) holds.
 3. In Setting H, (a) holds if and only if (Alt1') holds for some presentation. (Alt1') is a separated form with $E' = 0$.
@@ -486,7 +486,7 @@ This statement is not in Lean.
 
 So a separated form in some presentation follows from (a). It gives (a) only together with (S1) or (S2) in that presentation. A separated form alone is not known to suffice, because of (O-sep). In the fixed presentation $(t_1, t_2)$, a class with an (MT) representative in neither variable leads to the dominant index question at the second level: does $[g]_{N_2}$ contain $F(t_1)$ with $M'(F) = \{1\}$, or $F(t_2)$ with $M(F) = \{1\}$? This is the question of Definition 9.26.17, Theorem 9.26.25 and Question 9.6.11. Proposition 4.5.12, which gives $M = \{1\}$ at the first level, needs a henselian monomial base, and it is not available over $E_2$ or $N_1$. Theorem 9.28.23 shows that the dichotomy of the first and the second kind fails in general.
 
-**Remark 9.133.27 (what each result uses).**
+**Remark 9.132.27 (what each result uses).**
 1. Proposition 9.133.2, Corollaries 9.133.4 to 9.133.6, Corollary 9.133.7, part 1, Lemma 9.133.11 and Theorem 9.133.12, part 1, use only the admissible pairs $(K_0, t_1)$ and $(K_0, t_2)$, values in $\Gamma$, Lemma 9.116.27, Theorem 9.28.27, (a) implies (b), Corollary 9.28.28, and Section 4.5 over $h(K_0)$. They need no Setting H, no independence, and nothing from Remark 9.127.25. So they hold on any data of the Setting.
 2. Corollary 9.133.7, part 2, and Proposition 9.133.26, part 3, add Setting H, for Theorem 9.28.27, items 2 and 3.
 3. Theorem 9.133.12, parts 2 and 3, need Setting H and $t_2$ a t-element over $N_1$, through Proposition 9.28.29.

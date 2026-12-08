@@ -227,7 +227,7 @@ So the test of Section 9.99, What stays open, item 3, has this answer. Every sep
 
 Now we make the steps explicit. The Artin-Schreier steps are the minimal separable immediate steps of degree $p$. We write $\wp(y) = y^p - y$.
 
-**Proposition 9.102.12 (the Artin-Schreier form at $F_{ex}$).** In Setting 9.71.6, let $L = N_2(\theta)$ with $\wp(\theta) = g \in N_2$, and let $L/N_2$ be immediate of degree $p$. Then for all large $n$ there is $G_n \in K_0(X)$ with these properties.
+**Proposition 9.102.11 (the Artin-Schreier form at $F_{ex}$).** In Setting 9.71.6, let $L = N_2(\theta)$ with $\wp(\theta) = g \in N_2$, and let $L/N_2$ be immediate of degree $p$. Then for all large $n$ there is $G_n \in K_0(X)$ with these properties.
 
 1. $g - G_n(r_n) \in \wp(N_2)$. So $L = N_2(\theta_n)$ with $\wp(\theta_n) = G_n(r_n)$.
 2. $r_n$ is transcendental over $K_0$, with $\operatorname{dist}(r_n, K_0) < \infty$. The field $F_1 = K_0(r_n, \theta_n)$ is finite, separable and immediate over the rational function field $k(x, r_n)$: it equals $k(x, r_n)$, or it is an Artin-Schreier extension of $k(x, r_n)$ of degree $p$. Under the hypothesis $[L : N_2] = p$, the second case holds (Exercise 9).
@@ -247,7 +247,7 @@ So the explicit step lives over the rational field $k(x, r_n)$ of the tower of T
 
 For $n = 1$ the recipe needs nothing beyond Theorem 9.71.8, part 8. Here is a concrete case.
 
-**Example 9.102.13 (an explicit Artin-Schreier step over $F_{ex}$).** In Setting 9.71.6, choose $\gamma \in \Gamma$ with $\varepsilon_0 < \gamma < \zeta + \rho_1$. Such $\gamma$ exists because $\Gamma$ is dense in $\mathbb{R}$. The monomial $d = t^{-\gamma}$ lies in $K_0$. Put
+**Example 9.102.12 (an explicit Artin-Schreier step over $F_{ex}$).** In Setting 9.71.6, choose $\gamma \in \Gamma$ with $\varepsilon_0 < \gamma < \zeta + \rho_1$. Such $\gamma$ exists because $\Gamma$ is dense in $\mathbb{R}$. The monomial $d = t^{-\gamma}$ lies in $K_0$. Put
 
 $$g = t^{-\gamma}t_1 \in F, \qquad G(X) = t^{-\gamma}(X^{q_1} - zX + c_1) \in K_0[X].$$
 
@@ -269,7 +269,7 @@ This statement is not in Lean.
 
 The new first level is far from maximal. This matters because Proposition 9.99.16 shows that the method of Section 9.76 cannot reach (SEP-NG) with a first level that is separable-algebraically maximal.
 
-**Remark 9.102.14 (the new first level is not separable-algebraically maximal).** Let $M = h(F_1) = h(k(x, V))$ be the new first level of Corollary 9.102.10 or of Proposition 9.102.12. Then $M$ has a proper finite separable immediate extension. Indeed, $F_1$ is finite over $U$, so $M = N(U)F_1$ is finite over $N(U)$ (Exercise 6). By Theorem 9.71.9, part 3, $[A(U) : N(U)] = \infty$. So some $a \in A(U)$ does not lie in $M$. The element $a$ lies in $N_2 \subseteq L$, and it is separable over $U$ by Lemma 9.102.1. So $M(a) \subseteq L$ is a proper finite separable extension of $M$, and it is immediate because $L$ is immediate over $K_0$. Proposition 9.99.16 and What stays open, item 4, of Section 9.99 ask for a method with exactly such a first coordinate. Theorem S gives one at $F_{ex}$.
+**Remark 9.102.13 (the new first level is not separable-algebraically maximal).** Let $M = h(F_1) = h(k(x, V))$ be the new first level of Corollary 9.102.10 or of Proposition 9.102.12. Then $M$ has a proper finite separable immediate extension. Indeed, $F_1$ is finite over $U$, so $M = N(U)F_1$ is finite over $N(U)$ (Exercise 6). By Theorem 9.71.9, part 3, $[A(U) : N(U)] = \infty$. So some $a \in A(U)$ does not lie in $M$. The element $a$ lies in $N_2 \subseteq L$, and it is separable over $U$ by Lemma 9.102.1. So $M(a) \subseteq L$ is a proper finite separable extension of $M$, and it is immediate because $L$ is immediate over $K_0$. Proposition 9.99.16 and What stays open, item 4, of Section 9.99 ask for a method with exactly such a first coordinate. Theorem S gives one at $F_{ex}$.
 
 Status: a remark of this project from the sepng1 research notes, checked by the referee report on them. It is relative to Theorem 4.1.2, through the field $M$.
 
@@ -279,7 +279,7 @@ This statement is not in Lean.
 
 Theorem S needs a separable step. With one more hypothesis, a $p$-basis condition, it also treats inseparable steps whose completion stays separable. The idea is to change the base so that the step becomes separable (Proposition 9.24.31), and to keep $t_2$ as a coordinate of the new base.
 
-**Theorem 9.102.15 (finite immediate steps with $\hat L$ separable over $\hat F$).** Let $(x, t_1, t_2)$ be data of Target T5 with $m \ge 2$. Assume, for one $i \in \{1, 2\}$: $\operatorname{dist}(t_i, K_0) < \infty$, $A_{N_2}(t_i)$ is dense in $N_2$, and $(x, t_i)$ is a $p$-basis of $\hat F$. Let $L$ be a finite immediate extension of $N_2$ in $\tilde\Omega$, separable or not, such that $\hat L$ is separable over $\hat F$. Then $L$ is HR. In Setting 9.71.6 the hypotheses hold with $i = 2$.
+**Theorem 9.102.14 (finite immediate steps with $\hat L$ separable over $\hat F$).** Let $(x, t_1, t_2)$ be data of Target T5 with $m \ge 2$. Assume, for one $i \in \{1, 2\}$: $\operatorname{dist}(t_i, K_0) < \infty$, $A_{N_2}(t_i)$ is dense in $N_2$, and $(x, t_i)$ is a $p$-basis of $\hat F$. Let $L$ be a finite immediate extension of $N_2$ in $\tilde\Omega$, separable or not, such that $\hat L$ is separable over $\hat F$. Then $L$ is HR. In Setting 9.71.6 the hypotheses hold with $i = 2$.
 
 Status: a result of this project from the sepng1 research notes, checked by the referee report on them, with its repair R1 of Lemma 9.102.2, which we apply. It is relative to Theorem 4.1.2, so to [Kuh10]. The proof in this section has not had an outside reading.
 
@@ -301,7 +301,7 @@ Step 4 (Theorem S). Apply Theorem 9.102.3 to the data $(x, s, t_2)$ and to $L$, 
 
 For Setting 9.71.6, the hypotheses with $i = 2$ are Lemma 9.102.9, Theorem 9.71.8, part 7, and Theorem 9.71.9, part 6. $\square$
 
-**Remark 9.102.16 (where the proof stops when $\hat L$ is inseparable over $\hat F$).** Let $L$ be a finite immediate extension of $N_2$ at $F_{ex}$ with $\hat L$ inseparable over $\hat F$. For example, let $L = N_2(a^{1/p})$ be immediate with $a \in N_2$ and $a \notin \hat F^p$. The proof of Theorem 9.102.15 breaks at Step 3. As in Step 3, $x$ is $p$-independent in $\hat L$ and $[\hat L : \hat L^p] = p^{m+1}$. So $\hat L = \hat L^p(x, t_2)$ if and only if $t_2 \notin \hat L^p(x)$. Also $\hat L^p(x, t_2) = \hat F(\hat L^p)$, and for a finite extension $\hat L/\hat F$ the equality $\hat L = \hat F(\hat L^p)$ holds if and only if $\hat L/\hat F$ is separable. So here $t_2 \in \hat L^p(x)$, and Step 3 gives no $p$-basis of $F_2$ of the form $(x, t_2, s)$. Step 2 can still hold. For example, if $u^{1/p} \in L \setminus \hat F$ for some $u \in U$, then $u^{1/p} \in A_L(t_2)$, and the closure of $A_L(t_2)$ contains $\hat F(u^{1/p})$, which is $\hat L$ when $[\hat L : \hat F] = p$. We do not use Lemma 9.102.1 here, since it needs a separable extension. Question 9.102.34 asks about this case.
+**Remark 9.102.15 (where the proof stops when $\hat L$ is inseparable over $\hat F$).** Let $L$ be a finite immediate extension of $N_2$ at $F_{ex}$ with $\hat L$ inseparable over $\hat F$. For example, let $L = N_2(a^{1/p})$ be immediate with $a \in N_2$ and $a \notin \hat F^p$. The proof of Theorem 9.102.15 breaks at Step 3. As in Step 3, $x$ is $p$-independent in $\hat L$ and $[\hat L : \hat L^p] = p^{m+1}$. So $\hat L = \hat L^p(x, t_2)$ if and only if $t_2 \notin \hat L^p(x)$. Also $\hat L^p(x, t_2) = \hat F(\hat L^p)$, and for a finite extension $\hat L/\hat F$ the equality $\hat L = \hat F(\hat L^p)$ holds if and only if $\hat L/\hat F$ is separable. So here $t_2 \in \hat L^p(x)$, and Step 3 gives no $p$-basis of $F_2$ of the form $(x, t_2, s)$. Step 2 can still hold. For example, if $u^{1/p} \in L \setminus \hat F$ for some $u \in U$, then $u^{1/p} \in A_L(t_2)$, and the closure of $A_L(t_2)$ contains $\hat F(u^{1/p})$, which is $\hat L$ when $[\hat L : \hat F] = p$. We do not use Lemma 9.102.1 here, since it needs a separable extension. Question 9.102.34 asks about this case.
 
 Status: a remark written for this section from the repair R3 of the referee report on the sepng1 research notes, which we apply. It replaces the paragraph of the notes on this case.
 
@@ -311,7 +311,7 @@ This statement is not in Lean.
 
 At $F_{ex}$ the density of $A(U)$ is a theorem (Theorem 9.71.8, part 7). At an NG base with $\tau = 1$ and $\delta = 1$ it comes from Corollary 9.103.11, with no outside input. With this input Theorem S gives (SEP-NG) at these bases. At $\delta = 2$ the density is not known in general. Proposition 9.55.7, part 2, which an earlier form of this part used, is false at $\delta = 2$ (Section 9.104).
 
-**Theorem 9.102.17 ((SEP-NG)$_{\tau=1}$ where the density is known).** Let $F'$ be an NG base with $\tau(F') = 1$. Assume that $\delta(F') = 1$, or that $F'$ or its swapped data lie in (O1-K), or that $F' = F_{ex}$. Then each finite separable immediate extension $L$ of $h(F')$ in $\tilde\Omega$ is HR. At the NG bases with $\tau = 1$ and $\delta = 2$ outside the Krasner class, this is open (Section 9.104).
+**Theorem 9.102.16 ((SEP-NG)$_{\tau=1}$ where the density is known).** Let $F'$ be an NG base with $\tau(F') = 1$. Assume that $\delta(F') = 1$, or that $F'$ or its swapped data lie in (O1-K), or that $F' = F_{ex}$. Then each finite separable immediate extension $L$ of $h(F')$ in $\tilde\Omega$ is HR. At the NG bases with $\tau = 1$ and $\delta = 2$ outside the Krasner class, this is open (Section 9.104).
 
 Status: a result of this project from the sepng1 research notes, checked by the referee report on them, with its repair R1 of Lemma 9.102.2, which we apply. The notes stated the theorem for all NG bases with $\tau = 1$, relative to [KT18, Lemma 2.4], through Proposition 9.55.7, part 2. Section 9.104 refutes the forward direction of [KT18, Lemma 2.4](b) in characteristic $p$, and it shows that Proposition 9.55.7, part 2, is false at $\delta = 2$. So the general statement has lost its proof. It holds at $\delta = 1$ by Corollary 9.103.11 (see also Corollary 9.103.14), and on the Krasner class by Proposition 9.102.24. It is open at $\delta = 2$ outside the Krasner class. The result is relative to Theorem 4.1.2, so to [Kuh10], to Section 9.10, and to Theorem 9.11.3, through Corollary 9.11.6. The proof in this section has not had an outside reading. Status note (Section 9.112): the general statement, for all NG bases with $\tau = 1$, every $\delta$ and every $p$, now holds by a new proof that does not use density (Theorem 9.112.9). That proof has the inputs named here and, in addition, Theorem 9.12.2, part 3, and Theorem 9.103.4.
 
@@ -325,7 +325,7 @@ The cases of (O1-K) and of $F_{ex}$. If $F'$ lies in (O1-K), the text after Prop
 
 Part F extends the theorem to the Krasner class (Proposition 9.102.24). It also shows that the missing density is the statement (LOC*), which is the same as Proposition 9.55.7, part 2 (Corollary 9.102.26). Section 9.104 shows that (LOC*) is false. So the open class is the class of the NG bases with $\tau = 1$ and $\delta = 2$ outside the Krasner class.
 
-**Corollary 9.102.18 (Question 9.99.18 at deficit one).** (HR-R) holds for all data of T5-R with $\tau = 1$ and $\delta = 1$. This includes the inseparable steps over $F_{ex}^h$ that Theorem 9.102.15 leaves open, since $\delta(F_{ex}) = 1$. For the data of T5-R with $\tau = 1$ and $\delta = 2$, (HR-R) is open (Section 9.104).
+**Corollary 9.102.17 (Question 9.99.18 at deficit one).** (HR-R) holds for all data of T5-R with $\tau = 1$ and $\delta = 1$. This includes the inseparable steps over $F_{ex}^h$ that Theorem 9.102.15 leaves open, since $\delta(F_{ex}) = 1$. For the data of T5-R with $\tau = 1$ and $\delta = 2$, (HR-R) is open (Section 9.104).
 
 Status: a result of this project from the sepng1 research notes, checked by the referee report on them. The notes stated it for all data of T5-R with $\tau = 1$, relative to [KT18, Lemma 2.4], through Theorem 9.102.17. Section 9.104 refutes the direction of [KT18, Lemma 2.4](b) that this proof used, so the general claim is open at $\delta = 2$. At $\delta = 1$ it is Theorem 9.103.15, with the status given there. Question 9.99.18 is open at $\delta = 2$ outside the Krasner class. Status note (Section 9.112): (HR-R) now holds for all data of T5-R with $\tau = 1$, for every $\delta$ (Corollary 9.112.11), with the status of Theorem 9.99.7 and of Theorem 9.112.9.
 
@@ -333,7 +333,7 @@ This statement is not in Lean.
 
 *Proof.* Theorem 9.103.15. The field $F_{ex}$ has $\tau = 1$ and $F_{ex} \not\subseteq \operatorname{cl}(t_1)$ (Theorem 9.71.8, parts 3 and 6), so $\delta(F_{ex}) = 1$ by Remark 9.103.12. $\square$
 
-**Remark 9.102.19 (the method gives nothing at $\tau = 2$).** Let $F$ be data of T5-R with $\tau(F) = 2$. By Theorem 9.93.7, $\partial_1$ and $\partial_2$ are both continuous. By Proposition 9.55.7, part 1, $A(U)$ is not dense in $\hat F$. When the swapped data are data of T5-R, Proposition 9.55.7, part 1, for them shows that $A(E)$ is not dense in $\hat F$ either. So the density of $A_{N_2}(t_i)$ in $N_2$ fails for both given coordinates, and the route of Theorem 9.102.17 does not apply. In this form, Theorem S does not help (SEP) or Question 9.99.19. Part G shows more: no presentation of $N_2$ has a coordinate with this density (Corollary 9.102.30).
+**Remark 9.102.18 (the method gives nothing at $\tau = 2$).** Let $F$ be data of T5-R with $\tau(F) = 2$. By Theorem 9.93.7, $\partial_1$ and $\partial_2$ are both continuous. By Proposition 9.55.7, part 1, $A(U)$ is not dense in $\hat F$. When the swapped data are data of T5-R, Proposition 9.55.7, part 1, for them shows that $A(E)$ is not dense in $\hat F$ either. So the density of $A_{N_2}(t_i)$ in $N_2$ fails for both given coordinates, and the route of Theorem 9.102.17 does not apply. In this form, Theorem S does not help (SEP) or Question 9.99.19. Part G shows more: no presentation of $N_2$ has a coordinate with this density (Corollary 9.102.30).
 
 Status: a remark of this project from the sepng1 research notes, checked by the referee report on them, with its repair R2, which we apply: the statement is about the density of $A_{N_2}(t_i)$, not about hypothesis (ii) of Theorem 9.102.3. By Corollary 9.102.22 the two wordings are equivalent, so the caution of R2 is no longer needed.
 
@@ -353,7 +353,7 @@ the relative algebraic closure of $K_1$ in $L$. So $A_L(u) = A_L(K_0(u))$, and $
 
 The proof of (R) is the paragraph before Step 1 and Step 1 of the proof of Lemma 9.102.2, with $c = \min(0, \nu(y))$ (Exercise 11).
 
-**Lemma 9.102.20 (the closure of the algebraic part is separably closed).** Let $N'$ be a henselian subfield of $\mathbb{M}$, let $K_1$ be a subfield of $N'$, put $A = A_{N'}(K_1)$, and let $\hat A$ be the closure of $A$. Then $\hat A$ is a complete field, $\hat A \subseteq \hat N'$, and each $y \in \hat N'$ that is separable algebraic over $\hat A$ lies in $\hat A$.
+**Lemma 9.102.19 (the closure of the algebraic part is separably closed).** Let $N'$ be a henselian subfield of $\mathbb{M}$, let $K_1$ be a subfield of $N'$, put $A = A_{N'}(K_1)$, and let $\hat A$ be the closure of $A$. Then $\hat A$ is a complete field, $\hat A \subseteq \hat N'$, and each $y \in \hat N'$ that is separable algebraic over $\hat A$ lies in $\hat A$.
 
 Status: a result of this project from the sepng2 research notes, checked by the referee report on them, with its repair R6, which we apply: the proof cites Fact A of Section 9.16. It is elementary, and it needs no outside input.
 
@@ -367,7 +367,7 @@ The field $\hat A$ is complete, so it is henselian by (H), and so is $\hat A(y')
 
 The polynomial $Q$ is separable, and its coefficients lie in $A \subseteq N'$. So $y'$ is separable algebraic over $N'$, and $y' \in \hat N'$. By Fact A of Section 9.16, $y' \in N'$. The element $y'$ is algebraic over $A$, so it is algebraic over $K_1$. So $y' \in A \subseteq \hat A$. Then $\hat A(y) = \hat A(y') = \hat A$, and $y \in \hat A$. $\square$
 
-**Theorem 9.102.21 (condition (ii) is density).** Let $N'$ be a henselian subfield of $\mathbb{M}$, let $K_1$ be a subfield of $N'$, and let $L$ be a finite separable extension of $N'$ in $\mathbb{M}$, with $n = [L : N']$. Put $A = A_{N'}(K_1)$, and let $\hat A$ be its closure.
+**Theorem 9.102.20 (condition (ii) is density).** Let $N'$ be a henselian subfield of $\mathbb{M}$, let $K_1$ be a subfield of $N'$, and let $L$ be a finite separable extension of $N'$ in $\mathbb{M}$, with $n = [L : N']$. Put $A = A_{N'}(K_1)$, and let $\hat A$ be its closure.
 
 1. The minimal polynomial over $N'$ of each $c \in A_L(K_1)$ lies in $A[X]$. The field $A_L(K_1)$ is a finite separable extension of $A$ of degree at most $n$, and $A_L(K_1) = A(b)$ for some $b \in A_L(K_1)$.
 2. The closure of $A_L(K_1)$ is $\hat A(b)$.
@@ -385,7 +385,7 @@ This statement is not in Lean.
 
 (3) If $A$ is dense in $N'$, then $N'$ lies in the closure of $A$, and $A \subseteq A_L$. Conversely, let $N'$ lie in the closure of $A_L$, which is $\hat A(b)$ by part 2. This field is finite over the complete field $\hat A$, so it is complete by (H), and it is closed. So $\hat N' \subseteq \hat A(b)$. Also $\hat A \subseteq \hat N'$ by Lemma 9.102.20. The minimal polynomial of $b$ over $N'$ is separable, and it lies in $A[X]$ by part 1. So $b$ is separable over $\hat A$, and $\hat A(b)/\hat A$ is finite and separable. Each element of the intermediate field $\hat N'$ is separable algebraic over $\hat A$. By Lemma 9.102.20, $\hat N' = \hat A$. So $A$ is dense in $\hat N'$, and in $N'$. $\square$
 
-**Corollary 9.102.22 (condition (ii) does not depend on $L$).** In Theorem 9.102.3, condition (ii) holds for one finite separable extension $L$ of $N'$ if and only if $A_{N'}(s_i)$ is dense in $N'$. Then it holds for every finite separable extension of $N'$. If $(x, s_1, s_2)$ are data of T5-R and $i = 2$, this is the density of the field $A(U)$ of these data in $\hat F'$.
+**Corollary 9.102.21 (condition (ii) does not depend on $L$).** In Theorem 9.102.3, condition (ii) holds for one finite separable extension $L$ of $N'$ if and only if $A_{N'}(s_i)$ is dense in $N'$. Then it holds for every finite separable extension of $N'$. If $(x, s_1, s_2)$ are data of T5-R and $i = 2$, this is the density of the field $A(U)$ of these data in $\hat F'$.
 
 Status: a result of this project from the sepng2 research notes, checked by the referee report on them. It needs no outside input.
 
@@ -397,7 +397,7 @@ So the cautious wording of Remark 9.102.19 and of the text after Proposition 9.1
 
 The finiteness FIN of Question 9.7.4 blocks a coordinate. The next remark is a consequence of results that we already have.
 
-**Remark 9.102.23 (FIN blocks the coordinate).** Let $F' = k(x, s_1, s_2)$ be data of T5-R such that $s_1$ is transcendental over $L_{s_2}$, put $U' = K_0(s_2)$, and let FIN hold at $U'$: $[A_{N'}(s_2) : h(U')] < \infty$. By Corollary 9.101.7, part 1, for these data, the field $S_L$ of separable algebraic elements of $\hat F'$ over $L = L_{s_2}$ is not dense in $\hat F'$. It contains $A_{N'}(s_2)$ (Theorem 9.16.2, part 2). So $A_{N'}(s_2)$ is not dense, and by Corollary 9.102.22 condition (ii) fails for $s_2$ and every $L$. At an NG base with $\tau = 1$, the element $s_1$ is transcendental over $L_{s_2}$ (Corollary 9.11.6, part 1). So FIN at $K_0(s_2)$ excludes the coordinate $s_2$ for Theorem S.
+**Remark 9.102.22 (FIN blocks the coordinate).** Let $F' = k(x, s_1, s_2)$ be data of T5-R such that $s_1$ is transcendental over $L_{s_2}$, put $U' = K_0(s_2)$, and let FIN hold at $U'$: $[A_{N'}(s_2) : h(U')] < \infty$. By Corollary 9.101.7, part 1, for these data, the field $S_L$ of separable algebraic elements of $\hat F'$ over $L = L_{s_2}$ is not dense in $\hat F'$. It contains $A_{N'}(s_2)$ (Theorem 9.16.2, part 2). So $A_{N'}(s_2)$ is not dense, and by Corollary 9.102.22 condition (ii) fails for $s_2$ and every $L$. At an NG base with $\tau = 1$, the element $s_1$ is transcendental over $L_{s_2}$ (Corollary 9.11.6, part 1). So FIN at $K_0(s_2)$ excludes the coordinate $s_2$ for Theorem S.
 
 Status: a remark of this project from the sepng2 research notes, checked by the referee report on them, with its repair R6, which we apply: it is a consequence of Corollary 9.101.7, part 1, and Corollary 9.102.22, and not a new result.
 
@@ -405,7 +405,7 @@ This statement is not in Lean.
 
 Now the class where the density needs no outside input. Recall from Section 9.11 that, for data $(x, t_1, t_2)$ of T5-R and $L = L_{t_2}$, the element $t_1$ is Krasner approximable over $L$ if there are $a_n \in \mathbb{M}$, separable algebraic over $L$, with $\nu(t_1 - a_n) \to \infty$ and $\nu(t_1 - a_n) > \kappa_L(a_n)$ for each $n$. We say that an NG base $F' = k(x, s_1, s_2)$ with $\tau(F') = 1$ lies in the *Krasner class* if, for one order $(s_a, s_b)$ of its coordinates, $s_a$ is Krasner approximable over $L_{s_b}$.
 
-**Proposition 9.102.24 ((SEP-NG) on the Krasner class).** Let $F' = k(x, s_1, s_2)$ be an NG base with $\tau(F') = 1$ in the Krasner class, with the order $(s_a, s_b)$, and put $N' = h(F')$. Then $A_{N'}(s_b)$ is dense in $\hat F'$, and each finite separable immediate extension of $N'$ in $\tilde\Omega$ is HR. So (SEP-NG) holds at $F'$. The Krasner class contains each field of (O1-K) and the swapped data of each field of (O1-K), and it contains $F_{ex}$.
+**Proposition 9.102.23 ((SEP-NG) on the Krasner class).** Let $F' = k(x, s_1, s_2)$ be an NG base with $\tau(F') = 1$ in the Krasner class, with the order $(s_a, s_b)$, and put $N' = h(F')$. Then $A_{N'}(s_b)$ is dense in $\hat F'$, and each finite separable immediate extension of $N'$ in $\tilde\Omega$ is HR. So (SEP-NG) holds at $F'$. The Krasner class contains each field of (O1-K) and the swapped data of each field of (O1-K), and it contains $F_{ex}$.
 
 Status: a result of this project from the sepng2 research notes, checked by the referee report on them, with its repair R3, which we apply: it is relative to Theorem 4.1.2, so to [Kuh10], and to Section 9.10, through Theorem 9.10.9 in Proposition 9.11.14, part 1. The proof in this section has not had an outside reading.
 
@@ -427,7 +427,7 @@ Outside the Krasner class and at $\delta = 2$ we do not know the density. We now
 
 (LOC*) is a case of (LOC) with $t = s_1$. Indeed, $L'$ is complete, it contains $K_0(s_2)$, so it contains $K_0$, and it lies in $\hat F'$. The closure $N$ of $L'(s_1)$ contains $F'$ and lies in $\hat F'$, so $N = \hat F'$, and the hypothesis on $N$ in (LOC) is the hypothesis on $\hat F'$ in (LOC*). Also $s_1$ lies in $\operatorname{cl}(s_2)$, the closure of $K_0(s_2)^{ac}$, which lies in the closure of $L'^{ac}$. This is the extra hypothesis that Remark 9.55.8 names. On the other hand, $\partial_1$ is not continuous, so Lemma 9.13.6, part 3, puts $s_1$ in the closure of $L_{s_2}(s_1^p)$, which lies in the closure of $L'(s_1^p)$. So the conclusion of (LOC*) never holds, and (LOC*) says that its hypotheses never hold together.
 
-**Theorem 9.102.25 (the density, or a counterexample to (LOC*)).** Let $(x, s_1, s_2)$ be data of T5-R such that $\partial_1$ is not continuous. Put $F' = k(x, s_1, s_2)$, $N' = h(F')$ and $A = A_{N'}(s_2)$, and let $L'$ be the closure of $A$. Then exactly one of the following holds.
+**Theorem 9.102.24 (the density, or a counterexample to (LOC*)).** Let $(x, s_1, s_2)$ be data of T5-R such that $\partial_1$ is not continuous. Put $F' = k(x, s_1, s_2)$, $N' = h(F')$ and $A = A_{N'}(s_2)$, and let $L'$ be the closure of $A$. Then exactly one of the following holds.
 
 1. $A$ is dense in $\hat F'$.
 2. $L'$ and $s_1$ satisfy all hypotheses of (LOC*). So they are a counterexample to (LOC*) and to (LOC).
@@ -450,7 +450,7 @@ Step 4. In the situation of Step 3, the data $(x, s_1, s_2)$ are data of T5-R wi
 
 The last claim. Let $F'$ be an NG base with $\tau = 1$. By the proof of Theorem 9.102.17, $\operatorname{dist}(s_2, K_0) < \infty$. In case 1, Corollary 9.102.22 gives (ii), and Theorem 9.102.3 with $i = 2$ gives the claim. $\square$
 
-**Corollary 9.102.26 ((LOC*) is Proposition 9.55.7, part 2).** (LOC*) holds if and only if Proposition 9.55.7, part 2, holds for all data of T5-R: for all data of T5-R with $\partial_1$ not continuous, $A(U)$ is dense in $\hat F$. In particular, (LOC) implies Proposition 9.55.7, part 2, with no FIN hypothesis.
+**Corollary 9.102.25 ((LOC*) is Proposition 9.55.7, part 2).** (LOC*) holds if and only if Proposition 9.55.7, part 2, holds for all data of T5-R: for all data of T5-R with $\partial_1$ not continuous, $A(U)$ is dense in $\hat F$. In particular, (LOC) implies Proposition 9.55.7, part 2, with no FIN hypothesis.
 
 Status: a result of this project, added by the referee report on the sepng2 research notes as its repair R1, which we apply. It needs no outside input. The equivalence stays true, but both sides are now known to be false: Section 9.104 refutes (LOC*), and with it Proposition 9.55.7, part 2, at $\delta = 2$.
 
@@ -460,7 +460,7 @@ This statement is not in Lean.
 
 So (LOC*) is not a new and smaller local statement. It is Proposition 9.55.7, part 2, in a local form. The gain is in the comparison with Remark 9.55.8, which needs FIN at $U$ to reduce to (LOC). Lemma 9.102.20 replaces FIN in the check that $L'$ is separably closed in $\hat F'$, and Step 3 of the proof of Theorem 9.102.25 replaces it in the check that $s_1$ is transcendental over $L'$. If FIN holds at $U$, then $L' = S_L$, and case 2 of Theorem 9.102.25 is the reduction of Remark 9.55.8 with $L' = S_L$.
 
-**Corollary 9.102.27 ((SEP-NG)$_{\tau=1}$ relative to (LOC*)).** Relative to (LOC*), equivalently to Proposition 9.55.7, part 2, (SEP-NG)$_{\tau=1}$ holds, and (HR-R) holds for all data of T5-R with $\tau = 1$. So Question 9.99.18 has a positive answer relative to (LOC*).
+**Corollary 9.102.26 ((SEP-NG)$_{\tau=1}$ relative to (LOC*)).** Relative to (LOC*), equivalently to Proposition 9.55.7, part 2, (SEP-NG)$_{\tau=1}$ holds, and (HR-R) holds for all data of T5-R with $\tau = 1$. So Question 9.99.18 has a positive answer relative to (LOC*).
 
 Status: a result of this project from the sepng2 research notes, checked by the referee report on them, with its repairs R2 and R3, which we apply. It is conditional on (LOC*), that is, on Proposition 9.55.7, part 2, at the NG bases with $\tau = 1$. Section 9.104 shows that (LOC*) is false, so the corollary is vacuous. Its conclusion holds at $\delta = 1$ with no use of (LOC*) (Corollary 9.103.14 and Theorem 9.103.15), and it is open at $\delta = 2$. It is relative to Theorem 4.1.2, so to [Kuh10], and to Theorem 9.11.3, through Corollary 9.11.6. The claim on (HR-R) is also relative to Theorem 9.99.7, with the status of that theorem. The proof in this section has not had an outside reading. Status note (Section 9.112): its conclusion now holds with no hypothesis (Theorem 9.112.9 and Corollary 9.112.11).
 
@@ -472,7 +472,7 @@ This statement is not in Lean.
 
 At $\tau = 2$ the situation is the opposite. Remark 9.102.19 showed that the density fails for both given coordinates. With Theorem 9.102.21 we can say much more: no subfield of transcendence degree at most $m + 1$ over $k$ has a dense algebraic part, for any presentation, and $\tau$ cannot drop along the reduction of Theorem 9.99.7. First note that data of Target T5 with $\tau = 2$ are data of T5-R. Indeed, if $\lambda_1 = \infty$, then $\tau = 1$ (the text after Proposition 9.8.6). If $\lambda_2 = \infty$, then $t_2$ is a limit of elements algebraic over $E$, so $F \subseteq \operatorname{cl}(t_1)$, and $\tau \le 1$.
 
-**Theorem 9.102.28 (no small dense subfield at $\tau = 2$).** Let $F' = k(x, s_1, s_2)$ be data of T5-R with $\tau(F') = 2$, and put $N' = h(F')$.
+**Theorem 9.102.27 (no small dense subfield at $\tau = 2$).** Let $F' = k(x, s_1, s_2)$ be data of T5-R with $\tau(F') = 2$, and put $N' = h(F')$.
 
 1. No subfield $P$ of $\hat F'$ with $\operatorname{trdeg}_kP \le m + 1$ is dense in $\hat F'$.
 2. Let $K_1$ be a subfield of $N'$ with $\operatorname{trdeg}_kK_1 \le m + 1$, and let $L$ be a finite separable extension of $N'$ in $\mathbb{M}$. Then $A_{N'}(K_1)$ is not dense in $\hat F'$, and $N'$ does not lie in the closure of $A_L(K_1)$.
@@ -487,7 +487,7 @@ This statement is not in Lean.
 
 For $K_1 = K_0(u)$ there is a shorter proof that uses only Definition 9.8.1. The field $A_{N'}(u)$ lies in $K_0(u)^{ac}$, so its closure lies in $\operatorname{cl}(u)$. If it were dense in $\hat F'$, then $F' \subseteq \operatorname{cl}(u)$, and $\tau(F') \le 1$. Exercise 12 gives a third proof for the coordinates, through the continuous derivations. Part 1 also extends Proposition 9.62.4, part 1, which treats the finitely generated dense subfields of a field of (O), to all subfields of $\hat F'$ at $\tau = 2$.
 
-**Lemma 9.102.29 ($\tau$ is constant under algebraic changes of data).** Let $F'$ and $F''$ be data of Target T5 with $F''$ algebraic over $F'$. Then $\tau(F'') = \tau(F')$. In particular, $\tau$ keeps its value along the changes of base in the proof of Theorem 9.99.7 and in Proposition 9.24.31.
+**Lemma 9.102.28 ($\tau$ is constant under algebraic changes of data).** Let $F'$ and $F''$ be data of Target T5 with $F''$ algebraic over $F'$. Then $\tau(F'') = \tau(F')$. In particular, $\tau$ keeps its value along the changes of base in the proof of Theorem 9.99.7 and in Proposition 9.24.31.
 
 Status: a result of this project from the sepng2 research notes, checked by the referee report on them. It is elementary.
 
@@ -495,7 +495,7 @@ This statement is not in Lean.
 
 *Proof.* The field $F'F''$ is algebraic over $F'$, so it has transcendence degree $m + 2$ over $k$. The field $F''$ also has transcendence degree $m + 2$ over $k$, so $F'F''$ is algebraic over $F''$, and $F'$ is algebraic over $F''$. For $S \subseteq \mathbb{M}$, the field $\operatorname{cl}(S)$ is algebraically closed (Lemma 9.8.2, part 1). So $F' \subseteq \operatorname{cl}(S)$ if and only if $F'' \subseteq \operatorname{cl}(S)$, and Definition 9.8.1 gives $\tau(F'') = \tau(F')$. In the proof of Theorem 9.99.7, $F$ is algebraic over each base that occurs. The new base of Proposition 9.24.31 lies in $L$, which is algebraic over $F$. $\square$
 
-**Corollary 9.102.30 (condition (ii) fails at $\tau = 2$ for every presentation).** Let $F'$ be data of T5-R with $\tau(F') = 2$, and let $F'' = k(x, s''_1, s''_2)$ be data of Target T5 with $h(F'') = h(F') = N'$. Then $\tau(F'') = 2$, and $F''$ is data of T5-R. For each finite separable extension $L$ of $N'$ and each $i \in \{1, 2\}$, condition (ii) of Theorem 9.102.3 fails for $F''$, $L$ and $s''_i$. This holds at each NG base with $\tau = 2$, so at each field of (O2), and at each datum of T5-R in cell 2 with $\lambda_1 < \infty$.
+**Corollary 9.102.29 (condition (ii) fails at $\tau = 2$ for every presentation).** Let $F'$ be data of T5-R with $\tau(F') = 2$, and let $F'' = k(x, s''_1, s''_2)$ be data of Target T5 with $h(F'') = h(F') = N'$. Then $\tau(F'') = 2$, and $F''$ is data of T5-R. For each finite separable extension $L$ of $N'$ and each $i \in \{1, 2\}$, condition (ii) of Theorem 9.102.3 fails for $F''$, $L$ and $s''_i$. This holds at each NG base with $\tau = 2$, so at each field of (O2), and at each datum of T5-R in cell 2 with $\lambda_1 < \infty$.
 
 Status: a result of this project from the sepng2 research notes, checked by the referee report on them. It is relative to Theorem 9.102.28, and, for cell 2, to (T2) of Section 9.99, with the status given there.
 
@@ -503,7 +503,7 @@ This statement is not in Lean.
 
 *Proof.* The field $N'$ is algebraic over $F'$ and over $F''$, so $F''$ is algebraic over $F'$. Lemma 9.102.29 gives $\tau(F'') = 2$, and the text before Theorem 9.102.28 shows that $F''$ is data of T5-R. Theorem 9.102.28, part 2, for $F''$, with $K_1 = K_0(s''_i)$ of transcendence degree $m + 1$ over $k$, gives the claim on (ii). An NG base is data of T5-R by Definition 9.99.1, part 2. Each field of (O2) is an NG base with $\tau = 2$ (Lemma 9.99.3, part 3). A datum of T5-R in cell 2 with $\lambda_1 < \infty$ has $\tau = 2$ by (T2) of Section 9.99. $\square$
 
-**Remark 9.102.31 (the descent method and Question 9.99.19).** The method of this section has two halves. The first half is the descent of Lemma 9.102.2. It needs (ii), which is the density of an algebraic part (Corollary 9.102.22). The second half is Theorem 4.1.2, or Corollary 9.24.27, at the first level: a step that descends is HR. By Theorem 9.102.28 and Corollary 9.102.30, the first half gives nothing at $\tau = 2$: not for (SEP-NG)$_{\tau=2}$ (Question 9.99.19), and not for (SEP) on cell 2. No change of presentation helps, and by Lemma 9.102.29 no change of base along the reduction of Theorem 9.99.7 makes $\tau$ drop. A subfield $K_1$ of $N'$ with $\operatorname{trdeg}_kK_1 = m + 2$ makes Lemma 9.102.2 empty, because then $A_{N'}(K_1) = N'$, and the descent says nothing new. The second half survives. If a step $L$ over an NG base with $\tau = 2$ has the form $L = N'L'$ with $L'$ finite over $h(K_0(s_i))$ and $\operatorname{dist}(s_i, K_0) < \infty$, then $L$ is HR by Corollary 9.24.27. By Lemma 9.102.1 and Theorem 9.102.21, part 1, this form means that $L = N'(b)$ for some $b$ algebraic over $K_0(s_i)$. Whether each minimal step has such an element $b$ is Question 9.102.36. It is not a question about approximation.
+**Remark 9.102.30 (the descent method and Question 9.99.19).** The method of this section has two halves. The first half is the descent of Lemma 9.102.2. It needs (ii), which is the density of an algebraic part (Corollary 9.102.22). The second half is Theorem 4.1.2, or Corollary 9.24.27, at the first level: a step that descends is HR. By Theorem 9.102.28 and Corollary 9.102.30, the first half gives nothing at $\tau = 2$: not for (SEP-NG)$_{\tau=2}$ (Question 9.99.19), and not for (SEP) on cell 2. No change of presentation helps, and by Lemma 9.102.29 no change of base along the reduction of Theorem 9.99.7 makes $\tau$ drop. A subfield $K_1$ of $N'$ with $\operatorname{trdeg}_kK_1 = m + 2$ makes Lemma 9.102.2 empty, because then $A_{N'}(K_1) = N'$, and the descent says nothing new. The second half survives. If a step $L$ over an NG base with $\tau = 2$ has the form $L = N'L'$ with $L'$ finite over $h(K_0(s_i))$ and $\operatorname{dist}(s_i, K_0) < \infty$, then $L$ is HR by Corollary 9.24.27. By Lemma 9.102.1 and Theorem 9.102.21, part 1, this form means that $L = N'(b)$ for some $b$ algebraic over $K_0(s_i)$. Whether each minimal step has such an element $b$ is Question 9.102.36. It is not a question about approximation.
 
 Status: a remark of this project from the sepng2 research notes, checked by the referee report on them. It supersedes the last part of Remark 9.102.19.
 
@@ -513,37 +513,37 @@ This statement is not in Lean.
 
 The results above leave six questions. The first asks whether Corollary 9.102.10 has content.
 
-**Question 9.102.32 (existence of a step at $F_{ex}$).** Is $N_2 = F_{ex}^h$ separable-algebraically maximal? Equivalently, is there no proper finite separable immediate extension of $N_2$ in $\tilde\Omega$?
+**Question 9.102.31 (existence of a step at $F_{ex}$).** Is $N_2 = F_{ex}^h$ separable-algebraically maximal? Equivalently, is there no proper finite separable immediate extension of $N_2$ in $\tilde\Omega$?
 
 Status: open. A question of this project from the sepng1 research notes, checked by the referee report on them. If the answer is yes, then Corollary 9.102.10 is vacuous, and (SEP-NG) at $F_{ex}$ holds with no content. By Proposition 9.102.11, a step exists if and only if some finite separable extension $L'$ of $N(U)$ gives a proper immediate extension $N_2L'$ of $N_2$. So the search can run over $h(K_0(t_2))$, and by Proposition 9.102.12 over the Artin-Schreier extensions of the rational fields $k(x, r_n)$, as in Example 9.102.13.
 
 This statement is not in Lean.
 
-**Question 9.102.33 (the density outside the Krasner class).** Let $F' = k(x, s_1, s_2)$ be an NG base with $\tau(F') = 1$ outside the Krasner class, and put $N' = h(F')$. Is there, with no outside input, a coordinate $s_i$ such that $A_{N'}(s_i)$ is dense in $\hat F'$? By Theorem 9.102.25, in an order where $\partial_1$ is not continuous, the density of $A_{N'}(s_2)$ is equivalent to (LOC*) for these data. So the question asks for Proposition 9.55.7, part 2, equivalently for (LOC*), at these bases. Both are false in general (Section 9.104), but the counterexample $F_\pi$ lies in the Krasner class when $p \ge 3$.
+**Question 9.102.32 (the density outside the Krasner class).** Let $F' = k(x, s_1, s_2)$ be an NG base with $\tau(F') = 1$ outside the Krasner class, and put $N' = h(F')$. Is there, with no outside input, a coordinate $s_i$ such that $A_{N'}(s_i)$ is dense in $\hat F'$? By Theorem 9.102.25, in an order where $\partial_1$ is not continuous, the density of $A_{N'}(s_2)$ is equivalent to (LOC*) for these data. So the question asks for Proposition 9.55.7, part 2, equivalently for (LOC*), at these bases. Both are false in general (Section 9.104), but the counterexample $F_\pi$ lies in the Krasner class when $p \ge 3$.
 
 Status: open. A question of this project from the sepng1 research notes, checked by the referee report on them, restated as the referee report on the sepng2 research notes asks (its repair R1). By Corollary 9.102.22, condition (ii) of Theorem 9.102.3 is this density, so the question is not about a weaker condition. The density is known with no outside input at $\delta = 1$ (Corollary 9.103.14) and on the Krasner class, which contains (O1-K) and $F_{ex}$ (Proposition 9.102.24). So the open class consists of the NG bases with $\tau = 1$ and $\delta = 2$ outside the Krasner class (Corollary 9.103.20, part 3). For $p = 2$ the field $F_\pi$ of Section 9.104 may lie in this class, since the density of $S_L$ in the order $(t_1, t_2)$ is not known there (Question 9.80.18). Status note: $S_L$ is dense in $\hat F_\pi$ for $p = 2$ and every admissible choice (Corollary 9.107.55, part 1). For each choice with (Q) of Definition 9.104.5, which includes each choice with $q_n = 2$, $A(U)$ is dense in the order $(t_1, t_2)$ and (SEP-NG) holds at $F_\pi$ (Corollary 9.107.55, part 5, with Corollary 9.105.27, parts 1 and 3). A positive answer gives (SEP-NG)$_{\tau=1}$ relative to Theorem 4.1.2 only (Theorem 9.102.25), and with it (HR-R)$_{\tau=1}$ relative to Theorem 9.99.7. Status note (Section 9.112): (SEP-NG)$_{\tau=1}$ no longer needs this density (Theorem 9.112.9). The question stays open as a question on density.
 
 This statement is not in Lean.
 
-**Question 9.102.34 (inseparable steps at $F_{ex}$).** At $F_{ex}$, let $L$ be a finite immediate extension of $N_2$ with $\hat L$ inseparable over $\hat F$, for example $L = N_2(a^{1/p})$ with $a \notin \hat F^p$. Is $L$ HR with no outside input? In particular, are there data $(x, s_1, s_2)$ of Target T5 with $N' = h(k(x, s_1, s_2)) \subseteq L$ and $L/N'$ finite, separable and immediate, as in Proposition 9.24.31, such that (i) and (ii) of Theorem 9.102.3 hold for one coordinate?
+**Question 9.102.33 (inseparable steps at $F_{ex}$).** At $F_{ex}$, let $L$ be a finite immediate extension of $N_2$ with $\hat L$ inseparable over $\hat F$, for example $L = N_2(a^{1/p})$ with $a \notin \hat F^p$. Is $L$ HR with no outside input? In particular, are there data $(x, s_1, s_2)$ of Target T5 with $N' = h(k(x, s_1, s_2)) \subseteq L$ and $L/N'$ finite, separable and immediate, as in Proposition 9.24.31, such that (i) and (ii) of Theorem 9.102.3 hold for one coordinate?
 
 Status: the first part is answered, and the second part is open. A question of this project from the sepng1 research notes, checked by the referee report on them. The answer to the first part is yes, with no use of [KT18]. The field $F_{ex}$ has $\tau = 1$ and $F_{ex} \not\subseteq \operatorname{cl}(t_1)$ (Theorem 9.71.8, parts 3 and 6), so $\delta(F_{ex}) = 1$ by Remark 9.103.12. Then Theorem 9.103.15 shows that each finite immediate extension of $N_2$ is HR (Corollary 9.102.18). Remark 9.102.16 says where the proof of Theorem 9.102.15 stops.
 
 This statement is not in Lean.
 
-**Question 9.102.35 (a presentation in the Krasner class).** Let $F'$ be an NG base with $\tau(F') = 1$ outside the Krasner class. Are there data $F'' = k(x, s''_1, s''_2)$ of Target T5 with $h(F'') = h(F')$ such that $F''$ lies in the Krasner class?
+**Question 9.102.34 (a presentation in the Krasner class).** Let $F'$ be an NG base with $\tau(F') = 1$ outside the Krasner class. Are there data $F'' = k(x, s''_1, s''_2)$ of Target T5 with $h(F'') = h(F')$ such that $F''$ lies in the Krasner class?
 
 Status: open. A question of this project from the sepng2 research notes, checked by the referee report on them. By Corollary 9.102.6 with $L = h(F')$, which is relative to Section 9.10, each such $F''$ is again an NG base with $\tau = 1$. So a positive answer gives (SEP-NG) at $F'$ by Proposition 9.102.24, with no outside input. Status note (Section 9.112): (SEP-NG)$_{\tau=1}$ no longer needs such a presentation (Theorem 9.112.9). The question stays open as a question on presentations.
 
 This statement is not in Lean.
 
-**Question 9.102.36 (descent at $\tau = 2$).** Let $F'$ be an NG base with $\tau(F') = 2$, or a datum of T5-R in cell 2 with $\lambda_1 < \infty$, and put $N' = h(F')$. Let $L$ be a minimal finite separable immediate extension of $N'$. Are there data $(x, s''_1, s''_2)$ of Target T5 with $h(k(x, s''_1, s''_2)) = N'$, an index $i$, and an element $b$ algebraic over $K_0(s''_i)$ with $L = N'(b)$?
+**Question 9.102.35 (descent at $\tau = 2$).** Let $F'$ be an NG base with $\tau(F') = 2$, or a datum of T5-R in cell 2 with $\lambda_1 < \infty$, and put $N' = h(F')$. Let $L$ be a minimal finite separable immediate extension of $N'$. Are there data $(x, s''_1, s''_2)$ of Target T5 with $h(k(x, s''_1, s''_2)) = N'$, an index $i$, and an element $b$ algebraic over $K_0(s''_i)$ with $L = N'(b)$?
 
 Status: open. A question of this project from the sepng2 research notes, checked by the referee report on them. If also $\operatorname{dist}(s''_i, K_0) < \infty$, a positive answer makes $L$ HR by Corollary 9.24.27 (Remark 9.102.31). By Corollary 9.102.30 such a $b$ cannot come from the density of an algebraic part.
 
 This statement is not in Lean.
 
-**Question 9.102.37 (the converse of the descent lemma).** Let $F' = k(x, s_1, s_2)$ be data of Target T5, put $N' = h(F')$, and let $i \in \{1, 2\}$. Assume that each finite separable extension $L$ of $N'$ has the form $L = N'L'$ with $L'$ finite over $h(K_0(s_i))$. Is $A_{N'}(s_i)$ then dense in $N'$?
+**Question 9.102.36 (the converse of the descent lemma).** Let $F' = k(x, s_1, s_2)$ be data of Target T5, put $N' = h(F')$, and let $i \in \{1, 2\}$. Assume that each finite separable extension $L$ of $N'$ has the form $L = N'L'$ with $L'$ finite over $h(K_0(s_i))$. Is $A_{N'}(s_i)$ then dense in $N'$?
 
 Status: open. A question of this project from the sepng2 research notes, checked by the referee report on them. A positive answer, with Theorem 9.102.28, would show that at $\tau = 2$ some finite separable extension of $N'$ does not descend to $h(K_0(s_i))$, for each coordinate. Status note (Section 9.112): the answer is no. At the swapped data of $F_\pi$ with $q_n = p$, each finite separable extension of $N'$ descends to $h(K_0(t_1))$, but $A_{N'}(t_1)$ is not dense in $N'$ (Corollary 9.112.12).
 
