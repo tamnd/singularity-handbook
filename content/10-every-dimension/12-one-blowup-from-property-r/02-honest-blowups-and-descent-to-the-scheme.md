@@ -21,6 +21,8 @@ $$\mathfrak e = \mathcal Ann_{\mathcal O_X}(\nu_*\mathcal O_{\tilde X}/\mathcal 
 
 Node: SG0V101205 · Lean: none
 
+Lean: the inclusion of the conductor support in B is `Singularity.OneBlowup.support_conductorSheaf_subset`, and a power of B in the conductor is `Singularity.OneBlowup.exists_pow_le_conductorSheaf`.
+
 *Proof.* The question is local, so let $X = \operatorname{Spec} A_0$ and $\tilde X = \operatorname{Spec}\tilde A$, with $\tilde A$ the integral closure of $A_0$ in its total ring of fractions, a finite $A_0$-module. The quotient $\tilde A/A_0$ is a finite $A_0$-module, so its annihilator $\mathfrak e$ is an ideal of $A_0$ whose formation commutes with localization: if $\tilde A = \sum_{i=1}^r A_0 o_i$, then $\mathfrak e = \bigcap_i (A_0 : o_i)$, a finite intersection of colon ideals, and colon ideals by elements commute with localization because $A_0 \to S^{-1}A_0$ is flat. Sheafifying gives a coherent ideal. If $c \in \mathfrak e$ and $o \in \tilde A$, then $(co)\tilde A \subseteq c\tilde A \subseteq A_0$, so $co \in \mathfrak e$: the conductor is an ideal of $\tilde A$. Conversely an ideal $\mathfrak c$ of $\tilde A$ with $\mathfrak c \subseteq A_0$ satisfies $\mathfrak c\tilde A = \mathfrak c \subseteq A_0$, so $\mathfrak c \subseteq \mathfrak e$. For a prime $\mathfrak p$ of $A_0$, normalization commutes with localization, so $\tilde A_{\mathfrak p}$ is the normalization of $(A_0)_{\mathfrak p}$, and $\mathfrak e_{\mathfrak p}$ is the annihilator of $\tilde A_{\mathfrak p}/(A_0)_{\mathfrak p}$. Hence $\mathfrak e_{\mathfrak p} = (A_0)_{\mathfrak p}$ if and only if $\tilde A_{\mathfrak p} = (A_0)_{\mathfrak p}$, that is, if and only if $(A_0)_{\mathfrak p}$ is normal. So $V(\mathfrak e)$ is the non-normal locus. A regular local ring is normal, so $V(\mathfrak e) \subseteq \operatorname{Sing} X$. For a pair, $\operatorname{Sing} X \subseteq B$, so $V(\mathfrak e) \subseteq B = V(\mathcal I_B)$ and $\mathcal I_B \subseteq \sqrt{\mathfrak e}$. On an affine open set $\mathcal I_B$ is finitely generated, so a power of it lies in $\mathfrak e$; $X$ is quasi-compact, and the maximum of the exponents over a finite affine cover is the required $N$. $\square$
 
 When $X$ is normal, $\mathfrak e = \mathcal O_X$ and $N = 0$. Three examples on curves show the sizes involved.
@@ -68,6 +70,8 @@ On a regular surface, and more generally on a normal surface with rational singu
 **Lemma 12.2.4 (conductor lemma).** Let $X$ be a reduced separated scheme of finite type over a field, $\nu \colon \tilde X \to X$ its normalization with conductor $\mathfrak e$, and $\mathfrak b \subseteq \mathcal O_{\tilde X}$ a coherent ideal with $\nu_*\mathfrak b \subseteq \mathfrak e$. Let $\mathfrak a$ be $\nu_*\mathfrak b$, viewed as an ideal of $\mathcal O_X$. Then $\operatorname{Bl}_{\mathfrak a} X \cong \operatorname{Bl}_{\mathfrak b}\tilde X$ over $X$, and $V(\mathfrak a) = \nu(V(\mathfrak b))$.
 
 Node: SG0V101207 · Lean: none
+
+Lean: the form for a proper, affine and scheme theoretically dominant map, which covers the normalization of an integral scheme, is `Singularity.OneBlowup.isBlowup_comp_map`, and the support part is `Singularity.OneBlowup.support_map_of_isProper`.
 
 *Proof.* Step 1 ($\mathfrak a$ is a coherent ideal of $\mathcal O_X$). We have $\nu_*\mathfrak b \subseteq \mathfrak e \subseteq \mathcal O_X$, and $\nu_*\mathfrak b$ is stable under multiplication by $\nu_*\mathcal O_{\tilde X} \supseteq \mathcal O_X$. It is a coherent $\mathcal O_X$-module because $\nu$ is finite.
 

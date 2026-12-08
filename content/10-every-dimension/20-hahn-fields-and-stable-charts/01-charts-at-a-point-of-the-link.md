@@ -25,7 +25,7 @@ A valuation is seen by an algebraic model through its centre, and coordinates li
 **Definition 20.1.1 (affine model, centre, local ring at the centre).** Let $L$ be a valued function field. An *affine model* of $L$ is a finitely generated $k$-subalgebra $A \subseteq L$ with $\operatorname{Frac}A = L$ and $|a| \le 1$ for all $a \in A$. Its *centre* is $\mathfrak p_A = \{a \in A : |a| < 1\}$, and its *local ring at the centre* is
 $$R_A = A_{\mathfrak p_A} = \{g/h : g, h \in A,\ |h| = 1\}.$$
 
-Node: SG0V101302 · Lean: none
+Node: SG0V101302 · Lean: `Singularity.Charts.IsAffineModelIn`
 
 This is Definition 13.1.3. The centre is the prime ideal $\mathfrak m_L \cap A$, and $R_A$ is a local ring, essentially of finite type over $k$, with fraction field $L$; an element $f = g/h$ of $R_A$ with $|h| = 1$ has $|f| = |g|$, so $\mathfrak m_{R_A} = \{f \in R_A : |f| < 1\}$.
 
@@ -49,7 +49,7 @@ with $R = R_A$ for an affine model $A$ of $L$ and $z_i, y_j, w_l \in R$, such th
 
 The $z_i$ are the *monomial coordinates*, the $y_j$ the *non-monomial coordinates* and the $w_l$ the *residue coordinates* of $C$. We write $R_C$ for $R$.
 
-Node: SG0V101303 · Lean: none
+Node: SG0V101303 · Lean: `Singularity.Charts.IsMonomialChart`
 
 This is Definition 13.1.4 in the present notation; the $y_j$ are the corank coordinates of Chapter 13. We write $\xi = (\xi_1, \dots, \xi_n) = (z, y, w)$ for the list of all coordinates, and for each $l$ we put $n_l = \xi_l$ if $\xi_l$ is a monomial coordinate and $n_l = 1$ otherwise. The element $n_l$ is the natural unit of size for a change of $\xi_l$: a monomial coordinate is changed multiplicatively, $z_i \mapsto z_i(1 + \epsilon)$, and the other coordinates additively, $\xi_l \mapsto \xi_l + \epsilon$.
 

@@ -24,7 +24,9 @@ A valuation of a function field has three numerical invariants, and the shape of
 $$\operatorname{rr}(K) = \dim_{\mathbb Q}(|K^\times| \otimes \mathbb Q), \qquad s(K) = \operatorname{trdeg}_k\kappa_K, \qquad \operatorname{cork}(K) = \operatorname{trdeg}_kK - \operatorname{rr}(K) - s(K).$$
 These are the *rational rank*, the *residue transcendence degree* and the *corank* of $K$.
 
-Node: SG0V101301 · Lean: none
+Node: SG0V101301 · Lean: `Singularity.Monomialization.corank`
+
+Lean: the function field is `Singularity.Monomialization.IsFunctionFieldIn`, and rr and s are `Singularity.Charts.ratRank` and `Singularity.Charts.residueTrdeg`.
 
 By Abhyankar's inequality (Section 4.3), $\operatorname{rr}(K) + s(K) \le \operatorname{trdeg}_kK$, so the corank is a nonnegative integer. A subfield of $\Omega$ is always given the restriction of the absolute value of $\Omega$.
 
@@ -49,7 +51,9 @@ A valuation is seen by an algebraic model through its centre, and the local ring
 **Definition 13.1.3 (affine model, centre, local ring at the centre).** Let $K$ be a valued function field. An *affine model* of $K$ is a finitely generated $k$-subalgebra $B \subseteq K$ with $\operatorname{Frac}B = K$ and $|b| \le 1$ for all $b \in B$. Its *centre* is $\mathfrak p_B = \{b \in B : |b| < 1\}$, and its *local ring at the centre* is
 $$R_B = B_{\mathfrak p_B} = \{g/h : g, h \in B,\ |h| = 1\}.$$
 
-Node: SG0V101302 · Lean: none
+Node: SG0V101302 · Lean: `Singularity.Charts.IsAffineModelIn`
+
+Lean: the local ring at the centre is `Singularity.Charts.localRing`.
 
 The centre is $\mathfrak m_K \cap B$, a prime ideal of $B$, and $R_B$ is a local ring, essentially of finite type over $k$, with fraction field $K$. For $f = g/h \in R_B$ with $|h| = 1$ we have $|f| = |g|$, so $f \in \mathfrak m_{R_B}$ if and only if $|f| < 1$: the ring $R_B$ is dominated by $\mathcal O_K$. *Example:* for E4, $B = k[x, y]$ is an affine model with centre $(x, y)$, and $R_B = k[x, y]_{(x, y)}$. *Non-example:* $k[x, y/x^2]$ is not an affine model of E4, since $|y/x^2| = e^{2 - \sqrt2} > 1$.
 
@@ -69,7 +73,7 @@ where $R = R_B$ for an affine model $B$ of $K$, $x_i, y_j \in R$ and $W_l \in R$
 
 The $x_i$ are the *monomial coordinates*, the $y_j$ the *corank coordinates* and the $W_l$ the *residue coordinates* of $C$. We write $R_C$ for $R$.
 
-Node: SG0V101303 · Lean: none
+Node: SG0V101303 · Lean: `Singularity.Charts.IsMonomialChart`
 
 *Examples.* For E4, $C = (k[x, y]_{(x, y)};\ x, y;\ \emptyset;\ \emptyset)$ is a chart: the maximal ideal is $(x, y)$, the values $e^{-1}$ and $e^{-\sqrt2}$ are independent and $\operatorname{rr} = 2$, the residue field is $k$ and $s = 0$, and $2 + 0 + 0 = 2$. For a chart with a residue coordinate, let $K = k(x, w)$ with the absolute value $|\sum_ic_i(w)x^i| = \max\{e^{-i} : c_i \ne 0\}$ for $c_i \in k(w)$, which is the order in $x$ over the field $k(w)$, and put $y = wx^2$. Then $K = k(x, y)$, $|x| = e^{-1}$, $|y| = e^{-2}$, and $y/x^2 = w$ has transcendental residue. The tuple $(k[x, w]_{(x)};\ x;\ \emptyset;\ w)$ is a chart: the centre of $k[x, w]$ is $xk[x, w]$, the residue field is $k(\bar w)$, and $1 + 0 + 1 = 2$.
 
@@ -79,7 +83,9 @@ By Lemma 13.1.8 below every chart is a regular local ring with regular system of
 
 **Definition 13.1.5 (monomials, adapted monomials, full monomial).** Let $C$ be a monomial chart with monomial coordinates $x_1, \dots, x_r$. A *monomial* of $C$ is an element $ex^a = ex_1^{a_1}\cdots x_r^{a_r}$ with $e \in R_C^\times$ and $a \in \mathbb Z^r$. It is *adapted* if $ex^a \in R_C$ when $|ex^a| \le 1$, and $ex^a \in x_1\cdots x_rR_C$ when $|ex^a| < 1$. The *full monomial* is $x_1\cdots x_r$, and a *multiple of the full monomial* is an element of $x_1\cdots x_rR_C$.
 
-Node: SG0V101304 · Lean: none
+Node: SG0V101304 · Lean: `Singularity.Charts.IsMonomial`
+
+Lean: adapted monomials are `Singularity.Charts.IsAdapted`.
 
 Monomials include the units of $R_C$ ($a = 0$), and every monomial is a unit of $R_C$ times a Laurent monomial in the monomial coordinates only; the corank coordinates never occur. *Examples.* In the E4 chart $(k[x, y]_{(x, y)}; x, y; \emptyset; \emptyset)$ the element $xy$ is an adapted monomial. So is $y^2/x^3$, vacuously, because $|y^2/x^3| = e^{3 - 2\sqrt2} > 1$. *Non-examples.* The monomial $y/x$ has $|y/x| = e^{1 - \sqrt2} < 1$ but $y/x \notin R_C$, so it is not adapted. Neither is $x$: it lies in $R_C$ and has absolute value less than $1$, but it is not divisible by $xy$. A monomial coordinate is adapted only when $r = 1$. The element $x^3 - y^2$ is not a monomial of this chart at all; Section 13.2 makes it one.
 
@@ -93,7 +99,9 @@ Node: SG0V101305 · Lean: none
 
 **Definition 13.1.7 (local monomialization).** A valued function field $K$ has *local monomialization*, or *LM*, if for every affine model $A$ of $K$ and every finite set $\Psi \subseteq K^\times$ there is a monomial chart of $K$ with monomial denominators over $A$ in which every element of $\Psi$ is an adapted monomial. For $d \ge 0$, $\mathrm{LM}_d(\Omega)$ means that every function field in $\Omega$ of transcendence degree $d$ has LM.
 
-Node: SG0V101306 · Lean: none
+Node: SG0V101306 · Lean: `Singularity.Monomialization.LMInDim`
+
+Lean: LM for one field is `Singularity.Charts.HasLM`.
 
 *Example.* A trivially valued function field has LM (Proposition 13.1.9), and so does E4 (Section 13.2, and Theorem 13.4.5 in general). *Non-example.* No valued function field is known to fail LM; this is the content of Statement M. What can fail is a given chart: the E4 chart above does not make $x^3 - y^2$ a monomial, and it has no monomial denominators over $k[x, y, y/x]$, which is not contained in $R_C$. LM asks that for every model and every finite set some chart does the job.
 
@@ -113,6 +121,8 @@ Node: SG0V101306 · Lean: none
 
 Node: SG0V101307 · Lean: none
 
+Lean: parts (a) to (d), the main one `Singularity.Monomialization.IsRegularLocalChart.isRegularSystemOfParameters`, but not part (e).
+
 *Proof.* (a) Let $B$ be an affine model with $R = R_B$, and $\mathfrak p$ its centre. Since $B$ is a domain finitely generated over $k$, $\operatorname{ht}\mathfrak p + \dim B/\mathfrak p = \dim B = \operatorname{trdeg}_kK$, and $\dim B/\mathfrak p = \operatorname{trdeg}_k\kappa(\mathfrak p)$ [Mat, Theorem 5.6]. As $\kappa(R) = \kappa(\mathfrak p)$, this gives $\dim R = \operatorname{trdeg}_kK - \operatorname{trdeg}_k\kappa(R)$. By (C3) the field $\kappa(R)$ is algebraic over $k(\bar W)$ with $\bar W$ algebraically independent, so $\operatorname{trdeg}_k\kappa(R) = s$, and by (C4) $\dim R = r + c$. By (C1) the maximal ideal is generated by the $r + c$ elements $x, y$. A Noetherian local ring whose maximal ideal is generated by $\dim R$ elements is regular, with these elements as a regular system of parameters. A regular local ring is factorial [Mat, Theorem 20.3].
 
 (b) If $f = g/h \in R$ with $g, h \in B$, $|h| = 1$ and $|f| = 1$, then $|g| = 1$, so $g \notin \mathfrak p$ and $h/g \in R$. Conversely, if $f$ is a unit of $R$, then $f$ and $f^{-1}$ lie in $R \subseteq \mathcal O_K$, so $|f| = 1$. The maximal ideal is the set of non-units of $R$.
@@ -131,7 +141,9 @@ When the absolute value is trivial, the centre of every affine model is $0$ and 
 
 **Proposition 13.1.9 (trivial valuations).** Let $K$ be a field finitely generated over $k$ with the trivial absolute value, and let $W = (W_1, \dots, W_s)$ be a separating transcendence basis of $K/k$. Then for every affine model $A$ of $K$ and every finite set $\Psi \subseteq K^\times$, the tuple $C = (K; \emptyset; \emptyset; W)$ is a monomial chart of $K$ with monomial denominators over $A$ in which every element of $\Psi$ is an adapted monomial. In particular $K$ has LM.
 
-Node: SG0V101308 · Lean: none
+Node: SG0V101308 · Lean: `Singularity.Monomialization.hasLM_of_isTranscendenceBasis`
+
+Lean: the chart parts are `Singularity.Monomialization.isMonomialChart_trivialChart`, `Singularity.Monomialization.hasMonomialDenominators_trivialChart` and `Singularity.Monomialization.isAdapted_trivialChart`.
 
 *Proof.* Here $k$ is perfect, so $K/k$ has a separating transcendence basis (Proposition 3.2.5). This is the first place in Part IV where perfectness is used. Every element $b \ne 0$ of an affine model $B$ has $|b| = 1$, so the centre of $B$ is $0$ and $R_B = K$; in particular $K = R_A$ for the given model $A$. We check the conditions of Definition 13.1.4 with $r = c = 0$. (C1): $\mathfrak m_K = 0$ is generated by the empty set. (C2): the value group is trivial, so $\operatorname{rr}(K) = 0$. (C3): the residue field of $K$ is $K$ itself, the $W_l$ are algebraically independent over $k$, $s = \operatorname{trdeg}_kK = s(K)$, and $K$ is separable algebraic over $k(W)$ by the choice of $W$. (C4): $0 + 0 + s = \operatorname{trdeg}_kK$. Every $\psi \in K^\times$ is a unit of $R_C = K$, hence a monomial with $a = 0$; it has absolute value $1$ and lies in $R_C$, so it is adapted. Finally $A \subseteq K = R_C$, and every $f \in K$ is $a/b$ with $a, b \in A$ and $b \ne 0$, because $\operatorname{Frac}A = K$; then $b$ is a monomial of $C$ in $A$ with $fb = a \in A$. $\square$
 
@@ -154,6 +166,8 @@ A chart with monomial denominators over $A$ contains $A$, and its ring is the lo
 **Theorem 13.1.11 (LM gives Statement M).** Let $K/k$ be a function field, $V$ a valuation ring of $K$ of rank one with $k \subseteq V$, and $|\cdot|_V$ a real absolute value on $K$ with valuation ring $V$. Assume that $(K, |\cdot|_V)$ has LM. Then for every finitely generated $k$-subalgebra $A \subseteq V$ with fraction field $K$ and every finite set $\Psi \subseteq K^\times$, there is an affine model $B \subseteq V$ with $A \subseteq B$ such that $R = B_{\mathfrak m_V \cap B}$ is the ring $R_C$ of a monomial chart $C = (R; x; y; W)$ of $(K, |\cdot|_V)$. In particular $R$ is regular with regular system of parameters $x_1, \dots, x_r, y_1, \dots, y_c$, $r = \operatorname{rr}(V)$, and every $\psi \in \Psi$ is a unit of $R$ times a Laurent monomial in $x_1, \dots, x_r$. So the conclusion of Statement M holds for $(K, V)$.
 
 Node: SG0V10130A · Lean: none
+
+Lean: the conclusion of Statement M, a regular local ring with each element of Psi a unit times a Laurent monomial in a regular system of parameters, is `Singularity.Monomialization.statementM_of_hasLM`.
 
 *Proof.* *Step 1: the absolute value.* Since $V$ has rank one, its value group embeds into $(\mathbb R, +)$ as an ordered group (Section 4.1), and composing a valuation $v$ of $V$ with such an embedding gives $|\cdot|_V = e^{-v}$; so an absolute value as in the theorem exists. It is trivial on $k$, because $k^\times \subseteq V^\times$: for $a \in k^\times$ both $a$ and $a^{-1}$ lie in $k \subseteq V$.
 

@@ -32,7 +32,9 @@ For 3, $|Z_{n + 1} - Z_n| = |h_n| \le t^{2^n}$ tends to $0$, so $(Z_n)$ is a Cau
 
 (b) A *unit Hensel datum over $A$* is a polynomial $H \in A[X]$, not necessarily monic, with $|H(0)| < 1$ and $|H'(0)| = 1$. Its *root* is the root $Z$ of $H$ given by Newton's lemma, the unique root of $H$ in $D^-(0, 1)$.
 
-Node: SG0V10130H · Lean: none
+Node: SG0V10130H · Lean: `Singularity.Monomialization.IsHenselRoot`
+
+Lean: part (b) is `Singularity.Monomialization.IsUnitHenselDatum` with `Singularity.Monomialization.IsUnitHenselDatumRoot`.
 
 The two notions are the same up to a change of variable. Let $\theta$ be the Hensel root of $G$ near $\theta_0$, let $g = G'(\theta_0)$, which is nonzero since $|G(\theta_0)| < |g|^2$, and put
 $$H(X) = \frac{G(\theta_0 + gX)}{g^2} = \frac{G(\theta_0)}{g^2} + X + \sum_{i \ge 2}G^{[i]}(\theta_0)g^{i - 2}X^i,$$
@@ -59,6 +61,8 @@ For a subfield $F \subseteq \Omega$ we take as henselization the one inside $\Om
 (H8) Assume $F$ is finitely generated over $k$. Every finite subset of $F^h$ lies in $F(\theta)$ for a Hensel root $\theta$ over a finitely generated $k$-subalgebra $A \subseteq F$ with $|A| \le 1$, of a monic polynomial $G \in A[X]$ with $\deg G = [F(\theta) : F]$.
 
 Node: SG0V10130J · Lean: none
+
+Lean: only (H1) and (H8) for algebraically closed Omega, `Singularity.Monomialization.mem_henselizationIn_iff` and `Singularity.Monomialization.exists_isHenselRootNear_of_subset_henselizationIn`, one half of (H3) for the henselization, `Singularity.Monomialization.absVal_aeval_eq_of_isConjRoot_henselizationIn`, and one inclusion of (H5).
 
 *Proof.* *Idea of the proof.* Facts (H1) to (H5) follow from the universal property of the henselization and from the uniqueness of extensions over a henselian field (Definition 4.5.1); the only point is that all embeddings take place inside the one field $\Omega$, where uniqueness forces them to be inclusions. Fact (H8) combines (H1) with the primitive element theorem: a primitive element is approximated by an element of $F$ so closely that, after an affine change of variable, its minimal polynomial satisfies the hypothesis of Newton's lemma.
 
@@ -191,7 +195,7 @@ Node: SG0V10130P · Lean: none
 
 **Theorem 13.3.7 (henselization invariance).** Let $K$ and $K'$ be function fields in $\Omega$ with $K^h = K'^h$. If $K$ has LM, then $K'$ has LM.
 
-Node: SG0V10130Q · Lean: none
+Node: SG0V10130Q · Lean: `Singularity.Monomialization.HenselizationInvariance`
 
 *Proof.* The generators of $K'$ over $k$ lie in $K'^h = K^h$, so by (H8) of Proposition 13.3.2 there is a Hensel root $\theta$ over a finitely generated $A \subseteq K$ with $K' \subseteq L := K(\theta)$. By Lemma 13.3.5(a), $L$ has LM. Since $\theta \in K^h$, we have $K \subseteq L \subseteq K^h$, and (H2) gives $L^h = K^h = K'^h$: the henselian field $K^h$ contains $L$, hence $L^h$, and $L^h$ is henselian and contains $K$, hence $K^h$. Again by (H8), applied to $K'$ and the generators of $L$, there is a Hensel root $\theta'$ over a finitely generated $A' \subseteq K'$, of a monic $G' \in A'[X]$ with $\deg G' = [K'(\theta') : K']$, such that $L \subseteq K'(\theta')$. Then $K'(\theta') = L(\theta')$, since $K' \subseteq L$. As $A' \subseteq L$, the element $\theta'$ is also a Hensel root over $A'$ viewed in $L$, so $L(\theta')$ has LM by Lemma 13.3.5(a). By Lemma 13.3.5(b), applied to $K'$ and $\theta'$, the field $K'$ has LM. $\square$
 
