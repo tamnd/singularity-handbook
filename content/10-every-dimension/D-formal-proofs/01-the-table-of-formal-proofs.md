@@ -47,20 +47,20 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Corollary 3.2.10 | SG0V10030C | none | missing |
 | Lemma 3.2.11 | SG0V10030D | none | missing |
 | Theorem 3.3.4 | SG0V10030H | none | missing |
-| Theorem 3.3.5 | SG0V10030J | none | missing |
+| Theorem 3.3.5 | SG0V10030J | `Singularity.IsRingPBasis.existsUnique_ringHom_mvPowerSeries` | proved |
 | Theorem 3.3.6 | SG0V10030K | none | missing |
 | Proposition 3.3.7 | SG0V10030M | none | missing |
 | Proposition 3.4.2 | SG0V10030P | none | missing |
 | Theorem 3.4.3 | SG0000000N | `Singularity.Algebra.isRegularLocalRing_iff_flat_frobenius` | proved |
-| Theorem 3.4.4 | SG0V10030Q | none | missing |
-| Theorem 3.4.5 | SG0V10030R | none | missing |
+| Theorem 3.4.4 | SG0V10030Q | `Singularity.KunzFreeness` | stated |
+| Theorem 3.4.5 | SG0V10030R | `Singularity.Algebra.KunzExcellence` | stated |
 | Theorem 3.5.2 | SG0000000P | `Singularity.cohen_structure` | proved |
 | Theorem 3.5.3 | SG0V10030T | none | missing |
 | Proposition 3.5.4 | SG0V10030V | none | missing |
 | Theorem 3.6.2 | SG0V10030X | none | missing |
 | Proposition 3.6.3 | SG0V10030Y | none | missing |
 | Proposition 3.6.4 | SG0V10030Z | none | missing |
-| Proposition 4.1.4 | SG0V100404 | none | missing |
+| Proposition 4.1.4 | SG0V100404 | `Singularity.Monomialization.ringKrullDim_eq_valuationRank` | proved |
 | Theorem 4.1.5 | SG0V100405 | none | missing |
 | Theorem 4.2.3 | SG0V100408 | none | missing |
 | Proposition 4.2.4 | SG0V100409 | none | missing |
@@ -69,13 +69,13 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Theorem 4.3.2 | SG0V10040C | none | missing |
 | Theorem 4.3.3 | SG0V10040D | none | missing |
 | Theorem 4.4.3 | SG0V10040F | none | missing |
-| Theorem 4.4.4 | SG0V10040G | none | missing |
+| Theorem 4.4.4 | SG0V10040G | `Singularity.Monomialization.OstrowskiLemma` | stated |
 | Proposition 4.4.5 | SG0V10040H | none | missing |
 | Lemma 4.4.7 | SG0V10040P | none | missing |
 | Corollary 4.4.8 | SG0V10040J | none | missing |
 | Theorem 4.5.3 | SG0V10040M | none | missing |
 | Corollary 4.5.4 | SG0V10040N | none | missing |
-| Corollary 4.5.5 | SG0V10040G | none | missing |
+| Corollary 4.5.5 | SG0V10040G | `Singularity.Monomialization.OstrowskiLemma` | stated |
 | Theorem 4.6.4 | SG0V10040V | none | missing |
 | Corollary 4.6.5 | SG0V10040W | none | missing |
 | Proposition 4.6.7 | SG0V10040X | none | missing |
@@ -86,7 +86,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Theorem 5.1.4 | SG0V100504 | none | missing |
 | Theorem 5.1.5 | SG0V100505 | none | missing |
 | Theorem 5.1.6 | SG0V100506 | none | missing |
-| Theorem 5.2.4 | SG0V10050A | none | missing |
+| Theorem 5.2.4 | SG0V10050A | `Singularity.Monomialization.KaplanskyUniqueness` | stated |
 | Theorem 5.2.5 | SG0V10050B | none | missing |
 | Theorem 5.2.6 | SG0V10050C | none | missing |
 | Theorem 5.3.3 | SG0V10050F | none | missing |
@@ -385,9 +385,9 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 |---|---|---|---|---|---|
 | 1 | 18 | 4 | 0 | 3 | 11 |
 | 2 | 4 | 0 | 0 | 0 | 4 |
-| 3 | 22 | 2 | 0 | 0 | 20 |
-| 4 | 22 | 1 | 0 | 0 | 21 |
-| 5 | 15 | 0 | 0 | 0 | 15 |
+| 3 | 22 | 3 | 0 | 2 | 17 |
+| 4 | 22 | 2 | 0 | 2 | 18 |
+| 5 | 15 | 0 | 0 | 1 | 14 |
 | 6 | 27 | 2 | 0 | 0 | 25 |
 | 7 | 24 | 1 | 0 | 0 | 23 |
 | 8 | 13 | 1 | 1 | 0 | 11 |
@@ -408,4 +408,4 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 23 | 15 | 0 | 0 | 0 | 15 |
 | 24 | 11 | 3 | 0 | 4 | 4 |
 | 25 | 3 | 0 | 0 | 0 | 3 |
-| all | 362 | 31 | 4 | 8 | 319 |
+| all | 362 | 33 | 4 | 13 | 312 |

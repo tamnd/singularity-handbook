@@ -40,6 +40,8 @@ is a ring automorphism of $A$ that fixes $u_1, \dots, u_N$, maps $C$ onto $C'$, 
 
 Node: SG0V10030T · Lean: none
 
+Lean: parts (a) and (b) only for a finite p-basis, as `Singularity.IsRingPBasis.existsUnique_isCoefficientField` and `Singularity.IsRingPBasis.coefficientFieldEquiv`, and part (d) is not proved.
+
 *Proof.* (a) We construct ring maps $s_j \colon \kappa \to A/\mathfrak m^j$ for $j \ge 1$, compatible under the projections, with $s_1 = \mathrm{id}_\kappa$ and $s_j(b) = \beta(b) + \mathfrak m^j$. Given $s_j$, apply Lemma 3.2.11 to the ring $A/\mathfrak m^{j+1}$, the ideal $\mathfrak m^j/\mathfrak m^{j+1}$, whose square is zero, the map $\varphi_0 = s_j$ and the lifts $\beta(b) + \mathfrak m^{j+1}$. It gives a unique ring map $s_{j+1}$ lifting $s_j$ with $s_{j+1}(b) = \beta(b) + \mathfrak m^{j+1}$. Since $A$ is complete, the $s_j$ define a ring map $s \colon \kappa \to \varprojlim A/\mathfrak m^j = A$ with $s(x) + \mathfrak m = x$ and $s(b) = \beta(b)$. Being a ring map out of a field, $s$ is injective, and $C(\beta) = s(\kappa)$ is a coefficient field containing $\beta(B)$.
 
 Let $C'$ be a coefficient field with $\beta(B) \subseteq C'$, and let $s' \colon \kappa \to C' \subseteq A$ be the inverse of the bijection $C' \to \kappa$. Then $s'$ is a ring map with $s'(x) + \mathfrak m = x$, and $s'(b) = \beta(b)$, because $\beta(b) \in C'$ reduces to $b$. By induction on $j$ and the uniqueness in Lemma 3.2.11, $s' \bmod \mathfrak m^j = s_j$ for all $j$. So $s' = s$ and $C' = C(\beta)$.

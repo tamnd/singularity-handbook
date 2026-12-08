@@ -16,7 +16,9 @@ Over $k(x)$ with the $x$-adic valuation and $p \ne 2$, the polynomial $T^2 - (1 
 
 **Definition 4.5.1 (henselian field, henselization).** A valued field $(K, v)$ is *henselian* if $v$ has exactly one extension to every algebraic extension of $K$. This holds if and only if $\mathcal O_v$ satisfies *Hensel's lemma*: for every monic $F \in \mathcal O_v[T]$ and every simple root $\alpha \in \kappa_v$ of the reduction $\bar F \in \kappa_v[T]$ there is $a \in \mathcal O_v$ with $F(a) = 0$ and residue $\alpha$ [EP, Theorem 4.1.3]. Let $K^s$ be a separable closure of $K$, $v^s$ an extension of $v$ to $K^s$, and $G^Z = \{\sigma \in \operatorname{Gal}(K^s/K) : v^s \circ \sigma = v^s\}$ its decomposition group. The *henselization* $(K^h, v^h)$ of $(K, v)$ is the fixed field of $G^Z$ with the restriction of $v^s$. It has the following properties [EP, Section 5.2]: it is henselian; $K^h/K$ is separable algebraic and immediate; and for every henselian extension $(F, u)$ of $(K, v)$ there is exactly one $K$-embedding $K^h \to F$ under which $u$ restricts to $v^h$. In particular $K^h$ does not depend on the choice of $v^s$, up to unique isomorphism.
 
-Node: SG0V10040K · Lean: none
+Node: SG0V10040K · Lean: `Singularity.Monomialization.IsHenselian`
+
+Lean: `Singularity.Monomialization.IsHenselian` and `Singularity.Monomialization.henselization`.
 
 An algebraic extension $L$ of a henselian field $K$ is henselian: an extension of the valuation of $L$ to an algebraic extension $M$ of $L$ is an extension of $v$ to $M$, and there is only one. In particular the unique extension $w$ of $v$ to a finite extension $L$ is henselian, and the defect $d(L/K)$ of Definition 4.4.2 is always defined over a henselian field.
 
@@ -70,7 +72,7 @@ Node: SG0V10040N · Lean: none
 
 **Corollary 4.5.5 (Ostrowski).** Theorem 4.4.4 holds: if $(K, v)$ is henselian with residue characteristic exponent $p$ and $L/K$ is finite, then $d(L/K)$ is a power of $p$.
 
-Node: SG0V10040G · Lean: none
+Node: SG0V10040G · Lean: `Singularity.Monomialization.OstrowskiLemma`
 
 *Proof.* Recall that $d(L/K) \ge 1$ for every finite extension, and that a rational number at least $1$ that is a quotient of two powers of $p$ is itself a power $p^\nu$ with $\nu \ge 0$. If $p = 1$, then $K$ has characteristic $0$, Step 1 below is empty, and every power of $p$ equals $1$.
 

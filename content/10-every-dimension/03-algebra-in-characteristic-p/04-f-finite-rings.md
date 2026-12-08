@@ -13,7 +13,7 @@ The book works with schemes of finite type over a field $k$, their local rings, 
 **Definition 3.4.1 (F-finite ring).** A ring $A$ of characteristic $p$ is *F-finite* if its Frobenius $F_A$ is a finite ring homomorphism, that is, if $A$, viewed as an $A$-module through $F_A$, is finitely generated. We write $F_*A$ for this module. Equivalently, there are $a_1, \dots, a_s \in A$ with
 $$A = A^pa_1 + \dots + A^pa_s.$$
 
-Node: SG0V10030N · Lean: `Singularity.IsFFiniteField`
+Node: SG0V10030N · Lean: `Singularity.IsFFinite`
 
 The two formulations agree because $c \cdot a = c^pa$ in $F_*A$. For a field $K$ the condition says that $[K : K^p] < \infty$, which is the definition of an F-finite field in Section 3.2. Every perfect field is F-finite, with $s = 1$. Every field with $[k : k^p] < \infty$, such as $\mathbb F_p(t_1, \dots, t_\delta)$ or $\mathbb F_p((t))$, is F-finite, and so is every ring of finite type over such a field and every ring $k[[x_1, \dots, x_n]]$ (Proposition 3.4.2). The field $L = \mathbb F_p(t_1, t_2, \dots)$ in infinitely many variables is not F-finite: $\{t_1, t_2, \dots\}$ is an infinite $p$-basis by Theorem 3.2.4(a), applied to each finite subset as in the proof of Corollary 3.2.10. Neither is $L[[x]]$, since $L$ is a quotient of it and quotients of F-finite rings are F-finite. In contrast, $\mathbb F_p(t)^{\mathrm{perf}}[[x]]$ is F-finite, by Proposition 3.4.2(e) applied to $\mathbb F_p(t)^{\mathrm{perf}}[x]_{(x)}$, although its residue field is not finitely generated over any subfield over which $\mathbb F_p(t)$ is finitely generated. F-finiteness measures the size of $K$ over $K^p$, not over a ground field.
 
@@ -32,6 +32,8 @@ The two formulations agree because $c \cdot a = c^pa$ in $F_*A$. For a field $K$
 In particular, if $k$ is an F-finite field, every ring essentially of finite type over $k$ and every completion of a local ring of such a ring is F-finite.
 
 Node: SG0V10030P · Lean: none
+
+Lean: parts (a), (b) and (d) are `Singularity.IsFFinite.quotient`, `Singularity.IsFFinite.localization` and `Singularity.IsFFinite.of_finite`, and parts (c) and (e) are not proved.
 
 *Proof.* Let $A = \sum_iA^pa_i$.
 
@@ -61,7 +63,9 @@ For F-finite regular local rings the next theorem proves the flatness directly a
 $$u^\alpha\tilde b^\beta,\qquad 0 \le \alpha_i < p,\ 0 \le \beta_j < p,$$
 form a basis of $R$ over $R^p$. In particular $F_R$ is flat, $[\operatorname{Frac}R : (\operatorname{Frac}R)^p] = p^{N + \varepsilon}$, and $\Omega_R$ is a free $R$-module with basis $du_1, \dots, du_N, d\tilde b_1, \dots, d\tilde b_\varepsilon$.
 
-Node: SG0V10030Q · Lean: none
+Node: SG0V10030Q · Lean: `Singularity.KunzFreeness`
+
+Lean: stated as the named input `Singularity.KunzFreeness`, proved only for a perfect residue field as `Singularity.Algebra.isRingPBasis_of_isRegularLocalRing`.
 
 The residue field $\kappa = R/\mathfrak n$ is F-finite by Proposition 3.4.2(a), so its $p$-basis is finite.
 
@@ -85,7 +89,9 @@ The second theorem of Kunz makes F-finite rings a good class for resolution: exc
 
 **Theorem 3.4.5 (Kunz [Kunz76, Theorem 2.5]).** Every F-finite Noetherian ring is excellent.
 
-Node: SG0V10030R · Lean: none
+Node: SG0V10030R · Lean: `Singularity.Algebra.KunzExcellence`
+
+Lean: stated as the named input `Singularity.Algebra.KunzExcellence`.
 
 Gabber proved that every F-finite Noetherian ring is a quotient of a regular F-finite ring [Gab04, Remark 13.6]. We state this for completeness and do not use it: the rings in this book are quotients of polynomial rings and power series rings over F-finite fields, which are regular and F-finite by Proposition 3.4.2.
 

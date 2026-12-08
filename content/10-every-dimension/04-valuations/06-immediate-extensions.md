@@ -20,7 +20,9 @@ In E3 the elements $a_m = \sum_{i=1}^mx^{-1/p^i}$ of the perfect hull $L$ of $k(
 $$v(a_\sigma - a_\rho) < v(a_\tau - a_\sigma) \qquad \text{for all } \rho < \sigma < \tau < \lambda.$$
 We put $\gamma_\rho = v(a_{\rho + 1} - a_\rho)$. An element $a$ of an extension $(L, w)$ of $(K, v)$ is a *limit* of $(a_\rho)$ if $w(a - a_\rho) = \gamma_\rho$ for all large $\rho$, that is, for all $\rho$ with $\rho_0 \le \rho < \lambda$ for some $\rho_0 < \lambda$.
 
-Node: SG0V10040R · Lean: none
+Node: SG0V10040R · Lean: `Singularity.Monomialization.IsPseudoCauchy`
+
+Lean: `Singularity.Monomialization.IsPseudoCauchy` and `Singularity.Monomialization.IsPseudoLimit`.
 
 Three facts are used constantly. (i) For $\rho < \sigma$ we have $v(a_\sigma - a_\rho) = \gamma_\rho$. This is the definition if $\sigma = \rho + 1$; otherwise $a_\sigma - a_\rho = (a_\sigma - a_{\rho + 1}) + (a_{\rho + 1} - a_\rho)$, and the first term has value larger than $\gamma_\rho$ by the defining inequality for $\rho < \rho + 1 < \sigma$. Applying the defining inequality to $\rho < \sigma < \sigma + 1$ then gives $\gamma_\rho < \gamma_\sigma$. So $(\gamma_\rho)$ is strictly increasing, it has no largest element, and the $a_\rho$ are pairwise distinct. (ii) If $a$ is a limit, then $w(a - a_\rho) = \gamma_\rho$ for every $\rho < \lambda$: for $\rho < \rho_0$ write $a - a_\rho = (a - a_{\rho_0}) + (a_{\rho_0} - a_\rho)$, a sum of two terms of values $\gamma_{\rho_0} > \gamma_\rho$. (iii) If $a$ is a limit and $b \in L$, then $b$ is a limit if and only if $w(a - b) > \gamma_\rho$ for all $\rho$. If $w(a - b) > \gamma_\rho$ for all $\rho$, then $b - a_\rho = (b - a) + (a - a_\rho)$ has value $\gamma_\rho$. Conversely, if $b$ is a limit, then $w(a - b) \ge \min\bigl(w(a - a_{\rho + 1}), w(b - a_{\rho + 1})\bigr) = \gamma_{\rho + 1} > \gamma_\rho$ for every $\rho$.
 
@@ -40,7 +42,9 @@ and the $i$-th term has value $w(q_{[i]}(b)) + i\gamma_\rho$. The term of index 
 
 **Definition 4.6.2 (algebraic and transcendental type).** A pseudo-Cauchy sequence $(a_\rho)_{\rho < \lambda}$ in $K$ is of *algebraic type* if there is $q \in K[T]$ such that $v(q(a_\rho))$ is eventually strictly increasing, that is, strictly increasing on $\{\rho : \rho_0 \le \rho < \lambda\}$ for some $\rho_0 < \lambda$. It is of *transcendental type* if for every nonzero $q \in K[T]$ the value $v(q(a_\rho))$ is eventually constant.
 
-Node: SG0V10040S · Lean: none
+Node: SG0V10040S · Lean: `Singularity.Monomialization.IsAlgebraicType`
+
+Lean: `Singularity.Monomialization.IsAlgebraicType` and `Singularity.Monomialization.IsTranscendentalType`.
 
 By Theorem 4.6.4(b) below, every pseudo-Cauchy sequence is of exactly one of the two types.
 
@@ -54,7 +58,9 @@ A field over which every pseudo-Cauchy sequence has a limit leaves no room for a
 
 **Definition 4.6.3 (maximal, algebraically maximal).** A valued field $(K, v)$ is *maximal*, or *maximally complete*, if it has no proper immediate extension: every immediate extension $(L, w)/(K, v)$ has $L = K$. It is *algebraically maximal* if it has no proper immediate algebraic extension.
 
-Node: SG0V10040T · Lean: none
+Node: SG0V10040T · Lean: `Singularity.Monomialization.IsMaximallyComplete`
+
+Lean: `Singularity.Monomialization.IsMaximallyComplete` and `Singularity.Monomialization.IsAlgebraicallyMaximal`.
 
 *Example.* The field $k((x))$ with the $x$-adic valuation is maximal. Let $(a_\rho)_{\rho < \lambda}$ be pseudo-Cauchy in it. The $\gamma_\rho$ form a strictly increasing family of integers, so $\gamma_n \ge \gamma_0 + n$, and $\lambda = \omega$: an index $\omega$ would need $\gamma_\omega > \gamma_n$ for every $n$. So $\gamma_n \to \infty$, the sequence is Cauchy, and it converges to some $a \in k((x))$. For $m > n$ we have $v(a_m - a_n) = \gamma_n$ and $v(a - a_m) > \gamma_n$ for $m$ large, so $v(a - a_n) = \gamma_n$, and $a$ is a limit. By Corollary 4.6.5(a) below, $k((x))$ is maximal. Chapter 5 proves that every Hahn field is maximal (Theorem 5.1.5), by the same coefficientwise construction of a limit.
 
@@ -73,6 +79,8 @@ Node: SG0V10040T · Lean: none
 (d) Let $(a_\rho)$ be of algebraic type without a limit in $K$, let $q \in K[T]$ have least degree among the polynomials for which $v(q(a_\rho))$ is eventually strictly increasing, and let $a$ be a root of $q$ in an algebraic closure of $K$. Then $v$ extends to a valuation $w$ of $K(a)$ such that $(K(a), w)/(K, v)$ is immediate and $a$ is a limit of $(a_\rho)$.
 
 Node: SG0V10040V · Lean: none
+
+Lean: parts (a), (b) and (d) are `Singularity.Monomialization.exists_isPseudoCauchy_isPseudoLimit`, `Singularity.Monomialization.IsPseudoCauchy.eventually_eq_or_strictAntiOn` and `Singularity.Monomialization.exists_isPseudoLimit_root`, and part (c) without the uniqueness and the isomorphism, as `Singularity.Monomialization.exists_ratFunc_isPseudoLimit` and `Singularity.Monomialization.transcendental_of_isPseudoLimit`.
 
 We prove (a), (b) and (c); part (d) is cited from [Kap42, Theorem 3]. The polynomial $q$ in (d) is irreducible: if $q = q_1q_2$ with factors of smaller degree, then $v(q_1(a_\rho))$ and $v(q_2(a_\rho))$ are eventually constant by (b) and the choice of $q$, and so is their sum $v(q(a_\rho))$.
 
@@ -107,6 +115,8 @@ Part (a) says that the elements of an immediate extension are invisible to value
 (c) $(K, v)$ has a maximal immediate extension: an immediate extension $(M, u)$ that is maximal.
 
 Node: SG0V10040W · Lean: none
+
+Lean: parts (a) and (b) are `Singularity.Monomialization.isMaximallyComplete_iff` and `Singularity.Monomialization.isAlgebraicallyMaximal_iff`, and the form of part (c) with the cited input `Singularity.Monomialization.KrullBound` as a hypothesis is `Singularity.Monomialization.exists_isMaximalImmediateExtension`.
 
 *Proof.* (a) If $(L, w)/(K, v)$ is a proper immediate extension, Theorem 4.6.4(a) applied to some $a \in L \setminus K$ gives a pseudo-Cauchy sequence in $K$ without a limit in $K$. Conversely, let $(a_\rho)$ be pseudo-Cauchy in $K$ without a limit in $K$. If it is of transcendental type, Theorem 4.6.4(c) gives the proper immediate extension $K(T)$. If it is of algebraic type, Theorem 4.6.4(d) gives an immediate extension $K(a)$ in which $a$ is a limit; then $a \notin K$, so the extension is proper.
 

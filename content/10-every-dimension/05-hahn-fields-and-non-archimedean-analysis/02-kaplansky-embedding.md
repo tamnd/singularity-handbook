@@ -18,7 +18,7 @@ A valued field has a maximal immediate extension (Corollary 4.6.5), but it need 
 
 **Definition 5.2.1 (hypothesis A).** A valued field $(E, v)$ of characteristic $p$ satisfies *hypothesis A* if its value group $\Gamma_v$ is $p$-divisible and every equation $$X^{p^n} + b_{n-1}X^{p^{n-1}} + \cdots + b_1X^p + b_0X + b = 0, \qquad n \ge 1,\ b_0, \dots, b_{n-1}, b \in \kappa_v,$$ has a root in the residue field $\kappa_v$.
 
-Node: SG0V100507 · Lean: none
+Node: SG0V100507 · Lean: `Singularity.Monomialization.SatisfiesHypothesisA`
 
 The equation with $n = 1$ and $b_0 = 0$ is $X^p + b = 0$, so hypothesis A implies that $\kappa_v$ is perfect. It asks more than perfectness: the left side is an additive polynomial plus a constant (Section 5.4), and hypothesis A says that every additive polynomial with leading coefficient $1$ is surjective on $\kappa_v$.
 
@@ -31,6 +31,8 @@ The field $\hat\Omega$ is a Hahn field with exponents in $\mathbb R$ and a resid
 **Definition 5.2.2 (the universal field).** Let $\kappa \supseteq k$ be an algebraically closed field whose transcendence degree over $k$ is larger than $\aleph_0$ and larger than the cardinality of $k$. Put $$\hat\Omega = \kappa((t^{\mathbb R})), \qquad \lvert f\rvert = e^{-\min\operatorname{supp} f}.$$ A *subfield* of $\hat\Omega$ is a field $k \subseteq L \subseteq \hat\Omega$ with the restricted absolute value. An *isometric automorphism* of $\hat\Omega$ is a field automorphism $g$ with $\lvert g(f)\rvert = \lvert f\rvert$ for all $f$.
 
 Node: SG0V100508 · Lean: none
+
+Lean: only the absolute value `Singularity.Charts.absVal` on the Hahn field over kappa, without the conditions on the transcendence degree of kappa.
 
 By Theorems 5.1.4 to 5.1.6, $\hat\Omega$ is an algebraically closed, perfect, maximal and complete valued field with value group $\mathbb R$ and residue field $\kappa$. The field $k$ sits in $\kappa$, hence in $\hat\Omega$ as constants, and $\lvert c\rvert = 1$ for $c \in k^\times$. Every isometric automorphism maps the valuation ring to itself and so induces an automorphism of the residue field $\kappa$.
 
@@ -62,7 +64,9 @@ Let $(L, w)/(K, v)$ be an extension of valued fields. We use two elementary fact
 
 **Theorem 5.2.4 (Kaplansky [Kap42, Theorem 5]).** Let $(E, v)$ be a valued field of characteristic $p$ satisfying hypothesis A. Then any two maximal immediate extensions of $E$ are isomorphic over $E$ as valued fields, and every immediate extension of $E$ embeds over $E$, as a valued field, into every maximal immediate extension of $E$.
 
-Node: SG0V10050A · Lean: none
+Node: SG0V10050A · Lean: `Singularity.Monomialization.KaplanskyUniqueness`
+
+Lean: stated as the named input `Singularity.Monomialization.KaplanskyUniqueness`.
 
 The first statement is Kaplansky's uniqueness theorem and is not proved here. The second follows from it. Let $L/E$ be immediate and $M$ a maximal immediate extension of $E$. By Corollary 4.6.5, $L$ has a maximal immediate extension $M'$. Then $M'/E$ is immediate, and it is maximal because $M'$ has no proper immediate extension. By uniqueness there is an isomorphism $M' \to M$ over $E$, and its restriction to $L$ is the required embedding.
 
@@ -113,6 +117,8 @@ The proof of (b) used the size of $\kappa$ only in Step 2, and only to know that
 **Theorem 5.2.6 (generic points exist).** Let $F$ be a subfield of $\hat\Omega$ with $\operatorname{trdeg}_kF \le \aleph_0$, and $c \in \mathbb R_{>0}^N$. Let $\Lambda \subseteq \kappa$ be the field generated over $k$ by the leading coefficients of the nonzero elements of $F$, and let $\omega_1, \dots, \omega_N \in \kappa$ be algebraically independent over $\Lambda$. Then $u = (\omega_1t^{-\log c_1}, \dots, \omega_Nt^{-\log c_N})$ is a Gauss tuple of radii $c$ over $F$. Such $\omega_i$ exist, so Gauss tuples of all radii exist over $F$.
 
 Node: SG0V10050C · Lean: none
+
+Lean: only the case of radius 1, `Singularity.Charts.isGaussTuple_C`.
 
 *Proof.* Step 1: the size of $\Lambda$. Let $\kappa_F \subseteq \kappa$ be the residue field of $F$, that is, the set of constant coefficients of the elements of $F$ of value $0$ together with $0$, and choose $a_i \in F^\times$, $i \in I$, whose values form a $\mathbb Q$-basis of $\mathbb Q\Gamma_F$. Let $a \in F^\times$. There are $n \ge 1$ and integers $n_i$, almost all zero, with $nv(a) = \sum_in_iv(a_i)$. The element $b = a^n\prod_ia_i^{-n_i} \in F$ has value $0$, so $\operatorname{lc}(b) \in \kappa_F$, and by the multiplicativity of leading coefficients (Theorem 5.1.4) $\operatorname{lc}(a)^n = \operatorname{lc}(b)\prod_i\operatorname{lc}(a_i)^{n_i}$. So $\Lambda$ is algebraic over $\kappa_F(\operatorname{lc}(a_i) : i \in I)$, and by fact (ii) $$\operatorname{trdeg}_k\Lambda \le \operatorname{trdeg}_k\kappa_F + \operatorname{rr}(\Gamma_F) \le \operatorname{trdeg}_kF \le \aleph_0.$$ Since $\operatorname{trdeg}_k\kappa > \aleph_0$, elements $\omega_1, \dots, \omega_N \in \kappa$ algebraically independent over $\Lambda$ exist.
 
