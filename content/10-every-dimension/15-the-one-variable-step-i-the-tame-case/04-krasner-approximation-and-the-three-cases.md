@@ -102,7 +102,7 @@ The construction runs inside the henselization $E_0 = l^h$. A zero $\tau$ near $
 
 Node: SG0V10150N · Lean: `Singularity.Monomialization.exists_krasnerPair`
 
-Lean: proved from Theorem 15.3.5, the named input `Singularity.Monomialization.FrobeniusBarycentre`, which is not proved.
+Lean: with Theorem 15.3.5, `Singularity.Monomialization.exists_frobeniusBarycentre`.
 
 *Idea of the proof.* The subgroup $H$ of the Galois group of the normal closure of $l^h(\tau^r)$ that keeps $\tau^r$ within $\delta^r$ cuts out a henselian field $E'$ over which all conjugates of $\tau$ stay in the disc $D^-(U, \delta)$. Theorem 15.3.5 gives a power approximant $a_0 \in E'$ of least level $j$. Density and continuity of roots replace $a_0$ by an element $a$ with minimal polynomial over $l$ and the same field over $l^h$. Isolation holds because a conjugate of $a$ that is close to $a$ comes from an element of $H$, and the last condition is Krasner's lemma applied to $U^q$.
 

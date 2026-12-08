@@ -20,6 +20,8 @@ The output of monomialization is a regular local ring through which the valuatio
 
 Node: SG0V10080C · Lean: none
 
+Lean: an affine model is `Singularity.IsAffineModel`, over any field extension $K/k$, with the centre `Singularity.valuationCenter` when $A \subseteq V$ and the local ring at the centre `Singularity.centerLocalRing`. A unit times a Laurent monomial is `Singularity.T7RamifiedStep.IsUnitMonomial`, only for a $k$-subalgebra $R$.
+
 *Example.* In $R = k[x,y]_{(x,y)}$ with the regular system of parameters $x, y$, the element $x^2y^{-1}(1 + x)$ is a unit times a Laurent monomial, since $1 + x$ is a unit of $R$.
 
 *Non-example.* In the same ring, $x + y$ is not a unit times a Laurent monomial in $x, y$: such an element is a unit times $x^ay^b$ with $a, b \ge 0$ if it lies in $R$, by unique factorization, and $x + y$ is a prime element not associate to $x$ or $y$. It is, however, a monomial in the regular system of parameters $x, x + y$. The notion depends on the regular system of parameters, and Statement M lets us choose it.
@@ -85,6 +87,8 @@ Let $L$ be a function field over $k$ with a rank one absolute value $|\cdot|$ tr
 
 Node: SG0V10080F · Lean: none
 
+Lean: for subfields $L$ of $\hat\Omega$ with its absolute value: (1) `Singularity.Charts.IsMonomialChart`; (2) `Singularity.Charts.IsMonomial`, `Singularity.Charts.IsAdapted` and `Singularity.Charts.HasMonomialDenominators`; (3) `Singularity.Charts.HasLM`, `Singularity.Charts.Chart.Dominates` and `Singularity.Charts.IsFull`, where fullness is asked through $k$-derivations of $L$ dual to the coordinates, so over an imperfect $k$ fewer fields are full; (4) `Singularity.Charts.IsRegularLocalChart`, `Singularity.Charts.IsCoordinateTranslation` and `Singularity.Charts.IsNormNonincreasingAt`. An abstract $L$ reaches this setting through an isometric embedding into $\hat\Omega$ (Theorem 5.2.5(a)), which is not in Lean.
+
 *Example.* For the monomial valuation of E4 on $k(x, y)$, with $|x| = e^{-1}$ and $|y| = e^{-\sqrt 2}$, the tuple $(k[x,y]_{(x,y)}; x, y; ;)$ is a monomial chart: $\sqrt 2$ is irrational, so $|x|, |y|$ are multiplicatively independent, and $r = 2 = \operatorname{trdeg}_k K$. The monomial $x^2y$ is adapted, since it lies in $R$ and $x^2y/(xy) = x \in R$. The translation along $x$ is $\alpha(x) = x(1 + X)$, $\alpha(y) = y$.
 
 *Non-example.* In the same chart the monomial $y^2x^{-2}$ has absolute value $e^{2 - 2\sqrt 2} < 1$ but does not lie in $R$, so it is not adapted. For the valuation of the example after Definition 8.3.3, the tuple $(k[x,y]_{(x,y)}; x, y; ;)$ is not a monomial chart: $|y| = e^{-q_1} = |x|^{q_1}$ with $q_1$ rational, so (C2) fails.
@@ -99,7 +103,9 @@ The symmetries live in a Hahn field. Let $\kappa \supseteq k$ be an algebraicall
 4. An isometric automorphism $g$ is *near the identity on $k$* if there is $\vartheta < 1$ with $|g(c) - c| \le \vartheta$ for all $c \in k$; over a perfect $k$ this forces $g$ to fix $k$. Let $a$ be a Gauss tuple of radius $1$ over $L$. A *generic flow* over $(L, a)$ is an isometric automorphism $g$, near the identity on $k$, with $g(a_i) = a_i$ for all $i$ and $g(L(a)^h) = L(a)^h$. It *has a group law* if there is $c \in L^N$ with $|c_i| \le 1$ such that moving the inclusion of $L$ by $g$ along a generic parameter $a'$ and then along $a''$ is near to moving it along $(a'_i + a''_i + c_i a'_i a''_i)_i$; Section 20.2 gives the precise form. For $L = L_0(T_1, \dots, T_j)$, $g$ is a *torus flow* for $T_i$ over $L_0$ if it fixes $L_0$ and the $T_{i'}$ with $i' \ne i$, and $g(T_i) = T_i(1 + a_l)$ for some $l$.
 5. A generic flow $g$ over $(L, a)$ is *stable* at a monomial chart $C$ of $L$ if $g(H(C, a)) = H(C, a)$ and $g(z_i)/z_i \in H(C, a)$ for every monomial coordinate $z_i$.
 
-Node: SG0V10080G · Lean: none
+Node: SG0V10080G · Lean: `Singularity.Charts.IsGenericFlow`
+
+Lean: (1) `Singularity.Charts.HasLMAtAllEmbeddings`; (2) `Singularity.Charts.IsGaussTuple`; (3) `Singularity.Charts.henselization`, `Singularity.Charts.hensClosure` and $H(C, a)$ as `Singularity.Charts.chartHensel`; (4) `Singularity.Charts.IsNearIdentityOn`, `Singularity.Charts.IsGenericFlow`, for a class of allowed automorphisms such as the isometric ones (`Singularity.Charts.IsIsometric`) near the identity on $k$, `Singularity.Charts.HasGroupLaw` and `Singularity.Charts.IsTorusFlow`; (5) `Singularity.Charts.IsStableAt`.
 
 The algebraic independence in part 2 holds because a nonzero polynomial $P$ has some $P_d \ne 0$, so $|P(a)| > 0$.
 

@@ -22,7 +22,7 @@ Throughout the section $E \subseteq \Omega$ is a subfield, $U \in \Omega$ and $\
 
 Node: SG0V101604 · Lean: `Singularity.Monomialization.levelZeroDependence_tfae`
 
-Lean: with Theorem 15.3.5, `Singularity.Monomialization.FrobeniusBarycentre`, which is not proved, as a hypothesis; (a) implies (b) at every level is `Singularity.Monomialization.isOpenDiscWitness_X_pow_sub_C`.
+Lean: with Theorem 15.3.5, `Singularity.Monomialization.exists_frobeniusBarycentre`; (a) implies (b) at every level is `Singularity.Monomialization.isOpenDiscWitness_X_pow_sub_C`.
 
 *Proof.* (a) implies (b). Let $b \in E$ with $\lvert U^p - b\rvert < \rho^p$, and let $b^{1/p}$ be the $p$-th root of $b$ in $\Omega$. Then $g = Y^p - b = (Y - b^{1/p})^p$ is monic of degree $p$ over $E$, its only root is $b^{1/p}$, and $\lvert U - b^{1/p}\rvert = \lvert(U - b^{1/p})^p\rvert^{1/p} = \lvert U^p - b\rvert^{1/p} < \rho$. So $g$ is an open disc witness of degree $p$.
 
@@ -50,7 +50,7 @@ Since the condition in Theorem 16.2.1 is a condition on witnesses of one degree,
 
 Node: SG0V101605 · Lean: `Singularity.Monomialization.exists_isPowerApproximant_iff_isOpenDiscWitness`
 
-Lean: with Theorem 15.3.5, `Singularity.Monomialization.FrobeniusBarycentre`, which is not proved, as a hypothesis: the levels closed upwards, `Singularity.Monomialization.IsPowerApproximant.pow`; the least levels, `Singularity.Monomialization.setOf_isPowerApproximant_eq`, `Singularity.Monomialization.exists_isOpenDiscWitness_iff` and `Singularity.Monomialization.not_isPowerApproximant_zero`; no witness, `Singularity.Monomialization.not_exists_isOpenDiscWitness_iff`.
+Lean: with Theorem 15.3.5, `Singularity.Monomialization.exists_frobeniusBarycentre`: the levels closed upwards, `Singularity.Monomialization.IsPowerApproximant.pow`; the least levels, `Singularity.Monomialization.setOf_isPowerApproximant_eq`, `Singularity.Monomialization.exists_isOpenDiscWitness_iff` and `Singularity.Monomialization.not_isPowerApproximant_zero`; no witness, `Singularity.Monomialization.not_exists_isOpenDiscWitness_iff`.
 
 *Proof.* (a) If $b$ is a level $j$ approximant, $Y^q - b = (Y - b^{1/q})^q$ is a witness of degree $q$, as in the proof of Theorem 16.2.1. Conversely, a witness of degree $q$ gives a level $j$ approximant by Theorem 15.3.5. If $\lvert U^q - b\rvert < \rho^q$, then $\lvert U^{pq} - b^p\rvert = \lvert U^q - b\rvert^p < \rho^{pq}$.
 

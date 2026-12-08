@@ -82,6 +82,8 @@ The proof of uniqueness rests on Theorem 4.6.4. Given an immediate extension and
 
 Node: SG0V10050B · Lean: none
 
+Lean: only Step 1 of the proof of (b), extension and correction, under the conjugation theorem (Appendix A.4.8), which is stated as `Singularity.Charts.ConjugationTheorem` and not proved: `Singularity.Charts.exists_isIsometricEmbedding_algebraicClosure`, for $\kappa$ algebraically closed and embeddings that need not fix $k$, with `Singularity.Charts.exists_ringHom_valuation_eq` and `Singularity.Charts.eq_of_isEquiv_of_isAlgebraic`. Parts (a) and (c) and the rest of (b) are not in Lean.
+
 Property (I1) is the largeness of $\hat\Omega$ that Parts IV and V use, and (I2) says that every positive real number is an absolute value. A subfield of finite transcendence degree over $k$ is in particular covered by (b).
 
 *Idea of the proof.* For (a) we pass to an algebraic closure $\bar K$, find inside it a subfield $E$ that looks like a group ring of the value group over the residue field, and observe that $E$ embeds into a Hahn field with $\bar K/E$ immediate; Kaplansky's theorem then embeds $\bar K$. For (b) we enlarge $F$ in three steps until its value group is $\mathbb R$ and its residue field is $\kappa$, extending $\sigma$ isometrically at each step; then $\hat\Omega$ is a maximal immediate extension of the enlarged field in two ways, and uniqueness gives the automorphism.
