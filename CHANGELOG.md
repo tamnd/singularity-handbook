@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.36] - 2026-12-08
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.31. Lemma 9.4.3 and Propositions 15.4.6 and 15.4.7 are proved. Propositions 9.2.2, 9.3.3 and 9.4.5 and Lemma 9.4.4 are proved with Lemma 9.1.8 and Step 2 of the proof of Theorem 9.1.4 as named inputs (9.3.3 also with Proposition 9.1.2(c)), and Theorem 13.4.5 with Theorems 13.4.3 and 13.3.7 as named inputs. Propositions 20.4.4 and 20.4.5 now rest on Theorems 13.4.3 and 13.3.7 instead of Theorem 13.4.5. Definition 9.3.2 has its formal definition in the form of the book. The Lean lines of Theorem 5.2.5, Corollaries 14.4.2 and 17.4.2, Theorem 17.5.1, Corollary 17.5.2 and Proposition 22.3.4 record the new partial results, among them Step 4 of the proof of 5.2.5(b) and Steps 2 to 6 of the proof of 22.3.4.
+
 ## [0.15.35] - 2026-12-08
 
 ### Changed
