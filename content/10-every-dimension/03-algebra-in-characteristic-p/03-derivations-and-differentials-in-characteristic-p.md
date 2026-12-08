@@ -26,7 +26,7 @@ The derivations dual to a $p$-basis, and their higher order versions, are the co
 $$T_B(f) = \sum_\gamma D_B^{(\gamma)}(f)\,X^\gamma,$$
 the additive maps $D_B^{(\gamma)} \colon K \to K$ are the *Hasse derivatives* with respect to $B$. When $B = \{b\}$ has one element we write $D^{(m)}$ for $D_B^{(m)}$.
 
-Node: SG0V10030F · Lean: none
+Node: SG0V10030F · Lean: `Singularity.IsRingPBasis.taylor`
 
 The existence and uniqueness of $\partial_b$ and $T_B$ are Theorems 3.3.4 and 3.3.5 below; the definition is stated first because the statements of those theorems use the notation. On $\mathbb F_p(t)$ with $B = \{t\}$ the Taylor map is $T(f(t)) = f(t + X)$ (Example 3.3.10), so the Hasse derivatives are the coefficients of the Taylor expansion, $D^{(1)} = \partial_t$, and $D^{(m)}(t^n) = \binom nm t^{n-m}$. A non-example shows why the whole series is needed: the map $f \mapsto f + X\partial_tf$ into $K[[X]]$ is not a ring homomorphism, since it sends $t$ to $t + X$ and $t^2$ to $t^2 + 2tX$, which is not $(t + X)^2 = t^2 + 2tX + X^2$. The first order part does not determine a ring map; the higher Hasse derivatives are forced by multiplicativity. In characteristic $p$ they are not iterates of $\partial_t$: $\partial_t^p = 0$ on $\mathbb F_p(t)$, while $D^{(p)}(t^p) = 1$.
 
@@ -36,7 +36,9 @@ The Jacobian matrix of a system of equations over an imperfect field gets one co
 $$\mathcal J = \Big(\frac{\partial g_a}{\partial T_i}\ \Big|\ \partial_{b_m}g_a\Big)_{1 \le a \le r,\ 1 \le i \le q,\ 1 \le m \le \delta}.$$
 For $\mathfrak q \in \operatorname{Spec}A$ we write $\mathcal J(\mathfrak q)$ for its image over $\kappa(\mathfrak q)$. If $\operatorname{Spec}A$ is integral of dimension $n$, the *absolute Jacobian ideal* is $\operatorname{Jac}(A) = \operatorname{Fitt}_{n+\delta}(\Omega_A)$.
 
-Node: SG0V10030G · Lean: none
+Node: SG0V10030G · Lean: `Singularity.IsRingPBasis.absoluteJacobianMatrix`
+
+Lean: the matrix is `Singularity.IsRingPBasis.absoluteJacobianMatrix`, and the ideal Jac(A) is not defined.
 
 The ideal $\operatorname{Jac}(A)$ is defined intrinsically, by the module $\Omega_A$; Theorem 3.3.6 computes it from $\mathcal J$ and shows that it cuts out the singular locus. An example is the twisted cusp, where $\mathcal J = (0, 2y, -1)$ has a unit entry and $\operatorname{Jac}(A) = A$ (Example 3.3.8). A non-example to the naive reading is the relative Jacobian matrix, with the $\partial_{b_m}$ columns removed: for the same curve it is $(0, 2y)$ and its ideal $(y)$ is not the ideal of the singular locus, which is empty. Example 3.3.9 gives a curve whose absolute Jacobian ideal is the unit ideal and whose relative Jacobian matrix is zero.
 
@@ -79,7 +81,9 @@ Equivalently $D_B^{(\eta)}D_B^{(\gamma)} = \binom{\gamma + \eta}{\gamma}D_B^{(\g
 
 (d) If $k \subseteq K$ is a perfect subfield, every $\theta$ as in (c) satisfies $\theta(c) = c$ for $c \in k$, and so is $k$-linear.
 
-Node: SG0V10030J · Lean: none
+Node: SG0V10030J · Lean: `Singularity.IsRingPBasis.existsUnique_ringHom_mvPowerSeries`
+
+Lean: part (c) is `Singularity.IsRingPBasis.existsUnique_ringHom_mvPowerSeries`, and the other parts are `Singularity.IsRingPBasis.eq_taylor`, `Singularity.IsRingPBasis.coeff_single_taylor`, `Singularity.IsRingPBasis.taylor_comp`, `Singularity.IsRingPBasis.coeff_taylor_coeff_taylor` and `Singularity.map_eq_C_of_perfectRing`.
 
 *Proof.* (c) Let $(P_b)$ be given. Put $A_m = K[[T]]/(T)^m$ for $m \ge 1$. We construct ring maps $\theta_m \colon K \to A_m$, compatible under the projections, with $\theta_1 = \mathrm{id}_K$ and $\theta_m(b) = P_b \bmod (T)^m$. Given $\theta_m$, apply Lemma 3.2.11 to $A = A_{m+1}$, $I = (T)^m/(T)^{m+1}$, which satisfies $I^2 = 0$ and hence $i^p = 0$ for $i \in I$, $\varphi_0 = \theta_m$ and $\beta(b) = P_b \bmod (T)^{m+1}$. It gives a unique lift $\theta_{m+1}$ with $\theta_{m+1}(b) = \beta(b)$. Then $\theta = \varprojlim\theta_m \colon K \to \varprojlim A_m = K[[T]]$ is a ring map with $\theta(b) = P_b$ and constant term the identity. If $\theta'$ is another such map, its reductions modulo $(T)^m$ agree with the $\theta_m$, by induction on $m$ and the uniqueness in Lemma 3.2.11, so $\theta' = \theta$. This proves the bijection.
 
@@ -97,6 +101,8 @@ Part (d) explains why the Taylor map is compatible with the structure of a $k$-a
 $$V(\operatorname{Jac}(A)) = \operatorname{Sing}(\operatorname{Spec}A).$$
 
 Node: SG0V10030K · Lean: none
+
+Lean: only the regular half, `Singularity.IsRingPBasis.regularLocus_quotient_of_absoluteJacobian`: a prime that does not contain an r by r minor of the absolute Jacobian matrix is regular.
 
 *Idea of the proof.* The rows of $\mathcal J(\mathfrak q)$ are the differentials of the equations at $\mathfrak q$, written in the basis $dT_i, db_m$ of $\Omega_P$. Absolute differentials of a local ring of characteristic $p$ separate the elements of its cotangent space. So the rank of $\mathcal J(\mathfrak q)$ is the number of equations that are independent in the cotangent space of $P_Q$, and regularity of $A_{\mathfrak q}$ says that this number is the height.
 

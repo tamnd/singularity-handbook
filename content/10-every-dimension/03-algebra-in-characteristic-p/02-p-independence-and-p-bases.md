@@ -16,7 +16,9 @@ For a subset $B$ of a field $K$ of characteristic $p$, a *$p$-monomial* in $B$ i
 
 **Definition 3.2.1 ($p$-independence, $p$-basis, $p$-degree).** Let $K$ be a field of characteristic $p$. A subset $B \subseteq K$ is *$p$-independent* if the $p$-monomials in $B$ are linearly independent over $K^p$. It is a *$p$-basis* of $K$ if it is $p$-independent and $K = K^p(B)$. The *$p$-degree* $\operatorname{pdeg}K$ is the cardinality of a $p$-basis of $K$ (well defined by Theorem 3.2.3). For a field $k$ of characteristic $p$ we also write $\delta_k = \operatorname{pdeg}k$.
 
-Node: SG0V100305 · Lean: `Singularity.Algebra.IsPBasis`
+Node: SG0V100305 · Lean: `Singularity.IsPBasisSet`
+
+Lean: `Singularity.IsPBasisSet` and `Singularity.IsPIndependentSet`, with the p-degree `Singularity.pDegree` in ENat.
 
 The motivating problem is to count the independent directions of $K$ over $K^p$. Every additive derivation of $K$ kills $K^p$ (Section 3.3), so derivations see exactly these directions, and Theorem 3.3.4 shows that a $p$-basis gives coordinates for all derivations of $K$.
 
@@ -28,7 +30,9 @@ The second definition is the correct notion of separability for extensions that 
 
 **Definition 3.2.2 (separable extension, separably placed subfield).** An extension $K/k$ of fields of characteristic $p$ is *separable* if $k$ and $K^p$ are linearly disjoint over $k^p$, that is, if the multiplication map $k \otimes_{k^p}K^p \to K$ is injective. Equivalently, every family of elements of $k$ that is linearly independent over $k^p$ remains linearly independent over $K^p$. A subfield $E \subseteq K$ is *separably placed* in $K$ if $K/E$ is separable.
 
-Node: SG0V100306 · Lean: none
+Node: SG0V100306 · Lean: `Singularity.IsSeparablyPlaced`
+
+Lean: `Singularity.IsSeparablyPlaced`, in the equivalent form with linear independence over the p-th powers.
 
 The equivalence in the definition holds because a $k^p$-independent family $(e_i)$ in $k$ extends to a $k^p$-basis, so $(e_i \otimes 1)$ is part of a basis of the free $K^p$-module $k \otimes_{k^p}K^p$; the family $(e_i)$ stays $K^p$-independent if the multiplication map is injective, and conversely if a basis stays independent the map is injective. For an algebraic extension the definition agrees with the usual one; Lemma 3.2.6 proves the direction used in this book, that a separable algebraic extension is separable in this sense. For example $k(x)/k$ is separable for $x$ transcendental: a $p$-basis $B$ of $k$ stays $p$-independent in $k(x)$ by Theorem 3.2.4(a), and Theorem 3.2.7 applies. A non-example is the function field of $y^2 + x^2 + t = 0$ over $\mathbb F_2(t)$, treated in Example 3.2.9.
 
@@ -44,7 +48,7 @@ The equivalence in the definition holds because a $k^p$-independent family $(e_i
 
 Node: SG0V100307 · Lean: none
 
-Lean: only the weaker form `Singularity.Algebra.IsPIndependent.exists_isPBasis_superset`, for finite $p$-bases.
+Lean: parts (a) and (b) are `Singularity.IsPIndependentSet.exists_isPBasisSet_superset` and `Singularity.IsPBasisSet.cardinalMk_eq`, and part (c) only for e = 1 and a finite p-basis, as `Singularity.finrank_frobenius_range_eq`.
 
 *Idea of the proof.* The operator $S \mapsto K^p(S)$ behaves like linear span: adjoining one element raises the degree by $1$ or $p$, and this gives an exchange property. The $p$-independent sets are the sets with no redundant element, and the statements are those of the basis theorem for such an operator.
 
@@ -78,6 +82,8 @@ $$\operatorname{pdeg}K = \dim\mathcal O_{X,x} + \operatorname{pdeg}\kappa(x).$$
 
 Node: SG0V100308 · Lean: none
 
+Lean: parts (b), (c) and (e) are `Singularity.pDegree_eq_of_finite`, `Singularity.pDegree_eq_trdeg_add` and `Singularity.pDegree_le_of_isAlgebraic`, part (a) only for a finite p-basis, as `Singularity.isPBasis_union_of_algebraicIndependent`, and part (d) is not proved.
+
 *Proof.* (a) By induction on $d$ it suffices to treat one variable $x$ transcendental over $k$. We have $k(x)^p = k^p(x^p)$. *Spanning.* An element of $k(x)$ is $f/g = fg^{p-1}/g^p$ with $f, g \in k[x]$, and $g^p \in k(x)^p$. Since $k = k^p[B]$, the ring $k[x]$ is spanned over $k^p[x^p]$ by the elements $b^\alpha x^i$ with $0 \le i < p$. So $k(x) = k(x)^p(B \cup \{x\})$. *Independence.* Suppose $\sum_{\alpha, i}c_{\alpha,i}b^\alpha x^i = 0$ with $c_{\alpha,i} \in k^p(x^p)$, finitely many nonzero, $0 \le i < p$. Multiplying by a common denominator, which is a $p$-th power of a polynomial and lies in $k^p[x^p]$, we may assume $c_{\alpha,i} = \sum_jc_{\alpha,i,j}x^{pj}$ with $c_{\alpha,i,j} \in k^p$. The relation reads $\sum_{i,j}\big(\sum_\alpha c_{\alpha,i,j}b^\alpha\big)x^{pj+i} = 0$ in $k[x]$. The exponents $pj + i$ are pairwise distinct, so $\sum_\alpha c_{\alpha,i,j}b^\alpha = 0$ for all $i, j$, and $p$-independence of $B$ in $k$ gives $c_{\alpha,i,j} = 0$. So $B \cup \{x\}$ is a $p$-basis of $k(x)$.
 
 (b) Consider the two towers $M^p \subseteq L^p \subseteq L$ and $M^p \subseteq M \subseteq L$. Multiplicativity of degrees, as cardinals, gives
@@ -96,7 +102,7 @@ The inequality in (e) can be strict: $\mathbb F_p(t)^{\mathrm{perf}}$ is algebra
 
 Node: SG0V100309 · Lean: none
 
-Lean: only the weaker form `Singularity.Algebra.exists_isPBasis_of_perfectField`, the existence part for a finitely generated extension.
+Lean: the first claim is `Singularity.isPBasis_empty_iff`, and the existence part for a finitely generated extension is `Singularity.Algebra.exists_isPBasis_of_perfectField`.
 
 *Proof.* Since $k = k^p$, the empty set is a $p$-basis. Let $d = \operatorname{trdeg}_kL$; by Theorem 3.2.4(c), $\operatorname{pdeg}L = d$ and $[L : L^p] = p^d$.
 
@@ -109,6 +115,8 @@ Proposition 3.2.5 recovers, over a perfect field, the classical fact that functi
 **Lemma 3.2.6 (separable algebraic extensions).** Let $L/M$ be a separable algebraic extension of fields of characteristic $p$. Then $M$ and $L^p$ are linearly disjoint over $M^p$, $L = L^p(M)$, and every $p$-basis of $M$ is a $p$-basis of $L$. In particular $\operatorname{pdeg}L = \operatorname{pdeg}M$ and $L/M$ is separable in the sense of Definition 3.2.2.
 
 Node: SG0V10030A · Lean: none
+
+Lean: only `Singularity.pDegree_eq_of_isSeparable` and, for a finite p-basis, `Singularity.IsPBasis.image_of_isSeparable_bot`.
 
 *Proof.* Fix an algebraic closure $\Omega$ of $L$. Its Frobenius is an automorphism, and its inverse carries $M^p, M, L^p$ onto $M, M^{1/p}, L$. So it suffices to show that $M^{1/p}$ and $L$ are linearly disjoint over $M$, that is, that every family in $L$ linearly independent over $M$ stays independent over $M^{1/p}$. A finite family lies in a finite subextension, which is $M(\theta)$ for some $\theta$ by the primitive element theorem for separable extensions, so it suffices that $1, \theta, \dots, \theta^{r-1}$ stay independent over $M^{1/p}$, where $r = [M(\theta) : M]$. Let $g$ be the minimal polynomial of $\theta$ over $M$, and let $g_1 \in M^{1/p}[T]$ be the monic minimal polynomial of $\theta$ over $M^{1/p}$, a factor of $g$. The coefficients of $g_1$ are polynomials in roots of $g$, so they are separable over $M$; they also lie in $M^{1/p}$, so they are purely inseparable over $M$. An element that is both is a root of its minimal polynomial $T^{p^f} - c$ (Proposition 3.1.4(d)), which is separable only when $f = 0$, so it lies in $M$. Hence $g_1 \in M[T]$, so $g_1 = g$ and $[M^{1/p}(\theta) : M^{1/p}] = r$, as required.
 
@@ -127,6 +135,8 @@ For $\alpha \in L$ the element $\alpha$ is separable over $M(\alpha^p)$ and is t
 If they hold, every $p$-basis of $k$ extends to a $p$-basis of $K$.
 
 Node: SG0V10030B · Lean: none
+
+Lean: only conditions (i), (iii) and (iv) for k with a finite p-basis, as `Singularity.macLane_tfae`, and the last claim for K F-finite, as `Singularity.exists_isPBasis_superset_image`.
 
 *Proof.* Let $B$ be a $p$-basis of $k$. By Theorem 3.2.3 the $p$-monomials in $B$ form a basis of $k$ over $k^p$, and $B$ is $p$-independent in $K$ exactly when these monomials are linearly independent over $K^p$. By the remark after Definition 3.2.2, linear disjointness of $k$ and $K^p$ over $k^p$ holds if and only if one basis of $k$ over $k^p$ stays independent over $K^p$, if and only if every family independent over $k^p$ does. This gives (i) $\Rightarrow$ (iv) $\Rightarrow$ (iii) $\Rightarrow$ (i).
 
@@ -173,6 +183,8 @@ The last result of the section is a lifting property. It says that a field is de
 **Lemma 3.2.11 (lifting along thickenings).** Let $K$ be a field of characteristic $p$ with $p$-basis $B$. Let $A$ be a ring of characteristic $p$ and $I \subseteq A$ an ideal with $i^p = 0$ for all $i \in I$. Let $\varphi_0 \colon K \to A/I$ be a ring homomorphism and $\beta \colon B \to A$ a map with $\beta(b) + I = \varphi_0(b)$ for all $b$. Then there is a unique ring homomorphism $\varphi \colon K \to A$ with $\varphi(x) + I = \varphi_0(x)$ for all $x \in K$ and $\varphi(b) = \beta(b)$ for all $b \in B$.
 
 Node: SG0V10030D · Lean: none
+
+Lean: only for a finite p-basis, as `Singularity.IsRingPBasis.existsUnique_lift`.
 
 *Proof.* By Theorem 3.2.3 every $f \in K$ has a unique expansion $f = \sum_\alpha f_\alpha^pb^\alpha$ over exponents $\alpha$ with $0 \le \alpha_b < p$, with $f_\alpha \in K$ almost all zero; the $f_\alpha$ are unique because $F_K$ is injective. For $x, y \in A$ with $x - y \in I$ we have $x^p = y^p$, since $(y + i)^p = y^p + i^p$ in characteristic $p$.
 

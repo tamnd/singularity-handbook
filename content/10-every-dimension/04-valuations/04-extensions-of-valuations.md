@@ -16,7 +16,9 @@ An *extension of valued fields* $(L, w)/(K, v)$ is a field extension $L/K$ with 
 
 **Definition 4.4.1 (ramification index, inertia degree).** For an extension $(L, w)/(K, v)$ of valued fields, the *ramification index* is $e = e(w/v) = (\Gamma_w : \Gamma_v)$ and the *inertia degree* is $f = f(w/v) = [\kappa_w : \kappa_v]$. When the valuations are understood we write $e(L/K)$ and $f(L/K)$.
 
-Node: SG0V10040E · Lean: none
+Node: SG0V10040E · Lean: `Singularity.Monomialization.ramificationIndex`
+
+Lean: `Singularity.Monomialization.ramificationIndex` and `Singularity.Monomialization.inertiaDegree`.
 
 *Example.* Let $K = k((x))$ with the $x$-adic valuation and $L = k((x^{1/m}))$ with the $x^{1/m}$-adic valuation $w$, normalized so that $w(x) = 1$. Then $\Gamma_w = \frac1m\mathbb Z$ and $\Gamma_v = \mathbb Z$, so $e = m$, and both residue fields are $k$, so $f = 1$. Here $[L : K] = m = ef$.
 
@@ -48,6 +50,8 @@ Equality holds if $v$ is discrete of rank one and the integral closure of $\math
 
 Node: SG0V10040F · Lean: none
 
+Lean: the finiteness and the inequality are `Singularity.Monomialization.finite_setOf_isExtension` and `Singularity.Monomialization.sum_ramificationIndex_mul_inertiaDegree_le_finrank`, and the form of the case of equality with the cited input `Singularity.Monomialization.FundamentalEquality` as a hypothesis is `Singularity.Monomialization.sum_ramificationIndex_mul_inertiaDegree_eq_finrank_of_isSeparable`.
+
 *Proof.* For $g = 1$ the inequality is the second inequality of Step 1 of the proof of Theorem 4.3.2. In general, the finiteness of the set of extensions and the inequality are [EP, Theorem 3.3.4]: one chooses elements as in Step 1 for each $w_i$ and uses the approximation theorem for the pairwise independent valuations $w_i$ to glue them into a family of $\sum_ie_if_i$ elements that is linearly independent over $K$. For the equality, let $\mathcal O_v$ be a discrete valuation ring and $B$ its integral closure in $L$. The extensions $w_i$ correspond to the maximal ideals of $B$, and if $B$ is finite over $\mathcal O_v$, then $\sum_ie_if_i = [L : K]$ by [Ser79, Chapter I, Section 4, Proposition 10]; if $L/K$ is separable, $B$ is finite by [Ser79, Chapter I, Section 4, Proposition 8]. $\square$
 
 The next theorem is the reason why defect is a phenomenon of positive residue characteristic. We state it here and prove it in Section 4.5 as Corollary 4.5.5, after the ramification theory it rests on; nothing between here and there uses it.
@@ -56,7 +60,9 @@ The next theorem is the reason why defect is a phenomenon of positive residue ch
 $$[L : K] = d\,e\,f \quad \text{with } d = d(L/K) = p^\nu \text{ for some integer } \nu \ge 0.$$
 In particular, if $\kappa_v$ has characteristic $0$, every finite extension of $K$ is defectless.
 
-Node: SG0V10040G · Lean: none
+Node: SG0V10040G · Lean: `Singularity.Monomialization.OstrowskiLemma`
+
+Lean: stated as the named input `Singularity.Monomialization.OstrowskiLemma`. Step 1, for purely inseparable extensions, is `Singularity.Monomialization.exists_defect_eq_pow_of_isPurelyInseparable`.
 
 **Proposition 4.4.5 (multiplicativity).** Let $M/L/K$ be finite extensions and let $v$ be a valuation of $K$ with exactly one extension $u$ to $M$. Then $v$ has exactly one extension $w$ to $L$, $w$ has exactly one extension to $M$, namely $u$, and
 $$e(M/K) = e(M/L)e(L/K), \qquad f(M/K) = f(M/L)f(L/K), \qquad d(M/K) = d(M/L)d(L/K).$$

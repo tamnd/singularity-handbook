@@ -84,6 +84,8 @@ Recall from Definition 4.6.1 that a pseudo-Cauchy sequence in a valued field $K$
 
 Node: SG0V100505 · Lean: none
 
+Lean: part (a) is `Singularity.HahnField.isMaximallyComplete_addVal`, and part (b) only for the group of all real numbers, as `Singularity.Charts.exists_limit_absVal`.
+
 *Proof.* (a) Let $(a_\rho)_{\rho < \lambda}$ be pseudo-Cauchy, with $\gamma_\rho$ as above. If $\rho \le \sigma$ and $\delta < \gamma_\rho$, then $v(a_\sigma - a_\rho) \ge \gamma_\rho > \delta$, so $(a_\sigma)_\delta = (a_\rho)_\delta$. Define $a = \sum_\delta a_\delta t^\delta$ by $a_\delta = (a_\rho)_\delta$ for any $\rho$ with $\gamma_\rho > \delta$, and $a_\delta = 0$ if $\delta \ge \gamma_\rho$ for all $\rho$. This is well defined by the observation just made. For every $\rho$ the series $a$ and $a_\rho$ have the same coefficients below $\gamma_\rho$.
 
 The support of $a$ is well ordered. Let $\delta_1 > \delta_2 > \cdots$ be a strictly decreasing sequence in $\operatorname{supp} a$. Since $a_{\delta_1} \ne 0$ there is $\rho$ with $\gamma_\rho > \delta_1$, and then all $\delta_n$ lie below $\gamma_\rho$, where $a$ and $a_\rho$ have the same coefficients. So the $\delta_n$ lie in $\operatorname{supp} a_\rho$, which is impossible.

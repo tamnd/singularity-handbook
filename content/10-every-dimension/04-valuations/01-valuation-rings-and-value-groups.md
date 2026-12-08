@@ -34,7 +34,9 @@ A subgroup $\Delta$ of a totally ordered abelian group $\Gamma$ is *convex* if $
 
 **Definition 4.1.2 (rank, rational rank).** Let $v$ be a valuation with value group $\Gamma_v$. The *rank of $v$*, written $\operatorname{rk}v$, is the number of convex subgroups $\Delta \ne \Gamma_v$ of $\Gamma_v$ (possibly infinite). By Proposition 4.1.4(b) it equals the Krull dimension of $\mathcal O_v$. The *rational rank of $v$* is $\operatorname{rr}(v) = \dim_{\mathbb Q}(\Gamma_v \otimes_{\mathbb Z}\mathbb Q)$.
 
-Node: SG0V100402 · Lean: none
+Node: SG0V100402 · Lean: `Singularity.Monomialization.valuationRank`
+
+Lean: `Singularity.Monomialization.valuationRank` and `Singularity.Monomialization.valuationRationalRank`.
 
 *Example.* The trivial valuation, $\mathcal O_v = K$, has $\Gamma_v = 0$, rank $0$ and rational rank $0$. The valuation $\operatorname{ord}_x$ of $k(x)$ has $\Gamma_v = \mathbb Z$, whose only convex subgroups are $0$ and $\mathbb Z$, so it has rank one and rational rank one. The valuation E4 of Example 4.1.6 has rank one and rational rank two.
 
@@ -46,7 +48,7 @@ A nonzero ordered abelian group $\Gamma$ has rank one (exactly one convex subgro
 
 **Definition 4.1.3 (residue field, residue transcendence degree).** The *residue field* of a valuation $v$ is $\kappa_v = \mathcal O_v/\mathfrak m_v$. If $K$ is an extension of $k$ and $v$ is trivial on $k$, then $k \subseteq \kappa_v$, and $s(v) = \operatorname{trdeg}_k\kappa_v$ is the *residue transcendence degree* of $v$.
 
-Node: SG0V100403 · Lean: none
+Node: SG0V100403 · Lean: `Singularity.Monomialization.valuationResidueTrdeg`
 
 *Example.* Let $K = k(x, y)$ and let $E$ be the exceptional line of the blowup of $\mathbb A^2_k$ at the origin. On the chart with coordinates $x, y_1$, where $y = xy_1$, the line $E$ is $V(x)$, and $K = k(x, y_1)$. The valuation $\operatorname{ord}_E$ is the order of vanishing along $E$, that is, $\operatorname{ord}_x$ on the factorial ring $k[x, y_1]$, and its valuation ring is the localization $k[x, y_1]_{(x)}$ at the prime element $x$. Its value group is $\mathbb Z$ and its residue field is $k[x, y_1]_{(x)}/(x) = k(y_1) = k(y/x)$. So $s(\operatorname{ord}_E) = 1$.
 
@@ -64,7 +66,9 @@ Node: SG0V100403 · Lean: none
 
 (d) Let $\mathfrak p$ be a prime ideal of $\mathcal O$ and $\Delta = \Delta_{\mathfrak p}$. Then $\mathcal O_{\mathfrak p}$ is a valuation ring of $K$ with maximal ideal $\mathfrak p$ and value group $\Gamma/\Delta$; the ring $\mathcal O/\mathfrak p$ is a valuation ring of $\kappa(\mathfrak p) = \mathcal O_{\mathfrak p}/\mathfrak p$ with value group $\Delta$; and $\mathcal O$ is the preimage of $\mathcal O/\mathfrak p$ under the residue map $\pi \colon \mathcal O_{\mathfrak p} \to \kappa(\mathfrak p)$. Conversely, if $\mathcal O'$ is a valuation ring of $K$ with residue map $\pi' \colon \mathcal O' \to \kappa'$ and $\overline{\mathcal O}$ is a valuation ring of $\kappa'$, then $\pi'^{-1}(\overline{\mathcal O})$ is a valuation ring of $K$.
 
-Node: SG0V100404 · Lean: none
+Node: SG0V100404 · Lean: `Singularity.Monomialization.ringKrullDim_eq_valuationRank`
+
+Lean: part (b) is `Singularity.Monomialization.primeSpectrumOrderIsoConvexSubgroup` and `Singularity.Monomialization.ringKrullDim_eq_valuationRank`, and the other parts are `Singularity.Monomialization.valuationSubring_basic`, `Singularity.Monomialization.valuationRank_le_valuationRationalRank` and `Singularity.Monomialization.valuationSubring_composite`.
 
 *Proof.* (a) The set $\mathfrak m = \{a : v(a) > 0\}$ is closed under addition by the inequality $v(a + b) \ge \min(v(a), v(b))$ and under multiplication by elements of $\mathcal O$, so it is an ideal, and it is the set of non-units of $\mathcal O$, because $a \in \mathcal O$ is a unit if and only if $v(a) = 0$. A ring whose non-units form an ideal is local with that ideal as maximal ideal. Let $a \in K$ be integral over $\mathcal O$, with $a^n + c_1a^{n-1} + \dots + c_n = 0$ and $c_i \in \mathcal O$. If $a \notin \mathcal O$, then $a^{-1} \in \mathfrak m$, and dividing by $a^n$ gives $1 = -(c_1a^{-1} + c_2a^{-2} + \dots + c_na^{-n}) \in \mathfrak m$, a contradiction. Let $I, J$ be ideals with $I \not\subseteq J$, and take $a \in I \setminus J$. For $0 \ne b \in J$, the element $a/b$ is not in $\mathcal O$, since otherwise $a = (a/b)b \in J$; so $b/a \in \mathcal O$ and $b = (b/a)a \in I$. Hence $J \subseteq I$.
 
