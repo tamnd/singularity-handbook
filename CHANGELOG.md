@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.7] - 2026-12-08
+
+### Changed
+
+- Volume 10, Chapters 8 and 9: the Lean status follows singularity-lean v0.11.7. Lemmas 8.4.5 and 9.1.5 are proved in Lean and no longer highlighted, Lemma 9.1.8 and the three parts of Question 8.4.3 are stated in Lean, and Lean lines name what Lean proves of the other results of the two chapters.
+
 ## [0.15.6] - 2026-12-08
 
 ### Changed
