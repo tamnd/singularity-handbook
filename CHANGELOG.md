@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.24] - 2026-12-08
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.18. Lemma 15.5.2 is proved from Proposition 13.3.4(c), which Lean states as a named input and does not prove, and Theorems 17.3.2 and 17.4.1 now take 13.3.4(c) in its place. Proposition 1.4.6 has its own node and is marked partial, since Lean covers only the points over the origin given by point charts with translations in k; Theorem 24.2.2 is unchanged. Theorem 20.4.1 records the local monomialization part, Definition 11.3.1 and Proposition 11.3.2 record the patching system of a frame with (V5) as Statement P(a), and the Lean lines of 9.3.5, 9.3.7 and 12.3.1 name the inputs that replace the Taylor ideal hypothesis.
+
 ## [0.15.23] - 2026-12-08
 
 ### Changed
