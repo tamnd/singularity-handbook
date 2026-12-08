@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.21] - 2026-12-08
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.15. Definition 6.2.3 names the Lean definition of Rees points, with the proof that their local rings are discrete valuation rings. Items (H4) and (H9) of Proposition 14.1.4 and parts (2) and (3) of Example 18.3.9 are proved in Lean; both results stay partial and highlighted. Theorem 3.4.4 stays partial.
+
 ## [0.15.20] - 2026-12-08
 
 ### Changed
