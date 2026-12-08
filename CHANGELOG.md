@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.45] - 2026-12-09
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.40. Proposition 17.2.12 is proved for every theta and G as in Lemma 13.3.3(c). Corollary 17.2.14 is proved in the book's form, with no bounded derivations, modulo the cited resolution theorems A.7.1 to A.7.3 and Proposition 17.2.13. Proposition 6.1.4 gets a Lean line: every part is proved for locally Noetherian schemes, so it stays partial. Example 21.2.2 no longer lists |1 + a_l| = 1 as a hypothesis of Step 4. Proposition 7.5.4 notes the toric morphism of a regular fan and stays partial.
+
 ## [0.15.44] - 2026-12-09
 
 ### Changed
