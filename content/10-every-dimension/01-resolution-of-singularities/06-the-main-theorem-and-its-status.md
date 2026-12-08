@@ -80,7 +80,7 @@ Node: SG0V10010N · Lean: `Singularity.resolution_of_perfect`
 
 Lean: proved with the inputs of the proof of Theorem 12.3.1, `Singularity.OneBlowup.OneBlowupInputs`, as a further hypothesis: `Singularity.resolution_of_perfect` gives the conclusions of Theorem 1.6.4 over $k$ and the smoothness over $k$ of every regular scheme proper over a variety over $k$ and of the irreducible components of every snc divisor on it. Corollaries 22.2.1 and 22.2.2 follow from the conclusions of Theorem 1.6.4.
 
-*Proof.* A perfect field is F-finite, so Theorem 1.6.4 applies. The scheme $W = \operatorname{Bl}_J X$ is projective over $X$, hence of finite type over $k$, and it is regular. A regular scheme of finite type over a perfect field is smooth over it [RegSm]. $\square$
+*Proof.* A perfect field is F-finite, so Theorem 1.6.4 applies. The scheme $W = \operatorname{Bl}_J X$ is projective over every affine open subset of $X$ (Proposition 6.1.4(1)), in particular proper over $X$, hence of finite type over $k$, and it is regular. A regular scheme of finite type over a perfect field is smooth over it [RegSm]. $\square$
 
 This is Corollary 22.2.3. Over the imperfect field $\mathbb F_3(t)$ the last assertion fails already for curves: the curve of Example 1.1.7 is regular, is its own strong resolution (Remark 1.2.6), and is not smooth over $k$.
 
