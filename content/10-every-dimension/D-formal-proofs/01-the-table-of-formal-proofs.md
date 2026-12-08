@@ -317,7 +317,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 19.1.2 | SG0V101902 | `Singularity.ApproximateAdditiveFlowFFiniteInDim.perfect` | proved |
 | Proposition 19.2.1 | SG0V101903 | `Singularity.approximateAdditiveFlowFFiniteInDim_one` | proved |
 | Proposition 19.2.2 | SG0V101904 | none | missing |
-| Proposition 19.2.4 | SG0V101906 | none | missing |
+| Proposition 19.2.4 | SG0V101906 | `Singularity.defect_frobenius_of_isFunctionField` | proved |
 | Theorem 19.2.5 | SG0V101907 | `Singularity.ApproximateAdditiveFlowOver.shift` | proved |
 | Theorem 19.2.6 | SG0V101908 | none | missing |
 | Proposition 19.2.9 | SG0V101909 | none | missing |
@@ -408,11 +408,11 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 16 | 12 | 12 | 0 | 0 | 0 |
 | 17 | 23 | 16 | 1 | 1 | 5 |
 | 18 | 13 | 9 | 0 | 0 | 4 |
-| 19 | 10 | 3 | 0 | 0 | 7 |
+| 19 | 10 | 4 | 0 | 0 | 6 |
 | 20 | 16 | 10 | 3 | 0 | 3 |
 | 21 | 5 | 3 | 2 | 0 | 0 |
 | 22 | 11 | 1 | 8 | 0 | 2 |
 | 23 | 15 | 6 | 3 | 0 | 6 |
 | 24 | 11 | 3 | 0 | 4 | 4 |
 | 25 | 3 | 0 | 1 | 0 | 2 |
-| all | 369 | 160 | 45 | 18 | 146 |
+| all | 369 | 161 | 45 | 18 | 145 |

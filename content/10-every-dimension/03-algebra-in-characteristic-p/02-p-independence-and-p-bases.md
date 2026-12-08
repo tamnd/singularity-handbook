@@ -136,7 +136,7 @@ If they hold, every $p$-basis of $k$ extends to a $p$-basis of $K$.
 
 Node: SG0V10030B · Lean: none
 
-Lean: only conditions (i), (iii) and (iv) for k with a finite p-basis, as `Singularity.macLane_tfae`, and the last claim for K F-finite, as `Singularity.exists_isPBasis_superset_image`.
+Lean: conditions (i) and (ii) are equivalent for every extension, as `Singularity.isTranscendentalSeparable_iff_isReduced_tensorProduct`, with any field over $k$ whose $p$-th powers lie in $k$ and in which every element of $k$ is a $p$-th power in place of $k^{1/p}$ (one exists by `Singularity.exists_field_algebraMap_eq_pow`); conditions (i), (iii) and (iv) only for k with a finite p-basis, as `Singularity.macLane_tfae`, and the last claim for K F-finite, as `Singularity.exists_isPBasis_superset_image`.
 
 *Proof.* Let $B$ be a $p$-basis of $k$. By Theorem 3.2.3 the $p$-monomials in $B$ form a basis of $k$ over $k^p$, and $B$ is $p$-independent in $K$ exactly when these monomials are linearly independent over $K^p$. By the remark after Definition 3.2.2, linear disjointness of $k$ and $K^p$ over $k^p$ holds if and only if one basis of $k$ over $k^p$ stays independent over $K^p$, if and only if every family independent over $k^p$ does. This gives (i) $\Rightarrow$ (iv) $\Rightarrow$ (iii) $\Rightarrow$ (i).
 

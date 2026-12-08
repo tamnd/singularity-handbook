@@ -68,9 +68,9 @@ The name is explained by Proposition 19.2.4: $p^{\delta(v)}$ is the defect of th
 
 (c) $\delta(v) \ge \operatorname{cork}(v)$, and $\operatorname{cork}(v) > 0$ if and only if $\delta(v) > 0$, that is, if and only if $K/K^p$ is not defectless.
 
-Node: SG0V101906 · Lean: none
+Node: SG0V101906 · Lean: `Singularity.defect_frobenius_of_isFunctionField`
 
-Lean: part (a) is `Singularity.frobeniusValueNumber_le` for the value group and `Singularity.pDegree_le_trdeg_add` for the residue field, and part (c) is `Singularity.sub_le_frobeniusDefect` and `Singularity.frobeniusDefect_pos_iff`, without the assumption of rank one. Of part (b), the defect formula is `Singularity.defect_frobenius`, with $\kappa_v$ F-finite and $\Gamma_v/p\Gamma_v$ finite as hypotheses, which the proof of (a) gives. The uniqueness of the extension of $v$ from $K^p$ to $K$ is not stated in Lean; the fact it rests on, that $a^p \in \mathcal O_v$ implies $a \in \mathcal O_v$, is `Singularity.mem_valuationSubring_of_pow_mem`.
+Lean: part (a) is `Singularity.frobeniusValueNumber_le` for the value group and `Singularity.pDegree_le_trdeg_add` for the residue field, and part (c) is `Singularity.sub_le_frobeniusDefect` and `Singularity.frobeniusDefect_pos_iff`, without the assumption of rank one. Part (b) is `Singularity.hasUniqueExtension_frobenius` and `Singularity.defect_frobenius_of_isFunctionField`, with `Singularity.frobeniusDefect_nonneg`; the defectless clause of (c) is `Singularity.isDefectlessExtension_frobenius_iff`.
 
 *Proof.* (a) Let $r = \operatorname{rr}(v)$ and let $\gamma_0, \dots, \gamma_r \in \Gamma_v$. They are linearly dependent over $\mathbb Q$, so there are integers $a_i$, not all $0$, with $\sum_ia_i\gamma_i = 0$. Since $\Gamma_v$ is torsion-free, we may divide the relation by the largest power of $p$ that divides all $a_i$, and then some $a_i$ is prime to $p$. Reducing modulo $p$ gives a nontrivial relation among the images of the $\gamma_i$ in $\Gamma_v/p\Gamma_v$. So any $r + 1$ elements of $\Gamma_v/p\Gamma_v$ are dependent, and $e'(v) \le r$. The second inequality was shown in the proof of Proposition 19.2.2: with a transcendence basis $z_1, \dots, z_s$ of $\kappa_v/k$, Theorem 3.2.4(a) and (e) give $\operatorname{pdeg}\kappa_v \le \operatorname{pdeg}k(z_1, \dots, z_s) = s(v) + \operatorname{pdeg}k$.
 
