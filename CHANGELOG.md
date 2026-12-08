@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.49] - 2026-12-09
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.44. Lemma 8.2.4 gets part (1) in its Lean line and stays partial. Proposition 17.2.13 names Steps 2 to 5 of its proof in its Lean line, and stays stated, not proved, until Step 1 and the assembly are in Lean.
+
 ## [0.15.48] - 2026-12-09
 
 ### Changed
