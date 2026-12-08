@@ -361,9 +361,9 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 23.2.9 | SG0V10230C | `Singularity.not_exists_finiteType_separablyPlaced` | proved |
 | Proposition 23.2.10 | SG0V10230D | none | missing |
 | Proposition 23.3.2 | SG0V10230F | `Singularity.resolution_of_ownHull` | proved from named hypotheses |
-| Theorem 23.3.3 | SG0V10230G | none | missing |
+| Theorem 23.3.3 | SG0V10230G | `Singularity.not_isFU_laurent` | proved |
 | Proposition 23.3.5 | SG0V10230H | none | missing |
-| Theorem 23.3.7 | SG0V10230J | none | missing |
+| Theorem 23.3.7 | SG0V10230J | `Singularity.resolution_iff_ownHull_infinite` | proved from named hypotheses |
 | Proposition 24.1.2 | SG00000018 | `Singularity.Examples.narasimhan` | proved |
 | Theorem 24.2.2 | SG00000015 | `Singularity.moh_bound` | proved |
 | Theorem 24.3.1 | SG0000001T | `Singularity.toric_resolution` | missing |
@@ -405,7 +405,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 20 | 16 | 4 | 0 | 0 | 12 |
 | 21 | 5 | 1 | 1 | 0 | 3 |
 | 22 | 9 | 1 | 5 | 0 | 3 |
-| 23 | 15 | 5 | 2 | 0 | 8 |
+| 23 | 15 | 6 | 3 | 0 | 6 |
 | 24 | 11 | 3 | 0 | 4 | 4 |
 | 25 | 3 | 0 | 1 | 0 | 2 |
-| all | 362 | 65 | 18 | 22 | 257 |
+| all | 362 | 66 | 19 | 22 | 255 |
