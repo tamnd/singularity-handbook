@@ -94,7 +94,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Theorem 5.3.5 | SG0V10050H | none | missing |
 | Theorem 5.3.6 | SG0V10050J | none | missing |
 | Theorem 5.3.7 | SG0V10050K | none | missing |
-| Theorem 5.4.2 | SG0V10050N | none | missing |
+| Theorem 5.4.2 | SG0V10050N | `Singularity.isAdditivePoly_iff_isPPolynomial`, `Singularity.prod_X_sub_C_mem_lifts` | proved |
 | Theorem 5.4.4 | SG0V10050Q | none | missing |
 | Theorem 5.4.5 | SG0V10050R | none | missing |
 | Theorem 6.1.3 | SG0V100602 | none | missing |
@@ -271,7 +271,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Corollary 16.2.3 | SG0V101605 | none | missing |
 | Theorem 16.3.2 | SG0V101607 | none | missing |
 | Corollary 16.3.3 | SG0V101608 | none | missing |
-| Theorem 16.4.2 | SG0V10160A | none | missing |
+| Theorem 16.4.2 | SG0V10160A | `Singularity.Monomialization.isThickValuation_tfae` | proved |
 | Proposition 16.4.3 | SG0V10160B | none | missing |
 | Proposition 16.4.5 | SG0V10160D | `Singularity.Monomialization.isThicknessConstant_gaussPBasis` | proved |
 | Theorem 16.4.6 | SG0V10160E | none | missing |
@@ -313,7 +313,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 19.2.1 | SG0V101903 | none | missing |
 | Proposition 19.2.2 | SG0V101904 | none | missing |
 | Proposition 19.2.4 | SG0V101906 | none | missing |
-| Theorem 19.2.5 | SG0V101907 | `Singularity.FlowShift` | stated |
+| Theorem 19.2.5 | SG0V101907 | `Singularity.ApproximateAdditiveFlowOver.shift` | proved |
 | Theorem 19.2.6 | SG0V101908 | none | missing |
 | Proposition 19.2.9 | SG0V101909 | none | missing |
 | Proposition 19.3.1 | SG0V10190A | none | missing |
@@ -333,7 +333,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 20.4.2 | SG0V101308 | `Singularity.Monomialization.hasLM_of_isTranscendenceBasis` | proved |
 | Proposition 20.4.3 | SG0V10200R | `Singularity.Charts.HasLMAtAllEmbeddings.image` | proved |
 | Proposition 20.4.4 | SG0V10200S | none | missing |
-| Proposition 20.4.5 | SG0V10200T | none | missing |
+| Proposition 20.4.5 | SG0V10200T | `Singularity.Charts.hasLMAtAllEmbeddings_of_statements` | proved from named hypotheses |
 | Proposition 20.4.7 | SG0V10200V | none | missing |
 | Proposition 21.1.3 | SG0V102103 | `Singularity.StableChartFFiniteInDim.perfect` | proved |
 | Corollary 21.1.5 | SG0V102104 | `Singularity.Charts.radius_pos_of_stableChartOver` | proved from named hypotheses |
@@ -387,7 +387,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 2 | 4 | 0 | 0 | 0 | 4 |
 | 3 | 22 | 4 | 0 | 1 | 17 |
 | 4 | 22 | 3 | 2 | 0 | 17 |
-| 5 | 15 | 0 | 0 | 1 | 14 |
+| 5 | 15 | 1 | 0 | 1 | 13 |
 | 6 | 27 | 2 | 1 | 0 | 24 |
 | 7 | 24 | 1 | 0 | 0 | 23 |
 | 8 | 13 | 1 | 1 | 0 | 11 |
@@ -398,14 +398,14 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 13 | 23 | 5 | 0 | 2 | 16 |
 | 14 | 12 | 1 | 0 | 0 | 11 |
 | 15 | 16 | 6 | 2 | 2 | 6 |
-| 16 | 12 | 1 | 0 | 0 | 11 |
+| 16 | 12 | 2 | 0 | 0 | 10 |
 | 17 | 18 | 4 | 3 | 1 | 10 |
 | 18 | 13 | 7 | 0 | 0 | 6 |
-| 19 | 10 | 1 | 0 | 1 | 8 |
-| 20 | 16 | 7 | 0 | 0 | 9 |
+| 19 | 10 | 2 | 0 | 0 | 8 |
+| 20 | 16 | 7 | 1 | 0 | 8 |
 | 21 | 5 | 1 | 1 | 0 | 3 |
 | 22 | 9 | 1 | 5 | 0 | 3 |
 | 23 | 15 | 6 | 3 | 0 | 6 |
 | 24 | 11 | 3 | 0 | 4 | 4 |
 | 25 | 3 | 0 | 1 | 0 | 2 |
-| all | 362 | 74 | 23 | 17 | 248 |
+| all | 362 | 77 | 24 | 16 | 245 |

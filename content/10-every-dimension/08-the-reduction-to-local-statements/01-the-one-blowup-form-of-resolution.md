@@ -35,7 +35,7 @@ The word *simple* refers to the components. Suppose that $D$ is snc at $x \in D$
 
 Node: SG0V100801 · Lean: none
 
-Lean: only the regularity of the components of an snc divisor is stated, as the unproved Prop `Singularity.SncComponentsRegular`, a named hypothesis of `Singularity.resolution_of_perfect`.
+Lean: only the regularity of the components of a divisor that is snc everywhere, `Singularity.isRegularScheme_subscheme_of_isSncDivisor`.
 
 Node: SG0V100802 · Lean: none
 

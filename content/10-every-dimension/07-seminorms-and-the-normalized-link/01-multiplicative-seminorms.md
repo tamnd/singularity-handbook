@@ -64,6 +64,8 @@ The next proposition says that on an affine scheme the two languages agree: a po
 
 Node: SG0V100702 · Lean: none
 
+Lean: part (1), `Singularity.existsUnique_absoluteValue_residueField`, and part (2) without the field $k$, `Singularity.AnPoint.bijective_toSeminorm`. Parts (3) and (4) are not in Lean.
+
 *Proof.* (1) Since $\lvert 1\rvert = 1$, $1 \notin \mathfrak p$. If $f, g \in \mathfrak p$ and $a \in A$, then $\lvert f + g\rvert \le \max(0, 0) = 0$ and $\lvert af\rvert = \lvert a\rvert \cdot 0 = 0$, so $\mathfrak p$ is an ideal, and $\lvert fg\rvert = \lvert f\rvert\lvert g\rvert = 0$ forces $f \in \mathfrak p$ or $g \in \mathfrak p$, so it is prime. If $f - f' \in \mathfrak p$, then $\lvert f\rvert \le \max(\lvert f'\rvert, \lvert f - f'\rvert) = \lvert f'\rvert$ and by symmetry $\lvert f\rvert = \lvert f'\rvert$; so $\lvert\cdot\rvert$ is the composite of a function $\lvert\cdot\rvert$ on $A/\mathfrak p$, which is a multiplicative seminorm with kernel zero. Put $\lvert a/b\rvert = \lvert a\rvert/\lvert b\rvert$ for $a, b \in A/\mathfrak p$ with $b \ne 0$. This is well defined, since $a/b = a'/b'$ means $ab' = a'b$ and then $\lvert a\rvert\lvert b'\rvert = \lvert a'\rvert\lvert b\rvert$. It is multiplicative, it sends $1$ to $1$ and $k^\times$ to $1$, and it is ultrametric:
 $$\Bigl\lvert\frac ab + \frac{a'}{b'}\Bigr\rvert = \frac{\lvert ab' + a'b\rvert}{\lvert b\rvert\lvert b'\rvert} \le \frac{\max(\lvert a\rvert\lvert b'\rvert, \lvert a'\rvert\lvert b\rvert)}{\lvert b\rvert\lvert b'\rvert} = \max\Bigl(\Bigl\lvert\frac ab\Bigr\rvert, \Bigl\lvert\frac{a'}{b'}\Bigr\rvert\Bigr).$$
 An absolute value on $\kappa(\mathfrak p)$ is determined by its values on $A/\mathfrak p$, by multiplicativity, which gives uniqueness.

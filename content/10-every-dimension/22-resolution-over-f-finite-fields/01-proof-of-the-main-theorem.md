@@ -84,7 +84,7 @@ Over a field that is not perfect, Part IV reaches Statement M only through a per
 
 Node: SG0V102202 · Lean: none
 
-Lean: the form with the named inputs `Singularity.Monomialization.MonomializationInputs`, results of Chapters 14, 15 and 17, and `Singularity.OneBlowup.OneBlowupInputsOver`, Steps 1 to 5 of the proof of Theorem 12.3.1, and Theorem 19.2.5 as hypotheses is `Singularity.resolution_of_finiteType_over_perfect`.
+Lean: the form with the named inputs `Singularity.Monomialization.MonomializationInputs`, results of Chapters 14, 15 and 17, and `Singularity.OneBlowup.OneBlowupInputsOver`, Steps 1 to 5 of the proof of Theorem 12.3.1, as hypotheses is `Singularity.resolution_of_finiteType_over_perfect`.
 
 *Proof.* Step 1 ($k$ is F-finite). By Proposition 3.2.5, $k$ has a $p$-basis of $r$ elements.
 
