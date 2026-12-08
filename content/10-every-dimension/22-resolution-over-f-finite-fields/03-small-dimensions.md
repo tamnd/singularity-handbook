@@ -18,6 +18,8 @@ In transcendence degree one every valuation of the kind that Statements M and F 
 
 Node: SG0V102206 · Lean: none
 
+Lean: only F_1(k) and the weaker form of M_1(k), `Singularity.statementM_one_and_statementF_one`.
+
 *Proof.* Step 1 (Statement F). This is Proposition 19.2.1.
 
 Step 2 (transcendence degree zero). Let $K/k$ be a function field with $\operatorname{trdeg}_kK \le 1$, $V$ a valuation ring of $K$ of rank one with $k \subseteq V$, $A \subseteq V$ an affine model and $\Psi \subseteq K^\times$ finite. If $\operatorname{trdeg}_kK = 0$, every $a \in K^\times$ is algebraic over $k$; let $c_0a^m + c_1a^{m-1} + \dots + c_m = 0$, with $c_i \in k$, $c_0 = 1$ and $c_m \ne 0$, be its minimal equation, so $m \ge 1$. Since $v(c_i) = 0$ for $c_i \ne 0$, the nonzero terms $c_ia^{m-i}$ have the values $(m - i)v(a)$, which are pairwise distinct if $v(a) \ne 0$; a sum of at least two nonzero terms with pairwise distinct values is not $0$, so $v(a) = 0$. So $V = K$, which has rank zero, and there is nothing to prove. We assume $\operatorname{trdeg}_kK = 1$.
@@ -41,6 +43,8 @@ In transcendence degree two, Statement M follows from the resolution of excellen
 **Proposition 22.3.2 (dimension two: Statement M).** Let $k$ be an F-finite field of characteristic $p > 0$. Then $\mathrm M_2(k)$ holds, in the form of Section 8.3: the elements of $\Psi$ become units times Laurent monomials in $\operatorname{rr}(V)$ members of a regular system of parameters. The proof uses [Lip78] and [CJS20, Theorem 0.3].
 
 Node: SG0V102207 · Lean: none
+
+Lean: the weaker form of M_2(k), with the cited inputs `Singularity.LipmanSurfaceResolution` and `Singularity.EmbeddedResolutionOfCurves` as hypotheses, is `Singularity.rankOneMonomializationOver_two`.
 
 *Idea of the proof.* Resolve $\operatorname{Spec}A$, make the zero set of the numerators and denominators of $\Psi$ a divisor with simple normal crossings, and take an affine neighbourhood of the centre of $V$. Unique factorization in the regular local ring at the centre makes every $\psi$ monomial in a regular system of parameters. If $\operatorname{rr}(V) = 1$ and two parameters occur, the ratio of their values is rational, and the Euclidean algorithm on this ratio, carried out by monomial blowups, removes one of them.
 

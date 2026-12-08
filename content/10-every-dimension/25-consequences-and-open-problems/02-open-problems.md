@@ -24,7 +24,7 @@ Statement C (Section 8.3 and Chapter 21) is proved for torus flows without trans
 
 **Question 25.2.2 (from flows to Statement T).** Let $k$ be a perfect field of characteristic $p$ and $n \ge 1$. Does $\mathrm F_n(k)$ imply Statement $\mathrm T_n$, that is, Statement 17.2.9 for function fields in the field $\Omega$ of $k$ of transcendence degree at most $n$?
 
-Node: SG0V102503 · Lean: none
+Node: SG0V102503 · Lean: `Singularity.QuestionFToT`
 
 By Remark 17.2.10, Statement T does not follow from Statements O and X, and the only approach to it that the book knows goes through Statement F: the constants of an overconvergent flow should give the subfield of a terminal pair and the flow its last coordinate. Section 19.3 outlines this argument and says which of its steps are missing. A positive answer would remove Statement T from the hypotheses of Theorem 22.1.3, which would then rest on Statements O, X, F, C and P and Question 8.4.3.
 
@@ -91,7 +91,7 @@ The proposition gives a second own-hull field of infinite $p$-degree, $C_K(\{s, 
 
 **Question 25.2.6 (embedded resolution by one blowup).** Let $k$ be an F-finite field of characteristic $p$ and $n \ge 0$, and assume Statements $\mathrm M_n(k)$, $\mathrm F_n(k)$, $\mathrm C_n(k)$ and $\mathrm P_n(k)$ and a positive answer to Question 8.4.3 for $k$ and $n$. Let $M$ be a regular separated scheme of finite type over $k$ with $\dim M \le n$, and $X \subseteq M$ a reduced closed subscheme. Is there a coherent ideal $J \subseteq \mathcal O_M$ such that the blowup $\operatorname{Bl}_J M \to M$ is an embedded resolution of $X \subseteq M$ in the sense of Definition 1.2.3?
 
-Node: SG0V102506 · Lean: none
+Node: SG0V102506 · Lean: `Singularity.QuestionEmbedded`
 
 Remark 22.2.4 explains why the main theorem does not answer this by a short argument, with the example of a line in $\mathbb A^3$, whose strict transform is removed by the principalization of its ideal. It also describes two steps that would suffice: an ideal containing the ideal of $X$, built from absolute differentials, that agrees with the ideal of $X$ exactly where $X$ is regular and has normal crossings with the boundary; and a separation step that moves the strict transform of $X$ off the exceptional locus. Neither is proved. Since a sequence of blowups is one blowup (Corollary 6.1.8), asking for one blowup of $M$ is no restriction among projective modifications.
 
@@ -123,7 +123,7 @@ The answer is yes in dimension at most $2$ for excellent schemes [Lip78], [CJS20
 
 **Question 25.2.11 (non-separated schemes).** Let $k$ be an F-finite field of characteristic $p$ and $n \ge 0$, and assume the hypotheses of Theorem 22.1.1. Let $X$ be a reduced scheme of finite type over $k$ with $\dim X \le n$, not necessarily separated. Is there a coherent ideal $J \subseteq \mathcal O_X$ with $V(J) = \operatorname{Sing} X$ such that $W = \operatorname{Bl}_J X$ is regular and the preimage of $\operatorname{Sing} X$ in $W$ is an snc divisor?
 
-Node: SG0V10250B · Lean: none
+Node: SG0V10250B · Lean: `Singularity.QuestionNonSeparated`
 
 Remark 22.1.2 explains where the proof of Theorem 22.1.1 uses separatedness and why the one blowups of an affine cover need not glue. Since the blowup of a coherent ideal is local on $X$, a functorial answer to Question 25.2.7 for open immersions would settle this question, but the book gives no such answer.
 

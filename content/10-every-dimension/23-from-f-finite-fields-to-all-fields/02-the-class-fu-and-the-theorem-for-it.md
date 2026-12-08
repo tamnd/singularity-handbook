@@ -39,7 +39,7 @@ Definition 23.2.1 is existential: it asks for some F-finite subfield. The next d
 **Definition 23.2.3 (the closure $K_{B_0}$).** Let $K$ be a field and $B_0 \subseteq K$ a finite $p$-independent set. Put
 $$K_{B_0} = \bigcap_{e \ge 1}K^{p^e}(B_0).$$
 
-Node: SG0V102307 · Lean: none
+Node: SG0V102307 · Lean: `Singularity.pClosure`
 
 The fields $K^{p^e}(B_0)$ decrease with $e$, so $K_{B_0}$ is a subfield containing $B_0$. If $K$ is F-finite with $p$-basis $B_0$, then $K = K^{p^e}(B_0)$ for every $e$ by Theorem 3.2.3(c), so $K_{B_0} = K$. At the other extreme, for $K = \mathbb F_p(t_1, t_2, \dots)((s))$ and $B_0 = \{s\}$, Worked example 23.2.8 gives $K_{B_0} = \mathbb F_p((s))$, much smaller than $K$. The set $B_0$ is required to be $p$-independent so that Proposition 23.2.4 holds: for a dependent set the closure need not have $B_0$ as a $p$-basis, and it plays no role below.
 
@@ -53,7 +53,9 @@ Two facts are used repeatedly. Since $B_0$ is $p$-independent and $b^p \in K^p$ 
 
 (3) If $K_0 \subseteq K$ is an F-finite subfield with $K/K_0$ separable and $B_0$ is a $p$-basis of $K_0$, then $K_0 \subseteq K_{B_0}$.
 
-Node: SG0V102308 · Lean: none
+Node: SG0V102308 · Lean: `Singularity.pClosure_spec`
+
+Lean: the parts are also `Singularity.isSeparablyPlaced_pClosure` and `Singularity.le_pClosure`.
 
 *Proof.* Write $F = K_{B_0}$.
 
@@ -71,7 +73,9 @@ The monomials $b^\alpha$, $0 \le \alpha_b < p$, are linearly independent over $K
 
 **Corollary 23.2.5 (a test for (FU)).** Let $K$ be a field and $S \subseteq K$ finite. Then $S$ lies in an F-finite subfield $K_0$ with $K/K_0$ separable if and only if $S \subseteq K_{B_0}$ for some finite $p$-independent set $B_0 \subseteq K$. So $K$ is in class (FU) if and only if every finite subset of $K$ lies in $K_{B_0}$ for some finite $p$-independent $B_0 \subseteq K$.
 
-Node: SG0V102309 · Lean: none
+Node: SG0V102309 · Lean: `Singularity.isFU_iff_exists_pClosure`
+
+Lean: the test for a single finite set is `Singularity.exists_fFinite_iff_exists_pClosure`.
 
 *Proof.* If $S \subseteq K_{B_0}$, then $K_0 = K_{B_0}$ is F-finite and $K/K_0$ is separable by Proposition 23.2.4(1) and (2). Conversely, if $S \subseteq K_0$ with $K_0$ F-finite and $K/K_0$ separable, let $B_0$ be a $p$-basis of $K_0$, which is finite; then $S \subseteq K_0 \subseteq K_{B_0}$ by Proposition 23.2.4(3). $\square$
 
@@ -89,7 +93,9 @@ The closure and the hull of Section 23.1 bound every F-finite separably placed f
 
 (e) If $C_K(S)$ is F-finite with $p$-basis $B_0$, then $B_0$ is $p$-independent in $K$ and $C_K(S) \subseteq K_{B_0}$. Every F-finite subfield $E \supseteq S$ with $K/E$ separable and with $p$-basis $B_0$ satisfies $C_K(S) \subseteq E \subseteq K_{B_0}$.
 
-Node: SG0V10230A · Lean: none
+Node: SG0V10230A · Lean: `Singularity.isFU_iff_sepHull_fFinite`
+
+Lean: part (d) is `Singularity.isFU_iff_sepHull_fFinite`, and the other parts are `Singularity.sepHull_le`, `Singularity.pDegree_sepHull_le`, `Singularity.pDegree_sepHull_le_pDegree` and `Singularity.sepHull_le_pClosure`.
 
 *Proof.* (a) The first assertion is the minimality of $C_K(S)$ (Proposition 23.1.7(a)). Since $K/C_K(S)$ is separable, so is the subextension $E/C_K(S)$, by Lemma 23.1.2(a).
 
@@ -116,6 +122,8 @@ So among the F-finite separably placed subfields with $p$-basis $B_0$ that conta
 In particular $\mathbb F_p(t_1, t_2, \dots)$ is in class (FU), and so is every finitely generated separable extension of it.
 
 Node: SG0V10230B · Lean: none
+
+Lean: only parts (1) to (3), `Singularity.isFU_of_fFinite`, `Singularity.isFU_of_algebraic` and `Singularity.isFU_of_separablyGenerated`.
 
 *Proof.* (1) Take $K_0 = K$ in Definition 23.2.1.
 
@@ -154,6 +162,8 @@ The classical way to pass from a field to a smaller one is to spread out over a 
 
 Node: SG0V10230C · Lean: none
 
+Lean: both claims without the equality of K_{s} with F_p((s)), `Singularity.not_exists_finiteType_separablyPlaced` and `Singularity.InfLaurent.subset_pClosure`.
+
 *Proof.* Suppose $K_1$ is such a field. By Worked example 23.2.8(i), with $N = 0$, the set $\{s\}$ is $p$-independent in $K$. For $z \in K$ let $z = \sum_{i<p}C_i(z)^ps^i$ be its expansion with $C_i(z) \in K$; for $z \in \mathbb F_p((s))$ the $C_i(z)$ lie in $\mathbb F_p((s))$ and are given by the formula of Worked example 23.1.8.
 
 Let $M_1 = K_1 \cap \mathbb F_p((s))$. If $z \in M_1$, then $C_i(z) \in K_1$ by Lemma 23.1.2(c), applied with $E = K_1$ and $B_0 = \{s\}$, and $C_i(z) \in \mathbb F_p((s))$; so $C_i(z) \in M_1$. Hence $M_1 = M_1^p(s)$, so $[M_1 : M_1^p] \le p$ and $\operatorname{pdeg}M_1 \le 1$.
@@ -169,6 +179,8 @@ A second way to reach a general field is through a regular ring map from an F-fi
 **Proposition 23.2.10 (regular maps from F-finite rings give nothing new).** Let $A$ be a Noetherian F-finite ring, $K$ a field, and $\varphi \colon A \to K$ a regular ring map. Then $\mathfrak q = \ker\varphi$ is a minimal prime of $A$, $\varphi$ factors through the F-finite field $\kappa(\mathfrak q)$, and $K$ is separable over the image $k_0$ of $\kappa(\mathfrak q)$. In particular, every scheme of the form $X_A \times_AK$, with $X_A$ of finite type over $A$, is the base change of the scheme $X_A \times_A\kappa(\mathfrak q)$ along $\kappa(\mathfrak q) \cong k_0 \subseteq K$, from an F-finite subfield over which $K$ is separable.
 
 Node: SG0V10230D · Lean: none
+
+Lean: only the first assertion, without the Noetherian assumption, `Singularity.regularMap_factors_fFinite`.
 
 *Proof.* The kernel $\mathfrak q$ of a ring map to a field is prime. Flat ring maps satisfy going down [Mat, Theorem 9.5]. If $\mathfrak q' \subseteq \mathfrak q$ is a prime of $A$, going down gives a prime of $K$ lying over $\mathfrak q'$; the only prime of $K$ is $0$, which lies over $\mathfrak q$, so $\mathfrak q' = \mathfrak q$. Hence $\mathfrak q$ is minimal. The elements of $A \setminus \mathfrak q$ map to nonzero elements of $K$, which are units, so $\varphi$ factors through $A_{\mathfrak q}$, and since $\mathfrak qA_{\mathfrak q}$ maps to $0$, through $\kappa(\mathfrak q) = A_{\mathfrak q}/\mathfrak qA_{\mathfrak q}$. The fibre of $\varphi$ over $\mathfrak q$ is $K \otimes_A\kappa(\mathfrak q) = K$, so by the definition of a regular map, $K$ is geometrically regular over $\kappa(\mathfrak q)$; that is, the field extension $\kappa(\mathfrak q) \to K$ is a regular ring map, and by [Stacks, Tag 07EQ] it is separable. Finally $\kappa(\mathfrak q)$ is F-finite, as a quotient of a localization of the F-finite ring $A$ (Proposition 3.4.2(a) and (b)). The last assertion follows from $X_A \times_AK = (X_A \times_A\kappa(\mathfrak q)) \times_{\kappa(\mathfrak q)}K$. $\square$
 

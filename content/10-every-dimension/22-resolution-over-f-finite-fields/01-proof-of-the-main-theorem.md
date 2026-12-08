@@ -66,6 +66,8 @@ Part IV does not prove Statement M. It reduces it, over perfect fields, to three
 
 Node: SG0V102201 · Lean: none
 
+Lean: the form with the cited inputs `Singularity.Monomialization.MonomializationInputs` and `Singularity.OneBlowup.OneBlowupInputsOver` (Steps 1 to 5 of the proof of Theorem 12.3.1) as hypotheses is `Singularity.resolution_of_perfect_of_statements`.
+
 *Proof.* Step 1 ($k$ is F-finite). A perfect field is F-finite with empty $p$-basis (Proposition 3.2.5).
 
 Step 2 (Statement M). We show $\mathrm M_n(k)$. For $n = 0$ it holds vacuously: a function field of transcendence degree $0$ over $k$ is algebraic over $k$, and a valuation ring containing $k$ of a field algebraic over $k$ is the whole field, since every element is integral over $k$; so there is no valuation ring of rank one to consider. Let $n \ge 1$. The proof of Theorem 17.5.1 runs for one $n$ at a time: given a function field $K$ of transcendence degree $m \le n$ over $k$, a rank one valuation ring $V$ of $K$ containing $k$, an affine model $A \subseteq V$ and a finite set $\Psi \subseteq K^\times$, it uses Corollary 17.4.2 with this $n$, whose hypotheses are Statements O and X in transcendence degree $d$ for $1 \le d \le n - 1$ and Statement $\mathrm T_n$, to get local monomialization of $K$ with an absolute value whose valuation ring is $V$, and then Theorem 13.1.11 to get the conclusion of Statement M for $(K, V, A, \Psi)$. These are exactly the hypotheses of the theorem, so $\mathrm M_n(k)$ holds.
@@ -81,6 +83,8 @@ Over a field that is not perfect, Part IV reaches Statement M only through a per
 **Theorem 22.1.4 (fields finitely generated over a perfect field).** Let $F$ be a perfect field of characteristic $p$, let $k \supseteq F$ be a field finitely generated over $F$ with $\operatorname{trdeg}_F k = r$, and let $n \ge 0$. Assume Statements O and X in transcendence degree $d$ for $1 \le d \le n + r - 1$ and Statement $\mathrm T_{n + r}$, all over $F$; assume Statements $\mathrm F_{n + r}(F)$, $\mathrm C_n(k)$ and $\mathrm P_n(k)$; and assume that Question 8.4.3 has a positive answer for $k$ and $n$. Then the conclusions (1) to (3) of Theorem 22.1.1 hold over $k$.
 
 Node: SG0V102202 · Lean: none
+
+Lean: the form with the cited inputs `Singularity.Monomialization.MonomializationInputs` and `Singularity.OneBlowup.OneBlowupInputsOver` (Steps 1 to 5 of the proof of Theorem 12.3.1) and Theorem 19.2.5 as hypotheses is `Singularity.resolution_of_finiteType_over_perfect`.
 
 *Proof.* Step 1 ($k$ is F-finite). By Proposition 3.2.5, $k$ has a $p$-basis of $r$ elements.
 

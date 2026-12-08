@@ -16,7 +16,7 @@ Proposition 23.1.3 and Theorem 23.1.4 let us replace the ground field $K$ by any
 
 **Definition 23.3.1 (own-hull field).** A field $K$ of characteristic $p$ is an *own-hull field* if $K = C_K(S)$ for some finite subset $S \subseteq K$.
 
-Node: SG0V10230E · Lean: none
+Node: SG0V10230E · Lean: `Singularity.IsOwnHull`
 
 So $K$ is an own-hull field if some finite subset of $K$ is contained in no proper subfield over which $K$ is separable. For example, $\mathbb F_p(s)$ is an own-hull field with $S = \{s\}$: a subfield containing $s$ is all of $\mathbb F_p(s)$. The field $E$ of Worked example 23.1.8 is an own-hull field with $S = \{s, y\}$, since $E = C_{\mathbb F_p((s))}(\{s, y\})$ and $C_E(\{s, y\}) = E$ by Proposition 23.1.7(c).
 
@@ -131,7 +131,7 @@ By Theorem 1.6.4(2), which is Theorem 22.1.1(2), the hypothesis of Theorem 23.3.
 
 **Question 23.3.8 (resolution over own-hull fields of infinite $p$-degree).** Let $K$ be an own-hull field of characteristic $p$ with $[K : K^p] = \infty$, for instance $C_K(\{s, a_0\})$ of Theorem 23.3.3, and let $n \ge 2$. Does $\mathrm{Res}_n(K)$ hold?
 
-Node: SG0V10230K · Lean: none
+Node: SG0V10230K · Lean: `Singularity.QuestionOwnHull`
 
 For $n \le 1$ the answer is yes (Remark 23.3.6). For $n = 2$ and $n = 3$, every reduced excellent scheme, in particular every reduced scheme of finite type over any field, has a resolution of singularities, that is, a proper birational morphism from a regular scheme that is an isomorphism over the regular locus, by the theorems of Lipman [Lip78] and Cossart-Piltant [CP19]. In those dimensions the question asks only whether these results can be brought to the form of Definition 23.1.1, with one blowup centred in the singular locus and an snc preimage of the centre; Section 22.3 compares the method of the book with these proofs. For $n \ge 4$ nothing is known over these fields, and the book proves nothing about them.
 

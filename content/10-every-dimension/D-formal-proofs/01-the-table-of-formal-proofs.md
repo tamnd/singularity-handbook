@@ -354,9 +354,9 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Theorem 23.1.4 | SG0V102304 | none | missing |
 | Proposition 23.1.7 | SG0V102306 | none | missing |
 | Theorem 23.2.2 | SG0V10010P | none | missing |
-| Proposition 23.2.4 | SG0V102308 | none | missing |
-| Corollary 23.2.5 | SG0V102309 | none | missing |
-| Proposition 23.2.6 | SG0V10230A | none | missing |
+| Proposition 23.2.4 | SG0V102308 | `Singularity.pClosure_spec` | proved |
+| Corollary 23.2.5 | SG0V102309 | `Singularity.isFU_iff_exists_pClosure` | proved |
+| Proposition 23.2.6 | SG0V10230A | `Singularity.isFU_iff_sepHull_fFinite` | proved |
 | Proposition 23.2.7 | SG0V10230B | none | missing |
 | Proposition 23.2.9 | SG0V10230C | none | missing |
 | Proposition 23.2.10 | SG0V10230D | none | missing |
@@ -405,7 +405,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 20 | 16 | 4 | 0 | 0 | 12 |
 | 21 | 5 | 1 | 1 | 0 | 3 |
 | 22 | 9 | 0 | 0 | 0 | 9 |
-| 23 | 15 | 0 | 0 | 0 | 15 |
+| 23 | 15 | 3 | 0 | 0 | 12 |
 | 24 | 11 | 3 | 0 | 4 | 4 |
 | 25 | 3 | 0 | 0 | 0 | 3 |
-| all | 362 | 56 | 7 | 23 | 276 |
+| all | 362 | 59 | 7 | 23 | 273 |
