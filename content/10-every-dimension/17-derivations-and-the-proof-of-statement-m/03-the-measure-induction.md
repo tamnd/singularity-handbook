@@ -1,6 +1,6 @@
 ---
 title: The measure induction
-nodes: [SG0V10170H, SG0V10170J]
+nodes: [SG0V10170H, SG0V10170J, SG0V10170Y, SG0V10170Z]
 sources: []
 status: drafted
 drafted_by: writer
@@ -8,7 +8,7 @@ reviewed_by: []
 ---
 ## The measure induction
 
-Chapters 15 and 16 provide three steps for a state $(l, U)$ and a polynomial $\psi$. Each step either produces resolving charts directly from charts for states of smaller measure, or reduces to such states. In this section we check the bookkeeping in all three cases, including the flag $[\,|U| = 1\,]$ in the measure, and run the induction on the measure. The induction itself is short. Its content is in the results it calls: the tame step (Theorem 15.5.3), which is proved, and the two wild steps, which are Statements O and X and are not proved in this book.
+Chapters 15 and 16 provide three steps for a state $(l, U)$ and a polynomial $\psi$. Each step either produces resolving charts directly from charts for states of smaller measure, or reduces to such states. In this section we check the bookkeeping in all three cases, including the flag $[\,|U| = 1\,]$ in the measure, and run the induction on the measure. The induction itself is short. Its content is in the results it calls: the tame step (Theorem 15.5.3), which is proved, and the two wild steps, which are Statements O and X and are not proved in this book. The last subsection shows that both Statements follow from local monomialization in one more dimension, and explains why this does not close the induction.
 
 Throughout, $k$ is a perfect field of characteristic $p$ and $\Omega$ is the field of Chapter 14. For a state $(l, U)$ and a nonzero $\psi \in l[Y]$ we write
 $$\pi = \mathrm{pot}(l, U, \psi), \qquad n = 2\pi + [\,|U| = 1\,], \qquad \mu = \mu(l, U, \psi) = (n, \mathrm{rds}(l, \psi)),$$
@@ -111,3 +111,37 @@ We follow the measure through one step for three states of Chapters 15 and 16. F
 | Example 16.6.5 | $(2p, \le p^2)$ | W-in | $(k(w, U), u)$ | $(\le 2, \cdot)$ |
 
 In the first two rows the next step is Theorem 15.2.3. In the third, if the new potential is $1$, a further step is needed, of case T or of a wild case, and Lemma 17.3.1 again lowers the measure. Exercise 17.8.22 asks for two steps of the induction in which the first entry stays and the root degree sum drops, and in which the first entry drops while the root degree sum grows.
+
+### Statements O and X from local monomialization one dimension up
+
+Statements O and X ask for charts of the field $l(U)$, which has transcendence degree $d + 1$. If this field has LM, then Definition 13.1.7 gives a resolving chart directly, and both Statements follow with no work on the disc of $U$. This gives a conditional reduction of Statements O and X to $\mathrm{LM}_{d+1}(\Omega)$. Remark 17.3.6 explains why the reduction does not remove the Statements from the induction on transcendence degree.
+
+**Proposition 17.3.4 (resolving charts from LM of $l(U)$).** Let $l$ be a function field in $\Omega$ and let $U \in \Omega$ be transcendental over $l$ with $|U| \le 1$. Assume that $l(U)$ has LM. Then $\mathrm{RC}(l, U, \psi)$ holds for every nonzero $\psi \in l[Y]$, in the following stronger form. Let $\psi \in l[Y]$ be nonzero, $h \in l[Y]$ small integral at $U$, $A$ an affine model of $l$, $\Psi \subseteq l^\times$ finite, $a \in l$, $j \ge 0$ and $q = p^j$. Then there is a resolving chart for $(l, U, \psi; A, \Psi)$ that is small for $h$ and in which $U^q - a$ is an adapted monomial.
+
+Node: SG0V10170Y · Lean: none
+
+*Proof.* The ring $A[U]$ is a finitely generated $k$-subalgebra of $l(U)$ with fraction field $l(U)$. Its elements have absolute value at most $1$, because the elements of $A$ and $U$ have this property and the absolute value is ultrametric. So $A[U]$ is an affine model of $l(U)$ (Definition 13.1.3). Let $\Psi_1$ be the union of $\Psi$ with the elements $\psi(U)$, $U$ and $U^q - a$, and with $h(U)$ if $h(U) \ne 0$. Since $U$ is transcendental over $l$ and $\psi$, $Y$ and $Y^q - a$ are nonzero polynomials over $l$, these elements are nonzero. So $\Psi_1$ is a finite subset of $l(U)^\times$. Since $l(U)$ has LM, there is a monomial chart $C$ of $l(U)$ with monomial denominators over $A[U]$ in which every element of $\Psi_1$ is an adapted monomial.
+
+We check the conditions of Definition 15.2.1. Condition (i) holds by the choice of $C$. Condition (ii) holds because $\Psi \subseteq \Psi_1$, and (iii) holds because $\psi(U) \in \Psi_1$. For (iv), let $|U| < 1$ and put $\beta = U$. Then $\beta$ is a monomial of $C$, $|\beta| = |U|$ and $U/\beta = 1 \in R_C$. So $C$ is a resolving chart for $(l, U, \psi; A, \Psi)$, and $U^q - a$ is an adapted monomial of $C$. The chart is small for $h$. If $h(U) = 0$, then $h(U)$ is a multiple of the full monomial. If $h(U) \ne 0$, then $h(U)$ is an adapted monomial of $C$ with $|h(U)| < 1$, because $h$ is small integral at $U$, and Lemma 13.1.8(e) shows that $h(U)$ is a multiple of the full monomial. Since $h$, $A$ and $\Psi$ are arbitrary, $\mathrm{RC}(l, U, \psi)$ holds by Definition 15.2.2(c). $\square$
+
+The Proposition does not use that $(l, U)$ is a state, and it uses nothing about the disc of $U$ or the zeros of $\psi$. All the work is in the hypothesis that $l(U)$ has LM.
+
+**Corollary 17.3.5 (Statements O and X from $\mathrm{LM}_{d+1}$).** Fix $d \ge 1$ and assume $\mathrm{LM}_{d+1}(\Omega)$. Then Statements O and X hold in transcendence degree $d$. More precisely, let $(l, U)$ be a state of transcendence degree $d$ with distance $\delta$, and let $\psi \in l[Y]$ be nonzero.
+
+(a) If $(a, j)$ is a minimal power approximation of $U$ over $l$ at radius $\delta$ with $j \ge 1$, then the conclusion of Statement 16.5.6 holds. The other hypotheses of Statement 16.5.6 are not used.
+
+(b) If $(a, j)$ is a Krasner pair for $(l, U)$ with $j \ge 1$, then the conclusion of Statement 16.6.4 holds, with $l' = l$, $U' = cU$ for some $c \in l$ with $0 < |c| < 1$, and $\psi' = 1$. The hypothesis $\mathrm{LM}_d(\Omega)$ and the case condition W-in are not used.
+
+Node: SG0V10170Z · Lean: none
+
+*Proof.* By Definition 14.3.1, $U$ is transcendental over $l$ and $|U| \le 1$. So $l(U)$ is a function field in $\Omega$ of transcendence degree $d + 1$, and it has LM by $\mathrm{LM}_{d+1}(\Omega)$. Proposition 17.3.4 applies to $l$ and $U$. Put $q = p^j$.
+
+(a) Let $A$ be an affine model of $l$ and $\Psi \subseteq l^\times$ finite. By Definition 15.3.3, $a \in l$ is a level $j$ approximant of $U$ at radius $\delta$, so $|U^q - a| < \delta^q$ (Definition 15.3.2). Proposition 17.3.4 with $h = 0$ gives a resolving chart $C$ for $(l, U, \psi; A, \Psi)$ in which $\beta = U^q - a$ is a monomial. Then $|\beta| < \delta^q$ and $(U^q - a)/\beta = 1 \in R_C$. This is the conclusion of Statement 16.5.6.
+
+(b) First we show that the absolute value is not trivial on $l$. Suppose that it is. Then $\operatorname{rr}(l) = 0$, so $\operatorname{rr}(l(U)) = 0$ by Definition 14.3.1. The value group $|l(U)^\times|$ is then a torsion subgroup of $\mathbb R_{>0}$, so it is $\{1\}$. The field $l(a)(U)$ is algebraic over $l(U)$, so its value group is in the divisible hull of $|l(U)^\times|$, and it is also $\{1\}$. But $U^q - a$ is a nonzero element of $l(a)(U)$, because $U$ is transcendental over $l(a)$, and $|U^q - a| < \delta^q \le 1$ by (K3) of Definition 15.4.2, since $\delta \le |U - 0| \le 1$. This is a contradiction. So $l$ has an element $c$ with $0 < |c| < 1$; replace $c$ by $1/c$ if necessary.
+
+Put $l' = l$, $U' = cU$ and $\psi' = 1$. The pair $(l, cU)$ is a state of transcendence degree $d$ with $|cU| < 1$: the element $cU$ is transcendental over $l$, and $l(cU) = l(U)$, so the rational rank and the residue transcendence degree do not change. The polynomial $1$ has no zeros, so $\mathrm{pot}(l, cU, 1) = 0$, and (i) of Statement 16.6.4 holds. For (ii), let $h \in l[Y]$ be small integral at $U$, $A$ an affine model of $l$ and $\Psi \subseteq l^\times$ finite. Take $h' = 0$, which is small integral at $U'$, $A' = A$ and $\Psi' = \Psi$. By Proposition 17.3.4 there is a resolving chart for $(l, U, \psi; A, \Psi)$ that is small for $h$. So the conclusion of the implication in (ii) holds, and the implication holds. $\square$
+
+The proof uses none of the structure of Chapters 15 and 16. In (b) the new state carries the polynomial $1$, and it does not depend on $\psi$. So Corollary 17.3.5 says nothing about the methods of Sections 16.5 and 16.6. It says only that Statements O and X in transcendence degree $d$ are not harder than $\mathrm{LM}_{d+1}(\Omega)$.
+
+**Remark 17.3.6 (where the reduction is circular).** In the proof of Statement M the implications go the other way. Theorem 17.4.1 gets $\mathrm{OV}_d$ from Statements O and X in transcendence degree $d$, through Theorem 17.3.2. Then Theorem 14.4.1 gets $\mathrm{LM}_{d+1}(\Omega)$ from $\mathrm{OV}_d$, and Corollary 17.4.2 and Theorem 17.5.1 put these steps together. Corollary 17.3.5 gets Statements O and X in transcendence degree $d$ from $\mathrm{LM}_{d+1}(\Omega)$. Inside the induction on transcendence degree it is therefore circular, and it cannot replace Statements O and X there. It is useful only when $\mathrm{LM}_{d+1}(\Omega)$ is known from an argument that does not use Statements O and X in transcendence degree $d$. In that case it removes the hypothesis on Statements O and X in transcendence degree $d$ from Theorem 17.3.2 and Theorem 17.4.1. Where $\mathrm{LM}_{d+1}(\Omega)$ has no such proof, Statements O and X in transcendence degree $d$ stay open.
