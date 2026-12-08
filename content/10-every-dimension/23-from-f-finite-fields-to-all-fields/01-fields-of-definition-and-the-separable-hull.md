@@ -16,7 +16,7 @@ Throughout the chapter $p$ is a prime and all fields have characteristic $p$. Re
 
 **Definition 23.1.1 (resolution over a field).** Let $K$ be a field and $n \ge 0$. We write $\mathrm{Res}_n(K)$ for the assertion: every reduced separated scheme $X$ of finite type over $K$ with $\dim X \le n$ has a strong resolution by one blowup in the sense of Definition 1.2.5, that is, a coherent ideal $J \subseteq \mathcal O_X$ such that $V(J) \subseteq \operatorname{Sing}X$, $W = \operatorname{Bl}_JX$ is regular and $\pi^{-1}(V(J))$ is an snc divisor on $W$, where $\pi \colon W \to X$ is the blowup.
 
-Node: SG0V102301 · Lean: none
+Node: SG0V102301 · Lean: `Singularity.ResolutionOver`
 
 By Proposition 1.2.8, a strong resolution has $V(J) = \operatorname{Sing}X$, is an isomorphism over $\operatorname{Reg}X$ and is a resolution and a log resolution of $X$; so $\pi^{-1}(\operatorname{Sing}X)$ is an snc divisor. The main theorem over F-finite fields is stated for pairs (Definition 8.1.3); applied to the pair $(X, \operatorname{Sing}X)$ it gives $\mathrm{Res}_n(k)$ for an F-finite field $k$ under Statements M, F and C (Theorem 1.6.4(2), which is Theorem 22.1.1(2)). The passage to other fields is cleanest for one scheme at a time, which is why this chapter works with $\mathrm{Res}_n$. Two remarks on the definition. First, $\mathrm{Res}_1(K)$ holds for every field $K$: for a reduced separated curve the normalization is the blowup of the conductor, and this is a strong resolution (Exercise 23.5.12). Second, $\mathrm{Res}_n(K)$ asks for a regular $W$, not for a $W$ smooth over $K$, and over an imperfect field the stronger request is false: the curve $y^2 = x^3 + t$ over $\mathbb F_3(t)$ of Example 1.1.7 is regular and not smooth, and by Remark 1.2.6 the identity is its only strong resolution.
 
@@ -34,6 +34,8 @@ The following facts about towers are used throughout the chapter. Part (c) is th
 
 Node: SG0V102302 · Lean: none
 
+Lean: only parts (a) and (c), `Singularity.IsSeparablyPlaced.comap` and `Singularity.mem_of_expansion`.
+
 *Proof.* (a) Let $(e_i)$ be a family in $k$ that is linearly independent over $k^p$. It stays independent over $K^p$, hence over the subfield $E^p \subseteq K^p$.
 
 (b) Let $B$ be a $p$-basis of $k$. By Theorem 3.2.7 applied to $E/k$, $B$ is $p$-independent in $E$ and extends to a $p$-basis $B'$ of $E$. By Theorem 3.2.7 applied to $K/E$, $B'$ is $p$-independent in $K$, hence so is $B \subseteq B'$, and Theorem 3.2.7(iii) shows that $K/k$ is separable.
@@ -47,6 +49,8 @@ Part (a) has no converse in the other direction: $K/E$ need not be separable whe
 **Proposition 23.1.3 (fields of definition).** Let $X$ be a reduced separated scheme of finite type over a field $K$. There is a finite set $S \subseteq K$ such that for every subfield $E \subseteq K$ with $S \subseteq E$ there is a scheme $X_E$ of finite type over $E$ with $X_E \times_EK \cong X$ over $K$. Every scheme $X_E$ of finite type over a subfield $E$ with $X_E \times_EK \cong X$ is reduced and separated, and $\dim X_E = \dim X$.
 
 Node: SG0V102303 · Lean: none
+
+Lean: the form with the cited inputs `Singularity.SchemeOverFilteredUnion` and `Singularity.FpqcDescentSeparated` as hypotheses is `Singularity.exists_model_over_subfield` and `Singularity.isVariety_of_isPullback_specOfSubfield`.
 
 *Proof.* *Existence.* The field $K$ is the union of the directed family of its subfields $K_i$ that are finitely generated over $\mathbb F_p$, so $\operatorname{Spec}K = \lim_i\operatorname{Spec}K_i$, a limit of affine schemes along affine transition maps. Since $K$ is Noetherian, $X$ is of finite presentation over $K$. By [Stacks, Tag 01ZM] there are an index $i$ and a scheme $X_i$ of finite presentation over $K_i$ with $X_i \times_{K_i}K \cong X$. Let $S$ be a finite set of generators of $K_i$ over $\mathbb F_p$. If $E \supseteq S$, then $E \supseteq K_i$, and $X_E = X_i \times_{K_i}E$ satisfies $X_E \times_EK = X_i \times_{K_i}K \cong X$. Concretely, $S$ consists of the coefficients of the equations of a finite affine cover of $X$ and of the gluing data; compare [EGA4, 8.8.2 and 8.10.5].
 
@@ -66,6 +70,8 @@ Node: SG0V102303 · Lean: none
 The field $K_0$ need not be finitely generated, and $K/K_0$ need not be algebraic.
 
 Node: SG0V102304 · Lean: none
+
+Lean: the form with the cited inputs `Singularity.SeparableGeometricallyRegular`, `Singularity.ReducedBaseChangeSeparable`, `Singularity.KrullDimBaseChangeField` and `Singularity.BlowupFlatBaseChange` as hypotheses is `Singularity.isVariety_baseChange_of_separable` for part (1) and `Singularity.strongResolution_baseChange_of_separable` for part (2).
 
 *Idea of the proof.* A separable field extension is geometrically regular: $L \otimes_{K_0}K$ is regular for every finitely generated extension $L/K_0$. So $q$ and the projection $W_0 \times_{K_0}K \to W_0$ are flat with regular fibres. Regularity goes up along flat local maps with regular closed fibre and comes down along all flat local maps, so the singular locus of $X$ is the preimage of that of $X_0$, and $W$ is regular. Blowing up commutes with flat base change. For the snc condition, a regular system of parameters downstairs extends to one upstairs by parameters of the fibre, and the boundary stays reduced because a separable base change keeps reducedness.
 
@@ -97,7 +103,7 @@ Theorem 23.1.4 turns the search for a resolution over $K$ into the search for a 
 
 **Definition 23.1.6 (the separable hull).** Let $K$ be a field and $S \subseteq K$ a subset. The *separable hull* $C_K(S)$ of $S$ in $K$ is the smallest subfield of $K$ that contains $S$ and is separably placed in $K$.
 
-Node: SG0V102305 · Lean: none
+Node: SG0V102305 · Lean: `Singularity.sepHull`
 
 The hull exists by Proposition 23.1.7. If any subfield $E \supseteq S$ with $K/E$ separable is F-finite, then so is $C_K(S)$ (Proposition 23.2.6); so the hull decides whether the coefficients of $X$ lie in an F-finite separably placed subfield. Example: $C_{\mathbb F_p((s))}(\{s\}) = \mathbb F_p(s)$. Indeed $\{s\}$ is a $p$-basis of $\mathbb F_p(s)$ and of $\mathbb F_p((s))$ (Section 3.2), so $\mathbb F_p(s)$ is separably placed in $\mathbb F_p((s))$ by Theorem 3.2.7(iii), and it is the smallest subfield containing $s$. Non-example: for $y \in \mathbb F_p[[s]]$ transcendental over $\mathbb F_p(s)$, the field $\mathbb F_p(s, y)$ is not $C_{\mathbb F_p((s))}(\{s, y\})$, because it is not separably placed: $\{s, y\}$ is a $p$-basis of $\mathbb F_p(s, y)$ (Theorem 3.2.4(a)), but $y \in \mathbb F_p((s)) = \mathbb F_p((s))^p(s)$, so $\{s, y\}$ is not $p$-independent in $\mathbb F_p((s))$. Worked example 23.1.8 computes the hull.
 
@@ -114,6 +120,8 @@ the $K^p$-space of linear relations among the $e_i$. It depends on $e$ and $K$, 
 (c) $C_{C_K(S)}(S) = C_K(S)$.
 
 Node: SG0V102306 · Lean: none
+
+Lean: only part (a), `Singularity.isSeparablyPlaced_sInf` and `Singularity.sepHull_spec`.
 
 *Proof.* *Step 1: a criterion.* A subfield $E \subseteq K$ is separably placed in $K$ if and only if for every finite family $e$ in $E$ the reduced row echelon basis of $W_e$ has all its entries in $E^p$. By the remark before the proposition, the condition says that each $W_e$ is spanned by vectors in $(E^p)^m$. Suppose $E$ is separably placed and $e = (e_1, \dots, e_m)$. Renumbering, let $e_1, \dots, e_k$ be a maximal subfamily that is linearly independent over $E^p$, and write $e_j = \sum_{i \le k}c_{ji}e_i$ with $c_{ji} \in E^p$ for $j > k$. By linear disjointness $e_1, \dots, e_k$ are independent over $K^p$, so $\dim W_e = m - k$, and the $m - k$ relations $e_j - \sum_{i \le k}c_{ji}e_i = 0$, which have entries in $E^p$ and are independent, span $W_e$. Conversely, suppose each $W_e$ is spanned by vectors in $(E^p)^m$. If $e$ is linearly independent over $E^p$, then $W_e \cap (E^p)^m = 0$, so $W_e = 0$ and $e$ is independent over $K^p$; thus $E$ is separably placed.
 
