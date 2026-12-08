@@ -50,7 +50,7 @@ For a rank one valuation $v$ of $K$ trivial on $k$, the group $\Gamma_v/p\Gamma_
 $$e'(v) = \dim_{\mathbb F_p}\Gamma_v/p\Gamma_v, \qquad s'(v) = \operatorname{pdeg}\kappa_v, \qquad \delta(v) = n + \operatorname{pdeg}k - e'(v) - s'(v).$$
 The integer $\delta(v)$ is the *Frobenius defect* of $v$.
 
-Node: SG0V101905 · Lean: none
+Node: SG0V101905 · Lean: `Singularity.frobeniusDefect`
 
 The name is explained by Proposition 19.2.4: $p^{\delta(v)}$ is the defect of the purely inseparable extension $K/K^p$.
 
@@ -67,6 +67,8 @@ The name is explained by Proposition 19.2.4: $p^{\delta(v)}$ is the defect of th
 (c) $\delta(v) \ge \operatorname{cork}(v)$, and $\operatorname{cork}(v) > 0$ if and only if $\delta(v) > 0$, that is, if and only if $K/K^p$ is not defectless.
 
 Node: SG0V101906 · Lean: none
+
+Lean: parts (a) and (c), `Singularity.frobeniusValueNumber_le` and `Singularity.frobeniusDefect_pos_iff`, without the assumption of rank one. Part (b) is not in Lean.
 
 *Proof.* (a) Let $r = \operatorname{rr}(v)$ and let $\gamma_0, \dots, \gamma_r \in \Gamma_v$. They are linearly dependent over $\mathbb Q$, so there are integers $a_i$, not all $0$, with $\sum_ia_i\gamma_i = 0$. Since $\Gamma_v$ is torsion-free, we may divide the relation by the largest power of $p$ that divides all $a_i$, and then some $a_i$ is prime to $p$. Reducing modulo $p$ gives a nontrivial relation among the images of the $\gamma_i$ in $\Gamma_v/p\Gamma_v$. So any $r + 1$ elements of $\Gamma_v/p\Gamma_v$ are dependent, and $e'(v) \le r$. The second inequality was shown in the proof of Proposition 19.2.2: with a transcendence basis $z_1, \dots, z_s$ of $\kappa_v/k$, Theorem 3.2.4(a) and (e) give $\operatorname{pdeg}\kappa_v \le \operatorname{pdeg}k(z_1, \dots, z_s) = s(v) + \operatorname{pdeg}k$.
 

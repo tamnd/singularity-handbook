@@ -99,7 +99,7 @@ Its discriminant is $\Delta = j^2/(j - 1728)^3 \ne 0$ and its $j$-invariant is $
 
 Node: SG0V10230H · Lean: none
 
-Lean: only Step 5 and the conclusion drawn from it, `Singularity.InfLaurent.not_isAlgebraic_s_a`, and the facts on $W(j)$, `Singularity.isElliptic_weierstrassJ` and `Singularity.weierstrassJ_j`. Steps 1 to 4 are not in Lean.
+Lean: only Steps 4 and 5 in coordinates, `Singularity.InfLaurent.not_weierstrassModels`, with `Singularity.j_eq_of_variableChange_map` and `Singularity.isAlgebraic_of_variableChange_map`, the conclusion drawn from Step 5, `Singularity.InfLaurent.not_isAlgebraic_s_a`, and the facts on $W(j)$, `Singularity.isElliptic_weierstrassJ` and `Singularity.weierstrassJ_j`. Steps 1 to 3 and the first half of Step 4 are not in Lean.
 
 The curve is well defined: $s \ne 0, 1728$ because $s$ is transcendental over $\mathbb F_p$, and $a_0 \ne 0, 1728$ because the constant term of $a_0$ is $t_1^p \notin \mathbb F_p$.
 

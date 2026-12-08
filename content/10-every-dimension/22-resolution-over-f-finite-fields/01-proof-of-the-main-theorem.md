@@ -12,7 +12,7 @@ The reduction of Part III says that resolution by one blowup follows from proper
 
 ### The main theorem
 
-We keep the notation of Chapter 8. For an F-finite field $k$ and $n \ge 0$, $\mathrm{OB}_n(k)$ is the assertion that every pair $(X, B)$ over $k$ with $\dim X \le n$ has a strong resolution (Definition 8.1.3), and $\mathrm M_n(k)$, $\mathrm F_n(k)$, $\mathrm C_n(k)$ are Statements M, F and C of Section 8.3 for function fields of transcendence degree at most $n$ over $k$, and $\mathrm P_n(k)$ is Statement P of Section 11.2 for link frames $A$ over $k$ with $n(A) \le n$. Statement P is open: it consists of positive answers to Questions 11.3.4, 11.3.5, 11.4.2, 11.4.6, 11.4.7 and 11.4.9 and the base change axiom (V5), the inputs of the triple induction that Chapter 11 states and does not prove. A positive answer to Question 8.4.3 for $k$ and $n$ means the implication: if $\mathrm M_n(k)$, $\mathrm F_n(k)$ and $\mathrm C_n(k)$ hold, then every link frame $A$ over $k$ with $n(A) \le n$ has property (R) at every valuative point of $\mathcal L(A)$.
+We keep the notation of Chapter 8. For an F-finite field $k$ and $n \ge 0$, $\mathrm{OB}_n(k)$ is the assertion that every pair $(X, B)$ over $k$ with $\dim X \le n$ has a strong resolution (Definition 8.1.3), and $\mathrm M_n(k)$, $\mathrm F_n(k)$, $\mathrm C_n(k)$ are Statements M, F and C of Section 8.3 for function fields of transcendence degree at most $n$ over $k$, and $\mathrm P_n(k)$ is Statement P of Section 11.2 for link frames $A$ over $k$ with $n(A) \le n$. Statement P is open: it consists of positive answers to Questions 11.3.4, 11.3.5, 11.4.2, 11.4.6, 11.4.7 and 11.4.9 and the base change of control that gives axiom (V5), the inputs of the triple induction that Chapter 11 states and does not prove. A positive answer to Question 8.4.3 for $k$ and $n$ means the implication: if $\mathrm M_n(k)$, $\mathrm F_n(k)$ and $\mathrm C_n(k)$ hold, then every link frame $A$ over $k$ with $n(A) \le n$ has property (R) at every valuative point of $\mathcal L(A)$.
 
 **Theorem 22.1.1 (resolution over F-finite fields, conditional form).** Let $k$ be an F-finite field of characteristic $p > 0$ and $n \ge 0$. Assume Statements $\mathrm M_n(k)$, $\mathrm F_n(k)$, $\mathrm C_n(k)$ and $\mathrm P_n(k)$, and assume that Question 8.4.3 has a positive answer for $k$ and $n$. Then:
 
@@ -66,7 +66,7 @@ Part IV does not prove Statement M. It reduces it, over perfect fields, to three
 
 Node: SG0V102201 · Lean: none
 
-Lean: the form with the named inputs `Singularity.Monomialization.MonomializationInputs`, results of Chapters 14, 15 and 17, and `Singularity.OneBlowup.OneBlowupInputsOver`, Steps 1 to 5 of the proof of Theorem 12.3.1, as hypotheses is `Singularity.resolution_of_perfect_of_statements`.
+Lean: the form with the named inputs `Singularity.Monomialization.MonomializationInputs`, results of Chapters 14, 15 and 17, and `Singularity.OneBlowup.OneBlowupInputs`, the inputs of the proof of Theorem 12.3.1, as hypotheses is `Singularity.resolution_of_perfect_of_statements`.
 
 *Proof.* Step 1 ($k$ is F-finite). A perfect field is F-finite with empty $p$-basis (Proposition 3.2.5).
 
@@ -84,7 +84,7 @@ Over a field that is not perfect, Part IV reaches Statement M only through a per
 
 Node: SG0V102202 · Lean: none
 
-Lean: the form with the named inputs `Singularity.Monomialization.MonomializationInputs`, results of Chapters 14, 15 and 17, and `Singularity.OneBlowup.OneBlowupInputsOver`, Steps 1 to 5 of the proof of Theorem 12.3.1, as hypotheses is `Singularity.resolution_of_finiteType_over_perfect`.
+Lean: the form with the named inputs `Singularity.Monomialization.MonomializationInputs`, results of Chapters 14, 15 and 17, and `Singularity.OneBlowup.OneBlowupInputs`, the inputs of the proof of Theorem 12.3.1, as hypotheses is `Singularity.resolution_of_finiteType_over_perfect`.
 
 *Proof.* Step 1 ($k$ is F-finite). By Proposition 3.2.5, $k$ has a $p$-basis of $r$ elements.
 

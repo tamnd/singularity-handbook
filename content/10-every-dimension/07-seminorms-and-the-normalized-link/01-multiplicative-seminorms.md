@@ -64,7 +64,7 @@ The next proposition says that on an affine scheme the two languages agree: a po
 
 Node: SG0V100702 · Lean: none
 
-Lean: part (1), `Singularity.existsUnique_absoluteValue_residueField`, and part (2) without the field $k$, `Singularity.AnPoint.bijective_toSeminorm`. Parts (3) and (4) are not in Lean.
+Lean: parts (1), (2) and (4), without the field $k$, `Singularity.existsUnique_absoluteValue_residueField`, `Singularity.AnPoint.bijective_toSeminorm` and `Singularity.AnPoint.topology_eq_induced`. Of part (3), only that a bounded seminorm gives a point of $X^\beth$ with the stated centre, `Singularity.BethPoint.ofSeminorm`.
 
 *Proof.* (1) Since $\lvert 1\rvert = 1$, $1 \notin \mathfrak p$. If $f, g \in \mathfrak p$ and $a \in A$, then $\lvert f + g\rvert \le \max(0, 0) = 0$ and $\lvert af\rvert = \lvert a\rvert \cdot 0 = 0$, so $\mathfrak p$ is an ideal, and $\lvert fg\rvert = \lvert f\rvert\lvert g\rvert = 0$ forces $f \in \mathfrak p$ or $g \in \mathfrak p$, so it is prime. If $f - f' \in \mathfrak p$, then $\lvert f\rvert \le \max(\lvert f'\rvert, \lvert f - f'\rvert) = \lvert f'\rvert$ and by symmetry $\lvert f\rvert = \lvert f'\rvert$; so $\lvert\cdot\rvert$ is the composite of a function $\lvert\cdot\rvert$ on $A/\mathfrak p$, which is a multiplicative seminorm with kernel zero. Put $\lvert a/b\rvert = \lvert a\rvert/\lvert b\rvert$ for $a, b \in A/\mathfrak p$ with $b \ne 0$. This is well defined, since $a/b = a'/b'$ means $ab' = a'b$ and then $\lvert a\rvert\lvert b'\rvert = \lvert a'\rvert\lvert b\rvert$. It is multiplicative, it sends $1$ to $1$ and $k^\times$ to $1$, and it is ultrametric:
 $$\Bigl\lvert\frac ab + \frac{a'}{b'}\Bigr\rvert = \frac{\lvert ab' + a'b\rvert}{\lvert b\rvert\lvert b'\rvert} \le \frac{\max(\lvert a\rvert\lvert b'\rvert, \lvert a'\rvert\lvert b\rvert)}{\lvert b\rvert\lvert b'\rvert} = \max\Bigl(\Bigl\lvert\frac ab\Bigr\rvert, \Bigl\lvert\frac{a'}{b'}\Bigr\rvert\Bigr).$$
@@ -91,6 +91,8 @@ In particular the affine space $(\operatorname{Spec}A)^{\mathrm{an}}$ is homeomo
 Hence $w \mapsto \mathcal O_w$ induces a bijection from the set of orbits of the action $\lvert\cdot\rvert \mapsto \lvert\cdot\rvert^t$ of $\mathbb R_{>0}$ on the points over $\eta$ onto the set of valuation rings of $K$ containing $k$ of rank at most one. The orbit of the trivial absolute value is a single point.
 
 Node: SG0V100703 · Lean: none
+
+Lean: the three parts without the field $k$: part (1), `Singularity.absValuation` and `Singularity.mem_valuationSubring_absValuation`, part (2), `Singularity.AnPoint.exists_isEquiv_valuation`, and part (3), `Singularity.valuationSubring_absValuation_eq_iff`. That the point of part (2) is trivial on $k$ is not stated in Lean.
 
 *Proof.* (1) We saw before Definition 7.1.2 that $\mathcal O_w$ is a valuation ring of $K$ containing $k$. The map $v_w \colon K \to \mathbb R \cup \{\infty\}$ satisfies $v_w(a) = \infty$ only for $a = 0$, $v_w(ab) = v_w(a) + v_w(b)$ and $v_w(a + b) \ge \min(v_w(a), v_w(b))$. By the converse statement after Definition 4.1.1, applied to $v_w$ as a surjective map onto the subgroup $\Delta = v_w(K^\times)$ of $\mathbb R$, the set $\{a : v_w(a) \ge 0\} = \mathcal O_w$ is a valuation ring whose valuation is $v_w$ with value group $\Delta$. A subgroup of $\mathbb R$ is archimedean, so it has rank $0$ (if $\Delta = 0$) or one (the paragraph after Definition 4.1.2).
 

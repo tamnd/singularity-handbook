@@ -98,7 +98,7 @@ The hypotheses P1 to P8 of Chapter 10 have to be checked for the patching system
 
 **Statement P (frame patching).** Let $k$ be an F-finite field and $n \ge 0$. For a link frame $A$ over $k$, let $\mathcal G(A)$ be the data of Definition 11.3.1, let $\mathcal B_{\mathrm{rd}}(A)$ be the class of link frames $B$ over $k$ with $n(B) = n(A)$ and $m(B) < m(A)$, and let $\mathcal B_{\mathrm{cl}}(A)$ be the class of link frames $B$ over $k$ with $n(B) \le n(A)$, $n(B) + j(B) < n(A) + j(A)$ and $m(B) \le m(A)$. Statement $\mathrm P_n(k)$ asserts that every link frame $A$ over $k$ with $n(A) \le n$ has the following properties.
 
-- (a) (base change) $\mathcal G(A)$ satisfies axiom (V5) of Definition 10.1.2.
+- (a) (base change) For finite sets $S \subseteq T$ of variables, stable ideals $s$ and $J$ of $A_S$ and a point $u \in L_T$, if $s \rhd_{p_{ST}(u)} J$ on $A_S$, then $s\mathcal O_{X_T} \rhd_u J\mathcal O_{X_T}$ on $A_T$. By Proposition 11.3.2(1) and (2), this gives axiom (V5) of Definition 10.1.2 for $\mathcal G(A)$.
 - (b) (gluing) $\mathcal G(A)$ satisfies P1 of Definition 10.1.9.
 - (c) (slice gluing) $\mathcal G(A)$ satisfies P2.
 - (d) (non-valuative fibres) If every $B \in \mathcal B_{\mathrm{cl}}(A)$ has property (R) at every valuative point of $\mathcal L(B)$ and has global property (R), then P4 and P8 hold at every point of $\mathcal L(A)$ that is not valuative.
@@ -107,6 +107,8 @@ The hypotheses P1 to P8 of Chapter 10 have to be checked for the patching system
 - (g) (closure frames) If every $B \in \mathcal B_{\mathrm{cl}}(A)$ has global property (R), then $\mathcal G(A)$ satisfies P6.
 
 Node: SG0V10110G · Lean: `Singularity.FramePatchingInDim`
+
+Lean: the statement only. Part (a) is `Singularity.LinkFrame.CubeControlBaseChange`, and (V5) for $\mathcal G(A)$ follows from it as `Singularity.LinkFrame.frameVis_res`; `Singularity.FramePatchingOver` asks for part (a) together with the patching system of the frame.
 
 Here P4 and P8 *hold at* a point $w \in \mathcal L(A) = L_\emptyset$ if their conclusions hold for this $w$ and all choices of the other data. Parts (b) to (g) are Questions 11.3.4, 11.3.5, 11.4.2, 11.4.6, 11.4.7 and 11.4.9, where each part is discussed with the construction that is expected to prove it. Statement P is open: no part of it is proved in this book, and we take no view on it beyond what those discussions say. By Proposition 11.2.3(3), every member of $\mathcal B_{\mathrm{rd}}(A)$ or $\mathcal B_{\mathrm{cl}}(A)$ has invariant smaller than $\mu(A)$, and this is all the induction uses about the two classes. The round frames of Definition 11.4.5 are meant to be members of $\mathcal B_{\mathrm{rd}}(A)$, and the example after Proposition 11.2.3 shows that in their simplest form they are not; the closure frames of Definition 11.4.8 are meant to be members of $\mathcal B_{\mathrm{cl}}(A)$, which by Proposition 11.2.3(2) comes down to $m(Z) \le m(A)$.
 
