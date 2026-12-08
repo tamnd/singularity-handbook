@@ -78,9 +78,9 @@ Lean: `Singularity.Monomialization.IsMaximallyComplete` and `Singularity.Monomia
 
 (d) Let $(a_\rho)$ be of algebraic type without a limit in $K$, let $q \in K[T]$ have least degree among the polynomials for which $v(q(a_\rho))$ is eventually strictly increasing, and let $a$ be a root of $q$ in an algebraic closure of $K$. Then $v$ extends to a valuation $w$ of $K(a)$ such that $(K(a), w)/(K, v)$ is immediate and $a$ is a limit of $(a_\rho)$.
 
-Node: SG0V10040V · Lean: none
+Node: SG0V10040V · Lean: `Singularity.Monomialization.exists_isPseudoCauchy_isPseudoLimit`, `Singularity.Monomialization.exists_ratFunc_isPseudoLimit`
 
-Lean: parts (a), (b) and (d) are `Singularity.Monomialization.exists_isPseudoCauchy_isPseudoLimit`, `Singularity.Monomialization.IsPseudoCauchy.eventually_eq_or_strictAntiOn` and `Singularity.Monomialization.exists_isPseudoLimit_root`, and part (c) without the uniqueness and the isomorphism, as `Singularity.Monomialization.exists_ratFunc_isPseudoLimit` and `Singularity.Monomialization.transcendental_of_isPseudoLimit`.
+Lean: parts (a), (b) and (d) are `Singularity.Monomialization.exists_isPseudoCauchy_isPseudoLimit`, `Singularity.Monomialization.IsPseudoCauchy.eventually_eq_or_strictAntiOn` and `Singularity.Monomialization.exists_isPseudoLimit_root`, with `Singularity.Monomialization.exists_valuation_sub_lt` for the first statement of (a). Part (c) is `Singularity.Monomialization.exists_ratFunc_isPseudoLimit` for the existence of $w$ and the eventual values, `Singularity.Monomialization.eq_of_isPseudoLimit_X` for the uniqueness, `Singularity.Monomialization.transcendental_of_isPseudoLimit` for the transcendence of $b$, and `Singularity.Monomialization.exists_algHom_ratFunc_isPseudoLimit`, with `Singularity.Monomialization.exists_valuation_aeval_eq_of_isPseudoLimit`, for the isomorphism $(K(T), w) \to (K(b), u)$.
 
 We prove (a), (b) and (c); part (d) is cited from [Kap42, Theorem 3]. The polynomial $q$ in (d) is irreducible: if $q = q_1q_2$ with factors of smaller degree, then $v(q_1(a_\rho))$ and $v(q_2(a_\rho))$ are eventually constant by (b) and the choice of $q$, and so is their sum $v(q(a_\rho))$.
 

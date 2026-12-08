@@ -14,9 +14,9 @@ It remains to discuss the hypotheses P4 to P8 for the patching system of a frame
 
 **Proposition 11.4.1 (P4 and P8 at valuative fibres).** Let $A$ be a link frame over an F-finite field $k$, and let $w \in \mathcal L(A) = L_\emptyset$ be a valuative point at which $A$ has property (R) (Definition 8.4.1). Then P4 and P8 hold at $w$ for $\mathcal G(A)$: their conclusions hold for this $w$ and all choices of the other data.
 
-Node: SG0V10110Q · Lean: none
+Node: SG0V10110Q · Lean: `Singularity.LinkFrame.FrameSystem.localBoxAt_of_hasPropertyRAt`, `Singularity.LinkFrame.FrameSystem.chartsNearFibreAt_of_hasPropertyRAt`
 
-Lean: P8 is `Singularity.LinkFrame.FrameSystem.chartsNearFibreAt_of_hasPropertyRAt`. P4 is `Singularity.LinkFrame.FrameSystem.localBoxAt_of_hasPropertyRAt`, which reads the field `localBoxAt` of `Singularity.LinkFrame.FrameSystem`, so the step from (R2) to P4 is not proved.
+Lean: P4 is `Singularity.LinkFrame.FrameSystem.localBoxAt_of_hasPropertyRAt`, from (R2) alone, and P8 is `Singularity.LinkFrame.FrameSystem.chartsNearFibreAt_of_hasPropertyRAt`. Both hold at every point of $L_\emptyset$ at which $A$ has property (R).
 
 *Proof.* P8. Let $\lambda \in \Phi_\emptyset$, say $\lambda = q\log|J|$ with $q > 0$ and $J$ stable. Clause (R1) gives a stable ideal $I$ and an open set $N \supseteq \operatorname{Fib}(w)$ with $I \rhd_{w'} J$ for all $w' \in N$. By Proposition 11.3.2(1), $N \subseteq \mathrm{Vis}_I(\lambda)$, and since $N$ is open, $\operatorname{Fib}(w) \subseteq N \subseteq \mathrm{Vis}^\circ_I(\lambda)$. The level fibre of $w$ in the sense of Definition 10.1.7 is the level fibre of Definition 11.1.6, because $\Phi_\emptyset$ consists of the positive multiples of the functions $\log|J|$. So P8 holds with $s = I$.
 

@@ -88,7 +88,7 @@ Flatness is needed in part 3. Let $u$ be the inclusion of the origin $\operatorn
 
 Node: SG0V100603 · Lean: none
 
-Lean: for locally Noetherian schemes only, part 1 is `Singularity.IsBlowup.isLocallyProjective`, with properness `Singularity.IsLocallyProjective.isProper`; part 2 is `Singularity.IsBlowup.isIso_restrict_supportCompl` and `Singularity.IsBlowup.dense_preimage`; part 3 is `Singularity.IsBlowup.isReduced` and `Singularity.IsBlowup.isIntegral`.
+Lean: for locally Noetherian schemes only, part 1 is `Singularity.IsBlowup.isLocallyProjective`, with properness `Singularity.IsLocallyProjective.isProper`; part 2 is `Singularity.IsBlowup.isIso_restrict_supportCompl` and `Singularity.IsBlowup.dense_preimage`; part 3 is `Singularity.IsBlowup.isReduced` and `Singularity.IsBlowup.isIntegral`. Over an affine base, part 1 for any finitely generated ideal, with no Noetherian hypothesis, is `Singularity.isProjOver_blowupSchemeToSpec_of_fg`.
 
 *Proof.* 1. Let $J = (g_1, \dots, g_m)$ on $\operatorname{Spec} A$. The surjection $A[T_1, \dots, T_m] \to A[Jt]$, $T_j \mapsto g_jt$, of graded $A$-algebras is a closed immersion $\operatorname{Proj} A[Jt] \to \mathbb P^{m-1}_A$ [Har, Chapter II, Exercise 3.12]. The scheme $\mathbb P^{m-1}_A$ is the base change of $\mathbb P^{m-1}_{\mathbb Z}$, which is proper over $\mathbb Z$ [Har, Chapter II, Theorem 4.9]; proper morphisms are stable under base change and closed immersions are proper, and properness is local on the target. So $\pi$ is proper.
 

@@ -198,6 +198,8 @@ Node: SG0V101909 · Lean: none
 
 *Proof.* Since $v$ is nontrivial, $\operatorname{rr}(v) \ge 1$, and Statement F asks $\operatorname{rr}(v) + s(v) \le n - 1$. By Proposition 19.2.1, $n \ge 2$. For $n = 2$ the only triple is $(2, 1, 0)$; for $n = 3$ the pairs $(\operatorname{rr}, s)$ with $\operatorname{rr} \ge 1$ and $\operatorname{rr} + s \le 2$ are $(1, 0)$, $(1, 1)$, $(2, 0)$; for $n = 4$ they are $(1, 0)$, $(1, 1)$, $(1, 2)$, $(2, 0)$, $(2, 1)$, $(3, 0)$. This gives ten triples. Since $\operatorname{pdeg}k = 0$, $\delta(v) = n - e'(v) - s'(v) \le n$, and $\delta(v) \ge \operatorname{cork}(v)$ by Proposition 19.2.4. The last sentence is Proposition 19.2.2. $\square$
 
+Lean: the ten triples and $\operatorname{cork}(v) \le \delta(v) \le n$ are `Singularity.shape_of_rank_add_trdeg_lt`, which does not use thickness. The last sentence is Proposition 19.2.2, which is not in Lean.
+
 **Table 19.2.1 (points of Statement F in dimension at most four, $k$ perfect).** For each allowed triple: the corank, the range of $\delta$ given by Proposition 19.2.9, and an example where one is known.
 
 | $n$ | $\operatorname{rr}$ | $s$ | corank | $\delta$ | example |

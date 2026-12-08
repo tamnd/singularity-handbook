@@ -76,7 +76,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Theorem 4.5.3 | SG0V10040M | `Singularity.Monomialization.RamificationTheory` | stated |
 | Corollary 4.5.4 | SG0V10040N | `Singularity.Monomialization.IsTame.finrank_eq` | proved from named hypotheses |
 | Corollary 4.5.5 | SG0V10040G | `Singularity.Monomialization.exists_defect_eq_pow_of_isHenselian` | proved from named hypotheses |
-| Theorem 4.6.4 | SG0V10040V | none | missing |
+| Theorem 4.6.4 | SG0V10040V | `Singularity.Monomialization.exists_isPseudoCauchy_isPseudoLimit`, `Singularity.Monomialization.exists_ratFunc_isPseudoLimit` | proved |
 | Corollary 4.6.5 | SG0V10040W | `Singularity.Monomialization.exists_isMaximalImmediateExtension` | proved from named hypotheses |
 | Proposition 4.6.7 | SG0V10040X | `Singularity.Monomialization.IsAlgebraicallyMaximal.isHenselian`, `Singularity.Monomialization.IsDefectless.isAlgebraicallyMaximal` | proved from named hypotheses |
 | Theorem 4.7.3 | SG0V100410 | `Singularity.Monomialization.IsArtinSchreierDefectExtension.tfae`, `Singularity.Monomialization.isDependentDefectExtension_of_pow_mem` | proved from named hypotheses |
@@ -93,7 +93,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Theorem 5.3.4 | SG0V10050G | `Singularity.T1CompleteCase.mem_adjoin_of_valuation_sub_lt` | proved |
 | Theorem 5.3.5 | SG0V10050H | `Singularity.Monomialization.rel_roots_of_gaussNorm_sub_le` | proved |
 | Theorem 5.3.6 | SG0V10050J | `Singularity.Monomialization.frobeniusBarycentre_estimate`, `Singularity.Monomialization.exists_frobeniusBarycentre` | proved |
-| Theorem 5.3.7 | SG0V10050K | none | missing |
+| Theorem 5.3.7 | SG0V10050K | `Singularity.Charts.distance_perfectClosure_le` | proved from named hypotheses |
 | Theorem 5.4.2 | SG0V10050N | `Singularity.isAdditivePoly_iff_isPPolynomial`, `Singularity.prod_X_sub_C_mem_lifts` | proved |
 | Theorem 5.4.4 | SG0V10050Q | `Singularity.IsPPolynomial.image_closedDisc` | proved |
 | Theorem 5.4.5 | SG0V10050R | `Singularity.AdditiveSeries.ConvergesOn.image_closedDisc` | proved |
@@ -203,7 +203,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 11.3.2 | SG0V10110J | none | missing |
 | Proposition 11.3.3 | SG0V10110K | `Singularity.LinkFrame.FrameSystem.rationalRank_le_max` | proved |
 | Proposition 11.3.6 | SG0V10110P | `Singularity.LinkFrame.FrameSystem.hasGlobalR` | proved |
-| Proposition 11.4.1 | SG0V10110Q | none | missing |
+| Proposition 11.4.1 | SG0V10110Q | `Singularity.LinkFrame.FrameSystem.localBoxAt_of_hasPropertyRAt`, `Singularity.LinkFrame.FrameSystem.chartsNearFibreAt_of_hasPropertyRAt` | proved |
 | Proposition 12.1.2 | SG0V101202 | `Singularity.LinkFrame.exists_logRegular_model_of_trivialFrame` | proved |
 | Theorem 12.1.3 | SG0V101203 | `Singularity.ToricResolutionOfLogRegular` | stated |
 | Proposition 12.1.4 | SG0V101204 | `Singularity.HasGlobalRTrivialFrames.exists_isNormalizedBlowup_regular` | proved from named hypotheses |
@@ -393,14 +393,14 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 1 | 18 | 4 | 3 | 3 | 8 |
 | 2 | 4 | 0 | 0 | 0 | 4 |
 | 3 | 22 | 6 | 0 | 1 | 15 |
-| 4 | 22 | 5 | 6 | 2 | 9 |
-| 5 | 15 | 8 | 0 | 1 | 6 |
+| 4 | 22 | 6 | 6 | 2 | 8 |
+| 5 | 15 | 8 | 1 | 1 | 5 |
 | 6 | 27 | 3 | 0 | 1 | 23 |
 | 7 | 24 | 17 | 0 | 3 | 4 |
 | 8 | 13 | 3 | 1 | 0 | 9 |
 | 9 | 18 | 3 | 8 | 1 | 6 |
 | 10 | 14 | 10 | 0 | 0 | 4 |
-| 11 | 11 | 4 | 1 | 0 | 6 |
+| 11 | 11 | 5 | 1 | 0 | 5 |
 | 12 | 11 | 3 | 3 | 1 | 4 |
 | 13 | 23 | 13 | 3 | 1 | 6 |
 | 14 | 12 | 4 | 2 | 0 | 6 |
@@ -415,4 +415,4 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 23 | 15 | 6 | 3 | 0 | 6 |
 | 24 | 11 | 3 | 0 | 4 | 4 |
 | 25 | 3 | 0 | 1 | 0 | 2 |
-| all | 369 | 163 | 45 | 19 | 142 |
+| all | 369 | 165 | 46 | 19 | 139 |
