@@ -103,6 +103,23 @@ class TestStatus(unittest.TestCase):
                 self.assertEqual(m.status("SG0000000C"), want)
                 self.assertEqual(m.status("SG0000000A"), want)
 
+    def test_parts(self):
+        # A result proved in parts is proved when every part is, planned while one has no record, and stated
+        # while one has a sorry.
+        with tempfile.TemporaryDirectory() as d:
+            root = os.path.join(d, "map")
+            shutil.copytree(MAP, root)
+            with open(os.path.join(root, "blueprint", "nodes", "SG0000000C.yaml"), "a") as f:
+                f.write("lean:\n  parts:\n  - part: (a)\n    proof: Singularity.partA\n"
+                        "  - part: (b)\n    proof: Singularity.partB\n")
+            for recs, want in (({"partA": [], "partB": ["propext"]}, "proved"), ({"partA": []}, "planned"),
+                               ({"partA": [], "partB": ["sorryAx"]}, "stated")):
+                with open(os.path.join(root, "records", "lean.json"), "w") as f:
+                    json.dump({"decls": {"Singularity." + k: {"kind": "theorem", "axioms": a} for k, a in recs.items()}}, f)
+                m = Map.load(root)
+                self.assertEqual(m.nodes["SG0000000C"].parts, [("(a)", "Singularity.partA"), ("(b)", "Singularity.partB")])
+                self.assertEqual(m.status("SG0000000C"), want)
+
     def test_without_records(self):
         with tempfile.TemporaryDirectory() as d:
             shutil.copytree(MAP, os.path.join(d, "map"), ignore=shutil.ignore_patterns("records"))
@@ -481,6 +498,33 @@ class TestFormal(Tmp):
         (v,) = load(self.content)
         self.assertEqual(formal.rows(v, Map.load(self.map))[1],
                          ("2", "Lemma 2.1.1", "SG0000000C", "`Singularity.ResolutionDimFourCharP`", "partial"))
+
+    def parts(self, para: str):
+        """Lemma 2.1.1 proved in two parts, with the Lean paragraph `para` after its Node line."""
+        with open(os.path.join(self.map, "blueprint", "nodes", "SG0000000C.yaml"), "a") as f:
+            f.write("lean:\n  parts:\n  - part: (a)\n    proof: Singularity.isResolution_id\n"
+                    "  - part: (b)\n    proof: Singularity.ResolutionDimFourCharP\n")
+        p = os.path.join(self.content, "00-test", "02-second", "01-only.md")
+        self.write(os.path.join("00-test", "02-second", "01-only.md"), read(p) + "\n" + para + "\n")
+
+    def test_parts(self):
+        """A result that Lean proves in parts is proved, and its row lists the proofs of the parts."""
+        self.parts("Lean: part (a) is `Singularity.isResolution_id` and part (b) is "
+                   "`Singularity.ResolutionDimFourCharP`.")
+        (v,) = load(self.content)
+        smap = Map.load(self.map)
+        self.assertEqual(formal.rows(v, smap)[1], ("2", "Lemma 2.1.1", "SG0000000C",
+                         "`Singularity.isResolution_id`, `Singularity.ResolutionDimFourCharP`", "proved"))
+        faults, _ = check(load(self.content), smap, self.tmp)
+        self.assertEqual(faults, [])
+
+    def test_parts_check(self):
+        """The Lean paragraph of a result proved in parts names every part and says nothing is missing."""
+        self.parts("Lean: part (a) is `Singularity.isResolution_id`; the rest is not in Lean.")
+        faults, _ = check(load(self.content), Map.load(self.map), self.tmp)
+        text = "\n".join(faults)
+        self.assertIn("does not name Singularity.ResolutionDimFourCharP, the proof of part (b)", text)
+        self.assertIn("SG0000000C is proved in parts, but its Lean paragraph says 'not in Lean'", text)
 
     def hypotheses(self):
         """Theorem 1.1.1 proved from three named hypotheses: Conjecture 1.2.1, the item A.1.1 of an appendix,

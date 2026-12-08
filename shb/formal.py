@@ -4,9 +4,11 @@
     python -m shb formal [--volume 10] --write   # write it
 
 A row has the number of the result, its tag, its Lean names and its state. The Lean names are those of its Node
-line, or the lean.statement of its node when the Node line has none. The state comes from Map.status:
+line, or the lean.statement of its node when the Node line has none, or the proofs of its lean.parts for a result
+that Lean proves in parts. The state comes from Map.status:
 
-    proved                         the Lean proof exists and uses only the standard axioms
+    proved                         the Lean proof exists and uses only the standard axioms, or, for a result
+                                   with lean.parts, the proof of every part does
     proved from named hypotheses   the same, for a node with hypotheses
     partial                        no Lean statement of the whole result, but the Lean paragraph after the Node
                                    line names declarations that the Lean records have; the row lists those names
@@ -83,6 +85,8 @@ def rows(vol: Volume, smap: Map) -> list[tuple[str, str, str, str, str]]:
                 names = re.findall(r"`([^`]+)`", NODE.match(lines[j]).group(2) or "") if tag else []
                 if not names and tag in smap.nodes and smap.nodes[tag].statement:
                     names = [smap.nodes[tag].statement]
+                if not names and tag in smap.nodes:
+                    names = list(dict.fromkeys(n for _, n in smap.nodes[tag].parts))
                 st = state(smap, tag)
                 if tag and not names and st == STATES[4]:
                     names = _partial(lines, j, smap)

@@ -14,6 +14,8 @@ A fault fails the check:
 - a line starts with "Node:" and does not have the form of a Node line;
 - a Node line marks a Lean name as "the statement only", and records/lean.json exists and does not have
   the name;
+- the node of a Node line is proved in parts (lean.parts in the map), and the Lean paragraph after the Node line
+  does not name the proof of every part, or says that something is not in Lean;
 - an en dash, an em dash or a word of the banned list in the prose.
 
 A warning does not fail the check:
@@ -55,7 +57,8 @@ def _style(rel: str, text: str, faults: list[str]):
 def _body(rel: str, body: str, offset: int, fm_nodes: set, smap: Map, faults: list[str], warns: list[str]):
     fence = None
     open_stmt = None     # (line, kind) of a theorem-like statement with no Node line yet
-    for i, ln in enumerate(body.split("\n"), offset):
+    lines = body.split("\n")
+    for i, ln in enumerate(lines, offset):
         f = _FENCE.match(ln)
         if f:
             fence = None if fence == f.group(1)[0] else (fence or f.group(1)[0])
@@ -98,6 +101,8 @@ def _body(rel: str, body: str, offset: int, fm_nodes: set, smap: Map, faults: li
             if known and nm not in known:
                 warns.append(f"{rel}:{i}: the Lean name {nm} is not the Lean name of {tag} in the map "
                              f"({', '.join(sorted(known))})")
+        if node.parts:
+            _parts(rel, i, node, lines[i - offset + 1:], faults)
         if smap.records is not None and "statement only" in ln:
             for nm in names:
                 if nm not in smap.records:
@@ -105,6 +110,25 @@ def _body(rel: str, body: str, offset: int, fm_nodes: set, smap: Map, faults: li
                                   f"records/lean.json")
     if open_stmt:
         warns.append(f"{rel}:{open_stmt[0]}: {open_stmt[1]} with no Node line")
+
+
+_MISSING = re.compile(r"\bnot (?:in Lean|proved|stated)\b", re.I)
+
+
+def _parts(rel: str, i: int, node, after: list[str], faults: list[str]):
+    """A node proved in parts: the Lean paragraph after its Node line names the proof of every part and does not
+    say that a part is missing."""
+    para = next((ln for ln in after if ln.strip()), "")
+    if not re.match(r"^\*?Lean:", para):
+        faults.append(f"{rel}:{i}: {node.tag} is proved in parts, and no Lean paragraph after its Node line names them")
+        return
+    named = set(re.findall(r"`([^`]+)`", para))
+    for label, name in node.parts:
+        if name not in named:
+            faults.append(f"{rel}:{i}: the Lean paragraph of {node.tag} does not name {name}, the proof of part {label}")
+    m = _MISSING.search(_prose(para))
+    if m:
+        faults.append(f"{rel}:{i}: {node.tag} is proved in parts, but its Lean paragraph says '{m.group(0)}'")
 
 
 def check(volumes: list[Volume], smap: Map, root: str) -> tuple[list[str], list[str]]:

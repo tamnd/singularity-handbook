@@ -1,6 +1,6 @@
 """The map of tamnd/singularity: the nodes of the blueprint, the paper records and the Lean records.
 
-    blueprint/nodes/<TAG>.yaml tag, kind, title, lean.statement, lean.proof
+    blueprint/nodes/<TAG>.yaml tag, kind, title, lean.statement, lean.proof, lean.parts, hypotheses
     papers/<Key>.yaml          key, title, authors, year, arxiv
     records/lean.json          the Lean declarations that exist (optional)
 
@@ -16,6 +16,10 @@ A record is a status string, or an object that can have "status" (used as it is)
 proof is not finished), "axioms" and "kind". A node is proved when its lean.proof, or its lean.statement if that is
 a theorem, has a record with no sorry and no axiom beyond propext, Classical.choice and Quot.sound (sorryAx is
 not one of them).
+
+A result that Lean proves in parts, with no one declaration of the whole, has lean.parts in place of lean.statement:
+a list of {part: "(a)", proof: Singularity.foo}. Such a node is proved when the proof of every part has a record
+of that kind, and planned while one of them has no record.
 
 A node file can have any tag that a Node line accepts: SG0000000A for the nodes of the map, V10.PATCH.ABSTRACT for
 the nodes of Volume 10. The tag is the field `tag`, or the name of the file without .yaml.
@@ -56,6 +60,7 @@ class Node:
     statement: str    # the Lean name of the statement, "" if none
     proof: str        # the Lean name of the proof, "" if none
     hypotheses: list = field(default_factory=list)   # the tags of the named hypotheses that the proof takes
+    parts: list = field(default_factory=list)        # (label, Lean name) of each part, for a result proved in parts
 
 
 @dataclass
@@ -100,7 +105,8 @@ class Map:
             tag = str(y.get("tag") or os.path.basename(p)[:-5])
             m.nodes[tag] = Node(tag, str(y.get("kind") or ""), str(y.get("title") or ""),
                                 str(lean.get("statement") or ""), str(lean.get("proof") or ""),
-                                [str(h) for h in y.get("hypotheses") or []])
+                                [str(h) for h in y.get("hypotheses") or []],
+                                [(str(q.get("part") or ""), str(q.get("proof") or "")) for q in lean.get("parts") or []])
         for p in sorted(glob.glob(os.path.join(root, "papers", "*.yaml"))):
             y = yaml.safe_load(read(p)) or {}
             key = str(y.get("key") or os.path.basename(p)[:-5])
@@ -117,6 +123,12 @@ class Map:
 
     def status(self, tag: str) -> str:
         n = self.nodes.get(tag)
+        if n is not None and self.records is not None and not n.statement and n.parts:
+            if any(name not in self.records for _, name in n.parts):
+                return "planned"
+            if all(_sound(self.records[name]) for _, name in n.parts):
+                return "proved-mod" if n.hypotheses else "proved"
+            return "stated"
         if n is None or self.records is None or not n.statement or n.statement not in self.records:
             return "planned"
         rec = self.records[n.statement]
