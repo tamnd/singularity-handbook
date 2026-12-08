@@ -142,7 +142,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Corollary 7.4.3 | SG0V10070P | `Singularity.LinkPoint.isInducing_idealNorm_support_le` | proved |
 | Corollary 7.4.5 | SG0V10070R | `Singularity.LinkPoint.exists_finite_cover` | proved |
 | Theorem 7.5.3 | SG0V10070V | `Singularity.SncLinkTheorem` | stated |
-| Proposition 7.5.4 | SG0V10070W | `Singularity.ToricLink` | stated |
+| Proposition 7.5.4 | SG0V10070W | none | missing |
 | Theorem 7.5.5 | SG0V10070X | `Singularity.SncLinkDeformationRetract` | stated |
 | Theorem 7.6.3 | SG0V100710 | none | missing |
 | Proposition 7.6.4 | SG0V100711 | `Singularity.LinkPoint.range_reduction` | proved from named hypotheses |
@@ -227,11 +227,11 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Lemma 13.2.5 | SG0V10130G | `Singularity.Monomialization.hasLM_of_oneModel` | proved |
 | Proposition 13.3.2 | SG0V10130J | none | missing |
 | Lemma 13.3.3 | SG0V10130K | `Singularity.Monomialization.IsRegularLocalChart.standardEtalePresentation` | proved |
-| Proposition 13.3.4 | SG0V10130M | none | missing |
+| Proposition 13.3.4 | SG0V10130M | `Singularity.Monomialization.isMonomialChart_rootChart` | proved |
 | Lemma 13.3.5 | SG0V10130N | `Singularity.Monomialization.hasLM_adjoinOne_of_hasLM` | proved |
 | Lemma 13.3.6 | SG0V10130P | `Singularity.Monomialization.IsRegularLocalChart.logDual`, `Singularity.Monomialization.IsRegularLocalChart.eq_logDual` | proved |
-| Theorem 13.3.7 | SG0V10130Q | `Singularity.Monomialization.HenselizationInvariance` | stated |
-| Proposition 13.4.2 | SG0V10130S | none | missing |
+| Theorem 13.3.7 | SG0V10130Q | `Singularity.Monomialization.HenselizationInvariance`, `Singularity.Monomialization.henselizationInvariance` | proved |
+| Proposition 13.4.2 | SG0V10130S | `Singularity.Monomialization.exists_isNormalForm` | proved |
 | Theorem 13.4.3 | SG0V10130T | `Singularity.Monomialization.GeneralizedStability` | stated |
 | Corollary 13.4.4 | SG0V10130V | `Singularity.Monomialization.IsNormalForm.henselizationIn_gaussTower_eq` | proved from named hypotheses |
 | Theorem 13.4.5 | SG0V10130W | `Singularity.Monomialization.lm_of_corank_eq_zero` | proved from named hypotheses |
@@ -294,7 +294,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Theorem 17.3.2 | SG0V10170J | `Singularity.Monomialization.resolvingChartsExist_of_statements` | proved |
 | Proposition 17.3.4 | SG0V10170Y | `Singularity.Monomialization.exists_isResolvingChart_of_hasLM` | proved |
 | Corollary 17.3.5 | SG0V10170Z | `Singularity.Monomialization.statementOIn_of_lmInDim_succ` | proved |
-| Theorem 17.4.1 | SG0V10170K | `Singularity.Monomialization.oneVariableProperty_of_statementO_X` | proved from named hypotheses |
+| Theorem 17.4.1 | SG0V10170K | `Singularity.Monomialization.oneVariableProperty_of_statementO_X` | proved |
 | Corollary 17.4.2 | SG0V10170M | none | missing |
 | Theorem 17.5.1 | SG0V10170N | none | missing |
 | Corollary 17.5.2 | SG0V10170P | none | missing |
@@ -396,17 +396,17 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 4 | 22 | 3 | 3 | 0 | 16 |
 | 5 | 15 | 6 | 0 | 1 | 8 |
 | 6 | 27 | 2 | 1 | 0 | 24 |
-| 7 | 24 | 12 | 3 | 4 | 5 |
+| 7 | 24 | 12 | 3 | 3 | 6 |
 | 8 | 13 | 2 | 1 | 0 | 10 |
 | 9 | 18 | 2 | 8 | 1 | 7 |
 | 10 | 14 | 10 | 0 | 0 | 4 |
 | 11 | 11 | 3 | 1 | 0 | 7 |
 | 12 | 11 | 2 | 4 | 1 | 4 |
-| 13 | 23 | 9 | 3 | 2 | 9 |
+| 13 | 23 | 12 | 3 | 1 | 7 |
 | 14 | 12 | 2 | 0 | 0 | 10 |
 | 15 | 16 | 16 | 0 | 0 | 0 |
 | 16 | 12 | 12 | 0 | 0 | 0 |
-| 17 | 23 | 13 | 1 | 1 | 8 |
+| 17 | 23 | 14 | 0 | 1 | 8 |
 | 18 | 13 | 7 | 0 | 0 | 6 |
 | 19 | 10 | 2 | 0 | 0 | 8 |
 | 20 | 16 | 10 | 2 | 0 | 4 |
@@ -415,4 +415,4 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 23 | 15 | 6 | 3 | 0 | 6 |
 | 24 | 11 | 3 | 0 | 4 | 4 |
 | 25 | 3 | 0 | 1 | 0 | 2 |
-| all | 369 | 134 | 42 | 18 | 175 |
+| all | 369 | 138 | 41 | 16 | 174 |

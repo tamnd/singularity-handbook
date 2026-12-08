@@ -42,7 +42,7 @@ In particular condition (i) does not depend on the $p$-basis.
 
 Node: SG0V10170R · Lean: none
 
-Lean: the equivalence of forms (i), (v) and (vi) of part (a), relative to a subfield $k$ with a finite $p$-basis of $K$ over $k$, is `Singularity.isThick_tfae`, and in the absolute form, over a perfect subfield $k$, it is `Singularity.Monomialization.isAbsolutelyThick_tfae`. The forms about the completion and part (b) are not in Lean.
+Lean: part (a), all six forms, is `Singularity.Monomialization.isAbsolutelyThick_tfae_completion`, for a finite $p$-basis of $K$ over a perfect subfield such as $\mathbb F_p$. Forms (i), (v) and (vi) are also `Singularity.Monomialization.isAbsolutelyThick_tfae`, and relative to any subfield `Singularity.isThick_tfae`. Part (b) is not in Lean.
 
 For perfect $k$, part (a) is Theorem 16.4.2 for function fields over $k$, and part (b) is the case of transcendence degree $1$ of Proposition 16.4.3. Over imperfect $k$ the forms (v) and (vi) must be read with the absolute $p$-basis and absolute derivations; with derivations over $k$ they would say less.
 
