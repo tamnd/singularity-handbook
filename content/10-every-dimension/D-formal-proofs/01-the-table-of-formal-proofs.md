@@ -67,18 +67,18 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 4.2.5 | SG0V10040A | none | missing |
 | Theorem 4.2.6 | SG0000000X | `Singularity.ZariskiRiemann.compactSpace` | proved |
 | Theorem 4.3.2 | SG0V10040C | none | missing |
-| Theorem 4.3.3 | SG0V10040D | none | missing |
+| Theorem 4.3.3 | SG0V10040D | `Singularity.localUniformization_abhyankar` | stated |
 | Theorem 4.4.3 | SG0V10040F | none | missing |
 | Theorem 4.4.4 | SG0V10040G | `Singularity.Monomialization.exists_defect_eq_pow_of_isHenselian` | proved from named hypotheses |
 | Proposition 4.4.5 | SG0V10040H | `Singularity.Monomialization.defect_mul` | proved |
 | Lemma 4.4.7 | SG0V10040P | `Singularity.Monomialization.exists_basis_valuation_sum_eq` | proved |
 | Corollary 4.4.8 | SG0V10040J | `Singularity.Monomialization.exists_forall_valuation_sub_le_of_isDefectlessExtension` | proved |
 | Theorem 4.5.3 | SG0V10040M | none | missing |
-| Corollary 4.5.4 | SG0V10040N | none | missing |
+| Corollary 4.5.4 | SG0V10040N | `Singularity.Monomialization.IsTame.finrank_eq` | proved from named hypotheses |
 | Corollary 4.5.5 | SG0V10040G | `Singularity.Monomialization.exists_defect_eq_pow_of_isHenselian` | proved from named hypotheses |
 | Theorem 4.6.4 | SG0V10040V | none | missing |
 | Corollary 4.6.5 | SG0V10040W | `Singularity.Monomialization.exists_isMaximalImmediateExtension` | proved from named hypotheses |
-| Proposition 4.6.7 | SG0V10040X | none | missing |
+| Proposition 4.6.7 | SG0V10040X | `Singularity.Monomialization.IsAlgebraicallyMaximal.isHenselian`, `Singularity.Monomialization.IsDefectless.isAlgebraicallyMaximal` | proved from named hypotheses |
 | Theorem 4.7.3 | SG0V100410 | none | missing |
 | Proposition 4.7.4 | SG0V100411 | none | missing |
 | Proposition 4.7.5 | SG0V100412 | none | missing |
@@ -130,7 +130,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 7.1.6 | SG0V100705 | `Singularity.BethPoint.exists_idealNorm_eq` | proved |
 | Theorem 7.2.3 | SG0V100708 | none | missing |
 | Theorem 7.2.4 | SG0V100709 | `Singularity.gaussNorm_mul_of_isGaussRestricted` | proved |
-| Proposition 7.2.5 | SG0V10070A | none | missing |
+| Proposition 7.2.5 | SG0V10070A | `Singularity.apply_le_monomialNorm`, `Singularity.monomialNorm_algebraMap` | proved |
 | Proposition 7.2.6 | SG0V10070B | none | missing |
 | Proposition 7.3.4 | SG0V10070F | `Singularity.BethPoint.topology_eq_induced` | proved |
 | Theorem 7.3.5 | SG0V10070G | `Singularity.LinkPoint.comapHomeomorph` | proved |
@@ -144,7 +144,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Theorem 7.5.3 | SG0V10070V | `Singularity.SncLinkTheorem` | stated |
 | Proposition 7.5.4 | SG0V10070W | none | missing |
 | Theorem 7.5.5 | SG0V10070X | `Singularity.SncLinkDeformationRetract` | stated |
-| Theorem 7.6.3 | SG0V100710 | none | missing |
+| Theorem 7.6.3 | SG0V100710 | `Singularity.IsPair.link_of_isBlowup`, `Singularity.IsPair.link_of_isNormalizedBlowup` | proved |
 | Proposition 7.6.4 | SG0V100711 | `Singularity.LinkPoint.range_reduction` | proved from named hypotheses |
 | Proposition 7.6.5 | SG0V100712 | `Singularity.StratumBlowupSubdivides` | stated |
 | Proposition 7.6.6 | SG0V100713 | `Singularity.IsPair.exists_iso_of_idealNorm_eq` | proved from named hypotheses |
@@ -298,7 +298,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Corollary 17.4.2 | SG0V10170M | none | missing |
 | Theorem 17.5.1 | SG0V10170N | none | missing |
 | Corollary 17.5.2 | SG0V10170P | none | missing |
-| Proposition 17.6.2 | SG0V10170R | none | missing |
+| Proposition 17.6.2 | SG0V10170R | `Singularity.Monomialization.isAbsolutelyThick_tfae_completion`, `Singularity.Monomialization.Curve.isAbsolutelyThick_of_trdeg_eq_one` | proved |
 | Theorem 17.6.3 | SG0V10170S | none | missing |
 | Corollary 17.6.4 | SG0V10170T | none | missing |
 | Lemma 18.2.3 | SG0V101803 | `Singularity.map_eq_C_of_perfectRing` | proved |
@@ -311,7 +311,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Lemma 18.3.8 | SG0V10180E | `Singularity.IsApproximateFlow.frobeniusTwist` | proved |
 | Proposition 18.4.1 | SG0V10180H | `Singularity.HasseSchmidtMap.leadingDerivation_ne_zero` | proved |
 | Corollary 18.4.2 | SG0V10180J | none | missing |
-| Proposition 18.4.4 | SG0V10170R | none | missing |
+| Proposition 18.4.4 | SG0V10170R | `Singularity.Monomialization.isAbsolutelyThick_tfae_completion`, `Singularity.Monomialization.Curve.isAbsolutelyThick_of_trdeg_eq_one` | proved |
 | Proposition 18.4.5 | SG0V10180K | none | missing |
 | Proposition 18.5.4 | SG0V10180N | `Singularity.HasseSchmidtMap.hasseSchmidt_extend_artinSchreier` | proved |
 | Proposition 19.1.2 | SG0V101902 | `Singularity.ApproximateAdditiveFlowFFiniteInDim.perfect` | proved |
@@ -393,10 +393,10 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 1 | 18 | 4 | 2 | 3 | 9 |
 | 2 | 4 | 0 | 0 | 0 | 4 |
 | 3 | 22 | 4 | 0 | 1 | 17 |
-| 4 | 22 | 5 | 3 | 0 | 14 |
+| 4 | 22 | 5 | 5 | 1 | 11 |
 | 5 | 15 | 6 | 0 | 1 | 8 |
 | 6 | 27 | 2 | 1 | 0 | 24 |
-| 7 | 24 | 12 | 3 | 3 | 6 |
+| 7 | 24 | 14 | 3 | 3 | 4 |
 | 8 | 13 | 2 | 1 | 0 | 10 |
 | 9 | 18 | 2 | 8 | 1 | 7 |
 | 10 | 14 | 10 | 0 | 0 | 4 |
@@ -406,8 +406,8 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 14 | 12 | 4 | 0 | 0 | 8 |
 | 15 | 16 | 16 | 0 | 0 | 0 |
 | 16 | 12 | 12 | 0 | 0 | 0 |
-| 17 | 23 | 14 | 0 | 1 | 8 |
-| 18 | 13 | 7 | 0 | 0 | 6 |
+| 17 | 23 | 15 | 0 | 1 | 7 |
+| 18 | 13 | 8 | 0 | 0 | 5 |
 | 19 | 10 | 2 | 0 | 0 | 8 |
 | 20 | 16 | 10 | 2 | 0 | 4 |
 | 21 | 5 | 3 | 2 | 0 | 0 |
@@ -415,4 +415,4 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 23 | 15 | 6 | 3 | 0 | 6 |
 | 24 | 11 | 3 | 0 | 4 | 4 |
 | 25 | 3 | 0 | 1 | 0 | 2 |
-| all | 369 | 144 | 41 | 16 | 168 |
+| all | 369 | 148 | 43 | 17 | 161 |
