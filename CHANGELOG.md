@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.15] - 2026-12-08
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.9. Lemmas 14.1.3 and 15.4.4 and Proposition 23.2.9 are proved in Lean, and Theorems 17.3.2 and 17.4.1 no longer take Lemma 15.4.4(a) as a hypothesis. Worked example 23.2.8 has a map node, partial in Lean. The Lean lines of 6.2.1, 6.2.7, 6.2.9, 6.2.10, 9.1.4, 9.3.5, 12.3.1, 13.2.3, 13.2.4, 17.6.2 and 18.4.4 name the new partial Lean results; these results stay highlighted.
+
 ## [0.15.14] - 2026-12-08
 
 ### Added
