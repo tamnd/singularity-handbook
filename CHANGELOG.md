@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.44] - 2026-12-09
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.39. Definitions 7.6.1 (for pi nonzero at the generic point of E) and 8.3.1 are proved. Proposition 20.2.4 is proved modulo the cited Kaplansky uniqueness theorem (A.4.15) and conjugation theorem (A.4.8), which now has its own node; Lemma 21.1.7 notes that it applies to the model under the same inputs. Theorem 4.5.3 is stated in Lean as a cited result. Definition 6.4.2 and Proposition 7.5.4 note the toric variety of a regular fan and stay partial.
+
 ## [0.15.43] - 2026-12-09
 
 ### Changed
