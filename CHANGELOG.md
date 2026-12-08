@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.40] - 2026-12-08
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.35. Theorem 7.2.4, the Gauss lemma, is proved on the ring of restricted power series and not only for polynomials, Proposition 7.3.6 is proved with A.1.16 as a named input, its part (1) now on all of $X^{\mathrm{an}}$, and Definitions 7.2.2 and 11.1.10 are in Lean. Definition 7.6.2 is shown as proved with the relation $\operatorname{red}_W = q \circ \operatorname{red}_{W'}$. Definition 7.6.1 says that Lean proves that $w_E$ is the only point of the link with its centre, but not that $w_E$ is a point of the link. Example 19.2.8 now has $\delta(v) = 1$ in Lean, and the Lean lines of Question 8.4.3, Example 21.2.2 and Proposition 23.3.5 record the new results.
+
 ## [0.15.39] - 2026-12-08
 
 ### Changed
