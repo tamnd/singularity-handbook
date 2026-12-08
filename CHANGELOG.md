@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.25] - 2026-12-08
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.19. Theorem 4.4.4, Ostrowski's lemma, is proved from the parts of Theorem 4.5.3 that its proof uses, which Lean states as a named input and does not prove. Proposition 4.4.5 and Lemma 17.2.1 are proved. Definition 4.5.2 is marked partial, since Lean defines only the ramification group and field. Theorems 6.2.8 and 9.1.4, Propositions 9.2.2, 9.2.5 and 13.3.4, and Example 18.3.9 record more steps and stay partial.
+
 ## [0.15.24] - 2026-12-08
 
 ### Changed
