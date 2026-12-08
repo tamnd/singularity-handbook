@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.42] - 2026-12-09
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.37. Lemma 4.4.7, Corollary 4.4.8, Proposition 11.3.3 (with the book's bound), Proposition 13.3.2 (condition (H3) in both directions), Lemma 14.3.4 and Proposition 14.3.5 are proved; Proposition 14.3.5 no longer rests on a named input. Definition 11.1.10 now carries the bound of m(A) by n(A) + j(A). Theorem 5.2.5(b) is assembled in Lean from two named inputs, which the Lean line of Proposition 20.2.4 also records together with its part (b); part (b) of Proposition 13.1.10 is in Lean. These three stay partial.
+
 ## [0.15.41] - 2026-12-09
 
 ### Changed
