@@ -196,7 +196,9 @@ If $(a_\rho)$ is of algebraic type, let $q$ be monic of least degree for it. The
 $$\operatorname{trdeg}_FK = \dim_{\mathbb Q}\bigl((|K^\times|/|F^\times|) \otimes \mathbb Q\bigr) + \operatorname{trdeg}_{\kappa_F}\kappa_K.$$
 Then $K$ is defectless.
 
-*Reference:* [Kuh10, Theorem 1.1]. *Used in:* Theorem 13.4.3; Sections 2.3, 13.4, 16.1, 18.4, 24.6 and 25.1.
+Lean: stated as `Singularity.Monomialization.GeneralizedStability`, which is not proved. No result of the book or of Lean uses it: the case that the book needs is Theorem 13.4.3, which is proved.
+
+*Reference:* [Kuh10, Theorem 1.1]. *Used in:* no proof; it is quoted in the remark after Theorem 13.4.3 and in Sections 2.3 and 16.1.
 
 **A.4.18 (reduction to rank one).** Let $k$ be a field and $n \ge 0$. If every valuation ring of rank one over $k$ of every function field over $k$ of transcendence degree at most $n$ has local uniformization, then so does every valuation ring over $k$ of every such function field. The same holds with local uniformization replaced by local uniformization with monomial data, in the hypothesis and in the conclusion.
 
