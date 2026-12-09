@@ -24,7 +24,7 @@ The table sorts the main results of the book into three kinds. A result is *prov
 | $\mathrm{OB}_n(k)$ and monomial principalization from property (R) at valuative points | proved under $\mathrm P_n(k)$ | Theorem 8.5.1 |
 | Statement P: axiom (V5) and Questions 11.3.4, 11.3.5, 11.4.2, 11.4.6, 11.4.7, 11.4.9 | open | Section 11.2, Problem 25.2.3 |
 | Property (R) at every valuative point from $\mathrm M_n(k)$, $\mathrm F_n(k)$, $\mathrm C_n(k)$ | open (Question 8.4.3); its first step, the torus reduction, is proved | Section 8.4, Lemma 8.4.4, Problem 25.2.3 |
-| Statement M for Abhyankar valuations over perfect fields | proved, citing A.4.17 | Theorems 13.4.5 and 13.1.11 |
+| Statement M for Abhyankar valuations over perfect fields | proved | Theorems 13.4.5 and 13.1.11 |
 | Statement M in transcendence degree at most $2$ | proved over every F-finite field, citing A.7.1 and A.7.2(a) in transcendence degree $2$ | Propositions 22.3.1 and 22.3.2 |
 | Local monomialization in transcendence degree at most $2$ | proved over perfect fields, citing A.7.1 and A.7.2(a) | Proposition 22.3.4 |
 | Statements O and X from local monomialization one transcendence degree higher | proved over perfect fields; circular inside the induction of Chapter 14 | Corollary 17.3.5, Remark 17.3.6 |

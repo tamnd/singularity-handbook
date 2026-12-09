@@ -232,7 +232,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Lemma 13.3.6 | SG0V10130P | `Singularity.Monomialization.IsRegularLocalChart.logDual`, `Singularity.Monomialization.IsRegularLocalChart.eq_logDual` | proved |
 | Theorem 13.3.7 | SG0V10130Q | `Singularity.Monomialization.HenselizationInvariance`, `Singularity.Monomialization.henselizationInvariance` | proved |
 | Proposition 13.4.2 | SG0V10130S | `Singularity.Monomialization.exists_isNormalForm` | proved |
-| Theorem 13.4.3 | SG0V10130T | `Singularity.Monomialization.GeneralizedStability` | stated |
+| Theorem 13.4.3 | SG0V10130T | `Singularity.Monomialization.mem_henselizationIn_gaussTower` | proved |
 | Corollary 13.4.4 | SG0V10130V | `Singularity.Monomialization.IsNormalForm.henselizationIn_gaussTower_eq` | proved |
 | Theorem 13.4.5 | SG0V10130W | `Singularity.Monomialization.lm_of_corank_eq_zero` | proved |
 | Proposition 13.5.1 | SG0V10130X | `Singularity.Monomialization.valuation_composite` | proved |
@@ -402,7 +402,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 10 | 14 | 14 | 0 | 0 | 0 | 0 |
 | 11 | 11 | 9 | 1 | 1 | 0 | 0 |
 | 12 | 11 | 7 | 3 | 0 | 1 | 0 |
-| 13 | 23 | 20 | 0 | 2 | 1 | 0 |
+| 13 | 23 | 21 | 0 | 2 | 0 | 0 |
 | 14 | 12 | 12 | 0 | 0 | 0 | 0 |
 | 15 | 16 | 16 | 0 | 0 | 0 | 0 |
 | 16 | 12 | 12 | 0 | 0 | 0 | 0 |
@@ -415,7 +415,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 23 | 15 | 13 | 2 | 0 | 0 | 0 |
 | 24 | 11 | 5 | 0 | 0 | 6 | 0 |
 | 25 | 3 | 1 | 2 | 0 | 0 | 0 |
-| all | 369 | 292 | 41 | 15 | 21 | 0 |
+| all | 369 | 293 | 41 | 15 | 20 | 0 |
 
 []{#v10-app-d-named-hypotheses}**Table D.1.3 (named hypotheses).**
 
