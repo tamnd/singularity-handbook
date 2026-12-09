@@ -114,9 +114,9 @@ Proposition 3.2.5 recovers, over a perfect field, the classical fact that functi
 
 **Lemma 3.2.6 (separable algebraic extensions).** Let $L/M$ be a separable algebraic extension of fields of characteristic $p$. Then $M$ and $L^p$ are linearly disjoint over $M^p$, $L = L^p(M)$, and every $p$-basis of $M$ is a $p$-basis of $L$. In particular $\operatorname{pdeg}L = \operatorname{pdeg}M$ and $L/M$ is separable in the sense of Definition 3.2.2.
 
-Node: SG0V10030A · Lean: none
+Node: SG0V10030A · Lean: in parts, below
 
-Lean: only `Singularity.pDegree_eq_of_isSeparable` and, for a finite p-basis, `Singularity.IsPBasis.image_of_isSeparable_bot`.
+Lean: the linear disjointness, which is separability in the sense of Definition 3.2.2, is `Singularity.preservesPIndep_iff_isTranscendentalSeparable`, $L = L^p(M)$ is `Singularity.Algebra.pSubring_eq_top_of_isSeparable`, the claim on $p$-bases, finite or not, is `Singularity.IsPBasisSet.image_of_isSeparable`, and $\operatorname{pdeg}L = \operatorname{pdeg}M$ is `Singularity.pDegree_eq_of_isSeparable`.
 
 *Proof.* Fix an algebraic closure $\Omega$ of $L$. Its Frobenius is an automorphism, and its inverse carries $M^p, M, L^p$ onto $M, M^{1/p}, L$. So it suffices to show that $M^{1/p}$ and $L$ are linearly disjoint over $M$, that is, that every family in $L$ linearly independent over $M$ stays independent over $M^{1/p}$. A finite family lies in a finite subextension, which is $M(\theta)$ for some $\theta$ by the primitive element theorem for separable extensions, so it suffices that $1, \theta, \dots, \theta^{r-1}$ stay independent over $M^{1/p}$, where $r = [M(\theta) : M]$. Let $g$ be the minimal polynomial of $\theta$ over $M$, and let $g_1 \in M^{1/p}[T]$ be the monic minimal polynomial of $\theta$ over $M^{1/p}$, a factor of $g$. The coefficients of $g_1$ are polynomials in roots of $g$, so they are separable over $M$; they also lie in $M^{1/p}$, so they are purely inseparable over $M$. An element that is both is a root of its minimal polynomial $T^{p^f} - c$ (Proposition 3.1.4(d)), which is separable only when $f = 0$, so it lies in $M$. Hence $g_1 \in M[T]$, so $g_1 = g$ and $[M^{1/p}(\theta) : M^{1/p}] = r$, as required.
 

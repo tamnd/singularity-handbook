@@ -36,7 +36,7 @@ Recall from the Remark after Definition 11.1.9 the absolute form of global prope
 
 Node: SG0V101202 · Lean: `Singularity.LinkFrame.exists_logRegular_model_of_trivialFrame`
 
-Lean: over any field, for the trivial frame on a normal integral variety, from A.1.16, `Singularity.DominatingDVR`, which Lean proves.
+Lean: over any field, for the trivial frame on a normal integral variety.
 
 *Proof.* Step 1 (control of the unit ideal). The unit ideal $\mathcal O$ is stable. The absolute form of global property (R) with $J = \mathcal O$ gives a stable ideal $I$ with $I \rhd_w \mathcal O$ for every $w \in \mathcal L(A)$. By Definition 9.2.3, or Proposition 9.2.5(4), this says that the centre on $Y_I$ of every point $w$ of the link is a log regular local ring for $\pi$.
 
@@ -69,7 +69,7 @@ $$V(J_3) \subseteq V(J_1) \cup p(V(J_2)). \tag{12.1.1}$$
 
 Node: SG0V101204 · Lean: `Singularity.HasGlobalRTrivialFrames.exists_isNormalizedBlowup_regular`
 
-Lean: over any field, with A.1.16, `Singularity.DominatingDVR`, which Lean proves, and the cited input Theorem 12.1.3, `Singularity.ToricResolutionOfLogRegular`, as hypotheses. Step 1 for one trivial frame is `Singularity.LinkFrame.exists_toric_model_of_trivialFrame`, Steps 1 and 2 on one component are `Singularity.TrivialFramesHaveGlobalR.exists_isBlowup_toric`, glued by `Singularity.exists_isBlowup_sigma`, and Step 2 for a normal variety is also `Singularity.IsNormalizedBlowup.exists_comp_of_support_subset`.
+Lean: over any field, with the cited input Theorem 12.1.3, `Singularity.ToricResolutionOfLogRegular`, as a hypothesis. Step 1 for one trivial frame is `Singularity.LinkFrame.exists_toric_model_of_trivialFrame`, Steps 1 and 2 on one component are `Singularity.TrivialFramesHaveGlobalR.exists_isBlowup_toric`, glued by `Singularity.exists_isBlowup_sigma`, and Step 2 for a normal variety is also `Singularity.IsNormalizedBlowup.exists_comp_of_support_subset`.
 
 *Proof.* Step 1 (the log regular model). For each trivial frame $A_i$, Proposition 12.1.2 gives a stable ideal $I_i$ on $X_{1,i}$. Let $I$ be the ideal on $X_1$ equal to $I_i$ on $X_{1,i}$. Then $V(I) \subseteq V(\pi)$, and $Y = X_{1,I} = \operatorname{Bl}^\nu_I X_1$ is log regular for $\pi$ along $V(\pi\mathcal O_Y)$ and regular elsewhere. Its connected components are integral, being normal and connected. Theorem 12.1.3 applied to $Y$ gives an ideal $I'$ on $Y$ with $V(I') \subseteq V(\pi\mathcal O_Y)$ such that $Y' = \operatorname{Bl}^\nu_{I'} Y$ is regular and $V(\pi\mathcal O_{Y'})_{\mathrm{red}}$ is an snc divisor.
 
