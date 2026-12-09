@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.117] - 2026-12-10
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.131. Example 7.6.7 is in Lean in full, with the divisorial points of part (2) and their centres. Part (a) of Appendix A.7.2, embedded resolution of curves on regular surfaces, is proved in Lean for integral varieties over a field, so A.7.2 moves to partial, with part (b) still cited; Propositions 22.3.2 and 22.3.4 and Corollary 22.3.5 keep A.7.1 as a cited input, so their status does not change. Appendix D now counts 300 of the 369 results as proved, 43 as proved from named hypotheses, 9 as partial and 17 as stated.
+
 ## [0.15.116] - 2026-12-10
 
 ### Changed
