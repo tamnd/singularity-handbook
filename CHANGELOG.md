@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.85] - 2026-12-09
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.97. Example 17.2.5 is complete in Lean: the derivation dual to $y$ is unbounded for every $f$, not only for coefficients in $\mathbb F_p$. Example 9.3.4 and Example 9.3.9 get Lean lines for their toric computations, Example 2.5.1 has Steps 1 to 4 and 6 (Step 1 over every field of characteristic 2), Example 16.5.5 has the Frobenius barycentre of step 3 and the count of step 4, the dependent row of Figure 16.1.1 is complete, and Proposition 4.2.5 has the scheme of a proper model of Zariski and Samuel. Appendix D still counts 259 proved, 61 proved from named hypotheses, 24 partial and 25 stated, out of 369.
+
 ## [0.15.84] - 2026-12-09
 
 ### Changed
