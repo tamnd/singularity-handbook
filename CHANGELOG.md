@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.86] - 2026-12-09
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.98. Proposition 4.2.4 is proved in Lean: on the blowup scheme the valuation has exactly one centre, it lies in the chart of index $i$ exactly when $v(g_i)$ is the minimum, and its local ring is the localization of that chart. The covering half of Proposition 6.4.4(6) is proved, so the isomorphism over the regular locus in Theorem 24.3.1 and Corollary 6.5.4 no longer assumes it, and the projectivity rests only on Corollary 6.5.4(2). Fact 2 of Example 16.1.2 is proved for an algebraically closed field, and Example 16.1.5 has Steps 1 to 3 from fact 4. Appendix D now counts 260 proved, 61 proved from named hypotheses, 23 partial and 25 stated, out of 369.
+
 ## [0.15.85] - 2026-12-09
 
 ### Changed
