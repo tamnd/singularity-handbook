@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.74] - 2026-12-09
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.81, v0.11.82 and v0.11.83. Theorems 3.2.3 and 3.2.4, Lemma 9.1.6 and Proposition 12.2.6 are proved; Theorem 3.2.4(a) is in Lean for a p-basis of any cardinality, and Proposition 12.2.6 no longer takes Lemma 12.2.2 as a hypothesis. Corollary 8.5.2 is proved from named hypotheses (A.3.2, Proposition 9.1.2 and Theorem 12.1.3), and Proposition 6.2.11 from Proposition 6.1.9 and A.2.3. Theorems 1.5.6, 1.5.7, 24.5.3 and 24.5.4 are stated in Lean. Theorems 6.3.5 and 24.3.1 and Proposition 19.3.3 get Lean lines and are partial. Appendix A.6.5 is proved for locally Noetherian schemes, so it is no longer a hypothesis of Theorem 1.6.6 or of the results of Chapter 23; it stays partial. In Proposition 9.3.7 the remark after the proof is in Lean, and the proposition stays partial. Proposition 6.4.4 gets normality and the dimension in part 3, Example 16.5.5 gets the chart of step 9, and Section 11.3, Examples 13.4.7, 13.5.6 and 21.1.9, Worked example 20.4.6 and Remark 21.1.6 get updated Lean lines.
+
 ## [0.15.73] - 2026-12-09
 
 ### Changed
