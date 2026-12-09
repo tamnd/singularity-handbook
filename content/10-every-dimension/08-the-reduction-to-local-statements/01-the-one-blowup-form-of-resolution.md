@@ -35,7 +35,7 @@ The word *simple* refers to the components. Suppose that $D$ is snc at $x \in D$
 
 Node: SG0V100801 · Lean: none
 
-Lean: part 1 on a scheme locally of finite type over a field. There are sections $z$ near $x$ and an open neighbourhood $U$ of $x$ on which they give the snc condition at every point, `Singularity.exists_forall_isRegularSystemOfParameters_of_isSncAt`; the set of points where $D$ is snc is open, `Singularity.isOpen_setOf_isSncAt`, $D$ is an snc divisor on $U$, `Singularity.isSncDivisor_comap_ι`, and its components are regular, `Singularity.exists_isOpen_isRegularScheme_subscheme`, through `Singularity.isRegularScheme_subscheme_of_isSncDivisor`. Lean finds the sections in the proof; that the given $z_1,\dots,z_r$ serve is not in Lean. Part 2 is `Singularity.existsUnique_span_prod_pow_of_isSncAt`, below.
+Lean: part 1 on a scheme locally of finite type over a field. For the given $z_1,\dots,z_r$ there are sections near $x$ with these germs and an open neighbourhood $U$ of $x$ on which they give the snc condition at every point, `Singularity.exists_forall_isRegularSystemOfParameters_of_eq_span_prod`, with `Singularity.exists_forall_isRegularSystemOfParameters_of_isSncAt` and `Singularity.exists_isOpen_forall_isSncAt`; the set of points where $D$ is snc is open, `Singularity.isOpen_setOf_isSncAt`, $D$ is an snc divisor on $U$, `Singularity.isSncDivisor_comap_ι`, and its components are regular, `Singularity.exists_isOpen_isRegularScheme_subscheme`, through `Singularity.isRegularScheme_subscheme_of_isSncDivisor`. Part 2 is `Singularity.existsUnique_span_prod_pow_of_isSncAt`, below.
 
 Node: SG0V100802 · Lean: `Singularity.existsUnique_span_prod_pow_of_isSncAt`
 

@@ -87,7 +87,7 @@ For an snc pair we can now compare the skeleta of $X$ and of the blowup of a str
 
 Node: SG0V100712 · Lean: `Singularity.StratumBlowupSubdivides`
 
-Lean: stated, not proved. The local computation of the proof on a chart of the blowup of $S$ is `Singularity.exists_isRegularSystemOfParameters_stratumChartCoord`: at a prime of the chart, the local ring is regular, and those of $z_1$, the $z_j/z_1$ and the $z_i$ with $i > s$ that lie in the prime are part of one regular system of parameters. The star subdivision of the cells is not stated.
+Lean: stated, not proved. The local computation of the proof on a chart of the blowup of $S$ is `Singularity.exists_isRegularSystemOfParameters_stratumChartCoord`: at a prime of the chart, the local ring is regular, and those of $z_1$, the $z_j/z_1$ and the $z_i$ with $i > s$ that lie in the prime are part of one regular system of parameters. The local rings of the blowup are local rings of its charts $R[I/z_j]$, `Singularity.IsBlowup.exists_isLocalization_stalk`. The star subdivision of the cells is not stated.
 
 Here $\Phi'$ and $\Delta'$ denote the cells of $W$, and $r_X$, $r_W$ the two retractions.
 
