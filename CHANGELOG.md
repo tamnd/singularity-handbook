@@ -4,6 +4,16 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.103] - 2026-12-10
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.116. Theorem 13.4.3 is now the case of Kuhlmann's generalized stability theorem that the book needs, that the henselization of a monomial field has no proper immediate algebraic extension, and it is proved, from Volume 9, Proposition 13.7.3; Kuhlmann's theorem in full stays only as Appendix A.4.17, which no proof uses, and Chapter 13 now cites only Theorem 13.5.2. The rank one case of Theorem 4.3.3 over a perfect field is proved (Remark 13.4.6). Example 15.3.8 is in Lean in full, Example 7.6.1(1) and the new vertex of Example 7.6.7(1) are in Lean, and Remark 2.5.3 now has the valid locus equal to $C$ and not open. Appendix D now counts 293 of the 369 results as proved, 41 as proved from named hypotheses, 15 as partial and 20 as stated.
+
+### Fixed
+
+- Volume 10: the consequence for schemes in Appendix A.6.3 was false as stated, with only $X$ locally Noetherian. It now assumes that $X_K$ is locally Noetherian too, and a remark gives the counterexample $K = K_0(x_1, x_2, \dots)$, $X = \operatorname{Spec}K$. The book uses A.6.3 only for $X$ of finite type, where the new hypothesis holds, so no other result changes.
+
 ## [0.15.102] - 2026-12-10
 
 ### Changed
