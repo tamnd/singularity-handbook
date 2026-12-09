@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.91] - 2026-12-09
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.103. Theorem 7.5.3 is proved in Lean, including the continuity of the retraction, so Appendix D marks it proved. Part 3 of Corollary 6.5.4 is in Lean for every sequence of star subdivisions: the isomorphism over the regular locus is proved, and the single blowup rests only on part 2 for one star subdivision. The corollary stays partial. Part 6 of Proposition 6.4.4 is in Lean at a point, and the Lean line now says that the book uses the proposition only over a field; part 7 for cones that are not regular is still missing. Proposition 6.2.9(3) is in Lean for quasi-excellent schemes, from Theorem 6.2.4 as a named statement. Lemma 11.1.2(1) and the directness of the sum are proved for the semi-invariants of a torus coaction. For Proposition 4.2.5, the relation of the scheme models is the relation of the book, and these scheme models are now in the main line of the formalization. In Chapter 16 the dependent regime and the immediacy of Example 16.6.5 no longer take fact 2 of Example 16.1.2 as a hypothesis. Volume 9 cites the moved name of Lemma 12.4.11(1). Appendix D now counts 261 proved, 62 proved from named hypotheses, 21 partial and 25 stated, out of 369.
+
 ## [0.15.90] - 2026-12-09
 
 ### Changed
