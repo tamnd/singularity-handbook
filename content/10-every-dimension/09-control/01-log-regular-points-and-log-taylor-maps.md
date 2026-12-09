@@ -42,7 +42,7 @@ The basic facts about log regular rings are due to Kato, who works with log stru
 
 (c) Let $R = \mathcal O_{W,x}$ be log regular for $\pi$ with chart $(Q, e)$, let $\mathfrak a$ be a coherent ideal on a neighbourhood of $x$ that is generated at $x$ by boundary sections, and let $R'$ be the local ring of a point of the normalized blowup $\operatorname{Bl}^\nu_{\mathfrak a}W$ lying over $x$. Then $R'$ is log regular for $\pi R'$, every boundary section of $R'$ has the form $u\,e^c$ with $u \in R'^\times$ and $c \in Q^{\mathrm{gp}}$, and $R'$ is a localization of the subring $R[e^c : c \in Q^{\mathrm{gp}},\ e^c \in R']$ of $K$.
 
-Node: SG0V100902 · Lean: none
+Node: SG0V100902 · Lean: in parts, below
 
 Lean: the openness of the log regular locus in part (a) is `Singularity.isOpen_logRegularLocus`, with the cited input A.3.2 as the hypothesis `Singularity.KatoChartNear`. Part (b) is `Singularity.IsLogRegular.isDomain_isIntegrallyClosed_isCohenMacaulay`, for a Noetherian local ring of characteristic $p$, and at the points of $W$ `Singularity.isDomain_isIntegrallyClosed_isCohenMacaulay_of_isLogRegularAt`: that a log regular local ring is a normal domain is proved, and the Cohen-Macaulay part rests on the cited input `Singularity.KatoLogRegularNormal` [Kat94, (4.1)], a hypothesis. Part (c), which the book cites as A.3.3, is stated as `Singularity.KatoLogRefinement`, a cited input of Theorem 12.3.1 that Lean does not prove.
 
