@@ -207,9 +207,9 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 12.1.2 | SG0V101202 | `Singularity.LinkFrame.exists_logRegular_model_of_trivialFrame` | proved |
 | Theorem 12.1.3 | SG0V101203 | `Singularity.ToricResolutionOfLogRegular` | stated |
 | Proposition 12.1.4 | SG0V101204 | `Singularity.HasGlobalRTrivialFrames.exists_isNormalizedBlowup_regular` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
-| Lemma 12.2.1 | SG0V101205 | `Singularity.OneBlowup.conductor_eq_map_conductor`, `Singularity.OneBlowup.ideal_conductorSheaf`, `Singularity.OneBlowup.le_comap_conductorSheaf_iff`, `Singularity.OneBlowup.support_conductorSheaf_subset`, `Singularity.OneBlowup.exists_pow_le_conductorSheaf` | partial |
+| Lemma 12.2.1 | SG0V101205 | `Singularity.OneBlowup.ideal_conductorSheaf`, `Singularity.OneBlowup.le_comap_conductorSheaf_iff`, `Singularity.OneBlowup.mem_support_conductorSheaf_iff`, `Singularity.OneBlowup.exists_pow_le_conductorSheaf` | proved |
 | Lemma 12.2.2 | SG0V101206 | `Singularity.IsNormalizedBlowup.exists_isBlowup_integralClosurePowSheaf` | proved |
-| Lemma 12.2.4 | SG0V101207 | `Singularity.OneBlowup.isBlowup_comp_map`, `Singularity.OneBlowup.support_map_of_isProper` | partial |
+| Lemma 12.2.4 | SG0V101207 | `Singularity.IsNormalization.isBlowup_comp_map` | proved |
 | Lemma 12.2.5 | SG0V101208 | `Singularity.IsBlowup.of_mul` | proved |
 | Proposition 12.2.6 | SG0V101209 | `Singularity.OneBlowup.strongResolution_of_resolution_X1` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
 | Theorem 12.3.1 | SG0V10120A | `Singularity.HasGlobalRTrivialFrames.oneBlowupMonomial` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
@@ -312,7 +312,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 18.4.1 | SG0V10180H | `Singularity.HasseSchmidtMap.leadingDerivation_ne_zero` | proved |
 | Corollary 18.4.2 | SG0V10180J | `Singularity.IsApproximateFlow.leadingDerivation_spec` | proved |
 | Proposition 18.4.4 | SG0V10170R | `Singularity.Monomialization.isAbsolutelyThick_tfae_completion`, `Singularity.Monomialization.Curve.isAbsolutelyThick_of_trdeg_eq_one` | proved |
-| Proposition 18.4.5 | SG0V10180K | `Singularity.Monomialization.ratRank_eq_one_of_residueTrdeg_add_one_eq`, `Singularity.Monomialization.exists_absVal_zpow_of_residueTrdeg_add_one_eq`, `Singularity.Monomialization.isThickValuation_of_residueTrdeg_add_one_eq`, `Singularity.Monomialization.hasBoundedDerivations_of_residueTrdeg_add_one_eq` | partial |
+| Proposition 18.4.5 | SG0V10180K | `Singularity.Monomialization.Divisorial.exists_uniformizer_of_residueTrdeg_add_one_eq`, `Singularity.Monomialization.Divisorial.isAbsolutelyThick_of_residueTrdeg_add_one_eq` | partial |
 | Proposition 18.5.4 | SG0V10180N | `Singularity.HasseSchmidtMap.hasseSchmidt_extend_artinSchreier` | proved |
 | Proposition 19.1.2 | SG0V101902 | `Singularity.ApproximateAdditiveFlowFFiniteInDim.perfect` | proved |
 | Proposition 19.2.1 | SG0V101903 | `Singularity.approximateAdditiveFlowFFiniteInDim_one` | proved |
@@ -401,7 +401,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 9 | 18 | 3 | 11 | 3 | 1 | 0 |
 | 10 | 14 | 11 | 0 | 3 | 0 | 0 |
 | 11 | 11 | 7 | 1 | 3 | 0 | 0 |
-| 12 | 11 | 4 | 3 | 3 | 1 | 0 |
+| 12 | 11 | 6 | 3 | 1 | 1 | 0 |
 | 13 | 23 | 16 | 4 | 1 | 2 | 0 |
 | 14 | 12 | 7 | 3 | 2 | 0 | 0 |
 | 15 | 16 | 16 | 0 | 0 | 0 | 0 |
@@ -415,7 +415,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 23 | 15 | 7 | 6 | 2 | 0 | 0 |
 | 24 | 11 | 3 | 0 | 1 | 4 | 3 |
 | 25 | 3 | 1 | 1 | 1 | 0 | 0 |
-| all | 369 | 213 | 61 | 68 | 19 | 8 |
+| all | 369 | 215 | 61 | 66 | 19 | 8 |
 
 []{#v10-app-d-named-hypotheses}**Table D.1.3 (named hypotheses).**
 
