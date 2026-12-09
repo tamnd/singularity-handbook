@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.76] - 2026-12-09
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.85. Proposition 18.4.5 is proved for a valuation with any value group, so every result of Chapter 18 is proved. Corollary 8.1.7 is proved from OB_n(k) alone. Propositions 6.1.4 and 6.1.6 are proved for every scheme, with the blowup given by its universal property. Theorem 6.1.3 gets the existence of the blowup over an affine base and stays partial, since Lean has the blowup only for X locally Noetherian or affine. Lemma 12.2.5 gets a Lean line for every scheme, and Example 16.5.5 gets the resolving chart of step 9, while steps 2 to 4 are still not in Lean.
+
 ## [0.15.75] - 2026-12-09
 
 ### Changed
