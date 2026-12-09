@@ -141,12 +141,12 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Lemma 7.4.2 | SG0V10070N | `Singularity.isClosed_range_coe_boundedSeminorm`, `Singularity.isCompact_range_coe_boundedSeminorm`, `Singularity.isClosed_affineNormalizedLink`, `Singularity.isCompact_affineNormalizedLink`, `Singularity.t2Space_affineNormalizedLink`, `Singularity.BethPoint.isEmbedding_sectionValue_top`, `Singularity.BethPoint.range_sectionValue_top`, `Singularity.LinkPoint.isEmbedding_sectionValue_top`, `Singularity.LinkPoint.range_sectionValue_top` | proved |
 | Corollary 7.4.3 | SG0V10070P | `Singularity.LinkPoint.isInducing_idealNorm_support_le` | proved |
 | Corollary 7.4.5 | SG0V10070R | `Singularity.LinkPoint.exists_finite_cover` | proved |
-| Theorem 7.5.3 | SG0V10070V | `Singularity.LinkPoint.exists_isMonomialAt_of_isStratumPoint`, `Singularity.LinkPoint.exists_isClosedEmbedding_stratumSimplex`, `Singularity.LinkPoint.eq_of_isMonomialAt_of_isStratumPoint`, `Singularity.LinkPoint.existsUnique_of_mem_skeleton`, `Singularity.LinkPoint.isClosed_skeleton`, `Singularity.LinkPoint.IsRetraction.eq_of_mem_skeleton`, `Singularity.LinkPoint.continuous_of_isRetraction`, `Singularity.LinkPoint.IsRetraction.exists_specializes_le`, `Singularity.LinkPoint.IsRetraction.eq_of_linearIndependent` | proved |
+| Theorem 7.5.3 | SG0V10070V | `Singularity.LinkPoint.exists_isMonomialAt_of_isStratumPoint`, `Singularity.LinkPoint.exists_isClosedEmbedding_stratumSimplex`, `Singularity.LinkPoint.eq_of_isMonomialAt_of_isStratumPoint`, `Singularity.LinkPoint.existsUnique_of_mem_skeleton`, `Singularity.LinkPoint.isClosed_skeleton`, `Singularity.LinkPoint.exists_homeomorph_dualComplex`, `Singularity.LinkPoint.IsRetraction.eq_of_mem_skeleton`, `Singularity.LinkPoint.continuous_of_isRetraction`, `Singularity.LinkPoint.IsRetraction.exists_specializes_le`, `Singularity.LinkPoint.IsRetraction.eq_of_linearIndependent` | proved |
 | Proposition 7.5.4 | SG0V10070W | `Singularity.toricLink`, `Singularity.toricResolution` | proved |
 | Theorem 7.5.5 | SG0V10070X | `Singularity.SncLinkDeformationRetract` | stated |
 | Theorem 7.6.3 | SG0V100710 | `Singularity.IsPair.link_of_isBlowup`, `Singularity.IsPair.link_of_isNormalizedBlowup` | proved |
 | Proposition 7.6.4 | SG0V100711 | `Singularity.LinkPoint.range_reduction` | proved |
-| Proposition 7.6.5 | SG0V100712 | `Singularity.StratumBlowupSubdivides` | stated |
+| Proposition 7.6.5 | SG0V100712 | `Singularity.IsBlowup.stratumBlowup_part_one` | partial |
 | Proposition 7.6.6 | SG0V100713 | `Singularity.IsPair.exists_iso_of_idealNorm_eq` | proved |
 | Lemma 8.1.2 | SG0V100801 | `Singularity.exists_isOpen_isSncDivisor_of_eq_span_prod` | proved |
 | Proposition 8.1.4 | SG0V100805 | `Singularity.IsBlowup.isLocallyProjective`, `Singularity.IsStrongResolutionOfPair.consequences`, `Singularity.IsStrongResolutionOfPair.birationalOver` | proved |
@@ -233,8 +233,8 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Theorem 13.3.7 | SG0V10130Q | `Singularity.Monomialization.HenselizationInvariance`, `Singularity.Monomialization.henselizationInvariance` | proved |
 | Proposition 13.4.2 | SG0V10130S | `Singularity.Monomialization.exists_isNormalForm` | proved |
 | Theorem 13.4.3 | SG0V10130T | `Singularity.Monomialization.GeneralizedStability` | stated |
-| Corollary 13.4.4 | SG0V10130V | `Singularity.Monomialization.IsNormalForm.henselizationIn_gaussTower_eq` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
-| Theorem 13.4.5 | SG0V10130W | `Singularity.Monomialization.lm_of_corank_eq_zero` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
+| Corollary 13.4.4 | SG0V10130V | `Singularity.Monomialization.IsNormalForm.henselizationIn_gaussTower_eq` | proved |
+| Theorem 13.4.5 | SG0V10130W | `Singularity.Monomialization.lm_of_corank_eq_zero` | proved |
 | Proposition 13.5.1 | SG0V10130X | `Singularity.Monomialization.valuation_composite` | proved |
 | Theorem 13.5.2 | SG0V10130Y | `Singularity.Monomialization.ReductionToRankOne` | stated |
 | Corollary 13.5.3 | SG0V10130Z | `Singularity.Monomialization.localUniformization_of_lm` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
@@ -248,8 +248,8 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Lemma 14.3.4 | SG0V10140C | `Singularity.Monomialization.IsTerminalPair.exists_isState` | proved |
 | Proposition 14.3.5 | SG0V10140D | `Singularity.Monomialization.hasLM_iff_hasLM_adjoinOne` | proved |
 | Theorem 14.4.1 | SG0V10140E | `Singularity.Monomialization.lm_of_corankZero_oneVariable_terminal`, `Singularity.Monomialization.exists_hasLM_of_lmInDim` | proved |
-| Corollary 14.4.2 | SG0V10140F | `Singularity.Monomialization.lm_and_exists_hasLM_of_oneVariable_terminal` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
-| Corollary 14.4.3 | SG0V10140G | `Singularity.Monomialization.lmInDim_one`, `Singularity.Monomialization.exists_hasLM_of_trdeg_le_one` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
+| Corollary 14.4.2 | SG0V10140F | `Singularity.Monomialization.lm_and_exists_hasLM_of_oneVariable_terminal` | proved |
+| Corollary 14.4.3 | SG0V10140G | `Singularity.Monomialization.lmInDim_one`, `Singularity.Monomialization.exists_hasLM_of_trdeg_le_one` | proved |
 | Lemma 15.1.3 | SG0V101503 | `Singularity.Monomialization.IsState.disc_henselizationIn` | proved |
 | Lemma 15.1.4 | SG0V101504 | `Singularity.Monomialization.measure_wellFounded` | proved |
 | Proposition 15.1.5 | SG0V101505 | `Singularity.Monomialization.IsState.adjoin_algebraic` | proved |
@@ -295,12 +295,12 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 17.3.4 | SG0V10170Y | `Singularity.Monomialization.exists_isResolvingChart_of_hasLM` | proved |
 | Corollary 17.3.5 | SG0V10170Z | `Singularity.Monomialization.statementOIn_of_lmInDim_succ` | proved |
 | Theorem 17.4.1 | SG0V10170K | `Singularity.Monomialization.oneVariableProperty_of_statementO_X` | proved |
-| Corollary 17.4.2 | SG0V10170M | `Singularity.Monomialization.lm_and_exists_hasLM_of_statements` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
-| Theorem 17.5.1 | SG0V10170N | `Singularity.Monomialization.monomializationRatRank_of_perfect` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
+| Corollary 17.4.2 | SG0V10170M | `Singularity.Monomialization.lm_and_exists_hasLM_of_statements` | proved |
+| Theorem 17.5.1 | SG0V10170N | `Singularity.Monomialization.monomializationRatRank_of_perfect` | proved |
 | Corollary 17.5.2 | SG0V10170P | `Singularity.Monomialization.localUniformization_of_perfect`, `Singularity.Monomialization.localUniformization_of_perfect_of_reductionToRankOne` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
 | Proposition 17.6.2 | SG0V10170R | `Singularity.Monomialization.isAbsolutelyThick_tfae_completion`, `Singularity.Monomialization.Curve.isAbsolutelyThick_of_trdeg_eq_one` | proved |
 | Theorem 17.6.3 | SG0V10170S | `Singularity.Monomialization.monomializationRatRank_shift` | proved |
-| Corollary 17.6.4 | SG0V10170T | `Singularity.Monomialization.monomializationRatRank_of_finiteType_over_perfect` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
+| Corollary 17.6.4 | SG0V10170T | `Singularity.Monomialization.monomializationRatRank_of_finiteType_over_perfect` | proved |
 | Lemma 18.2.3 | SG0V101803 | `Singularity.map_eq_C_of_perfectRing` | proved |
 | Theorem 18.2.4 | SG0V101804 | `Singularity.IsPBasisSet.existsUnique_ringHom_mvPowerSeries` | proved |
 | Corollary 18.2.6 | SG0V101806 | `Singularity.IsRingPBasis.taylor_comp`, `Singularity.HasseSchmidtMap.isIterative_of_isRingPBasis`, `Singularity.IsRingPBasis.coeff_single_taylor_eq_derivationBasis` | proved |
@@ -337,9 +337,9 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Theorem 20.4.1 | SG0V10200Q | `Singularity.Charts.hasLMWith_gaussExtension` | proved |
 | Proposition 20.4.2 | SG0V101308 | `Singularity.Monomialization.hasLM_of_isTranscendenceBasis` | proved |
 | Proposition 20.4.3 | SG0V10200R | `Singularity.Charts.HasLMAtAllEmbeddings.image` | proved |
-| Proposition 20.4.4 | SG0V10200S | `Singularity.Charts.corankZero_model_etale` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
-| Proposition 20.4.5 | SG0V10200T | `Singularity.Charts.hasLMAtAllEmbeddings_of_statements` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
-| Proposition 20.4.7 | SG0V10200V | `Singularity.Charts.Chart.Dominates.logJacobian_mem`, `Singularity.Charts.Chart.Dominates.absVal_det_le_one`, `Singularity.Charts.Chart.Dominates.absVal_det_eq_one`, `Singularity.Charts.isFull_of_corank_eq_zero` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
+| Proposition 20.4.4 | SG0V10200S | `Singularity.Charts.corankZero_model_etale` | proved |
+| Proposition 20.4.5 | SG0V10200T | `Singularity.Charts.hasLMAtAllEmbeddings_of_statements` | proved |
+| Proposition 20.4.7 | SG0V10200V | `Singularity.Charts.Chart.Dominates.logJacobian_mem`, `Singularity.Charts.Chart.Dominates.absVal_det_le_one`, `Singularity.Charts.Chart.Dominates.absVal_det_eq_one`, `Singularity.Charts.isFull_of_corank_eq_zero` | proved |
 | Proposition 21.1.3 | SG0V102103 | `Singularity.StableChartFFiniteInDim.perfect` | proved |
 | Corollary 21.1.5 | SG0V102104 | `Singularity.Charts.radius_pos_of_stableChartOver` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
 | Lemma 21.1.7 | SG0V102105 | `Singularity.Charts.IsGenericFlow.exists_extend` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
@@ -396,26 +396,26 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 4 | 22 | 19 | 0 | 2 | 1 | 0 |
 | 5 | 15 | 15 | 0 | 0 | 0 | 0 |
 | 6 | 27 | 16 | 1 | 6 | 4 | 0 |
-| 7 | 24 | 22 | 0 | 0 | 2 | 0 |
+| 7 | 24 | 22 | 0 | 1 | 1 | 0 |
 | 8 | 13 | 10 | 3 | 0 | 0 | 0 |
 | 9 | 18 | 12 | 5 | 1 | 0 | 0 |
 | 10 | 14 | 14 | 0 | 0 | 0 | 0 |
 | 11 | 11 | 9 | 1 | 1 | 0 | 0 |
 | 12 | 11 | 7 | 3 | 0 | 1 | 0 |
-| 13 | 23 | 18 | 3 | 0 | 2 | 0 |
-| 14 | 12 | 10 | 2 | 0 | 0 | 0 |
+| 13 | 23 | 20 | 1 | 0 | 2 | 0 |
+| 14 | 12 | 12 | 0 | 0 | 0 | 0 |
 | 15 | 16 | 16 | 0 | 0 | 0 | 0 |
 | 16 | 12 | 12 | 0 | 0 | 0 | 0 |
-| 17 | 23 | 18 | 5 | 0 | 0 | 0 |
+| 17 | 23 | 21 | 2 | 0 | 0 | 0 |
 | 18 | 13 | 13 | 0 | 0 | 0 | 0 |
 | 19 | 10 | 10 | 0 | 0 | 0 | 0 |
-| 20 | 16 | 13 | 3 | 0 | 0 | 0 |
+| 20 | 16 | 16 | 0 | 0 | 0 | 0 |
 | 21 | 5 | 3 | 2 | 0 | 0 | 0 |
 | 22 | 11 | 1 | 10 | 0 | 0 | 0 |
 | 23 | 15 | 13 | 2 | 0 | 0 | 0 |
 | 24 | 11 | 5 | 0 | 0 | 6 | 0 |
 | 25 | 3 | 1 | 2 | 0 | 0 | 0 |
-| all | 369 | 288 | 46 | 12 | 23 | 0 |
+| all | 369 | 298 | 36 | 13 | 22 | 0 |
 
 []{#v10-app-d-named-hypotheses}**Table D.1.3 (named hypotheses).**
 
@@ -438,31 +438,21 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 12.1.4 | Theorem 12.1.3 |
 | Theorem 12.3.1 | A.3.2, Proposition 9.1.2, Theorem 12.1.3 |
 | Lemma 12.3.2 | A.3.2, Proposition 9.1.2 |
-| Corollary 13.4.4 | Theorem 13.4.3 |
-| Theorem 13.4.5 | Theorem 13.4.3 |
 | Corollary 13.5.3 | Theorem 13.5.2 |
-| Corollary 14.4.2 | Theorem 13.4.3 |
-| Corollary 14.4.3 | Theorem 13.4.3 |
 | Corollary 17.2.14 | A.7.1, A.7.2, A.7.3 |
-| Corollary 17.4.2 | Theorem 13.4.3 |
-| Theorem 17.5.1 | Theorem 13.4.3 |
-| Corollary 17.5.2 | Theorem 13.4.3, Theorem 13.5.2 |
-| Corollary 17.6.4 | Theorem 13.4.3 |
-| Proposition 20.4.4 | Theorem 13.4.3 |
-| Proposition 20.4.5 | Theorem 13.4.3 |
-| Proposition 20.4.7 | Theorem 13.4.3 |
+| Corollary 17.5.2 | Theorem 13.5.2 |
 | Corollary 21.1.5 | Statement C (open) |
 | Lemma 21.1.7 | Proposition 20.2.4 |
 | Theorem 22.1.1 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Proposition 9.1.2, Theorem 12.1.3 |
-| Theorem 22.1.3 | Statement 16.5.6 (open), Statement 16.6.4 (open), Statement 17.2.9 (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Proposition 9.1.2, Theorem 12.1.3, Theorem 13.4.3 |
-| Theorem 22.1.4 | Statement 16.5.6 (open), Statement 16.6.4 (open), Statement 17.2.9 (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Proposition 9.1.2, Theorem 12.1.3, Theorem 13.4.3 |
+| Theorem 22.1.3 | Statement 16.5.6 (open), Statement 16.6.4 (open), Statement 17.2.9 (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Proposition 9.1.2, Theorem 12.1.3 |
+| Theorem 22.1.4 | Statement 16.5.6 (open), Statement 16.6.4 (open), Statement 17.2.9 (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Proposition 9.1.2, Theorem 12.1.3 |
 | Corollary 22.2.1 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Proposition 9.1.2, Theorem 12.1.3 |
 | Corollary 22.2.2 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Proposition 9.1.2, Theorem 12.1.3 |
 | Corollary 22.2.3 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Proposition 9.1.2, Theorem 12.1.3 |
 | Corollary 22.2.5 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Proposition 9.1.2, Theorem 12.1.3 |
 | Proposition 22.3.2 | A.7.1, A.7.2 |
-| Proposition 22.3.4 | A.7.1, A.7.2, Theorem 13.4.3 |
-| Corollary 22.3.5 | A.7.1, A.7.2, Theorem 13.4.3 |
+| Proposition 22.3.4 | A.7.1, A.7.2 |
+| Corollary 22.3.5 | A.7.1, A.7.2 |
 | Theorem 23.2.2 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Proposition 9.1.2, Theorem 12.1.3 |
 | Proposition 23.3.5 | A.6.8, A.6.9 |
 | Corollary 25.1.1 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Proposition 9.1.2, Theorem 12.1.3, A.2.7 |
