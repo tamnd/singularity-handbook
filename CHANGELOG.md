@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.106] - 2026-12-10
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.119. Part (a) of Theorem 4.5.3 is now proved in Lean: the residue extension is normal and G modulo the inertia group is its automorphism group. Parts (b) to (d) stay open, so the result stays partial. Steps towards Proposition 6.1.9 over a general base, Proposition 6.3.7(4) and Appendix A.1.19 are recorded in the map. Appendix D still counts 293 of the 369 results as proved, 43 as proved from named hypotheses, 14 as partial and 19 as stated.
+
 ## [0.15.105] - 2026-12-10
 
 ### Changed
