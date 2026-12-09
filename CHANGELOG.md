@@ -4,6 +4,13 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.80] - 2026-12-09
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.91 and v0.11.92. Theorem 3.3.4, Theorem 17.6.3 and Theorem 19.2.6 are proved, Theorem 3.3.4 and Theorem 19.2.6 in parts. Proposition 13.1.10, Theorem 17.5.1, Corollary 17.5.2 and Corollary 17.6.4 are proved from named hypotheses. The Lean lines of 2.5.2, 4.2.4, 6.5.4 and 7.5.3 are updated, and new Lean lines follow Example 14.1.8 and Figure 16.1.1. Appendix D now counts 253 proved, 62 proved from named hypotheses, 29 partial and 25 stated, out of 369.
+- Volume 10: the Introduction, the preface, the status in Section 1.6, Section 25.1 and the notes of Chapter 22 now name Question 25.2.4 next to Question 8.4.3. Statements O, X and T give Statement M only over perfect fields and over fields finitely generated over a perfect field. Over the other F-finite fields, Statement M in transcendence degree at least 3 is Question 25.2.4, which is open.
+
 ## [0.15.79] - 2026-12-09
 
 ### Changed
