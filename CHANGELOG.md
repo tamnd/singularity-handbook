@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.95] - 2026-12-10
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.108. The Lean note of Lemma 8.1.2 now gives part 1 for the given $z_1, \dots, z_r$. Proposition 6.4.6 records part 2, the normalized blowup $\mathrm{Bl}^\nu_I U_\sigma = X_{\Sigma_I}$, over a field; the node stays partial, since the book states part 2 over a domain. Proposition 7.6.5 now cites the local rings of a blowup as local rings of its charts; the statement stays open. Appendix D still counts 271 of the 369 results as proved, 54 as proved from named hypotheses, 20 as partial and 24 as stated.
+
 ## [0.15.94] - 2026-12-10
 
 ### Changed
