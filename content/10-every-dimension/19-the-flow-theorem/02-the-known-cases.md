@@ -92,7 +92,7 @@ The next theorem is the transfer between ground fields announced in Remark 19.1.
 
 Node: SG0V101907 · Lean: `Singularity.ApproximateAdditiveFlowOver.shift`
 
-Lean: `Singularity.ApproximateAdditiveFlowOver.shift`, for any field $F$.
+Lean: `Singularity.ApproximateAdditiveFlowOver.shift`, for any field $F$, with Statement F over $F$ as its hypothesis.
 
 *Proof.* By Theorem 3.2.4(c) and Proposition 3.2.5, $k$ is F-finite with $\operatorname{pdeg}k = r$, so $\mathrm F_m(k)$ makes sense. Let $K/k$ be a function field with $\operatorname{trdeg}_kK \le m$ and $v$ a valuation of $K$ as in Statement F over $k$: nontrivial, of rank one, trivial on $k$, thick, and with $\operatorname{rr}(v) + \operatorname{trdeg}_k\kappa_v < \operatorname{trdeg}_kK$. We check the hypotheses of Statement F over $F$.
 
