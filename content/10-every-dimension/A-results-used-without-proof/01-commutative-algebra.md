@@ -16,7 +16,7 @@ Rings are commutative and Noetherian unless the contrary is said, and $p$ is a p
 
 **A.1.2 (Kunz's excellence theorem).** Every F-finite Noetherian ring of characteristic $p$ is excellent.
 
-Lean: stated as the named input `Singularity.Algebra.KunzExcellence` (Theorem 3.4.5). Two consequences that the book draws from it are proved: openness of the regular locus, through J-2, `Singularity.Algebra.isJ2_of_isFFinite`, and finiteness of normalization, since an F-finite Noetherian ring of characteristic $p$ is a Nagata ring, `Singularity.Algebra.isNagataRing_of_isFFinite`. The G-ring and universally catenary parts are not proved.
+Lean: proved, as Theorem 3.4.5, `Singularity.Algebra.kunzExcellence`, so this is no longer a cited input of the Lean proofs: an F-finite Noetherian ring of characteristic $p$ is excellent, `Singularity.Algebra.isExcellent_of_isFFinite`, with no cited input. The book still cites [Kunz76] for it.
 
 *Reference:* [Kunz76, Theorem 2.5]. *Used in:* Theorem 3.4.5; Sections 3.4, 6.2 and 22.1, and through A.1.7 wherever the regular locus or the normalization of a scheme of finite type over an F-finite field or ring is used.
 
