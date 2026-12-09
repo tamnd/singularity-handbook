@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.90] - 2026-12-09
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.102. Part 1 of Corollary 6.5.4 is proved in full in Lean, including the snc boundary. In part 2, the normal fan of $I'_\sigma$ is in Lean, and the toric morphism of a sequence of star subdivisions is projective, assuming part 2 for one star subdivision. The corollary stays partial. The snc boundary of Theorem 24.3.1 no longer assumes Proposition 6.4.4(7), so the theorem rests only on Corollary 6.5.4(2). Proposition 6.4.4(7) is in Lean for regular cones. Theorem 6.4.5 now has the second claim of part 1 in the face form, and part 2 over a field; part 3 is still missing. The Lean lines of Proposition 2.5.2 (the centres $q_j$ on $X_1$), Proposition 7.5.4 (Step 1 with properness proved) and Proposition 4.2.5 (a proper scheme is the scheme of a proper model of Zariski and Samuel) are extended. Appendix D still counts 260 proved, 62 proved from named hypotheses, 22 partial and 25 stated, out of 369.
+
 ## [0.15.89] - 2026-12-09
 
 ### Changed
