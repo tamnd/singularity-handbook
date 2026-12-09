@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.66] - 2026-12-09
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.72. Lemma 23.1.2 and Propositions 3.4.2 and 6.1.7 are proved in parts. Theorem 6.2.8(1) now holds in Lean for any integral, locally Noetherian scheme, Propositions 6.2.9(1) and 6.2.10(2) are in Lean, and all three stay partial. Corollary 6.5.4 gets a Lean line and is now partial, not missing, and Example 16.5.5 gets Lean lines for steps 1 to 3.
+
 ## [0.15.65] - 2026-12-09
 
 ### Changed
