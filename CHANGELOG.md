@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.62] - 2026-12-09
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.62. Proposition 3.5.4 is proved in parts, with its residue field, and Proposition 8.4.8 is proved in parts from Lemma 9.1.8. Propositions 6.4.4 and 24.7.1 get Lean lines and are now partial, not missing; in 24.7.1 Lean has proper, not projective, models. Corollary 6.2.7 has its first claim with discrete valuations, and Theorem 3.3.4 has all of part (c) for fields with finite p-bases; both stay partial, as do Propositions 2.5.2, where the identification of the two blowups is now proved, and 6.1.6, which cite the new results.
+
 ## [0.15.61] - 2026-12-09
 
 ### Changed
