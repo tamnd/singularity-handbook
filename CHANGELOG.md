@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.77] - 2026-12-09
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.86. Theorem 6.1.3 is proved for every scheme, with the blowup glued from its affine pieces and flat base change in general. Theorem 4.4.3 is proved, with the case of equality for a discrete valuation of rank one, so it no longer rests on a cited input. Proposition 9.3.7 is proved from named hypotheses, now that equivalent models are known to have the same Gauss point. Theorems 6.5.6 and 6.5.7 are stated in Lean as cited results in the form of the book. Theorem 7.2.3 gets dim S = #P and stays partial, only for part (1) for S; Proposition 14.1.4 gets (H7), and Proposition 6.4.6 gets Weyl's theorem on dual cones; both stay partial. The Lean lines of Propositions 6.1.4 and 6.1.6 no longer limit the existence of the blowup.
+
 ## [0.15.76] - 2026-12-09
 
 ### Changed
