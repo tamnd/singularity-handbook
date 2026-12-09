@@ -81,7 +81,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 4.6.7 | SG0V10040X | `Singularity.Monomialization.IsAlgebraicallyMaximal.isHenselian`, `Singularity.Monomialization.IsDefectless.isAlgebraicallyMaximal` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
 | Theorem 4.7.3 | SG0V100410 | `Singularity.Monomialization.IsArtinSchreierDefectExtension.tfae`, `Singularity.Monomialization.isDependentDefectExtension_of_pow_mem` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
 | Proposition 4.7.4 | SG0V100411 | `Singularity.Monomialization.IsArtinSchreierDefectExtension.isIndependentDefectExtension_of_perfectRing`, `Singularity.Monomialization.IsArtinSchreierDefectExtension.distanceCut_eq_Iio_of_perfectRing` | proved |
-| Proposition 4.7.5 | SG0V100412 | `Singularity.Monomialization.IsE3Datum`, `Singularity.Monomialization.IsE3Datum.hullVal_sub_le`, `Singularity.Monomialization.IsE3Datum.sub_partialSum_pow_sub`, `Singularity.Monomialization.IsE3Datum.hullVal_sub_partialSum`, `Singularity.Monomialization.IsE3Datum.hullVal_sub_neg`, `Singularity.Monomialization.IsE3Datum.distanceCut_eq`, `Singularity.Monomialization.IsE3Datum.isArtinSchreierDefectExtension`, `Singularity.Monomialization.IsE3Datum.isIndependentDefectExtension` | partial |
+| Proposition 4.7.5 | SG0V100412 | `Singularity.Monomialization.exists_e3` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
 | Lemma 5.1.3 | SG0V100503 | `Set.IsWF.add`, `Set.AddAntidiagonal.finite_of_isWF`, `Set.IsPWO.addSubmonoid_closure` | partial |
 | Theorem 5.1.4 | SG0V100504 | `Singularity.HahnField.addVal_single`, `Singularity.HahnField.residueEquiv`, `Singularity.HahnField.residueEquiv_symm_residue`, `Singularity.HahnField.leadingCoeffHom`, `Singularity.HahnField.leadingCoeffHom_apply` | proved |
 | Theorem 5.1.5 | SG0V100505 | `Singularity.HahnField.isMaximallyComplete_addVal`, `Singularity.Charts.exists_limit_absValSubgroup` | proved |
@@ -393,7 +393,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 1 | 18 | 6 | 3 | 4 | 3 | 2 |
 | 2 | 4 | 3 | 0 | 1 | 0 | 0 |
 | 3 | 22 | 13 | 0 | 8 | 1 | 0 |
-| 4 | 22 | 9 | 6 | 5 | 2 | 0 |
+| 4 | 22 | 9 | 7 | 4 | 2 | 0 |
 | 5 | 15 | 11 | 2 | 1 | 1 | 0 |
 | 6 | 27 | 10 | 0 | 14 | 1 | 2 |
 | 7 | 24 | 19 | 0 | 2 | 3 | 0 |
@@ -415,7 +415,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 23 | 15 | 7 | 6 | 2 | 0 | 0 |
 | 24 | 11 | 3 | 0 | 1 | 4 | 3 |
 | 25 | 3 | 1 | 1 | 1 | 0 | 0 |
-| all | 369 | 213 | 60 | 69 | 19 | 8 |
+| all | 369 | 213 | 61 | 68 | 19 | 8 |
 
 []{#v10-app-d-named-hypotheses}**Table D.1.3 (named hypotheses).**
 
@@ -430,6 +430,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Corollary 4.6.5 | A.4.14 |
 | Proposition 4.6.7 | Definition 4.5.1 |
 | Theorem 4.7.3 | Theorem 4.5.3 |
+| Proposition 4.7.5 | Theorem 4.5.3 |
 | Theorem 5.2.5 | Theorem 5.2.4, A.4.14, A.4.8 |
 | Theorem 5.3.7 | Theorem 5.2.4, A.4.8 |
 | Lemma 8.4.7 | Lemma 9.1.8 |
