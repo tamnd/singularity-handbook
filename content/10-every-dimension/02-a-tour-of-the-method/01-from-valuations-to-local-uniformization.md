@@ -58,7 +58,7 @@ The converse is the hard direction, and it is the subject of the rest of this se
 
 ### The patching problem
 
-Suppose that every valuation $v$ of $K$ has a local uniformization $X_v \to X$. Uniformization on $X_v$ is an open condition on $v$: if the centre of $v$ on $X_v$ is regular, then it lies in an affine open set $\operatorname{Spec}A_v \subseteq \operatorname{Reg}X_v$, and every valuation that contains $A_v$ has its centre in this open set, hence at a regular point. So the open sets $U_v = \{\mathcal O : A_v \subseteq \mathcal O\}$ cover $\operatorname{ZR}(K/k)$, and by quasi-compactness finitely many of them do. We are left with the following problem.
+Suppose that every valuation $v$ of $K$ has a local uniformization $X_v \to X$. Uniformization on $X_v$ is an open condition on $v$: if the centre of $v$ on $X_v$ is regular, then it lies in an affine open set $\operatorname{Spec}A_v \subseteq \operatorname{Reg}X_v$, and every valuation whose ring contains $A_v$ has its centre in this open set, hence at a regular point. So the open sets $U_v = \{\mathcal O : A_v \subseteq \mathcal O\}$ cover $\operatorname{ZR}(K/k)$, and by quasi-compactness finitely many of them do. We are left with the following problem.
 
 *The patching problem.* Given finitely many proper birational morphisms $X_1 \to X, \dots, X_m \to X$ and open sets $U_1, \dots, U_m$ covering $\operatorname{ZR}(K/k)$ such that every valuation in $U_i$ is uniformized on $X_i$, find one proper birational $Y \to X$ on which every valuation is uniformized.
 
