@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.79] - 2026-12-09
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.90. Lemma 12.3.2 is proved in the form of the book from the cited results A.3.2 and Proposition 9.1.2(c), and Corollary 17.4.2 is proved with both conclusions from named hypotheses. Theorem 1.3.5 is stated in Lean as cited results in its three forms, and Definition 1.2.4 gets a Lean line. Theorem 7.5.3 is partial, with the existence of the points Phi_S(alpha) for a regular system of parameters. Theorem 24.3.1 gets the regularity of X_Sigma' and stays partial. Example 14.1.9 gets a Lean line, and Proposition 6.4.4 gets the scheme form of part 4. A check of the partial and stated rows of Appendix D against Lean found no row newly proved, and corrects the Lean lines of Proposition 7.5.4 (what part (3) still lacks), Theorem 6.4.5 (the first sentence of part (2) and the toric morphism), Theorem 24.7.3 (its Lean statement) and Theorem 2.4.1 of Volume 9.
+
 ## [0.15.78] - 2026-12-09
 
 ### Changed
