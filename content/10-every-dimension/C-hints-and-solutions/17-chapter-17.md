@@ -59,7 +59,7 @@ For Example 17.2.6 take $C$ the algebraic closure of $k(x)$ in $\Omega$ and $T =
 *The polynomial.* With $A = k[x]$ we have $A_0 = k[x, y]$, and $y^2 - x^3 \in A_0$, so $P = Y^2 - x^3$. Its zeros $\pm x^{3/2}$ (one double zero $x^{3/2}$ if $p = 2$) are not equal to $y$, which is transcendental over $k(x)$, so $\mathrm{pot}(k(x), y, P) = 0$. Each zero has degree $2$ over $k(x)^h$, so $\mathrm{rds} = 4$ and $\mu = (0, 4)$. The first measure entry is $0$, and Step 1 of the proof of Theorem 17.3.2 gives the chart through Theorem 15.2.3. We write it down.
 
 *The chart.* The element of $k(x)$ closest to $y$ among $0, x$ is $x$, with $y - x = x^2 + h$ and $\lvert y - x\rvert = \lvert x\rvert^2$. Put
-$$\eta = \frac{y - x}{x^2} = 1 + \frac{h}{x^2}, \qquad C = (k[x, \eta]_{(x, \eta - 1)};\ x;\ \eta - 1;\ \emptyset).$$
+$$\eta = \frac{y - x}{x^2} = 1 + \frac{h}{x^2}, \qquad C = (k[x, \eta]_{(x, \eta - 1)};\ x;\ \eta - 1;\ ).$$
 Since $h \in x^4k[[x]]$, $\lvert\eta - 1\rvert = \lvert h\rvert/\lvert x\rvert^2 \le \lvert x\rvert^2 < 1$, so the valuation is centred at $(x, \eta - 1)$, and $\eta - 1 = h/x^2$ is transcendental over $k(x)$. As in Example 15.2.5, $C$ is a monomial chart of $K = k(x, \eta)$ with monomial denominators over $k[x, y]$, because $y = x + x^2\eta \in k[x, \eta]$. In $C$,
 $$y = x(1 + x\eta), \qquad y^2 - x^3 = x^2\big((1 + x\eta)^2 - x\big).$$
 The element $(1 + x\eta)^2 - x = 1 + 2x\eta + x^2\eta^2 - x$ lies in $k[x, \eta]$ and has residue $1$ at the centre, so it is a unit of $R_C$. Hence $P(y) = y^2 - x^3$ is a unit times $x^2$, and $C$ is a resolving chart for $(k(x), y, P; k[x], \emptyset)$. The computation holds for every $p$, including $p = 2$, where $2x\eta = 0$. $\square$

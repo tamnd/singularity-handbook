@@ -8,7 +8,7 @@ reviewed_by: []
 ---
 ## The hypotheses are needed
 
-Theorem 10.2.1 has many hypotheses, and this section shows that some of them cannot be dropped. Three examples are given. In each of them all the data of Definition 10.1.2 are present, all the axioms (V1) to (V5) hold, all but one of the remaining requirements hold, and the conclusion of the theorem fails. In the first, the space is not compact; in the second, P8 fails; in the third, P1 fails. For P2 and P4 to P7 we know no such example (Remark 10.5.4).
+Theorem 10.2.1 has many hypotheses, and this section shows that some of them cannot be dropped. Three examples are given. In each of them all the data of Definition 10.1.2 are present, all the axioms (V1) to (V5) hold, all but one of the remaining requirements hold, and the conclusion of the theorem fails. In the first, the space is not compact; in the second, P8 fails; in the third, P1 fails. For P2 to P7 we know no such example (Remark 10.5.4).
 
 In all three examples every model sees all log functions on one and the same set, its valid locus, so the axioms are easy to check. In each, the conclusion of the theorem fails for the following reason. Take $\alpha = \beta = 0$ and $x = -1$. Then the set $\{\alpha - \beta \le x\}$ is empty, so the hypothesis of Theorem 10.2.1 holds for every $s_0$. Let $\lambda$ be the log function named in the example. The theorem would give a model $s$ with $\mathrm{Vis}_s(\lambda) = L_\emptyset$, that is, a model valid everywhere, and there is none. In particular Corollary 10.2.2 fails as well.
 
@@ -61,6 +61,6 @@ P1 fails. Take $C = L_\emptyset$, $\psi = \lambda - 0$, $x = -7/4$, $y = -5/4$, 
 | 10.5.2 | yes | yes | $D = 2$ | fails at $0$ | fails |
 | 10.5.3 | yes | fails | $D = 1$ | yes | fails |
 
-In all three examples P2 and P4 to P7 hold, so the examples say nothing about these hypotheses.
+In all three examples P2 to P7 hold, P3 with the value of $D$ in the table, so the examples say nothing about these hypotheses.
 
 **Remark 10.5.4 (what is not known).** We do not know whether any one of the hypotheses P2 to P7 can be dropped from Theorem 10.2.1 when all the others are kept. P3 is used only to stop the induction of Section 10.4, through Lemma 10.3.1(b), and P2, P4, P5 and P6 only in Propositions 10.4.2 and 10.4.4, but this does not show that they are needed. The question concerns the abstract theorem only. For the link of a frame, Chapter 11 proves P3 directly (Proposition 11.3.3), takes P1 and P2 from Statement P (Questions 11.3.4 and 11.3.5), and obtains the other hypotheses from property (R) at points, from Statement P and from an induction over frames, so the application does not depend on the answer.
