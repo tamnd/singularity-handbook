@@ -46,7 +46,9 @@ Statement P enters through Theorem 11.2.4 and then Theorem 8.5.1; it is not need
 
 **Question 25.2.4 (Statement M over F-finite fields).** Let $k$ be an F-finite field of characteristic $p$ that is not finitely generated over any perfect subfield, for instance $k = \mathbb F_p((s))$, and let $n \ge 3$. Does $\mathrm M_n(k)$ hold?
 
-Node: SG0V102504 · Lean: none
+Node: SG0V102504 · Lean: `Singularity.QuestionMonomializationFFinite`
+
+Lean: `Singularity.QuestionMonomializationFFinite`, open. For $n \le 2$ it is `Singularity.questionMonomializationFFinite_of_le_two`, from Proposition 22.3.2. With Statements O, X and T over every perfect field, a positive answer gives Statement M over every F-finite field (Remark 17.6.5).
 
 For $n \le 2$ the answer is yes (Propositions 22.3.1 and 22.3.2). Over such a field neither Theorem 17.6.3 nor Theorem 19.2.5 applies, and Remark 17.6.5 says what a direct proof of Statement M would need. The question is open even under Statements O, X and T.
 

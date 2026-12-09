@@ -18,7 +18,7 @@ Over $k(x)$ with the $x$-adic valuation and $p \ne 2$, the polynomial $T^2 - (1 
 
 Node: SG0V10040K · Lean: `Singularity.Monomialization.IsHenselian`
 
-Lean: `Singularity.Monomialization.IsHenselian` and `Singularity.henselizationOver`. The cited properties of the henselization that Proposition 4.6.7(a) uses are the named input `Singularity.Monomialization.HenselizationProperties`, which is not proved.
+Lean: `Singularity.Monomialization.IsHenselian` and `Singularity.henselizationOver`. The properties of the henselization that Proposition 4.6.7(a) uses, an immediate henselian algebraic extension, are proved as `Singularity.Monomialization.exists_isImmediate_isHenselian`, through the henselization inside an algebraic closure.
 
 An algebraic extension $L$ of a henselian field $K$ is henselian: an extension of the valuation of $L$ to an algebraic extension $M$ of $L$ is an extension of $v$ to $M$, and there is only one. In particular the unique extension $w$ of $v$ to a finite extension $L$ is henselian, and the defect $d(L/K)$ of Definition 4.4.2 is always defined over a henselian field.
 
