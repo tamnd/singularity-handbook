@@ -18,7 +18,7 @@ The exercises of Section 5.6 are Exercises 5.6.1 to 5.6.16. We give full solutio
 $$
 \frac{1}{1 - t^{1/2} - t^{1/3}} = 1 + t^{1/3} + t^{1/2} + t^{2/3} + 2t^{5/6} + 2t + 3t^{7/6} + 4t^{4/3} + 5t^{3/2} + 7t^{5/3} + 9t^{11/6} + 12t^2 + \cdots,
 $$
-with the coefficients read in $k$. As a check against the binomial formula of Example 5.1.7, the solutions of $3i + 2j = 12$ are $(i, j) = (0, 6), (2, 3), (4, 0)$, and $\binom 66 + \binom 52 + \binom 44 = 1 + 10 + 1 = 12$. In characteristic $2$ the terms with even coefficient, at $t^{5/6}$, $t$, $t^{4/3}$, $t^{5/3}$ and $t^2$, disappear; in characteristic $3$ those at $t^{7/6}$, $t^{11/6}$ and $t^2$ do. $\square$
+with the coefficients read in $k$. As a check against the binomial formula of Example 5.1.7, the solutions of $3i + 2j = 12$ are $(i, j) = (0, 6), (2, 3), (4, 0)$, and $\binom 66 + \binom 52 + \binom 44 = 1 + 10 + 1 = 12$. In characteristic $2$ the terms with even coefficient, at $t^{5/6}$, $t$, $t^{4/3}$ and $t^2$, disappear; in characteristic $3$ those at $t^{7/6}$, $t^{11/6}$ and $t^2$ do. $\square$
 
 **Exercise 5.6.3.** *Hint.* The elements of $k((t^{\mathbb Q}))$ are the formal sums with well-ordered support (Definition 5.1.1). The set $\{1/p^i : i \ge 1\}$ has no least element, since $1/p^{i+1} < 1/p^i$. The set $\{-1/p^i : i \ge 1\}$ is increasing in $i$ with supremum $0$, and the least element of a nonempty subset is the one with the least index $i$; this is the support of $\vartheta$ in Example 5.1.7.
 
