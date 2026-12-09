@@ -168,6 +168,8 @@ In the coordinates $x, y$, when $q$ is the point $v = c$ with $c \in k^\times$, 
 
 (8) *Summary.* The link of E6 is the segment $\{w_a\}$ together with, over each rational $a \in [0, 1]$, a family of open sets $B_q$ indexed by the closed points of $\mathbb G_m$ (of $D_1 \setminus O$ or $D_2 \setminus O$ at the endpoints), each attached at the single point $w_a$; over irrational $a$ there is nothing but $w_a$.
 
+Lean: parts (2), (3) and (4) on polynomials. The points $w_a$ are `Singularity.segmentPoint` and $a(w)$ is `Singularity.segmentParam`. Part (2) is `Singularity.planeValue_le_segmentPoint`, part (3) is `Singularity.eq_segmentPoint_of_irrational`, and the first claim of part (4), that $w$ is centred at the origin exactly when $0 < a(w) < 1$, is `Singularity.centre_eq_originPoint_iff_segmentParam`. The retraction of part (1), the rest of part (4), and parts (5) to (8) are not in Lean in this form.
+
 **Figure 7.5.1 (the link of E6).** Draw the skeleton as a horizontal segment from $w_0$ on the left to $w_1$ on the right, with the parameter $a$ increasing to the right. Mark the irrational point $a = \sqrt2 - 1$ (E4) as a bare dot. At the rational points $a = 1/3$, $2/5$, $1/2$ draw a few branches hanging below the segment, one for each of a few constants $c \in k^\times$, each a short segment ending in a hollow dot for the point with nonzero kernel; label the branch at $a = 2/5$, $c = 1$ by the cusp $y^2 = x^3$. At the endpoints draw the branches $u_s^{(c)}$ of Example 7.4.6. Shade the part of the picture over the open segment $0 < a < 1$: it is the tube of the origin. Every branch drawn is open in the link, and its attaching point on the segment lies in its closure.
 
 | $a$ | $(u, v)$ | fibre of $r$ | branches along |
