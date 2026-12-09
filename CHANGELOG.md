@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.67] - 2026-12-09
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.73, and the map records the Mathlib declarations that nodes cite. The tooling reads these Mathlib records, and a part with no proof makes its node partial. Proposition 2.1.3 has its own node and Corollary 11.1.12 is proved in parts. Lemma 5.1.3 is partial, not missing, with parts in Mathlib, and Proposition 3.1.4 cites Mathlib for parts (b) to (d). Lemma 12.2.1 and Proposition 6.3.7 get new Lean lines and stay partial, and Examples 13.4.7, 13.5.5 and 13.5.6 get Lean lines for their steps and rings.
+
 ## [0.15.66] - 2026-12-09
 
 ### Changed
