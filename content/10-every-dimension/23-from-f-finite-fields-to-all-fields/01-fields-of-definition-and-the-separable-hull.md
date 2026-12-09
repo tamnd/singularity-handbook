@@ -71,7 +71,7 @@ The field $K_0$ need not be finitely generated, and $K/K_0$ need not be algebrai
 
 Node: SG0V102304 · Lean: in parts, below
 
-Lean: the form with the cited inputs `Singularity.SeparableGeometricallyRegular`, `Singularity.ReducedBaseChangeSeparable` and `Singularity.BlowupFlatBaseChange` as hypotheses is `Singularity.isVariety_baseChange_of_separable` for part (1) and `Singularity.strongResolution_baseChange_of_separable` for part (2).
+Lean: part (1) is `Singularity.isVariety_baseChange_of_separable`, with the cited inputs `Singularity.SeparableGeometricallyRegular` and `Singularity.ReducedBaseChangeSeparable` as hypotheses, and part (2) is `Singularity.strongResolution_baseChange_of_separable`, with `Singularity.SeparableGeometricallyRegular` as hypothesis; A.6.5 is proved for locally Noetherian schemes, as `Singularity.blowupFlatBaseChange_holds`.
 
 *Idea of the proof.* A separable field extension is geometrically regular: $L \otimes_{K_0}K$ is regular for every finitely generated extension $L/K_0$. So $q$ and the projection $W_0 \times_{K_0}K \to W_0$ are flat with regular fibres. Regularity goes up along flat local maps with regular closed fibre and comes down along all flat local maps, so the singular locus of $X$ is the preimage of that of $X_0$, and $W$ is regular. Blowing up commutes with flat base change. For the snc condition, a regular system of parameters downstairs extends to one upstairs by parameters of the fibre, and the boundary stays reduced because a separable base change keeps reducedness.
 

@@ -44,9 +44,9 @@ Lean: the two claims are stated as the named inputs `Singularity.ReducedBaseChan
 
 **A.6.5 (blowups and flat base change).** Let $X$ be a scheme, $J$ a quasi-coherent ideal of finite type on $X$ and $X' \to X$ a flat morphism. Then $\operatorname{Bl}_{J\mathcal O_{X'}}X' \cong \operatorname{Bl}_JX \times_XX'$.
 
-Node: SG0V10A605 · Lean: none
+Node: SG0V10A605 · Lean: in parts, below
 
-Lean: stated for locally Noetherian schemes, as the named input `Singularity.BlowupFlatBaseChange`.
+Lean: stated for locally Noetherian schemes as `Singularity.BlowupFlatBaseChange`, and proved there, from Theorem 6.1.3(3), as `Singularity.blowupFlatBaseChange_holds`. The case of a scheme that is not locally Noetherian is not in Lean.
 
 *Reference:* [Stacks, Tag 0805]. The text also states this as part of Theorem 6.1.3. *Used in:* Theorem 23.1.4; Sections 7.6 and 23.1.
 
