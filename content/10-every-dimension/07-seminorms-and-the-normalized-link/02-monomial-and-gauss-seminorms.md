@@ -8,7 +8,7 @@ reviewed_by: []
 ---
 ## Monomial and Gauss seminorms
 
-At a regular point with a regular system of parameters $z_1, \dots, z_d$, the simplest way to measure a function is to give each $z_i$ a size $e^{-\alpha_i}$ and to declare a function as large as its largest monomial term. This section shows that the rule is well defined, although a function has many expansions, and that it gives a valuation; the result, the monomial point, has the largest value at every function among all points with the same sizes of the $z_i$, and when the $\alpha_i$ are linearly independent over $\mathbb Q$ it is the only such point. Monomial points form the skeleta of the links of snc pairs (Section 7.5) and are the model points of the method. The second construction, the Gauss seminorm on a polynomial or power series ring, measures all coefficients at once. It is the algebraic form of the Gauss points of Part IV, which measure the Taylor coefficients of a function around a point.
+At a regular point with a regular system of parameters $z_1, \dots, z_d$, the simplest way to measure a function is to give each $z_i$ a size $e^{-\alpha_i}$ and to declare a function as large as its largest monomial term. This section shows that the rule is well defined, although a function has many expansions, and that it gives a valuation; the result, the monomial point, has the largest value at every function among all points with the same sizes of the $z_i$, and when the $\alpha_i$ are linearly independent over $\mathbb Q$ it is the only such point. Monomial points form the skeleta of the links of snc pairs (Section 7.5) and are the model points of the method. The second construction, the Gauss seminorm on a polynomial or power series ring, measures all coefficients at once. It is the algebraic form of the Gauss points of Section 9.2, which measure the Taylor coefficients of a function around a point.
 
 ### Monomial seminorms
 
@@ -123,7 +123,7 @@ Lean: for a bounded ultrametric multiplicative seminorm, as in Proposition 7.2.5
 
 Without linear independence the fibre is large; Example 7.2.8 below shows this for the cusp.
 
-**Remark 7.2.7 (Gauss points).** At a point of a log regular pair, Part IV constructs a log Taylor map $\tau \colon R \to R[[N_1, \dots, N_m]]$, a ring homomorphism that expands a function around the point in infinitesimal coordinates (Section 9.1). For a point $w$ of the link centred there, the composite of $\tau$ with the Gauss seminorm of radius $1$ built on $\lvert\cdot\rvert_w$,
+**Remark 7.2.7 (Gauss points).** At a point of a log regular pair, Chapter 9 constructs a log Taylor map $\tau \colon R \to R[[N_1, \dots, N_m]]$, a ring homomorphism that expands a function around the point in infinitesimal coordinates (Section 9.1). For a point $w$ of the link centred there, the composite of $\tau$ with the Gauss seminorm of radius $1$ built on $\lvert\cdot\rvert_w$,
 $$f \mapsto \max_\beta\lvert\operatorname{coeff}_\beta\tau(f)\rvert_w,$$
 is the Gauss point $\eta(w)$ of Definition 9.2.1. Theorem 7.2.4 is the reason it is multiplicative, once one knows that the maximum exists, and Proposition 9.2.2 proves this together with the facts that $\eta(w)$ agrees with $w$ on the boundary sections, does not depend on the choices made in $\tau$, and lies in the link when $w$ does.
 

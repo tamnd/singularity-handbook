@@ -126,7 +126,7 @@ Node: SG0V10070X · Lean: `Singularity.SncLinkDeformationRetract`
 
 Lean: stated, not proved.
 
-Thuillier proves this for toroidal embeddings, a class that contains snc pairs and the toric pairs above, in the space $X^\beth$, where the skeleton is replaced by the cone over it; the homotopy commutes with the action $w \mapsto w^t$ of Proposition 7.3.6, so it descends to the link. We do not use Theorem 7.5.5 in any proof.
+Thuillier proves this for toroidal embeddings, a class that contains snc pairs and the toric pairs above, in the space $X^\beth$, where the skeleton is replaced by the cone over it; [the homotopy commutes with the action $w \mapsto w^t$ of Proposition 7.3.6, so it descends to the link]{.unproved latex-cmd="hbwarn"}. We do not use Theorem 7.5.5 in any proof.
 
 ### E6 computed in full
 
@@ -142,7 +142,7 @@ whatever the centre of $w$: if the centre is the origin this is $\Phi_O(a, 1 - a
 
 (4) *Centres.* A point $w$ is centred at the origin if and only if $\lvert x\rvert_w < 1$ and $\lvert y\rvert_w < 1$, that is $0 < a(w) < 1$. So the tube of the origin is $r^{-1}(\{w_a : 0 < a < 1\})$, which is open since $r$ is continuous. It is not closed, since $w_a \to w_1$ as $a \to 1$ and $w_1$ is centred at the generic point of $D_1$.
 
-(5) *E4.* The point E4 of Example 7.2.8, the monomial point with weights $(1, \sqrt2)$, has $\lvert xy\rvert = e^{-(1 + \sqrt2)}$, and its normalization $t = 1/(1 + \sqrt2) = \sqrt2 - 1$ is the monomial point with weights $(\sqrt2 - 1, 2 - \sqrt2)$, which is $w_a$ for the irrational $a = \sqrt2 - 1$. By (3) it is the only point of the link with $\lvert x\rvert = e^{-(\sqrt2 - 1)}$.
+(5) *E4.* The point E4 of Example 7.2.8, the monomial point with weights $(1, \sqrt2)$, has $\lvert xy\rvert = e^{-(1 + \sqrt2)}$, and its normalization $w^t$, with $t = 1/(1 + \sqrt2) = \sqrt2 - 1$, is the monomial point with weights $(\sqrt2 - 1, 2 - \sqrt2)$, which is $w_a$ for the irrational $a = \sqrt2 - 1$. By (3) it is the only point of the link with $\lvert x\rvert = e^{-(\sqrt2 - 1)}$.
 
 (6) *Rational points of the open segment.* Let $0 < a < 1$ be rational, $a = i/(i + j)$ with $i, j \ge 1$ coprime, and put $\lambda = 1/(i + j)$. Choose $d \in \{1, \dots, j\}$ with $id \equiv 1 \bmod j$ and put $b = (id - 1)/j \ge 0$, so $id - jb = 1$. Consider the Laurent monomials
 $$u = x^dy^{-b}, \qquad v = y^ix^{-j}, \qquad\text{with inverse}\qquad x = u^iv^b, \quad y = u^jv^d,$$
@@ -156,7 +156,7 @@ If the centre is the generic point, the point is a bounded seminorm on the discr
 
 If the centre is $q$, the point lies in $B_q = \{w' \in Y : \lvert g_q(v)\rvert_{w'} < 1\}$, which is open; conversely every point of $B_q$ is centred at $q$, the only point of $\{u = g_q = 0\}$. So
 $$F_a \cong Y = \{w_a\} \sqcup \bigsqcup_qB_q,$$
-a disjoint union of the point $w_a$ and the open sets $B_q$, one for each closed point $q$ of $\mathbb G_m$. Each $B_q$ contains the segment of monomial points of $k[u, v]_{(u, g_q)}$ with weights $(\lambda, s')$ in the parameters $(u, g_q)$, $0 < s' < \infty$, together with the point $f \mapsto e^{-\lambda\operatorname{ord}_uf(u, v)}$ computed in $(k[v]/g_q)[u]$, the end $s' = \infty$, whose kernel is $(g_q)$. As $s' \to 0$ these points tend to the monomial point with weights $(\lambda, 0)$, which is $e^{-\lambda\operatorname{ord}_u} = w_a$, by the continuity argument in the proof of Theorem 7.5.3(1). So $w_a$ lies in the closure of every $B_q$. That $\{w_a\} \cup B_q$ is a tree with root $w_a$ is the relative form of the valuative tree of Favre and Jonsson [FJ04]; we do not use it.
+a disjoint union of the point $w_a$ and the open sets $B_q$, one for each closed point $q$ of $\mathbb G_m$. Each $B_q$ contains the segment of monomial points of $k[u, v]_{(u, g_q)}$ with weights $(\lambda, s')$ in the parameters $(u, g_q)$, $0 < s' < \infty$, together with the point $f \mapsto e^{-\lambda\operatorname{ord}_uf(u, v)}$ computed in $(k[v]/g_q)[u]$, the end $s' = \infty$, whose kernel is $(g_q)$. As $s' \to 0$ these points tend to the monomial point with weights $(\lambda, 0)$, which is $e^{-\lambda\operatorname{ord}_u} = w_a$, by the continuity argument in the proof of Theorem 7.5.3(1). So $w_a$ lies in the closure of every $B_q$. That [$\{w_a\} \cup B_q$ is a tree with root $w_a$]{.unproved latex-cmd="hbwarn"} is the relative form of the valuative tree of Favre and Jonsson [FJ04]; we do not use it.
 
 In the coordinates $x, y$, when $q$ is the point $v = c$ with $c \in k^\times$, the function $g_q = v - c = (y^i - cx^j)/x^j$ has $\lvert v - c\rvert = e^{ij/(i + j)}\lvert y^i - cx^j\rvert$ on $F_a$. So $B_q$ is the set of points of $F_a$ with $\lvert y^i - cx^j\rvert < e^{-ij/(i + j)}$, the points that see the curve $y^i = cx^j$ better than the monomial point does, and on the segment above $\lvert y^i - cx^j\rvert = e^{-ij/(i + j) - s'}$. Three cases:
 
