@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.70] - 2026-12-09
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.77. Lemma 8.2.4 is proved, now that part (3) is in Lean in the form of the book. Theorem 7.2.3 gets a Lean line for part (4), the residue field, and stays partial. The Lean line of Example 16.5.4 now covers the whole example.
+
 ## [0.15.69] - 2026-12-09
 
 ### Changed
