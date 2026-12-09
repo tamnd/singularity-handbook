@@ -67,7 +67,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 4.2.5 | SG0V10040A | `Singularity.Monomialization.schemeModelCenterHomeomorph` | proved |
 | Theorem 4.2.6 | SG0000000X | `Singularity.ZariskiRiemann.compactSpace` | proved |
 | Theorem 4.3.2 | SG0V10040C | `Singularity.Monomialization.abhyankarInequality_local`, `Singularity.Monomialization.abhyankarInequality_functionField` | proved |
-| Theorem 4.3.3 | SG0V10040D | `Singularity.localUniformization_abhyankar` | stated |
+| Theorem 4.3.3 | SG0V10040D | `Singularity.Monomialization.hasLocalUniformization_of_isAbhyankarValuation_of_charP_of_isSeparablyGenerated` | partial |
 | Theorem 4.4.3 | SG0V10040F | `Singularity.Monomialization.finite_setOf_isExtension`, `Singularity.Monomialization.sum_ramificationIndex_mul_inertiaDegree_le_finrank`, `Singularity.Monomialization.sum_ramificationIndex_mul_inertiaDegree_eq_finrank`, `Singularity.Monomialization.sum_ramificationIndex_mul_inertiaDegree_eq_finrank_of_isSeparable` | proved |
 | Theorem 4.4.4 | SG0V10040G | `Singularity.Monomialization.exists_defect_eq_pow_of_isHenselian` | proved |
 | Proposition 4.4.5 | SG0V10040H | `Singularity.Monomialization.defect_mul` | proved |
@@ -393,7 +393,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 1 | 18 | 7 | 4 | 1 | 6 | 0 |
 | 2 | 4 | 4 | 0 | 0 | 0 | 0 |
 | 3 | 22 | 22 | 0 | 0 | 0 | 0 |
-| 4 | 22 | 21 | 0 | 0 | 1 | 0 |
+| 4 | 22 | 21 | 0 | 1 | 0 | 0 |
 | 5 | 15 | 15 | 0 | 0 | 0 | 0 |
 | 6 | 27 | 17 | 3 | 4 | 3 | 0 |
 | 7 | 24 | 23 | 0 | 0 | 1 | 0 |
@@ -415,7 +415,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 23 | 15 | 13 | 2 | 0 | 0 | 0 |
 | 24 | 11 | 5 | 0 | 0 | 6 | 0 |
 | 25 | 3 | 1 | 2 | 0 | 0 | 0 |
-| all | 369 | 299 | 43 | 9 | 18 | 0 |
+| all | 369 | 299 | 43 | 10 | 17 | 0 |
 
 []{#v10-app-d-named-hypotheses}**Table D.1.3 (named hypotheses).**
 
