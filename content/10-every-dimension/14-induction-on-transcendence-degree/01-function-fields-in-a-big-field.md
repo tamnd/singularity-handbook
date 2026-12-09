@@ -22,7 +22,7 @@ The field $\Omega$ must contain a copy of every residue field that occurs, and t
 
 (b) Let $K$ be a field finitely generated over $k$ and $\lvert\cdot\rvert$ a real absolute value on $K$ that is trivial on $k$. Then there is a $k$-embedding $\sigma\colon K \to \Omega$ with $\lvert\sigma(a)\rvert = \lvert a\rvert$ for all $a \in K$. If $\lvert\cdot\rvert$ is nontrivial on $K$, then $\sigma(K)$ is a function field in $\Omega$ with the same transcendence degree, rational rank and residue transcendence degree as $K$.
 
-Node: SG0V101401 · Lean: none
+Node: SG0V101401 · Lean: in parts, below
 
 Lean: (a) is the algebraic closedness `Singularity.Monomialization.IsBigFieldConstants.isAlgClosed`, the completeness `Singularity.Monomialization.IsBigFieldConstants.exists_limit_absVal` and the triviality on $\kappa$ `Singularity.Charts.absVal_C`. The embedding of (b) is the named hypothesis `Singularity.Monomialization.HasIsometricEmbeddings`, which Lean proves for $k$ of characteristic $p$, from Kaplansky's uniqueness theorem and Krull's bound (Appendix A.4.15 and A.4.14), as `Singularity.Monomialization.IsBigFieldConstants.hasIsometricEmbeddings`. All of (b), with its last sentence, is `Singularity.Monomialization.IsBigFieldConstants.exists_isometric_invariants`, from the same named inputs.
 
