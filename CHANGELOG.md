@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.64] - 2026-12-09
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.65. Theorems 5.1.4, 5.1.5 and 5.1.6 and Proposition 3.6.4 are proved in parts, and Theorems 22.1.3 and 22.1.4 are proved from named hypotheses, as Theorem 22.1.1 is. Proposition 6.4.6 gets a Lean line for part 1 and is now partial, not missing, and Examples 13.4.7, 13.5.5, 13.5.6 and 18.5.1 get Lean lines. Theorem 17.5.1, Corollary 17.5.2 and Theorem 22.1.3 now name their inputs as Theorem 13.4.3 with A.4.15 and A.4.14.
+
 ## [0.15.63] - 2026-12-09
 
 ### Changed
