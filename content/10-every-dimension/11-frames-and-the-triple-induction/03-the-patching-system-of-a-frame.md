@@ -119,7 +119,7 @@ This is part (b) of Statement P. Unwinding Definition 11.3.1, P1 asks the follow
 3. Show that $r \sim s$ on $C \cap \{\psi \le y\}$ away from the band, and $r \sim t$ on $C \cap \{\psi \ge x\}$ away from the band. Where $|r|$ agrees with $|s\,b^N|$ on a neighbourhood and $s$ controls $b$, the locality axiom (V4) suggests that the two ideals behave alike; making this precise requires comparing the blowups of $r$ and of $s\,b^N$, which is a statement about control and not only about norms.
 4. On the band, use the common centres from step 1 to show that $r$ is equivalent to both.
 
-Step 1 cannot be skipped, because control is not linear in the ideal: Example 11.3.7 below shows the mechanism of step 2 on a case where the hypothesis on $t$ fails. Step 3 on the band, where neither term of $r$ dominates, is the point at which no argument is known.
+Step 1 cannot be skipped, because control is not linear in the ideal: Example 11.3.7 below shows the mechanism of step 2 on a case where the hypothesis on $t$ fails. Step 4, on the band, where neither term of $r$ dominates, is the point at which no argument is known.
 
 **Question 11.3.5 (slice gluing for frames).** Does the patching system $\mathcal G(A)$ of every link frame $A$ satisfy P2?
 
@@ -141,7 +141,7 @@ Theorem 10.2.1, with the reals $\log x' < \log x$, gives $s = I \in M_\emptyset$
 
 The proof uses only $S = \emptyset$ in its translation; the cubes $L_S$ with $S \ne \emptyset$ enter through the hypotheses P2, P4 to P7 and the proof of Theorem 10.2.1. Global property (R) is exactly the conclusion of Theorem 10.2.1 read on the link, and this is why Definition 11.1.9 has the form it has.
 
-*Example 11.3.7 (the gluing ideal on $(\mathbb A^2, (x))$).* Let $A$ be the trivial frame of $(\mathbb A^2, (x))$, so that the stable ideals are the coherent ideals containing a power of $x$. Let $s = (x, y)$, $t = \mathcal O$, $a = (x)$ and $b = (y) + (x^2)$. On the link $|x| = e^{-1}$, so $|b| = \max(|y|, e^{-2})$ and
+**Example 11.3.7 (the gluing ideal on $\mathbb A^2$ with $\pi = (x)$).** Let $A$ be the trivial frame of $(\mathbb A^2, (x))$, so that the stable ideals are the coherent ideals containing a power of $x$. Let $s = (x, y)$, $t = \mathcal O$, $a = (x)$ and $b = (y) + (x^2)$. On the link $|x| = e^{-1}$, so $|b| = \max(|y|, e^{-2})$ and
 $$
 \psi = \log|a| - \log|b| = -1 - \log\max(|y|, e^{-2}),
 $$
