@@ -16,7 +16,7 @@ The entries of this section are general facts about morphisms of schemes and abo
 
 **A.2.2 (projective birational morphisms are blowups).** Let $X$ be an integral scheme that is quasi-projective over a Noetherian ring, $Y$ an integral scheme and $f \colon Y \to X$ a projective birational morphism. Then there is a coherent ideal $J \neq 0$ on $X$ with $Y \cong \operatorname{Bl}_J X$ over $X$. In particular a composite of blowups of such schemes is a blowup.
 
-Lean: the first statement, with projective in the sense of a closed immersion into $\mathbb P^n_X$ followed by the projection, is stated as the cited input `Singularity.ProjectiveBirationalIsBlowup` (Proposition 6.1.9).
+Lean: the first statement, with projective in the sense of a closed immersion into $\mathbb P^n_X$ followed by the projection, is `Singularity.ProjectiveBirationalIsBlowup` (Proposition 6.1.9), which Lean proves as `Singularity.projectiveBirationalIsBlowup`.
 
 *Reference:* [Liu, Section 8.1]; for varieties over an algebraically closed field, [Har, Theorem II.7.17]. *Used in:* Proposition 6.1.9; Sections 1.2, 1.3, 6.1, 6.2, 8.2 and 22.2.
 
