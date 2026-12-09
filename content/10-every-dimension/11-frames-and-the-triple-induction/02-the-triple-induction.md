@@ -84,7 +84,7 @@ So the accounting $\mu(A(\theta, r)) = (n, m - 1, j + 1)$ fails, and part 1 is a
 
 The following table records which hypotheses of Chapter 10 use other frames and how $\mu$ must compare.
 
-**Figure 11.2.2 (where other frames enter).**
+**Figure 11.2.1 (where other frames enter).**
 
 | Hypothesis | Frames used | Comparison of $(n, m, j)$ | Other inputs |
 |---|---|---|---|
@@ -128,7 +128,7 @@ The hypothesis is about property (R) at points, the local property of Definition
 
 *The closure of a stratum.* The line $V(x) \subseteq \mathbb A^2$ is a closed stratum of $V(\pi)$. Take for its frame the trivial frame of the curve $(\mathbb A^1, (y))$. Then $n = 1$ and $j = 0$; the only point of the boundary is the origin, where $\operatorname{cod}_c = 1 - 0 - 1 = 0$. So $\mu = (1, 0, 0)$. The origin of this line, a point with the trivial torus and the unit boundary ideal, has $\mu = (0, 0, 0)$, its boundary being empty.
 
-**Figure 11.2.1 (the lattice path).** The four triples, in decreasing lexicographic order, with the frame and the step that produces each from the previous one.
+**Figure 11.2.2 (the lattice path).** The four triples, in decreasing lexicographic order, with the frame and the step that produces each from the previous one.
 
 | Frame | $(n, m, j)$ | Step |
 |---|---|---|
