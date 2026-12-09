@@ -40,7 +40,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 2.5.2 | SG0V100207 | `Singularity.DFourOneIdeal.zeroLocus_mul_idealJ`, `Singularity.DFourOneIdeal.eq_zero_of_singular`, `Singularity.DFourOneIdeal.chart_singular`, `Singularity.DFourOneIdeal.chart_singular_roots`, `Singularity.DFourOneIdeal.chart_three_regular`, `Singularity.DFourOneIdeal.local_form`, `Singularity.DFourOneIdeal.blowup_chart_one`, `Singularity.DFourOneIdeal.blowup_chart_two`, `Singularity.DFourOneIdeal.blowup_chart_three`, `Singularity.DFourOneIdeal.boundary_crossing`, `Singularity.DFourOneIdeal.idealJ_chart`, `Singularity.DFourOneIdeal.mul_idealJ_chart`, `Singularity.DFourOneIdeal.idealJ_chart_three`, `Singularity.DFourOneIdeal.comap_idealJ_eq`, `Singularity.exists_eq_pow_mul_of_charts`, `Singularity.DFourOneIdeal.exists_iso_blowup_mul_idealJ` | partial |
 | Proposition 3.1.4 | SG0V100304 | `frobenius`, `Singularity.Algebra.injective_frobenius_iff_isReduced`, `PerfectRing.toPerfectField`, `PerfectField.toPerfectRing`, `Algebra.IsAlgebraic.isSeparable_of_perfectField`, `perfectField_iff_isSeparable_algebraicClosure`, `X_pow_sub_C_irreducible_of_prime`, `perfectClosure.perfectRing`, `perfectClosure.isPurelyInseparable`, `PerfectRing.liftEquiv`, `IsPurelyInseparable.minpoly_eq'`, `IsPurelyInseparable.algebraMap_elemReduct_eq'`, `IsPurelyInseparable.elemExponent_le_of_pow_mem'`, `IsPurelyInseparable.finrank_eq_pow` | partial |
 | Theorem 3.2.3 | SG0V100307 | `Singularity.IsPIndependentSet.exists_isPBasisSet_superset`, `Singularity.exists_isPBasisSet`, `Singularity.IsPBasisSet.cardinalMk_eq`, `Singularity.IsPIndependent.linearIndependent_iterateFrobenius`, `Singularity.IsPBasisSet.exists_mem_span_pMonomial`, `Singularity.IsPBasisSet.adjoin_iterateFrobenius_eq_top`, `Singularity.finrank_frobenius_range_eq` | proved |
-| Theorem 3.2.4 | SG0V100308 | `Singularity.pDegree_eq_of_finite`, `Singularity.pDegree_eq_trdeg_add`, `Singularity.pDegree_le_of_isAlgebraic`, `Singularity.pDegree_eq_ringKrullDim_add`, `Singularity.isPBasis_union_of_algebraicIndependent` | partial |
+| Theorem 3.2.4 | SG0V100308 | `Singularity.isPBasisSet_union_of_algebraicIndependent`, `Singularity.pDegree_eq_card_add_of_algebraicIndependent`, `Singularity.pDegree_eq_of_finite`, `Singularity.rank_frobenius_eq_of_finite`, `Singularity.pDegree_eq_trdeg_add`, `Singularity.pDegree_eq_ringKrullDim_add`, `Singularity.pDegree_le_of_isAlgebraic` | proved |
 | Proposition 3.2.5 | SG0V100309 | `Singularity.isPBasis_iff_isTranscendenceBasis_and_isSeparable` | proved |
 | Lemma 3.2.6 | SG0V10030A | `Singularity.preservesPIndep_iff_isTranscendentalSeparable`, `Singularity.Algebra.pSubring_eq_top_of_isSeparable`, `Singularity.IsPBasisSet.image_of_isSeparable`, `Singularity.pDegree_eq_of_isSeparable` | proved |
 | Theorem 3.2.7 | SG0V10030B | `Singularity.isTranscendentalSeparable_iff_isReduced_tensorProduct`, `Singularity.macLane_tfae_set`, `Singularity.exists_isPBasisSet_superset_image` | proved |
@@ -116,7 +116,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Theorem 6.3.5 | SG0V10060Q | `Singularity.KatoLogRegularNormal`, `Singularity.KatoLogRegularLocusOpen` | partial |
 | Proposition 6.3.6 | SG0V10060R | `Singularity.OneBlowup.isMonomialIn_of_le_radical` | proved |
 | Proposition 6.3.7 | SG0V10060S | `Singularity.stratumChartMap`, `Singularity.range_stratumChartMap`, `Singularity.ker_stratumChartMap`, `Singularity.ker_stratumChartMap_of_span_eq_maximalIdeal`, `Singularity.algebraMap_prod_pow_eq_idealChart`, `Singularity.Algebra.isRegularLocalRing_quotient_span_range`, `Singularity.ker_stratumChartAeval`, `Singularity.range_stratumChartAeval`, `Singularity.stratumChartQuotientEquiv`, `Singularity.isRegularRing_idealChart_stratum` | partial |
-| Proposition 6.4.4 | SG0V10060X | `Singularity.Toric.fg_monoid`, `Singularity.Toric.nsmul_mem_monoid_iff`, `Singularity.Toric.closure_monoid_eq_top`, `Singularity.Toric.exists_mem_interior_dual`, `Singularity.Toric.torusEquiv`, `Singularity.Toric.isLocalization_faceHom_bot`, `Singularity.Toric.isLocalization_faceHom`, `Singularity.Toric.IsFace.isLatticeFace`, `Singularity.Toric.isDomain_toricRing`, `Singularity.Toric.isNoetherianRing_toricRing`, `Singularity.Toric.regularMonoidEquiv`, `Singularity.Toric.regularAlgEquiv`, `Singularity.Toric.IsRegular.isRegularRing_toricRing`, `Singularity.Toric.IsRegular.isRegularScheme_toricScheme`, `Singularity.Toric.orbitIdeal`, `Singularity.Toric.orbitQuotientEquiv`, `Singularity.Toric.map_faceHom_orbitIdeal`, `Singularity.Toric.exists_orbitCone` | partial |
+| Proposition 6.4.4 | SG0V10060X | `Singularity.Toric.fg_monoid`, `Singularity.Toric.nsmul_mem_monoid_iff`, `Singularity.Toric.closure_monoid_eq_top`, `Singularity.Toric.exists_mem_interior_dual`, `Singularity.Toric.torusEquiv`, `Singularity.Toric.isLocalization_faceHom_bot`, `Singularity.Toric.isLocalization_faceHom`, `Singularity.Toric.IsFace.isLatticeFace`, `Singularity.Toric.isDomain_toricRing`, `Singularity.Toric.isNoetherianRing_toricRing`, `Singularity.Toric.isIntegrallyClosed_monoid`, `Singularity.Toric.isNoetherianRing_monoid`, `Singularity.Toric.isIntegrallyClosed_toricRing`, `Singularity.Toric.ringKrullDim_toricRing`, `Singularity.Toric.regularMonoidEquiv`, `Singularity.Toric.regularAlgEquiv`, `Singularity.Toric.IsRegular.isRegularRing_toricRing`, `Singularity.Toric.IsRegular.isRegularScheme_toricScheme`, `Singularity.Toric.orbitIdeal`, `Singularity.Toric.orbitQuotientEquiv`, `Singularity.Toric.map_faceHom_orbitIdeal`, `Singularity.Toric.exists_orbitCone` | partial |
 | Theorem 6.4.5 | SG0V10060Y | `Singularity.starSubdivisionIsFan` | partial |
 | Proposition 6.4.6 | SG0V10060Z | `Singularity.Toric.mem_newtonPolyhedron_iff`, `Singularity.Toric.mem_integralClosure_monomialIdeal_iff` | partial |
 | Theorem 6.5.3 | SG0V100612 | `Singularity.RegularSubdivisionExists`, `Singularity.regularSubdivisionExists` | proved |
@@ -173,7 +173,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 9.3.3 | SG0V10090F | `Singularity.controlsAt_of_isLogRefinement` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
 | Proposition 9.3.5 | SG0V10090G | `Singularity.exists_step_taylorIdeal`, `Singularity.exists_isLogRefinement_step` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
 | Lemma 9.3.6 | SG0V10090H | `Singularity.taylorCoeffIdeal_map_le_of_finiteType` | proved |
-| Proposition 9.3.7 | SG0V10090R | `Singularity.KatoLogRefinement`, `Singularity.KatoChartNear`, `Singularity.controlsAt_trans_of_finiteType` | partial |
+| Proposition 9.3.7 | SG0V10090R | `Singularity.controlsAt_trans_of_finiteType`, `Singularity.taylorValueTransfer` | partial |
 | Proposition 9.3.8 | SG0V10090J | `Singularity.exists_commonLogRefinement` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
 | Proposition 9.4.2 | SG0V10090M | `Singularity.isOpen_logRegularLocus_comap`, `Singularity.validLocus_eq_setOf_liesOver`, `Singularity.isClosed_validLocus`, `Singularity.validLocus_top_threeLines`, `Singularity.planePoint_zero_mem_validLocus`, `Singularity.planePoint_zero_notMem_interior_validLocus`, `Singularity.not_isOpen_validLocus_top_threeLines` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
 | Lemma 9.4.3 | SG0V10090N | `Singularity.isOpen_setOf_liesOver_idealNorm_lt_one` | proved |
@@ -200,7 +200,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Lemma 11.2.1 | SG0V10110C | `Singularity.lex_induction` | proved |
 | Proposition 11.2.3 | SG0V10110E | `Singularity.LinkFrame.CubeFrame.n_eq`, `Singularity.LinkFrame.CubeFrame.j_eq`, `Singularity.LinkFrame.n_roundFrame`, `Singularity.LinkFrame.j_roundFrame`, `Singularity.LinkFrame.mu_lt_of_mem_roundClass`, `Singularity.LinkFrame.mu_lt_of_mem_closureClass`, `Singularity.LinkFrame.ClosureFrame`, `Singularity.LinkFrame.ClosureFrame.n_le`, `Singularity.LinkFrame.ClosureFrame.n_add_j_lt`, `Singularity.LinkFrame.ClosureFrame.j_le` | partial |
 | Theorem 11.2.4 | SG0V10110F | `Singularity.GlobalROfPropertyRAtFFiniteInDim`, `Singularity.hasGlobalR_of_hasPropertyRAt` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
-| Proposition 11.3.2 | SG0V10110J | `Singularity.GaussPointOnLink`, `Singularity.LinkFrame.CubeFrame.gaussPoint_mem_cubeLink`, `Singularity.LinkFrame.CubeFrame.idealNorm_le_gaussBeth`, `Singularity.LinkFrame.CubeFrame.controlsAt_iff_gaussBeth`, `Singularity.LinkFrame.CubeFrame.Restricts.isStable`, `Singularity.GaussPointOnLink.ofFiniteType`, `Singularity.LinkFrame.framePatchingSystemOf`, `Singularity.LinkFrame.framePatchingSystem`, `Singularity.LinkFrame.frameGaussPoints`, `Singularity.LinkFrame.CubeFrame.gaussPointOnLink`, `Singularity.TaylorValueTransfer`, `Singularity.LinkFrame.CubeControlBaseChange`, `Singularity.LinkFrame.frameVis_res` | partial |
+| Proposition 11.3.2 | SG0V10110J | `Singularity.GaussPointOnLink`, `Singularity.LinkFrame.CubeFrame.gaussPoint_mem_cubeLink`, `Singularity.LinkFrame.CubeFrame.idealNorm_le_gaussBeth`, `Singularity.LinkFrame.CubeFrame.controlsAt_iff_gaussBeth`, `Singularity.LinkFrame.CubeFrame.Restricts.isStable`, `Singularity.GaussPointOnLink.ofFiniteType`, `Singularity.LinkFrame.framePatchingSystemOf`, `Singularity.LinkFrame.framePatchingSystem`, `Singularity.LinkFrame.frameGaussPoints`, `Singularity.LinkFrame.CubeFrame.gaussPointOnLink`, `Singularity.LinkFrame.CubeFrame.controlsAt_trans`, `Singularity.KatoLogRefinement`, `Singularity.KatoChartNear`, `Singularity.LinkFrame.CubeControlBaseChange`, `Singularity.LinkFrame.frameVis_res` | partial |
 | Proposition 11.3.3 | SG0V10110K | `Singularity.LinkFrame.FrameSystem.rationalRank_le_max` | proved |
 | Proposition 11.3.6 | SG0V10110P | `Singularity.LinkFrame.FrameSystem.hasGlobalR` | proved |
 | Proposition 11.4.1 | SG0V10110Q | `Singularity.LinkFrame.FrameSystem.localBoxAt_of_hasPropertyRAt`, `Singularity.LinkFrame.FrameSystem.chartsNearFibreAt_of_hasPropertyRAt` | proved |
@@ -392,7 +392,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 |---|---|---|---|---|---|---|
 | 1 | 18 | 6 | 3 | 4 | 5 | 0 |
 | 2 | 4 | 3 | 0 | 1 | 0 | 0 |
-| 3 | 22 | 14 | 0 | 7 | 1 | 0 |
+| 3 | 22 | 15 | 0 | 6 | 1 | 0 |
 | 4 | 22 | 9 | 7 | 4 | 2 | 0 |
 | 5 | 15 | 11 | 2 | 1 | 1 | 0 |
 | 6 | 27 | 10 | 1 | 14 | 1 | 1 |
@@ -415,7 +415,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 23 | 15 | 7 | 6 | 2 | 0 | 0 |
 | 24 | 11 | 3 | 0 | 2 | 6 | 0 |
 | 25 | 3 | 1 | 1 | 1 | 0 | 0 |
-| all | 369 | 233 | 53 | 60 | 22 | 1 |
+| all | 369 | 234 | 53 | 59 | 22 | 1 |
 
 []{#v10-app-d-named-hypotheses}**Table D.1.3 (named hypotheses).**
 
@@ -423,7 +423,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 |---|---|
 | Theorem 1.6.4 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Proposition 9.1.2, Theorem 12.1.3 |
 | Corollary 1.6.5 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Proposition 9.1.2, Theorem 12.1.3 |
-| Theorem 1.6.6 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Proposition 9.1.2, Theorem 12.1.3, A.6.1, A.6.3, A.6.5 |
+| Theorem 1.6.6 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Proposition 9.1.2, Theorem 12.1.3, A.6.1, A.6.3 |
 | Theorem 4.4.4 | Theorem 4.5.3 |
 | Corollary 4.5.4 | Theorem 4.5.3 |
 | Corollary 4.5.5 | Theorem 4.5.3 |
@@ -468,9 +468,9 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 22.3.4 | A.7.1, A.7.2, Theorem 13.4.3, Theorem 5.2.4, A.4.14 |
 | Corollary 22.3.5 | A.7.1, A.7.2, Theorem 13.4.3 |
 | Proposition 23.1.3 | A.6.1 |
-| Theorem 23.1.4 | A.6.3, A.6.4, A.6.5 |
-| Theorem 23.2.2 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Proposition 9.1.2, Theorem 12.1.3, A.6.1, A.6.3, A.6.5 |
-| Proposition 23.3.2 | A.6.1, A.6.3, A.6.5 |
+| Theorem 23.1.4 | A.6.3, A.6.4 |
+| Theorem 23.2.2 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Proposition 9.1.2, Theorem 12.1.3, A.6.1, A.6.3 |
+| Proposition 23.3.2 | A.6.1, A.6.3 |
 | Proposition 23.3.5 | A.6.8, A.6.9 |
-| Theorem 23.3.7 | A.6.1, A.6.3, A.6.5 |
+| Theorem 23.3.7 | A.6.1, A.6.3 |
 | Corollary 25.1.1 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Proposition 9.1.2, Theorem 12.1.3, A.2.7 |
