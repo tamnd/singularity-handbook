@@ -60,9 +60,9 @@ The universal property says that the blowup is the smallest morphism that makes 
 2. If $f \colon Y \to X$ is a morphism such that $J\mathcal O_Y$ is invertible, there is a unique morphism $h \colon Y \to \operatorname{Bl}_J X$ with $\pi \circ h = f$.
 3. If $u \colon X' \to X$ is flat, then $\operatorname{Bl}_{J\mathcal O_{X'}}X' \cong \operatorname{Bl}_J X \times_X X'$ over $X'$.
 
-Node: SG0V100602 · Lean: none
+Node: SG0V100602 · Lean: in parts, below
 
-Lean: for $X$ and $Y$ locally Noetherian, parts 1 and 2 are the definition `Singularity.IsBlowup`, which the blowup satisfies, `Singularity.isBlowup_schemeBlowupTo`, so that it exists, `Singularity.exists_isBlowup`. Part 3 only for an open immersion $u$, `Singularity.IsBlowup.isBlowup_morphismRestrict`.
+Lean: for $X$ locally Noetherian. Parts 1 and 2, for $Y$ locally Noetherian, are the definition `Singularity.IsBlowup`, which the blowup satisfies, `Singularity.isBlowup_schemeBlowupTo`, so that it exists, `Singularity.exists_isBlowup`. Part 3, for $X'$ locally Noetherian, is `Singularity.IsBlowup.pullback_snd`, through `Singularity.IsInvertibleInverseImage.comp_of_flat`: an invertible inverse image stays invertible under a flat morphism. The theorem for schemes that are not locally Noetherian is not in Lean.
 
 *Idea of the proof.* Part 1 is the computation on the charts that we made above. For part 2 we cover $Y$ by the open sets $U_i$ where $g_i$ alone generates $J\mathcal O_Y$. On $U_i$ every element $a \in J^n$ becomes divisible by $g_i^n$, with a unique quotient because $g_i$ is a nonzerodivisor there; this defines the map to the $i$-th chart. Uniqueness comes from the fact that any factorization must send $U_i$ into the $i$-th chart. Part 3 holds because flatness preserves the powers of $J$, so the Rees algebra commutes with flat base change.
 

@@ -97,7 +97,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Theorem 5.4.2 | SG0V10050N | `Singularity.isAdditivePoly_iff_isPPolynomial`, `Singularity.prod_X_sub_C_mem_lifts` | proved |
 | Theorem 5.4.4 | SG0V10050Q | `Singularity.IsPPolynomial.image_closedDisc` | proved |
 | Theorem 5.4.5 | SG0V10050R | `Singularity.AdditiveSeries.ConvergesOn.image_closedDisc` | proved |
-| Theorem 6.1.3 | SG0V100602 | `Singularity.IsBlowup`, `Singularity.isBlowup_schemeBlowupTo`, `Singularity.exists_isBlowup`, `Singularity.IsBlowup.isBlowup_morphismRestrict` | partial |
+| Theorem 6.1.3 | SG0V100602 | `Singularity.isBlowup_schemeBlowupTo`, `Singularity.IsBlowup.pullback_snd` | partial |
 | Proposition 6.1.4 | SG0V100603 | `Singularity.IsBlowup.isLocallyProjective`, `Singularity.IsLocallyProjective.isProper`, `Singularity.IsBlowup.isIso_restrict_supportCompl`, `Singularity.IsBlowup.dense_preimage`, `Singularity.IsBlowup.isReduced`, `Singularity.IsBlowup.isIntegral`, `Singularity.isProjOver_blowupSchemeToSpec_of_fg` | partial |
 | Proposition 6.1.5 | SG0V100604 | `Singularity.map_idealChart_eq_span`, `Singularity.algebraMap_mem_nonZeroDivisors_idealChart`, `Singularity.idealChartPresentation_surjective`, `Singularity.idealChartPresentation_eq_zero_iff` | proved |
 | Proposition 6.1.6 | SG0V100605 | `Singularity.IsBlowup.comp`, `Singularity.IsBlowup.pow`, `Singularity.IsBlowup.exists_iso_comp`, `Singularity.exists_isBlowup_comp_comap`, `Singularity.IsBlowup.exists_iso_comp_of_comap_eq`, `Singularity.exists_eq_pow_mul_of_charts`, `Singularity.comap_eq_specIdealSheaf_of_eq_pow_mul` | partial |
@@ -160,7 +160,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Lemma 8.4.7 | SG0V10080Q | `Singularity.LinkFrame.exists_isStable_stalkIso_chartRing`, `Singularity.LinkFrame.exists_isStable_controlsAt_chartRing` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
 | Proposition 8.4.8 | SG0V10080R | `Singularity.LinkFrame.exists_controlsAt_of_hasLM`, `Singularity.LinkFrame.chartNearFibreAt_of_hasLM` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
 | Theorem 8.5.1 | SG0V10080N | `Singularity.ReductionFFiniteInDim`, `Singularity.oneBlowup_of_propertyRAt` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
-| Corollary 8.5.2 | SG0V10080P | `Singularity.oneBlowup_of_statements`, `Singularity.OneBlowup.OneBlowupInputs`, `Singularity.exists_isStrongResolution_of_statements`, `Singularity.linkPatchingInDim_of_statements` | partial |
+| Corollary 8.5.2 | SG0V10080P | `Singularity.exists_isStrongResolution_of_statements`, `Singularity.oneBlowup_of_statements`, `Singularity.OneBlowup.OneBlowupInputs`, `Singularity.linkPatchingInDim_of_statements` | partial |
 | Proposition 9.1.2 | SG0V100902 | `Singularity.isOpen_logRegularLocus`, `Singularity.KatoChartNear`, `Singularity.KatoLogRefinement` | partial |
 | Theorem 9.1.4 | SG0V100904 | `Singularity.existsUnique_isLogTaylorMap_stalk` | proved |
 | Lemma 9.1.5 | SG0V100905 | `Singularity.taylorCoeffIdeal_eq_span_generators` | proved |
@@ -319,10 +319,10 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 19.2.2 | SG0V101904 | `Singularity.rank_add_trdeg_eq_of_isAbsolutelyThick_of_discrete` | proved |
 | Proposition 19.2.4 | SG0V101906 | `Singularity.defect_frobenius_of_isFunctionField` | proved |
 | Theorem 19.2.5 | SG0V101907 | `Singularity.ApproximateAdditiveFlowOver.shift` | proved |
-| Theorem 19.2.6 | SG0V101908 | `Singularity.RatFuncTranslation.tameCoordinate_isApproximateFlow`, `Singularity.RatFuncTranslation.tameCoordinate_radius`, `Singularity.RatFuncTranslation.tameCoordinate_isApproximateAdditiveFlow`, `Singularity.RatFuncTranslation.exists_le_valuation_coeff_taylor`, `Singularity.RatFuncTranslation.exists_le_translation_coeff`, `Singularity.RatFuncTranslation.valuation_translation_le`, `Singularity.RatFuncTranslation.closureField`, `Singularity.RatFuncTranslation.evClosure`, `Singularity.RatFuncTranslation.closureTranslation`, `Singularity.RatFuncTranslation.closureTranslation_evClosure`, `Singularity.RatFuncTranslation.closureTranslation_isIterative`, `Singularity.RatFuncTranslation.valuation_coeff_closureTranslation_le`, `Singularity.RatFuncTranslation.valuation_coeff_closureTranslation_lt`, `Singularity.RatFuncTranslation.closureTranslation_tendsto` | partial |
+| Theorem 19.2.6 | SG0V101908 | `Singularity.RatFuncTranslation.tameCoordinate_isApproximateFlow`, `Singularity.RatFuncTranslation.tameCoordinate_radius`, `Singularity.RatFuncTranslation.tameCoordinate_isApproximateAdditiveFlow`, `Singularity.RatFuncTranslation.exists_le_valuation_coeff_taylor`, `Singularity.RatFuncTranslation.exists_le_translation_coeff`, `Singularity.RatFuncTranslation.valuation_translation_le`, `Singularity.RatFuncTranslation.closureField`, `Singularity.RatFuncTranslation.evClosure`, `Singularity.RatFuncTranslation.closureTranslation`, `Singularity.RatFuncTranslation.closureTranslation_evClosure`, `Singularity.RatFuncTranslation.closureTranslation_isIterative`, `Singularity.RatFuncTranslation.valuation_coeff_closureTranslation_le`, `Singularity.RatFuncTranslation.valuation_coeff_closureTranslation_lt`, `Singularity.RatFuncTranslation.closureTranslation_tendsto`, `Singularity.RatFuncTranslation.tameTranslation`, `Singularity.RatFuncTranslation.eq_tameTranslation`, `Singularity.IsPBasisSet.ringHom_ext_mvPowerSeries`, `Singularity.RatFuncTranslation.derivation_tameTranslation`, `Singularity.RatFuncTranslation.map_tameTranslation`, `Singularity.RatFuncTranslation.tameTranslation_isIterative`, `Singularity.RatFuncTranslation.tameTranslation_lt`, `Singularity.RatFuncTranslation.tameTranslation_tendsto`, `Singularity.RatFuncTranslation.exists_le_tameTranslation_coeff`, `Singularity.RatFuncTranslation.tameTranslation_isApproximateFlow`, `Singularity.RatFuncTranslation.tameTranslation_isApproximateAdditiveFlow`, `Singularity.RatFuncTranslation.exists_pBasisSet_of_isSeparable` | partial |
 | Proposition 19.2.9 | SG0V101909 | `Singularity.shape_of_rank_add_trdeg_lt` | proved |
 | Proposition 19.3.1 | SG0V10190A | `Singularity.HasseSchmidtMap.radius_artinSchreierExtend`, `Singularity.HasseSchmidtMap.artinSchreierExtend_lt`, `Singularity.HasseSchmidtMap.artinSchreierExtend_almostAdditive`, `Singularity.HasseSchmidtMap.artinSchreierExtend_sharp`, `Singularity.HasseSchmidtMap.artinSchreierExtend_tendsto`, `Singularity.HasseSchmidtMap.artinSchreierExtend_polynomial`, `Singularity.HasseSchmidtMap.isIterative_artinSchreierExtend`, `Singularity.HasseSchmidtMap.isApproximateAdditiveFlow_artinSchreierExtend`, `Singularity.HasseSchmidtMap.orthogonal_of_one_lt`, `Singularity.HasseSchmidtMap.orthogonal_of_le_one`, `Singularity.HasseSchmidtMap.not_orthogonal_of_isImmediate` | proved |
-| Proposition 19.3.2 | SG0V10190B | `Singularity.exists_isInitialFormPBasis`, `Singularity.valuation_sum_initialMonomial`, `Singularity.linearIndependent_initialMonomial`, `Singularity.IsInitialFormPBasis` | partial |
+| Proposition 19.3.2 | SG0V10190B | `Singularity.exists_isInitialFormPBasis`, `Singularity.valuation_sum_initialMonomial`, `Singularity.linearIndependent_initialMonomial`, `Singularity.exists_isPBasisSet_superset_initialForm`, `Singularity.exists_valuation_sub_sum_initialMonomial_lt`, `Singularity.exists_isOrthogonalPBasis_iff`, `Singularity.not_isOrthogonalPBasis_of_corank_pos` | proved |
 | Proposition 19.3.3 | SG0V10190C | none | missing |
 | Lemma 20.1.3 | SG0V102003 | `Singularity.Charts.IsMonomialChart.isRegularLocalRing` | proved |
 | Lemma 20.1.8 | SG0V102008 | `Singularity.Charts.IsRegularLocalChart.existsUnique_isCoordinateTranslation` | proved |
@@ -408,14 +408,14 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 16 | 12 | 12 | 0 | 0 | 0 | 0 |
 | 17 | 23 | 17 | 1 | 5 | 0 | 0 |
 | 18 | 13 | 12 | 0 | 1 | 0 | 0 |
-| 19 | 10 | 7 | 0 | 2 | 0 | 1 |
+| 19 | 10 | 8 | 0 | 1 | 0 | 1 |
 | 20 | 16 | 10 | 4 | 2 | 0 | 0 |
 | 21 | 5 | 3 | 2 | 0 | 0 | 0 |
 | 22 | 11 | 1 | 10 | 0 | 0 | 0 |
 | 23 | 15 | 7 | 6 | 2 | 0 | 0 |
 | 24 | 11 | 3 | 0 | 1 | 4 | 3 |
 | 25 | 3 | 1 | 1 | 1 | 0 | 0 |
-| all | 369 | 216 | 61 | 65 | 19 | 8 |
+| all | 369 | 217 | 61 | 64 | 19 | 8 |
 
 []{#v10-app-d-named-hypotheses}**Table D.1.3 (named hypotheses).**
 

@@ -64,7 +64,7 @@ The next lemma is Step 3 of the proof above, stated for a single boundary pair. 
 
 Node: SG0V10120B · Lean: none
 
-Lean: the invertibility is `Singularity.OneBlowup.principal_of_controls_everywhere`, with the conclusion of Proposition 9.3.5 as a hypothesis, and generation by a boundary section at each point, with the conclusions of Lemma 8.2.4(3), Proposition 9.3.5, Proposition 9.1.2(c) and Lemma 9.1.8 as hypotheses, is `Singularity.OneBlowup.exists_boundarySection_of_controls_everywhere`.
+Lean: the invertibility is `Singularity.OneBlowup.principal_of_controls_everywhere`, with the conclusion of Proposition 9.3.5 as a hypothesis, and generation by a boundary section at each point, with the conclusions of Proposition 9.3.5, Proposition 9.1.2(c) and Lemma 9.1.8 as hypotheses, for stalks that are domains and an invertible inverse image of $\pi$, is `Singularity.OneBlowup.exists_boundarySection_of_controls_everywhere`.
 
 *Proof.* Let $y$ be a point of $Y_{I_1}$ and $R' = \mathcal O_{Y_{I_1}, y}$, a normal local domain.
 
