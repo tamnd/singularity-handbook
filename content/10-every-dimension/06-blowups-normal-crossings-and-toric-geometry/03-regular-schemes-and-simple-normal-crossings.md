@@ -125,6 +125,8 @@ The second fact says that the snc world is closed under the simplest blowups. A 
 
 Node: SG0V10060S · Lean: none
 
+Lean: the chart algebra of the proof. Step 1 for $s = 2$ is `Singularity.stratumChartMap`, `Singularity.range_stratumChartMap` and `Singularity.ker_stratumChartMap`, with `Singularity.ker_stratumChartMap_of_span_eq_maximalIdeal` for two members of a regular system of parameters. The monomial identity of Part 3 and Step 3 is `Singularity.algebraMap_prod_pow_eq_idealChart`, and Part 1 in its local form is `Singularity.Algebra.isRegularLocalRing_quotient_span_range`. Step 1 for $s \ge 3$, Step 2, the statements about schemes, which need flat base change of blowups (Theorem 6.1.3), and Part 4 are not in Lean.
+
 *Idea of the proof.* In coordinates the blowup of $(z_1, \dots, z_s)$ is covered by the charts $z_j = z_1T_j$, and on each chart the old parameters $z_1, \dots, z_d$ are replaced by $z_1, T_2, \dots, T_s, z_{s+1}, \dots, z_d$, which are again parameters. The preimage of $D$ is cut out by a monomial in the new parameters, and so is every monomial ideal. The only work is to show that the chart is the expected ring, so that the new parameters are really parameters.
 
 *Proof.* Part 1. By the discussion after Definition 6.3.1, each $D_{i_j}$ through $y$ has ideal $(z_j)$ at $y$ for a unique index, which we number $j$, and the intersection has ideal $(z_1, \dots, z_s)$ at $y$. Near $y$ the connected component $C$ agrees with the intersection, which is open and closed in it. So $\mathcal O_{C,y} = R/(z_1, \dots, z_s)$, regular of dimension $d - s$.

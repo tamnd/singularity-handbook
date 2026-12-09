@@ -26,7 +26,9 @@ The polynomial $T^p - T - 1$ has no root in $\mathbb F_p$, since $c^p - c = 0 \n
 
 (c) Let $a, a' \in K \setminus \wp(K)$ and $\vartheta, \vartheta' \in \overline K$ with $\wp(\vartheta) = a$, $\wp(\vartheta') = a'$. Then $K(\vartheta) = K(\vartheta')$ if and only if $a' \in ia + \wp(K)$ for some $i \in \mathbb F_p^\times$.
 
-Node: SG0V10030X · Lean: none
+Node: SG0V10030X · Lean: in parts, below
+
+Lean: in part (a), the roots of $f$ are the $\vartheta + i$ by `Singularity.exists_natCast_of_artinSchreier`, and $f$ splits or is irreducible by `Singularity.artinSchreierPoly_irreducible_or_splits`. If $f$ is irreducible, $[K(\vartheta):K] = p$ is `Singularity.finrank_adjoin_artinSchreier`, $K(\vartheta)/K$ is Galois by `Singularity.isGalois_adjoin_artinSchreier`, and its Galois group is cyclic with the generator $\vartheta \mapsto \vartheta + 1$ by `Singularity.exists_adjoin_artinSchreier_generator`. Part (b), for a Galois extension of degree $p$, is `Singularity.exists_artinSchreier_of_finrank_eq`; its proof uses the nilpotent map $\sigma - 1$ in place of the trace. Part (c) is `Singularity.adjoin_artinSchreier_eq_iff`, without the assumption $a, a' \notin \wp(K)$.
 
 This is classical [Lan02, Chapter VI, Theorem 6.4]; we give the proof, since the computation in (b) is used later.
 
@@ -48,7 +50,9 @@ The inseparable extensions of degree $p$ are classified by $p$-th roots, and the
 
 (b) For $a, a' \in K \setminus K^p$, we have $K(a^{1/p}) = K(a'^{1/p})$ inside $\overline K$ if and only if $a' \in K^p(a)$.
 
-Node: SG0V10030Y · Lean: none
+Node: SG0V10030Y · Lean: in parts, below
+
+Lean: part (a) is `Singularity.adjoin_eq_top_of_purelyInseparable`, and part (b) is `Singularity.adjoin_pthRoot_eq_iff`, through $[K(a^{1/p}):K] = p$, `Singularity.finrank_adjoin_pthRoot`, the image of $K(a^{1/p})$ under Frobenius, `Singularity.map_frobenius_adjoin_pthRoot`, and `Singularity.mem_adjoin_pthRoot_iff`.
 
 *Proof.* (a) Let $\alpha \in L \setminus K$. By Proposition 3.1.4(d) its minimal polynomial is $T^{p^f} - \alpha^{p^f}$ with $f \ge 1$, and its degree $p^f$ divides $[L:K] = p$, so $f = 1$, $L = K(\alpha)$ and $a = \alpha^p \in K$. If $a = c^p$ with $c \in K$, then $\alpha = c$ by injectivity of Frobenius, which is false; so $a \notin K^p$.
 
@@ -67,6 +71,8 @@ We use the following terms. A *discretely valued field* is a field $K$ with a su
 (b) If $\kappa_v$ is perfect, every $a \in K$ is congruent modulo $\wp(K)$ to an element $a'$ with $v(a') \ge 0$ or with $v(a') < 0$ prime to $p$.
 
 Node: SG0V10030Z · Lean: none
+
+Lean: for $\vartheta$ in a field $L$ with a valuation $w$ extending $v$, part (a) is `Singularity.valuation_artinSchreier_root` for $w(\vartheta) = -m/p$, `Singularity.exists_valuation_eq_of_mem_adjoin_artinSchreier` and `Singularity.exists_valuation_eq_inv_of_adjoin_artinSchreier` for $w(K(\vartheta)^\times) = \frac1p\mathbb Z$, and `Singularity.exists_valuation_sub_lt_one_of_mem_adjoin_artinSchreier` for $f = 1$. Under the same hypothesis, $[K(\vartheta):K] = p$ is `Singularity.finrank_adjoin_artinSchreier_of_valuation`, through `Singularity.irreducible_artinSchreierPoly_of_valuation`. That a valuation $w$ with values in $\mathbb Q$ extending $v$ exists is not in Lean. Part (b) is `Singularity.exists_artinSchreier_reduction`.
 
 *Proof.* (a) Let $L = K(\vartheta)$ and let $w$ extend $v$ to $L$. If $w(\vartheta) \ge 0$, then $w(\vartheta^p - \vartheta) \ge 0 > -m$, which is false. So $w(\vartheta) < 0$, hence $w(\vartheta^p) = pw(\vartheta) < w(\vartheta)$ and $-m = w(\vartheta^p - \vartheta) = pw(\vartheta)$. So $w(\vartheta) = -m/p$. Choose integers $r, s$ with $rm + sp = 1$; then $w(\vartheta^{-r}) + s = (rm + sp)/p = 1/p$, so $\frac1p\mathbb Z \subseteq w(L^\times)$ and the classes of $0, \frac1p, \dots, \frac{p-1}p$ modulo $\mathbb Z$ are distinct.
 

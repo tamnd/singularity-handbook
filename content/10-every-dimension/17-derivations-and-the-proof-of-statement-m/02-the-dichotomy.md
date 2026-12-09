@@ -188,9 +188,9 @@ So Statement T in transcendence degree $n$ follows from the existence of monomia
 
 Then every function field $K$ in $\Omega$ of transcendence degree $n$ has a monomial chart. If $\operatorname{rr}(K) = 1$, property (a) alone suffices.
 
-Node: SG0V10170W · Lean: `Singularity.Monomialization.MonomialChartsFromResolution`
+Node: SG0V10170W · Lean: `Singularity.Monomialization.exists_isMonomialChart_of_resolves`
 
-Lean: stated, not proved, as the named input `Singularity.Monomialization.MonomialChartsFromResolution`, with properties (a) and (b) as `Singularity.Monomialization.ResolvesIntegralAffine` and `Singularity.Monomialization.ResolvesDivisors`, (b) for integral varieties over $k$. Steps 2 and 3 of the proof are `Singularity.Monomialization.exists_monomial_of_resolves`, for a valuation ring of any rank, and Steps 4 and 5 are `Singularity.Monomialization.exists_isMonomialChart_of_isRegularSystemOfParameters`; Step 1 and the assembly are not in Lean.
+Lean: `Singularity.Monomialization.exists_isMonomialChart_of_resolves`, with properties (a) and (b) as `Singularity.Monomialization.ResolvesIntegralAffine` and `Singularity.Monomialization.ResolvesDivisors`, (b) for integral varieties over $k$. Steps 2 and 3 of the proof are `Singularity.Monomialization.exists_monomial_of_resolves`, for a valuation ring of any rank, and Steps 4 and 5 are `Singularity.Monomialization.exists_isMonomialChart_of_isRegularSystemOfParameters`.
 
 *Proof.* Let $r = \operatorname{rr}(K)$, $s = s(K)$ and $c = \operatorname{cork}(K)$, so that $r + c + s = n$. As in Step 3 of the proof of Proposition 17.2.12, $r \ge 1$.
 
@@ -210,7 +210,7 @@ Step 5 (the residue coordinates). The field $\kappa(R)$ is finitely generated ov
 
 Node: SG0V10170X · Lean: `Singularity.Monomialization.exists_isTerminalPair_of_trdeg_le_two`, `Singularity.Monomialization.exists_isTerminalPair_of_trdeg_le_three`
 
-Lean: for every function field of positive corank, (a) is `Singularity.Monomialization.exists_isTerminalPair_of_trdeg_le_two` over every perfect field and (b) is `Singularity.Monomialization.exists_isTerminalPair_of_trdeg_le_three` for $p > 0$, with A.7.1 `Singularity.LipmanSurfaceResolution`, A.7.3 `Singularity.ThreefoldResolution`, A.7.2(b) `Singularity.EmbeddedResolutionOfDivisors` and Proposition 17.2.13 `Singularity.Monomialization.MonomialChartsFromResolution` as hypotheses. With them $\mathrm T_2$ is `Singularity.Monomialization.statementT_two` and $\mathrm T_3$ is `Singularity.Monomialization.statementT_three`.
+Lean: for every function field of positive corank, (a) is `Singularity.Monomialization.exists_isTerminalPair_of_trdeg_le_two` over every perfect field and (b) is `Singularity.Monomialization.exists_isTerminalPair_of_trdeg_le_three` for $p > 0$, with A.7.1 `Singularity.LipmanSurfaceResolution`, A.7.3 `Singularity.ThreefoldResolution` and A.7.2(b) `Singularity.EmbeddedResolutionOfDivisors` as hypotheses; Proposition 17.2.13 enters as `Singularity.Monomialization.exists_isMonomialChart_of_resolves`. With them $\mathrm T_2$ is `Singularity.Monomialization.statementT_two` and $\mathrm T_3$ is `Singularity.Monomialization.statementT_three`.
 
 *Proof.* By Proposition 17.2.12 it suffices to show that the fields in question have a monomial chart, and by Proposition 17.2.13 it suffices to check its hypotheses.
 
