@@ -20,7 +20,7 @@ with finitely many nonzero $P_k$. For $r > 0$ the *MacLane degree* $m(\psi, a, r
 
 Node: SG0V101606 · Lean: `Singularity.Monomialization.macLaneDegree`
 
-Lean: the q-adic expansion is `Singularity.Monomialization.qAdicCoeff`.
+Lean: the q-adic expansion is `Singularity.Monomialization.qAdicCoeff`, with existence `Singularity.Monomialization.eq_sum_qAdicCoeff` and uniqueness `Singularity.Monomialization.qAdicCoeff_eq_of_eq_sum`. For $\psi = X^q - a$ the expansion is `Singularity.Monomialization.qAdicCoeff_X_pow_sub_C`, and $m(\psi, a, r) = 1$ is `Singularity.Monomialization.macLaneDegree_X_pow_sub_C`.
 
 The expansion exists and is unique because $X^q - a$ is monic: divide $\psi$ by $X^q - a$ with remainder $P_0$, divide the quotient again, and so on. The MacLane degree is defined, since $\psi \ne 0$ forces some $P_k \ne 0$, and it does not exceed $\deg\psi/q$. In E2 of Chapter 15, $\psi = Y^p - x$, $a = x$ and $q = p$: then $\psi = (Y^p - x)^1$, so $P_1 = 1$, $P_0 = 0$, and $m(\psi, x, r) = 1$ for every $r$. The expansion in powers of $X - b_0$, which is the Taylor expansion at $b_0$, is a different object: its coefficients lie in $F(b_0)$, not in $F$, and it carries no information about the field $F$.
 

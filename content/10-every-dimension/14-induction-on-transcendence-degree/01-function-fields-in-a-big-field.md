@@ -50,9 +50,9 @@ The first lemma says that a function field in $\Omega$ is never algebraic over $
 
 **Lemma 14.1.2 (no algebraic function fields).** (a) Let $E$ be a field with a real absolute value and $F \subseteq E$ a subfield on which the absolute value is trivial. Then $\lvert b\rvert = 1$ for every nonzero $b \in E$ algebraic over $F$. (b) Every function field in $\Omega$ has transcendence degree at least $1$ over $k$.
 
-Node: SG0V101402 · Lean: none
+Node: SG0V101402 · Lean: in parts, below
 
-Lean: the first claim only for the subfield k of the big field, `Singularity.Monomialization.absVal_eq_one_of_isAlgebraic`, and the second claim, `Singularity.Monomialization.IsFunctionFieldIn.trdeg_ne_zero`.
+Lean: part (a) is `Singularity.Monomialization.valuation_eq_one_of_isAlgebraic`, for every valuation trivial on $F$, and part (b) is `Singularity.Monomialization.IsFunctionFieldIn.trdeg_ne_zero`.
 
 *Proof.* (a) Let $b^m + c_{m-1}b^{m-1} + \dots + c_0 = 0$ be the minimal equation of $b \ne 0$ over $F$, so $c_0 \ne 0$ and $\lvert c_i\rvert \in \{0, 1\}$. If $\lvert b\rvert > 1$, then $\lvert c_ib^i\rvert \le \lvert b\rvert^i < \lvert b\rvert^m$ for $i < m$, so the sum has absolute value $\lvert b\rvert^m \ne 0$, which is impossible. If $\lvert b\rvert < 1$, then $\lvert c_ib^i\rvert < 1 = \lvert c_0\rvert$ for $i \ge 1$ (with $c_m = 1$), so the sum has absolute value $1$, which is again impossible. So $\lvert b\rvert = 1$.
 

@@ -84,7 +84,7 @@ Over a field that is not perfect, Part IV reaches Statement M only through a per
 
 Node: SG0V102202 · Lean: `Singularity.resolution_of_finiteType_over_perfect`
 
-Lean: the form with the named inputs `Singularity.Monomialization.MonomializationInputs`, Theorem 13.4.3 with A.4.15 and A.4.14, and `Singularity.OneBlowup.OneBlowupInputs`, the inputs of the proof of Theorem 12.3.1, as hypotheses is `Singularity.resolution_of_finiteType_over_perfect`.
+Lean: the form with the named inputs `Singularity.Monomialization.MonomializationInputs`, Theorem 13.4.3 with A.4.15 and A.4.14, and `Singularity.OneBlowup.OneBlowupInputs`, the inputs of the proof of Theorem 12.3.1, as hypotheses is `Singularity.resolution_of_finiteType_over_perfect`. Steps 1, 3 and 4, with Statement $M_{n+r}(F)$ as a hypothesis, are `Singularity.resolution_of_finiteType_over_perfect_of_monomialization`. For $n + r \le 2$ the theorem holds with no hypothesis of Part IV, `Singularity.resolution_of_finiteType_over_perfect_two`, and for $n + r \le 3$ with Statements O and X in transcendence degree $2$ over $F$, `Singularity.resolution_of_finiteType_over_perfect_three`; both still assume Statements F, C and P, the inputs of Theorem 12.3.1 and the cited resolution theorems, and the second also `Singularity.Monomialization.MonomializationInputs`.
 
 *Proof.* Step 1 ($k$ is F-finite). By Proposition 3.2.5, $k$ has a $p$-basis of $r$ elements.
 

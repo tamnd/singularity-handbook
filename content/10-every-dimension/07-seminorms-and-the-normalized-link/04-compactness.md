@@ -27,9 +27,9 @@ The affine case is Proposition 2.2.5. We first prove it again in the form in whi
 1. The set $\Sigma$ of families $t$ such that $f \mapsto t_f$ is a multiplicative seminorm on $A$ is closed in $[0, 1]^A$, and so is the subset $\Sigma_\pi = \{t \in \Sigma : \max_it_{\pi_i} = e^{-1}\}$. Hence $\Sigma$ and $\Sigma_\pi$ are compact and Hausdorff.
 2. If $A$ is of finite type over $k$ and $X = \operatorname{Spec}A$, the map $\Phi \colon X^\beth \to [0, 1]^A$, $\Phi(w) = (\lvert f\rvert_w)_{f \in A}$, is a homeomorphism onto $\Sigma$, and it maps $\mathcal L(X, (\pi_1, \dots, \pi_r))$ onto $\Sigma_\pi$.
 
-Node: SG0V10070N · Lean: none
+Node: SG0V10070N · Lean: in parts, below
 
-Lean: part (1) for $\Sigma$, `Singularity.isClosed_range_coe_boundedSeminorm` and `Singularity.isCompact_range_coe_boundedSeminorm`; that $\Sigma_\pi$ is closed is not stated. Part (2), for $A$ Noetherian, `Singularity.BethPoint.isEmbedding_sectionValue_top` and `Singularity.BethPoint.range_sectionValue_top`, and for the link `Singularity.LinkPoint.isEmbedding_sectionValue_top` and `Singularity.LinkPoint.range_sectionValue_top`; on an affine scheme the topology of `Singularity.BethPoint` is thus the topology of pointwise convergence.
+Lean: part (1) for $\Sigma$, `Singularity.isClosed_range_coe_boundedSeminorm` and `Singularity.isCompact_range_coe_boundedSeminorm`, and for $\Sigma_\pi$, `Singularity.isClosed_affineNormalizedLink`, `Singularity.isCompact_affineNormalizedLink` and `Singularity.t2Space_affineNormalizedLink`. Part (2), for $A$ Noetherian, `Singularity.BethPoint.isEmbedding_sectionValue_top` and `Singularity.BethPoint.range_sectionValue_top`, and for the link `Singularity.LinkPoint.isEmbedding_sectionValue_top` and `Singularity.LinkPoint.range_sectionValue_top`; on an affine scheme the topology of `Singularity.BethPoint` is thus the topology of pointwise convergence.
 
 *Proof.* (1) The cube $[0, 1]^A$ is compact by Tychonoff's theorem and Hausdorff as a product of Hausdorff spaces. For each $f \in A$ the coordinate $t \mapsto t_f$ is continuous on $[0, 1]^A$. A family $t$ lies in $\Sigma$ if and only if it satisfies the conditions
 $$t_0 = 0, \qquad t_1 = 1, \qquad t_c = 1 \ (c \in k^\times), \qquad t_{fg} = t_ft_g, \qquad t_{f+g} \le \max(t_f, t_g) \ (f, g \in A),$$

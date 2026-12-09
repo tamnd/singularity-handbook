@@ -110,11 +110,15 @@ Compare this with Example 18.3.9, where $\partial_y = \theta_1$ satisfies $|\par
 $$v(g_I^px^{I_1}y^{I_2}) = p\,v(g_I) + I_1 + I_2\sqrt2 \in (I_1 + p\mathbb Z) + (I_2 + p\mathbb Z)\sqrt2.$$
 Since $1$ and $\sqrt2$ are linearly independent over $\mathbb Q$, two terms with $I \ne J$ have different values. So the term of least value dominates, $|g| = \max_I|g_I^px^{I_1}y^{I_2}|$, and form (iii) of Proposition 18.4.4 holds with $C = 1$. Over a perfect field thickness here also follows from Corollary 17.2.4, since E4 has corank $0$; the computation above shows it directly. The same argument applies to every Abhyankar valuation of $k(x_1, \dots, x_n)$ that is monomial in $x_1, \dots, x_n$ with values linearly independent over $\mathbb Q$.
 
+Lean: the value group lies in $\mathbb Z + \mathbb Z\sqrt 2$ by `Singularity.MonomialPoint.exists_order_eq`, the term of least value dominates by `Singularity.MonomialPoint.le_monoValuation_sum`, and $v$ is thick by `Singularity.MonomialPoint.isAbsolutelyThick`. The last sentence is not in Lean.
+
 **Example 18.4.8 (the corank one point is thick).** Let $k$ be an F-finite field with $p$-basis $B_k$, and let $K = k(x, y)$ be the field of Example 18.3.9, with $p$-basis $B = B_k \cup \{x, y\}$ and dual derivations $\partial_b$ ($b \in B_k$), $\partial_x$, $\partial_y$. Then for all $g \in K$
 $$|\partial_yg| \le e|g|, \qquad |\partial_xg| \le e^{1 + 1/\ell_1}|g|, \qquad |\partial_bg| \le |g| \quad (b \in B_k).$$
 So $K$ is thick, and since it is not Abhyankar (Example 18.3.9), it satisfies the hypotheses of Statement F, and the translation along $y$ is an approximate additive flow there.
 
 Node: SG0V10180M · Lean: none
+
+Lean: over an F-finite field $k$, $K$ is thick by `Singularity.CorankOne.isAbsolutelyThick_pointValuation`. The bounds for $\partial_y$ and $\partial_b$ are `Singularity.CorankOne.pointValuation_pBasisPartial_y_le` and `Singularity.CorankOne.pointValuation_pBasisPartial_const_le`, and $\partial_x$ is bounded by `Singularity.CorankOne.pointValuation_pBasisPartial_x_le`, with a constant that Lean does not compare with $e^{1 + 1/\ell_1}$. That the valuation is not Abhyankar is not in Lean.
 
 *Proof.* The derivation $\partial_y$ vanishes on $B_k \cup \{x\}$, hence on $k(x)$, and takes the value $1$ on $y$; so it is the first coefficient $\theta_1$ of the translation $\theta$ of Example 18.3.9, and Step 3 there gives $|\partial_yg| \le \mu_g|g| < e|g|$.
 

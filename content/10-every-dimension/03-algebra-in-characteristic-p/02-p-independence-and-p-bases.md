@@ -114,9 +114,9 @@ Proposition 3.2.5 recovers, over a perfect field, the classical fact that functi
 
 **Lemma 3.2.6 (separable algebraic extensions).** Let $L/M$ be a separable algebraic extension of fields of characteristic $p$. Then $M$ and $L^p$ are linearly disjoint over $M^p$, $L = L^p(M)$, and every $p$-basis of $M$ is a $p$-basis of $L$. In particular $\operatorname{pdeg}L = \operatorname{pdeg}M$ and $L/M$ is separable in the sense of Definition 3.2.2.
 
-Node: SG0V10030A · Lean: none
+Node: SG0V10030A · Lean: in parts, below
 
-Lean: only `Singularity.pDegree_eq_of_isSeparable` and, for a finite p-basis, `Singularity.IsPBasis.image_of_isSeparable_bot`.
+Lean: the linear disjointness, which is separability in the sense of Definition 3.2.2, is `Singularity.preservesPIndep_iff_isTranscendentalSeparable`, $L = L^p(M)$ is `Singularity.Algebra.pSubring_eq_top_of_isSeparable`, the claim on $p$-bases, finite or not, is `Singularity.IsPBasisSet.image_of_isSeparable`, and $\operatorname{pdeg}L = \operatorname{pdeg}M$ is `Singularity.pDegree_eq_of_isSeparable`.
 
 *Proof.* Fix an algebraic closure $\Omega$ of $L$. Its Frobenius is an automorphism, and its inverse carries $M^p, M, L^p$ onto $M, M^{1/p}, L$. So it suffices to show that $M^{1/p}$ and $L$ are linearly disjoint over $M$, that is, that every family in $L$ linearly independent over $M$ stays independent over $M^{1/p}$. A finite family lies in a finite subextension, which is $M(\theta)$ for some $\theta$ by the primitive element theorem for separable extensions, so it suffices that $1, \theta, \dots, \theta^{r-1}$ stay independent over $M^{1/p}$, where $r = [M(\theta) : M]$. Let $g$ be the minimal polynomial of $\theta$ over $M$, and let $g_1 \in M^{1/p}[T]$ be the monic minimal polynomial of $\theta$ over $M^{1/p}$, a factor of $g$. The coefficients of $g_1$ are polynomials in roots of $g$, so they are separable over $M$; they also lie in $M^{1/p}$, so they are purely inseparable over $M$. An element that is both is a root of its minimal polynomial $T^{p^f} - c$ (Proposition 3.1.4(d)), which is separable only when $f = 0$, so it lies in $M$. Hence $g_1 \in M[T]$, so $g_1 = g$ and $[M^{1/p}(\theta) : M^{1/p}] = r$, as required.
 
@@ -134,9 +134,9 @@ For $\alpha \in L$ the element $\alpha$ is separable over $M(\alpha^p)$ and is t
 
 If they hold, every $p$-basis of $k$ extends to a $p$-basis of $K$.
 
-Node: SG0V10030B · Lean: none
+Node: SG0V10030B · Lean: in parts, below
 
-Lean: conditions (i) and (ii) are equivalent for every extension, as `Singularity.isTranscendentalSeparable_iff_isReduced_tensorProduct`, with any field over $k$ whose $p$-th powers lie in $k$ and in which every element of $k$ is a $p$-th power in place of $k^{1/p}$ (one exists by `Singularity.exists_field_algebraMap_eq_pow`); conditions (i), (iii) and (iv) only for k with a finite p-basis, as `Singularity.macLane_tfae`, and the last claim for K F-finite, as `Singularity.exists_isPBasis_superset_image`.
+Lean: conditions (i) and (ii) are equivalent for every extension, as `Singularity.isTranscendentalSeparable_iff_isReduced_tensorProduct`, with any field over $k$ whose $p$-th powers lie in $k$ and in which every element of $k$ is a $p$-th power in place of $k^{1/p}$ (one exists by `Singularity.exists_field_algebraMap_eq_pow`). Conditions (i), (iii) and (iv) are equivalent for every field $k$, as `Singularity.macLane_tfae_set`, and the last claim, for every $p$-basis of $k$, is `Singularity.exists_isPBasisSet_superset_image`.
 
 *Proof.* Let $B$ be a $p$-basis of $k$. By Theorem 3.2.3 the $p$-monomials in $B$ form a basis of $k$ over $k^p$, and $B$ is $p$-independent in $K$ exactly when these monomials are linearly independent over $K^p$. By the remark after Definition 3.2.2, linear disjointness of $k$ and $K^p$ over $k^p$ holds if and only if one basis of $k$ over $k^p$ stays independent over $K^p$, if and only if every family independent over $k^p$ does. This gives (i) $\Rightarrow$ (iv) $\Rightarrow$ (iii) $\Rightarrow$ (i).
 

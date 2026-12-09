@@ -48,9 +48,9 @@ Part (a) has no converse in the other direction: $K/E$ need not be separable whe
 
 **Proposition 23.1.3 (fields of definition).** Let $X$ be a reduced separated scheme of finite type over a field $K$. There is a finite set $S \subseteq K$ such that for every subfield $E \subseteq K$ with $S \subseteq E$ there is a scheme $X_E$ of finite type over $E$ with $X_E \times_EK \cong X$ over $K$. Every scheme $X_E$ of finite type over a subfield $E$ with $X_E \times_EK \cong X$ is reduced and separated, and $\dim X_E = \dim X$.
 
-Node: SG0V102303 · Lean: none
+Node: SG0V102303 · Lean: in parts, below
 
-Lean: the form with the cited inputs `Singularity.SchemeOverFilteredUnion` (A.6.1) and `Singularity.KrullDimBaseChangeField` (A.6.4) as hypotheses is `Singularity.exists_model_over_subfield` and `Singularity.isVariety_of_isPullback_specOfSubfield`.
+Lean: with the cited inputs `Singularity.SchemeOverFilteredUnion` (A.6.1) and `Singularity.KrullDimBaseChangeField` (A.6.4) as hypotheses, the existence of $X_E$ is `Singularity.exists_model_over_subfield`, and the claim on every such $X_E$ is `Singularity.isVariety_of_isPullback_specOfSubfield`. Appendix A.6.2 is proved.
 
 *Proof.* *Existence.* The field $K$ is the union of the directed family of its subfields $K_i$ that are finitely generated over $\mathbb F_p$, so $\operatorname{Spec}K = \lim_i\operatorname{Spec}K_i$, a limit of affine schemes along affine transition maps. Since $K$ is Noetherian, $X$ is of finite presentation over $K$. By [Stacks, Tag 01ZM] there are an index $i$ and a scheme $X_i$ of finite presentation over $K_i$ with $X_i \times_{K_i}K \cong X$. Let $S$ be a finite set of generators of $K_i$ over $\mathbb F_p$. If $E \supseteq S$, then $E \supseteq K_i$, and $X_E = X_i \times_{K_i}E$ satisfies $X_E \times_EK = X_i \times_{K_i}K \cong X$. Concretely, $S$ consists of the coefficients of the equations of a finite affine cover of $X$ and of the gluing data; compare [EGA4, 8.8.2 and 8.10.5].
 
@@ -69,7 +69,7 @@ Lean: the form with the cited inputs `Singularity.SchemeOverFilteredUnion` (A.6.
 
 The field $K_0$ need not be finitely generated, and $K/K_0$ need not be algebraic.
 
-Node: SG0V102304 · Lean: none
+Node: SG0V102304 · Lean: in parts, below
 
 Lean: the form with the cited inputs `Singularity.SeparableGeometricallyRegular`, `Singularity.ReducedBaseChangeSeparable`, `Singularity.KrullDimBaseChangeField` and `Singularity.BlowupFlatBaseChange` as hypotheses is `Singularity.isVariety_baseChange_of_separable` for part (1) and `Singularity.strongResolution_baseChange_of_separable` for part (2).
 

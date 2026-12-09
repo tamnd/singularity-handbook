@@ -30,6 +30,8 @@ This follows by comparing coefficients of $t^m$ in $(1 + t)^j = \prod_e(1 + t^{p
 $$D^{(m)} = \prod_e\frac{(D^{(p^e)})^{m_e}}{m_e!},$$
 and the operators $D^{(p^e)}$, $e \ge 0$, generate all the $D^{(m)}$. In characteristic $0$ the single operator $D$ generates them, as $D^{(m)} = D^m/m!$; in characteristic $p$ one needs a new generator at every power of $p$.
 
+Lean: $D^p = 0$ on $k(x)$ is `Singularity.RatFuncTranslation.iterate_derivY_eq_zero`, the truncated exponential is not multiplicative by `Singularity.RatFuncTranslation.truncExp_mul_ne`, and no operator $\sum_ic_iD^i$ agrees with $D^{(p)}$ by `Singularity.RatFuncTranslation.not_forall_sum_iterate_derivY_eq`. For an iterative Hasse-Schmidt map, $\theta_1^n = n!\,\theta_n$ is `Singularity.HasseSchmidtMap.IsIterative.iterate_coeff_one`. The table for $p = 3$ and Lucas' theorem are not in Lean.
+
 **Figure 18.1.1 (Pascal's triangle modulo 3).** Rows $0$ to $27$ of Pascal's triangle, each entry $\binom jm$ drawn as a dot when it is nonzero modulo $3$ and left blank otherwise; the rows $j = 1, 3, 9, 27$ are marked. Row $j$ lists the coefficients of $D^{(m)}$ on $x^j$, $0 \le m \le j$. A marked row $j = 3^e$ has dots only at its two ends, because $\tau(x^{3^e}) = x^{3^e} + t^{3^e}$. By Lucas' theorem the picture is self-similar: rows $0$ to $8$ form a triangle $T$, and rows $9a$ to $9a + 8$ for $a = 0, 1, 2$ consist of copies of $T$ placed at the positions of the dots of row $a$, each multiplied by the corresponding entry of row $a$. The blank triangles between the copies are the coefficients killed by the characteristic.
 
 **Example 18.1.2 (no Tschirnhausen translation in characteristic 2).** Let $k$ have characteristic $2$ and $f = y^2 + xy + x^3 \in k[x, y]$. For every $a \in k[[x]]$,
