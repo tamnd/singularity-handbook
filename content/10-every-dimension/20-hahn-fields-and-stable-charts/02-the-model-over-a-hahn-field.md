@@ -32,7 +32,7 @@ This is Definition 5.2.2, repeated so that the chapter can be read on its own. F
 
 Node: SG0V10200A · Lean: `Singularity.Charts.exists_algHom_absVal_eq`
 
-Lean: (a), `Singularity.Charts.isAlgClosed_model`, and (b), with the value group `Singularity.Charts.exists_absVal_eq` and the residue field `Singularity.Charts.residueRingHom_surjective`. Part (c) is `Singularity.Charts.exists_algHom_absVal_eq`, Theorem 5.2.5 (a), from the named inputs `Singularity.Monomialization.KaplanskyUniqueness` (A.4.15) and `Singularity.Monomialization.KrullBound` (A.4.14).
+Lean: (a), `Singularity.Charts.isAlgClosed_model`, and (b), with the value group `Singularity.Charts.exists_absVal_eq` and the residue field `Singularity.Charts.residueRingHom_surjective`. Part (c) is `Singularity.Charts.exists_algHom_absVal_eq`, Theorem 5.2.5 (a), from the named input `Singularity.Monomialization.KaplanskyUniqueness` (A.4.15).
 
 *Proof.* (a) The group $\mathbb R$ is divisible and $\kappa$ is algebraically closed, so $\hat\Omega$ is algebraically closed by Theorem 5.1.6 (a). (b) By Theorem 5.1.4, $\hat\Omega$ is a valued field with value group $\mathbb R$ and residue field $\kappa$, and the residue of an element of value $0$ is its constant coefficient. By Theorem 5.1.5 (a) it is maximal, and by Theorem 5.1.5 (b) it is complete, since $\mathbb R \subseteq \mathbb R$. (c) This is Theorem 5.2.5 (a), applied to the valuation $-\log|\cdot|$ of $K$. A valued function field is finitely generated over $k$, so its transcendence degree is finite. $\square$
 
