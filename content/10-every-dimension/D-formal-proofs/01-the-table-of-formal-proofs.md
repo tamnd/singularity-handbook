@@ -53,7 +53,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 3.4.2 | SG0V10030P | `Singularity.IsFFinite.quotient`, `Singularity.IsFFinite.localization`, `Singularity.IsFFinite.of_finiteType`, `Singularity.IsFFinite.of_finite`, `Singularity.IsFFinite.adicCompletion_maximalIdeal` | proved |
 | Theorem 3.4.3 | SG0000000N | `Singularity.Algebra.isRegularLocalRing_iff_flat_frobenius` | proved |
 | Theorem 3.4.4 | SG0V10030Q | `Singularity.isRingPBasis_sumElim_of_isFFinite` | proved |
-| Theorem 3.4.5 | SG0V10030R | `Singularity.Algebra.KunzExcellence` | stated |
+| Theorem 3.4.5 | SG0V10030R | `Singularity.Algebra.isJ2_of_isFFinite`, `Singularity.Algebra.isNagataRing_of_isFFinite` | partial |
 | Theorem 3.5.2 | SG0000000P | `Singularity.cohen_structure` | proved |
 | Theorem 3.5.3 | SG0V10030T | `Singularity.IsPBasisSet.existsUnique_isCoefficientField`, `Singularity.IsPBasisSet.coefficientFieldEquiv`, `Singularity.Algebra.exists_ringHom_residue_section_of_perfectRing`, `Singularity.Algebra.IsCoefficientField.eq`, `Singularity.Algebra.exists_ringEquiv_coefficientField_change` | proved |
 | Proposition 3.5.4 | SG0V10030V | `Singularity.Algebra.isDiscreteValuationRing_groundLocalRing`, `Singularity.Algebra.maximalIdeal_groundLocalRing`, `Singularity.Algebra.residueFieldGroundEquiv_residue_X`, `Singularity.Algebra.residueFieldGroundEquiv_residue_C`, `Singularity.Algebra.not_forall_mem_coefficientField_groundCompletion` | proved |
@@ -104,20 +104,20 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 6.1.7 | SG0V100606 | `Singularity.IsBlowup.exists_comap_compositeIdeal_eq`, `Singularity.IsBlowup.exists_isBlowup_comp`, `Singularity.map_compositeIdeal_ideal_of_isIso` | proved |
 | Corollary 6.1.8 | SG0V100607 | `Singularity.IsBlowupSequenceIn.exists_isBlowup` | proved |
 | Proposition 6.1.9 | SG0V100608 | `Singularity.ProjectiveBirationalIsBlowup` | stated |
-| Theorem 6.2.4 | SG0V10060C | `Singularity.exists_isNormalization_of_locallyOfFiniteType`, `Singularity.LocallyUniversallyFiniteNormalization`, `Singularity.LocallyUniversallyFiniteNormalization.exists_isNormalization`, `Singularity.LocallyUniversallyFiniteNormalization.exists_isNormalizedBlowup`, `Singularity.exists_isNormalizedBlowup`, `Singularity.FiniteNormalizationOverQuasiExcellent` | partial |
+| Theorem 6.2.4 | SG0V10060C | `Singularity.exists_isNormalization_of_locallyOfFiniteType`, `Singularity.LocallyUniversallyFiniteNormalization`, `Singularity.LocallyUniversallyFiniteNormalization.exists_isNormalization`, `Singularity.LocallyUniversallyFiniteNormalization.exists_isNormalizedBlowup`, `Singularity.exists_isNormalizedBlowup`, `Singularity.Algebra.UniversallyFiniteNormalization.of_isFFinite`, `Singularity.Algebra.finite_integralClosure_of_isFFinite`, `Singularity.LocallyUniversallyFiniteNormalization.spec_isFFinite`, `Singularity.LocallyUniversallyFiniteNormalization.of_isFFinite`, `Singularity.FiniteNormalizationOverQuasiExcellent` | partial |
 | Proposition 6.2.5 | SG0V10060D | `Singularity.IsNormalizedBlowup.universalProperty`, `Singularity.IsNormalizedBlowup.isNowhereDense_support_comap`, `Singularity.IsNormalizedBlowup.exists_iso_comp`, `Singularity.IsNormalizedBlowup.mul_left` | proved |
 | Theorem 6.2.6 | SG0V10060E | `Singularity.isIntegralOverIdeal_iff_forall_valuation` | proved |
 | Corollary 6.2.7 | SG0V10060F | `Singularity.isIntegralOverIdeal_stalkIdeal_iff_of_dominatingDVR`, `Singularity.IsNormalizedBlowup.exists_iso_of_dominatingDVR`, `Singularity.isIntegralOverIdeal_stalkIdeal_pow_iff_of_dominatingDVR` | proved |
 | Theorem 6.2.8 | SG0V10060G | `Singularity.IsNormalizedBlowup.reesValuations` | proved |
-| Proposition 6.2.9 | SG0V10060H | `Singularity.Algebra.normalizedChart_eq_integralClosure`, `Singularity.IsBlowup.isNormalizedBlowup_of_integralClosurePow_le`, `Singularity.IsNormalizedBlowup.comap_integralClosurePowSheaf_eq_pow`, `Singularity.IsNormalizedBlowup.exists_isBlowup_integralClosurePowSheaf_of_isQuasiExcellent` | partial |
-| Proposition 6.2.10 | SG0V10060J | `Singularity.IsNormalizedBlowup.exists_isNormalizedBlowup_comp`, `Singularity.compositeIdeal`, `Singularity.IsNormalizedBlowup.map_compositeIdeal_ideal`, `Singularity.normalizedBlowupComposition`, `Singularity.support_compositeIdeal_subset`, `Singularity.IsNormalizedBlowup.comp_of_comap_eq`, `Singularity.IsNormalizedBlowup.of_comap_eq`, `Singularity.IsNormalizedBlowup.exists_map_stalkIdeal_eq_pow_mul`, `Singularity.IsNormalizedBlowup.exists_isNormalizedBlowup_comp_of_isQuasiExcellent`, `Singularity.FiniteNormalizationOverQuasiExcellent`, `Singularity.IsNormalizedBlowup.comp_of_comap_eq_of_isDomain`, `Singularity.IsNormalizedBlowup.map_compositeIdeal_ideal_of_isDomain`, `Singularity.exists_finset_isIntegral_open`, `Singularity.IsNormalizedBlowup.isIso_c`, `Singularity.IsNormalizedBlowup.isIso_c_of_isDomain` | partial |
+| Proposition 6.2.9 | SG0V10060H | `Singularity.Algebra.normalizedChart_eq_integralClosure`, `Singularity.IsBlowup.isNormalizedBlowup_of_integralClosurePow_le`, `Singularity.IsBlowup.isNormalizedBlowup_of_integralClosurePow_le_of_isDomain`, `Singularity.IsNormalizedBlowup.comap_integralClosurePowSheaf_eq_pow`, `Singularity.IsNormalizedBlowup.exists_isBlowup_integralClosurePowSheaf_of_isQuasiExcellent` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
+| Proposition 6.2.10 | SG0V10060J | `Singularity.IsNormalizedBlowup.isIso_c_of_isDomain`, `Singularity.IsNormalizedBlowup.exists_isNormalizedBlowup_comp_of_isQuasiExcellent`, `Singularity.IsNormalizedBlowup.exists_map_stalkIdeal_eq_pow_mul_of_isIntegral_open`, `Singularity.IsNormalizedBlowup.comp_of_comap_eq_of_isDomain` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
 | Proposition 6.2.11 | SG0V10060K | `Singularity.isBlowup_spec_subalgebra`, `Singularity.isBlowup_spec_integralClosure`, `Singularity.isInteger_smul_of_mem_comap_span`, `Singularity.isDomain_and_isIntegrallyClosed_localization_iff`, `Singularity.IsNormalization.exists_isBlowup` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
 | Proposition 6.3.4 | SG0V10060P | `Singularity.exists_logChart_free_of_span_eq_maximalIdeal`, `Singularity.LogChart.isRegularLocalRing_of_free`, `Singularity.LogChart.span_freeMono_sup_eq_maximalIdeal`, `Singularity.LogChart.radical_eq_span_prod_freeMono`, `Singularity.exists_logChart_free_iff` | proved |
 | Theorem 6.3.5 | SG0V10060Q | `Singularity.KatoLogRegularNormal`, `Singularity.KatoLogRegularLocusOpen` | stated |
 | Proposition 6.3.6 | SG0V10060R | `Singularity.OneBlowup.isMonomialIn_of_le_radical` | proved |
 | Proposition 6.3.7 | SG0V10060S | `Singularity.IsSncDivisor.stalkIdeal_componentIdeal_of_isStratumPoint`, `Singularity.IsSncDivisor.isRegularScheme_isSncDivisor_of_isBlowup`, `Singularity.IsSncDivisor.isMonomialIn_pullbackIdealAt` | partial |
 | Proposition 6.4.4 | SG0V10060X | `Singularity.Toric.toricRing`, `Singularity.Toric.toricScheme`, `Singularity.Toric.faceHom`, `Singularity.Fan.toricVariety`, `Singularity.Fan.ι`, `Singularity.Fan.opensRange_ι_inf`, `Singularity.Fan.exists_overlap`, `Singularity.Toric.fg_monoid`, `Singularity.Toric.nsmul_mem_monoid_iff`, `Singularity.Toric.closure_monoid_eq_top`, `Singularity.Toric.exists_mem_interior_dual`, `Singularity.Toric.torusEquiv`, `Singularity.Toric.isLocalization_faceHom_bot`, `Singularity.Toric.isLocalization_faceHom`, `Singularity.Toric.IsFace.isLatticeFace`, `Singularity.Toric.isDomain_toricRing`, `Singularity.Toric.isNoetherianRing_toricRing`, `Singularity.Toric.isIntegrallyClosed_monoid`, `Singularity.Toric.isNoetherianRing_monoid`, `Singularity.Toric.isIntegrallyClosed_toricRing`, `Singularity.Toric.ringKrullDim_toricRing`, `Singularity.Toric.regularMonoidEquiv`, `Singularity.Toric.regularAlgEquiv`, `Singularity.Toric.IsRegular.isRegularRing_toricRing`, `Singularity.Toric.IsRegular.isRegularScheme_toricScheme`, `Singularity.Toric.isRegular_of_isRegularRing`, `Singularity.Toric.isRegularRing_toricRing_iff`, `Singularity.Toric.isRegularScheme_toricScheme_iff`, `Singularity.Toric.orbitIdeal`, `Singularity.Toric.orbitQuotientEquiv`, `Singularity.Toric.map_faceHom_orbitIdeal`, `Singularity.Toric.exists_orbitCone`, `Singularity.Fan.orbitIdealSheaf`, `Singularity.Fan.idealSheaf`, `Singularity.Fan.comap_ι_orbitIdealSheaf`, `Singularity.Fan.exists_orbitCone`, `Singularity.Fan.regularLocus_eq_iSup`, `Singularity.Fan.exists_isRegular_of_mem_regularLocus`, `Singularity.Toric.isRegular_of_isRegularLocalRing_of_orbitIdeal_le`, `Singularity.Toric.exists_regular_coordinates`, `Singularity.Fan.exists_logChart_boundary`, `Singularity.Fan.mem_regularLocus_iff_isRegular`, `Singularity.Fan.exists_orbitCone_isRegular_iff`, `Singularity.Fan.exists_logChart_boundary_orbitCone`, `Singularity.Toric.exists_logChart_localization`, `Singularity.Fan.toricBasicProperties` | partial |
-| Theorem 6.4.5 | SG0V10060Y | `Singularity.starSubdivisionIsFan`, `Singularity.Toric.exists_mem_le_of_subdivides`, `Singularity.Fan.subdivisionMorphism`, `Singularity.Toric.setOf_starSubdivision_le_of_notMem`, `Singularity.Toric.setOf_starSubdivision_le_of_mem`, `Singularity.Toric.exists_starHeight_eq_dotProduct`, `Singularity.Toric.IsFacet`, `Singularity.Toric.setOf_starSubdivision_le_of_mem_eq_facets`, `Singularity.Toric.starHeight_eq_div_of_isFace`, `Singularity.Toric.exists_isFacet_of_isFace`, `Singularity.Fan.isProper_subdivisionMorphism`, `Singularity.Fan.preimage_opensRange_ι_eq_iSup`, `Singularity.Fan.birational_subdivisionMorphism`, `Singularity.Fan.isIso_morphismRestrict`, `Singularity.Fan.preimage_torus`, `Singularity.Fan.isBlowup_orbitIdealSheaf_starSubdivision` | partial |
+| Theorem 6.4.5 | SG0V10060Y | `Singularity.starSubdivisionIsFan`, `Singularity.Toric.exists_mem_le_of_subdivides`, `Singularity.Fan.subdivisionMorphism`, `Singularity.Toric.setOf_starSubdivision_le_of_notMem`, `Singularity.Toric.setOf_starSubdivision_le_of_mem`, `Singularity.Toric.exists_starHeight_eq_dotProduct`, `Singularity.Toric.IsFacet`, `Singularity.Toric.setOf_starSubdivision_le_of_mem_eq_facets`, `Singularity.Toric.starHeight_eq_div_of_isFace`, `Singularity.Toric.exists_isFacet_of_isFace`, `Singularity.Fan.isProper_subdivisionMorphism`, `Singularity.Fan.preimage_opensRange_ι_eq_iSup`, `Singularity.Fan.birational_subdivisionMorphism`, `Singularity.Fan.isIso_morphismRestrict`, `Singularity.Fan.preimage_torus`, `Singularity.Fan.isBlowup_orbitIdealSheaf_starSubdivision`, `Singularity.IsBlowup` | partial |
 | Proposition 6.4.6 | SG0V10060Z | `Singularity.Toric.mem_integralClosure_monomialIdeal_iff`, `Singularity.Toric.isNormalizedBlowup_toricMorphism_monomialIdeal`, `Singularity.Toric.blowupMonomialIdealIso`, `Singularity.Toric.planeBlowupIso` | proved |
 | Theorem 6.5.3 | SG0V100612 | `Singularity.RegularSubdivisionExists`, `Singularity.regularSubdivisionExists` | proved |
 | Corollary 6.5.4 | SG0V100613 | `Singularity.Fan.regularSubdivision_resolution`, `Singularity.Fan.exists_isNormalizedBlowup_supportIdealSheaf`, `Singularity.Fan.starSequence_resolution` | proved |
@@ -161,7 +161,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 8.4.8 | SG0V10080R | `Singularity.LinkFrame.exists_controlsAt_of_hasLM`, `Singularity.LinkFrame.chartNearFibreAt_of_hasLM` | proved |
 | Theorem 8.5.1 | SG0V10080N | `Singularity.ReductionFFiniteInDim`, `Singularity.oneBlowup_of_propertyRAt` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
 | Corollary 8.5.2 | SG0V10080P | `Singularity.oneBlowup_of_statements`, `Singularity.exists_isStrongResolution_of_statements` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
-| Proposition 9.1.2 | SG0V100902 | `Singularity.isOpen_logRegularLocus`, `Singularity.KatoChartNear`, `Singularity.IsLogRegular.isDomain_isIntegrallyClosed_isCohenMacaulay`, `Singularity.isDomain_isIntegrallyClosed_isCohenMacaulay_of_isLogRegularAt`, `Singularity.KatoLogRegularNormal`, `Singularity.KatoLogRefinement` | partial |
+| Proposition 9.1.2 | SG0V100902 | `Singularity.isOpen_logRegularLocus`, `Singularity.IsLogRegular.isDomain_isIntegrallyClosed_isCohenMacaulay` | partial |
 | Theorem 9.1.4 | SG0V100904 | `Singularity.existsUnique_isLogTaylorMap_stalk` | proved |
 | Lemma 9.1.5 | SG0V100905 | `Singularity.taylorCoeffIdeal_eq_span_generators` | proved |
 | Lemma 9.1.6 | SG0V100906 | `Singularity.exists_substAlgHom_comp_eq_of_isLogTaylorMap`, `Singularity.taylorCoeffIdeal_eq_of_isLogTaylorMap`, `Singularity.exists_coeff_taylor_coeff_eq`, `Singularity.taylorCoeffIdeal_taylorCoeffIdeal`, `Singularity.eq_span_mono_of_taylorCoeffIdeal_le`, `Singularity.taylorCoeffIdeal_eq_span_mono`, `Singularity.hasLogLifting_stalk` | proved |
@@ -392,10 +392,10 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 |---|---|---|---|---|---|---|
 | 1 | 18 | 6 | 4 | 2 | 6 | 0 |
 | 2 | 4 | 4 | 0 | 0 | 0 | 0 |
-| 3 | 22 | 21 | 0 | 0 | 1 | 0 |
+| 3 | 22 | 21 | 0 | 1 | 0 | 0 |
 | 4 | 22 | 19 | 0 | 2 | 1 | 0 |
 | 5 | 15 | 15 | 0 | 0 | 0 | 0 |
-| 6 | 27 | 16 | 1 | 6 | 4 | 0 |
+| 6 | 27 | 16 | 3 | 4 | 4 | 0 |
 | 7 | 24 | 22 | 0 | 1 | 1 | 0 |
 | 8 | 13 | 10 | 3 | 0 | 0 | 0 |
 | 9 | 18 | 12 | 5 | 1 | 0 | 0 |
@@ -415,7 +415,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 23 | 15 | 13 | 2 | 0 | 0 | 0 |
 | 24 | 11 | 5 | 0 | 0 | 6 | 0 |
 | 25 | 3 | 1 | 2 | 0 | 0 | 0 |
-| all | 369 | 293 | 41 | 15 | 20 | 0 |
+| all | 369 | 293 | 43 | 14 | 19 | 0 |
 
 []{#v10-app-d-named-hypotheses}**Table D.1.3 (named hypotheses).**
 
@@ -425,6 +425,8 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Theorem 1.6.4 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Proposition 9.1.2, Theorem 12.1.3 |
 | Corollary 1.6.5 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Proposition 9.1.2, Theorem 12.1.3 |
 | Theorem 1.6.6 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Proposition 9.1.2, Theorem 12.1.3 |
+| Proposition 6.2.9 | Theorem 6.2.4 |
+| Proposition 6.2.10 | Theorem 6.2.4 |
 | Proposition 6.2.11 | Proposition 6.1.9, A.2.3 |
 | Proposition 8.2.2 | A.2.3 |
 | Theorem 8.5.1 | Statement P (open), Theorem 12.3.1 |
