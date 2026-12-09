@@ -166,9 +166,9 @@ The second result produces the input of Lemma 8.4.7 from local monomialization (
 1. For every stable ideal $J$ of $A$ there is a stable ideal $I$ with $I \rhd_w J$.
 2. If $\kappa_w$ is algebraic over $k$, then $A$ satisfies clause (R1) at $w$.
 
-Node: SG0V10080R · Lean: none
+Node: SG0V10080R · Lean: in parts, below
 
-Lean: only the forms that take the charts as hypotheses, `Singularity.LinkFrame.exists_controlsAt_of_hasChartsAt` and `Singularity.LinkFrame.chartNearFibreAt_of_hasClosedChartsAt`.
+Lean: over an F-finite field of characteristic $p$, with Lemma 9.1.8 as the named input `Singularity.KatoBoundarySections`, the first assertion is `Singularity.LinkFrame.exists_controlsAt_of_hasLM` and the second is `Singularity.LinkFrame.chartNearFibreAt_of_hasLM`. They go through the forms that take the charts as hypotheses, `Singularity.LinkFrame.exists_controlsAt_of_hasChartsAt` and `Singularity.LinkFrame.chartNearFibreAt_of_hasClosedChartsAt`.
 
 *Proof.* Part 1. Let $x$ be the centre of $w$ on $X$ and $U = \operatorname{Spec} B$ an affine open neighbourhood of $x$ with $\pi B = hB$. Then $B$ is an affine model in $\mathcal O_w$ (Definition 8.3.1). The ideal $J$ contains a power of $\pi$, so it is nonzero; let $\varphi_1, \dots, \varphi_m \in B$ be nonzero generators of $J$ on $U$. Local monomialization, applied to $B$ and $\Psi = \{h, \varphi_1, \dots, \varphi_m\}$, gives a monomial chart $C = (R; z_1, \dots, z_r; y_1, \dots, y_c; w_1, \dots, w_s)$ of $K$ with monomial denominators over $B$ in which $h$ and every $\varphi_j$ are adapted monomials.
 

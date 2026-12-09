@@ -18,6 +18,8 @@ Let $X$ be an integral scheme of finite type over a field $k$ with function fiel
 
 Node: SG0V102404 · Lean: none
 
+Lean: in the language of Zariski's models, where a model is a finite set of affine models of $K/k$, `Singularity.ZariskiReduction.exists_finset_isRegularModel_chart`, with the open step `Singularity.ZariskiReduction.exists_awayChart_isRegularModel`. The models $X_j$ are proper and birational over $X$; that $X_j \to X$ is projective is not in Lean.
+
 *Proof.* Cover $X$ by affine open subsets $\operatorname{Spec}A_1, \dots, \operatorname{Spec}A_m$, where each $A_l$ is a finitely generated $k$-algebra with fraction field $K$. By the remark above, the set $Z$ of valuation rings of $K$ with $k \subseteq V$ that have a centre on $X$ is
 $$Z = \operatorname{ZR}(K/A_1) \cup \dots \cup \operatorname{ZR}(K/A_m),$$
 in the notation of Definition 4.2.2, and each $\operatorname{ZR}(K/A_l)$ is quasi-compact by Theorem 4.2.6. So $Z$ is quasi-compact in the topology of $\operatorname{ZR}(K/k)$.

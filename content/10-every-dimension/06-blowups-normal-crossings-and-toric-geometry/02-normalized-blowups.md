@@ -135,7 +135,7 @@ For a scheme $X$ and a valuation $v$ of a function field of $X$, we say that $v$
 
 Node: SG0V10060F · Lean: none
 
-Lean: the second claim from A.1.16 (`Singularity.DominatingDVR`), which Lean proves, is `Singularity.IsNormalizedBlowup.exists_iso_of_dominatingDVR`. Without it Lean proves both claims for all dominating valuation rings, `Singularity.isIntegralOverIdeal_stalkIdeal_of_hasSameValuations` and `Singularity.IsNormalizedBlowup.exists_iso_of_hasSameValuations`.
+Lean: from A.1.16 (`Singularity.DominatingDVR`), which Lean proves, the first claim is `Singularity.isIntegralOverIdeal_stalkIdeal_iff_of_dominatingDVR`, and the second, without quasi-excellence, is `Singularity.IsNormalizedBlowup.exists_iso_of_dominatingDVR`. Without it Lean proves both claims for all dominating valuation rings, `Singularity.isIntegralOverIdeal_stalkIdeal_of_hasSameValuations` and `Singularity.IsNormalizedBlowup.exists_iso_of_hasSameValuations`. The consequence for $a\,v(I) = b\,v(J)$ is not in Lean.
 
 *Proof.* By property (e) of Definition 6.2.1 it suffices to compare the stalks $\overline{I_x}$ and $\overline{J_x}$ at every $x \in X$. By Theorem 6.2.6 for $R = \mathcal O_{X,x}$, an element $f \in R$ lies in $\overline{I_x}$ if and only if $v(f) \ge v(I_x)$ for all $v$ dominating $R$, if and only if $v(f) \ge v(J_x)$ for all such $v$, if and only if $f \in \overline{J_x}$.
 
