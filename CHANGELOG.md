@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.88] - 2026-12-09
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.100. Theorem 1.1.6 is now proved from named hypotheses: for $X$ reduced, excellent and Noetherian of dimension at most 1, the normalization $\nu$ is finite, is a normalization and is a resolution, under the cited result of Appendix A.1.19. Example 16.1.2 is now proved in Lean, with fact 4, the defect extension $E_0^h(\eta)/E_0^h$, for $\Omega$ algebraically closed, and the rest of step 3 of Example 16.1.5 (separability, immediacy and defect $p$) is in Lean. The Lean lines of Proposition 4.2.5 (the homeomorphism onto the limit of the schemes of the proper models) and Example 2.5.1 ($U_j$ open and $C$ closed in the link) are extended. Appendix D now counts 260 proved, 62 proved from named hypotheses, 22 partial and 25 stated, out of 369.
+
 ## [0.15.87] - 2026-12-09
 
 ### Changed
