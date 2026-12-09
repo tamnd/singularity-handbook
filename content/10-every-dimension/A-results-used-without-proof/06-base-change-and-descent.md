@@ -38,7 +38,7 @@ Lean: only the consequence for schemes, that the singular locus and the snc cond
 
 Node: SG0V10A604 · Lean: in parts, below
 
-Lean: the two claims are stated as the named inputs `Singularity.ReducedBaseChangeSeparable` and `Singularity.KrullDimBaseChangeField`. The second, $\dim(A \otimes_EK) = \dim A$, is proved as `Singularity.krullDimBaseChangeField_holds`, by Noether normalization through `Singularity.ringKrullDim_tensorProduct_eq`. The first, reducedness under a separable extension, is not proved in Lean.
+Lean: the two claims are stated as `Singularity.ReducedBaseChangeSeparable` and `Singularity.KrullDimBaseChangeField`, and both are proved. The first, reducedness under a separable extension, is `Singularity.reducedBaseChangeSeparable_holds`, through a separating transcendence basis. The second, $\dim(A \otimes_EK) = \dim A$, is `Singularity.krullDimBaseChangeField_holds`, by Noether normalization through `Singularity.ringKrullDim_tensorProduct_eq`.
 
 *Reference:* [Stacks, Tag 030U] and [Stacks, Tag 00P3]. *Used in:* Proposition 23.1.3 and Theorem 23.1.4; Sections 23.1 and 23.3.
 

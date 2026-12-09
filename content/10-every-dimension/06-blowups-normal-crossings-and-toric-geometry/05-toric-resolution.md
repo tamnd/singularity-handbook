@@ -105,7 +105,7 @@ In particular, every toric variety over every field has a resolution of singular
 
 Node: SG0V100613 · Lean: none
 
-Lean: only algebraic steps. The ideal $I'_\sigma$ is `Singularity.Toric.supportIdeal`, the ideals glue along faces by `Singularity.Toric.map_faceHom_supportIdeal`, the choice of $d$ in part 2 is `Singularity.Toric.exists_supportIdeal`, and the unit ideal off the star of $v$, the input of part 3, is `Singularity.Toric.supportIdeal_starHeight_eq_top`. Part 1, part 3 and the isomorphism $X' \cong \operatorname{Bl}^\nu_{I'}X$ are not in Lean.
+Lean: only algebraic steps. The ideal $I'_\sigma$ is `Singularity.Toric.supportIdeal`, the ideals glue along faces by `Singularity.Toric.map_faceHom_supportIdeal`, the choice of $d$ in part 2 is `Singularity.Toric.exists_supportIdeal`, and the unit ideal off the star of $v$, the input of part 3, is `Singularity.Toric.supportIdeal_starHeight_eq_top`. The toric variety $X_\Sigma$ of any fan is `Singularity.Fan.toricVariety`, glued along $U_\sigma \cap U_{\sigma'} = U_{\sigma \cap \sigma'}$ by `Singularity.Fan.opensRange_ι_inf`, and the toric morphism of a subdivision is `Singularity.Fan.subdivisionMorphism`. Part 1, part 3 and the isomorphism $X' \cong \operatorname{Bl}^\nu_{I'}X$ are not in Lean.
 
 *Proof.* Part 1. $X'$ is regular by Proposition 6.4.4(6). The statements on $f$ are Theorem 6.4.5(2), with $\{0\} \in \Sigma \cap \Sigma'$. By Proposition 6.4.4(7), at every point $x$ of $X'$ the monomials of a free monoid $Q \cong \mathbb N^{\dim\tau_x}$ form a log chart for the ideal $\pi'$ of $X' \setminus T$, so by Proposition 6.3.4(2) and the sentence after it $X' \setminus T$ is snc at $x$. Since $f^{-1}(T) = T$, the set $f^{-1}(X \setminus T)$ is $X' \setminus T$.
 
