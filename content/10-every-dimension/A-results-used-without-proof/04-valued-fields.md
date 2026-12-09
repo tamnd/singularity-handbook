@@ -20,6 +20,8 @@ Notation is that of Chapter 4: $(K, v)$ is a valued field with valuation ring $\
 
 **A.4.3 (the equality case of Abhyankar's inequality).** Let $(R, \mathfrak m)$ be a Noetherian local domain and $v$ a valuation of its fraction field that dominates $R$. If $\operatorname{rr}(v) + \operatorname{trdeg}_{R/\mathfrak m}\kappa_v = \dim R$, then $\Gamma_v \cong \mathbb Z^{\operatorname{rr}(v)}$ and $\kappa_v$ is finitely generated over $R/\mathfrak m$.
 
+Lean: proved, as `Singularity.Monomialization.abhyankarLocalEquality`, which proves the statement `Singularity.Monomialization.AbhyankarLocalEquality` (Theorem 4.3.2).
+
 *Reference:* [Abh56, Theorem 1]. The inequality itself is proved in the text. *Used in:* Theorem 4.3.2; Sections 4.3 and 13.4.
 
 **A.4.4 (local uniformization of Abhyankar valuations).** Let $K/k$ be a finitely generated field extension and $v$ an Abhyankar valuation of $K$, trivial on $k$, such that $\kappa_v/k$ is separable. For every finite set $Z \subseteq \mathcal O_v$ there is a model $X$ of $K/k$ such that the centre $x$ of $v$ on $X$ is a regular point and $Z \subseteq \mathcal O_{X,x}$.
