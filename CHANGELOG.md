@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.83] - 2026-12-09
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.95. Krull's bound for immediate extensions (Appendix A.4.14) is now proved in Lean, so Corollary 4.6.5 is proved and A.4.14 leaves every list of named inputs, from Theorem 5.2.5 and Proposition 13.1.10 to Theorem 17.5.1, Proposition 20.2.2 and Proposition 22.3.4. Proposition 3.1.4 (the degree $p^m$ of a minimal generating set) and Lemma 5.1.3 (finitely many representations) are proved. Proposition 3.3.7 is proved in the form of the book, for a separable extension of F-finite fields, and Theorem 5.4.2(b) is in the form of the book. The Lean lines of Theorem 7.5.3, Example 16.6.5 (steps 10 and 11) and Theorem 24.3.1 (the isomorphism over the regular locus, under the covering half of Proposition 6.4.4(6) as a named hypothesis) are updated. Appendix D now counts 259 proved, 60 proved from named hypotheses, 25 partial and 25 stated, out of 369.
+
 ## [0.15.82] - 2026-12-09
 
 ### Changed
