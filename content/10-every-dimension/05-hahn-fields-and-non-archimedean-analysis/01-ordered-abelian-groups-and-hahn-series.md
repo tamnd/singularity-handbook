@@ -68,9 +68,9 @@ Lemma 5.1.3 is what makes infinite sums of Hahn series meaningful. A family $(b_
 
 **Theorem 5.1.4 (Hahn).** Let $\Gamma$ be an ordered abelian group and $\kappa$ a field. Then $\kappa((t^\Gamma))$ is a field, $v$ is a valuation on it with value group $\Gamma$, and the residue field of $v$ is $\kappa$, the residue of an element of value $0$ being its constant coefficient. Also $\operatorname{lc}(ab) = \operatorname{lc}(a)\operatorname{lc}(b)$ for $a, b \ne 0$.
 
-Node: SG0V100504 · Lean: none
+Node: SG0V100504 · Lean: in parts, below
 
-Lean: the value group, `Singularity.HahnField.addVal_single`, and the residue field with the residue of an element of value $0$ its constant coefficient, `Singularity.HahnField.residueEquiv` and `Singularity.HahnField.residueEquiv_symm_residue`. That $\operatorname{lc}$ is multiplicative is not stated in Lean.
+Lean: the value group, `Singularity.HahnField.addVal_single`, and the residue field with the residue of an element of value $0$ its constant coefficient, `Singularity.HahnField.residueEquiv` and `Singularity.HahnField.residueEquiv_symm_residue`. The leading coefficient is a homomorphism of monoids with zero `Singularity.HahnField.leadingCoeffHom`, by `Singularity.HahnField.leadingCoeffHom_apply`, so $\operatorname{lc}(ab) = \operatorname{lc}(a)\operatorname{lc}(b)$. The field $\kappa((t^\Gamma))$ and the valuation $v$ are those of Mathlib.
 
 *Proof.* Step 1: ring structure. The support of $a + b$ lies in $\operatorname{supp} a \cup \operatorname{supp} b$, which is well ordered. In the product, the coefficient of $t^\gamma$ is a sum over the representations $\gamma = \alpha + \beta$ with $\alpha \in \operatorname{supp} a$, $\beta \in \operatorname{supp} b$, which are finitely many by Lemma 5.1.3(a), and $\operatorname{supp}(ab) \subseteq \operatorname{supp} a + \operatorname{supp} b$ is well ordered. Commutativity and distributivity are immediate from the formulas. For associativity, both $(ab)c$ and $a(bc)$ have as coefficient of $t^\gamma$ the sum of $a_\alpha b_\beta c_\delta$ over the triples with $\alpha + \beta + \delta = \gamma$, and these are finitely many by two applications of Lemma 5.1.3(a). The unit is $t^0$.
 
@@ -86,9 +86,9 @@ Recall from Definition 4.6.1 that a pseudo-Cauchy sequence in a valued field $K$
 
 **Theorem 5.1.5 (maximality).** Let $\Gamma$ be an ordered abelian group and $\kappa$ a field. (a) Every pseudo-Cauchy sequence in $\kappa((t^\Gamma))$ has a limit in $\kappa((t^\Gamma))$. Hence $\kappa((t^\Gamma))$ is maximal: it has no proper immediate extension. (b) If $\Gamma \subseteq \mathbb R$, then $\kappa((t^\Gamma))$ is complete for $\lvert\cdot\rvert$.
 
-Node: SG0V100505 · Lean: none
+Node: SG0V100505 · Lean: in parts, below
 
-Lean: part (a) is `Singularity.HahnField.isMaximallyComplete_addVal`, and part (b) only for the group of all real numbers, as `Singularity.Charts.exists_limit_absVal`.
+Lean: part (a) is `Singularity.HahnField.isMaximallyComplete_addVal`, and part (b) is `Singularity.Charts.exists_limit_absValSubgroup`, for every subgroup $\Gamma$ of $\mathbb R$, with the absolute value `Singularity.Charts.absValSubgroup`.
 
 *Proof.* (a) Let $(a_\rho)_{\rho < \lambda}$ be pseudo-Cauchy, with $\gamma_\rho$ as above. If $\rho \le \sigma$ and $\delta < \gamma_\rho$, then $v(a_\sigma - a_\rho) \ge \gamma_\rho > \delta$, so $(a_\sigma)_\delta = (a_\rho)_\delta$. Define $a = \sum_\delta a_\delta t^\delta$ by $a_\delta = (a_\rho)_\delta$ for any $\rho$ with $\gamma_\rho > \delta$, and $a_\delta = 0$ if $\delta \ge \gamma_\rho$ for all $\rho$. This is well defined by the observation just made. For every $\rho$ the series $a$ and $a_\rho$ have the same coefficients below $\gamma_\rho$.
 
@@ -104,9 +104,9 @@ Part (a) gives the field that Section 5.2 needs: every valued field with value g
 
 **Theorem 5.1.6 (algebraic closedness).** Let $\Gamma$ be an ordered abelian group and $\kappa$ a field. (a) If $\kappa$ is algebraically closed and $\Gamma$ is divisible, then $\kappa((t^\Gamma))$ is algebraically closed. (b) If $\kappa$ is perfect of characteristic $p$ and $\Gamma$ is $p$-divisible, then $\kappa((t^\Gamma))$ is perfect, and the $p$-th root of $a = \sum_\gamma a_\gamma t^\gamma$ is $\sum_\gamma a_\gamma^{1/p}t^{\gamma/p}$.
 
-Node: SG0V100506 · Lean: none
+Node: SG0V100506 · Lean: in parts, below
 
-Lean: part (a), `Singularity.HahnField.isAlgClosed`, and for $\Gamma = \mathbb R$ also `Singularity.T5HahnAlgClosed.isAlgClosed_hahnSeries`. Part (b) is not in Lean.
+Lean: part (a), `Singularity.HahnField.isAlgClosed`, and for $\Gamma = \mathbb R$ also `Singularity.T5HahnAlgClosed.isAlgClosed_hahnSeries`. Part (b) is `Singularity.HahnField.perfectField`, through the $p$-th root `Singularity.HahnField.pthRoot`, and the Frobenius formula is `Singularity.HahnField.pow_expChar_eq_embDomain`.
 
 *Proof.* (a) Write $K = \kappa((t^\Gamma))$ and let $L/K$ be a finite extension. Extend $v$ to a valuation $w$ of $L$ (Theorem 4.1.5). By the fundamental inequality (Theorem 4.4.3) the ramification index $e = (\Gamma_w : \Gamma)$ and the inertia degree $f = [\kappa_w : \kappa]$ are finite. If $\delta \in \Gamma_w$, then $e\delta \in \Gamma$; as $\Gamma$ is divisible there is $\gamma \in \Gamma$ with $e\gamma = e\delta$, and $\gamma = \delta$ since $\Gamma_w$ is torsion free. So $\Gamma_w = \Gamma$. The residue field $\kappa_w$ is a finite extension of the algebraically closed field $\kappa$, so $\kappa_w = \kappa$. Thus $(L, w)/(K, v)$ is immediate, and $L = K$ by Theorem 5.1.5(a). A field without proper finite extensions is algebraically closed.
 

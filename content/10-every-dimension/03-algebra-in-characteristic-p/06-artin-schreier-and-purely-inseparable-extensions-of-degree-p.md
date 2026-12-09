@@ -70,9 +70,9 @@ We use the following terms. A *discretely valued field* is a field $K$ with a su
 
 (b) If $\kappa_v$ is perfect, every $a \in K$ is congruent modulo $\wp(K)$ to an element $a'$ with $v(a') \ge 0$ or with $v(a') < 0$ prime to $p$.
 
-Node: SG0V10030Z · Lean: none
+Node: SG0V10030Z · Lean: in parts, below
 
-Lean: for $\vartheta$ in a field $L$ with a valuation $w$ extending $v$, part (a) is `Singularity.valuation_artinSchreier_root` for $w(\vartheta) = -m/p$, `Singularity.exists_valuation_eq_of_mem_adjoin_artinSchreier` and `Singularity.exists_valuation_eq_inv_of_adjoin_artinSchreier` for $w(K(\vartheta)^\times) = \frac1p\mathbb Z$, and `Singularity.exists_valuation_sub_lt_one_of_mem_adjoin_artinSchreier` for $f = 1$. Under the same hypothesis, $[K(\vartheta):K] = p$ is `Singularity.finrank_adjoin_artinSchreier_of_valuation`, through `Singularity.irreducible_artinSchreierPoly_of_valuation`. That a valuation $w$ with values in $\mathbb Q$ extending $v$ exists is not in Lean. Part (b) is `Singularity.exists_artinSchreier_reduction`.
+Lean: for $\vartheta$ in a field $L$ with a valuation $w$ extending $v$, part (a) is `Singularity.valuation_artinSchreier_root` for $w(\vartheta) = -m/p$, `Singularity.exists_valuation_eq_of_mem_adjoin_artinSchreier` and `Singularity.exists_valuation_eq_inv_of_adjoin_artinSchreier` for $w(K(\vartheta)^\times) = \frac1p\mathbb Z$, and `Singularity.exists_valuation_sub_lt_one_of_mem_adjoin_artinSchreier` for $f = 1$. With no hypothesis on $w$, $[K(\vartheta):K] = p$ is `Singularity.finrank_adjoin_artinSchreier_of_valuation`, through `Singularity.irreducible_artinSchreierPoly_of_valuation`, and an extension $w$ of $v$ with values in $\mathbb Q$ exists by `Singularity.exists_valuation_adjoin_artinSchreier`. Part (b) is `Singularity.exists_artinSchreier_reduction`.
 
 *Proof.* (a) Let $L = K(\vartheta)$ and let $w$ extend $v$ to $L$. If $w(\vartheta) \ge 0$, then $w(\vartheta^p - \vartheta) \ge 0 > -m$, which is false. So $w(\vartheta) < 0$, hence $w(\vartheta^p) = pw(\vartheta) < w(\vartheta)$ and $-m = w(\vartheta^p - \vartheta) = pw(\vartheta)$. So $w(\vartheta) = -m/p$. Choose integers $r, s$ with $rm + sp = 1$; then $w(\vartheta^{-r}) + s = (rm + sp)/p = 1/p$, so $\frac1p\mathbb Z \subseteq w(L^\times)$ and the classes of $0, \frac1p, \dots, \frac{p-1}p$ modulo $\mathbb Z$ are distinct.
 
