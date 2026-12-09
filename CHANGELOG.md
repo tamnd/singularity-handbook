@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.82] - 2026-12-09
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.94. Fitting ideals are now in Lean, so Theorem 3.3.6 (Jac(A) is the Fitting ideal Fitt_{n+delta}(Omega_A)) and Proposition 3.3.7 (its Fitting form after a separable base change) are proved. Definition 3.6.1 has a Lean statement, with its example and non-example. Appendix A.6.8(a) with a rational point is proved and its named input is gone. The new Appendix A.1.19, that excellent rings are Nagata rings, is a cited result for Theorem 1.1.6, which is formalized in parts and stays partial because Lean does not yet say that the normalization of a reduced curve that is not integral is itself a resolution. The Lean lines of 2.5.2, 3.3.3, 4.2.4, Proposition 6.4.4, 7.5.3, 7.5.4, 17.2.6, Figure 16.1.1, Example 16.6.5 and Remark 17.6.5 are updated. Appendix D now counts 256 proved, 61 proved from named hypotheses, 27 partial and 25 stated, out of 369.
+
 ## [0.15.81] - 2026-12-09
 
 ### Changed
