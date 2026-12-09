@@ -33,7 +33,7 @@ In particular, if $k$ is an F-finite field, every ring essentially of finite typ
 
 Node: SG0V10030P · Lean: none
 
-Lean: parts (a), (b) and (d) are `Singularity.IsFFinite.quotient`, `Singularity.IsFFinite.localization` and `Singularity.IsFFinite.of_finite`, and parts (c) and (e) are not proved.
+Lean: parts (a) and (b) are `Singularity.IsFFinite.quotient` and `Singularity.IsFFinite.localization`, part (c) is `Singularity.IsFFinite.polynomial` and `Singularity.IsFFinite.of_finiteType`, and part (d) is `Singularity.IsFFinite.of_finite`. Part (e) is not proved.
 
 *Proof.* Let $A = \sum_iA^pa_i$.
 

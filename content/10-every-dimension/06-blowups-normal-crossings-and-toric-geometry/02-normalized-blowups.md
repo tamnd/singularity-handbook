@@ -91,9 +91,9 @@ The normalized blowup has the universal property of the blowup, restricted to no
 2. Let $W$ be a normal locally Noetherian scheme and $f \colon W \to X$ a morphism that preserves generic points. If $J\mathcal O_W$ is invertible, there is a unique morphism $h \colon W \to Y$ with $\rho \circ h = f$. Conversely, if such an $h$ exists, then $J\mathcal O_W$ is invertible.
 3. Let $I$ be a second coherent ideal with $V(I)$ nowhere dense, and $p \colon X_1 = \operatorname{Bl}^\nu_I X \to X$. Then $V(J\mathcal O_{X_1})$ is nowhere dense in $X_1$, and $\operatorname{Bl}^\nu_{IJ}X \cong \operatorname{Bl}^\nu_{J\mathcal O_{X_1}}X_1$ over $X$. If $X$ is normal and $L$ is an invertible ideal, then $\operatorname{Bl}^\nu_L X = X$ and $\operatorname{Bl}^\nu_{LK}X \cong \operatorname{Bl}^\nu_K X$ for every coherent $K$ with $V(K)$ nowhere dense.
 
-Node: SG0V10060D · Lean: none
+Node: SG0V10060D · Lean: in parts, below
 
-Lean: parts (1) and (2) are `Singularity.IsNormalizedBlowup.universalProperty`, and part (3) is `Singularity.IsNormalizedBlowup.exists_iso_comp` and `Singularity.isNormalizedBlowup_id`, with the invertible factor only for integral $X$, `Singularity.IsNormalizedBlowup.mul_left`.
+Lean: parts (1) and (2) are `Singularity.IsNormalizedBlowup.universalProperty`, and part (3) is `Singularity.IsNormalizedBlowup.isNowhereDense_support_comap`, `Singularity.IsNormalizedBlowup.exists_iso_comp` and `Singularity.isNormalizedBlowup_id`, with the invertible factor `Singularity.IsNormalizedBlowup.mul_left` for every locally Noetherian $X$ whose local rings are domains, such as a normal one.
 
 *Proof.* We write $Z = \operatorname{Bl}_J X$ and $\nu \colon Y \to Z$ for the normalization.
 
@@ -133,9 +133,9 @@ For a scheme $X$ and a valuation $v$ of a function field of $X$, we say that $v$
 
 **Corollary 6.2.7 (valuations determine integral closure and normalized blowups).** Let $X$ be an integral Noetherian scheme with function field $K$, and $I, J$ nonzero coherent ideals. Assume that $v(I_x) = v(J_x)$ for every point $x \in X$ and every discrete valuation $v$ of $K$ that dominates $x$. Then $\bar I = \bar J$. If in addition $X$ is quasi-excellent, then $\operatorname{Bl}^\nu_I X \cong \operatorname{Bl}^\nu_J X$ over $X$.
 
-Node: SG0V10060F · Lean: none
+Node: SG0V10060F · Lean: in parts, below
 
-Lean: from A.1.16 (`Singularity.DominatingDVR`), which Lean proves, the first claim is `Singularity.isIntegralOverIdeal_stalkIdeal_iff_of_dominatingDVR`, and the second, without quasi-excellence, is `Singularity.IsNormalizedBlowup.exists_iso_of_dominatingDVR`. Without it Lean proves both claims for all dominating valuation rings, `Singularity.isIntegralOverIdeal_stalkIdeal_of_hasSameValuations` and `Singularity.IsNormalizedBlowup.exists_iso_of_hasSameValuations`. The consequence for $a\,v(I) = b\,v(J)$ is not in Lean.
+Lean: from A.1.16 (`Singularity.DominatingDVR`), which Lean proves, the first claim is `Singularity.isIntegralOverIdeal_stalkIdeal_iff_of_dominatingDVR`, and the second, without quasi-excellence, is `Singularity.IsNormalizedBlowup.exists_iso_of_dominatingDVR`, and the consequence for $a\,v(I) = b\,v(J)$ below is `Singularity.isIntegralOverIdeal_stalkIdeal_pow_iff_of_dominatingDVR`. Without A.1.16 Lean proves both claims for all dominating valuation rings, `Singularity.isIntegralOverIdeal_stalkIdeal_of_hasSameValuations` and `Singularity.IsNormalizedBlowup.exists_iso_of_hasSameValuations`.
 
 *Proof.* By property (e) of Definition 6.2.1 it suffices to compare the stalks $\overline{I_x}$ and $\overline{J_x}$ at every $x \in X$. By Theorem 6.2.6 for $R = \mathcal O_{X,x}$, an element $f \in R$ lies in $\overline{I_x}$ if and only if $v(f) \ge v(I_x)$ for all $v$ dominating $R$, if and only if $v(f) \ge v(J_x)$ for all such $v$, if and only if $f \in \overline{J_x}$.
 

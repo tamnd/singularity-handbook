@@ -108,9 +108,7 @@ Node: SG00000004 · Lean: `Singularity.IsResolution`
 
 **Corollary 8.1.6 (resolution by one blowup).** Assume $\mathrm{OB}_n(k)$. Let $X$ be a reduced separated scheme of finite type over $k$ with $\dim X \le n$. Then $\operatorname{Sing} X$ is closed and nowhere dense in $X$, and there is a coherent ideal $J$ with $V(J) = \operatorname{Sing} X$ such that $\sigma \colon \operatorname{Bl}_J X \to X$ is a resolution of $X$ that is an isomorphism over $X \smallsetminus \operatorname{Sing} X$, and $\sigma^{-1}(\operatorname{Sing} X)$ is an snc divisor.
 
-Node: SG0V100806 · Lean: none
-
-Lean: only the weaker forms `Singularity.StrongResolutionInDim.resolutionInDim`, a resolution in each dimension, and `Singularity.OneBlowupMonomialInDim.exists_isStrongResolution`, with $V(J) \subseteq \operatorname{Sing} X$ in place of equality.
+Node: SG0V100806 · Lean: `Singularity.OneBlowupInDim.exists_resolution`
 
 *Proof.* The regular locus of $X$ is open [EGA4, 7.8.3], so $\operatorname{Sing} X$ is closed. The local ring of $X$ at a generic point is a reduced Artinian local ring, that is, a field, so every generic point is regular. An open set that contains every generic point is dense, so $\operatorname{Sing} X$ is nowhere dense, and $(X, \operatorname{Sing} X)$ is a pair. Let $J$ be a strong resolution of it. Then $V(J) \subseteq \operatorname{Sing} X$ by (a) and $\operatorname{Sing} X \subseteq V(J)$ by Proposition 8.1.4(3). The map $\sigma$ is proper by Proposition 8.1.4(1), $W$ is regular, and Proposition 8.1.4 with $U = X \smallsetminus \operatorname{Sing} X$ gives the conditions of Definition 8.1.5. $\square$
 

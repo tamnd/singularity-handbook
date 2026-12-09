@@ -248,9 +248,9 @@ The flows that the induction adjoins come from Statements F and C, or, at Abhyan
 2. The map $\theta$ is iterative: $\theta_l\theta_m = \binom{l + m}{l}\theta_{l + m}$ for all $l, m \ge 0$.
 3. If $R \subseteq K$ is a subring with $\mathcal B \subseteq R$ and $R = R^p[\mathcal B]$, then $\theta(R) \subseteq R[[\varepsilon]]$. In particular $|\theta_m(g)|_w \le 1$ for every $g \in R$, every $m$, and every multiplicative seminorm $w$ on $R$ bounded by $1$.
 
-Node: SG0V10110A · Lean: none
+Node: SG0V10110A · Lean: in parts, below
 
-Lean: only part (1), `Singularity.exists_hasseSchmidt_of_pBasis`.
+Lean: part (1) is `Singularity.exists_hasseSchmidt_of_pBasis`, part (2) is `Singularity.isIterative_of_pBasis`, and part (3) is `Singularity.coeff_mem_of_pBasis`.
 
 *Proof.* We first note that for every $e \ge 1$ the monomials $b^\alpha = \prod_b b^{\alpha_b}$ with $0 \le \alpha_b < p^e$ form a basis of $K$ over $K^{p^e}$. For $e = 1$ this is the definition. The Frobenius map is an isomorphism $K^{p^{e-1}} \to K^{p^e}$ that carries the basis $\{b^\alpha : \alpha_b < p\}$ of $K$ over $K^p$ to a basis $\{b^{p^{e-1}\alpha}\}$ of $K^{p^{e-1}}$ over $K^{p^e}$, and the products of the two bases give the claim by induction. In particular $K = K^{p^e}(\mathcal B) = K^{p^e}[\mathcal B]$.
 

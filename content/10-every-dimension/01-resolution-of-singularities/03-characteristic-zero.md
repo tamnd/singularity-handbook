@@ -83,6 +83,8 @@ In each case the morphism can be taken to be a composite of blowups with regular
 
 Node: SG0V10010B · Lean: none
 
+Lean: a weaker form, one proper birational morphism from a regular scheme, is `Singularity.resolutionInDim_charZero`, proved in the base package, which the library does not import. The strong and embedded forms and principalization are not in Lean.
+
 Hironaka proved the existence of resolution, embedded resolution and principalization as sequences of blowups [Hir64]. The algorithmic proofs cited make the centres canonical, so the construction is global without any gluing; this gives forms (2) and (3) and a resolution $\pi$ that is a composite of blowups of regular centres lying over $\operatorname{Sing} X$, with $W$ regular and $\pi^{-1}(\operatorname{Sing} X)$ an snc divisor. Form (1) then follows from Remark 1.3.7.
 
 **Remark 1.3.6 (the induction in outline).** We describe the proof of (3) in five steps. The other forms are deduced from it. The description is a sketch, not a proof; Kollár's book [Kol07, Chapter 3] gives the complete argument.

@@ -40,9 +40,7 @@ So corank $0$ is exactly where terminal pairs cannot help, and it is the base ca
 $$\lvert l(T)^\times\rvert = \lvert K^\times\rvert = \lvert (K^h)^\times\rvert, \qquad \kappa_{l(T)} = \kappa_K = \kappa_{K^h}.$$
 In particular $l$, $l(T)$, $K$ and $K^h$ have the same rational rank and the same residue transcendence degree.
 
-Node: SG0V101408 · Lean: none
-
-Lean: only the transcendence of T, `Singularity.Monomialization.IsTerminalPair.transcendental`, and the equalities of rational rank and residue transcendence degree for l(T), `Singularity.Monomialization.IsTerminalPair.ratRank_adjoinOne` and `Singularity.Monomialization.IsTerminalPair.residueTrdeg_adjoinOne`.
+Node: SG0V101408 · Lean: `Singularity.Monomialization.IsTerminalPair.invariants`
 
 *Proof.* The field $K^h = l(T)^h$ is algebraic over $l(T)$ by (H1), so $K$ is algebraic over $l(T)$ and $\operatorname{trdeg}_kl(T) \ge \operatorname{trdeg}_kK = \operatorname{trdeg}_kl + 1$. Hence $T$ is transcendental over $l$, and $\operatorname{trdeg}_kl(T) = \operatorname{trdeg}_kK$. The field $l(T)$ is finitely generated over $k$, and $\lvert\cdot\rvert$ is nontrivial on it because it is nontrivial on $l$; so $l(T)$ is a function field in $\Omega$. By (H1) the extensions $K^h/K$ and $l(T)^h/l(T)$ are immediate, and $K^h = l(T)^h$; this gives the displayed equalities. The rational rank and residue transcendence degree of $l$ equal those of $K$ by condition 3 of Definition 14.2.1. $\square$
 
@@ -50,9 +48,9 @@ The value groups of $l(T)$ and $K$ are equal, but that of $l$ may be smaller, an
 
 **Lemma 14.2.4 (normalizing the variable).** Let $(l, T)$ be a terminal pair for $K$. There is $c \in l$ with $0 < \lvert c\rvert < 1$. For every such $c$ and every integer $N$ with $\lvert c\rvert^N\lvert T\rvert < 1$, the element $U = c^NT$ satisfies $\lvert U\rvert < 1$ and $l(U) = l(T)$, and $(l, U)$ is a terminal pair for $K$.
 
-Node: SG0V101409 · Lean: none
+Node: SG0V101409 · Lean: in parts, below
 
-Lean: only the existence of a state (l, U) with |U| < 1 and l(U) = l(T), `Singularity.Monomialization.IsTerminalPair.exists_isState`.
+Lean: the element $c$ is `Singularity.Monomialization.IsTerminalPair.exists_absVal_lt_one`, the bound $\lvert c\rvert^N\lvert T\rvert < 1$ for all large $N$ is `Singularity.Monomialization.IsTerminalPair.exists_pow_mul_absVal_lt_one`, and the claims on $U = c^NT$ are `Singularity.Monomialization.IsTerminalPair.zpow_mul`. The state $(l, U)$ is `Singularity.Monomialization.IsTerminalPair.exists_isState`.
 
 *Proof.* Since $l$ is a function field in $\Omega$, $\lvert\cdot\rvert$ is nontrivial on $l$, so some $a \in l^\times$ has $\lvert a\rvert \ne 1$; one of $a$ and $a^{-1}$ is the required $c$. By Lemma 14.2.3, $T \ne 0$, and $\lvert c\rvert^N\lvert T\rvert < 1$ for all large $N$. Since $c^N \in l^\times$, $l(U) = l(T)$, so $l(U)^h = K^h$ and conditions 1 and 3 do not involve $T$. $\square$
 

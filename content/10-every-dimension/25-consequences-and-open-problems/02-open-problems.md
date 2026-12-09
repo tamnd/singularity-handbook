@@ -58,7 +58,9 @@ Chapter 23 reduces resolution over every field to resolution over F-finite field
 $$y = \sum_{n \ge 1} t_n^{p^n} s^n \in L[[s]].$$
 Every subfield $E \subseteq K$ with $K/E$ separable and $s, y \in E$ has $[E : E^p] = \infty$. In particular $C_K(\{s, y\})$ is an own-hull field of infinite $p$-degree, and $\{s, y\}$ lies in no $K_{B_0}$ with $B_0 \subseteq K$ finite and $p$-independent.
 
-Node: SG0V102505 · Lean: none
+Node: SG0V102505 · Lean: in parts, below
+
+Lean: every such $E$ has infinite $p$-degree, `Singularity.InfLaurent.not_isFFiniteField_of_isSeparablyPlaced_hull`. The hull $C_K(\{s, y\})$ is an own-hull field, `Singularity.InfLaurent.isOwnHull_sepHull_hull`, of infinite $p$-degree, `Singularity.InfLaurent.not_isFFiniteField_sepHull_hull`, and $\{s, y\}$ lies in no $K_{B_0}$, `Singularity.InfLaurent.not_subset_pClosure_hull`. So the question whether $C_K(\{s, y\})$ is F-finite, `Singularity.QuestionHullExample`, has the negative answer `Singularity.not_questionHullExample`.
 
 *Idea of the proof.* Sorting the terms of $y$ by the residue of $n$ modulo $p$ writes $y = \sum_{i < p} s^i c_i^p$ with series $c_i$ that again have the same shape, and Lemma 23.1.2(c) puts every $c_i$ in $E$. Repeating this along the residues of $p^m$ modulo $p, p^2, \dots, p^{p^m}$ ends at a series whose constant term is $t_{p^m}$ and whose other terms are $p$-th powers times powers of $s$. These series, one for each $m$, are $p$-independent.
 
