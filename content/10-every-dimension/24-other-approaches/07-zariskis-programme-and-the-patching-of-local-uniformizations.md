@@ -16,9 +16,9 @@ Let $X$ be an integral scheme of finite type over a field $k$ with function fiel
 
 **Proposition 24.7.1 (Zariski's reduction to finitely many models).** Let $k$ be a field and $X$ an integral separated scheme of finite type over $k$ with function field $K$, of any dimension $n$. Assume that every valuation ring of $K$ that contains $k$ and has a centre on $X$ admits local uniformization. Then there are finitely many integral schemes $X_1, \dots, X_N$, projective birational morphisms $\pi_j \colon X_j \to X$ and regular open subschemes $U_j \subseteq X_j$ such that every valuation ring of $K$ that contains $k$ and has a centre on $X$ has its centre on some $X_j$ in $U_j$.
 
-Node: SG0V102404 · Lean: none
+Node: SG0V102404 · Lean: `Singularity.ZariskiReduction.exists_finset_isRegularModel_chart`
 
-Lean: in the language of Zariski's models, where a model is a finite set of affine models of $K/k$, `Singularity.ZariskiReduction.exists_finset_isRegularModel_chart`, with the open step `Singularity.ZariskiReduction.exists_awayChart_isRegularModel`. The models $X_j$ are proper and birational over $X$; that $X_j \to X$ is projective is not in Lean.
+Lean: in the language of Zariski's models, where a model is a finite set of affine models of $K/k$, `Singularity.ZariskiReduction.exists_finset_isRegularModel_chart`, with the open step `Singularity.ZariskiReduction.exists_awayChart_isRegularModel`. Each model $X_j$ is the blowup of $X$ along a finite set $T \subseteq K$ with $1 \in T$, `Singularity.T8Nagata.blowupModel`, so $X_j \to X$ is projective, through `Singularity.ZariskiReduction.exists_mem_blowupModel`; it is also proper and birational over $X$.
 
 *Proof.* Cover $X$ by affine open subsets $\operatorname{Spec}A_1, \dots, \operatorname{Spec}A_m$, where each $A_l$ is a finitely generated $k$-algebra with fraction field $K$. By the remark above, the set $Z$ of valuation rings of $K$ with $k \subseteq V$ that have a centre on $X$ is
 $$Z = \operatorname{ZR}(K/A_1) \cup \dots \cup \operatorname{ZR}(K/A_m),$$
