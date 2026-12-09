@@ -30,6 +30,8 @@ Lean: stated together with the openness of the log regular locus of A.3.1(b), as
 
 **A.3.3 (normalized blowups of boundary ideals).** Let $R = \mathcal O_{W,x}$ be as in A.3.2, log regular for $\pi$ with chart $(Q, e)$. Let $\mathfrak a$ be a coherent ideal on a neighbourhood of $x$ generated at $x$ by boundary sections, and $R'$ the local ring of a point of the normalized blowup $\operatorname{Bl}^\nu_{\mathfrak a}W$ over $x$. Then $R'$ is log regular for $\pi R'$, every boundary section of $R'$ has the form $u\,e^c$ with $u$ a unit of $R'$ and $c \in Q^{\mathrm{gp}}$, and $R'$ is a localization of the subring $R[e^c : c \in Q^{\mathrm{gp}},\ e^c \in R']$ of the function field.
 
+Lean: in characteristic $p$, for $W$ integral and Noetherian with universally finite normalizations locally and normal local rings, as in Proposition 9.1.2(c), proved, `Singularity.katoLogRefinement_of_charP`. In all characteristics it is the cited input `Singularity.KatoLogRefinement`.
+
 *Reference:* [Kat94, (10.3)]; the normalized blowup is identified with the log blowup in [Niz06, Proposition 4.3 and Theorem 4.7]. *Used in:* Proposition 9.1.2(c); Sections 9.1, 9.3, 12.1 and 12.3.
 
 **A.3.4 (the toric step).** Let $Y$ be a scheme of finite type over a field $k$ whose connected components are integral, and $\pi$ an invertible ideal on $Y$ such that $Y$ is log regular for $\pi$ at every point of $V(\pi)$ and regular at every other point. Then there is a coherent ideal $I'$ on $Y$, generated near every point by boundary sections, with $\pi \subseteq \sqrt{I'}$, such that $Y' = \operatorname{Bl}^\nu_{I'}Y$ is regular and $V(\pi\mathcal O_{Y'})$ with its reduced structure is an snc divisor in the sense of Definition 8.1.1.

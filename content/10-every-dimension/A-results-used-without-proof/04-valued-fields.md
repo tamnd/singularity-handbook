@@ -26,6 +26,8 @@ Lean: proved, as `Singularity.Monomialization.abhyankarLocalEquality`, which pro
 
 **A.4.4 (local uniformization of Abhyankar valuations).** Let $K/k$ be a finitely generated field extension and $v$ an Abhyankar valuation of $K$, trivial on $k$, such that $\kappa_v/k$ is separable. For every finite set $Z \subseteq \mathcal O_v$ there is a model $X$ of $K/k$ such that the centre $x$ of $v$ on $X$ is a regular point and $Z \subseteq \mathcal O_{X,x}$.
 
+Lean: proved, as Theorem 4.3.3, `Singularity.localUniformization_abhyankar_holds`.
+
 *Reference:* [KK05, Theorem 1.1]. Cutkosky removes the separability hypothesis [Cut20, Theorem 1.3]; Sections 4.3, 17.6 and 24.6 mention this and do not use it. *Used in:* Theorem 4.3.3; Sections 1.5, 1.6, 2.3, 4.3, 13.4, 17.6 and 24.6.
 
 **A.4.5 (the fundamental inequality).** Let $(K, v)$ be a valued field and $L/K$ a finite extension. Then $v$ has finitely many extensions $w_1, \dots, w_g$ to $L$, and $\sum_{i=1}^g e(w_i/v)f(w_i/v) \le [L : K]$. Equality holds if $v$ is discrete of rank one and the integral closure of $\mathcal O_v$ in $L$ is a finite $\mathcal O_v$-module, which is the case when $v$ is discrete of rank one and $L/K$ is separable.
