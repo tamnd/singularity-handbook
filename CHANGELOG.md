@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.102] - 2026-12-10
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.115. Proposition 7.6.5 has part (2) and the first sentence of part (3) proved, so the Lean statement of the proposition is proved; the cells of part (3) are not stated in Lean, and the result stays partial. Example 9.3.9 is complete in Lean, with the second step glued into one toric surface and the control at $P_2$. Example 16.6.5 holds in Lean with no hypotheses for the chosen $\chi$, including the direction in step 7, except step 13 for $p \ge 3$. Remark 2.5.3, Example 7.6.7(1) and the statement on fields of Appendix A.6.3 are in Lean, and the Lean note of Theorem 13.5.2 records that the reduction to rank one over one field follows from part (a). Appendix D still counts 292 of the 369 results as proved, 41 as proved from named hypotheses, 15 as partial and 21 as stated.
+
 ## [0.15.101] - 2026-12-10
 
 ### Changed
