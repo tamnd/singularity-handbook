@@ -86,9 +86,9 @@ A field finitely generated over a perfect field $F$ is F-finite, with $p$-degree
 
 **Theorem 17.6.3 (the shift).** Let $F$ be a perfect field, $k \supseteq F$ a field finitely generated over $F$ with $\operatorname{trdeg}_Fk = e$, and $n \ge 0$. If $\mathrm M_{n+e}(F)$ holds, then $\mathrm M_n(k)$ holds.
 
-Node: SG0V10170S · Lean: none
+Node: SG0V10170S · Lean: `Singularity.Monomialization.monomializationRatRank_shift`
 
-Lean: only the shift for the weaker form of Statement M recorded by `Singularity.RankOneMonomializationOver`, `Singularity.Monomialization.monomialization_shift`.
+Lean: `Singularity.Monomialization.monomializationRatRank_shift`, in the form of the book (`Singularity.RankOneMonomializationRatRankOver`), for every field $F$; the proof, for any property of the local ring at the centre, is `Singularity.Monomialization.exists_centerLocalRing_shift`, and the weaker form is `Singularity.Monomialization.monomialization_shift`.
 
 *Proof.* Let $K/k$ be a function field with $\operatorname{trdeg}_kK \le n$, $V$ a valuation ring of $K$ of rank one with $k \subseteq V$, $A \subseteq V$ an affine model of $K/k$, and $\Psi \subseteq K^\times$ finite.
 
@@ -106,9 +106,9 @@ The perfectness of $F$ is used only through $\mathrm M_{n+e}(F)$, and the F-fini
 
 **Corollary 17.6.4 (Statement M over fields of finite type over a perfect field).** Let $k$ be a field finitely generated over a perfect field $F$. Assume, for $F$ and its field $\Omega$, Statements O and X in every transcendence degree and Statement T, as in Theorem 17.5.1. Then Statement M holds over $k$: $\mathrm M_n(k)$ holds for every $n \ge 0$.
 
-Node: SG0V10170T · Lean: none
+Node: SG0V10170T · Lean: `Singularity.Monomialization.monomializationRatRank_of_finiteType_over_perfect`
 
-Lean: only the weaker form of Statement M recorded by `Singularity.RankOneMonomializationOver`, with the inputs `Singularity.Monomialization.MonomializationInputs` as a hypothesis, `Singularity.Monomialization.monomialization_of_finiteType_over_perfect`.
+Lean: `Singularity.Monomialization.monomializationRatRank_of_finiteType_over_perfect`, for one $n$, in the form of the book (`Singularity.RankOneMonomializationRatRankOver`), with the cited inputs `Singularity.Monomialization.MonomializationInputs` over $F$ as a hypothesis; the weaker form is `Singularity.Monomialization.monomialization_of_finiteType_over_perfect`.
 
 *Proof.* Let $e = \operatorname{trdeg}_Fk$ and $n \ge 0$. Theorem 17.5.1 gives $\mathrm M_{n+e}(F)$, and Theorem 17.6.3 gives $\mathrm M_n(k)$. $\square$
 
