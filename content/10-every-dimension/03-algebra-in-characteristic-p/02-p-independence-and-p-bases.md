@@ -46,9 +46,9 @@ The equivalence in the definition holds because a $k^p$-independent family $(e_i
 
 (c) If $B$ is a $p$-basis, then for every $e \ge 1$ the monomials $b^\alpha$ with $0 \le \alpha_b < p^e$ form a basis of $K$ over $K^{p^e}$, and $K = K^{p^e}(B)$. If $B$ is finite, $[K : K^p] = p^{\lvert B\rvert}$.
 
-Node: SG0V100307 · Lean: none
+Node: SG0V100307 · Lean: in parts, below
 
-Lean: parts (a) and (b) are `Singularity.IsPIndependentSet.exists_isPBasisSet_superset` and `Singularity.IsPBasisSet.cardinalMk_eq`, and part (c) only for e = 1 and a finite p-basis, as `Singularity.finrank_frobenius_range_eq`.
+Lean: part (a) is `Singularity.IsPIndependentSet.exists_isPBasisSet_superset`, with the existence of a $p$-basis as `Singularity.exists_isPBasisSet`, and part (b) is `Singularity.IsPBasisSet.cardinalMk_eq`. Part (c) holds for every $e$ and every $p$-basis, finite or not: the monomials are linearly independent over $K^{p^e}$ by `Singularity.IsPIndependent.linearIndependent_iterateFrobenius`, they span $K$ over $K^{p^e}$ by `Singularity.IsPBasisSet.exists_mem_span_pMonomial`, and $K = K^{p^e}(B)$ is `Singularity.IsPBasisSet.adjoin_iterateFrobenius_eq_top`. For finite $B$, $[K : K^p] = p^{\lvert B\rvert}$ is `Singularity.finrank_frobenius_range_eq`, and the basis of $K$ over $K^{p^e}$ and its size $p^{e\lvert B\rvert}$ are `Singularity.IsPBasis.iterateFrobeniusBasis` and `Singularity.IsPBasis.finrank_iterateFrobenius_range_eq`.
 
 *Idea of the proof.* The operator $S \mapsto K^p(S)$ behaves like linear span: adjoining one element raises the degree by $1$ or $p$, and this gives an exchange property. The $p$-independent sets are the sets with no redundant element, and the statements are those of the basis theorem for such an operator.
 
