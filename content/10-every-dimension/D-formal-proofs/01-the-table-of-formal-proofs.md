@@ -73,7 +73,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 4.4.5 | SG0V10040H | `Singularity.Monomialization.defect_mul` | proved |
 | Lemma 4.4.7 | SG0V10040P | `Singularity.Monomialization.exists_basis_valuation_sum_eq` | proved |
 | Corollary 4.4.8 | SG0V10040J | `Singularity.Monomialization.exists_forall_valuation_sub_le_of_isDefectlessExtension` | proved |
-| Theorem 4.5.3 | SG0V10040M | `Singularity.Monomialization.ramificationTheory` | partial |
+| Theorem 4.5.3 | SG0V10040M | `Singularity.Monomialization.ramificationTheory`, `Singularity.Monomialization.inertiaGroup_normal_of_isHenselian`, `Singularity.Monomialization.normal_residueField`, `Singularity.Monomialization.inertiaQuotientEquiv` | partial |
 | Corollary 4.5.4 | SG0V10040N | `Singularity.Monomialization.IsTame.finrank_eq` | proved |
 | Corollary 4.5.5 | SG0V10040G | `Singularity.Monomialization.exists_defect_eq_pow_of_isHenselian` | proved |
 | Theorem 4.6.4 | SG0V10040V | `Singularity.Monomialization.exists_isPseudoCauchy_isPseudoLimit`, `Singularity.Monomialization.exists_ratFunc_isPseudoLimit` | proved |
