@@ -10,7 +10,7 @@ reviewed_by: []
 
 <!-- Written by python -m shb formal --write from the map and its Lean records. Do not edit by hand. -->
 
-Table D.1.1 has one row for each theorem, proposition, lemma and corollary of the book, in the order of the book. It gives the node of the result, the names of its formal statements, and the state of the formal proof. A result is *proved* if its formal proof is complete and uses no axioms beyond the three standard ones, propositional extensionality, the axiom of choice and the soundness of quotients. It is *proved from named hypotheses* if the same holds for a formal statement that assumes hypotheses which its node names, such as one of the Statements. It is *partial* if there is no formal statement of the whole result, but the Lean paragraph after its Node line names formal declarations for some of its parts; the row lists those declarations. It is *stated* if the formal statement exists and its proof does not, and *missing* if there is no formal statement yet. Table D.1.2 counts the states in each chapter. Table D.1.3 gives, for each result proved from named hypotheses, those hypotheses by their numbers in the book, and marks as open each that the book does not prove: a Statement, a Conjecture or a Question. In Table D.1.1 the state of such a result links to Table D.1.3.
+Table D.1.1 has one row for each theorem, proposition, lemma and corollary of the book, in the order of the book. It gives the node of the result, the names of its formal statements, and the state of the formal proof. A result is *proved* if its formal proof is complete and uses no axioms beyond the three standard ones, propositional extensionality, the axiom of choice and the soundness of quotients. It is *proved from named hypotheses* if the same holds for a formal statement that assumes hypotheses which its node names, such as one of the Statements. It is *partial* if there is no formal statement of the whole result, but the Lean paragraph after its Node line names formal declarations for some of its parts; the row lists those declarations. It is *stated* if the formal statement exists and its proof does not, and *missing* if there is no formal statement yet. Table D.1.2 counts the states in each chapter. Table D.1.3 gives, for each result proved from named hypotheses, those hypotheses by their numbers in the book, and marks as open each that the book does not prove: a Statement, a Conjecture or a Question. In Table D.1.1 the state of such a result links to Table D.1.3. Some of the Lean names are declarations of Mathlib, at the version of Mathlib that the formal proofs use.
 
 **Table D.1.1 (the formal proofs).**
 
@@ -34,11 +34,11 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Theorem 1.6.4 | SG0V10010M | `Singularity.resolution_of_statements` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
 | Corollary 1.6.5 | SG0V10010N | `Singularity.resolution_of_perfect` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
 | Theorem 1.6.6 | SG0V10010P | `Singularity.resolution_of_FU_of_statements` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
-| Proposition 2.1.3 | SG0000004E | `Singularity.IsResolution.isIntegral`, `Singularity.IsResolution.isIso_functionFieldMap`, `Singularity.IsResolution.exists_isCenter_of_isCenter`, `Singularity.IsResolution.exists_isCenter_of_isProper` | partial |
+| Proposition 2.1.3 | SG0V100208 | `Singularity.IsResolution.isIntegral`, `Singularity.IsResolution.isIso_functionFieldMap`, `Singularity.IsResolution.exists_isCenter_of_isCenter`, `Singularity.IsResolution.exists_isCenter_of_isProper` | proved |
 | Proposition 2.2.1 | SG0V100203 | `Singularity.ZariskiRiemann.mem_of_le_of_mem_isOpen`, `Singularity.ZariskiRiemann.not_t2Space_of_lt` | proved |
 | Proposition 2.2.5 | SG0V100206 | `Singularity.compactSpace_affineNormalizedLink`, `Singularity.t2Space_affineNormalizedLink` | proved |
 | Proposition 2.5.2 | SG0V100207 | `Singularity.DFourOneIdeal.zeroLocus_mul_idealJ`, `Singularity.DFourOneIdeal.eq_zero_of_singular`, `Singularity.DFourOneIdeal.chart_singular`, `Singularity.DFourOneIdeal.chart_singular_roots`, `Singularity.DFourOneIdeal.chart_three_regular`, `Singularity.DFourOneIdeal.local_form`, `Singularity.DFourOneIdeal.blowup_chart_one`, `Singularity.DFourOneIdeal.blowup_chart_two`, `Singularity.DFourOneIdeal.blowup_chart_three`, `Singularity.DFourOneIdeal.boundary_crossing`, `Singularity.DFourOneIdeal.idealJ_chart`, `Singularity.DFourOneIdeal.mul_idealJ_chart`, `Singularity.DFourOneIdeal.idealJ_chart_three`, `Singularity.DFourOneIdeal.comap_idealJ_eq`, `Singularity.exists_eq_pow_mul_of_charts`, `Singularity.DFourOneIdeal.exists_iso_blowup_mul_idealJ` | partial |
-| Proposition 3.1.4 | SG0V100304 | `Singularity.Algebra.injective_frobenius_iff_isReduced` | partial |
+| Proposition 3.1.4 | SG0V100304 | `frobenius`, `Singularity.Algebra.injective_frobenius_iff_isReduced`, `PerfectRing.toPerfectField`, `PerfectField.toPerfectRing`, `Algebra.IsAlgebraic.isSeparable_of_perfectField`, `perfectField_iff_isSeparable_algebraicClosure`, `X_pow_sub_C_irreducible_of_prime`, `perfectClosure.perfectRing`, `perfectClosure.isPurelyInseparable`, `PerfectRing.liftEquiv`, `IsPurelyInseparable.minpoly_eq'`, `IsPurelyInseparable.algebraMap_elemReduct_eq'`, `IsPurelyInseparable.elemExponent_le_of_pow_mem'`, `IsPurelyInseparable.finrank_eq_pow` | partial |
 | Theorem 3.2.3 | SG0V100307 | `Singularity.IsPIndependentSet.exists_isPBasisSet_superset`, `Singularity.IsPBasisSet.cardinalMk_eq`, `Singularity.finrank_frobenius_range_eq` | partial |
 | Theorem 3.2.4 | SG0V100308 | `Singularity.pDegree_eq_of_finite`, `Singularity.pDegree_eq_trdeg_add`, `Singularity.pDegree_le_of_isAlgebraic`, `Singularity.pDegree_eq_ringKrullDim_add`, `Singularity.isPBasis_union_of_algebraicIndependent` | partial |
 | Proposition 3.2.5 | SG0V100309 | `Singularity.isPBasis_iff_isTranscendenceBasis_and_isSeparable` | proved |
@@ -82,7 +82,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Theorem 4.7.3 | SG0V100410 | `Singularity.Monomialization.IsArtinSchreierDefectExtension.tfae`, `Singularity.Monomialization.isDependentDefectExtension_of_pow_mem` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
 | Proposition 4.7.4 | SG0V100411 | `Singularity.Monomialization.IsArtinSchreierDefectExtension.isIndependentDefectExtension_of_perfectRing`, `Singularity.Monomialization.IsArtinSchreierDefectExtension.distanceCut_eq_Iio_of_perfectRing` | proved |
 | Proposition 4.7.5 | SG0V100412 | `Singularity.Monomialization.IsE3Datum`, `Singularity.Monomialization.IsE3Datum.hullVal_sub_le`, `Singularity.Monomialization.IsE3Datum.sub_partialSum_pow_sub`, `Singularity.Monomialization.IsE3Datum.hullVal_sub_partialSum`, `Singularity.Monomialization.IsE3Datum.hullVal_sub_neg`, `Singularity.Monomialization.IsE3Datum.distanceCut_eq`, `Singularity.Monomialization.IsE3Datum.isArtinSchreierDefectExtension`, `Singularity.Monomialization.IsE3Datum.isIndependentDefectExtension` | partial |
-| Lemma 5.1.3 | SG0V100503 | none | missing |
+| Lemma 5.1.3 | SG0V100503 | `Set.IsWF.add`, `Set.AddAntidiagonal.finite_of_isWF`, `Set.IsPWO.addSubmonoid_closure` | partial |
 | Theorem 5.1.4 | SG0V100504 | `Singularity.HahnField.addVal_single`, `Singularity.HahnField.residueEquiv`, `Singularity.HahnField.residueEquiv_symm_residue`, `Singularity.HahnField.leadingCoeffHom`, `Singularity.HahnField.leadingCoeffHom_apply` | proved |
 | Theorem 5.1.5 | SG0V100505 | `Singularity.HahnField.isMaximallyComplete_addVal`, `Singularity.Charts.exists_limit_absValSubgroup` | proved |
 | Theorem 5.1.6 | SG0V100506 | `Singularity.HahnField.isAlgClosed`, `Singularity.HahnField.perfectField` | proved |
@@ -391,10 +391,10 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Chapter | Results | proved | proved from named hypotheses | partial | stated | missing |
 |---|---|---|---|---|---|---|
 | 1 | 18 | 6 | 3 | 4 | 3 | 2 |
-| 2 | 4 | 2 | 0 | 2 | 0 | 0 |
+| 2 | 4 | 3 | 0 | 1 | 0 | 0 |
 | 3 | 22 | 13 | 0 | 8 | 1 | 0 |
 | 4 | 22 | 9 | 6 | 5 | 2 | 0 |
-| 5 | 15 | 11 | 2 | 0 | 1 | 1 |
+| 5 | 15 | 11 | 2 | 1 | 1 | 0 |
 | 6 | 27 | 10 | 0 | 14 | 1 | 2 |
 | 7 | 24 | 19 | 0 | 2 | 3 | 0 |
 | 8 | 13 | 5 | 3 | 5 | 0 | 0 |
@@ -415,7 +415,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 23 | 15 | 7 | 6 | 2 | 0 | 0 |
 | 24 | 11 | 3 | 0 | 1 | 4 | 3 |
 | 25 | 3 | 1 | 1 | 1 | 0 | 0 |
-| all | 369 | 210 | 60 | 71 | 19 | 9 |
+| all | 369 | 211 | 60 | 71 | 19 | 8 |
 
 []{#v10-app-d-named-hypotheses}**Table D.1.3 (named hypotheses).**
 
