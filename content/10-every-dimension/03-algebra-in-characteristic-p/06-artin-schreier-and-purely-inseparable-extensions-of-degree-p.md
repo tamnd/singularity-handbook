@@ -14,7 +14,9 @@ The map $\wp \colon K \to K$, $\wp(x) = x^p - x$, on a field $K$ of characterist
 
 **Definition 3.6.1 (Artin-Schreier extension).** Let $K$ be a field of characteristic $p$ with algebraic closure $\overline K$. The *Artin-Schreier map* is $\wp(x) = x^p - x$. For $a \in K$, an *Artin-Schreier extension* of $K$ is an extension $K(\vartheta)/K$ with $\vartheta \in \overline K$ and $\wp(\vartheta) = a$, that is, $\vartheta^p - \vartheta = a$.
 
-Node: SG0V10030W · Lean: none
+Node: SG0V10030W · Lean: `Singularity.IsArtinSchreierExtension`
+
+Lean: with $\vartheta$ in any extension field of $K$ in place of $\overline K$. The map $\wp$ is `Singularity.artinSchreierMap`, additive and $\mathbb F_p$-linear by `Singularity.artinSchreierMap_add` and `Singularity.artinSchreierMap_natCast_mul`, with kernel $\mathbb F_p$ by `Singularity.artinSchreierMap_eq_zero_iff`. The example is `Singularity.finrank_adjoin_artinSchreier_one_zmod` and the first non-example is `Singularity.adjoin_eq_bot_of_artinSchreierMap_eq`.
 
 The polynomial $T^p - T - 1$ has no root in $\mathbb F_p$, since $c^p - c = 0 \ne 1$ for every $c \in \mathbb F_p$. By Theorem 3.6.2(a) it is irreducible, and $\mathbb F_p(\vartheta)$ is the field $\mathbb F_{p^p}$ with $p^p$ elements. For a non-example, if $a = \wp(b)$ with $b \in K$, the polynomial $T^p - T - a$ has the roots $b + i$, $i \in \mathbb F_p$, all in $K$, and the extension is trivial. A subtler non-example of the naive reading: over $k(x)$, the elements $a = x^{-p}$ and $a' = x^{-1}$ define the same extension, since $\wp(\vartheta - x^{-1}) = x^{-p} - x^{-p} + x^{-1} = x^{-1}$ when $\wp(\vartheta) = x^{-p}$; the pole order of $a$ is not an invariant of the extension.
 

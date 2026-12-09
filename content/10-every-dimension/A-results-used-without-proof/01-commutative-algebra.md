@@ -1,6 +1,6 @@
 ---
 title: Commutative algebra
-nodes: [SG0V10A10G]
+nodes: [SG0V10A10G, SG0V10A10J]
 sources: [Kunz69, Kunz76, Coh46, Mat, Mac39, EGA4, EGA2, Eis95, Stacks, HS, ZS2]
 status: drafted
 drafted_by: writer
@@ -103,3 +103,11 @@ Lean: proved, `Singularity.exists_dominating_isDiscreteValuationRing`; a valuati
 **A.1.18 (polynomial rings over normal domains).** If $A$ is a normal domain, then every polynomial ring $A[x_1, \dots, x_n]$ and every localization of it is a normal domain.
 
 *Reference:* [Stacks, Tag 00H1]. *Used in:* Proposition 6.4.4, part 3; Section 6.4.
+
+**A.1.19 (excellent rings are Nagata rings).** An excellent ring $A$ is a Nagata ring: $A$ is Noetherian, and for every prime $\mathfrak p$ of $A$ the integral closure of $A/\mathfrak p$ in every finite extension of its fraction field is a finite $A/\mathfrak p$-module. In particular the integral closure of an excellent domain in its fraction field is a finite module, and the normalization of a reduced excellent scheme is finite.
+
+Node: SG0V10A10J · Lean: `Singularity.Algebra.excellent_isNagataRing`
+
+Lean: stated as the named input `Singularity.Algebra.excellent_isNagataRing`, with Nagata rings `Singularity.Algebra.IsNagataRing` and Japanese rings `Singularity.Algebra.IsJapanese`.
+
+*Reference:* [Mat, Section 32], [EGA4, Scholie 7.8.3]. *Used in:* Theorem 1.1.6; Section 1.1.

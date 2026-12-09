@@ -68,9 +68,9 @@ Lean: stated for locally Noetherian schemes as `Singularity.BlowupFlatBaseChange
 
 (d) Let $D$ be a nonsingular projective curve over $\bar k$, that is, an integral nonsingular projective scheme of dimension $1$ over $\bar k$. The genus of $D$ is $\dim_{\bar k}H^1(D, \mathcal O_D)$, and Serre duality gives $\dim_{\bar k}H^0(D, \Omega^1_{D/\bar k}) = \dim_{\bar k}H^1(D, \mathcal O_D)$, so the genus is also $\dim_{\bar k}H^0(D, \Omega^1_{D/\bar k})$.
 
-Node: SG0V10A608 · Lean: none
+Node: SG0V10A608 · Lean: in parts, below
 
-Lean: (a), in the form with a rational point, (b), and the first equality of (c) are stated as the named inputs `Singularity.ConnectedRationalPointGeometricallyConnected`, `Singularity.ProperDimOneIsProjective` and `Singularity.GenusBaseChange`. Mathlib has no coherent cohomology, so the genus in Lean is $\dim_kH^0(D, \Omega^1_{D/k})$, `Singularity.genus`, which is the genus of (d) for a nonsingular projective curve by (d). Part (d) is not in Lean.
+Lean: the second sentence of (a) is proved, `Singularity.geometricallyConnected_of_connectedSpace_of_section`: the base change to an algebraic closure is connected (`Singularity.connectedSpace_pullback_of_isIntegralHom`), and over an algebraically closed field the spectrum of a field extension is geometrically connected (`Singularity.geometricallyConnected_SpecMap_of_isAlgClosed`). The first sentence of (a) is not in Lean. Part (b) and the first equality of (c) are stated as the named inputs `Singularity.ProperDimOneIsProjective` and `Singularity.GenusBaseChange`. Mathlib has no coherent cohomology, so the genus in Lean is $\dim_kH^0(D, \Omega^1_{D/k})$, `Singularity.genus`, which is the genus of (d) for a nonsingular projective curve by (d). Part (d) is not in Lean.
 
 *Reference:* (a) [Stacks, Tag 04KV]; (b) [Stacks, Tag 0A26]; (c) flat base change [Har, Proposition III.9.3], applied to $\Omega^1_{D/\bar k}$, whose pullback to $D_\Omega$ is $\Omega^1_{D_\Omega/\Omega}$, and to $\mathcal O_D$; (d) [Har, Corollary III.7.7], with the canonical sheaf as dualizing sheaf by [Har, Corollary III.7.12]. *Used in:* Section 23.3.
 
