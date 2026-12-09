@@ -50,7 +50,7 @@ is exact.
 
 In particular every scheme of finite type over a field, and every scheme of finite type over an F-finite Noetherian ring (by A.1.2), has these properties. For schemes of finite type over a field, (b) is the classical finiteness theorem of Emmy Noether.
 
-*Reference:* [EGA4-7, Scholie 7.8.3], [Mat, Section 32]; Sections 8.1 and 22.1 cite (a) as [EGA4, 7.8.3], and Section 12.2 cites (b) as [EGA4-7, 7.8.3]. For Noether's theorem, [Eis95, Corollary 13.13]. *Used in:* Theorem 6.2.4; Sections 1.1, 6.2, 7.3, 8.1, 8.2, 12.2, 22.1 and 22.3.
+*Reference:* [EGA4-7, Scholie 7.8.3], [Mat, Section 32]; Sections 8.1 and 22.1 cite (a) as [EGA4, 7.8.3], and Section 12.2 cites (b) as [EGA4-7, 7.8.3]. For Noether's theorem, [Eis95, Corollary 13.13]. *Used in:* Theorem 6.2.4; Sections 1.1, 3.4, 6.2, 7.3, 8.1, 8.2, 12.2, 22.1 and 22.3.
 
 **A.1.8 (miracle flatness).** Let $(A, \mathfrak m_A) \to (B, \mathfrak m_B)$ be a local homomorphism of Noetherian local rings, with $A$ regular and $B$ Cohen-Macaulay. If $\dim B = \dim A + \dim B/\mathfrak m_AB$, then $B$ is flat over $A$.
 
@@ -98,7 +98,7 @@ Lean: proved, `Singularity.exists_dominating_isDiscreteValuationRing`; a valuati
 
 **A.1.17 (Zariski's product theorem).** Let $A$ be a two-dimensional regular local ring. A product of integrally closed ideals of $A$ is integrally closed.
 
-*Reference:* [ZS2, Appendix 5]; [HS, Theorem 14.4.4]. *Used in:* Proposition 6.4.6, part 3; Section 6.4.
+*Reference:* [ZS2, Appendix 5]; [HS, Theorem 14.4.4]. *Used in:* Proposition 6.4.6, part 3; Sections 6.4, 12.2 and 12.3.
 
 **A.1.18 (polynomial rings over normal domains).** If $A$ is a normal domain, then every polynomial ring $A[x_1, \dots, x_n]$ and every localization of it is a normal domain.
 

@@ -16,7 +16,7 @@ Node: SG0V10A701 · Lean: `Singularity.LipmanSurfaceResolution`
 
 Lean: stated for varieties over a field, as the named input `Singularity.LipmanSurfaceResolution`.
 
-*Reference:* [Lip78]; for surfaces over an algebraically closed field, first [Abh56s]; a canonical form is in [CJS20]. *Used in:* Theorem 1.5.2, Corollary 17.2.14, Propositions 22.3.2 and 22.3.4 and Corollary 22.3.5; Section 22.3. Sections 23.3, 25.1 and 25.2 mention it in discussions.
+*Reference:* [Lip78]; for surfaces over an algebraically closed field, first [Abh56s]; a canonical form is in [CJS20]. *Used in:* Theorem 1.5.2, Corollary 17.2.14, Propositions 22.3.2 and 22.3.4 and Corollary 22.3.5; Sections 17.2 and 22.3. The introduction to Chapter 13 and Sections 17.3, 18.4, 20.4, 22.1, 23.3, 25.1 and 25.2 mention it in discussions.
 
 **A.7.2 (embedded resolution on regular surfaces and threefolds).** (a) Let $X$ be a regular excellent scheme of dimension two and $D \subseteq X$ a closed subset of dimension at most one. There is a proper birational morphism $X' \to X$, a composite of blowups of closed points, with $X'$ regular and the preimage of $D$, with its reduced structure, an snc divisor.
 
@@ -26,7 +26,7 @@ Node: SG0V10A702 · Lean: `Singularity.EmbeddedResolutionOfDivisors`
 
 Lean: part (a), for integral varieties over a field, is stated as the named input `Singularity.EmbeddedResolutionOfCurves`. Part (b), for integral varieties over a field and without the condition that $X' \to X$ is an isomorphism over $X \setminus D$, is stated as the named input `Singularity.EmbeddedResolutionOfDivisors`.
 
-*Reference:* (a) [CJS20, Theorem 0.3 and Corollary 0.4]; (b) [CJS20, Corollary 0.4]. *Used in:* (a) in Propositions 22.3.2 and 22.3.4 and Corollary 22.3.5, (b) in Corollary 17.2.14 and Remark 22.3.3; Section 22.3.
+*Reference:* (a) [CJS20, Theorem 0.3 and Corollary 0.4]; (b) [CJS20, Corollary 0.4]. *Used in:* (a) in Propositions 22.3.2 and 22.3.4 and Corollary 22.3.5, (b) in Corollary 17.2.14 and Remark 22.3.3; Section 22.3. The introduction to Chapter 13 and Sections 17.3, 20.4, 22.1 and 25.1 mention it in discussions.
 
 **A.7.3 (resolution of threefolds).** Every reduced separated scheme of finite type and of dimension at most three over a field of characteristic $p > 0$ has a resolution, and so does every reduced quasi-excellent scheme of dimension three.
 
@@ -34,7 +34,7 @@ Node: SG0V10A703 · Lean: `Singularity.ThreefoldResolution`
 
 Lean: the first part, for varieties over a field, is stated as the named input `Singularity.ThreefoldResolution`.
 
-*Reference:* [CP08] and [CP09] over fields $k$ with $[k : k^p] < \infty$, [CP19] in general; for $k$ algebraically closed and $p > 5$, first [Abh66], with a shorter proof in [Cut09]. *Used in:* Theorem 1.5.4, Corollary 17.2.14 and Remark 22.3.3; Section 22.3. Section 23.3 mentions it in a discussion.
+*Reference:* [CP08] and [CP09] over fields $k$ with $[k : k^p] < \infty$, [CP19] in general; for $k$ algebraically closed and $p > 5$, first [Abh66], with a shorter proof in [Cut09]. *Used in:* Theorem 1.5.4, Corollary 17.2.14 and Remark 22.3.3; Section 22.3. The introduction to Chapter 13 and Sections 18.4, 20.4, 22.1, 23.3 and 25.1 mention it in discussions.
 
 **A.7.4 (results reported and not used).** The following theorems are stated in the text with references and without proof. No proof in the book depends on them.
 
