@@ -89,7 +89,7 @@ Then $f$ is transcendental over $k(x)$, since $h_0 = (f - x - x^3)/x^4$ is.
 
 *Step 1: invariants.* The field $K$ lies in $k((x))$, whose value group is $\lvert x\rvert^{\mathbb Z}$ and whose residue field is $k$, and it contains $x$. So $\lvert K^\times\rvert = \lvert x\rvert^{\mathbb Z}$, $\kappa_K = k$, $\operatorname{rr}(K) = 1$, $s(K) = 0$ and $\operatorname{cork}(K) = 2 - 1 - 0 = 1$. The root of the induction tree is not a leaf.
 
-*Step 2: a terminal pair and a state.* As in the example after Definition 14.2.1, $(k(x), y)$ is a terminal pair for $K$, with $l(T) = K$. Since $\lvert y\rvert = \lvert x\rvert < 1$, Lemma 14.3.4 applies with $N = 0$: $(k(x), y)$ is a state. Its distance is $\delta = 0$, because the polynomials $x + x^3 + \sum_{j \le N}b_jx^j$, with $h = \sum_jb_jx^j$, lie in $k(x)$ and are within $\lvert x\rvert^{N+1}$ of $y$ (Example 14.3.6(a)).
+*Step 2: a terminal pair and a state.* As in the example after Definition 14.2.1, $(k(x), y)$ is a terminal pair for $K$, with $l(T) = K$. Since $\lvert y\rvert = \lvert x\rvert < 1$, Lemma 14.3.4 applies with $U = y$ (Lemma 14.2.4 with the exponent $0$): $(k(x), y)$ is a state. Its distance is $\delta = 0$, because the polynomials $x + x^3 + \sum_{j \le N}b_jx^j$, with $h = \sum_jb_jx^j$, lie in $k(x)$ and are within $\lvert x\rvert^{N+1}$ of $y$ (Example 14.3.6(a)).
 
 *Step 3: the base.* The base $k(x)$ has transcendence degree $1$ and corank $0$. It has LM by Theorem 13.4.5, or by Corollary 14.4.3. In fact $\mathrm{LM}_1(\Omega)$ holds, and the hypothesis of $\mathrm{OV}_1$ is satisfied.
 
