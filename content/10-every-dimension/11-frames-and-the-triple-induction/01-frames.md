@@ -268,8 +268,8 @@ Part 3. From $R = R^p[\mathcal B]$ we get $R^p = R^{p^2}[\mathcal B^p]$ and, by 
 
 **Corollary 11.1.12 (absolute form of global property (R)).** Let $A$ be a link frame with global property (R). For every stable ideal $J$ of $A$ there is a stable ideal $I$ with $I \rhd_w J$ for every $w \in \mathcal L(A)$. In particular there is a stable ideal $I$ such that the centre on $X_I$ of every point of $\mathcal L(A)$ is log regular for $\pi$.
 
-Node: SG0V10110B · Lean: none
+Node: SG0V10110B · Lean: in parts, below
 
-Lean: only the weaker form `Singularity.LinkFrame.HasGlobalR.exists_controls_univ`, which also assumes that the unit ideal is stable and leaves out the clause on log regularity.
+Lean: the first statement is `Singularity.LinkFrame.HasGlobalR.exists_controls_univ`, and the clause on log regularity is `Singularity.LinkFrame.HasGlobalR.exists_isLogRegular`, from the first statement with $J = \mathcal O_X$ and Proposition 9.2.5(4), `Singularity.isGoodAt_iff_isLogRegular`.
 
 *Proof.* The ideal $\mathcal O_X$ is stable by Proposition 11.1.5(2). Apply Definition 11.1.9 with $a = b = I_0 = \mathcal O_X$, $x' = 1/4$ and $x = 1/2$. For every $w$, $|a|_w = |b|_w = 1$, so no $w$ satisfies $|a|_w \le x|b|_w$ and the hypothesis holds. The conclusion gives a stable $I$ with $I \rhd_w J$ for all $w$. For $J = \mathcal O_X$, $I \rhd_w \mathcal O_X$ means that $I$ is good at $w$, that is, that the centre of $w$ on $X_I$ is log regular (Definition 9.2.3 and Proposition 9.2.5(4)). $\square$

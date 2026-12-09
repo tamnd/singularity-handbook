@@ -115,7 +115,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 6.3.4 | SG0V10060P | `Singularity.exists_logChart_free_of_span_eq_maximalIdeal`, `Singularity.LogChart.isRegularLocalRing_of_free`, `Singularity.LogChart.span_freeMono_sup_eq_maximalIdeal`, `Singularity.LogChart.radical_eq_span_prod_freeMono`, `Singularity.exists_logChart_free_iff` | proved |
 | Theorem 6.3.5 | SG0V10060Q | none | missing |
 | Proposition 6.3.6 | SG0V10060R | `Singularity.OneBlowup.isMonomialIn_of_le_radical` | proved |
-| Proposition 6.3.7 | SG0V10060S | `Singularity.stratumChartMap`, `Singularity.range_stratumChartMap`, `Singularity.ker_stratumChartMap`, `Singularity.ker_stratumChartMap_of_span_eq_maximalIdeal`, `Singularity.algebraMap_prod_pow_eq_idealChart`, `Singularity.Algebra.isRegularLocalRing_quotient_span_range` | partial |
+| Proposition 6.3.7 | SG0V10060S | `Singularity.stratumChartMap`, `Singularity.range_stratumChartMap`, `Singularity.ker_stratumChartMap`, `Singularity.ker_stratumChartMap_of_span_eq_maximalIdeal`, `Singularity.algebraMap_prod_pow_eq_idealChart`, `Singularity.Algebra.isRegularLocalRing_quotient_span_range`, `Singularity.ker_stratumChartAeval`, `Singularity.range_stratumChartAeval`, `Singularity.stratumChartQuotientEquiv`, `Singularity.isRegularRing_idealChart_stratum` | partial |
 | Proposition 6.4.4 | SG0V10060X | `Singularity.Toric.fg_monoid`, `Singularity.Toric.nsmul_mem_monoid_iff`, `Singularity.Toric.closure_monoid_eq_top`, `Singularity.Toric.exists_mem_interior_dual`, `Singularity.Toric.torusEquiv`, `Singularity.Toric.isLocalization_faceHom_bot`, `Singularity.Toric.isLocalization_faceHom`, `Singularity.Toric.isDomain_toricRing`, `Singularity.Toric.isNoetherianRing_toricRing`, `Singularity.Toric.regularMonoidEquiv`, `Singularity.Toric.regularAlgEquiv`, `Singularity.Toric.IsRegular.isRegularRing_toricRing`, `Singularity.Toric.IsRegular.isRegularScheme_toricScheme` | partial |
 | Theorem 6.4.5 | SG0V10060Y | `Singularity.starSubdivisionIsFan` | partial |
 | Proposition 6.4.6 | SG0V10060Z | `Singularity.Toric.mem_newtonPolyhedron_iff`, `Singularity.Toric.mem_integralClosure_monomialIdeal_iff` | partial |
@@ -196,7 +196,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Lemma 11.1.2 | SG0V101102 | `Singularity.LinkFrame.mem_weight_iff_exists_mul`, `Singularity.LinkFrame.mem_span_weights_iff`, `Singularity.LinkFrame.algebraicIndependent_of_mem_weight`, `Singularity.LinkFrame.isTranscendenceBasis_of_mem_weight`, `Singularity.LinkFrame.laurentMap`, `Singularity.LinkFrame.laurentMap_injective`, `Singularity.LinkFrame.range_laurentMap`, `Singularity.LinkFrame.exists_mul_eq_of_mem_weight_of_isTorusStable` | partial |
 | Proposition 11.1.5 | SG0V101104 | `Singularity.LinkFrame.IsStable.mul` | proved |
 | Lemma 11.1.11 | SG0V10110A | `Singularity.exists_hasseSchmidt_of_pBasis`, `Singularity.isIterative_of_pBasis`, `Singularity.coeff_mem_of_pBasis` | proved |
-| Corollary 11.1.12 | SG0V10110B | `Singularity.LinkFrame.HasGlobalR.exists_controls_univ` | partial |
+| Corollary 11.1.12 | SG0V10110B | `Singularity.LinkFrame.HasGlobalR.exists_controls_univ`, `Singularity.LinkFrame.HasGlobalR.exists_isLogRegular` | proved |
 | Lemma 11.2.1 | SG0V10110C | `Singularity.lex_induction` | proved |
 | Proposition 11.2.3 | SG0V10110E | `Singularity.LinkFrame.CubeFrame.n_eq`, `Singularity.LinkFrame.CubeFrame.j_eq`, `Singularity.LinkFrame.n_roundFrame`, `Singularity.LinkFrame.j_roundFrame`, `Singularity.LinkFrame.mu_lt_of_mem_roundClass`, `Singularity.LinkFrame.mu_lt_of_mem_closureClass`, `Singularity.LinkFrame.ClosureFrame`, `Singularity.LinkFrame.ClosureFrame.n_le`, `Singularity.LinkFrame.ClosureFrame.n_add_j_lt`, `Singularity.LinkFrame.ClosureFrame.j_le` | partial |
 | Theorem 11.2.4 | SG0V10110F | `Singularity.GlobalROfPropertyRAtFFiniteInDim`, `Singularity.hasGlobalR_of_hasPropertyRAt` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
@@ -207,7 +207,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 12.1.2 | SG0V101202 | `Singularity.LinkFrame.exists_logRegular_model_of_trivialFrame` | proved |
 | Theorem 12.1.3 | SG0V101203 | `Singularity.ToricResolutionOfLogRegular` | stated |
 | Proposition 12.1.4 | SG0V101204 | `Singularity.HasGlobalRTrivialFrames.exists_isNormalizedBlowup_regular` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
-| Lemma 12.2.1 | SG0V101205 | `Singularity.OneBlowup.support_conductorSheaf_subset`, `Singularity.OneBlowup.exists_pow_le_conductorSheaf` | partial |
+| Lemma 12.2.1 | SG0V101205 | `Singularity.OneBlowup.conductor_eq_map_conductor`, `Singularity.OneBlowup.ideal_conductorSheaf`, `Singularity.OneBlowup.le_comap_conductorSheaf_iff`, `Singularity.OneBlowup.support_conductorSheaf_subset`, `Singularity.OneBlowup.exists_pow_le_conductorSheaf` | partial |
 | Lemma 12.2.2 | SG0V101206 | `Singularity.IsNormalizedBlowup.exists_isBlowup_integralClosurePowSheaf` | proved |
 | Lemma 12.2.4 | SG0V101207 | `Singularity.OneBlowup.isBlowup_comp_map`, `Singularity.OneBlowup.support_map_of_isProper` | partial |
 | Lemma 12.2.5 | SG0V101208 | `Singularity.IsBlowup.of_mul` | proved |
@@ -400,7 +400,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 8 | 13 | 5 | 3 | 5 | 0 | 0 |
 | 9 | 18 | 3 | 11 | 3 | 1 | 0 |
 | 10 | 14 | 11 | 0 | 3 | 0 | 0 |
-| 11 | 11 | 6 | 1 | 4 | 0 | 0 |
+| 11 | 11 | 7 | 1 | 3 | 0 | 0 |
 | 12 | 11 | 4 | 3 | 3 | 1 | 0 |
 | 13 | 23 | 16 | 4 | 1 | 2 | 0 |
 | 14 | 12 | 7 | 3 | 2 | 0 | 0 |
@@ -415,7 +415,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 23 | 15 | 7 | 6 | 2 | 0 | 0 |
 | 24 | 11 | 3 | 0 | 1 | 4 | 3 |
 | 25 | 3 | 1 | 1 | 1 | 0 | 0 |
-| all | 369 | 211 | 60 | 71 | 19 | 8 |
+| all | 369 | 212 | 60 | 70 | 19 | 8 |
 
 []{#v10-app-d-named-hypotheses}**Table D.1.3 (named hypotheses).**
 
