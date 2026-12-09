@@ -81,9 +81,9 @@ Now let $k$ have characteristic $2$. The same $f = z^2 + x^3 + y^5$ has order $2
 
 In each case the morphism can be taken to be a composite of blowups with regular centres, chosen by an algorithm that is compatible with smooth morphisms and field extensions [Vil89], [BM97], [EV98], [EH02], [Wlo05], [Kol07, Chapter 3].
 
-Node: SG0V10010B · Lean: none
+Node: SG0V10010B · Lean: `Singularity.strongResolution_charZero`
 
-Lean: a weaker form, one proper birational morphism from a regular scheme, is `Singularity.resolutionInDim_charZero`, proved in the base package, which the library does not import. The strong and embedded forms and principalization are not in Lean.
+Lean: cited, stated as `Singularity.strongResolution_charZero` (1), `Singularity.embeddedResolution_charZero` (2) and `Singularity.principalization_charZero` (3), with `Singularity.IsPrincipalization` for Definition 1.2.4; the weaker form `Singularity.resolutionInDim_charZero` is proved in the base package. The composite of blowups chosen by an algorithm is not stated.
 
 Hironaka proved the existence of resolution, embedded resolution and principalization as sequences of blowups [Hir64]. The algorithmic proofs cited make the centres canonical, so the construction is global without any gluing; this gives forms (2) and (3) and a resolution $\pi \colon W \to X$ that is a composite of blowups of regular centres lying over $\operatorname{Sing} X$, with $W$ regular and $\pi^{-1}(\operatorname{Sing} X)$ an snc divisor. Form (1) then follows from Remark 1.3.7.
 

@@ -66,7 +66,7 @@ Cossart and Piltant removed the hypothesis $p > 5$. In [CP08] they reduced resol
 
 **Theorem 24.7.3 (local uniformization in dimension 3 [CP08], [CP09], [CP19]).** Let $k$ be a field of characteristic $p > 0$ and $K/k$ a function field of transcendence degree $3$. Every valuation ring $V$ of $K$ with $k \subseteq V$ admits local uniformization.
 
-Node: SG0000001F · Lean: none
+Node: SG0000001F · Lean: `Singularity.localUniformization_three` (the statement only)
 
 For fields that are differentially finite over a perfect subfield this is in [CP08], [CP09]. Over an arbitrary field of characteristic $p$ it follows from the resolution of threefolds of [CP19] (Theorem 1.5.4), since resolution implies local uniformization (Section 1.5).
 
