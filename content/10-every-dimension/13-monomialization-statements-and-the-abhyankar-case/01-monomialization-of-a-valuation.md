@@ -103,7 +103,7 @@ Node: SG0V101306 · Lean: `Singularity.Monomialization.LMInDim`
 
 Lean: LM for one field is `Singularity.Charts.HasLM`.
 
-*Example.* A trivially valued function field has LM (Proposition 13.1.9), and so does E4 (Section 13.2, and Theorem 13.4.5 in general). *Non-example.* No valued function field is known to fail LM; this is the content of Statement M. What can fail is a given chart: the E4 chart above does not make $x^3 - y^2$ a monomial, and it has no monomial denominators over $k[x, y, y/x]$, which is not contained in $R_C$. LM asks that for every model and every finite set some chart does the job.
+*Example.* A trivially valued function field has LM (Proposition 13.1.9), and so does E4 (Section 13.2, and Theorem 13.4.5 in general). *Non-example.* No valued function field is known to fail LM, but it is not proved that every one has LM; by Theorem 13.1.11 that would give Statement M. What can fail is a given chart: the E4 chart above does not make $x^3 - y^2$ a monomial, and it has no monomial denominators over $k[x, y, y/x]$, which is not contained in $R_C$. LM asks that for every model and every finite set some chart does the job.
 
 ### Charts are regular
 
@@ -209,7 +209,7 @@ with monomial coordinate $x$ and corank coordinate $y$: (C1) holds, $|x| = e^{-1
 $$|y - f_N(x)| = e^{-\operatorname{ord}_x(f - f_N)} = e^{-(N + 1)} = |x|^{N + 1}.$$
 The value of $y - f_N(x)$ is that of a monomial, but $y - f_N(x)$ is not a monomial of $C$. Indeed it is a prime element of the factorial ring $k[x, y]_{(x, y)}$, being of degree one in $y$, and it is not associate to $x$, since its image in $R_C/xR_C = k[y]_{(y)}$ is $y \ne 0$. A monomial $ex^{N + 1}$ has only the prime factor $x$. To make $y - f_N(x)$ a monomial we change the corank coordinate. Put
 $$y' = \frac{y - f_N(x) - f_{N + 1}x^{N + 1}}{x^{N + 1}}, \qquad\text{so that}\qquad y - f_N(x) = x^{N + 1}(f_{N + 1} + y').$$
-The element $y'$ corresponds to $(f - f_{N + 1}(x))/x^{N + 1}$, a series of positive order, so $|y'| < 1$. The ring $B' = k[x, y']$ is an affine model, since $y = x^{N + 1}y' + f_{N + 1}(x)$ gives $\operatorname{Frac}B' = K$; as before, $g \in B'$ has $|g| < 1$ if and only if $g(0, 0) = 0$, so the centre is $(x, y')$. The tuple $C' = (k[x, y']_{(x, y')}; x; y'; \emptyset)$ is a chart by the same checks as for $C$, and in it
+Write $f_{N + 1}(x) = f_N(x) + f_{N + 1}x^{N + 1}$ for the truncation at degree $N + 1$. The element $y'$ corresponds to $(f - f_{N + 1}(x))/x^{N + 1}$, a series of positive order, so $|y'| < 1$. The ring $B' = k[x, y']$ is an affine model, since $y = x^{N + 1}y' + f_{N + 1}(x)$ gives $\operatorname{Frac}B' = K$; as before, $g \in B'$ has $|g| < 1$ if and only if $g(0, 0) = 0$, so the centre is $(x, y')$. The tuple $C' = (k[x, y']_{(x, y')}; x; y'; \emptyset)$ is a chart by the same checks as for $C$, and in it
 $$y - f_N(x) = x^{N + 1}(f_{N + 1} + y'),$$
 where $f_{N + 1} + y'$ has absolute value $1$, hence is a unit. So $y - f_N(x)$ is a monomial of $C'$, adapted since its exponent $N + 1$ is positive. The chart $C'$ has monomial denominators over $A = k[x, y]$: first $A \subseteq k[x, y'] \subseteq R_{C'}$; next, an element of $R_{C'}$ is $g/h$ with $g, h \in k[x, y']$ and $h(0, 0) \ne 0$, and for $M \ge (N + 1)\max(\deg_{y'}g, \deg_{y'}h)$ the elements $b = hx^M$ and $(g/h)b = gx^M$ lie in $k[x, y]$, while $b$ is a unit times $x^M$, a monomial. This change of the corank coordinate along the expansion of the arc is a first instance of the potential zero step of Section 15.2.
 
