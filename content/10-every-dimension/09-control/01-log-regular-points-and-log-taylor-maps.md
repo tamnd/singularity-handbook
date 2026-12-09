@@ -44,7 +44,7 @@ The basic facts about log regular rings are due to Kato, who works with log stru
 
 Node: SG0V100902 · Lean: none
 
-Lean: the openness of the log regular locus in part (a) is `Singularity.isOpen_logRegularLocus`, with the cited input A.3.2 as the hypothesis `Singularity.KatoChartNear`. Part (c), which the book cites as A.3.3, is stated as `Singularity.KatoLogRefinement`, a cited input of Theorem 12.3.1 that Lean does not prove.
+Lean: the openness of the log regular locus in part (a) is `Singularity.isOpen_logRegularLocus`, with the cited input A.3.2 as the hypothesis `Singularity.KatoChartNear`. Part (b) is `Singularity.IsLogRegular.isDomain_isIntegrallyClosed_isCohenMacaulay`, for a Noetherian local ring of characteristic $p$, and at the points of $W$ `Singularity.isDomain_isIntegrallyClosed_isCohenMacaulay_of_isLogRegularAt`: that a log regular local ring is a normal domain is proved, and the Cohen-Macaulay part rests on the cited input `Singularity.KatoLogRegularNormal` [Kat94, (4.1)], a hypothesis. Part (c), which the book cites as A.3.3, is stated as `Singularity.KatoLogRefinement`, a cited input of Theorem 12.3.1 that Lean does not prove.
 
 All three parts of the proposition are cited results. The first sentence of (a) and part (b) are Theorem 6.3.5, and part (b) is also [Kat94, (4.1)]. The rest of this paragraph explains the second sentence of (a), and the next two explain part (c).
 

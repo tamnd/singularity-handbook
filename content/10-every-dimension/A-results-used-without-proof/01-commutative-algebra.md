@@ -16,6 +16,8 @@ Rings are commutative and Noetherian unless the contrary is said, and $p$ is a p
 
 **A.1.2 (Kunz's excellence theorem).** Every F-finite Noetherian ring of characteristic $p$ is excellent.
 
+Lean: stated as the named input `Singularity.Algebra.KunzExcellence` (Theorem 3.4.5). Two consequences that the book draws from it are proved: openness of the regular locus, through J-2, `Singularity.Algebra.isJ2_of_isFFinite`, and finiteness of normalization, since an F-finite Noetherian ring of characteristic $p$ is a Nagata ring, `Singularity.Algebra.isNagataRing_of_isFFinite`. The G-ring and universally catenary parts are not proved.
+
 *Reference:* [Kunz76, Theorem 2.5]. *Used in:* Theorem 3.4.5; Sections 3.4, 6.2 and 22.1, and through A.1.7 wherever the regular locus or the normalization of a scheme of finite type over an F-finite field or ring is used.
 
 **A.1.3 (Cohen's structure theorem).** Let $(A, \mathfrak m, \kappa)$ be a complete Noetherian local ring that contains a field.
@@ -49,6 +51,8 @@ is exact.
 (c) Every scheme of finite type over $X$ is quasi-excellent.
 
 In particular every scheme of finite type over a field, and every scheme of finite type over an F-finite Noetherian ring (by A.1.2), has these properties. For schemes of finite type over a field, (b) is the classical finiteness theorem of Emmy Noether.
+
+Lean: for rings of finite type over an F-finite Noetherian ring of characteristic $p$, which are F-finite, (b) follows from `Singularity.Algebra.isNagataRing_of_isFFinite`, with no cited input, and the openness of the regular locus in (a) from `Singularity.Algebra.isJ2_of_isFFinite`.
 
 *Reference:* [EGA4, Scholie 7.8.3], [Mat, Section 32]. For Noether's theorem, [Eis95, Corollary 13.13]. *Used in:* Theorem 6.2.4; Sections 1.1, 3.4, 6.2, 7.3, 8.1, 8.2, 12.2, 22.1 and 22.3.
 
@@ -108,6 +112,6 @@ Lean: proved, `Singularity.exists_dominating_isDiscreteValuationRing`; a valuati
 
 Node: SG0V10A10J · Lean: `Singularity.Algebra.excellent_isNagataRing`
 
-Lean: stated as the named input `Singularity.Algebra.excellent_isNagataRing`, with Nagata rings `Singularity.Algebra.IsNagataRing` and Japanese rings `Singularity.Algebra.IsJapanese`.
+Lean: stated as the named input `Singularity.Algebra.excellent_isNagataRing`, with Nagata rings `Singularity.Algebra.IsNagataRing` and Japanese rings `Singularity.Algebra.IsJapanese`. The globalization step of Nagata's criterion, which reduces finiteness to the local case, is proved: over a Noetherian ring, a module with a nonzerodivisor $f$ is finite if it is finite after inverting $f$ and finite at every maximal ideal, `Singularity.Algebra.module_finite_of_isSMulRegular_of_forall_isMaximal`. The other steps are not in Lean. For an F-finite Noetherian ring of characteristic $p$ the conclusion is proved, `Singularity.Algebra.isNagataRing_of_isFFinite` (Theorem 3.4.5).
 
 *Reference:* [Mat, Section 32], [EGA4, Scholie 7.8.3]. *Used in:* Theorem 1.1.6; Section 1.1.
