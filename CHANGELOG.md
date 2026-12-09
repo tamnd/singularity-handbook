@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.69] - 2026-12-09
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.76. Proposition 4.7.5 is proved from named hypotheses, from Theorem 4.5.3, now that the fields of the book are known in Lean to satisfy the hypotheses of the proof. Lemmas 12.2.1 and 12.2.4 are proved, for a reduced scheme. Proposition 18.4.5 is proved in Lean over an F-finite field for a real valued valuation and stays partial. Example 16.5.4 gets a Lean line for its chart, and Example 9.4.6 for the interior of the visible set.
+
 ## [0.15.68] - 2026-12-09
 
 ### Changed
