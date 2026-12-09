@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.81] - 2026-12-09
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.93. The named input HenselizationProperties is proved and gone, so Proposition 4.6.7 is proved with no hypothesis. Proposition 3.3.7 is formalized in parts, the Jacobian ideal and the singular locus after a separable base change, and stays partial for the Fitting ideals. Theorem 1.1.6 is formalized for reduced excellent Noetherian curves, under the cited result that excellent rings are Nagata. Question 25.2.4 is stated in Lean, and Remark 17.6.5 names the theorem that it gives Statement M over every F-finite field together with Statements O, X and T. The Lean lines of 2.5.2, 3.3.6, 4.2.4, 6.5.4, 7.5.3, Figure 16.1.1 and Example 16.6.5 are updated. Appendix D now counts 254 proved, 61 proved from named hypotheses, 29 partial and 25 stated, out of 369.
+
 ## [0.15.80] - 2026-12-09
 
 ### Changed
