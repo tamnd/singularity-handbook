@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.71] - 2026-12-09
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.78. Proposition 19.3.2 is proved, now that the extension to a p-basis in (c), (d) and (e) are in Lean. Theorem 6.1.3 gets part 3, flat base change, in Lean, and stays partial, since Lean has it for locally Noetherian schemes only. Corollary 8.5.2 gets V(J) = Sing X and stays partial, since Lean assumes its hypotheses for every F-finite field of characteristic p. Lemma 12.3.2 no longer assumes Lemma 8.2.4(3), and Theorem 19.2.6 gets Steps 0, 3, 4 and 5 in Lean; both stay partial.
+
 ## [0.15.70] - 2026-12-09
 
 ### Changed
