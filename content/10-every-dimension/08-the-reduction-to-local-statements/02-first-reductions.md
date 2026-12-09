@@ -59,9 +59,9 @@ The last result of the section says where the regularity of a blowup is decided.
 2. $W$ is regular if and only if it is regular at every point of $\sigma^{-1}(V(\pi)) = V(\pi\mathcal O_W)$;
 3. every point $y \in V(\pi\mathcal O_W)$ is the centre on $W$ of a point of $\mathcal L(Y, \pi)$, viewed as a point of $\mathcal L(W, \pi\mathcal O_W)$ by Theorem 7.3.5.
 
-Node: SG0V10080B · Lean: none
+Node: SG0V10080B · Lean: in parts, below
 
-Lean: part (1) is `Singularity.IsBoundaryPair.blowup`, part (2) is `Singularity.IsBlowup.isRegularScheme_iff`, and part (3), when $\pi\mathcal O_W$ is invertible, is `Singularity.exists_linkPoint_centre`.
+Lean: part (1) is `Singularity.IsBoundaryPair.blowup`, part (2) is `Singularity.IsBlowup.isRegularScheme_iff`, and part (3) is `Singularity.IsBoundaryPair.exists_linkPoint_centre`. The form for $\pi\mathcal O_W$ invertible, which Chapter 12 uses, is `Singularity.exists_linkPoint_centre`.
 
 *Proof.* Part 1 is Proposition 6.1.4, since $V(J) \subseteq V(\pi)$ is nowhere dense and $Y \smallsetminus V(\pi) \subseteq Y \smallsetminus V(J)$. For part 2, the open set $W \smallsetminus V(\pi\mathcal O_W)$ is isomorphic to $Y \smallsetminus V(\pi)$, which is regular, so the regularity of $W$ is decided at the points of $V(\pi\mathcal O_W)$.
 

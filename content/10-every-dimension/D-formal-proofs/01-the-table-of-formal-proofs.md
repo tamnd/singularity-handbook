@@ -128,7 +128,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 7.1.4 | SG0V100703 | `Singularity.AnPoint.exists_isEquiv_valuation_of_isTrivialOn` | proved |
 | Proposition 7.1.5 | SG0V100704 | `Singularity.AnPoint.exists_isExtension_iff_isCentre` | proved |
 | Proposition 7.1.6 | SG0V100705 | `Singularity.BethPoint.exists_idealNorm_eq` | proved |
-| Theorem 7.2.3 | SG0V100708 | `Singularity.algebraMap_mem_monomialIdeal_iff`, `Singularity.mem_monomialIdeal_iff_coeff`, `Singularity.monomialSeminorm`, `Singularity.monomialAbsoluteValue`, `Singularity.setOf_neg_log_monomialAbsoluteValue_eq_closure`, `Singularity.span_rat_setOf_neg_log_monomialAbsoluteValue` | partial |
+| Theorem 7.2.3 | SG0V100708 | `Singularity.algebraMap_mem_monomialIdeal_iff`, `Singularity.mem_monomialIdeal_iff_coeff`, `Singularity.monomialSeminorm`, `Singularity.monomialAbsoluteValue`, `Singularity.setOf_neg_log_monomialAbsoluteValue_eq_closure`, `Singularity.span_rat_setOf_neg_log_monomialAbsoluteValue`, `Singularity.isTranscendenceBasis_weightLatticeResidue`, `Singularity.trdeg_residueField_monomialValuationSubring`, `Singularity.trdeg_add_finrank_span_value_group` | partial |
 | Theorem 7.2.4 | SG0V100709 | `Singularity.gaussNorm_mul_of_isGaussRestricted` | proved |
 | Proposition 7.2.5 | SG0V10070A | `Singularity.apply_le_monomialNorm`, `Singularity.monomialNorm_algebraMap` | proved |
 | Proposition 7.2.6 | SG0V10070B | `Singularity.apply_eq_monomialNorm_of_linearIndependent`, `Singularity.eq_of_linearIndependent`, `Singularity.weightPrime_eq_maximalIdeal_of_linearIndependent`, `Singularity.apply_lt_one_iff_of_linearIndependent` | proved |
@@ -154,7 +154,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Corollary 8.1.7 | SG0V100807 | `Singularity.OneBlowupMonomialInDim`, `Singularity.OneBlowupMonomialInDim.exists_monomialPrincipalization` | partial |
 | Proposition 8.1.10 | SG0V100808 | `Singularity.NormalOneBlowupInDim.oneBlowupInDim` | proved |
 | Proposition 8.2.2 | SG0V10080A | `Singularity.exists_isNormalization_sigmaDesc`, `Singularity.exists_normalization_model`, `Singularity.exists_normalizedBlowup_model`, `Singularity.trivialFrame_isIso`, `Singularity.trivialFrame_isLocallyProjective`, `Singularity.IsNormalizedBlowup.isLocallyProjective`, `Singularity.FiniteCompProjOver`, `Singularity.IsNormalizedBlowup.isProper` | partial |
-| Lemma 8.2.4 | SG0V10080B | `Singularity.IsBoundaryPair.blowup`, `Singularity.IsBlowup.isRegularScheme_iff`, `Singularity.exists_linkPoint_centre` | partial |
+| Lemma 8.2.4 | SG0V10080B | `Singularity.IsBoundaryPair.blowup`, `Singularity.IsBlowup.isRegularScheme_iff`, `Singularity.IsBoundaryPair.exists_linkPoint_centre` | proved |
 | Lemma 8.4.4 | SG0V10080K | `Singularity.LinkFrame.torusValuation_gauss` | proved |
 | Lemma 8.4.5 | SG0V10080M | `Singularity.LinkFrame.levelFibre_eq_singleton` | proved |
 | Lemma 8.4.7 | SG0V10080Q | `Singularity.LinkFrame.exists_isStable_stalkIso_chartRing`, `Singularity.LinkFrame.exists_isStable_controlsAt_chartRing` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
@@ -397,7 +397,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 5 | 15 | 11 | 2 | 1 | 1 | 0 |
 | 6 | 27 | 10 | 0 | 14 | 1 | 2 |
 | 7 | 24 | 19 | 0 | 2 | 3 | 0 |
-| 8 | 13 | 5 | 3 | 5 | 0 | 0 |
+| 8 | 13 | 6 | 3 | 4 | 0 | 0 |
 | 9 | 18 | 3 | 11 | 3 | 1 | 0 |
 | 10 | 14 | 11 | 0 | 3 | 0 | 0 |
 | 11 | 11 | 7 | 1 | 3 | 0 | 0 |
@@ -415,7 +415,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 23 | 15 | 7 | 6 | 2 | 0 | 0 |
 | 24 | 11 | 3 | 0 | 1 | 4 | 3 |
 | 25 | 3 | 1 | 1 | 1 | 0 | 0 |
-| all | 369 | 215 | 61 | 66 | 19 | 8 |
+| all | 369 | 216 | 61 | 65 | 19 | 8 |
 
 []{#v10-app-d-named-hypotheses}**Table D.1.3 (named hypotheses).**
 
