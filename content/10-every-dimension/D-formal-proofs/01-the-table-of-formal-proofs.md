@@ -66,7 +66,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 4.2.4 | SG0V100409 | `Singularity.Monomialization.existsUnique_isCenter_and_map_eq`, `Singularity.Monomialization.existsUnique_isCenter_blowup`, `Singularity.Monomialization.mem_blowupSchemeChartOpen_iff`, `Singularity.Monomialization.range_stalk_blowup_eq_centerLocalRing` | proved |
 | Proposition 4.2.5 | SG0V10040A | `Singularity.Monomialization.schemeModelCenterHomeomorph` | proved |
 | Theorem 4.2.6 | SG0000000X | `Singularity.ZariskiRiemann.compactSpace` | proved |
-| Theorem 4.3.2 | SG0V10040C | `Singularity.Monomialization.valuationRationalRank_add_valuationResidueTrdeg_le`, `Singularity.Monomialization.IsAbhyankarValuation.exists_basis_valueGroup`, `Singularity.Monomialization.IsAbhyankarValuation.fg_residueField`, `Singularity.Monomialization.exists_valuationRationalRank_add_trdeg_le_ringKrullDim`, `Singularity.Monomialization.AbhyankarLocalEquality`, `Singularity.Monomialization.abhyankarInequality_local`, `Singularity.Monomialization.abhyankarInequality_functionField` | partial |
+| Theorem 4.3.2 | SG0V10040C | `Singularity.Monomialization.abhyankarInequality_local`, `Singularity.Monomialization.abhyankarInequality_functionField` | proved |
 | Theorem 4.3.3 | SG0V10040D | `Singularity.localUniformization_abhyankar` | stated |
 | Theorem 4.4.3 | SG0V10040F | `Singularity.Monomialization.finite_setOf_isExtension`, `Singularity.Monomialization.sum_ramificationIndex_mul_inertiaDegree_le_finrank`, `Singularity.Monomialization.sum_ramificationIndex_mul_inertiaDegree_eq_finrank`, `Singularity.Monomialization.sum_ramificationIndex_mul_inertiaDegree_eq_finrank_of_isSeparable` | proved |
 | Theorem 4.4.4 | SG0V10040G | `Singularity.Monomialization.exists_defect_eq_pow_of_isHenselian` | proved |
@@ -393,7 +393,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 1 | 18 | 6 | 4 | 2 | 6 | 0 |
 | 2 | 4 | 4 | 0 | 0 | 0 | 0 |
 | 3 | 22 | 21 | 0 | 1 | 0 | 0 |
-| 4 | 22 | 19 | 0 | 2 | 1 | 0 |
+| 4 | 22 | 20 | 0 | 1 | 1 | 0 |
 | 5 | 15 | 15 | 0 | 0 | 0 | 0 |
 | 6 | 27 | 16 | 3 | 4 | 4 | 0 |
 | 7 | 24 | 22 | 0 | 1 | 1 | 0 |
@@ -415,7 +415,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 23 | 15 | 13 | 2 | 0 | 0 | 0 |
 | 24 | 11 | 5 | 0 | 0 | 6 | 0 |
 | 25 | 3 | 1 | 2 | 0 | 0 | 0 |
-| all | 369 | 293 | 43 | 14 | 19 | 0 |
+| all | 369 | 294 | 43 | 13 | 19 | 0 |
 
 []{#v10-app-d-named-hypotheses}**Table D.1.3 (named hypotheses).**
 
