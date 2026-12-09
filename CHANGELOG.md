@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.120] - 2026-12-10
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.135. The map notes record steps 3 and 4 towards the Cohen-Macaulay property in Theorem 6.3.5(1) in characteristic p, colon capturing and Hochster's theorem for toric monoid algebras, the log chart along a face for A.3.2, and the cone complexes, regular exponents and log strata for row 3 of Theorem 12.1.3. No status changes. Appendix D still counts 302 of the 369 results as proved, 43 as proved from named hypotheses, 8 as partial and 16 as stated.
+
 ## [0.15.119] - 2026-12-10
 
 ### Changed
