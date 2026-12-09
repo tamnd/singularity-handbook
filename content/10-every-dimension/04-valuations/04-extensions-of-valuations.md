@@ -62,7 +62,7 @@ In particular, if $\kappa_v$ has characteristic $0$, every finite extension of $
 
 Node: SG0V10040G · Lean: `Singularity.Monomialization.exists_defect_eq_pow_of_isHenselian`
 
-Lean: from the parts of Theorem 4.5.3 that the proof uses, stated as the named input `Singularity.Monomialization.RamificationTheory`, which is not proved. Residue characteristic $0$ is `Singularity.Monomialization.isDefectless_of_charZero`, and Step 1, for purely inseparable extensions, is `Singularity.Monomialization.exists_defect_eq_pow_of_isPurelyInseparable`.
+Lean: from the parts of Theorem 4.5.3 that the proof uses, which Lean proves as `Singularity.Monomialization.ramificationTheory`, so no cited input remains. Residue characteristic $0$ is `Singularity.Monomialization.isDefectless_of_charZero`, and Step 1, for purely inseparable extensions, is `Singularity.Monomialization.exists_defect_eq_pow_of_isPurelyInseparable`.
 
 **Proposition 4.4.5 (multiplicativity).** Let $M/L/K$ be finite extensions and let $v$ be a valuation of $K$ with exactly one extension $u$ to $M$. Then $v$ has exactly one extension $w$ to $L$, $w$ has exactly one extension to $M$, namely $u$, and
 $$e(M/K) = e(M/L)e(L/K), \qquad f(M/K) = f(M/L)f(L/K), \qquad d(M/K) = d(M/L)d(L/K).$$
