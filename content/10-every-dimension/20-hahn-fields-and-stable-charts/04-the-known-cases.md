@@ -218,6 +218,8 @@ The last result shows that the dominating charts of a field of corank $0$ do not
 
 Node: SG0V10200V · Lean: none
 
+Lean: part (a), for regular local charts, is `Singularity.Charts.Chart.Dominates.logJacobian_mem`, `Singularity.Charts.Chart.Dominates.det_logJacobian_mem` and `Singularity.Charts.Chart.Dominates.absVal_det_le_one`, with the logarithmic derivative of a monomial `Singularity.Charts.logDual_div_eq_of_isMonomial`. Step 1 of part (b) is `Singularity.Charts.IsMonomialChart.exists_absVal_sub_lt`, `Singularity.Charts.IsMonomialChart.exists_absVal_eq_zpow` and `Singularity.Charts.IsMonomialChart.exists_absVal_sub_lt_one`, through an $\mathfrak m$-adic expansion in place of the henselization. Steps 2 and 3 of part (b) are not in Lean.
+
 *Proof.* (a) Write $R = R_C$, $R' = R_{C'}$ and $D'_m = n'_m\partial'_m$, the logarithmic derivations of $C'$. They are the derivations $d_m$ of Lemma 13.3.6 for $C'$, so they map $R'$ into $R'$. Since $C'$ has monomial denominators over $R$, $R \subseteq R'$. Let $\xi_l$ be a coordinate of $C$. If it is not a monomial coordinate, then $n_l = 1$ and the entry $D'_m(\xi_l)$ lies in $R'$ because $\xi_l \in R \subseteq R'$. If $\xi_l = z_i$ is a monomial coordinate, then $z_i$ is a monomial of $C'$ by domination, $z_i = e_iz'^{\alpha_i}$ with $e_i \in R'^\times$ and $\alpha_i \in \mathbb Z^r$, and
 $$\frac{D'_m(z_i)}{z_i} = \frac{D'_m(e_i)}{e_i} + \sum_j\alpha_{ij}\frac{D'_m(z'_j)}{z'_j},$$
 where $D'_m(z'_j)/z'_j$ is $1$ if $\xi'_m = z'_j$ and $0$ otherwise. So the entry is $D'_m(e_i)/e_i$ plus an integer, and lies in $R'$. The determinant of a matrix over $R'$ lies in $R'$, so its absolute value is at most $1$.

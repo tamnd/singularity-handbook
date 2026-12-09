@@ -117,7 +117,7 @@ We now show that blowups can be combined. The first step is that blowing up a pr
 
 Node: SG0V100605 · Lean: none
 
-Lean: for locally Noetherian schemes only, `Singularity.IsBlowup.comp`, with the powers `Singularity.IsBlowup.pow`.
+Lean: for locally Noetherian schemes only, `Singularity.IsBlowup.comp`, with the powers `Singularity.IsBlowup.pow`. The isomorphism over $X$ is `Singularity.IsBlowup.exists_iso_comp`, the iterated blowup exists by `Singularity.exists_isBlowup_comp_comap`, and if $J\mathcal O_{X_1} = (I\mathcal O_{X_1})^dJ'$, then $\operatorname{Bl}_{IJ}X \cong \operatorname{Bl}_{J'}X_1$ over $X$, `Singularity.IsBlowup.exists_iso_comp_of_comap_eq`.
 
 *Proof.* We use two facts about invertible ideals.
 

@@ -62,7 +62,9 @@ The method of this book produces more than a regular local ring. Theorem 13.1.11
 
 (b) The same holds with "local uniformization" replaced by "local uniformization with monomial data" in hypothesis and conclusion.
 
-Node: SG0V10130Y · Lean: none
+Node: SG0V10130Y · Lean: `Singularity.Monomialization.ReductionToRankOne`
+
+Lean: part (b) is stated, not proved, as `Singularity.Monomialization.ReductionToRankOne`. Part (a) is not stated in Lean.
 
 The theorem is cited; we do not prove it. It does not need $k$ to be perfect. Its hypothesis concerns all function fields of transcendence degree at most $n$, not only the field under study, because the proof passes to residue rings of smaller transcendence degree.
 
@@ -86,7 +88,9 @@ The rank one valuations to which the proof applies the hypothesis are valuations
 
 **Corollary 13.5.3 (local uniformization in every rank).** Let $n \ge 1$, and assume that every function field in $\Omega$ of transcendence degree at most $n$ has LM. Let $K/k$ be a function field with $\operatorname{trdeg}_kK \le n$ and $V$ a valuation ring of $K$ over $k$, of any rank. Then $V$ has local uniformization with monomial data; in particular $V$ has local uniformization (Definition 1.5.8).
 
-Node: SG0V10130Z · Lean: none
+Node: SG0V10130Z · Lean: `Singularity.Monomialization.localUniformization_of_lm`
+
+Lean: `Singularity.Monomialization.localUniformization_of_lm`, with Theorem 13.5.2(b) as `Singularity.Monomialization.ReductionToRankOne` and Proposition 13.1.10(a) as the named input `Singularity.Monomialization.HasIsometricEmbeddings` as hypotheses. The rank one case is `Singularity.Monomialization.hasMonomialLocalUniformization_of_lmInDim`.
 
 *Proof.* We check the hypothesis of Theorem 13.5.2(b). Let $L/k$ be a function field with $\operatorname{trdeg}_kL \le n$, let $V'$ be a valuation ring of $L$ over $k$ of rank one, $A$ an affine model of $L$ in $V'$ and $\Psi \subseteq A \setminus \{0\}$ finite. As in the proof of Corollary 13.1.12, a real absolute value $|\cdot|_{V'}$ with valuation ring $V'$ makes $L$ a valued function field with LM, by Proposition 13.1.10 and the hypothesis. Theorem 13.1.11 gives an affine model $B \supseteq A$ in $V'$ such that $R_B$ is the ring of a monomial chart $(R_B; x; y; W)$, regular with regular system of parameters $x_1, \dots, x_r, y_1, \dots, y_c$, in which every $\psi \in \Psi$ is $e_\psi x^{a_\psi}$ with $e_\psi \in R_B^\times$ and $a_\psi \in \mathbb Z^r$. Since $\psi \in A \subseteq R_B$, Lemma 13.1.8(e) gives $a_\psi \ge 0$. So every $\psi \in \Psi$ is a unit times a monomial with nonnegative exponents in a regular system of parameters of $R_B$, and $V'$ has local uniformization with monomial data. Theorem 13.5.2(b) now gives the conclusion for every valuation ring over $k$ of every function field over $k$ of transcendence degree at most $n$, in particular for $V$. $\square$
 

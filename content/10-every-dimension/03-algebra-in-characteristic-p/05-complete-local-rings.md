@@ -60,6 +60,8 @@ The ground field of a scheme need not lie in any coefficient field of a complete
 
 Node: SG0V10030V · Lean: none
 
+Lean: $R$ is a discrete valuation ring by `Singularity.Algebra.isDiscreteValuationRing_groundLocalRing`, with uniformizer $\pi$ by `Singularity.Algebra.maximalIdeal_groundLocalRing`, and no coefficient field of $\hat R$ contains $k$ by `Singularity.Algebra.not_forall_mem_coefficientField_groundCompletion`. Its proof, `Singularity.Algebra.not_mem_coefficientField_of_eq_pow_sub`, uses the square of the maximal ideal of $\hat R$ in place of the valuation $v$. The residue field $\mathbb F_p(\bar y)$ is not in Lean.
+
 *Proof.* Since $s \notin k^p$, the polynomial $T^p - s$ is irreducible over $k$ by Proposition 3.1.4(b). So $(\pi)$ is a nonzero prime ideal of the principal ideal domain $k[y]$, and $R$ is a discrete valuation ring with uniformizer $\pi$. Its residue field is $k[y]/(\pi) = k(\bar y)$, and $s = \bar y^p$ there, so $\kappa = \mathbb F_p(s, \bar y) = \mathbb F_p(\bar y)$. The completion $\hat R$ is a complete discrete valuation ring with the same uniformizer and residue field; let $v$ be its normalized valuation, so $v(\pi) = 1$.
 
 Suppose $C$ is a coefficient field of $\hat R$ with $k \subseteq C$. Let $c \in C$ be the element reducing to $\bar y$. Then $c^p \in C$ reduces to $\bar y^p = \bar s$, and so does $s \in k \subseteq C$. Since $C \to \kappa$ is injective, $c^p = s$. Hence in $\hat R$

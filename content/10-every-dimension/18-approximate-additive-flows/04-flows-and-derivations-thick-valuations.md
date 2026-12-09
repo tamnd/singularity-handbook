@@ -40,9 +40,9 @@ The leading coefficient need not be $\theta_1$. The Frobenius twist of Lemma 18.
 
 **Corollary 18.4.2 (flows give bounded derivations).** Let $\theta$ be an approximate flow of radius $\Lambda$ on $K$, and let $m_0$ be its leading index. Then $D = \theta_{m_0}$ is a nonzero derivation of $K$ with $|Dg| < \Lambda^{-m_0}|g|$ for all $g \in K^\times$. If $\theta$ is iterative, $m_0$ is a power of $p$.
 
-Node: SG0V10180J · Lean: none
+Node: SG0V10180J · Lean: `Singularity.IsApproximateFlow.leadingDerivation_spec`
 
-Lean: only the form with an unnamed index m0, `Singularity.exists_boundedDerivation_of_approxFlow`.
+Lean: `Singularity.IsApproximateFlow.leadingDerivation_spec`, with the bound `Singularity.IsApproximateFlow.leadingDerivation_lt`.
 
 *Proof.* The identity fails (F3), so $\theta \ne \mathrm{id}$, and $m_0$ is defined. By Proposition 18.4.1, $D$ is a nonzero derivation, and (F1) at $m = m_0$ is the bound. The last claim is Proposition 18.4.1(c). $\square$
 
