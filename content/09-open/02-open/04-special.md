@@ -16,9 +16,9 @@ Let $N \cong \mathbb{Z}^n$ be a lattice, and let $\sigma \subseteq N_\mathbb{R}$
 
 **Theorem 2.4.1.** Each toric variety over a field of any characteristic has a resolution by a toric morphism, which comes from a regular subdivision of its fan.
 
-Node: SG0000001T · Lean: in parts, below
+Node: SG0000001T · Lean: `Singularity.toric_resolution_isLocallyProjective_isSncDivisor`
 
-Lean: the regular subdivision of the fan is `Singularity.toric_resolution`, and the toric variety of the subdivided fan is regular by `Singularity.toric_resolution_regular`. The toric morphism is an isomorphism over the regular locus by `Singularity.toric_resolution_isIso_regularLocus`. It is projective by `Singularity.toric_resolution_isLocallyProjective`, and the complement of the torus is an snc divisor by `Singularity.toric_resolution_isSncDivisor_boundary`. The projectivity rests on a named hypothesis for part of Corollary 6.5.4 of Volume 10, `Singularity.Fan.StarSubdivisionIsNormalizedBlowup`; the snc divisor needs no hypothesis.
+Lean: all the claims below, for one subdivided fan and with no hypothesis, are `Singularity.toric_resolution_isLocallyProjective_isSncDivisor`. The regular subdivision of the fan is `Singularity.toric_resolution`, and the toric variety of the subdivided fan is regular by `Singularity.toric_resolution_regular`. The toric morphism is an isomorphism over the regular locus by `Singularity.toric_resolution_isIso_regularLocus`. It is projective by `Singularity.toric_resolution_isLocallyProjective`, and the complement of the torus is an snc divisor by `Singularity.toric_resolution_isSncDivisor_boundary`. The projectivity uses part of Corollary 6.5.4 of Volume 10, `Singularity.Fan.StarSubdivisionIsNormalizedBlowup`, which Lean proves as `Singularity.Fan.starSubdivisionIsNormalizedBlowup`.
 
 The proof is combinatorial [KKMS, Ful93]. It subdivides each cone until all the cones are regular, and it does not use the characteristic of $k$. Thus toric varieties are no test for the difficulties of Section 2.2.
 

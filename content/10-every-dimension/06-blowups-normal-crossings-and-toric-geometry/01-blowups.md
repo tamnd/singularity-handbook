@@ -186,7 +186,7 @@ The converse direction, that a projective birational morphism is a blowup, is cl
 
 Node: SG0V100608 · Lean: `Singularity.ProjectiveBirationalIsBlowup`
 
-Lean: stated, not proved, as the cited input `Singularity.ProjectiveBirationalIsBlowup`, with projective in the sense of a closed immersion into $\mathbb P^n_X$ followed by the projection, `Singularity.IsProjectiveHom`.
+Lean: stated, not proved, as the cited input `Singularity.ProjectiveBirationalIsBlowup`, with projective in the sense of a closed immersion into $\mathbb P^n_X$ followed by the projection, `Singularity.IsProjectiveHom`. Over an affine base it is proved: for a Noetherian domain $B$, a projective morphism from an integral scheme to $\operatorname{Spec}B$ that is an isomorphism over a nonempty open set is the blowup along a nonzero ideal, `Singularity.ProjectiveBirational.exists_isBlowup_of_isProjectiveHom`, which gives the cited statement for $X = \operatorname{Spec}B$, `Singularity.ProjectiveBirational.projectiveBirationalIsBlowup_spec`. The general case is cited.
 
 Apart from Proposition 6.2.11(3), Proposition 6.1.9 is not used in the proofs of this book; we cite it to show that Corollary 6.1.8 loses nothing in generality.
 
