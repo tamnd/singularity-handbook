@@ -97,10 +97,10 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Theorem 5.4.2 | SG0V10050N | `Singularity.isAdditivePoly_iff_isPPolynomial`, `Singularity.prod_X_sub_C_mem_lifts` | proved |
 | Theorem 5.4.4 | SG0V10050Q | `Singularity.IsPPolynomial.image_closedDisc` | proved |
 | Theorem 5.4.5 | SG0V10050R | `Singularity.AdditiveSeries.ConvergesOn.image_closedDisc` | proved |
-| Theorem 6.1.3 | SG0V100602 | `Singularity.isBlowup_schemeBlowupTo`, `Singularity.IsBlowup.pullback_snd` | partial |
-| Proposition 6.1.4 | SG0V100603 | `Singularity.IsBlowup.isLocallyProjective`, `Singularity.IsLocallyProjective.isProper`, `Singularity.IsBlowup.isIso_restrict_supportCompl`, `Singularity.IsBlowup.dense_preimage`, `Singularity.IsBlowup.isReduced`, `Singularity.IsBlowup.isIntegral`, `Singularity.isProjOver_blowupSchemeToSpec_of_fg` | partial |
+| Theorem 6.1.3 | SG0V100602 | `Singularity.exists_isUniversalBlowup`, `Singularity.Algebra.isUniversalBlowup_blowupSchemeToSpec`, `Singularity.IsBlowup.pullback_snd` | partial |
+| Proposition 6.1.4 | SG0V100603 | `Singularity.IsUniversalBlowup.isLocallyProjective`, `Singularity.IsUniversalBlowup.isProper`, `Singularity.IsUniversalBlowup.isIso_restrict_supportCompl`, `Singularity.IsUniversalBlowup.dense_preimage`, `Singularity.IsUniversalBlowup.isReduced`, `Singularity.IsUniversalBlowup.isIntegral`, `Singularity.IsUniversalBlowup.birationalOver` | proved |
 | Proposition 6.1.5 | SG0V100604 | `Singularity.map_idealChart_eq_span`, `Singularity.algebraMap_mem_nonZeroDivisors_idealChart`, `Singularity.idealChartPresentation_surjective`, `Singularity.idealChartPresentation_eq_zero_iff` | proved |
-| Proposition 6.1.6 | SG0V100605 | `Singularity.IsBlowup.comp`, `Singularity.IsBlowup.pow`, `Singularity.IsBlowup.exists_iso_comp`, `Singularity.exists_isBlowup_comp_comap`, `Singularity.IsBlowup.exists_iso_comp_of_comap_eq`, `Singularity.exists_eq_pow_mul_of_charts`, `Singularity.comap_eq_specIdealSheaf_of_eq_pow_mul` | partial |
+| Proposition 6.1.6 | SG0V100605 | `Singularity.IsUniversalBlowup.comp`, `Singularity.IsUniversalBlowup.exists_iso_comp`, `Singularity.IsUniversalBlowup.mul_left`, `Singularity.IsUniversalBlowup.pow` | proved |
 | Proposition 6.1.7 | SG0V100606 | `Singularity.IsBlowup.exists_comap_compositeIdeal_eq`, `Singularity.IsBlowup.exists_isBlowup_comp`, `Singularity.map_compositeIdeal_ideal_of_isIso` | proved |
 | Corollary 6.1.8 | SG0V100607 | `Singularity.IsBlowupSequenceIn.exists_isBlowup` | proved |
 | Proposition 6.1.9 | SG0V100608 | `Singularity.ProjectiveBirationalIsBlowup` | stated |
@@ -151,7 +151,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Lemma 8.1.2 | SG0V100801 | `Singularity.isRegularScheme_subscheme_of_isSncDivisor`, `Singularity.existsUnique_span_prod_pow_of_isSncAt` | partial |
 | Proposition 8.1.4 | SG0V100805 | `Singularity.IsBlowup.isLocallyProjective`, `Singularity.IsStrongResolutionOfPair.consequences`, `Singularity.IsStrongResolutionOfPair.birationalOver` | proved |
 | Corollary 8.1.6 | SG0V100806 | `Singularity.OneBlowupInDim.exists_resolution` | proved |
-| Corollary 8.1.7 | SG0V100807 | `Singularity.OneBlowupMonomialInDim`, `Singularity.OneBlowupMonomialInDim.exists_monomialPrincipalization` | partial |
+| Corollary 8.1.7 | SG0V100807 | `Singularity.OneBlowupInDim.exists_monomialPrincipalization` | proved |
 | Proposition 8.1.10 | SG0V100808 | `Singularity.NormalOneBlowupInDim.oneBlowupInDim` | proved |
 | Proposition 8.2.2 | SG0V10080A | `Singularity.exists_isNormalization_sigmaDesc`, `Singularity.exists_normalization_model`, `Singularity.exists_normalizedBlowup_model`, `Singularity.trivialFrame_isIso`, `Singularity.trivialFrame_isLocallyProjective`, `Singularity.IsNormalizedBlowup.isLocallyProjective`, `Singularity.FiniteCompProjOver`, `Singularity.IsNormalizedBlowup.isProper` | partial |
 | Lemma 8.2.4 | SG0V10080B | `Singularity.IsBoundaryPair.blowup`, `Singularity.IsBlowup.isRegularScheme_iff`, `Singularity.IsBoundaryPair.exists_linkPoint_centre` | proved |
@@ -312,7 +312,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 18.4.1 | SG0V10180H | `Singularity.HasseSchmidtMap.leadingDerivation_ne_zero` | proved |
 | Corollary 18.4.2 | SG0V10180J | `Singularity.IsApproximateFlow.leadingDerivation_spec` | proved |
 | Proposition 18.4.4 | SG0V10170R | `Singularity.Monomialization.isAbsolutelyThick_tfae_completion`, `Singularity.Monomialization.Curve.isAbsolutelyThick_of_trdeg_eq_one` | proved |
-| Proposition 18.4.5 | SG0V10180K | `Singularity.Monomialization.Divisorial.exists_uniformizer_of_residueTrdeg_add_one_eq`, `Singularity.Monomialization.Divisorial.isAbsolutelyThick_of_residueTrdeg_add_one_eq` | partial |
+| Proposition 18.4.5 | SG0V10180K | `Singularity.Monomialization.Divisorial.discrete_rankOne_thick_of_residueTrdeg_add_one_eq` | proved |
 | Proposition 18.5.4 | SG0V10180N | `Singularity.HasseSchmidtMap.hasseSchmidt_extend_artinSchreier` | proved |
 | Proposition 19.1.2 | SG0V101902 | `Singularity.ApproximateAdditiveFlowFFiniteInDim.perfect` | proved |
 | Proposition 19.2.1 | SG0V101903 | `Singularity.approximateAdditiveFlowFFiniteInDim_one` | proved |
@@ -395,9 +395,9 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 3 | 22 | 17 | 0 | 4 | 1 | 0 |
 | 4 | 22 | 9 | 7 | 4 | 2 | 0 |
 | 5 | 15 | 11 | 2 | 1 | 1 | 0 |
-| 6 | 27 | 10 | 1 | 13 | 2 | 1 |
+| 6 | 27 | 12 | 1 | 11 | 2 | 1 |
 | 7 | 24 | 19 | 0 | 2 | 3 | 0 |
-| 8 | 13 | 8 | 2 | 3 | 0 | 0 |
+| 8 | 13 | 9 | 2 | 2 | 0 | 0 |
 | 9 | 18 | 12 | 4 | 2 | 0 | 0 |
 | 10 | 14 | 14 | 0 | 0 | 0 | 0 |
 | 11 | 11 | 7 | 1 | 3 | 0 | 0 |
@@ -407,7 +407,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 15 | 16 | 16 | 0 | 0 | 0 | 0 |
 | 16 | 12 | 12 | 0 | 0 | 0 | 0 |
 | 17 | 23 | 17 | 1 | 5 | 0 | 0 |
-| 18 | 13 | 12 | 0 | 1 | 0 | 0 |
+| 18 | 13 | 13 | 0 | 0 | 0 | 0 |
 | 19 | 10 | 8 | 0 | 2 | 0 | 0 |
 | 20 | 16 | 10 | 5 | 1 | 0 | 0 |
 | 21 | 5 | 3 | 2 | 0 | 0 | 0 |
@@ -415,7 +415,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 23 | 15 | 7 | 6 | 2 | 0 | 0 |
 | 24 | 11 | 3 | 0 | 2 | 6 | 0 |
 | 25 | 3 | 1 | 1 | 1 | 0 | 0 |
-| all | 369 | 236 | 54 | 55 | 23 | 1 |
+| all | 369 | 240 | 54 | 51 | 23 | 1 |
 
 []{#v10-app-d-named-hypotheses}**Table D.1.3 (named hypotheses).**
 
