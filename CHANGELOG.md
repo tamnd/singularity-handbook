@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.73] - 2026-12-09
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.80. Lemma 9.1.8 now assumes characteristic p, the only case the volume uses, and is proved in Lean in that case; the named input Singularity.KatoBoundarySections is gone, so Lemma 8.4.7, Proposition 8.4.8, Propositions 9.2.2, 9.2.4 and 9.2.5, Lemmas 9.3.1 and 9.3.6, Lemma 9.4.4 and Proposition 9.4.5 are proved, and OneBlowupInputs bundles three cited results. The dimension claim of Appendix A.6.4 is proved, so A.6.4 is no longer a hypothesis of Propositions 23.1.3, 23.3.2 and 23.3.5 or Theorem 23.3.7. Example 16.5.5 gets the residual polynomial of step 7, and Examples 19.2.7 and 21.2.3 get Lean lines.
+
 ## [0.15.72] - 2026-12-09
 
 ### Changed
