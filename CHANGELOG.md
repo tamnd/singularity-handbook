@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.112] - 2026-12-10
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.125. Steps towards Proposition 2.5.2, Theorem 3.4.5, Theorem 6.2.4 and Appendix A.1.19 are recorded in the map: the projective line over a field, the Frobenius of a completion, and the permanence of the Nagata property, with finite type over a Nagata ring in Lean modulo one step that is in progress. No status changes. Appendix D still counts 298 of the 369 results as proved, 43 as proved from named hypotheses, 10 as partial and 18 as stated.
+
 ## [0.15.111] - 2026-12-10
 
 ### Changed
