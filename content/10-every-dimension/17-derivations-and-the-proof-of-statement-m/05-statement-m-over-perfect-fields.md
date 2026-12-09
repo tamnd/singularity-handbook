@@ -52,7 +52,7 @@ Part (b) rests on Theorem 13.5.2, which this book cites and does not prove. The 
 
 Theorem 17.5.1 is conditional on three Statements. Some cases need none of them.
 
-**Remark 17.5.3 (what is unconditional).** (a) Every function field in $\Omega$ of corank $0$ has LM, in every transcendence degree (Theorem 13.4.5). With Theorem 13.1.11 this gives the conclusion of Statement M for every Abhyankar valuation of a function field over a perfect field, with no Statement assumed.
+**Remark 17.5.3 (what is unconditional).** (a) [Every function field in $\Omega$ of corank $0$ has LM, in every transcendence degree, by Theorem 13.4.5, which cites Kuhlmann's generalized stability theorem (Theorem 13.4.3). With Theorem 13.1.11 this gives the conclusion of Statement M for every Abhyankar valuation of a function field over a perfect field, with no Statement assumed.]{.unproved latex-cmd="hbwarn"}
 
 (b) Every function field of transcendence degree $1$ has LM (Corollary 14.4.3). Here every valuation is discrete, and Statement M is classical. [Over a perfect field every function field of transcendence degree $2$ has LM by Proposition 22.3.4, which cites the resolution of surfaces.]{.unproved latex-cmd="hbwarn"}
 
