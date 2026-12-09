@@ -32,9 +32,9 @@ The following facts about towers are used throughout the chapter. Part (c) is th
 
 (c) Let $E$ be separably placed in $K$, let $B_0 \subseteq E$ be a finite set that is $p$-independent in $K$, and let $z \in E$ have an expression $z = \sum_\alpha c_\alpha^pb^\alpha$ with $c_\alpha \in K$, where $\alpha$ runs over the exponents with $0 \le \alpha_b < p$ for $b \in B_0$. Then every $c_\alpha$ lies in $E$.
 
-Node: SG0V102302 · Lean: none
+Node: SG0V102302 · Lean: in parts, below
 
-Lean: only parts (a) and (c), `Singularity.IsSeparablyPlaced.comap` and `Singularity.mem_of_expansion`.
+Lean: part (a) is `Singularity.IsSeparablyPlaced.comap`, part (b) is `Singularity.IsSeparablyPlaced.trans` and part (c) is `Singularity.mem_of_expansion`.
 
 *Proof.* (a) Let $(e_i)$ be a family in $k$ that is linearly independent over $k^p$. It stays independent over $K^p$, hence over the subfield $E^p \subseteq K^p$.
 

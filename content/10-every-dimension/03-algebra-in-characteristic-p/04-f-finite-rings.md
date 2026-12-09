@@ -31,9 +31,9 @@ The two formulations agree because $c \cdot a = c^pa$ in $F_*A$. For a field $K$
 
 In particular, if $k$ is an F-finite field, every ring essentially of finite type over $k$ and every completion of a local ring of such a ring is F-finite.
 
-Node: SG0V10030P · Lean: none
+Node: SG0V10030P · Lean: in parts, below
 
-Lean: parts (a) and (b) are `Singularity.IsFFinite.quotient` and `Singularity.IsFFinite.localization`, part (c) is `Singularity.IsFFinite.polynomial` and `Singularity.IsFFinite.of_finiteType`, and part (d) is `Singularity.IsFFinite.of_finite`. Part (e) is not proved.
+Lean: parts (a) and (b) are `Singularity.IsFFinite.quotient` and `Singularity.IsFFinite.localization`, part (c) is `Singularity.IsFFinite.polynomial` and `Singularity.IsFFinite.of_finiteType`, part (d) is `Singularity.IsFFinite.of_finite`, and part (e) is `Singularity.IsFFinite.adicCompletion_maximalIdeal`, a case of `Singularity.IsFFinite.adicCompletion` for any ideal of a Noetherian ring. The case of a ring essentially of finite type over an F-finite field is `Singularity.Algebra.finite_frobeniusPushforward_of_isFFiniteField`.
 
 *Proof.* Let $A = \sum_iA^pa_i$.
 

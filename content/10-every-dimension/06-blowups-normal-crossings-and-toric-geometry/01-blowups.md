@@ -144,9 +144,9 @@ and $V(JK_d) \subseteq V(J) \cup p(V(J'))$.
 
 If $\mathcal O_X \to p_*\mathcal O_{X_1}$ is an isomorphism (for instance if $X$ is normal and integral and $J \neq 0$), then $K_d = p_*(J^dJ')$.
 
-Node: SG0V100606 · Lean: none
+Node: SG0V100606 · Lean: in parts, below
 
-Lean: parts (1) and (2) are `Singularity.IsBlowup.exists_comap_compositeIdeal_eq` and `Singularity.IsBlowup.exists_isBlowup_comp`. The last clause is `Singularity.map_compositeIdeal_ideal`, on every affine open set $U$ on which $\mathcal O_X(U) \to (p_*\mathcal O_{X_1})(U)$ is onto. The case in brackets is `Singularity.IsBlowup.map_compositeIdeal_ideal`, for $X$ integral, locally Noetherian with integrally closed local rings and $J \ne 0$, with $p_*\mathcal O_{X_1} = \mathcal O_X$ on affine open sets as `Singularity.IsBlowup.bijective_app`.
+Lean: parts (1) and (2) are `Singularity.IsBlowup.exists_comap_compositeIdeal_eq` and `Singularity.IsBlowup.exists_isBlowup_comp`. The last clause, with the hypothesis that $\mathcal O_X \to p_*\mathcal O_{X_1}$ is an isomorphism, is `Singularity.map_compositeIdeal_ideal_of_isIso`. It comes from `Singularity.map_compositeIdeal_ideal`, on every affine open set $U$ on which $\mathcal O_X(U) \to (p_*\mathcal O_{X_1})(U)$ is onto. The case in brackets is `Singularity.IsBlowup.map_compositeIdeal_ideal`, for $X$ integral, locally Noetherian with integrally closed local rings and $J \ne 0$, with $p_*\mathcal O_{X_1} = \mathcal O_X$ on affine open sets as `Singularity.IsBlowup.bijective_app`.
 
 *Idea of the proof.* On $X_1$ the ideal $J\mathcal O_{X_1}$ plays the role of $\mathcal O(1)$, and $J^dJ'$ is the twist of $J'$ by $\mathcal O(d)$. A coherent ideal on a Proj is cut out by a graded ideal of the Rees algebra, and since the Rees algebra is Noetherian the graded ideal is generated in bounded degree. In degrees beyond this bound, the elements of $A$ of degree $d$ in the graded ideal generate $J^dJ'$ on $X_1$. Once $K_d\mathcal O_{X_1} = J^dJ'$, Proposition 6.1.6 turns the blowup of $J'$ on $X_1$ into the blowup of $JK_d$ on $X$, because the factor $J^d$ is invertible on $X_1$.
 
