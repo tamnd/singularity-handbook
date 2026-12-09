@@ -124,7 +124,7 @@ Target T8 assumes that each valuation with a center on $X$ has local uniformizat
 2. Let $\nu$ and $\mu$ be valuations of $F/k$ with $\mathcal{O}_\nu \subseteq \mathcal{O}_\mu$. If $\nu$ has a regular center $x$ on a model $X$, then $\mu$ has a center $x'$ on $X$. The point $x$ lies in the closure of $x'$, and $x'$ is regular.
 3. In part 2, if $\nu$ has local uniformization, then $\mu$ has local uniformization.
 
-Lean: part 1 is `Singularity.Fidelity.hasLocalUniformization_top`, and it is proved. Parts 2 and 3 are not in Lean.
+Lean: part 1 is `Singularity.hasLocalUniformization_top`, and it is proved. Parts 2 and 3 are not in Lean.
 
 *Proof.* Part 1. This is Exercise 2 of Section 12.1. On a model $X$ with generic point $\eta$ we have $\mathcal{O}_{X,\eta} = F$ with maximal ideal $0$, so $\eta$ is the center. The field $F$ is a regular local ring of dimension 0.
 

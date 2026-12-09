@@ -177,7 +177,7 @@ Two theorems on `main` are steps of Theorem 12.3.9. The theorem `Singularity.Zar
 | Corollary 12.4.5 | none | none | not formalized |
 | Proposition 12.4.7, for $n = 4$ | `Singularity.T8Statements.patchFourEmbedded_of_patchFour` | `Singularity/Valuation/T8Statements.lean` | proved on main |
 | Theorem 12.4.9, for $n = 4$ and models of Zariski | `Singularity.T8Bookkeeping.charZero_of_resolutionInDim` (box C6), with `Singularity.ResolutionInDim 0 4` and `Singularity.T8Bookkeeping.ModelResolutionBridge` as hypotheses | `Singularity/Valuation/T8Bookkeeping.lean` | proved on main, with named hypotheses |
-| Lemma 12.4.11, part 1 | `Singularity.Fidelity.hasLocalUniformization_top` | `Singularity/Fidelity/LocalUniformization.lean` | proved on main |
+| Lemma 12.4.11, part 1 | `Singularity.hasLocalUniformization_top` | `Singularity/Monomialization/Valuation/ZariskiModel.lean` | proved on main |
 | Lemma 12.4.11, parts 2 and 3 | none | none | not formalized |
 | Proposition 12.4.12 | none; a related reduction is `Singularity.localUniformizationFour_iff_zeroDimensional` | `Singularity/Valuation/ResidueTranscendenceReduction.lean` | not formalized |
 | Proposition 12.4.13 | none | none | not formalized |
