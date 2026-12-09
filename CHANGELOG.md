@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.61] - 2026-12-09
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.61. Theorem 3.6.2, Propositions 3.6.3 and 19.3.1 are proved in parts, and Proposition 17.2.13 and Corollary 18.4.2 are proved; Proposition 17.2.13 is no longer a hypothesis of Corollary 17.2.14 or of the Statement M results. Corollary 13.5.3 is proved from Theorem 13.5.2, whose part (b) is stated. Propositions 2.5.2, 3.3.7, 3.5.4, 3.6.4, 6.3.7 and 20.4.7 get Lean lines and are now partial, not missing. Theorem 1.1.6, Theorem 3.3.4, Proposition 6.1.6, Example 9.4.6, Proposition 13.1.10 and Proposition 14.1.1 cite the new results. The book now says that the named statement `Singularity.LinkFrame.CubeControlBaseChange` belongs to the open part (a) of Statement P.
+
 ## [0.15.60] - 2026-12-09
 
 ### Changed
