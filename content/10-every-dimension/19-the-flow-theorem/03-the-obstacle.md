@@ -175,7 +175,7 @@ If $\theta_{b, \lambda}(\lambda) = \lambda$, then $\theta_{b, \lambda}$ is itera
 
 Node: SG0V10190C · Lean: in parts, below
 
-Lean: near-orthogonality is `Singularity.IsNearOrthogonalPBasis`. Part (a) is `Singularity.IsNearOrthogonalPBasis.taylor_bound`. In part (c), the lower bound on $r(\theta_{b, \lambda})$ is `Singularity.IsNearOrthogonalPBasis.le_radius` and the upper bound is `Singularity.HasseSchmidtMap.radius_le_of_translation`. Part (b) and the last claim of (c), on approximate additive flows, are not in Lean.
+Lean: near-orthogonality is `Singularity.IsNearOrthogonalPBasis`. Part (a) is `Singularity.IsNearOrthogonalPBasis.taylor_bound`. In part (c), the lower bound on $r(\theta_{b, \lambda})$ is `Singularity.IsNearOrthogonalPBasis.le_radius` and the upper bound is `Singularity.HasseSchmidtMap.radius_le_of_translation`. Part (b) is `Singularity.IsAbsolutePBasis.exists_isNearOrthogonalPBasis`, and the last claim of (c), on approximate additive flows, is `Singularity.IsNearOrthogonalPBasis.isApproximateAdditiveFlow_iff`.
 
 *Proof.* (a) Write $g = \sum_R\tau^Ra_R^p$ with $R \in \{0, \dots, p - 1\}^N$. Since $T_\tau$ is a ring map with $T_\tau(\tau_i) = \tau_i + X_i$, and the $p$-th power map is additive on $K[[X]]$,
 $$T_\tau(g) = \sum_R(\tau + X)^R\Bigl(\sum_JD^{(J)}(a_R)X^J\Bigr)^p = \sum_R\sum_{R' \le R}\binom R{R'}\tau^{R - R'}X^{R'}\sum_J\bigl(D^{(J)}a_R\bigr)^pX^{pJ}.$$
