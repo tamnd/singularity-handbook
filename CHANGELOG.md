@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.94] - 2026-12-10
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.107. A.6.1 is proved in Lean for separated schemes, which is the case the book uses, so Proposition 23.1.3 is now proved, and Theorem 1.6.6 (Theorem 23.2.2), Proposition 23.3.2 and Theorem 23.3.7 keep only A.6.3 as a cited hypothesis. A.6.1 itself stays partial, since the general case is not in Lean. New Lean sentences record the generic points of $E$ and $F$ in Proposition 2.5.2 and the normalized blowup step of Example 9.3.9. Appendix D now counts 271 of the 369 results as proved, 54 as proved from named hypotheses, 20 as partial and 24 as stated.
+
 ## [0.15.93] - 2026-12-09
 
 ### Changed
