@@ -113,7 +113,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 6.2.10 | SG0V10060J | `Singularity.IsNormalizedBlowup.exists_isNormalizedBlowup_comp`, `Singularity.normalizedBlowupComposition`, `Singularity.support_compositeIdeal_subset`, `Singularity.IsNormalizedBlowup.comp_of_comap_eq`, `Singularity.IsNormalizedBlowup.of_comap_eq`, `Singularity.IsNormalizedBlowup.exists_map_stalkIdeal_eq_pow_mul` | partial |
 | Proposition 6.2.11 | SG0V10060K | `Singularity.isBlowup_spec_subalgebra`, `Singularity.isBlowup_spec_integralClosure`, `Singularity.isInteger_smul_of_mem_comap_span`, `Singularity.isDomain_and_isIntegrallyClosed_localization_iff`, `Singularity.IsNormalization.exists_isBlowup` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
 | Proposition 6.3.4 | SG0V10060P | `Singularity.exists_logChart_free_of_span_eq_maximalIdeal`, `Singularity.LogChart.isRegularLocalRing_of_free`, `Singularity.LogChart.span_freeMono_sup_eq_maximalIdeal`, `Singularity.LogChart.radical_eq_span_prod_freeMono`, `Singularity.exists_logChart_free_iff` | proved |
-| Theorem 6.3.5 | SG0V10060Q | `Singularity.KatoLogRegularNormal`, `Singularity.KatoLogRegularLocusOpen` | partial |
+| Theorem 6.3.5 | SG0V10060Q | `Singularity.KatoLogRegularNormal`, `Singularity.KatoLogRegularLocusOpen` | stated |
 | Proposition 6.3.6 | SG0V10060R | `Singularity.OneBlowup.isMonomialIn_of_le_radical` | proved |
 | Proposition 6.3.7 | SG0V10060S | `Singularity.stratumChartMap`, `Singularity.range_stratumChartMap`, `Singularity.ker_stratumChartMap`, `Singularity.ker_stratumChartMap_of_span_eq_maximalIdeal`, `Singularity.algebraMap_prod_pow_eq_idealChart`, `Singularity.Algebra.isRegularLocalRing_quotient_span_range`, `Singularity.ker_stratumChartAeval`, `Singularity.range_stratumChartAeval`, `Singularity.stratumChartQuotientEquiv`, `Singularity.isRegularRing_idealChart_stratum` | partial |
 | Proposition 6.4.4 | SG0V10060X | `Singularity.Toric.fg_monoid`, `Singularity.Toric.nsmul_mem_monoid_iff`, `Singularity.Toric.closure_monoid_eq_top`, `Singularity.Toric.exists_mem_interior_dual`, `Singularity.Toric.torusEquiv`, `Singularity.Toric.isLocalization_faceHom_bot`, `Singularity.Toric.isLocalization_faceHom`, `Singularity.Toric.IsFace.isLatticeFace`, `Singularity.Toric.isDomain_toricRing`, `Singularity.Toric.isNoetherianRing_toricRing`, `Singularity.Toric.isIntegrallyClosed_monoid`, `Singularity.Toric.isNoetherianRing_monoid`, `Singularity.Toric.isIntegrallyClosed_toricRing`, `Singularity.Toric.ringKrullDim_toricRing`, `Singularity.Toric.regularMonoidEquiv`, `Singularity.Toric.regularAlgEquiv`, `Singularity.Toric.IsRegular.isRegularRing_toricRing`, `Singularity.Toric.IsRegular.isRegularScheme_toricScheme`, `Singularity.Toric.orbitIdeal`, `Singularity.Toric.orbitQuotientEquiv`, `Singularity.Toric.map_faceHom_orbitIdeal`, `Singularity.Toric.exists_orbitCone` | partial |
@@ -395,7 +395,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 3 | 22 | 15 | 0 | 6 | 1 | 0 |
 | 4 | 22 | 9 | 7 | 4 | 2 | 0 |
 | 5 | 15 | 11 | 2 | 1 | 1 | 0 |
-| 6 | 27 | 10 | 1 | 14 | 1 | 1 |
+| 6 | 27 | 10 | 1 | 13 | 2 | 1 |
 | 7 | 24 | 19 | 0 | 2 | 3 | 0 |
 | 8 | 13 | 8 | 2 | 3 | 0 | 0 |
 | 9 | 18 | 12 | 4 | 2 | 0 | 0 |
@@ -415,7 +415,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 23 | 15 | 7 | 6 | 2 | 0 | 0 |
 | 24 | 11 | 3 | 0 | 2 | 6 | 0 |
 | 25 | 3 | 1 | 1 | 1 | 0 | 0 |
-| all | 369 | 234 | 53 | 59 | 22 | 1 |
+| all | 369 | 234 | 53 | 58 | 23 | 1 |
 
 []{#v10-app-d-named-hypotheses}**Table D.1.3 (named hypotheses).**
 
