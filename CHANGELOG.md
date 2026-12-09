@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.105] - 2026-12-10
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.118. Propositions 6.2.9 and 6.2.10 are now proved in Lean for a normal scheme that need not be integral, from Theorem 6.2.4, and Theorem 6.2.4 is proved over an F-finite Noetherian ring with no cited input. Theorem 3.4.5 is split into parts, with the J-2 and Nagata parts proved and the G-ring and universally catenary parts highlighted, and Proposition 9.1.2 is given in parts. Theorem 4.3.3 is proved over a perfect field of characteristic p in every rank, while the general theorem stays cited. Theorem 6.4.5 now holds over a ring or a domain, with the Noetherian assumption of part (3) highlighted, and Example 7.5.6(6) is complete. Appendix D now counts 293 of the 369 results as proved, 43 as proved from named hypotheses, 14 as partial and 19 as stated.
+
 ## [0.15.104] - 2026-12-10
 
 ### Changed
