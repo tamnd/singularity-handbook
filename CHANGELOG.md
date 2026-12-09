@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.92] - 2026-12-09
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.105, covering v0.11.104 and v0.11.105. Kaplansky's uniqueness theorem (Theorem 5.2.4, Appendix A.4.15) is proved, so Theorems 5.2.4, 5.2.5 and 5.3.7, Proposition 13.1.10, Corollary 13.1.12, Proposition 14.1.1, Theorem 14.4.1 and Propositions 20.2.2 and 20.2.4 are proved, and the inputs of Statement M are Theorem 13.4.3 alone. New Lean paragraphs record the identity on function fields in Proposition 4.2.5, the group parts of Theorem 4.5.3, part 7 of Proposition 6.4.4 for every cone over a field, the gluing step of Proposition 6.4.6(2), the quasi-excellent case of Proposition 6.2.10, the neighbourhood of Lemma 8.1.2(1), the regularity of $W$ in Proposition 2.5.2, the J-2 part of Theorem 3.4.5, the affine case of A.6.1, the retraction of Example 7.5.6 and Step 4 of Example 16.1.5; these results stay partial. Appendix D now counts 270 of the 369 results as proved, 54 as proved from named hypotheses, 21 as partial and 24 as stated.
+
 ## [0.15.91] - 2026-12-09
 
 ### Changed
