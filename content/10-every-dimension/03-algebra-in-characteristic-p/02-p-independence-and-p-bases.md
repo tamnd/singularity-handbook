@@ -146,7 +146,7 @@ so $z$ is nilpotent, and if the tensor product is reduced, $z = 0$.
 
 The last assertion follows from (iv) and Theorem 3.2.3(a). $\square$
 
-Condition (iii) is the one used in computations: one $p$-basis of $k$ suffices, and one checks that it stays $p$-independent. Condition (ii) says that $K/k$ is separable exactly when the generic fibre of $\operatorname{Spec}K \to \operatorname{Spec}k$ stays reduced after the base change to $k^{1/p}$; Examples 3.2.9 and 3.3.9 show the failure of this in the geometric form.
+Condition (iii) is the one used in computations: one $p$-basis of $k$ suffices, and one checks that it stays $p$-independent. Condition (ii) says that $K/k$ is separable exactly when $\operatorname{Spec}K$ stays reduced after the base change to $k^{1/p}$; Examples 3.2.9 and 3.3.9 show the failure of this in the geometric form.
 
 ### Worked examples
 
@@ -178,7 +178,7 @@ Lean: separability is that of Definition 3.2.2. In the sense of Mathlib the coro
 
 *Proof.* Let $B$ be a $p$-basis of $k$. By Theorem 3.2.4(a), applied to each finite subset of $X$ (a $p$-dependence involves finitely many elements), $B \cup X$ is $p$-independent in $k(X)$, and it spans $k(X)$ over $k(X)^p$ because every element of $k(X)$ lies in $k(X')$ for a finite $X' \subseteq X$. So $B \cup X$ is a $p$-basis of $k(X)$. By Lemma 3.2.6 it is a $p$-basis of $K$, so $B$ is $p$-independent in $K$, and Theorem 3.2.7 applies. $\square$
 
-For finitely generated extensions the converse holds: a finitely generated separable extension has a separating transcendence basis [Mat, Section 26], [Mac39]. We do not use it.
+For finitely generated extensions the converse holds: [a finitely generated separable extension has a separating transcendence basis]{.unproved latex-cmd="hbwarn"} [Mat, Section 26], [Mac39] (A.1.4). We do not use it.
 
 The last result of the section is a lifting property. It says that a field is determined, up to unique isomorphism, by its $p$-basis on any infinitesimal thickening of characteristic $p$. It drives the construction of the Taylor map in Section 3.3 and of coefficient fields in Section 3.5.
 

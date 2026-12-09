@@ -24,7 +24,7 @@ For a field $k$, the subfield $k \subseteq k[[x_1, \dots, x_n]]$ of constants is
 
 Node: SG0000000P · Lean: `Singularity.cohen_structure`
 
-In characteristic $p$ the existence part of (a) is Theorem 3.5.3(a) below, which also describes all coefficient fields.
+Theorem 3.5.2 is A.1.3 of Appendix A. In characteristic $p$ the existence part of (a) is Theorem 3.5.3(a) below, which also describes all coefficient fields.
 
 **Theorem 3.5.3 (coefficient fields through lifts).** Let $(A, \mathfrak m, \kappa)$ be a complete Noetherian local ring of characteristic $p$, let $B$ be a $p$-basis of $\kappa$, and let $\beta \colon B \to A$ be a family of lifts, that is $\beta(b) + \mathfrak m = b$ for all $b \in B$.
 
@@ -54,7 +54,7 @@ Let $C'$ be a coefficient field with $\beta(B) \subseteq C'$, and let $s' \colon
 
 The construction is the same as that of the Taylor map in Theorem 3.3.5, with $K[[T]]$ replaced by $A$. If $A = \kappa[[X]]$ and $\kappa$ has finite $p$-basis $B$, the coefficient field $C(\beta)$ for $\beta(b) = b + X_b$ is the image of the absolute Taylor map $T_B$ of Definition 3.3.2. Part (c) recovers, for a perfect residue field, the classical fact that the coefficient field is unique.
 
-The ground field of a scheme need not lie in any coefficient field of a completed local ring. The following example is the smallest instance: a closed point of the affine line over $\mathbb F_p(s)$ whose residue field is inseparable over $k$.
+The ground field of a scheme need not lie in any coefficient field of a completed local ring. The following example is the smallest instance: a closed point of the affine line over $k = \mathbb F_p(s)$ whose residue field is inseparable over $k$.
 
 **Proposition 3.5.4 (the ground field need not lie in a coefficient field).** Let $k = \mathbb F_p(s)$, $\pi = y^p - s \in k[y]$ and $R = k[y]_{(\pi)}$. Then $R$ is a discrete valuation ring with uniformizer $\pi$ and residue field $\kappa = k(\bar y) = \mathbb F_p(\bar y)$, and no coefficient field of $\hat R$ contains $k$.
 
