@@ -38,9 +38,9 @@ The induction is on the transcendence degree alone, not on the corank, and the s
 
 **Corollary 14.4.2 (the induction with Chapter 13).** Fix $n \ge 1$. If $\mathrm{OV}_d$ holds for $1 \le d \le n - 1$ and every function field in $\Omega$ of positive corank and transcendence degree at most $n$ has a terminal pair, then $\mathrm{LM}_d(\Omega)$ holds for $1 \le d \le n$, and every field finitely generated over $k$ of transcendence degree at most $n$ with a real absolute value trivial on $k$ has LM.
 
-Node: SG0V10140F · Lean: none
+Node: SG0V10140F · Lean: `Singularity.Monomialization.lm_and_exists_hasLM_of_oneVariable_terminal`
 
-Lean: only the conclusion in the big field, with Theorem 13.4.3 as a hypothesis, `Singularity.Monomialization.lm_of_oneVariable_terminal`.
+Lean: both conclusions, with Theorem 13.4.3 and Proposition 14.1.1(b) as hypotheses, the second read through an isometric embedding into $\Omega$ whose image has LM. The conclusion in the big field alone is `Singularity.Monomialization.lm_of_oneVariable_terminal`. For $k$ of characteristic $p$, Lean proves Proposition 14.1.1(b), in the form `Singularity.Monomialization.HasIsometricEmbeddings`, from Kaplansky's uniqueness theorem and Krull's bound (Appendix A.4.15 and A.4.14), as `Singularity.Monomialization.IsBigFieldConstants.hasIsometricEmbeddings`.
 
 *Proof.* Hypothesis (i) of Theorem 14.4.1 holds for every $n$ by Theorem 13.4.5. $\square$
 

@@ -163,9 +163,9 @@ By Proposition 20.2.4 (a), an isometric embedding near the identity on $k$ of a 
 
 (b) Let $D \subseteq D'$ be rings containing $k$ and $\theta : D \to D'[[X_1, \dots, X_r]]$ a ring homomorphism whose constant term is the inclusion. Then $\theta(c) = c$ for every $c \in k$.
 
-Node: SG0V10200P · Lean: none
+Node: SG0V10200P · Lean: in parts, below
 
-Lean: part (a) for $F = \hat\Omega$ and $\sigma$ an automorphism: it fixes $k$ if and only if it is near the identity on $k$, `Singularity.Charts.fixesGround_iff_isNearIdentityOn`, so the two classes of generic flows agree, `Singularity.Charts.groundFixingFlows_eq_nearIdentityFlows`. Part (b) for $D = D'$ a field and $k$ a perfect subfield, `Singularity.map_eq_C_of_perfectRing`, with one variable as `Singularity.HasseSchmidtMap.map_perfect`. Part (a) for a proper subfield $F$, and part (b) for rings, are not in Lean.
+Lean: part (a) is `Singularity.Charts.map_algebraMap_eq_of_nearIdentity`, for any ring map $\sigma$ from a $k$-algebra with $|\sigma(c) - c| \le \vartheta < 1$ for all $c \in k$; the proof does not use that $\sigma$ is isometric. For $F = \hat\Omega$ and $\sigma$ an automorphism, $\sigma$ fixes $k$ if and only if it is near the identity on $k$, `Singularity.Charts.fixesGround_iff_isNearIdentityOn`, so the two classes of generic flows agree, `Singularity.Charts.groundFixingFlows_eq_nearIdentityFlows`. Part (b) is `Singularity.map_eq_C_of_perfectRing`, for rings and any number of variables, with one variable as `Singularity.HasseSchmidtMap.map_perfect`.
 
 *Proof.* (a) Let $c \in k$ and $e \ge 0$. Since $k$ is perfect, $c = d^{p^e}$ with $d \in k$. In characteristic $p$, $$\sigma(c) - c = \sigma(d)^{p^e} - d^{p^e} = (\sigma(d) - d)^{p^e},$$ so $|\sigma(c) - c| = |\sigma(d) - d|^{p^e} \le \vartheta^{p^e}$. As $e$ is arbitrary and $\vartheta < 1$, $\sigma(c) = c$.
 

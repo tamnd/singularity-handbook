@@ -69,7 +69,7 @@ Lean: for the blowup, `Singularity.IsPair.link_of_isBlowup`, and for the normali
 
 Node: SG0V100711 · Lean: `Singularity.LinkPoint.range_reduction`
 
-Lean: from A.1.16, `Singularity.DominatingDVR`, which Lean proves as `Singularity.exists_dominating_isDiscreteValuationRing`. The second claim is `Singularity.LinkPoint.idealNorm_comap_eq_of_stalkIdeal_eq_span`, with no hypothesis.
+Lean: from A.1.16, which Lean proves as `Singularity.exists_dominating_isDiscreteValuationRing`. The second claim is `Singularity.LinkPoint.idealNorm_comap_eq_of_stalkIdeal_eq_span`, with no hypothesis.
 
 *Proof.* (1) The pair condition holds for $(W, \pi\mathcal O_W)$: $W$ is reduced, separated and of finite type over $k$, being proper over $X$; $V(\pi\mathcal O_W) = p^{-1}(V(\pi))$ is nowhere dense, since its complement $p^{-1}(X \setminus V(\pi))$ is dense; and the singular locus of $W$ is contained in $p^{-1}(V(\pi))$, since $p^{-1}(X \setminus V(\pi)) \cong X \setminus V(\pi)$ is regular. Proposition 7.3.6(4) applied to this pair gives $\operatorname{red}_W(\mathcal L(W, \pi\mathcal O_W)) = V(\pi\mathcal O_W)$. (2) By Theorem 7.6.3(3), $\lvert J\rvert_w = \lvert J\mathcal O_W\rvert_w$, and the latter is $\lvert g\rvert_w$ by Proposition 7.1.6. The ideal $J\mathcal O_W$ is invertible on $\operatorname{Bl}_JX$ by the universal property of the blowup, and on $\operatorname{Bl}^\nu_JX$ as the pullback of an invertible ideal. $\square$
 
@@ -123,7 +123,7 @@ The values of an ideal on the link determine the ideal up to integral closure. T
 
 Node: SG0V100713 · Lean: `Singularity.IsPair.exists_iso_of_idealNorm_eq`
 
-Lean: from A.1.16, `Singularity.DominatingDVR`, which Lean proves; the integral closures agree by `Singularity.IsPair.isIntegralOverIdeal_of_idealNorm_eq`. The converse is `Singularity.BethPoint.idealNorm_eq_of_isIntegralOverIdeal`, with no hypothesis.
+Lean: from A.1.16, which Lean proves as `Singularity.exists_dominating_isDiscreteValuationRing`; the integral closures agree by `Singularity.IsPair.isIntegralOverIdeal_of_idealNorm_eq`. The converse is `Singularity.BethPoint.idealNorm_eq_of_isIntegralOverIdeal`, with no hypothesis.
 
 *Proof.* Let $K$ be the function field of $X$, $x \in X$, and $v$ a discrete valuation of $K$ whose valuation ring dominates $\mathcal O_{X,x}$. If $x \notin V(\pi)$, then $I_x = J_x = \mathcal O_{X,x}$ and $v(I_x) = v(J_x) = 0$. If $x \in V(\pi)$, then $\pi_x \subseteq \mathfrak m_x$ and $\pi_x \ne 0$, since $V(\pi)$ is nowhere dense in the integral scheme $X$, so $c = v(\pi_x) = \min_lv(\pi_l)$ over generators of $\pi_x$ lies in $(0, \infty)$. The absolute value $w = e^{-v/c}$ is a point of $X^{\mathrm{an}}$ over the generic point (Proposition 7.1.4); it is bounded on $\mathcal O_{X,x}$ with $\mathfrak m_x = \{\lvert\cdot\rvert_w < 1\}$, because $v$ dominates $\mathcal O_{X,x}$, so its centre is $x$ by Proposition 7.1.5; and $\lvert\pi\rvert_w = e^{-1}$. So $w$ lies in the link, and $e^{-v(I_x)/c} = \lvert I\rvert_w = \lvert J\rvert_w = e^{-v(J_x)/c}$. Hence $v(I_x) = v(J_x)$ for all $x$ and $v$, and Corollary 6.2.7 gives $\bar I = \bar J$. Since $X$ is of finite type over $k$, it is quasi-excellent (Theorem 6.2.4), and Corollary 6.2.7 also gives $\operatorname{Bl}^\nu_IX \cong \operatorname{Bl}^\nu_JX$. The converse is Proposition 7.1.6(3). $\square$
 

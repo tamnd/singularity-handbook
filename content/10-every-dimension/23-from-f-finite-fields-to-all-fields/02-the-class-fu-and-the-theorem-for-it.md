@@ -121,9 +121,9 @@ So among the F-finite separably placed subfields with $p$-basis $B_0$ that conta
 
 In particular $\mathbb F_p(t_1, t_2, \dots)$ is in class (FU), and so is every finitely generated separable extension of it.
 
-Node: SG0V10230B · Lean: none
+Node: SG0V10230B · Lean: in parts, below
 
-Lean: only parts (1) to (3), `Singularity.isFU_of_fFinite`, `Singularity.isFU_of_algebraic` and `Singularity.isFU_of_separablyGenerated`.
+Lean: parts (1) to (3) are `Singularity.isFU_of_fFinite`, `Singularity.isFU_of_algebraic` and `Singularity.isFU_of_separablyGenerated`. The last assertion is `Singularity.isFU_mvPolynomial`, with $\mathbb F_p(t_1, t_2, \dots)$ the field of fractions of a polynomial ring over $\mathbb F_p$ in countably many variables, and `Singularity.isFU_of_essFiniteType_mvPolynomial`.
 
 *Proof.* (1) Take $K_0 = K$ in Definition 23.2.1.
 
