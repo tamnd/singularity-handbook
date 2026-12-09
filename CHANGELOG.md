@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.97] - 2026-12-10
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.110. Theorem 6.2.8 is proved in the form of the book, with part (2) proved, so the cited statement on the minimality of the Rees valuations is no longer needed. Lemma 8.1.2(1) is proved: one open set $U$ now carries the claim on the parameters at every point. Corollary 6.5.4 is proved in all three parts, and Theorem 24.3.1 (and Theorem 2.4.1 of Volume 9) is proved with no hypothesis. Proposition 4.2.5 stays partial: Lean proves the homeomorphism onto the limit over all proper models as schemes, but not that they form a directed system. New Lean sentences record claim (d) and the dual graph in Proposition 2.5.2, the affine case of Proposition 6.1.9, the finiteness of the Rees points in Definition 6.2.3, Proposition 6.2.10 for $X$ that need not be integral (except part 2), Step 3 of Proposition 6.3.7 on the chart, Proposition 6.4.4 over any commutative ring, the components of the boundary in Proposition 7.5.4(3), the regularity and the invertible boundary of the blowup in Proposition 7.6.5, the dependent row for the series of Example 16.1.5 in Example 16.1.4, Remark 16.2.2, Figure 16.3.1 and the ring part of A.6.3. Appendix D now counts 275 of the 369 results as proved, 54 as proved from named hypotheses, 16 as partial and 24 as stated.
+
 ## [0.15.96] - 2026-12-10
 
 ### Changed
