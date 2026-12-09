@@ -115,7 +115,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 6.3.4 | SG0V10060P | `Singularity.exists_logChart_free_of_span_eq_maximalIdeal`, `Singularity.LogChart.isRegularLocalRing_of_free`, `Singularity.LogChart.span_freeMono_sup_eq_maximalIdeal`, `Singularity.LogChart.radical_eq_span_prod_freeMono`, `Singularity.exists_logChart_free_iff` | proved |
 | Theorem 6.3.5 | SG0V10060Q | `Singularity.KatoLogRegularNormal`, `Singularity.KatoLogRegularLocusOpen` | stated |
 | Proposition 6.3.6 | SG0V10060R | `Singularity.OneBlowup.isMonomialIn_of_le_radical` | proved |
-| Proposition 6.3.7 | SG0V10060S | `Singularity.IsSncDivisor.stalkIdeal_componentIdeal_of_isStratumPoint`, `Singularity.IsSncDivisor.isRegularScheme_isSncDivisor_of_isBlowup`, `Singularity.IsSncDivisor.isMonomialIn_pullbackIdealAt` | partial |
+| Proposition 6.3.7 | SG0V10060S | `Singularity.IsSncDivisor.stalkIdeal_componentIdeal_of_isStratumPoint`, `Singularity.IsSncDivisor.isRegularScheme_isSncDivisor_of_isBlowup`, `Singularity.IsSncDivisor.isMonomialIn_pullbackIdealAt`, `Singularity.IsSncDivisor.exists_isStratumBlowupSeq_isInvertibleInverseImage` | proved |
 | Proposition 6.4.4 | SG0V10060X | `Singularity.Toric.toricRing`, `Singularity.Toric.toricScheme`, `Singularity.Toric.faceHom`, `Singularity.Fan.toricVariety`, `Singularity.Fan.ι`, `Singularity.Fan.opensRange_ι_inf`, `Singularity.Fan.exists_overlap`, `Singularity.Toric.fg_monoid`, `Singularity.Toric.nsmul_mem_monoid_iff`, `Singularity.Toric.closure_monoid_eq_top`, `Singularity.Toric.exists_mem_interior_dual`, `Singularity.Toric.torusEquiv`, `Singularity.Toric.isLocalization_faceHom_bot`, `Singularity.Toric.isLocalization_faceHom`, `Singularity.Toric.IsFace.isLatticeFace`, `Singularity.Toric.isDomain_toricRing`, `Singularity.Toric.isNoetherianRing_toricRing`, `Singularity.Toric.isIntegrallyClosed_monoid`, `Singularity.Toric.isNoetherianRing_monoid`, `Singularity.Toric.isIntegrallyClosed_toricRing`, `Singularity.Toric.ringKrullDim_toricRing`, `Singularity.Toric.regularMonoidEquiv`, `Singularity.Toric.regularAlgEquiv`, `Singularity.Toric.IsRegular.isRegularRing_toricRing`, `Singularity.Toric.IsRegular.isRegularScheme_toricScheme`, `Singularity.Toric.isRegular_of_isRegularRing`, `Singularity.Toric.isRegularRing_toricRing_iff`, `Singularity.Toric.isRegularScheme_toricScheme_iff`, `Singularity.Toric.orbitIdeal`, `Singularity.Toric.orbitQuotientEquiv`, `Singularity.Toric.map_faceHom_orbitIdeal`, `Singularity.Toric.exists_orbitCone`, `Singularity.Fan.orbitIdealSheaf`, `Singularity.Fan.idealSheaf`, `Singularity.Fan.comap_ι_orbitIdealSheaf`, `Singularity.Fan.exists_orbitCone`, `Singularity.Fan.regularLocus_eq_iSup`, `Singularity.Fan.exists_isRegular_of_mem_regularLocus`, `Singularity.Toric.isRegular_of_isRegularLocalRing_of_orbitIdeal_le`, `Singularity.Toric.exists_regular_coordinates`, `Singularity.Fan.exists_logChart_boundary`, `Singularity.Fan.mem_regularLocus_iff_isRegular`, `Singularity.Fan.exists_orbitCone_isRegular_iff`, `Singularity.Fan.exists_logChart_boundary_orbitCone`, `Singularity.Toric.exists_logChart_localization`, `Singularity.Fan.toricBasicProperties` | partial |
 | Theorem 6.4.5 | SG0V10060Y | `Singularity.starSubdivisionIsFan`, `Singularity.Toric.exists_mem_le_of_subdivides`, `Singularity.Fan.subdivisionMorphism`, `Singularity.Toric.setOf_starSubdivision_le_of_notMem`, `Singularity.Toric.setOf_starSubdivision_le_of_mem`, `Singularity.Toric.exists_starHeight_eq_dotProduct`, `Singularity.Toric.IsFacet`, `Singularity.Toric.setOf_starSubdivision_le_of_mem_eq_facets`, `Singularity.Toric.starHeight_eq_div_of_isFace`, `Singularity.Toric.exists_isFacet_of_isFace`, `Singularity.Fan.isProper_subdivisionMorphism`, `Singularity.Fan.preimage_opensRange_ι_eq_iSup`, `Singularity.Fan.birational_subdivisionMorphism`, `Singularity.Fan.isIso_morphismRestrict`, `Singularity.Fan.preimage_torus`, `Singularity.Fan.isBlowup_orbitIdealSheaf_starSubdivision`, `Singularity.IsBlowup`, `Singularity.Toric.blowupMonomialIdealIso` | partial |
 | Proposition 6.4.6 | SG0V10060Z | `Singularity.Toric.mem_integralClosure_monomialIdeal_iff`, `Singularity.Toric.isNormalizedBlowup_toricMorphism_monomialIdeal`, `Singularity.Toric.blowupMonomialIdealIso`, `Singularity.Toric.planeBlowupIso` | proved |
@@ -395,7 +395,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 3 | 22 | 22 | 0 | 0 | 0 | 0 |
 | 4 | 22 | 21 | 0 | 1 | 0 | 0 |
 | 5 | 15 | 15 | 0 | 0 | 0 | 0 |
-| 6 | 27 | 17 | 3 | 4 | 3 | 0 |
+| 6 | 27 | 18 | 3 | 3 | 3 | 0 |
 | 7 | 24 | 23 | 0 | 0 | 1 | 0 |
 | 8 | 13 | 10 | 3 | 0 | 0 | 0 |
 | 9 | 18 | 12 | 5 | 1 | 0 | 0 |
@@ -415,7 +415,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 23 | 15 | 13 | 2 | 0 | 0 | 0 |
 | 24 | 11 | 5 | 0 | 0 | 6 | 0 |
 | 25 | 3 | 1 | 2 | 0 | 0 | 0 |
-| all | 369 | 299 | 43 | 10 | 17 | 0 |
+| all | 369 | 300 | 43 | 9 | 17 | 0 |
 
 []{#v10-app-d-named-hypotheses}**Table D.1.3 (named hypotheses).**
 
