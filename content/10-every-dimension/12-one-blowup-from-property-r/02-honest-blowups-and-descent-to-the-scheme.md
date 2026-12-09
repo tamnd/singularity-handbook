@@ -105,7 +105,9 @@ We return to a pair $(X, B)$ and the notation $\nu \colon \tilde X \to X$, $\pi 
 
 **Proposition 12.2.6 (descent of a resolution of the model).** Let $(X, B)$ be a pair over a field $k$, and let $\tilde X$, $\pi$, $X_1$ be as above. Let $J$ be a coherent ideal on $\tilde X$ with $V(J) \subseteq V(\pi)$ such that $W = \operatorname{Bl}^\nu_J\tilde X$ is regular, $W \to \tilde X$ factors through $X_1$, and $V(\pi\mathcal O_W)$, with its reduced structure, is an snc divisor. Then there is a coherent ideal $\mathfrak a \subseteq \mathcal O_X$ with $V(\mathfrak a) = B$ and $\operatorname{Bl}_{\mathfrak a} X \cong W$ over $X$. In particular $\mathfrak a$ is a strong resolution of $(X, B)$ by one blowup (Definition 8.1.3).
 
-Node: SG0V101209 · Lean: `Singularity.OneBlowup.strongResolution_of_resolution_X1`
+Node: SG0V101209 · Lean: `Singularity.OneBlowup.exists_isStrongResolutionOfPair_of_isNormalizedBlowup`
+
+Lean: Step 1 is Lemma 12.2.2 on the normalization, `Singularity.IsNormalizedBlowup.exists_isBlowup_integralClosurePowSheaf_of_isDomain`, glued over an open cover by `Singularity.isBlowup_of_iSup_eq_top`, and the rest of the proof is `Singularity.OneBlowup.strongResolution_of_resolution_X1`.
 
 *Proof.* Step 1 (an honest blowup on $\tilde X$). The scheme $\tilde X$ is the disjoint union of finitely many normal integral schemes (Proposition 8.2.2). On each of them $J$ is nonzero, because $V(J) \subseteq V(\pi) = \nu^{-1}(B)$ and $\nu^{-1}(B)$ contains no generic point of $\tilde X$: $\nu$ maps generic points to generic points, and $B$ is nowhere dense. Lemma 12.2.2 on each component, with $d$ at least the largest of the bounds $d_0$, gives $W = \operatorname{Bl}_{\overline{J^d}}\tilde X$ over $\tilde X$.
 

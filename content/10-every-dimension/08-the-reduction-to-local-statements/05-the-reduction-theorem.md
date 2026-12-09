@@ -30,9 +30,9 @@ The hypotheses of Theorem 8.5.1 make no reference to Statements M, F and C. Prop
 
 **Corollary 8.5.2.** Let $k$ be an F-finite field and $n \ge 0$. Assume Statements $\mathrm M_n(k)$, $\mathrm F_n(k)$, $\mathrm C_n(k)$ and $\mathrm P_n(k)$, and assume that parts (a), (b) and (c) of Question 8.4.3 have positive answers for $k$ and $n$. Then $\mathrm{OB}_n(k)$ holds, and every reduced separated scheme $X$ of finite type over $k$ with $\dim X \le n$ has a resolution by one blowup $\operatorname{Bl}_J X \to X$ with $V(J) = \operatorname{Sing} X$, in which the preimage of $\operatorname{Sing} X$ is an snc divisor.
 
-Node: SG0V10080P · Lean: none
+Node: SG0V10080P · Lean: in parts, below
 
-Lean: `Singularity.exists_isStrongResolution_of_statements` gives the resolution with $V(J) = \operatorname{Sing} X$, and `Singularity.oneBlowup_of_statements` gives $\mathrm{OB}_n(k)$. Both also assume the inputs of Theorem 12.3.1, the results of Appendix A.3 that the book cites, as `Singularity.OneBlowup.OneBlowupInputs`, and they assume the Statements and the answers to Question 8.4.3 for every F-finite field of characteristic $p$, not only for $k$. `Singularity.linkPatchingInDim_of_statements` gives Statement P for links.
+Lean: `Singularity.oneBlowup_of_statements` gives $\mathrm{OB}_n(k)$, and `Singularity.exists_isStrongResolution_of_statements` gives the resolution with $V(J) = \operatorname{Sing} X$. As in the corollary, both assume the Statements and the answers to Question 8.4.3 for $k$ alone. Both also assume the inputs of Theorem 12.3.1, the results of Appendix A.3 that the book cites, as `Singularity.OneBlowup.OneBlowupInputs`. `Singularity.linkPatchingInDim_of_statements` gives Statement P for links.
 
 *Proof.* By Definition 8.4.1, property (R) at a point is the conjunction of clauses (R1), (R2) and (R3). So the positive answers to parts (a), (b) and (c) of Question 8.4.3, applied with the three Statements, say that every link frame $A$ over $k$ with $n(A) \le n$ has property (R) at every valuative point. Theorem 8.5.1, with Statement $\mathrm P_n(k)$, gives $\mathrm{OB}_n(k)$, and Corollary 8.1.6 gives the resolution. $\square$
 
