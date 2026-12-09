@@ -88,7 +88,7 @@ A field finitely generated over a perfect field $F$ is F-finite, with $p$-degree
 
 Node: SG0V10170S · Lean: `Singularity.Monomialization.monomializationRatRank_shift`
 
-Lean: `Singularity.Monomialization.monomializationRatRank_shift`, in the form of the book (`Singularity.RankOneMonomializationRatRankOver`), for every field $F$; the proof, for any property of the local ring at the centre, is `Singularity.Monomialization.exists_centerLocalRing_shift`, and the weaker form is `Singularity.Monomialization.monomialization_shift`.
+Lean: `Singularity.Monomialization.monomializationRatRank_shift`, in the form of the book (`Singularity.RankOneMonomializationRatRankOver`), for every field $F$, with Statement M over $F$ in transcendence degree $n + e$ as its hypothesis; the proof, for any property of the local ring at the centre, is `Singularity.Monomialization.exists_centerLocalRing_shift`, and the weaker form is `Singularity.Monomialization.monomialization_shift`.
 
 *Proof.* Let $K/k$ be a function field with $\operatorname{trdeg}_kK \le n$, $V$ a valuation ring of $K$ of rank one with $k \subseteq V$, $A \subseteq V$ an affine model of $K/k$, and $\Psi \subseteq K^\times$ finite.
 
