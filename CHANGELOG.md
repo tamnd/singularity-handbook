@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.93] - 2026-12-09
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.106. Corollary 25.1.2 is proved from named hypotheses: part (a) with a smooth projective model, as stated, and with no use of Nagata's theorem, and part (b) with Nagata's theorem as a cited input. Part 3 of Proposition 6.4.6 is proved in full, and Definition 1.3.2 has its Lean name. New Lean paragraphs record the form of the book of Proposition 1.3.3 with part (4) cited, the two forms of Theorem 4.3.2 with their cases of equality, $J''_d$ as a push forward in Proposition 6.2.10, the comparison of proper models with schemes in Proposition 4.2.5 now in the main line, the snc pair of Proposition 7.5.4(3), the chart computation of Proposition 7.6.5, the charts of $W$ in Proposition 2.5.2, the normalized blowup of Example 9.3.4 and a first piece of A.6.3; these results stay partial or stated. Appendix D now counts 270 of the 369 results as proved, 55 as proved from named hypotheses, 20 as partial and 24 as stated.
+
 ## [0.15.92] - 2026-12-09
 
 ### Changed
