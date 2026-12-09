@@ -89,7 +89,7 @@ Two other results of Temkin go in the same direction. He reduces local uniformiz
 
 This is Volume 9, Theorem 2.3.10: each variety over a perfect field of characteristic $p$ has a regular alteration whose degree is a power of $p$.
 
-Node: SG0000001N · Lean: `Singularity.exists_regular_p_alteration` (planned, no Lean statement yet)
+Node: SG0000001N · Lean: `Singularity.exists_regular_p_alteration` (the statement only)
 
 This is [Tem17], and Volume 8 treats alterations. The alteration is not birational, as the map of Example 4.2.2 is not birational. In both results the variety becomes regular only after an extension of the function field whose degree is a power of $p$. To descend the regularity to $X$ is the open problem.
 

@@ -28,8 +28,8 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Theorem 1.5.2 | SG0000001B | `Singularity.ResolutionInDim` | stated |
 | Theorem 1.5.4 | SG0000001D | `Singularity.ResolutionInDim` | stated |
 | Theorem 1.5.5 | SG0000001K | `Singularity.deJongAlteration` | stated |
-| Theorem 1.5.6 | SG0000001M | `Singularity.exists_regular_alteration_coprime` | missing |
-| Theorem 1.5.7 | SG0000001N | `Singularity.exists_regular_p_alteration` | missing |
+| Theorem 1.5.6 | SG0000001M | `Singularity.exists_regular_alteration_coprime` | stated |
+| Theorem 1.5.7 | SG0000001N | `Singularity.exists_regular_p_alteration` | stated |
 | Theorem 1.5.9 | SG0V10010E | `Singularity.hasLocalUniformization_of_isAbhyankarValuation_of_finrank_residueField_eq`, `Singularity.T6AbhyankarCell.hasLocalUniformization_abhyankar_algClosed`, `Singularity.localUniformizationCellAlgClosed_abhyankar_holds` | partial |
 | Theorem 1.6.4 | SG0V10010M | `Singularity.resolution_of_statements` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
 | Corollary 1.6.5 | SG0V10010N | `Singularity.resolution_of_perfect` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
@@ -111,12 +111,12 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Theorem 6.2.8 | SG0V10060G | `Singularity.IsNormalizedBlowup.isIntegralOverIdeal_ideal_pow_iff` | partial |
 | Proposition 6.2.9 | SG0V10060H | `Singularity.IsNormalizedBlowup.exists_isBlowup_integralClosurePowSheaf`, `Singularity.exists_integralClosurePow_succ_eq_of_isNowhereDense`, `Singularity.pullbackIdealAt_integralClosurePowSheaf`, `Singularity.Algebra.normalizedChart_eq_integralClosure`, `Singularity.Algebra.isIntegrallyClosed_normalizedChart`, `Singularity.Algebra.normalizedChart_eq_idealChart`, `Singularity.Algebra.isIntegrallyClosed_idealChart` | partial |
 | Proposition 6.2.10 | SG0V10060J | `Singularity.IsNormalizedBlowup.exists_isNormalizedBlowup_comp`, `Singularity.normalizedBlowupComposition`, `Singularity.support_compositeIdeal_subset`, `Singularity.IsNormalizedBlowup.comp_of_comap_eq`, `Singularity.IsNormalizedBlowup.of_comap_eq`, `Singularity.IsNormalizedBlowup.exists_map_stalkIdeal_eq_pow_mul` | partial |
-| Proposition 6.2.11 | SG0V10060K | `Singularity.exists_iso_blowupScheme_subalgebra`, `Singularity.IsBlowup`, `Singularity.isBlowup_spec_subalgebra`, `Singularity.isBlowup_spec_integralClosure`, `Singularity.isIntegrallyClosed_localization_iff`, `Singularity.IsNormalization.exists_isBlowup`, `Singularity.ProjectiveBirationalIsBlowup`, `Singularity.FiniteIsProjectiveHom`, `Singularity.IsProjectiveHom` | partial |
+| Proposition 6.2.11 | SG0V10060K | `Singularity.isBlowup_spec_subalgebra`, `Singularity.isBlowup_spec_integralClosure`, `Singularity.isInteger_smul_of_mem_comap_span`, `Singularity.isDomain_and_isIntegrallyClosed_localization_iff`, `Singularity.IsNormalization.exists_isBlowup` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
 | Proposition 6.3.4 | SG0V10060P | `Singularity.exists_logChart_free_of_span_eq_maximalIdeal`, `Singularity.LogChart.isRegularLocalRing_of_free`, `Singularity.LogChart.span_freeMono_sup_eq_maximalIdeal`, `Singularity.LogChart.radical_eq_span_prod_freeMono`, `Singularity.exists_logChart_free_iff` | proved |
-| Theorem 6.3.5 | SG0V10060Q | none | missing |
+| Theorem 6.3.5 | SG0V10060Q | `Singularity.KatoLogRegularNormal`, `Singularity.KatoLogRegularLocusOpen` | partial |
 | Proposition 6.3.6 | SG0V10060R | `Singularity.OneBlowup.isMonomialIn_of_le_radical` | proved |
 | Proposition 6.3.7 | SG0V10060S | `Singularity.stratumChartMap`, `Singularity.range_stratumChartMap`, `Singularity.ker_stratumChartMap`, `Singularity.ker_stratumChartMap_of_span_eq_maximalIdeal`, `Singularity.algebraMap_prod_pow_eq_idealChart`, `Singularity.Algebra.isRegularLocalRing_quotient_span_range`, `Singularity.ker_stratumChartAeval`, `Singularity.range_stratumChartAeval`, `Singularity.stratumChartQuotientEquiv`, `Singularity.isRegularRing_idealChart_stratum` | partial |
-| Proposition 6.4.4 | SG0V10060X | `Singularity.Toric.fg_monoid`, `Singularity.Toric.nsmul_mem_monoid_iff`, `Singularity.Toric.closure_monoid_eq_top`, `Singularity.Toric.exists_mem_interior_dual`, `Singularity.Toric.torusEquiv`, `Singularity.Toric.isLocalization_faceHom_bot`, `Singularity.Toric.isLocalization_faceHom`, `Singularity.Toric.isDomain_toricRing`, `Singularity.Toric.isNoetherianRing_toricRing`, `Singularity.Toric.regularMonoidEquiv`, `Singularity.Toric.regularAlgEquiv`, `Singularity.Toric.IsRegular.isRegularRing_toricRing`, `Singularity.Toric.IsRegular.isRegularScheme_toricScheme`, `Singularity.Toric.orbitIdeal`, `Singularity.Toric.orbitQuotientEquiv`, `Singularity.Toric.map_faceHom_orbitIdeal`, `Singularity.Toric.exists_orbitCone` | partial |
+| Proposition 6.4.4 | SG0V10060X | `Singularity.Toric.fg_monoid`, `Singularity.Toric.nsmul_mem_monoid_iff`, `Singularity.Toric.closure_monoid_eq_top`, `Singularity.Toric.exists_mem_interior_dual`, `Singularity.Toric.torusEquiv`, `Singularity.Toric.isLocalization_faceHom_bot`, `Singularity.Toric.isLocalization_faceHom`, `Singularity.Toric.IsFace.isLatticeFace`, `Singularity.Toric.isDomain_toricRing`, `Singularity.Toric.isNoetherianRing_toricRing`, `Singularity.Toric.regularMonoidEquiv`, `Singularity.Toric.regularAlgEquiv`, `Singularity.Toric.IsRegular.isRegularRing_toricRing`, `Singularity.Toric.IsRegular.isRegularScheme_toricScheme`, `Singularity.Toric.orbitIdeal`, `Singularity.Toric.orbitQuotientEquiv`, `Singularity.Toric.map_faceHom_orbitIdeal`, `Singularity.Toric.exists_orbitCone` | partial |
 | Theorem 6.4.5 | SG0V10060Y | `Singularity.starSubdivisionIsFan` | partial |
 | Proposition 6.4.6 | SG0V10060Z | `Singularity.Toric.mem_newtonPolyhedron_iff`, `Singularity.Toric.mem_integralClosure_monomialIdeal_iff` | partial |
 | Theorem 6.5.3 | SG0V100612 | `Singularity.RegularSubdivisionExists`, `Singularity.regularSubdivisionExists` | proved |
@@ -164,7 +164,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 9.1.2 | SG0V100902 | `Singularity.isOpen_logRegularLocus`, `Singularity.KatoChartNear`, `Singularity.KatoLogRefinement` | partial |
 | Theorem 9.1.4 | SG0V100904 | `Singularity.existsUnique_isLogTaylorMap_stalk` | proved |
 | Lemma 9.1.5 | SG0V100905 | `Singularity.taylorCoeffIdeal_eq_span_generators` | proved |
-| Lemma 9.1.6 | SG0V100906 | `Singularity.taylorCoeffIdeal_eq_of_isLogTaylorMap`, `Singularity.taylorCoeffIdeal_taylorCoeffIdeal`, `Singularity.eq_span_mono_of_taylorCoeffIdeal_le`, `Singularity.taylorCoeffIdeal_eq_span_mono_of_hasLogLifting`, `Singularity.hasLogLifting_stalk`, `Singularity.taylorCoeffIdeal_eq_span_mono` | partial |
+| Lemma 9.1.6 | SG0V100906 | `Singularity.exists_substAlgHom_comp_eq_of_isLogTaylorMap`, `Singularity.taylorCoeffIdeal_eq_of_isLogTaylorMap`, `Singularity.exists_coeff_taylor_coeff_eq`, `Singularity.taylorCoeffIdeal_taylorCoeffIdeal`, `Singularity.eq_span_mono_of_taylorCoeffIdeal_le`, `Singularity.taylorCoeffIdeal_eq_span_mono`, `Singularity.hasLogLifting_stalk` | proved |
 | Lemma 9.1.8 | SG0V100907 | `Singularity.LogChart.exists_eq_unit_mul_mono`, `Singularity.LogChart.eq_of_unit_mul_mono_eq`, `Singularity.LogChart.exists_isInteriorElement_of_eq_span` | proved |
 | Proposition 9.2.2 | SG0V100909 | `Singularity.GaussChoice.gaussBeth_eq` | proved |
 | Proposition 9.2.4 | SG0V10090B | `Singularity.GaussPointOnLink.controlsAt_iff_exists` | proved |
@@ -323,7 +323,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 19.2.9 | SG0V101909 | `Singularity.shape_of_rank_add_trdeg_lt` | proved |
 | Proposition 19.3.1 | SG0V10190A | `Singularity.HasseSchmidtMap.radius_artinSchreierExtend`, `Singularity.HasseSchmidtMap.artinSchreierExtend_lt`, `Singularity.HasseSchmidtMap.artinSchreierExtend_almostAdditive`, `Singularity.HasseSchmidtMap.artinSchreierExtend_sharp`, `Singularity.HasseSchmidtMap.artinSchreierExtend_tendsto`, `Singularity.HasseSchmidtMap.artinSchreierExtend_polynomial`, `Singularity.HasseSchmidtMap.isIterative_artinSchreierExtend`, `Singularity.HasseSchmidtMap.isApproximateAdditiveFlow_artinSchreierExtend`, `Singularity.HasseSchmidtMap.orthogonal_of_one_lt`, `Singularity.HasseSchmidtMap.orthogonal_of_le_one`, `Singularity.HasseSchmidtMap.not_orthogonal_of_isImmediate` | proved |
 | Proposition 19.3.2 | SG0V10190B | `Singularity.exists_isInitialFormPBasis`, `Singularity.valuation_sum_initialMonomial`, `Singularity.linearIndependent_initialMonomial`, `Singularity.exists_isPBasisSet_superset_initialForm`, `Singularity.exists_valuation_sub_sum_initialMonomial_lt`, `Singularity.exists_isOrthogonalPBasis_iff`, `Singularity.not_isOrthogonalPBasis_of_corank_pos` | proved |
-| Proposition 19.3.3 | SG0V10190C | none | missing |
+| Proposition 19.3.3 | SG0V10190C | `Singularity.IsNearOrthogonalPBasis.taylor_bound`, `Singularity.IsNearOrthogonalPBasis.le_radius`, `Singularity.HasseSchmidtMap.radius_le_of_translation` | partial |
 | Lemma 20.1.3 | SG0V102003 | `Singularity.Charts.IsMonomialChart.isRegularLocalRing` | proved |
 | Lemma 20.1.8 | SG0V102008 | `Singularity.Charts.IsRegularLocalChart.existsUnique_isCoordinateTranslation` | proved |
 | Lemma 20.1.9 | SG0V102009 | `Singularity.Charts.IsCoordinateTranslation.isNormNonincreasingAt_iff` | proved |
@@ -373,11 +373,11 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Theorem 23.3.7 | SG0V10230J | `Singularity.resolution_iff_ownHull_infinite` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
 | Proposition 24.1.2 | SG00000018 | `Singularity.Examples.narasimhan` | proved |
 | Theorem 24.2.2 | SG00000015 | `Singularity.residualOrderAlong_pointChart_le` | proved |
-| Theorem 24.3.1 | SG0000001T | `Singularity.toric_resolution` | missing |
+| Theorem 24.3.1 | SG0000001T | `Singularity.toric_resolution` | partial |
 | Proposition 24.4.2 | SG0V102403 | `Singularity.General.G11Arcs.arc_lift_iff` | proved |
 | Theorem 24.5.2 | SG0000001K | `Singularity.deJongAlteration` | stated |
-| Theorem 24.5.3 | SG0000001M | `Singularity.exists_regular_alteration_coprime` | missing |
-| Theorem 24.5.4 | SG0000001N | `Singularity.exists_regular_p_alteration` | missing |
+| Theorem 24.5.3 | SG0000001M | `Singularity.exists_regular_alteration_coprime` | stated |
+| Theorem 24.5.4 | SG0000001N | `Singularity.exists_regular_p_alteration` | stated |
 | Theorem 24.6.1 | SG0000001G | `Singularity.localUniformization_inseparable` | stated |
 | Theorem 24.6.2 | SG0000001E | `Singularity.localUniformization_abhyankar` | stated |
 | Proposition 24.7.1 | SG0V102404 | `Singularity.ZariskiReduction.exists_finset_isRegularModel_chart`, `Singularity.ZariskiReduction.exists_awayChart_isRegularModel` | partial |
@@ -390,15 +390,15 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 
 | Chapter | Results | proved | proved from named hypotheses | partial | stated | missing |
 |---|---|---|---|---|---|---|
-| 1 | 18 | 6 | 3 | 4 | 3 | 2 |
+| 1 | 18 | 6 | 3 | 4 | 5 | 0 |
 | 2 | 4 | 3 | 0 | 1 | 0 | 0 |
 | 3 | 22 | 14 | 0 | 7 | 1 | 0 |
 | 4 | 22 | 9 | 7 | 4 | 2 | 0 |
 | 5 | 15 | 11 | 2 | 1 | 1 | 0 |
-| 6 | 27 | 10 | 0 | 14 | 1 | 2 |
+| 6 | 27 | 10 | 1 | 14 | 1 | 1 |
 | 7 | 24 | 19 | 0 | 2 | 3 | 0 |
 | 8 | 13 | 8 | 2 | 3 | 0 | 0 |
-| 9 | 18 | 11 | 4 | 3 | 0 | 0 |
+| 9 | 18 | 12 | 4 | 2 | 0 | 0 |
 | 10 | 14 | 14 | 0 | 0 | 0 | 0 |
 | 11 | 11 | 7 | 1 | 3 | 0 | 0 |
 | 12 | 11 | 7 | 2 | 1 | 1 | 0 |
@@ -408,14 +408,14 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 16 | 12 | 12 | 0 | 0 | 0 | 0 |
 | 17 | 23 | 17 | 1 | 5 | 0 | 0 |
 | 18 | 13 | 12 | 0 | 1 | 0 | 0 |
-| 19 | 10 | 8 | 0 | 1 | 0 | 1 |
+| 19 | 10 | 8 | 0 | 2 | 0 | 0 |
 | 20 | 16 | 10 | 4 | 2 | 0 | 0 |
 | 21 | 5 | 3 | 2 | 0 | 0 | 0 |
 | 22 | 11 | 1 | 10 | 0 | 0 | 0 |
 | 23 | 15 | 7 | 6 | 2 | 0 | 0 |
-| 24 | 11 | 3 | 0 | 1 | 4 | 3 |
+| 24 | 11 | 3 | 0 | 2 | 6 | 0 |
 | 25 | 3 | 1 | 1 | 1 | 0 | 0 |
-| all | 369 | 232 | 52 | 59 | 18 | 8 |
+| all | 369 | 233 | 53 | 60 | 22 | 1 |
 
 []{#v10-app-d-named-hypotheses}**Table D.1.3 (named hypotheses).**
 
@@ -433,6 +433,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 4.7.5 | Theorem 4.5.3 |
 | Theorem 5.2.5 | Theorem 5.2.4, A.4.14, A.4.8 |
 | Theorem 5.3.7 | Theorem 5.2.4, A.4.8 |
+| Proposition 6.2.11 | Proposition 6.1.9, A.2.3 |
 | Theorem 8.5.1 | Statement P (open), Theorem 12.3.1 |
 | Corollary 8.5.2 | A.3.2, Proposition 9.1.2, Theorem 12.1.3 |
 | Proposition 9.3.3 | Proposition 9.1.2 |

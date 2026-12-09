@@ -18,8 +18,8 @@ The theorems of this volume are on route R6 of the map, the route through altera
 | --- | --- | --- | --- |
 | SG0000001K | de Jong, regular alterations | Theorem 1.2.1 | `Singularity.deJongAlteration`, a statement with no proof |
 | SG0000004W | alterations | Definition 1.1.1 | `Singularity.IsAlteration` |
-| SG0000001M | Gabber, degree prime to $\ell$ | Corollary 3.2.5 | `Singularity.exists_regular_alteration_coprime`, planned, no statement yet |
-| SG0000001N | Temkin, degree a power of $p$ | Corollary 3.3.3 | `Singularity.exists_regular_p_alteration`, planned, no statement yet |
+| SG0000001M | Gabber, degree prime to $\ell$ | Corollary 3.2.5 | `Singularity.exists_regular_alteration_coprime`, a statement with no proof |
+| SG0000001N | Temkin, degree a power of $p$ | Corollary 3.3.3 | `Singularity.exists_regular_p_alteration`, a statement with no proof |
 | SG0000001G | inseparable local uniformization | Section 3.3 | `Singularity.localUniformization_inseparable`, statement only |
 | SG00000002 | regular schemes | Theorem 1.2.1 | `Singularity.IsRegularScheme` |
 | SG0000000V | divisors with simple normal crossings | Definition 1.1.10 | `Singularity.IsSncDivisor` |

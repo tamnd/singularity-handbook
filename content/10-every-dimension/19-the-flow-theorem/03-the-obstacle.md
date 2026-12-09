@@ -173,7 +173,9 @@ $$|D^{(I)}g|\,|\tau|^I \le c^{2|I| - 1}|g|.$$
 $$\frac{|b|}{c^2|\lambda|} \le r(\theta_{b, \lambda}) \le \frac{|b|}{|\lambda|}.$$
 If $\theta_{b, \lambda}(\lambda) = \lambda$, then $\theta_{b, \lambda}$ is iterative and satisfies (F5), and it is an approximate additive flow of radius $\Lambda$ if and only if $r(\theta_{b, \lambda}) = \Lambda$, no pair $(g, m)$ attains the supremum $\sigma(\theta_{b, \lambda})$ of Lemma 18.3.3, and (F4) holds at $\Lambda$.
 
-Node: SG0V10190C · Lean: none
+Node: SG0V10190C · Lean: in parts, below
+
+Lean: near-orthogonality is `Singularity.IsNearOrthogonalPBasis`. Part (a) is `Singularity.IsNearOrthogonalPBasis.taylor_bound`. In part (c), the lower bound on $r(\theta_{b, \lambda})$ is `Singularity.IsNearOrthogonalPBasis.le_radius` and the upper bound is `Singularity.HasseSchmidtMap.radius_le_of_translation`. Part (b) and the last claim of (c), on approximate additive flows, are not in Lean.
 
 *Proof.* (a) Write $g = \sum_R\tau^Ra_R^p$ with $R \in \{0, \dots, p - 1\}^N$. Since $T_\tau$ is a ring map with $T_\tau(\tau_i) = \tau_i + X_i$, and the $p$-th power map is additive on $K[[X]]$,
 $$T_\tau(g) = \sum_R(\tau + X)^R\Bigl(\sum_JD^{(J)}(a_R)X^J\Bigr)^p = \sum_R\sum_{R' \le R}\binom R{R'}\tau^{R - R'}X^{R'}\sum_J\bigl(D^{(J)}a_R\bigr)^pX^{pJ}.$$
