@@ -142,4 +142,6 @@ Compare Example 16.4.7, on the same field. There the $p$-th power criterion of T
 
 So Statement M over a general F-finite field remains a Statement after this Part. Chapter 25 records it as Question 25.2.4.
 
+Lean: with Statements O, X and T and the cited inputs over every perfect field of characteristic $p$, a positive answer to Question 25.2.4 (`Singularity.QuestionMonomializationFFinite`) gives Statement M over every F-finite field of characteristic $p$, `Singularity.Monomialization.rankOneMonomializationFFiniteInDim_of_question`. A field finitely generated over a perfect subfield is covered by Corollary 17.6.4, in the form `Singularity.Monomialization.monomializationRatRank_of_isFunctionField_of_perfect`, and every other F-finite field by the question.
+
 The examples of this section are summarized by the field $l = \mathbb F_p(\lambda)(x)$. Over $k_0 = \mathbb F_p(\lambda)$ it defeats the $p$-th power criterion with derivations over $k_0$ (Example 16.4.7); it is absolutely thick (Proposition 17.6.2(b)); and Statement M holds for it by the shift, with the chart computed above.
