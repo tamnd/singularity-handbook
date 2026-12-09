@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.99] - 2026-12-10
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.112. Theorem 4.5.3 is proved in the parts that Corollaries 4.5.4 and 4.5.5 use, so Theorem 4.4.4, Corollaries 4.5.4 and 4.5.5, Theorem 4.7.3 and Proposition 4.7.5 are proved with no cited input; the isomorphisms of 4.5.3(a) and (b) and the rest of (c) and (d) are not in Lean, so 4.5.3 is partial. Propositions 2.5.2, 4.2.5 and 7.5.4 are proved. The Lean notes of Proposition 6.2.9, Theorems 6.3.5 and 6.4.5, Examples 7.5.6 and 16.6.5 and Result A.3.1 name the new proofs, and A.3.1(b) now says that no complete published proof of the openness of the log regular locus is known to us. Appendix D now counts 288 of the 369 results as proved, 46 as proved from named hypotheses, 12 as partial and 23 as stated.
+
 ## [0.15.98] - 2026-12-10
 
 ### Changed
