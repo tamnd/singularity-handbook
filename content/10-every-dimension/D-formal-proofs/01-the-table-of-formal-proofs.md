@@ -116,7 +116,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Theorem 6.3.5 | SG0V10060Q | none | missing |
 | Proposition 6.3.6 | SG0V10060R | `Singularity.OneBlowup.isMonomialIn_of_le_radical` | proved |
 | Proposition 6.3.7 | SG0V10060S | `Singularity.stratumChartMap`, `Singularity.range_stratumChartMap`, `Singularity.ker_stratumChartMap`, `Singularity.ker_stratumChartMap_of_span_eq_maximalIdeal`, `Singularity.algebraMap_prod_pow_eq_idealChart`, `Singularity.Algebra.isRegularLocalRing_quotient_span_range`, `Singularity.ker_stratumChartAeval`, `Singularity.range_stratumChartAeval`, `Singularity.stratumChartQuotientEquiv`, `Singularity.isRegularRing_idealChart_stratum` | partial |
-| Proposition 6.4.4 | SG0V10060X | `Singularity.Toric.fg_monoid`, `Singularity.Toric.nsmul_mem_monoid_iff`, `Singularity.Toric.closure_monoid_eq_top`, `Singularity.Toric.exists_mem_interior_dual`, `Singularity.Toric.torusEquiv`, `Singularity.Toric.isLocalization_faceHom_bot`, `Singularity.Toric.isLocalization_faceHom`, `Singularity.Toric.isDomain_toricRing`, `Singularity.Toric.isNoetherianRing_toricRing`, `Singularity.Toric.regularMonoidEquiv`, `Singularity.Toric.regularAlgEquiv`, `Singularity.Toric.IsRegular.isRegularRing_toricRing`, `Singularity.Toric.IsRegular.isRegularScheme_toricScheme` | partial |
+| Proposition 6.4.4 | SG0V10060X | `Singularity.Toric.fg_monoid`, `Singularity.Toric.nsmul_mem_monoid_iff`, `Singularity.Toric.closure_monoid_eq_top`, `Singularity.Toric.exists_mem_interior_dual`, `Singularity.Toric.torusEquiv`, `Singularity.Toric.isLocalization_faceHom_bot`, `Singularity.Toric.isLocalization_faceHom`, `Singularity.Toric.isDomain_toricRing`, `Singularity.Toric.isNoetherianRing_toricRing`, `Singularity.Toric.regularMonoidEquiv`, `Singularity.Toric.regularAlgEquiv`, `Singularity.Toric.IsRegular.isRegularRing_toricRing`, `Singularity.Toric.IsRegular.isRegularScheme_toricScheme`, `Singularity.Toric.orbitIdeal`, `Singularity.Toric.orbitQuotientEquiv`, `Singularity.Toric.map_faceHom_orbitIdeal`, `Singularity.Toric.exists_orbitCone` | partial |
 | Theorem 6.4.5 | SG0V10060Y | `Singularity.starSubdivisionIsFan` | partial |
 | Proposition 6.4.6 | SG0V10060Z | `Singularity.Toric.mem_newtonPolyhedron_iff`, `Singularity.Toric.mem_integralClosure_monomialIdeal_iff` | partial |
 | Theorem 6.5.3 | SG0V100612 | `Singularity.RegularSubdivisionExists`, `Singularity.regularSubdivisionExists` | proved |
@@ -303,7 +303,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Corollary 17.6.4 | SG0V10170T | `Singularity.RankOneMonomializationOver`, `Singularity.Monomialization.MonomializationInputs`, `Singularity.Monomialization.monomialization_of_finiteType_over_perfect` | partial |
 | Lemma 18.2.3 | SG0V101803 | `Singularity.map_eq_C_of_perfectRing` | proved |
 | Theorem 18.2.4 | SG0V101804 | `Singularity.IsPBasisSet.existsUnique_ringHom_mvPowerSeries` | proved |
-| Corollary 18.2.6 | SG0V101806 | `Singularity.IsRingPBasis.taylor_comp`, `Singularity.IsRingPBasis.coeff_taylor_coeff_taylor`, `Singularity.HasseSchmidtMap.isIterative_of_isRingPBasis`, `Singularity.IsRingPBasis.coeff_single_taylor`, `Singularity.IsRingPBasis.derivation`, `Singularity.IsRingPBasis.derivation_coord`, `Singularity.IsRingPBasis.kaehlerBasis` | partial |
+| Corollary 18.2.6 | SG0V101806 | `Singularity.IsRingPBasis.taylor_comp`, `Singularity.HasseSchmidtMap.isIterative_of_isRingPBasis`, `Singularity.IsRingPBasis.coeff_single_taylor_eq_derivationBasis` | proved |
 | Lemma 18.3.3 | SG0V101809 | `Singularity.HasseSchmidtMap.isIsometricAt_iff` | proved |
 | Lemma 18.3.5 | SG0V10180B | `Singularity.HasseSchmidtMap.isApproxFlow_radius_iff` | proved |
 | Proposition 18.3.6 | SG0V10180C | `Singularity.HasseSchmidtMap.IsIsometricAt.gaussNorm_eq`, `Singularity.HasseSchmidtMap.IsIsometricAt.gaussNorm_extendCoeffwise_eq`, `Singularity.HasseSchmidtMap.gaussNorm_sub_C_lt`, `Singularity.HasseSchmidtMap.IsIsometricAt.approxFlow_groupLaw_iff` | proved |
@@ -407,7 +407,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 15 | 16 | 16 | 0 | 0 | 0 | 0 |
 | 16 | 12 | 12 | 0 | 0 | 0 | 0 |
 | 17 | 23 | 17 | 1 | 5 | 0 | 0 |
-| 18 | 13 | 11 | 0 | 2 | 0 | 0 |
+| 18 | 13 | 12 | 0 | 1 | 0 | 0 |
 | 19 | 10 | 7 | 0 | 2 | 0 | 1 |
 | 20 | 16 | 10 | 4 | 2 | 0 | 0 |
 | 21 | 5 | 3 | 2 | 0 | 0 | 0 |
@@ -415,7 +415,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 23 | 15 | 7 | 6 | 2 | 0 | 0 |
 | 24 | 11 | 3 | 0 | 1 | 4 | 3 |
 | 25 | 3 | 1 | 1 | 1 | 0 | 0 |
-| all | 369 | 212 | 60 | 70 | 19 | 8 |
+| all | 369 | 213 | 60 | 69 | 19 | 8 |
 
 []{#v10-app-d-named-hypotheses}**Table D.1.3 (named hypotheses).**
 

@@ -107,9 +107,9 @@ $$\theta_{b,\lambda}(g) = \sum_{m \ge 0}\lambda^mD_B^{(me_b)}(g)\,t^m.$$
 
 (c) The coefficient of $X_b$ in $T_B$ is the derivation $\partial_b$, and $(\partial_b)_{b \in B}$ is the basis of $\operatorname{Der}(K)$ dual to $B$.
 
-Node: SG0V101806 · Lean: none
+Node: SG0V101806 · Lean: in parts, below
 
-Lean: (a) is `Singularity.IsRingPBasis.taylor_comp`, in the binomial form `Singularity.IsRingPBasis.coeff_taylor_coeff_taylor`, (b) is `Singularity.HasseSchmidtMap.isIterative_of_isRingPBasis`, and the first half of (c) is `Singularity.IsRingPBasis.coeff_single_taylor`. The derivations $\partial_b$ are `Singularity.IsRingPBasis.derivation`, dual to $B$ by `Singularity.IsRingPBasis.derivation_coord`, and the $db$ form a basis of the differentials of $K$ by `Singularity.IsRingPBasis.kaehlerBasis`; that the $\partial_b$ form a basis of the derivations of $K$ is not stated in Lean.
+Lean: (a) is `Singularity.IsRingPBasis.taylor_comp`, in the binomial form `Singularity.IsRingPBasis.coeff_taylor_coeff_taylor`, (b) is `Singularity.HasseSchmidtMap.isIterative_of_isRingPBasis`, and (c) is `Singularity.IsRingPBasis.coeff_single_taylor_eq_derivationBasis`. The basis of the derivations of $K$ is `Singularity.IsRingPBasis.derivationBasis`, the dual of the basis $(db)$ of the differentials, `Singularity.IsRingPBasis.kaehlerBasis`; its member at $b$ is $\partial_b$ by `Singularity.IsRingPBasis.derivationBasis_apply`, and it is dual to $B$ by `Singularity.IsRingPBasis.derivationBasis_repr`.
 
 *Proof.* (a) Both sides are ring maps $K \to K[[X, Y]]$ with constant term the identity: the left side is $T_B$ followed by the coefficientwise extension of $T_B$, the right side is $T_B$ followed by the substitution $X \mapsto X + Y$. Both send $b \in B$ to $b + X_b + Y_b$, the left side because $T_B^{(Y)}(b + X_b) = b + Y_b + X_b$. By the uniqueness in Theorem 18.2.4, with $2|B|$ variables, they are equal. The coefficient of $X^IY^J$ is $D_B^{(J)}D_B^{(I)}(g)$ on the left and $\binom{I + J}{I}D_B^{(I+J)}(g)$ on the right. This is Theorem 3.3.5(b).
 
