@@ -27,7 +27,7 @@ The first proposition is the reduction itself. We call its output the trivial fr
 **Proposition 8.2.2 (the trivial frame of a pair).** Let $(X, B)$ be a pair over $k$. Let $\nu \colon \tilde X \to X$ be the normalization, $\pi = \mathcal I_B \mathcal O_{\tilde X}$, and $\rho \colon X_1 = \operatorname{Bl}^\nu_\pi \tilde X \to \tilde X$ the normalized blowup of $\pi$. Then:
 
 1. $\nu$ is finite, $\tilde X$ is the disjoint union of finitely many normal integral separated schemes of finite type over $k$, one for each irreducible component of $X$, and $\nu$ is an isomorphism over $X \smallsetminus B$;
-2. $\rho$ is projective over every affine open subset of $\tilde X$ (Proposition 6.1.4(1) and A.2.3), in particular proper, $\pi\mathcal O_{X_1}$ is invertible, and $\rho$ is an isomorphism over $\tilde X \smallsetminus V(\pi)$;
+2. $\rho$ is projective over every affine open subset of $\tilde X$ (Proposition 6.1.4(1) and (A.2.3)), in particular proper, $\pi\mathcal O_{X_1}$ is invertible, and $\rho$ is an isomorphism over $\tilde X \smallsetminus V(\pi)$;
 3. $\nu \circ \rho$ maps $X_1 \smallsetminus V(\pi\mathcal O_{X_1})$ isomorphically onto $X \smallsetminus B$, which is regular;
 4. every connected component $Y$ of $X_1$ is integral, and $(Y, \pi\mathcal O_Y)$ is a boundary pair with invertible boundary ideal and $\dim Y \le \dim X$.
 
