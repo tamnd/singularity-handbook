@@ -176,6 +176,8 @@ The distances are explicit. For $\zeta = 1$, $|y - c_N| = e^{-q_{N+1}}$. For $\z
 $$y - \sum_{m \le N}\zeta_m^{-1}x^{q_m} = \sum_{j \le m \le N}(1 - \zeta_m^{-1})x^{q_m} + \sum_{m > N}x^{q_m}$$
 has leading term $(1 - \zeta_j^{-1})x^{q_j}$, with $1 - \zeta_j^{-1} \ne 0$ in $\kappa$, so its absolute value is $e^{-q_{j(\zeta)}} \ge e^{-q_N} > e^{-q_{N+1}}$. So in Step 5 the set $S$ consists of $\zeta = 1$ alone, $m = 1$, and $|\theta_1g_N| = e^{q_{N+1}}|g_N|$, which tends to $e|g_N|$ without reaching it. This is exactly the computation of Example 18.3.9, Step 4: the polynomials $G_N$ written down there are the minimal polynomials that Step 5 uses.
 
+Lean: for $\kappa$ algebraically closed and primes $\ell_m$ nonzero in $k$, the hypotheses of Theorem 19.2.6 for this point, with $M = k(x)$ and $\rho = e^{-1}$, are `Singularity.CorankOne.tameCoordinate_hypotheses`, and Step 5 at $\alpha = c_N$, where $S$ is $c_N$ alone, $m = 1$ and $|g_N| = |y - c_N||\theta_1g_N|$, is `Singularity.CorankOne.exists_valuation_eq_mul_coeff_one`. For F-finite $k$ the conclusion, that $\theta$ is an approximate additive flow of radius $e^{-1}$, is `Singularity.CorankOne.translation_isApproximateAdditiveFlow`. The product form of $G_N$ over the roots of unity is not in Lean.
+
 **Example 19.2.8 (the invariants of the corank one point).** Keep the notation of Example 19.2.7, and write value groups additively, $v = -\log|\cdot|$. Let
 $$G = \sum_{m \ge 1}\tfrac{1}{\ell_m}\mathbb Z \subseteq \mathbb Q,$$
 the group of rationals $a/b$ with $b$ a product of distinct primes different from $p$. We show $\Gamma_v = G$, and then compute the Frobenius numbers.

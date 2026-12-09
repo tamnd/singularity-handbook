@@ -36,9 +36,9 @@ Lean: only the consequence for schemes, that the singular locus and the snc cond
 
 **A.6.4 (reducedness and dimension under field extension).** Let $E \subseteq K$ be fields. If $A$ is a reduced $E$-algebra and $K/E$ is separable, then $A \otimes_EK$ is reduced. If $A$ is a finitely generated $E$-algebra, then $\dim(A \otimes_EK) = \dim A$.
 
-Node: SG0V10A604 · Lean: none
+Node: SG0V10A604 · Lean: in parts, below
 
-Lean: the two claims are stated as the named inputs `Singularity.ReducedBaseChangeSeparable` and `Singularity.KrullDimBaseChangeField`.
+Lean: the two claims are stated as the named inputs `Singularity.ReducedBaseChangeSeparable` and `Singularity.KrullDimBaseChangeField`. The second, $\dim(A \otimes_EK) = \dim A$, is proved as `Singularity.krullDimBaseChangeField_holds`, by Noether normalization through `Singularity.ringKrullDim_tensorProduct_eq`. The first, reducedness under a separable extension, is not proved in Lean.
 
 *Reference:* [Stacks, Tag 030U] and [Stacks, Tag 00P3]. *Used in:* Proposition 23.1.3 and Theorem 23.1.4; Sections 23.1 and 23.3.
 

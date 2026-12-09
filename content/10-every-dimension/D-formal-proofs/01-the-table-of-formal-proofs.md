@@ -157,28 +157,28 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Lemma 8.2.4 | SG0V10080B | `Singularity.IsBoundaryPair.blowup`, `Singularity.IsBlowup.isRegularScheme_iff`, `Singularity.IsBoundaryPair.exists_linkPoint_centre` | proved |
 | Lemma 8.4.4 | SG0V10080K | `Singularity.LinkFrame.torusValuation_gauss` | proved |
 | Lemma 8.4.5 | SG0V10080M | `Singularity.LinkFrame.levelFibre_eq_singleton` | proved |
-| Lemma 8.4.7 | SG0V10080Q | `Singularity.LinkFrame.exists_isStable_stalkIso_chartRing`, `Singularity.LinkFrame.exists_isStable_controlsAt_chartRing` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
-| Proposition 8.4.8 | SG0V10080R | `Singularity.LinkFrame.exists_controlsAt_of_hasLM`, `Singularity.LinkFrame.chartNearFibreAt_of_hasLM` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
+| Lemma 8.4.7 | SG0V10080Q | `Singularity.LinkFrame.exists_isStable_stalkIso_chartRing`, `Singularity.LinkFrame.exists_isStable_controlsAt_chartRing` | proved |
+| Proposition 8.4.8 | SG0V10080R | `Singularity.LinkFrame.exists_controlsAt_of_hasLM`, `Singularity.LinkFrame.chartNearFibreAt_of_hasLM` | proved |
 | Theorem 8.5.1 | SG0V10080N | `Singularity.ReductionFFiniteInDim`, `Singularity.oneBlowup_of_propertyRAt` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
 | Corollary 8.5.2 | SG0V10080P | `Singularity.exists_isStrongResolution_of_statements`, `Singularity.oneBlowup_of_statements`, `Singularity.OneBlowup.OneBlowupInputs`, `Singularity.linkPatchingInDim_of_statements` | partial |
 | Proposition 9.1.2 | SG0V100902 | `Singularity.isOpen_logRegularLocus`, `Singularity.KatoChartNear`, `Singularity.KatoLogRefinement` | partial |
 | Theorem 9.1.4 | SG0V100904 | `Singularity.existsUnique_isLogTaylorMap_stalk` | proved |
 | Lemma 9.1.5 | SG0V100905 | `Singularity.taylorCoeffIdeal_eq_span_generators` | proved |
-| Lemma 9.1.6 | SG0V100906 | `Singularity.taylorCoeffIdeal_eq_of_isLogTaylorMap`, `Singularity.KatoBoundarySections`, `Singularity.taylorCoeffIdeal_taylorCoeffIdeal`, `Singularity.eq_span_mono_of_taylorCoeffIdeal_le`, `Singularity.taylorCoeffIdeal_eq_span_mono_of_hasLogLifting`, `Singularity.hasLogLifting_stalk`, `Singularity.taylorCoeffIdeal_eq_span_mono` | partial |
-| Lemma 9.1.8 | SG0V100907 | `Singularity.KatoBoundarySections` | stated |
-| Proposition 9.2.2 | SG0V100909 | `Singularity.GaussChoice.gaussBeth_eq` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
-| Proposition 9.2.4 | SG0V10090B | `Singularity.GaussPointOnLink.controlsAt_iff_exists` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
-| Proposition 9.2.5 | SG0V10090C | `Singularity.GaussPointOnLink.controlsAt_mul_iff` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
-| Lemma 9.3.1 | SG0V10090D | `Singularity.controlsAt_of_pullbackIdealAt_eq_span` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
+| Lemma 9.1.6 | SG0V100906 | `Singularity.taylorCoeffIdeal_eq_of_isLogTaylorMap`, `Singularity.taylorCoeffIdeal_taylorCoeffIdeal`, `Singularity.eq_span_mono_of_taylorCoeffIdeal_le`, `Singularity.taylorCoeffIdeal_eq_span_mono_of_hasLogLifting`, `Singularity.hasLogLifting_stalk`, `Singularity.taylorCoeffIdeal_eq_span_mono` | partial |
+| Lemma 9.1.8 | SG0V100907 | `Singularity.LogChart.exists_eq_unit_mul_mono`, `Singularity.LogChart.eq_of_unit_mul_mono_eq`, `Singularity.LogChart.exists_isInteriorElement_of_eq_span` | proved |
+| Proposition 9.2.2 | SG0V100909 | `Singularity.GaussChoice.gaussBeth_eq` | proved |
+| Proposition 9.2.4 | SG0V10090B | `Singularity.GaussPointOnLink.controlsAt_iff_exists` | proved |
+| Proposition 9.2.5 | SG0V10090C | `Singularity.GaussPointOnLink.controlsAt_mul_iff` | proved |
+| Lemma 9.3.1 | SG0V10090D | `Singularity.controlsAt_of_pullbackIdealAt_eq_span` | proved |
 | Proposition 9.3.3 | SG0V10090F | `Singularity.controlsAt_of_isLogRefinement` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
 | Proposition 9.3.5 | SG0V10090G | `Singularity.exists_step_taylorIdeal`, `Singularity.exists_isLogRefinement_step` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
-| Lemma 9.3.6 | SG0V10090H | `Singularity.taylorCoeffIdeal_map_le_of_finiteType` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
-| Proposition 9.3.7 | SG0V10090R | `Singularity.KatoBoundarySections`, `Singularity.KatoLogRefinement`, `Singularity.KatoChartNear`, `Singularity.controlsAt_trans_of_finiteType` | partial |
+| Lemma 9.3.6 | SG0V10090H | `Singularity.taylorCoeffIdeal_map_le_of_finiteType` | proved |
+| Proposition 9.3.7 | SG0V10090R | `Singularity.KatoLogRefinement`, `Singularity.KatoChartNear`, `Singularity.controlsAt_trans_of_finiteType` | partial |
 | Proposition 9.3.8 | SG0V10090J | `Singularity.exists_commonLogRefinement` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
 | Proposition 9.4.2 | SG0V10090M | `Singularity.isOpen_logRegularLocus_comap`, `Singularity.validLocus_eq_setOf_liesOver`, `Singularity.isClosed_validLocus`, `Singularity.validLocus_top_threeLines`, `Singularity.planePoint_zero_mem_validLocus`, `Singularity.planePoint_zero_notMem_interior_validLocus`, `Singularity.not_isOpen_validLocus_top_threeLines` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
 | Lemma 9.4.3 | SG0V10090N | `Singularity.isOpen_setOf_liesOver_idealNorm_lt_one` | proved |
-| Lemma 9.4.4 | SG0V10090P | `Singularity.setOf_liesOver_centre_mem_subset_interior_visibleSet` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
-| Proposition 9.4.5 | SG0V10090Q | `Singularity.GaussPointOnLink.visibleSet_eq_of_idealNorm_eq` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
+| Lemma 9.4.4 | SG0V10090P | `Singularity.setOf_liesOver_centre_mem_subset_interior_visibleSet` | proved |
+| Proposition 9.4.5 | SG0V10090Q | `Singularity.GaussPointOnLink.visibleSet_eq_of_idealNorm_eq` | proved |
 | Lemma 10.1.3 | SG0V101003 | `Singularity.Patching.PatchingSystem.mt_trans` | proved |
 | Lemma 10.1.5 | SG0V101005 | `Singularity.Patching.PatchingSystem.plSubmodule`, `Singularity.Patching.PatchingSystem.max_mem_plSubmodule`, `Singularity.Patching.PatchingSystem.min_mem_plSubmodule`, `Singularity.Patching.PatchingSystem.continuous_of_mem_plSubmodule`, `Singularity.Patching.PatchingSystem.const_mem_plSubmodule`, `Singularity.Patching.PatchingSystem.PLFun.eval_add`, `Singularity.Patching.PatchingSystem.PLFun.eval_smul`, `Singularity.Patching.PatchingSystem.PLFun.eval_negate`, `Singularity.Patching.PatchingSystem.PLFun.eval_sup`, `Singularity.Patching.PatchingSystem.PLFun.eval_inf`, `Singularity.Patching.PatchingSystem.PLFun.eval_const`, `Singularity.Patching.PatchingSystem.visPL_add`, `Singularity.Patching.PatchingSystem.visPL_smul`, `Singularity.Patching.PatchingSystem.visPL_negate`, `Singularity.Patching.PatchingSystem.visPL_sup`, `Singularity.Patching.PatchingSystem.visPL_inf`, `Singularity.Patching.PatchingSystem.val_subset_visPL_const` | proved |
 | Theorem 10.2.1 | SG0V10100A | `Singularity.Patching.AbstractPatchingTheorem`, `Singularity.Patching.abstractPatchingTheorem` | proved |
@@ -200,7 +200,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Lemma 11.2.1 | SG0V10110C | `Singularity.lex_induction` | proved |
 | Proposition 11.2.3 | SG0V10110E | `Singularity.LinkFrame.CubeFrame.n_eq`, `Singularity.LinkFrame.CubeFrame.j_eq`, `Singularity.LinkFrame.n_roundFrame`, `Singularity.LinkFrame.j_roundFrame`, `Singularity.LinkFrame.mu_lt_of_mem_roundClass`, `Singularity.LinkFrame.mu_lt_of_mem_closureClass`, `Singularity.LinkFrame.ClosureFrame`, `Singularity.LinkFrame.ClosureFrame.n_le`, `Singularity.LinkFrame.ClosureFrame.n_add_j_lt`, `Singularity.LinkFrame.ClosureFrame.j_le` | partial |
 | Theorem 11.2.4 | SG0V10110F | `Singularity.GlobalROfPropertyRAtFFiniteInDim`, `Singularity.hasGlobalR_of_hasPropertyRAt` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
-| Proposition 11.3.2 | SG0V10110J | `Singularity.GaussPointOnLink`, `Singularity.LinkFrame.CubeFrame.gaussPoint_mem_cubeLink`, `Singularity.LinkFrame.CubeFrame.idealNorm_le_gaussBeth`, `Singularity.LinkFrame.CubeFrame.controlsAt_iff_gaussBeth`, `Singularity.LinkFrame.CubeFrame.Restricts.isStable`, `Singularity.GaussPointOnLink.ofFiniteType`, `Singularity.KatoBoundarySections`, `Singularity.LinkFrame.framePatchingSystemOf`, `Singularity.LinkFrame.framePatchingSystem`, `Singularity.LinkFrame.frameGaussPoints`, `Singularity.LinkFrame.CubeFrame.gaussPointOnLink`, `Singularity.TaylorValueTransfer`, `Singularity.LinkFrame.CubeControlBaseChange`, `Singularity.LinkFrame.frameVis_res` | partial |
+| Proposition 11.3.2 | SG0V10110J | `Singularity.GaussPointOnLink`, `Singularity.LinkFrame.CubeFrame.gaussPoint_mem_cubeLink`, `Singularity.LinkFrame.CubeFrame.idealNorm_le_gaussBeth`, `Singularity.LinkFrame.CubeFrame.controlsAt_iff_gaussBeth`, `Singularity.LinkFrame.CubeFrame.Restricts.isStable`, `Singularity.GaussPointOnLink.ofFiniteType`, `Singularity.LinkFrame.framePatchingSystemOf`, `Singularity.LinkFrame.framePatchingSystem`, `Singularity.LinkFrame.frameGaussPoints`, `Singularity.LinkFrame.CubeFrame.gaussPointOnLink`, `Singularity.TaylorValueTransfer`, `Singularity.LinkFrame.CubeControlBaseChange`, `Singularity.LinkFrame.frameVis_res` | partial |
 | Proposition 11.3.3 | SG0V10110K | `Singularity.LinkFrame.FrameSystem.rationalRank_le_max` | proved |
 | Proposition 11.3.6 | SG0V10110P | `Singularity.LinkFrame.FrameSystem.hasGlobalR` | proved |
 | Proposition 11.4.1 | SG0V10110Q | `Singularity.LinkFrame.FrameSystem.localBoxAt_of_hasPropertyRAt`, `Singularity.LinkFrame.FrameSystem.chartsNearFibreAt_of_hasPropertyRAt` | proved |
@@ -397,8 +397,8 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 5 | 15 | 11 | 2 | 1 | 1 | 0 |
 | 6 | 27 | 10 | 0 | 14 | 1 | 2 |
 | 7 | 24 | 19 | 0 | 2 | 3 | 0 |
-| 8 | 13 | 6 | 3 | 4 | 0 | 0 |
-| 9 | 18 | 3 | 11 | 3 | 1 | 0 |
+| 8 | 13 | 8 | 1 | 4 | 0 | 0 |
+| 9 | 18 | 11 | 4 | 3 | 0 | 0 |
 | 10 | 14 | 14 | 0 | 0 | 0 | 0 |
 | 11 | 11 | 7 | 1 | 3 | 0 | 0 |
 | 12 | 11 | 6 | 3 | 1 | 1 | 0 |
@@ -415,15 +415,15 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 23 | 15 | 7 | 6 | 2 | 0 | 0 |
 | 24 | 11 | 3 | 0 | 1 | 4 | 3 |
 | 25 | 3 | 1 | 1 | 1 | 0 | 0 |
-| all | 369 | 220 | 61 | 61 | 19 | 8 |
+| all | 369 | 230 | 52 | 61 | 18 | 8 |
 
 []{#v10-app-d-named-hypotheses}**Table D.1.3 (named hypotheses).**
 
 | Result | Hypotheses |
 |---|---|
-| Theorem 1.6.4 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Lemma 9.1.8, Proposition 9.1.2, Theorem 12.1.3 |
-| Corollary 1.6.5 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Lemma 9.1.8, Proposition 9.1.2, Theorem 12.1.3 |
-| Theorem 1.6.6 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Lemma 9.1.8, Proposition 9.1.2, Theorem 12.1.3, A.6.1, A.6.3, A.6.4, A.6.5 |
+| Theorem 1.6.4 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Proposition 9.1.2, Theorem 12.1.3 |
+| Corollary 1.6.5 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Proposition 9.1.2, Theorem 12.1.3 |
+| Theorem 1.6.6 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Proposition 9.1.2, Theorem 12.1.3, A.6.1, A.6.3, A.6.5 |
 | Theorem 4.4.4 | Theorem 4.5.3 |
 | Corollary 4.5.4 | Theorem 4.5.3 |
 | Corollary 4.5.5 | Theorem 4.5.3 |
@@ -433,24 +433,15 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 4.7.5 | Theorem 4.5.3 |
 | Theorem 5.2.5 | Theorem 5.2.4, A.4.14, A.4.8 |
 | Theorem 5.3.7 | Theorem 5.2.4, A.4.8 |
-| Lemma 8.4.7 | Lemma 9.1.8 |
-| Proposition 8.4.8 | Lemma 9.1.8 |
 | Theorem 8.5.1 | Statement P (open), Theorem 12.3.1 |
-| Proposition 9.2.2 | Lemma 9.1.8 |
-| Proposition 9.2.4 | Lemma 9.1.8 |
-| Proposition 9.2.5 | Lemma 9.1.8 |
-| Lemma 9.3.1 | Lemma 9.1.8 |
-| Proposition 9.3.3 | Lemma 9.1.8, Proposition 9.1.2 |
-| Proposition 9.3.5 | Lemma 9.1.8, A.3.2, Proposition 9.1.2 |
-| Lemma 9.3.6 | Lemma 9.1.8 |
-| Proposition 9.3.8 | Lemma 9.1.8, A.3.2, Proposition 9.1.2 |
+| Proposition 9.3.3 | Proposition 9.1.2 |
+| Proposition 9.3.5 | A.3.2, Proposition 9.1.2 |
+| Proposition 9.3.8 | A.3.2, Proposition 9.1.2 |
 | Proposition 9.4.2 | A.3.2 |
-| Lemma 9.4.4 | Lemma 9.1.8 |
-| Proposition 9.4.5 | Lemma 9.1.8 |
 | Theorem 11.2.4 | Statement P (open) |
 | Proposition 12.1.4 | Theorem 12.1.3 |
 | Proposition 12.2.6 | Lemma 12.2.2 |
-| Theorem 12.3.1 | A.3.2, Lemma 9.1.8, Proposition 9.1.2, Theorem 12.1.3 |
+| Theorem 12.3.1 | A.3.2, Proposition 9.1.2, Theorem 12.1.3 |
 | Corollary 13.1.12 | Theorem 5.2.4, A.4.14 |
 | Corollary 13.4.4 | Theorem 13.4.3 |
 | Theorem 13.4.5 | Theorem 13.4.3 |
@@ -465,20 +456,20 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 20.4.5 | Theorem 13.4.3 |
 | Corollary 21.1.5 | Statement C (open) |
 | Lemma 21.1.7 | Proposition 20.2.4 |
-| Theorem 22.1.1 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Lemma 9.1.8, Proposition 9.1.2, Theorem 12.1.3 |
-| Theorem 22.1.3 | Statement 16.5.6 (open), Statement 16.6.4 (open), Statement 17.2.9 (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Lemma 9.1.8, Proposition 9.1.2, Theorem 12.1.3, Theorem 13.4.3, Theorem 5.2.4, A.4.14 |
-| Theorem 22.1.4 | Statement 16.5.6 (open), Statement 16.6.4 (open), Statement 17.2.9 (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Lemma 9.1.8, Proposition 9.1.2, Theorem 12.1.3, Theorem 13.4.3, Theorem 5.2.4, A.4.14 |
-| Corollary 22.2.1 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Lemma 9.1.8, Proposition 9.1.2, Theorem 12.1.3 |
-| Corollary 22.2.2 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Lemma 9.1.8, Proposition 9.1.2, Theorem 12.1.3 |
-| Corollary 22.2.3 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Lemma 9.1.8, Proposition 9.1.2, Theorem 12.1.3 |
-| Corollary 22.2.5 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Lemma 9.1.8, Proposition 9.1.2, Theorem 12.1.3 |
+| Theorem 22.1.1 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Proposition 9.1.2, Theorem 12.1.3 |
+| Theorem 22.1.3 | Statement 16.5.6 (open), Statement 16.6.4 (open), Statement 17.2.9 (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Proposition 9.1.2, Theorem 12.1.3, Theorem 13.4.3, Theorem 5.2.4, A.4.14 |
+| Theorem 22.1.4 | Statement 16.5.6 (open), Statement 16.6.4 (open), Statement 17.2.9 (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Proposition 9.1.2, Theorem 12.1.3, Theorem 13.4.3, Theorem 5.2.4, A.4.14 |
+| Corollary 22.2.1 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Proposition 9.1.2, Theorem 12.1.3 |
+| Corollary 22.2.2 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Proposition 9.1.2, Theorem 12.1.3 |
+| Corollary 22.2.3 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Proposition 9.1.2, Theorem 12.1.3 |
+| Corollary 22.2.5 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Proposition 9.1.2, Theorem 12.1.3 |
 | Proposition 22.3.2 | A.7.1, A.7.2 |
 | Proposition 22.3.4 | A.7.1, A.7.2, Theorem 13.4.3, Theorem 5.2.4, A.4.14 |
 | Corollary 22.3.5 | A.7.1, A.7.2, Theorem 13.4.3 |
-| Proposition 23.1.3 | A.6.1, A.6.4 |
+| Proposition 23.1.3 | A.6.1 |
 | Theorem 23.1.4 | A.6.3, A.6.4, A.6.5 |
-| Theorem 23.2.2 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Lemma 9.1.8, Proposition 9.1.2, Theorem 12.1.3, A.6.1, A.6.3, A.6.4, A.6.5 |
-| Proposition 23.3.2 | A.6.1, A.6.3, A.6.4, A.6.5 |
-| Proposition 23.3.5 | A.6.4, A.6.8, A.6.9 |
-| Theorem 23.3.7 | A.6.1, A.6.3, A.6.4, A.6.5 |
-| Corollary 25.1.1 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Lemma 9.1.8, Proposition 9.1.2, Theorem 12.1.3, A.2.7 |
+| Theorem 23.2.2 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Proposition 9.1.2, Theorem 12.1.3, A.6.1, A.6.3, A.6.5 |
+| Proposition 23.3.2 | A.6.1, A.6.3, A.6.5 |
+| Proposition 23.3.5 | A.6.8, A.6.9 |
+| Theorem 23.3.7 | A.6.1, A.6.3, A.6.5 |
+| Corollary 25.1.1 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Proposition 9.1.2, Theorem 12.1.3, A.2.7 |
