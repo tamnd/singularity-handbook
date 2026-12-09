@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.65] - 2026-12-09
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.70. Lemma 3.2.6, Theorem 3.2.7, Propositions 6.2.5 and 25.2.5, Corollary 6.2.7, Lemma 7.4.2 and Lemmas 11.1.11, 14.1.2 and 14.2.4 are proved in parts, Lemma 14.2.3 and Corollary 8.1.6 are proved, and Proposition 23.1.3 and Theorem 23.1.4 are proved from named hypotheses, the cited inputs of Appendix A.6. Appendix A.1.16 is proved, so the frames chapter has one fewer named input. Theorems 1.3.5, 1.5.9 and 6.1.3, Proposition 4.2.5 and Theorem 6.5.6 get Lean lines and are partial, and Theorems 3.5.3, 7.2.3 and 8.2.4 and several examples get new Lean lines.
+
 ## [0.15.64] - 2026-12-09
 
 ### Changed
