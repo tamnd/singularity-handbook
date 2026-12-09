@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.111] - 2026-12-10
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.124. Theorem 4.3.3 is proved in Lean in rank one over any field of characteristic p with separable residue field, as Remark 13.4.6 now notes; the theorem itself stays stated. Appendix A.1.19 is proved in Lean in characteristic p, and the note highlights that characteristic zero and mixed characteristic are not yet in Lean. Part (7) of Example 7.5.6 is now in Lean at both endpoints. Appendix D still counts 298 of the 369 results as proved, 43 as proved from named hypotheses, 10 as partial and 18 as stated.
+
 ## [0.15.110] - 2026-12-10
 
 ### Changed
