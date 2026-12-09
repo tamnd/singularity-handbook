@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.119] - 2026-12-10
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.133 and v0.11.134. Theorem 4.3.3 and Theorem 24.6.2, local uniformization of Abhyankar valuations, are proved in every characteristic. Proposition 9.1.2(c) is proved in characteristic p, and the proposition stays partial on A.3.2. Propositions 22.3.2 and 22.3.4 and Corollary 22.3.5 no longer take A.7.2(a) as a hypothesis and stay proved from A.7.1. Appendix D now counts 302 of the 369 results as proved, 43 as proved from named hypotheses, 8 as partial and 16 as stated.
+
 ## [0.15.118] - 2026-12-10
 
 ### Changed
