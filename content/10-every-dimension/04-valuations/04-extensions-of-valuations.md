@@ -22,7 +22,7 @@ Lean: `Singularity.Monomialization.ramificationIndex` and `Singularity.Monomiali
 
 *Example.* Let $K = k((x))$ with the $x$-adic valuation and $L = k((x^{1/m}))$ with the $x^{1/m}$-adic valuation $w$, normalized so that $w(x) = 1$. Then $\Gamma_w = \frac1m\mathbb Z$ and $\Gamma_v = \mathbb Z$, so $e = m$, and both residue fields are $k$, so $f = 1$. Here $[L : K] = m = ef$.
 
-*Non-example.* For an infinite algebraic extension $e$ and $f$ need not be finite. In E3, the perfect hull $L = \bigcup_mk(x^{1/p^m})$ of $k(x)$ with the extension of the $x$-adic valuation has value group $\mathbb Z[1/p]$, so $\Gamma_w/\Gamma_v = \mathbb Z[1/p]/\mathbb Z$ is infinite, while $f = 1$. For finite extensions, Step 1 of the proof of Theorem 4.3.2 gives $ef \le [L : K]$.
+*Non-example.* For an infinite algebraic extension $e$ and $f$ need not be finite. In E3 (Example 2.6.3), the perfect hull $L = \bigcup_mk(x^{1/p^m})$ of $k(x)$ with the extension of the $x$-adic valuation has value group $\mathbb Z[1/p]$, so $\Gamma_w/\Gamma_v = \mathbb Z[1/p]/\mathbb Z$ is infinite, while $f = 1$. For finite extensions, Step 1 of the proof of Theorem 4.3.2 gives $ef \le [L : K]$.
 
 ### The defect
 
@@ -110,4 +110,4 @@ Lean: `Singularity.Monomialization.exists_forall_valuation_sub_le_of_isDefectles
 $$w(a - c) = \min\bigl(v(c_{11} - c), w(a')\bigr) \le w(a') = w(a - c_{11}).$$
 So $c_{11}$ is a best approximation. $\square$
 
-The contrapositive is how defect is detected in practice: if some $a \in L$ is approximated from $K$ with values that have no maximum, then $L/K$ has nontrivial defect. In Example 4.4.6 the values $w(\eta - \psi_N) = (N + 1)!$ are unbounded, and the defect is $p$. In E3 the values $w(\vartheta - c)$, $c \in L^h$, approach $0$ from below without reaching it; Section 4.7 uses exactly this to show that the defect of E3 is $p$.
+The contrapositive is how defect is detected in practice: if some $a \in L$ is approximated from $K$ with values that have no maximum, then $L/K$ has nontrivial defect. In Example 4.4.6 the values $w(\eta - \psi_N) = (N + 1)!$ are unbounded, and the defect is $p$. In E3, with $\vartheta$ a root of $T^p - T - x^{-1}$ (Example 2.6.3), the values $w(\vartheta - c)$, $c \in L^h$, approach $0$ from below without reaching it; Section 4.7 uses exactly this to show that the defect of E3 is $p$.

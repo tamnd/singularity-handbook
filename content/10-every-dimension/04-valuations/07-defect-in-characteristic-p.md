@@ -146,4 +146,4 @@ For $c \in k(a_{i-1})$ the value $w(c - c_i)$ lies in $\frac1{p^{i-1}}\mathbb Z 
 
 Take $b = t$. Then $(p - 1)v(t) + w(\eta) = p - 1 - \frac1p > 0$, so it lies above $p \cdot 0^- = 0^-$. Theorem 4.7.3(c) applies: a root $\vartheta$ of
 $$T^p - T - (\eta/t)^p = T^p - T - t^{-p-1}$$
-generates a dependent Artin-Schreier defect extension of $K^h$, with $w(\vartheta) = -1 - \frac1p$ and $\operatorname{dist}(\vartheta, K^h) = 0^- - 1 = (-1)^-$. The defect generator is approximated from $K^h$ only up to values below $-1$, and the best approximation to it is the purely inseparable element $\eta/t$.
+generates a dependent Artin-Schreier defect extension of $K^h$, with $w(\vartheta) = -1 - \frac1p$ and $\operatorname{dist}(\vartheta, K^h) = 0^- - 1 = (-1)^-$. The defect generator is approximated from $K^h$ only up to values below $-1$, and the purely inseparable element $\eta/t$ is closer to it than every element of $K^h$.
