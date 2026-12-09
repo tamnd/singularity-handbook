@@ -125,7 +125,7 @@ Then some $r \in M_S$ has $K \cap \{\psi \le c\} \subseteq \mathrm{Mt}^\circ(r, 
 $$C \cap \{\theta \le f_0\} \subseteq \mathrm{Val}^\circ(s), \qquad C \cap \{\theta \ge f\} \subseteq \mathrm{Val}^\circ(t), \qquad C \cap \{\theta = f\} \subseteq \mathrm{Mt}^\circ(s, t).$$
 Then some $r \in M_S$ has $C \cap \{\theta \le f\} \subseteq \mathrm{Mt}^\circ(r, s)$ and $C \cap \{\theta \ge f\} \subseteq \mathrm{Mt}^\circ(r, t)$.
 
-Node: SG0V10100G · Lean: `Singularity.Patching.PatchingSystem.glue_interior`
+Node: SG0V10100G · Lean: `Singularity.Patching.PatchingSystem.glue_interior_of`
 
 Lean: part (b) is `Singularity.Patching.PatchingSystem.glue_collar`.
 

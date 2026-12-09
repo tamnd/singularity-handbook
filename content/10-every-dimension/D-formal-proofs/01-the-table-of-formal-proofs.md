@@ -48,7 +48,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Lemma 3.2.11 | SG0V10030D | `Singularity.IsRingPBasis.existsUnique_lift` | partial |
 | Theorem 3.3.4 | SG0V10030H | `Singularity.IsPBasis.kaehlerBasis`, `Singularity.IsPBasis.derivationEquiv`, `Singularity.IsPBasis.existsUnique_derivation`, `Singularity.IsPBasis.finrank_kaehlerDifferential`, `Singularity.IsPBasis.pDegree_eq_finrank_kaehlerDifferential`, `Singularity.isPIndependent_iff_linearIndependent_kaehlerD`, `Singularity.isPBasis_iff_kaehlerD`, `Singularity.isPIndependent_of_linearIndependent_kaehlerD`, `Singularity.IsPIndependent.linearIndependent_kaehlerD`, `Singularity.injective_mapBaseChange_iff_isTranscendentalSeparable`, `Singularity.injective_mapBaseChange_of_isTranscendentalSeparable`, `Singularity.isTranscendentalSeparable_of_injective_mapBaseChange`, `Singularity.kaehlerDifferentialQuotientEquiv` | partial |
 | Theorem 3.3.5 | SG0V10030J | `Singularity.IsRingPBasis.existsUnique_ringHom_mvPowerSeries` | proved |
-| Theorem 3.3.6 | SG0V10030K | `Singularity.IsRingPBasis.regularLocus_quotient_of_absoluteJacobian` | partial |
+| Theorem 3.3.6 | SG0V10030K | `Singularity.IsRingPBasis.regularLocus_quotient_of_absoluteJacobian`, `Singularity.Algebra.finrank_cotangentImage_le_height`, `Singularity.Algebra.isRegularLocalRing_quotient_iff_finrank_cotangentImage_eq_height` | partial |
 | Proposition 3.3.7 | SG0V10030M | `Singularity.IsRingPBasis.derivation_algebraMap_inl`, `Singularity.IsRingPBasis.derivation_algebraMap_inr`, `Singularity.IsRingPBasis.absoluteJacobianMatrix_map_inl`, `Singularity.IsRingPBasis.absoluteJacobianMatrix_map_inr_inl`, `Singularity.IsRingPBasis.absoluteJacobianMatrix_map_inr_inr`, `Singularity.IsRingPBasis.minorIdeal_absoluteJacobianMatrix_map` | partial |
 | Proposition 3.4.2 | SG0V10030P | `Singularity.IsFFinite.quotient`, `Singularity.IsFFinite.localization`, `Singularity.IsFFinite.of_finiteType`, `Singularity.IsFFinite.of_finite`, `Singularity.IsFFinite.adicCompletion_maximalIdeal` | proved |
 | Theorem 3.4.3 | SG0000000N | `Singularity.Algebra.isRegularLocalRing_iff_flat_frobenius` | proved |
@@ -108,7 +108,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 6.2.5 | SG0V10060D | `Singularity.IsNormalizedBlowup.universalProperty`, `Singularity.IsNormalizedBlowup.isNowhereDense_support_comap`, `Singularity.IsNormalizedBlowup.exists_iso_comp`, `Singularity.IsNormalizedBlowup.mul_left` | proved |
 | Theorem 6.2.6 | SG0V10060E | `Singularity.isIntegralOverIdeal_iff_forall_valuation` | proved |
 | Corollary 6.2.7 | SG0V10060F | `Singularity.isIntegralOverIdeal_stalkIdeal_iff_of_dominatingDVR`, `Singularity.IsNormalizedBlowup.exists_iso_of_dominatingDVR`, `Singularity.isIntegralOverIdeal_stalkIdeal_pow_iff_of_dominatingDVR` | proved |
-| Theorem 6.2.8 | SG0V10060G | `Singularity.IsNormalizedBlowup.isIntegralOverIdeal_pow_iff`, `Singularity.IsNormalizedBlowup.exists_isIso_restrict` | partial |
+| Theorem 6.2.8 | SG0V10060G | `Singularity.IsNormalizedBlowup.isIntegralOverIdeal_ideal_pow_iff` | partial |
 | Proposition 6.2.9 | SG0V10060H | `Singularity.IsNormalizedBlowup.exists_isBlowup_integralClosurePowSheaf`, `Singularity.exists_integralClosurePow_succ_eq_of_isNowhereDense`, `Singularity.pullbackIdealAt_integralClosurePowSheaf`, `Singularity.Algebra.normalizedChart_eq_integralClosure`, `Singularity.Algebra.isIntegrallyClosed_normalizedChart`, `Singularity.Algebra.normalizedChart_eq_idealChart`, `Singularity.Algebra.isIntegrallyClosed_idealChart` | partial |
 | Proposition 6.2.10 | SG0V10060J | `Singularity.IsNormalizedBlowup.exists_isNormalizedBlowup_comp`, `Singularity.normalizedBlowupComposition`, `Singularity.support_compositeIdeal_subset`, `Singularity.IsNormalizedBlowup.comp_of_comap_eq`, `Singularity.IsNormalizedBlowup.of_comap_eq`, `Singularity.IsNormalizedBlowup.exists_map_stalkIdeal_eq_pow_mul` | partial |
 | Proposition 6.2.11 | SG0V10060K | `Singularity.exists_iso_blowupScheme_subalgebra`, `Singularity.IsBlowup`, `Singularity.isBlowup_spec_subalgebra`, `Singularity.isBlowup_spec_integralClosure`, `Singularity.isIntegrallyClosed_localization_iff`, `Singularity.IsNormalization.exists_isBlowup`, `Singularity.ProjectiveBirationalIsBlowup`, `Singularity.FiniteIsProjectiveHom`, `Singularity.IsProjectiveHom` | partial |
@@ -187,11 +187,11 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Lemma 10.3.1 | SG0V10100D | `Singularity.Patching.PatchingSystem.exists_bump` | proved |
 | Lemma 10.3.2 | SG0V10100E | `Singularity.Patching.PatchingSystem.exists_cutoff` | proved |
 | Lemma 10.3.4 | SG0V10100F | `Singularity.Patching.PatchingSystem.exists_collar` | proved |
-| Lemma 10.3.5 | SG0V10100G | `Singularity.Patching.PatchingSystem.glue_interior` | proved |
+| Lemma 10.3.5 | SG0V10100G | `Singularity.Patching.PatchingSystem.glue_interior_of` | proved |
 | Lemma 10.3.6 | SG0V10100H | `Singularity.Patching.PatchingSystem.slice` | proved |
-| Proposition 10.4.2 | SG0V10100K | `Singularity.Patching.hypersurfaceJoinOfSphereFilling` | partial |
-| Proposition 10.4.3 | SG0V10100M | `Singularity.Patching.sphereFillingOfPointFilling` | partial |
-| Proposition 10.4.4 | SG0V10100N | `Singularity.Patching.pointFillingHolds` | partial |
+| Proposition 10.4.2 | SG0V10100K | `Singularity.Patching.PatchingSystem.hypersurfaceJoin_of_sphereFilling` | proved |
+| Proposition 10.4.3 | SG0V10100M | `Singularity.Patching.PatchingSystem.sphereFilling_of_pointFilling` | proved |
+| Proposition 10.4.4 | SG0V10100N | `Singularity.Patching.PatchingSystem.pointFilling` | proved |
 | Proposition 10.4.5 | SG0V10100P | `Singularity.Patching.PatchingSystem.globalModels_of_hypersurfaceJoin` | proved |
 | Lemma 11.1.2 | SG0V101102 | `Singularity.LinkFrame.mem_weight_iff_exists_mul`, `Singularity.LinkFrame.mem_span_weights_iff`, `Singularity.LinkFrame.algebraicIndependent_of_mem_weight`, `Singularity.LinkFrame.isTranscendenceBasis_of_mem_weight`, `Singularity.LinkFrame.laurentMap`, `Singularity.LinkFrame.laurentMap_injective`, `Singularity.LinkFrame.range_laurentMap`, `Singularity.LinkFrame.exists_mul_eq_of_mem_weight_of_isTorusStable` | partial |
 | Proposition 11.1.5 | SG0V101104 | `Singularity.LinkFrame.IsStable.mul` | proved |
@@ -399,7 +399,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 7 | 24 | 19 | 0 | 2 | 3 | 0 |
 | 8 | 13 | 6 | 3 | 4 | 0 | 0 |
 | 9 | 18 | 3 | 11 | 3 | 1 | 0 |
-| 10 | 14 | 11 | 0 | 3 | 0 | 0 |
+| 10 | 14 | 14 | 0 | 0 | 0 | 0 |
 | 11 | 11 | 7 | 1 | 3 | 0 | 0 |
 | 12 | 11 | 6 | 3 | 1 | 1 | 0 |
 | 13 | 23 | 16 | 4 | 1 | 2 | 0 |
@@ -415,7 +415,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 23 | 15 | 7 | 6 | 2 | 0 | 0 |
 | 24 | 11 | 3 | 0 | 1 | 4 | 3 |
 | 25 | 3 | 1 | 1 | 1 | 0 | 0 |
-| all | 369 | 217 | 61 | 64 | 19 | 8 |
+| all | 369 | 220 | 61 | 61 | 19 | 8 |
 
 []{#v10-app-d-named-hypotheses}**Table D.1.3 (named hypotheses).**
 

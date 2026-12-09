@@ -104,7 +104,7 @@ $$V(\operatorname{Jac}(A)) = \operatorname{Sing}(\operatorname{Spec}A).$$
 
 Node: SG0V10030K · Lean: none
 
-Lean: only the regular half, `Singularity.IsRingPBasis.regularLocus_quotient_of_absoluteJacobian`: a prime that does not contain an r by r minor of the absolute Jacobian matrix is regular.
+Lean: only the regular half, `Singularity.IsRingPBasis.regularLocus_quotient_of_absoluteJacobian`: a prime that does not contain an r by r minor of the absolute Jacobian matrix is regular. In Step 4 of the proof, the bound $t \le h$, with equality if and only if $A_{\mathfrak q}$ is regular, is `Singularity.Algebra.finrank_cotangentImage_le_height` and `Singularity.Algebra.isRegularLocalRing_quotient_iff_finrank_cotangentImage_eq_height`, proved with a regular system of parameters in place of Cohen-Macaulay rings. The equality $\operatorname{rank}\mathcal J(\mathfrak q) = t$ and the integral case are not in Lean.
 
 *Idea of the proof.* The rows of $\mathcal J(\mathfrak q)$ are the differentials of the equations at $\mathfrak q$, written in the basis $dT_i, db_m$ of $\Omega_P$. Absolute differentials of a local ring of characteristic $p$ separate the elements of its cotangent space. So the rank of $\mathcal J(\mathfrak q)$ is the number of equations that are independent in the cotangent space of $P_Q$, and regularity of $A_{\mathfrak q}$ says that this number is the height.
 
