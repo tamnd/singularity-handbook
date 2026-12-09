@@ -357,8 +357,8 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 22.3.4 | SG0V102208 | `Singularity.Monomialization.lmInDim_two` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
 | Corollary 22.3.5 | SG0V102209 | `Singularity.Monomialization.statementO_one` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
 | Lemma 23.1.2 | SG0V102302 | `Singularity.IsSeparablyPlaced.comap`, `Singularity.mem_of_expansion` | partial |
-| Proposition 23.1.3 | SG0V102303 | `Singularity.SchemeOverFilteredUnion`, `Singularity.KrullDimBaseChangeField`, `Singularity.exists_model_over_subfield`, `Singularity.isVariety_of_isPullback_specOfSubfield` | partial |
-| Theorem 23.1.4 | SG0V102304 | `Singularity.SeparableGeometricallyRegular`, `Singularity.ReducedBaseChangeSeparable`, `Singularity.KrullDimBaseChangeField`, `Singularity.BlowupFlatBaseChange`, `Singularity.isVariety_baseChange_of_separable`, `Singularity.strongResolution_baseChange_of_separable` | partial |
+| Proposition 23.1.3 | SG0V102303 | `Singularity.exists_model_over_subfield`, `Singularity.isVariety_of_isPullback_specOfSubfield` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
+| Theorem 23.1.4 | SG0V102304 | `Singularity.isVariety_baseChange_of_separable`, `Singularity.strongResolution_baseChange_of_separable` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
 | Proposition 23.1.7 | SG0V102306 | `Singularity.sepHull_spec` | proved |
 | Theorem 23.2.2 | SG0V10010P | `Singularity.resolution_of_FU_of_statements` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
 | Proposition 23.2.4 | SG0V102308 | `Singularity.pClosure_spec` | proved |
@@ -412,10 +412,10 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 20 | 16 | 10 | 4 | 2 | 0 | 0 |
 | 21 | 5 | 3 | 2 | 0 | 0 | 0 |
 | 22 | 11 | 1 | 10 | 0 | 0 | 0 |
-| 23 | 15 | 6 | 4 | 5 | 0 | 0 |
+| 23 | 15 | 6 | 6 | 3 | 0 | 0 |
 | 24 | 11 | 3 | 0 | 1 | 4 | 3 |
 | 25 | 3 | 1 | 1 | 1 | 0 | 0 |
-| all | 369 | 207 | 58 | 75 | 19 | 10 |
+| all | 369 | 207 | 60 | 73 | 19 | 10 |
 
 []{#v10-app-d-named-hypotheses}**Table D.1.3 (named hypotheses).**
 
@@ -474,6 +474,8 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 22.3.2 | A.7.1, A.7.2 |
 | Proposition 22.3.4 | A.7.1, A.7.2, Theorem 13.4.3, Theorem 5.2.4, A.4.14 |
 | Corollary 22.3.5 | A.7.1, A.7.2, Theorem 13.4.3 |
+| Proposition 23.1.3 | A.6.1, A.6.4 |
+| Theorem 23.1.4 | A.6.3, A.6.4, A.6.5 |
 | Theorem 23.2.2 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Lemma 9.1.8, Proposition 9.1.2, Theorem 12.1.3, A.6.1, A.6.3, A.6.4, A.6.5 |
 | Proposition 23.3.2 | A.6.1, A.6.3, A.6.4, A.6.5 |
 | Proposition 23.3.5 | A.6.4, A.6.8, A.6.9 |
