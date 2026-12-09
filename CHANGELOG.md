@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.78] - 2026-12-09
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.87, v0.11.88 and v0.11.89. Propositions 23.2.10 and 24.7.1 and Appendix A.6.4 are proved, and A.6.4 is no longer a hypothesis of Theorem 23.1.4. Appendix A.1.16 is proved, so DominatingDVR, RegularLocusOpenOverFields, NormalizedBlowupComposition and TaylorIdealSheaf are no longer named inputs. Theorem 7.2.3, Proposition 11.2.3, Lemma 20.3.7, Propositions 14.1.4, 19.3.3 and 23.2.7 are proved, and Corollary 14.4.2 is proved with both conclusions from named hypotheses. Proposition 1.3.3 holds at every point of H, closed or not, and Proposition 11.2.3(2) holds for a general integral Z. Proposition 6.4.4 gets the converse in part 4. Theorem 3.3.6 gets V(Jac(A)) = Sing(Spec A), with Jac(A) the ideal of minors, and stays partial, since Mathlib has no Fitting ideals. Example 20.1.10 gets parts (2) and (3), Example 16.6.5 gets steps 1 to 4, and Worked example 20.4.6 gets Step 1. Proposition 23.1.3 and Theorem 23.1.4 are proved from their cited inputs A.6.1 and A.6.3.
+
 ## [0.15.77] - 2026-12-09
 
 ### Changed
