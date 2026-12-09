@@ -16,9 +16,9 @@ Let $N \cong \mathbb{Z}^n$ be a lattice, and let $\sigma \subseteq N_\mathbb{R}$
 
 **Theorem 2.4.1.** Each toric variety over a field of any characteristic has a resolution by a toric morphism, which comes from a regular subdivision of its fan.
 
-Node: SG0000001T · Lean: `Singularity.toric_resolution` (the combinatorial part)
+Node: SG0000001T · Lean: in parts, below
 
-Lean: the regular subdivision of the fan is `Singularity.toric_resolution`. The resolution of the toric variety is not in Lean.
+Lean: the regular subdivision of the fan is `Singularity.toric_resolution`, and the toric variety of the subdivided fan is regular by `Singularity.toric_resolution_regular`. That the toric morphism is projective, that it is an isomorphism over the regular locus and that the complement of the torus is an snc divisor are not in Lean.
 
 The proof is combinatorial [KKMS, Ful93]. It subdivides each cone until all the cones are regular, and it does not use the characteristic of $k$. Thus toric varieties are no test for the difficulties of Section 2.2.
 

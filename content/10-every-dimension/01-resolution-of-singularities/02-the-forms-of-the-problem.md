@@ -56,7 +56,7 @@ When $X$ is a hypersurface, condition 3 says that $X' \cup E$ is an snc divisor.
 1. $M'$ is regular, $\pi$ is an isomorphism over $M \setminus V(I)$, and $\pi^{-1}(M \setminus V(I))$ is dense in $M'$;
 2. the ideal $I \mathcal O_{M'}$ is invertible, and $\pi^{-1}(V(I))$ is an snc divisor on $M'$.
 
-Node: SG0V100105 · Lean: none
+Node: SG0V100105 · Lean: `Singularity.IsPrincipalization`
 
 Proposition 1.2.10 shows that condition 2 makes $I\mathcal O_{M'}$, at each point, a monomial $z_1^{a_1} \cdots z_r^{a_r}$ in part of a regular system of parameters, which is how principalization is usually stated. The blowup of the origin principalizes $I = (x, y)$ on $\mathbb A^2_k$: in the chart $y = x y_1$ we get $I\mathcal O = (x, x y_1) = (x)$, and symmetrically in the other chart. The same blowup does not principalize $(y^2 - x^3)$: in the chart $y = x y_1$ the transform is $(x^2(y_1^2 - x))$, which is invertible, but its zero set $V(x) \cup V(y_1^2 - x)$ is the tangent pair from the non-examples above, with $y_1$ in place of $y$.
 
