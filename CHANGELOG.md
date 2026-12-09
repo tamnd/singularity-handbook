@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.115] - 2026-12-10
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.128. Theorem 4.3.3 (Knaf and Kuhlmann) is proved in Lean over any field of characteristic p in every rank, with the separability hypothesis of the book; characteristic zero stays cited and is highlighted, so the theorem moves from stated to partial. Example 7.6.7(1) is now in Lean in full. Steps towards Theorem 6.2.4 and Proposition 2.5.2 are recorded in the map. Appendix D now counts 299 of the 369 results as proved, 43 as proved from named hypotheses, 10 as partial and 17 as stated.
+
 ## [0.15.114] - 2026-12-10
 
 ### Changed
