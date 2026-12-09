@@ -184,9 +184,9 @@ The last result of the section is a lifting property. It says that a field is de
 
 **Lemma 3.2.11 (lifting along thickenings).** Let $K$ be a field of characteristic $p$ with $p$-basis $B$. Let $A$ be a ring of characteristic $p$ and $I \subseteq A$ an ideal with $i^p = 0$ for all $i \in I$. Let $\varphi_0 \colon K \to A/I$ be a ring homomorphism and $\beta \colon B \to A$ a map with $\beta(b) + I = \varphi_0(b)$ for all $b$. Then there is a unique ring homomorphism $\varphi \colon K \to A$ with $\varphi(x) + I = \varphi_0(x)$ for all $x \in K$ and $\varphi(b) = \beta(b)$ for all $b \in B$.
 
-Node: SG0V10030D · Lean: none
+Node: SG0V10030D · Lean: `Singularity.IsPBasisSet.existsUnique_lift`
 
-Lean: only for a finite p-basis, as `Singularity.IsRingPBasis.existsUnique_lift`.
+Lean: for a $p$-basis of any cardinality, and for any surjection $A \to A'$ whose kernel has $a^p = 0$ for all its elements, in place of $A \to A/I$. The form for a finite $p$-basis is `Singularity.IsRingPBasis.existsUnique_lift`.
 
 *Proof.* By Theorem 3.2.3 every $f \in K$ has a unique expansion $f = \sum_\alpha f_\alpha^pb^\alpha$ over exponents $\alpha$ with $0 \le \alpha_b < p$, with $f_\alpha \in K$ almost all zero; the $f_\alpha$ are unique because $F_K$ is injective. For $x, y \in A$ with $x - y \in I$ we have $x^p = y^p$, since $(y + i)^p = y^p + i^p$ in characteristic $p$.
 

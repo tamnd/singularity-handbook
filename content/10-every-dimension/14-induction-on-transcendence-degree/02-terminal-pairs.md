@@ -24,6 +24,8 @@ In the language of Definition 14.1.5, $k \subset l \subset l(T)$ is a tower lyin
 
 *Example.* Let $K = k(x, y)$ with the arc valuation $y \mapsto f(x)$, where $f \in xk[[x]]$ is transcendental over $k(x)$ (Remark 14.1.7). Then $(k(x), y)$ is a terminal pair for $K$. Indeed $k(x)(y) = K$, so condition 2 holds trivially, and the transcendence degrees are $1$ and $2$. Both fields lie in $k((x))$, whose value group is $\lvert x\rvert^{\mathbb Z}$ and whose residue field is $k$, and both contain $x$; so $\lvert K^\times\rvert = \lvert k(x)^\times\rvert = \lvert x\rvert^{\mathbb Z}$ and $\kappa_K = \kappa_{k(x)} = k$, and $\operatorname{rr} = 1$, $s = 0$ for both.
 
+Lean: for any $f \in k((x))$ transcendental over $k(x)$, `Singularity.Monomialization.arc_terminalPair`.
+
 *Non-example.* Let $K = k(x, y)$ be E4, with $\lvert x\rvert = e^{-1}$ and $\lvert y\rvert = e^{-\sqrt2}$. The pair $(k(x), y)$ satisfies conditions 1 and 2 but not 3: $\operatorname{rr}(k(x)) = 1$ while $\operatorname{rr}(K) = 2$. In fact E4 has no terminal pair at all, by the next lemma, since its corank is $2 - 2 - 0 = 0$. Similarly, for $K = k(x, w)$ with $\lvert x\rvert < 1$, $\lvert w\rvert = 1$ and $\bar w$ transcendental over $k$, the pair $(k(x), w)$ fails condition 3 because $s(k(x)) = 0 \ne 1 = s(K)$.
 
 **Lemma 14.2.2 (terminal pairs force positive corank).** If $(l, T)$ is a terminal pair for $K$, then $\operatorname{cork}(l) = \operatorname{cork}(K) - 1$. In particular $\operatorname{cork}(K) \ge 1$, and $\operatorname{trdeg}_kK \ge 2$.
