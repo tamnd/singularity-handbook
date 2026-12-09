@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.116] - 2026-12-10
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.129. Proposition 6.3.7 is proved in Lean in all four parts, with part 4, Goward's theorem, no longer cited from [Gow05] only, so it moves from partial to proved. Example 7.6.7(2) now has its cusp point in Lean, and the reduced exceptional curve of Proposition 2.5.2 is a regular projective line in Lean. Appendix D now counts 300 of the 369 results as proved, 43 as proved from named hypotheses, 9 as partial and 17 as stated.
+
 ## [0.15.115] - 2026-12-10
 
 ### Changed
