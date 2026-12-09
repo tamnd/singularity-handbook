@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.110] - 2026-12-10
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.123. Proposition 6.1.9 is now proved in Lean over a base quasi-projective over a Noetherian ring, so Proposition 6.2.11(3) rests only on the cited A.2.3. Proposition 7.6.5 is now proved in Lean in full: the cones of the blowup of a stratum are cells of the new skeleton, which gives the star subdivision. The Lean note of Theorem 6.4.5 says why part (3) still assumes a Noetherian ring in Lean. Steps towards Proposition 6.3.7(4) and Appendix A.1.19 are recorded in the map. Appendix D now counts 298 of the 369 results as proved, 43 as proved from named hypotheses, 10 as partial and 18 as stated.
+
 ## [0.15.109] - 2026-12-10
 
 ### Changed
