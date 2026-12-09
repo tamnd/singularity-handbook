@@ -15,7 +15,7 @@ A fault fails the check:
 - a Node line marks a Lean name as "the statement only", and records/lean.json exists and does not have
   the name;
 - the node of a Node line is proved in parts (lean.parts in the map), and the Lean paragraph after the Node line
-  does not name the proof of every part, or says that something is not in Lean;
+  does not name the proof of every part, or, when every part has a proof, says that something is not in Lean;
 - an en dash, an em dash or a word of the banned list in the prose.
 
 A warning does not fail the check:
@@ -124,10 +124,10 @@ def _parts(rel: str, i: int, node, after: list[str], faults: list[str]):
         return
     named = set(re.findall(r"`([^`]+)`", para))
     for label, name in node.parts:
-        if name not in named:
+        if name and name not in named:
             faults.append(f"{rel}:{i}: the Lean paragraph of {node.tag} does not name {name}, the proof of part {label}")
     m = _MISSING.search(_prose(para))
-    if m:
+    if m and all(name for _, name in node.parts):
         faults.append(f"{rel}:{i}: {node.tag} is proved in parts, but its Lean paragraph says '{m.group(0)}'")
 
 

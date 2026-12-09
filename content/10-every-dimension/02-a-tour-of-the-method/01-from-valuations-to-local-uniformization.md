@@ -1,6 +1,6 @@
 ---
 title: From valuations to local uniformization
-nodes: [SG0V100201, SG0V100202, SG0000004E]
+nodes: [SG0V100201, SG0V100202, SG0V100208]
 sources: [Zar40, Zar44, Zar44b, Har, Mat, Stacks]
 status: drafted
 drafted_by: writer
@@ -44,7 +44,7 @@ The local question is a consequence of the global one. This is the easy directio
 
 **Proposition 2.1.3 (resolution gives local uniformization).** Let $X$ be an integral separated scheme of finite type over $k$ with function field $K$, and let $\pi \colon Y \to X$ be a resolution in the sense of Section 1.1. Then $Y$ is integral with function field $K$, and every valuation $v$ of $K$ that has a centre on $X$ has a centre on $Y$, which is a regular point. In particular, if $X$ is proper over $k$, every valuation of $K/k$ is uniformized on $Y$.
 
-Node: SG0000004E · Lean: none
+Node: SG0V100208 · Lean: in parts, below
 
 Lean: $Y$ is integral by `Singularity.IsResolution.isIntegral`, and its function field is $K$ by `Singularity.IsResolution.isIso_functionFieldMap`. The centre on $Y$, a regular point, is `Singularity.IsResolution.exists_isCenter_of_isCenter`, and the last claim is `Singularity.IsResolution.exists_isCenter_of_isProper`. The proof is the one below, and it does not use that $X$ is separated or of finite type over $k$.
 

@@ -120,6 +120,41 @@ class TestStatus(unittest.TestCase):
                 self.assertEqual(m.nodes["SG0000000C"].parts, [("(a)", "Singularity.partA"), ("(b)", "Singularity.partB")])
                 self.assertEqual(m.status("SG0000000C"), want)
 
+    def test_mathlib(self):
+        # A name marked mathlib is looked up in records/mathlib.json, and only there. A part with no proof makes
+        # the node partial while the other parts are sound.
+        with tempfile.TemporaryDirectory() as d:
+            root = os.path.join(d, "map")
+            shutil.copytree(MAP, root)
+            node = os.path.join(root, "blueprint", "nodes", "SG0000000C.yaml")
+            base = read(node)
+            with open(os.path.join(root, "records", "lean.json"), "w") as f:
+                json.dump({"decls": {"Singularity.partA": {"kind": "theorem", "axioms": []},
+                                     "Set.IsWF.mul": {"kind": "theorem", "axioms": []}}}, f)
+            with open(os.path.join(root, "records", "mathlib.json"), "w") as f:
+                json.dump({"mathlib": "v4.35.0", "decls": {"Set.IsWF.add": {"kind": "theorem", "axioms": ["propext"]},
+                                                           "Bad.sorry": {"kind": "theorem", "axioms": ["sorryAx"]}}}, f)
+            parts = ("lean:\n  parts:\n  - part: (a)\n    proof: Set.IsWF.add\n    mathlib: true\n"
+                     "  - part: (b)\n    proof: Singularity.partA\n")
+            for extra, want in (("", "proved"), ("  - part: (c)\n", "partial"),
+                                ("  - part: (c)\n    proof: Bad.sorry\n    mathlib: true\n", "stated"),
+                                ("  - part: (c)\n    proof: Set.IsWF.mul\n    mathlib: true\n", "planned")):
+                with open(node, "w") as f:
+                    f.write(base + parts + extra)
+                m = Map.load(root)
+                self.assertEqual(m.nodes["SG0000000C"].mathlib, {"Set.IsWF.add"} | ({"Bad.sorry"} if "sorry" in extra else set())
+                                 | ({"Set.IsWF.mul"} if "mul" in extra else set()))
+                self.assertEqual(m.status("SG0000000C"), want, extra)
+            with open(node, "w") as f:
+                f.write(base + "lean:\n  parts:\n  - part: (a)\n")
+            self.assertEqual(Map.load(root).status("SG0000000C"), "planned")
+            with open(node, "w") as f:
+                f.write(base + "lean:\n  statement: Set.IsWF.add\n  mathlib: true\n")
+            self.assertEqual(Map.load(root).status("SG0000000C"), "proved")
+            with open(node, "w") as f:
+                f.write(base + "lean:\n  statement: Set.IsWF.add\n")
+            self.assertEqual(Map.load(root).status("SG0000000C"), "planned")
+
     def test_without_records(self):
         with tempfile.TemporaryDirectory() as d:
             shutil.copytree(MAP, os.path.join(d, "map"), ignore=shutil.ignore_patterns("records"))
@@ -525,6 +560,21 @@ class TestFormal(Tmp):
         text = "\n".join(faults)
         self.assertIn("does not name Singularity.ResolutionDimFourCharP, the proof of part (b)", text)
         self.assertIn("SG0000000C is proved in parts, but its Lean paragraph says 'not in Lean'", text)
+
+    def test_parts_partial(self):
+        """A result with a part that has no proof yet is partial, its row lists the proofs of the other parts, and its
+        Lean paragraph may say what is not in Lean."""
+        with open(os.path.join(self.map, "blueprint", "nodes", "SG0000000C.yaml"), "a") as f:
+            f.write("lean:\n  parts:\n  - part: (a)\n    proof: Singularity.isResolution_id\n  - part: (b)\n")
+        p = os.path.join(self.content, "00-test", "02-second", "01-only.md")
+        self.write(os.path.join("00-test", "02-second", "01-only.md"),
+                   read(p) + "\nLean: part (a) is `Singularity.isResolution_id`; part (b) is not in Lean.\n")
+        (v,) = load(self.content)
+        smap = Map.load(self.map)
+        self.assertEqual(formal.rows(v, smap)[1], ("2", "Lemma 2.1.1", "SG0000000C",
+                         "`Singularity.isResolution_id`", "partial"))
+        faults, _ = check(load(self.content), smap, self.tmp)
+        self.assertEqual(faults, [])
 
     def hypotheses(self):
         """Theorem 1.1.1 proved from three named hypotheses: Conjecture 1.2.1, the item A.1.1 of an appendix,
