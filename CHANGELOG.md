@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.68] - 2026-12-09
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.74. Corollary 18.2.6 is proved in parts, now that the derivations of a finite p-basis are known in Lean to form a basis of the derivations. Example 17.2.6 gets a Lean line for parts (2) and (4), and Proposition 6.4.4 gets one for part 5 on an affine chart; both stay partial.
+
 ## [0.15.67] - 2026-12-09
 
 ### Changed
