@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.113] - 2026-12-10
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.126. Theorem 3.4.5 now has its G-ring part proved in Lean, so an F-finite Noetherian ring is quasi-excellent there, and only universal catenarity is left; the theorem stays partial. Steps towards that part and towards Theorem 6.3.7(4) are recorded in the map, with Definition 6.3.2 now in Lean. Appendix D still counts 298 of the 369 results as proved, 43 as proved from named hypotheses, 10 as partial and 18 as stated.
+
 ## [0.15.112] - 2026-12-10
 
 ### Changed
