@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.118] - 2026-12-10
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.132. The four components of the exceptional divisor in Proposition 2.5.2(c) are regular projective lines in Lean, and Theorem 5.2.5(a) is in Lean in every characteristic for function fields with equality in Abhyankar's inequality, without Kaplansky's theorem. Appendix D now counts 300 of the 369 results as proved, 43 as proved from named hypotheses, 9 as partial and 17 as stated.
+
 ## [0.15.117] - 2026-12-10
 
 ### Changed
