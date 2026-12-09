@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.100] - 2026-12-10
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.113. Theorem 13.4.3 is no longer a hypothesis of any result, since Lean proves the case that Corollary 13.4.4 uses, so Corollaries 13.4.4, 14.4.2, 14.4.3, 17.4.2 and 17.6.4, Theorems 13.4.5 and 17.5.1 and Propositions 20.4.4, 20.4.5 and 20.4.7 are proved. Theorem 7.5.3(1) now includes the homeomorphism of the skeleton with the dual complex. Proposition 7.6.5 is partial, with part (1) proved, and Appendix A.2.7 is proved for integral schemes. Example 2.5.1 has Steps 2 and 5 on the scheme, and the Lean notes of Theorem 6.3.5, Definition 7.6.1, Remark 14.1.7 and Example 16.6.5 cite new steps. Appendix D now counts 298 of the 369 results as proved, 36 as proved from named hypotheses, 13 as partial and 22 as stated.
+
 ## [0.15.99] - 2026-12-10
 
 ### Changed
