@@ -25,6 +25,8 @@ No route has a new result on the open case yet. The milestone S2 proves the fact
 
 Target T0 is the assembly of Targets T1 to T9 into the open case $\mathrm{Res}(p, 4)$. It is the milestone S17 (tamnd/singularity-handbook#755), and its Lean form is tamnd/singularity-lean#702. Volume 9, Chapter 14 writes the assembly for students, and Sections 14.1 to 14.4 are written. The main theorem of the chapter, Theorem 14.1.3, gives $\mathrm{Res}(p, 4)$ from a list of named statements. It is conditional on four statements of the list: the kernels K2 and K3 of Volume 9, Section 2.7, the step $\mathrm{G}(p)$ from algebraically closed fields to each field, and the patching statement $\mathrm{P}(p)$. These four statements are open for each prime $p$, so Target T0 is not proved. The Lean form of Theorem 14.1.3 is in progress.
 
+Edition 0.15.99 brings the Lean status of Volume 10 to singularity-lean v0.11.112: Theorem 4.5.3 is proved in the parts that 4.5.4 and 4.5.5 use, so Theorem 4.4.4, Corollaries 4.5.4 and 4.5.5, Theorem 4.7.3 and Proposition 4.7.5 are proved with no cited input, and Propositions 2.5.2, 4.2.5 and 7.5.4 are proved
+
 Edition 0.15.98 brings the Lean status of Volume 10 to singularity-lean v0.11.111: A.6.3 is proved for schemes locally of finite type, so Theorems 23.1.4 and 23.3.7 and Proposition 23.3.2 are proved, and Lemma 11.1.2 and Proposition 6.4.6 are proved
 
 Edition 0.15.97 brings the Lean status of Volume 10 to singularity-lean v0.11.110: Theorem 6.2.8, Lemma 8.1.2(1) and Corollary 6.5.4 are proved, and Theorem 24.3.1 is proved with no hypothesis
