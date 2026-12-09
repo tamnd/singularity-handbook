@@ -97,7 +97,7 @@ The theorem uses the hypothesis $\mathrm{LM}_d(\Omega)$ only for $l$ itself, in 
 
 *The chart over $k(t)$.* We run the proof of Theorem 15.2.3. Both zeros are separated from $u$ by $c = 0$: $|u - 0| = |u|$ and $|u + 2t| = |t| > |u|$. The terms of $\psi(Y + t)$ at $u$ are $u^2$, of absolute value $|t|^{2 + 4m}$, and $2tu$, of absolute value $|t|^{2 + 2m}$, which dominates. The unit monomial is
 $$\zeta = \frac{u}{t^{1 + 2m}} = \frac{f(t^2)}{t^{2m}} = f_m + f_{m+1}t^2 + \cdots, \qquad \bar\zeta = f_m,$$
-and the chart is $C' = (k[t, \zeta]_{(t, \zeta - f_m)}; t; \zeta - f_m; \emptyset)$. In it
+and the chart is $C' = (k[t, \zeta]_{(t, \zeta - f_m)}; t; \zeta - f_m;\,)$. In it
 $$\psi(U) = u(u + 2t) = t^{2 + 2m}\zeta(2 + t^{2m}\zeta),$$
 and $\zeta(2 + t^{2m}\zeta)$ is a unit with residue $2f_m \ne 0$. As for recentring, $U/t = 1 + t^{2m}\zeta \in R_{C'}$, so $\beta_U = t$, and $U - t = t^{1 + 2m}\zeta$, so $\beta = t^{1 + 2m}$ with $|\beta| < \delta = |t|$. The chart is small for $h = Y$, since $U = t(1 + t^{2m}\zeta)$.
 
@@ -105,7 +105,7 @@ and $\zeta(2 + t^{2m}\zeta)$ is a unit with residue $2f_m \ne 0$. As for recentr
 $$\eta = \frac{x}{U^2} = (1 + f)^{-2}, \qquad \eta - 1 = -\frac{f(2 + f)}{(1 + f)^2}, \qquad \zeta' = \frac{\eta - 1}{U^{2m}}.$$
 Since $|f| = |x|^m = |U|^{2m}$, the element $\zeta'$ has absolute value $1$, and its residue is $-2f_m$, because $f/U^{2m} = f/(x^m(1 + f)^{2m})$ has residue $f_m$. Then
 $$x = U^2(1 + U^{2m}\zeta'), \qquad \psi(U) = U^2 - x = -U^{2m + 2}\zeta'.$$
-The chart is $C = (k[U, \zeta']_{(U, \zeta' + 2f_m)}; U; \zeta' + 2f_m; \emptyset)$, a regular local ring of dimension $2$ with fraction field $k(U, \zeta') = k(x, U)$. In it $\psi(U)$ is $U^{2m + 2}$ times the unit $-\zeta'$; the element $x$ is $U^2$ times a unit, and $x/U \in R_C$, so $x$ is adapted; $U$ is the full monomial, so $C$ is small for $h = Y$ and (iv) holds with $\beta_U = U$. For monomial denominators over $k[x, U]$: an element $g/g'$ of $R_C$, with $g, g' \in k[U, \zeta']$ of degree at most $N$ in $\zeta'$ and $g'(0, -2f_m) \ne 0$, satisfies $U^{(2m + 2)N}g \in k[x, U]$, because $U^{2m + 2}\zeta' = x - U^2$; and $b = U^{(2m + 2)N}g'$ is a monomial lying in $k[x, U]$, with $(g/g')\,b \in k[x, U]$. So $C$ is a resolving chart for $(k(x), U, \psi; k[x], \{x\})$, small for $Y$.
+The chart is $C = (k[U, \zeta']_{(U, \zeta' + 2f_m)}; U; \zeta' + 2f_m;\,)$, a regular local ring of dimension $2$ with fraction field $k(U, \zeta') = k(x, U)$. In it $\psi(U)$ is $U^{2m + 2}$ times the unit $-\zeta'$; the element $x$ is $U^2$ times a unit, and $x/U \in R_C$, so $x$ is adapted; $U$ is the full monomial, so $C$ is small for $h = Y$ and (iv) holds with $\beta_U = U$. For monomial denominators over $k[x, U]$: an element $g/g'$ of $R_C$, with $g, g' \in k[U, \zeta']$ of degree at most $N$ in $\zeta'$ and $g'(0, -2f_m) \ne 0$, satisfies $U^{(2m + 2)N}g \in k[x, U]$, because $U^{2m + 2}\zeta' = x - U^2$; and $b = U^{(2m + 2)N}g'$ is a monomial lying in $k[x, U]$, with $(g/g')\,b \in k[x, U]$. So $C$ is a resolving chart for $(k(x), U, \psi; k[x], \{x\})$, small for $Y$.
 
 The corank coordinates of the two charts correspond: since $\zeta$ has residue $f_m$ and $\zeta'$ has residue $-2f_m$, we have $\zeta' \equiv -2\zeta$ modulo the maximal ideal of $R_{C'}$. Exercise 15.7.17 asks to check that the two charts have the same henselization at the centre.
 

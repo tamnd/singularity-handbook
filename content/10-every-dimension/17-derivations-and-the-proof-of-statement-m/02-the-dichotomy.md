@@ -180,7 +180,7 @@ Step 5 (condition 3). By (H1) the extension $K^h/K$ is immediate, so $|(K^h)^\ti
 
 So $(l, T)$ is a terminal pair for $K$, and $\operatorname{cork}(l) = (n - 1) - r - s = c - 1$, as Lemma 14.2.2 also says. $\square$
 
-The proof does not use bounded derivations, and any corank coordinate can play the part of $y_c$. For the arc valuation, with the chart $(k[x, y]_{(x, y)};\ x;\ y;\ \emptyset)$, one can take $\theta = 0$ and $G = X$ in Lemma 13.3.3(c). Then $G_0 = X$ and $\theta_0 = 0$, and the proposition gives the terminal pair $(k(x), y)$ of Example 17.2.5.
+The proof does not use bounded derivations, and any corank coordinate can play the part of $y_c$. For the arc valuation, with the chart $(k[x, y]_{(x, y)};\ x;\ y;\ )$, one can take $\theta = 0$ and $G = X$ in Lemma 13.3.3(c). Then $G_0 = X$ and $\theta_0 = 0$, and the proposition gives the terminal pair $(k(x), y)$ of Example 17.2.5.
 
 So Statement T in transcendence degree $n$ follows from the existence of monomial charts at the function fields of transcendence degree $n$ and positive corank. Charts are a weak form of local uniformization: they ask for one regular local ring at the centre, of the right dimension, with a regular system of parameters split by values. The next proposition obtains them from resolution of singularities.
 

@@ -14,7 +14,7 @@ The exercises are of three kinds: checks of statements in the text, computations
 
 *Hint.* Values and residues of an algebraic extension are algebraic over the old ones: a power of every element of $|K'^\times|$ lies in $|K^\times|$, and $\kappa_{K'}$ is algebraic over $\kappa_K$, by the fundamental inequality (Theorem 4.4.3). The transcendence degrees of $K$ and $K'$ over $k$ agree.
 
-**Exercise 13.7.2 (check).** Let $C$ be a monomial chart of $K$. Show that the monomials of $C$ form a subgroup of $K^\times$, and that the adapted monomials of absolute value at most $1$ are closed under products. In the E4 chart $(k[x, y]_{(x, y)}; x, y; \emptyset; \emptyset)$, show that $y^2/x^3$ and $x^2y$ are adapted monomials while their product $y^3/x$ is not. So the adapted monomials of a chart are not closed under products in general.
+**Exercise 13.7.2 (check).** Let $C$ be a monomial chart of $K$. Show that the monomials of $C$ form a subgroup of $K^\times$, and that the adapted monomials of absolute value at most $1$ are closed under products. In the E4 chart $(k[x, y]_{(x, y)}; x, y;\,;\,)$, show that $y^2/x^3$ and $x^2y$ are adapted monomials while their product $y^3/x$ is not. So the adapted monomials of a chart are not closed under products in general.
 
 *Hint.* Use the description of adapted monomials in Lemma 13.1.8(e): exponent $0$, or positive exponent, or absolute value greater than $1$. The exponent of $y^3/x$ is $(-1, 3)$, and $|y^3/x| = e^{1 - 3\sqrt2} < 1$.
 
@@ -40,11 +40,11 @@ The exercises are of three kinds: checks of statements in the text, computations
 
 (b) Show that $\theta$, with the appropriate sign of $\sqrt w$, is the Hensel root of $X^2 - w - x$ over $k[x, \sqrt w]$ near $\sqrt w$.
 
-(c) Show that $C' = (k[x, \theta]_{(x)}; x; \emptyset; \theta)$ is a monomial chart of $K(\theta) = k(x, \theta)$ with monomial denominators over $k[x, w, \theta]$. Compare it with the chart $C = (k[x, w]_{(x)}; x; \emptyset; w)$ of $K$: show that $R_C \subseteq R_{C'}$, that every monomial of $C$ is a monomial of $C'$, and that $\kappa(R_{C'})$ has degree $2$ over $\kappa(R_C)$. Explain why Proposition 13.3.4(a) applies over $K(\sqrt w)$ but not over $K$.
+(c) Show that $C' = (k[x, \theta]_{(x)}; x;\,; \theta)$ is a monomial chart of $K(\theta) = k(x, \theta)$ with monomial denominators over $k[x, w, \theta]$. Compare it with the chart $C = (k[x, w]_{(x)}; x;\,; w)$ of $K$: show that $R_C \subseteq R_{C'}$, that every monomial of $C$ is a monomial of $C'$, and that $\kappa(R_{C'})$ has degree $2$ over $\kappa(R_C)$. Explain why Proposition 13.3.4(a) applies over $K(\sqrt w)$ but not over $K$.
 
 *Hint.* For (a) use that $K^h/K$ is immediate, by (H1) of Proposition 13.3.2, while $\bar\theta^2 = \bar w$ and $\bar w$ is not a square in $k(\bar w)$. For (b), $G(\sqrt w) = -x$ and $G'(\sqrt w) = 2\sqrt w$ has absolute value $1$. For (c), $w = \theta^2 - x$, so $k[x, w, \theta] = k[x, \theta]$, and the residue field grows from $k(\bar w)$ to $k(\bar\theta)$; the residue coordinate of $C'$ is $\theta$. Proposition 13.3.4(a) keeps the residue field.
 
-**Exercise 13.7.8 (check).** Let $K = k(x) \subseteq K' = k(x, y)$, where $K'$ carries E4 and $K$ the restriction, and let $C = (k[x]_{(x)}; x; \emptyset; \emptyset)$ and $C'$ the E4 chart $(k[x, y]_{(x, y)}; x, y; \emptyset; \emptyset)$. Show that $R_C \subseteq R_{C'}$ and $x = x'^{(1, 0)}$, and that $x$ is an adapted monomial of $C$ but not of $C'$. So the hypothesis in Lemma 13.2.1(b) that the exponents $\alpha_i$ be positive cannot be weakened to $\alpha_i \ge 0$. Then show that the chart $C_1$ of Example 13.2.6 satisfies the hypotheses of Lemma 13.2.1(b) with respect to $C$.
+**Exercise 13.7.8 (check).** Let $K = k(x) \subseteq K' = k(x, y)$, where $K'$ carries E4 and $K$ the restriction, and let $C = (k[x]_{(x)}; x;\,;\,)$ and $C'$ the E4 chart $(k[x, y]_{(x, y)}; x, y;\,;\,)$. Show that $R_C \subseteq R_{C'}$ and $x = x'^{(1, 0)}$, and that $x$ is an adapted monomial of $C$ but not of $C'$. So the hypothesis in Lemma 13.2.1(b) that the exponents $\alpha_i$ be positive cannot be weakened to $\alpha_i \ge 0$. Then show that the chart $C_1$ of Example 13.2.6 satisfies the hypotheses of Lemma 13.2.1(b) with respect to $C$.
 
 *Hint.* A monomial coordinate is adapted only when $r = 1$ (the remarks after Definition 13.1.5). In $C_1$, $x = x_1x_2^2$.
 
@@ -52,7 +52,7 @@ The exercises are of three kinds: checks of statements in the text, computations
 
 *Hint.* (a) Here $\omega$ takes integer values, so $\omega(b_j) \ge 1$ for $j = 1, 2$, while $(1, 0) = \alpha_1b_1 + \alpha_2b_2$ with $\alpha_j \ge 1$ would give $1 = \omega(1, 0) \ge 2$. The proof of Proposition 13.2.2(a) uses the injectivity of $\omega$, which is condition (C2). (b) Lemma 13.1.8(b) and (e).
 
-**Exercise 13.7.10 (computation).** Let $K = k(x, y, z)$ with $|f| = e^{-\operatorname{ord}_0f}$, where $\operatorname{ord}_0f$ is the least degree of a monomial of $f \in k[x, y, z]$. This is the valuation of the exceptional divisor of the blowup of $\mathbb A^3$ at the origin. Compute $\operatorname{rr}(K)$, $s(K)$ and the normal form of Proposition 13.4.2. Show that $C = (k[x, y/x, z/x]_{(x)}; x; \emptyset; y/x, z/x)$ is a monomial chart with monomial denominators over $k[x, y, z]$, and that $y$, $z$ and $y^2 - xz$ are adapted monomials of $C$.
+**Exercise 13.7.10 (computation).** Let $K = k(x, y, z)$ with $|f| = e^{-\operatorname{ord}_0f}$, where $\operatorname{ord}_0f$ is the least degree of a monomial of $f \in k[x, y, z]$. This is the valuation of the exceptional divisor of the blowup of $\mathbb A^3$ at the origin. Compute $\operatorname{rr}(K)$, $s(K)$ and the normal form of Proposition 13.4.2. Show that $C = (k[x, y/x, z/x]_{(x)}; x;\,; y/x, z/x)$ is a monomial chart with monomial denominators over $k[x, y, z]$, and that $y$, $z$ and $y^2 - xz$ are adapted monomials of $C$.
 
 *Hint.* Take $x_1 = x$, $W_1 = y/x$, $W_2 = z/x$ and $\theta = 0$. Writing $f = \sum_dx^dg_d(W_1, W_2)$ with $g_d \in k[W_1, W_2]$, from the homogeneous parts of $f$, shows that $|\cdot|$ is the order in $x$ over $k(W_1, W_2)$, so $K_0 = K$. Also $y^2 - xz = x^2(W_1^2 - W_2)$.
 
@@ -64,7 +64,7 @@ The exercises are of three kinds: checks of statements in the text, computations
 
 *Hint.* Since $\lambda^{1/p} + f$ is transcendental over $k^{1/p}(x)$, the substitution is injective on $k[x, z]$. The residue field lies in $k^{1/p}$ and contains $\bar z = \lambda^{1/p}$. Since $s = 0$ the list of residue coordinates is empty, and (C3) asks that $\kappa(R)$ be separable over $k$. For the last part try $B = k[x, xz]$, a polynomial ring in two variables whose centre is $(x, xz)$. Section 17.6 returns to imperfect ground fields.
 
-**Exercise 13.7.13 (check).** Let $v_2$ be the valuation of $k(x, y)$ of Example 4.1.6, with values in $\mathbb Z^2$ ordered lexicographically. Show that there is no real absolute value on $k(x, y)$ whose valuation ring is $\mathcal O_{v_2}$. Show that the local ring of the chart $(k[x, y]_{(x)}; x; \emptyset; y)$ of $(k(x, y), e^{-\operatorname{ord}_x})$ is the valuation ring of the rank one coarsening of $v_2$, and explain why Theorem 13.1.11, applied to this absolute value, does not give local uniformization of $v_2$.
+**Exercise 13.7.13 (check).** Let $v_2$ be the valuation of $k(x, y)$ of Example 4.1.6, with values in $\mathbb Z^2$ ordered lexicographically. Show that there is no real absolute value on $k(x, y)$ whose valuation ring is $\mathcal O_{v_2}$. Show that the local ring of the chart $(k[x, y]_{(x)}; x;\,; y)$ of $(k(x, y), e^{-\operatorname{ord}_x})$ is the valuation ring of the rank one coarsening of $v_2$, and explain why Theorem 13.1.11, applied to this absolute value, does not give local uniformization of $v_2$.
 
 *Hint.* An order preserving embedding of $\mathbb Z^2$ with the lexicographic order into $\mathbb R$ would send $(0, 1)$ to some $\varepsilon > 0$ and $(1, 0)$ to some $a$ with $n\varepsilon < a$ for all $n$. The centre of $v_2$ on $k[x, y]$ is $(x, y)$, while the centre of $\operatorname{ord}_x$ is $(x)$.
 

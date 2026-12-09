@@ -48,7 +48,7 @@ $$P = Y(Y^2 - x^2)(Y - x) = Y(Y - x)^2(Y + x) \in k[x][Y].$$
 The zeros of $P$ are $0$, $x$ (twice) and $-x$; they lie in $l = k(x)$, so none of them is in the disc $B_l(y) = \{y\}$, and $\mathrm{pot}(l, y, P) = 0$. The first measure entry is $0$, and Step 1 of the proof of Theorem 17.3.2 applies: Theorem 15.2.3 gives the chart. Here we can write it down.
 
 *The chart.* The zero of $P$ closest to $y$ is $x$, with $|y - x| = |x|^3$; the others have $|y - 0| = |y + x| = |x|$. As in Example 15.2.5, put
-$$\zeta = \frac{y - x}{x^3} = 1 + \frac{h_0}{x^3}, \qquad C = (k[x, \zeta]_{(x, \zeta - 1)};\ x;\ \zeta - 1;\ \emptyset).$$
+$$\zeta = \frac{y - x}{x^3} = 1 + \frac{h_0}{x^3}, \qquad C = (k[x, \zeta]_{(x, \zeta - 1)};\ x;\ \zeta - 1;\ ).$$
 Example 15.2.5 shows that $C$ is a monomial chart of $K$ with monomial denominators over $k[x, y]$ and that $y/x = 1 + x^2\zeta \in R_C$. In $C$,
 $$y = x(1 + x^2\zeta), \qquad y - x = x^3\zeta, \qquad y + x = x(2 + x^2\zeta),$$
 and $\zeta$, $1 + x^2\zeta$ and $2 + x^2\zeta$ are units of $R_C$, with residues $1$, $1$ and $2$. Hence
