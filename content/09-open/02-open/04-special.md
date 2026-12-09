@@ -18,7 +18,7 @@ Let $N \cong \mathbb{Z}^n$ be a lattice, and let $\sigma \subseteq N_\mathbb{R}$
 
 Node: SG0000001T · Lean: in parts, below
 
-Lean: the regular subdivision of the fan is `Singularity.toric_resolution`, and the toric variety of the subdivided fan is regular by `Singularity.toric_resolution_regular`. The toric morphism is an isomorphism over the regular locus by `Singularity.toric_resolution_isIso_regularLocus`. It is projective by `Singularity.toric_resolution_isLocallyProjective`, and the complement of the torus is an snc divisor by `Singularity.toric_resolution_isSncDivisor_boundary`. These two rest on named hypotheses for parts of Corollary 6.5.4 and Proposition 6.4.4 of Volume 10: `Singularity.Fan.StarSubdivisionIsNormalizedBlowup` and `Singularity.Fan.BoundaryLogChartFree`.
+Lean: the regular subdivision of the fan is `Singularity.toric_resolution`, and the toric variety of the subdivided fan is regular by `Singularity.toric_resolution_regular`. The toric morphism is an isomorphism over the regular locus by `Singularity.toric_resolution_isIso_regularLocus`. It is projective by `Singularity.toric_resolution_isLocallyProjective`, and the complement of the torus is an snc divisor by `Singularity.toric_resolution_isSncDivisor_boundary`. The projectivity rests on a named hypothesis for part of Corollary 6.5.4 of Volume 10, `Singularity.Fan.StarSubdivisionIsNormalizedBlowup`; the snc divisor needs no hypothesis.
 
 The proof is combinatorial [KKMS, Ful93]. It subdivides each cone until all the cones are regular, and it does not use the characteristic of $k$. Thus toric varieties are no test for the difficulties of Section 2.2.
 
