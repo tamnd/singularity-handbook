@@ -27,7 +27,7 @@ Target T0 is the assembly of Targets T1 to T9 into the open case $\mathrm{Res}(p
 
 Edition 0.15.84 brings the Lean status of Volume 10 to singularity-lean v0.11.96: the conjugation theorem is proved in Lean and leaves every list of named inputs, Theorem 24.3.1 is proved from named hypotheses, Example 17.2.6 is in Lean, and Appendix D counts 259 proved results out of 369.
 
-Edition 0.15.83 brings the Lean status of Volume 10 to singularity-lean v0.11.95: Krull's bound for immediate extensions is proved in Lean and leaves every list of named inputs, Propositions 3.1.4 and 3.3.7, Corollary 4.6.5 and Lemma 5.1.3 are proved, and Appendix D counts 259 proved results out of 369
+Edition 0.15.83 brings the Lean status of Volume 10 to singularity-lean v0.11.95: Krull's bound for immediate extensions is proved in Lean and leaves every list of named inputs, Propositions 3.1.4 and 3.3.7, Corollary 4.6.5 and Lemma 5.1.3 are proved, and Appendix D counts 259 proved results out of 369.
 
 Edition 0.15.82 brings the Lean status of Volume 10 to singularity-lean v0.11.94: Theorem 3.3.6 and Proposition 3.3.7 are proved with Fitting ideals, Definition 3.6.1 is stated in Lean, Appendix A.6.8(a) is proved in the form with a rational point, and the new Appendix A.1.19 records that excellent rings are Nagata rings.
 
