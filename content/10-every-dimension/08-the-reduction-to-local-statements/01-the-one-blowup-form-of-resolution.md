@@ -116,9 +116,9 @@ Resolution of a pair also makes any ideal cosupported in $B$ monomial. The proof
 
 **Corollary 8.1.7 (monomial principalization).** Assume $\mathrm{OB}_n(k)$. Let $(X, B)$ be a pair over $k$ with $\dim X \le n$, and let $I \subseteq \mathcal O_X$ be a coherent ideal with $V(I) \subseteq B$. Then there is a strong resolution $J'$ of $(X, B)$ such that, with $\sigma \colon W = \operatorname{Bl}_{J'} X \to X$, the ideal $I\mathcal O_W$ is invertible and is generated at every point $w \in W$ by a monomial in local equations of the components of $\sigma^{-1}(B)$ through $w$.
 
-Node: SG0V100807 · Lean: none
+Node: SG0V100807 · Lean: `Singularity.OneBlowupInDim.exists_monomialPrincipalization`
 
-Lean: only the form that assumes `OB_n(k)` in the monomial form `Singularity.OneBlowupMonomialInDim`, which is `Singularity.OneBlowupMonomialInDim.exists_monomialPrincipalization`.
+Lean: `Singularity.OneBlowupInDim.exists_monomialPrincipalization`, from $\mathrm{OB}_n(k)$, `Singularity.OneBlowupInDim`, with no other hypotheses. It follows the proof below, with a blowup of a variety again a variety, `Singularity.IsBlowup.isVariety`, of no larger dimension, `Singularity.IsBlowup.topologicalKrullDim_le`.
 
 *Proof.* Idea of the proof: blow up $I$, apply $\mathrm{OB}_n(k)$ to the result with the preimage of $B$, and read off the monomial form from Lemma 8.1.2(2). We give the steps.
 
