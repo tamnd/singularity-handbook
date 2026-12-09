@@ -84,7 +84,7 @@ In particular a Hensel root $\theta$ over $A \subseteq K$ lies in $K^h$: the New
 
 ### Charts are étale over a polynomial ring
 
-The coordinates of a chart are, up to an étale extension, the variables of a polynomial ring. This is the precise sense in which a chart is a coordinate system. Only part (a) is used later in this chapter, through Lemma 13.3.6.
+The coordinates of a chart are, up to an étale extension, the variables of a polynomial ring. This is the precise sense in which a chart is a coordinate system. Part (a) is used later in this chapter, in the proof of Lemma 13.3.6, whose last assertion also refers to part (c).
 
 **Lemma 13.3.3 (standard étale presentation).** Let $C = (R; x; y; W)$ be a monomial chart of a valued function field $K$, $n = \operatorname{trdeg}_kK$ and $z = (z_1, \dots, z_n) = (x_1, \dots, x_r, y_1, \dots, y_c, W_1, \dots, W_s)$.
 
