@@ -14,7 +14,7 @@ Chapter 23 passes from F-finite ground fields to other fields by writing a field
 
 Node: SG0V10A601 · Lean: none
 
-Lean: only the case of fields is stated, as the named input `Singularity.SchemeOverFilteredUnion`. The case of an affine scheme is proved, `Singularity.schemeOverFilteredUnion_of_isAffine`, from the algebra version `Singularity.exists_finset_tensor_algEquiv`.
+Lean: the case of fields is stated as `Singularity.SchemeOverFilteredUnion`, and it is proved for a separated scheme $X$ of finite type over $K$, which covers varieties, as `Singularity.schemeOverFilteredUnion_of_isSeparated`: the models of the charts of a finite affine cover closed under intersections, `Singularity.exists_finite_affine_infClosed`, glue, by `Singularity.exists_isPushout_modelSubring` and `Singularity.exists_finset_isPushout_modelSubring`. The case of an affine scheme is `Singularity.schemeOverFilteredUnion_of_isAffine`, from the algebra version `Singularity.exists_finset_tensor_algEquiv`. The results of Chapter 23 apply A.6.1 only to separated schemes, so they do not take it as a hypothesis in Lean. A.6.1 for a filtered colimit of rings, or for a scheme that is not separated, is not in Lean.
 
 *Reference:* [Stacks, Tag 01ZM]; [EGA4, Section 8], in particular [EGA4, 8.8.2 and 8.10.5]. *Used in:* Proposition 23.1.3; Sections 1.6 and 23.1.
 

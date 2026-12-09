@@ -50,7 +50,7 @@ Part (a) has no converse in the other direction: $K/E$ need not be separable whe
 
 Node: SG0V102303 · Lean: in parts, below
 
-Lean: with the cited input `Singularity.SchemeOverFilteredUnion` (A.6.1) as a hypothesis, the existence of $X_E$ is `Singularity.exists_model_over_subfield`, and the claim on every such $X_E$ is `Singularity.isVariety_of_isPullback_specOfSubfield`, which uses the dimension claim of A.6.4, proved as `Singularity.krullDimBaseChangeField_holds`. Appendix A.6.2 is proved.
+Lean: the existence of $X_E$ is `Singularity.exists_model_over_subfield`, from A.6.1 for separated schemes, `Singularity.schemeOverFilteredUnion_of_isSeparated`, and the claim on every such $X_E$ is `Singularity.isVariety_of_isPullback_specOfSubfield`, which uses the dimension claim of A.6.4, proved as `Singularity.krullDimBaseChangeField_holds`. Appendix A.6.2 is proved.
 
 *Proof.* *Existence.* The field $K$ is the union of the directed family of its subfields $K_i$ that are finitely generated over $\mathbb F_p$, so $\operatorname{Spec}K = \lim_i\operatorname{Spec}K_i$, a limit of affine schemes along affine transition maps. Since $K$ is Noetherian, $X$ is of finite presentation over $K$. By [Stacks, Tag 01ZM] there are an index $i$ and a scheme $X_i$ of finite presentation over $K_i$ with $X_i \times_{K_i}K \cong X$. Let $S$ be a finite set of generators of $K_i$ over $\mathbb F_p$. If $E \supseteq S$, then $E \supseteq K_i$, and $X_E = X_i \times_{K_i}E$ satisfies $X_E \times_EK = X_i \times_{K_i}K \cong X$. Concretely, $S$ consists of the coefficients of the equations of a finite affine cover of $X$ and of the gluing data; compare [EGA4, 8.8.2 and 8.10.5].
 
