@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.121] - 2026-12-10
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.136. In characteristic p, part 2 of Theorem 6.3.5 follows from A.3.2, and Proposition 9.1.2(c) holds on locally Noetherian normal schemes; the proposition stays partial. The map notes also record Step 5 of the finiteness of normalization for Theorem 6.2.4 and further steps of row 3 of Theorem 12.1.3. No status changes. Appendix D still counts 302 of the 369 results as proved, 43 as proved from named hypotheses, 8 as partial and 16 as stated.
+
 ## [0.15.120] - 2026-12-10
 
 ### Changed
