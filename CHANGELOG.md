@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.108] - 2026-12-10
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.121. Parts (c) and (d) of Theorem 4.5.3 are now proved in Lean: the inertia field and the ramification field have the residue fields, value groups and degrees of the theorem, with no defect. Only the isomorphism of part (b) is left, so the result stays partial. Steps towards Proposition 2.5.2, Theorem 4.3.3 over any field of characteristic p and Appendix A.1.19 are recorded in the map. Appendix D still counts 294 of the 369 results as proved, 43 as proved from named hypotheses, 13 as partial and 19 as stated.
+
 ## [0.15.107] - 2026-12-10
 
 ### Changed
