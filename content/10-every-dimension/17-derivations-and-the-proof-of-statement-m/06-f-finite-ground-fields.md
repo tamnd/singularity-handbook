@@ -108,7 +108,7 @@ The perfectness of $F$ is used only through $\mathrm M_{n+e}(F)$, and the F-fini
 
 Node: SG0V10170T · Lean: `Singularity.Monomialization.monomializationRatRank_of_finiteType_over_perfect`
 
-Lean: `Singularity.Monomialization.monomializationRatRank_of_finiteType_over_perfect`, for one $n$, in the form of the book (`Singularity.RankOneMonomializationRatRankOver`), with the cited inputs `Singularity.Monomialization.MonomializationInputs` over $F$ as a hypothesis; the weaker form is `Singularity.Monomialization.monomialization_of_finiteType_over_perfect`.
+Lean: `Singularity.Monomialization.monomializationRatRank_of_finiteType_over_perfect`, for one $n$, in the form of the book (`Singularity.RankOneMonomializationRatRankOver`), from Statements O, X and T over $F$, with no other hypothesis; the weaker form is `Singularity.Monomialization.monomialization_of_finiteType_over_perfect`.
 
 *Proof.* Let $e = \operatorname{trdeg}_Fk$ and $n \ge 0$. Theorem 17.5.1 gives $\mathrm M_{n+e}(F)$, and Theorem 17.6.3 gives $\mathrm M_n(k)$. $\square$
 

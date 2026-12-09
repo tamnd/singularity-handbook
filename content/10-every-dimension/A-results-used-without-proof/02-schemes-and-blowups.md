@@ -44,9 +44,9 @@ Here *projective* is meant in the sense of [EGA2, (5.5.2)]: a closed immersion i
 
 **A.2.7 (Nagata's compactification theorem).** Let $S$ be a quasi-compact and quasi-separated scheme. Every separated morphism of finite type $U \to S$ factors as an open immersion $U \to \bar U$ followed by a proper morphism $\bar U \to S$. In particular every separated scheme of finite type over a field $k$ is an open subscheme of a scheme proper over $k$.
 
-Node: SG0V10A207 · Lean: none
+Node: SG0V10A207 · Lean: in parts, below
 
-Lean: only the case of a field, the one that Corollary 25.1.1 uses, is stated, as the named input `Singularity.NagataCompactification`.
+Lean: only the case of a field, the one that Corollary 25.1.1 uses, is stated, as the named input `Singularity.NagataCompactification`. The case of an integral scheme, separated and of finite type over a field, is proved, `Singularity.NagataScheme.exists_compactification_of_isIntegral`; the general case is not in Lean.
 
 *Reference:* [Con07, Theorem 4.1]. *Used in:* Section 25.1.
 
