@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.84] - 2026-12-09
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.96. The conjugation theorem (Appendix A.4.8) is now proved in Lean, so it leaves the named inputs of Theorems 5.2.5 and 5.3.7 and Proposition 20.2.4. Theorem 24.3.1 has all three claims in Lean: the toric morphism is projective, it is an isomorphism over the regular locus and the complement of the torus is an snc divisor, under named hypotheses for Proposition 6.4.4(6) and (7) and Corollary 6.5.4(2), so it is proved from named hypotheses; Volume 9 follows. Example 17.2.6 is in Lean, and the Lean lines of Proposition 6.4.6, Corollary 6.5.4, Theorems 7.5.3 and 7.5.4, Examples 16.1.2, 16.6.5 and 17.2.5 and Worked example 20.4.6 are updated. Appendix D now counts 259 proved, 61 proved from named hypotheses, 24 partial and 25 stated, out of 369.
+
 ## [0.15.83] - 2026-12-09
 
 ### Changed
