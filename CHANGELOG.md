@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.89] - 2026-12-09
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.101. In Corollary 6.5.4, the toric morphism $f$ is proper and toric varieties are separated, and the ideal $I'$ is glued to an ideal sheaf on $X_\Sigma$; the snc boundary of part 1 is still open. Part 5 of Proposition 6.4.4 is now in Lean on $X_\Sigma$. In Theorem 7.5.3, the Lean line now names the retraction $r$: it exists, is unique, is the identity on the skeleton, increases seminorms and has one point fibres over the points $\Phi_S(\alpha)$ of the closed strata with $\alpha$ linearly independent over $\mathbb Q$; the continuity of $r$ is not yet in Lean, and the theorem stays partial. The Lean lines of Examples 7.3.9 (the separation of $w'$ and $w_{1/2}$) and 7.5.6 (parts 5 to 8, the fibres over the segment) are extended. Appendix D still counts 260 proved, 62 proved from named hypotheses, 22 partial and 25 stated, out of 369.
+
 ## [0.15.88] - 2026-12-09
 
 ### Changed
