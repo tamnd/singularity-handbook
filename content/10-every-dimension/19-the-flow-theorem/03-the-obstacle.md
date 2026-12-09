@@ -138,9 +138,9 @@ $$\Bigl|\sum_I\tau^Ia_I^p\Bigr| = \max_I|\tau^Ia_I^p|.$$
 
 (e) $K$ has an orthogonal $p$-basis if and only if $\delta(v) = 0$. In particular, by Proposition 19.2.4, no $p$-basis of $K$ is orthogonal when $\operatorname{cork}(v) > 0$.
 
-Node: SG0V10190B · Lean: none
+Node: SG0V10190B · Lean: in parts, below
 
-Lean: (a) is `Singularity.exists_isInitialFormPBasis`, (b) is `Singularity.valuation_sum_initialMonomial`, and the $p$-independence in (c) is `Singularity.linearIndependent_initialMonomial`, for `Singularity.IsInitialFormPBasis`. The extension to a $p$-basis in (c), and (d) and (e), are not in Lean.
+Lean: (a) is `Singularity.exists_isInitialFormPBasis`, (b) is `Singularity.valuation_sum_initialMonomial`, and in (c) the $p$-independence is `Singularity.linearIndependent_initialMonomial` and the extension to a $p$-basis is `Singularity.exists_isPBasisSet_superset_initialForm`, for `Singularity.IsInitialFormPBasis`. (d) is `Singularity.exists_valuation_sub_sum_initialMonomial_lt`. (e) is `Singularity.exists_isOrthogonalPBasis_iff`, for the orthogonal $p$-bases `Singularity.IsOrthogonalPBasis`, and its last claim is `Singularity.not_isOrthogonalPBasis_of_corank_pos`.
 
 *Idea of the proof.* A component $\tau^Ia_I^p$ has a value whose class modulo $p\Gamma_v$ is determined by the first $e'$ entries of $I$; components with different classes cannot cancel. Components in the same class are compared after division by the largest one, and then their residues cannot cancel because the residues of the last $s'$ elements form a $p$-basis of $\kappa_v$. For (e) the same two counts bound the number of components that an orthogonal $p$-basis can have.
 
