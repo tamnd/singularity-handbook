@@ -26,7 +26,7 @@ This is [Tem17, Theorem 1.2.5]. For non-integral $X$ Temkin uses a general notio
 
 **Corollary 3.3.3.** Let $X$ be an integral variety over a field $k$ of characteristic $p > 0$, and let $Z \subsetneq X$ be a proper closed subset. There is an alteration $\varphi \colon X_1 \to X$, with $X_1$ integral and regular and $\varphi$ projective, whose degree is a power of $p$, such that $\varphi^{-1}(Z)$ is a strict normal crossings divisor. If $k$ is perfect, then $\varphi$ can be chosen generically étale, and then $X_1$ is smooth over $k$.
 
-Node: SG0000001N · Lean: `Singularity.exists_regular_p_alteration` (planned, no Lean statement yet)
+Node: SG0000001N · Lean: `Singularity.exists_regular_p_alteration` (the statement only)
 
 *Proof.* Apply Theorem 3.3.2 with $S = \operatorname{Spec} k$. The set $Z$ is nowhere dense, because $X$ is irreducible and $Z \ne X$. Since $X$ is integral, we can take $X'$ integral [Tem17, 1.2.4], and we put $X_1 = X'$. Since $\operatorname{char}(X) = \{p\}$, the degree is a power of $p$. If $k$ is perfect, then $b$ is separable, so $k(X_1)/k(X)$ is separable, and $\varphi$ is generically étale by Lemma 1.1.5. A regular scheme of finite type over a perfect field is smooth over it. $\square$
 

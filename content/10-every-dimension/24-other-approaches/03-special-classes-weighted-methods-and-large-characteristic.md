@@ -16,7 +16,9 @@ A toric variety is defined by a fan, a finite collection of rational polyhedral 
 
 **Theorem 24.3.1 (toric resolution).** Let $k$ be a field and $X_\Sigma$ the toric variety over $k$ of a fan $\Sigma$ in $N_{\mathbb R}$. There is a fan $\Sigma'$ that subdivides $\Sigma$, contains every cone of $\Sigma$ that is spanned by part of a basis of $N$, and consists of such cones, such that the toric morphism $X_{\Sigma'} \to X_\Sigma$ is projective. Then $X_{\Sigma'}$ is regular, the morphism is an isomorphism over the regular locus of $X_\Sigma$, and the complement of the torus in $X_{\Sigma'}$ is an snc divisor.
 
-Node: SG0000001T · Lean: none
+Node: SG0000001T · Lean: in parts, below
+
+Lean: the fan $\Sigma'$, a regular subdivision of $\Sigma$ that is projective over $\Sigma$ and contains every regular cone of $\Sigma$, is `Singularity.toric_resolution`. The claims on the toric varieties are not in Lean.
 
 This is proved in Section 6.5 (Theorem 6.5.3 and Corollary 6.5.4), following Kempf, Knudsen, Mumford and Saint-Donat [KKMS, Chapter I]; see also [Ful93, Section 2.6] and [CLS, Chapter 11]. The projective subdivision is the normal fan of the Newton polyhedron of a monomial ideal, so the resolution is the normalized blowup of a monomial ideal.
 

@@ -96,6 +96,8 @@ The next theorem is the structure theory of log regular rings, due to Kato, whic
 
 Node: SG0V10060Q · Lean: none
 
+Lean: stated as the cited inputs `Singularity.KatoLogRegularNormal` (part 1) and `Singularity.KatoLogRegularLocusOpen` (part 2, in characteristic $p$), which Lean does not prove.
+
 For part 2 see [Kat94]; Chapter 9 restates it with the further results of Kato that the control theory needs. Part 1 explains the role of normality in this book: a log regular model is normal, so it is reached by normalized blowups, and Section 6.2 is the bridge from normalized blowups to blowups. For E2a, part 1 can be seen directly: $k[s^2, st, t^2]$ is the ring of the monoid $\{(i, j) \in \mathbb N^2 : i + j \text{ even}\}$, which is $k[s, t] \cap k[s^{\pm 2}, (st)^{\pm 1}]$ (two rings spanned by monomials meet in the span of the common monomials). An element of the fraction field $k(s^2, st)$ that is integral over this ring lies in the integrally closed ring $k[s, t]$ and in the Laurent polynomial ring $k[s^{\pm 2}, (st)^{\pm 1}]$, which is integrally closed with fraction field $k(s^2, st)$; so it lies in the intersection.
 
 ### Two facts about snc divisors

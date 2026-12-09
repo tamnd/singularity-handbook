@@ -40,7 +40,7 @@ The variety $X'/P$ is in general singular. If $X'$ is regular, then $X'/P$ has q
 
 **Theorem 3.2.4 (Gabber).** Let $k$ be a field, let $\ell$ be a prime different from the characteristic of $k$, let $X$ be a separated $k$-scheme of finite type, and let $Z \subseteq X$ be a nowhere dense closed subset. There are a finite extension $k'$ of $k$ of degree prime to $\ell$ and a projective $\ell'$-alteration $h \colon \tilde X \to X$ over $\operatorname{Spec} k' \to \operatorname{Spec} k$, such that $\tilde X$ is smooth and quasi-projective over $k'$, and $h^{-1}(Z)$ is the support of a relative strict normal crossings divisor in $\tilde X$ over $k'$.
 
-Node: SG0000001M · Lean: `Singularity.exists_regular_alteration_coprime` (planned, no Lean statement yet)
+Node: SG0000001M · Lean: `Singularity.exists_regular_alteration_coprime` (the statement only)
 
 This is [ILO14, Exposé X, Theorem 2.1]. A relative strict normal crossings divisor in $\tilde X$ over $k'$ is a divisor $\sum_{i \in I} D_i$ such that each $D_i$ is a closed subscheme of codimension 1, smooth over $k'$, and each scheme-theoretic intersection $\bigcap_{i \in J} D_i$ with $J \subseteq I$ is smooth over $k'$. Two points of the statement need care. First, $\tilde X$ is smooth over the finite extension $k'$, and not over $k$. If $k$ is not perfect, then $k'/k$ can be inseparable, and $\tilde X$ need not be smooth over $k$. It is regular, because it is smooth over a field. Second, the alteration $h$ is not Galois in general.
 
