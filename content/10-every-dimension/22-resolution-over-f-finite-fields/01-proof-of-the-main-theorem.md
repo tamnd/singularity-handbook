@@ -64,9 +64,9 @@ Part IV does not prove Statement M. It reduces it, over perfect fields, to three
 
 **Theorem 22.1.3 (perfect ground fields, with the Statements of Part IV).** Let $k$ be a perfect field of characteristic $p$ and $n \ge 0$. Assume Statements O and X in transcendence degree $d$ for $1 \le d \le n - 1$ and Statement $\mathrm T_n$ (Chapter 17), assume Statements $\mathrm F_n(k)$, $\mathrm C_n(k)$ and $\mathrm P_n(k)$, and assume that Question 8.4.3 has a positive answer for $k$ and $n$. Then the conclusions (1) to (3) of Theorem 22.1.1 hold over $k$.
 
-Node: SG0V102201 · Lean: none
+Node: SG0V102201 · Lean: `Singularity.resolution_of_perfect_of_statements`
 
-Lean: the form with the named inputs `Singularity.Monomialization.MonomializationInputs`, results of Chapters 13 and 14, and `Singularity.OneBlowup.OneBlowupInputs`, the inputs of the proof of Theorem 12.3.1, as hypotheses is `Singularity.resolution_of_perfect_of_statements`. The two cases of the remark after the theorem are `Singularity.resolution_two_of_perfect`, which assumes $\mathrm{F}_2(k)$, $\mathrm{C}_2(k)$, $\mathrm{P}_2(k)$ and Question 8.4.3 and takes $\mathrm{M}_2(k)$ from Proposition 22.3.2, and `Singularity.resolution_three_of_perfect`, which assumes $\mathrm{F}_3(k)$, $\mathrm{C}_3(k)$, $\mathrm{P}_3(k)$, Question 8.4.3 and Statements O and X in transcendence degree $2$, with $\mathrm{T}_3$ from Corollary 17.2.14(b) and Statements O and X in transcendence degree $1$ from Corollary 22.3.5. Both take the cited inputs of A.7 and `Singularity.OneBlowup.OneBlowupInputs` as further hypotheses, and the case $n = 3$ also `Singularity.Monomialization.MonomializationInputs`.
+Lean: the form with the named inputs `Singularity.Monomialization.MonomializationInputs`, Theorem 13.4.3 with A.4.15 and A.4.14, and `Singularity.OneBlowup.OneBlowupInputs`, the inputs of the proof of Theorem 12.3.1, as hypotheses is `Singularity.resolution_of_perfect_of_statements`. The two cases of the remark after the theorem are `Singularity.resolution_two_of_perfect`, which assumes $\mathrm{F}_2(k)$, $\mathrm{C}_2(k)$, $\mathrm{P}_2(k)$ and Question 8.4.3 and takes $\mathrm{M}_2(k)$ from Proposition 22.3.2, and `Singularity.resolution_three_of_perfect`, which assumes $\mathrm{F}_3(k)$, $\mathrm{C}_3(k)$, $\mathrm{P}_3(k)$, Question 8.4.3 and Statements O and X in transcendence degree $2$, with $\mathrm{T}_3$ from Corollary 17.2.14(b) and Statements O and X in transcendence degree $1$ from Corollary 22.3.5. Both take the cited inputs of A.7 and `Singularity.OneBlowup.OneBlowupInputs` as further hypotheses, and the case $n = 3$ also `Singularity.Monomialization.MonomializationInputs`.
 
 *Proof.* Step 1 ($k$ is F-finite). A perfect field is F-finite with empty $p$-basis (Proposition 3.2.5).
 
@@ -82,9 +82,9 @@ Over a field that is not perfect, Part IV reaches Statement M only through a per
 
 **Theorem 22.1.4 (fields finitely generated over a perfect field).** Let $F$ be a perfect field of characteristic $p$, let $k \supseteq F$ be a field finitely generated over $F$ with $\operatorname{trdeg}_F k = r$, and let $n \ge 0$. Assume Statements O and X in transcendence degree $d$ for $1 \le d \le n + r - 1$ and Statement $\mathrm T_{n + r}$, all over $F$; assume Statements $\mathrm F_{n + r}(F)$, $\mathrm C_n(k)$ and $\mathrm P_n(k)$; and assume that Question 8.4.3 has a positive answer for $k$ and $n$. Then the conclusions (1) to (3) of Theorem 22.1.1 hold over $k$.
 
-Node: SG0V102202 · Lean: none
+Node: SG0V102202 · Lean: `Singularity.resolution_of_finiteType_over_perfect`
 
-Lean: the form with the named inputs `Singularity.Monomialization.MonomializationInputs`, results of Chapters 13 and 14, and `Singularity.OneBlowup.OneBlowupInputs`, the inputs of the proof of Theorem 12.3.1, as hypotheses is `Singularity.resolution_of_finiteType_over_perfect`.
+Lean: the form with the named inputs `Singularity.Monomialization.MonomializationInputs`, Theorem 13.4.3 with A.4.15 and A.4.14, and `Singularity.OneBlowup.OneBlowupInputs`, the inputs of the proof of Theorem 12.3.1, as hypotheses is `Singularity.resolution_of_finiteType_over_perfect`.
 
 *Proof.* Step 1 ($k$ is F-finite). By Proposition 3.2.5, $k$ has a $p$-basis of $r$ elements.
 

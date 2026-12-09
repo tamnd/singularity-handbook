@@ -16,7 +16,7 @@ We now put the pieces together. Corollary 17.4.2 gives local monomialization of 
 
 Node: SG0V10170N · Lean: none
 
-Lean: only the weaker form of Statement M recorded by `Singularity.RankOneMonomializationOver`, with the inputs `Singularity.Monomialization.MonomializationInputs` as a hypothesis, `Singularity.Monomialization.monomialization_of_perfect`. For $n = 3$ and $p > 0$, $\mathrm M_3(k)$ in this form from Statements O and X in transcendence degree $2$ alone, with $\mathrm T_3$ from Corollary 17.2.14(b), is `Singularity.Monomialization.monomialization_three_of_statementO_two`, which also takes these inputs and the cited resolution theorems as hypotheses.
+Lean: only the weaker form of Statement M recorded by `Singularity.RankOneMonomializationOver`, with the inputs `Singularity.Monomialization.MonomializationInputs` as a hypothesis, `Singularity.Monomialization.monomialization_of_perfect`. The inputs are Theorem 13.4.3 and the theorems of Kaplansky and Krull, A.4.15 and A.4.14, from which Lean proves Proposition 14.1.1(b). For $n = 3$ and $p > 0$, $\mathrm M_3(k)$ in this form from Statements O and X in transcendence degree $2$ alone, with $\mathrm T_3$ from Corollary 17.2.14(b), is `Singularity.Monomialization.monomialization_three_of_statementO_two`, which also takes these inputs and the cited resolution theorems as hypotheses.
 
 *Proof.* Let $K/k$ be a function field of transcendence degree $m \le n$, $V$ a valuation ring of $K$ of rank one with $k \subseteq V$, $A \subseteq V$ a finitely generated $k$-algebra with fraction field $K$, and $\Psi \subseteq K^\times$ finite.
 
@@ -40,7 +40,7 @@ Statement M with $\Psi = \emptyset$ is local uniformization of rank one valuatio
 
 Node: SG0V10170P · Lean: none
 
-Lean: part (a) for each $n$, `Singularity.Monomialization.localUniformization_of_perfect`, with the inputs of Theorem 17.5.1, `Singularity.Monomialization.MonomializationInputs`, as a hypothesis; they are Theorem 13.4.3, which gives Corollary 17.4.2, and Proposition 14.1.1(b), which are not proved. Part (b), which rests on the cited Theorem 13.5.2, is not in Lean.
+Lean: part (a) for each $n$, `Singularity.Monomialization.localUniformization_of_perfect`, with the inputs of Theorem 17.5.1, `Singularity.Monomialization.MonomializationInputs`, as a hypothesis; they are Theorem 13.4.3, which gives Corollary 17.4.2, and the theorems of Kaplansky and Krull, A.4.15 and A.4.14, which give Proposition 14.1.1(b), and Lean does not prove them. Part (b), which rests on the cited Theorem 13.5.2, is not in Lean.
 
 *Proof.* (a) Write $K = k(\gamma_1, \dots, \gamma_s)$ with all $\gamma_i \ne 0$, and let $\gamma_i' \in \{\gamma_i, \gamma_i^{-1}\}$ be an element lying in $V$, which exists because $V$ is a valuation ring. The algebra $A = k[S, \gamma'_1, \dots, \gamma'_s]$ is finitely generated over $k$, lies in $V$ and has fraction field $K$. Theorem 17.5.1 with this $A$ and $\Psi = \emptyset$ gives a finitely generated $A$-subalgebra $B \subseteq V$ with fraction field $K$ whose local ring at the centre is regular. It contains $S$. This is Corollary 13.1.12, with Corollary 17.4.2 as its hypothesis.
 
