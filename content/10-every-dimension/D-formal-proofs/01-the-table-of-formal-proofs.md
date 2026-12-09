@@ -146,7 +146,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Theorem 7.5.5 | SG0V10070X | `Singularity.SncLinkDeformationRetract` | stated |
 | Theorem 7.6.3 | SG0V100710 | `Singularity.IsPair.link_of_isBlowup`, `Singularity.IsPair.link_of_isNormalizedBlowup` | proved |
 | Proposition 7.6.4 | SG0V100711 | `Singularity.LinkPoint.range_reduction` | proved |
-| Proposition 7.6.5 | SG0V100712 | `Singularity.IsBlowup.stratumBlowup_part_one` | partial |
+| Proposition 7.6.5 | SG0V100712 | `Singularity.IsBlowup.stratumBlowup_part_one`, `Singularity.IsBlowup.image_comap_skeleton`, `Singularity.IsBlowup.isMonomialAt_comap_of_isGenericPoint` | partial |
 | Proposition 7.6.6 | SG0V100713 | `Singularity.IsPair.exists_iso_of_idealNorm_eq` | proved |
 | Lemma 8.1.2 | SG0V100801 | `Singularity.exists_isOpen_isSncDivisor_of_eq_span_prod` | proved |
 | Proposition 8.1.4 | SG0V100805 | `Singularity.IsBlowup.isLocallyProjective`, `Singularity.IsStrongResolutionOfPair.consequences`, `Singularity.IsStrongResolutionOfPair.birationalOver` | proved |

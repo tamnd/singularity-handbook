@@ -64,7 +64,7 @@ The method of this book produces more than a regular local ring. Theorem 13.1.11
 
 Node: SG0V10130Y · Lean: in parts, below
 
-Lean: part (a) is proved, `Singularity.Monomialization.hasLocalUniformization_of_rankOne`, by the induction on the rank sketched below. Part (b) is stated, not proved, as `Singularity.Monomialization.ReductionToRankOne`; its cited proof has a gap, described at the end of the sketch.
+Lean: part (a) is proved, `Singularity.Monomialization.hasLocalUniformization_of_rankOne`, by the induction on the rank sketched below. Part (b) is stated, not proved, as `Singularity.Monomialization.ReductionToRankOne`; its cited proof has a gap, described at the end of the sketch. The reduction to rank one over one fixed field that the open case in dimension 4 uses, `Singularity.RankOneReductionOverField`, follows from part (a) and is proved, `Singularity.rankOneReductionOverField_holds`.
 
 The theorem is cited; we do not prove it. It does not need $k$ to be perfect. Its hypothesis concerns all function fields of transcendence degree at most $n$, not only the field under study, because the proof passes to residue rings of smaller transcendence degree.
 
