@@ -34,7 +34,7 @@ The field $K = \mathbb F_p(t_1, t_2, \dots)$ is not an own-hull field. A finite 
 
 Node: SG0V10230F · Lean: `Singularity.resolution_of_ownHull`
 
-Lean: part (d), with the cited result A.6.3 as a hypothesis; A.6.1 is proved for separated schemes, which is the case used. Part (a) is `Singularity.isOwnHull_sepHull` and `Singularity.countable_sepHull_finset`, part (b) is `Singularity.resolution_of_sepHull`, and part (c) is `Singularity.isFU_iff_isFFiniteField_of_isOwnHull`.
+Lean: part (d), with A.6.3 proved for schemes locally of finite type, `Singularity.separableGeometricallyRegular_holds`; A.6.1 is proved for separated schemes, which is the case used. Part (a) is `Singularity.isOwnHull_sepHull` and `Singularity.countable_sepHull_finset`, part (b) is `Singularity.resolution_of_sepHull`, and part (c) is `Singularity.isFU_iff_isFFiniteField_of_isOwnHull`.
 
 *Proof.* (a) $C_{C_K(S)}(S) = C_K(S)$ by Proposition 23.1.7(c), so $C_K(S)$ is an own-hull field, and it is countable by Proposition 23.1.7(b) since $S$ is finite.
 
@@ -131,7 +131,7 @@ Proposition 23.3.2 and Theorem 23.3.3 together determine what is left.
 
 Node: SG0V10230J · Lean: `Singularity.resolution_iff_ownHull_infinite`
 
-Lean: the equivalence, with the cited result A.6.3 as a hypothesis, is `Singularity.resolution_iff_ownHull_infinite`, and the last sentence is `Singularity.exists_isOwnHull_not_isFFiniteField`.
+Lean: the equivalence, with A.6.3 proved for schemes locally of finite type, `Singularity.separableGeometricallyRegular_holds`, is `Singularity.resolution_iff_ownHull_infinite`, and the last sentence is `Singularity.exists_isOwnHull_not_isFFiniteField`.
 
 *Proof.* The "only if" direction is clear. For "if", by Proposition 23.3.2(d) it suffices to prove $\mathrm{Res}_n(E)$ for every own-hull field $E$. If $[E : E^p] = \infty$ this is the assumption. Otherwise $E$ is F-finite and $\mathrm{Res}_n(E)$ is the hypothesis of the theorem. The last sentence is Theorem 23.3.3(c). $\square$
 
