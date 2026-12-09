@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.101] - 2026-12-10
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.114. Open Statements that a Lean theorem takes as arguments are now listed as its named hypotheses in Appendix D, and the results that are themselves implications between Statements, such as Theorem 17.6.3, Proposition 19.1.2, Theorem 19.2.5 and Proposition 21.1.3, are proved. Nagata's compactification theorem is no longer a hypothesis of Corollaries 25.1.1 and 25.1.2, since Lean proves it for regular schemes, and Appendix A.2.7 records that case. Theorem 13.5.2(a) is proved, while part (b) stays cited with its gap at the lifting step marked, so Theorem 13.5.2 and Corollary 13.5.3 are partial and Corollary 17.5.2(b) rests only on Statements O, X and T. Theorem 6.3.5 and Appendix A.3.1 now include normality in characteristic $p$, and the Lean notes of Examples 9.3.4, 9.3.9 and 16.6.5 cite new steps. Appendix D now counts 292 of the 369 results as proved, 41 as proved from named hypotheses, 15 as partial and 21 as stated.
+
 ## [0.15.100] - 2026-12-10
 
 ### Changed
