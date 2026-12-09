@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.109] - 2026-12-10
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.122. Theorem 4.5.3 is now proved in Lean: part (b), the isomorphism of the inertia group modulo the ramification group with the tame characters, completes the theorem. Proposition 1.3.3 is now proved in Lean: maximal contact in characteristic zero, part (4), which the book cites, is proved through Giraud's lemma. The Lean note of Theorem 13.4.5 adds the form over any field with a separably generated residue field, and the partition of the tube in part (1) of Example 7.6.7 is now in Lean. Steps towards Propositions 7.6.5 and 9.1.2 and Appendix A.1.19 are recorded in the map. Appendix D now counts 296 of the 369 results as proved, 43 as proved from named hypotheses, 11 as partial and 19 as stated.
+
 ## [0.15.108] - 2026-12-10
 
 ### Changed
