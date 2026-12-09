@@ -53,7 +53,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 3.4.2 | SG0V10030P | `Singularity.IsFFinite.quotient`, `Singularity.IsFFinite.localization`, `Singularity.IsFFinite.of_finiteType`, `Singularity.IsFFinite.of_finite`, `Singularity.IsFFinite.adicCompletion_maximalIdeal` | proved |
 | Theorem 3.4.3 | SG0000000N | `Singularity.Algebra.isRegularLocalRing_iff_flat_frobenius` | proved |
 | Theorem 3.4.4 | SG0V10030Q | `Singularity.isRingPBasis_sumElim_of_isFFinite` | proved |
-| Theorem 3.4.5 | SG0V10030R | `Singularity.Algebra.isJ2_of_isFFinite`, `Singularity.Algebra.isNagataRing_of_isFFinite` | partial |
+| Theorem 3.4.5 | SG0V10030R | `Singularity.Algebra.isJ2_of_isFFinite`, `Singularity.Algebra.isNagataRing_of_isFFinite`, `Singularity.Algebra.isGRing_of_isFFinite` | partial |
 | Theorem 3.5.2 | SG0000000P | `Singularity.cohen_structure` | proved |
 | Theorem 3.5.3 | SG0V10030T | `Singularity.IsPBasisSet.existsUnique_isCoefficientField`, `Singularity.IsPBasisSet.coefficientFieldEquiv`, `Singularity.Algebra.exists_ringHom_residue_section_of_perfectRing`, `Singularity.Algebra.IsCoefficientField.eq`, `Singularity.Algebra.exists_ringEquiv_coefficientField_change` | proved |
 | Proposition 3.5.4 | SG0V10030V | `Singularity.Algebra.isDiscreteValuationRing_groundLocalRing`, `Singularity.Algebra.maximalIdeal_groundLocalRing`, `Singularity.Algebra.residueFieldGroundEquiv_residue_X`, `Singularity.Algebra.residueFieldGroundEquiv_residue_C`, `Singularity.Algebra.not_forall_mem_coefficientField_groundCompletion` | proved |
