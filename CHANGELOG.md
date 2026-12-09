@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.75] - 2026-12-09
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.84. Lemma 3.2.11 and Theorem 3.5.3 are proved, for a p-basis of any cardinality. Proposition 20.4.7 is proved from Theorem 13.4.3 as a named hypothesis. Theorem 3.3.6 gets its first claim, the bound and the case of equality, with Steps 3 and 4 of its proof, and stays partial, since the integral case is not in Lean. Example 16.1.2 gets fact 1 and is partial, with the rest of facts 2 to 4 stated. Example 17.2.5 gets the terminal pair and is partial. Example 14.4.7 and the example after Definition 14.2.1 get Lean lines. Theorem 6.3.5 is stated in Lean through its cited parts (#1811), and the Lean line of Example 16.5.5 says that the resolving chart of step 9 is not in Lean (#1810); both changes landed after 0.15.74 was tagged.
+
 ## [0.15.74] - 2026-12-09
 
 ### Changed
