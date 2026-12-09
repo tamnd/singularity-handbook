@@ -1,14 +1,14 @@
 ---
 title: Notes
 nodes: []
-sources: [EGA4-7, Abh56s, Lip78, CJS20, Abh66, Cut09, CP08, CP09, CP19, Hir64, Har, Kol07, Cut04]
+sources: [EGA4, Abh56s, Lip78, CJS20, Abh66, Cut09, CP08, CP09, CP19, Hir64, Har, Kol07, Cut04]
 status: drafted
 drafted_by: writer
 reviewed_by: []
 ---
 ## Notes
 
-*Curves.* Resolution of curves by normalization goes back to Dedekind and Weber, who constructed the regular model of a function field of one variable from the integral closures of its affine coordinate rings. In the language of schemes the essential input is the finiteness of normalization for excellent rings [EGA4-7, Scholie 7.8.3], Theorem 6.2.4 in this book, together with the fact that a normal Noetherian local domain of dimension one is a discrete valuation ring (Proposition 1.1.5). Proposition 22.3.1 is the valuative form of the same fact: every valuation ring of a function field of one variable is a local ring of its normal model.
+*Curves.* Resolution of curves by normalization goes back to Dedekind and Weber, who constructed the regular model of a function field of one variable from the integral closures of its affine coordinate rings. In the language of schemes the essential input is the finiteness of normalization for excellent rings [EGA4, Scholie 7.8.3], Theorem 6.2.4 in this book, together with the fact that a normal Noetherian local domain of dimension one is a discrete valuation ring (Proposition 1.1.5). Proposition 22.3.1 is the valuative form of the same fact: every valuation ring of a function field of one variable is a local ring of its normal model.
 
 *Surfaces.* Abhyankar proved resolution of surfaces over algebraically closed fields of characteristic $p$ by proving local uniformization in dimension two [Abh56s]. Lipman resolved every reduced excellent two-dimensional scheme by alternating normalization and the blowup of singular points [Lip78]. Cossart, Jannsen and Saito constructed canonical resolution and canonical embedded resolution for excellent schemes of dimension at most two [CJS20]. Proposition 22.3.2 derives Statement $\mathrm M_2(k)$ from these results; its last steps, the Euclidean algorithm on the values of two parameters carried out by monomial blowups, are the classical argument for valuations of rational rank one on a regular local ring of dimension two. We have used [CJS20, Theorem 0.3] for embedded resolution of a curve on a regular excellent surface with snc total transform.
 

@@ -1,7 +1,7 @@
 ---
 title: Notes
 nodes: []
-sources: [Hir64, Har, Zar40, Zar44, Abh66, CP08, CP09, KK05, Cut99, Tem13, HSDer, Mat86, Kap42, Kol07]
+sources: [Hir64, Har, Zar40, Zar44, Abh66, CP08, CP09, KK05, Cut99, Tem13, HSDer, Mat, Kap42, Kol07]
 status: drafted
 drafted_by: writer
 reviewed_by: []
@@ -14,7 +14,7 @@ reviewed_by: []
 
 *Monomialization.* Knaf and Kuhlmann [KK05] proved local uniformization for Abhyankar valuations in every characteristic, and Chapter 13 proves Statement M for these valuations over perfect fields. Cutkosky [Cut99] proved local monomialization of morphisms in characteristic zero, and Temkin [Tem13] proved that every valuation of a function field in positive characteristic can be uniformized after a finite purely inseparable extension of the function field. Statement M, with its F-finite ground field and finitely many elements made monomial at once, is the formulation that the method of this book needs; the Abhyankar case is the theorem of Knaf and Kuhlmann, and Part IV studies the general case.
 
-*Flows.* Hasse-Schmidt derivations were introduced by Hasse and Schmidt [HSDer] as the replacement for higher derivatives in positive characteristic; Matsumura [Mat86, Section 27] treats them as higher derivations. An exact additive flow is an iterative Hasse-Schmidt derivation. The approximate additive flows of Definition 8.3.3, with their radius and the conditions (F1) to (F5), and Statement F belong to the method of this book.
+*Flows.* Hasse-Schmidt derivations were introduced by Hasse and Schmidt [HSDer] as the replacement for higher derivatives in positive characteristic; Matsumura [Mat, Section 27] treats them as higher derivations. An exact additive flow is an iterative Hasse-Schmidt derivation. The approximate additive flows of Definition 8.3.3, with their radius and the conditions (F1) to (F5), and Statement F belong to the method of this book.
 
 *Stable charts.* Kaplansky [Kap42] proved that a valued field of residue characteristic $p$ satisfying his hypothesis A has a unique maximal immediate extension, and that it embeds in a field of generalized power series; Section 5.2 uses his theorems to embed valued function fields into the Hahn field $\hat\Omega$. The definitions of Section 8.3 on charts, Gauss tuples and generic flows, and Statement C, belong to the method of this book.
 

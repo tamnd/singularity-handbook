@@ -1,7 +1,7 @@
 ---
 title: First reductions
 nodes: [SG0V100809, SG0V10080A, SG0V10080B]
-sources: [EGA2, EGA4, Har, Mat86]
+sources: [EGA2, EGA4, Har, Mat]
 status: drafted
 drafted_by: writer
 reviewed_by: []
@@ -73,7 +73,7 @@ Part 3 is the form in which Chapters 9 and 12 use the link: to show that a blowu
 
 *The singular locus.* Put $f = z^2 - x^3y^3$. Its partial derivatives are $\partial_x f = -3x^2y^3 = x^2y^3$, $\partial_y f = x^3y^2$ and $\partial_z f = 2z = 0$. At a point of $X_0$ where $xy \ne 0$ the derivative $\partial_x f$ is a unit, so $X_0$ is smooth, hence regular, there. At a point of $V(z, xy)$ the local ring of $\mathbb A^3$ has maximal ideal $\mathfrak n$ containing $z$ and one of $x$, $y$, so $z^2 \in \mathfrak n^2$ and $x^3y^3 \in \mathfrak n^3$; hence $f \in \mathfrak n^2$ and $X_0$ is not regular there. The remaining points of $X_0$ have $xy = 0$, hence $z^2 = 0$, so they lie on $V(z, xy)$. Thus $B = \operatorname{Sing} X_0 = V(z, xy)$, the union of the two lines $\{x = z = 0\}$ and $\{y = z = 0\}$. Its ideal is $\mathcal I_B = (z, xy)A_0$, which is radical since $A_0/(z, xy) = k[x,y]/(xy)$ is reduced.
 
-*The normalization.* Put $w = z/(xy)$ in the fraction field of $A_0$. Then $w^2 = z^2/(x^2y^2) = xy$, so $w$ is integral over $A_0$. Let $\tilde A = k[x,y,w]/(w^2 - xy)$. This ring is normal in every characteristic: it is a hypersurface, hence Cohen-Macaulay, and its singular locus is the vertex, of codimension $2$, so it satisfies Serre's conditions $S_2$ and $R_1$ [Mat86, Theorem 23.8]. As $k[x,y]$-modules, $\tilde A = k[x,y] \oplus k[x,y]\,w$ is free, and $A_0 = k[x,y] \oplus k[x,y]\,z$ embeds into it by $z \mapsto xyw$, with image $k[x,y] \oplus k[x,y]\,xyw$. So $A_0 \subseteq \tilde A$ is a finite extension with the same fraction field, and $\tilde A$ is the normalization of $A_0$.
+*The normalization.* Put $w = z/(xy)$ in the fraction field of $A_0$. Then $w^2 = z^2/(x^2y^2) = xy$, so $w$ is integral over $A_0$. Let $\tilde A = k[x,y,w]/(w^2 - xy)$. This ring is normal in every characteristic: it is a hypersurface, hence Cohen-Macaulay, and its singular locus is the vertex, of codimension $2$, so it satisfies Serre's conditions $S_2$ and $R_1$ [Mat, Theorem 23.8]. As $k[x,y]$-modules, $\tilde A = k[x,y] \oplus k[x,y]\,w$ is free, and $A_0 = k[x,y] \oplus k[x,y]\,z$ embeds into it by $z \mapsto xyw$, with image $k[x,y] \oplus k[x,y]\,xyw$. So $A_0 \subseteq \tilde A$ is a finite extension with the same fraction field, and $\tilde A$ is the normalization of $A_0$.
 
 *The conductor.* An element $a = f + gw$ of $\tilde A$, with $f, g \in k[x,y]$, lies in the conductor $\mathfrak c = \{a : a\tilde A \subseteq A_0\}$ if and only if $a$ and $aw = xyg + fw$ lie in $A_0$, that is, if and only if $xy$ divides $g$ and $f$. So $\mathfrak c = xy\tilde A = xy\,k[x,y] \oplus k[x,y]\,z$, which is also the ideal $(xy, z)A_0$: indeed $(xy, z)A_0 = xy\,k[x,y] + k[x,y]\,z + k[x,y]\,z^2$, and $z^2 = x^3y^3$. Hence $\mathcal I_B = \mathfrak c$.
 

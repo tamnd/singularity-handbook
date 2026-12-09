@@ -1,7 +1,7 @@
 ---
 title: Commutative algebra
 nodes: [SG0V10A10G]
-sources: [Kunz69, Kunz76, Coh46, Mat, Mat86, Mac39, EGA4, EGA4-7, EGA2, Eis95, Stacks, HS, ZS2]
+sources: [Kunz69, Kunz76, Coh46, Mat, Mac39, EGA4, EGA2, Eis95, Stacks, HS, ZS2]
 status: drafted
 drafted_by: writer
 reviewed_by: []
@@ -24,7 +24,7 @@ Rings are commutative and Noetherian unless the contrary is said, and $p$ is a p
 
 (b) If $A$ is regular of dimension $m$ and $x_1, \dots, x_m$ is a regular system of parameters, this map is an isomorphism for every coefficient field $C$, so $A \cong \kappa[[X_1, \dots, X_m]]$.
 
-*Reference:* [Coh46]; [Mat, Theorem 28.3] for the existence of coefficient fields, and [Mat, Sections 28 and 29] for the rest. In characteristic $p$ the existence of a coefficient field is also proved in the text, as Theorem 3.5.3(a). The notes to Chapter 21 cite part (b) as [Mat86, Theorem 29.7]. *Used in:* Theorem 3.5.2; Sections 3.4, 3.5, 4.4, 7.2, 7.5, 9.1, 16.4, 17.6, 18.4 and 19.2.
+*Reference:* [Coh46]; [Mat, Theorem 28.3] for the existence of coefficient fields, and [Mat, Sections 28 and 29] for the rest. In characteristic $p$ the existence of a coefficient field is also proved in the text, as Theorem 3.5.3(a). *Used in:* Theorem 3.5.2; Sections 3.4, 3.5, 4.4, 7.2, 7.5, 9.1, 16.4, 17.6, 18.4 and 19.2.
 
 **A.1.4 (separating transcendence bases).** Let $K/k$ be a finitely generated field extension. If $K/k$ is separable, it has a separating transcendence basis: a transcendence basis $t_1, \dots, t_n$ such that $K/k(t_1, \dots, t_n)$ is finite separable. In particular this holds whenever $k$ is perfect.
 
@@ -50,7 +50,7 @@ is exact.
 
 In particular every scheme of finite type over a field, and every scheme of finite type over an F-finite Noetherian ring (by A.1.2), has these properties. For schemes of finite type over a field, (b) is the classical finiteness theorem of Emmy Noether.
 
-*Reference:* [EGA4-7, Scholie 7.8.3], [Mat, Section 32]; Sections 8.1 and 22.1 cite (a) as [EGA4, 7.8.3], and Section 12.2 cites (b) as [EGA4-7, 7.8.3]. For Noether's theorem, [Eis95, Corollary 13.13]. *Used in:* Theorem 6.2.4; Sections 1.1, 3.4, 6.2, 7.3, 8.1, 8.2, 12.2, 22.1 and 22.3.
+*Reference:* [EGA4, Scholie 7.8.3], [Mat, Section 32]. For Noether's theorem, [Eis95, Corollary 13.13]. *Used in:* Theorem 6.2.4; Sections 1.1, 3.4, 6.2, 7.3, 8.1, 8.2, 12.2, 22.1 and 22.3.
 
 **A.1.8 (miracle flatness).** Let $(A, \mathfrak m_A) \to (B, \mathfrak m_B)$ be a local homomorphism of Noetherian local rings, with $A$ regular and $B$ Cohen-Macaulay. If $\dim B = \dim A + \dim B/\mathfrak m_AB$, then $B$ is flat over $A$.
 

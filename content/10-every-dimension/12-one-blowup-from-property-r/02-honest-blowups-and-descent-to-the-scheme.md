@@ -1,7 +1,7 @@
 ---
 title: Honest blowups and descent to the scheme
 nodes: [SG0V101205, SG0V101206, SG0V101207, SG0V101208, SG0V101209]
-sources: [HS, EGA2, EGA4-7, ZS2, Lip69]
+sources: [HS, EGA2, EGA4, ZS2, Lip69]
 status: drafted
 drafted_by: writer
 reviewed_by: []
@@ -14,7 +14,7 @@ None of the results of this section uses a hypothesis on the base field beyond t
 
 ### The conductor
 
-Let $X$ be a reduced scheme of finite type over a field and $\nu \colon \tilde X \to X$ its normalization. By Theorem 6.2.4 the morphism $\nu$ is finite: a reduced algebra of finite type over a field has finite integral closure in its total ring of fractions [EGA4-7, 7.8.3]. The *conductor* of $X$ is the ideal
+Let $X$ be a reduced scheme of finite type over a field and $\nu \colon \tilde X \to X$ its normalization. By Theorem 6.2.4 the morphism $\nu$ is finite: a reduced algebra of finite type over a field has finite integral closure in its total ring of fractions [EGA4, Scholie 7.8.3]. The *conductor* of $X$ is the ideal
 $$\mathfrak e = \mathcal Ann_{\mathcal O_X}(\nu_*\mathcal O_{\tilde X}/\mathcal O_X) = \{c \in \mathcal O_X : c\,\nu_*\mathcal O_{\tilde X} \subseteq \mathcal O_X\}.$$
 
 **Lemma 12.2.1 (normalization and conductor).** Let $X$ be a reduced separated scheme of finite type over a field and $\nu \colon \tilde X \to X$ its normalization, with conductor $\mathfrak e$. Then $\mathfrak e$ is a coherent ideal of $\mathcal O_X$ which is also an ideal of $\nu_*\mathcal O_{\tilde X}$, it is the largest ideal of $\nu_*\mathcal O_{\tilde X}$ contained in $\mathcal O_X$, and $V(\mathfrak e)$ is the non-normal locus of $X$. In particular $V(\mathfrak e) \subseteq \operatorname{Sing} X$, and for every pair $(X, B)$ there is an integer $N \ge 0$ with $\mathcal I_B^N \subseteq \mathfrak e$.

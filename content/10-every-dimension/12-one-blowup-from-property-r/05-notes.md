@@ -1,7 +1,7 @@
 ---
 title: Notes
 nodes: []
-sources: [Kat94, Niz06, KKMS, CLS, HS, Nag62, Kunz76, EGA4-7, ZS2, Lip69, Kol07]
+sources: [Kat94, Niz06, KKMS, CLS, HS, Nag62, Kunz76, EGA4, ZS2, Lip69, Kol07]
 status: drafted
 drafted_by: writer
 reviewed_by: []
@@ -12,7 +12,7 @@ reviewed_by: []
 
 *The toric step.* Log regular rings and schemes, the chart theorem and log blowups are due to Kato [Kat94], who also showed that a log regular scheme can be resolved by a log blowup locally, by the toric methods of Kempf, Knudsen, Mumford and Saint-Donat [KKMS]. [A resolution by a log blowup of a global ideal, compatible with the charts, is due to Nizioł]{.unproved latex-cmd="hbwarn"} [Niz06], through a canonical subdivision of the fan of a log regular scheme. Over a field the toric case is the subject of Section 6.5, and Cox, Little and Schenck [CLS] give the combinatorics of regular subdivisions in detail. Theorem 12.1.3 is quoted in the form needed here, for schemes of finite type over a field that are log regular along an invertible boundary ideal and regular elsewhere; the book proves it for toric varieties only.
 
-*Integral closure and finiteness.* The integral closure of the Rees algebra of an ideal, and its finiteness over the Rees algebra when the ring is analytically unramified, are treated by Huneke and Swanson [HS, Chapter 5]. For algebras of finite type over a field, which is all that this chapter needs, finiteness of the integral closure is Noether's theorem (Theorem 6.2.4); in general it holds for Nagata rings [Nag62] and so for excellent rings [EGA4-7], and Kunz [Kunz76, Theorem 2.5] proved that F-finite Noetherian rings are excellent (A.1.2). The descent in Section 12.2 therefore holds over every field, and in every characteristic.
+*Integral closure and finiteness.* The integral closure of the Rees algebra of an ideal, and its finiteness over the Rees algebra when the ring is analytically unramified, are treated by Huneke and Swanson [HS, Chapter 5]. For algebras of finite type over a field, which is all that this chapter needs, finiteness of the integral closure is Noether's theorem (Theorem 6.2.4); in general it holds for Nagata rings [Nag62] and so for excellent rings [EGA4, Section 7], and Kunz [Kunz76, Theorem 2.5] proved that F-finite Noetherian rings are excellent (A.1.2). The descent in Section 12.2 therefore holds over every field, and in every characteristic.
 
 *Complete ideals in dimension two.* Zariski's theory of complete (integrally closed) ideals in a two dimensional regular local ring [gives unique factorization of complete ideals into simple complete ideals and shows that products of complete ideals are complete]{.unproved latex-cmd="hbwarn"} [ZS2, Appendix 5] (A.1.17). Lipman extended the theory to rational surface singularities and related complete ideals to sequences of point blowups [Lip69]. In that language the ideal $P_1P_2P_3$ of Worked example 12.3.5 corresponds to the three infinitely near points blown up in the classical resolution of the cusp, one factor for each point. We computed the example directly from the Newton polygon and did not use the theory.
 

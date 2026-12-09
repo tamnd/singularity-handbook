@@ -1,7 +1,7 @@
 ---
 title: Normalized blowups
 nodes: [SG0V100609, SG0V10060A, SG0V10060B, SG0V10060C, SG0V10060D, SG0V10060E, SG0V10060F, SG0V10060G, SG0V10060H, SG0V10060J, SG0V10060K]
-sources: [Har, AM69, Mat, EGA2, EGA4-7, Eis95, HS]
+sources: [Har, AM69, Mat, EGA2, EGA4, Eis95, HS]
 status: drafted
 drafted_by: writer
 reviewed_by: []
@@ -73,7 +73,7 @@ The claim in the definition holds because $V(I\mathcal O_Y)$ is locally the zero
 
 *Non-example.* The order valuation $\operatorname{ord}_0$ at the origin, $\operatorname{ord}_0(f) = \max\{n : f \in \mathfrak m^n\}$, is centred at the origin, which is $V(x^2, y)$, but it is not a Rees valuation of $(x^2, y)$: the only Rees valuation of this ideal is the monomial valuation with weights $(1, 2)$, which takes the value $2$ on $y$, while $\operatorname{ord}_0(y) = 1$. It is the Rees valuation of $\mathfrak m$, the valuation of the exceptional line of $\operatorname{Bl}_{\mathfrak m}\mathbb A^2$. Being centred in $V(I)$ does not make a valuation a Rees valuation of $I$.
 
-**Theorem 6.2.4 (finiteness of normalization; see [EGA4-7, Scholie 7.8.3] and [Mat, Section 32]).** Let $X$ be a reduced quasi-excellent Noetherian scheme. Then the normalization $\nu \colon \tilde X \to X$ is finite. Every scheme of finite type over a quasi-excellent scheme is quasi-excellent; in particular every scheme of finite type over a field and every scheme of finite type over an F-finite Noetherian ring is quasi-excellent.
+**Theorem 6.2.4 (finiteness of normalization; see [EGA4, Scholie 7.8.3] and [Mat, Section 32]).** Let $X$ be a reduced quasi-excellent Noetherian scheme. Then the normalization $\nu \colon \tilde X \to X$ is finite. Every scheme of finite type over a quasi-excellent scheme is quasi-excellent; in particular every scheme of finite type over a field and every scheme of finite type over an F-finite Noetherian ring is quasi-excellent.
 
 Node: SG0V10060C · Lean: none
 
