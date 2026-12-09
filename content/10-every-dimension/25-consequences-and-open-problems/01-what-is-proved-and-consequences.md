@@ -24,13 +24,13 @@ The table sorts the main results of the book into three kinds. A result is *prov
 | $\mathrm{OB}_n(k)$ and monomial principalization from property (R) at valuative points | proved under $\mathrm P_n(k)$ | Theorem 8.5.1 |
 | Statement P: axiom (V5) and Questions 11.3.4, 11.3.5, 11.4.2, 11.4.6, 11.4.7, 11.4.9 | open | Section 11.2, Problem 25.2.3 |
 | Property (R) at every valuative point from $\mathrm M_n(k)$, $\mathrm F_n(k)$, $\mathrm C_n(k)$ | open (Question 8.4.3); its first step, the torus reduction, is proved | Section 8.4, Lemma 8.4.4, Problem 25.2.3 |
-| Statement M for Abhyankar valuations over perfect fields | proved | Theorems 13.4.5 and 13.1.11 |
-| Statement M in transcendence degree at most $2$ | proved over every F-finite field | Propositions 22.3.1 and 22.3.2 |
+| Statement M for Abhyankar valuations over perfect fields | proved, citing A.4.17 | Theorems 13.4.5 and 13.1.11 |
+| Statement M in transcendence degree at most $2$ | proved over every F-finite field, citing A.7.1 and A.7.2(a) in transcendence degree $2$ | Propositions 22.3.1 and 22.3.2 |
 | Local monomialization in transcendence degree at most $2$ | proved over perfect fields, citing A.7.1 and A.7.2(a) | Proposition 22.3.4 |
 | Statements O and X from local monomialization one transcendence degree higher | proved over perfect fields; circular inside the induction of Chapter 14 | Corollary 17.3.5, Remark 17.3.6 |
 | Statement M from Statements O, X and T | proved over perfect fields and over fields finitely generated over a perfect field | Theorem 17.5.1, Theorem 17.6.3, Corollary 17.6.4 |
 | Statements O and X | proved in transcendence degree $1$ over perfect fields, citing A.7.1 and A.7.2(a); open in transcendence degree at least $2$ | Statements 16.5.6, 16.6.4; Corollary 22.3.5; Problem 25.2.1 |
-| Statement $\mathrm T_n$ over a perfect field | proved for $n \le 2$, and for $n = 3$ citing A.7.2(b) and A.7.3; open for $n \ge 4$ | Statement 17.2.9, Corollary 17.2.14, Remark 17.2.15; Problem 25.2.1 |
+| Statement $\mathrm T_n$ over a perfect field | proved for $n \le 2$, citing A.7.1 for $n = 2$, and for $n = 3$ citing A.7.2(b) and A.7.3; open for $n \ge 4$ | Statement 17.2.9, Corollary 17.2.14, Remark 17.2.15; Problem 25.2.1 |
 | Statement $\mathrm F_n$ implies Statement $\mathrm T_n$, for $n \ge 4$ | open | Remark 17.2.10, Section 19.3, Question 25.2.2 |
 | Statement M over the other F-finite fields, $n \ge 3$ | open | Remark 17.6.5, Question 25.2.4 |
 | Statement F | proved in transcendence degree $1$, at discrete value groups and at points with a tame coordinate; reduced over fields finitely generated over a perfect field to the perfect field; open in general | Propositions 19.2.1 and 19.2.2, Theorems 19.2.5 and 19.2.6; Questions 19.3.4 to 19.3.6 |
