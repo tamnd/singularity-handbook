@@ -48,9 +48,9 @@ When the valuation has several extensions, the sum of the products $e_if_i$ is s
 $$\sum_{i=1}^ge_if_i \le [L : K].$$
 Equality holds if $v$ is discrete of rank one and the integral closure of $\mathcal O_v$ in $L$ is a finite $\mathcal O_v$-module; this is the case if $v$ is discrete of rank one and $L/K$ is separable.
 
-Node: SG0V10040F · Lean: none
+Node: SG0V10040F · Lean: in parts, below
 
-Lean: the finiteness and the inequality are `Singularity.Monomialization.finite_setOf_isExtension` and `Singularity.Monomialization.sum_ramificationIndex_mul_inertiaDegree_le_finrank`, and the form of the case of equality with the cited input `Singularity.Monomialization.FundamentalEquality` as a hypothesis is `Singularity.Monomialization.sum_ramificationIndex_mul_inertiaDegree_eq_finrank_of_isSeparable`.
+Lean: the finiteness and the inequality are `Singularity.Monomialization.finite_setOf_isExtension` and `Singularity.Monomialization.sum_ramificationIndex_mul_inertiaDegree_le_finrank`. The case of equality for $v$ discrete of rank one with finite integral closure is `Singularity.Monomialization.sum_ramificationIndex_mul_inertiaDegree_eq_finrank`, by the proof below, and the separable case is `Singularity.Monomialization.sum_ramificationIndex_mul_inertiaDegree_eq_finrank_of_isSeparable`.
 
 *Proof.* For $g = 1$ the inequality is the second inequality of Step 1 of the proof of Theorem 4.3.2. In general, the finiteness of the set of extensions and the inequality are [EP, Theorem 3.3.4]: one chooses elements as in Step 1 for each $w_i$ and uses the approximation theorem for the pairwise independent valuations $w_i$ to glue them into a family of $\sum_ie_if_i$ elements that is linearly independent over $K$. For the equality, let $\mathcal O_v$ be a discrete valuation ring and $B$ its integral closure in $L$. The extensions $w_i$ correspond to the maximal ideals of $B$, and if $B$ is finite over $\mathcal O_v$, then $\sum_ie_if_i = [L : K]$ by [Ser79, Chapter I, Section 4, Proposition 10]; if $L/K$ is separable, $B$ is finite by [Ser79, Chapter I, Section 4, Proposition 8]. $\square$
 
