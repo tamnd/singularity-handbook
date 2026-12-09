@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.96] - 2026-12-10
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.109. Proposition 8.2.2 is proved in the form of the book, for a variety that may be reducible, from the cited result A.2.3 as a named hypothesis. Lemma 8.1.2 now cites one open set $U$ with $\mathcal I_D|_U = (z_1 \cdots z_r)\mathcal O_U$ on which $D$ is snc with regular components; it stays partial, since that statement drops the claim on the parameters at the points of $U$. Step 5 of Example 16.1.5 is in Lean as the bound $\sup\nu(\vartheta - F) \le -1/(p - 1)$, which makes $F(\vartheta)/F$ dependent; the equality is not in Lean. New Lean sentences record that $\mathfrak m\mathcal O_W$ is invertible in Proposition 2.5.2, the algebra of Step 3 of Proposition 6.3.7, and the local rings of charts and the ideal of a stratum in Proposition 7.6.5. Appendix D now counts 271 of the 369 results as proved, 55 as proved from named hypotheses, 19 as partial and 24 as stated.
+
 ## [0.15.95] - 2026-12-10
 
 ### Changed
