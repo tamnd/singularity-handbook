@@ -48,7 +48,7 @@ We show in Theorem 5.1.4 that $\operatorname{lc}(ab) = \operatorname{lc}(a)\oper
 
 Node: SG0V100503 · Lean: in parts, below
 
-Lean: part (a) and the first claim of part (b) are in Mathlib. In part (a), $A + B$ is well ordered by `Set.IsWF.add`, and an element of $A + B$ has finitely many representations by `Set.AddAntidiagonal.finite_of_isWF`. The submonoid of part (b) is well ordered by `Set.IsPWO.addSubmonoid_closure`, which shows it is partially well ordered. The finiteness of the representations in part (b) is not in Lean.
+Lean: part (a) and the first claim of part (b) are in Mathlib. In part (a), $A + B$ is well ordered by `Set.IsWF.add`, and an element of $A + B$ has finitely many representations by `Set.AddAntidiagonal.finite_of_isWF`. The submonoid of part (b) is well ordered by `Set.IsPWO.addSubmonoid_closure`, which shows it is partially well ordered. All of part (b) is `Singularity.Neumann.isWF_closure_and_finite`, with the finiteness of the representations in `Singularity.Neumann.finite_setOf_sum_eq`, by Higman's lemma through `Singularity.Neumann.eq_of_sublistForall₂_of_sum_eq`.
 
 *Idea of the proof.* Part (a) follows from the existence of non-decreasing subsequences. Part (b) is harder when $\Gamma$ has rank greater than one, since then the number of summands of an element of $\langle A\rangle$ below a given bound need not be bounded (in $\mathbb Z^2$ with $A = \{(0,1)\}$, all the multiples of $(0,1)$ lie below $(1,0)$). We prove a combinatorial statement about finite words over $A$, a case of Higman's lemma, by the minimal bad sequence argument, and deduce (b) from it.
 

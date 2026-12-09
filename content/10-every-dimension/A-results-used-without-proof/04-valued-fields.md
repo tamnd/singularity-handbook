@@ -76,13 +76,15 @@ Node: SG0V10A408 · Lean: `Singularity.Charts.ConjugationTheorem`
 
 **A.4.14 (Krull's bound for immediate extensions).** For every valued field $(K, v)$ there is a cardinal $\Theta$ such that every immediate extension of $(K, v)$ has cardinality at most $\Theta$.
 
-Node: SG0V10A40E · Lean: `Singularity.Monomialization.KrullBound`
+Node: SG0V10A40E · Lean: `Singularity.Monomialization.exists_forall_isImmediate_mk_le`
+
+Lean: proved, in a stronger form, with one cardinal for every valuation on $K$: an element of an immediate extension $L$ is determined by its transfinite sequence of leading approximations (`Singularity.Monomialization.krullSeq`, from `Singularity.Monomialization.leadApprox` and `Singularity.Monomialization.krullRep`), which gives an injection of $L$ into the functions from a well order of cardinality the successor of $\lvert K\rvert + 1$ to $K \cup \{\infty\}$ (`Singularity.Monomialization.krullSeq_injective`).
 
 *Reference:* [Kru32]. *Used in:* Corollary 4.6.5(c), the existence of maximal immediate extensions; Section 4.6, and through it Sections 5.1, 5.2, 13.1, 14.1 and 20.2.
 
 **A.4.15 (Kaplansky's uniqueness theorem).** Let $(E, v)$ be a valued field of characteristic $p$ that satisfies hypothesis A (Definition 5.2.1): $\Gamma_v$ is $p$-divisible, and every equation $X^{p^n} + b_{n-1}X^{p^{n-1}} + \cdots + b_0X + b = 0$ with coefficients in $\kappa_v$ has a root in $\kappa_v$. Then any two maximal immediate extensions of $E$ are isomorphic over $E$ as valued fields, and every immediate extension of $E$ embeds over $E$, as a valued field, into every maximal immediate extension of $E$.
 
-Lean: the first statement is the named input `Singularity.Monomialization.KaplanskyUniqueness`, which Lean does not prove. The second is proved from it and A.4.14 as `Singularity.Monomialization.KaplanskyUniqueness.exists_algHom`, through Corollary 4.6.5(c).
+Lean: the first statement is the named input `Singularity.Monomialization.KaplanskyUniqueness`, which Lean does not prove. The second is proved from it and A.4.14, which Lean proves, as `Singularity.Monomialization.KaplanskyUniqueness.exists_algHom`, through Corollary 4.6.5(c).
 
 *Reference:* [Kap42, Theorem 5]. *Used in:* Theorem 5.2.4; Sections 4.6, 5.2 and 20.2.
 

@@ -34,7 +34,7 @@ A $p$-polynomial is additive because $(X + Y)^{p^i} = X^{p^i} + Y^{p^i}$, and it
 
 Node: SG0V10050N · Lean: `Singularity.isAdditivePoly_iff_isPPolynomial`, `Singularity.prod_X_sub_C_mem_lifts`
 
-Lean: part (a), `Singularity.isAdditivePoly_iff_isPPolynomial`, with the form over an infinite field `Singularity.isAdditivePoly_iff_eval_add`, part (b), `Singularity.IsPPolynomial.eq_C_mul_prod_roots`, and part (c), `Singularity.isAdditivePoly_prod_X_sub_C`, `Singularity.separable_prod_X_sub_C`, `Singularity.isPPolynomial_prod_X_sub_C` and, for the claim $P_W \in K[T]$, `Singularity.prod_X_sub_C_mem_lifts`.
+Lean: part (a), `Singularity.isAdditivePoly_iff_isPPolynomial`, with the form over an infinite field `Singularity.isAdditivePoly_iff_eval_add`, part (b), `Singularity.IsPPolynomial.exists_submodule_eq_rootSet`, from `Singularity.IsPPolynomial.eq_C_mul_prod_roots`, and part (c), `Singularity.isAdditivePoly_prod_X_sub_C`, `Singularity.separable_prod_X_sub_C`, `Singularity.isPPolynomial_prod_X_sub_C` and, for the claim $P_W \in K[T]$, `Singularity.prod_X_sub_C_mem_lifts`.
 
 The theorem is due to Ore [Ore33]; a modern account is in [Gos96, Chapter 1]. The condition $W \subseteq K^{\mathrm{sep}}$ in (c) cannot be dropped. Over $K = \mathbb F_p(s)$ the group $W = \mathbb F_p\,s^{1/p}$ is fixed pointwise by every automorphism of $\bar K$ over $K$, but $P_W = T^p - s^{(p-1)/p}T$, by the formula $\prod_{c \in \mathbb F_p}(T - cu) = T^p - u^{p-1}T$ proved below, and $s^{(p-1)/p} \notin K$.
 
