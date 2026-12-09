@@ -46,7 +46,7 @@ Here *projective* is meant in the sense of [EGA2, (5.5.2)]: a closed immersion i
 
 Node: SG0V10A207 · Lean: in parts, below
 
-Lean: only the case of a field, the one that Corollary 25.1.1 uses, is stated, as the named input `Singularity.NagataCompactification`. The case of an integral scheme, separated and of finite type over a field, is proved, `Singularity.NagataScheme.exists_compactification_of_isIntegral`; the general case is not in Lean.
+Lean: only the case of a field, the one that Corollary 25.1.1 uses, is stated, as the named input `Singularity.NagataCompactification`. The case of an integral scheme, separated and of finite type over a field, is proved, `Singularity.NagataScheme.exists_compactification_of_isIntegral`, and so is the case of a regular scheme, separated and of finite type over a field, which Corollaries 25.1.1 and 25.1.2 use, `Singularity.exists_compactification_of_isRegularScheme`; the general case is not in Lean.
 
 *Reference:* [Con07, Theorem 4.1]. *Used in:* Section 25.1.
 

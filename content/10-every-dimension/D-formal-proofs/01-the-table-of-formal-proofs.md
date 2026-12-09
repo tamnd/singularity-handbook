@@ -236,8 +236,8 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Corollary 13.4.4 | SG0V10130V | `Singularity.Monomialization.IsNormalForm.henselizationIn_gaussTower_eq` | proved |
 | Theorem 13.4.5 | SG0V10130W | `Singularity.Monomialization.lm_of_corank_eq_zero` | proved |
 | Proposition 13.5.1 | SG0V10130X | `Singularity.Monomialization.valuation_composite` | proved |
-| Theorem 13.5.2 | SG0V10130Y | `Singularity.Monomialization.ReductionToRankOne` | stated |
-| Corollary 13.5.3 | SG0V10130Z | `Singularity.Monomialization.localUniformization_of_lm` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
+| Theorem 13.5.2 | SG0V10130Y | `Singularity.Monomialization.hasLocalUniformization_of_rankOne` | partial |
+| Corollary 13.5.3 | SG0V10130Z | `Singularity.Monomialization.localUniformization_of_lm` | partial |
 | Proposition 14.1.1 | SG0V101401 | `Singularity.Monomialization.IsBigFieldConstants.isAlgClosed`, `Singularity.Monomialization.IsBigFieldConstants.exists_limit_absVal`, `Singularity.Charts.absVal_C`, `Singularity.Monomialization.IsBigFieldConstants.exists_isometric_invariants` | proved |
 | Lemma 14.1.2 | SG0V101402 | `Singularity.Monomialization.valuation_eq_one_of_isAlgebraic`, `Singularity.Monomialization.IsFunctionFieldIn.trdeg_ne_zero` | proved |
 | Lemma 14.1.3 | SG0V101403 | `Singularity.Monomialization.exists_isAlgebraic_absVal_sub_lt` | proved |
@@ -402,7 +402,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 10 | 14 | 14 | 0 | 0 | 0 | 0 |
 | 11 | 11 | 9 | 1 | 1 | 0 | 0 |
 | 12 | 11 | 7 | 3 | 0 | 1 | 0 |
-| 13 | 23 | 20 | 1 | 0 | 2 | 0 |
+| 13 | 23 | 20 | 0 | 2 | 1 | 0 |
 | 14 | 12 | 12 | 0 | 0 | 0 | 0 |
 | 15 | 16 | 16 | 0 | 0 | 0 | 0 |
 | 16 | 12 | 12 | 0 | 0 | 0 | 0 |
@@ -415,7 +415,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 23 | 15 | 13 | 2 | 0 | 0 | 0 |
 | 24 | 11 | 5 | 0 | 0 | 6 | 0 |
 | 25 | 3 | 1 | 2 | 0 | 0 | 0 |
-| all | 369 | 292 | 42 | 13 | 22 | 0 |
+| all | 369 | 292 | 41 | 15 | 21 | 0 |
 
 []{#v10-app-d-named-hypotheses}**Table D.1.3 (named hypotheses).**
 
@@ -438,13 +438,12 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 12.1.4 | Theorem 12.1.3 |
 | Theorem 12.3.1 | A.3.2, Proposition 9.1.2, Theorem 12.1.3 |
 | Lemma 12.3.2 | A.3.2, Proposition 9.1.2 |
-| Corollary 13.5.3 | Theorem 13.5.2 |
 | Corollary 17.2.14 | A.7.1, A.7.2, A.7.3 |
 | Theorem 17.3.2 | Statement 16.5.6 (open), Statement 16.6.4 (open) |
 | Theorem 17.4.1 | Statement 16.5.6 (open), Statement 16.6.4 (open) |
 | Corollary 17.4.2 | Statement 16.5.6 (open), Statement 16.6.4 (open), Statement 17.2.9 (open) |
 | Theorem 17.5.1 | Statement 16.5.6 (open), Statement 16.6.4 (open), Statement 17.2.9 (open) |
-| Corollary 17.5.2 | Theorem 13.5.2, Statement 16.5.6 (open), Statement 16.6.4 (open), Statement 17.2.9 (open) |
+| Corollary 17.5.2 | Statement 16.5.6 (open), Statement 16.6.4 (open), Statement 17.2.9 (open) |
 | Corollary 17.6.4 | Statement 16.5.6 (open), Statement 16.6.4 (open), Statement 17.2.9 (open) |
 | Proposition 20.4.5 | Statement 16.5.6 (open), Statement 16.6.4 (open), Statement 17.2.9 (open) |
 | Corollary 21.1.5 | Statement C (open) |
@@ -461,5 +460,5 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Corollary 22.3.5 | A.7.1, A.7.2 |
 | Theorem 23.2.2 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Proposition 9.1.2, Theorem 12.1.3 |
 | Proposition 23.3.5 | A.6.8, A.6.9 |
-| Corollary 25.1.1 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Proposition 9.1.2, Theorem 12.1.3, A.2.7 |
-| Corollary 25.1.2 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Proposition 9.1.2, Theorem 12.1.3, A.2.7 |
+| Corollary 25.1.1 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Proposition 9.1.2, Theorem 12.1.3 |
+| Corollary 25.1.2 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Proposition 9.1.2, Theorem 12.1.3 |
