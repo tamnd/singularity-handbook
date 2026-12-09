@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.104] - 2026-12-10
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.117. The Nagata part of Theorem 3.4.5 is proved, so finiteness of normalization for F-finite rings, used through Appendix A.1.2 and A.1.7, needs no cited input; the G-ring and universally catenary parts still rest on Kunz, and the theorem stays stated. Proposition 9.1.2(b) is in Lean, with the normal domain part proved and the Cohen-Macaulay part from the cited input. Example 7.5.7 and Example (3) after Definition 7.6.1 are in Lean, and Example 7.5.6 now has the tube of the origin open and not closed and the decomposition of each rational fibre at all closed points; that the branches at points of degree at least 2 are nonempty is highlighted as not proved. Proposition 6.4.4 cites its bundled statement over a field, and Theorem 6.4.5 the facet form of its first part. Remark 17.5.3(a), Remark 18.4.9, Section 22.2 and the notes of Chapter 22 no longer highlight Statement M for Abhyankar valuations over perfect fields, which Lean proves, and cite the Lean theorem. Appendix D still counts 293 of the 369 results as proved, 41 as proved from named hypotheses, 15 as partial and 20 as stated.
+
 ## [0.15.103] - 2026-12-10
 
 ### Changed
