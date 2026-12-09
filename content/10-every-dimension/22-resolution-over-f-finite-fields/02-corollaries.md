@@ -18,7 +18,7 @@ Throughout, $k$ is an F-finite field of characteristic $p > 0$ and $n \ge 0$. A 
 
 Node: SG0V102203 · Lean: `Singularity.logResolution_of_statements`
 
-Lean: proved with the inputs of the proof of Theorem 12.3.1, `Singularity.OneBlowup.OneBlowupInputs` (A.3.2, Lemma 9.1.8, Proposition 9.1.2(c) and Theorem 12.1.3), as a further hypothesis.
+Lean: proved with the inputs of the proof of Theorem 12.3.1, `Singularity.OneBlowup.OneBlowupInputs` (A.3.2, Proposition 9.1.2(c) and Theorem 12.1.3), as a further hypothesis.
 
 *Proof.* The set $\operatorname{Sing} X$ is closed and nowhere dense (Step 3 of the proof of Theorem 22.1.1), so $B = \operatorname{Sing} X \cup E$ is closed and nowhere dense and contains $\operatorname{Sing} X$: the pair $(X, B)$ is a pair in the sense of Definition 8.1.3. By Theorem 22.1.1(1) it has a strong resolution $J$. Then $V(J) \subseteq B$ by condition (a), $\operatorname{Sing} X \subseteq V(J)$ by Proposition 8.1.4(3), $W$ is regular by (b) and $\sigma^{-1}(B)$ is an snc divisor by (c). By Proposition 8.1.4(1), $\sigma$ is an isomorphism over $X \smallsetminus V(J)$, which contains $X \smallsetminus B$. This is Remark 8.1.8. $\square$
 
@@ -43,7 +43,7 @@ The pair form of Theorem 22.1.1 with a boundary containing the zero set of an id
 
 Node: SG0V102204 · Lean: `Singularity.monomialPrincipalization_of_statements`
 
-Lean: proved with the inputs of the proof of Theorem 12.3.1, `Singularity.OneBlowup.OneBlowupInputs` (A.3.2, Lemma 9.1.8, Proposition 9.1.2(c) and Theorem 12.1.3), as a further hypothesis.
+Lean: proved with the inputs of the proof of Theorem 12.3.1, `Singularity.OneBlowup.OneBlowupInputs` (A.3.2, Proposition 9.1.2(c) and Theorem 12.1.3), as a further hypothesis.
 
 *Proof.* Step 1 (the pair). The set $B$ is a finite union of closed nowhere dense subsets, so it is closed and nowhere dense, and it contains $\operatorname{Sing} X$; so $(X, B)$ is a pair, and $V(I) \subseteq B$.
 
@@ -115,7 +115,7 @@ Statement M with $\Psi = \emptyset$ is local uniformization for valuations of ra
 
 Node: SG0V102205 · Lean: `Singularity.localUniformization_of_statements`
 
-Lean: parts (1) and (2) together, proved with the inputs of the proof of Theorem 12.3.1, `Singularity.OneBlowup.OneBlowupInputs` (A.3.2, Lemma 9.1.8, Proposition 9.1.2(c) and Theorem 12.1.3), as a further hypothesis.
+Lean: parts (1) and (2) together, proved with the inputs of the proof of Theorem 12.3.1, `Singularity.OneBlowup.OneBlowupInputs` (A.3.2, Proposition 9.1.2(c) and Theorem 12.1.3), as a further hypothesis.
 
 *Idea of the proof.* Resolve $\operatorname{Spec} A$ by one blowup that also makes the numerators and denominators of the elements of $\Psi$ monomial (Corollary 22.2.2), find the centre of $V$ on the blowup by the valuative criterion, and take for $B$ the affine chart of the blowup that contains it.
 

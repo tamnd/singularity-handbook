@@ -145,7 +145,7 @@ The next lemma is the first entry of the dictionary of Steps 4 and 5, for the tr
 
 Node: SG0V10080Q · Lean: `Singularity.LinkFrame.exists_isStable_stalkIso_chartRing`, `Singularity.LinkFrame.exists_isStable_controlsAt_chartRing`
 
-Lean: the first assertion is `Singularity.LinkFrame.exists_isStable_stalkIso_chartRing`, with $R$ built from $B_1$ over $\mathcal O_{X,x}$, and the second is `Singularity.LinkFrame.exists_isStable_controlsAt_chartRing`, over an F-finite field of characteristic $p$, with Lemma 9.1.8 as the named input `Singularity.KatoBoundarySections`.
+Lean: the first assertion is `Singularity.LinkFrame.exists_isStable_stalkIso_chartRing`, with $R$ built from $B_1$ over $\mathcal O_{X,x}$, and the second is `Singularity.LinkFrame.exists_isStable_controlsAt_chartRing`, over an F-finite field of characteristic $p$.
 
 *Proof.* The elements $f_l/g$ lie in $\mathcal O_w$, so $B_1 \subseteq \mathcal O_w$, $\mathfrak p$ is a prime of $B_1$, and $R \subseteq \mathcal O_w$. An element of $R$ is $b/s$ with $b \in B_1$ and $|s|_w = 1$, so $\mathfrak m_R = \mathfrak pR = \{r \in R : |r|_w < 1\}$, and every element of $R$ of absolute value $1$ is a unit of $R$.
 
@@ -168,7 +168,7 @@ The second result produces the input of Lemma 8.4.7 from local monomialization (
 
 Node: SG0V10080R · Lean: in parts, below
 
-Lean: over an F-finite field of characteristic $p$, with Lemma 9.1.8 as the named input `Singularity.KatoBoundarySections`, the first assertion is `Singularity.LinkFrame.exists_controlsAt_of_hasLM` and the second is `Singularity.LinkFrame.chartNearFibreAt_of_hasLM`. They go through the forms that take the charts as hypotheses, `Singularity.LinkFrame.exists_controlsAt_of_hasChartsAt` and `Singularity.LinkFrame.chartNearFibreAt_of_hasClosedChartsAt`.
+Lean: over an F-finite field of characteristic $p$, the first assertion is `Singularity.LinkFrame.exists_controlsAt_of_hasLM` and the second is `Singularity.LinkFrame.chartNearFibreAt_of_hasLM`. They go through the forms that take the charts as hypotheses, `Singularity.LinkFrame.exists_controlsAt_of_hasChartsAt` and `Singularity.LinkFrame.chartNearFibreAt_of_hasClosedChartsAt`.
 
 *Proof.* Part 1. Let $x$ be the centre of $w$ on $X$ and $U = \operatorname{Spec} B$ an affine open neighbourhood of $x$ with $\pi B = hB$. Then $B$ is an affine model in $\mathcal O_w$ (Definition 8.3.1). The ideal $J$ contains a power of $\pi$, so it is nonzero; let $\varphi_1, \dots, \varphi_m \in B$ be nonzero generators of $J$ on $U$. Local monomialization, applied to $B$ and $\Psi = \{h, \varphi_1, \dots, \varphi_m\}$, gives a monomial chart $C = (R; z_1, \dots, z_r; y_1, \dots, y_c; w_1, \dots, w_s)$ of $K$ with monomial denominators over $B$ in which $h$ and every $\varphi_j$ are adapted monomials.
 

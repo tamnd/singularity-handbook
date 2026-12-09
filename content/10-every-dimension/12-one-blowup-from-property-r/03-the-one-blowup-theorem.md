@@ -22,7 +22,7 @@ We keep the notation of the previous sections: $(X, B)$ is a pair over $k$, $\nu
 
 Node: SG0V10120A · Lean: `Singularity.HasGlobalRTrivialFrames.oneBlowupMonomial`
 
-Lean: with the hypothesis of the book, `Singularity.HasGlobalRTrivialFrames`, and the four named inputs bundled as `Singularity.OneBlowup.OneBlowupInputs`, as hypotheses: the cited results `Singularity.KatoChartNear` (A.3.2), `Singularity.KatoLogRefinement` (Proposition 9.1.2(c), A.3.3) and `Singularity.ToricResolutionOfLogRegular` (Theorem 12.1.3), and `Singularity.KatoBoundarySections` (Lemma 9.1.8), which the book proves and Lean does not. Step 2 of the proof of Theorem 9.1.4 and A.1.16 left the bundle when Lean proved them. Part (3) is the factorization `Singularity.IsStableFactorization` on the piece of $W$ over each component of $\tilde X$. Over one field in dimension at most $n$ the theorem without part (3) is `Singularity.GlobalRTrivialInDim.oneBlowupMonomialInDim`, and over every F-finite field `Singularity.OneBlowup.strongResolutionOfGlobalR_of_inputs`.
+Lean: with the hypothesis of the book, `Singularity.HasGlobalRTrivialFrames`, and the three named inputs bundled as `Singularity.OneBlowup.OneBlowupInputs`, as hypotheses: the cited results `Singularity.KatoChartNear` (A.3.2), `Singularity.KatoLogRefinement` (Proposition 9.1.2(c), A.3.3) and `Singularity.ToricResolutionOfLogRegular` (Theorem 12.1.3). Step 2 of the proof of Theorem 9.1.4, A.1.16 and Lemma 9.1.8 left the bundle when Lean proved them, Lemma 9.1.8 in characteristic $p$. Part (3) is the factorization `Singularity.IsStableFactorization` on the piece of $W$ over each component of $\tilde X$. Over one field in dimension at most $n$ the theorem without part (3) is `Singularity.GlobalRTrivialInDim.oneBlowupMonomialInDim`, and over every F-finite field `Singularity.OneBlowup.strongResolutionOfGlobalR_of_inputs`.
 
 *Idea of the proof.* Global property (R), applied to the pullback $J$ of $\mathcal J$, gives a model on which $J$ is controlled everywhere. The step of Chapter 9 makes $J$ principal while keeping the model log regular, the toric step makes the model regular, and Section 12.2 descends the result to $X$. That the generator of $J$ is a monomial is unique factorization in a regular local ring.
 
@@ -64,7 +64,7 @@ The next lemma is Step 3 of the proof above, stated for a single boundary pair. 
 
 Node: SG0V10120B · Lean: none
 
-Lean: the invertibility is `Singularity.OneBlowup.principal_of_controls_everywhere`, with the conclusion of Proposition 9.3.5 as a hypothesis, and generation by a boundary section at each point, with the conclusions of Proposition 9.3.5, Proposition 9.1.2(c) and Lemma 9.1.8 as hypotheses, for stalks that are domains and an invertible inverse image of $\pi$, is `Singularity.OneBlowup.exists_boundarySection_of_controls_everywhere`.
+Lean: the invertibility is `Singularity.OneBlowup.principal_of_controls_everywhere`, with the conclusion of Proposition 9.3.5 as a hypothesis, and generation by a boundary section at each point, with the conclusions of Proposition 9.3.5 and Proposition 9.1.2(c) as hypotheses, for stalks of characteristic $p$ that are domains and an invertible inverse image of $\pi$, is `Singularity.OneBlowup.exists_boundarySection_of_controls_everywhere`.
 
 *Proof.* Let $y$ be a point of $Y_{I_1}$ and $R' = \mathcal O_{Y_{I_1}, y}$, a normal local domain.
 
