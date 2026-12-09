@@ -45,17 +45,17 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Lemma 3.2.6 | SG0V10030A | `Singularity.preservesPIndep_iff_isTranscendentalSeparable`, `Singularity.Algebra.pSubring_eq_top_of_isSeparable`, `Singularity.IsPBasisSet.image_of_isSeparable`, `Singularity.pDegree_eq_of_isSeparable` | proved |
 | Theorem 3.2.7 | SG0V10030B | `Singularity.isTranscendentalSeparable_iff_isReduced_tensorProduct`, `Singularity.macLane_tfae_set`, `Singularity.exists_isPBasisSet_superset_image` | proved |
 | Corollary 3.2.10 | SG0V10030C | `Singularity.preservesPIndep_of_algebraicIndependent` | proved |
-| Lemma 3.2.11 | SG0V10030D | `Singularity.IsRingPBasis.existsUnique_lift` | partial |
+| Lemma 3.2.11 | SG0V10030D | `Singularity.IsPBasisSet.existsUnique_lift` | proved |
 | Theorem 3.3.4 | SG0V10030H | `Singularity.IsPBasis.kaehlerBasis`, `Singularity.IsPBasis.derivationEquiv`, `Singularity.IsPBasis.existsUnique_derivation`, `Singularity.IsPBasis.finrank_kaehlerDifferential`, `Singularity.IsPBasis.pDegree_eq_finrank_kaehlerDifferential`, `Singularity.isPIndependent_iff_linearIndependent_kaehlerD`, `Singularity.isPBasis_iff_kaehlerD`, `Singularity.isPIndependent_of_linearIndependent_kaehlerD`, `Singularity.IsPIndependent.linearIndependent_kaehlerD`, `Singularity.injective_mapBaseChange_iff_isTranscendentalSeparable`, `Singularity.injective_mapBaseChange_of_isTranscendentalSeparable`, `Singularity.isTranscendentalSeparable_of_injective_mapBaseChange`, `Singularity.kaehlerDifferentialQuotientEquiv` | partial |
 | Theorem 3.3.5 | SG0V10030J | `Singularity.IsRingPBasis.existsUnique_ringHom_mvPowerSeries` | proved |
-| Theorem 3.3.6 | SG0V10030K | `Singularity.IsRingPBasis.regularLocus_quotient_of_absoluteJacobian`, `Singularity.Algebra.finrank_cotangentImage_le_height`, `Singularity.Algebra.isRegularLocalRing_quotient_iff_finrank_cotangentImage_eq_height` | partial |
+| Theorem 3.3.6 | SG0V10030K | `Singularity.IsRingPBasis.rank_absoluteJacobianMatrix_map_le_height`, `Singularity.IsRingPBasis.isRegularLocalRing_quotient_iff_rank_absoluteJacobianMatrix_map_eq_height` | partial |
 | Proposition 3.3.7 | SG0V10030M | `Singularity.IsRingPBasis.derivation_algebraMap_inl`, `Singularity.IsRingPBasis.derivation_algebraMap_inr`, `Singularity.IsRingPBasis.absoluteJacobianMatrix_map_inl`, `Singularity.IsRingPBasis.absoluteJacobianMatrix_map_inr_inl`, `Singularity.IsRingPBasis.absoluteJacobianMatrix_map_inr_inr`, `Singularity.IsRingPBasis.minorIdeal_absoluteJacobianMatrix_map` | partial |
 | Proposition 3.4.2 | SG0V10030P | `Singularity.IsFFinite.quotient`, `Singularity.IsFFinite.localization`, `Singularity.IsFFinite.of_finiteType`, `Singularity.IsFFinite.of_finite`, `Singularity.IsFFinite.adicCompletion_maximalIdeal` | proved |
 | Theorem 3.4.3 | SG0000000N | `Singularity.Algebra.isRegularLocalRing_iff_flat_frobenius` | proved |
 | Theorem 3.4.4 | SG0V10030Q | `Singularity.isRingPBasis_sumElim_of_isFFinite` | proved |
 | Theorem 3.4.5 | SG0V10030R | `Singularity.Algebra.KunzExcellence` | stated |
 | Theorem 3.5.2 | SG0000000P | `Singularity.cohen_structure` | proved |
-| Theorem 3.5.3 | SG0V10030T | `Singularity.IsRingPBasis.existsUnique_isCoefficientField`, `Singularity.IsRingPBasis.coefficientFieldEquiv`, `Singularity.Algebra.exists_ringHom_residue_section_of_perfectRing`, `Singularity.Algebra.IsCoefficientField.eq`, `Singularity.Algebra.exists_ringEquiv_coefficientField_change` | partial |
+| Theorem 3.5.3 | SG0V10030T | `Singularity.IsPBasisSet.existsUnique_isCoefficientField`, `Singularity.IsPBasisSet.coefficientFieldEquiv`, `Singularity.Algebra.exists_ringHom_residue_section_of_perfectRing`, `Singularity.Algebra.IsCoefficientField.eq`, `Singularity.Algebra.exists_ringEquiv_coefficientField_change` | proved |
 | Proposition 3.5.4 | SG0V10030V | `Singularity.Algebra.isDiscreteValuationRing_groundLocalRing`, `Singularity.Algebra.maximalIdeal_groundLocalRing`, `Singularity.Algebra.residueFieldGroundEquiv_residue_X`, `Singularity.Algebra.residueFieldGroundEquiv_residue_C`, `Singularity.Algebra.not_forall_mem_coefficientField_groundCompletion` | proved |
 | Theorem 3.6.2 | SG0V10030X | `Singularity.exists_natCast_of_artinSchreier`, `Singularity.artinSchreierPoly_irreducible_or_splits`, `Singularity.finrank_adjoin_artinSchreier`, `Singularity.isGalois_adjoin_artinSchreier`, `Singularity.exists_adjoin_artinSchreier_generator`, `Singularity.exists_artinSchreier_of_finrank_eq`, `Singularity.adjoin_artinSchreier_eq_iff` | proved |
 | Proposition 3.6.3 | SG0V10030Y | `Singularity.adjoin_eq_top_of_purelyInseparable`, `Singularity.adjoin_pthRoot_eq_iff` | proved |
@@ -339,7 +339,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 20.4.3 | SG0V10200R | `Singularity.Charts.HasLMAtAllEmbeddings.image` | proved |
 | Proposition 20.4.4 | SG0V10200S | `Singularity.Charts.corankZero_model_etale` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
 | Proposition 20.4.5 | SG0V10200T | `Singularity.Charts.hasLMAtAllEmbeddings_of_statements` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
-| Proposition 20.4.7 | SG0V10200V | `Singularity.Charts.Chart.Dominates.logJacobian_mem`, `Singularity.Charts.Chart.Dominates.det_logJacobian_mem`, `Singularity.Charts.Chart.Dominates.absVal_det_le_one`, `Singularity.Charts.logDual_div_eq_of_isMonomial`, `Singularity.Charts.IsMonomialChart.exists_absVal_sub_lt`, `Singularity.Charts.IsMonomialChart.exists_absVal_eq_zpow`, `Singularity.Charts.IsMonomialChart.exists_absVal_sub_lt_one` | partial |
+| Proposition 20.4.7 | SG0V10200V | `Singularity.Charts.Chart.Dominates.logJacobian_mem`, `Singularity.Charts.Chart.Dominates.absVal_det_le_one`, `Singularity.Charts.Chart.Dominates.absVal_det_eq_one`, `Singularity.Charts.isFull_of_corank_eq_zero` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
 | Proposition 21.1.3 | SG0V102103 | `Singularity.StableChartFFiniteInDim.perfect` | proved |
 | Corollary 21.1.5 | SG0V102104 | `Singularity.Charts.radius_pos_of_stableChartOver` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
 | Lemma 21.1.7 | SG0V102105 | `Singularity.Charts.IsGenericFlow.exists_extend` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
@@ -392,7 +392,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 |---|---|---|---|---|---|---|
 | 1 | 18 | 6 | 3 | 4 | 5 | 0 |
 | 2 | 4 | 3 | 0 | 1 | 0 | 0 |
-| 3 | 22 | 15 | 0 | 6 | 1 | 0 |
+| 3 | 22 | 17 | 0 | 4 | 1 | 0 |
 | 4 | 22 | 9 | 7 | 4 | 2 | 0 |
 | 5 | 15 | 11 | 2 | 1 | 1 | 0 |
 | 6 | 27 | 10 | 1 | 13 | 2 | 1 |
@@ -409,13 +409,13 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 17 | 23 | 17 | 1 | 5 | 0 | 0 |
 | 18 | 13 | 12 | 0 | 1 | 0 | 0 |
 | 19 | 10 | 8 | 0 | 2 | 0 | 0 |
-| 20 | 16 | 10 | 4 | 2 | 0 | 0 |
+| 20 | 16 | 10 | 5 | 1 | 0 | 0 |
 | 21 | 5 | 3 | 2 | 0 | 0 | 0 |
 | 22 | 11 | 1 | 10 | 0 | 0 | 0 |
 | 23 | 15 | 7 | 6 | 2 | 0 | 0 |
 | 24 | 11 | 3 | 0 | 2 | 6 | 0 |
 | 25 | 3 | 1 | 1 | 1 | 0 | 0 |
-| all | 369 | 234 | 53 | 58 | 23 | 1 |
+| all | 369 | 236 | 54 | 55 | 23 | 1 |
 
 []{#v10-app-d-named-hypotheses}**Table D.1.3 (named hypotheses).**
 
@@ -455,6 +455,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 20.2.4 | Theorem 5.2.4, A.4.8 |
 | Proposition 20.4.4 | Theorem 13.4.3 |
 | Proposition 20.4.5 | Theorem 13.4.3 |
+| Proposition 20.4.7 | Theorem 13.4.3 |
 | Corollary 21.1.5 | Statement C (open) |
 | Lemma 21.1.7 | Proposition 20.2.4 |
 | Theorem 22.1.1 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Proposition 9.1.2, Theorem 12.1.3 |

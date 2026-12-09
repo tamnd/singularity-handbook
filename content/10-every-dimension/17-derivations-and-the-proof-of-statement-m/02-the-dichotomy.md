@@ -66,7 +66,9 @@ Corollary 17.2.4 extends Proposition 16.4.3, which treats discrete valuations, t
 
 **Example 17.2.5 (the arc valuation).** Let $L = k(x, y) \subseteq \Omega$ with $x = t$ and $y = f(t)$, where $f \in tk[[t]]$ is transcendental over $k(t)$; this is the arc valuation $y \mapsto f(x)$ with $|x| = e^{-1}$. We saw in Section 17.1 that $\varrho_y = 0$ for the basis $(x, y)$, and that $\partial_y$ is unbounded. Proposition 17.2.2 produces a terminal pair $(l, y)$ with $k(x) \subseteq l$; here $l = M_y = k(x)$ already works. Indeed $l(y) = L$, and $L \subseteq k((t))$ has value group $\mathbb Z\log|x|$ and residue field $k$, like $k(x)$; so $\operatorname{rr}(k(x)) = \operatorname{rr}(L) = 1$ and $s(k(x)) = s(L) = 0$, and $\operatorname{trdeg} k(x) + 1 = 2$.
 
-Node: SG0V10170C · Lean: none
+Node: SG0V10170C · Lean: in parts, below
+
+Lean: the terminal pair, for any $f \in k((t))$ transcendental over $k(t)$, is `Singularity.Monomialization.arc_terminalPair`. The two facts recalled from Section 17.1 are proved in Lean only in part: $\partial_y$ is unbounded by `Singularity.Monomialization.not_bounded_derivation_of_map_eq_one` when $f$ has coefficients in $\mathbb F_p$, as in Example 16.4.4, and the distance $0$ of the state $(k(t), y)$ is `Singularity.Monomialization.distance_arc`, but $\varrho_y = 0$ is not stated.
 
 ### Corank one with bounded derivations
 
