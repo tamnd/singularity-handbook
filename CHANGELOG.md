@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.114] - 2026-12-10
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.127. Theorem 3.4.5 (Kunz) is proved in Lean in full, with the universally catenary part now in place, so it moves from partial to proved and Appendix A.1.2 is no longer a cited input of the Lean proofs. Steps towards Theorem 4.3.3, Proposition 2.5.2 and Proposition 9.1.2(c) are recorded in the map. Appendix D now counts 299 of the 369 results as proved, 43 as proved from named hypotheses, 9 as partial and 18 as stated.
+
 ## [0.15.113] - 2026-12-10
 
 ### Changed
