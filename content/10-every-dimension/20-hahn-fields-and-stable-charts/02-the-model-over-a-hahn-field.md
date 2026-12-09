@@ -32,7 +32,7 @@ This is Definition 5.2.2, repeated so that the chapter can be read on its own. F
 
 Node: SG0V10200A · Lean: `Singularity.Charts.exists_algHom_absVal_eq`
 
-Lean: (a), `Singularity.Charts.isAlgClosed_model`, and (b), with the value group `Singularity.Charts.exists_absVal_eq` and the residue field `Singularity.Charts.residueRingHom_surjective`. Part (c) is `Singularity.Charts.exists_algHom_absVal_eq`, Theorem 5.2.5 (a), from the named input `Singularity.Monomialization.KaplanskyUniqueness` (A.4.15).
+Lean: (a), `Singularity.Charts.isAlgClosed_model`, and (b), with the value group `Singularity.Charts.exists_absVal_eq` and the residue field `Singularity.Charts.residueRingHom_surjective`. Part (c) is `Singularity.Charts.exists_algHom_absVal_eq`, Theorem 5.2.5 (a), from Kaplansky's uniqueness theorem A.4.15, proved as `Singularity.Monomialization.kaplanskyUniqueness`.
 
 *Proof.* (a) The group $\mathbb R$ is divisible and $\kappa$ is algebraically closed, so $\hat\Omega$ is algebraically closed by Theorem 5.1.6 (a). (b) By Theorem 5.1.4, $\hat\Omega$ is a valued field with value group $\mathbb R$ and residue field $\kappa$, and the residue of an element of value $0$ is its constant coefficient. By Theorem 5.1.5 (a) it is maximal, and by Theorem 5.1.5 (b) it is complete, since $\mathbb R \subseteq \mathbb R$. (c) This is Theorem 5.2.5 (a), applied to the valuation $-\log|\cdot|$ of $K$. A valued function field is finitely generated over $k$, so its transcendence degree is finite. $\square$
 
@@ -84,7 +84,7 @@ Hence $\hat\Omega$ is large over $k$.
 
 Node: SG0V10200C · Lean: `Singularity.Charts.isLarge_model`, `Singularity.Charts.exists_isIsometric_of_isGaussTuple`
 
-Lean: (a) and (b), that $\hat\Omega$ is large (`Singularity.Charts.IsLarge`), are `Singularity.Charts.isLarge_model`, and (c) is `Singularity.Charts.exists_isIsometric_of_isGaussTuple`, for $k$ of characteristic $p$, with Kaplansky's uniqueness theorem A.4.15 as the named input `Singularity.Monomialization.KaplanskyUniqueness`, the conjugation theorem A.4.8 being proved as `Singularity.Charts.exists_algEquiv_eq_comap`. Part (a) is `Singularity.Charts.exists_isIsometric_of_trdeg_le` (Theorem 5.2.5(b)) and (b) is `Singularity.Charts.exists_isGaussTuple` (Theorem 5.2.6); for any large model, (c) is `Singularity.Charts.IsLarge.exists_isIsometric_of_isGaussTuple`.
+Lean: (a) and (b), that $\hat\Omega$ is large (`Singularity.Charts.IsLarge`), are `Singularity.Charts.isLarge_model`, and (c) is `Singularity.Charts.exists_isIsometric_of_isGaussTuple`, for $k$ of characteristic $p$, with Kaplansky's uniqueness theorem A.4.15 proved as `Singularity.Monomialization.kaplanskyUniqueness` and the conjugation theorem A.4.8 as `Singularity.Charts.exists_algEquiv_eq_comap`. Part (a) is `Singularity.Charts.exists_isIsometric_of_trdeg_le` (Theorem 5.2.5(b)) and (b) is `Singularity.Charts.exists_isGaussTuple` (Theorem 5.2.6); for any large model, (c) is `Singularity.Charts.IsLarge.exists_isIsometric_of_isGaussTuple`.
 
 *Proof.* (b) This is Theorem 5.2.6.
 

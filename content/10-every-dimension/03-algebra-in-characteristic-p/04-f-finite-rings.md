@@ -91,7 +91,7 @@ The second theorem of Kunz (A.1.2) makes F-finite rings a good class for resolut
 
 Node: SG0V10030R · Lean: `Singularity.Algebra.KunzExcellence`
 
-Lean: stated as the named input `Singularity.Algebra.KunzExcellence`.
+Lean: stated as the named input `Singularity.Algebra.KunzExcellence`. The J-2 part is proved: an F-finite Noetherian ring of characteristic $p$ is J-2, `Singularity.Algebra.isJ2_of_isFFinite`, since its regular locus is the free locus of $F_*R$ by Theorem 3.4.3, `Singularity.Algebra.regularLocus_eq_freeLocus_frobeniusPushforward`, and so open, `Singularity.Algebra.isJ1_of_isFFinite`.
 
 Gabber proved that [every F-finite Noetherian ring is a quotient of a regular F-finite ring]{.unproved latex-cmd="hbwarn"} [Gab04, Remark 13.6]. We state this for completeness and do not use it: the rings in this book are quotients of polynomial rings and power series rings over F-finite fields, which are regular and F-finite by Proposition 3.4.2.
 

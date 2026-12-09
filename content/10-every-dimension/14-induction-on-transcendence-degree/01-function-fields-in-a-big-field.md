@@ -24,7 +24,7 @@ The field $\Omega$ must contain a copy of every residue field that occurs, and t
 
 Node: SG0V101401 · Lean: in parts, below
 
-Lean: (a) is the algebraic closedness `Singularity.Monomialization.IsBigFieldConstants.isAlgClosed`, the completeness `Singularity.Monomialization.IsBigFieldConstants.exists_limit_absVal` and the triviality on $\kappa$ `Singularity.Charts.absVal_C`. The embedding of (b) is the named hypothesis `Singularity.Monomialization.HasIsometricEmbeddings`, which Lean proves for $k$ of characteristic $p$, from Kaplansky's uniqueness theorem (Appendix A.4.15), as `Singularity.Monomialization.IsBigFieldConstants.hasIsometricEmbeddings`. All of (b), with its last sentence, is `Singularity.Monomialization.IsBigFieldConstants.exists_isometric_invariants`, from the same named inputs.
+Lean: (a) is the algebraic closedness `Singularity.Monomialization.IsBigFieldConstants.isAlgClosed`, the completeness `Singularity.Monomialization.IsBigFieldConstants.exists_limit_absVal` and the triviality on $\kappa$ `Singularity.Charts.absVal_C`. The embedding of (b) is the named hypothesis `Singularity.Monomialization.HasIsometricEmbeddings`, which Lean proves for $k$ of characteristic $p$, from Kaplansky's uniqueness theorem (Appendix A.4.15), which Lean proves as `Singularity.Monomialization.kaplanskyUniqueness`, as `Singularity.Monomialization.IsBigFieldConstants.hasIsometricEmbeddings`. All of (b), with its last sentence, is `Singularity.Monomialization.IsBigFieldConstants.exists_isometric_invariants`, from the same results.
 
 Proposition 13.1.10(a) states part (b) for the field $\Omega$ of the standing conventions. We now fix $\Omega$ to be the field of Proposition 14.1.1 and give the proof in full, since all of Part IV takes place in it.
 

@@ -14,7 +14,7 @@ Chapter 23 passes from F-finite ground fields to other fields by writing a field
 
 Node: SG0V10A601 · Lean: none
 
-Lean: only the case of fields is stated, as the named input `Singularity.SchemeOverFilteredUnion`.
+Lean: only the case of fields is stated, as the named input `Singularity.SchemeOverFilteredUnion`. The case of an affine scheme is proved, `Singularity.schemeOverFilteredUnion_of_isAffine`, from the algebra version `Singularity.exists_finset_tensor_algEquiv`.
 
 *Reference:* [Stacks, Tag 01ZM]; [EGA4, Section 8], in particular [EGA4, 8.8.2 and 8.10.5]. *Used in:* Proposition 23.1.3; Sections 1.6 and 23.1.
 
