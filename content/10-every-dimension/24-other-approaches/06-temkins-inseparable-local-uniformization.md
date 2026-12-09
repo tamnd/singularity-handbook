@@ -28,7 +28,9 @@ The second theorem needs no extension, but it applies only to a special class of
 
 **Theorem 24.6.2 (Knaf and Kuhlmann [KK05]).** Let $K/k$ be a function field over a field of any characteristic, and $V$ an Abhyankar valuation ring of $K$ with $k \subseteq V$ whose residue field $\kappa_V$ is separably generated over $k$. Then $V$ admits local uniformization.
 
-Node: SG0000001E · Lean: `Singularity.localUniformization_abhyankar`
+Node: SG0000001E · Lean: `Singularity.localUniformization_abhyankar_holds`
+
+Lean: proved in every characteristic, `Singularity.localUniformization_abhyankar_holds`, the statement `Singularity.localUniformization_abhyankar` with the hypothesis that $\kappa_V$ is separably generated over $k$.
 
 This is Theorem 4.3.3. Knaf and Kuhlmann also obtain [a centre at which the model is smooth over $k$]{.unproved latex-cmd="hbwarn"}. Cutkosky removed the separability condition on the residue field [Cut20, Theorem 1.3], so [every Abhyankar valuation ring of a function field admits local uniformization]{.unproved latex-cmd="hbwarn"}; this is part 2 of Theorem 1.5.9. Chapter 13 proves a monomial form for Abhyankar valuations, with toric and étale charts and the algebraic maximality of the henselization of a monomial field (Theorem 13.4.3). Abhyankar valuations are easier because they have no defect: their value group is finitely generated and their residue field is finitely generated over $k$, and after a choice of elements with independent values and of a transcendence basis of the residue field, $K$ is a finite extension of a field on which the valuation is monomial. A valuation with defect has no such description, and Chapter 16 is about the defect that the method of this book meets in its one variable step.
 

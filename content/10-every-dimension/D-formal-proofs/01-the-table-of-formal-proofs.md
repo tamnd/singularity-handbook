@@ -30,7 +30,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Theorem 1.5.5 | SG0000001K | `Singularity.deJongAlteration` | stated |
 | Theorem 1.5.6 | SG0000001M | `Singularity.exists_regular_alteration_coprime` | stated |
 | Theorem 1.5.7 | SG0000001N | `Singularity.exists_regular_p_alteration` | stated |
-| Theorem 1.5.9 | SG0V10010E | `Singularity.hasLocalUniformization_of_isAbhyankarValuation_of_finrank_residueField_eq`, `Singularity.T6AbhyankarCell.hasLocalUniformization_abhyankar_algClosed`, `Singularity.localUniformizationCellAlgClosed_abhyankar_holds` | partial |
+| Theorem 1.5.9 | SG0V10010E | `Singularity.localUniformization_abhyankar_holds`, `Singularity.hasLocalUniformization_of_isAbhyankarValuation_of_finrank_residueField_eq`, `Singularity.T6AbhyankarCell.hasLocalUniformization_abhyankar_algClosed`, `Singularity.localUniformizationCellAlgClosed_abhyankar_holds` | partial |
 | Theorem 1.6.4 | SG0V10010M | `Singularity.resolution_of_statements` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
 | Corollary 1.6.5 | SG0V10010N | `Singularity.resolution_of_perfect` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
 | Theorem 1.6.6 | SG0V10010P | `Singularity.resolution_of_FU_of_statements` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
@@ -67,7 +67,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 4.2.5 | SG0V10040A | `Singularity.Monomialization.schemeModelCenterHomeomorph` | proved |
 | Theorem 4.2.6 | SG0000000X | `Singularity.ZariskiRiemann.compactSpace` | proved |
 | Theorem 4.3.2 | SG0V10040C | `Singularity.Monomialization.abhyankarInequality_local`, `Singularity.Monomialization.abhyankarInequality_functionField` | proved |
-| Theorem 4.3.3 | SG0V10040D | `Singularity.Monomialization.hasLocalUniformization_of_isAbhyankarValuation_of_charP_of_isSeparablyGenerated` | partial |
+| Theorem 4.3.3 | SG0V10040D | `Singularity.localUniformization_abhyankar_holds` | proved |
 | Theorem 4.4.3 | SG0V10040F | `Singularity.Monomialization.finite_setOf_isExtension`, `Singularity.Monomialization.sum_ramificationIndex_mul_inertiaDegree_le_finrank`, `Singularity.Monomialization.sum_ramificationIndex_mul_inertiaDegree_eq_finrank`, `Singularity.Monomialization.sum_ramificationIndex_mul_inertiaDegree_eq_finrank_of_isSeparable` | proved |
 | Theorem 4.4.4 | SG0V10040G | `Singularity.Monomialization.exists_defect_eq_pow_of_isHenselian` | proved |
 | Proposition 4.4.5 | SG0V10040H | `Singularity.Monomialization.defect_mul` | proved |
@@ -161,7 +161,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 8.4.8 | SG0V10080R | `Singularity.LinkFrame.exists_controlsAt_of_hasLM`, `Singularity.LinkFrame.chartNearFibreAt_of_hasLM` | proved |
 | Theorem 8.5.1 | SG0V10080N | `Singularity.ReductionFFiniteInDim`, `Singularity.oneBlowup_of_propertyRAt` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
 | Corollary 8.5.2 | SG0V10080P | `Singularity.oneBlowup_of_statements`, `Singularity.exists_isStrongResolution_of_statements` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
-| Proposition 9.1.2 | SG0V100902 | `Singularity.isOpen_logRegularLocus`, `Singularity.IsLogRegular.isDomain_isIntegrallyClosed_isCohenMacaulay` | partial |
+| Proposition 9.1.2 | SG0V100902 | `Singularity.isOpen_logRegularLocus`, `Singularity.IsLogRegular.isDomain_isIntegrallyClosed_isCohenMacaulay`, `Singularity.katoLogRefinement_of_charP` | partial |
 | Theorem 9.1.4 | SG0V100904 | `Singularity.existsUnique_isLogTaylorMap_stalk` | proved |
 | Lemma 9.1.5 | SG0V100905 | `Singularity.taylorCoeffIdeal_eq_span_generators` | proved |
 | Lemma 9.1.6 | SG0V100906 | `Singularity.exists_substAlgHom_comp_eq_of_isLogTaylorMap`, `Singularity.taylorCoeffIdeal_eq_of_isLogTaylorMap`, `Singularity.exists_coeff_taylor_coeff_eq`, `Singularity.taylorCoeffIdeal_taylorCoeffIdeal`, `Singularity.eq_span_mono_of_taylorCoeffIdeal_le`, `Singularity.taylorCoeffIdeal_eq_span_mono`, `Singularity.hasLogLifting_stalk` | proved |
@@ -379,7 +379,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Theorem 24.5.3 | SG0000001M | `Singularity.exists_regular_alteration_coprime` | stated |
 | Theorem 24.5.4 | SG0000001N | `Singularity.exists_regular_p_alteration` | stated |
 | Theorem 24.6.1 | SG0000001G | `Singularity.localUniformization_inseparable` | stated |
-| Theorem 24.6.2 | SG0000001E | `Singularity.localUniformization_abhyankar` | stated |
+| Theorem 24.6.2 | SG0000001E | `Singularity.localUniformization_abhyankar_holds` | proved |
 | Proposition 24.7.1 | SG0V102404 | `Singularity.ZariskiReduction.exists_finset_isRegularModel_chart` | proved |
 | Theorem 24.7.3 | SG0000001F | `Singularity.localUniformization_three` | stated |
 | Corollary 25.1.1 | SG0V102501 | `Singularity.regularCompactification_of_statements` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
@@ -393,7 +393,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 1 | 18 | 7 | 4 | 1 | 6 | 0 |
 | 2 | 4 | 4 | 0 | 0 | 0 | 0 |
 | 3 | 22 | 22 | 0 | 0 | 0 | 0 |
-| 4 | 22 | 21 | 0 | 1 | 0 | 0 |
+| 4 | 22 | 22 | 0 | 0 | 0 | 0 |
 | 5 | 15 | 15 | 0 | 0 | 0 | 0 |
 | 6 | 27 | 18 | 3 | 3 | 3 | 0 |
 | 7 | 24 | 23 | 0 | 0 | 1 | 0 |
@@ -413,9 +413,9 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 21 | 5 | 3 | 2 | 0 | 0 | 0 |
 | 22 | 11 | 1 | 10 | 0 | 0 | 0 |
 | 23 | 15 | 13 | 2 | 0 | 0 | 0 |
-| 24 | 11 | 5 | 0 | 0 | 6 | 0 |
+| 24 | 11 | 6 | 0 | 0 | 5 | 0 |
 | 25 | 3 | 1 | 2 | 0 | 0 | 0 |
-| all | 369 | 300 | 43 | 9 | 17 | 0 |
+| all | 369 | 302 | 43 | 8 | 16 | 0 |
 
 []{#v10-app-d-named-hypotheses}**Table D.1.3 (named hypotheses).**
 
@@ -457,9 +457,9 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Corollary 22.2.2 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Proposition 9.1.2, Theorem 12.1.3 |
 | Corollary 22.2.3 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Proposition 9.1.2, Theorem 12.1.3 |
 | Corollary 22.2.5 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Proposition 9.1.2, Theorem 12.1.3 |
-| Proposition 22.3.2 | A.7.1, A.7.2 |
-| Proposition 22.3.4 | A.7.1, A.7.2 |
-| Corollary 22.3.5 | A.7.1, A.7.2 |
+| Proposition 22.3.2 | A.7.1 |
+| Proposition 22.3.4 | A.7.1 |
+| Corollary 22.3.5 | A.7.1 |
 | Theorem 23.2.2 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Proposition 9.1.2, Theorem 12.1.3 |
 | Proposition 23.3.5 | A.6.8, A.6.9 |
 | Corollary 25.1.1 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Proposition 9.1.2, Theorem 12.1.3 |
