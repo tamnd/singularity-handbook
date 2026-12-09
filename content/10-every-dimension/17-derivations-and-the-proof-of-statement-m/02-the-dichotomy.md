@@ -68,7 +68,7 @@ Corollary 17.2.4 extends Proposition 16.4.3, which treats discrete valuations, t
 
 Node: SG0V10170C · Lean: in parts, below
 
-Lean: the terminal pair, for any $f \in k((t))$ transcendental over $k(t)$, is `Singularity.Monomialization.arc_terminalPair`. The two facts recalled from Section 17.1 are proved in Lean only in part: $\partial_y$ is unbounded by `Singularity.Monomialization.not_bounded_derivation_of_map_eq_one` when $f$ has coefficients in $\mathbb F_p$, as in Example 16.4.4, and the distance $0$ of the state $(k(t), y)$ is `Singularity.Monomialization.distance_arc`, and $\varrho_y = 0$ is `Singularity.Monomialization.coordinateDistance_arc`.
+Lean: the terminal pair, for any $f \in k((t))$ transcendental over $k(t)$, is `Singularity.Monomialization.arc_terminalPair`. The two facts recalled from Section 17.1 are proved for any $k$ and any such $f$: $\partial_y$ is unbounded by `Singularity.Monomialization.not_bounded_derivation_arc`, so that $k(t, f)$ does not have bounded derivations, `Singularity.Monomialization.not_hasBoundedDerivations_arc`, and $\varrho_y = 0$ is `Singularity.Monomialization.coordinateDistance_arc`, with the distance $0$ of the state $(k(t), y)$ as `Singularity.Monomialization.distance_arc`.
 
 ### Corank one with bounded derivations
 
