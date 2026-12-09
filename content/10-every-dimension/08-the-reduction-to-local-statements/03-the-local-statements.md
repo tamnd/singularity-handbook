@@ -1,7 +1,7 @@
 ---
 title: The local statements
 nodes: [SG0V10080C, SG0V10010H, SG0V10080D, SG0V10080E, SG0V10010J, SG0V10080F, SG0V10080G, SG0V10010K]
-sources: [Kap42, HSDer, Mat86, KK05, Abh56]
+sources: [Kap42, HSDer, Mat, KK05, Abh56]
 status: drafted
 drafted_by: writer
 reviewed_by: []

@@ -1,7 +1,7 @@
 ---
 title: Flows and derivations; thick valuations
 nodes: [SG0V10180H, SG0V10180J, SG0V10080D, SG0V10170R, SG0V10180K, SG0V10180M]
-sources: [EP, Mat86]
+sources: [EP, Mat]
 status: drafted
 drafted_by: writer
 reviewed_by: []

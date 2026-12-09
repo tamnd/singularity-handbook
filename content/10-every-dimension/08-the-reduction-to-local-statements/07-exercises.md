@@ -1,7 +1,7 @@
 ---
 title: Exercises
 nodes: []
-sources: [Mat86]
+sources: [Mat]
 status: drafted
 drafted_by: writer
 reviewed_by: []
@@ -64,7 +64,7 @@ The exercises are of three kinds: checks of statements in the text, computations
 
 **Exercise 8.7.14.** Let $W$ be smooth over a perfect field $k$, let $x \in W$, and let $f_1, \dots, f_r \in \mathcal O_{W,x}$ vanish at $x$ with $df_1, \dots, df_r$ linearly independent in $\Omega_{W/k} \otimes \kappa(x)$. Show that $D = V(f_1 \cdots f_r)$ is snc at $x$, and show, without Lemma 8.1.2, that $D$ is snc on a neighbourhood of $x$.
 
-*Hint.* Since $\kappa(x)/k$ is separable, the map $\mathfrak m_x/\mathfrak m_x^2 \to \Omega_{W/k} \otimes \kappa(x)$ is injective [Mat86, Theorem 25.2], so the $f_i$ are part of a regular system of parameters. The product of pairwise non-associate primes generates a radical ideal in a factorial ring. For the neighbourhood, the $f_i$ are regular functions near $x$, and the linear independence of the $df_i$ is an open condition; apply the first part at the nearby points, whose residue fields are again separable over $k$.
+*Hint.* Since $\kappa(x)/k$ is separable, the map $\mathfrak m_x/\mathfrak m_x^2 \to \Omega_{W/k} \otimes \kappa(x)$ is injective [Mat, Theorem 25.2], so the $f_i$ are part of a regular system of parameters. The product of pairwise non-associate primes generates a radical ideal in a factorial ring. For the neighbourhood, the $f_i$ are regular functions near $x$, and the linear independence of the $df_i$ is an open condition; apply the first part at the nearby points, whose residue fields are again separable over $k$.
 
 **Exercise 8.7.15.** Let $k$ be F-finite. Show that $\mathrm M_1(k)$ holds.
 
