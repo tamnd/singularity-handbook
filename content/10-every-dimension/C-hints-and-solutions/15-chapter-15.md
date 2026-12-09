@@ -10,7 +10,7 @@ reviewed_by: []
 
 This section treats Exercises 15.7.1 to 15.7.17. Exercises 15.7.2, 15.7.5, 15.7.6, 15.7.8, 15.7.12 and 15.7.15 have full solutions.
 
-**Exercise 15.7.1.** *Hint.* Every ordinal below $\omega^2$ is uniquely of the form $\omega n + m$, and $\omega n + m < \omega n' + m'$ if and only if $n < n'$, or $n = n'$ and $m < m'$, because $\omega n + m < \omega(n + 1) \le \omega n'$ when $n < n'$. The chain $(1, 0) > (0, N - 2) > (0, N - 3) > \cdots > (0, 0)$ has $N$ elements. Lemma 15.1.4 excludes infinite strictly decreasing sequences, not long finite ones: a well-order bounds no lengths of chains below an element. The order comparing second entries first is the pullback of the lexicographic order along the bijection $(n, m) \mapsto (m, n)$, so it is again a well-order.
+**Exercise 15.7.1.** *Hint.* Every ordinal below $\omega^2$ is uniquely of the form $\omega n + m$, and $\omega n + m < \omega n' + m'$ if and only if $n < n'$, or $n = n'$ and $m < m'$, because $\omega n + m < \omega(n + 1) \le \omega n'$ when $n < n'$. The chain $(1, 0) > (0, N - 2) > (0, N - 3) > \cdots > (0, 0)$ has $N$ elements. Lemma 15.1.4 excludes infinite strictly decreasing sequences, not long finite ones: a well-order does not bound the lengths of chains below an element. The order comparing second entries first is the pullback of the lexicographic order along the bijection $(n, m) \mapsto (m, n)$, so it is again a well-order.
 
 **Exercise 15.7.2.** *Hint.* Put $V = (U - c)/d$, so $\lvert V\rvert = 1$. Its residue lies in $\kappa_{l(U)}$, which is algebraic over $\kappa_l$ because $s(l(U)) = s(l)$. A residue $\bar V = \bar e$ with $e \in l$ gives $\lvert U - (c + de)\rvert < \delta$.
 
