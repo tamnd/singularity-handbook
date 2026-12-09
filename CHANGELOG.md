@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.72] - 2026-12-09
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.79. Propositions 10.4.2, 10.4.3 and 10.4.4 are proved from exactly the hypotheses that the book states, so every result of Chapter 10 is proved. Lemma 10.3.5 names the Lean form from P1 alone. Theorem 6.2.8 gets part (1) on an affine open, and its Lean line says that part (2), the cited statement Singularity.ReesValuationsMinimal, is not proved in Lean; it stays partial. Theorem 3.3.6 gets Step 4 of its proof in Lean and stays partial.
+
 ## [0.15.71] - 2026-12-09
 
 ### Changed
