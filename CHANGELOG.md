@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.98] - 2026-12-10
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.111. Result A.6.3 is proved for schemes locally of finite type, the case that the all-fields theorems use, so Theorems 23.1.4 and 23.3.7 and Proposition 23.3.2 are proved and Theorem 1.6.6 no longer takes A.6.3 as a hypothesis. Lemma 11.1.2 is proved in the form of the book, and Proposition 6.4.6 is proved, with part 2 over a Noetherian normal domain. Proposition 6.3.7 has Parts 1 to 3 for schemes; Part 4 is cited. The Lean notes of Proposition 2.5.2, Theorem 4.5.3, Propositions 7.5.4 and 7.6.5 and Example 16.6.5 name the new proofs. Appendix D now counts 280 of the 369 results as proved, 51 as proved from named hypotheses, 14 as partial and 24 as stated.
+
 ## [0.15.97] - 2026-12-10
 
 ### Changed
