@@ -40,7 +40,9 @@ Notation is that of Chapter 4: $(K, v)$ is a valued field with valuation ring $\
 
 **A.4.8 (the conjugation theorem).** Let $L/K$ be a normal algebraic extension and $v$ a valuation of $K$. Any two extensions of $v$ to $L$ are conjugate: if $w$ and $w'$ extend $v$, there is $\sigma \in \operatorname{Aut}(L/K)$ with $w' = w \circ \sigma$.
 
-Node: SG0V10A408 · Lean: `Singularity.Charts.ConjugationTheorem`
+Node: SG0V10A408 · Lean: `Singularity.Charts.exists_algEquiv_eq_comap`
+
+Lean: `Singularity.Charts.exists_algEquiv_eq_comap`, through the separable closure of $K$ in $L$: the Galois case is transitivity of the Galois group on the primes of the integral closure over the centre (`Singularity.Charts.Conjugation.exists_eq_comap_of_isGalois`), and over the purely inseparable top a valuation has only one extension (`Singularity.Charts.Conjugation.eq_of_comap_eq_of_isPurelyInseparable`).
 
 *Reference:* [EP, Theorem 3.2.15]. *Used in:* Sections 5.2, 13.3 and 20.2.
 

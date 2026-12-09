@@ -84,7 +84,7 @@ Hence $\hat\Omega$ is large over $k$.
 
 Node: SG0V10200C · Lean: `Singularity.Charts.isLarge_model`, `Singularity.Charts.exists_isIsometric_of_isGaussTuple`
 
-Lean: (a) and (b), that $\hat\Omega$ is large (`Singularity.Charts.IsLarge`), are `Singularity.Charts.isLarge_model`, and (c) is `Singularity.Charts.exists_isIsometric_of_isGaussTuple`, for $k$ of characteristic $p$, with Kaplansky's uniqueness theorem A.4.15 and the conjugation theorem A.4.8 as the named inputs `Singularity.Monomialization.KaplanskyUniqueness` and `Singularity.Charts.ConjugationTheorem`. Part (a) is `Singularity.Charts.exists_isIsometric_of_trdeg_le` (Theorem 5.2.5(b)) and (b) is `Singularity.Charts.exists_isGaussTuple` (Theorem 5.2.6); for any large model, (c) is `Singularity.Charts.IsLarge.exists_isIsometric_of_isGaussTuple`.
+Lean: (a) and (b), that $\hat\Omega$ is large (`Singularity.Charts.IsLarge`), are `Singularity.Charts.isLarge_model`, and (c) is `Singularity.Charts.exists_isIsometric_of_isGaussTuple`, for $k$ of characteristic $p$, with Kaplansky's uniqueness theorem A.4.15 as the named input `Singularity.Monomialization.KaplanskyUniqueness`, the conjugation theorem A.4.8 being proved as `Singularity.Charts.exists_algEquiv_eq_comap`. Part (a) is `Singularity.Charts.exists_isIsometric_of_trdeg_le` (Theorem 5.2.5(b)) and (b) is `Singularity.Charts.exists_isGaussTuple` (Theorem 5.2.6); for any large model, (c) is `Singularity.Charts.IsLarge.exists_isIsometric_of_isGaussTuple`.
 
 *Proof.* (b) This is Theorem 5.2.6.
 
