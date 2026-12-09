@@ -20,7 +20,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Theorem 1.1.6 | SG0V100102 | `Singularity.Curves.isResolution_reducedNormalizationHom_of_isExcellent` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
 | Proposition 1.2.8 | SG0V100107 | `Singularity.IsStrongResolution.proper`, `Singularity.IsBlowup.isIso_restrict_supportCompl`, `Singularity.IsBlowup.dense_preimage_supportCompl`, `Singularity.IsStrongResolution.support_eq_compl_regularLocus`, `Singularity.IsStrongResolution.isResolution`, `Singularity.IsStrongResolution.exists_isSncDivisor_preimage_singularLocus` | proved |
 | Proposition 1.2.10 | SG0V100108 | `Singularity.OneBlowup.exists_eq_unit_mul_prod_pow_of_radical_eq` | proved |
-| Proposition 1.3.3 | SG0V10010C | `Singularity.notMem_pow_succ_of_iterate_pderiv_notMem`, `Singularity.iterate_pred_pderiv_mem_of_mem_pow`, `Singularity.eval_iterate_pred_pderiv_eq_zero`, `Singularity.iterate_pred_pderiv_ne_C`, `Singularity.isRegularLocalRing_maximalContact`, `Singularity.notMem_localization_pow_succ_of_iterate_pderiv_notMem`, `Singularity.iterate_pred_pderiv_mem_of_mem_localization_pow`, `Singularity.maximalContact_of_charZero`, `Singularity.IsMaximalContact`, `Singularity.MaximalContactCharZero` | partial |
+| Proposition 1.3.3 | SG0V10010C | `Singularity.maximalContact_of_charZero` | proved |
 | Theorem 1.3.5 | SG0V10010B | `Singularity.strongResolution_charZero` | stated |
 | Proposition 1.4.2 | SG00000018 | `Singularity.Examples.narasimhan` | proved |
 | Proposition 1.4.6 | SG0V10010R | `Singularity.seriesResidualOrderAlong_pointChart_map_le` | proved |
@@ -73,7 +73,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 4.4.5 | SG0V10040H | `Singularity.Monomialization.defect_mul` | proved |
 | Lemma 4.4.7 | SG0V10040P | `Singularity.Monomialization.exists_basis_valuation_sum_eq` | proved |
 | Corollary 4.4.8 | SG0V10040J | `Singularity.Monomialization.exists_forall_valuation_sub_le_of_isDefectlessExtension` | proved |
-| Theorem 4.5.3 | SG0V10040M | `Singularity.Monomialization.ramificationTheory`, `Singularity.Monomialization.inertiaGroup_normal_of_isHenselian`, `Singularity.Monomialization.normal_residueField`, `Singularity.Monomialization.inertiaQuotientEquiv`, `Singularity.Monomialization.residueIntermediateField_inertiaField`, `Singularity.Monomialization.valueGroupImage_inertiaField`, `Singularity.Monomialization.finrank_inertiaField_eq_finrank_separableClosure`, `Singularity.Monomialization.isDefectlessExtension_inertiaField`, `Singularity.Monomialization.residueIntermediateField_ramificationField`, `Singularity.Monomialization.mem_valueGroupImage_ramificationField_iff`, `Singularity.Monomialization.relfinrank_inertiaField_ramificationField`, `Singularity.Monomialization.isDefectlessExtension_ramificationField_inertiaField` | partial |
+| Theorem 4.5.3 | SG0V10040M | `Singularity.Monomialization.ramificationTheory`, `Singularity.Monomialization.inertiaGroup_normal_of_isHenselian`, `Singularity.Monomialization.normal_residueField`, `Singularity.Monomialization.inertiaQuotientEquiv`, `Singularity.Monomialization.residueIntermediateField_inertiaField`, `Singularity.Monomialization.valueGroupImage_inertiaField`, `Singularity.Monomialization.finrank_inertiaField_eq_finrank_separableClosure`, `Singularity.Monomialization.isDefectlessExtension_inertiaField`, `Singularity.Monomialization.residueIntermediateField_ramificationField`, `Singularity.Monomialization.mem_valueGroupImage_ramificationField_iff`, `Singularity.Monomialization.relfinrank_inertiaField_ramificationField`, `Singularity.Monomialization.isDefectlessExtension_ramificationField_inertiaField`, `Singularity.Monomialization.ramificationGroup_normal_of_isHenselian`, `Singularity.Monomialization.eq_ramificationSylow`, `Singularity.Monomialization.ramificationGroup_eq_bot`, `Singularity.Monomialization.tameQuotientEquiv`, `Singularity.Monomialization.coprime_natCard_monoidHom` | proved |
 | Corollary 4.5.4 | SG0V10040N | `Singularity.Monomialization.IsTame.finrank_eq` | proved |
 | Corollary 4.5.5 | SG0V10040G | `Singularity.Monomialization.exists_defect_eq_pow_of_isHenselian` | proved |
 | Theorem 4.6.4 | SG0V10040V | `Singularity.Monomialization.exists_isPseudoCauchy_isPseudoLimit`, `Singularity.Monomialization.exists_ratFunc_isPseudoLimit` | proved |
@@ -390,10 +390,10 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 
 | Chapter | Results | proved | proved from named hypotheses | partial | stated | missing |
 |---|---|---|---|---|---|---|
-| 1 | 18 | 6 | 4 | 2 | 6 | 0 |
+| 1 | 18 | 7 | 4 | 1 | 6 | 0 |
 | 2 | 4 | 4 | 0 | 0 | 0 | 0 |
 | 3 | 22 | 21 | 0 | 1 | 0 | 0 |
-| 4 | 22 | 20 | 0 | 1 | 1 | 0 |
+| 4 | 22 | 21 | 0 | 0 | 1 | 0 |
 | 5 | 15 | 15 | 0 | 0 | 0 | 0 |
 | 6 | 27 | 16 | 3 | 4 | 4 | 0 |
 | 7 | 24 | 22 | 0 | 1 | 1 | 0 |
@@ -415,7 +415,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 23 | 15 | 13 | 2 | 0 | 0 | 0 |
 | 24 | 11 | 5 | 0 | 0 | 6 | 0 |
 | 25 | 3 | 1 | 2 | 0 | 0 | 0 |
-| all | 369 | 294 | 43 | 13 | 19 | 0 |
+| all | 369 | 296 | 43 | 11 | 19 | 0 |
 
 []{#v10-app-d-named-hypotheses}**Table D.1.3 (named hypotheses).**
 

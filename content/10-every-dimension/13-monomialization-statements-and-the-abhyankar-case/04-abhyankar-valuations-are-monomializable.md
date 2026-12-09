@@ -102,7 +102,7 @@ Lean: from Theorem 13.4.3, `Singularity.Monomialization.mem_henselizationIn_gaus
 
 Node: SG0V10130W · Lean: `Singularity.Monomialization.lm_of_corank_eq_zero`
 
-Lean: for $\Omega$ algebraically closed, with no further hypothesis, through Theorem 13.4.3, `Singularity.Monomialization.mem_henselizationIn_gaussTower`. Theorem 13.3.7 is `Singularity.Monomialization.henselizationInvariance`, and Steps 1 to 3 of the proof are `Singularity.Monomialization.hasLM_gaussTower`.
+Lean: for $\Omega$ algebraically closed, with no further hypothesis, through Theorem 13.4.3, `Singularity.Monomialization.mem_henselizationIn_gaussTower`. Theorem 13.3.7 is `Singularity.Monomialization.henselizationInvariance`, and Steps 1 to 3 of the proof are `Singularity.Monomialization.hasLM_gaussTower`. Lean also proves the theorem over any field $k$, for a function field whose residue field is separably generated over $k$, as `Singularity.Monomialization.lm_of_corank_eq_zero_of_isSeparablyGenerated`, through `Singularity.Monomialization.exists_isNormalForm_of_isSeparablyGenerated` and `Singularity.Monomialization.hasLM_gaussTower_of_isSeparablyGenerated`; the form for $k$ perfect, `Singularity.Monomialization.lm_of_corank_eq_zero`, is a corollary.
 
 *Proof.* Let $K$ have corank $0$, and let $x$, $W$, $\theta$, $\kappa_0$ and $K_0$ be as in Proposition 13.4.2, with $r = \operatorname{rr}(K) \ge 1$.
 
