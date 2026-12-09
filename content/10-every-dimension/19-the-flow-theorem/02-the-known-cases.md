@@ -88,7 +88,7 @@ both finite by (a). By Definition 4.4.2 and $[K : K^p] = p^{n + \operatorname{pd
 
 The next theorem is the transfer between ground fields announced in Remark 19.1.3. It rests on two facts: derivations, and hence thickness, are defined over the prime field and do not see the ground field, and the axioms (F1) to (F5) do not mention $k$ at all.
 
-**Theorem 19.2.5 (dimension shift).** Let $F$ be a perfect field and $k \supseteq F$ a field finitely generated over $F$, with $r = \operatorname{trdeg}_Fk$. For every $m \ge 0$, if $\mathrm F_{m + r}(F)$ holds, then $\mathrm F_m(k)$ holds. In particular $\mathrm F^{\mathrm{perf}}_{m + r}$ implies $\mathrm F_m(k)$.
+**Theorem 19.2.5 (dimension shift).** Let $F$ be a perfect field and $k \supseteq F$ a field finitely generated over $F$, with $r = \operatorname{trdeg}_Fk$. For every $m \ge 0$, if [$\mathrm F_{m + r}(F)$ holds]{.unproved latex-cmd="hbwarn"}, then $\mathrm F_m(k)$ holds. In particular [$\mathrm F^{\mathrm{perf}}_{m + r}$]{.unproved latex-cmd="hbwarn"} implies $\mathrm F_m(k)$.
 
 Node: SG0V101907 · Lean: `Singularity.ApproximateAdditiveFlowOver.shift`
 
