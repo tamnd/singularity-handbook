@@ -30,7 +30,7 @@ Lean: separatedness, `Singularity.fpqcDescentSeparated_holds` (`Singularity.isSe
 
 Node: SG0V10A603 · Lean: none
 
-Lean: only the consequence for schemes, that the singular locus and the snc condition pull back along the base change, is stated, as the named input `Singularity.SeparableGeometricallyRegular`.
+Lean: only the consequence for schemes, that the singular locus and the snc condition pull back along the base change, is stated, as the named input `Singularity.SeparableGeometricallyRegular`. A first piece of the ring theory is in Lean: a flat local homomorphism of Noetherian local rings with a regular base and a regular closed fibre has a regular target, which gives `Singularity.General.G7GroundField.regularAscent_holds`.
 
 *Reference:* [Stacks, Tags 0322, 07BZ, 07EQ, 0381 and 0382]; [EGA4, Section 6]. Together with A.1.9 this gives the statement on base change. *Used in:* Theorem 23.1.4; Sections 1.6, 23.1 and 23.2.
 

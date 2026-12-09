@@ -32,7 +32,9 @@ Let $f$ define a hypersurface in a regular variety and let $d$ be the largest or
 1. every point of $U$ at which $f$ has order $d$ lies in $H$, and
 2. the same holds after every finite sequence of blowups $U_m \to \cdots \to U_1 \to U_0 = U$ whose centres are regular and lie in the locus of order $d$ of the current transform of $f$: the points of order $d$ of the strict transform of $f$ on $U_m$ lie in the strict transform of $H$.
 
-Node: SG0V10010A · Lean: none
+Node: SG0V10010A · Lean: `Singularity.IsMaximalContact`
+
+Lean: the sequences of blowups of condition 2 are `Singularity.IsOrderBlowupSequence`, with the locus of order $d$ of the strict transform of $f$ as `Singularity.transformOrderLocus`.
 
 In this definition the transform of $f$ on $U_{i+1}$ is $f$ divided by the $d$-th power of a local equation of the new exceptional divisor; this is well defined because the centre lies in the locus of order $d$. The first condition alone is easy to satisfy in many examples. The second condition is what makes $H$ useful, and it is what fails in characteristic $p$: Section 1.4 gives an $f$ in characteristic $2$ for which no regular hypersurface satisfies even condition 1 near the origin.
 
@@ -45,7 +47,7 @@ In this definition the transform of $f$ on $U_{i+1}$ is $f$ divided by the $d$-t
 
 Node: SG0V10010C · Lean: none
 
-Lean: parts (1) to (3), in every characteristic. Part (1) is `Singularity.notMem_pow_succ_of_iterate_pderiv_notMem` and part (3) is `Singularity.iterate_pred_pderiv_mem_of_mem_pow`, over every commutative ring. For part (2), $H$ passes through the origin by `Singularity.eval_iterate_pred_pderiv_eq_zero`, $g$ is not a constant by `Singularity.iterate_pred_pderiv_ne_C`, and $V(g)$ is regular at every point of $H$, closed or not, by `Singularity.isRegularLocalRing_maximalContact`, without the Jacobian criterion. Part (4), which the book cites, is not in Lean.
+Lean: parts (1) to (3), in every characteristic. Part (1) is `Singularity.notMem_pow_succ_of_iterate_pderiv_notMem` and part (3) is `Singularity.iterate_pred_pderiv_mem_of_mem_pow`, over every commutative ring. For part (2), $H$ passes through the origin by `Singularity.eval_iterate_pred_pderiv_eq_zero`, $g$ is not a constant by `Singularity.iterate_pred_pderiv_ne_C`, and $V(g)$ is regular at every point of $H$, closed or not, by `Singularity.isRegularLocalRing_maximalContact`, without the Jacobian criterion. In the form of the book, with the order of $f$ taken in the local ring of each point of $U$, parts (1) and (3) are `Singularity.notMem_localization_pow_succ_of_iterate_pderiv_notMem` and `Singularity.iterate_pred_pderiv_mem_of_mem_localization_pow`, and parts (1) to (4) together are `Singularity.maximalContact_of_charZero`, with $H$ of maximal contact in the sense of `Singularity.IsMaximalContact`. There part (4), which the book cites, is the named input `Singularity.MaximalContactCharZero`, which Lean does not prove.
 
 *Proof of (1) to (3).* (1) If $f$ had order at least $d + 1$ at a point $a \in U$ with prime ideal $\mathfrak p_a$, then $f \in \mathfrak p_a^{d+1}$, and applying the derivation $\partial/\partial z$ $d$ times would give $h \in \mathfrak p_a$, that is, $h(a) = 0$, contradicting $a \in U$.
 
