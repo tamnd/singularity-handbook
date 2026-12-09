@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.63] - 2026-12-09
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.63. Proposition 14.1.1 is proved in parts from Kaplansky's uniqueness theorem and Krull's bound, and Proposition 18.3.6 is proved in parts, now that the coefficientwise extension keeps the Gauss norm of every series. Theorem 3.6.2 lists the roots theta + i as a part. Examples 9.4.6, 18.1.2, 18.2.8 and 18.4.6 get Lean lines, and Proposition 2.5.2 cites all three charts of Step 6.
+
 ## [0.15.62] - 2026-12-09
 
 ### Changed
