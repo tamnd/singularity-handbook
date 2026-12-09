@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.107] - 2026-12-10
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.120. Theorem 4.3.2, Abhyankar's inequality, is now proved in Lean: the case of equality of the local form, the result A.4.3 cited from Abhyankar, is proved by induction on the dimension, so both forms of the theorem are proved with no named input. A.4.3 gets a Lean note. Steps towards Propositions 1.3.3, 6.1.9 and 7.6.5 and Appendix A.1.19 are recorded in the map. Appendix D now counts 294 of the 369 results as proved, 43 as proved from named hypotheses, 13 as partial and 19 as stated.
+
 ## [0.15.106] - 2026-12-10
 
 ### Changed
