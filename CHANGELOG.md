@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.87] - 2026-12-09
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.99. Example 16.5.5 is now complete in Lean, with the degrees of the zeros, the irreducibility of $\psi$ and $\mu = (2p, p^2)$ in step 2. Examples 7.3.9 and 7.5.6 get Lean lines for the segment $w_a$ of the coordinate cross. The Lean lines of Proposition 4.2.5 (the scheme of a proper model and its centres), Proposition 6.4.6 (Step 2 on rings), Corollary 6.5.4 (normalized blowups are local on the target), Example 2.5.1 (the points of $\operatorname{ord}_{E_{\mathrm{red}}}$ and $\operatorname{ord}_{F_j}$) and Corollary 25.1.2 (a blowup of $\operatorname{Proj}A$ is a $\operatorname{Proj}$ over $R$) are extended. Appendix D still counts 260 proved, 61 proved from named hypotheses, 23 partial and 25 stated, out of 369.
+
 ## [0.15.86] - 2026-12-09
 
 ### Changed
