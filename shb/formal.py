@@ -11,7 +11,9 @@ that Lean proves in parts. The state comes from Map.status:
                                    with lean.parts, the proof of every part does
     proved from named hypotheses   the same, for a node with hypotheses
     partial                        no Lean statement of the whole result, but the Lean paragraph after the Node
-                                   line names declarations that the Lean records have; the row lists those names
+                                   line names declarations that the Lean records have; the row lists those names.
+                                   Also a result with lean.parts of which some part has no proof yet, while the
+                                   proofs of the other parts are sound; the row lists those proofs
     stated                         the Lean statement exists, its proof does not
     missing                        no Lean statement, or one that the Lean records do not have
 
@@ -43,7 +45,7 @@ def anchor(vol: Volume) -> str:
 
 def state(smap: Map, tag: str | None) -> str:
     s = smap.status(tag) if tag else "planned"
-    return {"proved": STATES[0], "proved-mod": STATES[1], "planned": STATES[4]}.get(s, STATES[3])
+    return {"proved": STATES[0], "proved-mod": STATES[1], "partial": STATES[2], "planned": STATES[4]}.get(s, STATES[3])
 
 
 def _partial(lines: list[str], j: int, smap: Map) -> list[str]:
@@ -86,7 +88,7 @@ def rows(vol: Volume, smap: Map) -> list[tuple[str, str, str, str, str]]:
                 if not names and tag in smap.nodes and smap.nodes[tag].statement:
                     names = [smap.nodes[tag].statement]
                 if not names and tag in smap.nodes:
-                    names = list(dict.fromkeys(n for _, n in smap.nodes[tag].parts))
+                    names = list(dict.fromkeys(n for _, n in smap.nodes[tag].parts if n))
                 st = state(smap, tag)
                 if tag and not names and st == STATES[4]:
                     names = _partial(lines, j, smap)
@@ -183,7 +185,8 @@ def markdown(vol: Volume, smap: Map) -> str:
         "*missing* if there is no formal statement yet. Table D.1.2 counts the states in each chapter. Table D.1.3 "
         "gives, for each result proved from named hypotheses, those hypotheses by their numbers in the book, and "
         "marks as open each that the book does not prove: a Statement, a Conjecture or a Question. In Table "
-        "D.1.1 the state of such a result links to Table D.1.3.", "",
+        "D.1.1 the state of such a result links to Table D.1.3. Some of the Lean names are declarations of Mathlib, "
+        "at the version of Mathlib that the formal proofs use.", "",
         "**Table D.1.1 (the formal proofs).**", "",
         *_table(["Result", "Node", "Lean", "State"], [[n, t, l, f"[{s}](#{link})" if s == STATES[1] else s] for _, n, t, l, s in rs]), "",
         "**Table D.1.2 (the states by chapter).**", "",
