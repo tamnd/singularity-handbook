@@ -132,7 +132,7 @@ Compare Example 16.4.7, on the same field. There the $p$-th power criterion of T
 
 **Remark 17.6.5 (what is open over other F-finite fields).** The field $\mathbb F_p((t))$ is F-finite with $p$-basis $\{t\}$, but it is not finitely generated over any perfect subfield. A perfect subfield lies in $\bigcap_m\mathbb F_p((t))^{p^m} = \bigcap_m\mathbb F_p((t^{p^m}))$, which is $\mathbb F_p$, since a series in $t^{p^m}$ for every $m$ is a constant; and $\mathbb F_p((t))$ is uncountable, while a field finitely generated over $\mathbb F_p$ is countable (Exercise 17.8.15). So Theorem 17.6.3 does not reach it. A direct proof of Statement M over an F-finite field $k$ that is not of this kind would need the following.
 
-(a) *Corank $0$ over imperfect $k$.* The normal form for Abhyankar valuations in Chapter 13 uses a residue field that is separably generated over $k$, as does the theorem of Knaf and Kuhlmann [KK05] (Theorem 4.3.3). Cutkosky proves local uniformization of Abhyankar valuations with no separability condition [Cut20, Theorem 1.3]; the form of Statement M, in which a finite set $\Psi$ becomes monomial, is not derived from it here.
+(a) *Corank $0$ over imperfect $k$.* The normal form for Abhyankar valuations in Chapter 13 uses a residue field that is separably generated over $k$, as does the theorem of Knaf and Kuhlmann [KK05] (Theorem 4.3.3). [Cutkosky proves local uniformization of Abhyankar valuations with no separability condition]{.unproved latex-cmd="hbwarn"} [Cut20, Theorem 1.3]; the form of Statement M, in which a finite set $\Psi$ becomes monomial, is not derived from it here.
 
 (b) *Charts.* The toric and Gauss charts of Chapters 13 and 15 would have to be set up with relative $p$-bases of residue fields that are inseparable over $k$.
 

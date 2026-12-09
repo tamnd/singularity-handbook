@@ -108,7 +108,7 @@ We follow the measure through one step for three states of Chapters 15 and 16. F
 |---|---|---|---|---|
 | Example 15.1.6 | $(2, 4)$ | T | $(k(x^{1/2}), x^{1/2}f)$ | $(0, 2)$ |
 | Example 16.5.5 | $(2p, p^2)$ | W-out | $(k(x'), \zeta - Z_0)$ | $(0, 1)$ |
-| Example 16.6.5 | $(2p, \le p^2)$ | W-in | $(k(w, U), u)$ | $(\le 2, \cdot)$ |
+| Example 16.6.5 | $(2p, p^2)$ | W-in | $(k(w, U), u)$ | $(\le 2, \cdot)$ |
 
 In the first two rows the next step is Theorem 15.2.3. In the third, if the new potential is $1$, a further step is needed, of case T or of a wild case, and Lemma 17.3.1 again lowers the measure. Exercise 17.8.22 asks for two steps of the induction in which the first entry stays and the root degree sum drops, and in which the first entry drops while the root degree sum grows.
 
