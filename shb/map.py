@@ -1,6 +1,7 @@
 """The map of tamnd/singularity: the nodes of the blueprint, the paper records and the Lean records.
 
-    blueprint/nodes/<TAG>.yaml tag, kind, title, lean.statement, lean.proof, lean.parts, hypotheses
+    blueprint/nodes/<TAG>.yaml tag, kind, title, lean.statement, lean.proof, lean.parts, hypotheses,
+                               hypothesis_cases (the case of a hypothesis that the proof takes, by tag)
     papers/<Key>.yaml          key, title, authors, year, arxiv
     records/lean.json          the Lean declarations that exist (optional)
     records/mathlib.json       the declarations of the pinned Mathlib that nodes cite (optional)
@@ -69,6 +70,8 @@ class Node:
     parts: list = field(default_factory=list)        # (label, Lean name) of each part, for a result proved in parts;
                                                      # the name is "" for a part with no proof yet
     mathlib: set = field(default_factory=set)        # the names that are declarations of Mathlib
+    cases: dict = field(default_factory=dict)        # tag -> the case of that hypothesis that the proof takes,
+                                                     # such as "(c)" for one part of a result
 
 
 @dataclass
@@ -118,7 +121,8 @@ class Map:
             m.nodes[tag] = Node(tag, str(y.get("kind") or ""), str(y.get("title") or ""),
                                 str(lean.get("statement") or ""), str(lean.get("proof") or ""),
                                 [str(h) for h in y.get("hypotheses") or []],
-                                [(str(q.get("part") or ""), str(q.get("proof") or "")) for q in parts], ml)
+                                [(str(q.get("part") or ""), str(q.get("proof") or "")) for q in parts], ml,
+                                {str(k): str(v) for k, v in (y.get("hypothesis_cases") or {}).items()})
         for p in sorted(glob.glob(os.path.join(root, "papers", "*.yaml"))):
             y = yaml.safe_load(read(p)) or {}
             key = str(y.get("key") or os.path.basename(p)[:-5])

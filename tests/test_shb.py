@@ -610,6 +610,19 @@ class TestFormal(Tmp):
         self.assertIn("| Theorem 1.1.1 | Conjecture 1.2.1 (open), A.1.1, SG0000000Z |", text)
         self.assertIn("| all | 2 | 0 | 1 | 0 | 0 | 1 |", text)
 
+    def test_hypothesis_cases(self):
+        """A node may give the case of a hypothesis that its proof takes: a part, which follows the number, or a
+        setting, which follows it after a space."""
+        self.hypotheses()
+        p = os.path.join(self.map, "blueprint", "nodes", "SG0000000A.yaml")
+        with open(p, "a", encoding="utf-8") as f:
+            f.write("hypothesis_cases:\n  SG0000000B: (b)\n  SG0000000D: for curves\n")
+        (v,) = load(self.content)
+        smap = Map.load(self.map)
+        self.assertEqual(smap.status("SG0000000A"), "proved-mod")
+        self.assertEqual(formal.hypotheses(v, smap),
+                         [("Theorem 1.1.1", "Conjecture 1.2.1(b) (open), A.1.1 for curves, SG0000000Z")])
+
     def test_write(self):
         argv = ["formal", "--map", self.map, "--content", self.content, "--volume", "0"]
         with redirect_stdout(io.StringIO()), redirect_stderr(io.StringIO()):

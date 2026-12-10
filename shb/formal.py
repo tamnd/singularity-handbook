@@ -18,7 +18,8 @@ that Lean proves in parts. The state comes from Map.status:
     missing                        no Lean statement, or one that the Lean records do not have
 
 Under it a second table counts the states in each chapter, and a third lists, for each result proved from named
-hypotheses, those hypotheses by their numbers in the book, with a mark on each that is open in the book: a
+hypotheses, those hypotheses by their numbers in the book, each followed by the case that the proof takes when
+its node gives one in hypothesis_cases, with a mark on each that is open in the book: a
 Statement, a Conjecture or a Question. The state of such a result in the first table links to the third. The file is written to the appendix D-formal-proofs of
 the volume, as its section 01-the-table-of-formal-proofs.md.
 """
@@ -141,7 +142,8 @@ def labels(vol: Volume) -> dict[str, tuple[str, str]]:
 
 def hypotheses(vol: Volume, smap: Map, rs: list | None = None) -> list[tuple[str, str]]:
     """(number, hypotheses) for each result proved from named hypotheses: the hypotheses of its node by their
-    numbers in the book, each marked "(open)" when it is a Statement, a Conjecture or a Question."""
+    numbers in the book, each followed by its case in hypothesis_cases of the node, "(c)" or "for X", and marked
+    "(open)" when it is a Statement, a Conjecture or a Question."""
     rs = rows(vol, smap) if rs is None else rs
     lab = labels(vol)
     out = []
@@ -149,8 +151,12 @@ def hypotheses(vol: Volume, smap: Map, rs: list | None = None) -> list[tuple[str
         if st != STATES[1]:
             continue
         hs = []
-        for h in smap.nodes[tag].hypotheses:
+        node = smap.nodes[tag]
+        for h in node.hypotheses:
             name, kind = lab.get(h, (h, ""))
+            case = node.cases.get(h, "")
+            if case:
+                name += case if case.startswith("(") else " " + case
             hs.append(f"{name} (open)" if kind in OPEN_KINDS else name)
         out.append((num, ", ".join(hs) or "none"))
     return out
