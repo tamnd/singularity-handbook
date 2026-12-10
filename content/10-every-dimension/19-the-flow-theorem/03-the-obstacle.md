@@ -231,11 +231,11 @@ We call an approximate additive flow $\theta$ of radius $\Lambda$ on a function 
 
 Node: SG0V10190E · Lean: `Singularity.QuestionOverconvergent`
 
-**Question 19.3.6 (no flows at Abhyankar points).** Let $v$ be a thick rank one valuation of a function field $K/k$, trivial on $k$, with $\operatorname{cork}(v) = 0$. Is it true that $K$ has no approximate additive flow of any radius?
+**Question 19.3.6 (no flows at Abhyankar points).** Let $k$ be F-finite, and let $v$ be a thick rank one valuation of a function field $K/k$, trivial on $k$, with $\operatorname{cork}(v) = 0$. Is it true that $K$ has no approximate additive flow of any radius?
 
 Node: SG0V10190F · Lean: `Singularity.QuestionAbhyankarNoFlow`
 
-Lean: `Singularity.QuestionAbhyankarNoFlow` states the Question for F-finite $k$.
+Lean: `Singularity.QuestionAbhyankarNoFlow` states the Question.
 
 The evidence is of two kinds. In transcendence degree one, for $(k(x), \operatorname{ord}_x)$ with $k$ perfect, the translation has an attained radius (Example 18.5.1), and so does every Hasse-Schmidt map with $\theta(x) \in k(x)[t]$ (Exercise 19.5.8); such a map is determined by $\theta(x)$, by Theorem 18.2.4 and Lemma 18.2.3, so this covers the maps that satisfy (F5) for the $p$-basis $\{x\}$. In every dimension, an Abhyankar point has an orthogonal $p$-basis, and no translation along one of its members is an approximate flow (the example after Proposition 19.3.3). A proof would have to treat Hasse-Schmidt maps that are not translations along an orthogonal $p$-basis, and we know no way to reduce to them.
 
