@@ -60,7 +60,7 @@ The exercises are of three kinds: checks of statements in the text, computations
 
 **Exercise 17.8.13 (extension).** Fix $N \ge 1$ and a perfect field $k$. Show that $\mathrm M_N(k)$ follows from Statements O and X in transcendence degree $d$ for $1 \le d \le N - 1$ and Statement $\mathrm T_N$, and that no other instance of the Statements is used. Which instances does $\mathrm M_2(k)$ use?
 
-*Hint.* Follow the proof of Theorem 17.5.1 through Corollary 17.4.2 with $n = N$. For $N = 2$: Statements O and X in transcendence degree $1$, and Statement $\mathrm T_2$, that is, Question 17.2.11, which Corollary 17.2.14(a) answers.
+*Hint.* Follow the proof of Theorem 17.5.1 through Corollary 17.4.2 with $n = N$. For $N = 2$: Statements O and X in transcendence degree $1$, and Statement $\mathrm T_2$, that is, Question 17.2.11, [which Corollary 17.2.14(a) answers, citing the resolution of surfaces]{.unproved latex-cmd="hbwarn"}.
 
 **Exercise 17.8.14 (check).** In Theorem 17.6.3 let $S = F[c_1, \dots, c_s] \setminus \{0\}$. Show that $B = k[B_0]$ equals the ring of fractions $S^{-1}B_0$, that $Q = S^{-1}P_0$, and deduce again that $B_Q = (B_0)_{P_0}$.
 
