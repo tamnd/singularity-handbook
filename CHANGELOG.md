@@ -4,6 +4,19 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.145] - 2026-12-10
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.163, through v0.11.161, v0.11.162 and v0.11.163 (map tamnd/singularity#688 and #689). The Taylor ideal results of Section 9.0 have their characteristic $p$ forms in Lean (singularity-lean #3048); the status does not change.
+- Volume 10: Steps 1 to 5 of Theorem 12.3.1 are partial in Lean. Lean proves them for a normal integral variety and on each component of the normalization, over an F-finite field of characteristic $p$, but not the statement for the pair as one theorem (map tamnd/singularity#688, handbook #2038). Appendix D does not count this node and does not change.
+- Volume 10: fixes of the doubts of the Chapters 1, 9 and 12 pass: Example 9.2.6, the hint of Exercise 9.7.11, the opening of Section 1.3, Worked example 12.3.5 and Remark 1.4.3 (handbook #2037, map tamnd/singularity#687).
+- Volume 10, A.3.2: Kato (7.1) holds in Lean at the ring level in characteristic $0$ and when the residue field has characteristic $0$ (singularity-lean #3051 and #3054). The form over a field of characteristic $0$ with no hypothesis is not yet one Lean theorem, and the result stays partial (handbook #2039).
+- Volume 9: Corollary 9.99.15 is in Lean in the direction (b) to (a), from (SEP), (SEP-NG) at $\tau = 2$ and the closure coordinate, with no hypothesis (SEP-NG) at $\tau = 1$ (singularity-lean #3049, handbook #2038).
+- Volume 9: (EX-un) and (EX-all) are refuted in Lean with no hypothesis. (TERM), (HR4) and SLE are false (Corollary 9.79.6) and are refuted in Lean only under HenselizationRelAlgClosed (A4). Five named hypotheses are proved in Lean, and the Lean paragraphs name their theorems (singularity-lean #3052, handbook #2039).
+- Volume 9: Proposition 3.59.4 and Section 9.5 note that Lean proves OstrowskiImmediate when $\Omega$ is algebraically closed and $p$ is the characteristic exponent of the residue field, from Theorem 3.1.4 of Volume 3 (singularity-lean #3026, handbook #2039).
+- Volume 9: Theorem 9.4.10 part A4 is credited to the handbook, not to the literature, in the Lean docstring; the book already credits only A3 to [KV] (singularity-lean #3056).
+
 ## [0.15.144] - 2026-12-10
 
 ### Changed
