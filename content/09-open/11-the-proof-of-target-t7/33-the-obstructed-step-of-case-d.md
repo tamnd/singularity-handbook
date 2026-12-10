@@ -219,7 +219,7 @@ By Theorem 11.33.6, part 1, a positive answer for a step is the same as the stat
 
 ### What this section does not prove
 
-- It does not solve Problem 11.29.17 or Problem 11.9.9, which stay open. It does not prove that obstructed steps exist, and it does not prove that they do not exist. Problem 11.33.12 is a restatement, not a smaller problem.
+- It does not solve Problem 11.29.17, which stays open. Problem 11.9.9 is solved by Theorem 7.14.1, part 1 (see Problem 11.9.9). It does not prove that obstructed steps exist, and it does not prove that they do not exist. Problem 11.33.12 is a restatement, not a smaller problem.
 - It gives no invariant of the pair $(E, a)$ that forces obstruction. Theorem 11.33.6 is a statement about all good rings at once, and its tests on one ring are not monotone under blow-ups.
 - It does not decide if the step of Example 11.33.9 is unobstructed on the ring $R$ of Example 11.29.13 with some regular system of parameters other than the two that the example checks. Type T is excluded on $R$, but type M depends on the parameters (Remark 11.33.7, part 2).
 - It does not decide all steps over the field of Corollary 6.10.17 by the method. Proposition 11.33.8 needs a condition of first order. Corollary 11.27.4 gives a good ring above each step over this field, given its claims, so the examples are not new cases of the property M or of local uniformization.
