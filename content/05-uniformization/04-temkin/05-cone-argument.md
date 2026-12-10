@@ -83,7 +83,7 @@ We cite the lemma. The reason is short: a finite immediate extension $L'$ of a h
 
 **Corollary 4.5.6.** The field $K = K_0^h$ is henselian, defectless and algebraically maximal. Each pseudo Cauchy sequence in $K$ with no limit in $K$ is of transcendental type.
 
-This statement is not in Lean.
+Lean: the claim that $K$ is algebraically maximal, in the setting of Target T1 of Volume 9, Section 4.8: the elements $u_1, \dots, u_m$ lie in an algebraically closed field $\Omega$ that is algebraic over a function field of transcendence degree $m + 1$ over $k$, with a valuation of rank one, the residue field $k$ and a finitely generated value group of rational rank $m$. This is the statement `Singularity.T1DominanceOffValue.BaseAlgebraicallyMaximal`, proved for every $p$ and $m$ by `Singularity.T1DominanceOffCases.baseAlgebraicallyMaximal_holds` (tamnd/singularity-lean#3059 records it as proved), from `Singularity.isAlgebraicallyMaximalIn_henselization_of_isT1Setting`. The other claims of the corollary are not in this Lean statement.
 
 *Proof.* The trivially valued field $k$ is defectless, because each finite extension has the trivial valuation and residue degree equal to its degree. The function field $K_0/k$ has no transcendence defect, because the rational rank of $\Gamma$ is $m = \operatorname{trdeg}_k K_0$. Theorem 4.5.4 shows that $K_0$ is defectless. By the definition, a field is defectless if and only if its henselization is defectless, so $K$ is defectless. It is henselian, so Lemma 4.5.5 shows that it is algebraically maximal. Let $(d_i)$ be a pseudo Cauchy sequence in $K$ with no limit in $K$. If it were of algebraic type, part 2 of Theorem 4.5.3 would give a proper immediate algebraic extension of $K$. $\square$
 
@@ -394,7 +394,7 @@ We state the status of the parts of this section in plain words.
 - Lemmas 4.5.20 and 4.5.21, Theorem 4.5.22 and Proposition 4.5.23 are elementary, and we prove them here in full. Theorem 4.5.24 is a known statement, a part of Corollary 4.5.6. Its proof here is a second proof. It is new in this text, and it uses Lemmas 4.5.1, 4.5.2 and 4.5.20 to 4.5.23, Theorem 4.5.3, part 2, for the last claim, and the standard facts that we list before it. An outside expert has not read it. It does not prove that $K$ is defectless (Remark 4.5.25).
 - Proposition 4.5.15 is proved here in full. Its proof is the proof of Volume 9, Theorem 3.23.15, for $m$ monomials and one more variable.
 - Lemma 4.5.13, Theorem 4.5.14, Theorem 4.5.16 and Corollary 4.5.17 are a result of this project. The proofs are new, and they are not yet in a journal. An outside expert has not yet read them.
-- The cone lemma (Lemma 4.5.13) is in Lean. Parts of Lemma 4.5.2, part 1, and of Lemmas 4.5.7, 4.5.9, 4.5.10 and 4.5.11 are in Lean for a general valued field; the Lean lines say which parts. Proposition 4.5.12 and the statements 4.5.14 to 4.5.17 and 4.5.20 to 4.5.24 are not in Lean.
+- The cone lemma (Lemma 4.5.13) is in Lean. Parts of Lemma 4.5.2, part 1, and of Lemmas 4.5.7, 4.5.9, 4.5.10 and 4.5.11 are in Lean for a general valued field; the Lean lines say which parts. The claim of Corollary 4.5.6 that $K$ is algebraically maximal is proved in Lean in the setting of Target T1 (`Singularity.T1DominanceOffCases.baseAlgebraicallyMaximal_holds`, see its Lean line). Proposition 4.5.12 and the statements 4.5.14 to 4.5.17 and 4.5.20 to 4.5.24 are not in Lean.
 
 ### References and remarks
 
