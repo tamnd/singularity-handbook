@@ -18,7 +18,7 @@ Throughout the chapter $p$ is a prime and all fields have characteristic $p$. Re
 
 Node: SG0V102301 · Lean: `Singularity.ResolutionOver`
 
-By Proposition 1.2.8, a strong resolution has $V(J) = \operatorname{Sing}X$, is an isomorphism over $\operatorname{Reg}X$ and is a resolution and a log resolution of $X$; so $\pi^{-1}(\operatorname{Sing}X)$ is an snc divisor. The main theorem over F-finite fields is stated for pairs (Definition 8.1.3); applied to the pair $(X, \operatorname{Sing}X)$ it gives $\mathrm{Res}_n(k)$ for an F-finite field $k$ under Statements M, F, C and P and a positive answer to Question 8.4.3 (Theorem 1.6.4(2), which is Theorem 22.1.1(2)). The passage to other fields is cleanest for one scheme at a time, which is why this chapter works with $\mathrm{Res}_n$. Two remarks on the definition. First, $\mathrm{Res}_1(K)$ holds for every field $K$: for a reduced separated curve the normalization is the blowup of the conductor, and this is a strong resolution (Exercise 23.5.12). Second, $\mathrm{Res}_n(K)$ asks for a regular $W$, not for a $W$ smooth over $K$, and over an imperfect field the stronger request is false: the curve $y^2 = x^3 + t$ over $\mathbb F_3(t)$ of Example 1.1.7 is regular and not smooth, and by Remark 1.2.6 the identity is its only strong resolution.
+By Proposition 1.2.8, a strong resolution has $V(J) = \operatorname{Sing}X$, is an isomorphism over $\operatorname{Reg}X$ and is a resolution and a log resolution of $X$; so $\pi^{-1}(\operatorname{Sing}X)$ is an snc divisor. The main theorem over F-finite fields is stated for pairs (Definition 8.1.3); applied to the pair $(X, \operatorname{Sing}X)$ it gives $\mathrm{Res}_n(k)$ for an F-finite field $k$ [under Statements M, F, C and P and a positive answer to Question 8.4.3]{.unproved latex-cmd="hbwarn"} (Theorem 1.6.4(2), which is Theorem 22.1.1(2)). The passage to other fields is cleanest for one scheme at a time, which is why this chapter works with $\mathrm{Res}_n$. Two remarks on the definition. First, $\mathrm{Res}_1(K)$ holds for every field $K$: for a reduced separated curve the normalization is the blowup of the conductor, and this is a strong resolution (Exercise 23.5.12). Second, $\mathrm{Res}_n(K)$ asks for a regular $W$, not for a $W$ smooth over $K$, and over an imperfect field the stronger request is false: the curve $y^2 = x^3 + t$ over $\mathbb F_3(t)$ of Example 1.1.7 is regular and not smooth, and by Remark 1.2.6 the identity is its only strong resolution.
 
 ### Separable extensions in towers
 
@@ -30,7 +30,7 @@ The following facts about towers are used throughout the chapter. Part (c) is th
 
 (b) If $E/k$ and $K/E$ are separable, then $K/k$ is separable.
 
-(c) Let $E$ be separably placed in $K$, let $B_0 \subseteq E$ be a finite set that is $p$-independent in $K$, and let $z \in E$ have an expression $z = \sum_\alpha c_\alpha^pb^\alpha$ with $c_\alpha \in K$, where $\alpha$ runs over the exponents with $0 \le \alpha_b < p$ for $b \in B_0$. Then every $c_\alpha$ lies in $E$.
+(c) Let $E$ be separably placed in $K$, let $B_0 \subseteq E$ be a finite set that is $p$-independent in $K$, and let $z \in E$ have an expression $z = \sum_\alpha c_\alpha^pb^\alpha$ with $c_\alpha \in K$, where $\alpha$ runs over the exponents with $0 \le \alpha_b < p$ for $b \in B_0$ and $b^\alpha = \prod_{b \in B_0}b^{\alpha_b}$. Then every $c_\alpha$ lies in $E$.
 
 Node: SG0V102302 · Lean: in parts, below
 

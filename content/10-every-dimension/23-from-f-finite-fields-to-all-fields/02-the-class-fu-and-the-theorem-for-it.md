@@ -8,7 +8,7 @@ reviewed_by: []
 ---
 ## The class (FU) and the theorem for it
 
-Theorem 23.1.4 reduces resolution over a field $K$ to resolution over F-finite subfields over which $K$ is separable, provided every finite set of coefficients lies in such a subfield. These are the fields of class (FU) of Section 1.6. This section proves the main theorem for them (Theorem 23.2.2), turns the definition of the class into a computation (Corollary 23.2.5), and shows that the class contains the fields a reader is likely to meet (Proposition 23.2.7). It also shows that two natural alternatives give nothing more. Fields of definition that are finitely generated over $\mathbb F_p$ do not suffice (Proposition 23.2.9), and regular maps from F-finite rings lead back to class (FU) (Proposition 23.2.10).
+Theorem 23.1.4 reduces resolution over a field $K$ to resolution over F-finite subfields over which $K$ is separable, provided every finite set of coefficients lies in such a subfield. These are the fields of class (FU) of Section 1.6. This section shows that resolution passes from F-finite fields to them (Theorem 23.2.2), turns the definition of the class into a computation (Corollary 23.2.5), and shows that the class contains the fields a reader is likely to meet (Proposition 23.2.7). It also shows that two natural alternatives give nothing more. Fields of definition that are finitely generated over $\mathbb F_p$ do not suffice (Proposition 23.2.9), and regular maps from F-finite rings lead back to class (FU) (Proposition 23.2.10).
 
 ### The theorem
 
@@ -32,7 +32,7 @@ Lean: part (b) is proved, `Singularity.resolution_of_FU_charP`, whose only hypot
 
 (b) For each F-finite $k$ as in the statement, Theorem 1.6.4(2), which is Theorem 22.1.1(2), gives $\mathrm{Res}_n(k)$ under Statements M, F, C and P and a positive answer to Question 8.4.3. Part (a) applies. $\square$
 
-This is Theorem 1.6.6. The hypothesis is needed only for F-finite subfields of $K$ over which $K$ is separable, and for a given $X$ only for one of them, the field $K_0$ of the proof; this is why it is stated subfield by subfield. Part (b) rests on Statements M, F, C and P and on Question 8.4.3, and is proved only to the extent that they are. Separability of $K/K_0$ cannot be dropped from the definition of class (FU): Example 23.1.5 is a regular scheme over a subfield that acquires a singularity after an inseparable base change. The rest of the section studies the class.
+This is Theorem 1.6.6. The hypothesis is needed only for F-finite subfields of $K$ over which $K$ is separable, and for a given $X$ only for one of them, the field $K_0$ of the proof; this is why it is stated subfield by subfield. [Part (b) rests on Statements M, F, C and P and on Question 8.4.3, and is proved only to the extent that they are.]{.unproved latex-cmd="hbwarn"} Separability of $K/K_0$ cannot be dropped from the definition of class (FU): Example 23.1.5 is a regular scheme over a subfield that acquires a singularity after an inseparable base change. The rest of the section studies the class.
 
 ### The closure of a $p$-independent set
 
@@ -135,7 +135,7 @@ Lean: parts (1) to (3) are `Singularity.isFU_of_fFinite`, `Singularity.isFU_of_a
 
 For the last assertion, $\mathbb F_p(t_1, t_2, \dots)$ is purely transcendental over the perfect, hence F-finite, field $\mathbb F_p$, so (3) applies with $T = \{t_1, t_2, \dots\}$. A finitely generated separable extension $K$ of $L = \mathbb F_p(t_1, t_2, \dots)$ has a separating transcendence basis $x_1, \dots, x_d$ by Mac Lane's theorem [Mac39], [Mat, Section 26]; then $\{t_1, t_2, \dots, x_1, \dots, x_d\}$ is algebraically independent over $\mathbb F_p$ and $K$ is separable algebraic over the field it generates, so (3) applies again. $\square$
 
-The proposition does not say that every finitely generated extension of a field of class (FU) is of class (FU). Only separably generated extensions of F-finite fields are treated, and the book does not use more.
+The proposition does not say that every finitely generated extension of a field of class (FU) is of class (FU). Only separably generated extensions of F-finite fields are treated, and the book does not use more. Exercise 23.5.11 shows that a finitely generated separable extension of a field of class (FU) is of class (FU).
 
 **Worked example 23.2.8 (computing $K_{B_0}$).** Let $L = \mathbb F_p(t_1, t_2, \dots)$, $K = L((s))$, $N \ge 0$ and $B_0 = \{s, t_1, \dots, t_N\}$. We show that
 $$K_{B_0} = \mathbb F_p(t_1, \dots, t_N)((s)).$$
@@ -196,4 +196,4 @@ The last example of the section isolates a mistake that is easy to make when loo
 
 **Example 23.2.11 (a false inference).** One might argue: "choose a finitely generated subfield $K_0$ that contains the coefficients of $X$ and a $p$-basis of $K$; then $K/K_0$ is separable". This is false. Let $K = \mathbb F_p(t^{1/p^\infty})(s)$, where $\mathbb F_p(t^{1/p^\infty})$ is the perfect closure of $\mathbb F_p(t)$ and $s$ is transcendental over it, and let $K_0 = \mathbb F_p(s, t)$. By Theorem 3.2.4(a), $\{s\}$ is a $p$-basis of $K$, and it lies in $K_0$. But $t = (t^{1/p})^p \in K^p$, so the elements $1, t$, which are linearly independent over $K_0^p = \mathbb F_p(s^p, t^p)$, are dependent over $K^p$, and $K/K_0$ is not separable. This is the example after Example 3.2.9 in Section 3.2. The field $K$ is in class (FU) anyway, being F-finite with $p$-basis $\{s\}$: the example concerns the argument, not the class. The correct candidate is the hull $C_K(\{s, t\})$, which contains $t^{1/p^e}$ for every $e$ by Lemma 23.1.2(c) and equals $K$.
 
-The main theorem holds over every field of class (FU), and the class contains every F-finite field, every algebraic extension of one and every separably generated extension of one. Neither finitely generated fields of definition nor regular maps from F-finite rings enlarge it. The next section shows that the class is not all fields, and describes exactly what is left.
+Resolution passes from F-finite fields to every field of class (FU), and with it the main theorem, [under Statements M, F, C and P and a positive answer to Question 8.4.3]{.unproved latex-cmd="hbwarn"}. The class contains every F-finite field, every algebraic extension of one and every separably generated extension of one. Neither finitely generated fields of definition nor regular maps from F-finite rings enlarge it. The next section shows that the class is not all fields, and describes exactly what is left.
