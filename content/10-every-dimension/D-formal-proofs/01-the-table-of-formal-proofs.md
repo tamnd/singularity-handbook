@@ -351,7 +351,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Corollary 22.2.1 | SG0V102203 | `Singularity.logResolution_of_statements` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
 | Corollary 22.2.2 | SG0V102204 | `Singularity.monomialPrincipalization_of_statements` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
 | Corollary 22.2.3 | SG0V10010N | `Singularity.resolution_of_perfect_charP` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
-| Corollary 22.2.5 | SG0V102205 | `Singularity.localUniformization_of_statements` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
+| Corollary 22.2.5 | SG0V102205 | `Singularity.localUniformization_of_statements_charP` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
 | Proposition 22.3.1 | SG0V102206 | `Singularity.rankOneMonomializationRatRankOver_one` | proved |
 | Proposition 22.3.2 | SG0V102207 | `Singularity.rankOneMonomializationRatRankOver_two` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
 | Proposition 22.3.4 | SG0V102208 | `Singularity.Monomialization.lmInDim_two` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
@@ -382,8 +382,8 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Theorem 24.6.2 | SG0000001E | `Singularity.localUniformization_abhyankar_holds` | proved |
 | Proposition 24.7.1 | SG0V102404 | `Singularity.ZariskiReduction.exists_finset_isRegularModel_chart` | proved |
 | Theorem 24.7.3 | SG0000001F | `Singularity.localUniformization_three` | stated |
-| Corollary 25.1.1 | SG0V102501 | `Singularity.regularCompactification_of_statements` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
-| Corollary 25.1.2 | SG0V102502 | `Singularity.smoothProjectiveModel_of_statements`, `Singularity.smoothCompactification_of_statements` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
+| Corollary 25.1.1 | SG0V102501 | `Singularity.regularCompactification_of_statements_charP` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
+| Corollary 25.1.2 | SG0V102502 | `Singularity.smoothProjectiveModel_of_statements_charP`, `Singularity.smoothCompactification_of_statements_charP` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
 | Proposition 25.2.5 | SG0V102505 | `Singularity.InfLaurent.not_isFFiniteField_of_isSeparablyPlaced_hull`, `Singularity.InfLaurent.isOwnHull_sepHull_hull`, `Singularity.InfLaurent.not_isFFiniteField_sepHull_hull`, `Singularity.InfLaurent.not_subset_pClosure_hull` | proved |
 
 **Table D.1.2 (the states by chapter).**
