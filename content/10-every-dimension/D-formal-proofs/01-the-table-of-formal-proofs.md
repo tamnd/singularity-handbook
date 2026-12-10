@@ -104,7 +104,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 6.1.7 | SG0V100606 | `Singularity.IsBlowup.exists_comap_compositeIdeal_eq`, `Singularity.IsBlowup.exists_isBlowup_comp`, `Singularity.map_compositeIdeal_ideal_of_isIso` | proved |
 | Corollary 6.1.8 | SG0V100607 | `Singularity.IsBlowupSequenceIn.exists_isBlowup` | proved |
 | Proposition 6.1.9 | SG0V100608 | `Singularity.projectiveBirationalIsBlowup` | proved |
-| Theorem 6.2.4 | SG0V10060C | `Singularity.finiteNormalizationOverQuasiExcellent`, `Singularity.exists_isNormalizedBlowup_of_isQuasiExcellent` | partial |
+| Theorem 6.2.4 | SG0V10060C | `Singularity.finiteNormalizationOverQuasiExcellent`, `Singularity.Algebra.IsQuasiExcellent.of_finiteType_of_charZero`, `Singularity.exists_isNormalizedBlowup_of_isQuasiExcellent` | partial |
 | Proposition 6.2.5 | SG0V10060D | `Singularity.IsNormalizedBlowup.universalProperty`, `Singularity.IsNormalizedBlowup.isNowhereDense_support_comap`, `Singularity.IsNormalizedBlowup.exists_iso_comp`, `Singularity.IsNormalizedBlowup.mul_left` | proved |
 | Theorem 6.2.6 | SG0V10060E | `Singularity.isIntegralOverIdeal_iff_forall_valuation` | proved |
 | Corollary 6.2.7 | SG0V10060F | `Singularity.isIntegralOverIdeal_stalkIdeal_iff_of_dominatingDVR`, `Singularity.IsNormalizedBlowup.exists_iso_of_dominatingDVR`, `Singularity.isIntegralOverIdeal_stalkIdeal_pow_iff_of_dominatingDVR` | proved |
