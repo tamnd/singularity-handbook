@@ -4,6 +4,15 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.149] - 2026-12-11
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.168 (map tamnd/singularity#695, handbook #2056). Proposition 11.3.2 is recorded in parts, since part (4) in Lean rests on the base change of control between cube frames, part (a) of Statement P, which is stronger than (V5) alone. Appendix D now counts 320 of the 369 results as proved, 28 as proved from named hypotheses, 8 as partial and 13 as stated.
+- Volume 10, Section 11.2: a new subsection describes the restated Statement P of singularity-lean #3124 and #3136: the codimension of a frame at a point of its link, the chain conditions, and the triple induction on $(n, m, j)$ with P4 and P8 asked at every point of the link, so that Question 8.4.3 is not used. Lean proves Theorems 22.1.1 and 22.1.3 from it, next to the unchanged forms. Statement P is unchanged and nothing is replaced yet.
+- Volume 10, Section 21.3, Part 2: Statement C reduces to configurations, data whose translations are formal flows of positive radius, with the induction on the corank and the corank step as a named hypothesis (singularity-lean #3117 and #3121). Statement C stays open.
+- Volume 10, Sections 16.6, 19.3 and 21.3: written proofs of the Lean items SC4, W4 and F18 (handbook #2054), and in Section 16.6 of W3 part 1, separating linear forms over an infinite field (handbook #2055).
+
 ## [0.15.148] - 2026-12-11
 
 ### Changed
