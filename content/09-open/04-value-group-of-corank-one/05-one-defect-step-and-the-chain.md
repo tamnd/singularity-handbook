@@ -54,7 +54,7 @@ In the rest of this section, up to Proposition 4.5.14, $B = k(z)^h$ is a henseli
 
 Status: elementary. We give the proof, and we do not claim that it is new.
 
-This statement is not in Lean.
+Lean: the density, in the setting of Target T1, for each intermediate field $F$ of $\Omega | k$, is the statement `Singularity.T1DescentAssembly.HenselizationDense`, and `Singularity.T1HenselizationDense.henselizationDense_holds` proves it with no hypothesis (tamnd/singularity-lean#578, merged). The claim on distances is not in Lean.
 
 *Proof.* The valuation $\nu$ has rank one, so the completion $\hat E$ is henselian (Section 3.45, fact (b)). By fact (a) there is an embedding of $E^h$ in $\hat E$ over $E$ that respects the valuations. So each element of $E^h$ is a limit of elements of $E$. This is the density argument of Section 3.52. For the distances, $E \subseteq E^h$ gives $\le$. Let $c \in E^h$. If $\gamma = \nu(u - c) < \infty$, choose $e \in E$ with $\nu(c - e) > \gamma$. Then $\nu(u - e) = \gamma$. If $u = c$, density gives $\mathrm{dist}(u, E) = \infty$. So the two suprema are equal. $B(W)$ is dense in $L$, because $L = B(W)^h$. $\square$
 
