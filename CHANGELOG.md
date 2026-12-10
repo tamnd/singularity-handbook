@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.122] - 2026-12-10
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.137. Theorem 6.3.5 moves from stated to partial: in characteristic p, the setting of the volume, part 1 is proved, so a log regular local ring of characteristic p is a normal Cohen-Macaulay domain, while Kato's theorem in general and part 2 stay cited. A.3.1(a) is proved in characteristic p, and Proposition 9.1.2(b) no longer rests on a cited input. Appendix D now counts 302 of the 369 results as proved, 43 as proved from named hypotheses, 9 as partial and 15 as stated.
+
 ## [0.15.121] - 2026-12-10
 
 ### Changed
