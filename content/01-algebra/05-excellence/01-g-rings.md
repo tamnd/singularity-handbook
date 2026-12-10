@@ -22,7 +22,7 @@ The ring $B \otimes_k k'$ is a finite $B$-algebra, so it is Noetherian. In the d
 
 **Proposition 5.1.2.** Let $k$ be a field of characteristic $0$ and let $B$ be a Noetherian $k$-algebra. Then $B$ is geometrically regular over $k$ if and only if $B$ is regular.
 
-Lean: `Singularity.Algebra.IsGeometricallyRegular.isRegularRing` (one direction), `Singularity.Algebra.isGeometricallyRegular_of_charZero` (the converse for a field over a field of characteristic 0). The converse in general is not in Lean yet.
+Lean: `Singularity.Algebra.isGeometricallyRegular_iff_isRegularRing_of_charZero`, for every algebra $B$ over a field of characteristic 0. It combines `Singularity.Algebra.IsGeometricallyRegular.isRegularRing` (one direction) with `Singularity.Algebra.isGeometricallyRegular_of_isRegularRing_of_charZero` (the converse); the case of a field over a field of characteristic 0 is `Singularity.Algebra.isGeometricallyRegular_of_charZero`.
 
 *Proof.* Take $k' = k$ to see that a geometrically regular ring is regular. Conversely, let $B$ be regular and let $k'$ be a finite extension of $k$. By the theorem of the primitive element, $k' = k[T]/(g)$ for an irreducible polynomial $g$. Since $\operatorname{char} k = 0$, the polynomial $g$ is separable: $g$ and $g'$ generate the unit ideal of $k[T]$. Let $B' = B \otimes_k k' = B[T]/(g)$. It is a free $B$-module of finite rank, so it is flat over $B$.
 

@@ -425,7 +425,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Corollary 1.6.5 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open) |
 | Theorem 1.6.6 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open) |
 | Theorem 8.5.1 | Statement P (open) |
-| Corollary 8.5.2 | Statement M (open), Statement F (open), Statement C (open), Statement P (open) |
+| Corollary 8.5.2 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open) |
 | Theorem 11.2.4 | Statement P (open) |
 | Corollary 17.2.14 | A.7.1, A.7.2, A.7.3 |
 | Theorem 17.3.2 | Statement 16.5.6 (open), Statement 16.6.4 (open) |
