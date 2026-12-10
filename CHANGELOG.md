@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.124] - 2026-12-10
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.139. Steps towards Theorem 12.1.3 are recorded: regular subdivisions of complexes of toric monoids are proved, and the characteristic p case now rests only on the existence of a log fan. No theorem takes the general form of Theorem 6.3.5(1) as a hypothesis any more. Steps towards Proposition 9.1.2(a) and Appendix A.3.2 are recorded. Appendix D still counts 303 of the 369 results as proved, 42 as proved from named hypotheses, 9 as partial and 15 as stated.
+
 ## [0.15.123] - 2026-12-10
 
 ### Changed
