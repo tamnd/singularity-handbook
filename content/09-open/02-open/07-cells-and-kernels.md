@@ -58,9 +58,9 @@ Mark: a reduction proved in this handbook. It is Volume 9, Corollary 3.43.10, wi
 
 **Theorem 2.7.6 (Abhyankar valuations, Knaf and Kuhlmann [KK05, Theorem 1.1]).** Each Abhyankar valuation of a function field $F/k$ has local uniformization.
 
-Node: SG0000001E · Lean: `Singularity.localUniformization_abhyankar` (the statement only)
+Node: SG0000001E · Lean: `Singularity.localUniformization_abhyankar_holds` (the proof of the statement `Singularity.localUniformization_abhyankar`)
 
-Mark: a theorem of the literature (Theorem 2.3.3). The theorem of [KK05] asks that $F\nu/k$ be separable. Here $k$ is perfect and $F\nu$ is finitely generated, so this holds. Cutkosky removes the condition [Cut20]. In Lean the step from [KK05] to the cell $(n, 0)$ over a perfect field is proved: `Singularity.isSeparablyGenerated_residueField_of_residueTrdeg_eq_zero` shows that the residue field is separably generated, and `Singularity.localUniformizationCellPerfect_abhyankar_of_localUniformization_abhyankar` gives the cell with `Singularity.localUniformization_abhyankar` as the hypothesis (tamnd/singularity-lean#738). The theorem of [KK05] itself is not proved in Lean.
+Mark: a theorem of the literature (Theorem 2.3.3). The theorem of [KK05] asks that $F\nu/k$ be separable. Here $k$ is perfect and $F\nu$ is finitely generated, so this holds. Cutkosky removes the condition [Cut20]. In Lean the theorem of [KK05] is proved in every characteristic, as `Singularity.localUniformization_abhyankar_holds` (tamnd/singularity-lean#2870). The step from it to the cell $(n, 0)$ over a perfect field is proved: `Singularity.isSeparablyGenerated_residueField_of_residueTrdeg_eq_zero` shows that the residue field is separably generated, and `Singularity.localUniformizationCellPerfect_abhyankar_of_localUniformization_abhyankar` gives the cell (tamnd/singularity-lean#738). Since tamnd/singularity-lean#2898 the cell form takes no hypothesis.
 
 **Theorem 2.7.7 (the complete case, Knaf and Kuhlmann [KK09, Theorem 1.5]).** Let $\nu$ be a valuation of $F/k$. Assume that $F$ lies in the completion of a subfunction field $F_0$ on which $\nu$ is an Abhyankar valuation. Then $\nu$ has local uniformization.
 

@@ -34,7 +34,7 @@ The results that hold in all dimensions are these. A valuation is an *Abhyankar 
 
 **Theorem 2.3.3 (Knaf-Kuhlmann).** Let $K$ be a function field over a field $k$, and let $v$ be an Abhyankar valuation of $K$ that is trivial on $k$. If the residue field of $v$ is separable over $k$, then $v$ has local uniformization.
 
-Node: SG0000001E · Lean: `Singularity.localUniformization_abhyankar` (the statement only)
+Node: SG0000001E · Lean: `Singularity.localUniformization_abhyankar_holds` (the proof of the statement `Singularity.localUniformization_abhyankar`)
 
 This is [KK05]. Cutkosky removes the condition on the residue field [Cut20]. The valuations that are not Abhyankar valuations are the hard case. They can have defect (Section 2.2).
 
