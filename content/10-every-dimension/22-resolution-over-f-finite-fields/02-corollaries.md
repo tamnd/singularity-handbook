@@ -113,7 +113,7 @@ Statement M with $\Psi = \emptyset$ is local uniformization for valuations of ra
 1. There is a finitely generated $A$-algebra $B \subseteq V$ with fraction field $K$ whose local ring $B_{\mathfrak m_V \cap B}$ at the centre of $V$ is regular.
 2. For every finite set $\Psi \subseteq K^\times$, the algebra $B$ in (1) can be chosen so that, for some regular system of parameters $z_1, \dots, z_d$ of $R = B_{\mathfrak m_V \cap B}$, every $\psi \in \Psi$ is a unit of $R$ times a Laurent monomial in $z_1, \dots, z_d$.
 
-Node: SG0V102205 · Lean: `Singularity.localUniformization_of_statements`
+Node: SG0V102205 · Lean: `Singularity.localUniformization_of_statements_charP`
 
 Lean: parts (1) and (2) together, proved with the inputs of the proof of Theorem 12.3.1, `Singularity.OneBlowup.OneBlowupInputs` (A.3.2, `Singularity.katoChartNear`, and Theorem 12.1.3 for integral schemes of finite type over an F-finite field of characteristic $p$, `Singularity.toricResolutionOfLogRegularCharP`), as a further hypothesis, which Lean proves with no hypotheses, `Singularity.OneBlowup.OneBlowupInputs.of_charP`. The form with that input filled is `Singularity.localUniformization_of_statements_charP`, whose only hypotheses are the open $\mathrm M_n(k)$, $\mathrm F_n(k)$, $\mathrm C_n(k)$ and $\mathrm P_n(k)$ and parts (a), (b) and (c) of Question 8.4.3 for $k$ and $n$, together `Singularity.MainInputsOver`.
 
