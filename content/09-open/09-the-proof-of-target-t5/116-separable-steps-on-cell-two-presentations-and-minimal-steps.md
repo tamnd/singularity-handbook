@@ -412,7 +412,7 @@ For $a \ge 2$ Proposition 9.116.20 gives a second proof for the chains with $n_0
 
 **Question 9.116.23 (equivariant generators, Q-EG).** Let $B = N_2(y)$ with the grading of Lemma 9.116.18, part 2, let $e \notin d\mathbb{Z}^m$, and let $g \in N_2y^e$ be such that $\wp_q(\Theta) = g$ defines an immediate extension of $B$ of degree $q$. Assume that the class $g + \wp_q(B)$ meets $\mathrm{Gen}_y(B)$. Does it meet $\mathrm{Gen}_y(B)$ at an element of $N_2y^e$ with a partner in some $N_2y^{e'}$?
 
-Status: open. A question of this project.
+Status: open for partners or frame coordinates that are not homogeneous. A question of this project. For homogeneous partners and homogeneous frame coordinates, Corollary 9.120.13 settles the frame line of the question at each $D < \infty$, relative to Corollary 9.68.2 and Theorem 9.49.6, part 1: Proposition 9.116.55 treats $D < 0$, and Proposition 9.120.12 treats $D = 0$.
 
 **Remark 9.116.24 (what Q-EG would give).** Let $L$ be a minimal step that is not Galois.
 1. For $a = 1$, Proposition 9.116.19, parts 4 and 1, shows: if the class $[y^bu]_{N_2(y)}$ has (a) of Theorem 9.28.27 over $k(y)$, and Q-EG has a positive answer for it, then $L$ is HR. But this is close to circular. By Proposition 9.116.19, part 4, Q-EG for this class is the statement "(a) for $L(y)$ over $N_2(y)$ implies twisted (a) for $L$", and twisted (a) is stronger than HR of $L$. So Q-EG moves no part of the difficulty to the Galois case, except form (a) over $N_2(y)$.
