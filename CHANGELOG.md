@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.128] - 2026-12-10
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.143. Proposition 12.1.4 is proved over an F-finite field of characteristic p with no cited input. Theorem 8.5.1 is proved from Statement P alone, since Theorem 12.3.1 is proved with no hypotheses, and Corollary 8.5.2 no longer takes the inputs of Theorem 12.3.1. The inputs of Theorem 12.3.1 are proved, so Theorem 12.1.3 leaves the hypotheses of Theorems 1.6.4 and 1.6.6 and Corollary 1.6.5, which rest on Statements M, F, C and P and Question 8.4.3. Appendix D now counts 314 of the 369 results as proved, 33 as proved from named hypotheses, 9 as partial and 13 as stated.
+
 ## [0.15.127] - 2026-12-10
 
 ### Changed
