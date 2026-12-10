@@ -135,7 +135,9 @@ Status: proved here. This lemma has no number in Part 3. Part 3 uses it inside t
 
 **Lemma 12.7.9 (the divisorial part of an ideal, rewrites Lemma 3.25.1).** Let $U$ be a regular variety and $I \subseteq \mathcal{O}_U$ a nonzero coherent ideal. Then $I = \mathcal{O}_U(-D) \cdot I'$ with $D$ an effective divisor and $V(I')$ of codimension at least 2. The ideal $I$ is invertible at $x$ if and only if $I'_x = \mathcal{O}_{U,x}$. So the non-invertible locus of $I$ is $V(I')$. A dominant morphism $W \to U$ from an integral scheme makes $I$ invertible if and only if it makes $I'$ invertible.
 
-Node: SG000000CC · Lean: no separate statement. The projective bridge, the step of the proof of Theorem 12.7.13 that uses this lemma on paper, is proved in dimension 4 with no named hypothesis (`Singularity.T8RegularLocalUFD.weakPrincipalizationProjBridgeFour`)
+Node: SG000000CC · Lean: none yet
+
+Lean: this lemma has no separate statement. The projective bridge, the step of the proof of Theorem 12.7.13 that uses it, is proved in dimension 4 with no named hypothesis, `Singularity.T8RegularLocalUFD.weakPrincipalizationProjBridgeFour`.
 
 Status: proved here.
 
