@@ -4,6 +4,14 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.126] - 2026-12-10
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.141. Proposition 6.4.4 is proved, with parts 1 to 5 over a ring A and part 7 with the chart of the book. No Lean theorem takes Proposition 9.1.2(c) in its general form any more, since every use is over a field of characteristic p, where Lean proves it, so it leaves the hypotheses of Theorems 1.6.4, 1.6.6, 12.3.1, 22.1.1, 22.1.3, 22.1.4 and 23.2.2 and Corollaries 1.6.5, 8.5.2, 22.2.1 to 22.2.3, 22.2.5, 25.1.1 and 25.1.2, and Propositions 9.3.3, 9.3.5, 9.3.7 and 9.3.8 and Lemma 12.3.2 are proved. Theorem 12.1.3 and A.3.4 get Lean paragraphs, and Theorem 6.5.6 a note: in characteristic p the log fan of Kato exists in Lean and gives both theorems, but the theorem that combines the two is not in Lean yet, so they stay stated. The excellent case of Theorem 1.1.6 uses that excellent rings are Nagata rings directly, and A.6.9(c) to (f) are marked as cited and unproved in Lean. Appendix D now counts 311 of the 369 results as proved, 36 as proved from named hypotheses, 7 as partial and 15 as stated.
+- Volume 9, Section 11.9: Problems 11.9.8 and 11.9.9 follow from Theorem 7.14.1.
+- Volume 9, Section 11.28 and the method sections 11.33, 11.35, 11.38 and 11.40: reading (A) and RM(m) for wild fields are solved by Theorem 7.14.1, part 1, and Problem 11.9.9 is marked solved; Problem 11.9.6 stays open.
+
 ## [0.15.125] - 2026-12-10
 
 ### Changed
