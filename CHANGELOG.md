@@ -4,6 +4,14 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.135] - 2026-12-10
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.150. Theorems 1.6.4, 1.6.5 and 1.6.6, 22.1.1, 22.1.3, 22.1.4, 22.2.3 and 23.2.2(b) cite their Lean statements in characteristic p, whose only hypotheses are the open Statements M (or O, X and T), F, C and P and Question 8.4.3, since the results of Kato that the proof uses are proved. Their state does not change. Appendix D still counts 319 of the 369 results as proved, 29 as proved from named hypotheses, 8 as partial and 13 as stated.
+- Volumes 3, 5 and 9: the theorem of Knaf and Kuhlmann is proved in Lean, `Singularity.localUniformization_abhyankar_holds`, and the text that still called it a statement or a cited hypothesis now says so. In Volume 9 the cell forms over a perfect field (box A4) and the cell 2 form of Target T7 take no hypothesis.
+- The Lean record of the map takes every type of the main line from the Lean build of the release.
+
 ## [0.15.134] - 2026-12-10
 
 ### Changed
