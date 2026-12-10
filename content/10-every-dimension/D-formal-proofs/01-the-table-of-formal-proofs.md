@@ -31,9 +31,9 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Theorem 1.5.6 | SG0000001M | `Singularity.exists_regular_alteration_coprime` | stated |
 | Theorem 1.5.7 | SG0000001N | `Singularity.exists_regular_p_alteration` | stated |
 | Theorem 1.5.9 | SG0V10010E | `Singularity.localUniformization_abhyankar_holds`, `Singularity.hasLocalUniformization_of_isAbhyankarValuation_of_finrank_residueField_eq`, `Singularity.T6AbhyankarCell.hasLocalUniformization_abhyankar_algClosed`, `Singularity.localUniformizationCellAlgClosed_abhyankar_holds` | partial |
-| Theorem 1.6.4 | SG0V10010M | `Singularity.resolution_of_statements` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
-| Corollary 1.6.5 | SG0V10010N | `Singularity.resolution_of_perfect` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
-| Theorem 1.6.6 | SG0V10010P | `Singularity.resolution_of_FU_of_statements` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
+| Theorem 1.6.4 | SG0V10010M | `Singularity.resolution_charP` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
+| Corollary 1.6.5 | SG0V10010N | `Singularity.resolution_of_perfect_charP` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
+| Theorem 1.6.6 | SG0V10010P | `Singularity.resolution_of_FU_charP` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
 | Proposition 2.1.3 | SG0V100208 | `Singularity.IsResolution.isIntegral`, `Singularity.IsResolution.isIso_functionFieldMap`, `Singularity.IsResolution.exists_isCenter_of_isCenter`, `Singularity.IsResolution.exists_isCenter_of_isProper` | proved |
 | Proposition 2.2.1 | SG0V100203 | `Singularity.ZariskiRiemann.mem_of_le_of_mem_isOpen`, `Singularity.ZariskiRiemann.not_t2Space_of_lt` | proved |
 | Proposition 2.2.5 | SG0V100206 | `Singularity.compactSpace_affineNormalizedLink`, `Singularity.t2Space_affineNormalizedLink` | proved |
@@ -345,12 +345,12 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Lemma 21.1.7 | SG0V102105 | `Singularity.Charts.IsGenericFlow.exists_extend_model` | proved |
 | Lemma 21.1.8 | SG0V102106 | `Singularity.Charts.IsNormNonincreasingAt.adjoinTuple` | proved |
 | Proposition 21.2.1 | SG0V102107 | `Singularity.Charts.solution_of_torusFlows` | proved |
-| Theorem 22.1.1 | SG0V10010M | `Singularity.resolution_of_statements` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
-| Theorem 22.1.3 | SG0V102201 | `Singularity.resolution_of_perfect_of_statements` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
-| Theorem 22.1.4 | SG0V102202 | `Singularity.resolution_of_finiteType_over_perfect` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
+| Theorem 22.1.1 | SG0V10010M | `Singularity.resolution_charP` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
+| Theorem 22.1.3 | SG0V102201 | `Singularity.resolution_of_perfect_of_statements_charP` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
+| Theorem 22.1.4 | SG0V102202 | `Singularity.resolution_of_finiteType_over_perfect_charP` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
 | Corollary 22.2.1 | SG0V102203 | `Singularity.logResolution_of_statements` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
 | Corollary 22.2.2 | SG0V102204 | `Singularity.monomialPrincipalization_of_statements` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
-| Corollary 22.2.3 | SG0V10010N | `Singularity.resolution_of_perfect` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
+| Corollary 22.2.3 | SG0V10010N | `Singularity.resolution_of_perfect_charP` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
 | Corollary 22.2.5 | SG0V102205 | `Singularity.localUniformization_of_statements` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
 | Proposition 22.3.1 | SG0V102206 | `Singularity.rankOneMonomializationRatRankOver_one` | proved |
 | Proposition 22.3.2 | SG0V102207 | `Singularity.rankOneMonomializationRatRankOver_two` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
@@ -360,7 +360,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 23.1.3 | SG0V102303 | `Singularity.exists_model_over_subfield`, `Singularity.isVariety_of_isPullback_specOfSubfield` | proved |
 | Theorem 23.1.4 | SG0V102304 | `Singularity.isVariety_baseChange_of_separable`, `Singularity.strongResolution_baseChange_of_separable` | proved |
 | Proposition 23.1.7 | SG0V102306 | `Singularity.sepHull_spec` | proved |
-| Theorem 23.2.2 | SG0V10010P | `Singularity.resolution_of_FU_of_statements` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
+| Theorem 23.2.2 | SG0V10010P | `Singularity.resolution_of_FU_charP` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
 | Proposition 23.2.4 | SG0V102308 | `Singularity.pClosure_spec` | proved |
 | Corollary 23.2.5 | SG0V102309 | `Singularity.isFU_iff_exists_pClosure` | proved |
 | Proposition 23.2.6 | SG0V10230A | `Singularity.isFU_iff_sepHull_fFinite` | proved |
