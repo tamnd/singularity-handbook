@@ -22,7 +22,7 @@ We keep the notation of the previous sections: $(X, B)$ is a pair over $k$, $\nu
 
 Node: SG0V10120A · Lean: `Singularity.HasGlobalRTrivialFrames.oneBlowupMonomial`
 
-Lean: with the hypothesis of the book, `Singularity.HasGlobalRTrivialFrames`, and the three named inputs bundled as `Singularity.OneBlowup.OneBlowupInputs`, as hypotheses: the cited results `Singularity.KatoChartNear` (A.3.2), `Singularity.KatoLogRefinement` (Proposition 9.1.2(c), A.3.3) and `Singularity.ToricResolutionOfLogRegularCharP` (Theorem 12.1.3 for integral schemes of finite type over an F-finite field of characteristic $p$, the case Step 4 uses, which follows from the general form by `Singularity.ToricResolutionOfLogRegular.charP`). Step 2 of the proof of Theorem 9.1.4, A.1.16 and Lemma 9.1.8 left the bundle when Lean proved them, Lemma 9.1.8 in characteristic $p$. Part (3) is the factorization `Singularity.IsStableFactorization` on the piece of $W$ over each component of $\tilde X$. Over one field in dimension at most $n$ the theorem without part (3) is `Singularity.GlobalRTrivialInDim.oneBlowupMonomialInDim`, and over every F-finite field `Singularity.OneBlowup.strongResolutionOfGlobalR_of_inputs`.
+Lean: with the hypothesis of the book, `Singularity.HasGlobalRTrivialFrames`, and the three named inputs bundled as `Singularity.OneBlowup.OneBlowupInputs`, as hypotheses: `Singularity.KatoChartNear` (A.3.2, proved by `Singularity.katoChartNear`), the cited result `Singularity.KatoLogRefinement` (Proposition 9.1.2(c), A.3.3, in its general form for locally Noetherian normal schemes of any characteristic) and `Singularity.ToricResolutionOfLogRegularCharP` (Theorem 12.1.3 for integral schemes of finite type over an F-finite field of characteristic $p$, the case Step 4 uses, which follows from the general form by `Singularity.ToricResolutionOfLogRegular.charP`). Step 2 of the proof of Theorem 9.1.4, A.1.16 and Lemma 9.1.8 left the bundle when Lean proved them, Lemma 9.1.8 in characteristic $p$. Part (3) is the factorization `Singularity.IsStableFactorization` on the piece of $W$ over each component of $\tilde X$. Over one field in dimension at most $n$ the theorem without part (3) is `Singularity.GlobalRTrivialInDim.oneBlowupMonomialInDim`, and over every F-finite field `Singularity.OneBlowup.strongResolutionOfGlobalR_of_inputs`.
 
 Node: SG0V10120C · Lean: none
 
@@ -64,7 +64,7 @@ The next lemma is Step 3 of the proof above, stated for a single boundary pair. 
 
 Node: SG0V10120B · Lean: `Singularity.IsBoundaryPair.exists_step_principalization`
 
-Lean: `Singularity.IsBoundaryPair.exists_step_principalization`, from the cited results `Singularity.KatoChartNear` (A.3.2) and `Singularity.KatoLogRefinement` (Proposition 9.1.2(c), A.3.3); the general forms with the properties of the blowup as hypotheses are `Singularity.OneBlowup.exists_boundarySection_of_controls_everywhere` and `Singularity.OneBlowup.principal_of_controls_everywhere`.
+Lean: `Singularity.IsBoundaryPair.exists_step_principalization`, from `Singularity.KatoChartNear` (A.3.2, proved by `Singularity.katoChartNear`) and the cited result `Singularity.KatoLogRefinement` (Proposition 9.1.2(c), A.3.3, in its general form); the general forms with the properties of the blowup as hypotheses are `Singularity.OneBlowup.exists_boundarySection_of_controls_everywhere` and `Singularity.OneBlowup.principal_of_controls_everywhere`.
 
 *Proof.* Let $y$ be a point of $Y_{I_1}$ and $R' = \mathcal O_{Y_{I_1}, y}$, a normal local domain.
 

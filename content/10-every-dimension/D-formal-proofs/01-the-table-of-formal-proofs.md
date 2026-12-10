@@ -113,7 +113,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 6.2.10 | SG0V10060J | `Singularity.IsNormalizedBlowup.isIso_c_of_isDomain`, `Singularity.IsNormalizedBlowup.exists_isNormalizedBlowup_comp_of_isQuasiExcellent`, `Singularity.IsNormalizedBlowup.exists_map_stalkIdeal_eq_pow_mul_of_isIntegral_open`, `Singularity.IsNormalizedBlowup.comp_of_comap_eq_of_isDomain` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
 | Proposition 6.2.11 | SG0V10060K | `Singularity.isBlowup_spec_subalgebra`, `Singularity.isBlowup_spec_integralClosure`, `Singularity.isInteger_smul_of_mem_comap_span`, `Singularity.isDomain_and_isIntegrallyClosed_localization_iff`, `Singularity.IsNormalization.exists_isBlowup` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
 | Proposition 6.3.4 | SG0V10060P | `Singularity.exists_logChart_free_of_span_eq_maximalIdeal`, `Singularity.LogChart.isRegularLocalRing_of_free`, `Singularity.LogChart.span_freeMono_sup_eq_maximalIdeal`, `Singularity.LogChart.radical_eq_span_prod_freeMono`, `Singularity.exists_logChart_free_iff` | proved |
-| Theorem 6.3.5 | SG0V10060Q | `Singularity.IsLogRegular.isDomain_isIntegrallyClosed_isCohenMacaulay` | partial |
+| Theorem 6.3.5 | SG0V10060Q | `Singularity.IsLogRegular.isDomain_isIntegrallyClosed_isCohenMacaulay`, `Singularity.katoLogRegularLocusOpen` | partial |
 | Proposition 6.3.6 | SG0V10060R | `Singularity.OneBlowup.isMonomialIn_of_le_radical` | proved |
 | Proposition 6.3.7 | SG0V10060S | `Singularity.IsSncDivisor.stalkIdeal_componentIdeal_of_isStratumPoint`, `Singularity.IsSncDivisor.isRegularScheme_isSncDivisor_of_isBlowup`, `Singularity.IsSncDivisor.isMonomialIn_pullbackIdealAt`, `Singularity.IsSncDivisor.exists_isStratumBlowupSeq_isInvertibleInverseImage` | proved |
 | Proposition 6.4.4 | SG0V10060X | `Singularity.Toric.toricRing`, `Singularity.Toric.toricScheme`, `Singularity.Toric.faceHom`, `Singularity.Fan.toricVariety`, `Singularity.Fan.ι`, `Singularity.Fan.opensRange_ι_inf`, `Singularity.Fan.exists_overlap`, `Singularity.Toric.fg_monoid`, `Singularity.Toric.nsmul_mem_monoid_iff`, `Singularity.Toric.closure_monoid_eq_top`, `Singularity.Toric.exists_mem_interior_dual`, `Singularity.Toric.torusEquiv`, `Singularity.Toric.isLocalization_faceHom_bot`, `Singularity.Toric.isLocalization_faceHom`, `Singularity.Toric.IsFace.isLatticeFace`, `Singularity.Toric.isDomain_toricRing`, `Singularity.Toric.isNoetherianRing_toricRing`, `Singularity.Toric.isIntegrallyClosed_monoid`, `Singularity.Toric.isNoetherianRing_monoid`, `Singularity.Toric.isIntegrallyClosed_toricRing`, `Singularity.Toric.ringKrullDim_toricRing`, `Singularity.Toric.regularMonoidEquiv`, `Singularity.Toric.regularAlgEquiv`, `Singularity.Toric.IsRegular.isRegularRing_toricRing`, `Singularity.Toric.IsRegular.isRegularScheme_toricScheme`, `Singularity.Toric.isRegular_of_isRegularRing`, `Singularity.Toric.isRegularRing_toricRing_iff`, `Singularity.Toric.isRegularScheme_toricScheme_iff`, `Singularity.Toric.orbitIdeal`, `Singularity.Toric.orbitQuotientEquiv`, `Singularity.Toric.map_faceHom_orbitIdeal`, `Singularity.Toric.exists_orbitCone`, `Singularity.Fan.orbitIdealSheaf`, `Singularity.Fan.idealSheaf`, `Singularity.Fan.comap_ι_orbitIdealSheaf`, `Singularity.Fan.exists_orbitCone`, `Singularity.Fan.regularLocus_eq_iSup`, `Singularity.Fan.exists_isRegular_of_mem_regularLocus`, `Singularity.Toric.isRegular_of_isRegularLocalRing_of_orbitIdeal_le`, `Singularity.Toric.exists_regular_coordinates`, `Singularity.Fan.exists_logChart_boundary`, `Singularity.Fan.mem_regularLocus_iff_isRegular`, `Singularity.Fan.exists_orbitCone_isRegular_iff`, `Singularity.Fan.exists_logChart_boundary_orbitCone`, `Singularity.Toric.exists_logChart_localization`, `Singularity.Fan.toricBasicProperties` | partial |
@@ -161,7 +161,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 8.4.8 | SG0V10080R | `Singularity.LinkFrame.exists_controlsAt_of_hasLM`, `Singularity.LinkFrame.chartNearFibreAt_of_hasLM` | proved |
 | Theorem 8.5.1 | SG0V10080N | `Singularity.ReductionFFiniteInDim`, `Singularity.oneBlowup_of_propertyRAt` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
 | Corollary 8.5.2 | SG0V10080P | `Singularity.oneBlowup_of_statements`, `Singularity.exists_isStrongResolution_of_statements` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
-| Proposition 9.1.2 | SG0V100902 | `Singularity.isOpen_logRegularLocus`, `Singularity.IsLogRegular.isDomain_isIntegrallyClosed_isCohenMacaulay`, `Singularity.katoLogRefinement_of_charP` | partial |
+| Proposition 9.1.2 | SG0V100902 | `Singularity.isOpen_logRegularLocus`, `Singularity.katoChartNear`, `Singularity.IsLogRegular.isDomain_isIntegrallyClosed_isCohenMacaulay`, `Singularity.katoLogRefinement_of_charP` | proved |
 | Theorem 9.1.4 | SG0V100904 | `Singularity.existsUnique_isLogTaylorMap_stalk` | proved |
 | Lemma 9.1.5 | SG0V100905 | `Singularity.taylorCoeffIdeal_eq_span_generators` | proved |
 | Lemma 9.1.6 | SG0V100906 | `Singularity.exists_substAlgHom_comp_eq_of_isLogTaylorMap`, `Singularity.taylorCoeffIdeal_eq_of_isLogTaylorMap`, `Singularity.exists_coeff_taylor_coeff_eq`, `Singularity.taylorCoeffIdeal_taylorCoeffIdeal`, `Singularity.eq_span_mono_of_taylorCoeffIdeal_le`, `Singularity.taylorCoeffIdeal_eq_span_mono`, `Singularity.hasLogLifting_stalk` | proved |
@@ -175,7 +175,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Lemma 9.3.6 | SG0V10090H | `Singularity.taylorCoeffIdeal_map_le_of_finiteType` | proved |
 | Proposition 9.3.7 | SG0V10090R | `Singularity.controlsAt_trans_of_finiteType`, `Singularity.taylorValueTransfer`, `Singularity.GaussPointOnLink.point_eq_of_isEquivalentAt` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
 | Proposition 9.3.8 | SG0V10090J | `Singularity.exists_commonLogRefinement` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
-| Proposition 9.4.2 | SG0V10090M | `Singularity.isOpen_logRegularLocus_comap`, `Singularity.validLocus_eq_setOf_liesOver`, `Singularity.isClosed_validLocus`, `Singularity.validLocus_top_threeLines`, `Singularity.planePoint_zero_mem_validLocus`, `Singularity.planePoint_zero_notMem_interior_validLocus`, `Singularity.not_isOpen_validLocus_top_threeLines` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
+| Proposition 9.4.2 | SG0V10090M | `Singularity.isOpen_logRegularLocus_comap`, `Singularity.validLocus_eq_setOf_liesOver`, `Singularity.isClosed_validLocus`, `Singularity.validLocus_top_threeLines`, `Singularity.planePoint_zero_mem_validLocus`, `Singularity.planePoint_zero_notMem_interior_validLocus`, `Singularity.not_isOpen_validLocus_top_threeLines` | proved |
 | Lemma 9.4.3 | SG0V10090N | `Singularity.isOpen_setOf_liesOver_idealNorm_lt_one` | proved |
 | Lemma 9.4.4 | SG0V10090P | `Singularity.setOf_liesOver_centre_mem_subset_interior_visibleSet` | proved |
 | Proposition 9.4.5 | SG0V10090Q | `Singularity.GaussPointOnLink.visibleSet_eq_of_idealNorm_eq` | proved |
@@ -398,7 +398,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 6 | 27 | 18 | 3 | 4 | 2 | 0 |
 | 7 | 24 | 23 | 0 | 0 | 1 | 0 |
 | 8 | 13 | 10 | 3 | 0 | 0 | 0 |
-| 9 | 18 | 12 | 5 | 1 | 0 | 0 |
+| 9 | 18 | 14 | 4 | 0 | 0 | 0 |
 | 10 | 14 | 14 | 0 | 0 | 0 | 0 |
 | 11 | 11 | 9 | 1 | 1 | 0 | 0 |
 | 12 | 11 | 7 | 3 | 0 | 1 | 0 |
@@ -415,30 +415,29 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 23 | 15 | 13 | 2 | 0 | 0 | 0 |
 | 24 | 11 | 6 | 0 | 0 | 5 | 0 |
 | 25 | 3 | 1 | 2 | 0 | 0 | 0 |
-| all | 369 | 303 | 42 | 9 | 15 | 0 |
+| all | 369 | 305 | 41 | 8 | 15 | 0 |
 
 []{#v10-app-d-named-hypotheses}**Table D.1.3 (named hypotheses).**
 
 | Result | Hypotheses |
 |---|---|
-| Theorem 1.6.4 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Proposition 9.1.2(c), Theorem 12.1.3 for integral schemes of finite type over an F-finite field of characteristic p |
-| Corollary 1.6.5 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Proposition 9.1.2(c), Theorem 12.1.3 for integral schemes of finite type over an F-finite field of characteristic p |
-| Theorem 1.6.6 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Proposition 9.1.2(c), Theorem 12.1.3 for integral schemes of finite type over an F-finite field of characteristic p |
+| Theorem 1.6.4 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), Proposition 9.1.2(c) for locally Noetherian normal schemes of any characteristic, Theorem 12.1.3 for integral schemes of finite type over an F-finite field of characteristic p |
+| Corollary 1.6.5 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), Proposition 9.1.2(c) for locally Noetherian normal schemes of any characteristic, Theorem 12.1.3 for integral schemes of finite type over an F-finite field of characteristic p |
+| Theorem 1.6.6 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), Proposition 9.1.2(c) for locally Noetherian normal schemes of any characteristic, Theorem 12.1.3 for integral schemes of finite type over an F-finite field of characteristic p |
 | Proposition 6.2.9 | Theorem 6.2.4 |
 | Proposition 6.2.10 | Theorem 6.2.4 |
 | Proposition 6.2.11 | A.2.3 |
 | Proposition 8.2.2 | A.2.3 |
 | Theorem 8.5.1 | Statement P (open), Theorem 12.3.1 |
-| Corollary 8.5.2 | A.3.2, Proposition 9.1.2(c), Theorem 12.1.3 for integral schemes of finite type over an F-finite field of characteristic p, Statement M (open), Statement F (open), Statement C (open), Statement P (open) |
-| Proposition 9.3.3 | Proposition 9.1.2(c) |
-| Proposition 9.3.5 | A.3.2, Proposition 9.1.2(c) |
-| Proposition 9.3.7 | Proposition 9.1.2(c), A.3.2 |
-| Proposition 9.3.8 | A.3.2, Proposition 9.1.2(c) |
-| Proposition 9.4.2 | A.3.2 |
+| Corollary 8.5.2 | Proposition 9.1.2(c) for locally Noetherian normal schemes of any characteristic, Theorem 12.1.3 for integral schemes of finite type over an F-finite field of characteristic p, Statement M (open), Statement F (open), Statement C (open), Statement P (open) |
+| Proposition 9.3.3 | Proposition 9.1.2(c) for locally Noetherian normal schemes of any characteristic |
+| Proposition 9.3.5 | Proposition 9.1.2(c) for locally Noetherian normal schemes of any characteristic |
+| Proposition 9.3.7 | Proposition 9.1.2(c) for locally Noetherian normal schemes of any characteristic |
+| Proposition 9.3.8 | Proposition 9.1.2(c) for locally Noetherian normal schemes of any characteristic |
 | Theorem 11.2.4 | Statement P (open) |
 | Proposition 12.1.4 | Theorem 12.1.3 |
-| Theorem 12.3.1 | A.3.2, Proposition 9.1.2(c), Theorem 12.1.3 for integral schemes of finite type over an F-finite field of characteristic p |
-| Lemma 12.3.2 | A.3.2, Proposition 9.1.2(c) |
+| Theorem 12.3.1 | Proposition 9.1.2(c) for locally Noetherian normal schemes of any characteristic, Theorem 12.1.3 for integral schemes of finite type over an F-finite field of characteristic p |
+| Lemma 12.3.2 | Proposition 9.1.2(c) for locally Noetherian normal schemes of any characteristic |
 | Corollary 17.2.14 | A.7.1, A.7.2, A.7.3 |
 | Theorem 17.3.2 | Statement 16.5.6 (open), Statement 16.6.4 (open) |
 | Theorem 17.4.1 | Statement 16.5.6 (open), Statement 16.6.4 (open) |
@@ -449,17 +448,17 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 20.4.5 | Statement 16.5.6 (open), Statement 16.6.4 (open), Statement 17.2.9 (open) |
 | Corollary 21.1.5 | Statement C (open) |
 | Lemma 21.1.7 | Proposition 20.2.4 |
-| Theorem 22.1.1 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Proposition 9.1.2(c), Theorem 12.1.3 for integral schemes of finite type over an F-finite field of characteristic p |
-| Theorem 22.1.3 | Statement 16.5.6 (open), Statement 16.6.4 (open), Statement 17.2.9 (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Proposition 9.1.2(c), Theorem 12.1.3 for integral schemes of finite type over an F-finite field of characteristic p |
-| Theorem 22.1.4 | Statement 16.5.6 (open), Statement 16.6.4 (open), Statement 17.2.9 (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Proposition 9.1.2(c), Theorem 12.1.3 for integral schemes of finite type over an F-finite field of characteristic p |
-| Corollary 22.2.1 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Proposition 9.1.2(c), Theorem 12.1.3 for integral schemes of finite type over an F-finite field of characteristic p |
-| Corollary 22.2.2 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Proposition 9.1.2(c), Theorem 12.1.3 for integral schemes of finite type over an F-finite field of characteristic p |
-| Corollary 22.2.3 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Proposition 9.1.2(c), Theorem 12.1.3 for integral schemes of finite type over an F-finite field of characteristic p |
-| Corollary 22.2.5 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Proposition 9.1.2(c), Theorem 12.1.3 for integral schemes of finite type over an F-finite field of characteristic p |
+| Theorem 22.1.1 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), Proposition 9.1.2(c) for locally Noetherian normal schemes of any characteristic, Theorem 12.1.3 for integral schemes of finite type over an F-finite field of characteristic p |
+| Theorem 22.1.3 | Statement 16.5.6 (open), Statement 16.6.4 (open), Statement 17.2.9 (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), Proposition 9.1.2(c) for locally Noetherian normal schemes of any characteristic, Theorem 12.1.3 for integral schemes of finite type over an F-finite field of characteristic p |
+| Theorem 22.1.4 | Statement 16.5.6 (open), Statement 16.6.4 (open), Statement 17.2.9 (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), Proposition 9.1.2(c) for locally Noetherian normal schemes of any characteristic, Theorem 12.1.3 for integral schemes of finite type over an F-finite field of characteristic p |
+| Corollary 22.2.1 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), Proposition 9.1.2(c) for locally Noetherian normal schemes of any characteristic, Theorem 12.1.3 for integral schemes of finite type over an F-finite field of characteristic p |
+| Corollary 22.2.2 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), Proposition 9.1.2(c) for locally Noetherian normal schemes of any characteristic, Theorem 12.1.3 for integral schemes of finite type over an F-finite field of characteristic p |
+| Corollary 22.2.3 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), Proposition 9.1.2(c) for locally Noetherian normal schemes of any characteristic, Theorem 12.1.3 for integral schemes of finite type over an F-finite field of characteristic p |
+| Corollary 22.2.5 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), Proposition 9.1.2(c) for locally Noetherian normal schemes of any characteristic, Theorem 12.1.3 for integral schemes of finite type over an F-finite field of characteristic p |
 | Proposition 22.3.2 | A.7.1 |
 | Proposition 22.3.4 | A.7.1 |
 | Corollary 22.3.5 | A.7.1 |
-| Theorem 23.2.2 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Proposition 9.1.2(c), Theorem 12.1.3 for integral schemes of finite type over an F-finite field of characteristic p |
+| Theorem 23.2.2 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), Proposition 9.1.2(c) for locally Noetherian normal schemes of any characteristic, Theorem 12.1.3 for integral schemes of finite type over an F-finite field of characteristic p |
 | Proposition 23.3.5 | A.6.8, A.6.9 |
-| Corollary 25.1.1 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Proposition 9.1.2(c), Theorem 12.1.3 for integral schemes of finite type over an F-finite field of characteristic p |
-| Corollary 25.1.2 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Proposition 9.1.2(c), Theorem 12.1.3 for integral schemes of finite type over an F-finite field of characteristic p |
+| Corollary 25.1.1 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), Proposition 9.1.2(c) for locally Noetherian normal schemes of any characteristic, Theorem 12.1.3 for integral schemes of finite type over an F-finite field of characteristic p |
+| Corollary 25.1.2 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), Proposition 9.1.2(c) for locally Noetherian normal schemes of any characteristic, Theorem 12.1.3 for integral schemes of finite type over an F-finite field of characteristic p |
