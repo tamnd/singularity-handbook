@@ -8,7 +8,7 @@ reviewed_by: []
 ---
 ## Characteristic zero
 
-Over a field of characteristic zero [every reduced scheme of finite type has a resolution in every form of Section 1.2]{.unproved latex-cmd="hbwarn"}. This is Hironaka's theorem, which the book cites (Theorem 1.3.5). The reader should know how it is proved, for one reason above all: the method of this book does not follow Hironaka's induction, because the tool on which that induction rests does not exist in characteristic $p$. This section explains the tool, the hypersurface of maximal contact, proves the part of its existence that is elementary, computes one example, and outlines the induction at the level of a sketch.
+Over a field of characteristic zero [every reduced separated scheme of finite type has a resolution in every form of Section 1.2]{.unproved latex-cmd="hbwarn"}. This is Hironaka's theorem, which the book cites (Theorem 1.3.5). The reader should know how it is proved, for one reason above all: the method of this book does not follow Hironaka's induction, because the tool on which that induction rests does not exist in characteristic $p$. This section explains the tool, the hypersurface of maximal contact, proves the part of its existence that is elementary, computes one example, and outlines the induction at the level of a sketch.
 
 ### Order and Hasse derivatives
 
