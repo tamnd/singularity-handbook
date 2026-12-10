@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.129] - 2026-12-10
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.144. Proposition 23.3.5 no longer takes Appendix A.6.8(b) as a separate input: the named input for A.6.9(d) now takes a proper curve and packages [Stacks, Tag 0A26], so the proposition rests on A.6.8(c) and A.6.9(c) to (f), and the Lean notes of A.6.8 and A.6.9 say so. Theorem 6.3.5 part 1 is proved in equal characteristic 0 as far as the normal domain, through a coefficient field of the completion; the Cohen-Macaulay property there waits for Hochster's theorem in characteristic 0 and mixed characteristic stays open, so the theorem stays partial. Appendix D still counts 314 of the 369 results as proved, 33 as proved from named hypotheses, 9 as partial and 13 as stated.
+
 ## [0.15.128] - 2026-12-10
 
 ### Changed
