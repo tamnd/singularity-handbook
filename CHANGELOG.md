@@ -4,6 +4,15 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.142] - 2026-12-10
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.158. For Theorem 6.2.4, Lean proves that an algebra of finite type over a field of characteristic $0$ is a G-ring, and the second clause in scheme form given that property, so it has the second clause for schemes of finite type over a field of characteristic $0$; over a general quasi-excellent base the second clause is still not in Lean, and the theorem stays partial. Theorems 12.1.3 and 6.5.6 follow over a base field $\mathbb F_p$ or $\mathbb Q$ from chart neighbourhoods of the log charts, so the case of characteristic $0$ waits only on chart neighbourhoods in characteristic $0$. The log blowup charts of Proposition 9.1.2(c) hold over $\mathbb Q$, and the openness step of A.3.2 holds over excellent domains. Appendix D still counts 320 of the 369 results as proved, 28 as proved from named hypotheses, 8 as partial and 13 as stated.
+- Volume 10, Chapters 24 and 25 and Appendices A to D: quality pass at singularity-lean main (handbook #2020 to #2025).
+- Volume 10: Exercise 17.8.22 citation and the resolution rows of Appendix B (handbook #2026).
+- Volume 9: Theorem 13.7.5 is proved in Lean for each $p$, so in characteristic $0$ too (handbook #2027).
+
 ## [0.15.141] - 2026-12-10
 
 ### Changed
