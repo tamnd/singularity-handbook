@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.151] - 2026-12-11
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.170 (map tamnd/singularity#697 and tamnd/singularity#698, handbook #2060). The map statement of Statement X now quantifies the data before the new state, as in Lean. Section 19.3 lists the eleven inputs of the descent at one level, states the flat level input only at levels of the kind inv, and describes polydisc hulls, whose existence is the open input ExistsHullOfModel and needs hypotheses. The round frame keeps the chain conditions for ball flows, the group law constant is a regular function, and the exchange point of Section 16.6 is proved in Lean without thickness. Appendix D still counts 320 of the 369 results as proved, 28 as proved from named hypotheses, 8 as partial and 13 as stated.
+
 ## [0.15.150] - 2026-12-11
 
 ### Changed
