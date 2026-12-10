@@ -417,7 +417,7 @@ In this example $V = \wp(\vartheta' + w)$ has transcendental type over $E^h$, wh
 
 **Question 9.25.26 (is the approximation type an invariant of the henselian field?).** Let $K \subseteq \mathbb{M}$ be henselian of rank one, and let $z, V$ be transcendental over $K$, not dense over $K$, with $h(K(z)) = h(K(V))$. If $z$ has algebraic type over $K$, must $V$ have algebraic type over $K$?
 
-Status: open.
+Status: open only in the case where $\nu(V - K)$ might have a largest element and $h(K(V))/K$ is not immediate. The answer is yes when $K(z)/K$ is immediate, or when $K$ contains a subfield $K_1$ with $h(K(z))/K_1$ immediate, by Corollary 9.4.12, parts 2 and 3, as the paragraph below explains.
 
 By Corollary 9.4.12, part 2, $V$ is then neither dense nor of transcendental type over $K$. By Definition 3.58.2, $V$ has algebraic type unless $\nu(V - K)$ has a largest element. By Corollary 9.4.12, part 3, this last case cannot occur when $K(z)/K$ is immediate, or when $K$ contains a subfield $K_1$ with $h(K(z))/K_1$ immediate. So Question 9.25.26 is open only in the case where $\nu(V - K)$ might have a largest element and $h(K(V))/K$ is not immediate. As the paragraph after Corollary 9.4.12 notes, the handbook has no example of this case. In the data of Target T5 the field $F^h$ is immediate over $K_0$, so the case does not occur for $K$ between $K_0$ and $F^h$. For $K = E^h$ and $z = t_2$ on cell 4 with $\tau(F) = 2$, a negative answer realized by an element $V \in U^h$ with $h(K_0(V)) = U^h$ would give M by Corollary 9.19.4, and Corollary 9.4.12, part 3, excludes this (Remark 9.25.27, part 1).
 

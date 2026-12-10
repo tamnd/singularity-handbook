@@ -401,7 +401,7 @@ The inseparable case occurs in T5-R. Take a datum of Hahn type with one recurrin
 
 **Question 9.8.24 (exchange over the completion).** Let $u, \eta \in F^h$ be transcendental over $K_0$ with finite distances to $K_0$, and let $\eta$ be algebraic over $L_u$. Is $u$ algebraic over $L_\eta$?
 
-Status: open.
+Status: open only in the case $\eta \in L_u(\eta)^p(x)$. Corollary 9.10.10, part 4, answers yes whenever $\eta \notin L_u(\eta)^p(x)$, and in particular in the inseparable case of Proposition 9.8.22. The open case is Question 9.10.17, part 4.
 
 This statement is not in Lean.
 

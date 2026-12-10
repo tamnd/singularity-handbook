@@ -479,7 +479,7 @@ FIN at $k(x, t_2)$ on all of (O1) would empty (O1-K), and by Remark 9.16.21, ite
 2. On (O2), is $\delta^* = \delta_1$? A yes gives $A(U) = N(U)$ by Theorem 9.16.18, part 4.
 3. On (O1-W, cont), is $t_1$ algebraic over $\widehat{K^*}$? A yes gives FIN at $U$ by Proposition 9.16.19.
 
-Status: open.
+Status: part 1 is answered, and parts 2 and 3 are open. Section 9.17 answers part 1 with no in general: the distance is the least value $\mu_K(a)$ of a difference of two conjugates of $a$ (Theorem 9.17.4), which can be smaller than $\kappa_K(a)$ (Examples 9.17.6 and 9.17.7), and the equality holds for each $a$ of degree $p$. Parts 2 and 3 are carried on as Question 9.17.22, parts 1 and 4. Remark 9.104.17 lists this question among the statements that need new status text at $\delta = 2$.
 
 This statement is not in Lean.
 
