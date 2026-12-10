@@ -50,6 +50,8 @@ In differential topology a function that equals $f$ on one region and $g$ on ano
 
 Node: SG0V10100E · Lean: `Singularity.Patching.PatchingSystem.exists_cutoff`
 
+Lean: `Singularity.Patching.PatchingSystem.exists_cutoff` proves part (iii), the interior forms of (i) and (ii); the plain forms (i) and (ii) are not in Lean.
+
 The point is that $\lambda_c$ does not depend on $s$: every model sees the cutoff wherever it is valid and $\theta$ is small, and seeing the cutoff where $\theta$ is large is as good as seeing $\lambda$.
 
 *Proof.* The space $L_S$ is compact and $\lambda$ is continuous, so $-\lambda$ is bounded; choose a real $M > \max(-\lambda)$. Choose a rational $r \ne 0$ in $(f_1, f_2)$ and a rational $q > 0$ with $q(f_2 - r) > M$. Let $\theta = \alpha - \beta$ be the given presentation, and put
@@ -95,6 +97,8 @@ $$\mathrm{Box}_{i+1}(K', B) \cap \{\theta \ge f\} = \mathrm{Box}_{i+1}(K', B_f),
 for every $K' \subseteq L_\emptyset$.
 
 Node: SG0V10100F · Lean: `Singularity.Patching.PatchingSystem.exists_collar`
+
+Lean: `Singularity.Patching.PatchingSystem.exists_collar` proves parts (ii) and (iii), and part (i) with $\theta \le 0$ in place of $\theta < 0$. The function $\theta$ of the coordinates $\ell_0, \dots, \ell_i$ is given explicitly in `Singularity.Patching.PatchingSystem.exists_collarFn`.
 
 *Proof.* Write $B = ([lo_l, hi_l])_l$. The compact set $K$ is closed in the Hausdorff space $L_\emptyset$, so $p^{-1}(K)$ is closed in $L_{i+1}$, hence compact, and the set $A = \mathrm{Box}_{i+1}(K, B)$ is closed in $p^{-1}(K)$, hence compact. On $A$ the continuous function
 $$g = \min_{l \le i} \min(\ell_l - lo_l,\ hi_l - \ell_l)$$
@@ -161,7 +165,7 @@ If $U = \{v\}$ has one element, (ii) holds with the condition $w \in \mathrm{Vis
 
 Node: SG0V10100H · Lean: `Singularity.Patching.PatchingSystem.slice`
 
-Lean: part (a) is `Singularity.Patching.PatchingSystem.isOpen_sliceSet_subset` and part (b) is `Singularity.Patching.PatchingSystem.slice_interior`.
+Lean: `Singularity.Patching.PatchingSystem.slice` proves (i) and (ii), and their interior forms, with one model $s$ in place of $s_1, s_2$. The form for one variable with two models, where (ii) asks that $s_j$ see $m_v$ at $w$, is `Singularity.Patching.PatchingSystem.slice_one`. Part (a) is `Singularity.Patching.PatchingSystem.isOpen_sliceSet_subset` and part (b), for one model, is `Singularity.Patching.PatchingSystem.slice_interior`.
 
 *Proof.* If $U = \emptyset$, then $T = S$, $\Gamma_w = \{w\}$, and we take $Z = \Xi$. Statement (i) is the hypothesis. For (ii), $w \in \mathrm{Mt}(\Xi, s_j|_S)$ by hypothesis, and $w \in \mathrm{Vis}_{s_j}(\lambda) \subseteq \mathrm{Val}(s_j)$, so $s_j|_S$ and $s_j$ match at $w$ by Lemma 10.1.3(5); by (10.1), $w \in \mathrm{Mt}(\Xi, s_j) = \mathrm{Mt}(Z, s_j)$.
 
