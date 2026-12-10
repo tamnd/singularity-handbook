@@ -8,7 +8,7 @@ reviewed_by: []
 ---
 ## Exercises
 
-The exercises are of three kinds: checks of statements in the text, computations with the examples of the chapter, and extensions. A hint follows each exercise. Throughout, $f$, $h_0$ and $\varphi$ denote series as in Remark 14.1.7, Example 14.2.5 and Example 14.4.7, and "$y \mapsto g$" is the convention of Remark 14.1.7.
+The exercises are of three kinds: checks of statements in the text, computations with the examples of the chapter, and extensions. A hint follows each exercise. Throughout, $f$, $\varphi$ and $h_0$ denote series as in Remark 14.1.7, Example 14.2.5 and Example 14.4.7, and "$y \mapsto g$" is the convention of Remark 14.1.7.
 
 **Exercise 14.6.1 (computation).** Let $n \ge 2$ and $1 \le c \le n - 1$, and put $s = n - 1 - c$. Let $\lambda_1, \dots, \lambda_s \in \kappa$ be algebraically independent over $k$, and let $f_1, \dots, f_c \in t\mathbb F_p[[t]]$ be algebraically independent over $\kappa(t)$. Let $K = k(x, w_1, \dots, w_s, y_1, \dots, y_c)$ with $x \mapsto t$, $w_j \mapsto \lambda_j$ and $y_j \mapsto f_j$. Show that $K$ is a function field in $\Omega$ of transcendence degree $n$ with $\operatorname{rr}(K) = 1$, $s(K) = s$ and $\operatorname{cork}(K) = c$, and that $(k(x, w, y_1, \dots, y_{c-1}), y_c)$ is a terminal pair for $K$. Conclude that every corank between $1$ and $n - 1$ occurs in transcendence degree $n$ for a field with a terminal pair, and that no larger corank occurs.
 

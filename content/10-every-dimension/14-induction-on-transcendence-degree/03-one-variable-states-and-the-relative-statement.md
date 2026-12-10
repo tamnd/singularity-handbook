@@ -27,7 +27,7 @@ Condition 2 says that the residue $\bar U$ is not the residue of an element of $
 
 *Example.* For the arc valuation $y \mapsto f(x)$ of $k(x, y)$, with $f \in xk[[x]]$ transcendental over $k(x)$ and $f \ne 0$ of order $m \ge 1$, the pair $(k(x), y)$ is a state with $\lvert y\rvert = \lvert x\rvert^m < 1$ and $\delta = 0$: the truncations $f_N \in k[x]$ of $f$ satisfy $\lvert y - f_N\rvert \le \lvert x\rvert^{N+1}$.
 
-*Example.* Let $f \in xk[[x]]$ be transcendental over $k(x)$ and $U = x^{1/2}(1 + f)$, the state of Section 15.1. Then $U$ is transcendental over $k(x)$, because $1 + f = U/x^{1/2}$ would otherwise be algebraic over $k(x)$; the field $k(x, U)$ lies in $k((x^{1/2}))$, so $\operatorname{rr} = 1$ and $s = 0$ as for $k(x)$; and $\lvert U\rvert = \lvert x\rvert^{1/2} < 1$. So $(k(x), U)$ is a state. Its distance is computed in Example 14.3.6.
+*Example.* Let $f \in xk[[x]]$ be transcendental over $k(x)$ and $U = x^{1/2}(1 + f)$, the state of Example 15.1.6. Then $U$ is transcendental over $k(x)$, because $1 + f = U/x^{1/2}$ would otherwise be algebraic over $k(x)$; the field $k(x, U)$ lies in $k((x^{1/2}))$, so $\operatorname{rr} = 1$ and $s = 0$ as for $k(x)$; and $\lvert U\rvert = \lvert x\rvert^{1/2} < 1$. So $(k(x), U)$ is a state. Its distance is computed in Example 14.3.6.
 
 *Non-example.* Let $K = k(x, y)$ be E4. The pair $(k(x), y)$ is not a state: $\operatorname{rr}(k(x, y)) = 2 \ne 1 = \operatorname{rr}(k(x))$.
 
@@ -41,7 +41,7 @@ The relative property must be stated with some care. The proofs of Chapters 15 a
 
 Node: SG0V10140B · Lean: `Singularity.Monomialization.OneVariableProperty`
 
-*Example.* By Proposition 14.3.5 below, $\mathrm{OV}_d$ is equivalent to LM for all fields $l(U)$ with $(l, U)$ a state, $\operatorname{trdeg}_kl = d$ and $\lvert U\rvert < 1$, under the hypothesis $\mathrm{LM}_d(\Omega)$. For $d = 1$ the hypothesis $\mathrm{LM}_1(\Omega)$ holds unconditionally (Corollary 14.4.3), so $\mathrm{OV}_1$ asserts that the arc valuation of $k(x, y)$, and every other function field of transcendence degree $2$ with a terminal pair, has LM. This is proved: $\mathrm{OV}_1$ follows from Proposition 22.3.4, which gives LM for every function field of transcendence degree $2$ in $\Omega$ from the resolution of surfaces.
+*Example.* By Proposition 14.3.5 below, $\mathrm{OV}_d$ is equivalent to LM for all fields $l(U)$ with $(l, U)$ a state, $\operatorname{trdeg}_kl = d$ and $\lvert U\rvert < 1$, under the hypothesis $\mathrm{LM}_d(\Omega)$. For $d = 1$ the hypothesis $\mathrm{LM}_1(\Omega)$ holds unconditionally (Corollary 14.4.3), so $\mathrm{OV}_1$ asserts that the arc valuation of $k(x, y)$, and every other function field of transcendence degree $2$ with a terminal pair, has LM. [It holds, citing the resolution of surfaces: $\mathrm{OV}_1$ follows from Proposition 22.3.4, which gives LM for every function field of transcendence degree $2$ in $\Omega$ from the resolution of surfaces (A.7.1)]{.unproved latex-cmd="hbwarn"}.
 
 *Non-example.* The assertion "if $l$ has LM, then $l(T)$ has LM for every terminal pair $(l, T)$ of $l(T)$" is not $\mathrm{OV}_d$. It is stronger, and it is not what Chapters 15 to 17 prove: their proof uses LM of fields other than $l$.
 
