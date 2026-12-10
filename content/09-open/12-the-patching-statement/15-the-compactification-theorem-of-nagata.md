@@ -102,7 +102,7 @@ We explain the name. Let $J$ be the join of $\mathcal{W}$ and $\mathcal{X}$ (Lem
 4. If $\mathcal{U} \sqsubseteq \mathcal{X}$, then $\mathcal{U} \dashrightarrow \mathcal{X}$ and $\mathcal{X} \dashrightarrow \mathcal{U}$.
 5. If $\mathcal{W} \dashrightarrow \mathcal{X}$ and $\mathcal{X} \dashrightarrow \mathcal{W}$, then $\mathcal{W} \cup \mathcal{X}$ is a model, $\operatorname{ZR}_{\mathcal{W} \cup \mathcal{X}} = \operatorname{ZR}_{\mathcal{W}} \cup \operatorname{ZR}_{\mathcal{X}}$, $\mathcal{W} \sqsubseteq \mathcal{W} \cup \mathcal{X}$ and $\mathcal{X} \sqsubseteq \mathcal{W} \cup \mathcal{X}$.
 
-Lean: these are in `Singularity/Valuation/T8NagataQdom.lean` (pull request #857). Part 1 is `Singularity.T8Nagata.quasiDominates_of_modelDominates`, part 2 is `QuasiDominates.of_hasLocalRingsIn` and `QuasiDominates.mono_right`, part 3 is `QuasiDominates.of_modelDominates_left`, and part 4 is `quasiDominates_of_hasLocalRingsIn`. Part 5 is Lemma 2.7 of Vojta:
+Lean: these are in `Singularity/Valuation/T8NagataQdom.lean` (pull request #857). Part 1 is `Singularity.T8Nagata.quasiDominates_of_modelDominates`, the first sentence of part 2 is `QuasiDominates.of_hasLocalRingsIn`, the second sentence of part 2 follows at once from the definition (its Lean lemma was unused and was removed in tamnd/singularity-lean#3072), part 3 is `QuasiDominates.of_modelDominates_left`, and part 4 is `quasiDominates_of_hasLocalRingsIn`. Part 5 is Lemma 2.7 of Vojta:
 
 ```lean
 theorem isModel_union_of_quasiDominates (hW : IsModel k W) (hX : IsModel k X)
