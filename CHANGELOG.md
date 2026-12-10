@@ -4,6 +4,14 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.137] - 2026-12-10
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.153. The quasi-excellent forms of Propositions 6.2.9(3) and 6.2.10 and the consequence of Theorem 6.2.4 for normalized blowups take no named hypothesis, since the first clause of Theorem 6.2.4 is proved. Their state does not change. Appendix D still counts 319 of the 369 results as proved, 29 as proved from named hypotheses, 8 as partial and 13 as stated.
+- Volume 8: Lemma 2.1.3 and Corollary 2.1.4 are proved in Lean with no hypothesis, since $A[[u, v]]$ is regular for a regular local ring $A$.
+- Volume 4: the last sentence of Theorem 1.2.4, for each normal excellent surface, is proved in Lean, since the regular locus of an excellent scheme is open.
+
 ## [0.15.136] - 2026-12-10
 
 ### Changed
