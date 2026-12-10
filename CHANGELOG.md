@@ -4,6 +4,15 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.141] - 2026-12-10
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.157. Proposition 23.3.5 is proved in Lean with no cited input: Steps 3 and 4 compare $j$-invariants through an isomorphism of function fields, which is a change of coordinates, in place of A.6.8(b), (c) and A.6.9(c) to (f). These parts of the appendix stay cited, but no Lean theorem uses them, and 23.3.5 leaves the table of named hypotheses. Propositions 9.1.2(a), 9.3.5 and 9.4.2(a) cite their forms in characteristic $p$ with no hypothesis. Appendix D now counts 320 of the 369 results as proved, 28 as proved from named hypotheses, 8 as partial and 13 as stated.
+- Volume 3: the theorem of Ostrowski (Theorem 3.1.4) and Corollary 3.2.2 are proved in Lean for each henselian valued field.
+- Volume 10, Chapters 2 to 5: quality pass at singularity-lean main (handbook #2009 to #2012).
+- Volume 10, Chapters 7, 8, 10 and 11: quality pass at singularity-lean main (handbook #2013 to #2016).
+
 ## [0.15.140] - 2026-12-10
 
 ### Changed
