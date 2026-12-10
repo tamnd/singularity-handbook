@@ -104,13 +104,13 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 6.1.7 | SG0V100606 | `Singularity.IsBlowup.exists_comap_compositeIdeal_eq`, `Singularity.IsBlowup.exists_isBlowup_comp`, `Singularity.map_compositeIdeal_ideal_of_isIso` | proved |
 | Corollary 6.1.8 | SG0V100607 | `Singularity.IsBlowupSequenceIn.exists_isBlowup` | proved |
 | Proposition 6.1.9 | SG0V100608 | `Singularity.projectiveBirationalIsBlowup` | proved |
-| Theorem 6.2.4 | SG0V10060C | `Singularity.exists_isNormalization_of_locallyOfFiniteType`, `Singularity.LocallyUniversallyFiniteNormalization`, `Singularity.LocallyUniversallyFiniteNormalization.exists_isNormalization`, `Singularity.LocallyUniversallyFiniteNormalization.exists_isNormalizedBlowup`, `Singularity.exists_isNormalizedBlowup`, `Singularity.Algebra.UniversallyFiniteNormalization.of_isFFinite`, `Singularity.Algebra.finite_integralClosure_of_isFFinite`, `Singularity.LocallyUniversallyFiniteNormalization.spec_isFFinite`, `Singularity.LocallyUniversallyFiniteNormalization.of_isFFinite`, `Singularity.FiniteNormalizationOverQuasiExcellent` | partial |
+| Theorem 6.2.4 | SG0V10060C | `Singularity.finiteNormalizationOverQuasiExcellent` | partial |
 | Proposition 6.2.5 | SG0V10060D | `Singularity.IsNormalizedBlowup.universalProperty`, `Singularity.IsNormalizedBlowup.isNowhereDense_support_comap`, `Singularity.IsNormalizedBlowup.exists_iso_comp`, `Singularity.IsNormalizedBlowup.mul_left` | proved |
 | Theorem 6.2.6 | SG0V10060E | `Singularity.isIntegralOverIdeal_iff_forall_valuation` | proved |
 | Corollary 6.2.7 | SG0V10060F | `Singularity.isIntegralOverIdeal_stalkIdeal_iff_of_dominatingDVR`, `Singularity.IsNormalizedBlowup.exists_iso_of_dominatingDVR`, `Singularity.isIntegralOverIdeal_stalkIdeal_pow_iff_of_dominatingDVR` | proved |
 | Theorem 6.2.8 | SG0V10060G | `Singularity.IsNormalizedBlowup.reesValuations` | proved |
-| Proposition 6.2.9 | SG0V10060H | `Singularity.Algebra.normalizedChart_eq_integralClosure`, `Singularity.IsBlowup.isNormalizedBlowup_of_integralClosurePow_le`, `Singularity.IsBlowup.isNormalizedBlowup_of_integralClosurePow_le_of_isDomain`, `Singularity.IsNormalizedBlowup.comap_integralClosurePowSheaf_eq_pow`, `Singularity.IsNormalizedBlowup.exists_isBlowup_integralClosurePowSheaf_of_isQuasiExcellent` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
-| Proposition 6.2.10 | SG0V10060J | `Singularity.IsNormalizedBlowup.isIso_c_of_isDomain`, `Singularity.IsNormalizedBlowup.exists_isNormalizedBlowup_comp_of_isQuasiExcellent`, `Singularity.IsNormalizedBlowup.exists_map_stalkIdeal_eq_pow_mul_of_isIntegral_open`, `Singularity.IsNormalizedBlowup.comp_of_comap_eq_of_isDomain` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
+| Proposition 6.2.9 | SG0V10060H | `Singularity.Algebra.normalizedChart_eq_integralClosure`, `Singularity.IsBlowup.isNormalizedBlowup_of_integralClosurePow_le`, `Singularity.IsBlowup.isNormalizedBlowup_of_integralClosurePow_le_of_isDomain`, `Singularity.IsNormalizedBlowup.comap_integralClosurePowSheaf_eq_pow`, `Singularity.IsNormalizedBlowup.exists_isBlowup_integralClosurePowSheaf_of_isQuasiExcellent` | proved |
+| Proposition 6.2.10 | SG0V10060J | `Singularity.IsNormalizedBlowup.isIso_c_of_isDomain`, `Singularity.IsNormalizedBlowup.exists_isNormalizedBlowup_comp_of_isQuasiExcellent`, `Singularity.IsNormalizedBlowup.exists_map_stalkIdeal_eq_pow_mul_of_isIntegral_open`, `Singularity.IsNormalizedBlowup.comp_of_comap_eq_of_isDomain` | proved |
 | Proposition 6.2.11 | SG0V10060K | `Singularity.isBlowup_spec_subalgebra`, `Singularity.isBlowup_spec_integralClosure`, `Singularity.isInteger_smul_of_mem_comap_span`, `Singularity.isDomain_and_isIntegrallyClosed_localization_iff`, `Singularity.IsNormalization.exists_isBlowup` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
 | Proposition 6.3.4 | SG0V10060P | `Singularity.exists_logChart_free_of_span_eq_maximalIdeal`, `Singularity.LogChart.isRegularLocalRing_of_free`, `Singularity.LogChart.span_freeMono_sup_eq_maximalIdeal`, `Singularity.LogChart.radical_eq_span_prod_freeMono`, `Singularity.exists_logChart_free_iff` | proved |
 | Theorem 6.3.5 | SG0V10060Q | `Singularity.IsLogRegular.isDomain_isIntegrallyClosed_isCohenMacaulay`, `Singularity.katoLogRegularLocusOpen` | partial |
@@ -395,7 +395,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 3 | 22 | 22 | 0 | 0 | 0 | 0 |
 | 4 | 22 | 22 | 0 | 0 | 0 | 0 |
 | 5 | 15 | 15 | 0 | 0 | 0 | 0 |
-| 6 | 27 | 19 | 3 | 4 | 1 | 0 |
+| 6 | 27 | 21 | 1 | 4 | 1 | 0 |
 | 7 | 24 | 23 | 0 | 0 | 1 | 0 |
 | 8 | 13 | 10 | 3 | 0 | 0 | 0 |
 | 9 | 18 | 18 | 0 | 0 | 0 | 0 |
@@ -415,7 +415,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 23 | 15 | 13 | 2 | 0 | 0 | 0 |
 | 24 | 11 | 6 | 0 | 0 | 5 | 0 |
 | 25 | 3 | 1 | 2 | 0 | 0 | 0 |
-| all | 369 | 314 | 33 | 9 | 13 | 0 |
+| all | 369 | 316 | 31 | 9 | 13 | 0 |
 
 []{#v10-app-d-named-hypotheses}**Table D.1.3 (named hypotheses).**
 
@@ -424,8 +424,6 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Theorem 1.6.4 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open) |
 | Corollary 1.6.5 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open) |
 | Theorem 1.6.6 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open) |
-| Proposition 6.2.9 | Theorem 6.2.4 |
-| Proposition 6.2.10 | Theorem 6.2.4 |
 | Proposition 6.2.11 | A.2.3 |
 | Proposition 8.2.2 | A.2.3 |
 | Theorem 8.5.1 | Statement P (open) |
