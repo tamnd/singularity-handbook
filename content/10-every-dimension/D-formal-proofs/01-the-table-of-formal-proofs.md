@@ -200,7 +200,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Lemma 11.2.1 | SG0V10110C | `Singularity.lex_induction` | proved |
 | Proposition 11.2.3 | SG0V10110E | `Singularity.LinkFrame.CubeFrame.n_eq`, `Singularity.LinkFrame.CubeFrame.j_eq`, `Singularity.LinkFrame.closedJ_le`, `Singularity.LinkFrame.closedN_le`, `Singularity.LinkFrame.topologicalKrullDim_subscheme_eq`, `Singularity.LinkFrame.closedN_add_closedJ_lt`, `Singularity.LinkFrame.mu_lt_of_mem_roundClass`, `Singularity.LinkFrame.mu_lt_of_mem_closureClass` | proved |
 | Theorem 11.2.4 | SG0V10110F | `Singularity.GlobalROfPropertyRAtFFiniteInDim`, `Singularity.hasGlobalR_of_hasPropertyRAt` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
-| Proposition 11.3.2 | SG0V10110J | `Singularity.LinkFrame.CubeFrame.controlsAt_iff_gaussBeth`, `Singularity.LinkFrame.CubeFrame.Restricts.isStable`, `Singularity.LinkFrame.framePatchingSystemOf` | proved |
+| Proposition 11.3.2 | SG0V10110J | `Singularity.LinkFrame.CubeFrame.controlsAt_iff_gaussBeth`, `Singularity.LinkFrame.CubeFrame.Restricts.isStable`, `Singularity.LinkFrame.framePatchingSystemOf` | partial |
 | Proposition 11.3.3 | SG0V10110K | `Singularity.LinkFrame.FrameSystem.rationalRank_le_max` | proved |
 | Proposition 11.3.6 | SG0V10110P | `Singularity.LinkFrame.FrameSystem.hasGlobalR` | proved |
 | Proposition 11.4.1 | SG0V10110Q | `Singularity.LinkFrame.FrameSystem.localBoxAt_of_hasPropertyRAt`, `Singularity.LinkFrame.FrameSystem.chartsNearFibreAt_of_hasPropertyRAt` | proved |
@@ -400,7 +400,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 8 | 13 | 11 | 2 | 0 | 0 | 0 |
 | 9 | 18 | 18 | 0 | 0 | 0 | 0 |
 | 10 | 14 | 14 | 0 | 0 | 0 | 0 |
-| 11 | 11 | 10 | 1 | 0 | 0 | 0 |
+| 11 | 11 | 9 | 1 | 1 | 0 | 0 |
 | 12 | 11 | 10 | 0 | 1 | 0 | 0 |
 | 13 | 23 | 21 | 0 | 2 | 0 | 0 |
 | 14 | 12 | 12 | 0 | 0 | 0 | 0 |
@@ -415,7 +415,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 23 | 15 | 14 | 1 | 0 | 0 | 0 |
 | 24 | 11 | 6 | 0 | 0 | 5 | 0 |
 | 25 | 3 | 1 | 2 | 0 | 0 | 0 |
-| all | 369 | 321 | 28 | 7 | 13 | 0 |
+| all | 369 | 320 | 28 | 8 | 13 | 0 |
 
 []{#v10-app-d-named-hypotheses}**Table D.1.3 (named hypotheses).**
 
