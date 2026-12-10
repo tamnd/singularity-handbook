@@ -51,7 +51,7 @@ Status: part 1 is cited ([KK05, Theorem 1.1] over a perfect field and [Cut20, Th
 
 Lean: part 1 over an algebraically closed field is `Singularity.localUniformizationCellAlgClosed_abhyankar_of_completeCase`, proved from the statement `Singularity.LocalUniformizationCompleteCase p`, and also `Singularity.localUniformizationCellAlgClosed_abhyankar_holds p m`, proved with no hypothesis (Theorem 13.7.5); over each field it is `Singularity.localUniformizationAbhyankarCell_of_abhyankarInseparable`, proved from the statement `Singularity.LocalUniformizationAbhyankarInseparable`. Part 2 is `Singularity.T1Proof.localUniformizationDefectOneFinitelyGenerated_holds p r` with $r = m - 1$. It is proved, with the standard axioms only. Part 3 is the statement `Singularity.LocalUniformizationCompleteCase p`, cited and not proved in Lean.
 
-Node: SG0000001E · Lean: `Singularity.localUniformization_abhyankar` (the statement only)
+Node: SG0000001E · Lean: `Singularity.localUniformization_abhyankar_holds` (the proof of the statement `Singularity.localUniformization_abhyankar`)
 
 *Proof.* Since $d = 0$, the field $\kappa_\nu$ is algebraic over the algebraically closed field $k$, so $\kappa_\nu = k$.
 
@@ -170,7 +170,7 @@ Status: a summary of the cited results with their status. It adds no claim.
 
 Lean: these statements are not in Lean as one statement. The node lines below name the Lean statements of parts 1, 3 and 4.
 
-Node: SG0000001E · Lean: `Singularity.localUniformization_abhyankar` (the statement only)
+Node: SG0000001E · Lean: `Singularity.localUniformization_abhyankar_holds` (the proof of the statement `Singularity.localUniformization_abhyankar`)
 
 Node: SG0000001G · Lean: `Singularity.localUniformization_inseparable` (the statement only)
 
