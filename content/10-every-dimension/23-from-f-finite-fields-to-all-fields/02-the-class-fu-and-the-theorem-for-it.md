@@ -14,7 +14,7 @@ Theorem 23.1.4 reduces resolution over a field $K$ to resolution over F-finite s
 
 **Definition 23.2.1 (class (FU)).** A field $K$ of characteristic $p$ is in *class (FU)* if every finite subset $S \subseteq K$ lies in an F-finite subfield $K_0 \subseteq K$ such that $K/K_0$ is separable.
 
-Node: SG0V10010G · Lean: none
+Node: SG0V10010G · Lean: `Singularity.IsFU`
 
 This is Definition 1.6.2. Every F-finite field is in class (FU), with $K_0 = K$; so is $\mathbb F_p(t_1, t_2, \dots)$ (Proposition 23.2.7). The field $\mathbb F_p(t_1, t_2, \dots)((s))$ is not (Theorem 23.3.3).
 

@@ -16,7 +16,7 @@ The model has to be large in two directions. Its value group must contain every 
 
 **Definition 20.2.1 (the model).** Let $\kappa \supseteq k$ be an algebraically closed field whose transcendence degree over $k$ is larger than $\aleph_0$ and larger than the cardinality of $k$. The *model* is the Hahn field $\hat\Omega = \kappa((t^{\mathbb R}))$ with the absolute value $|f| = e^{-\min\operatorname{supp}f}$ for $f \ne 0$. A *subfield* is a field $L$ with $k \subseteq L \subseteq \hat\Omega$, with the restricted absolute value, and an *isometric automorphism* is an automorphism $g$ of $\hat\Omega$ with $|g(f)| = |f|$ for all $f \in \hat\Omega$.
 
-Node: SG0V100508 · Lean: none
+Node: SG0V100508 · Lean: `Singularity.Charts.IsModelField`
 
 Lean: the conditions on $\kappa$ are `Singularity.Charts.IsModelField`. The model over such a $\kappa$ is large (`Singularity.Charts.IsModelField.isLarge`), and Statement C over $k$, `Singularity.Charts.StableChartWith`, asks its conclusion for every such $\kappa$ (`Singularity.Charts.stableChartWith_iff`).
 

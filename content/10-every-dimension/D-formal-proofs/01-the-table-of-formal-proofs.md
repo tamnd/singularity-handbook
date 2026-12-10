@@ -122,7 +122,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Theorem 6.5.3 | SG0V100612 | `Singularity.RegularSubdivisionExists`, `Singularity.regularSubdivisionExists` | proved |
 | Corollary 6.5.4 | SG0V100613 | `Singularity.Fan.regularSubdivision_resolution`, `Singularity.Fan.exists_isNormalizedBlowup_supportIdealSheaf`, `Singularity.Fan.starSequence_resolution` | proved |
 | Theorem 6.5.5 | SG0V100614 | `Singularity.PerronZariskiBases`, `Singularity.perronZariskiBases` | proved |
-| Theorem 6.5.6 | SG0V100615 | `Singularity.logRegularResolutionCharP`, `Singularity.logRegularResolution_of_charZero` | partial |
+| Theorem 6.5.6 | SG0V100615 | `Singularity.logRegularResolutionCharP`, `Singularity.logRegularResolution_of_charP`, `Singularity.logRegularResolution_of_charZero` | partial |
 | Theorem 6.5.7 | SG0V100616 | `Singularity.UnimodularTriangulationOfMultiple` | stated |
 | Proposition 7.1.3 | SG0V100702 | `Singularity.AnPoint.bijective_toSeminorm` | proved |
 | Proposition 7.1.4 | SG0V100703 | `Singularity.AnPoint.exists_isEquiv_valuation_of_isTrivialOn` | proved |
@@ -200,12 +200,12 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Lemma 11.2.1 | SG0V10110C | `Singularity.lex_induction` | proved |
 | Proposition 11.2.3 | SG0V10110E | `Singularity.LinkFrame.CubeFrame.n_eq`, `Singularity.LinkFrame.CubeFrame.j_eq`, `Singularity.LinkFrame.closedJ_le`, `Singularity.LinkFrame.closedN_le`, `Singularity.LinkFrame.topologicalKrullDim_subscheme_eq`, `Singularity.LinkFrame.closedN_add_closedJ_lt`, `Singularity.LinkFrame.mu_lt_of_mem_roundClass`, `Singularity.LinkFrame.mu_lt_of_mem_closureClass` | proved |
 | Theorem 11.2.4 | SG0V10110F | `Singularity.GlobalROfPropertyRAtFFiniteInDim`, `Singularity.hasGlobalR_of_hasPropertyRAt` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
-| Proposition 11.3.2 | SG0V10110J | `Singularity.GaussPointOnLink`, `Singularity.LinkFrame.CubeFrame.gaussPoint_mem_cubeLink`, `Singularity.LinkFrame.CubeFrame.idealNorm_le_gaussBeth`, `Singularity.LinkFrame.CubeFrame.controlsAt_iff_gaussBeth`, `Singularity.LinkFrame.CubeFrame.Restricts.isStable`, `Singularity.GaussPointOnLink.ofFiniteType`, `Singularity.LinkFrame.framePatchingSystemOf`, `Singularity.LinkFrame.framePatchingSystem`, `Singularity.LinkFrame.frameGaussPoints`, `Singularity.LinkFrame.CubeFrame.gaussPointOnLink`, `Singularity.LinkFrame.CubeFrame.controlsAt_trans`, `Singularity.LinkFrame.CubeControlBaseChange`, `Singularity.LinkFrame.frameVis_res` | partial |
+| Proposition 11.3.2 | SG0V10110J | `Singularity.LinkFrame.CubeFrame.controlsAt_iff_gaussBeth`, `Singularity.LinkFrame.CubeFrame.Restricts.isStable`, `Singularity.LinkFrame.framePatchingSystemOf` | proved |
 | Proposition 11.3.3 | SG0V10110K | `Singularity.LinkFrame.FrameSystem.rationalRank_le_max` | proved |
 | Proposition 11.3.6 | SG0V10110P | `Singularity.LinkFrame.FrameSystem.hasGlobalR` | proved |
 | Proposition 11.4.1 | SG0V10110Q | `Singularity.LinkFrame.FrameSystem.localBoxAt_of_hasPropertyRAt`, `Singularity.LinkFrame.FrameSystem.chartsNearFibreAt_of_hasPropertyRAt` | proved |
 | Proposition 12.1.2 | SG0V101202 | `Singularity.LinkFrame.exists_logRegular_model_of_trivialFrame` | proved |
-| Theorem 12.1.3 | SG0V101203 | `Singularity.toricResolutionOfLogRegularCharP`, `Singularity.toricResolution_of_charZero` | partial |
+| Theorem 12.1.3 | SG0V101203 | `Singularity.toricResolutionOfLogRegularCharP`, `Singularity.toricResolution_of_charP`, `Singularity.toricResolution_of_charZero` | partial |
 | Proposition 12.1.4 | SG0V101204 | `Singularity.HasGlobalRTrivialFrames.exists_isNormalizedBlowup_regular_charP` | proved |
 | Lemma 12.2.1 | SG0V101205 | `Singularity.OneBlowup.ideal_conductorSheaf`, `Singularity.OneBlowup.le_comap_conductorSheaf_iff`, `Singularity.OneBlowup.mem_support_conductorSheaf_iff`, `Singularity.OneBlowup.exists_pow_le_conductorSheaf` | proved |
 | Lemma 12.2.2 | SG0V101206 | `Singularity.IsNormalizedBlowup.exists_isBlowup_integralClosurePowSheaf` | proved |
@@ -333,7 +333,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Lemma 20.2.8 | SG0V10200G | `Singularity.Charts.IsTorusFlow.hasGroupLaw` | proved |
 | Lemma 20.2.9 | SG0V10200H | `Singularity.Charts.isGaussTuple_of_isGenericFlow` | proved |
 | Lemma 20.3.3 | SG0V10200M | `Singularity.Charts.IsStableAt.toricRefinement` | proved |
-| Lemma 20.3.7 | SG0V10200P | `Singularity.Charts.map_algebraMap_eq_of_nearIdentity`, `Singularity.map_eq_C_of_perfectRing` | proved |
+| Lemma 20.3.7 | SG0V10200P | `Singularity.Charts.IsNearIdentityEmbedding.map_algebraMap_eq`, `Singularity.map_eq_C_of_perfectRing` | proved |
 | Theorem 20.4.1 | SG0V10200Q | `Singularity.Charts.hasLMWith_gaussExtension` | proved |
 | Proposition 20.4.2 | SG0V101308 | `Singularity.Monomialization.hasLM_of_isTranscendenceBasis` | proved |
 | Proposition 20.4.3 | SG0V10200R | `Singularity.Charts.HasLMAtAllEmbeddings.image` | proved |
@@ -400,7 +400,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 8 | 13 | 11 | 2 | 0 | 0 | 0 |
 | 9 | 18 | 18 | 0 | 0 | 0 | 0 |
 | 10 | 14 | 14 | 0 | 0 | 0 | 0 |
-| 11 | 11 | 9 | 1 | 1 | 0 | 0 |
+| 11 | 11 | 10 | 1 | 0 | 0 | 0 |
 | 12 | 11 | 10 | 0 | 1 | 0 | 0 |
 | 13 | 23 | 21 | 0 | 2 | 0 | 0 |
 | 14 | 12 | 12 | 0 | 0 | 0 | 0 |
@@ -415,7 +415,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 23 | 15 | 14 | 1 | 0 | 0 | 0 |
 | 24 | 11 | 6 | 0 | 0 | 5 | 0 |
 | 25 | 3 | 1 | 2 | 0 | 0 | 0 |
-| all | 369 | 320 | 28 | 8 | 13 | 0 |
+| all | 369 | 321 | 28 | 7 | 13 | 0 |
 
 []{#v10-app-d-named-hypotheses}**Table D.1.3 (named hypotheses).**
 
