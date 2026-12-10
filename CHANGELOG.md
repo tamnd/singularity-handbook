@@ -4,6 +4,13 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.134] - 2026-12-10
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.149. No result of Volume 10 changes its state. Appendix D still counts 319 of the 369 results as proved, 29 as proved from named hypotheses, 8 as partial and 13 as stated.
+- Volume 9: Lean proves Corollary 9.41.5, parts 1 and 2, under (H0) and (H2) with no named hypothesis, from Theorem 9.41.4, whose Lean proof the book now cites. Corollary 13.7.7 and Volume 5, Corollary 2.2.3 no longer take the theorem of Knaf and Kuhlmann as a hypothesis, since Lean proves that theorem.
+
 ## [0.15.133] - 2026-12-10
 
 ### Changed
