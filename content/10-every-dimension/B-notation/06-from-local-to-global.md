@@ -19,7 +19,7 @@ The notation of Chapters 8 to 12. In Chapter 9 the setting is a boundary pair $(
 | strong resolution | a coherent ideal $J$ with $V(J) \subseteq B$ whose blowup $W$ is regular with $\sigma^{-1}(B)$ an snc divisor | Definition 8.1.3 |
 | $\mathrm{OB}_n(k)$ | the assertion that every pair of dimension at most $n$ over $k$ has a strong resolution | Definition 8.1.3 |
 | $\mathcal I_B$ | the ideal of $B$ with its reduced structure | Section 12.1 |
-| resolution | a proper $f \colon Y \to X$ with $Y$ regular that is an isomorphism over a dense open set containing $\operatorname{Reg}X$ | Definition 8.1.5 |
+| resolution | a proper $f \colon Y \to X$ with $Y$ regular that is an isomorphism over an open set $U$ containing $\operatorname{Reg}X$, with $f^{-1}(U)$ dense in $Y$ | Definition 8.1.5 |
 | $(Y, \pi)$ | a boundary pair: $Y$ normal and integral, $\pi$ a nonzero coherent ideal, and $Y \setminus V(\pi)$ regular | Definition 8.2.1 |
 | boundary ideal, boundary | $\pi$ and $V(\pi)$ for a boundary pair | Definition 8.2.1 |
 | affine model in $V$, centre | a finitely generated $k$-subalgebra $A \subseteq V$ with fraction field $K$, and the prime $\mathfrak m_V \cap A$ | Definitions 8.3.1, 13.1.3 and 20.1.1 |
