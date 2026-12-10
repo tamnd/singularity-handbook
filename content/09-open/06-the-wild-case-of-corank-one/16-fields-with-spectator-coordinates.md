@@ -287,13 +287,13 @@ This statement is not in Lean.
 
 **Problem 6.16.15 (pure ties).** Let $J = \{1\}$, so $\mathbb{F} = \mathbb{F}_0\langle y\rangle$ has one spectator coordinate with the weight $w$, and assume $\mathcal{S}(\mathbb{F}_0) = \mathbb{F}_0 \setminus \mathbb{F}_0^p$. Let $g, g' \in \mathbb{F}_0 \setminus \mathbb{F}_0^p$ with $d_0(g) = d_0(g') + pw$. Show that $g + g'y^p \in \mathcal{S}(\mathbb{F})$.
 
-Status: open.
+Status: solved by Theorem 7.14.1, part 2. The field $\mathbb{F} = \mathbb{F}_0\langle y\rangle$ is a rational complete field of rational rank $m_0 + 1$ of the analytic regime (Proposition 6.16.4, parts 1 and 3), and $g + g'y^p \notin \mathbb{F}^p$ by Lemma 6.16.7, as the text after Problem 6.16.16 shows. So (UP$_{m_0 + 1}$) puts $g + g'y^p$ in $\mathcal{S}(\mathbb{F})$. The hypothesis $\mathcal{S}(\mathbb{F}_0) = \mathbb{F}_0 \setminus \mathbb{F}_0^p$ is not needed. Theorem 7.14.1 is a result of this project with a complete written proof in this handbook. The proof is new, it is not yet in a journal, and no outside expert has read it. The problem was open when this section was written, and we keep its statement and the text after it as they were. Lean proves (UP$_m$) for each $m$ with no named hypothesis (`Singularity.T3StepByPthRootProof.stepByPthRootProblem_holds`, tamnd/singularity-lean#1035).
 
 This statement is not in Lean.
 
 **Problem 6.16.16 (mixed ties).** Let $J = \{1\}$, and assume $\mathcal{S}(\mathbb{F}_0) = \mathbb{F}_0 \setminus \mathbb{F}_0^p$. Let $g \in \mathbb{F}_0 \setminus \mathbb{F}_0^p$, $g' \in \mathbb{F}_0^\times$ and $n \in \mathbb{Z}$ with $p \nmid n$ and $d_0(g) = \nu(g') + nw$. Show that $g + g'y^n \in \mathcal{S}(\mathbb{F})$.
 
-Status: open.
+Status: solved by Theorem 7.14.1, part 2. The field $\mathbb{F} = \mathbb{F}_0\langle y\rangle$ is a rational complete field of rational rank $m_0 + 1$ of the analytic regime (Proposition 6.16.4, parts 1 and 3), and $g + g'y^n \notin \mathbb{F}^p$ by Lemma 6.16.7, as the text after this problem shows. So (UP$_{m_0 + 1}$) puts $g + g'y^n$ in $\mathcal{S}(\mathbb{F})$. The hypothesis $\mathcal{S}(\mathbb{F}_0) = \mathbb{F}_0 \setminus \mathbb{F}_0^p$ is not needed. Theorem 7.14.1 is a result of this project with a complete written proof in this handbook. The proof is new, it is not yet in a journal, and no outside expert has read it. The problem was open when this section was written, and we keep its statement and the text after it as they were. Lean proves (UP$_m$) for each $m$ with no named hypothesis (`Singularity.T3StepByPthRootProof.stepByPthRootProblem_holds`, tamnd/singularity-lean#1035).
 
 This statement is not in Lean.
 

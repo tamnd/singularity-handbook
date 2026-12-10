@@ -1161,7 +1161,7 @@ This statement is not in Lean.
 
 **Conjecture 7.11.65 (the statement (T$_m$)).** Let $m \ge 2$. The statement (T$_m$) is this. Let $\mathbb{F}_1$ be a rational complete field of rational rank $m - 1$ of the analytic regime in the open class with $\mathcal{G}(\mathbb{F}_1) = \mathbb{F}_1 \setminus \mathbb{F}_1^p$. Let $w \in \mathbb{R} \setminus \Gamma_1 \otimes \mathbb{Q}$, and let $\mathbb{F} = \mathbb{F}_1\langle y\rangle$ be the field of Definition 6.16.2 with $J = \{1\}$ and the weight $w$. Let $s \in \mathbb{F} \setminus \mathbb{F}^p$ be a finite sum $s = \sum_{a \in A}g_ay^a$ with $g_a \in \mathbb{F}_1$, $A(s) = A$ and $|A| \ge 2$. Then $s \in \mathcal{G}(\mathbb{F})$. The conjecture is that (T$_m$) holds for each $m \ge 3$.
 
-Status: an open conjecture. From A5, the statement (T$_m$) of Theorem A5.6.
+Status: proved for each $m \ge 2$ by Theorem 7.14.1, part 2. The field $\mathbb{F} = \mathbb{F}_1\langle y\rangle$ is a rational complete field of rational rank $m$ of the analytic regime (Proposition 6.16.4, parts 1 and 3), and (UP$_m$) gives $\mathcal{G}(\mathbb{F}) = \mathbb{F} \setminus \mathbb{F}^p$, so each $s$ of the statement lies in $\mathcal{G}(\mathbb{F})$. Theorem 7.14.1 is a result of this project with a complete written proof in this handbook. The proof is new, it is not yet in a journal, and no outside expert has read it. The conjecture was open when this section was written, and we keep its statement as it was. It comes from A5, the statement (T$_m$) of Theorem A5.6. Lean proves (UP$_m$) for each $m$ with no named hypothesis (`Singularity.T3StepByPthRootProof.stepByPthRootProblem_holds`, tamnd/singularity-lean#1035).
 
 This statement is not in Lean.
 

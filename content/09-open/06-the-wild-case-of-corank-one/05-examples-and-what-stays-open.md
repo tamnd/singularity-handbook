@@ -93,7 +93,7 @@ So in Lemma 6.1.3 the lower bound $d = s$ holds for the fields of dense type. Th
 
 **Question 6.5.5 (the fields that are not of dense type).** Let $(F, \nu)$ be in the Setting with $m \ge 3$ and $s < m$, and assume that $F$ is not of dense type: for no $x$ and $S$ with condition (a) is $\hat F$ finite over $P_{x,S}$. Does M($F$) hold? A sub-case is the *transcendental type*, where $\hat F$ is transcendental over each such $P_{x,S}$.
 
-Status: open in general. Theorem 6.6.7 gives HR($F$), and Corollary 6.6.8 gives M($F$), for the fields of this kind with $d = s$, where $[\hat F : \hat F^p] = p^d$. These are claims with a written proof. Theorem 6.8.3 gives HR($F$) and M($F$) for the fields with $d \le m$. The fields with $d = m + 1$ stay open (Section 6.8).
+Status: answered with yes by Theorem 7.14.1, part 1, which gives M($F$) for each $(F, \nu)$ in the Setting with $s < m$. Theorem 7.14.1 is a result of this project with a complete written proof in this handbook. The proof is new, it is not yet in a journal, and no outside expert has read it. The question was open when this section was written, and we keep its statement as it was. Before Theorem 7.14.1, Theorem 6.6.7 gave HR($F$), and Corollary 6.6.8 gave M($F$), for the fields of this kind with $d = s$, where $[\hat F : \hat F^p] = p^d$, as claims with a written proof, and Theorem 6.8.3 gave HR($F$) and M($F$) for the fields with $d \le m$. The Lean form of M for these fields is proved with no named hypothesis (`Singularity.T3Main.propertyMWildCorankOne_holds`, tamnd/singularity-lean#1065).
 
 This statement is not in Lean.
 

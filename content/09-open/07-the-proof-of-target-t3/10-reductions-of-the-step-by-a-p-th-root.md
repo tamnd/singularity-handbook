@@ -781,7 +781,7 @@ This statement is not in Lean.
 
 **Conjecture 7.10.55 (orthogonality is enough when $\Gamma = p\Gamma$).** Let $\Gamma = p\Gamma$. For each ORCS $\zeta$, each class $C$ and each $\lambda \in k^C \setminus 0$, the element $g_\lambda$ of Theorem 7.10.50 is good.
 
-Status: an open conjecture. From R5. Its evidence holds only where (UP) is already known.
+Status: proved by Theorem 7.14.1, part 2, with Theorem 7.10.50, part 1. Theorem 7.14.1, part 2, proves (UP$_m$), so $\mathcal{G} = \mathbb{F} \setminus \mathbb{F}^p$, and by Theorem 7.10.50, part 1, this gives $g_\lambda \in \mathcal{G}$ for each class $C$ and each $\lambda \in k^C \setminus 0$. Theorem 7.10.50 is a claim with a written proof, checked by one referee. Theorem 7.14.1 is a result of this project with a complete written proof in this handbook. The proof is new, it is not yet in a journal, and no outside expert has read it. The conjecture was open when this section was written, and we keep its statement as it was. It comes from R5. Lean proves (UP$_m$) for each $m$ with no named hypothesis (`Singularity.T3StepByPthRootProof.stepByPthRootProblem_holds`, tamnd/singularity-lean#1035).
 
 This statement is not in Lean.
 
@@ -896,7 +896,7 @@ This statement is not in Lean.
 
 **Problem 7.10.70 (the step from LU to HR).** Let $R$ and $c$ be as in Proposition 7.7.22, and assume LU on $L_c$. Prove HR($L_c$), or M($L_c$), or find a good ring of $L_c$. A solution, together with LU on each $L_c$, gives (UP$_m$) by Proposition 7.7.22, part 1, and Theorem 7.5.36. No published method gives this step for a non-Abhyankar valuation, and $\nu$ on $L_c$ is never Abhyankar (Lemma 7.10.1, part 2).
 
-Status: open. From R1.
+Status: solved by Theorem 7.14.1, part 2, with Proposition 7.7.22. Theorem 7.14.1, part 2, proves (UP$_m$). So HR($L_c$) holds for each $R$ and $c$ by Proposition 7.7.22, part 1, and M($L_c$) and local uniformization on $L_c$ hold by part 3 of that proposition. The hypothesis of local uniformization on $L_c$ is not needed. Proposition 7.7.22 is a claim with a written proof. Theorem 7.14.1 is a result of this project with a complete written proof in this handbook. The proof is new, it is not yet in a journal, and no outside expert has read it. The problem was open when this section was written, and we keep its statement as it was. It comes from R1.
 
 This statement is not in Lean.
 
