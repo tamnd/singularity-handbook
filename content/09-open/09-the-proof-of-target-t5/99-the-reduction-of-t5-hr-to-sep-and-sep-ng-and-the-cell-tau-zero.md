@@ -279,7 +279,7 @@ The two theorems together reduce all of Target T5-HR to the two separable statem
 
 Status: a result of this project from the hr research notes, checked by the referee report on them. It is relative as Theorems 9.99.7 and 9.99.13 are, and also to Section 9.10 through Theorem 9.51.2, case (i), for the cell $\lambda_1 < \infty = \lambda_2$. The proof has not had an outside reading.
 
-This statement is not in Lean.
+This statement is not in Lean. Lean has a form of the direction from (b) to (a), in which (SEP-NG) at $\tau = 1$ is Theorem 9.112.9 and so is not a hypothesis: `Singularity.T5PerfectDensity.targetT5HR_of_sep_of_closureCoordinateIn` gives Target T5-HR from (SEP), (SEP-NG)$_{\tau=2}$ and the named statement `ClosureCoordinateIn p`, and with the open statements of T5-R `Singularity.T5PerfectDensity.targetT5_of_sep_of_closureCoordinateIn` gives Target T5.
 
 *Proof.* (b) and (c) are equivalent by Theorem 9.99.7, for $\tau_0 = 1$ and $\tau_0 = 2$.
 
