@@ -34,7 +34,7 @@ Node: SG0V10150B · Lean: `Singularity.Monomialization.IsPowerApproximant`
 
 Node: SG0V10150C · Lean: `Singularity.Monomialization.IsMinimalPowerApproximation`
 
-A level $0$ approximant at radius $\rho$ is an element $a \in E$ with $|U - a| < \rho$. If $\rho \le \mathrm{dist}(U, E)$, there is none, and a minimal power approximation has $j \ge 1$. Level $0$ occurs when the radius is the distance of a smaller field: for a Krasner pair $(a, 0)$ of Section 15.4, $a$ is a level $0$ approximant over $l(a)$ at radius $\delta = \mathrm{dist}(U, l)$. Level $j$ approximants are level $j + 1$ approximants, since $|U^{pq} - a^p| = |U^q - a|^p < \rho^{pq}$; so the level of a minimal power approximation is the least level that occurs.
+A level $0$ approximant at radius $\rho$ is an element $a \in E$ with $|U - a| < \rho$. If $\rho \le \mathrm{dist}(U, E)$, there is none, and a minimal power approximation has $j \ge 1$. Level $0$ occurs when the radius is the distance of a smaller field: for a Krasner pair $(a, 0)$ of Section 15.4, $a$ is a level $0$ approximant over $l(a)$ at radius $\delta = \mathrm{dist}(U, l)$. If $a$ is a level $j$ approximant, then $a^p$ is a level $j + 1$ approximant, since $|U^{pq} - a^p| = |U^q - a|^p < \rho^{pq}$; so the level of a minimal power approximation is the least level that occurs.
 
 In Example 15.3.8, $(x, 1)$ is a minimal power approximation of $U = x^{1/p}(1 + f)$ over $k(x)$: $|U^p - x| < |x|$, and there is no level $0$ approximant because $\rho$ is the distance. For a non-example, $(x^p, 2)$ is a level $2$ approximant there, since $|U^{p^2} - x^p| = |U^p - x|^p$, but it is not minimal.
 
