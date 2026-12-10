@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.152] - 2026-12-11
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.171 (map tamnd/singularity#699, handbook #2062). Section 21.3 states hypothesis (H5''), polynomial models of the formal flows, with the counterexample that shows it is needed, and records the case of corank 0 of Statement C as proved over a perfect field for configurations with polynomial models, given tightness in corank 0 and the base integrality, which remain open. In Section 19.3 the initial model is stated over a perfect field of prime characteristic, the polydisc hulls are restated after base change to a big isometric extension with no hull of the whole field, and the text records the group law and isometry bound of a lift, the defect bound, three facts on additive polynomials toward wound transporters, and the slice density and Teichmüller section of the coefficient field. In Section 16.5 the second claim after Statement 16.5.6 is proved and so is the new state of the fourth; in Section 16.6 the primitive element of the exchanged field is proved; Section 11.1 records the lift of flows to a normalized blowup. Appendix D still counts 320 of the 369 results as proved, 28 as proved from named hypotheses, 8 as partial and 13 as stated.
+
 ## [0.15.151] - 2026-12-11
 
 ### Changed
