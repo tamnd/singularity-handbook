@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.125] - 2026-12-10
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.140. Appendix A.3.2 is proved in characteristic p for schemes of finite type over an F-finite field, in the form with an open neighbourhood of the point, so it is partial in Lean and no longer a hypothesis of any result. A.3.1(b) and part 2 of Theorem 6.3.5 are proved in the same setting; the general openness of the log regular locus stays highlighted as having no complete published proof. Proposition 9.1.2 and Proposition 9.4.2 are now proved, and Table D.1.3 lists Proposition 9.1.2(c) in its general form. Notes record regularity off the boundary in characteristic p, the Rees algebra form of the blowup for Theorem 6.4.5(3), and the face maps of the log fan for Theorem 12.1.3. Appendix D now counts 305 results proved, 41 proved from named hypotheses, 8 partial and 15 stated.
+
 ## [0.15.124] - 2026-12-10
 
 ### Changed
