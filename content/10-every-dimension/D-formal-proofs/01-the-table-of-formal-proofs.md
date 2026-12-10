@@ -17,7 +17,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Result | Node | Lean | State |
 |---|---|---|---|
 | Proposition 1.1.5 | SG00000022 | `Singularity.Algebra.isRegularLocalRing_iff_isIntegrallyClosed` | proved |
-| Theorem 1.1.6 | SG0V100102 | `Singularity.Curves.isResolution_reducedNormalizationHom_of_isExcellent` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
+| Theorem 1.1.6 | SG0V100102 | `Singularity.Curves.isResolution_reducedNormalizationHom_of_isExcellent` | proved |
 | Proposition 1.2.8 | SG0V100107 | `Singularity.IsStrongResolution.proper`, `Singularity.IsBlowup.isIso_restrict_supportCompl`, `Singularity.IsBlowup.dense_preimage_supportCompl`, `Singularity.IsStrongResolution.support_eq_compl_regularLocus`, `Singularity.IsStrongResolution.isResolution`, `Singularity.IsStrongResolution.exists_isSncDivisor_preimage_singularLocus` | proved |
 | Proposition 1.2.10 | SG0V100108 | `Singularity.OneBlowup.exists_eq_unit_mul_prod_pow_of_radical_eq` | proved |
 | Proposition 1.3.3 | SG0V10010C | `Singularity.maximalContact_of_charZero` | proved |
@@ -390,7 +390,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 
 | Chapter | Results | proved | proved from named hypotheses | partial | stated | missing |
 |---|---|---|---|---|---|---|
-| 1 | 18 | 7 | 4 | 1 | 6 | 0 |
+| 1 | 18 | 8 | 3 | 1 | 6 | 0 |
 | 2 | 4 | 4 | 0 | 0 | 0 | 0 |
 | 3 | 22 | 22 | 0 | 0 | 0 | 0 |
 | 4 | 22 | 22 | 0 | 0 | 0 | 0 |
@@ -415,31 +415,30 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 23 | 15 | 13 | 2 | 0 | 0 | 0 |
 | 24 | 11 | 6 | 0 | 0 | 5 | 0 |
 | 25 | 3 | 1 | 2 | 0 | 0 | 0 |
-| all | 369 | 302 | 43 | 9 | 15 | 0 |
+| all | 369 | 303 | 42 | 9 | 15 | 0 |
 
 []{#v10-app-d-named-hypotheses}**Table D.1.3 (named hypotheses).**
 
 | Result | Hypotheses |
 |---|---|
-| Theorem 1.1.6 | A.1.19 |
-| Theorem 1.6.4 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Proposition 9.1.2, Theorem 12.1.3 |
-| Corollary 1.6.5 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Proposition 9.1.2, Theorem 12.1.3 |
-| Theorem 1.6.6 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Proposition 9.1.2, Theorem 12.1.3 |
+| Theorem 1.6.4 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Proposition 9.1.2(c), Theorem 12.1.3 for integral schemes of finite type over an F-finite field of characteristic p |
+| Corollary 1.6.5 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Proposition 9.1.2(c), Theorem 12.1.3 for integral schemes of finite type over an F-finite field of characteristic p |
+| Theorem 1.6.6 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Proposition 9.1.2(c), Theorem 12.1.3 for integral schemes of finite type over an F-finite field of characteristic p |
 | Proposition 6.2.9 | Theorem 6.2.4 |
 | Proposition 6.2.10 | Theorem 6.2.4 |
 | Proposition 6.2.11 | A.2.3 |
 | Proposition 8.2.2 | A.2.3 |
 | Theorem 8.5.1 | Statement P (open), Theorem 12.3.1 |
-| Corollary 8.5.2 | A.3.2, Proposition 9.1.2, Theorem 12.1.3, Statement M (open), Statement F (open), Statement C (open), Statement P (open) |
-| Proposition 9.3.3 | Proposition 9.1.2 |
-| Proposition 9.3.5 | A.3.2, Proposition 9.1.2 |
-| Proposition 9.3.7 | Proposition 9.1.2, A.3.2 |
-| Proposition 9.3.8 | A.3.2, Proposition 9.1.2 |
+| Corollary 8.5.2 | A.3.2, Proposition 9.1.2(c), Theorem 12.1.3 for integral schemes of finite type over an F-finite field of characteristic p, Statement M (open), Statement F (open), Statement C (open), Statement P (open) |
+| Proposition 9.3.3 | Proposition 9.1.2(c) |
+| Proposition 9.3.5 | A.3.2, Proposition 9.1.2(c) |
+| Proposition 9.3.7 | Proposition 9.1.2(c), A.3.2 |
+| Proposition 9.3.8 | A.3.2, Proposition 9.1.2(c) |
 | Proposition 9.4.2 | A.3.2 |
 | Theorem 11.2.4 | Statement P (open) |
 | Proposition 12.1.4 | Theorem 12.1.3 |
-| Theorem 12.3.1 | A.3.2, Proposition 9.1.2, Theorem 12.1.3 |
-| Lemma 12.3.2 | A.3.2, Proposition 9.1.2 |
+| Theorem 12.3.1 | A.3.2, Proposition 9.1.2(c), Theorem 12.1.3 for integral schemes of finite type over an F-finite field of characteristic p |
+| Lemma 12.3.2 | A.3.2, Proposition 9.1.2(c) |
 | Corollary 17.2.14 | A.7.1, A.7.2, A.7.3 |
 | Theorem 17.3.2 | Statement 16.5.6 (open), Statement 16.6.4 (open) |
 | Theorem 17.4.1 | Statement 16.5.6 (open), Statement 16.6.4 (open) |
@@ -450,17 +449,17 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 20.4.5 | Statement 16.5.6 (open), Statement 16.6.4 (open), Statement 17.2.9 (open) |
 | Corollary 21.1.5 | Statement C (open) |
 | Lemma 21.1.7 | Proposition 20.2.4 |
-| Theorem 22.1.1 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Proposition 9.1.2, Theorem 12.1.3 |
-| Theorem 22.1.3 | Statement 16.5.6 (open), Statement 16.6.4 (open), Statement 17.2.9 (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Proposition 9.1.2, Theorem 12.1.3 |
-| Theorem 22.1.4 | Statement 16.5.6 (open), Statement 16.6.4 (open), Statement 17.2.9 (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Proposition 9.1.2, Theorem 12.1.3 |
-| Corollary 22.2.1 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Proposition 9.1.2, Theorem 12.1.3 |
-| Corollary 22.2.2 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Proposition 9.1.2, Theorem 12.1.3 |
-| Corollary 22.2.3 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Proposition 9.1.2, Theorem 12.1.3 |
-| Corollary 22.2.5 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Proposition 9.1.2, Theorem 12.1.3 |
+| Theorem 22.1.1 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Proposition 9.1.2(c), Theorem 12.1.3 for integral schemes of finite type over an F-finite field of characteristic p |
+| Theorem 22.1.3 | Statement 16.5.6 (open), Statement 16.6.4 (open), Statement 17.2.9 (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Proposition 9.1.2(c), Theorem 12.1.3 for integral schemes of finite type over an F-finite field of characteristic p |
+| Theorem 22.1.4 | Statement 16.5.6 (open), Statement 16.6.4 (open), Statement 17.2.9 (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Proposition 9.1.2(c), Theorem 12.1.3 for integral schemes of finite type over an F-finite field of characteristic p |
+| Corollary 22.2.1 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Proposition 9.1.2(c), Theorem 12.1.3 for integral schemes of finite type over an F-finite field of characteristic p |
+| Corollary 22.2.2 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Proposition 9.1.2(c), Theorem 12.1.3 for integral schemes of finite type over an F-finite field of characteristic p |
+| Corollary 22.2.3 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Proposition 9.1.2(c), Theorem 12.1.3 for integral schemes of finite type over an F-finite field of characteristic p |
+| Corollary 22.2.5 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Proposition 9.1.2(c), Theorem 12.1.3 for integral schemes of finite type over an F-finite field of characteristic p |
 | Proposition 22.3.2 | A.7.1 |
 | Proposition 22.3.4 | A.7.1 |
 | Corollary 22.3.5 | A.7.1 |
-| Theorem 23.2.2 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Proposition 9.1.2, Theorem 12.1.3 |
+| Theorem 23.2.2 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Proposition 9.1.2(c), Theorem 12.1.3 for integral schemes of finite type over an F-finite field of characteristic p |
 | Proposition 23.3.5 | A.6.8, A.6.9 |
-| Corollary 25.1.1 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Proposition 9.1.2, Theorem 12.1.3 |
-| Corollary 25.1.2 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Proposition 9.1.2, Theorem 12.1.3 |
+| Corollary 25.1.1 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Proposition 9.1.2(c), Theorem 12.1.3 for integral schemes of finite type over an F-finite field of characteristic p |
+| Corollary 25.1.2 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), A.3.2, Proposition 9.1.2(c), Theorem 12.1.3 for integral schemes of finite type over an F-finite field of characteristic p |
