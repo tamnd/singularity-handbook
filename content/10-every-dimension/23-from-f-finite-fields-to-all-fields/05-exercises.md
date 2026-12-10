@@ -20,7 +20,7 @@ The label after the number says what kind of exercise it is: *check* exercises v
 
 **Exercise 23.5.3 (check).** Let $K/k$ be a separable extension. Show that $\operatorname{pdeg}k \le \operatorname{pdeg}K$, so that a separably placed subfield of an F-finite field is F-finite. Show by an example that an F-finite field can have a subfield of infinite $p$-degree.
 
-*Hint.* A $p$-basis of $k$ is $p$-independent in $K$ (Theorem 3.2.7) and extends to a $p$-basis of $K$. For the example, take the perfect closure of $\mathbb F_p(t_1, t_2, \dots)$, which has $p$-degree $0$.
+*Hint.* A $p$-basis of $k$ is $p$-independent in $K$ (Theorem 3.2.7) and extends to a $p$-basis of $K$. For the example, the perfect closure of $\mathbb F_p(t_1, t_2, \dots)$ has $p$-degree $0$, so it is F-finite, and its subfield $\mathbb F_p(t_1, t_2, \dots)$ has infinite $p$-degree.
 
 **Exercise 23.5.4 (computation).** Let $p = 2$ and $y = \sum_{m \ge 0}s^{2^m + m} \in \mathbb F_2[[s]]$. With the operators $C_0, C_1$ of Worked example 23.1.8, compute the first three nonzero terms of $C_0(y)$, $C_1(y)$ and $C_{(0,1)}(y) = C_0(C_1(y))$.
 

@@ -89,7 +89,7 @@ and $t_1^2 + s\,a_1^2$ is the displayed series for $a_0$. Now run Step 3 once. L
 
 ### Descent fails
 
-Theorem 23.3.3 shows that the hypothesis of Theorem 23.2.2 fails for $K = \mathbb F_p(t_1, t_2, \dots)((s))$. It does not yet show that the conclusion of Proposition 23.1.3 together with Theorem 23.1.4 fails for some scheme: a particular scheme might be defined over an F-finite separably placed subfield even though the coefficients of a chosen set of equations are not. The next proposition gives a smooth projective scheme of dimension $1$ over $K$, the disjoint union of two elliptic curves, for which no such subfield exists. Its proof uses the $j$-invariant of elliptic curves, which we take from [Sil09].
+Theorem 23.3.3 shows that the hypothesis of Theorem 23.2.2 fails for $K = \mathbb F_p(t_1, t_2, \dots)((s))$. It does not yet show that the conclusion of Proposition 23.1.3 together with Theorem 23.1.4 fails for some scheme: a particular scheme might be defined over an F-finite separably placed subfield even though the coefficients of a chosen set of equations are not. The next proposition gives a smooth projective scheme of dimension $1$ over $K$, the disjoint union of two elliptic curves, for which no such subfield exists. Its proof uses facts on elliptic curves and their $j$-invariants from [Sil09] and [Har], collected in A.6.8 and A.6.9. [The book cites these facts without proof, and the proposition rests on them.]{.unproved latex-cmd="hbwarn"}
 
 For an element $j \ne 0, 1728$ of a field $F$ let $W(j)$ be the plane projective cubic over $F$ with affine equation
 $$y^2 + xy = x^3 - \frac{36}{j - 1728}x - \frac{1}{j - 1728}.$$
@@ -135,7 +135,7 @@ Lean: the equivalence, with A.6.3 proved for schemes locally of finite type, `Si
 
 *Proof.* The "only if" direction is clear. For "if", by Proposition 23.3.2(d) it suffices to prove $\mathrm{Res}_n(E)$ for every own-hull field $E$. If $[E : E^p] = \infty$ this is the assumption. Otherwise $E$ is F-finite and $\mathrm{Res}_n(E)$ is the hypothesis of the theorem. The last sentence is Theorem 23.3.3(c). $\square$
 
-By Theorem 1.6.4(2), which is Theorem 22.1.1(2), the hypothesis of Theorem 23.3.7 holds if Statements $\mathrm M_n(k)$, $\mathrm F_n(k)$, $\mathrm C_n(k)$ and $\mathrm P_n(k)$ hold and Question 8.4.3 has a positive answer for every F-finite field $k$. So under these hypotheses, resolution by one blowup over all fields of characteristic $p$ in dimension at most $n$ is equivalent to resolution over the countable own-hull fields of infinite $p$-degree. This is the sense in which the book proves its main theorem over every field of class (FU) and not over every field.
+By Theorem 1.6.4(2), which is Theorem 22.1.1(2), the hypothesis of Theorem 23.3.7 holds if [Statements $\mathrm M_n(k)$, $\mathrm F_n(k)$, $\mathrm C_n(k)$ and $\mathrm P_n(k)$ hold and Question 8.4.3 has a positive answer for every F-finite field $k$]{.unproved latex-cmd="hbwarn"}. So under these hypotheses, resolution by one blowup over all fields of characteristic $p$ in dimension at most $n$ is equivalent to resolution over the countable own-hull fields of infinite $p$-degree. This is the sense in which the main theorem of the book, with its hypotheses, reaches every field of class (FU) and not every field.
 
 **Question 23.3.8 (resolution over own-hull fields of infinite $p$-degree).** Let $K$ be an own-hull field of characteristic $p$ with $[K : K^p] = \infty$, for instance $C_K(\{s, a_0\})$ of Theorem 23.3.3, and let $n \ge 2$. Does $\mathrm{Res}_n(K)$ hold?
 
