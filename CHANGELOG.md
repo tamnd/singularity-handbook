@@ -4,6 +4,16 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.136] - 2026-12-10
+
+### Changed
+
+- This edition follows two releases of singularity-lean, v0.11.151 and v0.11.152.
+- Volume 10: Theorem 6.2.4 cites `Singularity.exists_isNormalizedBlowup_of_isQuasiExcellent` for its consequence for normalized blowups and stays partial for clause 2. Result A.3.2 is proved in every characteristic, `Singularity.katoChartNear`, so the characteristic p caveats leave 9.3.5 to 9.3.8, 11.3.2, 12.1.3 and 12.3.1. Theorems 12.1.3 and 6.5.6 give their log fan forms from any fan, since every cone complex has regular exponents. Appendix D still counts 319 of the 369 results as proved, 29 as proved from named hypotheses, 8 as partial and 13 as stated.
+- Volume 9: the corollaries of Targets T1, T3, T5 and T7 that singularity-lean v0.11.152 proves with no named hypothesis are cited where their statements are, and the Lean lines of Sections 9.71 and 9.112 now say that Lean proves `ClosureFormFails`, `PerfectDensityOfClosure` and `SeparableNoGoodPairTauOne`. Target T7 stays open.
+- Volume 9: sixteen Status lines that Theorem 7.14.1 settles are brought up to date (3.50.20, 6.5.5, 6.8.16, 6.12.17, 6.16.15, 6.16.16, 6.22.24, 6.27.14, 6.31.17, 6.32.26, 6.32.28, 7.6.32, 7.10.55, 7.10.70, 7.11.65 and 11.12.8), with no change of status in the map.
+- Records: the Lean record of the map is the main export of singularity-lean v0.11.152, with the names of `formalization.yaml` outside the main line recorded without types.
+
 ## [0.15.135] - 2026-12-10
 
 ### Changed
