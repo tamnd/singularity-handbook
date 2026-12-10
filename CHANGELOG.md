@@ -4,6 +4,13 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.140] - 2026-12-10
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.156. In Lean, Propositions 22.3.2 and 22.3.4 and Corollary 22.3.5, and the forms for $n = 2$ of Theorems 22.1.1, 22.1.3 and 22.1.4, now take local uniformization in transcendence degree $2$ (Volume 5, Proposition 3.1.2, for all valuations or only for the hard ones) in place of the resolution of surfaces, A.7.1, which implies it, so they stay proved modulo A.7.1. Part (b) of Corollary 17.2.14 no longer takes A.7.1, only A.7.3 and A.7.2(b). Example 18.4.8 is recorded in parts: the thickness and the three derivation bounds are proved in Lean, and the constant of the bound for $\partial_x$ and the claim that the valuation is not Abhyankar are not. Definition 20.3.6 gets a Lean paragraph. Appendix D still counts 319 of the 369 results as proved, 29 as proved from named hypotheses, 8 as partial and 13 as stated.
+- Volume 10, Chapters 18 to 22: a quality pass of the text and the Lean paragraphs. Section 21.3 states that $\rho_A > 1$, Question 21.3.3 claims about torus flows only what Proposition 21.2.1 proves, the note on Temkin speaks of smooth group actions, Question 19.3.6 assumes that $k$ is F-finite, and a remark explains Step 2 of Proposition 22.3.4 in Lean.
+
 ## [0.15.139] - 2026-12-10
 
 ### Changed
