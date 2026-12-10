@@ -111,13 +111,13 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Theorem 6.2.8 | SG0V10060G | `Singularity.IsNormalizedBlowup.reesValuations` | proved |
 | Proposition 6.2.9 | SG0V10060H | `Singularity.Algebra.normalizedChart_eq_integralClosure`, `Singularity.IsBlowup.isNormalizedBlowup_of_integralClosurePow_le`, `Singularity.IsBlowup.isNormalizedBlowup_of_integralClosurePow_le_of_isDomain`, `Singularity.IsNormalizedBlowup.comap_integralClosurePowSheaf_eq_pow`, `Singularity.IsNormalizedBlowup.exists_isBlowup_integralClosurePowSheaf_of_isQuasiExcellent` | proved |
 | Proposition 6.2.10 | SG0V10060J | `Singularity.IsNormalizedBlowup.isIso_c_of_isDomain`, `Singularity.IsNormalizedBlowup.exists_isNormalizedBlowup_comp_of_isQuasiExcellent`, `Singularity.IsNormalizedBlowup.exists_map_stalkIdeal_eq_pow_mul_of_isIntegral_open`, `Singularity.IsNormalizedBlowup.comp_of_comap_eq_of_isDomain` | proved |
-| Proposition 6.2.11 | SG0V10060K | `Singularity.isBlowup_spec_subalgebra`, `Singularity.isBlowup_spec_integralClosure`, `Singularity.isInteger_smul_of_mem_comap_span`, `Singularity.isDomain_and_isIntegrallyClosed_localization_iff`, `Singularity.IsNormalization.exists_isBlowup` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
+| Proposition 6.2.11 | SG0V10060K | `Singularity.isBlowup_spec_subalgebra`, `Singularity.isBlowup_spec_integralClosure`, `Singularity.isInteger_smul_of_mem_comap_span`, `Singularity.isDomain_and_isIntegrallyClosed_localization_iff`, `Singularity.IsNormalization.exists_isBlowup` | proved |
 | Proposition 6.3.4 | SG0V10060P | `Singularity.exists_logChart_free_of_span_eq_maximalIdeal`, `Singularity.LogChart.isRegularLocalRing_of_free`, `Singularity.LogChart.span_freeMono_sup_eq_maximalIdeal`, `Singularity.LogChart.radical_eq_span_prod_freeMono`, `Singularity.exists_logChart_free_iff` | proved |
 | Theorem 6.3.5 | SG0V10060Q | `Singularity.IsLogRegular.isDomain_isIntegrallyClosed_isCohenMacaulay`, `Singularity.IsLogRegular.isDomain_isIntegrallyClosed_isCohenMacaulay_of_charZero`, `Singularity.katoLogRegularLocusOpen` | partial |
 | Proposition 6.3.6 | SG0V10060R | `Singularity.OneBlowup.isMonomialIn_of_le_radical` | proved |
 | Proposition 6.3.7 | SG0V10060S | `Singularity.IsSncDivisor.stalkIdeal_componentIdeal_of_isStratumPoint`, `Singularity.IsSncDivisor.isRegularScheme_isSncDivisor_of_isBlowup`, `Singularity.IsSncDivisor.isMonomialIn_pullbackIdealAt`, `Singularity.IsSncDivisor.exists_isStratumBlowupSeq_isInvertibleInverseImage` | proved |
 | Proposition 6.4.4 | SG0V10060X | `Singularity.Fan.toricBasicProperties_ring`, `Singularity.Fan.toricBasicProperties`, `Singularity.Fan.exists_logChart_boundary_of_isCompl` | proved |
-| Theorem 6.4.5 | SG0V10060Y | `Singularity.starSubdivisionIsFan`, `Singularity.Toric.exists_mem_le_of_subdivides`, `Singularity.Fan.subdivisionMorphism`, `Singularity.Toric.setOf_starSubdivision_le_of_notMem`, `Singularity.Toric.setOf_starSubdivision_le_of_mem`, `Singularity.Toric.exists_starHeight_eq_dotProduct`, `Singularity.Toric.IsFacet`, `Singularity.Toric.setOf_starSubdivision_le_of_mem_eq_facets`, `Singularity.Toric.starHeight_eq_div_of_isFace`, `Singularity.Toric.exists_isFacet_of_isFace`, `Singularity.Fan.isProper_subdivisionMorphism`, `Singularity.Fan.preimage_opensRange_ι_eq_iSup`, `Singularity.Fan.birational_subdivisionMorphism`, `Singularity.Fan.isIso_morphismRestrict`, `Singularity.Fan.preimage_torus`, `Singularity.IsReesBlowup`, `Singularity.Fan.isReesBlowup_orbitIdealSheaf_starSubdivision`, `Singularity.Fan.isReesBlowupChart_ι_orbitIdealSheaf`, `Singularity.Fan.isReesBlowupChart_ι`, `Singularity.Toric.exists_iso_blowupScheme_monomialIdeal`, `Singularity.Toric.exists_iso_blowupScheme_top`, `Singularity.Toric.exists_iso_blowupScheme_orbitIdeal`, `Singularity.IsReesBlowup.isBlowup`, `Singularity.Fan.isBlowup_orbitIdealSheaf_starSubdivision`, `Singularity.Toric.blowupMonomialIdealIso` | partial |
+| Theorem 6.4.5 | SG0V10060Y | `Singularity.Fan.subdivisionTheorem` | proved |
 | Proposition 6.4.6 | SG0V10060Z | `Singularity.Toric.mem_integralClosure_monomialIdeal_iff`, `Singularity.Toric.isNormalizedBlowup_toricMorphism_monomialIdeal`, `Singularity.Toric.blowupMonomialIdealIso`, `Singularity.Toric.planeBlowupIso` | proved |
 | Theorem 6.5.3 | SG0V100612 | `Singularity.RegularSubdivisionExists`, `Singularity.regularSubdivisionExists` | proved |
 | Corollary 6.5.4 | SG0V100613 | `Singularity.Fan.regularSubdivision_resolution`, `Singularity.Fan.exists_isNormalizedBlowup_supportIdealSheaf`, `Singularity.Fan.starSequence_resolution` | proved |
@@ -153,7 +153,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Corollary 8.1.6 | SG0V100806 | `Singularity.OneBlowupInDim.exists_resolution` | proved |
 | Corollary 8.1.7 | SG0V100807 | `Singularity.OneBlowupInDim.exists_monomialPrincipalization` | proved |
 | Proposition 8.1.10 | SG0V100808 | `Singularity.NormalOneBlowupInDim.oneBlowupInDim` | proved |
-| Proposition 8.2.2 | SG0V10080A | `Singularity.trivialFrame_pair` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
+| Proposition 8.2.2 | SG0V10080A | `Singularity.trivialFrame_pair` | proved |
 | Lemma 8.2.4 | SG0V10080B | `Singularity.IsBoundaryPair.blowup`, `Singularity.IsBlowup.isRegularScheme_iff`, `Singularity.IsBoundaryPair.exists_linkPoint_centre` | proved |
 | Lemma 8.4.4 | SG0V10080K | `Singularity.LinkFrame.torusValuation_gauss` | proved |
 | Lemma 8.4.5 | SG0V10080M | `Singularity.LinkFrame.levelFibre_eq_singleton` | proved |
@@ -395,9 +395,9 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 3 | 22 | 22 | 0 | 0 | 0 | 0 |
 | 4 | 22 | 22 | 0 | 0 | 0 | 0 |
 | 5 | 15 | 15 | 0 | 0 | 0 | 0 |
-| 6 | 27 | 21 | 1 | 4 | 1 | 0 |
+| 6 | 27 | 23 | 0 | 3 | 1 | 0 |
 | 7 | 24 | 23 | 0 | 0 | 1 | 0 |
-| 8 | 13 | 10 | 3 | 0 | 0 | 0 |
+| 8 | 13 | 11 | 2 | 0 | 0 | 0 |
 | 9 | 18 | 18 | 0 | 0 | 0 | 0 |
 | 10 | 14 | 14 | 0 | 0 | 0 | 0 |
 | 11 | 11 | 9 | 1 | 1 | 0 | 0 |
@@ -415,7 +415,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 23 | 15 | 13 | 2 | 0 | 0 | 0 |
 | 24 | 11 | 6 | 0 | 0 | 5 | 0 |
 | 25 | 3 | 1 | 2 | 0 | 0 | 0 |
-| all | 369 | 316 | 31 | 9 | 13 | 0 |
+| all | 369 | 319 | 29 | 8 | 13 | 0 |
 
 []{#v10-app-d-named-hypotheses}**Table D.1.3 (named hypotheses).**
 
@@ -424,8 +424,6 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Theorem 1.6.4 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open) |
 | Corollary 1.6.5 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open) |
 | Theorem 1.6.6 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open) |
-| Proposition 6.2.11 | A.2.3 |
-| Proposition 8.2.2 | A.2.3 |
 | Theorem 8.5.1 | Statement P (open) |
 | Corollary 8.5.2 | Statement M (open), Statement F (open), Statement C (open), Statement P (open) |
 | Theorem 11.2.4 | Statement P (open) |

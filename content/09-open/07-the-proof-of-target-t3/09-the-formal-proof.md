@@ -169,7 +169,7 @@ Lean: `Singularity.T3Assembly.hasPropertyM_of_le_henselization` (part 1) and `Si
 
 Status: proved in Lean from the named hypothesis `RationalM`, on `main`. This is the step from statement 3 to statement 1 of Theorem 7.5.36 (Proposition 3.50.7), with Lemma 7.5.3.
 
-Lean: `Singularity.T3Assembly.hasPropertyM_of_hasRationalHenselianSubfield` and `Singularity.T3Assembly.hasLocalUniformization_of_hasRationalHenselianSubfield` (on `main`, tamnd/singularity-lean#720).
+Lean: `Singularity.T3Assembly.hasPropertyM_of_hasRationalHenselianSubfield` and `Singularity.T3Assembly.hasLocalUniformization_of_hasRationalHenselianSubfield` (on `main`, tamnd/singularity-lean#720). Lean proves `RationalM` (`Singularity.T3RankOneDefectless.rationalM_holds`), and `Singularity.T3Main.hasPropertyM_of_hasRationalHenselianSubfield_holds` and `Singularity.T3Main.hasLocalUniformization_of_hasRationalHenselianSubfield_holds` (tamnd/singularity-lean#2974) state the proposition with it supplied, with no named hypothesis.
 
 *Proof.* HR($K$) gives $x$ and $t$ with $K \subseteq E^h$ for $E = k(x, t)$. As in the proof of Proposition 7.9.9, $K | E$ is finite. `RationalM` gives M($E$). Proposition 7.9.9, part 1, gives M($K$). Lemma 7.5.3 (`hasLocalUniformization_of_hasPropertyM`, tamnd/singularity-lean#683, on `main`) gives local uniformization. $\square$
 
