@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.123] - 2026-12-10
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.138. Appendix A.1.19, that an excellent ring is a Nagata ring, is proved in Lean, so Theorem 1.1.6 is proved with no hypothesis. Table D.1.3 now names the case of a hypothesis that a proof takes: Proposition 9.1.2(c), and Theorem 12.1.3 for integral schemes of finite type over an F-finite field of characteristic p, which is the only form the proof of Theorem 12.3.1 now asks for. Steps towards Theorems 6.2.4, 6.5.6 and 12.1.3 are recorded. Appendix D now counts 303 of the 369 results as proved, 42 as proved from named hypotheses, 9 as partial and 15 as stated.
+
 ## [0.15.122] - 2026-12-10
 
 ### Changed
