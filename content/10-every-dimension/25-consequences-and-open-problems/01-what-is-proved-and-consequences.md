@@ -65,7 +65,7 @@ Step 3 (the blowup). By Theorem 22.1.1(1), which is Theorem 1.6.4(1), applied wi
 
 Step 4 (properness). The morphism $\sigma$ is proper (Proposition 8.1.4(1)), and $Z$ is proper over $k$, so $W$ is proper over $k$ [Har, Corollary II.4.8]. If $k$ is perfect, the regular scheme $W$, which is of finite type over $k$, is smooth over $k$ [RegSm]. $\square$
 
-The corollary is the shape in which resolution is most often used: an open variety is completed to a regular one with a boundary that is a divisor with simple normal crossings, as in the definition of logarithmic de Rham and crystalline complexes, of cohomology with compact supports computed through a compactification, and of tame ramification along a boundary. For $n \le 1$ the hypotheses can be dropped: the conclusions of Theorem 22.1.1 hold for pairs of dimension at most $1$ with no hypothesis (Exercise 22.5.6), and the proof above then gives the regular completion of a regular curve. For $n = 2$ the hypotheses $\mathrm F_2(k)$, $\mathrm C_2(k)$, $\mathrm P_2(k)$ and Question 8.4.3 remain, although regular surfaces can be compactified in this way by the known theorems on surfaces [Lip78], [CJS20]. The corollary is of interest for $n \ge 3$, where it is conditional.
+The corollary is the shape in which resolution is most often used: an open variety is completed to a regular one with a boundary that is a divisor with simple normal crossings, as in the definition of logarithmic de Rham and crystalline complexes, of cohomology with compact supports computed through a compactification, and of tame ramification along a boundary. For $n \le 1$ the hypotheses can be dropped: the conclusions of Theorem 22.1.1 hold for pairs of dimension at most $1$ with no hypothesis (Exercise 22.5.6), and the proof above then gives the regular completion of a regular curve. For $n = 2$ the hypotheses $\mathrm F_2(k)$, $\mathrm C_2(k)$, $\mathrm P_2(k)$ and Question 8.4.3 remain, although [regular surfaces can be compactified in this way by the known theorems on surfaces]{.unproved latex-cmd="hbwarn"} [Lip78], [CJS20]. The corollary is of interest for $n \ge 3$, where it is conditional.
 
 Nagata's theorem is needed only because $U$ need not be quasi-projective. If $U$ is quasi-projective, $\bar U$ can be taken to be the closure of $U$ in a projective space, and then $W$ is projective over $k$, as in the next corollary.
 
@@ -89,7 +89,7 @@ Lean: proved, with only the open hypotheses of the corollary, Statements $\mathr
 
 Over an imperfect F-finite field the right statement is Corollary 25.1.1, with regular in place of smooth: the curve $y^2 = x^3 + t$ over $\mathbb F_3(t)$ of Example 1.1.7 is regular and not smooth, so a regular model need not be smooth.
 
-In transcendence degree at most $3$, a smooth proper model of a function field over a perfect field exists by Theorems 1.5.2 and 1.5.4, applied to a projective model; Corollary 25.1.2 is new only for $n \ge 4$, where it is conditional on the hypotheses of the main theorem.
+[In transcendence degree at most $3$, a smooth proper model of a function field over a perfect field exists by Theorems 1.5.2 and 1.5.4, applied to a projective model]{.unproved latex-cmd="hbwarn"}; Corollary 25.1.2 is new only for $n \ge 4$, where it is conditional on the hypotheses of the main theorem.
 
 ### What resolution is used for
 
