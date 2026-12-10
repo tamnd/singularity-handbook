@@ -4,6 +4,18 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.147] - 2026-12-10
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.165 and v0.11.166 (map tamnd/singularity#691 and #692, handbook #2043 and #2045). Theorem 12.1.3, Theorem 6.5.6 and A.3.2 are proved in Lean for integral schemes of finite type over a field of characteristic $0$ (singularity-lean #3067). They stay partial: 12.1.3 over a field of characteristic $p$ that is not F-finite, 6.5.6 for a general Noetherian scheme and A.3.2 in general are not in Lean. Appendix D lists the new proofs, and its counts do not change.
+- Volume 10: in Theorem 6.2.4 the G-ring property behind the second clause is proved in Lean over a complete Noetherian local ring whose residue field has characteristic $0$ (singularity-lean #3065), the clause is proved over a complete Noetherian local ring of characteristic $p$ with an F-finite residue field (singularity-lean #3066), and the clause is proved for rings that contain a field of characteristic $0$ (singularity-lean #3071 and #3073). The clause over a general quasi-excellent scheme is not in Lean, so the theorem stays partial.
+- Volume 10: singularity-lean #3069 proves JacobsonDegreeP for every $p$, and its step from G5.2 to G5.1 no longer needs it. The book does not cite these names, so no text changes.
+- Volume 10, Section 20.2: the proofs of Propositions 20.2.2 (c) and 20.2.4 (a) are written out (handbook #2044).
+- Volume 1: part 2 of Theorem 5.1.7 is proved in Lean for a Noetherian ring that contains a field of characteristic $0$ (singularity-lean #3073).
+- Volume 4: the Lean paragraph of Lemma 3.1.7 cites the chart ring facts proved in singularity-lean #3068. The scheme statements and the sum of the local $\delta$ invariants are not in Lean.
+- Volume 9: Lemma 12.15.4 and Section 10.8 no longer cite three lemmas that singularity-lean #3072 removed as unused.
+
 ## [0.15.146] - 2026-12-10
 
 ### Changed
