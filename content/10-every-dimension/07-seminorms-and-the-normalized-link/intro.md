@@ -14,4 +14,4 @@ Section 7.5 computes the link of an snc pair. Monomial points at the generic poi
 
 Section 7.6 shows how blowups act on the link. A blowup with centre in the boundary does not move the points; it refines the partition of the link into tubes and turns values of ideals into values of single functions. Every point of the boundary of a model is a centre, divisors on models give the divisorial points, blowing up a stratum of an snc pair keeps the skeleton and subdivides its cells, and the values on the link determine an ideal up to integral closure, hence its normalized blowup. The section ends with E6 and E1 under blowups. Sections 7.7 and 7.8 contain the notes and the exercises.
 
-The chapter uses Sections 3.5, 4.1 to 4.3 and 6.1 to 6.3. The link is the space on which the patching of Part III takes place, and the Gauss points of Section 9.2 are built from the seminorms of Section 7.2.
+The chapter uses Sections 3.5, 4.1 to 4.3 and 6.1 to 6.5. The link is the space on which the patching of Part III takes place, and the Gauss points of Section 9.2 are built from the seminorms of Section 7.2.

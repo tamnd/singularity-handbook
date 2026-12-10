@@ -45,7 +45,7 @@ Let $\kappa$ be a field containing $k$ and $\lvert\cdot\rvert$ an absolute value
 
 Node: SG0V100701 · Lean: `Singularity.BethPoint`
 
-Lean: $X^{\mathrm{an}}$ is `Singularity.AnPoint` and $X^\beth$ is `Singularity.BethPoint`, with the map to $X^{\mathrm{an}}$ `Singularity.BethPoint.toAnPoint`. Lean gives $X^\beth$ the topology defined by the norms of ideal sheaves, which is finer than the subspace topology, `Singularity.BethPoint.continuous_toAnPoint`, and equal to it for $X$ separated, quasi-compact and locally Noetherian, `Singularity.BethPoint.topology_eq_induced`.
+Lean: $X^{\mathrm{an}}$ is `Singularity.AnPoint` and $X^\beth$ is `Singularity.BethPoint`, with the map to $X^{\mathrm{an}}$ `Singularity.BethPoint.toAnPoint`. Lean gives $X^\beth$ the topology defined by the norms of ideal sheaves. For $X$ quasi-compact and locally Noetherian it is finer than the subspace topology, `Singularity.BethPoint.continuous_toAnPoint`, and for $X$ also separated it is equal to it, `Singularity.BethPoint.topology_eq_induced`.
 
 A subbasis of the topology is formed by the sets $U^{\mathrm{an}}$ and the sets $\{w \in U^{\mathrm{an}} : a < \lvert f\rvert_w < b\}$, for $U$ open, $f \in \mathcal O_X(U)$ and real numbers $a < b$. A map $Z \to X^{\mathrm{an}}$ from a topological space is therefore continuous if and only if the preimage of each $U^{\mathrm{an}}$ is open and each composite $w \mapsto \lvert f\rvert_w$ is continuous on that preimage. The space $X^\beth$ is Thuillier's space [Thu07], and $X^{\mathrm{an}}$ is the Berkovich analytification of $X$ over $k$ with the trivial absolute value [Ber90]. We use nothing from these theories.
 
