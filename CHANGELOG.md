@@ -4,6 +4,14 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.139] - 2026-12-10
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.155. The input of the Lean proof of Theorem 12.3.1 is now Theorem 12.1.3 in characteristic $p$ alone, which is A.3.4, since A.3.2 is used directly, and the book lists only that input wherever it describes it. Appendix D still counts 319 of the 369 results as proved, 29 as proved from named hypotheses, 8 as partial and 13 as stated.
+- Volume 10, Chapters 1, 6, 9, 12 to 17 and 23: a quality pass of the text and the Lean paragraphs, with the prose that rests on open hypotheses or cited results highlighted.
+- Volume 10: Figure 17.2.1, Remark 14.1.7 and the paragraph of Section 13.4 after the theorem of Kuhlmann are corrected.
+
 ## [0.15.138] - 2026-12-10
 
 ### Changed
