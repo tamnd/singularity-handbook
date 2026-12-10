@@ -139,7 +139,7 @@ and each summand has the value $-\nu(Z - \theta_j) > 0$. So $\nu(G'(Z)) - \nu(G(
 
 Status: a result of this project from the research notes of round 30, checked by the referee report on them, after two wording repairs, which we apply: in Step 2 the element $w_M$ lies in $k((u^{\frac1p\Gamma_0})) \subseteq H'_\Delta$, and the remark after the proof says where (H0) is used. It settles Case B of Remark 9.33.34.
 
-This statement is not in Lean.
+Lean: `Singularity.T5CaseBProof.caseBEveryPrimeStatement`, in the archive of the Lean library (`Archive/Singularity/Valuation/T5CaseBProof.lean`), with no named hypothesis, for every prime $p$ and every admissible $\Delta$, with Hahn series over $\mathbb{R}$ in place of $\mathbb{M}$ (tamnd/singularity-lean#1122). The proof gets the chain of Lemma 9.41.3 by induction on the degree, so it does not use Lemma 9.41.2.
 
 *Proof.* Let $x = c^{1/p}$, and let $l$ be the $Y$-degree of $c$. If $l = 0$, this is Case 2 of the proof of Theorem 9.33.28. Let $l \ge 1$, and let $F$, $A_{l'}$ and $\kappa_i$ be as in Lemma 9.41.3. By (H0), Lemmas 9.41.2 and 9.41.3 apply.
 
@@ -191,7 +191,7 @@ Four remarks on the proof. First, for $l = 1$ we have $\mathrm{Rem} = 0$ and $b_
 
 Status: a result of this project from the research notes of round 30, checked by the referee report on them, after a wording repair, which we apply: part 2 replaces the hypothesis (T) of Proposition 9.33.32 by (H0) and (H2). It does not strengthen that proposition, which needs neither (H0) nor (H2), and Proposition 9.33.32 stays as it is. Example 9.76.5 uses part 3 for the sharp data of a generalized Hahn datum, where it reduces (SEP) of Definition 9.24.17 to (DEG-p).
 
-This statement is not in Lean.
+Lean: parts 1 and 2 are proved under (H0) and (H2), with no named hypothesis, in the archive of the Lean library (`Archive/Singularity/Valuation/T5CaseBProof.lean`, tamnd/singularity-lean#2975). Part 2 is `Singularity.T5CaseBProof.mem_of_pow_mem_LD`. Part 1 is `Singularity.T5CaseBProof.exists_orderTop_not_mem_LD`, in the form of the proof: if $y \notin L_\Delta$ and $y^{p^s} \in L_\Delta$, then $L_\Delta(y)$ has an element whose value is not in $\Delta$. Both apply Theorem 9.41.4 (`Singularity.T5CaseBProof.caseBEveryPrimeStatement`). Parts 3 to 5 are not in Lean.
 
 *Proof.* (1) Let $F/L_\Delta$ be a proper immediate purely inseparable extension. Take $y \in F \setminus L_\Delta$, and let $s$ be least with $y^{p^s} \in L_\Delta$. Then $s \ge 1$, $x = y^{p^{s-1}} \in F$, and $c = x^p$ lies in $L_\Delta \setminus L_\Delta^p$: if $c = a^p$ with $a \in L_\Delta$, then $x = a$, against the choice of $s$. By Theorem 9.41.4 the value group of $L_\Delta(x) \subseteq F$ contains a value outside $\Delta$. This contradicts immediacy. This is the proof of Theorem 9.33.29, with Theorem 9.41.4 in place of Theorem 9.33.28.
 
