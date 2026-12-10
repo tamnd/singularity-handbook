@@ -4,6 +4,13 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.130] - 2026-12-10
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.145. Proposition 23.3.5 now takes only Appendix A.6.9(c) to (f): the named input for A.6.9(d) takes a proper curve whose genus is 1 after a base change [Har, Proposition III.9.3], so it packages A.6.8(b) and the first equality of A.6.8(c), and A.6.8 is no longer a separate input. A.6.8 stays partial, since Lean does not prove those parts. Appendix D still counts 314 of the 369 results as proved, 33 as proved from named hypotheses, 9 as partial and 13 as stated.
+- Volume 9, Chapter 11: Problem 11.29.17 is solved, and Problem 2.8.19 is solved in the form M, by Theorem 7.14.1, part 1, with Theorem 5.1.1 for the tame fields. Lean proves the form M of Target T7, its case D and the obstructed step with no named hypothesis, and the passages that called these statements open now say so. Problem 11.35.11 stays open.
+
 ## [0.15.129] - 2026-12-10
 
 ### Changed
