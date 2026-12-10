@@ -4,6 +4,13 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.133] - 2026-12-10
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.148. Proposition 6.2.11(3) has a direct proof that uses neither Appendix A.2.3 nor Proposition 6.1.9, and Proposition 8.2.2 gets the projectivity of the normalized blowup from Proposition 6.2.9(3), so both are proved and A.2.3 is no longer an input of the Lean proofs. Theorem 6.4.5 is proved as one statement, `Singularity.Fan.subdivisionTheorem`. The step to one blowup in Corollary 6.5.4 no longer takes the star subdivision case as a hypothesis. Appendix D now counts 319 of the 369 results as proved, 29 as proved from named hypotheses, 8 as partial and 13 as stated.
+- Volume 9: Lean proves Theorem 7.4.19 in the case $d = m + 1$, Theorem 7.4.27, part 4, and the step from statement 3 to statement 1 of Proposition 3.50.7 with no named hypothesis, and the step of Proposition 7.4.25 after Proposition 7.4.18. Theorem 9.87.5 is in Lean in one direction from the named statement `CompletionNormal` alone. Target T7 for $n \ge 4$ now needs only the cell 5 of T7$^{\mathrm{rc}}$, which stays open.
+
 ## [0.15.132] - 2026-12-10
 
 ### Changed
