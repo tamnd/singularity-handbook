@@ -4,6 +4,16 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.146] - 2026-12-10
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.164 (map tamnd/singularity#690, handbook #2041). In A.1.19 the steps of the proof of the theorem of Nagata are proved for every $n$ (singularity-lean #3060). Theorem 6.2.4 notes that complete Noetherian local rings whose residue field has characteristic $0$ are G-rings, and the regular base change step over a field of characteristic $0$ (singularity-lean #3061 and #3055); the second clause over a general quasi-excellent base is still not in Lean, and the theorem stays partial. Theorem 12.3.1 names its Lean statement `Singularity.StrongResolutionOfGlobalRFFiniteInDim`, proved with no hypothesis (singularity-lean #3059). Appendix D still counts 320 of the 369 results as proved, 28 as proved from named hypotheses, 8 as partial and 13 as stated.
+- Volume 1: part 4 of Theorem 5.1.7 is proved in Lean when the residue field has characteristic $0$ (singularity-lean #3061).
+- Volume 5: Theorem 4.3.14, the monomial step, is proved in Lean for every prime $p$, and the claim of Corollary 4.5.6 that $K$ is algebraically maximal is proved in Lean in the setting of Target T1 (singularity-lean #3059).
+- Volume 7: Conjecture 3.11.3, the kangaroo path conjecture, is refuted in Lean for $p = 2$, three variables and the field $\mathbb{F}_2$ (singularity-lean #3059).
+- Volume 9: T1Descent holds in Lean for each prime $p$ through two named theorems; the case $p = 0$ is open. In Section 9.4, Step 0 of the proof of Theorem 9.4.10 and Exercise 5 are in Lean (singularity-lean #3062), and Lemma 9.4.7 is in Lean for $\eta$ not dense, in the form of sequences (singularity-lean #3063). Part A4 of Theorem 9.4.10 is still not in Lean.
+
 ## [0.15.145] - 2026-12-10
 
 ### Changed
