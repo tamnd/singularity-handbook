@@ -1,14 +1,14 @@
 ---
 title: What is known
 nodes: [SG0000001A, SG0000001B, SG0000001D, SG0000001K, SG0000001M, SG0000001N, SG0V10010Q, SG0V10010E]
-sources: [Abh56s, Lip78, CJS20, Abh66, Cut09, CP08, CP09, CP19, dJ96, ILO14, Tem17, Zar40, KK05, KK09, Tem13, NS14, Cut15, Cut24, Har, Mat]
+sources: [Abh56s, Lip78, CJS20, Abh66, Cut09, CP08, CP09, CP19, dJ96, ILO14, Tem17, Zar40, KK05, Cut20, KK09, Tem13, NS14, Cut15, Cut24, Har, Mat]
 status: drafted
 drafted_by: writer
 reviewed_by: []
 ---
 ## What is known
 
-This section surveys the known results in characteristic $p$, so that the reader can see where the book stands. The results differ in their hypotheses on the ground field and in the form of resolution they give, and we state both each time. None of them is proved in this book; the proofs are long and use methods different from ours. In summary: [resolution is known in dimension at most $3$; in every dimension, a regular scheme can be reached by a proper surjective map of finite degree, but not in general by a birational one; and the local form of the problem, local uniformization, is known in special cases and in general after a finite extension of the function field]{.unproved latex-cmd="hbwarn"}.
+This section surveys the known results in characteristic $p$, so that the reader can see where the book stands. The results differ in their hypotheses on the ground field and in the form of resolution they give, and we state both each time. Apart from the case of curves (Theorem 1.5.1), none of them is proved in this book; the proofs are long and use methods different from ours. In summary: [resolution is known in dimension at most $3$; in every dimension, a regular scheme can be reached by a proper surjective map of finite degree, but not in general by a birational one; and the local form of the problem, local uniformization, is known in special cases and in general after a finite extension of the function field]{.unproved latex-cmd="hbwarn"}.
 
 ### Curves, surfaces and threefolds
 
@@ -54,7 +54,7 @@ Node: SG0000001M · Lean: `Singularity.exists_regular_alteration_coprime`
 
 Node: SG0000001N · Lean: `Singularity.exists_regular_p_alteration`
 
-Temkin's theorem is proved in greater generality in [Tem17]; we state only the form we compare with. Gabber's and Temkin's theorems together say that the obstruction to resolution in characteristic $p$, whatever it is, is concentrated in degree a power of $p$ and is invisible to $\ell$-adic cohomology for $\ell \ne p$. They do not give a resolution: an alteration of degree $p$ changes the function field, and no theorem descends regularity along it. For example the morphism $\mathbb A^n_k \to \mathbb A^n_k$ that raises each coordinate to its $p$th power is an alteration of degree $p^n$ that is not birational; alterations of this inseparable kind are allowed in Theorem 1.5.7, and an alteration of a singular $X$ by a regular $Y$ says nothing about a regular model of $K(X)$ itself.
+Temkin's theorem is proved in greater generality in [Tem17]; we state only the form we compare with. Gabber's and Temkin's theorems together say that [the obstruction to resolution in characteristic $p$, whatever it is, is concentrated in degree a power of $p$ and is invisible to $\ell$-adic cohomology for $\ell \ne p$]{.unproved latex-cmd="hbwarn"}. They do not give a resolution: an alteration of degree $p$ changes the function field, and no theorem descends regularity along it. For example the morphism $\mathbb A^n_k \to \mathbb A^n_k$ that raises each coordinate to its $p$th power is an alteration of degree $p^n$ that is not birational; alterations of this inseparable kind are allowed in Theorem 1.5.7, and an alteration of a singular $X$ by a regular $Y$ says nothing about a regular model of $K(X)$ itself.
 
 ### Local uniformization
 
@@ -64,12 +64,12 @@ Zariski's approach to resolution splits it into a local problem and a patching p
 
 Node: SG0V10010Q · Lean: none
 
-Resolution implies local uniformization: given $S$, take any affine model $A_0 \subseteq V$ containing $S$, resolve $\operatorname{Spec} A_0$ by a proper birational $\pi \colon Y \to \operatorname{Spec} A_0$ with $Y$ integral and regular, lift the centre of $V$ to $Y$ by the valuative criterion of properness [Har, Theorem II.4.7], and take for $A$ the coordinate ring of an affine neighbourhood of the lifted centre. For example, the valuation of $k(x, y)$ given by the order of vanishing at the origin of $\mathbb A^2$ has centre $(x, y)$ on $A = k[x, y]$, where it is already regular; on the cusp model $k[t^2, t^3]$ of $k(t)$, the $t$-adic valuation has a singular centre, and $A = k[t]$ uniformizes it. Local uniformization is not resolution: it gives a regular model for one valuation and one finite set at a time, and the regular models for different valuations need not glue. The patching problem is what Part III of this book solves, in a new way.
+Resolution implies local uniformization: given $S$, take any affine model $A_0 \subseteq V$ containing $S$, resolve $\operatorname{Spec} A_0$ by a proper birational $\pi \colon Y \to \operatorname{Spec} A_0$ with $Y$ integral and regular, lift the centre of $V$ to $Y$ by the valuative criterion of properness [Har, Theorem II.4.7], and take for $A$ the coordinate ring of an affine neighbourhood of the lifted centre. For example, the valuation of $k(x, y)$ given by the order of vanishing at the origin of $\mathbb A^2$ has centre $(x, y)$ on $A = k[x, y]$, where it is already regular; on the cusp model $k[t^2, t^3]$ of $k(t)$, the $t$-adic valuation has a singular centre, and $A = k[t]$ uniformizes it. Local uniformization is not resolution: it gives a regular model for one valuation and one finite set at a time, and the regular models for different valuations need not glue. Part III of this book treats the patching problem in a new way, and [solves it under Statement P]{.unproved latex-cmd="hbwarn"} (Section 11.2).
 
 **Theorem 1.5.9 (known cases of local uniformization).** Let $K/k$ be a function field and $V$ a valuation ring of $K$ with $k \subseteq V$. Then:
 
 1. if $\operatorname{char} k = 0$, $V$ admits local uniformization (Zariski [Zar40]);
-2. if $V$ is an Abhyankar valuation ring, that is, if the rational rank of its value group plus the transcendence degree of its residue field over $k$ equals $\operatorname{trdeg}_k K$, then $V$ admits local uniformization, in every characteristic (Knaf-Kuhlmann [KK05]);
+2. if $V$ is an Abhyankar valuation ring, that is, if the rational rank of its value group plus the transcendence degree of its residue field over $k$ equals $\operatorname{trdeg}_k K$, then $V$ admits local uniformization, in every characteristic (Knaf-Kuhlmann [KK05] when $\kappa_V$ is separably generated over $k$, and Cutkosky [Cut20] in general);
 3. there are a finite extension $L/K$ and a valuation ring $V_L$ of $L$ over $V$ such that $V_L$ admits local uniformization (Knaf-Kuhlmann [KK09]);
 4. for every finite subset of $V$, local uniformization of that subset holds after replacing $K$ by a suitable finite purely inseparable extension and $V$ by its unique extension (Temkin [Tem13]).
 
