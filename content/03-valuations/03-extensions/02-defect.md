@@ -16,11 +16,11 @@ The defect measures how far a finite extension of a henselian field is from the 
 $$d(L/K) = \frac{n}{ef}.$$
 The extension is *defectless* if $d(L/K) = 1$, and it is *immediate* if $e = f = 1$.
 
-Node: SG00000010 · Lean: `Singularity.Valuation.defect`, `Singularity.Valuation.ramificationIndex` and `Singularity.Valuation.residueDegree` (for subfields $K \le L$ of a valued field, with $d$ a rational number), `Singularity.Valuation.ramificationIndex_mul_residueDegree_le` ($ef \le n$), `Singularity.Valuation.ramificationIndex_mul_residueDegree_mul_defect` ($n = efd$), `Singularity.Valuation.one_le_defect`, `Singularity.Valuation.defect_eq_one_iff` and `Singularity.Valuation.defect_mul_defect` (the tower law). The Lean definition uses the restriction of one valuation, so it does not need a henselian $K$. That $d$ is a power of $p$ (Theorem 3.1.4 and Corollary 3.2.2) is not in Lean yet.
+Node: SG00000010 · Lean: `Singularity.Valuation.defect`, `Singularity.Valuation.ramificationIndex` and `Singularity.Valuation.residueDegree` (for subfields $K \le L$ of a valued field, with $d$ a rational number), `Singularity.Valuation.ramificationIndex_mul_residueDegree_le` ($ef \le n$), `Singularity.Valuation.ramificationIndex_mul_residueDegree_mul_defect` ($n = efd$), `Singularity.Valuation.one_le_defect`, `Singularity.Valuation.defect_eq_one_iff` and `Singularity.Valuation.defect_mul_defect` (the tower law). The Lean definition uses the restriction of one valuation, so it does not need a henselian $K$. That $d$ is a power of $p$ (Theorem 3.1.4 and Corollary 3.2.2) is in Lean for a henselian $K$, in the form $n = p^\nu ef$, see there.
 
 **Corollary 3.2.2.** In Definition 3.2.1, $d(L/K)$ is a power of the characteristic exponent $p$ of $Kv$. In particular $d(L/K) = 1$ if $\operatorname{char} Kv = 0$, or if $n$ is prime to $p$.
 
-Lean: `Singularity.div_eq_pow_of_eq_pow_mul`, `Singularity.mul_eq_of_eq_pow_mul` (with the conclusion of Theorem 3.1.4 as a hypothesis). Theorem 3.1.4 is not in Lean yet.
+Lean: `Singularity.ramificationIndex_mul_inertiaDegree_eq_finrank_of_not_dvd` (the second statement, $ef = n$ if $p = 1$ or $p \nmid n$, for each henselian valued field, from Theorem 3.1.4, `Singularity.finrank_eq_pow_mul_ramificationIndex_mul_inertiaDegree`, which gives the first in the form $n = p^\nu ef$), `Singularity.div_eq_pow_of_eq_pow_mul`, `Singularity.mul_eq_of_eq_pow_mul` (with the conclusion of Theorem 3.1.4 as a hypothesis).
 
 *Proof.* By Theorem 3.1.4, $d(L/K) = p^\nu$. If $p = 1$ this is 1. If $p$ is prime and $p \nmid n$, then $p^\nu \mid n$ forces $\nu = 0$. $\square$
 

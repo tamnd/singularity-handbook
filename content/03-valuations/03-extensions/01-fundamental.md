@@ -38,7 +38,7 @@ When $(K, v)$ is henselian, Theorem 3.1.2 says $ef \le n$ for the unique extensi
 $$n = p^\nu \cdot e \cdot f$$
 for an integer $\nu \ge 0$.
 
-Lean: `Singularity.ramificationIdx_mul_inertiaDeg_eq_finrank_of_primesOver_eq`, `Singularity.ramificationIdx_mul_inertiaDeg_eq_finrank_of_isLocalRing`, `Singularity.ramificationIdx_mul_inertiaDeg_eq_finrank_fractionRing` (the case with one prime above, where the defect is 1). The theorem for a general henselian field is not in Lean yet.
+Lean: `Singularity.finrank_eq_pow_mul_ramificationIndex_mul_inertiaDegree` (in full, for each henselian valued field, with henselian as in Definition 3.1.3; it is proved from Theorem 4.4.4 of Volume 10, `Singularity.Monomialization.exists_defect_eq_pow_of_isHenselian`), `Singularity.ramificationIdx_mul_inertiaDeg_eq_finrank_of_primesOver_eq`, `Singularity.ramificationIdx_mul_inertiaDeg_eq_finrank_of_isLocalRing`, `Singularity.ramificationIdx_mul_inertiaDeg_eq_finrank_fractionRing` (the case with one prime above, where the defect is 1). The form of henselian by Hensel's lemma is not linked to Definition 3.1.3 in Lean.
 
 We cite this from [Kuh-book]. The proof reduces to a tower of extensions of degree prime to $p$, where the defect is 1, and extensions of degree a power of $p$. In residue characteristic 0 the theorem gives $n = ef$.
 
