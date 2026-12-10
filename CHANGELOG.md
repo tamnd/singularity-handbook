@@ -4,6 +4,14 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.138] - 2026-12-10
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.154. Corollaries 22.2.5, 25.1.1 and 25.1.2, Theorem 22.1.1 for $n = 2$, and Theorems 22.1.3 and 22.1.4 in dimensions two and three have characteristic $p$ forms that take no input of Theorem 12.3.1, so they rest only on their open hypotheses and, in dimensions two and three, the cited inputs of Section A.7. Their state does not change. Theorem 6.3.5 cites the forms of the log chart lemmas over a base field in $R$, which serve both equal characteristics. Appendix D still counts 319 of the 369 results as proved, 29 as proved from named hypotheses, 8 as partial and 13 as stated.
+- Volume 10, Chapter 22: the Lean paragraphs follow singularity-lean v0.11.154, and the prose that rests on open hypotheses is highlighted.
+- Volume 1: Theorem 4.4.4 and Corollary 4.4.8 are proved in Lean for each complete local ring that contains a field, with no coefficient field as a hypothesis.
+
 ## [0.15.137] - 2026-12-10
 
 ### Changed
