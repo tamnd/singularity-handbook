@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.127] - 2026-12-10
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.142. Theorem 12.1.3 (A.3.4) is proved for integral schemes of finite type over an F-finite field of characteristic p, and so is Theorem 6.5.6; the general theorems stay cited, so both are partial. The inputs of Theorem 12.3.1 are now proved with no hypotheses, so Theorem 12.3.1 is proved, and Theorem 12.1.3 leaves the hypotheses of Corollary 8.5.2, Theorems 22.1.3 and 22.1.4, Corollaries 22.2.1, 22.2.2 and 22.2.5 and Corollaries 25.1.1 and 25.1.2. Lemma 21.1.7 is proved in the model and no longer takes Proposition 20.2.4. Theorem 6.4.5(3) is proved over any domain, with the blowup glued from Proj of Rees algebras, so its warning that Lean assumes a Noetherian ring is removed. Appendix D now counts 313 of the 369 results as proved, 34 as proved from named hypotheses, 9 as partial and 13 as stated.
+
 ## [0.15.126] - 2026-12-10
 
 ### Changed
