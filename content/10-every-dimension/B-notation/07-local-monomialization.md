@@ -65,7 +65,7 @@ The notation of Chapters 13 to 17. Here $k$ is perfect, except in Section 17.6, 
 | open disc witness | a monic polynomial over $E$ with all roots in $D^-(U, \operatorname{dist}(U, E))$ | Definition 15.3.1 |
 | level $j$ approximant | an $a \in E$ with $\lvert U^q - a\rvert < \rho^q$, $q = p^j$ | Definition 15.3.2 |
 | minimal power approximation | a pair $(a, j)$ with $j$ least | Definition 15.3.3 |
-| $f^{[i]}$ | the Hasse derivatives of a polynomial, $f(a + X) = \sum_if^{[i]}(a)X^i$ | Section 15.3 |
+| $f^{[i]}$ | the Hasse derivatives of a polynomial, $f(a + X) = \sum_if^{[i]}(a)X^i$ | Section 15.4 |
 | isolated simple root | a simple root at distance at least $\rho$ from the other roots | Definition 15.4.1 |
 | $(a, j)$, (K1) to (K4) | a Krasner pair for a state, and its four conditions | Definition 15.4.2 |
 | (T), (W-out), (W-in) | the tame case and the two wild cases of a Krasner pair | Definition 15.4.3 |

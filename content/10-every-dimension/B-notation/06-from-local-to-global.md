@@ -94,7 +94,6 @@ The notation of Chapters 8 to 12. In Chapter 9 the setting is a boundary pair $(
 | $A_S$, $X_S$ | the cube frame on $X \times \mathbb A^S$ | Definition 11.1.7 |
 | $t_v$, $\tau_v$ | the coordinates of $\mathbb A^S$ and the translations $g \mapsto g\vert_{t_v \mapsto t_v + \varepsilon}$ | Definition 11.1.7 |
 | $L_S$, $\ell_v$ | the points $z$ of $\mathcal L(A_S)$ with $\lvert t_v\rvert_z \ge e^{-N_v}$, and $\log\lvert(t_v) + \pi^{N_v}\rvert$ | Definition 11.1.7 |
-| $c(z)$, $\hat z$ | $-\sum_v\log\lvert t_v\rvert_z$, and the point $\lvert f\rvert_{\hat z} = \lvert f\rvert_z^{1/(1 + c(z))}$ of $\mathcal L(X_S, \pi_S)$ | Section 11.1 |
 | $\rho(\Xi, W; z)$ | the stable chart relation | Definition 11.1.8 |
 | global property (R) | the gluing condition on a link frame | Definition 11.1.9 |
 | invariant closed set | a $T$-stable closed set whose ideal is preserved by the flows of the chain | Section 11.1 |
@@ -104,6 +103,7 @@ The notation of Chapters 8 to 12. In Chapter 9 the setting is a boundary pair $(
 | $m(A)$ | the codimension of a frame, the maximum of $\operatorname{cod}_c$ over $V(\pi)$ | Definition 11.1.10 |
 | $\mu(A)$ | the invariant $(n(A), m(A), j(A)) \in \mathbb N^3$ | Definition 11.2.2 |
 | $\mathcal B_{\mathrm{rd}}(A)$, $\mathcal B_{\mathrm{cl}}(A)$ | the two classes of smaller frames in Statement P | Section 11.2 |
+| $c(z)$, $\hat z$ | $-\sum_v\log\lvert t_v\rvert_z$, and the point $\lvert f\rvert_{\hat z} = \lvert f\rvert_z^{1/(1 + c(z))}$ of $\mathcal L(X_S, \pi_S)$ | Section 11.3 |
 | $\mathcal G(A)$ | the patching system of a frame | Definition 11.3.1 |
 | $\tilde\eta_s(z)$ | the point $\lvert f\rvert_{\tilde\eta_s(z)} = \lvert f\rvert_{\eta_s(\hat z)}^{1 + c(z)}$ | Definition 11.3.1 |
 | $N_{J,z}(\rho)$, $\rho_J(z)$ | $\sup_{f, d}\lvert\theta_d(f)\rvert_z\rho^d$, and the critical radius | Definition 11.4.3 |
