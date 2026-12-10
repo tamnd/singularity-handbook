@@ -85,7 +85,7 @@ since the source is free over $R^p$ on the monomials $X^\alpha Y^\beta$ with exp
 
 For $N = 0$ the theorem is Theorem 3.2.3(c) for the field $\kappa$, and for $R = k[x_1, \dots, x_N]_{(x)}$ it is the localization of Theorem 3.2.4(a). The exponent $N + \varepsilon$ is $\dim R + \operatorname{pdeg}\kappa$, the local form of Theorem 3.2.4(d).
 
-The second theorem of Kunz (A.1.2) makes F-finite rings a good class for resolution: [excellence gives openness of the regular locus and finiteness of normalization (A.1.7), and good behaviour under completion]{.unproved latex-cmd="hbwarn"}.
+The second theorem of Kunz (A.1.2) makes F-finite rings a good class for resolution: excellence gives openness of the regular locus and finiteness of normalization (A.1.7), and good behaviour under completion.
 
 **Theorem 3.4.5 (Kunz [Kunz76, Theorem 2.5]).** Every F-finite Noetherian ring is excellent.
 
