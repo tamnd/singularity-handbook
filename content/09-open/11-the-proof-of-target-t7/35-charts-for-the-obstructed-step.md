@@ -214,7 +214,7 @@ By Corollary 11.35.4, part 1 of the problem is equivalent to Problem 11.33.12 fo
 
 ### What this section does not prove
 
-- It does not solve Problem 11.29.17, Problem 11.33.12 or Problem 11.9.9, which stay open. It does not prove that obstructed steps exist, and it does not prove that they do not exist. Problem 11.35.11, part 1, has the same logical strength as Problem 11.33.12.
+- It does not solve Problem 11.29.17 or Problem 11.33.12, which stay open. Problem 11.9.9 is solved by Theorem 7.14.1, part 1 (see Problem 11.9.9). It does not prove that obstructed steps exist, and it does not prove that they do not exist. Problem 11.35.11, part 1, has the same logical strength as Problem 11.33.12.
 - It does not prove that each step with $m = 2$ is unobstructed. The case $m = 1$ is Theorem 11.35.6. For $m \ge 2$ it proves the classes of Corollary 11.35.7, Proposition 11.35.8 and Example 11.35.9 only.
 - It does not prove $\mathrm{MJ}(E, \nu)$ for any new pair, and it does not prove the spread condition from MJ.
 - It gives no new case of local uniformization or of the property M. For $m \le 2$ local uniformization is known ([Abh56s] for $m = 1$, Volume 3, Theorem 4.1.5 for $m = 2$), and Theorem 11.8.8, part 2, gives good rings above each step. Over the field of Corollary 6.10.17 Corollary 11.27.4 gives a good ring above each step, given its claims. The results here are about the method of good rings.

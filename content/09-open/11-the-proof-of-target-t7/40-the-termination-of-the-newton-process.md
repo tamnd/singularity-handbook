@@ -326,7 +326,7 @@ A positive answer to part 2 for all pairs answers Problem 11.38.13, part 1, for 
 - It does not prove that the Newton process for $m = 1$ stops when the charts at the steps with $a(r_0) = 1$ are chosen with $x' = x\zeta^k$ and $k \ne 0$.
 - It does not give a bound on the number of steps in case B. Proposition 11.40.14 shows that for $p = 2$ no bound in terms of the data of the first pair exists. It does not prove Proposition 11.40.14, part 3, for $p \ne 2$, and it does not exclude invariants that use more of $\nu$ than the data of a pair.
 - It does not give an infinite Newton process for a valuation. Example 11.40.13 is a formal process along an algebraic arc, and Theorem 11.40.9 shows that it cannot come from a valuation.
-- It does not solve Problem 11.38.13, parts 2 and 3, Problem 11.35.11, Problem 11.33.12, Problem 11.29.17 or Problem 11.9.9, which stay open.
+- It does not solve Problem 11.38.13, parts 2 and 3, Problem 11.35.11, Problem 11.33.12 or Problem 11.29.17, which stay open. Problem 11.9.9 is solved by Theorem 7.14.1, part 1 (see Problem 11.9.9).
 - It gives no new case of local uniformization, of the property M or of $\mathrm{MJ}(E, \nu)$. For $m \le 2$ local uniformization is known ([Abh56s] for $m = 1$, Volume 3, Theorem 4.1.5 for $m = 2$), and each step with $m = 1$ is unobstructed by Theorem 11.35.6. The results here are about the method of Section 11.38.
 
 ### Status
