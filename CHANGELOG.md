@@ -4,6 +4,17 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.148] - 2026-12-11
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.167 (map tamnd/singularity#693, handbook #2049). Proposition 11.3.2 is proved in Lean in parts: (D1) to (D4) and (V1) to (V4) with no hypothesis, and (V5), which part 4 assumes, from the base change of control between cube frames, which belongs to part (a) of Statement P. Appendix D counts it as proved.
+- Volume 10: Definitions 1.6.2 and 23.2.1 (class (FU)), 5.2.2 and 20.2.1 (the model), 11.1.1 (graded pairs) and 20.3.6 (near the identity on $k$) have Lean statements (singularity-lean #3077, #3080 and #3083), and Lemma 20.3.7 (a) cites the Lean form for embeddings of subfields.
+- Volume 10: Theorems 12.1.3 and 6.5.6 are proved in Lean for all schemes of finite type over a field of characteristic $0$ or an F-finite field of characteristic $p$, without integrality (singularity-lean #3088). They stay partial.
+- Volume 10: Theorem 11.2.4 cites the lexicographic form of Statement P from which Lean derives it (singularity-lean #3086); Statement P is unchanged. Theorem 5.4.2 and the remark after Theorem 5.4.4 cite singularity-lean #3087.
+- Volume 10, Sections 21.2 and 21.3: the Hensel closure of $F \cap \mathcal O$ is $F^h \cap \mathcal O$, so the stable toric refinement in corank $0$ is proved for perfect $k$ (handbook #2048), and Part 2 of Section 21.3 defines formal flows and proves the facts about their radius that Lean has (handbook #2050). Question 21.3.3 as stated stays open.
+- Volume 4: singularity-lean #3114 corrects its notes to cite Corollary 3.1.14 for the count of the delta invariant. No book text changes.
+
 ## [0.15.147] - 2026-12-10
 
 ### Changed
