@@ -232,17 +232,17 @@ What the cited theorems give should be said precisely. The theorems of [CP08] an
 
 ### Worked example: the dichotomy on three fields
 
-We place three fields of transcendence degree $2$, with the basis $(x, y)$, in the dichotomy. Figure 17.2.1 records the result: the columns say whether some coordinate distance vanishes, the rows give the corank.
+We place three fields of transcendence degree $2$, with the basis $(x, y)$, in the dichotomy. Figure 17.2.1 records the result: the columns say whether the derivations are bounded, the rows give the corank.
 
 1. *E4.* By the worked example of Section 17.1, $\varrho_x = e^{-1}$ and $\varrho_y = e^{-\sqrt2}$, both positive, and the derivations are bounded with constants $e$ and $e^{\sqrt2}$. The corank is $0$, so no terminal pair is needed, and none exists (Lemma 14.2.2).
 2. *The arc valuation.* $\varrho_y = 0$ and $\partial_y$ is unbounded. The corank is $2 - 1 - 0 = 1$, and Example 17.2.5 gives the terminal pair $(k(x), y)$, as Proposition 17.2.2 predicts.
-3. *Example 17.2.6.* $\varrho_y = e^{-1} > 0$, and the derivations are bounded with constants $e^{1 + 1/\ell_1}$ and $e$. The corank is $1$. This field is in the branch of Statement T; it happens to have the terminal pair $(k(x), y)$.
+3. *Example 17.2.6.* $\varrho_y = e^{-1} > 0$, and the derivations are bounded with constants $e^{1 + 1/\ell_1}$ and $e$. The distance $\varrho_x$ is not computed: the bound on $\partial_x$ comes from an Euler operator, not from Theorem 17.1.6. The corank is $1$. This field is in the branch of Statement T; it happens to have the terminal pair $(k(x), y)$.
 
 **Figure 17.2.1 (the dichotomy on three fields).** Position of the three fields.
 
-| | some $\varrho_i = 0$ (unbounded) | all $\varrho_i > 0$ (bounded) |
+| | unbounded derivations | bounded derivations |
 |---|---|---|
-| corank $1$ | arc valuation: terminal pair by Proposition 17.2.2 | Example 17.2.6: Statement T |
-| corank $0$ | empty, by Corollary 17.2.4 | E4: no terminal pair needed |
+| corank $1$ | arc valuation, $\varrho_y = 0$: terminal pair by Proposition 17.2.2 | Example 17.2.6, $\varrho_y > 0$: Statement T |
+| corank $0$ | empty, by Corollary 17.2.4 | E4, $\varrho_x, \varrho_y > 0$: no terminal pair needed |
 
-The lower left box is empty because a field of corank $0$ has bounded derivations; the upper right box is the one that Statement T is about.
+The lower left box is empty because a field of corank $0$ has bounded derivations (Corollary 17.2.4); the upper right box is the one that Statement T is about. The coordinate distances are related to the columns in one direction only. If all coordinate distances of some separating transcendence basis are positive, the derivations are bounded (Theorem 17.1.6). If one of them is $0$, the field has a terminal pair (Proposition 17.2.2), so its corank is positive (Lemma 14.2.2); hence a field of corank $0$ has all coordinate distances positive, for every separating transcendence basis. [The converse is not proved: we do not know whether a zero coordinate distance forces an unbounded derivation, that is, whether a field with bounded derivations has all its coordinate distances positive.]{.unproved latex-cmd="hbwarn"} For the dichotomy this does not matter, since a field with a zero coordinate distance has a terminal pair either way.
