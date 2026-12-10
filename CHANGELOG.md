@@ -4,6 +4,15 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.144] - 2026-12-10
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.160. Example 18.4.8 is proved in Lean: the constant $e^{1 + 1/\ell_1}$ of the bound for $\partial_x$ and the claim that the valuation is not Abhyankar (singularity-lean #3044, handbook #2033).
+- Volume 10: OneBlowupInputs is gone in Lean; each characteristic $p$ main theorem has one name with no input of Theorem 12.3.1, and the map records follow (singularity-lean #3043, map tamnd/singularity#686).
+- Volume 10, Appendix D: Table D.1.3 lists Question 8.4.3 among the named hypotheses of Corollary 8.5.2, which its statement and Lean take (handbook #2035).
+- Volume 1: the Lean paragraph of Proposition 5.1.2 names the whole proposition, geometric regularity equals regularity over a field of characteristic $0$ (singularity-lean #3041, handbook #2035).
+
 ## [0.15.143] - 2026-12-10
 
 ### Changed
