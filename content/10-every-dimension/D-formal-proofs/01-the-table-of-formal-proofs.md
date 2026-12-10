@@ -122,7 +122,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Theorem 6.5.3 | SG0V100612 | `Singularity.RegularSubdivisionExists`, `Singularity.regularSubdivisionExists` | proved |
 | Corollary 6.5.4 | SG0V100613 | `Singularity.Fan.regularSubdivision_resolution`, `Singularity.Fan.exists_isNormalizedBlowup_supportIdealSheaf`, `Singularity.Fan.starSequence_resolution` | proved |
 | Theorem 6.5.5 | SG0V100614 | `Singularity.PerronZariskiBases`, `Singularity.perronZariskiBases` | proved |
-| Theorem 6.5.6 | SG0V100615 | `Singularity.logRegularResolutionCharP` | partial |
+| Theorem 6.5.6 | SG0V100615 | `Singularity.logRegularResolutionCharP`, `Singularity.logRegularResolution_of_charZero` | partial |
 | Theorem 6.5.7 | SG0V100616 | `Singularity.UnimodularTriangulationOfMultiple` | stated |
 | Proposition 7.1.3 | SG0V100702 | `Singularity.AnPoint.bijective_toSeminorm` | proved |
 | Proposition 7.1.4 | SG0V100703 | `Singularity.AnPoint.exists_isEquiv_valuation_of_isTrivialOn` | proved |
@@ -205,7 +205,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 11.3.6 | SG0V10110P | `Singularity.LinkFrame.FrameSystem.hasGlobalR` | proved |
 | Proposition 11.4.1 | SG0V10110Q | `Singularity.LinkFrame.FrameSystem.localBoxAt_of_hasPropertyRAt`, `Singularity.LinkFrame.FrameSystem.chartsNearFibreAt_of_hasPropertyRAt` | proved |
 | Proposition 12.1.2 | SG0V101202 | `Singularity.LinkFrame.exists_logRegular_model_of_trivialFrame` | proved |
-| Theorem 12.1.3 | SG0V101203 | `Singularity.toricResolutionOfLogRegularCharP` | partial |
+| Theorem 12.1.3 | SG0V101203 | `Singularity.toricResolutionOfLogRegularCharP`, `Singularity.toricResolution_of_charZero` | partial |
 | Proposition 12.1.4 | SG0V101204 | `Singularity.HasGlobalRTrivialFrames.exists_isNormalizedBlowup_regular_charP` | proved |
 | Lemma 12.2.1 | SG0V101205 | `Singularity.OneBlowup.ideal_conductorSheaf`, `Singularity.OneBlowup.le_comap_conductorSheaf_iff`, `Singularity.OneBlowup.mem_support_conductorSheaf_iff`, `Singularity.OneBlowup.exists_pow_le_conductorSheaf` | proved |
 | Lemma 12.2.2 | SG0V101206 | `Singularity.IsNormalizedBlowup.exists_isBlowup_integralClosurePowSheaf` | proved |
