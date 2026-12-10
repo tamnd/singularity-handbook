@@ -4,6 +4,14 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.143] - 2026-12-10
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.159. Theorems 6.2.4 and 3.4.5 name the Lean theorem that an algebra of finite type over a field of characteristic $0$ is a G-ring, and Theorem 6.2.4 notes that over such a field the second clause is proved with no hypothesis: the rings of sections on affine opens are excellent and the scheme is covered by spectra of quasi-excellent rings. Over a general quasi-excellent base the second clause is still not in Lean, and the theorem stays partial. In A.3.2 the openness step needs no hypothesis over a localization of an algebra of finite type over a field of characteristic $0$; the result stays partial. Appendix D still counts 320 of the 369 results as proved, 28 as proved from named hypotheses, 8 as partial and 13 as stated.
+- Volume 1: Theorem 5.2.8 and Corollary 5.2.9 note that Lean proves the G-ring property and excellence of finite type algebras over a field of characteristic 0 (handbook #2030). Theorems 5.1.7 and 5.2.8 and Corollary 5.2.9 now name these Lean theorems, and Corollary 5.2.9 is proved in Lean over a field of characteristic $0$, for rings of finite type and their localizations.
+- Volume 10: the Lean names of Sections 1.6, 8.5, 12.3, 22.1 to 22.3, 23.2 and 25.1 move to their characteristic $p$ forms, and the Lean paragraphs no longer mention the inputs of Theorem 12.3.1 as a hypothesis, since they are proved in characteristic $p$ (handbook #2032).
+
 ## [0.15.142] - 2026-12-10
 
 ### Changed
