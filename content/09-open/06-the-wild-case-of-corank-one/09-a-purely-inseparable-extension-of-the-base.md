@@ -111,7 +111,7 @@ Lean: as for Lemma 7.4.16, `Singularity.T3MoveCoordinate.closure_adjoin_eq` (tam
 
 Status: a claim with a written proof, with the quoted input of Theorem 6.9.4 and of the text after Theorem 2.6.5. It had one line by line check inside the project by a reader of the project who did not write it, and no false step was found. No outside expert has read it, and it is not in a journal.
 
-Lean: as for Lemma 7.4.17, `Singularity.T3AbhyankarSubfield.exists_free_basis_henselization` (tamnd/singularity-lean#871), with the named hypothesis `Singularity.T3QuotedInputs.KnafKuhlmannTrivialBase`.
+Lean: as for Lemma 7.4.17, `Singularity.T3AbhyankarSubfield.exists_free_basis_henselization` (tamnd/singularity-lean#871), with the named hypothesis `Singularity.T3QuotedInputs.KnafKuhlmannTrivialBase`. In rank one, `Singularity.T3Main.exists_free_basis_henselization_holds` (tamnd/singularity-lean#2994) has no named hypothesis.
 
 *Proof.* See Lemma 7.4.17, which gives the full proof. $\square$
 

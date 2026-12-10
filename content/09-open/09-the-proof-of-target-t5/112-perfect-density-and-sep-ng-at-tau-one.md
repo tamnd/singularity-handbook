@@ -187,7 +187,7 @@ Also $L = N'L'$, where $L' = h(K_0(s_i))(\beta)$ is a finite separable extension
 
 Status: a result of this project from the ng1d2 research notes, checked by the first referee report on them, with its repair R5, which we apply: the status names all inputs. It is relative to Theorem 4.1.2, so to [Kuh10], as Theorem 9.102.3 is. Its other inputs are Lemma 9.102.1, Lemma 9.112.3 and the text of the proof of Theorem 9.102.3, which need no outside input. The proof in this section has not had an outside reading.
 
-This statement is not in Lean.
+This statement is not in Lean in general. The case $i = 2$, in the form that the proof of Theorem 9.112.9 uses, is `Singularity.T5PerfectDensity.exists_isHenselizationIn_of_isAlgebraic_holds` (tamnd/singularity-lean#2995), with no named hypothesis.
 
 *Proof.* Let $n = [L : N']$. The proof of Theorem 9.102.3 begins with $\alpha^*$ and $f^*$ from Lemma 9.102.2. After that it uses only these properties: $\alpha^* \in L$, $f^*$ is a monic separable polynomial of degree $n$ with coefficients in $A_L(s_i)$, $f^*(\alpha^*) = 0$, and $L = N'(\alpha^*)$. Condition (ii) enters nowhere else.
 
@@ -207,7 +207,7 @@ The perfect density that Theorem 9.112.6 needs is a theorem of Section 9.103. It
 
 Status: a result of this project from the ng1d2 research notes, checked by the second referee report on them. It is relative to Theorem 9.12.2, part 3, which is a result of this project with the inputs listed there and has had no outside reading. The second referee report checked Theorem 9.12.2, part 3, by its own reading and found it correct (Remark 9.112.8). The other inputs, Lemma 9.102.20 and Theorem 9.103.4, need no outside input and are refereed.
 
-This statement is not in Lean.
+Lean: the proposition for data of T5-R with $F \subseteq \operatorname{cl}(k(x, t_2))$ is the named statement `PerfectDensityOfClosure p`, and `Singularity.T5PerfectDensity.perfectDensityOfClosure_holds` proves it with no named hypothesis.
 
 *Proof.* By Theorem 9.12.2, part 3, $F' \subseteq \operatorname{cl}(s_2)$. By Lemma 9.102.20 with $K_1 = K_0(s_2)$, the field $L'$ is complete, $L' \subseteq \hat N' = \hat F'$, and each element of $\hat F'$ that is separable algebraic over $L'$ lies in $L'$. The field $L'$ contains $K_0(s_2)$, so $K_0(s_2)^{ac} \subseteq L'^a$, and $\operatorname{cl}(s_2) \subseteq C(L')$. So $s_1 \in C(L')$.
 
@@ -245,7 +245,7 @@ and $h(K_0(s_2))(\beta) \subseteq L$. Such an order exists. So (SEP-NG)$_{\tau=1
 
 Status: a result of this project from the ng1d2 research notes, checked by the two referee reports on them. It is relative to Theorem 4.1.2, so to [Kuh10]; to Corollary 9.11.6, part 1, and so to Theorem 9.11.3 and Section 9.10, as in the proof of Theorem 9.102.17; to Theorem 9.93.7; and to Theorem 9.12.2, part 3, through Proposition 9.112.7. These are the inputs of Theorem 9.102.17 at $\delta = 1$, together with Theorem 9.12.2, part 3. Theorem 9.12.2 has had no outside reading, and the second referee report checked part 3 of it as correct (Remark 9.112.8). The proof uses no [KT18], no (LOC) or (LOC*), no Proposition 9.55.7, part 2, no property M and no Krasner class. The proof in this section has not had an outside reading.
 
-This statement is not in Lean.
+Lean: the theorem is the named statement `SeparableNoGoodPairTauOne p`, and `Singularity.T5PerfectDensity.separableNoGoodPairTauOne_holds` proves it for each $p$ with no named hypothesis. The case $F \subseteq \operatorname{cl}(b)$ for one order of the coordinates is `Singularity.T5PerfectDensity.exists_isHenselizationIn_of_isInClosure_holds` (tamnd/singularity-lean#2995), with no named hypothesis.
 
 *Proof.* The data of $F'$ are data of T5-R (Definition 9.99.1). By the first paragraph of the proof of Theorem 9.102.17, which uses Corollary 9.11.6, part 1, the swapped data $(x, s_2, s_1)$ are data of T5-R too, and $\operatorname{dist}(s_1, K_0) < \infty$ and $\operatorname{dist}(s_2, K_0) < \infty$. The swap does not change $N'$, $\hat F'$ or $\tau$.
 
@@ -345,7 +345,7 @@ This statement is not in Lean.
 3. Whether $F_{ex}^h$ has a proper finite separable immediate extension (Question 9.102.32).
 4. The density questions of Section 9.102 as questions in their own right: the density of an algebraic part outside the Krasner class (Question 9.102.33), and a presentation in the Krasner class (Question 9.102.35). They are no longer needed for (SEP-NG).
 5. An outside reading of Lemma 9.112.3, of Theorem 9.12.2, part 3, on which Theorem 9.112.9 rests, of Theorem 4.1.2, and of Section 9.10.
-6. The Lean form of this section.
+6. The Lean form of the statements of this section other than Theorem 9.112.6 with $i = 2$, Proposition 9.112.7 and Theorem 9.112.9.
 
 ### Exercises
 
@@ -366,7 +366,7 @@ This statement is not in Lean.
 4. It does not claim property M for any field, and it does not change the status of CP3'.
 5. It does not decide whether $F_{ex}^h$ has a proper finite separable immediate extension (Question 9.102.32).
 6. It does not rewrite the earlier sections. It adds status notes to Theorem 9.102.17, Corollary 9.102.18, Questions 9.99.18 and 9.102.37, and the lists of open items of Sections 9.99, 9.102, 9.103 and 9.104.
-7. It does not formalize any statement in Lean.
+7. Its text gives no Lean proof. The Lean forms of Theorem 9.112.6 with $i = 2$, Proposition 9.112.7 and Theorem 9.112.9 are in their Lean lines.
 
 ### The next step
 
@@ -381,7 +381,7 @@ With (SEP-NG)$_{\tau=1}$ and (HR-R)$_{\tau=1}$ proved, the open part of T5-HR is
 - Written for this section: Definition 9.112.2, the general form of part 1 of Proposition 9.112.14, the exercises, Parts A and B as motivation, and the comparisons with Sections 9.102 to 9.104.
 - Relativity: Theorem 9.112.6 is relative to Theorem 4.1.2, so to [Kuh10]. Theorem 9.112.9 is also relative to Corollary 9.11.6, part 1 (so Theorem 9.11.3 and Section 9.10), to Theorem 9.93.7, and to Theorem 9.12.2, part 3. Corollary 9.112.11 has the status of Theorem 9.99.7. Corollary 9.112.12 is relative to Section 9.104. Lemma 9.112.3 and Proposition 9.112.7, apart from Theorem 9.12.2, part 3, need no outside input.
 - No proof uses [KT18, Lemma 2.4], (LOC), (LOC*), Proposition 9.55.7, part 2, Remark 9.86.16, or any statement that Section 9.104 refutes.
-- Lean: not formalized. No statement of this section is in Lean.
+- Lean: Theorem 9.112.6 with $i = 2$, Proposition 9.112.7 and Theorem 9.112.9 are in Lean with no named hypothesis, in the forms of their Lean lines. The other statements of this section are not in Lean.
 - No outside expert has read this section.
 
 ### Notes and references
