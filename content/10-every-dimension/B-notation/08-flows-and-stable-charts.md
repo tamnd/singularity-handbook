@@ -31,7 +31,7 @@ The notation of Chapters 18 to 21. Here $K/k$ is a function field with a rank on
 | $e'(v)$, $s'(v)$ | the Frobenius numbers $\dim_{\mathbb F_p}\Gamma_v/p\Gamma_v$ and $\operatorname{pdeg}\kappa_v$ | Definition 19.2.3 |
 | $\delta(v)$ | the Frobenius defect $n + \operatorname{pdeg}k - e'(v) - s'(v)$ | Definition 19.2.3 |
 | $\tau^Ia_I^p$ | the components of $g = \sum_I\tau^Ia_I^p$ for a finite $p$-basis $\tau$ | Section 19.3 |
-| orthogonal, $c$-near-orthogonal | a $p$-basis with $\lvert\tau^Ia_I^p\rvert \le c\lvert g\rvert$ for all $g$ and $I$; the case $c = 1$ | Section 19.3 |
+| $c$-near-orthogonal, orthogonal | a $p$-basis with $\lvert\tau^Ia_I^p\rvert \le c\lvert g\rvert$ for all $g$ and $I$; the case $c = 1$ | Section 19.3 |
 | overconvergent | an approximate additive flow with $\lVert\theta(g)\rVert_{\Lambda'} < \infty$ on a finitely generated algebra, for some $\Lambda' > \Lambda$ | Section 19.3 |
 
 ### Charts at a point of the link
