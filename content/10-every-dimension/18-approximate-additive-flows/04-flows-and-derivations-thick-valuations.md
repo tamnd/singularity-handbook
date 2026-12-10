@@ -116,7 +116,7 @@ Lean: the value group lies in $\mathbb Z + \mathbb Z\sqrt 2$ by `Singularity.Mon
 $$|\partial_yg| \le e|g|, \qquad |\partial_xg| \le e^{1 + 1/\ell_1}|g|, \qquad |\partial_bg| \le |g| \quad (b \in B_k).$$
 So $K$ is thick, and since it is not Abhyankar (Example 18.3.9), it satisfies the hypotheses of Statement F, and the translation along $y$ is an approximate additive flow there.
 
-Node: SG0V10180M · Lean: none
+Node: SG0V10180M · Lean: in parts, below
 
 Lean: over an F-finite field $k$, $K$ is thick by `Singularity.CorankOne.isAbsolutelyThick_pointValuation`. The bounds for $\partial_y$ and $\partial_b$ are `Singularity.CorankOne.pointValuation_pBasisPartial_y_le` and `Singularity.CorankOne.pointValuation_pBasisPartial_const_le`, and $\partial_x$ is bounded by `Singularity.CorankOne.pointValuation_pBasisPartial_x_le`, with a constant that Lean does not compare with $e^{1 + 1/\ell_1}$. That the valuation is not Abhyankar is not in Lean.
 
