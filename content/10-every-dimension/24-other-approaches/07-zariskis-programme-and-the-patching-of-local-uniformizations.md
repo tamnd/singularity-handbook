@@ -14,7 +14,7 @@ Zariski divided resolution into two problems. The first is local uniformization,
 
 Let $X$ be an integral scheme of finite type over a field $k$ with function field $K$. A valuation ring $V$ of $K$ with $k \subseteq V$ has a centre on an affine open subset $\operatorname{Spec}A$ of $X$ exactly when $A \subseteq V$, and then the centre is the prime $\mathfrak m_V \cap A$. If $X$ is separated, the centre on $X$ is unique when it exists, by the valuative criterion of separatedness.
 
-**Proposition 24.7.1 (Zariski's reduction to finitely many models).** Let $k$ be a field and $X$ an integral separated scheme of finite type over $k$ with function field $K$, of any dimension $n$. Assume that [every valuation ring of $K$ that contains $k$ and has a centre on $X$ admits local uniformization]{.unproved latex-cmd="hbwarn"}. Then there are finitely many integral schemes $X_1, \dots, X_N$, projective birational morphisms $\pi_j \colon X_j \to X$ and regular open subschemes $U_j \subseteq X_j$ such that every valuation ring of $K$ that contains $k$ and has a centre on $X$ has its centre on some $X_j$ in $U_j$.
+**Proposition 24.7.1 (Zariski's reduction to finitely many models).** Let $k$ be a field and $X$ an integral separated scheme of finite type over $k$ with function field $K$, of any dimension $n$. Assume that every valuation ring of $K$ that contains $k$ and has a centre on $X$ admits local uniformization. Then there are finitely many integral schemes $X_1, \dots, X_N$, projective birational morphisms $\pi_j \colon X_j \to X$ and regular open subschemes $U_j \subseteq X_j$ such that every valuation ring of $K$ that contains $k$ and has a centre on $X$ has its centre on some $X_j$ in $U_j$.
 
 Node: SG0V102404 · Lean: `Singularity.ZariskiReduction.exists_finset_isRegularModel_chart`
 
@@ -82,7 +82,9 @@ Local uniformization itself is open in dimension $4$. Even granted it, patching 
 
 **Conjecture 24.7.4 (patching in dimension 4).** Let $k$ be a field of characteristic $p$. If every valuation of every function field over $k$ of transcendence degree at most $4$ admits local uniformization, then every variety of dimension at most $4$ over $k$ has a resolution.
 
-Node: SG0000001J · Lean: none
+Node: SG0000001J · Lean: `Singularity.resolution_of_localUniformization_four`
+
+Lean: the conjecture is stated, not proved, in the form: for each prime $p$, if local uniformization holds in every transcendence degree at most $4$ over every field of characteristic $p$, then every variety of dimension at most $4$ over a field of characteristic $p$ has a resolution.
 
 In every dimension $n$, the book supplies local uniformization under hypotheses: over a perfect field, Statements O, X and T give Statement M by Theorem 17.5.1, and with the reduction to rank one of Novacoski and Spivakovsky they give local uniformization of every valuation of every function field (Corollary 17.5.2). Proposition 24.7.1 then gives finitely many modifications, each regular over a part of the Zariski-Riemann space. The patching of these modifications is still missing, and the book does not go this way.
 
@@ -92,4 +94,4 @@ The book patches ideals, not models. Theorem 10.2.1, the abstract patching theor
 
 The price is that the local input is stronger and has to be verified on the frames of Chapter 11. The hypotheses P1 to P8 of Theorem 10.2.1 for the link of a frame come from the triple induction of Chapter 11, which needs Statement $\mathrm P_n(k)$ of Section 11.2, and from property (R) at every valuative point. Property (R) at points is what Statements M, F and C are meant to give, through a positive answer to Question 8.4.3, and Theorem 12.3.1 turns global property (R) into one blowup over every F-finite field. So the role played in Zariski's programme by local uniformization is played in the book by Statements M, F and C with Question 8.4.3, and the role of patching is played by Theorem 10.2.1 with Statement P (Theorem 8.5.1).
 
-Zariski's programme is complete in dimension at most $3$, where both local uniformization and patching are known. In every dimension, the reduction of Proposition 24.7.1 holds, and both steps are open in dimension at least $4$.
+[Zariski's programme is complete in dimension at most $3$, where both local uniformization and patching are known]{.unproved latex-cmd="hbwarn"}. In every dimension, the reduction of Proposition 24.7.1 holds, and both steps are open in dimension at least $4$.
