@@ -49,7 +49,7 @@ The field of Example 18.4.6 shows that the radius can be $0$ (Section 21.1). Whe
 
 ### Part 3: corank zero
 
-At a point of corank $0$ the five steps of Section 21.2 are needed: tightness at the working radius, the model step, local monomialization of $K(u)$, a toric refinement at which the flows are stable, and integrality and visibility of the rescaled translations. The model step is Proposition 20.4.4 and local monomialization of $K(u)$ is Theorem 20.4.1; both are proved. The refinement is Question 21.3.3 at the end of the section, and integrality and visibility in the refined chart are not proved.
+At a point of corank $0$ the five steps of Section 21.2 are needed: tightness at the working radius, the model step, local monomialization of $K(u)$, a toric refinement at which the flows are stable, and integrality and visibility of the rescaled translations. The model step is Proposition 20.4.4 and local monomialization of $K(u)$ is Theorem 20.4.1; both are proved. The refinement is Question 21.3.3 at the end of the section, which Section 21.2 answers for perfect $k$, and integrality and visibility in the refined chart are not proved.
 
 The model step gives a chart whose ring is essentially étale over $k[z, w]_{(z)}$, and this reduces stability to the action of a flow on the monomial coordinates, on the residue coordinates and on the residue field. We prove the reduction. Let $k$ be perfect, $L$ a subfield of corank $0$, $a$ a Gauss tuple of radius $1$ over $L$ and $C = (R; z;\,; w)$ a monomial chart of $L$ (there are no non-monomial coordinates, by Lemma 20.1.3), and put $H = H(C, a)$. Suppose that $R$ is the localization of $D = k[z, w, \theta]$ at $D \cap \mathfrak m_R$, where $\theta \in R$ is a root of a monic polynomial $G$ with coefficients in $k[z, w]_{(z)}$ and $|G'(\theta)| = 1$; Proposition 20.4.4 (b) gives charts of this form. Let $g$ be an isometric automorphism of $\hat\Omega$ that fixes $k$ and every $a_i$, and suppose that for $h = g$ and for $h = g^{-1}$:
 
@@ -98,7 +98,7 @@ In the order in which a proof needs them, the missing results are:
 1. the equivariant action, with the additive cover and the graph component;
 2. towers of translations that are not tight;
 3. descent through embeddings centred at the point, and the transfer of the model;
-4. the stable toric refinement in corank $0$ (Question 21.3.3), and integrality and visibility there;
+4. integrality and visibility in corank $0$, where the stable toric refinement is proved for perfect $k$ (Section 21.2);
 5. positivity of radii for full fields (Question 21.3.1), their semicontinuity under transport, and tightness in corank $0$;
 6. the drop of the corank under the push;
 7. fullness of the auxiliary extension $K(b)$, and uniqueness of realizations among bounded algebraic series;
@@ -132,6 +132,6 @@ The question raised in Part 3, about the refinement step in corank $0$, is the f
 
 Node: SG0V10210A · Lean: `Singularity.QuestionStableRefinement`
 
-For torus flows Proposition 21.2.1 gives a weaker answer, under its hypotheses: $k$ is perfect, $K = K_0(T)$ with $K_0$ finitely generated over $k$ with local monomialization and $T_1, \dots, T_j$ algebraically independent over $K_0$, and every $g_t$ is a torus flow for some $T_i$ over $K_0$, with a torus flow for every $T_i$. Then for every affine model $A$ of $K$ there is a monomial chart of $K$ with monomial denominators over $A$, given by Theorem 20.4.1, at which every $g_t$ is stable. The proposition does not say that this chart dominates the given chart $C$, so it does not answer Question 21.3.3 as stated. For perfect $k$, the fourth step of the corank $0$ case in Section 21.2 reduces the question, without the group laws, to the claim that $\operatorname{Hens}(F \cap \mathcal O) = F^h \cap \mathcal O$ for $F = K(a)$, which is not proved in this book.
+For torus flows Proposition 21.2.1 gives a weaker answer, under its hypotheses: $k$ is perfect, $K = K_0(T)$ with $K_0$ finitely generated over $k$ with local monomialization and $T_1, \dots, T_j$ algebraically independent over $K_0$, and every $g_t$ is a torus flow for some $T_i$ over $K_0$, with a torus flow for every $T_i$. Then for every affine model $A$ of $K$ there is a monomial chart of $K$ with monomial denominators over $A$, given by Theorem 20.4.1, at which every $g_t$ is stable. The proposition does not say that this chart dominates the given chart $C$, so it does not answer Question 21.3.3 as stated. For perfect $k$, the fourth step of the corank $0$ case in Section 21.2 answers the question, without the group laws.
 
 The chapter leaves the reader with Statement C, its two proved consequences (Proposition 21.1.3 and Corollary 21.1.5), one proved case (Proposition 21.2.1), computed solutions at a point of corank $0$ and at a point of corank $1$, and the list of what a proof must still do.
