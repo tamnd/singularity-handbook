@@ -159,7 +159,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Lemma 8.4.5 | SG0V10080M | `Singularity.LinkFrame.levelFibre_eq_singleton` | proved |
 | Lemma 8.4.7 | SG0V10080Q | `Singularity.LinkFrame.exists_isStable_stalkIso_chartRing`, `Singularity.LinkFrame.exists_isStable_controlsAt_chartRing` | proved |
 | Proposition 8.4.8 | SG0V10080R | `Singularity.LinkFrame.exists_controlsAt_of_hasLM`, `Singularity.LinkFrame.chartNearFibreAt_of_hasLM` | proved |
-| Theorem 8.5.1 | SG0V10080N | `Singularity.ReductionFFiniteInDim`, `Singularity.oneBlowup_of_propertyRAt` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
+| Theorem 8.5.1 | SG0V10080N | `Singularity.ReductionFFiniteInDim`, `Singularity.oneBlowup_of_framePatching` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
 | Corollary 8.5.2 | SG0V10080P | `Singularity.oneBlowup_of_statements`, `Singularity.exists_isStrongResolution_of_statements` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
 | Proposition 9.1.2 | SG0V100902 | `Singularity.isOpen_logRegularLocus`, `Singularity.katoChartNear`, `Singularity.IsLogRegular.isDomain_isIntegrallyClosed_isCohenMacaulay`, `Singularity.katoLogRefinement_of_charP` | proved |
 | Theorem 9.1.4 | SG0V100904 | `Singularity.existsUnique_isLogTaylorMap_stalk` | proved |
@@ -206,7 +206,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 11.4.1 | SG0V10110Q | `Singularity.LinkFrame.FrameSystem.localBoxAt_of_hasPropertyRAt`, `Singularity.LinkFrame.FrameSystem.chartsNearFibreAt_of_hasPropertyRAt` | proved |
 | Proposition 12.1.2 | SG0V101202 | `Singularity.LinkFrame.exists_logRegular_model_of_trivialFrame` | proved |
 | Theorem 12.1.3 | SG0V101203 | `Singularity.toricResolutionOfLogRegularCharP` | partial |
-| Proposition 12.1.4 | SG0V101204 | `Singularity.HasGlobalRTrivialFrames.exists_isNormalizedBlowup_regular` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
+| Proposition 12.1.4 | SG0V101204 | `Singularity.HasGlobalRTrivialFrames.exists_isNormalizedBlowup_regular_charP` | proved |
 | Lemma 12.2.1 | SG0V101205 | `Singularity.OneBlowup.ideal_conductorSheaf`, `Singularity.OneBlowup.le_comap_conductorSheaf_iff`, `Singularity.OneBlowup.mem_support_conductorSheaf_iff`, `Singularity.OneBlowup.exists_pow_le_conductorSheaf` | proved |
 | Lemma 12.2.2 | SG0V101206 | `Singularity.IsNormalizedBlowup.exists_isBlowup_integralClosurePowSheaf` | proved |
 | Lemma 12.2.4 | SG0V101207 | `Singularity.IsNormalization.isBlowup_comp_map` | proved |
@@ -401,7 +401,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 9 | 18 | 18 | 0 | 0 | 0 | 0 |
 | 10 | 14 | 14 | 0 | 0 | 0 | 0 |
 | 11 | 11 | 9 | 1 | 1 | 0 | 0 |
-| 12 | 11 | 9 | 1 | 1 | 0 | 0 |
+| 12 | 11 | 10 | 0 | 1 | 0 | 0 |
 | 13 | 23 | 21 | 0 | 2 | 0 | 0 |
 | 14 | 12 | 12 | 0 | 0 | 0 | 0 |
 | 15 | 16 | 16 | 0 | 0 | 0 | 0 |
@@ -415,23 +415,22 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 23 | 15 | 13 | 2 | 0 | 0 | 0 |
 | 24 | 11 | 6 | 0 | 0 | 5 | 0 |
 | 25 | 3 | 1 | 2 | 0 | 0 | 0 |
-| all | 369 | 313 | 34 | 9 | 13 | 0 |
+| all | 369 | 314 | 33 | 9 | 13 | 0 |
 
 []{#v10-app-d-named-hypotheses}**Table D.1.3 (named hypotheses).**
 
 | Result | Hypotheses |
 |---|---|
-| Theorem 1.6.4 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), Theorem 12.1.3 for integral schemes of finite type over an F-finite field of characteristic p |
-| Corollary 1.6.5 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), Theorem 12.1.3 for integral schemes of finite type over an F-finite field of characteristic p |
-| Theorem 1.6.6 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), Theorem 12.1.3 for integral schemes of finite type over an F-finite field of characteristic p |
+| Theorem 1.6.4 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open) |
+| Corollary 1.6.5 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open) |
+| Theorem 1.6.6 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open) |
 | Proposition 6.2.9 | Theorem 6.2.4 |
 | Proposition 6.2.10 | Theorem 6.2.4 |
 | Proposition 6.2.11 | A.2.3 |
 | Proposition 8.2.2 | A.2.3 |
-| Theorem 8.5.1 | Statement P (open), Theorem 12.3.1 |
+| Theorem 8.5.1 | Statement P (open) |
 | Corollary 8.5.2 | Statement M (open), Statement F (open), Statement C (open), Statement P (open) |
 | Theorem 11.2.4 | Statement P (open) |
-| Proposition 12.1.4 | Theorem 12.1.3 |
 | Corollary 17.2.14 | A.7.1, A.7.2, A.7.3 |
 | Theorem 17.3.2 | Statement 16.5.6 (open), Statement 16.6.4 (open) |
 | Theorem 17.4.1 | Statement 16.5.6 (open), Statement 16.6.4 (open) |
@@ -441,17 +440,17 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Corollary 17.6.4 | Statement 16.5.6 (open), Statement 16.6.4 (open), Statement 17.2.9 (open) |
 | Proposition 20.4.5 | Statement 16.5.6 (open), Statement 16.6.4 (open), Statement 17.2.9 (open) |
 | Corollary 21.1.5 | Statement C (open) |
-| Theorem 22.1.1 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), Theorem 12.1.3 for integral schemes of finite type over an F-finite field of characteristic p |
+| Theorem 22.1.1 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open) |
 | Theorem 22.1.3 | Statement 16.5.6 (open), Statement 16.6.4 (open), Statement 17.2.9 (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open) |
 | Theorem 22.1.4 | Statement 16.5.6 (open), Statement 16.6.4 (open), Statement 17.2.9 (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open) |
 | Corollary 22.2.1 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open) |
 | Corollary 22.2.2 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open) |
-| Corollary 22.2.3 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), Theorem 12.1.3 for integral schemes of finite type over an F-finite field of characteristic p |
+| Corollary 22.2.3 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open) |
 | Corollary 22.2.5 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open) |
 | Proposition 22.3.2 | A.7.1 |
 | Proposition 22.3.4 | A.7.1 |
 | Corollary 22.3.5 | A.7.1 |
-| Theorem 23.2.2 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open), Theorem 12.1.3 for integral schemes of finite type over an F-finite field of characteristic p |
+| Theorem 23.2.2 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open) |
 | Proposition 23.3.5 | A.6.8, A.6.9 |
 | Corollary 25.1.1 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open) |
 | Corollary 25.1.2 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open) |

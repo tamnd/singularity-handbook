@@ -88,7 +88,7 @@ Over a perfect field a regular scheme of finite type is smooth, and the conclusi
 
 Node: SG0V10010N · Lean: `Singularity.resolution_of_perfect`
 
-Lean: proved with the inputs of the proof of Theorem 12.3.1, `Singularity.OneBlowup.OneBlowupInputs`, as a further hypothesis: `Singularity.resolution_of_perfect` gives the conclusions of Theorem 22.1.1, from which Corollaries 22.2.1 and 22.2.2 follow, and the smoothness over $k$ of every regular scheme proper over a variety over $k$ and of the irreducible components of every snc divisor on it.
+Lean: proved with the inputs of the proof of Theorem 12.3.1, `Singularity.OneBlowup.OneBlowupInputs`, as a further argument, which Lean proves with no hypotheses, `Singularity.OneBlowup.OneBlowupInputs.of_charP`: `Singularity.resolution_of_perfect` gives the conclusions of Theorem 22.1.1, from which Corollaries 22.2.1 and 22.2.2 follow, and the smoothness over $k$ of every regular scheme proper over a variety over $k$ and of the irreducible components of every snc divisor on it.
 
 *Proof.* A perfect field is F-finite (Proposition 3.2.5), so Theorem 22.1.1 and Corollaries 22.2.1 and 22.2.2 apply. In each, $W = \operatorname{Bl}_J X$ is projective over every affine open subset of $X$ (Proposition 6.1.4(1)), in particular proper over $X$, hence of finite type over $k$, and it is regular. The irreducible components of an snc divisor on $W$, with their reduced structure, are regular (Lemma 8.1.2(1)) and of finite type over $k$. A regular scheme of finite type over a perfect field is smooth over it [RegSm]. $\square$
 

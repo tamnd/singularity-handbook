@@ -12,9 +12,9 @@ With the local hypothesis fixed, we can state the theorem that Part III proves. 
 
 **Theorem 8.5.1 (reduction theorem).** Let $k$ be an F-finite field of characteristic $p$ and $n \ge 0$, and assume Statement $\mathrm P_n(k)$ (Section 11.2). Assume further that every link frame $A$ over $k$ with $n(A) \le n$ has property (R) at every valuative point of $\mathcal L(A)$. Then $\mathrm{OB}_n(k)$ holds. In addition, for every pair $(X, B)$ over $k$ with $\dim X \le n$ and every coherent ideal $I \subseteq \mathcal O_X$ with $V(I) \subseteq B$, the strong resolution $J$ can be chosen so that, with $\sigma \colon W = \operatorname{Bl}_J X \to X$, the ideal $I\mathcal O_W$ is invertible and is generated at every point of $W$ by a monomial in local equations of the components of $\sigma^{-1}(B)$.
 
-Node: SG0V10080N · Lean: `Singularity.ReductionFFiniteInDim`, `Singularity.oneBlowup_of_propertyRAt`
+Node: SG0V10080N · Lean: `Singularity.ReductionFFiniteInDim`, `Singularity.oneBlowup_of_framePatching`
 
-Lean: the form with the inputs of Theorem 12.3.1 as hypotheses is `Singularity.oneBlowup_of_propertyRAt_of_inputs`.
+Lean: proved from Statement P alone, `Singularity.oneBlowup_of_framePatching`, since Theorem 12.3.1 over F-finite fields of characteristic $p$ is proved with no hypotheses, `Singularity.OneBlowup.strongResolutionOfGlobalR`. The form with Theorem 12.3.1 as a hypothesis is `Singularity.oneBlowup_of_propertyRAt`.
 
 *Proof.* Let $(X, B)$ be a pair over $k$ with $\dim X \le n$, and let $I \subseteq \mathcal O_X$ be a coherent ideal with $V(I) \subseteq B$. For the first assertion take $I = \mathcal O_X$.
 
@@ -32,7 +32,7 @@ The hypotheses of Theorem 8.5.1 make no reference to Statements M, F and C. Prop
 
 Node: SG0V10080P · Lean: in parts, below
 
-Lean: `Singularity.oneBlowup_of_statements` gives $\mathrm{OB}_n(k)$, and `Singularity.exists_isStrongResolution_of_statements` gives the resolution with $V(J) = \operatorname{Sing} X$. As in the corollary, both assume the Statements and the answers to Question 8.4.3 for $k$ alone. Both also take the inputs of Theorem 12.3.1, the results of Appendix A.3 that the book cites, as `Singularity.OneBlowup.OneBlowupInputs`, which Lean proves with no hypotheses, `Singularity.OneBlowup.OneBlowupInputs.of_charP`, from A.3.2 and Theorem 12.1.3 in characteristic $p$, `Singularity.toricResolutionOfLogRegularCharP`. `Singularity.linkPatchingInDim_of_statements` gives Statement P for links.
+Lean: `Singularity.oneBlowup_of_statements` gives $\mathrm{OB}_n(k)$, and `Singularity.exists_isStrongResolution_of_statements` gives the resolution with $V(J) = \operatorname{Sing} X$. As in the corollary, both assume the Statements and the answers to Question 8.4.3 for $k$ alone. Neither takes the inputs of Theorem 12.3.1, the results of Appendix A.3 that the book cites, as a hypothesis: Lean proves them with no hypotheses, `Singularity.OneBlowup.OneBlowupInputs.of_charP`, from A.3.2 and Theorem 12.1.3 in characteristic $p$, `Singularity.toricResolutionOfLogRegularCharP`. `Singularity.linkPatchingInDim_of_statements` gives Statement P for links.
 
 *Proof.* By Definition 8.4.1, property (R) at a point is the conjunction of clauses (R1), (R2) and (R3). So the positive answers to parts (a), (b) and (c) of Question 8.4.3, applied with the three Statements, say that every link frame $A$ over $k$ with $n(A) \le n$ has property (R) at every valuative point. Theorem 8.5.1, with Statement $\mathrm P_n(k)$, gives $\mathrm{OB}_n(k)$, and Corollary 8.1.6 gives the resolution. $\square$
 
