@@ -123,7 +123,7 @@ For regular rings with residue field $k$ there is a simpler test. It only asks f
 
 Status: a result of this project from the iso research notes, checked by the referee report on them, which found it correct after its repairs. We use its repair R10: the two forms of the hypothesis are equivalent. It rests on Proposition 9.86.8, parts 1 and 2, Lemma 9.87.3, (S4), (S5) and the dimension formula for affine domains [Mat, Section 5].
 
-This statement is not in Lean.
+Lean: in part. The direction that Target T5 uses, with the repair R2 (b), is `Singularity.T5CompletionKrullDim.isolationCriterion_of_completionNormal'`, from the named statement `Singularity.T5CompletionFlatness.CompletionNormal` alone, the part of (S5) that the proof uses. The regularity of $S_1$ in the completion step is `Singularity.T5CompletionKrullDim.isRegularLocalRing_of_completionNormal'` (tamnd/singularity-lean#2968), also from `CompletionNormal` alone. The other direction, which uses Proposition 9.86.8, is not in Lean.
 
 *Proof.* The two forms of the hypothesis are equivalent. If $C \subseteq T \cap F$, then $\operatorname{Frac}(T \cap F) = F$. Conversely, $F$ is finitely generated over $k$, and each generator is a quotient of two elements of $T \cap F$. These finitely many elements generate a $k$-algebra $C \subseteq T$ with $\operatorname{Frac}(C) = F$.
 
