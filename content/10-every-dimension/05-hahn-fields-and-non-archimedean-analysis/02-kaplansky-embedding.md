@@ -30,9 +30,9 @@ The field $\hat\Omega$ is a Hahn field with exponents in $\mathbb R$ and a resid
 
 **Definition 5.2.2 (the universal field).** Let $\kappa \supseteq k$ be an algebraically closed field whose transcendence degree over $k$ is larger than $\aleph_0$ and larger than the cardinality of $k$. Put $$\hat\Omega = \kappa((t^{\mathbb R})), \qquad \lvert f\rvert = e^{-\min\operatorname{supp} f}.$$ A *subfield* of $\hat\Omega$ is a field $k \subseteq L \subseteq \hat\Omega$ with the restricted absolute value. An *isometric automorphism* of $\hat\Omega$ is a field automorphism $g$ with $\lvert g(f)\rvert = \lvert f\rvert$ for all $f$.
 
-Node: SG0V100508 · Lean: none
+Node: SG0V100508 · Lean: `Singularity.Charts.IsModelField`
 
-Lean: only the absolute value `Singularity.Charts.absVal` on the Hahn field over kappa, without the conditions on the transcendence degree of kappa.
+Lean: the conditions on $\kappa$ are `Singularity.Charts.IsModelField`, the absolute value of $\hat\Omega$ is `Singularity.Charts.absVal`, and isometric automorphisms and embeddings are `Singularity.Charts.IsIsometric` and `Singularity.Charts.IsIsometricEmbedding`. Such a field $\kappa$ exists over every $k$, `Singularity.Charts.exists_isModelField`.
 
 By Theorems 5.1.4 to 5.1.6, $\hat\Omega$ is an algebraically closed, perfect, maximal and complete valued field with value group $\mathbb R$ and residue field $\kappa$. The field $k$ sits in $\kappa$, hence in $\hat\Omega$ as constants, and $\lvert c\rvert = 1$ for $c \in k^\times$. Every isometric automorphism maps the valuation ring to itself and so induces an automorphism of the residue field $\kappa$.
 

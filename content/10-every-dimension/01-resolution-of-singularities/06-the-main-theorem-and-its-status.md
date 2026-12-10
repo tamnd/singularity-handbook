@@ -20,7 +20,7 @@ Every perfect field is F-finite, with $[k : k^p] = 1$. The field $\mathbb F_p(t_
 
 **Definition 1.6.2 (class (FU)).** A field $K$ of characteristic $p > 0$ is in *class (FU)* if every finite subset of $K$ lies in an F-finite subfield $K_0 \subseteq K$ such that the extension $K/K_0$ is separable.
 
-Node: SG0V10010G · Lean: none
+Node: SG0V10010G · Lean: `Singularity.IsFU`
 
 Every F-finite field is in class (FU): take $K_0 = K$. Section 23.2 shows that every separably generated extension of an F-finite field, and every algebraic extension of an F-finite field, is in class (FU); the proof of the second uses Mac Lane's criterion for separability (Theorem 3.2.7). A field outside class (FU) is $\mathbb F_p(t_1, t_2, \dots)((s))$; Section 23.3 proves this.
 
