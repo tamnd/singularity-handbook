@@ -136,6 +136,14 @@ Lean: `Singularity.Monomialization.existsUnique_newton_of_isHenselianIn`, with t
 
 [The third claim provides separating polynomials: elements of the base that control the values $|P_k(b_0)|$ of the coefficients of the $q$-adic expansion of Definition 16.3.1 uniformly as the centre moves through the disc.]{.unproved latex-cmd="hbwarn"} The outline takes generic linear combinations when $k$ is infinite, and uses B. H. Neumann's lemma on coverings of a group by finitely many cosets when $k$ is finite.
 
+*Separating linear forms over an infinite field.* A first step of the outline for infinite $k$ is proved: generic linear combinations separate a point from finitely many others. Let $Q \in \Omega^2$, let $\rho \ge 0$, and let $S$ be a finite set of points $P \in \Omega^2$ with $\max(|P_1 - Q_1|, |P_2 - Q_2|) \ge \rho$. If $k$ is infinite, there is $\lambda \in k$ such that the linear form $q = X_1 + \lambda X_2$ satisfies $|q(P) - q(Q)| \ge \rho$ for every $P \in S$. In particular some polynomial $q \in k[X_1, X_2]$ separates $Q$ from every point of $S$ at the distance $\rho$.
+
+*Proof.* Every nonzero element of $k$ has absolute value $1$ in $\Omega$. Let $P \in S$ and put $d = P - Q$, so that $q(P) - q(Q) = d_1 + \lambda d_2$. Suppose that $|d_1 + \lambda d_2| < \rho$ and $|d_1 + \mu d_2| < \rho$ with $\lambda \ne \mu$ in $k$. The difference is $(\lambda - \mu)d_2$, so $|d_2| < \rho$, and then $|d_1| \le \max(|d_1 + \lambda d_2|, |\lambda d_2|) < \rho$, against $\max(|d_1|, |d_2|) \ge \rho$. So each $P \in S$ excludes at most one $\lambda$. As $S$ is finite and $k$ is infinite, some $\lambda \in k$ is excluded by no $P \in S$. $\square$
+
+The case of a finite $k$, and the uniformity as the centre moves through the disc, are not proved, so the third claim keeps its mark.
+
+Lean: `Singularity.Monomialization.exists_separatingLinear_of_infinite` and `Singularity.Monomialization.exists_separatingPoly_of_infinite`, through `Singularity.Monomialization.eq_of_absVal_add_mul_lt`.
+
 [The fourth claim is that the Taylor map $U' \mapsto z_i = w_0 + \varpi U'$, for a scale $\varpi$ in the base, maps the disc of the new variable onto the part of the $z_i$-line that corresponds to the disc of $T$, and is an isometry up to the factor $|\varpi|$.]{.unproved latex-cmd="hbwarn"} This is what lets zeros of the exchange polynomial near $z_i$ be compared with zeros of $\psi$ near $U$.
 
 The fifth claim is about truncation. [It says that truncating the exchange polynomial, recentred at $w_0$ and scaled by $\varpi$, at the MacLane degree $m$ gives a nonzero $\psi' \in l'[Y]$, that $(l', U')$ is a state with $|U'| < 1$, and that $\mathrm{pot}(l', U', \psi') \le m$.]{.unproved latex-cmd="hbwarn"} With Proposition 16.6.3 this gives (i) when $\delta$ is attained. The field $l'$ need not lie in $l(T)$, and $U'$ need not be a simple function of $T$: in Example 16.6.5 the new field $k(w, U)$ does not contain the new variable $u$.
