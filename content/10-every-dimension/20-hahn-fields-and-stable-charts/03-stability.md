@@ -16,7 +16,7 @@ Throughout, $L$ is a subfield of $\hat\Omega$ finitely generated over $k$, with 
 
 **Definition 20.3.1 (stable).** Let $C = (R; z_1, \dots, z_r; y; w)$ be a monomial chart of $L$ and $g$ a generic flow over $(L, a)$. The flow $g$ is *stable at $C$* if $$g(H(C, a)) = H(C, a) \qquad\text{and}\qquad g(z_i)/z_i \in H(C, a) \quad (i = 1, \dots, r).$$
 
-Node: SG0V10200J · Lean: none
+Node: SG0V10200J · Lean: `Singularity.Charts.IsStableAt`
 
 Since $g$ is isometric, $u_i = g(z_i)/z_i$ has absolute value $1$, and since $H = H(C, a)$ is Hensel closed (Lemma 20.2.6 (c)), $u_i^{-1} \in H$. So at a stable chart $u_i$ is a unit of $H$, and a monomial $ez^m$ of $C$ goes to $g(e)u^m\cdot z^m$, a unit of $H$ times the same Laurent monomial in the coordinates. The first condition alone does not give the second: in Remark 20.3.4 below the flow maps $H(C, a)$ onto itself, but $g(z_1)/z_1 \notin H(C, a)$.
 
