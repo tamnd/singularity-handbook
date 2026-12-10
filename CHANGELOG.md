@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.131] - 2026-12-10
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.146. The first clause of Theorem 6.2.4, that a domain of finite type over a quasi-excellent ring has a finite normalization, is proved, from Appendix A.1.19 and the birational case of the theorem of Nagata. Theorem 6.2.4 is now recorded in parts and stays partial, since its second clause needs the G-ring property of Theorem 5.1.7, part 2. Propositions 6.2.9 and 6.2.10 no longer rest on Theorem 6.2.4 and are proved. Lean now proves Hochster's theorem in characteristic 0 for the monoid algebra of a log chart, the toric input of Theorem 6.3.5(1) and Appendix A.3.1(a) in equal characteristic 0. That case is not yet assembled, so their status does not change. A direct proof of Proposition 6.2.11(3) without Appendix A.2.3 is in progress, and its status does not change. Appendix D now counts 316 of the 369 results as proved, 31 as proved from named hypotheses, 9 as partial and 13 as stated.
+
 ## [0.15.130] - 2026-12-10
 
 ### Changed
