@@ -14,7 +14,7 @@ Throughout, $p$ is a prime number and $k$ is the ground field, of characteristic
 |---|---|---|
 | $\operatorname{Reg}X$, $\operatorname{Sing}X$ | the regular locus and the singular locus of a locally Noetherian scheme | Definition 1.1.1 |
 | excellent, quasi-excellent | the conditions on formal fibres, openness of regular loci and universal catenarity | Definition 1.1.2 |
-| resolution | a proper morphism from a regular scheme that is an isomorphism over a dense open set containing $\operatorname{Reg}X$ | Definitions 1.1.3 and 8.1.5 |
+| resolution | a proper morphism $\pi \colon Y \to X$ with $Y$ regular that is an isomorphism over an open set $U$ containing $\operatorname{Reg}X$, with $\pi^{-1}(U)$ dense in $Y$; Definition 1.1.3 takes $U = \operatorname{Reg}X$ | Definitions 1.1.3 and 8.1.5 |
 | $\nu \colon \tilde X \to X$ | the normalization of a reduced Noetherian scheme | Definition 1.1.4 |
 | $Q(A)$ | the total ring of fractions of a ring $A$ | Definition 1.1.4 |
 | snc | simple normal crossings | Definitions 1.2.1, 6.3.1 and 8.1.1 |
