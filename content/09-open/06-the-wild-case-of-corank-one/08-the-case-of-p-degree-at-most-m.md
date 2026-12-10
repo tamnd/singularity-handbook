@@ -192,7 +192,7 @@ By Corollary 6.8.14 and Theorem 6.8.3, HR($F$) can fail only when $d = m + 1$, t
 
 **Problem 6.8.16 (HR-an, the open case in henselian form).** Let $(F, \nu)$ be in the Setting, and assume that $\hat F$ is separable over $F$. Show that there is $\zeta \in (F^h)^{m+1}$ such that $\nu(\zeta_1), \dots, \nu(\zeta_m)$ are linearly independent over $\mathbb{Q}$ and $F^h$ is the henselization of $k(\zeta)$, that is, $h_{F^h}(k(\zeta)) = F^h$.
 
-Status: open.
+Status: solved by Theorem 7.14.1, part 1, with Theorem 5.1.1 for the tame fields. These theorems give M($F$) for each $(F, \nu)$ in the Setting: Theorem 7.14.1, part 1, when $s < m$, and Theorem 5.1.1 when $s = m$. Proposition 3.50.7 turns M($F$) into HR($F$), so there are $x \in F^m$ and $t \in F$ with $\nu(x_1), \dots, \nu(x_m)$ linearly independent over $\mathbb{Q}$ and $k(x, t) \subseteq F \subseteq k(x, t)^h$. Then $\zeta = (x, t)$ has $h_{F^h}(k(\zeta)) = F^h$. Theorem 7.14.1 is a result of this project with a complete written proof, and Theorem 5.1.1 is a claim of this project with a written proof. The proofs are new, they are not yet in a journal, and no outside expert has read them. The problem was open when this section was written, and we keep its statement and the text after it as they were.
 
 This statement is not in Lean.
 

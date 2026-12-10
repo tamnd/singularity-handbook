@@ -249,7 +249,7 @@ Conversely, assume the condition, and let $\mathbb{F}$ and $s \in \mathbb{F} \se
 
 **Problem 6.12.17 (polynomials in the open class).** Let $m \ge 3$, let $\mathbb{F}$ be a rational complete field of rational rank $m$ of the analytic regime with $\dim_{\mathbb{F}_p}\Gamma/p\Gamma < m$, and let $(T, X)$ be a rational coordinate system of $\mathbb{F}$. Show that each $s \in k[T, X]$ with $s \notin k[T^p, X^p]$ lies in $\mathcal{S}$.
 
-Status: open.
+Status: solved by Theorem 7.14.1, part 2, which proves (UP$_m$) for each $m \ge 1$, so $\mathcal{S} = \mathbb{F} \setminus \mathbb{F}^p$. An element $s \in k[T, X]$ with $s \notin k[T^p, X^p]$ is not in $\mathbb{F}^p$ by Proposition 6.12.11, part 1, so it lies in $\mathcal{S}$. Theorem 7.14.1 is a result of this project with a complete written proof in this handbook. The proof is new, it is not yet in a journal, and no outside expert has read it. The problem was open when this section was written, and we keep its statement and the text after it as they were. Lean proves (UP$_m$) for each $m$ with no named hypothesis (`Singularity.T3StepByPthRootProof.stepByPthRootProblem_holds`, tamnd/singularity-lean#1035).
 
 This statement is not in Lean.
 

@@ -479,7 +479,7 @@ This statement is not in Lean.
 
 **Problem 6.32.26 (two distances in one coset).** Find data of the kind of this section for which $d(x_a) - d(x_b) \in \Gamma \setminus \{0\}$ for some $a \ne b$, and decide (UP) for the field. This is an instance of Problem 6.22.24.
 
-Status: open.
+Status: open for the first part, the search for such data. The second part has the answer yes for each such field: Theorem 7.14.1, part 2, proves (UP$_m$) for each rational complete field of rational rank $m$ of the analytic regime, for each $m \ge 1$. Theorem 7.14.1 is a result of this project with a complete written proof in this handbook. The proof is new, it is not yet in a journal, and no outside expert has read it.
 
 This statement is not in Lean.
 
@@ -491,7 +491,7 @@ This statement is not in Lean.
 
 **Problem 6.32.28 (a variant with $s = 1$).** Find a variant of the cyclic design whose value group is not $p$-divisible, for example with $\dim_{\mathbb{F}_p}\Gamma/p\Gamma = 1$, and whose coordinate distances lie in pairwise different cosets of $\Gamma$. Decide (UP) for its field. This is the last question of Problem 6.31.17 for this design.
 
-Status: open.
+Status: open for the first part, the search for such a variant. The second part has the answer yes for each such field: Theorem 7.14.1, part 2, proves (UP$_m$) for each rational complete field of rational rank $m$ of the analytic regime, for each $m \ge 1$. Theorem 7.14.1 is a result of this project with a complete written proof in this handbook. The proof is new, it is not yet in a journal, and no outside expert has read it.
 
 This statement is not in Lean.
 

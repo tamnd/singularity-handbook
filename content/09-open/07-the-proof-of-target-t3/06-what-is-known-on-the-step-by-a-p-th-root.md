@@ -628,7 +628,7 @@ We rank the problems by one rule. A problem comes first if a positive answer giv
 
 **Problem 7.6.32 (the immediate elements).** Let $m \ge 3$, and let $\mathbb{F}$ be a rational complete field of rational rank $m$ of the analytic regime. Show that each immediate element of $\mathbb{F}$ is good.
 
-Status: open.
+Status: solved by Theorem 7.14.1, part 2, which proves (UP$_m$) for each $m \ge 1$. By Proposition 7.6.2, part 5, (UP$_m$) for $\mathbb{F}$ is the statement that each immediate element of $\mathbb{F}$ is good. Theorem 7.14.1 is a result of this project with a complete written proof in this handbook. The proof is new, it is not yet in a journal, and no outside expert has read it. The problem was open when this section was written, and we keep its statement as it was. Lean proves (UP$_m$) for each $m$ with no named hypothesis (`Singularity.T3StepByPthRootProof.stepByPthRootProblem_holds`, tamnd/singularity-lean#1035).
 
 This statement is not in Lean.
 

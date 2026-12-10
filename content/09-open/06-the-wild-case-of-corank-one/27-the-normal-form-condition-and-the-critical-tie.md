@@ -285,7 +285,7 @@ By Corollary 6.27.2, part 2, and Proposition 6.27.9, the condition (NF$\parallel
 2. $J = \{1\}$ and the pure ties $s = g + g'y^p$ of Problem 6.16.15, with $g, g' \in \mathbb{F}_0 \setminus \mathbb{F}_0^p$ and $d_0(g) = d_0(g') + pw$;
 3. the elements $s$ with a tie for which $A(s)$ has three or more elements. By Proposition 6.19.14, part 2, $|A(s)| \le m_0 + 2$.
 
-Status: open.
+Status: open in the (NF) form for parts 2 and 3. Part 1 has the answer yes in the (NF) form by Theorem 6.29.7 (Section 6.29), with the status of that theorem, and Theorem 6.29.13 gives (NF) for the pure ties of part 2 that satisfy its conditions (a) and (b). The weaker question, whether $s \in \mathcal{S}(\mathbb{F})$, has the answer yes for each part by Theorem 7.14.1, part 2: the field $\mathbb{F}$ is a rational complete field of the analytic regime (Proposition 6.16.4, parts 1 and 3), (UP) holds for it, and each element with a tie lies outside $\mathbb{F}^p$ (Definition 6.16.9). Theorem 7.14.1 is a result of this project with a complete written proof in this handbook. The proof is new, it is not yet in a journal, and no outside expert has read it.
 
 This statement is not in Lean.
 
