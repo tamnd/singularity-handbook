@@ -26,7 +26,7 @@ Node: SG0V10100B · Lean: `Singularity.Patching.exists_visible_univ`
 
 *Proof.* Take $\alpha = \beta = 0$, reals $x' < x < 0$, and any $s_0 \in M_\emptyset$, which exists because $M_\emptyset$ is nonempty. The set $\{\alpha - \beta \le x\} = \{0 \le x\}$ is empty, so the hypothesis of Theorem 10.2.1 holds, and the theorem gives $s$. $\square$
 
-For the link of a frame (Chapter 11), Corollary 10.2.2 says that for every stable ideal $J$ there is a stable ideal $I$ that controls $J$ at every point of the link. This is the global input of the method: Chapter 12 turns such an $I$ into one blowup that makes $J$ principal, and the induction of Chapter 11 makes repeated use of the relative form.
+For the link of a frame (Chapter 11), Corollary 10.2.2 says that [for every stable ideal $J$ there is a stable ideal $I$ that controls $J$ at every point of the link]{.unproved latex-cmd="hbwarn"}. This is the global input of the method: Chapter 12 turns such an $I$ into one blowup that makes $J$ principal, and the induction of Chapter 11 makes repeated use of the relative form.
 
 ### Plan of the proof
 
