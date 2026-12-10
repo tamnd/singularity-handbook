@@ -18,7 +18,7 @@ Throughout, $k$ is an F-finite field of characteristic $p > 0$ and $n \ge 0$. A 
 
 Node: SG0V102203 · Lean: `Singularity.logResolution_of_statements`
 
-Lean: proved with the inputs of the proof of Theorem 12.3.1, `Singularity.OneBlowup.OneBlowupInputs` (Theorem 12.1.3 for integral schemes of finite type over an F-finite field of characteristic $p$, `Singularity.toricResolutionOfLogRegularCharP`), as a further hypothesis, which Lean proves with no hypotheses, `Singularity.OneBlowup.OneBlowupInputs.of_charP`.
+Lean: proved, with the hypotheses of Theorem 22.1.1, `Singularity.MainInputsOver`. The inputs of the proof of Theorem 12.3.1 are not hypotheses: Lean proves Theorem 12.1.3 for integral schemes of finite type over an F-finite field of characteristic $p$, `Singularity.toricResolutionOfLogRegularCharP`.
 
 *Proof.* The set $\operatorname{Sing} X$ is closed and nowhere dense (Step 3 of the proof of Theorem 22.1.1), so $B = \operatorname{Sing} X \cup E$ is closed and nowhere dense and contains $\operatorname{Sing} X$: the pair $(X, B)$ is a pair in the sense of Definition 8.1.3. By Theorem 22.1.1(1) it has a strong resolution $J$. Then $V(J) \subseteq B$ by condition (a), $\operatorname{Sing} X \subseteq V(J)$ by Proposition 8.1.4(3), $W$ is regular by (b) and $\sigma^{-1}(B)$ is an snc divisor by (c). By Proposition 8.1.4(1), $\sigma$ is an isomorphism over $X \smallsetminus V(J)$, which contains $X \smallsetminus B$. This is Remark 8.1.8. $\square$
 
@@ -43,7 +43,7 @@ The pair form of Theorem 22.1.1 with a boundary containing the zero set of an id
 
 Node: SG0V102204 · Lean: `Singularity.monomialPrincipalization_of_statements`
 
-Lean: proved with the inputs of the proof of Theorem 12.3.1, `Singularity.OneBlowup.OneBlowupInputs` (Theorem 12.1.3 for integral schemes of finite type over an F-finite field of characteristic $p$, `Singularity.toricResolutionOfLogRegularCharP`), as a further hypothesis, which Lean proves with no hypotheses, `Singularity.OneBlowup.OneBlowupInputs.of_charP`.
+Lean: proved, with the hypotheses of Theorem 22.1.1, `Singularity.MainInputsOver`. The inputs of the proof of Theorem 12.3.1 are not hypotheses: Lean proves Theorem 12.1.3 for integral schemes of finite type over an F-finite field of characteristic $p$, `Singularity.toricResolutionOfLogRegularCharP`.
 
 *Proof.* Step 1 (the pair). The set $B$ is a finite union of closed nowhere dense subsets, so it is closed and nowhere dense, and it contains $\operatorname{Sing} X$; so $(X, B)$ is a pair, and $V(I) \subseteq B$.
 
@@ -88,7 +88,7 @@ Over a perfect field a regular scheme of finite type is smooth, and the conclusi
 
 Node: SG0V10010N · Lean: `Singularity.resolution_of_perfect_charP`
 
-Lean: proved, `Singularity.resolution_of_perfect_charP`, whose only hypotheses are the open $\mathrm M_n(k)$, $\mathrm F_n(k)$, $\mathrm C_n(k)$ and $\mathrm P_n(k)$ and parts (a), (b) and (c) of Question 8.4.3 for $k$ and $n$, together `Singularity.MainInputsOver`, as for Theorem 22.1.1. It is `Singularity.resolution_of_perfect` with the inputs of the proof of Theorem 12.3.1, `Singularity.OneBlowup.OneBlowupInputs`, filled by `Singularity.OneBlowup.OneBlowupInputs.of_charP`, which has no hypotheses. It gives the conclusions of Theorem 22.1.1, from which Corollaries 22.2.1 and 22.2.2 follow, and the smoothness over $k$ of every regular scheme proper over a variety over $k$ and of the irreducible components of every snc divisor on it.
+Lean: proved, `Singularity.resolution_of_perfect_charP`, whose only hypotheses are the open $\mathrm M_n(k)$, $\mathrm F_n(k)$, $\mathrm C_n(k)$ and $\mathrm P_n(k)$ and parts (a), (b) and (c) of Question 8.4.3 for $k$ and $n$, together `Singularity.MainInputsOver`, as for Theorem 22.1.1. As there, the inputs of the proof of Theorem 12.3.1 are proved in characteristic $p$ and are not hypotheses. It gives the conclusions of Theorem 22.1.1, from which Corollaries 22.2.1 and 22.2.2 follow, and the smoothness over $k$ of every regular scheme proper over a variety over $k$ and of the irreducible components of every snc divisor on it.
 
 *Proof.* A perfect field is F-finite (Proposition 3.2.5), so Theorem 22.1.1 and Corollaries 22.2.1 and 22.2.2 apply. In each, $W = \operatorname{Bl}_J X$ is projective over every affine open subset of $X$ (Proposition 6.1.4(1)), in particular proper over $X$, hence of finite type over $k$, and it is regular. The irreducible components of an snc divisor on $W$, with their reduced structure, are regular (Lemma 8.1.2(1)) and of finite type over $k$. A regular scheme of finite type over a perfect field is smooth over it [RegSm]. $\square$
 
@@ -115,7 +115,7 @@ Statement M with $\Psi = \emptyset$ is local uniformization for valuations of ra
 
 Node: SG0V102205 · Lean: `Singularity.localUniformization_of_statements_charP`
 
-Lean: parts (1) and (2) together, proved with the inputs of the proof of Theorem 12.3.1, `Singularity.OneBlowup.OneBlowupInputs` (Theorem 12.1.3 for integral schemes of finite type over an F-finite field of characteristic $p$, `Singularity.toricResolutionOfLogRegularCharP`), as a further hypothesis, which Lean proves with no hypotheses, `Singularity.OneBlowup.OneBlowupInputs.of_charP`. The form with that input filled is `Singularity.localUniformization_of_statements_charP`, whose only hypotheses are the open $\mathrm M_n(k)$, $\mathrm F_n(k)$, $\mathrm C_n(k)$ and $\mathrm P_n(k)$ and parts (a), (b) and (c) of Question 8.4.3 for $k$ and $n$, together `Singularity.MainInputsOver`.
+Lean: parts (1) and (2) together, proved, `Singularity.localUniformization_of_statements_charP`, whose only hypotheses are the open $\mathrm M_n(k)$, $\mathrm F_n(k)$, $\mathrm C_n(k)$ and $\mathrm P_n(k)$ and parts (a), (b) and (c) of Question 8.4.3 for $k$ and $n$, together `Singularity.MainInputsOver`. The inputs of the proof of Theorem 12.3.1 are not hypotheses: Lean proves Theorem 12.1.3 for integral schemes of finite type over an F-finite field of characteristic $p$, `Singularity.toricResolutionOfLogRegularCharP`.
 
 *Idea of the proof.* Resolve $\operatorname{Spec} A$ by one blowup that also makes the numerators and denominators of the elements of $\Psi$ monomial (Corollary 22.2.2), find the centre of $V$ on the blowup by the valuative criterion, and take for $B$ the affine chart of the blowup that contains it.
 
