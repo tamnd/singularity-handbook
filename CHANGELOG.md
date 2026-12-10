@@ -4,6 +4,13 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.132] - 2026-12-10
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.147. Theorem 6.3.5(1), Appendix A.3.1(a) and Proposition 9.1.2(b) are proved in equal characteristic 0 as well as in characteristic p: a log regular Noetherian local ring whose residue field has characteristic 0 is a normal Cohen-Macaulay domain. Kato's theorem stays cited only in mixed characteristic, so Theorem 6.3.5 stays partial and Proposition 9.1.2 stays proved. Appendix D still counts 316 of the 369 results as proved, 31 as proved from named hypotheses, 9 as partial and 13 as stated.
+- Volume 9: Lean now proves both sentences of Theorem 7.13.36 (Temkin's Theorem C), including $l = k$ when $k$ is algebraically closed in $K$.
+
 ## [0.15.131] - 2026-12-10
 
 ### Changed
