@@ -451,6 +451,6 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 22.3.4 | A.7.1 |
 | Corollary 22.3.5 | A.7.1 |
 | Theorem 23.2.2 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open) |
-| Proposition 23.3.5 | A.6.8, A.6.9 |
+| Proposition 23.3.5 | A.6.9 |
 | Corollary 25.1.1 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open) |
 | Corollary 25.1.2 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open) |

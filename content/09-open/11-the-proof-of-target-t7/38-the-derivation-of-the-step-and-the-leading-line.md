@@ -247,7 +247,7 @@ A positive answer to part 1 proves that each step with $m = 2$ that has a polyno
 
 ### What this section does not prove
 
-- It does not solve Problem 11.35.11, Problem 11.33.12 or Problem 11.29.17, which stay open. Problem 11.9.9 is solved by Theorem 7.14.1, part 1 (see Problem 11.9.9). It does not prove that obstructed steps exist, and it does not prove that they do not exist. Corollary 11.38.9 and the second question of Problem 11.38.13, part 2, have the same logical strength as Problem 11.35.11, part 2.
+- It does not solve Problem 11.35.11, Problem 11.33.12 or Problem 11.29.17. The first two stay open. Problem 11.29.17 is solved by Theorem 7.14.1, part 1, with Theorem 5.1.1 for the tame fields (see Problem 11.29.17). Problem 11.9.9 is solved by Theorem 7.14.1, part 1 (see Problem 11.9.9). It does not prove that obstructed steps exist, and it does not prove that they do not exist. Corollary 11.38.9 and the second question of Problem 11.38.13, part 2, have the same logical strength as Problem 11.35.11, part 2.
 - It does not prove that each step with $m = 2$ is unobstructed. It proves this only for the steps with a generator that has an expansion with a nondegenerate leading line, or a polynomial expansion whose terms outside $p\mathbb{Z}^{m+1}$ all have the same value, or a generator whose full log Jacobian ideal is a nonzero element times a monomial ideal on some ring, or a good ring of $E'$ as in Corollary 11.38.5.
 - It does not prove that the Newton process stops, for any $m$.
 - It does not prove that a good ring of $E'$ makes the step unobstructed in general.
