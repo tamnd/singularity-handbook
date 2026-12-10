@@ -369,7 +369,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 23.2.10 | SG0V10230D | `Singularity.regularMap_baseChange` | proved |
 | Proposition 23.3.2 | SG0V10230F | `Singularity.resolution_of_ownHull` | proved |
 | Theorem 23.3.3 | SG0V10230G | `Singularity.not_isFU_laurent` | proved |
-| Proposition 23.3.5 | SG0V10230H | `Singularity.InfLaurent.not_descends_ellipticPair` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
+| Proposition 23.3.5 | SG0V10230H | `Singularity.InfLaurent.not_descends_ellipticPair` | proved |
 | Theorem 23.3.7 | SG0V10230J | `Singularity.resolution_iff_ownHull_infinite` | proved |
 | Proposition 24.1.2 | SG00000018 | `Singularity.Examples.narasimhan` | proved |
 | Theorem 24.2.2 | SG00000015 | `Singularity.residualOrderAlong_pointChart_le` | proved |
@@ -412,10 +412,10 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 20 | 16 | 15 | 1 | 0 | 0 | 0 |
 | 21 | 5 | 4 | 1 | 0 | 0 | 0 |
 | 22 | 11 | 1 | 10 | 0 | 0 | 0 |
-| 23 | 15 | 13 | 2 | 0 | 0 | 0 |
+| 23 | 15 | 14 | 1 | 0 | 0 | 0 |
 | 24 | 11 | 6 | 0 | 0 | 5 | 0 |
 | 25 | 3 | 1 | 2 | 0 | 0 | 0 |
-| all | 369 | 319 | 29 | 8 | 13 | 0 |
+| all | 369 | 320 | 28 | 8 | 13 | 0 |
 
 []{#v10-app-d-named-hypotheses}**Table D.1.3 (named hypotheses).**
 
@@ -447,6 +447,5 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Proposition 22.3.4 | A.7.1 |
 | Corollary 22.3.5 | A.7.1 |
 | Theorem 23.2.2 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open) |
-| Proposition 23.3.5 | A.6.9 |
 | Corollary 25.1.1 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open) |
 | Corollary 25.1.2 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open) |
