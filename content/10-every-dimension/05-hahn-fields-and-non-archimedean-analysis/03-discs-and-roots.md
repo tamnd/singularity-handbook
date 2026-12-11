@@ -148,7 +148,7 @@ Step 6: conclusion. By Steps 2 and 5, $\operatorname{dist}(\tau, H) \le \max(\lv
 
 The theorem and its proof hold with $\hat\Omega$ replaced by any large valued field of characteristic $p$ in the sense of Section 19.3: algebraically closed, spherically complete, with an absolute value trivial on $k$ that takes every value, and with a residue field of uncountable transcendence degree over $k$. The proof uses only the extension of isometric embeddings of Theorem 5.2.5 and elements of every value.
 
-Lean: the theorem in a large valued field is the proposition `Singularity.Arc.AxSenTateInLargeField`, which is not proved (tamnd/singularity-lean#3217).
+Lean: the theorem in a large valued field is the proposition `Singularity.Arc.AxSenTateInLargeField` (tamnd/singularity-lean#3217), proved as `Singularity.Arc.axSenTateInLargeField` (tamnd/singularity-lean#3274).
 
 ### E3 through discs
 
