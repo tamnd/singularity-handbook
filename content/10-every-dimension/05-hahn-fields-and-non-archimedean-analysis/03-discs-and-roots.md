@@ -146,6 +146,10 @@ Step 5: the barycentre. We claim $\operatorname{dist}(\alpha, H) < r''$. Suppose
 
 Step 6: conclusion. By Steps 2 and 5, $\operatorname{dist}(\tau, H) \le \max(\lvert\tau - \alpha\rvert, \operatorname{dist}(\alpha, H)) < r''$. Since $H \subseteq \hat C$ and every element of $\hat C$ is a limit of elements of $C$, $\operatorname{dist}(\tau, M^{\mathrm{perf}}) = \operatorname{dist}(\tau, \hat C) \le \operatorname{dist}(\tau, H) < r''$. As $r'' > r$ was arbitrary, $\operatorname{dist}(\tau, M^{\mathrm{perf}}) \le r$. $\square$
 
+The theorem and its proof hold with $\hat\Omega$ replaced by any large valued field of characteristic $p$ in the sense of Section 19.3: algebraically closed, spherically complete, with an absolute value trivial on $k$ that takes every value, and with a residue field of uncountable transcendence degree over $k$. The proof uses only the extension of isometric embeddings of Theorem 5.2.5 and elements of every value.
+
+Lean: the theorem in a large valued field is the proposition `Singularity.Arc.AxSenTateInLargeField`, which is not proved (tamnd/singularity-lean#3217).
+
 ### E3 through discs
 
 **Example 5.3.8 (E3 through discs).** Let $k$ be perfect, embed $k((x))$ into $\hat\Omega$ by $x \mapsto t$, and let $L = k(x)^{\mathrm{perf}}$, with its Henselization $L^h$ inside $\hat\Omega$, and $\vartheta = \sum_{i \ge 1}x^{-1/p^i}$ as in Example 5.1.7.
