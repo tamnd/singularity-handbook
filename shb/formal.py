@@ -143,7 +143,8 @@ def labels(vol: Volume) -> dict[str, tuple[str, str]]:
 def hypotheses(vol: Volume, smap: Map, rs: list | None = None) -> list[tuple[str, str]]:
     """(number, hypotheses) for each result proved from named hypotheses: the hypotheses of its node by their
     numbers in the book, each followed by its case in hypothesis_cases of the node, "(c)" or "for X", and marked
-    "(open)" when it is a Statement, a Conjecture or a Question."""
+    "(open)" when it is a Statement, a Conjecture or a Question, or "(proved in Lean)" when such a hypothesis is
+    proved in the map but the formal statement of the result still takes it."""
     rs = rows(vol, smap) if rs is None else rs
     lab = labels(vol)
     out = []
@@ -157,7 +158,9 @@ def hypotheses(vol: Volume, smap: Map, rs: list | None = None) -> list[tuple[str
             case = node.cases.get(h, "")
             if case:
                 name += case if case.startswith("(") else " " + case
-            hs.append(f"{name} (open)" if kind in OPEN_KINDS else name)
+            if kind in OPEN_KINDS:
+                name += " (proved in Lean)" if smap.status(h) == "proved" else " (open)"
+            hs.append(name)
         out.append((num, ", ".join(hs) or "none"))
     return out
 
@@ -190,7 +193,9 @@ def markdown(vol: Volume, smap: Map) -> str:
         "those declarations. It is *stated* if the formal statement exists and its proof does not, and "
         "*missing* if there is no formal statement yet. Table D.1.2 counts the states in each chapter. Table D.1.3 "
         "gives, for each result proved from named hypotheses, those hypotheses by their numbers in the book, and "
-        "marks as open each that the book does not prove: a Statement, a Conjecture or a Question. In Table "
+        "marks as open each that the book does not prove: a Statement, a Conjecture or a Question. A Statement "
+        "that Lean proves is marked as proved in Lean: it stays a hypothesis when the formal statement of the "
+        "result still takes it. In Table "
         "D.1.1 the state of such a result links to Table D.1.3. Some of the Lean names are declarations of Mathlib, "
         "at the version of Mathlib that the formal proofs use.", "",
         "**Table D.1.1 (the formal proofs).**", "",

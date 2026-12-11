@@ -610,6 +610,19 @@ class TestFormal(Tmp):
         self.assertIn("| Theorem 1.1.1 | Conjecture 1.2.1 (open), A.1.1, SG0000000Z |", text)
         self.assertIn("| all | 2 | 0 | 1 | 0 | 0 | 1 |", text)
 
+    def test_hypothesis_proved_in_lean(self):
+        """A Statement that Lean proves stays a named hypothesis while the formal statement takes it, and Table
+        D.1.3 marks it as proved in Lean."""
+        self.hypotheses()
+        p = os.path.join(self.map, "blueprint", "nodes", "SG0000000B.yaml")
+        with open(p, "a", encoding="utf-8") as f:
+            f.write("  proof: Singularity.isResolution_id\n")
+        (v,) = load(self.content)
+        smap = Map.load(self.map)
+        self.assertEqual(smap.status("SG0000000B"), "proved")
+        self.assertEqual(formal.hypotheses(v, smap),
+                         [("Theorem 1.1.1", "Conjecture 1.2.1 (proved in Lean), A.1.1, SG0000000Z")])
+
     def test_hypothesis_cases(self):
         """A node may give the case of a hypothesis that its proof takes: a part, which follows the number, or a
         setting, which follows it after a space."""

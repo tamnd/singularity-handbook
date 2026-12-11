@@ -10,7 +10,7 @@ reviewed_by: []
 
 <!-- Written by python -m shb formal --write from the map and its Lean records. Do not edit by hand. -->
 
-Table D.1.1 has one row for each theorem, proposition, lemma and corollary of the book, in the order of the book. It gives the node of the result, the names of its formal statements, and the state of the formal proof. A result is *proved* if its formal proof is complete and uses no axioms beyond the three standard ones, propositional extensionality, the axiom of choice and the soundness of quotients. It is *proved from named hypotheses* if the same holds for a formal statement that assumes hypotheses which its node names, such as one of the Statements. It is *partial* if there is no formal statement of the whole result, but the Lean paragraph after its Node line names formal declarations for some of its parts; the row lists those declarations. It is *stated* if the formal statement exists and its proof does not, and *missing* if there is no formal statement yet. Table D.1.2 counts the states in each chapter. Table D.1.3 gives, for each result proved from named hypotheses, those hypotheses by their numbers in the book, and marks as open each that the book does not prove: a Statement, a Conjecture or a Question. In Table D.1.1 the state of such a result links to Table D.1.3. Some of the Lean names are declarations of Mathlib, at the version of Mathlib that the formal proofs use.
+Table D.1.1 has one row for each theorem, proposition, lemma and corollary of the book, in the order of the book. It gives the node of the result, the names of its formal statements, and the state of the formal proof. A result is *proved* if its formal proof is complete and uses no axioms beyond the three standard ones, propositional extensionality, the axiom of choice and the soundness of quotients. It is *proved from named hypotheses* if the same holds for a formal statement that assumes hypotheses which its node names, such as one of the Statements. It is *partial* if there is no formal statement of the whole result, but the Lean paragraph after its Node line names formal declarations for some of its parts; the row lists those declarations. It is *stated* if the formal statement exists and its proof does not, and *missing* if there is no formal statement yet. Table D.1.2 counts the states in each chapter. Table D.1.3 gives, for each result proved from named hypotheses, those hypotheses by their numbers in the book, and marks as open each that the book does not prove: a Statement, a Conjecture or a Question. A Statement that Lean proves is marked as proved in Lean: it stays a hypothesis when the formal statement of the result still takes it. In Table D.1.1 the state of such a result links to Table D.1.3. Some of the Lean names are declarations of Mathlib, at the version of Mathlib that the formal proofs use.
 
 **Table D.1.1 (the formal proofs).**
 
@@ -296,11 +296,11 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Corollary 17.3.5 | SG0V10170Z | `Singularity.Monomialization.statementOIn_of_lmInDim_succ` | proved |
 | Theorem 17.4.1 | SG0V10170K | `Singularity.Monomialization.oneVariableProperty_of_statementO_X` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
 | Corollary 17.4.2 | SG0V10170M | `Singularity.Monomialization.lm_and_exists_hasLM_of_statements` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
-| Theorem 17.5.1 | SG0V10170N | `Singularity.Monomialization.monomializationRatRank_of_perfect` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
-| Corollary 17.5.2 | SG0V10170P | `Singularity.Monomialization.localUniformization_of_perfect`, `Singularity.Monomialization.localUniformization_of_perfect_of_reductionToRankOne` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
+| Theorem 17.5.1 | SG0V10170N | `Singularity.Monomialization.monomializationRatRank_of_perfect_of_statementT` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
+| Corollary 17.5.2 | SG0V10170P | `Singularity.Monomialization.localUniformization_of_perfect_of_statementT`, `Singularity.Monomialization.localUniformization_of_perfect_of_reductionToRankOne` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
 | Proposition 17.6.2 | SG0V10170R | `Singularity.Monomialization.isAbsolutelyThick_tfae_completion`, `Singularity.Monomialization.Curve.isAbsolutelyThick_of_trdeg_eq_one` | proved |
 | Theorem 17.6.3 | SG0V10170S | `Singularity.Monomialization.monomializationRatRank_shift` | proved |
-| Corollary 17.6.4 | SG0V10170T | `Singularity.Monomialization.monomializationRatRank_of_finiteType_over_perfect` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
+| Corollary 17.6.4 | SG0V10170T | `Singularity.Monomialization.monomializationRatRank_of_finiteType_over_perfect_of_statementT` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
 | Lemma 18.2.3 | SG0V101803 | `Singularity.map_eq_C_of_perfectRing` | proved |
 | Theorem 18.2.4 | SG0V101804 | `Singularity.IsPBasisSet.existsUnique_ringHom_mvPowerSeries` | proved |
 | Corollary 18.2.6 | SG0V101806 | `Singularity.IsRingPBasis.taylor_comp`, `Singularity.HasseSchmidtMap.isIterative_of_isRingPBasis`, `Singularity.IsRingPBasis.coeff_single_taylor_eq_derivationBasis` | proved |
@@ -428,13 +428,13 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Corollary 8.5.2 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open) |
 | Theorem 11.2.4 | Statement P (open) |
 | Corollary 17.2.14 | A.7.1, A.7.2, A.7.3 |
-| Theorem 17.3.2 | Statement 16.6.4 (open) |
-| Theorem 17.4.1 | Statement 16.6.4 (open) |
-| Corollary 17.4.2 | Statement 16.6.4 (open), Statement 17.2.9 (open) |
+| Theorem 17.3.2 | Statement 16.5.6 (proved in Lean), Statement 16.6.4 (open) |
+| Theorem 17.4.1 | Statement 16.5.6 (proved in Lean), Statement 16.6.4 (open) |
+| Corollary 17.4.2 | Statement 16.5.6 (proved in Lean), Statement 16.6.4 (open), Statement 17.2.9 (open) |
 | Theorem 17.5.1 | Statement 16.6.4 (open), Statement 17.2.9 (open) |
 | Corollary 17.5.2 | Statement 16.6.4 (open), Statement 17.2.9 (open) |
 | Corollary 17.6.4 | Statement 16.6.4 (open), Statement 17.2.9 (open) |
-| Proposition 20.4.5 | Statement 16.6.4 (open), Statement 17.2.9 (open) |
+| Proposition 20.4.5 | Statement 16.5.6 (proved in Lean), Statement 16.6.4 (open), Statement 17.2.9 (open) |
 | Corollary 21.1.5 | Statement C (open) |
 | Theorem 22.1.1 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open) |
 | Theorem 22.1.3 | Statement 16.6.4 (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open) |
