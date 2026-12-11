@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.159] - 2026-12-11
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.178 (map tamnd/singularity#706 and tamnd/singularity#707, handbook #2076 and #2077). Theorems 17.3.2 and 17.4.1, Corollary 17.4.2 and Proposition 20.4.5 list Statement O again, since their Lean forms still take it as a hypothesis, which Lean proves; Appendix D marks such a hypothesis as proved in Lean. Theorem 17.5.1, Corollary 17.5.2 (a) and Corollary 17.6.4 map to the Lean forms from Statements X and T alone, the citations of Statement O say that it is proved over a perfect field of characteristic $p$, and Problem 25.2.1 says that Statement O is now proved over perfect fields. Question 21.3.1 has a positive answer, proved in Lean, and Sections 1.6, 21.1, 21.3 and 25.2 say so. Section 19.3 records that the independent coordinates of a full hull that is not contracted are proved, so that eight of the thirteen steps at one level of the descent are proved. Appendix D still counts 320 of the 369 results as proved, 28 as proved from named hypotheses, 8 as partial and 13 as stated.
+
 ## [0.15.158] - 2026-12-11
 
 ### Changed
