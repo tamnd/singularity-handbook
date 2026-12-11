@@ -30,9 +30,9 @@ Node: SG0V102503 · Lean: `Singularity.QuestionFToT`
 
 **Problem 25.2.3 (Statement P and Question 8.4.3).** The main theorem has two hypotheses on the patching, and both are open.
 
-*Statement P* (Section 11.2) collects the inputs of the triple induction of Chapter 11 that the book does not prove. It has seven parts, each of which is open:
+*Statement P* (Section 11.2) collects the inputs of the triple induction of Chapter 11. It has seven parts, of which the first is proved and the other six are open:
 
-1. [the base change axiom (V5) of Definition 10.1.2 for the patching system of every link frame]{.unproved latex-cmd="hbwarn"};
+1. the base change axiom (V5) of Definition 10.1.2 for the patching system of every link frame, which is proved in Section 11.3, and in Lean (`Singularity.LinkFrame.frameVis_res_of_isFFiniteField`);
 2. [gluing, the axiom P1 for the patching system of a link frame]{.unproved latex-cmd="hbwarn"} (Question 11.3.4);
 3. [slice gluing, the axiom P2]{.unproved latex-cmd="hbwarn"} (Question 11.3.5);
 4. [the axioms P4 and P8 at the points of the link that are not valuative]{.unproved latex-cmd="hbwarn"} (Question 11.4.2);

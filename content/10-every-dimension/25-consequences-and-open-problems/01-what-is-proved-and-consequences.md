@@ -12,7 +12,7 @@ A reader who reaches the last chapter should be able to see in one place what th
 
 ### What the book proves
 
-The table sorts the main results of the book into three kinds. A result is *proved* if the book gives a complete proof or cites one; it is *proved under* named hypotheses if the book proves an implication whose hypotheses are Statements or positive answers to Questions; and it is *open* otherwise. The hypotheses that occur are Statements M, F and C (Section 8.3), the narrower Statements O, X and T on which Part IV bases Statement M, Statement P of Section 11.2, and a positive answer to Question 8.4.3. Statements O, X and T give Statement M only over perfect fields and over fields finitely generated over a perfect field. Over the other F-finite fields, such as $\mathbb F_p((s))$, Statement M in transcendence degree at least $3$ is Question 25.2.4, which is open, so the main theorem over those fields assumes Statement M itself, beside Statement P and Question 8.4.3. Statement P has seven parts: the base change axiom (V5) of Definition 10.1.2 and positive answers to Questions 11.3.4, 11.3.5, 11.4.2, 11.4.6, 11.4.7 and 11.4.9. No part of Statement P is proved in the book.
+The table sorts the main results of the book into three kinds. A result is *proved* if the book gives a complete proof or cites one; it is *proved under* named hypotheses if the book proves an implication whose hypotheses are Statements or positive answers to Questions; and it is *open* otherwise. The hypotheses that occur are Statements M, F and C (Section 8.3), the narrower Statements O, X and T on which Part IV bases Statement M, Statement P of Section 11.2, and a positive answer to Question 8.4.3. Statements O, X and T give Statement M only over perfect fields and over fields finitely generated over a perfect field. Over the other F-finite fields, such as $\mathbb F_p((s))$, Statement M in transcendence degree at least $3$ is Question 25.2.4, which is open, so the main theorem over those fields assumes Statement M itself, beside Statement P and Question 8.4.3. Statement P has seven parts: the base change axiom (V5) of Definition 10.1.2 and positive answers to Questions 11.3.4, 11.3.5, 11.4.2, 11.4.6, 11.4.7 and 11.4.9. The first part, (V5), is proved in Section 11.3, and in Lean; the other six are open.
 
 **Table 25.1.1 (what the book proves).** Throughout, $k$ is an F-finite field of characteristic $p$ and $n \ge 0$.
 
@@ -22,7 +22,8 @@ The table sorts the main results of the book into three kinds. A result is *prov
 | Abstract patching theorem | proved | Theorem 10.2.1 |
 | Global property (R) of all frames from property (R) at valuative points | proved under $\mathrm P_n(k)$ | Theorem 11.2.4 |
 | $\mathrm{OB}_n(k)$ and monomial principalization from property (R) at valuative points | proved under $\mathrm P_n(k)$ | Theorem 8.5.1 |
-| Statement P: axiom (V5) and Questions 11.3.4, 11.3.5, 11.4.2, 11.4.6, 11.4.7, 11.4.9 | open | Section 11.2, Problem 25.2.3 |
+| Statement P, part (a): axiom (V5) for the patching system of a link frame | proved | Section 11.3 |
+| Statement P, parts (b) to (g): Questions 11.3.4, 11.3.5, 11.4.2, 11.4.6, 11.4.7, 11.4.9 | open | Section 11.2, Problem 25.2.3 |
 | Property (R) at every valuative point from $\mathrm M_n(k)$, $\mathrm F_n(k)$, $\mathrm C_n(k)$ | open (Question 8.4.3); its first step, the torus reduction, is proved | Section 8.4, Lemma 8.4.4, Problem 25.2.3 |
 | Statement M for Abhyankar valuations over perfect fields | proved | Theorems 13.4.5 and 13.1.11 |
 | Statement M in transcendence degree at most $2$ | proved over every F-finite field, citing A.7.1 and A.7.2(a) in transcendence degree $2$ | Propositions 22.3.1 and 22.3.2 |
