@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.155] - 2026-12-11
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.174 (map tamnd/singularity#702, handbook #2068). Chapter 11 records the base change axiom (V5) for the patching system of a link frame over an F-finite field as proved, which is part (a) of Statement P, so Sections 1.6, 11.2, 11.3, 22.1, 25.1 and 25.2 now list only the six Questions of Statement P as open, and it records that the rescaled flow lifts to every stable blowup. Section 16.5 states the Hensel datum of the descent along the root and notes that the factorization of U^q - a asked for by the fourth claim is open. Section 16.6 records the Taylor map along the line of the exchange coordinate. Section 19.3 records the limit of the linear parts of the initial model, the orthonormal p-basis of an invariant localization, the hull over the shrunk fibre restriction, the coordinate change between Taylor maps, quotient coordinates and deck properties after base change, and the translated flow above the radius. Section 21.3 records local monomialization of the field of a datum, pushes into the henselization, tightness in corank 0, so that the case of corank 0 has no remaining hypothesis, and the reduction of every corank to the corank step with polynomial models. Appendix D still counts 320 of the 369 results as proved, 28 as proved from named hypotheses, 8 as partial and 13 as stated.
+
 ## [0.15.154] - 2026-12-11
 
 ### Changed
