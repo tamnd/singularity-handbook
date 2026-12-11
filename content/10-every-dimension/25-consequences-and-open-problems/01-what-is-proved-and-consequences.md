@@ -12,7 +12,7 @@ A reader who reaches the last chapter should be able to see in one place what th
 
 ### What the book proves
 
-The table sorts the main results of the book into three kinds. A result is *proved* if the book gives a complete proof or cites one; it is *proved under* named hypotheses if the book proves an implication whose hypotheses are Statements or positive answers to Questions; and it is *open* otherwise. The hypotheses that occur are Statements M, F and C (Section 8.3), the narrower Statements O, X and T on which Part IV bases Statement M, Statement P of Section 11.2, and a positive answer to Question 8.4.3. Statements O, X and T give Statement M only over perfect fields and over fields finitely generated over a perfect field. Over the other F-finite fields, such as $\mathbb F_p((s))$, Statement M in transcendence degree at least $3$ is Question 25.2.4, which is open, so the main theorem over those fields assumes Statement M itself, beside Statement P and Question 8.4.3. Statement P has seven parts: the base change axiom (V5) of Definition 10.1.2 and positive answers to Questions 11.3.4, 11.3.5, 11.4.2, 11.4.6, 11.4.7 and 11.4.9. The first part, (V5), is proved in Section 11.3, and in Lean; the other six are open.
+The table sorts the main results of the book into three kinds. A result is *proved* if the book gives a complete proof or cites one; it is *proved under* named hypotheses if the book proves an implication whose hypotheses are Statements or positive answers to Questions; and it is *open* otherwise. The hypotheses that occur are Statements M, F and C (Section 8.3), the narrower Statements X and T on which Part IV bases Statement M, Statement P of Section 11.2, and a positive answer to Question 8.4.3. Statements X and T give Statement M only over perfect fields and over fields finitely generated over a perfect field. Over the other F-finite fields, such as $\mathbb F_p((s))$, Statement M in transcendence degree at least $3$ is Question 25.2.4, which is open, so the main theorem over those fields assumes Statement M itself, beside Statement P and Question 8.4.3. Statement P has seven parts: the base change axiom (V5) of Definition 10.1.2 and positive answers to Questions 11.3.4, 11.3.5, 11.4.2, 11.4.6, 11.4.7 and 11.4.9. The first part, (V5), is proved in Section 11.3, and in Lean; the other six are open.
 
 **Table 25.1.1 (what the book proves).** Throughout, $k$ is an F-finite field of characteristic $p$ and $n \ge 0$.
 
@@ -29,8 +29,9 @@ The table sorts the main results of the book into three kinds. A result is *prov
 | Statement M in transcendence degree at most $2$ | proved over every F-finite field, citing A.7.1 and A.7.2(a) in transcendence degree $2$ | Propositions 22.3.1 and 22.3.2 |
 | Local monomialization in transcendence degree at most $2$ | proved over perfect fields, citing A.7.1 and A.7.2(a) | Proposition 22.3.4 |
 | Statements O and X from local monomialization one transcendence degree higher | proved over perfect fields; circular inside the induction of Chapter 14 | Corollary 17.3.5, Remark 17.3.6 |
-| Statement M from Statements O, X and T | proved over perfect fields and over fields finitely generated over a perfect field | Theorem 17.5.1, Theorem 17.6.3, Corollary 17.6.4 |
-| Statements O and X | proved in transcendence degree $1$ over perfect fields, citing A.7.1 and A.7.2(a); open in transcendence degree at least $2$ | Statements 16.5.6, 16.6.4; Corollary 22.3.5; Problem 25.2.1 |
+| Statement M from Statements X and T | proved over perfect fields and over fields finitely generated over a perfect field | Theorem 17.5.1, Theorem 17.6.3, Corollary 17.6.4 |
+| Statement O | proved over perfect fields in every transcendence degree, by a proof in Lean outlined in Section 16.5 | Statement 16.5.6 |
+| Statement X | proved in transcendence degree $1$ over perfect fields, citing A.7.1 and A.7.2(a); open in transcendence degree at least $2$ | Statement 16.6.4; Corollary 22.3.5; Problem 25.2.1 |
 | Statement $\mathrm T_n$ over a perfect field | proved for $n \le 2$, citing A.7.1 for $n = 2$, and for $n = 3$ citing A.7.2(b) and A.7.3; open for $n \ge 4$ | Statement 17.2.9, Corollary 17.2.14, Remark 17.2.15; Problem 25.2.1 |
 | Statement $\mathrm F_n$ implies Statement $\mathrm T_n$ over a perfect field | proved, by a proof in Lean outlined in Section 19.3 | Remark 17.2.10, Section 19.3, Question 25.2.2 |
 | Statement M over the other F-finite fields, $n \ge 3$ | open | Remark 17.6.5, Question 25.2.4 |
@@ -39,7 +40,7 @@ The table sorts the main results of the book into three kinds. A result is *prov
 | Statement C | proved over perfect fields for torus flows without translations, by a proof that uses Theorem 20.4.1; open in general | Proposition 21.2.1, Section 21.3 |
 | Strong resolution by one blowup in dimension at most $n$ | proved under $\mathrm M_n(k)$, $\mathrm F_n(k)$, $\mathrm C_n(k)$, $\mathrm P_n(k)$ and Question 8.4.3 | Theorems 1.6.4 and 22.1.1 |
 | The same, in dimension at most $1$ | proved, with no hypothesis | Theorem 1.5.1, Exercise 22.5.6 |
-| The same over perfect $k$, with Statements O and X in place of M | proved under these, F, C, P and Question 8.4.3 | Theorem 22.1.3 |
+| The same over perfect $k$, with Statement X in place of M | proved under X, F, C, P and Question 8.4.3 | Theorem 22.1.3 |
 | Strong resolution over fields of class (FU) | proved under the hypotheses of Theorem 22.1.1 for the F-finite separably placed subfields | Theorem 23.2.2 |
 | Passage to the remaining fields, the own-hull fields of infinite $p$-degree | open; these are exactly the remaining case | Theorem 23.3.7, Question 23.3.8 |
 | Embedded resolution by the method | not claimed; open | Remark 22.2.4, Question 25.2.6 |
