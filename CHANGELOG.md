@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.156] - 2026-12-11
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.175 (map tamnd/singularity#703, handbook #2070). Question 25.2.2 has a positive answer, proved in Lean: over a perfect field Statement F implies Statement T. Chapters 1, 2, 17, 19, 22 and 25 say so, and Section 19.3 outlines the proof through the convergent stable family, the Weierstrass divisor and the coefficient field of the thick slice. Theorems 22.1.3 and 22.1.4 no longer assume Statement T, and the codimension form of Theorem 22.1.3 rests on Statements O, X, F and C and the restated Statement P alone. Statement T itself stays open, since Statement F is open. Section 19.3 also records the initial model of the descent as proved from its four steps, the two large field steps from a pre-arc to a separating flow as proved, and pieces of the twelve steps of isometric level data. Section 16.5 records the expansion with its error in an ideal, the exact form of order N of the second claim and the charts up and down for one chart from four inputs, and Section 16.6 records the truncation. Section 21.3 records two pieces toward positive radii, the formal action and its push, the corank count of conclusions, and the reduction of Statement C to positive radii and the corank step with polynomial models. Appendix D still counts 320 of the 369 results as proved, 28 as proved from named hypotheses, 8 as partial and 13 as stated; Table D.1.3 drops Statement 17.2.9 from Theorems 22.1.3 and 22.1.4.
+
 ## [0.15.155] - 2026-12-11
 
 ### Changed
