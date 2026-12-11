@@ -30,7 +30,7 @@ In case W-in the step is Statement 16.6.4 (Statement X). Let $(l, U)$ be a state
 
 Statement 16.6.4 phrases (ii) as a transfer of charts: a resolving chart for $(l', U', \psi')$, small for a suitable small integral polynomial, gives a resolving chart for $(l, U, \psi; A, \Psi)$ that is small for $h$. The new state may depend on $h$, $A$ and $\Psi$. If $\mathrm{RC}$ holds for the new state at each choice of these data, then (ii) gives a resolving chart for every choice, and $\mathrm{RC}(l, U, \psi)$ holds by Definition 15.2.2(c); this is all that the induction uses. We say that Statement X holds in transcendence degree $d$ if the assertion holds for all states of transcendence degree $d$.
 
-Sections 16.5 and 16.6 list the claims behind Statements O and X. Statement O is proved in Lean through proved forms of its claims, and Statement X is not proved. The results of this section and of Theorem 17.4.1 are stated under these two Statements, and the hypotheses of each result say so; from Corollary 17.4.2 on, Statement O is no longer a hypothesis.
+Sections 16.5 and 16.6 list the claims behind Statements O and X. Statement O is proved in Lean through proved forms of its claims, and Statement X is not proved. The results of this section and of Theorem 17.4.1 are stated under these two Statements, and the hypotheses of each result say so; from Theorem 17.5.1 on, Statement O is no longer a hypothesis, since it is proved in Lean.
 
 ### Bookkeeping
 
@@ -65,6 +65,8 @@ Part (c) is the bookkeeping inside the proof of Theorem 15.5.3; we record it her
 **Theorem 17.3.2 (the measure induction).** Fix $d \ge 1$. Assume $\mathrm{LM}_d(\Omega)$, and assume Statements O and X in transcendence degree $d$. Then $\mathrm{RC}(l, U, \psi)$ holds for every state $(l, U)$ of transcendence degree $d$ and every nonzero $\psi \in l[Y]$.
 
 Node: SG0V10170J · Lean: `Singularity.Monomialization.resolvingChartsExist_of_statements`
+
+Lean: in one big field $\Omega$, with Statement O as a hypothesis, `Singularity.Monomialization.StatementOIn`. Lean proves that hypothesis for $k$ of characteristic $p$ and $\Omega$ algebraically closed, as `Singularity.Monomialization.statementOIn_of_isAlgClosed`, but the formal statement of the theorem still takes it, so Statement O stays among the hypotheses of the theorem.
 
 *Proof.* Suppose the theorem fails. By Lemma 15.1.4 there is a counterexample $(l, U, \psi)$ whose measure $\mu = (n, m)$ is least among all counterexamples. Then $\mathrm{RC}(l', U', \psi')$ holds for every state $(l', U')$ of transcendence degree $d$ and every nonzero $\psi' \in l'[Y]$ with $\mu(l', U', \psi') < \mu$. We derive a contradiction by proving $\mathrm{RC}(l, U, \psi)$. Let $\delta$ be the distance of $(l, U)$ and $\pi = \mathrm{pot}(l, U, \psi)$. Every field $l(a)$ with $a$ algebraic over $l$ has transcendence degree $d$ (Proposition 15.1.5(a)), hence has LM by $\mathrm{LM}_d(\Omega)$; in particular $l$ has LM.
 
