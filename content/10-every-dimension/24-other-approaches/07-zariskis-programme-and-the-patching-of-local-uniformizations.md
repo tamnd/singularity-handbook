@@ -86,7 +86,7 @@ Node: SG0000001J · Lean: `Singularity.resolution_of_localUniformization_four`
 
 Lean: the conjecture is stated, not proved, in the form: for each prime $p$, if local uniformization holds in every transcendence degree at most $4$ over every field of characteristic $p$, then every variety of dimension at most $4$ over a field of characteristic $p$ has a resolution.
 
-In every dimension $n$, the book supplies local uniformization under hypotheses: over a perfect field, Statements O, X and T give Statement M by Theorem 17.5.1, and with the reduction to rank one of Novacoski and Spivakovsky they give local uniformization of every valuation of every function field (Corollary 17.5.2). Proposition 24.7.1 then gives finitely many modifications, each regular over a part of the Zariski-Riemann space. The patching of these modifications is still missing, and the book does not go this way.
+In every dimension $n$, the book supplies local uniformization under hypotheses: over a perfect field, Statements X and T give Statement M by Theorem 17.5.1, and with the reduction to rank one of Novacoski and Spivakovsky they give local uniformization of every valuation of every function field (Corollary 17.5.2). Proposition 24.7.1 then gives finitely many modifications, each regular over a part of the Zariski-Riemann space. The patching of these modifications is still missing, and the book does not go this way.
 
 ### How the book patches
 
