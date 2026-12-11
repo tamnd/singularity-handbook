@@ -32,14 +32,14 @@ The table sorts the main results of the book into three kinds. A result is *prov
 | Statement M from Statements O, X and T | proved over perfect fields and over fields finitely generated over a perfect field | Theorem 17.5.1, Theorem 17.6.3, Corollary 17.6.4 |
 | Statements O and X | proved in transcendence degree $1$ over perfect fields, citing A.7.1 and A.7.2(a); open in transcendence degree at least $2$ | Statements 16.5.6, 16.6.4; Corollary 22.3.5; Problem 25.2.1 |
 | Statement $\mathrm T_n$ over a perfect field | proved for $n \le 2$, citing A.7.1 for $n = 2$, and for $n = 3$ citing A.7.2(b) and A.7.3; open for $n \ge 4$ | Statement 17.2.9, Corollary 17.2.14, Remark 17.2.15; Problem 25.2.1 |
-| Statement $\mathrm F_n$ implies Statement $\mathrm T_n$, for $n \ge 4$ | open | Remark 17.2.10, Section 19.3, Question 25.2.2 |
+| Statement $\mathrm F_n$ implies Statement $\mathrm T_n$ over a perfect field | proved, by a proof in Lean outlined in Section 19.3 | Remark 17.2.10, Section 19.3, Question 25.2.2 |
 | Statement M over the other F-finite fields, $n \ge 3$ | open | Remark 17.6.5, Question 25.2.4 |
 | Statement F | proved in transcendence degree $1$, at discrete value groups and at points with a tame coordinate; reduced over fields finitely generated over a perfect field to the perfect field; open in general | Propositions 19.2.1 and 19.2.2, Theorems 19.2.5 and 19.2.6; Questions 19.3.4 to 19.3.6 |
 | Local monomialization at all embeddings, the first hypothesis of Statement C | proved over perfect fields under the hypotheses of Corollary 17.4.2; not known from Statement M | Proposition 20.4.5 |
 | Statement C | proved over perfect fields for torus flows without translations, by a proof that uses Theorem 20.4.1; open in general | Proposition 21.2.1, Section 21.3 |
 | Strong resolution by one blowup in dimension at most $n$ | proved under $\mathrm M_n(k)$, $\mathrm F_n(k)$, $\mathrm C_n(k)$, $\mathrm P_n(k)$ and Question 8.4.3 | Theorems 1.6.4 and 22.1.1 |
 | The same, in dimension at most $1$ | proved, with no hypothesis | Theorem 1.5.1, Exercise 22.5.6 |
-| The same over perfect $k$, with Statements O, X, T in place of M | proved under these, F, C, P and Question 8.4.3 | Theorem 22.1.3 |
+| The same over perfect $k$, with Statements O and X in place of M | proved under these, F, C, P and Question 8.4.3 | Theorem 22.1.3 |
 | Strong resolution over fields of class (FU) | proved under the hypotheses of Theorem 22.1.1 for the F-finite separably placed subfields | Theorem 23.2.2 |
 | Passage to the remaining fields, the own-hull fields of infinite $p$-degree | open; these are exactly the remaining case | Theorem 23.3.7, Question 23.3.8 |
 | Embedded resolution by the method | not claimed; open | Remark 22.2.4, Question 25.2.6 |
