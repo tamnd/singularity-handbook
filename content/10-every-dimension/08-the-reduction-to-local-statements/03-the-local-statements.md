@@ -32,7 +32,7 @@ Node: SG0V10010H · Lean: `Singularity.RankOneMonomializationRatRankOver`
 
 This is the form of Statement M given in Section 1.6, and it is the form that Part IV works with. Chapters 8 to 12 use only a weaker consequence: every $\psi \in \Psi$ is a unit of $B_{\mathfrak p}$ times a Laurent monomial in the whole regular system of parameters $x_1, \dots, x_d$. Whenever we apply Statement M in the reduction, this weaker form is all we use, so the reduction theorem of Section 8.5 holds with the weaker statement in place of $\mathrm M_n(k)$.
 
-Statement M covers every rank one valuation, Abhyankar or not, and every F-finite ground field. Statement M with $\Psi$ empty is local uniformization of $V$. Taking $\Psi$ to contain generators of an ideal makes that ideal monomial at the centre of $V$. Chapter 13 states it again and proves it for Abhyankar valuations over perfect fields, and Part IV proves it over perfect fields from two further statements, X and T, which it does not prove. Over general F-finite fields it is open. Example 8.3.6 computes it in the simplest Abhyankar case.
+Statement M covers every rank one valuation, Abhyankar or not, and every F-finite ground field. Statement M with $\Psi$ empty is local uniformization of $V$. Taking $\Psi$ to contain generators of an ideal makes that ideal monomial at the centre of $V$. Chapter 13 states it again and proves it for Abhyankar valuations over perfect fields, and Part IV proves it over perfect fields from two further statements, X and T; Statement X is proved in Lean over perfect fields (Section 16.6), and Statement T is not proved. Over general F-finite fields it is open. Example 8.3.6 computes it in the simplest Abhyankar case.
 
 ### Statement F
 
