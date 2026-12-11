@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.160] - 2026-12-12
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.179 (map tamnd/singularity#708, handbook #2079). Statement X (Statement 16.6.4) is proved in Lean over a perfect field of characteristic $p$, so Section 16.6 marks the first, second, fifth and sixth claims as proved in the forms the proof uses and outlines the proof. The hbwarn marks on Statement X are removed. The results whose Lean forms still take Statement X as a hypothesis keep it, and Appendix D shows it as proved in Lean. In Section 19.3 the hull of a model and the projection are proved, so nine of the thirteen steps at one level of the descent are proved and four fields of `Singularity.Model.IsometricLevelSteps` remain. Appendix D still counts 320 proved, 28 proved modulo named hypotheses, 8 partial and 13 stated.
+
 ## [0.15.159] - 2026-12-11
 
 ### Changed
