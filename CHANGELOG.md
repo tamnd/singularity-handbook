@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.158] - 2026-12-11
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.177 (map tamnd/singularity#705, handbook #2074). Statement O (Statement 16.5.6) is proved in Lean over perfect fields, so it leaves the hypotheses of Theorem 17.5.1 and the results that follow from it, which now assume Statements X and T; Section 16.5 also notes that the exchange needs a unimodular basis. Section 19.3 records the Taylor data and the virtual coordinates of the Taylor model as proved, so five of the thirteen steps at one level are proved, and follows the new form of curve settings. Section 21.3 adds the lift to a dominating chart, the lift of a point near the inclusion to the field, positive radii for the flow classes of Statement C and the Hensel window. Appendix D now counts 320 of the 369 results as proved, 28 as proved from named hypotheses, 8 as partial and 13 as stated.
+
 ## [0.15.157] - 2026-12-11
 
 ### Changed
