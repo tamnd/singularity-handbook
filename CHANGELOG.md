@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.153] - 2026-12-11
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.172 (map tamnd/singularity#700, handbook #2064). Question 11.3.5 states the stability of the cleared substitution as proved with b' = a + b, using the Gauss points over a point of the link, and Section 11.3 records the base change of control between cube frames as proved, with the rescaled points differing only by a power. A remark after Theorem 5.3.7 extends it to large valued fields, a form that is open in Lean. In Section 16.5 only an approximate form of the second claim after Statement 16.5.6 is proved, and the claim is marked again until the exact reduced factorization is proved; the descent of the fourth claim is recorded. In Section 16.6 the new state of the fifth claim is proved, without the truncation. Section 19.3 records the initial model from its steps with the third step proved, the input on the kind top, the first step of restricted series lifts, the passage from a pre-arc to a separating flow with its two open steps, and the Jacobian of a flow; Section 21.3 records the law of the realizations and the Lipschitz bound for points near the inclusion of a chart ring. Appendix D still counts 320 of the 369 results as proved, 28 as proved from named hypotheses, 8 as partial and 13 as stated.
+
 ## [0.15.152] - 2026-12-11
 
 ### Changed
