@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.154] - 2026-12-11
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.173 (map tamnd/singularity#701, handbook #2066). Section 19.3 records the first step of the initial model, the state frame, as proved, states the limit of the substitutions with the loss that c-automorphisms are not closed under composition, splits the input on isometric level data into twelve steps, and records the Teichmüller lift, the inverse of the Jacobian of a flow near its radius and the coefficient field of the slice. Section 16.5 replaces the exact form of the second claim after Statement 16.5.6 by the unit form, explains why the exact form forces an exact factorization, and records the ascent of the fourth claim along the étale generator. Section 21.3 states the presentation of a chart ring, records that the configuration of a datum satisfies (H5''), and records the base integrality in corank 0 as proved, so that the case of corank 0 rests only on tightness in corank 0. Chapter 11 adds the integrality clause to the chain conditions, asks for a local p-basis in the ball family example, proves the chain conditions for closure frames with radii of the form e^(-N), and states P2 for G(A) in its control form on the cube frames. Appendix D still counts 320 of the 369 results as proved, 28 as proved from named hypotheses, 8 as partial and 13 as stated.
+
 ## [0.15.153] - 2026-12-11
 
 ### Changed
