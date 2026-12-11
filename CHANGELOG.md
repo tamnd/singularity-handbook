@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.157] - 2026-12-11
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.176 (map tamnd/singularity#704, handbook #2072). Section 16.5 gives the exchanged field for an exchange by a basis and says that the factorization of $U^q - a$ in the fourth claim comes from a multiple of the full monomial of the lifted chart, so that the charts up and down for one chart need three inputs. Section 16.6 restates the sixth claim after Statement 16.6.4, which was false as worded, with two named inputs; it stays open. Section 19.3 restates fibre coordinates, the Taylor data, the full hull and the residue perfect core, and records four of the thirteen steps at one level as proved. No status changes.
+
 ## [0.15.156] - 2026-12-11
 
 ### Changed
