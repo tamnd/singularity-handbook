@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.161] - 2026-12-12
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.180 (map tamnd/singularity#709, handbook #2081). Theorem 22.1.3, the main theorem over perfect fields, no longer assumes Statement X, which Lean proves over perfect fields; the Lean form with the restated Statement P no longer takes it, and the form with Statement P and Question 8.4.3 still does, so Statement X stays a named hypothesis of its node, proved in Lean. In Section 19.3 eleven of the thirteen isometric level steps are proved, since the level towers and the countable full hull are theorems. In Section 21.3 the configurations of the proof of Statement C no longer ask for the group laws of (H4). Appendix D still counts 320 of the 369 results as proved, 28 as proved from named hypotheses, 8 as partial and 13 as stated.
+
 ## [0.15.160] - 2026-12-12
 
 ### Changed
