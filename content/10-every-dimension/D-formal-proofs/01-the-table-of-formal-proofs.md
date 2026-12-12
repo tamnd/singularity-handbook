@@ -344,7 +344,10 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Corollary 21.1.5 | SG0V102104 | `Singularity.Charts.radius_pos_of_stableChartOver` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
 | Lemma 21.1.7 | SG0V102105 | `Singularity.Charts.IsGenericFlow.exists_extend_model` | proved |
 | Lemma 21.1.8 | SG0V102106 | `Singularity.Charts.IsNormNonincreasingAt.adjoinTuple` | proved |
+| Lemma 21.1.11 | SG0V10210C | `Singularity.Charts.Datum.exists_isFlatSolution_of_dropTranslations` | proved |
+| Corollary 21.1.12 | SG0V10210D | `Singularity.stableChartFlatOver_of_stableChartOver` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
 | Proposition 21.2.1 | SG0V102107 | `Singularity.Charts.solution_of_torusFlows` | proved |
+| Lemma 21.3.4 | SG0V10210E | `Singularity.Charts.IsExchangeData.isMonomialChart` | proved |
 | Theorem 22.1.1 | SG0V10010M | `Singularity.resolution_charP` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
 | Theorem 22.1.3 | SG0V102201 | `Singularity.resolution_of_perfect_of_statements_charP` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
 | Theorem 22.1.4 | SG0V102202 | `Singularity.resolution_of_finiteType_over_perfect_charP` | [proved from named hypotheses](#v10-app-d-named-hypotheses) |
@@ -410,12 +413,12 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | 18 | 13 | 13 | 0 | 0 | 0 | 0 |
 | 19 | 10 | 10 | 0 | 0 | 0 | 0 |
 | 20 | 16 | 15 | 1 | 0 | 0 | 0 |
-| 21 | 5 | 4 | 1 | 0 | 0 | 0 |
+| 21 | 8 | 6 | 2 | 0 | 0 | 0 |
 | 22 | 11 | 1 | 10 | 0 | 0 | 0 |
 | 23 | 15 | 14 | 1 | 0 | 0 | 0 |
 | 24 | 11 | 6 | 0 | 0 | 5 | 0 |
 | 25 | 3 | 1 | 2 | 0 | 0 | 0 |
-| all | 369 | 320 | 28 | 8 | 13 | 0 |
+| all | 372 | 322 | 29 | 8 | 13 | 0 |
 
 []{#v10-app-d-named-hypotheses}**Table D.1.3 (named hypotheses).**
 
@@ -436,6 +439,7 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Corollary 17.6.4 | Statement 16.6.4 (proved in Lean), Statement 17.2.9 (open) |
 | Proposition 20.4.5 | Statement 16.5.6 (proved in Lean), Statement 16.6.4 (proved in Lean), Statement 17.2.9 (open) |
 | Corollary 21.1.5 | Statement C (open) |
+| Corollary 21.1.12 | Statement C (open) |
 | Theorem 22.1.1 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open) |
 | Theorem 22.1.3 | Statement 16.6.4 (proved in Lean), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open) |
 | Theorem 22.1.4 | Statement 16.6.4 (proved in Lean), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open) |

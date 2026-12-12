@@ -1,6 +1,6 @@
 ---
 title: Statement C and its forms
-nodes: [SG0V10010K, SG0V102101, SG0V102102, SG0V102103, SG0V102104, SG0V102105, SG0V102106]
+nodes: [SG0V10010K, SG0V102101, SG0V102102, SG0V102103, SG0V102104, SG0V102105, SG0V102106, SG0V10210B, SG0V10210C, SG0V10210D]
 sources: []
 status: drafted
 drafted_by: writer
@@ -35,6 +35,8 @@ Then there are $d \ge 0$, a Gauss tuple $u = (u_1, \dots, u_d)$ over $K(a)$ with
 Node: SG0V10010K · Lean: `Singularity.StableChartOver`
 
 This is the statement of Section 8.3, with the same node. The book does not prove it; Section 21.3 explains what a proof needs and which of its steps are missing. We write $\mathrm C_n$ for the assertion that $\mathrm C_n(k)$ holds for every F-finite field $k$ of characteristic $p$. The letters $q$, $m$ and $d$ count the given flows, the given translations and the new variables; $n$ is reserved for the transcendence degree. The list of flows may be empty when $j = 0$, while $N \ge 1$ is required, so that $H(C, a)$ is always formed with at least one generic parameter.
+
+The headline of the book stays on Statement C: Part VI and the main theorem assume it. The end of this section states an alternative form, Statement $\mathrm C^\flat$ (Definition 21.1.10), in which the translations need only an integral model over $A$, clause (3a) keeps only the bound by the cap, and clause (3c) is dropped. Corollary 21.1.12 shows that Statement C gives Statement $\mathrm C^\flat$, and a proof may run its induction on Statement $\mathrm C^\flat$ in place of Statement C.
 
 In words: after adjoining finitely many new variables of small radius, there is a chart on a monomial modification of the given model that is stable under all the given symmetries and under the tori of the new variables, and in which each translation, rescaled by its new variable, is integral and moves the closed point, the residue field or a monomial coordinate, unless the cap cut its radius.
 
@@ -211,4 +213,70 @@ Two features of the example are general. The refinement in Step 4 depends on $\l
 
 For Example 21.1.9 the left column has $K = k(x, y)$, two loops and one translation of radius $1$; the middle column has $c_1 = \lambda$ at the cap, below $\gamma\,r(\alpha_1) = 2$; and the right column has the chart in $z_1, z_2, z_3$, with three loops and no arrow, since the cap cut the radius.
 
-The section has fixed the statement that Part VI uses, shown that it contains its form over perfect fields and the positivity of radii, and computed it once by hand. The next section collects the cases in which the statement, or its conclusion for a given datum, is known.
+### Statement $\mathrm C^\flat$ and the tiny radius
+
+This subsection states an alternative form of Statement C. It changes one hypothesis and two clauses: the translations are replaced by maps that need only an integral model over $A$, clause (3a) keeps only the bound by the cap, and clause (3c) is dropped. The headline of the book stays on Statement C. The form $\mathrm C^\flat$ is recorded because a proof may run its induction on it, and Corollary 21.1.12 shows that Statement C gives it.
+
+Let $A$ be an affine model of $K$ and $R_A$ its local ring (Definition 20.1.1). A $k$-algebra map $\alpha \colon K \to K[[X]]$ whose constant term is the identity has an *integral model over $A$* if there is $d \ne 0$ in $R_A$ with $d^e\operatorname{coeff}_e\alpha(f) \in R_A$ for all $f \in R_A$ and $e \ge 0$. In the notation $\alpha_d(f) = \alpha(f)(dX)$ of Lemma 21.1.8, this says $\alpha_d(R_A) \subseteq R_A[[X]]$.
+
+**Definition 21.1.10 (Statement $\mathrm C^\flat$).** For $n \ge 0$, $\mathrm C^\flat_n(k)$ is the assertion obtained from $\mathrm C_n(k)$ by three changes:
+
+- (H5$^\flat$), in place of (H5): $\alpha_1, \dots, \alpha_m$ are $k$-algebra maps $K \to K[[X]]$ with constant term the identity, each with an integral model over $A$ and with a cap $\operatorname{cap}(\alpha_l) \in (0, 1)$;
+- clause (3a) asks only $c_b \le \operatorname{cap}(\alpha_l)$;
+- clause (3c) is dropped.
+
+Clauses (1), (2) and (3b) are those of Statement C. We write $\mathrm C^\flat_n$ for the assertion that $\mathrm C^\flat_n(k)$ holds for every F-finite field $k$ of characteristic $p$, and $\mathrm C^{\flat,\mathrm{perf}}_n$ for the assertion that it holds for every perfect field $k$ of characteristic $p$, with generic flows that fix $k$ as in Definition 21.1.1. A *datum* of $\mathrm C^\flat$ is a tuple as in Definition 21.1.2 that satisfies (H1) to (H4), (H5$^\flat$) and (H6), and a *solution* of it is a tuple as there that satisfies the clauses of $\mathrm C^\flat_n(k)$.
+
+Node: SG0V10210B · Lean: `Singularity.StableChartFlatOver`
+
+Lean: the F-finite form is `Singularity.StableChartFlatFFiniteInDim` and the perfect form is `Singularity.StableChartFlatPerfectInDim`; the integral model is `Singularity.Charts.HasIntegralModel`, and data and solutions are `Singularity.Charts.Datum.IsFlatDatum` and `Singularity.Charts.Datum.Solution.IsFlatSolution`. Lean also restates the statements of Part VI that use Statement C with Statement $\mathrm C^\flat$ in its place (`Singularity.LinkInputsFlatOver`, `Singularity.FramePatchingCodimFlatOver`), and proves Theorem 22.1.3 from Statements F and $\mathrm C^\flat$ and the restated Statement P (`Singularity.resolution_of_perfect_of_codimPatchingFlat_charP`). The restated Statement P is stronger than Statement P, so this does not replace the route of the book, and the main theorem keeps Statement C.
+
+The extension $\alpha'$ in clause (3) exists and is unique for these maps as well: the argument given after Statement C uses only that $\alpha_l$ is a $k$-algebra map with constant term the identity.
+
+*Example.* The datum of Example 21.1.9 is a datum of $\mathrm C^\flat$. The translation $\alpha_1$ maps $k[x, y]$ into $k[x, y][X]$, so by Lemma 21.1.8 (b), with $v = 1$ and the chart $(k[x, y]_{(x, y)}; x, y; ;)$, it maps $R_A = k[x, y]_{(x, y)}$ into $R_A[[X]]$: it has an integral model over $A$ with $d = 1$. The solution found there is a solution of $\mathrm C^\flat$, since a solution of Statement C satisfies all the clauses of $\mathrm C^\flat$. But $\mathrm C^\flat$ has more solutions: Lemma 21.1.11 below, applied with $d_1 = 1$ to the solution of Example 21.1.9 read as a solution with no translations, gives solutions with $c_{\ell(1)} < \lambda$, which Step 8 of Example 21.1.9 excludes for Statement C.
+
+A datum with $m = 0$ is a datum of Statement C and of $\mathrm C^\flat$ alike, and its solutions are the same for both, since the clauses that differ concern the translations (`Singularity.Charts.Datum.IsFlatDatum.isDatum_of_m_eq_zero`). So the two forms differ only on data with translations.
+
+The next lemma removes the translations. It adjoins one new variable of radius so small that clause (3b) holds for every translation at once.
+
+**Lemma 21.1.11 (tiny radius).** Let $k$ have characteristic $p$, let $\mathcal D$ be a datum of $\mathrm C^\flat$ over $k$ in transcendence degree $n$, and for each $l \le m$ let $d_l \ne 0$ in $R_A$ be an integral model of $\alpha_l$ over $A$. Let $\mathcal D_0$ be the tuple obtained from $\mathcal D$ by removing the translations, so that $m = 0$, and by replacing $\Psi$ with $\Psi \cup \{d_1, \dots, d_m\}$; it is again a datum of $\mathrm C^\flat$ (`Singularity.Charts.Datum.IsFlatDatum.dropTranslations`). If $\mathcal D_0$ has a solution of $\mathrm C^\flat$, then so does $\mathcal D$. The same holds with generic flows that fix $k$ in place of generic flows near the identity on $k$.
+
+Node: SG0V10210C · Lean: `Singularity.Charts.Datum.exists_isFlatSolution_of_dropTranslations`
+
+Lean: for a class of automorphisms of $\hat\Omega$ that contains the identity and is closed under composition with isometric automorphisms that fix $k$, which covers both kinds of generic flows. The global form, that $\mathrm C^\flat_n(k)$ follows from its case $m = 0$, is `Singularity.Charts.stableChartFlatWith_of_noTranslations`. The choice of the radius in Step 2 below is `Singularity.Charts.exists_tinyRadius`, and the computation of Step 5 is `Singularity.Charts.rescaled_integral_tinyRadius`.
+
+*Proof.* *Step 1: the solution of $\mathcal D_0$ and a set $B$.* Let $(u_0, c_0, \ell_0, C_0, (g^0_t), (\theta^0_b))$ be a solution of $\mathrm C^\flat$ for $\mathcal D_0$, with $C_0 = (R_0; z; y; w)$ and $R_0$ the local ring of an affine model $A_0 = k[s_1, \dots, s_M]$ of $K(u_0)$. By clause (1), $C_0$ has monomial denominators over $A[u_0]$. Choose for each $s_i$ a monomial $b_{s_i}$ of $C_0$ in $A[u_0]$ with $s_ib_{s_i} \in A[u_0]$, and for each $z_j$ a monomial $b_{z_j}$ of $C_0$ in $A[u_0]$ with $z_jb_{z_j} \in A[u_0]$. Let $B$ be the finite set of the elements $1$, $b_{s_i}$, $b_{z_j}$ and $z_jb_{z_j}$; they are nonzero monomials of $C_0$ in $A[u_0]$. Each $d_l$ is an adapted monomial of $C_0$, since it lies in the set $\Psi$ of $\mathcal D_0$. Since $A \subseteq R_0$, and an element of $A$ of absolute value $1$ is a unit of $R_0$, also $R_A \subseteq R_0$.
+
+*Step 2: the radius.* The orders of the elements of $K(u_0)^\times$ span a $\mathbb Q$-vector space of finite dimension $\operatorname{rr}(K(u_0))$. Choose $c \in (0, 1)$ with $-\log c$ outside it, and with $c < \operatorname{cap}(\alpha_l)$ and $c < |d_lb|$ for all $l$ and all $b \in B$. By Theorem 5.2.6 there is a Gauss element $v$ of radius $c$ over $K(u_0)(a)$, and by Lemma 21.1.7 (a), $u = (u_0, v)$ is a Gauss tuple over $K(a)$ with radii $(c_0, c)$.
+
+*Step 3: the charts.* Let $R_1$ be the local ring of $A_0[v]$ and $C_1 = (R_1; z, v; y; w)$. By the Gauss property an element $\sum_iG_iv^i$ with $G_i \in R_0$ has absolute value $\max_i|G_i|c^i$, and by the choice of $c$ no power of $|v|$ is a value of $K(u_0)$. So $C_1$ is a monomial chart of $K(u_0, v)$, the chart of Case 1 in the proof of Proposition 13.2.4. It has monomial denominators over $A[u_0, v]$: an element of $R_1$ is $P/Q$ with $P, Q \in A_0[v]$ and $|Q| = 1$, a product $b$ of powers of the $b_{s_i}$ puts $Pb$ and $Qb$ in $A[u_0, v]$, the element $Qb$ is a monomial of $C_1$ because $Q$ is a unit of $R_1$, and $(P/Q)\,Qb = Pb$. The elements of $\Psi \cup \{d_l\}$, the coordinates of $u_0$, $v$ and the quotients $v/(d_lb)$ for $b \in B$ are monomials of $C_1$, and $|v/(d_lb)| = c/|d_lb| < 1$. By Proposition 13.2.2 (b) there is a toric refinement $C = (R; z'; y; w')$ of $C_1$ with monomial denominators over $A[u_0, v]$ in which all of them are adapted monomials. In particular $v/(d_lb) \in R$ for all $l$ and $b \in B$. This is clause (1).
+
+*Step 4: the flows.* By Lemma 21.1.7 (b), each $g^0_t$ and each $\theta^0_b$ extends to a generic flow over $(K(u), a)$ that fixes $v$, and the identity extends to a generic flow $\theta_v$ with $\theta_v(v) = v(1 + a_1)$, a torus flow for $v$ over $K(u_0)$. The extensions agree with the given flows on $K(u_0)$, so the parts of clause (2) that concern $K$ and $u_0$ are inherited from the solution of $\mathcal D_0$. Let $g$ be one of these flows. It maps $A_0 \subseteq R_0$ into $H(C_0, a) \subseteq H(C_1, a)$ and sends $v$ to $v$ or to $v(1 + a_1)$, so $g(A_0[v]) \subseteq H(C_1, a)$, and the same holds for $g^{-1}$. By Lemma 21.1.7 (d) with $D = A_0[v]$, $g(H(C_1, a)) = H(C_1, a)$. The quotients $g(z_j)/z_j$ lie in $H(C_0, a)$, and $g(v)/v$ is $1$ or $1 + a_1$, so $g$ is stable at $C_1$, and by Lemma 20.3.3 (d) it is stable at $C$. This is clause (2).
+
+*Step 5: clause (3).* Let $\ell(l)$ be the index of $v$ in $u$ for every $l$. Clause (3a) of $\mathrm C^\flat$ holds because $c < \operatorname{cap}(\alpha_l)$. For clause (3b) fix $l$, write $d = d_l$, let $\alpha'$ be the extension of $\alpha_l$ that fixes $u$, and put $\alpha'_v(f) = \alpha'(f)(vX)$.
+
+(i) For $f \in A[u_0]$ and $e \ge 0$, $d^e\operatorname{coeff}_e\alpha'(f) \in R_0$: write $f$ as a polynomial in $u_0$ with coefficients in $A$, apply $\alpha'$ to the coefficients, since it fixes $u_0$, and use $d^e\operatorname{coeff}_e\alpha_l(A) \subseteq R_A \subseteq R_0$.
+
+(ii) For $f \in A[u_0]$, $b \in B$ and $e \ge 1$,
+$$\frac{v^e\operatorname{coeff}_e\alpha'(f)}{b} = \frac{v}{db}\Bigl(\frac vd\Bigr)^{e - 1}d^e\operatorname{coeff}_e\alpha'(f) \in R,$$
+since $v/(db)$ and $v/d = v/(d \cdot 1)$ lie in $R$ by Step 3. So $\alpha'_v(f)/b \in R[[X]]$ whenever $f/b \in R$.
+
+(iii) For $f = b \in B$, (ii) shows that $\alpha'_v(b)/b$ lies in $R[[X]]$; its constant term is $1$, so it is invertible there. For each $z_j$,
+$$\frac{\alpha'_v(z_j)}{z_j} = \frac{\alpha'_v(z_jb_{z_j})}{z_jb_{z_j}}\Bigl(\frac{\alpha'_v(b_{z_j})}{b_{z_j}}\Bigr)^{-1} \in R[[X]],$$
+and $\alpha'_v(v)/v = 1$. The map $x \mapsto \alpha'_v(x)/x$ is multiplicative, so $\alpha'_v(x)/x \in R[[X]]$ for every Laurent monomial $x$ in $z$ and $v$, in particular for the monomial coordinates $z'$ of $C$. This is the second half of (3b).
+
+(iv) In the same way $\alpha'_v(s_i) = \bigl(\alpha'_v(s_ib_{s_i})/b_{s_i}\bigr)\bigl(\alpha'_v(b_{s_i})/b_{s_i}\bigr)^{-1} \in R[[X]]$, and $\alpha'_v(v) = v$ and $\alpha'_v(z'_j) = z'_j \cdot \alpha'_v(z'_j)/z'_j$ lie in $R[[X]]$. By Definition 20.3.2 (T2), $R$ is the localization of $k[s_1, \dots, s_M, v, z']$ at its intersection with $\mathfrak m_R$, so Lemma 21.1.8 (b) gives $\alpha'_v(R) \subseteq R[[X]]$. This is the first half of (3b).
+
+The radii $(c_0, c)$ lie in $(0, 1)$, and the remaining clauses hold by Steps 2 to 4, so the tuple is a solution of $\mathrm C^\flat$ for $\mathcal D$. Nothing in the proof uses more about the flows than that they are generic flows, so it applies to both kinds. $\square$
+
+**Corollary 21.1.12 (Statement C gives Statement $\mathrm C^\flat$).** Let $k$ be an F-finite field of characteristic $p$ and $n \ge 0$. Then $\mathrm C_n(k)$ implies $\mathrm C^\flat_n(k)$. Hence $\mathrm C_n$ implies $\mathrm C^\flat_n$, and $\mathrm C^{\mathrm{perf}}_n$ implies $\mathrm C^{\flat,\mathrm{perf}}_n$.
+
+Node: SG0V10210D · Lean: `Singularity.stableChartFlatOver_of_stableChartOver`
+
+Lean: proved from Statement C, `Singularity.StableChartOver`, as `Singularity.stableChartFlatOver_of_stableChartOver`, for every field of characteristic $p$. The F-finite form is `Singularity.stableChartFlatFFiniteInDim_of_stableChartFFiniteInDim`, the perfect form is `Singularity.stableChartFlatPerfectInDim_of_stableChartPerfectInDim`, and the form for a class of flows is `Singularity.Charts.stableChartFlatWith_of_stableChartWith`.
+
+*Proof.* Let $\mathcal D$ be a datum of $\mathrm C^\flat$ over $k$ with integral models $d_l$, and let $\mathcal D_0$ be as in Lemma 21.1.11. A datum of $\mathrm C^\flat$ with $m = 0$ is a datum of Statement C, since there are no translations to check, so $\mathrm C_n(k)$ gives a solution of Statement C for $\mathcal D_0$. It is a solution of $\mathrm C^\flat$, since the clauses of $\mathrm C^\flat$ are among those of Statement C (`Singularity.Charts.Datum.Solution.IsSolution.isFlatSolution`). Lemma 21.1.11 then gives a solution of $\mathrm C^\flat$ for $\mathcal D$. The same argument, with generic flows that fix $k$, gives the perfect form. $\square$
+
+The proof applies Statement C only to data with $m = 0$, so it uses neither the translations of Statement C nor its clause (3c).
+
+The section has fixed the statement that Part VI uses, shown that it contains its form over perfect fields and the positivity of radii, computed it once by hand, and shown that it gives the alternative form $\mathrm C^\flat$. The next section collects the cases in which the statement, or its conclusion for a given datum, is known.
