@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.171] - 2026-12-13
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.191 (map tamnd/singularity#720, handbook #2102). For Statement P, Lean proves more steps of item DS.4c for slice gluing: the twisted class parts are stable, the coordinate ideal pulls back to the ideal of the coordinate at the centres over the cube link, and a product with the coordinate ideal keeps control and goodness. For Statement C, Lean proves the core of item P0 of Lemma AB and item P1′ on orbits, and Lemmas CM and FT of item P9. For Statement F, Lean proves the Frobenius bound for contractive fibres and the speed bound for line flows. No status changes. Appendix D still counts 322 of the 372 results as proved, 29 as proved from named hypotheses, 8 as partial and 13 as stated.
+
 ## [0.15.170] - 2026-12-13
 
 ### Changed
