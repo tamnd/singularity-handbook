@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.167] - 2026-12-12
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.186 (map tamnd/singularity#716, handbook #2094). In Section 19.3, a curve setting no longer includes the action of isometries on the points of a lift, so the isometry bound on the arc is now a hypothesis of the pre-arc, proved when that action is given, and the open part of lifting an action includes it. After Lemma 20.2.8, the book shows that for a flow mapping $L$ onto itself the group law is equivalent to nearness on $L$, as Lean now proves. For Statement P, Lean proves the rescaled translation on a wall model, the transport between wall models, Lemma A on integral flows and the control of the cleared substitution through the wall descent. No status changes. Appendix D still counts 322 of the 372 results as proved, 29 as proved from named hypotheses, 8 as partial and 13 as stated.
+
 ## [0.15.166] - 2026-12-12
 
 ### Changed
