@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.164] - 2026-12-12
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.183 (map tamnd/singularity#713, handbook #2088). For Statement C, Lean proves condition (BL) from floor hypotheses on a chart and at the chart of a solution, given an extension that fixes a subalgebra and sends x to x + X; building that extension stays open. For Statement P, Lean proves the Taylor step of the wall translation, states the class zero condition on wall models with their existence, and proves the product Gauss choice of the wall descent. For Statement F, Lean proves the character splitting of wound unipotent towers, and the orthonormality step of the isometric levels of Section 19.3 is now a theorem rather than a field of the level steps. No status changes. Appendix D still counts 322 of the 372 results as proved, 29 as proved from named hypotheses, 8 as partial and 13 as stated.
+
 ## [0.15.163] - 2026-12-12
 
 ### Changed
