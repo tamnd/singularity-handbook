@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.166] - 2026-12-12
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.185 (map tamnd/singularity#715, handbook #2092). Lemma 21.3.4 now explains why part (g) needs $k$ perfect when the residue of the unit is inseparable, with the example $k = \mathbb F_p(t)$, and notes that over an F-finite field that case would need the open reduction of Question 21.3.2. In Lean, the residue polynomial of the lemma now exists and its perfect case is assembled into exchange data. For Statement F, Lean proves the injectivity of flat quotient coordinates on the open unit polydisc and the orthonormal p-bases of the start data, and re-cuts the residue transition. For Statement C, configurations again carry the group law of (H4). For Statement P, Lean proves the radical identity and the ring-level Taylor descent of the wall control. No status changes. Appendix D still counts 322 of the 372 results as proved, 29 as proved from named hypotheses, 8 as partial and 13 as stated.
+
 ## [0.15.165] - 2026-12-12
 
 ### Changed
