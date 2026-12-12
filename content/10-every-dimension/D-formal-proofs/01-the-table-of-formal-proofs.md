@@ -434,15 +434,15 @@ Table D.1.1 has one row for each theorem, proposition, lemma and corollary of th
 | Theorem 17.3.2 | Statement 16.5.6 (proved in Lean), Statement 16.6.4 (proved in Lean) |
 | Theorem 17.4.1 | Statement 16.5.6 (proved in Lean), Statement 16.6.4 (proved in Lean) |
 | Corollary 17.4.2 | Statement 16.5.6 (proved in Lean), Statement 16.6.4 (proved in Lean), Statement 17.2.9 (open) |
-| Theorem 17.5.1 | Statement 16.6.4 (proved in Lean), Statement 17.2.9 (open) |
-| Corollary 17.5.2 | Statement 16.6.4 (proved in Lean), Statement 17.2.9 (open) |
-| Corollary 17.6.4 | Statement 16.6.4 (proved in Lean), Statement 17.2.9 (open) |
+| Theorem 17.5.1 | Statement 17.2.9 (open) |
+| Corollary 17.5.2 | Statement 17.2.9 (open) |
+| Corollary 17.6.4 | Statement 17.2.9 (open) |
 | Proposition 20.4.5 | Statement 16.5.6 (proved in Lean), Statement 16.6.4 (proved in Lean), Statement 17.2.9 (open) |
 | Corollary 21.1.5 | Statement C (open) |
 | Corollary 21.1.12 | Statement C (open) |
 | Theorem 22.1.1 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open) |
-| Theorem 22.1.3 | Statement 16.6.4 (proved in Lean), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open) |
-| Theorem 22.1.4 | Statement 16.6.4 (proved in Lean), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open) |
+| Theorem 22.1.3 | Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open) |
+| Theorem 22.1.4 | Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open) |
 | Corollary 22.2.1 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open) |
 | Corollary 22.2.2 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open) |
 | Corollary 22.2.3 | Statement M (open), Statement F (open), Statement C (open), Statement P (open), Question 8.4.3 (open) |
