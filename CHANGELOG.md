@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.172] - 2026-12-13
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.192 (map tamnd/singularity#721, handbook #2104). For Statement P, Lean proves more steps of item DS.4c for slice gluing: one step of the class chain for all centres, the integral closure sheaf of a power of a stable ideal sheaf is stable, and the class product is spanned by products of monomials on a homogeneous chart, with stalk data for a family from those of its products. For Statement F, Lean proves the flow map of a line flow and the first part of the transports, the Taylor map of K' and the cancellation over images of K. No status changes. Appendix D still counts 322 of the 372 results as proved, 29 as proved from named hypotheses, 8 as partial and 13 as stated.
+
 ## [0.15.171] - 2026-12-13
 
 ### Changed
