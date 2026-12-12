@@ -8,7 +8,7 @@ reviewed_by: []
 ---
 ## The known cases
 
-Statement C is proved today in one case only: when there is no translation and every flow is a torus flow. This section proves that case, computes it on a field where the chart is not the obvious one, and then records the corank one example of Chapter 20 as a solution of one tuple, checking the clause on radii explicitly. It ends with the two cases that are closest to a proof, corank $0$ and corank $1$ with torus flows, and says which of their steps are missing. Throughout, $k$ is perfect, so that generic flows fix $k$ (Proposition 21.1.3).
+This book proves Statement C in one case only: when there is no translation and every flow is a torus flow. Lean also proves Statement C over perfect fields in transcendence degree at most $1$ (Section 21.3). This section proves that case, computes it on a field where the chart is not the obvious one, and then records the corank one example of Chapter 20 as a solution of one tuple, checking the clause on radii explicitly. It ends with the two cases that are closest to a proof, corank $0$ and corank $1$ with torus flows, and says which of their steps are missing. Throughout, $k$ is perfect, so that generic flows fix $k$ (Proposition 21.1.3).
 
 ### Torus flows without translations
 
