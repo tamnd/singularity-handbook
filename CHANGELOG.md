@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.165] - 2026-12-12
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.184 (map tamnd/singularity#714, handbook #2090). Section 19.3 now names the split of the wound dichotomy into a line flow, a visible model and an invisible flow, and its start data, whose Taylor map moves the start point along the new variable. For Statement P, Lean proves steps 4a and 4b of the wall translation and the homogeneous chart of a wall model shared by two steps of the wall descent. For Statement F, the bound on wound transporters is now proved, so the finiteness of orbits of wound groups no longer assumes it, and Lean proves Taylor maps at a displacement. No status changes. Appendix D still counts 322 of the 372 results as proved, 29 as proved from named hypotheses, 8 as partial and 13 as stated.
+
 ## [0.15.164] - 2026-12-12
 
 ### Changed
