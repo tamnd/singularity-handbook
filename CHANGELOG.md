@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.170] - 2026-12-13
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.190 (map tamnd/singularity#719, handbook #2100). For Statement P, Lean proves P1 for the patching system of a link frame over an F-finite field from the base change of control and the chain conditions alone, and more steps of item DS.4c for slice gluing: flow units on wall models, the factorisation of a normalized blowup along a product, fraction models, and the stalks of the class parts. For Statement C, Lean proves Lemma TS in pointwise form and Lemma CB on boundary cocycles. For Statement F, Lean proves Lemma R on the reduced coefficients of an iterative flow. No status changes. Appendix D still counts 322 of the 372 results as proved, 29 as proved from named hypotheses, 8 as partial and 13 as stated.
+
 ## [0.15.169] - 2026-12-13
 
 ### Changed
