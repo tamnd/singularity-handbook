@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.169] - 2026-12-13
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.189, which also covers v0.11.188 (map tamnd/singularity#718, handbook #2098). In Section 19.3, Lean now proves that every level data of the kind flat over a state frame has a line flow, so the wound dichotomy follows from its other two target statements, and the base series of a level are the factorisation of its base map. In Sections 21.2 and 21.3, Lean proves Statement C over perfect fields in transcendence degree at most $1$, both the perfect form and $\mathrm C_n(k)$ for perfect $k$, since there every finitely generated subfield has corank $0$; Statement C for $n \ge 2$, and over F-finite fields that are not perfect, is not proved. For Statement P, Lean proves part (A) of the stable step, that the translations keep the integral closure of the Taylor ideal, with more steps for the class zero condition at Gauss points and the class parts of ideals. For Statement F, Lean proves more steps of the descent on levels. No status changes. Appendix D still counts 322 of the 372 results as proved, 29 as proved from named hypotheses, 8 as partial and 13 as stated.
+
 ## [0.15.168] - 2026-12-12
 
 ### Changed
