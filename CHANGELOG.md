@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.163] - 2026-12-12
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.182 (map tamnd/singularity#712, handbook #2086). For Statement C, Lean proves the stability of twist and torus flows and, under condition (BL), the stability of the torus flow at the exchanged chart of Lemma 21.3.4 and at its toric refinements. For Statement P, Lean proves the integral closure step and the stable bound at a Gauss value of the wall translation, and the geometric form of conditions (H2) and (H3) of the wall descent. For Statement F, Lean splits the wound dichotomy into a line flow, a visible model and an invisible flow, and proves orthonormality over the base for bounded series. No status changes. Appendix D still counts 322 of the 372 results as proved, 29 as proved from named hypotheses, 8 as partial and 13 as stated.
+
 ## [0.15.162] - 2026-12-12
 
 ### Changed
