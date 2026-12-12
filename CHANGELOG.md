@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.162] - 2026-12-12
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.181 (map tamnd/singularity#711, handbook #2084). Statement X, which Lean proves over perfect fields, is no longer a hypothesis of any Lean form over a perfect field. Theorem 22.1.4 no longer assumes Statement X over the perfect field F, and Theorem 17.5.1, Corollary 17.5.2 and Corollary 17.6.4 now assume Statement T alone; the Lean forms of Theorem 22.1.3, of the second conclusion of Corollary 17.4.2 over k and of the remark after Corollary 22.3.5 in transcendence degree 3 no longer take Statement X. Section 21.1 gains a subsection on Statement C-flat (Definition 21.1.10), an alternative form of Statement C on which a proof may run its induction, with the tiny radius lemma (Lemma 21.1.11) and the proof that Statement C gives Statement C-flat (Corollary 21.1.12); the headline stays on Statement C (handbook #2083, map tamnd/singularity#710). Section 21.3 gains the exchanged chart (Lemma 21.3.4), proved in Lean. Appendix D now counts 322 of the 372 results as proved, 29 as proved from named hypotheses, 8 as partial and 13 as stated.
+
 ## [0.15.161] - 2026-12-12
 
 ### Changed
