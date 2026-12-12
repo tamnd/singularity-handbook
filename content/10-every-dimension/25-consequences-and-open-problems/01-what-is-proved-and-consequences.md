@@ -40,7 +40,7 @@ The table sorts the main results of the book into three kinds. A result is *prov
 | Statement C | proved over perfect fields for torus flows without translations, by a proof that uses Theorem 20.4.1; open in general | Proposition 21.2.1, Section 21.3 |
 | Strong resolution by one blowup in dimension at most $n$ | proved under $\mathrm M_n(k)$, $\mathrm F_n(k)$, $\mathrm C_n(k)$, $\mathrm P_n(k)$ and Question 8.4.3 | Theorems 1.6.4 and 22.1.1 |
 | The same, in dimension at most $1$ | proved, with no hypothesis | Theorem 1.5.1, Exercise 22.5.6 |
-| The same over perfect $k$, with Statement X in place of M | proved under X, F, C, P and Question 8.4.3, where X is proved in Lean | Theorem 22.1.3 |
+| The same over perfect $k$, without Statement M | proved under F, C, P and Question 8.4.3 | Theorem 22.1.3 |
 | Strong resolution over fields of class (FU) | proved under the hypotheses of Theorem 22.1.1 for the F-finite separably placed subfields | Theorem 23.2.2 |
 | Passage to the remaining fields, the own-hull fields of infinite $p$-degree | open; these are exactly the remaining case | Theorem 23.3.7, Question 23.3.8 |
 | Embedded resolution by the method | not claimed; open | Remark 22.2.4, Question 25.2.6 |
