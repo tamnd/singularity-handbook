@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.168] - 2026-12-12
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.187 (map tamnd/singularity#717, handbook #2096). In Section 19.3, Lean now proves that every line flow has start data. In Section 21.3, Lean proves one more step of the descent of Lemma 21.3.4 under the floor hypothesis $|u/v| \le 1$: a toric refinement of the chart puts $u/v$ in its ring, and an isometric automorphism fixing $a$ is stable at it; the book states the floor as a hypothesis, since it is not proved. Lean also proves more steps for Statements F and P: Newton's method in a closed subring, unit substitutions of universal fibres, the rescaled translation at a centre that is not homogeneous, and ring and stalk inputs of the class zero condition at a Gauss point. No status changes. Appendix D still counts 322 of the 372 results as proved, 29 as proved from named hypotheses, 8 as partial and 13 as stated.
+
 ## [0.15.167] - 2026-12-12
 
 ### Changed
