@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.173] - 2026-12-13
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.193 (map tamnd/singularity#722, handbook #2107). For Statement P, Lean states the condition of item 8.5 of DS.4c and proves item 8d, the class correction, and the prerequisites of item 8i. For Statement C, Lean proves the rank bound P2 of Lemma AB, the columns T1, T2 prime, T2 and R0 prime, part A-1 of item SC9 and the injectivity step of item P3, and formalizes the degree in tau and weighted matrices for the frame lemma. For Statement F, Lean proves part 2b of item A3, the deck properties at level 0 and parts L3a and L3b of item F23. No status changes. Appendix D still counts 322 of the 372 results as proved, 29 as proved from named hypotheses, 8 as partial and 13 as stated.
+
 ## [0.15.172] - 2026-12-13
 
 ### Changed
