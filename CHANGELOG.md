@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.181] - 2026-12-13
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.201 (map tamnd/singularity#730, handbook #2123). Lean notes are added to Section 19.3: the descent of automorphisms through Artin-Schreier coordinates; virtual coordinates as a universal fibre; separable lifts to separable closures; the residue evaluation of a flag frame and the lift of an additive curve; and series relations in the span of the reduced relations. Lean notes are also added to Proposition 11.4.1, for two steps of a proof of P4 through Gauss extensions; to Lemma EXT in Section 11.4, for the wall of two invariant ideals; after Question 11.4.9, for three steps toward P6; and to Part 4 of Section 21.3, for values of an étale algebra through one Hensel root, ball points and stable flows, and the algebraic matroid. No status changes. Appendix D still counts 322 of the 372 results as proved, 29 as proved from named hypotheses, 8 as partial and 13 as stated.
+
 ## [0.15.180] - 2026-12-13
 
 ### Changed
