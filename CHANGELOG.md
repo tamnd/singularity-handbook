@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.186] - 2026-12-13
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.206 (map tamnd/singularity#735, handbook #2133). Proposition 11.4.1 notes that visibility descends from the generic translate. Section 11.4 notes the coordinates of the cube frame and the dimension count of the region frame. Question 11.4.9 notes the flow on a quotient by an invariant ideal and partial principalization. Section 21.3 notes the flow at the boundary of the radius. No status changes. Appendix D still counts 322 of the 372 results as proved, 29 as proved from named hypotheses, 8 as partial and 13 as stated.
+
 ## [0.15.185] - 2026-12-13
 
 ### Changed
