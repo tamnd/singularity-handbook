@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.177] - 2026-12-13
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.197 (map tamnd/singularity#726, handbook #2115). Lean notes are added to Theorem 4.4.4, for the formula of Ostrowski's lemma over subfields of an algebraically closed Hahn field; to Definition 11.1.10, for a local form of the codimension; to Lemma 21.1.11, which keeps any set of translations at their variables and radii and has a form for the marked data of the corank induction; and to Section 19.3, for line flows at points, truncations with cleared denominators and the isometry bound on the arc of a lift. For Statement C, Lean also proves the key chains of item LC-ex-3, the ball valuation of item LC-ex-4a and tools for extending an embedding through a Hensel root. No status changes. Appendix D still counts 322 of the 372 results as proved, 29 as proved from named hypotheses, 8 as partial and 13 as stated.
+
 ## [0.15.176] - 2026-12-13
 
 ### Changed
