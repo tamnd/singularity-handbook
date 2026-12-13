@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.182] - 2026-12-13
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.202 (map tamnd/singularity#731, handbook #2125). The Lean notes of Section 19.3 follow the leaf disc inputs and their factor clause, the translates of the Taylor map of a level, the p-bases given by virtual coordinates and the value of a flow from the generators. Definition 11.1.8 now reads clause 4 only at link points with positive norm of the cube boundary, as Lean does. Section 11.2 notes the witness maps of frames at points, Question 11.4.9 notes homogeneous denominators for the pre-scaling charts, and Section 21.3 notes the maximum principle on patch rings. No status changes. Appendix D still counts 322 of the 372 results as proved, 29 as proved from named hypotheses, 8 as partial and 13 as stated.
+
 ## [0.15.181] - 2026-12-13
 
 ### Changed
