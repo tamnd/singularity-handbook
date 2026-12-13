@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.187] - 2026-12-13
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.207 (map tamnd/singularity#736, handbook #2135). Section 11.4 notes the normalized expansions of boundary monomials and of cube coordinates, the kept clause at stable centres and the push along a coordinate ball. Question 11.4.9 notes the prime factors of the boundary, the descent of simple normal crossings from the generic translate, the invariance of the bad ideal and the existence of a stable log resolution. Section 19.3 notes the arcs at the start point through the Taylor map. No status changes. Appendix D still counts 322 of the 372 results as proved, 29 as proved from named hypotheses, 8 as partial and 13 as stated.
+
 ## [0.15.186] - 2026-12-13
 
 ### Changed
