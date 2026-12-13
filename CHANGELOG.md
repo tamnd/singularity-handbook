@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.176] - 2026-12-13
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.196 (map tamnd/singularity#725, handbook #2113). Definition 11.1.8 now states the stable chart relation as the Taylor radius relation, and the codimension condition at a point is cod_c(x) at most m, after the approved restatement of Statement P (handbook #2106). Section 11.4 gains the extension lemma EXT for round frames after Question 11.4.6, with its statement and a proof outline; Lean proves its first steps. For Statement P, Lean proves item 8i and slice gluing at one pair of cube frames for item DS.4c, items PC.7a.2 and PC.7b.1, steps 6 to 8 of item PC.8a, which give solutions of Statement C flat at torus Gauss points, the invariance of control under a boundary factor, and items PC.10c to PC.10h, the frame on a normalized blowup along a stable ideal. For Statement C, Lean proves the frame change and the Hensel frame of a Krasner swap, the dense form of the residual, the Cremona criterion, item LC4b-iv and items LC-ex-1 and LC-ex-2 of the level charts, the Sylow reduction of item DL-3 and the tower inside the henselization from a monomial chart. For Statement F, Lean proves steps of Lemma Q of item F23, Lemma CK and good transcendence bases for item F41, and Lemma H of item F36. No status changes. Appendix D still counts 322 of the 372 results as proved, 29 as proved from named hypotheses, 8 as partial and 13 as stated.
+
 ## [0.15.175] - 2026-12-13
 
 ### Changed
