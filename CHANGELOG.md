@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.188] - 2026-12-13
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.208 (map tamnd/singularity#737, handbook #2137). Section 11.4 notes the new residues and the codimension bound of the cube region frame and the cell data of a cube frame. Section 19.3 notes that the residue transition at frame settings, until now an open statement, is proved. Statement C now follows a ported tower construction, and the old outer tower work is dropped; Section 21.3 says so. No status changes. Appendix D still counts 322 of the 372 results as proved, 29 as proved from named hypotheses, 8 as partial and 13 as stated.
+
 ## [0.15.187] - 2026-12-13
 
 ### Changed
