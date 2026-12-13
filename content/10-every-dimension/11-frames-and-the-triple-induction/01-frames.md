@@ -191,22 +191,35 @@ For (C3), let $g_0$ generate $\pi_x$; it generates $\pi\mathcal O_{X_S,x'}$. For
 
 ### The stable chart relation
 
-Hypothesis P5 of Chapter 10 needs a relation that says that a model $W$ is close enough to a model $\Xi$ that a homotopy in one new variable connects them. A translation along a flow of the chain by less than its radius is such a homotopy, with the translation parameter as the new variable.
+Hypothesis P5 of Chapter 10 needs a relation that says that a model $W$ is close enough to a model $\Xi$ that a homotopy in one new variable connects them. The relation measures this by a radius. On the normalized blowup along $\Xi$ one expands the elements of $W$ by a log Taylor map and asks up to which radius the Taylor coefficients stay below $|W|$. The relation asks that this radius is a monomial in a log chart on the normalized blowup along $W$.
 
-Let $A_S$ be a cube frame, $z \in \mathcal L(A_S)$ with centre $x'$ on $X_S$, and $R = \mathcal O_{X_S,x'}$. The seminorm $|\cdot|_z$ is bounded by $1$ on $R$ and smaller than $1$ on $\mathfrak m_R$, so it is continuous for the $\mathfrak m_R$-adic topology and extends to the completion $\hat R$. For flows $\phi_1, \dots, \phi_q$ of the chain of $A_S$ let $\Phi : K_S \to K_S[[\varepsilon_1, \dots, \varepsilon_q]]$ be the composite: apply $\phi_1$ with variable $\varepsilon_1$, then $\phi_2$ to each coefficient with variable $\varepsilon_2$, and so on.
-
-**Definition 11.1.8 (the stable chart relation).** Let $\Xi$ and $W$ be stable ideals of $A_S$ and $z \in L_S$. The relation $\rho(\Xi, W; z)$ holds if $\Xi$ is good at $z$ (Definition 9.2.3) and there are flows $\phi_1, \dots, \phi_q$ of the chain of $A_S$, with radii $\Lambda_{(1)}, \dots, \Lambda_{(q)}$, and elements $b_1, \dots, b_q \in \mathfrak m_R\hat R$ with $|b_l|_z < \Lambda_{(l)}$, such that $\Phi(R) \subseteq R[[\varepsilon_1, \dots, \varepsilon_q]]$ and
+Let $A_S$ be a cube frame with boundary $\pi_S$. As in the convention of Section 11.3, control on $A_S$ is read at the rescaled point $\hat z$ of a point $z$ for the boundary pair $(X_S, \pi_S)$. For an ideal $I$ of $X_S$ write $X_{S,I} \to X_S$ for the normalized blowup along $I$. Let $R$ be log regular for $\pi_SR$ with a log Taylor map $\tau$ (Definition 9.1.3), and let $J$ be an ideal of $R$. For a seminorm $u$ centred at the closed point of $R$ and $r \in [0, 1]$ put
 $$
-W\hat R = \sigma(\Xi_{x'})\hat R, \qquad \sigma(f) = \Phi(f)|_{\varepsilon_l = b_l}.
+\mathrm{Bs}_\tau(J, r)(u) = \sup_{f \in J,\ \alpha}\,|\partial^{(\alpha)}f|_u\,r^{|\alpha|},
+$$
+where $|\alpha|$ is the total degree of $\alpha$ in all the variables $N$ of $\tau$. For $r = 1$ this is the norm of the Taylor coefficient ideal $\operatorname{Tc}_R(J)$ at $u$, which Definition 9.2.3 compares with $|J|_u$.
+
+**Definition 11.1.8 (the stable chart relation).** Let $\Xi$ and $W$ be stable ideals of $A_S$ and $z \in L_S$. Let $y$ and $v$ be the centres of $\hat z$ on $X_{S,\Xi}$ and on $X_{S,W}$, and $R = \mathcal O_{X_{S,\Xi},y}$. The relation $\rho(\Xi, W; z)$ holds if the following hold.
+
+1. $\Xi$ is good at $z$, so $R$ is log regular for $\pi_SR$. Fix a log Taylor map $\tau$ of $R$.
+2. $W$ is good at $z$, so $\mathcal O_{X_{S,W},v}$ is log regular for $\pi_S\mathcal O_{X_{S,W},v}$. Fix a chart $(Q, e)$ of it.
+3. The ideal $\Xi\mathcal O_{X_{S,W},v}$ is principal.
+4. There are $a_1, a_2 \in Q$ and an integer $N \ge 1$ with the following property. Let $z' \in \mathcal L(A_S)$ with $|\Xi|_{z'} > 0$ and $|W|_{z'} > 0$, such that $\hat z'$ has centre $y$ on $X_{S,\Xi}$ and centre $v$ on $X_{S,W}$. Then $|e^{a_1}|_{\hat z'} \le |e^{a_2}|_{\hat z'}$, and for every $r \in [0, 1]$
+$$
+\mathrm{Bs}_\tau(WR, r)(\hat z') \le |W|_{\hat z'} \quad\Longleftrightarrow\quad r^N|e^{a_2}|_{\hat z'} \le |e^{a_1}|_{\hat z'}.
 $$
 
 Node: SG0V101107 · Lean: `Singularity.LinkFrame.CubeFrame.StableChartRel`
 
-The substitution $\varepsilon_l \mapsto b_l$ is a continuous ring homomorphism $R[[\varepsilon_1, \dots, \varepsilon_q]] \to \hat R$, because the $b_l$ lie in $\mathfrak m_R\hat R$. In words, near the centre of $z$ the ideal $W$ is a translate of $\Xi$ along the flows, by amounts smaller than their radii. The case $q = 0$ gives $\rho(\Xi, \Xi; z)$ for every $z$ at which $\Xi$ is good.
+Clause 3 says that $v$ dominates $y$: by the universal property of the blowup and since $X_{S,W}$ is normal, the map $X_{S,W} \to X_S$ factors through $X_{S,\Xi}$ near $v$. Clause 4 says that the largest $r$ with $\mathrm{Bs}_\tau(WR, r) \le |W|$, the radius of $W$ relative to $\Xi$, satisfies $r^N = |e^{a_1}/e^{a_2}|_{\hat z'}$ at the points $z'$ of the tube of $v$ where $|e^{a_2}|_{\hat z'} > 0$: the radius is a monomial in the chart at $v$. The points $z'$ with $|\Xi|_{z'} = 0$ or $|W|_{z'} = 0$ are left out, since only off $V(\Xi)$ and $V(W)$ is the centre of $\hat z'$ on $X_{S,\Xi}$ and on $X_{S,W}$ fixed by $z'$. The points $z'$ range over the whole link $\mathcal L(A_S)$ and not only over $L_S$. No flow of the chain enters the relation.
 
-*Example.* Let $A$ be the frame on $(\mathbb A^2, (x))$ with the translation of $y$ and radius $\Lambda$, and let $z$ have centre $x'$. For $b \in \mathfrak m_R\hat R$ with $|b|_z < \Lambda$, the substitution sends $f(x, y)$ to $f(x, y + b)$, so $\rho(\Xi, W; z)$ holds whenever $\Xi$ is good at $z$ and $W\hat R$ is generated by the $f(x, y + b)$, $f \in \Xi_{x'}$. If $\Xi = (x, y)$ and $x'$ is the origin, then $y + b \in \mathfrak m_R\hat R$ and $W\hat R = \Xi\hat R$; this reflects the fact that stable ideals do not see flows within their radii.
+Lean: the relation is the Taylor radius relation `Singularity.TaylorRadiusAt` for $\pi_S$, $\Xi$ and $W$ at the rescaled point, with the tube read on the rescaled points of the link, and the bound $\mathrm{Bs}_\tau(J, r)(u) \le c$ is `Singularity.BallSupLE`. The data of clause 2 include a log Taylor map at $v$, which the relation does not use further (tamnd/singularity-lean#3741).
 
-*Non-example.* In the same frame with $\Lambda \le e^{-1}$, $\rho((x, y), (x, y - 1); z)$ fails at every $z$ centred at the origin or at $(0, 1)$. Every composite of translations of $y$ by elements of $\mathfrak m_R\hat R$ is a translation $y \mapsto y + b$ with $b \in \mathfrak m_R\hat R$, and it sends $(x, y)\hat R$ to itself; but $(x, y - 1)\hat R$ is the unit ideal at the origin, and $(x, y)\hat R$ is the unit ideal at $(0, 1)$ while $(x, y - 1)\hat R$ is not. At a point $z$ centred at $(0, c)$ with $c \ne 0, 1$ both ideals are the unit ideal, and the relation holds with $q = 0$ when $(x, y)$ is good at $z$: the relation only sees the ideals near the centre.
+*Example.* If $\Xi$ is good at $z$, then $\rho(\Xi, \Xi; z)$ holds. Here $v = y$, and $\Xi R = (g)$ for a boundary section $g$ of $R$, since $\Xi$ is stable and so admissible. The coefficients of $\tau(g)$ lie in $gR$, so every Taylor coefficient of an element of $\Xi R$ lies in $\Xi R$, and $\mathrm{Bs}_\tau(\Xi R, r) \le |\Xi|$ for every $r \in [0, 1]$. So clause 4 holds with $a_1 = a_2 = 0$ and $N = 1$. The same argument gives $\rho(\Xi, \Xi^2; z)$, since $\Xi$ and $\Xi^2$ have the same normalized blowup.
+
+Lean: the case $W = \Xi$ is `Singularity.LinkFrame.CubeFrame.stableChartRel_self` (tamnd/singularity-lean#3741).
+
+*Non-example.* Let $A$ be the trivial frame on $(\mathbb A^2, (x))$, $S = \emptyset$, $\Xi = (x, y)$ and $W = (x, y - 1)$. Then $\rho(\Xi, W; z)$ fails at every $z$ centred at the origin. Near the origin $W$ is the unit ideal, so $X_{S,W}$ is $\mathbb A^2$ there and $v$ is the origin, while $\Xi\mathcal O_{\mathbb A^2,0} = (x, y)$ is not principal. So clause 3 fails, although $W$ is good at $z$. The relation only compares ideals whose blowups are related near the centre.
 
 ### Global property (R)
 
