@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.174] - 2026-12-13
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.194 (map tamnd/singularity#723, handbook #2109). For Statement P, Lean proves more steps of item DS.4c for slice gluing, among them the condition of item 8.5 for restricted cube frames and parts of items 8e2b and 8e2c, steps 1 to 3 of item PC.8a, and the restated Statement P from its clauses, which stay open. The Lean line of Definition 11.4.3 now names the computation on generators and the finiteness of the degrees after the definition. Lean answers Question 19.3.4 under a p-basis hypothesis; the question stays open. For Statement C, Lean proves the frame lemma for the cycle exclusion of Lemma AB, item P3 of Lemma AB, more of the tight block and the level charts. For Statement F, Lean proves Lemma Q of item F23, cuts c1 to c4 of input F31 and more of items A3, F36 and F41. No status changes. Appendix D still counts 322 of the 372 results as proved, 29 as proved from named hypotheses, 8 as partial and 13 as stated.
+
 ## [0.15.173] - 2026-12-13
 
 ### Changed
