@@ -62,7 +62,7 @@ In particular, if $\kappa_v$ has characteristic $0$, every finite extension of $
 
 Node: SG0V10040G · Lean: `Singularity.Monomialization.exists_defect_eq_pow_of_isHenselian`
 
-Lean: from the parts of Theorem 4.5.3 that the proof uses, which Lean proves as `Singularity.Monomialization.ramificationTheory`, so no cited input remains. Residue characteristic $0$ is `Singularity.Monomialization.isDefectless_of_charZero`, and Step 1, for purely inseparable extensions, is `Singularity.Monomialization.exists_defect_eq_pow_of_isPurelyInseparable`.
+Lean: from the parts of Theorem 4.5.3 that the proof uses, which Lean proves as `Singularity.Monomialization.ramificationTheory`, so no cited input remains. Residue characteristic $0$ is `Singularity.Monomialization.isDefectless_of_charZero`, and Step 1, for purely inseparable extensions, is `Singularity.Monomialization.exists_defect_eq_pow_of_isPurelyInseparable`. For a subfield $K$ of an algebraically closed Hahn field $\kappa((t^{\mathbb R}))$ of Chapter 5 and a finite extension $M$ of its henselization $K^h$ inside that field, the formula $[M : K^h] = p^\nu e f$, with $e$ and $f$ read off the value groups and the residue fields of the two subfields, is `Singularity.Monomialization.exists_relfinrank_eq_pow_mul`.
 
 **Proposition 4.4.5 (multiplicativity).** Let $M/L/K$ be finite extensions and let $v$ be a valuation of $K$ with exactly one extension $u$ to $M$. Then $v$ has exactly one extension $w$ to $L$, $w$ has exactly one extension to $M$, namely $u$, and
 $$e(M/K) = e(M/L)e(L/K), \qquad f(M/K) = f(M/L)f(L/K), \qquad d(M/K) = d(M/L)d(L/K).$$
