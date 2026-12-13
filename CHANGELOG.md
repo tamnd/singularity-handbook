@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.180] - 2026-12-13
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.200 (map tamnd/singularity#729, handbook #2121). Lean notes are added to Section 19.3: the reduced relations of a flag frame generate the reduction ideal; displacements measured by series fixed by a set of automorphisms, and a point where a deck transformation moves the most; the finite orbits over a field with a finite p-basis, with the generic transporter, the residue steps and the lift of relations; two facts on curves of symmetries; and the reduction of series to the residue field, the residues of the twist and of the Taylor map, kernels of coefficient matrices and the residue constants of a tangent setting. Lean notes are also added to Lemma 8.4.7, for the first assertion for frames whose flows are integral; to Lemma EXT in Section 11.4, for the spread of a local p-basis to a torus stable basic open set; and to Part 4 of Section 21.3, for orbit subgroups and connected subgroups. No status changes. Appendix D still counts 322 of the 372 results as proved, 29 as proved from named hypotheses, 8 as partial and 13 as stated.
+
 ## [0.15.179] - 2026-12-13
 
 ### Changed
