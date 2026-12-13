@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.183] - 2026-12-13
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.203 (map tamnd/singularity#732, handbook #2127). The Lean notes of Section 19.3 follow embeddings into big isometric extensions, the homogeneity of the base factor, the moved lifts for the open action core statement, woundness along maps that carry p-bases into p-bases, the residue of the Taylor map of an orthonormal p-basis and algebraic independence from p-independence. Proposition 11.1.5 notes that the reduced ideals of the boundary components are stable when the flows are integral, Question 11.4.9 notes regularity from the generic translate, and Section 21.3 notes the homogeneous action on the algebraic matroid. No status changes. Appendix D still counts 322 of the 372 results as proved, 29 as proved from named hypotheses, 8 as partial and 13 as stated.
+
 ## [0.15.182] - 2026-12-13
 
 ### Changed
