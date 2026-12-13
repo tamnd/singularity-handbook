@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.185] - 2026-12-13
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.205 (map tamnd/singularity#734, handbook #2131). The Lean notes of Section 19.3 follow the homogeneity of the base map at every level, the separating leaf basis of the model subfield and the reduction of series relations with no degree bound. Proposition 11.4.1 notes the generic translate of a local subring, Section 11.4 notes the cube region frame and witness maps of the constructed frames, Question 11.4.9 notes the minimal primes and radical of invariant ideals, and Section 21.3 notes presentable elements, the specialization of the patch ring and the outer tower. No status changes. Appendix D still counts 322 of the 372 results as proved, 29 as proved from named hypotheses, 8 as partial and 13 as stated.
+
 ## [0.15.184] - 2026-12-13
 
 ### Changed
