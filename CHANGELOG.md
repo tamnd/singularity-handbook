@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.178] - 2026-12-13
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.198 (map tamnd/singularity#727, handbook #2117). Lean notes are added to Question 11.3.5, where P2 is proved for the patching systems of the frames with the chain conditions; to the restated Statement P in Section 11.2, which for the target C flat follows from P4 to P8 alone for these frames; to Section 19.3, for the transfer of a solution to circles inside the unit circle and Artin-Schreier coordinates at a point of the open unit polydisc; and to Part 4 of Section 21.3, for the extension of an embedding through a Hensel root. For Statement C, Lean also proves the strict decrease of Ostrowski's lemma, adapted chains and items of LC-ex-4b for essential limit steps. For Statement P, Lean proves steps E3e and E3f of item PC.8a. No status changes. Appendix D still counts 322 of the 372 results as proved, 29 as proved from named hypotheses, 8 as partial and 13 as stated.
+
 ## [0.15.177] - 2026-12-13
 
 ### Changed
