@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.179] - 2026-12-13
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.199 (map tamnd/singularity#728, handbook #2119). Lean notes are added to Section 19.3: Artin-Schreier towers are quotient polydiscs; fibre systems follow from universal fibres, the displacement bound and integral displacement, with the inputs of this route stated; the input on the end of the descent is split into three statements; and residue rigidity is proved, with the twist matrix of a flag frame, the reduction of the action of isometries to the residue transition at frame settings, and the conditions of the curve setting of a level for small sets. Lean notes are also added after Theorem 13.4.3, for the case of corank 0 of defectlessness over a perfect field; to Lemma EXT in Section 11.4, for stable basic open sets; and to Part 4 of Section 21.3, for ball points of chart rings and the start data of a route to the corank step. In Volume 7 the Lean notes of Sections 3.1 and 3.2 now give the file that proves the chain rule for power series. No status changes. Appendix D still counts 322 of the 372 results as proved, 29 as proved from named hypotheses, 8 as partial and 13 as stated.
+
 ## [0.15.178] - 2026-12-13
 
 ### Changed
