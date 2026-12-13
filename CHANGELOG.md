@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.175] - 2026-12-13
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.195 (map tamnd/singularity#724, handbook #2111). For Statement P, Lean proves items 8e and 8f of item DS.4c for slice gluing, steps 4 and 5 of item PC.8a and steps 1 to 3 of item PC.9c, and it states P6 through control on cube frames, which stays open. For the critical radius, Lean proves that the ideals of the Taylor coefficients of bounded degree stabilize and do not depend on the log chart. For Statement C, Lean proves the twisted item P3 of Lemma AB for rational letters, the Taylor map at a non-tight axis, Theorem NT for separable entries with the centre condition as a hypothesis, the Krasner swap in the tight block and more of the level charts. For Statement F, Lean proves the reduction of item F24 and more of items A3 and F41. No status changes. Appendix D still counts 322 of the 372 results as proved, 29 as proved from named hypotheses, 8 as partial and 13 as stated.
+
 ## [0.15.174] - 2026-12-13
 
 ### Changed
