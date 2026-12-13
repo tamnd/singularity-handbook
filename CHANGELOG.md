@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.189] - 2026-12-13
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.209 (map tamnd/singularity#738, handbook #2139). Section 11.4 notes divisibility by a cube coordinate on the normalized blowup of a cube frame. Question 11.4.9 notes that the bad ideal is invariant and stable. Section 19.3 notes that finite orbits of the flat tower, until now an open input, are proved, that the action of isometries no longer takes the residue transition as a hypothesis, and that the case of a line flow that is not visible rests on a named open statement. No status changes. Appendix D still counts 322 of the 372 results as proved, 29 as proved from named hypotheses, 8 as partial and 13 as stated.
+
 ## [0.15.188] - 2026-12-13
 
 ### Changed
