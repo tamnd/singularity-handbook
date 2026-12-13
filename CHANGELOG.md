@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.191] - 2026-12-14
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.211 (map tamnd/singularity#740, handbook #2143). Section 11.4 notes the value of the Gauss extension on Laurent polynomials and its continuity in the log radii, continuity on a normalized blowup, points invariant under the unit Taylor ball, the split of a log Taylor map along one variable, Taylor coefficients of bounded degree on the log regular locus, the push of a base along a ball and Newton sets. Section 19.3 notes that the initial model is proved, that a good coordinate gives a separating flow so that the input on frames that are not wound reduces to its case with no good coordinate, which is open, the coefficient field of a flag frame and the limit transition between two embeddings. Section 21.3 notes the new qualitative nontriviality clause of the normal action, the standing hypotheses with the cardinality bound, product charts and their domination, the first tower definitions, Henselian functions and additive covers for Statement C. No status changes. Appendix D still counts 322 of the 372 results as proved, 29 as proved from named hypotheses, 8 as partial and 13 as stated.
+
 ## [0.15.190] - 2026-12-13
 
 ### Changed
