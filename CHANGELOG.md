@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.190] - 2026-12-13
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.210 (map tamnd/singularity#739, handbook #2141). Section 11.4 notes the relabelling of the variables of a cube frame and that the Gauss extension of a cube frame is graded in the cube coordinates and keeps valuative points valuative. Section 19.3 notes that the input on orthonormal frames follows from an open statement at every level, that the end of descent statements are narrowed to the scope where they are open, and the open statement that small lifts are small on the ball. Section 21.3 notes the shared definitions of the ported tower construction for Statement C. No status changes. Appendix D still counts 322 of the 372 results as proved, 29 as proved from named hypotheses, 8 as partial and 13 as stated.
+
 ## [0.15.189] - 2026-12-13
 
 ### Changed
