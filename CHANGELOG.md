@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.184] - 2026-12-13
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.204 (map tamnd/singularity#733, handbook #2129). The Lean notes of Section 19.3 follow the residue map of the Taylor map of a tangent setting, orthonormal p-bases from the linear parts of a Taylor map, and bounded, maximal pivot and canonical curves, with the descent of canonical curves and the canonical curve of a frame. Proposition 11.4.1 notes the stable chart relation on a cube frame and when one normalized blowup factors through another, Proposition 11.1.5 notes the blowup along a stable ideal times the boundary product, and Question 11.4.9 notes pre-scaling charts. No status changes. Appendix D still counts 322 of the 372 results as proved, 29 as proved from named hypotheses, 8 as partial and 13 as stated.
+
 ## [0.15.183] - 2026-12-13
 
 ### Changed
