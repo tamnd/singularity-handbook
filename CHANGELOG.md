@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.192] - 2026-12-14
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.212 (map tamnd/singularity#741, handbook #2145). Section 11.4 notes monomial orders on regular local charts and the ray criterion, the homogeneous generators and the finite centre label of a normalized blowup, the homogeneous components of invariant and stable ideals, the axes of a log Taylor map, Gauss points along the torus, the ball ratio of a stable ideal and the witness map of a ball tube. Section 19.3 notes that Statement F over perfect fields now follows from 13 named open statements, which are hypotheses, so Statement F stays open, and that five open statements of the wound dichotomy are weaker. Section 21.3 notes a condition on k for a-compatible points, product charts that see given monomials, maps out of product charts, points of product charts and henselization in them, Henselian functions under isometries and their representations, identity components and the connected vector group, the chart shift that fixes an adjoined tuple, points over k and Gauss families, graded moves past a flat, and shapes of words of moves. No status changes. Appendix D still counts 322 of the 372 results as proved, 29 as proved from named hypotheses, 8 as partial and 13 as stated.
+
 ## [0.15.191] - 2026-12-14
 
 ### Changed
