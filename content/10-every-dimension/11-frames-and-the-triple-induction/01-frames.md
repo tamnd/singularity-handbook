@@ -106,7 +106,7 @@ Stability is a condition on norms at link points, and the next proposition colle
 
 Node: SG0V101104 · Lean: `Singularity.LinkFrame.IsStable.mul`
 
-Lean: the other parts are `Singularity.LinkFrame.IsStable.sup`, `Singularity.LinkFrame.isStable_top` and `Singularity.LinkFrame.isStable_boundary`.
+Lean: the other parts are `Singularity.LinkFrame.IsStable.sup`, `Singularity.LinkFrame.isStable_top` and `Singularity.LinkFrame.isStable_boundary`. When every flow of the chain is integral, `Singularity.LinkFrame.IsIntegralFlow`, the reduced ideal of each component of $V(\pi)$ is stable, `Singularity.LinkFrame.isStable_componentIdeal`, and so is the product of these ideals, `Singularity.LinkFrame.isStable_boundaryProduct`, since a flow that preserves an ideal preserves the minimal primes over it (tamnd/singularity-lean#3970).
 
 *Proof.* Part 1. Admissible means coherent with $\pi \subseteq \sqrt J$ (Section 9.2), and $(X, \pi)$ is a boundary pair because $X$ is normal and $X \smallsetminus V(\pi)$ is regular.
 
