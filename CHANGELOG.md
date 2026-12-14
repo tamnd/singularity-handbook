@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.202] - 2026-12-14
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.222 (map tamnd/singularity#751, handbook #2165). In Section 11.4 the Lean notes add the chain and the weights of the round base, the product cube ideal and the ideal blown up for a cube model, homogeneous rings at the centres of points fixed by the torus, Gauss extensions under restriction and relabelling of cube frames, flows that commute with a ball up to a change of variables, the ring of the chart kept by a flow carried by the push, a flow keeping a normal local ring of a normalized blowup, the ring at the centre of the chart descent, and the closure of a stratum with pre-scaled flows. In Section 19.3 they add finitely many smooth zeros of a square polynomial system, and the section now gives one count of twelve named inputs. In Section 21.3 they add part (i) of the good radius, the top row test, the specialization of a parametrization, the degree condition and a parametrization at a point over k, the tower record with NormalTowerStep in place of the deprecated NormalActionStep and ChartTowerStep, centred points as local contractions, the extension of points to the Hensel closure, the action lift, Henselian maps on product charts, the stable tower over a chart, the lift of a point near an isometric embedding, density in the limit closure and determinants of derivations along a series. No status changes. Appendix D still counts 322 of the 372 results as proved, 29 as proved from named hypotheses, 8 as partial and 13 as stated.
+
 ## [0.15.201] - 2026-12-14
 
 ### Changed
