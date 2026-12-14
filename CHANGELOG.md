@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.200] - 2026-12-14
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.220 (map tamnd/singularity#749, handbook #2161). In Section 11.4 the Lean notes add both halves of the Hahn bridge for charts, the function field of a cube frame with new variables, a log chart at the lift of a Gauss point, unit multiples of a flow on a blowup chart, the centre of the pushed ball, cell data that keep the chart rings at the centres, the visible ball from the wall, and the weights for the push of a base. In Section 19.3 they add the full stage of the quotient by a free homogeneous action, and rescaled Jacobians with local uniqueness of zeros. In Section 21.3 they add the composition of moves of group-law families, Gauss tuples along moves and twist zeros in the unit polydisc, Henselian families of points, domination and log Jacobians under an isometric isomorphism, the flat later datum of the push, the corank drop at the push point, the expanding chart tower, the lift of a point action from generator data, the chart tower with extra letters, Gauss pairs over a monomial chart, the extension of centred points to the Hensel ring, the fibre group embedding, the range and kernel of the value word at a frame, and Gauss elements of all radii. No status changes. Appendix D still counts 322 of the 372 results as proved, 29 as proved from named hypotheses, 8 as partial and 13 as stated.
+
 ## [0.15.199] - 2026-12-14
 
 ### Changed
