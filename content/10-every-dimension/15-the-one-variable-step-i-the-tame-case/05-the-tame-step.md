@@ -1,12 +1,14 @@
 ---
 title: The tame step
 nodes: [SG0V10150R, SG0V10150S, SG0V10150T]
-sources: [EP, Zar40]
+sources: [EP, Zar40, Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []
 ---
 ## The tame step
+
+The route in this section follows the anonymous Lean proof posted by Bhatt and Kollár [Anon26].
 
 In the tame case the Krasner pair is $(a, 0)$: the element $a$ is algebraic over $l$ and closer to $U$ than any element of $l$. The step has three moves. Over the larger base $l(a)$, the state $(l(a), U - a)$ has smaller measure, so the induction hypothesis gives resolving charts for it. Recentring at $a$ turns them into resolving charts for $U$ over $l(a)$, and the smallness lemma makes them small for a given polynomial. Finally descent brings the charts from $l(a)(U)$ down to $l(U)$, because $a$ is a Hensel root of its minimal polynomial near $U$, so that the two fields have the same henselization at the centre. This section proves the smallness and descent lemmas, which are also used in Chapter 16, proves the tame step, and computes two examples in full.
 

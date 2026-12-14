@@ -1,7 +1,7 @@
 ---
 title: Derivations along a valuation
 nodes: [SG0V101701, SG0V101702, SG0V101703, SG0V101704, SG0V101705, SG0V101706, SG0V101707]
-sources: [Mat, EP]
+sources: [Mat, EP, Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

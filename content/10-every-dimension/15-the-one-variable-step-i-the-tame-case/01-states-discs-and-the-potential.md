@@ -1,7 +1,7 @@
 ---
 title: States, discs and the potential
 nodes: [SG0V101501, SG0V101502, SG0V101503, SG0V101504, SG0V101505]
-sources: [EP, BGR, Kuh10b]
+sources: [EP, BGR, Kuh10b, Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

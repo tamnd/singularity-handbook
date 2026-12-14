@@ -1,7 +1,7 @@
 ---
 title: Fields of definition and the separable hull
 nodes: [SG0V102301, SG0V102302, SG0V102303, SG0V102304, SG0V102305, SG0V102306]
-sources: [Stacks, Mat, EGA4, Mac39]
+sources: [Stacks, Mat, EGA4, Mac39, Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

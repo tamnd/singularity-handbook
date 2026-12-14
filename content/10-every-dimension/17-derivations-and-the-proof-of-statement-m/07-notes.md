@@ -1,7 +1,7 @@
 ---
 title: Notes
 nodes: []
-sources: [ER2, Cut99, Cut05, KK05, Cut20, Cut15, Cut24]
+sources: [ER2, Cut99, Cut05, KK05, Cut20, Cut15, Cut24, Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

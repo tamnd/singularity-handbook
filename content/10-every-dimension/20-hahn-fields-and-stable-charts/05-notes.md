@@ -1,7 +1,7 @@
 ---
 title: Notes
 nodes: []
-sources: [Hah07, Kru32, Kap42, Nag62, EP, Zar40, KK05, KK09, Mac36, Vaq07]
+sources: [Hah07, Kru32, Kap42, Nag62, EP, Zar40, KK05, KK09, Mac36, Vaq07, Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

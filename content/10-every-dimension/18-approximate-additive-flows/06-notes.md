@@ -1,7 +1,7 @@
 ---
 title: Notes
 nodes: []
-sources: [HSDer, Mat, Mac39, Ore33, Tem13, Kuh-def, Kol07, BGR, EP]
+sources: [HSDer, Mat, Mac39, Ore33, Tem13, Kuh-def, Kol07, BGR, EP, Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

@@ -1,7 +1,7 @@
 ---
 title: Open disc witnesses and level-zero dependence
 nodes: [SG0V101604, SG0V101605]
-sources: [Kuh10b]
+sources: [Kuh10b, Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

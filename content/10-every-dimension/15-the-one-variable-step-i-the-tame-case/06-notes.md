@@ -1,7 +1,7 @@
 ---
 title: Notes
 nodes: []
-sources: [EP, Kap42, Zar40, Mac36, Kuh10b, NS14, Vaq07, BGR]
+sources: [EP, Kap42, Zar40, Mac36, Kuh10b, NS14, Vaq07, BGR, Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

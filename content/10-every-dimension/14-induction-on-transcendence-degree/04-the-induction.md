@@ -1,7 +1,7 @@
 ---
 title: The induction
 nodes: [SG0V10140E, SG0V10140F, SG0V10140G]
-sources: [Abh56]
+sources: [Abh56, Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

@@ -1,7 +1,7 @@
 ---
 title: Statement M over perfect fields
 nodes: [SG0V10170N, SG0V10170P]
-sources: [NS14, CP08, CP09]
+sources: [NS14, CP08, CP09, Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

@@ -1,7 +1,7 @@
 ---
 title: Approximate flows and their composition
 nodes: [SG0V101807, SG0V101808, SG0V101809, SG0V10180A, SG0V10080E, SG0V10180B, SG0V10180C, SG0V10180D, SG0V10180E, SG0V10180F, SG0V10180G]
-sources: [EP, HSDer]
+sources: [EP, HSDer, Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

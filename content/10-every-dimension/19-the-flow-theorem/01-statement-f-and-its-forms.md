@@ -1,7 +1,7 @@
 ---
 title: Statement F and its forms
 nodes: [SG0V10010J, SG0V101901, SG0V101902]
-sources: [HSDer, EP, Abh56]
+sources: [HSDer, EP, Abh56, Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

@@ -1,12 +1,14 @@
 ---
 title: Monomialization of a valuation
 nodes: [SG0V101301, SG0V10010H, SG0V101302, SG0V101303, SG0V101304, SG0V101305, SG0V101306, SG0V101307, SG0V101308, SG0V101309, SG0V10130A, SG0V10130B]
-sources: [Mat, Abh56, Kap42, Zar40, KK05]
+sources: [Mat, Abh56, Kap42, Zar40, KK05, Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []
 ---
 ## Monomialization of a valuation
+
+The route in this section follows the anonymous Lean proof posted by Bhatt and Kollár [Anon26].
 
 Local uniformization asks for a regular model at the centre of a valuation. The method of this book needs more. At a point of the link (Chapter 7) it needs coordinates in which finitely many given functions are monomials times units, because property (R) of Section 8.4 is read off from monomials. The proof of that property needs more again. It goes by induction on the transcendence degree, and charts of a subfield must then extend to charts of the larger field. This works only if each chart is tied to a given affine model, and the tie is the condition of monomial denominators of Definition 13.1.6. This section states the three levels (local uniformization, Statement M, and local monomialization, LM), proves that LM implies Statement M and that Statement M implies local uniformization of rank one valuations, and treats the trivial case.
 

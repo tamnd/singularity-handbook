@@ -1,7 +1,7 @@
 ---
 title: Examples
 nodes: [SG0V10180N]
-sources: []
+sources: [Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

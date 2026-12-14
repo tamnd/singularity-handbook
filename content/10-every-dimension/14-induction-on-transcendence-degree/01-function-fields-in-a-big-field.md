@@ -1,7 +1,7 @@
 ---
 title: Function fields in a big field
 nodes: [SG0V101401, SG0V101402, SG0V101403, SG0V101404, SG0V101405]
-sources: [Kap42, EP, BGR, Mat, Abh56]
+sources: [Kap42, EP, BGR, Mat, Abh56, Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

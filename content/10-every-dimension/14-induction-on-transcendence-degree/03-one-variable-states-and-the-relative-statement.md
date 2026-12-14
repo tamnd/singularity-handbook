@@ -1,7 +1,7 @@
 ---
 title: One variable states and the relative statement
 nodes: [SG0V10140A, SG0V10140B, SG0V10140C, SG0V10140D]
-sources: [EP]
+sources: [EP, Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

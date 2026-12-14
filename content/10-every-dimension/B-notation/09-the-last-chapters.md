@@ -1,7 +1,7 @@
 ---
 title: The last four chapters
 nodes: []
-sources: []
+sources: [Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

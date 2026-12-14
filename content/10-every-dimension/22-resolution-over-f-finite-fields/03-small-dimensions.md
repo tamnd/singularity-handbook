@@ -1,7 +1,7 @@
 ---
 title: Small dimensions
 nodes: [SG0V102206, SG0V102207, SG0V102208, SG0V102209]
-sources: [Lip78, CJS20, CP08, CP09, CP19, Mat]
+sources: [Lip78, CJS20, CP08, CP09, CP19, Mat, Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

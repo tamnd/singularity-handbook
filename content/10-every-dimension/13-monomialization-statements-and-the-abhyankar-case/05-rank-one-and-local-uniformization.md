@@ -1,7 +1,7 @@
 ---
 title: Rank one and local uniformization
 nodes: [SG0V10130X, SG0V10130Y, SG0V10130Z]
-sources: [NS14, Abh56]
+sources: [NS14, Abh56, Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

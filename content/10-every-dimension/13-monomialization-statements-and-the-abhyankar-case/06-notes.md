@@ -1,7 +1,7 @@
 ---
 title: Notes
 nodes: []
-sources: [Zar39, Zar40, Zar44, Abh56, Abh56s, Abh66, CP08, CP09, KK05, KK09, Kuh10, Cut99, Cut05, Cut20, Tem13, NS14]
+sources: [Zar39, Zar40, Zar44, Abh56, Abh56s, Abh66, CP08, CP09, KK05, KK09, Kuh10, Cut99, Cut05, Cut20, Tem13, NS14, Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

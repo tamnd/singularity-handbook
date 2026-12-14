@@ -1,7 +1,7 @@
 ---
 title: Terminal pairs
 nodes: [SG0V101406, SG0V101407, SG0V101408, SG0V101409]
-sources: [Abh56, EP]
+sources: [Abh56, EP, Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

@@ -1,5 +1,7 @@
 # Monomialization: statements and the Abhyankar case
 
+The route in this chapter follows the anonymous Lean proof posted by Bhatt and Kollár [Anon26].
+
 To monomialize a valuation is to find a model on which finitely many given functions become monomials, times units, in a regular system of parameters at the centre of the valuation. Statement M of Section 8.3 asks for this for every valuation of rank one of a function field, and the method of this book reads property (R) at a point of the link off such monomials. This chapter states Statement M again, puts it in a form strong enough to be proved by induction on the transcendence degree, builds the local algebra that every later chapter of Part IV uses, proves the first real case, Abhyankar valuations, in full and in every dimension, and relates the result to local uniformization of valuations of every rank.
 
 The form suited to induction is local monomialization, LM (Definition 13.1.7). It asks for monomial charts, regular local rings at the centre of an affine model with a regular system of parameters split into monomial and corank coordinates, and it ties each chart to a given affine model by the condition of monomial denominators. LM implies the conclusion of Statement M (Theorem 13.1.11), and with it local uniformization of valuations of rank one. The tie to a model is what lets charts of a subfield be lifted to charts of a larger field in Chapter 14.

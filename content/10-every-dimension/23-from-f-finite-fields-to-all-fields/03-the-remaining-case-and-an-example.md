@@ -1,7 +1,7 @@
 ---
 title: The remaining case and an example
 nodes: [SG0V10230E, SG0V10230F, SG0V10230G, SG0V10230H, SG0V10230J, SG0V10230K]
-sources: [Stacks, Sil09, Lip78, CP19]
+sources: [Stacks, Sil09, Lip78, CP19, Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

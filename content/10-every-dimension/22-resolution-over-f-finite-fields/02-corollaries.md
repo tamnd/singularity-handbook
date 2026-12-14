@@ -1,7 +1,7 @@
 ---
 title: Corollaries
 nodes: [SG0V102203, SG0V102204, SG0V10010N, SG0V102205]
-sources: [RegSm, Mat, Har]
+sources: [RegSm, Mat, Har, Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

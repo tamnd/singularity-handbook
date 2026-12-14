@@ -1,7 +1,7 @@
 ---
 title: The obstacle
 nodes: [SG0V10190A, SG0V10190B, SG0V10190C, SG0V10190D, SG0V10190E, SG0V10190F]
-sources: [Tem13, EP, BGR]
+sources: [Tem13, EP, BGR, Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

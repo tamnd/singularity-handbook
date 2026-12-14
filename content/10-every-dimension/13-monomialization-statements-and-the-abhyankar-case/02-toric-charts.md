@@ -1,7 +1,7 @@
 ---
 title: Toric charts
 nodes: [SG0V10130C, SG0V10130D, SG0V10130E, SG0V10130F, SG0V10130G]
-sources: [Zar40, Abh56, Mat]
+sources: [Zar40, Abh56, Mat, Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

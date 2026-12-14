@@ -1,7 +1,7 @@
 ---
 title: Notes
 nodes: []
-sources: [Mac36, Vaq07, Ber90, KKMS, Mat, Tem08, Per07]
+sources: [Mac36, Vaq07, Ber90, KKMS, Mat, Tem08, Per07, Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

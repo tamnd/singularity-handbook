@@ -1,7 +1,7 @@
 ---
 title: Notes
 nodes: []
-sources: [EGA4, Abh56s, Lip78, CJS20, Abh66, Cut09, CP08, CP09, CP19, Hir64, Har, Kol07, Cut04]
+sources: [EGA4, Abh56s, Lip78, CJS20, Abh66, Cut09, CP08, CP09, CP19, Hir64, Har, Kol07, Cut04, Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

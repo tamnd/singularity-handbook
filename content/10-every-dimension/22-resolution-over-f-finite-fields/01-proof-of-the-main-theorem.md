@@ -1,7 +1,7 @@
 ---
 title: Proof of the main theorem
 nodes: [SG0V10010M, SG0V102201, SG0V102202]
-sources: [EGA4, Har, Kunz76]
+sources: [EGA4, Har, Kunz76, Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

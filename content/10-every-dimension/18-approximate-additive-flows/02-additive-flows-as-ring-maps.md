@@ -1,7 +1,7 @@
 ---
 title: Additive flows as ring maps K to K[[t]]
 nodes: [SG0V101801, SG0V101802, SG0V101803, SG0V101804, SG0V101805, SG0V101806]
-sources: [HSDer, Mat]
+sources: [HSDer, Mat, Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

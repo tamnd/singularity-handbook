@@ -1,5 +1,7 @@
 # Induction on transcendence degree
 
+The route in this chapter follows the anonymous Lean proof posted by Bhatt and Kollár [Anon26].
+
 Chapter 13 proves local monomialization (LM, Definition 13.1.7) for function fields of corank $0$, the fields whose values and residues account for their whole transcendence degree. This chapter reduces LM in every transcendence degree $n$ to three inputs: the corank $0$ case, a step in one variable over a base of transcendence degree at most $n - 1$, and the existence of terminal pairs. It also sets up the language of one variable states in which Chapters 15 to 17 carry out the step in one variable.
 
 Everything in this chapter is proved. Its main result, Theorem 14.4.1, is an implication with three hypotheses. Chapter 13 proves the first. Chapters 15 to 17 prove the second under Statement X, which is stated in Chapter 16 beside Statement O, both proved in Lean over perfect fields, and they prove the third for part of the fields and [assume it for the rest as Statement T]{.unproved latex-cmd="hbwarn"}, which is stated in Chapter 17. No result of this chapter assumes a Statement; Remark 14.4.4 says exactly where each hypothesis is proved and which Statements that proof uses.

@@ -1,7 +1,7 @@
 ---
 title: The known cases
 nodes: [SG0V101903, SG0V101904, SG0V101905, SG0V101906, SG0V101907, SG0V101908, SG0V101909]
-sources: [EP, Abh56, Coh46, Mat, Kap42]
+sources: [EP, Abh56, Coh46, Mat, Kap42, Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []
