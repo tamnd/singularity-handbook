@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.201] - 2026-12-14
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.221 (map tamnd/singularity#750, handbook #2163). In Section 11.4 the Lean notes add the pushed ball on a cube frame and its centre, two inputs for the pushed frame, the carried and visible clauses of a solution read on an abstract field, a refinement with a free chart at a unit-ball-invariant point, homogeneous centres of graded valuations, the visible ball from a radius datum and the wall, and the round base over the cube region frame. In Section 19.3 they add the proof of the named input on quotient coordinates of the kind inv for finitely many deck transformations, so that Statement F now rests on twelve named open hypotheses. In Section 21.3 they add the moves of isometric families at the pushed points, the finiteness of the twist fiber, a point of the pushed chart, monic relations at a scaled Gauss point, Henselian families over adjoined Gauss tuples and local rings, lifts of point actions at their test points, the statements of the tower levels and the chart tower, the axiom bound and connected nilpotent subgroups for the classes over k, the move system of Gauss families, the comparison of additive parametrizations, an invertible top matrix, specializations to points over an infinite field, and the flow of the good radius with the strict move on its closed disc. No status changes. Appendix D still counts 322 of the 372 results as proved, 29 as proved from named hypotheses, 8 as partial and 13 as stated.
+
 ## [0.15.200] - 2026-12-14
 
 ### Changed
