@@ -4,7 +4,7 @@ Thank you for your help. This file tells how to send a change.
 
 ## Before you start
 
-1. Read `README.md`. It gives the volumes, the content format and the build.
+1. Read `README.md` for the volumes and the build, and `docs/format.md` for the content format.
 2. Read the plan of the handbook in `docs/spec/11-singularity-handbook.md` of [tamnd/singularity](https://github.com/tamnd/singularity).
 3. For a large change, open an issue first.
 
@@ -19,8 +19,8 @@ Thank you for your help. This file tells how to send a change.
 
 ## A section
 
-1. Give the section the front matter of the README. Set `status: drafted` and your name in `drafted_by`.
-2. Follow the published proof. Give the paper keys of the map in `sources`.
+1. Give the section the front matter described in `docs/format.md`. Set `status: drafted` and your name in `drafted_by`.
+2. Follow the published proof. Give the paper keys of the map in `sources`. If the section follows the anonymous Lean proof described in `NOTICE.md`, cite it as `Anon26`. Never reword text to hide where it came from.
 3. Put a `Node:` line under each statement that has a node in the map. Do not write a status in that line. The build writes it.
 4. Do not claim more than the status of the node. The open case is not proved, and the text must not say or suggest that it is.
 5. Only a person who has read the section can add a name to `reviewed_by` and set `status: reviewed`.
