@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.195] - 2026-12-14
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.215 (map tamnd/singularity#744, handbook #2151). In Section 11.4 the Lean notes add the ring of the chart and its centre for the chart descent, the codimension of a ball tube and its visibility where a coefficient attains the ideal norm, the stability of the closure pieces of a stable ideal, and a stable log refinement that is snc over the log regular locus. In Section 21.3 they add the inputs of the lift of a point action and Henselian point actions near the identity, coefficients in the rings of product charts, the log Jacobian against a monomial chart, Lipschitz Hensel solutions, elementary maps of vector groups and connected subgroups as zero loci of characters, the residue field image of a transformed point, the grade and the defining field of the move system and graded classes over k, additive families from additive moves and the existence of good shapes, the isometric conjugate of a letter and the chart rings of the push, series sums and the identity principle at a Gauss tuple, the Gauss family of an isometric family, strict normalization from a graded action, and the realization of a coordinate translation on the closed ball of its radius. No status changes. Appendix D still counts 322 of the 372 results as proved, 29 as proved from named hypotheses, 8 as partial and 13 as stated.
+
 ## [0.15.194] - 2026-12-14
 
 ### Changed
