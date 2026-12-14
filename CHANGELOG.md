@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.196] - 2026-12-14
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.216 (map tamnd/singularity#745, handbook #2153). In Section 11.4 the Lean notes add the bound on coefficients from fixedness at a point on a local subring where it is centred, the factorization lemma for a field finite and separable over a purely transcendental subfield, cube models and the cube conclusion with stable closure pieces, the axes of a flow in coordinate form, and snc descent along one axis from the generic translate. In Section 21.3 they add the pushed action clauses and the record of the pushed action axioms as statements, the chart constant with its growth, positivity and bound, close pairs of embeddings and the close scale of a chart, Henselian point actions that keep points, commute with isometric automorphisms and are Lipschitz, twisted combinations and leading systems of characters, the near uniqueness of transformed embeddings, the proof of the two statements on words of moves, the henselization of the image, compatible letters, the image field and the torus flow of u, the later tuple as a Gauss tuple and local monomialization of the later field of a push, chord iteration and the normal form of a Hensel system, admissible points for Henselian series, the coordinates and dual derivations of a pushed chart, and the start flow on the closed ball of the radius. No status changes. Appendix D still counts 322 of the 372 results as proved, 29 as proved from named hypotheses, 8 as partial and 13 as stated.
+
 ## [0.15.195] - 2026-12-14
 
 ### Changed
