@@ -1,5 +1,8 @@
 # The Singularity Handbook
 
+> [!NOTE]
+> Volume 10 follows the route of an anonymous Lean proof of resolution of singularities in positive and mixed characteristic, which Bhargav Bhatt and János Kollár posted at https://www.math.ias.edu/~bhatt/resolutions/ in December 2026. We did not write that proof, and we thank its author. [NOTICE.md](NOTICE.md) says what we took from it, how the volume credits it, and what our licences cover.
+
 This is a set of books about resolution of singularities, written by people who are learning the subject in depth and want to leave a clear path behind them. It starts with curves and ends at the open problem in characteristic $p > 0$. It is meant for graduate students and working mathematicians, and it comes as PDF and EPUB.
 
 ## What the books cover
@@ -23,10 +26,6 @@ The first eight volumes retell the known theory, following the published proofs.
 | 10 | Resolution of singularities in positive characteristic |
 
 The books are on the [releases page](https://github.com/tamnd/singularity-handbook/releases).
-
-## Where the ideas of Volume 10 come from
-
-Volume 10 follows the route of an anonymous Lean proof of resolution of singularities that Bhargav Bhatt and János Kollár posted at https://www.math.ias.edu/~bhatt/resolutions/ in December 2026. We did not write that proof. [NOTICE.md](NOTICE.md) says what we took from it, how the volume credits it, and what our licence does and does not cover.
 
 ## What the books claim, and what they do not
 
