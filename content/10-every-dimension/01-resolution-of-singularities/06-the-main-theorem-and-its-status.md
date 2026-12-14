@@ -1,7 +1,7 @@
 ---
 title: The main theorem and its status
 nodes: [SG0V10010F, SG0V10010G, SG0V10010H, SG0V10010J, SG0V10010K, SG0V10010M, SG0V10010N, SG0V10010P]
-sources: [Mat, Har, EGA4, RegSm, KK05, Kat94, Niz06, Lip78, CJS20]
+sources: [Mat, Har, EGA4, RegSm, KK05, Kat94, Niz06, Lip78, CJS20, Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

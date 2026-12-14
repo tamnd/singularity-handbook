@@ -1,7 +1,7 @@
 ---
 title: The local hypotheses and the proof of the induction step
 nodes: [SG0V10110Q, SG0V10110R, SG0V10110S, SG0V10110T, SG0V10110V, SG0V10110W, SG0V10110X, SG0V10110Y]
-sources: [Ber90]
+sources: [Ber90, Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

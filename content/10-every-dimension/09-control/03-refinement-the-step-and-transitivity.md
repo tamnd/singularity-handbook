@@ -1,7 +1,7 @@
 ---
 title: Refinement, the step and transitivity
 nodes: [SG0V10090D, SG0V10090E, SG0V10090F, SG0V10090G, SG0V10090H, SG0V10090R, SG0V10090J]
-sources: [Kat94, Ful93]
+sources: [Kat94, Ful93, Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

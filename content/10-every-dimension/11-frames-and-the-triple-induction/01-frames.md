@@ -1,7 +1,7 @@
 ---
 title: Frames
 nodes: [SG0V101101, SG0V101102, SG0V101103, SG0V101104, SG0V101105, SG0V101106, SG0V101107, SG0V101108, SG0V101109, SG0V10110A, SG0V10110B]
-sources: [Kat94, Mat, CLS]
+sources: [Kat94, Mat, CLS, Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

@@ -1,7 +1,7 @@
 ---
 title: Exercises
 nodes: []
-sources: [Kat94, Mat]
+sources: [Kat94, Mat, Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

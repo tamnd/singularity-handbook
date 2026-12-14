@@ -1,7 +1,7 @@
 ---
 title: The triple induction
 nodes: [SG0V10110C, SG0V10110D, SG0V10110E, SG0V10110G, SG0V10110F]
-sources: [Kat94, Mat]
+sources: [Kat94, Mat, Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

@@ -1,7 +1,7 @@
 ---
 title: The running examples
 nodes: []
-sources: [Kuh10b, Kuh-def, Nar83, Hau08, Oda88, Ful93]
+sources: [Kuh10b, Kuh-def, Nar83, Hau08, Oda88, Ful93, Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

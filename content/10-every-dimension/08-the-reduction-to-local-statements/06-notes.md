@@ -1,7 +1,7 @@
 ---
 title: Notes
 nodes: []
-sources: [Hir64, Har, Zar40, Zar44, Abh66, CP08, CP09, KK05, Cut99, Tem13, HSDer, Mat, Kap42, Kol07]
+sources: [Hir64, Har, Zar40, Zar44, Abh66, CP08, CP09, KK05, Cut99, Tem13, HSDer, Mat, Kap42, Kol07, Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

@@ -1,5 +1,7 @@
 # Frames and the triple induction
 
+The route in this chapter follows the anonymous Lean proof posted by Bhatt and Kollár [Anon26].
+
 Property (R) at a point gives control near one level fibre of the link, and the abstract patching theorem of Chapter 10 turns local data of the right shape into one global model. This chapter builds the bridge. It introduces frames, the objects on which the induction runs, attaches to each frame a patching system, and reduces global property (R) for every frame to property (R) at points and one open statement, Statement P. Property (R) at a point, the local notion of Definition 8.4.1, and global property (R) of a frame, Definition 11.1.9, are kept apart throughout.
 
 Section 11.1 defines link frames: a variety with a torus action, an invertible boundary and a chain of Hasse-Schmidt maps with radii, subject to conditions (C1) to (C3). It introduces stable ideals, level fibres, cube frames, which add new variables whose logarithms are coordinates on cubes, the stable chart relation and global property (R), and it defines the codimension of a frame, which counts the directions that the torus, the flows and the boundary do not account for. Translations along a $p$-basis supply the flows, and an absolute form of global property (R) is the statement that Chapter 12 uses.

@@ -1,7 +1,7 @@
 ---
 title: Exercises
 nodes: []
-sources: [HS]
+sources: [HS, Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

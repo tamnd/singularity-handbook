@@ -1,7 +1,7 @@
 ---
 title: Three local statements
 nodes: []
-sources: [KK05, Kuh10, Oda88, Ful93]
+sources: [KK05, Kuh10, Oda88, Ful93, Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

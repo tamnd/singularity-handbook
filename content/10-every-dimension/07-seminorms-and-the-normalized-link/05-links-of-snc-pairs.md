@@ -1,7 +1,7 @@
 ---
 title: Links of snc pairs
 nodes: [SG0V10070S, SG0V10070T, SG0V10070V, SG0V10070W, SG0V10070X]
-sources: [Thu07, FJ04, Ful93]
+sources: [Thu07, FJ04, Ful93, Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

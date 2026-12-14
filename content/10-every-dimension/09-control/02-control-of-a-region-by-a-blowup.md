@@ -1,7 +1,7 @@
 ---
 title: Control of a region by a blowup
 nodes: [SG0V100908, SG0V100909, SG0V10090A, SG0V10090B, SG0V10090C]
-sources: []
+sources: [Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

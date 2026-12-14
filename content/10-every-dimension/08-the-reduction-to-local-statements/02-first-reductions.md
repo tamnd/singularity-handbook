@@ -1,7 +1,7 @@
 ---
 title: First reductions
 nodes: [SG0V100809, SG0V10080A, SG0V10080B]
-sources: [EGA2, EGA4, Har, Mat]
+sources: [EGA2, EGA4, Har, Mat, Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

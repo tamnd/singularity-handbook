@@ -1,5 +1,7 @@
 # A tour of the method
 
+The route in this chapter follows the anonymous Lean proof posted by Bhatt and Kollár [Anon26].
+
 This chapter runs through the whole argument of the book once, at the level of ideas, before any of it is proved. The proof of the main theorem occupies Chapters 4 to 22, and its parts are long enough that the reader can lose sight of how they fit together. Here we follow one thread from beginning to end: where the local data come from, on which space they are patched, and why the result is a single blowup. Every definition that is previewed here is stated again, in full generality, in the chapter that the text names, and no later proof uses a result of this chapter.
 
 We assume only Chapter 1: the forms of the resolution problem, the notion of a strong resolution by one blowup, and the statement of the main theorem. We also use, without proof, the basic facts about blowups and valuations that a reader of Chapter 1 will know, and we refer to Chapters 4, 6 and 7 for the complete treatment.

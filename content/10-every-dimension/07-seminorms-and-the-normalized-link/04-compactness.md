@@ -1,7 +1,7 @@
 ---
 title: Compactness
 nodes: [SG0V10070M, SG0V10070N, SG0V10070P, SG0V10070Q, SG0V10070R]
-sources: [Ber90, Thu07, Har]
+sources: [Ber90, Thu07, Har, Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

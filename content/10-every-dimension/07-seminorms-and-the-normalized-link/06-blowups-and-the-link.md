@@ -1,7 +1,7 @@
 ---
 title: Blowups and the link
 nodes: [SG0V10070Y, SG0V10070Z, SG0V100710, SG0V100711, SG0V100712, SG0V100713]
-sources: [Mat]
+sources: [Mat, Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

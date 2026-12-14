@@ -1,7 +1,7 @@
 ---
 title: The reduction theorem
 nodes: [SG0V10080N, SG0V10080P]
-sources: [Kat94]
+sources: [Kat94, Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

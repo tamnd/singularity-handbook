@@ -1,12 +1,14 @@
 ---
 title: The abstract patching theorem
 nodes: [SG0V10100A, SG0V10100B, SG0V10100C]
-sources: []
+sources: [Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []
 ---
 ## The abstract patching theorem
+
+The route in this section follows the anonymous Lean proof posted by Bhatt and Kollár [Anon26].
 
 With the axioms in place we can state the theorem. It has a relative form, and the relative form is what makes an induction possible: the steps of Section 10.4 always join a new model to an old one along a level of a PL function, keeping the old one where it already works. The section states the theorem, explains the plan of its proof, and proves it completely in the simplest case, rational rank one, where the plan can be seen without boxes and families. It ends with an example showing that the hypothesis of the relative form is a real restriction.
 
