@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.194] - 2026-12-14
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.214 (map tamnd/singularity#743, handbook #2149). In Section 11.4 the Lean notes add the common denominator and the chart ideal of the chart descent with its largest generator and the normalized blowup chart, the grading of normalized blowups of cube frames by cube monomials and homogeneous log charts, log refinements over a region and the new cell data, the change of variables between a coordinate ball and an axis and the kept axis subring, Gauss extensions fixed by the torus, iterated coefficients, visible witnesses and the codimension drop on a ball tube, and the closure pieces of a stable ideal. In Section 21.3 they add the close form of the normal action and of the chart tower, whose base condition now holds up to nearness with an expansion whose constant term is near f, lifts of point actions, log-dual bounds, the Hensel closure and the identity principle for Henselian functions, translated polynomials and characters from polynomial relations, point classes over k and Gauss tuples from independent residues, residues of transformed embeddings, the push point and compatible letters, Gauss tuples and near embeddings, the stated Jacobian bound for a pushed embedding, a generic flow as an isometric family, and the flow at the boundary for a coordinate translation given as a formal flow. No status changes. Appendix D still counts 322 of the 372 results as proved, 29 as proved from named hypotheses, 8 as partial and 13 as stated.
+
 ## [0.15.193] - 2026-12-14
 
 ### Changed
