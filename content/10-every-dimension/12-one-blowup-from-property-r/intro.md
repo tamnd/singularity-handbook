@@ -1,5 +1,7 @@
 # One blowup from property (R)
 
+The route in this chapter follows the anonymous Lean proof posted by Bhatt and Kollár [Anon26].
+
 This chapter proves Theorem 8.5.1: over an F-finite field, and under [Statement P]{.unproved latex-cmd="hbwarn"} of Section 11.2, if every link frame of dimension at most $n$ has property (R) at every valuative point, then every pair of dimension at most $n$ has a strong resolution by one blowup. Chapter 11 turns the hypothesis into global property (R) of every frame $A$ with $n(A) \le n$. What remains, and what this chapter does, is to turn global property (R) of the trivial frames of a pair $(X, B)$ into one blowup of $X$ itself, along an ideal whose zero set is exactly $B$. The same construction principalizes any given ideal supported on $B$, with a monomial generator along the snc divisor over $B$.
 
 The construction has four steps, each elementary once the earlier chapters are in place. Global property (R), in its absolute form, gives a stable ideal $I$ of the trivial frames whose normalized blowup is log regular along the boundary. The toric step of Kato and Nizioł makes this model regular with snc boundary by one more normalized blowup along an ideal of boundary sections, and the composition lemma of Chapter 6 writes the result as one normalized blowup of the normalization $\tilde X$. Finally a Veronese lemma replaces the normalized blowup by an honest blowup, a twist by a power of the boundary ideal moves its ideal into the conductor, and the conductor lemma descends it from $\tilde X$ to $X$.

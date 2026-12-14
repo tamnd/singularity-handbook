@@ -1,12 +1,14 @@
 ---
 title: The local statements
 nodes: [SG0V10080C, SG0V10010H, SG0V10080D, SG0V10080E, SG0V10010J, SG0V10080F, SG0V10080G, SG0V10010K]
-sources: [Kap42, HSDer, Mat, KK05, Abh56]
+sources: [Kap42, HSDer, Mat, KK05, Abh56, Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []
 ---
 ## The local statements
+
+The route in this section follows the anonymous Lean proof posted by Bhatt and Kollár [Anon26].
 
 The method needs three facts about one valuation at a time. The first is that a rank one valuation can be monomialized: a finite set of functions becomes a set of monomials in a regular chart through which the valuation passes. The second concerns the valuations at which no derivation separates a direction: there one still wants a family of automorphisms, moving the valuation inside the set of points that cannot be told apart, and the substitute for the exponential of a derivation is an approximate additive flow. The third is that charts can be chosen stable under all the symmetries in play at once. This section states the three facts exactly, as Statements M, F and C. They are inputs of the main theorem. This chapter does not prove them, and nothing in this chapter or in Chapters 9 to 12 uses them except where a result says so in its hypotheses.
 

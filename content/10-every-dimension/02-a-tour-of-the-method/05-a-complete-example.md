@@ -1,7 +1,7 @@
 ---
 title: A complete example
 nodes: [SG0V100207]
-sources: [Stacks, Art77, Lip69]
+sources: [Stacks, Art77, Lip69, Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

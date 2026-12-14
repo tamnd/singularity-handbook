@@ -1,7 +1,7 @@
 ---
 title: Honest blowups and descent to the scheme
 nodes: [SG0V101205, SG0V101206, SG0V101207, SG0V101208, SG0V101209]
-sources: [HS, EGA2, EGA4, ZS2, Lip69]
+sources: [HS, EGA2, EGA4, ZS2, Lip69, Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

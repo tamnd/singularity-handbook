@@ -1,7 +1,7 @@
 ---
 title: Notes
 nodes: []
-sources: [Kat94, Niz06, KKMS, HSDer, Mat, Kunz69, KN82, Thu07, Ber90, Vil89, Vil07, EV98]
+sources: [Kat94, Niz06, KKMS, HSDer, Mat, Kunz69, KN82, Thu07, Ber90, Vil89, Vil07, EV98, Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

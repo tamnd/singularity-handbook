@@ -1,7 +1,7 @@
 ---
 title: The patching system of a frame
 nodes: [SG0V10110H, SG0V10110J, SG0V10110K, SG0V10110M, SG0V10110N, SG0V10110P]
-sources: [Abh56]
+sources: [Abh56, Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

@@ -1,7 +1,7 @@
 ---
 title: Multiplicative seminorms
 nodes: [SG0V100204, SG0V100701, SG0V100702, SG0V100703, SG0V100704, SG0V100705]
-sources: [Ber90, Thu07, Har]
+sources: [Ber90, Thu07, Har, Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

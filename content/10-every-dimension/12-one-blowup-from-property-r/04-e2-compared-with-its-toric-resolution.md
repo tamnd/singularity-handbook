@@ -1,7 +1,7 @@
 ---
 title: E2 compared with its toric resolution
 nodes: []
-sources: []
+sources: [Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

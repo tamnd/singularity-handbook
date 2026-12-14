@@ -1,7 +1,7 @@
 ---
 title: The one blowup form of resolution
 nodes: [SG0000000V, SG0V100801, SG0V100802, SG0V100803, SG0V100804, SG0V100805, SG00000004, SG0V100806, SG0V100807, SG0V100808]
-sources: [Hir64, Har, Kol07, EGA2, EGA4, Mat]
+sources: [Hir64, Har, Kol07, EGA2, EGA4, Mat, Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

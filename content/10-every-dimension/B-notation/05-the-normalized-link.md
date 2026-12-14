@@ -1,7 +1,7 @@
 ---
 title: Seminorms and the normalized link
 nodes: []
-sources: []
+sources: [Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

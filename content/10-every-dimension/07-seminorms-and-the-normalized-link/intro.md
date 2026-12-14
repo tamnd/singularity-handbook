@@ -1,5 +1,7 @@
 # Seminorms and the normalized link
 
+The route in this chapter follows the anonymous Lean proof posted by Bhatt and Kollár [Anon26].
+
 The method works on a compact space of points centred in the boundary of a pair: the normalized link $\mathcal L(X, \pi)$. Its points are multiplicative seminorms, which are rank one valuations of the function fields of the subvarieties of $X$, each with a centre on $X$ lying in $V(\pi)$ and scaled so that $\pi$ has value $e^{-1}$. Admitting seminorms with nonzero kernel, and not only valuations of the function field of $X$, is what makes the space compact. The space is a subspace of Thuillier's space $X^\beth$ and of the Berkovich analytification of $X$ over $k$ with the trivial absolute value, but the chapter uses nothing from these theories, only point set topology and commutative algebra.
 
 Section 7.1 defines multiplicative seminorms, the analytification $X^{\mathrm{an}}$ of a scheme of finite type and its subspace $X^\beth$ of points with a centre, and relates the points over the generic point to valuations of rank one. It proves that on an affine scheme points are seminorms on the ring and the topology is the topology of pointwise convergence, that centres are unique on separated schemes, and that coherent ideals have values at points of $X^\beth$. An example shows a sequence of valuations converging to a seminorm with nonzero kernel.

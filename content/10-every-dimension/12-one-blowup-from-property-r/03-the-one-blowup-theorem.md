@@ -1,7 +1,7 @@
 ---
 title: The one blowup theorem and the proof of Theorem 8.5.1
 nodes: [SG0V10120A, SG0V10120B, SG0V100802, SG0V10120C]
-sources: [Mat]
+sources: [Mat, Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

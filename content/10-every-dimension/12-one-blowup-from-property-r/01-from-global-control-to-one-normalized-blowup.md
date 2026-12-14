@@ -1,7 +1,7 @@
 ---
 title: From global control to one normalized blowup
 nodes: [SG0V101201, SG0V101202, SG0V101203, SG0V101204]
-sources: [Kat94, Niz06, KKMS, CLS]
+sources: [Kat94, Niz06, KKMS, CLS, Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

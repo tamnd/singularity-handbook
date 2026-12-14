@@ -1,7 +1,7 @@
 ---
 title: Log regular points and log Taylor maps
 nodes: [SG0V100901, SG0V100902, SG0V100903, SG0V100904, SG0V100905, SG0V100906, SG0V100907]
-sources: [Kat94, Niz06, Mat]
+sources: [Kat94, Niz06, Mat, Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

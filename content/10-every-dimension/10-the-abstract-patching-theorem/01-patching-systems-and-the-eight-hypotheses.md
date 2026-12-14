@@ -1,12 +1,14 @@
 ---
 title: Patching systems and the eight hypotheses
 nodes: [SG0V101001, SG0V101002, SG0V101003, SG0V101004, SG0V101005, SG0V101006, SG0V101007, SG0V101008, SG0V101009]
-sources: []
+sources: [Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []
 ---
 ## Patching systems and the eight hypotheses
+
+The route in this section follows the anonymous Lean proof posted by Bhatt and Kollár [Anon26].
 
 Chapter 9 ended with a description of what a blowup achieves at a point of the link: it controls an ideal there, and control is closed under products, sums and powers, it is transitive, and it is stable under log refinement. The patching problem is to produce one ideal that controls a given ideal at every point of the compact link, starting from ideals that do so near each point. Gluing ideals is not like gluing functions. Control is not linear in the ideal, a blowup does not restrict to an open subset of the link, and the set where a blowup controls an ideal is in general closed rather than open (Section 9.4). This section isolates the structure that survives these difficulties: a compact space, a lattice of real functions that play the role of the functions $\log|J|$, a set of models with a visibility relation, and families of such data over cubes of auxiliary variables, which play the role of homotopies. The section ends with eight hypotheses on such a structure. Section 10.2 states the theorem that they imply, and Chapter 11 studies them for the link of a frame, where several of them are parts of the open Statement P.
 

@@ -1,7 +1,7 @@
 ---
 title: Notes
 nodes: []
-sources: [Kat94, Niz06, KKMS, CLS, HS, Nag62, Kunz76, EGA4, ZS2, Lip69, Kol07]
+sources: [Kat94, Niz06, KKMS, CLS, HS, Nag62, Kunz76, EGA4, ZS2, Lip69, Kol07, Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

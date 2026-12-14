@@ -1,7 +1,7 @@
 ---
 title: Monomial and Gauss seminorms
 nodes: [SG0V100706, SG0V100707, SG0V100708, SG0V100709, SG0V10070A, SG0V10070B]
-sources: [Mat, Har]
+sources: [Mat, Har, Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

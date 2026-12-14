@@ -1,7 +1,7 @@
 ---
 title: Notes
 nodes: []
-sources: [Zar39, Zar40, Zar44, Zar44b, Abh66, CP08, CP09, Pil, Tem13, KK05, Ber90, Thu07, FJ04, BFJ08, Kat94, KKMS, Oda88, Ful93, Kuh10b, Kuh-def, Nar83, Hau08, Hau10, Art77, Lip69]
+sources: [Zar39, Zar40, Zar44, Zar44b, Abh66, CP08, CP09, Pil, Tem13, KK05, Ber90, Thu07, FJ04, BFJ08, Kat94, KKMS, Oda88, Ful93, Kuh10b, Kuh-def, Nar83, Hau08, Hau10, Art77, Lip69, Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

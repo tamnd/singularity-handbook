@@ -1,7 +1,7 @@
 ---
 title: From valuations to local uniformization
 nodes: [SG0V100201, SG0V100202, SG0V100208]
-sources: [Zar40, Zar44, Zar44b, Har, Mat, Stacks]
+sources: [Zar40, Zar44, Zar44b, Har, Mat, Stacks, Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

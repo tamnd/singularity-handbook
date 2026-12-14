@@ -1,7 +1,7 @@
 ---
 title: Seminorms instead of valuations
 nodes: [SG0V100203, SG0V100204, SG0V100205, SG0V100206]
-sources: [Zar44b, Ber90, Thu07, FJ04]
+sources: [Zar44b, Ber90, Thu07, FJ04, Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

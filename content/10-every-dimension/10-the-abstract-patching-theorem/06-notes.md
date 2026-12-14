@@ -1,7 +1,7 @@
 ---
 title: Notes
 nodes: []
-sources: [Zar40, Zar44, Zar44b, Ber90, Thu07]
+sources: [Zar40, Zar44, Zar44b, Ber90, Thu07, Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

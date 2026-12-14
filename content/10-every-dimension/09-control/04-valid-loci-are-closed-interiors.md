@@ -1,7 +1,7 @@
 ---
 title: Valid loci are closed; interiors
 nodes: [SG0V10090K, SG0V10090M, SG0V10090N, SG0V10090P, SG0V10090Q]
-sources: []
+sources: [Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

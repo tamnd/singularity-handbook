@@ -1,7 +1,7 @@
 ---
 title: The proof
 nodes: [SG0V10100J, SG0V10100K, SG0V10100M, SG0V10100N, SG0V10100P]
-sources: []
+sources: [Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

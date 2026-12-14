@@ -1,7 +1,7 @@
 ---
 title: Property (R) at a point
 nodes: [SG0V10080H, SG0V10080J, SG0V10080K, SG0V10080M, SG0V10080Q, SG0V10080R]
-sources: [Kap42, Kat94, Har]
+sources: [Kap42, Kat94, Har, Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

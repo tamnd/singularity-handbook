@@ -1,7 +1,7 @@
 ---
 title: The normalized link
 nodes: [SG0V10070C, SG0V10070D, SG0V10070E, SG0V10070F, SG0V10070G, SG0V10070H, SG0V10070J, SG0V10070K]
-sources: [Har, FJ04, Thu07]
+sources: [Har, FJ04, Thu07, Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

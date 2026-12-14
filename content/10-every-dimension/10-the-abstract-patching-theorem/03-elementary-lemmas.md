@@ -1,7 +1,7 @@
 ---
 title: Elementary lemmas
 nodes: [SG0V10100D, SG0V10100E, SG0V10100F, SG0V10100G, SG0V10100H]
-sources: []
+sources: [Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

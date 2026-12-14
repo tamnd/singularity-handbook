@@ -1,5 +1,7 @@
 # The reduction to local statements
 
+The route in this chapter follows the anonymous Lean proof posted by Bhatt and Kollár [Anon26].
+
 This chapter fixes the form of resolution that the book proves, reduces it to a statement about one point of a compact space at a time, and states the three local statements from which the book means to obtain that pointwise statement. It is the agreement between the rest of the book and Part III: Chapters 9 to 12 prove that the pointwise statement gives resolution, granted Statement P of Section 11.2, and Parts IV and V study the local statements.
 
 The form of resolution is the strong one blowup form for pairs. A pair $(X, B)$ is a reduced separated scheme $X$ of finite type over a field $k$ together with a closed nowhere dense subset $B$ that contains the singular locus, and a strong resolution of the pair is one coherent ideal $J$ with $V(J) \subseteq B$ such that the blowup of $J$ is regular and the preimage of $B$ is a simple normal crossings divisor. Section 8.1 proves that this form gives resolution, log resolution and monomial principalization of ideals, with complete proofs. It does not give embedded resolution by a short argument, and we do not claim it: Remark 8.1.9 explains what goes wrong, and Section 22.2 returns to the question.

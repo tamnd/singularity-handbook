@@ -1,7 +1,7 @@
 ---
 title: Notes
 nodes: []
-sources: [Vin86, Tim11, Kat94, Ber90, BR10, Ked10, Thu07, Hir64, Vil89, BM97, EV98]
+sources: [Vin86, Tim11, Kat94, Ber90, BR10, Ked10, Thu07, Hir64, Vil89, BM97, EV98, Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

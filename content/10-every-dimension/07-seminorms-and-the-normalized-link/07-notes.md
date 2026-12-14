@@ -1,7 +1,7 @@
 ---
 title: Notes
 nodes: []
-sources: [Ber90, Thu07, FJ04, BFJ08, JM12, Ful93]
+sources: [Ber90, Thu07, FJ04, BFJ08, JM12, Ful93, Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []
