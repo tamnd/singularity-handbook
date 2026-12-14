@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.207] - 2026-12-14
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.227 (map tamnd/singularity#756, handbook #2176). In Section 11.4 the Lean notes add the model step for the product ideal of a cube model, whose point is now the centre of the lift of the Gauss extension, direction data from cell data, and function field values over a base change. In Section 19.3 they add that the finite orbit residues statement now also allows a separating flow, which weakens that open statement, together with orthonormal spans that record their combinations, Krasner density lemmas, the Rees ring of the degree filtration, attained sup norms, finitely many zeros on a smaller closed polydisc, fibre points under isometric embeddings and Taylor maps of a closed extension; status notes say that the generic orbit class, the finite orbit residues and the three unit fibre hull statements have no checked model below the top level and follow from Statement F itself, and that a combination once proposed for the generic orbit class fails on the one-variable Artin-Schreier tangent model; the sentence on the deck properties drops a lemma that singularity-lean has since replaced. In Section 21.3 they add evaluations away from the denominator, the existence, uniqueness and properties of the transport, the class map under isometric automorphisms, words of class maps and words under a coefficient map, the setup of the Henselian specialization, the Hensel lemma in the admissible subring, the additivity of the class map from two hypotheses not yet proved, uniform nearness at a push, powers of Gauss tuples, the chart Hensel ring inside the push ring and chosen extensions on a higher chart; status notes say that several push lemmas hold only vacuously on the test models of characteristic p until a hypothesis is dropped, and that the push step is false as stated and open again until its definition is repaired. Correction: in the 0.15.206 entry, "full hull" should read "contracted chart hull"; handbook #2175 fixed the text of Section 19.3. The v0.11.227 tag of singularity-lean also contains tamnd/singularity-lean#4612, tamnd/singularity-lean#4614, tamnd/singularity-lean#4620 and tamnd/singularity-lean#4622, which its changelog lists under 0.11.228. No status changes. Appendix D still counts 322 of the 372 results as proved, 29 as proved from named hypotheses, 8 as partial and 13 as stated.
+
 ## [0.15.206] - 2026-12-14
 
 ### Changed
