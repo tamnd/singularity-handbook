@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.204] - 2026-12-14
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.224 (map tamnd/singularity#753, handbook #2169). In Section 11.4 the Lean notes add the round base and the ball on the cube, the stable coefficient ideals of a ball, the monomial clause at an invariant point, the log chart at the origin of a polynomial ring, the changed cell data theorem, which now carries a translation along every chart coordinate, pushed translations, the Gauss descent of a norm bound and direction data from cell data. In Section 19.3 they add the constant Jacobian of the base map and the generic orbit class, an open statement that is not among the named inputs. In Section 21.3 they add the Newton correction, near-diagonal Hensel systems and the overconvergent evaluation of Henselian functions, word functions on the twist quotient and their bound, the move at centred points, derivations on the closure of a push series, the extension of an embedding across a Gauss tuple, the full image of a push, the algebraic specialization, the definitions and interface statements of the Henselian specialization, the slack lemma and the existence of a good radius. No status changes. Appendix D still counts 322 of the 372 results as proved, 29 as proved from named hypotheses, 8 as partial and 13 as stated.
+
 ## [0.15.203] - 2026-12-14
 
 ### Changed
