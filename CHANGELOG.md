@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.206] - 2026-12-14
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.226 (map tamnd/singularity#755, handbook #2173). In Section 11.4 the Lean notes add the chart at the origin over the lift of a Gauss point, the unit vectors in the monoids of the homogeneous log charts, and the boundary factors at the centre of the pushed chart, with the changed hypothesis of the descent of visibility. In Section 19.3 they add the deck transport along the base parts of an automorphism lift, orthonormal p-bases from separated points, separated fibres of the base map and orthonormal bases of a span of series, and a note that on the full hull the second alternative of the integral class statement is empty, so that statement is as hard as the input it was meant to give. In Section 21.3 they add that Henselian point actions are equivariant, Lipschitz and composable, an export statement now proved in Lean, together with the admissible subring of Hensel values, the class map of a word transport base, move chains and their weights along a shape, the proof that transports carry Hensel values to Hensel values, and the statement, not yet proved, of the specialization at a semi-invariant. The v0.11.226 tag of singularity-lean also contains tamnd/singularity-lean#4591, tamnd/singularity-lean#4593 and tamnd/singularity-lean#4595, which its changelog lists under 0.11.227. No status changes. Appendix D still counts 322 of the 372 results as proved, 29 as proved from named hypotheses, 8 as partial and 13 as stated.
+
 ## [0.15.205] - 2026-12-14
 
 ### Changed
