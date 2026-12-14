@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.205] - 2026-12-14
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.225 (map tamnd/singularity#754, handbook #2171). In Section 11.4 the Lean notes add the monomial clause at every radius, the walls of the new variables, a copy of the cube variables for each cell and boundary sections that map to unit multiples. In Section 19.3 they add separable zeros of integral families, orthonormal p-bases under separable extensions, and values and orthonormal p-bases in the rescaled ultralimit, and the finite orbit residues statement is now asked only below the top level, which makes it weaker. In Section 21.3 the overconvergent evaluation of Henselian functions is now a theorem and the moves on a level now match the lifts; the notes also add series with coefficients in a subalgebra, the extension of a ratio of evaluations by continuity, graded-trivial automorphisms of same-graded points, symbol lifts of coefficients, the bound of a word function on a product chart, twist words as Henselian functions, lifts read on a higher chart and the chart tower at a smaller radius, derivations for a pushed embedding, the reference chart of a push, the Jacobian bound with Gauss coefficients and the full later field of the push, and they cite the later field lemma in place of a removed duplicate. The v0.11.224 tag of singularity-lean already contained tamnd/singularity-lean#4502, tamnd/singularity-lean#4538, tamnd/singularity-lean#4539 and tamnd/singularity-lean#4540, which its changelog lists under 0.11.225; likewise the v0.11.225 tag also contains tamnd/singularity-lean#4566, tamnd/singularity-lean#4567, tamnd/singularity-lean#4569 and tamnd/singularity-lean#4570, which its changelog lists under 0.11.226. No status changes. Appendix D still counts 322 of the 372 results as proved, 29 as proved from named hypotheses, 8 as partial and 13 as stated.
+
 ## [0.15.204] - 2026-12-14
 
 ### Changed
