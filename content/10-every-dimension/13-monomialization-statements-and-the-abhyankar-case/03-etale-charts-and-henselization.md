@@ -1,12 +1,14 @@
 ---
 title: Étale charts and henselization
 nodes: [SG0V10130H, SG0V10130J, SG0V10130K, SG0V10130M, SG0V10130N, SG0V10130P, SG0V10130Q]
-sources: [EP, Mat, Eis95, EGA4, Stacks]
+sources: [EP, Mat, Eis95, EGA4, Stacks, Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []
 ---
 ## Étale charts and henselization
+
+The route in this section follows the anonymous Lean proof posted by Bhatt and Kollár [Anon26].
 
 A valuation cannot tell $K$ apart from a finite extension $K(\theta)$ that lies inside the henselization $K^h$. The two fields have the same values and the same residues, and every element of $K(\theta)$ is a limit of elements of $K$. Charts should not tell them apart either. This section shows how to carry a chart from $K$ up to $K(\theta)$ and back down again, when $\theta$ is a root found by Newton's method, and deduces that local monomialization depends only on the henselization. It is the only place in Part IV where étale local algebra is used. Throughout, $K$ is a valued function field contained in $\Omega$, with the conventions of Section 13.1.
 

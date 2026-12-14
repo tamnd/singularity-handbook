@@ -1,7 +1,7 @@
 ---
 title: Barycentres and power approximations
 nodes: [SG0V10150A, SG0V10150B, SG0V10150C, SG0V10150D, SG0V10150E, SG0V10150F, SG0V10150G]
-sources: [EP]
+sources: [EP, Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

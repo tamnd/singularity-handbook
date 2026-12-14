@@ -1,7 +1,7 @@
 ---
 title: The model over a Hahn field
 nodes: [SG0V100508, SG0V10200A, SG0V10200B, SG0V10200C, SG0V10200D, SG0V10200E, SG0V10200F, SG0V10200G, SG0V10200H]
-sources: [Hah07, Kap42, Kru32, EP]
+sources: [Hah07, Kap42, Kru32, EP, Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

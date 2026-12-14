@@ -1,7 +1,7 @@
 ---
 title: Abhyankar valuations are monomializable
 nodes: [SG0V10130R, SG0V10130S, SG0V10130T, SG0V10130V, SG0V10130W]
-sources: [Kuh10, KK05, EP, Mat]
+sources: [Kuh10, KK05, EP, Mat, Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

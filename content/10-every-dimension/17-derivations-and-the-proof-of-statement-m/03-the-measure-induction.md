@@ -1,12 +1,14 @@
 ---
 title: The measure induction
 nodes: [SG0V10170H, SG0V10170J, SG0V10170Y, SG0V10170Z]
-sources: []
+sources: [Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []
 ---
 ## The measure induction
+
+The route in this section follows the anonymous Lean proof posted by Bhatt and Kollár [Anon26].
 
 Chapters 15 and 16 provide three steps for a state $(l, U)$ and a polynomial $\psi$. Each step either produces resolving charts directly from charts for states of smaller measure, or reduces to such states. In this section we check the bookkeeping in all three cases, including the flag $[\,|U| = 1\,]$ in the measure, and run the induction on the measure. The induction itself is short. Its content is in the results it calls: the tame step (Theorem 15.5.3), which is proved, and the two wild steps, which are Statements O and X; Both are proved in Lean over perfect fields (Sections 16.5 and 16.6). The last subsection shows that both Statements follow from local monomialization in one more dimension, and explains why this does not close the induction.
 

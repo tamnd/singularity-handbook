@@ -1,7 +1,7 @@
 ---
 title: Where the tame step fails
 nodes: [SG0V101601, SG0V101602, SG0V101603]
-sources: [Kuh10b, Kuh10, EP, Kap42]
+sources: [Kuh10b, Kuh10, EP, Kap42, Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

@@ -1,7 +1,7 @@
 ---
 title: Charts at a point of the link
 nodes: [SG0V101302, SG0V101303, SG0V102003, SG0V102004, SG0V102005, SG0V102006, SG0V102007, SG0V102008, SG0V102009]
-sources: [Zar40, Abh56, KK05, KK09, Mat, EP, HSDer]
+sources: [Zar40, Abh56, KK05, KK09, Mat, EP, HSDer, Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

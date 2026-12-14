@@ -1,7 +1,7 @@
 ---
 title: F-finite ground fields
 nodes: [SG0V10170Q, SG0V10170R, SG0V10170S, SG0V10170T]
-sources: [BGR, Cut20, KK05]
+sources: [BGR, Cut20, KK05, Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

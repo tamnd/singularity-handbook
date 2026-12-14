@@ -1,12 +1,14 @@
 ---
 title: Resolving charts and potential zero
 nodes: [SG0V101506, SG0V101507, SG0V101508, SG0V101509]
-sources: [EP, Zar40]
+sources: [EP, Zar40, Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []
 ---
 ## Resolving charts and potential zero
+
+The route in this section follows the anonymous Lean proof posted by Bhatt and Kollár [Anon26].
 
 Before the induction can run, its target must be fixed. We want a monomial chart of $l(U)$ in which $\psi(U)$ is a monomial; the chart must be tied to a given affine model of $l$ by monomial denominators, so that the induction on transcendence degree of Chapter 14 can use it, and it must control $U$ itself, so that a chart over a larger base can be brought back. This section defines such resolving charts and the property $\mathrm{RC}$ that the induction of Chapters 15 to 17 carries; Chapter 17 derives it under Statement X (Theorem 17.3.2, whose other wild hypothesis is Statement O), and both Statements are proved in Lean over perfect fields. It then proves the base case of the induction, potential $0$. In that case $|\psi(U)|$ is decided by approximations of $U$ from $l$, and one toric adjunction produces the chart; this is Zariski's treatment of one variable extensions by Perron's algorithm, carried out over a base that already has LM.
 

@@ -1,7 +1,7 @@
 ---
 title: The inside case
 nodes: [SG0V10160P, SG0V10160Q, SG0V10160R, SG0V10160S]
-sources: [CP08, CP09]
+sources: [CP08, CP09, Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

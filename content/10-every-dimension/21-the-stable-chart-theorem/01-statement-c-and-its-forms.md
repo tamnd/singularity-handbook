@@ -1,7 +1,7 @@
 ---
 title: Statement C and its forms
 nodes: [SG0V10010K, SG0V102101, SG0V102102, SG0V102103, SG0V102104, SG0V102105, SG0V102106, SG0V10210B, SG0V10210C, SG0V10210D]
-sources: []
+sources: [Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

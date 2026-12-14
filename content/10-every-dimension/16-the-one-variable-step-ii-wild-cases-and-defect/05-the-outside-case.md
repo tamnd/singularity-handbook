@@ -1,7 +1,7 @@
 ---
 title: The outside case
 nodes: [SG0V10160J, SG0V10160K, SG0V10160M, SG0V10160N]
-sources: []
+sources: [Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

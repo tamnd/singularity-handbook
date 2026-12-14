@@ -1,7 +1,7 @@
 ---
 title: The obstacle
 nodes: [SG0V102108, SG0V102109, SG0V10210A, SG0V10210E]
-sources: []
+sources: [Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

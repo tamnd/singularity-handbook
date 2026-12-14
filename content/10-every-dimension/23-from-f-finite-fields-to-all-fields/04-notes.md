@@ -1,7 +1,7 @@
 ---
 title: Notes
 nodes: []
-sources: [EGA4, Stacks, Mac39, Mat, Lan02, Pop86, Sil09, Har, Tem13, Lip78, CP19]
+sources: [EGA4, Stacks, Mac39, Mat, Lan02, Pop86, Sil09, Har, Tem13, Lip78, CP19, Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

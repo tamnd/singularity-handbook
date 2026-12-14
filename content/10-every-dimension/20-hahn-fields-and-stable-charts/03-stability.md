@@ -1,7 +1,7 @@
 ---
 title: Stability
 nodes: [SG0V10200J, SG0V10200K, SG0V10200M, SG0V10200N, SG0V10200P]
-sources: []
+sources: [Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

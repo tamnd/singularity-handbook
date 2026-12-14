@@ -1,7 +1,7 @@
 ---
 title: The known cases
 nodes: [SG0V10200Q, SG0V101308, SG0V10200R, SG0V10200S, SG0V10200T, SG0V10200V]
-sources: []
+sources: [Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

@@ -1,7 +1,7 @@
 ---
 title: The class (FU) and the theorem for it
 nodes: [SG0V10010G, SG0V10010P, SG0V102307, SG0V102308, SG0V102309, SG0V10230A, SG0V10230B, SG0V10230C, SG0V10230D, SG0V10230M]
-sources: [Stacks, Mat, Mac39, Pop86]
+sources: [Stacks, Mat, Mac39, Pop86, Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

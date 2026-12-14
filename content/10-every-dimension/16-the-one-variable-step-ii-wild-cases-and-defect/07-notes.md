@@ -1,7 +1,7 @@
 ---
 title: Notes
 nodes: []
-sources: [Kuh10b, Kuh10, Kuh-def, Tem13, Mac36, Vaq07, HMOS22, NS14, BGR, Abh56s, Abh59, Abh66, CP08, CP09, Cut99, Bou89]
+sources: [Kuh10b, Kuh10, Kuh-def, Tem13, Mac36, Vaq07, HMOS22, NS14, BGR, Abh56s, Abh59, Abh66, CP08, CP09, Cut99, Bou89, Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

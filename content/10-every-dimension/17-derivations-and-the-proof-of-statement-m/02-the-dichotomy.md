@@ -1,7 +1,7 @@
 ---
 title: The dichotomy
 nodes: [SG0V101708, SG0V101709, SG0V10170A, SG0V10170B, SG0V10170C, SG0V10170D, SG0V10170E, SG0V10170F, SG0V10170G, SG0V10170V, SG0V10170W, SG0V10170X]
-sources: [EP, BGR, Kuh10b, Mat, Lip78, CP08, CP09, CJS20]
+sources: [EP, BGR, Kuh10b, Mat, Lip78, CP08, CP09, CJS20, Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

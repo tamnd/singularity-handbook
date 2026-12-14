@@ -1,7 +1,7 @@
 ---
 title: Thick valuations and p-th powers
 nodes: [SG0V101609, SG0V10160A, SG0V10160B, SG0V10160C, SG0V10160D, SG0V10160E, SG0V10160F, SG0V10160G, SG0V10160H]
-sources: [BGR, Mat, Coh46]
+sources: [BGR, Mat, Coh46, Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

@@ -1,7 +1,7 @@
 ---
 title: Notes
 nodes: []
-sources: [Abh56, Coh46, Mat, Kap42, Mac39, Kuh-def, Kuh10b, Tem13, Ked01, Nar83, Tem10]
+sources: [Abh56, Coh46, Mat, Kap42, Mac39, Kuh-def, Kuh10b, Tem13, Ked01, Nar83, Tem10, Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

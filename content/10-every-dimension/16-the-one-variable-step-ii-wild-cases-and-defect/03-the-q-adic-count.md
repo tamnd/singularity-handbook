@@ -1,7 +1,7 @@
 ---
 title: The q-adic count
 nodes: [SG0V101606, SG0V101607, SG0V101608]
-sources: [Mac36, Vaq07, NS14]
+sources: [Mac36, Vaq07, NS14, Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []

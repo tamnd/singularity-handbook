@@ -1,7 +1,7 @@
 ---
 title: Notes
 nodes: []
-sources: [Abh56, Kap42, KK05, ER2, Kuh10, Kuh00, Kuh-def, Mac36, Vaq07, NS18]
+sources: [Abh56, Kap42, KK05, ER2, Kuh10, Kuh00, Kuh-def, Mac36, Vaq07, NS18, Anon26]
 status: drafted
 drafted_by: writer
 reviewed_by: []
