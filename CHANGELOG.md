@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.197] - 2026-12-14
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.217 (map tamnd/singularity#746, handbook #2155). In Section 11.4 the Lean notes add snc descent along all axes, the ball denominator, the injective push along a ball and its entry at a point of the link, the direction conclusion by one push from two step properties, a log refinement for the cube boundary over the region, the coefficient ideals of a ball, and germs on a model as ratios of germs on the base. In Section 19.3 they add integral bounds for the formal inverse. In Section 21.3 they add the Hensel estimate, Henselian functions and action lifts as power series, the chart constant at a near point, the bottom chart of the tower over a chart, Laurent expansions from bounded power series, the equivariant flow letter and the pushed action data as statements, closure membership, equal degrees and word families for characters, the existence of transformed embeddings, the finite rank of the defining field, transitivity and the lift for the classes over k, fixing pairs of equivariant permutations, the realization read through an isometric ring map, and the restriction of centred points. No status changes. Appendix D still counts 322 of the 372 results as proved, 29 as proved from named hypotheses, 8 as partial and 13 as stated.
+
 ## [0.15.196] - 2026-12-14
 
 ### Changed
