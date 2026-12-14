@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.199] - 2026-12-14
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.219 (map tamnd/singularity#748, handbook #2159). In Section 11.4 the Lean notes add the log Taylor map of the base of a ball tube, the local ring of a nested normalized blowup, the carried and visible clauses and the hand-off of the push, the radii of the auxiliary charts, the pushed ball, and cell data from kept charts at the centres. In Section 19.3 they add quotient stages of towers of invariants, the next member for a free homogeneous action, and the separability of smooth zeros. In Section 21.3 they add a simple unit root generating a Hensel root, the move system attached at points, the twist quotient, Henselian functions on finite free algebras, the log Jacobian bound of a pushed chart, the pushed chart, the record of the tower and the chart tower, lift generator data, the commutator word near the inclusion, nilpotence for an embedded group, commuting with all moves, the parametrization of vector subgroups by p-polynomials, value word ranges and the frame length, the transported realization, and the start family. No status changes. Appendix D still counts 322 of the 372 results as proved, 29 as proved from named hypotheses, 8 as partial and 13 as stated.
+
 ## [0.15.198] - 2026-12-14
 
 ### Changed
