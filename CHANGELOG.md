@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.203] - 2026-12-14
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.223 (map tamnd/singularity#752, handbook #2167). In Section 11.4 the Lean notes add the values of Laurent polynomials in the cube coordinates at Gauss extensions, the push of a base along a ball along a kept axis, cube models from the output of the fourth step of the direction conclusion, and the ball tube over the round base; they no longer cite a removed duplicate of the restriction lemma for the Gauss grading, and the pushed ball centre now uses the closure lemma directly. In Section 19.3 they add the rigidity of deck transformations from local injectivity and unit scale fibre hulls with two open statements that are not among the named inputs. In Section 21.3 they add the range and kernel of a value word and the proof that additive covers exist, the extension of an injective map of the ring of a chart, specializations of tuples over a subfield, small coefficients, the first order Taylor expansion and scaled variables toward the overconvergent evaluation, the extension of bounded derivations across a Gauss tuple, the Gauss fibre bounds for the pushed action, the flow and theta stages of a twist word, and the push point of a centred point. No status changes. Appendix D still counts 322 of the 372 results as proved, 29 as proved from named hypotheses, 8 as partial and 13 as stated.
+
 ## [0.15.202] - 2026-12-14
 
 ### Changed
