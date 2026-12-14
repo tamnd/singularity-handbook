@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.193] - 2026-12-14
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.213 (map tamnd/singularity#742, handbook #2147). Section 11.4 notes old witnesses on a ball tube, flow ratios in characteristic p, a visible ball from a unit ratio, independence of triangular residues, codimension 0 where the amount of the ball is a unit, Gauss extensions fixed by extended flows and translations, and flows that keep a regular local chart. Section 19.3 notes bounded representations of monomials by virtual coordinates and box orthogonal elements toward the tensor norm condition. Section 21.3 notes maps between chart rings and points, dense values, prime coordinate ideals, elements near 1 and near a subring, the extension of near maps, connected commutator subgroups and nilpotent subgroups of prime power exponent, evaluating and composing p-polynomials, invariant submodules, characters of vector groups, letters and additive action data, isometric automorphisms over k, and the statements of the push step and the ball moves. No status changes. Appendix D still counts 322 of the 372 results as proved, 29 as proved from named hypotheses, 8 as partial and 13 as stated.
+
 ## [0.15.192] - 2026-12-14
 
 ### Changed
