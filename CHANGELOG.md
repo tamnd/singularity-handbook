@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.15.198] - 2026-12-14
+
+### Changed
+
+- Volume 10: the Lean status follows singularity-lean v0.11.218 (map tamnd/singularity#747, handbook #2157). In Section 11.4 the Lean notes add the push along a coordinate ball at a point of the link and the direction conclusion at a germ height, the push of a push at the same radius, the direction conclusion of a tight flat solution, the norm of the push at the Gauss extension and at a Beth point, the ball of a ball tube on the base, homogeneous parameters and diagonal torus axes at a homogeneous cell, and homogeneous skeleton charts at the Gauss extensions. In Section 19.3 they add the local injectivity of integral families, the separation of orbits of an automorphism of order p by Artin-Schreier coordinates, the descent of automorphisms through an Artin-Schreier tower, and the point of largest displacement without the model with a central element of order p. In Section 21.3 they add near-Lipschitz Henselian point actions, rescaled coefficient families, quotients over a simple unit root, the log Jacobian of a pushed chart, root bounds for monic relations, a basis of a monic quotient, the next charts of the tower over a chart, nilpotent connected subgroups of equivariant permutations, the moves of the classes over k, characters on the graph of two additive covers, the proof of the statement that its identity component is a zero locus, and the right Ore condition for p-polynomials. No status changes. Appendix D still counts 322 of the 372 results as proved, 29 as proved from named hypotheses, 8 as partial and 13 as stated.
+
 ## [0.15.197] - 2026-12-14
 
 ### Changed
